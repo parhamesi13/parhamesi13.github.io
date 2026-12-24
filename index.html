@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Bitewise</title>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self';script-src 'self' 'wasm-unsafe-eval';style-src 'self' 'unsafe-inline';img-src 'self' data: blob:;media-src 'self' blob:;connect-src 'self' https://world.openfoodfacts.org https://search.openfoodfacts.org;object-src 'none';base-uri 'none';form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';script-src 'self' 'wasm-unsafe-eval';style-src 'self' 'unsafe-inline';img-src 'self' data: blob:;media-src 'self' blob:;connect-src 'self' https://generativelanguage.googleapis.com https://world.openfoodfacts.org https://search.openfoodfacts.org;object-src 'none';base-uri 'none';form-action 'none'">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0b0c0c">
 <meta name="mobile-web-app-capable" content="yes">
@@ -60,7 +60,7 @@ svg text{font-family:inherit}
 <main class="wrap" id="app"><h1>Today</h1><p class="soft" id="wait" style="padding-top:12px">Opening your diary</p></main>
 <nav class="g" aria-label="Main"><button id="navToday" aria-current="page" aria-label="Today"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM9 20v-5h6v5"/></svg></button><button id="navProg" aria-label="Progress"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V4M19 20v-11"/></svg></button><button class="add" id="navAdd" aria-label="Add food"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><button id="navCam" aria-label="Scan barcode"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V6a2 2 0 0 1 2-2h3M15 4h3a2 2 0 0 1 2 2v3M20 15v3a2 2 0 0 1-2 2h-3M9 20H6a2 2 0 0 1-2-2v-3M8 12h8"/></svg></button><button data-a="goals" aria-label="Daily goals"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8"/></svg></button></nav>
 <dialog id="dlg" aria-label="Food"><div class="in" id="sheet"></div></dialog>
-<input type="file" id="cam" accept="image/*" hidden><input type="file" id="bak" accept=".json,application/json" hidden>
+<input type="file" id="cam" accept="image/*" hidden><input type="file" id="food" accept="image/*" hidden><input type="file" id="bak" accept=".json,application/json" hidden>
 <div id="toast" role="status" hidden></div>
 <script src="app.js"></script>
 </body>
