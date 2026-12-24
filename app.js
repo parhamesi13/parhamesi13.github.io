@@ -106,7 +106,7 @@ const addName=c=>ADD[c]?`${ADD[c]} (${c.toUpperCase()})`:c.toUpperCase();
 const FIELDS='code,product_name,product_name_en,brands,nutriments,additives_tags,nova_group,serving_quantity,serving_size,quantity';
 async function get(u){const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);try{const r=await fetch(u,{signal:c.signal,credentials:'omit',referrerPolicy:'no-referrer'});if(r.status===404)return null;if(!r.ok)throw Error(r.status);return await r.json()}finally{clearTimeout(t)}}
 function product(p){const m=p?.nutriments||{},v=k=>{const x=parseFloat(m[k+'_100g']);return isFinite(x)&&x>=0?x:null},one=x=>Math.round((x||0)*10)/10;
- const kc=v('energy-kcal')??(v('energy')!=null?v('energy')/4.184:null),br=String(Array.isArray(p?.brands)?p.brands[0]||'':p?.brands||'').split(',')[0].trim();let n=String(p?.product_name_en||p?.product_name||'').trim();if(!n&&!br)return null;
+ const kc=v('energy-kcal')??(v('energy')!=null?v('energy')/4.184:null),br=String(Array.isArray(p?.brands)?p.brands[0]||'':p?.brands||'').split(',')[0].replace(/^\w\w:/,'').replace(/-/g,' ').trim().replace(/^./,c=>c.toUpperCase());let n=String(p?.product_name_en||p?.product_name||'').trim();if(!n&&!br)return null;
  if(br&&!n.toLowerCase().includes(br.toLowerCase()))n=(br+' '+n).trim();
  const na=v('sodium')??(v('salt')!=null?v('salt')/2.5:null),ad=[...new Set((p.additives_tags||[]).map(t=>String(t).replace(/^\w\w:/,'').toLowerCase()).filter(t=>/^e\d{3,4}/.test(t)).map(t=>t.match(/^e\d{3,4}[a-f]?/)[0]))],nova=Math.round(+p.nova_group);
  const f={n:n.slice(0,60),code:String(p.code||'')};if(kc==null||kc>900||(v('proteins')||0)+(v('carbohydrates')||0)+(v('fat')||0)>110)return{...f,per:null};
