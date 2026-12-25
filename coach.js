@@ -35,7 +35,7 @@ const suits=d=>{const b=d.kg&&d.cm?bmi(d):22,n=nowIs(d),l=lookIs(d)?.[1],fat=n==
 const bito=(m='talk',w=146)=>`<span class="me bear" style="width:${w}px;background-image:url(coach/me-${m}.webp)"></span>`;
 const says=(t,m='talk',x='')=>`<section class="blue says"><div class="t" role="status">${t}${x}</div>${bito(m)}</section>`;
 // moves whose picture is not drawn yet
-const SOON='leg-curl leg-extension glute-bridge push-up close-push-up feet-elevated-push-up cable-crossover rear-delt-fly lat-pulldown pull-up seated-cable-row triceps-pushdown crunch hip-raise air-bike plank side-plank superman'.split(' ');
+const SOON='leg-curl leg-extension glute-bridge cable-crossover rear-delt-fly lat-pulldown pull-up seated-cable-row triceps-pushdown crunch hip-raise air-bike plank side-plank superman'.split(' ');
 const showMove=x=>SOON.includes(x.d)?says('My picture for this move is on its way. The steps below tell you everything.'):/^\d/.test(x.d)?`<div class="draw" role="img" aria-label="${esc(x.n)}, start and end position"><i style="background-image:url(demo/${x.d}.webp)"></i><i style="background-image:url(demo/${x.d}.webp)"></i></div><p class="small" style="padding:0 4px">Drawing by Everkinetic, CC BY-SA 4.0</p>`:x.d?`<div class="mv" style="background-image:url(coach/${x.d}.webp)" role="img" aria-label="Bito showing ${esc(x.n)}"></div>`:'';
 const thumb=d=>SOON.includes(d)?thumb('soon'):d?`<img class="th${/^\d/.test(d)?' ln':''}" src="${/^\d/.test(d)?'demo':'coach'}/t/${d}.webp" alt="" loading="lazy" width="64" height="56">`:'';
 const opt=(k,v,t,s,on,many)=>`<button class="item opt" data-a="set" data-k="${k}" data-v="${v}" ${many?'data-many="1"':''} aria-pressed="${on}"><span class="n">${t}${s?`<small>${s}</small>`:''}</span><i class="tick"></i></button>`;

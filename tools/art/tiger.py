@@ -29,9 +29,9 @@ def cut(im,steel=()):
 
 def suit(im,seeds):
     """an orange strip of fur at the waist, where the suit should be closed, becomes suit"""
-    a=np.asarray(im).copy();lab,_=nd.label((a[...,0]>150)&(a[...,2]<90))
+    a=np.asarray(im).copy();w=a.astype(int);lab,_=nd.label((w[...,0]>55)&(w[...,0]-w[...,2]>25)) # its shaded end is brown
     for x,y in seeds:
-        assert lab[y,x],(x,y)
+        assert lab[y,x] and (lab==lab[y,x]).sum()<1500,(x,y)
         m=nd.binary_dilation(lab==lab[y,x],iterations=3);a[m]=np.minimum(a[m][:,:1],[44,40,40])
     return Image.fromarray(a)
 def rub(im,shapes):
@@ -79,11 +79,13 @@ SHEETS={'exercise-1':['barbell-squat','dumbbell-curl','dumbbell-shoulder-press']
  'sheet-5':['barbell-calf-raise','dumbbell-calf-raise','bodyweight-calf-raise'],
  'sheet-6':['overhead-press','barbell-curl','hammer-curl'],
  'sheet-7':['lateral-raise','overhead-triceps-extension','bench-dip'],
- 'sheet-8':['bench-press','dumbbell-bench-press','incline-dumbbell-press']} # None: that picture is not used
-STRIP={'sheet-1':[(1224,228),(712,740)],'sheet-4':[(721,218),(216,725)]}
+ 'sheet-8':['bench-press','dumbbell-bench-press','incline-dumbbell-press'],
+ 'sheet-9':['push-up','close-push-up','feet-elevated-push-up']} # None: that picture is not used
+STRIP={'sheet-1':[(1224,228),(712,740)],'sheet-4':[(721,218),(216,725)],
+ 'sheet-9':[(271,295),(734,301),(1287,272),(1280,768),(277,778)]}
 RUB={'sheet-7':[[(678.5,656),(682.5,664),(688,673.5),(695.6,681.3),(697,687.5),(698,693),(690,697),(660,697),(660,652)]]} # a second half of the dumbbell behind the arm
-DROP={'bench-dip':32} # the end picture sits this much lower, so the bench stays in place
+DROP={'bench-dip':32,'feet-elevated-push-up':5} # the end picture sits this much lower, so the bench stays in place
 STEEL={'sheet-4':[(665,752)]} # a plate hub as flat as the background
 # sheet pixels to the right, so the box or the toes stay in place
-MOVE={'step-up':60,'barbell-calf-raise':12,'dumbbell-calf-raise':17,'bodyweight-calf-raise':11}
+MOVE={'push-up':8,'step-up':60,'barbell-calf-raise':12,'dumbbell-calf-raise':17,'bodyweight-calf-raise':11}
 if __name__=='__main__':main()
