@@ -2,7 +2,7 @@
 python3 tools/art/tiger.py <folder with the sheets>   (poses.png, exercise-1.png, ...). Name sheets after the folder to do only those"""
 import os,sys
 import numpy as np
-from PIL import Image
+from PIL import Image,ImageDraw
 from scipy import ndimage as nd
 SRC=sys.argv[1];OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','coach')
 UP=2
@@ -34,6 +34,12 @@ def suit(im,seeds):
         assert lab[y,x],(x,y)
         m=nd.binary_dilation(lab==lab[y,x],iterations=3);a[m]=np.minimum(a[m][:,:1],[44,40,40])
     return Image.fromarray(a)
+def rub(im,shapes):
+    """paints background over a part that should not be there"""
+    for p in shapes:
+        m=Image.new('L',(im.width*4,im.height*4));ImageDraw.Draw(m).polygon([(x*4,y*4) for x,y in p],fill=255)
+        im.paste(im.getpixel((4,4)),(0,0),m.resize(im.size,Image.BOX))
+    return im
 def cell(r,i,rows=2,cols=3):
     h,w=r.shape[0]//rows,r.shape[1]//cols;y,x=divmod(i,cols);y,x=y*h,x*w
     lab,n=nd.label(r[...,3]>0);box=nd.find_objects(lab);m=np.zeros(n+1,bool)
@@ -54,12 +60,12 @@ def main():
             g=g.resize((round(g.width*k),round(g.height*k)),Image.LANCZOS);c=Image.new('RGBA',(W,H));c.alpha_composite(g,((W-g.width)//2,H-g.height-4));save(c,f'me-{n}.webp')
     for sheet,names in SHEETS.items():
         if sys.argv[2:] and sheet not in sys.argv[2:]:continue
-        r=cut(suit(Image.open(f'{SRC}/{sheet}.png').convert('RGB'),STRIP.get(sheet,())),STEEL.get(sheet,()))
+        r=cut(suit(rub(Image.open(f'{SRC}/{sheet}.png').convert('RGB'),RUB.get(sheet,())),STRIP.get(sheet,())),STEEL.get(sheet,()))
         for c,n in enumerate(names):
             if not n:continue
             fr=[cell(r,c),cell(r,c+3)]
             if n in MOVE:fr[1]=np.roll(fr[1],MOVE[n]*UP,1)
-            b=[box(f) for f in fr];x0=min(v[0] for v in b);x1=max(v[2] for v in b);base=[v[3] for v in b];top=max(base[k]-b[k][1] for k in(0,1))
+            b=[box(f) for f in fr];x0=min(v[0] for v in b);x1=max(v[2] for v in b);base=[v[3] for v in b];base[0]+=DROP.get(n,0)*UP;top=max(base[k]-b[k][1] for k in(0,1))
             F=(640,560);k=min((F[0]-24)/(x1-x0),(F[1]-24)/top,1);s=Image.new('RGBA',(F[0]*2,F[1]))
             for j,f in enumerate(fr):
                 g=Image.fromarray(f[max(0,base[j]-top):base[j],x0:x1]);g=g.resize((round(g.width*k),round(g.height*k)),Image.LANCZOS);s.alpha_composite(g,(j*F[0]+(F[0]-g.width)//2,F[1]-12-g.height))
@@ -71,8 +77,11 @@ SHEETS={'exercise-1':['barbell-squat','dumbbell-curl','dumbbell-shoulder-press']
  'sheet-3':['bodyweight-squat','bodyweight-lunge','step-up'],
  'sheet-4':['dumbbell-deadlift','one-arm-row',None],
  'sheet-5':['barbell-calf-raise','dumbbell-calf-raise','bodyweight-calf-raise'],
- 'sheet-6':['overhead-press','barbell-curl','hammer-curl']} # None: that picture is not used
+ 'sheet-6':['overhead-press','barbell-curl','hammer-curl'],
+ 'sheet-7':['lateral-raise','overhead-triceps-extension','bench-dip']} # None: that picture is not used
 STRIP={'sheet-1':[(1224,228),(712,740)],'sheet-4':[(721,218),(216,725)]}
+RUB={'sheet-7':[[(678.5,656),(682.5,664),(688,673.5),(695.6,681.3),(697,687.5),(698,693),(690,697),(660,697),(660,652)]]} # a second half of the dumbbell behind the arm
+DROP={'bench-dip':32} # the end picture sits this much lower, so the bench stays in place
 STEEL={'sheet-4':[(665,752)]} # a plate hub as flat as the background
 # sheet pixels to the right, so the box or the toes stay in place
 MOVE={'step-up':60,'barbell-calf-raise':12,'dumbbell-calf-raise':17,'bodyweight-calf-raise':11}
