@@ -36,46 +36,55 @@ def build(pose):
     c=lambda x,y,z:C+Rc@v(x,y,z);p=lambda x,y,z:P+Rp@v(x,y,z);dn=-Rc[:,1];dp=-Rp[:,1]
     T=lambda k,o,r,R=Rc,f=None:add(0,0,FUR,k,o,r,R,part=1,fl=dn if f is None else f)
     # torso
-    T(.05,p(0,.03,0),(.158,.13,.125),Rp,dp);add(1,0,FUR,.07,p(0,.05,0),c(0,-.10,0),Rc,.156,.156,part=1,fl=dn);T(.07,c(0,.005,-.012),(.228,.195,.148))
+    T(.05,p(0,.03,0),(.168,.13,.135),Rp,dp);add(1,0,FUR,.07,p(0,.05,0),c(0,-.10,0),Rc,.172,.172,part=1,fl=dn);T(.07,c(0,.005,-.012),(.228,.195,.148))
     for s in(1,-1):
-        T(.022,c(.094*s,.050,.090),(.108,.084,.068),Rc@rot(0,18*s,-10*s),unit(dn+Rc[:,0]*s*.5))
+        T(.012,c(.096*s,.046,.094),(.106,.086,.074),Rc@rot(0,18*s,-10*s),unit(dn+Rc[:,0]*s*.5))
         T(.055,c(.158*s,-.03,-.03),(.074,.152,.086),Rc@rot(0,0,-14*s));add(1,0,FUR,.06,c(.05*s,.185,-.02),c(.182*s,.135,-.015),Rc,.076,.078,part=1,fl=unit(dn+Rc[:,0]*s*1.5))
-        for i in range(3):T(.012,c(.043*s,-.098-.062*i,.118-.004*i),(.040,.030,.018))
+        for i in range(3):T(.006,c(.043*s,-.100-.062*i,.128-.002*i),(.042,.031,.030))
     if not q.get('shirt',1):
         for s in(1,-1):
             line([c(s*x,y,.19) for x,y in((.012,-.018),(.05,-.036),(.10,-.034),(.15,-.012),(.185,.03))],1.5,.12)
             for i in range(3):line([c(s*x,-.128-.062*i+.006*np.cos(x*40),.16) for x in(.010,.03,.055,.078)],.8,.12)
             line([c(s*x,y,.14) for x,y in((.095,-.075),(.100,-.14),(.092,-.21),(.075,-.27))],.8,.12)
         line([c(0,y,.19) for y in(.08,.04,0,-.02)],.9,.12);line([c(0,y,.17) for y in(-.07,-.12,-.18,-.25)],.8,.12)
-    nk=c(0,.20,0);add(1,0,FUR,.07,c(0,.12,-.01),c(0,.26,.010),Rc,.124,.128,part=1,fl=dn)
-    # head
-    Rh=Rc@rot(*q['head']);HC=nk+Rh@v(0,.190,.034);hs=1.13;h=lambda x,y,z:HC+Rh@v(x,y,z)*hs;hd=lambda k,o,r,m=FUR,R=Rh,de=1.6:add(0,13,m,k,h(*o),tuple(np.array(r)*hs),R,part=30,dens=de)
-    hd(0,(0,.012,0),(.158,.146,.150));hd(.06,(0,.055,.045),(.105,.085,.095))
-    for s in(1,-1):hd(.06,(.078*s,-.058,.030),(.086,.084,.098));hd(.018,(.122*s,.122,-.012),(.058,.060,.030),FUR,Rh@rot(0,14*s,-18*s));hd(.004,(.124*s,.119,.013),(.036,.038,.018),EAR,Rh@rot(0,14*s,-18*s),1.2)
-    hd(.05,(0,.004,.120),(.045,.050,.060));hd(.028,(0,-.052,.128),(.078,.058,.080),CREAM);hd(.03,(0,-.088,.105),(.055,.036,.062),CREAM)
-    add(0,14,NOSE,0,h(0,-.018,.205),(.043,.030,.026),Rh@rot(-14),part=31,dens=0);add(0,14,NOSE,.02,h(0,-.032,.203),(.022,.020,.020),Rh,part=31,dens=0)
+    if q.get('shirt',1):
+        for s in(1,-1):
+            for a,b_,m in(((.205,-.055),(.120,-.105),-.012),((.200,-.090),(.135,-.150),-.010),((.165,-.200),(.085,-.225),.012),((.170,-.240),(.070,-.262),.012),((.030,-.275),(.110,-.300),-.008)):
+                line([c(s*(a[0]+(b_[0]-a[0])*t),a[1]+(b_[1]-a[1])*t+m*4*t*(1-t),.17) for t in np.linspace(0,1,10)],.8,.13)
+        for a in np.linspace(np.pi*1.08,np.pi*1.92,34):line([c(.106*np.cos(a),.20+.157*np.sin(a),.19),c(.117*np.cos(a),.20+.172*np.sin(a),.19)],.35,.13)
+    for s in(1,-1):
+        for x0,x1,y0,y1 in((.030,.075,-.075,-.050),(.045,.110,-.105,-.066),(.150,.120,.040,-.010)):line([p(s*(x0+(x1-x0)*t),y0+(y1-y0)*t+.010*np.sin(3.14*t),.21) for t in np.linspace(0,1,8)],.8,.13)
+    nk=c(0,.20,0);add(1,0,FUR,.08,c(0,.12,-.01),c(0,.25,.012),Rc,.136,.140,part=1,fl=dn)
+    # head: a round teddy head, a soft short muzzle, shiny button eyes, a sweatband
+    Rh=Rc@rot(*q['head']);HC=nk+Rh@v(0,.186,.036);hs=1.27;h=lambda x,y,z:HC+Rh@v(x,y,z)*hs;hd=lambda k,o,r,m=FUR,R=Rh,de=1.6:add(0,13,m,k,h(*o),tuple(np.array(r)*hs),R,part=30,dens=de)
+    hd(0,(0,.004,0),(.161,.150,.148));hd(.05,(0,.048,.020),(.128,.094,.112))
+    for s in(1,-1):
+        hd(.07,(.068*s,-.042,.028),(.094,.086,.100));hd(.018,(.128*s,.108,-.018),(.054,.056,.030),FUR,Rh@rot(0,16*s,-24*s));hd(.004,(.131*s,.106,.008),(.034,.036,.018),EAR,Rh@rot(0,16*s,-24*s),1.2)
+    hd(.045,(0,-.042,.122),(.071,.056,.070),CREAM);hd(.035,(0,-.074,.104),(.058,.042,.062),CREAM)
+    add(0,14,NOSE,0,h(0,-.018,.186),tuple(np.array((.036,.025,.022))*hs),Rh@rot(-16),part=31,dens=0);add(0,14,NOSE,.02,h(0,-.029,.185),tuple(np.array((.020,.018,.017))*hs),Rh,part=31,dens=0)
+    add(4,16,BAND,0,h(0,.012,0),tuple(np.array((.169,.154,.163))*hs),Rh@rot(-7),.082*hs,.021*hs,part=33,dens=.8)
     lx,ly=q['look'];mo=q['mouth'];sm=q['smile']
     for s in(1,-1):
-        if q['blink']>.3:add(0,15,EYE,0,h((.066+.004*lx*s)*s,.028+.004*ly,.131),(.0265,.029,.022),Rh,part=32,dens=0)
-        else:line([h(.063*s+.024*t,.026-.010*(1-t*t),.170) for t in np.linspace(-1,1,9)],1.1,.06)
-        line([h(.063*s+.034*t+.004*s,.068+.006*sm-.010*t*t-.004*t*s,.165) for t in np.linspace(-1,1,9)],.9,.08)
-    line([h(0,-.045,.225),h(0,-.066,.220)],.9,.05)
-    line([h(.050*t,-.070-.015*(1-abs(2*abs(t)-1)**2)*1+.012*sm*abs(t)**2*1.5,.222-.055*t*t) for t in np.linspace(-1,1,25)],1.1,.05)
+        if q['blink']>.3:add(0,15,EYE,0,h((.066+.003*lx*s)*s,.022+.003*ly,.128),tuple(np.array((.0205,.0215,.0175))*hs),Rh,part=32,dens=0)
+        else:line([h(.066*s+.022*t,.020-.010*(1-t*t),.160) for t in np.linspace(-1,1,9)],1.3,.08)
+        line([h((.066+.026*np.cos(a))*s,.022+.0275*np.sin(a),.150) for a in np.linspace(.35,2.6,12)],.55,.06)
+    line([h(0,-.040,.215),h(0,-.060,.205)],1.0,.06)
+    line([h(.046*t,-.062-.013*(1-abs(2*abs(t)-1)**2)+.014*sm*abs(t)**2*1.5,.202-.046*t*t) for t in np.linspace(-1,1,25)],1.25,.06)
     # arms
     hands={}
     for s,hk,e,n in((1,'hl','el','l'),(-1,'hr','er','r')):
         t=v(*q[hk]);sh=c(.246*s,.105,-.01);up=unit(t-sh);sh=sh+Rc@v(0,.035,0)*max(0,up.dot(Rc@v(0,1,0)));E,H=ik(sh,t,UA,FA,v(*q[e]));hands[n]=H;d=unit(E-sh);f=unit(H-E)
         b=f-d*f.dot(d);b=unit(b) if np.linalg.norm(b)>.03 else unit(Rc@v(0,0,1)-d*d.dot(Rc@v(0,0,1)));R=frame(d,b);R2=frame(f,b);fl=(1-f.dot(d))/2;A=lambda t_,g,m,k,a,b_,R_,r1=0,r2=0,fl_=d:add(t_,g,m,k,a,b_,R_,r1,r2,part=2 if s>0 else 3,fl=fl_)
         A(0,0,FUR,.04,sh+d*.018,(.106,.112,.104),R);A(1,0,FUR,.03,sh,E,R,.080,.064);A(0,0,FUR,.035,sh+(E-sh)*.54+b*(.024+.014*fl),(.060,.092,.056+.014*fl),R);A(0,0,FUR,.04,sh+(E-sh)*.50-b*.026,(.062,.100,.054),R)
-        A(1,0,FUR,.04,E,H,R2,.066,.050,f);A(0,0,FUR,.045,E+(H-E)*.30,(.074,.094,.068),R2,fl_=f)
-        a=E+(H-E)*.80;add(5,2 if s>0 else 3,BAND,0,a,a+f*.050,R2,.061,.060,part=4,fl=f,dens=.8)
+        A(1,0,FUR,.04,E,H,R2,.070,.055,f);A(0,0,FUR,.045,E+(H-E)*.30,(.074,.094,.068),R2,fl_=f)
+        a=E+(H-E)*.80;add(5,2 if s>0 else 3,BAND,0,a,a+f*.050,R2,.067,.066,part=4,fl=f,dens=.8)
         op=q['ol'] if s>0 else q['o_r'];hc=H+f*.030;sd=R2[:,0];palm=b;D=lambda k,a_,r,R_=R2:add(0,0,FUR,k,a_,r,R_,part=5,fl=f,dens=1.2)
-        D(.02,hc,(.062,.058,.052))
+        D(.02,hc,(.068,.060,.056))
         if op>.5:
-            for j in(-1.5,-.5,.5,1.5):add(1,0,FUR,.010,hc+f*.03+sd*.027*j,hc+f*(.084-.006*abs(j))+sd*.036*j,R2,.0235,.020,part=5,fl=f)
-            add(1,0,FUR,.012,hc+v(*Rc@v(-s,0,0))*.03,hc+f*.026+(Rc@v(-s,0,0))*.082,R2,.022,.019,part=5,fl=f)
+            for j in(-1.5,-.5,.5,1.5):add(1,0,FUR,.010,hc+f*.03+sd*.027*j,hc+f*(.066-.007*abs(j))+sd*.034*j,R2,.0270,.0245,part=5,fl=f)
+            add(1,0,FUR,.012,hc+v(*Rc@v(-s,0,0))*.03,hc+f*.016+(Rc@v(-s,0,0))*.076,R2,.026,.024,part=5,fl=f)
         else:
-            for j in(-1.5,-.5,.5,1.5):add(1,0,FUR,.008,hc+f*.034+sd*.026*j-b*.004,hc+f*.026+sd*.026*j+b*.042,R2,.0235,.021,part=5,fl=unit(f+b))
+            for j in(-1.5,-.5,.5,1.5):add(1,0,FUR,.008,hc+f*.034+sd*.026*j-b*.004,hc+f*.026+sd*.026*j+b*.042,R2,.0255,.0235,part=5,fl=unit(f+b))
             for j in(-1,0,1):line([hc+f*(.034+.030*np.cos(a_))+sd*.026*j+b*(.010+.050*np.sin(a_)) for a_ in np.linspace(-.7,1.7,8)],.7,.03)
     # legs
     for s,ft,kn,pt,yw in((1,'fl','kl','pl','yl'),(-1,'fr','kr','pr','yr')):

@@ -33,9 +33,9 @@ static float sd(const P&p,V q){
   }return 1e9;}
 
 enum{FUR=0,CREAM,EAR,NOSE,EYE,MOUTH,TANK,SHORTS,SHOE,SOLE,SOCK,BAND,STEEL,RUBBER,PAD,LIGHT,STRIPE,TONGUE,NM};
-static V COL[NM]={{.66f,.41f,.22f},{.90f,.76f,.56f},{.47f,.27f,.17f},{.10f,.085f,.08f},{.07f,.055f,.05f},{.25f,.07f,.07f},{.13f,.72f,.70f},{.20f,.24f,.30f},{.95f,.94f,.90f},{.80f,.60f,.38f},{.96f,.95f,.92f},{.96f,.95f,.92f},{.72f,.75f,.76f},{.21f,.22f,.24f},{.27f,.29f,.32f},{.82f,.84f,.84f},{.13f,.72f,.70f},{.86f,.45f,.42f}};
+static V COL[NM]={{.80f,.585f,.35f},{.90f,.735f,.50f},{.62f,.40f,.25f},{.10f,.085f,.08f},{.07f,.055f,.05f},{.25f,.07f,.07f},{.95f,.93f,.88f},{.20f,.24f,.30f},{.95f,.94f,.90f},{.80f,.60f,.38f},{.96f,.95f,.92f},{.96f,.95f,.92f},{.72f,.75f,.76f},{.21f,.22f,.24f},{.27f,.29f,.32f},{.82f,.84f,.84f},{.13f,.72f,.70f},{.86f,.45f,.42f}};
 static const V INK{.085f,.06f,.05f};
-static const int G=16;struct Hit{float d;int i,g;};
+static const int G=17;struct Hit{float d;int i,g;};
 // the frames of the chest and the head, for what is painted on the surface
 struct Z{V C,cx,cy,cz,sl,sr,nk,H,hx,hy,hz;float shirt,blink,mouth;}z;
 static float field(const vector<P>&ps,const int*id,int n,V q,Hit*o=nullptr){float g[G],nd[G];int m[G];for(int i=0;i<G;i++)g[i]=nd[i]=1e9;
@@ -47,11 +47,11 @@ static int paint(const P&p,V q){int m=p.mat;
   if(m==FUR&&(p.part==1||p.part==2)){V l=q-z.C;V u{dot(l,z.cx),dot(l,z.cy),dot(l,z.cz)};
     if(z.shirt>.5f){V n=q-z.nk;float sx=dot(n,z.cx),sy=dot(n,z.cy),sc=dot(n,z.cz);float a=min(len(q-z.sl),len(q-z.sr));bool front=u.z>0;
       float neck=sqrtf(sx*sx/(.105f*.105f)+sy*sy/(front?.155f*.155f:.085f*.085f));if(p.part==1&&a>.118f&&neck>1&&u.y<.21f)return(a<.130f||neck<1.12f)?STRIPE:TANK;}
-    else if(u.z>.03f){float d=sqrtf(u.x*u.x+powf(u.y-.215f,2)),w=.020f+.016f*(1-min(1.f,fabsf(u.x)/.12f));if(fabsf(d-.135f)<w&&u.y<.135f&&fabsf(u.x)<.125f)return CREAM;}}
-  if(p.group==13){V l=q-z.H;V u{dot(l,z.hx),dot(l,z.hy),dot(l,z.hz)};
+    else if(u.z>.03f){float d=sqrtf(u.x*u.x+powf(u.y-.215f,2)),xx=fabsf(u.x)/.128f,w=.036f*(1-xx*xx);if(u.y<.16f&&fabsf(d-.135f)<w)return CREAM;}}
+  if(p.group==13){V l=q-z.H;V u=V{dot(l,z.hx),dot(l,z.hy),dot(l,z.hz)}*.89f;
     if(z.mouth>.05f&&u.z>.10f){float w=.034f+.008f*z.mouth,h=.034f*z.mouth,y=u.y+.083f+h*.55f;float e=u.x*u.x/(w*w)+y*y/(h*h);if(y>h*.25f)e+=powf((y-h*.25f)/(h*.5f),2);if(e<1)return y<-h*.35f?TONGUE:MOUTH;}}
   if(m==SHOE){V l=loc(p,q);if(p.part!=21&&l.y<-.34f*p.b.y)return SOLE;if(p.part==20&&fabsf(l.z+.012f+.4f*l.y)<.012f&&l.y<.6f*p.b.y&&p.b.y<.0405f&&p.b.z>.1f)return STRIPE;if(p.part==21&&l.z<-.0f*p.b.z)return STRIPE;}
-  if(m==SOCK||m==BAND){V ba=p.b-p.a;float t=dot(q-p.a,ba)/dot(ba,ba);if(m==SOCK&&((t>.12f&&t<.24f)||(t>.34f&&t<.46f)))return STRIPE;if(m==BAND&&t>.38f&&t<.62f)return STRIPE;}
+  if(m==BAND&&p.type==4){float y=(loc(p,q).y-p.r1)/p.r2;return fabsf(y)<.30f?STRIPE:BAND;}if(m==SOCK||m==BAND){V ba=p.b-p.a;float t=dot(q-p.a,ba)/dot(ba,ba);if(m==SOCK&&((t>.12f&&t<.24f)||(t>.34f&&t<.46f)))return STRIPE;if(m==BAND&&t>.38f&&t<.62f)return STRIPE;}
   if(m==SHORTS&&p.part==11){V l=q-p.a;float s=dot(l,p.X);if(s>p.r1*.955f)return STRIPE;}
   return m;}
 struct S_{float t;V n;int part,mat,g;float sh;};
@@ -72,28 +72,28 @@ int main(){int W,H,S;float LW,FURD;while(scanf("%d %d %d %f %f",&W,&H,&S,&LW,&FU
     int a2[256];int an=0;for(int i=0;i<n&&an<250;i++)if(len(ps[i].c-p)<ps[i].R+ps[i].k+.16f)a2[an++]=i;float ao=0,sc=1;for(int i=1;i<=4;i++){float hh=.012f+.036f*i;ao+=(hh-min(hh,field(ps,a2,an,p+N*hh)))*sc;sc*=.75f;}ao=cl(1-2.3f*ao);
     int sh[256];int sn=cull(ps,p,key,2,.05f,sh);float sd_=1,st=.03f;for(int i=0;i<22&&st<1.4f;i++){float d=field(ps,sh,sn,p+N*.01f+key*st);sd_=min(sd_,9*d/st);if(sd_<.01f)break;st+=cl(d,.03f,.15f);}sd_=cl(sd_);
     bool hd=ps[q.i].group==13;if(hd){ao=.45f+.55f*ao;sd_=.5f+.5f*sd_;}float l=cl(dot(N,key)*.56f+.44f)*(.52f+.48f*sd_)*(.36f+.64f*ao);o={t,N,ps[q.i].part,paint(ps[q.i],p),q.g,l};}
-  vector<V>c(w*h);vector<float>al(w*h,0.f);
-  for(int i=0;i<w*h;i++){S_&s=gb[i];if(s.mat<0)continue;al[i]=1;V b=COL[s.mat];float l=s.sh;float k=.56f+.30f*ss(.10f,.34f,l)+.17f*ss(.42f,.72f,l);
-    V o=b*k;o.x+=(1-k)*.02f;if(s.mat==NOSE||s.mat==EYE){V Hv=norm(key*.8f-fw);float q=dot(s.n,Hv);if(s.mat==EYE)o=q>.955f?V{1,1,1}:b;else o=mix(b,V{.62f,.58f,.56f},ss(.90f,.985f,q));}if(s.mat==STEEL)o=mix(b*.55f,V{.97f,.98f,.98f},ss(.35f,.75f,l));c[i]=o;}
-  auto dab=[&](float x,float y,float r,V col,float a){int x0=max(0,(int)floorf(x-r)),x1=min(w-1,(int)ceilf(x+r)),y0=max(0,(int)floorf(y-r)),y1=min(h-1,(int)ceilf(y+r));for(int Y=y0;Y<=y1;Y++)for(int X=x0;X<=x1;X++){float d=(X+.5f-x)*(X+.5f-x)+(Y+.5f-y)*(Y+.5f-y);if(d<=r*r){int i=Y*w+X;c[i]=al[i]>0?mix(c[i],col,a):col;al[i]=1;}}};
-  float ppm=f*h/2/len(ta-ro),lw=LW*S; // pixels in a metre
-  // pen strokes, each one fixed to a spot on its solid
   auto isfur=[](int m){return m==FUR||m==CREAM||m==EAR;};auto iscloth=[](int m){return m>=TANK&&m<=BAND||m==STRIPE||m==PAD||m==RUBBER;};
+  float lw=LW*S;vector<V>c(w*h);vector<float>al(w*h,0.f);
+  for(int i=0;i<w*h;i++){S_&s=gb[i];if(s.mat<0)continue;al[i]=1;V b=COL[s.mat];float l=s.sh;float k=.60f+.27f*ss(.10f,.36f,l)+.15f*ss(.42f,.72f,l);
+    V o=b*k;o.x+=(1-k)*.07f;o.y+=(1-k)*.01f;if(s.mat==NOSE||s.mat==EYE){V Hv=norm(key*.8f-fw);float q=dot(s.n,Hv);if(s.mat==EYE){V H2=norm(key*-.75f-fw*1.1f);o=q>.945f?V{1,1,1}:dot(s.n,H2)>.985f?V{.55f,.50f,.47f}:b;}else o=mix(b,V{.62f,.58f,.56f},ss(.90f,.985f,q));}if(iscloth(s.mat)&&s.mat!=RUBBER){float X=i%w,Y=i/w,dk=1-l,sp=lw*3.1f;auto ha=[&](float q,float wd){q=q/sp;q-=floorf(q);return ss(wd+.12f,wd-.02f,fabsf(q-.5f)*2);};float a=0;if(dk>.50f)a=ha(X*.62f+Y*.78f,.10f+.34f*ss(.5f,.95f,dk))*ss(.50f,.60f,dk);if(dk>.70f)a=max(a,ha(X*.80f-Y*.60f,.08f+.30f*ss(.7f,1.f,dk))*ss(.70f,.78f,dk));o=mix(o,INK,a*.72f);}if(s.mat==STEEL)o=mix(b*.55f,V{.97f,.98f,.98f},ss(.35f,.75f,l));c[i]=o;}
+  auto dab=[&](float x,float y,float r,V col,float a){int x0=max(0,(int)floorf(x-r)),x1=min(w-1,(int)ceilf(x+r)),y0=max(0,(int)floorf(y-r)),y1=min(h-1,(int)ceilf(y+r));for(int Y=y0;Y<=y1;Y++)for(int X=x0;X<=x1;X++){float d=(X+.5f-x)*(X+.5f-x)+(Y+.5f-y)*(Y+.5f-y);if(d<=r*r){int i=Y*w+X;c[i]=al[i]>0?mix(c[i],col,a):col;al[i]=1;}}};
+  float ppm=f*h/2/len(ta-ro); // pixels in a metre
+  // pen strokes, each one fixed to a spot on its solid
   for(int pass=0;pass<3;pass++)for(int pi=0;pi<n;pi++){const P&p=ps[pi];if(p.dens<=0)continue;mt19937 rg(pi*977+pass*31+7);auto U=[&]{return(rg()>>8)*(1.f/16777216);};
     float A;V ax;if(p.type==0||p.type==4)A=12.566f*powf((powf(p.b.x*p.b.y,1.6f)+powf(p.b.x*p.b.z,1.6f)+powf(p.b.y*p.b.z,1.6f))/3,.625f);else if(p.type==2)A=8*(p.b.x*p.b.y+p.b.y*p.b.z+p.b.x*p.b.z);else A=3.1416f*(p.r1+p.r2)*(len(p.b-p.a)+p.r1);
-    int N=(int)(A*p.dens*FURD*(pass==0?9000:pass==1?7000:9500));
+    int N=(int)(A*p.dens*FURD*(pass==0?11000:pass==1?9000:21000));
     for(int i=0;i<N;i++){float u1=U(),u2=U(),r1=U(),r2=U(),r3=U(),r4=U();V q,nn;
       if(p.type==0||p.type==4){float y=1-2*u1,r=sqrtf(max(0.f,1-y*y)),an=6.2832f*u2;V e{r*cosf(an),y,r*sinf(an)};if(p.type==4)e.y=cl(e.y,-1,1);q=p.a+p.X*(e.x*p.b.x)+p.Y*(e.y*p.b.y)+p.Z*(e.z*p.b.z);nn=norm(p.X*(e.x/p.b.x)+p.Y*(e.y/p.b.y)+p.Z*(e.z/p.b.z));}
       else if(p.type==2)continue;else{V d=norm(p.b-p.a);V x=norm(p.X-d*dot(p.X,d)),y=cross(d,x);float an=6.2832f*u2;nn=x*cosf(an)+y*sinf(an);float t=u1*1.08f-.04f;q=p.a+(p.b-p.a)*t+nn*(p.r1+(p.r2-p.r1)*t);}
       float vw=dot(nn,norm(ro-q));if(vw<-.12f)continue;float x,y;float t=proj(q,x,y);int X=(int)x,Y=(int)y;if(X<0||Y<0||X>=w||Y>=h)continue;S_*g=&gb[Y*w+X];
-      if(g->mat<0||g->g!=p.group||fabsf(g->t-t)>.045f)continue;bool fur=isfur(g->mat),cloth=iscloth(g->mat);if(!fur&&!cloth)continue;
+      if(g->mat<0||g->g!=p.group||fabsf(g->t-t)>.045f)continue;bool fur=isfur(g->mat),cloth=false;if(!fur&&!cloth)continue;
       V fl=p.group==13?norm(norm(q-(z.H+z.hz*.19f-z.hy*.01f))+z.hy*-.25f):p.fl;if(cloth)fl=norm(rt*.75f-up*.66f);V d=fl-g->n*dot(fl,g->n);d=norm(d);V sd2=cross(g->n,d);float j=(r1-.5f)*(cloth?.10f:p.group==13?.55f:.80f);d=norm(d*cosf(j)+sd2*sinf(j));
-      float dk=1-g->sh,l,wd;V col;float a=1;bool face=p.group==13;float fs=face?.62f:1;
-      if(cloth){if(pass!=2)continue;float need=.46f+.50f*r2;if(dk<need)continue;l=.016f+.018f*r3;wd=.20f;col=INK;a=.75f;}
-      else if(pass==0){l=(.030f+.022f*r3)*fs;wd=.62f;col=COL[g->mat]*(r2<.5f?.80f-.12f*dk:1.0f);if(r2<.5f&&dk<.18f&&r4<.4f)continue;a=.75f;}
-      else if(pass==1){if(dk>.62f)continue;l=(.026f+.020f*r3)*fs;wd=.50f;col=mix(COL[g->mat],V{1,.93f,.78f},.30f+.18f*r2);a=.8f;}
-      else{float edge=1-cl(vw*2.4f);float pr=.10f+.85f*ss(.36f,.95f,dk)+.30f*edge;if(g->mat==CREAM)pr*=.42f;if(face)pr*=.75f;if(r2>pr)continue;l=(.024f+.026f*r3)*fs;wd=.24f+.14f*ss(.5f,.95f,dk);col=INK;}
-      float px=max(l*ppm,(cloth?3.f:5.f)*S*fs),r=wd*lw*.72f;V e=q+d*(px/ppm);float x2,y2;proj(e,x2,y2);float bx=(y2-y)*(r4-.5f)*.35f,by=-(x2-x)*(r4-.5f)*.35f;int K=max(4,(int)(px/max(.6f,r*.7f)));K=min(K,60);
+      float dk=1-g->sh,l,wd;V col;float a=1;bool face=p.group==13;float fs=face?.74f:1;
+      if(cloth){if(pass!=2)continue;float need=.42f+.52f*r2;if(dk<need)continue;l=.012f+.012f*r3;wd=.15f;col=INK;a=.75f;}
+      else if(pass==0){l=(.020f+.016f*r3)*fs;wd=.46f;col=COL[g->mat]*(r2<.5f?.84f-.16f*dk:1.0f);col.x+=.02f;if(r2<.5f&&dk<.22f&&r4<.55f)continue;a=.62f;}
+      else if(pass==1){if(dk>.62f)continue;l=(.018f+.014f*r3)*fs;wd=.36f;col=mix(COL[g->mat],V{1,.93f,.78f},.26f+.18f*r2);a=.7f;}
+      else{float edge=1-cl(vw*2.4f);float pr=.022f+.62f*powf(ss(.34f,1.f,dk),1.35f)+.26f*edge*edge;if(g->mat==CREAM)pr*=.45f;if(face)pr*=.9f;if(r2>pr)continue;l=(.015f+.020f*r3)*fs;wd=.19f+.10f*ss(.5f,.95f,dk);col=dk<.45f?V{.33f,.19f,.09f}:V{.15f,.09f,.06f};}
+      float px=max(l*ppm,(cloth?3.f:4.f)*S*fs),r=wd*lw*.72f;V e=q+d*(px/ppm);float x2,y2;proj(e,x2,y2);float bx=(y2-y)*(r4-.5f)*.35f,by=-(x2-x)*(r4-.5f)*.35f;int K=max(4,(int)(px/max(.6f,r*.7f)));K=min(K,60);
       for(int s=0;s<=K;s++){float v=s/(float)K,iv=1-v;float X1=iv*iv*x+2*iv*v*((x+x2)/2+bx)+v*v*x2,Y1=iv*iv*y+2*iv*v*((y+y2)/2+by)+v*v*y2;int xi=(int)X1,yi=(int)Y1;if(xi<0||yi<0||xi>=w||yi>=h)break;S_&o=gb[yi*w+xi];if(o.mat>=0&&o.t<t-.05f)break;if(o.mat>=0&&o.g!=p.group&&o.t<t+.02f)break;if(o.mat>=0&&o.g==p.group&&isfur(o.mat)!=fur)break;if(o.mat<0&&(pass<2||cloth))break;
         float rr=r*(v<.25f?.55f+1.8f*v:powf(1-(v-.25f)/.75f,.8f))+.18f*S*.5f;dab(X1,Y1,rr,col,a);}}}
   // the drawn outline: heavy around the figure, finer inside
