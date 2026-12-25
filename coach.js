@@ -34,8 +34,10 @@ const suits=d=>{const b=d.kg&&d.cm?bmi(d):22,n=nowIs(d),l=lookIs(d)?.[1],fat=n==
 /* the mascot. Each picture strip has 12 frames, played back and forth */
 const bito=(m='talk',w=146)=>`<span class="me bear" style="width:${w}px;background-image:url(coach/me-${m}.webp)"></span>`;
 const says=(t,m='talk',x='')=>`<section class="blue says"><div class="t" role="status">${t}${x}</div>${bito(m)}</section>`;
-const showMove=x=>/^\d/.test(x.d)?`<div class="draw" role="img" aria-label="${esc(x.n)}, start and end position"><i style="background-image:url(demo/${x.d}.webp)"></i><i style="background-image:url(demo/${x.d}.webp)"></i></div><p class="small" style="padding:0 4px">Drawing by Everkinetic, CC BY-SA 4.0</p>`:x.d?`<div class="mv" style="background-image:url(coach/${x.d}.webp)" role="img" aria-label="Bito showing ${esc(x.n)}"></div>`:'';
-const thumb=d=>d?`<img class="th${/^\d/.test(d)?' ln':''}" src="${/^\d/.test(d)?'demo':'coach'}/t/${d}.webp" alt="" loading="lazy" width="64" height="56">`:'';
+// moves whose picture is not drawn yet
+const SOON='leg-curl leg-extension glute-bridge push-up close-push-up feet-elevated-push-up cable-crossover rear-delt-fly lat-pulldown pull-up seated-cable-row triceps-pushdown crunch hip-raise air-bike plank side-plank superman'.split(' ');
+const showMove=x=>SOON.includes(x.d)?says('My picture for this move is on its way. The steps below tell you everything.'):/^\d/.test(x.d)?`<div class="draw" role="img" aria-label="${esc(x.n)}, start and end position"><i style="background-image:url(demo/${x.d}.webp)"></i><i style="background-image:url(demo/${x.d}.webp)"></i></div><p class="small" style="padding:0 4px">Drawing by Everkinetic, CC BY-SA 4.0</p>`:x.d?`<div class="mv" style="background-image:url(coach/${x.d}.webp)" role="img" aria-label="Bito showing ${esc(x.n)}"></div>`:'';
+const thumb=d=>SOON.includes(d)?thumb('soon'):d?`<img class="th${/^\d/.test(d)?' ln':''}" src="${/^\d/.test(d)?'demo':'coach'}/t/${d}.webp" alt="" loading="lazy" width="64" height="56">`:'';
 const opt=(k,v,t,s,on,many)=>`<button class="item opt" data-a="set" data-k="${k}" data-v="${v}" ${many?'data-many="1"':''} aria-pressed="${on}"><span class="n">${t}${s?`<small>${s}</small>`:''}</span><i class="tick"></i></button>`;
 const person=(sex,k)=>`<img class="person" src="coach/body/${sex}-${k}.webp" alt="" width="206" height="438">`;
 /* the muscles that each side of the map can light up */
@@ -236,7 +238,7 @@ async function askCoach(q){const k=talk.k,id=++talkId,page=trail.at(-1);talk.q=q
  let r;try{const x=await gemini([{text:`${sys}\n\nFacts: ${JSON.stringify(facts)}\n\nEarlier in this chat: ${JSON.stringify(talk.l.slice(-6))}\n\nQuestion: ${q}\n\nAnswer with JSON only: {"answer":""}`}],'answer');const a=String(r=x?.answer||'').trim().slice(0,1200);if(!a)throw Error('empty');if(id!==talkId)return;talk.l.push({q,a});talk.r=[esc(a).replace(/\n+/g,'<br>'),'talk']}catch(e){if(id!==talkId)return;talk.r=[esc(e.stop||'I could not answer that now. Try again in a moment.'),'think',gkey?'':'<button class="sec" style="margin-top:12px" data-a="keypage">Google key</button>']}
  if(trail.at(-1)===page)paint()}
 /* pictures for the workouts are fetched ahead, so they also move in a gym without internet */
-const fetchMoves=()=>{if(work)for(const id of new Set(work.week.flatMap(d=>d.x.map(x=>x.id))))for(const u of[`coach/${id}.webp`,`coach/t/${id}.webp`])fetch(u).catch(()=>{})};
+const fetchMoves=()=>{if(work)for(const id of new Set(work.week.flatMap(d=>d.x.map(x=>x.id))))for(const u of SOON.includes(id)?['coach/t/soon.webp']:[`coach/${id}.webp`,`coach/t/${id}.webp`])fetch(u).catch(()=>{})};
 const stay=f=>{const d=$('#dlg'),y=d.scrollTop;f();d.scrollTop=y};
 const needMe=()=>{if(me)return false;draft(false);go(askPage('sex'));return true};
 const coachActs={setup(){draft(false);trail=[];go(askPage('sex'))},justtrack(){goals={...DEF};write('settings',goals);draw()},coach(){tab='coach';draw();scrollTo(0,0)},
