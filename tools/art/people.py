@@ -23,7 +23,8 @@ TYPES={'men-15':('m','verythin slim slimsoft average soft over belly heavy veryh
 def types():
     for f,(s,names) in TYPES.items():
         if not os.path.exists(f'{SRC}/{f}.png'):print('no',f);continue
-        im=load(f);p=rgba(im,alpha(im));b=[x for x in nd.find_objects(nd.label(np.asarray(p)[...,3]>20)[0]) if x[0].stop-x[0].start>300];names=names.split()
+        im=load(f);l=np.asarray(im.convert('L'));k=156/np.median(l[l>90]) # the same light on every sheet
+        p=rgba(Image.fromarray(np.clip(np.asarray(im)*k,0,255).astype(np.uint8)),alpha(im));b=[x for x in nd.find_objects(nd.label(np.asarray(p)[...,3]>20)[0]) if x[0].stop-x[0].start>300];names=names.split()
         assert len(b)==len(names),len(b)
         b.sort(key=lambda x:x[0].stop);H=max(x[0].stop-x[0].start for x in b)+8;W=round(H*.47)
         for r in range(0,len(b),5):
@@ -66,9 +67,14 @@ MAP={('m','front'):('man',449.5,{
  'hamstrings':[[(1024,528),(1082,526),(1075,570),(1066,620),(1060,680),(1054,690),(1048,640),(1045,620),(1018,678),(1022,650),(1011,600),(1012,565)]],
  'calves':[[(1025,685),(1010,700),(996,745),(1000,780),(1017,795),(1030,775),(1034,770),(1045,795),(1060,770),(1062,740),(1053,695),(1045,690),(1037,710),(1035,700)]]})}
 def poly(size,p):m=Image.new('L',size);ImageDraw.Draw(m).polygon(p,fill=1);return np.asarray(m)>0
-def maps():
+def solid(a,ax):
+    """the crease in the shorts is as dark as the ground, so fill the shorts from side to side"""
+    for y in range(430,526 if ax>800 else 512):
+        x0=int(ax)-110;x=np.where(a[y,x0:x0+220]>.5)[0]+x0;a[y,x[0]:x[-1]+1]=1
+def maps(only=None):
     for (s,side),(f,ax,mus) in MAP.items():
-        im=load(f);a=alpha(im);arr=np.asarray(im).astype(np.float32);l=arr.mean(2);mk=np.zeros(l.shape,int);wide=np.zeros(l.shape,bool);names=list(mus)
+        if only and only!=f'{s}-{side}':continue
+        im=load(f);a=alpha(im);solid(a,ax);arr=np.asarray(im).astype(np.float32);l=arr.mean(2);mk=np.zeros(l.shape,int);wide=np.zeros(l.shape,bool);names=list(mus)
         for i,n in enumerate(names):
             for p in mus[n]:
                 for q in(p,[(2*ax-x,y) for x,y in p]):
@@ -82,5 +88,8 @@ def maps():
             v=np.where(cloth>0,(1-cloth)*(l/176)+cloth*(.62+l/110*.5),l/176);t=np.clip(TIF*np.clip(v,0,1.25)[...,None],0,255);
             save(Image.fromarray(np.dstack([t,m*255]).astype(np.uint8)).crop((x0,y0,x1,y1)),f'{s}-{side}-{n}',80)
 if __name__=='__main__':
-    types()
-    if 'types' not in sys.argv:maps()
+    a=sys.argv[2:]
+    if not a or 'types' in a:types()
+    if not a:maps()
+    for x in a:
+        if x!='types':maps(x) # such as f-back
