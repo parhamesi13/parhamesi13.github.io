@@ -3,23 +3,45 @@
 /* who the person is */
 const ACTS=[[1.2,'Mostly sitting','Little or no exercise'],[1.375,'Lightly active','Exercise 1 to 3 days a week'],[1.55,'Active','Exercise 3 to 5 days a week'],[1.725,'Very active','Hard exercise 6 or 7 days a week'],[1.9,'Physical job','And training on top of it']];
 const AIMS={lose:['Lose fat','About 20% under what you burn',.8,2],slow:['Lose fat slowly','About 10% under what you burn',.9,1.8],keep:['Keep my weight','Eat what you burn',1,1.6],gain:['Build muscle','About 10% over what you burn',1.1,1.8]};
-/* body types: name, drawing (see body.js), and what the coach takes from it. For now: thin, mid, soft or heavy. For the goal: how to train, and the areas it needs */
-const NOW={m:{
- verythin:['Very thin',{sh:.84,ch:.80,wa:.80,hi:.86,ar:.62,th:.72,ca:.78,cut:.25},'thin'],slim:['Slim',{sh:.91,ch:.88,wa:.88,hi:.91,ar:.76,th:.84,ca:.88,cut:.35},'thin'],slimsoft:['Slim with a belly',{sh:.90,ch:.90,wa:1.10,hi:.97,ar:.74,th:.88,ca:.90,cut:.06,fat:.45},'soft'],
- average:['Average',{sh:.95,ch:.95,wa:1.04,hi:.98,ar:.88,th:.95,ca:.95,cut:.18,fat:.12},'mid'],athletic:['Athletic',{sh:1.02,ch:1.01,wa:.98,hi:.98,ar:1,th:1,ca:1,cut:.6},'mid'],muscular:['Muscular',{sh:1.12,ch:1.13,wa:1.04,hi:1.03,ar:1.24,th:1.12,ca:1.08,cut:.85},'mid'],
- solid:['Broad and solid',{sh:1.10,ch:1.15,wa:1.24,hi:1.10,ar:1.20,th:1.13,ca:1.10,cut:.2,fat:.35},'mid'],soft:['Soft',{sh:.99,ch:1.03,wa:1.26,hi:1.11,ar:1.04,th:1.09,ca:1.02,cut:.04,fat:.55},'soft'],belly:['Big belly',{sh:1,ch:1.04,wa:1.74,hi:1.08,ar:1,th:1,ca:1,cut:0,fat:.85},'heavy'],
- heavy:['Heavy',{sh:1.07,ch:1.18,wa:1.78,hi:1.28,ar:1.28,th:1.26,ca:1.14,cut:0,fat:.95},'heavy'],veryheavy:['Very heavy',{sh:1.14,ch:1.30,wa:2.14,hi:1.50,ar:1.52,th:1.46,ca:1.26,cut:0,fat:1.25},'heavy']},
-f:{verythin:['Very thin',{sh:.76,ch:.72,wa:.68,hi:.86,ar:.50,th:.68,ca:.74,cut:.2,bust:.1},'thin'],slim:['Slim',{sh:.79,ch:.77,wa:.74,hi:.94,ar:.60,th:.82,ca:.84,cut:.25,bust:.3},'thin'],straight:['Straight',{sh:.83,ch:.83,wa:.94,hi:.94,ar:.72,th:.90,ca:.90,cut:.14,bust:.3,fat:.1},'mid'],
- hourglass:['Hourglass',{sh:.86,ch:.86,wa:.80,hi:1.12,ar:.76,th:1.06,ca:.96,cut:.1,bust:.9,fat:.1},'mid'],pear:['Pear',{sh:.79,ch:.78,wa:.86,hi:1.24,ar:.74,th:1.22,ca:1.02,cut:.06,bust:.4,fat:.25},'mid'],apple:['Apple',{sh:.90,ch:.95,wa:1.46,hi:1.06,ar:.90,th:.98,ca:.92,cut:.02,bust:.9,fat:.6},'soft'],
- athletic:['Athletic',{sh:.90,ch:.86,wa:.82,hi:1.02,ar:.82,th:1.02,ca:.98,cut:.5,bust:.35},'mid'],muscular:['Muscular',{sh:.99,ch:.93,wa:.86,hi:1.06,ar:1,th:1.12,ca:1.06,cut:.8,bust:.3},'mid'],soft:['Soft',{sh:.85,ch:.90,wa:1.08,hi:1.18,ar:.92,th:1.16,ca:1,cut:.02,bust:.8,fat:.45},'soft'],
- curvy:['Curvy',{sh:.92,ch:.99,wa:1.12,hi:1.36,ar:1.06,th:1.36,ca:1.12,cut:0,bust:1.2,fat:.6},'heavy'],heavy:['Heavy',{sh:.97,ch:1.08,wa:1.60,hi:1.42,ar:1.24,th:1.40,ca:1.16,cut:0,bust:1.2,fat:.95},'heavy'],veryheavy:['Very heavy',{sh:1.04,ch:1.20,wa:1.98,hi:1.66,ar:1.48,th:1.62,ca:1.28,cut:0,bust:1.4,fat:1.25},'heavy']}};
-const LOOK={m:{
- lean:['Lean and light',{sh:.95,ch:.92,wa:.86,hi:.91,ar:.82,th:.88,ca:.94,cut:.7},'fit',['abs']],runner:['Runner',{sh:.91,ch:.88,wa:.84,hi:.90,ar:.72,th:.96,ca:1.06,cut:.65},'fit',['legs','abs']],fit:['Athletic',{sh:1.03,ch:1.02,wa:.95,hi:.97,ar:1.02,th:1.02,ca:1.02,cut:.75},'size',['abs']],
- swimmer:['Swimmer',{sh:1.13,ch:1.08,wa:.93,hi:.94,ar:1.04,th:.96,ca:.98,cut:.75},'size',['back','shoulders']],vshape:['V shape',{sh:1.17,ch:1.12,wa:.93,hi:.95,ar:1.14,th:1.02,ca:1.02,cut:.9},'size',['back','shoulders']],lower:['Strong legs',{sh:1.04,ch:1.03,wa:1,hi:1.10,ar:1.04,th:1.24,ca:1.20,cut:.8},'size',['legs','glutes']],
- classic:['Classic physique',{sh:1.22,ch:1.18,wa:.95,hi:1.02,ar:1.34,th:1.24,ca:1.18,cut:1},'size',['chest','shoulders']],builder:['Bodybuilder',{sh:1.32,ch:1.30,wa:1.08,hi:1.12,ar:1.62,th:1.40,ca:1.30,cut:1.1},'size',['chest','arms']],strong:['Big and strong',{sh:1.22,ch:1.28,wa:1.40,hi:1.22,ar:1.48,th:1.34,ca:1.22,cut:.35,fat:.4},'strong',['legs','back']]},
-f:{lean:['Lean and light',{sh:.81,ch:.78,wa:.72,hi:.93,ar:.62,th:.82,ca:.86,cut:.45,bust:.3},'fit',['abs']],runner:['Runner',{sh:.80,ch:.76,wa:.74,hi:.92,ar:.60,th:.90,ca:.98,cut:.55,bust:.2},'fit',['legs','abs']],fit:['Toned',{sh:.86,ch:.83,wa:.77,hi:1.01,ar:.74,th:.98,ca:.94,cut:.5,bust:.45},'size',['glutes','abs']],
- hourglass:['Fit hourglass',{sh:.92,ch:.87,wa:.76,hi:1.13,ar:.80,th:1.12,ca:1,cut:.45,bust:.8},'size',['glutes','shoulders']],strong:['Strong legs and glutes',{sh:.87,ch:.84,wa:.82,hi:1.24,ar:.80,th:1.28,ca:1.10,cut:.5,bust:.5},'size',['glutes','legs']],vshape:['Athletic shoulders',{sh:1.01,ch:.91,wa:.81,hi:1,ar:.94,th:1.02,ca:1,cut:.7,bust:.3},'size',['shoulders','back']],
- power:['Strong all over',{sh:.98,ch:.97,wa:1.04,hi:1.18,ar:1.06,th:1.24,ca:1.10,cut:.3,bust:.6,fat:.2},'strong',['legs','back']],figure:['Figure',{sh:1.05,ch:.95,wa:.81,hi:1.07,ar:1.06,th:1.16,ca:1.08,cut:.9,bust:.3},'size',['shoulders','glutes']],builder:['Bodybuilder',{sh:1.13,ch:1.03,wa:.88,hi:1.10,ar:1.26,th:1.28,ca:1.18,cut:1.1,bust:.2},'size',['shoulders','glutes']]}};
+/* body types: name, drawing (see body.js), what the coach takes from it as a body now (thin, mid, soft or heavy) and, if it can be a goal, how to train and the areas it needs */
+const BODY={m:{
+ verythin:['Very thin',{sh:.84,ch:.80,wa:.80,hi:.86,ar:.62,th:.72,ca:.78,cut:.25},'thin'],
+ slim:['Slim',{sh:.91,ch:.88,wa:.88,hi:.91,ar:.76,th:.84,ca:.88,cut:.35},'thin','fit',['abs']],
+ average:['Average',{sh:.95,ch:.95,wa:1.04,hi:.98,ar:.88,th:.95,ca:.95,cut:.18,fat:.12},'mid','fit',[]],
+ slimsoft:['Slim with a belly',{sh:.90,ch:.90,wa:1.10,hi:.97,ar:.74,th:.88,ca:.90,cut:.06,fat:.45},'soft'],
+ soft:['Soft',{sh:.99,ch:1.03,wa:1.26,hi:1.11,ar:1.04,th:1.09,ca:1.02,cut:.04,fat:.55},'soft'],
+ over:['Overweight',{sh:1.03,ch:1.10,wa:1.50,hi:1.17,ar:1.14,th:1.16,ca:1.07,cut:0,fat:.75},'heavy'],
+ belly:['Big belly',{sh:1,ch:1.04,wa:1.74,hi:1.08,ar:1,th:1,ca:1,cut:0,fat:.85},'heavy'],
+ heavy:['Heavy',{sh:1.07,ch:1.18,wa:1.78,hi:1.28,ar:1.28,th:1.26,ca:1.14,cut:0,fat:.95},'heavy'],
+ veryheavy:['Very heavy',{sh:1.14,ch:1.30,wa:2.14,hi:1.50,ar:1.52,th:1.46,ca:1.26,cut:0,fat:1.25},'heavy'],
+ runner:['Runner',{sh:.91,ch:.88,wa:.84,hi:.90,ar:.72,th:.96,ca:1.06,cut:.65},'mid','fit',['legs','abs']],
+ swimmer:['Swimmer',{sh:1.13,ch:1.08,wa:.93,hi:.94,ar:1.04,th:.96,ca:.98,cut:.75},'mid','size',['back','shoulders']],
+ athletic:['Athletic',{sh:1.03,ch:1.02,wa:.95,hi:.97,ar:1.02,th:1.02,ca:1.02,cut:.75},'mid','size',['abs']],
+ classic:['Classic physique',{sh:1.22,ch:1.18,wa:.95,hi:1.02,ar:1.34,th:1.24,ca:1.18,cut:1},'mid','size',['chest','shoulders']],
+ solid:['Broad and strong',{sh:1.22,ch:1.28,wa:1.40,hi:1.22,ar:1.48,th:1.34,ca:1.22,cut:.35,fat:.4},'mid','strong',['legs','back']],
+ builder:['Very muscular',{sh:1.32,ch:1.30,wa:1.08,hi:1.12,ar:1.62,th:1.40,ca:1.30,cut:1.1},'mid','size',['chest','arms']]},
+f:{
+ verythin:['Very thin',{sh:.76,ch:.72,wa:.68,hi:.86,ar:.50,th:.68,ca:.74,cut:.2,bust:.1},'thin'],
+ slim:['Slim',{sh:.79,ch:.77,wa:.74,hi:.94,ar:.60,th:.82,ca:.84,cut:.25,bust:.3},'thin','fit',['abs']],
+ average:['Average',{sh:.84,ch:.85,wa:.94,hi:1.05,ar:.80,th:1.04,ca:.95,cut:.08,bust:.6,fat:.25},'mid','fit',[]],
+ straight:['Straight',{sh:.83,ch:.83,wa:.94,hi:.94,ar:.72,th:.90,ca:.90,cut:.14,bust:.3,fat:.1},'mid'],
+ hourglass:['Hourglass',{sh:.86,ch:.86,wa:.80,hi:1.12,ar:.76,th:1.06,ca:.96,cut:.1,bust:.9,fat:.1},'mid'],
+ pear:['Pear',{sh:.79,ch:.78,wa:.86,hi:1.24,ar:.74,th:1.22,ca:1.02,cut:.06,bust:.4,fat:.25},'mid'],
+ apple:['Apple',{sh:.90,ch:.95,wa:1.46,hi:1.06,ar:.90,th:.98,ca:.92,cut:.02,bust:.9,fat:.6},'soft'],
+ curvy:['Curvy',{sh:.92,ch:.99,wa:1.12,hi:1.36,ar:1.06,th:1.36,ca:1.12,cut:0,bust:1.2,fat:.6},'heavy'],
+ veryheavy:['Very heavy',{sh:1.04,ch:1.20,wa:1.98,hi:1.66,ar:1.48,th:1.62,ca:1.28,cut:0,bust:1.4,fat:1.25},'heavy'],
+ runner:['Runner',{sh:.80,ch:.76,wa:.74,hi:.92,ar:.60,th:.90,ca:.98,cut:.55,bust:.2},'mid','fit',['legs','abs']],
+ athletic:['Toned',{sh:.86,ch:.83,wa:.77,hi:1.01,ar:.74,th:.98,ca:.94,cut:.5,bust:.45},'mid','size',['glutes','abs']],
+ fithour:['Fit hourglass',{sh:.92,ch:.87,wa:.76,hi:1.13,ar:.80,th:1.12,ca:1,cut:.45,bust:.8},'mid','size',['glutes','shoulders']],
+ strong:['Strong legs and glutes',{sh:.87,ch:.84,wa:.82,hi:1.24,ar:.80,th:1.28,ca:1.10,cut:.5,bust:.5},'mid','size',['glutes','legs']],
+ power:['Strong all over',{sh:.98,ch:.97,wa:1.04,hi:1.18,ar:1.06,th:1.24,ca:1.10,cut:.3,bust:.6,fat:.2},'mid','strong',['legs','back']],
+ builder:['Bodybuilder',{sh:1.13,ch:1.03,wa:.88,hi:1.10,ar:1.26,th:1.28,ca:1.18,cut:1.1,bust:.2},'mid','size',['shoulders','glutes']]}};
+/* now shows all of them, the goal only the ones to train towards */
+const pickBody=f=>Object.fromEntries(Object.entries(BODY).map(([s,l])=>[s,Object.fromEntries(Object.entries(l).flatMap(([k,x])=>f(x)?[[k,f(x)]]:[]))]));
+const NOW=pickBody(([t,b,n])=>[t,b,n]),LOOK=pickBody(([t,b,,how,areas])=>how&&[t,b,how,areas]);
+/* types that older versions saved, and the closest one today */
+const OLD={m:{now:{muscular:'classic'},look:{lean:'slim',fit:'athletic',vshape:'swimmer',lower:'athletic',strong:'solid'}},f:{now:{muscular:'power',soft:'curvy',heavy:'curvy'},look:{lean:'slim',fit:'athletic',hourglass:'fithour',vshape:'athletic',figure:'fithour'}}};
+const freshMe=m=>{const o=m&&has(OLD,m.sex)&&OLD[m.sex];return o?{...m,now:has(o.now,m.now)?o.now[m.now]:m.now,look:has(o.look,m.look)?o.look[m.look]:m.look}:m};
 const nowIs=p=>NOW[p.sex]?.[p.now]?.[2],lookIs=p=>LOOK[p.sex]?.[p.look];
 const AREAS={chest:'Chest',back:'Back',shoulders:'Shoulders',arms:'Arms',glutes:'Glutes',legs:'Legs',abs:'Abs'};
 const FLOOR={m:1500,f:1200};
@@ -240,7 +262,7 @@ const stay=f=>{const d=$('#dlg'),y=d.scrollTop;f();d.scrollTop=y};
 const needMe=()=>{if(me)return false;draft(false);go(askPage('sex'));return true};
 const coachActs={setup(){draft(false);trail=[];go(askPage('sex'))},justtrack(){goals={...DEF};write('settings',goals);draw()},coach(){tab='coach';draw();scrollTo(0,0)},
  set(b){const{k,v,many}=b.dataset;if(many){const on=b.getAttribute('aria-pressed')!=='true';if(k==='areas'&&on&&su.areas.length>=3)return say('Up to 3, so I can really focus on them');b.setAttribute('aria-pressed',on);su[k]=on?[...su[k],v]:su[k].filter(x=>x!==v);return}su[k]=v;if(k==='sex'){if(!has(LOOK[v],su.look))su.look='';if(!has(NOW[v],su.now))su.now=''}for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b)},
- answer(b){const k=b.dataset.k,w=wrong(k);if(w)return say(w);if(su.one){if(k==='sex'){su.look||='fit';su.now||='average'}saveMe();back();toast(work&&['look','areas','aim','sex'].includes(k)?'Saved. Make your workout plan again to use it':'Saved');return}const n=STEPS[STEPS.indexOf(k)+1];if(n)return go(askPage(n));saveMe();trail=[];go(resultPage)},
+ answer(b){const k=b.dataset.k,w=wrong(k);if(w)return say(w);if(su.one){if(k==='sex'){su.look||='athletic';su.now||='average'}saveMe();back();toast(work&&['look','areas','aim','sex'].includes(k)?'Saved. Make your workout plan again to use it':'Saved');return}const n=STEPS[STEPS.indexOf(k)+1];if(n)return go(askPage(n));saveMe();trail=[];go(resultPage)},
  change(b){draft(true);go(askPage(b.dataset.k))},me(){if(!needMe())go(mePage)},choose(){go(choosePage)},
  usegoals(b){const old=goals,t=targets(me),put=g=>{goals=g;g?write('settings',g):tx('readwrite',s=>s.delete('settings')).catch(()=>{});draw();if(trail.at(-1)===mePage)stay(mePage)};put({...goal(),kcal:t.kcal,p:t.p,c:t.c,f:t.f});if(!b.dataset.stay)go(choosePage);toast('Daily goals saved',old?()=>put(old):null)},
  setkcal(b){const old=goals,g=goal(),to=+b.dataset.v,put=x=>{goals=x;write('settings',x);draw()};put({...g,kcal:to,c:Math.max(0,Math.round(g.c+(to-g.kcal)/4))});talk.r=[`Done. Your goal is ${n0(to)} calories now. Ask me again in 2 weeks.`,'cheer'];paint();toast('Calories changed',()=>put(old||{...DEF}))},
