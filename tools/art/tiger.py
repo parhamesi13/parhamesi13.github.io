@@ -85,7 +85,8 @@ SHEETS={'exercise-1':['barbell-squat','dumbbell-curl','dumbbell-shoulder-press']
  'sheet-11':['triceps-pushdown','cable-crossover','leg-extension'],
  'sheet-12':['leg-curl','glute-bridge','hip-raise'],
  'sheet-13':['crunch',None,'superman'],
- 'sheet-14':['plank','side-plank']} # None: that picture is not used
+ 'sheet-14':['plank','side-plank'],
+ 'sheet-15':['rear-delt-fly','air-bike']} # None: that picture is not used
 STRIP={'sheet-1':[(1224,228),(712,740)],'sheet-4':[(721,218),(216,725)],
  'sheet-9':[(271,295),(734,301),(1287,272),(1280,768),(277,778)],
  'sheet-12':[(256,267),(256,745)],'sheet-14':[(416,310),(428,765)]}
