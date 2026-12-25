@@ -78,7 +78,8 @@ SHEETS={'exercise-1':['barbell-squat','dumbbell-curl','dumbbell-shoulder-press']
  'sheet-4':['dumbbell-deadlift','one-arm-row',None],
  'sheet-5':['barbell-calf-raise','dumbbell-calf-raise','bodyweight-calf-raise'],
  'sheet-6':['overhead-press','barbell-curl','hammer-curl'],
- 'sheet-7':['lateral-raise','overhead-triceps-extension','bench-dip']} # None: that picture is not used
+ 'sheet-7':['lateral-raise','overhead-triceps-extension','bench-dip'],
+ 'sheet-8':['bench-press','dumbbell-bench-press','incline-dumbbell-press']} # None: that picture is not used
 STRIP={'sheet-1':[(1224,228),(712,740)],'sheet-4':[(721,218),(216,725)]}
 RUB={'sheet-7':[[(678.5,656),(682.5,664),(688,673.5),(695.6,681.3),(697,687.5),(698,693),(690,697),(660,697),(660,652)]]} # a second half of the dumbbell behind the arm
 DROP={'bench-dip':32} # the end picture sits this much lower, so the bench stays in place
