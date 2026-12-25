@@ -3,46 +3,22 @@
 /* who the person is */
 const ACTS=[[1.2,'Mostly sitting','Little or no exercise'],[1.375,'Lightly active','Exercise 1 to 3 days a week'],[1.55,'Active','Exercise 3 to 5 days a week'],[1.725,'Very active','Hard exercise 6 or 7 days a week'],[1.9,'Physical job','And training on top of it']];
 const AIMS={lose:['Lose fat','About 20% under what you burn',.8,2],slow:['Lose fat slowly','About 10% under what you burn',.9,1.8],keep:['Keep my weight','Eat what you burn',1,1.6],gain:['Build muscle','About 10% over what you burn',1.1,1.8]};
-/* body types: name, drawing (see body.js), what the coach takes from it as a body now (thin, mid, soft or heavy) and, if it can be a goal, how to train and the areas it needs */
+/* body types: name, what the coach takes from it as a body now (thin, mid, soft or heavy) and, if it can be a goal, how to train and the areas it needs */
 const BODY={m:{
- verythin:['Very thin',{sh:.84,ch:.80,wa:.80,hi:.86,ar:.62,th:.72,ca:.78,cut:.25},'thin'],
- slim:['Slim',{sh:.91,ch:.88,wa:.88,hi:.91,ar:.76,th:.84,ca:.88,cut:.35},'thin','fit',['abs']],
- average:['Average',{sh:.95,ch:.95,wa:1.04,hi:.98,ar:.88,th:.95,ca:.95,cut:.18,fat:.12},'mid','fit',[]],
- slimsoft:['Slim with a belly',{sh:.90,ch:.90,wa:1.10,hi:.97,ar:.74,th:.88,ca:.90,cut:.06,fat:.45},'soft'],
- soft:['Soft',{sh:.99,ch:1.03,wa:1.26,hi:1.11,ar:1.04,th:1.09,ca:1.02,cut:.04,fat:.55},'soft'],
- over:['Overweight',{sh:1.03,ch:1.10,wa:1.50,hi:1.17,ar:1.14,th:1.16,ca:1.07,cut:0,fat:.75},'heavy'],
- belly:['Big belly',{sh:1,ch:1.04,wa:1.74,hi:1.08,ar:1,th:1,ca:1,cut:0,fat:.85},'heavy'],
- heavy:['Heavy',{sh:1.07,ch:1.18,wa:1.78,hi:1.28,ar:1.28,th:1.26,ca:1.14,cut:0,fat:.95},'heavy'],
- veryheavy:['Very heavy',{sh:1.14,ch:1.30,wa:2.14,hi:1.50,ar:1.52,th:1.46,ca:1.26,cut:0,fat:1.25},'heavy'],
- runner:['Runner',{sh:.91,ch:.88,wa:.84,hi:.90,ar:.72,th:.96,ca:1.06,cut:.65},'mid','fit',['legs','abs']],
- swimmer:['Swimmer',{sh:1.13,ch:1.08,wa:.93,hi:.94,ar:1.04,th:.96,ca:.98,cut:.75},'mid','size',['back','shoulders']],
- athletic:['Athletic',{sh:1.03,ch:1.02,wa:.95,hi:.97,ar:1.02,th:1.02,ca:1.02,cut:.75},'mid','size',['abs']],
- classic:['Classic physique',{sh:1.22,ch:1.18,wa:.95,hi:1.02,ar:1.34,th:1.24,ca:1.18,cut:1},'mid','size',['chest','shoulders']],
- solid:['Broad and strong',{sh:1.22,ch:1.28,wa:1.40,hi:1.22,ar:1.48,th:1.34,ca:1.22,cut:.35,fat:.4},'mid','strong',['legs','back']],
- builder:['Very muscular',{sh:1.32,ch:1.30,wa:1.08,hi:1.12,ar:1.62,th:1.40,ca:1.30,cut:1.1},'mid','size',['chest','arms']]},
+ verythin:['Very thin','thin'],slim:['Slim','thin','fit',['abs']],slimsoft:['Slim with a belly','soft'],average:['Average','mid','fit',[]],soft:['Soft','soft'],
+ over:['Overweight','heavy'],belly:['Big belly','heavy'],heavy:['Heavy','heavy'],veryheavy:['Very heavy','heavy'],solid:['Broad and strong','mid','strong',['legs','back']],
+ runner:['Runner','mid','fit',['legs','abs']],swimmer:['Swimmer','mid','size',['back','shoulders']],athletic:['Athletic','mid','size',['abs']],classic:['Classic physique','mid','size',['chest','shoulders']],builder:['Bodybuilder','mid','size',['chest','arms']]},
 f:{
- verythin:['Very thin',{sh:.76,ch:.72,wa:.68,hi:.86,ar:.50,th:.68,ca:.74,cut:.2,bust:.1},'thin'],
- slim:['Slim',{sh:.79,ch:.77,wa:.74,hi:.94,ar:.60,th:.82,ca:.84,cut:.25,bust:.3},'thin','fit',['abs']],
- average:['Average',{sh:.84,ch:.85,wa:.94,hi:1.05,ar:.80,th:1.04,ca:.95,cut:.08,bust:.6,fat:.25},'mid','fit',[]],
- straight:['Straight',{sh:.83,ch:.83,wa:.94,hi:.94,ar:.72,th:.90,ca:.90,cut:.14,bust:.3,fat:.1},'mid'],
- hourglass:['Hourglass',{sh:.86,ch:.86,wa:.80,hi:1.12,ar:.76,th:1.06,ca:.96,cut:.1,bust:.9,fat:.1},'mid'],
- pear:['Pear',{sh:.79,ch:.78,wa:.86,hi:1.24,ar:.74,th:1.22,ca:1.02,cut:.06,bust:.4,fat:.25},'mid'],
- apple:['Apple',{sh:.90,ch:.95,wa:1.46,hi:1.06,ar:.90,th:.98,ca:.92,cut:.02,bust:.9,fat:.6},'soft'],
- curvy:['Curvy',{sh:.92,ch:.99,wa:1.12,hi:1.36,ar:1.06,th:1.36,ca:1.12,cut:0,bust:1.2,fat:.6},'heavy'],
- veryheavy:['Very heavy',{sh:1.04,ch:1.20,wa:1.98,hi:1.66,ar:1.48,th:1.62,ca:1.28,cut:0,bust:1.4,fat:1.25},'heavy'],
- runner:['Runner',{sh:.80,ch:.76,wa:.74,hi:.92,ar:.60,th:.90,ca:.98,cut:.55,bust:.2},'mid','fit',['legs','abs']],
- athletic:['Toned',{sh:.86,ch:.83,wa:.77,hi:1.01,ar:.74,th:.98,ca:.94,cut:.5,bust:.45},'mid','size',['glutes','abs']],
- fithour:['Fit hourglass',{sh:.92,ch:.87,wa:.76,hi:1.13,ar:.80,th:1.12,ca:1,cut:.45,bust:.8},'mid','size',['glutes','shoulders']],
- strong:['Strong legs and glutes',{sh:.87,ch:.84,wa:.82,hi:1.24,ar:.80,th:1.28,ca:1.10,cut:.5,bust:.5},'mid','size',['glutes','legs']],
- power:['Strong all over',{sh:.98,ch:.97,wa:1.04,hi:1.18,ar:1.06,th:1.24,ca:1.10,cut:.3,bust:.6,fat:.2},'mid','strong',['legs','back']],
- builder:['Bodybuilder',{sh:1.13,ch:1.03,wa:.88,hi:1.10,ar:1.26,th:1.28,ca:1.18,cut:1.1,bust:.2},'mid','size',['shoulders','glutes']]}};
+ verythin:['Very thin','thin'],slim:['Slim','thin','fit',['abs']],straight:['Straight','mid'],average:['Average','mid','fit',[]],hourglass:['Hourglass','mid','size',['glutes','shoulders']],
+ pear:['Pear','mid'],apple:['Apple','soft'],curvy:['Curvy','heavy'],heavy:['Heavy','heavy'],veryheavy:['Very heavy','heavy'],
+ runner:['Runner','mid','fit',['legs','abs']],athletic:['Toned','mid','size',['glutes','abs']],strong:['Strong legs and glutes','mid','size',['glutes','legs']],power:['Strong all over','mid','strong',['legs','back']],builder:['Bodybuilder','mid','size',['shoulders','glutes']]}};
 /* now shows all of them, the goal only the ones to train towards */
 const pickBody=f=>Object.fromEntries(Object.entries(BODY).map(([s,l])=>[s,Object.fromEntries(Object.entries(l).flatMap(([k,x])=>f(x)?[[k,f(x)]]:[]))]));
-const NOW=pickBody(([t,b,n])=>[t,b,n]),LOOK=pickBody(([t,b,,how,areas])=>how&&[t,b,how,areas]);
+const NOW=pickBody(([t,n])=>[t,n]),LOOK=pickBody(([t,,how,areas])=>how&&[t,how,areas]);
 /* types that older versions saved, and the closest one today */
-const OLD={m:{now:{muscular:'classic'},look:{lean:'slim',fit:'athletic',vshape:'swimmer',lower:'athletic',strong:'solid'}},f:{now:{muscular:'power',soft:'curvy',heavy:'curvy'},look:{lean:'slim',fit:'athletic',hourglass:'fithour',vshape:'athletic',figure:'fithour'}}};
+const OLD={m:{now:{muscular:'classic'},look:{lean:'slim',fit:'athletic',vshape:'swimmer',lower:'athletic',strong:'solid'}},f:{now:{muscular:'power',soft:'curvy'},look:{lean:'slim',fit:'athletic',vshape:'athletic',figure:'athletic'}}};
 const freshMe=m=>{const o=m&&has(OLD,m.sex)&&OLD[m.sex];return o?{...m,now:has(o.now,m.now)?o.now[m.now]:m.now,look:has(o.look,m.look)?o.look[m.look]:m.look}:m};
-const nowIs=p=>NOW[p.sex]?.[p.now]?.[2],lookIs=p=>LOOK[p.sex]?.[p.look];
+const nowIs=p=>NOW[p.sex]?.[p.now]?.[1],lookIs=p=>LOOK[p.sex]?.[p.look];
 const AREAS={chest:'Chest',back:'Back',shoulders:'Shoulders',arms:'Arms',glutes:'Glutes',legs:'Legs',abs:'Abs'};
 const FLOOR={m:1500,f:1200};
 let me=null,su=null,plan=null,work=null,dm='Breakfast',wi=0,short=false,xone=null,bk=null,talk={},talkId=0;
@@ -53,16 +29,19 @@ const bmi=m=>m.kg/(m.cm/100)**2;
 function targets(p){const rest=10*p.kg+6.25*p.cm-5*p.age+(p.sex==='m'?5:-161),burn=rest*p.act,[,,k,pr]=AIMS[p.aim],want=burn*k,least=k<1?Math.min(burn,FLOOR[p.sex]):0,kcal=Math.round(Math.max(want,least)/10)*10;
  /* above a BMI of 25 protein follows the weight at 25, so it does not grow with body fat */
  const ref=Math.min(p.kg,25*(p.cm/100)**2),pg=Math.round(Math.min(ref*pr,kcal*.35/4)),f=Math.round(Math.max(kcal*.28/9,ref*.6)),c=Math.max(0,Math.round((kcal-pg*4-f*9)/4));return{rest:Math.round(rest),burn:Math.round(burn),kcal,p:pg,c,f,floor:want<least}}
-const suits=d=>{const b=d.kg&&d.cm?bmi(d):22,n=nowIs(d),l=lookIs(d)?.[2],fat=n==='soft'||n==='heavy';if(b<18.5)return l==='fit'?'keep':'gain';if(fat)return b>=25?'lose':'slow';if(l==='fit')return'keep';if(n==='thin'||b<27&&(d.look==='builder'||d.look==='classic'||l==='strong'))return'gain';return'keep'};
+const suits=d=>{const b=d.kg&&d.cm?bmi(d):22,n=nowIs(d),l=lookIs(d)?.[1],fat=n==='soft'||n==='heavy';if(b<18.5)return l==='fit'?'keep':'gain';if(fat)return b>=25?'lose':'slow';if(l==='fit')return'keep';if(n==='thin'||b<27&&(d.look==='builder'||d.look==='classic'||l==='strong'))return'gain';return'keep'};
 
 /* the mascot. Each picture strip has 12 frames, played back and forth */
-const bito=(m='talk',w=172)=>`<span class="me bear" style="width:${w}px;background-image:url(coach/me-${m}.webp)"></span>`;
+const bito=(m='talk',w=146)=>`<span class="me bear" style="width:${w}px;background-image:url(coach/me-${m}.webp)"></span>`;
 const says=(t,m='talk',x='')=>`<section class="blue says"><div class="t" role="status">${t}${x}</div>${bito(m)}</section>`;
 const showMove=x=>/^\d/.test(x.d)?`<div class="draw" role="img" aria-label="${esc(x.n)}, start and end position"><i style="background-image:url(demo/${x.d}.webp)"></i><i style="background-image:url(demo/${x.d}.webp)"></i></div><p class="small" style="padding:0 4px">Drawing by Everkinetic, CC BY-SA 4.0</p>`:x.d?`<div class="mv" style="background-image:url(coach/${x.d}.webp)" role="img" aria-label="Bito showing ${esc(x.n)}"></div>`:'';
 const thumb=d=>d?`<img class="th${/^\d/.test(d)?' ln':''}" src="${/^\d/.test(d)?'demo':'coach'}/t/${d}.webp" alt="" loading="lazy" width="64" height="56">`:'';
 const opt=(k,v,t,s,on,many)=>`<button class="item opt" data-a="set" data-k="${k}" data-v="${v}" ${many?'data-many="1"':''} aria-pressed="${on}"><span class="n">${t}${s?`<small>${s}</small>`:''}</span><i class="tick"></i></button>`;
-const pics=(k,l,sex,v)=>`<div class="pics">${Object.entries(l).map(([a,[t,b]])=>`<button data-a="set" data-k="${k}" data-v="${a}" aria-pressed="${v===a}">${figure(sex,b)}${t}</button>`).join('')}</div>`;
-const vs=(sex,a,b)=>`<section class="g vs">${[['Now',NOW[sex][a]],['Goal',LOOK[sex][b]]].map(([w,x])=>`<div>${figure(sex,x[1])}<span class="small">${w}</span><span>${x[0]}</span></div>`).join('')}</section>`;
+const person=(sex,k)=>`<img class="person" src="coach/body/${sex}-${k}.webp" alt="" width="206" height="438">`;
+/* the muscles that each side of the map can light up */
+const SEEN={front:['shoulders','chest','biceps','forearms','abs','back','quads','calves'],back:['back','shoulders','triceps','forearms','glutes','hamstrings','calves']};
+const pics=(k,l,sex,v)=>`<div class="pics">${Object.entries(l).map(([a,[t]])=>`<button data-a="set" data-k="${k}" data-v="${a}" aria-pressed="${v===a}">${person(sex,a)}${t}</button>`).join('')}</div>`;
+const vs=(sex,a,b)=>`<section class="g vs">${[['Now',a],['Goal',b]].map(([w,k])=>`<div>${person(sex,k)}<span class="small">${w}</span><span>${BODY[sex][k][0]}</span></div>`).join('')}</section>`;
 
 /* setup, one question at a time */
 const STEPS=['sex','size','now','look','areas','act','aim'];
@@ -88,7 +67,7 @@ function choosePage(){$('#sheet').innerHTML=head('What next?')+says('Your number
 function mePage(){if(!me){draft(false);return introPage()}const t=targets(me),g=goal(),r=(k,a,b)=>`<button class="item" data-a="change" data-k="${k}"><span class="n">${a}<small>${esc(b)}</small></span><span class="small" style="display:flex">${ic('r')}</span></button>`;
  $('#sheet').innerHTML=head('My details')+`${vs(me.sex,me.now,me.look)}<section class="g" style="padding:0 20px">${r('sex','Male or female',me.sex==='m'?'Male':'Female')}${r('size','Age, height and weight',`${me.age} years, ${me.cm} cm, ${me.kg} kg`)}${r('now','My body now',NOW[me.sex][me.now][0])}${r('look','The look I want',LOOK[me.sex][me.look][0])}${r('areas','Areas to work on',me.areas.map(a=>AREAS[a]).join(', ')||'Even')}${r('act','Activity',ACTS.find(a=>a[0]===me.act)[1])}${r('aim','Goal',AIMS[me.aim][0])}</section><section class="g pad" style="display:grid;gap:12px"><h2>${n0(t.kcal)} calories a day</h2><p class="soft">${how(t)}</p>${g.kcal===t.kcal&&g.p===t.p?'<p class="small">These are your daily goals</p>':`<p class="small">Your daily goal is ${n0(g.kcal)} calories now</p><button class="sec" data-a="usegoals" data-stay="1">Use ${n0(t.kcal)} calories</button>`}</section><button class="sec" data-a="scanbody">Scan my body</button>`}
 function introPage(){$('#sheet').innerHTML=head('Your coach')+says('Hi, I am Bito. Tell me about you and I will make your diet and workouts. It takes a minute.','hi')+`<button class="pri" data-a="setup">Start</button>`}
-const welcome=()=>`<section class="blue welcome"><header><span class="word">Bitewise</span><h1>Eat well. Train hard. I will show you how.</h1></header>${bito('hi',400)}<div class="end"><p class="soft" style="padding-bottom:8px">I am Bito, your coach. Answer a few questions and I will make your diet and your workouts.</p><button class="pri" data-a="setup">Start</button><button class="sec" data-a="justtrack">I only want to track my food</button><button class="lnk0" data-a="restore">Open a backup</button><p class="small" style="text-align:center">What you enter stays on your phone, unless you use Google AI.</p></div></section>`;
+const welcome=()=>`<section class="blue welcome"><header><span class="word">Bitewise</span><h1>Eat well. Train hard. I will show you how.</h1></header>${bito('hi',300)}<div class="end"><p class="soft" style="padding-bottom:8px">I am Bito, your coach. Answer a few questions and I will make your diet and your workouts.</p><button class="pri" data-a="setup">Start</button><button class="sec" data-a="justtrack">I only want to track my food</button><button class="lnk0" data-a="restore">Open a backup</button><p class="small" style="text-align:center">What you enter stays on your phone, unless you use Google AI.</p></div></section>`;
 
 /* body scan with the person's own Google key, only after they have read where the photo goes */
 let seen=null;
@@ -179,7 +158,7 @@ const KIND={squat:[['barbell-squat','dumbbell-squat'],['dumbbell-squat'],['bodyw
 const SPLIT={2:[['Full body A','squat press row over abs bi'],['Full body B','hinge lunge incline down tri core']],3:[['Full body A','squat press row side abs'],['Full body B','hinge over down lunge core'],['Full body C','squat incline row hams bi tri']],4:[['Upper body A','press row over down bi tri'],['Lower body A','squat hinge quads calf abs'],['Upper body B','incline down side rear bi tri'],['Lower body B','hinge lunge hams calf core']],5:[['Push','press over incline side tri'],['Pull','down row rear bi abs'],['Legs','squat hinge quads calf core'],['Upper body','incline row side bi tri'],['Legs and glutes','hinge lunge hams glute abs']]};
 const EXTRA={chest:['fly','incline'],back:['row','down'],shoulders:['side','rear'],arms:['bi','tri'],glutes:['glute','lunge'],legs:['quads','squat'],abs:['abs','core']};
 const BIG=['squat','hinge','press','over','row','down','incline','lunge'],PLACE={gym:'Gym',db:'Dumbbells',body:'No equipment'},LEVEL={new:'New',some:'Some months',long:'Years'},HOLD=['plank','side-plank'];
-function makeWork(o){const pi=['gym','db','body'].indexOf(o.place),used={},areas=me.areas.length?me.areas:lookIs(me)[3],style=lookIs(me)[2],goalT=style==='strong'?style:AIMS[me.aim][2]<1?'fit':style,ns={new:2,some:3,long:4}[o.level];
+function makeWork(o){const pi=['gym','db','body'].indexOf(o.place),used={},areas=me.areas.length?me.areas:lookIs(me)[2],style=lookIs(me)[1],goalT=style==='strong'?style:AIMS[me.aim][2]<1?'fit':style,ns={new:2,some:3,long:4}[o.level];
  /* without equipment upper body and pull days would be too thin, so 4 and 5 days become full body days */
  const split=o.place==='body'&&o.days>3?[...SPLIT[3],...SPLIT[3]].slice(0,o.days).map(([,l],i)=>['Full body '+'ABCDE'[i],l]):SPLIT[o.days];
  const week=split.map(([n,l],di)=>{const ks=l.split(' '),x=[],cap=o.level==='new'?6:7,add=(k,star)=>{const c=KIND[k][pi].filter(i=>!x.some(y=>y.id===i));if(!c.length||x.length>=cap)return;const id=c.sort((a,b)=>(used[a]||0)-(used[b]||0))[0];used[id]=(used[id]||0)+1;const big=BIG.includes(k),hold=HOLD.includes(id),body=MV[id][2]==='body weight',[lo,hi]=hold?[20,40]:body||['calf','abs','glute'].includes(k)?[10,20]:big?(goalT==='strong'?[5,8]:goalT==='fit'?[10,15]:[8,12]):[10,15];
@@ -192,7 +171,7 @@ const MAIN={pectorals:'chest',delts:'shoulders',lats:'back','upper back':'back',
 const setsPer=l=>{const o={};for(const x of l){const[,,,t,h]=MV[x.id],main=muscle(t);o[main]=(o[main]||0)+x.s;for(const k of new Set(h.map(muscle)))if(k&&k!==main)o[k]=(o[k]||0)+x.s/2}return o};
 const addUp=l=>l.reduce((o,m)=>{for(const k in m)o[k]=(o[k]||0)+m[k];return o},{});
 function muscleCard(){if(!work||!me)return'';const w=work.done.filter(d=>d.d>shift(key(),-7)&&d.m),m=addUp(w.length?w.map(d=>d.m):work.week.map(d=>setsPer(d.x))),l=Object.entries(m).sort((a,b)=>b[1]-a[1]),mx=l[0]?.[1]||1,num1=n=>n%1?n.toFixed(1):n;
- return`<section class="g pad"><div class="row"><h2>${w.length?'Muscles trained':'Muscles in your plan'}</h2><span class="small">${w.length?'Last 7 days':'Sets a week'}</span></div><div class="map" role="img" aria-label="${l.map(([k,n])=>`${MUSCLES[k]} ${num1(n)} sets`).join(', ')}">${[0,1].map(back=>figure(me.sex,{},{back,tone:k=>m[k]?.25+.75*m[k]/mx:0})).join('')}</div><div class="sets">${l.map(([k,n])=>`<div class="row"><span>${MUSCLES[k]}</span><span class="soft">${num1(n)}</span></div>`).join('')}</div><p class="small" style="margin-top:12px">${w.length?'Brighter means more sets. Helping muscles count as half a set.':'Tap I did this workout when you finish one, and this shows what you really trained.'}</p></section>`}
+ return`<section class="g pad"><div class="row"><h2>${w.length?'Muscles trained':'Muscles in your plan'}</h2><span class="small">${w.length?'Last 7 days':'Sets a week'}</span></div><div class="map" role="img" aria-label="${l.map(([k,n])=>`${MUSCLES[k]} ${num1(n)} sets`).join(', ')}">${['front','back'].map(s=>`<div class="map-b"><img src="coach/body/${me.sex}-${s}.webp" alt="">${SEEN[s].filter(k=>m[k]).map(k=>`<img src="coach/body/${me.sex}-${s}-${k}.webp" alt="" style="opacity:${(.35+.65*m[k]/mx).toFixed(2)}">`).join('')}</div>`).join('')}</div><div class="sets">${l.map(([k,n])=>`<div class="row"><span>${MUSCLES[k]}</span><span class="soft">${num1(n)}</span></div>`).join('')}</div><p class="small" style="margin-top:12px">${w.length?'Brighter means more sets. Helping muscles count as half a set.':'Tap I did this workout when you finish one, and this shows what you really trained.'}</p></section>`}
 const okWork=v=>!!v&&has(PLACE,v.place)&&has(LEVEL,v.level)&&has(SPLIT,v.days)&&Array.isArray(v.week)&&v.week.length>0&&v.week.every(d=>typeof d?.n==='string'&&Array.isArray(d.x)&&d.x.every(x=>has(MV,x?.id)&&[x.s,x.lo,x.hi,x.r].every(isN)))&&Array.isArray(v.done)&&v.done.every(d=>/^\d{4}-\d\d-\d\d$/.test(d?.d)&&isN(d.i)&&(d.m===undefined||!!d.m&&Object.entries(d.m).every(([k,n])=>has(MUSCLES,k)&&isN(n))))&&(v.kg===undefined||!!v.kg&&Object.entries(v.kg).every(([k,n])=>has(MV,k)&&isN(n)));
 const nextDay=()=>{const l=work.done.at(-1);return l?(l.i+1)%work.week.length:0},doneOn=k=>work?.done.some(d=>d.d===k),minutes=l=>Math.max(10,Math.round(l.reduce((s,x)=>s+x.s*(45+x.r),0)/300)*5);
 const setsOf=x=>HOLD.includes(x.id)?`${x.s} times ${x.lo} to ${x.hi} seconds${x.id==='side-plank'?' each side':''}`:`${x.s} sets of ${x.lo} to ${x.hi}${/lunge|step-up|one-arm/.test(x.id)?' each side':''}`;

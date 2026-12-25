@@ -1,0 +1,53 @@
+"""Cuts the tiger out of the picture sheets and writes the pictures the app shows.
+python3 tools/art/tiger.py <folder with the sheets>   (poses.png, exercise-1.png, ...). Name sheets after the folder to do only those"""
+import os,sys
+import numpy as np
+from PIL import Image
+from scipy import ndimage as nd
+SRC=sys.argv[1];OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','coach')
+UP=2
+
+def cut(im):
+    """RGB sheet on flat light gray to RGBA. The tiger has black outlines, so every edge is black mixed with gray"""
+    im=im.resize((im.width*UP,im.height*UP),Image.LANCZOS);a=np.asarray(im).astype(np.float32)
+    bg=np.median(np.concatenate([a[:9].reshape(-1,3),a[-9:].reshape(-1,3)]),0);l=a.mean(2)
+    flat=(np.abs(a-bg).max(2)<16)&(a.max(2)-a.min(2)<9)
+    lab,n=nd.label(flat);size=nd.sum(flat,lab,range(n+1));edge=set(np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]])))
+    keep=np.array([i>0 and (i in edge or size[i]>22*UP*UP) for i in range(n+1)]);back=keep[lab]
+    near=nd.binary_dilation(back,iterations=2*UP+1)&~back
+    al=np.ones(l.shape,np.float32);al[back]=0
+    al[near]=np.clip((bg.mean()-l[near]-6)/(bg.mean()-46),0,1)
+    out=np.where(near[...,None],np.clip((a-(1-al[...,None])*bg)/np.maximum(al[...,None],.05),0,255),a);out[al==0]=0
+    return np.dstack([out,al*255]).astype(np.uint8)
+
+def cell(r,i,rows=2,cols=3):
+    h,w=r.shape[0]//rows,r.shape[1]//cols;y,x=divmod(i,cols);y,x=y*h,x*w
+    lab,n=nd.label(r[...,3]>0);box=nd.find_objects(lab);m=np.zeros(n+1,bool)
+    for k,b in enumerate(box):
+        cy,cx=(b[0].start+b[0].stop)/2,(b[1].start+b[1].stop)/2;m[k+1]=y<=cy<y+h and x<=cx<x+w and (b[0].stop-b[0].start)*(b[1].stop-b[1].start)>400
+    q=r.copy();q[~m[lab]]=0;return q
+def box(q):
+    ys,xs=np.where(q[...,3]>8);return xs.min(),ys.min(),xs.max()+1,ys.max()+1
+def save(im,name,q=88):
+    im.save(os.path.join(OUT,name),'WEBP',quality=q,method=6,alpha_quality=95)
+
+def main():
+    if not sys.argv[2:]:
+        p=cut(Image.open(SRC+'/poses.png').convert('RGB'))
+        for i,n in{0:'talk',1:'hi',2:'point',3:'flex',4:'think',5:'cheer'}.items():
+            q=cell(p,i);x0,y0,x1,y1=box(q);g=Image.fromarray(q[y0:y1,x0:x1])
+            W,H=640,960;k=min(1,(W-8)/g.width,(H-8)/g.height)
+            g=g.resize((round(g.width*k),round(g.height*k)),Image.LANCZOS);c=Image.new('RGBA',(W,H));c.alpha_composite(g,((W-g.width)//2,H-g.height-4));save(c,f'me-{n}.webp')
+    for sheet,names in SHEETS.items():
+        if sys.argv[2:] and sheet not in sys.argv[2:]:continue
+        r=cut(Image.open(f'{SRC}/{sheet}.png').convert('RGB'))
+        for c,n in enumerate(names):
+            fr=[cell(r,c),cell(r,c+3)]
+            b=[box(f) for f in fr];x0=min(v[0] for v in b);x1=max(v[2] for v in b);base=[v[3] for v in b];top=max(base[k]-b[k][1] for k in(0,1))
+            F=(640,560);k=min((F[0]-24)/(x1-x0),(F[1]-24)/top,1);s=Image.new('RGBA',(F[0]*2,F[1]))
+            for j,f in enumerate(fr):
+                g=Image.fromarray(f[max(0,base[j]-top):base[j],x0:x1]);g=g.resize((round(g.width*k),round(g.height*k)),Image.LANCZOS);s.alpha_composite(g,(j*F[0]+(F[0]-g.width)//2,F[1]-12-g.height))
+            save(s,f'{n}.webp');save(s.crop((F[0],0,2*F[0],F[1])).resize((192,168),Image.LANCZOS),f't/{n}.webp');print(n)
+# top row start, bottom row end
+SHEETS={'exercise-1':['barbell-squat','dumbbell-curl','dumbbell-shoulder-press']}
+if __name__=='__main__':main()

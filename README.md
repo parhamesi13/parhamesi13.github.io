@@ -13,4 +13,4 @@ The line drawings in `demo/` and some instructions are adapted from [Everkinetic
 
 The diet and coaching rules follow [agent-skills](https://github.com/JayRHa/agent-skills) by Jannik Reinhard and [nutrition-coach](https://github.com/NataMoroz/nutrition-coach) by Nataliia Moroz (both MIT).
 
-The body figures and the muscle map are drawn by `body.js`. The coach is drawn by `tools/mascot`. Run `python3 tools/mascot/make.py` to make the pictures again. Run `python3 tools/version.py` before publishing, so phones fetch the new files.
+The pictures of the coach and the people were made by Parham. `tools/art/tiger.py` cuts out the coach and the exercises, and `tools/art/people.py` cuts out the body types and the muscle map. Run `python3 tools/version.py` before publishing, so phones fetch the new files.
