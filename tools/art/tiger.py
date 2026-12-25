@@ -63,9 +63,9 @@ def main():
         r=cut(suit(rub(Image.open(f'{SRC}/{sheet}.png').convert('RGB'),RUB.get(sheet,())),STRIP.get(sheet,())),STEEL.get(sheet,()))
         for c,n in enumerate(names):
             if not n:continue
-            fr=[cell(r,c),cell(r,c+3)]
+            k=len(names);fr=[np.pad(cell(r,i,2,k),((0,150*UP),(0,0),(0,0))) for i in(c,c+k)]
             if n in MOVE:fr[1]=np.roll(fr[1],MOVE[n]*UP,1)
-            b=[box(f) for f in fr];x0=min(v[0] for v in b);x1=max(v[2] for v in b);base=[v[3] for v in b];base[0]+=DROP.get(n,0)*UP;top=max(base[k]-b[k][1] for k in(0,1))
+            b=[box(f) for f in fr];x0=min(v[0] for v in b);x1=max(v[2] for v in b);base=[v[3] for v in b];d=DROP.get(n,0)*UP;base[d<0]+=abs(d);top=max(base[k]-b[k][1] for k in(0,1))
             F=(640,560);k=min((F[0]-24)/(x1-x0),(F[1]-24)/top,1);s=Image.new('RGBA',(F[0]*2,F[1]))
             for j,f in enumerate(fr):
                 g=Image.fromarray(f[max(0,base[j]-top):base[j],x0:x1]);g=g.resize((round(g.width*k),round(g.height*k)),Image.LANCZOS);s.alpha_composite(g,(j*F[0]+(F[0]-g.width)//2,F[1]-12-g.height))
@@ -80,12 +80,18 @@ SHEETS={'exercise-1':['barbell-squat','dumbbell-curl','dumbbell-shoulder-press']
  'sheet-6':['overhead-press','barbell-curl','hammer-curl'],
  'sheet-7':['lateral-raise','overhead-triceps-extension','bench-dip'],
  'sheet-8':['bench-press','dumbbell-bench-press','incline-dumbbell-press'],
- 'sheet-9':['push-up','close-push-up','feet-elevated-push-up']} # None: that picture is not used
+ 'sheet-9':['push-up','close-push-up','feet-elevated-push-up'],
+ 'sheet-10':['lat-pulldown','seated-cable-row','pull-up'],
+ 'sheet-11':['triceps-pushdown','cable-crossover','leg-extension'],
+ 'sheet-12':['leg-curl','glute-bridge','hip-raise'],
+ 'sheet-13':['crunch',None,'superman'],
+ 'sheet-14':['plank','side-plank']} # None: that picture is not used
 STRIP={'sheet-1':[(1224,228),(712,740)],'sheet-4':[(721,218),(216,725)],
- 'sheet-9':[(271,295),(734,301),(1287,272),(1280,768),(277,778)]}
+ 'sheet-9':[(271,295),(734,301),(1287,272),(1280,768),(277,778)],
+ 'sheet-12':[(256,267),(256,745)],'sheet-14':[(416,310),(428,765)]}
 RUB={'sheet-7':[[(678.5,656),(682.5,664),(688,673.5),(695.6,681.3),(697,687.5),(698,693),(690,697),(660,697),(660,652)]]} # a second half of the dumbbell behind the arm
-DROP={'bench-dip':32,'feet-elevated-push-up':5} # the end picture sits this much lower, so the bench stays in place
-STEEL={'sheet-4':[(665,752)]} # a plate hub as flat as the background
+DROP={'bench-dip':32,'feet-elevated-push-up':5,'lat-pulldown':3,'leg-extension':-4,'pull-up':-118} # how much lower the end picture sits (higher when negative), so the bench or the bar stays in place
+STEEL={'sheet-10':[(377,150),(377,660)],'sheet-4':[(665,752)]} # a plate hub as flat as the background
 # sheet pixels to the right, so the box or the toes stay in place
 MOVE={'push-up':8,'step-up':60,'barbell-calf-raise':12,'dumbbell-calf-raise':17,'bodyweight-calf-raise':11}
 if __name__=='__main__':main()
