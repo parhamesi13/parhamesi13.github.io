@@ -15,7 +15,10 @@ def cut(im,steel=()):
     lab,n=nd.label(flat);size=nd.sum(flat,lab,range(n+1));edge=set(np.unique(np.concatenate([lab[0],lab[-1],lab[:,0],lab[:,-1]])))
     # see-through gaps are flat; steel bars, plate hubs and teeth are as light, but small or shaded
     sd=nd.standard_deviation(l,lab,range(n+1));mid=nd.mean(l,lab,range(n+1))-bg.mean()
-    keep=np.array([i>0 and (i in edge or (size[i]>48*UP*UP and sd[i]<6.7 and abs(mid[i])<7)) for i in range(n+1)])
+    def gap(i,b):
+        h,w=b[0].stop-b[0].start,b[1].stop-b[1].start;bar=h<=10*UP and w>=2.5*h;slit=h>=1.8*w
+        return not bar and size[i]>(20 if slit else 48)*UP*UP and sd[i]<7.2 and abs(mid[i])<7
+    keep=np.array([False]+[i in edge or bool(gap(i,b)) for i,b in enumerate(nd.find_objects(lab),1)])
     for x,y in steel:keep[lab[y*UP,x*UP]]=False
     back=keep[lab]
     near=nd.binary_dilation(back,iterations=2*UP+1)&~back
@@ -66,8 +69,11 @@ SHEETS={'exercise-1':['barbell-squat','dumbbell-curl','dumbbell-shoulder-press']
  'sheet-1':['barbell-deadlift','romanian-deadlift','barbell-row'],
  'sheet-2':['dumbbell-squat','dumbbell-lunge','dumbbell-rear-lunge'],
  'sheet-3':['bodyweight-squat','bodyweight-lunge','step-up'],
- 'sheet-4':['dumbbell-deadlift','one-arm-row',None]} # None: that picture is not used
+ 'sheet-4':['dumbbell-deadlift','one-arm-row',None],
+ 'sheet-5':['barbell-calf-raise','dumbbell-calf-raise','bodyweight-calf-raise'],
+ 'sheet-6':['overhead-press','barbell-curl','hammer-curl']} # None: that picture is not used
 STRIP={'sheet-1':[(1224,228),(712,740)],'sheet-4':[(721,218),(216,725)]}
 STEEL={'sheet-4':[(665,752)]} # a plate hub as flat as the background
-MOVE={'step-up':60} # sheet pixels to the right, so the box stays in place
+# sheet pixels to the right, so the box or the toes stay in place
+MOVE={'step-up':60,'barbell-calf-raise':12,'dumbbell-calf-raise':17,'bodyweight-calf-raise':11}
 if __name__=='__main__':main()
