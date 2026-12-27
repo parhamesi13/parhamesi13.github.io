@@ -204,7 +204,7 @@ const askNow=(k,v)=>`<button class="g" data-a="asknow" data-k="${k}" data-v="${v
 const face=m=>`<span class="pt">${bito(m,84)}</span>`,prow=(a,t,s,p)=>`<button class="item" data-a="${a}">${p}<span class="n">${t}<small>${s}</small></span><span class="small" style="display:flex">${ic('r')}</span></button>`;
 const row=(a,t,s)=>`<button class="item" data-a="${a}"><span class="n">${t}<small>${s}</small></span><span class="small" style="display:flex">${ic('r')}</span></button>`;
 function coachTab(){const[t,m]=tip();
- return`<header style="padding-top:8px"><h1>Coach</h1></header><div style="display:grid;gap:12px">${says(esc(t)+(/[.?]$/.test(t)?'':'.'),m)}${me?`<div class="qs">${askNow('nutri','now')}${askNow('trainer',work?'next':'load')}${askNow('nutri','kcal')}</div>`:'<button class="pri" data-a="setup">Start</button>'}</div>
+ return`<header style="padding-top:8px"><h1>Coach</h1></header><div style="display:grid;gap:12px">${me?pepCard()+`<p class="now">${esc(t)}${/[.?]$/.test(t)?'':'.'}</p><div class="qs">${askNow('nutri','now')}${askNow('trainer',work?'next':'load')}${askNow('nutri','kcal')}</div>`:says(esc(t)+'.',m)+'<button class="pri" data-a="setup">Start</button>'}</div>
  <section class="list"><h2>Ask</h2>${prow('nutri','Nutrition coach','What to eat now, your week, your calories',face('talk'))}${prow('trainer','Training coach','Your next workout, weights, sore muscles',face('flex'))}</section>
  <section class="list"><h2>Your plans</h2>${prow('diet','Diet plan',plan?'4 or 5 options for every meal':'Not made yet',face('point'))}${prow('workout','Workout plan',work?`${work.days} days a week, next is ${work.week[nextDay()].n.toLowerCase()}`:'Not made yet',thumb(work?work.week[nextDay()].x[0].id:'barbell-squat'))}${prow('lib','Exercises','Every move with its steps',thumb('dumbbell-curl'))}${prow('me','My details',me?`${me.cm} cm, ${me.kg} kg, ${AIMS[me.aim][0].toLowerCase()}`:'Not added yet',me?`<span class="pt body">${person(me.sex,me.now)}</span>`:face('hi'))}</section>`}
 
@@ -216,6 +216,57 @@ const trend=()=>{const w=weights().filter(d=>d.date>=shift(key(),-28));if(w.leng
 const road=(to,x='')=>{const g=goal(),kg=weights().at(-1)?.weight||me.kg,n=NOW[me.sex][me.now][0],l=LOOK[me.sex][me.look][0];return`<button class="g road" data-a="${to}" aria-label="Your body now, ${esc(n)}, and your goal, ${esc(l)}"><span class="figs"><span>${person(me.sex,me.now)}</span><i aria-hidden="true">${ic('r')}</i><span class="to">${person(me.sex,me.look)}</span></span><span class="ends"><span><small>Now</small>${esc(n)}<small>${(+kg).toFixed(1)} kg</small></span><span><small>Goal</small>${esc(l)}<small>${g.weight?g.weight.toFixed(1)+' kg':me.aim==='keep'?'Same weight':'No goal weight yet'}</small></span></span>${x}</button>`};
 /* one sentence about the last 7 days */
 const weekSay=a=>{const g=goal();if(!a)return['Log a few days and I will tell you how your week went','point'];if(a.p>=g.p*.9)return[`<b>${n0(a.p)} g protein</b> a day this week. That is how muscle gets built`,'flex'];if(Math.abs(a.k-g.kcal)<=g.kcal*.08)return['Your calories were right on goal this week','cheer'];return[`<b>${n0(g.p-a.p)} g more protein</b> a day would help you most now`,'point']};
+/* the streak. The flame grows with every 50 days, and each of those days gets its own page, pose and words */
+const flame=(w,big)=>`<svg class="flame" viewBox="0 0 200 242" width="${w}" height="${w*1.21}" aria-hidden="true"><path d="M104 6C110 44 150 62 160 104C166 96 170 86 168 72C190 98 198 130 194 162C188 210 150 236 100 236C50 236 12 210 6 164C2 130 12 104 30 84C32 98 38 106 46 110C46 66 92 52 104 6Z" fill="#ff8a00" stroke="#0b0d0c" stroke-width="${big?5:11}" stroke-linejoin="round"/><path class="in1" d="M102 74C108 104 140 118 146 150C150 144 152 138 152 130C166 148 170 166 166 184C160 214 134 230 100 230C66 230 38 214 34 184C32 162 40 148 52 136C54 146 58 152 64 156C66 122 98 108 102 74Z" fill="#ffc935"/><path class="in2" d="M101 136C105 156 126 164 128 188C130 212 118 226 100 226C82 226 70 212 72 190C74 172 98 160 101 136Z" fill="#fff3d2"/></svg>`;
+const FIRE=[['dumbbell-shoulder-press',1,'50 days in a row','The first weeks are the hardest, and they are behind you.'],['overhead-press',1,'100 days in a row','Three digits. This is no longer something you try. It is something you do.'],['barbell-squat',1,'150 days in a row','You carried this through busy days, bad days and lazy days. That is real strength.'],['lateral-raise',1,'200 days in a row','Look how far you have come. The person who started this would be proud.'],['barbell-curl',1,'250 days in a row','You show up without thinking about it now. That is what a habit feels like.'],['barbell-deadlift',1,'300 days in a row','300 times you chose yourself. Nobody can take that away from you.'],['dumbbell-curl',1,'350 days in a row','A whole year is right there. Same as every day, one meal at a time.']];
+const fire=n=>FIRE[(n/50-1)%FIRE.length],lift=(id,f,w)=>`<span class="me lift" style="width:${w}px;background-image:url(coach/${id}.webp);background-position:${f?100:0}% 0"></span>`;
+const streakCard=()=>{const s=streak(),top=s-s%50,on=s>0&&s===top,f=top?fire(top):0,left=top+50-s,inner=`<span class="fl"><span class="fig">${s}</span>${s?flame(Math.min(56,36+top/50*4)):''}</span><b>${s===1?'day':'days'} in a row</b><small>Best ${best()}</small>${s?`<p>${on?'Big flame day. Tap to see it':`${days_(left)} to the ${top+50} day flame`}</p>`:''}${bito(on?'flex':s>2?'cheer':'flex',200)}`;return top?`<button class="blue hero streak" data-a="fire">${inner}</button>`:`<section class="blue hero streak">${inner}</section>`};
+function firePage(){const s=streak(),n=Math.max(50,s-s%50),[id,f,,t]=fire(n);$('#toast').hidden=true;$('#sheet').innerHTML=head('Streak')+`<section class="blue blaze"><div class="fig">${n}</div><b>days in a row</b><div class="burn">${flame(300,1)}${lift(id,f,330)}</div></section><p class="cry">${t}</p><p class="soft" style="text-align:center">${s>n?`You are on day ${s} now<br>`:''}The next big flame is on day ${n+50}</p><button class="pri" data-a="close">Keep going</button>`}
+/* one pep talk a day, the same all day long */
+const PEP=[
+['Start small today','One good meal is enough to turn a day around. Log it and go from there.'],
+['You are not starting over','You are starting with everything you learned so far.'],
+['Boring works','The same good breakfast, again and again, beats the perfect plan you drop on Thursday.'],
+['One meal is one meal','It does not ruin a week. The next one is a fresh chance.'],
+['Protein first','Put it on the plate before anything else. The rest gets easier.'],
+['Lift like you mean it','Slow on the way down, strong on the way up. Your muscles notice.'],
+['Rest is training too','You grow when you sleep. Give tonight the respect you give the gym.'],
+['Nobody sees the work yet','You feel it first. Then the mirror. Then everybody else.'],
+['Drink some water','Then ask yourself again if you are hungry.'],
+['Do it tired','Not every session has to be great. The ones you almost skipped count double.'],
+['Your weight will jump around','Salt, sleep and a late dinner all move it. Watch the line, not the day.'],
+['Be proud of the plain days','Anyone can do one big day. You are building many small ones.'],
+['Ten minutes','Tell yourself you only do ten minutes. You will almost always stay.'],
+['Eat enough','You cannot build a strong body out of nothing. Food is part of the plan.'],
+['One more rep','Not ten more. Just one, with good form.'],
+['Cook once, eat twice','Make a bit extra tonight. Tomorrow you will thank yourself.'],
+['You keep your word','Every time you log a meal, you prove it to yourself.'],
+['Compare with last month','Not with a stranger on your phone. You have a different road.'],
+['Slow is still forward','Half a kilo in the right direction is a win. Take it.'],
+['Make it easy','Put the good food where you can see it and your shoes by the door.'],
+['Warm up well','Five calm minutes now save you five bad weeks later.'],
+['Strong looks good on you','And it feels even better when you carry all the bags in one go.'],
+['Enjoy your food','A plan you like is a plan you keep.'],
+['Go for a walk','After dinner, around the block. It counts, and it clears your head.'],
+['Missed a day? Fine','Just do not miss two. That is the whole trick.'],
+['Add a little','One kilo more or one rep more than last time. That is how it adds up.'],
+['Show up as you are','Good mood, bad mood, the bar weighs the same.'],
+['Eat something green','It does not have to be a salad. Just get it on the plate.'],
+['Think in years','You are not doing this for summer. You are doing it for good.'],
+['Your body is listening','Feed it well, move it often, let it sleep.'],
+['Finish what is on the list','Then stop. You do not have to do more to have done enough.'],
+['Hard now, easy later','The weight that scares you today is your warm up next year.'],
+['Pack a snack','A hungry you makes bad deals. Be ready for it.'],
+['Good form is a flex','Leave the ego at the door and own every rep.'],
+['Say no once','Say it to the thing you do not even like that much. Save room for what you love.'],
+['Celebrate a little','You did things this month that the old you kept putting off.'],
+['Sleep on it','Bad day? Close the kitchen, go to bed, start clean tomorrow.'],
+['Trust the plan','Give it four honest weeks before you change it.'],
+['Legs too','You know why I say this.'],
+['Be your own coach','Talk to yourself the way you talk to a good friend.'],
+['Today counts','Not because it is special. Because it is one of many.'],
+['Look up','You are closer than you were yesterday. Keep walking.']];
+const pepCard=()=>{const n=Math.round(+D(key())/864e5),[h,t]=PEP[n%PEP.length];return`<section class="blue says pep"><div class="t"><small>Pep talk of the day</small><b>${h}</b><p>${t}</p></div>${bito(['cheer','point','flex','talk','hi'][n%5],168)}</section>`};
 function goalCard(){if(!me||me.aim==='keep')return'';const to=goals?.weight,from=me.from?.kg,cur=weights().at(-1)?.weight||me.kg,up=AIMS[me.aim][2]>1;if(!to||!from||(up?to<=from:to>=from))return`<button class="g pad row" data-a="goals" style="text-align:left"><span>Set a goal weight<span class="small" style="display:block">${to?`It should be ${up?'above':'below'} ${(from||me.kg).toFixed(1)} kg to fit your goal`:'Then I can show how far along you are'}</span></span>${ic('r')}</button>`;
  const p=Math.round(Math.max(0,Math.min(1,(cur-from)/(to-from)))*100),t=trend(),right=t&&(up?t.kg>.05:t.kg<-.05),left=Math.abs(to-cur),wk=right?Math.ceil(left/Math.abs(t.kg)):0,fast=t&&(up?t.pc>.5:t.pc<-1),slow=t&&(up?t.pc<.1:t.pc>-.2);
  return`<section class="g pad"><div class="row"><h2>Goal weight</h2><span class="small">${from.toFixed(1)} to ${to.toFixed(1)} kg</span></div><div class="row" style="margin-top:16px;align-items:flex-end"><div class="fig" style="font-size:56px;flex:none">${p}%</div><p style="text-align:right">${p>=100?'You are there':!t?'No pace yet':fast?'Faster than planned':slow?'Slower than planned':'On pace'}<span class="small" style="display:block">${p>=100?'Time to pick a new goal':!t?'Needs 4 weigh-ins over 2 weeks':`${Math.abs(t.kg)<.05?'Your weight is steady':`${Math.abs(t.kg).toFixed(1)} kg ${t.kg<0?'less':'more'} a week`}${right&&wk<=104?`, about ${wk} week${wk===1?'':'s'} left`:''}`}</span></p></div><div class="bar" style="margin:16px 0 0"><i style="width:${p}%"></i></div></section>`}
@@ -245,7 +296,7 @@ async function askCoach(q){const k=talk.k,id=++talkId,page=trail.at(-1);talk.q=q
 const fetchMoves=()=>{if(work)for(const id of new Set(work.week.flatMap(d=>d.x.map(x=>x.id))))for(const u of [`coach/${id}.webp`,`coach/t/${id}.webp`])fetch(u).catch(()=>{})};
 const stay=f=>{const d=$('#dlg'),y=d.scrollTop;f();d.scrollTop=y};
 const needMe=()=>{if(me)return false;draft(false);go(askPage('sex'));return true};
-const coachActs={setup(){draft(false);trail=[];go(askPage('sex'))},justtrack(){goals={...DEF};write('settings',goals);draw()},coach(){tab='coach';draw();scrollTo(0,0)},
+const coachActs={fire(){go(firePage)},setup(){draft(false);trail=[];go(askPage('sex'))},justtrack(){goals={...DEF};write('settings',goals);draw()},coach(){tab='coach';draw();scrollTo(0,0)},
  set(b){const{k,v,many}=b.dataset;if(many){const on=b.getAttribute('aria-pressed')!=='true';if(k==='areas'&&on&&su.areas.length>=3)return say('Up to 3, so I can really focus on them');b.setAttribute('aria-pressed',on);su[k]=on?[...su[k],v]:su[k].filter(x=>x!==v);return}su[k]=v;if(k==='sex'){if(!has(LOOK[v],su.look))su.look='';if(!has(NOW[v],su.now))su.now=''}for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b)},
  answer(b){const k=b.dataset.k,w=wrong(k);if(w)return say(w);if(su.one){if(k==='sex'){su.look||='athletic';su.now||='average'}saveMe();back();toast(work&&['look','areas','aim','sex'].includes(k)?'Saved. Make your workout plan again to use it':'Saved');return}const n=STEPS[STEPS.indexOf(k)+1];if(n)return go(askPage(n));saveMe();trail=[];go(resultPage)},
  change(b){draft(true);go(askPage(b.dataset.k))},me(){if(!needMe())go(mePage)},choose(){go(choosePage)},
