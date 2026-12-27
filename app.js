@@ -73,17 +73,18 @@ function progress(){const[a,b]=week(),w=weights(),lw=w.at(-1),pw=lw&&w.filter(d=
  return`<header style="padding-top:8px"><h1>Progress</h1></header>
  <section class="blue hero streak"><div class="fig">${streak()}</div><b>${streak()===1?'day':'days'} in a row</b><small>Best ${best()}</small>${bito(streak()>2?'cheer':'flex',200)}</section>
  <section class="g pad">${dots(8,14)}</section>
- ${me?road('goals'):''}${goalCard()}
+ ${muscleCard()}${goalCard()}
  <section class="g pad"><div class="row"><h2>Calories</h2><span class="small">Last 14 days</span></div>${bars(14)}<p class="small" style="margin-top:12px">The line is your goal. Tap a bar to open that day</p></section>
- ${muscleCard()}
  ${says(...weekSay(a))}
  <section class="g" style="padding:20px 20px 8px"><h2>This week against last week</h2><div style="margin-top:8px">${r('Calories a day',a?n0(a.k):'–',a&&b?diff(a.k,b.k,''):no)}${r('Protein a day',a?n0(a.p)+' g':'–',a&&b?diff(a.p,b.p,' g'):no)}${r('Food score',a?.s?n0(a.s):'–',a?.s&&b?.s?diff(a.s,b.s,' points'):no)}${r('Weight',lw?lw.weight.toFixed(1)+' kg':'–',pw?diff(lw.weight,pw.weight,' kg',1):no)}</div></section>
  <section class="g pad"><div class="row"><h2>Weight</h2><button class="back" data-a="weight">${w.length?'Add':'Add your first'}</button></div>${w.length>1?line(w.slice(-60)):`<p class="soft">${w.length?'Add 1 more day to see your line':'Your line starts after 2 days'}</p>`}</section>`}
-function draw(){if(!ready)return;document.body.classList.toggle('hi',tab==='today'&&!days.size&&!goals&&!me);$('#app').innerHTML='<div class="stack">'+(tab==='today'?today():tab==='coach'?coachTab():progress())+'</div>';for(const[i,t]of[['#navToday','today'],['#navProg','prog'],['#navCoach','coach']])tab===t?$(i).setAttribute('aria-current','page'):$(i).removeAttribute('aria-current')}
+function draw(){if(!ready)return;document.body.classList.toggle('hi',tab==='today'&&!days.size&&!goals&&!me);$('#app').innerHTML='<div class="stack">'+(tab==='today'?today():tab==='coach'?coachTab():progress())+'</div>';bar()}
+/* the bar sits inside the sheet on Goals, because an open sheet covers everything outside it */
+function bar(){const g=trail.at(-1)===goalPage,n=$('nav'),to=g?$('#dlg'):document.body,i=g?3:['today','coach','prog'].indexOf(tab);if(n.parentNode!==to)to.append(n);$('.tabs').style.setProperty('--i',i);[...$('.tabs').children].forEach((b,x)=>x===i?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'))}
 
 /* pages over the diary. trail remembers them, so Back always returns to the page before */
 let trail=[],q='',asked=null,mv={},list=[];
-const paint=()=>{stopCam();$('#sheet').oninput=null;trail.at(-1)();const d=$('#dlg');if(!d.open)d.showModal();d.scrollTop=0};
+const paint=()=>{stopCam();$('#sheet').oninput=null;trail.at(-1)();bar();const d=$('#dlg');if(!d.open)d.showModal();d.scrollTop=0};
 const go=f=>{trail.push(f);paint()};
 const close=()=>{stopCam();trail=[];cur=asked=null;q='';if($('#dlg').open)$('#dlg').close();document.body.append($('#toast'));draw()};
 const back=()=>{trail.pop();trail.length?paint():close()};
@@ -183,7 +184,7 @@ async function keySave(b){const k=$('#gk0').value.trim();if(k.length<20||/\s/.te
 const inp=(id,l,v,x='')=>`<label class="lab" for="${id}">${l}<input id="${id}" inputmode="decimal" value="${esc(v)}" ${x}></label>`;
 function labelPage(){const v=i=>mv[i]??'';$('#sheet').innerHTML=head('From the label')+`${says('Copy the numbers for 1 serving. I need sugar, saturated fat and sodium for a food score','point')}<label class="lab" for="mn">Name<input id="mn" value="${esc(mv.mn??q)}"></label><div class="g2">${[['mg','Serving, g'],['m0','Calories'],['m1','Protein, g'],['m2','Carbs, g'],['m3','Fat, g'],['m4','Sugar, g'],['m5','Fiber, g'],['m6','Saturated fat, g'],['m7','Sodium, mg'],['m9','Additives, count']].map(x=>inp(x[0],x[1],v(x[0]))).join('')}</div><button class="pri" data-a="mansave">Continue</button><p class="soft" id="msg" role="status" hidden></p>`;$('#sheet').oninput=e=>mv[e.target.id]=e.target.value}
 function goalPage(){const g=goal(),l=me&&lookIs(me),li=(id,t,v,u)=>`<label class="item gl" for="${id}"><span class="n">${t}</span><input id="${id}" inputmode="decimal" autocomplete="off" value="${v}" placeholder="–"><span class="small">${u}</span></label>`;
- $('#sheet').innerHTML=head('Goals',0)+`<section class="blue hero"><div class="fig" id="gbig">${n0(g.kcal)}</div><b>calories a day</b><p>${l?`Stick to it and we get you to ${esc(l[0].toLowerCase())}`:'Hit it most days. That is all it takes'}</p>${bito('point',200)}</section>
+ $('#sheet').innerHTML=`<header><h1 tabindex="-1" autofocus>Goals</h1></header><section class="blue hero"><div class="fig" id="gbig">${n0(g.kcal)}</div><b>calories a day</b><p>${l?`Stick to it and we get you to ${esc(l[0].toLowerCase())}`:'Hit it most days. That is all it takes'}</p>${bito('point',200)}</section>
  ${me?road('me'):`<button class="g road none" data-a="setup"><span class="figs"><span>${person('m','average')}</span><i aria-hidden="true">${ic('r')}</i><span class="to">${person('m','athletic')}</span></span><span class="n">Choose your goal body<small>Answer a few questions and I work out your numbers</small></span></button>`}
  <section class="g" style="padding:8px 20px 20px">${li('gk','Calories',g.kcal,'kcal')}${li('gp','Protein',g.p,'g')}${li('gc','Carbs',g.c,'g')}${li('gf','Fat',g.f,'g')}${li('gw','Water',g.water,'ml')}${li('gkg','Goal weight',g.weight||'','kg')}<button class="pri" data-a="goalsave" style="margin-top:12px">Save</button><p class="soft" id="msg" role="status" style="margin-top:12px" hidden></p></section>
  <section class="blue says diary"><div class="t">${days.size?`<div class="fig">${days.size}</div>${days.size===1?'day':'days'} in your diary`:'Your diary starts with your first food'}</div>${bito(days.size?'cheer':'hi')}</section>
@@ -192,7 +193,7 @@ function goalPage(){const g=goal(),l=me&&lookIs(me),li=(id,t,v,u)=>`<label class
 function weightPage(){const d=day(now()),l=weights().at(-1);$('#sheet').innerHTML=head('Weight',0)+step('kg','kg',d.weight||l?.weight||'',.1,long(now())+', in kg','','0.0')+`<button class="pri" data-a="kgsave">Save</button>${says(l?'Same scale, same time of day. Then the line tells the truth':'Add it once and I can draw your line',l?'think':'point')}<p class="soft" id="msg" role="status" hidden></p>`}
 const top0=()=>scrollTo(0,0);
 const act={...coachActs,prev(){sel=shift(now(),-1);draw()},next(){const k=shift(now(),1);sel=k>=key()?null:k;draw()},today(){tab='today';sel=null;draw();top0()},prog(){tab='prog';draw();top0()},day(b){tab='today';sel=b.dataset.k===key()?null:b.dataset.k;draw();top0()},
- goals(){go(goalPage)},weight(){go(weightPage)},close,back,
+ goals(){trail=[];go(goalPage)},weight(){go(weightPage)},close,back,
  add(b){meal=b.dataset.m;go(addPage)},meal(b){meal=b.dataset.m;for(const x of b.parentNode.children)x.setAttribute('aria-pressed',x===b);const c=$('#com');if(c&&!cur?.id)c.textContent='Add to '+meal;if($('#res'))results()},cam(){$('#cam').value='';$('#cam').click()},food(){if(!gkey){trail=[addPage];return go(keyPage)}$('#food').value='';$('#food').click()},keypage(){go(keyPage)},keysave:keySave,keydel(){gkey=null;tx('readwrite',s=>s.delete('photokey')).catch(()=>{});back();toast('Key removed')},all(){const l=found.filter(f=>f.g);l.forEach(keep);const m=l.map(f=>mk(f,f.g));close();put(m)},why(){$('#why')?.scrollIntoView({behavior:'smooth'})},scannow(){meal=autoMeal();act.scan()},scan(){trail=[addPage];go(scanPage)},code(){const c=$('#cd').value.replace(/\D/g,'');okCode(c)?lookup(c):say('That number does not look right. Type all the digits under the bars.')},backup,restore(){$('#bak').value='';$('#bak').click()},
  water(b){const v=+b.dataset.v;edit(now(),d=>d.water=Math.max(0,(d.water||0)+v))},
  copy(b){const m=b.dataset.m;meal=m;put(day(shift(now(),-1)).items.filter(i=>i.t===m).map(i=>mk(i,i.g)))},
@@ -210,7 +211,7 @@ $('#cam').onchange=e=>{const f=e.target.files[0];if(f)photo(f)};
 $('#food').onchange=e=>{const f=e.target.files[0];if(f)foodPhoto(f)};
 $('#body').onchange=e=>{const f=e.target.files[0];if(f)bodyScan(f)};
 $('#bak').onchange=e=>{const f=e.target.files[0];if(f)restore(f)};
-$('#navToday').onclick=()=>act.today();$('#navProg').onclick=()=>act.prog();$('#navCoach').onclick=()=>act.coach();$('#navAdd').onclick=()=>{if(!ready)return;if(tab!=='today'){sel=null;tab='today'}meal=autoMeal();go(addPage)};
+for(const[i,t]of[['#navToday','today'],['#navProg','prog'],['#navCoach','coach']])$(i).onclick=()=>{if(trail.length)close();act[t]()};$('#navAdd').onclick=()=>{if(!ready)return;if(tab!=='today'){sel=null;tab='today'}meal=autoMeal();trail=[];go(addPage)};
 /* swipe from the left edge, or press Escape, to go back */
 let sw=null;$('#dlg').addEventListener('touchstart',e=>{const t=e.touches[0];sw=t.clientX<32?[t.clientX,t.clientY]:null},{passive:true});$('#dlg').addEventListener('touchend',e=>{const t=e.changedTouches[0];if(sw&&t.clientX-sw[0]>72&&Math.abs(t.clientY-sw[1])<60)back();sw=null},{passive:true});
 $('#dlg').addEventListener('cancel',e=>{e.preventDefault();back()});
