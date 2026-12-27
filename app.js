@@ -80,7 +80,7 @@ function progress(){const[a,b]=week(),w=weights(),lw=w.at(-1),pw=lw&&w.filter(d=
  <section class="g pad"><div class="row"><h2>Weight</h2><button class="back" data-a="weight">${w.length?'Add':'Add your first'}</button></div>${w.length>1?line(w.slice(-60)):`<p class="soft">${w.length?'Add 1 more day to see your line':'Your line starts after 2 days'}</p>`}</section>`}
 function draw(){if(!ready)return;document.body.classList.toggle('hi',tab==='today'&&!days.size&&!goals&&!me);$('#app').innerHTML='<div class="stack">'+(tab==='today'?today():tab==='coach'?coachTab():progress())+'</div>';bar()}
 /* the bar sits inside the sheet on Goals, because an open sheet covers everything outside it */
-function bar(){const g=trail.at(-1)===goalPage,n=$('nav'),to=g?$('#dlg'):document.body,i=g?3:['today','coach','prog'].indexOf(tab);if(n.parentNode!==to)to.append(n);$('.tabs').style.setProperty('--i',i);[...$('.tabs').children].forEach((b,x)=>x===i?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'))}
+function bar(){const g=trail.at(-1)===goalPage,n=$('nav'),to=g?$('#dlg'):document.body,i=g?3:['today','coach','prog'].indexOf(tab);if(n.parentNode!==to)to.append(n);$('.tabs').style.setProperty('--i',i);$('.tabs').style.setProperty('--m',+(i>1));[...$('.tabs').querySelectorAll('button:not(.add)')].forEach((b,x)=>x===i?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'))}
 
 /* pages over the diary. trail remembers them, so Back always returns to the page before */
 let trail=[],q='',asked=null,mv={},list=[];
