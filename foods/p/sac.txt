@@ -5,7 +5,7 @@ Saclà Caviar de Tomates à l'Ail	189	2.2	7.5	15.9	6	3.4	1.9	800	4	220 270			800
 Saclà Pesto alla genovese	397	3	12	37	8.6		4.8	1200	4	270			8001060042308
 Sauce aux olives et tomates Sacla	192	1.5	2.9	18.7	2.7	2.7	2.4	360	4	270			8001060000926
 Saclà Sauce Arrabiata	288	2.2	7.1	27	6.7	1.9	3	800	4	270			8001060001329
-Bonne Maman - Le petit Quatre-Quarts pur beurre, 300g (10 sachets	434	6	49	24	28	1	15	224	4	331 500	30		3178530404142
+Bonne Maman - Le petit Quatre-Quarts pur beurre, 300g (10 sachets	434	6	49	24	28	1	15	224	4	331 500	30		3178530404142	cake:30
 Alsa Sucre vanillé x 12 sachets	400	0.5	99	0.5	94	0.5	0.1	4	2		8		8722700030119
 Sacla' Organic Vegetarian Pesto Basil	444	4.3	6.4	45	1.9	1.8	4.5	480	4	270	100		8001060002319
 U Céréales Pétales de blé chocolat bio, sachet 375g	366	9.7	73	2.3	19	8.5	0.8	4	3				3256228686534
@@ -15,8 +15,8 @@ Saint jean Ravioles à poêler au fromage frais et Basilic de Provence sachet	21
 Tramier Olives vertes dénoyautées sachet	146	0.9	0	15	0	0	2	2000	3	330	100		3017233002005
 Diesel Oreo Mini Sac 6x25g	480	4	72	18	40	4	6	400	4	322 341 500	25		0066721028792
 Sacla Pesto alla Genovese - Basilic Pesto	460	4.9	9.8	44.3	3.3		6.6	512	-				0015229410981
-Quaker Gruau nature sachet	357	14.3	78.6	7.1	0	10.7	1.1	357	-		28		0055577113189
-Vahine Sucre vanillé Madagascar à la vanille Bourbon (5 sachets)imp	391	0	97	0	96	0	5.1	12	2		8		3179142704705
+Quaker Gruau nature sachet	357	14.3	78.6	7.1	0	10.7	1.1	357	-		28		0055577113189	sachet:28
+Vahine Sucre vanillé Madagascar à la vanille Bourbon (5 sachets)imp	391	0	97	0	96	0	5.1	12	2		8		3179142704705	sachet:7.5
 St michel - madeleines moelleuses nature x32 sachets individuels - le	465	5.3	50	28	22	1.3	3.5	344	4	422 450 471 500	25		3178530414486
 Tipiak Quinoa parfumé sachet	144	5	25	1.9	1.3	2.7	0.3	224	3		150		3600900021876
 Gâteau apéritif Snacks poppés saveur fromage & poivre fumé, sachet 85g	421	9.9	64	12	1.5	8.7	1.7	196	4				3256229522008
@@ -43,7 +43,7 @@ Sacla Spicy pepper pesto	344	9.8	26.3	18.7	3.5	15.7	3.6	70	3	220 270 330		1	0015
 Lipton Thé En Sachets (vert)	0	0	0	0	0	0	0	0					0068400872375
 Uncle Tobys OVERNIGHT OAT SACHETS Strawberry & Vanilla Flavour	382	11.1	63.7	7.4	17.1	7.4	1.4	14	4		35		9300605162242
 Compliments Pommes De Terre Jaunes (sac)	160	4	37	0	2	3	0	0					0068820126775
-David's Tea Forever Nuts Fruit Infusion Single Sachet	10	0	2	0	1				-		2		0803809080989
+David's Tea Forever Nuts Fruit Infusion Single Sachet	10	0	2	0	1				-		2		0803809080989	sachet:2.5
 Sachet fraise orange banane	1	0	0.2	0	0		0	0	-				0068100068351
 Sacla Green Olives Paté	333	1.3	6.7	33.3	0	6.7	6.7	1000	-				0015229412084
 Sacla Italia Arrabbiata Spicy Pasta Sauce	108	1.5	5.4	9.2	3.8	1.5	1.5	400	-		130		0015229411995
@@ -61,7 +61,7 @@ Starbucks Vanilla Latte Sachet	372	15.3	71.2	2.3	65.6	0.5		31	-		22		84452915264
 Saclà Vegan green pesto sauce	210	2.5	8.4	18	3.1	2.2	2.5	600	3	270			8001060042049
 Nescafé GOLD Cappuccino Decaf Unsweetened Taste Coffee, 8 Sachets x	26	0.9	3.3	0.9	1.7	0.3	0.8	41	4	330 500	235	1	7613035989153
 Heritage Mill Porridge Sachets Honey & Vanilla	371	8.3	61.4	8.3	10.3	8.9	1.2	0	4				9315090207934
-Sprouts Eggplant & Provolone Cheese Saccottini	239	10.6	41.6	4.4	1.8	2.6	1.8	354		330	113		0646670524714
+Sprouts Eggplant & Provolone Cheese Saccottini	239	10.6	41.6	4.4	1.8	2.6	1.8	354		330	113		0646670524714	cup:113
 Uncle Tobys Quick Sachets Brown Sugar & Cinnamon	386	11.3	64.3	7.2	19.7	7.2	1.3	9	4				9300605139657
 Carman's Overnight Chia & Oat Sachets Berry & Coconut	428	14.6	33.7	21.7	16.6	21.1	4.3	11	4		35		9319133338470
 Lipton Bio Thé Noir Russian Earl Grey 20 sachets	4	0.5	0.5	0	0.5		0		4				8712423035058
@@ -71,14 +71,14 @@ Sacla Tomato Pesto	343	2.7	6.7	36	3.4		4.4	480	3	270	48		8001060037618
 Haribo oursons d'or 100 mini sachet	343	6.9	77	0.5	46		0.1	28			1000		4001686301180
 Saclà Intenso pasta sauce creamy mascarpone & tomato	125	2.3	5.4	10	3.3	2	6	400	4		100		8001060001459
 Saclà Italia Alfredo Pasta Sauce	136	1.6	7.2	10.4	1.6	0	5.6	568	4		125		0015229411285
-Sacramento Baking Sliced Sourdough	249	9.3	48.8	0	0.9	1.9	0	488	3	282	43		0098163001101
+Sacramento Baking Sliced Sourdough	249	9.3	48.8	0	0.9	1.9	0	488	3	282	43		0098163001101	slice:43
 Namdong Beef flavour instant noodle with a sachet of chilli mix	454	8.2	59	19.3	1.1	1	0.5	360	4	101 330 412 451 500 508 621 627 631	83		8721201997471
-Lotte Chilsung Beverage Sac sac grape	131	0	32	0	32		0	30	4	330	200	1	8801056032654
+Lotte Chilsung Beverage Sac sac grape	131	0	32	0	32		0	30	4	330	200	1	8801056032654	can:200
 Sacla Italia Pesto Wild Garlic	345	3.5	12.1	31	1.7	1.7	4.3	603	4	270	58		0015229412060
 E. J. Cox Sachs, Shelled Peanuts	571	25	28.6	39.3	3.6	14.3	7.1	0	1		28		0070455130508
 F.Lli Sacla' Spa Sacla Italia, Sun Dried Tomatoes	204	4.3	8.6	17.2	8.6	9.7	2.1	1234	4		93		0015229410035
-Saclà Tomato & Roasted Garlic Pasta Sauce Whole Cherry Tomatoes	80	1.6	8.8	4	4	1.6	0.8	360	3		125		0015229411599
-Saco Foods Rich & cream white hard shell	560	0	60	33.3	60	0	33.3	173	4	322	15		0041756070060
+Saclà Tomato & Roasted Garlic Pasta Sauce Whole Cherry Tomatoes	80	1.6	8.8	4	4	1.6	0.8	360	3		125		0015229411599	cup:250
+Saco Foods Rich & cream white hard shell	560	0	60	33.3	60	0	33.3	173	4	322	15		0041756070060	wafer:1.7
 Saco Mix'n drink instant skim milk	35	3.5	5.3	0	5.3			55	3		227		0041756008001
 Cote D'or Sac Nougatti 3x	474	5.9	57	24	49	2.6	9.4	100	4	322			7622200002658
 Saclà Pesto with Black Summer Truffle	638	15.5	17.2	55.2	6.9		10.3	793	-				0015229411964
@@ -86,13 +86,13 @@ Saclà pesto	456	4.9	6.6	45	3.5	2.7	6.4	1160	-				8001060037984
 Sacla Vegan basil pesto pots	336	2.4	8	32	1		4.1	440	-		45		8001060043190
 Kachava Single Serve Sachet Vanilla Flavored	387	40.3	32.3	9.7	6.5	9.7	4	726	-		62		0851139005431
 Sacha inchi	607	32.1	17.9	46.4	0		7.1	536					0765857606910
-Gubeiqi Sachima Fruit Milk Flavor	480	4	50	32	28	0.8	14	140	-		25		0804467145935
+Gubeiqi Sachima Fruit Milk Flavor	480	4	50	32	28	0.8	14	140	-		25		0804467145935	bag:25
 Parmesan & Prosciutto Filled Sacchetti	250	13	32	8	1	4	3.5	640	-				0085239313251
 Priano Spagetti sace	65	1.6	9.7	2	5.6		0	403	-				4099100091489
-Sprouts Farmers Market Organic Provolone And Orange Peel Saccottini	310	15	40.7	10.6	0.9	1.8	5.3	398	-		113		0646670524707
-GubeiQi Sachima	486	2.9	48.6	31.4	28.6	0.9	14.3	143	-		35		0804467194483
+Sprouts Farmers Market Organic Provolone And Orange Peel Saccottini	310	15	40.7	10.6	0.9	1.8	5.3	398	-		113		0646670524707	cup:113
+GubeiQi Sachima	486	2.9	48.6	31.4	28.6	0.9	14.3	143	-		35		0804467194483	pack:35
 Oriental Kopi Teh Tarik Sachet	462	2.5	74	17.5	33			325	-		40		9551016530179
-Sacla Italia Arrabiata	217	1.7	11.7	18.3	5	3.3	2.5	800	-		60		0015229412510
+Sacla Italia Arrabiata	217	1.7	11.7	18.3	5	3.3	2.5	800	-		60		0015229412510	cup:240
 Sacla Tomates burrata	107	5	10	4.9	7		2.8		-		20		06226855
 Sacramento Baking Company Sliced Sourdough	249	9.3	48.8	0.7	0.9	1.9	0	488	-				0098163001156
 Sainsbury's Fast Action Dried Yeast 8 Sachets	329	45.7	18.6	3.4	13.9	21.4	1.2	140	4	1100 170 300 491 516	7		00179768
@@ -104,10 +104,10 @@ Hôtel chocolat Mint Hot Chocolate Sachet	566	7.6	30.9	42.8	27.1	12.1	25.6	8	4	3
 Patak's Creamed Coconut - 4 Sachets	699	7.2	21.9	66	7.3	0	56.6	36	1		50		5011308267045
 Saclà Pesto Roasted Pepper & Crushed Almond	247	4.3	7.1	22	4.1	1.6	3.2	480	3	270			8001060001992
 Saclà Vegan bolognese sauce	74	3.2	6.2	3.8	2.2	1.1	0.5	280	4		100		8001060035973
-Uncle Tobys Oat Porridge Sachet	383	25.7	54.3	5.7	19.3	5.2	1.1	41	4		46		9300605155381
+Uncle Tobys Oat Porridge Sachet	383	25.7	54.3	5.7	19.3	5.2	1.1	41	4		46		9300605155381	satchet:46
 Tesco Cappuccino Sachets	445	9.7	81.9	8.4	57.4	1.9	7.7		4	339 340 472e 501	16		5059697398360
 Sacla Creamy Pesto Pasta Pot	392	15	62.5	8.5	3.2	2.8	3.5		-		80		8001060044319
-Sacla Pasta	359	12.1	71.2	2.5	9.9	2.8			4		80		8001060044326
+Sacla Pasta	359	12.1	71.2	2.5	9.9	2.8			4		80		8001060044326	pot:80
 Sacla Sun-Dried Tomato Pesto	296	4.1	7.9	27	3.9				-				8001060042957
 Marks & Spencer Porridge Sachets Maple Syrup Flavour	358	12.7	61.8	4.6	10.2	9.4	0.7	20	4		36		29312528
 Nestlé Gold Non-Dairy Coconut Latte Instant Coffee x 6 Sachets	31	0.2	4.8	1.1	2.4	0.4	0.9	28	4	1450 170 322 330 500	200		7613036839808
@@ -123,7 +123,7 @@ Uncle Tobys Original Big Bowl Quick Sachets	384	12	56	9.2	1	9.2	1.7	2	1		46		930
 Harraways OATS QUICK SERVE SACHETS Vanilla & Berry	366	12.2	62.2	5.8	17.3	8.9	1.8	13	4		45		9414727000464
 Maggi Sopa de brócolos sachê	26	1	4.6	0.3	1.2		0.1	288	4			1	7613039471555
 Saclà Blue cheese flavour salad dressing	431	0	2	47	1.9	0	5.6	600	4	270 415		1	8001060037052
-Uncle Tobys Big Bowl Quick Sachets Protein Berry Flavour	376	25	54.1	5.7	18.7	5.7	1.1	30	4		46		9300605155398
+Uncle Tobys Big Bowl Quick Sachets Protein Berry Flavour	376	25	54.1	5.7	18.7	5.7	1.1	30	4		46		9300605155398	sachet:46
 Nescafé Gold Non-Dairy Almond Latte Instant Coffee x 6 Sachets	413	4.8	63.4	14.1	2.4	4.9	11.5	432	4	170 322 330 500	16		7613036840941
 Carman's Overnight Chia & Oat Sachets Cacao & Hazelnut	151	5.7	10.6	8		7.7			3		35		9319133338494
 Co Op Golden syrup flavour porridge oat sachets	224	9.9	32	5.6	16	2.6	2.4	80	4				5000128745574
@@ -133,20 +133,20 @@ Clipper: Drinking Chocolate Sachets - 28G	379	12.4	72.3	3.4	70.5		2.1	360					50
 Dunnes Stores Irish Porridge Oats Sachets	109	3.6	19	1.5	0.5	2.9	0.2	12	-		30		5099874296386
 French Mélange Pour Sauce Sachet (BBQ)	278	3.7	74.1	0	18.5		0	6111	-				0066200026103
 Saclà Sauce	205	3.7	7.1	18	6.2	2.3	3.5	600	3				8001060011649
-Soup In A Cup 4x SACHETS S AINA energy BRAMWELLS EXPRESS LESS TH	31	0.9	5.6	0.6	1.1	0	0.3	157	4	392	253		4061462725135
-Lidl 8 Bellarom SACHETS CARAMEL LATTE DELICIOUS AND CRE	36	0.7	6	1							218	1	4335619085169
+Soup In A Cup 4x SACHETS S AINA energy BRAMWELLS EXPRESS LESS TH	31	0.9	5.6	0.6	1.1	0	0.3	157	4	392	253		4061462725135	sachet:253
+Lidl 8 Bellarom SACHETS CARAMEL LATTE DELICIOUS AND CRE	36	0.7	6	1							218	1	4335619085169	sachet:218.5
 Nestle hot chocolate made with pure cocoa sachets	400	4	80	8	68		6	380	-				0065000133530
-Olivieri Bacon and Cheese Sacchettini	280	11	47	4.5	5	1.9	2	330	-		155		0058441900465
+Olivieri Bacon and Cheese Sacchettini	280	11	47	4.5	5	1.9	2	330	-		155		0058441900465	cup:77.5
 Sachets de thé	4	0	0.8	0	0.4	0	0		-				0803809060691
 Sacla Mediterranean olives salad miv	167	0	3.3	16.7	0		0	1800	-				0015229411988
 Saclà Alfredo	133	1.7	8.3	11.7	1.7	3.3	5.8	617	-				0015229411889
 Saclà Pasta sauce	49	1.7	5.5	1.9	4.8	1.3	0.2	272	-				8001060039759
 Schwartz Spanish Chicken & Rice Sachet	277	11.8	44.2	3.8	7	9.6	1	6936	-				5000225007469
-Woolworths Au Concentrated Tomato Paste (4 Foil Saches)	84	3.7	14.6	0.9	11	4.2	0.9	660	-		50		9339687354399
+Woolworths Au Concentrated Tomato Paste (4 Foil Saches)	84	3.7	14.6	0.9	11	4.2	0.9	660	-		50		9339687354399	sachets:50
 Oliveri Chicken and Bacon Sacchettini	303	13.5	42.6	9	1.3	1.9	2.6	432	4		155		0058441002022
 Pams Caramel Latte Instant Coffee Sachets	40	1.2	4.8	1.7	4.7		1.5	4	4	340 472	168	1	9415077379415
 Squellettes en sac	560	6	56	34	4	0	5	980	4	260 270 330 621	50		0060410031667
-Chatime Original Milk Tea Sachet	450	1.5	80	15	55	0	15	75	-		20		4712966680610
+Chatime Original Milk Tea Sachet	450	1.5	80	15	55	0	15	75	-		20		4712966680610	sachet:20
 Egg Sachima	500	7.9	57.9	26.3	26.3	0	11.8	132	4	481			0776703080570
 Lacroix Caramel de pomme au feu sacré	333	0.7	60	10	53.3	0	6.7		-				0827586001081
 Limonade rose(sachet)	2	0	0.2	0	0		0	0	-				0066188062643
@@ -157,12 +157,12 @@ Sacred Life Raw Kombucha	12	0	3.3	0	3.3		0		-				0722430920177
 Flora Basilic sacré Mélange de plantes pour tisane	1	0.1	0.2	0	0	0	0	0	-				0061998036945
 China Brand Brown Sugar Sachima	495	7.4	57.1	26.3	0	0	0	121	-		100		6920300706461
 Chinese Brand Cranberry Sachima	497	7.3	56.1	27.1	0	0	0	129	-		100		6920300706492
-Cult Dans Le Sac Jasmine Rice	129	2.9	29.3	0	0	0	0	2	-		140		0031000620783
-Gaben High Protein Milk Covered Wheat Sachima	461	14.3	42.9	25	14.3	10.7	0	179	-		28		6973532666058
-Harraways Extra Creamy Blueberry Buttermilk Oat Sachets	382	12.9	63.4	6.6	15.7	7.4	2	23	-		35		9414727001386
+Cult Dans Le Sac Jasmine Rice	129	2.9	29.3	0	0	0	0	2	-		140		0031000620783	cup:10
+Gaben High Protein Milk Covered Wheat Sachima	461	14.3	42.9	25	14.3	10.7	0	179	-		28		6973532666058	bar:28
+Harraways Extra Creamy Blueberry Buttermilk Oat Sachets	382	12.9	63.4	6.6	15.7	7.4	2	23	-		35		9414727001386	sachet:35
 O Sole Mio Saccottini Chicken & Bacon	314	13.7	40	11.4	4	1.7	2.3	286	-		175		0779566116165
-Old Country Pasta Sacchettini Roasted Garlic And Asiago With Pesto Sauce	196	7.1	21.8	8.9	0.4	1.3	2.2	182	-		225		0620990002848
-Projo Coffee Sachet	318	50	31.8	0	18.2			341	-		22		0850060536151
+Old Country Pasta Sacchettini Roasted Garlic And Asiago With Pesto Sauce	196	7.1	21.8	8.9	0.4	1.3	2.2	182	-		225		0620990002848	tray:450
+Projo Coffee Sachet	318	50	31.8	0	18.2			341	-		22		0850060536151	packet:22
 Sachima Original	384	8.4	34.2	23.7	0	0		165	-		100		6920300706423
 Sacla Cacciatora	97	1	8.2	6.4	4.9	1.3		275	-		100		8001060044142
 Sacla Italia Cacio E Pepe Sauce	117	1.7	5	10	1.7	0	3.3	683	-		60	1	0015229412558

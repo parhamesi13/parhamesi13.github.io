@@ -110,7 +110,7 @@ Tamima Sardines à l'Huile Végétale	222	24.5	0	13.8	0	0	3.8	480	3				611124919
 Sojasun Dessert végétal, Fruits mixés Mandarine-Citron Vert 4 x 100 g	82	3.7	11.9	2.1	10.7	0	0.3	44	4	331 410	100		3273220083758
 U Boisson végétale soja à la vanille 1l	48	3.2	4.4	1.8	4	0.5	0.3	48	4		200	1	3256223377444
 Sojasun Dessert végétal chocolat intense	98	3.6	15	2.4	12.6	0	0.9	52	4	440	100		3273220085608
-Unconventional Burger Vegetale Classico	221	15	7	14	0.5	3.7	6.5	511	4	461	110		8002670504019
+Unconventional Burger Vegetale Classico	221	15	7	14	0.5	3.7	6.5	511	4	461	110		8002670504019	burger:110
 Pescada Thon a huile végétale	363	20.3	1.3	32.8	0.2	0	5.1	2	3		100		6111184003863
 Sojade Skyr Vegetal Nature	60	7	0.1	3.2	0	0.4	0.5	0	1		100		3273221120049
 Accro Nuggets 100% végétal	275	12	23	14	0.8	3.1	1.4	276	4	100 160c 267 461			3770018934402
@@ -141,7 +141,7 @@ Tofurky Émincé végétal Sty'e Chorizo	236	14.5	9.1	16.4	1.8	2	1.8	618	4	150c 
 La Perla Huile vegetale	800	0	0	90	0		15	0	2			1	0061799015552
 Sans nom Huile végétale	800	0	0	90	0		15	0	-			1	0060383697112
 Protéines Végétales Biologiques Fraise	361	55.6	27.8	5.6	13.9	11.1	1.1	1056	4	414 440 960	36		0828679118402
-Irrésistibles Pizza gusto italiano vegetale	200	10	28	6	3	2	2.5	112	-		385		0059749919326
+Irrésistibles Pizza gusto italiano vegetale	200	10	28	6	3	2	2.5	112	-		385		0059749919326	pizza:385
 Selection Huile végétale	800	0	0	90	0		15	0	2				0059749888783
 Ilios Huile vegetale	800	0	0	90	0		15	0	-				0751488670819
 Mazola Huile vegetale	800	0	0	90	0		15	0	-				0761720000328
@@ -166,7 +166,7 @@ Ametller Origen Burger Vegetal Sabor Pollastre Amb Espinacs	145	12	11.2	7.5	0.6	
 Natura Mama Gelato vegetale al Pistacchio	170	1	25.7	7.3	17	1.7	3.1		-				8052745701119
 Dr Oekter Pizza végétale	190	6.9	22	7.7		2.3			-		100		10008065
 Fanny Trozos de Atún en aceite vegetal	169	14.6	0	11.1	0	0	0	279	-				7750885020343
-Sweets From the Earth S'mores - végétalien	440	4	61.3	20	36	2.7	4	213	-		75		0855144001860
+Sweets From the Earth S'mores - végétalien	440	4	61.3	20	36	2.7	4	213	-		75		0855144001860	cookie:75
 Crous Sandwich complet jambon végétal	243	11.7	28.2	8.9	0.4	0	5.1	480	-		240		00023443
 Le Gaulois Cordon bleu vegetal	245	13	18	13	1.4	1.9	1.6		-		200		11781329
 Zapetti Raviolis vegetal	82	3.8	12.5	1.7	2	1.2	0.2		-		100		10716267
@@ -177,11 +177,11 @@ BioSteel Protéines Végétales Cobbler Aux Bleuets	394	69.7	12.1	6.1	0	3	1.5	10
 Bucegi pate vegetal cu masline	190	3	5.5	17.1	0.3	1.1	2.2	600	4	150 407 415 466			5941341003037
 Vegetalia Proteína de guisante texturizada	347	49.8	16.6	5	2.2	18	1.4	40					8422791011027
 Maison Riviera Délice végétal au lait de coco	100	3	13	4.5	8		4	8	-				0064912086767
-Vegeat Saucisse vegetale	214	17.9	13.1	9.5	4.8	4.8	3.6	333	-		84		0890493001154
+Vegeat Saucisse vegetale	214	17.9	13.1	9.5	4.8	4.8	3.6	333	-		84		0890493001154	cooked sausage:84
 Herta Knacki végétale	264	16	4	20	2.2	2.1	1.4		-		70		0653431037420
 Fontaine santé Saucisse végétale	239	25	8	12.5	1.1	0	3.4	614	-				0770333073018
 Sauce bolognaise végétalienne	28	0.8	6.4	0.4	2.4	0.8	0	416	-			1	0778657969611
-Un Mélange Délicieux De Protéines Végétales Fermentées Beyond Yourself Vegan Protein	341	65.6	6.6	5.9		3.3	4.9	656	4	414 960	30		0666873000013
+Un Mélange Délicieux De Protéines Végétales Fermentées Beyond Yourself Vegan Protein	341	65.6	6.6	5.9		3.3	4.9	656	4	414 960	30		0666873000013	scoop:30.5
 Babybel vegetal	50	0	4	4	0	0	3	150	-				0041757026660
 Mi Corazón Mayo vegetalienne au chipotle	600	3.3	0	66.7	0	0	6.7	467	-		15	1	0628011909039
 Great Value Huile végétale	800	0	0	90	0		15	0	-				0605388931818
@@ -190,11 +190,11 @@ Bonbons ours pétillants végétaliens	320	0	78	0	52		0	80	-				0845547000027
 Breuvage végétal fortifié en poudre	55	3.5	7	1.8	2.5	1.5	1		-				0628504909010
 Cedar Huile végétale	800	0	0	90	0		15	0	-				0062356546038
 Chao fromage végétale	300	0	20	22.5	0		20	900	-				0638031226955
-Dr. Oetker Vegetale Pizza	194	6.7	22	8.2	3.5	2	2.8	970	-		385		4001724050353
+Dr. Oetker Vegetale Pizza	194	6.7	22	8.2	3.5	2	2.8	970	-		385		4001724050353	pizza:385
 Earth Island Vegetalienne caesar style vinaigrette	70	0.2	1	7	0	0	0.5	200	-				0049568683553
 Falafel végétalien	333	13.3	36.7	20	0		1.7	1133	-				0627843464679
 Gateau carotte et noix vegetalien	317	3.2	42.9	14.3	23.8	1.6	3.2	135	-				0083747003701
-Gâteau Cru Végétalien Raw Vegan Cake	374	7.8	26.1	27.7	14.7	2.8	10.7	20	-		95		0628504862117
+Gâteau Cru Végétalien Raw Vegan Cake	374	7.8	26.1	27.7	14.7	2.8	10.7	20	-		95		0628504862117	slice:95
 Habib VTF VEGETABLE GHEE/ghee végétalien	900	0	0	100	0	0	50	0	-				8964000094402
 Hache vegetal	236	18.2	9.1	14.5	0.9		2.3	473	-				0236197307992
 Haché-végé a base vegetale	260	20	10	16	1		2.5	520	-				0043454001452
@@ -209,14 +209,14 @@ Protéines Végétales Biologiques Banana	360	60	24	4	12		1.2	340	-				082867911
 Protéines Végétales Biologiques Vanille Française	360	64	20	4	8		1.2	380	4	410 440			0828679118334
 Saucisses végétales	250	25	8	13.6	1.1		2.3	636	-				0770333073025
 Siggi's Crémeux végétal à la base de noix de coco Nature	126	6.3	4.6	6.9	1.7	0	4.6	54	-				0068200325583
-Shop Santé Vrac Protéine Végétale Vanille	397	75.9	6.9	6.9	0	3.4	6.9	10	-		29		0200026033536
+Shop Santé Vrac Protéine Végétale Vanille	397	75.9	6.9	6.9	0	3.4	6.9	10	-		29		0200026033536	scoop:29
 Nurishh Plant-Based Spread/Tartinade Végétale - Garlic & Herbs	233	6.7	6.7	16.7	0	6.7	3.3	367	-				3073781180879
 Avril Barista Boisson Végétale Soya	42	3.3	3.8	1.5	2.5	0.4	0.2	12	-		240		0990310405070
 Intermarché Lait végétal avoine bio	43	0.5	7.2	1.4	4.7	0.8	0.2		-		200		0254492243517
 Sepia Sardines À L'huile Végétale	144	18.4	0.2	8	0	0	1.6	160	-		125		6111049000051
-Shop Santé Protéine végétale - Vanille	397	75.9	6.9	6.9	0	3.4	6.9	10	-		29		0200026017048
-Vegan Pro Protéines Végétales Au Caramel Au Beurre	375	62.5	18.8	4.7	9.4	9.4	1.6	562	-		32		0438912509241
-État Végétal Anrancinis	220	4	28	10	2	2	6	280	-		100		0628942135866
+Shop Santé Protéine végétale - Vanille	397	75.9	6.9	6.9	0	3.4	6.9	10	-		29		0200026017048	scoop:29
+Vegan Pro Protéines Végétales Au Caramel Au Beurre	375	62.5	18.8	4.7	9.4	9.4	1.6	562	-		32		0438912509241	mesure:32
+État Végétal Anrancinis	220	4	28	10	2	2	6	280	-		100		0628942135866	morceaux:50
 Beurre végétal non salé	800	3	10	80	0	0	60	0	-				0842232010026
 Biscuits Bio avec Protéines Végétales	348	21.7	52.2	4.3	21.7		0.9	348	-				0828679120252
 Boisson végétale avoine	48	0.8	3.2	3.6	2.4	0.4	0.4	48	-				0830764002237

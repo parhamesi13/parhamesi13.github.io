@@ -1,5 +1,5 @@
 Celsius Sparkling Orange	3	0	0.6	0				3	4	330 955	355		0889392000313
-Celebrations • 🇨🇦Leclerc Milk Chocolate Butter Cookie	500	6.7	70	20	36.7	3.3	13.3	183	4	322 500	30		0064042006420
+Celebrations • 🇨🇦Leclerc Milk Chocolate Butter Cookie	500	6.7	70	20	36.7	3.3	13.3	183	4	322 500	30		0064042006420	cookie:15
 Celsius Peach Vibe Sparkling White Peach Edition	3	0	0.6	0				0	4	330 955	355		0889392010190
 Rom Cel Dublu	473	3.1	61	23	55		14	10					5941047835062
 Celsius Tropical Vibe Sparkling Starfruit Pineapple Edition	3	0	0	0	0		0	1	4	330 955	355	1	0889392021394
@@ -8,16 +8,16 @@ Leclerc Celebration 🇨🇦 45% Dk Chocolate, Celebration Butter Cookies	150	2	
 Celebration • 🇨🇦Leclerc Mini Cookies, Chocolate	500	3.8	65.4	26.9	38.5	3.8	17.3	404	4		26		0064042223148
 Celsius Sparkling Kiwi Guava	3	0	0.6	0	0			1	4	330 955	355	1	0889392010145
 Celsius Fizz-free Peach Mango Green Tea	3	0	0	0	0			1	4	330 955	355		0889392010015
-Celsius COSMIC VIBE Sparkling Fruit Punch Edition	3	0.3	0	0				1	4	330 950 955	355	1	0889392001839
+Celsius COSMIC VIBE Sparkling Fruit Punch Edition	3	0.3	0	0				1	4	330 950 955	355	1	0889392001839	can:355
 Celsius Sparkling Cherry Cola	3	0	0	0	0	0	0	1	4	202 330 338 955	355	1	0889392001709
 Celsius Sparkling Grape Rush	3	0	0.6	0		0.6		3	4	170 330 955	355	1	0889392000917
 Celsius Sparkling Watermelon	3	0	0	0.2				1	4	330 955	355	1	0889392003628
 Blanco Niño White Corn Tortilla Chips with Celestún Salt	471	5.7	69.7	20.5	0.7	8.1	1.8	360			28		5391528040216
-Leclerc Celebration 🇨🇦 Caramel Truffle & Milk Chocolate Cookies	467	3.3	70	23.3	46.7	3.3	13.3	150	4	322 500	30		0064042003412
-Celebration Leclerc Chocolate Snack/Biscuits	500	0	65.4	26.9	38.5	3.8	15.4	308	4	322 500	26		0064042555140
-Leclerc 🇨🇦 Milk Chocolate Mini Celebration Butter Cookies	462	7.7	73.1	15.4	30.8	3.8	9.6	269	4	322 500	26		0064042005027
-Leclerc Celebration Caramel Truffle Cookies	469	3.1	68.8	21.9	46.9	3.1	14.1	141	4		32		0064042007151
-Leclerc Celebration Wafer Cookies Vanilla	533	3.3	60	33.3	50	0	20	50	-		30		0064042007311
+Leclerc Celebration 🇨🇦 Caramel Truffle & Milk Chocolate Cookies	467	3.3	70	23.3	46.7	3.3	13.3	150	4	322 500	30		0064042003412	biscuit:15
+Celebration Leclerc Chocolate Snack/Biscuits	500	0	65.4	26.9	38.5	3.8	15.4	308	4	322 500	26		0064042555140	pouch:26
+Leclerc 🇨🇦 Milk Chocolate Mini Celebration Butter Cookies	462	7.7	73.1	15.4	30.8	3.8	9.6	269	4	322 500	26		0064042005027	pouch:26
+Leclerc Celebration Caramel Truffle Cookies	469	3.1	68.8	21.9	46.9	3.1	14.1	141	4		32		0064042007151	biscuit:16
+Leclerc Celebration Wafer Cookies Vanilla	533	3.3	60	33.3	50	0	20	50	-		30		0064042007311	wafer:15
 Celsius Sparkling Wild Berry	3	0	0	0	0	0	0	1	4	330 955	355		0889392000320
 Celcius Mango Lemonade	3	0	0	0	0	0	0	1	4	330 955	355	1	0889392001785
 Celsius RETRO Vibe Sparkling Sherbet Soda	3	0	0	0	0	0	0	1	4	330	355	1	0889392001723
@@ -27,17 +27,17 @@ Celsius Live Fit	3	0	0.7	0	0	0	0	1	4	330 955	355	1	0889392001396
 Celsius PLAYA Vibe Sparkling Pina Colada Edition	3	0	0	0	0	0	0	1	4	330 955	355	1	0889392001747
 Celsius Boisson Pétillante Fraise Fruit De La Passion	3	0	0	0					4	330 950 955	100		6430056289885
 Celsius Energy Energy Drink	3	0.3	0	0				1	4	330 950 955	355		0889392607277
-Mars Celebrations Box	494	5.6	62	24	55	0	14	165	4	322 341 422 471 500 501	100		5000159570701
-President's Choice Blue Menu Celeb original margarine	700	1	0	80	0	0	10	600	4	270	10		0060383778675
-Leclerc Celebration Butter Cookies Chocolate Chip	515	6.1	63.6	27.3	33.3		15.2	379	-		33		0064042006642
-Celsius Blue Razz Lemonade	3	0.3	0	0	0			1	-		355	1	0889392002515
-Celsius Sparkling Watermelon Lemonade Flavour	3	0.3	0	0	0			1	-		355	1	0889392001907
-Leclerc Celebration Mini Cookies	500	3.6	64.3	25	32.1	3.6	17.9	446	-		28		0064042002156
+Mars Celebrations Box	494	5.6	62	24	55	0	14	165	4	322 341 422 471 500 501	100		5000159570701	tsp:100
+President's Choice Blue Menu Celeb original margarine	700	1	0	80	0	0	10	600	4	270	10		0060383778675	tsp:5
+Leclerc Celebration Butter Cookies Chocolate Chip	515	6.1	63.6	27.3	33.3		15.2	379	-		33		0064042006642	cookie:11
+Celsius Blue Razz Lemonade	3	0.3	0	0	0			1	-		355	1	0889392002515	canette:355
+Celsius Sparkling Watermelon Lemonade Flavour	3	0.3	0	0	0			1	-		355	1	0889392001907	can:355
+Leclerc Celebration Mini Cookies	500	3.6	64.3	25	32.1	3.6	17.9	446	-		28		0064042002156	cookie:3.5
 Celsius Peach Mango + Green Tea	3	0.3	0	0	0		0	1	-		335	1	0889392002492
 Leclerc Celebration Churros Style Truffle	469	3.1	68.8	21.9	43.8	3.1	14.1	141	-		32		0064042007335
 Celsius Sparkling Watermelon Lemonade	3	0	0	0	0	0	0	1	4	296 330 955	355	1	0889392001563
 The Hain Celestial Group Plantains Sea Salt Made With Coconut Oil	500	3.6	64.3	28.6	3.6	7.1	21.4	286	3		28		0728229140290
-Hain Celestial Veggie Straws Sea Salt	464	1.8	60.7	25	0.7		1.8	786	4	100	28		0829515302108
+Hain Celestial Veggie Straws Sea Salt	464	1.8	60.7	25	0.7		1.8	786	4	100	28		0829515302108	straw:0.7
 Mars Celebratations	494	5.6	62	24	55		3.8	45	4	322 341 422 471 500 501	27		5000159542753
 Cello Copper Kettle Shaved Parmesan Cheese	393	28.6	3.6	28.6	0	0	21.4	1143	-		28		0088231424109
 Celestial Seasonings Fruit Tea Sampler	0	0	0	0	0			0	4	330	2		0070734055003
@@ -45,7 +45,7 @@ Céliane gluten free Mini fourrés Cacao	480	3.3	71	20	24	2.1	12	156	4	322 412 5
 Celsius live fit Celsius peach vibe	3	0	0	0	0	0	0	0	4	290 330 955	355		6430056289731
 Celsuis Live Fit Sparkling Raspberry Peach Flavour	3	0	0.1	0	0	0	0	0	4	330 950 955	355	1	6430056289779
 Céliane Cookies chocolat noir	458	4.3	72	16.3	40	3	8.4	204	4	322 503			06137941
-Celsius ARCTIC Vibe SPARKLING FROZEN ENERGY EDITION	3	0	0.6	0				1	4	330 955	355		0889392021417
+Celsius ARCTIC Vibe SPARKLING FROZEN ENERGY EDITION	3	0	0.6	0				1	4	330 955	355		0889392021417	can:355
 Celio Oat Casarecce With Oat, Rice & Corn Flour	375	8.9	73.2	4.5	1.8	7.1	0.9	0	-				0085917920344
 Hain Celestial Chips	464	3.6	60.7	25	3.6	3.6	3.6	1000	4		28		0829515302047
 Shortbread Highlanders Cello - Walkers	514	5.2	61.7	26.9	23.5	0	16.8	272	3		24		0039047001176
@@ -54,14 +54,14 @@ Celebration • 🇨🇦 Leclerc Butter Cookies Dark Chocolate	500	6.7	66.7	23.3
 Vichy Celestins	0	0	0	0	0	0	0	1172	1			1	3108021065507
 Cella's 100% Liquid Center Chocolate Covered Cherries	372	2.3	67.4	16.3	53.5	0	9.3	35	4	129 211 322 330	43		0062851520724
 Celsius Tropical Vibe Sparkling Starfruit Pineapple Flavour Caffeinated	3	0.3	0	0	0	0	0	1	4	330 950 955	355	1	0889392607239
-Leclerc Celebration	519	3.7	63	29.6	48.1		18.5	56	4	322	27		0064042006666
-Celsius ARCTIC Vibe Sparkling Frozen Energy	3	0.3	0	0	0			1	4	330 955	355	1	0889392001877
+Leclerc Celebration	519	3.7	63	29.6	48.1		18.5	56	4	322	27		0064042006666	wafer:13.5
+Celsius ARCTIC Vibe Sparkling Frozen Energy	3	0.3	0	0	0			1	4	330 955	355	1	0889392001877	can:355
 Campbells Crème de céleri faible en gras	44	1.2	8.8	0.6	6.4		0.1	300	4	160a			0063211122299
 No Name Celebration Trail Mix	520	16	40	34	30		7	210	-				0060383879877
-Leclerc Celebration Cookies, Amaretto	433	3.3	66.7	20	43.3	3.3	11.7	133	-		30		0064042003535
+Leclerc Celebration Cookies, Amaretto	433	3.3	66.7	20	43.3	3.3	11.7	133	-		30		0064042003535	cookie:15
 Celeb original margarine	700	1	0	80	0	0	10	600	2				0060383778682
-Leclerc Celebration Milk Chocolate Finger Cookies	500	6.7	66.7	23.3	33.3	3.3	16.7	183	-		30		0064042007281
-Leclerc Celebration Butter Cookies Cappuccino Truffle	469	3.1	68.8	21.9	43.8	3.1	14.1	141	-		32		0064042007199
+Leclerc Celebration Milk Chocolate Finger Cookies	500	6.7	66.7	23.3	33.3	3.3	16.7	183	-		30		0064042007281	cookie:7.5
+Leclerc Celebration Butter Cookies Cappuccino Truffle	469	3.1	68.8	21.9	43.8	3.1	14.1	141	-		32		0064042007199	cookie:16
 Celerie	25	1	5	0	0	4	0	170	-				0796631101017
 Celsius Sparkling Raspberry Peach Flavour	3	0	0	0	0		0	0	4	955		1	6430056289205
 Vivien Paille Lentilles vertes cello	328	25	45	1.8	2	16	0.2	20	1		60		3039824100358
@@ -71,7 +71,7 @@ Celestial Seasonings Tension Tamer Herbal Tea	0	0	0	0	0		0	0	1		2		0070734053344
 Celestial Seasonings Country Peach Passion	0	0	0	0	0			0	4		2		0070734053245
 Celestial Seasonings Jammin' Lemon Ginger Herbal Tea	0	0	0	0	0			0	1	330	2		0070734523335
 Celestial seasonings Lemon Zinger Herbal Tea	0	0	0	0	0			0	1	330	2		0070734053177
-Farming for the Future Celery Fingers	221	3.9	20.8	11.7	16.9	0	7.8	65	4	410 412	77		20004200
+Farming for the Future Celery Fingers	221	3.9	20.8	11.7	16.9	0	7.8	65	4	410 412	77		20004200	cup:154
 Celestial Seasonings Honey Vanilla Chamomile Herbal Tea	0	0	0	0	0	0	0	0	1		2		0070734053078
 Déli'Salades Céleri rémoulade	93	1	3.7	7.6	1.7		0.6	480	4	202 300 330			26007120
 Celsius Mango Lemonade	3	0	0.6	0	0	0	0	0	4	955	355	1	6430056289915
@@ -83,13 +83,13 @@ Mars Celebrations	495	5.6	62	24	55		14	168	4	341 422 471 500 501	11		50001595002
 Celnat Protéines de pois	348	51.4	17.2	4.7	3.4	15.6	0.6	16	1				3273120030722
 Aldi Gemüse Celery	7	0.5	0.9	0.2	0.9	1.1	0.1	60	1		80		20341855
 Celsius Sparkling Mango Lemon	3	0	0	0	0	0	0	0	4	950 955	355	1	6430056289892
-Cello Variety Pack Premium Sliced Cheeses	357	21.4	0	32.1	0	0	21.4	786	4	160a 160b	28		0088231421474
+Cello Variety Pack Premium Sliced Cheeses	357	21.4	0	32.1	0	0	21.4	786	4	160a 160b	28		0088231421474	slice:7
 Celsius Sparkling mango lemonade	0	0	0	0				4	4	170 202 211 330 950 955	330	1	9415767053618
 Celtic Bakers Multiseed Sourdough	248	7.7	50.5	2.5	1	3.2	0.6	480	1				5037166010951
 The Hain Celestial Group Portobello Mushroom Creamy Soup	33	0.4	5.4	1	0.8	0.4	0	183	4		240		0084253240444
 Celsius Kiwi strawberry	3	0	0	0	0	0	0	1	4	330 363	355	1	0889392001549
-Taylor farms Carrot chips, broccoli & celery snack pack	94	1.8	6.5	7.1	2.9	1.8	1.2	224	4	330 338 415 621	170		0030223061854
-Celestial Seasonings Red Zinger Herbal Tea	0	0	0	0	0			0	4		2		0070734000027
+Taylor farms Carrot chips, broccoli & celery snack pack	94	1.8	6.5	7.1	2.9	1.8	1.2	224	4	330 338 415 621	170		0030223061854	tray:170
+Celestial Seasonings Red Zinger Herbal Tea	0	0	0	0	0			0	4		2		0070734000027	tea bag:2
 Celsius Fantasy Vibe Sparkling Mango Maracuja Edition	3	0	0.6	0				1	4	330 955	355	1	0889392000597
 Celsius Oasis Vibe	3	0	0	0	0		0		4	330 955			0889392000900
 Hain Celestial garden Veggie STRAWS	464	3.6	67.9	21.4	3.6	3.6	3.6	929	4				0829515310431
@@ -99,50 +99,50 @@ Celestial Seasonings Sleepytime Herbal Tea	0	0	0	0	0			0	1		1		0070734004025
 Celestial Seasonings Raspberry Zinger Herbal Tea	0	0	0	0	0			0	1		2		0070734053160
 The Hain Celestial Group Organic Unsweetened Vanilla Soymilk	42	3.8	2.1	1.9	0.4	0.4	0.2	10	1		240	1	0074873970838
 Hain Celestial garden Veggie Straws Sea Salt	464	3.6	53.6	25	3.6	3.6	1.8	750	4		28		0829515322267
-The Hain Celestial Group garden Veggie Chips ghosts+Bats Sea Salt	429	0	57.1	21.4	0	0		1071	4		14		0829515321840
+The Hain Celestial Group garden Veggie Chips ghosts+Bats Sea Salt	429	0	57.1	21.4	0	0		1071	4		14		0829515321840	bag:14
 Campbell's Condensed Cream of Celery Soup	83	0.8	6.7	5.8	0.8	2.5	0.8	720	4	621	120	1	0051000011619
 Celestial Seasonings Chamomile	0	0	0	0	0			0	1		1		0070734000102
 Celestial Seasonings Wild Berry Zinger	0	0	0	0	0			0	1	330	2		0070734053351
-Selina Naturally Celtic Sea Salt	0	0	0	0	0		0	32000	3		2		0728060104000
+Selina Naturally Celtic Sea Salt	0	0	0	0	0		0	32000	3		2		0728060104000	tsp:6
 Celestial Seasonings Sleepytime Peach	0	0	0	0	0			0	1		1		0070734522260
-Celsius Dragonfruit Lime	174	0	34.8	0				174	4	330 955	6		0889392080766
-Cellucor Creatine	0	0	0	0							5		5056569900355
+Celsius Dragonfruit Lime	174	0	34.8	0				174	4	330 955	6		0889392080766	packet:5.7
+Cellucor Creatine	0	0	0	0							5		5056569900355	tsp:5
 Celsius	3	0	0.6	0	0	0	0	0	-				0889392000740
 Celsius sparkling water live fit	3	0	0.6	0	0	0	0	0	-				0889392000832
-Hain-Celestial Canada Veggie Ham	157	25.5	9.8	2	2	2		725	4	330 407	51		0060822003078
+Hain-Celestial Canada Veggie Ham	157	25.5	9.8	2	2	2		725	4	330 407	51		0060822003078	slice:10.2
 Best Buy Valeur Plus Celebration Trail Mix	500	14	48	28	34	6	6	70	4	322 414	50		0055742551303
 Celsius SPARKLING KIWI GUAVA FLAVOUR ENERGY DRINK	3	0.3	0	0	0	0	0	0	4	330 950 955	355	1	0889392607215
 Celsius Sparkling Orange Flavour Caffeinated Energy Drink	3	0.3	0	0	0	0	0	1	4	330 950 955	355	1	0889392610314
 Celsius Sunset Vibe Energy Drink	3	0.3	0	0	0	0	0	1	4	330 950 955	355	1	0889392607253
-Hain-Celestial Canada Veggie Bologna	129	22.6	3.2	2.4	1.6	1.6	0.3	806	4	330 343 407	62		0060822000060
+Hain-Celestial Canada Veggie Bologna	129	22.6	3.2	2.4	1.6	1.6	0.3	806	4	330 343 407	62		0060822000060	slice:15.5
 Leclerv Célébration mini	500	3.8	65.4	26.9	38.5	3.8	17.3	404	4	322 500	26		06408992
 Selection Cream of Celery Condensed Soup	80	0.8	9.6	3.6	1.6	0.8	0.8	640	4	171 621	125	1	0059749886055
-Leclerc Celebration Cafe Au Lait Wafer Cookies	519	3.7	63	29.6	48.1	0	18.5	74	4	322	27		0064042006659
+Leclerc Celebration Cafe Au Lait Wafer Cookies	519	3.7	63	29.6	48.1	0	18.5	74	4	322	27		0064042006659	wafer:13.5
 Leclerc 🇨🇦 Oatmeal, Celebration Cookies	500	4.2	66.7	25	33.3	4.2	14.6	458	3	500	24		0064042006697
 Campbell's Cream of Celery	72	1.6	8	4.8	0.8	0.8	1.2	658	4	160a	125	1	0063211011616
 Leclerc Celebration Mint Truffle Dark Chocolate 45% Cocoa Butter Cookies	500	6.7	66.7	23.3	43.3		15	150	4	171 322 500	30		0064042003498
-Leclerc Celebrations Mini Cookies Chocolate Chip	500	3.6	67.9	25	32.1	3.6	16.1	357	4	322 471 500	28		0064042002163
-Celsius Sparkling cranberry apple	3	0	0.3	0					4	330 950 955	355	1	0889392003963
+Leclerc Celebrations Mini Cookies Chocolate Chip	500	3.6	67.9	25	32.1	3.6	16.1	357	4	322 471 500	28		0064042002163	biscuit:3.5
+Celsius Sparkling cranberry apple	3	0	0.3	0					4	330 950 955	355	1	0889392003963	can:355
 No Name Cream of celery condensed soup	72	1.6	8.8	3.2	0.8	0.8	0.4	504	4	171	125		0060383059637
 Celebrations Bonbons mix	486	5.4	62.2	24.3	54.1	2.7	16.2	162	-				0058496436032
 Leclerc Celebration cherry truffle	500	6.7	66.7	23.3	40		13.3	133	4	202 211 322 330 406 440 500			0064042003474
 President's Choice Celeb calorie-reduced margarine	350	0	0	40	0		5	600	2				0060383775902
 Aylmer Accents Original Green Pepper, Celery & Onion Petite Cut Stewed	32	0.8	7.2	0	5.6	0.8		152		330	125		0058807659006
-Celebrity Cranberry Cinnamon Goat's Milk Cheese	300	13.3	23.3	15	16.7	0	10	317		202	30		0628520226801
+Celebrity Cranberry Cinnamon Goat's Milk Cheese	300	13.3	23.3	15	16.7	0	10	317		202	30		0628520226801	cm slice:15
 Celsius Vibes Assortiment De Boissons	3	0.3	0	0	0			1	4	330 575 950 955	355	1	0889392001921
 Aylmer Accents Original Green Pepper, Celery & Onion Chunky Stewed Tomatoes	32	0.8	7.2	0	5.6	0.8	0	152	-		125	1	0058807673804
 Del Monte Shredded Celery Root	16	0.8	4	0	1.6		0	208	-				0060000888060
 Leclerc Celebration Bar	429	5.7	77.1	11.4	37.1		5.7	108571	-		35		0064042550923
-Leclerc Celebration Butter Cookies	438	3.1	68.8	18.8	46.9	3.1	10.9	125	-		32		0064042007168
+Leclerc Celebration Butter Cookies	438	3.1	68.8	18.8	46.9	3.1	10.9	125	-		32		0064042007168	cookie:16
 Leclerc Célébration Truffés Fraises et Crème	467	3.3	66.7	23.3	46.7	3.3	13.3	150	-				0064042003481
 Verdania Celery Sticks	18	0.9	3.6	0.2	1.8	1.8	0	82	-		110		0685750050576
-Barilla Cellentani Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012231
-Celebration Mini Cookies And Cream	500	3.6	67.9	25	32.1	3.6	17.9	607	-		28		0064042002170
+Barilla Cellentani Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012231	pack:340
+Celebration Mini Cookies And Cream	500	3.6	67.9	25	32.1	3.6	17.9	607	-		28		0064042002170	biscuit:3.5
 Celestial Seasonings Sleepytime Vanilla Herbal Tea	1	0.1	0.2	0	0		0	0	-				0070734502668
-Celsius Sparkling Shirley Temple	3	0	0.3	0					-		355	1	0889392003222
-Farmer's Market Loblaws Marshmallow Celebration Mini Doughnut	351	5.3	52.6	14	24.6	1.8	6.1	298	-		57		0061483011006
-Leclerc Biscuit Célébration	469	3.1	68.8	21.9	46.9	46.9	14.1	141	-		32		0064042007175
-Leclerc Celebration Gingerbread Butter Cookies	500	6.7	70	20	33.3	3.3	13.3	200	-		30		0064042007113
+Celsius Sparkling Shirley Temple	3	0	0.3	0					-		355	1	0889392003222	can:355
+Farmer's Market Loblaws Marshmallow Celebration Mini Doughnut	351	5.3	52.6	14	24.6	1.8	6.1	298	-		57		0061483011006	doughnut:57
+Leclerc Biscuit Célébration	469	3.1	68.8	21.9	46.9	46.9	14.1	141	-		32		0064042007175	cookie:16
+Leclerc Celebration Gingerbread Butter Cookies	500	6.7	70	20	33.3	3.3	13.3	200	-		30		0064042007113	cookie:15
 Beignes célébration	360	5.3	50.7	17.3	21.3	1.3	6.7	373	-				0813224006822
 Creme de celeri	104	1.6	8	7.2	0	1.6	0.8	568	-				0061202021019
 Celnat Ultra Fruits Muesli	355	8.9	63	5.5	16	8.9	1.3	8	3		1000		3273120033242
@@ -152,36 +152,36 @@ Celentano Cheese Ravioli Mini Rounds	182	7.3	30	3.6	0.9	0.9	1.8	164	4	407 410 41
 Celsius Sparkling Green Apple Cherry	3	0	0	0	0	0	0	1	4	170 296 330 955	355	1	0889392000863
 Celsius Sparkling Mango Passionfruit	3	0	0.6	0					4	330 955	355	1	0889392021431
 Celsius live fit Electric vibe	1	0	0	0	0	0	0	0	4	330 955	355	1	0889392002706
-Celeste Pepperoni Pizza	247	6.3	33.1	10.6	2.1	2.1	4.9	620	4	160a 250 270 320 321 322 330 407 415	142		0019600046103
+Celeste Pepperoni Pizza	247	6.3	33.1	10.6	2.1	2.1	4.9	620	4	160a 250 270 320 321 322 330 407 415	142		0019600046103	pizza:142
 Celestial Seasonings Peppermint Tea	0	0	0	0	0	7.4	0.2	0	1		2		0070734000089
 Celestial Seasonings Sweet Harvest Pumpkin	0	0	0	0	0			0	4		3		0070734522673
 Celsius Sparkling Lemon Lime energy drink	4	0	0	0	0	0	0	0	4	1450 330	355	1	6430056284460
-The Hain Celestial Group Veggie Turkey (CDN)	157	23.5	11.8	2	2	0	0	569	4	330 340 343 407	51		0060822003061
+The Hain Celestial Group Veggie Turkey (CDN)	157	23.5	11.8	2	2	0	0	569	4	330 340 343 407	51		0060822003061	slice:10.2
 Celestial Seasonings Herbal Tea Sampler	0	0	0	0	0	0	0	0	1	330	2		0070734052439
 The Hain Celestial Group Chip garden veggie cheddar	536	3.6	50	35.7	3.6	3.6	3.6	690	4	270 330	28		0829515321260
 Dole Celery Stalk	18	1.2	3.5	0	0	2.4	0	118	1		85		0033383653211
 The Hain Celestial Group Chicken Noodle Soup	33	2.1	5	1	0.4	1.2	0	56	4	100 414	240		0035742222359
 Celentano 4 cheese Ravioli	192	8.9	24	6.8	1.4	0.7	4.1	301	4	410 412 415			0041646483895
 Celsius Kiwi Guava Lime	188	0	37.7	0	0	0	0	188	4	330 414 955 968			0889392080629
-Field Roast Celebration Roast Plant-Based Roast	256	29.1	14	9.3	1.2	2.3	1.2	640	4		86		0638031301041
+Field Roast Celebration Roast Plant-Based Roast	256	29.1	14	9.3	1.2	2.3	1.2	640	4		86		0638031301041	roast:860
 Campbell's soup cream of celery	50	0.8	8.3	1.7	1.7	0.8	0.4	342	4	270 322 627 631	120	1	0051000065698
 Freshness Guaranteed WHITE MEAT CHICKEN SALAD with Cranberries, Celery and Pecans	240	12	13	16	10	1	2.5	210	4	330	100		0078742223506
 Celeste Original Pizza, 4 Cheese	250	6.1	33.1	10.1	2	2	6.1	595	4	160a 270 322 407 415	148		0019600050308
 The Hain Celestial Group Red Hot Blues Corn Tortilla Chips	500	7.1	64.3	25	0	7.1	1.8	536	4		28		0015839008233
-The Hain Celestial Group Mexican Veggie Ground Round	145	16.4	10.9	5.5	1.8	5.5	0.5	491	4		55		0060822800028
+The Hain Celestial Group Mexican Veggie Ground Round	145	16.4	10.9	5.5	1.8	5.5	0.5	491	4		55		0060822800028	cup:165.2
 Celestial Seasonings Immune Support With Antioxidants Green Tea	0	0	0	0	0			0	4		2		0070734070365
 Celestial Seasonings Sugar Cookie Sleigh Ride Herbal Tea	0	0	0	0	0			0	1		2		0070734053696
-Selina's Celtic Sea Salt	0	0	0	0				32000	3		2		0728060107100
-The Hain Celestial Group Garden veggie straws, vegetable and potato snack	464	3.6	53.6	25	3.6	3.6	1.8	750	4		28		0829515300494
-The wild baker, decorated celebration cupcake cookie	440	4	76	14	32	0	7	360	4	129 132 133 171 336 422	50		0706409147215
-Cello Grill Pack Cheese Slices	381	23.8	0	33.3	0	0	21.4	619	-		21		0088231425663
-Trader Joe's Homestyle Tuna Salad with Albacore Tuna, Celery & Green Onions	284	15	1	25	1		2	310	-		100		00596367
-Celestial Seasonings Sleepytime Melatonin	0	0	0	0							2		0070734546877
+Selina's Celtic Sea Salt	0	0	0	0				32000	3		2		0728060107100	tsp:6
+The Hain Celestial Group Garden veggie straws, vegetable and potato snack	464	3.6	53.6	25	3.6	3.6	1.8	750	4		28		0829515300494	bag:28
+The wild baker, decorated celebration cupcake cookie	440	4	76	14	32	0	7	360	4	129 132 133 171 336 422	50		0706409147215	cookie:50
+Cello Grill Pack Cheese Slices	381	23.8	0	33.3	0	0	21.4	619	-		21		0088231425663	slice:21
+Trader Joe's Homestyle Tuna Salad with Albacore Tuna, Celery & Green Onions	284	15	1	25	1		2	310	-		100		00596367	cup:200
+Celestial Seasonings Sleepytime Melatonin	0	0	0	0							2		0070734546877	tea bag:2
 The Hain Celestial Group Sensible Portions, Garden Veggie Straws, Vegetable And Potato Sna	464	3.6	53.6	25	3.6	3.6	3.6	1088	4		28		0829515321321
 Mr. Lucky Celery Sticks	25	1	5	0	0	4	0	168	-				0796631105527
 Tanimura & Antle Organic Celery Hearts	31	1.5	6.6	0.2	3	3.6	0	178	-		45		0027918000045
 Celsuis	3	0	0	0	0	0	0		-				0889392001136
-Celsius Sparkling Strawberry Watermelon Flavour Energy Drink	3	0	0	0	0	0		0	4	950 955	355	1	6430056289939
+Celsius Sparkling Strawberry Watermelon Flavour Energy Drink	3	0	0	0	0	0		0	4	950 955	355	1	6430056289939	can:355
 Celcius Fantasy vibe - orange	3	0	0	0					4	1450 160a 330 950 955	355	1	6430056289670
 M&S Celeriac Gratin	88	3.1	4.6	6	2.3	1.6	3.5	630	4		225		29373918
 Kotányi Bobkový List Celý	353	7.6	48.6	8.4	48.6	26.3	2.3	23	1				9001414015346
@@ -189,39 +189,39 @@ Celtic Bakers Organic Vermont Sourdough	235	7.6	48.2	1	0.8	6	0.1	1	3		100		50371
 Celeverly Grain free no-grain-ola	536	14.3	39.3	35.7	21.4	10.7	7.1	0	3		28		0850000637009
 Kroger Cream Of Celery Condensed Soup	72	0.8	2.4	4.8	0	3.2	0.8	512	4	627 631	125		0011110837127
 Celebrity Boneless cooked ham	125	17.9	0	3.6	0		1.8	1357	4	250 428			0071270007570
-Celentano large round beef ravioli	186	7.6	28	5.1	0.8	0.8	1.7	254	4	150c 410 412 415 627 631	118		0041646123401
+Celentano large round beef ravioli	186	7.6	28	5.1	0.8	0.8	1.7	254	4	150c 410 412 415 627 631	118		0041646123401	ravioll:29.5
 Celestial Seasonings Authentic Green Tea	0	0	0	0	0			0	1		2		0070734070341
-Cello Protein boost	481	30.8	9.6	36.5	1.9	3.8	11.5	808	4	1400	52		0088231426578
+Cello Protein boost	481	30.8	9.6	36.5	1.9	3.8	11.5	808	4	1400	52		0088231426578	pack:52
 Celsius Sparkling Strawberry Passionfruit	3	0	0	0	0	0	0	1	4	330 955	355	1	0889392001761
 Celsius Sparkling kiwi guava fitness drink	3	0	0.6	0	0	0	0	0	4	101 160a 330 955			0889392010152
 Celsius Spritz Vibe	4	0	0.6	0	0	0	0	0			355	1	0889392003185
-Gomacro Celestial Delight	415	18.5	50.8	18.5	12.3	3.1	5.4	85	4		65		0810039910795
+Gomacro Celestial Delight	415	18.5	50.8	18.5	12.3	3.1	5.4	85	4		65		0810039910795	bar:65
 Great Value Celery Salt	0	0	0	0				30833	2				0078742369952
 Trader Joe's Celebration Cake Pretzels	500	6.7	70	20	46.7	0	20	567	4	1510 160c 270 322 903	30		00803472
 Celcius Celsius Sparkling Grape Slush	2	0	0.4	0			0		4	202 330 641 950 955	473	1	0852480007280
 Celeste Delux Pizza	222	4.8	28.1	9	2.4	1.8	3.6	431	4	171 270 319 321 322 330 331 407 415	167		0019600045809
 Celestial Seasonings Honey Lemon Ginseng Green Tea	0	0	0	0	0		0	0	3		2		0070734070372
 Celestial Seasonings Raspberry Cold Brew Iced Tea	0	0	0	0					1	330			0070734546686
-Cellas Confections Milk chocolate covered cherries mini box	372	2.3	67.4	13.9	51.2	2.3	9.3	47	4	129 211 220 322 330	43		0011228072038
+Cellas Confections Milk chocolate covered cherries mini box	372	2.3	67.4	13.9	51.2	2.3	9.3	47	4	129 211 220 322 330	43		0011228072038	piece:14.3
 Cello Mascarpone	393	7.1	7.1	39.3	3.6	0	28.6	36	3	330	28		0088231100423
-Cellucor Unflavored Creatine Powder	0	0	0	0				5800	1		5		0810390025824
+Cellucor Unflavored Creatine Powder	0	0	0	0				5800	1		5		0810390025824	scoop:5
 Celsius Electric Vibe	10	0	0	0	0		0	5	4	330 950 955	355	1	0889392002676
 Celsius Sparking Lemon Lime	3	0	0.2	0				1	4	330 955	355		0889392000757
-Celsius Sparkling Strawberry Lemonade	3	0	0.6	0					4	101 330 955	355		0889392021455
+Celsius Sparkling Strawberry Lemonade	3	0	0.6	0					4	101 330 955	355		0889392021455	can:355
 Dandy Organic Organic Celery Sticks	18	1.2	3.5	0	1.2	1	0	82	1				0073150153179
-Fresh Celery Heart	18	0.9	2.7	0	1.8	1.8	0	82	1		110		0789707001847
+Fresh Celery Heart	18	0.9	2.7	0	1.8	1.8	0	82	1		110		0789707001847	cup:110
 Ocean Mist Celery	14	0	3.6	0	1.8	1.8	0	105	1		110		0000651511016
 Pure Pacific Organic Celery Sticks	12	1.2	3.5	0	1.2		0	82	1				0740695904305
 Sainsbury's Celery Salt	97	4.4	2.6	6.3	0.5	6.1	0.6	29200	4	551	4		00221627
-The Hain Celestial Group Organic Sunny Days Snack Bars	368	4.7	68.4	7.9	31.6	0	0	237	4	330 336 414 422 440 500	19		0023923204584
+The Hain Celestial Group Organic Sunny Days Snack Bars	368	4.7	68.4	7.9	31.6	0	0	237	4	330 336 414 422 440 500	19		0023923204584	bar:19
 Celeste Zesty 4 Cheese Pizza	250	6.1	33.1	10.1	1.4	1.4	3.7	0	4	160a 202 322 415	148		0019600044000
 Celestial Seasonings Gingerbread Spice	0	0	0	0	0			0	4		3		0070734053689
-Cella's Confections Cella's, Milk Chocolate	372	2.3	62.8	13.9	53.5	2.3	8.1	35	4	129 330	43		0011228000161
+Cella's Confections Cella's, Milk Chocolate	372	2.3	62.8	13.9	53.5	2.3	8.1	35	4	129 330	43		0011228000161	piece:14.3
 Celsius Sparkling Snowball Frost Flavour Energy Drink	3	0.3	0	0	0		0	0	4	160a 330 950 955	355	1	6430056284385
-Jmb Organic Organic Celery Sticks	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0899049002577
+Jmb Organic Organic Celery Sticks	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0899049002577	stalk:42.5
 Kirkland Grain + Celery Salad W/ Apple Cider Vinaigrette	180	4	27	7	11	6	0	190	4	150c 415	100		0247492013129
 Pacific Foods Organic Cream of Celery Condensed Soup	58	0.8	9.2	1.7	0.8	0	1.7	533	3		120		0052603289658
-Stouffer's Freshly made egg noodles, tuna, mushrooms, celery & peas in a creamy	115	5.9	11.2	5.3	2.1	0.6	1.8	235	4	270	340		0013800447883
+Stouffer's Freshly made egg noodles, tuna, mushrooms, celery & peas in a creamy	115	5.9	11.2	5.3	2.1	0.6	1.8	235	4	270	340		0013800447883	package:340
 The Rain Celestial Group Safflower Mayonnaise	714	0	0	78.6	0	0	7.1	571	4	306	14		0023254313016
 Celentano Cheese Ravioli	176	8.1	26.4	4.1	1.1	0.7	1.6	0	4	407 410 412 415	148		0041646124057
 Celery Sticks	10	0.5	1.3	0.5	1.3	1.1	0.1				8		00045766
@@ -237,13 +237,13 @@ Cella's Delicious Cherries Covered with Real Milk Chocolate	393	3.6	67.9	16.1	53
 H-E-B Cream of Celery	80	0.8	8	4.8	2.4	0.8	0.8	0	-		125		0041220458967
 Arden's Garden Super Celery	66	3	14	0	8	5	0	151	-		450	1	0602804011208
 Béquet Celtic Sea Salt	500	0	73.5	26.5	52.9	0	14.7	676	4				0858372001008
-Celeste Pizza for e	243	4.9	34	9.7	2.1	2.1	4.9	542	4	160a 322 415	144		0019600046301
+Celeste Pizza for e	243	4.9	34	9.7	2.1	2.1	4.9	542	4	160a 322 415	144		0019600046301	pizza:144
 Celestial Seasonings Energy Tea Green Tea	0	0	0	0					1		23		0070734544835
 Celia's Lentils	360	30	60	1	2	30	0	0	-				0715001111029
 Cello Copper Kettle Parmesan	393	28.6	3.6	28.6	0	0	21.4	679	3				0088231415688
-Cello Parmigiano reggiano	393	32.1	3.6	28.6	0	0	21.4	643	3		28		0088231997009
+Cello Parmigiano reggiano	393	32.1	3.6	28.6	0	0	21.4	643	3		28		0088231997009	cup:112
 Cornish Sea Salt Celtic Sea Salt Flakes	0	0	0	0	0	0	0	37700	2		1		0850050057260
-Dei Fratelli Petite Diced Tomatoes Onion, Celery & Peppers	28	0.8	6.5	0	4.9	0.8	0	171	3	330	123		0070900502065
+Dei Fratelli Petite Diced Tomatoes Onion, Celery & Peppers	28	0.8	6.5	0	4.9	0.8	0	171	3	330	123		0070900502065	cup:246
 Kirkland Signature Grain + Celery Salad With Apple Cider Vinaigrette	180	4	27	7	11	6	0	190	4	415	100		0247492113027
 Lakewood Organic Pure Celery	17	0.4	3.3	0	1.7	0.4	0	125	1				0042608470250
 Schwartz Celery Salt	100	5.3	5.9	5	0		0.4	29652	4	551			50019953
@@ -251,73 +251,73 @@ Suja Celery Juice	14	0.6	3.1	0.1	1.4	0	0	76	1		237	1	0818617022601
 The Hain Celestial Group Gen Mai Cha With Matcha	0	0	0	0	0	0	0	0	1		5		0070734529771
 The Hain Celestial Group Organic Carrots & Broccoli Baby Food Puree	20	0	4	0	2	2	0	20			99		0023923330320
 The Hain Celestial Group Organic Plus Plain Soymilk	51	3.4	4.7	1.9	4.2	0.4	0.2	56	4	407	240	1	0074873962000
-The Hain Celestial Group Seafood Stock	4	0.4	0.4	0	0	0	0	83	4		240	1	0084253243032
+The Hain Celestial Group Seafood Stock	4	0.4	0.4	0	0	0	0	83	4		240	1	0084253243032	cup:240
 The Hain Celestial Group Unsweetened almond drink	21	0.4	1.2	1.5	0.4	0.4	0	56	4	322 341 407 418	240	1	0084253268325
-Campbell's Condensed soups 98% fat free cream of celery	48	0.8	7.2	2	0.8	0.8	0.4	520	4	322 621	125		0051000115522
-Celestial Seasonings Tangerine Orange Zinger	0	0	0	0	0			0	4	322	2		0070734053184
+Campbell's Condensed soups 98% fat free cream of celery	48	0.8	7.2	2	0.8	0.8	0.4	520	4	322 621	125		0051000115522	cup:250
+Celestial Seasonings Tangerine Orange Zinger	0	0	0	0	0			0	4	322	2		0070734053184	tea bag:2
 Celestial seasonings, caffeine free herbal tea, sleepytime vanilla	0	0	0	0	0			0	1		1		0070734516542
-Dandy Celery Sticks	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0073150652009
+Dandy Celery Sticks	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0073150652009	stick:21.2
 Dole Celery	18	0.9	2.7	0	1.8	1.8	0	83	1		111		0071430045480
-Suja, elements, king of greens juice, apple, celery, cucumber, kale,	31	0.6	7.1	0	5.9	0	0	16	1		354	1	0094922452016
+Suja, elements, king of greens juice, apple, celery, cucumber, kale,	31	0.6	7.1	0	5.9	0	0	16	1		354	1	0094922452016	bottle:354
 The Hain Celestial Group Matcha Green Tea	0	0	0	0	0			0	1		1		0070734536076
 The Hain Celestial Group Sensible Portions, Apple Straws, Multigrain Snack, Cinnamon	500	3.6	60.7	25	10.7	3.6	3.6	268	4	296	28		0829515302900
-The Hain Celestial Group Spanish Pilaf	356	8.9	75.6	1.1	2.2	4.4	0	1038	3		45		0072934692415
+The Hain Celestial Group Spanish Pilaf	356	8.9	75.6	1.1	2.2	4.4	0	1038	3		45		0072934692415	cup:180
 The Hain Celestial Group Sweet Plantains Made With Coconut Oil	500	3.6	64.3	25	10.7	7.1	1.8	18	3		28		0728229140283
-The Hain Celestial Group Veggie Salami	154	23.1	9.6	1.9	1.9	1.9	0	692	4	407	52		0060822001111
+The Hain Celestial Group Veggie Salami	154	23.1	9.6	1.9	1.9	1.9	0	692	4	407	52		0060822001111	slice:10.4
 Celestial seasonings, coconut thai chai, red tea, exotic spices	0	0	0	0	0			0	4	322	3		0070734055096
 Celestial Seasoning Candy Cane Lane Green Tea	0	0	0	0	0			0	1		2		0070734100727
 Celestial Seasonings Black Cherry Berry	0	0	0	0	0			0	1		2		0070734053191
 Celestial Seasonings Decaf Green Tea	0	0	0	0	0			0	1		2		0070734005152
-Celestial Seasonings Half & Half Cold Brew Black Tea With Natural Lemonade Flavor	0	0	0	0	0			0	4	330	2		0070734527432
+Celestial Seasonings Half & Half Cold Brew Black Tea With Natural Lemonade Flavor	0	0	0	0	0			0	4	330	2		0070734527432	teg bag:2
 Celestial Seasonings Rooibos Madagascar Vanilla Red Herbal Tea	0	0	0	0	0			0	4		2		0070734070761
 Celestial Seasonings Sleepytime Decaf Lemon Jasmine Green Tea	0	0	0	0	0			0	1		2		0070734519505
 Celestial Seasonings Sleepytime Honey	0	0	0	0	0			0	3		1		0070734529672
-Celia's, chick peas	360	20	60	6	10	18	0	20	1		50		0094922439642
-Dandy Organic Celery	18	0.9	4.5	0	0	1.8	0	91	1		110		0073150126548
-Delgrosso Vodka celebration ultra-premium pasta sauce	74	1.6	5.7	4.9	4.1	1.6	2	418	3	330	122		0074908360276
+Celia's, chick peas	360	20	60	6	10	18	0	20	1		50		0094922439642	cup:200
+Dandy Organic Celery	18	0.9	4.5	0	0	1.8	0	91	1		110		0073150126548	medium branche:55
+Delgrosso Vodka celebration ultra-premium pasta sauce	74	1.6	5.7	4.9	4.1	1.6	2	418	3	330	122		0074908360276	cup:244
 Field Roast Sage & Garlic Plant-Based Celebration Roast	235	25.9	14.1	8.2	3.5	5.9	1.8	600	4	407	85		0638031601042
-Great value, cream of celery condensed soup	57	0.8	7.3	2.4	0.8	0	0	528	4	621	123		0078742229027
-Little Debbie Celebrate America! Cakes	446	1.4	64.9	20.3	47.3	0	10.8	176	4	129 132 133 171 200 322 407 414 433 435 466 471 491 500 541	74		0024300045035
+Great value, cream of celery condensed soup	57	0.8	7.3	2.4	0.8	0	0	528	4	621	123		0078742229027	cup:246
+Little Debbie Celebrate America! Cakes	446	1.4	64.9	20.3	47.3	0	10.8	176	4	129 132 133 171 200 322 407 414 433 435 466 471 491 500 541	74		0024300045035	cake:37
 Mr. Lucky Organic Celery	25	1	5	0	0	4	0	140	-				0796631105114
-The Grain & Salt Society Selina Naturally, Celtic Sea Salt	0	0	0	0				28889			1		0728060901005
+The Grain & Salt Society Selina Naturally, Celtic Sea Salt	0	0	0	0				28889			1		0728060901005	tsp:5.4
 The Hain Celestial Group Apple Ginger Go	36	0.2	8.9	0	7.4	0.2	0	2	1		473	1	0852043003612
-The Hain Celestial Group Celestial, Lattes Dirty Chai Tea + Espresso	50	0	12.5	0	11.7	0	0	12	4	330 415	120	1	0070734529849
-The Hain Celestial Group James Keiller & Son, Dundee Orange Marmalade Preserves	250	0	65	0	65			50	4	330 331 440	20		0059644990109
-The Hain Celestial Group Potato, Kale & Quinoa Bites	161	5.4	23.2	4.5	3.6	3.6	0	696	3		56		0060822008684
-The Hain Celestial Group Vegan Wild Mushroom Gravy	16	0	4.7	0	0	0	0	266	4	150c 415	64		0084253246262
+The Hain Celestial Group Celestial, Lattes Dirty Chai Tea + Espresso	50	0	12.5	0	11.7	0	0	12	4	330 415	120	1	0070734529849	cup:240
+The Hain Celestial Group James Keiller & Son, Dundee Orange Marmalade Preserves	250	0	65	0	65			50	4	330 331 440	20		0059644990109	tbsp:20
+The Hain Celestial Group Potato, Kale & Quinoa Bites	161	5.4	23.2	4.5	3.6	3.6	0	696	3		56		0060822008684	piece:14
+The Hain Celestial Group Vegan Wild Mushroom Gravy	16	0	4.7	0	0	0	0	266	4	150c 415	64		0084253246262	cup:256
 The Hain Celestial Group West Soy, Low Fat Soymilk Drink	25	1.7	2.5	0.8	2.5	0.4	0	33	3		240	1	0074873968125
 Béquet Caramel Caramel Cup minis Celtic Sea Salt Caramel	500	3.6	60.7	32.1	53.6		17.9	286	4	322			0810084400791
 Béquet Caramel Celtic Sea Salt	500	0	70.6	23.5	52.9	0	14.7	676	4				0858372001657
 Celebrations eggs	528	7.5	59	29	58		17	108	-				5000159539302
-Cellone's Italian Bread	214	8.9	46.4	0.9	1.8	1.8		411	4	282 472e 481 930	56		0070545400009
-Dandy Celery	18	1.2	3.5	0		1.2		82			85		0033383904047
-Celcius Celsius Live Fit Cranberry Lemon	0	0	0	0	0	0	0	0	4	330 575 955 968	6		0889392088625
+Cellone's Italian Bread	214	8.9	46.4	0.9	1.8	1.8		411	4	282 472e 481 930	56		0070545400009	slice:28
+Dandy Celery	18	1.2	3.5	0		1.2		82			85		0033383904047	branch:42.5
+Celcius Celsius Live Fit Cranberry Lemon	0	0	0	0	0	0	0	0	4	330 575 955 968	6		0889392088625	stick:5.5
 Celebrity Luncheon Loaf	250	14.3	7.1	17.9	0		7.1	1071	-				0071270399125
 Celestial Seasonings Sleepytime With Probiotics	0	0	0	0	0	0	0	0					0070734546723
-Cello Pecorino Romano Grated Cheese	400	20	0	30	0	0	20	2100	-		5		0088231990727
+Cello Pecorino Romano Grated Cheese	400	20	0	30	0	0	20	2100	-		5		0088231990727	tbsp:5
 Celsius Live Fit Celsius Watermelon Ice	2	0.2	0	0				1	-		473	1	0852480007273
 Feta crumbles - Cello	250	14.3	7.1	21.4		3.6	12.5		-		28		0088231424406
-Friendly's Friendlys celebration ice cream cake	343	3	44	18.1	35.5	0.6	8.4	108	-		166		0029839700189
-Kroger Celery Bites	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0011110655134
-Lenders Celebrations Oatmeal Cookies	500	4.2	62.5	25	33.3	4.2	14.6	458	-		24		0064042007274
+Friendly's Friendlys celebration ice cream cake	343	3	44	18.1	35.5	0.6	8.4	108	-		166		0029839700189	cake:166
+Kroger Celery Bites	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0011110655134	cup:85
+Lenders Celebrations Oatmeal Cookies	500	4.2	62.5	25	33.3	4.2	14.6	458	-		24		0064042007274	cookie:12
 Muscletech Cell Tech Creatine - Tropical Citrus Punch	323	2.6	80.7	0	80.7	0	0	0	-		57		0631656715828
 Natalie's Pineapple Cucumber Celery Kale & Zinc	32	0	7.6	0	5.3	0.6	0	16	-		340		0725341067122
 Sainsburys SO Organic Celery	10	0.5	1.3	0.5	1.3	1.1	0.1	76	-				01131963
-The Hain Celestial Group Veggie bacon	123	24.6	3.5	0	0	0	0	772	4	340 343 407 410	57		0060822001159
-Brothers Ice Cream Junior Cones Vanilla Celebration	306	4.6	36.1	15.7	22.2	0.9	12	88	4	1400 322 330 407 410 412 500 903	108		0095411001951
+The Hain Celestial Group Veggie bacon	123	24.6	3.5	0	0	0	0	772	4	340 343 407 410	57		0060822001159	slice:19
+Brothers Ice Cream Junior Cones Vanilla Celebration	306	4.6	36.1	15.7	22.2	0.9	12	88	4	1400 322 330 407 410 412 500 903	108		0095411001951	cone:36
 Hain Celestial Organic Garden Veggie Straws	459	3.5	60	24.7	3.5	3.5	3.5	988	4		28		0829515326593
-Broccoli, carrots, onions, red peppers, celery, water chestnuts &	32	2.1	6.3	0	2.1	3.2	0	26	1		95		0041303023624
+Broccoli, carrots, onions, red peppers, celery, water chestnuts &	32	2.1	6.3	0	2.1	3.2	0	26	1		95		0041303023624	cup:95
 Celebrity Blueberry Goat Cheese	286	10.7	28.6	14.3	25	3.6	8.9	268	-		28		0071270601471
 Celienergy Galletitas de Nuez bañadas en Chocolate Blanco	468	8.9	66.4	23.6	32.9	2.5	10.4	214	-				0714604010838
 Costco # 47492 Grain plus celery salad with apple cider vinegarette	180	4	27	7	11	6	0	475	-		100		0247492813323
 Savory cabbage, green cabbage, carrots, celery, green onions,	160	3	13	12	6	3	1.5	330	4	407 415	100		20736927
-Savory roasted chicken rice with carrots and celery	357	7.1	76.8	0	3.6	1.8	0	1232	4	554	56		0071072013830
+Savory roasted chicken rice with carrots and celery	357	7.1	76.8	0	3.6	1.8	0	1232	4	554	56		0071072013830	cup:168
 Spice Islands Gourmet Blends, Celery Salt	0	0	0	0				27432			1		04021717
 Todd’s Better Snacks Egg-cellent Protein Puffs	409	36.4	42.4	12.1	6.1	6.1	0	970	4		33		0628011757166
 Costco Deli Grain & Celery Salad With Apple Vinegarette	180	4	27	7	11	6		190	-		100		0247492713425
 Boskovich Celery	18	1.2	3.5	0	1.2		0	82	-				0052867149507
 Celcius Heat - Strawberry Dragonfruit	3	0	0.4	0	0		0	0	4	330 955			0852480007068
-Cellucor Pre-workout	77	0	15.4	0					-		6		0810390028405
+Cellucor Pre-workout	77	0	15.4	0					-		6		0810390028405	scoop:6.5
 Chobani Celebration addition	125	6.2	17.2	3.1	14.1	0.8	2	51	-				0818290019455
 Evolution Fresh Organic Celery Juice	8	0.4	1.3	0	0.2			76	-		450	1	0762357130006
 Lemon cello	0	0	0	0	0	0	0	0					0012993221119
@@ -325,21 +325,21 @@ LesserEvil Lil Puffs, Celestial Cheddar Flavor	429	14.3	57.1	21.4	0		14.3	500	-	
 Marketside Celery Sticks	22	0	2.2	0	2.2	2.2	0	78	-				0681131161510
 Soupreme Creamy Carrot, Potato, Onion, Leek and Celery Soup with Parsley and	45	1.3	4.2	2.7	2		0.5		-				4061459214604
 Winco Foods Cream of Celery condensed soup	80	0.8	8	4.8	0.8	0	0.8	640	-				0070552607101
-Cello Whisps cheese and pretzel bites	500	25	40	30	0	5	20	1800	-		20		0810030720645
+Cello Whisps cheese and pretzel bites	500	25	40	30	0	5	20	1800	-		20		0810030720645	pack:20
 Chef’s Choice Celtic Sea Salt	0	0	0	0	0	0	0	185	-		100		9339337308796
-Costco Grain & Celery Salad with Apple Cider Vinaigrette	180	4	27	7	11	6	0	190	-		100		0247492313106
+Costco Grain & Celery Salad with Apple Cider Vinaigrette	180	4	27	7	11	6	0	190	-		100		0247492313106	th tray:1204.8
 Céleri	15	0.6	2.4	0.2	1.3	2.2	0	79	1				0032601031107
-Heb Organics Organic celery	24	1.2	4.7	0	0	3.5	0	129	-		85		0041220707577
+Heb Organics Organic celery	24	1.2	4.7	0	0	3.5	0	129	-		85		0041220707577	stick:42.5
 Celnat Porridge cacao et graines	393	13	38	16	1.8	25	2.9		-		100		00318853
 Church Brothers Farm Celery Hearts - 2	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0885460000100
-Cosmic Bliss Celestial Cappuccino	250	1	17	20	13	1	18	55	-		100		0850034840512
+Cosmic Bliss Celestial Cappuccino	250	1	17	20	13	1	18	55	-		100		0850034840512	cup:149.9
 Costco Grain + Celery Salad Excluding Vinaigrette	225	5	33.8	8.8					-		200		0247492513575
 Costco Grain and Celery Salad with Apple Cider Vinaigrette	180	4	27	7		6			-		100		0247492612087
-Foxy Celery Stivks	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0073574004811
-Heart & Field Celery Sticks	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0850035467541
+Foxy Celery Stivks	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0073574004811	stick:42.5
+Heart & Field Celery Sticks	18	1.2	3.5	0	1.2	1.2	0	82	-		85		0850035467541	stick:42.5
 Kirkland Signature Grain + Celery Salad W/ Apple Cider Vinaigrette	180	4	27	7	11	6	0	150	-		100		0247492613473
 Mary Berry Celebration Rose Cake	416	3.1	63.1	16.7	48.2	0	7	124	4	163 171 202 330 331 334 410 413 415 422 440 450 471 475 500	54		5030765033796
-Tesco Small Chocolate Celebration Cake	462	5.2	51.9	25.5	38.2	2.1	10.9	132	-		61		5018374222848
+Tesco Small Chocolate Celebration Cake	462	5.2	51.9	25.5	38.2	2.1	10.9	132	-		61		5018374222848	of a cake:488
 Celery Powder	200	12.5	37.5	0	0	12.5	0	0	-				0035046113230
 Celcius heat	3	0	0.4	0	0	0	0	0	-				0852480007006
 Celtics sea salt	0	0	0	0				20211	-				0728060120000
@@ -347,7 +347,7 @@ Cremy of celery	67	0.8	6.7	4.2	0.8	0.8	0.8	525	-				0051000011664
 Jims Sliced Whole Cell Wheat Bread	286	10.7	50	3.6	8.9	8.9	0	500	-				0086000115845
 V8 Vegetable hot & spicy with tomato carrot celery chilli	21	0.8	3.6	0.1	2.9	1	0	293	4	330	200	1	9300644702898
 Celsius Sparkling Kiwi Strawberry Flavour	2	0	0	0				43	4	170 202 330 950 955	330		9415767013940
-Marks & Spencer M&S -FOOD- Gastro Cotta Milk Celery gastropub INGR	141	10.1	9.1	6.9	0.8	1.2	3.2	189			400		00485340
+Marks & Spencer M&S -FOOD- Gastro Cotta Milk Celery gastropub INGR	141	10.1	9.1	6.9	0.8	1.2	3.2	189			400		00485340	pack:400
 Mars Foods Celebrations	495	5.5	62.3	24.5	54.9		13.9	161	4	322 341 422 471 500 501	27		5000159562034
 Pure Flourish Celtic Salt	0	0	0	0	0	0	0	38159	2		100		5065017705190
 Co-operative Organic Celery	5	0.4	0.7	0.2	0.7	1.3	0.1	48	1		80		5000128702959
@@ -372,7 +372,7 @@ Les jardins de Saint-Felicien snc Carotte et céleri lacto-fermenté	40	0.8	8	0	
 Tesco Celery	8	0.5	0.9	0.2	0.9	1.1	0.1	392	1				03488805
 Celebrations Hotchocolate	395	4.8	78	6					-		25		5056357910924
 Cellucor C4 Pre-Workout	0	0	0	0					-		7		5056569901284
-Waitrose Celeriac remoulade	335	1.3	9.9	33	6.3	1.8	2.3	388	3		110		5000169384091
+Waitrose Celeriac remoulade	335	1.3	9.9	33	6.3	1.8	2.3	388	3		110		5000169384091	pack:220
 Celsius Sparkling Orangesicle	0	0	0	0					4	202 211 330 641 950 955		1	0852480007884
 Muscletech CELLTECH creactor	0	0	0	0	0	0	0	35714	-				0631656346763
 Tesco Organic Celery	10	0.5	0.9	0.2	0.9	1.1	0.2	112	1				03242636
@@ -381,74 +381,74 @@ Celsius Live Fit Celsius Sparkling Kiwi Guava	1	0	0	0					4	330 950	355	1	643005
 Club house Sel de céleri	4	0.1	0.6	0.1	0.3	0.5	0	29918	2				0066200011635
 Celebrations Hollow Egg	528	5.5	62.3	24.2	44	0	13.9	172	4	322	27		5000159569194
 Lewis & Green Caterpillar Celebration Cake	452	3.2	63	20.2	45	1.7	9.7	334	-				5099823013637
-Cadbury Celebrations Caramel	476	4.8	61.9	23.8	52.4	0	11.9	167	4	322 442 476 500	42		0061200019445
+Cadbury Celebrations Caramel	476	4.8	61.9	23.8	52.4	0	11.9	167	4	322 442 476 500	42		0061200019445	piece:10.5
 0 Energy Drink £1.50 Celsius. Le Fit Sparkling Str	3	0	0	0			0		4	955	355	1	6430056289946
 Biscuits au beurre et chocolat au lait - Célébration Leclerc	160	2	21	7	11	1	4	60	-				42226420
-Cadbury Celebrations Milk Chocolates with Assorted Fillings	524	7.1	57.1	31	52.4	2.4	16.7	95	4	322 442 476 500	42		0061200019896
+Cadbury Celebrations Milk Chocolates with Assorted Fillings	524	7.1	57.1	31	52.4	2.4	16.7	95	4	322 442 476 500	42		0061200019896	assorted piece:10.5
 Celery	18	0.9	4.5	0	1.8	1.4	0	80					0738761700197
-Cellucor C4 Original Pre-workout Pink Lemonade	0	0	0	0					-		6		0842595120523
+Cellucor C4 Original Pre-workout Pink Lemonade	0	0	0	0					-		6		0842595120523	scoop:6.5
 Handmade Shabghai Wontons Beef Celery Wontons	233	12	35.3	5.3	2	0	1.7	547	-		150		0754169695750
-TC Foods Chicken And Celery Dumplings	120	8.3	15.7	4.2	1.9	1.9	0.9	259	-		108		0628719295328
+TC Foods Chicken And Celery Dumplings	120	8.3	15.7	4.2	1.9	1.9	0.9	259	-		108		0628719295328	piece:18
 Taylor Farms Celery	15	0	4	0	2	2	0	105	-				0030223006046
 Vichy Celestins Original Mineral Water	0	0	0	0				24	1		500	1	0079234259553
 Waitrose Green celery	11	0.5	0.9	0.2	0.9		0	60	-				5000169030257
 Asda Mild & Crunchy Celery	12	0.5	1.4	0.5	1.4	1.5	0.1	75	-				23003460
-Celsius Peach Vibe	3	0	0	0	0	0	0	0	4	955	255	1	6430056289793
+Celsius Peach Vibe	3	0	0	0	0	0	0	0	4	955	255	1	6430056289793	can:255
 Célébration Vanille Ice Cream Sandwiches	178	2.2	26.7	7.8	13.3	1.1	4.4	89	-		90	1	0854787001220
 Compliments Biscuits D'anniversaire Célébrons Le Canada	440	4	67	17	35		9	92	-				0055742546323
 Celebration Vegetable Carousel	55	1.3	5.3	3.2	0	1.6	0	105	-				0282997212998
-Celebrity Goat Cheese	286	17.9	3.6	21.4	0	0	14.3	482	-		30		0628520225606
+Celebrity Goat Cheese	286	17.9	3.6	21.4	0	0	14.3	482	-		30		0628520225606	mm slice:1.5
 Celebrity Sheep Spicy Citrus Sheep Cheese	300	13.3	16.7	20	13.3		11.7	333	-		30		0628520226856
 Charlotte's Celebration á la vanille	405	2.5	49.4	21.5	36.7	0	7.6	430	-				0628834822256
-Charlottes Chocolate Celebration Cake	379	3.4	44.8	20.7	31	2.3	8	368	-		87		0628834879359
+Charlottes Chocolate Celebration Cake	379	3.4	44.8	20.7	31	2.3	8	368	-		87		0628834879359	slice:87
 Cœurs de céleri biologique	18	0.9	2.7	0	0.9	1.8	0	82	-				0850043005728
 Elysée Céleri rave émincé	20	0.8	4.8	0	1.6	2.4	0	592	-		125	1	0060897007926
 Fit Solution Cell Mineral	256	1.5	59.1	1.5	59.1				-		7		7629999014626
 Leclerc Celebration - Butter Coolies Milk Chocolate	533	6.7	70	23.3	36.7		13.3	200	-				0064042221274
 Leclerc Célébration morceaux de biscuits feuille d’étable	429	5.7	77.1	11.4	37.1		5.7	271	-				0064042490922
-Leclerc Mint Truffle Celebration	469	6.2	65.6	21.9	40.6	3.1	14.1	141	-		32		0064042007250
+Leclerc Mint Truffle Celebration	469	6.2	65.6	21.9	40.6	3.1	14.1	141	-		32		0064042007250	cookie:16
 Leclerc célébration Mini	415	3.8	65.4	15.4	30.8	3.8	9.6	231	-				0064042539027
 Pg Salade carottes et céleri-rave	140	1	11	10	7	3	1	240	-				0623798083064
-Todd’s Better Snacks Egg-cellent Protein Puffs Bbq	409	36.4	42.4	12.1	6.1	6.1		970	-		33		0628011757128
+Todd’s Better Snacks Egg-cellent Protein Puffs Bbq	409	36.4	42.4	12.1	6.1	6.1		970	-		33		0628011757128	cup:33
 Vinaigrette célèbre jardin	400	0	0	46.7	0	0	6.7	767	-				0060730117744
 Celebration Fraise	469	3.1	68.8	21.9	46.9	3.1	14.1	141	-		32		0064042007212
-Celebrity Lavender Honey Sheep Cheese	267	13.3	10	20	10	0	13.3	417	-		30		0628520226733
-Charlotte's Vanilla Celebration Cake	380	2.8	49.3	19.7	35.2	0	7	479	-		71		0628834852222
+Celebrity Lavender Honey Sheep Cheese	267	13.3	10	20	10	0	13.3	417	-		30		0628520226733	cm slice:15
+Charlotte's Vanilla Celebration Cake	380	2.8	49.3	19.7	35.2	0	7	479	-		71		0628834852222	sice:71
 Celestial Seasonings Cold Brew Berry Hibiscus	0	0	0	0	0			4	-				0070734546211
-3a Handmade Celery Shrimp Pork Wonton	188	11.8	11.8	11.8	0	3.5	2.9	424	-		85		0783970839329
-Celebration Milk Chocolate Butter Cookies	469	6.2	65.6	18.8	34.4	3.1	12.5	203	-		32		0064042551234
-Celebration Mini Half Coated Mappe Leaf Cookies	462	7.7	73.1	17.3	34.6	0	11.5	308	-		26		0064042223179
-Celebration Vanilla Ice Cream Sandwiches	178	2.2	26.7	7.8	13.3			89	-		90	1	0854121001787
-Celebrations Real Milk Chocolate Butter Biscuits	500	6.7	70	20	36.7	3.3	13.3	217	-		30		0064042577272
-Celebrity Crumbled Goat Cheese	90	5	1	7	1	0	4.5	125	-		100		0628520225668
-Celebrity Onion & Chive	300	16.7	3.3	23.3	3.3	0	15	400	-		30		0628520226825
-Celebrity Sweet Fig Goat Cheese	300	13.3	23.3	16.7			11.7	317	-		30		0628520226924
-Celentano 5 Cheese Ravioli	158	7.9	24.7	3.7	1.4	0.9	1.9	256	-		215		0041646124422
-Cellucor C4 ripped cherry limeade	0	0	0	0					-		6		0842595102642
-Celsius Energy Celsius Orange	3	0.3	0	0	0			1	-		355	1	1886633614314
-Celsius Sparkling Snowball Frost Edition	3	0.3	0	0	0			1	-		355	1	0889392002430
+3a Handmade Celery Shrimp Pork Wonton	188	11.8	11.8	11.8	0	3.5	2.9	424	-		85		0783970839329	piece:28.3
+Celebration Milk Chocolate Butter Cookies	469	6.2	65.6	18.8	34.4	3.1	12.5	203	-		32		0064042551234	cookie:16
+Celebration Mini Half Coated Mappe Leaf Cookies	462	7.7	73.1	17.3	34.6	0	11.5	308	-		26		0064042223179	pouch:26
+Celebration Vanilla Ice Cream Sandwiches	178	2.2	26.7	7.8	13.3			89	-		90	1	0854121001787	sandwich:90
+Celebrations Real Milk Chocolate Butter Biscuits	500	6.7	70	20	36.7	3.3	13.3	217	-		30		0064042577272	biscuit:15
+Celebrity Crumbled Goat Cheese	90	5	1	7	1	0	4.5	125	-		100		0628520225668	tbsp:33.3
+Celebrity Onion & Chive	300	16.7	3.3	23.3	3.3	0	15	400	-		30		0628520226825	tbsp:15
+Celebrity Sweet Fig Goat Cheese	300	13.3	23.3	16.7			11.7	317	-		30		0628520226924	cm slice:20
+Celentano 5 Cheese Ravioli	158	7.9	24.7	3.7	1.4	0.9	1.9	256	-		215		0041646124422	pc:21.5
+Cellucor C4 ripped cherry limeade	0	0	0	0					-		6		0842595102642	scoop:6
+Celsius Energy Celsius Orange	3	0.3	0	0	0			1	-		355	1	1886633614314	can:355
+Celsius Sparkling Snowball Frost Edition	3	0.3	0	0	0			1	-		355	1	0889392002430	can:355
 Co-op Carrot & Celery Mix 16 C	38	1.2	8.8	0.1	3.8	2.5	0	81	-		300		0234065005582
-Compliments Celebrate Canada Cookies	448	3.4	75.9	15.5	41.4	0	6.9	310	-		29		0055742573572
-Compliments Chocolate Celebration Cake	380	2.8	47.9	21.1	35.2	1.4	7	352	-		71		0628834852215
-Célébration Vanilla Truffle Butter Cookies	467	3.3	66.7	23.3	43.3	3.3	13.3	150	-		30		0064042003580
-Evova Egg-Cellent Protein Puffs	409	36.4	39.4	9.1	3	6.1	0	1000	-		33		0628011757241
+Compliments Celebrate Canada Cookies	448	3.4	75.9	15.5	41.4	0	6.9	310	-		29		0055742573572	cookie:14.5
+Compliments Chocolate Celebration Cake	380	2.8	47.9	21.1	35.2	1.4	7	352	-		71		0628834852215	slice:71
+Célébration Vanilla Truffle Butter Cookies	467	3.3	66.7	23.3	43.3	3.3	13.3	150	-		30		0064042003580	biscuit:15
+Evova Egg-Cellent Protein Puffs	409	36.4	39.4	9.1	3	6.1	0	1000	-		33		0628011757241	cup:33
 Fresh Srsrt Foods Carrot And Celery With Ranch Dip	154	0.6	5.8	14.7	3.2	1.3	2.2	263	-		156		0825349018154
 Kirkland Celery Grain Salad	180	4	27	7	11	6			-		100		0212342417266
-Leclerc Celebration Maple Syrup Creme Cookies	483	3.4	75.9	17.2	44.8		8.6	241	-		29		0064042224053
-Leclerc Célébration Layered Cake Milk Chocolate	398	4.4	46	23.9	31.9	0.9	11.5	204	-		113		0622267039205
+Leclerc Celebration Maple Syrup Creme Cookies	483	3.4	75.9	17.2	44.8		8.6	241	-		29		0064042224053	cookie:14.5
+Leclerc Célébration Layered Cake Milk Chocolate	398	4.4	46	23.9	31.9	0.9	11.5	204	-		113		0622267039205	of cake:452
 Light Cellar Super Foods Collagen Peptides	367	90	0	0	0	0	0	567	-		30		00083898
-Loulou's Better Snacks EGG-CELLENT Protein Puffs	409	36.4	42.4	12.1	6.1	6.1	0	697	-		33		0628011757159
-Premiere Moison Turnip, Celery And Apple Soup	24	0.4	4	1	1.6	0.8	0.1	392	-		250	1	0029145683053
-Root Cellar Common Multigrain Bread	100	3.6	17.3	1.8	1.8	2.7		227	-		110		0608275606035
-Root Cellar Common White Dinner Rolls	260	10	48	3	4	2		500	-		50		0508275605946
-Sobeys Carrots And Celery Snack Cup	74	2.6	10	3	3.5	2.6	0.2	148	-		230		0250419803512
-Sobeys Celebration Meat & Cheese Nibbler Tray	309	19.6	2.1	24.7	1	0	14.4	794	-		97		0224546404232
-Sunland Pork & Celery Dumplings	222	8.9	30	7.8	1.1	1.1	1.7	1	-		90		0825316104002
-The Daily Dumpling Wonton Beef And Celery Wontons	207	11.1	32.6	4.4	1.5	0	1.5	474	-		135		00695750
-Todd's Better Snacks Egg-celent Protein Puffs	409	36.4	42.4	9.1	6.1	6.1	0	1030	-		33		0628011757258
-Todd’s Egg-Cellent Protein Puffs	409	36.4	42.4	12.1	6.1	6.1	0	697	-		33		0628011757265
+Loulou's Better Snacks EGG-CELLENT Protein Puffs	409	36.4	42.4	12.1	6.1	6.1	0	697	-		33		0628011757159	cup:33
+Premiere Moison Turnip, Celery And Apple Soup	24	0.4	4	1	1.6	0.8	0.1	392	-		250	1	0029145683053	cup:250
+Root Cellar Common Multigrain Bread	100	3.6	17.3	1.8	1.8	2.7		227	-		110		0608275606035	slice:55
+Root Cellar Common White Dinner Rolls	260	10	48	3	4	2		500	-		50		0508275605946	bun:50
+Sobeys Carrots And Celery Snack Cup	74	2.6	10	3	3.5	2.6	0.2	148	-		230		0250419803512	package:230
+Sobeys Celebration Meat & Cheese Nibbler Tray	309	19.6	2.1	24.7	1	0	14.4	794	-		97		0224546404232	package:678.3
+Sunland Pork & Celery Dumplings	222	8.9	30	7.8	1.1	1.1	1.7	1	-		90		0825316104002	unit:18
+The Daily Dumpling Wonton Beef And Celery Wontons	207	11.1	32.6	4.4	1.5	0	1.5	474	-		135		00695750	piece:27
+Todd's Better Snacks Egg-celent Protein Puffs	409	36.4	42.4	9.1	6.1	6.1	0	1030	-		33		0628011757258	de tasse:33
+Todd’s Egg-Cellent Protein Puffs	409	36.4	42.4	12.1	6.1	6.1	0	697	-		33		0628011757265	cup:33
 Waitrose Celery Salt	39	1.8	2.1	2.1	0.5	2.2	0.2	35952	-				5063210098101
-Whole Foods Chocolate Sprinkle Celebration Cake	441	3.9	67.6	17.6	51	2	7.8	392	-		102		0270992004991
+Whole Foods Chocolate Sprinkle Celebration Cake	441	3.9	67.6	17.6	51	2	7.8	392	-		102		0270992004991	slice:102
 Your Fresh Market Vanilla Celebration Cake	400	2.7	53.3	20	41.3	1.3	6	467	-		75		0627735265193
 Biscuit citron et celerie	467	6.7	62	21.3	25.7		16.3	150	-				5941905045442
 Bûche de célébration	329	5.1	29.1	25.3	24.1	2.5	10.1	76	-				0810175005218

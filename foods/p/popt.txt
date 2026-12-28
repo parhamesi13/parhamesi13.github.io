@@ -1,21 +1,21 @@
-Pop-Tarts PopTarts Frosted Strawberry	385	4.2	74	8.3	32.3	1	2.6	323	4	110 129 133 150a 322 330 341 415 428 450 500	96		0038000317316
-Poptastic Black Sea Salt	500	10	54	30	0	10	4	580			50		0673513800100
-Poptastic Honey Salt Popcorn	480	8	60	26	6	10	5	220	-		50		0673513800308
+Pop-Tarts PopTarts Frosted Strawberry	385	4.2	74	8.3	32.3	1	2.6	323	4	110 129 133 150a 322 330 341 415 428 450 500	96		0038000317316	pastry:48
+Poptastic Black Sea Salt	500	10	54	30	0	10	4	580			50		0673513800100	cup:10
+Poptastic Honey Salt Popcorn	480	8	60	26	6	10	5	220	-		50		0673513800308	cup:10
 Poptopia Caramel Popcorn	480	4	76	16	44	4	3	280	4	322	50		0699137524017
-Poptastic Buttah For Days	480	8	56	28	0	10	4	400	4		50		0673513800209
-Kellogg's Frosted Strawberry Poptarts	385	3.1	72.9	9.4	32.3	1	3.1	333	-		96		0064100138421
-Poptastic	500	10	56	28	2	10	4	480	-		50		0673513519989
-Pop-Tarts PopTarts Frosted Cherry	385	4.2	74	8.3	32.3	1	2.6	323	4	110 129 133 150c 322 330 341 415 428 450 500 903	96		0038000318405
-Poptime Sweet & Spicy Jalapeno Kettle Corn	526	5.3	68.4	23.7	26.3	10.5	2.6	447	3		19		0850053118388
+Poptastic Buttah For Days	480	8	56	28	0	10	4	400	4		50		0673513800209	cup:10
+Kellogg's Frosted Strawberry Poptarts	385	3.1	72.9	9.4	32.3	1	3.1	333	-		96		0064100138421	pastry:48
+Poptastic	500	10	56	28	2	10	4	480	-		50		0673513519989	cup:10
+Pop-Tarts PopTarts Frosted Cherry	385	4.2	74	8.3	32.3	1	2.6	323	4	110 129 133 150c 322 330 341 415 428 450 500 903	96		0038000318405	pastry:48
+Poptime Sweet & Spicy Jalapeno Kettle Corn	526	5.3	68.4	23.7	26.3	10.5	2.6	447	3		19		0850053118388	bag:19
 Poptart	385	3.1	72.9	9.4	31.2	1	3.1	333	-				0038000272998
 Pop-Tarts Poptarts Crunchy Poppers	393	0	78.6	7.1	32.1	0	3.6	375	4	129 133 150c 296 322 330 331 341 401 415 422 428 450 466 471 472e 500	28		0038000295522
 Pop Tarts Poptarts bites	375	2.5	75	7.5	42.5	2.5	3.8	400	-				0038000241765
-Poptart Frosted Lemon Blueberry Crumble	385	3.1	72.9	9.4	31.2	1	3.1	323	4		96		0038000292545
-Poptarts Crunchy Poppers Frosted Brownie Crunch	393	3.6	78.6	5.4	32.1	3.6	3.6	357	4	422	28		0038000295546
+Poptart Frosted Lemon Blueberry Crumble	385	3.1	72.9	9.4	31.2	1	3.1	323	4		96		0038000292545	pastry:48
+Poptarts Crunchy Poppers Frosted Brownie Crunch	393	3.6	78.6	5.4	32.1	3.6	3.6	357	4	422	28		0038000295546	pouch:28
 Poptart Brown Suagr Cinnamon Frosted Strawberry	417	4.2	70.8	13.5	31.2	1	4.7	354	-				0038000221163
 Poptime Creations Everything Bagel & Cream Cheese Flavor	464	7.1	67.9	17.9	3.6		0	1036	-				0850010422183
 Poptime Kettle Cooked Sea Salt	536	10.7	57.1	28.6	0		1.8	571	-				0857220006042
-Poptarts Crunchy Poppers strawberry	393	3.6	78.6	7.1	32.1	3.6	3.6	375	-		28		0038000299124
+Poptarts Crunchy Poppers strawberry	393	3.6	78.6	7.1	32.1	3.6	3.6	375	-		28		0038000299124	pouch:28
 Love-fetti cupcake poptarts	375	2.5	72.5	10	40	2.5	5	400	-				0038000265112
 PopTime Kettle Cooked Popcorn	536	10.7	57.1	28.6	0		1.8	571	-				0857220006189
 Poptopia Cheddar Popcorn	640	8	40	50	0	6	14	500	4		50		0699137524031
@@ -23,14 +23,14 @@ Poptopia Chicago Mix Popcorn	560	6	56	36	18	6	10	340	4	322	50		0699137524048
 Poptime Snack Brands Seasoned Popcorn	20	0.3	2.5	1.1	0.2	0.5	0.2	32	-		1279		0850053118227
 Poptime Kettle Cooked Honey BBQ	440	8	68	18	28	8	0	780	-				0857220006035
 Poptastic Gingerbread Latte Popcorn	491	9.1	60	27.3	9.1	9.1	3.6	155	-		55		0673513800605
-Poptastic Spicy Canadian Cheddah	480	8	56	28	0	8	4	600	-		25		0673513800414
-Poptastic The Real Dill	500	8	56	28	2	10	4	640	-		50		0673513800803
-Unfrosted Strawberry Poptarts	385	5.2	72.9	9.4	26	5.2	3.1	365	-		96		0064100159471
+Poptastic Spicy Canadian Cheddah	480	8	56	28	0	8	4	600	-		25		0673513800414	bag:25
+Poptastic The Real Dill	500	8	56	28	2	10	4	640	-		50		0673513800803	cup:10
+Unfrosted Strawberry Poptarts	385	5.2	72.9	9.4	26	5.2	3.1	365	-		96		0064100159471	pastry:48
 Poptime Kettle Cooked Spicy Jalapeno	500	7.1	60.7	25	0	10.7		714	-		28		0857220006028
-Poptarts Bites Cinnamon Roll	375	2.5	72.5	10	35	2.5	5	350	-		40		0064100148390
-Poptarts S’mores	385	5.2	69.8	9.4	36.5	1	3.1	406	-		96		0064100152373
-Poptastic Popcorn	480	8	56	28	0	8	4	400	-		25		0673513236145
-Poptastic Poppin Ramen Flavoured Popcorn	500	10	56	28	2	10	4	600	-		50		0673513800902
-Poptastic Spicy Canadian Cheddar	500	10	56	28	2	10	4	580	-		50		0765133800407
-Poptastic Strawberry Popcorn	500	8	60	26	12	8	3	240	-		50		0673513800704
+Poptarts Bites Cinnamon Roll	375	2.5	72.5	10	35	2.5	5	350	-		40		0064100148390	pouch:40
+Poptarts S’mores	385	5.2	69.8	9.4	36.5	1	3.1	406	-		96		0064100152373	tartelette:48
+Poptastic Popcorn	480	8	56	28	0	8	4	400	-		25		0673513236145	bag:25
+Poptastic Poppin Ramen Flavoured Popcorn	500	10	56	28	2	10	4	600	-		50		0673513800902	cup:10
+Poptastic Spicy Canadian Cheddar	500	10	56	28	2	10	4	580	-		50		0765133800407	cup:10
+Poptastic Strawberry Popcorn	500	8	60	26	12	8	3	240	-		50		0673513800704	cup:10
 Poptarts bleuets	385	3.1	72.9	9.4	31.2	1	3.1	333	-				0064100142442

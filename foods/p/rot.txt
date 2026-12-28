@@ -1,9 +1,9 @@
 Sodebo Salade & Compagnie Manhattan Œuf Poulet Rôti Fromage Sauce Balsamique	186	8.3	17	8.8	4.1	2.8	2.5	212	4	322 500	320		3242274030056
 Fleury Michon Roti de poulet	106	22	0.5	1.8	0.5	0	0.5	600	4	150a 300	45		3302740075230
-Moser Roth 85% Cocoa Dark Chocolate	640	12	36	48	12	12	28	120	4	322	25		4099100018103
-Moser Roth 70% Dark Chocolate	580	9.3	39.1	40.8	25.7	8.5	24.5	12	4	322	25		4088600132341
+Moser Roth 85% Cocoa Dark Chocolate	640	12	36	48	12	12	28	120	4	322	25		4099100018103	bar:25
+Moser Roth 70% Dark Chocolate	580	9.3	39.1	40.8	25.7	8.5	24.5	12	4	322	25		4088600132341	bar:25
 Fleury Michon Aiguillettes de Poulet Rôti 2 x 75 g	118	24	2	1.5	2		0.2	600	4	326	75		3302740021244
-Moser Roth 70% Cocoa Dark Chocolate	600	8	44	40	28	12	24	0	4	322	25		4099100018080
+Moser Roth 70% Cocoa Dark Chocolate	600	8	44	40	28	12	24	0	4	322	25		4099100018080	bar:25
 Barilla Protein+ Rotini	340	17	68	2	3	10	0.5	0	1		100		0076808533583
 Becel Cuire & rôtir	315	0	0	35	0		7.4	80	4	160a 322	100		17192008
 Moser Roth Organic Peruvian 85% Cocoa Dark Chocolate	597	11	24	48	13	13	29	4	3				4088600201825
@@ -26,12 +26,12 @@ Barilla Chickpea Rotini	339	21.2	60	6.2	3.5	14.1	0.9	0	1		57		0076808008487
 Priano Rotini	357	14.3	73.2	1.8	3.6	3.6	0	0	1		56		4061462588938
 Banza Rotini Made from Chickpeas	339	19.6	60.7	5.4	1.8	8.9	0	18	4	415	56		0857183005670
 Fleury Michon Eminés de Pouler Rôti	167	22	0.8	8.4	0.8		2	440	4	326	75		3302740021220
-Moser Roth Sea Salt Dark Chocolate	551	5.5	54.1	33.6	46.2	5.2	20.3	28	4	322	25		4088600132327
+Moser Roth Sea Salt Dark Chocolate	551	5.5	54.1	33.6	46.2	5.2	20.3	28	4	322	25		4088600132327	bar:25
 Cardinal Rôti de bœuf au jus	120	18	2	5	1	0	2	370	4		100		0063351049005
 Real Canadian Superstore Halal Seasoned Whole Rotisserie Chicken	180	23	0	10	0	0	0	270	3		100		0061483021067
 Simply Rotini	365	10	78.8	1.8	2.4	4	0.5	0	1		85		0060383781842
 Catelli Rotini	353	14.1	69.4	2.4	2.4	9.4	0.5	5			85		0064200115407
-Swiss Chalet Rotisserie-style beef pot pie	202	6	22.5	11.5	0.9	0.9	4.1	413	-		218		0066701009742
+Swiss Chalet Rotisserie-style beef pot pie	202	6	22.5	11.5	0.9	0.9	4.1	413	-		218		0066701009742	pie:654.7
 Moser Roth Dark 90% Cocoa Chocolate	645	11	15	57	8.8	0	35	0	4	322	25		4068263048746
 Bonduelle Taboulé Poulet rôti	177	6.5	19	8	2.5	2.5	0.8	360	4		125		3083681055276
 Daunat Poulet rôti crudités mayonnaise légère	239	8.7	29.1	9.6	3.4	0.7	1.1	348	4	260 261 316 326 330 451	230		3367651002881
@@ -41,25 +41,25 @@ Barilla Gluten Free Rotini	339	7.1	80.4	1.8	0	3.6	0	0	4	471	56		0076808003901
 Lay's Chips saveur poulet rôti	503	6.3	55	27	1.6	5.1	2	256	4	160c 300 306 330 392	30		3168930175186
 Bordeau Chesnel Rillettes de poulet rôti en cocotte	358	15.1	0.5	32.8	0.5	0	15.8	452	3		40		3024720026970
 Fleury Michon La Paëlla Valenciana, poulet rôti, chorizo et fruits de mer	182	11	16	8	0.7	1.2	1.6	276	4	428	400		3302741859105
-Ritter Rotterdam sport e te fondente	609	9.4	20	52	16		33	4	3		100		4000417960009
+Ritter Rotterdam sport e te fondente	609	9.4	20	52	16		33	4	3		100		4000417960009	chocolate:100
 Moser Roth Organic Blonde Chocolate	605	7.9	45.5	43.4	45.1	0	26.3	188	4	322	20		4061463891679
 Giovanni Rana Poulet Rôti au Citron	262	13	29	9.7	4.5	4.6	4.3	560	4		125		8001665726634
 Bordeau chesnel Rillettes de poulet rôti	358	15.1	0.5	32.8	0.5	0	15.8	452	3		40		3024720026895
 Barilla Rotini	321	14.3	68.6	2.7	1.8	12.5	0	0	1		56		0076808006537
-Great Value Rotini	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0078742209999
+Great Value Rotini	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0078742209999	cup:74.7
 Oscar Mayer Deli Fresh Rotisserie Seasoned Chicken Breast	89	14.3	1.8	1.8	1.8	0	0	929	4	407	56		0044700030998
 Barilla Protein+ Penne/Rotini	339	17.6	67	1.8	3.5	8.8	0	0	1		57		0076808012361
 Moser Roth Dark orange almond	560	8	60	32	48	4	18		4	322 330			4099100086287
 Frontier Bakery Roti Plain	309	9.5	54.8	11.9	4.8	2.4	1.2	476	4	202 282 297 415 500	42		0628242841009
-Roti Fresh Original Uncooked roti- chapati	291	7.3	45.5	9.1	1.8	0	0	400			55		0899450002319
-Ronzoni Rotini	321	16.1	69.6	2.7	3.6	8.9	0	0	1		56		0033400721169
+Roti Fresh Original Uncooked roti- chapati	291	7.3	45.5	9.1	1.8	0	0	400			55		0899450002319	roti:55
+Ronzoni Rotini	321	16.1	69.6	2.7	3.6	8.9	0	0	1		56		0033400721169	cup:74.7
 Fleury Michon Rôti de Porc à la Broche	122	23	0.8	3	0.8		1	600	4	300			3302740035067
 Saint Alby Rillettes de Poulet Rôti en cocotte	309	15	2	27	0.5	0.5	8	440	3				20334734
 HappyVore Rôti	189	23	6.3	6.8	2	5.2	0.9	680	4	300 326 406	100		3667439000222
 President's Choice Organic Rotini	348	10.9	71.6	1.2	1	3.4	0.2	1	1		85		0060383691424
-Roti Whole Wheat Roti	260	8	46	7	4	8	2	540	4	202 270 282 297 415 481 500	50		0627265011635
+Roti Whole Wheat Roti	260	8	46	7	4	8	2	540	4	202 270 282 297 415 481 500	50		0627265011635	piece:50
 Sodebo Pasta Salade Poulet Rôti Caesar	170	8.8	13	8.8	0.6	1.9	1.8	284	4		250		3242274700058
-Summer Fresh Summer Rotini Salad	130	3	20	4.5	2	1	1	360	3	330	100		0773200710177
+Summer Fresh Summer Rotini Salad	130	3	20	4.5	2	1	1	360	3	330	100		0773200710177	cup:133.3
 President's Choice Alfredo à l'ail rôti	168	3.2	7.2	14.4	2.4	0.8	7.2	528	4	270 415 900 900a	125	1	0060383986919
 Italpasta Rotini	365	17.6	70.6	1.8	2.4	3.5	0.6	0	1		85		0068062021241
 Bentilia Rotini	357	25	62.5	0	1.8	10.7	0	45					0628055209201
@@ -73,18 +73,18 @@ Primo Rotini Pasta	365	12.9	75.3	1.8	2.4		0.5	0	-				0055900055094
 Tostitos Sauce de poivrons rouges rotis moyenne	10	0	2	0	1	1	0	240	-				0060410016275
 Daunat Champêtre poulet rôti & emmental mimolette	204	7.3	20	10	3.5	1.6	2.7	264	4	160b 262 322 326 415 451 500	320		3367651008456
 Daunat XXL Poulet rôti mayonnaise	259	9.7	26	12	2.6	3.3	1.3	480	4	261 316 326 451	230		3367651002416
-Moser Roth Orange & Almond Dark Chocolate	536	7	51.5	32.4	45.8	6.1	18.1	40	4	322 330 401	25		4088600132297
-Progresso Hearty Chicken & Rotini	38	2.6	5.5	0.6	0	0.4	0.4	281	4	330	235		0041196911169
-Ei Yucateco Chili Sauce rot	0	0	0	0	0		0	1800	4	129 260 330 415	5	1	0816493010019
+Moser Roth Orange & Almond Dark Chocolate	536	7	51.5	32.4	45.8	6.1	18.1	40	4	322 330 401	25		4088600132297	bar:25
+Progresso Hearty Chicken & Rotini	38	2.6	5.5	0.6	0	0.4	0.4	281	4	330	235		0041196911169	cup:235
+Ei Yucateco Chili Sauce rot	0	0	0	0	0		0	1800	4	129 260 330 415	5	1	0816493010019	tsp:5
 Haribo Rotella	298	3.7	69	0.8	38	1.7	0.2	720	4	901 903	25		3103220009635
 BioBio Rote Bete Meerrettich	279	4.3	9.8	24.3	6.6		2.6	520	3				42470854
 Byodo Protein-Knusperecken Rote Linse	395	23	50	11	1.1	4.8	1	393	3				4018462253700
 Costco Hand Pulled Rotisserie Chicken Breast Meat	129	23.5	0	2.9	0	0	0.6	471	4	1400 407	85		0096619102938
-Member's Mark Rotisserie Seasoned Chicken Breast	71	18.6	1.7	2.5	1.7	0	0	1153	4	160c 330	59		0193968320195
+Member's Mark Rotisserie Seasoned Chicken Breast	71	18.6	1.7	2.5	1.7	0	0	1153	4	160c 330	59		0193968320195	slice:19.7
 Veggie Craft Rotini	350	25	63.3	0.8	1.7	8.3	0	25	1		60		0046015175395
-Organic Whole Wheat Rotini Simply Nature	357	12.5	73.2	1.8	3.6	8.9	0	0	-		56		4061462317323
+Organic Whole Wheat Rotini Simply Nature	357	12.5	73.2	1.8	3.6	8.9	0	0	-		56		4061462317323	cup:84
 Marque Repère Rillettes de poulet rôti en cocotte	332	17	0.4	29	0.1	0.5	9	480	4				3661112069339
-Moser Roth Salted Caramel Dark Chocolate	532	5.2	57.2	30.4	51.6	5.6	18.4	172	4	322	25		4088600083995
+Moser Roth Salted Caramel Dark Chocolate	532	5.2	57.2	30.4	51.6	5.6	18.4	172	4	322	25		4088600083995	bar:25
 Moser Roth Chocolate	558	6.5	59	33	44	7.9	21	0	4	322			4088600353289
 Fleury Michon Rôti de Porc 100 % filet*	122	22.2	1.1	3.1	1.1	0	1.1	2	4	150a 250 301	45		3095759060013
 Le Gaulois Filets de Poulet Rôti	136	24	0	4.4	0	0	1.3	433	4				3266980294717
@@ -102,7 +102,7 @@ Moser Roth Dark Chili Chocolate Bars	560	8	56	36	44	4	20	0	4	322	25		40991000862
 Good & Gather Gluten free Red Lentil Rotini	200	15	34	1.5	1		0		1				0085239098844
 Moser Roth Mint Dark Chocolate	552	5.8	50.6	34.6	49	7.4	20.9		4	322	100		4088600132280
 Moser Roth Madagascan Vanilla White Chocolate	600	8	48	44	44	0	28	140	4	322	25		4099100130256
-Barilla ROTINI Fully Cooked	158	6.1	34.3	1.3	0.5	4	0.5	182	3		198		0076808011784
+Barilla ROTINI Fully Cooked	158	6.1	34.3	1.3	0.5	4	0.5	182	3		198		0076808011784	package:198
 Good Wheat Rotini	321	16.1	69.6	1.8	1.8	14.3					56		0850014286071
 New Primal Rotisserie Seasoned Chicken Sticks	214	35.7	3.6	7.1	0	0	1.8	1607	3	330	28		0850064636086
 Reggano Protein Rotini	339	17.9	67.9	1.8	1.8	8.9	0	116	4		56		4061463342003
@@ -118,23 +118,23 @@ Freshness Guaranteed Lemon Pepper Flavored Fully-Cooked Rotisserie Chicken	298	2
 Moser Roth Smooth milk chocolate	564	6.8	52.1	35.8	50.7	2.8	22	75	4	322	100		4088600132365
 Good & Gather Chicken Breast with Rotisserie Style Seasonings	107	16.1	5.4	3.6	1.8	0	0.9	1018	4	392 407	56		0085239046548
 Kühne Rote Beete leicht	34	1.3	5	0.1	4		0.1	120	-				40737720
-Ronzoni Gluten Free Rotini	357	7.1	78.6	2.7	0	3.6	0	0	4	471	56		0071300042144
+Ronzoni Gluten Free Rotini	357	7.1	78.6	2.7	0	3.6	0	0	4	471	56		0071300042144	cup:74.7
 Appleton Farms Rotisserie Chicken	155	22.6	3.6	4.8	1.2	0	1.2	524	4	414	84		4061463704269
-H-E-B Rotini	357	12.5	75	1.8	3.6	3.6	0	0	-		56		0041220220335
+H-E-B Rotini	357	12.5	75	1.8	3.6	3.6	0	0	-		56		0041220220335	cup:74.7
 Moser Roth Edel Bitter 85%	604	11	20	50	14	14	31	0	-				00276611
 Fleury Michon Poulet rôti	167	22.7	0.8	8.4	0.8		2		-		75		6065758913013
-Moser Roth Hazelnut Dark Chocolate	580	7.2	47.2	39.2	40	5.2	19.2	16	4	322	25		4061462693410
+Moser Roth Hazelnut Dark Chocolate	580	7.2	47.2	39.2	40	5.2	19.2	16	4	322	25		4061462693410	bar:25
 Lancia Rotini	300	9	63	1.5	2	3		3000	1		85		0064200130547
 Better than bouillon base de poulet roti	167	16.7	16.7	0	16.7			11333	4		6		0098308002925
-Golden Valley Sukkari Rotab Dates	275	2.5	75	0	62.5	7.5					40		0180339000398
+Golden Valley Sukkari Rotab Dates	275	2.5	75	0	62.5	7.5					40		0180339000398	date:10
 President's Choice Tricolour Rotini	353	12.9	75.3	1.2	2.4	3.5	0.5	18	1		85		0060383186173
 No Name pasta - Tricolor Rotini	365	12.9	77.7	1.8	3.5		0.5						0060383121921
 Pom Pains Hot-Dog Rôti au Val	244	11.1	44.4	3.3	4.4	2.2	0.7	142	4	200 282 322	45		0061077771170
-Blue Menu Whole Grain Rotini	314	11	64	1.5	3.5	7.1	0.5	0	1		85		0060383997748
+Blue Menu Whole Grain Rotini	314	11	64	1.5	3.5	7.1	0.5	0	1		85		0060383997748	package:340
 Mosser Roth Praline Milk Chocolate	562	1.9	54	35	53	0.6	16	12	4	322			4061463100573
 Great Value Arachides rôties et salées	622	22.2	20	51.1	4.4		6.7	333	-				0628915611281
 Irresistibles Noix de cajou rôties	580	16	30	48	4		8	0	-				0059749964944
-Mirch Masala Whole Wheat Roti	220	8	40	3	2	8	2	60	-		50		0011433134460
+Mirch Masala Whole Wheat Roti	220	8	40	3	2	8	2	60	-		50		0011433134460	piece:50
 Pistaches -roties et salées	51	2	2.6	4	0.7		0.4		-				0770338512048
 Poitrine de dinde rotie au four	92	21.1	0	1.3	0		0.1	803	-				0063100084523
 President's Choice amandes de la Californie roties	620	20	22	52	6	10	4	620					0060383037123
@@ -155,11 +155,11 @@ Primo Riche et savoureuse : ail rôti	50	2	10	0	6	2	0	460	-				0055900006768
 Roti de longe de porc	140	19	4	5	3	0	2	370	-				0627907097256
 Rotini Semolina Pasta	353	12.9	70.6	1.8	3.5	3.5	0.4	0	-				0811578039077
 Rôti de poitrine de poulet	90	16	4	1	2		0	780	-				0067714007268
-Santosh Roti	300	10	50	10	2.5	5	2.5	850	-		40		0876681019460
+Santosh Roti	300	10	50	10	2.5	5	2.5	850	-		40		0876681019460	roti:40
 New York Style Bagel Crisps Roasted Garlic Ail Roti	433	10	66.7	15	3.3		1.7	900	-				0081363365104
-Fèves Saveur De Tomates Rôties Épicées Clark	104	5.6	21.6	0.8	4.8	4.8	0.2	328	-		125	1	0064300529401
-Three Farmers Pois Chiches Rôtis	380	20	66	9	4	20	4	160	-		50		0679339000137
-Your Fresh Market Jumbo Portuguese-style Rotisserie Chicken	180	25	0	9	0	0	3	230	-		100		0627735287959
+Fèves Saveur De Tomates Rôties Épicées Clark	104	5.6	21.6	0.8	4.8	4.8	0.2	328	-		125	1	0064300529401	cup:250
+Three Farmers Pois Chiches Rôtis	380	20	66	9	4	20	4	160	-		50		0679339000137	cup:100
+Your Fresh Market Jumbo Portuguese-style Rotisserie Chicken	180	25	0	9	0	0	3	230	-		100		0627735287959	edible portion:100
 Amandes roties non salees	600	20	22	52	4		4	0	-				0059749963169
 Arctic Garden Recolte du marché à rotir	71	2.4	12.9	2.4	2.4	2.4	0	212	-				0055686777272
 Mais roti salé	460	8	72	14	0		2	560	-				0664989609120
@@ -170,7 +170,7 @@ Poivrons rouge rôtis	233	6.7	20	16.7	3.3	3.3	1.7	450	-				0770333224113
 Riz poulet rôti et riz sauvage	378	8.9	82.2	0.9	0	0	0.2	756	-				0058496459840
 Roti wrap Plain Bread	256	10.3	38.5	7.7	5.1	2.6	2.6	487	-				0627265011673
 Rumali Roti	267	8.3	41.7	7.5	5	3.3	2.5	483	-				0627265008673
-Moser Roth Belgian Milk Chocolate Bar	553	6.7	51	35	50	2.7	21	67	4	322	30		4069366126096
+Moser Roth Belgian Milk Chocolate Bar	553	6.7	51	35	50	2.7	21	67	4	322	30		4069366126096	square:6
 O organics Rotini Macaroni Product	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0079893406374
 Peeneland Tutower Senf Rotisseur	96	5.7	3	6.6	3		0.5	400	3			1	4013156032401
 Kroger Protein Rotini	357	19.6	67.9	1.8	1.8	5.4	0	80	3		56		0011110149480
@@ -178,9 +178,9 @@ Aldi Rotisserie Style Pulled Chicken	129	23.5	2.4	2.9	0	0	0	471	4	330	85		409910
 Butterball Turkey breast tenderloins rotisserie	98	18.8	2.7	0.9	0.9	0	0	402	4		112		0022655715900
 Kirkland Seasoned rotisserie chicken	165	22.3	0	8.2	0	0	2.9	541	4	1400 407	85		0023700877451
 Moser Roth Chocolate delice	596	5.8	45	43	43	0	32	32					4061464007598
-Moser Roth Cranberry Dark Chocolate	520	4	64	28	48	8	18	20	4	322 330	25		4061464292437
+Moser Roth Cranberry Dark Chocolate	520	4	64	28	48	8	18	20	4	322 330	25		4061464292437	bar:25
 Moser Roth Extra Creamy Milk Chocolate	537	7.5	55.6	30.8	53.1	2.9	18.7	78	4	322	25		4099100214086
-Mueller's, rotini, enriched macaroni products	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002171
+Mueller's, rotini, enriched macaroni products	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002171	cup:74.7
 Private Selection Italian rotini	357	12.5	73.2	0.9	3.6	3.6	0	0	1		56		0011110089908
 Reggano Pasta Tri Color Rotini	357	14.3	73.2	0	2			27	1		100		4061461923426
 Reggano Pastas Rotini	357	12.5	75	1.8	3.6	3.6	0	0	1		56		4099100334401
@@ -188,45 +188,45 @@ Simply Nature Chickpea Rotini	364	21.8	63.6	2.7	1.8	12.7	0	9	3		55		406146259071
 Time Wise Tomato Basil Rotini Pasta	92	4	16.4	1.8	2.4	2.4	0.2	308	3		250		0056725705515
 Tyson Rotisserie Seasoned Chicken Breast Strips	131	23.8	2.4	3.6	0	0	0.6	429	4		84		0023700051837
 Ancient Harvest Red Lentil & Quinoa Rotini	364	25.5	67.3	1.8	1.8	5.5	0	0	1		55		0089125260308
-Bird's Eye Veggie Pasta Rotini Alfredo	107	7	17.6	3.5	1.1	1.4	1.1	296	3		284		0014500017505
-Birds Eye Protein Veggie Pasta Rotini Marinara	116	7	18.7	1.2	1.8	1.8	0.2	232	4		284		0014500017451
+Bird's Eye Veggie Pasta Rotini Alfredo	107	7	17.6	3.5	1.1	1.4	1.1	296	3		284		0014500017505	container:284
+Birds Eye Protein Veggie Pasta Rotini Marinara	116	7	18.7	1.2	1.8	1.8	0.2	232	4		284		0014500017451	package:284
 Oscar Mayer Rotisserie Seasoned Chicken Breast	89	14.3	1.8	1.8	1.8	0		929	4	211 250 262 281 407	56		0044700031599
 Soules Kitchen Rotisserie Chicken	155	22.6	3.6	4.8	1.2		1.2	524	4	160c 262 322 330 331 339 414 627 631	84		0034695124048
 Combino Fusili (rote Linsen)	351	26	55	1.8	1.5	5.4	0.6	8			100		4056489206859
 Frischpack Cheddar rot	390	25	0.6	32	0.6		20	669	4	160a			4004164011236
 Tolerant Organic Red Lentil Rotini	357	25	58.9	2.7	1.8	10.7	0	0	1		56		0837186006294
 Fresh from Meijer Rotisserie Chicken	190	21.4	0	10.7			3	536	4		84		0719283145598
-O Organics Organic whole wheat macaroni product, rotini	321	12.5	73.2	2.7	3.6	8.9					56		0079893405315
+O Organics Organic whole wheat macaroni product, rotini	321	12.5	73.2	2.7	3.6	8.9					56		0079893405315	cup:56
 Roli Roti Half Chicken Lemon Pepper Sous Vide	190	19	1.2	11.9	1.2	0	3.6	464	3	330			0860000106245
 Zenne Rotini pasta	357	21.4	64.3	2.7	1.8	12.5	0	0	-		56		0850006283712
 Lidl Chef Select High Protein Salat Shaker Rote Linsen & Hähnchen	95	7	12.7	1.1	6	3.2	0.2	0	4	415			4335619504202
 Meßmer Bio Rote Beeren	2	0	0.6	0	0.2		0	0	-				4002221035102
-Moser Roth Chocolate Filling and Chocolate Mousse wrapped in smooth Dark	180	2	13	13	8	4	8	20	4	322 420	30		4061462908347
+Moser Roth Chocolate Filling and Chocolate Mousse wrapped in smooth Dark	180	2	13	13	8	4	8	20	4	322 420	30		4061462908347	bar:30
 Florette Fein & Pikant (Feldaslat, Rucola, Rote Bete)	31	2	3.2	0.5	2.3	2.8	0.1	12	-		100		3280220208128
-Ronzoni Veggie Tricolor Rotini	357	14.3	71.4	1.8	5.4	3.6	0	36	1		56		0071300000632
+Ronzoni Veggie Tricolor Rotini	357	14.3	71.4	1.8	5.4	3.6	0	36	1		56		0071300000632	cup:74.7
 Voelkel START SHOT Rote Bete Ingwer Guarana	36	1	7.5	0.5	6.3		0.1	44				1	4015533066184
-Giant Tri Color Rotini	357	12.5	75	1.8	3.6	3.6	0	18	1		56		0688267097645
+Giant Tri Color Rotini	357	12.5	75	1.8	3.6	3.6	0	18	1		56		0688267097645	cup:84.1
 Good & Gather Tri-Color Rotini	357	14.3	73.2	1.8	3.6	3.6	0	27	1		56		0085239099933
-Hormel Rotisserie seasoned deli chicken breast	89	19.6	0	1.8	0	0	0	839	4	407 500	56		0037600593205
+Hormel Rotisserie seasoned deli chicken breast	89	19.6	0	1.8	0	0	0	839	4	407 500	56		0037600593205	slice:18.7
 Haldiram's Minute Khana bajra roti	267	10	43.3	5	0		1.7	183	-				8904063202420
-Desi Foods Uncooked Roti-Chapati	264	7	40.4	6.1	0	7	0.9	263		202	57		0837654583364
-Moser Roth Chocolate Délice - Milk Chocolate Truffle	600	6.7	50	40	46.7	3.3	30	67	4	322	30		4061462908385
+Desi Foods Uncooked Roti-Chapati	264	7	40.4	6.1	0	7	0.9	263		202	57		0837654583364	chapati:57
+Moser Roth Chocolate Délice - Milk Chocolate Truffle	600	6.7	50	40	46.7	3.3	30	67	4	322	30		4061462908385	bar:30
 Clever Rote Kidney Bohnen	73	5.7	9	0.5	0.5				-				9009865005312
-Moser Roth Strawberry Vanilla White Chocolate	533	6.7	56.7	33.3	50	0	23.3	83	-		30		4061461661069
+Moser Roth Strawberry Vanilla White Chocolate	533	6.7	56.7	33.3	50	0	23.3	83	-		30		4061461661069	bar:30
 FixQuix Rotisserie Style Shredded Chicken	176	28.2	2.4	5.9	1.2	0	1.2	518	-		85		0077400386935
 Freshness Guaranteed Traditional Fully Cooked Rotisserie Chicken	298	22.6	0	22.6	0	0	7.1	298	-		84		0262810503977
 Moser Roth Toffee crunch	560	8	60	32	52		20		-		25		4099100086317
 Soto Bio Crispy Snack Rote Linse	123	3.9	15.2	6		2.6			-				4026584133411
-Wegmans Organic Italian Classics Rotelle	364	12.7	74.5	1.8	3.6	3.6	0	0	-		55		0077890530603
-Moser Roth Chocolate Truffles	500	3.1	59.4	28.1	53.1	1.6	18.8	47	-		32		4069366220800
-Mosser Roth Cocoa dusted truffles	600	3.3	43.3	46.7	40	3.3	40	33	-		30		4061463679581
+Wegmans Organic Italian Classics Rotelle	364	12.7	74.5	1.8	3.6	3.6	0	0	-		55		0077890530603	cup:110
+Moser Roth Chocolate Truffles	500	3.1	59.4	28.1	53.1	1.6	18.8	47	-		32		4069366220800	piece:10.7
+Mosser Roth Cocoa dusted truffles	600	3.3	43.3	46.7	40	3.3	40	33	-		30		4061463679581	truffle:10
 Daunat Poulet rôtis crudités	259	8	32	11	4		1		-		230		00991722
-Moser Roth Chocolate bar	600	8	44	40	28	12	24	0	-		25		9096104018080
+Moser Roth Chocolate bar	600	8	44	40	28	12	24	0	-		25		9096104018080	bar:25
 Riya's Premium whilemeal roti	296	9.1	41.4	8.6	0.8	5.9	0.7	40	3	282 500			5060415522899
 erdbär Freche Freunde - Banane, rote Traube & Aronia Riegel	383	6.4	58	13	28	6.4	1.4	12	3		23		4260249144316
 Melis Poivrons Rouge Roti	40	1.3	7.8	0.5	6.7	0	0.1	468					8699073290764
 Hengstenberg Mildessa Rotkohl	46	1.2	8.4	0.5	8.3	2	0.1	600	3				4008100173460
-Marks & Spencers Flame Baked Roti	266	8	49.1	3.1	2.4	4.6	0.2	300	4	341 422 450 500	80		29135455
+Marks & Spencers Flame Baked Roti	266	8	49.1	3.1	2.4	4.6	0.2	300	4	341 422 450 500	80		29135455	roti:80
 Doritos (Rotate Up Dive In Leaves Zest Lime Flavour Corn C	486	6.2	61	23	2.1	5.7	2	354	4	262 306 330 392 627	100		5000328032047
 Lidl Red Hen Gastro Rotisserie Style Chicken Wings	205	25.2	2.9	10.2	1.6	0	2.6	287	-		100		4335619179165
 K Classic Delikatess Rotkohl	52	1.1	10	0.4	10	1.8	0.1	440	3				4300175162333
@@ -234,18 +234,18 @@ Edeka Rote Bete	74	1	16	0.1	16	1.7	0	400	3				4311501442265
 Heartland Whole Wheat Rotini	210	7	41	1.5	2	5	0	1	1				0047325910195
 Moser Roth Raspberry Almond Dark Chocolate	560	8	60	32	48	8	18	0	4	322 330 401	25		4061464292611
 Barilla Veggie Rotini	339	14.3	73.2	1.8	3.6	7.1	0	9	1		56		0076808002409
-New World Pasta Rotini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0033400601768
+New World Pasta Rotini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0033400601768	cup:74.7
 Roli Roti Pork Carnitas	282	23.5	1.2	21.2	0		8.2	648	3				0860000106252
 Banza Rotini	339	19.6	62.5	5.4	1.8	8.9	0	36	4	415	56		0657493005014
 Barilla Farfalle/Elbows/Rotini	357	12.5	75	1.8	1.8	5.4	0	0	1		56		0076808036305
 Giant Rotini	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0688267071126
 Moser Roth Belgian Chocolate Box in gift packaging	565	6	50.1	37.5	48.6	2.7	20.1	60	4	322	10		4061461455880
 Moser Roth Delice Fine Truffles	600	8	48	44	44	0	32	60	4	322	25		4061463101952
-Reggano Rotini	357	12.5	73.2	1.8	0	3.6	0	0	1		56		4099100003017
-Signature Select Rotini Enriched Macaroni Product	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0021130506842
+Reggano Rotini	357	12.5	73.2	1.8	0	3.6	0	0	1		56		4099100003017	cup:74.7
+Signature Select Rotini Enriched Macaroni Product	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0021130506842	cup:84
 Aldi Red Lentil Rotini	341	21	50	2.4	2	5	0	0	1				4099100156744
 Frederik’s Rotini organic macaroni	357	10.7	75	1.8	3.6	3.6	0	0	1		56		0708820169883
-Giant Whole wheat rotini	321	12.5	71.4	2.7	3.6	10.7	0.5	2	1		56		0688267577505
+Giant Whole wheat rotini	321	12.5	71.4	2.7	3.6	10.7	0.5	2	1		56		0688267577505	cup:84
 Great Value Rotisserie Seasoned Chicken Breast	89	17.9	3.6	0.9	1.8	0	0	804	4	407	56		0078742162041
 Maine Grains Crop Rotation Black Beans	343	22.9	62.9	0	2.9	14.3	0	0	1		35		0854396007316
 Market side traditional chicken Rotisserie chicken	141	25.9	1.2	2.9	0	0	0.6	611	4	330 407	85		0194346487509
@@ -256,24 +256,24 @@ Regano Rotini pasta	357	12.5	73.2	1.8	1.8	7.1	0	0	1		56		4099100346602
 Reggano Tri-Color Rotini	357	12.5	73.2	1.8	0		0		1				4099100002973
 Robert Rothschild roasted pineapple & habanero sauce	194	0	50	0	47.2		0	0	4	330 415			0011246999225
 Roli Roti Island Style Kalua Pork	286	23.8	1.2	21.4	0	0	8.3	786	4		84		0850018829106
-Ronzoni Turmeric rotini pasta	357	14.3	73.2	1.8	1.8	5.4	0	0	1		56		0071300400982
-Ronzoni, supergreens, rotini pasta	357	16.1	71.4	1.8	3.6	7.1	0	80	1		56		0071300006009
+Ronzoni Turmeric rotini pasta	357	14.3	73.2	1.8	1.8	5.4	0	0	1		56		0071300400982	cup:56
+Ronzoni, supergreens, rotini pasta	357	16.1	71.4	1.8	3.6	7.1	0	80	1		56		0071300006009	cup:74.7
 Rotelle Market Basket	357	12.5	75	1.8	3.6	3.6	0	0	1				0049705310182
-San Giorgio Rotelle No. 25	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0033400601256
+San Giorgio Rotelle No. 25	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0033400601256	cup:74.7
 Simply Nature Red Lentil Rotini	339	26.8	64.3	1.8	0	12.5	0	0	1		56		4099100122886
 Tolerant Organic Organic Green Lentil Rotini	365	24.7	62.4	2.4	1.2	10.6	0	0	1		85		0837186006812
-American Italian Pasta Tri-Color Rotini	357	14.3	73.2	1.8	3.6	3.6	0	54	1		56		0047325908550
-Birds Eye Rotini & Vegetables Garlic Butter	96	3.2	17.9	1.3	2.9	1.6	0.6	196	4	160b 412 415	312		0014500024022
+American Italian Pasta Tri-Color Rotini	357	14.3	73.2	1.8	3.6	3.6	0	54	1		56		0047325908550	cup:74.7
+Birds Eye Rotini & Vegetables Garlic Butter	96	3.2	17.9	1.3	2.9	1.6	0.6	196	4	160b 412 415	312		0014500024022	container:312
 Boar's Head Rotisserie Chicken Breast	89	19.6	1.8	1.8	0	1.8	0	768	4		56		0042421500844
 Cc Buchs Rote Bohnen	122	8.7	17	0.5	0.7	7.5	0.1	212	-				7614200011549
 Good & Gather Shredded Rotisserie Seasoned Chicken	155	28.6	1.2	3.6	1.2	1.6	1.2	512	4		84		0085239189382
 Goodles Twistful Thinking Gluten-Free Rotini	368	14	71.9	1.8	1.8	5.3		18	4	415	57		0850031990494
 Meijer Rotelle	382	12.7	76.4	1.8	3.6		0	0	1		55		0041250678458
 Perdue Shortcuts Chicken Breast Strips Rotisserie	119	23.8	1.2	2.4	1.2			571	4	392	84		0072745042386
-Veggipasta Organic Red Lentil Rotini	375	23.2	66.1	1.8	1.8	12.5	0	0	1		56		0850007631154
-Welsley Farms Rotisserie Chicken	214	22.6	0	13.1	0	0	3.6	381	4	407	84		0888670007846
-Creamette Rotelle	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0015100001895
-Creamette Rotini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0015100002564
+Veggipasta Organic Red Lentil Rotini	375	23.2	66.1	1.8	1.8	12.5	0	0	1		56		0850007631154	cup:74.7
+Welsley Farms Rotisserie Chicken	214	22.6	0	13.1	0	0	3.6	381	4	407	84		0888670007846	piece:28
+Creamette Rotelle	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0015100001895	cup:74.7
+Creamette Rotini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0015100002564	cup:74.7
 Kroger SALAD ROTINI Pasta	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0011110850713
 Roth Original Alpine Style Cheese	393	25	0	32.1	0	0	21.4	464	3		28		0736547566708
 Unilever Rotini Pasta In A Creamy Basil And Parmesan Cheese Flavored Sauce	362	12.9	75.9	1.7	3.5	3.5	0.4	828	4	627 631	116		0041000540820
@@ -283,27 +283,27 @@ Aldi Tri color rotini	357	14.3	73.2	1.8	3.6		0		1				4099100068900
 Food for Future Rote Bete-Meerrettich	301	4.3	9.2	27	5.5	2	2.8	480	3				23250161
 Freshness Guaranteed White Meat Chicken Salad Rotisserie Seasoned	230	13	10	13	6	0	2	450	4				0078742223513
 Lunch Mate Rotisserie Seasoned Chicken Breast with Rib Meat	111	15.9	4.8	3.2					4	392 407	63		4099100078695
-Al Fresco Chicken Sausage Rotisserie Seasoned	160	17.9	0	9	0	0	2.6	615	-		78		0030771026428
-Applegate Rotisserie Seasoned Turkey Breast	91	21.8	1.8	0	0	0	0	455	4	392 428	55		0025317385534
-Arya Roti Whole Wheat	302	9.3	48.8	8.1	0	7	0	209			43		0611851678395
-Banza Brown Rice Rotini	357	10.7	75	1.8	0	7.1	0	0	-		56		0850011443996
+Al Fresco Chicken Sausage Rotisserie Seasoned	160	17.9	0	9	0	0	2.6	615	-		78		0030771026428	link:78
+Applegate Rotisserie Seasoned Turkey Breast	91	21.8	1.8	0	0	0	0	455	4	392 428	55		0025317385534	slice:27.5
+Arya Roti Whole Wheat	302	9.3	48.8	8.1	0	7	0	209			43		0611851678395	roti:43
+Banza Brown Rice Rotini	357	10.7	75	1.8	0	7.1	0	0	-		56		0850011443996	cup:74.7
 Campo Verde Rote Bete	37	1.2	6.6	0.1	6.4			0	-		100		4045178002506
-Chickpea & corn rotini pasta	364	18.2	56.4	4.5	3.6	9.1	0	0	1		55		0688267529801
+Chickpea & corn rotini pasta	364	18.2	56.4	4.5	3.6	9.1	0	0	1		55		0688267529801	cup:73.3
 Columbus Craft Meats Rotisserie Seasoned Chicken Breast	125	21.2	1.8	2.6	1.8	0	0	688	4		57		0073007851944
 Good & Gather Rotisserie seasoned chicken breast with rib meat	107	16.1	5.4	3.6	1.8	0	0.9	1018	4	392 407	56		0085239046739
 Good & gather Whole wheat rotini	357	12.5	73.2	2.7	3.6	8.9	0	0	1		56		0085239095461
 H-E-B Rotini Pasta	357	12.5	73.2	2.7	3.6	8.9	0	0	-				0041220176557
-Hyvee Whole wheat macaroni product, rotini	321	12.5	71.4	2.7	3.6	10.7	0	0	1		56		0075450227857
+Hyvee Whole wheat macaroni product, rotini	321	12.5	71.4	2.7	3.6	10.7	0	0	1		56		0075450227857	cup:84
 Lunch Mate Rotisserie Seasoned Chicken Breast	89	17.9	3.6	0.9	1.8	0	0	804	4	407	56		4099100107524
-Moser Roth Sea Salt & Caramel Dark Chocolate	520	5.4	54.8	29.1	41.9	3	19	67	4	322	8		4099100118575
+Moser Roth Sea Salt & Caramel Dark Chocolate	520	5.4	54.8	29.1	41.9	3	19	67	4	322	8		4099100118575	square:7.5
 Mueller's Rotelli	357	12.5	75	1.8	3.6		0	0	-				0029200003062
-Nwpc Rotini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129020487
+Nwpc Rotini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129020487	cup:74.7
 Progresso Tomato rotini	49	1.6	10.3	0.4	3.7	1.2	0	288	4	100 330	243		0041196910841
 Rewe Rote Beete Kugeln	59	1	12	0.5	11	2	0.1	256	3		100		4337256868327
 Roli Roti Organic Chicken Bone Broth	21	5.1	0	0	0	0	0	51	-			1	0860666000352
 Rotella's Italian Bakery Sandwich Bread	283	9.4	47.2	3.8	1.9	1.9	0	491	4	282	53		0075192001210
 Rotella's Italian Bakery Vienna	267	11.1	46.7	3.3	2.2	2.2	0	467	4	282	45		0075192001036
-Rotella's italian bakery inc honey	278	11.1	46.3	3.7	3.7	1.9	0	463	4	282	54		0075192001838
+Rotella's italian bakery inc honey	278	11.1	46.3	3.7	3.7	1.9	0	463	4	282	54		0075192001838	slice:27
 Roth's Pure Maple Syrup	367	0	90	0	80			17	2		30	1	0053735120208
 Roth, havarti dill	393	21.4	0	35.7	0	0	21.4	643	4	160b	28		0736547566746
 Signature Select Gluten Free Rotini	357	7.1	76.8	2.7	0	1.8	0.9	0	1		56		0021130507221
@@ -312,23 +312,23 @@ TiP Rote Bete in Scheiben	31	1	5.4	0.1	5.4		0.1	320	-				4334011159997
 Ancient Harvest Organic & Gluten Free Pasta - Rotini	375	7.1	82.1	1.8	1.8	7.1	0	0	1		56		0089125260001
 Asia Green Garden Rote Thai Curry Sauce	101	1.1	13	5	9.4				-				4061458185233
 Cosentino's Rotisserie Chicken	188	15.3	0	14.1	0	0	4.1	376	-		85		06028756
-Good & Gather Rotini	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0085239099872
-Hidden Valley Rotini Pasta & Zesty Italian Seasoning Mix With Real Herbs	370	10.9	73.9	0	10.9	2.2	0	848	4	415	46		0071100211641
+Good & Gather Rotini	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0085239099872	cup:74.7
+Hidden Valley Rotini Pasta & Zesty Italian Seasoning Mix With Real Herbs	370	10.9	73.9	0	10.9	2.2	0	848	4	415	46		0071100211641	cup:92
 O Organics Roteni	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0079893406381
-Rothbury Farms Seasoned Italian Style Croutons	429	14.3	71.4	14.3	0	0	0	1524	4		7		0070678002330
+Rothbury Farms Seasoned Italian Style Croutons	429	14.3	71.4	14.3	0	0	0	1524	4		7		0070678002330	tbsp:3.5
 VeggieCraft Veggie Craft Rotini	350	25	63.3	0.8	1.7	8.3	0	25	1		60		0046015171618
-Creamette Quick Cook Rotini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0015100040412
-De Cecco Rotelle	357	12.5	73.2	1.8	1.8	3.6	0	0	1	585	56		0024094070541
+Creamette Quick Cook Rotini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0015100040412	cup:74.7
+De Cecco Rotelle	357	12.5	73.2	1.8	1.8	3.6	0	0	1	585	56		0024094070541	cup:74.7
 Eating Right For Healthy Living Veggie pasta with durum whe at rotini	357	12.5	73.2	1.8	3.6	3.6	0	0	4	160c 414	56		0079893504940
-Full Circle Market Macaroni product, rotini	357	10.7	76.8	1.8	3.6	3.6	0	0			56		0036800441712
+Full Circle Market Macaroni product, rotini	357	10.7	76.8	1.8	3.6	3.6	0	0			56		0036800441712	cup:84
 HyVee Tri-Color Rotini	357	12.5	75	1.8	3.6	3.6	0		1		56		0075450041699
-Land O Frost Rotisserie Seasoned Turkey Breast	135	17.5	5.3	4.4	1.8	0	0.9	1053	4	296 330 407	52		0051900807473
-Luigi Vitelli, Rotini Pasta, Enriched Macaroni Product	356	11.8	72.7	1.8	3.1	2.9	0	0	1		55		0041486001242
+Land O Frost Rotisserie Seasoned Turkey Breast	135	17.5	5.3	4.4	1.8	0	0.9	1053	4	296 330 407	52		0051900807473	slice:10.4
+Luigi Vitelli, Rotini Pasta, Enriched Macaroni Product	356	11.8	72.7	1.8	3.1	2.9	0	0	1		55		0041486001242	cup:73.3
 Ro-Tel ROTEL Original Resealable Jar, 15 OZ	24	0.8	4.8	0	2.4	0.8	0	304	4	330	125		0064144641512
-Ronzoni Rotelle	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0071300001240
+Ronzoni Rotelle	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0071300001240	cup:74.7
 Roth Sliced grand cru alpine-style cheese	381	23.8	0	33.3	0	0	23.8	476	3		21		0736547010478
-San Giorgio Tricolor Rotini	357	12.5	73.2	1.8	3.6	3.6	0	18	1		56		0033400801724
-Storck Usa Lp Moser roth, white stracciatella chocolate bars	600	8	46	42	44	2	26	180	4		50		0072799052935
+San Giorgio Tricolor Rotini	357	12.5	73.2	1.8	3.6	3.6	0	18	1		56		0033400801724	cup:74.7
+Storck Usa Lp Moser roth, white stracciatella chocolate bars	600	8	46	42	44	2	26	180	4		50		0072799052935	piece:25
 Tony Roma's Rotisserie-Seasoned Chicken	202	20.2	1.2	11.9	0	0	3	607	4		84		0792338763077
 Aldi Turkey Breast Tenderloin Rotisserie Flavor	107	19.6	0.9	3.1	0.9		0	429	-				4099100189193
 Mone Moser Roth Belgian Chocolate Seashells Roth S	560	8	52	36	48		16	40	4	322	25		4061464567665
@@ -337,25 +337,25 @@ Cybele's Free to Eat Superfood Red Rotini Red Lentil, Tomato & Red Bell Pepper	2
 Geeta’s 4 Roti Flatbread five seeds	295	8.6	46	7.1	1.7	5.6	3.2	424	-		55		5021185101240
 Hannaford Rotini Enriched Macaroni Product	357	12.5	75	1.8	3.6	3.6			-				0041268108794
 Hill Country Fare Rotisserie Seasoned Thin Sliced Chicken Breast	109	18.2	5.5	1.8	1.8	0	0	673	-				0041220575381
-HyVee Rotini	357	12.5	75	1.8	3.6	3.6			-		56		0075450042078
+HyVee Rotini	357	12.5	75	1.8	3.6	3.6			-		56		0075450042078	cup:84
 Macaroni Product Rotini	375	10.7	73.2	1.8	3.6	3.6	0	2	1				0190484000075
 Market Basket Rotini	357	12.5	75	0	3.6	3.6	0	0	-				0049705032725
 Meal Simple by H-E-B Lemon Pepper Rotisserie Chicken	200	21.2	1.2	12.9			3.5	1258	-		85		0041220831425
 Meal Simple by H-E-B Seasoned Rotisserie Chicken	212	18.8	1.2	15.3			4.1	706	-		85		0197870138190
-Prime Fresh Rotisserie Seasoned Chicken Breast	89	19.6	1.8	0.9	1.8	0	0	732	-		56		0070800234769
+Prime Fresh Rotisserie Seasoned Chicken Breast	89	19.6	1.8	0.9	1.8	0	0	732	-		56		0070800234769	slice:28
 Publix Rotisserie Seasoned Chicken	107	17.9	3.6	1.8	1.8			714	-		56		0041415367807
 Rotella's italian bakery inc 100% whole	250	13.9	38.9	5.6	5.6	8.3	0	389	4	282	36		0075192017006
 Roth Creamy cheddar	333	23.8	0	23.8	0	0	14.3	571	-		21		0736547567255
 Rotini	364	12.7	74.5	1.8	3.6	3.6	0	0	1				0070753055930
 Shoprite Chickpea rotini pasta	382	21.8	61.8	6.4	3.6	14.5	0.9		-				0041190067077
-Three Farm Daughters Rotini	321	14.3	71.4	1.8	0	16.1	0	0	-		56		0850019095111
-Trader Joe's Roti With Thai Red Curry	277	3.7	26	17.7	3	1.7	6	223	4	330 415	300		00765350
+Three Farm Daughters Rotini	321	14.3	71.4	1.8	0	16.1	0	0	-		56		0850019095111	cup:84
+Trader Joe's Roti With Thai Red Curry	277	3.7	26	17.7	3	1.7	6	223	4	330 415	300		00765350	package:300
 Whole Foods Market Organic Plain Rotisserie Chicken	235	27	0	14.1	0	0	3.5	82			85		0266662009991
-Food Lion Roteseria Chicken Leg Quarters	232	12.5	0	19.6	0	0		0	4		112		0222639304490
+Food Lion Roteseria Chicken Leg Quarters	232	12.5	0	19.6	0	0		0	4		112		0222639304490	o:28
 Roth Plain Goat Cheese Crumbles	286	14.3	10.7	17.9	3.6	3.6	12.5	375	4	460	28		0736547329174
 Sainsbury's 80 NG COOKING roust in the-bag ROTISSERIE STYLE CH	161	26	0.8	5.8	0.8	0.7	1.5	173			1450		5063334013011
 Stop And Shop Rotisserie chicken	188	20	0	11.8	0	0	2.9	388	-		85		0259594007999
-Deli style rotisserie seasoned chicken breast	89	17.9	3.6	0.9	1.8	0	0	804	4	407	56		0041498216481
+Deli style rotisserie seasoned chicken breast	89	17.9	3.6	0.9	1.8	0	0	804	4	407	56		0041498216481	slice:14
 Rotini enriched macaroni product	357	12.5	75	1.8	3.6	3.6	0	0	1		56		20732219
 Rotisserie chicken	190	21.4	0	11.9	0	0	3	357			84		0021140018465
 Traditional whole rotisserie chicken	190	26.2	0	9.5	0	1.2	2.4	143	4		84		0021130101214
@@ -366,16 +366,16 @@ Whole wheat rotini	321	12.5	73.2	1.8	3.6	10.7	0		1		56		0767387555218
 Royal Dinde rôtie	50	8	2	1			0.4	122	-		48		0061483011730
 American Harvest Rotini	364	10.9	74.5	1.8	3.6	3.6	0	0	-				0029243010072
 Arya Cumin Spinach Roti	302	9.3	46.5	8.1	0	7	0	395	-		43		0611851678425
-Arya Roti - Golden Curry	302	9.3	44.2	10.5	0	7	0	488	-		43		0611851678418
-Deep Tandoori roti	276	8.6	53.4	2.6	3.5	3.5	0.9	655	-		58		0011433150132
+Arya Roti - Golden Curry	302	9.3	44.2	10.5	0	7	0	488	-		43		0611851678418	roti:43
+Deep Tandoori roti	276	8.6	53.4	2.6	3.5	3.5	0.9	655	-		58		0011433150132	piece:58
 Food Life Balanced Whole Grain Rotini	327	12.7	67.3	1.8	1.8	7.3	0	0	-		55		0810085410454
 Gardenia Squiggles Choco Malto Roti Kismis Perisa Cookie Malto	411	8.2	49.8	20	20.2	1.8	7.1	251	-				9556231120167
-Good & Gather Grilled Chicken Breast Skewers with Rotisserie-Style Seasonings	120	22	4	1.5	0	0	0	610	-		100		0085239106914
-Haldiram's Ragi roti	300	6.7	50	6.7	0	6.7	3.3	133	-		30		8904063202437
-Markus Rothkranz Markus 3 in 1 Greenpro-C	380	25.3	64.2	2.2	8.3	21	0	50	-		60		0748252304292
+Good & Gather Grilled Chicken Breast Skewers with Rotisserie-Style Seasonings	120	22	4	1.5	0	0	0	610	-		100		0085239106914	skewer:50
+Haldiram's Ragi roti	300	6.7	50	6.7	0	6.7	3.3	133	-		30		8904063202437	piece:30
+Markus Rothkranz Markus 3 in 1 Greenpro-C	380	25.3	64.2	2.2	8.3	21	0	50	-		60		0748252304292	tbsp:7.5
 Meijer Rotini pasta	382	12.7	76.4	1.8	3.6	3.6	0	0	-				0708820284319
 Mmmh Kopfsalat rot	9	0.9	1.2	0.3	0.6				-				7610029225730
-Mueller’s Protein Rotini	339	17.9	67.9	1.8	1.8	8.9	0	116	-		56		0029200001143
+Mueller’s Protein Rotini	339	17.9	67.9	1.8	1.8	8.9	0	116	-		56		0029200001143	cup dry:74.7
 Raley's Rotisserie Whole Chicken	188	14.1	0	15.3			4.7		-		85		0046567610092
 Robert Rothschild Farm Apple cinnamon fruit spread	150	0	40	0	40		0	0	-				0011246794530
 Rote Beete	43	2.3	7.2	0.5	6.7		0.1	40	-				22156174
@@ -385,23 +385,23 @@ Signature Rotisserie flavor pork tenderloin	98	17.9	1.8	2.2	0		0.9	121	4				0736
 Sprouts Farmers Market Veggie Rotini	200	6	42	1	2		0	0	-				0646670515668
 Tri-Color Rotini	357	14.3	73.2	1.8	3.6	3.6	0		-				0041735045027
 Wegmans Chicken Breast With Rotisserie-Style Seasonings With Rib Meat	107	16.1	5.4	3.6	1.8	0	0.9	1018	-				0077890566671
-Members Mark Ribs Rotisserie Baby Back	214	13.6	12.1	12.1	10	0.7	4.3	536	-		140		0226692712988
+Members Mark Ribs Rotisserie Baby Back	214	13.6	12.1	12.1	10	0.7	4.3	536	-		140		0226692712988	rack:140
 Moser Roth Chocolate 85%	151	2.8	5	13	3.5		7.8		-		25		0030404047943
 Müllers Mühle Couscous Aus Roter Linse	179	13	28	0.9	0.7	3.3	0.2	0	-				4000286005122
 Roth Kase Creamy cheddar snack cheese	333	23.8	0	23.8			16.7	571	-		21		0736547566302
 Roth Goat Milk Cheese Chevre	286	14.3	3.6	25	0	0	16.1	375	-		28		0736547329181
-Tesco 2 Methi Roti	310	7	47.7	9.4	2.7	3.3	1.2	236	-		90		5059697393327
+Tesco 2 Methi Roti	310	7	47.7	9.4	2.7	3.3	1.2	236	-		90		5059697393327	roti:90
 Bama Rotmixs Beter, Pastinakk Og Sellerirot	44	1.5	10.6	0.4	5.7	4		39	-		1000		7039281550037
-Combino Rotini	357	12.5	71.4	1.8	3.6	1.8	0	9	-		56		4056489845140
+Combino Rotini	357	12.5	71.4	1.8	3.6	1.8	0	9	-		56		4056489845140	cup:74.7
 Delverde Rotelle	353	14.1	70.6	1.2	3.5	2.4	0.4	0	-		85		0077908000470
-Kirkland Signature Chicken Salad Made With Rotisserie Chicken	190	17	2	12	1	0	2.5	300	-		100		0237719813489
-Moser Roth Holiday Favorites Chocolate Collection	541	5.4	51.4	35.1	45.9	2.7	18.9	95	-		37		4061461331788
+Kirkland Signature Chicken Salad Made With Rotisserie Chicken	190	17	2	12	1	0	2.5	300	-		100		0237719813489	cup:200
+Moser Roth Holiday Favorites Chocolate Collection	541	5.4	51.4	35.1	45.9	2.7	18.9	95	-		37		4061461331788	piece:12.3
 Prima Della Rotisserie Style Chicken Breast	107	19.6	0	1.8				732	-		56		0263097905249
-Revamp Gluten Free Rotini	357	7.1	76.8	2.7	0	1.8	0.9	0	-		56		4061462000652
-True Goodness By Meijer Whole Wheat Rotini	321	12.5	71.4	2.7	3.6	10.7	0	0	-		56		0708820284104
+Revamp Gluten Free Rotini	357	7.1	76.8	2.7	0	1.8	0.9	0	-		56		4061462000652	cup:74.7
+True Goodness By Meijer Whole Wheat Rotini	321	12.5	71.4	2.7	3.6	10.7	0	0	-		56		0708820284104	cup:84
 Volaé Poulet rôtis	144	23	0.5	5.5	0.5	0.5	1.5		-		100		0211791033324
-Volpi Rotini Singles Mozzarella & Prosciutto	326	27.9	2.3	25.6	0	0	14	1670	-		43		0765171850112
-Wisoman Whole Wheat Roti	273	6.1	39.4	9.1	0	6.1	0	394	-		33		0860009816862
+Volpi Rotini Singles Mozzarella & Prosciutto	326	27.9	2.3	25.6	0	0	14	1670	-		43		0765171850112	package:43
+Wisoman Whole Wheat Roti	273	6.1	39.4	9.1	0	6.1	0	394	-		33		0860009816862	roti:33
 Hand pulled rotisserie chicken	129	24.7	0	3.5	0	0	0.6	435	-				0096619393435
 Besan Roti Chickpea	300	10	38	12	4		3	580	-				0627265011659
 Whole grain rotini	357	12.5	73.2	2.7	3.6	8.9	0	0	-				0072036730954
@@ -410,10 +410,10 @@ Ming Chu Rote Currypaste (scharf)	102	4.2	14	1.7	10	6.7	0.4	4800	3	330			4311596
 Ja Rotkohl	67	1.1	13.9	0.1	12.5		0.1	480	-				4388844170506
 Moser Roth Finest Dark Orange & Almond	532	6.4	49.2	33.6	46		18.8		4	322 330 401			4088700091135
 Batts NO MULCEED LO an rotate food waste. cool and use a	20	0.4	4.1	0.1	0.7	0.6	0.1	744	-		100		4056489744306
-Moser Roth 71% Dark Chocolate	572	8.4	30.8	43.6	26.4		27.2		-		25		4061459392890
+Moser Roth 71% Dark Chocolate	572	8.4	30.8	43.6	26.4		27.2		-		25		4061459392890	piece:6.2
 CRISPY Just Baked! ROTI Original	260	10	40	7	4	4	3	480	-				0627265011628
-Moser Roth Smooth Praline Belgian White Chocolate	554	6.5	55	34	54	0.9	16	100	4	322	200		4061463102539
-Marks & Spencers Roti	325	7.6	48.2	10.4	3.1	3.8	1.6	251	-		55		29485017
+Moser Roth Smooth Praline Belgian White Chocolate	554	6.5	55	34	54	0.9	16	100	4	322	200		4061463102539	bar:200
+Marks & Spencers Roti	325	7.6	48.2	10.4	3.1	3.8	1.6	251	-		55		29485017	roti:55
 Moser Roth (Aldi) Caramelised Milk chocolate	528	6.3	58.7	29.3	52.3	1.9	17.1		-		100		4061463107640
 Cedar Tartinades de poivrons rouges rôties	300	23.3	33.3	16.7	23.3	10	3.3	1767	3		30	1	0062356502218
 7-Eleven Rotisserie Chicken Chipotle Wrap	197	9.4	23.8	7	3.3	1.6	2	516			244		0471101783473
@@ -421,12 +421,12 @@ Nature’s Gold Rotkraut	62	1.1	8.3	2.7	6.8	2.3	0	760	4		150		4099200079448
 W Bio Hummus Kichererbsenpuree mit Sesam und rotem Pesto	280	6.6	15	20	4.6	4.3	2.4	440	4	412			4061462642463
 K-Classic Rotkohl	52	1.1	10	0.5	10	2.4	0.1	440	3				4337185456497
 Penny Rotkraut	71	1.1	14.6	0.1	13.9	2	0	492	4		170		21331817
-President's Choice Rotisserie Chicken wings	209	20.9	2.2	13.2	9	1.1	3.8	407	4	150a 260 330 415	91		0060383076498
+President's Choice Rotisserie Chicken wings	209	20.9	2.2	13.2	9	1.1	3.8	407	4	150a 260 330 415	91		0060383076498	wing:30.3
 Coop naturaplan Rote Bohnen (Dose)	137	9.8	19	0.6	0.7		0	220	-				7624841826488
 Moser Roth Dark chocolate 71% with Chinese goji berries and forest fruits	542	8.7	39	37	30	10	22	36	4				4088600070162
 Artesian acres kamut Rotini Biologique	353	15.3	72.9	0.4	3.5		0.1		-				0771506002088
 Bonduelle Rote linsen & karotten a la reis	340	22	56	1.5	2.4		0.3		-				3083681122688
-Dubreton Saucisses oignons rôtis	230	16	1	18	0	0	7	700	-		100		0664158731867
+Dubreton Saucisses oignons rôtis	230	16	1	18	0	0	7	700	-		100		0664158731867	sausage:100
 Fiorfiore Pasta Rotini	361	12.9	70.6	1.2	3.5	3.5	0		-				0811578034089
 Marks & Spencer Salade de poulet rôti	95	6.4	7.5	3.8	0.7		0.5	192	-				00202053
 Volanti rote Linse	347	23	53	3	1.5	9	0.5	32					4018462148303
@@ -444,28 +444,28 @@ Irrésistibles Roti Flat bread pain plat	260	9	41	7	6	4	2.5	430	-				00597499774
 Longo's Fully Cooked Barbecue Rotisserie Style Chicken	250	22	1	18	1	1	5	450	-		100		0772468032915
 Moser Roth Chilli Chocolate	537	6	51	33	47		19	12	-				4088600132303
 Moser Roth Organic Peruvian Ginger & Mandarin Dark Chocolate	539	7	48	34	42	7.2	20	32	-		20		4088600201856
-Naturellement inspuité Lanières de Dinde Assaisonnées Rôtisserie	100	20	3	1	1				-		100		0062201485901
+Naturellement inspuité Lanières de Dinde Assaisonnées Rôtisserie	100	20	3	1	1				-		100		0062201485901	strip:14.3
 Noix de cajous rôties BBQ	580	16	30	48	6	4	9	300	-				0628456831490
 Paldo Algues roties	600	20	40	40	0		6	1100	-				0648436100750
 Planters Arachides Rôties Au Miel	600	20	30	46	16	6	6	400	-				0058716973040
 President's Choice Tortellini au legumes rotis	400	13	60	13	3		3	730	-				0060383215903
 Rana Ravioli poulet et ail rôti	260	14	30	9	4		3	390	-				0877448006747
-Sainsbury's Flame Baked Roti	310	7.5	50.7	7.5	2.3	4.7	1.3	271	-		93		5063334022099
+Sainsbury's Flame Baked Roti	310	7.5	50.7	7.5	2.3	4.7	1.3	271	-		93		5063334022099	roti:93
 Schwartau Holsteiner Rote Grütze	121	0.6	27.6	0.2	25		0		-				4011800023119
 Stonewall Kitchen Aïoli à l'ail roti	600	0	6.7	66.7	0		6.7	900	-				0711381321232
 The rotten fruit box Blueberry gummy	225	1.2	55	0.5	47.5		0	0	-				5600811501038
 Tolerant Rotini	365	24.7	65.9	1.2	7.1	15.3	0		-				0837186006232
 Unico Poivrons rotis a la flamme	5	0.2	1	0	0		0	60	-				0067800006670
-Wellth Foods Yellow Pea Original Rotini	353	22.4	61.2	2.4	2.4	7.1	0.5	0			85		0990312098164
+Wellth Foods Yellow Pea Original Rotini	353	22.4	61.2	2.4	2.4	7.1	0.5	0			85		0990312098164	cup:85
 Western Family Rotini pasta	353	14.1	74.1	1.2	3.5	3.5	0.5						0062639247638
 Clever Rote Rüben Salat	30	0.9	5	0.1	5		0.1	360	-				9010158006466
-Katoomba Roti Bread	321	6.1	37.8	16.2	3.9	1.5	11.4	476	-		65		9317471002602
+Katoomba Roti Bread	321	6.1	37.8	16.2	3.9	1.5	11.4	476	-		65		9317471002602	piece:65
 Kirkland signature Cooked british rotisserie chicken	222	19	0	16	0	0	7.6	55	-		450		2010533003995
-Ziggy's Rotisserie-Style Chicken	94	16.7	4.2	1	0	0	0.4	750	4	250 326	48		0061483010955
+Ziggy's Rotisserie-Style Chicken	94	16.7	4.2	1	0	0	0.4	750	4	250 326	48		0061483010955	slice:16
 Petaccia Rotini	310	12	60	1.5	3	3	0.4		-				0065038120021
-Colemans Rotisserie Chicken	240	27	0	14	0	0	4	80	-		100		0207738212990
+Colemans Rotisserie Chicken	240	27	0	14	0	0	4	80	-		100		0207738212990	pc:800
 KaMa Rotkohl	83	0.8	17.8	0.2	16.1				-				4388844052505
-Montreal 697 Roti De Boeuf	140	20	2	5	0	0	3	700	-		50		0181300084522
+Montreal 697 Roti De Boeuf	140	20	2	5	0	0	3	700	-		50		0181300084522	tranche:25
 Ail rôti et huile d’olive	167	3.3	43.9	0.5	1.5		0	667	4	621			0056725335149
 Arachides à peau rouge - rôties et salées	640	24	18	54	4		10	340	-				0059966103843
 Pois chiches rôties	380	20	66	9	2	20	1	270					0679339000175
@@ -510,7 +510,7 @@ Graines de tournesol rôties	680	14	16	64	2		6		-				0060383150112
 Graines de tournesol rôties non salées	660	20	20	54	4		6		-				0064777379387
 Graines de tournesol écalées rôties et salées	633	23.3	13.3	60	6.7		6.7	360	-				0001630000316
 Graisse de roti de porc	164	3.6	1.8	16.4	0		5.5	909	-				0057712805003
-Great Value Rotisserie Chicken Breast Strips	120	24	3	2	0	0	0.5	390	-		100		0628915825688
+Great Value Rotisserie Chicken Breast Strips	120	24	3	2	0	0	0.5	390	-		100		0628915825688	piece:25
 Great Value Whole Grain Rotini	353	12.9	75.3	2.4	3.5		0.6	0	-				0628915642148
 Hummus Noix de pin rôties	35	0.9	2.6	2.6	0.4		0.2	55	-				0770333026533
 Hummus ail rôti	233	6.7	20	16.7	0		1.7	383	-				0676235010772
@@ -533,7 +533,7 @@ Noix de cajou rôties au sel	264	7.3	13.6	21.8	1.8		3.6	182	-				0772065388507
 Noix de cajou rôties non salées	580	16	30	48	4		8		-				0001630005144
 Noix de cajou rôties salées	640	18	24	52	6		10	270	-				0055144414855
 Nouilles Instantanées (poulet Rôti)	364	14.5	70.9	1.8	3.6		0.5	1727	-				0063211176766
-Only Goodness Whole Wheat Rotini	353	14.1	72.9	1.8	3.5	8.2	0.6	0	-		85		0062639369446
+Only Goodness Whole Wheat Rotini	353	14.1	72.9	1.8	3.5	8.2	0.6	0	-		85		0062639369446	g dry:1
 PART du Chef Rôti De Veau Sauce Au Poivre	93	8.7	10.3	1.7	2	1.3	0.3	153	-		300		0112016006218
 Panure Fish crisp ail rôti au beurre	308	7.7	69.2	0	7.7		0	3231	-				0062996010043
 Pedon Rotini de pois verts	329	22.4	55.3	2.4	2.4		0	0	-				0084655404116
@@ -544,7 +544,7 @@ Pois chiches rôtis	375	20	65	8.8	2.5	20	1.2	850	-				0679339200506
 Pois chiches rôtis barbecue	391	21.7	39.1	15.2	4.3	17.4	4.3	783	-				0627788000451
 Poitrine de dinde cuite rôti au four	127	21.8	3.6	3.6	0		0.9	582	-				0067714007824
 Poulet rôti	455	6.1	62.1	25.8	1.5		1.5	712	-				0066343179964
-Preferisco Rotella Pasta	353	12.9	72.9	1.8	0	3.5	0	0	-		85		0889398070112
+Preferisco Rotella Pasta	353	12.9	72.9	1.8	0	3.5	0	0	-		85		0889398070112	grams dry:1
 Primo Grain Wise Rotini	365	11.8	72.9	2.4	3.5		0.6		-				0055900103511
 Raviolis biologiques au chou-fleur roti	230	5.3	33.6	7.9	2	3.3	1	678	-				0817043011548
 Roti de boeuf a l'ail cuit	127	15.9	3.2	4.8	1.6		1.6	1016	-				0061483056922
@@ -556,47 +556,47 @@ Sauce alfredo ail roti	128	1.6	6.4	11.2	2.4	0	2.4	520	-				0200104701296
 Saucisson sec ail rôti	390	26	4	30	2		10	1500	-				0059749962100
 Sobeys Barbecue Rotisseries Chicken Half, Cooked	210	19	0	15	0	0	4.5	110	-		450		0216579307994
 Soya rôti salé	464	39.3	32.1	28.6	3.6		3.6	339	2				0772065380044
-Taza Roti, Besan	341	9.8	56.1	7.3	4.9	0	1.2	488	-		41		0629040004962
-The Rotten Fruit Box Freeze Dried Vegan Vanilla Ice Cream Sandwich	464	7.1	75	16.1	39.3	3.6	14.6	250	-		28		5600811501236
+Taza Roti, Besan	341	9.8	56.1	7.3	4.9	0	1.2	488	-		41		0629040004962	roti:41
+The Rotten Fruit Box Freeze Dried Vegan Vanilla Ice Cream Sandwich	464	7.1	75	16.1	39.3	3.6	14.6	250	-		28		5600811501236	sandwich:28
 Tournesol sans escale rôtis sales	580	20	22	50	4	8	7	400	-				0805509111079
 Uncle Ben's Riz Bistro Express (poulet Rôti)	104	2.4	21.6	1.2	0.8		0.2	232	-				0058496223106
-Wealth Foods Yellow Pea And Spinach Rotini	353	22.4	62.4	2.4	2.4	8.2	0.5	41	-		85		0990312098140
+Wealth Foods Yellow Pea And Spinach Rotini	353	22.4	62.4	2.4	2.4	8.2	0.5	41	-		85		0990312098140	cup:85
 Atifco Bob Rotund	346	8	76.2	0.8	0.1	0.9	0.2	0	-				5941905077740
 Lidl Rote Bete gekocht	44	1.5	8.5	0	7.4			75	-		100		20851835
-Tava Fresh Whole Wheat Roti Chapati	375	12.5	69.6	8	0	10.7	0.9	0	-		56		0034689360018
+Tava Fresh Whole Wheat Roti Chapati	375	12.5	69.6	8	0	10.7	0.9	0	-		56		0034689360018	chappati:56
 Barilla Ready Pasta Rotini	167	5.8	34.2	1.2	0	4.2	0.4	183	-				0076808007572
-Chalo Whole Wheat Roti	300	10	46	11	7	8	2.5	480	-		100		0627985001039
-Chicken Panini Panini au poulet rôti et aux poivrons rouges	214	11.8	24	8	1.1	1.9	1.9	363	-		262		0628090374919
+Chalo Whole Wheat Roti	300	10	46	11	7	8	2.5	480	-		100		0627985001039	piece:50
+Chicken Panini Panini au poulet rôti et aux poivrons rouges	214	11.8	24	8	1.1	1.9	1.9	363	-		262		0628090374919	container:262
 Colemans Roting Salad	156	4.4	27.4	2.6	1.5	1.5	0		-		135		0204967106151
 Costco Rotisserie Chicken	150	21	1	7	0	1	2	270	-		248		07279676
-Crispy Just Baked Whole Wheat Roti	260	8	46	7	4	8	2	540	-		50		0062726501163
-Croque Lupin Lupins Rôtis Praline À L'érable	380	24	58	6	30	14	0.6	10	-		50		0628942358210
-Divya Whole wheat roti chapati	300	8	52	7	2	6	2	320	-		50		0062781249344
+Crispy Just Baked Whole Wheat Roti	260	8	46	7	4	8	2	540	-		50		0062726501163	piece:50
+Croque Lupin Lupins Rôtis Praline À L'érable	380	24	58	6	30	14	0.6	10	-		50		0628942358210	cup:100
+Divya Whole wheat roti chapati	300	8	52	7	2	6	2	320	-		50		0062781249344	roti:50
 Fresh BBQ Rotisserie Chicken	210	19	0	15	0	0	4.5	640	-		100		0258249010995
-Giant Value Roti De Bœuf	127	16.4	1.8	6.4	0	0	1.8	909	-		55		0180509450862
-Gourmet Rottini With Meat balls	134	5.7	17.3	5.1	2.1	1.5	1.8	211	-		336		0812692000271
+Giant Value Roti De Bœuf	127	16.4	1.8	6.4	0	0	1.8	909	-		55		0180509450862	tranche:18.3
+Gourmet Rottini With Meat balls	134	5.7	17.3	5.1	2.1	1.5	1.8	211	-		336		0812692000271	pack:336
 Iga Naan Ail Roti	294	8.2	48.2	8.2					-		85		0623615722961
-Ingrano Tandoori Roti	387	10.5	72.2	5.5	1.7	2.5	1.8	480	-		60		8906166082343
+Ingrano Tandoori Roti	387	10.5	72.2	5.5	1.7	2.5	1.8	480	-		60		8906166082343	piece:60
 Kirkland Signature Canada Rotisserie Chicken	150	21	1	7	0	1	2	270	-		100		03169377
-Les Fermes Valens Poitrine de dinde rôtie Roasted Turkey Breast	111	20.4	1.9	0.9	1.9	0	0.4	815	-		54		0628055101772
+Les Fermes Valens Poitrine de dinde rôtie Roasted Turkey Breast	111	20.4	1.9	0.9	1.9	0	0.4	815	-		54		0628055101772	slice:18
 Les Soeurs en Vrac Amandes Roties Salées Roasted Salted Almonds	600	20	18	56	4	10	4	460	-		50		0623157000312
 Longo's Fully Cookied Rotisserie Pulled Chicken Topper	220	25	1	13	0	1	4	390	-		100		0230234002994
 Longos Rotisserie Chicken	230	27	0	13	0	0	3.5	380	-		100		0772468001539
-Macro Foods Parmesan Herb Chicken Rotini	148	13.1	14.8	4	2	1	1.8	166	-		398		0445575315584
+Macro Foods Parmesan Herb Chicken Rotini	148	13.1	14.8	4	2	1	1.8	166	-		398		0445575315584	container:398
 Maple Leaf Rotisserie Chicken Legs Back Attached	216	16	2.4	15.2	0.8	0.8	4	272	-		125		0222790009289
 Moser Roth Manon assortiment	568	4.9	46	40	43	13	21	51	-		1		2007030067742
 Rotel Finely Chopped Tomatoes And Green Chilies	20	0.8	4	0	2.4	1.6	0	312	-		125	1	0641444285525
-Roti By Taza	240	6.7	46.7	2.7	0	2.7		413	-		75		0896546000693
-Royal Rotisserie Chicken	94	16.7	4.2	1	0	0	0.4	750	-		48		0061483011440
-Sobeys 1/4 Chicken Dark Meat Rotisserie	205	18.8	0	15.2	0		4.5	112	-		112		0226584203990
-Sobeys Shredded Rotisserie Chicken	210	19	0	15			4.5	110	-		100		0280789604969
-Sunterra Rotisserie Chicken	203	17.6	0.2	14.2	0	0	4.1	150	-		600		0202222009797
-Suraj Roti Whole Wheat	280	11	46	8	5	11	3	370	-		100		0061483019293
+Roti By Taza	240	6.7	46.7	2.7	0	2.7		413	-		75		0896546000693	piece:75
+Royal Rotisserie Chicken	94	16.7	4.2	1	0	0	0.4	750	-		48		0061483011440	tranche:16
+Sobeys 1/4 Chicken Dark Meat Rotisserie	205	18.8	0	15.2	0		4.5	112	-		112		0226584203990	leg:112
+Sobeys Shredded Rotisserie Chicken	210	19	0	15			4.5	110	-		100		0280789604969	cup:300.3
+Sunterra Rotisserie Chicken	203	17.6	0.2	14.2	0	0	4.1	150	-		600		0202222009797	each:600
+Suraj Roti Whole Wheat	280	11	46	8	5	11	3	370	-		100		0061483019293	roti:50
 The big carrot Rotisserie chicken herbes provence	270	25	3	19	0		5	240	-		100		0210101019997
 Wal-Mart Walmart Rotisserie Chicken	140	22	0	6			1.5	320	-				0211029010974
 Wellth Foods Yellow Pea Rotini	365	21.2	63.5	2.4	2.4	8.2	0.5	35	-		85		0990312098133
 Whole Foods Market Rotisserie Chicken	210	19	0	15				290	-				0207448015003
-Whole Foods Organic Rotisserie Chicken	330	28	0	23	0	0	7	105	-		100		0271504019991
+Whole Foods Organic Rotisserie Chicken	330	28	0	23	0	0	7	105	-		100		0271504019991	mor ceau:100
 Whole Foods Rotisserie Chicken	210	18	0	15	0	0	4	350	-		100		0211894015005
 Acajou rotiesnon salée	618	14.5	32.7	45.5	5.5	3.6	9.1		-				0067486140132
 Ail roti	400	4	20	30	0	0	0	700	-				0629228001011

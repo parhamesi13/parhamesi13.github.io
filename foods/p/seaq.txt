@@ -1,17 +1,17 @@
 Seaquest	40	3.5	5.7	0.2	0.9	0	0	194	-				0060383688332
 Seaquest Goberge à saveur de crabe royal	100	8	16	0	4	0	0	550	4	171 407 420	100		0061483011075
-SeaQuest Goberge	100	7.8	16.7	0	4.4	0	0	556	4	171 407 420	90		0060383852832
-SeaQuest Pacific White Shrimp	80	16	0.8	1.2	0	0	0.3	344	3		125		0061483058896
+SeaQuest Goberge	100	7.8	16.7	0	4.4	0	0	556	4	171 407 420	90		0060383852832	piece:30
+SeaQuest Pacific White Shrimp	80	16	0.8	1.2	0	0	0.3	344	3		125		0061483058896	shrimp:25
 SeaQuest Crab Flavoured Wild Alaska Pollock & Wild Pacific Whiting	100	7.8	16.7	0	4.4		0	556	4	171 407 420			0061483011068
-SeaQuest Filet de saumon	96	18.4	0	2.4	0	0	0.4	208	-		125		0061483002981
-SeaQuest Crab Flavoured Wild Alaska Pollock Chunks	100	8	16	0	4	0	0	550	-		100		0060383872670
-SeaQuest Filets de sole sauvage	72	12.8	0	2	0	0	0.4	296			125		0060383691257
-SeaQuest Wild Haddock Fillets	72	16	0	0.4				216	-		125		0060383691189
+SeaQuest Filet de saumon	96	18.4	0	2.4	0	0	0.4	208	-		125		0061483002981	piece:125
+SeaQuest Crab Flavoured Wild Alaska Pollock Chunks	100	8	16	0	4	0	0	550	-		100		0060383872670	piece:4.5
+SeaQuest Filets de sole sauvage	72	12.8	0	2	0	0	0.4	296			125		0060383691257	filet:62.5
+SeaQuest Wild Haddock Fillets	72	16	0	0.4				216	-		125		0060383691189	fillet:125
 Seaquest filets de Pangasius	88	18.4	0	1.6	0	0	0.2	24	-		125		0061483005005
-Seaquest Crevette	90	19	1	1.5	0	1	0.4	510	-		100		0061483015707
+Seaquest Crevette	90	19	1	1.5	0	1	0.4	510	-		100		0061483015707	piece:10
 filets de saumon rose sauvage Seaquest	96	18.4	0	2.4	0		0.4	208			125		0061483002295
-SeaQuest Tiapia fillets	96	20	0	1.6	0	0	0.4	52			125		0061483002370
+SeaQuest Tiapia fillets	96	20	0	1.6	0	0	0.4	52			125		0061483002370	small fillet:62.5
 SeaQuest wild Pollock Fillets	80	12.7	0	0.5	0		0	209	-				0061483063470
-Seaquest Salad Shrimp	90	19	1	1.5	0	1	0.4	510	-		100		0060383688776
-Seaquest Imitation Crab Flakes	100	8	16	0	4	0	0	550	-		100		0072083011075
+Seaquest Salad Shrimp	90	19	1	1.5	0	1	0.4	510	-		100		0060383688776	cup:133.3
+Seaquest Imitation Crab Flakes	100	8	16	0	4	0	0	550	-		100		0072083011075	morceaux:7.7
 seaQuest Pacific West Cooked Shrimp	90	19	1	1.5	0	1	0.4	510	-		100		1067415058834

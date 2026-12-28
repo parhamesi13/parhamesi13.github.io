@@ -91,7 +91,7 @@ Paterson's Clotted Cream Shortbread Fingers	500	6.4	62.3	25	18.3		3.7	252	4	170	
 Merveilles du monde Noisettes et amandes pâte a tartiner cacao	558	6.6	52	35	51	3.3	5.5	40	4	322			3770024649291
 Décathlon Pâtes de fruits énergétiques	334	0.5	82	0.5	66	0	0.1	192	4	330 331 422 440	25		3583787740460
 Ivoria Pâte à tartiner 13% SHP - 400g	529	6.4	53	34	52	2.9	4.9	48	4	322	15		3250390114161
-Carrefour Pâtes Penne Blé Complet	360	13	70	2	3	6	0.4	0	1		500		3560070825486
+Carrefour Pâtes Penne Blé Complet	360	13	70	2	3	6	0.4	0	1		500		3560070825486	package:500
 Dakatine l'Originale Pâte d'Arachide	625	27.2	9.3	51.4	5.9	8.4	6	200	4				3051106605016
 Ficello Fromage à Pâte Filée	305	23	2.5	22.5	1	0	14	760	3	270 330			5011069171629
 Saint jean Pâtes fraiches au Comté AOP	277	14	31	10	1.4	3.3	6.2	520	4	100			3266140064198
@@ -117,10 +117,10 @@ Italpasta Pâtes alimentaires Cavatelli	365	17.6	70.6	1.8	2.4	3.5	0.6	0	1		85		0
 Bio-Bon Végé-pâté	296	7.4	18.5	22.2	1.9	3.7	1.9	389	3		54		0628120620009
 Italiamo Black Olive Paté	269	1.6	5.7	26	0	2.7	4	1640	1	270			4056489419341
 Asda Reduced fat Brussels pate	187	12	5.5	13	2.7	0.5	5	720	4	250 262 300 330			5050854447310
-Tenderflake Pate feuilletée	360	6	34	24	2	2	9	250	-		50		0068721008897
+Tenderflake Pate feuilletée	360	6	34	24	2	2	9	250	-		50		0068721008897	of package:400
 Bioitalia Pates aux legumes biologiques	357	10.7	71.4	1.8	3.6		0	0	-				0661475006807
 Bioitalia Pâte de semoule de blé dur biologique	353	10.6	76.5	1.2	3.5	2.4	0	0	-				0661475916038
-La Belle Bretagne Pepper Coutrystyle Pate	327	12.7	3.6	29.1	1.8	0	9.1	745	-		55		0055652001936
+La Belle Bretagne Pepper Coutrystyle Pate	327	12.7	3.6	29.1	1.8	0	9.1	745	-		55		0055652001936	tbsp:13.8
 San Remo Pâtes fettuccine	352	12.9	74.1	1.2	2.4		0	0	-				0059749893084
 Olives vertes farcies de pâte de piment	15	0.2	0	1	0		0.2	60	-				05970609
 La Molisana Pâte	356	14.4	72.2	1.1	3.3	2.4	0.3	0	-		85		0779921000702
@@ -193,11 +193,11 @@ Tesco Smooth Brussels Pâté	209	9	5.8	16.5	2.5	0.5	6.2	520	4	150a 250 406 410 4
 Tartex Vegetarian pâté champignon	237	4.1	8.5	20	0.5	12.1	10	0	3				4005514174038
 Selection Pâte faite de tomates, fines herbes et épices	20	1	5	0	3	1	0	20	1	330	30	1	0059749875936
 La belle Bretagne Pate de campagne á l’ancienne	267	13.3	3.3	23.3	3.3	0	8.3	868	4	250 316	30		0055652001974
-Simply Natural Sauce Pour Pâtes Biologique Aux Tomates Et Au Basilic	380	42	36	8	8	18	2	0	1		50		0628110422026
+Simply Natural Sauce Pour Pâtes Biologique Aux Tomates Et Au Basilic	380	42	36	8	8	18	2	0	1		50		0628110422026	package:200
 Alfa Lilas pâte phyllo	261	8.7	60.9	0	4.3	5.2	0.2	696	4	202	23		0061651510171
-Thai Kitchen Green Curry Paste Pâte Au Cari Vert	88	0	16.7	0	16.7	0	0	2333	3		15		0737628004003
-7days Bake it Pâte feuilleté	400	5.7	40	25.7	2.9	0	12.9	400	4		35		5201231100766
-Avril Naturellement Sélectionnée Sauce pour pâtes Puttanesca biologique	56	1.6	5.6	3.2	5.6	1.6	0.4	600	3		125	1	0083747003855
+Thai Kitchen Green Curry Paste Pâte Au Cari Vert	88	0	16.7	0	16.7	0	0	2333	3		15		0737628004003	tbsp:15
+7days Bake it Pâte feuilleté	400	5.7	40	25.7	2.9	0	12.9	400	4		35		5201231100766	sheet:421.7
+Avril Naturellement Sélectionnée Sauce pour pâtes Puttanesca biologique	56	1.6	5.6	3.2	5.6	1.6	0.4	600	3		125	1	0083747003855	cup:250
 Cirio Sauce pour pâtes au basilic	80	2	11	3	6	1.3	0.4	440	4			1	0822356000554
 Great value Pâte de tomates	67	3.3	16.7	0	10		0	0		330		1	0628915084344
 Jardin Santé Mexican veggie pâté	200	6.7	18.3	10	1.7	5	0.8	383		330			0681209421058
@@ -209,12 +209,12 @@ Le choix du président Sauce pour pâtes aux quatre fromages	64	2.4	8.8	2.4	4.8	
 St-Hubert Pâté hot chicken	214	6.8	24.3	9.7	1	1	3.4	447	4	150 406	103		0066701008738
 Delverde Pâtes alimentaires de semoule de blé dur	353	14	70.5	1.2	3.5	3.4	0.3	0	1				0077908000296
 Selection Cavatappi Pasta / Pâtes	365	11.8	74.1	1.8	2.4	2.4	0.6	0			85		0059749893145
-Selection Pâte feuilletée en feuilles	340	8	42	16			7	300	4	1100 282	50		0059749950275
-Great Value Poudre à pâte	0	0	0	0				9167		500 521			0627735013930
+Selection Pâte feuilletée en feuilles	340	8	42	16			7	300	4	1100 282	50		0059749950275	pastry sheet:200
+Great Value Poudre à pâte	0	0	0	0				9167		500 521			0627735013930	tsp:4.8
 Kraft Pâte à tartiner aux noisettes	110	1	11	7	11		1		4	171 202 270 338 415 435			06810290
 Moisson santé Sauce pour pâtes	80	2	9	3.5	5		0.4	244	-			1	0064200200011
 Catelli Sauce pour pâtes à la viande	40	3.2	6.4	1.2	2.4		0	408					0057000036225
-Knorr THREE CHEESE Pasta / Pâtes	364	12.1	75.8	3	3	3	0.9	970	4	322 331 414	33		0068400034650
+Knorr THREE CHEESE Pasta / Pâtes	364	12.1	75.8	3	3	3	0.9	970	4	322 331 414	33		0068400034650	pouch:132
 Pates alphabet	365	12.9	76.5	1.8	3.5		0.5	0					0059749944502
 Pâte à pizza	250	7.1	44.6	4.5	1.8	1.8	1.8	268					0065059004546
 Bioitalia Pâtes de semoule de blé dure biologique	357	10.7	73.2	1.8	3.6		0	0	-				0661475020049
@@ -226,21 +226,21 @@ Pates rigatoni	353	12.9	70.6	1.8	3.5	3.5	0.4	0	1		85		0811578034027
 Pâte 2000 Pâte à tarte	550	5	50	35	0	0	12.5	350	-				0065059024995
 Pâte de piment doux	33	1.3	6.7	0.7	0	23.3	0	2133		211 330			0062273553454
 Riviera Fromage a pate ferme	367	23.3	3.3	26.7	0		20	600	-				0064912001029
-La Belle Bretagne Glazed Liver Pate	327	12.7	3.6	29.1	3.6	0	10.9	673	4	150c 250 316 428	55		0055652001998
+La Belle Bretagne Glazed Liver Pate	327	12.7	3.6	29.1	3.6	0	10.9	673	4	150c 250 316 428	55		0055652001998	tbsp:13.8
 President's Choice Fromage de chèvre à pâte molle	80	5	1	6	1	0	4	40					0060383692537
 Catelli Tricolour Pasta / Pâtes Tricolores - Fusilli	353	12.9	72.9	1.2	1.2		0		-				0064200115384
 Country style pâté	267	13.3	3.3	23.3	3.3	0.4	8.3	867	4	250 316			0055652001943
 Fromage à pâte ferme affiné	367	26.7	3.3	26.7	0		16.7	433	4	202			0062036653780
-Wong Wing Egg Rolls Pâté Impériaux	167	3.5	25.4	5.3	4.4	1.1	0.4	430	-		92		0069459011043
+Wong Wing Egg Rolls Pâté Impériaux	167	3.5	25.4	5.3	4.4	1.1	0.4	430	-		92		0069459011043	f sauce:92
 Arrabiata sauce pour pâtes	72	1.6	8.8	3.2	4.8	1.6	0.3	376	-				0059749980081
-Aurora Pate alimentaire	365	12.9	76.5	1.2	3.5	1.2	0.6	0	-		85		0061659020658
+Aurora Pate alimentaire	365	12.9	76.5	1.2	3.5	1.2	0.6	0	-		85		0061659020658	cup:113.3
 Capriny Fromage de chèvre à pâte molle non affiné / Soft unripened goat cheese	0	0	0	0	0	0	0	0	-				0069143012172
-Felix Pâté chinois végé	73	4.3	12.7	1.2	3.3	2	0.3	157	-		300		0776239006730
+Felix Pâté chinois végé	73	4.3	12.7	1.2	3.3	2	0.3	157	-		300		0776239006730	plat:300
 Irrésistibles Pate aux trois viandes	245	11.8	22.2	12.3	0.9	0.9	4.2	340	-		212		0059749883047
-Italpasta Pâtes	365	17.6	70.6	1.8	2.4	3.5	0.6	0	-		85		0068062021289
-Knorr Condiment pour pâtes	364	18.2	54.5	9.1	18.2	0	3.6	4727	-		6		0055220083111
+Italpasta Pâtes	365	17.6	70.6	1.8	2.4	3.5	0.6	0	-		85		0068062021289	package:934.1
+Knorr Condiment pour pâtes	364	18.2	54.5	9.1	18.2	0	3.6	4727	-		6		0055220083111	pouch:22
 La Belle Bretagne Pate de campagne cognac	267	13.3	3.3	23.3	3.3	0	8.3	867	-		30		0055652001967
-Pate 2000 Pesto Garden Pizza Crust	297	7.6	44.1	10.3	0.7	2.1	3.1	510	-		145		0065059021017
+Pate 2000 Pesto Garden Pizza Crust	297	7.6	44.1	10.3	0.7	2.1	3.1	510	-		145		0065059021017	crust:145
 Pate a tartiner proteinee	500	20	40	40	5	5	10	75	4	322 965			0847534004469
 Pate de tamarin	111	0	22.2	0	16.7	0	0	417	-				0816125001156
 Pate feuillete	368	5.3	34.2	23.7	0		9.2	250	-				0039677150053
@@ -326,15 +326,15 @@ Lee Bros Cured Pork Pâté de Campagne	268	16.1	5.4	19.6	0	0	6.2	0	4	250 316	56	
 Sainsbury's Salmon pate	204	12.6	5.9	14.3	3.5	0.7	7.8	652	3				00420389
 Gavrilovic Pork Pate	321	8.9	1.8	30.4	0	0	12.5	661	4	250	56		0897523270016
 Batey Patey sugar	400	0	100	0	100	0	0	0	2		4		0076290005575
-Jane’s Poisson en pâte - Janes	280	14	22	15	1	1	1.5	0			124		0069299242164
+Jane’s Poisson en pâte - Janes	280	14	22	15	1	1	1.5	0			124		0069299242164	piece:62
 Pâte de riz (rice stick)	357	7.1	80	0.8	0	0.8	0.3	20	1				0084909032768
 Sainsbury's Roasted mushroom pâté	149	3.1	7.2	11.8	2.2	0.8	5.2	464	3	260			00423311
 Sainsbury’s Ardennes Style Pate	263	10.9	3.2	22.9	1.3		8.9	708	-				00130486
 Manosque Pâté de sanglier supérieur truffé à 4 %	656	21.9	18.8	53.1	6.2		4.7		-				00001113
-V Patel & Sons Raja foods coconut oil	886	0	0	100	0		92.9	0	2		14		0051179201903
+V Patel & Sons Raja foods coconut oil	886	0	0	100	0		92.9	0	2		14		0051179201903	tbsp:14
 Schaller & Weber Gold Medal Pate	375	14.3	1.8	33.9	0	0	12.5	679	3		56		0753633200001
 Flora Fine Foods Pate alimentaire	210	7	41	1	2		0	0	-				0020038005051
-Patel's Chickpea Curry	107	4.3	5.7	7.1	0	2.9	3.2	407			140		0051179125001
+Patel's Chickpea Curry	107	4.3	5.7	7.1	0	2.9	3.2	407			140		0051179125001	pack:280
 Podravka Tea Time Pate	284	8	2	28	0	2	8	488	4	250 621	50		0733426011823
 Schaller & Weber Pate with goose	441	12.3	1.8	42.3	0	0	14.1	723			57		0753633200100
 Seggiano Fresh Artichoke Paté	457	1.4	1.1	49.2	0.8		8	760			25		5033742000149
@@ -407,12 +407,12 @@ Galbani Fromage à pâte filée au lait de vache et à la crème de chèvre	214	
 Marks & Spencer Coarse pate de campagne	174	12.8	8.3	9.8	1.5	0.5	3.6		-				29012978
 Marks & Spencer Pâte de curry vert thaï	153	1.5	10.3	11	6.2	3.2	1.3	1012		330	100		00273732
 Morrisons Smooth brusselss pate with caramelised shallots	304	8.8	10.7	25	4.3		9.1	632	-				5010251721994
-Sandffoods Cod Liver Pate	508	6.3	4.8	52.4	0	0	7.1	460	-		63		0069694015448
+Sandffoods Cod Liver Pate	508	6.3	4.8	52.4	0	0	7.1	460	-		63		0069694015448	can:126
 Valdigrano Pâte de semoule de blé dur	375	12.5	73.2	1.8	5.4	3.6	0	0	-		56		8025202040793
 Selection Pâtes Fusilli	129	4.6	27.1	0.6	1.5		0.2		1		240		0059749893152
 Patea Succo di Melagrana & Bergamotto	48	0.3	11.6	0.3	9	0.2	0.1	0	-			1	8056515590415
 No Name Pâtés impériaux légumes	149	5.3	26.3	3.5	4.4		0.4	325	4	281 471 481			0060383682002
-Viandes Biologiques De Charlevoix Pate De Campagne	345	14.5	1.8	30.9	1.8	0	10.9	745	-		55		0880446000020
+Viandes Biologiques De Charlevoix Pate De Campagne	345	14.5	1.8	30.9	1.8	0	10.9	745	-		55		0880446000020	thbsp:13.8
 Bouchard Pâté à la viande	362	10.6	20.6	25.6	0	0.6	8.8	544	-				0774048001304
 Cedar Pate phyllo	280	8	60	2	8		0.4		-				0062356503505
 Cesare Buonamici Sauce du Jardin pour Pâtes biologique	28	0.8	6.4	0	4	1.6	0	184	-				8028306001059
@@ -429,32 +429,32 @@ Pg Paté à la viande Lac St-Jean	276	9.1	24	16.4	1.5	1.1	5.8	356	-				062379803
 Pg Pâté au poulet	310	10	30	17	3	4	6	450	-				0623798030020
 Pillsbury Pâte à Biscuits Au Sucre En Forme De Licorne	423	3.8	61.5	17.3	34.6	0	5.8	327	-				0069700118569
 President's Choice Crevettes en pate à la bière	140	11	12	6	0	1	2.5	500	-				0060383033521
-President's Choice Pâte à Biscuits Cookie Dough	433	6.7	63.3	13.3	23.3	0	1.7	467	-		30		0628504431870
+President's Choice Pâte à Biscuits Cookie Dough	433	6.7	63.3	13.3	23.3	0	1.7	467	-		30		0628504431870	cookie:30
 Sainsbury's Pate with mushrooms	289	10.6	1.6	26.7	1.2	0.5	9.9	700	-				01811865
 Sauce artisanale pour pâtes	56	1.6	8	2	6.4		0.2	264	-				0636369208001
 Selection Pâtés Impériaux Au Poulet	200	16	6	13	3		6	870	-				0059749897990
 St-Hubert Pâté au poulet	290	9	32	14	3		5	480	-				0066701009674
 Valdigrano pâte de semoule de blé dur Italienne	365	11.8	75.3	1.5	3.5		0.4	0	-				8025202017429
 Waitrose Pate de fruits	335	0.5	82.4	0.5	70.7	1.9	0	16	-				5000169606032
-West Coast Select Pacific Salmon Pate	170	19.1	0	10.6	0	0	3.2	426	-		47		0747319005004
-Oilala Tomato And Olive Pate	300	1.7	3.3	30	0	3.3	5	800	-		30		8053677562366
-Fiorfiore Pâtes Spaghetti	361	12.9	70.6	1.2	3.5	3.5		2	-		85		0811578034003
+West Coast Select Pacific Salmon Pate	170	19.1	0	10.6	0	0	3.2	426	-		47		0747319005004	package:94
+Oilala Tomato And Olive Pate	300	1.7	3.3	30	0	3.3	5	800	-		30		8053677562366	tbsp:15
+Fiorfiore Pâtes Spaghetti	361	12.9	70.6	1.2	3.5	3.5		2	-		85		0811578034003	pack:425
 Kirkland Signature Salades De Pâtes Méditerranéenne	179	5.5	20	9	2.1	2.1	1.7	276	-		145	1	0271177416387
 Pâte de tomates	83	3.3	16.7	0	13.3	6.7	0	67		330			0067131702098
 Pâte à biscuits crue confettis de fraises	407	3.7	63	18.5	29.6		1.9	481	4	102 110 127 129 133 322 330 414 440 500 903			0628504431238
 Sauce tomate pour pâtes	50	1	9	2	5		0	0					0850195000060
 Aurora Pâte de tomates	67	3.3	13.3	0	10	3.3	0	10	-		30	1	0061659000681
-Avril Pâte Saumon Béchamel Et Poireau	275	10.5	24	15	1.5	2	8	330	-		200		0209169024999
+Avril Pâte Saumon Béchamel Et Poireau	275	10.5	24	15	1.5	2	8	330	-		200		0209169024999	pie:40
 Betty Crocker Bouchées de pâte à biscuits sans cuisson	417	4.2	83.3	6.2	45.8	0	4.2	229	-				0065633177666
 Betty Crocker Pate a biscuit cookie cream	417	4.2	83.3	8.3	50	0	1.2	438	-				0065633177673
 Blackburn Fromage à pâte semi-ferme Le Mont-Jacob	367	23.3	0	30	0	0	20	567	-		30		0628504564080
 Bonduelle Pâtes faites de legumes	137	4.3	24.7	3	1	3	0.5	120	-				0055686777258
 Boucan Pâté Mexicain	270	12	17	17	4	1	7	480	-				0620723103606
-C'est Pret Pâté chinois	120	6	14.3	4.3	1.4	1.4	2	234	-		350		0770974122106
-Canadian Select Wild Sockeye Salmon Pâté	170	19.1	0	10.6	0	0	3.2	426	-		47		0055399000421
+C'est Pret Pâté chinois	120	6	14.3	4.3	1.4	1.4	2	234	-		350		0770974122106	de plat:1400
+Canadian Select Wild Sockeye Salmon Pâté	170	19.1	0	10.6	0	0	3.2	426	-		47		0055399000421	package:94
 Cari Gigembre Pâte Jambon Fromage	116	3.6	9.2	7.2	0.8	0.4	1.6	304	-		250		0870428000261
-Chef Dumas Pâte Feuilletée	340	6	38	18	0	2	8	360	-		50		0774144811555
-Chez Carlos Mini Empanadas - Boeuf 100% pâte de maïs	107	5.3	18.7	1.3	0	1.3	0.5	187	-		75		0628693627009
+Chef Dumas Pâte Feuilletée	340	6	38	18	0	2	8	360	-		50		0774144811555	sheet:200
+Chez Carlos Mini Empanadas - Boeuf 100% pâte de maïs	107	5.3	18.7	1.3	0	1.3	0.5	187	-		75		0628693627009	piece:25
 Club house Beer batter Pâte à la bière	333	4.2	75	0	0	0	0	2375	-				0066200011987
 Colavita Pate	365	12.9	74.1	1.2	2.4		0		-				0039153140509
 Compliments Country-style pâté	280	16	2	24	2	0	9	680	-				0068820100485
@@ -470,21 +470,21 @@ Fromage affiné à pâte molle	230	20	0	16.7	0		11.7	500	-				0813187000035
 Fromage frais à pâte ferme	367	23.3	6.7	30	0	0	20	667	-				0871820003478
 Fromage à pâte demi-ferme	400	16.7	1.1	35.6	1.1	0	24.4	800	-				0061104174431
 Fromage à pâte molle affiniée en surface	90	6	1	7	0	0	5	130	-				0220062707932
-Fromagerie Du Littoral Fromage À Pâte Fraîche À Tartiner	200	13.3	6.7	13.3	3.3	0	8.3	450	-		30		0200195305403
+Fromagerie Du Littoral Fromage À Pâte Fraîche À Tartiner	200	13.3	6.7	13.3	3.3	0	8.3	450	-		30		0200195305403	tbsp:15
 Gerber Pâtes-étoiles en sauce à la viande avec haricots verts	77	3.2	9.7	2.6	3.9		0	194	-				0015000049881
 Great Value Pâte phyllo	70	2	15	1	2	0	0	105	-				0627735013855
 Great Value Sauce pour pâtes épicée	48	1.6	9.6	0.4	5.6	1.6	0.1	352	-				0681131914291
-Hornby Island Pate Herb	100	3.1	5.9	7.4	0.4	1.6	0.7	93	-		700		0627843360605
+Hornby Island Pate Herb	100	3.1	5.9	7.4	0.4	1.6	0.7	93	-		700		0627843360605	package:700
 Häagen-Dazs Exträaz Brownies Et Pâte à Biscuits	240	4	25.6	13.6	20.8	0.8	8	56	-				0055000697842
 Ilios Pâtes de Semoule	375	12.5	73.2	1.8	3.6		0	0	-				0751488669172
 Irrésistibles Pâté au poulet	275	7.5	25	16.7	1.7		5.8	367	-				0059749949231
 Knorr Mélange sauce pour pâtes Trois champignons	42	1.7	6.7	0.8	1.7		0.5	450	-				0055220082091
 Knorr Pâtes volanti au pesto à l'ail roti	375	15	70	5	2.5		2.5	1000	-				0068400000655
-La Cage Saucisses En Pate	333	10.7	26.7	20	1.3	1.3	3.3	787	-		75		0850715000259
+La Cage Saucisses En Pate	333	10.7	26.7	20	1.3	1.3	3.3	787	-		75		0850715000259	piece:37.5
 La pâte à tartiner!	550	10	45	45	40		7.5	100	-				0628504727942
 Le pâté de canard	296	13.5	0.1	26.8	0.1	0.1	9.5	720	-				3700509254269
 Linguine Pâtes tricolores	278	12.9	54.3	1.8	0.7		0.4	7	-				0779566110552
-Marks & Spencers Pork & Mushroom Pate By Tom	197	11.7	3.7	14.9	2.3	0.8	5.7	504	-		95		29488841
+Marks & Spencers Pork & Mushroom Pate By Tom	197	11.7	3.7	14.9	2.3	0.8	5.7	504	-		95		29488841	half a pack:95
 Melange a pate a pizza gourmet de brads	355	9.7	75.8	1.1	8.2		0.3	0	-				0627987202434
 Naturalia Pâtes de lentilles corail	353	18.8	67.1	1.8	1.2		0.2		-				0059749969802
 No Name Mini saucisses fumées en pâte	356	10	21.1	25.6	2.2		8.9	622	-				0060383779504
@@ -502,12 +502,12 @@ Paté poulet	275	8.4	26.3	15.6	1.8		5.4	347	-				0623798049930
 Plaisirs Gastronomiques Pâté pie	246	7.2	24.1	13.3	3.1	1	4.6	272	-		195		0623798050035
 Poisson en pâte tempura	216	11.2	16.4	12.1	0.9		1.3	509	-				0069299242119
 Portion de Goberge sauvage en pâte à frire	172	10.6	12.8	8.8	2.2		1.1	132	-				0678044001118
-Premiere Moisson Pate au poulet	201	8.4	17.9	10.6	1.1	1.7	3.9	341	-		179		0623798012828
+Premiere Moisson Pate au poulet	201	8.4	17.9	10.6	1.1	1.7	3.9	341	-		179		0623798012828	pie:1251.7
 President's Choice Fromage de chèvre non affiné à pâte molle, fines herbes	267	16.7	3.3	20	0		13.3	317	-				0060383999780
 President's Choice Pork goose pate	255	16.4	3.6	20	1.8	0	6.4	564	-				0060383181178
-President's Choice Pâtes	353	12.9	70.6	1.8	2.4	3.5	0	0	-		85		0060383015435
+President's Choice Pâtes	353	12.9	70.6	1.8	2.4	3.5	0	0	-		85		0060383015435	package:500
 Primo Pappardelles Pâtes aux oeufs	376	16.5	64.7	5.9	2.4	3.5	1.8		-				0055900002319
-Pâte 2000 Thin Pizza Crusts	292	8.3	43.8	8.3	0	2.1	3.1	500	-		48		0065059020980
+Pâte 2000 Thin Pizza Crusts	292	8.3	43.8	8.3	0	2.1	3.1	500	-		48		0065059020980	of pizza crust:144.1
 Pâte de crabe à l'huile de soja	533	13.3	6.7	46.7	0	0	6.7	733	-				8850647000367
 Pâte de curry rouge	192	1.9	19.2	9.6	0		0	1442	-				0672774017821
 Pâte de sésame blanc	647	23.3	13.3	56.4	0		10		-				6926307591680
@@ -544,35 +544,35 @@ Tourbillon de pâte à biscuits	400	33.3	44.4	11.1	13.3		8.9	356	-				0834450007
 Valfleuri Pates de Noël	362	15.3	63.5	4.7	3.5	3.5	1.2	40	-				3264963013485
 Végé pâté	200	7.3	16.4	10.9	1.8	3.6	0.9	509	-				0770333255001
 Filets de goberge d'Alaska en pâte	205	6.2	17.8	12.5	1.7		0.9	40	4				0062218153596
-Patersons Shortbread	500	6.5	62	25	17	2.3	3	311	-		15		0072417203374
+Patersons Shortbread	500	6.5	62	25	17	2.3	3	311	-		15		0072417203374	biscuit:15
 Pâtés impériaux aux légumes	175	5.3	31.6	2.6	7	1.8	0.4	386	4	281 471			0055742563238
 Sweet Loren's Brownie au fudgy de pâte à biscuits sans gluten	429	7.1	60.7	17.9	35.7		8.9	304	-				0850010272078
 Bioitalia Pates De Semoule Bio	353	10.6	76.5	1.2	3.5	2.4	0	0	-		85		0661475920042
-Canadian Select Lobster & Salmon Pâté	149	17	0	7.4	0	0	3.2	574	-		47		0055399005099
+Canadian Select Lobster & Salmon Pâté	149	17	0	7.4	0	0	3.2	574	-		47		0055399005099	package:94
 Clement Pâte De Foie Au Cognac	418	12.7	3.6	40	1.8	0	14.5	709	-		55		0628872500048
 Clément Le Gourmand Pâté De Campagne	436	14.5	3.6	41.8	1.8	0	14.5	745	-		55		0628872501052
-Denninger’s Pate Liverwurst Herb	236	18.2	1.8	18.2	0	0	6.4	764	-		55		0773325011432
+Denninger’s Pate Liverwurst Herb	236	18.2	1.8	18.2	0	0	6.4	764	-		55		0773325011432	tbsp:13.8
 Fontaine Santé Pâté	200	7.3	16.4	10.9	1.8	3.6	0.9	509	-		55		0070333051016
-Fromagerie Rang 9 Le Paternel	400	23.3	3.3	33.3	0	0	20	700	-		30		0056179000105
+Fromagerie Rang 9 Le Paternel	400	23.3	3.3	33.3	0	0	20	700	-		30		0056179000105	cube:30
 Garnie Pizza Pâte Partout	330	15	28	18	2	1	6	740	-		100		0815376005029
 Groupe Maison Courtemanche Pâté Chinois (Courtemanche)	140	7	15	6	2	1	2	210	-				0010187004993
-Groupe Première Moisson Pâté de foie aux fines herbes	400	12.7	3.6	36.4	1.8	0	12.7	618	-		55		0029145685811
+Groupe Première Moisson Pâté de foie aux fines herbes	400	12.7	3.6	36.4	1.8	0	12.7	618	-		55		0029145685811	tbsp:18.3
 Gérard Paté A Viande	352	10.4	20.8	24	0.8	0	9.6		-		125		0628678194014
-Irrésistible La Crémeuse Pâte À Biscuits Gâteau D'anniversaire	300	3.3	45	11.7	23.3	0	5	233	-		60	1	0059749998697
-Jonathan Garnier Pâté Chinois	134	6.4	14.5	5.7	1.1	1.4	2.1	212	-		283		0812378000724
+Irrésistible La Crémeuse Pâte À Biscuits Gâteau D'anniversaire	300	3.3	45	11.7	23.3	0	5	233	-		60	1	0059749998697	morceaux:30
+Jonathan Garnier Pâté Chinois	134	6.4	14.5	5.7	1.1	1.4	2.1	212	-		283		0812378000724	paquet:849.8
 Le Caveau Pâté Chinois	157	5.7	9.7	10.3	1	0.7	4.3	273	-		300		0794811270393
-Le Pain dans les Voiles Pâte à pizza	240	6	42	5	0	2	0	440	-		50		0090312148005
+Le Pain dans les Voiles Pâte à pizza	240	6	42	5	0	2	0	440	-		50		0090312148005	ball of dough:200
 Matilde Vicenzi Pâte feuilletée fourrée à la crème au chocolat	514	5.7	54.3	31.4	25.7		14.3	257	-		35		0701750688752
 Milford Bay Smoked Trout Pate	200	14.5	7.3	12.7	7.3		1.8	909	-		55		0773325220896
 Normandin Pâté Au Poulet	206	8.9	13.9	12.8	1.7	1.1	3.3	278	-		180		0028426143538
 Pag Pâte à tarte	460	6	36	32	1	1	13	310	-				0776673065027
 Pasta Mare Nids de pâtes	353	22	47	5.9	2.5	12	0.8		-		100		2007030032825
-Plaisirs Gastronomiques Pâté de viande de campagne aux grains de poivre noir	236	14.5	5.5	18.2	0	1.8	6.4	593	-		55		0062379800701
+Plaisirs Gastronomiques Pâté de viande de campagne aux grains de poivre noir	236	14.5	5.5	18.2	0	1.8	6.4	593	-		55		0062379800701	tbsp:18.3
 Première Moisson Pâté de foie	400	12.7	3.6	36.4	1.8		12.7	618	-		55		0029145682995
 Pâté À L'oie NORMANDIN	430	17	28	27	2	2	8	540	-				0028426143521
 Ricardo Pate a pizza	236	7.3	45.5	1.8	1.8	1.8	0.2		-				0833951001082
-SeaChange Seafoods Crab & Pollock Pate	200	14.5	1.8	14.5	0	0	8.2	509	-		55		0056321001554
-Selection Mini Sausages In Pastry / Saucisses Enrobées De Pâte	290	10.8	25.8	16.1	2.2	1.1	3.2	731	-		93		0059072056712
+SeaChange Seafoods Crab & Pollock Pate	200	14.5	1.8	14.5	0	0	8.2	509	-		55		0056321001554	tbsp:13.8
+Selection Mini Sausages In Pastry / Saucisses Enrobées De Pâte	290	10.8	25.8	16.1	2.2	1.1	3.2	731	-		93		0059072056712	mini sausage:18.6
 Stephano Pates	351	13.5	70.6	1.2	4.7	3.5	0	0	-		85		0628110146557
 Stock And Sauce Smoked Salmon Pate	240	10	3	22					-				0011110000750
 Super U Pâte a tartiner noisette sans huile de palme	523	6.7	56.7	28.7	56.7	3.7	4.7		-		30		25629156

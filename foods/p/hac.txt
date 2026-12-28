@@ -2,7 +2,7 @@ Hacendado Caldo de Pollo Frango	7	0.5	0.5	0.8	0.5	0.5	0.2	300			250	1	8402001028
 Hacendado+proteinas	0	0	0	0	0		0	0					50046979
 Hacendado Maionese	599	0.6	2.4	65	1.3		7.9	433	4	385	20		8402001052859
 Hacendado Spaghetti Integral	345	13.5	62	2.4	3.7	10	0.5	4	3				8402001010200
-Hacendado Yogurt 0,0 sabores	35	4.3	4.4	0.1	4.4		0	52	4	100 120 163 950 955	125		8402001036606
+Hacendado Yogurt 0,0 sabores	35	4.3	4.4	0.1	4.4		0	52	4	100 120 163 950 955	125		8402001036606	yogurt:125
 Hacendado Classic	556	9.3	50	35	49	1.9	22	79	4	322	4		8402001041471
 Hacendado 20% Avena con 5% Trigo Sarraceno	269	10.3	44.6	6.7	3.3	6.2	1		-				8402001059247
 Hacendado Bizcocho de yogur	397	5	49	20	20	2.3	2.3	176	4	200 202 270 282 415 420 450 471 500			8402001037863
@@ -36,11 +36,11 @@ Hacendado Pizza Burger	274	13.1	25.6	12.8	2.7		6.2		-				8402001051395
 Hacendado 100% Integral	231	11	37	2.4	2.9	7.4	0.7	400	4	200 202 282 300 472e	29		8480000823281
 Hacendado Tortitas Arroz	363	8.5	75	2.8	1	1.7	0.6	669	3	306	31		8480000140135
 Hacendado Pan de molde natural trigo espelta 100% integral	240	12	38	4.1	3.7	7.4	0.8	440	4		40		8480000864673
-Hacendado 100% Integral Familiar	248	8.7	41	3.8	2.5	7.5	0.7	466	4	200 282 300 412 471 481	32		8480000838865
+Hacendado 100% Integral Familiar	248	8.7	41	3.8	2.5	7.5	0.7	466	4	200 282 300 412 471 481	32		8480000838865	slices:32
 Hacendado Tomate Frito	77	1.5	11.6	3.5	6.9	1.5	0.3	400	3	202	210		8480000171511
 Hacendado Digestive & Avema	468	7.3	61	20	20	7.4	2.1	400	4	300 330 422 440	48		8480000142153
 Hacendado Pan de molde blanco natural rústico	265	9.1	47	4.5	3.8	1.2	0.6	440	4		39		8480000233592
-Hacendado 100% Espelta integral	384	17.5	60.4	6	4.4	9.3	0.7	880	3	300	7		8480000828422
+Hacendado 100% Espelta integral	384	17.5	60.4	6	4.4	9.3	0.7	880	3	300	7		8480000828422	biscuit:7.3
 Hacendado Bebida de soja con calcio & vitaminas sin azúcares añadidos	36	3.4	1.2	1.9	0.6	0.5	0.3	72	4	101 340 418 950	250	1	8402001039232
 Tossolia Haché végétal façon Bolognaise	138	12	5.3	6.5	4.4	5.7	0.7	340	3				3483463020247
 Hacendado Barritas Banana Cacao	353	7.7	56	6.2	13	20	0.7	112	4	306 322 330 422 440			8402001049873
@@ -56,7 +56,7 @@ Hacendado Cereales & Semillas	422	16	57	13	3.8	7.8	1.5	720	4	170 300 412			84800
 Hacendado Tostadas de Arroz Maíz Milho	387	6.7	84	2.3	0.5	1.6	0.4	640	4	322	5		8480000828392
 Hacendado Jamón Cocido	101	18.6	0.9	2.5	0.9	0.2	0.9	760	4	250 301 407 451			8480000592491
 Hacendado Pan Integral con Avena 35%	265	13	35	6.8	1.7	6.1	1.2	393	4	200 202 282 471 472e	30		8480000822956
-Hacendado +Proteínas Chocolate	81	8.4	8.7	1.1	6.6	0.7	0.6	40	4	331 407 955	120		8402001021053
+Hacendado +Proteínas Chocolate	81	8.4	8.7	1.1	6.6	0.7	0.6	40	4	331 407 955	120		8402001021053	natilla:120
 Hacendado Pan de molde sin corteza 100% integral de trigo	225	9.3	32.9	4.6	1.8	6.4	0.7	857	4	200 202 282 300 471 472e	28		8402001021541
 Fleury Michon Hachis végé parmentier	101	5.2	10	4.1	2.6	1.6	1.9	240	3		300		3302740100604
 Hacendado Yogur Desnatado Kiwi Frambuesa	34	2.5	5.2	0.3	4.9		0.2	48	-				8402001039294
@@ -69,8 +69,8 @@ Hacendado Digestive 0%	483	7.1	65	20	0.4	5.9	1.8	360	4	330 500 503 953 965			848
 Hacendado Maxi Tortillas Trigo	293	8.3	50	5.8	1.7	4.2	2	655	4	202 282 296 415 422 471 500 920	60		8480000808707
 Hacendado Jamón cocido extrafino	102	19	0.9	2.5	0.9		0.9	760	4	250 261 301			8402001044052
 Hacendado Cocktail Mezcla	498	14.8	41	28.8	6.8	7.9	2.9	669	4	320 621 631	100		8480000342317
-Hacendado +Proteínas Natillas Creme Vainilla	77	10	5.8	1.5	3.6		1	40	4	331 407 950 955	120		8480000223111
-Hacendado +Proteínas Sabor Coco	61	8.3	5.7	0.5	5.2		0.5	39	4		120		8402001019845
+Hacendado +Proteínas Natillas Creme Vainilla	77	10	5.8	1.5	3.6		1	40	4	331 407 950 955	120		8480000223111	natilla:120
+Hacendado +Proteínas Sabor Coco	61	8.3	5.7	0.5	5.2		0.5	39	4		120		8402001019845	natilla:120
 Hacendado Pan tostado proteínas bajo en hidratos	409	46.5	13	21.4	1.7	11.3	3.1	440	4				8480000865267
 Hacendado Gazpacho Tradicional	44	0.8	3.6	2.4	3.4	1.1	0.4	320	3		100	1	8480000399342
 Hacendado Crema al Cacao	550	3.9	57	33	56		7.2				100		8402001045004
@@ -155,7 +155,7 @@ Selection Noix de grenoble hachées	700	16.7	13.3	66.7	3.3		6.7	0	1				005974990
 Cordon Bleu Sauce pour boeuf haché	25	0.7	5	0				500	4	150c 621	60	1	0064300434149
 Famille Fontaine Family Lean Ground Veal Veau Haché Maigre	230	18	0	17	0	0	8	65	-		100		0775916016819
 President's Choice Haché-végé sans boeuf	220	20	6	14	0		8	260	-				0060383002893
-Royal Jambon Cuit Haché	133	11.7	5	7.5	3.3	0	2.5	850	-		60		0061483011563
+Royal Jambon Cuit Haché	133	11.7	5	7.5	3.3	0	2.5	850	-		60		0061483011563	slice:30
 Boeuf haché maigre	210	20	0	15	0		6	65	-				0211665805415
 Viande hache	270	18	0	22	0	0	9	55	-				0605388183651
 Charal Steak Hache 15%% 2X125G Ls	215	20	0	15	0	0	6	80	1		125		3181232127653
@@ -175,13 +175,13 @@ Dieter Hein Hacksteak	320	15	20	20	3.5		9	1700	4	120 250 282 300 301 392 412 471
 Hacizade Turkish Delight with Pomegranate	425	5	40	27.5	35	0	17.5	113	3	330	40		8697407918599
 Hacendado Combinado de aperitivos	511	5.4	65	25	1.7	2.4	3.1	720	4	160c 500 621 635	100		8480000334886
 Hacienda de Gutiérrez Salted Corn Tortilla Chips	500	7.1	57.1	39.3	0	7.1	5.4	268	3		28		0702564701309
-Royal Asia Prawn Hacao with Soy Ginger Sauce	153	8.2	20	4.7	3.5	3.5	1.2	486	2	270	85		0877971005286
+Royal Asia Prawn Hacao with Soy Ginger Sauce	153	8.2	20	4.7	3.5	3.5	1.2	486	2	270	85		0877971005286	piece:28.3
 Hacendado Harina De Trigo	350	10	73	1.3	0.6	3	0.2	8	-		100		8402001018145
 Eden Hacho Miso Aged & Fermented Soybeans	250	16.7	16.7	8.3	0	0	0	4000			17		0024182120615
-Hacendado Yogures	35	4.3	4.4	0.1	4.4		0	52	4	110 129 133 220 296	18		01072739
-Hacendado Coconut milk	165	0	2.9	17	1		15	10	4	223 412 435	100		0075370001209
+Hacendado Yogures	35	4.3	4.4	0.1	4.4		0	52	4	110 129 133 220 296	18		01072739	piece:6
+Hacendado Coconut milk	165	0	2.9	17	1		15	10	4	223 412 435	100		0075370001209	lata:400
 Hacienda Mexican Foods L.L.C Home Style Corn Tortilla Chips	571	14.3	32.1	39.3	0	7.1	5.4	0	3		28		0702564701316
-Stahlbush Island Farms Chopped Curly Kale / Chou Frisé Haché	31	3.1	4.6	0	1.5	1.5	0	15	1		65		0638882000919
+Stahlbush Island Farms Chopped Curly Kale / Chou Frisé Haché	31	3.1	4.6	0	1.5	1.5	0	15	1		65		0638882000919	cup:130
 Butcher's Choice Boeuf haché extra maigre	170	21	0	9			3.5	55	-		100		0060249010925
 K-Purland HIGH Protein Hackfleisch gemischt Fettreduziert	180	20.4	1	10.5	0	0	4.5	0	-		400		4063367584213
 Mydeli Bio-Orientalischer Hacktopf	84	7.8	11.9	0.2	2.6		0	400	-				4012344012232
@@ -201,7 +201,7 @@ Hackney Gelato Strawberry & Lemon Lollies	75	0	18	0	18		0	0	-		70		5060540310965
 Kirkland Signature Boeuf haché maigre	60	5.3	0	4.3					1		28		0400000918730
 A&W Patate hachée brune	257	2.9	25.7	15.7	0	2.9	0.7	392	4	450	70		2000000039232
 Vemondo vegane gefüllte Hackbällchen Ketchup	238	12	11	15	5	5.5	4	880	4	262 326 410 460 461			4056489723028
-Life Smart Chou frisé (Kale) haché surgelé	29	2.4	4.7	0	1.2	2.4	0	18	1		85		0059749974776
+Life Smart Chou frisé (Kale) haché surgelé	29	2.4	4.7	0	1.2	2.4	0	18	1		85		0059749974776	cup:85
 Fontaine family Veau haché maigre	200	18	0	14	0	0	6	65	-		100		0775916216837
 Hacendado Cuñitas tierno	374	21	0.5	32		0	22	480	3	509	100		2350918003869
 Hackney Gelato Dark Chocholate	170	2	30	4	30		0.2	98	-		100		5060540310590
@@ -218,7 +218,7 @@ Hacendado Cuña queso tierno	372	21	0.5	32	0.5		19		-		10		2350917003372
 Hacendado Queso Viejo Tostado Cabra	474	27	1.5	40	0.4		26		-		100		2350971005329
 Hacendado Queso obeja en lonchas	374	21	0.6	32	0.4		22		-		25		2350151002926
 Hacendando Queso tierno	385	21	3.2	32	0.5		22		-		100		2350915003664
-Hacendado Ajo Perejil Alho e Salsa	246	11.1	45.4	1.5		3.3	1.1	31	-		100		8402001029066
+Hacendado Ajo Perejil Alho e Salsa	246	11.1	45.4	1.5		3.3	1.1	31	-		100		8402001029066	tsp:100
 Les Fermes Valens Boeuf Haché Naturel Maigre - Natural	210	20	0	14			5	65	-				11843481
 Bioitalia Tomates hachées biologique	16	0.8	3.2	0	1.6		0		-				0661475313011
 Boeuf Quebec Boeuf haché maigre	180	20	0	11		0	4.5		-		100		0628502320206
@@ -249,65 +249,65 @@ Hacendado Atún	82	19.9	1	0.1	0.1		0		-		100		2324357003735
 Iga Porc Haché Frais Maigre	24	2.2	0	1.7	0	0		7	-		876		0213443907885
 Metro Boeuf Haché Maigre	210	20	0	14		0	5	65	-		100		0201710222649
 Boucherie B Poirier Porc Haché	270	17	0	22	0	0	8	60	-				0209967000003
-Butcher’s Choixe Bœuf Haché Mi Maigre	270	18	0	22	0	0	9	55	-		100		0213515814592
-Cargill Lean Ground Beef / Bœuf haché extra-maigre	170	20	0	10			4	65	-		100		0060249019508
-Costco Boeuf Haché Maigre	220	19	0	17	0	0	7	60	-		100		0226306655809
-Costco Boeuf haché maigre Lean Ground Beef	220	19	0	17	0	0	7	60	-		100		0226306171354
-Famille Fontaine Agneau haché	230	18	0	17	0	0	7	60	-		100		0246176908997
-Farihi Hacizade Lokumcuso Turkish Delight	361	0	88.9	0	86.1	0	0	0	-		36		8697407916014
-Hacienda Corn Tortillas	240	4	50	2		4	0	20	-		50		0702564908500
+Butcher’s Choixe Bœuf Haché Mi Maigre	270	18	0	22	0	0	9	55	-		100		0213515814592	cup:200
+Cargill Lean Ground Beef / Bœuf haché extra-maigre	170	20	0	10			4	65	-		100		0060249019508	cup:200
+Costco Boeuf Haché Maigre	220	19	0	17	0	0	7	60	-		100		0226306655809	cup:300.3
+Costco Boeuf haché maigre Lean Ground Beef	220	19	0	17	0	0	7	60	-		100		0226306171354	cup:300.3
+Famille Fontaine Agneau haché	230	18	0	17	0	0	7	60	-		100		0246176908997	cup:200
+Farihi Hacizade Lokumcuso Turkish Delight	361	0	88.9	0	86.1	0	0	0	-		36		8697407916014	piece:12
+Hacienda Corn Tortillas	240	4	50	2		4	0	20	-		50		0702564908500	tortilla:25
 Hacienda Doka Doka Guava Cookies	325	5	50	12.5					-		40		0645860017289
-Hackney Gelato Peanut Butter and Chocolate Icecream	216	5.5	19.8	12.3	19.2		4.6	157	-		380		5060540310606
+Hackney Gelato Peanut Butter and Chocolate Icecream	216	5.5	19.8	12.3	19.2		4.6	157	-		380		5060540310606	tub:380
 Iga Boeuf Hache Extra Maigre Extra Lean Ground Beef	180	21	0	10	0	0	4	65	-				0221117508887
 Iga Boeuf Hache Extra Maigre Ground Beef	180	21	0	10	0	0	4	65	-				0221117907390
 Iga Boeuf Hache Maigre Fam. Lean Ground Beef Fam. Pack	210	20	0	14			5	65	-				0211666016414
-Iga Boeuf Hache Mi-Maigre Fam Med.ground Beef	220	19	0	16			7	60	-		100		0211660613527
-Iga Boeuf Hache Mi-Maigre Fam. Pack Med. Ground Beef	220	19	0	16			7	60	-		100		0211660518556
+Iga Boeuf Hache Mi-Maigre Fam Med.ground Beef	220	19	0	16			7	60	-		100		0211660613527	cup:200
+Iga Boeuf Hache Mi-Maigre Fam. Pack Med. Ground Beef	220	19	0	16			7	60	-		100		0211660518556	cup:200
 Iga Boeuf Haché Maigre	210	20	0	14	0	0	5	65	-		100		0211665208810
 Iga Boeuf Haché Mi-maigre	220	19	0	16			7	60	-		100		0211660311904
 Iga Boeuf haché extra maigre	180	21	0	10			4	65	-				0221117709918
 Iga Bœuf Haché Maigre	210	20	0	14	0		5	65	-		100		0211666318242
-Iga Bœuf Haché Mi Maigre	250	19	0	19	0	0	7	60	-		100		0211660814207
+Iga Bœuf Haché Mi Maigre	250	19	0	19	0	0	7	60	-		100		0211660814207	cup:200
 Iga Porc Haché Maigre	210	19	0	15	0	0		65	-		100		0213443113460
 Iga Porc haché maigre frais / Lean ground pork fresh	210	19	0	15			6	55	-				0213438502866
 Iga Viande Hachée Extra Maigre	180	21	0	10		0	4	65	-				0221117504414
-Le Choix Du Boucher Boeuf Haché Maigre	230	20	0	16	0	0	6	60	-		100		0211146216709
-Les Fermes Valens Porc Haché 100% Québec	221	19	0.4	15			4	67	-		100		11208280
-Loblaws Lean Ground Beef / Boeuf Haché Maigre	230	20	0	16			6	60	-		100		0211146518834
-Loblaws Porc Haché Mi maigre	270	17	0	22	0	0	8	60	-		100		0216480613245
-Ludo pizza au steack haché	224	11.8	23.5	8.8	2.4	1.8	2.9	424	-		170		0777366019334
-Lufa Bœuf Haché Maigre	160	21	0	8	0		3	65	-		100		0209998000003
-Maci Boeuf Haché Maigre	230	20	0	16	0	0		60	-		100		0211146117631
-Maxi Boeuf Haché Extra Maigre	170	21	0	9	0	0	3.5	55	-		100		0212659320907
-Maxi Boeuf Haché Mi-maigre	270	18	0	22	0	0	9	55	-		100		0213515110731
+Le Choix Du Boucher Boeuf Haché Maigre	230	20	0	16	0	0	6	60	-		100		0211146216709	cup:200
+Les Fermes Valens Porc Haché 100% Québec	221	19	0.4	15			4	67	-		100		11208280	cup:200
+Loblaws Lean Ground Beef / Boeuf Haché Maigre	230	20	0	16			6	60	-		100		0211146518834	cup:200
+Loblaws Porc Haché Mi maigre	270	17	0	22	0	0	8	60	-		100		0216480613245	cup:200
+Ludo pizza au steack haché	224	11.8	23.5	8.8	2.4	1.8	2.9	424	-		170		0777366019334	pizza:1018
+Lufa Bœuf Haché Maigre	160	21	0	8	0		3	65	-		100		0209998000003	ga:1
+Maci Boeuf Haché Maigre	230	20	0	16	0	0		60	-		100		0211146117631	cup:200
+Maxi Boeuf Haché Extra Maigre	170	21	0	9	0	0	3.5	55	-		100		0212659320907	cup:200
+Maxi Boeuf Haché Mi-maigre	270	18	0	22	0	0	9	55	-		100		0213515110731	cup:200
 Maxi Viande Hâché Extra Maigre	170	21	0	9	0	0	3.5	55	-				0212659316764
 Metro Boeuf Hache Ex-Maigre Fam Value Pack	160	21	0	8			3	65	-				0201709719518
 Metro Boeuf Hache Ex-Maigre Reg X-Lean Ground Beef	160	21	0	8			3	65	-				0201024807617
 Metro Boeuf Hache Maigre Fam Value Pack	210	20	0	14			5	65	-				0201710417052
-Metro Boeuf Hache Maigre Halal / Halal Lean Ground Beef	210	20	0	15	0	0	6	62	-		100		0239601415344
-Metro Boeuf Haché Extra Maigre	160	21	0	8					-		100		0201709126842
+Metro Boeuf Hache Maigre Halal / Halal Lean Ground Beef	210	20	0	15	0	0	6	62	-		100		0239601415344	cup:200
+Metro Boeuf Haché Extra Maigre	160	21	0	8					-		100		0201709126842	cup:200
 Metro Boeuf haché ex-maigre	160	21	0	8			3	65	-				0201709815227
 Metro Bœuf Haché Extra Maigre	160	21	0	8	0	0	3	65	-		100		0201024008502
 Metro Bœuf maigre haché	210	20	0	14	0	0	5	65	-				0201710623125
 Metro Porc Hache Extra Maigre	140	22	0	6			2	50	-				0224485107966
-Metro Veau grain haché maigre / Lean ground grain veal	210	17	1	15			6	85	-		100		0224505407946
+Metro Veau grain haché maigre / Lean ground grain veal	210	17	1	15			6	85	-		100		0224505407946	cup:200
 Métro Bœuf Haché Ex Maigre	160	21	0	8	0	0	3	65	-		100		0201709511655
 Métro Viande Hachée Extra-maigre	160	21	0	8	0	0	3	65	-		100		0201709229260
 Nordest Boeuf Haché Maigre	210	20	0	15			6	1	-				0200000220440
-Obinata Sarashina Hachiwari Soba	350	12.5	70	1.9			0	575	-		80		4970068001515
-Provigo Porc Haché Maigre	230	19	0	16	0	0	6	65	-		100		0233531207376
+Obinata Sarashina Hachiwari Soba	350	12.5	70	1.9			0	575	-		80		4970068001515	bundle:80
+Provigo Porc Haché Maigre	230	19	0	16	0	0	6	65	-		100		0233531207376	cup:200
 Richelieu Boeuf Hache Mi-Maigre Fam	230	19	0	16	0	0	7	60	-				0201238227577
 Super C Boeuf Hache Ex-Maigre	160	21	0	8	0	0	3	65	-				0201709916160
 Super C Boeuf Hache Ex-Maigre Fam Value Pack	160	21	0	8	0	0	3	65	-				0201709814923
-Super C Boeuf Hache Mi Maigre Bte Beef Medium Ground Box	250	19	0	19	0	0	7	60	-		100		0201757413444
+Super C Boeuf Hache Mi Maigre Bte Beef Medium Ground Box	250	19	0	19	0	0	7	60	-		100		0201757413444	cup:200
 Super C Boeuf Haché Ex-Maigre Family Value Pack	160	21	0	8	0	0	3	65	-		100		0201709214037
 Super C Boeuf Haché Ex-Maigre Reg / X-Lean Ground Beef	160	21	0	8			3	65	-				0201024308923
-Super C Boeuf Haché Maigre / Lean Ground Beef	210	20	0	15	0	0	6	65	-		100		0201758219502
-Super C Boeuf Haché Mi Maigre	250	19	0	19	0	0	7	60	-		100		0201757816269
+Super C Boeuf Haché Maigre / Lean Ground Beef	210	20	0	15	0	0	6	65	-		100		0201758219502	cup:200
+Super C Boeuf Haché Mi Maigre	250	19	0	19	0	0	7	60	-		100		0201757816269	cup:200
 Super C Porc Hache Extramaigre Fam Extra Lean Ground Pork Fam	140	22	0	6	0	0	2	50	-				0224485210406
 Super C Porc haché extra maigre	140	22	0	6				50	-				0224485812167
 Super C Porc haché extra maigre / Extra lean ground pork	140	22	0	6			2	50	-				0224485811566
-Walmart Extra Lean Ground Beef / Bœuf Haché Extra Maigre	170	21	0	9			3.5	55	-		100		0220510428693
+Walmart Extra Lean Ground Beef / Bœuf Haché Extra Maigre	170	21	0	9			3.5	55	-		100		0220510428693	cup:200
 Bison hache	130	20	0	4.5	0	0	2	85	-				0242021606421
 Boeuf hache extra msigre	180	23	0	10	0	0	4	65	-				0201709511587
 Boeuf haché	270	18	0	22	0	0	9	55	-				0060249018167

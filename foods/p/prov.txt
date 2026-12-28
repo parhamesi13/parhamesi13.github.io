@@ -1,4 +1,4 @@
-Cassegrain Ratatouille cuisinée à la provençale	72	1.3	5.7	4.1	5.5	3.4	0.6	319	3		380		3083681095296
+Cassegrain Ratatouille cuisinée à la provençale	72	1.3	5.7	4.1	5.5	3.4	0.6	319	3		380		3083681095296	can:380
 Parmentier Sardines à l'huile d'olive et herbes de Provence	227	23	0	15	0	0	3.5	472			95		3019081238681
 Cassegrain Aubergines cuisinées à la provençale	83	1.2	6.7	5.2	5.6	2.2	0.6	304	3		375		3083681093926
 Jardin Bio étic Ratatouille à la provençale	64	1.2	6.1	3.5	5.2	1.7	0.5	188	3				3307130803004
@@ -15,7 +15,7 @@ Icelandic Provisions Extra Creamy Skyr Whole Milk Yogurt Vanilla Bean	128	8.8	9.
 Jardin Bio étic Sauce tomate Provencale	47	1.6	6.3	1.1	5.9	2.5	0.2	440	3		200		3307130605004
 Picard Poêlée de légumes à la provencale	63	1.3	4	4.3	3.4	1.4	0.7	134	2		300		3270160754656
 Cassegrain Courgettes à la Provençale 1/4	62	1.8	5.5	3.4	5.2	1.3	0.5	284	3		185		3083681017809
-Sargento Provolone	368	26.3	0	26.3	0	0	15.8	684	4		19		0046100001233
+Sargento Provolone	368	26.3	0	26.3	0	0	15.8	684	4		19		0046100001233	slice:19
 Combino A la provençale	50	1.4	7	1.5	5.3	1.5	0.2	400	4		200		4056489096382
 Panzani Provençale	48	1.2	6.3	1.8	5.3	1.1	0.2	352	4				3038359011450
 Cassegrain Haricots Verts Plats à la provençale	53	1.5	5.9	1.7	5.4	3.8	0.2	252	3		188		3083681011791
@@ -23,7 +23,7 @@ Mutti Sauce tomate provençale	47	1.2	4.8	2.1	4.4		0.4	280	4				8005110005572
 Belin Crackers minizza tomate & herbes de Provence	527	11	51	30	7.9	3.4	15	800	4	322 500 503 621	30		7622202024115
 Reflets de France Confiture extra figues de Provence	230	0.7	55	0.5	55	2.3	0.1	4	4	440	100		3560071495749
 Courgettes cuisinées à la provençale d'aucy 380g	79	1.4	4.9	5.5	4.9	2.2	0.7	264	3				3017800509999
-Icelandic Provisions Wild Blueberry & Bilberry Skyr	87	10	9.3	1.3	6.7	0	0.7	33	4	410 440	150		0854074006013
+Icelandic Provisions Wild Blueberry & Bilberry Skyr	87	10	9.3	1.3	6.7	0	0.7	33	4	410 440	150		0854074006013	container:150
 Icelandic Provisions Strawberry & Lingonberry Skyr	87	10	9.3	1.3	6.7	0	0.7	33	4	410 440	150		0854074006037
 Aubergines cuisinées à la provençale d'aucy 380g	72	1.1	5.1	4.6	5.1	2.7	0.6	236	3				3017800509968
 Céréal Bio Tofu aux herbes de Provence	148	15	1.2	9	0.7	1.2	1.4	248	3		125		3175681303768
@@ -45,9 +45,9 @@ Icelandic Provisions Cold brew skyr yogurt	137	11	10.4	7	10		4.5	40	4	410 440	12
 Icelandic Provisions Extra Creamy Skyr	128	8.8	9.6	5.6	7.2		4	64	4	410 440	125		0854074006297
 Ratatouille cuisinée en Provence - Bocal 520g	79	0.9	6.7	5.1	5.9	1.5	0.6	280	4		130		3368956845869
 Yorkshire Provender Thai Green Chicken Noodles Soup	56	2.8	4.4	2.7	1.4	1.3	2	1	3		100		5056053308667
-Happy Farms by ALDI Provolone deli-sliced cheese	368	26.3	0	26.3	0	0	15.8	895	3		19		4099100000740
+Happy Farms by ALDI Provolone deli-sliced cheese	368	26.3	0	26.3	0	0	15.8	895	3		19		4099100000740	slice:19
 Nos Régions Ont Du Talent Ratatouille à la Provençale	70	1.2	5	4.3	4.6	3.2	0.5	320	3				3564709161525
-Trader Joe's Cod Provencal with Ratatouille & Rice	106	6.6	10.6	4	1.4	1.7	0.6	154	4	330	350		00960496
+Trader Joe's Cod Provencal with Ratatouille & Rice	106	6.6	10.6	4	1.4	1.7	0.6	154	4	330	350		00960496	container:350
 Jardin Bio étic Sauce tomate Provencale aux fines herbes	47	1.6	6.3	1.1	5.9	2.5	0.2	440	3				3456300008463
 Bonduelle riz à la provençale thon et basilic	132	4	18	4.5	1.5	1.5	0.5		-		320		0084001081596
 Petit Navire Salade de thon, boulgour, pois chiches, poivrons, herbes de Provence	154	10	11	7.1	1.2	2.8	0.8	393			220		3019089045168
@@ -62,175 +62,175 @@ Carrefour Courgettes à la provençale	69	1.6	5.9	3.9	4.8	1.9	0.6	304	4	270 330	
 Aperivrais Saveurs de Provence	327	9	3	31	3		22	520	3		5		3175333021002
 Yorkshire Provender Immune Support	37	2	3.2	1.4	1.4	1.7	0.1	164	3				5056053308957
 Marque Repère Ratatouille provencale 4/4	46	1.4	5.1	2	4.2	1.5	0.3	330	4	330	188		3564700013298
-Icelandic Provisions Berry Medley Skyr	87	10	9.3	1.3	6.7	0	0.7	33	4	440	150		0854074006716
+Icelandic Provisions Berry Medley Skyr	87	10	9.3	1.3	6.7	0	0.7	33	4	440	150		0854074006716	z:28.3
 Weight Watchers Bq.boeuf Prov.mo W.watche	73	5.1	7.5	2.1	2	1.7	0.5	300	4	451	300		3021690021813
 Aldi Sauce Tomate À La Provençale	58	1.3	6.9	2.5	3.6	1.4	0.3	433	4				4068262002770
 Icelandic Provisions Key Lime Skyr	93	10	10	1.3	6.7	0	0.7	67	4	410 440	150		0854074006105
-Violife Smoked Provolone Slices	300	0	20	22.5	0	0.2	20	950	4	160a	20		0810934030123
-Great Value Sliced Provolone	368	26.3	0	26.3	0	0	15.8	909	3		19		0078742267524
+Violife Smoked Provolone Slices	300	0	20	22.5	0	0.2	20	950	4	160a	20		0810934030123	slice:20
+Great Value Sliced Provolone	368	26.3	0	26.3	0	0	15.8	909	3		19		0078742267524	slice:19
 Bonafide provisions Bona-fide chicken broth	6	1.2	0	0	0	0	0	200	3		240	1	0850014634407
 Icelandic Provisions Coconut Skyr	100	10	10	2.3	6.7	0.7	1.3	33	4	410 440	150		0854074006068
-Icelandic Provisions Raspberry Thick & Creamy Skyr	130	15	14	2	10		1	55	4	410 440	150		0854074006051
+Icelandic Provisions Raspberry Thick & Creamy Skyr	130	15	14	2	10		1	55	4	410 440	150		0854074006051	container:150
 Member's Mark Provolone Cheese	381	27.3	0	27.3	0	0	18.2	857	4		22		0078742145006
-Organic Valley Provolone	333	23.8	0	28.6	0	0	19	905	3		21		0093966000894
-Trader Joe's Herbs de Provence Potato Wedges	170	2.7	17	9.8	0.9	2.7	1.8	103	3		112		00750035
-patagonia PROVISIONS TOASTED CHEEZE Organic Crackers	467	10	63.3	16.7	6.7	6.7	1.7	800	3	270	30		0810981020962
+Organic Valley Provolone	333	23.8	0	28.6	0	0	19	905	3		21		0093966000894	slice:21
+Trader Joe's Herbs de Provence Potato Wedges	170	2.7	17	9.8	0.9	2.7	1.8	103	3		112		00750035	packag-:448
+patagonia PROVISIONS TOASTED CHEEZE Organic Crackers	467	10	63.3	16.7	6.7	6.7	1.7	800	3	270	30		0810981020962	cracker:3
 Les Nouveaux Fermiers Chipos végétales aux herbes de Provence	236	13	3.3	18	0.5	5.1	2	560	4	392 404 461	150		02516743
-Provolone and romano cheese with fennel and red bell pepper chicken	162	17.6	1.5	8.8	0	1.5	2.9	662	3		68		08622273
-Lineage Provisions Nose to tail collagen	341	85.2	0	0				767			18		0850065410029
+Provolone and romano cheese with fennel and red bell pepper chicken	162	17.6	1.5	8.8	0	1.5	2.9	662	3		68		08622273	link:68
+Lineage Provisions Nose to tail collagen	341	85.2	0	0				767			18		0850065410029	z:28.4
 Belle France Colin Alaska à la provençale	65	8.7	2.6	1.8	2.1	2	0.2		-		200		11176282
 Yorkshire Provender Butternut And Ginger Soup	45	2	5.7	1.3	3.7	1.1	0.2	146	3				5056053308971
 Lactantia Butter With Provençal Garlic	700	0	10	80	0	0	50	950	2		10		0066096123702
 Provisions Vanilla Bean Shortbreads | Sablés au Gousse de Vanille	455	9.1	54.5	27.3	27.3	0	13.6	273	-		11		0859874001275
 Le choix du président Pei mussels in provencale sauce	64	8	4	1.6	0.8	0	0.3	288	4	202 260 330 415			0060383136628
 Mauro Gianni Sharp Provolone	393	25	3.6	28.6			21.4	1071	-		28		0031142852295
-Provigo White Baguette	294	10.6	60	2.4	1.2	2.4	0.5	529	-		85		0060249006645
+Provigo White Baguette	294	10.6	60	2.4	1.2	2.4	0.5	529	-		85		0060249006645	baguette:255.3
 Plaisirs Gastronomiques Quiche Provençale	208	7.3	16.4	11.8	1.8		4.5	355	-				0623798040067
 Provolone	368	23.7	2.6	28.9	0	0	18.4	658	-				0060383869649
 Ratatouille provençale	150	3	19	9	8	5	1	120	-				0794811270027
 Bon et bio aldi Poelee de legumes a la provencale	53	1.1	3.6	3.4	3.2	1.8	0.6		-		100		2006050063611
-President's Choice Prosciutto & Provolone Rolls	286	22.9	2.9	20	0	0	10	1457	-		35		0060383110543
+President's Choice Prosciutto & Provolone Rolls	286	22.9	2.9	20	0	0	10	1457	-		35		0060383110543	roll:17.5
 Herbes de Provence	0	0	0	0	0		0	0	-				0059749961189
 Yorkshire provender Rustic Vegetable Soup	52	1.6	5.3	2.5	2.5	1.1	0.2	224	3				5056053308704
 Icelandic Provisions Cherry & Black Currant Skyr	87	10	9.3	1.3	6.7	0	0.7	33	4	410 440	150		0854074006150
-Specially Selected Garlic Provola Wood-Fired Flatbread	285	7.7	35.6	13.7	0.7	6	5.6	577	3	330	284		4061459808223
+Specially Selected Garlic Provola Wood-Fired Flatbread	285	7.7	35.6	13.7	0.7	6	5.6	577	3	330	284		4061459808223	pizza:284
 Country Archer Provisions Turkey jerky hickory smoke	250	35.7	17.9	1.8	14.3	0	0	1036	4		28		0850011381342
 Patagonia Provisions Organic Fusilli	339	14.3	69.6	2.7	0	12.5	0	0	1		56		0810981022140
 Patagonia Provisions Organic Shells	339	14.3	69.6	2.7	0	12.5	0	0	1		56		0810981022157
-Sargento Ultra Thin Provolone Natural Cheese	344	25	0	28.1	0	0	18.8	719	4	235	32		0046100002216
+Sargento Ultra Thin Provolone Natural Cheese	344	25	0	28.1	0	0	18.8	719	4	235	32		0046100002216	slice:10.7
 Lineage Provisions Classic Meat Sticks	321	57.1	0	8.9	0	0	3.6	1430	3		28		0860010368800
 Applegate Provolone Cheese	368	26.3	0	26.3	0	0	13.2	842	3		19		0025317227704
-Yorkshire Provender Cauliflower, Cheese & Kale	65	2.5	4	4.2	1.8	0.6	2.9	208	3		280		5056053308827
-Great Value Provolone & Mozzarella Blend	321	25	7.1	21.4	0	0	14.3	750	3	235	28		0078742267432
-Meijer Turkey & provolone pretzel roll sliders	231	13.2	24.7	8.8	3.3	1.1	3.3	643	4	202 211 250 262 282 300 316 330 385 516	173		0713733765008
+Yorkshire Provender Cauliflower, Cheese & Kale	65	2.5	4	4.2	1.8	0.6	2.9	208	3		280		5056053308827	pot:560
+Great Value Provolone & Mozzarella Blend	321	25	7.1	21.4	0	0	14.3	750	3	235	28		0078742267432	cup:84.1
+Meijer Turkey & provolone pretzel roll sliders	231	13.2	24.7	8.8	3.3	1.1	3.3	643	4	202 211 250 262 282 300 316 330 385 516	173		0713733765008	slider:86.5
 Icelandic Provisions Vanilla Bean Oatmilk Skyr	106	8.5	12	2.8	6.3	0.7	1.8	77	4	440	142		0855823007114
 Premium provolon cheese	333	23.8	0	28.6	0		16.7	857	-				0036514252574
-Country Archer Provisions Grass-fed Beef Minis Beef Taco Flavor	321	28.6	7.1	21.4	0	0	10.7	1290	-		14		0850060665066
+Country Archer Provisions Grass-fed Beef Minis Beef Taco Flavor	321	28.6	7.1	21.4	0	0	10.7	1290	-		14		0850060665066	stick:14
 Pinsa con prosciutto crudo stagionato e crema di provolone	0	0	0	0	0	0	0	0	-				8032484864412
 Delamaris Mackerel Provencale	141	9.7	3.3	10	3.2		2.1	280	3		125		3838929568649
 Appeteasers Provence mix	327	9	3	31	3		22	520	3				3480341003439
 Yorkshire Provender Creamy Chicken Casserole	65	4.8	4.2	2.9	2.5	1.5	1.6	236	3		200		5056053311070
 Philadelphia intense herbes de provence	278	4.4	2.6	28	2.5	0.2	18	480	4	410			7622201719548
-Yorkshire Provender Red Pepper And Garlic Soup	50	1.7	3.2	3.2	3	1.1	0.3	134	-		400		5056053309015
+Yorkshire Provender Red Pepper And Garlic Soup	50	1.7	3.2	3.2	3	1.1	0.3	134	-		400		5056053309015	pot:400
 Yorkshire Provender Silky Tomato & Red Pepper with Wensleydale	46	2.6	3.9	1.9	3.3	1.3	0.8	205	3		100		5056053308643
 Yorkshire Provender Pea & Crème Fraîche + spinach	61	3	4.9	2.8	2	2.2	2	173	3	501			5056053308766
 Milbona Proviact Bifido Culture	90	3.5	12.8	2.7	11.4	0.3	1.8	30	4	330	115		4056489894636
 Buen Provecho Coconut Milk	175	0	2.5	17.5	2.5	0	15	25	4	412 415 435 466	80	1	0669896013992
-Sprouts Eggplant & Provolone Cheese Saccottini	239	10.6	41.6	4.4	1.8	2.6	1.8	354		330	113		0646670524714
-Milbona (Lidl) Proviact bifido culture	45	3.5	7.3	0.1	5.6	0.4	0.1	44	4	160c 300 330 950 955	115		4056489894629
-Boar's Head Provolone Cheese	357	25	3.6	25	0	0	16.1	500	3		28		0042421500073
-Daiya Dairy-Free Provolone Slices	70	1	5	5			4.5	190	4	270 415 425	20		0871459000213
+Sprouts Eggplant & Provolone Cheese Saccottini	239	10.6	41.6	4.4	1.8	2.6	1.8	354		330	113		0646670524714	cup:113
+Milbona (Lidl) Proviact bifido culture	45	3.5	7.3	0.1	5.6	0.4	0.1	44	4	160c 300 330 950 955	115		4056489894629	yogurt:115
+Boar's Head Provolone Cheese	357	25	3.6	25	0	0	16.1	500	3		28		0042421500073	slice:14
+Daiya Dairy-Free Provolone Slices	70	1	5	5			4.5	190	4	270 415 425	20		0871459000213	slice:20
 Great Value Limited Edition Hickory Smokehouse Blend of Gouda & Provolone	357	25	3.6	28.6	0	0	17.9	679	4	160b 235	28		0194346208081
 Icelandic Provisions Oatmilk Skyr...flavored	106	8.5	11.3	3.2	6.3	0.7	1.8	74	4	440	142		0855823007121
 Icelandic Provisions Strawberry Oatmilk Skyr	106	8.5	12	2.8	6.3	1.4	1.8	74	4	440	142		0855823007169
 Icelandic provisions Oatmilk Skyr yogurt	100	9.4	7.6	3.5	2.4	1.2	2.1	82	4		170		0855823007213
-Kraft Provolone cheese	368	26.3	0	26.3			15.8	789	3		19		0021000018659
+Kraft Provolone cheese	368	26.3	0	26.3			15.8	789	3		19		0021000018659	slice:19
 Power Provisions Chicken Vegetable Bone Broth Soup	441	58.8	14.7	17.6	2.9	5.9	10.3	1706	4	392 415	34		0810033280054
 Providore Provincial Italian tomatoes with grilled bell peppers pasta sauce	69	1	7.2	3.3	6.9	3.6	0.4	530	3		100		9300645111033
 Provita Bakers Wholewheat Crispbread	352	9	58	8.8	7	7	4.9	1	4	1101 322 341 450 500			6009704171454
 Trader Joe's Herbes de Provence	0	0	0	0				0	1				00579278
-365 Whole Foods Market Provolone	352	26.1	0	26.1	0	0	17.4	739	3		23		0099482488840
-Belgioioso Four cheeses asiago fontina parmesan provolone	400	20	0	30	0	0	20	800	3		5		0031142554083
+365 Whole Foods Market Provolone	352	26.1	0	26.1	0	0	17.4	739	3		23		0099482488840	slice:23
+Belgioioso Four cheeses asiago fontina parmesan provolone	400	20	0	30	0	0	20	800	3		5		0031142554083	tbsp:5
 Boar's Head Provision Hot & Spicy Pepper Sauce	0	0	0	0	0	0	0	1900	3		5		0042421008968
-Bonafide Provisions Organic chicken bone Broth	17	3.8	0.2	0	0	0	0	65	3		479		0850014634810
-Busseto Bite Size Salami & Provolone Cheese	365	25.9	3.5	27.1	0	1.2	14.1	1059	4	250 316	85		0038101088207
+Bonafide Provisions Organic chicken bone Broth	17	3.8	0.2	0	0	0	0	65	3		479		0850014634810	container:479
+Busseto Bite Size Salami & Provolone Cheese	365	25.9	3.5	27.1	0	1.2	14.1	1059	4	250 316	85		0038101088207	container:85
 Citterio Genoa Salame Provolone Cheese	389	27.8	1.9	29.6			15.7	1110	4		54		0035032756038
-Good & Gather Provolone Classic	368	26.3	0	26.3			15.8	895	3		19		0085239038796
-Icelandic Provisions Vanilla Skyr	87	10	8.7	1.3	6	0	0.7	33	4	410 440	150		0854074006020
-Patagonia Provisions Wild Sockeye Salmon, Lemon Pepper	182	23.6	0	10.9	0	0	1.8	691	3	330	55		0810981020771
+Good & Gather Provolone Classic	368	26.3	0	26.3			15.8	895	3		19		0085239038796	slice:19
+Icelandic Provisions Vanilla Skyr	87	10	8.7	1.3	6	0	0.7	33	4	410 440	150		0854074006020	container:150
+Patagonia Provisions Wild Sockeye Salmon, Lemon Pepper	182	23.6	0	10.9	0	0	1.8	691	3	330	55		0810981020771	pouch:165.2
 Proverde Ensalada Toscana	21	1	4.5	0.1	2.7	0	0	21			90		7804610853772
-Red Apple Cheese Provolone cheese	364	27.3	4.5	27.3	0	0	18.2	727	3		22		0604262021881
-Sargento Mozzarella & Provolone Shredded Whole Milk Low Moisture Mozzarella &	321	21.4	3.6	25	0	0	16.1	679	4	235 460	28		0046100400395
+Red Apple Cheese Provolone cheese	364	27.3	4.5	27.3	0	0	18.2	727	3		22		0604262021881	slice:22
+Sargento Mozzarella & Provolone Shredded Whole Milk Low Moisture Mozzarella &	321	21.4	3.6	25	0	0	16.1	679	4	235 460	28		0046100400395	cup:112
 Tigros Provola	289	24	0.9	21	0.9		13	480	-				8030582510583
-Trader Joe's Sliced Provolone Cheese	357	21.4	3.6	28.6	0	0	16.1	607	3		28		00796811
+Trader Joe's Sliced Provolone Cheese	357	21.4	3.6	28.6	0	0	16.1	607	3		28		00796811	slice:28
 White Leaf Provisions Peach + Oat Purée	50	1.1	11.1	0	7.8	1.1	0	0					0850016081032
 patagonia PROVISIONS Organic Penne	339	14.3	69.6	2.7	0	12.5	0	0			56		0810981022102
 Belgioiose Cheese BelGioioso Sharp Provolone Cheese	393	25	3.6	28.6			21.4	1071	3		28		0031142852806
 Boar's Head Provision Chipotle Gourmaise	643	0	7.1	71.4			10.7	929	4	160c	14		0042421161328
-Dutch Farms Provolone Cheese Slices	353	26.5	2.9	26.5	0	0	17.6	896	3		34		0091945301123
+Dutch Farms Provolone Cheese Slices	353	26.5	2.9	26.5	0	0	17.6	896	3		34		0091945301123	slice:17
 Follow Your Heart Provolone Style Cheese Alternative Slices	300	0	20	22.5			17.5	850	4		20		0049568210278
 Lineage Provisions Air-Dried Steak	321	57.1	0	10.7	0	0	3.6	1360	3		28		0860010368893
 Belgioioso Medium Provolone	357	25	0	28.6	0	0	17.9	786	3		28		0031142852608
 Boar's Head Provision Pepper Jack Cheese	357	21.4	0	32.1	0	0	17.9	643	3		28		0042421059809
 Cracker Barrel Provolone Cheese Smoke	350	25	0	25	0	0	15	813	4		20		0021000051700
-Dietz & Watson Provolone Cheese	348	26.1	0	26.1			17.4	739	3		23		0031506731112
+Dietz & Watson Provolone Cheese	348	26.1	0	26.1			17.4	739	3		23		0031506731112	slice:23
 Flanders Provision Quarter Pound Beef Patties	298	14.9	5.3	24.6	2.6	2.6	9.7	632	4		114		0020323006015
 Hannaford Bros Provolone Extra Thin Cheese Slices	344	25	3.1	28.1	0	0	15.6	875	3		32		0041268198474
-Meijer Provolone Cheese Slice	364	27.3	0	27.3			18.2	727	4		22		0041250025627
+Meijer Provolone Cheese Slice	364	27.3	0	27.3			18.2	727	4		22		0041250025627	slice:22
 Morton & Bassett Spices Herbs From Provence With Lavender	0	0	0	0				0	1				0016291441279
 Price Chopper Natural Ultra Thin Provolone Cheese	344	25	3.1	28.1	0	0	15.6	875	3		32		0041735079176
 Spartan Deli Selections Provolone Cheese	263	26.3	5.3	18.4	0	0	10.5	895	3		19		0011213023755
 Tropical Provolone Cheese Slices	381	23.8	4.8	28.6	0	0	16.7	857	3		21		0027568034803
 Walnut Creek Foods Sliced Provolone Cheese	353	26.5	2.9	26.5	0	0	17.6	882	3		34		0025555300054
-Aldi Provolone	60	4	0	4.5	0	0	3	150	4	160c 250 316 392	17		4099100340730
+Aldi Provolone	60	4	0	4.5	0	0	3	150	4	160c 250 316 392	17		4099100340730	slice:17
 Bonafide provisions Organic bone broth made from free range chicken bones	19	4.2	0	0				117	3		240		0867624000201
 Cache Valley Creamery Provolone Not Smoked Cheese	353	23.5	0	26.5	0	0	17.6	882					0074958008258
-Kroger Smoke Flavored Provolone Cheese Slices	333	23.8	0	28.6			16.7	857	-		21		0011110587169
-Lineage Provisions Ab Complete Original	348	87	4.3	0	0	0	0	783	3		23		0860010368831
-Patagonia Provisions Sardines + Beans	225	9.2	5.8	18.3	0	2.5	2.9	292	3		120		0810981022379
+Kroger Smoke Flavored Provolone Cheese Slices	333	23.8	0	28.6			16.7	857	-		21		0011110587169	slice:21
+Lineage Provisions Ab Complete Original	348	87	4.3	0	0	0	0	783	3		23		0860010368831	scoop:23
+Patagonia Provisions Sardines + Beans	225	9.2	5.8	18.3	0	2.5	2.9	292	3		120		0810981022379	can:120
 Pick Me Up Provisions Granulated Sugar	375	0	100	0	100	0	0	0	2		8		0718103443418
 Roundy's Roundys provolone cheese slice	368	26.3	0	26.3	0	0	15.8	895	4				0011150519724
 BelGioso Provolino	357	25	3.6	28.6					-		28		0031142852202
 Happy Belly Provolone Cheese Slices	348	26.1	0	26.1	0	0	17.4	870	-				0842379106989
-Icelandic Provisions Blueberry Oatmilk Skyr	106	8.5	12	2.8	6.3	1.4	1.8	78	4	440	142		0855823007176
+Icelandic Provisions Blueberry Oatmilk Skyr	106	8.5	12	2.8	6.3	1.4	1.8	78	4	440	142		0855823007176	container:142
 Icelandic Provisions Plain Skyr	78	11.3	5.3	1.7	2	0	1	37	1		150		0854074006006
-Lineage Provisions Ab Complete Chocolate	376	51.8	42.4	3.5	32.9	4.7	2.3	188	3		42		0860010368855
-Milbona Not Smoked Provolone Cheese	368	26.3	0	26.3	0	0	15.8	895	3		19		20733988
-Private Selection Genoa Salami & Provolone	321	26.8	0	25			12.5	893	-		56		0011110201164
-Publix Not-Smoked Provolone Cheese	348	26.1	0	26.1	0	0	17.4	870			23		0041415278653
+Lineage Provisions Ab Complete Chocolate	376	51.8	42.4	3.5	32.9	4.7	2.3	188	3		42		0860010368855	scoop:42.5
+Milbona Not Smoked Provolone Cheese	368	26.3	0	26.3	0	0	15.8	895	3		19		20733988	slice:19
+Private Selection Genoa Salami & Provolone	321	26.8	0	25			12.5	893	-		56		0011110201164	roll:28
+Publix Not-Smoked Provolone Cheese	348	26.1	0	26.1	0	0	17.4	870			23		0041415278653	slice:23
 Simple Truth Organic Provolone cheese slices	333	23.8	0	28.6	0	0	16.7	857	-				0011110013873
-Wegmans Extra Thin Provolone Not Smoked - Sliced Cheese	344	25	3.1	28.1	0	0	15.6	875	3		32		0077890387481
+Wegmans Extra Thin Provolone Not Smoked - Sliced Cheese	344	25	3.1	28.1	0	0	15.6	875	3		32		0077890387481	slice:10.7
 White Leaf Provisions Biodynamic Purée	50	0	14.4	0	8.9	2.2	0		1				0860206002204
-Wilder Provolone Cheese Sliced	333	19	0	28.6	0	0	0	857	3		21		0888670012987
-Borden Provolone	353	23.5	0	23.5	0	0	17.6	896	4		17		0053000076360
-Country Archer Provisions Beef Taco Mini Beef Stick	45	4	1	3	0		3	10			14		0850029324973
+Wilder Provolone Cheese Sliced	333	19	0	28.6	0	0	0	857	3		21		0888670012987	slice:21
+Borden Provolone	353	23.5	0	23.5	0	0	17.6	896	4		17		0053000076360	slice:17
+Country Archer Provisions Beef Taco Mini Beef Stick	45	4	1	3	0		3	10			14		0850029324973	stick:14
 Country Archer Provisions Original Meat Stick	292	29.2	4.2	18.8	0	0	8.3	1333	3	330	24		0850029324805
-Jean Henaff French style pork liver confit with herbs of provence	316	15.6	0.8	27.8	0.4	0	11.1	567	3		90		3537580705805
-Provolone Cheese With Smoke Flavor, Smoke	261	26.1	0	19.6	0	0	13	739	4		23		0042634771055
-Sargento Sliced Reduced Fat Provolone Natural Cheese With	263	26.3	5.3	15.8	0	0	10.5	695	4		19		0046100001837
-Amy's Pizza 4 cheese fontina provolone parmesan mozzarella	257	10.6	27.4	12.4	1.8	1.8	4.4	522	3		113		0042272001286
-Barber Foods Chicken parmesan filled with marinara sauce and a blend of provolone	179	14.3	12.1	7.9	1.4	0.7	2.1	529	4	330 401 450 500	140		0073461905771
-Hinsdale & Foster Provisions Crunchy Peanut Butter	571	25	14.3	50	3.6	7.1	7.1	536	2		28		0851031005065
-Lucerne Not Smoked Provolone Cheese Slices Thin Sliced	364	25	3.1	28.1	0	0	15.6	750	3		32		0021130046102
-Meijer, true goodness, organic provolone sliced cheese	353	29.4	0	29.4	0	0	17.6	676	3		17		0719283196644
+Jean Henaff French style pork liver confit with herbs of provence	316	15.6	0.8	27.8	0.4	0	11.1	567	3		90		3537580705805	container:90
+Provolone Cheese With Smoke Flavor, Smoke	261	26.1	0	19.6	0	0	13	739	4		23		0042634771055	slice:23
+Sargento Sliced Reduced Fat Provolone Natural Cheese With	263	26.3	5.3	15.8	0	0	10.5	695	4		19		0046100001837	slice:19
+Amy's Pizza 4 cheese fontina provolone parmesan mozzarella	257	10.6	27.4	12.4	1.8	1.8	4.4	522	3		113		0042272001286	pizza:342.4
+Barber Foods Chicken parmesan filled with marinara sauce and a blend of provolone	179	14.3	12.1	7.9	1.4	0.7	2.1	529	4	330 401 450 500	140		0073461905771	piece:140
+Hinsdale & Foster Provisions Crunchy Peanut Butter	571	25	14.3	50	3.6	7.1	7.1	536	2		28		0851031005065	tbsp:14
+Lucerne Not Smoked Provolone Cheese Slices Thin Sliced	364	25	3.1	28.1	0	0	15.6	750	3		32		0021130046102	slice:10.7
+Meijer, true goodness, organic provolone sliced cheese	353	29.4	0	29.4	0	0	17.6	676	3		17		0719283196644	slice:17
 Olympia Provisions Kasekariner	342	33.3	3.5	28.1	1.8		12.3	667	4		57		0852701004234
-Red Baron Deep dish singles four cheese pizza mozzarella, cheddar, provolone	258	9.4	28.9	11.9	6.9	1.3	6.3	522	4	160b 322 517 920	159		0072180631046
+Red Baron Deep dish singles four cheese pizza mozzarella, cheddar, provolone	258	9.4	28.9	11.9	6.9	1.3	6.3	522	4	160b 322 517 920	159		0072180631046	pizza:159
 Renee Dumarr White Oak Farm & Table, French Provencal Salad Dressing	143	0	10.7	10.7	10.7	0	0	321	4	415	28		0805426300044
 BelGioioso Provolone Cheese & Genoa Salame Snacking Rolls	357	23.8	0	26.2	0	0	14.3	1048					0031142008500
-La Providencia TOTOPOS Restaurant Style Tortilla Chip	464	7.1	64.3	21.4	0	7.1	3.6	179	-		28		0074426021000
-Bonafide Provisions Organic Beef Bone Broth	17	3.5	0.4	0	0	0	0	157			479		0850014634827
+La Providencia TOTOPOS Restaurant Style Tortilla Chip	464	7.1	64.3	21.4	0	7.1	3.6	179	-		28		0074426021000	chip:3.1
+Bonafide Provisions Organic Beef Bone Broth	17	3.5	0.4	0	0	0	0	157			479		0850014634827	container:479
 Busseto Foods Bite Size Salami & Provolone Cheese	357	25	3.6	28.6	0		16.1	857	-				0038101082502
 Clover Valley Provolone Cheese	333	23.8	0	28.6	0	0	16.7	857	-				0071505009713
 Crystal Farms Provolone	350	25	0	25	0	0	17.5	800	-				0075925307923
 Genoa Salami, Provolone Cheese & Breadsticks	376	20	24.7	20	1.2		9.4	1106	4	250 251 316			4099100006179
 H-E-B Provolone Not Smoked	348	26.1	0	26.1	0	0	17.4	870	-		23		0041220194803
-Hill Country Fare Natural Provolone Sliced Cheese	348	26.1	0	26.1			17.4	870	-		23		0041220979356
+Hill Country Fare Natural Provolone Sliced Cheese	348	26.1	0	26.1			17.4	870	-		23		0041220979356	slice:23
 Icelandic provisions mixed berry krimi skyr	128	8.8	9.6	5.6	7.2	0	4	32	4	410 440	125		0854074006266
 Imo’s sliced provel cheese	357	21.4	0	28.6	0	0	17.9	1500	-				0047861111254
-La Providencia Fajita Flour Tortilla	340	6.4	46.8	12.8	0	2.1	5.3	638	-		47		0074426022014
-Lidl Not Smoked provolone cheese	368	26.3	0	26.3	0	0	15.8	737	-		19		4056489866725
+La Providencia Fajita Flour Tortilla	340	6.4	46.8	12.8	0	2.1	5.3	638	-		47		0074426022014	tortilla:23.5
+Lidl Not Smoked provolone cheese	368	26.3	0	26.3	0	0	15.8	737	-		19		4056489866725	slice:19
 Lucerne Not Smoked Provolone Cheese Slices	368	26.3	0	26.3	0		15.8	895	-				0021130045198
 Milbona Proviact	26	2	4.1	0.1	2.6	0.5	0.1		-				4056489518389
-Patagonia Provisions Rosemary Garlic Organic Crackers	467	10	63.3	16.7	6.7	6.7	1.7	933		270 500	30		0810981020887
-Patagonia Provisions Spanish paprika mackerel	250	16.7	0	20.8	0	0	3.8	0			120		0810981021679
-Patagonia Provisions Spicy Mussels in Extra-Virgin Olive Oil	158	15	3.3	10	0.8	0.8	1.7	425			120		0810981022119
-Preferred Selection Smoked Provolone Cheese	286	25	0	17.9	0	0	12.5	393	-		28		4056489631651
+Patagonia Provisions Rosemary Garlic Organic Crackers	467	10	63.3	16.7	6.7	6.7	1.7	933		270 500	30		0810981020887	cracker:3
+Patagonia Provisions Spanish paprika mackerel	250	16.7	0	20.8	0	0	3.8	0			120		0810981021679	can:120
+Patagonia Provisions Spicy Mussels in Extra-Virgin Olive Oil	158	15	3.3	10	0.8	0.8	1.7	425			120		0810981022119	can:120
+Preferred Selection Smoked Provolone Cheese	286	25	0	17.9	0	0	12.5	393	-		28		4056489631651	slice:28
 Proven Egg Protein shake	333	75.8	3	0	3	0	0	1152	-		33		0646511031982
 Publix Smoke-Flavored Provolone Cheese	348	26.1	0	26.1	0		17.4	870	-				0041415275652
-PuraVida Flame Grilled Provençale Vegetables	53	1.2	5.9	2.9	2.4	1.2	0	259			85		0628693634069
+PuraVida Flame Grilled Provençale Vegetables	53	1.2	5.9	2.9	2.4	1.2	0	259			85		0628693634069	cup:127.4
 Rustic Bakery Organic Sourdough Flatbread, Herbs de Provence	286	7.1	53.6	5.4	3.6	0	0	1179	-				0756963170402
 The Stock Merchant Provisions Smoky-Style Sardines	204	24	0.2	12	0.2		2.2	257	-		60		9344081000810
 patagonia PROVISIONS Lemon Herb Mussels	158	15	4.2	8.3	0.8	0	1.7	583	-				0810981021150
-Sliced provolone natural cheese with natural smoke flavor, provolone	368	26.3	0	26.3	0	0	15.8	684	4		19		0046100201206
+Sliced provolone natural cheese with natural smoke flavor, provolone	368	26.3	0	26.3	0	0	15.8	684	4		19		0046100201206	slice:19
 Specially Selected Fontina De Provence Cheese	393	25	3.6	32.1	0		21.4	714			28		4061464814905
-Comtes de Provence Salted Butter Caramel Sauce	366	2.4	68.3	7.3	46.3	0	7.3	195	4		41		0812649021458
+Comtes de Provence Salted Butter Caramel Sauce	366	2.4	68.3	7.3	46.3	0	7.3	195	4		41		0812649021458	tbsp:20.5
 Country Archer Provisions Beef & Cheese Minis	357	28.6	0	25	0	0	10.7	1570	4	202 235 330 460	14		0850060665400
-Herbes de provence spice blend	0	0	0	0			0	0	1		1		0092719373742
-Medium five cheese mozzarella, provolone, cheddar, parmesan & romano	231	10.8	26.1	9.2	2.3	1.5	4.6	562	4	330 415 541	130		0021130139095
-Organic Sliced Provolone Cheese	353	29.4	0	29.4	0	0	17.6	687	3		17		0711535512882
+Herbes de provence spice blend	0	0	0	0			0	0	1		1		0092719373742	tbsp:1
+Medium five cheese mozzarella, provolone, cheddar, parmesan & romano	231	10.8	26.1	9.2	2.3	1.5	4.6	562	4	330 415 541	130		0021130139095	pizza:520
+Organic Sliced Provolone Cheese	353	29.4	0	29.4	0	0	17.6	687	3		17		0711535512882	slice:17
 Picante provolone cheese	357	25	3.6	28.6	0	0	17.9	893	3		28		0042421151633
-Provolone cheese	357	25	3.6	28.6	0	0	17.9	607	3		28		0021130045563
-Provolone sliced cheese	353	29.4	0	29.4	0	0	17.6	676	3		17		0036800448773
+Provolone cheese	357	25	3.6	28.6	0	0	17.9	607	3		28		0021130045563	slice:28
+Provolone sliced cheese	353	29.4	0	29.4	0	0	17.6	676	3		17		0036800448773	slice:17
 First Street Provolone thick sliced cheese	357	25	3.6	25	0	0	17.9	893	-				0041512100109
 Generous Provisions Oat Beverage Original	50	1.2	6.7	2.1	2.9	0.8	1.5	58	-		227		0868348000454
 Les Comtes de Provence Raspberry fruit soread	222	0	50	0	44.4		0	0	-				0812649020598
@@ -240,18 +240,18 @@ Próvida Papa de Aveia Banana Maçã	133	1.4	13.6	8.4	8.6	1.3	6.9	0	-				5602353
 Próvida puré de fruta Tropical	62	0.5	14	0.5	12	1.6	0		-				5602353908948
 Roll & Go salami, and provolone	304	26.8	1.8	21.4	0	0	8.9	1250	4	250 316			0073541363224
 Sliced Provolone Smoked Cheese	368	26.3	0	26.3	0	0	15.8	895	-				0072036550170
-Sprouts Farmers Market Organic Provolone And Orange Peel Saccottini	310	15	40.7	10.6	0.9	1.8	5.3	398	-		113		0646670524707
+Sprouts Farmers Market Organic Provolone And Orange Peel Saccottini	310	15	40.7	10.6	0.9	1.8	5.3	398	-		113		0646670524707	cup:113
 patagonia PROVISIONS Smoked Mackerel	367	18.3	0	33.3	0		5.8	517	-				0810981021853
 Eastern Standard Provisions Artisanal soft pretzels	263	7	47.4	3.5	1.8	1.8	0	491	-		57		0850022919947
 Icelandic Provisions Peach Oatmilk Skyr	106	8.5	10.6	2.8	6.3	1.4	1.8	77	-		142		0855823007183
-Icelandic Provisions Skyr	93	10	10.7	1.7	7.3	0	1	77	-		150		0854074006334
-La Providencia Tostada	485	6.1	69.7	21.2	3	6.1	7.6	667	-		33		0074426024056
+Icelandic Provisions Skyr	93	10	10.7	1.7	7.3	0	1	77	-		150		0854074006334	container:150
+La Providencia Tostada	485	6.1	69.7	21.2	3	6.1	7.6	667	-		33		0074426024056	tostada:16.5
 Archer Provisions Classic Full-Size Beef Sticks	321	32.1	3.6	21.4	0	0	17.9	1320	-		28		0850060339165
 Cassegrain Légumes & Qinoa à la provençale	99	1.9	8.7	5.7	4.7	2.5	0.8		-		150		0084025148916
-Dulces Providencia Glorias	467	6.7	70	16.7	66.7	0	5	150	-		30		0713606021224
-Kurios Turkey, Bacon, Provolone Wrap	234	15.6	16.2	11.4	0.6	0.6	4.8	820	-		167		0722515251608
-La Providencia Yellow Corn Tortillas	225	2.5	45	2.5	5	5		50	-		40		0074426020089
-Prima Della Provolone Cheese	364	27.3	0	27.3	0	0	18.2	727	-		22		0262328404674
+Dulces Providencia Glorias	467	6.7	70	16.7	66.7	0	5	150	-		30		0713606021224	piece:30
+Kurios Turkey, Bacon, Provolone Wrap	234	15.6	16.2	11.4	0.6	0.6	4.8	820	-		167		0722515251608	package:334
+La Providencia Yellow Corn Tortillas	225	2.5	45	2.5	5	5		50	-		40		0074426020089	tortilla:40
+Prima Della Provolone Cheese	364	27.3	0	27.3	0	0	18.2	727	-		22		0262328404674	slice:22
 Pròvida Alheira Bio De Tofu	221	15.3	13.6	11	1.8	3.3	1.9	629	-				5602353905565
 Roger Crouton provencal	410	13	72	8	4	5.1	0.9		-		10		05876792
 Salento Provisiond Organic Mango	280	4	60	0	48	8	0	0	-		25		0860007036392
@@ -267,7 +267,7 @@ Herrmann Kräuter der Provence	48	3.5	4.1	0.8	1.9	5.5	0.2	35	1				4002674073188
 La Monégasque ANCHOVY FILLETS A LA PROVENÇALE in Extra Virgin Olive Oil with Garlic	248	25.6	0.6	15.9	0.5	1	2.9	5160	-				3155890065138
 Icelandic Provisions Extra Creamy Skyr Whole Milk Yogurt Strawberries & Cream	128	8.8	10.4	5.6	7.2	0	3.6	36	4	410 440	125		0854074006358
 Milbona Proviact Yogurt	76	2.5	13	1.5	12	0	1.1	39	-				4335619021976
-Yorkshire Provender Lentil Dahl with Chickpea and Spinach	101	5.7	8.2	4.3	1.3	3.3	2.3	208	-		560		5056053310684
+Yorkshire Provender Lentil Dahl with Chickpea and Spinach	101	5.7	8.2	4.3	1.3	3.3	2.3	208	-		560		5056053310684	pot:560
 Green olives with herbs de provence	160	1	1.2	16.1	0.5		2.3	1196	-				5000169526316
 Provamel Organic-bio soya	35	3.7	0	2.1	0	0.6	0.4	16				1	5411188513513
 Provamel Soja Cuisine	184	3	4.3	17	2	0.7	2	56	4			1	5411188124320
@@ -276,19 +276,19 @@ Jardin Santé Végépâté provençal avec lin et huile d’olive	217	6.7	18.3	1
 Gaspari Nutrition Proven Egg 100% Egg White Protein	324	73.5	5.9	0	2.9	0	0	1118	4	322	34		0646511026810
 Violife Just Like Smoked Provolone Slices	285	0	20	23	0		21	920	4				5202390015403
 Comtes de Provence Apricot, Peach & Mango Spread	40	0	10	0	10	0		0	4	440	15	1	0812649021625
-Marks & Spencer Chicken provencal	103	13.1	2.7	4.3	2.5	0.6	0.6	169	-		173		00461290
+Marks & Spencer Chicken provencal	103	13.1	2.7	4.3	2.5	0.6	0.6	169	-		173		00461290	pack:346
 The Stock Merchant Provisions Sardines Wild Caught Hand Packed In Organic Extra Virgin Oli	186	24	0.2	12	0.2		2.2	257	-		60		9344081000803
 Providore Vine Ripened Tomatoes and Caramelised Baby Onion Pasta Sauce	83	0.9	6.7	5.1	6.7	3.5	0.6	600	-		100		9300645110975
-Provigo Praline Peanuts	520	16	50	30	44	6	4	10	-		50		0064777376799
+Provigo Praline Peanuts	520	16	50	30	44	6	4	10	-		50		0064777376799	cup:150.2
 VegeNature Herbes de provence & onions (fermented cashew specialty)	400	10	16.7	33.3	0		8.3	700	-				0628055276036
 Freson Bros Turkey Provolone Sub	170	11	18	6	1	10		470	-		100		0299050009006
 Providore series Italian vine ripened tomatoes with red chilli	115	1.2	3.4	10.7	2.7	1.1	1.1	511	-		100		9300645111026
 Nafsika's Garden Provolone Style Slices	278	0	22	21	0		18.2	1120	-				0628250985030
 Farm Boy Provolone Sliced	333	23.3	3.3	23.3	0	0	16.7	600	-		30		0232670404448
-Auricchio Sharp provolone Cheese	367	26.7	0	30	0	0	20	1000	-		30		8004603104341
+Auricchio Sharp provolone Cheese	367	26.7	0	30	0	0	20	1000	-		30		8004603104341	cm cube:10
 Bluebird Provisions Organic Chicken bone broth	45	11	0	0					-		250	1	0627843623571
 Contest De Provence Organic Fig Spread	267	0.7	66.7	0	66.7	0	0	13	-		15	1	0812649021199
-Dr Oetker Suprema - mozzarella cheddar, provolone, ricotta, and blue cheese	232	9.8	27.4	9.1	4.3	1.8	4.9	494	-		164		0058336618208
+Dr Oetker Suprema - mozzarella cheddar, provolone, ricotta, and blue cheese	232	9.8	27.4	9.1	4.3	1.8	4.9	494	-		164		0058336618208	pizza:492.5
 Irrésistibles Provolone	400	26.7	3.3	30	3.3	0	20	733	-				0059749983310
 Irrésistibles Provolone Cheese	318	27.3	0	27.3	0	0	15.9	477	-				0059749969109
 Les Comtes de Provence Gelée de pétales de Roses	267	0	73.3	0	73.3		0		-				3324490003080
@@ -305,60 +305,60 @@ Quiches provençale	214	6.8	18.4	12.6	1.9	1.9	4.9	359	-				0623798020069
 Quinoa provençal	340	12	66	4	8		0.6	140	-				0896899000739
 Ranch IV Provisions Wagyu Beef Bar	302	30.2	16.3	11.6	11.6	2.3	4.7	1767	-		43		0893433001016
 Selection Epices de provence	0	0	0	0	0		0	2000	-				0059749961387
-Dolce Provolone Cheese	321	25	0	25	0	0	17.9	679	-		28		0628504185209
+Dolce Provolone Cheese	321	25	0	25	0	0	17.9	679	-		28		0628504185209	cm cube:9.3
 Freshprep Provolone Chicken And ROMESCO sauce	142	12.8	5.8	8.1	4.6	1.7	2	165	-		345		0990485803602
 Freshprep Spinach & Provolone Chicken	132	11.5	9.6	5.2	2.2	1.6	1.9	175	-		365		0990485801523
-Iga Provolone Cheese Slices	267	20	0	20	0	0	13.3	1500	-		30		2070727014480
+Iga Provolone Cheese Slices	267	20	0	20	0	0	13.3	1500	-		30		2070727014480	slice:10
 Le fromage d’Essey Tomette Provence à l’huile	211	13	3.7	16	2.2		12		-		20		2485253026171
 Light provolone sliced cheese	263	36.8	5.3	13.2	0	0	7.9	508	-				0060383869618
 Pizza de provence saumon fumé	360	15	40	15	2		7	710	-				0841161090086
 Provigo Kaiser rolls	257	11.4	48.6	2.9	2.9		0.6	414	-		70		0256010304496
-Provigo White Chocolat Macadamia Nuts Cookie	447	5.3	57.9	23.7	36.8	2.6	9.2	316	-		38		0260582105993
-Saputo (Sysco) Provolone Cheese	333	23.3	3.3	23.3	0	0	16.7	467	-		30		0063549103656
+Provigo White Chocolat Macadamia Nuts Cookie	447	5.3	57.9	23.7	36.8	2.6	9.2	316	-		38		0260582105993	cookie:38
+Saputo (Sysco) Provolone Cheese	333	23.3	3.3	23.3	0	0	16.7	467	-		30		0063549103656	cup:120
 Md Tondelle speck e provolone	164	7.5	17	7.2	2.4		4.8	400	-				8019730056609
-Provincial Vodka Crush It - Hard Iced Tea	31	0	7.3	0	6.2			10	4	330	355	1	0687475000300
-Alex’s Meat & Provisions Veal and Pork Raviolis	236	11.1	25.7	9.7	0.7	0.7	4.2	326	-		144		0680866070012
+Provincial Vodka Crush It - Hard Iced Tea	31	0	7.3	0	6.2			10	4	330	355	1	0687475000300	can:355
+Alex’s Meat & Provisions Veal and Pork Raviolis	236	11.1	25.7	9.7	0.7	0.7	4.2	326	-		144		0680866070012	piece:12
 Bien Cuit Provigo Lean Ground Beef	230	20	0	16			6		-				0212670616690
 Comtes De Provence Chestnut Spread	400	2	93.3	0	73.3	4	0	0	-		15	1	0812649021441
 Comtes De Provence Organic Raspberry Spread	200	0.7	53.3	0	46.7	6.7	0	0	-		15	1	3324498005574
-De Lucas Smoked Provolone	333	23.3	6.7	23.3	0	0	16.7	450	-		30		0061532819089
-Farm Boy Provolone Cheese Slices	350	25	5	25	0	0	17.5	500	-		20		0808912036397
-Farm Boy Provolone Smoked	333	26.7	3.3	23.3			15	700	-		30		0232672207092
+De Lucas Smoked Provolone	333	23.3	6.7	23.3	0	0	16.7	450	-		30		0061532819089	tranche:15
+Farm Boy Provolone Cheese Slices	350	25	5	25	0	0	17.5	500	-		20		0808912036397	slice:20
+Farm Boy Provolone Smoked	333	26.7	3.3	23.3			15	700	-		30		0232672207092	slice:30
 Farm Boy Provolone Smoked Sliced	333	26.7	3.3	23.3			15	700	-		30		0232672504139
-Farm Boy Provolone Smoked Sliced Cheese	333	26.7	3.3	23.3	0	0		700	-		30		0232672905523
-King Oscar Brisling Sardines with Provence Herbs	271	15.3	2.4	22.4	0		4.7	471	-		85		0034800000000
-Lidl Milbona Proviact Probiotic Yogurt Drink (Tropical)	62	2.9	10.5	0.9	10.4	0	0.5	39	-		100		4335619039957
+Farm Boy Provolone Smoked Sliced Cheese	333	26.7	3.3	23.3	0	0		700	-		30		0232672905523	slice:15
+King Oscar Brisling Sardines with Provence Herbs	271	15.3	2.4	22.4	0		4.7	471	-		85		0034800000000	can drained:85
+Lidl Milbona Proviact Probiotic Yogurt Drink (Tropical)	62	2.9	10.5	0.9	10.4	0	0.5	39	-		100		4335619039957	bottle:100
 Longos Prosciutto and provolone cheese	283	26.7	0	18.3	0	0	1.7	1250	-		60		0772468042839
-Marc Angelo Hot Provolone	367	23.3	0	30	0	0	16.7	667	-		30		0627907116841
+Marc Angelo Hot Provolone	367	23.3	0	30	0	0	16.7	667	-		30		0627907116841	slice:6
 Marc Angelo Smoked Provolone	333	26.7	0	26.7	0	0	20	733	-		30		0627907116858
-Olive Pressée Olives Provençales	167	1.1	0	16.7	0	11.1	2.2	1556	-		9		0628090041347
-President's Choice Salami and Provolone Rolls	314	25.7	2.9	22.9	0	0	11.4	1486	-		35		0060383110512
+Olive Pressée Olives Provençales	167	1.1	0	16.7	0	11.1	2.2	1556	-		9		0628090041347	olive:3
+President's Choice Salami and Provolone Rolls	314	25.7	2.9	22.9	0	0	11.4	1486	-		35		0060383110512	roll:17.5
 Provigo Carne molida mimaigre	230	19	0	16	0	0	7	60	-				0212598212325
-Provigo Chaussons aux Framboises	400	4.3	52.9	20	22.9	1.4	7.1	414	-		70		0260355805297
-Provigo Chocolate Croissant	446	7.7	49.2	26.2	16.9	3.1	16.9	385	-		65		0261501306002
+Provigo Chaussons aux Framboises	400	4.3	52.9	20	22.9	1.4	7.1	414	-		70		0260355805297	chausson:70
+Provigo Chocolate Croissant	446	7.7	49.2	26.2	16.9	3.1	16.9	385	-		65		0261501306002	chocolatine:65
 Provigo Croissant	433	8.3	45	23.3	6.7	3.3	15	467	-		60		0254778804999
-Provigo Lean Ground Beef	233	26.7	0	14		0	5	65	-		100		0212670216425
+Provigo Lean Ground Beef	233	26.7	0	14		0	5	65	-		100		0212670216425	cup:200
 Provigo Medium Ground Beef	230	19	0	16			7	60	-				0212598908112
-Provigo Miche Au Levain	213	9.3	44	1.3	0	2.7		467	-		75		0270960004794
+Provigo Miche Au Levain	213	9.3	44	1.3	0	2.7		467	-		75		0270960004794	loaf:576.9
 Provigo Pain Boule Traditionnel	320	12	50	9	4	6			-		50		0260520705001
-Provigo Pain Plat Prosciutto Et Brie 286g	262	13.7	26.8	11.3	4.8	1.2	4.8	714	-		168		1441211737733
-Provigo Pizza Twist	352	5.6	33.3	22.2	1.9	1.9	11.1	463	-		54		0261310306002
-Provigo Porc Haché Maigre	230	19	0	16	0	0	6	65	-		100		0233531207376
+Provigo Pain Plat Prosciutto Et Brie 286g	262	13.7	26.8	11.3	4.8	1.2	4.8	714	-		168		1441211737733	pizza:336
+Provigo Pizza Twist	352	5.6	33.3	22.2	1.9	1.9	11.1	463	-		54		0261310306002	twist:54
+Provigo Porc Haché Maigre	230	19	0	16	0	0	6	65	-		100		0233531207376	cup:200
 Provigo Veal Chops	190	20	1	12	0	1	4	280	-		100		0201366017941
 Provisions Cherry Marlow Wine Jam	400	0	93.3	0	80	0	0	7	-		15	1	0859874001824
-Provisions Classic Cranberry Sauce	250	0.3	63.3	0	60	1.7			-		60	1	0990013800141
-Provisions Dark chocolate shortbread	393	7.1	25	28.6	21.4		17.9	196	-		28		0859874001527
+Provisions Classic Cranberry Sauce	250	0.3	63.3	0	60	1.7			-		60	1	0990013800141	spoon:15
+Provisions Dark chocolate shortbread	393	7.1	25	28.6	21.4		17.9	196	-		28		0859874001527	cookie:14
 Provisions Jam, Red Raspberry	400	0.7	93.3	0	86.7	0	0	0	-		15	1	0859874001701
-Provisions Vanilla Bean Shortbread	385	7.7	23.1	30.8	23.1	0	19.2	173	-		26		0859874001510
+Provisions Vanilla Bean Shortbread	385	7.7	23.1	30.8	23.1	0	19.2	173	-		26		0859874001510	cookie:13
 Provisions Wild Blueberry Jam	400	0.7	93.3	0	86.7	0	0	0	-		15	1	0859874001213
-Queen’s Pasta Chicken, Mushroom & Provolone Piccante Tortellone	274	12.1	47.4	4.2	3.7	1.9	1.6	37	-		215		0622529003227
-Santa Lucia Sliced Provolone	300	23.3	0	23.3	0	0	16.7	633	-		30		0627783001200
-Sprucewood Handmade Cookie Herbes De Provence & Aged Cheddar Shortbread	483	13.8	27.6	34.5	0	0	20.7	621	-		29		0694656002206
+Queen’s Pasta Chicken, Mushroom & Provolone Piccante Tortellone	274	12.1	47.4	4.2	3.7	1.9	1.6	37	-		215		0622529003227	cup:107.5
+Santa Lucia Sliced Provolone	300	23.3	0	23.3	0	0	16.7	633	-		30		0627783001200	cm cube:10
+Sprucewood Handmade Cookie Herbes De Provence & Aged Cheddar Shortbread	483	13.8	27.6	34.5	0	0	20.7	621	-		29		0694656002206	cookie:9.7
 Tablier Noir Bifteck herbes providence	180	21	1	10	0	0	1.5	300	-		100		0833307003937
 The big carrot Rotisserie chicken herbes provence	270	25	3	19	0		5	240	-		100		0210101019997
-Thrifty Kitchens Panini Italian Ham and Provolone	261	12.9	22.5	12.9	1.4	0	2.9	721	-		280		0236630908991
-White Rabbit Filled Butternut Squash & Provola Girasoli	243	5.3	37.7	6.8	6.8	4.7	1.6	1	-		125		5060456691806
-Wholefoods Market Roasted Turkey Provolone Sandwich	186	11.2	14.9	10.2	2.2	2.5	3.1	413	-		322		0208947008992
+Thrifty Kitchens Panini Italian Ham and Provolone	261	12.9	22.5	12.9	1.4	0	2.9	721	-		280		0236630908991	unit:280
+White Rabbit Filled Butternut Squash & Provola Girasoli	243	5.3	37.7	6.8	6.8	4.7	1.6	1	-		125		5060456691806	pack:250
+Wholefoods Market Roasted Turkey Provolone Sandwich	186	11.2	14.9	10.2	2.2	2.5	3.1	413	-		322		0208947008992	sanduich:322
 Yorkshire Provender Thai Green Chicken Noodle Soup	56	2.8	4.4	2.7	1.4	1.3	2	236	-		100		5056053630867
 30% Less Fat Provolone Sliced Cheese	273	27.3	0	18.2	0		11.4	523	-				0059749971546
 Bouchée d’amour herbes de Provence	233	16.7	6.7	20	3.3	0	15	47	-				0628592120021

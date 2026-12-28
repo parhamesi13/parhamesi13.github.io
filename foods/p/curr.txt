@@ -3,7 +3,7 @@ Holland & Barrett Curry Cauliflower Bites	222	7.8	17	12	3.2	9.6	1	360	3				50596
 Cassegrain CURRY DE POIS CHICHES à l'indienne	63	3.2	9.7	0.6	1.2	3.1	0.4	287	4		100		3083681177732
 Merchant Gourmet Thai Green Lentil Curry	99	5.4	12	2.5	1.2	3.1	2.2	252	4	160c 330	100		5056215600738
 Rocks Fruity Black Currants	18	0	4.3	0	4.3	0	0	0	4	330	11		5023762000113
-S&B Golden Curry Japanese Curry Mix	465	6.8	47	26	10	5.6	16	4327	4	150a 296 621 627 631	18		0074880030051
+S&B Golden Curry Japanese Curry Mix	465	6.8	47	26	10	5.6	16	4327	4	150a 296 621 627 631	18		0074880030051	package:90
 Sainsbury's Sri Lankan coconut curry soup	65	1.3	7.3	3.1	3.7	1.5	1.7	164	3		300		00377904
 Chef Select Katsu Curry with Rice & Vegetables	134	9.7	13.5	4.2	2.6	1.5	1.3	216	4		314		4335619315440
 Isali Red curry poulet et riz parfumé	174	7	12.4	10.5	3.2		4.4	400	-				5413110013160
@@ -19,7 +19,7 @@ Burman's Tikka Masala Curry Sauce	71	1.3	8.6	4.3	4.3	1.4	0	271	4	160c 270	70		40
 Sodebo Poulet Curry Riz Basmati	139	6	15	5.9	0.9	0.7	2	276	4	267	330		3242271001745
 Céréal Bio Les Tendres Carrés blé, petits pois, courgette & curry	208	13	19	8	3.5	4.1	0.9	1	4		100		3175681225084
 Blue Dragon Thai Green Curry paste	196	2.5	19	12	13		0.8	880	4	140 330			5010338301491
-Thai Kitchen Red curry paste	59	0	20	0	0	0	0	1900	3		5		0737628003006
+Thai Kitchen Red curry paste	59	0	20	0	0	0	0	1900	3		5		0737628003006	tsp:5
 Tikka masala curry paste	220	2.5	14	16.9	6.2	4.8	1.7	2160	-				5052675001771
 Ben's Original Katsu Curry Inspired Flavour	146	2.9	29.1	1.9	2.2	1.5	0.2	196	4	160c	110		5010034015647
 Tasty Bite Thai Curry mit Gemüse und Erdnüssen	103	3.7	8	5.7	5.9	2.3	1.6	276	4	412	285		5010034009097
@@ -31,71 +31,71 @@ Carrefour VEGEtal Falafels Lentille corail, coco, curry	235	7.3	23	11	4.5	6.3	1.
 Aroy-D Green Curry Paste	101	3.2	14	2.9	8.3	3	0.8	5429	3		60		0016229906191
 Sprague Cannery Organic Soup Coconut Curry Sweet Potato	48	0.8	8.4	1.8	2.4	0.8	1.4	200	3		250	1	0061148179195
 HappyVore Pois & Fève Curry	113	20	3.5	1.3	0.5	3.6	0.3	590			60		3760324300343
-S&B Golden curry hot	476	7.3	45	28	9.8	0	17	4160	4	150a 296 621 627 631	18		0074880030068
-Mae ploy Red curry paste 400g	136	6.1	24.2	1.6	7.3	13.5	0	5586	3		10		0044738102346
-Amy's Soups Thai Curry Sweet Potato Lentil	95	1.8	8	6.2	0	1.2	2	320	3		400		0042272007684
+S&B Golden curry hot	476	7.3	45	28	9.8	0	17	4160	4	150a 296 621 627 631	18		0074880030068	pack:90
+Mae ploy Red curry paste 400g	136	6.1	24.2	1.6	7.3	13.5	0	5586	3		10		0044738102346	tsp:5
+Amy's Soups Thai Curry Sweet Potato Lentil	95	1.8	8	6.2	0	1.2	2	320	3		400		0042272007684	can:400
 Taifun Tofu Curry Mango	185	17	7	9.5	5.1	8	1.5	640	3		100		4012359010131
 S&B Japanese Curry Mix In Block	478	6.5	44	29	8.4	3.1	17	4440	4	150a 296 621 627 631	18		4901002075415
 Mr.noodles Mr. Noodles instant noodles curry chicken	442	11.6	65.1	16.3	0		8.1	1116	4	150a 621 627			0059491000761
 Tesco Red Thai Curry Paste	51	1.2	8.9	0.8	3.1	1.7	0.1	472	4	160c	100		5057545735527
-Beanvivo Coconut Curry Chickpeas	115	4.6	16.2	3.5	3.1	3.1	1.9	315	-		130		0850014369927
+Beanvivo Coconut Curry Chickpeas	115	4.6	16.2	3.5	3.1	3.1	1.9	315	-		130		0850014369927	cup:260
 Coconut curry	118	0.9	10	8.2	3.7	1.8	5.5	757	4	330 407	660		0814668000346
 Potts Thai Green Curry Paste	128	1.9	16.6	6	11.9	3.6	0.4	880	3	270			5060178332995
 Céréal Bio Pois Chiches Au Cumin & Curry	160	18	18	4.9	0.8	6	0.7	300	3		220		3175681308930
 Bonduelle Protein bowl lentilles corail, pois chiches & curry	122	6.2	9.4	5.1	1.2	7	0	260	4	415	250		3083681191998
 Patak's Mild curry paste Sweet curry	262	3.9	5.6	22.3	0.7	6.4	1.6	1920	3	260 330	15		5011308700375
-S&B Japanese Curry Mix	499	5	50	30	15	5	17.5	3250	4	1400 296 621 627 631	20		0074880057379
+S&B Japanese Curry Mix	499	5	50	30	15	5	17.5	3250	4	1400 296 621 627 631	20		0074880057379	pack:200
 Esselunga Vellutata broccoli, lenticchie, curry	53	2.9	7	1	1.5	2.4	0.2	212	3		400		8002330030742
-Amy's INDIAN MATTAR PANEER Curried Peas & Cheese with Chana Masala	131	4.6	17.3	4.6	2.8	1.8	1.6	261	3	270	283		0042272000586
+Amy's INDIAN MATTAR PANEER Curried Peas & Cheese with Chana Masala	131	4.6	17.3	4.6	2.8	1.8	1.6	261	3	270	283		0042272000586	tray:283
 Aroy-D Red Curry Paste	133	6.7	20	2.7	6.7	6.7	0.7	5200	3		15		0016229906207
-deep Indian Kitchen Chicken Curry	125	10.2	12.5	4.3	0.4	1.6	1	212	4	1400 160c 330	255		0011433061124
-Maya Kaimal Jalfrezi Curry Indian Simmer Sauce Sweet Red Pepper & Tomato	89	1.3	7.9	7.9	4	2.6	2	474	4	415	56		0891756000785
-The Spice Tailor Keralan Coconut Curry	238	3	7.1	21	2.2	2.3	15	1	3		113		5052675030009
+deep Indian Kitchen Chicken Curry	125	10.2	12.5	4.3	0.4	1.6	1	212	4	1400 160c 330	255		0011433061124	tray:255
+Maya Kaimal Jalfrezi Curry Indian Simmer Sauce Sweet Red Pepper & Tomato	89	1.3	7.9	7.9	4	2.6	2	474	4	415	56		0891756000785	cup:224
+The Spice Tailor Keralan Coconut Curry	238	3	7.1	21	2.2	2.3	15	1	3		113		5052675030009	pack:226
 Marie Curry de légumes lait de coco	119	2.5	13	5.7	3.4	3	2	240	3		300		3248830002994
 The Spice Tailor Classic Korma Curry	195	3.1	8.3	16.4	4.7	1	8.7	417	4	160c	150		5052675000200
 Bjorg Galettes céréales Lentilles et curry	182	5.8	22	7.1	1.1	3.6	2.5	312	3		100		3229820789828
 Sodebo Asian Salad (poulet Au Curry)	148	5.3	16	6.4	5.8	2.6	1.4	368	4	267 322 500	320		3242271002247
-Aldi Thai Red Curry Kit	129	1.7	4.3	11.3	2.9	1.7	9.4	375	3		126		4088600294292
+Aldi Thai Red Curry Kit	129	1.7	4.3	11.3	2.9	1.7	9.4	375	3		126		4088600294292	pack:252
 Brets Chips Saveur Sauce Curry	527	6.4	51	32	2.7	4.8	2.7	400	4	100 262 330 392	30		3497917003588
 Chef Select Chicken Katsu Curry	34	3.3	2.3	1.1	0.1	0.8	0.3	59	4		380		4335619070899
 Mayflower Medium Curry Sauce Mix	77	1.1	8.3	3.8	2	0.8	1.3	669	4	621			5019520001508
-Leon Keralan Style Lentil And Chickpea Curry	109	4.7	11.6	4	2.1	4	4.7	2	4	100	250		5060699971253
+Leon Keralan Style Lentil And Chickpea Curry	109	4.7	11.6	4	2.1	4	4.7	2	4	100	250		5060699971253	pack:250
 Taureau aile doypack basmati curry vert 220g	147	2.8	28	2.4	2.5	1.3	0.5	244	4	322	220		3760341070694
 William Saurin Riz coco curry et poulet rôti	151	5.6	22	4.2	1.1	1.6	1.7	392	4				3261055951441
 Mae Ploy Yellow Curry Paste	153	5.3	22.7	1.9	5.6	11.9	0.3	5720	3		10		0044738102384
 The Spice Tailor Fiery Goan Curry	205	1.6	13.6	15.6	5.9	1.7	1.7	1	3		150		5052675000248
 Tress Brüder Kichererbsen Erdnuss Curry	97	4.3	13	3.2	3.5	2.5	1.1	260	3		375		4260189683609
 Trader Joe's Thai style yellow curry sauce	183	0	18.3	11.7	10	0	2.5	1200	4	330 415	60		00785570
-House foods, vermont curry soup mix, apple & honey	526	5.3	47.4	36.8	15.8	5.3	18.4	4632	4	1400 150a 160c 260 322 330 621 627 631	19		0077377048690
-Aldi Thai green curry kit	117	1.4	5.1	9.8	2.8	1.3	8	425	3		126		4088600294285
-Co-op Chicken Katsu Curry	130	12.8	8.7	4.5	3.4	1.5	0.9	307	3	270	242		5000129395297
+House foods, vermont curry soup mix, apple & honey	526	5.3	47.4	36.8	15.8	5.3	18.4	4632	4	1400 150a 160c 260 322 330 621 627 631	19		0077377048690	package:228.9
+Aldi Thai green curry kit	117	1.4	5.1	9.8	2.8	1.3	8	425	3		126		4088600294285	pack:252
+Co-op Chicken Katsu Curry	130	12.8	8.7	4.5	3.4	1.5	0.9	307	3	270	242		5000129395297	pack:484
 Tesco Curry Sauce	45	0.7	7.6	1	3.9	0.9	0.4	753	4	330	110		5057753125981
 Trader Joe's Thai style red curry soup	56	2.6	4.5	3	1.1	0	2.2	285	4	160b	267		00813075
-Tuk In Curry In-A-Naan Chicken Tikka	193	9.7	22	6.9	3.5	2.5	1.5	315		282	180		5060460300091
-Bean Vivo Organics Coconut Curry Chickpeas	115	4.9	16.3	3.5	3.2	3.2	1.8	318	3		283		0850014369187
+Tuk In Curry In-A-Naan Chicken Tikka	193	9.7	22	6.9	3.5	2.5	1.5	315		282	180		5060460300091	pack:180
+Bean Vivo Organics Coconut Curry Chickpeas	115	4.9	16.3	3.5	3.2	3.2	1.8	318	3		283		0850014369187	package:283
 S&B Japanese Curryblock, Extra Scharf (Golden Curry Extra Hot)	468	7.1	49	26	2	1	3	4485	4	150a 296 621 627 631	110		0074880030730
-Huel Thai Green Curry	374	22.4	57	8.4	6.5	7.5	2.8	449	4	161b 330 502	107		5060925293562
+Huel Thai Green Curry	374	22.4	57	8.4	6.5	7.5	2.8	449	4	161b 330 502	107		5060925293562	pouch:107
 Marks And Spencer Vegan Green Thai Curry & Jasmine Rice	128	3.7	16.9	4.6	1.7	2.1	1.3	6760	-				00360616
 Cock Brand Yellow Curry Paste	136	3.6	15	4.8	5		2.6	4520	-				0084909003164
-Maya Kaimal Coconut Curry Indian Simmer Sauce Coconut Cream & Lemongrass	89	1.8	8.9	6.2	3.6	1.8	3.6	375	3		56		0810166387897
-Sun·maid Zante Currants	300	2.5	77.5	0	65	5	0	25	1		40		0041143049419
+Maya Kaimal Coconut Curry Indian Simmer Sauce Coconut Cream & Lemongrass	89	1.8	8.9	6.2	3.6	1.8	3.6	375	3		56		0810166387897	cup:224
+Sun·maid Zante Currants	300	2.5	77.5	0	65	5	0	25	1		40		0041143049419	cup:160
 Maya Kaimal Fine Indian Foods Kashmiri Curry Indian Simmer Sauce	107	1.8	7.1	8.9	1.8	1.8	0.9	468	3		56		0891756000181
 Sainsbury's Chicken Katsu Curry	100	8.4	13.4	1.8	1.5	1.6	0.8	104			400		5063334035433
 Taste4 Tikka Masala Curry Paste	254	7	15	22	7.5	7	22	1101	4	160c 260 330	190		4056489895541
-Cafe Spice Chicken Curry	137	7.9	17.6	4	1.3	1.3	0.7	264	-		227		01144154
+Cafe Spice Chicken Curry	137	7.9	17.6	4	1.3	1.3	0.7	264	-		227		01144154	package:454
 Vitasia Yellow Curry Sauce	167	1.7	10	13.3	5	0	8.3	350	-		60	1	4056489550464
-Indomie Chicken Curry Noodles	475	10	62.5	21.2	2.5	2.5	10	1600	-		80		8994963002374
-Trader Joe's Organic Sri Lankan Curry & Seasoned Rice With Cashews	163	2.9	15.5	10.1	1.1	1.1	6.7	133	-		375		00752596
+Indomie Chicken Curry Noodles	475	10	62.5	21.2	2.5	2.5	10	1600	-		80		8994963002374	pack:80
+Trader Joe's Organic Sri Lankan Curry & Seasoned Rice With Cashews	163	2.9	15.5	10.1	1.1	1.1	6.7	133	-		375		00752596	container:375
 The Spice Tailor Thai Green Curry Kit	218	2.3	6.1	20.1	3.2	1.9	16.2	556	3		138		5052675000989
 Łowicz Black Currant Jam	132	1.1	28	0.5	28		0.1	0	4	440			5900397750869
-Wasabi Chicken Katsu Curry With Rice	155	4.8	21.1	6	1.2		2.3	330	4	1400 150 160 170 270 296 300 306 322 330 471 473 500 621 627 631	450		5056297000006
-Vitasia Thai Noodles With Green Curry Sauce	137	3.6	24	2.7	2.9	1.2	1.2	380	4	270 307 339 500	330		20224561
+Wasabi Chicken Katsu Curry With Rice	155	4.8	21.1	6	1.2		2.3	330	4	1400 150 160 170 270 296 300 306 322 330 471 473 500 621 627 631	450		5056297000006	pack:450
+Vitasia Thai Noodles With Green Curry Sauce	137	3.6	24	2.7	2.9	1.2	1.2	380	4	270 307 339 500	330		20224561	container:330
 Heinz Curry Chickpeaz	95	4.6	9.1	3.9	1.1	2.5	2	240	3		250		5000157158857
-Thai Kitchen Green Curry Paste Pâte Au Cari Vert	88	0	16.7	0	16.7	0	0	2333	3		15		0737628004003
+Thai Kitchen Green Curry Paste Pâte Au Cari Vert	88	0	16.7	0	16.7	0	0	2333	3		15		0737628004003	tbsp:15
 Hoya Vegan Laksa Curry with Steamed Rice	164	3.9	24.8	5.2	0.6	1.2	1.5	155	4	170	330		4711508730110
 Amy's Kitchen Thai Red Curry Jasmin Rice with Vegetables	141	3.2	16.6	7.1	2.8	1.1	3.2	293	3		283		0042272909223
 Sharwood's Tikka Masala Curry Sauce	116	1.8	10.6	7	7.4	1.9	3	284	4	160c 270	105		5000197156868
-Auga Soupe au curry épicée	76	1.2	7.2	4.8	3.6	1.2	4.4	368	3		250	1	4779039731419
+Auga Soupe au curry épicée	76	1.2	7.2	4.8	3.6	1.2	4.4	368	3		250	1	4779039731419	cup:250
 Compliments Naturally Simple Thai Red Curry Chicken	109	4.9	17.7	2.3	2.3	0.9	1.1	271	4	412 415	350		0055742546521
 Green & Black's 60% Cacao Hazelnut & Currant Dark Chocolate	538	7.7	51.3	35.9	38.5	7.7	17.9	0	4	322	39		0070221011024
 Healthy Choice Power Bowl - Cauliflower Curry	104	5.4	17.9	1.2	1.4	2.9	0.2	143	3		280		0072655001985
@@ -106,13 +106,13 @@ Patak's Pate de curry	267	6.7	20	23.3	6.7	20	2	1867		260 330	15		0069276332451
 Aldi King Prawns in a Thai Green Curry	116	12	5.3	5.1	1.6	0.6	4.5	622	4	440	117		4088600568584
 House Vermont Vermont Curry	526	5.3	42.1	36.8	15.8	0	21.1	4579	4	1400 150c 160c 322 330 621 631	19		0077377862067
 Myprotein Japanese Style Chicken Curry with rice	99	9.9	9	2.3	2	1.1	0.8	257	3		325		5060558351363
-Bowlfull Black Lentil Curry & Basmati Rice	154	4.6	24	4.6	0	0.6	0.6	243	-		350		0667888601035
+Bowlfull Black Lentil Curry & Basmati Rice	154	4.6	24	4.6	0	0.6	0.6	243	-		350		0667888601035	sachet:350
 Aroy-D Yellow Curry Paste	134	3.8	18	4.2	9.3		0.7	5480	-				0016229906429
 Calbee Potato Chips (Curry Flavour)	543	5.3	51.4	36	2.2	3.6	14.6	451	-		25		4901330300081
-Crave Spicy Thai Chicken Penang Curry	410	21	66	6	8	1	1	0	-		312		0057000013080
+Crave Spicy Thai Chicken Penang Curry	410	21	66	6	8	1	1	0	-		312		0057000013080	package:312
 Tetley Black Currant Tea	0	0.1	0	0	0	0	0	0	-				0057174024332
-Thai Kitchen Yellow Curry Paste	206	5.9	17.6	11.8			1.8	2529	-		17		0737628012008
-Authentic Asia Green Thai Curry	143	5.4	19.1	4.9	1.7	0.9	4	234	-		350		0628451143185
+Thai Kitchen Yellow Curry Paste	206	5.9	17.6	11.8			1.8	2529	-		17		0737628012008	tbsp:17
+Authentic Asia Green Thai Curry	143	5.4	19.1	4.9	1.7	0.9	4	234	-		350		0628451143185	box:350
 Campbell's Thai Chicken Curry	52	1.6	5.6	2.4	1.6	0.4	0.8	260	-		250	1	0063211281729
 Curry powder	250	10	30	10	0	20	0	350	-				8901588100057
 Goodly Coconut Chicken Curry Soup	170	5	21	7	8	3	5	930	-		250	1	0186521000122
@@ -121,14 +121,14 @@ Kfi Coconut Curry Sauce	112	1.6	9.6	8.8	4.8	1.6	5.6		-		125	1	0814668000407
 Knorr Curry rouge thaïlandais	348	8.7	68.1	3.6	7.2		2.2	1493	-				0055220000194
 Naked Sigapore style curry	111	4.2	21.4	0.6	1.3	1.6	0.2	360	-				5050665045330
 S&B Mild Curry	483	5.6	50	27.8	16.7	33.3	0	0	-		18		4901002141875
-Good Food For Good Coconut Curry Indian Cooking Sauce	83	1.7	8.3	5	3.3		5	333	-		60		0627843402671
-Kosa Instant Red Curry	120	0.8	6.8	10	4.8	0.4	2.4	608	-		250		0812582000008
+Good Food For Good Coconut Curry Indian Cooking Sauce	83	1.7	8.3	5	3.3		5	333	-		60		0627843402671	cup:240
+Kosa Instant Red Curry	120	0.8	6.8	10	4.8	0.4	2.4	608	-		250		0812582000008	cup:250
 Blue Dragon 3 Step Penang Curry	199	5.1	6.6	16.9	1.5		11.8	309	-				0672774105719
 Thaï red curry	96	0.8	8.8	6.4	4.8	1.6	5.6	280	-				0062058104376
-Golden Curry Japanese Curry Mix Block (Extra Hot)	500	5.6	55.6	25	11.1	5.6	16.7	4556	-		18		0074880176018
+Golden Curry Japanese Curry Mix Block (Extra Hot)	500	5.6	55.6	25	11.1	5.6	16.7	4556	-		18		0074880176018	package:216.9
 Les Fermes Valens Currywurst - Saucisses Naturelles	122	20	1.1	3.3	0	0	1.1	611	-		90		0628055101116
 Passage To Asia Red Thai Curry Sauce	83	1.7	18.3	0.8	13.3	0	0	983	-		60	1	0879924008924
-Strong Roots Thai Green Veg Curry	91	2.9	15.4	2.6	1.7	2	1.1	180	-		350		0055773005653
+Strong Roots Thai Green Veg Curry	91	2.9	15.4	2.6	1.7	2	1.1	180	-		350		0055773005653	container:350
 The Plant-It Thai Yellow Curry	138	4.6	14.8	6.8	1.8	1.5	3.1	234	-		325		0840202274188
 Korma curry paste	233	3.3	20	16.7	6.7	6.7	2.7	1933	-				0069276112725
 Soupe lentilles au curry	68	4.4	11.6	0.8	1.2		0.1	168	-				0776239011857
@@ -141,7 +141,7 @@ M&S Food Chicken Katsu Curry	96	10.4	2.6	4.5	0.3	1.7	1.3	177	-		400		29388653
 Patak's Spiced Potato & Cauliflower Curry	81	1.9	7.4	4.3	3.6		0.4	330	3		100		5011308701631
 Aldi Lidl Apple and Currant Squash	17	0.5	3.8	0.5	2.5		0.1	112	4	163 202 223 330 331 950 955			4088600243962
 Blue Dragon Katsu Curry Paste	171	2.6	19	8.6	14		0.7	669	3	270	100		5010338301620
-Haugen-Gruppen AS Red Curry Paste 50 g	264	4.2	11	23	8.8	8.3	19	1495		306	50		5010338304089
+Haugen-Gruppen AS Red Curry Paste 50 g	264	4.2	11	23	8.8	8.3	19	1495		306	50		5010338304089	pot:50
 Sainsbury's Korma curry paste	125	1.6	16.1	4.7	8.9	5.8	1.8	376	-				00278058
 S&b, golden curry, sauce with vegetables, hot	109	1.7	12.2	6.1	2.6	3	3.5	465	4	1400 1442	230		0074880040623
 Pâte de Curry Rendang Ayam™	193	2.2	19	12	8.3	1.6	5.8	1600	3		15		9556041780636
@@ -150,46 +150,46 @@ Trader Joe's Curry Chicken Salad with White Chicken Meat	250	10	17.5	16.7	12.5	0
 Gut Bio Madras Curry	270	10.6	29	8.2	2.3	18.5	3.4	179	1				4047247016278
 Golden Curry Mild	478	6.5	44	29	8.4		17	4440	4	150a 296 621 627 631	18		00012579
 Icelandic Provisions Cherry & Black Currant Skyr	87	10	9.3	1.3	6.7	0	0.7	33	4	410 440	150		0854074006150
-Nongshim Vegan Curry Noodles	446	7.9	66.3	16.8	3	7.9	7.9	871	4	330 363 414 460 500 627 631	101		0031146066353
-Burman's Korma Curry Sauce	80	0	7	6	4	0.5	3.5	190	4	270	70		4099100079197
-House Foods Kokumaro Curry Sauce Mix	500	5.6	38.9	33.3	5.6	5.6	19.4	5110	4	1400 150c 270 296 322 330 621 631 955	18		0077377860339
+Nongshim Vegan Curry Noodles	446	7.9	66.3	16.8	3	7.9	7.9	871	4	330 363 414 460 500 627 631	101		0031146066353	bowi:101
+Burman's Korma Curry Sauce	80	0	7	6	4	0.5	3.5	190	4	270	70		4099100079197	cup:280
+House Foods Kokumaro Curry Sauce Mix	500	5.6	38.9	33.3	5.6	5.6	19.4	5110	4	1400 150c 270 296 322 330 621 631 955	18		0077377860339	package:144
 Lentiful Instant Lentils Thai Coconut Curry	368	21.1	64.9	4.4	7	10.5	2.6	737	3	270	57		0850044957231
 Pacific Foods Organic Curry Potato & Vegetable Soup	240	5	38	8	6	5	6	1300	3	330	463		0052603292108
 Sukhi's Chicken Coconut Curry	129	15.7	7.9	4.3	4.3	0	1.4	429	4	260 330 415	140		0767226448022
 Trader Joe's Coconut Chickpea Curry	121	4.3	13.6	5.7	3.6	2.9	2.9	307	4	100	140		00757492
-Amy's Thai Red Curry Mild Coconut Curry Sauce	124	2.8	15.2	5.7	2.8	1.4	2.1	293	4		283		0042272009220
+Amy's Thai Red Curry Mild Coconut Curry Sauce	124	2.8	15.2	5.7	2.8	1.4	2.1	293	4		283		0042272009220	tray:283
 Mango Curry High Protein	93	5.1	7.9	3.8	4	1	1.3	360	4	412	520		4260614723443
-S&B Golden curry mild	109	1.3	14.8	4.8	3.9	1.3	3.9	500	4	1400 1412	230		0074880040609
-S&B JAPANESE STYLE CURRY SAUCE with VEGETABLES	86	0	13.8	3.3	4.8	0	1.9	386	4	1442	210		0074880061703
+S&B Golden curry mild	109	1.3	14.8	4.8	3.9	1.3	3.9	500	4	1400 1412	230		0074880040609	package:230
+S&B JAPANESE STYLE CURRY SAUCE with VEGETABLES	86	0	13.8	3.3	4.8	0	1.9	386	4	1442	210		0074880061703	package:210
 A Taste Of Thai Red Curry Spice	143	0	28.6	0	14.3	14.3	0	3143	4	160c	7		0070650800091
 Kitchens of India Paste for butter chicken curry	240	8	20	12	12	8	0	1920	4	160c	25		0841905020218
 Thai Agri Public Red Curry Paste	100	6.7	13.3	3.3	6.7	6.7	0	4600	3		15		0016229906399
 Coconut Curry Cooking Sauce	112	1.6	10.4	8.8	4.8	1.6	5.6	664	4	330 407	125		0814668003460
 Lidl Taste Of Thai Massaman Curry Paste	212	2	20.6	12.8	11	3	0.8	3068	4	160c 260	50		4056489896050
-A Dozen Cousins Trini Chickpea Curry	108	5.4	17.7	1.9	3.1	3.8	0	385	-		130		0812446030028
+A Dozen Cousins Trini Chickpea Curry	108	5.4	17.7	1.9	3.1	3.8	0	385	-		130		0812446030028	cup:260
 Hela Curry	135	0.8	31.5	0.3	29		0	800	4	330 412	30		0007444148909
 House Foods Java curry hot	524	9.5	33.3	42.9	0	4.8	21.4	5048	3		21		0077377002456
-S&b, golden curry, sauce mix	488	6.1	50.8	28.9	11.7	4.3	15.2	4300	4	296 621 627 631	20		0074880030327
-Trader Joe's Thai Style Yellow Curry Flavored Potato Chips	536	7.1	53.6	32.1	3.6	3.6	3.6	643	4	300 330 392	28		00831659
+S&b, golden curry, sauce mix	488	6.1	50.8	28.9	11.7	4.3	15.2	4300	4	296 621 627 631	20		0074880030327	package:250
+Trader Joe's Thai Style Yellow Curry Flavored Potato Chips	536	7.1	53.6	32.1	3.6	3.6	3.6	643	4	300 330 392	28		00831659	chip:2.3
 Aldi Thai Red Curry Paste	173	1.8	9.7	13.8	5.1		1		4	330 415			4061462488528
 Betapac Curry powder	0	0	0	0	0	0	0	0	1				0635184201105
-Kitchen of India Chick peas curry	161	3.5	16.8	8.8	3.2	4.6	1.1	453	3		125		0841905010813
-Starkist Bold lightly seasoned premium tuna red curry with coconut, red curry	122	17.6	5.4	2.7	4	0.7	2	459	4	160c 407 412 415	74		0080000518729
-Thai Agri Public Aroy-D, Green Curry Soup, Medium	155	1	4.5	14.5	2.5	2	2.2	650	3		200		0016229008611
+Kitchen of India Chick peas curry	161	3.5	16.8	8.8	3.2	4.6	1.1	453	3		125		0841905010813	cup:250
+Starkist Bold lightly seasoned premium tuna red curry with coconut, red curry	122	17.6	5.4	2.7	4	0.7	2	459	4	160c 407 412 415	74		0080000518729	pouch:74
+Thai Agri Public Aroy-D, Green Curry Soup, Medium	155	1	4.5	14.5	2.5	2	2.2	650	3		200		0016229008611	cup:200
 REWE Curry Dressing	249	0.9	9.8	22.8	8.6		2.5	600	-		30	1	4388860418101
-House America Creamy Coconut Curry	63	1.4	7	3.2	2.5	2.1	2.5	169	4		284		0076371043014
+House America Creamy Coconut Curry	63	1.4	7	3.2	2.5	2.1	2.5	169	4		284		0076371043014	tray:284
 Food Earth Organic Indian Split Lentil Curry With Steamed Rice	108	3.7	22	2		2	0.7	301			300		0810609020213
-Destination Sous Vide Seared Chicken Breast With Panang Curry	136	13.6	4.3	7.1	2.9	1.4	4.3	357	-		140		0705044029849
+Destination Sous Vide Seared Chicken Breast With Panang Curry	136	13.6	4.3	7.1	2.9	1.4	4.3	357	-		140		0705044029849	oz chicken:46.7
 Maesri Green curry paste	62	0	12.5	0	6.2		0	2875	-				8850539610438
-Real Indian Creamy Coconut Korma Curry Sauce	214	5.7	22.9	11.4	7.1	5.7	5.7	686	-		70		0199874909004
+Real Indian Creamy Coconut Korma Curry Sauce	214	5.7	22.9	11.4	7.1	5.7	5.7	686	-		70		0199874909004	cup:280
 Trader Joe's Red Curry Thai Noodles	145	3.9	15.8	3.3	3	2.4	2.1	179	-				00627450
 wagamama curry sauce I serves 2-3 katsu	90	0.8	9	5.4	5	5	2.3	393	4		170		5039303007596
 Ben's Original Malaysian coconut curry	123	4.3	12.7	5.7	3.8	4	3.7	219	-		142		4002359040610
-H&B 10 Plant Tikka Masala Curry Sauce	59	1.6	8.1	1.7	4.9	2.6	1.3		-		340		5059604697951
+H&B 10 Plant Tikka Masala Curry Sauce	59	1.6	8.1	1.7	4.9	2.6	1.3		-		340		5059604697951	jar:340
 Marks & Spencer Kerala coconut curry sauce	78	1.1	6.7	4.7	2.6	2	1.4	220	-				29308781
 Morrisons Mackerel Fillets in Curry Sauce	237	13.2	3.5	18.8	2.4	0.5	3.5	304	-		62		5010525200385
 Trader Joe's Korma Fish Curry	134	8.1	13.4	5.3	1.4	0.7	1.4	268	-				00548427
-Frive Lamb Mince Keema Curry	115	9	11.1	3.8	1.1	1.5	2.2	208	-		398		0723762999121
+Frive Lamb Mince Keema Curry	115	9	11.1	3.8	1.1	1.5	2.2	208	-		398		0723762999121	meal:398
 Campbell's Yellow Curry Sauce	100	1.7	11.7	5				667	-		60	1	0051000295071
 Maya Kaimal Korma Vegetable Curry	104	1.7	12.2	5.2	2.6	1.7	2.2	278	-		115		0853325005614
 Spicy Curry Soup	73	1.2	7.3	4.5	3.3	0.8	4.1	359	-				0850019919004
@@ -200,14 +200,14 @@ Tesco Finest Crinkle cut katsu curry	500	4.8	56.8	27.2	1.6	4	2		4	160c 330	25		5
 Patak's Mild Curry Spice Paste	262	3.9	5.6	22.3	0.7		1.6	1920	3	260 330			5011308001601
 Sharwood Balti Curry Kit	108	2.1	5.5	7.5	3.5	4.9	1.9	324	4				5000354926723
 Aldi Korma curry paste	168	2.2	8.6	13.1	6.3	3.3	1.9		4		100		4061462479724
-Charlie Bingham's butter chicken curry & pilau rice	165	6.9	15.4	8.2	2	1.2	3.9	320	4	160c	406		5033665214364
+Charlie Bingham's butter chicken curry & pilau rice	165	6.9	15.4	8.2	2	1.2	3.9	320	4	160c	406		5033665214364	pack:812
 Marks & Spencer Cauli-panang curry	99	3.2	10.9	4.3	3.1	2.1	1.2	110	4	440	340		29215379
-The Spice Tailor Tikka Masala Curry Paste	277	4	16	19.7	7.7	10	2.3	1587	3		30		5000354926815
+The Spice Tailor Tikka Masala Curry Paste	277	4	16	19.7	7.7	10	2.3	1587	3		30		5000354926815	pack:120
 Deluxe Curried chickpea, red pepper and spinach pie	228	4.1	26.5	10.9	10.4		4.8	325	4	160c 170	250		4056489651062
 Aldi Naked Chicken Katsu Curry with Brown Rice	116	7	15.1	2.6	2.2	1.8	0.7	0	4	202	357		4061463347497
 Green & Black's Dark Chocolate Hazelnut & Currant	540	7.7	42	36	38	8.1	17	40	4	322			7622210584670
 Heinz Lentil Curry	74	4.5	12.4	0.8	3.3		0.1	200	4				5000157141064
-Aldi Thai Green Curry	173	2	7.3	14	2		2	1387	-		15		4088600559421
+Aldi Thai Green Curry	173	2	7.3	14	2		2	1387	-		15		4088600559421	tbsp:15
 Sweet potato katsu curry	80	4.6	10	1	0.5	6.1	0.7	148	-				5060430292340
 Real Thai Curry Paste	146	4.8	9	9	7.8	11.2	7.8	6160	3				8858135012052
 Aldi Medium curry powder	300	12	26.3	10.5	1.9	26.2	0.9	4916	4		4		4088600132068
@@ -216,14 +216,14 @@ Gymkhana Goan Curry	250	2.6	11.4	21.9	3.7	1.5	14	511	3			1	5065015354017
 The Spice Tailor Thai massaman curry	136	2.2	5.8	11.4	2.8	2.6	10	389	3		138		5052675000996
 Charlie Bigham's Thai Green Chicken Curry & Fragrant Rice	143	6.6	14.7	6.2	0.3	1	3.8	201	3		403		5033665214609
 Heinz Curried butternut squash soup	28	0.7	4.2	1.1	2	0.4	0.1	197	4		400		5000157156327
-Blue dragon Thai green curry	385	5.5	26	27	14	7.8	24	1810	3	306	50		5010338304072
+Blue dragon Thai green curry	385	5.5	26	27	14	7.8	24	1810	3	306	50		5010338304072	pot:50
 Bluetooth Diamond Almond Thai Green Curry	192	2.4	7.5	16.7	3.1	2.7	15.1	375	4	306 466	126		5010338303983
 Lidl Thai Red Curry	130	1.1	9.2	9.6	4.6	1.1	0.7	1720	4	160c 260 270			4056489896036
 Maggi 3 Minute Instant Curry Flavour Noodles	88	1.9	12.2	3.4	0.4	0.5	0.2	160	4	150 330 452 501 621 627 631	59		7613035062771
-Marks & Spencer Naked Chicken Katsu Curry	101	10.9	2.7	4.7	0.3	1.8	1.4	474	4	440	380		00324625
+Marks & Spencer Naked Chicken Katsu Curry	101	10.9	2.7	4.7	0.3	1.8	1.4	474	4	440	380		00324625	pack:380
 Valcom GREEN curry paste	152	1.8	5.3	12.6	3.1	3	1.4	2550	4		27		9310432180692
 Dunns river mild curry powder 100g	370	15	25	20	3	19	15	4040	4	433			5012389670045
-Iesso Tesco Green Curry Paste A Taste Of Thailand	79	1.1	9.8	3.6	4.4	1.7	0.3	441	1		45		5059697760440
+Iesso Tesco Green Curry Paste A Taste Of Thailand	79	1.1	9.8	3.6	4.4	1.7	0.3	441	1		45		5059697760440	jar:180
 Lidl Thai Green Curry Paste	132	1.9	17	6	12	1.3	0.4	865	3	270	100		4056489896043
 Myprotein Chip Shop Chicken Curry with Rice	100	8.8	11.1	2	2	2.8	0.7	275	4		550		5010482482213
 Sharwoods O Sharwood's CHEF'S SPECIAL TIKKA MASALA CURRY KIT	109	2.6	6.3	7.3	2.4	3.8	5.1	429			100		5000354926754
@@ -232,63 +232,63 @@ Aldi Thai Green Curry Paste	122	1.3	10	8.4	4.9	0.7	0.7	1	4	140	45		4061462488566
 Leon Katsu Curry Beans	110	4.8	11.4	4.1	1.7	3.8	1.7	1010	-		250		5060699971246
 Hot & spicy katsu curry pour over	177	1.6	17.6	10.7	10.5		0.6	744	-				5032457715379
 ChipbShop Curry Shop Flavour Crisps - McCoy's	528	6.8	56	31.2	2.4	4	2.8		-		25		5000237203491
-Batchelors Super Noodles, Curry Flavour	156	3.2	18.6	7.4	0.5	1.2	3.5	160	4	310 320 330 508 621 635	290		5000354914409
-Tesco Skinless and boneless mackerel fillets in a katsu curry sauce	217	14.4	4	15.9	2.7	0	3.3	635	3	260	63		5057753905989
+Batchelors Super Noodles, Curry Flavour	156	3.2	18.6	7.4	0.5	1.2	3.5	160	4	310 320 330 508 621 635	290		5000354914409	pack:290
+Tesco Skinless and boneless mackerel fillets in a katsu curry sauce	217	14.4	4	15.9	2.7	0	3.3	635	3	260	63		5057753905989	can:126
 Aldi Thai green curry mix	136	7.4	15.3	4.5	1.7	1.8	1.8	228	4		100		4088600494524
 Hearty Curry Flavour Instant Noodles	165	3.1	20.3	7.5	0.2	1.7	3.6	120	4	330			5059697695803
-Cook Butter Chicken Curry	129	12	6	5.9	4.9	1.9	3.2	284	3	224	310		5056517313848
-Kallo Thai Curry Lentil And Peas Veggie Cakes	421	24	50	13	4	11	1.4	472	4	341	10		5013665117193
+Cook Butter Chicken Curry	129	12	6	5.9	4.9	1.9	3.2	284	3	224	310		5056517313848	pack:310
+Kallo Thai Curry Lentil And Peas Veggie Cakes	421	24	50	13	4	11	1.4	472	4	341	10		5013665117193	veggie cake:9.5
 Pure Power Massaman chicken curry	112	9.8	10.9	3.1	1.2	1	2	300	3		400		5391533130056
 Spice Magic Jalfrezi curry sauce and spice	111	1.8	11	6.5	4.2	2.1	1.2	600	4	260			5055159504560
 The Spice Tailor Japanese Katsu Curry	104	1.7	13.1	4.9	6.1	0.5	0.9	732	3		100		5000354927249
 The Spice Tailor Malaysian Laksa Curry	149	1.9	3.3	14	3	1.3	11.1	680	3		138		5052675000965
 Patak's Curry Sauce	55	1.2	6.7	2.2	3.7	1.3	0.2	232	4	330	112		5011308505130
 Ward McKenzie Pty Clive of India Authentic Curry Powder	54	6.7	3.8	0.9	1.7	2		127	3				9310061061225
-Sharwood's Chinese Curry	50	0.9	7.6	1.5	3.7	1.3	0.2	333	4	270	105		5000354200861
+Sharwood's Chinese Curry	50	0.9	7.6	1.5	3.7	1.3	0.2	333	4	270	105		5000354200861	jar portion:420
 EVERYDAY Essentials Curry Sauce	61	0.6	7.6	2.9	2.9	0.8	1.4	1	4		110		4088600573595
 Maggi Hot Mealz Spicy Curry	74	1.9	9.9	2.8	0.5	0.7	1.4	1164		500	536		9556001322128
 Sainsbury's Fragrant Tikka Curry Paste	80	2.5	8.6	2.7	3.9		0.4	396	4	160c 330			00278140
 Sainsbury's Sweet potato katsu curry	146	2.2	21.7	5.2	5.3	2	1.1	76	4				00486323
-The Gym Kitchen Original Curry High Protein	119	9.5	8.8	4.9	1	1	2.2	224	4	160c 330 635	240		5060084349469
+The Gym Kitchen Original Curry High Protein	119	9.5	8.8	4.9	1	1	2.2	224	4	160c 330 635	240		5060084349469	pot:240
 Proper Katsu Curry Flavour Chickpea Chips	485	8.5	63.5	23	2	4.5	2	340	4	160c 330	20		5060283762960
-SPECIALLY SELECTED Thai Red Curry Paste Made in Co	229	1.6	5.1	21.3	2.7	5.1	2.6	1345			15		4088600559438
+SPECIALLY SELECTED Thai Red Curry Paste Made in Co	229	1.6	5.1	21.3	2.7	5.1	2.6	1345			15		4088600559438	tbsp:15
 Bisto Chip Shop Curry Sauce	431	3.2	59.6	18.4	24.1	6.9	12.3	2321	-		9		5000354929953
-Chef Select Thai Curry Style With chicken And Veg	124	7	14.3	3.7	1.9	2.7	1.6	300	-		300		4335619179677
+Chef Select Thai Curry Style With chicken And Veg	124	7	14.3	3.7	1.9	2.7	1.6	300	-		300		4335619179677	gper serving:3
 Hello fresh curry	212	11.3	18.2	11.2	3.3	0.6	4.8	530	3		461		0268388002102
-Tuk In Curry In A Naan Butter Chicken	199	11.4	21.4	7.1	4.5	1.9	3.5	378	-		180		5060460300961
+Tuk In Curry In A Naan Butter Chicken	199	11.4	21.4	7.1	4.5	1.9	3.5	378	-		180		5060460300961	container:180
 My Way Hummus con dátiles jengibre y curry	231	4.5	13	18	5.8	2.6	1.6		-		190		2024060123620
-Pot Noodle Original Curry	461	8.8	64.4	17.8	6.4	2.3	1.9	612	-		90		8720182693402
+Pot Noodle Original Curry	461	8.8	64.4	17.8	6.4	2.3	1.9	612	-		90		8720182693402	pot:90
 La Cocina Hummus coco chutney de mango y curry	284	7	17	20	4.4		2.3		-		100		2034000023156
 Pollen + Grace Thai Green Vegetable Curry	110	1.6	14	4.7	0.5	2.5	3.6		-		100		5060470841683
 House Foods Sauce Mix Java Curry, Med.Hot	524	9.5	38.1	38.1	9.5	4.8	21.4	4381	4	260 270 322 330 621 627	21		0077377002166
-Maesri Phrik Khing Curry Paste	125	2.5	25	0	20	2.5	0	2850	3		20		8850539240390
+Maesri Phrik Khing Curry Paste	125	2.5	25	0	20	2.5	0	2850	3		20		8850539240390	tsp:5.7
 Tesco Mixed Vegetable Curry	73	1.7	9.3	2.9	3.3	1.4	0.3	224	4	160a			5059697729553
 Aachi Chicken Curry Masala	51	1.9	7.3	1.6	0.1	3.6	0.2	298	3		6		8906021120487
 Ayam Thai Green Curry Paste	194	2.1	25.3	8.3	22.5	5.1	1.3	2209	3		100		9556041608480
 Bull Head Curry pasta	685	5	20	65	5	5	5	2290	4	621	10		4711258613015
 Koka The Original Curry Flavour	425	10.4	59.6	19.5	3.2	2.7	9.1	1481	4	621	85		8888056603961
 Maesri Red Curry Paste	100	2.5	20	0	10	5	0	2650	3		20		8850539240352
-Vitasia Thai Style Green Curry Paste	197	1.8	11.8	15.5	5.7		1.3	4024	3		7		4056489329695
+Vitasia Thai Style Green Curry Paste	197	1.8	11.8	15.5	5.7		1.3	4024	3		7		4056489329695	tsp:7
 Ayam Curry Paste For Beef Rendang, Medium	196	2.2	19.6	13	8.7	4.3	5.4	1635	3		15		9556041612609
 Ayam Thai Red Curry Paste	200	6.2	26.2	8.8	21.9		6.2	2431	3		16		9556041608473
-Bowl & Basket Pindi Chana Curry	105	2.8	11.9	4.9	3.5	2.1	0.7	462	3		143		0041190078820
+Bowl & Basket Pindi Chana Curry	105	2.8	11.9	4.9	3.5	2.1	0.7	462	3		143		0041190078820	pouch:286
 Burman's Butter chicken curry sauce	90	1.4	11.4	4.3	7.1	1.4	1.4	300	4	160c 260 270	70		4099100079173
 Fairtrade Original Thailändisches Grünes Curry	190	2	21	11	3	5.4	2	2680	3				8711741356036
 House Foods Vermont Curry	535	6.6	39.4	39.6	35.7	5.3	14.9	4600	4	1400 150c 160c 322 330 471 621 631			0077377048560
 Lobo Curry Paste, gelb	308	4.9	18	22	6.2	5.7	15	4280	3				8850030116125
 Mcdonnells The Original Curry Sauce	89	1.5	12	3.7	5.2		1.6	680	4	330 551 621	15		5098732012373
 Ocean's Thai Green Curry Pink Salmon	100	13.3	3.3	3.9	1.1	1.1	1.7	322	4	415	90		0065302600167
-Performance Kitchen Great Karma Coconut Curry Power Bowl	106	3.5	15.2	4.2	0.4	4.2	1.6	120	4	415	283		0840423101751
-S&B Tasty Curry Mix Hot	500	5	50	30	10	5	17.5	4000	4	1400 150c 296 621 631	20		0074880057393
-TESCO CHICKEN CURRY MILDLY SPICED & AROMATIC Succu	102	11.2	3.7	4.2	2.6	1.9	0.6	265	4	160c	196		5057753905750
+Performance Kitchen Great Karma Coconut Curry Power Bowl	106	3.5	15.2	4.2	0.4	4.2	1.6	120	4	415	283		0840423101751	bowl:283
+S&B Tasty Curry Mix Hot	500	5	50	30	10	5	17.5	4000	4	1400 150c 296 621 631	20		0074880057393	pack:200
+TESCO CHICKEN CURRY MILDLY SPICED & AROMATIC Succu	102	11.2	3.7	4.2	2.6	1.9	0.6	265	4	160c	196		5057753905750	can:392
 Trader Joe's Tikka Masala Curry Sauce	144	4.8	8.8	11.2	4	1.6	1.6	320	4	160c	125		00730624
 Uncle ben's Medium curry sauce	88	0.8	10.2	4.5	5.4	1.8	1.9	320	3		100		4002359001758
 Born Curry Sauce	137	0.9	31.2	0.5	27.2	1.5	0.1	1280	4	415		1	4400191054589
 Kanokwan Products Red Curry Paste	77	5	8.8	2.4	0	10	1.9	4588	3		50		8858744800064
 Sainbury's Rendang Curry	117	1.5	14.5	4.8	10	5.3	1.2	320	4	160c 330			00305761
-Sweet Earth Natural Foods Curry Tiger	118	7.1	16.1	2.8	5.1	3.5	1.4	255	4	412	255		0016741000049
-Asian Fusion Green Curry Rice Noodle Soup	255	4.4	52.2	5.6	7.8	4.4	3.3	1644	4	270 415	98		4099100273816
-Morrisons Curry sauce	64	0.9	8.9	2.5	3.3	0.7	1.1	246	4	270	110		5010251424840
+Sweet Earth Natural Foods Curry Tiger	118	7.1	16.1	2.8	5.1	3.5	1.4	255	4	412	255		0016741000049	package:255
+Asian Fusion Green Curry Rice Noodle Soup	255	4.4	52.2	5.6	7.8	4.4	3.3	1644	4	270 415	98		4099100273816	bowl:98
+Morrisons Curry sauce	64	0.9	8.9	2.5	3.3	0.7	1.1	246	4	270	110		5010251424840	jar:440
 Saffron Road Coconut curry chicken with basmati rice	145	6	18.7	5.3	2.5	0.4	3.2	247	3		283		0850029953067
 Sainsbury's Thai Inspired Green Curry	147	0.7	14.2	8.9	8	2.7	0.1	411	4	141 330	45		00503617
 Agua Organic Curry With Lentils And Shiitake Mushrooms	99	3.2	12.4	4.2	3.9	2.5	3.9	311	3		283		0850019919134
@@ -296,131 +296,131 @@ Ajinomoto Oyakata Japanese Curry	219	4.8	28	9.5	2.4		4.7	640	4	330 500 621 635	1
 Albert menes BIO Pâte de Curry au Gingembre	252	3.1	14	20	1.4	3.3	2.1	2240	3				3162900032516
 Bettergoods Curry Chicken and Lentil Bowl	97	10	7.8	2.6	1.1	1.9	0.6	268	3		269		0194346528363
 Bilash Tikka Masala Curry Paste	143	2.8	6.6	10.7	4.6	4.9	0.9	1012	4	160c	46		4061462479687
-Co-op Curry	105	2	16.8	3	2.4	1.4	1.2	111	4	440	370		5000128793568
+Co-op Curry	105	2	16.8	3	2.4	1.4	1.2	111	4	440	370		5000128793568	pack:370
 Curry Chicken Salad Wrap	266	10.1	28.7	12.7	5.9	1.7	3	380	4	102 133 202 211 223 282 297 330 341 410 412 414 466 471 500 521 541			0766375012801
 Heyday Canning Saucy Coconut Curry Chickpeas	177	5.5	19.5	7	3.9	3.9	6.2	305	4	270	128		0850043369028
-Hope Organic Thai Coconut Curry Hummus	161	3.6	14.3	8.9	3.6	3.6	1.8	446	3	330	28		0856500004037
-Hungryroot Green Curry Chicken with Jasmine Rice	139	1.6	14.7	7.4	0	2.6	1.6	363	4	415	190		0810062521555
+Hope Organic Thai Coconut Curry Hummus	161	3.6	14.3	8.9	3.6	3.6	1.8	446	3	330	28		0856500004037	tbsp:14
+Hungryroot Green Curry Chicken with Jasmine Rice	139	1.6	14.7	7.4	0	2.6	1.6	363	4	415	190		0810062521555	cup:190
 Inproba Thai Curry	94	1.5	10	4.2	4.4		0.5	3800	4	260 330			8710518733551
 Lidl Thai red curry paste	88	1.1	8.2	5.1	3.9	3.3	0.4	1132	4	160c 330 415			20015916
 Mama Instant Noodles Yellow Curry Flavor	444	4.4	60	21.1	2.2	1.1	10	2373	4	150a 451 466 500 501 621 635	90		0052066007950
-Patagonia Sardines In Coconut Curry	117	10.8	3.3	7.5	0.8	0.8	3.8	350	3		120		0810981022294
+Patagonia Sardines In Coconut Curry	117	10.8	3.3	7.5	0.8	0.8	3.8	350	3		120		0810981022294	can:120
 Patak's Madras Spicy & Tangy Curry Kit	120	2	7.7	8	3.4	4.3	0.6	720	4	270 330			5011308900317
 Patak's Old Deli Style Butter Chicken Curry Kit	127	2	11	7.5	6.3	2.3	1.7	560	4	100 160c 270			5011308701518
 Private Selection Thai style chicken, coconut, curry soup	141	7.5	8.2	8.5	2.8	0.2	5.6	233	4	202 211 223 260 270 330 407 414 415	425		0011110665119
-Simply balanced Mild simmer sauce for butter chicken curry, mild	112	2.4	12	6.4	8	2.4	4	424	4	330 412	125		0085239008461
-Soul Kitchen Curried Sweet Potato & Pumpkin Soup	30	0.8	6	0.4	1.8	1.4	0.3	146	4		270		5070000565125
-Sukhi's Call flower curry and lintels with naan bread and turmeric rice	180	5.1	28.2	5.1	2.7	2.4	2	271	4	160c 330 415	255		0767226033129
+Simply balanced Mild simmer sauce for butter chicken curry, mild	112	2.4	12	6.4	8	2.4	4	424	4	330 412	125		0085239008461	cup:250
+Soul Kitchen Curried Sweet Potato & Pumpkin Soup	30	0.8	6	0.4	1.8	1.4	0.3	146	4		270		5070000565125	pack:270
+Sukhi's Call flower curry and lintels with naan bread and turmeric rice	180	5.1	28.2	5.1	2.7	2.4	2	271	4	160c 330 415	255		0767226033129	tray:255
 Tasty Bite Organic Split Pea Turmeric Curry	84	4.2	11.2	2.4	0.7	2.8	0.3	315	3		143		0782733000075
-Tasty bite Organic coconut, chickpea and turmeric curry	114	4.3	12.9	5	4.3	2.9	2.9	307	4	100	140		0782733020936
+Tasty bite Organic coconut, chickpea and turmeric curry	114	4.3	12.9	5	4.3	2.9	2.9	307	4	100	140		0782733020936	cup:209.9
 Trader Joe's Thai Green Curry with tofu sheets, vegetables and Jasmine Rice	147	4.4	20.6	5.9	1.9	2.2	3.4	212	4		320		00707893
 Trader Joe's Thai Style Red Curry Sauce	150	0	13.3	11.7	8.3	1.7	2.5	1267	4	330 415	60		00574747
-Yumbini Curried Turmeric Instant Lentils and Rice	398	15.3	66.3	8.2	1	7.1	0.8	490	3	330	98		0850035170014
+Yumbini Curried Turmeric Instant Lentils and Rice	398	15.3	66.3	8.2	1	7.1	0.8	490	3	330	98		0850035170014	pouch:98
 All natural fine black currant fruit spread	225	0	55	0	55			0	3		20		0011368002346
 Chef Select GROENE CURRY met kip en rijst	35	1.2	5.1	1	0.4	0.3	0.5	48	4	415	500		4056489976042
-Continental Chicken Curry Flavoured Pasta & Sauce	364	12.1	72	1.9	2.8	3.3	0.3	883	4	451 452 508 621 635	36		9300830098361
-Doctor In The Kitchen Flackers Organic Flax Seed Crackers - Cinnamon & Currants	140	5	14	8	5	8	0.5	5	3		100		0893615002046
-Grace Jamaican Style Curry Powder	33	0	8.3	0	0		0	1250	3		1		0055270091012
+Continental Chicken Curry Flavoured Pasta & Sauce	364	12.1	72	1.9	2.8	3.3	0.3	883	4	451 452 508 621 635	36		9300830098361	as prepared:36.2
+Doctor In The Kitchen Flackers Organic Flax Seed Crackers - Cinnamon & Currants	140	5	14	8	5	8	0.5	5	3		100		0893615002046	piece:12.5
+Grace Jamaican Style Curry Powder	33	0	8.3	0	0		0	1250	3		1		0055270091012	tsp:2
 HappyBABY Sweet Potato & Coconut Curry	71	1.8	13.3	1.3	4.4	2.7	0.9		1				0819573016925
 Hela Curry Ketchup extra scharf	135	0.8	30.2	0.4	28.9		0.2	8400	4	325 330 412 621		1	4027400070453
 Mcdonnells Original curry sauce	109	1.8	13.2	4.1	7.7		1.8	880	4	330 621	100	1	5098732001490
-Patak's Hot vindaloo curry spice paste	267	6.7	20	23.3	0	13.3	0	1500	3	260 330	15		0069276032108
+Patak's Hot vindaloo curry spice paste	267	6.7	20	23.3	0	13.3	0	1500	3	260 330	15		0069276032108	tbsp:15
 Patak's Pataks butter chicken curry sauce kit	159	1.6	12.7	11.1	6.3	3.2	1.6	492	4	160c 260 270 330	63		0069276100272
-S&B Golden Curry Sauce with Vegetables	104	1.7	13.5	4.8	2.2	2.6	3	470	4	1442 150a 509	230		0074880040616
-Saffron Road Coconut Curry Chicken	141	9.2	16.3	4.6	2.1	0.7	2.5	237	2		283		0850446008739
-Thai Agri Public Red curry soup	130	1.5	8	10	4	4.5	1.5	600	3		200		0016229008628
-Whole Foods Market Organic Vindaloo Curry	58	0	11.7	0	6.7	0	0	383	3		60		0099482484255
+S&B Golden Curry Sauce with Vegetables	104	1.7	13.5	4.8	2.2	2.6	3	470	4	1442 150a 509	230		0074880040616	package:230
+Saffron Road Coconut Curry Chicken	141	9.2	16.3	4.6	2.1	0.7	2.5	237	2		283		0850446008739	package:283
+Thai Agri Public Red curry soup	130	1.5	8	10	4	4.5	1.5	600	3		200		0016229008628	cup:200
+Whole Foods Market Organic Vindaloo Curry	58	0	11.7	0	6.7	0	0	383	3		60		0099482484255	cup:240
 Buss Currywurst-Topf	118	4.3	14.2	4.5	8	1.5	1.5	520	4	250 412			4003082008670
 Campbell's Skillet thai curry chicken	117	1.7	13.3	5.8	10	1.7	1.7	700	4	100 322	60	1	0051000219169
-House Foods Curry Sauce with Vegetables	90	2.4	10	5.7	4.3	1	2.9	552	4	150c	200		0077377445864
-Kitchens of India, Paste For Chicken Curry, Concentrate For Sauce,	400	8	20	32	12	8	4	3440	3		25		0841905020614
-Kitchens of india, dal bukhara black gram lentils curry	116	4.2	10.5	6.3	1.1	4.6	4.6	491			125		0841905010110
-M&S Food Katsu Curry Stir Fry Sauce	94	1.6	7.1	5.8	6.2	3.4	2.3	752	3		75		29385836
+House Foods Curry Sauce with Vegetables	90	2.4	10	5.7	4.3	1	2.9	552	4	150c	200		0077377445864	pouch:200
+Kitchens of India, Paste For Chicken Curry, Concentrate For Sauce,	400	8	20	32	12	8	4	3440	3		25		0841905020614	package:100
+Kitchens of india, dal bukhara black gram lentils curry	116	4.2	10.5	6.3	1.1	4.6	4.6	491			125		0841905010110	cup:250
+M&S Food Katsu Curry Stir Fry Sauce	94	1.6	7.1	5.8	6.2	3.4	2.3	752	3		75		29385836	pack:150
 Morton & Bassett Spices Curry	0	0	0	0				0	1		1		0016291441217
-Tasty Bite Medium thai ginger curry vegetables simmered in coconut milk, ginger	86	1.4	11.4	5	3.6	1.4	2.1	330	3		140		0782733010043
+Tasty Bite Medium thai ginger curry vegetables simmered in coconut milk, ginger	86	1.4	11.4	5	3.6	1.4	2.1	330	3		140		0782733010043	cup:210
 Tesco Thai Green Chicken Curry With Jasmine Rice	120	6.8	13.7	2.9	1.6	0.5	1.4	152	3		400		5059697710506
 Tesco finest Thai Green Chicken Curry With Coconut Jasmine Rice	147	7.8	18.5	4.2	1.7	0.5	2.1	224	3		400		5059697704901
 Aldi Herring Fillets (curry pineapple sauce)	210	10	6	16	5		2	440	4	401 410 412			4099100038095
-Blue Dragon Thai Red Curry 253 G	161	2	3.4	15	3	2.4	12	366	4	160c 306 466	253		5010338303990
-Bombay Chef Fiery Chicken Curry with Turmeric Rice	119	7.4	12.3	4.9	1.1	1.4	0.5	232	4	330 440	285		0818745002940
-Bramwells Noodle Bowl Curry	87	1.8	11.9	3.4	0.8	0.8	1.6	254	4	100 412 500 621 635	435		4061464935242
+Blue Dragon Thai Red Curry 253 G	161	2	3.4	15	3	2.4	12	366	4	160c 306 466	253		5010338303990	pack:253
+Bombay Chef Fiery Chicken Curry with Turmeric Rice	119	7.4	12.3	4.9	1.1	1.4	0.5	232	4	330 440	285		0818745002940	tray:285
+Bramwells Noodle Bowl Curry	87	1.8	11.9	3.4	0.8	0.8	1.6	254	4	100 412 500 621 635	435		4061464935242	per bowl:435
 Chef's Choice Manufacturer Chef's Choice, Green Curry Paste, Mild	150	0	30	0	0	10	0	6299	3		10		0093856997266
 Chinese style curry	78	1.1	8.3	4.2	3.5	1.4	2	284	4	270			4088600414652
 Cook Food Red Thai Duck Curry	182	11.3	11.5	9.7	10		4.8	224	-				5056517305713
 Counter Culture Against The Current Kombucha	14	0	3.6	0	3.5		0	4			100	1	0769503848020
 Good & Gather Thai-Style Curry Noodle Stir-Fry Sauce	117	0	10	8.3	3.3		1.7	933	4	160c 270 330 407 412	30	1	0085239513477
-Huel Hot & Savory Meal (Spicy Indian Curry)	367	22.9	57.8	6.4	4.6	7.3	1.8	486	4	161b	109		5060925293555
+Huel Hot & Savory Meal (Spicy Indian Curry)	367	22.9	57.8	6.4	4.6	7.3	1.8	486	4	161b	109		5060925293555	pouch:109
 Huel Yellow Coconut Curry	374	23.4	57.9	6.5	4.7	6.5	1.9	458	4	100 161b 330 414	107		5060925293579
-Inspired Cuisine Thai Green Curry	110	8.1	10.4	3.5	1.1	2	2.6	215	4		350		4088600568065
+Inspired Cuisine Thai Green Curry	110	8.1	10.4	3.5	1.1	2	2.6	215	4		350		4088600568065	pack:350
 M&S Food Butter Chicken Curry Sauce	73	1.3	5.7	4.8	2.6	1							29471263
 Marks & Spencer Thai Red Curry Paste	128	1.3	11.3	8.3	7.4	1.5	1.8	820					29214433
-Maya Kaimal Madras curry indian simmer sauce	107	1.8	7.1	8.9	3.6	1.8	3.6	446	3		56		0891756000174
+Maya Kaimal Madras curry indian simmer sauce	107	1.8	7.1	8.9	3.6	1.8	3.6	446	3		56		0891756000174	cup:224
 Maya Kaimal Madras potato curry	104	2.6	13.9	5.2	1.7	1.7	1.7	235			115		0810166383929
 Mingle Japanese Curry	328	12	40	9.3	8	22.7	0.7	1973	3		8		9350465005012
 Morrisons Medium curry powder	307	12.2	28.1	9.8	2.7	28.9	0.7	2932	-				5010251607328
-Snapdragon Thai Coconut Curry Noodle	408	7.2	51.2	20.8	3.2	5.6		1096	4	101 160a 160c 202 211 306 330 340 412 415 452 471 500 502 621 627 631	125		0815055010825
+Snapdragon Thai Coconut Curry Noodle	408	7.2	51.2	20.8	3.2	5.6		1096	4	101 160a 160c 202 211 306 330 340 412 415 452 471 500 502 621 627 631	125		0815055010825	bowl:125
 Specially Selected Curried Sweet Potato & Coconut Soup	56	1.3	6.5	2.4	1	1.4	2	198	3		100		4061459338386
 Tesco Katsu curry chicken	141	9	5.6	9	2	1	0.5	415	3				5057753919870
 The Spice Tailor Southern Pepper Curry	145	2.3	7.9	11	4.1	3.5	1.1	480	3				5052675070203
 Waitrose Green Thai Style Curry	137	4.1	16.5	5.8	3.3	1.3	2.5	300	4				5000169613771
 Asia Green Garden Curry-Sauce	169	0.5	12	13	9.3		1	880	-			1	4061458219853
 Authentic Asia Thai Red Curry Woth Jasmine Rice	140	5.1	18	5.1	1.7	0.9	4	243	4		350		0628451143192
-Brooklyn delhi golden coconut curry mild turmeric	140	1.8	8.8	10.5	1.8	3.5	5.3	404	3		57		0854349008063
-Cafe Spice Chicken Curry with Basmati Lemon Rice	137	7.9	17.6	4	1.3	1.3	0.7	264	4	330	227		0825120004031
-Cup Noodle Curry	450	10	61.2	18.8	5	3.8	8.8	1725	4	150c 319 330 363 401 415 452 501 627 631	80		0070662402023
-Grace Caribbean Curry, Scotch Bonnet Hot Pepper Sauce	100	0	20	0	0		0	800	4	202 223	5		0055270851753
-H-E-B Heb cooking sauce panang curry	176	1.2	12.9	12.9	5.9	1.2	9.4	553	4	412	85		0041220324989
-Hero-Group Black currant fruit spread	250	0	60	0	50	1	0	0	4	330 440	20		0804066020084
-Hodo Organic thai curry nuggets	176	14.5	12.5	7.1	3.5	7.1	0.6	435	3		255		0853404002695
-House, curry sauce with vegetables	100	1.9	10	5.7	4.3	1	2.4	552	4	150c 621 631	210		0077377445994
+Brooklyn delhi golden coconut curry mild turmeric	140	1.8	8.8	10.5	1.8	3.5	5.3	404	3		57		0854349008063	cup:228
+Cafe Spice Chicken Curry with Basmati Lemon Rice	137	7.9	17.6	4	1.3	1.3	0.7	264	4	330	227		0825120004031	package:454
+Cup Noodle Curry	450	10	61.2	18.8	5	3.8	8.8	1725	4	150c 319 330 363 401 415 452 501 627 631	80		0070662402023	package:80
+Grace Caribbean Curry, Scotch Bonnet Hot Pepper Sauce	100	0	20	0	0		0	800	4	202 223	5		0055270851753	tsp:5
+H-E-B Heb cooking sauce panang curry	176	1.2	12.9	12.9	5.9	1.2	9.4	553	4	412	85		0041220324989	cup:255.3
+Hero-Group Black currant fruit spread	250	0	60	0	50	1	0	0	4	330 440	20		0804066020084	tbsp:20
+Hodo Organic thai curry nuggets	176	14.5	12.5	7.1	3.5	7.1	0.6	435	3		255		0853404002695	box:255
+House, curry sauce with vegetables	100	1.9	10	5.7	4.3	1	2.4	552	4	150c 621 631	210		0077377445994	package:210
 John West Mild Curry Tuna Salad - Gluten Free	107	8.4	11	2.7	5		0.3	360	-				5000171055903
-Madras curry simmer sauce	83	1.7	6.7	5.8	1.7	1.7	2.5	467	3		60		0099482484248
-Maesri Green curry soup	138	1.4	4.8	12.4	2.1	0.7	6.9	669	3		133	1	8850539250047
-Maesri Yellow sour curry paste	83	8.3	11.1	1.4	5.6	2.8	0	3583	4	621	36		8850539240475
-Maggi Instant noodles curry flavour	87	2	11.6	3.4	0.4	2.8	1.9	160	4		60		7613036127097
-Mekhala Organic green curry paste	100	6.7	20	0	6.7	6.7		1867			15		8885009960997
+Madras curry simmer sauce	83	1.7	6.7	5.8	1.7	1.7	2.5	467	3		60		0099482484248	cup:240
+Maesri Green curry soup	138	1.4	4.8	12.4	2.1	0.7	6.9	669	3		133	1	8850539250047	can:399.4
+Maesri Yellow sour curry paste	83	8.3	11.1	1.4	5.6	2.8	0	3583	4	621	36		8850539240475	tbsp:18
+Maggi Instant noodles curry flavour	87	2	11.6	3.4	0.4	2.8	1.9	160	4		60		7613036127097	pack:60
+Mekhala Organic green curry paste	100	6.7	20	0	6.7	6.7		1867			15		8885009960997	tbsp:15
 Mekhala Organic yellow curry paste	150	0	30	0	0	0	0	2900	3		10		8885009961017
 Naked Noodle Egg Noodles Singapore Curry	83	3.2	15.3	0.8	2		0.2	212	4	100 501			5050665022584
 NoBull Burger Madras Curry	158	9.6	27.2	2.2	2.6		0.4	219		330			0860001060447
-Patak's Mango Curry Simmer Sauce	93	0	12.5	2.3	9.4	0	0.8	391	3		64		0069276070353
-Serenity Kids Coconut Curry with Chicken	101	5.1	9.1	5.1	3	1	4.5	45	3		99		0850000411456
+Patak's Mango Curry Simmer Sauce	93	0	12.5	2.3	9.4	0	0.8	391	3		64		0069276070353	cup:256
+Serenity Kids Coconut Curry with Chicken	101	5.1	9.1	5.1	3	1	4.5	45	3		99		0850000411456	pouch:99
 Sukhi's Chicken coconut curry with naan bread & basmati rice	154	8	22.1	3.2	1.3	0.6	1.1	215	3		312		0767226037363
 Tesco Currants	328	2	75.8	0.8	69	4.2	0.4	4	3				5000119017154
-Thai Agri Public Aroy-D, Massaman Curry	267	2.3	5	25	5	6	19	440	3	330	100		0016229008635
-Theppadungporn Coconut Mae Ploy, Red Curry Paste	133	6	24	0	7.3	13.3		5673	3		15		8850367300013
-Top Ramen Thai Coconut Curry Chicken Flavor Ramen Noodle Soup	449	10.3	63.2	16.9	4.4	2.2	8.8	1963	-		136		0070662302026
+Thai Agri Public Aroy-D, Massaman Curry	267	2.3	5	25	5	6	19	440	3	330	100		0016229008635	cup:200
+Theppadungporn Coconut Mae Ploy, Red Curry Paste	133	6	24	0	7.3	13.3		5673	3		15		8850367300013	tbsp:15
+Top Ramen Thai Coconut Curry Chicken Flavor Ramen Noodle Soup	449	10.3	63.2	16.9	4.4	2.2	8.8	1963	-		136		0070662302026	package:136
 Asia Green Garden Rote Thai Curry Sauce	101	1.1	13	5	9.4				-				4061458185233
-Bettergoods Chicken Curry Empanadas	235	8.8	27.9	10.3	0	1.5	3.7	500	4	330 341 450 471 500	68		0194346207657
+Bettergoods Chicken Curry Empanadas	235	8.8	27.9	10.3	0	1.5	3.7	500	4	330 341 450 471 500	68		0194346207657	piece:34
 Mae Ploy Green Curry Paste	100	0	20	0	0	10	0	1016	3		10		8850367300020
-Natco Hot Madras Curry Powred	400	20	30	20	0	20	0	800	3		10		5013531212472
-Nr Instant Produce Por Kwan, Red Curry Soup	100	2.7	6.4	7.3	2.7	0.9	1.4	782	3		110		8850643058324
-Asian home gourmet, spice paste for indonesian rendang curry, hot	231	0	15.4	15.4	7.7	7.7	0	2846	3		13		0015205610206
-Companion, Curry Cha'I Pow Yii Braised Gluten (Seitan Tidbits)	236	10.6	3.5	20	3.5	2.4	3.5	686	4		85		0076277104130
-Curries By Nature Condensed vindaloo masala, hot	140	2.3	9.3	11.6	4.7	0	1.2	698	3	330	43		0863100000024
-Fresh finds, curry powder	0	0	0	0				1000	4	621	1		0411014701300
+Natco Hot Madras Curry Powred	400	20	30	20	0	20	0	800	3		10		5013531212472	tbsp:10
+Nr Instant Produce Por Kwan, Red Curry Soup	100	2.7	6.4	7.3	2.7	0.9	1.4	782	3		110		8850643058324	cup:220
+Asian home gourmet, spice paste for indonesian rendang curry, hot	231	0	15.4	15.4	7.7	7.7	0	2846	3		13		0015205610206	tbsp:13
+Companion, Curry Cha'I Pow Yii Braised Gluten (Seitan Tidbits)	236	10.6	3.5	20	3.5	2.4	3.5	686	4		85		0076277104130	can:255.3
+Curries By Nature Condensed vindaloo masala, hot	140	2.3	9.3	11.6	4.7	0	1.2	698	3	330	43		0863100000024	tbsp:14.3
+Fresh finds, curry powder	0	0	0	0				1000	4	621	1		0411014701300	tsp:2
 Gopals Gopal's, Nori Wrapped Energy Sticks Power Wraps, Curry	500	18.8	25	37.5	12.5	12.5	3.1	844	1		16		0802413000222
-House, curry sauce with vegetables, hot	95	1.9	9.5	5.7	4.3	1.4	2.4	571	4	150c 621	210		0077377446090
-Miracle Noodle Ready-To-Eat Meal Green Curry	57	0.7	7.9	2.5	3.6	2.1	0.4	221	3	270	140		0853237003838
-Mr. Kooks Chicken Curry	113	1.6	8.1	9.7	3.2	3.2	2.4	661	4	330 392 407 412 415 433 466	62		0805993001313
-Passage Foods Red thai curry simmer sauce, medium	159	1.6	17.5	9.5	12.7	3.2	7.1	746	4	160c 270 330 412 415	63		0879924000263
-Patak's Hot curry spice paste	267	6.7	20	23.3	0	6.7	0	1371	3	260 330	15		0069276032009
-Patak's Medium jalfrezi curry simmer sauce	62	1.6	9.4	2.3	4.7	1.6	0	234	4	260 330	64		0069276070100
-Patak's Medium madras curry spice paste	267	6.7	20	23.3	0	6.7	0	1943	3	260 330	15		0069276032450
-Patak's Mild curry simmer sauce	64	1.4	12.9	2.1	8.6	1.4	1.4	386	3		64		0069276070360
-Pemberton's Thai Green Curry Sauce	233	3.3	20	16.7	16.7		11.7	567	3		30		0094368999991
-S&b, golden curry, sauce mix, hot	550	5	40	35	10	5	20	4300	4	296 621 627 631	20		0074880030310
+House, curry sauce with vegetables, hot	95	1.9	9.5	5.7	4.3	1.4	2.4	571	4	150c 621	210		0077377446090	package:210
+Miracle Noodle Ready-To-Eat Meal Green Curry	57	0.7	7.9	2.5	3.6	2.1	0.4	221	3	270	140		0853237003838	pack:280
+Mr. Kooks Chicken Curry	113	1.6	8.1	9.7	3.2	3.2	2.4	661	4	330 392 407 412 415 433 466	62		0805993001313	cup:248
+Passage Foods Red thai curry simmer sauce, medium	159	1.6	17.5	9.5	12.7	3.2	7.1	746	4	160c 270 330 412 415	63		0879924000263	cup:252
+Patak's Hot curry spice paste	267	6.7	20	23.3	0	6.7	0	1371	3	260 330	15		0069276032009	tbsp:15
+Patak's Medium jalfrezi curry simmer sauce	62	1.6	9.4	2.3	4.7	1.6	0	234	4	260 330	64		0069276070100	cup:256
+Patak's Medium madras curry spice paste	267	6.7	20	23.3	0	6.7	0	1943	3	260 330	15		0069276032450	tbsp:15
+Patak's Mild curry simmer sauce	64	1.4	12.9	2.1	8.6	1.4	1.4	386	3		64		0069276070360	cup:256
+Pemberton's Thai Green Curry Sauce	233	3.3	20	16.7	16.7		11.7	567	3		30		0094368999991	tbsp:15
+S&b, golden curry, sauce mix, hot	550	5	40	35	10	5	20	4300	4	296 621 627 631	20		0074880030310	pkg:241
 Taste Adventure Curry Lentil Soup Mix	308	25	51.9	1.9	5.8	28.8	0.2	918			52		00035583
-Co-Op Thai Style Green Chicken Curry	107	5.5	15.8	2.3	1.5	0.6	1.2	236	-		400		5000129339284
+Co-Op Thai Style Green Chicken Curry	107	5.5	15.8	2.3	1.5	0.6	1.2	236	-		400		5000129339284	pack:400
 Curry Sauce	167	1.7	16.7	10.8	10.8	3.3	5.8	292	4	160c 270 341 551			4099100299458
 Fusia Red Curry Rice Noodle Soup	265	4.1	50	5.1	6.1	5.1	3.1	1735	4	270 415	98		4099100273830
 Katsu Curry	67	2.6	12	1	1.2	1.1	0.4	240	4	100			5060250611437
 Khao soi coconut curry kit	136	1.7	5.1	11.8	3.3	0.9	8.3	396	4				4088600398754
 Lentil and sweet potato curry	68	3.4	8.6	1.6	2.2	2.8	1.2	116	4				5391530980258
-Newgate Instant Noodles Curry Flavour	163	3.4	20.9	6.8	0.4	1.4	2.9	177	4	100 101 330 412	140		4056489850892
-Private Selection Thai style red curry paste	100	0	20	0				1700	-		5		0011110129888
+Newgate Instant Noodles Curry Flavour	163	3.4	20.9	6.8	0.4	1.4	2.9	177	4	100 101 330 412	140		4056489850892	packs:280
+Private Selection Thai style red curry paste	100	0	20	0				1700	-		5		0011110129888	tsp:5
 Saag Curry Sauce	100	1.5	13	4.6	7.7	1.3	0.3	220	4		100		5055159502061
-Tandoori Simmer Sauce Tandoori Curry Simmer Sauce	78	1.6	12.5	3.1	7.8	1.6	1.6	281			64		0069276102481
-Tesco Fully Loaded CHICKEN, Edamame with KATSU CURRY dressing on a base of	119	8.1	12.7	3.5	2.4	2.3	1	134	4		325		5063446493398
+Tandoori Simmer Sauce Tandoori Curry Simmer Sauce	78	1.6	12.5	3.1	7.8	1.6	1.6	281			64		0069276102481	cup:256
+Tesco Fully Loaded CHICKEN, Edamame with KATSU CURRY dressing on a base of	119	8.1	12.7	3.5	2.4	2.3	1	134	4		325		5063446493398	pack:325
 Tesco Thai Green Curry	122	11.2	5.1	6.1	3.3	0.1	3	323	-		100		5059697707162
 Thai Red Curry With Jasmine Rice	150	2.9	25.7	4.3	2.9	1.4	1.8	329	3	330			0879924006616
 Trader Joe's Spicy pumpkin curry	133	1.7	20	5	3.3		3.3	817	4	330 414 415			00691055
@@ -430,33 +430,33 @@ Curry It Chetttinad Chick Curry Premium Cooking Paste	366	5.3	12.5	32.5	8.1		16	
 Destination Seared Chicken Breast With Thai Green Curry	129	12.9	5	6.4	2.1	1.4	3.2	407	-		140		0705044029955
 Dragonfly Instant red curry paste	311	2.2	26.7	22.2	20	0	3.3	6000	-				0721557231104
 Exotic Food Green Curry	94	1.1	5.9	7	4.8		5.5	300	-		400	1	8853662002040
-Forks Over Knives Indian Potato, Chickpea & Lentil Curry	90	4.2	17.9	0.5	1.9	3.2	0	111	-		379		0853642007209
+Forks Over Knives Indian Potato, Chickpea & Lentil Curry	90	4.2	17.9	0.5	1.9	3.2	0	111	-		379		0853642007209	bowl:379
 Great value curry powder	0	0	0	0	0		0	0	-				0078742002460
 Heinz Jalfrezi Curry (Bean Bowl)	94	3.3	15.4	1.2	4.1	3.9	0.2	108	-				5390003011307
-Home Chef Thai-style chicken coconut curry soup	127	6.9	8.6	7.3	2.9	0.4	4.5	229	-		245		0840134307794
+Home Chef Thai-style chicken coconut curry soup	127	6.9	8.6	7.3	2.9	0.4	4.5	229	-		245		0840134307794	cup:245
 House Foods 16000138 Vermont Curry Sauce Mix	526	5.3	42.1	36.8	15.8	5.3	21.1	4632	4	1400 150a 160c 322 330 621 627 631	19		0077377113152
 Jamacian Style Curry Chicken Patties	232	9.2	25.4	10.6	2.1	0	4.2	437	4	160b 627 631			0036078420020
-Lidl Chicken curry	88	9.1	5.6	3.1	2.2	0.5	0.9	240	-		196		4056489045786
-Lidl Fiery Chicken Curry	119	7.3	12.1	5.1	0.8	1.4	0.4	232	4	330 440	354		4056489652038
+Lidl Chicken curry	88	9.1	5.6	3.1	2.2	0.5	0.9	240	-		196		4056489045786	can:392
+Lidl Fiery Chicken Curry	119	7.3	12.1	5.1	0.8	1.4	0.4	232	4	330 440	354		4056489652038	tray:354
 Marks & Spencer Thai green curry	106	7.6	12.6	2.5	1.2	1.5	1.3	120	-		350		29137886
-Mekhala Thai Red Curry paste	167	0	33.3	0	0	0	0	2500	-		6		8885009961000
-Patel's Chickpea Curry	107	4.3	5.7	7.1	0	2.9	3.2	407			140		0051179125001
+Mekhala Thai Red Curry paste	167	0	33.3	0	0	0	0	2500	-		6		8885009961000	tsp:6
+Patel's Chickpea Curry	107	4.3	5.7	7.1	0	2.9	3.2	407			140		0051179125001	pack:280
 Ponnath Die Meistermetzget (Swiss Aldi) Trutenbrustfilet Mit Curry (Turkey Breast With Cur	108	21	1	2					-				4061461955069
 Saffron Road Coconut Curry Authentic Indian Vegetable Korma	113	3.5	13.4	4.9	1.4	4.2	2.1	296	-				0850446008524
 Sainsbury's Organic chicken curry with rice	83	8.6	10.1	2.4	2.8	2	1.7	40	-				00334945
 Seasoning mix curry powder bx	10	0	3	0	0	1	0	1250	-				0788821073143
-Seven Sundays Organic Farmers Market Mix Almond Date Currant Muesli Cereal	400	13.3	65	10	11.7	10	1.7	0	-		60		0856088003842
+Seven Sundays Organic Farmers Market Mix Almond Date Currant Muesli Cereal	400	13.3	65	10	11.7	10	1.7	0	-		60		0856088003842	cup:120
 Silo StreetFood Thai vegetable curry	148	2.7	24.2	4.4	2.4	1	2.7	162	4				0829354102969
-Snapdragon Singapore-Style Laksa Curry Rice Noodle Soup	367	5	70	6.7	3.3	1.7	4.2	1530	4	296 627 631	60		0815055010009
+Snapdragon Singapore-Style Laksa Curry Rice Noodle Soup	367	5	70	6.7	3.3	1.7	4.2	1530	4	296 627 631	60		0815055010009	bowl:60
 Spice Supreme Curry powder	0	0	0	0	0	0	0	1000	-				0076114380437
 Sukhi's Chicken coconut curry with mango	129	15.7	5.7	4.3	3.6	1.4	1.8	400	4	260 330 415 500	140		0767226337845
 Tesco Makhani Curry Sauce	132	1	8.7	10.1	4.2	1	6	240	-				5059697773136
-Thaifusions Panang Curry	161	1.6	17.7	9.7	14.5	1.6	8.1	919	4	330 415	62		0860000163026
+Thaifusions Panang Curry	161	1.6	17.7	9.7	14.5	1.6	8.1	919	4	330 415	62		0860000163026	cup:248
 Trader Joe's Misal Curry with Brown Rice	148	8.1	15.5	6	0	15	2.8	342	-				00662567
-Trader Joe's Roti With Thai Red Curry	277	3.7	26	17.7	3	1.7	6	223	4	330 415	300		00765350
+Trader Joe's Roti With Thai Red Curry	277	3.7	26	17.7	3	1.7	6	223	4	330 415	300		00765350	package:300
 Trader Joe's Yellow Jackfruit Curry with Jasmin Rice	127	2.2	18.9	4.9	2.2		4.1	157	-				00599764
-deep Indian Kitchen Coconut Chicken Curry	129	7.1	13.3	4.7	0.8	0.8	1.6	337	-		255		0011433135696
-desi INDIAN KITCHEN Chicken Curry Kati Street Wrap	225	12.8	23.4	9.9	1.4	0.7	2.8	426	4	1400 330	141		0011433136624
+deep Indian Kitchen Coconut Chicken Curry	129	7.1	13.3	4.7	0.8	0.8	1.6	337	-		255		0011433135696	tray:255
+desi INDIAN KITCHEN Chicken Curry Kati Street Wrap	225	12.8	23.4	9.9	1.4	0.7	2.8	426	4	1400 330	141		0011433136624	wrap:141
 Asda Chinese Curry Cooking Sauce	73	1.1	9.9	3.9	3.7	1.4	1.7	284	4	270	100		5052449668674
 Ina Paarman Butter Chicken Curry Cook-in Sauce	136	1.6	6.4	11.2	4.8	1.6	6.4	576	-		62	1	6003105004502
 Sainsbury’s Love Your Veg Sweet potato katsu curry with sticky rice	172	2.8	26.5	5.5	5.2	2.2	1.5		-		400		00330756
@@ -464,41 +464,41 @@ Santa Maria Green Curry	302	9.6	57	2.4	34	4.6		3777	-		40		7311310034443
 Tokyo Curry	433	6.7	70	13.3	6.7	0	6.7	745	4		30		0829354102266
 Ayam Malaysian Laksa Curry Paste	108	3.4	12.3	4.8	5		1.1	1791	-		92		9556041610278
 Aldi bio Thai Curry vegan	80	1.6	9.1	3.6	3.6	2.2	1.9	393	-				4061461726768
-Hot tikka masala spicy curry simmer sauce	100	1.4	8.6	7.1	4.3	1.4	1.4	300	4		70		17113670
+Hot tikka masala spicy curry simmer sauce	100	1.4	8.6	7.1	4.3	1.4	1.4	300	4		70		17113670	cup:280
 House Foods Vermont Curry Medium Hot	526	5.3	42.1	36.8	10.5	5.3	18.4	4225	4	322	19		0077377113022
-Ice Kitchen Thai Green Curry Paste	114	2.1	16.9	5.2	8.6	1.3	4.4	1839	-		77		5060395591779
+Ice Kitchen Thai Green Curry Paste	114	2.1	16.9	5.2	8.6	1.3	4.4	1839	-		77		5060395591779	pod:77
 Kanokwan Products Authentic Thai, Green Curry Paste	82	3	15.6	0.8	5	7.7	0.2	2120			13		8858744800019
 Organic curry powder	0	0	0	0	0	0	0	4000	3				0079893411163
-Rosman, black currant preserves	250	0	65	0	65			8	4	202 330 331 410 440	20		7290006678782
-Tender, white-meat chicken tikka masala in a creamy curry-spiced	170	13.3	4.4	10.4	2.2	0.7	5.9	415	4	270 330 415	135		0085239045367
+Rosman, black currant preserves	250	0	65	0	65			8	4	202 330 331 410 440	20		7290006678782	tbsp:20
+Tender, white-meat chicken tikka masala in a creamy curry-spiced	170	13.3	4.4	10.4	2.2	0.7	5.9	415	4	270 330 415	135		0085239045367	cup:202.5
 The curry tiger burrito, the curry tiger	162	9.6	22.7	4.5	2.5	3.5	1.8	187	4	330 450 500	198		0016741811126
 Asia Green Garden Thai Yellow Curry Sauce	86	1	8.1	5.3	3.9	1	3.1	1	-		113		4088600578590
 Butter nut curry	89	1.8	8.9	7.1	3.6	1.8	3.6	304					0853325005300
 Katsu curry paste	95	2.4	12	3.4	6.4	3.6	0.3	1140	-				5039303005707
 Aldi Mini Naanpanadas Chickpea Curry with Tamarind Dipping Sauce	221	7.4	33.7	7.4	9.5	3.2	1.6	432	-				4099100158755
-Arya Roti - Golden Curry	302	9.3	44.2	10.5	0	7	0	488	-		43		0611851678418
+Arya Roti - Golden Curry	302	9.3	44.2	10.5	0	7	0	488	-		43		0611851678418	roti:43
 Aurora Currants	300	2.5	77.5	0	62.5	5	0		-				0655852005248
 Bom Bahia Fiery Goan Inspired Curry Kit	149	1.6	12.7	11.3	5	2.7	1.3		-				5063089869826
 Chef Cares Green Curry with Chicken Breast and Jasmine Rice	127	6.9	20.4	2.2	2.2		0.7	309	-		275		8858684527977
 Ching's Secret Singapore Curry Instant Noodles	433	10	65	15	3.3	10	7.5	1718	-		60		8901595963416
 Chips mahboul goût chicken curry	531	5.2	53.2	32.2	1.4	0	9	240	-				6130336004312
 Deggi Mirch. Red chilli powder for curries	4	0	1	0	0		0	0	-				6291103750143
-Ezygo Sour Curry with Vegetable Omelette and Shrimp	81	3.9	9	3.2					-		310		8851351386136
+Ezygo Sour Curry with Vegetable Omelette and Shrimp	81	3.9	9	3.2					-		310		8851351386136	bowel:310
 Farm Boy Cranberry Currant Cereal	436	10.9	60	16.4	12.7	7.3	0.9	0	-				0808912005287
 Food Earth Organic Indian chick peas curry with steamed rice	107	3.3	22	0.3	0	1.3	0	253	-				0810609023009
 Good & gather Indian-Style Sweet Potato Curry Vegetable Blend	100	1.8	16.4	2.7	3.6	2.7	0.5	227	-		110		0085239191194
-House Foods Java Curry	560	4	40	40	16	4	24	3400	-		25		0077377630598
-Huel Hot & Savory Japanese Curry Noodles	396	21.8	56.4	10.9	6.9	6.9	5	584	-		101		5060925295771
+House Foods Java Curry	560	4	40	40	16	4	24	3400	-		25		0077377630598	package:1000
+Huel Hot & Savory Japanese Curry Noodles	396	21.8	56.4	10.9	6.9	6.9	5	584	-		101		5060925295771	pouch:101
 Huel Yellow Cocunut Curry	421	26.3	52.6	13.7	6.3		7.4	400	-				5060495116841
-Jasberry Organic Superfood Rice - Green Curry	140	2.4	29.2	1.4	1.6	1.2	0.4	160	-		250		0843364195049
-Journey To India Madras Coconut Curry	135	4	22.7	4	2.7	3	2.7	97	-		300		4061459549881
+Jasberry Organic Superfood Rice - Green Curry	140	2.4	29.2	1.4	1.6	1.2	0.4	160	-		250		0843364195049	pouch:250
+Journey To India Madras Coconut Curry	135	4	22.7	4	2.7	3	2.7	97	-		300		4061459549881	meal:300
 Mama Green Curry Flavor	422	7.8	60	16.7	5.6	1.1	7.8	1844	-				0052066006250
 Marks & Spencers Tikka Masala Curry Kit	173	2.1	15.4	10.7	11.9	3.5	0.8	523	-				29477333
 Mike's Organic Panang Thai Curry Paste	88	0	17.6	0				1880	-		17		0853935004311
 Red Curry Coconut Noodle Bowl (Urban Eats)	96	1.7	11.1	4.6	1.1			268	-				4088700275603
 Red Curry Paste	100	5	20	0	10	5	0	2650	-				8850539610353
 Select thai style green curry paste	100	0	20	0	0		0	2300	-				0021130133192
-Simpletruth Cauliflower Coconut Curry	86	4.7	9	3.5	2.4	2.4		231	-		255		0011110164124
+Simpletruth Cauliflower Coconut Curry	86	4.7	9	3.5	2.4	2.4		231	-		255		0011110164124	bowl:255
 TESCO finest Balti Curry Kit	359	4	70.3	8	48.7	4.8	1.1		-				5063445785555
 Tesco Thai Green Chicken Curry & Rice	93	8.8	8.1	2.2	1.4	2.8	1.4	79	-		100		5063445786064
 Thai Style Yellow Curry with Shrimp	90	4.8	14.1	1	1.9	1	0	285	-				0041220615193
@@ -507,26 +507,26 @@ Trader Joe's Thai Green Curry Simmer Sauce	152	0.8	8.8	12.8	4.8	0.8	6.4	376	-			
 Vemondo vegane Grillspieße Curry	115	10	6.6	6.2	0.6	3.8	0.9		-				4335619321052
 Don pollo Poitrine de poulet au curry	105	22	0.9	1.4	0.5	0.6	0.4		-		100		0030000570579
 Gloria's Pantry Curry Potato Sambosa	109	5	15.6	2.9	0	2.6	0.3	153	-		340		0673732551135
-House Curry Marché	183	7.4	17.7	9.2					-		180		4902402875773
-Onboard Tuna Bites In Curry Sauce	154	6.6	8.1	11	2.2	0.7	7.3	522	-		136		0860009318311
-6d Ultra Gel Black currant	257	0	64.3	0	35.7	0	0	286	-		70	1	5425039528212
-Aldi Journey To Thailand Thai Style Red Curry Chicken	164	8.9	5.8	11.1	2.7	0.4	6.7	187	-		225		4061461131319
+House Curry Marché	183	7.4	17.7	9.2					-		180		4902402875773	box:180
+Onboard Tuna Bites In Curry Sauce	154	6.6	8.1	11	2.2	0.7	7.3	522	-		136		0860009318311	bites with sauce:34
+6d Ultra Gel Black currant	257	0	64.3	0	35.7	0	0	286	-		70	1	5425039528212	gel:70
+Aldi Journey To Thailand Thai Style Red Curry Chicken	164	8.9	5.8	11.1	2.7	0.4	6.7	187	-		225		4061461131319	cup:225
 Authentic Curries And World Foods Chilli Con Carne	101	6.8	5.8	5.1	2.4	2.6	2.4	197	-				5060026893142
 Bilash Curried Chickpeas - Curry Madras	74	3.9	9.9	1.2	1.6	4			-				4069365347980
 Blue Dragon Mild Thai Green Curry Sauce	106	1.2	9	6.9	4.9		4.7	287	-		100		5010338800291
-Brooklyn Delhi Mango Curry	123	0	15.8	6.1	12.3		2.6	211	-		57		0854349008278
-Doritos Flamin' Hot Thai Red Curry	500	7.1	64.3	25	3.6	3.6	3.6	536	-		28		0028400745895
-Go Go Curry Current Sauce Original	103	1.9	11	5.8	3.9	1.3	1.3	697	-		155		4580374501250
-Iceland Chicken Curry With Rice	124	7.9	17.7	1.9	1.2	2.2	0.9	220	-		400		5010482837952
+Brooklyn Delhi Mango Curry	123	0	15.8	6.1	12.3		2.6	211	-		57		0854349008278	cup:228
+Doritos Flamin' Hot Thai Red Curry	500	7.1	64.3	25	3.6	3.6	3.6	536	-		28		0028400745895	chip:2.5
+Go Go Curry Current Sauce Original	103	1.9	11	5.8	3.9	1.3	1.3	697	-		155		4580374501250	package:155
+Iceland Chicken Curry With Rice	124	7.9	17.7	1.9	1.2	2.2	0.9	220	-		400		5010482837952	pack:400
 Kroger Thai Style Red Curry	158	0.8	8.3	14.2	2.5	0.8	6.7	650	-		120	1	0011110143563
 Maé Ploy Massam Curry Paste	141	6	24	2.2	3.8		0.4		-		25		0044868102377
-My kuali Penang white curry noodle	459	10.5	52.3	24.5	10.3	6.5		1510	-		110		9555655005197
-Red coconut curry chicken with jasmine rice, jasmine rice	135	9.1	14.1	4.4	3.2	0.6	3.2	106			340		11508267
-Saffron Road Coconut Cauliflower Curry	131	2.5	21.6	3.9	2.8	1.1	2.8	173	-		283		0857063002850
-Silo Street Food Thai Red Curry	148	2.7	24.2	4.4	2.4	1	2.7	162	-		297		0829354104826
-Simple Truth Thai Style Coconut Curry Soup	106	2	12.2	5.7	4.1	2	4.9	216	-		245		0011110155726
-The Spice Tailor Fiery Goan Curry Paste	177	3.7	25.7	4.7	8	8		1743	-		30		5000354926846
-Vitasia Udon Noodles Coconut Curry	165	4.7	28	3.9	3.9	1.6	1.6	276	-		254		4335619325715
+My kuali Penang white curry noodle	459	10.5	52.3	24.5	10.3	6.5		1510	-		110		9555655005197	piece:110
+Red coconut curry chicken with jasmine rice, jasmine rice	135	9.1	14.1	4.4	3.2	0.6	3.2	106			340		11508267	container:340
+Saffron Road Coconut Cauliflower Curry	131	2.5	21.6	3.9	2.8	1.1	2.8	173	-		283		0857063002850	package:283
+Silo Street Food Thai Red Curry	148	2.7	24.2	4.4	2.4	1	2.7	162	-		297		0829354104826	tray and pouch:297
+Simple Truth Thai Style Coconut Curry Soup	106	2	12.2	5.7	4.1	2	4.9	216	-		245		0011110155726	cup:245
+The Spice Tailor Fiery Goan Curry Paste	177	3.7	25.7	4.7	8	8		1743	-		30		5000354926846	pack:120
+Vitasia Udon Noodles Coconut Curry	165	4.7	28	3.9	3.9	1.6	1.6	276	-		254		4335619325715	pack:254
 Wicked Kitchen Peng Penang Tofu Curry	117	2.8	18	3.9	1.8	1.1	2.5		-		283		0850051546121
 Black Current Spreadable Fruit	286	0	64.3	0	64.3	0	0	0	-				0850008491429
 Black currant	42	0	10.5	0	10.5	0	0	0	-				0870397001702
@@ -545,22 +545,22 @@ vegetable spring rolls with Katsu curry	181	1.5	34.9	3.5	8.9	2.1	1.2	0	-				5059
 Marks & Spencer Fruity Chicken Curry	128	7	15.2	4.1	2.9	0.9	1.2	140	3		400		00942720
 M&S Food Naked Chicken Katsu Curry	86	6.9	9.5	1.9	2.8	1.5	0.9	172	3		375		29435319
 Meica Curry King XXL Extra viel	210	8	13	14	13		5.2	640	4	250 300 412	400		4000503282008
-Naked Japanese Style Katsu Curry Rice	111	2.3	23.8	0.3	1.9	1.7	0.2	250	4		258		5050665045644
+Naked Japanese Style Katsu Curry Rice	111	2.3	23.8	0.3	1.9	1.7	0.2	250	4		258		5050665045644	pot:258
 Schwartz Medium Curry Powder	302	14.3	16.8	13.3	2	28.9	2.4	5680	3				5000225003546
-Golden Curry Curry, roux, hot	476	7.3	45	28	9.8		17	753	4	150a 296 621 627 631	18		4901002075361
+Golden Curry Curry, roux, hot	476	7.3	45	28	9.8		17	753	4	150a 296 621 627 631	18		4901002075361	block:18.4
 Reishunger Bio Kokos-Curry-Sauce	90	0.9	11	4.4	8.3	1.3	2.9	520	3			1	4260541684725
 Bol Creamy Thai Green Curry	22	0.6	2.9	0.7	0.4	0.7	0.3	35	4	160c	345		5060430290445
 Hart & Soul Curried Coconut & Lentil Soup	112	4	10.9	5	1.4	3.6	3.4	300	3		200		9350007005562
 Tesco Chicken Curry With Rice	128	5.7	18.3	3.3	2.3	1.4	1.9	160	3	260	369		5057545715215
 Ming Chu Rote Currypaste (scharf)	102	4.2	14	1.7	10	6.7	0.4	4800	3	330			4311596616657
 Naked Green Curry	123	2.9	23	1.9	0.6	0.8	1.1	236	4	100	258		5050665045668
-Lost the Pot Noodle Chip Shop Curry Flavour Noodles	122	2.9	16	5.1	0.9	0.7	0.5	208	4	330 500 501 508 621 635	160		8720182414120
-Mae Ploy Massaman Curry Paste	165	12.4	24.3	2.2	3.8	12.4	0.4	530	3		100		0044738102377
+Lost the Pot Noodle Chip Shop Curry Flavour Noodles	122	2.9	16	5.1	0.9	0.7	0.5	208	4	330 500 501 508 621 635	160		8720182414120	pack:320
+Mae Ploy Massaman Curry Paste	165	12.4	24.3	2.2	3.8	12.4	0.4	530	3		100		0044738102377	table spoon:100
 Valcom Authentic Thai RED curry paste	142	1.7	3.8	12.1	3.8		1.3	2470	4	330	27		9310432180685
 Vegetable curry by Sainsbury's	96	2.1	13.5	3.5	4.3	0.8	3	240	4	100 509			00670111
 Charlie Bigham's Penang Chicken Curry	139	7.8	16.2	4.5	1.7	0.9	2.4	208	4	260 440	400		5033665216368
 Count on Us THAI RED CHICKEN CURRY with green beans, red peppers and brown rice	87	6.3	9.9	2	1.3	2.1	0.8	140	3				29435234
-Hide High Protein Malaysian Style Beef Curry	126	7.5	14.8	3.3	3.9	3.4	1.1	149	3		380		5056711100404
+Hide High Protein Malaysian Style Beef Curry	126	7.5	14.8	3.3	3.9	3.4	1.1	149	3		380		5056711100404	pack:380
 JACk's Jacks Apple and Black Currant	3	0.5	0.5	0	0.5	0	0	24	4	163 202 223 296 330 950 955	250		5059944011905
 McDonnells Instant Noodles with Original Curry Sauce	127	2.5	16.2	5.8	2		2.8	384	4	330 551 621			5098732007942
 Aldi Coronation chickpea curry - Plant menu	429	11	73.7	7.6	14.4	10.3	3.8	300	4	220 260			4088600333489
@@ -575,27 +575,27 @@ Tilda Katsu Curry rice	189	2.9	36.7	3	1.5	1.7	0.9	268	3				5011157996431
 Wagamama Katsu curry	196	4.4	34	3.8	4.8		0.6	924	4	100 150a 170 202 330 415			5039303005738
 Belmont Forest Fruit Flavoured Crispy biscuits with raisin, currant and	400	6.4	72.7	7.3	31.8		1.4	266	3	300	44		4088700203323
 Chef Select High Protein Thai Massaman Chicken Curry	161	8.1	16.2	6.6	1.6	2.1	3.9	319	4	160c	100		4056489743347
-M&S Eat Well Curried Sweet Potato, Cauliflower and Turmeric Soup	66	3.7	6.7	2.2	0.9	2.4	0.8	177	3		300		29318704
+M&S Eat Well Curried Sweet Potato, Cauliflower and Turmeric Soup	66	3.7	6.7	2.2	0.9	2.4	0.8	177	3		300		29318704	pot:600
 Natco Madras Curry Powder	399	12.5	68.4	10	4.2	30.9	0.3	130	3				5013531212458
 Wasabi Home Bento Japanese Style Green Curry With Rice	139	6.6	16.4	5.4	1.6		4	203	4	141 1520 224 270 433 500 525	450		5056297000846
 Dunnes Stores Chicken Curry	100	8.8	5.6	4.8	3.2	0.3	1.7	1	4		250		5099874360148
 Morrisons Red Thai Chicken Curry	98	8	10.6	2.4	2.3	1.2	1	157	-		450		5010525299716
-Co Op Korma curry sauce	127	1.5	9.3	8.9	5.5	2	5.2	232	4	270 330	450		5000129303599
+Co Op Korma curry sauce	127	1.5	9.3	8.9	5.5	2	5.2	232	4	270 330	450		5000129303599	jar:450
 Fit Foods Chicken Curry with Brown Rice	108	11.5	9.6	2.1	2	1.9	0.3	275	4	330 415 452	400		5090383110033
 Holy Cow Delhi Tikka Masala Curry Sauce	131	2.3	8.6	10	2.8	2	1.3	480	3		100		5060024321708
 Keens Traditional Curry Powder	300	10	50	10	0.1		0.8	5800	3				9300683500196
 M&S Food 4 Thai Red Curry Paste Shots	135	1.2	10.6	9	5.2	3.3	0.9	972	4	330			00273619
 Taste of Thai Style Green Curry Cooking Sauce	89	0.9	9.5	5	5.4	1.2	4.5	244	-				4335619404816
 Tesco Beef curry	121	8.3	5.4	7	2.7	1.5	1.8	160	4	160c 330			5057753911638
-Tesco Thai red chicken curry with jasmine rice	119	7.9	16.9	2.3	1.7	0.5	1.1	127	4	160c	372		5059697391385
+Tesco Thai red chicken curry with jasmine rice	119	7.9	16.9	2.3	1.7	0.5	1.1	127	4	160c	372		5059697391385	pack:372
 Tuk In Curry-in-a-Naan Saag Aloo	197	5.2	27.6	7.9	1.6	2.7	2.8	324	-		180		5060460300510
 Asda Vegetale Curry	72	2.4	11	1.5	4	3	0.1	192	4				5054781875956
 Jake & nayns Chickepea curry nan	204	5.6	30.7	5.7	2.7	3.7	1.3	411	4	224 450 500	185		5038794000017
 Newgate Mild chicken curry	88	9.1	5.6	3.1	2.2	0.5	0.9	240	-				4056489045779
 Tesco Hot Curry Powder	334	13.9	18.6	15.2	2.4	26.3	0.9	3000	3				5010204914015
-Aldi Bilash Balti Curry Saucr	104	1.1	12.6	5.1	9	1.5	0.4	459	-		125		4061463553430
+Aldi Bilash Balti Curry Saucr	104	1.1	12.6	5.1	9	1.5	0.4	459	-		125		4061463553430	third pack:125
 Blue dragon katsu Curry	167	3.8	32	2.3	4	1.4	0.3	366	4	150c 450 471 500			5010338404765
-Marks & Spencers Korma Curry Sauce	137	2.2	10.6	9.1	5.3	2	6.6	1	-		500		29432394
+Marks & Spencers Korma Curry Sauce	137	2.2	10.6	9.1	5.3	2	6.6	1	-		500		29432394	jar:500
 Plantastic Curry And Rice Pot	94	5	15.2	1.3	2.7	0.8	0.6	204	-		268		5000354925269
 Sharwood's Butter Chicken Curry Kit	120	21.5	2.2	3.3	1.1	0.7	0.8	72					5000354926730
 Chip Shop Curry Bowl	78	3.9	11	1	3.2	4.4	0.6	116	4		275		5391530980487
@@ -617,7 +617,7 @@ Charlie Bigham’s Cauliflower and Paneer Curry	123	5	11	6	1.7		2.4	304	-		400		
 Emma Basic Japanese Style Curry Cubes	540	7	45	37	10		18	3777	-		100		5060740660402
 Huel Katsu Curry Noodles Black Edition	356	40	30	6.7	5.4	6.5	1.7	983	-		100		5060925297379
 Instant Noodles Medium Curry Flavour	104	2.4	11	5	0.1	2.8	2.4	480	-				5060597400008
-Marks & Spencers Thai Curry British Chicken Mini Fillets	136	26.6	1.2	2.7	1.2	0.5	1.2	346	-		82		29450626
+Marks & Spencers Thai Curry British Chicken Mini Fillets	136	26.6	1.2	2.7	1.2	0.5	1.2	346	-		82		29450626	pack:165
 Tesco Katsu curry paste	116	1.1	11.4	6.9	7	2.1	0.5	476	-				5059697271113
 The Spice Tailor Vietnamese Curry	107	1.2	10.6	6.5	6.1	0.4	2.4		-		123		5000354927225
 Asda Katsu Curry Sauce Mix	71	0.9	5.3	4.7	1.6	1.7	2.6	340	-		58	1	5057172978724
@@ -629,8 +629,8 @@ Flava It Chinese Style Curry	339	10.4	61.8	4.3	29	5.5	0.5	3127	-		100		503245780
 Hertz’s Coconut Curry Leaf Sauce	112	1.9	6.1	8.5	1.7	1.9	6.1	169	-				5021185200059
 Indi Grand Balti Curry Sauce	110	1.2	14	5.4					-		100		5055159501316
 Inspired Cuisine Chicken Katsu Curry Protein	106	10.4	11.4	2.3	1.7	2.8	1		-		350		4061463956859
-M&s Food Red Thai Style Chicken Curry & Rice	143	6.8	15.8	6	1.5	0.8	2.7	220	-		400		29196814
-Marks & Spencers Jalfrezi Curry Sauce	76	1.5	5.3	5	3.6	1.9	0.8	236	-		500		29471270
+M&s Food Red Thai Style Chicken Curry & Rice	143	6.8	15.8	6	1.5	0.8	2.7	220	-		400		29196814	pack:400
+Marks & Spencers Jalfrezi Curry Sauce	76	1.5	5.3	5	3.6	1.9	0.8	236	-		500		29471270	jar:500
 Tideford Organics Curry Butternut Squash Potato Coconut Soup	55	0.8	6.5	2.6	3.2	1.2	1.7	169	-				5036589258490
 Waitrose Chicken Thai Green Curry Soup	56	2.8	4.7	2.5	2.2	1.5	1.3	189	-				5063210071258
 Cuisine à Christine Curry de poulet et légumes	123	7.4	14.6	2	2.1	0.9	0.9	48	4	412	350		0628055430186
@@ -655,7 +655,7 @@ Khazana Yellow Lentils with Chickpeas Curry	79	2.9	9.3	3.6	0.7	1.4	0.4	293	3		14
 Maggi curry noodles	430	10.4	57.7	16.4	1.1		6.6	2010	4	100 150d 170 319 320 330 412 451 500 501 508 621 627 631	80		9300605106604
 Marks & Spencer King Prawn Curry	118	6.3	7.3	6.7	2.8	1.6	2.6	312					00551380
 Plant Power Power Tempeh Pieces Curry Flavoured	368	21	3.5	30	0.9	7.7	4.5	564	4		60		5060563220203
-Stirjoy Lentil Curry	363	21.1	62.3	4.7	7.3	11.6	2	510	3		114		0627949055009
+Stirjoy Lentil Curry	363	21.1	62.3	4.7	7.3	11.6	2	510	3		114		0627949055009	box:228
 Tesco Chinese Style Chicken Curry with Egg Fried Rice	124	7.2	15.6	3.4	1.7	1	1	170	4		400		5059697767036
 Thai Gold Thai Panaeng Curry Paste	257	5.2	29.3	13.3	6.5	7.6	2.3	5080	3				5391512791599
 We Can Foods Thai Green Curry	75	4.2	8.1	2.6	2.3	1.2	1.3	256	4	202 415 461			5051927001545
@@ -679,17 +679,17 @@ Spice Tailor Costal Mango Curry	134	1.6	13.4	7.5	9.9	3.2	2.5	300	4		150		5000354
 Tesco Vindaloo curry sauce	66	1.3	7.8	2.8	5.5	2.4	0.3	280	3	270			5059697765766
 Wagamama Curry Sauce Katsu	87	1	8.3	5.4	4.7	0.7	2	600	4	100 260 296 330 415			5039303008791
 Aldi Red Thai curry	75	1.5	11.7	2	3.1	2.1	1.6	164	4	160c			4088600531144
-All Plants Tofu Masala Curry	110	4.8	8.4	6.8	3.2	2.8	3.4	315			300		5061064250300
+All Plants Tofu Masala Curry	110	4.8	8.4	6.8	3.2	2.8	3.4	315			300		5061064250300	pack:300
 Asda Red Thai Curry Paste	161	1.4	8.7	13	4.3	3.8	0.9	880	4	160c 260 330			5063089172797
 Asda Thai Red Chicken Curry With Jasmine Rice	130	7.4	14	4.8	2.9	1	3.4	180	4	160c 440	400		5057172362813
 Asia Green Garden Thai Green Curry Sauce	96	1	8.9	6	5.3	0.8	4	264	4	270			4088600578200
 Asia Specialties Korma Curry Paste	174	2.8	14	11	9.8	2.3	2	1095	3	260 270	40		4061459873108
-Chef Select Chicken Curry slices	283	9.9	28.3	13.9	3.2	2.5	6.3	264	4	464 471	100		4056489422433
+Chef Select Chicken Curry slices	283	9.9	28.3	13.9	3.2	2.5	6.3	264	4	464 471	100		4056489422433	slice:100
 Chef Select Chicken Katsu Curry with Rice & Vegetables	119	11.7	12	2.2	0.7	2.3	1.1	157	4	150a 1510 440	364		4335619370135
 Funky Monkey Curry	80	1.9	8.7	4	1.7	1	0.8	408	4	621	100		5392000144101
-Ice Kitchen Thai Massaman Curry Paste	121	2.3	19.8	5.2	10	3	3.9	1810	3		38		5060395591793
+Ice Kitchen Thai Massaman Curry Paste	121	2.3	19.8	5.2	10	3	3.9	1810	3		38		5060395591793	pot:77
 Lean Cuisine Thai red Chicken Curry with rice	102	4.3	15.9	2	2.1	1.2	1.4	245	4	1422 450 451 452	380		9300462119014
-Make in minutes By Aldi Instant noodles curry flavour	162	2.7	23.7	6.6	0.6	1.7	3.2	169	4	100 150a 330 621 635	140		4088600260426
+Make in minutes By Aldi Instant noodles curry flavour	162	2.7	23.7	6.6	0.6	1.7	3.2	169	4	100 150a 330 621 635	140		4088600260426	packet:280
 Mighty Spice Goan Curry Mix	503	6.7	37.4	36.3	0.5	13.5	7.9	1120	3	260			5060579990022
 Morrisons Thai green chicken curry	132	8.6	14.5	4.2	1.4	0.8	1.4	172	4	440			5010525143576
 Naked Noodle Thai Style Green Curry	385	12.8	71.8	5.8	2.6	2.6	3.2	936	4	330 331 340	78		0810006580587
@@ -707,11 +707,11 @@ Sanchon Currypaste Green Thai	193	2.2	12.9	14	9.1		1.5	4000	-				4030917005207
 Yo! Katsu curry sauce	198	1.6	21.2	11.6	12.4	1.4	1.8	756	3		50		5032457712019
 S&b Holden Curry	430	6.5	40.5	25	9	8.6	15	3750	4	150a 296 621 627 631	20		4901002156572
 Bilash the taste of India Curried chickpeas yellow style	87	3.9	10	2.5	1.2	4.3	1.5	180	-		100		4069365348284
-Charlie Bigham’s Butter Chicken Curry	183	12.3	4.9	12.6	1.1		6.1	298	-		232		5033665217556
+Charlie Bigham’s Butter Chicken Curry	183	12.3	4.9	12.6	1.1		6.1	298	-		232		5033665217556	pack:465
 John West Thai tuna noodle pot green curry	156	8.2	16	6.4	2.2	0.9	1.1	280	-				5000171061010
 Marks & Spencer Medium Roasted Curry Powder	344	13.8	33.3	12.2	2.4	22.7	1.4	60	1		15		29332205
 President’s Choice Banana Leaf Panang Curry Shrimp	90	6.5	8.5	3.5	3	1	1.8	500	4	160c 452 552	200		0060383080310
-Spice Magic Madras curry sauce and spice pot	125	1.6	9.7	8.7	5.5	0.9	0.6	480	-		187		5055159504553
+Spice Magic Madras curry sauce and spice pot	125	1.6	9.7	8.7	5.5	0.9	0.6	480	-		187		5055159504553	half pack:187
 Winflo Curry Sauce	50	1	8.6	0.8	6.2	2.1	0.1	1180			100		8698740275486
 Asia Specialties Red Curry Paste	115	3	21.5	1	9.5			948		330	40		4088700019993
 Blue dragon Aromatic katsu stir fry mild curry sauce	104	1	15	4.5	8.9	1.9	0.7	551	4	270	120		5010338000110
@@ -721,9 +721,9 @@ Fit Foods Green Curry with Jasmine Rice	125	12.4	5.5	5.8	1.2	0.9	4	69	4	392 440	
 Jamie Oliver Keralan curry paste	179	2.7	5.7	15.2	2.8	4.7	5.1	516	3				5030101031905
 Marks & Spencer Creamy Veg Curry	149	2.6	18.9	6.7	2.3	1.2	2.9	152	3				29104802
 Masterfoods Materfood thai green curry 175g	88	1.1	17.1	1.4	4.9		0.1	852	4	216 415	100		9310012036333
-Sainsbury's Katsu Curry Sauce	61	0.7	6.4	3.4	2.3	0.8	1.5	252	4	100 260 270 330	170		00307048
+Sainsbury's Katsu Curry Sauce	61	0.7	6.4	3.4	2.3	0.8	1.5	252	4	100 260 270 330	170		00307048	jar:340
 Sauce Shop Golden Coconut Curry	49	1.5	5.1	2.7	3	1.4	2.3	543	3		100		5060604011838
-Sharwood's Thai Red Curry Sauce	93	1	9.3	5.5	5.1	1.2	4.8	299	4	160c 270	415		5000354922220
+Sharwood's Thai Red Curry Sauce	93	1	9.3	5.5	5.1	1.2	4.8	299	4	160c 270	415		5000354922220	jar:415
 Taste of Chinese Style Curry Cooking Sauce	51	1	5.1	3.3	1.3	1.6	1.3	256	4	270 330	100		4056489852605
 Tesco Katsu Curry Stir Fry Sauce	111	1.8	6.6	8.2	2.9	2	4	473	4	440	83		03468975
 Tesco Laksa curry paste	93	1.3	9	5.3	5.4	1.9	0.4	424	4	202 330			5059697759932
@@ -734,7 +734,7 @@ Thai chicken curry & rice	89	5.4	11.3	2.1	2		1.4	260	4	331 407 451 466 471			503
 Thai green curry paste	75	2.2	7	3.4	3.5	3.6	0.3	1160	3				5391536690168
 Uncle Ben's Bens Sauce Medium Curry 440g	80	0.8	9.1	4.1	5		1.9	224	4	270 330			4002359014741
 Aldi Balti Curry Paste	97	2.2	4.6	6.9	3.1	3.8	0.6	1109	4		100		4088600577920
-Fuel10k High Protein Noodles: Katsu Curry	143	7.2	15.8	5.3	1.2	1.5	2.6	224	4	160a 223 326 330 501 516 621	278		5000354928284
+Fuel10k High Protein Noodles: Katsu Curry	143	7.2	15.8	5.3	1.2	1.5	2.6	224	4	160a 223 326 330 501 516 621	278		5000354928284	pot:278
 Marks & Spencer Pâte de curry vert thaï	153	1.5	10.3	11	6.2	3.2	1.3	1012		330	100		00273732
 Mayflower Curry Sauce	274	1	12.2	23.9	1.7	3.2	1.8	110	4	260 621			5019520001010
 Mayflower Extra Hot Curry Sauce Mix	77	1.2	8.4	3.8	1.9	0.8	1.3	680	4	621	100		5019520001515
@@ -749,46 +749,46 @@ Tasty Foods Tasty Sauces Chinese Curry Sauce Paste Just Add Wa	86	1.1	7	6.2	1.6	
 Asda Spoonful Thai Red Curry Paste	111	1.1	14	5.4	7.1	1	0.5	1000	4	202 330			5054781951810
 Batchelors CUPaSOUP Thai Green Curry	29	0.5	4.6	0.9	0.9	0.5	0.6	180	-				5000354920448
 Bilash Cuisine Goan Style Prawn Curry	122	6.4	4.5	8.4	3	1.5	4.8	1			400		4061461601157
-Bramwells Express Curry Flavour Noodles	106	8.5	9.2	3.6	0.4	1.2	1.6	221	-		255		4061463881038
+Bramwells Express Curry Flavour Noodles	106	8.5	9.2	3.6	0.4	1.2	1.6	221	-		255		4061463881038	pot:255
 Curry flavour noodles	81	1.8	10.5	3.4	0.6	0.5	1.6	280	-				8888056301300
 Glico Curry (Hot)	500	4.5	45.5	36.4	9.1		22.7	3818	4	1400 150c 270 330 471			0073141560061
 Hot Tasty Curry (Japanese Curry Mix)	500	5	50	30	10	5	17.5	4000	4	1400 150c 296 621 627 631			0074880057423
 Indi Grand Butter Chicken Curry Sauce	159	1.4	12	12	7.3	1.3			-				5055159504744
 Madras Curry Sauce, Spice Magic	125	1.6	9.7	8.7	5.5	0.9	0.6	224	3	330			5055159503679
-Marks & Spencer Red currant Puffs	489	5.9	63.6	23	28	2.1	12.6		-		7		00436373
+Marks & Spencer Red currant Puffs	489	5.9	63.6	23	28	2.1	12.6		-		7		00436373	biscuit:7.1
 Naked Sri Lankan Style Curry Rice Suts Veget Nat F	138	3	28.6	1.1					4	100 160c	218		5050665049994
 Raku Chicken Katsu Dragon Rolls with Curry Mayonnaise	183	5	25.5	3.5	6.5	1	0.8	669	4	1404 160b 160c 202 339 385 451 500	200		5035272145321
 Yellow Curry Sauce	136	0.8	25.6	2.8	20		2	424	4	211			0058744154008
-CoCo Curry House Pork Katsu Curry	146	2.1	8.1	11.6				680	-		220		4571266730315
+CoCo Curry House Pork Katsu Curry	146	2.1	8.1	11.6				680	-		220		4571266730315	packet:220
 Graves Black Current, Jam	333	0	80	0	80				-		15	1	0785064500139
 Heinz Beanz Curry	92	4.8	15.4	0.3	7	4.3	0.1	500	-				17743259
 Island Delight Mutton Curry with Rice	144	8.7	18.9	3.9	0.3	6.1	1.2	240	4	150c 621	400		5029266001083
-Konscious Onigiri, Japanese Vegetable Curry	162	2.9	29.4	3.4	3.4	1	0.2	245	-		204		0877168001039
+Konscious Onigiri, Japanese Vegetable Curry	162	2.9	29.4	3.4	3.4	1	0.2	245	-		204		0877168001039	onigiri:102
 Kosa Instant Green Curry	121	0.8	7.4	9.8	5.5	0.4	2.3	769	-		410		0812582000015
-Mama Oriental Style Instant Noodles Green Curry Flavor	436	9.1	52.7	20	5.5	1.8	10.9	2327	-		55		8850987144592
+Mama Oriental Style Instant Noodles Green Curry Flavor	436	9.1	52.7	20	5.5	1.8	10.9	2327	-		55		8850987144592	package:55
 Marks & Spencer Leralan Coconut Curry kit	230	6.3	12.9	15.3	4.6		7.9	280	-				00048668
 Mingle Green Curry	325	12	48	6.7	9.3	17.3	1.1	2720	-		8		9350465000093
 Morrisons Shredded Jackfruit in mild curry sauce	78	1	7.6	4.3	5.4	2.4	2.2	240	-				5010525015729
-Nongshim Curry Ramyun	422	9.5	65.5	13.8	2.6	1.7	6.9	1250	-		116		6920238066095
-Proodles Spicy Curry	333	48.5	28.8	4.5	1.5	6.1	1.5	1182	-		66		0627146110488
-S And B Medium Hot Tasty Curry Japanese Curry Mix	500	5	50	30	10	5	17.5	3750	-		20		0074880057416
+Nongshim Curry Ramyun	422	9.5	65.5	13.8	2.6	1.7	6.9	1250	-		116		6920238066095	bag:116
+Proodles Spicy Curry	333	48.5	28.8	4.5	1.5	6.1	1.5	1182	-		66		0627146110488	cup:66
+S And B Medium Hot Tasty Curry Japanese Curry Mix	500	5	50	30	10	5	17.5	3750	-		20		0074880057416	pkg:200
 Schani das Schaf Curry & Dattel	250	9.9	6.1	22.5	5.5		8.9	320	-				4260423370197
 Sorbelicious Black Currant Sorbet	57	0	11.4	0	8.6	4.3	0	0	-		70	1	0628451174769
-Spice Mantra Chicken Curry & Rice	93	8	6.7	3.7	1.7	0.3	1.3	293	-		300		0891033000477
+Spice Mantra Chicken Curry & Rice	93	8	6.7	3.7	1.7	0.3	1.3	293	-		300		0891033000477	cup:300
 Thai Kitchen Massaman curry paste	237	5.3	42.1	7.9	26.3		0	3474	-				0737628010936
-What's Cooking? Chicken Curry	130	4.9	20	3.1	2.6	1.3	1.4	229	-		377		4056489756651
-Whole Foods Market Curried Chicken Salad Wrap	241	12	24.1	10.9	3.6		0.7	427	-		274		0266736008998
+What's Cooking? Chicken Curry	130	4.9	20	3.1	2.6	1.3	1.4	229	-		377		4056489756651	pack:377
+Whole Foods Market Curried Chicken Salad Wrap	241	12	24.1	10.9	3.6		0.7	427	-		274		0266736008998	morceau:274
 Batchelors Super Noodles curry	132	2.5	17.4	5.7	1.5	1	2.9	224	-		265		5000354924309
 Cook Red Thai Chicken Curry	147	11.4	6.3	8.6	3.5	0.6		268	-		250		5056517314630
 Newgate Chicken Tikka Curry	140	12.7	3.9	7.9	2.4	1.2	1.9	198	4	160a	196		4335619181205
-Thai Curry Shrimp Roses	250	7.4	30.9	13.2	2.9	2.9		206			68		0059371809590
+Thai Curry Shrimp Roses	250	7.4	30.9	13.2	2.9	2.9		206			68		0059371809590	piece:17
 Wai Wai Chicken Curry Noodles	461	10.7	58.7	20	1.9		9.5	1867	-		75		8901741000248
-Blue Dragon 3 Step Thai Red Curry	183	2.4	6.3	16.7	3.2	2.4	14.3	333	4	160c 306 466	126		0672774105702
+Blue Dragon 3 Step Thai Red Curry	183	2.4	6.3	16.7	3.2	2.4	14.3	333	4	160c 306 466	126		0672774105702	emballage:252
 Crofters Organic Organic Black Currant Just Fruit Spread	200	1.3	53.3	0	46.7		0	67	-				0067275000647
 Lela's Chickpea Chips Red Curry	480	10	62	22	2		2	860	-				0673879001524
 Sunflower Kitchen Hummus+ Curry Lentil With Spicy Cilantro Chutney	90	2	4	8	0	1	1	85	-				0679514312017
 Bilash Tikka Masala Curry Sauce	113	1.9	9.5	7	7.2	2	2.4	342	-		100		4061463552976
-Bob Ali Thai Green Coconut Curry Hummus	236	7.1	21.4	14.3	3.6	7.1	3.6	364	-		28		0628055188018
+Bob Ali Thai Green Coconut Curry Hummus	236	7.1	21.4	14.3	3.6	7.1	3.6	364	-		28		0628055188018	tbsp:14
 Sainsbury's Taste The Difference South Indian Style Chettinad Curry	116	1.9	7.9	7.8	4.2	3.3	3.6	240	-		100		5063334005528
 Sunflower Kitchen Curried Split Pea And Sweet Potato Soup	100	5.6	16	1.8	2.4	2.4	0.2	116	-		250		0679514120278
 Butter chicken curry	133	1.5	8.5	10	4.5	2	4.9	412	4	330 440			9345625001218
@@ -797,20 +797,20 @@ John West Stir & Serve Tuna in Mild Curry Sauce	146	14	3.7	8	1.8	0.6	1	1	-		150	
 Let's Mingle Yummy Coconutty Sri Lankan Curry	303	12	42.7	8	10.7	20	1.3	3987	-		8		9350465010009
 Quinoa and brown rice mild Curry	378	11.1	71.1	4.4	2.2	6.5	0.7	489	4				0072934801961
 Thai Taste Red curry	135	1.9	9	10	2.8	1.1	6.8	480	-				5055036901864
-The Gym Kitchen Chinese Chicken Curry	101	11	9.8	1.6	1.2	1.2	1.1	0	-		500		5065025700187
+The Gym Kitchen Chinese Chicken Curry	101	11	9.8	1.6	1.2	1.2	1.1	0	-		500		5065025700187	pack:500
 Babe’s Honey Farm Currently Hipp Sparkling Bee Line	23	0	6	0	4.7				-		150		0061949101524
-Batchelors Japanese Katsu Curry Flavour	153	3.1	19.8	6.6	1	1.3	3.1	164	-		145		5000354921285
-Better Ramen Japanese Curry Flavour	338	6.2	73.8	1.5	6.2	3.1	0.6	2862	-		65		0851335000797
-Big Yum Red Curry Chicken	230	10	27	9	3	1	3.5	330	-		100		0692565003529
+Batchelors Japanese Katsu Curry Flavour	153	3.1	19.8	6.6	1	1.3	3.1	164	-		145		5000354921285	pack:290
+Better Ramen Japanese Curry Flavour	338	6.2	73.8	1.5	6.2	3.1	0.6	2862	-		65		0851335000797	cup:65
+Big Yum Red Curry Chicken	230	10	27	9	3	1	3.5	330	-		100		0692565003529	piece:10
 Bisto Sauces Chip Shop Curry Sauce Mix	435	4.2	63.1	17.7	16.6	2.8	12.4	2424	-				5000354909955
-Campbells Yellow Thai Curry	88	0.8	10.4	4.8	4	0	1.2	632	-		125	1	0632110287707
-Campbell’s Yellow Thai Curry Condensed Soup	88	0.8	10.4	4.8	4	0	1.2	632	-		125	1	0063211287707
-Cha’s Yellow curry Paste	125	0	12.5	5	0	0	2.5	2250	-		8		0806253786216
+Campbells Yellow Thai Curry	88	0.8	10.4	4.8	4	0	1.2	632	-		125	1	0632110287707	cup condensed:250
+Campbell’s Yellow Thai Curry Condensed Soup	88	0.8	10.4	4.8	4	0	1.2	632	-		125	1	0063211287707	cup condensed:250
+Cha’s Yellow curry Paste	125	0	12.5	5	0	0	2.5	2250	-		8		0806253786216	tsp:8
 Chickpea Curry	95	6.3	11.6	3.2	0	2.1	0	274	-				0062781512165
 Chickpea with Curry Crackers	433	6.7	53.3	26.7	3.3		3.3	367	-				0036593031602
 Chip Shop Curry Sauce	106	1.5	14	4.6	6.8	0.6	1.7	800	-				5397136010238
 Coconut curry sauce	133	0	13.3	10	6.7	6.7	2	167	-				0627987503753
-Cook Roasted Vegetable & Chickpea Curry	73	3.5	10.2	1.8	3.1	1.1	0.2	315	-		330		5056517314920
+Cook Roasted Vegetable & Chickpea Curry	73	3.5	10.2	1.8	3.1	1.1	0.2	315	-		330		5056517314920	tray:330
 Daylesford Organic Coconut Chicken Curry with Aubergine	76	6.9	9.1	1.5	3.1	0.9	0.3	436	-		275		5060080020560
 Egg curry	308	7.7	23.1	23.1	0	15.4	7.7	3308	-				8904208600173
 Farm Boy Coconut Curry Lentil Soup	84	3.6	12	2.4	4.4	2.4	1.6	248	-		250	1	0808912005638
@@ -821,11 +821,11 @@ Great Value Green curry	176	0.8	7.2	16	1.6	0.8	7.2	672	-				0628915829457
 Great Value Red Curry	168	1.6	6.4	15.2	1.6	0.8	6.4	632	-				0628915829440
 Green curry chicken	142	8	7	9	4	0.5	4.5	443	-				8858011585304
 Green curry coconut hummus dip	133	6.7	16.7	5	3.3	3.3	1.7	183	-				0711841774561
-Gsn Chicken Curry And Special Fried Rice	127	13	12	3.1	1	0.5	0.3	169	-		350		5060263142355
+Gsn Chicken Curry And Special Fried Rice	127	13	12	3.1	1	0.5	0.3	169	-		350		5060263142355	pot:350
 Haiku Thai Curry Soup	95	1	9	6	5		3	437	-				0055789066815
 Heinz Korma Curry Beanz Bowl	137	0.9	19.4	3.3	2.7	5.8	1.3	108	-				5390003011239
-Irresistibles Green Curry	147	6.6	20	4.7	1.2	2.2	3.4	200	-		320		0059749998918
-Irrésistibles Chicken Thai-Style Red Curry	79	5.9	9.3	1.7	2.1	1.4	0.9	217	-		290		0059749973434
+Irresistibles Green Curry	147	6.6	20	4.7	1.2	2.2	3.4	200	-		320		0059749998918	tray:320
+Irrésistibles Chicken Thai-Style Red Curry	79	5.9	9.3	1.7	2.1	1.4	0.9	217	-		290		0059749973434	bowl:290
 JL Food Industries Curry Laksa Instant Paste	310	5	23.3	21.7	11.7	11.7		3763	-		60		9556521720206
 KFI Indian Sauce Mild Curry	110	2	10	8	5	2	0.5	800	-		125	1	0814668003200
 KFI Veggie Curry	100	1.2	6.2	8.8	2.5	1.2	0.6	450	-		125	1	0814668000148
@@ -835,14 +835,14 @@ Mahi Seafood Aghani Shrimp Curry	159	10.6	2.6	11.9	1.3	0	3	126	-		151		896400373
 Mak Nyonya Instant Nyonya Curry Laksa Sauce	220	4	17	15	9	3		2480	-		100		9555414500437
 Mama B’s Curry Chicken Jamaican Patties	319	11.9	24.6	19	0.2	1.2	5.1	238	-		126		0627987849394
 Mild Curry Sauce	86	1.9	12	3.2	6.1		1.4	464	-				5098732012380
-Miyajima Owakudani Curry	139	6.7	9.1	8.2	1.3				-		180		9110000210017
+Miyajima Owakudani Curry	139	6.7	9.1	8.2	1.3				-		180		9110000210017	packet:180
 Morrisons Madigan Curry Paste	109	0.9	15.1	4.2					-		45		5010525209128
 Morrisons Mild Curry Flavour Noodles	137	3	16.9	6	2.8		3	120	-				5010251618836
-Mountain meal Prep Butternut Squash Coconut Curry	409	16.7	54.5	13.6	4.5	12.1	6.1	561	-		66		0198168439326
+Mountain meal Prep Butternut Squash Coconut Curry	409	16.7	54.5	13.6	4.5	12.1	6.1	561	-		66		0198168439326	cup:44
 Nudefruit Blackberries Balck Current And Blueberries	57	0.7	14.3	0.4	6.4	2.9			-		140		0800463401082
 Only Goodness Sweet Potato Coconut Curry	96	1.2	10.4	6	2.8	2	5.2	224	-		250	1	0062639372804
 Ottogi Curry Sauce Mix	450	5	65	15	10				-		20		0645175010135
-Our Finest Curry Chicken	100	4.7	16.1	2.1	0.5	0.5	1.1	200	-		380		0628915641943
+Our Finest Curry Chicken	100	4.7	16.1	2.1	0.5	0.5	1.1	200	-		380		0628915641943	tray:380
 Pando Hong Kong Style Curry Fish Ball	100	13.2	7.3	2	4.9		1	1262	-		100		4895230205396
 Pate de curry	59	0	11.8	0	0	5.9	0	2294	-				0840531100752
 Perfect Chef Curry Sauce	56	1.6	6.4	3.2	2.4	1.6	0.3	416	-		120		0620988050059
@@ -854,10 +854,10 @@ Rinar Rice & Chickpea Curry	150	3	31	1.5	0	2	0.2	280	-		100		0068423005217
 Shahi Rajma Curried Red Kidney Beans in Tomato Sauce	143	5.7	16.4	6.4	0.7	2.1	0.7	486	-				0839451000075
 Soupetc! Naughty Thai creamy, coconut curry chicken soup	76	4	6	4	1.2	0.8	2	224	-		250	1	0066652803048
 Spice Tailor Vietnamese-Style Curry	104	1.6	11.2	6.4	6.4	0.8	2.4	520	-		125	1	0756781003661
-Tasty Bite Coconut Curry	123	3.9	14	5.6	3.9	2.5	2.8	312	-		285		0058496471958
-Tasty Indian Bistro Traditional Indian Curry	86	1.1	6.3	6.3	2.3	1.1	0.6	303	-		175	1	0628678027039
+Tasty Bite Coconut Curry	123	3.9	14	5.6	3.9	2.5	2.8	312	-		285		0058496471958	sachet:285
+Tasty Indian Bistro Traditional Indian Curry	86	1.1	6.3	6.3	2.3	1.1	0.6	303	-		175	1	0628678027039	de contenant:350
 Tasty Nibbles Kerala Fish Curry	143	17	1.5	7				347	-		100		8907093005849
-Tesco Frozen Thai Green Curry	108	7.8	11.6	3	1.7	1.6	0.9	134	-		630		5059697692260
+Tesco Frozen Thai Green Curry	108	7.8	11.6	3	1.7	1.6	0.9	134	-		630		5059697692260	pack:630
 Thai Taste Thai Massaman Curry Kit	142	2.4	8.8	11	3	1	6.8	340	-				5055036901901
 Thai green curry sauce	198	1.7	12.5	16.6	7.4	2.7	9.8	480	-				5037595000417
 The Happy Pear Chickpea Curry	89	3	11	3.2	1.7	4	1.9	350	-		400		5391525351346
@@ -868,14 +868,14 @@ The Spice Tailor Delicate Korma Curry	200	3.2	10.4	16	5.6	0	8	520	-		125	1	50526
 The Spice Tailor Japanese-Style Katsu Curry	104	1.6	13.6	4.8	6.4	0.8	0.8	736	-		125	1	0756781003678
 Tikka curry paste	133	3.3	6.7	8.3	3.3	10	0.7	1433	-				0069276332208
 Traditional chicken curry	107	5.4	18	1.4	0.8		0.6	280	-				5099338023992
-Vermont Curry Japanese Curry (Medium Hot)	526	5.3	42.1	36.8	15.8	5.3	18.4	4632	-		19		0077377862074
+Vermont Curry Japanese Curry (Medium Hot)	526	5.3	42.1	36.8	15.8	5.3	18.4	4632	-		19		0077377862074	package:228.9
 Vermont curry	526	5.3	42.1	36.8	10.5		21.1	4632	-				0077377862081
 Vinaigrette coco curry	467	0.7	6.7	46.7	6.7	0	3.3	233	-				0772288450029
 Western FAMILY Green Curry Sauce	104	1.6	4	9.6	0	0.8	8.8	0	-		125	1	0062639378677
 Western Family Red Thai Curry	167	1.3	6.7	13.3	0	0	1.3	2400	-				0062639334895
 Whole Foods Curry Chowk Wrap	157	9	18.9	4.5	4.8	0.6	0.3	413	-		312		0211865008555
 Delhaize Filet de poulet curry	110	20	1.2	2.6	1.1	1.1	0.9		-		9		2208489003545
-Earls Jeera Chicken Curry	129	7.1	16.4	4.3	2.9	2.9	0.7	429	-		140		0779640986011
+Earls Jeera Chicken Curry	129	7.1	16.4	4.3	2.9	2.9	0.7	429	-		140		0779640986011	cup:280
 Fish said Fred Thai Green Cod Curry	116	16	5.8	2.9	4.7	1.1	1.4	408	-		100		5036820003735
 Freshprep Lemongrass Curry Pork With Cauliflower Rice & Roasted Broccoli	216	10.9	6.6	16.6	2.5	1.2	5.3	188	-		320		0990485803015
 John West Thai Red Curry Tuna	124	13.8	4	5.9	3		4.3	16	-		95		9300462129433
@@ -884,41 +884,41 @@ Maejin Thai Green Curry Paste	167	2	13.3	13.3	6.7	6.7	1.3	2067	-		15	1	082786600
 Newgate Chicken Katsu Curry	109	9.3	6.6	4.9	3.3	0.8	1.3	220	-				4335619181212
 Pei Preserve Gooseberry & Red Currant	267	0	66.7	0.7	60	6.7	0	0	-		15	1	0663567007730
 President's Choice Thai Mango Curry	140	2	12	10	8	1	7	340	-		125	1	0060383988067
-S&b Japanese Curry tokeru	480	5.7	50.3	28.6	28.6	0	0	5400	-		18		4901002133474
+S&b Japanese Curry tokeru	480	5.7	50.3	28.6	28.6	0	0	5400	-		18		4901002133474	piece:2.2
 Soy Tofou curry	141	13	1.2	8.6	0.7	3.5	1.3		-		125		6921426623434
-Taylor Farms Curry Crunch	170	3	10	14	4	2	2	330	-		100		0030223063254
-VFoods Mix crab curry stick	533	6.7	60	30	13.3	3.3	11.7	1033	-		30		8858223015514
+Taylor Farms Curry Crunch	170	3	10	14	4	2	2	330	-		100		0030223063254	cup:100
+VFoods Mix crab curry stick	533	6.7	60	30	13.3	3.3	11.7	1033	-		30		8858223015514	bag:60
 Vabella Veggie Curry Pie	180	3	23	9	1	2	4	230	-				0202313023886
 Luvo Great Karma Coconut Curry Power Bowl	106	3.5	15.2	4.2	0.4		1.6	120	-				0840423190229
 Sigdal Bakeri Crackers Curry & Coconut	567	16.7	40	40	3.3	13.3	8.3	633	-				7071848101870
 Wholly veggie! Thai Coconut Curry Bake	127	3.9	10.2	7.7	3.2	3.2	2.8	292	-				0628250511833
-Aldi Laksa Curry Paste	135	1.8	8.4	10	4.9	2	2.6	1054	-		45		4061459999655
-Amy's Kitchen Malaysian Curry	145	3.4	15.7	7.7	2.1	1.3	3.8	311	-		235		0042272914319
-Anne's Table Red Thai Curry Chicken	136	9.3	6.4	8.6	3.6	1.4	6.4	357	-		140		0779640975015
+Aldi Laksa Curry Paste	135	1.8	8.4	10	4.9	2	2.6	1054	-		45		4061459999655	jar:180
+Amy's Kitchen Malaysian Curry	145	3.4	15.7	7.7	2.1	1.3	3.8	311	-		235		0042272914319	tray:235
+Anne's Table Red Thai Curry Chicken	136	9.3	6.4	8.6	3.6	1.4	6.4	357	-		140		0779640975015	cup:280
 Aroy_D Green Curry Kit	210	3	11	17	5	2	15	1070	-		116		0016229926311
 Asda Curry noodles	164	3.4	21	6.9	0.7	1.9	2.9		-		180		5063089281383
 Asia Green Garden Green Curry Simmer Sauce	98	0.9	11.5	5.2	10.2		4	475	-		125		4061461775681
 Auga Organic Curry	87	2.3	9.3	4.3	3.7	2.3	3.7	310	-		300		4779039732348
 Auga Organic Curry With Lentils And Shiitake Mushrooms	100	3	12.3	4.3	4	2.7	4	310	-		300		4779039732355
-Authentic Asia Massaman Curry Chicken With Jasmine Rice	143	5.3	20.3	4.7	2.3	1	3.7	307	-		300		0628451143253
-Avril Chicken And Turkey Curry	100	9.7	7.3	4	2	1.7	2.3	250	-		300		0212035008993
-B-spicy Red Curry Paste	333	2	26.7	23.3	6.7	0		2467	-		15		0745314532907
+Authentic Asia Massaman Curry Chicken With Jasmine Rice	143	5.3	20.3	4.7	2.3	1	3.7	307	-		300		0628451143253	box:300
+Avril Chicken And Turkey Curry	100	9.7	7.3	4	2	1.7	2.3	250	-		300		0212035008993	cup:225.1
+B-spicy Red Curry Paste	333	2	26.7	23.3	6.7	0		2467	-		15		0745314532907	tbsp:15
 Beautifully balanced Chicken and sweet potato, Katsu curry	112	5.5	17.1	1.8	3.1	2.7	0.7		-		400		5059697709999
 Bilash Butter Chicken Curry Sauce	157	1.5	10.9	11.6	8	1.4	4.2	39339	-		125		4061463553492
 Bilash Rogan Josh Curry Paste	101	2.2	5.2	7.1	3.1	3.6	0.6	1188	-				4088600577913
 Blue Dragon Thai Coconut Curry Sauce	150	1.7	13.3	11.7	10	3.3	8.3	400	-		60		0672774106525
 Cavicchi’s Meats Curry Sausage	219	18.3	1.5	15	0	0.7	5.7	640	-		100		0223444608780
-Cha's Organics Curry paste	125	2.5	12.5	6.2	0	0	3.8	2125	-		8		0806253786209
-Chen Chen Red Curry Paste	140	0	12	10	9	0	1.5	2700	-		100		0020616981418
+Cha's Organics Curry paste	125	2.5	12.5	6.2	0	0	3.8	2125	-		8		0806253786209	tsp:8
+Chen Chen Red Curry Paste	140	0	12	10	9	0	1.5	2700	-		100		0020616981418	tbsp:33.3
 Chicken Curry Pie Gastropub Tom Kerridge	279	12.6	19.3	16.5	2.2	0.5	8.6	276	-		270		29404957
-Cot Sup Ca Ri Curry Soup Base	214	7.1	42.9	7.1	14.3	14.3	0	11000	-		7		0840830101214
-Crave Spicy Thai Chicken Panang Curry	131	6.7	21.2	1.9	2.6	1	1	279	-		312		0243555566069
+Cot Sup Ca Ri Curry Soup Base	214	7.1	42.9	7.1	14.3	14.3	0	11000	-		7		0840830101214	tsp:3.5
+Crave Spicy Thai Chicken Panang Curry	131	6.7	21.2	1.9	2.6	1	1	279	-		312		0243555566069	package:312
 Crave The Fifth Umami Curried Maple	467	6.7	13.3	46.7	6.7	6.7	2.7	0	-		15	1	0628250792133
-Cultured Kombucha Red Currant Mojito Kombucha	14	0	3.6	0	3.2				-		250	1	0628942763113
+Cultured Kombucha Red Currant Mojito Kombucha	14	0	3.6	0	3.2				-		250	1	0628942763113	can:250
 Curry Queen Hot Lashing Sauce	160	2	8	13	2	4	5	630	-		125	1	0627843026129
-DanD pak Red Curry Paste	67	0	13.3	0	13.3	6.7	0	2200	-		15		0770795928178
+DanD pak Red Curry Paste	67	0	13.3	0	13.3	6.7	0	2200	-		15		0770795928178	tbsp:15
 Dunnes Stores Thai Green Chicken Curry & Basmati Rice	149	7.6	11.8	7.8	4.2	0.9	5.6	428	-		450		5099874405849
-Farm Boy Chiken Coconut Curry Sir Fry	119	7.9	14.9	3	2.3	1.7	1.7	86	-		302		0808912028088
+Farm Boy Chiken Coconut Curry Sir Fry	119	7.9	14.9	3	2.3	1.7	1.7	86	-		302		0808912028088	cup:201.3
 Farm Boy Curry Pumpkin Soup	52	0.8	6.8	2.8	3.6	0.8	1	152	-		250	1	0808912031286
 Farmboy Curried Chickpeas	136	4.8	21.6	3.6	5.6	4.8	0.3	320	-		125	1	0808912028804
 Flavour China Singapore Curry	100	0	6.7	6.7	6.7	0		1467	-		15	1	0628678827387
@@ -940,61 +940,61 @@ Great Value Green Thai Style Curry	158	0.8	7.5	14.2	2.5	0.8	6.7	650	-		120		0627
 Great Value Mango Thai Style Curry	133	0.8	14.2	9.2	8.3	4.2	3.8	667	-		120		0627735289373
 Great Value Red Thai Style Curry Cooking Sauce	167	0.8	7.5	15	2.5	0.8	6.7	683	-		120		0627735289366
 Green Curry	159	1.8	8.8	14.1	4.4	0.9	12.3	926	-		113		0198715336924
-Ground Leef Thai Curry Veggie Crumbles	286	57.1	21.4	1.8	3.6	17.9	0	2107	-		28		0851335000469
-Han-Chef Curry Udon	181	4.4	38.7	1.5	2.9	2.5	0.5	775	-		204		0628418185029
+Ground Leef Thai Curry Veggie Crumbles	286	57.1	21.4	1.8	3.6	17.9	0	2107	-		28		0851335000469	of package:112
+Han-Chef Curry Udon	181	4.4	38.7	1.5	2.9	2.5	0.5	775	-		204		0628418185029	kit:204
 Harvest Goodies Black Currant Jam	267	0.7	66.7	0	60	0	0	0	-		15	1	0723175274365
 Heinz Curry Butternut Squash Soup	58	0.8	9.6	1.7	2.9	1.7	1.2		-		240		0057000013714
 Hon's Malaysian Curry	181	2	28.2	6.9	1.2	0.5	2	333	-		408		0067102138802
-House Creamy Curry Udon Roux	393	5.6	44.9	22.5		0	0	9438	-		18		4902402903971
+House Creamy Curry Udon Roux	393	5.6	44.9	22.5		0	0	9438	-		18		4902402903971	piece:17.8
 House Foods White Curry Sauce Mix	556	5.6	38.9	38.9	5.6	0	13.9	3500	-		18		4902402918524
-Hungry? Chickpeas Curry With Basmati Rice	276	8.3	44.3	7.1	0.6	2.9	0.9	373	-		350		8906198380042
+Hungry? Chickpeas Curry With Basmati Rice	276	8.3	44.3	7.1	0.6	2.9	0.9	373	-		350		8906198380042	pack:350
 Iceland chinese style chicken curry	99	10.2	5.6	3.9	2.8	0.6	0.7	275	-		100		5010482874483
-Itsu Big Noodles & Broth Katsu Curry	307	7.7	59.4	4	6.2	2.8	0.7	3	-		96		5061035301109
-Kali's Indian Cuisine Chicken Coconut Mango Curry	114	10.7	7.1	5		0	1.4	536	-		140		0773220108497
-Kfi Mild Curry - Cooking Sauce	88	1.6	8	6.4	4	1.6	0.4	640	-		125	1	0814668001282
+Itsu Big Noodles & Broth Katsu Curry	307	7.7	59.4	4	6.2	2.8	0.7	3	-		96		5061035301109	pot:96
+Kali's Indian Cuisine Chicken Coconut Mango Curry	114	10.7	7.1	5		0	1.4	536	-		140		0773220108497	cup:209.9
+Kfi Mild Curry - Cooking Sauce	88	1.6	8	6.4	4	1.6	0.4	640	-		125	1	0814668001282	cup:62.5
 Kohinoor Bombay Egg Curry	123	2	18	6.5	2.2	3.6	0.9		-		125		8901047610530
 Legends Haul Sunset Curry Spatchcock Chicken	240	27	2	13	0	1	1.5	400	-		100		0875127000444
 Les Gars De Saucisses Saucisses Curry	160	17.3	1.2	8.6	1.2		3.1	395	-		81		0628451008064
-Lidl Katsu Curry Cooking Sauce	159	0.9	13.4	11.2	9.6	0.7	5	315	-		340		4056489744917
+Lidl Katsu Curry Cooking Sauce	159	0.9	13.4	11.2	9.6	0.7	5	315	-		340		4056489744917	jar:340
 Lidl Thai Green Chicken Curry	171	7.6	19.8	6.2	1.6	2.9	2.7		-		330		4056489823162
 Loblaw’s Red Thai Chicken Curry	139	7.2	17.8	4.7	2.2	1.1	3.9	264	-		360		5472116222211
-Lou's Kitchen Japanese Style Pork Curry with Udon Noodles	97	5	14.3	2.3	3.3	0.7	0.7	523	-		300		0773220104031
-Lou’s Kitchen Beef Curry Udon	97	5	14.3	2.3	3.3	0.7	0.8	523	-		300		0773220105618
+Lou's Kitchen Japanese Style Pork Curry with Udon Noodles	97	5	14.3	2.3	3.3	0.7	0.7	523	-		300		0773220104031	of package:400
+Lou’s Kitchen Beef Curry Udon	97	5	14.3	2.3	3.3	0.7	0.8	523	-		300		0773220105618	of package:400
 M%s Firecracker Prawn Curry	35	1.1	5	1.1	5	0.1	0.1	88	-		400		29400003
-M&M Food Market Thai Style peanut Chicken Curry	133	7.7	15.3	4.7	1.7	1	1.7	130	-		300		0661815022856
-Macro Foods Coconut Curry Shrimp	118	10.1	9.8	4.8	1.3	1.3	2.8	78	-		397		0189580942846
+M&M Food Market Thai Style peanut Chicken Curry	133	7.7	15.3	4.7	1.7	1	1.7	130	-		300		0661815022856	of tray:900.9
+Macro Foods Coconut Curry Shrimp	118	10.1	9.8	4.8	1.3	1.3	2.8	78	-		397		0189580942846	meal:397
 Mahi Seafood Goan Fish Curry	119	8.6	2	8.6	0.7	0	0.7	50	-		151		8964003736057
 Mammas Avial (Mixed Vegetable Curry)	49	4	6	1	2	3	0	195	-				8906177930015
-Mandarin Curry Chicken	82	10.2	5.8	2.2	2.2	0.5	0.9	448	-		400		0773220108152
-Meadow And Creek Chicken Curry Sausage	104	20.8	0.8	2.4			0.4	368	-		125		0843661005621
+Mandarin Curry Chicken	82	10.2	5.8	2.2	2.2	0.5	0.9	448	-		400		0773220108152	emballage:400
+Meadow And Creek Chicken Curry Sausage	104	20.8	0.8	2.4			0.4	368	-		125		0843661005621	sausage:125
 Metro Thai Curry Chicken	208	14	6.7	14	2.7	0.7	6.7	404	-		150		0628774535087
-Mi Sedap Curry Flavour	452	9.6	61.6	19.2	4.1	4.1	8.2	1397	-		73		8998866619813
-Mighty Curry Ramen	333	48.5	28.8	4.5	4.5	6.1	0.8	1000	-		66		0099312879886
-Mitchell’s Soup Curried Chickpea Stew Mix	316	15.8	63.2	5.3	10.5	10.5	0	947	-		19		0837967000077
-Morgan’s Harbour Curry Chicken Jamaican Patty	269	10	29.4	12.5	3.8	1.2	5	435	-		160		0051497053970
-Mountain House Yellow Curry	455	25.5	50.9	16.4	9.1	7.3	10.9	1291	-		110		0041133000420
-Muji Kelp Stock & Tomato Soup Curry	137	5.1	6.6	10					-		250		4548076021865
-Naam Coconut Curry Sauce	300	3.3	10	30	3.3	3.3	1.7	600	-		30		0689499100042
+Mi Sedap Curry Flavour	452	9.6	61.6	19.2	4.1	4.1	8.2	1397	-		73		8998866619813	bag:73
+Mighty Curry Ramen	333	48.5	28.8	4.5	4.5	6.1	0.8	1000	-		66		0099312879886	cup:66
+Mitchell’s Soup Curried Chickpea Stew Mix	316	15.8	63.2	5.3	10.5	10.5	0	947	-		19		0837967000077	tbsp mix:10.9
+Morgan’s Harbour Curry Chicken Jamaican Patty	269	10	29.4	12.5	3.8	1.2	5	435	-		160		0051497053970	patty:160
+Mountain House Yellow Curry	455	25.5	50.9	16.4	9.1	7.3	10.9	1291	-		110		0041133000420	package:110
+Muji Kelp Stock & Tomato Soup Curry	137	5.1	6.6	10					-		250		4548076021865	bag:250
+Naam Coconut Curry Sauce	300	3.3	10	30	3.3	3.3	1.7	600	-		30		0689499100042	tbsp:15
 Nutri-Go Red Thai Chicken Curry	150	9.5	13	6.5					-		400		0287750620997
 Ochanokosaisai Maiko-han Hii Hii Moist Curry & Chili Pepper Rice Crackers	432	4.7	67.4	16				984	-				0571201512891
-Pacific Foods Curry Potato & Vegetable Soup	55	1.1	8.9	1.8	1.1	1.4	1.6	289	-		440	1	0052603295888
-Panti Norasingh Red Curry Paste	94	6.2	18.8	0	6.2	6.2	0	5125	-		16		0816125001361
-Passage To India World Curries Sri Lankan Coconut & Cashew Simmer Sauce	104	2.4	9.6	5.6	6.4	2.4	3.2	736	-		125	1	0879924008801
-Pc Chicken Yellow Curry	150	6	24.7	3.3	2.7	0.7	1.3	283	-		300		0060383068387
+Pacific Foods Curry Potato & Vegetable Soup	55	1.1	8.9	1.8	1.1	1.4	1.6	289	-		440	1	0052603295888	can:440
+Panti Norasingh Red Curry Paste	94	6.2	18.8	0	6.2	6.2	0	5125	-		16		0816125001361	tbsp:16
+Passage To India World Curries Sri Lankan Coconut & Cashew Simmer Sauce	104	2.4	9.6	5.6	6.4	2.4	3.2	736	-		125	1	0879924008801	cup:250
+Pc Chicken Yellow Curry	150	6	24.7	3.3	2.7	0.7	1.3	283	-		300		0060383068387	plat:300
 Performance meals Chinese Style Chicken Curry & Brown Rice Meal	80	12	3.4	1.7	0.3		0.9	126	-		350		5065002966001
 Poilâne Rye and Currant Beard	258	6.7	52.3	1	18	6.3	0.2		-		100		5061029110052
-Pork Shop Curry	238	15	2.5	18.8	0	0	6.2	575	-		80		0628451725725
-Ricardo Curry And Ginger Pork Chops	144	20.8	4.8	4	2.4	0.8	1.2	352	-		125		0249464909201
+Pork Shop Curry	238	15	2.5	18.8	0	0	6.2	575	-		80		0628451725725	sausage:80
+Ricardo Curry And Ginger Pork Chops	144	20.8	4.8	4	2.4	0.8	1.2	352	-		125		0249464909201	piece:250
 S & B Golden curry	470	6.5	51	28	46	5	15	4335	-		20		4901002178222
-S&B Curry Blocks	483	5.6	50	27.8	16.7			0	-		18		4901002141912
+S&B Curry Blocks	483	5.6	50	27.8	16.7			0	-		18		4901002141912	block:18
 S&B Tasty Curry Block Hot	472	6.1	52.2	27.2	48.9			12778	-		18		4901002141899
 S&F Black Currant Jam	333	0	86.7	0	80				-		15	1	0069694007313
 SHARE a BOWL Coconut Curry Soup	426	12	70	12	6	16	10		-		50		0990312100980
-Sharwood's Green Tikka Curry	117	1.2	4.6	9.9	2.7	2.2	5.6	296	-		125		5000354930966
+Sharwood's Green Tikka Curry	117	1.2	4.6	9.9	2.7	2.2	5.6	296	-		125		5000354930966	pack:250
 Sharwood's Moilee Coconut Curry Curry Kit	193	2.7	9.6	15.6	4.6		8.4	327	-		125		5000354930959
 Sherni's Vegetable Curry	72	1.6	8.8	3.2	4	2.4	0.2	168	-				0675628000055
-Simon's Specialty Foods Chicken Curry Pie	208	6.4	20.8	10.4	1.6	0.8	3.6	336	-		125		7379192882569
+Simon's Specialty Foods Chicken Curry Pie	208	6.4	20.8	10.4	1.6	0.8	3.6	336	-		125		7379192882569	pie:748.5
 Simply Delicious Curried Mango Houmous	672	12.6	28	56	28	11.6	5.6	772	-		50		5013543010097
 Specially Selected By Aldi Currywurst Sausage Crinkle Cut Crisps	523	5.7	56	31.7	1.7	4.7	2.3	550	-		30		4061463883346
-StirJoy Lentil Curry With Sweet Potato And Coconut	360	20.9	61.7	4.7	7.2	11.5	2	491	-		115		0628942070327
-Sugar Spicy Curry Soup	190	3	18	12	9	3	11	920	-		100		4779039732324
+StirJoy Lentil Curry With Sweet Potato And Coconut	360	20.9	61.7	4.7	7.2	11.5	2	491	-		115		0628942070327	boite:115
+Sugar Spicy Curry Soup	190	3	18	12	9	3	11	920	-		100		4779039732324	m:0.4

@@ -1,5 +1,5 @@
 Mercadona Jamón Cocido	102	19	0.9	2.5	0.9		0.9	760	4	250 301 407			8480000592569
-La Cocina Nacho chips	540	6	60	30	2	6	2	190	4	412	50		0057802109004
+La Cocina Nacho chips	540	6	60	30	2	6	2	190	4	412	50		0057802109004	chip:1.2
 Mercadona Nata ligera para cocinar	163	2	5	15	3		10	40	4	415 451 460 466 471	200	1	8480000101990
 La cocina de josefina Mexican restaurant style tortilla chips	536	7.1	60.7	28.6		3.6	3.6	393	3		28		0028400165242
 Mercadona Pechuga de Pollo Cocida	89	18.1	1	1.7	1		0.5	760	4	250 301 407 451 508	20		8480000086679
@@ -8,20 +8,20 @@ Lidl Pechuga de pavo cocida sabor ahumado	97	20	0.8	1.3	0.6	1	0.5		-		100		43356
 Hacendado Jamón cocido extrafino	102	19	0.9	2.5	0.9		0.9	760	4	250 261 301			8402001044052
 Hacendado Patatas cocidas / Batatas cozidas	53	1.2	11	0	1	1.5	0	264	3		100		8402001014253
 Elpozo Alimentacion Jamón Cocido Extra	112	19.4	0.5	3.5	0.5	0	1.2	760	4	250 316 331 407 420 451	100		8410843144007
-La Cocina Ranch Flavour Tortilla Chips	540	8	60	30	2	0	2	280	-		50		0057802123000
-La Cocina Thick Cut Tortilla Chips	540	6	60	30	2	6	2	190	-		50		0057802153601
+La Cocina Ranch Flavour Tortilla Chips	540	8	60	30	2	0	2	280	-		50		0057802123000	chip:1.2
+La Cocina Thick Cut Tortilla Chips	540	6	60	30	2	6	2	190	-		50		0057802153601	chip:1.7
 Hacendado Jamón Cocido Extra Finas Lonchas	101	18.6	0.9	2.5	0.9	0	0.5	0	4	250 261 407 451			8480000603296
 Noel Jamón cocido extra	126	18	1.4	5.4	0.5		1.9	872	4	250 316 325 407 451	100		8410783320813
 Mercadona Castañas Cocidas y peladas	172	4.1	33	1.5	10	6.9	0.2	0	1				8402001000515
 Société des Produits Nestlé Fabada Asturiana Plato Cocinado	145	6.5	7.6	8.7	0.8	3.8	3.2	324	3		300		7613287816825
 Nueva Cocina Mediterránea 2002 S.L Ensaladilla de Marisco	255	7.4	7.8	22	2.7	0.5	2.6	720	4	1422 160a 160b 160c 202 211 223 325 330 339 415 420 450 451 452 631			8480000132505
 Cocina Grana Padano	398	33	0	29	0	0	18	600					4068706327421
-La Cocina De Josefina Lightly Seasoned Tortilla Chips	536	7.1	60.7	28.6	0	60.7	3.6	536	4	621	28		0028400765381
+La Cocina De Josefina Lightly Seasoned Tortilla Chips	536	7.1	60.7	28.6	0	60.7	3.6	536	4	621	28		0028400765381	chip:3.1
 Selection Carrefour Jamón cocido	103	20	1.1	2				747	-		20		8431876359589
 Elpozo Jamón Cocido Extra	105	18.5	1	3	0.8		1.1	708	-		30		8410843155713
-La Cocina Corn Tortillas	225	5	50	2.5	0	5	0.5	8	4	200 282 466	40		0057802102401
+La Cocina Corn Tortillas	225	5	50	2.5	0	5	0.5	8	4	200 282 466	40		0057802102401	tortilla:20
 Mate cocido	0	0	0	0	0	0	0	0	-				7840013000634
-La Cocina Original Tortilla Chips	540	6	60	30	2	6	2	190	-		50		0057802100001
+La Cocina Original Tortilla Chips	540	6	60	30	2	6	2	190	-		50		0057802100001	chip:1.2
 Hacendado Patas de pulpo cocido	70	16	0	0.7	0	0	0.2	272					2387775010372
 Bush's Best Cocina Latina Refried Black Beans	115	6.2	17.7	2.3	1.5	5.4	0.8	343	3		130		0039400018940
 Casa Cocina Queso Dip with Jalapeños	250	10.7	3.6	21.4	3.6	0	14.3	607	4	270 330 415 433 466 471			0072106726603
@@ -32,9 +32,9 @@ Wecken Salchichas cocidas tipo Bratwurst	266	13	0.5	23	0.5			865	-		100		8411763
 La Cocina Hummus coco chutney de mango y curry	284	7	17	20	4.4		2.3		-		100		2034000023156
 Bush's Best Cocina Latina, Traditional Refried Beans	123	6.9	18.5	2.3	0	5.4	0.8	375	3		130		0039400018919
 Delimex Cocina Delimex Beef Taquitos	254	8.5	30.3	11.3	1.4	3.5	1.8	373	4	150c	142		0017696000627
-Cocina Fresca Salsa Cantina Style	34	0	6.9	0	3.5	0	0	621	3		29		0890975001337
-Goya Curz De Malta, Mate Cocido Yerba Mate Tea Bags	0	0	0	0	0	0	0	0	1		3		0041331038454
-Herdez, cocina mexicana bowl, chicken chipotle	127	7.4	15.9	3.5	1.4	0.7	0.9	325	4	330 412 627 631	283		0072878126687
+Cocina Fresca Salsa Cantina Style	34	0	6.9	0	3.5	0	0	621	3		29		0890975001337	tbsp:14.5
+Goya Curz De Malta, Mate Cocido Yerba Mate Tea Bags	0	0	0	0	0	0	0	0	1		3		0041331038454	bag:3
+Herdez, cocina mexicana bowl, chicken chipotle	127	7.4	15.9	3.5	1.4	0.7	0.9	325	4	330 412 627 631	283		0072878126687	bowl:283
 La Preferida Pechuga Cocida	150	26.1	3.3	2.8	2.8	0	0.6	2167	-				7801916030500
 Mowi Salmón cocinado a baja temperatura 3 pimientas y bayas de Sichuan	187	24	0.2	10	0.2		1.5	590	-		110		5414646030973
 All Seasons Alubias caupí / Feijão-frade cocidas	84	6.3	16	0.8	0.6	5	0.2		-				4068264004925
@@ -44,11 +44,11 @@ Cocio One Chocolate Milk 1% Fat	50	3.8	6	1.1	5.9	1.1	0.7	44	4	950	270	1	57119530
 La Cocina Humus	588	14	32	44	9		4		-		200		2024000023157
 Gut Bio Lentejas cocidas	90	7	12	0.7	0.2		0.7		-		500		2004060112145
 Cocio Classic Chocolate Milk	77	3.5	11	2.1	11	2	1.4	44	3		270	1	5711953003967
-Arbustus Cocina Arbutus Cocina Original Tortilla Chips	520	8	64	24	2	6		130	-		50		0628632423952
+Arbustus Cocina Arbutus Cocina Original Tortilla Chips	520	8	64	24	2	6		130	-		50		0628632423952	piece:2.4
 Cocina salsa Medium	42	0.7	8.3	0	3.3	1.7		533	-		60	1	0666359710153
-La Cocina Tortilla Chips	540	6	60	30	2	6	2	190	-		50		0057802204006
+La Cocina Tortilla Chips	540	6	60	30	2	6	2	190	-		50		0057802204006	chip:1.7
 Bush's cocina latina refried beans	120	6.4	17.6	2.4	0.8	4.8	0.8	352					0039400038917
 GutBio Alubias Rojas Cocidas	104	7.2	13.8	0.8	0.4		0.2		-		200		2004060112152
-Arbutus Cocina Salsa Verde Chips	520	8	64	24	2	6	2	20	-		50		0666359710603
-La Cocina Churro Flavoured Tortilla Chips	500	6	68	24	12	4	2	10	-		50		0057802161804
-Nuestra Cocina Crema Salvadorena	200	3.3	6.7	16.7	3.3		10	433	-		30		0814633015009
+Arbutus Cocina Salsa Verde Chips	520	8	64	24	2	6	2	20	-		50		0666359710603	piece:2.4
+La Cocina Churro Flavoured Tortilla Chips	500	6	68	24	12	4	2	10	-		50		0057802161804	chip:1.2
+Nuestra Cocina Crema Salvadorena	200	3.3	6.7	16.7	3.3		10	433	-		30		0814633015009	tbsp:15

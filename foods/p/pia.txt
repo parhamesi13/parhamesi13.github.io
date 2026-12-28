@@ -1,23 +1,23 @@
 Piątnica Serek Wiejski	97	11	2	5	1.5	0.4	3.5	280	3				5900531000010
 Crosta Mollica Durum Wheat Piadina	299	8.9	46.7	7.9	2.4	2	1.2	568	3		75		5060198642760
 Italiamo Piada Sfogliata Flatbread	311	7.4	48	9.4	3.1	4.3	3.9	640	3		130		20072483
-Crosta Mollica Italiana Moderna WHOLEBLEND MIDI PIADINA	298	8	45	8.2	5.2	3.8	3.8	1500	3		40		5060198645624
+Crosta Mollica Italiana Moderna WHOLEBLEND MIDI PIADINA	298	8	45	8.2	5.2	3.8	3.8	1500	3		40		5060198645624	wrap:40
 NONNA PIA's Balsamic Glaze	400	0	100	0	80	0	0	0	2			1	0710996000594
-Crosta Mollica Durum Wheat Midi Piadina	298	8.9	47	7.9	2.4	2	1.2	590	3		40		5060198645617
-Crosta Mollica Organic Wholeblend Piadina	305	7.9	46.7	8.5	1.1	4.5	1.7	629	3		75		5060198641251
+Crosta Mollica Durum Wheat Midi Piadina	298	8.9	47	7.9	2.4	2	1.2	590	3		40		5060198645617	piadina:40
+Crosta Mollica Organic Wholeblend Piadina	305	7.9	46.7	8.5	1.1	4.5	1.7	629	3		75		5060198641251	flatbread:75
 Piątnica ŚMIETANA Soured cream	192	2.7	4.8	18	4.5		12	40	3				5900531001130
 Piątnica Cottage Cheese High-Protein	93	14	2.4	3	2		2	280	4		200		5900531007019
 Piątnica Twaróg Wiejski Półtłusty	115	16	3.8	4	3.8		2.4	44	3		250		5900531004018
 Piątnica Skyr drinking yogurt – blueberry	78	6.5	9.5	1.5	9		1.1	31	4		350		5901939103099
 Nonna Pia's Balsamic Glaze Classic	400	0	100	0	80	0	0	0				1	0710996000433
-delikatna pianka z alpejskiego mleka oblana czekoladą Milka	427	3.4	55	22	44	1.8	10	47	4	1103 202 330 406 420 476	22		7622202295539
-Vemondo Piadina Bio Piadina Vegana Vemondo	288	9.3	44.6	6.6	1.3	6.6	1.1	651	-		110		4335619337886
+delikatna pianka z alpejskiego mleka oblana czekoladą Milka	427	3.4	55	22	44	1.8	10	47	4	1103 202 330 406 420 476	22		7622202295539	bar:11
+Vemondo Piadina Bio Piadina Vegana Vemondo	288	9.3	44.6	6.6	1.3	6.6	1.1	651	-		110		4335619337886	porzione:110
 Piątnica Serek homogenizowany waniliowy	138	7.2	13	6.3	13		4.4	40	4		150		5900531011016
 Piątnica Jogurt Naturalny	58	5	4	2.4	4	0	1.6	39	-				5900531000423
-Crosta Mollica Piadina Emiliana	303	8.1	47	8.6	1.1	2.2	1.5	640	3		100		5060198640407
+Crosta Mollica Piadina Emiliana	303	8.1	47	8.6	1.1	2.2	1.5	640	3		100		5060198640407	flatbread:100
 Piacersi CONAD Crema 100% Arachidi	601	28	17	46	4.9	3.4	8.6	4	1		100		8003170106178
-Biscolata Pia Orange	440	4	68	16	44	4	8	140	-		25		0667888543571
-Tesco Finest Durham Wheat Piadinas	291	8.9	51.5	5.2	1.9	1.2	1.2	383	4	330 392 422 500	75		5063637280141
+Biscolata Pia Orange	440	4	68	16	44	4	8	140	-		25		0667888543571	cookie:12.5
+Tesco Finest Durham Wheat Piadinas	291	8.9	51.5	5.2	1.9	1.2	1.2	383	4	330 392 422 500	75		5063637280141	wrap:75
 Vegetale 100% Seitan alla piastra	174	20	8	6.4		2			-		125		8003100023865
 Piątnica Skyr Malina & Stracciatella	88	6.5	10	2.4	9.5		1.6	31	-		360		5901939103358
 La Piadivina Piadina	293	6.9	49	7.2	1.5		1	708	-		100		8020622123484
@@ -25,7 +25,7 @@ M&S Food Piadina	284	11.2	41.9	7	3	4.1	1.6	352	4	392 450 471	48		29135431
 PiacerSi frollini con farina integrale e di teff	456	9.3	61	18	18	6.8	1.6	272	4	500 503	10		8003170073432
 Piacersi CONAD Crema 100% Mandorle	616	24	4.8	54	3.5	12	5.3	12	1				8003170106192
 Piątnica Skyr Jogurt typu islandzkiego Waniliowy	82	9.6	11	0	11		0	24	4		150		5900531004537
-Crosta & Mollica Piadina Wheat Flatbreads	299	8.9	47	7.9	2.4	2	1.2	590	3		25		5060198642562
+Crosta & Mollica Piadina Wheat Flatbreads	299	8.9	47	7.9	2.4	2	1.2	590	3		25		5060198642562	piadina:25
 Nonna Pia's Siciliana Pasta Sauce	88	0.8	8.8	6.4	6.4	3.2	0.8	208	-		125	1	0710996010005
 Piacersi CONAD Feta Dop	556	34	1.8	46	0.7	0	32	2200	-		100		8003170109360
 Piątnica Coconut homogenized cheese	138	7.2	13	6.3	13		4.4	40	-		150		5900531011061
@@ -35,13 +35,13 @@ Piątnica Cottage cheese	97	11	2	5	1.5		3.5	280	3				5900531000041
 Dunnes Stores Piadina romagnola IGP alla Riminese	372	6.5	47	17	1.2	2.3	6.8	376	-				5099874306832
 Il Forno Della Piazza Amaretti morbidi agrumi	375	15	70	6.2	57.5	2.5	0	102	4	202 220 330	40		8001311500274
 Piantedosi French Rolls	295	10.4	52.1	2.1	2.1	2.1	0	562	3	280 282 300 338			0033474080032
-Piantedosi Six 8'' Sub Rolls	267	8.9	52.2	2.8	1.1	1.1	0	556	4	300	90		0033474060010
-Nonna Pia's Cabernet Merlot Balsamic Glaze	400	1	100	0	90	0	0	0	3		10	1	0710996000464
-Nonna Pia's Strawberry fig balsamic glaze	400	1	100	0	60	0	0	0	3		10	1	0710996000440
-Meijer Piano Keys Trail Mix	500	10	53.3	26.7	46.7	3.3	11.7	33	4	171 270 322 414 415	30		0708820113640
-Vital Pursuit Cauliflower Crust Chicken Bacon Ranch Piada	203	11.8	21.4	8	3.2	2.1	3.7	406	4	250 270 322 460 471	187		0013800661999
+Piantedosi Six 8'' Sub Rolls	267	8.9	52.2	2.8	1.1	1.1	0	556	4	300	90		0033474060010	roll:90
+Nonna Pia's Cabernet Merlot Balsamic Glaze	400	1	100	0	90	0	0	0	3		10	1	0710996000464	tsp:5
+Nonna Pia's Strawberry fig balsamic glaze	400	1	100	0	60	0	0	0	3		10	1	0710996000440	tsp:5
+Meijer Piano Keys Trail Mix	500	10	53.3	26.7	46.7	3.3	11.7	33	4	171 270 322 414 415	30		0708820113640	tbsp:10
+Vital Pursuit Cauliflower Crust Chicken Bacon Ranch Piada	203	11.8	21.4	8	3.2	2.1	3.7	406	4	250 270 322 460 471	187		0013800661999	package:187
 Piaceri Italiani Bresaola della Valtellina I.G.P	165	34	0.5	3	0.5		1.3	1574	-		100		8002895221661
-Crosta Mollica Spelt & Seed Piadina	320	9.9	45	10	1.2	5.7	1.4	630	-		75		5061064101190
+Crosta Mollica Spelt & Seed Piadina	320	9.9	45	10	1.2	5.7	1.4	630	-		75		5061064101190	bread:75
 Light & Golden Piadina Flatbreads	294	11	42	8.3	3.5		1.6	372	-				4088600257655
 Mastro Charcuterie Gran Piatto	333	26.7	0	26.7	0	0	0	1900	-				0060085099979
 Phuc An Banh Pia 2 Trung	241	4.7	34.5	9.4	18.7	1.6	4.1	66	-		150		8938509118327
@@ -57,17 +57,17 @@ Piątnica Śmietana	134	2.7	3.9	12	3.9	0	7.2	0	1				5900531001109
 Castello Piave mezzano	433	26.7	0	36.7	0	0	23.3	633	3		30		0059441183254
 Piadina whole wheat	337	9.4	40	14	1	6.9	1.3	880	4	450 500			5099874299530
 Gentilini Piaceri	448	9.7	66.6	14.8	22		1.6	200	-				8007465513320
-Castillo Piave Vecchio (Selezione Oro) - Hard Cheese	467	30	0	36.7	0	0	26.7	767	-		30		0240224015781
-Piano Sweet hornet Pizza	259	11.8	33.5	8.2	2.9	1.8	3.5	759	-		170		0628090350043
+Castillo Piave Vecchio (Selezione Oro) - Hard Cheese	467	30	0	36.7	0	0	26.7	767	-		30		0240224015781	cm cube:10
+Piano Sweet hornet Pizza	259	11.8	33.5	8.2	2.9	1.8	3.5	759	-		170		0628090350043	pizza:510.5
 Banh Pia Chay Musang King Durian Cake	355	6	59	11	10	0	0	99	-		100		6937218914253
-Biscolata Pia chocolate	440	4	60	20	40	4	12	200	-		25		0667222543564
+Biscolata Pia chocolate	440	4	60	20	40	4	12	200	-		25		0667222543564	cookie:12.5
 Bona Pia’s Basil Marinara	88	1.6	10.4	4	6.4	1.6	0.4	248	-		125	1	0710996010036
 Nonna Pia Arribiata Sauce	56	1.6	8.8	2	6.4	2.4	0.3	344	-		125	1	0710996010012
-Piano Piano Margherita Pizza	262	11.4	33.3	8	1.3	1.7	3.8	603	-		237		0628090350005
-Piano Piano Mushroom & Onion Pizza	261	10.3	31.5	9.7	1.2	1.8	4.8	479	-		165		0628090350029
+Piano Piano Margherita Pizza	262	11.4	33.3	8	1.3	1.7	3.8	603	-		237		0628090350005	half pizza:237
+Piano Piano Mushroom & Onion Pizza	261	10.3	31.5	9.7	1.2	1.8	4.8	479	-		165		0628090350029	pizza:495.5
 Piano Piano Pepperoni Pizza	264	12.3	31.9	9.2	1.2	1.2	3.7	669	-		163		0628090350012
 Piano Piano Sweet Hornet	259	11.8	33.5	8.2	2.9	1.8	3.5	694	-		170		0628090350074
-Piatto Dolce E Fumoso Pizza	219	10.2	31	5.9	1.6	1.6	3.2	503	-		187		0628693911016
-Piazza Tomasso Lasagna with meat sauce	109	5.6	15.9	2.6	2.4	1.2	1.5	262	-		340		0812378000601
-Piazzetta Pizza	233	12.8	24.2	8.8	1.3	1.3		317	-		227		0843483000068
-Xiang Conf Ji Pian Chicken Flavour Crackers	447	5.3	47.4	26.3	13.2	2.6	3.9	421	-		38		6970645318874
+Piatto Dolce E Fumoso Pizza	219	10.2	31	5.9	1.6	1.6	3.2	503	-		187		0628693911016	pizza:374
+Piazza Tomasso Lasagna with meat sauce	109	5.6	15.9	2.6	2.4	1.2	1.5	262	-		340		0812378000601	tray:340
+Piazzetta Pizza	233	12.8	24.2	8.8	1.3	1.3		317	-		227		0843483000068	pizza:227
+Xiang Conf Ji Pian Chicken Flavour Crackers	447	5.3	47.4	26.3	13.2	2.6	3.9	421	-		38		6970645318874	bag:12.7

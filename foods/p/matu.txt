@@ -8,7 +8,7 @@ Emporium Half fat mature cheddar	273	32.7	0.1	15.8	0.1	0	9.9	661	3				4088600278
 Valley Spire British Extra Mature Cheddar, Strength 5	416	25.4	0	34.9	0	0	21.7	708	3		20		4056489159995
 Tesco Mature Cheddar, Strength 3	416	25.4	0.1	34.9	0.1	0	21.7	712	3		30		5057753909536
 Collier's Extra Mature Cheddar	400	26.7	0	33.3	0	0	23.3	700	3				0628520215997
-Cathedral City Mini Mature Cheddar	416	25.4	0.1	34.9	0.1	0	21.7	720	3		20		5000295109094
+Cathedral City Mini Mature Cheddar	416	25.4	0.1	34.9	0.1	0	21.7	720	3		20		5000295109094	mini:20
 Emporium British Mature 30% Lighter Cheddar	310	27.7	3.4	20.6	0.2	0	13.3	2			30		4061462067792
 Cathedral City Extra Mature Cheddar	417	25.4	0.1	34.9	0.1	0	21.7	720	3				5000295148154
 Violife Mature Cheddar Style Slices	300	0	20	22.5	0	0	20	900	4	160a	20		0810934030109
@@ -39,17 +39,17 @@ Tesco Organic Mature Cheddar 100% British Milk	416	25.4	0.1	34.9	0.1		21.7	720		
 Cathedral City English Cheddar Mature	421	26.3	0	36.8	0	0	21.1	711	3				5000295156722
 Pilgrims Choice Mature Cheddar	416	25.4	0.1	34.9	0.1	0	21.7	720	-				5018929050926
 Castello Tickler Extra Mature Devonshire Cheddar	416	25	0.5	35	0.5	0	22	1800	3				5000246728657
-Bradburys Cheese Great British Reserve Mature Cheddar	367	23.3	3.3	30	0	0	20	667	-		30		5031153000031
-Castello Tickler Extra Mature Cheddar	433	26.7	3.3	33.3	0	0	23.3	733			30		0060466088622
+Bradburys Cheese Great British Reserve Mature Cheddar	367	23.3	3.3	30	0	0	20	667	-		30		5031153000031	cm cube:10
+Castello Tickler Extra Mature Cheddar	433	26.7	3.3	33.3	0	0	23.3	733			30		0060466088622	cm cube:10
 Coastal Rigged Mature Cheddar	400	26.7	0	33.3	0	0	23.3	733	-				0034463010610
-Pilgrims Choice Mature Cheddar Cheese	416	25.4	0.1	34.9	0.1	0	21.7	708	-		350		5000165035607
+Pilgrims Choice Mature Cheddar Cheese	416	25.4	0.1	34.9	0.1	0	21.7	708	-		350		5000165035607	block:350
 Old edinburgh extra mature cheddar cheese	400	23.3	0	33.3	0		20	667	-				5017838821573
 Orkney White Mature Scottish Island Cheddar	400	26.7	0	33.3	0	0	23.3	733	-				5017838823546
-Our Finest Mature Cheddar Cheese	400	23.3	3.3	33.3	0	0	20	667	-		30		0627735286150
+Our Finest Mature Cheddar Cheese	400	23.3	3.3	33.3	0	0	20	667	-		30		0627735286150	cube:30
 Waitrose Duchy Organic Mature Farmhouse Cheddar	410	25	0.1	34.4	0.1	0	21.7	720	3		30		5000169455869
 Marks & Spencer Mature Cheddar & Red Onion Hand Cooked Crisps	498	6.8	51.5	28.5	1.3	4	2.5	380	4	160c 330	30		00722841
 Dettol Mature cheddar & red onion hand cooked crisps	521	6.2	54	30.3	3.4	3.9	2.3	397			100		4088600007861
-Lockerbie farm aldi British Mature Cheddar Slices	416	25.6	0	34.8	0	0	21.6	708			25		4088600448800
+Lockerbie farm aldi British Mature Cheddar Slices	416	25.6	0	34.8	0	0	21.6	708			25		4088600448800	slice:25
 Cathedral City Half Fat Mature Cheddar	143	14.1	0.5	9.6	0.5	0.5	2.7	149			68		00389457
 Lidl British Extra Mature Cheddar, Strength 5	416	25.4	0	34.9	0	0	21.7	720	3		30		4056489519317
 Kirkland Mature Multi Vitamins & Minerals	0	0	0	0					4	1521 161b 341 428 464 572	1		0096619424979
@@ -68,7 +68,7 @@ Deluxe Lidl Wyke Farms Somerset Mature Cheddar	416	25.4	0	34.9	0	0	21.7	708	-			
 Marks & Spencer Mature British Cheddar	417	25.4	1.7	35	1.7	0	21.7		3		30		00362016
 Tesco Mature Grated Cheddar	415	24.9	2	34.2	0.1	0	21.3	696	3		30		5000436510826
 Tesco 10 Mature Cheese Slices	314	27.9	0.8	22.1	0.1	0	13.8	708	3		10		5052004640022
-Co-op Ham & Mature Cheddar With Mayonnaise On Malted Bread	241	15	21	10	1.8	3.1	3.9	452	4	250 300 301 451 471 472e	167		5000128700375
+Co-op Ham & Mature Cheddar With Mayonnaise On Malted Bread	241	15	21	10	1.8	3.1	3.9	452	4	250 300 301 451 471 472e	167		5000128700375	sandwich:167
 Sainsbury's Mature British Cheddar	446	25.4	0.5	34.9	0.5	0.5	21.7	724	3		30		01697063
 Emporium British Mature 50% Lighter Cheddar	259	29.9	0.5	15.3	0.2	0	10.2	768			30		4061462067730
 Tesco 10 Mature Cheddar Slices	416	25.4	0.1	34.9	0.1	0	21.7	720	3				5051790297861
@@ -80,7 +80,7 @@ Irish mature cheddar	416	25.4	0.1	34.9	0.1	0	21.7	724					4056489199014
 Tesco Extra mature cheese	416	25.4	0.1	34.9	0.1	0	21.7	720	-		20		5059697261824
 Valley Spire British 50% Less Fat Mature Cheese	265	30.1	0.1	15.9	0.1	0.5	10.3	760	-		100		4056489241522
 Valley spire British extra matured cheddar (5)	430	23	5.8	34.9	0.1		22.5	628	-				4056489354390
-Deluxe Balsamic Onion & Mature cheddar quiche	340	9.6	26	21.7	5.1	1.1	10.7	161	4		105		20844257
+Deluxe Balsamic Onion & Mature cheddar quiche	340	9.6	26	21.7	5.1	1.1	10.7	161	4		105		20844257	quarter:105
 Tesco 50% Reduced Fat Mature Grated Cheese	249	29.4	2.1	13.7	0.2	0	8.5	731	3		30		5057545877579
 Deluxe Mature cheddar & red onion	528	4.9	57.8	30	3.2	3.6	2.8	520	4	160c	25		20453930
 Wyke Farms Mature and creamy cheddar	416	25.4	0.5	34.9	0.5	0	21.7	720	3				5021427903465
@@ -98,7 +98,7 @@ Emporium Extra Mature Cheddar	430	25.3	0	35			21.7		-		30		4061461855154
 Mature Welsh Cheddar	417	25.4	0.1	35	0		22	720	-				5017243097433
 Higgidy Ham Hock And Mature Cheddar Sausage Rolls	376	10.6	28.9	23.7	0.9	1.9	12.8		-		54		5060136255519
 Cathedral City Lactose free Mature cheddar	416	25.4	0.1	34.9	0.1		21.7	720	3		30		5000295151031
-Tesco Finest Mature Cheddar & Red Onion Flavour Hand Cooked Crisps	480	8	52.4	24.8	2	7.2	2.8	320	4	160c	25		5000358776508
+Tesco Finest Mature Cheddar & Red Onion Flavour Hand Cooked Crisps	480	8	52.4	24.8	2	7.2	2.8	320	4	160c	25		5000358776508	pack:147.1
 Wyke Extra mature Cheddar	416	25.4	0.5	34.9	0.5	0	21.7	720	3		100		5021427905391
 Waitrose English Mature Grated Cheddar	475	24.9	17	34.2	0.1	0	21.3	712			30		5000169054550
 Davidstow Mature Cheddar	416	25.4	0.1	34.9	0.1		21.7	720	3				5000295144972
@@ -126,10 +126,10 @@ Emporium Lighter Mature cheddar Grated	307	26.2	5.5	20	0	0	15	23603	3		30		40886
 Marks & Spencers Extra Mature Cheddar	416	25.4	0.1	34.9					-		30		29056408
 Stamford Street Mature Cheddar	417	25.3	1.7	35	1.7	1.7	21.7	707	3		30		00123754
 Kettle Mature Chedar & Red Onion Potato Chips	512	7.9	52.9	28.9	1.3	4.5	2.2	440	4	100 270 327			5017764003135
-Sainsbury's taste the difference Mature Cheddar Coleslaw	259	4.1	6.4	23.9	3.9	0.9	5.4	412	4	412 415	75		00506045
+Sainsbury's taste the difference Mature Cheddar Coleslaw	259	4.1	6.4	23.9	3.9	0.9	5.4	412	4	412 415	75		00506045	pot:300
 Asda Medallion 21 Day Matured Beef Steaks	169	33	0.8	3.6	0.5	0.5	1.3	98	-		100		5052449753837
 Lidl Mature cheese	314	27.9	0.8	22.1	0.1	0	13.8		-				20396596
-M&S Food Mature cheddar and onion	238	7.8	17.3	15.1	3	1	7.1	292	-		100		00176262
+M&S Food Mature cheddar and onion	238	7.8	17.3	15.1	3	1	7.1	292	-		100		00176262	quiche:400
 St Helens Mature Goats Cheese	365	26.6	1.6	27.8	0.1		16.1	640	-		100		5015326937645
 Tesco Finest Tesco extra mature cheddar	417	25.3	0.3	35	0.3	0	21.7	2373	-		30		5063250537905
 Jana Wyke, Aged Mature And Sharp Cheddar Cheese	407	25	0	34.3	4.7	0	21.4	711	3		28		0672583430088
@@ -145,7 +145,7 @@ Holland's Mature Cheddar Cheese & Onion Family Pie	278	7.5	25.6	17.5	4.4		7.5		-
 Isle of Man Creamery Mature Cheddar	410	25	0.1	34.4	0.1		21.7		-				5012179005774
 Singletons Mature White Cheddar	410	25	0.1	34.4	0.1	0	21.7	747	-				5056114210045
 Ashfields 21 day matured British beef medallion steak	134	23.8	0	4.3	0	0	1.6	64	-				4088600564814
-Cracking Good! Cheese Mature Irish Cheddar	429	25	0	35.7	0	0	21.4	0	-		28		0071270600566
+Cracking Good! Cheese Mature Irish Cheddar	429	25	0	35.7	0	0	21.4	0	-		28		0071270600566	z:2.8
 Kirkland Coastal Rugged Mature English Cheddar	429	25	0	35.7	0	0	35.7	714	-		28		0270476012689
 Lawson Farms Mature Cheddar with Truffle & Honey	400	21.7	4.9	32.6	4.9	4.9	21.1	600	-		100		5012004108199
 Morrisons Extra Mature Cheddar	412	24.4	3.8	33.2	0.1		21.3	629	-		100		5010525378817
@@ -157,7 +157,7 @@ Burts Mature cheddar & spring onion potato chips	499	7.2	53.8	28.7	2.3	4.9	3.1	4
 Asda Protein Half Fat Mature Grated Cheese	282	32	4.6	15	0.5	0.5	9.7	800	3		30		5063717144059
 Cathedral City Extra Mature Cheddar Flavour	347	0.3	26.6	25.9	1	2.6	22.5	1000	4	160a 270 406	100		5000295159853
 Costa Mature Cheddar & Red Onion Crisps	245	2.5	11.5	20.7	1.2	1.4	3	830	4	160 160c			5012547006334
-Higgidy Mature Cheddar & Crispy Chilli Oil Quiche	267	8.5	21.5	15.9	2.1	2.3	6.6	355	4	160a 170	155		5060136256387
+Higgidy Mature Cheddar & Crispy Chilli Oil Quiche	267	8.5	21.5	15.9	2.1	2.3	6.6	355	4	160a 170	155		5060136256387	quiche:155
 Aberfoyle Dairies - Lidl Scottish Mature Cheddar	417	25.4	0.1	34.9	0.1	0	21.7	720			30		20182489
 Higgidy Extra Mature Cheddar & Caramelised Onion Chutney Rolls	331	9.3	28.2	19.6	3.5	2.3	11.8	548	4	160a 440	54		5060136252402
 Kettle Mature Cheddar & Red Onion	513	7.9	52	29	1.3	5.4	3.3	480	4	270 327			5017764128142
@@ -184,7 +184,7 @@ Ardagh Grated Irish Mature white cheese	233	31.1	1.2	11.5	0.5	0.5	7.4	704	-		100
 Ardagh Nutrition Irish Mature White Sliced Cheese	330	29	0.5	23	0.5		15	640	-				4088600044316
 MATURE MA CHEDDAR & RED ONION premium hand cooked	508	7.5	50	30	2.2		3.8		3		40		5012547006310
 Tesco Finest Mature Cheddar & Apple Chutney Crisps	512	6.8	52.4	29.6	3.2	5.6	2.4	1040	-		25		5059697721830
-Valley spire MATURE cheedar sticks	405	25	0.5	34	0.5	0	22		-		20		20912796
+Valley spire MATURE cheedar sticks	405	25	0.5	34	0.5	0	22		-		20		20912796	stick:20
 Collier Extra Mature Cheddar	416	25.4	0.1	34.9			21.7	2	-		32		5021254902662
 Aldi Extra Mature Cheddar	416	25.4	0.1	34.9	0.1	0	21.7	712	-		100		4061462186899
 Specially Selected Aldi West County Mature Cheddar	416	25.4	0.1	34.9	0.1		21.7	712	-		100		4088600537573
@@ -192,13 +192,13 @@ Bookham & Harrison Farms Sussex Charmer Unique Mature Cheese	416	25	0.5	35	0.5		
 Half fat British mature cheddar slices	260	30	0.4	15.2	0.4	0	10.4	768	-		25		4088600446363
 Pilgrims Choice Lighter Mature	314	27.9	0.8	22.1	0.1	0	13.8	708	-		100		5000165035621
 Rathdaragh Grated High Protein Irish Mature White Cheese	251	32.6	6.3	10.6	0.1		6.5	633	-		30		4335619164796
-Tesco Finest Tesco Mature Cheddar Finest	412	25.4	0.1	34.9	0.1	0	21.7	712	-		30		5059697738791
+Tesco Finest Tesco Mature Cheddar Finest	412	25.4	0.1	34.9	0.1	0	21.7	712	-		30		5059697738791	slice:30
 Extra mature cheddar	416	25.4	0.1	34.9	0.1		21.7	1800	-		50		5021254908855
 Rathdaragh Irish Mature Red Cheddar Cheese	415	25.4	0.1	34.9	0.1		21.7	724	4	160a	20		4056489220794
 Asda Mature British Cheddar	416	25	0.5	35	0.5	0	22	720	3		25		5054070607053
 Marks & Spencer Cornish Cove Extra Mature	413	23.6	3	34.1	0.4		22.8	669			100		00795579
 Ocado Mature Cheddar	410	25	0.5	34	0.5	0.5	22	720	3		30		5060034483298
-Tesco Mature Slices	260	15	9	18.5	6	0	9.5	800	4	160a 160c 270 339 452	20		5052909781059
+Tesco Mature Slices	260	15	9	18.5	6	0	9.5	800	4	160a 160c 270 339 452	20		5052909781059	slice:20
 Yeo Valley Organic Mature Cheddar Cheese	416	25	0.1	35	0.1		22	720	3				5000246727834
 McLelland Strong Extra Mature Cheddar	416	25	0.1	35	0.1	0	22	708	3				5017838815183
 Aldi British Mature White Cheddar	416	25	0.5	35	0.5	0.5	22	720			100		4088600022437
@@ -226,7 +226,7 @@ Pret Mature Cheddar & Red Onion	524	6.5	51	32	2.4	4.4	2.5	528	4	160c			506500253
 Schwartz Extra Mature Cheddar	355	13.3	65.4	4.2	1.6	1.1	2.5	3500	4	160a 270 551			5000225018090
 Tesco Extra mature cheddar coleslaw	250	4	4.9	23.6	3.8	1.5	3.9	264	4	412 415 440			03463543
 Tesco Finest Maple bacon and extra mature cheddar quiche	269	10.4	16.4	17.8	2.1	0.6	8.5	160	3	250	105		5059512730139
-Tesco Smoked Ham & Mature Cheddar	253	13.2	26.2	10.4	1.9	0.7	4.8	366			168		03001011
+Tesco Smoked Ham & Mature Cheddar	253	13.2	26.2	10.4	1.9	0.7	4.8	366			168		03001011	pack:167.6
 Valley spire 50% Less Fat Mature Cheddar Cheese	286	28.7	9.6	14.6	0.1		9.1	724					4056489354437
 Waitrose Extra mature cheddar	416	25.4	0.5	34.9	0.5	0	21.7	720	3				5000169462911
 Aldi Emporium Mature Coloured Grated Cheese	389	25	1.7	31.4	0.1		20.4	700	-		30		4088600046853
@@ -238,7 +238,7 @@ Aldi Mature chedder & pestro rolls	374	9.2	30	24	1.8	2.2	11	352	4	140 339 464	27
 Coleraine Mature	415	25	0.5	35	0.5		22	800					5011069163815
 M&S Smokey mature style plant based cheese slices	300	0.2	18.5	25	0.1	0.5	21.9	500	-				29293414
 PERFECTLY Kilmeaden MATURE RED	390	26	0.1	32	0.1		21	680	4	160a			5011056042161
-Aldi Caramelised Red Onion & Extra Mature Cheddar Cheese	280	9.3	42.6	7.4	4.6	2.5	2	358	-		61		4061461428495
+Aldi Caramelised Red Onion & Extra Mature Cheddar Cheese	280	9.3	42.6	7.4	4.6	2.5	2	358	-		61		4061461428495	flatbread:244
 Centra Mature Red Irish Cheddar	401	25	0.9	33	0.5	0	20	680	4	160b	18		5099839605550
 Essential Waitrose & Partners Extra Mature Made To	417	25.3	0	35	0	0	21.7	720			30		5000169342695
 Grated extra mature cheddar cheese	415	24.9	2	34.2	0.1	0	21.3	708					5000165388093
@@ -258,10 +258,10 @@ Costa Coffee Wiltshire ham and mature chedda	229	13	26	7.8	2		4.7	472	-		100		50
 Essential Waitrose & Partners Mature British Cheddar	417	25.3	0.5	35	0.5	0	21.7	720	3		30		5000169133705
 M&S Food Mature Cornish Cove	417	25.3	0.3	35	0.3	1.7	21.7	707	3		30		29294510
 Marks & Spencer Mature cheddar topped rolls	285	4.5	40.5	7.4	34.4	2.6	4.8	4720	4	300			29135479
-Sainsbury's Extra mature Cheddar cheese slices	417	25.4	2.1	35	2.1	2.1	21.7	2	-		24		01226003
+Sainsbury's Extra mature Cheddar cheese slices	417	25.4	2.1	35	2.1	2.1	21.7	2	-		24		01226003	slice:24
 Tesco Extra Mature Cheese 30% reduced fat	314	27.9	0.8	22.1	0.1		13.8	720	-				5057753925604
 Tesco Mature Gouda	436	28	0.1	36	0.1	0	24.3	720	-				5053947794315
-Valley spire Mature cheddar slices 50% less fat	276	32.7	0.5	15.8	4.9	0.2	9.9	661	3		25		4056489354383
+Valley spire Mature cheddar slices 50% less fat	276	32.7	0.5	15.8	4.9	0.2	9.9	661	3		25		4056489354383	slice:25
 Waitrose Essential mature cheddar cheese strength 4	416	25.4	0.1	34.9	0.1	0	21.7	720	3				5000169342718
 Marks & Spencer Extra Mature Cheddar	416	25.4	0.1	34.9	0.1	0	21.7	720	-				29056491
 Kilmeaden Mature Red Cheddar	390	26	0	32			21	670	-		20		5011056024594
@@ -273,12 +273,12 @@ British Lighter Mature Cheddar	314	28	0.8	22	0.5	0.5	14	720	-				4088600280172
 Charleville Mature Red Cheddar	390	26	0.5	35	0.5		22	720	-		20		5011069164058
 Deluxe Mature Cheddar And Chorizo Bake	293	12.6	4.7	24.5	1.4	1.4	14.6	437	-				4335619072084
 EatLean Mature Cheese Snack	235	34	2.5	10	2.5	1	6	800	-		20		5028482103779
-Emporium Mature cheddar slices	308	27.6	3.6	20.8	0.4		13.2	788	-		25		4088600446356
+Emporium Mature cheddar slices	308	27.6	3.6	20.8	0.4		13.2	788	-		25		4088600446356	slice:25
 Kilmeaden Mature Red Square Slices	390	26	0.1	32	0.1		21	680	-				5011056023030
 Lye Cross Farm Organic GRATED Mature Cheddar	412	25	0.5	34	0.5		22	720	-				5027632000388
 Marks & Spencer Cheese, Lighter Mature Cheddar	314	27.9	0.9	22	0.1	0.1	14	720	-		15		29056477
 Marks & Spencer West Country extra mature cheddar	416	25.4	0.1	34.9	0.1	0	21.7	720	-				29122738
-Our Finest Extra Mature Cheddar Cheese	400	23.3	3.3	33.3	0	0	20	633	-		30		0627735221731
+Our Finest Extra Mature Cheddar Cheese	400	23.3	3.3	33.3	0	0	20	633	-		30		0627735221731	cm cube:10
 Sainsbury's Mature Cheddar	417	25.3	0.7	35	0.7		21.7	720	-		30		00490979
 Waitrose duchy organic mature chedder slices	416	25.4	0.5	34.9	0.5	0	21.7	720	-				5000169600955
 Asda Extra Mature Cheddar Coleslaw	244	4.8	4.7	23	3.9		4.8	295	-		100		5063089492130
@@ -289,9 +289,9 @@ Nafsika's Garden Mature Cheddar Style Block	290	1.2	22	22	0		19.2	800	-				06282
 Truly grass fed Mature Cheddar Cheese ¦ MÛR Fromage Cheddar	400	26.7	0	33.3	0	0	20	767	-				0840202220178
 Violife Epic Mature Cheddar Style Block	300	1.3	20	23.3	0	0	23.3	867	-				0810934032271
 Morrisons Savers Grated Mature Cheddar Cheese	432	22.8	2.1	34.7	0.3	0.6	20.8	732	-		100		5010525382715
-Aldi 24 Month matured Christmas Pudding	322	3.5	58.9	7	37.9	4.5	3.9	98	-		100		4088600573250
+Aldi 24 Month matured Christmas Pudding	322	3.5	58.9	7	37.9	4.5	3.9	98	-		100		4088600573250	pudding:400
 Cathedral City Grated Mature Chedder	410	24.9	1.6	34.2	0.1		21.4	720	-				5000295149458
-Cathedral City Mature Cheddar Slices	414	25.2	0	34.8	0	0	21.4	720	-		21		5000295167162
+Cathedral City Mature Cheddar Slices	414	25.2	0	34.8	0	0	21.4	720	-		21		5000295167162	slice:21
 Matured Lancashire cream cheese	347	14.1	4.3	30.4	1.9	0	19.6		-				5059697727368
 Orkney coloured mature cheddar	416	25	0.1	35	0.1		22	720	-				5017838823294
 Président Mature Scottish Cheddar	400	26.7	0	33.3	0	0	23.3	733	-		30		5017838824321
@@ -300,12 +300,12 @@ Aldi Plant Menu Mature Block	295	0.2	16.9	23.7	0.1	6.4		2	-		100		4088600573458
 Asda Mature Cheesy Slices	276	15	9.9	20	5.9	1	9.9	787	-		100		5063089827420
 Cathedral City Snack Bar Our Mature Cheddar Original	414	25.4	0.1	34.9	0.1		21.7		-		24		5000295150935
 Collier's Extra mature cheddar cheese	416	25.4	0.1	34.9	0.1		21.7	669	-		100		5021254902648
-Costa Tomato And Mature Cheddar Croissant	293	8.5	29	16	5.2	1.5	9.6	366	-		135		5012547007232
-Emporium Mature Cheesy Slices	228	16.3	8.1	14	6.5	0	8.1	779	-		25		4061463767615
+Costa Tomato And Mature Cheddar Croissant	293	8.5	29	16	5.2	1.5	9.6	366	-		135		5012547007232	croissant:135
+Emporium Mature Cheesy Slices	228	16.3	8.1	14	6.5	0	8.1	779	-		25		4061463767615	slice:25
 Lidl Aberdoyle Dairies Scottish Mature Cheddar Slices	416	25.4	0.1	34.9	0.1	0.5	21.7	720	-		25		20675837
 Waitrose 50% Reduced Fat Mature British Cheddar	277	32.7	3	15			7.7	733	-		30		5063210067404
-Castello Extra Mature Cheddar Cheese (aged 17 months)	433	26.7	3.3	33.3	0	0	23.3	733	-		30		0233296808863
-Coombe Castle Mature Cheddar Cheese with Mustard	333	13.3	6.7	30	3.3	3.3	20	333	-		30		0034463013840
+Castello Extra Mature Cheddar Cheese (aged 17 months)	433	26.7	3.3	33.3	0	0	23.3	733	-		30		0233296808863	cm cube:10
+Coombe Castle Mature Cheddar Cheese with Mustard	333	13.3	6.7	30	3.3	3.3	20	333	-		30		0034463013840	cup:240
 Deluxe Irish Mature White Cheddar	408	25	0.5	34	0.1		19.8	669	-		100		4056489913467
 Deluxe Lockerbie Mature Coloured Cheddar	416	25.4	0.1	34.9	0.1	0	21.7	708	-		25		4056489896371
 Deluxe Mature Cheddar, Hatherwood IPA & Smoked Ham	311	12.4	3.9	27	1.5	1.5	18	397	-				4056489888055

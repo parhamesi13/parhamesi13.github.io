@@ -1,16 +1,16 @@
 Ocean Spray Craisins	325	0.5	82.5	0	72.5		0	0	1				0031200004154
-Craize Guava Toasted Snack Crackers	400	6.7	86.7	5	26.7	3.3	0	250		392	30		0860493002284
-Craize Sweet Corn Toasted Corn Crackers	400	6.7	83.3	6.7	13.3	3.3		533	3	392	30		0860001574913
-Ocean Spray Craisins Dried Cranberries	325	0	82.5	0	72.5	7.5	0	0	3		40		0031200004130
+Craize Guava Toasted Snack Crackers	400	6.7	86.7	5	26.7	3.3	0	250		392	30		0860493002284	cracker:2.5
+Craize Sweet Corn Toasted Corn Crackers	400	6.7	83.3	6.7	13.3	3.3		533	3	392	30		0860001574913	cracker:2.5
+Ocean Spray Craisins Dried Cranberries	325	0	82.5	0	72.5	7.5	0	0	3		40		0031200004130	cup:160
 Ocean Spray Craisins Infused with Pomegranate Juice	325	0.5	82.5	0	72.5	7.5	0	10	4		40		0031200003348
 Ocean Spray Craisins whole dried cranberries	322	0	76.1	0.7	72.5	6.4	0	8	3				0031200021113
 Ocean Spray Craisins Dried Cranberries Greek Yogurt	433	3.3	70	20	70	3.3	16.7	33	4	270 322 414	30		0031200029652
 Craisins Strawberry-flavored Dried Cranberries	334	0	85.1	0	73	9.1	0	0	4	330	33		0031200034458
 Ocean spray, craisins, sweetened dried cranberries, orange	334	0	85.1	0	73	9.1	0	0	4	330	33		0031200025456
 Craize Coconut Toasted Corn Crackers	500	7.1	67.9	17.9	25	10.7	14.3	357	3	392			0860493002277
-Craize Sweet Corn Cracker Crisp	400	6.7	83.3	6.7	13.3	3.3	0	533		392	30		0810157540058
+Craize Sweet Corn Cracker Crisp	400	6.7	83.3	6.7	13.3	3.3	0	533		392	30		0810157540058	cracker:2.5
 Ocean Spray Craisins Dried Cranberries Watermelon Flavored	344	0	82.1	0	72.9	6.1	0	0	4	330	33		0031200020659
-Ocean spray, craisins, dried cranberries, pomegranate, pomegranate	325	0	82.5	0	72.5	7.5	0	0	4	296	40		0031200002945
+Ocean spray, craisins, dried cranberries, pomegranate, pomegranate	325	0	82.5	0	72.5	7.5	0	0	4	296	40		0031200002945	cup:160
 Ocean spray, craisins, sweetened dried cranberries, original	357	0	82.1	0	71.4	7.1	0	0	3		28		0031200292568
 Ocean spray, craisins, dried cranberries fruit clusters, cranberry	429	7.1	75	10.7	32.1	10.7	0	107	4	330 422	28		0031200029416
 Craisins raspberry lemonade	334	0	82.1	0	72.9	27	0	0	-				0031200020611
@@ -19,6 +19,6 @@ Jenny Craig 3 Cheese Macaroni With Broccoli And Carrots	101	5.1	14.3	2.5	3	1.7	1
 Jenny Craig Cheesy broccoli	60	5	6	2		2			-		1		0655447006292
 Craisins Dried Cranberries	318	0.4	81.3	0	74.2	7.1	0	11	3		28		0031200461568
 Jenny Craig Cranberry Almond Cereal	395	7	81.4	7	25.6	4.7	0.5	326	4	422	43		0655447101270
-Craize Jalapeño Lime Toasted Snack Crackers	433	6.7	83.3	8.3	13.3	3.3	0	143	3	392	30		0810157540065
-Craig’s Chocolate Chip Cookie	400	5	56.7	20	35	1.7	11.7	600	-		60		0628678627017
+Craize Jalapeño Lime Toasted Snack Crackers	433	6.7	83.3	8.3	13.3	3.3	0	143	3	392	30		0810157540065	cracker:2.7
+Craig’s Chocolate Chip Cookie	400	5	56.7	20	35	1.7	11.7	600	-		60		0628678627017	cookie:60
 The Craic Irish Extra Mature Chefdat	433	26.7	0	36.7	0		23.3	733	-				5031153334150

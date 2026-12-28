@@ -13,11 +13,11 @@ Lucien Georgelin Fraise bio	178	0.5	45	0.5	44	1.9	0.1	20	4	440			3330720258090
 Lucien Georgelin Croc' Choc à la Pâte à tartiner	442	8.6	67	14.4	31.8	5.1	1.3	130	4	160a 322	30		3572420000405
 Lucien Georgelin Préparation Abricot Pomme	179	0.5	43	0.5	43	0	0.1	20	4	440	100		3330720251008
 Lucien Georgelin Croc'tout Choc	417	9	66	11	31	6.4	3.6	180	4	322	30		3572420000436
-Polar Georgia Peach	0	0	0	0			0	0	4		355		0071537003383
+Polar Georgia Peach	0	0	0	0			0	0	4		355		0071537003383	can:354.9
 Lucien Georgelin Preparation of Black Cherries & Morello Cherries	130	0.8	33.6	0.5	33.6	9.4	0.1	4	4	440			3330720244055
 Lucien Georgelin 4 Agrumes	202	0.5	49	0.5	48		0.1	20	4	440			3330720251091
 Lucien Georgelin Croc' Tout Choc à la pâte à tartiner	456	7.5	67	16	32	7	5	200	4	322 471	30		3572420000399
-Roar Georgia Peach Naturally Flavoured Vitamin Enhanced Beverage	4	0	1.9	0	0.4	0	0	21	4	296 330 960 968	532	1	0628250053265
+Roar Georgia Peach Naturally Flavoured Vitamin Enhanced Beverage	4	0	1.9	0	0.4	0	0	21	4	296 330 960 968	532	1	0628250053265	bottle:532
 Lucien Georgelin Abricot bio	182	0.5	44	0.5	43		0.1	32	4	440	100		3330720258106
 Lucien Georgelin Myrtille	213	0.5	51	0.5	49		0.1	20	4	440			3330720251114
 Lucien Georgelin Croc choc	446	7.9	66	15	35	4.8	5.7	176	4	322	30		3572420000481
@@ -28,51 +28,51 @@ Auchan Cancoillotte NatureIndication Géographique Protégée	156	14	0.5	11	0.5	
 Lucien Georgelin Poire Williams à la vanille	179	0.5	44	0.5	44	0	0.1	20	4	440	20		3330720251039
 Chef Georges Jambon cuit style maison	133	20	3.3	3.3	0		1	424	4				0055652075104
 Chef Georges	266	15.6	1.6	21.9	0		7.8	641	-				0055652070222
-Boulangerie Georges Pain	258	9.7	48.4	3.2	4.8	3.2	0.8	452	-		62		0069156001040
-George Pain blanc tranché épais	262	8.8	48.8	3.1	5	2.5	1.2	512	-		80		0069156001156
+Boulangerie Georges Pain	258	9.7	48.4	3.2	4.8	3.2	0.8	452	-		62		0069156001040	tranche:31
+George Pain blanc tranché épais	262	8.8	48.8	3.1	5	2.5	1.2	512	-		80		0069156001156	tranche:40
 Georges Pain 16 cereales	243	12.2	41.9	2.7	2.7	5.4	0.5	446	-		74		0069156001170
 Confiture mirabelle lucien georgelin	73	0	20	0	20		0	0	-				3330720258304
-Georges Pain George Blé Entier Tranché Épais	238	10	42.5	3.1	2.5			475	-		80		0069156001163
+Georges Pain George Blé Entier Tranché Épais	238	10	42.5	3.1	2.5			475	-		80		0069156001163	stice:40
 Sweet Georgia browns	486	5.7	38.6	34.3	25.7	4.3	10	121	-				00026008
 Edwards Georgia Style Pecan Pie	442	3.5	53.1	23.9	31	1.8	8	230	4	202 322 471	113		0041458021087
 Georgia Grown Fresh blueberries	83	1.1	21	0.5	14.4	3.5	0	1	1				0033383222417
-Georgia's Stuffed Baby Bella Mushrooms Artichoke, Spinach & Cheese Blend	111	7.8	3.3	7.8	2.2	1.1	5	178	4	202 235 460	90		0070475657146
+Georgia's Stuffed Baby Bella Mushrooms Artichoke, Spinach & Cheese Blend	111	7.8	3.3	7.8	2.2	1.1	5	178	4	202 235 460	90		0070475657146	cap:30
 Gold Peak Georgia Peach Tea	25	0	6.5	0	6.3	0	0	6	4	330	524		0049000067934
 Geonh Theoni Extra Virgin Olive Oil	800	0	0	93.3			13.3	0	-		15	1	5202631111420
-Georgia Grinders Hazelnut Butter	190	4	5	19	1	3	1.5	28	3		30		0851031005263
+Georgia Grinders Hazelnut Butter	190	4	5	19	1	3	1.5	28	3		30		0851031005263	tbsp:15
 Georgia Sourdough Rosemary Olive Oil Crackers	429	10.7	64.3	12.5	3.6	3.6	0	536	3		28		0850012544012
 Georgia Reds Red Hots Sausage	429	19.6	8.9	33.9	3.6	0	4.5	1343	4	110 129 250 316 326	56		0028042001922
 South Georgia Pecan Pecan halves	714	10.7	14.3	71.4	3.6	7.2	7.1	1	1		28		0646345330466
 Hint Georgia Peach	0	0	0	0	0	0	0	0	4		473	1	0184739001061
 South Georgia Pecan Pecan Pieces	714	10.7	14.3	71.4	3.6	10.7	7.1	0			28		0646345330435
 Burman's Georgia Style Sweet Heat BBQ Sauce	162	0	43.2	0	40.5	0	0	838	-				4099100343380
-George Delallo 100% Italian Pure Olive Oil	800	0	0	93.3	0		13.3	0	2		15	1	0072368720173
-George Delallo Red Wine Vinegar	0	0	0	0	0	0	0	0	2	224	15	1	0072368106038
+George Delallo 100% Italian Pure Olive Oil	800	0	0	93.3	0		13.3	0	2		15	1	0072368720173	tbsp:15
+George Delallo Red Wine Vinegar	0	0	0	0	0	0	0	0	2	224	15	1	0072368106038	tbsp:15
 George J. Howe Honey roasted sesame sticks	533	6.7	53.3	33.3	10	3.3	5	1267	4	415			0073171003682
 Georgia Peach Products Granola Barely Sweet	456	15.8	47.4	24.6	7	8.8	2.6	228	3		57		0094922356796
-George Delallo Mild giardiniera	8	0	1.5	0	1.5	1.5	0	860	4	102 211 222 330	65		0072368202761
-George Delallo Pitted Small Ripe Olives	133	0	6.7	13.3	0	0	3.3	847	3	579	15		0072368104409
-Georgia Honey Farm Wildflower Honey	333	0	85.7	0	76.2				2		21		0857306003217
+George Delallo Mild giardiniera	8	0	1.5	0	1.5	1.5	0	860	4	102 211 222 330	65		0072368202761	cup:130
+George Delallo Pitted Small Ripe Olives	133	0	6.7	13.3	0	0	3.3	847	3	579	15		0072368104409	olive:2.5
+Georgia Honey Farm Wildflower Honey	333	0	85.7	0	76.2				2		21		0857306003217	tbsp:21
 Nate’s Georgia Raw & Unfiltered Honey	326	0.6	81.7	0	79.8	0	0	4	2				0038778890325
-George Delallo San marzano tomatoes	22	0.9	4.3	0	3.5	0.9	0	78	3		115		0072368425184
+George Delallo San marzano tomatoes	22	0.9	4.3	0	3.5	0.9	0	78	3		115		0072368425184	cup:230
 George J. Howe George J Howe Company, Cranberry Superme	533	20	36.7	36.7	20	6.7	5	317	4	330 415	30		0073171027084
-George J. Howe Howe, Assorted Fruit Slices Candy	350	0	85	0	45	0	0	38	4	102 110 129 133 330	40		0073171006843
-Georgia Grinders Original Almond Butter	594	21.9	21.9	53.1	6.2	9.4	4.7	250	2		32		0851031005003
+George J. Howe Howe, Assorted Fruit Slices Candy	350	0	85	0	45	0	0	38	4	102 110 129 133 330	40		0073171006843	piece:13.3
+Georgia Grinders Original Almond Butter	594	21.9	21.9	53.1	6.2	9.4	4.7	250	2		32		0851031005003	tbsp:16
 Georgia Peach Products Tonic water	20	0	5.1	0	5.1			6	4	330	177	1	0094922786043
-Signature kitchens, curious george, flavored snacks, assorted fruit	391	0	87	2.2	39.1	0	0	43	4	102 110 129 133 296 903 905 905a	23		0021130501755
-Elev8 Georgia Peach Creamy Rice	343	5.7	77.1	0	0	2.9	0	343	-		35		0628942370779
+Signature kitchens, curious george, flavored snacks, assorted fruit	391	0	87	2.2	39.1	0	0	43	4	102 110 129 133 296 903 905 905a	23		0021130501755	pouch:23
+Elev8 Georgia Peach Creamy Rice	343	5.7	77.1	0	0	2.9	0	343	-		35		0628942370779	scoop:35
 George's Bloody Mary Mix	32	1.1	7.5	0	3.2	1.1	0	757	4	415	94	1	0070607900683
 Georges Monin Monin, Strawberry Fruit Puree, Natural Flavors	367	0	90	0	90	0	0	17	4	129 202 211 330 440	30	1	0738337883781
-Georgia style sweet honey bbq sauce, georgia style sweet honey	139	0	36.1	0	30.6	0	0	833	4	415	36		01307702
-Raw & unfiltered georgia honey	286	0	81	0	76.2			0	2		21		0038778890165
+Georgia style sweet honey bbq sauce, georgia style sweet honey	139	0	36.1	0	30.6	0	0	833	4	415	36		01307702	tbsp:18
+Raw & unfiltered georgia honey	286	0	81	0	76.2			0	2		21		0038778890165	tbsp:21
 Senfmühle J. Hündorf Georgsenfj	115	7.2	14.5	3.1	3.9		1.1	983	-		100		4260088250322
 George's Aloe Vera	10	0	2	0	0		0	0	-				0789287100640
 Trader Joe's Ajika Georgian Seasoning Blend	0	0	0	0	0		0	0	-				00683241
 Georgia's Natural Pomogranate juice	66	0.4	16.5	0	0	0		0	-		200	1	4860112620406
-GEORGIA Coffee Georgia Ice Cafe Au Lait	30	0.8	4.9	0.8				39	-		243		4902102160674
+GEORGIA Coffee Georgia Ice Cafe Au Lait	30	0.8	4.9	0.8				39	-		243		4902102160674	can:243
 Geo Chickpea and lentil dahl	104	5.4	16.4	3.2	2.4	5.8	0.4	200	3				5060005462239
 Organika nutrition 90 geoks SERVINGS Easy Dissolve + Micron	70	18	0	0	0	0	0	140			20		0620365206192
-George Pain de mie	250	8.3	48.3	3.3	5	1.7	0.8	500	-		60		0069156001057
+George Pain de mie	250	8.3	48.3	3.3	5	1.7	0.8	500	-		60		0069156001057	tranche:30
 Georges Boulangerie Hot Dog Buns	280	8	50	6	8	2	2	500	-		50		0069156002030
 Lucien Georgelin Cerise noire	200	0	46.7	0	40		0	0	-		15	1	3330720256379
 Geovita Organic Barley, Spelt & Lentil Blend	356	11.1	66.7	1.1	2.2		0	0	-				0813515020001
@@ -81,20 +81,20 @@ Frank's Red Hot Sweet & Spicy Georgia Style Cook-in-bag	267	7.7	51.1	2.4	12	5.2	
 Fromage st-george	367	23.3	3.3	30	3.3	0	20	2933	-				0060786700532
 George's Classic Dip French Onion	400	3.3	6.7	40	3.3	0	6.7	500	-		30		0628288750105
 Georges Firm unripened cheese	367	23.3	3.3	30	3.3	0	20	667	-		30		0060786502006
-Georges Pain blac tranché	250	8.9	48.2	2.7	5.4	1.8	0.9	500	-		56		0069156001149
-Georges White Sliced Bread	250	8.3	48.3	3.3	5		1	567	-		30		0069156001002
+Georges Pain blac tranché	250	8.9	48.2	2.7	5.4	1.8	0.9	500	-		56		0069156001149	slice:28
+Georges White Sliced Bread	250	8.3	48.3	3.3	5		1	567	-		30		0069156001002	slice:30
 Lucien Georgelin Coing	73	0	20	0	20		0	0	-				3330720258359
 Lucien Georgelin Préparation Poire Williams	73	0	20	0	20		0	0	-				3330720258403
 Lucien Georgelin Préparation orange	80	0	20	0	20		0	0	-				3330720258397
 Pains hot dog Georges	280	8	50	6	8	2	2	500	-				0069156002016
-Purdys Sweet Georgia brown	476	4.8	38.1	33.3	28.6	4.8	9.5	119	-		42		00016008
+Purdys Sweet Georgia brown	476	4.8	38.1	33.3	28.6	4.8	9.5	119	-		42		00016008	morceaux:14
 Purdys Vegan Sweet Georgia Browns	486	2.9	40	37.1	25.7	2.9	10	143	-		35		00016021
 St George Cheese Curds	367	23.3	3.3	30	3.3	0	20	667	-		30		0060786504000
 Geovita Organic Rice & Lentil Blend	356	15.6	62.2	3.3	0		0.7	0	-				0813515020025
-Geo Cider Rosé - Non Alcoholic	14	0.1	3.4	0	3.1	0	0	4	-		355	1	0853587000983
-Georgia Max Coffee	48	0.9	9	0.9	9				-		180	1	8935049500957
-Georgoudis Brothers Lasagna, Fresh Ready To Bake	140	7.2	15.2	5.6	2	2.4	2.4	47	-		250		0627987192827
-Purdys Milk Chocolate Sweet Georgia Browns	486	5.7	37.1	35.7	25.7	4.3	11.4	214	-		70		0628774441098
+Geo Cider Rosé - Non Alcoholic	14	0.1	3.4	0	3.1	0	0	4	-		355	1	0853587000983	can of cider:355
+Georgia Max Coffee	48	0.9	9	0.9	9				-		180	1	8935049500957	can:180
+Georgoudis Brothers Lasagna, Fresh Ready To Bake	140	7.2	15.2	5.6	2	2.4	2.4	47	-		250		0627987192827	de lasagne:1497
+Purdys Milk Chocolate Sweet Georgia Browns	486	5.7	37.1	35.7	25.7	4.3	11.4	214	-		70		0628774441098	package:70
 Mini milk chocolate sweet Georgia browns	452	4.8	38.1	33.3	28.6	2.4	11.9	131	-				00016012
 Roar Organic Georgia Peach	4	0	1.9	0	0.4	0	0		-				36049943
 Sweet Georgia Browns chocolate	514	5.7	37.1	34.3	25.7	2.9	11.4	157	-				00016000

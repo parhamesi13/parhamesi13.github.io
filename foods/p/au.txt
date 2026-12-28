@@ -1,10 +1,10 @@
-Universal Bakery Aussie Bites	500	7.7	57.7	26.9	26.9	7.7	7.7	346	4	500	26		0731216103987
+Universal Bakery Aussie Bites	500	7.7	57.7	26.9	26.9	7.7	7.7	346	4	500	26		0731216103987	piece:26
 Wasa Authentique	336	9	62	1.5	1	19	0.4	400	3		11		7300400481595
 Brooklea Greek 10% fat authentic yogurt	132	5.9	4.6	10	3.1	0	6.7	71	1		125		4088600060880
-Dare Autumn Harvest Whole Grain Crackers	444	11.1	61.1	19.4	5.6	11.1	2.2	833	-		18		0055653669357
-Kashi Whole Wheat Biscuits, Autumn Wheat	333	11.7	78.3	1.7	11.7	10	0	0	4		60		0018627116134
-Hovis Authentic Granary	255	10.3	46.4	2.4	3.3	3.6	0.6	406	4	300 472e	33		5010003000254
-Kashi Organic Autumn Wheat	333	11.1	77.8	1.9	13	11.1	0	2	-		54		0018627114970
+Dare Autumn Harvest Whole Grain Crackers	444	11.1	61.1	19.4	5.6	11.1	2.2	833	-		18		0055653669357	cracker:4.5
+Kashi Whole Wheat Biscuits, Autumn Wheat	333	11.7	78.3	1.7	11.7	10	0	0	4		60		0018627116134	biscuit:1.9
+Hovis Authentic Granary	255	10.3	46.4	2.4	3.3	3.6	0.6	406	4	300 472e	33		5010003000254	slice:33
+Kashi Organic Autumn Wheat	333	11.1	77.8	1.9	13	11.1	0	2	-		54		0018627114970	biscuit:1.9
 Cassegrain Aubergines cuisinées à la provençale	83	1.2	6.7	5.2	5.6	2.2	0.6	304	3		375		3083681093926
 Milbona Authentic Greek Natural Yogurt 5% Fat	94	7.8	4.5	5	4.2	0	3.6	59	1		100		4056489263951
 Auchan Petits pois carotte	50	2.8	7	0.4	3.7	4.1	0.1		-		130		0112121111111
@@ -12,14 +12,14 @@ Brooklea Greek 0% Fat Authentic Greek Yogurt	57	10.4	3.9	0	3.5	0	0	36	1		100		40
 Picard Aubergine, tomate, mozzarella gratin	136	4.2	8.6	9.2	2.7	1.2	2	128	3		225		3270160113040
 Aurora Tomates broyees et filtrees	32	1.6	5.6	0	3.2	2.4	0.1	32	3	330	125	1	0061659000704
 Dodoni Single Member – Agricultural Dairy Industry Of Epirus - Dodoni Feta Authentic Greek	257	17	0	21	0	0	15.7	1000	3		30		5201168215649
-M&S Food Authentic Brioche Rolls	369	9.6	53	12.7	10.3	1.8	7.5	445	4	330	35		00644846
+M&S Food Authentic Brioche Rolls	369	9.6	53	12.7	10.3	1.8	7.5	445	4	330	35		00644846	roll:35
 Auchan Mmm huile de sesame 25cl	900	0	0	100	0	0	16	0	2			1	3596710330645
 Nestlé Abuelita Authentic Mexican Hot Chocolate Drink Tablets	435	4.3	78.3	15.2	73.9	4.3	10.9	0	4	322 476	23		0028000157852
 Auchan Flocons d'avoine	372	14	59	7	0.7	10	1.3	8	3		40		3596710443673
-Boulder Canyon Authentic Foods Avocado Oil Canyon Cut Kettle Cooked Potato Chips Sea Salt 	500	7.1	57.1	28.6	3.6	3.6	5.4	643	3		28		0708163121937
+Boulder Canyon Authentic Foods Avocado Oil Canyon Cut Kettle Cooked Potato Chips Sea Salt 	500	7.1	57.1	28.6	3.6	3.6	5.4	643	3		28		0708163121937	chip:2
 Céréal bio Tendres carrés de blé aux aubergine, poivron, basilic	191	14	19	6	3.9	2.5	0.7	392	4		100		3175681225107
 Auchan Pain de mie à la farine complète* biologique	273	8.4	46	5.1	5.2	4.6	0.4	440	4		36		3596710473625
-Maggi Masala Festive Pack Authentic Indian Noodles	443	8.6	61.4	18.6	5.7	2.9	10	1386	4	330 412 451 500 627 631	70		0055000490955
+Maggi Masala Festive Pack Authentic Indian Noodles	443	8.6	61.4	18.6	5.7	2.9	10	1386	4	330 412 451 500 627 631	70		0055000490955	spice pack:70
 Danone Belux Zitrone Limette aus Soja	70	3.6	8.4	2	8.4	0.8	0.4	79	4	304 306 330 331 440	400		5411188138013
 Bisson Sablés authentiques Épeautre	450	8.7	67	15	18	5.9	1.3	124	3	392 500 503	12		3760005021307
 Dr. August Oetker Nahrungsmittel KG Bereich Tiefkühlkost Ristorante Pizza Vegetale	193	6.7	22	7.9	3.5	2	2.6	388	3	260 300 330	100		4001724039143
@@ -39,17 +39,17 @@ Aurora LE FETTUCCINE Egg pasta	220	8	41	2.5	2	2	1	0			60		0061659018204
 Olympus Authentic greek yogurt	134	7	4	10	4		6.2	72	1				5202178002335
 Aussie Outback Réglisse molle australienne	325	2.5	77.5	1.2	40		0.8	112	4	471 903	40		0055415630915
 Nestlé Authentic Indian Noodles	429	8.6	62.9	15.7	4.3	2.9	7.1	1157	4	330 412 451 500 627 631	70		0055000490306
-Aurora Italian Style Bread Crumbs with Romano Cheese	394	13.3	70	3.3	6.7	3.3	0	1633			30		0061659001251
+Aurora Italian Style Bread Crumbs with Romano Cheese	394	13.3	70	3.3	6.7	3.3	0	1633			30		0061659001251	cup:120
 Aurora Mediterranean Sea Salt Fine	0	0	0	0	0	0	0	39100			1		0061659002272
-Aurora Pure Avacoda Oil	800	0	0	90	0	0	15	0	2		10	1	0061659023147
+Aurora Pure Avacoda Oil	800	0	0	90	0	0	15	0	2		10	1	0061659023147	tp:5
 Nuii Salted caramel & Australian macadamia	360	3.8	38	21	30	0.9	12	112	4	322 412 440 471 476	90		5900130030630
 Aurora Chicken Broth	2	0.2	0.4	0	0.4	0	0	276	-		250	1	0061659022621
 Bjorg Terrine Aubergine	197	5.2	8.3	15	0.8	3.9	1.8	440	3				3229820174891
 Cassegrain Premium Auberginen	83	1.2	6.7	5.2	5.6	2.2	0.6	304	3		185		3083681017779
 Maison Tino Parmentier de boeuf Aubrac	172	6.3	11	11	1.7	1.7	3.6	316	3		100		3338310000296
-Autumn's Gold Grain-free Toasted Coconut Almond Granola	630	14.8	37	48.1	20.6	7.4	14.4		3		27		0016000469655
+Autumn's Gold Grain-free Toasted Coconut Almond Granola	630	14.8	37	48.1	20.6	7.4	14.4		3		27		0016000469655	cup:108
 Asda Authentic greek yoghurt	133	6.2	4.2	10	4.2	0	6.9		1		125		5057172695645
-Esti Authentic greek lemon hummus, lemon	329	7.1	14.3	28.6	0	7.1	3.6	393	3	330	28		0855616007109
+Esti Authentic greek lemon hummus, lemon	329	7.1	14.3	28.6	0	7.1	3.6	393	3	330	28		0855616007109	tbsp:14
 Auchan Cheez	201	8	4	17	3.7		12	1			100		5601002124098
 Michel & Augustin Sablés Parmigiano Reggiano	510	9	50	29	4	6.5	19	680	4		100		3701239902543
 Michel et Augustin L'incroyable Mousse, chocolat noir	384	6.8	29	27	28	3.3	15	40	4		100		3760122966000
@@ -64,11 +64,11 @@ Michel et Augustin Grand cœur fondant, chocolat noisettes	510	6.1	59	27	40	3.9	
 Auchan Pain grillé à la farine complète BIO	377	11	70	4.2	4.5	7.6	0.5	560	3	300	20		3596710307319
 Auchan Duo De Génoises	369	5.1	57	13	35	1.5	7.5	156	4	450 471 500 503	28		3596710756476
 Auchan Vinaigre Balsamique de Modène 6% d'acidité	138	0.8	33	0.1	29	0.8	0.1	0	2			1	3596710324453
-Aunt Millie's Honey Wheat Bread	257	10.1	45.6	2.4	7	6.7	0.4	85	4	282 322 330 481	28		0071314047999
-Aurora Organic Walnuts	667	16.7	13.3	66.7	3.3	6.7	6.7		1		30		0655852008119
+Aunt Millie's Honey Wheat Bread	257	10.1	45.6	2.4	7	6.7	0.4	85	4	282 322 330 481	28		0071314047999	slice:28
+Aurora Organic Walnuts	667	16.7	13.3	66.7	3.3	6.7	6.7		1		30		0655852008119	cup:120
 Aunty's Steamed Puddings	294	3.3	57.3	4.1	42.2	0.8	1.2	12	4	200 202 322 339 415 420 422 440 450 471 500	100		9417986933795
 Michel et Augustin Vache à boire vanille de Madagascar	67	3	11	1.3	8.9	0.5	0.9	32	4			1	3760122960749
-Autumns Gold	600	17.1	31.4	48.6	17.1	8.6	12.9	0	3		35		0016000140646
+Autumns Gold	600	17.1	31.4	48.6	17.1	8.6	12.9	0	3		35		0016000140646	bar:35
 Auchan 72% Noir intense	575	8.5	33	43	29	11	26	8	4		10		3245678046548
 Auchan Muesli Crocant Noix	457	11	60	17	18	7.4	2	64	4	306	45		3596710548842
 Cassegrain Aubergines compotées & Blé 1/2	104	2	8.1	6.2	5.3	3.8	0.8	368	3		188		3083681168419
@@ -77,21 +77,21 @@ Auchan Bio Soja Bio	38	3.5	1.3	1.9	0.6	0.6	0.4	4	1		200	1	3596710307555
 Auchan Muffins complet	243	11	40	2.8	5.5	6.7	0.3	292	4	200 282	62		3596710530533
 Auchan Noisette bio	59	0.9	4.1	4.1	3.5	1	0.3	40	3		200	1	3596710481330
 Carrefour Aubergines à la provençale	78	1.1	6.5	4.7	5.1	2.5	0.6	308	4	270 330			3560070331673
-Aurora Antipasto Calabrese	67	0.7	3.3	6.7	0		0.7	1067			30		0061659009431
+Aurora Antipasto Calabrese	67	0.7	3.3	6.7	0		0.7	1067			30		0061659009431	cup:300
 Sunborova Australian Calrose Brown Rice	356	6.7	71.1	2.2	0	4.4	0	0			45		0777455306116
 Morrison's Authentic Luxury Greek Yogurt	131	6	4.3	10	3.3	0	7.1	48					5010525259604
-Yucatan Authentic Guacamole Mild	167	3.3	10	15	3.3	6.7	1.7	450	4	330 415	30		0767119521696
+Yucatan Authentic Guacamole Mild	167	3.3	10	15	3.3	6.7	1.7	450	4	330 415	30		0767119521696	tbsp:15
 Auchan Instant porridge	370	20	51	7.9	1.3	7.8	1.9	80	4	955	100		5608394841022
 Aura cacia Essential Oil	120	2	24	2	6		0.2	0	4	321			0628154048763
 Aurora Panko	367	10	76.7	0	3.3	7.2	0	150	4				0061659018969
-Aurora Plain Bread Crumbs	367	13.3	70	3.3	6.7	3.3	0	800	4	270 282 322 412	30		0061659020429
+Aurora Plain Bread Crumbs	367	13.3	70	3.3	6.7	3.3	0	800	4	270 282 322 412	30		0061659020429	cup:120
 Aurora Potato Gnocchi	129	3.6	33.7	0.1	7.2	1.2	0	602	-		83		0061659017900
-Reko Pizzelle The authentic Italian styled waffle cookie	140	2	19	6	8		0.5	10	-		40		0063054710004
+Reko Pizzelle The authentic Italian styled waffle cookie	140	2	19	6	8		0.5	10	-		40		0063054710004	cookie:10
 Auchan Petits Pains Grillés Complet sans sucres ajoutés biologique	388	12	68	5.7	2.2	8.5	0.5	480	4	300	12		3596710458141
-Aurora Anchovy Paste	200	26.7	0	10	0	0	3.3	7400	-		15		0061659000629
+Aurora Anchovy Paste	200	26.7	0	10	0	0	3.3	7400	-		15		0061659000629	tbsp:30
 Aurora Fusilli	353	14.1	71.8	1.2	3.5		0.6	0	-				0061659020634
-Aurora Wildflower Honey	333	0	81	0	81				2		21		0061659023154
-Gadoua Pain de Ménage Blanc Authentique Tranché Épais	260	9.4	47.9	3.1	4.2	3.1	1	385	-		90		0056573053820
+Aurora Wildflower Honey	333	0	81	0	81				2		21		0061659023154	tbsp:21
+Gadoua Pain de Ménage Blanc Authentique Tranché Épais	260	9.4	47.9	3.1	4.2	3.1	1	385	-		90		0056573053820	tranche:45
 Auchan Bio Sirop d'agave bio	296	0.5	71	0.5	69	5.8	0.1	20	1			1	3596710539062
 Kashi Organic Promise Autumn Wheat Cereal	333	11.1	77.8	1.9	13		0	2	-				0018627597537
 Auchan pain de mie	265	8.6	43	4.8	5.3	7.6	0.7	400	4	282 300 471	39		3596710556618
@@ -139,7 +139,7 @@ Bisson Sablés authentiques - citron	454	6.9	69	16	18	3	3.3	184	4	392 500 503			
 Steak haché Charal authentique	170	20	0	10	0	0	3.9	90	1		125		3181232519137
 Marks & Spencers Authentic Greek Yogurt Natural	96	8.8	4	5	3.3	0.5	3.5	59	-		125		29481392
 Auchan Vinaigre de cidre5% d'acidité	4	0.4	0.1	0.1	0.1	0.4	0.1	0	2			1	3596710308972
-Auchan Amandes grillées sans sel ajouté	640	29	8.4	52	4.4	11	4	0	1		200		8435177058592
+Auchan Amandes grillées sans sel ajouté	640	29	8.4	52	4.4	11	4	0	1		200		8435177058592	sac:200
 Auchan Filets de Maquereaux blancs nature	198	26	0.5	10	0.5	0.5	3.1	400	3				3596710528530
 Michel et Augustin Vache à boire myrtilles sauvages	69	2.5	12	1.3	9.4	0.5	0.9	32	4			1	3760122960770
 Auchan Sauce tomate basilic	50	1.6	4.8	2.1	4.7	2.7	0.3	400	3				3596710472024
@@ -154,7 +154,7 @@ Auchan Filets de maquereaux blancs grillés nature	187	27	0.5	8.8	0.5	0.5	2.6	36
 Autres secs Mon premier petit beurre pépites de chocolat	453	6.1	76	13.2	24.7	2.7	8.2	190	4	170 322 336 500	100		3041091200594
 Auchan Mon moment fromager	252	4.5	3	25	3	0	16	400	3		20		3596710524501
 Auchan Bio BIOTartine et cuisine - Doux	522	0.5	0.5	58	0.5	0.5	15	180	4	322	10		3596710424634
-Delta Yogurt Greco Autentico	57	9.6	3.8	0.1	3.8	0	0.1	47	1		150		5201037712439
+Delta Yogurt Greco Autentico	57	9.6	3.8	0.1	3.8	0	0.1	47	1		150		5201037712439	vasetto:150
 Auchan Bio Yaourts entier NATURE issu de l'agriculture biologique	66	3.4	5	3.5	4.8	0.5	2.3	48	3		125		3596710337217
 Auchan Tartines croquantes au froment	388	12	74	3.4	3.5	6.2	0.5	480	3		30		3596710531585
 Autour du riz Ramen express - Nouilles de riz demi-complet	362	7.5	76	2.2	0.5	4	0.7	136					3760275572578
@@ -163,7 +163,7 @@ Auchan Sucre roux pur canne cassonade	380	0.5	95	0.5	95	0.5	0.1	4	2				359671053
 Auchan Muesli croustillant chocolat noir et noisettes	450	9.3	54	19	18	14	5.8	188	4	306 322	45		3596710548828
 Chêne d'argent Französischer Frischkäse aus Ziegenmilch	148	8	2	12	2	0	8.4	400	3		28		20195601
 Auchan Poudre cacaotée bio 32% de cacao	67	3.5	9.2	1.6	8.7	0.7	1	40	3		200		3245678049204
-Eridanous Sauce tomate aubergine grillée	111	1.6	8.3	7.2	6.4	3.2	1.2	328	3	330	125		20616489
+Eridanous Sauce tomate aubergine grillée	111	1.6	8.3	7.2	6.4	3.2	1.2	328	3	330	125		20616489	cup:250
 Trader Joe's Authentic Greek Feta in Brine	286	17.9	3.6	25	0	0	14.3	1214	3		28		00862325
 Auchan Queijo	354	23.8	0	28.8	0	0	18.8	629	3		100		5601002110794
 Auchan Fromage Blanc 3% Nature	70	7.5	3.3	3	3.3	0.5	1.9	40	3		100		3596710543823
@@ -175,21 +175,21 @@ Auelina Rolled Oats	375	12.5	67.5	7.5	2.5	10.6	2.5	0	1				7592450000080
 Aurora Natural Original Vanilla Crunch Granola	433	6.7	76.7	10	30	3	0	100	4		50		0655852000267
 Auchan Grana Padano Grattugiato	398	33	0	29	0	0	18	600	3	1105	10		3596710537754
 Best Express Foods Aussie Bar	474	7.9	42.1	31.6	18.4	7.9	4	197	4	202 500	38		0731216105783
-Darrell Lea Australian Licorice Mixed Fruit	333	3.3	76.7	3.3	36.7		0	100	4	160a 163 296 330 422 903	30		0811737089318
-Darrell Lea Australian Licorice Original	333	3.3	73.3	3.3	33.3		0	67	4	150c 471 903	30		0811737007503
+Darrell Lea Australian Licorice Mixed Fruit	333	3.3	76.7	3.3	36.7		0	100	4	160a 163 296 330 422 903	30		0811737089318	piece:6
+Darrell Lea Australian Licorice Original	333	3.3	73.3	3.3	33.3		0	67	4	150c 471 903	30		0811737007503	piece:6
 SOURCE OF Brooklea PROTEIN AUTHENTIC GREEK YOGURT	142	5	12.1	8	9.2	0.8	5.7	47	4		100		4069365118207
-SureLife Foods Aussie Bites	464	7.1	57.1	25	28.6	7.1	7.1	321	4	500	28		0731216105578
+SureLife Foods Aussie Bites	464	7.1	57.1	25	28.6	7.1	7.1	321	4	500	28		0731216105578	cookie:28
 Sweet Harvest Apples Auce	79	0	19.8	0	16.7		0	0	3				4099100077858
-Aunt Millie's Country Buttermilk Bread	258	8.8	47.1	2.9	5.9	2.9		500	4	322 330 481	34		0071314102001
-Darrell Lea Australian Licorice Strawberry	333	3.3	73.3	1.7	36.7		0.7	91	4	296 330 422	30		0811737007510
-A. Wilson's Authentic Sourdough	240	7.4	48.4	1.3	3.4	2.9	0.3	787	3		38		5010092843015
-Aunt Hatties Resturaunt Hamburger Buns	273	7.6	53	4.5	7.6	1.5	0.8	545	4	200 282 471 481 517 930	66		0070821308494
-Donkey Brands Donkey authentic tortilla chips	464	7.1	71.4	17.9		7.1	1.8	125	3		28		0894346001162
+Aunt Millie's Country Buttermilk Bread	258	8.8	47.1	2.9	5.9	2.9		500	4	322 330 481	34		0071314102001	slice:34
+Darrell Lea Australian Licorice Strawberry	333	3.3	73.3	1.7	36.7		0.7	91	4	296 330 422	30		0811737007510	piece:6
+A. Wilson's Authentic Sourdough	240	7.4	48.4	1.3	3.4	2.9	0.3	787	3		38		5010092843015	slice:38
+Aunt Hatties Resturaunt Hamburger Buns	273	7.6	53	4.5	7.6	1.5	0.8	545	4	200 282 471 481 517 930	66		0070821308494	bun:66
+Donkey Brands Donkey authentic tortilla chips	464	7.1	71.4	17.9		7.1	1.8	125	3		28		0894346001162	chip:2.3
 Aunt Penny's Black beans	79	5.6	14.3	0	0.8	3.8	0	95	3		130		0071240386001
-Aunt Sue's Honey	286	0	81	0	76.2	0	0	0	2		21		0018700000190
-Aurora naturals Organic French Lentils	343	25.7	65.7	0	2.9	31.4		29			35		0655852006405
-Aunt Millie's Fiber & Flavor Potato Bread	216	6.5	51.6	3.2	6.5	6.5		484	4	1400 270 282 322 330 341 471	31		0071314105064
-Aunt Millie's Sourdough Bread	268	9.8	48.8	2.4					-		41		0071314049559
+Aunt Sue's Honey	286	0	81	0	76.2	0	0	0	2		21		0018700000190	tbsp:21
+Aurora naturals Organic French Lentils	343	25.7	65.7	0	2.9	31.4		29			35		0655852006405	tbsp:17.5
+Aunt Millie's Fiber & Flavor Potato Bread	216	6.5	51.6	3.2	6.5	6.5		484	4	1400 270 282 322 330 341 471	31		0071314105064	slice:31
+Aunt Millie's Sourdough Bread	268	9.8	48.8	2.4					-		41		0071314049559	slice:41
 Easy Tiger Austin Sourdough Boule	246	7	52.6	0	0		0	579	-				0637776484620
 Abu auf Date biscuit	398	4.1	69	11.6	37	0	0	52	-				6223001690269
 Aurada Rosquillas con chocolate blanco	512	6.5	64.7	25					-		34		2004060104140
@@ -209,31 +209,31 @@ Monster Energy Juiced Aussie Lemonade Style	42	0	10.6	0	9.6			31	4	202 296 330 3
 Audrey's Patisserie Blueberry and Cream Cheese Flavour Danish	359	4.2	43	19	13.4	1.4	8.5	261	4	102 110 133 1520 171 202 211 270 282 330 331 410 412 415 435 491	142		0067585682816
 Audrey's Patisserie Cherry and Cream Cheese Flavour Danish	359	4.2	43.7	19	14.1	0.7	8.5	261	4	102 110 133 1520 171 202 211 270 282 330 410 412 415 435 491	142		0067585682823
 Audrey's Patisserie Chocolate Cupcakes	354	2.7	61.1	11.5	46	1.8	4	540	4	150c 171 200 202 322 330 341 406 412 415 422 435 450 452 471 472e 481 491 500	113		0067585682052
-Auga Soupe au curry épicée	76	1.2	7.2	4.8	3.6	1.2	4.4	368	3		250	1	4779039731419
+Auga Soupe au curry épicée	76	1.2	7.2	4.8	3.6	1.2	4.4	368	3		250	1	4779039731419	cup:250
 Auger Pain blé entier style italien	257	9.5	48.6	4.1	2.7	5.4	0.4	365	4	282 322			0773213044115
 Aunt Jemima Lite 50% less calories than original syrup	178	0	44.4	0	42.2		0	33	4	150c 200 211 452 466	45		0055577105948
 Aurora Chapelure sans gluten	333	6.7	76.7	1	0	0	0.3	367	3		30		0061659018471
 Aurora Egg pasta Tagliatelle	375	15	70	4.4	2.5	3.8	0.6	38			80		0061659018211
-Authentic Asia Shrimp Wonton Soup with Noodles	97	5.8	16.7	0.8	2.3	1.2	0.2	744	4	500 501 627 631	258		0628451143222
-Darrell Lea Soft Australian Liquorice Traditional	325	2.5	75	1.2	37.5	2.5	0.2	75	4	471 903	40		0811737007701
+Authentic Asia Shrimp Wonton Soup with Noodles	97	5.8	16.7	0.8	2.3	1.2	0.2	744	4	500 501 627 631	258		0628451143222	bowl:258
+Darrell Lea Soft Australian Liquorice Traditional	325	2.5	75	1.2	37.5	2.5	0.2	75	4	471 903	40		0811737007701	piece:6.7
 Mutti Passata von Tomaten aus Emilia	44	1.8	8	0.5	7		0.1	92	3				8005110001895
 Yucatan Guacamole authentic	167	0	10	15	3.3	6.7	1.7	406	4	330 415	30		07172104
 Audrey's Patisserie Glazed Honey Bun	401	6.3	51.4	19	25.4	1.4	7	268	4	171 202 211 282 406 412 415 450 471 481 500 510 517	142		0067585682830
 Audrey's Patisserie Puffed Wheat Square	444	3.3	65.6	20	35.6	2.2	7.8	178	4	150a 1510 202 322 330	90		0067585681062
-Aurora, Thon Pâle Entier, 99g	157	27.1	0	4.3	0	0	0.7	400	3		70		0061659000414
+Aurora, Thon Pâle Entier, 99g	157	27.1	0	4.3	0	0	0.7	400	3		70		0061659000414	can drained:70
 Autumncrisp Green Seedless Grapes	73	0.7	15.7	0.2	15.5	0.9	0.1	2	1				4099100225617
-Kraft BBQ autre douce	233	0.3	53.3	1.7	50	0	0	533	4	415	30	1	0068100078503
+Kraft BBQ autre douce	233	0.3	53.3	1.7	50	0	0	533	4	415	30	1	0068100078503	tbsp:15
 Loblaws Authentically Boiled Mini Bagels - Plain	140	5	29	0.4	4	2	0.2	280	4	1100 1101 1104	42		0262060705008
 Pegi Authentic Belgian Waffle	429	5.9	52	22	24		12	296	4	300 322 471			5412794957340
 Aurora Bouillon Légumes	6	0	1.6	0	1.2	0	0	228	4		250	1	0061659019843
 Stonemill Multigrain Rye Authentic Sourdough	265	8.8	45.6	4.4	1.5		0.6	309	4	330			0068721630425
-Aurora Sundried Tomatoes	259	14.8	55.6	2.8	37	13	0.4	2093	-		54		0061659018228
+Aurora Sundried Tomatoes	259	14.8	55.6	2.8	37	13	0.4	2093	-		54		0061659018228	cup:54
 Brooklea Greek Authentic Yogurt with Strawberry	77	8.5	10.4	0	9.2	0.3	0	42	4	440	150		4088600180762
 ? Woodstove-baked 15 authentic Bagels	318	9.4	58.8	4.7	7.1	2.4	0.6	388	-		85		0674165000115
 Aunt Jemima Sirop De Table (original)	320	0	80	0	48	0	0	0	4	150 200 211 452 466			0055577105979
 Aurora Filets d'anchois plats	200	26.7	0	10	0	0	2	6000	-				0061659000056
 Aurora Grapeseed oil	800	0	0	93.3	0		6.7	0	2			1	0061659016422
-Aurora Roasted Peppers	19	0.8	3.8	0	1.5	0.8	0	200	-		130		0061659001893
+Aurora Roasted Peppers	19	0.8	3.8	0	1.5	0.8	0	200	-		130		0061659001893	cup:260
 Calavo de Mexico SA de CV Authentic Guacamole	167	3.3	10	13.3	0		1.7	383	-				0070740616359
 Aunt Jemima Butter Flavour Syrup	400	0	97.8	0	64.4			11	4		45	1	0055577105986
 Autumn's Gold Grain Free Granola Bar	200	4	11	16	6	3	4.5	22000					0065633144583
@@ -242,29 +242,29 @@ Aurora Black beans	104	7.2	18	0.6	0.4	5.2	0.1	292	-				0061659012929
 Aurora Cherry Tomatoes	36	2.4	6.4	0	4	2.4	0	52	-		125	1	0061659017696
 Aurora Coeurs d’artichauts en quartier	83	1.7	6.7	6.7	1.7		0	300	-				0061659000094
 Aurora Conchiglie rigate	353	12.9	70.6	1.2	3.5	1.2	0.4	0	-		85		0061659020771
-Aurora Garlic Minced	100	4	20	0	0	0	0	0	-		5		0061659022980
+Aurora Garlic Minced	100	4	20	0	0	0	0	0	-		5		0061659022980	tsp:5
 Aurora Lentilles	96	6	16.4	0.4	0.4		0	272	-				0061659000254
 Aurora Pandoro	412	9	44	24	20	1.2	13	400	-				0061659021310
 Aurora Panettone	373	7.2	50.6	16.9	26.5	2.4	8.4	145	-				0061659019423
 Aurora Sauce arabiata piquante	80	1.6	4.8	7.2	3.2		0.8	336	-				0061659016927
 Aurora Taralli Baresi fennel	467	10	66.7	16.7	0	3.3	0	633	-				0061659007635
 Aurora Traditional Panettone	380	8	48	18	23	2	10	150	-				0061659021303
-Live Authentic Plant-Based Kimchi	50	1.3	10	0	3.3	1.7		533			30		0627916000520
+Live Authentic Plant-Based Kimchi	50	1.3	10	0	3.3	1.7		533			30		0627916000520	tbsp:10
 Aurora Arborio rice	360	0	80	0	0	1.1	0	1					0061659000506
 Aurora Lupins en saumure	112	16	7.2	2.4	0.8	3.2	0.2		-				0061659020894
 Aurora Taralli Baresi	476	9.5	61.9	19	0	0	1.4	476					0061659007611
 Royal Authentic Basmati Rice	356	8.9	80	1.1	0	2.2	0.4	0	-				0745042101048
 Aubergines grillées	97	1.1	8.3	6.9	2.8	5.6	0.8	250	-				0055789001083
-Aunt Sarah's Almond Chocolate Bar	511	6.7	53.3	31.1	46.7	2.2	24.4	100	-		45		0059817001489
+Aunt Sarah's Almond Chocolate Bar	511	6.7	53.3	31.1	46.7	2.2	24.4	100	-		45		0059817001489	bar:90
 Aurora Chiken broth	4	0.4	0.4	0	0.4		0	344	-				0061659019836
 Aurora Lime Juice	26	0.4	8.9	0	2.5	0.4	0		-				0061659022003
 Aurora Marinated artichoke hearts	83	0	6.7	6.7	0	0	0	300	-				0061659000261
-Aurora Pate alimentaire	365	12.9	76.5	1.2	3.5	1.2	0.6	0	-		85		0061659020658
+Aurora Pate alimentaire	365	12.9	76.5	1.2	3.5	1.2	0.6	0	-		85		0061659020658	cup:113.3
 Aurora White kidney beans	100	6.8	17.2	0.4	0.4	4.8	0.1	288	-				0061659000230
-Authentic Asia Green Thai Curry	143	5.4	19.1	4.9	1.7	0.9	4	234	-		350		0628451143185
+Authentic Asia Green Thai Curry	143	5.4	19.1	4.9	1.7	0.9	4	234	-		350		0628451143185	box:350
 Cedar Aubergines farcies	180	3	19	12	0		1	780	-				0062356540074
-Farm Boy Authentic Stone-Baked Mushroom And Black Truffle Oil Flatbread	237	9.3	29.3	9.3	2.3	1.4	4.7	251	-		215		0808912010588
-Front Street Bakery Pain calabrese italien authentique	260	8	52	0.8	0	2	0.2	440	-		50		0057627223855
+Farm Boy Authentic Stone-Baked Mushroom And Black Truffle Oil Flatbread	237	9.3	29.3	9.3	2.3	1.4	4.7	251	-		215		0808912010588	flatbread:430
+Front Street Bakery Pain calabrese italien authentique	260	8	52	0.8	0	2	0.2	440	-		50		0057627223855	bread:500
 Smoky Bay Australia 0%	32	0.2	6.9	0	4.8	0	0	21	-		188	1	0057496013564
 Darrell Lea Australian Licorice Strawberry Flavour	350	2.5	77.5	1.2	37.5		0.2	88	-				0811737007718
 Aurora Hot & Spicy Bread Crumbs	367	13.3	73.3	5	10	6.7	0	1200	-		30		0061659023031
@@ -274,50 +274,50 @@ Patak's Aubergine Pickle	381	2.1	34.5	24.8	33.4		1.7	1600	3	260			5011308000901
 Sainsbury's Sun-dried tomato & grilled aubergine sauce	53	1.2	5.6	2.4	5	2.7	0.4	280	3	270			00373432
 Ottolenghi Roasted Aubergine & Tomato Sauce	150	1.8	7.2	12	4.9	1.8	1.8		4	160c 330	100		5030343840518
 Greek Family Farm Feta aus Schaf- & Ziegenmilch	287	18	0.5	24	0.5		17	960	3				5200112660795
-Trader Joe's Aussie style chocolate creme sandwich cookies	500	5.6	63.9	25	41.7	2.8	16.7	125	4	160c 322 330 500 503	36		00645829
-Trader Joe's Salsa Autentica	33	0	6.7	0	3.3	0	0	833	3		30		00015356
+Trader Joe's Aussie style chocolate creme sandwich cookies	500	5.6	63.9	25	41.7	2.8	16.7	125	4	160c 322 330 500 503	36		00645829	cookie:18
+Trader Joe's Salsa Autentica	33	0	6.7	0	3.3	0	0	833	3		30		00015356	tbsp:15
 Autocrat Coffee syrup	338	0	84.5	0	67.6		0	0	4	150c 202		1	0011151800326
-Brooklea Greek Authentic Yogurt with Honey	87	8.1	13.7	0	10.8	0.1	0	40	4	440	150		4088600447117
+Brooklea Greek Authentic Yogurt with Honey	87	8.1	13.7	0	10.8	0.1	0	40	4	440	150		4088600447117	pot:150
 Woolworths Australian Canola Oil Spray	792	0	1	89	1	0	6.6	5	4	322 943a 944	5		9300633207359
-Augason Farms Scrambled egg mix	556	38.9	16.7	38.9	16.7	0	11.1	778	3		18		0078716901584
+Augason Farms Scrambled egg mix	556	38.9	16.7	38.9	16.7	0	11.1	778	3		18		0078716901584	tbsp:9
 Aunt Bessie's Crispy Homestyle Mini Roasties	116	1.9	19	3.1	1	1.8	0.4	125	4	1400 150	100		5000227506267
 Surlat Balance Perfecto Rica & Natural 100% Auténtica Entera	59	3.1	4.9	3.1	4.7	0	1.6	42	1		200	1	7808709503944
 REWE Beste Wahl Fairtrade Orangensaft aus Orangensaftkonzentrat	44	0.7	9	0	9	0.2	0	0	1		100	1	4388860268560
 Aussie Bites	466	8.7	52	26	29	7.5	7.7	360	4	500	26		7312161040911
 Co Op Sundried tomato, pecorino and aubergine cappellacci	204	7.8	25	7	4.4	4.8	2.6	232	4	300			5000128685368
 Pure Aua Bell Vie Sparkling Water	0	0	0	0	0	0	0	0	1		355	1	4099100124347
-Aunt Millie's Cracked Wheat with Whole Grain Bread	258	9.7	45.2	3.2	6.5	3.2	0	403	4	150c 322 330 471 481	31		0071314102216
-Bettergoods Authentic Italian Marinara Pasta Sauce	72	0.8	6.4	4.8	4	1.6	0.8	320	3		125		0194346208173
-Michel et Augustin Bag 15 Cookie Squares Dark Chocolate	500	7.7	65.4	23.1	30.8	3.8	15.4	231	4	322	26		0812668020630
+Aunt Millie's Cracked Wheat with Whole Grain Bread	258	9.7	45.2	3.2	6.5	3.2	0	403	4	150c 322 330 471 481	31		0071314102216	slice:31
+Bettergoods Authentic Italian Marinara Pasta Sauce	72	0.8	6.4	4.8	4	1.6	0.8	320	3		125		0194346208173	cup:250
+Michel et Augustin Bag 15 Cookie Squares Dark Chocolate	500	7.7	65.4	23.1	30.8	3.8	15.4	231	4	322	26		0812668020630	cookie:8.7
 Thai Authentic Sweet Chili Sauce	176	0	41.2	0	41.2	0	0	1294	4	160c 260 330 415	17		0023907700378
-Trader Joe's AUTUMNAL HARVEST Creamy PASTA SAUCE	80	0.8	9.6	4.8	6.4	1.6	2.8	400	3	330	125		00552691
-Brach's mellowcreme autumn mix candy	367	0	90	0	73.3	0	0	233	4	102 110 127 129 133 322 428 904	30		0041420028670
-Daelmans The Authentic Dutch Stroopwafels Minis	424	3.1	62.5	21.9	31.2	0	12.5	250	4	322 330 471 500	32		0875311007013
+Trader Joe's AUTUMNAL HARVEST Creamy PASTA SAUCE	80	0.8	9.6	4.8	6.4	1.6	2.8	400	3	330	125		00552691	cup:250
+Brach's mellowcreme autumn mix candy	367	0	90	0	73.3	0	0	233	4	102 110 127 129 133 322 428 904	30		0041420028670	cup:179.6
+Daelmans The Authentic Dutch Stroopwafels Minis	424	3.1	62.5	21.9	31.2	0	12.5	250	4	322 330 471 500	32		0875311007013	waffle:8
 Nana's Authentic Tortilla Chips	357	3.6	28.6	25	0		1.8	89	3				0034392101564
 Panera Bread Autumn Squash Soup	97	1.2	12.2	4.9	8.2	1.2	3.3	335	4	330 410	240		0077958690133
-Rossetti Authentic Deli Meats Prosciutto Italiano	212	28.2	0	10.6	0	0	3.5	2116	3		28		0850042044223
-Trader Joe's Italian Linguine Authentic Italian Pasta	353	12.3	72.3	0.9	0	3.5	0	0	1		57		00479097
-Aunt Millie's Bakeries Bread, made with whole grain	263	8.8	49.1	3.5	5.3	3.5	0	491	4	270 282 322 330 471 481	57		0071301047179
-Kenny's Candy Australian Style Gourmet Candy	310	3.4	72.4	0	34.5			103	4	296 330 471	29		0022224200868
-Mama Lupe's Authentic Triangle Shape Tortilla Chips	150	2.5	20	7	0	1	1	567	3		30		0036035829965
+Rossetti Authentic Deli Meats Prosciutto Italiano	212	28.2	0	10.6	0	0	3.5	2116	3		28		0850042044223	slice:14.2
+Trader Joe's Italian Linguine Authentic Italian Pasta	353	12.3	72.3	0.9	0	3.5	0	0	1		57		00479097	package:453.6
+Aunt Millie's Bakeries Bread, made with whole grain	263	8.8	49.1	3.5	5.3	3.5	0	491	4	270 282 322 330 471 481	57		0071301047179	slice:28.5
+Kenny's Candy Australian Style Gourmet Candy	310	3.4	72.4	0	34.5			103	4	296 330 471	29		0022224200868	piece:9.7
+Mama Lupe's Authentic Triangle Shape Tortilla Chips	150	2.5	20	7	0	1	1	567	3		30		0036035829965	chip:3
 A. Loacker Konfekt Gmbh - Heinfels - Tyrol - Austria Quadratini double choc	517	6.9	62.1	27.6	27.6		20.7	155	-				0076580192589
 Artusi Australian Prosciutto	221	30	2.8	10	2.5		3.8	1920	-		40		9326451041692
-Aunt Millie's Seeded Italian Bread	258	9.7	51.6	3.2	0	3.2	0	516	4	260 270 282 330 341 481	34		0071314103282
+Aunt Millie's Seeded Italian Bread	258	9.7	51.6	3.2	0	3.2	0	516	4	260 270 282 330 341 481	34		0071314103282	slice:34
 EXCEPTIONAL by ASDA Authentic Fat Free Greek Yogurt	70	10	5.8	0.4	5.6		0.1		1		100		5063089577592
-EuroClassic Authentic Brioche Burger Buns	320	10	54	7	10	2	2	500	4	160a 471	50		0891071001467
+EuroClassic Authentic Brioche Burger Buns	320	10	54	7	10	2	2	500	4	160a 471	50		0891071001467	bun:50
 Maggi 2-Minute Noodles Authentic Indian Noodles	429	8.6	62.9	15.7	4.3	2.9	7.1	1157	4	150c 330 412 452 500 501 631	70		0028000943516
-Newmans own Authentic italian stone fired margherita	218	11.3	26.6	7.3	1.6	1.6	4	492	3		124		0020662006301
+Newmans own Authentic italian stone fired margherita	218	11.3	26.6	7.3	1.6	1.6	4	492	3		124		0020662006301	pizza:375.8
 Rega San marzano dop authentic whole peeled plum tomatoes cans	36	1.6	5.6	0.8	4.8	1.6	0	40	1		125	1	0800091001159
-August Storck Kg Soft caramels	421	2.6	86.8	6.6	42.1	0	4	211	4		38		0072799038168
+August Storck Kg Soft caramels	421	2.6	86.8	6.6	42.1	0	4	211	4		38		0072799038168	piece:6.3
 Aunt Nee's Fresh Foods Tortilla Chips	564	7	56.4	38.8	0	7	5.3	265	3		28		0868989000004
 Boulder Canyon Authentic Foods Canyon Cut Sea Salt Kettle Chips	500	7.1	60.7	25	0	3.6	3.6	435	3		28		0708163118555
-Boulder Canyon Authentic Foods Olive Oil Kettle Cooked Potato Chips, Sea Salt	541	9.4	56.5	30.6	0	4.7	4.7	424	3		42		0708163120879
-Publix Premium blended coconut authentic greek lowfat yogurt	113	6.7	14.7	3	12.7	0.7	2	33	4	410	150		0041415543645
-Wallaby Organic Organic plain aussie kefir cultured low fat milk	35	3.3	5	0.2	4.9	0	0.1	43	1		240	1	0795709090024
-Warburtons Authentic Brioche Bun	310	8.8	52	7.1	8.7	2.1	1.7	393	-		62		5010044010786
-Augason Farms Freeze-dried sliced strawberries	350	10	80	0	40	20			1		10		0000946111099
-Aunt Millie's Very Thick Slice Texas Toast Enriched Bread	282	7.7	53.9	2.6	5.1	2.6	0	462	4	160b 282 322 330 481	39		0071314002356
-La Preferida Authentic refried black beans	100	5.4	16.9	0.8	0.8	4.6	0	323	3		130		0071524159338
+Boulder Canyon Authentic Foods Olive Oil Kettle Cooked Potato Chips, Sea Salt	541	9.4	56.5	30.6	0	4.7	4.7	424	3		42		0708163120879	bag:42.5
+Publix Premium blended coconut authentic greek lowfat yogurt	113	6.7	14.7	3	12.7	0.7	2	33	4	410	150		0041415543645	container:150
+Wallaby Organic Organic plain aussie kefir cultured low fat milk	35	3.3	5	0.2	4.9	0	0.1	43	1		240	1	0795709090024	cup:240
+Warburtons Authentic Brioche Bun	310	8.8	52	7.1	8.7	2.1	1.7	393	-		62		5010044010786	bun:62.5
+Augason Farms Freeze-dried sliced strawberries	350	10	80	0	40	20			1		10		0000946111099	cup:20
+Aunt Millie's Very Thick Slice Texas Toast Enriched Bread	282	7.7	53.9	2.6	5.1	2.6	0	462	4	160b 282 322 330 481	39		0071314002356	slices:39
+La Preferida Authentic refried black beans	100	5.4	16.9	0.8	0.8	4.6	0	323	3		130		0071524159338	cup:260
 Auchan Polpa De Tomate	33	1.7	6	0	4.9	1.3	0	47					5601002121882
 Aunt Bessie Homestyle vegetable gravy	22	0.1	5.3	0.1	0.4		0	144	-				5025820006501
 Aurora Prunes	250	2.5	62.5	0	37.5		0	0					0655852003633
@@ -327,15 +327,15 @@ Herkuless Ātri vārāmās pilngraudu auzu pārslas	367	12.7	67.1	7.9	1.2	11.8	1
 Mario Authentic olive oil	120	0	0	14	0	0	2	0					0073651202000
 Milbona Käse Aufschnitt	327	25.8	0	24.6	0	0	16.5	637	-				4335619398849
 Take It. Veggie Veganer Aufschnitt Paprika	117	1.5	7.7	10	2.6	5	0.7		-				4262360042007
-Chocolate croissants authentic french recipe	422	6.7	66.7	22.2	13.3	2.2	15.6	378	4	160a 322 471	45		0852160006015
+Chocolate croissants authentic french recipe	422	6.7	66.7	22.2	13.3	2.2	15.6	378	4	160a 322 471	45		0852160006015	croissant:45
 Herkuless Pilngraudu auzu parsias	367	12.7	55.4	7.9	1.2	11.8	1.6		-				4750020001506
 6 Authentic French Rolls	248	7.2	52.2	1	3.7	1.5	0.2	594	3	300	50		0891071001702
 Aurora Macadamian nuts	733	6.7	13.3	76.7	3.3		11.7	0	-				0655852008652
-Aurora natural Organic Mission Figs	325	2.5	70	2.5	50	12.5			-		40		0655852003565
-Austin Penanut butter crackers	487	7.7	61.5	23.1	12.8	2.6	3.8	769	-		39		0079783101266
+Aurora natural Organic Mission Figs	325	2.5	70	2.5	50	12.5			-		40		0655852003565	piece:8
+Austin Penanut butter crackers	487	7.7	61.5	23.1	12.8	2.6	3.8	769	-		39		0079783101266	package:39
 Exceptional Authentic Greek Yogurt	125	5.3	4.2	9.6	3.5	0.6	5.3		-				5063717120572
 Vemondo veganer Aufschnitt Lachsschinken-Art Kräuter	75	3.1	15	1	3.5	3	0.3		-				4335619063501
-Aurora Natural Black Beans	343	22.9	60	2.9	2.9	17.1	0	0	-		35		0655852007662
+Aurora Natural Black Beans	343	22.9	60	2.9	2.9	17.1	0	0	-		35		0655852007662	cup:140
 Auchan Arándanos	69	0.5	14	0.5	11	4	0.2	0	-		100		8414071096435
 Australia Choco Pops	363	5.5	75	4.3	1.3	6.4	2.4	92	-				7898967996190
 Clever LASAGNE aus Hartweizengrieß	355	12	71	1.8	2.2		0.5	4	-				9010437045117
@@ -345,8 +345,8 @@ Spar Nature Pur Bio Latte Macchiato aus biologisher Landwirscharfr	76	2.9	7.2	3.
 Nestlé Authentic Indian Hot & Sweet Sauce	167	1.1	39.6	0	36.5	2.1	0	860	4	211 260 415			5000243678801
 MasterFoods Aussie farmers tomato sauce	86	0.1	21.3	0.1	21.2	0.9	0.1	818	3	260	15	1	9310012062554
 Aldi Specially Selected Aubergine Parmigiana Ravioli	212	7.1	21.9	10.1	4.1	2.6	2.7	370	4	330 500	153		4061463396648
-Brooklea Greek Authentic Yoghurt w/ Mango	78	7.9	11.5	0	9.1	0.2	0	37	4	440	150		4088600447131
-Marks & Spencer Authentic Greek Yogurt	134	6.4	4.2	10.1	3.9	0.5	7	47			200		00057905
+Brooklea Greek Authentic Yoghurt w/ Mango	78	7.9	11.5	0	9.1	0.2	0	37	4	440	150		4088600447131	pot:150
+Marks & Spencer Authentic Greek Yogurt	134	6.4	4.2	10.1	3.9	0.5	7	47			200		00057905	pot:200
 Morrisons Best Fat free authentic Greek yogurt	66	9.8	6	0.3	4.6		0.2	80			125		5010251907343
 Specially Selected Authentic Spanish Chorizo Ring	461	22	1.1	40	1.1	1.8	15	1640	4	250 252 301	30		4088600031071
 Northbrook Natural Australian Spring Water	0	0	0	0	0	0	0	0	1			1	4088700038505
@@ -386,47 +386,47 @@ Procal Authentic Greek Yoghurt Natural	117	6.8	4.5	8	3.2	0	5.2	44	-		20		9333515
 Woolworths Australian Corn Original Salted Chips	470	7.1	60.7	20.2	1	8.3	2.3	108	-		25		9339687349333
 Aldi Tomato And Aubergine Sauce	67	2.2	7.1	3	4.3	1.2	1	228	4	270	85		4061462092213
 Auchan Queijo Fresco	93	11	3.9	3.7				630	-				5601002065742
-Monster Aussie lemonade	42	0	10.6	0	10	0	0	0	-		500	1	5061013943970
+Monster Aussie lemonade	42	0	10.6	0	10	0	0	0	-		500	1	5061013943970	can:500
 Auchan Prosciutto	204	28	0.5	10	0.5	0.5	3.1	2320	3	252	33		3254560181373
-Aunt Jemima Original Syrup	350	0	86.7	0	53.3		0	200	4	150c 200 211 452 466	60	1	0030000059500
+Aunt Jemima Original Syrup	350	0	86.7	0	53.3		0	200	4	150c 200 211 452 466	60	1	0030000059500	cup:240
 Aunt Jemina Aunt Jemima Original Syrup 24 Fluid Ounce Plastic Bottle	263	0	65.3	0.2	40.1	0.2	0	200	4	150c 200 211 452 466	80		0030000059708
-Woolworths Australian Rolled Oats	380	13	55.7	9	1	10.7	1.5	17	1		30		9300633989934
+Woolworths Australian Rolled Oats	380	13	55.7	9	1	10.7	1.5	17	1		30		9300633989934	cup:90.1
 Auga Instant Oat Flakes	365	13.8	67.5	6.7	1.3	9	1.3	8					4771085204015
 Aurora Mühlen Sonnenstern Grieß Weichweizen	339	10	69	0.8	1.9		0.1	0			100		4000406002277
 Aldi Brooklea Greek 0% Fat Authentic Yogurt with Vanilla	82	8.3	11.9	0	10.4	0.3	0	44	4		150		4088600060002
 Baresa Aubergines grillées	423	0.5	3	44.9	2.5	2.3	4.8	440	4	270 300 330			20097851
 M&S Food Authentic Greek Yogurt with Honey	112	8.2	19.4	0	17.3	0.7	0	0	3		100		29308736
 Yeo's Soy boisson auy soja	36	1.8	5	1	5	0.3	0.3		4		300	1	0077521321013
-Aunt Jemina Aunt jemima pancake syrup lite	167	0	43.3	0	41.7	0	0	322	4	150c 200 211 452 466	60	1	0030000058008
+Aunt Jemina Aunt jemima pancake syrup lite	167	0	43.3	0	41.7	0	0	322	4	150c 200 211 452 466	60	1	0030000058008	cup:240
 Aurora Natural Cranberry Vanilla Crunch Granola	400	6.7	76.7	8.3	33.3	6.7	0	67	4				0655852005231
 Aurora Pine Nuts	633	10	26.7	60	0	10	10	67	1		30		0655852001240
 Australia’s Own Skim Milk	42	3.3	4.8	1	4.8	0	0.6	40	4	471	250	1	9315090214307
-Autumn's Gold Cinnamon Almond Grain Free Granola Bars	600	14.3	31.4	48.6	17.1	8.6	11.4	174	3		35		0016000140318
+Autumn's Gold Cinnamon Almond Grain Free Granola Bars	600	14.3	31.4	48.6	17.1	8.6	11.4	174	3		35		0016000140318	bar:35
 La Belle Chaurienne Authentique Cassoulet au Porc et Saucisse de Toulouse	132	12	5.1	6.7	0.5	3.3	2.3	280	3				3245360004894
 M&S Food Aubergine Al Forno	132	3.7	7.3	9.4	3.2	1.9	2	287	3		400		29471140
 Macro Wholefoods Market Organic Australian Rolled Oats	377	13.3	56	9	1	11.3	1.3	17	1		30		9300633226275
-Real Indian Autentic India Appetizers	260	5.5	31.5	12.3	0	2.7	5.5	548	4	1100 1104 260 282 330 339 415 464 500	73		0199874222462
-Wallaby Organic Aussie Greek Style Whole Milk Yogurt Plain	94	8.8	4.7	4.7	2.9	0	2.9	35	1		170		0795709085112
+Real Indian Autentic India Appetizers	260	5.5	31.5	12.3	0	2.7	5.5	548	4	1100 1104 260 282 330 339 415 464 500	73		0199874222462	piece:36.5
+Wallaby Organic Aussie Greek Style Whole Milk Yogurt Plain	94	8.8	4.7	4.7	2.9	0	2.9	35	1		170		0795709085112	cup:226.7
 Wyler's Authentic italian ice	100	0	25.3	0	20.6	0	0	21	4	102 110 129 133 202 211 330 331 440	170		0072392988068
 Aunt Jemima Original - Pancake & Waffle Mix	319	8.5	70.2	1.1	14.9	2.1	0	1574	3	341 500 541	47		0030000050408
 Beerenberg Australian Tomato Chutney	125	0	29	1	25	0	1	190	3		15		9311485501700
 Walter and Wild Aunty's Delicious Sticky Toffee Steamed Puds 2 x	296	3.7	54.7	5.5	36	1	1.9	240	4	150a 200 202 270 322 330 339 415 420 422 440 450 471 475 500 509	95		9417986934556
-Aunt Millie's Giant Wheat Bread	263	8.8	50.9	3.5	5.3	3.5	0	456	4	150c 282 322 330 481	57		0071314003599
-Wallaby Organic Plain aussie greek nonfat yogurt	59	9.4	4.7	0	2.9	0	0	58	1		170		0795709075120
-August Storck Kg European chocolates chocolates	560	8	56	36	48	4	20	61	4		25		0072799035570
+Aunt Millie's Giant Wheat Bread	263	8.8	50.9	3.5	5.3	3.5	0	456	4	150c 282 322 330 481	57		0071314003599	slice:28.5
+Wallaby Organic Plain aussie greek nonfat yogurt	59	9.4	4.7	0	2.9	0	0	58	1		170		0795709075120	cup:226.7
+August Storck Kg European chocolates chocolates	560	8	56	36	48	4	20	61	4		25		0072799035570	piece:12.5
 Aunt Betty's Dark Chocolate Steamed Puddings	305	3.9	52.5	6.4	38.5	0	2.3	217	4	1442 200 202 322 330 401 415 420 440 450 475 500 509	95		9417986939049
 Bramwells - ALDI (AUS) Peanut Butter - Crunchy	620	26	21.5	46.5	9	9.5	11.5	150	3		20		4061462016660
-Alfez Authentic Apricot & Coriander Moroccan Tagine Cooking Sauce	91	1	11	4.6	8.3	1.8	0.3	128	4	160c 220 330	55		5034444112109
-Augason Farms Gluten free black bean burger	353	14.7	67.6	1.5	2.9	17.6	0	1350	4	412 415	34		0078716101700
+Alfez Authentic Apricot & Coriander Moroccan Tagine Cooking Sauce	91	1	11	4.6	8.3	1.8	0.3	128	4	160c 220 330	55		5034444112109	cup:220
+Augason Farms Gluten free black bean burger	353	14.7	67.6	1.5	2.9	17.6	0	1350	4	412 415	34		0078716101700	cup:136
 Aunt Hattie’s Potato buns	264	7.5	49.1	3.8	9.4	1.9	0	491	4	282 300 341 471 472e 481 916 930	53		0070821312330
-Aunt Jemina Butter rich syrup	333	0	86.7	0	46.7		0	217	4	150c 200 211 452 466	60	1	0030000059401
+Aunt Jemina Butter rich syrup	333	0	86.7	0	46.7		0	217	4	150c 200 211 452 466	60	1	0030000059401	cup:240
 Aunt Millie’s Potato Artisan Hamburger Buns	267	8.3	50	3.3	6.7	1.7	0	433	4	200 270 282 414 957 968	60		0071314051255
 Aunt Nellies whole PICKLED BEETS	56	0	13.9	0	13.9	0	0	208	4		36		0044300054660
 Aurora Natural Organic Raw Pumpkin Seeds	567	30	13.3	50	0	6.7	8.3	0	1		30		0655852001998
 Aurora natural Deluxe, unsalted mixed nuts	633	16.7	20	56.7	3.3	6.7	8.3	0	1		30		0655852007648
-Austin Crackers Cheese With Peanut Butter 11.06Oz	487	10.3	61.5	23.1	10.3	3.2	3.8	846	4	110 322 341 450 500	39		0079783488015
+Austin Crackers Cheese With Peanut Butter 11.06Oz	487	10.3	61.5	23.1	10.3	3.2	3.8	846	4	110 322 341 450 500	39		0079783488015	package:39
 Authentico El Ranchero Restaurant Style	500	7.1	58.3	16.1	0	7.1	1.8	125	3		28		0046288000233
-Avofresco Authentic Guacamole	150	3.3	10	11.7	0	6.7	1.7	400	4	415	30		0850058250441
+Avofresco Authentic Guacamole	150	3.3	10	11.7	0	6.7	1.7	400	4	415	30		0850058250441	tbsp:15
 Brooklea Greek Authentic Yogurt with Raspberry	77	8.3	10.6	0	9.2	0.4	0	43	4	440	150		4088600073231
 Celestial Seasonings Authentic Green Tea	0	0	0	0	0			0	1		2		0070734070341
 Delphi foods Smoky Aubergine Dip Baba Ganoush	202	3.3	3.1	18.6	2.7	2.4	1.8	640	3	202 330			5018811000107
@@ -435,36 +435,36 @@ Emporium Selection Australian Grassfed Cheddar Cheese	429	28.6	0	35.7			25	643	3
 Kaló AUTHENTIC GREEK YOGHURT Natural	75	9.5	2.7	2.8	2.7	0	1.9	34	1		160		9415522002738
 Mevgal Authentic Greek Organic Feta	321	17.9	3.6	25	3.6	0	14.3	1036	3		28		0813207010341
 Priano Casarecce authentic italian bronze cut pasta	357	10.7	75	1.8	3.6	3.6	0	0	1				4099100029178
-Red Tractor Australian Creamy Style Instant Oats	160	5	28	4	0	4	0.5	0	1		100		0810059560017
+Red Tractor Australian Creamy Style Instant Oats	160	5	28	4	0	4	0.5	0	1		100		0810059560017	cup:200
 Red Tractor Australian Creamy Style Rolled Oats	400	12.5	70	10	0	10	1.2	0	1		40		0810059560000
-Reynaldos Rice Pudding Authentic Rice Pudding	121	3	22.7	2.3	14.1	0.1	1.5	10	4	202 211	198		0048696382475
+Reynaldos Rice Pudding Authentic Rice Pudding	121	3	22.7	2.3	14.1	0.1	1.5	10	4	202 211	198		0048696382475	container:198.4
 Royal Authentic Brown Basmati Rice	378	11.1	71.1	5.6	2.2	6.7	1.1	14	1		45		0745042141075
-Stonefire Naan whole grain authentic flatbreads	297	8	53.7	4.3	2.2	6	0.7	16	4	1400 341 450 500	42		0876681007528
-Trader Joe's Chunky Spicy Guacamole Auténtico	133	3.3	10	13.3	0	2	1.7	350	-		30		00966214
+Stonefire Naan whole grain authentic flatbreads	297	8	53.7	4.3	2.2	6	0.7	16	4	1400 341 450 500	42		0876681007528	naan:126.1
+Trader Joe's Chunky Spicy Guacamole Auténtico	133	3.3	10	13.3	0	2	1.7	350	-		30		00966214	tbsp:15
 Waitrose Aubergine masala	96	1.7	5	7	3.8	3	1.1	244	3				5000169438503
 Walthers Naturtrüber Apfelsaft aus 100 % Direktsaft	47	0.5	11.2	0.5	10.8	1.3	0.1	4	1			1	4018745951101
 Aunt Nellie's Pickled Beets & Onions	52	0	13.8	0	13.8	0	0	207	4		29		0044300054684
 Aunt Nellie's Sliced Beets	25	0.7	5.6	0	4.2	0.7	0	0	3		120		0044300054554
-Aunt Sue's Pure raw & unfiltered wildflower honey, wildflower	286	0	81	0	76.2		0	0	2		21		01872036
-Auntie Northern Bakehouse White Wide Slice	273	3	54.5	6.1	6.1	6.1	0	409	4	460 466	66		0671521410403
-Aurora Natural Green Lentils	343	25.7	65.7	1.4	2.9	31.4	0	0	1		35		0655852007334
+Aunt Sue's Pure raw & unfiltered wildflower honey, wildflower	286	0	81	0	76.2		0	0	2		21		01872036	tbsp:21
+Auntie Northern Bakehouse White Wide Slice	273	3	54.5	6.1	6.1	6.1	0	409	4	460 466	66		0671521410403	slice:33
+Aurora Natural Green Lentils	343	25.7	65.7	1.4	2.9	31.4	0	0	1		35		0655852007334	tbsp:17.5
 Australia's Own Full cream milk	32	1.6	2.4	1.7	2.4	0	1.3	20	1		200	1	9315090209990
-Higher Authority Deli Slices Mozzarella Cheese	333	23.8	4.8	23.8	0	0	16.7	667	3		21		0651219207058
+Higher Authority Deli Slices Mozzarella Cheese	333	23.8	4.8	23.8	0	0	16.7	667	3		21		0651219207058	slice:21
 Melissa's Authentic Hollandaise Sauce	200	2	6	20	0	0	14	560	4	330 415	50		0045255147476
-Sargento Taco Shredded Colby-Jack, Cheddar & Manchego Cheese with Authentic	393	25	3.6	32.1	0	0	21.4	750	4	160b 160c 235 460	28		0046100400029
-Yucatan Guacamole Squeeze, Authentic Recipe Mild	167	3.3	10	15		6.7	1.7	467	3		30		0767119513509
-Yucatan Squeeze Guacamole, Authentic Flavor	167	0	10	13.3	3.3	6.7	1.7	406	4	330 415	30		0767119514506
+Sargento Taco Shredded Colby-Jack, Cheddar & Manchego Cheese with Authentic	393	25	3.6	32.1	0	0	21.4	750	4	160b 160c 235 460	28		0046100400029	cup:112
+Yucatan Guacamole Squeeze, Authentic Recipe Mild	167	3.3	10	15		6.7	1.7	467	3		30		0767119513509	tbsp:15
+Yucatan Squeeze Guacamole, Authentic Flavor	167	0	10	13.3	3.3	6.7	1.7	406	4	330 415	30		0767119514506	tbsp:15
 Auchan Huile d'olive vierge extra PuissanteOrigine Espagne	900	0.5	0.5	100	0.5	0.5	15	4	2			1	3596710510528
 Aunt Jemima Buttermilk Pancakes & Waffle Mix	356	11.1	71.1	3.3	11.1	2.2	1.1	1000	4	270 341 471 500 541	45		0030000033005
-Aunt Millie's Bakeries King White Enriched Bread	286	7.1	53.6	3.6	7.1	3.6	0	435	4	270 282 322 330 481	28		0070821000572
-Aunt Millie's Cinnamon Raisin Bagels	295	10.5	60	1.1	11.6	4.2	1.1	503	4	150c 282 330	95		0071314069274
-Aunt Millie's Everything & More Sliced Bagels	295	10.5	56.8	2.1	7.4	4.2	1.1	545	3	282	95		0071314069168
-Aunt Millie's Plain Bagels	266	9.5	55.8	1.1	6.3	4.2	1.1	567	4	150c 282 330	95		0071314069199
-Aunt jemima pancake syrup butter lite	167	0	43.3	0	41.7	1.7	0	356	4	150c 200 211 452 466	60	1	0030000056202
+Aunt Millie's Bakeries King White Enriched Bread	286	7.1	53.6	3.6	7.1	3.6	0	435	4	270 282 322 330 481	28		0070821000572	slice:28
+Aunt Millie's Cinnamon Raisin Bagels	295	10.5	60	1.1	11.6	4.2	1.1	503	4	150c 282 330	95		0071314069274	bagel:95
+Aunt Millie's Everything & More Sliced Bagels	295	10.5	56.8	2.1	7.4	4.2	1.1	545	3	282	95		0071314069168	bagel:95
+Aunt Millie's Plain Bagels	266	9.5	55.8	1.1	6.3	4.2	1.1	567	4	150c 282 330	95		0071314069199	bagel:95
+Aunt jemima pancake syrup butter lite	167	0	43.3	0	41.7	1.7	0	356	4	150c 200 211 452 466	60	1	0030000056202	cup:240
 Butternut Autumn wheat sliced bread	269	11.5	50	3.9	7.7	3.8	0	481	4	170 300 322 341 471 472e 481 516 517 916 930	26		0072250011112
 Goya Authentic Style Rice Pilaf	356	8.9	75.6	1.1	4.4	2.2	0	1310	3		45		0041331026246
 McKenzie's Australian Whole Green Lentils	318	27.6	43.2	2.6	1.3	17.3	1	5	1		50		9310061121806
-Mrs. Cubbison's Wonton Strips Authentic	500	14.3	57.1	28.6	0	0	0	436	3	211	7		0074714086636
+Mrs. Cubbison's Wonton Strips Authentic	500	14.3	57.1	28.6	0	0	0	436	3	211	7		0074714086636	tbsp:3.5
 Mt vikos Organic Authentic Greek Sheep & Goat'S Milk Feta Cheese	321	17.9	0	25			17.9	1214	3		28		0665291006539
 Saveur d autrefois Trofai, palmnut concentrate	203	0.8	3.8	21.1	0	3	9.8	128	3		133		3700019511197
 Trader Joe's Autumn Maple Coffee	1	0.2	0.3	0	0		0	0	4				00661485
@@ -478,32 +478,32 @@ Goya Authentic Churros Pastry Snack	160	4	32	0	4	0	0	440	3		25		0041331092852
 Sargento Artisan Blends Authentic Mexican Cheese	393	25	7.1	32.1	0	0.9	17.9	643	4	160b 235 460	28		0046100410080
 Simply Roundy's Organic Authentic Italian Thin Crust Pizza	204	9.7	25.3	6.5	2.7	3.2	3.2	398	3		186		0011150195034
 Weis Autumn Harvest Pumpkin	42	1.7	9.2	0	3.3	2.5	0	8	1		120		0041497230044
-Aunt Millie's Live Carb Smart Wheat Bread	107	10.7	7.1	1.8		32.1		393	4	1400 412 472e	28		0071314049702
-Aunt Nellie's Red Cabbage	67	0	16.7	0	13.3	0	0	317	4	330	30		0044300059573
+Aunt Millie's Live Carb Smart Wheat Bread	107	10.7	7.1	1.8		32.1		393	4	1400 412 472e	28		0071314049702	slice:28
+Aunt Nellie's Red Cabbage	67	0	16.7	0	13.3	0	0	317	4	330	30		0044300059573	tbsp:15
 Aunt Sue's® Organic Wildflower Honey Raw & Unfiltered Pure Honey	286	0	81	0	81	0	0	0					0018700000213
-Authentic Kitchen Flautas Chicken & Cheese	218	15.4	20.5	7.7	0	2.6	4.5	423	4	202 235 282 297 401 412 450 500 521	78		0850049384827
+Authentic Kitchen Flautas Chicken & Cheese	218	15.4	20.5	7.7	0	2.6	4.5	423	4	202 235 282 297 401 412 450 500 521	78		0850049384827	flauta:78
 Authentic Restaurant Style Tortilla Chips	517	6.9	55.2	27.6	0	3.4	1.7	379					0079341005807
 Black & Gold Australian Rolled Oats	380	12.7	56.1	8.9	11	11.4	1.6		-				9310077200762
 Boulder Canyon Authentic Foods Thin & Crispy - Jalapeño Flavored Potato Chips	536	10.7	53.6	32.1	3.6	3.6	3.6	1143	4	330	28		0708163118685
 Brookshire's Authentic Soy Sauce Naturally Brewed	67	0	13.3	0	6.7	0	0	7267	4	150c 330			0092825108184
 Ecolife Quick Cook Authentic Brown Basmati Rice	356	10	85	2.5	0	3	0	0	1		45		0745042500018
-Macro whole foods Australian 5 Grains -Porridge	350	11.3	73.7	4	1.3	13.7	0.7	17	1		30		9300633143442
-Nasoya Authentic Korean Kimchi	54	0	10.7	0	7.1	3.6	0	714	3		28		0025484007390
+Macro whole foods Australian 5 Grains -Porridge	350	11.3	73.7	4	1.3	13.7	0.7	17	1		30		9300633143442	cup:90.9
+Nasoya Authentic Korean Kimchi	54	0	10.7	0	7.1	3.6	0	714	3		28		0025484007390	tbsp:14
 Organic australian carob co	300	3.3	70	0	66.7	0	0	0	1				0609722934978
-Trader Joes Autumn Leaf Sugar Cookies	448	3.4	72.4	15.5	31	0	8.6	259	4	160a 341 450 500	29		00850544
-August Storck Kg Rich, smooth and creamy chewy caramels	297	0	78.4	16.2	0	0	9.5	216	4	420 953 955 965	37		0072799038243
-Aunt Millie's Giant white enriched bread	263	8.8	50.9	3.5	5.3	1.8	0	474	4	270 282 322 481 927 927a 930	57		0071314103008
-Aunt Millie's Hearth Buns Whole Grain	294	8.7	55.9	2.5	3.8	6.8	0.4	115	4	282 330 401 435 471 481	60		0071314002578
-Aunt Millie's Mila Whole Grain	246	8.8	42.1	3.5	1.8	3.5	0	386	4	202 282 297 330 412 471 472e 481 930	57		0071314007160
+Trader Joes Autumn Leaf Sugar Cookies	448	3.4	72.4	15.5	31	0	8.6	259	4	160a 341 450 500	29		00850544	cookie:4.1
+August Storck Kg Rich, smooth and creamy chewy caramels	297	0	78.4	16.2	0	0	9.5	216	4	420 953 955 965	37		0072799038243	piece:6.2
+Aunt Millie's Giant white enriched bread	263	8.8	50.9	3.5	5.3	1.8	0	474	4	270 282 322 481 927 927a 930	57		0071314103008	slice:28.5
+Aunt Millie's Hearth Buns Whole Grain	294	8.7	55.9	2.5	3.8	6.8	0.4	115	4	282 330 401 435 471 481	60		0071314002578	bun:60
+Aunt Millie's Mila Whole Grain	246	8.8	42.1	3.5	1.8	3.5	0	386	4	202 282 297 330 412 471 472e 481 930	57		0071314007160	muffin:57
 Aunt Nellie's Baby Whole Pickled Beets	50	0	13.3	0	13.3	0	0	200	4		30		0044300054677
-Aunt Nellie's Whole hollandstyle onions	29	0.8	6.6	0	4.1	1.6	0	344	4	330	122		0044300058521
+Aunt Nellie's Whole hollandstyle onions	29	0.8	6.6	0	4.1	1.6	0	344	4	330	122		0044300058521	cup:244
 Aunt Nellies 3 Beans Salad	71	2.4	12.9	0	7.1	2.4	0	353			85		0044300055032
 Aura Bora Herbal Sparkling Water - Lime Cardamom	3	0	0	0	0	0	0	0	1				0850026937145
 Aurora Natural Organic Cranberries No Sugar Added	424	0	100	0	6.1	60.6	0	0	4	422			0655852002056
-Aurora Natural Plantain Chips	533	3.3	63.3	30	0	3.3	8.3	200			30		0655852004432
+Aurora Natural Plantain Chips	533	3.3	63.3	30	0	3.3	8.3	200			30		0655852004432	piece:1.1
 Aurora Organic Raw Pecans	700	10	13.3	73.3	3.3		6.7	0	-				0655852003794
 Aurora Organic Red Lentils	371	25.7	62.9	2.9	2.9	11.4	0	0	-				0655852002957
-Aurora roasted salted mixed nuts	600	16.7	23.3	53.3	3.3	6.7	6.7	93	-		30		0655852008164
+Aurora roasted salted mixed nuts	600	16.7	23.3	53.3	3.3	6.7	6.7	93	-		30		0655852008164	cup:120
 Authentic Asia Shrimp wonton ramen	57	3.3	9.8	0.7	0.5	1.9		251	4	343 412 415 450 452 500 501	645		0780526512569
 Authentic Asia Thai Red Curry Woth Jasmine Rice	140	5.1	18	5.1	1.7	0.9	4	243	4		350		0628451143192
 Authentic Spanish Seasonings & Long Grain Rice	333	7	75.4	0	1.8	1.8	0	1230	4	100 160c 621	57		0017400105136
@@ -511,141 +511,141 @@ Baltais Grieku jogurts ar auzām, āboliem un kanēli	127	7.6	15.7	3.7	12.9				-
 Beepower Australian Manuka Honey	300	5	85	0	80	0	0	0	2				9335217008015
 Brand authentic texas recipe mild no beans chili	155	6.4	7.1	11.3	0.9	2	4.2	384	4	150c 322	248		0014900363219
 Cobram Estate Australia Select Extra Virgin Olive Oil	800	0	0	93.3			13.3	0	2		15	1	0852696002383
-Crazy Fresh Authentic Guacamole	140	2	8	12	0	6	2	1180	-		50		0795631809251
-Gladstone Products Yellow Corn Authentic Mexican 12 Taco Shells	433	6.7	73.3	16.7	0	3.3	6.7	0	3		30		0072134555510
-Kenny's Candy & Confections Australian style gourmet licorice red licorice	310	3.4	75.9	0	41.4	0	0	121	4	202 296 330 471	29		0022224201001
-La Preferida Authentic refried beans	85	6.9	13.8	0	0.8	3.8	0	177	3		130		0071524159307
+Crazy Fresh Authentic Guacamole	140	2	8	12	0	6	2	1180	-		50		0795631809251	tbsp:25
+Gladstone Products Yellow Corn Authentic Mexican 12 Taco Shells	433	6.7	73.3	16.7	0	3.3	6.7	0	3		30		0072134555510	taco shell:6
+Kenny's Candy & Confections Australian style gourmet licorice red licorice	310	3.4	75.9	0	41.4	0	0	121	4	202 296 330 471	29		0022224201001	piece:9.7
+La Preferida Authentic refried beans	85	6.9	13.8	0	0.8	3.8	0	177	3		130		0071524159307	cup:260
 Lakeview Farms Authentic Baked Flan	180	5.5	31.2	3.9	28.1	0	1.6	70	4	102 110 129 202 330	128		0044276064885
-Le Petit Français Authentic French Baguettes	255	8.5	53.2	1.1	4.3			553	4		47		0719166300441
+Le Petit Français Authentic French Baguettes	255	8.5	53.2	1.1	4.3			553	4		47		0719166300441	pieces:142.4
 Monster Energy Aussie Lemonade Style	21	0	5.5	0	4.8				-		200	1	0070847896562
-Nostalgic Distributors Authentic sausage + pepperoni chicago deep dish pizza, authentic	238	9.3	25.8	11.3	4	1.3	4	272	4	160a 160c 336 552	151		0643130307153
+Nostalgic Distributors Authentic sausage + pepperoni chicago deep dish pizza, authentic	238	9.3	25.8	11.3	4	1.3	4	272	4	160a 160c 336 552	151		0643130307153	slice:151
 Olé Fresco Authentic Mexican Crumbling Cheese	286	21.4	3.6	21.4	0	0	14.3	679			28		0027331006167
-Pita Pit Bakery Authentic Pita Beead	316	10.5	68.4	0	5.3	5.3	0	105	-		19		0094922976055
+Pita Pit Bakery Authentic Pita Beead	316	10.5	68.4	0	5.3	5.3	0	105	-		19		0094922976055	pit:12.7
 Private Selection AUTUMNCRISP Seedless Green Grapes	73	0.7	15.7	0.2	15.5	0.9	0.1	2	1				0011110697950
 Publix Premium blended cafe latte authentic greek lowfat yogurt	93	7.3	15.3	0	12.7	0	0	33	4	410	150		0041415541641
-Sprague Cannery Autumn Butternut Squash	92	1	9.7	5.8	3.2	1	5.1	241	3		411		0061148199353
-Wellsley Farms Authentic Thai Hom Mali Jasmine Rice	360	6	80	0	0	0	0	0			50		0888670053942
+Sprague Cannery Autumn Butternut Squash	92	1	9.7	5.8	3.2	1	5.1	241	3		411		0061148199353	can:411
+Wellsley Farms Authentic Thai Hom Mali Jasmine Rice	360	6	80	0	0	0	0	0			50		0888670053942	cup:200
 Aldi Authentic Southwest Style Seasoned Boneless Chicken Breast	107	18.8	1.8	2.2	0.9	0	0.4	616	1		112		0212094208259
-August Storck Kg Caramel apple filled hard candies	417	0	83.3	8.3	58.3	0	4.2	212	4		12		0072799112387
-August Storck Kg Original creamy caramel filled hard candies	375	8.3	83.3	4.2	58.3	0	0	212	4		12		0072799490164
-August Storck Kg Original sugar free caramel coffee hard candies	250	0	87.5	6.2	0	0	3.1	375	4	150c 950 953	16		0072799763527
-Aunt Jemima Complete pancake & waffle mix	348	10.9	71.7	2.2	13.4	2.2	1.1	1038	4	270 306 340 341 471 500 541	46		0030000052907
-Aunt Millie's 100% Whole Grain White Bread	222	8.9	48.9	2.2	4.4	11.1	0	384	4	1400 270 282 322 330 407 466	45		0071314005234
-Aunt Millie's All Natural Whole Grain Swirl Raisin Bread With Cinnamon	286	8.6	57.1	4.3	22.9	8.6	0	286	4	150c 322 412 415	35		0071314018807
-Aunt Millie's English Muffins	228	8.8	45.6	1.8	1.8	1.8	0	481	4	202 282 297 330 414 472e	57		0071314007153
+August Storck Kg Caramel apple filled hard candies	417	0	83.3	8.3	58.3	0	4.2	212	4		12		0072799112387	piece:6
+August Storck Kg Original creamy caramel filled hard candies	375	8.3	83.3	4.2	58.3	0	0	212	4		12		0072799490164	piece:6
+August Storck Kg Original sugar free caramel coffee hard candies	250	0	87.5	6.2	0	0	3.1	375	4	150c 950 953	16		0072799763527	piece:3.2
+Aunt Jemima Complete pancake & waffle mix	348	10.9	71.7	2.2	13.4	2.2	1.1	1038	4	270 306 340 341 471 500 541	46		0030000052907	cup:138
+Aunt Millie's 100% Whole Grain White Bread	222	8.9	48.9	2.2	4.4	11.1	0	384	4	1400 270 282 322 330 407 466	45		0071314005234	slice:22.5
+Aunt Millie's All Natural Whole Grain Swirl Raisin Bread With Cinnamon	286	8.6	57.1	4.3	22.9	8.6	0	286	4	150c 322 412 415	35		0071314018807	slice:35
+Aunt Millie's English Muffins	228	8.8	45.6	1.8	1.8	1.8	0	481	4	202 282 297 330 414 472e	57		0071314007153	muffin:57
 Aunt Millie's Old-Fashioned White	228	7	43.9	1.8	1.8	1.8	0	404	4	202 282 297 330 414 472e	57		0071314007245
-Aunt Millie's Seedless Rye Bread	267	10	53.3	3.3	3.3	3.3	0	533	4	260 270 282 322 330 341 481	30		0071314045285
-Aunt Millie's Stadium White	260	8	52	3	6	2	0	500	4	282 330 401 435 471 481	50		0071314042772
-Aunt Penny's Organic Garbanzo Beans	75	6.7	11.7	0.8	0	5	0	100	3		120		0071240386025
-Auntie Anne's Pretzels	338	7	57.7	7	7	1.4		521	4	282 300 412	71		0895072000436
+Aunt Millie's Seedless Rye Bread	267	10	53.3	3.3	3.3	3.3	0	533	4	260 270 282 322 330 341 481	30		0071314045285	slice:30
+Aunt Millie's Stadium White	260	8	52	3	6	2	0	500	4	282 330 401 435 471 481	50		0071314042772	bun:50
+Aunt Penny's Organic Garbanzo Beans	75	6.7	11.7	0.8	0	5	0	100	3		120		0071240386025	cup:240
+Auntie Anne's Pretzels	338	7	57.7	7	7	1.4		521	4	282 300 412	71		0895072000436	pretzel:71
 Aura Bora Lavender Cucumber	0	0	0	0	0	0	0	0	1		355	1	0850026937022
-Aurora Traditional Polenta	71	1.7	18.3	0	0	0.8	0	367	3	200 334	120		0061659002357
-Aurora natural macadamia nuts	733	6.7	13.3	76.7	3.3	10	11.7	17	1		30		0655852000830
-BeeFree Warrior Snack Mix Auggy's Original	529	11.8	26.5	44.1	14.7	5.9	17.6	132	3		34		0861509000133
+Aurora Traditional Polenta	71	1.7	18.3	0	0	0.8	0	367	3	200 334	120		0061659002357	cup:240
+Aurora natural macadamia nuts	733	6.7	13.3	76.7	3.3	10	11.7	17	1		30		0655852000830	cup:120
+BeeFree Warrior Snack Mix Auggy's Original	529	11.8	26.5	44.1	14.7	5.9	17.6	132	3		34		0861509000133	cup:103
 Billa Genusswelt Conchiglioni aus Hartweizengriess	365	12	75	1.5	1.3		0.6	4	-				9010437051743
 Cabo Fresh Authentic Guacamole	133	3.3	10	11.7	3.3	6.7	0	417	4	330 415	30		0811892021895
 Darrell Lea Chocolate Shops Pty Soft Australian Licorice Mango Flavored	351	2.7	75.7	2.7	43.2		1.4	41	4	160a 296 330 422	30		0811737007534
-Delgrosso aunt lindas classic alfredo sauce	129	3.2	4.8	11.3	1.6	0	5.7	468	4	270 415	62		0074908360658
-Great Value Authentic Wonton Strips Salad Topper	571	14.3	42.9	28.6	0	0	0	581	3	211	7		0078742194875
-Michel et Augustin Milk Chocolate And Melty Caramel	500	5.9	67.7	20.6	38.2	2.9	14.7	284	4	322 440	38		0812668020210
-Open pit, authentic barbecue sauce, honey	132	0	32.4	0	29.4			1500	4	110 129 133 150c 171	34		0054100977359
-Wallaby Organic Aussie Greek Style Whole Milk Yogurt Vanilla Bean	112	6.7	13.3	3.6	12	0	2.2	36	4	410 440	225		0795709085129
-Wiesbauer Spezialitäten Aufschnitt	249	23.3	0.5	17.3	0.4		7.6	1101			100		9002668539022
-Ambriola Auricchio, Mascarpone	367	3.3	3.3	36.7	3.3	0	26.7	33	3	330	30		0041793800002
+Delgrosso aunt lindas classic alfredo sauce	129	3.2	4.8	11.3	1.6	0	5.7	468	4	270 415	62		0074908360658	cup:248
+Great Value Authentic Wonton Strips Salad Topper	571	14.3	42.9	28.6	0	0	0	581	3	211	7		0078742194875	tbsp:3.5
+Michel et Augustin Milk Chocolate And Melty Caramel	500	5.9	67.7	20.6	38.2	2.9	14.7	284	4	322 440	38		0812668020210	package:38
+Open pit, authentic barbecue sauce, honey	132	0	32.4	0	29.4			1500	4	110 129 133 150c 171	34		0054100977359	tbsp:17
+Wallaby Organic Aussie Greek Style Whole Milk Yogurt Vanilla Bean	112	6.7	13.3	3.6	12	0	2.2	36	4	410 440	225		0795709085129	cup:225
+Wiesbauer Spezialitäten Aufschnitt	249	23.3	0.5	17.3	0.4		7.6	1101			100		9002668539022	packung:100
+Ambriola Auricchio, Mascarpone	367	3.3	3.3	36.7	3.3	0	26.7	33	3	330	30		0041793800002	tbsp:15
 Delallo Farfalloni no. 88, authentic organic pasta	339	10.7	69.6	1.8	1.8	3.6	0	0	1		56		0072368508801
-Asian Gourmet Authentic black bean sauce, black bean	343	8.6	14.3	25.7	5.7	0	4.3	2800	4	150c 211 327 385 415	35		0076606552946
+Asian Gourmet Authentic black bean sauce, black bean	343	8.6	14.3	25.7	5.7	0	4.3	2800	4	150c 211 327 385 415	35		0076606552946	tbsp:17.5
 Aunt Jemima Homestyle Waffels	257	5.7	42.9	7.1	4.3	1.4	1.4	486	4	322 450 500	70		0019600062004
 Aunt Jemina 12 Pancakes	214	3.9	37.9	5.8	9.7	2.9	1	408	4		103		0019600066408
-Aunt Millie's Whole grain wheat hot dog buns	250	9.1	40.9	3.4	6.8	4.5	0	432	4	282 330 401 435 471 481	44		0071314002615
-Aurora Organic brown lentils	343	25.7	62.9	0	2.9	11.4			1		35		0655852006450
-Aurora Products Aurora Natural, Organic Turkish Figs	300	2.5	70	0	55	15	0	100			40		0655852003107
-Aurora Products Whole foods market, organic green split peas	340	24	60	1	0	26	0	10	1		50		0655852006399
-B&G North America New York Style, Authentic Baked Panetini, Original	500	12.5	62.5	18.8	0	6.2	0	562	4	392	16		0081363881109
-Backwoods Mfg Augusto's, Spicy Dip	467	0	6.7	46.7			10	600	3		15		0674174000977
-Blue Chip Group Augason Farms, Vital Wheat Gluten	333	66.7	0	0	0	0	0	0			3		0000946909078
+Aunt Millie's Whole grain wheat hot dog buns	250	9.1	40.9	3.4	6.8	4.5	0	432	4	282 330 401 435 471 481	44		0071314002615	bun:44
+Aurora Organic brown lentils	343	25.7	62.9	0	2.9	11.4			1		35		0655852006450	tbsp:17.5
+Aurora Products Aurora Natural, Organic Turkish Figs	300	2.5	70	0	55	15	0	100			40		0655852003107	pc:20
+Aurora Products Whole foods market, organic green split peas	340	24	60	1	0	26	0	10	1		50		0655852006399	cup:200
+B&G North America New York Style, Authentic Baked Panetini, Original	500	12.5	62.5	18.8	0	6.2	0	562	4	392	16		0081363881109	piece:8
+Backwoods Mfg Augusto's, Spicy Dip	467	0	6.7	46.7			10	600	3		15		0674174000977	tbsp:15
+Blue Chip Group Augason Farms, Vital Wheat Gluten	333	66.7	0	0	0	0	0	0			3		0000946909078	tsp:3
 Boulder Canyon Authentic Foods Canyon Cut Honey Barbeque Flavored Kettle Potato Chips	500	7.1	60.7	25	7.1	3.6	3.6	617	4	150c 160c 330	28		0708163118562
 Boulder Canyon Authentic Foods Hickory Barbeque Kettle Cooked Potato Chips	500	7.1	60.7	25	3.6	3.6	3.6	625	4	160c 330	28		0708163210112
 Boulder Canyon Authentic Foods Sea Salt Kettle Cooked Potato Chips	500	7.1	60.7	25	0	3.6	3.6	429	3		28		0708163950117
-Calavo Authentic Guacamole	150	3.3	10	13.3	0	6.7	1.7	383	4		30		0070740616106
+Calavo Authentic Guacamole	150	3.3	10	13.3	0	6.7	1.7	383	4		30		0070740616106	tbsp:15
 Delallo Capellini no. 1, authentic organic pasta	375	10.7	78.6	1.8	3.6	3.6	0	0	1		56		0072368508702
 Delallo Gemelli No. 28, Authentic Organic Pasta	339	10.7	69.6	1.8	1.8	3.6	0	0	1		56		0072368508740
 Delallo Rigatoni no. 21, authentic organic pasta	375	10.7	80.4	1.8	3.6	3.6	0	0	1		56		0072368508733
 Euro Classic Authentic french brioche hot dog buns	311	8.9	51.1	7.8	11.1	2.2	2.2	467	4	160a 471	45		0891071001498
 Fresh Foods Market Authentic Italian Lasagna	201	13.2	13.7	10.4	3.6	1.2	4.8	414		330	249		0011110111432
-House-Autry Mills Fish Fry	333	0	66.7	0	0	16.7	0	3333	4	160b 330	6		0073484144003
-Maggi Authentic indian tomato chilli sauce	156	0	40.6	0	34.4			1000	4	211 260 401 415	32		0028000203139
-Open Pit Authentic barbeque sauce, brown sugar & bourbon	143	0	31.4	0	28.6			943	4	150c 211 330 415 955	35		0054100977564
-President Authentic pub cheese	304	8.7	4.3	26.1	0	0	17.4	543	4	200 412	23		0070153229047
-Rogelio Bueno Autentico Mole Paste	500	10.7	42.9	39.3	14.3	3.6	7.1	964	4	129 150c 322 500 503	28		0044774101006
-Royal Authentic Superfino Arborio Rice	356	8.9	80	0	0	4.4	0	0			45		0745042002048
-Santiago's Authentic Green Chile Sauce With Pork	68	3.4	6.8	4.2	1.7	0	1.7	339	4	320 330	59		0826645000010
+House-Autry Mills Fish Fry	333	0	66.7	0	0	16.7	0	3333	4	160b 330	6		0073484144003	tsp:3
+Maggi Authentic indian tomato chilli sauce	156	0	40.6	0	34.4			1000	4	211 260 401 415	32		0028000203139	tbsp:16
+Open Pit Authentic barbeque sauce, brown sugar & bourbon	143	0	31.4	0	28.6			943	4	150c 211 330 415 955	35		0054100977564	tbsp:17.5
+President Authentic pub cheese	304	8.7	4.3	26.1	0	0	17.4	543	4	200 412	23		0070153229047	tbsp:11.5
+Rogelio Bueno Autentico Mole Paste	500	10.7	42.9	39.3	14.3	3.6	7.1	964	4	129 150c 322 500 503	28		0044774101006	tbsp:14
+Royal Authentic Superfino Arborio Rice	356	8.9	80	0	0	4.4	0	0			45		0745042002048	cup:180
+Santiago's Authentic Green Chile Sauce With Pork	68	3.4	6.8	4.2	1.7	0	1.7	339	4	320 330	59		0826645000010	cup:236
 Stonefire Authentic flatbreads naan crisps	429	10.7	64.3	16.1	7.1	3.6	1.8	679	4	322	28		0876681009645
-August Storck Kg Creamy Caramel Filled	417	0	83.3	8.3	58.3	0	4.2	333	4	322	6		0072799057695
+August Storck Kg Creamy Caramel Filled	417	0	83.3	8.3	58.3	0	4.2	333	4	322	6		0072799057695	piece:6
 Aunt Maple's Syrup	333	0	86.7	0	56.7		0	217	-				4099100213003
 Aurora Ready To Eat Mixed Beans	96	6.4	12	0.8	0	5.6	0	320			125	1	0061659022881
 Austin Eastciders Piña Colada	19	0	4.8	0	3.4		0		-				0858604005484
 Australian style licorice candy	310	3.4	75.9	0	41.4		0	121	4	127 171 202 296 330			0022224201032
 Donkey chip authentic tortilla chips salted	140	2	20	5	0	2	1	22	3				0894346001025
 Michel et Augustin Bag 15 Cookie Squares Hazelnut	130	2	16	6	7		4	26	-				0812668020678
-Phonomenal Authentic vietnamese style noodle soup with pho ingredients	400	7.1	71.4	8.6	8.6		3.6	1030	4		70		0861525000360
+Phonomenal Authentic vietnamese style noodle soup with pho ingredients	400	7.1	71.4	8.6	8.6		3.6	1030	4		70		0861525000360	bowl:70
 Soft Australian Licorice	333	3.3	76.7	3.3	36.7		0	100	4	160a 163 296 330 422 903			0811737048780
-Augason Farms Dehydrated Apple Slices	353	0	94.1	0	52.9	11.8	0	382	-		17		0078716706028
+Augason Farms Dehydrated Apple Slices	353	0	94.1	0	52.9	11.8	0	382	-		17		0078716706028	cup:34
 August Storck Kg Original harvest caramels caramel apple soft caramels	438	3.1	71.9	14.1	37.5	0	7.8	234	4		38		0072799052362
 Aunt Milles Bakehouse Brioche Bun	254	8.5	47.9	3.5	7	1.4	0	451			71		0071314051187
-Aunt Millie's Ancient Grains Bread	250	10.7	50	3.6	7.1	3.6		411	-		28		0071314043458
-Aunt Millie's Swirl Cinnamon Bread	286	7.1	50	3.6	14.3	3.6	0	411	-		28		0071314048828
+Aunt Millie's Ancient Grains Bread	250	10.7	50	3.6	7.1	3.6		411	-		28		0071314043458	slice:28
+Aunt Millie's Swirl Cinnamon Bread	286	7.1	50	3.6	14.3	3.6	0	411	-		28		0071314048828	slice:28
 Aurora	394	0	100	0	81.8	6.1	0	0	-				0655852001639
-Aurora Apple Juice Infused Cherries	325	0	77.5	0	75	0	0	0	-		40		0655852004326
-Ausab Australian Abalone	62	12.5	2.5	0.6			0	575	-		80		0702685022048
+Aurora Apple Juice Infused Cherries	325	0	77.5	0	75	0	0	0	-		40		0655852004326	cup:160
+Ausab Australian Abalone	62	12.5	2.5	0.6			0	575	-		80		0702685022048	piece:26.7
 Austin Peanut Butter on Cheese Sandwich Crackers	487	10.3	61.5	23.1	10.3	2.6	3.8	846	4	110 341 450 500	39		0079783101228
-Australian Creamy Style Rolled Oats	400	12.5	70	10	0	10	1.2	0	-		40		9348219004831
+Australian Creamy Style Rolled Oats	400	12.5	70	10	0	10	1.2	0	-		40		9348219004831	cup:80
 Australian Tea Tree Honey	333	0	80	0	73.3	0	0	0					9344221003688
 Authentic Asia Prawn Wonton Mala Soup with Ramen	65	2.8	10.4	1.5	0.6	0.7	0.2	286	-				8858984838803
 Authentic Asia Shrimp Wonton Tom Yum	95	2.8	11.3	4.2	2.5	0.4	1.4	852	-		283		0717854663564
 Authentic Portuguese 6pk	259	9.4	49.4	1.8	0	1.2	0	565					0731888119316
 Coles Australian butter	736	0	0	82	0	0	58	700	2		5		9300601030064
-House Autry Breader	321	7.1	71.4	0	0	0	0	3214	4	500	14		0073484133205
+House Autry Breader	321	7.1	71.4	0	0	0	0	3214	4	500	14		0073484133205	tbsp:7
 Mevgal Authentic Greek Feta	321	17.9	3.6	25	3.6	0	14.3	46	-				0813207010075
 Monster Aussie Style Lemonade	42	0	11	0	10.1		0		-				0070847028147
-Muffin Town Authentic CornBread	316	5.3	47.4	12.3	21.1	1.8	1.8	316	-		57		0033547278052
-Natural Grocers Organic Authentic Stone Ground Yellow Corn Taco Shells	462	7.7	53.8	26.9	0	3.9	1.9	0			26		0849327001105
+Muffin Town Authentic CornBread	316	5.3	47.4	12.3	21.1	1.8	1.8	316	-		57		0033547278052	piece:57
+Natural Grocers Organic Authentic Stone Ground Yellow Corn Taco Shells	462	7.7	53.8	26.9	0	3.9	1.9	0			26		0849327001105	shell:13
 Nutridia Nitridia Aubergine Spread	282	5.5	5.4	26	3.9		2.5	640	-				5400910301733
-Pholicious PHỞ CHICKEN Authentic Rice Noodle Soup	300	4	66	2	6	2	0	2420	4	202 211 270 319 330 471 621 627 631	50		0860008102638
+Pholicious PHỞ CHICKEN Authentic Rice Noodle Soup	300	4	66	2	6	2	0	2420	4	202 211 270 319 330 471 621 627 631	50		0860008102638	container:100
 Power Up Premium Trail Mix Autumn Blend	500	10	63.3	26.7	43.3	16.7	6.7	33	4	270 322 330	30		0850028524848
 Saffron Road Coconut Curry Authentic Indian Vegetable Korma	113	3.5	13.4	4.9	1.4	4.2	2.1	296	-				0850446008524
-Shogun Authentic Dried Noodle	395	10.5	81.6	1.3	2.6	5.3	0	947	-		38		0083737150101
+Shogun Authentic Dried Noodle	395	10.5	81.6	1.3	2.6	5.3	0	947	-		38		0083737150101	piece:38
 Tesco Aubergine	20	0.9	2.2	0.4	2		0.1		-				03270301
 Trader Joe's Autumn Harvest Sweet & Salty Snack Mix	472	8.3	69.4	19.4	25	5.6	9.7	806	4	160c 296 322 330 401 500	36		00849043
-Universal Bakery Aussie Bar Banana Walnut	474	7.9	42.1	31.6	18.4	7.9	3.9	197	4	202 330 500	38		0731216105776
+Universal Bakery Aussie Bar Banana Walnut	474	7.9	42.1	31.6	18.4	7.9	3.9	197	4	202 330 500	38		0731216105776	bar:38
 Wang Korea Korean bottled kimchi original authentic tasteful	33	0	6.7	0	3.3	0	0	567	-		30		0087703272323
 Wiley Wallaby Australian style black licorice australian style	310	3.5	75.9	1.7	44.8	3.5		121	4	202 422 471	29		0022224200837
 Woolworths Australia tasty cheese	395	25.5	0.5	32.7	0.5		21.8	260	-				9300633559021
 Abba Tonnikala Yellowfin auringonkukkaöljyssä	155	27	0	5				393	-		100		6417805460214
 Aunt Bessie's Crispy & Fluffy Roasties	133	1.9	18	5.6	0.5	2.3	1.5	142	4	1400 150	150		5000227514330
-Aunt Millie’s Brioche Buns	254	8.5	47.9	3.5	7	1.4	0	451	4	160c 270 282	71		0071314051200
-Authentic Asia Thai Basil Stir Fried Beef	155	4.9	23.7	4.2	2.8	1.1	1.4	261	4	270 325 330 415 635	283		0717854663076
-Authentic Pretzels buns	311	9.5	56.8	5.4	8.1	1.4	0.7	84	4	270 471 500	74		0078296555115
+Aunt Millie’s Brioche Buns	254	8.5	47.9	3.5	7	1.4	0	451	4	160c 270 282	71		0071314051200	bun:71
+Authentic Asia Thai Basil Stir Fried Beef	155	4.9	23.7	4.2	2.8	1.1	1.4	261	4	270 325 330 415 635	283		0717854663076	package:283
+Authentic Pretzels buns	311	9.5	56.8	5.4	8.1	1.4	0.7	84	4	270 471 500	74		0078296555115	bun:74
 Authentic mexican cheese	286	21.4	3.6	21.4	0	0	14.3	964	3	260 331	28		0645230042538
 Bettergoods Authentic French Raspberry Tarts	318	3.6	31.8	13.6	20.9	3.6	8.2	45	4	406 440 500	110		0194346474332
 Kesbeke Augurken Plakjes	17	1.5	1.1	0.4	0.9	1.5	0	98	-				8711271107382
 Mano’s Authentic Mediterranean Pita Chips	500	7.1	46.4	32.1	3.6	46.4	32.1	0	4	330	28		0856336007332
-Original bold & authentic smoky all-purpose seasoning	0	0	0	0				30000	3		1		0033844060015
+Original bold & authentic smoky all-purpose seasoning	0	0	0	0				30000	3		1		0033844060015	tsp:4.8
 Aunt Jemima Complete Buttermilk Pancake & Waffle Mix 32 Ounce Paper	342	10.1	70	3.1	13.6	2.3	1.2	1000	4	223 270 340 341 471 500 541	45		0030000053003
-Auntie Anne’s Plain Nuggets	338	6.5	58.4	7.8	16.9	1.3	4.5	455	-		77		0895072303469
-Aunt Millie’s Hearth Potato Buns	267	8.3	50	3.3	6.7	1.7	0	450	4	160b 200 270 282 414	60		0071314047029
-Austin blend salsa	33	0	6.7	0	3.3	0	0	767	3		30		0866501000235
+Auntie Anne’s Plain Nuggets	338	6.5	58.4	7.8	16.9	1.3	4.5	455	-		77		0895072303469	nugget:7.7
+Aunt Millie’s Hearth Potato Buns	267	8.3	50	3.3	6.7	1.7	0	450	4	160b 200 270 282 414	60		0071314047029	bun:60
+Austin blend salsa	33	0	6.7	0	3.3	0	0	767	3		30		0866501000235	tbsp:15
 Authentic cold brew coffee	21	2.1	4.3	0				0	1		47	1	0813314016076
 Authentic jalapeno veggie chips	464	3.6	71.4	17.9	7.1	3.6	0	1250	4	160c 330	28		0852580004561
-Authentic pasta sauce	40	1.6	4.8	1.6	2.4	0.8	0.8	200	3	330	125		0865041000200
+Authentic pasta sauce	40	1.6	4.8	1.6	2.4	0.8	0.8	200	3	330	125		0865041000200	cup:250
 Authentic pita	241	7.6	39.2	6.3	0	3.8	1.3	392	4	223 282 297 300 412 516	79		0077589402075
 Grizzlies Aunt Ginger's Snappy Granola	464	10.7	64.3	17.9	21.4	7.1	2.7	18			56		00018869
-Joseph Campione Authentic hearth baked garlic bread	316	8.8	43.9	12.3	1.8	1.8	2.6	491	4	211 270 322 330 412 471	57		0076845250016
+Joseph Campione Authentic hearth baked garlic bread	316	8.8	43.9	12.3	1.8	1.8	2.6	491	4	211 270 322 330 412 471	57		0076845250016	loaf:456
 Kanokwan Products Authentic Thai, Green Curry Paste	82	3	15.6	0.8	5	7.7	0.2	2120			13		8858744800019
-Maggi, spaetzle authentic german dumplings	370	10.9	73.9	3.3	2.2	2.2	0	370	3	334 500	46		0028000691806
+Maggi, spaetzle authentic german dumplings	370	10.9	73.9	3.3	2.2	2.2	0	370	3	334 500	46		0028000691806	cup:139.4
 Original Lemon Orange Authentic Citrus Soda	52	0	13.2	0	12.8		0	4	4	102 211 330 466	500	1	0071644204017
-St Pierre Authentic Belgian Waffle, Cinnamon	444	5.6	55.6	22.2	28.9	2.2	12.2	378	4	322	90		0811669020342
+St Pierre Authentic Belgian Waffle, Cinnamon	444	5.6	55.6	22.2	28.9	2.2	12.2	378	4	322	90		0811669020342	waffle:90
 The authentic margarita mix	117	0	29.2	0	25.8			46	4		120	1	0070491402355
-Waffle Cakes Authentic belgian liege waffles	424	7.1	60.6	16.2	30.3	2	10.1	313			99		0866336000004
+Waffle Cakes Authentic belgian liege waffles	424	7.1	60.6	16.2	30.3	2	10.1	313			99		0866336000004	waffle:99
 Abu Auf Pistachio & Kunafa Chocolate	533	10	43.3	36.7	33.3	3.3	16.7	67	-		30		0794969719355
 Alannah's Dips Authentic Mediterranean Classic with Pine Nut & Olive Oil Hommus	288	7	11	23	0.5		2	450	-		20		9309002996061
 All The Aunties Paneer	294	20	4	23	2		14	157	-		100		5070003296224
@@ -655,39 +655,39 @@ Aura Bora Dry Guys Olive Oil Non-Alcoholic Martini w/ Graza Extra Virgin Olive	1
 Aura Bora Herbal Sparkling Water - Cactus Rose	3	0	0	0	0	0	0	0	-				0860002260907
 Aura Bora Herbal Sparkling Water - Elderflower Grapefruit	0	0	0	0	0	0	0	0	-				0850026937077
 Auri	400	0	100	0	100	0	0	83	4	330 331 440 903	6		0860008511911
-Aurora Cramberry Health Mix	500	13.3	40	33.3	6.7	6.7		0	-		30		0655852005859
+Aurora Cramberry Health Mix	500	13.3	40	33.3	6.7	6.7		0	-		30		0655852005859	cup:120
 Aurora Currants	300	2.5	77.5	0	62.5	5	0		-				0655852005248
 Aurora Natural Pub Spicy Blend	467	13.3	63.3	20	10	3.3	3.3	467	-				0655852006849
 Aurora Products Aurora	667	16.7	13.3	66.7	3.3		6.7	0	-				0655852003800
 Aurora Raw Whole Almonds	567	20	20	50	3.3	13.3	3.3	0	-				0655852007297
 Aurora natural unsalted peanuts	600	23.3	10	50	3.3		8.3	0	-				0655852001554
-Austin Chile Hatch Chile Salsa Verde	71	0	17.9	0	0	0	0	929	-		28		0819993006261
+Austin Chile Hatch Chile Salsa Verde	71	0	17.9	0	0	0	0	929	-		28		0819993006261	tbsp:14
 Austin's Own BBQ Sauce - Original	125	0	28.6	0	25	0	0	714	-				0015013447773
 Authentic Broche Burger Buns	320	10	54	7	12	2	2	520	-				0855381002682
 Authentic French Brioche Bread	328	7.5	50.7	10.4	13.4	1.5	5.2	463	-				0021130149766
 Authentic greek seasoning	0	0	0	0	0	0	0	210	-				0072046500424
 Authentic mexican melting cheese	282	25	3.6	25	0	0	16.1	571					0027331006099
-Bouillon de légumes - Autora - Aurora	4	0.1	0.8	0	0.8	0	0	220	-		250	1	0061659022638
-Boulder Canyon Authentic Foods Jalapeno Kettle Chips	518	7.1	58.8	28.2	2.4	4.7	2.4	776	-		42		0708163125072
+Bouillon de légumes - Autora - Aurora	4	0.1	0.8	0	0.8	0	0	220	-		250	1	0061659022638	cup:250
+Boulder Canyon Authentic Foods Jalapeno Kettle Chips	518	7.1	58.8	28.2	2.4	4.7	2.4	776	-		42		0708163125072	bag:42.5
 East Street Taco Authentic Mexican-Style Boneless Skinless Chicken Thighs	115	17.2	1.6	4.1	0.8	0	4.1	623	-		122		0877256000050
-EuroClassic Authentic Sliced Brioche	358	7.5	55.2	10.4	14.9	1.5	3.7	448	-		67		0810044330328
+EuroClassic Authentic Sliced Brioche	358	7.5	55.2	10.4	14.9	1.5	3.7	448	-		67		0810044330328	slice:33.5
 Extra virgin authentic greek dressing	308	0	0	31.5	0	0	7	469	4	415			0784792350016
 Gusto Brazil The Authentic Brazilian Cheese Bread	275	5	32.5	15	0	0	3.8	775	-		40		0864814000362
 Liddells Aussie Jack Burger Slices	357	23.8	0.5	30		0.5	20.5	719	-		21		9300639620077
-Marukome Authentic Miso Soup Tofu	368	52.6	21.1	10.5	10.5	0		7684	-		10		0898216001849
+Marukome Authentic Miso Soup Tofu	368	52.6	21.1	10.5	10.5	0		7684	-		10		0898216001849	envelope:9.5
 Michel et Augustin Croissants chips	607	7.1	46.4	42.9	3.6		28.6	500	-				0812668020975
 Nestlé Abuelita authentic mexican chocolate drink mix	435	4.3	78.3	15.2	69.6	4.3	8.7	0	-				0028000276843
 Priano Linguine Authentic Italian Macaroni Product	357	14.3	73.2	1.8	3.6	3.6	0	0	-				4099100137484
 Rimi Aurutatud riis / Tvaicēti rīsi / Plikyti ryžiai	349	8.8	78.7	0.4	0.3	2.2	0.1		-				4752050038941
 Select authentic chinese noodles	160	6	33	0.5	1	1	0	125	-				0076188001054
 The Authentic Puerto Rican Bread	268	10.7	53.6	1.8	1.8	1.8	0	589	-				0013421004601
-The Bakery Authentic Brioche Hamburger Rolls	320	10	52	7	12	4	2	460	-		50		0688267594151
+The Bakery Authentic Brioche Hamburger Rolls	320	10	52	7	12	4	2	460	-		50		0688267594151	roll:50
 Van Nahmen Landschorle Schorle aus Direktsaft Streuobst-Apfel	29	0.5	7.2	0.5	7.2		0.5		-		100	1	4260039372875
 Vetta Australian Durum Wheat	356	12.7	66.6	2.2	3		0.4		-				9310146970855
 Wuzhou Authentic Guilinggao	57	0	14	0	11.2	0	0	72	-		250		6933717788753
 Auchan Douceur balsamique	210	1.2	49	0.5	45	0.1	0.1		-		10		10003466
-Aunt Millie’s Burger Buns	217	8.3	46.7	2.5	5	11.7	0	350	-		60		0071314051309
-Aurora Organic Dark Red Kidney Beans	343	20	60	0	2.9	14.3		29	-		35		0655852007730
+Aunt Millie’s Burger Buns	217	8.3	46.7	2.5	5	11.7	0	350	-		60		0071314051309	bun:60
+Aurora Organic Dark Red Kidney Beans	343	20	60	0	2.9	14.3		29	-		35		0655852007730	cup:140
 Australia's Own Chocolate Flavoured Milk	58	5	7.2	0.9	7		0.6	42	-		200	1	9315090215731
 Müllers Mühle Couscous Aus Roter Linse	179	13	28	0.9	0.7	3.3	0.2	0	-				4000286005122
 Eridanous Dip with Feta and creamy aubergine	181	10.1	3.7	13.6	1.4		8.6	590	-				4335619170902
@@ -696,15 +696,15 @@ Auchan Gulas	123	10	9.8	4.7	3.1	0.7	0.5	760	-				8422107007355
 Auchan Leite Magro	33	3.2	4.8	0.1			0.1	0	-		100	1	5601002113986
 Auchan Lentilles	85	6.3	12	0.5	0.5	3.8	0.1		-		100		11117179
 Auchan Salade alaska	148	4.1	9.2	10	2.5	1.2	0.8		-		100		12468043
-Aunt Millie’s Brioche	268	7.3	48.8	3.7	4.9	2.4	0	390	-		41		0071314049566
+Aunt Millie’s Brioche	268	7.3	48.8	3.7	4.9	2.4	0	390	-		41		0071314049566	slice:41
 Ausab Australian Greenlip Abalone	71	14.1	1.2	1.2				929	-		85		9335533000083
 Authentic Asia Japanese Chicken	190	16.7	14.3	7.1	1.2		1.8	262	-		84		0780526663018
 Authentic City Grass Fed Beef Sliders	232	19.7	0	16.2	0	0	6.3	70	-		142		0850013415694
 Authentic Curries And World Foods Chilli Con Carne	101	6.8	5.8	5.1	2.4	2.6	2.4	197	-				5060026893142
-Authentic belgian waffle with butter	444	5.6	53.3	22.2	27.8	2.2	12.2	400	4	322	90		0811669020328
+Authentic belgian waffle with butter	444	5.6	53.3	22.2	27.8	2.2	12.2	400	4	322	90		0811669020328	waffle:90
 Bonduelle Salade façon auvergnate	204	7	15.5	11		5			-		204		0084001167955
-Darrell Lea Australian Licorice	333	3.3	73.3	3.3	33.3		0	67	-		30		0811867007503
-Darrell Lea Pink Lemonade Australian Licorice	333	3.3	76.7	1.7	36.7		0	100	-		30		0811737070712
+Darrell Lea Australian Licorice	333	3.3	73.3	3.3	33.3		0	67	-		30		0811867007503	piece:6
+Darrell Lea Pink Lemonade Australian Licorice	333	3.3	76.7	1.7	36.7		0	100	-		30		0811737070712	plece:6
 Mango’s Authentic Pita Chips Lightly Salted	500	7.1	46.4	32.1	3.6	46.4	32.1	0	-		28		0856336007349
 Simply Natural Organic Australian Rolled Oats	376	11.1	58	8.7	0.9	9.6	3.3		-				9555208105626
 The Olive Tree Australian Extra Virgin Olive Oil	124	0.1	0.1	13.7	0.1		1.3	5	-		100	1	4088700040997
@@ -738,19 +738,19 @@ South Australian Gourmet Tuscan Style Tomato & Basil Soup	40	1	6.5	0.9	3.8		0.5	
 The Real Greek Giant Bean & Aubergine Salad	138	4.1	11.5	7.7		4.1	1.3	452	3	270 330	100		5060005422752
 Hemp Foods Australia Organic Hemp Gold Protein	439	60.6	5.2	18.2	5.2	7	18.2	0					9354216000424
 Lidl Frische Eier aus Freilandhaltung	153	13	0.6	11	0.5		3.3	128	-				4056489038047
-Mayver's 100% Australian Almond Butter	596	22	7.5	51.5	5	12	4	115	3		20		9310885116040
-Woolworths Australian Brown Medium Grain Rice	348	7.9	69.1	3.1	1.4	3.6	1.4	7			70		9300633468972
+Mayver's 100% Australian Almond Butter	596	22	7.5	51.5	5	12	4	115	3		20		9310885116040	tbsp:20
+Woolworths Australian Brown Medium Grain Rice	348	7.9	69.1	3.1	1.4	3.6	1.4	7			70		9300633468972	cup:210.2
 Tesco Finest Aubergine and Mozzarella Gratin	116	2.5	10.2	6.8	4.3	2.1	1.5	167	-		276		5063250557224
 Aunt Bessies Large Yotkshires	262	5.1	40	9.1	1.8	1.8	1.1	185			28		5000227000840
-Asda Moky Tremendo Classico Taco Seasoning Authentic Fl	293	9.3	40	6.7	14.7	16	1.3	6813	4	551	8		5063089489956
+Asda Moky Tremendo Classico Taco Seasoning Authentic Fl	293	9.3	40	6.7	14.7	16	1.3	6813	4	551	8		5063089489956	pack:30
 Aunty Rosie Passata	53	1.8	11.3	0.1	9.5			19	-				9337944001383
 Australia's Own Chocolate milk	59	3.3	8.9	1	8.8		0.7	42	-				9315090213171
 Australian Lite Fresh Milk	45	3.4	4.9	1.3	4.9		0.9	43	-		250	1	9339687066889
 Goldenvale Australian Rolled Oats	398	11.8	68.2	10.4	1.6	10.2	1.8	6	-		50		4088700166857
 White rabitt Aubergine parmigiana ravioli	192	2.2	37.1	4.7	1.6	4	2.8	440	-		250		5060456690915
-Aunty Noray Merguez Sausage	223	15	4.1	16	0.5		7.1	826	-		56		5060415523674
+Aunty Noray Merguez Sausage	223	15	4.1	16	0.5		7.1	826	-		56		5060415523674	sausage:56
 Glade Automatic Spray	250	12	10	12					-		100		5000204072884
-Aldi Aubergine, Mozzarella And Pesto	249	7.3	30.8	10.5	1.6	1.1	2.5	389	4	300 330	143		4335619027374
+Aldi Aubergine, Mozzarella And Pesto	249	7.3	30.8	10.5	1.6	1.1	2.5	389	4	300 330	143		4335619027374	pizza:433.3
 Australian Quick Oats	376	12.8	56.6	10.6	1.2	11.4	1.6		-				4088700166840
 Morrisons Aubergine Mezze	169	1	1.4	16.6	1.2	5	2.6	548	-				5010525117294
 Aunt Bessie's Toad in the hole	196	7.4	18.4	10	1.1	1.3	2.9	253	4	221 300 322 451 460 503	190		5000227991148
@@ -771,7 +771,7 @@ Aunt Caroline Basmati Rice	351	8.1	84	0.8	0.5	0.9	0.1	0	1		50		5010225000674
 Australia's Own Organic oat unsweetened	50	1	7.2	2	2.7	0.5	0.2	42	3			1	9315090213560
 Bramwells 100% Australian Honey	340	0.4	83.2	0.4	82.4	0	0.4	16	2		25		4088700100967
 Mr Organic Authentic Italian Tomato & Onion Bruschetta Topping	111	1.5	5.3	6.9	5.3		1.7	444	3				5060178073508
-Sealord Australian Hoki wholemeal crumb	174	14.3	12.1	7.6	2.4		0.7	160	4	1404 412 415 450 500	150		9415022020614
+Sealord Australian Hoki wholemeal crumb	174	14.3	12.1	7.6	2.4		0.7	160	4	1404 412 415 450 500	150		9415022020614	fillet:150
 The Authentic Bread Whole Grain Sliced Loaf	220	8.7	42.6	2.8	1.4	6.2	0.9	520	3				5035540100366
 Tibaldi Australian ham off the bone Traditional	125	19.6	1.2	4.4	1.2		1.7	1007	4	250 262 316 325 450 451	100		9310176408816
 Audrey's Patisserie Apple Cinnamon Flavour Danish	331	3.5	38.7	18.3	9.2	1.4	7.7	254	4	102 110 150c 202 211 223 282 296 330	142		0067585682809
@@ -782,7 +782,7 @@ Audrey's Patisserie Raspberry Flavoured Mini Cakes	345	2.7	56.6	11.5	35.4	1.8	7.
 Aunt Bessies Roast Potatoes	103	2	18	1.9	0.1	2.4	0.2	136	4	1400 150			5000227510813
 Aunt Betty's Saucey centers Chocolate	332	4.8	55.6	9	42		2.7	247	4	1442 200 202 322 401 415 420 422 440 500 541			9417986946160
 Birds Eye Australian Veggie Rice Cauliflower	32	2.4	3.5	0.4	3.5	2.5	0.1	51	-		75		9310081122296
-Coles Australian Beef Sausages Original	204	11.4	3.6	16.1	1.4	1.4	8.1	509	4	223 270 330 401 412 451	69		9310645326665
+Coles Australian Beef Sausages Original	204	11.4	3.6	16.1	1.4	1.4	8.1	509	4	223 270 330 401 412 451	69		9310645326665	sausage:69
 Duneen Authentically Strained Greek Style Natural Yogurt	96	4.6	4.4	6.7	3.5	0	4.4	40			113		4088600067957
 M&S Food Aubergine	15	0.9	2.2	0.4	2	2	0.1	80	1				00772105
 Roussas Authentique Feta	300	16.7	0	23.3	0		16.7	867	-				5202853115015
@@ -790,11 +790,11 @@ Nature's Best Pure, Safe Australian Water	0	0	0	0	0	0	0	0	1		600	1	0680569362735
 Bonduelle BON Moehrchen Feine Auslese	23	0.6	3.4	0.3	2.2	2.3	0.1	220	3		130		3083680000369
 Odysea Aubergine Imam	200	2.1	5.5	17.4	5.4	0	2.2	604	3				5029223011667
 Tesco Plant Chef Plant Chef Tomato, Chickpea and Aubergine Soup	46	1.7	7	0.7	1.4	1.8	0.1	975	4				5057753585525
-Aunt Betty's Creamy Rice Snack Vanilla Flavoured	92	3.3	15	1.9	8.6		1.2	59	4	339 407	120		9417986942827
+Aunt Betty's Creamy Rice Snack Vanilla Flavoured	92	3.3	15	1.9	8.6		1.2	59	4	339 407	120		9417986942827	pottle:120
 Aurora Crushed Tomatoes	48	2.4	8.8	0.2	4	2.4	0	168	4			1	0061659001909
-Australia’s Own Oat Milk	120	1.5	18	4.8	7		4.8		4	340	250	1	9315090214284
+Australia’s Own Oat Milk	120	1.5	18	4.8	7		4.8		4	340	250	1	9315090214284	shake:250
 Coles Australian pistachio roasted ang salted	607	23.3	12	50	5.3	9.9	5.3	423	3				9310645101248
-Hemp Foods Australia Australian Hemp Seeds	611	34.3	8.6	50.4	3.6	4.3	5				28		9354216000387
+Hemp Foods Australia Australian Hemp Seeds	611	34.3	8.6	50.4	3.6	4.3	5				28		9354216000387	tbspn:11.2
 Kilderg Autumn Fruits	274	0.5	65.8	0.7	56.7		0.1	12	4	440	15		20583958
 Kirkland Australian Honey	339	1	83.1	1	82.5	0	1	15	2		15		0196633907820
 Macro Australian Unstabilised Rolled Oats	377	12.7	55.3	9	1	11.3	1.3	17	1		30		9339687013005
@@ -802,7 +802,7 @@ Mr Organic Authentic Italian Mushroom Ragu	67	2	6.4	3.4	4.1	1.6	0.7	408	3		88		5
 Puhoi Valley Authentic Greek raspeberry & boysberry compote	139	6.9	13.6	6.2	11.9		4.3	10	4	120 202 410 440			9415652000840
 Remano Australian Passata	29	1.7	4.1	0.2	3.8	1.6	0.1	16	1	330	175		4088700019641
 South Cape Australian Brie	361	17.3	1	32	1	0	20.5	240	3	509			9314441001573
-Woolworths Australian Shredded Parmesan	370	32	0.5	27.1	0.5		18.8	1010	4	1104 200 460	25		9339687164394
+Woolworths Australian Shredded Parmesan	370	32	0.5	27.1	0.5		18.8	1010	4	1104 200 460	25		9339687164394	serve:25
 Coco Earth Australian Oat Flour	406	9.5	65	9	1	0	1.5	2			50		9349580004727
 Coles Australian lactose free Lite Milk	45	3.2	5.3	1.2	5	0	0.9	36	3		250	1	9310645183411
 Infuzions Veggie Rings Aussie Barbecue	480	14	54	21.3	6.7	6	2	540	4	160c 262 306 330 392	15		9316401203294
@@ -811,26 +811,26 @@ Sunbeam Australian Raisins	339	1.4	77.3	1.3	72.8	4	0.2	8	-		30		9310162513753
 Sainsbury's Aubergine	21	1.1	2.4	0.1	2.4	2.7	0	2	1				00323154
 Oaklands READY TO COOK HERBY BABY POTATOES Use by 24 AUG 38	75	1.7	13.1	1.6	0.7	2.1	0.5	24			100		4056489175681
 Sainsbury's Fried Aubergine & Salted Ricotta	81	2.6	5.3	4.5	5	1.5	0.8	550	3	330	200		5063334006587
-Waitrose Aubergine, Mushroom, Edamame Pillows	204	5.2	26.4	8	3.6	3.6	2.8	316	3		25		5063210020331
+Waitrose Aubergine, Mushroom, Edamame Pillows	204	5.2	26.4	8	3.6	3.6	2.8	316	3		25		5063210020331	pillow:25
 Woolworths AUSTRALIAN FULL CREAM Fresh Milk	63	3.3	4.8	3.4	4.8		2.2	44			250	1	9339687066865
 Aunty's Delicious Chocolate Steamed Puds 2 x	313	4.2	52.8	6.2	38.2	2	1.9	240	4	200 202 322 401 415 420 422 440 450 475 500			9417986933801
 Australian Organic Apple & Pear Fruit Puree	56	0.8	11.9	0.8	10.2	1.7	0.8	4000	1				9352744000572
-Authentic Asia Costco Karage Chicken	246	15.9	16.9	12.6	0.4	0.6	2.6	547	4	450 451 621	115		8858984838384
+Authentic Asia Costco Karage Chicken	246	15.9	16.9	12.6	0.4	0.6	2.6	547	4	450 451 621	115		8858984838384	piece:23
 Macro Australian Hemp Seed Protein Powder	360	50	15	11	5	16	1.5	0					9339687023417
 Woolworth Australian Butter Unsalted	724	1.1	1	81.5	1		53.8	10			100		9339687360314
-macro WHOLEFOODS MARKET Organic Australian Quick Oats	378	12.7	55.3	9	1	11.3	1.4	17	1		30		9339687389889
-Aunt Hazel’s Popcorn	456	8.8	57.9	21.1	0	10.5	17.5	912	-		57		0827569000018
+macro WHOLEFOODS MARKET Organic Australian Quick Oats	378	12.7	55.3	9	1	11.3	1.4	17	1		30		9339687389889	cup:90.1
+Aunt Hazel’s Popcorn	456	8.8	57.9	21.1	0	10.5	17.5	912	-		57		0827569000018	cup:8.1
 Aurora Chapelure à l'italienen	367	13.3	70	3.3	6.7	3.3	0	1633	-		30		0061659001244
 Aurora Chapelure à l'italienne	367	13.3	70	3.3	6.7		0	1633	-				0061659019652
-Aurora Gnocchi	129	3.5	29.4	0	0	1.2		565	-		85		0061659019775
+Aurora Gnocchi	129	3.5	29.4	0	0	1.2		565	-		85		0061659019775	cup:170
 Beerenberg Australian Blackberry Jam	282	1	66	1	65		1	5	-				9311485600212
 D'Aucy D‘aucy	58	4	8.3	0	3		0	200	-				3017800236062
 McKenzie's Australian Chick Peas	320	20.5	60.7	6	2.5	16	0	0			100		9310061125002
 Oakrun Farms Bakery Oakrun Farm Bakery Authentiques Gaufres Belges	310	4	37	16	17		8	320	-				0059608001339
-Puhoi Valley Authentic Greek Yoghurt Natural Sweetened	134	10.4	10.5	9.4	8.9		6.5	25	-		200		9415652000802
+Puhoi Valley Authentic Greek Yoghurt Natural Sweetened	134	10.4	10.5	9.4	8.9		6.5	25	-		200		9415652000802	tub:400
 REWE Beste Wahl Oliven Trio aus 3 erlesenen Sorten	220	1.4	0.9	22.6	0.4	0	2.9		-				4337256171267
 Tesco Plant Chef tomato, chickpea & aubergine soup	40	1.5	6.5	0.7	1.3		0.1	160	-				5057753897925
-Waitrose Aubergine and feta burgers	224	5	21.2	12.1	5.1	5	1.8	240	3		105		5000169301463
+Waitrose Aubergine and feta burgers	224	5	21.2	12.1	5.1	5	1.8	240	3		105		5000169301463	burger:105
 World authentica cuisine Puttanesca	94	1.9	8.5	6.6	5.7	0.9	0.9	311	-			1	0065302300036
 Meadow fresh Kalo authentic Greek Yoghurt Passionfruit	99	8.1	10.6	2.5					-		160		9415522002745
 Chocolate CHAI LATTE NATURAL & AUTHENTIC SPICES	412	7.6	70.4	10.4	60.4	4	8.8	204	-		25		5060072971719
@@ -850,7 +850,7 @@ Aurora Câpres	36	0	7.1	0	0		0	1857	-				0061659014947
 Aurora Extra Virgin Olive Oil & Sunflower Oil	800	0	0	90	0	0	10	0	2		10	1	0061659023123
 Aurora Filet de maquereau	188	22.5	3.8	10	0		2.5	400	-				0061659001596
 Aurora Grape seed oil	800	0	0	93.3	0		6.7	0	2				0061659016750
-Aurora Lemon Cream Panettone	398	7.2	45.8	21.7	22.9	1.2	13.3	151	-		80		0061659020979
+Aurora Lemon Cream Panettone	398	7.2	45.8	21.7	22.9	1.2	13.3	151	-		80		0061659020979	cake:879.1
 Aurora Melange de legumineuse	108	6.4	18	0.8	0.4	5.6	0.2	292	-				0061659012912
 Aurora Olives	100	1.3	0	10	0	0	1.3	933	-				0061659020887
 Aurora Panettone Chocolat	398	7.2	45.8	21.7	24.1	1.2	13.3	145	-		80		0061659019430
@@ -866,49 +866,49 @@ Aurora Vinaigre balsamuque de midene	10	0	2	0	2		0	0	2				0061659020313
 Aurora Whole tomatoes	16	0.8	3.2	0	2.4		0	240	-				0061659000742
 Aurora bouillon fish	135	2.7	0	13.5		0	8.1		-				0061659003767
 Aussie Drops Eucalyptus	413	4	96	4	80		4		-				9310974007440
-Australian large Egg	142	12.2	1.3	9.9			3.3	136	-		90		9339687308293
+Australian large Egg	142	12.2	1.3	9.9			3.3	136	-		90		9339687308293	egg:45
 Authentic Taste Pilau Rice	164	2.9	32	3	1.6	0.6	0.5	228	-				10213711
 Bulla Australian Style Yoghurt - Vanilla	135	5.3	14.6	6.1	14.1		4.1	64	-		160		9310161016545
 Coco Earth Australian Molasses	225	1.3	54.7	0	54.7			37	-		15		9349580007001
 Coles Australian Avocados	139	1.6	1.3	13.2	0	7.5	0	7	-		75		9310645260761
 Farm Boy Authentic Lebanese Hummus	167	6.7	23.3	8.3	3.3	6.7	1	333	-		30		0808912002897
 Freedom Fresh Australia Happy Nut Roasted Salted Macadamias	701	8.3	7.7	69.1	4	12	11.1	217	-		35		9360465000085
-Jacked Factory Authentic Iso	360	75.1	9	3	3	0	0	901	-		33		0672691001293
+Jacked Factory Authentic Iso	360	75.1	9	3	3	0	0	901	-		33		0672691001293	scoop:33.3
 Koyo Tamari authentique	67	6.7	13.3	0	13.3		0	6600	-				0065493010110
-Los Chipillas Authentic Mexican Tortilla Chips	480	6	66	24	2	6	2	580	-		50		0628055780038
-Mi Pueblito Authentic Style Taqueras	174	4.3	43.5	0.4	0	8.7	0	22	-		23		0024077000107
-Village Bakery 23 AUG 1kg wwww ww you than the industry stan FRES	412	5.7	48.8	21.1	17.9	2.1	9.1	117	4	160a 202 300 330 339 404 406 450 451 471 953	75		4061463298287
+Los Chipillas Authentic Mexican Tortilla Chips	480	6	66	24	2	6	2	580	-		50		0628055780038	croustille:1.6
+Mi Pueblito Authentic Style Taqueras	174	4.3	43.5	0.4	0	8.7	0	22	-		23		0024077000107	tortilla:23
+Village Bakery 23 AUG 1kg wwww ww you than the industry stan FRES	412	5.7	48.8	21.1	17.9	2.1	9.1	117	4	160a 202 300 330 339 404 406 450 451 471 953	75		4061463298287	cinnamon swirl:75
 Wakestone Brothers Authentic Garlic Naan	340	8	51	10	4	5.5	1	450		202 282 297			0057391400261
 Aussie Sprouts Alfalfa Super Sprouts	23	4	2.1	0.7		1.9			-		33		9313445100053
 Autentico (1⅕=140g=280cal) Pizza Autentico	200	10	25.7	7.1	2.1	1.4	2.9	336	-		140		0890539001537
 Cook Wild Mushroom And aubergine lasagna	107	3.3	15.8	3.8	5.5	1.7	1.2	414	-		350		5056517315996
 Maggi Authentic asian noodles	335	7.4	38.7	16.1	5.2		8.3	752	-				7613036349192
 Perfect honey Australian Eucalyptus Honey	333	0	82	0	82			13	2		15		9327890001025
-Pete Authentique Pepperoni Bacon Pizza	242	9.5	27	10.4	2.4	1.4	4.3	602	-		211		0628634550151
+Pete Authentique Pepperoni Bacon Pizza	242	9.5	27	10.4	2.4	1.4	4.3	602	-		211		0628634550151	pizza:633.6
 Presidents Choice Australian lamb Shoulder Chops	200	17.6	0	15.2			7.2	312	-		125		0217459810689
 Saveurs Du Four Authentic New York Style Bagels (Cheddar)	274	10.6	46	5.3	1.8	1.8	2.7	549	-		113		2083380003999
 Sweetvine Australian Sultanas	345	2.5	78.5	0.8	61	4.8	0.2	12			40		4088700074398
 Aurora Bouillon de poulet	4	0.4	0.4	0	0.4	22.5	0	60					0061659019850
 Aurora Tomates en dés	36	2.4	6.4	0	4	2.4	0	52	-				0061659013247
-Aunties Grove Pears In Jar	64	0	16	0	12.8	1.6	0	4	-		125	1	0726630956653
+Aunties Grove Pears In Jar	64	0	16	0	12.8	1.6	0	4	-		125	1	0726630956653	cup:250
 Bramwells Australian Honey	339	0.4	83.2	0.4	82.4		0.4	20	2		25		4088700354872
 Bulla Creamy Australian Style Yogurt - Blueberry	136	5.2	15.2	5.9	14.6		3.9	62	-		160		9310161018952
 TROPICS Now! Authentic CHICKEN SEASONING Fall of N	237	7.9	25.3	10.4	0	5.4	0	14000	4	341 621			5060005880262
-Woolworths Australian Extra Large Free Range Eggs	142	12.2	1.3	9.9	1		3.3	136	-		104		9339687416844
-Zaks Maple Brown auger Beef Jerky	333	33.3	33.3	5	30	0	1.7	1067	-		30		0802399125650
+Woolworths Australian Extra Large Free Range Eggs	142	12.2	1.3	9.9	1		3.3	136	-		104		9339687416844	egg:52
+Zaks Maple Brown auger Beef Jerky	333	33.3	33.3	5	30	0	1.7	1067	-		30		0802399125650	i:30
 100% Australian Manuka Honey	339	0.4	83.2	4	82.4		4		2				4088700167984
 Aubergine dans l'huile olivu	100	0.7	3.3	8.3	0	3.3	1	1100	-				0811578035154
 Aubrey D Creamy Ghost Pepper Hot Sauce	0	0	0	0	0	0	0	3200	-		5	1	0628055337898
-Auger Betty Hot Dog Bums	244	7.7	44.9	3.2	3.8	1.3	0.4	423	-		78		0773213000685
+Auger Betty Hot Dog Bums	244	7.7	44.9	3.2	3.8	1.3	0.4	423	-		78		0773213000685	bun:78
 August & Henri Sauce Smourai	667	0	6.7	73.3	6.7		0	2100	-		15	1	5411883505684
-Aunt Sarah's Simply Caramel	489	6.4	57.4	27.7	51.1	2.1	25.5	117	-		47		0059817000055
-Aunt Sarah's Simply Mint	556	5.6	55.6	33.3	52.8	0	27.8	69	-		36		0059817000109
+Aunt Sarah's Simply Caramel	489	6.4	57.4	27.7	51.1	2.1	25.5	117	-		47		0059817000055	bar:70.5
+Aunt Sarah's Simply Mint	556	5.6	55.6	33.3	52.8	0	27.8	69	-		36		0059817000109	bar:72
 Auntys Ginger syrup steamed pudding	293	3.5	54.9	4.3	41.5	0.8	1.2	211	-		95		9417986934488
-Auricchio Sharp provolone Cheese	367	26.7	0	30	0	0	20	1000	-		30		8004603104341
+Auricchio Sharp provolone Cheese	367	26.7	0	30	0	0	20	1000	-		30		8004603104341	cm cube:10
 Aurora Amaretti Cookies	433	6.7	80	10	76.7	3.3	0	50	-				0061659017504
 Aurora Antispasmodique Calabrese Mélange De Légumes	167	1.3	6.7	11.7	0	3.3	0	933	-				0061659022171
 Aurora Beef Bouillon	4	0.8	0.4	0	0.4	0	0	360	-				0061659019829
-Aurora Beetz Chips	343	11.4	74.3	0	37.1	20	0	657	-		35		0061659022928
+Aurora Beetz Chips	343	11.4	74.3	0	37.1	20	0	657	-		35		0061659022928	bag:35
 Aurora Black Pepper Taralli	467	10	66.7	16.7	0		0	633	-				0061659007604
 Aurora Champignons marinés	83	3.3	3.3	6.7	0	3.3	0	633	-				0061659016484
 Aurora Elicoidali	300	12	61	1	3	1.2	0.5	400	-		85		0061659020757
@@ -938,16 +938,16 @@ Aurora Taralli Baresi Nature	467	10	66.7	16.7	0		0	633	-				0061659007628
 Aurora Taralli olive noire et romarin	476	9.5	61.9	19	0	0	1.4	500	-				0061659022164
 Aurora Thon pâle entier	179	25	0	8.9	0		1.8	400	-				0061659000421
 Aurora White wine vinegar	0	0	0	0	0		0	0	-				0061659014022
-Australia's Violet Crumble	450	2.5	67.5	20	60	0	20	288	-		40		0833110000116
-Australian Meat Pies Pepper Steak Pie	295	11.6	26.3	15.8	1.1	1.1	7.4	400	-		95		0661501241035
+Australia's Violet Crumble	450	2.5	67.5	20	60	0	20	288	-		40		0833110000116	piece:13.3
+Australian Meat Pies Pepper Steak Pie	295	11.6	26.3	15.8	1.1	1.1	7.4	400	-		95		0661501241035	n:95
 Australian Organic Chicken and Sweetcorn Soup	56	2.1	7.5	2	1.5	0.9	1.1	412	-		330		9352744000688
 Autentico Gelato Italiano	104	1.6	23.2	4	13.6	1.6	3.4		-				8018656204439
 Authentic Hoito Pancake Mix	340	11.3	73.6	0.9	5.7	1.9	0.2	868	-				0628011255112
-Authentic Honey Garlic Sausage	240	16.8	1.6	18.4	1.6	0	6.4	576	-		125		0225835605491
-Authentic Hot Italian Sausage	240	16.8	1.6	18.4	1.6	0	6.4	576	-		125		0222536804994
+Authentic Honey Garlic Sausage	240	16.8	1.6	18.4	1.6	0	6.4	576	-		125		0225835605491	sausage:125
+Authentic Hot Italian Sausage	240	16.8	1.6	18.4	1.6	0	6.4	576	-		125		0222536804994	saucisse:125
 Authentic Indigenous Seafood Candied Wild Pink Salmon	267	40	20	3.3	20	0	0.7	1433	-		30		0628110227324
-Authentic Mild Italian Pork Sausages	240	16.8	1.6	18.4	1.6	0	6.4	576	-		125		0222729108076
-Authentic Mild Italian Sausage	240	16.8	1.6	18.4	1.6	0	6.4	576	-		125		0234961605497
+Authentic Mild Italian Pork Sausages	240	16.8	1.6	18.4	1.6	0	6.4	576	-		125		0222729108076	sausage:125
+Authentic Mild Italian Sausage	240	16.8	1.6	18.4	1.6	0	6.4	576	-		125		0234961605497	sausage:125
 Auto Chocolate Ube Coco	565	5	50	35	45	0	25	145	-		20		4806531803297
 Autumn Harvest Butternut Squash Soup	60	0.8	8.4	2.8	5.6	0.8	1.8	268	4				0623682125269
 Bagel - Authentique stule New-York - Fromage et jalapeno	310	13.3	37.2	12.4	2.7	1.8	7.1	496	-				0278982304496
@@ -957,43 +957,43 @@ Beerenberg Australian Blood Orange Marmalade	206	5	50.5	5	41.5		5	25	-		15		9311
 Boulangerie grant’s Gâteau Auxx Fruits	322	3.3	61.1	6.7	44.4	1.1	2.2	111	-		90		0772106899146
 Coles Australian almond flour	627	26.3	4.7	54.7	4	9	3.7	17	-		30		9348372607641
 Coles Australian sultanas	266	2.5	60	0	57.5	3.2	0		-				9300601408399
-Coop Gold Authentic Salt Water Taffy	400	0	90	5	52.5	0	3.8	100	-		40		0057316181411
+Coop Gold Authentic Salt Water Taffy	400	0	90	5	52.5	0	3.8	100	-		40		0057316181411	morceaux:5.7
 Daylesford Organic Coconut Chicken Curry with Aubergine	76	6.9	9.1	1.5	3.1	0.9	0.3	436	-		275		5060080020560
 Haribo Authentic ponterfact cakes	296	5.3	68	0.5	47		0.1	520	-		25		5012035962319
 Heinz Tomato, Aubergine & Basil Pasta Sauce	54	1.5	6.3	2.1	4		0.3	244	-		160		5000157160911
-Hunt and Brew Australia Coffee	43	2.5	3.3	2.2	2.9	0	1.4	26	-		400	1	9300662889908
-Jacked Factory Authentic ISO Chocolate	368	76.7	6.1	3.1	3.1	3.1		675	-		33		0672691002511
-Jacked Factory Authentic Whey	386	77.2	3.2	6.4	3.2		3.2		-		31		0672691002153
+Hunt and Brew Australia Coffee	43	2.5	3.3	2.2	2.9	0	1.4	26	-		400	1	9300662889908	serve:400
+Jacked Factory Authentic ISO Chocolate	368	76.7	6.1	3.1	3.1	3.1		675	-		33		0672691002511	scoop:32.6
+Jacked Factory Authentic Whey	386	77.2	3.2	6.4	3.2		3.2		-		31		0672691002153	scoop:31.1
 Jambon Aurhentique	120	22	2	2	2	0	0.8	1000	-				0628114260433
-Jasmine Authentic Lebanese taste green olives	133	0	0	13.3	0	0	0	1400	-		15		0690813998986
+Jasmine Authentic Lebanese taste green olives	133	0	0	13.3	0	0	0	1400	-		15		0690813998986	piece:3
 Jelly Belly Autumn Mix	350	0	92.5	0.2	70		0		-				0071570001926
 Jules Destrooper Belguim authentic butter biscuits	467	6.7	70	16.7	40	0	10	167	-				0749880916543
 Kaló Authentic Greek Yoghurt	75	9.5	2.7	2.8	2.7		1.9		-		160		9415522002684
 Madagascar Vanilla Authentically Strained Greek Style Yoghurt	100	4.2	10.6	4.5	9.7		2.9		-				5060147320275
 Melange à bouillon - fines herbes AURORA	273	18.2	18.2	18.2	18.2		3.6	14909	-				0061659015012
-Metro Authentic Hot Italian Sausage	240	16.8	1.6	18.4	1.6	0	6.4	576	-		125		0222728708680
-Metro Tartelet.portug.auth	240	4	26.7	13.3	12	0	4.7	213	-		75		0232726206491
+Metro Authentic Hot Italian Sausage	240	16.8	1.6	18.4	1.6	0	6.4	576	-		125		0222728708680	sausage:125
+Metro Tartelet.portug.auth	240	4	26.7	13.3	12	0	4.7	213	-		75		0232726206491	tart:75
 Opal Valley Lean Ground Lamb, Australian	210	18	1	15	0	0	7	55	-		100		0272061712264
 Perino Coles Australia Tomato	32	1.2	6	0.2	4.9		0.2	2	-				9340964000038
-Pete Authentique All Dressed Bacon	218	9.2	23.6	9.8	2.3	1.1	3.4	575	-		174		0628634550120
+Pete Authentique All Dressed Bacon	218	9.2	23.6	9.8	2.3	1.1	3.4	575	-		174		0628634550120	pizza:696
 President's Choice Aubergine congelé	35	1.2	8.2	0	3.5	2.4	0	0	-				0060383043025
-President's Choice Australian Angus Beef Burgers	233	19.5	0	16.8			8	195	-		113		0060383003005
+President's Choice Australian Angus Beef Burgers	233	19.5	0	16.8			8	195	-		113		0060383003005	burger:113
 Réglisse australienne	325	2.5	72.5	2.5	40	0	1	100	-				0060631912097
-Save On Foods 10in Authentic Street Tortilla	338	7.7	49.2	12.3	1.5	1.5	3.1		-		65		0081692000004
-Save On Foods Authentic Street Tortilla 10x 6 In	340	8	50	12	2	2	3	480	-		50		0050219000001
+Save On Foods 10in Authentic Street Tortilla	338	7.7	49.2	12.3	1.5	1.5	3.1		-		65		0081692000004	tortilla:32.5
+Save On Foods Authentic Street Tortilla 10x 6 In	340	8	50	12	2	2	3	480	-		50		0050219000001	morceaux:25
 Sprague Organic Soup Autumn Butternut Squash	96	1.2	10	6	3.2	0.8	5.2	248	-				0061148179157
 Tian’s Authentic Korean Foods Korean Carrot Salad	90	2	14	3.5	9	2	0.2	440	-		100		0628942816338
 Woolworths Australian	727	7.7	4.7	75.3	4.7	6.3	10.3	387	-				9300633226060
 Authentique viande fumée de Montréal	136	18.4	2.4	5.6	0.8	1.6	2	704	-				0627533962232
-Kirkland Signature Australian Frenched Lamb Rack	320	22	0	24			10		-		50		0200348129597
+Kirkland Signature Australian Frenched Lamb Rack	320	22	0	24			10		-		50		0200348129597	chop:50
 McKenzie's Australian Oat Flour	406	12.8	58.2	11.6	1	10	1.2	4	-		50		9310061125767
 Meatless farm Beef, Red Wine & Porcini Aushroom Girasole	190	8.5	23.8	6.3	1.3	2.1	1.8		-		100		5060626404601
-Waterbridge Aussie Style Soft Liquorice	311	2.2	75.6	1.1	55.6	0	0.9	44	-		45		0777034027012
+Waterbridge Aussie Style Soft Liquorice	311	2.2	75.6	1.1	55.6	0	0.9	44	-		45		0777034027012	piece:9
 Woolworths essentials Spirals Australian Pasta	364	12.7	70.9	2	2.7	4	0.4	5	-		100		9339687206605
 Hola Nola Foods Authentic Chips	500	8	60	26	6	16	22	1000	-				0851186007778
 Savor Organic Aussie Style Black Licorice	308	2.6	71.8	2.6	43.6	0	1	103	-				0827683002172
 Savor Organic Aussie Style Strawberry Licorice	308	2.6	71.8	1.8	38.5		0.8	115	-				0827683002165
-3 Brasseurs Aura No Alcohol Beer	25	0.6	5.5	0.1	0	0.4	0	1	-		473	1	0628678932180
+3 Brasseurs Aura No Alcohol Beer	25	0.6	5.5	0.1	0	0.4	0	1	-		473	1	0628678932180	can:473
 Aubrey D Jalapeño Horseradish Mustard	714	0	7.1	78.6	0	0	10.7	393	-		14		0736211748911
 Auchan Crêpe aux rhum	266	7.1	43	7.3	20		4.6		-		100		2030505001958
 Auga Double Steamed Chickpeas	88	5.6	12.8	1.6	3.2	4.8	0	208	-		125	1	4779039732409

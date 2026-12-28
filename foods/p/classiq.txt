@@ -3,12 +3,12 @@ Harrys Brioche Tranchée Recette Classique	345	8	51	11	15	5	4.3	440	4		27		32288
 Lesieur Mayonnaise Classique à l'huile de colza	650	1	2.8	70	2	0	5.5	520	4	160c 161b	100		3011360030498
 Bimo Merendina Classique	410	4	55	20	39	1.7	12	204	4	322 500	36		6111031005439
 Liberté classique vanille	91	4.6	12	2.6	10.3		1.4	46	4	410 440	175		0065684112265
-LIBERTÉ classique Nature Plain	61	5.2	4.3	2.2	2.6	0	1.3	43			115		0065684102006
-LIBERTÉ classique Plain Yogurt	61	5.2	4.3	2.2	2.6		1.3	78	4		115		0065684112067
-Leclerc Tradition 1905 Avoine Biscuits classiques	483	6.9	65.5	20.7	27.6	3.4	5.2	362	-		29		0064042004310
-Liberté Classique	43	5.2	4.3	0	3.5	0	0	43	4		115		0065684112296
+LIBERTÉ classique Nature Plain	61	5.2	4.3	2.2	2.6	0	1.3	43			115		0065684102006	cup:230
+LIBERTÉ classique Plain Yogurt	61	5.2	4.3	2.2	2.6		1.3	78	4		115		0065684112067	cup:153.3
+Leclerc Tradition 1905 Avoine Biscuits classiques	483	6.9	65.5	20.7	27.6	3.4	5.2	362	-		29		0064042004310	cookie:14.5
+Liberté Classique	43	5.2	4.3	0	3.5	0	0	43	4		115		0065684112296	cup:230
 GARDEN GOURMET Le Classique Soja et Blé 172.5g	150	17.4	6.8	4.7	1.8	5.5	0.5	400	4	267 461	86		8445291659582
-Maison Colibri La madeleine classique	497	5.9	55	28	32	2.7	9.5	56	4	322 336 420 422	26		3700157500695
+Maison Colibri La madeleine classique	497	5.9	55	28	32	2.7	9.5	56	4	322 336 420 422	26		3700157500695	piece:26
 Lesieur Mayonnaise classique	658	1	2.8	71	2.1	0	5.4	520	4	160c 161b 224 330	15		3011360030474
 McCain Frites Just au Four Classique	151	2.5	26	3.5	0.5	2.5	0.4	160	4	100 1400 160c 415			8710438123692
 Knorr Les classiques - Velouté de 9 légumes	32	0.6	5.6	0.6	1.9	0.9	0.3	268	4		250	1	8714100766576
@@ -25,7 +25,7 @@ Maison Colibri La Madeleine Classique - Coque chocolat au lait	461	6.1	50	26	32	
 Panier recette classique Panier de Yoplait Fraise - Framboise	91	3.3	12.4	2.3	11.9		1.5	52	4		130		3329770063426
 McCain Frite Classique	170	2.5	25	6	0.5	3	0.7	160	4	1400 160c			8710438128871
 Bergeron classique Fromage rouge	367	26.7	3.3	26.7	0	0	16.7	533	4	202			0062036026003
-Lindt Pralinés Classiques	568	6.8	54.5	36.4	47.7	4.5	18.2	45	4	322 500	44		0743434007572
+Lindt Pralinés Classiques	568	6.8	54.5	36.4	47.7	4.5	18.2	45	4	322 500	44		0743434007572	assorted piece:11
 Catelli Rotini Classique	353	12.9	71.8	1.8	1.2	3.5	0.4	4			85		0064200130844
 Irresistibles Triangles aux légumes CLASSIQUE	540	4	64	32	2	2	2	540	-				0059749976718
 Bergeron Classique Fumé | Smoked	367	26.7	3.3	26.7	0		16.7	367	-				0062036619632
@@ -52,7 +52,7 @@ duBreton Jambon blanc cuit classique	127	20	1.8	2.7	1.8		1.8	745	3				0775225035
 liberté Canada Liberté Classique Yogourt Mûre Blackberry	86	4	11.4	2.6	11.4	0	1.4	46	4	440	175		0065684009091
 Boisson Gazeuse Coca-cola Classique (format Pratico)	39	0	11	0	11		0		4	150c 338		1	0067000104831
 Liberté classique saveur d'érable	86	4.6	12	2.6	11.4	0	1.4	46	4	440			0065684112272
-Red Baron Classic Crust Double Classique	242	10.1	26.1	11.1	4.8	1.4	4.8	541			207		0072180763037
+Red Baron Classic Crust Double Classique	242	10.1	26.1	11.1	4.8	1.4	4.8	541			207		0072180763037	pizza:621.6
 Irrésistibles Classique croustilles aux légumes	520	4	66	26	2	2	2	620	3				0059749976749
 Magnum Non laitier classique	255	1.1	28.9	15.5	22.2		11.1	152	-			1	0058779141745
 Kraft Vinaigrette Fines herbes classiques	267	0.7	6.7	26.7	6.7	0.1	2.7	933	4	202 385 415			0068100045031
@@ -91,7 +91,7 @@ Biscottes classiques	371	11.4	65.7	5.7	8.6		1.4	600	-				0058641006110
 Bonbon classiques au melon d'eau	350	0	87.5	0	65	0	0		-				0771665063616
 Burger de boeuf classiques	274	13.3	5.3	22.1	0		6.2	442	-				0661815014769
 Campbells Poulet et nouilles classiques	40	2	5.2	1.2	0.8	0.4	0.2	332	-				0063211104134
-Chocolat Classique Cocoa Truffles	625	5	40	47.5	20	5	37.5		-		40		0063891602760
+Chocolat Classique Cocoa Truffles	625	5	40	47.5	20	5	37.5		-		40		0063891602760	truffle:8
 Chocolats Favoris Chocolat classique lait (pastilles)	550	7.5	52.5	35	50		22.5	75	-				0765528880021
 Classique BBQ	100	1	20	1.7	13.3		0	667	-				0627987917680
 Classique Rotini	353	12.9	71.8	1.8	1.2	3.5	0.4		-				13367664
@@ -108,8 +108,8 @@ Sirop aromatisé Noisette Classique	282	0	67	0	67	0	0	0	-				0089036202077
 Trempette oignon classique	167	10	10	11.7	6.7	0	6.7	600	-				0775075300026
 Truffes Noires Classiques	639	2.8	41.7	52.8	33.3	5.6	36.1		-				0817670010396
 Chocolat Favoris Chocolat Classique Blanc	575	7.5	47.5	42.5	47.5	0	25	100	-		40		0765528801057
-Encore Poutine Classique	117	4	11.1	6.6	0	1.1	3.1	140	-		350		0629016211608
-Eti Biscuits Thé Classique	440	8	78	12	20	2	7	320	-		50		0809747051609
+Encore Poutine Classique	117	4	11.1	6.6	0	1.1	3.1	140	-		350		0629016211608	box:350
+Eti Biscuits Thé Classique	440	8	78	12	20	2	7	320	-		50		0809747051609	biscuit:6.2
 Balsamique classique	33	0	6.7	0	6.7	0	0	500	-				0834450002341
 Bergeron classique cumin	367	26.7	6.7	26.7	0	0	16.7	533	-				0062036619281
 Bergeron classique fumé léger	267	30	3.3	13.3	0	0	8.3	767	-				0062036619182

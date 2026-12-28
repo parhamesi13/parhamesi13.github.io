@@ -18,7 +18,7 @@ CMI (Carrefour Marchandises Internationales) Lait frais demi-écrémé	47	3.3	4.
 La Banane Française Bananes	93	1	19.6	0.2	14.8	1.9	0.1	0	1				3347761000670
 Yoplait Fromage frais nature au lait demi-écrémé	87	9	4.1	3.8	4.1	0.1	2.5	30	3		60		3329770051072
 Labeyrie Fine Foods France Houmous extra - Pois chiches français & graines de sésame	317	6.9	8.7	26.8	0.1	6.2	2.6	464	3	202			3292070005161
-Cudey Bolachas Recheadas Framboesa	379	3.6	64.9	11.2	52.7	2	6.4	116	4	322 330 420 440 450 471 500	25		20005559
+Cudey Bolachas Recheadas Framboesa	379	3.6	64.9	11.2	52.7	2	6.4	116	4	322 330 420 440 450 471 500	25		20005559	cookie:12.5
 Elle & Vire Carré Frais Ail & Fines Herbes	85	16	4.5	0.3	2.9	0.5	0.2	520	4		25		3480341000704
 L'Oeuf de nos Villages 20 Œufs frais PLEIN AIR	140	12.7	0.3	9.8	0.3	0	2.6	124	1				3700864005209
 Franui Raspberries In White & Raspberry Chocolate	355	5.6	35	21	33	0.8	13	64	4	322	25		8437020396158
@@ -32,9 +32,9 @@ Bonne Maman Fraisier	219	2.6	24	12	19	1	7.1	56	4	440 450 500	100		3045320525106
 Frank's RedHot Original Cayenne Pepper Sauce	23	1	2.7	0				190	3		5	1	0041500805023
 Double fruit fraise légère	133	0.7	33.3	0	33.3	0	0	7	4	330 440	15	1	0069848069327
 Gervais fromage frais nature sucré	137	7	11.7	7	7.2		4.8	200					6111032008583
-Izzio Artisan Bakery San Francisco Style Sourdough	250	8	50	0	0	2	0	480	3		56		0657082060400
+Izzio Artisan Bakery San Francisco Style Sourdough	250	8	50	0	0	2	0	480	3		56		0657082060400	slice:28
 Maison Thiriet Galette des rois à la frangipane	407	6.1	29	29	9.1	2	17	252	4	407			3292590899509
-President Choice Eau petillante calamondin et fraise - Menu Bleu	0	0	0	0	0	0	0	0	4		355	1	0060383059095
+President Choice Eau petillante calamondin et fraise - Menu Bleu	0	0	0	0	0	0	0	0	4		355	1	0060383059095	can:355
 Kiri Lait frais & Crème	303	9	2	29	2		19.5	520	4		18		3073781131925
 Carrefour France Muesli de quinoa y chocolate	424	9.1	67	12	16	6.8	4.4	32	3	392			3560071407650
 Lactel Lait 100 % français Matin Léger® Demi-Écrémé	43	3.3	4.8	1.2	4.8		0.8	43			250	1	3428273980046
@@ -47,10 +47,10 @@ Carrefour France Copos de Avena Integral	372	14	59	7	0.7	10	1.3	0	1				356007061
 Léonce Blanc Confiture de fraises allégée en sucres	168	0.6	40	0.4	38	1.4	0.1	10	4	440	12		3174061039105
 Chergui Douceur fromage frais	256	7	3.1	24	3		14.7	244	4	440			6111126005085
 Bonne Maman Confiture Fraises	241	0.4	59	0.1	59	1.2	0	0	4	440	320		3608580758686
-Mahatma Jasmine Thai Fragrant Rice	356	6.7	80	0	0	0	0.2	0	1		45		0017400106959
-Trader Joe's San Francisco Style Sourdough Bread	212	7.7	44.2	0	0	1	0	558	3		52		00001526
+Mahatma Jasmine Thai Fragrant Rice	356	6.7	80	0	0	0	0.2	0	1		45		0017400106959	cup:180
+Trader Joe's San Francisco Style Sourdough Bread	212	7.7	44.2	0	0	1	0	558	3		52		00001526	slice:52
 Maribel Miel crémeux français & responsable	326	0.6	81.7	0	79.8	0	0	4	2				4056489361855
-Oikos Yogourt grec fraises framboises	74	9.7	8.6	0	7.4	0	0	37	4	410	175		0056800561128
+Oikos Yogourt grec fraises framboises	74	9.7	8.6	0	7.4	0	0	37	4	410	175		0056800561128	cup:233.3
 Carrefour France NOIR - PUUR 74% Cacao	576	9.6	32	42	27	12	26	12	4	322	20		3270190127765
 Lu La Paille d'Or aux framboises	363	4.5	82	1.2	51	2.4	0.2	48	4	322 330 440 500	21		7622210422163
 El Baraka Confiture de Fraise	256	0.5	63	0.5	62	0.5	0.1	8	4	330 440			6111184001074
@@ -62,14 +62,14 @@ Le petit frais gervais nature 3,9 % 60 g x 12	88	9.3	3.8	3.9	3.8		2.7	32	1	203	6
 Carrefour France Pan tostado integral	375	12	69	4	4	7.5	0.5	560	4	300	41		3560070710713
 Isigny Ste Mere Creme Fraîche	393	0	7.1	39.3	3.6	1.4	25	18	1		28		3254550014704
 Danone Activia. Fraise	89	3.8	12.1	2.8	11.8	0.4	1.9	56	4	440	125		0034361325250
-FranklyFresh Chicken Breast Burrito Bowl	115	8.8	13.5	2.9	2.1	2.1	1.8	206	4	160b 270 330	340		0826520902835
+FranklyFresh Chicken Breast Burrito Bowl	115	8.8	13.5	2.9	2.1	2.1	1.8	206	4	160b 270 330	340		0826520902835	bowl:340
 Valflora Crème Fraîche	337	2.3	3.1	35	3.1		21	36			20		7623186016332
 Les 2 Vaches Framboise délicate	90	3.8	12.1	2.8	12	0.3	1.9	56	4		115		3661344221796
 Crownfield Müesliriegel Erdbeere & Joghurt / Barrette di Muesli Fragola & Yogurt	404	6.4	55.3	13.9	23.1	14.9	9.7	156			25		4335619294417
 Andros Confiture fraise -30% de sucres	164	0.3	40	0.1	40	1.1	0	0	4	440			3045320008401
 Ile de FranceSavencia Camembert ile de france. bn batouta.as	267	20	0	20	0	0	15	600	3		30		3176580111911
 Dora Tartinade de type confiture fraises et rhubarbes	167	0	40	0	26.7		0	0	4	160a 175 202 330 412 440			0064819327352
-Fruitropic Strawberries Fraises	400	1	90	0	14	2		0			20		0667888425754
+Fruitropic Strawberries Fraises	400	1	90	0	14	2		0			20		0667888425754	bag:20
 Bonne Maman Framboise Intense	171	0.7	39	0.5	38	2.3	0.1	0	4	440			3608580823476
 Brioche Pasquier Pancakes sans conservateurs Farine de blé issue de Moulins Français	355	5.7	46	16	28	1.7	1.7	580	4	422 450 471 500	35		3187670002347
 Gut Bio Gemüsepfanne Französische Arr	54	1.7	6.8	1.7	3		0.2	340	3		100		29043989
@@ -79,7 +79,7 @@ Carrefour France Emmental Râpé Fondant	377	28	1	29	0.5		20	280	4		200		3270190
 Carrefour France Tableta chocolate negro 85%	631	9.1	20	55	15	12	34	4	3				3560071276539
 Jardin Bio étic lentilles vertes de France	128	8.3	17	1.7	1.2	5.6	0.2	280	3		250		3760020508593
 Gerblé Cake fourré saveur fraise	421	4	58	19	31	3.8	2.4	60	4	1510 322 330 331 333 401 412 422 440			06163772
-Dulano Frankfurters	280	11.1	2	25.1	1.1	1.4	11.1	674	4	250 300 450	35		4056489416791
+Dulano Frankfurters	280	11.1	2	25.1	1.1	1.4	11.1	674	4	250 300 450	35		4056489416791	frankfurter:35
 Rana Pâtes fraîches jambon cru	293	15	39	8.3	4	2.2	3.2	600	4		125		8001665726573
 Frank's Marca Exclusiva RedHot Wings Sauce Buffalo	26	0.7	3.1	1.4	0	0.8	0.2	2310	4	415	15		0041500745107
 Isey Skyr Myrtille-Framboise	57	9.8	4.1	0.2	3.9		0.1	56	4	440 950 955	100		5690845000577
@@ -88,22 +88,22 @@ Frank's Sauce au piment de Cayenne	0	0	0	0	0		0	3800	3		500	1	0056200974665
 Marque Repère Pots vanille fraise chocolat x 12	161	1.5	25	6	22.5	0.6	5.1	0	4	412 471	29		3564700021200
 Your Fresh Market / Mon Marché Fraîcheur Baguette style française	282	9	56.4	2.6	3.9	2.6	0.6	526	-		78		0627735273433
 Reflets de France Cancoillotte IGP nature	138	16	0.5	8	0		5.6	720	4	450 451 452	100		3245390032034
-Starbucks Frappuccino chilled coffee drink	67	2.5	11.9	1.1	11.4	0	0.7	35	4	440	405	1	01245200
+Starbucks Frappuccino chilled coffee drink	67	2.5	11.9	1.1	11.4	0	0.7	35	4	440	405	1	01245200	bottle:405
 Oasis Pomme Pomme Cassis Framboise	34	0	8.1	0	8	0	0	4	4	296 300 330		1	3124480186584
 Bonne Maman Confiture de Framboises	239	0.7	57	0.2	57	3.4	0	0	4	440	370		3045320001570
 Yoplait Yop fraise	65	3	10.6	0.8	10.5		0.5	48	4				3329770075313
 Carrefour France Céréales Cœur fondant	419	9.2	65	12	29	7.2	2.7	152	4	322	30		3560070800209
 Ovive Smoked Trout - From France	155	22	0.5	7.4	0.5	0	1.2	1200	3				3392780002648
 Fleury Michon Risotto poulet & cèpes, crème fraîche, petits oignons	129	5.6	14	5.6	0.8	0.5	2.9	264	4		280		3302740606106
-Frashona Coconut milk	167	0.7	1.7	17.3	1.1	0.6	14.1	24	4	412 435 466	400	1	4056489528005
+Frashona Coconut milk	167	0.7	1.7	17.3	1.1	0.6	14.1	24	4	412 435 466	400	1	4056489528005	tin:400
 Franz Sourdough Bread	242	3	47	3.8	4.5	1.5		409	4	322 415	66		0072220010183
-Nathan's Famous Skinless Beef Franks	326	11.6	2.3	27.9	0	0	11.6	953	4	250 262 316 325 420	43		0888313914906
+Nathan's Famous Skinless Beef Franks	326	11.6	2.3	27.9	0	0	11.6	953	4	250 262 316 325 420	43		0888313914906	frank:43
 Carrefour France Parmigiano Reggiano	402	32	0	30	0	0	20	640	3		30		3560070157198
 Lu Craquottes framboise	375	5	80	4.9	33	1.8	2.3		-		33		0044490061639
 Carrefour France Toast crock' céréales complètes	359	9.9	67	3.1	3.6	13	0.7	520	3		100		3560071504090
 Entremont Emmental Français Sans additif	382	28	0.5	30	0.5	0	20	280	3				3123930711703
 Sojasun Framboise Passion	82	3.7	11.8	2.1	11.3		0.4	30	4	440			3273220082188
-Carrefour France Crackers Bio	426	15	50	15	1.9	13	1.9	708	3		100		3245413458513
+Carrefour France Crackers Bio	426	15	50	15	1.9	13	1.9	708	3		100		3245413458513	cracker:25
 Bjorg Lunettes fraise	436	6	68	15	33	2.6	4.6	40	4	330 331 440 500	50		3229820789118
 Gerblé Fraise	73	0.5	13	0	3.2	14	0	0	4	1400 202 330 333 440 955 965			3175681854482
 Sodebo Pastabox pates fraîches bolognaise	127	7.5	17	2.8	2.1	2	0.7	256	4	202 262	330		3242272270157
@@ -114,7 +114,7 @@ Franuit dark	374	4.7	31	25	29	2.7	16	0	4	322	25		8437020396028
 Carrefour France Barres céréales fraise🍓	356	6.6	64	6	21	10	0.8	28	4	306 322	100		3560071269500
 Yoplait Crème fraîche entière	293	2.3	2.9	30	2.9		20	36	1		15		3329770082410
 Frank's RedHot Cayenne Pepper Sauce	0	0	0	0	0	0	0	3800	3		5	1	0056200805020
-Poppi Soda Citron fraise / Strawberry Lemon Soda	8	0	2.5	0	1.4	0.8	0	0	4	960	355	1	0810063710668
+Poppi Soda Citron fraise / Strawberry Lemon Soda	8	0	2.5	0	1.4	0.8	0	0	4	960	355	1	0810063710668	can:355
 Garbit Taboulé aux tomates fraîches 3/4 personnes	117	4.2	19	2.1	6.3	2.6	0.3	328	3		100		3038353421309
 Dora Framboises Raspberry	167	0.7	46.7	0	33.3		0	0	4	175 330 412 440			0064819327307
 FRANK'S RED HOT Originale	0	0	0	0				190	3				0056200805013
@@ -124,7 +124,7 @@ Yoplait Yop framboise	65	3	10.5	1	9.5	0	0.5		-				0056920130280
 Sirop Aromatisé à La Fraise Nesquik (moins De Sucre)	400	0	93.3	0	73.3		0	0	4	202 296			0055000200240
 Frankie's Jalapeno Cloud Puffs	520	4	56	30	4		3	680	-				0816929000003
 La Boulangère 8 Pains au lait frais Bio à la farine complète 280g	359	9.4	49	13	11	4.2	1.2	360	4		35		3760049798616
-Oscar Mayer Turkey Franks Classic	222	11.1	6.7	17.8	2.2	0	5.6	933	4		45		0071871544627
+Oscar Mayer Turkey Franks Classic	222	11.1	6.7	17.8	2.2	0	5.6	933	4		45		0071871544627	link:45
 Nature De France 2 Cordons Bleus De Poulet Bio	233	14	14	13	0.6	2.2	3.1	400	3		100		3422210438065
 Boudin The Original San Francisco Sourdough	256	9.3	53.5	0	0	0	0	591	4		43		0037296203235
 Milk Kefir Colato fragola	76	10	8.7	0.2			0.1		-				8034066303494
@@ -154,9 +154,9 @@ Daunat Brulle fraîcheur	108	4.9	3.9	7.8	2.2	1.3	0.9	280	4	260 262 267 326 330 4
 Yoplait skyr fraise	76	8.4	9.7	0.5	9.1	0.7	0.1	51	3		100		3329770090422
 Fleury Michon Poulet & Purée de Courgettes pointe de crème fraîche	114	5.7	11	4.9	2.6	1.5	2.5	240	4		300		3302740975103
 Lucien Georgelin Fraise bio	178	0.5	45	0.5	44	1.9	0.1	20	4	440			3330720258090
-Frank's RedHot RedHot Wings Sauce Buffalo	0	0	0	0			0	2800	4	415	15		0041500785707
-Nathan's Beef Franks	310	11.9	2.4	28.6			11.9	952	4	251 316 326 420	42		0888313914999
-Hebrew National Bun Length Beef Franks	298	10.5	3.5	26.3	0		10.5	912	4	251 262 316 325	57		0074956284005
+Frank's RedHot RedHot Wings Sauce Buffalo	0	0	0	0			0	2800	4	415	15		0041500785707	tbsp:15
+Nathan's Beef Franks	310	11.9	2.4	28.6			11.9	952	4	251 316 326 420	42		0888313914999	frank:42
+Hebrew National Bun Length Beef Franks	298	10.5	3.5	26.3	0		10.5	912	4	251 262 316 325	57		0074956284005	frank:57
 Lu Grany Fraise 🍓 & Framboise	411	5.6	66.7	13.3	4.4	0.8	0.6	261	4	322 330 420	18		3017760502399
 Pulco Fraise🍓 et 🍋	181	0.2	41.8	0	40.8		0	8	4	330		1	3124480183347
 HiPRO Fraise	54	9.4	3.9	0.1	3.6	0	0.1	0	4	950 955	160		3033492036131
@@ -172,7 +172,7 @@ Francine Ma levure boulangère	360	46	14.9	7.4	0.8	24.8	5.1	212	4	491	5		3068111
 Carrefour BIO Confiture de fraises	242	0	58	0	57	2.4	0	0	4	440	100		3270190127512
 Petit frais	37	0	9	0	9		0	0	3				6111246720790
 Pâturages Emmental français râpé	371	27	0.5	28	0.5	0.5	20	292	3		30		3250390010258
-St Michel 9 Grandes Galettes au beurre frais et sel de Guérande	491	6.5	68	21	26	2	15	320	3	503	50		3178530411478
+St Michel 9 Grandes Galettes au beurre frais et sel de Guérande	491	6.5	68	21	26	2	15	320	3	503	50		3178530411478	cookie:16.7
 Ferme Onésime Pouliot Framboise	49	1.2	5.8	0.8	5.4	4.3	0.1	2	1				0627843460480
 Nescafé Vanille Française	421	1.1	84.2	10.5	68.4	5.3	7.9	237			3		0055000710602
 McDonald's McCafe Frappe Caramel Coffee Bottle, 13.7 fl oz	63	1.5	11.2	1.5	10.9	0	0.8	44	4	407 500	411	1	0049000075328
@@ -185,7 +185,7 @@ Saputo Mozzafina Fresh Mozzarella Fraîche	267	16.7	3.3	20	0		11.7	167	-				0063
 Chef Frankie Bagels Sesame	314	10	57.1	5	5.7	2.9	0.6	429	3	282	70		0674165000030
 Iögo Nanö sans lactose fraise banane	43	2.2	6.5	0.5	5.4		0.4		-			1	0629025350459
 Kraft Vinaigrette aux framboises	200	0	13.3	13.3	13.3		1.3	833	4	202 385 415			0068100044133
-Tre Stelle Ricotta Fromage Frais	109	10.9	5.5	5.5	5.5		3.6	364	-		55		0059441001350
+Tre Stelle Ricotta Fromage Frais	109	10.9	5.5	5.5	5.5		3.6	364	-		55		0059441001350	cup:220
 Mateina Framboise Yuzu	13	0	2.8	0	2.3		0	4	4	330	355	1	0628504157398
 Confiture (fraises, Teneur Réduite En Sucre)	100	0.7	20	0	20		0		-				0069848049329
 Confiture de framboises	100	0.7	26.7	0.7	20	6.7	0	33	-				0069848049336
@@ -202,24 +202,24 @@ Andros Jus Frais clémentines pressées	44	0.7	10	0.1	10	0.2	0	0	1			1	304532010
 Sodebo Pâtes fraîches Carbonara	155	7.5	19	5.2	1.7	1.3	2.6	284	4	202 250 262 316	330		3242272270256
 Crusti Frais Pâte feuilletée pur beurre	391	6.3	43.3	20	2	3.9	14	332	3	1510			20250447
 Carrefour France Crunchy 4 nuts	466	11	58	19	14	9.6	2.5	40	4	306			3560071013097
-Bonne Maman La madeleine cœur framboise	399	4.5	56.4	19	32	1.4	6.5	271	4	331 422 440 500	30		3178530421224
+Bonne Maman La madeleine cœur framboise	399	4.5	56.4	19	32	1.4	6.5	271	4	331 422 440 500	30		3178530421224	madeleine:30
 Carrefour France Crunchy dark chocolate	441	10	62	15	19	9	3.8	40	4	306 322			3560071013042
 Andros Fraise Morceaux Fondants	88	0.6	18	0.4	17	3.4	0	12	4	300 440	100		3608580762294
 Bridélice Crème Fraiche Légère & épaisse 15%MG	169	2.5	6	15	3.9		10	110	4		25		3155251205425
 Les 2 Vaches Fraise délicieuse	88	3.5	12.5	2.7	11.4	1.8	1.8	56	4		115		3661344113336
 Danon Asiri Fraise	65	0.7	13.1	1.1	8		0.9	0					6111032002963
 Marque Repère Muesli fraises	425	10	65	12	19	8.5	1.9	60	4	306 471			3564706612815
-Hebrew National All Natural Uncured Beef Franks	286	12.2	4.1	24.5	0	0	9.2	878	4		49		0074956000001
-Mahatma Jasmine Brown Thai Fragrant Whole Grain Rice	356	6.7	75.6	2.2	0	4.4	0	0			45		0017400222598
+Hebrew National All Natural Uncured Beef Franks	286	12.2	4.1	24.5	0	0	9.2	878	4		49		0074956000001	frank:49
+Mahatma Jasmine Brown Thai Fragrant Whole Grain Rice	356	6.7	75.6	2.2	0	4.4	0	0			45		0017400222598	cup:180
 Danone Danoino aux fruits fraise framboise abricot 50 g x 6	102	6.4	12.7	2.9	12.1		2	32	4	1422 1442 330 412	50		3033491225253
 Danone Volvic Juicy au Jus de Fraise	20	0.5	4.9	0.5	4.9	0	0	4	4		250	1	3057640467233
 Entremont Emmental Francese	369	27	0.5	29	0.5	0	19	197	3		100		3123930612505
 Reflets de France Sel de Guérande IGP	0	0	0	0	0	0	0	40000	2				3245390028594
-Mahatma Basmati Naturally Fragrant Rice	355	8.9	77.8	0	0	0	0	0	1		45		0017400106676
-Inked Organics Rosie's San Francisco Bay Sourdough Bread	250	10.2	49	1	24	0	0	408	3		49		0856711007056
-Francisco international sourdough sliced bread	267	8.9	48.9	3.3	2.2	2.2		377	4	262 270 282 297 322 330	45		0073040062154
+Mahatma Basmati Naturally Fragrant Rice	355	8.9	77.8	0	0	0	0	0	1		45		0017400106676	cup:180
+Inked Organics Rosie's San Francisco Bay Sourdough Bread	250	10.2	49	1	24	0	0	408	3		49		0856711007056	slice:49
+Francisco international sourdough sliced bread	267	8.9	48.9	3.3	2.2	2.2		377	4	262 270 282 297 322 330	45		0073040062154	slice:22.5
 Frank G's Hole in the Wall Homemade Arrabbiata Pasta Sauce	64	1.6	4.8	4.8	3.2	0	0.4	344	3		125		0657806453549
-Nathan's Angus Beef Franks	314	9.8	2	29.4			13.7	961	4	250 262 316 325 420	51		0888313917990
+Nathan's Angus Beef Franks	314	9.8	2	29.4			13.7	961	4	250 262 316 325 420	51		0888313917990	frank:51
 Maredsous Fris & Romig Frais & Onctueux	187	6	3.5	16.5	3.5		11	1000	-				3073781219425
 Ciao Energy Drink Framboise Abricot	17	0.3	4.2	0.4	4	0	0	0	4	960a		1	3770037280115
 Nature de France Nuggets de poulet bio	209	11	21	8.5	1.1	2.1	1.4	440	4	330 500			3422210436245
@@ -274,11 +274,11 @@ Carrefour BIO Fromage frais nature	87	9.7	3.9	3.6	3.5	0	2.3	44	3		60		3560070397
 Franz Sourdough	286	3	47	3.8	3	1.5	0	409	4	322 415	66		0072220010244
 Bonne Maman Confiture fraise 70%	172	0.5	40	0.4	39	1.5	0		4	440			3608580185239
 Frank's Franks Red Hot	0	0	0	0			0	76000	3		5	1	0041500967806
-Sabrett Skinless Beef Frankfurters	300	12	0	28	0	0	10	760	4	251 262 316 326 420	50		0074338004177
+Sabrett Skinless Beef Frankfurters	300	12	0	28	0	0	10	760	4	251 262 316 326 420	50		0074338004177	frank:50
 Soignon Brassé Framboise au lait de chèvre	91	3.4	10	4.1	9.9		3	40	4	415 440			3523230048330
 Carrefour France Choco Ballz	380	8.7	77	2.4	28	6.3	1	192	4				3560071090821
 Saint jean Pâtes fraiches au Comté AOP	277	14	31	10	1.4	3.3	6.2	520	4	100			3266140064198
-Hebrew National Jumbo Beef Franks	306	11.8	3.5	27.1	0	0	10.6	976	4	250 262 316	85		0074956283008
+Hebrew National Jumbo Beef Franks	306	11.8	3.5	27.1	0	0	10.6	976	4	250 262 316	85		0074956283008	frank:85
 Saucisse de francfort superieure VPF	293	12.9	1.4	26.2	1.1		8.2	720	4	450 451			3327750002014
 Hacendado Yogur Desnatado Kiwi Frambuesa	34	2.5	5.2	0.3	4.9		0.2	48	-				8402001039294
 Fromage frais Nature Malo 20% *Matières grasses sur extrait sec soit	68	6.1	4.1	3	3.4	0	2.3	32	3	202	100		3278691190011
@@ -316,13 +316,13 @@ Kombucha Framboise	11	0	2.5	0	2.5		0	0	3		100	1	3760192494151
 Bonne Maman Confitures moins sucrée - Fraise & framboise intense	164	0.5	39	0.1	39	2.4	0	0	4	440			3608580017257
 Douceur du Verger Confiture fraise	167	0.5	40	0.5	38	1.3	0.1	8	4	440			3564706719415
 Les 2 Vaches Fraise-Rhubarbe	88	3.7	11.8	2.8	11.7	0.1	1.9	55	4		115		3661344267770
-Costa FRAC Clásica	464	4.6	69	21	34	3.1	11	301	4	150a 322 341 500 503	30		7802215512261
+Costa FRAC Clásica	464	4.6	69	21	34	3.1	11	301	4	150a 322 341 500 503	30		7802215512261	unidade:10
 Le bon lait français	47	3.3	4.8	1.6	4.8	0	0.9	40	1		100		3560071267957
 Pago Jus de fraises	49	0.5	12	0.5	12	0	0.1	0	4		100	1	9002515600653
 Picard La Passionnée Fraise Pastèque	71	0.3	17	0.5	14	0.8	0.5	20	4		55		3270160739073
-Riviera Crème fraiche petit pot	300	2	0	33.3	0	0	20	33	1		15	1	0064912085807
+Riviera Crème fraiche petit pot	300	2	0	33.3	0	0	20	33	1		15	1	0064912085807	tbsp:15
 Nouvelle France Fromagerie Yogourt Au Lait De Brebis	80	4	3.2	4	2.5		2.9	41	1				0628055045052
-Reflets de France Sablés aux pommes	495	5.3	66.4	24	33	2.4	16	110	4	330 422 440	42		3245390206077
+Reflets de France Sablés aux pommes	495	5.3	66.4	24	33	2.4	16	110	4	330 422 440	42		3245390206077	packet:42
 Joker Vitamin Water & Fruit saveur Fraise + Framboise	13	0	2.8	0	2.8	0	0	0	4	300	750	1	3123349018134
 Evive Strawberry Frappé Protein Smoothie	147	10	17.3	5.3	9.3	2.7	1	0	4	322 960	150		0628110947307
 Breyers Style crèmerie - Vanille Française	101	1.1	12.2	5.3	10.6	0	3.2	32	4	175 412 471		1	0058779133818
@@ -340,7 +340,7 @@ Fairlife Lait frappé nutritif au chocolat	44	8.8	1.2	0.7	0.6	0.3	0.4	68	4	407 4
 Frankie's Organic Organic Plant-Based Puffs Vegan Cheddar	500	6	56	28	4	2	3	780	4	270 330 392	50		0816929000089
 Frankie's Organic Puffs BBQ	520	6	56	30	4	2	3	640	4		50		0063517231800
 Frankie's Organic Puffs White Cheddar	540	8	56	26	6		4	640	4		50		0063517231794
-Frappucino starbucks Frappuccino (vanilla)	72	2.2	12.6	1.1	10.6		0.7	37	4		405	1	0069000147689
+Frappucino starbucks Frappuccino (vanilla)	72	2.2	12.6	1.1	10.6		0.7	37	4		405	1	0069000147689	bottle:405
 M&S Bakery San Francisco Style Sourdough	424	17.1	81.1	1.6	2.2	7.8	0.4	2	1		55		00819459
 Carrefour Confiture de Fraise	163	0	40	0	39	0.6	0	12	4	440			3560071501570
 Caramilk Lait frappé au caramel chocolat	94	3.2	15.5	2.3	14.8	0.3	1.3	88	4	110 127 129 133 407 412 460 466	310	1	0066800106526
@@ -351,14 +351,14 @@ Love Child Oaty champs framboise bettrave	391	4.3	69.6	10.9	30.4	8.7	0	39	4				0
 Brioche Pasquier Gâche tranchée aux œufs frais, beurre et crème fraîche	338	8.4	52	11	13	1.6	6.7	400	4	471	35		3256540003491
 Jell-O Strawberry Cheesecake Gâteau Au Fromage Aux Fraises	131	2	25	2.5	22	0.2	1.5	105	4	270			0066188102707
 Chef Frankie Montreal Style Bagels	240	7	45	3.5	4		0.4	340	-				0674165000375
-Del Monte Strawberry Jam Confiture de Fraises	333	0	86.7	0					-		15	1	0676189101014
+Del Monte Strawberry Jam Confiture de Fraises	333	0	86.7	0					-		15	1	0676189101014	bottle:15
 Frank's RedHot Xtra Hot	0	0	0	0	0	0	0	4000	4				0056200780686
-Joyburst Mocha Protein Frappe	15	3.1	0.9	0	0	0.3	0	40	4	340 418 955	325	1	0687910008144
+Joyburst Mocha Protein Frappe	15	3.1	0.9	0	0	0.3	0	40	4	340 418 955	325	1	0687910008144	bottle:325
 Maple Lodge Farms Spicy Ultimate Chicken Frankfurters	189	15.6	3.3	12.2	2.2	0	3.9	789	-		90		0067714007640
 Saputo Mozarella fraiche	80	5	1	6	0		3.5	50	-				0068966100141
 Selection Tartinade de fraise	200	0	46.7	0	33.3		0	0	-				0059749904285
 Tim Hortons Cappuccino vanille française	393	3.6	85.7	7.1	67.9		7.1	339	-				0063209150303
-Zabiha Halal frankfurter de Francfort	222	13.3	5.6	16.7	4.4		6.7	711	-		90		0067714007343
+Zabiha Halal frankfurter de Francfort	222	13.3	5.6	16.7	4.4		6.7	711	-		90		0067714007343	link:90
 Ensure PROTEIN MAX SHAKE FRAPPÉ Chocolate	45	9.1	1.8	0.5	0.3				4	343 407 466 950 955			0055325002291
 Francisco Thon À La Tomate	244	10.8	3.8	20.7					-		100		6131698000448
 Franco-American Beef gravy	42	1.7	5	1.7	0	0	0.3	467	4	150 150c 621			0063211025514
@@ -368,12 +368,12 @@ Favrichon Muesli croustillant cranberry, myrtille & framboise	424	7.6	66.7	12.9	
 Reflets de France Filets de maquereaux	206	13	4.7	15	3.1	0.7	3.3	360	3		88		3560071175375
 Voortman Valery Chaussons aux fraises	400	4	68	14	28	4	4	220	-		25		0067312004447
 Bubly fraise	0	0	0	0	0		0	0	1				0069000149164
-General Mills Cheerios Fraise Protéines	385	20.5	64.1	6.4	30.8	5.1	1	564	-		39		0065633237346
+General Mills Cheerios Fraise Protéines	385	20.5	64.1	6.4	30.8	5.1	1	564	-		39		0065633237346	cup:39
 Gruau rapide Pommes et fraises	375	10.4	62.5	12.5	12.5	14.6	4.2		-				0051497235260
 Jus pomme framboise	44	0	10.8	0	9.6		0		-				0775462175114
 Lait frais sans lactose 2% mg	52	3.6	4.8	2	4.8		1.2		-				0068700308093
 Lentilles françaises biologiques	354	26	60.4	1	2.1		0.2		-				0627062407556
-Tradition Jus de Pomme Fraîchement pressé	40	0.4	10	0	10	0	0	0	-		250	1	0775462264009
+Tradition Jus de Pomme Fraîchement pressé	40	0.4	10	0	10	0	0	0	-		250	1	0775462264009	cup:250
 Jus de pommes fraîchement pressé - Tradition - Tradition	40	0.4	10	0	10	0	0	0	-		250	1	0775462176012
 Life Smart Confiture Aux Fraises	133	0	33.3	0	33.3	0	0	0	-		15	1	0059749989770
 Carrefour France Chocolate 52% especial postres	535	6	52	32	49	7.6	20	8	4	322	100		3560070856596
@@ -416,21 +416,21 @@ Carrefour France Veloute 8 legumes	31	0.6	3.9	1.2	1	0.9	0.5	252	4		250	1	3560070
 Tesco Crème Fraîche	302	2.7	2.8	31.1	2.7	0	21.6	40	1		100		5051622920479
 Carrefour Lentilles vertes ORIGINE FRANCE	328	25	45	1.8	1.1	16	0.2	52	1		60		3245412367397
 50g Ricola Framboise Melisse	239	0	98	0	0		0	0	4	296 330 953 960a			7610700017654
-Ball park Franks made with chicken and pork	245	9.4	3.8	20.8	1.9	0	7.5	906	4	160c 250 262 316 326	53		0054500193250
-Franz Honey Oat & Nut	275	10	50	5	7.5	2.5	0	375	4	415	40		0072220008487
+Ball park Franks made with chicken and pork	245	9.4	3.8	20.8	1.9	0	7.5	906	4	160c 250 262 316 326	53		0054500193250	frank:53
+Franz Honey Oat & Nut	275	10	50	5	7.5	2.5	0	375	4	415	40		0072220008487	slice:40
 Member's Mark 1/4 Pound Beef Franks	292	12.4	3.5	25.7	1.8	0	10.6	973	4	250 316	113		0193968456313
-Oscar Mayer Beef Franks Bun-Length	321	11.3	1.9	28.3	1.9		11.3	849	4		53		0044700075029
-Oscar Mayer Natural Turkey Uncured Turkey Franks	211	12.3	5.3	14	3.5	0	4.4	877	4		57		0044700007440
+Oscar Mayer Beef Franks Bun-Length	321	11.3	1.9	28.3	1.9		11.3	849	4		53		0044700075029	link:53
+Oscar Mayer Natural Turkey Uncured Turkey Franks	211	12.3	5.3	14	3.5	0	4.4	877	4		57		0044700007440	link:57
 Carrefour Classic Emmental fran�ais	377	28	1	29	1	1.2	20	260	3		450		3560071245719
 Francine Pâte à Crêpes	196	7.8	29.8	4.8	5.2	1.4	1.6	152	3		50		3068111503619
 Reflets de France Galettes bretonnes au sarrasin	516	7.1	62	26	30	2.6	17	308	3				3560071062255
-Franz 100% Whole Wheat Sandwich Bread	250	12.5	43.8	3.1	3.1	6.2	0	438	4	282 300 341 481 516 517	32		0072220001273
-Kirkland Signature Dinner Franks	370	16	3.3	31	3	0	12	1250	4	262 316 325	123		0196633818232
+Franz 100% Whole Wheat Sandwich Bread	250	12.5	43.8	3.1	3.1	6.2	0	438	4	282 300 341 481 516 517	32		0072220001273	slice:32
+Kirkland Signature Dinner Franks	370	16	3.3	31	3	0	12	1250	4	262 316 325	123		0196633818232	link:123
 San Francisco Pretzel Sourdough specials	382	8.2	73.3	4.5	0.3		1.5	1600	3	270 330 500	100		0041780202680
 Carrefour France Puree	167	6	29	2.3	5	3	1.6	48	3		100		3560070047376
 La boulangere 8 Pains au lait frais Bio aux pépites de chocolat 280g	346	9.2	48	12	13	4.5	3.2	356	4	322	35		3760049799385
 fromage frais Marjane	138	2.5	6.1	11.5	3.5		7.7	320	4	1450			6111271522741
-Francisco International Sliced Bread	265	8.2	49	2	2	2	0	518	4	262 270 282 297 322	49		0073040063052
+Francisco International Sliced Bread	265	8.2	49	2	2	2	0	518	4	262 270 282 297 322	49		0073040063052	slice:49
 San Francisco Bay Coffee French Roast	397	14.4	40.2	15.4		19.8		74	1				0077324565232
 St Mamet Confiture coeur de fraise	163	0	38	0	38	2.8	0	0	4	440			3080920996895
 Continente Panados de Frango	244	10	24.2	11.6	4.8	1.1	1.3	511	4		125		5601312517054
@@ -487,7 +487,7 @@ Milbona Yaourts à la grecque fraise	133	4	10.6	8.3	9.9	0.1	5.7	43	4	412			20656
 Morice Le p'tit frais	217	5.5	13	16	2.8	1.3	8.2	320	3		100		3770011009312
 Picard Galette des rois frangipane amande	408	7.6	32	27	10	3.2	14	256	4	407 920	100		3270160585816
 Tilda Fragrant Jasmine Rice	175	3.2	35.3	2.3	0.1	0.4	0.5	0	3		125		5011157995403
-Lidl (Confiture) Fraises d'Aquitaine	194	0.5	48	0.5	48	3.6	0.1	12	4	440	28		20840822
+Lidl (Confiture) Fraises d'Aquitaine	194	0.5	48	0.5	48	3.6	0.1	12	4	440	28		20840822	cookie:28
 Bonne Maman Fraise Intense	162	0.5	39	0.1	39	1.6	0	0	4	440			3608580893240
 Carrefour France Cookies Maxi pépites chocolat	511	6.6	58	27	32	5.1	11	300	3	500 503			3560071231095
 CRISTALINE Eau de Source au jus de fruits FRAISE 1.5L	16	0	3.7	0	3.7	0	0	0	4	330		1	3254381047988
@@ -575,7 +575,7 @@ Chêne d'argent Lidl Bio emmental français au lait cru	387	27	0.5	31	0.5	0	20	1
 Carrefour BIO Fromage Frais	75	7.2	4.3	3.2	4.3	0	2.1	36	1				3245413442420
 Candia Candyup Goût Fraise	57	3	10	0.6	9.7	0	0.4	36	4		200	1	3176571744012
 Tropicana Pomme origine France 1 L	47	0.1	11	0	11	0.6	0	0	1		150	1	3502110005663
-Barbera & Figli Frantoia huile d'olive	840	0	0	92	0	0	13	0	2		15	1	8002591301049
+Barbera & Figli Frantoia huile d'olive	840	0	0	92	0	0	13	0	2		15	1	8002591301049	tbsp:15
 Bonne Maman Compotée fraises & framboises	78	0.7	17	0.2	17	2.8	0	0	4	440	130		3608580931546
 Les 300 Laitiers Bio Notre mixé bio fraise-framboise	95	3.5	11	4.1	11	0.4	2.7	40	4		125		3523230052993
 Mercadona Salteado De Pollo Frango	101	8.6	9.1	3	3.2	1.5	0.3	364	4		225		8480000134042
@@ -592,37 +592,37 @@ Pâturages Creme fraiche 30% mg epaisse 20cl	295	2.4	3.7	30	2.7	0	19	24	1		15		3
 Reflets de France Crème de marrons du Massif Central	252	1.2	60	0.5	50	2.7	0.2	4	3				3245390181022
 Sainsbury's Crème fraîche	297	2.2	2.4	30.8	2.4	0.7	20.5	20	1		30	1	01594577
 Saucisses de Francfort - x4, 200g	267	13	1.5	23	0.9	0.5	8.9	720	3	250 301 331			3256228956620
-Talking Rain Beverage Fraise Kiwi	0	0	0	0				2	4	102 133 212 330 445 955	503	1	0016571940249
+Talking Rain Beverage Fraise Kiwi	0	0	0	0				2	4	102 133 212 330 445 955	503	1	0016571940249	bottle:503
 Carrefour Confiture framboises	259	0.6	63	0	58	2.4	0	0	4	440			3560070279319
 La Potagère Mouliné de nos campagnes Légumes de France	29	0.8	3.8	0.9	1.5	1.3	0.2	240	3			1	3274930000394
 Sainsbury's Lighter crème fraîche	157	2.7	3	14.7	3	1.7	9.7	27	4	440	30	1	01594591
 Carrefour France Bulgur, millet, red quinoa, sunflower seeds	378	14	59	7.7	1.3	7	0.9	4	1		50		3560071012410
 Starbucks Caramel frappuccino coffee drink	64	2.8	9.7	1.5	9.4		0.9	35	4	501	250	1	5711953145278
-Nathan's Famous Jumbo Restaurant Style Beef Franks	309	11.8	2.9	29.4	0	0	11.8	941	4	250 262 316 325 420	68		0888313914043
-Success Jasmine Fragrant Thai Rice	360	8	80	0	0	0	0.2	0	1		50		0017400100766
-Kirkland Signature Beef dinner franks	301	13	3.3	25.2	2.4	0	9.8	1016	4	250 262 316 325	123		0096619367351
-Nathan's Famous Beef Franks	321	10.7	1.8	28.6	0	0	10.7	1143	4	250 262 316 325 420	56		0888313917204
-Starbucks Vanilla Frappuccino Chilled Coffee Drink	71	2.5	12.5	1.1	10.7	0	0.7	36	4	440	281	1	01241000
+Nathan's Famous Jumbo Restaurant Style Beef Franks	309	11.8	2.9	29.4	0	0	11.8	941	4	250 262 316 325 420	68		0888313914043	frank:68
+Success Jasmine Fragrant Thai Rice	360	8	80	0	0	0	0.2	0	1		50		0017400100766	bag:100
+Kirkland Signature Beef dinner franks	301	13	3.3	25.2	2.4	0	9.8	1016	4	250 262 316 325	123		0096619367351	link:123
+Nathan's Famous Beef Franks	321	10.7	1.8	28.6	0	0	10.7	1143	4	250 262 316 325 420	56		0888313917204	frank:56
+Starbucks Vanilla Frappuccino Chilled Coffee Drink	71	2.5	12.5	1.1	10.7	0	0.7	36	4	440	281	1	01241000	botle:281
 Chef Select Relleno fajitas pollo/frango con pimientos y cebolla	60	8.1	5.7	0.9	3.6	2	0.3	0					4335619209916
 FrankenLand Pudding Vanillegeschmack	81	3.2	14	1.4	10.5		0.9	72	4	160a 407			4099936001331
-Frankly Fresh Chicken Breast Burrito Bowl	115	8.8	13.5	2.9	2.1	2.1	1.8	206	4	160b 330	340		0826520902897
-Izzo San Francisco Style Sourdough	226	6.2	43.8	0		3.1		438	3		32		0657082029056
-Marketside Uncured Angus Beef Franks	263	14	1.8	24.6	0	1.8	8.8	965	4		57		0078742330266
+Frankly Fresh Chicken Breast Burrito Bowl	115	8.8	13.5	2.9	2.1	2.1	1.8	206	4	160b 330	340		0826520902897	bowl:340
+Izzo San Francisco Style Sourdough	226	6.2	43.8	0		3.1		438	3		32		0657082029056	slice:32
+Marketside Uncured Angus Beef Franks	263	14	1.8	24.6	0	1.8	8.8	965	4		57		0078742330266	link:57
 earthly GRAINS Instant Pre-Cooked Fragrant Jasmine Rice	356	8.9	75.6	0	0	4.4	0.2	11	1		45		4061464683426
-Starbucks Frappuccino coffee drink bottles	63	2.1	11.6	1.1	10.9	0	0.7	33	4	440	281	1	0012000103131
-Ball Park Angus beef franks	300	12	4	26	0	0	12	980	4	160c 250 262 326 621	50		0054500101743
-Fa!rlife Core Power Lait frappé riche en protéines Banane	170	26	8	4.5	7	1	2.5	280	4	407 452 466 950 955	414	1	0811620024082
-Frankford Rice krispies chocolate bunny	511	4.4	68.9	24.4	57.8	2.2	13.3	89	4	322	45		0041376713439
+Starbucks Frappuccino coffee drink bottles	63	2.1	11.6	1.1	10.9	0	0.7	33	4	440	281	1	0012000103131	bottle:281
+Ball Park Angus beef franks	300	12	4	26	0	0	12	980	4	160c 250 262 326 621	50		0054500101743	frank:50
+Fa!rlife Core Power Lait frappé riche en protéines Banane	170	26	8	4.5	7	1	2.5	280	4	407 452 466 950 955	414	1	0811620024082	bottle:414
+Frankford Rice krispies chocolate bunny	511	4.4	68.9	24.4	57.8	2.2	13.3	89	4	322	45		0041376713439	package:45
 Lipton Infusion à froid pêche framboise	4	0.5	0.5	0.5	0.5	0	0.1	4			2		5063270116128
-Ball Park Beef Beef Franks	321	11.3	7.5	28.3	1.9	0	11.3	906	4	250 262 316 326	53		0054500193243
+Ball Park Beef Beef Franks	321	11.3	7.5	28.3	1.9	0	11.3	906	4	250 262 316 326	53		0054500193243	frank:53
 Bio Yogur con frutas / Iogurte com frutos frambuesas / framboesa	61	2.4	8.5	1.9		0.5	1.2		-				4070757191074
-Francisco Seeded gourmet hot dog rolls	288	9.1	50	5.3	3	1.5	0.8	515	4	282 322 330 341 472e	66		0073040002099
-Frank's RedHot Sweet Chili sauce	233	0	60	0	30		0	2133	4	260	30	1	0041500827728
-Franz Gluten Free Seven Grain	220	4.9	43.9	3.7	2.4	2.4	0	366	4	415	40		0072220010046
+Francisco Seeded gourmet hot dog rolls	288	9.1	50	5.3	3	1.5	0.8	515	4	282 322 330 341 472e	66		0073040002099	bun:66
+Frank's RedHot Sweet Chili sauce	233	0	60	0	30		0	2133	4	260	30	1	0041500827728	tbsp:15
+Franz Gluten Free Seven Grain	220	4.9	43.9	3.7	2.4	2.4	0	366	4	415	40		0072220010046	slice:40
 Vermont Creamery Crème Fraîche	393	0	7.1	39.3	3.6	0	25	18	1		28		0011826200017
-Franz Hot Dog Buns	271	8.3	50	3.1	6.2	2.1	0	479	4	282 300 341 471 481 516 517	48		0072220001815
-Fud Turkey Franks	214	16.1	3.6	16.1			4.5	839	4	250 261 316	56		0645230011244
-Joyburst Protein Frappe Vanilla	15	3.1	0.9	0	0	0.3	0	40	4	340 418 955	325	1	0687910008151
+Franz Hot Dog Buns	271	8.3	50	3.1	6.2	2.1	0	479	4	282 300 341 471 481 516 517	48		0072220001815	bun:48
+Fud Turkey Franks	214	16.1	3.6	16.1			4.5	839	4	250 261 316	56		0645230011244	link:56
+Joyburst Protein Frappe Vanilla	15	3.1	0.9	0	0	0.3	0	40	4	340 418 955	325	1	0687910008151	carton:325
 Bread Alone Bakery San Francisco Sourdough	282	10.3	53.8	0	0	5.1	0	564					0040345001256
 Maribel Fragola Frutta & Miele	183	0.6	43.3	0.2	39.5		0.1	8	-				4056489189015
 Papa Sauce Pesto basilic français	435	4.4	4.1	44	0.9		5.5	865	-				3770015790124
@@ -634,12 +634,12 @@ Aldi Franse Mostard	100	6	5	6	5	5	1		-		10		4065019033605
 Activia fraise	88	3.7	11.8	2.8	11.4		2		-		125		0034361716959
 Belle France Colin Alaska à la provençale	65	8.7	2.6	1.8	2.1	2	0.2		-		200		11176282
 Confiture bonne maman fraise	241	0.4	59	0.1	59	1.2			-		5		0045590026740
-Frank’s Red Hot Hot Honey Sauce	200	0	46.7	0	40			3200	-		15	1	0041500013077
+Frank’s Red Hot Hot Honey Sauce	200	0	46.7	0	40			3200	-		15	1	0041500013077	tbsp:15
 Migros Yogourtquark Erdbeer Fraise Fragola	81	7	13	0.5	12	0.5	0.1	31	-		150		7623186743580
 Paquito Compote pomme fraise	76	0.5	17.3	0.5	15.2	1.7	0.1		-		100		12503292
 Yoplait Petits Filous Fromage Frais, Strawberry & Apricot	88	5.3	10.4	2.4	9.9	0	1.6	48	4				3329770051577
-Herta Smoked Pork Frankfurters	261	11.9	1.1	23.6	1	0.6	9.1	636	4	120 160c 250	70		3154230045984
-Truffettes de France Cocoa Dusted Truffles	633	3.3	43.3	40	43.3	3.3	36.7	67	4	306 322	30		0627843000082
+Herta Smoked Pork Frankfurters	261	11.9	1.1	23.6	1	0.6	9.1	636	4	120 160c 250	70		3154230045984	frankfurter:35
+Truffettes de France Cocoa Dusted Truffles	633	3.3	43.3	40	43.3	3.3	36.7	67	4	306 322	30		0627843000082	truffe:7.5
 Berries Paradise Raspberries - Framboises	49	1.2	5.8	0.8	5.8	4.3	0	0	1		170		7503015780057
 Frank’s Red Hot Wings Buffalo Sauce	31	0.7	2.3	1.4	0	0.8	0.1	2274	4	415		1	0041500888200
 Coca-Cola Framboise	40	0	11	0	11		0	0	4	150 338	500	1	06788603
@@ -654,21 +654,21 @@ Selection Vinaigrette francaise	333	0.3	10	33.3	10	0	1.7	700	4	171 202 330 385 4
 Your Fresh Mkt • Mon Marche Fraicheur • Walmart Canada Yellow onions, Canada No 1	39	1.1	6.2	0.6	4.8	1.7	0.2	39	1				0628915409253
 Alani Breezeberry Framboise Bleue	4	0	1.4	0	0	0	0	56	4	202 211 330 331 414 950 955 968	355	1	0810030514237
 Doucelune Génoise Fraises Paquet 120g	365	4.8	77	3.8	53		0.8	120	4	163 327 330 331 440 927 927b			26037783
-Frank Candied Peanuts	533	18.7	44	30.7	21.3	10.7	6	140	4	322 414	75		0626394337708
-Frank Caramel-Filled Milk Chocolate Bar	500	5.3	63.2	26.3	55.3	2.6	15.8	92	4	322 407	38		0778367600439
-Frank Gummy Bears	325	2.5	80	0	45			38	4	102 129 133 270 325 330 428 903	40		0778367600446
+Frank Candied Peanuts	533	18.7	44	30.7	21.3	10.7	6	140	4	322 414	75		0626394337708	pack:75
+Frank Caramel-Filled Milk Chocolate Bar	500	5.3	63.2	26.3	55.3	2.6	15.8	92	4	322 407	38		0778367600439	square:7.6
+Frank Gummy Bears	325	2.5	80	0	45			38	4	102 129 133 270 325 330 428 903	40		0778367600446	piece:2.9
 Frank Jelly Beans Candy	366	0	92.7	0	70.7	0	0	0	4	102 414 903 905 905a	41		0778367600316
-Frank Milk Chocolate & Crispy Rice Bar	526	5.3	63.2	28.9	50	2.6	18.4	118	4	322	38		0778367600293
-Frank Nuts Galore	613	17.3	21.3	56	4	8	6.7	293	3		75		0626394337500
-Frank Sea Salt Kettle Cooked Chips	540	6	60	30	0	6	2	400	3		50		0673879001456
+Frank Milk Chocolate & Crispy Rice Bar	526	5.3	63.2	28.9	50	2.6	18.4	118	4	322	38		0778367600293	square:7.6
+Frank Nuts Galore	613	17.3	21.3	56	4	8	6.7	293	3		75		0626394337500	pack:75
+Frank Sea Salt Kettle Cooked Chips	540	6	60	30	0	6	2	400	3		50		0673879001456	chip:1.8
 Oh Bio Fraises biologiques	39	0.6	6	0.2	5.6	3.8	0	2	1			1	0628942270246
 President's Choice Banane et fraise, céréales d'avoine	357	10.7	78.6	1.8	14.3	10.7	0	11	1		28		0060383186647
 Leahy Applesnax pommes et framboises	60	0.3	14	0	11	1	0	0	4		113		0055369903554
 President's choice Petits fruits et chocolat noir Granola avec framboises lyophilisées	418	9.1	75.5	10.9	22.7	8.2	5.5	77					0060383037925
 Wish farms Framboise	49	1.2	5.8	0.8	5.4	4.3	0.1	2	1				0769197108028
-Goldfish Crackers Frank's Red Hot	433	10	70	15	3.3	3.3	3.3	1000	4	160b 160c 330 341 414 500 503 552	30		0014100281078
-Ox head brand White fragrant scented rice	340	8	78	0.6	0	0	0.2	0	1		50		0061391239837
-Franco Manca Sourdough pizza	218	10.5	27.5	6.8	1.7	2.2	2.6	106	3		480		5060005421038
+Goldfish Crackers Frank's Red Hot	433	10	70	15	3.3	3.3	3.3	1000	4	160b 160c 330 341 414 500 503 552	30		0014100281078	cup:60
+Ox head brand White fragrant scented rice	340	8	78	0.6	0	0	0.2	0	1		50		0061391239837	cup:150.2
+Franco Manca Sourdough pizza	218	10.5	27.5	6.8	1.7	2.2	2.6	106	3		480		5060005421038	pizza:480
 Frank's RedHot Thick Sauce	83	0.7	16.7	0	10	0	0	2600	1		30		05600122
 Kashi Anneaux veloutés aux fraises et aux bananes	385	7.7	82.1	3.8	23.1	10.3	0.5	0	4	306	39		0012847116356
 Menu bleu Canneberge et framboise	4	0	0.8	0	0.4			10	-		250		0006038302878
@@ -693,24 +693,24 @@ Oh Bio Framboises biologiques	49	1.2	5.8	0.8	5.4	4.3	0.1	2	1				0627843460541
 Fraises	40	1.2	6	0.3	0	3.9	0	7	1		150		0627987918052
 Favuzzi Sel de mer aux herbes fraiches	0	0	0	0	0	0	0		2		1		8000226924410
 Coaticook Crème Glacée Framboise	100	1.6	13.6	4.8	11.2		2.8		-			1	0059263020171
-Frank Catches The Wave Original THICK-CUT rippled Chips	520	6	58	28	2	6	3	480	3		50		0057664008460
+Frank Catches The Wave Original THICK-CUT rippled Chips	520	6	58	28	2	6	3	480	3		50		0057664008460	chip:2.8
 Liberté Organic fraise	80	4.6	10.9	2.3	10.3	0	1.4	46	4	440	175		0065684009510
-Maple Lodge Farms Ultimate chiken frankfurters	189	15.6	2.2	13.3	1.1	0	3.9	711	4	165 250 262 325	90		0067714004335
-Selection pommes et framboises	80	0.3	19.5	0	16.8	0.9	0	0	-		113		0059749898829
+Maple Lodge Farms Ultimate chiken frankfurters	189	15.6	2.2	13.3	1.1	0	3.9	711	4	165 250 262 325	90		0067714004335	frankfurter:90
+Selection pommes et framboises	80	0.3	19.5	0	16.8	0.9	0	0	-		113		0059749898829	container:113
 Yoplait P'tit Yop framboise	70	2.5	9.5	2	9	0	1.2	38	4			1	0056920012029
 Île de france Petit brie	300	20	0	26.7	0		15		-		30		3480341005006
-Chef Frankie Cheese Montreal Style Bagels	300	10	56.2	3.8	7.5	2.5	1.2	438	-		80		0674165000900
-Fratelli Beretta Prosciutto di Parma	267	26.7	0	16.7	0	0	6.7	1833	-		30		8007660156186
+Chef Frankie Cheese Montreal Style Bagels	300	10	56.2	3.8	7.5	2.5	1.2	438	-		80		0674165000900	unit:80
+Fratelli Beretta Prosciutto di Parma	267	26.7	0	16.7	0	0	6.7	1833	-		30		8007660156186	slice:15
 Good France Texas Burger Sauce	362	0.7	10.9	35.1	7.5	0.1	5.4	867	-				6224009463701
 Irrésistibles Confiture de framboises	300	0	73.3	0	66.7		0	0	-		15	1	0059749962575
 Soygo - Framboise	82	4	9.6	3.2	4.8		0.4	12	-				0834914002351
-Your Fresh Market / Mon Marché Fraîcheur Blueberry muffins	380	6	49	19	26	2	3.5	370	-		100		0627735258867
+Your Fresh Market / Mon Marché Fraîcheur Blueberry muffins	380	6	49	19	26	2	3.5	370	-		100		0627735258867	muffin:100
 la Cuisine de Jean-Philippe Buche chocolat framboises	240	3.2	35.2	14.4	29.6	4	8	128	4	322 406 412 440			0890142001580
 Frankie's Organic Puffs Souffles Jalapeño	520	4	56	30	4	2	3	680	4	330	50		0063517231817
 No Name Confiture de framboise	333	0.7	86.7	0	53.3		0	0	4	330 440			0060383678678
 Selection Limonade à la Framboise	40	0	10	0	9.2		0		4				0059749875370
 Presidents Choice Organics Confiture framboise	180	1.2	48	0	42		0	120	-				0060383205966
-Frankie’s Avocado Oil Puffcorn	520	6	54	32	0	2	4	500	-		50		0816929000188
+Frankie’s Avocado Oil Puffcorn	520	6	54	32	0	2	4	500	-		50		0816929000188	cup:13.3
 Barre de céréales aux fraises Great Value	342	5.3	68.4	6.6	31.6		0.5	250	-				0681131704137
 Irrésistible Sorbet Framboises	69	0.1	19.1	0	15.4	0.5	0	0	4	410 412 461			0059749963862
 Liberté Kefir framboise bio	65	3	8.5	2	8.5		1.2	48	-				0065684104475
@@ -721,7 +721,7 @@ Safeway Sourdough Boule San Fran	227	10.7	42.7	2	2.7	1.3	0.7	440	-		75		02827231
 Belle France Petits pois et jeunes carottes	57	3	7.7	0.7	2.7	3.9	0.1	176	-				3258561211206
 Coca-Cola Coca cola a la fraise	255	0	67.3	0	67.3		0	64	-				06753403
 Compote pomme fraise	40	0.4	10	0	7	1	0	0	-				0059749977487
-Evive Strawberry Frappé	153	10	17.3	5.3	9.3	2.7	1	133	-		150		0628110947260
+Evive Strawberry Frappé	153	10	17.3	5.3	9.3	2.7	1	133	-		150		0628110947260	rondelle:150
 Frank Naturally Flavoured Toffee Nuts	520	12	60	26	50	4	5	240	4	322	50		0068398256034
 Frank's Red Hot Wings Nashville Hot	183	1.7	25	10	15	3.3	0.7	2150	4	415	60	1	0056200010813
 Galbani Mozzarella fraiche	260	20	2.2	19	1.6		13	354	-		100		0068200864082
@@ -741,9 +741,9 @@ No Name Raspberry jam with pectin/Confiture de framboises avec pectine	50	0.1	13
 Ocean Spray Canneberge et framboise	44	0	11.6	0	10.8	0	0		-				0031200016430
 Première moisson Confiture aux fraises	30	0	7	0	7	0	0	0	-				0029145800009
 Première moisson Confiture de fraise et rhubarbe	200	0.7	53.3	0	46.7		0	0	-				0029145800108
-Safeway San Francisco Sourdough Bread	213	8	44	1.3	2.7	2.7	0	440	-		75		0298380304492
+Safeway San Francisco Sourdough Bread	213	8	44	1.3	2.7	2.7	0	440	-		75		0298380304492	loaf:449.1
 Saint-Henri St-Henri Cheddar frais	400	23.3	6.7	30	0		20	500	-				0890612000235
-Sans nom Produit de fromage à la fraise	300	6.7	20	20	16.7	0	13.3	300	4	160c 330 410 415	30		0060383187828
+Sans nom Produit de fromage à la fraise	300	6.7	20	20	16.7	0	13.3	300	4	160c 330 410 415	30		0060383187828	tbsp:15
 Selection Barres de céréales framboises	342	2.6	68.4	6.6	28.9	5.3	0.5	263	-		38		0059749895118
 Smuckers Confirture de fraises	333	0	86.7	0	66.7		0		-				0051500051252
 Starbucks Frappuccino Lite	36	2.1	3.6	1.2	3.2	0	0.7	34	-		281	1	0098100101352
@@ -753,14 +753,14 @@ Yogourt grec 0% fraises	74	8	10.9	0	9.7	0	0	25	4	428			0056800663600
 Danone Yogourt à boire fraise	58	2.6	6.8	2.1	6.3		1.3	45					0056800669602
 ïögo Yogourt fraise	97	3.4	15.4	2.6	12.6	0	1.4	49	-		175		0629025430052
 Casa Das Fras Aïoli Ghost Pepper	600	1.3	0	66.7	0	0	6.7	433	-		15	1	0628176021478
-Farm Boy Wagyu Beef Frankfurters	223	16	2.1	16	0	0	6.4	755	-		94		0808912031644
+Farm Boy Wagyu Beef Frankfurters	223	16	2.1	16	0	0	6.4	755	-		94		0808912031644	saucisse:94
 Boisson frappée tout en un	395	52.6	21.1	10.5	2.6		2.6	658	4	330 415			0838766104768
 Cocktail canneberge framboise	16	0	4.4	0	3.6		0		4	297 331 440 955			0055742562972
 Dattes fraîches de bam	293	1.3	70.7	0	62.7	5.3	0	0	-				6260465330010
 Barre granola fraise banane	412	8.3	70.8	10.4	25		2.1	42	-				0687456216942
 Barres au fruit banane fraise	109	0	26.6	0	23.4	0	0	0	-			1	0060383049409
 Bonbons Framboise Rouge	360	0	88	0	64		0	40	-				0771665870078
-Chef Frankie Bagelwich Sesame	314	10	57.1	5	5.7	2.9	0.6	429	-		70		0674165000061
+Chef Frankie Bagelwich Sesame	314	10	57.1	5	5.7	2.9	0.6	429	-		70		0674165000061	bagel:70
 Collation pomme et framboise	44	0.3	12.4	0	8.8		0	0	-				0055742545975
 Compliments Cocktail canneberge et framboises	48	0	11.6	0	10.8	0	0		-				0055742562439
 Confiture de fraise	133	0.7	33.3	0	26.7		0		-				0066581010418
@@ -768,7 +768,7 @@ Confiture de fraises	250	0	65	0	65	0	0	0	-				0810305000335
 Confiture fraise Bio Organic	100	0.7	26.7	0	20	0	0		-				0623994003514
 Confiture framboises rouges	167	0.7	40	0	40		0	0	-				0067200014275
 Dare Whippet Framboises	410	2.6	69.2	12.8	48.7		9	103	-				0063348003669
-Farm Boy Naturally Smoked All Beef Frankfurters	289	13.3	4.4	22.2	2.2	0	8.9	911	-		45		0064065300079
+Farm Boy Naturally Smoked All Beef Frankfurters	289	13.3	4.4	22.2	2.2	0	8.9	911	-		45		0064065300079	frankturter:45
 Fraises confiture pure	267	0	73.3	0.7	53.3		0		-				0064819952219
 Framboise vinaigrette	367	0	6.7	36.7	6.7	0	3.3		-				0628920210028
 Franco-American Chicken Gravy	100	1.7	6.7	7.5	1.7	0	1.7	533	-		60	1	0063211025774
@@ -779,7 +779,7 @@ Heinz Barres de cereales fraises,bananes et yogourt	359	5.1	66.7	7.7	30.8		0		-	
 Irresistible Vanille française	140	1	16	7	13		4.5		-				0059749963701
 Irrésistibles Jus canneberge framboise	48	0	12.4	0	12.4		0		-				0059749878999
 Irrésistibles Skyr - Framboises	103	10.3	11.4	1.7	9.1		0.9	37	-				0059749969178
-Le Fraisier Mini pizza	162	5.6	30.6	2.2	1.9	1.9	0.2	594	-		160		0675451400015
+Le Fraisier Mini pizza	162	5.6	30.6	2.2	1.9	1.9	0.2	594	-		160		0675451400015	pizza:160
 Leclerc Célébration Truffés Fraises et Crème	467	3.3	66.7	23.3	46.7	3.3	13.3	150	-				0064042003481
 Leclerc Praeventia vanille française	500	3.8	65.4	26.9	26.9		3.8	423	-				0064042555324
 Liberté grec framboise	114	7.4	11.4	4	10.3		2.3	40	-				0065684119875
@@ -804,13 +804,13 @@ Trempette aux herbes fraîches	633	3.3	6.7	66.7	3.3		5	317	-				0817360001109
 Yaourt liberté framboise	86	4.6	12	2.6	11.4		1.4	49	-				0065684112258
 Yoplait Saveur fraise	65	3	10.5	1	9.5	0	0.5		-				0055577311042
 Pork frankfurters	317	11.1	3.2	28.6	1.6	0	9.5	887		267			0060383172121
-Truffettes De France French Mallows Strawberry And Milk Chocolate	386	2.3	75	8	65.9	2.3	4.5	45	-		44		0837246101556
+Truffettes De France French Mallows Strawberry And Milk Chocolate	386	2.3	75	8	65.9	2.3	4.5	45	-		44		0837246101556	piece:14.7
 Frankie's White Cheddar Cloud Puffs	520	8	52	32	6		4	500	-				0816929000027
 Emilie Noël Vinaigre De Vin • Framboise	0	0	0	0					-		15	1	0749544017586
 Fratelli Mantova Extra Virgin Olive Oil	800	0	0	93.3			13.3		-		15	1	0048176120320
-Fratelli Sicilia Tiramisù	348	5.6	48.8	14.4	28.8	1.2	7.5	154	-		80		8056093852530
-GURU ZERO fraise melon d'eau	4	0	0.6	0	0	0.6			-		355	1	0701648010368
-R2-délix Réglisse à la fraise	375	2.5	85	2.5	65	0	2.5	55	-		40		0055144870101
+Fratelli Sicilia Tiramisù	348	5.6	48.8	14.4	28.8	1.2	7.5	154	-		80		8056093852530	piece:80
+GURU ZERO fraise melon d'eau	4	0	0.6	0	0	0.6			-		355	1	0701648010368	can:355
+R2-délix Réglisse à la fraise	375	2.5	85	2.5	65	0	2.5	55	-		40		0055144870101	morceaux:5.7
 Limonade pétillante à la framboise	46	0	11.4	0	10.9		0	0	-				0775462750083
 6 Beignes Creme Framboise	400	4	46	22	16		3	42	-				0058191200297
 Aromatisant liquide pour eau à la framboise bleu	150	0	50	0	0	0	0	0	-				0628915381207
@@ -846,61 +846,61 @@ Franz Potato Premium Buns	270	9.5	50	3.4	6.8	1.4	0	459	4	160b 282 300 341 415 48
 Oatly Creamy Oat Fraiche	177	1	8.9	15	4	1	7	4	4	270 296 440	100		7394376616600
 Fray Bentos Chicken Meatballs in Tomato Sauce	109	4.6	9.9	5.3	2.1	1.4	1.4	164	3	330	190		5012427044203
 Aldi Frankfurters	271	13.3	4	22.4	0.5	0.8	8.8	640	3	250 300	100		4088600040073
-Ball Park Bun Size Franks	245	9.4	3.8	20.8	1.9	0	7.5	906	4	160c 250 262 316 326	53		0054500193274
+Ball Park Bun Size Franks	245	9.4	3.8	20.8	1.9	0	7.5	906	4	160c 250 262 316 326	53		0054500193274	frank:53
 Creamfields Apricot Strawberry Raspberry Fromage Frais	83	6.9	11.7	0.9	8.8		0.6	40	4	160c 330 331 415			5057545877753
-Aldi Uncured beef franks	340	11.3	7.5	30.2	5.7	0	13.2	962	4	160c 262 326	53		4099100023954
+Aldi Uncured beef franks	340	11.3	7.5	30.2	5.7	0	13.2	962	4	160c 262 326	53		4099100023954	frank:53
 Bar-S Chicken Franks	257	11.4	8.6	17.1	5.7	0	4.3	1086	4	160c 250 261 262 316 326			0015900069798
 Franks Red hot dill pickle	0	0	0	0	0	0	0	3400	4	270 415	5	1	0041500012605
 Market side uncured Uncured beef Franks	274	14.2	0.9	23.9	0	0.9	8.8	1	3		113		0078742330273
 Parkview Turkey Franks	161	14.3	5.4	10.7	1.8	0	2.7	750	4	160c 250 261 316	56		4061461171841
 Simple Truth Protien Frappe	90	20	1.5	0	0	0	0	115	4	340 418 452 960	325	1	0011110110985
 Trader Joe's Crème Fraiche	367	3.3	3.3	40	3.3	0	23.3	33	3	330	30		00518093
-Carolina Jasmine Thai Fragrant Long Grain Rice	356	6.7	80	0	0	0	0	0	1		45		0017400102357
+Carolina Jasmine Thai Fragrant Long Grain Rice	356	6.7	80	0	0	0	0	0	1		45		0017400102357	cup:180
 Frank's Quality Kraut Singles	23	0	4.7	0		2.3		744	1		43		0034300000156
-Franz Unicorn Donuts	404	3.5	59.6	17.5	40.4	0	8.8	333	4	102 1400 170 322 330 341 406 412 416 450 452 471 500 516	57		0072220219975
-Mama Francesca Parmesan Asiago & Romano	400	40	0	20	0	0	20	1524	4	460	5		0656133142966
+Franz Unicorn Donuts	404	3.5	59.6	17.5	40.4	0	8.8	333	4	102 1400 170 322 330 341 406 412 416 450 452 471 500 516	57		0072220219975	donut:57
+Mama Francesca Parmesan Asiago & Romano	400	40	0	20	0	0	20	1524	4	460	5		0656133142966	tsp:2.5
 Parkview Uncured Beef Franks	255	7.8	9.8	19.6	3.9		7.8	1294	4	262 326			4099100021660
 Tastino Franzelă albă	251	8.7	48.6	1.6	2.3	4.1	1.6	2672	3		100		20589226
 Bar S Chicken Jumbo Franks	220	13.6	6.8	15.3	3.4		4.2	847	4	160c 251 261 262 316 326	59		0015900122554
-Dei Fratelli Crushed Tomatoes	49	1.6	9.8	0	6.6	1.6	0	25	1	330	61		0070900208226
-Frank's Quality Kraut	17	0	3.3	0	0	0	0	600	3	223	30		0034300000057
+Dei Fratelli Crushed Tomatoes	49	1.6	9.8	0	6.6	1.6	0	25	1	330	61		0070900208226	cup:244
+Frank's Quality Kraut	17	0	3.3	0	0	0	0	600	3	223	30		0034300000057	tbsp:15
 Frank's RedHot Red Hots Original	25	2.5	1.8	0.6	0.3	2.1	0.1	3360			100		0041500962566
 Deutsche Küche Blackberry Frangipane Tart	358	4.7	49.1	15.1	29.2	3.8	3.8	113	4	330 331 415 440 450 471 500			4099100191615
 Franz Josef Olivy zelené s ančovičkovou pastou	155	1.3	0	16					-				8594012795990
-Dei Fratelli Pizza Sauce	48	1.6	9.5	0	6.3	1.6	0	365	4		63		0070900501266
+Dei Fratelli Pizza Sauce	48	1.6	9.5	0	6.3	1.6	0	365	4		63		0070900501266	cup:252
 FrankenLand DuoPudding Vanille- & Schoko-geschmack	136	3.1	18.1	5.6	14.5		3.7						4099936004738
 Frankford Cookies ‘N crème chocolate bunny	531	0	68.8	28.1	59.4	0	28.1	125	4	322 500			0041376710285
-Franz Gluten Free Hawaiian	222	5.6	44.4	4.2	5.6	2.8	0	389	4	415	36		0072220010169
+Franz Gluten Free Hawaiian	222	5.6	44.4	4.2	5.6	2.8	0	389	4	415	36		0072220010169	slice:36
 Franz Old Fashioned Buttermilk	275	10	50	3.8	5	2.5	0	375	4	300 415 516	40		0072220000542
-Nathan's Famous Uncured Beef Frank's	321	10.7	3.6	28.6	0	0	12.5	893	4	262 326 420	56		0888313017379
-Parkview Uncurred angus bed franks	303	12.1	6.1	24.2	4.6		9.1	1217	4		66		4099100027037
-Sabrett, skinless beef frankfurters, hickory smoke	304	13	4.3	26.1	0	0	10.9	826	4	250 262 316 326 420	46		0074338007321
+Nathan's Famous Uncured Beef Frank's	321	10.7	3.6	28.6	0	0	12.5	893	4	262 326 420	56		0888313017379	frank:56
+Parkview Uncurred angus bed franks	303	12.1	6.1	24.2	4.6		9.1	1217	4		66		4099100027037	hot dog:66
+Sabrett, skinless beef frankfurters, hickory smoke	304	13	4.3	26.1	0	0	10.9	826	4	250 262 316 326 420	46		0074338007321	frank:46
 Will's Fresh Foods San Francisco Potato Salad	186	1.8	15.9	11.5	1.8	0.9	1.8	425	4	415			0748355012803
-Dei Fratelli Traditional sauce	58	2.5	10.7	0.8	8.3	1.7	0	322	3		121		0070900501518
+Dei Fratelli Traditional sauce	58	2.5	10.7	0.8	8.3	1.7	0	322	3		121		0070900501518	cup:242
 Frank's Stingin' honey garlic sauce	333	0	80	0	60			1000	4	211 330	15		0041500989808
 Franklin Barbecue Original	117	0	26.7	0	26.7	2.2	0.2	533	3	330	30		0860005338009
 Franklin FARMS Firm Tofu	82	8.2	2.4	4.1	0	2.4	0.6	0	3	575	85		0044325150033
-Franklin Farms Tofu	82	9.4	2.4	4.7	0	2.4	0.6	0	3	575	85		0044325152044
+Franklin Farms Tofu	82	9.4	2.4	4.7	0	2.4	0.6	0	3	575	85		0044325152044	z:2.8
 Fratelli Beretta Prosciutto	214	25	0	12.5	0	0	5.4	1857	-		28		0073541808282
-Ile de France Wheat Mini Toasts	438	12.5	75	6.2	6.2	3.1		469	4		16		0037982781603
-Le petit français Mini Baguettes	250	8.3	51.7	0.8	3.3	1.7	0	567	4		60		0719166025009
+Ile de France Wheat Mini Toasts	438	12.5	75	6.2	6.2	3.1		469	4		16		0037982781603	mini toast:2.3
+Le petit français Mini Baguettes	250	8.3	51.7	0.8	3.3	1.7	0	567	4		60		0719166025009	piece:60
 Maitokolmio Crème Fraîche	198	3.3	4.3	18	4.3	0	12	100	1				6417777027002
 Mount Franklin Lightly Sparkling Lemon Water	0	0	0	0	0		0	1000					9300624017608
 Specialités Françaises Jambon d'Auvergne g.g.A. Luftgetrockneter Rohschinken	228	29	1	12	0.7	0	4.5	1967	-		100		4056489168058
-Sprouts Farmers Market San Francisco Sourdough Bread	212	7.1	44.1	0	0	1.8	0	423	-		57		0211026804996
-Stan's ARTISAN BREADS San Francisco Sourdough Sliced Loaf	464	4.3	52.2	30.4	34.8	0	19.6	326	3		23		0850040103014
-Afc Franchise Reduced Sodium Soy Sauce	100	6.7	13.3	0	6.7	0	0	3800	3		17		0023012001551
-Ball Park Uncured Angus Beef Franks	300	12	4	26	0	0	12	996	4	262 326 621	50		0054500101750
-Franz Milk & Honey	275	10	52.5	3.8	10	2.5	0	325	4	300 415 516	40		0072220000979
-Franz Organic 100% Whole Wheat Bread	233	9.3	46.5	3.5	7	7	0	326	3		43		0072220008586
+Sprouts Farmers Market San Francisco Sourdough Bread	212	7.1	44.1	0	0	1.8	0	423	-		57		0211026804996	slice:56.7
+Stan's ARTISAN BREADS San Francisco Sourdough Sliced Loaf	464	4.3	52.2	30.4	34.8	0	19.6	326	3		23		0850040103014	donut:23
+Afc Franchise Reduced Sodium Soy Sauce	100	6.7	13.3	0	6.7	0	0	3800	3		17		0023012001551	tbsp:17
+Ball Park Uncured Angus Beef Franks	300	12	4	26	0	0	12	996	4	262 326 621	50		0054500101750	frank:50
+Franz Milk & Honey	275	10	52.5	3.8	10	2.5	0	325	4	300 415 516	40		0072220000979	slice:40
+Franz Organic 100% Whole Wheat Bread	233	9.3	46.5	3.5	7	7	0	326	3		43		0072220008586	slice:43
 Frauentaler Putensalami	356	25.6	2	28	2		8.8	1732	-		25		4099200044279
 La Croix Naturally Essenced Pina Fraise 'Pineapple Strawberry' Sparkling Water	0	0	0	0	0		0	0			355	1	0073360771040
 Wonder Frankfurter Enriched Buns	268	7.3	51.2	3.7	7.3	2.4	0	488	4	170 282 300 322 341 471 472e 481 517 916 930	41		0072250083966
 Francesco Rinaldi Tomato garlic & onion pasta sauce	217	1	13.3	18.7	11	1.7	3	733	3	330	30		0077644900409
-Francisco International 16 Hamburger Buns	283	9.4	52.8	2.8	7.5	3.8		528	4	282 322 330 472e	53		0073040730510
-Franz Willamette Valley Great Seed Organic Thin Sliced Bread	286	10.7	42.9	7.1	10.7	7.1	0	339	4	300	28		0072220008715
+Francisco International 16 Hamburger Buns	283	9.4	52.8	2.8	7.5	3.8		528	4	282 322 330 472e	53		0073040730510	bun:53
+Franz Willamette Valley Great Seed Organic Thin Sliced Bread	286	10.7	42.9	7.1	10.7	7.1	0	339	4	300	28		0072220008715	slice:28
 Cowbelle Fresh British Crème Fraîche	298	2.2	2.4	31	2.1		22	24	-				4088600032337
-Essential Baking San Francisco Style Sourdough, Artisan Bread	231	7.7	44.6	2.3	0	1.5	0	477	-		65		0813305017327
+Essential Baking San Francisco Style Sourdough, Artisan Bread	231	7.7	44.6	2.3	0	1.5	0	477	-		65		0813305017327	slice:65
 Great Value Beef Franks	286	14.3	2.4	23.8	0	0	8.3	1024	-		42		0194346371877
 Molinari San francisco italian dry salamistick molded paper wrapped	393	21.4	3.6	28.6	3.6	0	10.7	1500	-				0762815001671
 OAT &amp; GO HAVERMOUT MATCHA Met blauwe bes & framboos	369	13	58	7.4					-		100		8719587170656
@@ -912,9 +912,9 @@ Entremont CAMEMBERT de FRANCE Soft ripened cheese	367	16.7	0	33.3			23.3	567	-		
 Fabriqué en France Pain de mie céréales et graines	280	8.7	44	6.5	6.7	5.3	1.1		-		38		12122217
 Franprix Pizza	236	10	27.8	9.4	3.7	2.1	4.4		-		180		01116715
 Netto œufs Frais	140	13	0.5	9.8	0.5		2.6	0	-				3250393451799
-Uncured angus beef franks	300	12	4	26	0	0	12	980	4	262 326 621	50		0054500193717
+Uncured angus beef franks	300	12	4	26	0	0	12	980	4	262 326 621	50		0054500193717	frank:50
 San francisco sourdough style starter culture	352	0	74.1	0	0	0	0	0					0814598020001
-Botticelli Fra Diavolo	67	0.8	7.5	3.3	5	2.5	1.7	383	-		120		0855019000400
+Botticelli Fra Diavolo	67	0.8	7.5	3.3	5	2.5	1.7	383	-		120		0855019000400	cup:240
 Continente Seleção Sorvete Framboesa	126	0.4	30.5	0.4	27.2	0.6	0.3		-				5601312513001
 Fratelli Pennes à la Carbonara	218	6.9	20.3	11					-				5430001447026
 Malga Paradiso Yogurt alla Fragola con confetti al cioccolato	121	3.5	18.2	3.9	17.3		2.3	36	-				8019730098845
@@ -922,7 +922,7 @@ San Francisco style Sourdough bread	232	7.1	50	0	0	1.8	0	446	-				0657082014755
 Campbell's Spaghettios with Franks	93	3.8	12.3	3	4.2	1.3	0.8	253605	-		237	1	0051000232847
 Grand. Frais Brebis frais	191	10	2.7	15	2.7		3.5		-		40		0111211111222
 Frank&Oli Jaglane Chia and Orzech	76	1	6.5	3.4	3.8		0.3	0	-				5907678889829
-Franklin Farms Super Firm Grilled Tofu	124	15.9	4.4	6.2	0	2.7	0.9	9	-		113		0044325152075
+Franklin Farms Super Firm Grilled Tofu	124	15.9	4.4	6.2	0	2.7	0.9	9	-		113		0044325152075	piece:226
 Grand Frais Jeune pousse mélanges	20	1.8	1.4	0.5	1		0.1		-		150		06110178
 Ica Crème Fraiche Naturell	310	2.4	2.4	32	2.4		20	39	-				7318690091998
 Jenny-o Turkey Franks	214	12.5	3.6	16.1	0	0	4.5	1143	-		56		0042222370578
@@ -930,7 +930,7 @@ Kent Frambuazlı Topping Sos	250	0	63	0	55		0		-		25		8694587134696
 Lindt Chocolat orange frappée	500	5.5	56	28	53		17	220	-		100		0040600014311
 Milano a Skype fraise	56	8.9	4.5	0.2	3.8	0.2	0.1		-		500		11227670
 Mirinda framboise	145	0	36	0					-				6130743017479
-Herta Frankfurter	207	15.4	2.1	15	1.2	0.2	4.5	708	4	250 316	70		5011546491332
+Herta Frankfurter	207	15.4	2.1	15	1.2	0.2	4.5	708	4	250 316	70		5011546491332	frankfurter:35
 Frank Cooper's 'Oxford' Original Oxford Marmalade	255	0.5	62	0.5	51		0.1	60	4	330 331 440	15		5035660138775
 Mount Franklin	0	0	0	0	0	0	0	2	1		600		9300624005377
 Bluey Fromage Frais strawberry	84	4.4	7.4	4	6.2		2.6	40	4	163			5014067446607
@@ -960,8 +960,8 @@ Smiths Frazzles Crispy Bacon	467	7.2	66.1	18.9	2.2	1.7	1.7	978	4	150d 160c 162 3
 Morrisons Squeezy fromage frais	83	5.9	9.3	2.4	8.6	0.3	1.6	44	-				5010251876342
 Mount Franklin Lightly Sparkling	0	0	0	0	0		0	1	1		450	1	9300624017523
 Sainsbury's Fragrant Tikka Curry Paste	80	2.5	8.6	2.7	3.9		0.4	396	4	160c 330			00278140
-Sainsbury's Confiture de framboises (Seedless raspberry jam)	239	0.5	58.7	0.5	58	1.3	0.1	8	4	440	30		00176415
-Franco Manga Chicken Gyros Pizza	206	10.6	22.6	7.7	2.4	2.3	2.5	440	-		235		5060005422226
+Sainsbury's Confiture de framboises (Seedless raspberry jam)	239	0.5	58.7	0.5	58	1.3	0.1	8	4	440	30		00176415	piece:6
+Franco Manga Chicken Gyros Pizza	206	10.6	22.6	7.7	2.4	2.3	2.5	440	-		235		5060005422226	half:235
 Fratelli Beretta Prosciutto di San Daniele DOP	270	27	0.5	18	0.5			1967	-				8007660010846
 Jacobs Bites Frank's Red-hot Original	476	7.6	63.4	20.6	8.2	2.9	2	590	-		25		5000168008974
 Morrisons savers fromage frais	78	5.8	9.4	1.8	8.8		1.2	40	-				5010525062266
@@ -972,7 +972,7 @@ Finnebrogue 8 Frankfurter Sausages	204	15.6	1.7	15	1.6	1.7	5.5	588	4				50600552
 Deutsche Kuche Cherry frangipane	354	5.1	47.5	15.2	22.2	3	4	116	4	330 331 415 440 471 500	99		4099100185805
 Lidl Potato Salad With Crème Fraîche	162	1.4	12.9	11.3	4.2	1.6	2.1	330	4	202 262 330 412 415 440	150		20082406
 Bar-S Classic Bun Length Hotdogs Franks	250	7.1	15.5	21.4	5.4	0	6.2	1036	4	160c 250 261 262 316	56		0015900000111
-Ball Park Lean Beef Franks	140	12	6	9	0	0	4	1000	4	160c 251 262 316 326	50		0054500101149
+Ball Park Lean Beef Franks	140	12	6	9	0	0	4	1000	4	160c 251 262 316 326	50		0054500101149	frank:50
 Franjuba 2 Baguettes Para Hornear	245	7.6	50.6	1	2.1	1.5	0	500	1				8428150008059
 General Mills Franken berry	390	4.9	85.4	3.7	26.8	0	0	464	4	129 296 330 339 428			0016000178199
 Ile de France Brie Bites	280	16	4	24	4	0	16	560	3		25		0071448505228
@@ -980,7 +980,7 @@ Parkview Uncured Turkey Franks	200	11.1	4.4	13.3	0	0	4.4	644	4	262 326	45		40991
 Aroma-zone Spirulina from France	390	67	14	7.1	0.6	41.4	2.8	1048	1		100		00004419
 Frankonia Hazelnut waffles	390	9.4	43	20	1.5	24	5.8	30	4	1200 500 965 968			3046791970907
 Fratelli Mantova Fu Vincenzo Olive Paste	70	1	2	7	0	1.6	0	80	3		50		0048176840709
-Starbucks Frappuccino vanilla	70	2.1	13	1.1	10.9	0	0.7	35	4	440	285	1	0012000101144
+Starbucks Frappuccino vanilla	70	2.1	13	1.1	10.9	0	0.7	35	4	440	285	1	0012000101144	bottle:285
 Astro Yougourt Balkan framboise chocolat blanc	147	4.5	18	6	17.8	0.4	4.1	60	4	406	175		0068200325767
 Earthly Grains-Aldi Instant Fragrant Jasmine Rice	184	3.2	39.2	1.2	0	0.8	0	0	3	330	125		4099100289596
 Macaroni the San Francisco treat Simply pure deliciousness, white cheddar macaroni and che	373	13.4	67.2	5.2	4.5	3	2.2	746	4	412 415	67		0015300201101
@@ -989,12 +989,12 @@ Member's Mark Beef Franks	301	13.3	3.5	24.8	1.8	0	9.7	965	4	250 316			0193968320
 Sprouts San Francisco Style Sourdough Bread	232	7.1	46.4	0	0	1.8	0	536	3		56		0646670524516
 Starbucks Frappuccino Mocha Light	66	2.8	9.9	1.6	9.5		1	35				1	5711953097911
 Ball Park Prime Uncured Beef Franks	303	11.8	2.6	26.3	2.6		11.8	934	4	262 326			0054500260297
-Emirelli San Francisco Dolmas	130	4	15	5	1	1	0.6	410	3	330	100		0850003734408
-Francesco Rinaldi Tomato & Basil Sauce	48	1.6	9.7	2	6.5	1.6	0	363	3	330	124		0077644826228
-Francesco Rinaldi Traditional marinara pasta sauce	65	1.6	9.7	2.4	6.5	1.6	0	363	3	330	124		0077644304320
+Emirelli San Francisco Dolmas	130	4	15	5	1	1	0.6	410	3	330	100		0850003734408	piece:33.3
+Francesco Rinaldi Tomato & Basil Sauce	48	1.6	9.7	2	6.5	1.6	0	363	3	330	124		0077644826228	cup:248
+Francesco Rinaldi Traditional marinara pasta sauce	65	1.6	9.7	2.4	6.5	1.6	0	363	3	330	124		0077644304320	cup:248
 Frank's RedHot Redhot wings Nashville Hot	200	0	26.7	10	13.3			2267	4	415	15	1	0041500011974
 Frank's Redhot wings	100	0	6.7	6.7	6.7			3000	4	415	15		0041500011394
-Frankford Krsbby Patties	360	8	80	0	72			60	4	102 110 129 133 150c 202 270 296 330 420 428 903	25		0041376110290
+Frankford Krsbby Patties	360	8	80	0	72			60	4	102 110 129 133 150c 202 270 296 330 420 428 903	25		0041376110290	package:125
 Franklin FARMS Organic firm tofu	94	9.4	3.5	4.7	0	2.4	0.6	0	1	575			0044325152037
 Franks Red Hot Red Hot Squeeze Creamy Buffalo	167	0	13.3	10	6.7	0	0	2800	4	415	15	1	0041500013084
-Franz Enriched Classic Hamburger Buns	264	7.5	49.1	3.8	5.7	1.9	0	453	4	282 341 517	53		0072220001808
+Franz Enriched Classic Hamburger Buns	264	7.5	49.1	3.8	5.7	1.9	0	453	4	282 341 517	53		0072220001808	bun:53

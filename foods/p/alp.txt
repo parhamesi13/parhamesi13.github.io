@@ -7,7 +7,7 @@ Milka Chocolate de leite dos Alpes Strawberry	560	4	55	34.5	55	1	19.5	100	4	322 
 Milka Alpine Milk Chocolate Bar	539	6.5	57	31	55	2.3	19	112	4	322			3045140105502
 Alpro Sojadrink, Schokoladen-Geschmack, Protein 1L	69	5	5.3	2.8	5	1.3	0.6	63	4	340 418	100		5411188130055
 Milka Lapte alpin	539	6.5	57	31	55	2.3	19	110	-		15		7622202271601
-Alpen Muesli No Sugar Added	360	12	70	6	10	11	1	125	3		100		0055712465777
+Alpen Muesli No Sugar Added	360	12	70	6	10	11	1	125	3		100		0055712465777	cup:100
 Alpro Barista Hafer	59	0.8	6.7	3	3.3	1	0.3	52	4	340	200		5411188127697
 CG Roxane Alpine Spring Water	0	0	0	0	0	0	0	0	1		500	1	0075140005024
 Alpro Aardbei Fraise	68	3.6	8.1	2.1	7.9	1	0.4	92	4	296 304 306 330 331 440	500		5411188114536
@@ -17,14 +17,14 @@ Alpen Muesli Cereal Original	368	10.5	74.7	5.3	14.7	10.6	1.1	5	3		95		0055712115
 Alpro Mango ohne Zuckerzusatz	59	3.7	5.3	2.1	5.2	0.9	0.4	72	4	304 306 330 331 440	100		5411188125808
 Alpina Les Crozets Nature	365	13	70	3	2	3	0.8	100	3				3252970008419
 Alpro Kokosnussdrink mit Soja, Barista	33	1.5	3.3	1.4	3.3	0.2	0.7	40	4	170 340 418	200	1	5411188119753
-Crystal Geyser Alpine Spring Water	0	0	0	0	0	0	0	2	1		500		0075140005154
+Crystal Geyser Alpine Spring Water	0	0	0	0	0	0	0	2	1		500		0075140005154	bottle:500
 Alpen Muesli Recipe	369	11.1	64.4	5.6	18	8	0.9	104	4		45		5010029226188
 Alpen Muesli	369	11	65	5.5	18	8	0.9	110	4		45		5010029231212
-Alpro Meal To Go Chocolade & Bananensmaak	97	4	11.7	3.5	4	1.7	0.6	59	4	160 418 445	500	1	5411188142034
+Alpro Meal To Go Chocolade & Bananensmaak	97	4	11.7	3.5	4	1.7	0.6	59	4	160 418 445	500	1	5411188142034	bottle:500
 Alpro Soja Milch	33	3.3	0	1.9	0	0.6	0.3	35	4	340 418	150	1	5411188115496
 Alpro Haferdrink, Ungesüßt 1 L, FRESH	44	0.8	6.4	1.5	0	0.7	0.2	36	4	418	100	1	5411188124702
 Alpro Soya	39	3	2.5	1.7	2.5	0.5	0.3	36	4	170 340 418	100		5411188543381
-Heinz Alpha-getti	83	1.8	14.3	2.3	4.5	1	0.4	374	4	160c	398	1	0057000131609
+Heinz Alpha-getti	83	1.8	14.3	2.3	4.5	1	0.4	374	4	160c	398	1	0057000131609	can:398
 Weetabix Alpen Original Muesli	374	11	66	5.6	21	7.7	0.9	100	4				5010029226133
 Alpro® Mandeldrink Ungesüßt, 1 L, Fresh	14	0.5	0	1.1	0	0.3	0	59	4	418	100	1	5411188112778
 Alpro Organic Soya Unsweetened U.H.T	32	3.3	0	1.9	0	0.6	0.3	12	1		250	1	5411188511137
@@ -46,7 +46,7 @@ Alpina Épinettes	360	12	72	2	2	3	0.3	5	1				3252970780117
 Alpenfest style Rösti Classic	96	1.8	13	3.6	0.2	1.3	0.3	360	4	330			4056489551911
 Alpina Savoie Les Crozets au Sarrasin	365	13	70	3	2.5	3.5	0.8	100	3				3252971595857
 Danone Belux Alpro Fermentiertes Sojaprodukt, Erdbeere, Skyr style 4	85	5.2	8.5	3	8.2	1.2	0.5	88	4	296 304 306 330 331 341 440	200		5411188128649
-delikatna pianka z alpejskiego mleka oblana czekoladą Milka	427	3.4	55	22	44	1.8	10	47	4	1103 202 330 406 420 476	22		7622202295539
+delikatna pianka z alpejskiego mleka oblana czekoladą Milka	427	3.4	55	22	44	1.8	10	47	4	1103 202 330 406 420 476	22		7622202295539	bar:11
 Alpro Mandel Vanille Geschmack	57	3	6.7	1.8	3.8	1.3	0.1	0	4	322 410 418	100	1	5411188120742
 Alpro Not Milk	59	0.7	5.6	3.5	0	1	0.4	48	4	340 418	100	1	5411188134985
 Alpro chocolate	61	3.1	7.9	1.8	7.6	0.9	0.4	55	4	340 407 412 415	100	1	5411188300328
@@ -58,7 +58,7 @@ Alpro Dessert végétal citron vert	70	3.6	8.4	2	8.4	0.8	0.4	84	4	304 306 330 33
 Elegant Alphonso Mango Lassi	76	1.2	16	0.8	14.8	0	0.4	24	4	440	250	1	0895681000360
 Alpro Iced Coffee Macchiato Flavour	61	3	8.2	1.7	6.2	0.5	0.3	56	4	418			5411188116882
 Alpine Fresh Jumbo Blueberries	57	0.7	15	0.3	10	2.4	0	1	1		100		0815887011915
-Alpine Fresh Blueberries	57	1.4	13.5	0	9.5	2.7	0	1	1		74		0815887010246
+Alpine Fresh Blueberries	57	1.4	13.5	0	9.5	2.7	0	1	1		74		0815887010246	cup:148
 Savoie Yaourt Plaisir des Alpes - Fruits Rouges 6 x 125 g	96	2.9	14.6	2.8	13.8		1.9	44	4	440	100		3277396125014
 Alpro Barista Haver (new)	59	0.8	6.7	3	3.3	1	0.3	130	4	340	100	1	5411188139348
 Alpina Avoine	360	12	72	2	2	3	0.3	4	1				3252971341003
@@ -72,14 +72,14 @@ Alpha Foods Vegan Protein Vanille	367	75	12	2.9	3.4	1.9	0.7	944	4	412	30		078561
 Lidl Alpen Fest Style Salted Pretzel Heart	402	11	71	7.3	1	8	1	1320	-				20778170
 Milka au lait du pays alpin	539	6.5	57	31	55	2.3	19	112	4	322	17		7622210720566
 Alpro Not Milk Halfvol / Demi Plantaardig - Végétal	44	0.7	5.6	1.8	0	1	0.3	43	4	322 340 418	100		5411188135005
-milka Alpenmilch	539	6.5	57	31	55	2.3	19	112	4		15		7622202257124
+milka Alpenmilch	539	6.5	57	31	55	2.3	19	112	4		15		7622202257124	sor:15
 Alpes Biscuits Organic crustless whole wheat bread	258	7.9	47	3.5	8.4	3.2	0.5	520	3				3423720015029
 Alpro Single Soya	122	2	4.5	10.2	1.6	0.3	1.2	60	4	322 407 410 473	100		5411188120681
 Alpen Muesli Cereal No Sugar Added	358	11.6	73.7	5.3	8.4	11.6	1.1	5	3		95		0055712115344
 Catelli Alphabets	353	14.1	74.1	1.8	3.5		0.4	6	-		85		0064200117807
-Alpina Parmesano	450	32.8	0.6	35	0.6		25	1467	-		18		7702001012138
-Milka 100% ALPINE MILK Chocolat au Lait, 100% au Lait CH	539	6.5	57	31	55	2.3	19	110	4	322	28		7622202257759
-Alpiland Protein Cottage Cheese Product	70	12	4.3	0.5	4.3		0.5	275		202	200		5214000008019
+Alpina Parmesano	450	32.8	0.6	35	0.6		25	1467	-		18		7702001012138	tbsp:18
+Milka 100% ALPINE MILK Chocolat au Lait, 100% au Lait CH	539	6.5	57	31	55	2.3	19	110	4	322	28		7622202257759	piece:7
+Alpiland Protein Cottage Cheese Product	70	12	4.3	0.5	4.3		0.5	275		202	200		5214000008019	cup:200
 Alpina Savoie Polenta Express Grains Moyens	351	8	76	1	1	3	0.2	3	1		60		3252971460117
 Ricola Aux Plantes Des Alpes Suisses	237	0	98	0	0	0	0	0	4	953 960			7610700601396
 Alpen Original Muesli Recipe	396	11	66	5.5	21	7.7	0.9	98	3		100		5010029231199
@@ -91,10 +91,10 @@ Alpinella	515	5.8	62	27	60		17	104	4	476	100		5901806002975
 Alpro Sojadrink, Schokoladen-Geschmack 250ml	61	3.1	7.9	1.8	7.6	0.9	0.4	56	4	340 407 412 415	250	1	5411188121947
 Alpro This Is Not M*lk Plant-based & Semi 1.8% fat	46	0.7	6.3	1.8	1.2	1	0.2	56	4	340 418		1	5411188137498
 Alpro Strawberry banana peach pear	69	3.6	8.3	2.1	8.1	1	0.3	39	4	304 306 330 331 440	100		5411188082583
-Talenti Alphonso Mango Sorbetto (non-dairy)	122	0.8	30.5	0	26.7	1.5	0	0	4	410	131		0186852000846
+Talenti Alphonso Mango Sorbetto (non-dairy)	122	0.8	30.5	0	26.7	1.5	0	0	4	410	131		0186852000846	cup:196.5
 Benton's Mini Alphabet Cookies	429	7.1	67.9	14.3	21.4	3.6	7.1	268	4	322 341 500 503	28		4061459258769
 Poppi Alpine Blast Prebiotic Soda	8	0	1.7	0	1.4	0.8	0	0	4	100 330 440 960	355	1	0810063711702
-Yummy Dino Buddies Alphabet-Shaped Chicken Breast Nuggets	250	13	16.3	14.1	0	1.1	2.7	370	4	412	92		0064563227960
+Yummy Dino Buddies Alphabet-Shaped Chicken Breast Nuggets	250	13	16.3	14.1	0	1.1	2.7	370	4	412	92		0064563227960	piece:23
 Alpro Skyr Style + Proteína Exótico	84	5.2	8.4	3	8.1	1.2	0.5	104	4	306 330 331 341 440			5411188137368
 Cabot Alpine cheddar cheese	393	25	3.6	32.1	0	0	21.4	714	3		28		0078354713501
 Aldi Mini Alphabet Cookies	429	7.1	67.9	14.3	21.4	3.6	7.1	268	4	322 341 500 503			4099100072402
@@ -128,8 +128,8 @@ Alpro Oat Original	44	0.8	6.1	1.5	3.2	1.4	0.2	31	4	418	100		5411188123132
 Alpro Coconut milk	20	0.1	2.7	0.8	1.9	0	0.8	0	4	415		1	5411188116615
 Alpino Natural Peanut Butter Crunch	625	30	18	49	3	6	12	25	1		100		8906127550010
 Alpro Strawberry Yoghurt	63	3.6	7	2	6.6	1	0.3	44	4	270 304 306 331 412 440			5411188141525
-Alpro organic no sugars oat milk	34	0.2	5.2	1.4	0	0	0.2	28	3		1000	1	5411188142584
-Gia Naturals Alphonso Mango Pulp, Sweetened	160	1	38	0.5	33	6		0	3		167		0881369000012
+Alpro organic no sugars oat milk	34	0.2	5.2	1.4	0	0	0.2	28	3		1000	1	5411188142584	carton:1000
+Gia Naturals Alphonso Mango Pulp, Sweetened	160	1	38	0.5	33	6		0	3		167		0881369000012	cup:250.5
 Gia Naturals • Gia Foods Alphonso Mango Pulp, Sweetened	96	0.6	22.8	0.3	19.8	3.6	0	21	3		167		0882369000019
 Alpen Light Chocolate And Fidge Bar	351	5.6	57	6.7	16	20	0	52	4	306 322 422 570			5010029214444
 Alpine Spiced Apple Drink	381	0	95.2	0	95.2	0	0	143	4	296 331	21		0041449002514
@@ -137,9 +137,9 @@ Pates alphabet	365	12.9	76.5	1.8	3.5		0.5	0					0059749944502
 Alpina Dulce de leche	300	6.7	50	8.3	50		6.7	167	-				0083322082855
 Dari Mini alphabet	361	12	72	2	1.6		0.1	20	-				6111094001768
 Marca Alpino Tomato Paste	112	4	23.2	0.4	15.2	3.2	0.2	200	-		30	1	8008825016833
-Limitless Alpha Coffee Crisp Protein Powder	361	87.1	4.8	0	0	0	0	97	-		31		0628504712221
-President's Choice Alphonso Mango Sparkling Soda	37	0	9	0	8.5	0	0	0	4	212 330 414 440 445	355	1	0060383082130
-Amy’s Alphabet Soup	48	1.3	8.5	0.9	2.3		0	279	-		398	1	0042272905140
+Limitless Alpha Coffee Crisp Protein Powder	361	87.1	4.8	0	0	0	0	97	-		31		0628504712221	scoop:31
+President's Choice Alphonso Mango Sparkling Soda	37	0	9	0	8.5	0	0	0	4	212 330 414 440 445	355	1	0060383082130	can:355
+Amy’s Alphabet Soup	48	1.3	8.5	0.9	2.3		0	279	-		398	1	0042272905140	can:398
 Golden Alps Dark Chocolate With Hazelnuts	579	10.5	26.3	44.7	21.1		21.1		-				0069694016407
 Heinz Alphabet	365	12.9	76.5	1.8	3.5	3.5	0.5	4	-		85		0068062029940
 Alpro Oat-Haver	60	1.8	5.9	3.3	2.5	0.2	0.3	44	4	418		1	5411188135289
@@ -150,17 +150,17 @@ Alpro Plant-based Whole Milk	62	0.7	6.4	3.5	1.2	1	0.4	48	4	340 418			54111881390
 Alpen Fest Style Tart Cherry Fruit Spread With Honey	194	0.6	46.8	0.1	40.3		0.1	0	-		18		4056489189022
 Alpine Original spiced apple cider instant drink mix	381	0	95.2	0	95.2			143	4	150c 296 300 331	21		0041449002101
 Alpro Barista Oat	58	0.7	6.6	3.1	3.1	1	0.3	55	4	340 418	50	1	5411188133094
-Milka Alpine milk chocolate	533	6.7	60	30	56.7	3.3	20	117	-		30		0070221003333
-Dell' Alpe Hot Giardiniera Relish	285	7.7	0	26.9				2385	3		13		0075462020767
+Milka Alpine milk chocolate	533	6.7	60	30	56.7	3.3	20	117	-		30		0070221003333	piece:3.8
+Dell' Alpe Hot Giardiniera Relish	285	7.7	0	26.9				2385	3		13		0075462020767	tbsp:13
 Alpine fresh Fresh Trimmed Asparagus	21	2.1	4.2	0	2.1	2.1			-		96		0815616010271
 Alpina Dulce de leche caramel spread	300	6.7	50	8.3	50		6.7	167	-				0083322082848
 Cantadou Alpenkräuter	290	6.5	3	28	2.4	0.2	19	354	-		100		3073781201581
-Good And Gather Alphabet Biscuits	450	5	70	15	15	5	5	200	4	500	20		0085239995044
-Ludwig Schokolade Alpine Milk Chocolate	536	7.1	57.1	32.1	57.1	0	21.4	54	4	322	28		0053035085504
-Alpha Lion Creatine	0	0	0	0					-		5		0810037996487
+Good And Gather Alphabet Biscuits	450	5	70	15	15	5	5	200	4	500	20		0085239995044	biscuit:2.2
+Ludwig Schokolade Alpine Milk Chocolate	536	7.1	57.1	32.1	57.1	0	21.4	54	4	322	28		0053035085504	piece:5.6
+Alpha Lion Creatine	0	0	0	0					-		5		0810037996487	scoop:5
 Alpro Barista Cocco	33	1.5	3.3	1.5	3.3	0.3	0.7	35	-				5411188142409
 Alpura Yogur griego sabor coco	110	7.3	15.2	2.2	13.3		1.5	32	-				7501055918447
-Parents Choice Alphabet Bites	500	0	57.1	28.6	0	0		786	-		7		0194346516070
+Parents Choice Alphabet Bites	500	0	57.1	28.6	0	0		786	-		7		0194346516070	piece:0.9
 Alpro Vanilla	57	3	6.8	1.8	6.8	0.5	0.3	55	4	418 502	100		5411188300243
 Alpro yoghurt strawberry and banana	69	3.6	8.4	1.9	8.1	0.9	0.3	36	4	304 306 330 331 440			5411188133230
 Alpen Swiss style muesli, No added sugar	369	12	63	5.8	16	8.3	0.9	112	4		100		5010029226423
@@ -178,7 +178,7 @@ Alpro Pistazien Mousse Pflanzlich	153	1.2	16.6	7.7	13.4	5	6	72	4	401 407 472b	70
 Alpro Schokoladen Mousse Pflanzlich	167	2	17.4	8.7	14.7	5.2	5.8	72	4	401 407	70		5411188133636
 Alpro My CUPPA	60	2.1	2	4.3	1.9		0.6	60	4	410 418 473		1	5411188133001
 Alpro Plant Protein Chocolate Flavour Milk / Shake	70	5	5.5	2.8	5	1.3	0.6	16			100	1	5411188139683
-Mills 100% ALPINE MILK CHOCOLATE Milka SUSTAINABLY SOURC	560	7.9	48	36	47	3.5	16	86	4	322	28		7622202257780
+Mills 100% ALPINE MILK CHOCOLATE Milka SUSTAINABLY SOURC	560	7.9	48	36	47	3.5	16	86	4	322	28		7622202257780	piece:7
 Marks & Spencer Freshly squeezed orange juice & alphonso	46	0.5	10	0.3	8.5	0.8	0.1	4	-		350	1	29371945
 Alpro Plant Protein Soy Milk	58	5	2.7	2.8	2.5	0.9	0.5	43	-		100		5411188139706
 Alpenhaus, le gruyere switzerland + aop, gruyere cheese	393	28.6	0	32.1	0	0	17.9	607	3		28		0070272090993
@@ -187,7 +187,7 @@ Kaffedrikk Soya Karamell 235ml Alpro	36	1.5	4.9	0.8	4.9	1.3	0.1	56	4	418	235	1	5
 Alpenfest style Münchner Weißwurst	263	10	6	22	5	0.6	9	600	4	450	60		20035167
 Alpinella Czekolada gorzka fine chocolate	509	4.1	58	28	54		16	4	4	476			5901806003002
 Alpura Semi Leche Entera	50	3.3	5	2.1	0	0	1.2	48	1			1	7501055905379
-Alpen Fest Lidl Apple Strudel Flavour Dessert	308	2.5	35.4	16.5	25.3	0.4	11	38	4	300 322 330 331 428 500	60		4056489741787
+Alpen Fest Lidl Apple Strudel Flavour Dessert	308	2.5	35.4	16.5	25.3	0.4	11	38	4	300 322 330 331 428 500	60		4056489741787	pot:60
 Alpro Dessert Chocolate Flavour	83	3	13	1.9	10.5	1.1	0.5	56	4	340 407	125		54051256
 Alpro Rice Drink	47	0.1	9.5	1	3.3	0	0.1	36	4	340 418		1	5411188112549
 Katja Alpaca cola	354	0.1	86	0.2	59		0.1	8	4				8716100132122
@@ -196,46 +196,46 @@ Alpro Barista Coconut	34	1.5	3.5	1.4	3.4	0.3	0.7	40	4	340 418	100	1	541118813924
 ALPINE Spice Apple Cider Spiced Apple Cider	381	0	95.2	0	95.2	0	0	143	4	150a 296 300 331	21		0041449002002
 Alpen Swiss style muesli	367	14	56.7	6.3	8.7	8.3	3	333	4		30		5010029226409
 Birds Eye The original Alphabites	162	2.2	23	6.5	1	1.4	0.5	236	3				5000116111473
-Moderna Alphabet Letters	191	6.3	38.2	0.9	0.9	1.8					110		0029243000080
-Alpha Foods Plant-Based Original Chik'N Nuggets	224	14.1	21.2	9.4	1.2	3.5	0.6	318	4	330 414 450 461 500	85		0855099007566
+Moderna Alphabet Letters	191	6.3	38.2	0.9	0.9	1.8					110		0029243000080	cup:166.7
+Alpha Foods Plant-Based Original Chik'N Nuggets	224	14.1	21.2	9.4	1.2	3.5	0.6	318	4	330 414 450 461 500	85		0855099007566	nugget:21.2
 Alpin Chocolate Caramel and Shortbread Bar	380	6.1	57	10	18	19	4.9	64	4	322 422 500 503	24		5010029229820
-álpha FOODS Plant-Based Burrito Philly	208	7	27.5	7.7	2.1	1.4	4.2	296	3	341 500	142		0855099007023
-Ludwig Schokolade Alpine milk chocolate with hazelnuts bar of bars	574	5.1	53.9	38.5	48.7	2.6	20.5	51	4	322	39		0053035085603
+álpha FOODS Plant-Based Burrito Philly	208	7	27.5	7.7	2.1	1.4	4.2	296	3	341 500	142		0855099007023	burrito:142
+Ludwig Schokolade Alpine milk chocolate with hazelnuts bar of bars	574	5.1	53.9	38.5	48.7	2.6	20.5	51	4	322	39		0053035085603	piece:5.6
 Roth Original Alpine Style Cheese	393	25	0	32.1	0	0	21.4	464	3		28		0736547566708
-Cabot Mac & Cheese Alpine & Sharp Cheddar Shredded Cheese	393	25	3.6	32.1	0	0	21.4	726	3	235	28		0078354717417
-Alpine Aire Spicy Sausage Bolognese	395	17.8	59.9	10.2	15.3	2.5		561	-		78		0096152626304
+Cabot Mac & Cheese Alpine & Sharp Cheddar Shredded Cheese	393	25	3.6	32.1	0	0	21.4	726	3	235	28		0078354717417	cup:112
+Alpine Aire Spicy Sausage Bolognese	395	17.8	59.9	10.2	15.3	2.5		561	-		78		0096152626304	package:157
 Alpro Chilled No Sugar Oat Milk	44	0.7	5.5	1.8	0	1.3	0.2	35	4	418	100	1	5411188141280
-Alpha Baking 8 Enriched Hot Dog Buns	259	9.3	46.3	4.6	5.6	0	0	481	4	282 300 341 481 517 930	54		0073711386060
-Alpha Foods Plant-Based Burrito Mexicali	183	8.4	20.4	8.4	2.8	2.1	6.3	331	3	341 500	142		0855099007009
+Alpha Baking 8 Enriched Hot Dog Buns	259	9.3	46.3	4.6	5.6	0	0	481	4	282 300 341 481 517 930	54		0073711386060	bun:54
+Alpha Foods Plant-Based Burrito Mexicali	183	8.4	20.4	8.4	2.8	2.1	6.3	331	3	341 500	142		0855099007009	burrito:142
 Alphenaer Goat Cheese Crumbles Natural	267	16	0.4	22	0.4		16	1	-		100		8715525032703
 Alpina Avena Oatmeal Smoothie, Cinnamon	70	2	11	2.2	8.5	0.5	1	45	4	407 412 452 471	200	1	0083322063731
 Alpina Avena sabor original	70	2	11	2.2	8.5	0.5	1	45	4	407 412 415 452 471	200	1	0083322063724
-Good & Gather Organic Alphabet Biscuits	417	0	66.7	16.7	16.7	0	0	250	4	500	6		0191907996104
+Good & Gather Organic Alphabet Biscuits	417	0	66.7	16.7	16.7	0	0	250	4	500	6		0191907996104	biscuit:3
 Lidl Alpen Fest Gooseberry Fruit Spread	231	0.3	55.8	0.2	50.4	1	0.1	1	-		20		20991173
-álpha FOODS Plant-Based Burrito Chik'N Fajita	155	8.4	17.6	7	2.8	17.6	5.6	310	3	341 500	142		0855099007047
-Alpha Baking Healthy Multi-Grain Bread With Sesame Seeds	250	10	45	5	5	5	0	400	4	202 300 322 341 472e 516 517 927 927a 930	40		0073711122019
-Alpha Baking Klassic Buns	250	7.5	49.3	2.6	6.7	4.9	0.4	155	4	202 282 300 341 471 472e 481 517 927 927a 930	73		0073711387975
+álpha FOODS Plant-Based Burrito Chik'N Fajita	155	8.4	17.6	7	2.8	17.6	5.6	310	3	341 500	142		0855099007047	burrito:142
+Alpha Baking Healthy Multi-Grain Bread With Sesame Seeds	250	10	45	5	5	5	0	400	4	202 300 322 341 472e 516 517 927 927a 930	40		0073711122019	slice:40
+Alpha Baking Klassic Buns	250	7.5	49.3	2.6	6.7	4.9	0.4	155	4	202 282 300 341 471 472e 481 517 927 927a 930	73		0073711387975	bun:73
 Alpina Avena light	40	2.5	6.5	0.5	2.5	0.5	0	45	4	407 412 452 471 950 955	200	1	0083322063748
 Alpine Fresh Blackberries	43	1.4	10	0.5	5	5	0.1	2	1		100		0815887010215
-Alpine Lace Swiss Cheese	318	26.1	4.3	19.6	4.3	0	13	391	3		23		0042634771017
+Alpine Lace Swiss Cheese	318	26.1	4.3	19.6	4.3	0	13	391	3		23		0042634771017	slice:23
 Alpura Media crema delactosada	187	2	4.3	18	4.1		11.9	98	-		100		7501055917440
-Anthony's Alphabets	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0049600000034
+Anthony's Alphabets	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0049600000034	cup:169.7
 Organix Alphabet Biscuits	446	8.7	67.2	14.6	16		3.8	172	-				5024121896309
 Alpenhaus Gruyere Cheese	393	28.6	0	32.1	0	0	17.9	607	3		28		0711565112304
-Alpina, bon yurt, low fat yogurt and chocolate mini gems, vanilla	115	3.2	19.9	2.9	17.3	0.6	1.6	45	4	102 110 129 132 133 322 414 428	156		0083322093356
+Alpina, bon yurt, low fat yogurt and chocolate mini gems, vanilla	115	3.2	19.9	2.9	17.3	0.6	1.6	45	4	102 110 129 132 133 322 414 428	156		0083322093356	cup:156
 Alpina, greek non fat strained yogurt, raspberry	87	8	13.3	0	8.7	0.2	0	30	4	296 331 410	150		0083322092212
-Amy's Organic alphabet soups	33	1.2	6.5	0	1.6	0.8	0	278	3		245		0042272005147
+Amy's Organic alphabet soups	33	1.2	6.5	0	1.6	0.8	0	278	3		245		0042272005147	cup:245
 Chocolat Alprose Crunchy bears coated in swiss dark chocolate	512	5.8	53	30.6	17.3	7	17.3	3	4		33		0712963000316
-Dell' Alpe Crushed Tomatoes	33	1.6	6.6	0	3.3	1.6	0	156	3	330	61		0075462010270
-Dell' Alpe Instant Polenta	355	6.5	77.4	0	0	3.2	0	0	3		31		0075462141202
+Dell' Alpe Crushed Tomatoes	33	1.6	6.6	0	3.3	1.6	0	156	3	330	61		0075462010270	cup:244
+Dell' Alpe Instant Polenta	355	6.5	77.4	0	0	3.2	0	0	3		31		0075462141202	tbsp:10.3
 Gold Emblem Alphabet Gummy	366	7.3	82.9	0	51.2	0	0	0	4	102 110 129 133 330 428 901 903	41		0050428490037
 Milka Alpenmilch schokolade & lu kekse	516	6.4	62	26	50	1.6	15.2	240	4	322 450 476 500 503 524	17		0891128148183
 Miyoko's Kitchen Aged rustic alpine semi firm	429	14.3	25	42.9	7.1	3.6	16.1	964	3		28		0857554005025
 Pagasa 100% Semolina, Macaroni Product Alphabets	345	10.9	74.5	0.9	0	3.6		9	1		55		0070952000182
 Roth Sliced grand cru alpine-style cheese	381	23.8	0	33.3	0	0	23.8	476	3		21		0736547010478
-The Puckered Pickle Alpino, Original Italian Style Muffalata, Premium Italian Topping	179	0	0	16.1	0	0	1.8	1536	3		28		0732702129887
+The Puckered Pickle Alpino, Original Italian Style Muffalata, Premium Italian Topping	179	0	0	16.1	0	0	1.8	1536	3		28		0732702129887	tbsp:14
 Alphonso Mango Kulfi Ice Cream	192	4.2	18.3	11.7	17.5	0.8	7.5	46	4	160b 410 412	120		0860005965915
-Alpha pot pie beefy chedd'r	294	6.5	25.9	18.2	1.2	1.2	8.8	400	4	1400 270 322 330 341 415 461 500	170		0855099007238
+Alpha pot pie beefy chedd'r	294	6.5	25.9	18.2	1.2	1.2	8.8	400	4	1400 270 322 330 341 415 461 500	170		0855099007238	pot pie:170
 Alphabet	375	10.7	78.6	2.7	0		0		-				0042743250908
 Alpina Chocolate	91	3.6	11	3.6					-				7702001158225
 Private Selection Alpine Blend Shredded Cheese	393	25	3.6	32.1	0	0	17.9	393	-		28		0011110083883
@@ -244,16 +244,16 @@ Alpenfest style Salted Mini Pretzels Milk Chocolate	471	8	66	18.9	36	2.2	11	622	
 Alpenland Vegan Mozza Slices	295	0	22	23	0		20.7	1700	4				5205727996062
 Alpro Kids Chocolate Milk	48	2.2	5.9	1.6	4.5	1	0.3		-		200	1	5411188141877
 Milka, alpine milk chocolate, cherry cream	516	4.4	58	29.2	56	1.2	16.4	1000	4	322 330 334 420 440	25		0891128148152
-Almond alpine darkmilk chocolate with extra cocoa, almond	563	7	45.8	38.7	42.2	7	21.1	35	4	322	28		7622210645999
+Almond alpine darkmilk chocolate with extra cocoa, almond	563	7	45.8	38.7	42.2	7	21.1	35	4	322	28		7622210645999	square:4.7
 Alpenhain Baked Camembert	287	12	21	17	11		7.4	551	-				4003751012052
-Alpenrose dairy, fat free cottage cheese	62	10.6	4.4	0	1.8	0	0	354	4	290 330 407 410 412	113		0070924002572
+Alpenrose dairy, fat free cottage cheese	62	10.6	4.4	0	1.8	0	0	354	4	290 330 407 410 412	113		0070924002572	cup:226
 Cabot Creamery Alpine Cheddar Cheese	393	25	3.6	32.1	0	0	21.4	714			28		0078354723005
 Fully loaded alpha	0	0	0	0	0	0	0	100	-				0850005344841
 Alpha Lion Burn2O	0	0	0	0					-		15	1	0810037996807
-Alpha Lion Super Human 100% Whey Protein Isolate Anabolic Cereal	370	77.2	9.3	0	3.1	3.1		525	-		32		0810037994933
-Alpha Protine Bites Protein Brownie (glazed Cinnamon Roll)	338	29.2	29.2	13.8	9.2	3.1	9.2	431	-		65		0843562129044
+Alpha Lion Super Human 100% Whey Protein Isolate Anabolic Cereal	370	77.2	9.3	0	3.1	3.1		525	-		32		0810037994933	scoop:32.4
+Alpha Protine Bites Protein Brownie (glazed Cinnamon Roll)	338	29.2	29.2	13.8	9.2	3.1	9.2	431	-		65		0843562129044	brownie:65
 Lieblings Alpenmilch Vollmilchschokolade	547	7.6	55	32.3	53.8		19.3		-		100		4316268745055
-Alpha Lion Super Human Extreme- Slaughtermelon	0	0	0	0					-		16		0810037995039
+Alpha Lion Super Human Extreme- Slaughtermelon	0	0	0	0					-		16		0810037995039	scoop:16
 Alpina Bon Yurt With Frosted Flakes	118	1.8	22.1	2.5	14.1	1.2	1.6	58	-		163		0083322110916
 Alpro Meal To Go Vanilla	94	4	11.4	3.4	4	1.6	0.5	63	-		500		5411188142157
 Alpura Crema Deslactosada	246	2	3.2	25	3.2	0	15.8	150	-		100		7501055919406
@@ -273,7 +273,7 @@ Alpro Velvety Chocolate Swirl	80	1.1	8.3	3.2	6.3	6	2.5	40	4	410 412 471	50	1	541
 Heinz alphabetti pasta	59	1.9	11.7	0.4	3.9	0.7	0.1	160	4	330			5000157063922
 Alpro Plant Based Gut Health Peach	68	3.5	7.5	1.9	7	1.6	0.3	44	-		125		5411188137146
 Alpen blue	369	11.1	64.4	5.6	18	8	0.9	107	-		45		5010029231403
-Yeo Valley Greek Style Alphonso Mango And Coconut Yogurt	134	4	11	8.3	10		5.4	55	-		100		5036589257752
+Yeo Valley Greek Style Alphonso Mango And Coconut Yogurt	134	4	11	8.3	10		5.4	55	-		100		5036589257752	quarter tub:100
 Alpro Oat Milk With Sugar	45	0.8	6.3	1.5	3.2	1.4	0.2	31	-		100	1	5411188141266
 Alpro Chocolate Flavour Soya Milk	61	3.1	7.7	1.8	7.4	0.9	0.4	56	4	340 407 412 415	250	1	5411188210368
 Alpro Hazelnut Chocolate	186	1.2	18.3	9.3	15	10.3	5.6	64			100		5411188123415
@@ -290,62 +290,62 @@ Alpen Light summer fruit bar	340	5.3	60	4.3	18		1.5	60	-				5010029214697
 Alpina Caramel Spread	300	6	50	8	50	0	6	140	-				0083322158406
 Alpro Chiken And Mushroom Soup	27	0.2	4.1	1	0		0.2	48	-				5411188131144
 Alpro greek style yoghurt oat	127	0.7	11.7	8.3	2.5		0.8		-				5411188134893
-Golden Alps Milk Chocolate	500	5.3	63.2	26.3	60.5	2.6	15.8	26	-		38		0069694016162
+Golden Alps Milk Chocolate	500	5.3	63.2	26.3	60.5	2.6	15.8	26	-		38		0069694016162	square:7.6
 Italpasta Pâtes Alphabets	231	8.5	48.5	0.8	1.5		0	0	-				0068062021395
 Salaison Alpha Meat Ground Beef And Pork	140	19	0	6	0	0	2.5	85	-				0628502210248
-Save on Foods Alpine Bread	339	14.3	50	10.7	3.6	5.4	0.9	482	4	1100 1104 150c 282 322	56		0085788000008
+Save on Foods Alpine Bread	339	14.3	50	10.7	3.6	5.4	0.9	482	4	1100 1104 150c 282 322	56		0085788000008	sliced:28
 Alpen Power Whey isolat	371	83	2.6	2.4	0.9		0.7	157	-		30		9120082322522
 Alpine Fresh Green Beans	31	1.8	7	0.1	3.6	3.4	0.1	6	-		100		0815887011014
 Alpen light White chocolate, raspberry & shortcake	351	6	59	5.7	14		2.2	100	-				5010029226362
-Alpha Prime Supps Glazed Cinnamon Roll Protein Brownie	338	29.2	29.2	13.8	9.2	3.1	9.2	431	-		65		0843562131832
-Alpine Aire Chicken Chow Mein	375	25	60	3.8	4.4	2.5	0.9	1288	-		160		0096152633609
-Alpine Aire Pasta Primavera With Grilled Chicken	404	29.1	46.4	11.9	9.9	3.3	6	874	-		151		0096152633005
-Alpine Aire Three Bean Blazin’ Beef	348	25.4	55.8	5.8	8.7	13	1.8	768	-		138		0096152634408
-AlpineAire Fettucine Leonardo	410	19.2	56.4	12.8	9	2.6	7.7	782	-		78		0096152611119
-AlpineAire Strawberry Granola with Milk	446	10.3	58.7	19	26.6	0.5	4.9	71	-		184		0096152631155
+Alpha Prime Supps Glazed Cinnamon Roll Protein Brownie	338	29.2	29.2	13.8	9.2	3.1	9.2	431	-		65		0843562131832	brownie:65
+Alpine Aire Chicken Chow Mein	375	25	60	3.8	4.4	2.5	0.9	1288	-		160		0096152633609	emballage:160
+Alpine Aire Pasta Primavera With Grilled Chicken	404	29.1	46.4	11.9	9.9	3.3	6	874	-		151		0096152633005	package:151
+Alpine Aire Three Bean Blazin’ Beef	348	25.4	55.8	5.8	8.7	13	1.8	768	-		138		0096152634408	package:138
+AlpineAire Fettucine Leonardo	410	19.2	56.4	12.8	9	2.6	7.7	782	-		78		0096152611119	package:156
+AlpineAire Strawberry Granola with Milk	446	10.3	58.7	19	26.6	0.5	4.9	71	-		184		0096152631155	package:184
 Great Value Alphabet pasta	76	2	14.4	1.2	3.6	0.8	0.1	264	-				0605388928160
 Jambon blanc alpina	100	17	4	1.5	1	0	0.5	1120	-				0255759904943
-Shine Kombucha Alpine Blueberry	14	0	3.7	0	3.1				-		355	1	0762497032932
+Shine Kombucha Alpine Blueberry	14	0	3.7	0	3.1				-		355	1	0762497032932	can:355
 Tesco Raclette des Alpes	373	25	0.7	30	0.4	0	20	629	-				5063446500652
 Alpen Delight	66	1	11	1.1	3	4	0.5		-		19		5010029230055
 Alphas Fuel Bar Cookies & Cream	446	38.5	33.8	20	16.9	3.1			-		65		0628678964235
-Alpine Aire Mata Dal With Rice	269	13.8	46.9	4.6	12.3	9.2		838	-		130		0096152631704
-Alpineaire Three Cheese Chicken Pasta	408	26.8	49.3	12.7		1.4		775	-		71		0096152614417
+Alpine Aire Mata Dal With Rice	269	13.8	46.9	4.6	12.3	9.2		838	-		130		0096152631704	package:130
+Alpineaire Three Cheese Chicken Pasta	408	26.8	49.3	12.7		1.4		775	-		71		0096152614417	package:142
 Eden Vegetable Alphabets, Organic, 60% Whole Grain	376	15.3	71.8	2.9	2.4		0.6		-				0024182113143
-Alpen Fest Sweet Pretzels	511	6.7	57.6	27.6					-		6		4056489848042
+Alpen Fest Sweet Pretzels	511	6.7	57.6	27.6					-		6		4056489848042	pretzel:6
 Alpen Power Organic Bar	478	24.4	28.9	28.9	28.9	5.8	3.3		-		45		9120082322393
 Alpenrose Petite Poule Chocolat Noir	500	4.5	59.1	31.8	45.5	4.5	20.5	9	-		22		0070924001629
 Alpha Bavette Steakhouse	147	20	1.1	6.3	0	0	2.6	300	-		190		0628502241488
 Alpha Beef Flap Steak Chimichurri	152	18.4	4.8	6.4					-		125		0628502240351
-Alpha Prime Chocolate Glazed Doughnut Brownie	338	29.2	29.2	13.8	9.2	3.1	9.2	431	-		65		0843562131375
+Alpha Prime Chocolate Glazed Doughnut Brownie	338	29.2	29.2	13.8	9.2	3.1	9.2	431	-		65		0843562131375	brownie:65
 Alpha organic Flax Seed Oil	838	0	0	92.8	0	0	5.2	0	-		10		0620031200035
-Alphas Blueberry Fuel Bar	446	38.5	33.8	20	16.9	3.1	3.1	77	-		65		0628678964303
-Alphas Mint Chocolate Protein Bar	446	38.5	33.8	20	16.9	3.1	3.1	77	-		65		0628678964297
-Alphas Peanut Butter Fuel Bar	446	38.5	33.8	20	16.9	3.1	3.1	77	-		65		0828678964266
-Alphas Peanut Butter Protein Bar	446	38.5	33.8	20	16.9	3.1	3.1	77	-		65		0628678964266
-Alphas Protein Bar Coconut	446	38.5	33.8	20	16.9	3.1		77	-		65		0828678964242
-Alpine Aire Cinnamon Apple Crisp	386	2.6	85.1	3.9	62.3	3.5	0.4	31	-		114		0096152639052
-Alpine Aire Vanilla Peach Crumble	430	7.8	73.4	11.7	21.9	0.8	5.5	109	-		128		0096152639106
-Alpine grain bread Co-Op	240	10	40	5	0	6		160	-		50		0057316191304
-AlpineAire Grilled Chicken Pad Thai	381	17.9	65.5	6	11.3	1.8	2.7	1071	-		168		0096152603305
-Alpineaire Chocolate Mudslide	401	9.9	71.1	10.6	46.5	6.3	4.2	268	-		142		0096152639007
-Alpineaire Foods Pasta Primavera With Grilled Chicken	402	29.3	46.3	12.2	9.8	3.7		866	-		82		0096152613007
+Alphas Blueberry Fuel Bar	446	38.5	33.8	20	16.9	3.1	3.1	77	-		65		0628678964303	bar:65
+Alphas Mint Chocolate Protein Bar	446	38.5	33.8	20	16.9	3.1	3.1	77	-		65		0628678964297	bar:65
+Alphas Peanut Butter Fuel Bar	446	38.5	33.8	20	16.9	3.1	3.1	77	-		65		0828678964266	bar:65
+Alphas Peanut Butter Protein Bar	446	38.5	33.8	20	16.9	3.1	3.1	77	-		65		0628678964266	bar:65
+Alphas Protein Bar Coconut	446	38.5	33.8	20	16.9	3.1		77	-		65		0828678964242	bar:65
+Alpine Aire Cinnamon Apple Crisp	386	2.6	85.1	3.9	62.3	3.5	0.4	31	-		114		0096152639052	package pour:114
+Alpine Aire Vanilla Peach Crumble	430	7.8	73.4	11.7	21.9	0.8	5.5	109	-		128		0096152639106	package pour:128
+Alpine grain bread Co-Op	240	10	40	5	0	6		160	-		50		0057316191304	slice:25
+AlpineAire Grilled Chicken Pad Thai	381	17.9	65.5	6	11.3	1.8	2.7	1071	-		168		0096152603305	package:168
+Alpineaire Chocolate Mudslide	401	9.9	71.1	10.6	46.5	6.3	4.2	268	-		142		0096152639007	package:142
+Alpineaire Foods Pasta Primavera With Grilled Chicken	402	29.3	46.3	12.2	9.8	3.7		866	-		82		0096152613007	package:164
 Alpineaire Forever Young Mac and Cheese	399	17.6	56.8	12.2	6.8	2	6.8	1304	-		148		0096152631001
 Alpineaire Tuscan Style Pasta Roma	421	24.1	49	14.5	13.8	6.2	9	972	-		145		0096152631506
 Alpro Barista Cinnamon Roll Flavour	50	0.8	5.3	2.8	4.5	0.2	0.3	47	-				5411188142676
 Divya Alphonso Mango Pulp	96	0.5	22.9	0	20.5	0	0	30	-		83	1	0062781600008
-Golden Alps Milk Chocolate With Raisins And Hazelnuts	500	5	62.5	25	60	2.5	12.5	25	-		40		0069694016131
-Kita Alps Kiyoraka Tennensui "Gold Pak" Soft Drink	18	0	4.6	0	4.6			13	-		500	1	4972251253701
-Portofino Alpine Sourdough Bread	253	9.5	44.2	4.2	2.1	5.3	0.4	253	-		95		0661172023497
-Portofino Bakery Alpine Sourdough	253	9.5	44.2	4.2	2.1	5.3	0.4	253	-		95		0611172023497
-Quality Foods Alpine Bread	339	14.3	50	10.7	3.6	5.4	0.9	482	-		56		0095354000004
-Quality Foods Alpine Buns	393	16.4	57.4	11.5	3.3	6.6	0.8	557	-		61		0047500000000
-Real Alphonso Mango Juice	60	0	15.2	0	15.2	0	0	0	-		250	1	8901207028045
-Superstore Country Alps Bread	280	10.7	38.7	9.3	2.7	4		360	-		75		0271035504294
-Suraj Alphonso Mango Slices	79	0.7	20	0	12.9	1.4	0	0	-		140		0061483054188
-Tesco Finest Dragon Fruit & Alphonso Mango Still Lemonade	33	0.1	7.3	0.2	7.3	1	0.1	4	-		150	1	5063445790429
+Golden Alps Milk Chocolate With Raisins And Hazelnuts	500	5	62.5	25	60	2.5	12.5	25	-		40		0069694016131	square:6.7
+Kita Alps Kiyoraka Tennensui "Gold Pak" Soft Drink	18	0	4.6	0	4.6			13	-		500	1	4972251253701	bottle:500
+Portofino Alpine Sourdough Bread	253	9.5	44.2	4.2	2.1	5.3	0.4	253	-		95		0661172023497	slice:47.5
+Portofino Bakery Alpine Sourdough	253	9.5	44.2	4.2	2.1	5.3	0.4	253	-		95		0611172023497	slice:47.5
+Quality Foods Alpine Bread	339	14.3	50	10.7	3.6	5.4	0.9	482	-		56		0095354000004	slice:28
+Quality Foods Alpine Buns	393	16.4	57.4	11.5	3.3	6.6	0.8	557	-		61		0047500000000	bun:61
+Real Alphonso Mango Juice	60	0	15.2	0	15.2	0	0	0	-		250	1	8901207028045	cup:250
+Superstore Country Alps Bread	280	10.7	38.7	9.3	2.7	4		360	-		75		0271035504294	bread:449.1
+Suraj Alphonso Mango Slices	79	0.7	20	0	12.9	1.4	0	0	-		140		0061483054188	cup:186.7
+Tesco Finest Dragon Fruit & Alphonso Mango Still Lemonade	33	0.1	7.3	0.2	7.3	1	0.1	4	-		150	1	5063445790429	glass:150
 Tesco Finest Fleur des alpes	316	19.7	0.1	26.6	0.1	0	16.9	590	-				5059697711534
-Ultimate 100% High Alpha Whey Isolate - Tropical Vanilla	393	75	7.1	7.1	7.1		5.4	393	-		28		0628826003052
+Ultimate 100% High Alpha Whey Isolate - Tropical Vanilla	393	75	7.1	7.1	7.1		5.4	393	-		28		0628826003052	scoop:14
 Alpine bread	255	9.1	49.1	2.7	3.6		0	418	-				0062639418861
 Country Alps (instore made)	387	16	54.7	12	2.7	5.3	1.3	493	-				0060529000073
 Mélange soupe alphabets & légumes	357	7.1	71.4	0	0	0	0	0	-				0064777391181

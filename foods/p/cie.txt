@@ -1,16 +1,16 @@
 Ciel	0	0	0	0	0		0	52			330	1	42104964
 Ciel Eau de table	0	0	0	0	0	0	0	2			1000	1	5449000206770
 Charles Jacquin Et Cie Blueberry Fruit Spread	200	0	48.3	0	48	5.6	0	10	4	440	20		0084380957246
-Charles Jacquin Et Cie Black Cherry Spread	205	0.5	50	0	45			10	4	440	20		0084380957048
+Charles Jacquin Et Cie Black Cherry Spread	205	0.5	50	0	45			10	4	440	20		0084380957048	tbsp:20
 Sodebo salade&cie 320g stockholm oeuf saumon	194	7.6	19	9.1	4	2.7	2.3	280	4	267 322 500	320		3242274007058
 Sodebo salade&cie 320g montmartre jambon emmental	186	7.7	18	8.7	4.3	2.3	2.9	204	4	250 316 322 500	320		3242274032050
 Charles Jacquin Et Cie Geleia de Figo	200	0	50	0	50	0	0	0	4	440	20		0084380959042
-Mie Et Cie Pain de blé	266	10.1	50.6	3.2	2.5	2.5	0.5	392			79		0056573000381
-Charles Jacquin Et Cie Marmalade, Ginger & Orange	50	0	13	0	12	1.2	0	0	4	440	22		0084380958243
+Mie Et Cie Pain de blé	266	10.1	50.6	3.2	2.5	2.5	0.5	392			79		0056573000381	slice:39.5
+Charles Jacquin Et Cie Marmalade, Ginger & Orange	50	0	13	0	12	1.2	0	0	4	440	22		0084380958243	tbsp:22
 Sodebo salade&cie 320g venezia mozzarella coppa	215	7.5	20	11	3.8	3	4	220	4	250 252 301 322 500	320		3242274000554
 Sodebo sal&cie 320g auvergnate fourme d'ambert jambon speck	222	7.3	22	11	4.2	3	3.3	276	4	250 301 322 500			3242274004651
 Sodebo salade&cie 320g caprese tomates mozzarella parmesan	226	6.3	24	11	4.1	2.8	5.7	260	4	267 322 500	320		3242271003220
-Grupo Industrial Vida S.A. De C.V Cielito, Habanero Chili Powder With Lime, Hot!	0	0	0	0	0	0	0	23000	4		1		0094332307685
+Grupo Industrial Vida S.A. De C.V Cielito, Habanero Chili Powder With Lime, Hot!	0	0	0	0	0	0	0	23000	4		1		0094332307685	tsp:1
 Cape Herb & Spice Poivre arc-en-ciel	0	1	0	0				0	-				0670071001901
 Truite Arc-En-Ciel	140	20	0	6	0		1.5	50	-				0731149820036
 El Cierzo Chorizo	419	25	0.5	35	0.5		14	1259	3				8436601020611
@@ -21,7 +21,7 @@ Santé Pasztet z Ciecierzycą I Love Vege	223	4	14	16	0.9	5.5	1.1	680	-				59006
 El Cierzo De Teruel Chorizo de Aragon	419	25	0.5	35	0.5		14	1280	3				8436601020635
 Temple Du Ciel Temple of heaven, special gunpowder china green tea	0	0	0	0	0	0	0	0	1		5		6931708306030
 Panaderia Pan Del Cielo Pan Sobao	268	8.9	53.6	1.8	7.1	1.8	0.9	357	3		56		0649241893981
-Mie et Cie L'ÉQUILIBRÉ Bread	241	10.1	51.9	1.9	1.3	3.8	0.4	392	-		79		0056573000374
+Mie et Cie L'ÉQUILIBRÉ Bread	241	10.1	51.9	1.9	1.3	3.8	0.4	392	-		79		0056573000374	slice:39.5
 Ciemme Gnocchi di Patate	152	3.5	36.7	0.5	0.1	1.8	0.1	560	3	270			8033087771862
 Délices Érable et cie Moutarde à l'érable	5	0	1	0	0	0	0	96	3		5		0055526081606
 Cien Hand wash	215	13.5	6	15.2	3.4	0	9.9	618	3		18		4056489884378
@@ -38,10 +38,10 @@ Mie Et Cie Pain Avoine	266	10.1	49.4	3.8	3.8	2.5	0.6		-		79		0056573000398
 Ours arc en ciel	340	6	76	0	46		0	80	-				0845547000119
 Rainbow tortellini arc en ciel	300	10	50	6	3		1.5	310	-				0058441123031
 Rigatoni Arc-en-ciel	447	15.3	87.1	2.4	1.2	4.7	0.4		-				0628176962016
-Mie & Cie Le Délicat	253	8.9	49.4	3.2	5.1	3.8	0.5	392	-		79		0056573000367
+Mie & Cie Le Délicat	253	8.9	49.4	3.2	5.1	3.8	0.5	392	-		79		0056573000367	slice:39.5
 Saumon arc-en-ciel fumé tranché	160	21	2	7	1		2	389	-				0263933509990
-Carnaby Sweet Arc-en-ciel surs	350	2.5	87.5	0	55			25	-		40		0057800001911
-Splendido Tortellini Arc En Ciel Au Fromage	254	10.6	42.3	4.9	2.1	2.1		415	-		142		0060383041984
+Carnaby Sweet Arc-en-ciel surs	350	2.5	87.5	0	55			25	-		40		0057800001911	piece:4
+Splendido Tortellini Arc En Ciel Au Fromage	254	10.6	42.3	4.9	2.1	2.1		415	-		142		0060383041984	cup:94.7
 Yoobenz Bagel Arc En Ciel	262	7.5	53.8	1.2	17.5	1.2	0	625	-		80		0628011413031
 Brique en arc-en-ciel	375	0	87.5	0.8	62.5		0		-				0736640475938
 Ceinture arc en ciel	367	0.7	86.7	1.7	53.3	0	1	100	-				0628341062039

@@ -3,12 +3,12 @@ Arnott's Shapes Originals Barbecue	490	7.6	62.8	22.4	0.8	3.6	5.2	688	4	300 304 3
 Arnott's Shapes Originals Pizza	495	7.8	62.3	23.1	1.5	3.3	5.4	620	4	160c 300 304 307b 322 330	25		9310072028903
 Arnott's Shapes Originals Cheese & Bacon	468	10.4	63.6	18	0.4	0	4.4	796	4	120 124 133 160b 163 304 306 322 330 341 481 500 635	25		9310072026275
 Delicatessen Originals Black Forest Ham	127	20	1.8	3.6	1.8	0	1.8	1073	-		55		0180509450121
-Storck Werther's Originals Maple Creme Soft Caramels	485	3	69.7	21.2	42.4	0	10.6	212	4	150c 322 420	33		0072799932213
+Storck Werther's Originals Maple Creme Soft Caramels	485	3	69.7	21.2	42.4	0	10.6	212	4	150c 322 420	33		0072799932213	piece:6.6
 Deli Originals Cocktail Onions	23	0.3	4	0.7			0.3	563	-		30		4061463573209
-Duchy Originals from Waitrose Multi grain seeded crispbreads	438	18.1	49.1	16.2	1.6	11.4	2.5	292	3		25		5063210063673
+Duchy Originals from Waitrose Multi grain seeded crispbreads	438	18.1	49.1	16.2	1.6	11.4	2.5	292	3		25		5063210063673	crispbread:25
 Bluebird Originals Ready Salted Potato Chips	548	6.7	50.7	34.8	1.1		2.2	441	3	300 306 330 392	27		9400566004961
-Bake House Originals Cinnamon Rolls with Icing	341	4.5	54.5	11.4	22.7	2.3	3.4	659	4	160a 410 412 415 435 450 471 500 541	44		4099100059410
-Mrs. fields, soft baked originals cookies	393	3.6	53.6	17.9	25	0	7.1	411	4	100 160b 211 322 330 415 500	28		0886002506531
+Bake House Originals Cinnamon Rolls with Icing	341	4.5	54.5	11.4	22.7	2.3	3.4	659	4	160a 410 412 415 435 450 471 500 541	44		4099100059410	roll:44
+Mrs. fields, soft baked originals cookies	393	3.6	53.6	17.9	25	0	7.1	411	4	100 160b 211 322 330 415 500	28		0886002506531	cookie:28
 Deli Originals Hommus	330	7	16.5	26.5			3.5		3	202 260 330 575	20		4088700062357
 H-E-B TEXAS Originals Blackened Seasoning	0	0	0	0	0		0	10000					0041220983469
 Originals Uncured Turkey Bacon	161	21.4	0	7.1	0	0	1.8	714	-				0031506506178
@@ -18,21 +18,21 @@ Bluebird Originals Salt & Vinegar	535	6.5	50.2	33.6	1.2	2.8	2.3	834	4	262 300 30
 Deli Originals Fresh Caramelised Onion Hommus	315	7	17	23	2	3.7	2	425	3	202 260 330 575	20		4088700062036
 Deli Originals Spanish Stuffed Green Olives	127	0	4	12	4		12		4	270 300 330 401 412 509			4088700054130
 The Originals Pastéis De Nata	245	4.5	31	11	18		5	264	4		450		5600696582139
-Clean Originals Chicken Crumbles	160	20	4	6.7	4	0	0.1	533	4	202 211 270 296 326 415	75		0180509500284
+Clean Originals Chicken Crumbles	160	20	4	6.7	4	0	0.1	533	4	202 211 270 296 326 415	75		0180509500284	g serving:1
 Deli Originals Fresh FRENCH ONION Creamy Style Dip with Cream Cheese and Onion Pieces	485	0	3.5	52	2.5		4.5	535	-		20		4061462652066
 Deli Originals Baby Cucumbers	54	1.3	11.3	0.3	9.3		0.3	490	-		30		4088700102367
 Deli Originals Pitted Kalamata Olives	220	2	2	22	1		3	1570	-		10		4061463342751
 Deli Originals Whole Cucumbers DILL	24	0.7	2	0.2	0.6		0.1	800	-		100		4061462535352
-Farm Country Originals Smokehouse Pepperoni	312	18.8	3.1	25	3.1	0	7.8	969	-		32		0180509481651
-Muller Apple Crumble Corner Originals	132	4.1	20.8	3.3	15.6		1.7	79	-		100		4025500291952
+Farm Country Originals Smokehouse Pepperoni	312	18.8	3.1	25	3.1	0	7.8	969	-		32		0180509481651	stick:32
+Muller Apple Crumble Corner Originals	132	4.1	20.8	3.3	15.6		1.7	79	-		100		4025500291952	tsp:100
 Pub Originals Pork Crunch BBQ	456	63.4	4.3	20.4	0.1		7.4		-		30		5016765102922
-Ben’s Originals Fried Style Rice	368	8.8	77.9	1.5	1.5	2.9	0.4	588	-		68		0058496471781
-Ben’s Originals Korean Style Bbq Noodles	188	5.6	28	6	6.4	1.2	0.6	280	-		250		0058496501334
-Breads Dempster's Originals Deluxe 100% Whole Wheat Hamburger Buns	244	8.9	46.7	3.3	8.9	2.2	0.4	356	-		45		0068721020202
+Ben’s Originals Fried Style Rice	368	8.8	77.9	1.5	1.5	2.9	0.4	588	-		68		0058496471781	container:68
+Ben’s Originals Korean Style Bbq Noodles	188	5.6	28	6	6.4	1.2	0.6	280	-		250		0058496501334	sachet:250
+Breads Dempster's Originals Deluxe 100% Whole Wheat Hamburger Buns	244	8.9	46.7	3.3	8.9	2.2	0.4	356	-		45		0068721020202	bun:45
 Deli Originals Whale Pickles Sweet N Sour	60	1	13.3	0.3	12		0.3	400	-		30		4061462535635
-Delicatessen Originals Summer Sausage	255	20	3.6	16.4	1.8		6.4	945	-		55		0180509450169
-Farm Country Originals Bacon applewood smoked	426	9.3	1.9	40.7			14.8	852	-		54		0180509530496
-Gold Label Delicatessen Originals Summer Sausage	182	18.2	3.6	12.7	0	0	3.6	818	-		55		0180509450671
-Gold Label Delicatessen Originals Turkey Breast Slices	109	16.4	5.5	2.7	1.8	1.8	0.9	1164	-		55		0180509450138
-Greek Originals Chickpeas With Cumin & Lemon Dressing	185	6	21.5	8.5	1.5	5	1	390	-		200		0639759000735
-Greek Originals Giant Beans In Onion % Tomato Sauce	150	5.2	17	7	2.5	5	1.8	440	-		200		0639759000711
+Delicatessen Originals Summer Sausage	255	20	3.6	16.4	1.8		6.4	945	-		55		0180509450169	tranche:18.3
+Farm Country Originals Bacon applewood smoked	426	9.3	1.9	40.7			14.8	852	-		54		0180509530496	slice:27
+Gold Label Delicatessen Originals Summer Sausage	182	18.2	3.6	12.7	0	0	3.6	818	-		55		0180509450671	slice:18.3
+Gold Label Delicatessen Originals Turkey Breast Slices	109	16.4	5.5	2.7	1.8	1.8	0.9	1164	-		55		0180509450138	slice:18.3
+Greek Originals Chickpeas With Cumin & Lemon Dressing	185	6	21.5	8.5	1.5	5	1	390	-		200		0639759000735	package:200
+Greek Originals Giant Beans In Onion % Tomato Sauce	150	5.2	17	7	2.5	5	1.8	440	-		200		0639759000711	paquet:200

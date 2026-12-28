@@ -2,27 +2,27 @@ Hengstenberg GmbH & Co. KG Chucrut al estilo bávaro	22	1.5	1.9	0.5	1.7	1.7	0.1	
 Mercadona Gelatina chuches	1	0	0.2	0	0	0	0	56	4	120 150 163 330 331 407 410 509 955 968	100		8402001021428
 Chuck Hughes White Vinegar	207	0	51.3	0	0		0		-				0627843590538
 Bubba Burger Original 100% USDA Choice Beef Chuck Burgers	278	16.6	0	23.2	0	0	9.9	56			151		0704639960024
-Bubba Angus 100% Angus Beef Chuck Burger	285	17.2	0	23.2	0	0	9.9	60			151		0704639990021
+Bubba Angus 100% Angus Beef Chuck Burger	285	17.2	0	23.2	0	0	9.9	60			151		0704639990021	burger:151
 Chuckanut Bay Foods White Chocolate Raspberry Cheesecake	400	7	37	25	26	1	14		4	322 330 410 412 500	113		0603812022033
-Chuck Hughes Spicy Marinated Eggplant	133	1	6.7	8.3	0	3.3	0	567		330	30		0628110819079
-The Keg Beef Burgers Chuck,prime rib And Brisket	282	14.7	1.2	24.7	0	0	11.2	247	-		170		0695676006014
+Chuck Hughes Spicy Marinated Eggplant	133	1	6.7	8.3	0	3.3	0	567		330	30		0628110819079	cup:300
+The Keg Beef Burgers Chuck,prime rib And Brisket	282	14.7	1.2	24.7	0	0	11.2	247	-		170		0695676006014	burger:170
 Chuck Hughes Peppers	233	0.9	9.1	22.7	0		1.8	1273	-				0627843590576
 Chuckwagon chilli	333	16.7	62.5	2.1	4.2	16.7	0	1042	-				0837967000169
 Cargill Meat Solutions Ground beef chuck	250	17	0	19.6	0	0	8	67	-		113		0078742123134
 Doleman Ranch Ground Beef Chuck	259	15.1	0	18.3	0	0	0	60	4		112		0078742269542
 Chucke E. Cheese Cheese Pizza	215	10.7	26.4	7.4	1.7		2.5	471	4	415			0856921006146
 Chuckle Eggs	131	12.6	0	9			2.5		-				5034729100913
-Rastelli's Chuck & Short Rib Beef Butcher Burger	247	16.7	0	20	0	0	8	360	3		150		0658533133414
+Rastelli's Chuck & Short Rib Beef Butcher Burger	247	16.7	0	20	0	0	8	360	3		150		0658533133414	burger:150
 Tyson Fresh Meats Ground Beef Chuck	250	17	0	19.6			8	67	4		112		0078742269603
-Bibigo Savory Potstickers Chucken and Vegetable	162	7.8	23.2	4.2	2.8	0.7	1.1	345	4		142		0807176713693
-Bubba Original beef chuck burger	278	16.6	0	23.2	0		9.9	56			151		0704639940040
+Bibigo Savory Potstickers Chucken and Vegetable	162	7.8	23.2	4.2	2.8	0.7	1.1	345	4		142		0807176713693	piece:20.3
+Bubba Original beef chuck burger	278	16.6	0	23.2	0		9.9	56			151		0704639940040	burger:151
 Certified Angus Beef Ground Beef Chuck	212	18.5	0	15	0	0	5.3	66			113		0850025066075
 Ground Beef Chuck	250	17	0	19.6	0	0	8	67	-				0078742123219
 Kirkland Angus Ground Chuck and Beef Patties	291	15.9	0	25.2	0	0	9.3	66	-		151		0096619194056
-Trader Joe's Angus Chuck, Brisket & Sirloin 1/3 LB Beef Patties	311	18.5	0	25.8	0	0	11.3	43			151		00795807
-Wegmans Chuck and Brisket Angus Beef Patties	245	18.5	0	19.2	0	0	7.3	70	1		151		0077890510933
-Deli Express Chuck Wagon	273	10.9	26.6	12.5	3.1	2.3	2.7	828	4	150a 160b 200 250 262 270 282 316 330 331 452 481 510 930	128		0041433000908
-Bubba Burger Beef chuck burgers	225	13.2	0	19.2	0		8	63	1		151		0704639950025
+Trader Joe's Angus Chuck, Brisket & Sirloin 1/3 LB Beef Patties	311	18.5	0	25.8	0	0	11.3	43			151		00795807	patty:151
+Wegmans Chuck and Brisket Angus Beef Patties	245	18.5	0	19.2	0	0	7.3	70	1		151		0077890510933	patty:151
+Deli Express Chuck Wagon	273	10.9	26.6	12.5	3.1	2.3	2.7	828	4	150a 160b 200 250 262 270 282 316 330 331 452 481 510 930	128		0041433000908	sandwich:128
+Bubba Burger Beef chuck burgers	225	13.2	0	19.2	0		8	63	1		151		0704639950025	burger:151
 Chuckanut Cheesecake Fruit Cake	380	6	32	26	20	2	3	210	4	1510 1520 160d 322 330 450 500	50		0603812580601
 Aldi Chuck And Brisket Angus Beef Burger	240	17.3	0	19.3	0	0	8	77	-		150		4069365910450
 Certified Angus Beef Beef Chuck Rolls	244	19.5	0	17.7	0	0	7.1	62	-		113		0840472031276
@@ -34,49 +34,49 @@ Chuck wagon Chicken franks	80	5	6	4.5	2		1.5	380	-				0015900133208
 Circle K Chuck Wagon	288	11.9	22.5	15	3.8	0.6	6.2	869	-				0041282924158
 Woolworths Chuckles	505	8	62	23.7	53.4	2	13.8	73	-		100		20125998
 American Food Groups Ground Chuck	256	16.8	0	20.3			7.9	66	-		113		0096423440004
-Frederiks Chuck Beef Patties	272	17.9	0	21.9	0	0	9.3	56	-		151		0713733630986
+Frederiks Chuck Beef Patties	272	17.9	0	21.9	0	0	9.3	56	-		151		0713733630986	patty:151
 Nature’s Promise 100% Grass Fed Beef Chuck Roast	143	21.4	0	6.2	0	0	2.2	67	-		112		0688267572579
 Rastelli’s Chuck & Ribeye Beef Butcher Burger	248	16.8	0	19.5	0	0	8	66	-		113		0658533117278
 Custom blend chuck brisket	293	16	0	25.3	0	0	9.3	67	-				0023964789057
-Lidl Chucken&mushriim pie	238	8.8	20.7	12.9	0.7	1.5	6.8	236	-		215		4056489519508
+Lidl Chucken&mushriim pie	238	8.8	20.7	12.9	0.7	1.5	6.8	236	-		215		4056489519508	pie:430
 Chucks Chicken breast in a crispy batter	43	2.6	2.4	2.4	0.1	0.3	0.4	63	-		19		5023472026601
 Gluten Free New York Cheesecake - Chuckanut Bay Foods	345	5.3	31	23	19.5	0.9	13.3	301	4	410 412	113		0603812022026
 New York Cheesecake - Chuckanut Bay Foods	363	6.2	31	23	22.1	0.9	13.3	354	4	410 412 500	113		0603812022019
-Sainsbury's British Chuck And British Flank Beef Burgers With Salt And Pepper	151	15.4	1.4	9.4	0.3	1	3.9	1	4	223 392	170		01832839
+Sainsbury's British Chuck And British Flank Beef Burgers With Salt And Pepper	151	15.4	1.4	9.4	0.3	1	3.9	1	4	223 392	170		01832839	burger:170
 Chucks’s Roadhouse Original Steak Sauce	100	0.7	20	0.7	13.3	0	0	1400	3	202 211 330	15	1	0875977722015
 Circle K Sandwich Chuck wagon	253	11.8	29.6	10.8	0.5	1.1	3.8	839	-				0194283990674
-Chuck Hughes Sun Dried Tomato Spicy Spread	333	3.3	16.7	30	10	3.3	1.7	933	-		30		0628110819239
-Chuckle Eggs Medium Free Range Eggs	114	11	0	7.9			2.2	345	-		58		5034729100050
+Chuck Hughes Sun Dried Tomato Spicy Spread	333	3.3	16.7	30	10	3.3	1.7	933	-		30		0628110819239	tbsp:15
+Chuckle Eggs Medium Free Range Eggs	114	11	0	7.9			2.2	345	-		58		5034729100050	average egg:58
 Martel Chuck Wagon Submarine	227	10.9	30	8.2	3.6	0.9	2.7	682	-		110		0629172057010
 Chuck Huges Tartinade Tomates séchées douces	333	3.3	16.7	30	10	3.3	1.7	933	-		30		0628110819208
-Fanta Chucky's Punch	45	0	11.8	0	11.8			13	-		355	1	0067000014154
+Fanta Chucky's Punch	45	0	11.8	0	11.8			13	-		355	1	0067000014154	can:355
 Safeway Ground Chuck Jalapeño Burger	253	16.7	1.3	20	0.7	0	8.7	313	-		150		0231968408540
 Chuck Hughes Deli Cut Pepper Rings	167	3.3	3.3	16.7	0	3.3	0	767	-		30		0628110819055
-Chuckanut Bay Strawberry Cheesecake	343	5.1	35.4	21.2	23.2	1	12.1	232	-		99		0603812251136
+Chuckanut Bay Strawberry Cheesecake	343	5.1	35.4	21.2	23.2	1	12.1	232	-		99		0603812251136	o:1
 Chuculat 100% Coco Powder	500	20	36	32.5		8.5		185	-		20		7708643839515
 Coop Ground Chuck Burgers	220	19	0	16	0			60	-		100		0204125615143
-Coop Medium Ground Chuck Burgers	210	20	0	15		0	6	65	-		100		0204128807101
+Coop Medium Ground Chuck Burgers	210	20	0	15		0	6	65	-		100		0204128807101	cup:200
 Coop Montreal Steak Chuck Burgers	210	20	1	15	0	0	8	530	-		100		0207700411031
-Founders And Farmers Medium Ground Chuck	260	19	0	20	0	0	8	60	-		100		0883353513874
-Island View Farms Medium Ground Chuck Burgers	270	17.7	0	22	0	0	9.2	57	-		141		0231619806381
-Kirkland Chicken Breast Chucks	180	18	11	8	2	0	0.5	630	-		100		0196633086273
-Only Alberta Chuck Beef Hamburger	210	20	0	15		0		65	-		100		0207702605773
+Founders And Farmers Medium Ground Chuck	260	19	0	20	0	0	8	60	-		100		0883353513874	package:500
+Island View Farms Medium Ground Chuck Burgers	270	17.7	0	22	0	0	9.2	57	-		141		0231619806381	unit:141
+Kirkland Chicken Breast Chucks	180	18	11	8	2	0	0.5	630	-		100		0196633086273	piece:20
+Only Alberta Chuck Beef Hamburger	210	20	0	15		0		65	-		100		0207702605773	cup:200
 Only Alberta Medium Ground Chuck Beef Patties	210	20	0	15			6	65	-				0204128706329
 Otter Co-op Fresh Montreal Steak Chuck Beef Burger	210	20	1	15	0	0	6	530	-		100		0207700509837
-Safeway And Sobeys Ground Chuck Burgers	240	16	2	18	1	0	8	440	-		100		0242237206101
-Safeway Ground Chuck Double Smoked Bacon Cheddar Cheese Beef Burger	213	13.3	2	16.7	0.7	0	6.7	380	-		150		0240867609736
-Safeway Ground Chuck Double Smoked Bacon Cheddar Cheese Burgers	213	13.3	2	16.7	0.7	0	6.7	380	-		150		0240867507353
-Safeway Medium Ground Chuck	270	17.7	0	22			9.2	57	-		141		0231619807050
-Safeway Medium Ground Chuck Burger	270	17.7	0	22			9.2	57	-		141		0231619105996
-Sobeys Beef Medium Ground Chuck	270	18	0	22	0	0	9	55	-		100		0242081716207
+Safeway And Sobeys Ground Chuck Burgers	240	16	2	18	1	0	8	440	-		100		0242237206101	unit:100
+Safeway Ground Chuck Double Smoked Bacon Cheddar Cheese Beef Burger	213	13.3	2	16.7	0.7	0	6.7	380	-		150		0240867609736	unit:150
+Safeway Ground Chuck Double Smoked Bacon Cheddar Cheese Burgers	213	13.3	2	16.7	0.7	0	6.7	380	-		150		0240867507353	unit:150
+Safeway Medium Ground Chuck	270	17.7	0	22			9.2	57	-		141		0231619807050	unit:141
+Safeway Medium Ground Chuck Burger	270	17.7	0	22			9.2	57	-		141		0231619105996	unit:141
+Sobeys Beef Medium Ground Chuck	270	18	0	22	0	0	9	55	-		100		0242081716207	cup:200
 Sobeys Chuck Burger	270	17.7	0	22	0	0	9.2	57	-		141		0231619612920
-Sobeys Ground Chuck Burger	270	17.7	0	22	0	0	9.2	57	-		141		0231619013284
-Sobeys Medium Ground Chuck	270	17.7	0	22		0	9.2	57	-		141		0231619107969
-Sobeys Medium Ground Chuck Burger	270	17.7	0	22	0	0	9.2	57	-		141		0231619013079
-Sobeys Medium Ground Chuck Burger, Raw	270	17.7	0	22	0	0	9.2	57	-		141		0231619306720
+Sobeys Ground Chuck Burger	270	17.7	0	22	0	0	9.2	57	-		141		0231619013284	unit:141
+Sobeys Medium Ground Chuck	270	17.7	0	22		0	9.2	57	-		141		0231619107969	unit:141
+Sobeys Medium Ground Chuck Burger	270	17.7	0	22	0	0	9.2	57	-		141		0231619013079	unit:141
+Sobeys Medium Ground Chuck Burger, Raw	270	17.7	0	22	0	0	9.2	57	-		141		0231619306720	unit:141
 Target Beef Chuck Roast	265	16.8	0	21.2				66	-		113		0211080432272
-Whole Foods Organic Grass Fed Chuck Roast	184	19.2	0	11.2	0	0	4.8	52	-		125		0248363032676
-Your Certified Lean Ground Chuck Beef	220	19	0	16	0	0	6	60	-		100		0061741092549
+Whole Foods Organic Grass Fed Chuck Roast	184	19.2	0	11.2	0	0	4.8	52	-		125		0248363032676	roast:125
+Your Certified Lean Ground Chuck Beef	220	19	0	16	0	0	6	60	-		100		0061741092549	cup:200
 Aubergine douce Chuck hughes	83	1.3	6.7	6.7	0		0.7	367	-				0628110819093
 Fresh Medium Ground Chuck Burgers	250	17	0	20	0	0	8	65	-				0231619310253
 No Chuck hot and spicy strips	280	9.9	19.4	17.3	0.8	3.3	1.6	640	-				5999568676381

@@ -1,20 +1,20 @@
 Alesto Selection Anacardo/Caju natural	600	20.5	19.8	47.6	6.5	5.2	9	8	1		100		40893532
 Storck Merci Finest Selection	563	7.6	50	36.1	48.1	1.6	19.7	60	4	322	12		4014400901191
-Aldi Specially Selected Protein Sourdough Toasting Loaf	234	19.3	32.3	2.1	2.1	4.4	0.2	370	4	300	56		4069365229156
+Aldi Specially Selected Protein Sourdough Toasting Loaf	234	19.3	32.3	2.1	2.1	4.4	0.2	370	4	300	56		4069365229156	slice:56
 Selection Bouteille d'eau	0	0	0	0	0	0	0	0	1				0059749876957
 Specially Selected Seeded Sourdough Bread	245	8.6	42.9	3.8	0.5	5.5	0.5	1	3		58		4088600246291
 Selection Smooth Peanut Butter	600	20	26.7	46.7	13.3	6.7	10	267			15		0059749894449
 Specially Selected Sourdough Loaf	214	7.1	44.6	0	0	1.8	0	0	3		56		4099100080414
-Specially Selected White Sourdough Toasting Loaf	241	8.5	47.6	0.9	2.2	3	0.2	300	3	300	46		4069365234716
+Specially Selected White Sourdough Toasting Loaf	241	8.5	47.6	0.9	2.2	3	0.2	300	3	300	46		4069365234716	slice:46
 Alesto Selection Roasted Hazelnuts	722	14.3	3.5	70.5	3.5	8.2	6.8	12	1		30		4335619014404
-Specially Selected Small Batch Sourdough Round	209	9.3	44.2	0	0	0	0	419	4		43		4099100014020
-Selection Peanut Butter Crunchy	600	20	26.7	46.7	6.7	6.7	6.7	267	4		15		0059749894456
+Specially Selected Small Batch Sourdough Round	209	9.3	44.2	0	0	0	0	419	4		43		4099100014020	slice:43
+Selection Peanut Butter Crunchy	600	20	26.7	46.7	6.7	6.7	6.7	267	4		15		0059749894456	tbsp:15
 Catelli Selection du jardin	36	1.6	7.2	0.8	4.8		0	296					0064200327961
 Specially Selected White Sourdough	252	9.4	44.6	0.7	1.9	4.5	0.1	346	3		58		4088600065991
 Selection Chunk Light Tuna	109	23.6	0	0.4	0	0	0.2	273	3		55		0059749931922
-Selection 12 Large Size Eggs	152	12.4	1	10.5	0	0	3.3	124			105		0059749896054
+Selection 12 Large Size Eggs	152	12.4	1	10.5	0	0	3.3	124			105		0059749896054	large egg:52.5
 Catelli Garden Select Six Vegetable Recipe Tomato & Basil	40	0.8	7.2	1.2	4	1.6	0.2	304			125	1	0064200010122
-Specially Selected Dark Rye Sourdough	234	7.9	45.1	1.3	1.5	5.2	0.1	319	4		58		4088600327587
+Specially Selected Dark Rye Sourdough	234	7.9	45.1	1.3	1.5	5.2	0.1	319	4		58		4088600327587	slice:58
 Selection Salted Butter	700	1	0	80	0	0	45	80	2		10		0059749894784
 Catelli Garden Select Six Vegetable Recipe Garlic & Onion	40	0.8	7.2	0.4	4	1.6	0	296	3	330	125	1	0064200010146
 Selection Peanut Butter Creamy	600	20	26.7	46.7	13.3	6.7	10	267	4		15		0059749973656
@@ -27,62 +27,62 @@ Garden Select Tomato Sauce Fine Herbs	36	0.8	7.2	0.4	4	1.6	0	296	-		125	1	006420
 Specially Selected Everything Sourdough	214	7.1	44.6	0	0	1.8	0	554	3		56		4099100291254
 Specially Selected Superseed Farmhouse	286	10	41.4	7.7	2.7	5.2	1.1	95	4	282 300 471 472e	44		4088600236377
 Specially Selected Manuka Multifloral Honey	340	0	80	0	70	0	0	0			10		4061462597640
-Catelli Garden Select Country Mushroom	36	1.6	5.8	0.4	4	1.6	0	248		330	125	1	0064200010139
-Maple Leaf Natural Selections Oven Roasted Turkey Breast	89	21.4	0	0.9	0	0	0.2	804	3		56		0063100100766
+Catelli Garden Select Country Mushroom	36	1.6	5.8	0.4	4	1.6	0	248		330	125	1	0064200010139	mililiter:1
+Maple Leaf Natural Selections Oven Roasted Turkey Breast	89	21.4	0	0.9	0	0	0.2	804	3		56		0063100100766	slice:18.7
 Selection Flaked Light Tuna in Water	109	23.6	0	0.9			0.4	309	-		55		0059749931915
 Selection Half-Salted Butter	700	1	0	80	0	0	50	350	2				0059749894791
-Maple Leaf Natural Selections Baked Ham	94	18.9	0	1.9	0	0	0.8	868	-		53		0063100108779
-Selection Whole Wheat flour Tortillas	289	10.5	47.4	6.6	2.6	5.3	1.3	474	-		38		0059072050925
-Specially Selected Mediterranean Style Pitta Breads	271	9.5	51	2.4	6.1	2.8	0.5	366	3	200 282	105		4061461268947
+Maple Leaf Natural Selections Baked Ham	94	18.9	0	1.9	0	0	0.8	868	-		53		0063100108779	slice:17.7
+Selection Whole Wheat flour Tortillas	289	10.5	47.4	6.6	2.6	5.3	1.3	474	-		38		0059072050925	tortilla:38
+Specially Selected Mediterranean Style Pitta Breads	271	9.5	51	2.4	6.1	2.8	0.5	366	3	200 282	105		4061461268947	pitta bread:105
 Specially Selected Canadian Maple Syrup	348	0	87	0	82	0	0	787	2		15	1	4088600225425
 Specially Selected Pesto Alla Genovese	263	3.6	2.9	26	2.1	3.3	4.9	86	4	270 300	48		4088600054513
 Selection Jus pomme	44	0	10.4	0	9.6	0	0	10	1		250	1	0059749895491
-Selection Smooth Light Peanut Butter	533	13.3	46.7	30	6.7	6.7	6.7	300			15		0059749894463
-Maple Leaf Natural Selections Italian Style Cooked Ham	111	18.6	1.4	2.9	0	0	0.7	871	-		54		0063100208714
-Selection Eggs	152	12.4	1	10.5			3.3	124	-		105		0059749976879
-Selection Quick Oats	400	17.5	67.5	7.5	0	10	1.2	0	-		40		0059749955348
+Selection Smooth Light Peanut Butter	533	13.3	46.7	30	6.7	6.7	6.7	300			15		0059749894463	tbsp:15
+Maple Leaf Natural Selections Italian Style Cooked Ham	111	18.6	1.4	2.9	0	0	0.7	871	-		54		0063100208714	slice:13.5
+Selection Eggs	152	12.4	1	10.5			3.3	124	-		105		0059749976879	egg:52.5
+Selection Quick Oats	400	17.5	67.5	7.5	0	10	1.2	0	-		40		0059749955348	de tasse:120.1
 Selection Mayonnaise	733	2	6.7	73.3	0	0	6.7	433	-		15	1	0059749998079
 Chef Select Butter Chicken	159	5.3	16.1	7.9	1.6	1.3	4.4	140	4	412 471	360		4056489291176
 Chef Select Katsu Curry with Rice & Vegetables	134	9.7	13.5	4.2	2.6	1.5	1.3	216	4		314		4335619315440
-Specially Selected Sesame Seed Brioche Buns	281	10	52	9	10	4	2	540	4	471	50		4099100235241
+Specially Selected Sesame Seed Brioche Buns	281	10	52	9	10	4	2	540	4	471	50		4099100235241	bun:50
 Chef Select Spanish Potato and Onion Tortilla	155	4.5	13.1	9	1.1	1.9	1.4	376	3		100		4335619209480
 Carrefour Sélection 90% Cacao Noir	622	12	16	54	9.7	13	34	12	4		16		3560071005214
 Dulano Selection Schwarzwälder Schinken	234	26	1	14	0.8	0.5	6	1900	4	250 252	100		4056489114727
 Chef Select Gaspacho	38	0.6	3	2.3	2.9	1.1	0.3	300	3		200	1	20645342
 Specially Selected Sourdough Round	212	7.1	44.6	0	0	1.8	0	429	4	282 471 472e 510	56		4099100212358
-Catelli Garlic & Onion Garden Select Pasta Sauce	40	0.8	7.2	0.4	4	1.6	0	296	3	330	125	1	0064200327879
-Selection Cream Cheese Product	300	10	10	23.3	3.3	0	15	400	4	202 270 410 412 415	30		0059749954167
-Selection Olive manzanilla	25	0.1	0	2.5	0	0	0.4	220	4	330 401 412	14		0059749897877
-Selection While Wheat Tortilla	293	9.3	49.3	8	1.3	5.3	1.3	493	4	1100 202 282 297 341 412 450 501 510	75		0059749897655
+Catelli Garlic & Onion Garden Select Pasta Sauce	40	0.8	7.2	0.4	4	1.6	0	296	3	330	125	1	0064200327879	cup:250
+Selection Cream Cheese Product	300	10	10	23.3	3.3	0	15	400	4	202 270 410 412 415	30		0059749954167	tbsp:15
+Selection Olive manzanilla	25	0.1	0	2.5	0	0	0.4	220	4	330 401 412	14		0059749897877	olive:3.5
+Selection While Wheat Tortilla	293	9.3	49.3	8	1.3	5.3	1.3	493	4	1100 202 282 297 341 412 450 501 510	75		0059749897655	tortilla:75
 Selection Whole wheat bagels	282	10.6	52.9	2.4	3.5	8.2	0.4	376	4	200 282	85		0059749974608
 Selection Pate de tomate	66	3.3	16.4	0	6.6	3.3		16	-		30	1	0059749875912
 Selection Swiss	367	26.7	3.3	30	0		16.7	417	-				0059749962421
 Chef Select Gnocchi Italian Style (Lidl)	164	4.3	35	0.4	0.3		0.1	376	4	200 471	100		4056489097280
-Private Selection Sourdough Wide Pan Bread	245	8.9	48.9	2.2	2.2	2.2	0	578	4	282 481	45		0011110085047
+Private Selection Sourdough Wide Pan Bread	245	8.9	48.9	2.2	2.2	2.2	0	578	4	282 481	45		0011110085047	slice:45
 Specialty selected Jalapeño cheddar sourdough	246	12.3	42.3	2.6	0	0	1.8	776					4061459016925
 Lustucru selection Gnocchi à poeler	195	5.9	34	3.4	1.5	2.4	0.8	520	4	331	150		3240931531090
 Bakers Selection Shortbread Fingers	515	5.6	60	27.4	14.2	2.7	16.8	161	3		18		4088600107998
 Gerblé Sélégerme	355	37	27	7	6.9	18	1.3	28	1		10		3175681197350
 Emporium Selection Crumbled Feta Cheese Original	250	21.2	7.1	14.1	3.5	0	8.8	1199	3		28		4099100133677
-Specially Selected Bistro Bread	260	8	52	2	0	2	0	520	4	270	50		4061463468727
-Specially Selected Ciabatta Asiago Cheese Sandwich Rolls	259	9.4	49.4	2.4	1	4.4	2.4	506	3		85		4061462786242
+Specially Selected Bistro Bread	260	8	52	2	0	2	0	520	4	270	50		4061463468727	slice:50
+Specially Selected Ciabatta Asiago Cheese Sandwich Rolls	259	9.4	49.4	2.4	1	4.4	2.4	506	3		85		4061462786242	roll:85
 Rice Select Couscous	357	12.5	73.2	0.9	1.8	7.1	0	0	1		56		0074401704324
 Specially Selected Acacia Honey	329	0	81.9	0.2	81.2	0	0.1	0	2		15		4061463839473
-Maple Leaf Natural selections Hickory Smoked Turkey Breast	86	20.7	0	0.9	0	0	0.2	793	4		58		0063100208707
+Maple Leaf Natural selections Hickory Smoked Turkey Breast	86	20.7	0	0.9	0	0	0.2	793	4		58		0063100208707	tranche:11.6
 Ducros Sélection poivres assemblage Recharge Moulin	290	11.4	36.9	5.6	1.5	23.1	2.2	13	1				3166291011167
 Selection Premium Cocoa	400	20	60	10	0	40	6	0			5		0059749953160
 Selection Pâte de tomates à l'ail à faible teneur en sodium	67	3.3	16.7	0	10	3.3	0	67	1	330	30	1	0059749875929
-Selection Regular less salt chips	540	4	54	36	0	4	3	240	3		50		0059749878746
+Selection Regular less salt chips	540	4	54	36	0	4	3	240	3		50		0059749878746	chip:1.4
 Specially Selected Really Nutty Granola	451	11.9	58.5	17.4	14.6	6.4	2	12	4		100		4088600169859
 Selection Old Cheddar Fort	400	23.3	0	33.3	0	0	23.3	700			30		0059749969406
 Selection Regular nature	540	6	62	34	0	1.3	3	480	3				0059749878616
 Selection Tomato Ketchup	20	0.2	5	0	4		0	0	-				0059749898775
-Selection Pain	150	5	30	1.5	3	2	0.5	240	4	175 200 282 481	60		0059072051250
-Selection Brownie	450	6	54	25	36	4	6	260	4	322	100		0059749990684
+Selection Pain	150	5	30	1.5	3	2	0.5	240	4	175 200 282 481	60		0059072051250	slice:30
+Selection Brownie	450	6	54	25	36	4	6	260	4	322	100		0059749990684	square:100
 Simple selection Wowbutter creamy	625	25	25	50	12.5		9.4	312	3				0773948300005
 Sélection Bière désalcoolisée	10	0	2.3	0	0.8		0		-			1	0059749963961
 Selection Almond Honey Flavour Crisp	375	7.5	77.5	5	17.5	5	0.5	225	4	101 306			0059749968348
-Selection Cottage Cheese	88	12	4.8	2	4	0	1.2	224	4	290 330 410 412 415 471	125		0059749903912
+Selection Cottage Cheese	88	12	4.8	2	4	0	1.2	224	4	290 330 410 412 415 471	125		0059749903912	cup:250
 Selection Extra Butter Popcorn	447	9.6	57.4	20.2	10.6	10.6	9.6	489	-		94		0059749880954
 Selection Light - Leger Feta	200	23.3	0	13.3	0		8.3	1500	4	1104 270			0059749915762
 Selection Mélange de noix de luxe	620	18	24	54	4		8	360	-				0059749971768
@@ -95,11 +95,11 @@ Selection Melasse	300	1	80	0	65		0	0	-				0059749918862
 Selection Oive Oil 100% Extra Virgin	800	0	0	90			15		2		10	1	0059749871884
 Selection Parmesan	400	33.3	13.3	26.7	0		16.7	1400	-				0059749884846
 Selection Raisin Bran Flakes	364	7.3	80	0.9	36.4	9.1	0	491	-				0059749982672
-Catelli Sélection du Jardin Recette de Six Légumes Aromatisée au Parmesan et	48	1.6	6.4	1.6	4	1.6	0.4	200	-		125		0064200010108
+Catelli Sélection du Jardin Recette de Six Légumes Aromatisée au Parmesan et	48	1.6	6.4	1.6	4	1.6	0.4	200	-		125		0064200010108	cup:250
 Selection Salade De Patate	179	1.4	15.7	11.4	2.1		1.1	364	-				0059749900492
 Selection Spicy Pizza Sauce	58	1.7	10	1.7	5	1.7	0	333	-		60	1	0059749873062
-Selection Italian Style White Bread	254	9.9	49.3	2.8	2.8	1.4	1.4	437	-		71		0059749916981
-Lindt Swiss Luxury Selection	561	7.3	53.7	36.6	46.3	4.9	22	73	-		41		0743434016260
+Selection Italian Style White Bread	254	9.9	49.3	2.8	2.8	1.4	1.4	437	-		71		0059749916981	slice:35.5
+Lindt Swiss Luxury Selection	561	7.3	53.7	36.6	46.3	4.9	22	73	-		41		0743434016260	assorted piece:10.2
 Chef Select Apple, Mango, Spinach & Avocado Smoothie	59	0.5	11.1	1.3	10.2	0.6	0.1	4	1	300	200	1	4056489217435
 Lustucru selection Lustucru gnocchi a poeler star 300g	200	5.3	37	3	1.9	2	0.4	400	3				3240931548784
 Emporium Selection New York White Cheddar Cheese	393	21.4	3.6	32.1	0	0	17.9	643	3		28		4099100121261
@@ -110,67 +110,67 @@ Specially Selected French baguette take & bake	241	7.4	46.3	1.9	0	1.9	0	593	3		5
 Chef Select Plum dumplings	180	4.7	35	1.3	6	4.9	0.4	160	4	1414 223 330 450	200		20093969
 Chef Select Chicken spring rolls	208	5.8	25	9.5	1.9	1.1	1.4	396	4	202 330 415	80		4056489978817
 Selex Yogurt intero Greco bianco	84	3.7	2.3	6.7	2.3	0	5	0	-				8003100006844
-Specially Selected Sea Salt Crackers	478	7.7	67	19.6	5.1	1.7	1.6	900	4		23		4088600058306
+Specially Selected Sea Salt Crackers	478	7.7	67	19.6	5.1	1.7	1.6	900	4		23		4088600058306	cracker:5.8
 Specially Selected Organic Acacia Honey	307	0.4	76.4	0	76.4	0	0	0					4088600490243
 Lustucru selection Gnocchi a poêler Lustucru - 1KG	190	5	35	2.7	1.5	2.6	0.3	440	3		100		3240931545967
 Specially Selected Seeded sourdough baguettes	299	9.7	56	3.1	2.7	6.9	0.4	440	4	1510			4088600259444
 Selection DOLCE À base d'Aceto balsamico di Modena	210	1.2	49	0	45	0.4	0	68	4		100	1	3560070429080
 Chef Select Guacamole w tomato and spices	183	1.6	8.6	15.3	0.6	2.2	3.1	360	3				4056489962991
-Aldi Specially Selected Gourmet Rosemary Savoury Crackers	474	8.2	64.9	19.8	5.9	2.1	1.7	279	4		23		4088600058320
-Specially Selected Pistachio Crème	536	5.2	62.9	29.1	62.3	0.6	10.4	100	4	100 140 322	15		4061462733130
+Aldi Specially Selected Gourmet Rosemary Savoury Crackers	474	8.2	64.9	19.8	5.9	2.1	1.7	279	4		23		4088600058320	cracker:5.8
+Specially Selected Pistachio Crème	536	5.2	62.9	29.1	62.3	0.6	10.4	100	4	100 140 322	15		4061462733130	tbsp:15
 Aldi Specially Selected Spanish Forest Clear Honey	329	0	81.9	0.2	81.2	0	0.1	0	2		100		4061463839299
 Selena naturally Fine ground ounce resealable of nutritious	0	0	0	0	0		0	37253	2		1		0728060100118
 Specially Selected Dried Mission Figs	275	2.5	62.5	0	45	10	0	0	3	202	40		4099100262162
-Rice Select Arborio Rice	356	6.7	80	0	0.1	0	0	0	1		45		0074401910411
-Specially Selected Sliced Brioche Loaf with Chocolate Chips	361	8.3	55.6	11.1	19.4	2.8	5.6	375	4	160a 322 471 481	36		4099100049787
-Specially Selected Greek Honey Vanilla Yogurt	118	4.1	14.7	4.7	13.5	0	2.9	62	4	440	170		4099100019803
+Rice Select Arborio Rice	356	6.7	80	0	0.1	0	0	0	1		45		0074401910411	cup:180
+Specially Selected Sliced Brioche Loaf with Chocolate Chips	361	8.3	55.6	11.1	19.4	2.8	5.6	375	4	160a 322 471 481	36		4099100049787	slice:36
+Specially Selected Greek Honey Vanilla Yogurt	118	4.1	14.7	4.7	13.5	0	2.9	62	4	440	170		4099100019803	cup:254.9
 Selex Mix Frutti Rossi Essiccati	320	1.2	75	0.5	63	6.2	0.4	0	3	202 330 509			8003100880802
 Preferred selection Caramel & Salt Dark Chocolate	528	7.2	40	35.2	35.2	9.6	21.6	192	4	322	12		20866358
-Signature Select Bran flakes Whole Grain Wheat Cereal	325	10	80	2.5	17.5	15	0	750	3		40		0021130280360
+Signature Select Bran flakes Whole Grain Wheat Cereal	325	10	80	2.5	17.5	15	0	750	3		40		0021130280360	cup:40
 Signature Select Shredded Wheat Original	333	11.7	80	2.5	0	13.3	0	17	1	306	60		0021130280865
-Specially Selected Brioche Hot Dog Buns	250	8.9	55.6	8.9	11.1	2.2	2.2	533	4	471	45		4099100000344
+Specially Selected Brioche Hot Dog Buns	250	8.9	55.6	8.9	11.1	2.2	2.2	533	4	471	45		4099100000344	bun:45
 Boni Selection Woknoedels / Nouilles Pour Wok	175	8	27.3	3		4.3			-		150		5400141456110
 Capistrano Selección Pechuga de Pavo Natural	88	16.4	4.6	0.5	2.5	0.6	0.1	798	-				7501689020950
 Chef Select Tortelloni Pesto Basilico	299	11.1	33	13.2	4.2	2	5	34	4	270 330 471	125		4056489009184
 Specially Selected Parmigiano Reggiano	402	32.4	0	29.7	0	0	19.9	1630	3		100		4088600557717
 Picard La vanille de Madagascar - Pure Sélection	193	4.5	20	11	19	0.5	7.2	48	3		380		3270160840205
-Maple Leaf Natural Selections Oven Roasted Chicken Breast	89	21.4	0	0.9	0	0	0.2	804	3		56		0063100134952
+Maple Leaf Natural Selections Oven Roasted Chicken Breast	89	21.4	0	0.9	0	0	0.2	804	3		56		0063100134952	tranche:18.7
 Selection Chick Peas	88	4.8	15.2	1.6	0	3.2	0.2	104	1		125	1	0059749930000
 Selection Mixed Vegetables	44	2.5	6.2	0.8	3.3			20	3		125	1	0059749887588
 Stagg Silverado Select Beef Chili with Beans	101	6.1	10.8	3.8	3.1	1.9	1.4	301	4	260	425		0071106819346
 Selection Distilled Water 4-Pack	0	0	0	0	0	0	0	2	1		375	1	10059749959510
 Selection Salad Dressing - House Italian	251	0.5	6.3	24.6	6.1	0	2.1	1190	4	202 211 330 415	30	1	0059749999328
-Selection Bbq	520	4	64	30	4	2	3	660	4	330 621 627 631	50		0059749878630
+Selection Bbq	520	4	64	30	4	2	3	660	4	330 621 627 631	50		0059749878630	chip:1.4
 Sélection Black Forest Smoked Ham	96	12	4.8	3.2	2.4	0	0.8	680	4	250 262 316	100		0059749979252
 Selection Spaghetti	365	11.8	74.1	1.8	2.4	2.4	0.6	0	1		85		0059749893176
-Selection Tortilla Chips Round	520	6	60	30	2	6	2	210	3		50		0059749986762
+Selection Tortilla Chips Round	520	6	60	30	2	6	2	210	3		50		0059749986762	chip:1.8
 La Butcher's Selection Stampede Hotdog	278	13.3	3.3	23.3			3.9	1040	4	250 261 316	90		0829810931911
-Selection 10 Inch Original Flour Tortillas	230	7	50.7	5	1	2	1	376	4	1100 282 297 412 450 471 501 510	75		0059749897648
-Selection Cheddar Cheese Mild Marble	300	30	3.3	20	4.7	0	11.7	800	4	160b	30		0059749942751
+Selection 10 Inch Original Flour Tortillas	230	7	50.7	5	1	2	1	376	4	1100 282 297 412 450 471 501 510	75		0059749897648	tortilla:75
+Selection Cheddar Cheese Mild Marble	300	30	3.3	20	4.7	0	11.7	800	4	160b	30		0059749942751	cube:10
 Selection Crispy rice	367	6.7	86.7	0	10	0	0	467	3		30		0059749982221
 Selection Diced Tomatoes	20	0.8	4.8	0	2.4	0	0	152		330			0059749893435
 Selection Eau de source gazeifiee	0	0	0	0	0	0	0		4	290	1000	1	0059749899277
-Selection Fat-Free Cheddar Style Slices	132	21.1	10.5	0	10.5	0	0	1368	4	160b 322 330 466	19		0059749978316
-Selection Mini Rice Snack Cheddar	467	6.7	73.3	13.3	6.7	0	2	1467	4	160b 160c 270 322 330 552	15		0059072053612
-Selection Monterey Jack	367	26.7	0	30	0	0	20	733	3		30		0059749961974
+Selection Fat-Free Cheddar Style Slices	132	21.1	10.5	0	10.5	0	0	1368	4	160b 322 330 466	19		0059749978316	slice:19
+Selection Mini Rice Snack Cheddar	467	6.7	73.3	13.3	6.7	0	2	1467	4	160b 160c 270 322 330 552	15		0059072053612	piece:1.5
+Selection Monterey Jack	367	26.7	0	30	0	0	20	733	3		30		0059749961974	cm cube:10
 Selection Penne	365	11.8	74.1	1.8	2.4	2.4	0.6		1		85		0059749893114
 Selection Taco mild sauce	33	1.3	7.8	0	6.7	0	0	433	4	202 330	15	1	0059072052103
-Maple Leaf Natural Selections Smoked Black Forest Ham	113	18.9	1.9	2.8	0	0	0.9	585	3		53		0063100108755
+Maple Leaf Natural Selections Smoked Black Forest Ham	113	18.9	1.9	2.8	0	0	0.9	585	3		53		0063100108755	slice:17.7
 Selection Large Flake Oats	400	17.5	67.5	7.5	0	10	1.2	0	1		40		0059749977852
 Selection Unsalted Dry Roasted Peanuts	580	24	22	50	4	8.6	8	0	1				0059749949095
-Green Giant Valley Selections Bean & Carrot medley	35	0.8	7.2	0	3.2	2.4	0	20			85		0190569141686
-Selection Hot Dog for toasting	267	8.9	51.1	3.3	4.4	2.2	0.4	333	-		45		0059749898478
+Green Giant Valley Selections Bean & Carrot medley	35	0.8	7.2	0	3.2	2.4	0	20			85		0190569141686	cup:127.4
+Selection Hot Dog for toasting	267	8.9	51.1	3.3	4.4	2.2	0.4	333	-		45		0059749898478	bun:45
 Selection Marinara	60	1.6	10.4	0.8	8	2.4	0	408000		330	125	1	0059749979351
 Selection Ripples all dressed	520	6	62	28	6	2	2	700	4	260 262 296 330 621			0059749878777
 Selection Sauce Soya	4	0.3	1	0	1	0.2	0	2880	4	150 211			0059749879804
 Selection Sliced Mushrooms	28	2.4	2.4	0.8	0	2.4	0	112	3	330	125	1	0059749899338
 Selection Sour Neon Worms	350	5	85	0	60	0	0	0	4	102 110 129 133 171 296 330 334 422 428			0059749970396
-Specially Selected Stone Oven Baked Artisan Flatbread	320	8	52	8	16	8	4	2320	4	471	50		4099100026078
+Specially Selected Stone Oven Baked Artisan Flatbread	320	8	52	8	16	8	4	2320	4	471	50		4099100026078	flatbread:200
 Selection Creme a fouetter	333	2	0	33.3	0		20	33	4	407 410 433 460 466	15	1	0059749936460
 Selection Crème glacée slelection à la vanille	80	1.6	14.9	1.6	10.1	0	1.1	192	4	407 412 433 460 466			0059749947473
 Selection Crème à cuisson 35%	333	2	0	33	0		23	13	4	407 410 412 466	15	1	0059749936477
 Selection Tacos de rue	333	10	55	7.5	1.7	1.7	1.7	533	-				0059749980401
-Maple Leaf Natural Selections Hickory Smoked Chicken Breast	103	20.7	0	1.7	0	0	0.2	793	-		58		0063100208752
+Maple Leaf Natural Selections Hickory Smoked Chicken Breast	103	20.7	0	1.7	0	0	0.2	793	-		58		0063100208752	slice:11.6
 Selection Diced Tomatoes With Herbs 796ml	24	0.8	4.8	0	3.2	0.8	0	192	-		125	1	0059749893442
 Selection Hamburger	267	11.1	48.9	4.4	4.4	2.2	1.1	511	-		45		0059749898461
 Sardo Premium Select Olive Bruschetta	300	1	5	30	0		2.5	1450		202 211 270			0055823031359
@@ -184,60 +184,60 @@ Selection Flaked Light Tuna	129	21.2	2.4	3.5	1.2	0	0.6	400	-		85		0059749905336
 Selection Fruit punch liquid water enhancer	0	0	0	0	0		0	0	-		4	1	0059749939898
 Selection Homestyle Apple Sauce sweetened	80	0.2	20.8	0	18.4		0	0	-				0059749978132
 Selection Jus d'orange extra pulpe	44	0.4	10.4	0	8.4		0		-				0059749965262
-Selection Macaroni en coude	365	12.9	76.5	1.8	3.5	2.4	0.5	0	-		85		0059749893169
+Selection Macaroni en coude	365	12.9	76.5	1.8	3.5	2.4	0.5	0	-		85		0059749893169	package:934.1
 Selection Mango Nectar	52	0	13.2	0	12.4		0	10	-				0059749969871
-Selection Natural Strawberry Sparkling Spring Water	0	0	0	0	0	0	0	4	1		375	1	0059749970006
-Selection Pineapple Sparkling Water	0	0	0	0					1		355	1	0059749995986
+Selection Natural Strawberry Sparkling Spring Water	0	0	0	0	0	0	0	4	1		375	1	0059749970006	h cups:375
+Selection Pineapple Sparkling Water	0	0	0	0					1		355	1	0059749995986	can:355
 Selection Popcorn	520	8	60	28	0		14	400	-				0059749880930
 Selection Ripples ondulées nature	560	6	56	34	0		3	480	-				0059749965446
-Selection Roasted Garlic	40	1.6	6.4	0.8	4	1.6	0	256	-		125	1	0059749979337
+Selection Roasted Garlic	40	1.6	6.4	0.8	4	1.6	0	256	-		125	1	0059749979337	cup:250
 Selection Sesame Oil	800	0	0	90			15		2		10	1	0059749961677
 Selection Sirop pour sundae (caramel)	400	0	96.7	0	53.3		0	283	-				0059749906005
-Selection Sliced Black Olives	167	1.3	6.7	13.3	0	0	2.7	633	-		15		0059749897914
+Selection Sliced Black Olives	167	1.3	6.7	13.3	0	0	2.7	633	-		15		0059749897914	tbsp:7.5
 Selection Sour Cream	167	3.3	6.7	13.3	6.7	0	8.3	83	-		30	1	0059749903950
 Selection Tartinade de fraise	200	0	46.7	0	33.3		0	0	-				0059749904285
 Selection Teriyaki	40	0.1	10	0	9	0	0	210	-				0059749954013
-Selection Toasted Wheat Crackers	467	13.3	66.7	16.7	6.7	5	1.3	767	-		20		0059749876186
+Selection Toasted Wheat Crackers	467	13.3	66.7	16.7	6.7	5	1.3	767	-		20		0059749876186	craquelin:5
 Selection White kidney beans	72	5.6	14.4	0.4	0	4	0	84	-		125	1	0059749929974
 Selection diet COLA	0	0	0	0	0		0		-				0059749882583
 Selection Apple Cider Vinegar	0	0	0	0					2		15	1	0059749888387
 Selection Bacon - fumé naturellement	380	12	2	36	0		14	296		250 316			0059749943482
-Selection Legume style Thai	35	2.4	8.2	0	3.5	2.4	0	18	-		85		0059749994347
+Selection Legume style Thai	35	2.4	8.2	0	3.5	2.4	0	18	-		85		0059749994347	cup:113.3
 Selection Mélange de Six Haricots	96	5.6	16.8	0.8	0	5.6	0.2	92	-		125	1	0059749930017
 Selection 10% Milkfat Coffee Cream	133	2.7	6.7	10	6.7		6.7	67	-		15	1	0059749936453
-Selection Cereal Bars Strawberry	342	2.6	65.8	6.6	28.9	5.3	0.5	250	-		38		0059749979665
+Selection Cereal Bars Strawberry	342	2.6	65.8	6.6	28.9	5.3	0.5	250	-		38		0059749979665	bar:38
 Selection Concentrated vegetable bouillon	150	2	30	0	10	0	0	7600	-		10	1	0059749983495
 Selection Eau gazéifiée	0	0	0	0	0	0	0	0	-				0059749984560
 Selection Pastry Shells Vol-au-vent	593	7.4	46.3	42.6	1.9		20.4	389	-				0059749917971
 Selection Relish sucrée	15	0	3	0	3	0	0	95	-				0059749893541
 Selection Riz blanc	356	8.9	77.8	0	0		0	0	-				0059749902403
 Selection Sauce 4 Fromages	64	1.6	6.4	3.6	4	1.6	0.8	448	-		125	1	0059749979320
-Selection Sesame Seed Bagels	282	9.4	51.8	5.3	2.4	3.5	0.6	494	-		85		0059749905121
+Selection Sesame Seed Bagels	282	9.4	51.8	5.3	2.4	3.5	0.6	494	-		85		0059749905121	bagel:85
 Selection Sirop aromatisé chocolat	110	1	26	0.3	24	1	0.2		-				0059749881982
 Selection Strawberry Blackberry	50	0	12	0	10		0	0	-				0059749904346
 Selection Unsweetened Shredded Desiccated Coconut	667	6.7	26.7	60	0		60	67	-				0059749976428
-Selection Powdered Donuts	375	5.4	50	16.1	25	1.8	4.5	500	-		56		0059749983389
+Selection Powdered Donuts	375	5.4	50	16.1	25	1.8	4.5	500	-		56		0059749983389	mini donut:14
 Chef Select Gnocchi Klassik	146	3.6	31	0.3	0.5	2.2	0.1	360	4	270 330	200		4056489705192
 Rostoy Selección Mélanges de fruits	53	0.3	12.8	0	12.8	1.7	0	4	4	330		1	8410261775098
 Specially Selected Pesto Mac n Cheese	391	14.1	64.1	8.7	7.6	4.3	2.7	935	4	331			4099100197679
 Signature Select Tomato Sauce	41	2.7	10.8	0	5.4	2.6	0	1	3	330	61		0021130492022
-Signature Select Sweetened Apple Cinnamon Rice Cakes	385	0	84.6	0	23.1	0	0.9	0	4	296	13		0021130298327
-Aldi Specially Selected All Butter Croissants	368	7	49.1	15.8	7	1.8	8.8	333	4	160b 300 412 415 471	57		4061463659019
-Specially Selected Naan Flatbread	310	9.5	50.8	7.1	4.8	1.6	1.6	802	4	1400 450	126		4099100072532
+Signature Select Sweetened Apple Cinnamon Rice Cakes	385	0	84.6	0	23.1	0	0.9	0	4	296	13		0021130298327	rice cake:13
+Aldi Specially Selected All Butter Croissants	368	7	49.1	15.8	7	1.8	8.8	333	4	160b 300 412 415 471	57		4061463659019	croissant:57
+Specially Selected Naan Flatbread	310	9.5	50.8	7.1	4.8	1.6	1.6	802	4	1400 450	126		4099100072532	naan:126
 Specially Selected Raw Honey	286	0	81	0	81	0	0	0	2		21		4099100135763
 Specially Selected Sea salt & lime	469	6.9	62.8	19.7	1.7	6.4	1.9	348	3	330			4088600473314
 Specially Selected Seeded Crackers	467	13.3	66.7	16.7	0	10	1.7	600	3		30		4061461753764
 7-Eleven Alkaline water - 7 Select	0	0	0	0	0	0	0	0	1				0052548627218
 Private Selection Italian Gnocchi With Potato	150	3.3	33.3	0	0	0.8	0	217	4	270 471	120		0011110849489
-Private Selection Multigrain Wide Pan Bread	291	8.9	57.8	1.4	5.8	6.1	0.2	8	4	282 481 517	45		0011110113979
+Private Selection Multigrain Wide Pan Bread	291	8.9	57.8	1.4	5.8	6.1	0.2	8	4	282 481 517	45		0011110113979	slice:45
 Specially Selected Blackberry Fruit Spread	200	0	40	0	40			0	4	330 415 440	20		4099100112887
-Lunch Mate Deli Selected Roast Beef	107	17.9	0	3.6			1.8	804	4	261	56		4099100078664
+Lunch Mate Deli Selected Roast Beef	107	17.9	0	3.6			1.8	804	4	261	56		4099100078664	slice:9.3
 Private Selection Avocado Oil	800	0	0	93.3			13.3	0			15	1	0011110129857
 Chef Select Chicken Nuggets Classic	205	15.9	16.4	8.2	1	0.9	0.8				100		4335619376946
-Specially Selected Brioche Rolls	300	10	52.5	6.2	10	2.5	1.2	425			40		4099100059274
-Specially Selected Margherita Pinsa Flatbread	207	8.6	25.9	7.8	1.7	1.7	3.9	534	4	330 415	116		4061463444554
-Specially Selected Mozzarella cherry tomato and arugula	212	8.3	32.6	5.3	2.3	1.5	2.3	576	4	300 330	132		4099100013276
-Specially Selected Naan Garlic Flatbread	310	10.4	51.2	7.2	4	2.4	2	776	4	101 1400 341 450 500	125		4099100072525
+Specially Selected Brioche Rolls	300	10	52.5	6.2	10	2.5	1.2	425			40		4099100059274	roll:40
+Specially Selected Margherita Pinsa Flatbread	207	8.6	25.9	7.8	1.7	1.7	3.9	534	4	330 415	116		4061463444554	flatbread:348.3
+Specially Selected Mozzarella cherry tomato and arugula	212	8.3	32.6	5.3	2.3	1.5	2.3	576	4	300 330	132		4099100013276	pizza:400
+Specially Selected Naan Garlic Flatbread	310	10.4	51.2	7.2	4	2.4	2	776	4	101 1400 341 450 500	125		4099100072525	naan:125
 Private Selection Parmesan Wedge Cheese	388	28.2	3.5	28.2	0	0	21.2	1129	3		28		0011110636782
 Specially Selected Maple Syrup	267	0	66.7	0	60	0	0	7	2		15	1	4099100262070
 Specially Selected Vanilla Super Premium Ice Cream	250	4.4	22.8	16.2	22.8	0.8	11	55	3		136		4099100045161
@@ -245,14 +245,14 @@ Member's Selection Sliced Almonds	571	21.4	21.4	50	3.6	14.3	3.6	0	1		28		0607766
 Member's Selection Organic Original Soy	38	2.9	3.3	1.7	2.5	0.4	0.2	35	-		240	1	0607766877886
 Specially Selected Sea Salt Root Vegetable Crisps	536	4.4	48.8	37.2	23.6	8.4	2.8		-		100		4069366127048
 Selex Yogurt Greco pesca	68	5.9	11	0	9.1		0	0	-		100		8003100006912
-Signature select oats and more with almonds	400	7.5	82.5	5	18.2	6.8	0	386	4	306	44		0021130281152
-Specially Selected Hawaiian Brioche Buns	320	8	56	7	12	2	3	400	-		50		4069365162620
+Signature select oats and more with almonds	400	7.5	82.5	5	18.2	6.8	0	386	4	306	44		0021130281152	cup:44
+Specially Selected Hawaiian Brioche Buns	320	8	56	7	12	2	3	400	-		50		4069365162620	bun:50
 Juver Selección arándanos	8	0.1	1.5	0.1	1.1		0	0	-				8410707004775
 Specially Selected Passata Rustica	26	1.6	4.4	0	4.4	1		118	-		100		4069365252093
 Häagen-Dazs Favorite Selection Festive Edition	258	4.4	27.1	14.7	26.8	0	10.1	100	4	322 440 500		1	3415581571110
 Barres tendres pépite de chocolat - Sélection	423	7.7	76.9	9.6	30.8	3.8	3.8		-		26		0059749979498
 chef sélect Lidl Pâte feuilletée	398	5.7	39.1	22.4	1.2	3.4	11.4	352	4	1510 160 920			4056489255000
-Specially Selected Pesto Rosso	319	3.2	7.3	30.2	6.5	2.7	4.8	256	3	270 300	47		4088600054520
+Specially Selected Pesto Rosso	319	3.2	7.3	30.2	6.5	2.7	4.8	256	3	270 300	47		4088600054520	jar:188
 Sondey Preferred Selection Belgian Sugar Waffles	469	6.1	53.8	25.1	22.3	1.8	12.7	300	4	160 322 330 420 471 481	55		20061166
 Chef Select Humus Clasic	221	8	9.3	15.1	0.7	7.7	2.1	380			100		20790264
 Aldi Specially Selected Sea salt & chardonny vinegar	484	7.2	51	27	3.8		2.5	960	4	262 330			4088600198392
@@ -266,93 +266,93 @@ Specially Selected Barrel Aged Feta	290	16	0.5	25	0	0	18	1			30		4061462525261
 Specially Selected Very berry granola	438	11.5	63	13.6	16.2	8.8	1.7	8	4		45		4088600518299
 Chef Select Mediterranean style vegetable frittata	130	9.2	10.2	5.6	2	1	2.4	176	4				4056489709268
 Hacendado Aceite de oliva virgen extra gran selección	822	0	0	91	0	0	13	0	2			1	8480000047069
-Specially Selected Bolognese Pasta Sauce	43	1.3	5.9	2.1	5.2	1.2	0.4	216	3	270	85		4088600054469
-Specially Selected Wagyu Burgers	335	22.9	1.1	26.6	0.1	0	10.2	113			108		4061459888935
-Signature Select Creamy Peanut Butter	562	21.9	25	46.9	12.5	6.2	9.4	375	4		32		0021130466641
+Specially Selected Bolognese Pasta Sauce	43	1.3	5.9	2.1	5.2	1.2	0.4	216	3	270	85		4088600054469	jar:340
+Specially Selected Wagyu Burgers	335	22.9	1.1	26.6	0.1	0	10.2	113			108		4061459888935	burger:108
+Signature Select Creamy Peanut Butter	562	21.9	25	46.9	12.5	6.2	9.4	375	4		32		0021130466641	tbsp:16
 Specially-Selected Caramelised Red Onion Chutney	208	1.1	50.2	0.1	49.7	1	0.1	576	3		15		4088600041582
 Select & Go Buddha Bowl Chèvre	156	4.7	9.6	10.4	1.9	2.4	1.9	196	3		310		4056489277071
 Chef Select Ready Rolled Puff Pastry	396	6.2	35	24	1.4	1.1	14	224	4	1510 330			4056489411505
-Safeway Select 78% Cacao Dark Chocolate	567	10	36.7	46.7	20	13.3	30	0	4		30		0021130016495
-Safeway Select 85% Cacao Dark Chocolate	567	10	33.3	50	13.3	16.7	30	0	4		30		0021130016631
+Safeway Select 78% Cacao Dark Chocolate	567	10	36.7	46.7	20	13.3	30	0	4		30		0021130016495	square:10
+Safeway Select 85% Cacao Dark Chocolate	567	10	33.3	50	13.3	16.7	30	0	4		30		0021130016631	square:10
 Aldi Specially Selected Extra Smooth Classic Houmous	302	6.2	6.7	26.3	0	6.7	3.1		3	202	100		4061462876080
-Chef Select Chicken Tikka Masala With Chickpea Pilau Rice	124	8.1	16.4	2.3	2.9	2.5	0.7	221	4	160c 330	350		4056489900641
-Private Selection Roasted Garlic Pasta Sauce	67	1.7	8.3	3.3	5	1.7	0.4	383	3	330	120		0011110151728
+Chef Select Chicken Tikka Masala With Chickpea Pilau Rice	124	8.1	16.4	2.3	2.9	2.5	0.7	221	4	160c 330	350		4056489900641	pack:350
+Private Selection Roasted Garlic Pasta Sauce	67	1.7	8.3	3.3	5	1.7	0.4	383	3	330	120		0011110151728	cup:240
 Private Selection Dark Rye Wide Pan Bread	244	11.1	44.4	2.2	2.2	4.4	0	733	1		45		0011110085184
 Private Selection Potato Bread	289	8.9	57.8	2.2	8.9	2.2		556	4	282 517	45		0011110085030
 Signature select White corn tortilla chips	500	7.1	64.3	25	0	7.1	3.6	321	3		28		0021130302642
 Specially Selected Italian Five Cheese Macaroni & Cheese	310	13.1	49.5	12.1	6.1	2	3.5	1091	4	160a 200 270 401 471	99		4061462590238
 Specially Selected Marinara Sauce	80	0.8	6.4	5.6	4	1.6	1.2	304	3		125		4061464272415
 Specially Selected Mild Spanish Chorizo Ring	418	21.3	4	34.9	4	0	12.2	1802	4	250 316 392	33		4088600398358
-Specially Selected Red Onion & Sweet Chili Jam Flatbread	254	9.2	41.5	6.3	2.8	1.4	1.4	423	4	330	142		4061461868550
-Specially Selected Vodka Sauce	104	1.6	6.4	8	4	1.6	2.8	304	4		125		4061464272514
+Specially Selected Red Onion & Sweet Chili Jam Flatbread	254	9.2	41.5	6.3	2.8	1.4	1.4	423	4	330	142		4061461868550	flatbread:284
+Specially Selected Vodka Sauce	104	1.6	6.4	8	4	1.6	2.8	304	4		125		4061464272514	cup:250
 Chef Select Relleno fajitas pollo/frango con pimientos y cebolla	60	8.1	5.7	0.9	3.6	2	0.3	0					4335619209916
-Emporium Selection Shredded gouda cheese	357	25	3.6	25	3.6	0	17.9	786	4	160b 235	28		4099100259131
+Emporium Selection Shredded gouda cheese	357	25	3.6	25	3.6	0	17.9	786	4	160b 235	28		4099100259131	cup:112
 Emporium Selection Tomato & Basil Feta Cheese	214	17.9	3.6	14.3	0	0	8.9	1321	-		28		4099100089882
 Emporium Selection fresh MOZZARELLA CHEESE	250	17.9	3.6	17.9	0		12.5	304	3				4099100119596
 Ocean Spray Cranberry Select 1 Litre	23	0	5.8	0	4.7		0	8					0031200453334
 Private Selection Spaghetti	375	12.5	73.2	0.9	3.6	3.4	0	0	1				0011110090041
 Private Selection Roasted garlic hummus	233	6.7	20	15	3.3	3.3		500		330	30		0041573580001
-Private Selection 85% Cacao Dark Chocolate Swiss Bar	567	10	33.3	50	13.3	16.7	30	0	4		30		0041260384523
+Private Selection 85% Cacao Dark Chocolate Swiss Bar	567	10	33.3	50	13.3	16.7	30	0	4		30		0041260384523	square:10
 Emporium Selection Cheese Fries Halloumi-Style Cheese Sticks	321	25	7.1	25	3.6	0	12.5	446	3				4099100225648
 Signature select rice pockets oven toasted rice cereal	366	7.3	85.4	0	7.3	2.4	0	707	3		41		0021130285860
 Specially Selected Spaghetti alla Puttanesca	145	4.5	23.6	3.2	1.8	1.8	0.5	473	3		454		4061463480071
 Aldi Specially Selected Deli Style Ham	148	25.2	0.4	5	0.4	0	1.7	50000	-		100		4061459618969
-Alexia Yukon Select Fries	141	2.4	24.7	3.5	1.2	2.4	0	235	3	330	85		0834183001024
+Alexia Yukon Select Fries	141	2.4	24.7	3.5	1.2	2.4	0	235	3	330	85		0834183001024	fry:3.5
 Carr's Table Water Cracker Selection Multipack 3 Original, 2 Pepper, 1	50	1	10	1	0		0	400	3				0059290926170
-Lucini Italia Premium Select Extra Virgin Olive Oil	867	0	0	93.3	0		13.3	0	2		15	1	0648505015008
+Lucini Italia Premium Select Extra Virgin Olive Oil	867	0	0	93.3	0		13.3	0	2		15	1	0648505015008	tbsp:15
 Private Selection Swiss Sliced Cheese	409	27.3	0	31.8	0	0	18.2	227	-				0011110095176
 Selection Orange Burst	40	0	10	0	8.4	0	0	6	1		250	1	0059749998130
 Seven Select Organic Cold Pressed Juice	36	1.4	7.7	0	2.7	1.7	0	34	1		414	1	0052548613136
-Seven Select Rebuild High Protein Shake Vanilla	48	8.5	1	1.1	0.2	0.5	0.2	65	4	340 407 452 466 955	414	1	0052548587314
-Snack Selects Sharp Yellow Cheddar Cheese, Cherry Juice-Infused Dried Cranberries &	429	16.7	23.8	28.6	16.7	2.4	11.9	452	4	160b 460	42		4099100072587
+Seven Select Rebuild High Protein Shake Vanilla	48	8.5	1	1.1	0.2	0.5	0.2	65	4	340 407 452 466 955	414	1	0052548587314	bottle:414
+Snack Selects Sharp Yellow Cheddar Cheese, Cherry Juice-Infused Dried Cranberries &	429	16.7	23.8	28.6	16.7	2.4	11.9	452	4	160b 460	42		4099100072587	pack:42
 Specially Selected Ciabatta Sandwich Rolls	247	9.4	50.6	1.2	1.2	3.5	0	482	4	282 300 472e 516	85		4099100218985
 Specially Selected Feta, Garlic & Herb Hummus Crisps	393	7.1	60.7	14.3	3.6	3.6	0	1143	4	270 330			4099100051421
 Specially Selected Spring Assortment Macarons	455	9.1	57.6	21.2	54.5		7.6	61	4	120 160a 322 330 331 440 471 475			4099100229424
-StarKist Selects Chunk White Albacore Tuna in Water	115	26.5	0	0.4				58	1		113		08068006
-StarKist Selects Solid White Albacore Tuna in Water	115	26.5	0	0.9				319	3		113		08068103
+StarKist Selects Chunk White Albacore Tuna in Water	115	26.5	0	0.4				58	1		113		08068006	can:113
+StarKist Selects Solid White Albacore Tuna in Water	115	26.5	0	0.9				319	3		113		08068103	can:113
 Alexia Organic Yukon Select Fries With A Touch Of Sea Salt	143	2.4	21.4	4.8	0	3.6	0	242	3	330	84		0834183007026
 Boni Selection MAGERE ÉCRÉMÉ lait	35	3.5	4.9	0.1	4.9	0	0.1	50			200	1	5400141847758
-Taitau Exclusive selection chocolate, extra dark	600	10	15	50	10	15	30	0	4	322	20		4779021230913
+Taitau Exclusive selection chocolate, extra dark	600	10	15	50	10	15	30	0	4	322	20		4779021230913	piece:6.7
 Bumble Bee Premium select chub mackerel	143	14.3	1.8	8.9	0	1.8	3.6	393	3		56		0086600752792
-Rice Select Pearl Couscous With Turmeric	357	12.5	71.4	0.9		5.4	0	0	1		56		0074401714231
-Signature select quick oats whole grain oat cereal	375	12.5	67.5	6.2	0	10	1.2	0			40		0021130281114
+Rice Select Pearl Couscous With Turmeric	357	12.5	71.4	0.9		5.4	0	0	1		56		0074401714231	cup:168.2
+Signature select quick oats whole grain oat cereal	375	12.5	67.5	6.2	0	10	1.2	0			40		0021130281114	cup:80
 Sweet! Snack selects	405	14.3	35.7	23.8	28.6		14.3	298	4	322 460	42		4099100223330
 Chef Select Surinaamse Ei salade	229	8.2	5.1	19.3	3.7	1.2		547	-		30		4335619346116
 Selection Carrefour Jamón cocido	103	20	1.1	2				747	-		20		8431876359589
-Specially Selected 4 Seeded Protein Rolls	277	17.5	30.3	8.2	3.4	5.7	1.1	362	-		81		4069366298366
-Specially Selected Premium Chocolate Chunks Semi-Sweet 60% Cacao	500	7.1	57.1	32.1	35.7	14.3	17.9	36	4	322	14		4061462960178
+Specially Selected 4 Seeded Protein Rolls	277	17.5	30.3	8.2	3.4	5.7	1.1	362	-		81		4069366298366	roll:81
+Specially Selected Premium Chocolate Chunks Semi-Sweet 60% Cacao	500	7.1	57.1	32.1	35.7	14.3	17.9	36	4	322	14		4061462960178	tbsp:14
 Specially Selected Tomato & Basil Risotto	438	7.2	74.1	12.1	2.5	1.5	2	10	4		80		4061462460630
 Chef Select Empanadas De Hortalizas Con Queso	222	6.5	30.5	7.3	5.3	4	2.7	566	-		80		4335619107199
 Member's Selection Organic Trail Mix	531	12.5	43.8	37.5	31.2	6.2	3.1	0			32		0607766901116
-Signature select raisins bran crunchy	364	7.3	83.6	1.9	35.2	11.1	0	339	4	306 422	54		0021130280018
+Signature select raisins bran crunchy	364	7.3	83.6	1.9	35.2	11.1	0	339	4	306 422	54		0021130280018	cup:54
 Select cashews, almonds, & pecans	607	17.9	25	53.6	3.6	7.1	5.4	161	3		28		0029000020795
 Chef Select Tonijn salade	249	12.3	7.7	19	3.8	1.2	1.7	1200	-				4335619346451
-Specially selected Fig & black sesame	400	13.3	73.3	10	33.3	6.7		1200	-		15		4099100121063
+Specially selected Fig & black sesame	400	13.3	73.3	10	33.3	6.7		1200	-		15		4099100121063	crisp:5
 Specially Selected British Wagyu Smash Burgers	258	17	3.3	19.7	0.3	0	7.7	2	-				4069365710234
 Chef Select Polpettine di carne bovina	235	14	7	17			7	395	-		20		4335619146020
 boni SELECTION BREAKFAST CHOCOLATE puur noir	519	6.2	46.9	32.5	43.8	10	19.4	25	-		16		5400141516449
 Specially Selected Hand Cooked Lightly Salted Potato Crisps	504	7.9	53	28	0.5	4.2	2.6	148	3				4088600206400
-Specially Selected Tomato & Grilled Peppers Stir Through Sauce	159	1.3	10	12.3	5.6	1.5	1.4	346	4		95		4061459285291
-Specially Selectes Sourdough Breaded Wild Garlic Butter Kiev	221	18.9	9.3	11.9	0.4	0.5	3.4	600	4	160c 415 503	175		4088600333915
+Specially Selected Tomato & Grilled Peppers Stir Through Sauce	159	1.3	10	12.3	5.6	1.5	1.4	346	4		95		4061459285291	half jar:95
+Specially Selectes Sourdough Breaded Wild Garlic Butter Kiev	221	18.9	9.3	11.9	0.4	0.5	3.4	600	4	160c 415 503	175		4088600333915	kiev:175
 Specially Selected Basil and Oregano Passata Rustica	34	1.5	6.6	0	4.6	0.8	0	204	3	330			4088600551739
 Chef Select 4 Vegetable Burgers Spicy Bean	213	4.6	27.7	8.4	2.7	3.2	0.7	97	4	330 392	113		4335619045200
 Marks & Spencer Serrano Chilli, Garlic & Lime Nut Selection	629	21.5	10.6	53.7	4.1	8.7	6	280	3	307			29283170
 Chef Select Spanish Potato & Bacon Tortilla	166	5.6	13.7	9.5			1.8		-		100		4335619265615
-Specially Selected Aldi Cumberland Sausages	170	8.4	1.4	14.5	0.3	0.5	5.1	281	-		112		4088600054568
+Specially Selected Aldi Cumberland Sausages	170	8.4	1.4	14.5	0.3	0.5	5.1	281	-		112		4088600054568	sausage:112
 Selection Pâte faite de tomates, fines herbes et épices	20	1	5	0	3	1	0	20	1	330	30	1	0059749875936
 Metro Selection Pesto Garlic Tortillas	307	9.3	52	6.7	1.3		1.3	508	4	102 1100 133 282 297 412 450 471 510	75		0059749897679
 Green Giant Valley Selections Whole Green Beans	41	1.2	7.1	0	2.4	2.4	0	0	1		85		0190569141655
 Selection Crème de brocoli	72	1.6	12	1.6	2.4	1	0.4	512	4	464 621	125	1	0059749918039
 Selection Light Grated Parmesan	60	7	2	2.5	0	1	1.5	203	4	200 460	15		0059749884853
 Selection Reduced Salt Condensed Tomato Soup	64	1.6	12	0.8	7.2	0.8	0	376	4	330	125	1	0059749918015
-Selection Ripples Classic	540	4	54	36	0	4	3	460	3		50		0059749878753
-Selection Salsa	42	1.7	8.3	0	5	1.7	0	667	4	160c 330	60	1	0059749883184
+Selection Ripples Classic	540	4	54	36	0	4	3	460	3		50		0059749878753	chip:1.8
+Selection Salsa	42	1.7	8.3	0	5	1.7	0	667	4	160c 330	60	1	0059749883184	de tasse:240
 Sélection Poulet et gombos	48	2.4	8.8	0.4	0.8	1	0.2	544	4	330 621	125	1	0059749918022
 7-Select Cherry Sours	375	0	92.5	0	70	0	0	0	4	270 296 297 325 330 414 903 905 905a	40		0052548569150
-Green Giant Valley Selections Broccoli	24	2.4	4.7	0	1.2	2.4	0.1	24	1		85		0190569141730
+Green Giant Valley Selections Broccoli	24	2.4	4.7	0	1.2	2.4	0.1	24	1		85		0190569141730	cup:113.3
 Selection Distilled Water	0	0	0	0	0		0	0	1			1	0059749959513
 Selection Phyllo Pastry Dough Sheets	280	8	52	2	4	0	0	160	4	202	23		0059749896290
-Selection Sliced Pepperoni	236	16.4	5.5	16.4	0	1.8	5.5	927	4	250 262 316 392 621	55		0059749936422
+Selection Sliced Pepperoni	236	16.4	5.5	16.4	0	1.8	5.5	927	4	250 262 316 392 621	55		0059749936422	slice:3.1
 Selection Vinaigrette francaise	333	0.3	10	33.3	10	0	1.7	700	4	171 202 330 385 400 415	30	1	0059749901987
 7 Select Black Cherry Soda	51	0	12.7	0	12.2	0	0	5	4	129 150a 212 330	591	1	0052548564759
 7 Select Blue Raspberry Soda	49	0	12.5	0	12.2	0	0	4	4	133 212 330	591	1	0052548564766
@@ -364,25 +364,25 @@ Selection Vinaigrette francaise	333	0.3	10	33.3	10	0	1.7	700	4	171 202 330 385 4
 7 Select Mango Citrus Sparkling Soda	39	0	9.9	0	9.6	0	0	8	4	102 110 211 330 414 445	355	1	0421401014685
 7 Select Passionfruit Guava Sparkling Soda	37	0	8.7	0	8.5	0	0	8	4	129 202 211 330 414 445	355	1	0421401019963
 7 Select Pineapple Coconut Sparkling Soda	37	0	8.7	0	8.5	0	0	8	4	102 110 202 211 296 414 445	355	1	0421401019987
-7-SELECT Bake Shoppe Chocolate Fudge Brownie	425	2.7	60.2	20.4	40.7	1.8	4.4	204	4	150c 202 300 306 322 330 435 471 500 541	113		0421401019802
-7-Select Cheesy Jalapeño Flavour Tortilla Chips	520	6.7	61.3	26.7	2.7	5.3	2.7	987	4	102 110 160b 270 330 621 627 631	75		0621401030788
+7-SELECT Bake Shoppe Chocolate Fudge Brownie	425	2.7	60.2	20.4	40.7	1.8	4.4	204	4	150c 202 300 306 322 330 435 471 500 541	113		0421401019802	brownie:113
+7-Select Cheesy Jalapeño Flavour Tortilla Chips	520	6.7	61.3	26.7	2.7	5.3	2.7	987	4	102 110 160b 270 330 621 627 631	75		0621401030788	package:75
 7-Select Chicken Burrito	246	16.2	25.4	9.9	0.7	2.1	3.2	430	4	160b 202 223 235 282 297 330 341 460 471 521 541	142		0421401023663
-7-Select Chocolate Ice Cream Waffle Sandwich with Caramel Filling	250	2.9	33.6	11.4	20	1.4	5.7	150	4	202 322 401 407 410 412 452 460 466 471 500	140	1	0421401017310
+7-Select Chocolate Ice Cream Waffle Sandwich with Caramel Filling	250	2.9	33.6	11.4	20	1.4	5.7	150	4	202 322 401 407 410 412 452 460 466 471 500	140	1	0421401017310	sandwich:140
 7-Select Grape Zero Sugar Electrolyte Beverage	0	0	0	0	0	0	0	48	4	330 331 414 445 950 955	375	1	0421401024530
-7-Select Nacho Cheese Flavour Tortilla Chips	453	5.7	66	19.8	2.8	7.5	1.4	396	4	270 330 471 621 627 631	106		0621401028693
+7-Select Nacho Cheese Flavour Tortilla Chips	453	5.7	66	19.8	2.8	7.5	1.4	396	4	270 330 471 621 627 631	106		0621401028693	package:106
 7-Select Orange Mango Zero Sugar Electrolyte Beverage	0	0	0	0	0	0	0	48	4	110 330 331 414 950 955	375	1	0421401024578
 7-Select Pomegranate Acai Electrolyte Beverage	16	0	4.3	0	4.3	0	0	48	4	330 331	375	1	0421401024554
-7-Select Vanilla Ice Cream Waffle Sandwich with Caramel Filling	250	2.9	33.6	11.4	20	0.7	5	143	4	202 322 401 407 410 412 452 460 466 471 500	140	1	0421401017341
-7-Select Zesty Taco Flavour Tortilla Chips	520	8	64	25.3	2.7	4	2	667	4	260 262 270 330 621	75		0621401028679
-Avril Naturellement Sélectionnée Sauce pour pâtes Puttanesca biologique	56	1.6	5.6	3.2	5.6	1.6	0.4	600	3		125	1	0083747003855
+7-Select Vanilla Ice Cream Waffle Sandwich with Caramel Filling	250	2.9	33.6	11.4	20	0.7	5	143	4	202 322 401 407 410 412 452 460 466 471 500	140	1	0421401017341	sandwich:140
+7-Select Zesty Taco Flavour Tortilla Chips	520	8	64	25.3	2.7	4	2	667	4	260 262 270 330 621	75		0621401028679	package:75
+Avril Naturellement Sélectionnée Sauce pour pâtes Puttanesca biologique	56	1.6	5.6	3.2	5.6	1.6	0.4	600	3		125	1	0083747003855	cup:250
 Bergeron Cheese Selection	367	26.7	3.3	30	0	0	20	633	4	160b	30		0062036708008
-Chef Select 6 Veggie Sausages	213	6	19.1	11.1	2.2	6.9	1.1	1031	3		45		4056489354079
+Chef Select 6 Veggie Sausages	213	6	19.1	11.1	2.2	6.9	1.1	1031	3		45		4056489354079	sausage:45
 PEScience Amazing Cake Pop Select Protein	381	76.2	6.3	3.2	3.2	0	3.2	794	4	412 950 955	16		0040232288968
 Selection Cannes carrots	16	0.8	4	0	2.4	1.3	0	64	3			1	0059749887465
 Selection Cream of Celery Condensed Soup	80	0.8	9.6	3.6	1.6	0.8	0.8	640	4	171 621	125	1	0059749886055
 Selection Cream of Chicken Condensed Soup	64	1.6	8	3.2	0	0	0.4	696	4	171 621	125	1	0059749886062
-Selection Crispy Calamari	220	8	20	13	1	1	2	260	4	330 412 415 500	96		0059749946582
-Selection Croissant	400	8	46	22	4	2	10	380	4	102 1100 129 282	50		0059749939096
+Selection Crispy Calamari	220	8	20	13	1	1	2	260	4	330 412 415 500	96		0059749946582	piece:16
+Selection Croissant	400	8	46	22	4	2	10	380	4	102 1100 129 282	50		0059749939096	croissant:50
 Selection Jus explosion ananas	44	0	10.8	0	10	0	0	10	4		250	1	0059749952958
 Selection Mini Cornets	417	8.3	83.3	0	0	0	0	0	4	322	1		0059749898393
 Selection Original Mac & Cheddar	365	12.9	69.4	2.9	10.6	2.4	1.2	600	4	102 110 270 330 392	85		0059749884730
@@ -394,11 +394,11 @@ Tasty Selections Blueberry muffin	300	4	46	10	24	2	1	120	4	282 322 330 481	50		0
 Selection Cinnamon Squares	425	7.5	77.5	10	32.5	7.5	1	675	4	160b 339	40		0059749968355
 Selection Quart de livre de boeuf burger	204	15.9	1.8	14.2		0.9	5.3	398	4	452	113		0059749895699
 Selection Pretzel Twists	200	5	41	1.5	1	1	0.3	752	4	503 524	52		74914760
-Selection Cranberry, White Chocolate & Raspberry Cheey Bars	385	3.8	76.9	7.7	30.8	3.8	1.5	231	4	322 330 412 422	26		0059749950664
+Selection Cranberry, White Chocolate & Raspberry Cheey Bars	385	3.8	76.9	7.7	30.8	3.8	1.5	231	4	322 330 412 422	26		0059749950664	barre:26
 Selection Croustilles	187	2	18.7	11.3	0		1	160					0059749878647
-7-Select Chocolate & Vanilla Frozen Dessert Cone	133	1.1	18.9	6.1	12.2	1.7	5	28	4	322 340 407 410 412 440 442 471	180	1	0058779143657
+7-Select Chocolate & Vanilla Frozen Dessert Cone	133	1.1	18.9	6.1	12.2	1.7	5	28	4	322 340 407 410 412 440 442 471	180	1	0058779143657	cone:180
 Avril Sélectionné Pure quick rolled oats	380	12.5	67.5	7.5	0		0	2					0083747001172
-Chef Select NAKED BURRITO with smoky BBQ chicken	113	9.1	14.3	1.6	3.4	2.6	1.2	319	4		309		4056489900658
+Chef Select NAKED BURRITO with smoky BBQ chicken	113	9.1	14.3	1.6	3.4	2.6	1.2	319	4		309		4056489900658	container:309
 Green Giant Valley Selections Savoury Garlic Pasta with vegetables	86	3.2	16.2	1.4	2.8	1.6	0.2	312	4		500		0190569141761
 Selection Champignons morceaux et pieds	20	1.6	3.2	0	0		0	120		330		1	0059749899345
 Selection Crème sure 1%	0	0	0	0	0	0	0	0	4	414 466	30	1	0059749903936
@@ -407,12 +407,12 @@ Selection Dattes sèche	325	2.5	85	0	67.5	10	0	25					0059749885171
 Selection Fraise soda	51	0	13.9	0	13.9		0		4	110 211 330 338			0059749882590
 Selection Lasagna with Meat Sauce	134	4.6	17.7	4.9	1.8		1.6	307			300		0059749892278
 Selection Lentilles	72	5.6	13.6	0	0	3.2	0	56	3	330	250		0059749929998
-Selection Margherita	218	9.5	30	7.2	4.4	2.3	2.1	254	4	1104 330 460	390		0059749919333
+Selection Margherita	218	9.5	30	7.2	4.4	2.3	2.1	254	4	1104 330 460	390		0059749919333	pizza:390
 Selection Moitiés de pêches	56	0	13.6	0	10.4		0	0		330			0059749888189
 Specially Selected 4 Scottish Raspberry Lollies	87	0.4	20.4	0.2	20.3	0.8	0.1	20	3			1	4088600109589
 Specially Selected Tomato and pancetta pasta sauce	77	4	6.2	3.7	5.6	1.4	1.2		3	250 252 270 301	100		4088600054452
 Sélection Intermarché Gummy Worms Selection	350	2.5	87.5	0	50		0		4	102 110 129 133 296 330 422 428 903			0059749970426
-Selection Baguel tout garni	282	9.4	51.8	4.7	2.4	3.5	0.5	376	3	200 260 282	85		0059749950893
+Selection Baguel tout garni	282	9.4	51.8	4.7	2.4	3.5	0.5	376	3	200 260 282	85		0059749950893	bagel:85
 Selection Crushed Tomatoes	40	1.6	9.6	0	5.6	2.4	0	160		330	125	1	0059749893428
 Selection Mild Marble Cheddar	395	23.7	2.6	34.2	0	0	21.1	684	-				0059749951227
 Selection Pizza Sauce	50	1.7	10	0.7	6.7	1.7	0	333		330	60	1	0059749873093
@@ -422,14 +422,14 @@ Selection Swiss Suisse	367	26.7	0	30	0	0	20	233	3				0059749943901
 Selection Whole white potatoes	42	1.2	9	0	0		0	168				1	0059749887700
 Selection Wieners	110	4	2	10	0		3.5	400	4	250 262 316 326			0059749897488
 Ben's Original Natural Select Spanish Style Rice	356	6.7	75.6	2.2	2.2	0	0.7	689	4	100 160c			0058496459826
-Selection Mélange Fromage Râpés	333	26.7	0	23.3	0			667	4	1104 235 460	30		0059749949347
+Selection Mélange Fromage Râpés	333	26.7	0	23.3	0			667	4	1104 235 460	30		0059749949347	cup:120
 Selection Ripples hot bbq	520	6	62	26	2	4	0	720					0059749979153
 Specially Selected Orange Blossom Honey	307	0.4	76.4	0	76.4	0	0	12	2				4088600490250
 Aldi SPECIALLY SELECTED HAND STRETCHED 2 Smoked Garlic	311	7.8	48.6	8.9	1	4.6	1	8	4	202 282 330 341 450 466 471 500			4061461510527
-Selection Spicy Dill Pickle Chips	520	4	56	32	0	4	3	640	4	262 330	50		0059749997799
+Selection Spicy Dill Pickle Chips	520	4	56	32	0	4	3	640	4	262 330	50		0059749997799	chip:1.8
 Bens Original Natural Select Rice with Natural Flavours of Chicken & Herb	356	8.9	75.6	1.1	0	0	0.7	711	4				0058496459765
-Null Une selection de chocolats noir	516	3.2	54.8	29	48.4	3.2	16.1	0			31		0074540891435
-Oreo Selena Gomez	483	3.4	69	24.1	41.4	3.4	8.6	207	4	322 500	29		0066721029621
+Null Une selection de chocolats noir	516	3.2	54.8	29	48.4	3.2	16.1	0			31		0074540891435	piece:15.5
+Oreo Selena Gomez	483	3.4	69	24.1	41.4	3.4	8.6	207	4	322 500	29		0066721029621	cookie:14.5
 Selection Balsamic Vinegar Of Modena	75	0.5	15	0	0		0	0					0059749888417
 Selection Basmati rice	356	6.7	80	2.2	0		0	0	-				0059749902441
 Selection Biscuits cremeux a l'erable	481	3.7	77.8	18.5	40.7	0	9.3	259	4	322 500			0059749986694
@@ -437,7 +437,7 @@ Selection Bouillon de poulet	200	3	40	0	10	0	0	6200	4	415 621 627 631	10	1	00597
 Selection CHICKEN instant broth	273	1.8	54.5	0	0		0	16000	4	100 627 631			0059749879941
 Selection Canola Oil Hule	800	0	0	90			60				10	1	0059749888752
 Selection Cavatappi Pasta / Pâtes	365	11.8	74.1	1.8	2.4	2.4	0.6	0			85		0059749893145
-Selection Cheddar Cheese Slices	421	26.3	0	31.6	0	0	21.1	711	4	160b	38		0059749951258
+Selection Cheddar Cheese Slices	421	26.3	0	31.6	0	0	21.1	711	4	160b	38		0059749951258	slice:19
 Selection Croquettes	217	11.7	20	10	0		1.7	317	4	100 412			0059749968553
 Selection Cut green beans	41	2.4	9.4	0	2.4	3.5	0	0	1				0059749973274
 Selection Dark Red Kidney Beans	90	7	18	0.5	1		0	115	3				0059749929981
@@ -446,7 +446,7 @@ Selection English Muffins	246	10.5	45.6	1.8	1.8	1.8	0.7	211	4	1100 1101 175 200 
 Selection Evaporated Milk	133	6.7	13.3	6.7	6.7	0	3.3	100	4	407	15	1	0059749948111
 Selection Gaufres	286	5.7	42.9	10	5.7	1.4	1.4	200	4	322	70		0059749904704
 Selection Half & Half Coffee Creme	133	3.3	6.7	10	6.7	0	6.7	100	4	331 407 410	15	1	0059749993265
-Selection Jambon Cuit	109	16.4	5.5	1.8	0	0	0.7	655	4	250 262 326	55		0059749968928
+Selection Jambon Cuit	109	16.4	5.5	1.8	0	0	0.7	655	4	250 262 326	55		0059749968928	slice:13.8
 Selection Ketchup	133	1.3	33.3	0	26.7		0	933					0059749898782
 Selection Ketchup Flavoured Potato Chips	520	4	62	32	8		3	600	4	260 262 296 330 552 621 631			0059749878715
 Selection Light Cream Cheese Product	200	10	6.7	13.3	3.3		8.3	467	4	202 270 410 412 415			0059749954174
@@ -455,68 +455,68 @@ Selection Melange montagnard	460	16	60	18	34	5.5	3	20	4	129 1400 322 330 415			0
 Selection Mélange pour bouillon instantané poulet	273	1.8	54.5	0	18.2		0	9273	4	631			0059749879958
 Selection Noix de grenoble hachées	700	16.7	13.3	66.7	3.3		6.7	0	1				0059749903448
 Selection Pain à sandwich blanc	241	7.4	46.3	2.8	3.7	1.9	0.6	352	4	282 322 472d 481	54		0059749916332
-Selection Pâte feuilletée en feuilles	340	8	42	16			7	300	4	1100 282	50		0059749950275
+Selection Pâte feuilletée en feuilles	340	8	42	16			7	300	4	1100 282	50		0059749950275	pastry sheet:200
 Selection Ripples All Dressed Chips	520	6	62	28	6	2	2	70	4	260 262 296 330 621	50		0059749991735
 Selection Sauce tomate	33	1.7	6.7	0	3.3	1	0	350		330	60	1	0059749873413
-Selection Vanilla In The Middle	133	1.7	22.5	4.2	10.8	0.8	2.5	96	4	407 410 412 433 466	120	1	0059749911016
-Selection Whole Wheat Sandwich Bread	267	11.7	46.7	4.2	3.3	5	1.7	433			60		0059072051267
-Selection pommes et framboises	80	0.3	19.5	0	16.8	0.9	0	0	-		113		0059749898829
+Selection Vanilla In The Middle	133	1.7	22.5	4.2	10.8	0.8	2.5	96	4	407 410 412 433 466	120	1	0059749911016	sandwich:120
+Selection Whole Wheat Sandwich Bread	267	11.7	46.7	4.2	3.3	5	1.7	433			60		0059072051267	slice:30
+Selection pommes et framboises	80	0.3	19.5	0	16.8	0.9	0	0	-		113		0059749898829	container:113
 Specially Selected Chocolate Coated Strawberries	320	3.2	32.4	19.5	29	1	12.3	39	4	322	28		4069365308141
 Specially Selected Egg Tagliatelle	161	5.9	30.7	1.3	1.8	1.3	0.3	0	3		224		4061464571808
-Specially Selected Sultana scones	356	8.3	50.3	12.9	19.1	3	7.7	427	4	450 500	70		4088600140629
+Specially Selected Sultana scones	356	8.3	50.3	12.9	19.1	3	7.7	427	4	450 500	70		4088600140629	scone:70
 Specially Selected Tomato & Mascarpone Stir Through Sauce	221	2.3	8.7	19.2	6	2.2	5.8	552	4	330			4061462528897
 Sélection Miel en crème du Canada	300	0	85	0	80		0	0	2				0059749919630
 Sélection Tortilla chips	540	6	60	30	2	3.7	2	210	4				0059749931977
 High Liner Pan-Sea Select Blue Cod Savoury Herb	152	15.2	13	4.3	0	0.7	0.4	217	-		138		0061763069574
-Selection Chopped spinach 500g pack	35	3.5	4.7	0.6	0.3	3.5	0.1	94	1		85		0059749973335
+Selection Chopped spinach 500g pack	35	3.5	4.7	0.6	0.3	3.5	0.1	94	1		85		0059749973335	nugget:28.3
 Selection Corn chips	540	6	60	32	0	4	2	460	3		50		0059749948852
-Selection Medium Size Eggs	143	12.1	1.1	9.9		0	3.3	126	-		91		0059749896047
+Selection Medium Size Eggs	143	12.1	1.1	9.9		0	3.3	126	-		91		0059749896047	medium egg:45.5
 Selection Petits pains	110	4	21	1	2	1	0.2	160	-				0059749898508
 Selection Pita Regular	240	8	50	0	2		0	320					0059749897594
 Selection Poulet et nouille	333	9.5	66.7	2.4	4.8		0	3762	-				0059749901925
-Selection Sandwich Dills	0	0	0	0				929	-		28		0059749897785
+Selection Sandwich Dills	0	0	0	0				929	-		28		0059749897785	slice:14
 Selection Sauce Style Ketchup	133	2	33.3	0	26.7		0	333	3				0059749957823
 Selection Shredded Mozzarella Cheese	333	23.3	3.3	26.7	0		16.7	800	4	235 460			0059749949316
 Selection Tex Mex 3 Cheese Blend	367	23.3	3.3	26.7			16.7	633	4	235 460	15		0059749949330
-Selection Vanilla In The Middle Mini Ice Cream Sandwich	142	1.7	25	4.2	11.7	0.8	2.5	17	-		120	1	0059749990172
+Selection Vanilla In The Middle Mini Ice Cream Sandwich	142	1.7	25	4.2	11.7	0.8	2.5	17	-		120	1	0059749990172	sandwiche:60
 Summer Fresh Sélection de trempettes et hummus	323	5	11.7	28.3	1.7		2.3	417	-				0773200712157
-Valley Selections Italian Veggie mix	39	2.2	6.7	1.1	2.2	2.2	0.2	156	4	415	90		0190569430919
+Valley Selections Italian Veggie mix	39	2.2	6.7	1.1	2.2	2.2	0.2	156	4	415	90		0190569430919	cup:90
 7-Select Canadian Spring Water	0	0	0	0				0	1		500	1	0421401025032
 Bens Original Natural Select Mexican Style Rice with Natural Flavours	356	8.9	75.6	1.1	2.2	0	0.4	689	-		45		0058496459888
 Selection Baking Soda	0	0	0	0	0	0	0	163	-				0059749933100
 Selection Limonade à la Framboise	40	0	10	0	9.2		0		4				0059749875370
 Selection Marshmallows guimauves	321	3.6	82.1	0	60.7		0	54	4	428			0059749887052
 Selection Pretzel	380	8	86	2	2	6.5	0.6	1380	4	503 524			0059749894753
-Sélection Pêches Surettes	350	5	82.5	0	60				4	102 129 296 330 420 428	40		0059749996136
+Sélection Pêches Surettes	350	5	82.5	0	60				4	102 129 296 330 420 428	40		0059749996136	morceaux:4
 Selection Coconut Milk	181	0.4	2.4	18.1	1.2		15.7	42	-		83	1	0059749962728
-Selection Roulés Suisses	388	3	52.2	19.4	34.3	1.5	6	343	-		67		0059749989916
+Selection Roulés Suisses	388	3	52.2	19.4	34.3	1.5	6	343	-		67		0059749989916	swiss roll:67
 Selection Black Beans	80	6.4	16	0.4	0	5.6	0	80	-		125	1	0059749930031
 Selection Bouillon concentré	200	10	40	0	10	0	0	5600	4	150 150c 330 415 471 627 631			0059749873000
 Selection CHICKEN concentrated broth	15	0.3	3	0	1		0	780	4	150c 330 415 621 627 631			0059749872997
 Selection Chicken Burgers	220	12	19	10	1	1	2	320	4	412			0059749968539
-Selection Chickenosaurus	220	12	20	10		2	2	320			50		0059749968546
-Selection Chili Seasonings Diced Tomatoes	24	0.8	5.6	0	3.2	1.6	0	288	-		125	1	0059072050598
+Selection Chickenosaurus	220	12	20	10		2	2	320			50		0059749968546	nugget:25
+Selection Chili Seasonings Diced Tomatoes	24	0.8	5.6	0	3.2	1.6	0	288	-		125	1	0059072050598	cup:62.5
 Selection Crème de champignons	56	0.8	7.2	2.4	0.8	0	0.3	664	4	171 621	125	1	0059749885997
-Selection Ehole Wheat Tortillas	294	10.3	47.1	7.4	1.5	5.9	1.5	471	-		68		0059072050901
+Selection Ehole Wheat Tortillas	294	10.3	47.1	7.4	1.5	5.9	1.5	471	-		68		0059072050901	tortilla:68
 Selection Medium Salsa	42	1.7	8.3	0	5	1.8	0	650	4	160c 330			0059749883214
 Selection Old Fashioned Smoked Ham	147	15	6	4	3		1	850	-		100		0059749979269
 Selection Salade de pommes de terre	164	1.4	12.9	11.4	2.1		1.1	371	4	202 211 270 316 330 412 415			0059749900508
 Selection Soupe condensé tomates	80	1	16	1.5	9		0	570	4	330			0059749886253
 Selection Soupe onion	286	14.3	71.4	0	0	4.9	0	6714	4	150c 627 631			0059749901918
-Selection Strawberry Cheese Puff Pastry Food Bites	344	4.7	39.1	18.8	12.5	1.6	7.8	180	4	129 160b 171 202 211 270 330 331 407 410 412 415	64		0059749971980
-Selection Toffee caramel	520	12	60	26	50	4	5	240	4	322	50		0059749949088
-Avril Sélectionné organic Goji berries	350	15	70	1	45	2	0.5	10	-		40		0083747000304
+Selection Strawberry Cheese Puff Pastry Food Bites	344	4.7	39.1	18.8	12.5	1.6	7.8	180	4	129 160b 171 202 211 270 330 331 407 410 412 415	64		0059749971980	bite:21.3
+Selection Toffee caramel	520	12	60	26	50	4	5	240	4	322	50		0059749949088	cup:166.7
+Avril Sélectionné organic Goji berries	350	15	70	1	45	2	0.5	10	-		40		0083747000304	cup:160
 Ben's Original Natural Select Rice with Natural Flavours of Olive Oil, Roasted	356	8.9	75.6	2.2	0	0	0.7	689	-				0058496459864
-Green Giant Valley Selections Stir Fry medley	29	1.2	5.9	0	2.4	2.4	0	29	-		85		0190569810810
+Green Giant Valley Selections Stir Fry medley	29	1.2	5.9	0	2.4	2.4	0	29	-		85		0190569810810	cup:113.3
 Nature Source Gourmet Selection	571	17.9	35.7	42.9	17.9	10.7	7.1	375	-				0068110032021
-PEScience Cake Pop Select Protein	381	76.2	6.3	3.2	3.2	0	3.2	794	-		32		0040232288982
-Quick Selection Basmati Rice	156	3.2	29.6	2.8	0	0.8	0.4	0	-		250		0059749981019
+PEScience Cake Pop Select Protein	381	76.2	6.3	3.2	3.2	0	3.2	794	-		32		0040232288982	scoop:31.5
+Quick Selection Basmati Rice	156	3.2	29.6	2.8	0	0.8	0.4	0	-		250		0059749981019	o:1
 Selectfood Turkey Pepperoni	267	36.7	3.3	10	0	0	3.3	1733	4	250 575			0840545030021
 Selection 100% Juice Blend Peach	44	0	10.8	0	9.6	0	0	10	-		250	1	0059749895507
 Selection Amandes entières Salées et grillées	620	22	20	54	4		4	420	-				0059749971751
 Selection BBQ Chicken Wings	200	19	3	14	0		4	560	-				0059749891448
-Selection BEEF instant broth	273	3.6	54.5	0	54.5			14182	-		6		0059749917803
-Selection Bagel	259	8.2	54.1	2.4	2.4	2.4	0.4	376	-		85		0059749905114
+Selection BEEF instant broth	273	3.6	54.5	0	54.5			14182	-		6		0059749917803	tsp:5.5
+Selection Bagel	259	8.2	54.1	2.4	2.4	2.4	0.4	376	-		85		0059749905114	bagel:85
 Selection Bananes Séchées	500	2.5	67.5	25	17.5	12.5	22.5	0	-				0059749981811
 Selection Barres croquantes	400	4	80	8	32		2	280	-				0059749948784
 Selection Barres de céréales framboises	342	2.6	68.4	6.6	28.9	5.3	0.5	263	-		38		0059749895118
@@ -526,35 +526,35 @@ Selection Bread Crumbs Chapelure	367	13.3	70	5	6.7		0	700	-				0059749942249
 Selection Butter Chicken Sauce	136	2.4	17.6	6.4	11.2	1.6	0.4	744	4	211 330	125	1	0059749991186
 Selection Caesar Dressing	300	1	0	33.3		0			-		30	1	0059749999366
 Selection Canneberges sucrées , séchées	325	0	82.5	0	67.5	5	0	0	-				0059749976893
-Selection Cereal Bars Field Berry	342	5.3	68.4	6.6	31.6	5.3	0.5	250	-		38		0059749895125
+Selection Cereal Bars Field Berry	342	5.3	68.4	6.6	31.6	5.3	0.5	250	-		38		0059749895125	bar:38
 Selection Chapelure	367	16.7	70	5	6.7		3.3	767	-				0059749942256
 Selection Cheddar Mi Fort	400	23.3	3.3	33.3	0		23.3	733	-				0059749978620
 Selection Cheddar doux léger	90	9	1	6	0		3.5	96	-				0059749942652
 Selection Cheddar marbré fort	400	23.3	0	33.3	0		23.3	700	-				0059749969451
 Selection Cheddar style	207	13.8	10.3	13.8	3.4		8.6	1310	-				0059749976404
-Selection Cheese Mild Cheddar Doux	400	23.3	3.3	33.3	0	0	23.3	733	-		30		0059749978651
+Selection Cheese Mild Cheddar Doux	400	23.3	3.3	33.3	0	0	23.3	733	-		30		0059749978651	cm cube:10
 Selection Chocolat chaud	120	2	30	1	28		1	200	-				0059749881944
 Selection Club soda	0	0	0	0	0		0	6	1		355	1	0059749882033
 Selection Cordon bleu	218	14.1	13.4	12	2.1		3.2	2280	-				0059749894128
 Selection Corn Oil	800	0	0	90	0		15	0	2				0059749888585
-Selection Crab Flavoured Pollock	110	7	19	1	3	0	0.2	590	-		100		0059749955188
+Selection Crab Flavoured Pollock	110	7	19	1	3	0	0.2	590	-		100		0059749955188	piece:7.7
 Selection Cream style corn	88	2.4	17.6	0.8	4.8	1.6	0	184	-		125	1	0059749887328
-Selection Creamy maple cookies	481	3.7	77.8	16.7	40.7	0	9.3	259	-		27		0059072055296
+Selection Creamy maple cookies	481	3.7	77.8	16.7	40.7	0	9.3	259	-		27		0059072055296	cookie:13.5
 Selection Cucumber Dressing / Vinaigrette Concombre	300	0.3	6.7	30	3.3	0	1.7	800	-		30	1	0059749999359
-Selection Express Long Grain White Rice	356	6.7	80	0	0	4.4	0	0	-		45		0059749902380
+Selection Express Long Grain White Rice	356	6.7	80	0	0	4.4	0	0	-		45		0059749902380	cup:180
 Selection Flocons de maïs	400	6.6	86.6	0	6.6		0	200	-				0059749874212
-Selection Flour Tortillas	294	7.4	51.5	6.6	1.5	1.5	1.5	485	-		68		0059072050970
+Selection Flour Tortillas	294	7.4	51.5	6.6	1.5	1.5	1.5	485	-		68		0059072050970	tortilla:68
 Selection Fromage en tranche	263	15.8	10.5	15.8	5.3		10.5	1368	-				0059749947602
 Selection Fromage à la crème sans lactose	333	6.7	10	30	3.3		20	433	4	202 410 412 415			0059749973632
-Selection Fruity O's	367	3.3	90	0	53.3	3.3	0	233	-		30		0059749982689
+Selection Fruity O's	367	3.3	90	0	53.3	3.3	0	233	-		30		0059749982689	cup:30
 Selection Graines De Sésame	180	6	3	17	0	3	2.5		-				0059749981668
-Selection Gummy Worms	300	5	70	0	47.5			0	-		40		0059749995214
+Selection Gummy Worms	300	5	70	0	47.5			0	-		40		0059749995214	piece:10
 Selection Haricots verts extra fins surgelés	35	2	8	0	2		0	0	-				0059749961912
-Selection Havarti	421	23.7	5.3	34.2	0	0	21.1	658	-		38		0059749962858
-Selection Hot Dog Buns	262	9.5	45.2	3.6	4.8	2.4	0.5	357	-		42		0059749898485
+Selection Havarti	421	23.7	5.3	34.2	0	0	21.1	658	-		38		0059749962858	slice:19
+Selection Hot Dog Buns	262	9.5	45.2	3.6	4.8	2.4	0.5	357	-		42		0059749898485	bun:42
 Selection Huile végétale	800	0	0	90	0		15	0	2				0059749888783
-Selection Italiano 4cheese Blend	333	26.7	3.3	23.3			15	600	-		30		0059749978552
-Selection Jambon fumé à l'ancienne	109	16.4	5.5	1.8	1.8		0.7	855	-		55		0059749984133
+Selection Italiano 4cheese Blend	333	26.7	3.3	23.3			15	600	-		30		0059749978552	cup:120
+Selection Jambon fumé à l'ancienne	109	16.4	5.5	1.8	1.8		0.7	855	-		55		0059749984133	slice:13.8
 Selection Jelly powder	381	9.5	90.5	0	81		0	190	-				0059749873598
 Selection Macarons à noix de coco avec filet chocolaté	433	3.3	50	23.3	40	6.7	20	100	-				0059749948937
 Selection Marshmallows	321	3.6	82.1	0	60.7		0	54	-				0059749887021
@@ -563,56 +563,56 @@ Selection Maïs à éclater au micro-ondes	447	9.6	57.4	20.2		10.6	9.6		-		94		0
 Selection Medium Cheddar Cheese	395	23.7	2.6	34.2	0	0	21.1	684	-				0059749951241
 Selection Medium Cheddar Mi-Fort	400	23.3	0	33.3	0		23.3	700	-				0059749969390
 Selection Mild Cheddar	400	23.3	0	33.3	0		23.3	700	-				0059749969413
-Selection Mozzarella	367	23.3	3.3	26.7			16.7	800	-		30		0059749978699
+Selection Mozzarella	367	23.3	3.3	26.7			16.7	800	-		30		0059749978699	cm cube:10
 Selection Mushroom and garlic pasta sauce	48	1.6	7.2	1.2	4.8	1.6	0	336	-				0059749979368
-Selection Nectar Goyave	52	0	13.2	0	12.4	0	0	10	-		250	1	0059749969888
+Selection Nectar Goyave	52	0	13.2	0	12.4	0	0	10	-		250	1	0059749969888	cup:250
 Selection Old Cheddar Fort Slices	395	23.7	2.6	34.2	0	0	21.1	737	-				0059749979559
 Selection Old Marble Cheddar	400	23.3	3.3	33.3	0	0	23.3	733	-				0059749989602
 Selection Olive Oil	800	0	0	90	0	0	15	0	2				0059749888547
 Selection Orange Marmalade with Pectin	333	0	86.7	0	66.7		0	0	-				0059749904414
-Selection Original Wieners / Saucisses Fumées Originales	263	15.8	7.9	18.4	0	0	6.6	789	-		38		0059749984034
-Selection Peach Rings	300	7.5	70	0	50		0	0	-		40		0059749970815
-Selection Peanut Butter	533	13.3	46.7	33.3	13.3	6.7	6.7	300	-		15		0059749894432
+Selection Original Wieners / Saucisses Fumées Originales	263	15.8	7.9	18.4	0	0	6.6	789	-		38		0059749984034	saucisse:38
+Selection Peach Rings	300	7.5	70	0	50		0	0	-		40		0059749970815	piece:8
+Selection Peanut Butter	533	13.3	46.7	33.3	13.3	6.7	6.7	300	-		15		0059749894432	tbsp:15
 Selection Peppercorn	0	0	0	0	0		0	0	-				0059749976299
 Selection Petits pois	40	3.2	8	0.4	3.2		0	104	-				0059749887434
 Selection Petits pois et carottes	45	3	9	0	3		0	76	-				0059749887427
 Selection Pita Mini Regular	240	8	50	0	2		0	320	-				0059749897587
 Selection Pizza Mozzarella	342	23.7	2.6	28.9	0	0	18.4	789	-				0059749979566
 Selection Pointes d'Asperges	24	2.4	2.4	0	0		0	264	-				0059749887663
-Selection Pops turbo	90	0	22	0	18			10	-		50		0059749978996
+Selection Pops turbo	90	0	22	0	18			10	-		50		0059749978996	bar:50
 Selection Rasberry confiture	333	0	80	0	66.7		0	0	4	129 133 211 330 440			0059749904322
 Selection Raspberry Light	200	0	46.7	0	33.3		0	0	-				0059749904292
 Selection Riz brun long	378	6.7	77.8	3.3	0		0.7	0	-				0059749902397
 Selection Riz jasmin	356	6.7	80	1.1	0	2.2	0	0	-				0059749902458
 Selection Sauce tomates et basilic	39	1.7	7	0.4	4.3	1.7		348	-		115		0059749979344
-Selection Shredded Turkey Breast / Poitrine de Dinde Effilochée	109	16.4	7.3	0.7	1.8	0	0.2	818	-		55		0059749984157
-Selection Sliced Meat Trio, Salami, Pepperoni, Smoked Ham	200	14.5	3.6	14.5	1.8		5.5	782	-		55		0059749968867
+Selection Shredded Turkey Breast / Poitrine de Dinde Effilochée	109	16.4	7.3	0.7	1.8	0	0.2	818	-		55		0059749984157	slice:13.8
+Selection Sliced Meat Trio, Salami, Pepperoni, Smoked Ham	200	14.5	3.6	14.5	1.8		5.5	782	-		55		0059749968867	assorted slice:9.2
 Selection Soupe au nouille instantanées saveur de boeuf	431	10.8	61.5	13.8	3.1		6.9	1108	-				0059749891141
 Selection Sunflower Oil	800	0	0	90	0		90	0	2				0059749888615
-Selection Sweet Mix Pickles	83	0.3	20	0	20			350	-		30		0059749991094
+Selection Sweet Mix Pickles	83	0.3	20	0	20			350	-		30		0059749991094	cup:240
 Selection Tomates entières	20	1.6	4	0	3.2		0	160	-				0059749893459
-Selection Unsalted Butter	700	1	0	80	0	0	50	0	2		10		0059749907071
+Selection Unsalted Butter	700	1	0	80	0	0	50	0	2		10		0059749907071	tsp:5
 Selection Whole Kernel Corn Canned	80	2.4	15.2	0.8	3.2	0.8	0	76	-		125	1	0059749887564
 Uncle Ben's Natural Select Poulet rôti et riz sauvage	400	10	76.7	1.7	0		0.3	1000	-				0058496300463
 Uncle Ben's Riz selection naturelle	314	8.6	68.6	1.4	2.9		0	1429	-				0058496436285
 President's Choice French quiche bistro-style selection	338	10	25	22.5	2.5	1.2	10	470	-				0060383992996
 Selection Bacon	360	12	2	34	0		14	340		250 316			0059749943512
 Selection Café instantané	1	0.2	0.3	0	0		0	0	-				0059749944755
-Selection Light Old Cheddar	300	30	3.3	20	0	0	11.7	800	-		30		0059749942768
+Selection Light Old Cheddar	300	30	3.3	20	0	0	11.7	800	-		30		0059749942768	cm cube:10
 Selection Mandarines	64	0.8	15.2	0	15.2		0	0		330			0059749888264
-Selection Lactose free marble cheddar slices	395	23.7	2.6	34.2	0	0	21.1	737	-		38		0059072050543
-Selection Whole Wheat Bread	253	9.3	48	4	2.7	5.3	1.3	440	-		75		0059749916387
-7 Eleven Select Fusion Cosmic Cherry	0	0	0	0	0	0	0	21	4	202 211 330 641 950 955	355	1	0052548537265
-Selection Ice Cream Cups	400	6	80	0	0	0	0	100	-		5		0059749997331
-Selection Monterey Jack with Jalapeño	367	23.3	3.3	30	0	0	20	733	-		30		0059072050451
+Selection Lactose free marble cheddar slices	395	23.7	2.6	34.2	0	0	21.1	737	-		38		0059072050543	tranche:19
+Selection Whole Wheat Bread	253	9.3	48	4	2.7	5.3	1.3	440	-		75		0059749916387	slice:37.5
+7 Eleven Select Fusion Cosmic Cherry	0	0	0	0	0	0	0	21	4	202 211 330 641 950 955	355	1	0052548537265	can:355
+Selection Ice Cream Cups	400	6	80	0	0	0	0	100	-		5		0059749997331	cup:5
+Selection Monterey Jack with Jalapeño	367	23.3	3.3	30	0	0	20	733	-		30		0059072050451	cm cube:10
 Selection Plum Diced Tomatoes	20	0.8	4.8	0	3.2	0.8	0	128	-		125	1	0059072050581
 Selection Sour Cream 14%	167	3.3	6.7	13.3	0	0	10	50	-		30	1	0059749996433
 Selection Bouillon de légumes	8	0.1	1.6	0	1.2	0	0	304	-				0059749926539
 Selection Cherry cerise jelly powder	381	9.5	90.5	0	85.7	0	0	381	-		21		0059749873543
 Selection Choco delish	441	2.9	73.5	14.7	44.1	2.9	8.8	118	-				0059749950718
-Selection Jambon fumé forêt noire	109	16.4	5.5	1.8	1.8	0	0.7	873	-		55		0059749984126
+Selection Jambon fumé forêt noire	109	16.4	5.5	1.8	1.8	0	0.7	873	-		55		0059749984126	slice:13.8
 Selection Lasagna - lasagne noodles - nouilles	353	12.9	74.1	1.2	2.4		0	0	-				0059749893053
-Selection Pizza Bites	259	9.9	28.4	12.3	2.5	1.2	3.7	432	-		81		0060249014046
+Selection Pizza Bites	259	9.9	28.4	12.3	2.5	1.2	3.7	432	-		81		0060249014046	piece:13.5
 Selection Sandwich chocolaté à la vanille crémeuse	464	3.6	71.4	17.9	39.3		8.9	321	-				0059749932592
 Selection Vinaigrette César	300	1	3.3	33.3	0		3.3	320	-				0059749901970
 Avril Sélectionné Céréales Soufflés d'épeautre	367	13.3	70	1.7	0	6.7	0.3	3	-		30		0990310400532
@@ -628,16 +628,16 @@ Selection Beans With Pork And Tomato Sauce	112	5.6	23.2	0.8	6.4	6.4	0	200	-		125
 Selection Betteraves entieres	20	0.8	4	0	3.2		0	120	-				0059749887656
 Selection Biscuits Maria	414	6.9	75.9	10.3	20.7		5.2	362	-				0059749970891
 Selection Bière D’épinette	56	0	14.4	0	14.4		0		-				0059749882552
-Selection Boneless Skin-On Pink Salmon Fillet	104	18.4	0	3.2	0	0	0.8	232	-		125		0059749996488
-Selection Boston Cream Donut	341	4.7	43.5	16.5	15.3	1.2	7.1	353	-		85		0059072053230
+Selection Boneless Skin-On Pink Salmon Fillet	104	18.4	0	3.2	0	0	0.8	232	-		125		0059749996488	demballage:874.1
+Selection Boston Cream Donut	341	4.7	43.5	16.5	15.3	1.2	7.1	353	-		85		0059072053230	donut:85
 Selection Bouillon de boeuf	8	0.8	0.8	0	0.8		0	608	-				0059749886017
 Selection Bouillon de poulet concentré	351	5.3	70.2	0	17.5		0	10000	-				0059749873017
 Selection Buttermilk Pancake & Waffle Mix	368	10.5	68.4	5.3	13.2		0.8	1000	-				0059749887113
-Selection Cereal Bar Apple	342	2.6	68.4	6.6	31.6	5.3	0.5	171	-		38		0059749895132
+Selection Cereal Bar Apple	342	2.6	68.4	6.6	31.6	5.3	0.5	171	-		38		0059749895132	bar:38
 Selection Cheddard doux marbré tranchés	395	23.7	2.6	34.2	0	0	21.1	684	-				0059749973670
 Selection Cherry sparkling water	0	0	0	0	0		0	0	-				0059749984546
 Selection Chicken Noodle	40	3.2	5.6	0.8	0	1.6	0.2	640	-		125	1	0059749886079
-Selection Chicken Strips	219	12.3	19.2	9.6	0	1.4	2.1	315	-		73		0059749968560
+Selection Chicken Strips	219	12.3	19.2	9.6	0	1.4	2.1	315	-		73		0059749968560	chicken strip:36.5
 Selection Chocolate Chunk	500	3.3	66.7	23.3	33.3	3.3	13.3	333	-				0059749986670
 Selection Chocolate chips	533	6.7	60	30	53.3	6.7	16.7	0	-				0059749914932
 Selection Coke zero	0	0	0	0	0		0		-				0059749882125
@@ -647,9 +647,9 @@ Selection Creamy Havarti	400	23.3	3.3	33.3	0	0	20	667	-				0059749961950
 Selection Croûtes à tarte	444	5.6	44.4	27.8	0		11.1	278	-				0059749952446
 Selection Delicieux avoine et pepites de chocolat	467	6.7	66.7	23.3	33.3	3.3	11.7	417	-				0059749986632
 Selection Delightful Chocolate Chunk	500	3.3	66.7	26.7	33.3	3.3	13.3	333	-				0059749932585
-Selection Diced Beets	67	0.7	13.3	0	13.3	3.3	0	117	-		30		0059749974820
+Selection Diced Beets	67	0.7	13.3	0	13.3	3.3	0	117	-		30		0059749974820	piece:1
 Selection English Muffin	228	8.8	42.1	2.6	1.8	1.8	0.5	228	-		57		0059749955317
-Selection Express White Rice	356	6.7	80	0	0	4.4	0	0	-		45		0059749902434
+Selection Express White Rice	356	6.7	80	0	0	4.4	0	0	-		45		0059749902434	cup:180
 Selection Fraise melon d'eau	0	0	0	0	0		0	0	-				0059749957465
 Selection Fraises barres de cereales	130	1	25	2.5	11		0.2	95	-				0059749895101
 Selection Gaufrettes à saveur de chocolat	500	3.3	73.3	20	50	3.3	11.7	67	-				0059749989275
@@ -664,9 +664,9 @@ Selection Mango And Poblablano Pepper Salsa	58	0.7	15	0	11.7	1.7	0	317	-		60	1	0
 Selection Mangues séchées	350	0.2	85	0	67.5	2.5	0	138	-				0059749982016
 Selection Margarine	600	0	0	60	0		15	450	-				0059749962513
 Selection Melange de jus a 100%	40	0	9.6	0	8.8		0		-				0059749915434
-Selection Mild Italian Sausage	280	14.7	2.7	22.7	1.3	0	8	693	-		75		0059749999816
+Selection Mild Italian Sausage	280	14.7	2.7	22.7	1.3	0	8	693	-		75		0059749999816	sausage:75
 Selection Mille-îles	300	0.3	13.3	26.7	10	0	1.7	700	-				0059749902038
-Selection Mini Rice Snack Butter Popcorn	467	6.7	73.3	13.3	0	0	2	833	-		15		0059072053636
+Selection Mini Rice Snack Butter Popcorn	467	6.7	73.3	13.3	0	0	2	833	-		15		0059072053636	piece:1.5
 Selection Mini concombres	300	10	10	23.3	3.3		15		-				0673992100081
 Selection Mélange d'été	44	0.2	10.8	0	8.8		0	6	-				0059749895521
 Selection Nectar	40	0	11.2	0	11.2		0		-				0059749955553
@@ -679,15 +679,15 @@ Selection Olives vertes	167	0.7	6.7	13.3	0		2	1400	-				0059749954938
 Selection Original Vegetable Oil Spread	800	0	0	90			15		-		10	1	0059749888806
 Selection Orzo pâtes	365	12.9	76.5	1.8	3.5		0.5	0	-				0059749944519
 Selection Part Skim Pizza Mozzarella	267	30	3.3	16.7	0	0	11.7	800	-				0059749978682
-Selection Party Mix	500	6	64	24	4	4	2	920	-		50		0059749948845
+Selection Party Mix	500	6	64	24	4	4	2	920	-		50		0059749948845	cup:40
 Selection Peach Flavored Cocktail Juice Box	45	0	11	0	10		0		-				0059749969932
 Selection Peach Slices In Light Syrup	72	0.6	17.4	0	15	0.6	0	0	-		167	1	0059749888196
-Selection Peaches And Cream Whole Kernel Corn	94	3.5	17.6	2.4	2.4	3.5	0.5	0	-		85		0059749973328
+Selection Peaches And Cream Whole Kernel Corn	94	3.5	17.6	2.4	2.4	3.5	0.5	0	-		85		0059749973328	cup:127.4
 Selection Peas & carrots	28	2.4	6.4	0	1.6		0	128	-				0059749887359
 Selection Pomme fraise collation aux fruits sucrée	80	0.2	19.2	0	15.2		0	0	-				0059749948975
 Selection Pruneaux dénoyautés	250	2.5	65	0	37.5		0	0	-				0059749976596
 Selection Raisins secs Thompson	300	2.5	80	0	60		0		-				0059749976541
-Selection Red kidney beans	343	22.9	60	0	0	14.3	0	0	-		35		0059749952507
+Selection Red kidney beans	343	22.9	60	0	0	14.3	0	0	-		35		0059749952507	cup:140
 Selection Regular• nature gruau instantané	368	13.2	68.4	7.9	0		1.3	224	-				0059749958967
 Selection Root beer	51	0	13.1	0	13.1		0		-				0059749882620
 Selection Rosettes chocolatée	500	5	67.5	25	62.5		22.5	62	-				0059749952101
@@ -695,77 +695,77 @@ Selection Salade de chou crémeuse	130	1	14	8	6		0.5	400	-				0059749900430
 Selection Sandwich chocolaté au fudge crémeux	462	3.8	69.2	23.1	34.6	3.8	13.5	288	-				0059749986656
 Selection Sauce hot chicken	33	0	6.7	0.8	0		0	400	-				0059749875509
 Selection Sauce à hot chicken	42	1.7	6.7	0.8	1.7	0	0	433	-				0059749982627
-Selection Skin-On Fried Potatoes	129	2.4	22.4	4.1	0	1.2	0.6	12	-		85		0059749980753
+Selection Skin-On Fried Potatoes	129	2.4	22.4	4.1	0	1.2	0.6	12	-		85		0059749980753	piece:5
 Selection Sliced Beets Pickled	67	1	13.3	0	10	3.3	0	100	-				0059749885966
 Selection Smoked Salmon Cream Cheese Product	300	10	10	23.3	6.7		15	633	-				0059749954112
 Selection Soupe aux nouilles instantannées	431	10.8	61.5	13.8	3.1		6.9	1108	-				0059749891172
-Selection Straight Fried Potatoes	129	2.4	21.2	4.1		2.4		94	-		85		0059749893268
+Selection Straight Fried Potatoes	129	2.4	21.2	4.1		2.4		94	-		85		0059749893268	frite:5
 Selection Tangerine Lime Naturally Flavoured Sparkling Water	0	0	0	0	0		0	0	-				0059749946926
 Selection Tartinade à l'ail	700	0	0	80	0		10	450	-				0059749962537
 Selection Thon pâle émietté saveur aneth & citron	118	20	2.4	3.5	1.2	0	0.6	160	-		185		0059749964425
 Selection Thousand Island Dressing	300	0.3	13.3	26.7	10	0	1.7	700	-		30	1	0059749999342
-Selection Traditional Coleslaw	100	1	9	7	7	1	0.5	210	-		100		0059749900461
-Selection Unbleached Flour	367	13.3	73.3	1.7	0	3.3	0	0	-		30		0059749892643
+Selection Traditional Coleslaw	100	1	9	7	7	1	0.5	210	-		100		0059749900461	cup:200
+Selection Unbleached Flour	367	13.3	73.3	1.7	0	3.3	0	0	-		30		0059749892643	cup:120
 Selection Vegetable Oil	800	0	0	90	0		15	0	-				0059749888790
 Selection Vinaigrette	11	0	0.2	1.1	0.2		0.2		-				0059749901963
 Selection Whole Kernel Corn	80	2.4	15.2	0.8	3.2	0.8	0	76	-		125	1	0059749887335
 Torino sélection	365	12.9	76.5	1.8	3.5		0.5	0	-				0059749893138
-West Coast Select Maple Smoked King Salmon Nuggets	273	21.8	16.4	12.7	16.4		3.6	836	-		55		0776273996356
-mi ABC Selera pedas migoreng spicy cheese stir dry noodles	471	10.6	61.2	21.2	3.5	3.5	10.6	1318	-		85		8992388134502
-Selection Apple Peach Sweetened Fruit Snack	80	0.3	19.5	0	16.8	0.9	0	0	-		113		0059749898836
-Selection Honey Garlic Sausages	280	14.7	2.7	22.7	1.3	0	8	693	-		75		0059072050277
-Selection Sweet Honey Glazed Cinnamon Rolls	404	5.3	59.6	15.8	24.6	1.8	4.4	368	-		57		0059749983242
-Sélection Tex mex	367	23.3	3.3	30	0	0	16.7	700	-		30		0059749989626
-Selection All-Purpose Flour	367	13.3	73.3	1.7			0	0	-		30		0059749892612
+West Coast Select Maple Smoked King Salmon Nuggets	273	21.8	16.4	12.7	16.4		3.6	836	-		55		0776273996356	nugget:11
+mi ABC Selera pedas migoreng spicy cheese stir dry noodles	471	10.6	61.2	21.2	3.5	3.5	10.6	1318	-		85		8992388134502	bag:85
+Selection Apple Peach Sweetened Fruit Snack	80	0.3	19.5	0	16.8	0.9	0	0	-		113		0059749898836	contenant:113
+Selection Honey Garlic Sausages	280	14.7	2.7	22.7	1.3	0	8	693	-		75		0059072050277	sausage:75
+Selection Sweet Honey Glazed Cinnamon Rolls	404	5.3	59.6	15.8	24.6	1.8	4.4	368	-		57		0059749983242	cinnamon roll:28.5
+Sélection Tex mex	367	23.3	3.3	30	0	0	16.7	700	-		30		0059749989626	cup:120
+Selection All-Purpose Flour	367	13.3	73.3	1.7			0	0	-		30		0059749892612	de tasse:120
 Selection Banana Cake	333	3.8	48.7	14.1	28.2	1.3	1.3	269	-		78		05907205
-Selection Fried-Style Rice	144	3.6	27.6	2	0.8	1.6	0.2	344	-		250		0059749999663
-Selection Jelly Beans	375	0	95	0	75	0	0	12	-		40		0059749968645
-Selection Lacrosse Free Mozzarella	300	23.3	3.3	23.3	0	0	13.3	633	-		30		0059749989619
+Selection Fried-Style Rice	144	3.6	27.6	2	0.8	1.6	0.2	344	-		250		0059749999663	pouch:250
+Selection Jelly Beans	375	0	95	0	75	0	0	12	-		40		0059749968645	assorted piece:1.1
+Selection Lacrosse Free Mozzarella	300	23.3	3.3	23.3	0	0	13.3	633	-		30		0059749989619	cup:120
 Selection Light Table Syrup	167	0	41.7	0	35			225	-		60	1	0059749994514
-Selection Morue	64	14.4	0	0.4	0	0	0	104	-		125		0059749996440
-Selection Salt And Vinegar Chips	520	4	60	32	0	2	3	740	-		50		0059749991759
-Selection Sardines In Spring Water	190	20.2	0	11.9			3	214	-		84		0059072054961
-Selection Uncooked Quarter Pound Beef Burgers	204	15.9	1.8	14.2	0	0.9	5.3	434	-		113		0059749991933
-Selection Wild Caught Sardines in Soybean Oil	283	17	0.9	23.6					-		106		0059072054978
-Tasty Selections Cinnamon Coffee Cake	373	3.6	48.2	18.1	26.5	1.2	1.8	373	-		83		0777934412031
+Selection Morue	64	14.4	0	0.4	0	0	0	104	-		125		0059749996440	fillet:125
+Selection Salt And Vinegar Chips	520	4	60	32	0	2	3	740	-		50		0059749991759	croustille:1.4
+Selection Sardines In Spring Water	190	20.2	0	11.9			3	214	-		84		0059072054961	can drained:84
+Selection Uncooked Quarter Pound Beef Burgers	204	15.9	1.8	14.2	0	0.9	5.3	434	-		113		0059749991933	burger:113
+Selection Wild Caught Sardines in Soybean Oil	283	17	0.9	23.6					-		106		0059072054978	can:106
+Tasty Selections Cinnamon Coffee Cake	373	3.6	48.2	18.1	26.5	1.2	1.8	373	-		83		0777934412031	cake:497
 Gâteau Duo sélection	380	6	46	20	28	2	2	520	-				0059749924214
-Selection Marvelous Chocolate Chip	500	3.3	66.7	23.3	33.3	3.3	13.3	317	-		30		0059749986663
-Selection Nacho Cheese Tortilla Chips	440	6	70	18				720	-		50		0059749986748
+Selection Marvelous Chocolate Chip	500	3.3	66.7	23.3	33.3	3.3	13.3	317	-		30		0059749986663	biscuit:15
+Selection Nacho Cheese Tortilla Chips	440	6	70	18				720	-		50		0059749986748	chip:2
 Chef Select Schupfnudeln	165	4.6	32.3	1.2	4.1	3.1	0.2	396	4	412	100		20809669
 Specially Selected Pomodorini Cherry Tomatoes	23	1.2	3.4	0.1	3.4	1.9	0	16	1				4061463958617
-Chef Select XL Peri Peri Chicken with Beans & Lentils	114	16.8	6	2	0.4	2.1	0.3	248	4	160c	600		4335619403932
+Chef Select XL Peri Peri Chicken with Beans & Lentils	114	16.8	6	2	0.4	2.1	0.3	248	4	160c	600		4335619403932	container:600
 Specially Selected Beef Gravy	33	0.3	3	2.2	0.2	0	1.3	296					4088600527147
 Chef select & you Iceberg salad	19	0.9	3	0.1	2	1.2			-		100		20210373
 Specially Selected Sun-Dried Tomato, Basil & Garlic Pasta Sauce	106	2.3	12.1	4.9	8.1	1.9	0.7		-		100		4088600573823
 Specially Selected Sweet mustard kale bacon pizza	238	7.4	28.7	10.7	4.1	0	4.9	451	4	250 330 440	122		4099100197730
 Specially selected - Aldi Raspberry fruit spread	175	0	40	0	40		0	0	4	330 415 440	20		4099100112894
 Private Selection Pure Maple Syrup	350	0	88.3	0	88.3		0	8	2		60	1	0011110803252
-Signature SELECT Garbanzo Beans	92	4.6	15.4	1.5	0.8	4.6	0.2	323	3	223 385	130		0021130341054
+Signature SELECT Garbanzo Beans	92	4.6	15.4	1.5	0.8	4.6	0.2	323	3	223 385	130		0021130341054	cup:260
 Specially Selected Beef Meatballs With Prime Rib Seasoning	341	16.5	4.7	28.2	1.2	1.2	10.6	287	4	414	85		4099100131666
 Emporium Selection Mozzarella Cheese	250	17.9	3.6	17.9			12.5	357	3		28		4099100119589
-Signature Select Peanuts Honey Seasoned & Roasted -16oz	562	18.8	28.1	43.8	18.8	6.2	7.8	540	3		32		0021130293308
+Signature Select Peanuts Honey Seasoned & Roasted -16oz	562	18.8	28.1	43.8	18.8	6.2	7.8	540	3		32		0021130293308	cup:128
 Emporium Selection Brie	367	16.7	3.3	33.3	0	0	16.7	600	3		30		4099100084016
 Jolly Time Select yellow popcorn	333	12.1	78.8	3		18.2					33		0028190003090
-Signature Select Instant Nonfat Dry Milk	348	34.8	52.2	0	52.2	0	0	543	3		23		0021130385164
-Signature Select Powdered Pure Cane Sugar	400	0	100	0	96.7	0	0	0	2		30		0021130250097
+Signature Select Instant Nonfat Dry Milk	348	34.8	52.2	0	52.2	0	0	543	3		23		0021130385164	pouch:92
+Signature Select Powdered Pure Cane Sugar	400	0	100	0	96.7	0	0	0	2		30		0021130250097	cup:120
 Signature Select Whole Almonds: Hickory Smoked	600	20	16.7	53.3	3.3	10	3.3	467	4		30		0021130188116
 Private Selection Vodka Pasta Sauce	108	2.5	8.3	7.5	5.8	1.7	1.7	400	4	330	120		0011110151698
-Specially Selected Cold Smoked Atlantic Salmon	165	21.2	0	8.2	0	0	1.2	1565	4	325	85		4099100032741
-Royal Dansk Danish Cookie Selection	529	5.9	64.7	29.4	26.5	2.9	14.7	194	4	500 503	34		0077330500142
-Safeway select Sliced Bagels	282	9.4	57.6	1.2	8.2	2.4	0.6	454	4	129 132 133 200 282 330 412 471	85		0021130182527
+Specially Selected Cold Smoked Atlantic Salmon	165	21.2	0	8.2	0	0	1.2	1565	4	325	85		4099100032741	slice:28.3
+Royal Dansk Danish Cookie Selection	529	5.9	64.7	29.4	26.5	2.9	14.7	194	4	500 503	34		0077330500142	cookie:8.5
+Safeway select Sliced Bagels	282	9.4	57.6	1.2	8.2	2.4	0.6	454	4	129 132 133 200 282 330 412 471	85		0021130182527	bagel:85
 Deluxe Luxury Cracker Selection	456	8.5	67.1	16	7.7	4.6	1.5	372	4	330 500 503	25		4056489520160
-Gia russa, select pasta sauce, hot sicilian	48	0.8	5.6	3.6	3.2	1.6	0.4	224	3		125		0026825008922
-Signature SELECT GRATED Parmesan CHEESE	400	40	0	30	0	0	20	1500	4	202 460	5		0021130043750
+Gia russa, select pasta sauce, hot sicilian	48	0.8	5.6	3.6	3.2	1.6	0.4	224	3		125		0026825008922	cup:250
+Signature SELECT GRATED Parmesan CHEESE	400	40	0	30	0	0	20	1500	4	202 460	5		0021130043750	tsp:2.5
 Signature Select Honey Uncured Ham	125	16.1	7.1	2.7	5.4	0	0.9	714	4		56		0021130153886
 Signature Select SMALL ELBOW MACARONI - Enriched Macaroni Product Made with 100%	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0021130505043
 Signature Select Thin Spaghetti	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0021130505548
 Signature Select Whole Wheat Penne Rigate	357	12.5	73.2	2.7	3.6	8.9	0	0	1		56		0021130507290
-Specially Selected Garlic Provola Wood-Fired Flatbread	285	7.7	35.6	13.7	0.7	6	5.6	577	3	330	284		4061459808223
+Specially Selected Garlic Provola Wood-Fired Flatbread	285	7.7	35.6	13.7	0.7	6	5.6	577	3	330	284		4061459808223	pizza:284
 7 Select Cherry Snack Pie	345	2.7	51.3	14.2	25.7	0.9	8	407	4	129 211 281 322 330 415 491			0052548519704
 Aldi specially selected Organic beef broth	19	4.6	0.2	0	0	0	0	127	4		482		4061464544277
 Emporium Selection Cranberry White Cheddar Cheese	393	25	7.1	28.6	0	0	17.9	571	3				4099100151626
 Emporium Selection Deli Sliced Hickory Smoked Gouda Cheese	381	23.8	0	28.6	0	0	19	667	4	160b	21		4099100345094
-Emporium Selection Havarti Deli Sliced Cheese	400	20	5	30	0	0	20	650	3		20		4099100001174
+Emporium Selection Havarti Deli Sliced Cheese	400	20	5	30	0	0	20	650	3		20		4099100001174	slice:20
 Kroger-Private Selection Artisan style steakhouse, thick cut bread	289	10.5	57.9	3.9	13.2	2.6	0	395	4	150c 282 297 481	38		0011110132512
 Marks & Spencer Select Farms British Honey	307	0.4	76.4	0.1	76.4	0.5	0	12	2				29161201
 Private Selection Artisan Style White Bread	289	7.9	55.3	3.9	5.3			500	4	282 297 341 481 517	38		0011110132383
@@ -774,208 +774,208 @@ Private Selection Cheddar Gruyere	393	25	3.6	32.1	0	0	21.4	679	3		28		0011110103
 Private Selection Gourmet Apricot Preaerves	250	0	65	0	65	0	0	0	4	330 440	20		0011110123459
 Private Selection Grass Fed Butter Grass Fed Butter	714	0	0	78.6	0	0	50	357	2		14		0011110116697
 Private Selection Italian rotini	357	12.5	73.2	0.9	3.6	3.6	0	0	1		56		0011110089908
-Private Selection Multigrain Sliced Wide Pan Bread	256	11.1	51.1	0	4.4	6.7	0	378	4	282 322	45		0011110144348
+Private Selection Multigrain Sliced Wide Pan Bread	256	11.1	51.1	0	4.4	6.7	0	378	4	282 322	45		0011110144348	slice:45
 Rold gold Select pretzel twist oven baked garlic parm	464	10.7	75	12.5	3.6	0	1.8	964	4	621	28		0028400739979
-Seven Select REBUILD High Protein Shake Chocolate	46	8.5	1.4	0.7	0.2	1	0.2	53	4	300 340 407 452 466 950 955	414	1	0052548587291
-Seven Select Rebuild High Protein Shake Strawberry	48	8.5	0.7	1.1	0.2	0.5	0.2	65	4	340 466 950 955	414	1	0052548587321
+Seven Select REBUILD High Protein Shake Chocolate	46	8.5	1.4	0.7	0.2	1	0.2	53	4	300 340 407 452 466 950 955	414	1	0052548587291	bottle:414
+Seven Select Rebuild High Protein Shake Strawberry	48	8.5	0.7	1.1	0.2	0.5	0.2	65	4	340 466 950 955	414	1	0052548587321	bottle:414
 Seven Select Replenish Zero	0	0	0	0	0	0	0	47	4	129 133 330 331 950 955	360	1	0052548593858
-Signature SELECT Cannellini Beans	77	6.2	14.6	0		4.6	0	315	4		130		0021130341221
-Signature SELECT Pure Grade A Maple Syrup	367	0	86.7	0	86.7	0	0	0	2		30	1	0021130465101
+Signature SELECT Cannellini Beans	77	6.2	14.6	0		4.6	0	315	4		130		0021130341221	cup:260
+Signature SELECT Pure Grade A Maple Syrup	367	0	86.7	0	86.7	0	0	0	2		30	1	0021130465101	tbsp:15
 Signature Select 100% Juice Cherry Pomegranate Elderberry	50	0	12.9	0	12.9	0	0	12	4		240	1	0021130165995
-Signature Select Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0021130338351
-Signature Select Jewish Rye Bread	208	8.4	46.5	1.9	1.8	5.8	0.3	152	4	200 260 270 282 296 297 300 341 481 516	43		0021130298396
+Signature Select Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0021130338351	cup:242
+Signature Select Jewish Rye Bread	208	8.4	46.5	1.9	1.8	5.8	0.3	152	4	200 260 270 282 296 297 300 341 481 516	43		0021130298396	slice:43
 Signature Select PENNE RIGATE - Enriched Macaroni Product Made with 100% Semolina	357	12.5	75	1.8	2	2			1		56		0021130506323
-Signature Select Strawberry preserves, strawberry	250	0	65	0	50			0	4	330 440	20		0021130461523
-Signature Select Unbleached All Purpose Flour	367	10	76.7	0	0	3.3	0	0	1		30		0021130530229
+Signature Select Strawberry preserves, strawberry	250	0	65	0	50			0	4	330 440	20		0021130461523	tbsp:20
+Signature Select Unbleached All Purpose Flour	367	10	76.7	0	0	3.3	0	0	1		30		0021130530229	cup:120
 Specially Select - Aldi Giardiniera Sauce	40	1.6	7.2	0.4	3.2	1.6	0	416	3	202 211			4099100265583
-Specially Selected Ham, Portobello Mushroom & Mascarpone Pizza	226	10.1	27.1	8.1	1.4	0.8	1.9	125	4	250 301 330	531		4088600035826
-Specially Selected House Italian Vinaigrette	367	0	20	26.7	20	0	1.7	467	4	392 415	30	1	4061464078857
+Specially Selected Ham, Portobello Mushroom & Mascarpone Pizza	226	10.1	27.1	8.1	1.4	0.8	1.9	125	4	250 301 330	531		4088600035826	pizza:531
+Specially Selected House Italian Vinaigrette	367	0	20	26.7	20	0	1.7	467	4	392 415	30	1	4061464078857	tbsp:15
 Specially Selected Macaroni And Cheese Smoked Gouda	323	12.1	42.4	11.1	6.1	2	3.5	859	4	200 270 401 415 471	99		4061462590351
 Specially Selected Seeded Crackers Organic	467	13.3	66.7	16.7	0	10	1.7	600	3		30		4061459059557
 Specially selected Glaze with Balsamic Vinegar	300	0	66.7	0	60	0	0	0	4		15	1	4061462740404
 Cabot Creamery Wickedly Habanero Premium Selected Cheddar Cheese	393	25	3.6	32.1	0	0	21.4	643	4	330	28		0078354719183
-Emporium Selection Crumbled Goat Cheese Original	286	16.7	3.3	23.3	3.3	0	15	417	4	235 460	30		4099100084085
+Emporium Selection Crumbled Goat Cheese Original	286	16.7	3.3	23.3	3.3	0	15	417	4	235 460	30		4099100084085	tbsp:10
 Emporium Selection Double Smoked Cheddar Cheese	393	24.7	3.5	31.7	0	0	17.6	705	3		28		4099100135695
 Emporium Selection Gouda Deli Sliced Cheese	350	25	0	25	0	0	17.5	800	4	160b	20		4099100001181
 Gerber Nature select baby apple juice imp	51	0	11.9	0	11		0		1			1	0015000020712
-Private Selection 7 Grain Wide Pan Bread	311	8.9	60	2.2	11.1	4.4	0	533	4	282 297 481 517	45		0011110085214
-Private Selection Atlantic Salmon	211	22.8	0	14			1.8	1386	3	250	57		0011110963161
+Private Selection 7 Grain Wide Pan Bread	311	8.9	60	2.2	11.1	4.4	0	533	4	282 297 481 517	45		0011110085214	slice:45
+Private Selection Atlantic Salmon	211	22.8	0	14			1.8	1386	3	250	57		0011110963161	package:114
 Private Selection Creamy Dark Roast Peanut Butter	594	25	21.9	50	6.2	9.4	7.8	328	3				0011110126047
 Private Selection Feta	286	14.3	7.1	21.4					4	235 460	28		0011110887252
 Private Selection Frozen Red Raspberries	64	1.4	14.3	0	5.7	6.4			3		140		0011110878168
-Private Selection Muenster Sliced Cheese	364	22.7	0	31.8	0	0	18.2	636	3		22		0011110607263
+Private Selection Muenster Sliced Cheese	364	22.7	0	31.8	0	0	18.2	636	3		22		0011110607263	slice:22
 Private Selection Sugar Free 100% Whole Wheat Sliced Wide Pan Bread	244	11.1	46.7	3.3	0	6.7	0	689	4	282 412 481 955 965	45		0011110010209
-Private Selection Triple Berry Blend Blackberries, Blueberries & Raspberries	57	0.7	15	0	6.4	6.4	0	0	1		140		0011110791207
-Private selection Extra Thick Center Cut Bacon	353	29.4	0	23.5	0	0	8.8	1590	3	250 316	17		0011110207791
-Signature Select Chicken Tikka Masala	122	6.3	15.3	3.9	1.6	0.8	0.8	298	4	392	255		0021130155750
+Private Selection Triple Berry Blend Blackberries, Blueberries & Raspberries	57	0.7	15	0	6.4	6.4	0	0	1		140		0011110791207	cup:140
+Private selection Extra Thick Center Cut Bacon	353	29.4	0	23.5	0	0	8.8	1590	3	250 316	17		0011110207791	pan:17
+Signature Select Chicken Tikka Masala	122	6.3	15.3	3.9	1.6	0.8	0.8	298	4	392	255		0021130155750	bowl:255
 Signature Select Mini Twists Pretzels	393	10.7	78.6	3.6	3.6	3.6		1210	3		28		0021130291625
-Signature Select Peanut Butter Mountain Mix	500	15.6	46.9	31.2	31.2	6.7	10.9	297	4	102 110 129 132 133 1400 322 414	32		0021130317127
-Signature select, panko bread crumbs	399	14.2	77.4	2.7	3.6	4.2	0.4	208	3		28		0021130308668
+Signature Select Peanut Butter Mountain Mix	500	15.6	46.9	31.2	31.2	6.7	10.9	297	4	102 110 129 132 133 1400 322 414	32		0021130317127	cup:128
+Signature select, panko bread crumbs	399	14.2	77.4	2.7	3.6	4.2	0.4	208	3		28		0021130308668	cup:84.1
 Tasteful Selections Garden Herb Fresh Bite-Size Potatoes	82	1.8	13.3	0	0	1.8	0	159	4				0826088866013
-Tasteful Selections Honey Gold Bite-Size Potatoes	73	1.8	17.3	0	0.9	0.9	0.1	21	1		110		0826088583071
-Select Small Curd Cottage Cheese	71	10.6	5.3	0.2	4.4	0	0.1	381	4	202 290 330 407 410 412 471	113		0688267020537
-Signature Select Fire roasted red bell peppers	17	0	3.3	0	3.3			200	3	330	30		0021130006533
-Private Selection Matcha green tea latte mix	435	4.3	87	6.5	65.2	0	4.3	174	4	331 417 440 471 500 554	23		0011110884459
+Tasteful Selections Honey Gold Bite-Size Potatoes	73	1.8	17.3	0	0.9	0.9	0.1	21	1		110		0826088583071	potatoe:36.7
+Select Small Curd Cottage Cheese	71	10.6	5.3	0.2	4.4	0	0.1	381	4	202 290 330 407 410 412 471	113		0688267020537	cup:226
+Signature Select Fire roasted red bell peppers	17	0	3.3	0	3.3			200	3	330	30		0021130006533	tbsp:30
+Private Selection Matcha green tea latte mix	435	4.3	87	6.5	65.2	0	4.3	174	4	331 417 440 471 500 554	23		0011110884459	container:23
 Private Selection Multi grain	233	11.6	44.2	4.7	9.3	9.3	0	349	4	282 322 330 471 472e			0011110115256
 Safeway Select Asian Inspired Brown Rice With Shiitake Mushroom	170	3.4	30.6	3.4	1.4	0	0.7	102	4		147		0021130503186
 Signature Select Sourdough Bread	228	7	43.9	0	0	0	0	167	4	270 297 472e	45		0021130116423
-Specialty Select Brioche Stuffing Mix	393	10.7	71.4	5.4	14.3	3.6		1786	4	322 955	28		4061462679766
+Specialty Select Brioche Stuffing Mix	393	10.7	71.4	5.4	14.3	3.6		1786	4	322 955	28		4061462679766	carton:167.7
 Western Family Fancy Taco Blend Select Quality Shredded Cheddar & Monterey Jack	393	25	3.6	32.1	0	0	17.9	643	4	160b 235	28		0015400004336
 Aldi Specially Selected Jersey Whole Milk	80	3.9	4.2	5.2	4.2	0	3.4	38			200	1	4069365576106
 Aldi Specially selected Rich & Aromatic korma	156	1.9	14	9.8	9.6	2.1	5.6	240	4	100 160c 270			4088600054339
-Private Selection Baby Swiss Cheese Slices	400	25	5	30	0	0	20	400	-		20		0011110144263
-Private Selection Chef's Blend Shredded Cheese Thick Cut	393	25	3.6	28.6	0	0	17.9	0	4	235	28		0011110083890
-Private Selection Extra Large Enriched Sandwich Buns	308	9	55.1	4.5	5.1	2.6	0.6	538	4	282 481 517	78		0011110080936
-Private Selection Honey Oat Wide Pan Bread	289	11.1	53.3	3.3	8.9	4.4	0	556	-		45		0011110084958
+Private Selection Baby Swiss Cheese Slices	400	25	5	30	0	0	20	400	-		20		0011110144263	slice:20
+Private Selection Chef's Blend Shredded Cheese Thick Cut	393	25	3.6	28.6	0	0	17.9	0	4	235	28		0011110083890	cup:112
+Private Selection Extra Large Enriched Sandwich Buns	308	9	55.1	4.5	5.1	2.6	0.6	538	4	282 481 517	78		0011110080936	bun:78
+Private Selection Honey Oat Wide Pan Bread	289	11.1	53.3	3.3	8.9	4.4	0	556	-		45		0011110084958	slice:45
 Private Selection Italian Pappardelle	357	12.5	73.2	0.9	3.6	3.6	0	0			56		0011110134202
-Private Selection Tomato Bisque Soup	131	1.6	9	9.8	5.7	0.8	6.1	273	-		245		0011110665010
-Private selection Toasted sesame water crisp crackers	70	1	11	2	0	6.7	0	16	3		15		0011110086228
-Reese Select Hearts of Palm	35	3	6	0	2	2	0	240	3	330	100		0070670005254
-Reser's Main St Bistro Select Baked Scalloped Potatoes	150	5	10	10.7	1.4	0.7	6.4	329	4	234	140		0071117617191
+Private Selection Tomato Bisque Soup	131	1.6	9	9.8	5.7	0.8	6.1	273	-		245		0011110665010	cup:245
+Private selection Toasted sesame water crisp crackers	70	1	11	2	0	6.7	0	16	3		15		0011110086228	cracker:3.8
+Reese Select Hearts of Palm	35	3	6	0	2	2	0	240	3	330	100		0070670005254	piece:50
+Reser's Main St Bistro Select Baked Scalloped Potatoes	150	5	10	10.7	1.4	0.7	6.4	329	4	234	140		0071117617191	cup:280
 Signature Select Alfredo Pasta Sauce	113	1.6	6.5	8.1	3.2	0	2.4	613	4	415			0021130176168
-Signature Select Cobb Salad	107	5.3	3.9	7.8	2.4	0.5	1.9	383	4	250 262 301 316 326 407 410 412 415	206		0021130336722
-Signature Select Garlic Basil Classic Italian Style Pasta Sauce	72	1.6	8.8	3.6	4	1.6	0	328	3	330	125		0021130493418
+Signature Select Cobb Salad	107	5.3	3.9	7.8	2.4	0.5	1.9	383	4	250 262 301 316 326 407 410 412 415	206		0021130336722	bowl:206
+Signature Select Garlic Basil Classic Italian Style Pasta Sauce	72	1.6	8.8	3.6	4	1.6	0	328	3	330	125		0021130493418	cup:250
 Specially Selected Caramel stroopwafels	436	2.6	66.7	15.4	38.5		9	231	4	1400 322 330 471 500	39		4099100129632
 Specially Selected Caramelised Onion Pork sausages	332	15	9.8	25.6	8.8	0.8	9.2	392	4	160c 220 223 300 450			4088600547329
 Specially Selected Garlic Vinaigrette	400	0	23.3	36.7	20	0	3.3	200	4	401			4099100141580
-Specially Selected Indulgent Greek Lemon Flavored Yogurt with Honey with Other Natural	124	4.1	14.7	4.7	13.5		2.9	62	4	440	170		4099100247848
+Specially Selected Indulgent Greek Lemon Flavored Yogurt with Honey with Other Natural	124	4.1	14.7	4.7	13.5		2.9	62	4	440	170		4099100247848	cup:253.7
 Specially Selected Mini Naan Flatbread	311	8.9	51.1	7.8	4.4	2.2	1.1	733	4	101 1400 341 500	45		4099100072518
-Specially Selected Rigatoni Pasta di Gragnano P.G.I	187	7.2	36.9	0.7	1.7	1.8	0.1	0	1		150		4061464626164
-Specially selected Galletti bronze cut	364	12.7	76.4	1.8	3.6	3.6		0			55		4069366108962
-Alexia Yukon select hashed browns with onion, garlic and white pepper	80	1.3	18.7	0	1.3	1.3	0	413			75		0834183007231
+Specially Selected Rigatoni Pasta di Gragnano P.G.I	187	7.2	36.9	0.7	1.7	1.8	0.1	0	1		150		4061464626164	cooked:150
+Specially selected Galletti bronze cut	364	12.7	76.4	1.8	3.6	3.6		0			55		4069366108962	cup:110
+Alexia Yukon select hashed browns with onion, garlic and white pepper	80	1.3	18.7	0	1.3	1.3	0	413			75		0834183007231	cup:100
 Boni Selection Pois chiches	323	20	48	3.5	0		0.4	0	-				5400141039658
-Chef Select Costilla de cerdo / Entrecosto de porco	214	16.2	11.1	11.5	10.8	0.5	4.3	389	4	160c 330 331 450 451	121		4056489757528
-Cobram Estate California Select Extra Virgin Olive Oil	800	0	0	93.3	0		13.3	0	2		15	1	0852696002369
-Kemps Select 2% Reduced Fat Milk	55	3.4	5.5	2.1	5.1	0	1.3	53	1		236	1	0041483021779
+Chef Select Costilla de cerdo / Entrecosto de porco	214	16.2	11.1	11.5	10.8	0.5	4.3	389	4	160c 330 331 450 451	121		4056489757528	half rack:121
+Cobram Estate California Select Extra Virgin Olive Oil	800	0	0	93.3	0		13.3	0	2		15	1	0852696002369	tbsp:15
+Kemps Select 2% Reduced Fat Milk	55	3.4	5.5	2.1	5.1	0	1.3	53	1		236	1	0041483021779	cup:236
 Lidl Chef Select High Protein Salat Shaker Rote Linsen & Hähnchen	95	7	12.7	1.1	6	3.2	0.2	0	4	415			4335619504202
-Oreo Selena's Chocolate & Cinnamon Creme Cookies	483	3.5	69	24.1	41.4	3.5	8.6	207	4	322 500	29		0044000081683
+Oreo Selena's Chocolate & Cinnamon Creme Cookies	483	3.5	69	24.1	41.4	3.5	8.6	207	4	322 500	29		0044000081683	cookie:14.5
 Private Selection Enriched Rustic White Sliced Wide Pan Bread	286	8.9	48.9	4.4	8.9	2.2		267	4	282 341 481 517	45		0011110084156
-Private Selection Italian Cavatappi	357	12.5	73.2	0.9	3.6	3.6	0	0	1		56		0011110090102
+Private Selection Italian Cavatappi	357	12.5	73.2	0.9	3.6	3.6	0	0	1		56		0011110090102	cup:84
 Private Selection Mexican Style Blend Shredded Cheese	357	21.4	3.6	25	3.6	0	17.9	679	4	235			0011110109989
-Private Selection Smoked Wildflower Honey Turkey Breast	102	16.9	5.1	0.8	5.1	0	0.3	780			59		0011110628756
-Private Selection Whole grain garlic mustard	200	0	20	10	0	0	0	1100	4	415	5		0011110783950
-Rice Select Sushi Rice	356	6.7	77.8	0		2.2	0	0			45		0074401410416
-Safeway Select Medium southwest salsa	48	0	9.7	0	3.2	1.6	0	645	-		31		4099100318692
-Seven Select Replenish Zero Electrolyte Hydration Beverage	1	0	0.1	0	0	0	0	47	4	110 330 331 414 950 955	828		0052548704131
-Signature SELECT Entertaining Crackers Wheat	467	6.7	66.7	20	6.7	6.7	0	1000	4	223 500 503	15		0021130306022
+Private Selection Smoked Wildflower Honey Turkey Breast	102	16.9	5.1	0.8	5.1	0	0.3	780			59		0011110628756	slice:19.7
+Private Selection Whole grain garlic mustard	200	0	20	10	0	0	0	1100	4	415	5		0011110783950	tsp:5
+Rice Select Sushi Rice	356	6.7	77.8	0		2.2	0	0			45		0074401410416	cup:180
+Safeway Select Medium southwest salsa	48	0	9.7	0	3.2	1.6	0	645	-		31		4099100318692	tbsp:15.5
+Seven Select Replenish Zero Electrolyte Hydration Beverage	1	0	0.1	0	0	0	0	47	4	110 330 331 414 950 955	828		0052548704131	bottle:828
+Signature SELECT Entertaining Crackers Wheat	467	6.7	66.7	20	6.7	6.7	0	1000	4	223 500 503	15		0021130306022	cracker:5
 Signature Select Four cheese Alfredo pasta sauce	97	1.6	6.5	7.3	3.2	0	2.4	613	4	330 415	62		0021130176182
-Signature Select Light + Fit Greek Boston Cream Pie	53	8	5.3	0	4.7	0		30	4	202 296 331 950 955	150		0036632038081
-Signature Select Lite Sugar Free Original Syrup	15	0	5	0	0	0	0	55	4	150c 200 211 338 415 420 452 466 950 955	30	1	0021130465330
-Signature Select Old-Fashioned Oats	375	12.5	67.5	6.2	0	10	1.2	0	1		40		0021130281213
-Signature Select Protein Almond Coconut Bar	450	25	40	25	17.5	5	8.8	375	4	270 322 392 422	40		0021130283590
+Signature Select Light + Fit Greek Boston Cream Pie	53	8	5.3	0	4.7	0		30	4	202 296 331 950 955	150		0036632038081	container:150
+Signature Select Lite Sugar Free Original Syrup	15	0	5	0	0	0	0	55	4	150c 200 211 338 415 420 452 466 950 955	30	1	0021130465330	tbsp:15
+Signature Select Old-Fashioned Oats	375	12.5	67.5	6.2	0	10	1.2	0	1		40		0021130281213	cup:80
+Signature Select Protein Almond Coconut Bar	450	25	40	25	17.5	5	8.8	375	4	270 322 392 422	40		0021130283590	bar:40
 Signature Select Select refried black beans	85	5.4	15.4	0.8	0.8	3.8	0	469	3		130		0021130198887
 Signature Select Sourdough Bread Thin Sliced	250	7.1	50	3.6	3.6	0	0	482	-		28		0021130139279
-Signature Select Spinach	24	2.4	3.5	0	0	2.4	0	76	1		85		0021130981342
+Signature Select Spinach	24	2.4	3.5	0	0	2.4	0	76	1		85		0021130981342	cup:42.5
 Specially Selected Ahi Tuna Steaks	115	25.6	0	0.9			0			330	113		4099100095012
-Specially Selected Brioche Bagels	283	9.1	49.5	6.1	5.1	2	3	606	4	202 282	99		4099100174946
+Specially Selected Brioche Bagels	283	9.1	49.5	6.1	5.1	2	3	606	4	202 282	99		4099100174946	bagel:99
 Specially Selected Caramel Desserts	367	3.3	38.3	21.7	28.3	1.7	13.3	250	-		60		4099100261301
 Specially Selected Mini Naan Garlic Flatbread	311	11.1	51.1	7.8	4.4	2.2	2.2	778	4	1400 341 500	45		4099100317701
 Tasteful Selections Bite-Size Creamers Sunburst Blend Potatoes	80	1.8	17.3	0	0.9	0.9	0	0	3		110		0826088796501
 Chef Select Meat Feast Pasta	161	9.9	9.6	8.7	0.5	2.3	4	1	-		528		4335619273658
-Kroger, fresh selections, leafy romaine, romaine lettuce & leaf	18	1.2	3.5	0	2.4	1.2	0	18	1		85		0011110910462
+Kroger, fresh selections, leafy romaine, romaine lettuce & leaf	18	1.2	3.5	0	2.4	1.2	0	18	1		85		0011110910462	cup:42.5
 Lidl Preferred Selection Almond brittle	530	15.7	45.5	30.4	33.6	5.6	2.6	0			100		4335619027817
 Private Selection Original Goat Cheese Log	250	17.9	3.6	21.4	0	0	12.5	393	3		28		0011110650023
-Private Selection Petite Gold Potatoes	47	1.2	10.6	0	0.6	1.2			1		170		0011110795427
-Private Selection Traditional Feta Cheese Crumbles	250	21.4	7.1	14.3	3.6	0	8.9	1214	3		28		0011110628565
-Rice Select Tri-Color Orzo	375	12.5	75	1.8	5.4	3.6		36	1		56		0074401701415
+Private Selection Petite Gold Potatoes	47	1.2	10.6	0	0.6	1.2			1		170		0011110795427	bag:680
+Private Selection Traditional Feta Cheese Crumbles	250	21.4	7.1	14.3	3.6	0	8.9	1214	3		28		0011110628565	tbsp:14
+Rice Select Tri-Color Orzo	375	12.5	75	1.8	5.4	3.6		36	1		56		0074401701415	cup:169.7
 Seven Select Replenish Zero Lemon Lime	1	0	0.1	0				47	4	102 330 331 950 955	828	1	0052548529673
-Signature SELECT Low Sodium Black Beans	85	5.4	15.4	0	0.8	3.8	0	100	4		130		0021130340163
-Signature Select Flour Tortillas Burrito Style	299	9	50.7	6	3	4.5	2.2	910	4	200 297 450 466 500	67		0021130502745
-Signature Select Granulated Pure Cane Sugar	375	0	100	0	100	0	0	0	2		8		0021130250066
+Signature SELECT Low Sodium Black Beans	85	5.4	15.4	0	0.8	3.8	0	100	4		130		0021130340163	cup:260
+Signature Select Flour Tortillas Burrito Style	299	9	50.7	6	3	4.5	2.2	910	4	200 297 450 466 500	67		0021130502745	tortilla:67
+Signature Select Granulated Pure Cane Sugar	375	0	100	0	100	0	0	0	2		8		0021130250066	tsp:4
 Signature Select Honey Graham Crackers	419	6.5	77.4	9.7	22.6	3.2	1.6	442	4	221 322 341 500	31		0021130306183
-Signature Select Instant Oatmeal Cereal, Original	393	14.3	67.9	7.1	3.6	10.7	0	272	4	150c 412	28		0021130282562
-Signature Select Sweetened Caramel Corn Rice Cakes	385	7.7	84.6	0	23.1	0	0	234	4	150c 322	13		0021130298334
+Signature Select Instant Oatmeal Cereal, Original	393	14.3	67.9	7.1	3.6	10.7	0	272	4	150c 412	28		0021130282562	packet:28
+Signature Select Sweetened Caramel Corn Rice Cakes	385	7.7	84.6	0	23.1	0	0	234	4	150c 322	13		0021130298334	cake:13
 Seven Select Replenish Electrolyte Hydration Beverage Slurpee Mix-Up Cherry & Blue	17	0	4.2	0	4.2			47	4	129 133 330 331	360	1	0052548593995
 Eden, selected 100% whole buckwheat pasta	175	6.1	34.2	1.3		1.8		9	1		114		0024182201550
-Emporium Selection Brie Imported Soft Ripened Cheese	321	17.9	7.1	25	0	0	16.1	464	3		28		4061461913755
+Emporium Selection Brie Imported Soft Ripened Cheese	321	17.9	7.1	25	0	0	16.1	464	3		28		4061461913755	in. cube:28
 Lindt Signature Selections, Milk Chocolate Caramel	452	4.8	66.7	19.1	52.4	0	11.9	266	4	322	42		0009542013561
-Private selection Thin crust pizza	248	6.8	33.1	9.8	3.8	2.3	2.3	474	4	1105 270	133		0011110889157
-Rice Select Brown jasmati rice	349	7	74.4	3.5	0	4.7	0	0			43		0074401304302
-Roundy's, select, new england style clam chowder	57	1.6	9.4	1.6	0.4	0.8	0.6	363	4	171	245		0011150094566
+Private selection Thin crust pizza	248	6.8	33.1	9.8	3.8	2.3	2.3	474	4	1105 270	133		0011110889157	pizza:532
+Rice Select Brown jasmati rice	349	7	74.4	3.5	0	4.7	0	0			43		0074401304302	cup:172
+Roundy's, select, new england style clam chowder	57	1.6	9.4	1.6	0.4	0.8	0.6	363	4	171	245		0011150094566	cup:245
 Signature SELECT BEEF JERKY Original	286	35.7	17.9	3.6	17.9	0	0	2214	4		28		0021130294787
-Signature Select Blackberry Preserves	250	0	65	0	60	0	0	0	4	440	20		0021130462681
+Signature Select Blackberry Preserves	250	0	65	0	60	0	0	0	4	440	20		0021130462681	tbsp:20
 Signature Select Potato gnocchi	164	4.3	35.7	0.7		1.4		557	4	200 270	140		0021130507276
-Specially Selected Mediterranean Flatbread	242	9.4	36.2	7.4	1.3	1.3	2	517	4	270 330	149		4061461868574
-Specially Selected Organic Spaghetti	357	12.5	71.4	1.8	1.8	3.6	0	0	-		56		4061459097689
-Private Selection Basil Pesto	509	0	5.3	52.6	0		52.6	18	-		57		0011110656681
+Specially Selected Mediterranean Flatbread	242	9.4	36.2	7.4	1.3	1.3	2	517	4	270 330	149		4061461868574	flatbread:298
+Specially Selected Organic Spaghetti	357	12.5	71.4	1.8	1.8	3.6	0	0	-		56		4061459097689	once:28
+Private Selection Basil Pesto	509	0	5.3	52.6	0		52.6	18	-		57		0011110656681	cup:228
 Private Selection Colossal Blueberries	0	0	0	0	0	0	0	0					0011110039316
-Private Selection Sourdough Loaf	214	7.1	42.9	0	0	1.8	0	518	-		56		0011110626691
+Private Selection Sourdough Loaf	214	7.1	42.9	0	0	1.8	0	518	-		56		0011110626691	th loaf:391.6
 Seven Select Green Tea With Ginseng & Honey	37	0	9.2	0	9.2			13	4	330	707	1	0052548590376
 Specially Selected (Aldi) Garlic stuffed olives	143	0	3.6	14.3	0	0	3.6	1714	-				4099100254471
 Specially Selected Vanilla Crème Brûlée	223	4.9	20.4	14.6	18.4	0	7.8		4	407			4099100342826
-Waitrose Baklava Selection	484	5.6	53.1	27.4	26.5	1.7	3.9	122	-		17		5063210059348
+Waitrose Baklava Selection	484	5.6	53.1	27.4	26.5	1.7	3.9	122	-		17		5063210059348	piece:17
 7 Select Cold organic pressed juice	48	0.7	11.4	0	7.5	2.9		19			414	1	0052548613150
 7 Select Sour watermelon wedges	333	0	84.8	0	57.6		0	45	-				0052548692414
 Chef Select Cheesy Chicken Pasta	171	8.6	18.5	6.6	2.5	1.8	2.4	224	-		334		4335619370562
 Chef Select SUSHI WRAP mit Thunfischsalat und Paprika	169	5.8	22.3	6.1	6.3	0.7	0.6	504	4	262 330 420 422	100		4335619352933
 Continente Seleção Tiras de Salmão Fumado	203	23	0.5	12.2			1.9	1416	-		25		5601312992363
 Private Selection Basilico tomato and basil sauce	56	0.8	9.5	0.8	6.3		0	262	-				0011110864529
-Private Selection Gourmet Strawberry Preserves	250	0	65	0	60	0	0	0	-		20		0011110123411
+Private Selection Gourmet Strawberry Preserves	250	0	65	0	60	0	0	0	-		20		0011110123411	tbsp:20
 Private Selection Sweet Hawaiian Extra Large Sandwich Buns	338	10.8	56.8	5.4	6.8	2.7	1.4	338	-				0011110114549
 Private Selection Wide pan bread	311	11.1	57.8	5.6	11.1	2.2	1.1	533	-				0011110113931
 Rice Select Premium Black Rice	378	8.9	75.6	3.3	0		0	0	-				0074401252733
 Seven Select Screamin' Jalapeño	286	35.7	28.6	3.6	28.6	0	0	1321	-		28		0052548526269
 Signature SELECT Reduced Fat milk	52	3.2	4.8	2	4.8		1.2	50	-		252		0688267008634
 Signature select frosted flakes sweetened flakes of corn cereal	390	4.9	90.2	0	36.6	0		463	-		41		0021130174768
-Simple Truth Organic Artisan Style rustic Potato - PRIVATE SELECTION - PRIVATE SELECTION -	594	21.9	21.9	53.1	6.2	9.4	4.7	0	-		32		01119213
-Specially Selected All Butter Croissants	351	7	47.4	15.8	7	1.8	8.8	333	-		57		4069365174241
+Simple Truth Organic Artisan Style rustic Potato - PRIVATE SELECTION - PRIVATE SELECTION -	594	21.9	21.9	53.1	6.2	9.4	4.7	0	-		32		01119213	tbsp:16
+Specially Selected All Butter Croissants	351	7	47.4	15.8	7	1.8	8.8	333	-		57		4069365174241	croissant:57
 Specially Selected Paccheri Rigati	375	14.3	73.2	1.8	3.6	3.6	0	0	-		56		4061463081384
-Specially Selected Romana Cheese Crisps	500	17.9	53.6	25	3.6	3.6	22.7	607	4	392	28		4069366215752
-Specially Selected Macaroni & Cheese Fall Harvest	370	14.1	66.3	4.9	1.1	1.1	2.2	1043	4	270 330	92		4061462901072
+Specially Selected Romana Cheese Crisps	500	17.9	53.6	25	3.6	3.6	22.7	607	4	392	28		4069366215752	crisp:2.8
+Specially Selected Macaroni & Cheese Fall Harvest	370	14.1	66.3	4.9	1.1	1.1	2.2	1043	4	270 330	92		4061462901072	cup:122.7
 Taitau Exclusive Selection 72 Dark Chocolate	600	10	35	40	30	10	25	0	-				4779021230630
 Boni Selection Light margarine	226	0.5	0	25	0	0	14	142	-		10		5400141472714
-Private Selection Beef Bulgogi with Rice	132	5.8	20.9	2.6	5.8	1	0.5	264	4	270 414	311		0011110143600
+Private Selection Beef Bulgogi with Rice	132	5.8	20.9	2.6	5.8	1	0.5	264	4	270 414	311		0011110143600	bowl:311
 Private Selection Cavatapi	357	12.5	73.2	0.9	3.6	3.6	0	0			56		0011110120656
-Private Selection Croissant Loaf	325	7	39.5	16.3	4.7	2.3	9.3	279			43		0011110618009
-Private Selection Medium Shells	357	12.5	73.2	0.9	3.6	3.6					56		0011110120601
-Signature select blueberry flavored cereal bars	351	2.7	64.9	8.1	32.4	2.7	2.7	243	4	296 330 341 401 415 422 461 491	37		0021130152773
-Signature select oats and more with honey	385	7.7	84.6	3.8	18.6	4.7		395	4	306	43		0021130281251
+Private Selection Croissant Loaf	325	7	39.5	16.3	4.7	2.3	9.3	279			43		0011110618009	slice:43
+Private Selection Medium Shells	357	12.5	73.2	0.9	3.6	3.6					56		0011110120601	cup:74.7
+Signature select blueberry flavored cereal bars	351	2.7	64.9	8.1	32.4	2.7	2.7	243	4	296 330 341 401 415 422 461 491	37		0021130152773	bar:37
+Signature select oats and more with honey	385	7.7	84.6	3.8	18.6	4.7		395	4	306	43		0021130281251	cup:43
 Specially Selected Lavender Honey Sheep's Milk Cheese	282	14.1	10.6	21.2	10.6		12.3	353	-				4061462619625
-Tesco Houmous Selection	213	5.2	13.5	14.3	3.7	4.6	1.4		-		60		5059697696145
+Tesco Houmous Selection	213	5.2	13.5	14.3	3.7	4.6	1.4		-		60		5059697696145	pot:60
 Avril Selections Galettes sarrasin	387	13.3	73.3	3.3	1.3	6.7	0.7	233	-		15		0083747004821
 Deli Select Chicken Salad Malted Bread	140	10.4	19.1	2.9	1.4	1.7	0.4	237	-				10251676
 German cooked sausages selection	270	12.3	0.5	25.9		0.5		21	4	250 251 262 300 301 331	100		00494908
-Private selection Margherita	222	9	30.6	6.9	6.2	2.1	2.8	403	-		144		0011110136862
+Private selection Margherita	222	9	30.6	6.9	6.2	2.1	2.8	403	-		144		0011110136862	pizza:432.4
 Specially Selected Pumpkin Scones	354	4.2	60.4	12.5					-		48		4069365081754
 Boni Selection Linzen-Crisp's De Lentilles Sweet Chili	398	25	59.5	8.5	3	12	1		-				5400141662900
 Chef Select Salad Mix Ruby	25	1.7	4.9	0.2	1.2	1.7		52	-				4335619089167
 Continente Seleção Sorvete Framboesa	126	0.4	30.5	0.4	27.2	0.6	0.3		-				5601312513001
-Fox's Classic Biscuit Selection	506	5.3	67.6	24.1	35.3	2.9	12.9	206	-		17		5010035002189
+Fox's Classic Biscuit Selection	506	5.3	67.6	24.1	35.3	2.9	12.9	206	-		17		5010035002189	biscuit:17
 Private Selection Black Diamond Watermelon	30	0.6	7.6	0.2	6.2				-				0011110649591
-Private Selection Cacio E Pepe Creamy Macaroni And Cheese	317	11.8	44.7	10.6	5.9	2.4	4.1	882	-		85		0011110137517
-Private Selection Dark Chocolate Chip with Sea Salt Granola Clusters	433	6.7	66.7	13.3	26.7	6.7	6.7	300	-		30		0011110153685
+Private Selection Cacio E Pepe Creamy Macaroni And Cheese	317	11.8	44.7	10.6	5.9	2.4	4.1	882	-		85		0011110137517	box:340.2
+Private Selection Dark Chocolate Chip with Sea Salt Granola Clusters	433	6.7	66.7	13.3	26.7	6.7	6.7	300	-		30		0011110153685	cup:90.1
 Select Whole Rolled Oats	369	9.1	68.8	10.6	1.5	9.5	1.2	0	-		100		4898118946497
 Selection Beignes glaces	391	6.5	52.2	19.6	19.6	2.2	8.7	217	-		46		0059749996358
 Selection La Mere Poulard	516	6.5	67.7	22.6	22.6	3.2	12.9	210	-		31		0639460408998
-Signature Select Salt	0	0	0	0				3933	-		15		0021130520343
+Signature Select Salt	0	0	0	0				3933	-		15		0021130520343	tsp:60
 Specially Selected 2 Slow Roasted Tomato & Halloumi Burgers	175	5.5	23.6	7.7	6.1	5.7	1.9		-				4061459010190
 Specially Selected Double Egg Mayonnaise Bloomer	220	9.7	18.7	11.4	1.6		2.1		-				4061462983856
-Specially Selected Marcona almonds	564	21.2	17.6	52.9	3.5	10.6	3.5	406	-		28		4061461994860
+Specially Selected Marcona almonds	564	21.2	17.6	52.9	3.5	10.6	3.5	406	-		28		4061461994860	piece:3.5
 Specially Selected Mini Éclairs Dessert Pastry	259	3.7	24.7	17.3	16	3.7	9.9	43	-				4099100115437
 Tesco 12 Piece Chinese Selection: Prawn toast (only)	360	12.4	30.7	26	1.3	0.2	2.7	17	-		204		5063446484075
 Chef Select Lasagna Boloñesa Bolonhesa	44	2.1	4.9	1.9		0.3	0.6	200	-		300		4335619153929
 Oikos Greek Yogurt selecto	93	8	8	3.3	6.3	0	2.1	30	-		150		7506443108943
 Private Selection Mini Sourdough Round	214	7.1	44.6	0	1.8	1.8	0	536	-		56		0011110613721
-Private Selection Smoked King Salmon	293	19.2	1	24.2	1	1	4	909	-		99		0011110641359
+Private Selection Smoked King Salmon	293	19.2	1	24.2	1	1	4	909	-		99		0011110641359	package:99
 Tesco Finest 12 Macaron Selection	450	8.3	55.1	21.4	51.4	1.9	7.4	0	-				5063446501062
 Chef Select Mrkvový šalát s ananásom	63	0.5	14.8	0.2	12	2		39	-		350		4335619276130
-Lidl Preferred Selection Green Olives	167	0	0	16.7					-		15		4056489781844
+Lidl Preferred Selection Green Olives	167	0	0	16.7					-		15		4056489781844	olive:7.5
 Member’s Selection Soy Milk	38	2.9	3.3	1.7	2.5	0.4	0.2	35	-		240	1	0607766677691
-Private Selection Arrabbiata Pasta Sauce	58	1.7	7.5	2.5	5	2.5	0.4	467	-		120		0011110151735
-Private Selection Chipotle Pepper Hummus	233	6.7	20	16.7	3.3	3.3	0	533	-		30		0011110619778
+Private Selection Arrabbiata Pasta Sauce	58	1.7	7.5	2.5	5	2.5	0.4	467	-		120		0011110151735	cup:240
+Private Selection Chipotle Pepper Hummus	233	6.7	20	16.7	3.3	3.3	0	533	-		30		0011110619778	tbsp:15
 Selection Red Split Lentils	371	22.9	62.9	2.9		11.4			-		35		0059749952521
 Seven Select Peanuts Roasted & Salted	571	25	16.1	50	5.4	8.9	6.2	625	-		56		0052548525972
-Signature Select Apples & Cinnamon Instant Oatmeal	371	8.6	77.1	4.3	34.3		0	486	-		35		0021130315697
-Signature Select Slightly Dipped Onions Dark Chocolate	531	12.5	40.6	40.6	25	9.4	12.5	406	-		32		0021130362301
+Signature Select Apples & Cinnamon Instant Oatmeal	371	8.6	77.1	4.3	34.3		0	486	-		35		0021130315697	packet:35
+Signature Select Slightly Dipped Onions Dark Chocolate	531	12.5	40.6	40.6	25	9.4	12.5	406	-		32		0021130362301	piece:2.1
 Specially Selected Sea Salt, Black Pepper And Sicilian Lemon Tortillas	484	6.8	59.6	22.8	2.4	6.8	2	392	-		25		4069365725801
 Tesco finest Crunchy & Juicy Fruit & Nut Selection	488	13.8	33.4	31.7	32.4	7	2.7	8	-		30		5063250553332
-Preferred Selection Madagascar Dark Chocolate	600	10	46.7	40	26.7	10	23.3	0	4		30		20261375
+Preferred Selection Madagascar Dark Chocolate	600	10	46.7	40	26.7	10	23.3	0	4		30		20261375	piece:10
 Specially selected- Aldi Chicken, Ham And Hock Leek Pies	280	10.9	21.1	16.5	0.3	1.6	6.3	212	4	160a 251 301 450 451 471	200		4088600199986
 Specially Selected Buffalo Milk Ricotta & Spinach Ravioli	258	8.9	32.9	9.8	2.6	1.5	6.4	447	4	1105 330	125		4088600321233
 Chef Select Spinach & ricotta tortelloni	258	8.5	36.3	7.5	6	5.4	3.3	358	4				4056489523970
-Chef Select Penne Beef Bolognese	151	8.4	19.2	4.1	2.5	1.9	1.8	0	4	160b	308		4056489902775
+Chef Select Penne Beef Bolognese	151	8.4	19.2	4.1	2.5	1.9	1.8	0	4	160b	308		4056489902775	container:308
 Chef Select Chicken Meatballs & Tomato Pasta	121	6.9	16.6	2.6	1.1	1.7	0.5	220	3		370		4335619370159
-Chef Select Stone baked Margherita Pizza	256	13.2	29.5	8.6	2.3	3.1	5.4	425	4	170 300 330	100		4056489824190
+Chef Select Stone baked Margherita Pizza	256	13.2	29.5	8.6	2.3	3.1	5.4	425	4	170 300 330	100		4056489824190	pizza:200
 Peter's Yard Sourdough Crispbread Selection	367	13	69	2.8	4	8.1	1.2	640	3				5060198820892
 Specially Selected Emmental & Asparagus Parcels	271	7.2	22.7	16.2	1.9	2.8	8.5	368	4	160a 461 471	190		4088600284859
 Specially Selected Golden apricot conserve	246	0.5	60.5	0.1	59.7	0.9	0	0	4	300 440	15		4088600098760
@@ -984,12 +984,12 @@ Asda Fruit and nut selection	428	11	31	28	28	3.4	5	4	3	220	100		5057172859702
 Chef Select Pulled BBQ chicken	102	6.8	16.1	1.7	5.7	2.5	0.3	177	4	202 330	360		4056489757870
 Chef Select Tomato & Mozzarella Frittata	185	8.7	7.4	13.1	1.5	1.6	4.3	277	3		130		4056489709275
 Specially Selected Aldi Lemon Curd	333	2.7	56	10.7	41.9	0	11.6	98	4	331	15		4061459883770
-Specially Selected Aldi Mushroom & Truffle Pinsa	213	8.1	30.5	6.2	1	1.4	2.8	421	4	330	202		4061461135546
+Specially Selected Aldi Mushroom & Truffle Pinsa	213	8.1	30.5	6.2	1	1.4	2.8	421	4	330	202		4061461135546	half pizza:202
 Specially Selected Authentic Spanish Chorizo Ring	461	22	1.1	40	1.1	1.8	15	1640	4	250 252 301	30		4088600031071
-Specially Selected British Wagyu Burgers	195	16.4	1.9	13.2	0.3	0.7	5.1	282	4	221 301	170		4088600562445
-Specially Selected Mild & Delicate Smoked Salmon	205	23.8	1.1	11.5	0.1	0.5	3	1251	3		50		4088600553351
+Specially Selected British Wagyu Burgers	195	16.4	1.9	13.2	0.3	0.7	5.1	282	4	221 301	170		4088600562445	burger:170
+Specially Selected Mild & Delicate Smoked Salmon	205	23.8	1.1	11.5	0.1	0.5	3	1251	3		50		4088600553351	pack:100
 Specially Selected Tomato & Lentil	81	3	8.1	3.5	3.8	2.9	0.9	0	3		300		4061462616754
-Chef Select 6 Large Vegetable Spring Rolls	198	3	25.4	8.9	4.4	2.2	1.5	437	3		54		4056489902553
+Chef Select 6 Large Vegetable Spring Rolls	198	3	25.4	8.9	4.4	2.2	1.5	437	3		54		4056489902553	roll:54
 Tesco finest Fruit and Nut Selection	473	12	38.4	28.3	37.4		2.3	4	3	220	40		5057967013982
 Aldi Specially Selected Specially Selected Paprika Hand Cooked Crisps	500	7.7	51.3	28	1.7		2	267	4	330	30		4088600569390
 Chef Select Mashed Potato	87	2	12.1	3.1	1.5	1.3	2	2246	3		100		4056489046363

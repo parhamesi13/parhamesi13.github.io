@@ -25,18 +25,18 @@ Marque Repère Pains complets pour hamburgers x 4	292	8	45	5.7	7.9	6.2	1	511	4	2
 Petitjean Garniture pour bouchées à la Reine	114	4	8.8	6.9	0.5	0.5	2.7	340	4	300			3038353920109
 Croûtons ronds frits pour soupe nature 2x90g - 180g	528	7.8	55	30	3.8	3.3	2.6	352	4				3256220360531
 Amora Sauce pour Cheeseburger Flacon Souple 250g	411	0.9	7.7	43	4.6	0.5	3.7	720	4	160 270 385 415	15	1	8720182748492
-Orville Redenbacher's Orville redenbacher pour over movie theater butter popcorn	545	3	45.5	42.4	0	9.1	13.6	1000	4	160a 319 330	33		0027000485392
-Simply Natural Sauce Pour Pâtes Biologique Aux Tomates Et Au Basilic	380	42	36	8	8	18	2	0	1		50		0628110422026
+Orville Redenbacher's Orville redenbacher pour over movie theater butter popcorn	545	3	45.5	42.4	0	9.1	13.6	1000	4	160a 319 330	33		0027000485392	tbsp:16.5
+Simply Natural Sauce Pour Pâtes Biologique Aux Tomates Et Au Basilic	380	42	36	8	8	18	2	0	1		50		0628110422026	package:200
 Bob's Red Mill Préparation pour Scones Écossais à l’avoine et aux raisins	364	8.5	74.5	2.1	23.4	6.4	0	735	4	450 500	47		0039978302564
-Avril Naturellement Sélectionnée Sauce pour pâtes Puttanesca biologique	56	1.6	5.6	3.2	5.6	1.6	0.4	600	3		125	1	0083747003855
+Avril Naturellement Sélectionnée Sauce pour pâtes Puttanesca biologique	56	1.6	5.6	3.2	5.6	1.6	0.4	600	3		125	1	0083747003855	cup:250
 Cirio Sauce pour pâtes au basilic	80	2	11	3	6	1.3	0.4	440	4			1	0822356000554
 Blue dragon Sauce pour sauté boeuf brocoli	143	1.4	31.4	0	25.7		0	1014	4	260 330	70	1	0672774113820
 E.d.smith Garniture pour tarte	107	1.3	25.3	0	21.3	2	0	333	4	150c	75	1	0067200003293
 Favuzzi Sauce Tomate Pour Pizza	72	1.6	8	4	4.8	3.2	0.8	248		330	125	1	0832661000613
 Québon Mélange de crème et de lait pour café 5%	67	2.7	6.7	6.7	6.7	0	2.7	100	1	331	15	1	0055872310573
 Le choix du président Sauce pour pâtes aux quatre fromages	64	2.4	8.8	2.4	4.8	2.4	0.8	376	4	330	125	1	0060383987527
-Liquid IV Mélange pour boisson aux électrolytes citron-lime	312	0	75	0	68.8			3562	4		16		0068259400248
-Robin Hood Brodie farine préparée pour gâteaux et pâtisseries	333	10	73.3	0	0	3.3	0	1067	3		30		0059000014821
+Liquid IV Mélange pour boisson aux électrolytes citron-lime	312	0	75	0	68.8			3562	4		16		0068259400248	sachet:16
+Robin Hood Brodie farine préparée pour gâteaux et pâtisseries	333	10	73.3	0	0	3.3	0	1067	3		30		0059000014821	tbsp:7.5
 Bob’s Ref Mill Mélange pour soupe aux légumes	352	20.4	66.7	1.9	1.9	13	0	0			54		0039978302502
 Compliments Chocolat pour cuisson Sensation	536	7.1	60.7	28.6	42.9	1	17.9	0			28		0623682112344
 Marzetti Trempette pour légumes	387	3.2	9.7	38.7	3.2	0	9.7	774	4	202 270 415 428	30		0070200588455
@@ -63,7 +63,7 @@ Arrabiata sauce pour pâtes	72	1.6	8.8	3.2	4.8	1.6	0.3	376	-				0059749980081
 Chocolat trempette pour fruits	289	2.6	65.8	2.6	42.1		1.3	224	-				0070200588301
 Glaçage pour fraises fraîches	333	0	66.7	0	0	0	0	2000	-				0030893001082
 Kirkland Boisson pour sportifs	25	0	5.9	0	5.9		0	42	-				0096619676842
-Knorr Condiment pour pâtes	364	18.2	54.5	9.1	18.2	0	3.6	4727	-		6		0055220083111
+Knorr Condiment pour pâtes	364	18.2	54.5	9.1	18.2	0	3.6	4727	-		6		0055220083111	pouch:22
 Preparation pour boisson liquide alohananas coco	0	0	0	0	0		0	0	4	102 129 202 211 330 414 950 955			06816117
 President's Choice Garniture pour salade mélange asiatique	571	28.6	28.6	42.9	0	14.3	4.3	357	-				0060383985653
 President's Choice Saucisse nature pour le déjeuner à base de plantes	156	10	11.1	8.9	1.1		3.9	511	-				0060383002879
@@ -92,7 +92,7 @@ Hot & spicy katsu curry pour over	177	1.6	17.6	10.7	10.5		0.6	744	-				503245771
 Proti Meal Mélange pour repas chaud chili aux légumes	225	16.1	16.2	10.2	3.1	1.8	0.9	440	3		33		00193801
 Land'or Fromage Fondu Pour Tartine	263	9	5	23					4	234 331 339 407 410 450 452			6194049401271
 La Fourche Mélange de graines pour salade	395	14	17	26	14	13.5	4	16	3		10		1000000000152
-Copper Cow Coffee Pour Over Latte PREMIUM VIETNAMESE COFFEE CLASSIC	333	6.7	56.7	6.7	56.7	0	5	103	3		30		0817841020124
+Copper Cow Coffee Pour Over Latte PREMIUM VIETNAMESE COFFEE CLASSIC	333	6.7	56.7	6.7	56.7	0	5	103	3		30		0817841020124	packet:30
 Little Sheep Petit Mouton Sauce Pour Hot Pot 130G	320	20	32	14	8	4	0	10480	4	621 635	25		6935953361738
 Betty Crocker Bisquick Shake 'n Pour Buttermilk Pancake Mix	365	9.5	69.8	4.8	14.3	1.6	2.4	762	4	341 472e 500 541 554	63		0016000194281
 Thai Agri Sauce sucrée et pimentée pour les rouleaux de printemps	286	0.6	71	0	65	0	0	1200		260			0016229911072
@@ -133,7 +133,7 @@ Sauce tomate pour pâtes	50	1	9	2	5		0	0					0850195000060
 Abbott Préparation pour régime liquide	100	5.1	11.1	5.1	0	0	0		-				0055325014003
 Assaisonnement pour soupe de légume	0	0	0	0	0		0	4400	-				8850643057426
 Base de sauce pour poutine	256	7.7	51.3	5.1	0		0	5385	-				0660066500991
-Bergeron Lesix Pourcent Fumé | Smoked	200	33.3	3.3	6.7	0	0	3.3	833	-		30		0062036623721
+Bergeron Lesix Pourcent Fumé | Smoked	200	33.3	3.3	6.7	0	0	3.3	833	-		30		0062036623721	cm cube:10
 Blue Dragon Sauce pour sauté cari chinois	70	1	11	2.5	7		0.2	400	-				0672774400050
 Bonduelle Legumes pour Fajita	24	1.2	7.1	0	2.4		0		-				0055686210465
 Bonduelle Légumes pour Spaghettini	24	1.2	4.7	0	2.4		0		-				0055686210243
@@ -156,7 +156,7 @@ Great Value Sauce pour pâtes épicée	48	1.6	9.6	0.4	5.6	1.6	0.1	352	-				06811
 Great Value Sauce pour steak	133	0	33.3	0	20	0	0	900	-				0628915243260
 Gruau Quaker 1 minute pour la cuisson	400	13.3	66.7	6.7	0	10	1.3	0	-				0055577102022
 Irrésistibles Assaisonnement pour maïs soufflé	333	1.7	66.7	0	16.7		0	8500	-				0059749960786
-K Pour Katrine Gateau Franboise Lyme	336	6.4	30.4	20.8	22.4	4	16	108	-		125		0890142001481
+K Pour Katrine Gateau Franboise Lyme	336	6.4	30.4	20.8	22.4	4	16	108	-		125		0890142001481	cake:748.5
 Knorr Mélange sauce pour pâtes Trois champignons	42	1.7	6.7	0.8	1.7		0.5	450	-				0055220082091
 Marzetti Trempette pour légumes ranch à l'avocat	400	3.3	3.3	40	0		6.7	667	-				0070200854062
 Mr Donair Trousse pour Donair	51	2.1	6.7	1.7	1.6		0.7	105	-				0770343038434

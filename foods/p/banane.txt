@@ -1,7 +1,7 @@
 La Banane Française Bananes	93	1	19.6	0.2	14.8	1.9	0.1	0	1				3347761000670
 Le Choix du Primeur Banane BIO - CAT. 2	89	1.1	23	0.3	12.2	2.6	0.1	0	1				5050372220952
 Danone Hipro banane saveur beurre de cacahuète	56	9.4	4.4	0.1	4	0.1	0.1	43	4	950 955	160		0034361724633
-Alpro Meal To Go Chocolade & Bananensmaak	97	4	11.7	3.5	4	1.7	0.6	59	4	160 418 445	500	1	5411188142034
+Alpro Meal To Go Chocolade & Bananensmaak	97	4	11.7	3.5	4	1.7	0.6	59	4	160 418 445	500	1	5411188142034	bottle:500
 ener Bio Bananen Chips	526	1.8	57	31	17	3.8	28	8	3		10		4305615678474
 Leclerc Biscruit Vital son d’avoine bananes chocolat	484	6.5	64.5	22.6	35.5	6.5	4.8	274	-				0064042003238
 HiPRO Banane Saveur Beurre De Cacahuète	56	9.4	4.4	0.1	4.1	0	0.1		4	150a 440 950 955	160		3033491724633
@@ -20,9 +20,9 @@ Banane de Guadeloupe & Martinique Bananes	93	1.2	20.5	0.3	15	3	0.1	0	1				334776
 Jonhvince Bananes Séchées	540	2	60	32	16		28	0	-				0055144411656
 Andros Compote pomme banane	87	0.4	20	0.2	20	1.8	0	0	3	300	100		3045320083439
 Farmer's Market Gâteau bananes	357	7.1	48.2	16.1	25	1.8	3.6	304	-				0061483012263
-Oikos Yogourt Banane Pro	57	10.3	4	0	3.4	0	0	49	-		175		0053700510164
+Oikos Yogourt Banane Pro	57	10.3	4	0	3.4	0	0	49	-		175		0053700510164	cup:233.3
 Pomme banane bleut	70	0.8	18	0	15.6		0	0	-				0055989069654
-Milbona Yaourt protéiné à la banane sans lactose	74	10	7.3	0.3	6.2	0.1	0.2	87	4	955 968	200		4056489751076
+Milbona Yaourt protéiné à la banane sans lactose	74	10	7.3	0.3	6.2	0.1	0.2	87	4	955 968	200		4056489751076	pot:200
 Carrefour Banane	90	1.1	19.7	0.2	15.6	2.7	0	2	1				3276558440996
 Andros Pomme Banane	68	0.4	17	0.2	17	1.5	0	0	3	300 330	100		3608580006664
 Napolact Pofticios IAURT DE BĂUT CU BANANE și aromă de biscuiti 1,8% grăsime	64	2.9	9.8	1.8	9.5		1.2	24	-		200		5941065016078
@@ -37,8 +37,8 @@ Pom'potes Pomme Banane Fraise	64	0.5	11.8	0.5	10.6	0	0.5	0	1	300	90		30217604031
 Vitabio Cool Fruits Pomme Banane	73	0.8	16	0.2	15	2.1	0	4	1		90		3288130600070
 Bjorg Muesli Énergie (cacao, banane, guarana)	362	11	65	4.8	4.5	9.6	1.3	24					3229820804248
 Iswari Eveil Du Bouddha Acai Banane Fraise sans gluten	414	14	48	16	15	11	1.9	8	1				5600317472894
-Fa!rlife Core Power Lait frappé riche en protéines Banane	170	26	8	4.5	7	1	2.5	280	4	407 452 466 950 955	414	1	0811620024082
-Bick's Rondelles De Piments Bananes Fortes Marinés	17	0.7	3.3	0	0	0	0	1533	3		30		05946107
+Fa!rlife Core Power Lait frappé riche en protéines Banane	170	26	8	4.5	7	1	2.5	280	4	407 452 466 950 955	414	1	0811620024082	bottle:414
+Bick's Rondelles De Piments Bananes Fortes Marinés	17	0.7	3.3	0	0	0	0	1533	3		30		05946107	piece:2.3
 Bama dagligvare as Bananer Bama	120	1	31	0	17	4	0	0			136		00004011
 President's Choice Banane et fraise, céréales d'avoine	357	10.7	78.6	1.8	14.3	10.7	0	11	1		28		0060383186647
 Laiterie de La Baie Crème glacée Festin Banane	152	2.4	14.4	9.6	13.6	1.4	6.4	68	4	102 407 410 433 466 471		1	0067186800176
@@ -78,7 +78,7 @@ Merkur Backshop Vegane Bananenschnitte	246	1.9	33	11	21		3.7	228	4	160a 202 330 
 Carambar and Co. (EDEKA) Kaba Bananen	370	0	93	0	89	0	0	4	-				3664346324458
 Babylove Bio Kiwi & Banane In Birne	68	0.6	13	0.5	11	3	0.1	4	-				4067796171785
 Efko Apfelmus & Banane pur	65	0.6	14	0	6.1				-				9000451007055
-Maxi Fruit congeler fraise banane bleut	50	0.7	12.9	0	7.1	2.1	0	0	-		140		0060383062897
+Maxi Fruit congeler fraise banane bleut	50	0.7	12.9	0	7.1	2.1	0	0	-		140		0060383062897	cup:140
 Dole Bouchées de banane	380	4	90	0	70	10		50	-		50		0065250110305
 Eggo Gaufres choco/banane	300	4.3	45.7	10	11.4	1.4	3.6		-		70		0064100146181
 Maison Valou Gâteau avoine banane amande	55	2.7	5.8	1.2		0.3			-		24		0001001671357
@@ -117,7 +117,7 @@ Fried banane homestyle	550	2.5	65	30	30	5	2.5		-				0099101100030
 Heinz Farley's biscuits banane	412	5.9	76.5	8.8	17.6		0	0	-				0057000029616
 Heinz Heins baby - organic (pear,banane & kiwi)	70	0.8	17.2	0.4	13.3		0		-				0057000034061
 Heinz Purée banane	109	1.6	25.8	0.2	22.7	2.3	0		-				0057000001971
-La Fe Bananes plantain mûres	235	1.2	50.6	3.5	20	2.4	1.2	0	-		85		0023545700938
+La Fe Bananes plantain mûres	235	1.2	50.6	3.5	20	2.4	1.2	0	-		85		0023545700938	piece:28.3
 Les Givrés Republique de bananes	180	2	26	8	21	0.8	5	32	-		125	1	0891840001162
 Love Child yogourt millet poire banane framboises	90	2	18	1.5	11	2	0		-				0858860001152
 Nature Valley Carré à l’avoine pain bananes et chocolat noir	429	5.7	68.6	17.1	28.6		2.9	286	-				0065633514164
@@ -129,8 +129,8 @@ Quaker Muffin banane	327	4.5	48.3	13.3	27	1.9	1.4	320	-				0055577005385
 Quaker bananes et crème	367	10	76.7	5	26.7		1	500	-				0055577113158
 Sunrype Pomme ananas banane	48	0.2	12	0	11.6	0	0		-				0057961020714
 Val Nature Barre tendre banane et brisures de chocolat	346	7.7	76.9	7.7	15.4		1.9	288	-				0065633156821
-GoGo squeeZ Gourde pomme banane	67	0.4	15.6	0	11.1	1.1			-		90		0848860051066
-Charlotte’s Banana Parfait A La Banane	274	1.8	31.9	15	23	0	10.6	150	-		113		0628834871520
+GoGo squeeZ Gourde pomme banane	67	0.4	15.6	0	11.1	1.1			-		90		0848860051066	pouch:90
+Charlotte’s Banana Parfait A La Banane	274	1.8	31.9	15	23	0	10.6	150	-		113		0628834871520	th parfait:904
 Genetik Nutrition Choco Banane	394	16.7	51.1	13.3	11.1	5.6	3.3	42	-		90		05404911
 Genetik Nutrition Protein Bar - Banane Chocolate	394	16.7	51.1	13.3	11.1	5.6	3.3	42	-		90		0404753001336
 Banane Chocolaté Chip muffins	360	5	48	17	27	2	3	420	-				0627735257440

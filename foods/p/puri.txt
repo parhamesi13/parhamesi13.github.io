@@ -2,9 +2,9 @@ Great Value Purified Drinking Water	0	0	0	0	0	0	0	0	1	500	500	1	0078742040370
 Kirkland Signature Purified Drinking Water	0	0	0	0	0	0	0	0	1	500 501	500	1	0096619756803
 Member's Mark Purified Water	0	0	0	0	0	0	0	0	1		500		0078742051451
 Aquafina Purified Drinking Water	0	0	0	0							500	1	01210806
-Dasani Purified Water	0	0	0	0	0	0	0	769	3		500		0049000027624
+Dasani Purified Water	0	0	0	0	0	0	0	769	3		500		0049000027624	bottle:500
 Sam's purified water	0	0	0	0	0	0	0	0	1				0078742230191
-Kirkland Signature Purified water	0	0	0	0					1	500 501	500		0096619879045
+Kirkland Signature Purified water	0	0	0	0					1	500 501	500		0096619879045	bottle:500
 Wellsley farms purified water	0	0	0	0	0	0	0	0					0888670034033
 Aldi Purified Water minerals added for tasted	0	0	0	0	0	0	0	0	1				4099100094572
 Refreshe Purified Drinking Water	0	0	0	0					1		240		0021130240302
@@ -16,7 +16,7 @@ Haldiram's Bhel Puri	462	8.9	42.8	28.4	8.1		12.6	268	3	260 330	50		8904004401523
 Coca-Cola Dasani purified water	0	0	0	0	0		0	0	1				0049000048056
 Food Lion Purified water	0	0	0	0	0	0	0	0	1				0035826087645
 Sams purified drinking water	0	0	0	0	0	0	0	0	1				0078742079226
-Puritan Irish Stew	88	3.7	7.6	5.1	0.7	0.7	2.2	461	4	621	410		0064144370054
+Puritan Irish Stew	88	3.7	7.6	5.1	0.7	0.7	2.2	461	4	621	410		0064144370054	can:410
 WinCo Foods Purified Drinking Water	0	0	0	0	0	0	0	0	1		3		0070552002012
 Kroger Purified drinking water	0	0	0	0	0	0	0	0	1				0011110492135
 Chestnut Hill Water Purified	0	0	0	0	0	0	0	0	1				0032251423543
@@ -36,24 +36,24 @@ Katos puri	234	11	47	0.3	1.6		0.2		-				4860101501143
 Puritan Mild Chili	106	5.4	9.4	5.6	2.1	4.9	1.9	407	4	322 330	425		0064144370009
 Puritan Beans and Wieners in Tomato Sauce	106	5.9	16	2.6	4.2	3.1	1.1	268	4	250 316 401	425		0064144380008
 Puritan Beef Stew	88	3.4	7.6	4.9	1.2	0.7	2.2	449	4	621	410		0064144370016
-Puritan Meat Ball Stew	100	4.2	8.2	5.8	1.5	1	1.8	470	4	621	400		0064144370238
+Puritan Meat Ball Stew	100	4.2	8.2	5.8	1.5	1	1.8	470	4	621	400		0064144370238	can:400
 Purity Ginger snaps	433	6.7	80	11.7	36.7	0	5	267	-				0057858030185
 Alkaline Purified Water	0	0	0	0	0	0	0	0	1				0850013500109
 Pani Puri Tamarind & Mint Drink	27	0.3	6.9	0.1	6.4	0.3	0	533					0814668002005
 Purity Hard Bread	387	13.3	77.3	2	0	2.7	0.3	547	-				0057858072352
-Blk Enterprises Purified water enriched with fulvic acid	0	0	0	0	0	0	0	0	1		500	1	0853451003003
+Blk Enterprises Purified water enriched with fulvic acid	0	0	0	0	0	0	0	0	1		500	1	0853451003003	bottle:500
 Walmart Great Value Hydrate Alkaline Purified Water	0	0	0	0	0		0	0	1				0078742355252
 Coca-Cola Purified water	0	0	0	0	0	0	0	0	1				04974208
 Good & Gather Purified water	0	0	0	0	0	0	0	0					0085239047668
 Happy Belly Amazon Purified Drinking Water	0	0	0.9	0	0	0	0	0	1				0842379151606
 PURIN fe... McCain Gastro TRIPLE COOKED CHIPS WITH	186	3.2	19	11	0.5	2.2	2.4	118	3		100		5010228007175
-Puris Pantry Pea Protein Crisps	400	60	23.3	8.3	0	3.3	1.7	600	3		30		0850019305050
+Puris Pantry Pea Protein Crisps	400	60	23.3	8.3	0	3.3	1.7	600	3		30		0850019305050	cup:90.1
 Meijer Purified drinking water	0	0	0	0	0	0	0	0	1				0713733532976
 Purium Power Shake Apple-Berry Flavor	394	19.7	53.5	11.3	5.6	14.1		155	-		36		0764934020014
 Kirkland Signature Kirland agua purificada	0	0	0	0	0	0	0	0	1				0096619334339
 Harris teeter purified drinking water	0	0	0	0	0	0	0	0	1				0072036726575
 Quick Trip Kentwood Springs Purified Water	250	13.7	18.6	13.7					1		388		0726282020030
-Frontier bakery Pani puri	424	9.1	57.6	15.2	0	3	0	758	-		33		0628242841498
+Frontier bakery Pani puri	424	9.1	57.6	15.2	0	3	0	758	-		33		0628242841498	piece:3.3
 Purified Caribbean Water	1	0	0	0	0	0.2	0	0	-				0801108110062
 Purified driling water	0	0	0	0	0	0	0	0	1				0085239113127
 Pani puri magic	322	3.9	73.5	1.3	19.9	16.8	0		-				8906003514181
@@ -66,9 +66,9 @@ H-E-B Purified drinking water	0	0	0	0	0	0	0	0	1		240	1	0041220038367
 Deja Blue Purified Drinking Water	0	0	0	0				0			591	1	0078000092400
 Absopure Purified Water	0	0	0	0	0		0	0					0046121262637
 Giant Eagle Purified Water	0	0	0	0	0	0	0	0	1		503	1	0030034956493
-Haldiram's Pani Puri	347	4.2	59.7	9.7	13.9	2.8	4.2	458	3	211	72		8904063257529
+Haldiram's Pani Puri	347	4.2	59.7	9.7	13.9	2.8	4.2	458	3	211	72		8904063257529	pani puri:12
 Puris Pantry Puffed Pea Crispies	367	20	63.3	1.7	3.3	6.7		1200	1		30		0850051337217
-Purity Whole milk	62	3.3	5	3.3	4.6	0	2.1	54	1		240	1	0041900076412
+Purity Whole milk	62	3.3	5	3.3	4.6	0	2.1	54	1		240	1	0041900076412	cup:240
 Nestle pure life purified water jug	0	0	0	0	0	0	0	40	1			1	0068274611667
 Purity Bahram	62	3.3	5	3.3	4.6	0	2.1	50	1				0070778019009
 Gordon Food Service Purified Water	0	0	0	0	0	0	0	0	1				0093901136213
@@ -100,11 +100,11 @@ Shoprite bowl&basket Purified Water	0	0	0	0	0	0	0	0	1				0041190065851
 Sparkletts Purifed Water	0	0	0	0	0	0	0	0	1				03204609
 Weis Quality Purified Drinking Water	0	0	0	0	0	0	0	0					0041497436965
 Hydrate electrolyte purified water	0	0	0	0			0	0	1	501	360	1	0078742310442
-Lemon naturally flavored purified water beverage, lemon	0	0	0	0				1	4	202 212 330 955	500	1	0036800432000
+Lemon naturally flavored purified water beverage, lemon	0	0	0	0				1	4	202 212 330 955	500	1	0036800432000	bottle:500
 Oxygen rich purified water h2o	0	0	0	0	0			0	1	948	240	1	0641241777773
 Purified water with electrolytes	0	0	0	0	0			44	1	500	360	1	0052000100969
-Deep Jeera Puri	500	10	60	23.3		6.7	6.7	367			30		0011433162036
-Garvi Gujurat 3 in one Puri	500	10.7	60.7	25	0	7.1	14.3	643	-		28		0723246288208
+Deep Jeera Puri	500	10	60	23.3		6.7	6.7	367			30		0011433162036	cup:60
+Garvi Gujurat 3 in one Puri	500	10.7	60.7	25	0	7.1	14.3	643	-		28		0723246288208	piece:3.5
 Pani puri	500	11.1	61.1	22.2	0	7.4	2.8	759	-				0872198000120
 Purified Dinking water	0	0	0	0	0	0	0	0	1				00006170
 Purity Boiled Custard	150	4.2	19.2	6.7	17.5	0	4.2	83	-				0070778063002
@@ -112,7 +112,7 @@ Purity Eggnog	142	3.3	17.5	6.7	15	0	4.2	88	-				0070778064009
 Purium Apple Berry Power Shake	394	19.7	53.5	11.3	5.6	14.1	0	155	-		36		0764934020106
 Alkaline purified water with electrolytes added for taste	0	0	0	0	0	0	0	0	1				0001364211729
 Basically, Purified Water	0	0	0	0	0	0	0	0	1				0850035459065
-Everest Pani Puri Masala	344	8	60	8	0		1	20580	-		5		8901786031009
+Everest Pani Puri Masala	344	8	60	8	0		1	20580	-		5		8901786031009	tsp:5
 Mariano’s Purified Drinking Water	0	0	0	0	0	0	0	0	1				0011110057709
 Office Depot Purified Water	0	0	0	0	0	0	0	0	1				34318928
 The Ritz-Carlton Purified Water	0	0	0	0	0	0	0	0	1				0027541217070
@@ -124,24 +124,24 @@ Purition European Whey Protein Isolate	368	93	2.5	0.1	2.5	0	0.1	200	-		25		50603
 Purition Strawberry Wholefood Nutrition Shake	464	40.3	11.8	29	4.9	16.5	8.8	80	4	960	40		5060334561115
 Purition Cherry Bakewell Wholefood Nutrition	475	40.5	9.9	31	4.9	15.1	6.8	80	4	440 960	40		5060334563614
 Purity Pineapple Syrup	160	0	40	0				10000	4	160a 211 330	60	1	0057858100703
-Purity Jam Jams	375	4.2	66.7	8.3	37.5	0	4.2	333	4	102 330 336 500	24		0057858010118
+Purity Jam Jams	375	4.2	66.7	8.3	37.5	0	4.2	333	4	102 330 336 500	24		0057858010118	cookie:24
 Purity Lemon cream’s biscuit	433	6.7	76.7	10	23.3	3.3	5	67	4	500 503	30		0057858060328
 Dark Chocolate Purition Petition Protein And Fibre	0	0	0	0	14.6	8.5	5.2	2308			5		5060334564604
 Purity Partly Skimmed Milk	44	3.6	4.8	1	4.8	0	0.6	52	-				0055839210229
-Crispy - Just Baked Puri - Puffed Bread	260	8	44	7	4	4	3	560	-		50		0627265012632
+Crispy - Just Baked Puri - Puffed Bread	260	8	44	7	4	4	3	560	-		50		0627265012632	piece:50
 Eau purifié	0	0	0	0	0		0	0	1				0850013500116
 Mora Pain Puri Crackers	450	10	65	20	2	5	6	1600	-		20		0602697637356
-Purity Coconut Bar	500	5.9	64.7	23.5	23.5	2.9	14.7	309	-		34		0057858020155
+Purity Coconut Bar	500	5.9	64.7	23.5	23.5	2.9	14.7	309	-		34		0057858020155	cookie:11.3
 Purity Cornmeal	350	7.5	80	0.8	0		0		-				0059000039701
-Purity Oatmeal Biscuits	483	6.9	69	17.2	24.1	3.4	6.9	448	-		29		0057858030222
+Purity Oatmeal Biscuits	483	6.9	69	17.2	24.1	3.4	6.9	448	-		29		0057858030222	cookie:5.8
 Vidhya Pani Puri	467	10	63.3	16.7	0		0	833	-				0872198000045
 Vidhya Bhel Puri Mix	460	8	42	28	8		12	272	-		50		87210446
 Live Puri Vanilla High Protein Oats	392	45.6	29.2	12	1.8	6	1.8	600	-		50		8721325337306
 Purica Vegan MSM	0	0	0	0				15740	-		5		0815555003204
 Purition Correct Macadamia & vanilla flavoured wholefood protein shake	495	40	8.8	35	2.8	15.5	8.2	98	-		40		5060334560712
 Purition Wholefood Nutrition Chocolate Orange	462	40.5	10.5	30	5	16.2	7.5		-		40		5060334562402
-Purity Assorted Kisses	439	2.4	87.8	8.5	63.4	0	4.9	98	-		41		0057858080456
-Purity Cream Crackers	400	10	70	12.5	0	5	5	800	-		20		0057858061486
+Purity Assorted Kisses	439	2.4	87.8	8.5	63.4	0	4.9	98	-		41		0057858080456	piece:6.8
+Purity Cream Crackers	400	10	70	12.5	0	5	5	800	-		20		0057858061486	cracker:10
 Puríssimo Leite De Coco	173	0.1	1.8	18	1.8	0	16	28	-		100		5600817024982
 Puri	533	10	56.7	30	0	6.7	5	400	-				0011433162029
 Purity Iced Tea	267	0	66.7	0	60		0		-				0057858100697

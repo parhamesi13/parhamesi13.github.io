@@ -4,9 +4,9 @@ Continente Caju	619	23	18.2	48.8	7	7.3	9.6	6					5601312876243
 Łaciate UHT milk 3.2% fat content	60	3.2	4.7	3.2	4.7	0	2	0	1		1000	1	5900820000011
 CONTREX eau minérale naturelle 1L	0	0	0	0	0	0	0	94	1		1000	1	3179730115821
 Continente Equilíbrio Açaí Banana Mirtilo Chia	38	2.2	6.2	0.1	5.9	1.3	0.1	52	-		160		5601312516033
-Gullon Cuordi Cereale Tradizionale, Alto Contenuto Di Fibra	455	7.9	57	19	16	12	1.7	300	4	1200	15		8410376039986
+Gullon Cuordi Cereale Tradizionale, Alto Contenuto Di Fibra	455	7.9	57	19	16	12	1.7	300	4	1200	15		8410376039986	biscuit:15
 Continente Rice milk	54	0.4	10.4	1.1	6.7	0.4	0.1	28	-				5601312514930
-Continental Mills Cheddar bay biscuit mix	438	6.2	59.4	18.8	3.1	4	9.4	1219	4		32		0041449500706
+Continental Mills Cheddar bay biscuit mix	438	6.2	59.4	18.8	3.1	4	9.4	1219	4		32		0041449500706	box:320
 Continente Lentilhas	90	8.2	11	0.4	0.5	4.7	0.1	3200	-				5601312107446
 Five Continents INT Ramen Noodles	160	6	33	1	0	2		180	-		200		6922507827918
 Continente Preta Oxidada	140	1.2	2	13	0.5	4.7	2.1	2000	-		560		5601312878964
@@ -25,7 +25,7 @@ Continente Amêndoa sem Pele	596	21.2	9	50.2	4.2	12.6	3.8	16	-		50		560131287647
 Continente Sultana Pretana	286	2.6	66	0.6		3		0	-		100		5601312882206
 Compliments Simulated bacon bits contain no meat	30	3	2	1	0	1	0	120	4		7		0055742359855
 Cadbury Dairy Milk Hollow Milk Chocolate Egg Containing Milk Chocolate Buttons (Cadbury	534	7.5	57	30	56	2.1	18	24	4	442	90		7622202337895
-Continental Chocolaty Finger Biscuits	484	6.5	64.5	22.6	32.3	3.2	12.9	97	-		31		0777034028118
+Continental Chocolaty Finger Biscuits	484	6.5	64.5	22.6	32.3	3.2	12.9	97	-		31		0777034028118	biscuit:6.2
 Sapori Carciofi Contadina	167	1.3	6.7	16.7	0	3.3	1.7	750	-		30		8051128048933
 Sainsbury's Strawberry Conserve continental soft set	245	0.5	59	0.5	55	1.4	0.1	20	4	330 440			01191905
 Continental Baketies Country Knäcke	349	12	63.8	1.6	2.9		0.2	508					8710445023763
@@ -38,14 +38,14 @@ Continental Alfredo Pasta & Sauce	371	11.3	72	3	3.6	2.8	1.1	828	4	451 452 508 62
 Benton’s Continental cookie assortment	500	0	63.3	26.7	30	3.3	15	150	4	150c 322 450 471 500 503	30		4061463079442
 Contended Hen Organic medium brown eggs	136	13.6	0	9.1	0	0	3.4	136			44		0853730007098
 Planters Dry roasted peanuts made with sea salt ounce container	571	25	17.9	50	7.1	7.1	7.1	536	4	428	28		0029000073302
-Contadina Pizza Squeeze Pizza Sauce	48	1.6	7.9	0	4.8	1.6		551	4	202 330	63		0024000346166
+Contadina Pizza Squeeze Pizza Sauce	48	1.6	7.9	0	4.8	1.6		551	4	202 330	63		0024000346166	cup:252
 Continente Bebida Vegetal Soja +Proteína	49	5	1.5	2.5	0.7	0.4	0.3	40	4	170 340 418 955		1	5601312519447
 Trader Joe's Rigatoni alla Contadina	144	5.3	21.8	3.8	2.3	1.5	1.9	158	3		133		00741859
-Contadina Tomato Paste Product With Italian Herbs	106	3	18.2	1.5	9.1	6.1	0	909	4	330	33		0024000044567
+Contadina Tomato Paste Product With Italian Herbs	106	3	18.2	1.5	9.1	6.1	0	909	4	330	33		0024000044567	tbsp:16.5
 Continente Queijo Ovelha	388	21.3	3.1	32.2	0.5		21.6	468	3		100		5601312187691
 Restaurant Item Contadina Tomato Puree	50	2.5	10.1	0	2.5	2.5	0	0	1	330	63		0024000133568
-Contadina Petite Diced	20	0.8	4.8	0	3.2	1.6	0	198	3	330	126		0024000048336
-Contented Hen Grade Aa Large Eggs	140	12	0	10			3	140	-		50		0690443198886
+Contadina Petite Diced	20	0.8	4.8	0	3.2	1.6	0	198	3	330	126		0024000048336	cup:252
+Contented Hen Grade Aa Large Eggs	140	12	0	10			3	140	-		50		0690443198886	egg:50
 Continente Feijão Manteiga	100	7.2	13	0.6	0.8	6.8	0.1	197	-		80		5601312009016
 DOP tce ices Conto Olant TESCO finest A rich ragu	38	1.3	5.4	0.9					-		340		5063445795981
 Aldi Contigo Pechuga de pollo cocida y ligeramente dorada con finas hierbas	69	14	1	1	0.7		0.3		-		100		4068263064845
@@ -64,27 +64,27 @@ Continente melties Manga Coberta com Chocolate Branco	314	2.6	34.7	17.5	24.7	4.3
 Lidl W Dulano BAVARIAN HAMT MADE IN GERMANY CONTAINS 6	103	20	1	2	0.9	0.5	0.8	600	4	250 261 301 326 450	100		20753733
 Continental Cup A Soup Pepper Steak & Mushroom With Croutons Serves 2	43	0.5	7.1	1.3	1	0.1	0.9	265	4	101 340 451	250		9300830024049
 Continente Sopa de Nabiças	38	1.3	3.5	1.9	0.6	1.3	0.3	184	3				5601312183440
-Tesco Calorie Controlled Chicken in Mushroom	79	8.4	7.2	1.6	1.7	1.2	0.6	98	4	440	341		5057545778746
+Tesco Calorie Controlled Chicken in Mushroom	79	8.4	7.2	1.6	1.7	1.2	0.6	98	4	440	341		5057545778746	pack:341
 Deluxe Contadina Stonebaked Italian pizza	234	9	27	9.4	3.2		3.4		4		210		20822491
-Charlie's Continental Wafer Rolls Hazelnut & Cocoa	472	5.4	73.8	16.6	56		8.1	72	4	150a 322	8		5034083002250
+Charlie's Continental Wafer Rolls Hazelnut & Cocoa	472	5.4	73.8	16.6	56		8.1	72	4	150a 322	8		5034083002250	roll:8.2
 Seven Continents Salt and Vinegar Ridge Chips	496	4.8	59.2	25.5	0.7	5.4	2.7	2	-		100		5017764004354
 Continente Noz Pecan	723	8.7	8.3	71.2	5.6	7.3	6.2	16	-				5601312876120
 Bon Appétit! 8 Continental Croissants	375	7.2	49	16	9.5	3	8.5	328	4	160a 300 330 466 471 472e	40		4088600160214
-Continental Cup a Soup Pumpkin	46	0.4	8.9	0.8	2.9	0.3	0.5	264	4	621	250		9300830037452
+Continental Cup a Soup Pumpkin	46	0.4	8.9	0.8	2.9	0.3	0.5	264	4	621	250		9300830037452	cup of soup:250
 Continente Equilíbrio Bran sticks	333	13	47	3.9	22	29	0.7	280	3		30		5601312108771
 Boost Max (Gluco control)	49	9.2	1.2	0.9	0.3	0	0.3	92	4	407 452 471 955		1	0041679677681
 Contadina Tomato Paste Product With Tomato Pesto	106	3	18.2	1.5	9.1	6.1	0	909	4	330	33		0024000371168
 Continental Cont Alfredo 85g	192	5.5	37.8	1.4	1.6	1.2	0.6	429	4	160a 451 452 508 621	85		9300667035089
-Contadina Tomato sauce	33	1.6	6.6	0	4.9	1.6	0	525	3	330	61		0024000343462
-Contented Hen Eggs	140	12	0	10	0	0	3	140			50		0690443197414
-Continental Chicken Curry Flavoured Pasta & Sauce	364	12.1	72	1.9	2.8	3.3	0.3	883	4	451 452 508 621 635	36		9300830098361
-Continental Four Cheese Pasta & Sauce	378	12.4	71.2	3.6	2.8	2.8	1.7	800	4	451 452 508 621 635	36		9300830098712
+Contadina Tomato sauce	33	1.6	6.6	0	4.9	1.6	0	525	3	330	61		0024000343462	cup:244
+Contented Hen Eggs	140	12	0	10	0	0	3	140			50		0690443197414	egg:50
+Continental Chicken Curry Flavoured Pasta & Sauce	364	12.1	72	1.9	2.8	3.3	0.3	883	4	451 452 508 621 635	36		9300830098361	as prepared:36.2
+Continental Four Cheese Pasta & Sauce	378	12.4	71.2	3.6	2.8	2.8	1.7	800	4	451 452 508 621 635	36		9300830098712	serve:36.2
 Continental Mills Gluten Free All Purpose Flour	367	6.7	76.7	3.3		3.3		17	4	415	30		0041449450148
-Continente Presunto Fatias Finas	212	30	0.6	10	0.5		4.1	2203	3	250 252 301	120		5601312306351
+Continente Presunto Fatias Finas	212	30	0.6	10	0.5		4.1	2203	3	250 252 301	120		5601312306351	fatia:13.3
 Contadina Crushed With Natural Sea Salt In Tomato Puree	33	1.6	6.6	0	5.4	2.6		0	3	330	61		0024000348566
 Contadina Whole Peeled Roma Tomatoes 28 oz	16	0.7	3.4	0	2	0.7	0	0	3	330	121		0024000221562
-Continental Fried Rice	363	7.4	76.6	1.4	4.3	2.7	0.3	744	4	621 635	58		9310016001689
-Contented Hen Free Range Large Eggs	140	12	0	10	0	0	3	140			50		0690443197377
+Continental Fried Rice	363	7.4	76.6	1.4	4.3	2.7	0.3	744	4	621 635	58		9310016001689	gas preparedt:0.3
+Contented Hen Free Range Large Eggs	140	12	0	10	0	0	3	140			50		0690443197377	egg:50
 Contadina Diced Tomatoes With Italian Herbs	37	0.8	9	0	6.6	0.8	0	320	4	330	122		0024000354871
 Contadina Extra Thick & Zesty Sauce	41	1.6	8.2	0	3.3	1.6	0	557	4	330	62		0024000342762
 Contadina Fire Roasted Tomato’s	24	0.8	4.8	0	2.4	0.8	0	238		330	126		0024000257943
@@ -94,13 +94,13 @@ Contadina Roma Style Tomatoes Sauce With Italian Herbs	41	1.6	8.2	0	4.9	1.6		525
 Continental Mix Scone Mix	474	5.3	57.9	23.7	7.9	2.6	11.8	974	4	341 500 541	38		0041449400242
 Inspire Contains 0% Juice	0	0	0	0	0			15	1	330 331	355	1	0850015419768
 8th Continent Original Soy Beverage	34	3.4	3	1.1	3	0	0	41	4	322 340 407 415	240	1	0053859070663
-Contented Hen Pasture raised eggs	140	12	0	10	0	0	3	140	-		50		0690443197483
-Continental Mills Yellow Corn Meal	367	6.7	80	0	0	3.3	0	0	1		30		0041449056241
-Heinz Regular mayonnaise regular fat content plastic rp	714	0	0	78.6	0	0	7.1	580	4	385	14		0013000000369
+Contented Hen Pasture raised eggs	140	12	0	10	0	0	3	140	-		50		0690443197483	egg:50
+Continental Mills Yellow Corn Meal	367	6.7	80	0	0	3.3	0	0	1		30		0041449056241	tbsp:10
+Heinz Regular mayonnaise regular fat content plastic rp	714	0	0	78.6	0	0	7.1	580	4	385	14		0013000000369	tbsp:14
 Dole Mandarin oranges in fruit juice ounce containers	55	0.8	10.2	0.2	8.6		0	4					0038900042080
-365 Everyday Value Tonic water contains quinine	39	0	9.9	0	9.6			0	4	330	355	1	0099482411756
+365 Everyday Value Tonic water contains quinine	39	0	9.9	0	9.6			0	4	330	355	1	0099482411756	can:355
 Boost Glucose Control Rich Chocolate Balanced Nutritional Drink	80	6.8	6.8	3					4	1400 322 407	237		0041679157923
-Boost glucose control	80	6.8	6.8	3	1.7	1.3	0.4	84	4	1400 322 330 407 412 955	237	1	0041679157817
+Boost glucose control	80	6.8	6.8	3	1.7	1.3	0.4	84	4	1400 322 330 407 412 955	237	1	0041679157817	bottle:237
 Contadina San marzano style chopped tomatoes	24	1.6	5.6	0	4	1.6	0		-				0024000052623
 Continente Bifidus Cereais com probióticos	46	4.6	6.3	0					-		125		5601312518730
 Continente Ovos Cozidos	135	13.3	1.5	8.3			2.7	362	-		48		5601312183075
@@ -109,12 +109,12 @@ Continente Equilíbrio Cereais e Sementes	49	4.9	5.5	0.4	4.9	1.8	0.1	60	-		125		
 Continente Banana Morango	66	2.1	10.8	1.4	4.9		1		-				5600954502442
 Continente Equilíbrio Super Breakfast SMOOTHIE Maçã, Tâmara, Canela e Aveia	70	1.2	12.4	1.5	9.9	1.1	1.3	5	-		250	1	5601312098317
 Continente Polvilho Azedo	346	0.5	85.1	0.1	2	1.5	0.1	4	-				5601312108535
-Continente mini CÓNICO	286	3.4	40.6	12	26.9	2.8	10.3	46	-		18		5601312518495
+Continente mini CÓNICO	286	3.4	40.6	12	26.9	2.8	10.3	46	-		18		5601312518495	gelado:17.8
 Continente mini MAGNÍFICO Caramelo	341	3.5	38.6	19.5	35.1	1.4	13.5		-				5601312516095
 Continental Cookie Assortment	150	2	19	8	18	1	4.5	45	-		30		4099100117035
 Continente Gran Tortello com carne	290	10.5	41.6	8.7	2.6	1.7	2.2		-				5601312185901
 Continente Linguiça Picante	339	16	2.4	29	0.9		9.8	905	-				5601312304159
-Contented Hen Free Range Organic Large Grade A Brown Eggs	140	12	0	10	0	0	3	140	-		50		0853730007333
+Contented Hen Free Range Organic Large Grade A Brown Eggs	140	12	0	10	0	0	3	140	-		50		0853730007333	egg:50
 Continente Mini Magnifico Pistachio Framboesa	355	3.7	35.7	21.8		0.7		75	-		100		5601312516118
 Continente Rúcula Selvagem	29	2.6	2.2	0.7	2.1	1.6	0.1	39	-				5601312113669
 Carb Control	389	45	22	16	1.9		8	240	-				4250350514054
@@ -123,10 +123,10 @@ La Contadina Soc. Coop. A.R.L Mozzarella di Bufala Campana, D.O.P	288	15	0.8	25	
 Weiss Contrella Classic	366	4.8	71.4	8	44.8	4.2	3.3	120	4	322 330 332 414 420 422 440 500	33		4003160390802
 Waitrose Calorie Controlled Ready Salted Crinkle Cut Crisps	484	7.9	59.4	22.9	0	4.1	2	440	3				5000169103777
 Continental Soup Pea and ham with croutons	43	1	7.2	1	1.1		0.4	265	4	340 452 621			9300667042308
-Nestle Aero peppermint Energy Each bar contains 60	533	4.4	61.9	29.6	59.3	1.1	17.4	74	4	100 141 322	27		8445290825315
+Nestle Aero peppermint Energy Each bar contains 60	533	4.4	61.9	29.6	59.3	1.1	17.4	74	4	100 141 322	27		8445290825315	bar:27
 St. Dalfour Strawberry and Rhubarb High Fruit Content Spread	203	0	50	0	48	1.4	0	12	4	440			5014271002705
 Walker Heinz serving contains: Saturates Sugars Salt 0.6g 0.7g	512	6.4	52	29.2	2.8	4	2.4		4	160c 300 306 330 392	25		0000200008497
-BLiSS SINCE 1908 LESS THAN 70 g contains Fat Satur	314	3.6	43.2	10.9	41.8	20	6.4	36	4	1200 322 330 476 570	22		5060250346872
+BLiSS SINCE 1908 LESS THAN 70 g contains Fat Satur	314	3.6	43.2	10.9	41.8	20	6.4	36	4	1200 322 330 476 570	22		5060250346872	bar:22
 Yy £1.49 Tomato Ketchup 460g e Each 10g serving conta	75	0.8	17	0.5							10		5020379180030
 Continente Espirais	282	12.4	70.9	1.4	3.4	3.2	0.3	30	-		80		5601312108825
 Continental Mild Chicken Curry with lots of noodles	115	3.1	19.3	2.6	1.5	0.6	1.3	660	4	101 340 451 621	250	1	9300667014763
@@ -134,23 +134,23 @@ Bisto 2.38 d Sat Powder Colbur Per 50ml portion containi	355	2.1	76	4.7	3.9	0.1	
 8 Continental Croissants	394	7.4	47.5	18.8	11.3	2.5	9.7	348	-				4088600107622
 Continental Classics Original Hearty Beef	20	0.3	4.2	0.2	0.2		0.1	250	-				9300667004320
 Continental Instant mashed potato x2	79	1.8	13.8	0	1		0	275	4	220 471	39		9300667750036
-Cozinha Continente Bacalhau à Gomes de Sá	179	7.4	12	10.9	2.4	1.7	1.5	315	3	260 330 579	300		5601312184164
+Cozinha Continente Bacalhau à Gomes de Sá	179	7.4	12	10.9	2.4	1.7	1.5	315	3	260 330 579	300		5601312184164	emb:300
 Sainsbury's West contry vintage reserve cheddar	123	7.5	0.5	10.3	0.5	0	6.5	216	3				01708738
 Thorntons Continental	551	6.1	50.9	35.3	48.6		20.9	76	4	1103 322 330 503	100		5016346519439
 Continental Cheese Sauce	400	3	70	16					4	101 1442 160a 340 451 452 635	10		9300667028388
-Continental Creamy Mushroom with Croutons	43	0.3	7.2	1.4	0.9		1	264	4	340 452 621	250		9300667024991
+Continental Creamy Mushroom with Croutons	43	0.3	7.2	1.4	0.9		1	264	4	340 452 621	250		9300667024991	packet:250
 Continental Superb stock beef stock pot	5	0.2	0.3	0.3	0.2		0.2	480	4	410 415	125		9300830002320
 Continental Asian laksa	56	0.9	8.9	1.7	1.1	0.2	1.5	264	4	330 340 451 508 621	250		9300667022850
 Continental Chicken with Lots of Noodles	44	1	9.2	0.2	1.2	0.3	0.1	262	4	621 635	250		9300667014732
 Thorntons Continental Chocolates	528	5.2	54	32	50	0.2	20	88	4	1103 160c 220 322 330 420			5016346510900
 Continente Hambúrguer de Bovino 98% de Carne	259	18.3	0.5	20.3	0.5	0.8	10	384	3	331			5601312135388
 Continental Cheesy rice	378	8.9	73.1	3.6	5.4	1.7	2	655	4		64		9300830047321
-Campbell's Cont Real stock beef 250ml	8	1	0.7	0	0.6		0	449	4		250	1	9300644703161
+Campbell's Cont Real stock beef 250ml	8	1	0.7	0	0.6		0	449	4		250	1	9300644703161	carton:250
 Continental French Onion Simmer Soup	287	6.1	63.1	0.7	12.3		0.1	6635	4	331 621 635	100		9300667340015
 Il Conte Kalamata Oliven mit Kern	266	0.8	4.9	27	0.1	5	3.5	1200	3				9001458032286
 Attack a snack ORDING DAT SOURCE PROTEIN SOURCE WRAP CONTAINS Fol	259	10.8	34.9	8.1	3.6	1.7	4.4	407			86		5057624877056
-Continental Macc & Cheese Pasta & Sauce	373	9.2	75	3	3.8	2.5	1.2	1000	4	451 452 508 621 635	40		9300830098637
-FRIDGE RAIDERS Contains: of the SOUTH S CHICKEN Ma	174	18.6	4.1	8.6	1.1		1.9	429	4	452	70		5000342000220
+Continental Macc & Cheese Pasta & Sauce	373	9.2	75	3	3.8	2.5	1.2	1000	4	451 452 508 621 635	40		9300830098637	serve:40
+FRIDGE RAIDERS Contains: of the SOUTH S CHICKEN Ma	174	18.6	4.1	8.6	1.1		1.9	429	4	452	70		5000342000220	pack:70
 Continental Cheesy Broccoli & Potato	50	1.2	5.8	2.4	1.4	0.5	1.3	250	4		250	1	9300830057597
 Continente Arroz Origem América do Sul Agulha Selecionado	349	7.9	76	1.3	0.1	0.8	0.2		-		1000		5601312063438
 ONAL INFO contains 20Ge Per 100g Per as sold servi	253	7.9	56.5	0.6	44.7	1.6	0.1	0					5060213780316
@@ -159,7 +159,7 @@ MIN PEK 90 POR CONT Serving Suggestion CHOPPED POR	255	16	0.5	21	0.5	0	7.9	960	4
 Counted Calories Controlled Honey And Mustard Dressing	81	1.3	13.1	2.3	12.6	1	0.2	629	-		100	1	5010525093208
 Continente Salada Caesar	167	8.4	9.8	10	3	2	3	1040	-		210		8604471184362
 Whittards 35865 Contents may settle in transif. Store in a c	453	4.2	76	14	74		8.6	472	4	450	100		5022032148982
-Contented hen Organic free range grade a medium eggs	136	13.6	0	9.1			3.4	136	-		44		0690443197469
+Contented hen Organic free range grade a medium eggs	136	13.6	0	9.1			3.4	136	-		44		0690443197469	egg:44
 Sainsbury's Continental Grated Cheese	355	23.8	6.7	25.8				590	-				00499545
 Continente Cozinha - Mousse de Chocolate	315	8.5	24.6	19.5	20.8	3.5	12.1	300	-		80		5601312184478
 QUALITY MEAT CONTENT ONLY ORIGIN-IRELAND Oakpark R	226	15	13.8	12.3	1	0.5	4.7	303	-		600		5390171005214
@@ -167,17 +167,17 @@ Contest De Provence Organic Fig Spread	267	0.7	66.7	0	66.7	0	0	13	-		15	1	081264
 Continental Almonds	527	7.3	56.4	30.9	49.1	3.6	14.5	55	-				0627024754001
 Continental Soup Sensations Mexican Tomato and Corn	39	0.8	8	0.3	3.1	0.8	0.1	265	-				9300830070619
 Yupik Organic Peanut Flour 14% Fat Content	400	46.7	33.3	13.3	6.7	13.3	2		-		15		0805509316016
-Tesco Calorie Controlled Chicken In Mushroom Sauce	79	8.4	7.2	1.6	1.7	1.2	0.7	81	-		341		5057545778777
-Barivital Nutrition Whey Protein and Amino Acid Containing Chicken Flavoured Meal	303	60	16	0				210	-		30		0086977910113
+Tesco Calorie Controlled Chicken In Mushroom Sauce	79	8.4	7.2	1.6	1.7	1.2	0.7	81	-		341		5057545778777	pack:341
+Barivital Nutrition Whey Protein and Amino Acid Containing Chicken Flavoured Meal	303	60	16	0				210	-		30		0086977910113	sachet:30
 Contil From The Earth Groundnut Oil	130	0	0	14			2.5	0	-		10	1	8904485500296
-Continental Liquorice All sorts	375	2.5	82.5	5	60	0	3.8	100	-		40		0777034026817
+Continental Liquorice All sorts	375	2.5	82.5	5	60	0	3.8	100	-		40		0777034026817	assorted piece:5.7
 Continental Sausage Liver Sauasage Artisinal	300	13.3	3.3	26.7	0	0	10	1100	-		30		0899751500064
 Continental Sausage Turkey Garlic Sausage	200	16	4	14	0	0	4	1660	-		50		0899751901595
-Contrarian Bakehouse Multi Seed Amaranth Oatcakes	265	11.8	41.2	8.8	0	5.9	1.8	324	-		17		0676327283619
-Conté Rivoire Jacquemin	433	26.7	0	36.7	0	0	23.3	343	-		30		0231292027318
-Sperri Chocolate Shake Control	70	6.1	6.7	2.1	1.2	1.2	0.3	79	-		330	1	0832365000223
-Sperri Complete Meal Control Vanilla Maple	70	6.1	6.1	2.1	1.2	1.2	0.3	79	-		330	1	0832365000230
-World’s Finest Chocolate Continental Almonds	527	7.3	56.4	30.9	49.1	3.6	14.5	55	-		55		0043268753936
+Contrarian Bakehouse Multi Seed Amaranth Oatcakes	265	11.8	41.2	8.8	0	5.9	1.8	324	-		17		0676327283619	oatcake:17
+Conté Rivoire Jacquemin	433	26.7	0	36.7	0	0	23.3	343	-		30		0231292027318	cube de:30
+Sperri Chocolate Shake Control	70	6.1	6.7	2.1	1.2	1.2	0.3	79	-		330	1	0832365000223	bottle:330
+Sperri Complete Meal Control Vanilla Maple	70	6.1	6.1	2.1	1.2	1.2	0.3	79	-		330	1	0832365000230	bottle:330
+World’s Finest Chocolate Continental Almonds	527	7.3	56.4	30.9	49.1	3.6	14.5	55	-		55		0043268753936	box:55
 Bcaa+control	400	62.5	15	6.2	0	10	1.2	750	-				0872214005139
 Bifteck de contrefilet	161	21.4	0	7.5	0	0	3.2	64	-				0628502331080
 Pastilles contre la toux	0	0	0	0	0	0	0	0	-				0063848903773

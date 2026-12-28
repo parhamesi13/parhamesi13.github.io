@@ -1,6 +1,6 @@
 Toblerone Dark Chocolate with Honey and Almond Nougat	516	5.9	50	30	47	8.9	18	4	4	322	25		7614500010617
 Toblerone 100g Milk	529	5.6	61	28	60	2.4	17	48	4		25		7614500010013
-Toblerone Milk Chocolate with Honey & Almond Nougat	545	6.1	63.6	27.3	60.6	3	18.2	45	4	322	33		0070221011116
+Toblerone Milk Chocolate with Honey & Almond Nougat	545	6.1	63.6	27.3	60.6	3	18.2	45	4	322	33		0070221011116	piece:8.2
 Toblerone Milk Chocolate Bar with Honey and Almond Nougat	528	5.6	61	29	60	2.4	17	48	4	322	25		7614500035788
 Toblerone Milk Chocolate Large Bar	529	5.5	61.2	28.4	61.2	2.4	16.8	67	4	322	33		7622210496645
 Toblerone	508	5.6	60	28	12	0.4	3.2	10	4		25		76145513
@@ -12,21 +12,21 @@ Uncle Tobys ROLLED OATS Quick 2 MINUTES	382	12.7	66	9.2	1	9.2	1.8	5	1		40		93100
 Toblerone Tiny Chocolate Pieces	534	5.6	60.5	29.5	59.5	2.2	18	60	4	322	100		7622210416568
 Uncle Tobys Plus Fibre sultanas + apples	382	9	81.7	2	24.3	7.7		137	3	223	30		9300605153790
 Toby's Ranch Dressing & Dip	483	3.3	3.3	46.7	0	0	5	400	3		30		0085762020015
-Tobelerone	528	5.6	61	28	60	2.4	17	47			31		7622202288333
+Tobelerone	528	5.6	61	28	60	2.4	17	47			31		7622202288333	piece:30.9
 Uncle Tobys Rolled Oats Traditional	376	12.7	56.8	9.2	1	9.2	1.8	5			40		9310060011030
 Toblerone Ice Cream	149	2.1	20.7	6.9	17	0.5	4.3	48	4	322 407 410 412 466 471	188	1	0055000206006
 Almondy Gateau au chocolat Toblerone	440	10	38	28	38	2	12	100	4	420 466	67		0856420005015
 Uncle Tobys OVERNIGHT OAT SACHETS Strawberry & Vanilla Flavour	382	11.1	63.7	7.4	17.1	7.4	1.4	14	4		35		9300605162242
-Toblerone Milk Chocolate	524	5.2	60.9	28.4	5.8	2.1	16.8		-		33		7622202305511
-Toblerone Toberlone Milk Chocolate With Raisins And Honey And Almond Nougat	485	6.1	66.7	24.2	60.6	3	13.6	45	-		33		0070221007799
-Biscoff Toblerone Diamond Truffles	545	4.5	61.4	31.8	50	2.3	18.2	102	-		44		0070221014179
+Toblerone Milk Chocolate	524	5.2	60.9	28.4	5.8	2.1	16.8		-		33		7622202305511	piece:16.4
+Toblerone Toberlone Milk Chocolate With Raisins And Honey And Almond Nougat	485	6.1	66.7	24.2	60.6	3	13.6	45	-		33		0070221007799	morceau:33
+Biscoff Toblerone Diamond Truffles	545	4.5	61.4	31.8	50	2.3	18.2	102	-		44		0070221014179	piece:8.8
 Glace Toblerone	149	2.1	20.7	6.9	17		4.3	48	-				0055000022477
-Golden Caramel Toblerone	528	4.3	64	28	64	0.2	16	106	4	322	31		7622202286803
+Golden Caramel Toblerone	528	4.3	64	28	64	0.2	16	106	4	322	31		7622202286803	piece:30.9
 Toblerone chocolate bar white	535	6.1	62	29.5	62	0.2	18	92	4	322	100		7614500034538
 Toblerone Milk chocolate truffles	586	6.9	55.2	34.5	51.7	3.5	20.7	52	4	322 442	29		0070221013783
 Mondelez International Toblerone	545	6.1	60.6	30.3	60.6	3	18.2	61	4	322	33		0070221007829
-Uncle Tobys Muesli Bar Milkybar Cookies	396	6.2	64.1	10	24.1	7.2	3.1	59	4	322 422 476 500	29		9300605160774
-Uncle Tobys Protein Muesli Bars	400	20	46	11.1	15.3	9.1	3.9	205	4	1412 322 422	35		9300605160767
+Uncle Tobys Muesli Bar Milkybar Cookies	396	6.2	64.1	10	24.1	7.2	3.1	59	4	322 422 476 500	29		9300605160774	bar:29
+Uncle Tobys Protein Muesli Bars	400	20	46	11.1	15.3	9.1	3.9	205	4	1412 322 422	35		9300605160767	bar:35
 Toblerone Tiny Dark	500	6.2	59.4	31.2	46.9	34.4	18.8		-		24		7622202271168
 Uncle Tobys Original Cheerios	382	7.3	76.7	3	14.3	8	0.7	260	4	160b 339	30		9300605153721
 Uncle Tobys Original	380	12.9	56.8	9.1	0.9	9.1	1.8	6			34		9310060403699
@@ -36,10 +36,10 @@ Toblerone Diamond Truffles	562	5.2	53	36	52	2.4	19	55	4	322 442	27		762220223771
 Toblerone Orange Twist	506	5.2	62	26	60	2.3	15	48	4	322	33		7622201437336
 Schokoladentorte Toblerone	440	9.6	38	28	38		12	100	4	322 420 466 471			7312930002201
 Uncle Tobys FRUITY BITES Wildberry Flavour	359	7.7	72	2	24.3	7.3	0.3	43	4	296 327 401 422	30		9300605050747
-Uncle Tobys Yoghurt Honeycomb Flavour	397	6.7	70	12.1	16.6	10.9	4.8	19	4	1412 322 422 492	31		9310060407260
+Uncle Tobys Yoghurt Honeycomb Flavour	397	6.7	70	12.1	16.6	10.9	4.8	19	4	1412 322 422 492	31		9310060407260	bar:31.3
 Uncle Tobys Brown Sugar Flavour & Cinnamon	389	10.3	65.1	7.4	20	7.4	1.4	6	4		35		9300605139718
 Uncle Tobys Creamy Honey Flavour	389	10	66.3	7.4	19.4	6.6	1.7	23	4		35		9300605139619
-Uncle Tobys ROLL-UPS Rainbow Berry Berry Flavour	352	0.6	73.1	3.8	25.6	5.8	1.3	19	4	1442 152 163 410 415 471	16		9300605048522
+Uncle Tobys ROLL-UPS Rainbow Berry Berry Flavour	352	0.6	73.1	3.8	25.6	5.8	1.3	19	4	1442 152 163 410 415 471	16		9300605048522	roll:15.6
 Uncle Tobys Plus Antioxidants cranberries + blueberries	378	7.5	69.9	1.7	17.7	12	0.4	84	4	422 440			9300605153776
 Uncle Tobys Big Bowl Creamy Honey Flavour	398	10	66.3	7.6	19.3	6.5	1.7	22	4	440 960	46		9300605139633
 Toblerone truffles	566	5.2	55	36	53	2.1	19	47	4	322 442	28		7622201693688
@@ -48,44 +48,44 @@ Uncle Tobys Cheerios 4 Whole Grains	382	7	76.3	3.7	14.7	7.3	0.7	267	4	150 160b 3
 Uncle Tobys Chewy Choc Chip	392	6.9	59.8	11.5	17.2	10.9	4.2	40	4	1412 322 422 492	31		9310060406942
 Uncle tobys Shredded wheat	357	12.3	64.9	2.2	0.7	14	0.5	8	1		45		8445290974518
 Uncle Tobys Quick Sachets Brown Sugar & Cinnamon	386	11.3	64.3	7.2	19.7	7.2	1.3	9	4				9300605139657
-Toblerone Swiss White Chocolate With Honey & Almond Nougat	545	6.1	60.6	30.3	60.6	0	18.2	92	4	322	33		0070221011413
+Toblerone Swiss White Chocolate With Honey & Almond Nougat	545	6.1	60.6	30.3	60.6	0	18.2	92	4	322	33		0070221011413	bar:100
 Uncle Tobys Plus Sultanas + Peach	364	14	67.2	2.2	21.8	8.4	0.5	150	4	422 440	40		9300605132887
 Toblerone Gold 750G	529	5.6	61	29	60	2.2	17	48	4	322	100		7622200010820
 Toby’s PROBIOTIC Yogurt Ranch DRESSING & DIP	200	3.3	6.7	20	6.7	0	5	467	4	415	30		0085762023016
 Uncle Tobys Protein Strawberry & Creme	393	20	47.1	10.6	16	8.6	3.1	200	4	1412 322 422 476	35		9300605156982
-Uncle Toby’s Choc Chip Bar	390	7	59.7	11.5	17.3	10.9	4.2	42	4	1412 322 422 492	31		9300605116481
+Uncle Toby’s Choc Chip Bar	390	7	59.7	11.5	17.3	10.9	4.2	42	4	1412 322 422 492	31		9300605116481	bar:31.3
 Uncle Tobys LeSnak Tasty Cheese Dip & Crackers	387	11.1	31.7	23.5	5.1	2.5	11.6	805	4	234 304 307 307b 322 339 452 471 500 503	22		9310060406768
 Uncle Tobys PROTEIN CINNAMON SCROLL Inspired Flavour	371	25.7	54	5.6	19.5	5.4	1.2	40	4		35		9300605161887
 Toblerone Swiss milk chocolate candy bar	540	6	62	30	60	2	18	61	4	322	50		0070221033798
 Uncle Tobys Plus protein	368	14	67.3	2.2	21.8		0.5	0	-				9300605132634
-Toblerone Tinya Bleron Mils Cate & Dark Chocolates Noscat	528	5.9	58	29	57	3.6	17	43			100		7622202275418
+Toblerone Tinya Bleron Mils Cate & Dark Chocolates Noscat	528	5.9	58	29	57	3.6	17	43			100		7622202275418	tsp:100
 Toby's Blue Cheese Dressing & Dip	467	3.3	3.3	50	0	0	6.7	254	4	412	30		0085762010016
 Toby's Greek Feta	467	3.3	3.3	46.7	3.3	0	6.7	305	4	412	30		0085762030014
-Toby's Original Dip & Spread with Turmeric	233	10	3.3	23.3	0	0	0	400	3		30		0085762000017
+Toby's Original Dip & Spread with Turmeric	233	10	3.3	23.3	0	0	0	400	3		30		0085762000017	tbsp:15
 Tobasco	0	0	0	0	0	0	0	700	4	415			0042187415437
-Tiny Toblerone	531	6.2	62.5	28.1	59.4	3.1	15.6	47	-		32		0070221013639
+Tiny Toblerone	531	6.2	62.5	28.1	59.4	3.1	15.6	47	-		32		0070221013639	plece:8
 Toby's Plant Based Dip and Spread Lite Jalapeño Mild	133	10	6.7	10	1.7	0	0	400	4	415 621			0085762000031
-Tobi, onion garlic peanuts	621	24.1	17.2	51.7	6.9	6.9	20.7	517	4	621	29		4804888815109
+Tobi, onion garlic peanuts	621	24.1	17.2	51.7	6.9	6.9	20.7	517	4	621	29		4804888815109	cup:116
 Tobo One Strawberry Flavored Bars	649	6.2	65	33.3	33.1		14.2	72	-				9556920005416
 Toblerone Cheesecakes	406	4.3	47	22	34	1.3	9.8	76	4	322 407 500	85		5412949097105
 Uncle Tobys Yoghurt Strawberry Flavour	389	7	59.7	11.2	18.5	10.5	4.2	19	4	1412 322 422 492	31		9310060406973
 Uncle Tobys Chewy Apricot	374	7.1	59.8	9	15.6	11.5	1.9	15	4	1412 322 422	31		9310060406935
 Uncle Tobys Classic Variety Oat Porridge Sachet	392	10	66.3	7.1	19.7	6.9	1.4	11	4		35		9300605139640
 Uncle Tobys Fruit Salad Flavour Roll-Ups	337	0.6	75	3.2	26.3		1.3	51	4	1442 163 410 415 471	16		9300605048430
-Uncle Tobys Roll Ups Groovy Grape	352	0.6	72.4	3.2	26.9	5.8	1.3	13	4	1442 152 163 410 471	16		9300605154407
+Uncle Tobys Roll Ups Groovy Grape	352	0.6	72.4	3.2	26.9	5.8	1.3	13	4	1442 152 163 410 471	16		9300605154407	roll up:15.6
 Uncle Tobys Lesnack	390	11.4	31.4	24.1	4.5	2.7	11.8	795	4	234 304 307 307b 322 339 452 471 500 503			9300605117099
 Uncle Toby’s Squarz	368	11.9	68.6	2	4.2	11.8	0.3	115	3				7613287883940
 Uncle Tobys Choc Chip Muesli Bar	389	7.3	70.9	11.5	16.9	11.2	4.2	29	4	1412 422 492	31		9300605117440
-Uncle Tobys Oat Porridge Sachet	383	25.7	54.3	5.7	19.3	5.2	1.1	41	4		46		9300605155381
-Uncle Tobys Le Snak Tasty Cheese Dip and Crackers	387	10.9	31.8	23.6	5	2.7	11.8	795	-		22		9310060406829
+Uncle Tobys Oat Porridge Sachet	383	25.7	54.3	5.7	19.3	5.2	1.1	41	4		46		9300605155381	satchet:46
+Uncle Tobys Le Snak Tasty Cheese Dip and Crackers	387	10.9	31.8	23.6	5	2.7	11.8	795	-		22		9310060406829	pack:22
 Uncle Tobys Weeties	359	10	67.7	1.7	0.3	12.7	0.3	383	3				9300605139855
 Uncle Tobys Banana & Honey Flavour Big Bowl	385	11.1	64.6	7	18	7.2	1.3		-		46		9300605139756
 Uncle Tobys Cheerios	387	3.8	76.7	7	14.6	7.1	0.6	265	4	160b 339 508 511	30		9300605088092
-Uncle Tobys Yoghurt Mango Passionfruit Honeycomb Strawberry	389	7	59.7	11.2	18.2	10.5	4.2	22	-		31		9300605117952
+Uncle Tobys Yoghurt Mango Passionfruit Honeycomb Strawberry	389	7	59.7	11.2	18.2	10.5	4.2	22	-		31		9300605117952	bar:31.3
 uncle Tobys Goodness Bowl	349	1.8	68.5	7.9	22.2	9.1	0.8	120	-				9300605143449
 Nestlé Uncle Toby Cheerios Hny / Oats	390	6.7	77.1	1	17.8		0.7	265	-				9300605088900
 Uncle Tobys Choc Flavoured Muesli Bar With Dark Choc Drizzle	400	20	43.7	12.9		10			4	1412 322 422	35		9300605149090
-Uncle Tobys Protein Caramel Flavoured Dark Choc Muesli Bars	400	20	44.3	12.6	13.7	8.9	3.7	171	4	422	35		9300605149083
+Uncle Tobys Protein Caramel Flavoured Dark Choc Muesli Bars	400	20	44.3	12.6	13.7	8.9	3.7	171	4	422	35		9300605149083	bar:35
 Uncle Tobys Chewy White Choc Chip	395	6.6	60.2	11.8	17.7	10.9	4.5	15	4	1412 223 322 422 492	31		9310060406959
 Toblerone Cheesecake	351	5.7	33.3	26	19.2	5.7	10.3	149	4	202 322 471 500 503			5060012436209
 Toblerone Chocolat au lait	515	6.1	63.6	27.3	57.6		15.2	45	4	322 330			0070221007713
@@ -93,12 +93,12 @@ Toblerone The Golden Edgy Egg	536	4.1	63.6	29.1	63.6	0.5	17.3	0	4	322 476	22		76
 Uncle Tobys Chewy Milo Muesli Bars	391	7.6	60	10.7	14.4	12	2.6	32	4	1412 322 422	31		9300605146754
 Uncle Tobys Original Big Bowl Quick Sachets	384	12	56	9.2	1	9.2	1.7	2	1		46		9300605139794
 Uncle Tobys Apple & Cinnamon	382	10.3	64.6	7.4	20	7.7	1.4	14	4	223	35		9300605139732
-Uncle Tobys Big Bowl Quick Sachets Protein Berry Flavour	376	25	54.1	5.7	18.7	5.7	1.1	30	4		46		9300605155398
+Uncle Tobys Big Bowl Quick Sachets Protein Berry Flavour	376	25	54.1	5.7	18.7	5.7	1.1	30	4		46		9300605155398	sachet:46
 Uncle Tobys Ancient Grains	376	12.7	56.8	8.8	1	9.5	1.5	5	1		40		9300605108653
-Uncle Tobys Blueberry Maple Pancake	398	25.7	53.7	5.7	18	5.4	1.1	40	4		35		9300605161894
+Uncle Tobys Blueberry Maple Pancake	398	25.7	53.7	5.7	18	5.4	1.1	40	4		35		9300605161894	sachet:35
 Uncle Tobys Breakfast Bakes Honey & Almond	401	8.9	49.4	15.7	11.6	10.8	1.7	328	4	322 422 450 500	65		9300605124899
 Uncle Tobys Hi-Fibre With Oat Fibre & Linseed	364	10.5	53	8.2	9.2	7	1.5		4	1412	40		9300605139770
-Uncle Tobys Le Snak Cheddar Cheese Dip & Crackers	391	11.4	30.9	24.1	4.5	2.7	12.3	795	4	234 304 307 307b 322 339 452 471 500 503	22		9310060406744
+Uncle Tobys Le Snak Cheddar Cheese Dip & Crackers	391	11.4	30.9	24.1	4.5	2.7	12.3	795	4	234 304 307 307b 322 339 452 471 500 503	22		9310060406744	pack:22
 Uncle Tobys Yoghurt bars	397	6.7	59.1	12.1	16.6		4.8		-				9300605117969
 Golden Caramel Toblerone Diamond Truffles	559	4.3	57	35	56	0.8	19	0	4				7622202332708
 Uncle Tobys LeSnak Cheese & BACON	86	2.4	6.8	5.3	0.8	0.6	2.6	180	4	234 304 307b 322 339 452 471 500 503	100		9300605157736
@@ -109,7 +109,7 @@ Uncle Tobys Chewy Forest Fruits Flavour	374	6.7	61	8.9	17.3		1.9		-				931006040
 Uncle Tobys Oats Berry Variety	382	10.6	65.5	6.8	23		1.2	10	-				9300605094833
 Uncle Tobys Oat Flakes	390	9.7	73	5	11.7	7	1	383	3		30		9300605153745
 Mondelēz Toblerone - Milk Chocolate with Honey & Almond Nougat	516	6.5	64.5	29	61.3	3.2	16.1	48	-		31		0070221013912
-toblerone Mini	525	5	62.5	30	57.5	5	17.5	38	-		40		0063424001190
-Toblerone Chocolate Cake	446	8.4	43.4	26.5	39.8	2.4	10.8	96	-		83		0856420005602
+toblerone Mini	525	5	62.5	30	57.5	5	17.5	38	-		40		0063424001190	piece:8
+Toblerone Chocolate Cake	446	8.4	43.4	26.5	39.8	2.4	10.8	96	-		83		0856420005602	cake:1000
 Uncle Tobys Quick Sachets Berry Variety	382	11.4	64	7.1	19.4	7.4	1.4	26	-		35		9300605156241
 Toblerone Pyramid	518	5.4	62.5	28.6	57.1	3.6	17.9	45	-				0063424001138

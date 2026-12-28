@@ -10,7 +10,7 @@ Plein Sud Citron	16	0.5	0.8	0.5	0.8	0.5	0.1	4	1	330		1	4056489850038
 Pom Bistro Rissolées du sud ouest	171	2.4	17.8	9.6	1.7	1.8	1.6	152	3				3760032003888
 Plein sud Sirop de fraise	33	0	8.2	0	7.8	0	0	12	4			1	20020415
 Suddenly Pasta salad	346	9.6	75	1.9	5.8	3.8	0	750	4	330 412	52		0652729710151
-Marukan Ponzu Premium Soy Dressing With Sudachi Citrus	10	0	2	0	2		0	440	4	330	15	1	0070641066208
+Marukan Ponzu Premium Soy Dressing With Sudachi Citrus	10	0	2	0	2		0	440	4	330	15	1	0070641066208	tbsp:15
 Carrefour Confiture extra Abricots du Sud-Est	224	0	55	0	53	1.1	0	8	4	440			3560071495725
 Suddenly! Pasta Salad classic	346	9.6	71.2	1.9	5.8	3.8		750	4	330 412	52		0652729710021
 Irrésistible BBQ Sauce Sud-ouest	200	1	46.7	1.7	40	0	0	967	4	415		1	0059749969611
@@ -22,7 +22,7 @@ Trenpette et Tartinade Ranch Sud-Ouest	367	3.3	6.7	40	3.3	0	3.3	800	-				0077661
 Betty Crocker Suddenly Pasta Salad Classic	346	9.6	75	1.9	5.8	3.9	0	860	4	330 412	53		0016000503304
 Betty Crocker Suddenly pasta salad ranch bacon	362	12.8	72.3	2.1	4.3	4.3	0	540	4	127 150c 270 319 322 327 330 412 621	47		0016000509405
 Suddenly pasta Salad Creamy Italian	360	4	74	2	6	4	0	700	4	270 330 412 471	50		0652729710014
-Red Bull Sudachi Lime Energy Drink	44	0	11.2	0	10.4			36	4	330 331	250	1	0611269003628
+Red Bull Sudachi Lime Energy Drink	44	0	11.2	0	10.4			36	4	330 331	250	1	0611269003628	can:250
 Labeyrie Bloc de foie gras de canard du sud-ouest avec morceaux	511	6.4	2	53	1.6		23	440	-				3033610032854
 Orville Redenbacher's Suddenly Popcorn Coating	457	5.7	48.6	31.4	0		17.1	1286	4	160b 306			0027000073292
 Suddenly! Pasta Salad BLT	356	11.1	75.6	2.2	4.4	4.4	0	711	4	127 150c 270 319 322 327 330 412 621	45		0652729710069
@@ -30,7 +30,7 @@ Betty Crocker Suddenly pasta salad Blt	356	11.1	75.6	2.2	6.7	4.4	0	722	4	127 150
 Sudocrem	0	0	0	0	0		0		-				5011025014007
 Confit de Manchons de Canard du Sud-Ouest	229	28	0	13	0		4.5	800	-				3277161701009
 Vale Filetti Di Merluzzo Sudafricano Surgelati	63	14	0	0.7	0		0.3	240	-		100		8003100007094
-L’oro Del Sud Collab Ryan chili paste	100	0	0	10	0	0	0	200	-		30		0711453772535
+L’oro Del Sud Collab Ryan chili paste	100	0	0	10	0	0	0	200	-		30		0711453772535	tbsp:15
 Suddenly Pasta Salad Sweet Basil Pasta Salad	369	12.5	75	2.1	4.2	6.2	0	479	-		48		0652729710090
 Loro Del Sud	357	12.5	75	1.8	3.6	3.6	0	0	-				0711453141225
 le Maraîcher de la Rive-Sud Pomme de terre rouge	73	2.7	16	0	0	2	0	0	-		150		0033383455631
@@ -43,11 +43,11 @@ Picard's Southern BBQ du Sud Chip Nuts	560	16	40	36	4	4	6	800	-				0672984100016
 Poulet pop corn au style du sud	233	11.7	18.3	13.3	0	0	1.7	400	-				0060249004603
 Poulet popcorn au style du sud	267	11.7	16.7	16.7	0		2.5	367	-				0060249102606
 Sauce bbq sud-ouest	200	2	46.7	2	40	0	0.7	67	-				0628176089737
-Sudachi Lime Red Bull	44	0	10.8	0	10.8			36	-		250		0629071002074
+Sudachi Lime Red Bull	44	0	10.8	0	10.8			36	-		250		0629071002074	can:250
 Côtes de dos de porc BBQ sud ouest	214	12.9	12.1	12.9	10.7		4.3	343	-				0059749942959
 Quai Sud France Chocolat Blanc - Ube	456	6	63	20	45		12		-		100		3662051163737
 Selection Chipotle Style Sud-Ouest	233	1.3	6.7	23.3	0	0	2	500	-		15	1	0059072052080
-Train Du Sud Station Bonbons	350	2.5	87.5	0	75		0	25	-		40		0055144532979
+Train Du Sud Station Bonbons	350	2.5	87.5	0	75		0	25	-		40		0055144532979	piece:1.6
 Burgers de thon sauvage du sud pacifique	118	23.5	1.2	1.8	0		0.4	341	-				0872425001487
 Epice Sud Ouest	0	0	0	0	0	0	0	0	-				0855263001949
 Marinade epicee sud ouest	200	1.3	46.7	2	33.3		0	567	-				0623682120103

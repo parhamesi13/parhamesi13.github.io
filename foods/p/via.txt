@@ -2,7 +2,7 @@ Aoste Viande des grisons	194	38	1.5	4	1.2		1.7	1800	4	252 301 331	70		3449865367
 St-Viateur Bagel Sesame Bagels	300	11.2	48.8	5.6	2.5	1.2	0.6	19	3		80		0627286000014
 Sunny Via Sirop d'Agave Biologique Doseur 500g	320	0	80	0.5	79	0	0	4	1		100		3088542506508
 Konrad Viandox	45	5.4	6.8	0.5	2.5	0.5	0.1	8400	4	150a 150c 270 330 471 621 627 631		1	3034450001123
-Lidl Produit à base de viande de poulet traité en solution, cuite	118	18	2	4	1	0	2	630	4	250 262 326 407 450	10		4056489555056
+Lidl Produit à base de viande de poulet traité en solution, cuite	118	18	2	4	1	0	2	630	4	250 262 326 407 450	10		4056489555056	slice:10
 Délices D'autrefois Sauce à la viande	56	2.4	8	1.6	3.2	0.8	0.8	368	-		125		0778657000017
 Pure Via 100% Organic Agave Syrup	304	0	76	0	74	0	0	4	2		10		3329757005357
 Boulettes de viande classique	253	17.3	2.7	18.7	0		8	493	-				0628519304015
@@ -10,7 +10,7 @@ Coop Purée de pomme de terres et viande	111	5.2	9	5.6	1.9	1.3	2.3		-		380		0133
 Pure Via Confiture de fraise	95	0.7	20	0.5	20	1.7	0.1	4	4	440 960a			3329757003926
 Stefan Faita Sauce à la viande / Meat Sauce	136	4.8	6.4	9.6	4		2.4	104	3	330	125	1	0628110146052
 Starbucks Via Instant Latte - Caffè Mocha	1	0.2	0.3	0	0		0	243	-				0762111980229
-Viandes Biologiques De Charlevoix Cretons de Poulet	188	12.5	6.2	12.5	0	0	1.9	750	-		55		0880446000068
+Viandes Biologiques De Charlevoix Cretons de Poulet	188	12.5	6.2	12.5	0	0	1.9	750	-		55		0880446000068	tbsp:18.3
 Picard Boulettes de viande cuites recette suédoise	243	14	7.7	17	0.8	0.2	6.7	520	3				3270160602148
 Erdbeer-Maracuja Viande séchée aux herbes printanières	479	24	46	21	20	5	3	173			9		12516797
 Picard Boulettes de viande cuites kefta	222	14	9.4	14	1	1.3	5.3	319	3		100		3270160603718
@@ -20,14 +20,14 @@ Marque Repère Viande des grisons	208	43	1	3.5	1	0.5	1.5	2000	4	252 301 331			35
 Pure Via Confiture d'abricot	94	0.6	21	0	20	1.2	0	4	4	440 960	30		3329757003919
 Pure Via Confiture de myrtille	92	0.5	19	0.5	19	3.4	0.1	4	4	440 960a			3329757003940
 No Name Lasagne à la viande	99	5.7	14.1	2.4	2.7	1.2	1.2	267	4	150a 322 330			0060383898700
-Via Emilia? Organic riced cauliflower	24	1.2	3.5	0	1.2	2.4	0	35	1		85		0812679020773
+Via Emilia? Organic riced cauliflower	24	1.2	3.5	0	1.2	2.4	0	35	1		85		0812679020773	cup:113.3
 Catelli Sauce pour pâtes à la viande	40	3.2	6.4	1.2	2.4		0	408					0057000036225
-Les Viandes du Breton Jambon	127	21.8	1.8	2.7	1.8	0	0.9	745	-		55		0775225035372
+Les Viandes du Breton Jambon	127	21.8	1.8	2.7	1.8	0	0.9	745	-		55		0775225035372	tranche:13.8
 Viandomax Tourtière du Saguenay lac St-Jean	215	8	19.5	11.5	1	0.5	4.5	510	-		200		0824752008394
 Bagel Saint-Viateur	250	10	52.5	1.2	2.5	5.6	0.3	25					0627286000113
 Bagel Wholemeal St Viateur (ble entier)	267	10	52.2	3.3	2.2	8.9	0.4	6	-				0627286000021
 Irrésistibles Pate aux trois viandes	245	11.8	22.2	12.3	0.9	0.9	4.2	340	-		212		0059749883047
-Les Viandes de charlevoix	267	30	3.3	15	0	0	6.7	1467	-		30		0880446000259
+Les Viandes de charlevoix	267	30	3.3	15	0	0	6.7	1467	-		30		0880446000259	slice:3
 Pain de viande simili-poulet	333	0.7	6.7	33.3	0		3.3	767	2				0068553030516
 Sauce à la viande	92	6.2	7.7	5.4	3.8		1.2	408	-				0057712019745
 St-Hubert Pâté au faux poulet sans viande	234	5.3	26.6	12.2	2.1	1.6	4.8	351	-				0066701011318
@@ -49,33 +49,33 @@ El Viajero Muenster Cheese	357	21.4	3.6	28.6	0		17.9	679	-		28		0072820134449
 Involtini viande ache lard	209	18	0.5	15	0.5	0.8	5.6		-		100		03228715
 Pure Via 100% Xylitol	240	0	100	0	0	0	0	0	4	967	900		7630486401478
 Marks And Spencer Viande de poulet et légumes dans une sauce au bouillon	136	10.2	9	6.3	1.4		2.5	312	-				00399807
-El Viajero Bio Salud! Probiotic Drink, Cultured Dairy Beverage, Strawberry	56	1.6	11.3	0	11.3			16	4	202 951	62	1	0072820017025
-El viajero Cultured Dairy Beverage	65	1.6	16.1	0	14.5	0	0	16	4	202	62	1	0072820170904
-Campanini Porcini mushrooms with vialone nano rice	360	8.4	89.2	3.5	1.2	2.9	1.2	1	4	621	83		8000193000797
-Am Sri Via Pertini 440 Vineyards balsamic vinegar of modena bottle	15	0	3	0	3	0	0	0	4	150c	15	1	0072412822006
+El Viajero Bio Salud! Probiotic Drink, Cultured Dairy Beverage, Strawberry	56	1.6	11.3	0	11.3			16	4	202 951	62	1	0072820017025	bottle:62
+El viajero Cultured Dairy Beverage	65	1.6	16.1	0	14.5	0	0	16	4	202	62	1	0072820170904	bottle:62
+Campanini Porcini mushrooms with vialone nano rice	360	8.4	89.2	3.5	1.2	2.9	1.2	1	4	621	83		8000193000797	cup:166
+Am Sri Via Pertini 440 Vineyards balsamic vinegar of modena bottle	15	0	3	0	3	0	0	0	4	150c	15	1	0072412822006	tbsp:15
 Riso Melotti Vialone Nano, Risotto-reis	353	7.9	77	1.2	0.5	1.3	0.2	1	-		100		8020177000094
 Via Veneto Extra Virgin Olive Oil	800	0	0	93.3	0		13.3	0					0830811002043
 Viana Spicy snacker	240	22	4.4	15.6	2.2	1.6	1.8	900	-				0878397004143
-Chico via Dubai Milk Chocolate	533	6.7	53.3	33.3	50	3.3	20	67	4	322	30		8692345531121
-Patio De Viana Extra Virgin Olive Oil	827	0	0	93.3	0	0	66.7	0	2		15	1	0858600002081
-Starbucks Via ready brew pumpkin spice single serve packets	438	12.5	68.8	9.4	65.6	0	6.2	206	4		32		0762111009371
+Chico via Dubai Milk Chocolate	533	6.7	53.3	33.3	50	3.3	20	67	4	322	30		8692345531121	piece:15
+Patio De Viana Extra Virgin Olive Oil	827	0	0	93.3	0	0	66.7	0	2		15	1	0858600002081	thsp:15
+Starbucks Via ready brew pumpkin spice single serve packets	438	12.5	68.8	9.4	65.6	0	6.2	206	4		32		0762111009371	packet:32
 Wisconsin Cheese Group El Viajero, Bio Salud!, Cultured Dairy Beverage, Original	56	1.6	12.9	0	12.9	0	0	16	4	202 951	62	1	0072820170119
-Grissin Bon - Via A Grissin Bon, Whole Wheat Toast	387	12.9	74.2	6.5	3.2	6.5	3.2	613	3		31		0088789155111
-Grissin Bon - Via A Grissinbon, Tasteful And Crispy Classic Toast	419	9.7	80.7	6.5	6.5	3.2	3.2	613	3		31		0088789015736
-Hereford Pain De Viande	182	14.5	7.3	10.9	0	0	3.6	745	4	250 316	55		0885512910050
+Grissin Bon - Via A Grissin Bon, Whole Wheat Toast	387	12.9	74.2	6.5	3.2	6.5	3.2	613	3		31		0088789155111	piece:7.8
+Grissin Bon - Via A Grissinbon, Tasteful And Crispy Classic Toast	419	9.7	80.7	6.5	6.5	3.2	3.2	613	3		31		0088789015736	piece:7.8
+Hereford Pain De Viande	182	14.5	7.3	10.9	0	0	3.6	745	4	250 316	55		0885512910050	of a can:3.4
 Starbucks Very Berry Hibiscus Via Instant Refreshers	350	0	95	0	70		0		-				0762111050861
 Via Emilia Riced Cauliflower	24	2.4	4.7	0	2.4	2.4	0	0			85		0812679022036
-Viajin Plant Protein Mini Cookies	448	22.4	34.4	23.2	26.4	6	4.8	172	-		25		8595717719786
+Viajin Plant Protein Mini Cookies	448	22.4	34.4	23.2	26.4	6	4.8	172	-		25		8595717719786	cookie:25
 Pure Via Monk Fruit Infusion	360	0	90	0	72			20	-		100	1	7630486406008
 Aldi Viande pour pita	101	20	0.5	2	0.5	0.5	0.7		-		100		12172717
-Il Viaggiator Goloso Pane Morbido Farro E Gr. Saraceno Bio Vg	271	9.2	48	3.9	0	2.8	0.9	629	-		24		8000633039691
+Il Viaggiator Goloso Pane Morbido Farro E Gr. Saraceno Bio Vg	271	9.2	48	3.9	0	2.8	0.9	629	-		24		8000633039691	fetta:23.5
 Isabelle Huot Lasagne à la viande	90	5.4	12.4	2.2	2.4	2.4	1.1		-		410		11717441
 Saviik Chili à la viande	160	11	8	9	2	2	3		-		400		04200017
 Migros Hackfleisch Viande hachée	210	19	1	14		0.5	5	39	-		100		2185390007803
 Thierry Schweitzer Saucisses de viande fumée	289	17.4	1.2	23.8	0.9		9.6		-		100		01142347
 Viande bœuf fumé en tranched	126	22	5	4	5	5	2		-		100		08841063
 Viand Chicken & Stuffing on Malted Brown Bread	254	1.3	28	10	2		1.3	440	4	160a 202 260 282 300 330 401 415 472e 481 570 920	230		5060277111880
-Specially Selected (Aldi) Ale via Orange Lollies	95	0.3	23.4	0	21.4	0	0	11	-		73	1	4061462362965
+Specially Selected (Aldi) Ale via Orange Lollies	95	0.3	23.4	0	21.4	0	0	11	-		73	1	4061462362965	lollie:73
 Saint Alby Pain De Viande De Poulet	164	16	6.5	8	2	1	2.7	669	-		100		20434595
 Holiday Pain de viande	193	10.5	7	14	0	0	4.4	842	4	316 621	57		0063100901998
 Saint-Viateur Bagels Bagels	300	10	52.5	5.6	2.5	5.4	0.6	13	3				0627286000038
@@ -83,12 +83,12 @@ Oriental Viandes Lasagnes au Poulet	85	3.9	11	2.7	2.1	0.5	0.9		-				370014140430
 Oriental viandes Le sec tradition	329	19.7	2.6	26.6	1.7		10.1	2020	-		100		3700141402493
 Starbucks Coffee Starbucks Via Instant Latte Pumpkin Spice Latte	406	15.6	71.9	9.4	65.6		6.2	156	4				0762111007209
 Viatris Diabex	0	0	0	0	0	0	0	0	-		1		9323610001689
-St viateur Blueberry bagel	284	9.5	56.8	2.1	9.5	1.1	0.2	11	3		95		0627286000939
-Viandes Biologiques De Charlevoix Pate De Campagne	345	14.5	1.8	30.9	1.8	0	10.9	745	-		55		0880446000020
+St viateur Blueberry bagel	284	9.5	56.8	2.1	9.5	1.1	0.2	11	3		95		0627286000939	bagel:95
+Viandes Biologiques De Charlevoix Pate De Campagne	345	14.5	1.8	30.9	1.8	0	10.9	745	-		55		0880446000020	thbsp:13.8
 Amy's Pizza suprême sans viande	220	6.1	28	9.1	3	1.5	2.7	508	-				0042272912452
 Bouchard Pâté à la viande	362	10.6	20.6	25.6	0	0.6	8.8	544	-				0774048001304
 Lasagne a la viande	155	10	11	7.7	1.9		3.2	484	-				0779566260394
-Mikes Lasagne à la viande	180	8.1	12.6	10.5	2.4	0.9	5.4	372	-		333		0628456830431
+Mikes Lasagne à la viande	180	8.1	12.6	10.5	2.4	0.9	5.4	372	-		333		0628456830431	du plat:1000
 Naturalia Lasagne a la viande	116	8.4	15.2	2.8	3.6		1.2	296	-				0059749968027
 Naturalia Lasagne à la viande aux quatres fromages	120	8.1	15.6	3	3.6	2.7	1.5	327	-				0059749979993
 Pg Paté à la viande Lac St-Jean	276	9.1	24	16.4	1.5	1.1	5.8	356	-				0623798030044
@@ -102,11 +102,11 @@ Boulettes de viande à l'italienne entièrement cuites	196	19.6	7.1	10.7	0		2.7	
 Compliments Boulettes de viande a la suedoise	283	13	3	23	0		10	1600	-				0055742340310
 Gerber Pâtes-étoiles en sauce à la viande avec haricots verts	77	3.2	9.7	2.6	3.9		0	194	-				0015000049881
 Jambon cuit haché et pain de viande simili poulet	164	12.7	5.5	10.9	1.8		3.6	855	-				0059749945608
-Les Viandes Bio Charlevoix Le pepe	300	30	3.3	16.7	0	0	6.7	1700	-		30		0880446000266
-Les Viandes Bio De Charlevoix Smoked Pork Sausage	255	12.7	1.8	21.8	0	0	3.6		-		55		0261507808425
+Les Viandes Bio Charlevoix Le pepe	300	30	3.3	16.7	0	0	6.7	1700	-		30		0880446000266	tranche:3
+Les Viandes Bio De Charlevoix Smoked Pork Sausage	255	12.7	1.8	21.8	0	0	3.6		-		55		0261507808425	sausage:82.5
 Les Viandes De Charlevoix Saucissonsec de porc Champignons sauvage	367	40	3.3	20	0	3.3	8.3	2067	-		30		0880446000303
-Les Viandes Du Charlevoix Planche charcuterie	300	26.7	0	20	0	0	6.7	1267	-		30		0880446000037
-Les viandes Charlevoix Le pieux	340	22	2	28	2	0	10	2540	-		30		0880446000174
+Les Viandes Du Charlevoix Planche charcuterie	300	26.7	0	20	0	0	6.7	1267	-		30		0880446000037	mixed slice:4.3
+Les viandes Charlevoix Le pieux	340	22	2	28	2	0	10	2540	-		30		0880446000174	tranche:3
 Ludo Sauce à la viande	112	7.2	12.8	6.4	8.8		1.6	344	-				0777366000042
 Michelina's Pain de viande	190	9	23	7	4		2.5	930	-				0717854215596
 Pain de viande au poulet	182	14.5	1.8	12.7	0	0	3.6	927	-				31908115
@@ -133,19 +133,19 @@ IGA Extra Macaroni A La Viande	150	8	10	9	1	1	2.5	580	-				2060986012570
 Iga Viande Hachée Extra Maigre	180	21	0	10		0	4	65	-				0221117504414
 Iman Viande Fume Halal	70	7	3	3	1	0	1	750	-		100		2000121003964
 Irresistible Sauce 3 Viandes	80	2.4	7.2	4	4.8	1.6	0.8	408	-		125	1	0059072051755
-Les Viandes Bio Charlevoix Saucisson De Poulet	109	12.7	0	6.4	0	0	1.8	600	-		55		0240421005875
+Les Viandes Bio Charlevoix Saucisson De Poulet	109	12.7	0	6.4	0	0	1.8	600	-		55		0240421005875	tranche:11
 Les Viandes Biologiques De Charlevoix Saucisson Sec Champignons Sauvages	367	40	3.3	20	0	3.3	10	2067	-		30		0200516411035
-Les Viandes De Charlevoix Chickens Sausage	200	14.5	0	16.4	0	0	4.5	636	-		55		0080446100010
-Les viandes charlevoix Jambonneau fumé	145	27.3	1.8	2.7	1.8	0	0.9	1436	-		55		0240422006314
+Les Viandes De Charlevoix Chickens Sausage	200	14.5	0	16.4	0	0	4.5	636	-		55		0080446100010	sausage:110
+Les viandes charlevoix Jambonneau fumé	145	27.3	1.8	2.7	1.8	0	0.9	1436	-		55		0240422006314	slice:13.8
 Les viandes charlevoix Smoked pork sausage	250	12.5	1.2	21.2	1.2	0	7.5	438	-		80		0240439009957
-Les viandes de Charlevoix Ventricina salami	267	26.7	3.3	16.7	0	0	6.7	1367	-		30		0880446001157
+Les viandes de Charlevoix Ventricina salami	267	26.7	3.3	16.7	0	0	6.7	1367	-		30		0880446001157	tranche:3
 Maxi Viande Hâché Extra Maigre	170	21	0	9	0	0	3.5	55	-				0212659316764
 Métro Viande Hachée Extra-maigre	160	21	0	8	0	0	3	65	-		100		0201709229260
-O’sole Mio Lasagne à la viande	160	8	12.7	8.7	2.2	1.1	4	393	-		275		0779566260516
-Plaisirs Gastronomiques Pâté de viande de campagne aux grains de poivre noir	236	14.5	5.5	18.2	0	1.8	6.4	593	-		55		0062379800701
-Shawbridge Pizza Artisanale - 3 viandes (jambon, saucisse et	231	12.1	26	8.7	1.2	1.2	3.5	410	-		173		0834131001564
-Shop Santé Lasagne à la viande / Meat sauce lasagna	111	4.4	12.5	5.3	1.9	1.1	1.4	211	-		360		0990313570096
-Viandes De Charlevoix Charlo (epicé)	233	23.3	3.3	11.7	0	0	5	1200	-		30		0880446000235
+O’sole Mio Lasagne à la viande	160	8	12.7	8.7	2.2	1.1	4	393	-		275		0779566260516	tray:275
+Plaisirs Gastronomiques Pâté de viande de campagne aux grains de poivre noir	236	14.5	5.5	18.2	0	1.8	6.4	593	-		55		0062379800701	tbsp:18.3
+Shawbridge Pizza Artisanale - 3 viandes (jambon, saucisse et	231	12.1	26	8.7	1.2	1.2	3.5	410	-		173		0834131001564	pizza:346
+Shop Santé Lasagne à la viande / Meat sauce lasagna	111	4.4	12.5	5.3	1.9	1.1	1.4	211	-		360		0990313570096	container:360
+Viandes De Charlevoix Charlo (epicé)	233	23.3	3.3	11.7	0	0	5	1200	-		30		0880446000235	tranche:3
 Assaisonnement Viandes exquises	0	0	0	0	0		0	0	-				0775320241036
 Biulette de viande	165	17.6	4.7	8.2	0		2.4	435	-				0059749941174
 Boulette de viande	235	14.7	3.9	17.6	1	0	6.9	490	-				0060383037499

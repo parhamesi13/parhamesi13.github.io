@@ -1,17 +1,17 @@
 Eco+ Thon entier listao	104	24	0	0.9	0	0	0.2	300	3				3450971451856
 Petit Navire Thon Entier Au Naturel	109	25	0	1	0	0	0.5	400	3				3019081239879
-Thomas English Muffins	246	8.2	45.9	1.6	0	1.6	0	707	4	200 282 322	61		0048121102081
+Thomas English Muffins	246	8.2	45.9	1.6	0	1.6	0	707	4	200 282 322	61		0048121102081	muffin:61
 El Manar Thon entier à l'huile d'olive vierge	339	24	0	27	0	0	5.4	440	3				6194029100415
 Thomas' Bagels Plain	282	10.6	55.3	1.8	7.1	3.5	0	471	4	200 282 330 412	85		0048121959517
-Thomas' 100% Whole Wheat English Muffin	211	7	40.4	1.8	1.8	5.3	0	404	4	200 282 322 471 481 955	57		0048121184070
-Thomas' English Muffins Sourdough	246	7	47.4	1.8	1.8	3.5	0	509	4	200 282	57		0048121108021
+Thomas' 100% Whole Wheat English Muffin	211	7	40.4	1.8	1.8	5.3	0	404	4	200 282 322 471 481 955	57		0048121184070	muffin:57
+Thomas' English Muffins Sourdough	246	7	47.4	1.8	1.8	3.5	0	509	4	200 282	57		0048121108021	muffin:57
 Chancerelle Thon entier au naturel	118	27	0	1.1	0	0	0	360	3		100		3263670801569
-Thomas' Bagels Everything	306	10.6	54.1	5.3	7.1	4.7	1.2	412	4	330 466	85		0048121959500
+Thomas' Bagels Everything	306	10.6	54.1	5.3	7.1	4.7	1.2	412	4	330 466	85		0048121959500	bagel:85
 Thomas' English Muffins Cinnamon Raisin	263	6.6	49.2	1.6	13.1	3.3	0	295	4	282 322 415 481	61		0048121138066
-Thomas' Bagels Cinnamon Raisin	282	8	50	1.5	10	4	0	350	4	200 282 330 412	85		0048121959401
+Thomas' Bagels Cinnamon Raisin	282	8	50	1.5	10	4	0	350	4	200 282 330 412	85		0048121959401	bagel:85
 Bonduelle Riz à la Provençale au Thon & Basilic	132	4	18	4.5	1	1.5	0.5	300	4	412 415	320		3083681081596
 Clover Leaf Thon Blanc Entier	109	25.5	0	0.9	0	0	0.4	255	3		55		0061362432007
-Pastene Thon	186	25.7	0	8.6	0	0	1.4	400	3		70		0066086094074
+Pastene Thon	186	25.7	0	8.6	0	0	1.4	400	3		70		0066086094074	can drained:70
 Clover Leaf Thon pâle émietté tomates séchées au soleil et basilic	129	18.8	2.4	5.3	1.2	0	1.2	388	4	330 412	85		0061362434827
 Joly Thon Entier	175	33	1	1.1	1	0	0.7	200	3				6111162000181
 Petit Navire Thon entier au nature	109	25	0	1	0	0	0.5	400	3				3019081239626
@@ -19,12 +19,12 @@ Petit Navire Thon entier au naturel albacore	109	25	0	1	0	0	0.5	400	3				3019081
 Thomas' Cinnamon Swirl Bagels	294	10.6	57.6	1.8	10.6	3.5	0	412	-		85		0048121959449
 Petit Navire Rilettes de thon	275	17	1.5	22	0.4	1.5	1.8	360	4				3019089042228
 Le Savoureux Thon entier à l’huile d’olive	213	24	0	13	0	0	2.1	400	3				3263670034455
-Thomas Blueberry bagels	282	10.6	57.6	2.4	9.4	3.5	0.6	412	4	200 282 330 412 414	85		0048121959395
+Thomas Blueberry bagels	282	10.6	57.6	2.4	9.4	3.5	0.6	412	4	200 282 330 412 414	85		0048121959395	bagel:85
 THONON Eau Minérale Naturelle 1.5L	0	0	0	0	0	0	0	1	1		1000	1	3468570726299
 TAM thon entier a l'huile	231	25.8	0	14.2	0		0.2	400	3		400		3341430510019
-Thomas' High Protein Bagels Everything	265	19.1	40	2.7	3.6	3.6	0.9	300	4	200 202 282 330 412	110		0048121901059
+Thomas' High Protein Bagels Everything	265	19.1	40	2.7	3.6	3.6	0.9	300	4	200 202 282 330 412	110		0048121901059	bagel:110
 Nixe Miettes de thon à la tomate	86	14.4	4.2	1	3.4	1.5	0.2	360	4	330			4056489193395
-Thomas' Bagels	259	11.8	52.9	1.8	7.1	7.1	0	376	4	200 282 322 330 415 466 471 472e	85		0048121255053
+Thomas' Bagels	259	11.8	52.9	1.8	7.1	7.1	0	376	4	200 282 322 330 415 466 471 472e	85		0048121255053	bagel:85
 Sodebo MÉGA Thon Oeuf	278	9.9	27	14	4.3	2.4	1.4	440	4		230		3242272981459
 Les Doris Thon	118	26	0	1.5	0	0	0.8	480	3		78		26015057
 Petit Navire Thon entier au naturel cuisson vapeur	114	26.4	0	0.9	0	0	0.3	400	3				3019080063505
@@ -34,8 +34,8 @@ Carrefour Thon entier au naturel	113	26	0.5	1	0.5	0	0.3	400	3		100		356007095552
 Thon entier à l'huile	231	25.8	0	14.2	0	0	1.6	400	3				3341430551432
 Chancerelle Thon	118	27	0	1.1	0		0	360					3263670801613
 Wish-Bone Thousand Island Dressing	387	0	12.9	35.5	12.9		4.8	1094	4	200 211 385 414 415	31		0041321006456
-Kraft Thousand Island Dressing	433	0	13.3	43.3	13.3	0	6.7	833	4	202 330 385 415	30		0021000644735
-Ken's Thousand Island Dressing	452	0	12.9	45.2	12.9	0	6.5	787	4	160c 202 211 385 405 415	30		0041335000532
+Kraft Thousand Island Dressing	433	0	13.3	43.3	13.3	0	6.7	833	4	202 330 385 415	30		0021000644735	thsp:15
+Ken's Thousand Island Dressing	452	0	12.9	45.2	12.9	0	6.5	787	4	160c 202 211 385 405 415	30		0041335000532	tbsp:15
 Daunat Thon oeuf crudités	217	8.9	30	6.4	4.4	1.6	0.8	332	4	260 330 415	230		3367651002812
 Cap Océan Rillettes de thon	195	15	2.3	14	0.5	0.5	1	296	4				3283260108007
 Oceanos Thon entier à l'huile végétale	321	21.1	0.5	26.3	0.5	0	5.7	204	3				6111250471862
@@ -43,9 +43,9 @@ Saupiquet Filets de Thon Huile d'Olive Vierge Extra	166	28	0	6	0		1	440	3		81		3
 Saupiquet Thon entier Nature	93	22	0	0.5	0	0	0.2	400	4				3165950221961
 TAM THON - Oil	231	25.8	0	14.2	0	0	0	400	3		52		3341430551449
 Daunat Minis Tartinades Thon fromage frais ciboulette	273	10	30	12	5.9	1.4	2.8	344	4	412			3367651008104
-Thomas Tunnock Tunnocks Teacakes Chocolate 6pk	442	4.2	62.5	18.8	35.4	2.1	10.4	281	4	322 450 500	48		5010975030020
+Thomas Tunnock Tunnocks Teacakes Chocolate 6pk	442	4.2	62.5	18.8	35.4	2.1	10.4	281	4	322 450 500	48		5010975030020	piece:24
 Petit Navire Rillettes de thon aux olives vertes	265	17	1.5	21	0.4	0.9	1.7	360	4				3019089042235
-Nixe Thon Albacore entier au naturel	125	27.1	0	1.8	0	0	0.7	412	3		140		20275693
+Nixe Thon Albacore entier au naturel	125	27.1	0	1.8	0	0	0.7	412	3		140		20275693	can:140
 Petit Navire Émietté de thon Le Mariné basilic	218	25	0	13	0	0	1.8	400	4	412			3019081235598
 Petit Navire Miettes de thon à la sauce tomate	136	15	2.7	7.1	2.3	0.8	0.6	400	3				3019089042501
 Saint-Loup sur Thouet	290	18	0.5	24	0.5	0	17	560	3		30		3272770014427
@@ -53,7 +53,7 @@ Eco+ Morceaux de Thon Listao	106	25	0	0.7	0	0	0.3	480	3		130		3450970104432
 Carrefour Rillettes thon	228	14	2.1	18	0.9	0.5	1.4	384	4				3245413780287
 Daunat Bulle Fraicheur Thon Oeuf Crudites	112	5.9	4.4	7.6	1.9		0.9	250	4	260 330 415	250		3367651004892
 Doha Thon Joly	175	33	1	4.4	0.1	0	0.7	467	3		85		6111162001102
-Thomas' Swirl Bread Cinnamon Raisin	281	7.9	57.9	3.9	26.3	2.6	0	421	4	282 322 472e	38		0048121229030
+Thomas' Swirl Bread Cinnamon Raisin	281	7.9	57.9	3.9	26.3	2.6	0	421	4	282 322 472e	38		0048121229030	slice:38
 Connétable Thon blanc huile olive v.e	186	25	0	9.6	0	0	2.2	360	3		100		3263670041422
 Petit Navire Rillettes De Thon	275	17	1.5	22	0.4	1.5	1.8	360	4		100		3019089042266
 Petit Navire Morceaux de Thon nature	106	25	0	0.7	0	0	0.2	360	3				3019081240769
@@ -61,11 +61,11 @@ Petit Navire Thon Au Naturel	109	25	0	1	0	0	0.5	400	3				3019081240820
 Saupiquet Filets de thon au naturel	134	31	0	1.1	0		0.3	440	4				3165950108019
 Petit Navire Tartinades de thon, tomates séchées et thym	152	14	6	7.7	3.5	0.4	0.9	400	4	412 415			3019081238391
 Petit navire Emietté de Thon le mariné Citron & Thym	226	25	0	14	0	0	2.1	400	4	412			3019081235604
-Cedar Thon pâle en morceaux dans l'eau	109	25.5	0	0.9	0	0	0.4	400			55		0062356501952
-Kraft Thousand Island	267	0.7	20	20	20	0	3.3	1033	4	160c 202 338 385 415 435	30	1	0068100903607
+Cedar Thon pâle en morceaux dans l'eau	109	25.5	0	0.9	0	0	0.4	400			55		0062356501952	cup drained:220
+Kraft Thousand Island	267	0.7	20	20	20	0	3.3	1033	4	160c 202 338 385 415 435	30	1	0068100903607	tbsp:15
 Clover leaf Thon pâle en morceaux	127	25.5	0	1.8	0		0	345	-				0061362433219
 Filet de thon	140	28	0	2	0		0	160	-				0813958009533
-Ocean's Thon pâle en morceaux	109	25.5	0	0.9			0.4	182	-		55		0065302000233
+Ocean's Thon pâle en morceaux	109	25.5	0	0.9			0.4	182	-		55		0065302000233	cup:220
 Francisco Thon À La Tomate	244	10.8	3.8	20.7					-		100		6131698000448
 Carrefour Thon entier Albacore au naturel	100	23	0	0.9	0	0	0.3	400	3		140		3560070811762
 Thon pâle entier dans l’huile d’olive	250	25	1.9	15.4	1.9		2.9	327	-				0061362433400
@@ -79,7 +79,7 @@ Thomy Tiroler Kaminwurzerl	109	6.6	3.8	6.2	1.9	3.1	0.4	1560	3		10		40056050
 Trader Joe's Organic Thompson Seedless Raisins	300	2.5	80	0	65	5		0			40		00155038
 Briau Lasagnes Au Thon	157	8.1	15	6.9	3.5	1.2	4.2	324	3		100		3571495110354
 Bonduelle riz à la provençale thon et basilic	132	4	18	4.5	1.5	1.5	0.5		-		320		0084001081596
-Petit Navire Effilochés De Thon	207	27	0	11	0		1.7	393			130		3019089045632
+Petit Navire Effilochés De Thon	207	27	0	11	0		1.7	393			130		3019089045632	pack:130
 Petit Navire Thon entier à l'huile d'olive vierge extra	181	27	0	8.1	0	0	1.2	400	3		160		3019081240905
 Petit Navire Salade de thon, boulgour, pois chiches, poivrons, herbes de Provence	154	10	11	7.1	1.2	2.8	0.8	393			220		3019089045168
 Petit Navire Donini Collezione Le thon blanc au naturel germon	122	25	0	2.4	0	0	0.7	360	3		140		3019080057016
@@ -102,21 +102,21 @@ Nixe Salade de thon à la Niçoise	70	6.9	4.4	2.5	1.4	1.2	0.3	264	4	412			433561
 Mario Thon Entier à l'Huile Végétale	321	21.1	0.5	26.3	0.1		5.7	204	3			1	6111248552122
 Saupiquet Miettes de thon à la tomate	104	13	4.6	3.4	4	0.8	0.5	440	4	412			3165950036015
 Petit Navire Thon entier filet d’huile d’olive	180	28	0	7.6	0	0	1.2	360	3				3019089045953
-Thomas' High Protein Bagels Plain	264	19.1	40.9	2.3	3.6	2.7	0.9	309	4	202 282 330 412	110		0048121901066
+Thomas' High Protein Bagels Plain	264	19.1	40.9	2.3	3.6	2.7	0.9	309	4	202 282 330 412	110		0048121901066	bagel:110
 Casino Thon Entier	99	23	0.5	0.8	0.5	0	0.3	300	3		100		3222477615946
-Thomas' Original English Muffins	228	7	45.6	1.8	1.8	3.5		386	4	200 282	57		0048121184117
+Thomas' Original English Muffins	228	7	45.6	1.8	1.8	3.5		386	4	200 282	57		0048121184117	muffin:57
 Old Thompson Himalayan Pink Salt	0	0	0	0	0	0	0	39100	2		1		0021248140587
 Thomas' Original	268	11.5	72	2.8	3	3		1	4	200 282	61		0048121103071
-Thomas' Mini Bagels	271	9.4	57	1.6	7	3.9	0.4	492	4	200 282 322 330 415 466	128		0048121216573
-365 Everyday Value Seedless thompson raisins	300	2.5	80	0	60	2.5	0	0	3		40		0099482434397
-Marie's Thousand Island Dressing	533	0	10.7	53.6	10.7	0	8.9	726	4	160c 270 415	28		0071840041393
+Thomas' Mini Bagels	271	9.4	57	1.6	7	3.9	0.4	492	4	200 282 322 330 415 466	128		0048121216573	bagel:42.7
+365 Everyday Value Seedless thompson raisins	300	2.5	80	0	60	2.5	0	0	3		40		0099482434397	cup:160
+Marie's Thousand Island Dressing	533	0	10.7	53.6	10.7	0	8.9	726	4	160c 270 415	28		0071840041393	tbsp:14
 Thomas' Bagel Thins Plain Bagels	229	8.7	54.3	2.2	6.5	8.7	0	457	4	200 282 322 330 415 466 472e 481	46		0048121135454
-Thorne Creatine	0	0	0	0					1		5		0693749015239
+Thorne Creatine	0	0	0	0					1		5		0693749015239	scoop:5
 Thorne Magnesium Glycinate	0	0	0	0					3		120		0693749015338
-Annie's Homegrown Organic dressing thousand island	290	0	16.1	22.6	16.1	0	3.2	1180	4	415	31		0092325333239
+Annie's Homegrown Organic dressing thousand island	290	0	16.1	22.6	16.1	0	3.2	1180	4	415	31		0092325333239	tbsp:15.5
 Food Thoughts Organic cacao powder	418	28.1	14.5	21	0.3	31	13.2	0	1		100		5033450000585
 El Manar Thon entier à l'huile de tournesol	182	16	0	16.1	0	0	3.3	520	3				6194029100293
-Aurora, Thon Pâle Entier, 99g	157	27.1	0	4.3	0	0	0.7	400	3		70		0061659000414
+Aurora, Thon Pâle Entier, 99g	157	27.1	0	4.3	0	0	0.7	400	3		70		0061659000414	can drained:70
 Gusta Thon Végétal	200	14.1	10.9	11.3	0.5	4.4	0.8	400	3	270	130		0627552919033
 Metro Thon pâle émietté	103	23.4	0	1.4	0	0	0.5	178	1		107		0059749961837
 Thompson’s White pea beans	343	22.9	60	1.4	2.9		0	0	-				0055536111126
@@ -141,7 +141,7 @@ Selection Thon pâle émietté saveur aneth & citron	118	20	2.4	3.5	1.2	0	0.6	16
 Selection Thousand Island Dressing	300	0.3	13.3	26.7	10	0	1.7	700	-		30	1	0059749999342
 Thompson Raisins	300	2.5	80	0.5	60		0	10	-				0805509080504
 Thon pâle entier	217	26.7	0	11.7	0		1.7	350	-				0065302002091
-Alimentarus Thon, huile de tournesol, sel	301	23.8	0	22.5				210	-		80		0710535282665
+Alimentarus Thon, huile de tournesol, sel	301	23.8	0	22.5				210	-		80		0710535282665	can:80
 Salade thon aux lentilles et au thon pale entier fumé	200	12	9	13	0	2	2	400	-				5201340003071
 Thon entier à chair pàle	91	14.1	0	4	0		0.5	222	-				0062273553218
 Thon pâle entier saveur de fumée	188	25.9	0	9.4	0		1.2	341	-				0055742546620
@@ -150,82 +150,82 @@ Food Thoughts Cocoa	386	22.3	14.5	21.7	0.3	31	13.2	0	1				5031581300512
 Hellmann's Hellmanns Thousand Island Dressing 250ml	229	0.8	9.6	21	6.9		1.4	433	4	202 415		1	8720182302960
 Real Thon Entier	114	25	0	2.3	0	0	1.2	480	3		130		7862100604846
 Fruit for Thought Organic dried mango	321	3.6	75	0	53.6	3.6	0	0			28		0853722005002
-Thomas' Mini Bagels Everything	318	10.6	56.5	4.7	5.9	4.7	1.2	412	4	200 282 322 330 412 466 471	85		0048121900786
+Thomas' Mini Bagels Everything	318	10.6	56.5	4.7	5.9	4.7	1.2	412	4	200 282 322 330 412 466 471	85		0048121900786	bagel:42.5
 Walden Farms Thousand Island Dressing	0	0	0	0	0	3.3	0	667	4	331 405 415 418 960 968	30	1	0072457331020
 Kroger Thousand Island Dressing	300	0	16.7	26.7	16.7		3.3	867	4	202 211 385 415 433	30		0011110674319
 Trader Joe's Thompson Seedless Raisins	300	2.5	80	0	65	5	0	25			40		00433266
-Thomas' Mini Bagels Cinnamon Raisin	282	8.1	57	1.2	13.9	2.3	0	402	4	150c 282 322 330 415 466	85		0048121216818
-Thomas' Swirl Bread Cinnamon	312	6.2	56.2	4.7	12.5	3.1	0	536	4	200 282 322 472e	38		0048121229054
+Thomas' Mini Bagels Cinnamon Raisin	282	8.1	57	1.2	13.9	2.3	0	402	4	150c 282 322 330 415 466	85		0048121216818	bagel:42.5
+Thomas' Swirl Bread Cinnamon	312	6.2	56.2	4.7	12.5	3.1	0	536	4	200 282 322 472e	38		0048121229054	slice:38
 Kraft Thousand island with bacon	323	0	19.4	25.8	19.4	0	4.8	613	4	102 202 250 338 385 412 415 435			0021000644476
-KEN'S Steak House Thousand Island Dressing, Topping & Spread	452	0	12.9	45.2	12.9	0	6.5	787	4	160c 211 385 405 415	31		0041335001737
+KEN'S Steak House Thousand Island Dressing, Topping & Spread	452	0	12.9	45.2	12.9	0	6.5	787	4	160c 211 385 405 415	31		0041335001737	tbsp:15.5
 Thomas' Bagel Thins	239	10.9	52.2	3.3	4.3	10.9		413	4	200 282 322 330 415 466	46		0048121135478
 Golden Seafood High Protein Thunfischsalat / Salade de Thon / Tonijnsa	131	13.5	6.2	5	5.6	3.6	0.6	39339	-		100		4070757016032
-Great Value Thousand Island Dressing	300	0	20	23.3	16.7	0	3.3	1016	4	211 270 330 405 415 433 435 520	30	1	0078742373607
-Litehouse Thousand Island Dressing & Dip	400	0	10	43.3	6.7	0	3.3	779	4	412 415	30	1	0077661124581
+Great Value Thousand Island Dressing	300	0	20	23.3	16.7	0	3.3	1016	4	211 270 330 405 415 433 435 520	30	1	0078742373607	tbsp:15
+Litehouse Thousand Island Dressing & Dip	400	0	10	43.3	6.7	0	3.3	779	4	412 415	30	1	0077661124581	tbsp:15
 Thomas' Muffin Tops Chocolate Chip	440	4	51	17	28	2	4	350	4	202 322 415 422 450 466 471 500			0048121900656
-Thorne Basic Nutritions 2/day	0	0	0	0					-		2		0693749006848
+Thorne Basic Nutritions 2/day	0	0	0	0					-		2		0693749006848	capsule:0.9
 Thomas' English Muffins Apple Cinnamon	246	6.6	47.5	1.6	8.2	3.3	0	328	4	200 282 322 330 415	61		0048121900809
-Thomas’ everything breakfast bread	344	12.5	50	9.4	3.1	6.2	0	656	4	200 282 322 330	32		0048121900939
+Thomas’ everything breakfast bread	344	12.5	50	9.4	3.1	6.2	0	656	4	200 282 322 330	32		0048121900939	slice:32
 Thomas' Sourdough Bagels	282	9.4	55.3	1.8	5.9	3.5	0	518	-		85		0048121961220
 Thomy Hollandaise Laktosefrei	99	0.7	5.5	8.2	1.7	0.3	1	433	-				8445290996022
 Thorntons Mini Brownie Bites 9Pk	435	6	58.5	19.2	47.2	0	9.9	208	4	202 322 420 471	14		5030765027283
 Thon sauce tomate pimentée	110	16.1	2.2	4.1	1.1		0.6	216	-				6111262584888
 Thon Aldi	113	26	0.5	1	0.5		0.3		-		155		07918315
 Nestlé Thomy Mustard	102	6.2	3.7	5.5	1.7	2.9	0.4	1408	4	160c			7613287084163
-Thorntons Classic Assorted Chocolates	520	5	57.1	29	52.2	0.4	19.6	83	4	162 322 330 420 471 500	100		5016346516766
+Thorntons Classic Assorted Chocolates	520	5	57.1	29	52.2	0.4	19.6	83	4	162 322 330 420 471 500	100		5016346516766	tsp:100
 Heinz Thomas and Friends Pasta Shapes	58	1.8	11.5	0.3	4.3	0.7	0.1	160	4				5000157025029
 Food Thoughts Oat Mylk Chocolate Chips	553	3.8	55.8	35.3	38.4	4.9	20.5	17	-		100		5033450001261
 Thorntons Millionaires Bites	508	5.6	54.7	29.9	37.7		17.1	160	4	170 202 322 420 471 500	12		5030765038890
 Nixe Thon au naturel	118	27.8	0	0.8	0	0	0.3	360	1				4056489254386
-Thomas Fudge's Florentines Salted Caramel	512	7.4	44.7	35.3	42.1	2.6	15.3	311	4	322	19		0072417201523
+Thomas Fudge's Florentines Salted Caramel	512	7.4	44.7	35.3	42.1	2.6	15.3	311	4	322	19		0072417201523	florentine:19
 Thoughtful Snacks Oat Flapjack	382	12.5	40	19.5	14.2	5		39	-		40		5055958710353
-Kraft Fat Free Thousand Island Dressing	136	0	30.3	0	18.2	0	0	697	4	110 129 133 202 338 385 412 415	33		0021000642731
+Kraft Fat Free Thousand Island Dressing	136	0	30.3	0	18.2	0	0	697	4	110 129 133 202 338 385 412 415	33		0021000642731	tbsp:16.5
 Tropicana Fuel For Thought	43	0.2	11	0	9	0.5	0	0	1		150	1	5022313000169
 Thousand Hills Grass Fed Ground Beef 80/20	280	19	0	22	0		9	75	1		112		0875045182383
 Thomas Onion Bagel	282	9.4	55.3	1.8	7.1	3.5	0	424	4	200 282 330 412	85		0048121959456
 Daily Delight Cheera Thoran	50	3	5	3	1		2	240	3		50		0664648320465
-Olde Thompson Everything bagel seasoning	586	17.6	9.9	49.6	0.3	14.9	7.1	34	3				0021248165894
+Olde Thompson Everything bagel seasoning	586	17.6	9.9	49.6	0.3	14.9	7.1	34	3				0021248165894	tsp:3.2
 Thomas' English Muffins Cranberry	230	6.6	47.5	1.6	6.6	1.6	0	262	4	282 322 415	61		0048121256098
 Thon à l'huile de tournesol	163	24	0.5	7.4	0.5	0	1.2	400	3				8718868128768
 Thousand Hills Ground Beef 90% Lean / 10% Fat	170	19.6	0	9.8			4	67			112		0875045182369
 Earth Island Vegan Thousand Island Salad Dressing	267	0	13.3	23.3	6.7	0	1.7	700	3		30		0049568170121
-Pinnacle Group Thosand Island Dressing	387	0	12.9	35.5	12.9	0	4.8	968	4	520	31		0041321006951
+Pinnacle Group Thosand Island Dressing	387	0	12.9	35.5	12.9	0	4.8	968	4	520	31		0041321006951	tbsp:15.5
 Thomas Farms Ground Beef	152	20.5	0	7.1			2.7	67	1		112		0647086001455
-Thorne Whey protein isolate	331	69.5	13.2	3.3	6.6	3.3	1.7	348	4	415	30		0693749005674
+Thorne Whey protein isolate	331	69.5	13.2	3.3	6.6	3.3	1.7	348	4	415	30		0693749005674	scoop:30.2
 Thousand Hills Lifetime Grazed Thousand Hills Organic Grass Fed Ground Beef	205	18.8	0	15.2	0		7.1	71	1				0875045002377
-Thousand Hills New york strip beef steak	223	20.5	0	15.2			6.2	54	1		112		0875045132135
+Thousand Hills New york strip beef steak	223	20.5	0	15.2			6.2	54	1		112		0875045132135	steak:224
 Tuscan Garden Thousand Island Dressing	433	0	13.3	40	10	0	6.7	833	4	160c 330 415	30	1	4099100132274
-Woodstock Organic Thompson Raisins	300	2.5	80	0	60	2.5	0	0	3		40		0042563008123
-Safe way kitchens Thousand Island Dressing & Spread	367	0	13.3	36.7	13.3	0	3.3	1016	4	160c 171 202 211 338 385 405 415 433 435	30	1	0021130479450
-Thomas Le Prince Organic apple sauce	43	1	11	0	10	1.2	0	2	1		100		3423183692010
+Woodstock Organic Thompson Raisins	300	2.5	80	0	60	2.5	0	0	3		40		0042563008123	cup:160
+Safe way kitchens Thousand Island Dressing & Spread	367	0	13.3	36.7	13.3	0	3.3	1016	4	160c 171 202 211 338 385 405 415 433 435	30	1	0021130479450	tbsp:15
+Thomas Le Prince Organic apple sauce	43	1	11	0	10	1.2	0	2	1		100		3423183692010	pouch:100
 Iga Thousand Island Dressing	433	0	26.7	33.3	16.7	0	3.3	667	4	202 211 415	30		0041270002042
 Olde Thompson Mediterranean Sea Salt	0	0	0	0	0	0	0	41667	3		1		0002124810206
-Thomas' Pumpkin Spice Bagel	294	10.6	57.6	1.8	11.8	3.5	0.6	471	4	160b 200 282 412	85		0048121959432
+Thomas' Pumpkin Spice Bagel	294	10.6	57.6	1.8	11.8	3.5	0.6	471	4	160b 200 282 412	85		0048121959432	bagel:85
 Thomas' Whole Grain English Muffins	211	8.8	40.4	1.8	1.8	5.3	0	386	4	200 282 322 471 481 955	57		0048121184087
 Kurtz Thousand Island dressing	429	0	14.3	42.9	10.7	0	5.4	857	4	171 202 211 385 415 433			0051933178304
 Thomas' Muffin Tops Blueberry Oat	460	4	54	18	24	2	3	360	4	202 341 415 422 450 466 471 500	50		0048121900649
 Fresh express Bacon Thousand Island Chopped Kit	160	3.3	6.3	12.3	3.7	0.7	2.7	310	-		300		0071279302096
 Fruit for Thought Mango dried fruit	321	3.6	75	0	53.6	3.6	0	0	1		28		0853722005132
 Ken's Steak House Lite Thousand Island Dressing	250	0	18.8	18.8	15.6	0	1.6	906	4	160c 171 202 211 385 415 435	32		0041335349556
-Kraft Thousand island packets	306	0	16.5	28.2	14.1	0	4.7	1130	4	200 270 385 405 415	42		0021000671182
-Meijer Thousand Island Dressing	433	0	40	40	13.3	0	6.7	867	4	150c 160c 202 211 270 385 405 415 433	30	1	0041250828389
+Kraft Thousand island packets	306	0	16.5	28.2	14.1	0	4.7	1130	4	200 270 385 405 415	42		0021000671182	pouch:42.5
+Meijer Thousand Island Dressing	433	0	40	40	13.3	0	6.7	867	4	150c 160c 202 211 270 385 405 415 433	30	1	0041250828389	tbsp:15
 Nature's Promise Organic Thousand Island Dressing, Dip	400	0	10	40	10	0	6.7	900	4	160c 392 415	30	1	0688267181061
-Thomas English Muffins Blueberry	262	8.2	50.8	2.5	6.6	1.6	0	377	4	129 132 133 200 282 322 415 466 955	61		0048121207069
-Thomas The Original Nooks & Crannies English Muffins	246	8.2	45.9	1.6	1.6	1.6	0	393	4	200 282 322	61		0048121179809
-Thomas' English Muffin Pumpkin Spice	246	8.2	47.5	1.6	4.9	1.6	0	344	4	102 110 150c 200 282 322 415 481 955	61		0048121184193
-Thomas' English Muffins Honey Wheat	228	7	45.6	1.8	3.5	1.8	0	316	4	200 282 322 955	57		0048121181048
-Thomas' Onion Bagels	274	9.5	55.8	1.1	6.3	2.1	0	449	4	200 282 322 330 415 466	95		0048121249038
+Thomas English Muffins Blueberry	262	8.2	50.8	2.5	6.6	1.6	0	377	4	129 132 133 200 282 322 415 466 955	61		0048121207069	muffin:61
+Thomas The Original Nooks & Crannies English Muffins	246	8.2	45.9	1.6	1.6	1.6	0	393	4	200 282 322	61		0048121179809	muffin:61
+Thomas' English Muffin Pumpkin Spice	246	8.2	47.5	1.6	4.9	1.6	0	344	4	102 110 150c 200 282 322 415 481 955	61		0048121184193	muffin:61
+Thomas' English Muffins Honey Wheat	228	7	45.6	1.8	3.5	1.8	0	316	4	200 282 322 955	57		0048121181048	muffin:57
+Thomas' Onion Bagels	274	9.5	55.8	1.1	6.3	2.1	0	449	4	200 282 322 330 415 466	95		0048121249038	bagel:95
 Thorntons Chocholate Gift Cake	448	3.2	54.2	23.9	36.7		8.6	102	4	171 202 322 334 422 450 471 476 500	66		5030765034335
-Walden Farms Sugar free thousand island dressing	133	0	3.3	13.3	0	3.3	1.7	1067	4	211 415	30	1	0072457220119
-Wish-Bone Light Thousand Island Dressing	194	0	12.9	16.1	9.7	0	3.2	903	4	385 415 960	31		0041321005602
-Thomas Corn Muffins	364	6.1	57.6	12.1	24.2	0	1.5	647	4	200 202 322 338 341 415 450 500	33		0048121117016
-Thomas Le Prince Organic apple orange spice, apple orange	205	0	55	0	55	1	0	15	4	440	20		3423183283218
-Olde Thompson, Saigon Cinnamon Sticks	0	0	0	0				0					0021248165849
+Walden Farms Sugar free thousand island dressing	133	0	3.3	13.3	0	3.3	1.7	1067	4	211 415	30	1	0072457220119	tbsp:15
+Wish-Bone Light Thousand Island Dressing	194	0	12.9	16.1	9.7	0	3.2	903	4	385 415 960	31		0041321005602	tbsp:15.5
+Thomas Corn Muffins	364	6.1	57.6	12.1	24.2	0	1.5	647	4	200 202 322 338 341 415 450 500	33		0048121117016	muffin:33
+Thomas Le Prince Organic apple orange spice, apple orange	205	0	55	0	55	1	0	15	4	440	20		3423183283218	tbsp:20
+Olde Thompson, Saigon Cinnamon Sticks	0	0	0	0				0					0021248165849	tsp:2
 Thon blanc sauvage sans sel ajouté	90	16	0	3	0		0.7	0					0810757005117
 Delhaize Tonijnsalade / Salade de Thon	299	12	5	27	1.1	3.3	2.2		-				5400119615938
 Irresistibles Albacore Thon Blanc	112	27.1	0	0.4	0	0	0.2	89	-		107		0059749961851
 Market Basket Thousand Island dressing	433	0	13.3	40	10	0	6.7	867	-				0049705015674
-Organic thompson raisins	321	3.6	78.6	0	64.3	3.6	0	36	1		28		0085239046111
+Organic thompson raisins	321	3.6	78.6	0	64.3	3.6	0	36	1		28		0085239046111	box:28
 Thomas Dux Le Gruyère Aop	404	27.2	4	32	0.6		19.6	600	-				93564571
 Thrive Market Organic Thompson Seedless Raisins	300	2.5	80	0	60	2.5	0	0	-				0671635701244
 Wegmans light Thousand Island	267	0	26.7	16.7	20	0	3.3	800	-				0077890705445
@@ -239,16 +239,16 @@ Migros Thon	339	12.2	21	23.3	2.7	2.1	1.9		-				7623186788666
 Newman's Own Two Thousand Island dressing	494	2.4	16.5	47.1	14.1	0	7.1	918	-				0020662002433
 Nonna Thon Tonijn	266	14	29.2	11.3	10.8		1.1	433	-				5425016578223
 Olde Thompson Zest ranch	0	0	0	0	0		0	9999	-				0021248165115
-Smart Wat Thousand Island Dressing & Dip	367	0	16.7	33.3	13.3	0	5	800	-		30		0011110113245
+Smart Wat Thousand Island Dressing & Dip	367	0	16.7	33.3	13.3	0	5	800	-		30		0011110113245	tbsp:15
 Thomas Farms 80/20 Ground Beef	250	17	0	19.6	0	0	7.1	67	-		112		0647086000267
 Thomas Farms Grass fed ground beef	152	20.5	0	7.1	0	0	2.7	67	-		112		0647086001783
 Thomas Froot Loop Bagels	306	9.4	60	2.4	11.8	3.5	0	424	-		85		0048121900922
 Thousand Hills Lifetime Grazed Pepper Beef Jerky	214	35.7	3.6	5.4	3.6	0	1.8	893	-		28		0875045183823
 Migros Thon Tonno	154	6.1	10.6	9.4	1.2	1.1	0.9	306	-		180		7623186788680
 Thomy Salatsauce	41	1	7.1	0.4	3.7	0.6	0.1	708	-		100		8445291609044
-Thorne Collagen Plus	370	72.7	12.1	0					-		16		0693749013112
+Thorne Collagen Plus	370	72.7	12.1	0					-		16		0693749013112	scoop:16.5
 Daunat Salade au thon	117	5.9	4.3	8.2	1.9				-		250		00985244
-Thomas farms 20% Fat Grass Fed Ground Beef Patties	250	17	0	19.6	0	0	7.1	67	-		112		0647086003381
+Thomas farms 20% Fat Grass Fed Ground Beef Patties	250	17	0	19.6	0	0	7.1	67	-		112		0647086003381	patty:112
 Thomas farms Grass fed and grass finished 90% lean ground beef	179	20.5	0	9.8			4.5	67	-		112		0647086011263
 Thomas’ Sour Dough English Muffins	228	8.8	43.9	1.8	1.8	1.8	0.4		-		57		0048121900847
 Thomas' Buns Bread	282	8.8	54.7	3.5	10.6	1.8	0	229	-				0018493109803
@@ -257,10 +257,10 @@ Thomy Dill Cream Sauce	77	0.9	5.1	5.8	1.5	0.2	3.7	480	4	415		1	40055015
 Weetabix Tho original swiss style muesli	378	11	67	5.8	22	7.7	0.8	100	4		45		5010029020519
 Thorntons Moments	515	4.6	61	28	58		19	80	4	163 322 330 420 471 500			5016346124510
 Thomy Braten Sauce	25	0.6	4.6	0.1	0.9	0.4	0.1	480	4	412 415			40345031
-Thomas Fudge’s Remarkable Bakery Dark Chocolate Florentines	540	7.9	49	34	37	4	15	98	4	322	19		0072417201530
+Thomas Fudge’s Remarkable Bakery Dark Chocolate Florentines	540	7.9	49	34	37	4	15	98	4	322	19		0072417201530	florentine:19.4
 Thorntons Happy Bunny	545	7	55.6	32.2	53.8	0	19.8	84	4	322			5016346519774
 Thorntons Thornton's fudge brownie bites	424	6.1	55.7	19.1	45.4		9.6	212	4	202 322 420 471 500	12		5030765038913
-Thomson & Scott NOUGHTY Organic Sparkling Chardonnay	18	0	4.7	0	4				4	220 290	275	1	4009427083906
+Thomson & Scott NOUGHTY Organic Sparkling Chardonnay	18	0	4.7	0	4				4	220 290	275	1	4009427083906	medium glass:275
 Food Thoughts 70% Dark Chocolate Chips	590	8.6	47	41.6	26.9	3.7	25.2	3383	-		100		5033450001285
 Aldi Sweet White Thompson Seedless Grapes	113	26	0	1.2	0	0	0.4		1		100		22015235
 Carrefour Thon albacore en TRANCHES Pêché à la canne	114	25	0	1.6	0	0	0.4	480	3				3560070955558
@@ -270,7 +270,7 @@ Thorntons Continental Chocolates	528	5.2	54	32	50	0.2	20	88	4	1103 160c 220 322 
 Aldi Thousand Island Dressing	268	1	23	19	20.5		2.5	900	4	1412 223 260 320 330 415	20	1	4088700051993
 Praise Thousand Island sauce imp	263	5	24.5	17	21.5		5	950	4	1412 223 260 320 330 509	20	1	9310047206312
 Thorntons Classic	517	5.2	56.3	29.7	51.1	0	18.9	9	4	162 322 330 332 420 440 471 500			5016346516773
-Griffin's Hundreds & Thousands	515	4.5	67	25	35		18.5	320	4	100 120 141 1422 160b 162 307b 322 450 500	20		9400553006985
+Griffin's Hundreds & Thousands	515	4.5	67	25	35		18.5	320	4	100 120 141 1422 160b 162 307b 322 450 500	20		9400553006985	buscuit:10
 Thorntons unicorn Easter egg	545	6.9	55	32	54	0	20	84	4	162 322 500			5016346517237
 Clover leaf Thon pâle émmietté Chili Thaïlandais épicé	200	18.2	10.9	9.1	10.9	0	0.9	364	-				0061362435060
 Great Value Thompson Raisins	325	0	77.5	0	72.5		0	0	3				0628915236262
@@ -283,7 +283,7 @@ Aurora Thon pâle entier dans l’huile	217	25	0	10	0		1.7	350	-				006165901897
 Clover leaf Flocons de Thon	106	23.5	0	0.4	0		0	188	-				0061362433158
 Clover leaf Thon pâle émietté	129	21.2	2.4	3.5	1.2	0	0.5	318	-				05973385
 Compliments Thon pâle entier dans l’huile d’olive	306	22.4	1.2	23.5	0		3.5	341	-				0055742546613
-Coop Gold Thousand Islands	300	0.3	13.3	26.7	10	0	1.7	700	-		30	1	0057316215895
+Coop Gold Thousand Islands	300	0.3	13.3	26.7	10	0	1.7	700	-		30	1	0057316215895	tbsp:15
 Ilios Thon pale	162	10.1	0	17.2	0	0	2	273	-				0751488669752
 Irrésistibles Raisins secs Thompson	300	2.5	80	0	60		0	0	-				0059749950763
 Litehouse Thousand island dressing	400	0.7	6.7	40	6.7	0	3.3	767	-				12415793
@@ -295,23 +295,23 @@ Saupiquet Filets de thon	155	25.5	3.6	9.1	1.8	0	0.9	356	-				0773751003575
 Selection Raisins secs Thomson	300	5	80	0	57.5	5	0	75	-				0059749981897
 THON pâlé én morceaux	83	21.7	0	0	0	0	0	367	-				0060992128243
 Thomas Dux Dutch smoked cheese	316	19.2	4	25.6	4		4	1172	-		25		93560764
-Thomaskis Artisanal Greek Yogurt Guava Pineapple	131	5.7	13.7	5.7	11.4	0	4	29	-		175		0627987724714
+Thomaskis Artisanal Greek Yogurt Guava Pineapple	131	5.7	13.7	5.7	11.4	0	4	29	-		175		0627987724714	cup:233.3
 Thon Pale	238	21.2	0	16.2	0		2.5	300	-				6130816010086
 Thon pâle entier dans l'huile	120	14	1	7	0	0	1	220	-		55		0069413188217
-Yupik Thompson Raisins	325	2.5	80	0.5	60		0	10	-		40		0805509995990
-Natures Emporium Organic Thompson Seedless Raisins	325	2.5	77.5	0.5	65	2.5	0	12	-		40		0016655202577
-Pc Simili-thon en morceaux	36	7.3	1.8	0	0	1.8	0	364	4		55		0060383053185
+Yupik Thompson Raisins	325	2.5	80	0.5	60		0	10	-		40		0805509995990	cup:120.1
+Natures Emporium Organic Thompson Seedless Raisins	325	2.5	77.5	0.5	65	2.5	0	12	-		40		0016655202577	cup:160
+Pc Simili-thon en morceaux	36	7.3	1.8	0	0	1.8	0	364	4		55		0060383053185	can:110
 President's Choice Simili-thon en morceaux	82	7.3	12.7	0.9	9.1	1.8	0.1	509	4		55		0060383053192
 Thomson's Deli Sliced chicken	105	14.3	3.6	3.7	0		1.1		-		80		9310645348094
 Thomy Mayonnaise	713	1.3	2	78	2	0	8	113	-		15		9300605109889
 Aurora Thon pâle entier	179	25	0	8.9	0		1.8	400	-				0061659000421
 Clover leaf Thon pâle assaisonné	127	16.9	11.3	0.7	9.9		0	408	-				0061362436319
-Compliments Thousand Island Light	133	0.3	20	5	20	0	1	667	-		30		0055742371581
+Compliments Thousand Island Light	133	0.3	20	5	20	0	1	667	-		30		0055742371581	tbsp:15
 Cubes de thon pour tartare	108	24.6	0	0.4	0		0.2	46	-				0625405102717
 Darne thon Albacore Surgelé	100	24	0	0.5	0	0	0.1	45	-				0225452307761
 Filets de thon	167	25	0	6.7	0	0	0.8	567	-				0060897024237
 Filets de thon pâle huile d’olive bio	164	27.3	0	7.3	0		0	291	-				5601203888881
-Floer Family Those Pretzels	560	6	54	34	2	4	5	1240	-		50		0628942361524
+Floer Family Those Pretzels	560	6	54	34	2	4	5	1240	-		50		0628942361524	cup:50
 Jane Asher Hundreds And Thousands	392	0.3	96	0.5	78	0.5	0.2	12	-				10264348
 Jumbo Thompson	286	2.4	71.4	0	64.3				-				0060383720698
 Organic Seedless Thompson Raisins	325	2.5	77.5	0	72.5		0		-				0059443917178
@@ -319,13 +319,13 @@ Primo Thon pâle entier	186	22.9	0	10	0		1.4	400	-				0055900004702
 Raisin Thompson	100	1	26.3	0	0	1.3	0		-				0772065395901
 Raisins secs Thompson	325	2.5	80	0	60	2.5	0		-				0064777114483
 Raisins secs thompson sans noyaux	325	2.5	77.5	0	37.5		0	0	-				0664989606747
-Rheo Thompson Candies Mint Smoothies Mint Flavoured Milk Chocolate	583	6.1	51	40.8	46.9	2	28.6	82	-		49		0688298000003
-Rheo Thompson Milk Chocolate Mint Smoothie Square	571	6.1	51	40.8	46.9	2	28.6	82	-		49		0628055212003
+Rheo Thompson Candies Mint Smoothies Mint Flavoured Milk Chocolate	583	6.1	51	40.8	46.9	2	28.6	82	-		49		0688298000003	barre:49
+Rheo Thompson Milk Chocolate Mint Smoothie Square	571	6.1	51	40.8	46.9	2	28.6	82	-		49		0628055212003	bar:49
 Rheo thompson candies	385	0	84.6	0	61.5	0	0	0	-				0628055212966
-Rhéo Thompson Candies Milk Chocolate Dipped Pretzels	425	10	77.5	8.8	10	2.5	3.8	925	-		40		0688298000638
+Rhéo Thompson Candies Milk Chocolate Dipped Pretzels	425	10	77.5	8.8	10	2.5	3.8	925	-		40		0688298000638	piece:5
 Salade de thon méditerranéenne	170	7	4	14	2	3	1.5	160	-				0667888498475
 Tartinade de thon	480	12	4	46	2	0	4	520	-				51680848
-Thomakis Artisanal Greek Yogurt Triple Berry	126	5.7	12.6	5.7	9.7	0.6	4	26	-		175		0627987724691
+Thomakis Artisanal Greek Yogurt Triple Berry	126	5.7	12.6	5.7	9.7	0.6	4	26	-		175		0627987724691	cup:233.3
 Thomakis Original Greek yogurt	122	7	3.5	8.7	0.9		4.3	35	-		115		0627987724684
 Thomas Reid Farms Organic Primal Blend	130	19	0	6					-				0628000600701
 Thompson's Whole Yellow Peas	340	19	63	1.5	2		0.2	0	-				0055536621120
@@ -338,50 +338,50 @@ Thon pâle entier à l'huile d'olive vierge	327	23.6	0	27.3	0		3.6	436	-				0856
 Thon sauvage agrume et poivre	164	29.1	0	4.5	0	0	0	364	-				0859480006282
 Thon sauvage cajun	164	29.1	0	4.5	0	0	0	364	-				0859480006268
 Thorncrest kitchen Fresh Butter Chicken With Rice	150	11	20	2	0	1	0.3	30	-		100		0841547011148
-Thorowest Bakery 7 Inch Sub Bread	250	7	48	3	0	1	0.5	350	-		100		0319216800022
+Thorowest Bakery 7 Inch Sub Bread	250	7	48	3	0	1	0.5	350	-		100		0319216800022	petit pain:100
 Élite Thon sauvage	143	25	0	4.5	0		0	411	-				0859480006305
 Gao Thom Thuong Hao Hang Jasmine Gold	178	3.3	40	0.3	0	0	0	0	-		90		0685441014986
-Rheo Thompson Chocolate Caramels	412	3.9	62.7	17.6	47.1	2	11.8	78	-		51		0688298000270
+Rheo Thompson Chocolate Caramels	412	3.9	62.7	17.6	47.1	2	11.8	78	-		51		0688298000270	piece:17
 Thomas Blueberry Muffin Breakfast Bread	277	7.7	49.2	6.2	12.3	1.5	3.1	523	-		65		0048121900946
 Thon mignon pale en morceaux	109	25.5	0	0.4	0		0.2	273	-				0677403500019
 Thorowest Bakery & Deli Hamburger Bun	250	7.4	48.5	2.9	0	1.5	0.6	353	-		68		0319216800046
-Anthony Thomas Milk Chocolate And Peanut Butter Truffle	529	8.8	55.9	32.4	47.1	2.9	13.2	191	-		34		0669338001402
+Anthony Thomas Milk Chocolate And Peanut Butter Truffle	529	8.8	55.9	32.4	47.1	2.9	13.2	191	-		34		0669338001402	plece:17
 Avril Sandwich Thon Ble Entier	195	11.5	22.5	7.5	3.5	3.5	1	330	-		200		0209345006993
-Chef’s Quality Thousand Island Dressing Packet	494	0	11.8	49.4	9.4		7.1	824	-		42		0760695009954
-Co-op Gold Seedless Thompson Raisins	300	2.5	70	0	67.5	2.5	0	12	-		40		0057316187772
-Compliments Thompson Raisins	325	2.5	80	0	60	2.5	0	0	-		40		0055742581768
+Chef’s Quality Thousand Island Dressing Packet	494	0	11.8	49.4	9.4		7.1	824	-		42		0760695009954	pouch:42.5
+Co-op Gold Seedless Thompson Raisins	300	2.5	70	0	67.5	2.5	0	12	-		40		0057316187772	cup:160
+Compliments Thompson Raisins	325	2.5	80	0	60	2.5	0	0	-		40		0055742581768	cup:160
 El MANAR Thon Pale Entier A L'huile D'olive Vierge	345	23.6	0	27.3	0	0	3.6	436	-		55		6194029102587
-Fruit For Thought Dried Cherries	275	5	65	0	32.5	5	0	0	-		40		0812413031706
+Fruit For Thought Dried Cherries	275	5	65	0	32.5	5	0	0	-		40		0812413031706	cup:160
 Golden Valley Thompson Raisins	350	5	80	0	65	5	0	75	-		40		0180339000480
 Great Value Thousand Island	400	0.7	10	40	10	0	3.3	733	-		30	1	0627735263816
-Iga Onigri Thon	190	6	30	6	5	2	0.5	1110	-		200		0234383509991
-Longos Thompson Raisins	350	2.5	82.5	1	77.5	2.5	0.2	25	-		40		0772468091424
+Iga Onigri Thon	190	6	30	6	5	2	0.5	1110	-		200		0234383509991	pack:200
+Longos Thompson Raisins	350	2.5	82.5	1	77.5	2.5	0.2	25	-		40		0772468091424	cup:160
 Norref Fisheries Tuna Saku / Saku Thon	100	24	0	0.5			0.1	45	-		250		0028288060037
 Oceans Skipjack/Thon Listao PEANUT SATAY SATAY AUX ARACHIDES	141	15.3	9.4	5.3	7.1	0	1.2	341	-		85		0065302826000
-P'tit Marin Miettes De Thon	192	14	1.8	14.3	1.5		8.2	480	-		65		6135819000164
-Reddi Snacks Thompson Raisins	325	2.5	80	0	60	2.5	0	10	-		40		0064777117569
-Rheo Thompson Assorted Fruit Jellies	231	0	59	0	46.2	0	0	0	-		39		0688298000690
-Rheo Thompson Candies Milk Chocolate Mint Smoothies	571	6.1	51	40.8	46.9	2	28.6	82	-		49		0688298000416
-Rheo Thompson Candies Raspberry Smoothie Chocolate Bar	551	6.1	53.1	36.7	51	2	22.4	82	-		49		0628055212508
-Rheo Thompson Candies Triple Dipped Malt Balls	545	6.8	59.1	29.5	52.3	2.3	20.5	114	-		44		0688298001338
-Rheo Thompson Smoothies	590	5.1	48.7	41	46.2	2.6	28.2	77	-		39		0688298001536
-Rheo Thompson Triple Dipped Malt Balls	545	6.8	59.1	29.5	52.3	2.3	20.5	114	-		44		0688298001314
-Rhéo Thompson Milk Chocolate Dipped Red Licorice	353	2.9	70.6	7.4	44.1	0	4.4	118	-		34		0688298000614
-Rhéo Thompson Peanut Butter Creams	575	10	47.5	37.5	42.5	2.5	22.5	175	-		40		0688298001413
-Rhéo Thompson Raspberry Smoothie Chocolate	551	6.1	53.1	36.7	51	2	22.4	82	-		49		55182508
+P'tit Marin Miettes De Thon	192	14	1.8	14.3	1.5		8.2	480	-		65		6135819000164	box:65
+Reddi Snacks Thompson Raisins	325	2.5	80	0	60	2.5	0	10	-		40		0064777117569	cup:160
+Rheo Thompson Assorted Fruit Jellies	231	0	59	0	46.2	0	0	0	-		39		0688298000690	piece:13
+Rheo Thompson Candies Milk Chocolate Mint Smoothies	571	6.1	51	40.8	46.9	2	28.6	82	-		49		0688298000416	bar:49
+Rheo Thompson Candies Raspberry Smoothie Chocolate Bar	551	6.1	53.1	36.7	51	2	22.4	82	-		49		0628055212508	bar:49
+Rheo Thompson Candies Triple Dipped Malt Balls	545	6.8	59.1	29.5	52.3	2.3	20.5	114	-		44		0688298001338	morceaux:11
+Rheo Thompson Smoothies	590	5.1	48.7	41	46.2	2.6	28.2	77	-		39		0688298001536	smoothy:13
+Rheo Thompson Triple Dipped Malt Balls	545	6.8	59.1	29.5	52.3	2.3	20.5	114	-		44		0688298001314	piece:11
+Rhéo Thompson Milk Chocolate Dipped Red Licorice	353	2.9	70.6	7.4	44.1	0	4.4	118	-		34		0688298000614	morceaux:17
+Rhéo Thompson Peanut Butter Creams	575	10	47.5	37.5	42.5	2.5	22.5	175	-		40		0688298001413	morceaux:10
+Rhéo Thompson Raspberry Smoothie Chocolate	551	6.1	53.1	36.7	51	2	22.4	82	-		49		55182508	barre:49
 Statesman Thon a l’huile d’olive	180	23.5	0.1	9.5			1.6	413	-		100		5016599010073
-Thomakis Yogurt Lemon Curd Yogurt	157	6.1	9.6	10.4	7	0.9	7	70	-		115		0727087724701
+Thomakis Yogurt Lemon Curd Yogurt	157	6.1	9.6	10.4	7	0.9	7	70	-		115		0727087724701	cup:230
 Thomas Dux French Gots Cheese	246	16.8	4.5	19.1	4.5		11.8	600	-		22		9339687361403
-Thomas Reid Farms Organic Ground Chicken	120	18	0	5	0	0	2	70	-		50		0628000600268
-Thomas’ Everything English Muffin	228	8.8	43.9	2.6	1.8	1.8	0.5	474	-		57		0048121900991
+Thomas Reid Farms Organic Ground Chicken	120	18	0	5	0	0	2	70	-		50		0628000600268	servir:50
+Thomas’ Everything English Muffin	228	8.8	43.9	2.6	1.8	1.8	0.5	474	-		57		0048121900991	english muffin:57
 Thompson's Yellow Eye Beans (dry)	371	22.9	62.9	2.9	0	25.7	0	11	-		35		0055536311120
 Thompsontown Pure Maple Syrup	360	0	90	0	90			4	-		50	1	0851965000068
-Thong Ampai Rice Crackers with White and Black Sesame Seeds Topping	524	7.1	61.9	26.2	19	7.1	8.3	476	-		42		9511550099631
-Thorncrest Fresh Kitchen Macaroni And Cheese	250	12	10	19	4		11	330	-		100		0841547005031
-Thorowest Bakery Soft Panini	250	7.1	48.8	3		2.4	0.6	357	-		84		0319216800053
-Thorowest Bakery Vienna Style Bread Loaf	236	7.3	43.6	2.7	0	1.8	0.5	345	-		55		0319216800138
-Those Pretzels Pretzels	560	6	54	34	2	4	5	1240	-		50		0628942361500
-Western Family Thompson Raisins	325	2.5	80	0	60	2.5		0	-		40		0062639380281
+Thong Ampai Rice Crackers with White and Black Sesame Seeds Topping	524	7.1	61.9	26.2	19	7.1	8.3	476	-		42		9511550099631	piece:14
+Thorncrest Fresh Kitchen Macaroni And Cheese	250	12	10	19	4		11	330	-		100		0841547005031	package:300.3
+Thorowest Bakery Soft Panini	250	7.1	48.8	3		2.4	0.6	357	-		84		0319216800053	bun:84
+Thorowest Bakery Vienna Style Bread Loaf	236	7.3	43.6	2.7	0	1.8	0.5	345	-		55		0319216800138	pizza:662.7
+Those Pretzels Pretzels	560	6	54	34	2	4	5	1240	-		50		0628942361500	cup:25
+Western Family Thompson Raisins	325	2.5	80	0	60	2.5		0	-		40		0062639380281	cup:120.1
 Western Family Thousand Island	267	0.7	20	20	16.7	0	3.3	933	-		30	1	0062639185497
 Assortiment à tartare pour thon	276	1.9	28.6	19	18.1		1.4	419	-				0625405102939
 Burgers de thon sauvage du sud pacifique	118	23.5	1.2	1.8	0		0.4	341	-				0872425001487

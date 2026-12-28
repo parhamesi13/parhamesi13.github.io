@@ -1,17 +1,17 @@
-Nestlé Dark chocolate covered pretzels with peppermint pieces, peppermint	467	6.7	70	20	36.7	3.3	10	283	4	150c 322	30		11117780
-Ice Breakers Ice breaker ice cubes peppermint	5	0	2	0	0		0	0	4	133 321 322 414 420 421 428 950 951 953 955 961 965 967	2		03484308
+Nestlé Dark chocolate covered pretzels with peppermint pieces, peppermint	467	6.7	70	20	36.7	3.3	10	283	4	150c 322	30		11117780	pretzel:5
+Ice Breakers Ice breaker ice cubes peppermint	5	0	2	0	0		0	0	4	133 321 322 414 420 421 428 950 951 953 955 961 965 967	2		03484308	piece:2.3
 Twinings Pure Peppermint Herbal Tea	0	0	0	0	0	0	0	0	1		250		0070177155872
 Mints peppermint	5	0	0	0	0		0	280	4	327 414 572 903 967			0700596000070
-Nestlé Coffee mate Peppermint Mocha Coffee Creamer	233	0	33.3	6.7	33.3		0	34	4	340 407 466 471	15	1	0050000886104
-Drizzilicious Peppermint Bites	429	0	75	16.1	32.1	3.6	8.9	286	4		28		0853762002870
-Bettergoods Peppermint Dream Ice Cream	297	3.6	34.2	16.2	27.9	0.9		117	-		111		02121220
+Nestlé Coffee mate Peppermint Mocha Coffee Creamer	233	0	33.3	6.7	33.3		0	34	4	340 407 466 471	15	1	0050000886104	tbsp:15
+Drizzilicious Peppermint Bites	429	0	75	16.1	32.1	3.6	8.9	286	4		28		0853762002870	piece:1
+Bettergoods Peppermint Dream Ice Cream	297	3.6	34.2	16.2	27.9	0.9		117	-		111		02121220	cup:166.4
 Traditional Medicinals Peppermint Tea	0	0	0	0	0	0	0	0	1				0032917007582
 President's Choice Peppermint tea	0	0	0	0	0	0	0	333	-				0060383038472
 Strong peppermint	400	0	100	0	100	0	0	0	-				0628371190306
-Califia Farms Peppermint Mocha Almond Creamer	133	0	20	6.7	20	0	0	67	4	322 410 418	15	1	0813636020867
-Häagen-Dazs Haagen dazs peppermint bark ice cream	280	4	31	16	27	0	10	56	4	322	136		0074570910106
-Great Value Peppermint Starlight Mints Hard Candy	400	0	100	0	73.3	0	0	0	4	110 127 129 133 171	15		0078742014937
-White peppermint gum	250	0	100	0	0		0	0	4	133 321 322 420 500 903 950 951 967	2		0022000019448
+Califia Farms Peppermint Mocha Almond Creamer	133	0	20	6.7	20	0	0	67	4	322 410 418	15	1	0813636020867	tbsp:15
+Häagen-Dazs Haagen dazs peppermint bark ice cream	280	4	31	16	27	0	10	56	4	322	136		0074570910106	cup:203.9
+Great Value Peppermint Starlight Mints Hard Candy	400	0	100	0	73.3	0	0	0	4	110 127 129 133 171	15		0078742014937	piece:5
+White peppermint gum	250	0	100	0	0		0	0	4	133 321 322 420 500 903 950 951 967	2		0022000019448	piece:2
 Wrigley's Extra Peppermint	149	0	62	0	0		0	0	4	171 320 322 414 420 421 422 903 950 951 967			4009900482806
 Knightsbridge Peppermint Tea	0	0	0	0	0	0	0	0	1				4056489648932
 Chocxo 85% Cacao Dark Chocolate Peppermint Cups	571	7.1	42.9	42.9	28.6	7.1	32.1	0	4		14		0068116106191
@@ -19,192 +19,192 @@ Nestlé Aero Peppermint	537	4.9	61	29.3	58.5	0	17.1	85	4	141 322 476	41		0059800
 Rogers' Chocolates Peppermint in Dark Chocolate	500	5.3	57.9	34.2	44.7	7.9	21.1	26	4	322	38		0061880355055
 York Snack Size Dark Chocolate Covered Peppermint Patties	382	2.9	82.4	7.4	64.7	2.9	4.4	29	4	322 476	34		0068000714693
 3 Crown Peppermint Leaves Herbal Tea	58	3.5	5.3	0.8	5.3	7.4	0.2	30	1		2		0078197119218
-Pure Protein Peppermint Bark Protein Bar	360	38	42	8	22	2	6	200	-		50		0067002311916
+Pure Protein Peppermint Bark Protein Bar	360	38	42	8	22	2	6	200	-		50		0067002311916	bar:50
 Tetley Pure peppermint	0	0	0	0	0	0	0	30					0057174000619
 No Name Peppermint herbal tea	0	0	0	0	0	0	0	667	-				0060383025915
 President's Choice Ark Chocolate Peppermint Candy Hot Cocoa Mix	421	2.6	86.8	6.6	65.8	2.6	5.3	658	-				0060383044985
-Whittaker’s Dark Chocolate Peppermint	474	7.9	50	26.3	42.1	10.5	15.8	8	-		38		9403142002375
-International Delight Peppermint Mocha Cold Foam	200	0	33.3	6.7	33.3	0	3.3	13	-		15		0036632074737
+Whittaker’s Dark Chocolate Peppermint	474	7.9	50	26.3	42.1	10.5	15.8	8	-		38		9403142002375	square:6.3
+International Delight Peppermint Mocha Cold Foam	200	0	33.3	6.7	33.3	0	3.3	13	-		15		0036632074737	tbsp:7.5
 Smint Peppermint	238	0	97	0.4	0		0.3	8	4	420 470b 950 951 955	1		8410031965902
-Nestlé Aero Peppermint Chocolate Bar	536	4.4	62	29.6	59.2	1.2	17.2	80	4	100 141 322	25		7613039869123
+Nestlé Aero Peppermint Chocolate Bar	536	4.4	62	29.6	59.2	1.2	17.2	80	4	100 141 322	25		7613039869123	piece:3.1
 Chobani Peppermint mocha coffee creamer	233	0	33.3	10	33.3	0	6.7	33	4		15	1	0818290015945
-Simply Mints, Peppermint	4	0	1	0	1	0	0	0	4		1		0852466006139
+Simply Mints, Peppermint	4	0	1	0	1	0	0	0	4		1		0852466006139	mint:1
 Stok cold brew peppermint coffee Cold brew peppermint coffee	42	1.4	6.4	1	5.3	0	0.6	29	4	418	360	1	0036632079251
 York Peppermint Patties candy party pack	370	3.7	81.5	7.4	66.7	3.7	3.7		4	322 476			0034000058112
 Celestial Seasonings Peppermint Tea	0	0	0	0	0	7.4	0.2	0	1		2		0070734000089
 Double milk chocolate peppermint truffle cremes	160	4	16	11	15		8		4	322			0037041008658
 Ghirardelli Dark Chocolate Peppermint Bark	500	0	50	37.5	41.7	8.3	20.8	42	4	100 322	12		0747599408779
 Red Bird Peppermint Candy Puffs	375	0	96.9	0	93.8		0	0	4	129			0075044000408
-Trader Joe's Peppermint meringues	267	3.3	63.3	0	63.3	1.7	0.1	67	4		30		00632010
+Trader Joe's Peppermint meringues	267	3.3	63.3	0	63.3	1.7	0.1	67	4		30		00632010	cookie:2.7
 Trident perfect peppermint slim pack	5	0	0	0	0		0	0	4	321 420 421 422 950 951 967	2		0012546011426
-Ghirardelli Limited edition peppermint bark squares	583	8.3	50	33.3	50	2.5	25	43	4	129 322	12		0747599322198
+Ghirardelli Limited edition peppermint bark squares	583	8.3	50	33.3	50	2.5	25	43	4	129 322	12		0747599322198	square:12
 Taylors of Harrogate Organic Peppermint Tea Tagged	4	0	0	0	0		0	0	-				0615357119048
-York chocolate candy covered PEPPERMINT PATTIES	333	4.2	66.7	20.8	0	8.3	12.5	0	4	1200 322 476 953 965	24		0034000938407
-Starbucks Peppermint hot cocoa mix, peppermint	429	7.1	85.7	5.4	64.3	10.7	3.6	0	4	322	28		0054467502607
-La Colombe Draft Latte Peppermint Mocha	49	2.3	7.5	1.3	4.9	1.9	0.8	64	-		266		0604913000432
+York chocolate candy covered PEPPERMINT PATTIES	333	4.2	66.7	20.8	0	8.3	12.5	0	4	1200 322 476 953 965	24		0034000938407	piece:12
+Starbucks Peppermint hot cocoa mix, peppermint	429	7.1	85.7	5.4	64.3	10.7	3.6	0	4	322	28		0054467502607	tbsp:14
+La Colombe Draft Latte Peppermint Mocha	49	2.3	7.5	1.3	4.9	1.9	0.8	64	-		266		0604913000432	can:266
 Peppermint dark chocolate instant pudding and pie filling	357	3.6	85.7	1.8	60.7	3.6	0	1750	4	102 129 133 150c 339 450 471	28		0043000085134
-Pink peppermint pink-colored vanilla premium ice cream with red and	215	3.1	27.7	10.8	21.5	0	6.2	92	4	102 129 133 322 407 410 412 471	65		0075450088595
+Pink peppermint pink-colored vanilla premium ice cream with red and	215	3.1	27.7	10.8	21.5	0	6.2	92	4	102 129 133 322 407 410 412 471	65		0075450088595	cup:130
 Silk Dark Chocolate Peppermint Oat Creamer	167	0	26.7	6.7	26.7	0	0	133	-		15	1	0036632080141
-Benton’s Peppermint Mini Waffle Comes	500	6.7	66.7	23.3	43.3	3.3	13.3	133	-		30		4061462998898
+Benton’s Peppermint Mini Waffle Comes	500	6.7	66.7	23.3	43.3	3.3	13.3	133	-		30		4061462998898	plece:6
 Blue Diamond Almonds Peppermint Cocoa	571	17.9	32.1	42.9	17.9	10.7	3.6	125	-				0041570147344
-Trader Joe's Peppermint Mini Hold the Cone	310	4.8	38.1	14.3	22.6	2.4	9.5	119	-		84		00611220
-Häagen-Dazs Peppermint Bark Ice Cream Bars	347	4.1	34.7	22.4	30.6	2	14.3	31	-		49		0074570192434
+Trader Joe's Peppermint Mini Hold the Cone	310	4.8	38.1	14.3	22.6	2.4	9.5	119	-		84		00611220	cone:28
+Häagen-Dazs Peppermint Bark Ice Cream Bars	347	4.1	34.7	22.4	30.6	2	14.3	31	-		49		0074570192434	bar:49
 Peppermint Patties	382	2.9	82.4	7.4	64.7	2.9	4.4		4	322 476			0034000029518
-Twinings Pure Peppermint	58	3.5	5.3	0.8	5.3	7.4	0.2	30	1		2		0070177067779
+Twinings Pure Peppermint	58	3.5	5.3	0.8	5.3	7.4	0.2	30	1		2		0070177067779	teabag:2
 Pukka Peppermint & Licorice Herbal Tea	332	0	66.6	1.6	4.9		0.9	200	1				5060229011107
 Old Gold Dark Chocolate Peppermint	552	4.4	64.4	20.8	56.4		12.4	4	4	322 330 476	25		9300617066026
 Trebor softmints softmints peppermint	377	0.1	94	0.1	71.5	0.2	0.1	4	4	903	100		50105090
 Nestlé Aero Peppermint Bubbles	535	3.1	64	29.4	60.4	0.6	17.1	72	4	100 141 322 414			8445290141668
-York Peppermint Pattie	385	2.6	82.1	6.4	66.7	2.6	3.8	26	4	322 476	39		03433003
+York Peppermint Pattie	385	2.6	82.1	6.4	66.7	2.6	3.8	26	4	322 476	39		03433003	package:39
 Asda Peppermint Tea	58	3.5	5.3	0.8	5.3	7.4	0.2	30	1				5057172086849
 Fry's Cadbury Frys Peppermint Cream 49g	418	1.8	73	13	65	2.9	7.5	4	4	322 422 476	49		5034660519683
-Kirkland Signature Peppermint Bark	540	4	56	33	51	4	20	30	4	322	100		0096619369584
+Kirkland Signature Peppermint Bark	540	4	56	33	51	4	20	30	4	322	100		0096619369584	piece:16.7
 Laura Lynn Special Reserve Green Tea with Peppermint Tea Bags	0	0	1.1	0	0	0	0	0	1		240		0086854034880
 Twinings Pure Peppermint x 80	58	3.5	5.3	0.8	5.3	7.4	0.2	30	1				0070177233556
-Aloha Protein Bar Peppermint white chocolate	375	25	46.4	14.3	7.1	17.9	5.4	54	4	422	56		0842096100901
+Aloha Protein Bar Peppermint white chocolate	375	25	46.4	14.3	7.1	17.9	5.4	54	4	422	56		0842096100901	bar:56
 Barrisso Peppermint Mocha	233	0	33.3	10	33.3	0	6.7	33	4		15	1	4061461319977
-Chocxo Dark Chocolate Peppermint Cups	571	7.1	42.9	42.9	28.6	7.1	32.1	0	4	322	14		0068116106160
+Chocxo Dark Chocolate Peppermint Cups	571	7.1	42.9	42.9	28.6	7.1	32.1	0	4	322	14		0068116106160	cup:14
 Conan Peppermint perfection	117	7.8	14.8	3.5	11.7	0.8	2.3	47	3		128		0818290015310
 Members Mark Chocolate Peppermint Almonds	533	10	53.3	36.7	43.3	3.3	15	33	4	322	30		0041668079670
 Peppermint York patties Minis unwrapped	375	3.1	78.1	9.4	62.5	3.1	6.2	31	4	322 476	32		0034000446728
-Pocky Peppermint Sticks	500	0	73.3	20	43.3	0	15	183	4	322 471	30		0073141155236
+Pocky Peppermint Sticks	500	0	73.3	20	43.3	0	15	183	4	322 471	30		0073141155236	piece:2.1
 See’s Candies Peppermint Krispy	455	3	72.7	21.2	57.6	3	12.1	136	3	500	33		0737666004256
-Trader Joe's Dark Chocolate covered Peppermint Joe Joe's	519	3.7	63	25.9	44.4	3.7	14.8	167	4	322 500	27		00929158
-Trader Joe's Peppermint Pretzel Slims	467	6.7	73.3	16.7	43.3	0	15	400	4	322 500	30		00948388
+Trader Joe's Dark Chocolate covered Peppermint Joe Joe's	519	3.7	63	25.9	44.4	3.7	14.8	167	4	322 500	27		00929158	cookie:27
+Trader Joe's Peppermint Pretzel Slims	467	6.7	73.3	16.7	43.3	0	15	400	4	322 500	30		00948388	piece:6
 Halo Naturals Organic Peppermint LeF	58	3.5	5.3	0.8	5.3	7.4	0.2	30	1				0850049653213
-Luna Chocolate Peppermint Bar	417	16.7	58.3	10.4	25	8.3	5.2	250	4	322 422 500	48		0722252104106
+Luna Chocolate Peppermint Bar	417	16.7	58.3	10.4	25	8.3	5.2	250	4	322 422 500	48		0722252104106	bar:48
 Mondelez Trebor extra strong mints peppermint	395	0.3	98	0	94.5		0		4	100 415 428	100		50833917
 No Whey Foods Milkless peppermint bark	538	2.5	55	37.5	50		22.5	0	-				0857313004269
-Pur Peppermint gum	357	0	71.4	0	0.1		0	0	4	306 414 422 903 967	3		0830028000931
+Pur Peppermint gum	357	0	71.4	0	0.1		0	0	4	306 414 422 903 967	3		0830028000931	piece:1.4
 Snack Factory Pretzel Crisps White Crème & Peppermint	464	3.6	71.4	17.9	50	0	16.1	393	4	150c 322	28		0049508008354
 Trader Joe's Chocolate Peppermint Loaf & Baking Mix	382	5.9	82.4	4.4	50	2.9	1.5	647	4	322 341 415 450 500	34		00660365
-Iqjoe Peppermint Mocha	250	12.5	50	0	0	12.5	0	0	4		8		0850004554814
+Iqjoe Peppermint Mocha	250	12.5	50	0	0	12.5	0	0	4		8		0850004554814	stick:8
 A Nestle Aer peppermint bubbles Energy 537kJ 128kc	535	3.1	64	29.4	60.4	0.6	17.1	72	4	100 141 322 414	100		8445290750785
-Compartés Chocolatier Compartés Peppermint Bark	556	8.3	58.3	30.6	36.1	11.1	19.4	14	3		36		0034017442553
+Compartés Chocolatier Compartés Peppermint Bark	556	8.3	58.3	30.6	36.1	11.1	19.4	14	3		36		0034017442553	bar:72
 Cvs Pharmacy Peppermint Starlites	400	0	100	0	73.3	0	0	0	4	129 133 1520 171	15		0050428378526
 Cvs Pharmacy Peppermints Starlites	400	0	100	0	73.3	0	0	0	4	129 133 1520 171	15		0050428339916
-Hafco Wilhelmina Peppermints	414	2.2	87	6.2	14				4	428 570 572	16		0031704053283
+Hafco Wilhelmina Peppermints	414	2.2	87	6.2	14				4	428 570 572	16		0031704053283	piece:5.3
 Rite Aid Soft Peppermint Puffs	375	0	93.8	0	93.8	0	0	0	4	129	16		0011822665018
 York Dark Chocolate Covered Peppermint Patties	382	2.6	78.9	9.2	63.2	2.6	5.9	26	4	322	76		0034000471614
 Brachs Peppermint Candy Canes	357	0	100	0	64.3		0	71	4	129			0041420054747
 Choceur Dark Peppermint	471	2.9	73.5	17.6	52.9	8.8	11.8	0	4	322 420			4061463216441
-Coastal Bay Confections Peppermint Mints	400	0	100	0	100	0	0	0	4	572	15		0041396055014
+Coastal Bay Confections Peppermint Mints	400	0	100	0	100	0	0	0	4	572	15		0041396055014	piece:3.8
 Nestlé Aero peppermint & chocolate bubbly mousse	128	5.2	17.8	4					4	100 141 322 401 428 472b 524	58		3023290082034
 Signature Kitchens Peppermint Starlights Candy	400	0	100	0	66.7	0	0	0	4	129 171	15		0021130557950
-Starbucks Gum Peppermint	167	0	66.7	0	0		0	0	4	171 322 421 903 950 951 967	3		0762111126832
-Coffee mate Peppermint Mocha	67	0	0	6.7	0		0	33	4	340 407 471 950 955	15		0050000628674
-Food Club Peppermint herbal tea bags, peppermint	0	0	0	0	0	0.9	0	0	1		1		0036800313873
-Ghirardelli Peppermint Bark	583	8.3	58.3	37.5	50	0	20.8	42	4	100 322	12		0747599408762
-Great Value Peppermint Bark Coffee Creamer	200	0	33.3	6.7	33.3	0	1.3	0	4	340 407 435 471 481	15	1	0078742280189
-Junior Mints Peppermint crunch by mfrpartno	414	0	89.7	6.9	82.8		3.4		4	1103 129	29		0071720530610
+Starbucks Gum Peppermint	167	0	66.7	0	0		0	0	4	171 322 421 903 950 951 967	3		0762111126832	piece:1.5
+Coffee mate Peppermint Mocha	67	0	0	6.7	0		0	33	4	340 407 471 950 955	15		0050000628674	tbsp:15
+Food Club Peppermint herbal tea bags, peppermint	0	0	0	0	0	0.9	0	0	1		1		0036800313873	tea bag:1
+Ghirardelli Peppermint Bark	583	8.3	58.3	37.5	50	0	20.8	42	4	100 322	12		0747599408762	piece:12
+Great Value Peppermint Bark Coffee Creamer	200	0	33.3	6.7	33.3	0	1.3	0	4	340 407 435 471 481	15	1	0078742280189	tbsp:15
+Junior Mints Peppermint crunch by mfrpartno	414	0	89.7	6.9	82.8		3.4		4	1103 129	29		0071720530610	piece:2.6
 Natural peppermint candy canes, natural peppermint	333	0	100	0	75		0	0	4	129	1		0030800637007
-Nutpods Peppermint Mocha Almond + Coconut Creamer	67	0	0	6.7	0	0	0	0	4	322 340 414 418	15	1	0859922007099
-Red Bird handcrafted candy Peppermint	375	0	96.9	0	93.8			0	4	129	32		0075044500199
+Nutpods Peppermint Mocha Almond + Coconut Creamer	67	0	0	6.7	0	0	0	0	4	322 340 414 418	15	1	0859922007099	tbsp:15
+Red Bird handcrafted candy Peppermint	375	0	96.9	0	93.8			0	4	129	32		0075044500199	piece:5.3
 Simply Gum Sugar Free Peppermint Gum	286	0	71.4	0	0		0	0	4	330 422 902			0852466006672
 Skinny Dipped Dark Chocolate Peppermint Almonds	500	14.3	39.3	42.9	14.3	7.1	7.1	304	4	322 501	28		0851562008191
 Theo Peppermint Crunch 70% Dark Chocolate	577	7.7	50	38.5	34.6	7.7	23.1	0	-				0874492005863
 Trader Joe's Peppermint Mini Marshmallows	333	0	83.3	0	63.3	3.3	0	83	4	407	30		00665490
 Trident Peppermint Infusion Gum	150	0	50	0	0	0	0	0	-				0012546013819
-Yoffi Chocolate Candy Covered Peppermint Pattie	333	3.1	62.5	18.8	50	6.2	18.8	0	4	1200 319 322 330 422 428 476 950 955 965 968	32		0034000229277
-Chocolove Peppermint in Dark Chocolate	500	6.7	56.7	36.7	43.3	6.7	20	0	4	322	30		0716270001516
+Yoffi Chocolate Candy Covered Peppermint Pattie	333	3.1	62.5	18.8	50	6.2	18.8	0	4	1200 319 322 330 422 428 476 950 955 965 968	32		0034000229277	gl:1
+Chocolove Peppermint in Dark Chocolate	500	6.7	56.7	36.7	43.3	6.7	20	0	4	322	30		0716270001516	bar:90.1
 Clean Simple Eats Protein Powder White Chocolate Peppermint	105	20	5	0.5	4.5	0.5		40	4	415 960 967	32		0810093780921
-Dove Promises christmas dark chocolate peppermint bark candy ounce	525	5	60	32.5	50	5	20	64	4	129 322 476	40		0040000413066
-Extra Peppermint Sugar Free Gum	185	0	74.1	0	0			0	4	133 321 322 420 421 422 950 951 962	3		0022000116925
-Ghirardelli Chocolate Limited edition dark chocolate peppermint bark squares	500	8.3	50	37.5	41.7	8.3	20.8	42	4	129 322	35		0747599322211
-Ghirardelli chocolate, peppermint bark	553	5.3	55.3	39.5	52.6	1.3	23.7	53	4	129 322	38		0747599614224
-Luna Chocolate peppermint stick whole nutrition bar, chocolate peppermint	396	16.7	58.3	12.5	16.7	6.2	5.2	229	4	322 341 422 500	48		0722252250698
+Dove Promises christmas dark chocolate peppermint bark candy ounce	525	5	60	32.5	50	5	20	64	4	129 322 476	40		0040000413066	piece:8
+Extra Peppermint Sugar Free Gum	185	0	74.1	0	0			0	4	133 321 322 420 421 422 950 951 962	3		0022000116925	stick:2.7
+Ghirardelli Chocolate Limited edition dark chocolate peppermint bark squares	500	8.3	50	37.5	41.7	8.3	20.8	42	4	129 322	35		0747599322211	square:11.7
+Ghirardelli chocolate, peppermint bark	553	5.3	55.3	39.5	52.6	1.3	23.7	53	4	129 322	38		0747599614224	section:12.7
+Luna Chocolate peppermint stick whole nutrition bar, chocolate peppermint	396	16.7	58.3	12.5	16.7	6.2	5.2	229	4	322 341 422 500	48		0722252250698	bar:48
 Starbucks Peppermint mocha caffe latte kcup pods count package	62	2.1	10.8	1.7	9.2	0.8	1	52	4		240	1	0762111106766
-Wrigley's Orbit White Peppermint	250	0	100	0	0			0	4	133 321 322 420 500 903 950 951 967	2		0022000019189
-Andes, baking chips, peppermint crunch	550	5	60	35	57.5	0	32.5	62	4	102 129 133 322	40		0041186182067
-Atkinson Candy Mint twists peppermint candy	400	0	93.3	0	80	0	0	0	4	150c	15		0041168802860
+Wrigley's Orbit White Peppermint	250	0	100	0	0			0	4	133 321 322 420 500 903 950 951 967	2		0022000019189	piece:2
+Andes, baking chips, peppermint crunch	550	5	60	35	57.5	0	32.5	62	4	102 129 133 322	40		0041186182067	tbsp:13.3
+Atkinson Candy Mint twists peppermint candy	400	0	93.3	0	80	0	0	0	4	150c	15		0041168802860	piece:5
 Bigelow, caffeine free herb tea, peppermint	0	0	0	0	0	0	0	0	1		1		0072310050396
 Dark chocolate peppermintalmond creamer	200	0	26.7	6.7	26.7	0	0	133	4	322 332 418 500			0036632074539
-Food lion, peppermint starlites candy, peppermint	333	0	100	0	73.3		0	0	4	129 171	15		0035826096364
-Ghirardelli, chocolate squares, peppermint bark	542	2.1	54.2	37.5	50	0	20.8	62	4	129 322	24		0747599318016
-Grace, special select, tea bags, pepperment	1	0	0.4	0	0			0	1		240	1	0055270954027
-Hostess, ho hos, chocolate cake rolled with peppermint creamy filling	447	2.4	64.7	20	50.6	1.2	15.3	212	4	129 200 322 341 422 450 471 500	85		0888109111113
-Our Family Peppermint starlight mints	400	0	100	0	73.3	0	0	0	4	129 171	15		0070253464393
-Smart sense, candy canes, peppermint	417	0	100	0	83.3			0	4	129 171	12		0863617000005
+Food lion, peppermint starlites candy, peppermint	333	0	100	0	73.3		0	0	4	129 171	15		0035826096364	piece:5
+Ghirardelli, chocolate squares, peppermint bark	542	2.1	54.2	37.5	50	0	20.8	62	4	129 322	24		0747599318016	square:24
+Grace, special select, tea bags, pepperment	1	0	0.4	0	0			0	1		240	1	0055270954027	cup:240
+Hostess, ho hos, chocolate cake rolled with peppermint creamy filling	447	2.4	64.7	20	50.6	1.2	15.3	212	4	129 200 322 341 422 450 471 500	85		0888109111113	cake:28.3
+Our Family Peppermint starlight mints	400	0	100	0	73.3	0	0	0	4	129 171	15		0070253464393	piece:5
+Smart sense, candy canes, peppermint	417	0	100	0	83.3			0	4	129 171	12		0863617000005	piece:12
 Starbucks Peppermint mocha chilled espresso beverage, peppermint mocha	58	2.1	9.6	1	8.3	0	0.6	27	4	407	360	1	0048500201794
-Thinkthin Dark chocolate peppermint lean protein & fiber bars, dark chocolate	375	25	47.5	12.5	12.5	12.5	5	400	4	322 341 422	40		0753656711393
-Tops, jamaican herbal tea, peppermint	0	0	0.4	0	0			0			244	1	0019052104291
-Anna’s Peppermint Thins	481	7.4	70.4	18.5	37	0	9.3	463	-		27		0021788505761
-Good & Gather Peppermint Hot Cocoa Mix	357	3.6	89.3	1.8	82.1	3.6	0	321	4		28		0085239111772
-Honey Mama’s Peppermint Crunch	500	0	45.8	37.5	8.3	8.3	20.8	208			24		0854835004746
+Thinkthin Dark chocolate peppermint lean protein & fiber bars, dark chocolate	375	25	47.5	12.5	12.5	12.5	5	400	4	322 341 422	40		0753656711393	bar:40
+Tops, jamaican herbal tea, peppermint	0	0	0.4	0	0			0			244	1	0019052104291	cup:243.6
+Anna’s Peppermint Thins	481	7.4	70.4	18.5	37	0	9.3	463	-		27		0021788505761	cookie:4.5
+Good & Gather Peppermint Hot Cocoa Mix	357	3.6	89.3	1.8	82.1	3.6	0	321	4		28		0085239111772	packet:28
+Honey Mama’s Peppermint Crunch	500	0	45.8	37.5	8.3	8.3	20.8	208			24		0854835004746	bar:72.1
 Peppermint candy canes	346	0	92.3	0	69.2		0	115	4	129			0041420035913
-Peppermint stick handcrafted french pot ice cream, peppermint stick	223	2.9	27.2	15.5	25.2	0	8.7	49	4	410 412	103		0731493040203
+Peppermint stick handcrafted french pot ice cream, peppermint stick	223	2.9	27.2	15.5	25.2	0	8.7	49	4	410 412	103		0731493040203	cup:206
 Brach's Mini Peppermint Candy Canes	385	0	100	0	69.2		0	77	4	129			0041420045240
-Chobani Flip Peppermint Perfection	125	7.8	14.8	3.5	11.7	0.8	2.3	47	-		128		0894700001081
+Chobani Flip Peppermint Perfection	125	7.8	14.8	3.5	11.7	0.8	2.3	47	-		128		0894700001081	container:128
 Clancy's Pepperminy Flavored Kettle Corn	500	3.6	75	21.4	46.4	3.6	10.7	250	-				4061463582379
 Ghirardelli Limited edition peppermint bark xxl	571	5.7	54.3	37.1	51.4		22.9	57	-				0747599313455
-Lindt Peppermint Cookie Milk Chocolate Truffles	611	5.6	44.4	47.2	33.3	0	33.3	83	4	322 500	36		0009542034436
+Lindt Peppermint Cookie Milk Chocolate Truffles	611	5.6	44.4	47.2	33.3	0	33.3	83	4	322 500	36		0009542034436	ball:12
 Peppermint Teas	0	0	0	0	0		0	0	-				0051273185000
 R. Torre Syrup peppermint	300	0	76.7	0	76.7		0	0	4	202 211 330	30	1	0089036312578
 Summerdown Peppermint Dark Chocolate	583	14	44	42	29	9.4		0	-		100		5060107650305
 The Hershey York peppermint patty	353	2.9	79.4	8.8	64.7	2.9	5.9		4	322			0034000013333
-Trader Joe's Dark Chocolate Covered Peppermint Cremes	423	0	84.6	9.6	73.1	3.9	5.8	0	-		26		00822640
+Trader Joe's Dark Chocolate Covered Peppermint Cremes	423	0	84.6	9.6	73.1	3.9	5.8	0	-		26		00822640	piece:13
 Trader Joe's Peppermint bark	520	4	60	32	52	4	18	40	-				00599023
 Wilhelmina peppermunt	100	0	25	0	25		0	0			40		87363456
 Yogi Vanilla Peppermint	0	0	0	0	0	0	0	0	-				0076950207066
 York peppermint patties box	100	1	22	2	18		1	0	4	322 476			0034000066421
 Matcha tea green peppermint	0	0	0	0	0		0		1				0835143011749
 Peppermints	400	0	100	0	0		0	0	4	470b 950 951	5		5022782777029
-Choceur White Chocolate Style Peppermint Bark	500	3.3	70	23.3	66.7	0	23.3	83	-		30		4061462734588
-Organic dark chocolate filled with peppermint	474	5.3	68.4	23.7	50	5.3	14.5	132	4	322	38		0817911024816
-Peppermint candies	400	0	100	0	73.3	0	0	0	4	129 171	15		0041260384530
-Peppermint crunch pretzel dipped in white fudge	458	4.2	70.8	18.8	33.3	0	14.6	521	4	150c 322 435 491 500	24		11825364
-Peppermint gelato brownie pieces cookie swirl, mint brookie, brownie	230	3	30	11	25	1	4.5	58	4		100		0899977002427
-Peppermint snap cookies	400	3.3	53.3	20	26.7	3.3	11.7	167	4	102 110 127 129 132 150c 322 330 500	30		11126126
+Choceur White Chocolate Style Peppermint Bark	500	3.3	70	23.3	66.7	0	23.3	83	-		30		4061462734588	piece:10
+Organic dark chocolate filled with peppermint	474	5.3	68.4	23.7	50	5.3	14.5	132	4	322	38		0817911024816	piece:12.7
+Peppermint candies	400	0	100	0	73.3	0	0	0	4	129 171	15		0041260384530	piece:5
+Peppermint crunch pretzel dipped in white fudge	458	4.2	70.8	18.8	33.3	0	14.6	521	4	150c 322 435 491 500	24		11825364	pretzel:24
+Peppermint gelato brownie pieces cookie swirl, mint brookie, brownie	230	3	30	11	25	1	4.5	58	4		100		0899977002427	cup:200
+Peppermint snap cookies	400	3.3	53.3	20	26.7	3.3	11.7	167	4	102 110 127 129 132 150c 322 330 500	30		11126126	cookie:15
 White chocolate & peppermint flavored drizzled kettle corn	531	3.1	65.6	28.1	40.6	3.1	10.9	268	4	322	32		0818780010894
-Pepperidge Farm Thin & Crispy Peppermint Cocoa	500	3.6	64.3	25	42.9	3.6	16.1	429	-		28		0014100054764
+Pepperidge Farm Thin & Crispy Peppermint Cocoa	500	3.6	64.3	25	42.9	3.6	16.1	429	-		28		0014100054764	cookie:14
 York Peppermint Patties	370	3.7	81.5	7.4	66.7	3.7	3.7		4	322 476			0034000041657
 Big Win Peppermint Puffs	375	0	96.9	0	93.8	0	0	0	-				0011822733342
-Brachs Candy Canes - Peppermint Hot Cocoa , Cotton Candy , Maple Syrup	385	0	92.3	0	61.5			38	-		13		0041420078491
-Brach’s Soft Peppermint Candy	400	0	100	0	100			0	-		15		0041420079689
+Brachs Candy Canes - Peppermint Hot Cocoa , Cotton Candy , Maple Syrup	385	0	92.3	0	61.5			38	-		13		0041420078491	piece:13
+Brach’s Soft Peppermint Candy	400	0	100	0	100			0	-		15		0041420079689	piece:5
 Coffee- Mate- Iced Coffee Iced Coffee Peppermint Mocha	39	0.3	7.3	1.1	5.9	0	0.1	17	-		355	1	0050000496709
 Dark Chocolate Peppermint Bark	536	10.7	53.6	35.7	32.1	17.9	21.4	54	-				02397862
 Ghirardelli Peppermint Bark Collection	545	6.1	54.5	36.4	48.5	3	21.2	61	-				0747599417863
 Great Value Hard peppermint candy	400	0	100	0	73.3		0	0	-				0078742364056
 Hot chocolate peppermint	561	7.3	56.1	34.1	39	14.6	19.5	49	-				07219496
-Koia Peppermint Mocha Plant-Based Shake	54	5.1	3.7	2	1.1	2	0.6	68	-		355	1	0854092006910
-Like Air Peppermint Mocha Puffcorn	536	3.6	60.7	32.1	14.3	3.6	3.6	339	-		28		0850014335441
-Orgain Organic Protein Powder Peppermint Hot Cocoa	326	45.7	30.4	8.7		15.2		935	-		46		0851770007283
-Ryse Jet-Puffed Peppermint Flavored Protein	400	71.4	8.6	7.1	2.9	2.9	5.7	629	-		35		0810137322049
+Koia Peppermint Mocha Plant-Based Shake	54	5.1	3.7	2	1.1	2	0.6	68	-		355	1	0854092006910	bottle:355
+Like Air Peppermint Mocha Puffcorn	536	3.6	60.7	32.1	14.3	3.6	3.6	339	-		28		0850014335441	cup:9.3
+Orgain Organic Protein Powder Peppermint Hot Cocoa	326	45.7	30.4	8.7		15.2		935	-		46		0851770007283	scoop:23
+Ryse Jet-Puffed Peppermint Flavored Protein	400	71.4	8.6	7.1	2.9	2.9	5.7	629	-		35		0810137322049	scoop:35
 See's peppermint's dark chocolate	450	2.5	80	12.5	67.5	5	8.8		-				0737666005109
 See’s peppermints	450	2.5	80	12.5	67.5	2.5	7.5		-				0737666003587
 White fudge peppermint dipped pretzel rods	458	8.3	70.8	18.8	37.5	0	16.7	521	-				0085239012864
-Choceur Peppermint Cookie Clusters	432	5.4	67.6	18.9	37.8	5.4	10.8	432	-		37		4061462956102
+Choceur Peppermint Cookie Clusters	432	5.4	67.6	18.9	37.8	5.4	10.8	432	-		37		4061462956102	pe:18.5
 Bake Shop Bakery Peppermint Brownies	370	2.2	71.7	9.8	52.2	2.2	4.3	239	-		46		4061461637316
 Barissimo Peppermint Mocha	58	1.7	11.2	1	10.8	0	0.6	38	-		240	1	4061462820281
-Barissimo Peppermint Mocha Oat Milk Latte Cold Brew	63	0.8	13.5	0.8	5.5	0.8		76	-		237	1	4069366236283
-Cadbury Dairy Milk Peppermint	492	6	59.2	25.6	50.4		15.2	100	-		25		9300617075707
-Coastal Bay Confections Mini Candy Canes - Natural Peppermint Flavor	400	0	95	0	70	0	0	0	-		20		0072084170610
+Barissimo Peppermint Mocha Oat Milk Latte Cold Brew	63	0.8	13.5	0.8	5.5	0.8		76	-		237	1	4069366236283	can:237
+Cadbury Dairy Milk Peppermint	492	6	59.2	25.6	50.4		15.2	100	-		25		9300617075707	egg:12.5
+Coastal Bay Confections Mini Candy Canes - Natural Peppermint Flavor	400	0	95	0	70	0	0	0	-		20		0072084170610	piece:4
 Dr. Bronner’s Magic All-One Chocolate Cool Peppermint Cream	607	3.6	42.9	46.4	32.1	7.1	25	36	-		28		0018121505892
-Trader Joes Peppermint Crunch Popcorn	424	3	84.8	9.1	63.6		7.6	288	-		33		00791236
+Trader Joes Peppermint Crunch Popcorn	424	3	84.8	9.1	63.6		7.6	288	-		33		00791236	cup:66
 Aero Delightful Peppermint	556	5.6	58.3	30.6	58.3	0	16.7	222	-				0872513001795
 Breathsavers Peppermint	278	0	55.6	0	0		0	278	-				0034000938346
 Caffeine-Free Peppermint Herbal Tea	58	3.5	5.3	0.8	5.3	7.4	0.2	30					0041415033405
 Peppermint twist	400	0	93.3	0	80	0	0	0	-				0077449506219
 Darrell Lea Peppermint dark chocolate	496	4	59.2	25.6	52		14.8		4	163 170 322 405 476			9310881988481
-Nestle Aero peppermint Energy Each bar contains 60	533	4.4	61.9	29.6	59.3	1.1	17.4	74	4	100 141 322	27		8445290825315
+Nestle Aero peppermint Energy Each bar contains 60	533	4.4	61.9	29.6	59.3	1.1	17.4	74	4	100 141 322	27		8445290825315	bar:27
 Marks & Spencers Peppermint Infusion Tea Bags	0	0.1	0.9	0.1	0.1	0	0.1	4			2		29368211
 Aero Peppermint Bar	533	4.4	61.9	29.4	59.3	1.1	17.2	79	-				8445291876316
 Nestlé Peppermint Mint Chocolate Sharing Bar	537	5.1	61	30	60.4	1.1	17.8	92	4	100 141 322	14		7613034599612
 Nestlé Aero Delightful Peppermint	549	5.4	58.8	32.2	58.1	0.9	19.2	64	4	100 141 322	36		7613035058347
 Western Family Peppermint Flavoured Candy Canes	375	0	100	0	58.3	0	0	42	4	102 129 133 322 422	12		0062639347864
-Nestlé Peppermint Crisp Bar	485	3.4	74.6	18.6	68.9		13.4	71	4	141 322 476	35		93600101
+Nestlé Peppermint Crisp Bar	485	3.4	74.6	18.6	68.9		13.4	71	4	141 322 476	35		93600101	bar:35
 Tic Tac Peppermint 24G	391	0	97.7	0	91.4		0	16	4	414 572 903			93513265
-Marks & Spencer Peppermint creams	421	2.6	76.1	11.5	60.1	1.2	6.9	20	4	1103 322	13		00834506
+Marks & Spencer Peppermint creams	421	2.6	76.1	11.5	60.1	1.2	6.9	20	4	1103 322	13		00834506	chocolate:13
 Cadbury Fry's Peppermint Cream	418	1.8	73	13	65	2.9	7.5	4	4	322 422 476	49		7622210685834
-Chapman's Chapmans Holiday Moments Peppermint	150	1.7	24.2	5	11.7	0.8	3.3	62	4	100 102 129 150a 322 407 410 412 466 471 500	120	1	0062942003822
+Chapman's Chapmans Holiday Moments Peppermint	150	1.7	24.2	5	11.7	0.8	3.3	62	4	100 102 129 150a 322 407 410 412 466 471 500	120	1	0062942003822	sandwich:120
 Trebor Extra Strong Peppermint	395	0.3	98	0.1	94		0	4	4	415 428	100		5034660521495
 Wrigley's Extra Refreshers, Peppermint	159	0	66	0	0		0	0	4	133 320 322 414 420 421 903 951 955 967			4009900534468
 Cadbury CAD peppermint chocolate 180g	478	5.5	63.7	22.4	57.8	0	13.4	64	4	141 322 476			9300617065272
 Aero Nestlé Peppermint Bubbles 230g	530	5.2	60.8	29.2	60.3	1.5	17.4	80	4	100 141 322 414	230		7613287833259
 NESCAFE PEPPERMINT MOCHA FLAVOUR Aero Serving sugg	411	9.5	66.3	10.5	50	4.2	8.9	458	4	330 415 500	19		8445291740358
-Nestlé Areo peppermint	536	5	61.7	30	59.4	1.1		439			18		8445290835390
+Nestlé Areo peppermint	536	5	61.7	30	59.4	1.1		439			18		8445290835390	piece:3.6
 Whittaker’s Ghana peppermint	487	7.6	63.2	22.4	43.2		16		-				9403142002382
-BHU Foods Peppermint Zebra Patties	600	5	40	50	0	15	40	0	-		20		0850037888269
+BHU Foods Peppermint Zebra Patties	600	5	40	50	0	15	40	0	-		20		0850037888269	patty:20
 Barebells Peppermint Bark	400	36.4	36.4	12.7	1.8	16.4	10	109	4	1200 160b 322 330 422 955 965	55		0850075778065
 Peppermint infusion naturally caffeine free by Sainsbury's	0	0	0	0	0		0		-				00126069
 President's Choice Peppermint Hot Chocolate Ice Cream	106	1.1	13.3	5.3	11.7	0	3.2		-				0060383022570
@@ -220,13 +220,13 @@ Califia Farms Peppermint Mocha Cold Brew Coffee With Almondmilk	28	0.8	4.4	1.2	3
 SkinnyPop Popcorn White Chocolate Peppermint Popcorn	500	4	64	26	32	8	2	70	-				0816925021774
 XO Baking Double Chocolate Peppermint Gourmet Cookie Mix	381	4.8	85.7	4.8	57.1	4.8	2.4	286	-				0856928004084
 Peppermint dark chocolate almonds	550	10	55	32.5	47.5	5	15		4	322			0055742567878
-Barebells Peppermint Bark Protein Bar	400	36.4	36.4	12.7	1.8	3.6	6.4	109	-		55		0850075778072
-Chapmans Peppermint Twist	117	0.5	18.6	4.3	12.2	0	2.7	27	-		188	1	0062942003839
+Barebells Peppermint Bark Protein Bar	400	36.4	36.4	12.7	1.8	3.6	6.4	109	-		55		0850075778072	bar:55
+Chapmans Peppermint Twist	117	0.5	18.6	4.3	12.2	0	2.7	27	-		188	1	0062942003839	cup:250.7
 Dark peppermint creams	406	0	81.2	10.9	78.1	0	9.4		-				0053847327267
-Diesel Peppermint Bark	333	86.7	0	0	0	0	0	183	-		30		0699097758965
+Diesel Peppermint Bark	333	86.7	0	0	0	0	0	183	-		30		0699097758965	scoop:30
 Jacek Chocolate Couture Peppermint Melt ways	600	5	35	55	20	10	40	5	-		40		0879736000352
-Kirkland Peppermint Bark	512	4.7	55.8	30.2	53.5	2.3	18.6	47	-		40		0096619988440
-Lindt Lindor Peppermint Cookie	611	5.6	44.4	47.2	38.9	2.8	33.3	83	-		36		0743434008173
+Kirkland Peppermint Bark	512	4.7	55.8	30.2	53.5	2.3	18.6	47	-		40		0096619988440	piece:10
+Lindt Lindor Peppermint Cookie	611	5.6	44.4	47.2	38.9	2.8	33.3	83	-		36		0743434008173	ball:12
 Nestlé Arrow peppermint	534	2.7	61.6	30.1	58.9		16.4	82	-				0059800017121
 Nutrabolics Hydropure White Chocolate Peppermint Frost	371	80	8.6	1.4	2.9	0	1.4	400	-		35		0732388501847
 Organic peppermint tea	0	0	0	0	0	0	0	0	-				0059807100215
@@ -236,27 +236,27 @@ Peppermint tea	0	0	0	0	0	0	0	0	-				88207416001699
 President's Choice Feeling soothed peppermint	0	0	0	0	0		0	250	-				0060383845698
 Slim Syrup Peppermint Mocha Syrup	0	0	0	0				67	-		30	1	0628693015462
 Soft peppermint puffs	375	0	100	0	100	0	0	0	-				0063493635104
-Soul Chocolate Peppermint 66% Dark Chocolate	440	8	56	28	36	20	16	0	-		25		0628250785098
-Waterbridge White Chocolate Peppermint Pretzels	449	6.1	73.5	14.3	34.7	0	12.2	939	-		49		0777034027654
+Soul Chocolate Peppermint 66% Dark Chocolate	440	8	56	28	36	20	16	0	-		25		0628250785098	bar:25
+Waterbridge White Chocolate Peppermint Pretzels	449	6.1	73.5	14.3	34.7	0	12.2	939	-		49		0777034027654	piece:7
 Starbucks Non Dairy Peppermint Mocha Coffee Enhancer	200	1.3	33.3	6.7	33.3	0	6.7	167	-		15	1	0055000214582
-AW Organics Peppermint Cacao Chocolate	632	7.1	39.3	50	25	10.7	32.1	0	-		28		0628942180248
-By Whole foods Dark Chocolate Peppermint Truffles	625	5	37.5	52.5	30	7.5	40	0	-		40		0099482710156
-Dear Snacker Milk Chocolate S'mores With Crushed Peppermint	464	3.6	71.4	17.9	53.6	3.6	10.7	89	-		28		0618645532451
-Ghirardelli Peppermint Bark Dark Chocolates	571	5.7	54.3	37.1	45.7	5.7	22.9	43	-		35		0747599430022
-Healtea Peppermint+ Dandelion	10	0	2.5	0	2.3	0	0	4	-		355	1	0627843973317
+AW Organics Peppermint Cacao Chocolate	632	7.1	39.3	50	25	10.7	32.1	0	-		28		0628942180248	bar:56
+By Whole foods Dark Chocolate Peppermint Truffles	625	5	37.5	52.5	30	7.5	40	0	-		40		0099482710156	piece:8
+Dear Snacker Milk Chocolate S'mores With Crushed Peppermint	464	3.6	71.4	17.9	53.6	3.6	10.7	89	-		28		0618645532451	package:28
+Ghirardelli Peppermint Bark Dark Chocolates	571	5.7	54.3	37.1	45.7	5.7	22.9	43	-		35		0747599430022	morceaux:11.7
+Healtea Peppermint+ Dandelion	10	0	2.5	0	2.3	0	0	4	-		355	1	0627843973317	can:355
 Irresistibles (Metro) Peppermint Egg Nog 2%	96	2.4	16.8	2.4	16	0	1.2	88	-		125	1	0059749993036
-Irrésistible Chocolate Peppermint Muffins	360	5	48	16	29	2	3.5	340	-		100		0059749994477
-KitKat Peppermint Flavoured Smooth White Choc with Festive 100s & 1000s and	527	6.2	61.4	29	51.7		15.9	69	-		14		9300605163553
-Nespresso Peppermint Pinwheel	2	0.1	0.4	0					-		230		7630428792138
-PEScience White Chocolate Peppermint Protein Powder	387	77.4	8.1	4.8	4.8		1.6	629	-		31		0810011191792
-Poppa Corn Candy Cane Cotton Candy Peppermint	400	0	100	0	100				-		30		0063900014867
-President's Choice White Chocolatey Peppermint Rolled Waffers	480	4	76	18	56	0		160	-		25		0060383067212
+Irrésistible Chocolate Peppermint Muffins	360	5	48	16	29	2	3.5	340	-		100		0059749994477	muffin:100
+KitKat Peppermint Flavoured Smooth White Choc with Festive 100s & 1000s and	527	6.2	61.4	29	51.7		15.9	69	-		14		9300605163553	bar:14.5
+Nespresso Peppermint Pinwheel	2	0.1	0.4	0					-		230		7630428792138	capsule:230
+PEScience White Chocolate Peppermint Protein Powder	387	77.4	8.1	4.8	4.8		1.6	629	-		31		0810011191792	scoop:31
+Poppa Corn Candy Cane Cotton Candy Peppermint	400	0	100	0	100				-		30		0063900014867	cup:30
+President's Choice White Chocolatey Peppermint Rolled Waffers	480	4	76	18	56	0		160	-		25		0060383067212	water:12.5
 Rebel Peppermint White Chocolate Sugar Cookies	500	10	50	30	25	5	5	325	-		20		0687121575831
-Reko Pizzelle White Chocolate Peppermint	467	6.7	66.7	20	26.7	3.3	1.7	150	-		30		0063054400691
-Sobeys Chocolate Peppermint Mini Cupcake	423	2.8	63.4	18.3	47.9	1.4	6.3	324	-		71		0055742577891
-Soul Chocolate Peppermint 60% Drinking Chocolate	429	10.7	57.1	28.6	35.7	21.4	16.1	0	-		28		0628250785128
+Reko Pizzelle White Chocolate Peppermint	467	6.7	66.7	20	26.7	3.3	1.7	150	-		30		0063054400691	biscuit:6
+Sobeys Chocolate Peppermint Mini Cupcake	423	2.8	63.4	18.3	47.9	1.4	6.3	324	-		71		0055742577891	cupcake:23.7
+Soul Chocolate Peppermint 60% Drinking Chocolate	429	10.7	57.1	28.6	35.7	21.4	16.1	0	-		28		0628250785128	tbsp:9.3
 The Treat Shoppe Peppermint Sensation Caramel Corn & Pretzels	440	4	72	18	56	2	9	300	-		50		0064777993507
-Waterbridge Peppermint Bark	538	2.6	66.7	28.2	59	2.6	20.5	51	-		39		0777034026985
+Waterbridge Peppermint Bark	538	2.6	66.7	28.2	59	2.6	20.5	51	-		39		0777034026985	cm x:4.9
 Whitakers Peppermint Creams	449	2.9	77.8	13.3	61.3	3.1	8.1	30	-		100		5010972008459
 Chocolate peppermint	150	3.8	25	4.4	18.8	1.2	2.5	275	-				0812827003610
 Dark Chocolate Covered Peppermint Patties	375	2.5	77.5	8.8	62.5		5		-				0068000782623

@@ -51,7 +51,7 @@ Terra Delyssa Huile d’olive bio	821	0	0	91.2	0	0	19.3	0	2			1	6191509909940
 Terra Delyssa Huile d'olive extra vierge zero résidu de pesticides	821	0	0	91.2	0	0	19.3	0	2			1	6191509910014
 Parmentier Sardines huile lin/tournesol, graines de lin	314	20	0	26	0		4.3	400	3				3019089046431
 Becel Margarine - huile d'olive	700	0	0	80	0		10	280	4	270 322 385	10		0068400364030
-Mazola Huile de maïs	80	0	0	9	0	0	1	0	2		10	1	0761720192122
+Mazola Huile de maïs	80	0	0	9	0	0	1	0	2		10	1	0761720192122	tsp:5
 Sea Chef Sardines dans huile de tournesol	141	15.6	0	9.4	0		1.6	547	-				0667888375752
 Becel Margarine Molle (huile D'olive)	700	0	0	80	0	0	10	700	2		10		0068400364092
 Null Toast melba huile d'olive et romarin	160	0	31	2	2		0.3	96					0056951420459
@@ -93,7 +93,7 @@ Pierre Martinet Taboulé oriental à l' huile d'olive vierge extra	183	4.5	25	6.
 Compliments Huile d'avocat pure	800	0	0	90	0	0	15	0	2			1	0055742560145
 Compliments Huile d'olive extra vierge	800	0	0	90	0	0	15	0	2			1	0055742542004
 Connétable Sardines sans arêtes huile olive v.e. CBLE 115g	222	24	0	14	0	0	3.4	400	3				3263670012347
-Mejicano Tortillas huile d’olive	325	4.8	34.3	17.9	0.8	3.4	2.7	2446	4	1100 202 282 297 412 450 501 510	68		0626114507008
+Mejicano Tortillas huile d’olive	325	4.8	34.3	17.9	0.8	3.4	2.7	2446	4	1100 202 282 297 412 450 501 510	68		0626114507008	tortilla:68
 Mastro, Huile D'olive Extra Vierge 1 L	867	0	0	93.3	0		13.3	0	2				0060085960149
 Huile d'Olive Vierge Extra Le Moulin Antonin	884	0	0	100	0	0	16	0	2		100		3770012239237
 Huile d'olive	120	0	0	14	0		2	0	2				0069413031285
@@ -154,7 +154,7 @@ Lidl Huile d'olive vierge extra	824	0	0	91.6	0	0	13.7	0	2			1	4335619018525
 Jardin Bio étic Huile de coco vierge	828	0	0	92	0	0	83	4			100	1	3456300004625
 Connétable Sardines généreuses à l\'huile de tournesol	227	23	0	15	0	0	3.3	400	3				3263670128512
 Aldi Huile d'olive vierge extra fruitée	822	0	0	91	0	0	15	0	2			1	4068262068776
-Barbera & Figli Frantoia huile d'olive	840	0	0	92	0	0	13	0	2		15	1	8002591301049
+Barbera & Figli Frantoia huile d'olive	840	0	0	92	0	0	13	0	2		15	1	8002591301049	tbsp:15
 Lesieur Huile d’olive vierge	900	0	0	100	0	0	15	0	2			1	3265470162161
 Afia huile de table	900	0	0	100	0	0	15	0	2		100		6111245470030
 Carapelli huile d olive Ma cuisine	821	0	0	91	0		15	0	2			1	8002470033757
@@ -216,7 +216,7 @@ Nutiva Huile mtc	867	0	0	93.3			93.3		-				0692752110207
 Organic canola oil - Huile de canola biologique	800	0	0	90	0		5	0	2				0059749888660
 Primo Huile Végétale	800	0	0	90	0		15	0	-				0055900003422
 Vigean Huile désodorisée tournesol	800	0	0	90	0		5	0	-				3452010004238
-Alimentarus Thon, huile de tournesol, sel	301	23.8	0	22.5				210	-		80		0710535282665
+Alimentarus Thon, huile de tournesol, sel	301	23.8	0	22.5				210	-		80		0710535282665	can:80
 Cedar Huile D’olive 100% Extra Vierge	800	0	0	90			15		-		10	1	0062356502973
 Craquelins aux figues, au miel et a huile d’olive vierge extra	400	10	65	10	5		1.5	850	-				5060162824697
 Huile d'olive aux truffes	800	0	0	93.3	0	0	10	0	-				0639667198005
@@ -233,7 +233,7 @@ Rhodian Huile d'Olive Vierge Extra	900	0	0	100	0	0	14.9	0	2			1	5202438598097
 Bertolli Margarine huile d'olive	527	0.5	0.5	59	0.5		15	440	4	322 471			8719200070646
 Auchan Huile d'olive vierge extra PuissanteOrigine Espagne	900	0.5	0.5	100	0.5	0.5	15	4	2			1	3596710510528
 Industria Internacional De Puebla Huitlacoche Corn Truffle	62	0.9	2.7	5.4	0	0		161	3	330	112		0859082004013
-Tat Hui Pte Instant Rice Noodles	314	7.1	71.4	2.9	4.3	1.4	1.4	3029	4	296 627 631	70		0639192721648
+Tat Hui Pte Instant Rice Noodles	314	7.1	71.4	2.9	4.3	1.4	1.4	3029	4	296 627 631	70		0639192721648	bowl:70
 Filipinos Berio Huile d’olive extra vierge	820	0	0	91	0		14	0	2		10		0041736060135
 Oliméga Huile caméline	800	0	0	90	0	0	10	0	2		10	1	0628055067290
 Delhaize HUILE D'OLIVE spray	825	0.5	0.5	92	0		14	0	-		2	1	5400113749912
@@ -288,10 +288,10 @@ President's Choice Huile d'olive	800	0	0	90			15	0	2				0060383021788
 Rawua Huile de noix de coco	800	0	0	93	0		87	0	2				0851965000914
 Redoro Huile extra vierge	867	0	0	93.3	0		13.3	0	2				8001302005634
 Selection Huile d’olive	800	0	0	90	0		15	0	2				0059749917650
-Maison jacynthe Huile D’olive	800	0	0	90	0	0	15	0	2		10	1	0054359133797
-Abril Huile De Tournesol	800	0	0	90	0	0	10	0	2		10	1	0812207021951
+Maison jacynthe Huile D’olive	800	0	0	90	0	0	15	0	2		10	1	0054359133797	mg:10
+Abril Huile De Tournesol	800	0	0	90	0	0	10	0	2		10	1	0812207021951	tsp:5
 L'or D'italie Huile Olive Romari	800	0	0	90	0				2		10	1	6023186996572
-Liv99 Huile D’olive En Spray	800	0	0	93.3	0	0	13.3	0	2		15		0628176514116
+Liv99 Huile D’olive En Spray	800	0	0	93.3	0	0	13.3	0	2		15		0628176514116	m:1
 Vigean Huile Tournesols	800	0	0	90			5		2		10	1	3452010004245
 Ail rôti et huile d’olive	167	3.3	43.9	0.5	1.5		0	667	4	621			0056725335149
 Great Value Huile végétale	800	0	0	90	0		15	0	-				0605388931818
@@ -346,7 +346,7 @@ Pur huile de coco	889	0	0	100	0		88.9	0	2				0058504521460
 Sauce style mayonnaise avec huile d’olive	300	0.7	6.7	30	0		2.7	600	-				0059749911207
 Selection Huile canola saveur de beurre	800	0	0	100	0		0	0	-				0059749917407
 Tortillas huile d’olive et blé entier	316	10.5	55.3	7.9	2.6		1.3	526	-				0626114506001
-Compliments Margarine avec huile d'olive - Compliment	700	0	0	80	0	0	20	700	-		10		0055742571943
+Compliments Margarine avec huile d'olive - Compliment	700	0	0	80	0	0	20	700	-		10		0055742571943	tsp:5
 Huizhou Yeliya Chilled Mango Sago Cream With Pomelo	18	0	4.5	0	1	0		90	-				6935925603286
 Super U Pâte a tartiner noisette sans huile de palme	523	6.7	56.7	28.7	56.7	3.7	4.7		-		30		25629156
 Centonze huile de olive	828	0	0	93.4	0		70	0	-				8034105890329

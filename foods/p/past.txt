@@ -1,6 +1,6 @@
 Mutti Pasta sauce	56	1.6	5.3	2.8	4.5	1.8	0.5	324	4		100		8005110517006
 La Molisana Pasta di semola di grano duro	353	15	65	2	3.3	8	0.3	32	4	417	500		8004690616604
-Chef Boyardee Beef Ravioli in Pasta Sauce	75	2.1	12.2	1.9	1.2	0.5	0.6	318	4	330	425		0064144043156
+Chef Boyardee Beef Ravioli in Pasta Sauce	75	2.1	12.2	1.9	1.2	0.5	0.6	318	4	330	425		0064144043156	can:425
 Picard Duo Pasta Gegrilde Courgettes / Pasta with Roast Courgettes	100	4.3	13	3	2.2	1.5	1.6	169		270	300		3270160865086
 Mutti Pasta Sauce with Parmigiano Reggiano	66	2.6	5.2	3.6	5	0	1.2	320	3		100		8005110000775
 Brami Protein Pasta	357	21.4	64.3	0	0	8.9	0	36	1		56		0853479006895
@@ -13,19 +13,19 @@ Garofalo Whole Grain Whole Durum Wheat Pasta	350	13	66	2	3	8	0.4	4	1		85		800013
 Classico Tomato & Basil Pasta Sauce	36	1.6	7.2	0.4	4	1.6	0	336	4	330	125		0041129077122
 Victoria Pasta Sauce	56	1.6	5.6	3.2	4	1.6	0.4	416	3		125	1	0070234215105
 Jaouda Lben Carton Pasteuriser	45	3.2	4.8	1.3	0	0	0.9	0					6111242101050
-Classico Organic Pasta Sauce	48	1.6	9.6	0.8	6.4	1.6	0	312	3		125		0041129395905
+Classico Organic Pasta Sauce	48	1.6	9.6	0.8	6.4	1.6	0	312	3		125		0041129395905	cup:250
 Mutti Pasta Sauce Arrabbiata	52	1.5	4.6	2.7	4.2	2	0.1	376	4		150		8005110518003
 Classico Alfredo & Roasted Garlic Pasta Sauce	75	1.7	5	5	1.7		3.3	567			240		0057000330200
 Kyknos Tomato paste canned	90	4.2	16.1	0.2	15	3.5	0	32	-				5201066111128
 Jaouda Beurre Frais Pasteurisé	746	0.1	1	82	1		56	0					6111242105331
 Brami Protein Pasta Fusilli Protein Pasta	353	21.2	63.5	3.5	0	8.8	0	35	1		56		0853479006758
-Italiamo Le Sfoglie Puff Pastry	518	6.7	53.3	30	20	3.3	4.4	317	4	330 471	30		4056489042396
-Kirkland Signature • Costco Organic Tomato Paste	83	3.3	20	0.7	13.3	3.3	0	67	1	330	30	1	0096619821150
+Italiamo Le Sfoglie Puff Pastry	518	6.7	53.3	30	20	3.3	4.4	317	4	330 471	30		4056489042396	cookie:15
+Kirkland Signature • Costco Organic Tomato Paste	83	3.3	20	0.7	13.3	3.3	0	67	1	330	30	1	0096619821150	tbsp:15
 Pastene Chapelure Regulière	367	13.3	73.3	5	10	6.7		633	4	270 322 517	30		0066086144205
-Pastene Thon	186	25.7	0	8.6	0	0	1.4	400	3		70		0066086094074
-Velveeta Original Shell Pasta & Cheese Sauce	330	11.6	43.8	10.7	3.6	0.9	2.7	768	4	160c 270 401	112		0021000658930
-Pete & Gerry's Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140			50		0815652002155
-Simply Nature Marinara Pasta Sauce	44	1.8	8.8	0	5.3	1.8	0	434	3		113		4099100195774
+Pastene Thon	186	25.7	0	8.6	0	0	1.4	400	3		70		0066086094074	can drained:70
+Velveeta Original Shell Pasta & Cheese Sauce	330	11.6	43.8	10.7	3.6	0.9	2.7	768	4	160c 270 401	112		0021000658930	box:336.3
+Pete & Gerry's Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140			50		0815652002155	egg:50
+Simply Nature Marinara Pasta Sauce	44	1.8	8.8	0	5.3	1.8	0	434	3		113		4099100195774	cup:226
 Tesco Korma Paste	118	1.7	17.2	4.1	10.1	2.9	1	440	4	202 270 415			5053526133825
 Heinz Tomato, Grana Padano & Mascarpone Pasta Sauce	92	2.9	5.1	6.4	4.1	1.3	3.8	291	3		100		5000157146342
 Catelli Smart Rotini - White Pasta With Added Fibre	353	11.8	71.8	1.8	1.2	7.1	0.4	4			85		0064200150163
@@ -38,16 +38,16 @@ Mercadona Queso blanco pasteurizado	130	9	4.8	8.3	4.8	0	6	299	4	202 410	100		848
 Garofalo Pasta di Gragnano	351	14	70	1	3	3	0.2	4	1				8000139910227
 Florida's Natural No Pulp 100% Premium Orange Juice From Concentrate Pasteurized	46	0.8	11	0	9.3	0	0	0	1		237	1	0016300168203
 Horizon Organic Half and Half Ultra-Pasteurized	133	3.3	3.3	10	3.3	0	6.7	50			30	1	0742365232954
-Pete and Gerry Pete & Gerry's Pasture Raised Large Eggs	140	12	0	10	0	0	10	140			50		0815652002414
-Trader Joe's Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		00621243
+Pete and Gerry Pete & Gerry's Pasture Raised Large Eggs	140	12	0	10	0	0	10	140			50		0815652002414	large egg:50
+Trader Joe's Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		00621243	egg:50
 Sodebo Pastabox pates fraîches bolognaise	127	7.5	17	2.8	2.1	2	0.7	256	4	202 262	330		3242272270157
 Jamie Oliver Tikka Masala Curry Paste	196	3.9	6.6	15.3	4	8.1	4.4	632	3	330			5030101031882
 No Name Pure Tomato Paste	67	3.3	13.3	0	10	3.3	0	67	1		30	1	0060383032210
 Pastene Diced Tomatoes	16	0.8	3.2	0.1	2.4	0.8	0	136		330	125	1	0066086011163
 Catelli Capelli D'Angelo Pasta	353	14.1	74.1	1.8	3.5		0.4		1		100		0064200116602
-Catelli Garlic & Onion Garden Select Pasta Sauce	40	0.8	7.2	0.4	4	1.6	0	296	3	330	125	1	0064200327879
+Catelli Garlic & Onion Garden Select Pasta Sauce	40	0.8	7.2	0.4	4	1.6	0	296	3	330	125	1	0064200327879	cup:250
 Classico • Pasta Sauce Rstd Portobello Mushroom	50	2	9	1.5	5	2	0.2	410	4	330	125	1	0057000330026
-Classico Fire-Roasted Tomato & Garlic Pasta Sauce	40	1.6	7.2	0.8	4	1.6	0	264	3	330	125		0057000012519
+Classico Fire-Roasted Tomato & Garlic Pasta Sauce	40	1.6	7.2	0.8	4	1.6	0	264	3	330	125		0057000012519	cup:250
 Kraft Pasta Salad Macaroni	341	14	72	2	2	0	0	1000	4	621			0068100899528
 Presidents Choice Spinach And Cheese Pasta Sauce	48	1.6	8	2	3.2	2.4	0.4	192	4	330	125	1	0060383095987
 SIMPLY natural organic TOMATO BASIL pasta sauce	40	1.6	6.4	0.8	3.2	1.6	0	288			125	1	0070974002829
@@ -57,22 +57,22 @@ Catelli Elbow Protein Pasta	353	20	68.2	2	2.4	9.4	0.5	5	1		85		0064200130738
 Tasteful Tomato Paste	83	0	20	0	13.3	6.7		667	-		30	1	0667888620067
 Patak's Tikka Masala Spice Paste	270	3	7.8	22.9	0.8	6.8	1.7	1880	4	160c 260 330			5011308000994
 Happy Harvest Tomato Paste	91	3	21.2	0	12.1	6.1		61	1	330	33		4099100134742
-Classico Pasta sauce	40	1.6	8	0.8	4.8	1.6	0	352	4	270 330	125		0041129077627
+Classico Pasta sauce	40	1.6	8	0.8	4.8	1.6	0	352	4	270 330	125		0041129077627	cup:250
 Ikea Kafferep Pastry with Almond Paste	524	5.2	61	28	47		14	192	4	133 160a 202 322 330 420 450 471 492 500	30		1605243930009
 Member's Mark Pasture Raised Brown Grade A Large Eggs	140	12	0	10	0	0	3	140	1		50		0193968321239
-Trader Giotto's Italian Tomato Basil Pasta Sauce	53	1.8	7.1	1.8	5.3	1.8	0.9	504	3	330	113		00797535
+Trader Giotto's Italian Tomato Basil Pasta Sauce	53	1.8	7.1	1.8	5.3	1.8	0.9	504	3	330	113		00797535	cup:226
 Président Beurre Pasteurisé	743	0.7	0.5	82	0.5	0	57	12	2				3228020215090
 Carrefour Cream Cheese Spread Pasteurized	252	4.5	3	25	3	0	16	400	3				3245411216818
 Nixe Tunq salade with pasta en Bell pepper lidl	109	9.8	11	2.5	3.1	1.5	0.3	354	4	412	220		20398521
 Loyd Grossman Tomato Roasted Garlic Pasta Sauce	69	1.7	8.8	2.8	6.7	1.1	0.4	328	3		100		5000354155024
 Marketside Pasture Raised 12 Large Brown Eggs	140	12	0	10	0	0	3	140			50		0194346256259
 Paesana Premium Organic Tomato & Basil Pasta Sauce	56	0.8	5.6	3.2	2.4	1.6	0	320	3		125		0076050800211
-Pasta Lensi Red Lentil Fusilli Pasta	357	26.8	60.7	1.8	1.8	17.9			1		56		0047325910157
-Velveeta Original Pasteurized Recipe Cheese Product	250	14.3	10.7	14.3	7.1		3.6	1393	4	160b 160e 270 331 401	28		0021000611614
-Kraft Traditional Sweet Basil Pasta Sauce	48	2	12	0	8	2	0	480	3	330	125		0041129077900
-Great Value Tomato Paste	91	3	18.2	0	12.1	3	0	61	1	330	33		0078742369556
+Pasta Lensi Red Lentil Fusilli Pasta	357	26.8	60.7	1.8	1.8	17.9			1		56		0047325910157	cup:74.7
+Velveeta Original Pasteurized Recipe Cheese Product	250	14.3	10.7	14.3	7.1		3.6	1393	4	160b 160e 270 331 401	28		0021000611614	slice:28
+Kraft Traditional Sweet Basil Pasta Sauce	48	2	12	0	8	2	0	480	3	330	125		0041129077900	cup:10.4
+Great Value Tomato Paste	91	3	18.2	0	12.1	3	0	61	1	330	33		0078742369556	tbsp:16.5
 Pete & Gerry's Pasture Raised Eggs	140	12	0	10	0	0	3	140			50		0815652002162
-Kellogg's Strawberry Pastry Crisps	400	4	80	8	28	4	4	320	4	129 150a 296 322 330 331 341 401 415 422 450 466 471 472e 500	25		0038000490668
+Kellogg's Strawberry Pastry Crisps	400	4	80	8	28	4	4	320	4	129 150a 296 322 330 331 341 401 415 422 450 466 471 472e 500	25		0038000490668	pouch:25
 Misko Fiogkakia (Bow-tie Pasta)	357	12.5	75	1.8	3.6	3.6	0	0	-		56		5201010144837
 Chung Jung One Soy Bean Paste	175	10	20	5	10	5	1	3000	4	621	20		8801052436012
 Classico Italian Sausage, Peppers, & Onions Pasta Sauce	56	2.4	7.2	2	3.2	1.6	0.8	400	4	330	125	1	0057000330002
@@ -81,29 +81,29 @@ Nature's Path Organic Frosted Berry Strawberry Flavored Toaster Pastries	404	3.8
 No Name Original Pasta Sauce	56	1.6	14.4	0	6.4	3.2	0	496	4	330	125	1	0060383119898
 Aldi Bolognese pasta sauce	39	1.4	6.8	0.4	5	1.2	0.1	248	4	330	125		4088600304663
 Chaussee aux Moines Fromage à pâte pressée non cuite au lait de vache pasteurisé	307	20	0	25	0	0	18	640	3	235	30		3114270400334
-Rowntrees Fruit pastilles Pouch	350	0.1	86.3	0.1	59.4	0.1	0.1	75	4	100 141 160a 163 270 296 330 331	143		7613287228338
+Rowntrees Fruit pastilles Pouch	350	0.1	86.3	0.1	59.4	0.1	0.1	75	4	100 141 160a 163 270 296 330 331	143		7613287228338	packet:143
 Aurora LE FETTUCCINE Egg pasta	220	8	41	2.5	2	2	1	0			60		0061659018204
 Bechtle Broad Noodles, Egg Pasta	62	2.6	11.8	0.6	0.6	0.6	0.2	4	1		85		0658842612174
 Blue Dragon Thai Green Curry paste	196	2.5	19	12	13		0.8	880	4	140 330			5010338301491
-Knorr Butter & Herb Pasta	353	11.8	76.5	1.5	5.9	2.9	0	824	4	627 631	34		0068400018902
+Knorr Butter & Herb Pasta	353	11.8	76.5	1.5	5.9	2.9	0	824	4	627 631	34		0068400018902	packet:136
 Le Gall Beurre de Baratte Grand Cru à la crème maturée non pasteurisée, Doux	730	0.7	0.6	82	0.6		53	12	2				3252920015306
 Le rendez vous des gourmets Pastilles à la menthe	386	0	96	0.5	88	0.6	0.5	30	4	414 903 904			3048281903266
 Pardon Flaky Pastries	469	0	61.2	22.4	38.8	0	10.2	224	4	129 202 322 330 341 403 412 415 422 435 436 440 466 471 492 514	49		0060737051102
 Pastene Thon pâle entier à l'huile	196	23.2	0	10.7	0	0	1.8	393	3		56		0066086094807
 Summer Fresh Greek Pasta Feta Salad	200	4	15	14	1	1	2	240	3	330	100		0773200707481
-Thai Kitchen Red curry paste	59	0	20	0	0	0	0	1900	3		5		0737628003006
-Felicia Oat and Cauliflower Pasta	353	9.4	74.1	3.5	0	7.1	0.6	5	3		85		0628022600024
-KD Original Plant Based Macaroni Pasta and Sauce	365	11.8	68.8	5.3	4.1	4.1	4.7	659	4	160c 270 327 330 414	170		0990016700233
+Thai Kitchen Red curry paste	59	0	20	0	0	0	0	1900	3		5		0737628003006	tsp:5
+Felicia Oat and Cauliflower Pasta	353	9.4	74.1	3.5	0	7.1	0.6	5	3		85		0628022600024	of package:1024.1
+KD Original Plant Based Macaroni Pasta and Sauce	365	11.8	68.8	5.3	4.1	4.1	4.7	659	4	160c 270 327 330 414	170		0990016700233	box:170
 Classico Roasted Garlic & Onion Pasta Sauce	32	0.8	6.4	0.8	3.2	1.6	0	232	3	330	125	1	0057000012489
 Classico Rosée Pasta Sauce	112	1.6	8	8.8	3.2	0.8	4.8	408	4	160c 330	125	1	0057000034603
 Griss Pasta Macaroni	182	7.1	35.3	0.9	1.8	1.8	0.2	1	1		85		0065038100016
-Griss Pasta Spaghettini	353	14.1	70.6	1.8	3.5	3.5	0.5	2	-		85		0065038100023
-Hunt's Tomato Paste, Garlic	83	3.3	20	0	10	3.3	0	1000	4	330	30	1	0058807388029
-Classico Portobello Mushroom Pasta Sauce	32	0.8	5.6	0.8	2.4	0.8		256	3	330	125		0057000012502
+Griss Pasta Spaghettini	353	14.1	70.6	1.8	3.5	3.5	0.5	2	-		85		0065038100023	package:1000
+Hunt's Tomato Paste, Garlic	83	3.3	20	0	10	3.3	0	1000	4	330	30	1	0058807388029	tbsp:15
+Classico Portobello Mushroom Pasta Sauce	32	0.8	5.6	0.8	2.4	0.8		256	3	330	125		0057000012502	cup:250
 Tamam 100% Pure Sesame Seed Paste Tahini	150	6	2	14	0	3.3	2	33	-		30	1	0058504900319
 Hunts Thick&Rich pasta sauce	48	0.8	10.4	0.5	3.2		0.1	384	-				0058807422860
-Classico Spicy Red Pepper Pasta Sauce	32	0.8	4.8	1.2	2.4	0.8	0.2	264	-		125		0057000012533
-Pasta Di Martino Elicoidali	353	11.8	72.9	1.2	2.4	2.4	0.2	0	-		85		0818928000244
+Classico Spicy Red Pepper Pasta Sauce	32	0.8	4.8	1.2	2.4	0.8	0.2	264	-		125		0057000012533	cup:250
+Pasta Di Martino Elicoidali	353	11.8	72.9	1.2	2.4	2.4	0.2	0	-		85		0818928000244	cup:85
 Canada Red Tomato Basil Pasta Sauce	48	1.6	8	1.6	4	2.4	0.2	336		330			0628235100250
 Bioitalia Organic durum wheat semolia pasta	357	10.7	75	1.8	3.6		0	0	-				0661475112102
 Il Pastaio SpA con Socio Unico Gnocchi	174	4.5	37.6	0.4	0.2	0	0.2	348	4	200 270 471	100		8015057003760
@@ -111,24 +111,24 @@ Kallø Organic stock paste vegetable and mixed herbs	373	2.3	27.4	27.2	10.4	0	6.
 Mars Creamy Tomato Sauce for Pasta Bake Al Forno	91	1.2	8.8	5.3	5.6	0.8	1.6	295	4	270 392 415	125		4002359630330
 Jus-Rol Puff Pastry Sheet	362	5.4	35.8	20	0.2	2	9.8	306	4	1510 160a 471	50		5061056620197
 Tikka masala curry paste	220	2.5	14	16.9	6.2	4.8	1.7	2160	-				5052675001771
-Trader Joe's Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		00722704
+Trader Joe's Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		00722704	egg:50
 Alvalle Gazpacho tomate, pastèque & menthe	21	0.6	3.6	0	3.3	0.7	0	180	3		200	1	5410188028751
 Centrale del Latte Milano Latte Intero Pastorizzato a Temperatura Elevata	66	3.4	5	3.6			2.4	50			225	1	8007400042281
 kellogg's Special K Strawberry Pastry Crisps	400	4	80	8	28	4	4	320	4	296 322 330 331 341 401 422 450 466 471 472e 500	25		0038000167782
-Trader Joe's Chickpea Fusilli Pasta	339	19.6	64.3	4.5	1.8	10.7	0	0	4	412	56		00782685
-Legend Strawberry Flavored Protein Pastry	295	32.8	6.6	14.8	1.6	14.8	1.6	590	4	102 1200 129 322 330 401 414 415 422 460 500 955 968	61		0810035970557
-Cento Double Concentrated Tomato Paste	121	6.1	24.2	0	15.2	3	0	212	3		33		0070796400100
-Garofalo Organic Pasta	375	10.7	76.8	1.8	3.6	3.6	0	0			56		0021511362142
+Trader Joe's Chickpea Fusilli Pasta	339	19.6	64.3	4.5	1.8	10.7	0	0	4	412	56		00782685	cup:74.7
+Legend Strawberry Flavored Protein Pastry	295	32.8	6.6	14.8	1.6	14.8	1.6	590	4	102 1200 129 322 330 401 414 415 422 460 500 955 968	61		0810035970557	pastry:61
+Cento Double Concentrated Tomato Paste	121	6.1	24.2	0	15.2	3	0	212	3		33		0070796400100	tbsp:16.5
+Garofalo Organic Pasta	375	10.7	76.8	1.8	3.6	3.6	0	0			56		0021511362142	cup:84.8
 Great Value Tomato Basil Garlic Pasta Sauce	47	1.6	5.5	1.6	4.7	1.6		328	4	330	128		0078742346359
-Trader Joe's Organic Pasta Radiatore of Many Colors	357	12.5	73.2	1.8	3.6	3.6	0	9	1		56		00362870
+Trader Joe's Organic Pasta Radiatore of Many Colors	357	12.5	73.2	1.8	3.6	3.6	0	9	1		56		00362870	z:2.8
 Vital Farms Organic Pasture-Raised Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0851387007416
-Annie's Real Aged Cheddar Made with Organic Pasta Macaroni & Cheese	386	12.3	64.9	8.8	3.5	5.3	5.3	772	4		57		0013562001378
-Kirkland Signature Organic Tomato Paste	76	3	18.2	0	12.1	3	0	61	1	330	33		0096619937295
+Annie's Real Aged Cheddar Made with Organic Pasta Macaroni & Cheese	386	12.3	64.9	8.8	3.5	5.3	5.3	772	4		57		0013562001378	package:57
+Kirkland Signature Organic Tomato Paste	76	3	18.2	0	12.1	3	0	61	1	330	33		0096619937295	tbsp:16.5
 Knorr Chicken Flavor Broccoli Rice & Pasta Blend with Broccoli in a Chicken	419	11.3	77.4	8.1	1.6	3.2	1.6	903	4	627 631	62		0041000022630
-Trader Joe's Organic Brown Rice & Quinoa Fusilli Pasta	357	7.1	76.8	2.7	0	3.6	0	0	1		56		00515245
-Rao's Homestyle Rao's bolognese pasta sauce	88	2.4	5.6	6.4	3.2	0.8	1.6	280	4	330	125		0747479000123
+Trader Joe's Organic Brown Rice & Quinoa Fusilli Pasta	357	7.1	76.8	2.7	0	3.6	0	0	1		56		00515245	cup:84
+Rao's Homestyle Rao's bolognese pasta sauce	88	2.4	5.6	6.4	3.2	0.8	1.6	280	4	330	125		0747479000123	cup:250
 Kallo Organic stock paste chicken &Rosemary	359	1.4	30.8	24.9	9.7		3.1	13280	4				5013665116158
-Simply Nature Tomato & Basil Pasta Sauce	40	1.8	8	0	4.4	1.8		416	3		113		4099100195767
+Simply Nature Tomato & Basil Pasta Sauce	40	1.8	8	0	4.4	1.8		416	3		113		4099100195767	cup:226
 Banza Chickpea Pasta Cheddar Elbows	232	21.8	52.6	9	9	15.4	3.2	795	4	160b 160c 270 415	78		0857183005137
 Golden Hen Pasture Raised Large Grade A Brown Eggs	140	12	0	10	0	0	3	140	-				4099100296204
 Frank G's Hole in the Wall Homemade Arrabbiata Pasta Sauce	64	1.6	4.8	4.8	3.2	0	0.4	344	3		125		0657806453549
@@ -143,45 +143,45 @@ Sodebo Pastabox Saumon	138	6.2	16	5.2	0.7	1.2	2.6	284	3	202 262	300		32422722704
 Fromarsac Spécialité fromagère au lait pasteurisé - Nature	198	8	3.2	17	3.2		12	320	4				3272770098960
 Baresa Double concentrated Tomato Paste	97	4.7	15.7	0.5	13.2	5	0.1	280	3		140		20198114
 Aroy-D Green Curry Paste	101	3.2	14	2.9	8.3	3	0.8	5429	3		60		0016229906191
-Vine Ripe Low Sodium Traditional Pasta Sauce	36	1.6	7.1	0	4.8	1.6	0	111	4	330	126		0072940172383
-Kellogg's Blueberry Pastry Crisps	400	4	80	8	28	4	4	320	4	296 322 330 331 341 401 422 450 466 471 472e 500	25		0038000167737
-Pasta Prima Spinach & Mozzarella Ravioli	193	9.4	29.2	7.3	1	2.1	3.1	417	4	296 412	96		0742753368883
+Vine Ripe Low Sodium Traditional Pasta Sauce	36	1.6	7.1	0	4.8	1.6	0	111	4	330	126		0072940172383	cup:252
+Kellogg's Blueberry Pastry Crisps	400	4	80	8	28	4	4	320	4	296 322 330 331 341 401 422 450 466 471 472e 500	25		0038000167737	pouch:25
+Pasta Prima Spinach & Mozzarella Ravioli	193	9.4	29.2	7.3	1	2.1	3.1	417	4	296 412	96		0742753368883	cup:96
 Pasta Roni Angel Hair Pasta with Herbs	339	12.5	67.9	3.6	3.6	1.8	1.8	1000	4	102 110 322 340 621	56		0015300440517
 Pioneer Pastures Chocolate Milkshake	49	9.2	1.2	0.8	0.6	0	0.6	71	4	418	325	1	0850067605041
 Botticelli Roasted garlic homemade pasta sauce	67	1.7	8.3	2.5	5	3.3	0.8	375	3		120		0855019000356
-Cooperative Regions Of Organic Producer Pools Half & half ultra pasteurized	133	3.3	3.3	11.7	3.3	0	6.7	33	1		30	1	0093966510522
-H-E-B Tomato paste	91	3	18.2	0	12.1	3	0	61	1	330	33		0041220511662
-Katz Toaster Pastries - Brown Sugar Cinnamon	220	2	40	7	13	4	3	230	4	341 415 422 450 466 500	57		0850021905897
-Kirkland Almond Croissant Pastry	424	8.2	45.9	24.7	16.5	2.4	10.6	235	4	171 341 415 450 500	85		18919936
+Cooperative Regions Of Organic Producer Pools Half & half ultra pasteurized	133	3.3	3.3	11.7	3.3	0	6.7	33	1		30	1	0093966510522	tbsp:15
+H-E-B Tomato paste	91	3	18.2	0	12.1	3	0	61	1	330	33		0041220511662	tbsp:16.5
+Katz Toaster Pastries - Brown Sugar Cinnamon	220	2	40	7	13	4	3	230	4	341 415 422 450 466 500	57		0850021905897	pastry:57
+Kirkland Almond Croissant Pastry	424	8.2	45.9	24.7	16.5	2.4	10.6	235	4	171 341 415 450 500	85		18919936	croissant:170
 Knorr Rice & Pasta Blend in a Savory Chicken Flavored Sauce	365	9.2	76.9	1.5	2.3	2.3	1.2	2	4	627 631	65		0041000022661
-Knorr Spiral Pasta in a Creamy Garlic Flavored Sauce	355	12.9	75	1.6	4	3.2	0	758	4	330 410 627 631	124		0041000022906
-Legendary Foods Brown Pastry Toaster Pastry	295	32.8	21.3	13.1	1.6	14.8	2.5	607	4	1200 322 330 401 412 414 415 422 460 500 955 968	61		0810035971332
-Mae ploy Red curry paste 400g	136	6.1	24.2	1.6	7.3	13.5	0	5586	3		10		0044738102346
+Knorr Spiral Pasta in a Creamy Garlic Flavored Sauce	355	12.9	75	1.6	4	3.2	0	758	4	330 410 627 631	124		0041000022906	package:124
+Legendary Foods Brown Pastry Toaster Pastry	295	32.8	21.3	13.1	1.6	14.8	2.5	607	4	1200 322 330 401 412 414 415 422 460 500 955 968	61		0810035971332	pastry:61
+Mae ploy Red curry paste 400g	136	6.1	24.2	1.6	7.3	13.5	0	5586	3		10		0044738102346	tsp:5
 Suddenly! Pasta Salad ranch & bacon	362	12.8	74.5	2.1	4.3	4.3	0	532	4	150c 270 322 330 412 621	47		0652729710038
 Great Value Fat Free Milk Lactose Free Ultra-Pasteurized	38	3.3	5.4	0	5	0	0	52	1		240	1	0078742086781
 Kroger heavy whipping cream Grade A ultra-pasteurized	333	0	6.7	33.3	6.7	0	23.3	33	4	407 433 471	15	1	0011110503152
-Pasta Prima Chicken & Mozzarella Ravioli	220	14	25	7	2	2	3.5	590	4	410 412 415	100		0742753326791
+Pasta Prima Chicken & Mozzarella Ravioli	220	14	25	7	2	2	3.5	590	4	410 412 415	100		0742753326791	cup:100
 Muir Glen Tomato Paste	91	3	21.2	0	12.1	3	0	106	1	330	33		0725342381715
-Aldi Pistachio Spread with Cocoa & Kadayif Pastry	625	5.4	62.2	29.7	59.5	2.7	5.4	81	-		37		4069365641781
+Aldi Pistachio Spread with Cocoa & Kadayif Pastry	625	5.4	62.2	29.7	59.5	2.7	5.4	81	-		37		4069365641781	tbsp:18.5
 Ben's Original Rice Pilaf with Orzo Pasta	144	3.6	28	2	0.4	0.8	0.2	304	4	100	250		0054800423361
 Pasta Roni Parmesan Cheese	237	6.7	29.6	9.6	4.4	0.7	5.9	563	4	270 322 621	135		0015300440494
 Trader Joe's Cacio e Pepe Pasta Sauce	175	4.8	3.2	15.9	0	0	5.6	810	4	331 415	63		00706506
 Kraft cheesey pasta dinners-dry	225	5.9	25.5	11	4.2	0.8	6.8	296	4	160a 160c 339 341	100		5000224016608
-Reggano Protein Penne Pasta	339	17.9	67.9	1.8	1.8	8.9	0	116	4	412	56		4061463341945
+Reggano Protein Penne Pasta	339	17.9	67.9	1.8	1.8	8.9	0	116	4	412	56		4061463341945	cup:84
 Privatmolkerei Bechtel Spécialité fromagère, pasteurisée	238	7.2	2.8	21.7	2.8	0	14.7	312	4	330			4056489526384
 Dari Extra Fine Angel Hair Pasta	361	12	72	2	1.6	12		8	-				6111094002253
 Taste the Difference Orzo Pasta & Char grilled Vegetables	136	3.7	19.8	4.1	4	2.2	0.6	354	-				5063334027063
 Salakis Fromage de brebis au lait pasteurisé allégé en matière grasse	161	19	0.9	9	0.9		6.4	1120	3		100		3023260020233
 Mutti Pasta Sauce Bolognese	57	1.2	5.6	3	4.5	1.4	0.5	311	3		100		8005110004704
 Lotus Biscoff Speculoos pasta creamy	584	2.9	57	38.1	36.8	0.8	7.6	212	4	322 330 500	30		5410126026924
-Batchelors Pasta 'N' Sauce Cheese & Broccoli	116	4.4	20.3	1.7	2.4	0.7	0.8	232	4	451	183		5000354404009
+Batchelors Pasta 'N' Sauce Cheese & Broccoli	116	4.4	20.3	1.7	2.4	0.7	0.8	232	4	451	183		5000354404009	pack:366
 Aicha Tomato Paste	117	4.6	23.7	0.4	9	3	0	200					6111021090056
 Sodebo PastaBox - Pâtes fraîches fromages italiens	164	6.2	18	7.1	0.7	1.4	4.5	188	3	202 262	330		3242272270355
 Lidl Pasta dulce de pistacho para untar	596	6.6	49	41	48	2.2	11.4	39			100		4335619362994
 Bonduelle Pasta Poêlee	101	2.8	13	3.8	3	1.7	0.5	124	3				3083681183634
 Combino Pastasauce alla Calabrese	84	2.6	5.9	5.1	5.3	1.9	1.7	320	3		100		20431488
 Bechtle Traditional German Egg Pasta Spaetzle - Farmer Style	365	15.3	69.4	3.5	3.5	3.5	1.2	24	1		85		0658842612044
-Liviva Shirataki Rice Shaped Pasta- With Oat Fiber	4	0	0	0	0	2	0	10	4	330	100		0628110422552
+Liviva Shirataki Rice Shaped Pasta- With Oat Fiber	4	0	0	0	0	2	0	10	4	330	100		0628110422552	pack:400
 Picard La Passionnée Fraise Pastèque	71	0.3	17	0.5	14	0.8	0.5	20	4		55		3270160739073
 Squeaky Bean NYC Deli Pastrami Style Slices	247	31	5.9	6.5	3.7	7.9	0.8	1400	4	300			5010292963094
 Bechtle Soup Noodle, Egg Pasta	310	13	59	3	3	3	1	20			85		0658842612211
@@ -191,20 +191,20 @@ Compliments Sweet Basil Marinara Pasta Sauce	56	1.6	10.4	0.8	8	2.4	0	384	3	330	1
 Compliments Tomato & Basil Pasta Sauce	36	1.6	6.4	0.4	4	1.6	0	320	3	330	125	1	0055742552393
 No Name Stuffed Manzanilla Olives With Pimento Paste	167	1.3	6.7	13.3	0	1	2.7	1267			15		0060383012342
 President's Choice Phyllo Pastry Dough Sheets	302	9.4	62.3	1.9	3.8	1.9	0	441	4		53		0060383104757
-Bioitalia Macaroni durum wheat semolina pasta	353	10.6	76.5	1.2	3.5	2.4	0	0	1		85		0661475003400
+Bioitalia Macaroni durum wheat semolina pasta	353	10.6	76.5	1.2	3.5	2.4	0	0	1		85		0661475003400	bag:509
 Belazu Rose Harissa Paste	459	2.9	9.5	44.2	4.1	7.3	11	1574	3	330	10		5030343004330
 Gogo Quinoa Shells & Vegan Cheese Pasta	353	10.6	77.6	2.1	2.4	8.2	0.6	600	4	415	85		0885320010584
-No Name • Sans Nom • Loblaw’s Cavatappi, 100% Duram Wheat Pasta	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1		85		0060383781743
+No Name • Sans Nom • Loblaw’s Cavatappi, 100% Duram Wheat Pasta	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1		85		0060383781743	cup:72.8
 Patak's Korma spice paste	229	3.1	14.9	15.5	9.2	6	2.6	1920	3	260			5011308000314
 Sodebo Pasta Salade Poulet Rôti Caesar	170	8.8	13	8.8	0.6	1.9	1.8	284	4		250		3242274700058
 Alfa Medium Phyllo Pastry Sheets	300	10	60	1	5	0	0	375	3	202 282	20		5202535483012
 Better Than Pasta Organic Konjac Spaghetti	17	0.3	4	0		4			4		100		0875405006182
 Bravo Pasta Sauce	56	1.6	10.4	1.6	4.8	1.6	0.2	608		330	125		0059100023167
 Knorr Creamy Parmesan Pasta	355	3.2	74.2	3.2	0	0	0	968	4	331 627 631	31		0068400018865
-No Name Pasteurized Cream Cheese	333	10	3.3	30	3.3	0	20	300	4	410	30		0060383008390
+No Name Pasteurized Cream Cheese	333	10	3.3	30	3.3	0	20	300	4	410	30		0060383008390	tbsp:15
 Pop-Tarts Frosted Chocolate Fudge Flavour Pastries	385	4.2	71.9	9.4	37.5	2.1	3.1	427	4	171 322 415 428 471 481 500	96		0064100130869
-Pop-Tarts Frosted Strawberry Flavour Pastries	385	4.2	74	8.3	32.3	1	2.6	323	4	129 133 171 322 330 415 428 500	96		0064100130920
-President's Choice Fire Roasted Tomato Pasta Sauce	48	1.6	7.2	0.8	4.8	1.6	0.2	376	4	330	125		0060383987534
+Pop-Tarts Frosted Strawberry Flavour Pastries	385	4.2	74	8.3	32.3	1	2.6	323	4	129 133 171 322 330 415 428 500	96		0064100130920	pastry:48
+President's Choice Fire Roasted Tomato Pasta Sauce	48	1.6	7.2	0.8	4.8	1.6	0.2	376	4	330	125		0060383987534	cup:250
 Sainsbury's Wholewheat Fusilli Pasta	178	6	33.6	1.2	0.9	4.5	0.3	12			200		00369695
 Summer Fresh Pasta Italiano Salad	200	4	19	12	3	1	1	290	3	330	100		0773200711686
 Sweet Creations Puffs Leaf Pastries	545	9.1	45.5	27.3	45.5	0	18.2	273	3				0626476020122
@@ -214,23 +214,23 @@ President's Choice Durum Wheat Pasta - Farfalle	353	12.9	74.1	1.8	2.4	4.7	0.5	12
 Tesco Red Thai Curry Paste	51	1.2	8.9	0.8	3.1	1.7	0.1	472	4	160c	100		5057545735527
 Trust Labs Josi Pastrama Oaie	0	0	0	0	0	0	0	0			30		9780201379624
 President's Choice Fusilli brown rice pasta	376	8.2	81.2	2.9	1.2	5	0.6	4	1				0060383780760
-Filo Papardelle Pasta	376	15.3	68.2	4.7	2.4	2.4	1.2	47	-		85		8032993011321
-Pastene CHAPELURE BREADCRUMBS Italian Style	367	13.3	73.3	5	10	6.7	0	1200	4	175 270 282 322 330 412 472e 917	30		0066086143253
+Filo Papardelle Pasta	376	15.3	68.2	4.7	2.4	2.4	1.2	47	-		85		8032993011321	cup:85
+Pastene CHAPELURE BREADCRUMBS Italian Style	367	13.3	73.3	5	10	6.7	0	1200	4	175 270 282 322 330 412 472e 917	30		0066086143253	cup:120
 Pastene Tomates italienne	22	1.6	4	0	3.2	0.8	0	96	1	330			0066086010241
 Catelli Linguine Pasta	353	12.9	71.8	1.8	1.2	3.5	0.4	4	1		85		0064200116619
 No Name Pasta - Small Shells	365	0	78.8	1.8	2.4		0.5	0	-				0060383098308
 O-Cha Tom Yum paste	300	6.7	20	20	6.7		0	3733	-				8855273007797
-Pastene Sundried Tomatoes in Oil	200	3.6	17.9	14.3	10.7	7.4	3.6	857	-		27		0066086016052
-Classico Four Cheese Pasta Sauce	56	1.6	7.2	2.4	3.2	1.6	0.4	360	-		125		0057000012458
+Pastene Sundried Tomatoes in Oil	200	3.6	17.9	14.3	10.7	7.4	3.6	857	-		27		0066086016052	piece:9
+Classico Four Cheese Pasta Sauce	56	1.6	7.2	2.4	3.2	1.6	0.4	360	-		125		0057000012458	cup:250
 Knorr Sour Cream & Chives Pasta	367	13.3	76.7	1.7	3.3	3.3	0	1033	4	304 306 330 631	30		0068400018896
-Aurora Anchovy Paste	200	26.7	0	10	0	0	3.3	7400	-		15		0061659000629
+Aurora Anchovy Paste	200	26.7	0	10	0	0	3.3	7400	-		15		0061659000629	tbsp:30
 Mutti Tomato Paste	100	3.3	23.3	0	16.7	6.7	0.1	233			30	1	0854693000904
-Pastene BREADCRUMBS Italian Style	367	13.3	66.7	5	6.7	6.7	0	1200	-		30		0066086143246
+Pastene BREADCRUMBS Italian Style	367	13.3	66.7	5	6.7	6.7	0	1200	-		30		0066086143246	cup:120
 Pastene Filets de maquereaux dans l’huile d’olives	286	24	0	22	0		2	600	-				0066086092902
-Pastene Sardines	217	22	0	14	0	0	2	800	-		84		0066086092339
+Pastene Sardines	217	22	0	14	0	0	2	800	-		84		0066086092339	can:84
 Primo Rotini Pasta	365	12.9	75.3	1.8	2.4		0.5	0	-				0055900055094
 Primo Tomato paste	67	3.3	13.3	0.3	10		0	67	-		30	1	0055900004085
-Tokimi Egg Yolk Pastry	385	7.3	54.5	16.4	5.5	0	0	102	-		55		8357470002273
+Tokimi Egg Yolk Pastry	385	7.3	54.5	16.4	5.5	0	0	102	-		55		8357470002273	pack:662.7
 Pastene Sun Dried Tomatoes	367	8	30	25	20	6.7	0	50	-		30		0066086016090
 Classico Mushroom Alfredo Pasta Sauce	75	1.7	5	5	1.7	0	3.3	517	-		60	1	0057000330248
 Pasta Penne Rigate	361	1.2	70.6	1.2	3.5		0		-				0811578034034
@@ -238,60 +238,60 @@ Pastilles de chocolat noir	200	2	22	14	16		9		-				0765528880038
 Prego Pasta Sauce	72	1.6	14.4	0.8	9.6	2.5	0	288	-		120		0063211060362
 Rise kombucha bio pastheque & menthe	4	0	1	0	1		0	75	-				0818762001834
 Selection Pastry Shells Vol-au-vent	593	7.4	46.3	42.6	1.9		20.4	389	-				0059749917971
-Chumak Sauce “Kherson” Pasteurised	100	0.7	20	0	13.3	0	0	800	-		15		4823096007915
-Pastificio G. Di Martino Organic bronze die Italian pasta	353	11.8	72.9	1.2	2.4	2.4	0.2	0	-		85		0818928000305
+Chumak Sauce “Kherson” Pasteurised	100	0.7	20	0	13.3	0	0	800	-		15		4823096007915	tbsp:15
+Pastificio G. Di Martino Organic bronze die Italian pasta	353	11.8	72.9	1.2	2.4	2.4	0.2	0	-		85		0818928000305	individual pack:509
 Pasta Parmesana	400	12.7	67.3	10.9	9.1	3.6	5.5	1164	-				0640160009644
 Sun Hee Gochujang Korean Hot Chili Paste	215	5.7	46	1.8	21	4	0.4	2680	3	1510	15		5020580021122
 Potts Thai Green Curry Paste	128	1.9	16.6	6	11.9	3.6	0.4	880	3	270			5060178332995
 Colaimo Lait frais pasteurisé	59	3	4.8	1.5	0	0	0	0	1		470	1	6111243590433
 Bonbons Tic Tac 100 pastilles menthe extra fraiche - 49g	395	0.1	97	0.4	90.7	0	0.4	9	4	414 903			8000500119358
 Hunt's Pasta Sauce Traditional	32	0.8	6.3	0	4	0.8	0	421	4	330	126		0027000500064
-Mutti Rosso Tomatoes and Basil Pasta Sauce	79	1.6	5.6	5.6	4	1.6	0.8	421	3		126		0854693000843
-Cento Tomato Paste	91	3	18.2	0	12.1	3	0	61	1	330	33		0070796400094
-Classico Vodka Sauce Pasta Sauce	64	1.6	7.2	2.8	4	0.8	1.6	368	3	330	125		0041129077054
+Mutti Rosso Tomatoes and Basil Pasta Sauce	79	1.6	5.6	5.6	4	1.6	0.8	421	3		126		0854693000843	cup:252
+Cento Tomato Paste	91	3	18.2	0	12.1	3	0	61	1	330	33		0070796400094	tbsp:16.5
+Classico Vodka Sauce Pasta Sauce	64	1.6	7.2	2.8	4	0.8	1.6	368	3	330	125		0041129077054	cup:250
 Patak's Mild curry paste Sweet curry	262	3.9	5.6	22.3	0.7	6.4	1.6	1920	3	260 330	15		5011308700375
 Jovial Organic Brown Rice Pasta gluten free farfalle	368	8.8	77.2	3.5	0	3.5	0	0	1		57		0815421011289
-365 Whole Foods Market Four Cheese Pasta Sauce	59	2.5	6.8	3	3.4	1.7	0.8	381	3		119		0099482455729
+365 Whole Foods Market Four Cheese Pasta Sauce	59	2.5	6.8	3	3.4	1.7	0.8	381	3		119		0099482455729	cup:238
 Armando La Pasta Mista	354	14	70.3	1.3	3.2	2.7	0.3	2					8005709204546
 Aroy-D Red Curry Paste	133	6.7	20	2.7	6.7	6.7	0.7	5200	3		15		0016229906207
 Barilla Protein+ Stars Durum Wheat & Legume Pasta	339	17.6	67	1.8	3.5	8.8	0	0	1		57		0076808012835
 Healthy Choice Protein Bowls Pesto Chicken Pasta	98	8.2	10.2	2.7	1.2	2	0.6	180	4		255		0072655255760
-Katz Strawberry Toaster Pastries	368	3.5	66.7	10.5	22.8	1.8	5.3	246	4	170 306 330 331 341 406 415 422 450 466 500	57		0850021905880
-Kellogg's Toaster pastries	385	4.2	74	8.3	31.2	1	2.6	323	4	110 129 133 150c 322 330 341 415 428 450 500	96		0038000317309
-Kraft Singles American Pasteurized Prepared Cheese Product	238	19	9.5	19	9.5	0	11.9	1095	4	160b 160c 235 270	21		0021000604715
+Katz Strawberry Toaster Pastries	368	3.5	66.7	10.5	22.8	1.8	5.3	246	4	170 306 330 331 341 406 415 422 450 466 500	57		0850021905880	pastry:57
+Kellogg's Toaster pastries	385	4.2	74	8.3	31.2	1	2.6	323	4	110 129 133 150c 322 330 341 415 428 450 500	96		0038000317309	pastry:48
+Kraft Singles American Pasteurized Prepared Cheese Product	238	19	9.5	19	9.5	0	11.9	1095	4	160b 160c 235 270	21		0021000604715	slice:21
 Mutti Marinara Pasta Sauce	86	1.6	6.3	6.3	4.8	1.6	0.8	444	3		126		0854693000850
 New World Pasta No. 8 Spaghetti Pasta	357	12.5	75	1.8	3.6	3.6			1		56		0071300000083
 Sainsburys Miso paste	89	4.6	9.7	2.5	7.5	4.4	0.5	2476	3		25		01840551
 Trader Joe's 3 Cheese Spinach & Artichoke Pasta	147	7.9	16.5	5.6	2.6	0.9	3.2	374	3		340		00818698
 Aldi High Protein Pasta Fusilli	350	20	60.9	2	3	4	0.4	0	4		100		4070757219884
-Classico Roasted Garlic Pasta Sauce	36	1.6	6.4	0.8	4	1.6	0	272	3	330	125		0041129077825
-Hunt's Pasta Sauce Meat Flavored	40	1.6	7.1	0	4.8	0.8	0	492	4	330	126		0027000500088
-Nature's Path Frosted Wildberry Acai Toaster Pastries	404	5.8	73.1	9.6	34.6	1.9	5.8	250	4	160c 330 331 336 341 500	104		0058449410225
-Trader Joe's Alfredo Pasta Sauce	129	3.2	4.8	9.7	1.6	0	6.5	452	4	270 415	62		00886178
+Classico Roasted Garlic Pasta Sauce	36	1.6	6.4	0.8	4	1.6	0	272	3	330	125		0041129077825	cup:250
+Hunt's Pasta Sauce Meat Flavored	40	1.6	7.1	0	4.8	0.8	0	492	4	330	126		0027000500088	cup:252
+Nature's Path Frosted Wildberry Acai Toaster Pastries	404	5.8	73.1	9.6	34.6	1.9	5.8	250	4	160c 330 331 336 341 500	104		0058449410225	pastry:52
+Trader Joe's Alfredo Pasta Sauce	129	3.2	4.8	9.7	1.6	0	6.5	452	4	270 415	62		00886178	cup:248
 Trader Joe's Hearts of Palm Pasta	24	1.2	4.7	0	1.2	2.4	0	0	1		85		00678445
-Trader Joe's Organic Frosted Toaster Pastries Strawberry	346	3.8	64.4	7.7	33.7	1.9	3.8	221	4	330 331 336 341 500	104		00805179
+Trader Joe's Organic Frosted Toaster Pastries Strawberry	346	3.8	64.4	7.7	33.7	1.9	3.8	221	4	330 331 336 341 500	104		00805179	pastry:52
 Trader Joe's Organic Lemon Torchietti Pasta	357	12.5	71.4	1.8	1.8	1.8	0	0	4		56		00749541
-Trader Joe's Tomato Paste	91	3	18.2	0	12.1	6.1	0	45	1	330	33		00387477
-S&B Wasabi Paste Tube	300	0	40	10	0	7.2	0	3200	4	133 330 415 420 460	5		0074880020021
+Trader Joe's Tomato Paste	91	3	18.2	0	12.1	6.1	0	45	1	330	33		00387477	tbsp:16.5
+S&B Wasabi Paste Tube	300	0	40	10	0	7.2	0	3200	4	133 330 415 420 460	5		0074880020021	tsp:5
 Sonoma Gourmet Organic Pasta Sauce Cherry Tomato With Basil	64	0.8	4	4.8	3.2	0.8	0.8	232	3		125		0733636330028
 Kroger Tomato Basil Pasta Sauce	70	2.3	13.3	1.6	7.8	2.3	0	453	3		128		0011110134141
 Filo pastry sheets	283	8.7	58.9	0.9	5.9		0.3	240	4	202 422 920			5010084103356
 Hanamaruki Soybean Paste White Type	188	11	21	5.8	6.7	0	1	4642	3	1510	5		0688665000018
-Laxmi Traditional indian ginger garlic cooking paste	83	0	16.7	0	0	0	0	167	4	211 330 338 415	6		0723246090870
+Laxmi Traditional indian ginger garlic cooking paste	83	0	16.7	0	0	0	0	167	4	211 330 338 415	6		0723246090870	tsp:6
 Trader Joe's Rosatella Pasta Sauce	144	2.4	6.4	11.2	3.2	1.6	7.2	512	4	1105 270	125		00762625
-Bettergoods Calabrian Chili Pasta Sauce	32	1.6	6.4	0	4.8	1.6	0	32	-		125		0194346208197
-Organic Valley Pasteure-Raised Whole Milk Yogurt	200	3.3	6.7	16.7	3.3	0	11.7	67	1		30		0093966002058
-Trader Joe's Creamy Tomato Basil Pasta Sauce	96	2.4	6.4	7.2	3.2	0.8	3.2	368	3	330	125		00507769
+Bettergoods Calabrian Chili Pasta Sauce	32	1.6	6.4	0	4.8	1.6	0	32	-		125		0194346208197	cup:250
+Organic Valley Pasteure-Raised Whole Milk Yogurt	200	3.3	6.7	16.7	3.3	0	11.7	67	1		30		0093966002058	tbsp:15
+Trader Joe's Creamy Tomato Basil Pasta Sauce	96	2.4	6.4	7.2	3.2	0.8	3.2	368	3	330	125		00507769	cup:250
 Food Club Ultra-Pasteurized Heavy Whipping Cream	333	0	6.7	33.3	0			0	4	407 433 466	15	1	0036800050877
-Great Value Classic Alfredo Pasta Sauce	81	1.6	6.5	5.7	1.6	0	1.6	532	4	270 407 410 412 415 466 471	62		0078742074047
-Magic Spoon Protein Pastries Frosted Strawberry	304	19.6	46.4	12.5	5.4	10.7	3.6	357	4	1200 150c 296 322 415 422 440 500 960 968	56		0810104462785
+Great Value Classic Alfredo Pasta Sauce	81	1.6	6.5	5.7	1.6	0	1.6	532	4	270 407 410 412 415 466 471	62		0078742074047	cup:248
+Magic Spoon Protein Pastries Frosted Strawberry	304	19.6	46.4	12.5	5.4	10.7	3.6	357	4	1200 150c 296 322 415 422 440 500 960 968	56		0810104462785	pastry:56
 Marinero PASTA Z TUŃCZYKA KREMOWA pikantna	374	13	5.4	33	1.2	0.5	2.7	440	-				5902335331413
 Pastoret Yoghourt Artesanal Al Estilo Griego Frutos Silvestres	140	3.9	12.4	8.3	12.4	0	5.8	0	-				8424790130105
 Trader Joe's Calabrian Chili Spicy Pasta Sauce	133	1.7	10	10	8.3	1.7	0.8	850	-		60		00756006
 Concentrated cooking paste with Mediterranean herbs, sundried tomato	179	2.1	12	13	6.8	2.6	1.5	3040	-				0073353010601
 Fromage nature au lait pasteurisé 21,5%mg, 150g	234	6	3	22	3	0.5	15	360	4				3256224310600
 Comptoir du Pastier Gnocchi à poêler aux pommes de terre BIO	204	5.9	40	3	1.3	2.6	0.4	400	3		150		3266140061180
-Gustibus Basil Pasta Sauce	38	1.5	5.8	0.7	5.3	1.9	0.1	336	4	270	400		8056737782025
+Gustibus Basil Pasta Sauce	38	1.5	5.8	0.7	5.3	1.9	0.1	336	4	270	400		8056737782025	jar:400
 Savencia St. Môret Pasteurized Natural Cheese Speciality	207	8.3	3.5	17.8	3	0	13.2	520	4		20		3272770004817
 The pantry Puff Pastry	479	7.2	42.8	30.7	1.9	1.9	14.4	202	4	1510 160a 330 471	43		4088600570235
 Rogon Josh Paste Patak's 283G Royaume-uni	261	3.4	6.5	22.3	0.7		1.7	1920	3	260			5011308001922
@@ -308,118 +308,118 @@ Comptoir du Pastier Ravioles à poêler tomates mozzarelle BIO	203	7.8	25	7.6	1.
 Fromage de chèvre frais lait pasteurisé 12%mg,200g	160	10	3	12	2.5	0	8	380	3				3256229570450
 Fromage blanc frais nature au lait pasteurisé 3,6% MG, 6x60g	85	9.6	3.5	3.6	3.5	0.5	2.3	40	1		60		3256222254272
 Florelli Pasta & Bruschetta	330	2.7	4.9	31	2.4	2	8.7	800	3	270	100		3760077532121
-Lidl Kalamata olive paste	250	0	6.2	25	0	6.8	2.6	8606	3	270	16		4056489126287
-Deluxe Tomato & Grilled Pepper Stir In Pasta Sauce	182	1.6	8.6	15.2	5.6	2.1	1.6	260	4		95		4056489865469
+Lidl Kalamata olive paste	250	0	6.2	25	0	6.8	2.6	8606	3	270	16		4056489126287	tbsp:16
+Deluxe Tomato & Grilled Pepper Stir In Pasta Sauce	182	1.6	8.6	15.2	5.6	2.1	1.6	260	4		95		4056489865469	jar:190
 Filipp Beria Basilico Pasta Sauce	66	1.2	4.7	4.5	4.2	0.8	0.7	440	3				8002210133211
 Carrefour BIO Mozzarella au lait pasteurisé de vache	247	18	1	19	1	0	13	240	3	330	25		3560070262557
 Fromage au lait pasteurisé Emmental français râpé , 31%MG - 200g	387	27	0.5	31	0.5	0	20	200	3		30		3256221099898
-Specially Selected Bolognese Pasta Sauce	43	1.3	5.9	2.1	5.2	1.2	0.4	216	3	270	85		4088600054469
-Aldi Tomato & Chilli Pasta Sauce	97	1.6	7.1	6.7	5.4	0.7	0.8	129	4	270 509	85		4088600054445
+Specially Selected Bolognese Pasta Sauce	43	1.3	5.9	2.1	5.2	1.2	0.4	216	3	270	85		4088600054469	jar:340
+Aldi Tomato & Chilli Pasta Sauce	97	1.6	7.1	6.7	5.4	0.7	0.8	129	4	270 509	85		4088600054445	jar:340
 Batchelors Pasta n sauce Chicken and mushroom	113	4.1	21.7	1	2.6	0.6	0.4	185	4		100		5000354404016
 ERDEN MARKET GEWÜRZE Le Phare Cap Bon Harissa Paste	79	2.9	11	1.9	6.5	2.5	0.5	680	3		100		6194049100044
 Fromage fouette au lait nature pasteurisé 24%MG 150g	263	6	5.7	24	3.6	0	17	440	4				3256228675309
 Maison Tino Pasta bolognese	148	6.7	18	4.8	1.7	6.7	1.8	132	4	428			3338310002382
 Liebig Pasta Soup' - Légumes et vermicelles	32	0.9	5	0.7	1.4	0.9	0.2	268	4		100		3036811367787
 Ets Schoepfer Cantal jeune AOP LAIT PASTEURISÉ	352	24	1	28	1	0	20	800	3				3252540949746
-Kroger Tomato Paste	91	3	18.2	0	12.1	6.1	0	61	1	330	33		0011110816337
-365 Everyday Value Marinara Pasta Sauce	51	1.7	6.8	2.1	3.4	1.7	0	347	3		118		0099482455705
+Kroger Tomato Paste	91	3	18.2	0	12.1	6.1	0	61	1	330	33		0011110816337	tbsp:16.5
+365 Everyday Value Marinara Pasta Sauce	51	1.7	6.8	2.1	3.4	1.7	0	347	3		118		0099482455705	cup:236
 National Ginger&garlic paste	94	3	18	1.8	0.9	0	0.2	280	3	211 223	20		0620514011783
-Pop-Tarts Frosted Brown Sugar Cinnamon Toaster Pastries	421	5.2	71.9	12.5	31.2	1	4.2	354	4	150c 322 341 428 500	96		0038000222962
+Pop-Tarts Frosted Brown Sugar Cinnamon Toaster Pastries	421	5.2	71.9	12.5	31.2	1	4.2	354	4	150c 322 341 428 500	96		0038000222962	pastry:48
 Tesco Feta & Semi Dried Tomato Pasta	171	5.5	21.4	6.7	2.4	1.4	1.9	240	3		290		03236420
 Chef Select Ready Rolled Puff Pastry	396	6.2	35	24	1.4	1.1	14	224	4	1510 330			4056489411505
 Golden Acre Thick & Creamy Strawberry Pasteurised Fruit Yogurt	129	2.7	15.6	6.2	14.1	0.5	4.1	44	4	330 331 410 440	125		5060188693239
 Mae Ploy Yellow Curry Paste	153	5.3	22.7	1.9	5.6	11.9	0.3	5720	3		10		0044738102384
 Member's Mark Tomato paste	30	1	6	0	4	1	0	40	1	330	2		0078742114934
 Agromonte Cherry tomato pasta sauce	155	1.8	10	11.8	10	1.8	1.8	392	3		110		8032817246052
-Kellogs Frosted cookies & creme toaster pastries, frosted cookies & creme	380	4	70	10	40	2	3	480	4	150c 322 428 450 481 500	50		0038000235948
-Good & Gather Organic Tomato Basil Pasta Sauce	48	1.6	8.9	1.2	5.6	2.4	0.5	403	3	330	124		0085239110607
-Great Value Garden Combo Pasta Sauce	49	1.6	8.1	1.6	5.7	1.6	0	236	3	330	123		0194346175673
-Hunt's Pasta Sauce Garlic & Herb	28	0.6	4.5	0	2.6	0.6	0	384	4	330 420	125		0027000500118
+Kellogs Frosted cookies & creme toaster pastries, frosted cookies & creme	380	4	70	10	40	2	3	480	4	150c 322 428 450 481 500	50		0038000235948	pastry:50
+Good & Gather Organic Tomato Basil Pasta Sauce	48	1.6	8.9	1.2	5.6	2.4	0.5	403	3	330	124		0085239110607	cup:248
+Great Value Garden Combo Pasta Sauce	49	1.6	8.1	1.6	5.7	1.6	0	236	3	330	123		0194346175673	cup:246
+Hunt's Pasta Sauce Garlic & Herb	28	0.6	4.5	0	2.6	0.6	0	384	4	330 420	125		0027000500118	cup:250
 Knorr Pasta Sides Chicken flavor	361	11.5	75.4	2.5	3.3	3.3	2.5	984	4	621 627 631	61		0041000002397
-Private Selection Roasted Garlic Pasta Sauce	67	1.7	8.3	3.3	5	1.7	0.4	383	3	330	120		0011110151728
-Simply GO Traditional Pasta Sauce	47	1.6	8.6	1.2	5.5	1.6	0	375	3	330	128		0810159831000
-Aldi Pesto pasta style	150	5.2	21	4.5	1.2	2.1	1.2	340	4	407 440 472e	200		4088600462905
-Aldi Tomato paste	91	3	18.2	0	12.1	6.1	0	61	1	330	33		4099100118087
+Private Selection Roasted Garlic Pasta Sauce	67	1.7	8.3	3.3	5	1.7	0.4	383	3	330	120		0011110151728	cup:240
+Simply GO Traditional Pasta Sauce	47	1.6	8.6	1.2	5.5	1.6	0	375	3	330	128		0810159831000	cup:256
+Aldi Pesto pasta style	150	5.2	21	4.5	1.2	2.1	1.2	340	4	407 440 472e	200		4088600462905	pack:200
+Aldi Tomato paste	91	3	18.2	0	12.1	6.1	0	61	1	330	33		4099100118087	tbsp:16.5
 American Italian Pasta Pot Sized Spaghetti	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200907964
 Bettergoods Spaghetti Multigrain Pasta	339	8.9	76.8	1.8	0	1.8	0	0	1		56		0194346371822
-Farmer's Fridge Pesto Pasta Bowl	182	5.2	14.5	9.3	0.8	2	2	323	3		236		0810128370103
+Farmer's Fridge Pesto Pasta Bowl	182	5.2	14.5	9.3	0.8	2	2	323	3		236		0810128370103	jar:236
 Field Day Organic Spicy Arrabbiata Pasta Sauce	48	0.8	8.8	0.8	6.4	1.6	0	432	3	330			0042563605964
-Gourmet Garden Ginger Paste	200	0	40	0	20			900	4	330 415 422	5		0875208000684
-Happy Farms Singles American Pasteurized Prepared Cheese Product	238	14.3	9.5	19	0	0	0	1476			21		4099100121322
-Legendary Foods Chocolate Cake Flavored Protein Pastry	295	32.8	22	9	0	14.8	2.5	1	4	1200 322 330 412 414 415 422 460 500 903 955 968	61		0810035970700
+Gourmet Garden Ginger Paste	200	0	40	0	20			900	4	330 415 422	5		0875208000684	tsp:5
+Happy Farms Singles American Pasteurized Prepared Cheese Product	238	14.3	9.5	19	0	0	0	1476			21		4099100121322	slice:21
+Legendary Foods Chocolate Cake Flavored Protein Pastry	295	32.8	22	9	0	14.8	2.5	1	4	1200 322 330 412 414 415 422 460 500 903 955 968	61		0810035970700	pastry:61
 Pasta Prima organic Chicken & Mozzarella RAVIOLI	240	14	26	10	1	2	4.5	540			100		0742753326593
 Patak's 2 Korma Paste Pots	228	3	14.8	15.4	9.1		2.6	1900	2	260	70		5011308900935
 Sauza Summer Lemon Pasta Saice	96	1.6	8	6.4	4	1.6	0.8	352	3		125		0850041276052
-Sprouts Organic Pasture Raised Eggs	140	12	0	10	0	0	3	140	1		50		0646670529771
+Sprouts Organic Pasture Raised Eggs	140	12	0	10	0	0	3	140	1		50		0646670529771	egg:50
 Suddenly Pasta salad	346	9.6	75	1.9	5.8	3.8	0	750	4	330 412	52		0652729710151
 Tesco Tomato and mascarpone sweet and creamy pasta sauce	92	2.7	5.3	6.5	2.8	0.8	3.5	232	3		100		5050179325812
 Trader Joe's 3 CHEESE PASTA with EGGPLANT	146	5.9	16.2	6.5	2.7	2.2	2.7	314	3	330 500	185		00811736
-Trader Joe's Frosted toaster pastries cherry pomegranate	365	3.8	69.2	7.7	36.5	1.9	3.8	269	4	500	104		00965651
+Trader Joe's Frosted toaster pastries cherry pomegranate	365	3.8	69.2	7.7	36.5	1.9	3.8	269	4	500	104		00965651	pastry:52
 Wwf Operating Half and half ultra-pasteurized	133	3.3	3.3	10	3.3	0	6.7	50			30	1	0742365003820
 pastaZARA Penne Rigate	357	12.5	75	1.8	3.6	3.6					56		0008583100193
 American Beauty Spaghetti Pasta	357	12.5	75	1.8	3.6	3.6	1.8	0	1		56		0026800001252
 Annie's Homegrown Deluxe Aged Cheddar Macaroni & Cheese Made with Organic Pasta imp	310	12	49	8	5	4	4.5	770	4	270 401 415	100		0013562302109
-Di Bari Organic lemon torchietti pasta	357	12.5	71.4	1.8	0	1.8	0	0	1		56		0659920002818
-Nature's Path Organic Frosted Granny's Apple Pie Flavored Toaster Pastries	404	3.8	75	8.7	40.4	1.9	3.8	250	4	330 331 336 341 500	52		0058449410027
-Sonoma Gourmet Lemon & Herb Ricotta Pasta Sauce	97	3.2	4.8	7.3	1.6		4	484	4	415	62		0733636772040
+Di Bari Organic lemon torchietti pasta	357	12.5	71.4	1.8	0	1.8	0	0	1		56		0659920002818	cup dry:74.7
+Nature's Path Organic Frosted Granny's Apple Pie Flavored Toaster Pastries	404	3.8	75	8.7	40.4	1.9	3.8	250	4	330 331 336 341 500	52		0058449410027	pastry:52
+Sonoma Gourmet Lemon & Herb Ricotta Pasta Sauce	97	3.2	4.8	7.3	1.6		4	484	4	415	62		0733636772040	cup:248
 Town Stores Whole Milk Vitamin D Pasteurized	62	3.3	5	3.3	5	0	2.1	52	1		240	1	0035826089786
 Trader Joe's Pappardelle pasta	375	14.3	76.8	1.8	0	3.6	0	9	4	160b	57		00730907
 Tuttorosso Tomato paste	91	3	18.2	0	12.1	6.1	0	45	1	330	33		0072940757092
-Alessi Pasta fazool soup	333	14.3	69	1.2	16.7	14.3	0	1645	4	554 621 627 631	42		0071072003701
+Alessi Pasta fazool soup	333	14.3	69	1.2	16.7	14.3	0	1645	4	554 621 627 631	42		0071072003701	cup:126.1
 Birds Eye Steamfresh veggie made vegetable pasta	105	6.1	16.7	1.3	1.8	1.8	0	237	4		114		0014500017550
 New World Pasta Elbows	339	10.7	69.6	1.8	1.8	3.6	0	0	1		56		0071300000359
 Fisherman's Friend Cola Menthol Flavour Pastilles	97	0.5	95.8	1.2	0.5		1.1	73	4	420 470b 950 955	100		5000357110389
 Simple Truth Red Lentil Penne Pasta	339	26.8	64.3	1.8	1.8	12.5	0	0	1		56		0011110145499
-Lidl Tomato & Mascarpone Pasta Sauce	134	2.6	8.1	9.8	6.2	1.5	4.3	197	3	330	350		4335619127968
+Lidl Tomato & Mascarpone Pasta Sauce	134	2.6	8.1	9.8	6.2	1.5	4.3	197	3	330	350		4335619127968	jar:350
 Meijer Pasta Sauce Meatless	58	1.7	10.8	1.2	6.7	2.5	0	417	3		125		0041250642398
 Suddenly! Pasta Salad classic	346	9.6	71.2	1.9	5.8	3.8		750	4	330 412	52		0652729710021
-Annie’s Super! Mac, Pasta & Classic Cheddar	321	18.5	43.2	8.6	3.7	6.2	4.9	889	4	270 401 415	81		0013562141050
+Annie’s Super! Mac, Pasta & Classic Cheddar	321	18.5	43.2	8.6	3.7	6.2	4.9	889	4	270 401 415	81		0013562141050	package:81
 Great Value Cheeseburger Pasta Skillet Dinner	364	9.1	69.7	1.5	6.1	3.2	0	2242	4	100 160c 270 306 330 471			0078742194806
-Huel Pasta Bolognese	377	22.6	55.7	8.5	9.4	4.7	0.9	519	4	160c	106		5060925294972
-Millville Pastry Crisps	400	4	76	8	32	2.8	2	280	4	160c 223 296 322 330 422 440 500 503	25		4061464211124
-Muir Glen Organic Roasted Garlic Pasta Sauce	56	1.6	7.2	2.4	3.2	1.6	0	248	3	330	125		0725342132256
+Huel Pasta Bolognese	377	22.6	55.7	8.5	9.4	4.7	0.9	519	4	160c	106		5060925294972	pouch:106
+Millville Pastry Crisps	400	4	76	8	32	2.8	2	280	4	160c 223 296 322 330 422 440 500 503	25		4061464211124	crisp:12.5
+Muir Glen Organic Roasted Garlic Pasta Sauce	56	1.6	7.2	2.4	3.2	1.6	0	248	3	330	125		0725342132256	cup:250
 Simple Truth Organic Marinara pasta sauce	48	1.6	7.2	1.2	4			294	3		125		0011110084989
-Wild Planet Wild Tuna & Pasta Salad	175	9.4	10	11.2	1.9	1.2	0.9	938	4		160		0829696004525
+Wild Planet Wild Tuna & Pasta Salad	175	9.4	10	11.2	1.9	1.2	0.9	938	4		160		0829696004525	can:160
 Cock Brand Yellow Curry Paste	136	3.6	15	4.8	5		2.6	4520	-				0084909003164
-Cucina & Amore Italian Pasta Sauce Basilico	56	1.6	7.2	2.4	4.8	2.4	0	344	3		125		0728119198721
-Cucina & Amore Italian Pasta Sauce Puttanesca	88	1.6	8.8	4.8	5.6	2.4	0.8	488	4		125		0728119198707
-Handsome Brook Farms Handsome Brook Farm Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0866332000107
+Cucina & Amore Italian Pasta Sauce Basilico	56	1.6	7.2	2.4	4.8	2.4	0	344	3		125		0728119198721	cup:250
+Cucina & Amore Italian Pasta Sauce Puttanesca	88	1.6	8.8	4.8	5.6	2.4	0.8	488	4		125		0728119198707	cup:250
+Handsome Brook Farms Handsome Brook Farm Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0866332000107	egg:50
 Pearl River Pastry Mini-Muffins	417	4.2	62.5	18.8	33.3	0	0	396	4	341 500	24		0044261490460
 Trader Joe's Gluten Free Egg Fettuccine Pasta	271	7.1	54.1	2.4	2.4	1.2	0.6	753	4	415 575	85		00586436
 Trader Joe's Organic Italian Artisan Pasta Gigli	357	12.5	76.8	0	1.8	1.8	0	0	1		56		00609425
-Nature's Path Organic Berry Strawberry Flavored Toasted Pastries	404	5.8	76.9	7.7	34.6	1.9	3.9	293	4	160c 330 336 500	52		0058449410089
-Nizhyn Squash paste	97	1	7	7	0	0.9	7	480	1		113		4823006801862
+Nature's Path Organic Berry Strawberry Flavored Toasted Pastries	404	5.8	76.9	7.7	34.6	1.9	3.9	293	4	160c 330 336 500	52		0058449410089	pastry:52
+Nizhyn Squash paste	97	1	7	7	0	0.9	7	480	1		113		4823006801862	cup:226
 Aldi Pasta Bake, Tomato & Herb	107	1.1	7.1	8	5.3	1.1	1.2	268	4	160c 270 415	100		4088600084244
 Karen's bakery Danish Puff Pastries	556	3.7	59.3	37	33.3	0	14.8	241	4	1101			0078985660069
-Kraft Singles 2% Milk American Reduced Fat Pasteurized Prepared Cheese	237	15.8	10.5	13.2	10.5	0	7.9	1053	4	160b 160c 270 331 428	19		0021000024926
-Pasture Vital Farms Pasture Raised Extra Large Eggs	160	12.5	0	8.9	0	0	3.6	143			56		0851387007492
+Kraft Singles 2% Milk American Reduced Fat Pasteurized Prepared Cheese	237	15.8	10.5	13.2	10.5	0	7.9	1053	4	160b 160c 270 331 428	19		0021000024926	slice:19
+Pasture Vital Farms Pasture Raised Extra Large Eggs	160	12.5	0	8.9	0	0	3.6	143			56		0851387007492	egs:56
 Taste4 Tikka Masala Curry Paste	254	7	15	22	7.5	7	22	1101	4	160c 260 330	190		4056489895541
-Trader Joes Primavera Pasta	143	4.2	18.3	6.2	1.5	1.5	1.5	181	-		454		00843270
-Arrabbiata organic pasta sauce	48	1.6	8	1.2	5.6	1.6	0	520	3		125		0079893412900
-Great Value Orzo Pasta	357	12.5	75	1.8	3.6	3.6			-		56		0194346157853
+Trader Joes Primavera Pasta	143	4.2	18.3	6.2	1.5	1.5	1.5	181	-		454		00843270	bag:454
+Arrabbiata organic pasta sauce	48	1.6	8	1.2	5.6	1.6	0	520	3		125		0079893412900	cup:250
+Great Value Orzo Pasta	357	12.5	75	1.8	3.6	3.6			-		56		0194346157853	cup:168.2
 Marks & Spencer Pasteurised Skimmed Milk	37	3.6	5	0.3	5		0.1	0	-				00187190
-Samyang Garlic Oil Pasta	400	15	65	10	4	7	2	900	-		100		0192699001069
-Trader Joe's Brown rice spaghetti pasta	357	7.1	76.8	2.7	0	3.6	0	0			56		00536271
-Trader Joe's Tomato & Beef Pasta Sauce	56	3.2	4.8	3.2	2.4	0.8	0.8	400		330	125		00695664
+Samyang Garlic Oil Pasta	400	15	65	10	4	7	2	900	-		100		0192699001069	bowl:100
+Trader Joe's Brown rice spaghetti pasta	357	7.1	76.8	2.7	0	3.6	0	0			56		00536271	cup:56
+Trader Joe's Tomato & Beef Pasta Sauce	56	3.2	4.8	3.2	2.4	0.8	0.8	400		330	125		00695664	cup:250
 Annie's Organic Creamy Tomato & Bunny Pasta Soup	60	1.6	9.2	2	4.4	1.2	1	269	3		249		0013562101191
 Velveeta Shells & Cheese Mini Shell Pasta & Cheese Sauce	319	11.5	41.6	12.4	5.3	1.8	3.5	832	4	200 270 401	113		0021000072798
 Dalat Milk Fresh milk Pasteurized	65	3.1	4.5	3.8				44	-		180	1	8938503131780
 Great Value Traditional Pasta Sauce	47	1.6	7.8	0.8	5.5	1.6	0	367	-		128		0194346175727
 Makfa Cock’s Comb Pasta	342	12	70.5	1.3	1.8		0.9		-		100		4601780000899
 Pasta di Campofilone Fettuccine di Campofilone	357	17.9	73.2	5.4	5.4	3.6	2	9	-		56		8034135893246
-Simple Truth Roasted Garlic Pasta Sauce	40	1.6	8	0.8	4	1.6	0	336	-		125		0011110140708
+Simple Truth Roasted Garlic Pasta Sauce	40	1.6	8	0.8	4	1.6	0	336	-		125		0011110140708	cup:250
 Baresa Tomato & Basil Pasta Sauce	41	1.4	8.5	0.1	5.9	0.3	0	320	-		100		4335619195851
-Sainsbury's Steak & Ale PUFF PASTRY PIE	289	10.4	25	16.2	1	1		165	-		167		5063334007270
-Tesco finest Slow-Cooked Pork Apple & Cider All Butter Puff Pastry Pie	260	9	24.5	13.7	2.4	1.4	7	202	-		250		5063446488523
+Sainsbury's Steak & Ale PUFF PASTRY PIE	289	10.4	25	16.2	1	1		165	-		167		5063334007270	third:167
+Tesco finest Slow-Cooked Pork Apple & Cider All Butter Puff Pastry Pie	260	9	24.5	13.7	2.4	1.4	7	202	-		250		5063446488523	pie:250
 Yutaka Mellow yellow miso soup paste	12	0.9	0.9	0.5	0.7	0.5	0.1	352	4	415	177		5014276701023
 Taylor & Colledge Organic Vanilla Bean Paste	196	0	45	0	45	8	0	0	4				9300641001062
 Tesco Chipotle Chilli Paste	173	2.7	26.7	5.3	3.3	0.7	0	165	3		15		03284216
-Hearty Tomato & Herb Pasta Sauce	35	0.8	7.3	0.5	2.1	0.5	0	240	4	330 954	110		5057545092477
+Hearty Tomato & Herb Pasta Sauce	35	0.8	7.3	0.5	2.1	0.5	0	240	4	330 954	110		5057545092477	jar:440
 Tesco Chicken, Tomato & Basil Pasta	155	7.2	23.9	2.9	3.8	2	0.4	157	4	160c	300		03258743
 M&S Food Chicken Honey and Mustard Pasta Salad	166	8	20.8	5.3	3.2	1.7	1	169	4		360		00681612
 Aldi Sauce for Meatballs (pasta sauce)	31	1.1	5.7	0.2	5.4	1	0.1	200	3	330	125		4088600304656
 Deluxe Linguine Bronze Die Pasta	358	13.8	71.2	1.2	3.4	3.4	0.4	5	1		80		4056489633112
-Cucina Stir-In Pasta Sauce Tomato & Basil	89	1.5	6.3	6.1	5.5	1.2	0.8	1	4	330	75		4088600304717
+Cucina Stir-In Pasta Sauce Tomato & Basil	89	1.5	6.3	6.1	5.5	1.2	0.8	1	4	330	75		4088600304717	pot:150
 Rana Spinach And Ricotta Pasta	209	9	21	9	5.6	33	3.7		4				8001665732239
 Cucina Stir-In Pasta Sauce Sun-Dried Tomato	97	1.2	8.5	6.3	5.2	0.9	0.7	404	4	330	75		4088600304694
 Classico Beef and pork pasta sauce	72	2.4	7.2	3.6	5.6	3	1.2	384		330	125	1	0057000330231
@@ -434,18 +434,18 @@ Compliments Four-Cheese Pasta Sauce	64	1.6	6.4	3.6	4	1.6	0.8	440	3	330	125	1	005
 Compliments Hot & Spicy Pasta Sauce	56	0.8	10.4	0.8	5.6	1.6	0.2	400	4	330	125	1	0055742553468
 Compliments Roasted Garlic & Onion Pasta Sauce	40	1.6	6.4	0.8	4	1.6	0	256	3	330	125	1	0055742552423
 Dolmio Tomato & Basil Pasta Sauce	101	2.3	8.3	6.1	5.5	1.7	0.4	533	4	330	75		5010034002357
-John West Tuna Pasta salad	99	7.6	11	2.3	3.4	1.4	0.3	315	4	412	220		5000171050656
-Lucerne Pasteurized Buttermilk	52	3.6	5.6	1.6	5.2	0	1	108	3		250	1	0821954078392
-Pastene Pitted Black Olives	167	0.7	6.7	13.3	0	0	2.7	867	2	579	15		0066086070627
+John West Tuna Pasta salad	99	7.6	11	2.3	3.4	1.4	0.3	315	4	412	220		5000171050656	pack:220
+Lucerne Pasteurized Buttermilk	52	3.6	5.6	1.6	5.2	0	1	108	3		250	1	0821954078392	cup:250
+Pastene Pitted Black Olives	167	0.7	6.7	13.3	0	0	2.7	867	2	579	15		0066086070627	olive:3.8
 President's Choice Plant Based Bolognese Pasta Sauce	56	3.2	8.8	1.2	4	2.4	0.2	208	4	150c 330	125	1	0060383020958
 Rizopia Organic Brown Rice Pasta Spaghetti	200	4	43	1.5	0	2	0.2	0			56		0833125001115
 Rustichella D’abruzzo Spaghetti - Pasta di Semola di Grano Duro	352	13.3	72.9	2.4	4.7	2.4	0	0	1		85		8009452227012
-Thai Kitchen Green Curry Paste Pâte Au Cari Vert	88	0	16.7	0	16.7	0	0	2333	3		15		0737628004003
+Thai Kitchen Green Curry Paste Pâte Au Cari Vert	88	0	16.7	0	16.7	0	0	2333	3		15		0737628004003	tbsp:15
 Rizopia 100% Rice Pasta Spaghetti	357	7.1	73.2	2.7	0	3.6	0.5	0	1		56		0833125001016
 7 Days Medium Filo pastry for pies	282	8.8	58.9	0.8	1.7	1.9	0.2	508	4	202 422			5201231100483
 Classico Pasta Sauce Tomato Garlic, Organic	80	3	17	1.5	14	1	0.2	390	3	330	125	1	0057000001056
 Compliments • Sobey’s / Safeway Tomato Paste	67	3.3	16.7	0	10	3.3	0.1	7	1	330	30	1	0055742374605
-Gustibus Arrabbiata Pasta Sauce	44	1.6	6.3	1	5.5	2	0.1	444	4	270	400		8056737782032
+Gustibus Arrabbiata Pasta Sauce	44	1.6	6.3	1	5.5	2	0.1	444	4	270	400		8056737782032	jar:400
 Only Goodness • Save-On-Foods Tomato Paste, No Salt Added	67	3.3	16.7	0	10	3.3	0	17	1	330	30	1	0062639370008
 Rowntree's Fruit Pastilles	82	0.1	20	0.1	17.3	1	0	0	4	100 160a 162 330 412	66		5010238297115
 Selection Phyllo Pastry Dough Sheets	280	8	52	2	4	0	0	160	4	202	23		0059749896290
@@ -463,20 +463,20 @@ Kraft Nabisco easy cheese pasteurized cheese snack bacon 1x8.000 oz	281	12.5	6.2
 Mug Shot Flavoursome Roast Chicken Pasta	86	2.9	15.4	1	1.7	1.1	0.4	152	4	340 471	260		5050665003996
 No Name Stuffed manzanilla with pimento paste	133	0.7	6.7	13.3	0	1	2.7	1600	4	202 270 401 412	15		0060383093518
 Patak's Balti Paste 283G	277	2.9	10.5	22.7	1.4		1.6	1880		260 330			5011308000338
-Pillsbury Raspberry Flavour Pastries	315	3.7	48.1	11.1	16.7	1.9	4.6	296	4	129 133 150c 202 211 270 331 410 412 415 435 471 491 500	54		0069052710275
+Pillsbury Raspberry Flavour Pastries	315	3.7	48.1	11.1	16.7	1.9	4.6	296	4	129 133 150c 202 211 270 331 410 412 415 435 471 491 500	54		0069052710275	pastry:54
 President's Choice Spaghetti Pasta	365	5.9	81.2	1.2	0	2.4	0	0	1		85		0060383058852
 President's Choice White Pasta With Fibre Spaghetti	341	14.1	74.1	1.2	2.4	9.4	0.5	0	1		85		0060383054953
-Toaster Strudel Apple Flavour Pastries	315	3.7	48.1	11.1	16.7	1.9	4.6	296	4	150c 202 211 270 331 410 412 415 435 471 491 500	54		0069052710114
-Toaster Strudel Strawberry Flavour Pastries with Cream Cheese Style Filling	315	3.7	48.1	13	16.7	1.9	4.6	296	4	129 133 150c 202 211 270 331 410 412 415 435 471 491 500	54		0069052712019
-Tutto Bene Fusilli Pasta Tomato & Mozzarella Flavour	371	11.4	72.9	3.6	7.1	2.9	3.6	1171	4		70		0880086100555
+Toaster Strudel Apple Flavour Pastries	315	3.7	48.1	11.1	16.7	1.9	4.6	296	4	150c 202 211 270 331 410 412 415 435 471 491 500	54		0069052710114	pastry:54
+Toaster Strudel Strawberry Flavour Pastries with Cream Cheese Style Filling	315	3.7	48.1	13	16.7	1.9	4.6	296	4	129 133 150c 202 211 270 331 410 412 415 435 471 491 500	54		0069052712019	pastry:54
+Tutto Bene Fusilli Pasta Tomato & Mozzarella Flavour	371	11.4	72.9	3.6	7.1	2.9	3.6	1171	4		70		0880086100555	cup:70
 Western Family Mushroom Recipe Pasta Sauce	42	1.7	10	0	5	2.5	0	250	4	330	120	1	0062639242978
 Western Family Traditional Italian Style Pasta Sauce	40	1.6	9.6	0	5.6	2.4	0	272	4	330	125	1	0062639242954
-Mr Organic Italian sun ripened tomato & fresh basil pasta sauce	41	1.7	5.6	1	5.6	1.5	0.1	189	3		350		5060178070286
+Mr Organic Italian sun ripened tomato & fresh basil pasta sauce	41	1.7	5.6	1	5.6	1.5	0.1	189	3		350		5060178070286	jar:350
 Agromonte Marinara Cherry Tomato Pasta Sauce	75	2	7.5	4.3	5.4	0	0.8	331	3		100		8032817246625
 Deluxe Tagliatelle bronze die pasta	351	13	70	1.4	3.6	3.2	0.3	0	1				4056489845492
-Pasta Tavola Plant-Based Ravioli Sweet Basil & Tomato	248	9.7	49.1	1.8	0.6	1.8	0.2	45	3	330 575	165		0628176483115
+Pasta Tavola Plant-Based Ravioli Sweet Basil & Tomato	248	9.7	49.1	1.8	0.6	1.8	0.2	45	3	330 575	165		0628176483115	piece:12.7
 Pretto's Pasta Vegan Spinach Ricotta Lasagna	88	4.8	21	1.2	1.6	0.8	0.2	268	4	160a 200	250		0067798001862
-Agramonte Sicilia Cherry tomato pasta sauce	58	1.6	6.4	2.4	6.4	1.6	0.8	232	4		125	1	8032817248629
+Agramonte Sicilia Cherry tomato pasta sauce	58	1.6	6.4	2.4	6.4	1.6	0.8	232	4		125	1	8032817248629	cup:62.5
 Chipotle Paste	93	1.6	13.7	2.6	7.1	3.7	0.5	552	4	150a 330 415			96197837
 Eridanous Greek Style Pastitsio	143	7.1	14.5	6	1.9	1.5	1.8	340			380		4056489264606
 Great Value Garlic & Herb Pasta Sauce	40	0.8	9.6	0	5.6	1.6	0	264	4	330	125	1	0681131914277
@@ -488,7 +488,7 @@ Marukome Organic Original Miso (Soy Paste)	167	13.3	20	6.7	0	0.5	1.3	4733	3				0
 Primo Thick & Zesty Tomato Basil Pasta Sauce	48	1.6	10.4	0.8	6.4	2.4	0	432	4	330		1	0055900006829
 Specially Selected Tomato and pancetta pasta sauce	77	4	6.2	3.7	5.6	1.4	1.2		3	250 252 270 301	100		4088600054452
 Tesco Finest Rigatoni pasta	403	15.7	80.3	0.8	1.6	5.2	0.3	11	1		75		5059697687204
-Wang Korea Hot Pepper Paste Fermented	233	6.7	46.7	3.3	26.7	3.3	0	2533	4	621	15		0087703022164
+Wang Korea Hot Pepper Paste Fermented	233	6.7	46.7	3.3	26.7	3.3	0	2533	4	621	15		0087703022164	tbsp:15
 Felicetti Protein pasta	353	21.2	61.2	1.8	2.4	5.9	0.2	0	1		85		8000755910335
 Heinz Animal Shaped Pasta in Tomato Sauce	83	1.8	14.3	2.3	4.5	1	0.4	374	4		398		0057000131708
 No Name pasta - Tricolor Rotini	365	12.9	77.7	1.8	3.5		0.5						0060383121921
@@ -498,20 +498,20 @@ Canadá Red Pasta Sauce	48	1.6	7.2	1.6	4	1.6	0.2	328	4	330	125	1	0628235100267
 Directions Brown Rice Pasta Spaghetti Style	375	7.1	78.6	3.6	0	3.6	0	0	1		56		0621683920159
 Robin Hood Cake & Pastry Flour	367	10	76.7	0.7	0	3.3	0	0	1	925 928			0059000015026
 Simply Orange 100% Pure Squeezed Pasteurized Orange Juice	46	0.8	10.8	0	9.6	0.3	0	0	1		240	1	0025000055423
-Hunt's Paste Made From Tomatoes Herbs & Spices	83	3.3	20	0	10	3.3	0	933	3		30	1	0058807388098
+Hunt's Paste Made From Tomatoes Herbs & Spices	83	3.3	20	0	10	3.3	0	933	3		30	1	0058807388098	tbsp:15
 La Fabbrica della Pasta di Gragnano 'e Penne "de zite" Rigate senza glutine	358	8	79	1	0.7	1	0.2	0	1				8033406261210
 Pastene Tomato Paste	67	3.3	13.3	0	10		0	67	-				0066086020066
 Mikres Pharmes Pasticcio	145	7.1	14.5	6	1.9		1.8	334	-		100		5205941079220
-Knorr Sidekicks Parmesan Pesto Pasta	353	11.8	76.5	1.5	2.9	2.9	0	676	-		34		0068400036616
+Knorr Sidekicks Parmesan Pesto Pasta	353	11.8	76.5	1.5	2.9	2.9	0	676	-		34		0068400036616	package:136
 La Molisana Pasta TRAFILATA AL BRONZO	365	14.1	72.9	1.2	3.5	2.4	0	0					0779921000658
-Legendary Foods Birthday Cake Flavored Protein Pastry	295	32.8	19.7	14.8		13.1	2.5	541	4	1200 322 330 401 414 415 422 460 500 903 955 968	61		0810035970229
+Legendary Foods Birthday Cake Flavored Protein Pastry	295	32.8	19.7	14.8		13.1	2.5	541	4	1200 322 330 401 414 415 422 460 500 903 955 968	61		0810035970229	pastry:61
 Primo Pasta - Elbow Macaroni	365	12.9	75.3	1.8	2.4		0.5	0	4	101			0055900001213
 Sainsbury's Onion & garlic pasta sauce	49	1.6	9.3	0.5	6.7	0.7	0.1	240	4	330	100		01327267
 Selection Cavatappi Pasta / Pâtes	365	11.8	74.1	1.8	2.4	2.4	0.6	0			85		0059749893145
 Tagine Paste	361	3.1	9.5	33.4	5.3		3.8	1400	3	330			5030343004354
-Tenderflake All Vegetable Shortening Flaky Pastry	476	4.8	42.9	28.6	4.8		11.9	381	4	322 500	21		0068721008576
+Tenderflake All Vegetable Shortening Flaky Pastry	476	4.8	42.9	28.6	4.8		11.9	381	4	322 500	21		0068721008576	shell:168
 Barilla Pastina	353	12.9	74.1	1.8	2.4		0.5						0076808009392
-Choix du président Profiteroles Cream-Filled Pastry Puffs	360	4	21.3	29.3	10.7		17.3	60	-		75		0060383843816
+Choix du président Profiteroles Cream-Filled Pastry Puffs	360	4	21.3	29.3	10.7		17.3	60	-		75		0060383843816	piece:12.5
 Fitballs Dried Date Paste & Hazelnut & Cacao	325	3.3	75	5	50	19.2	0	0	-		12		0828093003841
 Ginger Garlic Paste	50	2	10	0	0		0	1283	4	224 260 415			0884282100142
 Heinz Disney Princess Pasta	80	2.5	13.5	1.5	4.5		0.5	285	4				0057000133061
@@ -522,15 +522,15 @@ Pastene Balsamic Vinegar of Modena	67	0	13.3	0	13.3		0	0	4	150			0066086140160
 Valdigrano Durum wheat semolina pasta	365	11.8	75.3	1.5	3.5	2.4	0.4	0	-				8025202001350
 Biori Chickpea Pasta	353	22.4	58.8	5.9	2.4	14.1	1.2	6	1		85		0813616020580
 Great Value Primavera pasta sauce	48	2.4	8	0.8	4	1.5	0.2	312	3	330			0628915235715
-Green Giant Cheddar pasta with vegetables	80	3.2	14.4	1.6	3	1.6	0.4	264	-		500		0190569141723
+Green Giant Cheddar pasta with vegetables	80	3.2	14.4	1.6	3	1.6	0.4	264	-		500		0190569141723	package:500
 Rizopia Organic Brown Rice Pasta Fantasia	357	7.1	76.8	2.7	0	3.6	0.4	0					0833125001108
 Tinkyada Organic Brown Rice Pasta Lasagne	341	8	72.7	2.8	0	2.3	0.6	0	-		88		0621683011352
-Nr. Instant Produce Por Kiwan, Chilli Paste	67	0	13.3	0	0	0	0	533	4	160c	15		8850643002211
+Nr. Instant Produce Por Kiwan, Chilli Paste	67	0	13.3	0	0	0	0	533	4	160c	15		8850643002211	tbsp:15
 Deci Ova Trational egg pasta	381	12.7	71.4	4.8	3.2	3.2	1.6	95	-				8034135893239
 Giant Value Garlic And Herb Pasta Sauce	40	1.6	8	0.4	5.6	1.6	0	360			125	1	0774223551662
-Knorr THREE CHEESE Pasta / Pâtes	364	12.1	75.8	3	3	3	0.9	970	4	322 331 414	33		0068400034650
+Knorr THREE CHEESE Pasta / Pâtes	364	12.1	75.8	3	3	3	0.9	970	4	322 331 414	33		0068400034650	pouch:132
 President's Choice Butter puff pastry	429	7.1	39.3	26.8	1.8		17.9	205	-				0060383738471
-Selection Strawberry Cheese Puff Pastry Food Bites	344	4.7	39.1	18.8	12.5	1.6	7.8	180	4	129 160b 171 202 211 270 330 331 407 410 412 415	64		0059749971980
+Selection Strawberry Cheese Puff Pastry Food Bites	344	4.7	39.1	18.8	12.5	1.6	7.8	180	4	129 160b 171 202 211 270 330 331 407 410 412 415	64		0059749971980	bite:21.3
 Alderwood Farms Pasture raised eggs	147	12.1	0.9	10.3	0	0	3.4	121	-				0871261001026
 Aroy-D Yellow Curry Paste	134	3.8	18	4.2	9.3		0.7	5480	-				0016229906429
 Bioitalia Organic Multigrain Pasta Fusilli	341	7.1	75	2.7	0	3.6	0	0	-				0661475046049
@@ -541,10 +541,10 @@ De Cecco Pasta	353	14.1	71.8	1.8	3.5	2.4	0.4		-				0024094000302
 Great Value Roasted garlic Alfredo pasta sauce	100	1.7	6.7	6.7	1.7	0	3.3	483	-				0628915408515
 Hamlet Pretzels Puff Pastry	531	6.2	62.5	28.1	15.6	0	15.6	469	-		32		5400265043630
 Hunts Spicy Red Pepper And Chilies Thick And Rich Pasta Sauce	40	0.8	9.6	0	4.8	2.4	0	536	4	330	125	1	0058807422853
-Irresistibles Puff Pastry Twists	520	16	48	28	4	4	18	600	-		25		0059749912532
+Irresistibles Puff Pastry Twists	520	16	48	28	4	4	18	600	-		25		0059749912532	twist:8.3
 Krinos Canada Pasteurized sheep's and cow's milk	267	13.3	3.3	23.3	0	0	13.3	1300	-				0055498029859
 Labonté pastille	360	0	90	0	90			0	-				0064597004001
-Levitts Pastrami	127	16.4	3.6	5.5	0	0	1.8	745	-		55		0882756730840
+Levitts Pastrami	127	16.4	3.6	5.5	0	0	1.8	745	-		55		0882756730840	pour:3.2
 Marca Alpino Tomato Paste	112	4	23.2	0.4	15.2	3.2	0.2	200	-		30	1	8008825016833
 Pantanella Spelt pasta	348	11	66	3	3	8	0.5		-				8010570022915
 Pasta Natura Ceci Biologica	353	15.3	60	4.1	2.4	4.7	1.2	0	-				8050534144338
@@ -553,15 +553,15 @@ Pastene Huile d'olive extra vierge	800	0	0	93.3	0		13.3	0	2				0066086032458
 Pastene Ketchup	67	1.3	20	0	20	0	0	400	-				0066086020905
 Pastene Sauce tomate basilic	58	1.6	7.2	3.2	0.8		0.8	225	-				0066086090366
 Pasticceria Del Duca Panettone	387	6.7	52	16	24	4	10.7	120	-				8002331003516
-Plaisirs Gastronomiques Ham & Cheese Puff Pastry	245	6.4	22.7	14.5	2.7	0	5.5	300	-		180		0623798060027
+Plaisirs Gastronomiques Ham & Cheese Puff Pastry	245	6.4	22.7	14.5	2.7	0	5.5	300	-		180		0623798060027	puff pastry:540.5
 Primo thick and zesty roasted onion pasta sauce	40	0.8	8	0	5.6		0	456	-				0055900006751
-Rummo Organic Wheat Shells Pasta No 42	353	12.9	69.4	1.8	3.5	3.5	0.4	0	-		85		0010978305601
+Rummo Organic Wheat Shells Pasta No 42	353	12.9	69.4	1.8	3.5	3.5	0.4	0	-		85		0010978305601	package:509
 Selection Mushroom and garlic pasta sauce	48	1.6	7.2	1.2	4.8	1.6	0	336	-				0059749979368
 Tayeb Tomato Paste	81	6.2	18.8	0	12.5	6.2	0	62	-		16		0710535282467
-Thai Kitchen Yellow Curry Paste	206	5.9	17.6	11.8			1.8	2529	-		17		0737628012008
+Thai Kitchen Yellow Curry Paste	206	5.9	17.6	11.8			1.8	2529	-		17		0737628012008	tbsp:17
 Western Family Rigatoni pasta	353	10.6	71.8	1.8	3.5	3.5	0.6	0	-				0062639348571
 pastaZARA Elbows - Organic	163	5.7	34.1	0.8	1.6	1.6			-		123		0008583100247
-Dao Xiang Cun Su Style Spiced Salt Pastry	393	6.6	49.2	19.7	19.7	4.9	6.6	107	-		61		6935820234493
+Dao Xiang Cun Su Style Spiced Salt Pastry	393	6.6	49.2	19.7	19.7	4.9	6.6	107	-		61		6935820234493	unit:61
 Lancia Fettuccine Pasta	353	12.9	70.6	1.8	2.4		0.4	0	-				0059100001677
 Lancia Macaroni Pasta	310	11	63	1.5	2		0.3	0	-				0059100001943
 Pasta Soldano Spaghetti Alla Chitarra	361	11.8	71.6	1.5	3	3.4	0.2	1	-		80		8032793500193
@@ -570,13 +570,13 @@ Catelli Penne Rigate Tri-Colour Vegetable Pasta	353	12.9	72.9	1.2	1.2		0		-				0
 Catelli Tricolour Pasta / Pâtes Tricolores - Fusilli	353	12.9	72.9	1.2	1.2		0		-				0064200115384
 Great Value Pasta Rápida Sabor Pollo	465	9.3	60.5	20.9	2.3		10.5	1186	-				0628915787702
 Liviva Organic Edamame Pasta - Fettuccine	360	38	40	6	10		1		-				0628110422033
-Nature's Path Frosted Berry Strawberry Toaster Pastries	404	5.8	75	7.7	36.5	0	3.8	269	-		52		0058449188087
+Nature's Path Frosted Berry Strawberry Toaster Pastries	404	5.8	75	7.7	36.5	0	3.8	269	-		52		0058449188087	pastry:52
 Barilla Heart Shaped Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012286
 Pastene No Salt Added Diced Tomatoes	20	0.8	4	0	3.2	0.8	0	8	-		125	1	0066086011170
-Dececco Pasta Conchigliette no. 52	353	14.1	71.8	1.8	3.5	2.4	0.4	4	-		85		0024094000562
+Dececco Pasta Conchigliette no. 52	353	14.1	71.8	1.8	3.5	2.4	0.4	4	-		85		0024094000562	package:425
 Nonna Pia's Siciliana Pasta Sauce	88	0.8	8.8	6.4	6.4	3.2	0.8	208	-		125	1	0710996010005
 Pastene Tomates en des	20	0.8	4.8	0	3.2		0	200	-				0066086010364
-Antonio Amato Elicoidali Pasta	364	11.8	70.6	1.2	2.4	2.4	0.2	0	-		85		0810026810251
+Antonio Amato Elicoidali Pasta	364	11.8	70.6	1.2	2.4	2.4	0.2	0	-		85		0810026810251	cup:68
 Barilla Snowfall Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012866
 Bioitalia Organic vegetable pasta	357	10.7	71.4	1.8	3.6		0	0	-				0661475000065
 David Rocco Ricotta & Pecorino Pasta Sauce	104	2.4	9.6	5.6	4.8	2.4	2	496	-		125	1	0779921800968
@@ -586,12 +586,12 @@ Garlic and herb pasta sauce	48	0.8	10.4	0.4	4.8	2.4	0	392					0055742553451
 Great Value Butter puff pastry	395	5.3	36.8	23.7	0		13.2	303	-				0627735013862
 Heinz Marvel umtimate spider man pasta	80	2.5	13.5	1.5	4.5	1.5	0.5	285	-				0057000133177
 Heinz pure tomato paste	117	6.7	30	0	13.3	6.7			-		30	1	05737804
-Irresistible Puff Pastries Party Pack	311	7.8	22.2	21.1	1.1	1.1	11.1	456	-		90		0059749936262
-Kellogg's Pop-Tarts Toaster Pastries Pop-Tarts Toaster Pastries Pop-Tarts	406	4.2	69.8	11.5	34.4	2.1	4.2	500	-		48		0064100256590
+Irresistible Puff Pastries Party Pack	311	7.8	22.2	21.1	1.1	1.1	11.1	456	-		90		0059749936262	assorted piece:18
+Kellogg's Pop-Tarts Toaster Pastries Pop-Tarts Toaster Pastries Pop-Tarts	406	4.2	69.8	11.5	34.4	2.1	4.2	500	-		48		0064100256590	pastry:48
 Mekhala Organic Tom Yum Paste	91	2	19	1	4	2	0	2000	-		10		8885009961765
 Miel naturel non pasteurisé	300	0	85	0	80		0	0	2				0811430000047
 Mieux-être TM Marinara Pasta Sauce	56	1.6	8.8	1.2	4.8	1.6	0.2	376	-		125	1	0059749980067
-No Name Pigs In A Blanket Mini Weiner's Puff Pastry	303	9.2	21.1	21.1	1.3	1.3	7.9	763	-		76		0060383070687
+No Name Pigs In A Blanket Mini Weiner's Puff Pastry	303	9.2	21.1	21.1	1.3	1.3	7.9	763	-		76		0060383070687	piece:19
 No Name RN- Medium Shells Pasta	365	11.8	78.8	1.8	2.4	4.7	0.5		-		85		0060383081188
 Olivieri Chunky Tomato & Basil Fresh Pasta Sauce	50	1	9	1.5	6	2	0.2	260	-				0058441006327
 Pasta	124	4.4	26	0.6	1.2	1.2	0.2	1	-		250		0068062021807
@@ -602,9 +602,9 @@ Pastene Thon pâle entier	179	25	0	8.9	0		1.8	400	-				0066086094203
 Pastene Tomates Italiennes concassées	21	1.6	3.2	0	2.4		0	96	-				0066086010180
 Pastene Tomates broyées	48	1.6	9.6	0	4.8	1.6	0	40	-				0066086011156
 Pastificio Di Martino Trottole	375	14.3	73.2	1.8	0		0.2	0	-				0818928000909
-Pastificio G. Di Martino Fusilli	353	11.8	72.9	1.2	2.4	2.4	0.2	0	-		85		0818928000251
+Pastificio G. Di Martino Fusilli	353	11.8	72.9	1.2	2.4	2.4	0.2	0	-		85		0818928000251	cup:85
 Pistachio Paste The Nutlers	648	22.6	10.3	55.1	4.5		6.1	0	-				5200417300150
-Podravka Pasteurized Red Beet	40	1.1	9	0	6.4			1300	-		100		0842826000716
+Podravka Pasteurized Red Beet	40	1.1	9	0	6.4			1300	-		100		0842826000716	cup:100
 President's Choice Gluten-free macaroni pasta	310	5	69	1	0		0	0	-				0060383058869
 President's Choice Lemon garlic shrimp & scallop pasta	76	5.3	10.6	1.7	0.3	1.3	0.5	318	-				0060383217204
 President's Choice Puff Pastry Bites PC	312	8.3	33.3	16.7	9.4	2.1	8.3	344	-				0060383051242
@@ -613,7 +613,7 @@ Rotini Semolina Pasta	353	12.9	70.6	1.8	3.5	3.5	0.4	0	-				0811578039077
 Seoul Trading Doenjang (Soybean Paste)	200	20	20	0	0	0	0	3000	-		5		0761898666197
 Tomate paste	68	4.3	12	0.3	10		0.1	50	-				6130098001833
 Tomato paste	67	3.3	13.3	0.3	10		0	67	-				0067800002177
-Barilla Cellentani Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012231
+Barilla Cellentani Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012231	pack:340
 Gemeli Garofalo pasto	365	11.8	75.3	1.2					-		85		0085164120153
 Catelli Stars Pasta	353	14.1	74.1	1.8	3.5		0.4		-				0064200114691
 Catelli Tortiglioni Pasta	353	14.1	74.1	1.8	3.5		0.4		-				0064200116664
@@ -624,18 +624,18 @@ Pasta Fermentata™ Hemp Pasta	338	13.8	62.5	2.5	1.2		0.2	0	-				0779605338107
 Rizopia Organic Brown Rice Pasta Penne	200	4	43	1.5	0	2	0.2	0	-				0833125001146
 Tinkyada Organic Brown Rice Pasta Elbow	364	6.8	79.5	2.8	0	2.3	0.6		-				0621683010553
 Alfa Puff Pastry	300	5	40	15	0	0	2.5	500	-		20		5202535483005
-BestCo Crispy Pastry	270	13.9	25.2	14.8	0.9	1.7	8.3	400	-		115		0628719295489
+BestCo Crispy Pastry	270	13.9	25.2	14.8	0.9	1.7	8.3	400	-		115		0628719295489	piece:115
 Biori Tortigliani Brown Rice Pasta	353	9.4	72.9	3.5	0	3.5	0.6	2	-		85		0813616020566
-Compliments Butter Puff Pastry	429	7.1	39.3	25	0	0	12.5	196	-		28		0055742525854
-LifeSmart Fusilli Pasta	365	10.6	78.8	1.8	3.5	2.4	0.5	12	-		85		0059749986267
+Compliments Butter Puff Pastry	429	7.1	39.3	25	0	0	12.5	196	-		28		0055742525854	sheet:224
+LifeSmart Fusilli Pasta	365	10.6	78.8	1.8	3.5	2.4	0.5	12	-		85		0059749986267	package:425
 Mitchell’s Garlic Paste	71	2.8	15	0.2		0.4	0	160	-		16		0667064000935
 Our Finest Tomato Basil Pasta Sauce	72	0.8	9.6	4	6.4	3.2	0.8	440	-		125	1	0627735272023
-Pasta Romana Mezzaluna	222	12	29.6	6.5	2.8	1.4	3.2	301	-		216		0625478900012
+Pasta Romana Mezzaluna	222	12	29.6	6.5	2.8	1.4	3.2	301	-		216		0625478900012	mezzaluna:12
 President's Choice Quattro Formaggi Pasta Sauce	56	1.6	8.8	2	4	2.4	0.8	216	-		125	1	0060383095932
-Primo Thick & Zesty Tomato & Onion Pasta Sauce	64	2.4	13.6	0.4	8	2.4	0.1	440	-		125	1	0055900006836
+Primo Thick & Zesty Tomato & Onion Pasta Sauce	64	2.4	13.6	0.4	8	2.4	0.1	440	-		125	1	0055900006836	cup:250
 Sacla Italia Arrabbiata Spicy Pasta Sauce	108	1.5	5.4	9.2	3.8	1.5	1.5	400	-		130		0015229411995
-Verka Ginger Garlic Paste	100	0	20	0		0		1287	-		15		0884282099880
-Your Fresh Market Raspberry Filled Butter Pastry	324	7.4	48.5	11.8	14.7	2.9	7.4	368	-		68		0627735269627
+Verka Ginger Garlic Paste	100	0	20	0		0		1287	-		15		0884282099880	tbsp:15
+Your Fresh Market Raspberry Filled Butter Pastry	324	7.4	48.5	11.8	14.7	2.9	7.4	368	-		68		0627735269627	croissant:68
 Greek filo pastry pies	221	5	22.5	12.5	1.2	1.2	3.8	592	-				5202535461430
 Chickpea Pasta	357	23.2	60.7	3.6	1.8	10.7	0.5	0	-				0628451868552
 Garlic paste	143	7.1	28.6	0	0	0	0	714	-				0893648001238
@@ -651,138 +651,138 @@ Spaghettini with fibre white pasta	365	11.8	78.8	1.8	2.4	9.4	0.5		-				006038305
 Garofalo Pasta INTEGRALE BIO	350	13	66	2	3	8	0.4	0	1		100		8000139910845
 Marks & Spencers All butter puff pastry	412	5.7	29.8	28.9	1.4	4.8	19.4	280			100		00112321
 Tesco Tuna & Sweetcorn Pasta	149	7.2	17	5	1.6	1.4	1	120	4		300		10089156
-Aldi Cheese & bacon pasta bake	115	1.9	6.5	9					4	160a 250 270 301 327 330 414 415 450 451 508	121		4088600084268
+Aldi Cheese & bacon pasta bake	115	1.9	6.5	9					4	160a 250 270 301 327 330 414 415 450 451 508	121		4088600084268	jar:484
 Iceland Puff Pastry Block	356	5.9	37.3	20.1	0.9	1.3	9.9	358	4	202 471			5010084103332
 Ktc Minced Garlic Paste	125	3	25	3	6	2	0	600		260 330			5013635389520
 Miso Tasty Organic red miso rich soybean paste	208	10	25.3	5.6	13.6	4.1	0.9	4680	3				5060366570802
-San Remo Pulse Pasta	326	23	58	2	1	6	0.3	12	1		100		9310155009300
+San Remo Pulse Pasta	326	23	58	2	1	6	0.3	12	1		100		9310155009300	serve:100
 Tesco Creamy tomato and herb pasta bake sauce	89	1.2	7	6.1	3.9	0.7	1.5	240	4	330 415 960			5051898805821
 Tesco Harissa paste	97	1.8	10.5	4.6	7	3.2	0.5	1212	4	160c			5052320703883
-Marks & Spencer Date paste bars	379	9.1	48.8	14	42.5	10.6	1.2	12	4		35		29428526
+Marks & Spencer Date paste bars	379	9.1	48.8	14	42.5	10.6	1.2	12	4		35		29428526	bar:35
 Blue Dragon Katsu Curry Paste	171	2.6	19	8.6	14		0.7	669	3	270	100		5010338301620
 Lidl Bolognese pasta sauce	46	1.5	8	0.6	5	1.5	0.1	1	4	330	125		4056489656425
 Lidl Harissa paste	93	3.3	13.3	3.3	8	4.7		1333	4	160c	15		4056489895701
 Sainsbury's Inspired To Cook Sundried Tomato Paste	364	2.5	7.9	34.8	4.6	4.8	3.1	424	3				00632324
 Tesco Bolognese Pasta Sauce	39	1.5	6	0.7	5.4	1.7	0.1	244	3		100		5000462162617
-Haugen-Gruppen AS Red Curry Paste 50 g	264	4.2	11	23	8.8	8.3	19	1495		306	50		5010338304089
+Haugen-Gruppen AS Red Curry Paste 50 g	264	4.2	11	23	8.8	8.3	19	1495		306	50		5010338304089	pot:50
 Sainsbury's Korma curry paste	125	1.6	16.1	4.7	8.9	5.8	1.8	376	-				00278058
 Specially Selected Sun-Dried Tomato, Basil & Garlic Pasta Sauce	106	2.3	12.1	4.9	8.1	1.9	0.7		-		100		4088600573823
 Dr. Oetker Ristorante Ristorante Pizza Pasta	228	8	28	8.8	3	1.8	2.7	396	4	330	410		4001724039389
-Wang Korea Fermented Soy Bean Paste	125	10	20	2.5	5	10	0	4550	4	450 452	20		0087703023611
+Wang Korea Fermented Soy Bean Paste	125	10	20	2.5	5	10	0	4550	4	450 452	20		0087703023611	tbsp:20
 Kraft Deli Deluxe White American Pasteurized Process American Cheese with Added Calcium	368	15.8	5.3	31.6	0	0	18.4	1684	3		19		0021000602704
 Marks & Spencers Arrabbiata pasta sauce	56	1.2	7	2.5	3.7	0.5	0.4	260	3	330	170		00670319
 Marks & Spencers Chicken pasta salad	173	7	18.6	7.5	2.7	1.4	0.7	228	3		380		00187084
 Tesco Honey & Mustard Chicken Pasta	168	7.9	21.8	5.1	2.6	1.6	1.1	127	4	100 440	300		10089149
 Delallo Penne rigate no. 36, 100% whole wheat pasta	375	10.7	76.8	2.7	3.6	10.7	0	0	1		56		0072368508559
 Simple Truth Organic Mushroom pasta sauce	48	1.6	7.2	1.6	4		0	360	3				0011110084965
-Simple Truth Organic Tomato Paste	76	3	18.2	0	12.1	3		61	1	330	33		0011110845320
+Simple Truth Organic Tomato Paste	76	3	18.2	0	12.1	3		61	1	330	33		0011110845320	tbsp:16.5
 Eridanous Green olive paste	181	1.3	2.6	17.6	0.1	2.6	4.2	1574	3	270 330	100		4056489126294
 Special K Brown Sugar Cinnamon Pastry Crisps	400	3.2	80	8	28	0	4	320	4	296 322 330 331 341 401 422 450 466 471 472e 500	25		0038000167713
 Tesco Tomato & Chilli Pasta Sauce	37	1.7	5.1	0.6	4.9	2.5	0.1	197	3		100		5052320718221
 Chickapea: pasta organic spirals chickpeas & lentils pasta	357	23.2	60.7	2.7	3.6	8.9			1		56		0628451868040
-Colman's Tuna Pasta Bake	336	10	63	3.7	25	6.5	1.5	3200	4		44		8712566140923
+Colman's Tuna Pasta Bake	336	10	63	3.7	25	6.5	1.5	3200	4		44		8712566140923	packet:44
 Contadina Tomato Paste	91	3	18.2	0	12.1	6.1	0.1	61	1	330	33		0024000041061
-Great Value Organic Marinara Pasta Sauce	40	0.9	7.1	0.9	3.5	1.8	0	381	3	330	124		0078742141404
-Kellogg's Frosted strawberry toaster pastries, strawberry	385	3.9	73.1	9.6	30.8	1.9	2.9	317	4	110 129 133 150c 322 330 341 415 428 450 500	52		0038000317101
-Lean Cuisine Signature Swedish Meatballs with pasta in gravy	116	6.6	17.4	2.3	1.6	0.8	0.8	267	4	1400 150c 270 330 415	258		0013800188076
-Safeway Tomato basil pasta sauce, tomato basil	64	1.6	9.6	2	5.6	2.4	0	352	4		125		0021130494729
+Great Value Organic Marinara Pasta Sauce	40	0.9	7.1	0.9	3.5	1.8	0	381	3	330	124		0078742141404	cup:248
+Kellogg's Frosted strawberry toaster pastries, strawberry	385	3.9	73.1	9.6	30.8	1.9	2.9	317	4	110 129 133 150c 322 330 341 415 428 450 500	52		0038000317101	pastry:52
+Lean Cuisine Signature Swedish Meatballs with pasta in gravy	116	6.6	17.4	2.3	1.6	0.8	0.8	267	4	1400 150c 270 330 415	258		0013800188076	package:258
+Safeway Tomato basil pasta sauce, tomato basil	64	1.6	9.6	2	5.6	2.4	0	352	4		125		0021130494729	cup:250
 Seggiano Organic Fusilli Organic Pasta	333	12.3	70.2	0.9	5.3	3.5	0	35	1		57		0812603020596
 The Silver Palate San Marzano Blend Low Sodium Marinara Pasta Sauce	48	0.8	4.8	2.8	3.2	1.6	0.4	112	3		125		0086341608167
-Toast'em Pop-Ups Frosted Blueberry Pastries	340	3	62	8	30.8	1.9	3.8	0	4	129 133 202 330 422 428 500 541	96		0030700158107
+Toast'em Pop-Ups Frosted Blueberry Pastries	340	3	62	8	30.8	1.9	3.8	0	4	129 133 202 330 422 428 500 541	96		0030700158107	pastry:48
 Trader Joe's Spinach & Chive Linguine Pasta	375	14.3	76.8	1.8	1.8	2	0	27	3		55		00286565
 Annie's Homegrown Organic Vegan Mac Elbow Rice Pasta & Sauce	371	6.5	74.2	4	1.6	1.6	1.6	823	4	270 322	62		0013562002214
 Bionaturae Penne Rigate Rice & Lentil Pasta	368	14	73.7	2.6	1.8	3.5	0.6	5	3		57		0799210434032
 Continental Alfredo Pasta & Sauce	371	11.3	72	3	3.6	2.8	1.1	828	4	451 452 508 621	36		9300830098545
-Great Value Singles White American Pasteurized Prepared Cheese Product	286	14.3	9.5	21.4	4.8		11.9	1000	4	200 270 330 331	21		0078742228686
+Great Value Singles White American Pasteurized Prepared Cheese Product	286	14.3	9.5	21.4	4.8		11.9	1000	4	200 270 330 331	21		0078742228686	slice:21
 Organicville Marinara Pasta Sauce	41	1.6	7.3	1.2	4.1	1.6	0	358	3				0046015165402
 Private Selection Vodka Pasta Sauce	108	2.5	8.3	7.5	5.8	1.7	1.7	400	4	330	120		0011110151698
 Tesco Mushroom Pasta Sauce	39	1.6	6.2	0.5	5.8	1.7	0.1	240	4				5000462121027
 Arte & Pasta Troffie	358	12	73	1.3	3.3	2.7	0.2	4	-		100		8022903000712
 Asda Ready Rolled Shortcrust pastry	491	7.8	53	27	1.4	2.4	10	184	4	160a 202 300 330 471			5063089009659
 Colavita Tomato Basil Pasta Sauce	56	1.6	8	2	4.8	1.6	0	304	3	330	125		0039153500204
-Gia russa, select pasta sauce, hot sicilian	48	0.8	5.6	3.6	3.2	1.6	0.4	224	3		125		0026825008922
+Gia russa, select pasta sauce, hot sicilian	48	0.8	5.6	3.6	3.2	1.6	0.4	224	3		125		0026825008922	cup:250
 Hunt's Pasta Sauce Four Cheese	40	1.6	7.9	0.8	4	2.4	0	460	4	270 330 331	126		0027000500101
-Kroger Marinara Pasta Sauce	56	1.6	9.6	1.6	6.4	1.6	0	336	3	330	125		0011110134165
+Kroger Marinara Pasta Sauce	56	1.6	9.6	1.6	6.4	1.6	0	336	3	330	125		0011110134165	cup:250
 Pepperidge Farm Puff Pastry Sheets	366	4.9	31.7	24.4	2.4	2.4	12.2	341	4	100 322 471	41		0051000078742
 Simple Nature Organic Chickpea Pasta	345	21.8	60	5.5	3.6	12.7	0	0			55		4069366017448
 365 Whole Foods Market Organic Spicy Arrabbiata Pasta Sauce	40	1.7	6.8	1.3	3.4	1.7	0.2	390	3		118		0099482508463
-Amy’s soup Pasta fagioli	80	3.6	11.9	2.3	1.3	3.6	0.3	258	3		387		0042272030033
+Amy’s soup Pasta fagioli	80	3.6	11.9	2.3	1.3	3.6	0.3	258	3		387		0042272030033	can:387
 Annie's Rice Pasta & White Cheddar	365	8.2	72.9	3.5	4.7	1.2	1.8	1	4		85		0013562610068
-Bettergoods Authentic Italian Marinara Pasta Sauce	72	0.8	6.4	4.8	4	1.6	0.8	320	3		125		0194346208173
+Bettergoods Authentic Italian Marinara Pasta Sauce	72	0.8	6.4	4.8	4	1.6	0.8	320	3		125		0194346208173	cup:250
 Bionaturae Tomato Paste, Organic	71	3.6	14.3	0	10.7	3.6		0	1		28		0799210920016
 Chef Boyardee Mini Ravioli Beef Ravioli in Pasta Sauce	63	2.4	11.7	0.7	1.9	0.7	0.2	316	4	150c 330	411		0064144009664
 Chef Ramsay Chicken Marsala Pasta	148	7.4	15.5	5.7	1.7	0.7	2.7	380	4	415	297		0810067729741
 Cofler Dubai Chocolate con leche relleno con pasta de pistacho y pasta almendrica	559	9.1	51	35	42	2.1	16	36	4	141			77960474
-Garofalo Pasta	375	10.7	76.8	1.8	3.6	3.6		1	1		56		0021511453833
-Goodles Lucky Penne Protein Pasta	316	17.5	66.7	1.8	1.8	12.3	0	0	4		57		0850031990180
+Garofalo Pasta	375	10.7	76.8	1.8	3.6	3.6		1	1		56		0021511453833	cup:83.6
+Goodles Lucky Penne Protein Pasta	316	17.5	66.7	1.8	1.8	12.3	0	0	4		57		0850031990180	oz dry:28.5
 Hungry Jack Pasta	333	10	73.3	0	0	3.3	0	1630	4	100 150c 160c 627 631	30		0013300607671
 Kroger American Pasteurized Prepared Cheese Product Singles	286	14.3	9.5	23.8	0	0	9.5	1333	4	235 331			0011110094346
-La Chona Pasteurized Processed Sandwich Slices	184	0	15.8	10.5	0	0	5.3	442	4	200 270 412 415	19		0616594506936
-Legendary Foods S'MORES Flavored Protein Pastry	316	20	33.3	4.4	1.8	10.5	2.5	193	4	1200 422 968	57		0810035972476
+La Chona Pasteurized Processed Sandwich Slices	184	0	15.8	10.5	0	0	5.3	442	4	200 270 412 415	19		0616594506936	slice:19
+Legendary Foods S'MORES Flavored Protein Pastry	316	20	33.3	4.4	1.8	10.5	2.5	193	4	1200 422 968	57		0810035972476	pastry:57
 Marketside Chicken Alfredo Pasta	159	9.1	14.4	6.8	0	0	3.8	326	4	211 330 385 407	132		0194346473908
 Millville Toaster tarts pastries frosted strawberry	365	3.1	64.6	8.3	29.2	1	4.2	292	4	150a 160c 170 202 330 428 500 541			4061462576485
-Nature's Path Organic Frosted MmMaple Brown Sugar Flavored Toaster Pastries	365	3.8	69.2	7.7	35.6	1.9	3.8	231	4	331 336 341 500	104		0058449410164
-Newman's Own Organic Tomato & Basil Pasta Sauce	65	1.6	7.3	3.3	4.9	1.6	0.4	314	3	330	123		0020662003911
+Nature's Path Organic Frosted MmMaple Brown Sugar Flavored Toaster Pastries	365	3.8	69.2	7.7	35.6	1.9	3.8	231	4	331 336 341 500	104		0058449410164	pastry:52
+Newman's Own Organic Tomato & Basil Pasta Sauce	65	1.6	7.3	3.3	4.9	1.6	0.4	314	3	330	123		0020662003911	cup:246
 Pasta Mataron & cheese	357	12.9	72.9	1.4	4.3	2.9	0	786	4	102 110 330			0041347006850
 Pasta Zing Spaghetti Pasta	222	7.1	40.3	6	1	2	0	0	3		99		0850020846023
-Pillsbury Toaster Strudel pastries strawberry	306	4.5	49.1	10.9	17.3	0.9	4.1	291	4	129 133 202 319 330 410 412 415 435 450 471 500	110		0018000426980
-Priano CONCHIGLIE Bronze Cut Pasta	357	14.3	73.2	1.8	3.6	3.6		0	1		56		4061462564727
+Pillsbury Toaster Strudel pastries strawberry	306	4.5	49.1	10.9	17.3	0.9	4.1	291	4	129 133 202 319 330 410 412 415 435 450 471 500	110		0018000426980	pastry:55
+Priano CONCHIGLIE Bronze Cut Pasta	357	14.3	73.2	1.8	3.6	3.6		0	1		56		4061462564727	cup:84
 Reggano Pasta Tri Color Rotini	357	14.3	73.2	0	2			27	1		100		4061461923426
 Reggano Pastas Rotini	357	12.5	75	1.8	3.6	3.6	0	0	1		56		4099100334401
-Samyang Tangle Creamy Mushroom Pasta	380	15	68	7	3	7	2	1	4	1400 270 306 322 330 340 500 627 631	105		0192699001052
+Samyang Tangle Creamy Mushroom Pasta	380	15	68	7	3	7	2	1	4	1400 270 306 322 330 340 500 627 631	105		0192699001052	bowl:105
 Simply Cook Spicy Prawn Pasta Recipe Kit	335	3.5	32.6	20.5	17.4	2	2.1	5244	4				5014284056283
-Simply Nature Hearts of Palm Linguine Pasta	29	1.2	5.9	0	0	2.4	0	29	3	330	85		4061463219855
+Simply Nature Hearts of Palm Linguine Pasta	29	1.2	5.9	0	0	2.4	0	29	3	330	85		4061463219855	oz drained:28.3
 Sprouts Farmers Market Organic Tomato Basil Pasta Sauce	56	1.6	8	2.4	4.8		0	408	3				0646670312502
-Sweet Garden Black Sesame Paste	457	2.9	80	11.4	34.3	2.9	2.9	0	4	1420 1442	35		4710960912478
+Sweet Garden Black Sesame Paste	457	2.9	80	11.4	34.3	2.9	2.9	0	4	1420 1442	35		4710960912478	sachet:35
 Tesco Gochujang Paste	91	3.1	14.7	1.6	10	1.9	0.3	1436	3	260			5059697746482
 Tesco Tomato & Mascarpone Pasta Sauce	91	1.8	6.5	6	5.9	1.9	2.4	232	4	330 415			5052910834508
 The Gym Kitchen Meat Feast Pasta	112	8.8	12.2	2.8	3	1.1	0.5	148	4	160c 440	400		5060963017120
 Time Wise Tomato Basil Rotini Pasta	92	4	16.4	1.8	2.4	2.4	0.2	308	3		250		0056725705515
-Tomato paste by 365 Tomato paste	76	3	18.2	0	12.1	3	0	61	1	330	33		0099482414399
-Trader Joe's AUTUMNAL HARVEST Creamy PASTA SAUCE	80	0.8	9.6	4.8	6.4	1.6	2.8	400	3	330	125		00552691
-Trader Joe's Brown Rice Penne Pasta	357	7.1	76.8	1.8	0	3.6	0	0	1		56		00640589
-Trader Joe's Organic Fusilli Corti Bucati Pasta	357	12.5	71.4	0.9	1.8	3.6	0	0	1		56		00725255
-Trader Joe's Parmesan Pastry Pups	338	10.8	20.3	24.3	0	1.4	12.2	527	4		74		00992725
+Tomato paste by 365 Tomato paste	76	3	18.2	0	12.1	3	0	61	1	330	33		0099482414399	tbsp:16.5
+Trader Joe's AUTUMNAL HARVEST Creamy PASTA SAUCE	80	0.8	9.6	4.8	6.4	1.6	2.8	400	3	330	125		00552691	cup:250
+Trader Joe's Brown Rice Penne Pasta	357	7.1	76.8	1.8	0	3.6	0	0	1		56		00640589	cup:2.4
+Trader Joe's Organic Fusilli Corti Bucati Pasta	357	12.5	71.4	0.9	1.8	3.6	0	0	1		56		00725255	package:448
+Trader Joe's Parmesan Pastry Pups	338	10.8	20.3	24.3	0	1.4	12.2	527	4		74		00992725	pup:24.7
 Trader Joe's Traditional Tunisian Harissa Hot Chili Pepper Paste with Herbs &	143	0	14.3	7.1	0	0	0	714	3		7		00558419
-Amore Tomato Paste	100	3.3	16.7	1.7	16.7	1.2	0.1	17	1		30		0072248213238
-Annie's Organic Star Pasta & Chicken Soup	37	2.1	3.7	1.2	0.4	0.4	0.4	278	4	392	396		0013562100996
-Bake Shop Croissant pastry	400	6	46	20	8	2	10	300	4	322 471	50		4099100042535
-Bird's Eye Veggie Pasta Rotini Alfredo	107	7	17.6	3.5	1.1	1.4	1.1	296	3		284		0014500017505
-Birds Eye Protein Veggie Pasta Rotini Marinara	116	7	18.7	1.2	1.8	1.8	0.2	232	4		284		0014500017451
-Cedar Pastries Baklava	476	7.1	59.5	23.8	31	2.4	7.1	262	3		42		0854282008373
+Amore Tomato Paste	100	3.3	16.7	1.7	16.7	1.2	0.1	17	1		30		0072248213238	tbsp:15
+Annie's Organic Star Pasta & Chicken Soup	37	2.1	3.7	1.2	0.4	0.4	0.4	278	4	392	396		0013562100996	can:396
+Bake Shop Croissant pastry	400	6	46	20	8	2	10	300	4	322 471	50		4099100042535	croissant:50
+Bird's Eye Veggie Pasta Rotini Alfredo	107	7	17.6	3.5	1.1	1.4	1.1	296	3		284		0014500017505	container:284
+Birds Eye Protein Veggie Pasta Rotini Marinara	116	7	18.7	1.2	1.8	1.8	0.2	232	4		284		0014500017451	package:284
+Cedar Pastries Baklava	476	7.1	59.5	23.8	31	2.4	7.1	262	3		42		0854282008373	piece:21
 De Cecco Pesto Alla Genovese Pasta Sauce	520	8	4	48	4	4	8	1320	3	270	25		0024094008131
 Gerber Graduates lil meals pasta stars with chicken and vegetables	71	2.9	10	2.1	1.8		0.6	182	4				0015000005344
-Gourmet Garden Garlic stir-in paste, garlic	167	0	33.3	8.3	16.7	16.7		2333	4	325 330 415 422	6		0875208000646
-Iberia Guava Paste	338	0	80	2	70	4	0	25	4	330	40		0075669175024
+Gourmet Garden Garlic stir-in paste, garlic	167	0	33.3	8.3	16.7	16.7		2333	4	325 330 415 422	6		0875208000646	tsp:6
+Iberia Guava Paste	338	0	80	2	70	4	0	25	4	330	40		0075669175024	slice:40
 Jovial Organic Brown Rice Pasta Gluten Free Spaghetti	368	8.8	77.2	3.5	0	3.5	0	0	1		57		0815421011203
 Knorr CHEDDAR BROCCOLI Spiral Pasta with Broccoli in a Cheesy Cheddar Sauce	367	11.7	76.7	1.7	3.3	3.3	0	833	4	270 327 627 631	60		0041000022869
-Kroger Ditalini Enriched Macaroni Product Pasta	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0011110116932
+Kroger Ditalini Enriched Macaroni Product Pasta	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0011110116932	cup:112
 La Pasta Spinach & cheese ravioli	229	12.4	33.3	5.7	1	5.7	2.9	486	3		105		0079706021053
-New World Pasta Veggie Tricolor Penne Rigate	357	14.3	71.4	1.8	5.4	3.6	0	36	1		56		0071300800683
-Newman's Own Alfredo pasta sauce	98	1.6	4.9	7.4	1.6	0	3.3	623	4	270 330 412 414	61		0020662004635
+New World Pasta Veggie Tricolor Penne Rigate	357	14.3	71.4	1.8	5.4	3.6	0	36	1		56		0071300800683	cup:74.7
+Newman's Own Alfredo pasta sauce	98	1.6	4.9	7.4	1.6	0	3.3	623	4	270 330 412 414	61		0020662004635	cup:244
 Newman's Own Organics Marinara Pasta Sauce	65	1.6	8.1	3.3	4.9	1.6	0.3	301	3	330	123		0020662003904
 Organic Marinara Pasta Sauce	48	1.6	7.2	1.2	4	1.6	0.4	392	4	460	125		0036800389632
 Rana Roast Chicken Pasta	207	11	21	7.8	3.7	5.2	3.5	520			125		8001665732109
-Reggano Roasted Garlic Pasta Sauce	56	1.6	10.4	1.2	6.4	2.4	0	336	4	330	125		4099100271898
+Reggano Roasted Garlic Pasta Sauce	56	1.6	10.4	1.2	6.4	2.4	0	336	4	330	125		4099100271898	cup:250
 Simple Truth Red Lentil Spaghetti Pasta	339	26.8	64.3	1.8	1.8	12.5	0	0	1		56		0011110145505
 StoneRidge Ranch Pastrami Shaved Deli Style	259	25	2.4	12	1.2		5.3	835	4	250 316	100		0828404781000
-Stouffer's Cheesy Chicken and Broccoli Pasta Bake	136	8.1	11.9	6.4	1.7	0.8	3	360	4	270 407 471	236		0013800190741
-Topsco Associates Cultured Pasteurized Sour Milk	59	10	4.1	0	0	0	0	29			170		0036800450240
-Trader Joe's Italian Linguine Authentic Italian Pasta	353	12.3	72.3	0.9	0	3.5	0	0	1		57		00479097
-Trader Joe's Organic Black Pepper Barilotti Pasta Bronze Cut	350	13.3	68.3	1.7	3.3	5	0	233	1		60		00804363
+Stouffer's Cheesy Chicken and Broccoli Pasta Bake	136	8.1	11.9	6.4	1.7	0.8	3	360	4	270 407 471	236		0013800190741	cup:236
+Topsco Associates Cultured Pasteurized Sour Milk	59	10	4.1	0	0	0	0	29			170		0036800450240	cup:255
+Trader Joe's Italian Linguine Authentic Italian Pasta	353	12.3	72.3	0.9	0	3.5	0	0	1		57		00479097	package:453.6
+Trader Joe's Organic Black Pepper Barilotti Pasta Bronze Cut	350	13.3	68.3	1.7	3.3	5	0	233	1		60		00804363	cup:80
 Asda Chicken And Pasta Salad	107	6.4	11	3.5	2.7	2.3	0.3	4	4	330 412 415	100		5063089402641
-Birds Eye Zucchini Lentil Pasta	141	7	16.5	5.3	1.8	1.1	1.8	342	3		284		0014500017444
-Byblos Lebni Pasteurized Kefir Cheese	233	3.3	6.7	20	6.7		13.3	83	3		30		0094379002000
-Contadina Tomato Paste Product With Italian Herbs	106	3	18.2	1.5	9.1	6.1	0	909	4	330	33		0024000044567
+Birds Eye Zucchini Lentil Pasta	141	7	16.5	5.3	1.8	1.1	1.8	342	3		284		0014500017444	container:284
+Byblos Lebni Pasteurized Kefir Cheese	233	3.3	6.7	20	6.7		13.3	83	3		30		0094379002000	tbsp:15
+Contadina Tomato Paste Product With Italian Herbs	106	3	18.2	1.5	9.1	6.1	0	909	4	330	33		0024000044567	tbsp:16.5
 Crystal farms, american pasteurized process cheese product	263	15.8	5.3	18.4	5.3		13.2	1421	4	200 331	19		0075925300061
-Del monte, pasta sauce, traditional	48	1.6	9.6	0.8	7.2	1.6	0	472	4	330	125		0024000523635
-Fork In The Road Honest Dogs With Pasture-Raised Beef	250	13.2	5.9	19.1	2.9	0	7.4	765	4		68		0850388002291
-Goya Discos Dough For Turnover Pastries	300	10	50	8.8	0	2.5	3.8	338	3		40		0041331090605
+Del monte, pasta sauce, traditional	48	1.6	9.6	0.8	7.2	1.6	0	472	4	330	125		0024000523635	cup:250
+Fork In The Road Honest Dogs With Pasture-Raised Beef	250	13.2	5.9	19.1	2.9	0	7.4	765	4		68		0850388002291	link:68
+Goya Discos Dough For Turnover Pastries	300	10	50	8.8	0	2.5	3.8	338	3		40		0041331090605	disc:40
 Hillshire Farm Pastrami	125	15.9	1.8	5.3	0	0	2.6	1058	4	250 281 316	57		0044500984705
 Katz Chocolate Chip TOASTER PASTRIES	368	3.5	64.9	12.3	28.1	1.8	6.1	263	4	341 415 422 450 460 500	57		0850048474130
 Kitchens of India Paste for butter chicken curry	240	8	20	12	12	8	0	1920	4	160c	25		0841905020218
-Sonoma Gourmet Organic Pasta Sauce Vodka & Cream	64	0.8	4	4.8	3.2	0.8	2	256	3		125		0733636330103
-Toast'em, pop-ups, toaster pastries, frosted strawberry	365	9.4	64.6	8.3	29.2	1	4.2	292	4	129 133 202 296 330 422 428 500 541	96		0030700158008
+Sonoma Gourmet Organic Pasta Sauce Vodka & Cream	64	0.8	4	4.8	3.2	0.8	2	256	3		125		0733636330103	cup:250
+Toast'em, pop-ups, toaster pastries, frosted strawberry	365	9.4	64.6	8.3	29.2	1	4.2	292	4	129 133 202 296 330 422 428 500 541	96		0030700158008	pastry:48
 Unilever Rice & Pasta Blend In A Creamy Chicken Flavored Sauce With Other	375	9.4	79.7	1.6	3.1	3.1		828	4	410 627 631	64		0041000022623
 Agromonte Pasta sauce	130	0.9	7.8	10.4	1.7	1.7	1.8	478	3		125	1	8032817246687
 Classico Creamy Ricotta Pasta Sauce	48	1.6	7.2	1.6	4	1.6	1.2	368	3	330	125		0041129000588
@@ -791,90 +791,90 @@ Essential Everyday Traditional Pasta Sauce	65	1.6	10.5	1.6	6.5	2.4	0	411	3	330	1
 Food Club Toaster Pastries	385	3.9	71.2	9.6	30.8	1.9	3.9	346	4	422	52		0036800810174
 Franz Josef Olivy zelené s ančovičkovou pastou	155	1.3	0	16					-				8594012795990
 Goya Guava Paste	321	0	78.6	0	28.6	3.6	0	71	4	129 211 330 440	28		0041331030700
-Karen’s Bakery Danish Puff Pastry Lemon Flavor	556	3.7	55.6	37	29.6	0	16.7	241	4	1101	27		0078985600522
-Kroger Protein Penne Rigate Grain & Legume Pasta	357	19.6	67.9	1.8	1.8	5.4	0	80			56		0011110149473
-Mutti Pasta Sauce with Garlic	52	1.8	7.6	1.8	4.7	1.3	1	271	4		100		8005110005695
-Stouffer's Family size vegetable lasagna freshly made pasta layered between	117	5.2	15.2	3.9	2.6	0.9	1.5	322	4		230		0013800555106
+Karen’s Bakery Danish Puff Pastry Lemon Flavor	556	3.7	55.6	37	29.6	0	16.7	241	4	1101	27		0078985600522	wafer:13.5
+Kroger Protein Penne Rigate Grain & Legume Pasta	357	19.6	67.9	1.8	1.8	5.4	0	80			56		0011110149473	cup:74.7
+Mutti Pasta Sauce with Garlic	52	1.8	7.6	1.8	4.7	1.3	1	271	4		100		8005110005695	serve:100
+Stouffer's Family size vegetable lasagna freshly made pasta layered between	117	5.2	15.2	3.9	2.6	0.9	1.5	322	4		230		0013800555106	cup:230
 Thai Agri Public Red Curry Paste	100	6.7	13.3	3.3	6.7	6.7	0	4600	3		15		0016229906399
 Birchwood Pastrami	116	22.3	1.4	2.3	1.4	0	0.9	704	-				10032388
-Chef Hak's Turkey Bolognese Pasta	129	9.1	13.8	4.4	1.8	1.5	1.2	218		330	340		0810047633198
+Chef Hak's Turkey Bolognese Pasta	129	9.1	13.8	4.4	1.8	1.5	1.2	218		330	340		0810047633198	bowl:340
 ChiaTe Pineapple Pastry	450	3.8	64	19.1	34.4	3.3	11.1	184					4710273490014
 Classico Four Cheese Alfredo Pasta Sauce	75	1.7	5	5	1.7	0	3.3	583	4	270 414	60		0041129000564
 Florida's Natural With Pulp 100% Premium Orange Juice From Concentrate Pasteurized	46	0.8	10.8	0	9.2		0	0					0016300168272
-Great Value Frosted Chocolate Fudge Toaster Pastries	385	4.2	68.8	9.4	39.6	1	4.7	396	4	202 420 428 500 541	96		0194346050871
+Great Value Frosted Chocolate Fudge Toaster Pastries	385	4.2	68.8	9.4	39.6	1	4.7	396	4	202 420 428 500 541	96		0194346050871	pastry:48
 Great Value Marinara Pasta Sauce	57	2	9	2	5	2	0	480	3	330	123		0078742346342
-H-E-B Veggie Pasta	357	12.5	75	1.8	5.4	3.6	0	9			56		0041220891603
+H-E-B Veggie Pasta	357	12.5	75	1.8	5.4	3.6	0	9			56		0041220891603	package:311.1
 Lidl Taste Of Thai Massaman Curry Paste	212	2	20.6	12.8	11	3	0.8	3068	4	160c 260	50		4056489896050
-Organic pasta sauce	38	1.7	5.8	1.2	2.5	0.8	0	367	3		120		0079893404769
+Organic pasta sauce	38	1.7	5.8	1.2	2.5	0.8	0	367	3		120		0079893404769	cup:240
 Pastazara Fusilli	366	12.5	75	1.8	3.6	3.6	0	0	1				0008583100230
-Pillsbury Cinnamon Roll Toaster Strudel Pastries 12 Count	309	4.5	49.1	10.9	17.3	0.9	4.1	291	4	1200 129 202 211 319 330 410 412 415 422 435 471 500 514 541 955	110		0018000427925
+Pillsbury Cinnamon Roll Toaster Strudel Pastries 12 Count	309	4.5	49.1	10.9	17.3	0.9	4.1	291	4	1200 129 202 211 319 330 410 412 415 422 435 471 500 514 541 955	110		0018000427925	pastry:55
 Primal Kitchen Vegan Alfredo Pasta Sauce	115	3.3	8.2	9.8	0	0	1.6	590	3	330			0850004639054
-Publix Puff pastry sheets	390	7.3	31.7	26.8	0	2.4	17.1	280	3		41		0041415023444
+Publix Puff pastry sheets	390	7.3	31.7	26.8	0	2.4	17.1	280	3		41		0041415023444	sheet:25.6
 Ragu Cheesy classic alfredo pasta sauce	148	1.6	3.3	13.1	1.6	0	4.1	541	4	415	61		0036200430736
 Signature Select Alfredo Pasta Sauce	113	1.6	6.5	8.1	3.2	0	2.4	613	4	415			0021130176168
-Signature Select Garlic Basil Classic Italian Style Pasta Sauce	72	1.6	8.8	3.6	4	1.6	0	328	3	330	125		0021130493418
-Specially Selected Rigatoni Pasta di Gragnano P.G.I	187	7.2	36.9	0.7	1.7	1.8	0.1	0	1		150		4061464626164
+Signature Select Garlic Basil Classic Italian Style Pasta Sauce	72	1.6	8.8	3.6	4	1.6	0	328	3	330	125		0021130493418	cup:250
+Specially Selected Rigatoni Pasta di Gragnano P.G.I	187	7.2	36.9	0.7	1.7	1.8	0.1	0	1		150		4061464626164	cooked:150
 Waitrose Free range egg pasta ricotta cheese and spinach filling	160	7.3	26.6	2.2	0.7	2	1.2	189	3		150		5000169634868
 Whole Foods Market Farm Shapes Gluten Free Pasta	357	8.9	75	1.8	0	3.6	0	9	1		56		0099482493370
 Zenne Rotini pasta	357	21.4	64.3	2.7	1.8	12.5	0	0	-		56		0850006283712
-Annie's Pasta & Cheddar	373	16.4	65.7	4.5	4.5	4.5	2.2	343	4		67		0013562143870
+Annie's Pasta & Cheddar	373	16.4	65.7	4.5	4.5	4.5	2.2	343	4		67		0013562143870	oz dry mix:29.1
 Asia Green Garden Pasta so frita estilo asiático	206	5	29.9	7	3.1		1.4	560	-		100		24022477
-Bettergoods Basil and Roasted Garlic Pasta Sauce	36	1.6	6.4	0.4	4.8	1.6	0	360	3		125		0194346208180
+Bettergoods Basil and Roasted Garlic Pasta Sauce	36	1.6	6.4	0.4	4.8	1.6	0	360	3		125		0194346208180	cup:250
 Bettergoods Creamy Vodka Pasta Sauce	100	2.5	6.7	6.7	5	1.7	4.2	383	4	1105 270	120		0194346415854
-Bimbo Vanilla flavored fine pastry	383	8.3	53.3	15	16.7	1.7	8.3	250	4	202 282 322 330 341 412 466 471 472e 476 481	60		0074323082241
+Bimbo Vanilla flavored fine pastry	383	8.3	53.3	15	16.7	1.7	8.3	250	4	202 282 322 330 341 412 466 471 472e 476 481	60		0074323082241	piece:60
 Bionaturae 100% Organic Tagliatelle Traditional Egg Pasta	164	5.5	31.2	1.6	0.8	1.6	0.4	16	1		128		0799210825014
 Bowl & Basket Tomato Basil pasta sauce	56	1.6	10.4	0.8	6.4	2.4	0	360		330	125		0041190069484
-Full Circle Roasted garlic pasta sauce	53	1.8	8.8	1.3	4.4	1.8	0	257	3		113		0036800389663
-Great Value Pasta Rings & Meatballs in Tomato Sauce	92	4	11.3	3.3	3.3	1.2	1.2	252	4	150c 160c 330 331 341 415	425		0605388187925
-Green Pea And Quinoa Rating Pasta	345	21.8	58.2	1.8	1.8	7.3	0	0	1		55		0688267529818
+Full Circle Roasted garlic pasta sauce	53	1.8	8.8	1.3	4.4	1.8	0	257	3		113		0036800389663	cup:226
+Great Value Pasta Rings & Meatballs in Tomato Sauce	92	4	11.3	3.3	3.3	1.2	1.2	252	4	150c 160c 330 331 341 415	425		0605388187925	can:425
+Green Pea And Quinoa Rating Pasta	345	21.8	58.2	1.8	1.8	7.3	0	0	1		55		0688267529818	cup:73.3
 Lean Cuisine Shrimp Alfredo with pasta and broccoli in garlic alfredo sauce	100	5.7	13.6	2.5	1.1	1.1	0.7	243	4	270 330 339 451 452	280		0013800834423
-Millville Pastry Crisps Chocolatey Bliss	400	4	76	8	32	0	2	240	4	223 322 330 422 460 466 500 503	25		4061464210981
+Millville Pastry Crisps Chocolatey Bliss	400	4	76	8	32	0	2	240	4	223 322 330 422 460 466 500 503	25		4061464210981	crisp:12.5
 Mutti Organic Tomato Paste	94	3.1	18.8	0	12.5	6.2	0	281	1				0854693000805
 New World Pasta San Giorgio Spaghetti	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0033400601089
 Organico Bello Delicate Recipe Pasta Sauce	40	1.8	5.3	1.3	3.5	1.8	0	115					0677294998094
 Pasta Roni BUTTER & GARLIC flavor Angel hair pasta	446	14.3	69.6	14.3	5.4	1.8	7.1	1	4	102 110 621 627 631	56		0015300441323
-Pasta sce formaggio	80	2.4	8.8	4	4.8	1.6	1.6	352	4		125		0728119198714
-Pillsbury Cream Cheese and Strawberry Toaster Strudel Pastries 6 Count	318	4.5	48.2	11.8	16.4	0.9	4.5	291	4	129 133 202 211 270 319 330 331 410 412 414 415 435 450 466 471 500	110		0018000426973
-Pillsbury Sausage Toaster Scrambles Pastries 4 Count	333	6.9	33.3	20.6	2	1	8.8	500	4	102 110 160a 171 202 319 330 410 412 415 422 435 452 471 627 631	102		0018000447633
-Pop-Tarts Frosted Chocolate Chip Toaster Pastries	396	7.8	72.6	6.3	35.1	4.6	2.1	5	4	102 110 129 132 150c 322 415 428 472e 481 500 541	96		0038000221675
+Pasta sce formaggio	80	2.4	8.8	4	4.8	1.6	1.6	352	4		125		0728119198714	cup:250
+Pillsbury Cream Cheese and Strawberry Toaster Strudel Pastries 6 Count	318	4.5	48.2	11.8	16.4	0.9	4.5	291	4	129 133 202 211 270 319 330 331 410 412 414 415 435 450 466 471 500	110		0018000426973	pastry:55
+Pillsbury Sausage Toaster Scrambles Pastries 4 Count	333	6.9	33.3	20.6	2	1	8.8	500	4	102 110 160a 171 202 319 330 410 412 415 422 435 452 471 627 631	102		0018000447633	pastry:51
+Pop-Tarts Frosted Chocolate Chip Toaster Pastries	396	7.8	72.6	6.3	35.1	4.6	2.1	5	4	102 110 129 132 150c 322 415 428 472e 481 500 541	96		0038000221675	pastry:48
 Signature Select Four cheese Alfredo pasta sauce	97	1.6	6.5	7.3	3.2	0	2.4	613	4	330 415	62		0021130176182
-Sonoma Gourmet Kale pesto with white cheddar pasta sauce	210	3.2	8.1	19.4	3.2	0	6.5	468	4	330 415	62		0733636330059
+Sonoma Gourmet Kale pesto with white cheddar pasta sauce	210	3.2	8.1	19.4	3.2	0	6.5	468	4	330 415	62		0733636330059	cup:248
 Sun Hee Pate de soja (Soybean Paste)	157	11	18	4.5	5		0	4480	-		100		0001003246017
-The Silver Palate San Marzano Blend Marinara Pasta Sauce	40	0.8	4.8	2.8	2.4	0.8	0	288	3		125		0086341604169
-Trader Joe's Pastrami Style Smoked Atlantic Salmon	211	21.1	0	14	0	0	3.5	1053	-		57		00538480
-Trader Joe's Spicy Alfredo Fusilloni Pasta	185	5.7	22	8.8	1.8	1.3	5.7	247	-		227		00824620
+The Silver Palate San Marzano Blend Marinara Pasta Sauce	40	0.8	4.8	2.8	2.4	0.8	0	288	3		125		0086341604169	cup:250
+Trader Joe's Pastrami Style Smoked Atlantic Salmon	211	21.1	0	14	0	0	3.5	1053	-		57		00538480	slice:19
+Trader Joe's Spicy Alfredo Fusilloni Pasta	185	5.7	22	8.8	1.8	1.3	5.7	247	-		227		00824620	package:454
 White Oak Pastures Grassfed Ground Beef	161	17.5	0	8.8	0	0	3.6	60			112		0882691000015
 Aldi Thai Red Curry Paste	173	1.8	9.7	13.8	5.1		1		4	330 415			4061462488528
-Botticelli Caramelized Onion Premium Pasta Sauce	72	1.7	6.7	4.2	5.8	1.7	0.8	502			120		0810095661129
+Botticelli Caramelized Onion Premium Pasta Sauce	72	1.7	6.7	4.2	5.8	1.7	0.8	502			120		0810095661129	cup:80
 Cabot Horseradish Pasteurized Process Cheddar Cheese	388	24.7	3.5	28.2	0	0	21.2	811	3	331	28		0078354717004
 Chef Select Meat Feast Pasta	161	9.9	9.6	8.7	0.5	2.3	4	1	-		528		4335619273658
 Costco Peaches and Cream Pastry (1)	364	6.4	46.4	17.3	21.8	0.9	10	345	4	202 223 330 407 415 440	110		20272111
-Dean Ultra-Pasteurized Half & Half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0041900079499
-Dean's Country Fresh Lehigh valley dairy pure half & half ultra-pasturized	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0041900079123
-Hanamaruki Soybean Paste Red Type	200	10	25	5	15	5	0	4700	3	1510	20		0688665000025
+Dean Ultra-Pasteurized Half & Half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0041900079499	tbsp:15
+Dean's Country Fresh Lehigh valley dairy pure half & half ultra-pasturized	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0041900079123	tbsp:15
+Hanamaruki Soybean Paste Red Type	200	10	25	5	15	5	0	4700	3	1510	20		0688665000025	tbsp:15
 Hood Half & Half Ultra Pasteurized	133	11.1	3.3	10	3.3	0	6.7	83	1		30	1	0044100103674
-Johanna Dairies Dairy farms ultra-pasteurized half & half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0070600000373
-La Moderna Pasta Semilla De Melon	371	11.3	77.4	1.6	3.2	3.2	0	0	1		62		0029243000066
+Johanna Dairies Dairy farms ultra-pasteurized half & half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0070600000373	tbsp:15
+La Moderna Pasta Semilla De Melon	371	11.3	77.4	1.6	3.2	3.2	0	0	1		62		0029243000066	cup:186.2
 Muir Glen Organic Garden Vegetable Pasta Sauce	56	1.6	6.4	2.8	3.2	1.6	0	240	3	330	125		0725342289868
-Reggano Angel Hair Pasta	357	12.5	73.2	1.8	1.8	7.1	0	0	1		56		4099100346626
+Reggano Angel Hair Pasta	357	12.5	73.2	1.8	1.8	7.1	0	0	1		56		4099100346626	package:888.9
 Simple Truth Organic Zoo Animal Shaped Pasta	357	10.7	73.2	0.9	3.6	3.6			1		56		0011110126610
-Vital Farms True Blues Pasture-Raised Medium Blue Eggs	136	13.6	0	9.1	0	0	3.4	136	1		44		0851387007119
+Vital Farms True Blues Pasture-Raised Medium Blue Eggs	136	13.6	0	9.1	0	0	3.4	136	1		44		0851387007119	egg:44
 365 Everyday Value Premium italian pasta fettuccine, macaroni product	357	10.7	76.8	1.8	3.6	3.6			1		56		0099482431112
 365 Penne Pasta	357	10.7	76.8	1.8	3.6	3.6			1		56		0099482431754
 Artuso Pastry Mini Classic Italian Cannoli	344	9.4	37.5	15.6	28.1	0	9.4	62	4	171 322	32		0652703005501
-Diane's Garden Tomato Paste	91	3	18.2	0	12.1	6.1	0	45	1	330	33		0051933048409
+Diane's Garden Tomato Paste	91	3	18.2	0	12.1	6.1	0	45	1	330	33		0051933048409	tbsp:16.5
 Eden, selected 100% whole buckwheat pasta	175	6.1	34.2	1.3		1.8		9	1		114		0024182201550
 Francesco Rinaldi Tomato garlic & onion pasta sauce	217	1	13.3	18.7	11	1.7	3	733	3	330	30		0077644900409
-Glencourt Tomato basil organic pasta sauce	48	1.6	8	1.2	4	2.4	0	360	3		125		0079893404615
+Glencourt Tomato basil organic pasta sauce	48	1.6	8	1.2	4	2.4	0	360	3		125		0079893404615	cup:250
 Muir Glen Italian Herb Organic Pasta Sauce	64	1.6	6.4	3.6	3.2	1.6	0.4	224	3	330	125		0725342282661
-Paesana Marinara Pasta Sauce	48	0.8	3.2	3.6	2.4	0.8	0.4	100	3		125		0076050170345
+Paesana Marinara Pasta Sauce	48	0.8	3.2	3.6	2.4	0.8	0.4	100	3		125		0076050170345	cup:250
 Pastani makaron Penne	375	13	74	2.1	2.8	4	0.8	0	-		100		5905279893269
-Rana Meal Solutions Rana, Spinaci E Ricotta Ravioli Pasta	266	11	34.9	9.2	2.8	2.8	3.7	440	4	330	109		0877448001568
-Regional Pasta Organic Maccheroni Pasta	357	12.5	73.2	1.8	1.8	3.6	0	54	1		56		0659920005321
+Rana Meal Solutions Rana, Spinaci E Ricotta Ravioli Pasta	266	11	34.9	9.2	2.8	2.8	3.7	440	4	330	109		0877448001568	cup:109
+Regional Pasta Organic Maccheroni Pasta	357	12.5	73.2	1.8	1.8	3.6	0	54	1		56		0659920005321	cup:74.7
 Stouffer’s Five cheese lasagna freshly made pasta layered between a blend of	114	5.9	14.8	3.4	4.2	1.3	1.5	257	4	330 407 415	237		0013800030535
-The Silver Palate Tomato basil san marzano blend whole tomato pasta sauce	56	2.4	5.6	2.8	4	1.6	0.4	336	3		125		0086341606163
-Whole Foods Marinara premium pasta sauce, marinara	64	1.6	5.6	4	2.4	1.6	0.8	304	3	330	125		0099482479442
-Whole foods market, organic farfalle bronze cut pasta, macaroni	357	10.7	75	1.8	3.6	3.6	0	0	1		56		0099482431778
+The Silver Palate Tomato basil san marzano blend whole tomato pasta sauce	56	2.4	5.6	2.8	4	1.6	0.4	336	3		125		0086341606163	cup:250
+Whole Foods Marinara premium pasta sauce, marinara	64	1.6	5.6	4	2.4	1.6	0.8	304	3	330	125		0099482479442	cup:250
+Whole foods market, organic farfalle bronze cut pasta, macaroni	357	10.7	75	1.8	3.6	3.6	0	0	1		56		0099482431778	cup:56
 Aldi Marinara pasta sause	48	1.6	8	1.2	4		0	392		330			4099100065626
 Garofalo tri color organic pasta	375	10.7	76.8	1.8	3.6	3.6	0	0	1				0021511356820
 Penne rigate pasts	357	12.5	75	1.8	3.6	3.6	0	0					0041415099234
@@ -884,45 +884,45 @@ Hipp Organic Star Pasta	367	11.7	75.1	1.3	3.5	3.9	0.4	20	-				9062300139171
 Kroger American Pasteurized Prepared Cheese Product	316	15.8	10.5	23.7	5.3	0	15.8	1316	4	160b 160c 200	19		0011110094353
 Maesri Green curry paste	62	0	12.5	0	6.2		0	2875	-				8850539610438
 Muir Glen Spicy Arrabbiata Pasta Sauce	48	1.6	7.2	1.6	3.2	1.6		224	-		125		0725342132157
-Nature's Promise Parmesan Pasta Sauce	56	1.6	9.6	1.2	6.4	1.6	0	304	-		125		0688267567063
+Nature's Promise Parmesan Pasta Sauce	56	1.6	9.6	1.2	6.4	1.6	0	304	-		125		0688267567063	cup:250
 Pasteurized process smoke cheese	357	21.4	3.6	28.6	3.6	0	17.9	1357	-		28		0711565012864
-Ragu Kettle Cooked Italian Herbs Pasta Sauce	81	1.6	8.1	4.9	4.9	1.6	0.8	398			123		0036200432044
-Reggano Dill Pickle Pasta Salad	350	10	70	1.2	2.5	2.5	0	1775	-		40		4061462589898
-Stouffer's Macaroni & cheese freshly made pasta in a real cheddar sauce with	124	5.6	13.5	5.3	1.5	0.9	2.6	315	4	160b	340		0013800447920
+Ragu Kettle Cooked Italian Herbs Pasta Sauce	81	1.6	8.1	4.9	4.9	1.6	0.8	398			123		0036200432044	cup:246
+Reggano Dill Pickle Pasta Salad	350	10	70	1.2	2.5	2.5	0	1775	-		40		4061462589898	cup:80
+Stouffer's Macaroni & cheese freshly made pasta in a real cheddar sauce with	124	5.6	13.5	5.3	1.5	0.9	2.6	315	4	160b	340		0013800447920	package:340
 Talatta Anchovy paste imp	167	26.7	0	6.7	0		2.7	5733	-				0878266000511
 Trader Joe's Almond Danish pastry	440	10	46	24	18	4	10	270	-		56		00988049
 Annie's Homegrown Gluten Free Rice Pasta & Cheddar Micro Cup	386	8.8	70.2	7	3.5	1.8	5.3	684	4	322	57		0013562610518
-Annie's Marvel Spidey Pasta & Cheddar	377	13.2	67.9	6.6	5.7	3.8	2.8	679	4	322 340	53		0013562133710
-Kroger Parmesan And Romano Pasta Sauce	72	2.4	10.4	2.4	5.6	1.6	0.8	360		330	125		0011110134172
+Annie's Marvel Spidey Pasta & Cheddar	377	13.2	67.9	6.6	5.7	3.8	2.8	679	4	322 340	53		0013562133710	package:53
+Kroger Parmesan And Romano Pasta Sauce	72	2.4	10.4	2.4	5.6	1.6	0.8	360		330	125		0011110134172	cup:250
 Pasta roni herb and butter rigatoni mix	339	12.5	67.2	3.6	3.5	3.6	1.8	1197	4	160b 322 412 415 621	56		0015300440364
-Trader Joe's Lemon Basil Pasta Salad	157	5	18.6	6.4	2.1	2.1	1.4	171	4	150a 330 415 460	140		00613019
-Creamy parmesan romano pasta sauce	96	2.4	6.4	6.4	2.4	1.6	2.8	352	4	330	125		0753469010164
-Ghetto Gastro Strawberry Toaster Pastries	385	3.9	69.2	11.5	28.8	1.9	9.6	212	4	330 336 422 440 500	52		0850029741794
-Good & Gather Tomato Paste	91	3	18.2	0	12.1	6.1		61		330	33		0085239110706
-Kids cuts dinosaur pasta	268	8.9	53.6	0	1.8	3.6	0	0	1		56		0029737022147
+Trader Joe's Lemon Basil Pasta Salad	157	5	18.6	6.4	2.1	2.1	1.4	171	4	150a 330 415 460	140		00613019	cup:112
+Creamy parmesan romano pasta sauce	96	2.4	6.4	6.4	2.4	1.6	2.8	352	4	330	125		0753469010164	cup:250
+Ghetto Gastro Strawberry Toaster Pastries	385	3.9	69.2	11.5	28.8	1.9	9.6	212	4	330 336 422 440 500	52		0850029741794	pastry:52
+Good & Gather Tomato Paste	91	3	18.2	0	12.1	6.1		61		330	33		0085239110706	tbsp:16.5
+Kids cuts dinosaur pasta	268	8.9	53.6	0	1.8	3.6	0	0	1		56		0029737022147	cup:112
 Linguine arrabbiata linguine pasta in a spicy tomato sauce with	121	4.5	17.8	3.6	2.4	1.6	0.6	247	3		247		11147282
-Mild tikka masala marinade spice paste	133	6.7	13.3	6.7	6.7	6.7	0	1400	4	260 270 330	15		11170761
-Monte Pollino Pappardelle Organic Egg Pasta Near	375	14.3	69.6	4.5	3.6	3.6	0.9	45	-		56		0097249861066
-Napoletana pasta sauce	96	0.8	6.4	7.2	4.8	1.6	1.2	400	3	270	125		0078742235738
-Organic pasta in tomato & cheese sauce, tomato & cheese	50	1.2	11.2	0.2	2.9	1.2	0	273	3	330	242		15688303
-The Pasta Queen Lemon Temptress Creamy Lemon Sauce	183	1.7	5	18.3	1.7	0	11.7	500	4	330 412 415	60		0810067729505
-Tomato basil pasta sauce, tomato basil	64	1.6	7.2	3.6	4	1.6	0.4	272	3		125		0011225129735
+Mild tikka masala marinade spice paste	133	6.7	13.3	6.7	6.7	6.7	0	1400	4	260 270 330	15		11170761	tbsp:15
+Monte Pollino Pappardelle Organic Egg Pasta Near	375	14.3	69.6	4.5	3.6	3.6	0.9	45	-		56		0097249861066	nest:28
+Napoletana pasta sauce	96	0.8	6.4	7.2	4.8	1.6	1.2	400	3	270	125		0078742235738	cup:250
+Organic pasta in tomato & cheese sauce, tomato & cheese	50	1.2	11.2	0.2	2.9	1.2	0	273	3	330	242		15688303	cup:242
+The Pasta Queen Lemon Temptress Creamy Lemon Sauce	183	1.7	5	18.3	1.7	0	11.7	500	4	330 412 415	60		0810067729505	cup:240
+Tomato basil pasta sauce, tomato basil	64	1.6	7.2	3.6	4	1.6	0.4	272	3		125		0011225129735	cup:250
 Chicapea Chickpea Protein Pasta (Organic Spirals)	88	0.8	7.2	6.4	4.8	1.6	0.8	264	-		125		0793232516127
-Legendary Mac & Cheese Protein Pasta	354	57.3	23.2	7.3	2.4	12.2	3.7	951	-		82		0810035973633
-Aldi Caprese Pasta Salad	210	5	20	13	2	1	1.5	610	-		100		4099100094084
+Legendary Mac & Cheese Protein Pasta	354	57.3	23.2	7.3	2.4	12.2	3.7	951	-		82		0810035973633	package:82
+Aldi Caprese Pasta Salad	210	5	20	13	2	1	1.5	610	-		100		4099100094084	cup:200
 Bionaturae Sourdough Pasta	368	14	73.7	1.8	3.5	5.3	0	0	-		57		0799210623009
 Continental Creamy Bacon Carbonara Pasta & Sauce	373	12.1	74.2	3.3	6.6	2.8	1.4	897	-		36		9300666610546
-Essential Everyday Marina Pasta Sauce	47	1.6	7.1	1.6	3.9	1.6	0	378	-		127		0041303100370
+Essential Everyday Marina Pasta Sauce	47	1.6	7.1	1.6	3.9	1.6	0	378	-		127		0041303100370	cup:254
 Gluten free penne rigate corn pasta	357	7.1	82.1	1.1	0		0	0	-				0898527001019
 Justo Protein Pasta	251	9.6	42	3.6	5.7	6.8	1	372	-		100		02612140
 Lidl Paste COMBINO	354	12.5	74.8	1.2	1.8	3.2	0.2		-				4056489685289
 Likofu Sesame Paste Bun	300	6.7	59.7	9.7	20		1.7	97	-				6902230150316
 Migros Pasta Funghi	187	6.2	34.9	3.3	1.8	2.2	0.4		-		100		7623186834998
 Misko Pasta 100% Greek Wheat	359	12	74.7	2	3	3	0.4		-				5201010001529
-Reggano Ranch & Bacon Pasta Salad	353	11	68.3	2.2	6.6	4.4		0	-		43		4099100066593
+Reggano Ranch & Bacon Pasta Salad	353	11	68.3	2.2	6.6	4.4		0	-		43		4099100066593	cup dry mix:86
 Specially Selected Mini Éclairs Dessert Pastry	259	3.7	24.7	17.3	16	3.7	9.9	43	-				4099100115437
 Time Wise Alfredo Penne Pasta	104	3.2	14.8	4	1.6	1.6	2.4	292	-		250		0056725705508
-Trader Joe's Organic Cavatappi Pasta	357	12.5	71.4	0.9	1.8	3.6	0	0	-		56		00820073
+Trader Joe's Organic Cavatappi Pasta	357	12.5	71.4	0.9	1.8	3.6	0	0	-		56		00820073	cup:112
 World Market Pasta sauce	144	1.6	9.6	11.2	5.6	1.6	5.6	304	-				25777611
 al Punto ENSALADA PASTA, ATÚN y HUEVO	50	2.6	5.3	2.1	0.8		0.4	81	-		300		8480017327925
 Irresistible Twist puff pastries - olives	480	12	60	18	4	4	8		-		25		0059749991414
@@ -930,23 +930,23 @@ Reggano Three Cheese Pasta Sauce	65	2.4	9.8	2	5.7	1.6	0.4	341	-		123		4061464983
 Hacendado Pastel de Chocolate	321	5	34	18			12	98	-		100		8402001036958
 Alessi Broccoli And Cheese Pasta	200	9	35	2.5	3	2	1.5	810	-		56		0071072803554
 Campbell's Banza Chickpea Pasta & Chicken	50	2.5	6.7	1.7	0.8	0.8	0.4	658	-		120		0051000288585
-Essential Everyday Garden Vegetable Pasta Sauce	47	1.6	7.9	1.2	5.5	1.6	0	370	-		127		0041303100363
-Good & Gather Parmesan Romano Pasta Sauce	56	2.4	8.8	1.2	4.8	2.4	0.4	400	-		125		0191907953480
-Nike Roast Beef Pastrami Sandwich	161	12	14.8	6	2.5	1.6	2.8	432	-		317		08721273
-Organico Bello Mamma's Recipe Pasta Sauce	50	1	7	1.5	4	2		200	-		125		0677294998520
-Private Selection Arrabbiata Pasta Sauce	58	1.7	7.5	2.5	5	2.5	0.4	467	-		120		0011110151735
+Essential Everyday Garden Vegetable Pasta Sauce	47	1.6	7.9	1.2	5.5	1.6	0	370	-		127		0041303100363	cup:254
+Good & Gather Parmesan Romano Pasta Sauce	56	2.4	8.8	1.2	4.8	2.4	0.4	400	-		125		0191907953480	cup:250
+Nike Roast Beef Pastrami Sandwich	161	12	14.8	6	2.5	1.6	2.8	432	-		317		08721273	sandwich:317
+Organico Bello Mamma's Recipe Pasta Sauce	50	1	7	1.5	4	2		200	-		125		0677294998520	cup:250
+Private Selection Arrabbiata Pasta Sauce	58	1.7	7.5	2.5	5	2.5	0.4	467	-		120		0011110151735	cup:240
 Reggano Regan’s Pasta By Aldi	353	12.3	72.3	1.8	1.8	7.1			-		57		4099100346589
-Singing Pastures Original Beef Seriously Crafted Beef Sticks	235	29.4	2.9	11.8	2.9	0	4.4	1206	-		34		0860014269011
-Solo Cherry Cake & Pastry Filling	184	0	47.4	0	31.6	0	0	40	-		38		10227813
-Sonoma Gourmet Tomato And Basil Pasta Sauce	56	1.6	6.4	2.8	4	1.6	0.4	336	-		125		0733636330233
-Special K Strawberry Pastry Crisps	400	0	80	8	28		4	0	-		25		0070000490668
+Singing Pastures Original Beef Seriously Crafted Beef Sticks	235	29.4	2.9	11.8	2.9	0	4.4	1206	-		34		0860014269011	stick:34
+Solo Cherry Cake & Pastry Filling	184	0	47.4	0	31.6	0	0	40	-		38		10227813	tbsp:19
+Sonoma Gourmet Tomato And Basil Pasta Sauce	56	1.6	6.4	2.8	4	1.6	0.4	336	-		125		0733636330233	cup:250
+Special K Strawberry Pastry Crisps	400	0	80	8	28		4	0	-		25		0070000490668	pouch:25
 Pasta para bocaditos	504	1.2	9.8	51	7	0.7	7.5	640	-				8422874010954
 Premuim pasturized orange juice	46	0.8	10.8	0	8.8	0	0	0	-				0038259129258
 Zina Tomato Paste	135	4	29.5	0.1	25	1.4	0	2240	-				6191346500027
 FOL EPI tranché au lait pasteurisé extra fondant, 29% de MG	368	20	0.5	32	0.5		21	470	4	160b	21		3090291389462
 M&S Food Tuna & Sweetcorn Pasta Bowl with a Lemon Mayonnaise	183	8.2	15.9	8.6	2.3	1.4	1.1	232	4	160b	340		29050550
 Pasta Reggia Lasagne	358	12.4	71.2	1.8	2.6	3.5	0.5	3					8008857601052
-M&S Food King Prawn Tomato and Basil Pasta Salad	161	5.3	19.2	6.7	2.6	1.2	0.6	232	4		340		00676403
+M&S Food King Prawn Tomato and Basil Pasta Salad	161	5.3	19.2	6.7	2.6	1.2	0.6	232	4		340		00676403	container:340
 M&S Food Pasta Bowl Feta & Slow Roasted Tomato with a Tomato & Basil Dressing	162	5.7	20.6	6.5	3.1	1.8	1.8	197			100		00671330
 Patak's Mild Curry Spice Paste	262	3.9	5.6	22.3	0.7		1.6	1920	3	260 330			5011308001601
 Chef Select Chicken Meatballs & Tomato Pasta	121	6.9	16.6	2.6	1.1	1.7	0.5	220	3		370		4335619370159
@@ -954,10 +954,10 @@ Marks & Spencers Risone Orzo Pasta	353	12.2	71.4	1.4	1.9	3	0.3	40	1				00020985
 Tesco Miso Paste	99	6.1	10.6	3.2	3.9	1.6	0.5	2280	4	202 330	15		5057753928902
 Aldi Korma curry paste	168	2.2	8.6	13.1	6.3	3.3	1.9		4		100		4061462479724
 Dolmio Carbonara Pasta Bake	124	1.2	5.3	11	2.6	0.5	3.2	320	4	270 392 452			4002359648267
-The Spice Tailor Tikka Masala Curry Paste	277	4	16	19.7	7.7	10	2.3	1587	3		30		5000354926815
-Worldwide Foods Tomato and basil fusilli pasta	108	3	16.9	2.6	5	2.5	0.4	342	3	330	200		4088600453477
+The Spice Tailor Tikka Masala Curry Paste	277	4	16	19.7	7.7	10	2.3	1587	3		30		5000354926815	pack:120
+Worldwide Foods Tomato and basil fusilli pasta	108	3	16.9	2.6	5	2.5	0.4	342	3	330	200		4088600453477	pack:200
 Dolmio Stir-in pasta sauce carbonara	138	2.9	5.8	11	1.3		6.8	520	4	250 301 451	100		5010034597501
-Cucina Smooth Tomato Pasta Sauce	49	1.4	7.9	0.7	6.5	0.6	0.1	800	4	330	125		4088600304632
+Cucina Smooth Tomato Pasta Sauce	49	1.4	7.9	0.7	6.5	0.6	0.1	800	4	330	125		4088600304632	jar:500
 Dairy Farmers Ultra Pasteurised Low Fat Milk with Plant Sterols	42	3.3	4.8	1	4.8	0	0.8	45	4	471	250	1	9310232954790
 Jus Rol Shortcrust pastry sheet	422	6	40.5	24.3	1.3	2.1	10.5	260	4	1510 160a 330 471	100		5061056620203
 Loyd Grossman Pasta Sauce,Puttanesca 350G	64	1.4	6.3	3.4	5.5	1.1	0.4	360	3				5000354168536
@@ -966,12 +966,12 @@ Rana Sicilian Style Vegetables Pasta Sauce	102	1.1	5	8.3	4.1	2	1.2	1	-		100		800
 Tesco Onion And Garlic Pasta Sauce	45	1.8	5.9	1.2	5.3	1.9	0.1	280	4	509			5000462162655
 Dolmio Packet pasta	91	4.4	12.8	2.2	2.5	1	0.6	236	-		250		4002359021800
 Sainsbury's Pastas	395	15	77	2	2.6	4.6	0.7	0	-		100		00359597
-Waitrose Arrabbiata Pasta Sauce	58	1.3	5.2	3.2	4.4	1.7	0.5	232	-		115		5000169568613
-Coop Roast Veg & Pesto Pasta Salad	167	4.7	23	6.1	2.3	1.3	0.8	224	-		230		5000129351026
+Waitrose Arrabbiata Pasta Sauce	58	1.3	5.2	3.2	4.4	1.7	0.5	232	-		115		5000169568613	jar:348.5
+Coop Roast Veg & Pesto Pasta Salad	167	4.7	23	6.1	2.3	1.3	0.8	224	-		230		5000129351026	pack:230
 Mediterranean pesto pasta pot	121	3.9	17.7	3.5	3	1.4	0.3	148	-				5060430292401
 Aagrah Butter Chicken Tarka Paste	79	1.9	3.7	6.7	1.9		0.4	298	-		68		5060651440759
 Waitrose Super Plant Tomato And Veg Pasta Sauce	70	1.3	5.5	4.4	3.7	1.8	0.6	208	-		100		5063210086030
-Cucina Chunky Mushroom Pasta Sauce	39	1.6	7.4	0.1	6.2	1.3	0	320	4	330	125		4088600304625
+Cucina Chunky Mushroom Pasta Sauce	39	1.6	7.4	0.1	6.2	1.3	0	320	4	330	125		4088600304625	jar:500
 Marks & Spencer Calabrian chilli & wild fennel ragu stir-in pasta sauce	77	1.7	6.5	4.4	6	2.4	0.8	500	2	330			29129553
 Marks & Spencer Tomato & Basil Pasta Sauce	64	1.3	4.5	3.9	4.3	2.7	0.6	1	3		100		00670227
 Marks & Spencers Taste Buds Mighty Meaty Pasta	122	8	16.5	2.4	4.2	1.1	0.7	92	3		100		00392891
@@ -980,21 +980,21 @@ Filippo Berio Arrabbiata pasta sauce	57	1.1	5	3.4	4.5	0.9	0.6	440	3		340		800221
 M&S Food Chicken Pesto Pasta	141	9.1	15.1	4.7	0.9	0.7	1.1	200	3		400		29471119
 MISO Tasty Organic White Miso - Light Soybean paste	189	10.3	18	6.2	13.6	4.9	1	4600	3				9060300570086
 Marks And Spencer’s Short crust Pastry	409	5.5	43.3	23.5	2.3	1.1	8.3	149	4	160a 202 330 471	100		29333851
-Tesco All Butter Pastry Mince Pies with Brandy & Port	383	4.2	58.9	14.2	37.7	2.3	9.6	234	4	150a 163 170 202 260 330 450 500	53		5018374121035
+Tesco All Butter Pastry Mince Pies with Brandy & Port	383	4.2	58.9	14.2	37.7	2.3	9.6	234	4	150a 163 170 202 260 330 450 500	53		5018374121035	mince pie:53
 Asda Tomato and Garlic Pasta Sauce	38	1.4	7.1	0.5	5	1.5	0.5	197	4	330	100		5052449668629
 Divella Durum Wheat Semolina Pasta	360	13	72	1.7	3.9	3.5	0.9	2	1		80		8005121000276
 Tesco Tortelloni Sausage & Ham Fresh Egg Pasta	209	8.4	26	6.9	1.2	3.2	2.2	252	4	250 301	150		5057545807156
 Heinz Pasta Shapes	57	1.8	11.4	0.3	4.3	0.7	0.1	160	3				5000157071613
 Baresa Italian Style Tomato & Herb Pasta Bake Sauce	104	1.6	9.4	6.3	6.9	1.4	0.8	320	4	160c 330 331 415 551			4056489865421
-Cathedral City Chicken And Pasta Bake	177	9.4	18	7.2	2.4	0.7	4.1	180	4	100 160c 250 301	400		5024593000648
+Cathedral City Chicken And Pasta Bake	177	9.4	18	7.2	2.4	0.7	4.1	180	4	100 160c 250 301	400		5024593000648	container:400
 Baresa Onion & Garlic Pasta Sauce	46	1.8	8.1	0.4	6.3	1.4	0.1	271	4	330	100		4056489656371
 Cucina Tomato & Bacon Pasta Bake	70	1.9	7.7	6	4.9	0.5	0.7	356	1				4088600084251
-EVERYDAY Essentials Pasta Sauce Tomato & Herb	35	0.5	6.2	0.8	2	0.6	0.1	260	4	330	110		4088600290379
+EVERYDAY Essentials Pasta Sauce Tomato & Herb	35	0.5	6.2	0.8	2	0.6	0.1	260	4	330	110		4088600290379	jar:440
 Gokul Pasteurised full cream milk	92	3.6	4.8	6.5	4.8	0	4.9	0	1		100	1	8908000794023
 M&S Food Sundried Tomato Paste	492	3	14.9	45.9	11.1	3.8	4.9	980	3	270	100		29075164
 Miso Tasty Red Miso Rich Soybean Paste	193	11.2	21.7	5.9	10.5	4.1	0.9	1240	3		100		5060366570918
 San Remo Pulse Pasta Made From Chickpeas	354	18	57	3.5	2.2	9	0.5	12	3				9310155008921
-The Gym Kitchen Greek Style Chicken Pasta	150	8.4	17.1	5.1	1.9	1.3	1.5	115	4	160c	275		5065020434650
+The Gym Kitchen Greek Style Chicken Pasta	150	8.4	17.1	5.1	1.9	1.3	1.5	115	4	160c	275		5065020434650	pack:275
 Valcom GREEN curry paste	152	1.8	5.3	12.6	3.1	3	1.4	2550	4		27		9310432180692
-John West Italian Tuna Pasta Salad in a basil dressing	102	7.3	9.5	2.9	2.2	1.3	0.4	327	4	412	220		5000171054449
+John West Italian Tuna Pasta Salad in a basil dressing	102	7.3	9.5	2.9	2.2	1.3	0.4	327	4	412	220		5000171054449	pack:220
 Chef Select (Lidl) Cajun Chicken Pasta	96	9.8	11.5	0.8	0.2	1.9	0.2	83	4		528		4335619273665

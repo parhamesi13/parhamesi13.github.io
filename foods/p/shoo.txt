@@ -1,16 +1,16 @@
 Fruit shoot tropical	23	0	5.2	0	5.2		0	0	4	160 330	200	1	3092718603014
 TeisseireFruit Shoot Fruit shoot	22	0	5.2	0	5.1		0	0	4	202 242 300 330 440	200	1	3092718605971
-Kyivski Shooshka	419	9.7	74.2	9.7	16.1	0	0	355			31		4823117500920
-Tesco Water chestnuts and bamboo shoots	74	2.1	5.5	4.3	3.9	2.4	0.3	16			128		03448168
+Kyivski Shooshka	419	9.7	74.2	9.7	16.1	0	0	355			31		4823117500920	pe:10.3
+Tesco Water chestnuts and bamboo shoots	74	2.1	5.5	4.3	3.9	2.4	0.3	16			128		03448168	pack:256
 Fruit Shoot Apple & Blackcurrant Juice Drink	5	0	0.8	0	0.8	0	0	12	4	300 330 331 950		1	50412716
 Squashies Sour Shooting Stars	349	3.6	83	0.1	22	27	0	0	4	100 1200 141 150c 161b 163 330 331 428 440 903	20		5010478781405
 Dynasty Sliced Bamboo Shoots	18	1.4	3.5	0.4	2.1	1.4		0	1		142		0011152453040
 Native Forest Organic Sliced Bamboo Shoots	18	1.2	3.5	0	2.4	1.2	0	6	1		85		0043182008341
 American Roland Sliced Bamboo Shoots	25	1.4	3.6	0.4	2.1	1.4	0	7		330	130		0041224420007
 Geisha Bamboo Shoots Sliced	42	0.7	9.9	0		1.4		0	1	330	142		0071140552018
-Robinsons, fruit shoot, juice drink, strawberry and grape, strawberry	5	0	1	0	1			38	4	202 330 331 950 955	300	1	0699632002263
+Robinsons, fruit shoot, juice drink, strawberry and grape, strawberry	5	0	1	0	1			38	4	202 330 331 950 955	300	1	0699632002263	container:300
 Shoon Fatt Cream Crackers Special	500	12	64	24	8		12	528	4	500			9556184500108
-Sliced bamboo shoots	18	0.9	3.1	0.2	1.8	1.3	0	9	1		226		0044300123953
+Sliced bamboo shoots	18	0.9	3.1	0.2	1.8	1.3	0	9	1		226		0044300123953	can:226
 Kingfisher Oriental Bamboo Shoots in Water	13	1.5	0.7	0	0.7	1.4	0	0	1	330			5011826421004
 Sainsbury's Pee shoot and baby leaf salad	25	3	1.6	0.5	0.5	0.8	0.1	100	3				00389525
 Tiger Tiger Halves bamboo shoots in water	15	0.8	2.9	0	0	1.1	0	0	1				5024448524206
@@ -19,18 +19,18 @@ Fruit Shoot Apple & Blackcurrant Juice Drink 8 x	5	0	0.8	0	0.8		0	12					5010102
 Fresh Asia Chinese bun with Mushroom and Bamboo Shoot filling	250	7.5	38	7.5	2.5	4.4	1.1	186	4	330 575 621 955	80		5060198533037
 Aldi Bamboo shoots	16	0.6	1.7	0.5	0.5	1.2	0.1	12	-				4088600318363
 Bamboo shoot	40	4	6	0	0	1	0	75	-				0207654902975
-Giant Value Shooting Star Mix	540	16	44	36	32	8	10	120	-		50		0774223506853
-M&M Bacon Wrapped Jalapeño Shooters	165	7.1	3.5	14.1	1.2	1.2	7.1	694	-		85		0661815021835
-Kosa Bamboo Shoot Strip	14	0.9	1.8	0	0	1.8		14	-		110		0894467000112
+Giant Value Shooting Star Mix	540	16	44	36	32	8	10	120	-		50		0774223506853	cup:150.2
+M&M Bacon Wrapped Jalapeño Shooters	165	7.1	3.5	14.1	1.2	1.2	7.1	694	-		85		0661815021835	morceaux:21.2
+Kosa Bamboo Shoot Strip	14	0.9	1.8	0	0	1.8		14	-		110		0894467000112	cup:164.9
 Buffalo Pickled Bamboo Shoots(Sliced)	129	1.2	7.7	10.4	0.8		1.6	711	-		75		0647406055977
 Fishwall Bamboo Shoot	60	0	8	2	4	4	0	1360	-		25		6902253120341
 Long Home Pickled Bamboo Shoot	149	1.9	9.1	11.7	1.6	0	1.9	693	-		75		4717044710029
 Shoo Loong Kan Spicy Dry Stew	750	5	4	81	1	0	0	6560	-		100		6971013100275
-Shooters Drug Mart Gummi Worms	300	5	70	0.8	47.5	0	0	2	-		40		0064777380260
-Sichuan Fuxin Preserved Bamboo Shoot	104	0.7	1.3	10.8	0	0.3	0	449	-		380		6923807809680
-Sunterra Market Mango Raspberry Pie Shooter	271	2.4	31.2	15.8	16.5	1.2	7.2	103	-		170		0205711005492
-T&T Preserved Bamboo Shoot With Chili	321	1.4	3.6	32.1	0	3.6	5.4	571	-		28		0776703967369
-Y&Y Canned Bamboo Shoots	20	1.3	2.7	0	1.3	1.3	0	7	-		75		0069112251977
+Shooters Drug Mart Gummi Worms	300	5	70	0.8	47.5	0	0	2	-		40		0064777380260	piece:10
+Sichuan Fuxin Preserved Bamboo Shoot	104	0.7	1.3	10.8	0	0.3	0	449	-		380		6923807809680	can:380
+Sunterra Market Mango Raspberry Pie Shooter	271	2.4	31.2	15.8	16.5	1.2	7.2	103	-		170		0205711005492	cup:170
+T&T Preserved Bamboo Shoot With Chili	321	1.4	3.6	32.1	0	3.6	5.4	571	-		28		0776703967369	bottle:337.3
+Y&Y Canned Bamboo Shoots	20	1.3	2.7	0	1.3	1.3	0	7	-		75		0069112251977	can:300
 Apple Fruit Shoot	6	0	0.9	0	0.9		0		-				5010102107632
 Chili bamboo shoots	333	3.3	3.3	33.3	3.3		6.7	567	-				0770888710277
 Fruit shoot	5	0	0.8	0	0.8		0	8	-				5010102111967

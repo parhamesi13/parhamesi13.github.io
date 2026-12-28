@@ -31,7 +31,7 @@ La Boulangère Pains au Chocolat	400	6.7	46.7	20	13.3	2.2	10	356	4	322 410 471 4
 Marque Repère Pains au chocolat x 8	408	7.7	47	20	12	2.5	11	344	4	160 300 322 471	45		3564700019276
 Petits pains grillés au froment - 225g	403	9.1	73	7.4	7.4	4.1	0.8	400	4	300	25		3256220368186
 Lidl Pains Au Chocolate	419	6.7	46.4	22.2	11.6	2.5	11.6	340	4	160a 300 322 471	45		20851897
-POM Signature Pains Burger au Val	262	8.2	45.9	4.1	4.9	1.6	0.8	393	4		61		0061077771132
+POM Signature Pains Burger au Val	262	8.2	45.9	4.1	4.9	1.6	0.8	393	4		61		0061077771132	bun:61
 Gadoua Pains à Hamburger	267	11.1	53.3	4.4	6.7		0.9	533	-				0056573121017
 Carrefour BIO Petits pains grillés au froment	394	9.6	73	6.4	6.2	3.2	0.7	440	3				3560071235840
 Petits pains grillés au blé complet - 225g	408	10	66	10	4.2	6.9	0.9	400	4	300	25		3256220110259
@@ -53,7 +53,7 @@ Brioche Pasquier Petits Pains Complets	328	8.3	49	9.5	13	6.7	0.8	392	4		45		3256
 Borsa Petit pains grillés	414	12	62	11	2	9.3	1.2	400	4	300			3182189999867
 Bien Pains Burger	313	9	51	7.2	8.5	4.3	0.8	480	4	300	50		3760049797862
 Auchan Petits Pains Grillés Complet sans sucres ajoutés biologique	388	12	68	5.7	2.2	8.5	0.5	480	4	300	12		3596710458141
-Tesco 6 Petit Pains	296	8.9	59.8	1.3	3.8	4.2	0.4	1	3	300	45		5054269960853
+Tesco 6 Petit Pains	296	8.9	59.8	1.3	3.8	4.2	0.4	1	3	300	45		5054269960853	petit pain:45
 Céréale Bio les pains complets Seigle aux Graines de Courge	212	6	33	3.5	2.3	12	0.7	520	3				3175681161252
 Borsa Petits Pains Grilles	405	9.1	73	7.4	7.4	4.1	0.9	400	4	300	37		3174500000031
 Marque Repère Petits pains grillés	411	9.8	73	8.1	8.5	3.5	0.7	440	4	300			3564700121504
@@ -80,17 +80,17 @@ Petits pains grillés au froment - paquet 400g	419	9.8	71.6	9.6	7.6	3.5	0.8	400	
 Pains au lait x15 - 525g	355	7.6	53	12	12	2.2	3.8	480	4	160 300 417 471	35		3256220358576
 Agidra Petits pains grillés suédois bio	408	11	62	11	1.8	7.8	1	440	3	300			3580280744834
 Chabrior Petits pains grillés sans sel	389	10	74	5	7.5	3.9	0.4	4	3		38		3250392813963
-brioche Pasquier Pains au Chocolat	380	7.2	51.1	17.1	14	4.9	10	324	4	300 322 412 471	45		3256540031814
+brioche Pasquier Pains au Chocolat	380	7.2	51.1	17.1	14	4.9	10	324	4	300 322 412 471	45		3256540031814	pain au chocolat:45
 Netto Petits pains grillés nature / au froment	399	10	74	6.4	9.7	2.9	0.6	312	4		38		3250391161867
 Aldi Einkauf GmbH & Compagnie-oHG Petits pains grillés au blé complet	391	11.4	67.9	6.8	4.5		2.6	660	4	300	26		26017259
 Goodfood Petits pains briochés	250	6.9	42.8	4.9	6.8	3.8	0.7	158	4	471			09000954
 Boulangerie Grissol Pains bâton	435	13	73.9	8.7	4.3	4.3	2.2	609	4		23		0056951412058
-Gadoua Pains à hamburger au sésame	267	9.3	49.3	4	4	2.7	0.7	507	4	282 481	75		0056573124216
+Gadoua Pains à hamburger au sésame	267	9.3	49.3	4	4	2.7	0.7	507	4	282 481	75		0056573124216	petit pain:75
 Isack’s Bagel Petits Pains Twist 6’S	267	10.7	45.3	4	4	1	2	493	4	472d	75		0056931511337
 Pom Pains Hot-Dog Rôti au Val	244	11.1	44.4	3.3	4.4	2.2	0.7	142	4	200 282 322	45		0061077771170
 Pom Hamburger Pains / Buns	262	10	46.7	4.2	5	1.7	0.8	367	4	200 472d	60		0061077771644
 Selection Petits pains	110	4	21	1	2	1	0.2	160	-				0059749898508
-Kirkland Petits pains brioches	289	8.9	46.7	7.8	6.7	2.2	5.6	556		1100 1101	45		01067071
+Kirkland Petits pains brioches	289	8.9	46.7	7.8	6.7	2.2	5.6	556		1100 1101	45		01067071	bun:45
 La Fournée dorée Pains au chocolat	422	6.7	48.9	22.2	17.8	1	11.1	380	-		45		0855381002101
 Pasquier Pains au lait	43	1.1	6.8	1.4	1.4		0.5	120	-				3256540002371
 Irresistible Mini pains brioche	300	10	50	6.2	10		1.2	425	-				0059749974516
@@ -104,8 +104,8 @@ Delhaize Hamburgerbroodjes Pains Hamburger	290	8.4	50	5.4	5	2.4	1.2	480	-				540
 Petits Pains Brioche Hamburger Buns	358	11.6	42.1	15.8	5.3	2.1	8.4	556	3		95		0858016005218
 Lidl All Butter Pains Au Chocolat	423	8.3	42	23.9	12.1	3.2	15.3	710	-		53		4335619101784
 Waitrose & Partners 6 Bake At Home Petit Pains	250	7.4	54	1.2	3.8	2.8	0.2	400	-				29553853
-Aldi 6 All Butter Pains Au Chocolat	434	8.8	42	25.2	12.5	2.3	15.8	296	4	300 322	53		4088600412184
-Tesco Finest All-Butter Pains Au Chocolate	436	8.1	44.4	24.4	13.8	3	14.7	220	4	300 322	64		5059697778568
+Aldi 6 All Butter Pains Au Chocolat	434	8.8	42	25.2	12.5	2.3	15.8	296	4	300 322	53		4088600412184	pain:53
+Tesco Finest All-Butter Pains Au Chocolate	436	8.1	44.4	24.4	13.8	3	14.7	220	4	300 322	64		5059697778568	pain:64
 Waitrose 4 Pains Au Chocolat	442	7.7	42.4	26.2	10.3	1.5	17.1	244	4	300 322 471	52		5000169075456
 Confiserie Firenze All butter Pains au chocolat	426	4.2	47.4	24	9.2	1.9	16.3	376	4	300 322	57		4335619274099
 Tesco Pains au chocolat	403	8.1	46.8	19.7	14.4	3.2	12.1	252	4	300 322	58		5000436733607
@@ -117,11 +117,11 @@ Carrefour Petits pains grillés	407	9.5	73	7.8	8.6	3.5	0.7		-		100		027429000741
 Petits Pains Brioche Hot Dog Buns	353	11.8	41.2	16.2	5.9	1.5	8.8	553	3		68		0858016005225
 M&S Food 6 Petits Pains	245	7.3	50.4	1	2.7	2.4	0.2	405	-		50		29484942
 Sainsbury's Taste the Difference All Butter Pains au Chocolat	404	6.7	45.4	23.3	13	2.7	14.1		-				5063334046507
-President's Choice Pains Hamburger Geants	292	9.2	53.8	5.4	6.2	3.1	0.8	585	-		65		0251147104254
+President's Choice Pains Hamburger Geants	292	9.2	53.8	5.4	6.2	3.1	0.8	585	-		65		0251147104254	bun:65
 Petits pains au beurre M-Classic	295	9.8	47.7	6.9	3.4	3.1	4		-		65		10164419
 Morrisons Pains au Chocolat 6 Individually Wrapped	407	7.1	45.6	21.1	12.2	2.7	11.1	320	4	160a 300 322 410 471 481	45		5010251758594
 Bon Appétit 6 Pains Au Chocolate	416	7.6	47.8	21.1	12.4		9.3	422	4	160a 322 466 471 472e	45		4088700153642
-Marks & Spencers Petit Pains (4 pack)	279	9.2	56.6	1	4	3.3	0.2	392	4	300	70		29404407
+Marks & Spencers Petit Pains (4 pack)	279	9.2	56.6	1	4	3.3	0.2	392	4	300	70		29404407	roll:70
 Menissez French Petitis Pains	240	7	50	0.7	3.2	2.7	0.2	480	3	300	100		3495566020949
 Menissez 6 Mini Pains	240	7	50	0.7	3.2	2.7	0.2	472	-				3495566030962
 Petit pains bake at home rolls	240	7.1	50	0.8	3.5	2.8	0.2	360	3	300			5099077004252
@@ -134,12 +134,12 @@ Morrisons 6 Baked Petits Pains	281	9	56.5	1.3	3.2	3.7	0.3	448	4	300			5010251759
 Pains aux raisins pur beurre	335	6.9	46	13	18	2.4	8.3	272	-		90		2000000289991
 Compliments Deluxe Sausage Buns - Pains à Saucisse De Luxe	278	11.1	50	4.2	5.6	2.8	1.4	431	-		72		0068820133841
 Dunnes Stores 4 White Petit Pains	240	7.1	52.1	0.8	3.5	2.8	0.1	0	-				5099874217305
-Coop 4 Pains Au Chocolat	410	8.4	48.6	20.7	12.4	2.1	11.9	241	4	282 322 471 481	58		5000128712668
+Coop 4 Pains Au Chocolat	410	8.4	48.6	20.7	12.4	2.1	11.9	241	4	282 322 471 481	58		5000128712668	pains:58
 La boulangere Vegan pains au chocolat	401	7.1	47	20	13		9.8	356	-				5060444980417
 Tesco 4 petit pains	157	13.7	18.9	1.7	1	5.9	0.3	7713	4	300			0289834001500
 Albert Heijn Les pains Boulogne volkoren	254	13	36	4.8	4.3	7.6	0.8	360	4	300	35		2274241001258
 Super U Pains raisin pur beurre	335	6.9	46	13	8.3	18	8.3	2714	4	160 300 412 415	90		2000000289595
-Waitrose Mini pains au chocolat	476	8.8	52	26	17.2	4	17.2	376	-		25		5000169075494
+Waitrose Mini pains au chocolat	476	8.8	52	26	17.2	4	17.2	376	-		25		5000169075494	piece:25
 Boulangerie Grissol Pains batons sesame	400	15	75	7.5	5		1.5	575	-				0056951410283
 Compliments Mini pains à hamburger	266	9.4	50	3.1	4.7		0.6	359	-				0068820133858
 Great Value Pains a hamburger	240	8	46	3	4		0.6	0	-				0605388925633
@@ -153,19 +153,19 @@ Irrésistibles Pains plats hamburger	243	7.1	48.6	1.4	1.4		0.3	414	-				00597499
 Jacks Jack's 4 White Petit Pains	284	8.2	59	0.9	4.6	2.8	0.2	393	-				5063249306680
 La Fournée Dorée Petits Pains Bretzel Moelleux	313	9	55.2	7.5	11.9	3	0.7	597	-				31770118
 La Fournée Dorée Petits pains moelleux au bretzel	313	9	50.7	7.5	10.4		1.5	537	-				0855381002460
-Naan Panjimi Garlic Minis Mini-pains à l’ail	280	8	48	6	6	2	0.6	500	-		50		0776343401346
+Naan Panjimi Garlic Minis Mini-pains à l’ail	280	8	48	6	6	2	0.6	500	-		50		0776343401346	naan mini:10
 Pains a hamburger	284	9.1	51.1	5.1	9.1		1.1	420	-				0063400124905
 Pains hot dog Georges	280	8	50	6	8	2	2	500	-				0069156002016
-Pom Signature Petits Pains Sucrés De Style Hawaïen	257	8.6	48.6	4.3	5.7	2.9	0.6	386	-		35		0061077231223
+Pom Signature Petits Pains Sucrés De Style Hawaïen	257	8.6	48.6	4.3	5.7	2.9	0.6	386	-		35		0061077231223	petit pain:35
 Première moisson Petits pains-croissants originaux	333	8	48	13.3	8	1.3	8	493	-				0029145681714
 Sensations Pains Naan ronds	300	8.3	55	6.7	5		1.7	700	-				0623682119046
-Villagio Petits Pains	237	7.9	47.4	2.6	5.3	2.6	0.8	526	-		38		0055617989859
-Di Manno Petits Pains Croustillants	267	10	53.3	1.7	1.7	1.7	0	550	-		60		0778017009803
+Villagio Petits Pains	237	7.9	47.4	2.6	5.3	2.6	0.8	526	-		38		0055617989859	roll:38
+Di Manno Petits Pains Croustillants	267	10	53.3	1.7	1.7	1.7	0	550	-		60		0778017009803	petit pain:60
 La Baguetterie Petits Pains Ciabatta Rolls	240	8	49	1.5	0		0.3	620	-				0628553080142
-Boulangerie Elmont Petit Pains	220	8	46	0.8	0	2	0.2	520	-		50		0028795000036
-Compliments Pains Naan Oignons	318	8.2	49.4	9.4	5.9	1.2	1.8	788	-		85		0055742580129
+Boulangerie Elmont Petit Pains	220	8	46	0.8	0	2	0.2	520	-		50		0028795000036	of package:60.2
+Compliments Pains Naan Oignons	318	8.2	49.4	9.4	5.9	1.2	1.8	788	-		85		0055742580129	pain naan:85
 Iga Pains Aux Olives	280	9.3	50.7	4.7					-		75		2072615005495
-Ozery Pains Aux Fruits	253	8	53.3	1.3	12	2.7	0.3	307	-		75		0664164100176
+Ozery Pains Aux Fruits	253	8	53.3	1.3	12	2.7	0.3	307	-		75		0664164100176	bun:75
 O’Frais Pains farcis au jambon / Ham stuffed bread	257	9.3	26.4	12.1	3.6	1.4	2.1	629	-		140		0692000001301
 12 Pains Ciabatta Triangle	190	7	37	1	1		0.3	132	-				0059749969321
 6 Pains Hamburger à L’epautre	200	7	35	3	3		0.2	370	-				0060845002850

@@ -1,21 +1,21 @@
 Robinsons Orange Squash	7	0	0.6	0	0.6		0	84	4	202 223 330 331 466 951 954	100	1	5000147030125
-Robert Irvine's Fit Crunch High Protein Baked Bar Chocolate Peanut Butter	413	34.8	30.4	17.4	6.5	2.2	8.7	435	4	160a 202 322 420 422 428 471 500 955 965	46		0839138007007
-Chef Robert Irvine's Fit Crunch Chocolate Peanut Butter	413	34.8	30.4	17.4	6.5	2.2	8.7	435	4	160a 202 306 322 420 422 428 471 500 955 965	46		0839138003023
-Chef Robert Irvine's Protein Bar Baked Protein Bar	413	34.8	32.6	21.7	6.5	2.2	13	500	4	150a 160a 202 306 322 330 420 422 428 471 500 955 965	46		0817719021932
-Robin Hood All Purpose Flour Whole Wheat	367	13.3	70	3.3	0	10	0.7	0	1	1100	30		0059000015101
+Robert Irvine's Fit Crunch High Protein Baked Bar Chocolate Peanut Butter	413	34.8	30.4	17.4	6.5	2.2	8.7	435	4	160a 202 322 420 422 428 471 500 955 965	46		0839138007007	bar:46
+Chef Robert Irvine's Fit Crunch Chocolate Peanut Butter	413	34.8	30.4	17.4	6.5	2.2	8.7	435	4	160a 202 306 322 420 422 428 471 500 955 965	46		0839138003023	bar:46
+Chef Robert Irvine's Protein Bar Baked Protein Bar	413	34.8	32.6	21.7	6.5	2.2	13	500	4	150a 160a 202 306 322 330 420 422 428 471 500 955 965	46		0817719021932	bar:46
+Robin Hood All Purpose Flour Whole Wheat	367	13.3	70	3.3	0	10	0.7	0	1	1100	30		0059000015101	tbsp:10
 Robin Hood Quick Oats	400	17.5	67.5	7.5	0	10	1.2	0	1		40		0059000084749
-Robin Hood Farine Tout Usage Original	367	13.3	70	1.7	0	3.3	0.3	0	1	1100 928	30		0059000016580
-Robert Irvine's Protein bar	190	16	14	8	3	1	4	0	4	322	46		0817719021925
+Robin Hood Farine Tout Usage Original	367	13.3	70	1.7	0	3.3	0.3	0	1	1100 928	30		0059000016580	tbsp:10
+Robert Irvine's Protein bar	190	16	14	8	3	1	4	0	4	322	46		0817719021925	bar:46
 Robinsons Fruit Creations: Orange & Mango	2	0	0	0	0		0	12	4	202 223 296 330 331 466 950 955		1	5010102240384
-Chef Robert Irvine's FitCrunch Chocolate Peanut Butter High Protein Baked Bar	413	34.8	30.4	17.4	6.5	2.2	8.7	435	4	160a 202 306 322 420 422 428 500 955 965	46		0817719021161
-Simple Truth Organic Grade A Dark Color Robust Taste Maple Syrup	350	0	88.3	0	88.3	0	0	0	2		60	1	0011110840431
+Chef Robert Irvine's FitCrunch Chocolate Peanut Butter High Protein Baked Bar	413	34.8	30.4	17.4	6.5	2.2	8.7	435	4	160a 202 306 322 420 422 428 500 955 965	46		0817719021161	bar:46
+Simple Truth Organic Grade A Dark Color Robust Taste Maple Syrup	350	0	88.3	0	88.3	0	0	0	2		60	1	0011110840431	cup:240
 Robinsons Apple & Blackcurrant	2	0	0	0	0		0	12	4	163 202 223 296 330 331 466 950 955	250	1	5000147030149
 Robinsons Fruit & Barley Peach	11	0	1.6	0	0.8		0	52	4	160 163 202 223 300 330 331 950 955			5000147030699
 Robin Hood Best for Bread Whole Wheat Flour	367	13.3	70	3.3	0	10	0.7	0	1	1100	30		0059000015224
-Robert Irvine Fit Crunch Wafer	533	35.6	22.2	33.3	6.7	4.4	17.8	222	-		45		0817719022618
+Robert Irvine Fit Crunch Wafer	533	35.6	22.2	33.3	6.7	4.4	17.8	222	-		45		0817719022618	bar:45
 Robinsons Double Concentrate Orange Squash No Added Sugar	1	0	0	0	0		0	12	4	202 223 330 331 444 445 466 950 955		1	5010102114135
 Robinsons Double Concentrate Apple & Blackcurrant Squash No Added Sugar	18	0	2.4	0	2.4	0	0	100	4	163 202 223 296 330 331 466 950 955	25	1	5010102115491
-Robin Hood All Purpose Flour Original	367	13.3	73.3	1.3	0	3.3	0.3	0	1	1100 928	30		0059000016528
+Robin Hood All Purpose Flour Original	367	13.3	73.3	1.3	0	3.3	0.3	0	1	1100 928	30		0059000016528	cup:120
 Vegan Rob's Probiotic Dragon Puffs	33	0.5	3.8	1.7	0.2		0.1	40	3		420		0816678021090
 Pompeian Extra Virgin Olive Oil Robust	120	0	0	14	0	0	2	0	2		15	1	0070404004706
 Cobram Estate 100% California Everyday Essentials Robust	800	0	0	93.3	0	0	16.7	2	2		15	1	0810017170142
@@ -25,10 +25,10 @@ Robinson's Real fruit double strength orange & pineapple, concentrated soft	1	0	
 Robinsons Crushed Lime & Mint	17	0	4.1	0	4.1	0	0	8	4	202 223 330 331 960		1	5010102240490
 Robinsons Double strength apple and blackcurrant	2	0	0	0	0	0	0	12	4	223 296 330 331 466 950 955			5010102242852
 Robinsons real fruit rasberry and apple	9	0	2	0	2		0		4	163 331 466 950 955		1	5010102243705
-Robert Irvine's Fit Crunch High Protein Baked Bar Mint Chocolate Chip	413	34.8	34.8	17.4	6.5	2.2	8.7	435	4	160a 171 202 306 322 420 422 428 500 955 965	46		0817719029990
-Robert Irvine's FitCrunch	413	34.8	34.8	17.4	6.5	2.2	8.7	435	4	160a 171 202 306 322 420 422 428 500 955 965	46		0817719021079
+Robert Irvine's Fit Crunch High Protein Baked Bar Mint Chocolate Chip	413	34.8	34.8	17.4	6.5	2.2	8.7	435	4	160a 171 202 306 322 420 422 428 500 955 965	46		0817719029990	bar:46
+Robert Irvine's FitCrunch	413	34.8	34.8	17.4	6.5	2.2	8.7	435	4	160a 171 202 306 322 420 422 428 500 955 965	46		0817719021079	bar:46
 Roberto Grissini crocchini mignon se solí	415	12	70	8.9	1.9	3.6	1.1	983	4	392	5		8003490044501
-Wish-Bone Zesty Robusto Italian Dressing	219	0	12.5	18.8	9.4	0	3.1	969	4	392 415	30	1	0041321006258
+Wish-Bone Zesty Robusto Italian Dressing	219	0	12.5	18.8	9.4	0	3.1	969	4	392 415	30	1	0041321006258	tbsp:15
 Butternut Mountain Farm 100% Pure Vermont Maple Syrup Grade A Dark Color Robust Taste	367	0	90	0	80			17	3		30	1	0008577045677
 Roberto Grissini crocchini sezamové	413	12.5	70.8	8.2	1.7	6.7	3.5	1080	4	392 471	15		8003490043207
 Pompeian Organic Robust Extra Virgin Olive Oil	800	0	0	93.3			13.3	0	2		15	1	0070404001965
@@ -36,203 +36,203 @@ Robert Irvine’s Fit Crunch Bar	413	34.8	30.4	17.4	17.4	2.2	8.7	435	4	1200 160a
 Rob’s Popcorn	536	7.1	57.1	32.1	3.6	7.1	3.6	714	-		28		0850010149554
 Robinsons Pressed Pear & Elderflower Fruit Cordial	18	0	4.2	0	4.2		0	8	4	223 330 331 960		1	5010102240483
 Robertson’s - Histon Sweet Spreads Marmelade au gingembre	347	0	86.7	0	86.7	0	0	0	4	330 331 440	15	1	0059644202172
-Robin Hood Unbleached All Purpose Flour	367	13.3	73.3	1.7	0	3.3	0.3	0	1	1100	30		0059000016597
+Robin Hood Unbleached All Purpose Flour	367	13.3	73.3	1.7	0	3.3	0.3	0	1	1100	30		0059000016597	tbsp:10
 Robertson’s Marmelade Seville Orange	267	0	66.7	0	66.7		0	0	3	330	15	1	0059644254270
 The Maple Treat Maple Syrup, Dark color, Robust Taste	220	0	55	0	48	0	0	10	2		60	1	0056183004564
 Robinsons Blackberry, Cranberry and Sloe fruit cordial	18	0	4.2	0	0.9	0	0	0				1	5010102243859
-David Roberts Sweet & Spicy The Perfect Mix	520	14	48	30	24	8	4	600	4	110 129 150c 322 330 621	50		0067261112965
+David Roberts Sweet & Spicy The Perfect Mix	520	14	48	30	24	8	4	600	4	110 129 150c 322 330 621	50		0067261112965	cup:100
 Robinsons Fruit & Barley Pink Grapefruit Squash	15	0.3	2	0	0.8	0	0	140	4	163 223 296 300 330 331 950 955	100	1	5010102101791
 Robin Hood Cake & Pastry Flour	367	10	76.7	0.7	0	3.3	0	0	1	925 928			0059000015026
-Robin Hood Large Flake Oats	400	16.7	66.7	6.7	0	10	1.3	0			30		0059000065748
-Robin Hood Brodie farine préparée pour gâteaux et pâtisseries	333	10	73.3	0	0	3.3	0	1067	3		30		0059000014821
+Robin Hood Large Flake Oats	400	16.7	66.7	6.7	0	10	1.3	0			30		0059000065748	cup:90.1
+Robin Hood Brodie farine préparée pour gâteaux et pâtisseries	333	10	73.3	0	0	3.3	0	1067	3		30		0059000014821	tbsp:7.5
 Emile Noël Extra Virgin Olive Oil Robust Taste	800	0	0	90	0	0	10	0	2				0749544007655
 Robin Hood Coconut Flour	400	20	66.7	10	20	46.7	10	67	-		15		0059000120003
-Robert Irvine Wafer Protein Bar	533	35.6	22.2	33.3	6.7	4.4	13.3	222	-		45		0817719022656
+Robert Irvine Wafer Protein Bar	533	35.6	22.2	33.3	6.7	4.4	13.3	222	-		45		0817719022656	bar:45
 Robin Hood Organic All Purpose Flour	110	3	22	0	0		0	0	4	101			0059000050119
-David Roberts Excellence praline and chocolate nut tray	540	12	48	34	40	4	9	170	-		50		0067261593030
+David Roberts Excellence praline and chocolate nut tray	540	12	48	34	40	4	9	170	-		50		0067261593030	cup:100
 Robinsons Fruit Creations Juicy Peach & Raspberry Squash	3	0	0	0	0		0	12	4	202 223 330 331 466 950 955			5010102240421
 2 Sisters Food Group Roberts Medium	239	8.5	47.3	1	3.7	2.7	0.2	383	4	282 300 471 472a	41		5011579450085
 H-E-B Organics Maple Syrup Grade A Dark Color, Robust Taste	367	0	90	0	80			0	2		30	1	0041220967407
 Universal Robina C2 Lemon 455ml	100	0	24	0	24		0	46	4	150c 331	200	1	4800016052149
 Robinsons Barley Water Lemon	18	0	4.2	0	3.8		0	0	4	202 223 300 330 954	100	1	5010102113282
 Vegan Rob's Beet puffs, beet	500	10.7	57.1	25	3.6	3.6	1.8	464	3		28		0816678020727
-Chef Robert Irvine's FIT CRUNCH Chocolate Chip Cookie Dough High Protein Baked Bar	457	39.1	39.1	23.9	6.5	2.2	17.4	283	4	160a 202 306 322 420 422 428 471 500 955 965	46		0817719020386
-Robert Irvine's Fit Crunch	471	34.1	33	22.7	9.1	1.1	17	307	4	160a 171 202 306 322 420 422 428 500 955 965	88		0817719021581
+Chef Robert Irvine's FIT CRUNCH Chocolate Chip Cookie Dough High Protein Baked Bar	457	39.1	39.1	23.9	6.5	2.2	17.4	283	4	160a 202 306 322 420 422 428 471 500 955 965	46		0817719020386	bar:46
+Robert Irvine's Fit Crunch	471	34.1	33	22.7	9.1	1.1	17	307	4	160a 171 202 306 322 420 422 428 500 955 965	88		0817719021581	bar:88
 Robinsons Double Strength Apple And Blackcurrent	2	0	0	0	0	0	0	0	4	202 223 296 330 331 466 950 955	100	1	5010102245143
-Robert Irvine's FitCrunch Protein Bar	533	35.6	22.2	33.3	6.7	4.4	17.8	222	4	322 500 955 960 965	45		0817719022212
-Chef Robert Irvine's Fit Crunch Mint Chocolate Chip Protein Bar	413	34.8	34.8	17.4	6.5	2.2	8.7	435	4	160a 171 202 306 322 420 422 428 500 955 965	46		0817719021659
-Baskin Robbins Cookies 'N Cream Ice Cream	250	3.4	28.4	13.6	21.6	0	8	121	4	322 341 407 412 433 466 471 500	107		0852455005020
-California Olive Ranch Global Robust Extra Virgin Olive Oil	867	0	0	93.3	0	0	13.3	0	2		15	1	0850687100230
-Chef Robert Irvine's Fit Crunch, Whey Protein Baked Bar, Peanut Butter	432	34.1	30.7	18.2	6.8	2.3	9.1	557	4	150c 160a 202 306 322 330 420 422 428 471 500 955 965	88		0839138002620
-Jay Robb Whey Protein Isolate	367	83.3	3.3	0				500	4	322 415 960	30		0603907004029
+Robert Irvine's FitCrunch Protein Bar	533	35.6	22.2	33.3	6.7	4.4	17.8	222	4	322 500 955 960 965	45		0817719022212	bar:45
+Chef Robert Irvine's Fit Crunch Mint Chocolate Chip Protein Bar	413	34.8	34.8	17.4	6.5	2.2	8.7	435	4	160a 171 202 306 322 420 422 428 500 955 965	46		0817719021659	bar:46
+Baskin Robbins Cookies 'N Cream Ice Cream	250	3.4	28.4	13.6	21.6	0	8	121	4	322 341 407 412 433 466 471 500	107		0852455005020	cup:160.5
+California Olive Ranch Global Robust Extra Virgin Olive Oil	867	0	0	93.3	0	0	13.3	0	2		15	1	0850687100230	tbsp:15
+Chef Robert Irvine's Fit Crunch, Whey Protein Baked Bar, Peanut Butter	432	34.1	30.7	18.2	6.8	2.3	9.1	557	4	150c 160a 202 306 322 330 420 422 428 471 500 955 965	88		0839138002620	bar:88
+Jay Robb Whey Protein Isolate	367	83.3	3.3	0				500	4	322 415 960	30		0603907004029	scoop:30
 Robertson's Golden Shredless Marmalade	257	0.1	62.9	0	53.5		0	80	4	330 331 440			5035660136627
 Vegan Rob’s Veganrobs puff brussel sprout	500	10.7	60.7	28.6	3.6	7.1	3.6	653	3		28		0816678020109
 Sapjack Organic Maple Syrup Grade A Robust	333	0	86.7	0	86.7			17			30		0855577106095
 David Roberts mélange Cajun mix	540	16	42	36	22	6	5	480	4	110 129 150a 160c 322 330 621			0067261113696
-Robert Irvine's Fit Crunch Milk & Cookies High Protein Bar	457	34.8	32.6	23.9	6.5	2.2	17.4	293	4	160a 171 202 306 322 420 422 428 433 500 955 965	46		0817719021604
+Robert Irvine's Fit Crunch Milk & Cookies High Protein Bar	457	34.8	32.6	23.9	6.5	2.2	17.4	293	4	160a 171 202 306 322 420 422 428 433 500 955 965	46		0817719021604	bar:46
 Roberts wholemeal bread	217	9.4	38.3	1.7	2.3	6.6	0.5	400	4	282 300 471 472e			5011579450108
-Chef Robert Irvine Fit Crunch Wafer Protein Bar	533	35.6	22.2	33.3	6.7	4.4	17.8	222	-		45		0817719022403
+Chef Robert Irvine Fit Crunch Wafer Protein Bar	533	35.6	22.2	33.3	6.7	4.4	17.8	222	-		45		0817719022403	bar:45
 Robertson's Golden Shred Marmalade	257	0.1	62.9	0	53	0.1	0	80	4	330 331 440	15		50172511
 AMO ESSERE Senza lattosio Robiola senza lattosio	308	7.5	2.3	30	2.3		22	300	3		100		24102728
-Roberts 4 White Rolls	238	8.6	45.8	1.9	3.3	1.6	0.5	393	4	282 300 471 472e	60		5011579770374
+Roberts 4 White Rolls	238	8.6	45.8	1.9	3.3	1.6	0.5	393	4	282 300 471 472e	60		5011579770374	roll:60
 Roberts Bloomer	254	10	40.3	1.8	3.8	8.2	0.3	400	4	282 300 471 472e			5011579451525
 Robinson's Cheshire Thick soft white loaf	234	8.6	45.7	1	3.5	3.6	0.2	400	-				5011579451501
 Robinsons Fruit Creations Exotic Pineapple, Mango & Passion Fruit	3	0	0	0	0		0		4	202 223 330 445 466		1	5010102240391
 Robinsons Nas Summer Fruits 1ltr	2	0	0	0				12	4	223 296 330 331	100	1	5000147030156
 Robertson`s Robertson's Classic Mincemeat	285	0.8	63.5	2.7	63.2		1.5	36	4	260 300 330	24		50172672
 Robinsons Fruit Cordials Elderflower	17	0	4.2	0	4.2		0	12	-		100	1	5010102341203
-Robinsons Dbl Con Sum Fruits 1.75ltr	2	0	0	0				12	4	202 223 330 331 466 950 955	100	1	5010102115521
+Robinsons Dbl Con Sum Fruits 1.75ltr	2	0	0	0				12	4	202 223 330 331 466 950 955	100	1	5010102115521	drink diluted:100
 Lindt Excellence 85% Cocoa robust dark chocolate	584	12.5	22	46	15	8.3	27	1	3		10		2046906028333
 Roberts Seeded farmhouse	94	3.6	15.9	1.4	1.1	1.7	0.2		-		38		5011579450672
 Robertson's Ayrshire Middle Bacon	300	28.1	0.6	20.6	0.6	0.5	9.7	1000	3	250 252 301 500			5055184204473
 Robinsons Real Fruit Double Strength Orange & Pineapple	1	0	0	0	0		0	8	4	202 223 331 466 950 955		1	5010102115545
 Leaf Mini Robin Eggs	452	0	83.9	12.9	74.2	0	11.3	177	4	129 1400 500	31		0010700500502
 Universal Robina Great Taste White 30g	140	1	25	5	17	1	5	15000	4	101 551 955			4800016021039
-Brave Robot Vanilla ‘N Cookies Frozen Dairy Dessert	263	3.4	22	18.6	17.8	0.8	10.2	178	4	322 410 471 500	118		0810050430067
+Brave Robot Vanilla ‘N Cookies Frozen Dairy Dessert	263	3.4	22	18.6	17.8	0.8	10.2	178	4	322 410 471 500	118		0810050430067	cup:177
 Robert Irvine’s FitCrunch Wafer	533	35.6	22.2	35.6	0	0	24.4	78	4	171 322 330 500 955 960 965	45		0817719022823
 Robert Rothschild roasted pineapple & habanero sauce	194	0	50	0	47.2		0	0	4	330 415			0011246999225
-Boar's Head Robust Italian Chicken Sausage	179	17.9	3.6	10.7		1.2	2.4	738	4	392	84		0042421140132
-Chef Robert Irvine's FIT CRUNCH Caramel Peanut High Protein Baked Bar	413	34.8	30.4	17.4	6.5	2.2	8.7	435	4	150c 160a 202 322 330 407 420 422 428 471 500 955 965	46		0817719020447
+Boar's Head Robust Italian Chicken Sausage	179	17.9	3.6	10.7		1.2	2.4	738	4	392	84		0042421140132	link:84
+Chef Robert Irvine's FIT CRUNCH Caramel Peanut High Protein Baked Bar	413	34.8	30.4	17.4	6.5	2.2	8.7	435	4	150c 160a 202 322 330 407 420 422 428 471 500 955 965	46		0817719020447	bar:46
 Pinnacle Group Robusto Italian Dressing	219	0	12.5	18.8	9.4	0	3.1	969	4	385 415	32		0041321006289
 Robinson Fresh Ataulfo Mangos	65	0.6	17	0		1.8					165		0095829601262
-Baskin Robbins Ice Cream Bar	349	3.2	38.1	20.6	27	1.6	15.9	143	4	102 110 1520 160b 202 319 322 401 407 412 433 466 471 500	63		0852455005211
+Baskin Robbins Ice Cream Bar	349	3.2	38.1	20.6	27	1.6	15.9	143	4	102 110 1520 160b 202 319 322 401 407 412 433 466 471 500	63		0852455005211	bar:63
 Robert Rothschild Farm Horseradish Sauce	400	0	20	30	0	0	0	600	4	415	5		0011246180555
-Premier Group Robertson's, Classic Mincemeat	307	1.3	64	3.3	62.7	1.3	1.3	7	4	260 330	75		0062058168385
+Premier Group Robertson's, Classic Mincemeat	307	1.3	64	3.3	62.7	1.3	1.3	7	4	260 330	75		0062058168385	cup:300
 Robert Irvine's Fit Crunch Chocolate Brownie	457	34.8	34.8	23.9	6.5	2.2	15.2	304	4	160a 171 202 306 322 420 422 428 471 500 955 965	46		0817719022953
 Robin Hood Bread Flour Homestyle White	367	13.3	73.3	0	0		0	0	4	101 1100			0059000015194
-Baskin robbins Wild 'N Reckless Sherbert	145	1.7	29.9	2.1	23.1	0	1.3	26	4	160a 330 410 412 460	117		0852455005518
+Baskin robbins Wild 'N Reckless Sherbert	145	1.7	29.9	2.1	23.1	0	1.3	26	4	160a 330 410 412 460	117		0852455005518	cup:175.7
 Chef Robert Irvine's Fit Crunch Chocolate Chip Cookie Dough	447	34.1	30.7	18.2	6.8	2.3	9.1	557	4	160a 202 306 322 420 422 428 471 500 955 965	88		0839138002545
 Fresh & Easy Neighborhood Market Sidra La Robla	155	5.5	17.3	8.2	1.8	1.8	4.5	259	4	160b	110		20042172
-Red Robin Seasoned Steak Fries	129	2.4	21.4	3	1.2	2.4	0.6	464	4	1400 160b 160c 415 450 500	84		0043301611117
+Red Robin Seasoned Steak Fries	129	2.4	21.4	3	1.2	2.4	0.6	464	4	1400 160b 160c 415 450 500	84		0043301611117	piece:8.4
 Rob Salamida Original state fair spiedie sauce and marinade	167	0	3.3	16.7			3.3	1270	4	621	15	1	0033481000061
 Roberts Ferry Nut Caramel Popcorn	393	3.6	89.3	3.6	71.4		0	143	-				0052031709063
 Robinsons Orange And mango	8	0	0.7	0.7	0.7	0.3	0	64	4	202 223 330 331 951 954	100	1	5000147030262
 Roby's 100% Pure Maple Syrup	200	0	53	0	53		0	5	2				0046567008820
 Shady Maple Farms 100% Pure Organic Maple syrup U.S. Grade A Dark Color, Robust taste	367	0	90	0	80			7	2		30	1	0066676320514
 Vegan Rob's Sorghum Cauliflower Puffs	500	10.7	57.1	25	3.6	3.6	1.8	607	4		28		0859941005915
-Baskin Robbins Chocolate Ice Cream With Marshmallows & Almonds	250	4.5	31.8	13.6	23.9	2.3	6.8	104	4	407 412 428 433 466 471	88		0852455005129
-Baskin Robbins Coffee Ice Cream With Roasted Almonds	243	4.7	28.4	13.1	20.4	0.9	6.5	71	4	1520 202 407 412 433 466 471	107		0852455005044
-Baskin Robbins Ice Cream	284	5.7	27.3	18.2	19.3	2.3	8	150	4	407 412 433 466 471	88		0852455005075
-Baskin Robbins Mint Chocolate Chip Ice Cream	234	3.4	25	13.6	20.4	1.1	9.1	75	4	160a 322 407 412 433 466 471	107		0852455005013
-Made-Eith Organic Dark Color Robust Taste Grade A Maple Syrup	367	0	88.3	0	88.3	0	0	8	2		60	1	0814343020591
+Baskin Robbins Chocolate Ice Cream With Marshmallows & Almonds	250	4.5	31.8	13.6	23.9	2.3	6.8	104	4	407 412 428 433 466 471	88		0852455005129	cup:176
+Baskin Robbins Coffee Ice Cream With Roasted Almonds	243	4.7	28.4	13.1	20.4	0.9	6.5	71	4	1520 202 407 412 433 466 471	107		0852455005044	cup:160.5
+Baskin Robbins Ice Cream	284	5.7	27.3	18.2	19.3	2.3	8	150	4	407 412 433 466 471	88		0852455005075	cup:176
+Baskin Robbins Mint Chocolate Chip Ice Cream	234	3.4	25	13.6	20.4	1.1	9.1	75	4	160a 322 407 412 433 466 471	107		0852455005013	cup:160.5
+Made-Eith Organic Dark Color Robust Taste Grade A Maple Syrup	367	0	88.3	0	88.3	0	0	8	2		60	1	0814343020591	cup:240
 Red Robin Crispy Onion Rings	269	3.9	32	14.1	2.6	1.3	2.6	573	4		94		0043301611193
-Robert Irvine's Fit Crunch Wafer	533	35.6	22.2	33.3	6.7	4.4		222	4	322 500 955 960 965	45		0817719022427
-Baskin Robbins Baseball Nut Vanilla Flavored Ice Cream	250	3.4	29.6	12.5	21.6	0	6.8	102	4	102 110 330 331 401 407 412 433 466 471	88		0852455005280
-Baskin Robbins Ice Cream Bars	317	3.2	28.6	22.2	22.2	1.6	14.3	63	4	102 133 322 407 412 433 466 471	63		0852455005297
+Robert Irvine's Fit Crunch Wafer	533	35.6	22.2	33.3	6.7	4.4		222	4	322 500 955 960 965	45		0817719022427	bar:45
+Baskin Robbins Baseball Nut Vanilla Flavored Ice Cream	250	3.4	29.6	12.5	21.6	0	6.8	102	4	102 110 330 331 401 407 412 433 466 471	88		0852455005280	cup:176
+Baskin Robbins Ice Cream Bars	317	3.2	28.6	22.2	22.2	1.6	14.3	63	4	102 133 322 407 412 433 466 471	63		0852455005297	bar:63
 C.H. Robinson Sweet Potatoes	77	1.5	20	0	4.6	3.1		54	1		130		0095829400193
-Coombs Family Farms Organic Maple Syrup Grade A Dark Color Robust Taste	333	0	88.3	0	88.3	0	0	8	2		60	1	0710282429160
-Culinary circle, black tea, english breakfast, a rich and robust	0	0	0	0	0			0	1		2		0041130387197
+Coombs Family Farms Organic Maple Syrup Grade A Dark Color Robust Taste	333	0	88.3	0	88.3	0	0	8	2		60	1	0710282429160	cup:240
+Culinary circle, black tea, english breakfast, a rich and robust	0	0	0	0	0			0	1		2		0041130387197	tea bag:2
 King Cheese Shanklish, robust	257	16.1	0	21.4	0	0	15	1339	3	202	28		0833404000556
-Robbie's Worcestershire	100	0	20	0	20	0	0	400	4	150c	5		0073446000354
+Robbie's Worcestershire	100	0	20	0	20	0	0	400	4	150c	5		0073446000354	tsp:5
 Roberts Premium Long Grain Enriched Rice	356	6.7	80	0			0		-		45		0030582111054
 Robinson Beverages Boba, Bubble Tea, Green Tea, Lychee Bobas	50	0	11.7	0.6	8.3	0	0	8	4	102 133 202 296 327 330 340 401 415 440 554	240	1	0853409005011
-Robinsons Barley water drink	100	0	22.2	0	20			11	4	202 223 954	45	1	0699632001051
-Robinsons, fruit shoot, juice drink, strawberry and grape, strawberry	5	0	1	0	1			38	4	202 330 331 950 955	300	1	0699632002263
-Snyder's of hanover, oktoberfest crispy & robust pretzels	429	10.7	71.4	10.7	0	3.6	0	964	3		28		0077975091340
+Robinsons Barley water drink	100	0	22.2	0	20			11	4	202 223 954	45	1	0699632001051	tbsp:15
+Robinsons, fruit shoot, juice drink, strawberry and grape, strawberry	5	0	1	0	1			38	4	202 330 331 950 955	300	1	0699632002263	container:300
+Snyder's of hanover, oktoberfest crispy & robust pretzels	429	10.7	71.4	10.7	0	3.6	0	964	3		28		0077975091340	pretzel:28
 ROBINSONS FRUIT Creations TANGY APPLE & RHUBARB Ti	3	0	0	0					4	163 296 955	100	1	5010102245372
 Whoppers Robin Eggs	433	0	80	13.3	66.7	0	13.3	167	4	102 129 133 322 500 502 903			0010700066954
-Chef Robert Irvine’s High Protein Baked Bar, Chocolate Peanut Butter	413	34.8	30.4	17.4	17.4	2.2	8.7	435	4	160a 202 306 322 420 422 428 500 955 965	46		0817719023257
+Chef Robert Irvine’s High Protein Baked Bar, Chocolate Peanut Butter	413	34.8	30.4	17.4	17.4	2.2	8.7	435	4	160a 202 306 322 420 422 428 500 955 965	46		0817719023257	bar:46
 Field day organic dark color robust taste maple syrup	367	0	90	0	80						30	1	0042563602604
-Highland Sugarworks Pure New England Maple Syrup Grade A Dark Color Robust Taste	367	0	90	0	80			17	2		30	1	0740537022303
-Rob's Backstage Rings Rob's Backstage Cheddar Cheese Puffed Rings	500	7.1	67.9	21.4	7.1	3.6	1.8	1040	4		28		0850047701640
-Roberts Famous Chicken Salad	301	19.4	5.4	22.6	4.3	0	3.8		-		93		0075217131960
-Roberts Famous Light Chicken Salad	194	18.3	8.6	9.7	6.5	0	1.6	387	-		93		0075217131977
-Robervine's FitCrunch	333	34.1	26.1	25	2.3	3.4	14.8	466	4	1200 160a 171 306 322 330 340 422 428 471 500 955 965	88		0817719021000
-Robert Irvine's FITCRUNCH Dipped Brownie	400	30	37.5	17.5	10	10	10	475	-		40		0628308420254
+Highland Sugarworks Pure New England Maple Syrup Grade A Dark Color Robust Taste	367	0	90	0	80			17	2		30	1	0740537022303	tbsp:15
+Rob's Backstage Rings Rob's Backstage Cheddar Cheese Puffed Rings	500	7.1	67.9	21.4	7.1	3.6	1.8	1040	4		28		0850047701640	piece:2.8
+Roberts Famous Chicken Salad	301	19.4	5.4	22.6	4.3	0	3.8		-		93		0075217131960	cup:279.3
+Roberts Famous Light Chicken Salad	194	18.3	8.6	9.7	6.5	0	1.6	387	-		93		0075217131977	cup:279.3
+Robervine's FitCrunch	333	34.1	26.1	25	2.3	3.4	14.8	466	4	1200 160a 171 306 322 330 340 422 428 471 500 955 965	88		0817719021000	bar:88
+Robert Irvine's FITCRUNCH Dipped Brownie	400	30	37.5	17.5	10	10	10	475	-		40		0628308420254	brownie:40
 C.H. Robinson Jersey & Fresh, Green Peppers	17	0.7	4	0	2.7	1.4	0	27			148		0095829421280
-Robusto Italian Dressing & Marinade	267	0	13.3	23.3	10	0	3.3	1118	4	415	30	1	0021130479559
-Chef Robert Irvine’s Fit Crunch Wafer	533	35.6	22.2	35.6	8.9	2.2	26.7	156	-		45		0817719022502
-Cucina Moderna Robust Marinara Sauce	72	0.8	4.8	5.6	2.4	0.8	0.8	424	-		125		0036200431788
+Robusto Italian Dressing & Marinade	267	0	13.3	23.3	10	0	3.3	1118	4	415	30	1	0021130479559	tbsp:15
+Chef Robert Irvine’s Fit Crunch Wafer	533	35.6	22.2	35.6	8.9	2.2	26.7	156	-		45		0817719022502	bar:45
+Cucina Moderna Robust Marinara Sauce	72	0.8	4.8	5.6	2.4	0.8	0.8	424	-		125		0036200431788	cup:250
 Hidden Valley Robusto Creamy Caesar	306	2.4	7.1	30.6	4.7	0	5.9	965	-				0026700683886
 Organic pure 100% grade A maple syrup, dark robust	367	0	90	0	80		0		2				0850034592282
-Robert Irvine’s Fit Crunch High Protein Baked Bar (Milk & Cookies)	457	34.8	32.6	23.9	6.5	2.2	17.4	293	-		46		0817719021567
+Robert Irvine’s Fit Crunch High Protein Baked Bar (Milk & Cookies)	457	34.8	32.6	23.9	6.5	2.2	17.4	293	-		46		0817719021567	bar:46
 Robert Rothschild Farm Apple cinnamon fruit spread	150	0	40	0	40		0	0	-				0011246794530
-Robin Hood Chocovainilla	261	3	30	14.4	21.1	0.4	7.8	57	-		90		7702011091796
+Robin Hood Chocovainilla	261	3	30	14.4	21.1	0.4	7.8	57	-		90		7702011091796	ice-cream:90
 Robinsons fruit drink apple blackcurrant no added sugar	0	0	1	0	1		0	0	-				0699632000665
-Vinut Coffee Drinks, Vietnamese Arabica & Robusta Bran, Iced Coffee	48	0.4	9.6	0.8	9.2	0	0.4	36	-		250	1	8935330211579
-Whoppers Mini robin eggs	452	0	83.9	12.9	71	0	11.3	145	-		31		0010700066961
+Vinut Coffee Drinks, Vietnamese Arabica & Robusta Bran, Iced Coffee	48	0.4	9.6	0.8	9.2	0	0.4	36	-		250	1	8935330211579	can:250
+Whoppers Mini robin eggs	452	0	83.9	12.9	71	0	11.3	145	-		31		0010700066961	plece:1.7
 Yogi Rich & Robust Morning Vitality	0	0	0	0	0	0	0	0	-				0076950208650
-Robert Irvine Fitcrunch Delights Cinnamon Roll Protein Bar	385	30.8	33.3	15.4	2.6	7.7	7.7	718	-		39		0817719023073
+Robert Irvine Fitcrunch Delights Cinnamon Roll Protein Bar	385	30.8	33.3	15.4	2.6	7.7	7.7	718	-		39		0817719023073	bar:39
 Roberto grass fed beef stick	307	30.7	3.1	18.4	0		7.7	1288	-		33		0070411614721
 Baskin Robins India Dutch Chocolate	219	3.9	23.9	11.5	21.7	0.7	6.6	58	-		59		8906006852495
-Robert Irvine's FitCrunch Chocolate Peanut Butter High Protein Baked Bar	413	34.8	30.4	17.4	6.5	2.2	8.7	435	-		46		0839138004464
+Robert Irvine's FitCrunch Chocolate Peanut Butter High Protein Baked Bar	413	34.8	30.4	17.4	6.5	2.2	8.7	435	-		46		0839138004464	bar:46
 Robert Irvine’s Fit Crunch Chocolate Peanut Butter	413	34.8	30.4	17.4	6.5	2.2	8.7	435	-		46		0839138003016
-Roberta's Famous Original	244	10.2	31.8	8.5	1.7	2.3	4.5	551	-		176		0676351477411
+Roberta's Famous Original	244	10.2	31.8	8.5	1.7	2.3	4.5	551	-		176		0676351477411	pizza:352
 Robinsons Lemon Lime & Ginseng	1	0	0	0	0		0		4	202 223 300 330 331 414 950 955			96199862
 Robby bubble Raspberry	40	0	10	0	10		0		-			1	8595004610420
-Robertshaws Sunflower Oil Cooking Spray	465	0.5	3	50	0.5		5.5	20	2			1	10754146
-Roberts White Sliced Bread	236	8.5	47.3	0.9	3.6	2.8	0.2	354	4	282 300 471 472e	50		5011579450078
+Robertshaws Sunflower Oil Cooking Spray	465	0.5	3	50	0.5		5.5	20	2			1	10754146	spray:0.2
+Roberts White Sliced Bread	236	8.5	47.3	0.9	3.6	2.8	0.2	354	4	282 300 471 472e	50		5011579450078	slice:50
 Robinsons MINI summer fruits	1	0	0	0	0	0	0	12	4	163 202 223 330 331 950 955		1	96198605
 Robinsons orange double strength	5	0	0	0	0		0		4	127 202 223 330 331 444 445 466 950 955			5010102244474
 Robinsons Refresh'd Raspberry & Apple	9	0	2	0	2		0	0	4	163 960	250	1	5010102119819
 Robinsons Boost Dilute	1	0	0	0	0		0	20	4	163 202 223 330 331 950 955		1	96199848
 Robertshaws Pickled Crinkle Cut Beetroot	48	2.5	7.9	0.1	7.9	1.5	0	360	4		40		10356104
-usda organic Butternut Mountain Farm Organic Vermont Maple Syrup Grade A Dark Color Robust	333	0	88.3	0	88.3			8	2		60	1	0008577002786
+usda organic Butternut Mountain Farm Organic Vermont Maple Syrup Grade A Dark Color Robust	333	0	88.3	0	88.3			8	2		60	1	0008577002786	tbsp:15
 Cadbury Dairy Milk Little Robins	535	7.3	57	31	56	2.1	18	96	4	442 476			7622201798956
 Robin Hood Brodie Self Rising Cake & Pastry Flour	333	10	73.3	0	0	3.3	0	1067	-		30		0059000014845
 Robinsons blackberry&blueberry	9	0	1.8	0	1.8	0	0		-			1	5010102243811
-Baskin-Robbins Baskin Robbins Chocolate chip ice cream sandwich 4pk	168	1.6	25.6	6.4	15.2	0.8	4	84	-		125	1	0055000216777
+Baskin-Robbins Baskin Robbins Chocolate chip ice cream sandwich 4pk	168	1.6	25.6	6.4	15.2	0.8	4	84	-		125	1	0055000216777	sandwich:125
 Robinsons Vitality	1	0	0	0	0	0	0		4	202 223 300 330 331 414 950 955		1	96199855
 Robert Timms Espresso dark coffee	1	0.2	0.3	0	0		0	0	-				9325121003770
 Roberts 4 Wholemeal Rolls	237	11.8	37.5	3	1.9	6.6	0.7	400	-				5011579250982
-Robinsons Orange And Pineapple Double Strength Squash	1	0	0	0	0	0	0	8	4	202 330 331 466 950 955	250	1	5010102245181
-Baskin Robins Baskin Robbins chocolate mousse royale sandwich	184	2.4	26.4	7.2	14.4	0.8	4	92	-		125	1	0055000217392
+Robinsons Orange And Pineapple Double Strength Squash	1	0	0	0	0	0	0	8	4	202 330 331 466 950 955	250	1	5010102245181	ml diluted:1
+Baskin Robins Baskin Robbins chocolate mousse royale sandwich	184	2.4	26.4	7.2	14.4	0.8	4	92	-		125	1	0055000217392	sandwich:125
 Robinsons summer fruits	2	0	0	0	0		0		4	202 223 331 466 950 955			5010102242876
-Baskin Robbins Caramel Ribbon Sandwich Ice Cream	168	1.6	28	5.6	16	0	2.8	104	-		125	1	0055000216838
+Baskin Robbins Caramel Ribbon Sandwich Ice Cream	168	1.6	28	5.6	16	0	2.8	104	-		125	1	0055000216838	sandwich:125
 Baskin Robbins Ice Cream Sandwich - Chocolate Mousse Royale	184	2.4	26.4	7.2	14.4	0.8	4	92	-		125	1	0055000216807
 Baskin Robins New York Cheesecake Cube	558	5.8	51.9	38.5	21.2	5.8	32.7	250	-		52		8809288634707
-Chef Robert Irvine’s Fit Crunch	457	34.8	32.6	21.7	17.4	2.2	17.4	250	-		46		0628308420216
+Chef Robert Irvine’s Fit Crunch	457	34.8	32.6	21.7	17.4	2.2	17.4	250	-		46		0628308420216	bar:46
 Robbinsons Peach and mango juice	5	0	1	0	1	0	0		-				5010102243736
-Robert Irvine Baked Protein Bars Mint Chocolate Chip	413	34.8	34.8	17.4	6.5	2.2	8.7	435	-		46		0817719022021
-Robinson’s Organic Maple Syrup	350	0	88.3	0	85	0	0	0	2		60	1	0816118006663
-Baskin Robins Baskin Robbins Chocolate Mouse royale	138	1.6	17	6.9	12.8	0.5	4.8	56	-		188	1	0055000217002
-Baskin-Robbins Chocolate Chip Cookie Dough	144	1.1	19.1	6.9	13.8	0.5	3.7	51	4	150c 407 410 412 466 471 500	188	1	0055000217064
+Robert Irvine Baked Protein Bars Mint Chocolate Chip	413	34.8	34.8	17.4	6.5	2.2	8.7	435	-		46		0817719022021	bar:46
+Robinson’s Organic Maple Syrup	350	0	88.3	0	85	0	0	0	2		60	1	0816118006663	cup:240
+Baskin Robins Baskin Robbins Chocolate Mouse royale	138	1.6	17	6.9	12.8	0.5	4.8	56	-		188	1	0055000217002	cup:250.7
+Baskin-Robbins Chocolate Chip Cookie Dough	144	1.1	19.1	6.9	13.8	0.5	3.7	51	4	150c 407 410 412 466 471 500	188	1	0055000217064	cup:250.7
 Baskin Robbins Cotton Candy Ice Cream	117	1.1	14.9	5.9	12.8	0	3.7	40	-		188	1	0055000217040
 Baskin Robbins Zzon Tteok Cream Pie	415	4.5	67.4	14	27.3		6.1	208	-		22		8809288635773
-Chef Robert Irvine’s Protein Bar Chocolate Peanut Butter	413	34.8	30.4	17.4	17.4	2.2	8.7	435	-		46		0817719011285
-Good Robot Ultra DAYLIGHT	23	0.3	5.4	0	1.1	0	0	28	-		355	1	0798339872633
-Great Value Pork Rob Singles	193	12.1	11.4	11.4	9.3	0.7	5	450	-		140		0627735277073
+Chef Robert Irvine’s Protein Bar Chocolate Peanut Butter	413	34.8	30.4	17.4	17.4	2.2	8.7	435	-		46		0817719011285	bar:46
+Good Robot Ultra DAYLIGHT	23	0.3	5.4	0	1.1	0	0	28	-		355	1	0798339872633	can:355
+Great Value Pork Rob Singles	193	12.1	11.4	11.4	9.3	0.7	5	450	-		140		0627735277073	rib:46.7
 Private Stock- Chef Robert Roasted Red Pepper Aioli	667	0.7	0	73.3			6.7	500	-		15	1	0833537600050
-Robert Irvine Caramel Peanut	435	37	30.4	21.7	8.7	4.3			-		46		0628308420148
-Robert Irvines Fit Crunch 6 Layer Baked Protein Bar	457	34.8	32.6	21.7	6.5	2.2	13	500	-		46		0628308420124
+Robert Irvine Caramel Peanut	435	37	30.4	21.7	8.7	4.3			-		46		0628308420148	bar:46
+Robert Irvines Fit Crunch 6 Layer Baked Protein Bar	457	34.8	32.6	21.7	6.5	2.2	13	500	-		46		0628308420124	bar:46
 Robert Menz Violet Crumble Nuggets	500	5	57.5	27.5	55	0	17.5	138	-		40		0833110000123
 Robertsons Strawberry Seedless Jam	240	0.5	59	0.5	59		0.1	31	-		100		5016935000966
-Robertson’s Candy Chicken Bones	400	1	87.5	6.2	67.5	2.5	3.8	5	-		40		0056154000106
+Robertson’s Candy Chicken Bones	400	1	87.5	6.2	67.5	2.5	3.8	5	-		40		0056154000106	piece:3.1
 Robinsons Immunity	1	0	0	0	0	0	0		-				96199879
 Robinsons Orange and pineapple	6	0	0	0	0		0		-				5010102244269
 Robinsons Strawberry, Cucumber & Mint	15	0	3.7	0	3.7		0		-				5010102242029
-Robyn’s Gluten Free Vegan Peanut Butter Balls	545	15.9	31.8	40.9	13.6	11.4	15.9	216	-		44		0847052031183
-Rose & Robin Chocolate Truffle	538	2.6	64.1	30.8	61.5	0	20.5	51	-		39		0771290039444
+Robyn’s Gluten Free Vegan Peanut Butter Balls	545	15.9	31.8	40.9	13.6	11.4	15.9	216	-		44		0847052031183	bal:22
+Rose & Robin Chocolate Truffle	538	2.6	64.1	30.8	61.5	0	20.5	51	-		39		0771290039444	piece:13
 Safeway Boneless Pork Rob Bites	220	15.3	10	13.3	2	0	2	573	-		150		0236553405812
 Robertshaws Robert Shaws Sliced Green Jalapeños	17	1.1	1.3	0.3	0.3	2.3		1180	-		30		10647394
-Baskin Robbins Chocolate Chip Ice Cream Sandwich	168	1.6	25.6	6.4	12	0.8	4	104	-		125	1	0220142777770
-Baskin Robbins Ice cream sandwiches	168	1.6	28	5.6	16	0	2.8	104	-		125	1	0055000218016
+Baskin Robbins Chocolate Chip Ice Cream Sandwich	168	1.6	25.6	6.4	12	0.8	4	104	-		125	1	0220142777770	sandwich:125
+Baskin Robbins Ice cream sandwiches	168	1.6	28	5.6	16	0	2.8	104	-		125	1	0055000218016	sandwich:125
 Baskin Robbins Jamoca Almond Fudge	154	3.2	18.1	8.5	13.3	0.5	3.7	43	-		188	1	0036631007965
 Baskin Robbins Mango Tango Ice Cream	133	1.1	19.4	5.6	16.1	0	3.3	36	-		180		0055000217088
 Baskin Robins Ice Cream	144	1.1	20.6	6.1	15.6	0.6	3.9	64	-		180		0005500021702
 Baskin Robins Mango Tango Ice Cream	133	1.1	19.4	5.6	16.1	0	3.3	36	-		180		0055000217081
-Baskin-Robbins Very Very Strawberry	558	5.8	57.7	32.7	34.6	1.9	28.8	106	-		52		8809288634806
-Chef Robert Irvine's Protein Bar Chocolate Chip Cookie Dough	457	34.8	34.8	23.9	6.5	2.2	17.4	283	-		46		0177196022380
-David Roberts Cajun Mix	520	14	48	30	24	8	4	600	-		50		0067261146359
-David Roberts Chocolate Popcorn & Nut MIX	520	12	52	30	42	4	8	110	-		50		0067261599445
-David Roberts Fine Foods Hot Honey Peanuts	500	14	48	30	40	2	1	190	-		50		0067261314604
-David Roberts Peanut Galore Mix	560	16	44	36	36	4	10	340	-		50		0067261113672
-David Roberts Praline Nut Mix With Cashews	500	14	50	28	50	6	5	340	-		50		0067261592828
+Baskin-Robbins Very Very Strawberry	558	5.8	57.7	32.7	34.6	1.9	28.8	106	-		52		8809288634806	package:52
+Chef Robert Irvine's Protein Bar Chocolate Chip Cookie Dough	457	34.8	34.8	23.9	6.5	2.2	17.4	283	-		46		0177196022380	bar:46
+David Roberts Cajun Mix	520	14	48	30	24	8	4	600	-		50		0067261146359	cup:100
+David Roberts Chocolate Popcorn & Nut MIX	520	12	52	30	42	4	8	110	-		50		0067261599445	cup:150.2
+David Roberts Fine Foods Hot Honey Peanuts	500	14	48	30	40	2	1	190	-		50		0067261314604	cup:100
+David Roberts Peanut Galore Mix	560	16	44	36	36	4	10	340	-		50		0067261113672	cup:150.2
+David Roberts Praline Nut Mix With Cashews	500	14	50	28	50	6	5	340	-		50		0067261592828	cup:100
 David Roberts Roasted Delude Mixed Nuts	620	16	24	52					-				0067261110220
-David Roberts Street corn Mix	520	16	40	34	4	6	8	780	-		50		0067261113689
-Deluxe Strong And Robust Smoked Scottish Salmon	161	24	0.6	6.9	0.4	0.4	1.5	1389	-		100		4335619226005
+David Roberts Street corn Mix	520	16	40	34	4	6	8	780	-		50		0067261113689	cup:100
+Deluxe Strong And Robust Smoked Scottish Salmon	161	24	0.6	6.9	0.4	0.4	1.5	1389	-		100		4335619226005	pack:200
 Good Leaf Robust Romaine	18	0.9	3.5	0	0.9	1.8	0	9	-		113		0628308082483
-Robern Menz (MFG) Pty Violet Crumble Dark - Bite Sized Cubes	450	2.5	70	17.5	57.5	0	0	250	-		40		0864220000185
-Robert Irvine Fit Crunch	457	37	32.6	21.7	4.3	2.2	17.4	272	-		46		0628308420179
-Robert Irvine Milk And Cookies Fit Crunch	457	37	32.6	21.7	4.3	2.2	17.4	272	-		46		0628308420186
-Robert Irvine Mint Chocolate Chip Protein Bar	413	34.8	34.8	17.4	6.5	2.2	8.7	435	-		46		0817719022014
-Robert Irvines FitCrunch Mint Protein Bar	457	34.8	32.6	21.7	8.7	2.2	17.4	250	-		46		0628308420162
-Robert Irvine’s Chocolate Peanut Butter Protein Bar	413	34.8	30.4	17.4	6.5	2.2	8.7	435	-		46		0817719021918
-Robin Good Pizza Style Flour	367	13.3	73.3	1.7	0	3.3	0.3	0	-		30		0059000873343
-Robin Hood Devil’s Chocolate Food Cake Mix	364	5.5	80	4.5	40	3.6	1.8	800	-		55		0059000017525
-Robin hood Easy Blend Flour	333	13.3	73.3	1		3.3	0.3	3	-		30		0059000035024
-Rose & Robin Milk Chocolate Bunny	500	5.3	68.4	23.7	65.8	2.6	13.2	39	-		38		0771058809494
-Rose & Robin Spring Gummy Mix	351	5.4	81.1	0	51.4	0	0	14	-		37		0771058805809
-Rose And Robin Heart Shaped Jelly Beans Candy	375	0	95	0	75	0		12	-		40		0771290039420
+Robern Menz (MFG) Pty Violet Crumble Dark - Bite Sized Cubes	450	2.5	70	17.5	57.5	0	0	250	-		40		0864220000185	piece:13.3
+Robert Irvine Fit Crunch	457	37	32.6	21.7	4.3	2.2	17.4	272	-		46		0628308420179	bar:46
+Robert Irvine Milk And Cookies Fit Crunch	457	37	32.6	21.7	4.3	2.2	17.4	272	-		46		0628308420186	bar:46
+Robert Irvine Mint Chocolate Chip Protein Bar	413	34.8	34.8	17.4	6.5	2.2	8.7	435	-		46		0817719022014	bar:46
+Robert Irvines FitCrunch Mint Protein Bar	457	34.8	32.6	21.7	8.7	2.2	17.4	250	-		46		0628308420162	bar:46
+Robert Irvine’s Chocolate Peanut Butter Protein Bar	413	34.8	30.4	17.4	6.5	2.2	8.7	435	-		46		0817719021918	bar:46
+Robin Good Pizza Style Flour	367	13.3	73.3	1.7	0	3.3	0.3	0	-		30		0059000873343	tbsp:10
+Robin Hood Devil’s Chocolate Food Cake Mix	364	5.5	80	4.5	40	3.6	1.8	800	-		55		0059000017525	package:110
+Robin hood Easy Blend Flour	333	13.3	73.3	1		3.3	0.3	3	-		30		0059000035024	cup:120
+Rose & Robin Milk Chocolate Bunny	500	5.3	68.4	23.7	65.8	2.6	13.2	39	-		38		0771058809494	emballage:152
+Rose & Robin Spring Gummy Mix	351	5.4	81.1	0	51.4	0	0	14	-		37		0771058805809	piece:5.3
+Rose And Robin Heart Shaped Jelly Beans Candy	375	0	95	0	75	0		12	-		40		0771290039420	piece:2.7
 Rose And Robins Solid Milk Chocolate Eggs	512	4.7	69.8	23.3	65.1	2.3	14	47	-		43		0771058809487
 Rose Robin Biscuits	500	6.2	65.6	25	25	3.1	12.5	62	-		32		0771290038676

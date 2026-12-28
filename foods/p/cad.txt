@@ -2,7 +2,7 @@ Cadbury Bourn Vita 500Gram Pauch	284	5.1	59.3	0.4	35.2	17.8	0.4	17	4	100 1200 15
 Cadbury Original Oreo	483	5.2	71.9	19.6	38.9		9.7	420	4	322	100		7622202225512
 Cadbury Bournville Dark Chocolate	525	4.3	60	28	58	6.2	16	4	4	322 476	100		7622210249661
 Cadbury Bournville Cocoa	56	3.8	4.9	1.9	4.9	0.7	1.3	47	1	501	204		5034660021445
-Cadbury Dairy Milk	535	7.3	57	30	56	2.1	18	96	4	442 476	28		7622300845759
+Cadbury Dairy Milk	535	7.3	57	30	56	2.1	18	96	4	442 476	28		7622300845759	chunk:4.6
 Cadbury Brunch bar choc chip	427	6.1	65	16	27	4.7	8.3	212	4	322 420 471 476	32		7622201824334
 Cadbury Dairy milk fruit & nut	500	7.8	55	27	54	3.2	13	45	4	442 476			7622201783297
 Cadbury Creme Egg	442	3.1	72	15	65	1.1	8.9	60	4	160c 442	40		7622210344205
@@ -10,19 +10,19 @@ Cadbury Dairy milk chocolate bar	528	7.3	56	30	56	2.1	18	80	4	322 476	100		76223
 Cadbury Dairy Milk Little Bar	533	7.3	57	30	56	2.1	18	96	4	442 476	18		96119341
 Cadbury Shots	475	1.6	77.7	18.2	73.4		18	10	4				7622202307171
 Ker Cadélac Le Moelleux	437	5.9	48	25	26	1.9	2.2	372	4	336 500	20		3259426021053
-Cadbury Brunch Chunky Choc Chips	429	6.1	64.3	16.4	27.5	4.6	8.6	211	4	420 422 471	28		7622202254291
+Cadbury Brunch Chunky Choc Chips	429	6.1	64.3	16.4	27.5	4.6	8.6	211	4	420 422 471	28		7622202254291	bar:28
 Ker Cadélac Madeleines Extra Moelleuses Nature	468	5.3	51	27	26	0	2.3	400	4	322 330 420 422 450 500	25		3259421340012
-Cadbury Brunch bar raisin	444	8	57.7	19.1	35.6	5.4	3.4	86	4	322 420 422 471 476	70		7622201824198
+Cadbury Brunch bar raisin	444	8	57.7	19.1	35.6	5.4	3.4	86	4	322 420 422 471 476	70		7622201824198	bar:70
 Cadbury Dairymilk buttons	537	6.7	56.7	30	56.7	3.3	16.7	100	4	442	30		7622210286956
 Cadbury Brunch Choc Chip	428	6.2	65	16	28	4.5	8.5	240	4	322 420 422 471 476	28		7622202219214
 Cadbury Buttons X5	535	7.3	57	30	8.1	2.1	18	96	4	442	100		7622210296450
-Cadbury Dairy Milk Freddo Chocolate Bar	530	7.5	56.5	30.5	56	0.7	18.5	92	4	442 476	18		7622210249555
-Cadbury Milk Chocolate Covered Biscuit Fingers	514	7.1	61.9	27.1	30.5	1.9	14.8	171	4	322 476 500 503	21		0072417161575
-Cadbury Twirl	530	7	58	29	58	2.3	17	100	4	442	22		7622210989246
+Cadbury Dairy Milk Freddo Chocolate Bar	530	7.5	56.5	30.5	56	0.7	18.5	92	4	442 476	18		7622210249555	bar:18
+Cadbury Milk Chocolate Covered Biscuit Fingers	514	7.1	61.9	27.1	30.5	1.9	14.8	171	4	322 476 500 503	21		0072417161575	biscuit:5.2
+Cadbury Twirl	530	7	58	29	58	2.3	17	100	4	442	22		7622210989246	finger:21.5
 Cadbury Minis Mix Eggs	516	5.8	61	27	59	1.9	15		-				12111202
 Cadbury Caramilk	480	6	62	26	52	2	16	110	4	322 500	50		0061200000603
-Cadbury Mini Eggs	500	5	67.5	22.5	65	2.5	15	62	4	102 129 133 171 322 414	40		0061200018585
-Cadbury mr. Big	500	2	68	24	54	2	14	110			50		0061200018769
+Cadbury Mini Eggs	500	5	67.5	22.5	65	2.5	15	62	4	102 129 133 171 322 414	40		0061200018585	cup:160
+Cadbury mr. Big	500	2	68	24	54	2	14	110			50		0061200018769	tablette:50
 Ker Cadélac - Marble Cake, 500g (17.6oz)	425	5.8	48	23	29		2.2	360	4	420 450 471 500	20		3259420535013
 Cadbury Milk Chocolate spread	573	4	54	38	53.3	2	8.7	333	4	322	15		5000183501108
 Cadbury DAIRY MILK buttons	535	7.3	57	30	56	2.1	18	96	4	442	20		5034660518679
@@ -35,10 +35,10 @@ Cadbury Brunch Bar	418	5.4	67.9	14.6	31.4	4.3	7.5	186	4	322 420 422 471 476	28		
 Cadbury CARAMILK Salted Caramel	480	6	60	26	52	2	16	280	4	322 500	50		06109224
 Cadbury Caramilk King Size	487	6.4	61.5	25.6	51.3	1.3	15.4	109	4	322 500	78		0061200228373
 Cadbury Dairy Milk Candy Cane	524	7.1	61.9	28.6	59.5	2.4	16.7	83	4	322 901	42		0061200017236
-Cadbury Dairy Milk Chocolate	528	8.3	58.3	30.6	55.6	2.8	19.4	97	-		36		06186922
+Cadbury Dairy Milk Chocolate	528	8.3	58.3	30.6	55.6	2.8	19.4	97	-		36		06186922	bar:18
 Cadbury Eclairs Classic Chocolate Bag	454	4.2	71	17	48	0	9.1	192	4	322 500	100		7622210400079
 Cadbury sandwich SNACK	460	6	52	26	39	0.7	16	400	4	322 476 500	100		7622210170163
-Sltd Cadbury Dairy Milk Caramel 45g	482	4.7	62	23	48	1.3	13	161	4	442 471 476 500	45		7622300743703
+Sltd Cadbury Dairy Milk Caramel 45g	482	4.7	62	23	48	1.3	13	161	4	442 471 476 500	45		7622300743703	bar:45
 Cadbury Flake	525	7.5	58.8	28.2	58.8	2.4	16.5	110	4	442	26		5034660520245
 Ker Cadélac Quatre-Quarts	434	6	48	24	27	2	16	560	4	160 330 450 500	20		3259420001006
 Cadbury Brunch Light GOLDEN HONEY	358	6.5	57.7	8.8	15.4	15	3.8		-		26		7622202254796
@@ -48,11 +48,11 @@ Cadbury Crunchie	466	3.1	71.9	17.5	65.6	1.2	10	288	4	442	32		7622210255396
 Ker Cadélac Madeleines extra moelleuses	465	4.9	50	27	28	2.2	2.6	400	4	330 420 422 450 471 500	1		3259426030666
 Cadbury Dairy milk wholenut	546	8.3	50	34	49	3	16	84	4	442 476	100		96133262
 Cadbury Dairy Milk Silk Bubbly Chocolate	545	7.5	58.5	30	55		20	125	4		20		7622202271861
-Cadia Creamy Peanut Butter	633	26.7	20	46.7	6.7	6.7	6.7	167	2		30		0815369012416
-HAPPY EASTER Cadbury white buttons 1 small egg wit	535	4.8	63	29	63	0	17	157	4	322	91		7622202338250
-Cadbury Lunch Bar	507	6.4	60.9	25.9					-		44		7622202299568
+Cadia Creamy Peanut Butter	633	26.7	20	46.7	6.7	6.7	6.7	167	2		30		0815369012416	tbsp:15
+HAPPY EASTER Cadbury white buttons 1 small egg wit	535	4.8	63	29	63	0	17	157	4	322	91		7622202338250	egg:91
+Cadbury Lunch Bar	507	6.4	60.9	25.9					-		44		7622202299568	g serving:44
 Cadbury Burnt Almond Dark Chocolate Bar	524	7.1	54.8	33.3	45.2	4.8	16.7	12	4	322	42		0061200033243
-Cadbury Curlywurly	456	4.7	71.2	17.7	50.2		9.3	260	4	322 442 471 476 500 509	22		7622201450229
+Cadbury Curlywurly	456	4.7	71.2	17.7	50.2		9.3	260	4	322 442 471 476 500 509	22		7622201450229	bar:21.5
 Cadbury DAIRY MILK Oreo	553	5.3	55.3	34.2	50	0	18.4	132	4	322 442 476 500 503	38		0061200014457
 Cadbury Salted Caramel Plant Bar	537	4.9	61	31.7	48.8	2.4	14.6	159	4	322	41		0061200017359
 Cadbury Snack Size Crispy Crunch	486	5.7	68.6	20	57.1	2.9	8.6	300	4	322 471	35		0061200012910
@@ -61,10 +61,10 @@ Cadbury Wunderbar	517	8.6	55.2	31	44.8	1.7	13.8	181	4	322 500	58		0061200003499
 Cadbury Crispy Crunch	479	6.2	66.7	20.8	56.2	2.1	8.3	292	4	322 471	48		0061200042375
 Cadbury Hazelnut Dairy Milk	548	9.5	52.4	35.7	47.6	2.4	16.7	83	4	322	42		0061200225938
 Cadbury dairy milk Fruit and Nut	509	8.5	56	27.5	54	1.3	15	80	4	442 476	49		7622300743659
-Cadbury Dairy Milk Mini Bars	528	8.3	58.3	30.6	55.6	2.8	19.4	97	4	102 129 133 171 322 414 903	36		0061200019636
-Cadbury Dairy Milk Biscoff	526	7.9	57.9	28.9				145	-		38		0061200020182
-Cadbury Burnt Almond Dark	525	7.5	55	35	45	5	17.5	12	-		40		0061200018387
-Cadbury Fingers	516	6.5	64.5	25.8	35.5	3.2	14.5	194	-		31		0066721029386
+Cadbury Dairy Milk Mini Bars	528	8.3	58.3	30.6	55.6	2.8	19.4	97	4	102 129 133 171 322 414 903	36		0061200019636	tablette:18
+Cadbury Dairy Milk Biscoff	526	7.9	57.9	28.9				145	-		38		0061200020182	tablet:38
+Cadbury Burnt Almond Dark	525	7.5	55	35	45	5	17.5	12	-		40		0061200018387	piece:5
+Cadbury Fingers	516	6.5	64.5	25.8	35.5	3.2	14.5	194	-		31		0066721029386	cookie:5.2
 Cadbury hot chocolate	404	6.4	76	5.8	73	9.3	3.4	8	4	501	18		5034660021537
 Cadbury & More Biscoff	550	5.5	57	33	48	1.5	18	149	4	322 330 442 476 500	28		7622202037122
 Cadbury Dairy Milk Caramel	496	5.4	61	25	50	1.5	15	144	4	442 471 500	29		7622300734824
@@ -73,19 +73,19 @@ Mondelez Cadbury 5 Star	525	7.5	75	22.5	70	2.5	12.5	75	4	442 471 476	40		7622201
 Cadbury DAIRY MILK Freddo	528	7.8	56.1	30.6	55.6	0.6	18.3	0	4	442 476	100		7622210295743
 Cadbury Double Decker	459	3.7	74.1	16.7	55.6	1.5	8.7	72	4	170 322 442 471 503	54		7622210106421
 Cadbury dairy milk chocolate bar wholenut	545	9.2	50.5	33.5	50	1.8	16.5	100	4	442 476	100		5034660003960
-Cadbury Brunch Honey And Oat Bar Light	359	6.7	59	9	15	15	4	21	4	322 420 422 471 476	26		7622202029394
+Cadbury Brunch Honey And Oat Bar Light	359	6.7	59	9	15	15	4	21	4	322 420 422 471 476	26		7622202029394	bar:26
 Cadbury Mini Eggs Milk Chocolate No-Bake Bird Nest Cookies	500	6.2	71.9	21.9	68.8	0	14.1	656	4	102 110 132 322 414 476 500	32		0034000056774
-Cadbury Crunchie Rocks	476	4.7	71	19	54	2	11	256	4	100 442 476	24		7622202257964
-Cadbury Brunch Sweet Raisins	418	5.5	67	15	31	4.3	7.6	189	-		28		7622202254819
+Cadbury Crunchie Rocks	476	4.7	71	19	54	2	11	256	4	100 442 476	24		7622202257964	piece:6
+Cadbury Brunch Sweet Raisins	418	5.5	67	15	31	4.3	7.6	189	-		28		7622202254819	bar:28
 Ker Cadélac Mon Cake Nature	432	5.8	50	23	25	2.6	2	440	4	160 202 330 450 500	20		3259420001945
-J £1 THIS S Cadbury Mini eggs eg Inside 25 e95 g	525	6.8	60	28	59	2	16	87	4	160a 160c 162 163 442 476	95		7622202338557
+J £1 THIS S Cadbury Mini eggs eg Inside 25 e95 g	525	6.8	60	28	59	2	16	87	4	160a 160c 162 163 442 476	95		7622202338557	egg:95
 Cadbury Old Gold Dark Chocolate	555	9.6	36.4	39.2	28.8		24	12	4		25		9300617065920
 Cadbury Instant Hot Chocolate	400	8.6	67.9	7.5	60.7	8.9	5.4	24	4	407 442 471 501 551	28		7622201747558
-Cadbury Dairy Milk Whole Nut	552	8.6	49	35	48	3.3	15	79	4	442 476	20		7622201149574
+Cadbury Dairy Milk Whole Nut	552	8.6	49	35	48	3.3	15	79	4	442 476	20		7622201149574	square:5
 Cadbury Dairymilk Wholenut	554	8.6	49	35	48	3.3	15	79	4	442 476	15		7622300735951
 Cadbury Dairy Milk Caramel nibbles	497	5.7	59	26	52	1.6	15	122	4	442 500	12		7622202257940
 Cadbury Marvellous Creations Dairy Milk Jelly Popping Candy	521	6.3	60	28	57	2	16	88	4	100 162 163 290 322 330 414 442 476 903	27		7622201770419
-Cadbury Boost Chocolate Bar	515	6.2	59.8	28.9	51.5	2.1	18.6	260	4	334 422 442 460 471 500 572	48		5034660522782
+Cadbury Boost Chocolate Bar	515	6.2	59.8	28.9	51.5	2.1	18.6	260	4	334 422 442 460 471 500 572	48		5034660522782	bar:48.5
 Cadbury Picnic Chocolate Bar 4 Pack	479	2.5	60	23	23	45	9.8	2920	4	170 322 442 471 476 500 503	100		7622210989277
 Cadbury dairy milk chocolate tablet oreo	558	5.6	54	35	47	1.3	20	188	4	322 442 476 500 501 503	100		7622210989581
 Cadbury Dairy milk Top Deck	559	6.9	59	29	58.5	17	17	101	4	306 442 476	25		6001065601090
@@ -94,13 +94,13 @@ Cadia Organic Creamy Mushroom Soup	25	1	2.8	1.2	0.2	0.8	1	172	3				0815369013390
 Cadia Organic Honey	286	0	81	0	81		0	0	2		21		0815369014212
 Cadbury dairy milk chocolate daim	525	6.3	57	30.5	57	0.7	17.5	180	4	322 442 476	100		7622210431769
 Cadbury DAIRY MILK buttons 4 PACK Be Treat wise.ne	535	7.6	56.9	30.6	56.2	2.1	17.4	653	4	442	14		7622202256806
-Cadbury Royal Dark Dark Chocolate	500	7.1	60.7	32.1	50	7.1	21.4	0	4	322	28		0034000040339
+Cadbury Royal Dark Dark Chocolate	500	7.1	60.7	32.1	50	7.1	21.4	0	4	322	28		0034000040339	block:5.6
 Cadbury crunchie chocolate bar	466	3.5	73	17	65	1.3	11	284	4	442	100		7622210989482
 Cadbury Timeout Chocolate Bar	527	6.7	60	28	45	2.1	16	140	4	322 442 476 500	100		7622210983251
-Cadbury 5 Star	444	3.3	72.9	15.9	55.5		10.1		-		21		7622202216152
+Cadbury 5 Star	444	3.3	72.9	15.9	55.5		10.1		-		21		7622202216152	bar:21
 Cadbury dairy milk nutty cream 136.5g	571	7.6	52.3	37.1					-				7622202376160
 Cadbury Silk Mousse Chocolate	549	8.7	51.8	34.9	46.9		22.5	18	-		20		7622201762254
-Cadbury Mini Rolls Milk Chocolate	462	4.8	56.8	23.7	43	2.3	11	220	4	322 422 450 471 500	26		5000221602606
+Cadbury Mini Rolls Milk Chocolate	462	4.8	56.8	23.7	43	2.3	11	220	4	322 422 450 471 500	26		5000221602606	roll:26
 Cadbury Chocolatey Indulgence Dairy Milk	550	7.5	55	32.5	52.5	2.5	20	100	4	322	40		0061200016123
 Cadbury Chocolatey Smooth Plant Bar	561	4.9	58.5	34.1	46.3	2.4	17.1	0	4	322	41		0061200017335
 Cadbury Creamy Salted Caramel Dairy Milk	550	7.5	55	32.5	52.5	2.5	20	188	4	102 129 133 322	40		0061200016130
@@ -112,39 +112,39 @@ Cadbury Smooth Vanilla Creme Dairy Milk	550	7.5	57.5	32.5	55	2.5	17.5	100	4	322	
 Cadbury Snack Size Caramilk	476	4.8	61.9	26.2	52.4	0	14.3	107	4	322 500	42		0061200012880
 Cadbury Snack Size Wunderbar	514	8.6	54.3	31.4	42.9	2.9	14.3	186	4	322 500	35		0061200012903
 Cadbury Wunderbar Minis	524	7.1	57.1	31	47.6	2.4	14.3	179	4	322 500	42		0061200012187
-Cadbury Brunch Peanut	446	8.2	60.7	19.6	25	0	0	0	4	322 420 422 471 476	28		7622202219276
+Cadbury Brunch Peanut	446	8.2	60.7	19.6	25	0	0	0	4	322 420 422 471 476	28		7622202219276	bar:28
 Cadbury Almond Dairy Milk	548	9.5	52.4	35.7	47.6	2.4	16.7	83	4	322	42		0061200002201
-Cadbury Easter Egg Hunt Creme Egg Variety Pack	538	7.7	56.4	30.8	53.8	2.6	17.9	90	4	322 442	39		0061200018820
+Cadbury Easter Egg Hunt Creme Egg Variety Pack	538	7.7	56.4	30.8	53.8	2.6	17.9	90	4	322 442	39		0061200018820	piece:6.5
 Cadbury Fruit & Nut Dark Chocolate	474	5.3	60.5	26.3	52.6	5.3	13.2	13	4	322	38		0061200213720
 Cadbury Mint Dairy Milk	524	7.1	57.1	31	54.8	2.4	19	95	4	322	42		0061200056310
-Cadbury Toffee Dairy Milk	548	7.1	59.5	31	54.8	2.4	19	155	4	322	42		0061200226829
+Cadbury Toffee Dairy Milk	548	7.1	59.5	31	54.8	2.4	19	155	4	322	42		0061200226829	square:4.2
 Cadbury Crunchy melts - Oreo Creme	515	4	61	28	39	2	9.8	228	4	322 422 450 500 503			7622201148553
-Cadbury Dairy Milk Chocolate Mini Bars	528	8.3	58.3	30.6	55.6	2.8	19.4	97	4	322	36		0061200018684
-Cadbury Curlywurly imp	454	2.1	71	18	50	0.7	9.3	264	4	322 442 471	22		7622201427252
+Cadbury Dairy Milk Chocolate Mini Bars	528	8.3	58.3	30.6	55.6	2.8	19.4	97	4	322	36		0061200018684	bar:18
+Cadbury Curlywurly imp	454	2.1	71	18	50	0.7	9.3	264	4	322 442 471	22		7622201427252	bar:21.5
 Cadbury Dairy Milk Hollow Milk Chocolate Egg Containing Milk Chocolate Buttons (Cadbury	534	7.5	57	30	56	2.1	18	24	4	442	90		7622202337895
-Cadbury fingers collection	516	6.5	64.5	25.8	35.5	3.2	14.5	194	-		31		0066721030184
-Cadbury Dark chocolate	500	0	62.5	30	52.5	2.5		12	-		40		0061200018417
+Cadbury fingers collection	516	6.5	64.5	25.8	35.5	3.2	14.5	194	-		31		0066721030184	cookie:5.2
+Cadbury Dark chocolate	500	0	62.5	30	52.5	2.5		12	-		40		0061200018417	piece:5
 Cadbury Oeufs de Pâques Mini	538	7.7	56.4	30.8	53.8	2.6	17.9	90					0061200231366
-Cadbury DAIRY MILK Mini Eggs	526	7.9	60.5	28.9	57.9	2.6	18.4	79	4	102 133 171	38		0061200018479
+Cadbury DAIRY MILK Mini Eggs	526	7.9	60.5	28.9	57.9	2.6	18.4	79	4	102 133 171	38		0061200018479	bar:38
 Cadbury Fruit and Nut Bar	500	7.1	57.1	28.6	52.4	2.4	14.3	83	4	322			0061200084436
-Cadbury Real Milk Chocolate Solid Bunny	550	5	60	32.5	52.5	2.5	20	50	4	322	40		0057800959939
-Cadina Crispy mixed sweet potato snack	579	5.3	52.6	39.5	13.2	5.3	18.4	316	-		38		4710022066088
-Cadbury Dairy Milk Milk chocolate and chopped almonds	550	10	50	35	47.5	2.5	17.5	88	4	322	40		0061200018462
-Cadbury Haszelnut Canada	550	10	52.5	35	47.5	2.5	17.5	75	-		40		0061200018530
-Cadbury Caramilk minis	476	4.8	61.9	26.2	50	2.4	14.3	107	-		42		0061200016765
-Cadbury Dairy Milk Fireworks	526	7.9	60.5	28.9	57.9	2.6	15.8	79	-		38		0061200018608
-Cadbury Dairy Milk Mint Flavoured Milk Chocolate	550	7.5	57.5	32.5	55	2.5	20	100	-		40		0061200018370
-Mini Cadbury creme egg	472	5.6	69.4	19.4	58.3	0	11.1	56	-		36		0061200227673
-Cadbury Dairy Milk Milk chocolate with Cadbury Mini Eggs candy	525	7.5	62.5	27.5	60	2.5	17.5	88	-		40		0061200018400
-Cadbury Caramel Buttons	540	4	64	30			18		-		25		7622202211201
+Cadbury Real Milk Chocolate Solid Bunny	550	5	60	32.5	52.5	2.5	20	50	4	322	40		0057800959939	bunny:363.6
+Cadina Crispy mixed sweet potato snack	579	5.3	52.6	39.5	13.2	5.3	18.4	316	-		38		4710022066088	pack:38
+Cadbury Dairy Milk Milk chocolate and chopped almonds	550	10	50	35	47.5	2.5	17.5	88	4	322	40		0061200018462	piece:5
+Cadbury Haszelnut Canada	550	10	52.5	35	47.5	2.5	17.5	75	-		40		0061200018530	piece:5
+Cadbury Caramilk minis	476	4.8	61.9	26.2	50	2.4	14.3	107	-		42		0061200016765	piece:10.5
+Cadbury Dairy Milk Fireworks	526	7.9	60.5	28.9	57.9	2.6	15.8	79	-		38		0061200018608	tablette:38
+Cadbury Dairy Milk Mint Flavoured Milk Chocolate	550	7.5	57.5	32.5	55	2.5	20	100	-		40		0061200018370	piece:5
+Mini Cadbury creme egg	472	5.6	69.4	19.4	58.3	0	11.1	56	-		36		0061200227673	piece:9
+Cadbury Dairy Milk Milk chocolate with Cadbury Mini Eggs candy	525	7.5	62.5	27.5	60	2.5	17.5	88	-		40		0061200018400	piece:5
+Cadbury Caramel Buttons	540	4	64	30			18		-		25		7622202211201	button:2.5
 Cadbury Caramilk ice cream	101	1.1	16	3.7	12.8	0	3.2	48	-		188	1	0550000382175
-Cadbury Dairymilk Hazelnut Milk Chocolate	550	10	52.5	35	47.5	2.5	17.5	75	-		40		0061200018561
-Cadbury Mini Mix Easter Eggs	516	5.8	61	27	59	1.9	15	90	-		9		7622202319860
+Cadbury Dairymilk Hazelnut Milk Chocolate	550	10	52.5	35	47.5	2.5	17.5	75	-		40		0061200018561	morceaux:5
+Cadbury Mini Mix Easter Eggs	516	5.8	61	27	59	1.9	15	90	-		9		7622202319860	egg:9
 Cadbury Timeout Wafer	525	5	64.4	28.2	45	2	15.3	79	4	322 442 476 500 503	20		7622201428723
-Cadbury Old Gold Dark Chocolate 70% Coca	554	9.6	36.4	38.8	28.8	12	22.8	12	4		25		9300617313694
+Cadbury Old Gold Dark Chocolate 70% Coca	554	9.6	36.4	38.8	28.8	12	22.8	12	4		25		9300617313694	square:6.2
 Cadbury Baking Cocoa	333	22.7	18.7	13.3	1	0	6.7	27	1		8		9300617432739
 Cadbury Dairy Milk Dairy Milk Caramel Nibbles Chocolate Bag	497	5.7	59	26	52	1.6	15	0	4	442 500	24		7622210286918
-Cadbury Wispa Gold	512	4.7	60	26	51	1.5	15	132	4	442 471 500	48		7622210448101
+Cadbury Wispa Gold	512	4.7	60	26	51	1.5	15	132	4	442 471 500	48		7622210448101	bar:48
 Cadbury Dairy Milk Marvellous Smashables Jelly Popping Candy	510	6.2	61	26.5	58.5	1.6	16	92	4	101 160a 162 163 171 172 322 330 414 442 476 901 903 904	100		7622210464507
 Cadbury Flake 32g	525	7.3	59	28	58	2.4	17	104	4	442 476	32		50201013
 Cadbury Oreo Cream Biscuit	483	5.3	71.4	19.7	38	0	9.8	420	4	322	100		7622201431594
@@ -155,17 +155,17 @@ Cadbury Brunch Crunchy Peanuts	446	8.2	60.7	19.6	25	4.6	8.6	186	4	322 420 422 47
 Cadbury Dairy Milk Mint Crisp	519	7.2	61	27	57	2	15	110	4	442 476	54		5034660004042
 Cadbury Mini Eggs Easter Egg	526	6.6	60	29	59	2	16	88	4	160a 160c 162 163 442 476			7622201681272
 Cadbury Cabury Milk Tray	516	3.8	62	28	57	1.6	15	128	4	1103 322 330 420 442 471 500	100		7622210431394
-Cadbury Dairy Milk Marvellous Creations	515	6.4	61.6	26.4	58		16	78	4	100 1401 141 160a 163 290 322 330 414 476 901 903 904	45		9300617312369
-Cadia Organic Free- Range Chicken Broth	2	0.4	0	0	0	0	0	229	4		240	1	0815369010450
+Cadbury Dairy Milk Marvellous Creations	515	6.4	61.6	26.4	58		16	78	4	100 1401 141 160a 163 290 322 330 414 476 901 903 904	45		9300617312369	bar:45
+Cadia Organic Free- Range Chicken Broth	2	0.4	0	0	0	0	0	229	4		240	1	0815369010450	cup:240
 Cadbury Dairy Milk Big Taste Triple Choc	540	6.1	57	31	56	2.1	19	120	4	322 442 476	100		7622210989604
 Cadbury Dairy Milk Chocolate Bar Oreo	552	6.2	55	34	49	1.7	19	168	4	322 442 476 500 501 503	100		7622210357045
 Cadbury Mini Creme Eggs	460	3.6	69	18.5	64	1.2	11	72	4	160c 442	100		7622210489470
 Cadbury Caramello bar - big bar	464	7.1	64.3	21.4	57.1		12.5	89	3				0034000040476
-Cadbury Dairy Milk Fruit & Nut Milk Chocolate with Raisins & Almonds	500	7	57	28.5	41	5.4	13	64	4	322 476	20		0034000040292
+Cadbury Dairy Milk Fruit & Nut Milk Chocolate with Raisins & Almonds	500	7	57	28.5	41	5.4	13	64	4	322 476	20		0034000040292	square:6.7
 Cadbury Milk Tray Chocolate Box	513	3.7	62	27	57	1.5	15	128	4	1103 322 330 420 442 471 500	100		7622210432070
 Cadbury dairy milk chocolate tablet milk with hazelnuts and toffee	557	6.3	51	36	50	1.8	18	128	4	322 422 442 476	100		7622210989635
-Cadbury Caramel Cake Bars X5	400	5.2	55.2	17.2	39.6	2.4	10	220	4	202 322 401 422 440 450 471 500	25		5000221104667
-Cadbury Caramello Milk Chocolate & Creamy Caramel	467	3.3	66.7	20	57.8	2.2	13.3	100	4	322 476 500	45		03434002
+Cadbury Caramel Cake Bars X5	400	5.2	55.2	17.2	39.6	2.4	10	220	4	202 322 401 422 440 450 471 500	25		5000221104667	bar:25
+Cadbury Caramello Milk Chocolate & Creamy Caramel	467	3.3	66.7	20	57.8	2.2	13.3	100	4	322 476 500	45		03434002	package:45
 Cadbury Dairy Milk Golden Crisp	517	7.2	61	27	57	2	15	110	4	442 476	27		5034660003953
 Cadbury Dairy Milk with Twirl Chocolate Pieces	264	4.6	29	14.2	26.4	1.1	8	63	4	442 476	100		4025500306694
 Cadbury Mis-Shapes	495	4.2	63.5	24.5	56	1.5	14	140	4	160c 163 322 330 422 442 471 500	100		5034660502746
@@ -173,30 +173,30 @@ Cadia Organic Carrot Coconut Soup	40	0.5	5	1.8	2.2	1.5	1.5	280	-				081536901340
 Cadia Organic mayonnaise	714	0	0	78.6	0	0	10.7	571	3		14		0815369011815
 Cadbury chocolate and milk	516	4.1	62	27.5	56.5	1.6	15.5	0	4	1103 322 330 420 442 471 500	100		7622210452689
 Cadbury Mini eggs Orange	496	4.4	72	21.2	68	1.6	12.4	64	4	160a 162 163 476	25		7622202274350
-Cadia, organic raisins	325	2.5	77.5	0	72.5	5	0	25	1		40		0815369010443
+Cadia, organic raisins	325	2.5	77.5	0	72.5	5	0	25	1		40		0815369010443	cup:160
 Cadbury Fingers White Chocolatey	516	5.8	60.7	20.7	27.1	3.4	6.7	623	4	322 476 500 503			0066721029362
-Cadbury Old Gold Dark Chocolate Coated Almonds	540	7.6	50.8	32.8	46.4		15.6	4	-		25		9300617312109
+Cadbury Old Gold Dark Chocolate Coated Almonds	540	7.6	50.8	32.8	46.4		15.6	4	-		25		9300617312109	almond:6.2
 Cadbury Dairy Milk Triple Chocolate	539	6.1	57	31	56	2.1	19	114	-		100		7622201794149
 Cadbury Dairy Milk Silk Fruit And Nut	532	7.8	58.1	30.4			18.7		-		100		7622202816543
 Cadbury Flake Cake	420	5	62.2	16.3	45.6	2.4	8.3	120	4	202 322 422 442 450 470a 471 475 500	80		5060113070807
 Cadbury Starbar	509	10	54	28	44	2.7	12	136	4	422 442 471 476 500	37		7622201765446
 Cadbury Dairy Milk Giant Chocolate Buttons	535	7.3	57	30	56	2.1	18	96	4	442			7622201746384
 Cadbury Drinking Hot Chocolate	400	6.2	76	5.8	72.5	9.1	4.2	292	4				5034660021643
-199 10:37 A 942026 Brunch 5 BARS 119 KCALS Cadbury	426	5.7	64	16	27	5.5	2.2	185	-		28		7622202219245
+199 10:37 A 942026 Brunch 5 BARS 119 KCALS Cadbury	426	5.7	64	16	27	5.5	2.2	185	-		28		7622202219245	bar:28
 Cadbury Bournville Brunch 120 KCAL 504 kJ Be Treat	429	5.8	64	17	27	5.5		185	4	322 420 422 471 476	28		7622202254390
 Cadbury Hazelnut	547	7.9	52	33	51	2.5	17	87	-				7622202240447
-Cadbury Twirl Bites Chocolate Bag	530	7	58	29	58	2.3	17	100	4	442 476	26		7622210295149
-Cadbury Black Forest	511	6.4	60.8	26.4	54.4		15.6	88	4	1401 163 322 330 476 500 503 903	25		9300617065173
-Cadbury Darkmilk	536	7.3	51	33	49	5.3	20	44	4	322	5		7622201700294
+Cadbury Twirl Bites Chocolate Bag	530	7	58	29	58	2.3	17	100	4	442 476	26		7622210295149	piece:3.7
+Cadbury Black Forest	511	6.4	60.8	26.4	54.4		15.6	88	4	1401 163 322 330 476 500 503 903	25		9300617065173	square:6.2
+Cadbury Darkmilk	536	7.3	51	33	49	5.3	20	44	4	322	5		7622201700294	chunk:5
 Cadbury White Buttons	535	4.8	63	29	63	0	17	157	4	100 322	25		7622202258121
 Cadburys Freddo	533	7.2	55.6	30	55.6	2.2	17.8		4	442 476	18		7622202260834
 Cadburry Dairy Milk Chocolate	556	8.9	55	32	53				4	322 476	34		9556182104001
 Cadbury dairy milk Freddo easter egg	536	7.3	57	31	56	2.1	18	96	4	442 476			7622201681548
-Cadbury double DECKER duo	442	3.8	74.6	17.3	54.1	1.6	8.9	86	4	322 471	37		7622201439095
+Cadbury double DECKER duo	442	3.8	74.6	17.3	54.1	1.6	8.9	86	4	322 471	37		7622201439095	bar:37
 Cadbury Shortcake	510	6.6	63	26	35	2.1	13	228	4	442 476 500 503	100		7622202314094
 Cadbury Milk tray	527	3.9	61	29	56	1.6	16	138	4	150d 442			7622201725976
 Cadburys Fruit And Nut	510	7.5	57	27	53	2.7	15	79	-		100		7622202240379
-Cadbury Milk chocolate	533	7.3	57	30	56	2.1	18	94	-		100		7622202039379
+Cadbury Milk chocolate	533	7.3	57	30	56	2.1	18	94	-		100		7622202039379	tsp:100
 Cadbury Brunch	446	8.2	60.7	19.6	25	4.6	8.6	182	-		28		7622202379567
 Cadbury Dairy Milk Fruitier and Nuttier Trail Mix	508	3	37	32	34	7.9	5.4		-				7622201762643
 Cadbury crunchie egg imp	463	3	75	17	66	1.3	9.5	236	-				7622201681487
@@ -213,29 +213,29 @@ Cadbury Brunch Bar Light Zesty Orange	358	6.2	57.7	8.8	16.9	15	3.8	77	-		26		762
 Cadbury Dairy Milk Freddo Hollow milk chocolate egg	593	7.5	57	30	56	2.1	18	94			100		7622202338632
 Cadbury Roses	486	4.2	64	23	57	1.5	12	114			10		7622202345746
 Cadbury Old Gold Moccona dark chocolate	524	6.4	56	29.6	52		17.6	8	4	322 476	25		9300617298489
-Cadbury Baking 70% Cocoa Dark Chocolate	554	9.6	36.4	38.8	28.8		22.8	8	4		25		9300617066224
+Cadbury Baking 70% Cocoa Dark Chocolate	554	9.6	36.4	38.8	28.8		22.8	8	4		25		9300617066224	square:6.2
 Cadbury chocolate figure	520	7.1	58	28.5	54	1.8	17	120	4	322 442 471 476	100		7622300774967
 Cadbury double decker chocolate	463	4.3	71	18	54	1.6	10	76	4	170 322 442 471 503	100		7622210989383
-Cadbury Creme Egg Bar	459	4.4	69	18	64	1.3	11	59	4	160c 422 442 476	20		7622201729295
-Cadbury Creme Egg Cakes	474	4.6	68.7	19.5	50.5	2.1	9.2	123	4	160a 160c 202 322 415 422 442 450 471 500	39		5000221606994
+Cadbury Creme Egg Bar	459	4.4	69	18	64	1.3	11	59	4	160c 422 442 476	20		7622201729295	chunk:6.8
+Cadbury Creme Egg Cakes	474	4.6	68.7	19.5	50.5	2.1	9.2	123	4	160a 160c 202 322 415 422 442 450 471 500	39		5000221606994	cake:39
 Cadbury Fudge	445	1.8	77.3	15.5	63.6	0.5	8.2	127	4	322 330 442 471 500 509	22		57030609
-Cadbury CAD Dream White Chocolate 180g	556	6.4	57.2	33.2	57.2		19.6	112	4	476	25		9300617066361
-Cadbury Choco Sandwich	507	5.6	64	25	34	2.7	12	236	4	322 442 500 503	20		7622210830883
+Cadbury CAD Dream White Chocolate 180g	556	6.4	57.2	33.2	57.2		19.6	112	4	476	25		9300617066361	square:6.2
+Cadbury Choco Sandwich	507	5.6	64	25	34	2.7	12	236	4	322 442 500 503	20		7622210830883	biscuit:20
 Cadbury Dairy Milk Freddo Chocolate Bar 6 Pack	528	7.5	56.5	30.5	56	0.7	18.5	92	4	442 476	100		5034660522232
 Cadbury Dairy Milk Salted Caramel	485	4.9	62	24	48	1.3	13	244	4	442 471 476	20		7622201682378
 Cadbury Fry's Orange Cream	416	2.2	71.4	12.7	65.3	3.3	8	10	4	322 330 422 476	49		7622210874603
 Cadbury Salted Caramel Fudge	452	4.2	71	17.5	47		9.8	192	4	442 471 500	100		7622210307866
-Cadbury Twirl - Fun Size	531	7.1	57.9	29.3	56.4		17.9	86	4	476	14		9300617042631
+Cadbury Twirl - Fun Size	531	7.1	57.9	29.3	56.4		17.9	86	4	476	14		9300617042631	bar:14
 Cadbury freddo chocolate pieces	529	7.6	57	30.5	56	0.7	18.5	96	4	442 476	100		7622210291578
 Fry's Cadbury Frys Peppermint Cream 49g	418	1.8	73	13	65	2.9	7.5	4	4	322 422 476	49		5034660519683
 Cadbury Cookies	495	5.8	62	25	33		13	348	4	442	14		7622210809049
-Cadbury Dairy Milk Chocolate Advent Calendar	536	7.3	56	31	56	2.1	18	0	4	442 476	4		7622300750367
-Cadbury Roses chocolate box	485	4.3	64	23	58	1.5	12		4	160c 163 322 330 422 442 471 476 500	11		7622201734862
+Cadbury Dairy Milk Chocolate Advent Calendar	536	7.3	56	31	56	2.1	18	0	4	442 476	4		7622300750367	piece:3.8
+Cadbury Roses chocolate box	485	4.3	64	23	58	1.5	12		4	160c 163 322 330 422 442 471 476 500	11		7622201734862	chocolate:11
 Cadbury Twirl chocolate bar	528	7	59	29	58	2.3	17	104	4	442	100		50312719
 Cadbury chocolate egg	537	7.3	56	30	56	2.1	18	96	4	442 476	100		7622210449061
 Cadbury land chocolate bar fudge	448	2.5	74	15	64.5	0.5	8.2	136	4	442 471 500	100		50201464
 Cadbury Dairy Milk Snowman chocolate mousse 30G	560	6.9	51.5	36	51.5	0.6	20.5	90	4	442 476	100		7622210252814
-Cadbury Twirl Chocolate Bar Pack	530	7	60.5	29.3	55.8	2.3	16.7	93	4	442	22		7622210989215
+Cadbury Twirl Chocolate Bar Pack	530	7	60.5	29.3	55.8	2.3	16.7	93	4	442	22		7622210989215	bar:21.5
 Cadbury buttons chocolate pieces	535	7.3	57	30	56	2.1	18	96	4	442	100		7622210289360
 Cadbury flake chocolate bar	521	7.4	64	27	59	2.4	16	104	4	442	100		7622210989178
 Cadbury dairy milk chocolate oreo	556	5.9	50	35	49	1.5	19	168	4	322 442 476 500 501 503	100		7622210431646
@@ -246,13 +246,13 @@ Cadbury Dairy Milk Silk You Melt My	537	7.7	56.6	31.3	55.3		21.5	125	-		20		7622
 Cadbury Drinking chocolate	387	4.8	82.2	2.3	75.7		1.4	8	4		15		9300617293194
 Cadbury Oreo Bites	564	4.8	56	34.8	48	1.2	19.2	612	4	322 476 500 501 503 524	25		7622202258602
 Cadbury Raspberry mini rolls	440	4.5	59.3	20.1	43.8	2	9.6	244	4	163 202 322 330 331 422 440 450 471 500	27		5000221602552
-Cadbury Time Out Milk Chocolate Covered Wafer	517	5.3	64	26	44	2.2	14	89	4	322 442 476 500 503	18		7622202224201
-Cadbury Twirl bites	530	7	58	29	58	2.3	17	98	4	442 476	26		7622202259005
+Cadbury Time Out Milk Chocolate Covered Wafer	517	5.3	64	26	44	2.2	14	89	4	322 442 476 500 503	18		7622202224201	bar:18
+Cadbury Twirl bites	530	7	58	29	58	2.3	17	98	4	442 476	26		7622202259005	piece:3.2
 Cadbury White Giant Buttons	535	4.8	63	29	63		17	160	4	322			7622210714176
 Cadia Linguine Pasta	357	12.5	71.4	1.8	1.8	3.6	0	0	1				0815369019873
 Cadia Organic Spaghetti	357	12.5	71.4	1.8	1.8		0	0	1				0815369019880
-Cadia Vegetarian Refried Pinto Beans	108	6.2	16.9	1.9	0.8	4.6	0	400	3		130		0815369010177
-Lian Hwa Foods Cadina Crispy Fries Salted Flavor	567	6.7	53.3	36.7	1.7	5	16.7	225	4	621	60		4710022047131
+Cadia Vegetarian Refried Pinto Beans	108	6.2	16.9	1.9	0.8	4.6	0	400	3		130		0815369010177	cup:260
+Lian Hwa Foods Cadina Crispy Fries Salted Flavor	567	6.7	53.3	36.7	1.7	5	16.7	225	4	621	60		4710022047131	package:60
 Cadbury & More Raspberry Cheesecake	535	5.9	57.3	31.4	52.3		18.2	100	4	120 322 330 331 440 450 476 500 503	22		9300617310631
 Cadbury Dairy Milk Strawberry Bites	482	5.6	63.9	22.2	59	0	13.5	66	4	163 322 330 331 476			9300617301073
 Cadbury Dairy Milk with Oreo Chocolate Bar	550	6	55	33.5	47.5	1.7	19	200	4	322 442 476 500 501 503	100		7622210437006
@@ -260,23 +260,23 @@ Cadbury Heroes Chocolate Tub	489	4.9	63.5	23.5	56.5	0.6	14	112	4	1103 160c 322 4
 Cadbury Wispa Easter Egg	536	7.3	56	31	56	2.1	18	96	4	442 476 560			7622201681241
 Cadbury chocolate chomp	465	2.8	68	20	48	0.7	10	168	4	322 442 471 500	100		7622210287991
 Cadbury freddo chocolate bar caramel	497	5.6	56.4	26.2	51.3	1.5	15.4		4	442 471 476 500	20		7622210295767
-Cadia Free-Range Chicken Broth	4	0.4	0	0	0	0	0		4		240	1	0815369010467
-Cadia Organic Balsamic Vinegar Of Modena	133	0	33.3	0	33.3	0.5	0	0	2		15	1	0815369010436
-Cadia Organic Morello Cherry Preserves	250	0	60	0	60		0	0	4	330 440	20		0815369010276
-Cadia Organic Penne	357	12.5	71.4	1.8	1.8	3.6	0	0	1		56		0815369019866
-Cadia Vegetable Broth	0	0	0	0	0	0	0	0	4		240	1	0815369010474
+Cadia Free-Range Chicken Broth	4	0.4	0	0	0	0	0		4		240	1	0815369010467	cup:240
+Cadia Organic Balsamic Vinegar Of Modena	133	0	33.3	0	33.3	0.5	0	0	2		15	1	0815369010436	tbsp:15
+Cadia Organic Morello Cherry Preserves	250	0	60	0	60		0	0	4	330 440	20		0815369010276	tbsp:20
+Cadia Organic Penne	357	12.5	71.4	1.8	1.8	3.6	0	0	1		56		0815369019866	cup:74.7
+Cadia Vegetable Broth	0	0	0	0	0	0	0	0	4		240	1	0815369010474	cup:240
 Cadoro Country half loaf	200	6	40	0	0	2	0	480	3		50		0608866321026
 Cadbury mini eggs chocolate eggs mini	501	4.6	72	21.5	68.5	1.3	13	56	4	160a 160c 162 163 442 476	100		7622210275837
 Cadia Organic Chili Beans	92	5.4	16.2	0.8	0.8	3.8		354	3		130		0815369011471
 Cadia Organic Garbanzo Beans	92	5.4	15.4	1.5	2.3	3.1	0	69	3		130		0815369010139
-Cadia Organic Vegetable Broth	4	0	0.8	0	0.4	0	0	58	4		245		0815369012287
+Cadia Organic Vegetable Broth	4	0	0.8	0	0.4	0	0	58	4		245		0815369012287	cup:245
 Cadbury Dairy Milk Tiffin	509	7	59.5	26	56	2.1	15.5	112	4	442 476 500 503	100		5034660003915
 Cadbury chocolate bar fudge	488	2.4	74	15	65	0.6	8.2	136	4	322 442 471 500	100		96095232
 Cadbury chomp chocolate bar	465	3	68	19.5	48	0.7	10	0	4	322 442 471 500	100		96095249
 Cadbury's Cadbury heroes chocolate pieces-assorted	486	4.8	64	23	56	1.2	14	120	4	160c 322 422 442 471 476 500	100		7622210286314
-Cadbury SNACK! Shortcake	512	6.6	63	26	35	2.1	13	228	4	442 476 500 503	20		7622210808981
+Cadbury SNACK! Shortcake	512	6.6	63	26	35	2.1	13	228	4	442 476 500 503	20		7622210808981	biscuit:10
 Cadia Long Grain Brown Rice	356	6.7	75.6	2.2	0	2.2	0.6	11	1		45		0815369015073
-Cadbury Caramel Egg	500	5.9	61.8	26.5	44.1	0	14.7	191			40		0034000011605
+Cadbury Caramel Egg	500	5.9	61.8	26.5	44.1	0	14.7	191			40		0034000011605	piece:40
 Cadbury Dairy Milk Cream egg Easter egg	536	7.3	56	31	56	2.1	18	96	4	100 442 476			7622201681005
 Cadbury Dairy Milk Roast Almond	536	10.7	53.6	35.7	46.4		16.1	89	4	322 476	28		0034000040315
 Cadbury Jingly bells	565	6.8	51	36	50	2.8	18	76	4	209 322 442 476			7622201799045
@@ -286,14 +286,14 @@ Cadbury Sticky puds	360	3.8	50.6	15.5	27.9	1.7	5.9	0	4	171 202 415 422 442 450 4
 Cadia Classic Yellow Mustard	0	0	0	0	0	0	0	1000	-				0815369013567
 Cadia Organic Coconut Cream	212	1.2	5	21.2	2.5		18.8		4	412			0815369014724
 Cadbury Dairy Milk Rock The Road	536	10.7	57.1	32.1	53.6	3.6	16.1	89	4	322 476			0034000041664
-Cadbury JUMBO Breakfas Frack Eg Waspa 538kJ BeTren	544	6.6	56	32	55		19	94			24		7622202039102
+Cadbury JUMBO Breakfas Frack Eg Waspa 538kJ BeTren	544	6.6	56	32	55		19	94			24		7622202039102	bar:23.7
 Cadbury Royal Dark Black Forest Cake	464	3.6	64.3	28.6	50	7.1	17.9	54	4	322			0034000040810
 Cadia Black Chia Seeds	469	15.6	40.6	31.2	0	34.4	3.1	16	-		32		0815369013475
 Cadia Creamy Cashew Butter	633	16.7	26.7	50	6.7	3.3	10	17	-		30		0815369013901
-Cadia Granola	436	9.1	74.5	10.9	23.6	7.3	0.9	245	4		63		0815369012621
+Cadia Granola	436	9.1	74.5	10.9	23.6	7.3	0.9	245	4		63		0815369012621	cup:84
 Cadia Organic Coconut Flour	400	13.3	53.3	13.3	20	33.3	13.3	67	-				0815369013451
 Cadia Organic Crunchy Peanut Butter	633	26.7	23.3	46.7	6.7	6.7	6.7	0	-				0815369013963
-Cadia Organic Farfalle	200	7	40	1	1	2	0	0	-		56		0815369019842
+Cadia Organic Farfalle	200	7	40	1	1	2	0	0	-		56		0815369019842	cup:74.7
 Cadia Organic Ketchup	88	0	23.5	0	17.6		0	941	-				0815369016254
 Cadia Organic Maple syrup	367	0	90	0	80			17	2		30	1	0815369010412
 Cadia Organic Mild Cheddar Cheese Slices	393	25	3.6	35.7	0	0	21.4	679	-				0815369014953
@@ -305,18 +305,18 @@ Cadia Organic Tomato Basil Pasta Sauce	56	1.6	7.2	2	5.6	1.6		496	-		125		0815369
 Cadia Organic White Quinoa	372	14	62.8	5.8	4.7	7	0	0	-				0815369013468
 Cadia Refried Vegetarian Black Beans	100	6.2	16.9	0.8	0.8	4.6	0	354	-				0815369010191
 Cadia Vegan Buttery Spread	571	0	0	64.3	0		25	571	-				0815369014977
-Cadur Trading Sparkling Apple Drink	110	0	26	0	26	0	0	120	4	150b 202 300 330	240	1	0075738001353
+Cadur Trading Sparkling Apple Drink	110	0	26	0	26	0	0	120	4	150b 202 300 330	240	1	0075738001353	cup:240
 One Dozen Cadbury Mini Creme Egg	444	5.6	69.4	16.7	58.3		11.1	42	3				0034000011339
 Cadbury Biscoff Filled Egg	550	4.7	59	31	47	1.6	17.8	173	4	442 476 500	32		57038988
 Cadbury Curly Wurly Chocolate Bar	453	3.1	70	18	49	0.7	9.5	232	4	442 471 476 500	100		5034660505181
-Cadbury DAIRY MILK Caramello	498	6.8	59.6	26	55.3	1.7	15.3	404	4	442 471	47		5034660003892
+Cadbury DAIRY MILK Caramello	498	6.8	59.6	26	55.3	1.7	15.3	404	4	442 471	47		5034660003892	cup:47
 Cadbury Dairy Milk Medley Fudge	555	5.9	54.5	34	51	2	19	112	4	322 442 471 476 500 503	100		7622210497345
 Cadbury Dairymilk oreo	558	5.3	56	35	50	1.5	19	122	-				7622202240034
-Cadbury Roses Chocolate	476	4.5	63.8	21.7	55.5		12.8	99	-		100		9300617302520
+Cadbury Roses Chocolate	476	4.5	63.8	21.7	55.5		12.8	99	-		100		9300617302520	piece:12.5
 Cadbury green & black's chocolate bar 70% dark 10x3.500 oz	580	9	36	42	29	10	10	5	4	322	100		0708656100005
 Cadbury green & black's chocolate bar ginger dark 10x3.500 oz	525	5	57.5	30	47.5	7.5	17.5	38	4	322	40		0708656100227
-Cadia Organic Cannellini Beans	110	8	20	0	1	8	0	0			100		0815369017220
-Cado Double Chocolate Sandwiches	257	2.9	38.6	11.4	20	1.4	2.1	186	4	150c 322 412 414 500	70		0853345008152
+Cadia Organic Cannellini Beans	110	8	20	0	1	8	0	0			100		0815369017220	cup:200
+Cado Double Chocolate Sandwiches	257	2.9	38.6	11.4	20	1.4	2.1	186	4	150c 322 412 414 500	70		0853345008152	sandwich:70
 Cadorio Tuna In Soy Oil	218	26.8	0	12.5	0	0	1.8	670	3		56		5602463102045
 Cadbury creme egg chocolate eggs	440	3.2	73	15	66.5	0.4	9.3	60	4	160c 442	100		5034660521648
 Cadbury curlywurly chocolate bar	453	3.3	70	18	48.5	0.7	9.7	232	4	442 471 476 500	100		5034660505198
@@ -324,37 +324,37 @@ Cadbury dairy milk chocolate bar fruit and nut chopped	510	7.5	56.5	27.5	53.5	2.
 Cadbury double decker chocolate bar	464	4.3	70	18	54	1.6	10	76	4	170 322 442 471 503	100		7622210989321
 Ker Cadelac Mini cake saveur citron sans sucres	102	1.4	17	4.8	0.5		0.4		-		30		03707221
 ABID Free F GLUTEN MILK EGG SOYA EAST Cadbury Twir	535	7.3	56	31	56	2.1	18	94	4	442 476	25		7622202338366
-Blue Bunny Cadbury ice cream bars	311	4.4	37.8	17.8	33.3	0	11.1	100	4	322 407 410 466 471 476	45		0070640010608
-Caddy Shack Peace Tea, Lemon Flavor	24	0	6.2	0	6.2				4	202 211 330 338 385 452 950 955	340		0049000555837
-Cadia Creamy almond butter	656	21.9	18.8	53.1	6.2	9.4	4.7	0	2		32		0815369012614
-Cadia Lentils	77	5.4	14.6	0	0.8	2.3	0	100	-		130		0815369017213
-Cadia Organic Coconut Oil	857	0	0	100	0		92.9	0			14		0815369012430
-Cadia Organic Mediterranean Extra Virgin Olive Oil	800	0	0	93.3			13.3	0	2		15	1	0815369013628
-Cadia Organic Peaches	41	0.7	8.9	0	8.2	1.4	0	0	1		146		0815369014113
+Blue Bunny Cadbury ice cream bars	311	4.4	37.8	17.8	33.3	0	11.1	100	4	322 407 410 466 471 476	45		0070640010608	bar:45
+Caddy Shack Peace Tea, Lemon Flavor	24	0	6.2	0	6.2				4	202 211 330 338 385 452 950 955	340		0049000555837	can:340.2
+Cadia Creamy almond butter	656	21.9	18.8	53.1	6.2	9.4	4.7	0	2		32		0815369012614	tbsp:16
+Cadia Lentils	77	5.4	14.6	0	0.8	2.3	0	100	-		130		0815369017213	cup:260
+Cadia Organic Coconut Oil	857	0	0	100	0		92.9	0			14		0815369012430	tbsp:14
+Cadia Organic Mediterranean Extra Virgin Olive Oil	800	0	0	93.3			13.3	0	2		15	1	0815369013628	tbsp:15
+Cadia Organic Peaches	41	0.7	8.9	0	8.2	1.4	0	0	1		146		0815369014113	cup:146
 Cadia Organic Popcorn	500	7.1	57.1	28.6	0	10.7	3.6	643	3		28		0815369010511
 Cadia Organic lightly salted microwave popcorn	424	6.1	54.5	27.3	3	15.2	15.2	576	4		240		0815369012881
 Cadia Triple Berry Frozen Fruit	50	0.7	14.8	0	9.9	2.1	0	0	1		142		0815369012058
 Cadia, dark chocolate hazelnut granola, dark chocolate	438	9.4	71.9	14.1	25	6.2	2.3	117	4	322	64		0815369012638
 Cadia, organic black beans	92	5.4	16.1	0	0.8	3.8	0	96	3		130		0815369010122
-Cadia, organic crushed tomatoes with basil	25	1.7	6.7	0	5	0	0	167	3	330	60		0815369010115
-Cadia, organic great northern beans	85	5.4	15.4	0	1.5	4.6	0	96	3		130		0815369010160
-Cadia, organic pinto beans	85	5.4	15.4	0	0.8	3.8	0	96	3		130		0815369010153
-Cadia, organic sweet corn	48	1.6	7.2	1.2	5.6	1.6	0	216	3		125		0815369011433
+Cadia, organic crushed tomatoes with basil	25	1.7	6.7	0	5	0	0	167	3	330	60		0815369010115	cup:240
+Cadia, organic great northern beans	85	5.4	15.4	0	1.5	4.6	0	96	3		130		0815369010160	cup:260
+Cadia, organic pinto beans	85	5.4	15.4	0	0.8	3.8	0	96	3		130		0815369010153	cup:260
+Cadia, organic sweet corn	48	1.6	7.2	1.2	5.6	1.6	0	216	3		125		0815369011433	cup:250
 Cadia, sparkling italian mineral water	0	0	0	0	0	0	0	4	4	290	240	1	0815369010733
-Cadia, sweet peas	56	3.2	9.6	0.4	4.8	2.4	0	296	3		125		0815369011426
-FOR TREATS Cadbury Eclairs Eclairs Be Tretwise.net	444	4.2	70.8	16.7	48.6		8.3		4	442 471 500	7		7622202811791
-Gerrit J Verburg Gustaf's, Freeway, Pink Cadillacs Soft Fruit Mix, Fruit Gummies	345	2.5	82.5	0.2	57.5	0	0.2	28	4	260 296 428 903	40		0086232319035
+Cadia, sweet peas	56	3.2	9.6	0.4	4.8	2.4	0	296	3		125		0815369011426	cup:250
+FOR TREATS Cadbury Eclairs Eclairs Be Tretwise.net	444	4.2	70.8	16.7	48.6		8.3		4	442 471 500	7		7622202811791	sweet:7.2
+Gerrit J Verburg Gustaf's, Freeway, Pink Cadillacs Soft Fruit Mix, Fruit Gummies	345	2.5	82.5	0.2	57.5	0	0.2	28	4	260 296 428 903	40		0086232319035	piece:4
 Cadbury Cocoa Powder	280	22	22	10	2	30	6		-				7622210304476
-Cadbury Creme eggs pack	150	1	26	5	22	0	3	1200			34		0034000012039
+Cadbury Creme eggs pack	150	1	26	5	22	0	3	1200			34		0034000012039	piece:34
 Cadbury DAIRY MILK WITH Mini eggs	286	4.2	37	13.3	32.4	1	7.5	47			75		4025500278427
 SWEETCLEM Cadbury creme egg MILK STO SUPPORTING SU	534	7.5	57	30	56		18		4	442	25		7622202338052
-Cadbury Dairy Milk Fruit & But Bar	500	7.5	57.5	27.5	26.5	1.5	7.5	38	4	322	20		0061200018554
+Cadbury Dairy Milk Fruit & But Bar	500	7.5	57.5	27.5	26.5	1.5	7.5	38	4	322	20		0061200018554	morceaux:5
 Cadbury Fabulous Fingers	536	6.8	59	30	50	1.6	17	128	-				7622210817570
-Cadbury White	540	4.1	64	30	64	0	18	98	-		20		7622201384548
-Cadence Electrolyte Soda - Cola Flavor	0	0	0	0	0			141	-		355	1	0860012958665
+Cadbury White	540	4.1	64	30	64	0	18	98	-		20		7622201384548	chunk:5
+Cadence Electrolyte Soda - Cola Flavor	0	0	0	0	0			141	-		355	1	0860012958665	can:355
 Cadia Organic Roasted Seaweed	333	16.7	16.7	25	0	16.7	0	500	-				0815369014007
 Cado Choco Peanut Butter	230	2	25	15	16	2	3	100	-		100		0853345008145
-cadoozi crackerz CHEDDAR	478	17.4	60.9	19.6	4.3	8.7	6.5	1130	4	336 392 500	23		0850082149049
+cadoozi crackerz CHEDDAR	478	17.4	60.9	19.6	4.3	8.7	6.5	1130	4	336 392 500	23		0850082149049	bag:23
 Cadbury Travel Collection Chocolates	537	6.3	58	30	56	2	17	0	-		100		7622202269981
 Cadburys Amaze Bites Double Chocolate 14 Bites	455	5.4	51.7	24.6	44.4	3.1	13.2	248	4	202 322 422 450 471 475 500	14		5000221600169
 Cadbury’s Bournville Bournville	525	4.3	60	28	58	6.2	16	4	-		100		7622202239199
@@ -362,23 +362,23 @@ Cadbury Chocolate Mini Roll 5 Pack	435	4.8	50.5	23	42.4	2.3	11.3	272	4	202 322 4
 Cadia Extra Virgin Olive Oil	800	0	0	93.3	0	0	13.3	0			15	1	0815369013611
 Cadia Organic Unfiltered Apple Cider Vinegar	0	0	0	0	0	0	0	0			15	1	0815369011662
 Cadbury Caramello Miniatures	471	5.9	64.7	23.5	55.9		13.2	15	4	322 476 500	34		0034000939343
-Cadootz Carpets Crackers Sea Salt	467	16.7	56.7	20	3.3	6.7	3.3	1133	-		30		0860013681616
+Cadootz Carpets Crackers Sea Salt	467	16.7	56.7	20	3.3	6.7	3.3	1133	-		30		0860013681616	cracker:0.5
 Cadbury BournVita	393	6.7	83.3	3.3	70	3.3	3.3	467	-				7622201679187
-Cadbury Caramello	471	5.9	64.7	23.5	55.9	0	14.7	103	-		34		0034000463671
-Cadbury Oreo sandwich	521	6.8	57.3	28.1	48.4	2.1	15.6	0	-		19		7622202396212
+Cadbury Caramello	471	5.9	64.7	23.5	55.9	0	14.7	103	-		34		0034000463671	piece:11.3
+Cadbury Oreo sandwich	521	6.8	57.3	28.1	48.4	2.1	15.6	0	-		19		7622202396212	chunk:9.6
 Cadia Honey Almond Granola	453	9.4	67.2	17.2	21.9	7.8	5.5		-				0815369012645
 Cadbury Biscoff bubble	549	4.5	59.7	32.8	47.8	1.5	17.9		-		34		57040219
 Cadbury Chocolat treat	483	8.3	66.7	16.7	58.3	8.3			-		12		0061200012552
-Cadbury Mini Eggs Royal Dark	467	3.3	70	23.3	60	6.7	15		-		30		0034000057801
-Cadia Apricot Preserves	250	0	65	0	60			0	-		20		0810057555374
-Cadbury Choco Rolls	523	4.5	68.2	25.5	45.5	1.8	11.8	55	-		22		7622202363771
+Cadbury Mini Eggs Royal Dark	467	3.3	70	23.3	60	6.7	15		-		30		0034000057801	piece:3.3
+Cadia Apricot Preserves	250	0	65	0	60			0	-		20		0810057555374	tbsp:20
+Cadbury Choco Rolls	523	4.5	68.2	25.5	45.5	1.8	11.8	55	-		22		7622202363771	bar:22
 Cadbury Dairy Milk & White Ultimate Egg	535	6.1	60	30	59	1.1	18	126	-		100		7622202010422
-Cadbury Dairy Milk Bar	526	7.9	57.9	31.6	55.3	2.6	18.4	92	-		38		06109321
+Cadbury Dairy Milk Bar	526	7.9	57.9	31.6	55.3	2.6	18.4	92	-		38		06109321	bar:19
 Cadbury Dairy Milk Classics	512	6.6	58	28	53	1.9	15	0	-		12		7622202269875
-Cadbury Dairy Milk Peppermint	492	6	59.2	25.6	50.4		15.2	100	-		25		9300617075707
+Cadbury Dairy Milk Peppermint	492	6	59.2	25.6	50.4		15.2	100	-		25		9300617075707	egg:12.5
 Cadia Almond Flour	571	21.4	21.4	50	7.1	14.3	3.6	0	-		14		0810057554858
-Cadia Buffalo Chicken Nuggets	202	19	10.7	9.5	0	1.2	2.4	417	-		84		0810057554834
-Cadia Shredded Mozzarella	357	25	3.6	25	0	0	16.1	750	-		28		0815369017336
+Cadia Buffalo Chicken Nuggets	202	19	10.7	9.5	0	1.2	2.4	417	-		84		0810057554834	nugget:16.8
+Cadia Shredded Mozzarella	357	25	3.6	25	0	0	16.1	750	-		28		0815369017336	cup:112
 Cadina Crispy Fries Snacks	575	5	52.5	37.5	2.5	2.5	17.5	163	-		40		4710022067597
 Ker Cadélac 4/4 Le moelleux chocolat	445	6	48	25	27		5		-		20		03122219
 Cadbury	500	6.2	68.8	21.9	68.8	0	14.1	78	-				0034000058020
@@ -388,50 +388,50 @@ Cadbury Bournville Old Jamaica	490	4	63	23	60	6.1	13	4	4	322 476	33		76222106963
 Cadbury Chocolate Drink Cocoa	416	23	14	21.5	2	33.5	15.5	24			100		7622210221834
 Cadbury Crunchie Blast	236	2.8	23.3	14.4	21.4	0.6	0.1	12589	4	160a 162 290 410 412 442 471 476	90		5010238022502
 Cadbury Dairy Milk (Daim)	535	6.2	58	31	57	1.8	17	180	4	322 442 476	30		7622202240188
-Cadbury Salted caramel fingers	514	7.5	61	26	35		15	308	4	322 476 500 503	21		7622201765804
+Cadbury Salted caramel fingers	514	7.5	61	26	35		15	308	4	322 476 500 503	21		7622201765804	finger:5.2
 Cadbury Creme Egg Minis	487	4.5	65	23	62	1.7	13	84	4	160c 442	23		7622201405809
 Cadbury Dairy Milk with Flake	279	4.7	30.4	14.1	27.5	1.3	7.9	39	4	428 440 442 471	75		4025500278342
-Cadbury Old Gold Original Dark Chocolate Block 165g	519	6.1	56.2	30	51.7	0	17.7	8	4	322 476	25		9300617313571
+Cadbury Old Gold Original Dark Chocolate Block 165g	519	6.1	56.2	30	51.7	0	17.7	8	4	322 476	25		9300617313571	piece:6.2
 Cadbury Boost	420	3.6	59.4	27.8	47.2	6.2	17	144	4	1442 319 322 334 422 461 471 476 500	50		9300617301448
-Cadbury DAIRY MILK Velvet Milk Chocolate	556	11.6	42.8	37.2	40	0	22	120	4	322 476	25		9300617304715
+Cadbury DAIRY MILK Velvet Milk Chocolate	556	11.6	42.8	37.2	40	0	22	120	4	322 476	25		9300617304715	square:8.3
 Cadbury dairy milk caramel nibbles egg	528	7	57	30	55	2	17	100	4	442 476 500			7622201681333
 Cadbury Chocolate Block Dairy Milk	533	7.6	57.3	30.4	56	0	19.2	33	4	322 476	25		9300617003328
 Cadbury Wispa duo	544	6.6	56	32	55	2.3	19	920	4	442	24		7622201461232
 Dairy Milk MILK ESTD DAIRY Cadbury SAIRY MILK buttons twisted	536	6	60	29.6	60	1.2	17.6	124	4	100 322 442 476	25		7622202258169
 Cadbury Boost Duo	509	5.4	60.3	28.1	50.8		17.5	100	4	334 422 442 460 471 476 500 501	63		7622201460792
-Cadbury Curly Wurly	456	2.3	69.8	17.7	51.2	0.5	9.3	256	4	322 442 471 476 500 509	22		7622201143480
+Cadbury Curly Wurly	456	2.3	69.8	17.7	51.2	0.5	9.3	256	4	322 442 471 476 500 509	22		7622201143480	bar:21.5
 Cadbury Curly Wurly squirlies	454	2.3	72.7	17.7	50	0.5	9.1	273	4	322 442 471 476 500 509	22		7622202259463
 Cadbury Dairy Milk Wispa	544	6.6	56	32	55	2.3	19	240	4	442			7622201461201
 Cadbury Dairy Milk crunchie bits	508	6	64	25	50	0.3	14	24	4	442 476 500	100		7622201148973
 Cadbury Dairy milk buttons dessert	288	4.5	32.3	15.5	29.2	1.2	8.7	47	4	412 471	75		4025500278366
 Cadbury Dairy milk orange	533	7.4	57	30	56		18	96	4	180 442 476			7622201454203
-Cadbury Mini eggs bar	523	6.7	60	28.3	56.7	2.3	16.7	93	4	100 162 163 322 414 442 476	30		7622201702915
+Cadbury Mini eggs bar	523	6.7	60	28.3	56.7	2.3	16.7	93	4	100 162 163 322 414 442 476	30		7622201702915	chunk:6
 Oreo Cadbury Coated	503	4.9	65	24	48	2.2	11	184	4	322 442 476 492 503 524			7622201449520
 Cadbury Original drinking chocolate	404	6.4	76	5.8	73	9.3	3.4	8	4	501			5000312000687
-Cadbury Bourn ville SIMPLY CHUNKY CHOPPED HAZELNUT	536	5.2	54.5	30.3	54.5	6.4	14.8	48	4	322 476	33		7622202250941
+Cadbury Bourn ville SIMPLY CHUNKY CHOPPED HAZELNUT	536	5.2	54.5	30.3	54.5	6.4	14.8	48	4	322 476	33		7622202250941	square:5.5
 Cadbury Dairy Milk &more Nutty Praline Crisp	548	6.6	56	33	52	2.4	17	75	4	322 442 500	26		7622202025693
-Cadbury double DECKER 4BAR BARS SUSTAINABLY SOURCE	458	3.8	72.4	17.2	56.3	1.6	9.1	75	4	170 322 442 471 503	37		7622201438630
+Cadbury double DECKER 4BAR BARS SUSTAINABLY SOURCE	458	3.8	72.4	17.2	56.3	1.6	9.1	75	4	170 322 442 471 503	37		7622201438630	bar:37.3
 Cadbury Chocolate almonds	537	5.2	56.8	31.9	55.2		12	72	4	322 476	25		9300617293828
 Cadbury Creamy Chocolate Caramel Flavour Milkshake	111	4.1	13.7	4.5	10.8	0.5	2.7	71	4	442 466	100		4025500283926
-Cadbury DAIRY MILK Carame SUPPORTING URCED SOCOA B	485	5	60	23.5	48	1.5	14				20		7622202278495
-Cadbury Dairy Milk Buttons twisted	536	6	60	29.6	60	1.2	17.6		4	322 442 476	25		7622201781767
-Cadbury Dairymilk & More Caramel Nut Crunch bar	548	6	53	34	49	2	16	98	4	322 422 442 476	29		7622202029844
+Cadbury DAIRY MILK Carame SUPPORTING URCED SOCOA B	485	5	60	23.5	48	1.5	14				20		7622202278495	piece:6.7
+Cadbury Dairy Milk Buttons twisted	536	6	60	29.6	60	1.2	17.6		4	322 442 476	25		7622201781767	button:2.5
+Cadbury Dairymilk & More Caramel Nut Crunch bar	548	6	53	34	49	2	16	98	4	322 422 442 476	29		7622202029844	chunk:9.5
 Cadbury Easter egg hunt	534	7.4	57	30	56	2.1	18	96	4	442			7622201497248
-RIETY PA Cadbury DAIRY MILK P WITH 2x buttons 2x C	288	4.5	32.3	15.5	29.2	1.2	8.7	47	4	412 428 440 442 471	75		4025500293673
+RIETY PA Cadbury DAIRY MILK P WITH 2x buttons 2x C	288	4.5	32.3	15.5	29.2	1.2	8.7	47	4	412 428 440 442 471	75		4025500293673	pot:75
 Cadbury Dairy Milk Milk chocolate egg	536	7.5	57	30	56	2.1	18	94	4	442	100		7622202032882
 Cadbury Mini egg Easter Egg	536	7.3	56	31	56	2.1	18	94	4	100 442 476			7622201681517
 Cadbury Dairy Milk Buttons Egg	534	7.5	57	30	56	2.1	18	94	4	442	100		7622202338724
 Cadbury Marvellous Creations - Jelly Popping Candy	514	6.4	61	27	58	2	16	87	-				5000112665840
-Cadbury Milk chocolate egg with a soft fondant centre	442	3	72.5	15.5	65	1.2	8.8	59	4	160c 442	40		7622202252976
-Cadbury Boost Bar 148g Pack	514	5.1	59.5	27	5.1	2.7	17.6	105	-		37		7622201460822
+Cadbury Milk chocolate egg with a soft fondant centre	442	3	72.5	15.5	65	1.2	8.8	59	4	160c 442	40		7622202252976	egg:40
+Cadbury Boost Bar 148g Pack	514	5.1	59.5	27	5.1	2.7	17.6	105	-		37		7622201460822	bar:37
 Cadbury Crispell	486	5.8	52.8	27.8	47.2	1.1	15.6	175	4	322 442 450 476	36		7622201789862
 Cadbury Twirl Hollow milk chocolate egg and milk chocolate finger	534	7.5	57	30	56	2.1	18	0	4	442	25		7622202280054
 Cadburys DAIRY SHARE BAG Care Cadbury You buy, we donate. T	532	7.2	56	30.4	56	2	17.6	96	4	442	25		7622202212369
 Dairy milk Cadbury Milk Tray ALWAYS FROM THE HEART SINCE 1915	525	3.8	61	29	56	1.6	16	142	4	150d 160a 322 442 471 500			7622201726065
-Cadbury Dairy Milk Latte	559	5.9	55.6	35.9	52.3	1.6	19	101	-		31		7622202238925
-Cadbury Fingers Mini	513	6.2	62.2	25.9	38.9	2.1	13	181	-		19		7622202050763
+Cadbury Dairy Milk Latte	559	5.9	55.6	35.9	52.3	1.6	19	101	-		31		7622202238925	tsp:30.6
+Cadbury Fingers Mini	513	6.2	62.2	25.9	38.9	2.1	13	181	-		19		7622202050763	bag:19.3
 Cadbury's Dairy Milk Daim imp	535	6.2	58	31	57	1.8	17	180	-		100		7622202396410
-Cadbury Dairy Milk Chopped fruit and nut	510	7.5	56.5	27.5	53.5	2.7	15	79	4	442 476	24		7622202396199
+Cadbury Dairy Milk Chopped fruit and nut	510	7.5	56.5	27.5	53.5	2.7	15	79	4	442 476	24		7622202396199	chunk:4
 Cadbury Twirl Ice Latte	531	7.6	57.9	29.7	56.6		17.9	83	-		14		9300617305460
 Cadbury Daily milk caramel	187	1.8	23.5	9.5	17.4		7.3	48	-				5010238019489
 Cadbury Dairy Milk Marvellous Creations Jelly Popping Candy Beanies	516	6.4	61.8	26.4	58.4		16	74	-		50		9300617042013
@@ -441,7 +441,7 @@ Cadburys Fingers Egg (Egg Only)	534	7.5	57	30	56	2.1	18	94	-		100		7622202034152
 Cadbury Milk Chocolate Buttons	534	7.2	56	30.4	56		18.4	96	-		25		7622202211973
 Cadbury Whispa Mousse	195	5.7	30.1	5.3	17.6	2	3.3	35	-		45		4025500290450
 Cadbury Dairy Milk Freddo Milk Chocolate	501	7.4	57.4	30.3	56		18.3	83	4	322 476	35		9300617411031
-Cadbury Layers of Joy Chocolate Trifle Desserts 2 x	241	4.3	31.5	10.7	24.9	0.8	5.6	39	4	100 160b 322 331 401 410 412 415 428 440 442 450 471 472b 475	90		4025500143503
+Cadbury Layers of Joy Chocolate Trifle Desserts 2 x	241	4.3	31.5	10.7	24.9	0.8	5.6	39	4	100 160b 322 331 401 410 412 415 428 440 442 450 471 472b 475	90		4025500143503	pot:90
 Cadbury Dairy Milk more with nuts and salted toffee	545	9.5	50.9	33.1	48.7		14.9	135	4	322 476 492	28		9300617299356
 Cadbury Dairy milk caramel cake slices	430	4.6	53.1	21.9	33.4	1.3	7	240	4	150a 202 322 401 415 422 440 442 450 471 500	29		5000221606703
 Cadbury Old Gold More with Fruit n Nut	507	7.2	54.9	27.6	51.2		13.8	11	4	322 476	28		9300617299332
@@ -451,20 +451,20 @@ Cadbury Caramilk Top Deck	542	7.2	57.6	31.2	56.8	0	18.8	56	4	322 476	25		9300617
 Cadbury Dairy Milk Pink Lemonade	475	5.4	64.8	21.1	60.4		12.8	59	4	120 322 330 476	46		9300617307075
 Cadbury Darkmilk dessert	237	4.3	25.2	13.4	17.1	1.1	7.5	56	4	100 160b 322 331 401 410 412 415 428 440 450 471 472b 475	90		4025500266493
 Cadbury Laduma Lunch Bar Camury	502	6.4	60.5	25.5	46.5	2	13	396	4	104 110 122 142 223 322 330 334 422 471 476 500	48		6001065034027
-Cadbury Twirl Crispy Wafer	545	7.5	55	32.5	46.5	0.7	19.5	90	4	322 476 500	20		9300617291923
+Cadbury Twirl Crispy Wafer	545	7.5	55	32.5	46.5	0.7	19.5	90	4	322 476 500	20		9300617291923	finger:20
 Cadbury Moro	442	3.2	72.2	15.3	56		9.7	268	4	150c 322 331 471 476 500	60		9400550608953
 Cadbury Almond salted carmel	544	4	58	32	48	3.6	15	164	4				7622201498764
 Cadbury Creme Egg and Caramel Egg 10 Pack	441	3.1	72	15	65	1.1	8.9	60	4	160c 442			7622201495411
-Cadbury Dairy Milk Duo	534	7.4	57	30	56	2.1	18	96	4	442 476	27		7622201461874
+Cadbury Dairy Milk Duo	534	7.4	57	30	56	2.1	18	96	4	442 476	27		7622201461874	bar:27.2
 Cadbury Oreo egg	563	5	55	36	51	1.4	20	160	4	322 442 500 501 503 524	100		7622210975119
 Tassimo Cadbury Hot Chocolate	56	1.8	9.5	1.1	8.6	0.4	0.8	61	4	322 340 433 471 551	215	1	8711000504567
-Cadbury Baking Chips Dark Chocolate	528	4.8	58	29.6	54		17.2	4	4	322 476	25		9300617052883
+Cadbury Baking Chips Dark Chocolate	528	4.8	58	29.6	54		17.2	4	4	322 476	25		9300617052883	chip:0.5
 Cadbury CHOMP BAR Caramel WAFER	483	2.1	72.4	20	60.3		15.3	80	4	322 476 492 500	30		9300617323419
 Cadbury Dairy Milk Caramello Koala	500	6	60	25.7	53.4	0	15.7	149	4	322 331 476	35		9300617044901
 Cadbury Festive friends	498	7.7	64	23	27		12	284	4	100 160b 322 442 476 500			7622210838209
 Cadbury OLD GOLD Dark Chocolate OLD JAMAICA RUM N RAISIN	494	6	59.9	25	56.3		15.7	39	4	322 476	25		9300617065876
 Cadbury Caramel	488	3.9	60	25	47	1.2	13	148	4	322 442 500			7622210817297
-Cadbury Dairy Milk Peanut Caramel Slices	553	7.1	52.3	35	49.2	49.2	19	102	4	150d 322 331 476	48		9300617309109
+Cadbury Dairy Milk Peanut Caramel Slices	553	7.1	52.3	35	49.2	49.2	19	102	4	150d 322 331 476	48		9300617309109	bar:48
 Cadbury Fyr's Turkish Delight	350	1	74.4	7.8	51.8	0	4.6	42	4	1401 163 322 331 440 476 575	50		9300617301530
 Cadbury MilkTray	497	2.8	66	24	56	1.1	13	216	4	150d 160a 322 442 471 500	11		7622201799076
 Cadbury delights orange caramel	415	4.1	59	16	43	12	7.9	87	4	160c 322 420 471 476	22		7622201700430
@@ -475,114 +475,114 @@ Cadbury Dairy Milk Mousse	200	6	30.4	5.1	23.1	3.8	3.3	0	4	412 428 442 471	45		40
 Cadbury ENERGY Twirl 438 kJ e 39g Be treat wise En	554	7.7	59	29.7	58.5		17.9	87			20		9300617288084
 Cadbury Treatsize Wispa	545	6.5	57.3	32.3	53.8	2.2	18.6		4	500	28		7622202024801
 Cadbury Big Taste Choco Biscuit Crunchy	559	5.7	54	35	47	2	20	140	4	322 442 476 500 503			7622210771988
-Cadbury Bitsa Wispa	543	6.5	57.1	32.2	53.1	2.4	23.7	102	4	442	24		7622210287021
+Cadbury Bitsa Wispa	543	6.5	57.1	32.2	53.1	2.4	23.7	102	4	442	24		7622210287021	piece:3.5
 Cadbury Creme egg Twisted	457	3.6	70	18	65	1.3	10	64	4	160c 422 442			7622201440930
-Cadbury Dairy Milk Snack	479	5.2	63.2	22	58	1.2	13.6	80	4	100 160a 160c 163 223 260 322 330 331 341 440 450 476	25		9300617065128
-Cadbury Dairy Milk buttons mint	532	7.2	56	30.4	56	2	17.6		4	442 476	25		7622201789442
+Cadbury Dairy Milk Snack	479	5.2	63.2	22	58	1.2	13.6	80	4	100 160a 160c 163 223 260 322 330 331 341 440 450 476	25		9300617065128	bar:25
+Cadbury Dairy Milk buttons mint	532	7.2	56	30.4	56	2	17.6		4	442 476	25		7622201789442	button:2.5
 Cadbury Fry's Peppermint Cream	418	1.8	73	13	65	2.9	7.5	4	4	322 422 476	49		7622210685834
-Cadbury Pots of joy	225	4.2	25.7	11.7	24.7	0.2	7.2	100	4	331 412 428 440 442 471	60		4025500278229
-Cadbury White Fingers	528	6.2	60	29	33	1.6	16	192	4	322 476 500 503	21		7622201450335
+Cadbury Pots of joy	225	4.2	25.7	11.7	24.7	0.2	7.2	100	4	331 412 428 440 442 471	60		4025500278229	pot:60
+Cadbury White Fingers	528	6.2	60	29	33	1.6	16	192	4	322 476 500 503	21		7622201450335	finger:5.2
 Cadburys Milk Tray	524	4	61	29	57	1.7	15	122	4	150d 160a 322 442 471 500	100		7622202278457
-Oreo Double Stuff Cadbury Crème Egg	497	3.7	68.7	23	39.3		11.7	53	4	160b 319 322 500 503	24		9300650454040
+Oreo Double Stuff Cadbury Crème Egg	497	3.7	68.7	23	39.3		11.7	53	4	160b 319 322 500 503	24		9300650454040	cookie:11.9
 Cadbury CAD peppermint chocolate 180g	478	5.5	63.7	22.4	57.8	0	13.4	64	4	141 322 476			9300617065272
 Cadbury CHOC CENTRE crunchy cookies with a choc filled centre	475	4.2	62.3	26.9	38.8		8.8	354	4	1414 160a 322 442 450 500 503	26		9300617061304
-Cadbury Dairy Milk Marvellous Creations Crunchie	504	6	64.8	24	58.8		14.4	108	4	1401 163 290 322 330 476 500 903	25		9300617308195
-Cadbury Dairy Milk Slices Sticky Toffee	524	5.6	59.2	29.2	55.2		17.2	184	4	150a 322 331 476	25		9300617308843
+Cadbury Dairy Milk Marvellous Creations Crunchie	504	6	64.8	24	58.8		14.4	108	4	1401 163 290 322 330 476 500 903	25		9300617308195	piece:12.5
+Cadbury Dairy Milk Slices Sticky Toffee	524	5.6	59.2	29.2	55.2		17.2	184	4	150a 322 331 476	25		9300617308843	square:6.2
 Cadbury Mini Eggs Ultimate Egg	494	4.2	70	21	69		13	59	4	160a 160c 162 163 442 476	100		7622201394196
-Cadbury Cherry Ripe	474	4.8	55.2	25.2	46.4		20.7	41	4	120 160c 163 322 330 428 476 500	44		9300617301363
-Cadbury Old Gold Bundaberg Rum Dark Chocolate	465	4.4	62	20.8	55.2		12.4	40	4	322 330 331 440 450 476	25		9300617307709
+Cadbury Cherry Ripe	474	4.8	55.2	25.2	46.4		20.7	41	4	120 160c 163 322 330 428 476 500	44		9300617301363	bar:44
+Cadbury Old Gold Bundaberg Rum Dark Chocolate	465	4.4	62	20.8	55.2		12.4	40	4	322 330 331 440 450 476	25		9300617307709	square:6.2
 Cadbury Dairy Milk Little Robins	535	7.3	57	31	56	2.1	18	96	4	442 476			7622201798956
 Cadb Wispa Fudge Cadbury Twirl Cadbury SUSTAINING	487	4.9	65	23	57	1.5	13	114	4	150d 160a 160c 322 330 420 422 442 471 476 500 509			7622202274725
-Cadbury 02:26 Best Before Dest Refore Chocolate Cookies Co	448	4.8	61.7	19.5	35.2	3.3	9.5				42		5025183078764
+Cadbury 02:26 Best Before Dest Refore Chocolate Cookies Co	448	4.8	61.7	19.5	35.2	3.3	9.5				42		5025183078764	cookie:42
 Cadbury DAIRY MILK Pineapple	476	5.2	64.6	21.3	59.3	0	12.8	0	4	100 322 330 476	46		9300617311621
 Cadbury Dairy Milk fach 18 Reference intake of an averag /03/2000 kca	534	7.4	57	30					4	412 476	100		7622202255205
 Cadbury TimeOut	521	5.3	63	27	43	2.2	15	83	4	322 442 476 500 503	18		7622202218811
-BARS Cadbury Orange Flavoured Kwin SUSTAINABLY SOU	530	7	60.5	29.3	55.8	2.3	16.7				22		7622202245343
+BARS Cadbury Orange Flavoured Kwin SUSTAINABLY SOU	530	7	60.5	29.3	55.8	2.3	16.7				22		7622202245343	finger:21.5
 Cadbury Crunchie Easter Egg	536	7.6	56	30.4	56	2	17.6	96	4	442	25		7622202279997
 Cadbury Dairy Milk 30% Less Sugar Chocolate Bar	503	5.8	42	31	37		18	72	4	442			7622210705426
-Cadbury Dairy Milk Fruitier & Nuttier Orange Boost	423	8.3	46.7	21.3	36.7	9.7	4.7	27	4	422 442 471 476	30		7622202029349
+Cadbury Dairy Milk Fruitier & Nuttier Orange Boost	423	8.3	46.7	21.3	36.7	9.7	4.7	27	4	422 442 471 476	30		7622202029349	bar:30
 Cadbury Dairy Milk: Hot cross bun	503	6.6	59	26	58	2.3	15	88	4	442 476			7622201800444
 Cadbury Easter Egg	536	7.2	56	30.8	56	2	17.6	96	4	442 476	25		7622201690410
 Cadbury Orange GIANT buttons	533	7.4	57	30	56	2.1	18	96	4	442 476 557			7622201438913
-Cadbury Dairy Milk Cookies	526	7.6	58.4	28.8	52.8		16.8	112	-		25		9300617308218
-Cadbury Dairy Milk Strawberries & Crème Frappe	554	5.6	55.7	33.1	52.3	1.4	18.8	84	-		29		7622202372827
+Cadbury Dairy Milk Cookies	526	7.6	58.4	28.8	52.8		16.8	112	-		25		9300617308218	square:6.2
+Cadbury Dairy Milk Strawberries & Crème Frappe	554	5.6	55.7	33.1	52.3	1.4	18.8	84	-		29		7622202372827	chunk:4.8
 Cadbury Dairy milk pots of joy	237	4.2	23.3	13.9	20.8	1	7.8	68	-				4025500278267
-Cadbury Favourites PARTY Edition	502	5.6	62.4	25.2					4	100 1401 141 160a 163 290 322 330 331 414 471 476 500 901 903 904	25		9300617308300
+Cadbury Favourites PARTY Edition	502	5.6	62.4	25.2					4	100 1401 141 160a 163 290 322 330 331 414 471 476 500 901 903 904	25		9300617308300	piece:12.5
 Cadbury Fruit and Nut Inclusions Egg	530	7.5	56	30	53	2.4	17	87	4	442 476	100		7622202344602
 Cadbury Twirl Caramel flavour	530	6.9	58	29	58	2.3	17	100	4	442 476			7622201515058
 Cadbury Caramilk mini eggs	472	5.6	61.1	25	50		13.9	111	4	322	36		0061200227666
-Cadbury Dairy Milk Icream Cream	252	2.9	22	17	20.8	0.5	12	43	4	160a 410 412 442 471 476	90	1	5010238022564
+Cadbury Dairy Milk Icream Cream	252	2.9	22	17	20.8	0.5	12	43	4	160a 410 412 442 471 476	90	1	5010238022564	ice cream:90
 Cadence Citrus	0	0	0	0				32	4	330 960	250	1	5060853421259
 Cadbury High lights	19	0.9	2	0.8	1.5		0.6	64	4	322 442 471 502 551 950 955			7622210832986
-Cadbury Dairy Milk, Milk Chocolate With English Toffee	528	8.3	61.1	30.6	58.3	2.8	16.7	153	4	322 476	36		0034000140350
-Cadbury White CREAMY WHITE CHOCOLATE Beletwise.net	540	4.1	64	30	64	0.1	18	98	4	322	20		7622202311154
+Cadbury Dairy Milk, Milk Chocolate With English Toffee	528	8.3	61.1	30.6	58.3	2.8	16.7	153	4	322 476	36		0034000140350	piece:12
+Cadbury White CREAMY WHITE CHOCOLATE Beletwise.net	540	4.1	64	30	64	0.1	18	98	4	322	20		7622202311154	chunk:5
 SUPPORTING SUSTAINABLY SOURCED COCOA Cadbury DAIRY	447	1.7	75	15	65	0.6	8	132					7622201412333
-Cadbury Caramel Mini Roll	463	4.8	58.9	21.9	44.8	2.2	11.1	233	4	150a 202 322 401 422 440 450 471 500	27		5000221609346
-Cadbury Celebrations Caramel	476	4.8	61.9	23.8	52.4	0	11.9	167	4	322 442 476 500	42		0061200019445
+Cadbury Caramel Mini Roll	463	4.8	58.9	21.9	44.8	2.2	11.1	233	4	150a 202 322 401 422 440 450 471 500	27		5000221609346	roll:27
+Cadbury Celebrations Caramel	476	4.8	61.9	23.8	52.4	0	11.9	167	4	322 442 476 500	42		0061200019445	piece:10.5
 Cadbury Chocolat	485	6.1	69.7	24.2	66.7		15.2	76	4	322			06129101
 Cadbury Freddo original	533	7.2	55.6	30	55.6	2.2	17.8	0	4	442 476	18		7622202276453
 Cadbury Humpty Dumpty	532	6.8	59.2	29.2	58		17.6	76	4	100 141 160a 171 322 476 901 903			9300617292791
-Cadbury eclairs	450	4	71	16	48		8.5	490	4	442 471 502	7		7622202814549
+Cadbury eclairs	450	4	71	16	48		8.5	490	4	442 471 502	7		7622202814549	sweet:7.2
 Cadbury Bournville Fruit & Nut	533	6.4	56.8	32.8	44.2		19.9	16	-		20		7622202325908
 Cadbury Calendrier de l’avant	542	6	48.2	36.1	48.2		24.1	120	-				0061200014402
-Cadbury Celebrations Milk Chocolates with Assorted Fillings	524	7.1	57.1	31	52.4	2.4	16.7	95	4	322 442 476 500	42		0061200019896
+Cadbury Celebrations Milk Chocolates with Assorted Fillings	524	7.1	57.1	31	52.4	2.4	16.7	95	4	322 442 476 500	42		0061200019896	assorted piece:10.5
 Cadbury Chocolate finger biscuits	511	6.8	61	26	34	2	14	164	-				7622201806910
 Cadbury Crunchie Cake Bar	440	4.4	56.6	21.4	40.5		11.2	188	-				5000221606772
-Cadbury Dairy Milk Coins	534	7.4	57	30	56	2.1	18	0	4	442 476	25		7622201725402
+Cadbury Dairy Milk Coins	534	7.4	57	30	56	2.1	18	0	4	442 476	25		7622201725402	coin:5
 Cadbury Dairy Milk S'mores	537	7.3	58.5	29.3	53.7		17.1	110	-				0061200015485
 Cadbury Dar chocolate rum and raisin	490	4	63	23	60	6.1	13	4	-				7622201726386
 Cadbury Hazelnut Chunk Brownies	473	5.4	44	30	35		11	280	-				7622210589231
 Cadbury Marvellous Creations	514	6.4	61	27	58	2	16	87	4	322 476			7622202275678
 Cadbury Milk Chocolate Coated Fruit & Nut	533	8.4	52.4	31.2	49.6		13.6	64	-				9300617293439
-Cadbury Mr.Big Chocolate Milkshake	94	3.2	15.2	2.3	14.5	0.3	1.3	84	4	102 110 127 133 407 412 466	310	1	0066800106564
+Cadbury Mr.Big Chocolate Milkshake	94	3.2	15.2	2.3	14.5	0.3	1.3	84	4	102 110 127 133 407 412 466	310	1	0066800106564	bottle:310
 Cadbury Old Gold Slices Mint Creme	516	4.8	58	31.2	54.8		18	28	-		25		9300617302254
 Cadbury Puds Egg	562	6.1	53	36	51	2	18	64	-				57030807
-Cadbury Top Deck Milk And White Chocolate	534	6.6	59	30	58	1.6	17	94	-		22		7622202027734
+Cadbury Top Deck Milk And White Chocolate	534	6.6	59	30	58	1.6	17	94	-		22		7622202027734	chunk:7.3
 Cadbury’s Bourneville Bournville Orange Dark Chocolate Bar	503	3.8	63	25	58	5.7	14		-				7622210724625
-Mini Cadbury Dairy Milk Eggs Oeufs	538	7.7	56.4	30.8	53.8	2.6	17.9	90	-		39		0061200015317
+Mini Cadbury Dairy Milk Eggs Oeufs	538	7.7	56.4	30.8	53.8	2.6	17.9	90	-		39		0061200015317	piece:6.5
 Cadbury 12 Pack Crunchie	467	3.1	72.8	17.2	65.1	1.1	10	728	-		26		7622202267260
-Cadbury Puds Minis	561	6.2	53	35	51	2.1	18		4	322 442 471	73		7622201758387
-Cadbury Wunderbar Double	507	6.7	56	30.7	44	2.7	13.3	167	4	322 500	75		0061200018660
+Cadbury Puds Minis	561	6.2	53	35	51	2.1	18		4	322 442 471	73		7622201758387	bag:73
+Cadbury Wunderbar Double	507	6.7	56	30.7	44	2.7	13.3	167	4	322 500	75		0061200018660	container:75
 Cadbury Crunchy Blast Cone	214	2.3	25	11	17.2	0.6	7.9	0	-		100	1	5010238022649
 Cadbury 70 Régals-éclair	455	9.1	63.6	22.7	45.5	0	13.6	91	-				0061200012545
 Cadbury Biscoff Easter Egg	529	7.2	58	29	54	2	16	126	-		25		7622202320910
-Cadbury Candy Cane Mini Eggs	462	2.6	74.4	17.9	71.8	2.6	11.5	103	-		39		0061200016055
+Cadbury Candy Cane Mini Eggs	462	2.6	74.4	17.9	71.8	2.6	11.5	103	-		39		0061200016055	piece:2.6
 Cadbury Caramilk Bites	534	7.4	57	30	56	2.1	18	94	4	322 500	40		0061200012163
 Cadbury Caramilk Eggs	510	2	66	27	54		15	0	-				0061200231342
 Cadbury Chocolate Fingers	516	6.5	64.5	25.8	38.7	0	12.9	194	-				0072417157745
-Cadbury Creamy Chocolate Caramel Millshake	111	4.1	13.2	4.5	10.8	0.5	2.7	71	-		250	1	4025500286712
-Cadbury Dairy Milk Mini Eggs 200g	524	7.1	61.9	28.6	59.5	2.4	16.7	95	-		42		0061200016949
-Cadbury Dairy Milk Mini Eggs Chocolate Bar	525	7.5	62.5	27.5	60	2.5	17.5	88	-		40		0061200018578
+Cadbury Creamy Chocolate Caramel Millshake	111	4.1	13.2	4.5	10.8	0.5	2.7	71	-		250	1	4025500286712	bottle:250
+Cadbury Dairy Milk Mini Eggs 200g	524	7.1	61.9	28.6	59.5	2.4	16.7	95	-		42		0061200016949	square:4.2
+Cadbury Dairy Milk Mini Eggs Chocolate Bar	525	7.5	62.5	27.5	60	2.5	17.5	88	-		40		0061200018578	piece:5
 Cadbury Dark Milk Chocolate, roasted and caramelized hazelnut	526	5.3	52.6	36.8	18.4		21.1		-				0061200013894
-Cadbury Double Chocolatey Fingers	516	6.5	64.5	25.8	35.5	3.2	14.5	194	-		31		0066721029379
+Cadbury Double Chocolatey Fingers	516	6.5	64.5	25.8	35.5	3.2	14.5	194	-		31		0066721029379	biscuit:5.2
 Cadbury Highlights Milk Choc Drink	345	16.4	35.5	9.1	24.5	29.1	6.4	855	-		11		7622202023743
 Cadbury Milk Chocolate Coated Hazelnuts	542	4.4	56.4	32.8	55.2		15.2	72	-				9300617293781
 Cadbury White Mega Buttons	535	4.8	63	29	63	0	17	157	-		100		7622201394301
-Cadbury Wonder Bars Mini	514	8.6	57.1	31.4	45.7	2.9	14.3	171	-		35		0061200017663
+Cadbury Wonder Bars Mini	514	8.6	57.1	31.4	45.7	2.9	14.3	171	-		35		0061200017663	tablette:11.7
 Cadbury's mixed 5 pack	481	3.8	64	23	55	1.2	13	116	-				7622201800741
 Mini egg Cadbury	500	4.8	69	23.8	64.3	2.4	14.3	71	-				0061200222371
 Raw whole cadhews	575	17.5	27.5	47.5	5	2.5	8.8		-				0064777830789
-Cadbury Dairy Milk Mini Eggs Mini Bar	528	5.6	61.1	27.8	58.3	2.8	16.7	97	-		36		0061200018721
+Cadbury Dairy Milk Mini Eggs Mini Bar	528	5.6	61.1	27.8	58.3	2.8	16.7	97	-		36		0061200018721	bar:18
 Cadbury Double decker multi pack	458	3.8	72.4	17.2	16.1	56.3	9.1	75	-		37		7622202341748
 Cadbury Freddo	533	7.2	55.6	30	55.6	2.2			-		18		7622202235542
-Cadbury Golden bar	550	5	62.5	30	62.5		17.5	125	-		40		0061200017724
+Cadbury Golden bar	550	5	62.5	30	62.5		17.5	125	-		40		0061200017724	piece:4.4
 Cadbury Hazelnut Chocolate Bar	556	8.3	50	34.4	44.4	2.8	16.7	83	-		18		06187523
 Cadburys Caramel Chocolate	484	4.8	62	24	48	1.3	14	157	-		100		7622202396373
 James Cadbury Love cocoa	579	5.3	55.3	36.8	44.7	2.6	21.1	53	-		38		0758114736482
-Cadberry Mr.Big Snack size	500	2.3	68.2	25	54.5	0	13.6	148	-		44		0061200017670
-Cadbury Advent Calendar Chocolates	571	7.1	54.8	35.7	54.8	2.4	19	83	-		42		0061200019179
+Cadberry Mr.Big Snack size	500	2.3	68.2	25	54.5	0	13.6	148	-		44		0061200017670	bar:11
+Cadbury Advent Calendar Chocolates	571	7.1	54.8	35.7	54.8	2.4	19	83	-		42		0061200019179	assorted piece:7
 Cadbury Almond Creme	568	6.8	52.3	38.6	47.7	2.3		57	-		44		00612000
-Cadbury Assortment Mini Cream Eggs	472	5.6	69.4	19.4	61.1		11.1	69	-		36		0034000068814
+Cadbury Assortment Mini Cream Eggs	472	5.6	69.4	19.4	61.1		11.1	69	-		36		0034000068814	piece:9
 Cadbury Cherry Ripe Berry Truffle	478	5	52.5	26.8	44		22.8	42	-		40		9300617305347
-Cadbury Chocolate Bar	507	6.7	56	30.7	44	2.7	13.3	167	-		75		0061200018640
-Cadbury Crispy Crunch Minis	486	5.7	71.4	20	57.1	2.9	8.6	286	-		35		0061200017656
+Cadbury Chocolate Bar	507	6.7	56	30.7	44	2.7	13.3	167	-		75		0061200018640	container:75
+Cadbury Crispy Crunch Minis	486	5.7	71.4	20	57.1	2.9	8.6	286	-		35		0061200017656	bar:11.7
 Cadbury Dairy Milk Bischoff	526	8.1	59.3	28.1	25.9	0.7	8.1	73	-		14		7622202311697
-Cadbury Dairy Milk Hazelnut Cream	568	6.8	52.3	38.6	47.7	2.3	18.2	57	-		44		0061200019667
-Cadbury Darkmilk Hazelnut praline	576	7.1	47.1	38.8	44.7	4.1	22.9	94	-		17		7622201765361
-Cadbury Favourites Ultimate Share	484	4.8	63.6	22.8	54		14	136	-		25		9300617306221
-Cadbury Micro Mini Eggs	475	5	70	22.5	67.5	2.5	15	62	-		40		0061200019322
-Cadbury Orange TimeOut	517	5	61.1	26.1	43.9	2.2	13.9	89	-		18		7622202333293
-Cadbury Wispa Bar	544	6.8	54.9	32.1	54.9	2.1	18.6	101	-		24		7622202823138
-Cadbury Wonderbar	514	8.6	57.1	31.4	45.7	2.9	14.3	171	-		35		0061200019278
+Cadbury Dairy Milk Hazelnut Cream	568	6.8	52.3	38.6	47.7	2.3	18.2	57	-		44		0061200019667	piece:8.8
+Cadbury Darkmilk Hazelnut praline	576	7.1	47.1	38.8	44.7	4.1	22.9	94	-		17		7622201765361	chunk:5.7
+Cadbury Favourites Ultimate Share	484	4.8	63.6	22.8	54		14	136	-		25		9300617306221	piece:12.5
+Cadbury Micro Mini Eggs	475	5	70	22.5	67.5	2.5	15	62	-		40		0061200019322	cup:160
+Cadbury Orange TimeOut	517	5	61.1	26.1	43.9	2.2	13.9	89	-		18		7622202333293	bar:18
+Cadbury Wispa Bar	544	6.8	54.9	32.1	54.9	2.1	18.6	101	-		24		7622202823138	bar:23.7
+Cadbury Wonderbar	514	8.6	57.1	31.4	45.7	2.9	14.3	171	-		35		0061200019278	bar:11.7
 Cadbury's Hot Chocolate	29	1	4.4	0.9	3.3	0.4	0.3	26	-		225	1	8711000579572
-Cadina Seaweed potato chips	560	8	52	34	0	6	16	380	-		50		4710022071549
+Cadina Seaweed potato chips	560	8	52	34	0	6	16	380	-		50		4710022071549	paquet:100

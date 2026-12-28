@@ -1,24 +1,24 @@
 Aylmer Diced Tomatoes	17	0.8	4.2	0	2.5	1.7	0	250	3	330	120		0058807665618
 Kirkland Signature Diced tomatoes	20	0.8	4.8	0.3	2.4	0.8	0	4	1	330	125		0096619821143
-Unico Diced Tomatoes Herbs & Spices	16	0.8	3.2	0.1	2.4	0.8	0	136	3	330	125	1	0067800002382
-Dole Diced Mango	47	0.9	11.2	0	8.4	0.9	0	0	-		107	1	0065250773067
+Unico Diced Tomatoes Herbs & Spices	16	0.8	3.2	0.1	2.4	0.8	0	136	3	330	125	1	0067800002382	cup:250
+Dole Diced Mango	47	0.9	11.2	0	8.4	0.9	0	0	-		107	1	0065250773067	contenant:107
 Kirkland Signature Organic Diced Tomatoes	21	0.8	4.2	0	2.5	0.8	0	183	3	330	120		0096619937325
 Pastene Diced Tomatoes	16	0.8	3.2	0.1	2.4	0.8	0	136		330	125	1	0066086011163
-Hunts Diced Tomatoes	25	0.8	5	0	2.5	1.7		165	3	330	121		0027000380406
-Ro*tel Diced Tomatoes & Green Chilies	20	0.8	4	0	2.4	1.6	0	304	4	330	125		0064144282432
+Hunts Diced Tomatoes	25	0.8	5	0	2.5	1.7		165	3	330	121		0027000380406	cup:242
+Ro*tel Diced Tomatoes & Green Chilies	20	0.8	4	0	2.4	1.6	0	304	4	330	125		0064144282432	cup:250
 Tyson Oven Roasted Diced Chicken Breast	143	26.2	2.4	3	0	0	0.6	429	4		84		0023700016270
 Compliments Diced Tomatoes	20	1.6	4	0	2.4	1.6	0	8	1	330	125	1	0055742517453
 Del Monte California Diced Peaches In Light Syrup	53	0	13.3	0	12.5	0.8		9	4	330	113		0024000034094
-Aldi Fire Roasted Diced Tomatoes	21	0.8	4.1	0	2.5	0.8		231	3	330	121		4099100134797
-Hunt's Fire Roasted Diced	24	0.8	4.9	0	2.4	1.6	0	244	3	330	123		0027000378007
+Aldi Fire Roasted Diced Tomatoes	21	0.8	4.1	0	2.5	0.8		231	3	330	121		4099100134797	cup:242
+Hunt's Fire Roasted Diced	24	0.8	4.9	0	2.4	1.6	0	244	3	330	123		0027000378007	cup:246
 Kirkland Organic diced tomatoes	21	0.8	4.2	0	2.5	0.8	0	183	3	330			0096619023837
-Muir Glen No salt added organic diced tomatoes	23	0.8	3.8	0	2.3	0.8	0	15	1	330	130		0725342285617
-Ortega Fire Roasted Diced Green Chiles	33	0	6.7	0	2.6	0.8	0	367	3	330	30		0039000010214
-Casa Mamita Original Diced Tomatoes with Green Chilies	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		4099100118117
+Muir Glen No salt added organic diced tomatoes	23	0.8	3.8	0	2.3	0.8	0	15	1	330	130		0725342285617	cup:260
+Ortega Fire Roasted Diced Green Chiles	33	0	6.7	0	2.6	0.8	0	367	3	330	30		0039000010214	tbsp:15
+Casa Mamita Original Diced Tomatoes with Green Chilies	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		4099100118117	cup:242
 Western Family • Save-On-Foods • Pattison Food Grp Diced Tomatoes, Organic	20	0.8	4	0	2.4	0.8	0.1	232	3	330	125	1	0062639304584
 Selection Diced Tomatoes	20	0.8	4.8	0	2.4	0	0	152		330			0059749893435
 Aylmer Diced Tomatoes with Italian Spices	24	0.8	4.8	0	3.2		0	192				1	0058807658108
-Sans nom Diced Tomatoes	16	0.8	4	0	1.6	1.6	0	168	-		125	1	0060383651114
+Sans nom Diced Tomatoes	16	0.8	4	0	1.6	1.6	0	168	-		125	1	0060383651114	cup:250
 Aylmer Diced Tomatoes With Italian Spices, No Salt Added	24	0.8	5.6	0	4	1.6		8		330	125	1	0058807665687
 Ro*tel Diced Tomatoes & Green Chilies Original	16	0.8	4	0	2.4	1.6		312	-		125		0064144285525
 Selection Diced Tomatoes With Herbs 796ml	24	0.8	4.8	0	3.2	0.8	0	192	-		125	1	0059749893442
@@ -27,26 +27,26 @@ J'aime le lait d'ici	47	3.3	4.8	1.6	4.8	0	1	40	1			1	3496080210137
 Del Monte Diced Tomatoes	18	0.6	3.8	0	1.9	0.6	0	0	1	330	126		0024000016854
 Mt. Olive Diced Jalapeno Peppers	0	0	0	0	2.9	1	0	1890	4	102 211	100		0009300000161
 Queso Mama White Queso With Diced Green Chiles	233	13.3	3.3	20	3.3	0	11.7	767	4	270			0857524002719
-Dole Diced Pears In 100% Fruit Juice	80	0.9	19.5	0	15.9	1.8	0	4	4	330	113		0038900029005
+Dole Diced Pears In 100% Fruit Juice	80	0.9	19.5	0	15.9	1.8	0	4	4	330	113		0038900029005	container:113
 Hunt's Diced Tomatoes Basil, Garlic & Oregano No Salt Added	30	0.8	5.8	0	3.3	1.7	0	21	4	330	121		0027000378922
-Signature Kitchens Petite diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0021130338290
+Signature Kitchens Petite diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0021130338290	cup:242
 Peets coffee Peet's Major Dickason's Blend Dark Roast Whole Bean Coffee	1	0.2	0.3	0	0		0	0	-				0785357023499
 Alnatura Agaven Dicksaft	300	0.5	75.5	0.5	75	0.5	0.1	0	2		10		4104420024564
-Dole Packaged Yellow Cling Diced Peaches In Water Sweetened With Monk Fruit	22	0.9	5.3	0	4.4	0.9	0	0	4	330	113		0038900029197
-Great Value Petite Diced Tomatoes in tomato juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0078742092171
-Del Monte Diced Peached	24	0	5.7	0	4.7	0.9	0	0	4	950 955	106		0024000393429
-Dole Diced Peaches	53	0.9	12.4	0	11.5	0.9	0	0	4	330	113		0038900029708
+Dole Packaged Yellow Cling Diced Peaches In Water Sweetened With Monk Fruit	22	0.9	5.3	0	4.4	0.9	0	0	4	330	113		0038900029197	cup:113
+Great Value Petite Diced Tomatoes in tomato juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0078742092171	cup:242
+Del Monte Diced Peached	24	0	5.7	0	4.7	0.9	0	0	4	950 955	106		0024000393429	cup:106
+Dole Diced Peaches	53	0.9	12.4	0	11.5	0.9	0	0	4	330	113		0038900029708	container:113
 Ro*tel Mild Diced Tomatoes & Green Chilies	19	0.8	4	0	2.4	1.6	0	304	4	330	125		0064144282630
 Hunt's Diced	25	0.8	5	0	2.5	1.7	0	165	3	330	121		0027000378823
 Member's Mark Diced peached	70	1	17	0	15		0	0	4				0193968148089
-365 Everyday Value Diced tomatoes with italian herbs	21	0	4.2	0	2.5	0.8	0	167	3	330	120		0099482418366
-Muir Glen Diced Tomatoes Fire Roasted with Medium Green Chiles	21	0	4.2	0	2.5	0.8	0	158	3		120		0725342292110
+365 Everyday Value Diced tomatoes with italian herbs	21	0	4.2	0	2.5	0.8	0	167	3	330	120		0099482418366	cup:240
+Muir Glen Diced Tomatoes Fire Roasted with Medium Green Chiles	21	0	4.2	0	2.5	0.8	0	158	3		120		0725342292110	c:240
 Quorn Diced Chiqin Pieces	118	15.5	10	2.7		5.5	0.9	182	4	263 509	110		0833735000126
 Trader Joe's Diced & No Salt Added Vine-Ripened Tomatoes	23	0.8	4.6	0	2.3	0.8		15	1	330	130		00990707
-Hunt's Fire Roasted Diced Garlic	24	0.8	4.9	0	2.4	1.6	0	244	3	330	123		0027000378014
-La Preferida Organic Mild Green Chiles Diced	17	0	3.3	0	0	0	0	0	3	330	30		0071524159130
-365 Everyday Value, Organic Diced Tomatoes	21	0	4.2	0	2.5	0.8	0	183	3	330	120		0099482414412
-Great Value No salt added petite diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	-		121		0078742020228
+Hunt's Fire Roasted Diced Garlic	24	0.8	4.9	0	2.4	1.6	0	244	3	330	123		0027000378014	cup:246
+La Preferida Organic Mild Green Chiles Diced	17	0	3.3	0	0	0	0	0	3	330	30		0071524159130	tbsp:15
+365 Everyday Value, Organic Diced Tomatoes	21	0	4.2	0	2.5	0.8	0	183	3	330	120		0099482414412	cup:240
+Great Value No salt added petite diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	-		121		0078742020228	cup:242
 No Name Diced Tomatoes with Herbs & Spices	24	0.8	5.6	0	3.2	1.6	0	224	3	330	125	1	0060383674304
 Aurora Diced Tomatoes	36	2.4	7.2	0	5.6	1.6	0.1	216	1		125	1	0061659002098
 Aylmer Diced Tomatoes, No Salt Added	20	0.8	4.8	0	2.4	0.8		4		330	796		0060000665647
@@ -56,73 +56,73 @@ Great Value Diced Tomatoes with Italian Seasonings	28	1.6	5.6	0	4	0	0	200	3	330	
 Hunt's Diced Heirloom Tomatoes (Dresden)	25	1	5	0	3	2	0	300	3	330	125	1	0058807583936
 Unico Tomates en dé/diced tomatoes	16	0.8	3.2	0.1	1.6	0.8	0	168	3	330	125	1	0067800002351
 Western Family Diced Tomatoes	20	0.8	4.8	0	2.4	0	0	152	3	330	125	1	0062639177300
-EarthPure Diced Tomatoes Organic	20	0.8	3.9	0	2.3	1.6	0	172	3	330	128		0041712001060
-Kontiki Peach Dices in Pear juice	42	0.6	7.8	0	6.6	1.2	0	3	4	330	167	1	0055710102315
-Dole Diced Peach Fruit Cup	47	0.9	11.2	0	8.4	0.9	0	3	4	330	107	1	0065250779809
+EarthPure Diced Tomatoes Organic	20	0.8	3.9	0	2.3	1.6	0	172	3	330	128		0041712001060	cup:256
+Kontiki Peach Dices in Pear juice	42	0.6	7.8	0	6.6	1.2	0	3	4	330	167	1	0055710102315	cup:250.5
+Dole Diced Peach Fruit Cup	47	0.9	11.2	0	8.4	0.9	0	3	4	330	107	1	0065250779809	contenant:107
 Great value Diced tomatoes no salt added	20	0.8	4	0	2.4	0.8		4			125		0605388876577
 Mutti Organic Diced Tomatoes	25	0.8	4.1	0	2.5	1.6	0.1	8	1		122		0854693000263
 Dic Ann's Spicy Mayo Original	600	2	0	66.7	0	0	6.7	567	-		15		0627987615272
 Diced Italian Tomatoes	35	1.6	6.4	0	4.8	1.6	0		1	330			0832661008251
-Selection Chili Seasonings Diced Tomatoes	24	0.8	5.6	0	3.2	1.6	0	288	-		125	1	0059072050598
+Selection Chili Seasonings Diced Tomatoes	24	0.8	5.6	0	3.2	1.6	0	288	-		125	1	0059072050598	cup:62.5
 Aylmer Accents Chili Seasonings, Diced Stewed Tomatoes	32	1.6	8	0	4.8	1.6		200	-		125	1	0058807673835
 Chef's Choice Diced Tomatoes	17	0.8	4.2	0	1.7	0.8		175		330	120		0066326124400
 Dole Diced Pears in Light Syrup	75	0.9	17.8	0	16.8	0.9		5	-		107	1	0065250029003
-Life Smart Diced Peaches	19	0.2	3.7	0	2.8	0.9	0	0	-		107	1	0059749973083
+Life Smart Diced Peaches	19	0.2	3.7	0	2.8	0.9	0	0	-		107	1	0059749973083	pack:107
 Pastene Fire roasted diced tomatoes	20	0.8	4	0	2.4	0.8		224	-		125		0066086088509
 Unico Diced Tomatoes Pezzettoni	32	0.8	6.4	0.4	4	0.8	0	12	-		125	1	0067800002696
-Earth Pure Diced Tomatoes	20	0.8	3.9	0	2.3		0	4	-		128		0041712001077
+Earth Pure Diced Tomatoes	20	0.8	3.9	0	2.3		0	4	-		128		0041712001077	cup:256
 Pastene No Salt Added Diced Tomatoes	20	0.8	4	0	3.2	0.8	0	8	-		125	1	0066086011170
 Selection Plum Diced Tomatoes	20	0.8	4.8	0	3.2	0.8	0	128	-		125	1	0059072050581
 Del Monte Diced Beets	28	0.8	7.2	0	4.8	1.6	0	12	-		125	1	0060000888046
 Diced tomatoes	20	0.8	3.2	0	3.2	0.8	0						0628110454379
-Selection Diced Beets	67	0.7	13.3	0	13.3	3.3	0	117	-		30		0059749974820
-Western Family Small Diced Hash brown Potatoes	71	2.4	15.3	0	0	1.2	0	18	-		85		0062639377816
+Selection Diced Beets	67	0.7	13.3	0	13.3	3.3	0	117	-		30		0059749974820	piece:1
+Western Family Small Diced Hash brown Potatoes	71	2.4	15.3	0	0	1.2	0	18	-		85		0062639377816	cup:170
 Great Value Country Style Diced Hashbrown Potatoes	118	2.4	23.5	2.4	0		0.4	18	-		85		0628915830767
 Founders and farmers Dices Tomatoes	20	1.6	4	0	2.4	1.6	0	8	-		125	1	0685666002942
 Dic Ann’s	40	3.2	4	1.2	2.4		0.4	272	-				0627987615265
 Organic Diced Tomatoes	24	0.8	4.8	0.1	2.4	0.8	0	136	-				0065633471719
 Diced tomatoes with italian seasoning	24	0.8	4.8	0	3.2		0	192	-				0055742528053
-Schnucks Diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0041318021196
-Hunt's No Salt Added Diced	25	1	6	0	3	2	0	15	1	330	121		0027000380499
+Schnucks Diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0041318021196	cup:242
+Hunt's No Salt Added Diced	25	1	6	0	3	2	0	15	1	330	121		0027000380499	cup:242
 ConAgra Diced Tomatoes Basil, Garlic & Oregano	29	0.8	5.8	0	3.3	1.7	0.1	248	4	330	121		0027000378953
-Ortega Mild Fire Roasted Diced Green Chiles	33	0	6.7	0	3.3			400	3	330	30		0039000010108
-Dole Yellow Cling Diced Peaches	53	0.9	12.4	0	11.5	0.9	0	0	4		113		0038900030735
-Muir Glen Organic Diced Tomatoes	23	0.8	3.8	0	2.3	0.8	0	131	3	330	130		0725342260713
+Ortega Mild Fire Roasted Diced Green Chiles	33	0	6.7	0	3.3			400	3	330	30		0039000010108	tbsp:15
+Dole Yellow Cling Diced Peaches	53	0.9	12.4	0	11.5	0.9	0	0	4		113		0038900030735	cup:113
+Muir Glen Organic Diced Tomatoes	23	0.8	3.8	0	2.3	0.8	0	131	3	330	130		0725342260713	cup:260
 Happy Harvest Diced Tomatoes	20	0.8	4.1	0	2.4	0.8		203	4	330	123		4099100117820
 Happy Harvest Basil, Garlic & Oregano Diced Tomatoes	20	0.8	4	0	2.4	0.8	0	198	3	330	126		4099100203981
-Herdez Chicken Diced in Mild Chipotle Sauce	97	13.9	1.4	4.2	1.4	0	1.4	403	4	322	72		0072878290807
+Herdez Chicken Diced in Mild Chipotle Sauce	97	13.9	1.4	4.2	1.4	0	1.4	403	4	322	72		0072878290807	cup:216.2
 Kroger Diced Chicken Breast	119	22.6	2.4	2.4	1.2	0	0.6	488	4	412 415	84		0011110136190
-Signature Select Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0021130338351
+Signature Select Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0021130338351	cup:242
 Hatch Diced Green Chiles	33	0	6.7	0	3.3			400	3		30		0028189204668
 Trader Joe's Organic Tomatoes Diced & Fire Roasted With Organic Green Chiles	21	0.8	4.2	0	2.5	0.8	0	158	3	330	120		00990691
-Aldi Diced Peaches	53	0	14.2	0	13.3	0.9	0	9	1		113		4061461039103
-Essential Everyday Diced tomatoes	21	0.8	3.3	0	2.5	0.8	0	148	3	330	121		0041303003732
+Aldi Diced Peaches	53	0	14.2	0	13.3	0.9	0	9	1		113		4061461039103	cup:113
+Essential Everyday Diced tomatoes	21	0.8	3.3	0	2.5	0.8	0	148	3	330	121		0041303003732	cup:242
 Simply Potatoes Diced Potatoes	106	1.7	18.3	0		1.7		61	4	202 222 450	115		0020169222341
-Del Monte Petite Cut Diced Tomatoes	24	0.8	4.8	0	2.4	0.8	0.1	103	3	330	126		0024000011071
+Del Monte Petite Cut Diced Tomatoes	24	0.8	4.8	0	2.4	0.8	0.1	103	3	330	126		0024000011071	cup:252
 Food Club Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0036800068988
 Kroger Diced Petite Peeled Tomatoes In Tomato Juice	21	0.7	3.4	0	2	0.7		0	3	330	121		0011110810182
-Kroger Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0011110815095
-Great Value Fire Roasted Diced Tomatoes	21	0.8	4.1	0	2.5	0.8		231	4	330	121		0078742054230
+Kroger Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0011110815095	cup:242
+Great Value Fire Roasted Diced Tomatoes	21	0.8	4.1	0	2.5	0.8		231	4	330	121		0078742054230	cup:242
 Great Value Italian-Style Petite Diced Tomatoes with basil, garlic & oregano	20	0.8	4.1	0	2.4	0.8		203	3	330	123		0078742092188
 Hyvee Petite cut diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0075450017557
 Lunch Buddies Diced Pears	62	0	15.9	0	12.5	1.6			4	330	113		4061462475221
-Orchard Naturals Yellow Cling Diced Peaches	53	0.9	12.4	0	10.6	0.9	0	0	1		113		0073934160140
+Orchard Naturals Yellow Cling Diced Peaches	53	0.9	12.4	0	10.6	0.9	0	0	1		113		0073934160140	bowl:113
 Winco Diced tomatoes with italian herbs	24	0.8	4	0.4	2.4	0.8	0	198	4	330	126		0070552602120
-Contadina Petite Diced	20	0.8	4.8	0	3.2	1.6	0	198	3	330	126		0024000048336
-Great Value Diced Potatoes 15 oz	36	0.6	8.5	0	0.6	1.2	0	170	3		165		0078742310527
-Muir Glen Diced Tomatoes Fire Roasted No Salt Added	23	0.8	4.6	0	3.1	0.8	0	16	1		130		0725342269266
-Publix Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	151	3	330	121		0041415085411
-Del Monte Diced peaches fruit cup snacks in 100% juice	53	0	14.2	0	11.5	0.9	0	9	4		113		0024000511168
-Happy Harvest Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0.1	149	3	330	121		4061459077506
-P Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0041415069411
-S&W Italian recipe tomatoes diced with garlic, oregano & basil, italian	25	0.8	5	0	2.5	0.8	0	157	3	330	121		0011194370770
-Simple Truth Organic Fire Roasted Diced Tomatoes In Tomato Juice	21	0.8	4.1	0	2.5	0.8	0	165	3	330	121		0011110888594
+Contadina Petite Diced	20	0.8	4.8	0	3.2	1.6	0	198	3	330	126		0024000048336	cup:252
+Great Value Diced Potatoes 15 oz	36	0.6	8.5	0	0.6	1.2	0	170	3		165		0078742310527	cup:247.4
+Muir Glen Diced Tomatoes Fire Roasted No Salt Added	23	0.8	4.6	0	3.1	0.8	0	16	1		130		0725342269266	cup:260
+Publix Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	151	3	330	121		0041415085411	cup:242
+Del Monte Diced peaches fruit cup snacks in 100% juice	53	0	14.2	0	11.5	0.9	0	9	4		113		0024000511168	cup:113
+Happy Harvest Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0.1	149	3	330	121		4061459077506	cup:242
+P Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0041415069411	cup:242
+S&W Italian recipe tomatoes diced with garlic, oregano & basil, italian	25	0.8	5	0	2.5	0.8	0	157	3	330	121		0011194370770	cup:242
+Simple Truth Organic Fire Roasted Diced Tomatoes In Tomato Juice	21	0.8	4.1	0	2.5	0.8	0	165	3	330	121		0011110888594	cup:242
 NOW® Real Food Organic Crystallized Ginger Dices	140	0	35	0	28	1	0		-				0733739056962
-Stop & shop Ahold diced tomatoes	21	0.8	4.1	0	2.5	0.8		413	-		121		0688267020087
+Stop & shop Ahold diced tomatoes	21	0.8	4.1	0	2.5	0.8		413	-		121		0688267020087	cup:242
 Winco Foods Diced green chiles	33	0	6.7	0	3.3		0	400	-				0070552606005
-Fire roasted flame peeled diced tomatoes, fire roasted	25	0.8	5	0	3.3	0.8	0	231	3	330	121		0036800333215
+Fire roasted flame peeled diced tomatoes, fire roasted	25	0.8	5	0	3.3	0.8	0	231	3	330	121		0036800333215	cup:242
 Great value diced ham water added smoke flavor	161	16.1	1.8	8.9	0	0	3.6	1071	-				0078742369716
-Del Monte Cajun Style Diced Potatoes	49	1.8	10.4	0	0	1.2	0	209	-		163		0024000261162
+Del Monte Cajun Style Diced Potatoes	49	1.8	10.4	0	0	1.2	0	209	-		163		0024000261162	cup:244.4
 Coles Italian Diced Tomatoes	23	1.2	3	0.5	2.2	0.9	0.5	12	1	330	200		9300601035335
 Spc Diced tomatoes	19	1	3	0.1	2.5	1	0.1	5	1		125		9310006004973
 Macro Organic Diced Italian Tomatoes	22	1.2	3	0.5	3	0.9	0.1	9	1	330	200		9300633227319
@@ -133,37 +133,37 @@ Kroger Diced tomatoes in tomato juice	21	0.8	4.1	0	2.5	0.8	0	151	3	330	121		0011
 Pickwell Farms Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0051933048904
 Tuttorosso Diced Tomatoes	25	1	5	0	3	1	0	183	3	330	121		0072940755012
 Primo Taglio Diced Pancetta	571	10.7	0	57.1	0	0	21.4	1640	4		28		0021130154586
-Stokely's Diced Potatoes	36	0.6	8.5	0	0.6	1.2	0	170	4		165		0070222029813
-Vine Ripe Diced Tomatoes Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12			121		0072940120049
-Ahold Organic Diced Tomatoes	21	0.8	3.3	0	2.5	0.8	0	183	3	330	120		0688267088094
+Stokely's Diced Potatoes	36	0.6	8.5	0	0.6	1.2	0	170	4		165		0070222029813	cup:247.5
+Vine Ripe Diced Tomatoes Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12			121		0072940120049	cup:242
+Ahold Organic Diced Tomatoes	21	0.8	3.3	0	2.5	0.8	0	183	3	330	120		0688267088094	cup:240
 Blue Dell Tomatoes, Diced	19	0.8	4.6	0	2.3	1	0	3	1	330			0041712442047
-M&S Food Italian diced pancetta	353	18.5	0.9	30.6	0	0	12.8	1120	3	250 252 301	32		00571944
+M&S Food Italian diced pancetta	353	18.5	0.9	30.6	0	0	12.8	1120	3	250 252 301	32		00571944	qtr-pack:32.5
 O Organics Organic Petite Diced Tomatoes	21	0	4.2	0	2.5	0.8	0	186	3	330	120		0079893601854
-Orchard Naturals Organic Yellow Cling Diced Peaches In Organic Fruit Juice	53	0.9	12.4	0	10.6	0.9	0	0	1		113		0073934155221
+Orchard Naturals Organic Yellow Cling Diced Peaches In Organic Fruit Juice	53	0.9	12.4	0	10.6	0.9	0	0	1		113		0073934155221	bowl:113
 Nemco Diced Peaches	50	0.7	12.1	0	10	0.7	0	7	1	330			0767301142104
-Amazon Fresh Diced Pears	62	0	15.9	0	11.5	1.8	0	0	4		113		0842379164927
+Amazon Fresh Diced Pears	62	0	15.9	0	11.5	1.8	0	0	4		113		0842379164927	bowl:113
 Great Value Diced Tomatoes Chili Style	24	0.8	5.6	0	3.2	1.6	0	288	3	330	125	1	0628915002492
-Jovial Tomatoes, Diced, Organic	24	0.8	4	0	3.2	0.8	0	8	1		124		0815421013030
-365 Everyday Value Diced Tomatoes	21	0.4	4.1	0	2.5	0.4	0	149	3	330	121		0099482401160
+Jovial Tomatoes, Diced, Organic	24	0.8	4	0	3.2	0.8	0	8	1		124		0815421013030	cup:248
+365 Everyday Value Diced Tomatoes	21	0.4	4.1	0	2.5	0.4	0	149	3	330	121		0099482401160	cup:242
 Dickinson & Morris Pork pie	359	12.1	19.1	26	0.8	1	9.4	425	4	428	110		5028889002606
 Farmland Diced Ham	125	16.1	5.4	5.4	1.8		1.8	1161	4	250 262 316 326	56		0070247818928
 Food Club Canned Diced Tomatoes in Juice	21	0.8	4.1	0	2.5	0.8	0.1	149	3	330	121		0036800768192
 Food Club no salt added Diced Tomatoes in Juice	16	0.7	3.4	0	2	0.7	0	0	1	330	121		0036800064614
-Freedom's choice Diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0842798101633
+Freedom's choice Diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0842798101633	cup:242
 Fricks Diced Ham	50	10	1	0.5	0	0	0	600	3	250 262 316 331	56		0049521163818
 Great Value Original Diced Tomatoes with Green Chilies	21	0.9	4.3	0	2.6	0.9	0.1	393	3	330	117		0078742431871
 Hello! I'm Ugly Upcycled Dried & Diced Peaches	275	5	62.5	1.2	40	7.5	0		1				0860002293417
 Hormel, cure 81, diced boneless ham	107	17.9	1.8	3.6	1.8	0	1.8	1304	4		56		0037600255776
 Kirkland Diced Peaches in Juice	53	0.9	12.4	0	10.6	0.9	0	3	1	330	113		0096619698707
 Lunch Buddies Yellow Cling Diced Peaches	62	0	16.8	0	15.9	0.9	0	0	-				4061462462573
-Member's Mark Diced Tomatoes in Tomato Juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0193968031206
-Member's Mark Diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0193968031213
-Private Selection Diced Hass Avocados	180	2	10	14	2	6	3	130	3	330	50		0011110839312
+Member's Mark Diced Tomatoes in Tomato Juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0193968031206	cup:242
+Member's Mark Diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0193968031213	cup:242
+Private Selection Diced Hass Avocados	180	2	10	14	2	6	3	130	3	330	50		0011110839312	cup:100
 Ro*tel Diced Tomatoes with Habaneros	20	0.8	4	0	1.6	1.6	0	336	4	330	125		0064144282661
 Safeway Kitchens Italian Style Diced Tomatoes	24	0.7	4.6	0.3	4	0.7	0	0	4	330	123		0021130320561
-Signature Select Diced Mango in 100% Juice	50	0.7	12.1	0	10.7	0.7	0	0	4	330	140		0021130309320
+Signature Select Diced Mango in 100% Juice	50	0.7	12.1	0	10.7	0.7	0	0	4	330	140		0021130309320	cup:280
 Signature Select Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8		12	1	330	121		0021130320554
-Signature Select Petite Diced Tomatoes with Garlic & Olive Oil	21	0.8	4.1	0.8	2.5	0.8	0	248	3	330	121		0021130338108
+Signature Select Petite Diced Tomatoes with Garlic & Olive Oil	21	0.8	4.1	0.8	2.5	0.8	0	248	3	330	121		0021130338108	cup:242
 Trader Joe's Diced In Tomato Juice	23	0.8	4.6	0	3.1	0.8	0	131	3	330	130		00010894
 Winco Foods Tomatoes, Diced	21	0.8	4.1	0	0	0	0.1	149	3	330	121		0070552602106
 Woolworths Diced Tomato	23	0.8	3.5	1	2.6	1.9	0.1	10	1	330	200		9300633988715
@@ -172,31 +172,31 @@ Boar's Head Diced Pancetta	393	16.1	3.6	32.1			16.1	1610	4	250 316	28		004242116
 Del Monte Diced Mangos	70	0	16	0	15	1			4	330	124		0024000550433
 Del Monte Diced Pears	27	0	7.1	0	5.3	0.9			4	330 420 950 955	113		0024000507765
 Del Monte Diced Tomatoes With Garlic & Onion	32	0.8	7.1	0	4	0.8	0	254	4	322 330	126		0024000017882
-Dickey's Sweet Barbecue Sauce, Sweet Barbecue	143	0	37.1	0	22.9	0	0	543	4	150c 202 211 415	35		0850023394019
-Food Club Petite Diced Tomatoes With Green Chilies	21	0.8	4.1	0	2.5	0.8	0	231	3	330	121		0036800120464
-Great Value Fire Roasted Diced Tomatoes with Green Chillies	21	0.4	4.3	0	2.6	0.4		410	3	330	117		0194346098156
+Dickey's Sweet Barbecue Sauce, Sweet Barbecue	143	0	37.1	0	22.9	0	0	543	4	150c 202 211 415	35		0850023394019	tbsp:17.5
+Food Club Petite Diced Tomatoes With Green Chilies	21	0.8	4.1	0	2.5	0.8	0	231	3	330	121		0036800120464	cup:242
+Great Value Fire Roasted Diced Tomatoes with Green Chillies	21	0.4	4.3	0	2.6	0.4		410	3	330	117		0194346098156	cup:234
 Hunt's Petite Diced	25	0.8	5	0	2.5	1.7	0	12	1	330	121		0027000001011
-Kroger Diced Ham	123	15.8	5.3	5.3	1.8	0	1.8	702	4	250 262 326	57		0011110970350
+Kroger Diced Ham	123	15.8	5.3	5.3	1.8	0	1.8	702	4	250 262 326	57		0011110970350	cup:114
 Kroger Diced Jalapeno Peppers	33	0	6.7	0	3.3	3.3			3	330	30		0011110845429
 La Preferida 4 oz Mild green Chiles Diced	33	0	6.7	0	3.3	1.3	0	400	3	330	30		0071524160075
 Margaret Holmes Diced Rutabagas	19	0.8	3.8	0	2.3	0.8	0	185	3	315	120		0041443113216
 Nature's Promise No Salt Added Diced Tomatoes	21	0.8	4.2	0	2.5	0.8	0	4	1	330	120		0688267175923
-Ore-Ida Diced Hash Browns	71	2.4	15.3	0	0	1.2	0	29	4	450	85		0013120003929
-Red Gold Diced Tomatoes With Green Chilies Mild (Heat)	20	0.8	4.1	0	2.4	1.6	0	244	4		123		0072940112266
+Ore-Ida Diced Hash Browns	71	2.4	15.3	0	0	1.2	0	29	4	450	85		0013120003929	cup:126.9
+Red Gold Diced Tomatoes With Green Chilies Mild (Heat)	20	0.8	4.1	0	2.4	1.6	0	244	4		123		0072940112266	cup:246
 Smt Pomodoro Cubetti Diced Tomatoes	24	0.8	4.8	0	3.2	0.8	0	214	3	330	126		0040784987500
 Take Root Organics Organic Diced Tomatoes	24	0.8	4.8	0	2.4	0.8	0	111	3	330			0024000256076
-The Kroger Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0011110119759
-Trader Joe's Fire Roasted Diced Green Chiles	33	0	6.7	0	3.3	0	0	400	3	330	30		00544528
-365 Everyday Value Diced pears	62	0	15.9	0	10.6	1.8		26	1	330	113		0099482441777
-Dei Fratelli Seasoned Diced Tomatoes	37	0.8	8.1	0	5.7	0.8	0	244	3	330	123		0070900208233
+The Kroger Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0011110119759	cup:242
+Trader Joe's Fire Roasted Diced Green Chiles	33	0	6.7	0	3.3	0	0	400	3	330	30		00544528	tbsp:15
+365 Everyday Value Diced pears	62	0	15.9	0	10.6	1.8		26	1	330	113		0099482441777	bowl:113
+Dei Fratelli Seasoned Diced Tomatoes	37	0.8	8.1	0	5.7	0.8	0	244	3	330	123		0070900208233	cup:246
 Kentucky Legend Hickory Smoked Diced Ham	107	17.9	3.6	2.7	1.8		0.9	1304	4	250 262 316 326	56		0035600073017
-Kroger Diced green Chile	17	0	3.3	0	0	0	0	317	3	330	30		0011110840097
-O Organics Fire Roasted Diced Tomatoes	24	0.8	4.8	0	2.4	0.8	0	159	3	330	126		0079893320151
-Simply Potatoes Diced Potatoes with Onions	87	2.3	21.8	0	0	2.3	0	172	4	202 222 450	87		0020169222358
+Kroger Diced green Chile	17	0	3.3	0	0	0	0	317	3	330	30		0011110840097	tbsp:15
+O Organics Fire Roasted Diced Tomatoes	24	0.8	4.8	0	2.4	0.8	0	159	3	330	126		0079893320151	cup:252
+Simply Potatoes Diced Potatoes with Onions	87	2.3	21.8	0	0	2.3	0	172	4	202 222 450	87		0020169222358	cup:129.9
 Contadina Diced Tomatoes With Italian Herbs	37	0.8	9	0	6.6	0.8	0	320	4	330	122		0024000354871
-Del Monte Diced Tomatoes With Zesty Mild Green Chilies	24	0.8	5.6	0	2.4	0.8	0	238	4	330	126		0024000034704
+Del Monte Diced Tomatoes With Zesty Mild Green Chilies	24	0.8	5.6	0	2.4	0.8	0	238	4	330	126		0024000034704	cup:252
 Del Monte Diced Tomatoes Zesty Chili Style	27	0.8	6.3	0	4	1.6	0	302	4	330	126		0024000012672
-Del Monte Foods Diced Tomatoes With Green Peppers & Onions	24	0.8	4.8	0	3.2	0.8	0	230	4	330	126		0024000017394
+Del Monte Foods Diced Tomatoes With Green Peppers & Onions	24	0.8	4.8	0	3.2	0.8	0	230	4	330	126		0024000017394	cup:252
 Del Monte Petite Cut Diced Tomatoes With Zesty Jalapenos	18	0.6	3.8	0	1.9	0.6	0	0	4	330	126		0024000034728
 Food Club Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0036800050679
 Food Club Petite Diced Tomatoes With Sweet Onion	37	0.8	8.3	0	5	0.8	0	405	4	330	121		0036800133662
@@ -214,102 +214,102 @@ Restaurant Item Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	231	3	330	121		00358260397
 Restaurant Item Roma Style Tomatoes Diced	24	0.8	4.8	0	3.2	0.8	0	159	3	330	122		0024000356011
 Roundy's Petite Diced Tomatoes With Sweet Onion	25	0.8	5.8	0	3.3	0.8	0	289	4	330	121		0011150046305
 Smt Diced Tomatoes	24	0.8	4.9	0	4.1	0.8	0	236	3		123		0040784880009
-Winco Foods Diced Tomatoes With Green Chilies	21	0.8	4.1	0	2.5	0.8	0	231	4	330	121		0070552602151
-Aldi Basil, garlic & oregano diced tomatoes	29	0.8	5.8	0	3.3	0.8		207	3	330	121		4099100134674
+Winco Foods Diced Tomatoes With Green Chilies	21	0.8	4.1	0	2.5	0.8	0	231	4	330	121		0070552602151	cup:242
+Aldi Basil, garlic & oregano diced tomatoes	29	0.8	5.8	0	3.3	0.8		207	3	330	121		4099100134674	cup:242
 Duchess Tomatoes, Diced	21	0.8	3.3	0	3.3		0	116		330			0612227840088
 Happy Harvest Fire Roasted Diced Tomatoes with Seasoning	25	0.8	5.8	0	4.1	0.8	0	231	4				0041498179809
 Kroger Potatoes O'Brien Diced Potatoes with Onions & Peppers	71	1.2	18.8	0		2.4		29	4	450	85		0011110875877
 Kroger Southern Style Diced Hash Browns Diced Potatoes	82	1.2	21.2	0	1.2	2.4		24	4	450	85		0011110875822
 Publix Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	231	4	330			0041415091412
-Sprouts Diced Tomatoes In Juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0874875003189
+Sprouts Diced Tomatoes In Juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0874875003189	cup:242
 Yellow Cling Diced Peaches	62	0	15	0	11.5	0.9	0	0	4	330			4061462507403
 Amazon Grocery Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	-				0842379163173
 Beckmans No Salt Added Diced Tomatoes	58	1.7	9.2	1.2	6.7	2.5	0	400	-				0072028000607
 Bell & Evans Air Chilled Skinless diced chicken	119	23.8	1.2	1.8				214	3		84		0738985201890
-Cirio, diced tomatoes	30	1.7	5.9	0	4.2	1.7	0	271	3	330	118		0822356000202
+Cirio, diced tomatoes	30	1.7	5.9	0	4.2	1.7	0	271	3	330	118		0822356000202	cup:236
 Clover Valley Petite diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0072940990604
-Dei Fratelli Petite Diced Tomatoes Onion, Celery & Peppers	28	0.8	6.5	0	4.9	0.8	0	171	3	330	123		0070900502065
-Del Monte Diced Peaches	53	0	14.2	0	12.4	0.9	0	9	4		113		0024000254584
-Del Monte Diced new potatoes	41	0.8	9.8	0	0	0.8	0	230	3		122		0024000020004
+Dei Fratelli Petite Diced Tomatoes Onion, Celery & Peppers	28	0.8	6.5	0	4.9	0.8	0	171	3	330	123		0070900502065	cup:246
+Del Monte Diced Peaches	53	0	14.2	0	12.4	0.9	0	9	4		113		0024000254584	cup:113
+Del Monte Diced new potatoes	41	0.8	9.8	0	0	0.8	0	230	3		122		0024000020004	cup:244
 Great Value Diced Avocados	167	3.3	10	15	0	6.7	1.7	0	-				0012142346168
-Great Value Diced Peaches	28	0	6.5	0	5.6	0.9	0	0	4	330 950 955	108		0078742012322
-Great Value Diced Tomatoes	21	0.8	3.3	0	2.5	0.8	0	17	1	330	121		0078742078175
-Great Value Organic petite diced tomatoes	21	0	4.2	0	2.5	0.8	0	183	3	330	120		0078742128528
-Great value, seasoned fire roasted salsa style diced tomatoes	26	0	5.3	0	0	0	0	605	3	260	38		0078742054247
+Great Value Diced Peaches	28	0	6.5	0	5.6	0.9	0	0	4	330 950 955	108		0078742012322	bowl:108
+Great Value Diced Tomatoes	21	0.8	3.3	0	2.5	0.8	0	17	1	330	121		0078742078175	cup:242
+Great Value Organic petite diced tomatoes	21	0	4.2	0	2.5	0.8	0	183	3	330	120		0078742128528	cup:240
+Great value, seasoned fire roasted salsa style diced tomatoes	26	0	5.3	0	0	0	0	605	3	260	38		0078742054247	tbsp:19
 H-E-B Diced Tomatoes	21	0.8	4.1	0	2.5	0.8		149			121		0041220251605
 Kroger Diced Red Blend Strawberry, Banana & Dark Sweet Cherries	62	2.7	13.3	0	9.7	1.8				330	113		0011110151124
-Market Pantry Fire roasted diced green chiles	33	0	6.7	0	3.3	0	0	400	3	330	30		0085239262535
-Rio Luna Organic Hot Diced Green Chiles	17	0	3.3	0	0	0	0	150	4	330	30		0077153810053
-Signature Diced tomatoes with green chiles	21	0.8	4.1	0	2.5	0.8	0	231	4	330	121		0021130338405
-Signature Select Green Peas & Diced Carrots	59	3.5	11.8	0	4.7	3.5	0	24	1		85		0021130090334
+Market Pantry Fire roasted diced green chiles	33	0	6.7	0	3.3	0	0	400	3	330	30		0085239262535	tbsp:15
+Rio Luna Organic Hot Diced Green Chiles	17	0	3.3	0	0	0	0	150	4	330	30		0077153810053	tbsp:15
+Signature Diced tomatoes with green chiles	21	0.8	4.1	0	2.5	0.8	0	231	4	330	121		0021130338405	cup:242
+Signature Select Green Peas & Diced Carrots	59	3.5	11.8	0	4.7	3.5	0	24	1		85		0021130090334	cup:127.4
 Smithfield Anytime Diced Ham	125	16.1	5.4	4.5	1.8	0	1.8	875	4	250 262 316 326	56		0070800037193
-True Goodness Organic by Meijer Organic peas & diced carrots	59	3.5	10.6	0	4.7	3.5	0	88	1		85		0708820485495
+True Goodness Organic by Meijer Organic peas & diced carrots	59	3.5	10.6	0	4.7	3.5	0	88	1		85		0708820485495	cup:170
 Uncured Diced Ham	107	17.9	1.8	1.8	1.8	0	0	911	4				0085239287903
-Wholly Avocado Diced Avocado	220	2	8	20	2	6	3	10	-		50		0616112266069
-Del Monte Diced peaches fruit cup snacks	24	0	5.7	0	4.7	0.9	0	0	4	950 955	106		0024000246732
+Wholly Avocado Diced Avocado	220	2	8	20	2	6	3	10	-		50		0616112266069	cup:200
+Del Monte Diced peaches fruit cup snacks	24	0	5.7	0	4.7	0.9	0	0	4	950 955	106		0024000246732	cup:106
 Great Value Boneless Skinless Diced Chicken Breast	98	17	0	3.6	0	0	0.9	179	3		112		0078742134574
-Great Value Canned dices tomatoes	21	0.8	3.3	0	2.5	0.8	0	149	3	330	121		0078742433523
-Great Value Diced Tomatoes in tomato juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0078742228143
+Great Value Canned dices tomatoes	21	0.8	3.3	0	2.5	0.8	0	149	3	330	121		0078742433523	cup:242
+Great Value Diced Tomatoes in tomato juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0078742228143	cup:242
 Great Value Mild Diced Tomatoes with Green Chilies	12	0.9	4.3	0	2.6	0.9	0	299	4	330	117		0078742002170
-Great Value Petite Diced Tomatoes With Garlic & Olive Oil	30	0.9	5.2	0	1.7	0.9	0	328	3	330	116		0078742064925
-Great value, diced jalapeno peppers, hot	33	0	6.7	0	3.3	3.3	0	0	3	330	30		0078742056364
+Great Value Petite Diced Tomatoes With Garlic & Olive Oil	30	0.9	5.2	0	1.7	0.9	0	328	3	330	116		0078742064925	cup:232
+Great value, diced jalapeno peppers, hot	33	0	6.7	0	3.3	3.3	0	0	3	330	30		0078742056364	tbsp:15
 Hunt's Sweet Onion Diced Tomatoes	34	0.8	6.5	0	4.1	2.4	0	236	3	330	123		0027000378335
-Market Pantry No Sugar Added Diced Peaches Fruit Cups	24	0	5.7	0	4.7	0.9	0	0	4	950 955	106		0085239003145
+Market Pantry No Sugar Added Diced Peaches Fruit Cups	24	0	5.7	0	4.7	0.9	0	0	4	950 955	106		0085239003145	cup:106
 Muir glen org diced tomatoes no salt	23	0.8	3.9	0	2.3	0.8	0	19	1	330	130		0725342497416
 Ortega Diced jalapenos	18	0	3.6	0	3.6	3.6		18	3	330	28		0039000010399
 Pams Diced Tomatoes	31	1.2	5.4	0.3	4.5	1.2	0.1	5	1	330	100		9415077039999
 Red Gold Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	151	3	330	121		0072940162162
 Red Gold Diced Tomatoes chili ready	20	0.8	4.1	0	2.4	1.6	0	244	3	330	123		0072940113133
-Signature Mixed vegetables diced carrots, yellow corn, cut green beans, green	69	2.3	12.6	0	5.7	2.3		46	1		87		0021130242580
+Signature Mixed vegetables diced carrots, yellow corn, cut green beans, green	69	2.3	12.6	0	5.7	2.3		46	1		87		0021130242580	cup:130.4
 Simple Truth Organic Simple truth, diced tomatoes in tomato juice	19	0.8	3.9	0	2.3	0.8		4	1	330	130		0011110845290
 Tesco Diced Chicken Breast	106	21.5	0	2.1			0.3	79	-		100		5057753932916
-365 Everyday Value Diced fire roasted tomatoes	21	0.8	4.1	0	2.5	0.8		165	3	330	121		0099482442187
-365 Everyday Value Petite diced tomatoes with jalapeno & cilantro, jalapeno & cilantro	17	0.8	3.4	0	1.7	1.7	0	325	3	330	117		0099482442194
-365 Everyday Value Yellow cling diced peaches in organic pear juice from concentrate	53	0.9	12.4	0	10.6	0.9	0	0	1	330	113		0099482441760
-365 Whole Foods Market Organic Diced Tomatoes No Salt Added	21	0.8	4.2	0	2.5	0.8		4	1	330	120		0099482414443
-Ahold Diced pears in organic pear juice from concentrate	53	0	14.2	0	9.7	1.8	0	0	1	330	113		0688267178290
-Ahold Diced yellow cling peaches	44	0	10.6	0	8.8	0.9	0	0	1	330	113		0688267178283
-Butter Kernel Corn & diced peppers	56	1.6	10.4	0.8	4.8	1.6	0	240	3		125		0072273031098
-Cento Petite Diced Tomatoes	25	0.8	5.8	0	3.3	1.7		182	3	330	121		0070796300059
-Clearly Organic Organic diced peaches & pears	44	0.9	11.5	0	8.8	0.9	0	13	1	330	113		0070038640141
-Del Monte Diced pears, bartlett pears in lightly sweetened juice + water	62	0	15.9	0	13.3	0.9	0	4	3	330	113		0024000393443
-Del Monte Diced tomatoes no salt added	40	0.8	8.7	0	5.6	0.8	0	16	4	330	126		0024000574996
-Del Monte Foods Diced Tomatoes With The Flavors Of Basil, Garlic & Oregano	40	0.8	8.7	0	5.6	0.8	0	278	4	330	126		0024000017868
-Del monte, lite diced peaches, strawberry- banana flavored gel	39	0	9.4	0	8.6	0.8	0	12	4	330 331 410 415 418 955	128		0024000030560
-Diamond Finely diced walnuts	733	16.7	13.3	66.7	3.3	6.7	6.7	0	1	392	30		0076811045226
-Geisha, diced water chestnuts	49	0.7	11.3	0	2.1	2.1	0	0	1	330	142		0071140551615
-Harris-Teeter Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	165	3	330	121		0072036410726
-Hatch Fire-Roasted Diced Green Chiles	33	0	6.7	0	3.3	3.3	0	250	3		30		0028189043502
+365 Everyday Value Diced fire roasted tomatoes	21	0.8	4.1	0	2.5	0.8		165	3	330	121		0099482442187	cup:242
+365 Everyday Value Petite diced tomatoes with jalapeno & cilantro, jalapeno & cilantro	17	0.8	3.4	0	1.7	1.7	0	325	3	330	117		0099482442194	cup:234
+365 Everyday Value Yellow cling diced peaches in organic pear juice from concentrate	53	0.9	12.4	0	10.6	0.9	0	0	1	330	113		0099482441760	bowi:113
+365 Whole Foods Market Organic Diced Tomatoes No Salt Added	21	0.8	4.2	0	2.5	0.8		4	1	330	120		0099482414443	cup:240
+Ahold Diced pears in organic pear juice from concentrate	53	0	14.2	0	9.7	1.8	0	0	1	330	113		0688267178290	bowl:113
+Ahold Diced yellow cling peaches	44	0	10.6	0	8.8	0.9	0	0	1	330	113		0688267178283	bowl:113
+Butter Kernel Corn & diced peppers	56	1.6	10.4	0.8	4.8	1.6	0	240	3		125		0072273031098	cup:250
+Cento Petite Diced Tomatoes	25	0.8	5.8	0	3.3	1.7		182	3	330	121		0070796300059	cup:242
+Clearly Organic Organic diced peaches & pears	44	0.9	11.5	0	8.8	0.9	0	13	1	330	113		0070038640141	bowl:113
+Del Monte Diced pears, bartlett pears in lightly sweetened juice + water	62	0	15.9	0	13.3	0.9	0	4	3	330	113		0024000393443	cup:113
+Del Monte Diced tomatoes no salt added	40	0.8	8.7	0	5.6	0.8	0	16	4	330	126		0024000574996	cup:252
+Del Monte Foods Diced Tomatoes With The Flavors Of Basil, Garlic & Oregano	40	0.8	8.7	0	5.6	0.8	0	278	4	330	126		0024000017868	cup:252
+Del monte, lite diced peaches, strawberry- banana flavored gel	39	0	9.4	0	8.6	0.8	0	12	4	330 331 410 415 418 955	128		0024000030560	cup:128
+Diamond Finely diced walnuts	733	16.7	13.3	66.7	3.3	6.7	6.7	0	1	392	30		0076811045226	cup:120
+Geisha, diced water chestnuts	49	0.7	11.3	0	2.1	2.1	0	0	1	330	142		0071140551615	can:142
+Harris-Teeter Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	165	3	330	121		0072036410726	cup:242
+Hatch Fire-Roasted Diced Green Chiles	33	0	6.7	0	3.3	3.3	0	250	3		30		0028189043502	tbsp:15
 Hunt's Diced Tomatoes Basil, Garlic & Oregano	29	0.8	5.8	0	3.3	1.7	0	248	4	330	121		0027000378908
-Meijer Naturals Meijer, diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0708820393936
-Meijer, diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0708820779686
+Meijer Naturals Meijer, diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0708820393936	cup:242
+Meijer, diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0708820779686	cup:242
 O Organics Organic Diced Tomatoes In Tomato Juice	21	0	4.2	0	2.5	0.8	0	186	3	330	120		0079893404271
-Raley's Diced Tomatoes In Tomato Juice With Roasted Garlic & Onion	24	0.8	4.8	0	2.4	0.8	0	448	3	330	125		0046567015439
+Raley's Diced Tomatoes In Tomato Juice With Roasted Garlic & Onion	24	0.8	4.8	0	2.4	0.8	0	448	3	330	125		0046567015439	cup:250
 Red Gold No Salt Added Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12		330	121		0072940113324
 Red Gold Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	151	3	330	121		0072940113188
-S&W Ready-cut diced tomatoes	24	0.8	4.8	0	2.4	0.8		103	3	330	126		0011194370695
-Senara Verde Original diced tomatoes and green chilies, original	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0051933053946
-Signature Italian style diced tomatoes	20	0.8	4.1	0	2.4	0.8	0	203	4	330	123		0021130338412
-Simple Truth Diced tomatoes with basil & garlic	21	0.8	4.2	0	2.5	0.8		175	3	330	120		0725342287413
-Target Stores Diced Peaches Fruit In A Cup	62	0	15	0	14.2	0.9	0	0	4	330	113		0085239231302
+S&W Ready-cut diced tomatoes	24	0.8	4.8	0	2.4	0.8		103	3	330	126		0011194370695	cup:252
+Senara Verde Original diced tomatoes and green chilies, original	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0051933053946	cup:242
+Signature Italian style diced tomatoes	20	0.8	4.1	0	2.4	0.8	0	203	4	330	123		0021130338412	cup:246
+Simple Truth Diced tomatoes with basil & garlic	21	0.8	4.2	0	2.5	0.8		175	3	330	120		0725342287413	cup:240
+Target Stores Diced Peaches Fruit In A Cup	62	0	15	0	14.2	0.9	0	0	4	330	113		0085239231302	cup:113
 Tuttorosso No Salt Added Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12		330	121		0072940754039
 Wellshire Farms Primo Naturale, Uncured Diced Pancetta	429	14.3	0	42.9	0	0	10.7	1140	4		14		0616973011952
-Wild Harvest Organic Diced Tomatoes In Juice	20	0.8	4.7	0	3.1	0.8	0	197	3	330	127		0711535501244
-Wild Harvest Organic diced tomatoes	20	0.8	4.7	0	2.4	0.8	0	173	3	330	127		0711535501251
-Winco Foods Mild diced tomatoes with green chilies, mild	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0070552602434
-Winco Foods Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0070552602175
-Winco foods, diced tomatoes with green chilies, original	17	0.8	3.3	0	2.5	0.8	0	273	4	330	121		0070552602427
+Wild Harvest Organic Diced Tomatoes In Juice	20	0.8	4.7	0	3.1	0.8	0	197	3	330	127		0711535501244	cup:254
+Wild Harvest Organic diced tomatoes	20	0.8	4.7	0	2.4	0.8	0	173	3	330	127		0711535501251	cup:254
+Winco Foods Mild diced tomatoes with green chilies, mild	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0070552602434	cup:242
+Winco Foods Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0070552602175	cup:242
+Winco foods, diced tomatoes with green chilies, original	17	0.8	3.3	0	2.5	0.8	0	273	4	330	121		0070552602427	cup:242
 Dei Fratelli Low Sodium Diced Tomatoes	16	0.8	3.3	0	2.4	0.8	0	81	-				0070900502003
-Diced jalapeno peppers	33	0	6.7	0	3.3	3.3	0	0	3	330	30		0041303061732
+Diced jalapeno peppers	33	0	6.7	0	3.3	3.3	0	0	3	330	30		0041303061732	tbsp:15
 Diced peaches	27	0.9	6.2	0	5.3	0.9	0	0	4	330			0038900773779
-Good & Gather Cavatappi Pesto Pasta With Diced Grilled Chicken Breast	224	11	17.1	12.9	1	1	2.1	205	-		210		0085239308318
+Good & Gather Cavatappi Pesto Pasta With Diced Grilled Chicken Breast	224	11	17.1	12.9	1	1	2.1	205	-		210		0085239308318	z:28.4
 Hunt's Petite Diced, Garlic & Olive Oil	25	0.7	5	0	3.3	1.7		116		330	121		0027000002551
 Organic Diced Tomatoes in Tomato Juice	21	0.8	4.2	0	2.5	0.8	0	183					0078742128566
 Wegmans Petite Diced Tomatoes	21	0	4.2	0	2.5	0.8	0	183	-				0077890411834
 Clover Valley Mild Diced Tomatoes with Green Chilies	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0072940990666
 Diced Peaches in juice	62	0	15	0	15	0.9	0		-				0011110102317
 Diced pears	57	0.7	10	0	10	1.4	0	0	-				0619211881997
-Dickey’s barbecue pit Original smoked Polish sausage	300	14.1	1.8	26.5	1.8	0	8.8	406	-		57		0850031193369
+Dickey’s barbecue pit Original smoked Polish sausage	300	14.1	1.8	26.5	1.8	0	8.8	406	-		57		0850031193369	piece:56.7
 Food Lion Diced Green Chiles	11	0	3.3	0	1.1	1.1	0	556	-				0035826112521
 Food Lion Diced tomatoes with green chiles mild	17	0.8	3.3	0	2.5	0.8	0	248	-				0035826102096
 Giant Hash Browns, diced potatoes with onions and peppers	70	1.2	18.8	0	0	2.4	0		-		85		0688267055645
@@ -319,13 +319,13 @@ H-E-B Fire Roasted Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	231	-				0041220660865
 H-E-B Original Diced Tomatoes With Green Chiles	17	0.8	3.3	0	2.5	0.8	0	248	-				0041220167999
 Hatch Diced Tomatoes & Green Chilies With Roasted Garlic Medium	17	0.8	3.3	0	2.5		0	248	4	330			0028189426060
 Hunt's Diced tomatoes no salt added	25	0.8	5	0	2.5	1.7	0		-				13563739
-Kroger Diced & Peeled White Potatoes	36	0.6	9.1	0	0	1.2	0	170	-		165		0011110142405
-Kroger Fire Roasted Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	231	-		121		0011110098276
-La Victoria Fire roasted diced green chiles mild	33	0	6.7	0	3.3		0	333		330	30		0072101046201
-Lakeside Diced Potatoes	42	1.2	9.7	0	0	0	0	85			165		0033828204121
+Kroger Diced & Peeled White Potatoes	36	0.6	9.1	0	0	1.2	0	170	-		165		0011110142405	per container:66
+Kroger Fire Roasted Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	231	-		121		0011110098276	cup:242
+La Victoria Fire roasted diced green chiles mild	33	0	6.7	0	3.3		0	333		330	30		0072101046201	tbsp:15
+Lakeside Diced Potatoes	42	1.2	9.7	0	0	0	0	85			165		0033828204121	cup:250
 Laura Lynn Diced tomatoes	21	0.8	4.1	0	2.5	0	0	298	-				0086854022825
 Market Basket Diced Tomatoes in Tomato Juice	21	0.8	4.1	0	2.5	0.8	0	149	-				0049705096864
-O Organics Organic diced tomatoes	24	0.8	4.8	0	2.4	0.8		4	-		126		0079893404295
+O Organics Organic diced tomatoes	24	0.8	4.8	0	2.4	0.8		4	-		126		0079893404295	cup:252
 Red Gold Petite Diced Tomatoes Green Chilies	21	0.8	4.1	0	2.5	0.8	0	231		330	121		0072940112150
 Reser's Main St Bistro Diced Potatoes	97	2.4	20	0	0	2.4	0	29	-		113		0071117143201
 Sainsbury's Lean diced smoken bacon	182	27.5	1.2	7.3	0.8	1	1.7	1252	-				00403276
@@ -333,56 +333,56 @@ Simply Nature Organic diced tomatoes	21	0.8	4.2	0	2.5	0.8		183	-		120		409910016
 Sprouts Farmers Market Petite Diced Roma Tomatoes	25	1	5	0	3		0		-				0646670314582
 Sprouts Farmers Market Petite Diced Tomatoes In Juice	21	0.8	4.1	0	2.5	0.8	0	149	-				0874875007828
 Take Root Organics Organic Fire Roasted Diced Tomatoes	24	0.8	4.8	0	2.4	0.8		159	-		126		0024000257974
-Trader Joe's Diced Uncured Pancetta	304	16.1	0	26.8	0	0	8.9	982	-		56		00808736
+Trader Joe's Diced Uncured Pancetta	304	16.1	0	26.8	0	0	8.9	982	-		56		00808736	container:112
 Wegmans Diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	-				0077890453933
 Diced carrots	40	0.6	7.6	0.5	6	2.7	0	110	-				0767301400204
-Kroger Chili Ready Diced Tomatoes	25	0.8	5.9	0	4.2	0.8	0			330	119		0011110116147
+Kroger Chili Ready Diced Tomatoes	25	0.8	5.9	0	4.2	0.8	0			330	119		0011110116147	cup:238
 Kroger Diced	21	0.8	4.1	0	2.5	0.8	0	149		330	121		0011110116123
 Kroger Diced Green Chile Peppers	17	0	3.3	0	0	0	0	317		330	30		0011110845436
 Kroger Mild Diced Tomatoes with Green Chilies	37	0.8	8.3	0	5	1.7	0	248	4	330	121		0011110119667
-Muir glen, organic petite diced tomatoes	23	0.8	4.6	0	3.1	0.8	0	154	3		130		0725342429431
+Muir glen, organic petite diced tomatoes	23	0.8	4.6	0	3.1	0.8	0	154	3		130		0725342429431	cup:260
 Peet's Coffee Major Dickinson’s Blend	3	1	1	0	0	0	0	0					0785357023505
-Petite diced tomatoes	21	0	4.2	0	2.5	0.8	0	12	1	330	120		0078742165912
-Aldi Diced Tomatos	17	0.8	3.3	0	2.5	0.8	0	248	-		121		9096104118117
-Chili style with onions diced tomatoes, chili style	28	0.8	6.5	0	4.9	0.8	0	252	3	330	123		0036800177673
+Petite diced tomatoes	21	0	4.2	0	2.5	0.8	0	12	1	330	120		0078742165912	cup:240
+Aldi Diced Tomatos	17	0.8	3.3	0	2.5	0.8	0	248	-		121		9096104118117	cup:242
+Chili style with onions diced tomatoes, chili style	28	0.8	6.5	0	4.9	0.8	0	252	3	330	123		0036800177673	cup:246
 Clover Valley Diced Tomatoes With Habaneros, Hot	21	0.8	4.1	0	2.5	0.8	0	252	4	330	121		0072940990673
 Diced Cooked Uncured Ham	107	17.9	0	5.4	0	0	1.8	871	3		56		0063100275099
-Diced apricots	250	2.5	62.5	0	52.5	7.5	0	0	1	220	40		0072488986732
-Diced beets	33	0.8	4.2	0	3.3	0.8	0	208	3		120		0036800445819
-Diced peaches & pears	44	0	12.4	0	8.8	0.9	0	0	1	330	113		0078742236155
-Diced pimientos	32	1.3	6.4	0	3.9	1.3	0	244	3	330	78		0078742231211
-Diced potatoes	42	1.2	9.7	0	0	1.2	0	170	3	385	165		0036800170254
-Diced tomatoes with green chiles	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0021130250783
-Diced tomatoes with green chiles original, original	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0041268210718
-Diced tomatoes with green chilies	17	0.8	3.4	0	1.7	1.7	0	325	3	330	117		0078742141664
-Diced tomatoes with roasted garlic & onion	21	0.8	4.1	0	2.5	0.8	0	190	4	330	121		0842798101558
-Diced yellow cling peaches in naturally flavored 100% fruit juice	62	0.9	15	0	13.3	0.9	0	0	4	330	113		0036800439160
-Diced yellow cling peaches in water	32	0	7.4	0	5.6	0.9	0	19	4	330 950 955	108		0036800001831
-Dickinson 10 ounce lemon curd	300	0	65	5	65	0	2.5	75	4	102 330 331 410 440	20		0051500031162
-Fire roasted diced tomatoes	23	0.8	4.6	0	2.3	0.8	0	154	3	330	130		0725342290536
-Fire roasted in juice diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	231	3	330	121		0041303003763
-Fire roasted salsa with peppers, onions & garlic diced tomatoes	33	1.6	6.6	0	3.3	1.6	0	590	3	260 330	61		0075450036305
+Diced apricots	250	2.5	62.5	0	52.5	7.5	0	0	1	220	40		0072488986732	pc:5.7
+Diced beets	33	0.8	4.2	0	3.3	0.8	0	208	3		120		0036800445819	cup:240
+Diced peaches & pears	44	0	12.4	0	8.8	0.9	0	0	1	330	113		0078742236155	bowl:113
+Diced pimientos	32	1.3	6.4	0	3.9	1.3	0	244	3	330	78		0078742231211	jar drained:78
+Diced potatoes	42	1.2	9.7	0	0	1.2	0	170	3	385	165		0036800170254	cup:247.5
+Diced tomatoes with green chiles	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0021130250783	cup:242
+Diced tomatoes with green chiles original, original	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0041268210718	cup:242
+Diced tomatoes with green chilies	17	0.8	3.4	0	1.7	1.7	0	325	3	330	117		0078742141664	cup:234
+Diced tomatoes with roasted garlic & onion	21	0.8	4.1	0	2.5	0.8	0	190	4	330	121		0842798101558	cup:242
+Diced yellow cling peaches in naturally flavored 100% fruit juice	62	0.9	15	0	13.3	0.9	0	0	4	330	113		0036800439160	bowl:113
+Diced yellow cling peaches in water	32	0	7.4	0	5.6	0.9	0	19	4	330 950 955	108		0036800001831	bowl:108
+Dickinson 10 ounce lemon curd	300	0	65	5	65	0	2.5	75	4	102 330 331 410 440	20		0051500031162	tbsp:20
+Fire roasted diced tomatoes	23	0.8	4.6	0	2.3	0.8	0	154	3	330	130		0725342290536	cup:260
+Fire roasted in juice diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	231	3	330	121		0041303003763	cup:242
+Fire roasted salsa with peppers, onions & garlic diced tomatoes	33	1.6	6.6	0	3.3	1.6	0	590	3	260 330	61		0075450036305	cup:244
 Fresh & Easy Fire-Roasted Diced Green Chilies, Taqueria	17	0	3.3	0	0	0	0	254		330	30		20025151
-Green chile spices for medium chili premium seasoned diced tomatoes	32	1.6	6.5	0	3.2	3.2	0	645	3	330	62		0027000392607
-Hot diced jalapenos, hot	33	0	6.7	0	3.3	3.3	0	0	3	330	30		0036800448469
-Italian style diced tomatoes	24	0.8	4.1	0.4	2.4	0.8	0	203	4	330	123		0041268129706
-Italian-style petite diced tomatoes	20	0.8	4	0	2.4	0.8	0	198	3	330	126		0078742245898
+Green chile spices for medium chili premium seasoned diced tomatoes	32	1.6	6.5	0	3.2	3.2	0	645	3	330	62		0027000392607	cup:248
+Hot diced jalapenos, hot	33	0	6.7	0	3.3	3.3	0	0	3	330	30		0036800448469	tbsp:15
+Italian style diced tomatoes	24	0.8	4.1	0.4	2.4	0.8	0	203	4	330	123		0041268129706	cup:246
+Italian-style petite diced tomatoes	20	0.8	4	0	2.4	0.8	0	198	3	330	126		0078742245898	cup:252
 Leggos Diced Tomatoes	22	0.9	3.8	0.1	2.8	1	0.1	64	-		200		9300645134681
-Mild diced green chiles, mild	33	0	6.7	0	3.3	0	0	400	3	330	30		0074175681807
-No salt added diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	17	1	330	121		0075450017182
-Organic diced green chiles	17	0	3.3	0	0	3.3	0	717	3	330	30		0036408400302
-Organic diced tomatoes with garlic & onion	23	0.8	4.6	0	3.1	0.8	0	154	3	330	130		0725342287314
-Organic diced tomatoes, fire roasted	21	0.8	4.1	0	2.5	0.8	0	165	3	330	121		0713733296236
-Original diced tomatoes & green chilies	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0041190056613
-Peas & diced carrots	48	2.4	8	0	4	3.2	0	240	3		125		0041303009932
-Petite diced tomatoes in tomato juice	21	0.8	3.3	0	2.5	0.8	0	149	3	330	121		0041512127458
-Thrive Organic Diced Tomatoes	21	0.8	4.2	0	2.5	0.8		4	-		120		0671635702418
-Yellow cling diced peaches in 100% fruit juice	62	0.9	15	0	13.3	0.9	0	0	4	330	113		0078742288680
-Yellow cling diced peaches in light syrup, peach	62	0	15.9	0	15	0.9	0	0	4	330	113		0035826105080
+Mild diced green chiles, mild	33	0	6.7	0	3.3	0	0	400	3	330	30		0074175681807	tbsp:15
+No salt added diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	17	1	330	121		0075450017182	cup:242
+Organic diced green chiles	17	0	3.3	0	0	3.3	0	717	3	330	30		0036408400302	tbsp:15
+Organic diced tomatoes with garlic & onion	23	0.8	4.6	0	3.1	0.8	0	154	3	330	130		0725342287314	cup:260
+Organic diced tomatoes, fire roasted	21	0.8	4.1	0	2.5	0.8	0	165	3	330	121		0713733296236	cup:242
+Original diced tomatoes & green chilies	17	0.8	3.3	0	2.5	0.8	0	248	4	330	121		0041190056613	cup:242
+Peas & diced carrots	48	2.4	8	0	4	3.2	0	240	3		125		0041303009932	cup:250
+Petite diced tomatoes in tomato juice	21	0.8	3.3	0	2.5	0.8	0	149	3	330	121		0041512127458	cup:242
+Thrive Organic Diced Tomatoes	21	0.8	4.2	0	2.5	0.8		4	-		120		0671635702418	cup:240
+Yellow cling diced peaches in 100% fruit juice	62	0.9	15	0	13.3	0.9	0	0	4	330	113		0078742288680	cup:113
+Yellow cling diced peaches in light syrup, peach	62	0	15.9	0	15	0.9	0	0	4	330	113		0035826105080	bowl:113
 Dickinson's Pure seedless marion blackberry preserves	50	0	13	0	10	0	0	0	-		20		0051500033579
 Perdue Chicken Breast Diced	107	22	0	1.8			0	44	-		113		0072745626203
 Aunt Nellie's diced PICKLED BEETS	83	0	20	0	16.7	0	0	200	-				0044300054707
-California Healthy Harvest Diced Tomato	23	0.8	4.6	0	2.3	0.8	0	131	-		130		0647878060271
+California Healthy Harvest Diced Tomato	23	0.8	4.6	0	2.3	0.8	0	131	-		130		0647878060271	cup:260
 Co-op Diced Chorizo	317	22	2.5	24	2.5	2	8.9	1613	-				5000129398120
 Diced peaches in pear juice	40	0.8	9.7	0	8.1	0.8	0	0	-				0612227286527
 Dichotomy	464	3.6	50	28.6	28.6	3.6	5.4	607	-				0799632239970
@@ -392,18 +392,18 @@ Kroger Grilled Chicken Breast Dices	119	22.6	2.4	2.4	1.2	0	0.6	488	-				00111100
 La Gina Diced Italian Tomatoes	18	1.3	3	1.3	3			20	-				9339687423095
 Peas and Diced carrots	50	0.8	8.3	0	0.8	1.7	0	208	-				0612227251525
 Perdue Harvestland Diced Chicken Breast	106	22.3	0	1.8	0	0	0	0	-		112		0072745526206
-Rio Luna Organic Diced Green Chilies	17	0	3.3	0	0		0	150	-		30		0077153810008
-Ro-Tel Xtra Hot Diced Tomatoes with Ghost Peppers	24	0.8	4.8	0	2.4	0.8	0	192	-		125		0064144280643
-Sprouts Farmers Market O Brien Style Hash Browns Diced Potatoes With Onion & Peppers	71	1.2	16.5	0	1.2	2.4	0	0	-		85		0646670537424
+Rio Luna Organic Diced Green Chilies	17	0	3.3	0	0		0	150	-		30		0077153810008	tbsp:15
+Ro-Tel Xtra Hot Diced Tomatoes with Ghost Peppers	24	0.8	4.8	0	2.4	0.8	0	192	-		125		0064144280643	cup:250
+Sprouts Farmers Market O Brien Style Hash Browns Diced Potatoes With Onion & Peppers	71	1.2	16.5	0	1.2	2.4	0	0	-		85		0646670537424	cup:113.3
 Steam peeled diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	-				0073934150684
 Tyson Chipotle Diced Chicken	155	21.4	2.4	7.1	0	0	1.8	393	-		84		0023700061805
-Kroger Diced Tomato - No Salt Added	21	0.8	4.1	0	2.5	0.8	0	12	-		121		0011110119766
+Kroger Diced Tomato - No Salt Added	21	0.8	4.1	0	2.5	0.8	0	12	-		121		0011110119766	cup:242
 Del Monte Diced Tomatoes & Green Chiles	17	0.8	3.3	0	2.5	0.8	0	248	-		121		0024000263258
 Diced hash brown potatoes	82	1.2	21.2	0	1.2	2.4	0	24			85		0070253107184
 Dickinson & Morris Seasoned Uncured Pork Encased in a Pasty Case	397	10.7	24.8	28.3	1.5	1	10.3	417	-		145		5028889002613
-Dole Pineapple Papaya Twist Diced Mango	62	0.9	14.2	0	9.7	0.9			-		113		0038900029289
+Dole Pineapple Papaya Twist Diced Mango	62	0.9	14.2	0	9.7	0.9			-		113		0038900029289	cup:113
 Good & Gather Diced Tomatoes	21	0.8	4.1	0	2.5	0.8		83	-		121		0085239110744
-Good & Gather Diced Tomatoes With Green Chilies	17	0.8	3.3	0	2.5	0.8	0	248	-		121		0085239936979
+Good & Gather Diced Tomatoes With Green Chilies	17	0.8	3.3	0	2.5	0.8	0	248	-		121		0085239936979	cup:242
 Love Beets Coconut And Lime Diced Beetroot	70	0.9	17.3	0.1	15.5	1.7			-				5016143007863
 Marks & Spencers &S Diced Beef	146	22.1	0	6.4			2.6		-		100		00677301
 Muir Glenn Diced Tomatoes	19	0.8	4.6	0	2.3	0.8	0	154	-		130		0725342291274
@@ -418,7 +418,7 @@ Dried mango diced	353	3.5	88.2	0	60	7.1	0	0	-				0850029345282
 Fresh cut diced new potatoes	41	0.8	9.8	0	0	0.8	0	230	-				00990004
 Organic Dried Mango Diced	353	3.5	88.2	0	60	7.1	0	0	-				0850029345275
 Petite Diced Tomatoes in tomatoe juice	21	0.8	4.1	0	2.5	0.8	0	149	-				0051933049208
-Inspired to Cook by Sainsbury's Spanish Diced Chorizo	326	22.3	3.4	24.6	1.8	1	8.4	4200	4	160c 250 252 316 331 392	75		01488401
+Inspired to Cook by Sainsbury's Spanish Diced Chorizo	326	22.3	3.4	24.6	1.8	1	8.4	4200	4	160c 250 252 316 331 392	75		01488401	pot:75
 Tesco Diced Chorizo	386	23.5	1.2	31.6	0.9	1.7	11.4	1412	4	250 252 301	130		5053947026645
 Woolworths Diced Tomatoes	32	1.6	5	0.2	4.2	1.7	0.1	20	1	330 509	200		9300633635817
 Trader Joe's Diced Yellow Onions	203	2	10.2	16.6	1.4	2.2	1.8				100		00963824
@@ -433,7 +433,7 @@ Ashfield Lean Diced Beef	129	22.5	0	4.3	0	0	1.7	63	-		100		4088600033181
 Farmfoods Cooked diced chicken fillet	106	23.5	1	1.4	0.1		0.4	312	-		100		5060329691759
 Purepower Nutrition Slow Cooked Diced Steak	79	8.8	8.1	1.4	0.4	1.3	0.5	800	-		400		5391533132470
 Lean diced beef steak	122	22.6	0	3.5	0	0	1.4	68	-				4056489112211
-Sainsbury's Diced Chicken Breasts	151	30.3	0.5	3.3	0.5	0.1	0.8	72	1		100		00366670
+Sainsbury's Diced Chicken Breasts	151	30.3	0.5	3.3	0.5	0.1	0.8	72	1		100		00366670	panfried:100
 Coles Organic italian tomatoes diced	22	1.2	3.4	1	3.4	1.6	0	30	1		200		9300601201563
 Woolworths Canned Diced Italian Tomatoes (400g)	23	0.8	3.5	0.5	2.5	1.9	0.1	10	1	330	200		9300633453350
 Asda Tender Lean Diced Beef	186	35	0.5	4.9	0.5	0.5	1.6	94	1		100		5054070046449
@@ -446,7 +446,7 @@ Annalisa Italian Diced Tomatoes	23	1.2	3.9	0.1	3.9	1.6	0.1	10	1		133		9317282700
 Spc Diced pears	55	0.2	12.8	0.1	9.9	1.1	0.1	4	1	300	120		9310006999798
 Tesco Diced White Onion	47	1.4	8.7	0.2	7	2.3	0.1	4	1		100		5031021239136
 Unearthed Diced Pancetta	412	17	0.5	38	0.5		15	1240	4	251 252 301			5010292963391
-Casa fiesta, diced green chilies, mild	17	0	3.3	0	2.6	0.8	0	250	3	330	30		0017600087126
+Casa fiesta, diced green chilies, mild	17	0	3.3	0	2.6	0.8	0	250	3	330	30		0017600087126	tbsp:15
 No Name Diced potatoes	60	1.8	13.8	0	0	1.8	0	204				1	0060383719661
 Western Family Diced peaches in water	28	0.9	6.5	0	5.6	0.9	0		-			1	0062639325152
 Lidl Diced chicken breast 400g	106	24	0	1.1			0.3	0	-		100		4056489307105
@@ -454,78 +454,78 @@ Lidl Extra lean diced beef	118	22.5	0.2	2.9	0.2	0	1		-		175		4056489557357
 Aylmer Accents Fire Roasted Unpeeled Diced Tomatoes	20	0.8	4.5	0	3	1.5	0.1	199	3	330	400		0058807674009
 GH PROTEIN LOW FAT RE DICER GKED Iceland SLICED CH	128	27.9	0	1.8	0		0.6	280					5010482564551
 Marks & Spencers Oakham chicken diced breast fillets	105	22.7	0.1	1.6	0.1	0.1	0.8	132	-		100		00590303
-No Name Diced Onions	18	0.6	4.7	0	2.4	2.4	0	12	-		85		0060383181727
+No Name Diced Onions	18	0.6	4.7	0	2.4	2.4	0	12	-		85		0060383181727	cup:170
 Asda Unsmoked Lean Diced Bacon	174	26	1.3	6.9	0.5	0.7	2	1692	-				5057172119837
 Dic Ann's Spicy Mayo Chipotle	600	2	0	66.7	0	0	6.7	567	-		15	1	0627987615302
-Eng BeeTi Hopia Dice Ube	340	6	66	5	18	6	3	0	-		50		4804889008425
+Eng BeeTi Hopia Dice Ube	340	6	66	5	18	6	3	0	-		50		4804889008425	plece:25
 Founders and farmers Diced Tomatoes In a can	20	1.6	4	0	2.4	1.6	0	8	-		125	1	0685666002980
-Frittos Tapioca Cheesy Diced	218	4.6	38	5.3	2.4	0	3.6	594	-		100		0628942323904
+Frittos Tapioca Cheesy Diced	218	4.6	38	5.3	2.4	0	3.6	594	-		100		0628942323904	piece:22.2
 Hunt's Diced Heirloom Tomatoes With Italian Spices	24	0.8	4.8	0	3.2	1.6	0	216	-		125	1	0058807583943
 Morrisons Diced onions	18	1.5	1.5	0	1.2	3	0		-		80		5010251464334
 Romano Italian Diced Tomatoes	23	1	3.5	0.1					-		100		4061459248289
-Sainsbury's Diced Beetroot	42	1	7.6	0	6.8	1.4	0	0			50		00283533
+Sainsbury's Diced Beetroot	42	1	7.6	0	6.8	1.4	0	0			50		00283533	g serving:1
 Western Family Diced Hasbrowns	141	2.4	23.5	5.3	0	2.4	0.5						0062639356934
 365 Organic Diced Tomatoes	20	0.8	4	0	3.2	0.8	0	176	-		125	1	0099482734411
-Banquet Diced Tomatoes	16	0.8	4	0	2.4	0.8	0	4	-		125	1	0055710072755
-Co Op Gold Diced Tomatoes	20	1.6	4	0	2.4	1.6	0	8	-		125	1	0057316158369
-Compliments Diced Peaches	53	0.4	12.4	0	8.9	0.9	0	9	-		112	1	0055742573206
+Banquet Diced Tomatoes	16	0.8	4	0	2.4	0.8	0	4	-		125	1	0055710072755	cup:250
+Co Op Gold Diced Tomatoes	20	1.6	4	0	2.4	1.6	0	8	-		125	1	0057316158369	cup:250
+Compliments Diced Peaches	53	0.4	12.4	0	8.9	0.9	0	9	-		112	1	0055742573206	contenant:112.5
 Farm Boy Diced Tomatoes	24	0.8	5.6	0	4	0.8	0	240	-		125	1	0808912034706
-Goro Lolo Diced Tomatoes	28	0.8	4.8	0.4	4.8	0.8	0.1	0	-		125	1	8000139933967
+Goro Lolo Diced Tomatoes	28	0.8	4.8	0.4	4.8	0.8	0.1	0	-		125	1	8000139933967	cup:62.5
 Italissima Diced Tomatoes	24	1.6	4	0	3.2	1.6	0	8	-		125	1	0778518001016
 No Name Diced Roma Tomatoes	24	0.8	5.6	0	3.2	0.8	0	88	-		125	1	0060383075309
-Only Goodness Organic Diced Tomatoes	20	0.8	4	0	2.4	0.8	0	92	-		125	1	0062639369354
+Only Goodness Organic Diced Tomatoes	20	0.8	4	0	2.4	0.8	0	92	-		125	1	0062639369354	cup:250
 San Remo Diced Tomatoes	28	1.6	5.6	0	4	1.6	0	40	-		125	1	0068149001982
 Selection Italian Style Spices Diced Tomatoes	24	0.8	5.6	0	4	0.8	0	240	-		125	1	0059072050567
 Slow Cook Diced Pork Shoulder	234	27.3	0.6	13.4	0.5	0.8	4.6	40	-		100		00346863
 Tesco British Diced Pork	108	22	1	1.4	0.2	1	0.5	39	-		100		5059697685835
 Ardmona Diced tomatoes with paste	30	1.5	4.8	0.1	4.2	1.3	0.1	161	-				9310092000798
-Cavendish Small diced potato	129	2.4	23.5	2.9	0	2.4	0.4	24	-		85		0056210373021
-Compliments Diced Butternut Squash	29	1.2	7.1	0	3.5	1.2	0	0	-		85		0055742546651
+Cavendish Small diced potato	129	2.4	23.5	2.9	0	2.4	0.4	24	-		85		0056210373021	morceaux:4.2
+Compliments Diced Butternut Squash	29	1.2	7.1	0	3.5	1.2	0	0	-		85		0055742546651	cup:127.4
 Diced Yellow Clingstone Peaches	65	0	16.8	0	13.1	0	0		-			1	0774223283075
-Eagle Coin Diced Pork With Five-Spiced	110	8	3	7					-		47		6901012063622
+Eagle Coin Diced Pork With Five-Spiced	110	8	3	7					-		47		6901012063622	can:142.4
 Fondues 5 fromages d’ici	218	7.3	29.1	8.2	3.6	1.8	4.5	382	-				0854648001369
-No Name Special Blend Of Vegetables Diced Vegetables	24	1.2	5.9	0	2.4	2.4	0	41	-		85		0060383191030
-President's Choice Diced Pancetta	340	18	2	28	2	0	10	1240	-		50		0060383797904
+No Name Special Blend Of Vegetables Diced Vegetables	24	1.2	5.9	0	2.4	2.4	0	41	-		85		0060383191030	cup:170
+President's Choice Diced Pancetta	340	18	2	28	2	0	10	1240	-		50		0060383797904	package:150.2
 Tesco British Chicken Diced Breast	105	21.5	0	2.1	0	0	0.6	63	-		100		5059697763267
 Unearthed Smoked diced pancetta	408	17	0.5	38	0.5		15	1220	-		100		5010292963414
 Unico Diced Tomatoes	16	0.8	3.2	0	2.4	0.8		136	-		125		0067800002368
 Venetian Meats Diced Pancetta	460	14	2	44	0	0	16	860	-		50		0067232011181
-Western Family Diced Avocado	167	3.3	10	15	0	6.7	1.7	7	-		30		0062639354244
-Wild Fork Diced Butternut Squash	59	1.2	14.1	0.1	2.4	1.2	0	2	-		85		0990002040213
+Western Family Diced Avocado	167	3.3	10	15	0	6.7	1.7	7	-		30		0062639354244	cup:120
+Wild Fork Diced Butternut Squash	59	1.2	14.1	0.1	2.4	1.2	0	2	-		85		0990002040213	cup:127.4
 Del Monte Diced Pears (no Sugar Added)	19	0.2	4.7	0	1.9	0.9	0	5	-		107	1	0060000889029
 Dico Ghiaccioli assortiti	64	0.1	16	0.5	15		0.1		-				8033753045846
 M'lord Hearts of Palm Diced	28	1.6	4	0.3	1.6	0.8	0	224	-				0055789076128
-Alasko Diced Carrots	35	1.2	8.2	0.5	4.7	3.5	0	71	-		85		0695058107001
-Alasko Diced White Onions	41	1.2	9.4	0.1	4.7	1.2	0	4	-		85		0695058006700
-Arctic Gardens Diced Green Pepper	29	1.2	7.1	0	3.5	1.2	0	2	-		85		0055686502003
+Alasko Diced Carrots	35	1.2	8.2	0.5	4.7	3.5	0	71	-		85		0695058107001	cup:127.4
+Alasko Diced White Onions	41	1.2	9.4	0.1	4.7	1.2	0	4	-		85		0695058006700	cup:127.4
+Arctic Gardens Diced Green Pepper	29	1.2	7.1	0	3.5	1.2	0	2	-		85		0055686502003	cup:255.3
 Asda Diced Chicken Breast	155	31	0.5	3.1			0.8		-				5063717269417
 Co-op Gold Diced Potatoes	76	2	17	0	1	3	0	0	-		100		0057316215048
 Compliments Diced Green Chilis	33	0.7	6.7	0				500	-		30		0055742576849
 Compliments Diced Onions	18	0.6	4.7	0	2.4	1.2			-		85		0055742546668
-Coop Diced Hash Browns	141	2.4	21.2	5.3	0	1.2	2.4		-		85		0057316214713
+Coop Diced Hash Browns	141	2.4	21.2	5.3	0	1.2	2.4		-		85		0057316214713	cup:127.4
 Dicksons Cumberland Handlink Sausages	250	14.2	7.3	18.1	0.2	0.5	6.5	500	-				5025514006633
-Dickys Dumps Chicken Dumplings	175	13.8	25	1.2	1.2	1.2	0	412	-		80		0627987460735
-Dole Diced Mango In Fruit Juice	65	0.9	15.9	0	15	0.9	0	4	-		107	1	0065250773005
-Dole Diced Peaches (Cup)	56	0.9	13.1	0	11.2	0.9	0	0	-		107	1	0074627779809
-Farm Boy Diced Avocado	167	3.3	10	15	0	6.7	1.7	100	-		30		0808912029214
+Dickys Dumps Chicken Dumplings	175	13.8	25	1.2	1.2	1.2	0	412	-		80		0627987460735	piece:20
+Dole Diced Mango In Fruit Juice	65	0.9	15.9	0	15	0.9	0	4	-		107	1	0065250773005	contenant:107
+Dole Diced Peaches (Cup)	56	0.9	13.1	0	11.2	0.9	0	0	-		107	1	0074627779809	contenant:107
+Farm Boy Diced Avocado	167	3.3	10	15	0	6.7	1.7	100	-		30		0808912029214	cup:120
 Farmboy Dice Tomatoes No Salt	20	0.8	4	0	2.4	0.8	0	4	-		125	1	0808912034690
-Fennec Carrot Diced	35	1.2	8.2	0.5	4.7	3.5	0	71	-		85		0842454010507
-Fennec Diced Strawberries	36	0.7	10	0	3.6	1.4		14	-		140		0842454051395
-Finest Sausage & Meats Diced Pancetta	760	14	2	78	0	0	28	2620	-		50		0882789009265
+Fennec Carrot Diced	35	1.2	8.2	0.5	4.7	3.5	0	71	-		85		0842454010507	cup:113.3
+Fennec Diced Strawberries	36	0.7	10	0	3.6	1.4		14	-		140		0842454051395	cup:140
+Finest Sausage & Meats Diced Pancetta	760	14	2	78	0	0	28	2620	-		50		0882789009265	package:250
 Glacial Treasure Diced Chicken	90	16	1	2.5	0	0	0.5	450	-		100		0885886259847
 Jasmine Foods Diced Jalapeños	35	0.9	4.7	0.9	2.1	0	0	3	-		100		2100000558599
 Macro Wholefoods Market Organic Diced Italian Tomatos	22	1.4	3.4	0.5	3.4	1	0.1	16	-		200		9339687350292
 Morrisons Diced Chicken Breast Fillets	144	33.6	0.1	0.9	0.1	0.5	0.3	55	-		100		5010525168210
 No Name Diced Tomatoes	17	0.8	4.2	0	1.7	1.7		175	-		120		0060383651107
 Only Goodness Diced Tomatoes	20	0.8	4	0	2.4	0.8	0	12	-		125	1	0062639369378
-Only Goodness Diced Tomatoes (No Salt)	20	1.6	4	0	2.4	1.6	0	8	-		125	1	0062639369569
-Presidents Choice Smoked Ham Diced	127	21.8	1.8	3.6	1.8	0		1164	-		55		0060383079000
+Only Goodness Diced Tomatoes (No Salt)	20	1.6	4	0	2.4	1.6	0	8	-		125	1	0062639369569	cup:250
+Presidents Choice Smoked Ham Diced	127	21.8	1.8	3.6	1.8	0		1164	-		55		0060383079000	cup:110
 Sainbsury’s Diced Chicken Breasts	151	30.3	0.5	3.3		0.5	0.8	71	-		100		5063334013585
-Scotsburn Penis Dick Balls	80	0	20	0	16	0		5	-		75	1	0063124040116
+Scotsburn Penis Dick Balls	80	0	20	0	16	0		5	-		75	1	0063124040116	bar:75
 Tasteful Diced Potatoes	48	0.8	10.4	0	0.8	1.6	0	96	-		125	1	0667888572687
-Western Family Diced Tomatoes With Green Chilies & Lime	24	0.8	4.8	0	3.2	0.8	0	216	-		125		0062639320102
-Yupik Diced Dates	300	3.3	76.7	1	66.7	6.7	0.3	0	-		30		0805509107294
-Yupik Organic Diced Mango	325	5	77.5	1	55	5	0	2	-		40		0805509300190
+Western Family Diced Tomatoes With Green Chilies & Lime	24	0.8	4.8	0	3.2	0.8	0	216	-		125		0062639320102	cup:250
+Yupik Diced Dates	300	3.3	76.7	1	66.7	6.7	0.3	0	-		30		0805509107294	cup:90.1
+Yupik Organic Diced Mango	325	5	77.5	1	55	5	0	2	-		40		0805509300190	cup:120.1
 Zarky's Frozen Diced Onions	28	1	7	0	3	2	0	12	-		100		0771633604049
 Zarky's Frozen Diced Turnip	16	1	4	0	2	2		25	-		100		0771633604124
 Crispy Diced Luxury Apple Drink	42	0	10	0	0	0	0	0	-				4902471100035

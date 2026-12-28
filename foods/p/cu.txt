@@ -1,26 +1,26 @@
 Vico Curly cacahuète l'original	486	13	52	24	1.4	5.5	3.2	600	4		30		3336970711064
 Tipiak Couscous Sachet Cuisson	360	13	72	1.1	0.4	3.7	0.3	0	1				3165440006702
-Kirkland Signature Kettle Brand Krinkle Cut Pink Salt Potato Chips	536	7.1	53.6	32.1	0	7.1	3.6	393	3		28		0096619615162
+Kirkland Signature Kettle Brand Krinkle Cut Pink Salt Potato Chips	536	7.1	53.6	32.1	0	7.1	3.6	393	3		28		0096619615162	chip:3.1
 Dulano Chicken breast cured, cooked, baked	107	20	2	2	1.8	0.5	0.8	708	4	322	125		20048402
-Cassegrain Ratatouille cuisinée à la provençale	72	1.3	5.7	4.1	5.5	3.4	0.6	319	3		380		3083681095296
-Belsoy Cuisine Bio Organic	200	0	6.7	16.7	6.7		3.3	67	4	322 412	15	1	0674491111752
+Cassegrain Ratatouille cuisinée à la provençale	72	1.3	5.7	4.1	5.5	3.4	0.6	319	3		380		3083681095296	can:380
+Belsoy Cuisine Bio Organic	200	0	6.7	16.7	6.7		3.3	67	4	322 412	15	1	0674491111752	tbsp:15
 Dj&A PICKLE-LICIOUS PICKLE FLAVORED CUCUMBER CRISPS Original	400	6.7	73.3	8.3	50	6.7	3.3	667	4		30		0810059620438
-Good Culture 2% Low-Fat Classic Cottage Cheese	82	12.7	3.6	1.8	3.6	0	1.4	345	3		110		0859977005279
+Good Culture 2% Low-Fat Classic Cottage Cheese	82	12.7	3.6	1.8	3.6	0	1.4	345	3		110		0859977005279	cup:220
 Herta Jambon cuit supérieur	113	22	0.8	2.4	0	0	1	550	4	300	35		3154230810131
-Cudey Bolachas Recheadas Framboesa	379	3.6	64.9	11.2	52.7	2	6.4	116	4	322 330 420 440 450 471 500	25		20005559
+Cudey Bolachas Recheadas Framboesa	379	3.6	64.9	11.2	52.7	2	6.4	116	4	322 330 420 440 450 471 500	25		20005559	cookie:12.5
 Cuétara All My Avena Mis Galletas Con Avena	455	8.5	61	18	22	7.5	4.1	1	-		10		8434165676251
 Ayam Pâte de curry rouge	29	0.5	4	0.9	3	1.3	0.1	600	3		15		9556041780629
-Skinny Dipped Dark Chocolate Peanut Butter Cups	533	13.3	40	40	20	20	23.3	300	4	322	15		0850034219356
+Skinny Dipped Dark Chocolate Peanut Butter Cups	533	13.3	40	40	20	20	23.3	300	4	322	15		0850034219356	piece:15
 Frank Cooper's Fine cut Oxford marmalade	250	0.5	61	0.5	56	0	0.1	56	4	330 331 440	15		5035660138782
 Del Monte Cut Green Beans	17	0.8	1.7	0	0.8	0.8	0	165	3		121		0024000162865
 Reese's 2 Peanut Butter Cups	488	9.5	57.1	28.6	52.4	4.8	10.7	321	4	319 322 330 476	42		03444009
-Lifeway KEFIR cultured lowfat milk	58	4.2	7.5	0.8	7.5	0	0.6	52	4	440	240	1	0017077103329
+Lifeway KEFIR cultured lowfat milk	58	4.2	7.5	0.8	7.5	0	0.6	52	4	440	240	1	0017077103329	cup:240
 Kallø Organic Vegetable Stock Cubes	7	0	0.7	0.4	0.3	0	0.2	360	3		100		5013665112273
 Holland & Barrett Curry Cauliflower Bites	222	7.8	17	12	3.2	9.6	1	360	3				5059604656255
 Céréal Bio Lentilles cuisinées, riz & soja	153	6.4	13	6.4	1.6	8.9	1.1	288	4		250		3175681170872
 Kallø Organic Chicken Stock Cubes - 8 Pack	7	0.1	0.7	0.5	0.1	1.1	0.2	360	4		11		5013665112235
-Quest Peanut Butter Cups	476	26.2	30.9	35.7	2.4	9.5	23.8	298	4	322 955 968	42		0888849011308
-Mr. Noodles Chicken Simulated Flavour Noodles in a Cup	438	12.5	62.5	15.6	4.7	3.1	7.8	1562	4	100 160c 270 330 412 631	64		0059491002505
+Quest Peanut Butter Cups	476	26.2	30.9	35.7	2.4	9.5	23.8	298	4	322 955 968	42		0888849011308	cup:21
+Mr. Noodles Chicken Simulated Flavour Noodles in a Cup	438	12.5	62.5	15.6	4.7	3.1	7.8	1562	4	100 160c 270 330 412 631	64		0059491002505	cup:64
 Cassegrain Courgettes cuisinées avec tomates et oignons à l'huile d'olive vierge	63	1.7	7.3	2.5	6	2.1	0.4	300	3		180		3083681094459
 Lay's Cuites au four nature	442	5.9	73	13	5.3	6.2	1.4	336	4	160b 322	30		3168930002987
 Planta Fin Tartine & Cuisson	450	0.5	0.5	50	0.5		13	120	4	322 330 471			8719200251700
@@ -28,8 +28,8 @@ Cassegrain Aubergines cuisinées à la provençale	83	1.2	6.7	5.2	5.6	2.2	0.6	30
 Primevere Tartine & cuisson doux à tartiner et à cuire	567	0	0	63	0	0	17	140	4	100 160b 322 392			3155251204343
 Carbonara Buldak Spicy Ramen cup	407	7.6	65	13	6	2.8	5.3	1377	4	160c 322 330 412 500 501	100		8801073211667
 Unreal Dark Chocolate Peanut Butter Cups	533	6.7	46.7	40	33.3	6.7	20	267	4	322	15		0855571005158
-Breakstone's Cottage Cheese Small Curd	106	12	6	5	4	0.9	3.5	310	4		117		0021000122844
-Quaker Steel Cut Oats	375	12.5	67.5	7.5	0	10	1.2	0			40		0055577102114
+Breakstone's Cottage Cheese Small Curd	106	12	6	5	4	0.9	3.5	310	4		117		0021000122844	cup:234
+Quaker Steel Cut Oats	375	12.5	67.5	7.5	0	10	1.2	0			40		0055577102114	cup:160
 Cucina Aceto Balsamico di Modena I.G.P	102	1	20	0	18		0	0	2			1	4061462373978
 Lifeway KEFIR cultured whole milk	150	10	9	8	9	0	5	125	4	440	240	1	0017077072328
 Primevère Tartine & Cuisson	566	0	0	63	0	0	17	120	4	160a 322 392	10		3155250364772
@@ -48,9 +48,9 @@ Pepsi Cu Gust De Lam	44	0	11	0	11		0	0	4	150d 290 331 338	250		5949000500040
 Cassegrain CURRY DE POIS CHICHES à l'indienne	63	3.2	9.7	0.6	1.2	3.1	0.4	287	4		100		3083681177732
 Primevère Tartine & Cuisson 100% végétal	566	0	0	63	0	0	17	120	4	100 160b 322 392	100		3155251205319
 Merchant Gourmet Thai Green Lentil Curry	99	5.4	12	2.5	1.2	3.1	2.2	252	4	160c 330	100		5056215600738
-Quaker Oats Steel Cut Quick 3-Minute Oats	378	13.3	68.9	6.7	2.2	8.9	1.1	0	1		45		0030000320938
+Quaker Oats Steel Cut Quick 3-Minute Oats	378	13.3	68.9	6.7	2.2	8.9	1.1	0	1		45		0030000320938	q:1
 Rocks Fruity Black Currants	18	0	4.3	0	4.3	0	0	0	4	330	11		5023762000113
-Trader Joe's Handsome Cut Potato Fries	167	2.4	23.8	6	0	1.2	1.2	333	4		84		00961431
+Trader Joe's Handsome Cut Potato Fries	167	2.4	23.8	6	0	1.2	1.2	333	4		84		00961431	piece:3.4
 Panzani Sauce Tomate concentrée cuisinée aux petits légumes	137	2.8	14	7.3	9.3	2	0.5	1160	4				3038359004544
 Green Giant Cut Green Beans	12	0.8	2.4	0	0.8	0.8	0	200	3		125	1	0190569161608
 Culinary Treasures Jalapeño Lime Aioli	733	0.7	6.7	66.7	0		6.7	567	3	260 385	15		0066019200251
@@ -58,35 +58,35 @@ Milky Food Professional Fromage fondu Tartine & Cuisson	298	7	9	26					3				6111
 Bonne Maman Biscuits A La Cuillere	371	8.5	74	4.3	56	0.9	1.3	204	4		8		3178530404678
 Sterilgarda Panna da cucina	232	2.5	3.7	23	3.6	2.5	17	32	4	407		1	8002795000212
 Mackays Lemon Curd	359	1.4	75	5.7	69	0.1	3.3	24	4	330 440 475	20		0637793001053
-Trader Joe's Peaches & Cream, Mango & Cream Yogurt Cups	124	3.5	15.9	5.3	14.2	0	3.1	44	4	160b 428	113		00968904
-good CULTURE 4% Milkfat Classic Cottage Cheese	91	12.7	1.8	4.1	1.8	0	2.7	345	3		110		0859977005064
-S&B Golden Curry Japanese Curry Mix	465	6.8	47	26	10	5.6	16	4327	4	150a 296 621 627 631	18		0074880030051
+Trader Joe's Peaches & Cream, Mango & Cream Yogurt Cups	124	3.5	15.9	5.3	14.2	0	3.1	44	4	160b 428	113		00968904	container:113
+good CULTURE 4% Milkfat Classic Cottage Cheese	91	12.7	1.8	4.1	1.8	0	2.7	345	3		110		0859977005064	cup:220
+S&B Golden Curry Japanese Curry Mix	465	6.8	47	26	10	5.6	16	4327	4	150a 296 621 627 631	18		0074880030051	package:90
 Sea Cuisine Tortilla Crusted Tilapia	188	15.2	11.6	8	0.9	0	1.3	518	4	330 450 500	112		0079300011962
 Friendly Farms Kefir Plain Unsweetened Cultured Lowfat Milk	42	4.2	3.8	1	3.8	0	0.6	44	4	440	240	1	4099100344165
 Lidl Cultured irish butter	725	0.6	0.7	80			7	80	-				20867805
 Magura Prăjitură cu cacao	439	3.2	53.7	23	39	0	10.2	160	4	202 322 420 422 450 500			5941047814005
 Céréal Bio Le tofu cuisiné pesto & graines de courge	204	14	7.8	12	2.2	4.4	2.2	400	3				3175681292840
-Reese's Peanut Butter Cups	500	10.1	58.2	29.1	51.9	3.8	10.1	316	4	319 322 476	79		03448005
-Aloha Peanut Butter Cup	411	25	46.4	17.9	8.9	17.9	5.4	241	4	422	56		0842096101106
+Reese's Peanut Butter Cups	500	10.1	58.2	29.1	51.9	3.8	10.1	316	4	319 322 476	79		03448005	package:79
+Aloha Peanut Butter Cup	411	25	46.4	17.9	8.9	17.9	5.4	241	4	422	56		0842096101106	bar:56
 Sainsbury's Sri Lankan coconut curry soup	65	1.3	7.3	3.1	3.7	1.5	1.7	164	3		300		00377904
-Trader Joe's Tiny Fruity Cuties Cereal	381	4.8	83.3	3.6	33.3	4.8	0	476	4	306	42		00744379
-Tiptree Orange Marmalade Fine Cut	286	0	64.3	0	64.3	0	0	0	4	440	14		0043647440013
-Ice Breakers Ice breaker ice cubes peppermint	5	0	2	0	0		0	0	4	133 321 322 414 420 421 428 950 951 953 955 961 965 967	2		03484308
+Trader Joe's Tiny Fruity Cuties Cereal	381	4.8	83.3	3.6	33.3	4.8	0	476	4	306	42		00744379	cup:42
+Tiptree Orange Marmalade Fine Cut	286	0	64.3	0	64.3	0	0	0	4	440	14		0043647440013	tbsp:14
+Ice Breakers Ice breaker ice cubes peppermint	5	0	2	0	0		0	0	4	133 321 322 414 420 421 428 950 951 953 955 961 965 967	2		03484308	piece:2.3
 Gullón Cuor di Cereale	459	7.2	59	19	21	11	1.7	300	4	141 330 422 440 500 503	14		8410376040425
-Lidl Produit à base de viande de poulet traité en solution, cuite	118	18	2	4	1	0	2	630	4	250 262 326 407 450	10		4056489555056
+Lidl Produit à base de viande de poulet traité en solution, cuite	118	18	2	4	1	0	2	630	4	250 262 326 407 450	10		4056489555056	slice:10
 Jambon cuit	109	20	1.8	2.7	1.8		0.9	618					0775225020217
 Madegood Mornings Oat cup	400	5.7	62.9	17.1	22.9	2.9	4.3	300	4	322 422 500	35		0687456218076
 Red Hat-operative Cucumbers	17	0.7	2.9	0.1	1.7	0.5	0	5	1				0033383671017
 Jardin bio Bouillon cube légumes dégraissé	18	0.3	4	0.1	0.7	0	0	1400	4		100		3760020505929
 Ratatouille cuisinée à la provençale d'aucy 380g	61	1.1	5.6	3.2	4.6	2.6	0.4	248	3		190		3017800510025
 Céréal Bio Tofu cuisiné Tomate, Mozzarella & Basilic	206	15	7.2	12	1.7	4.8	2.5	364	3		90		3175681292857
-Lifeway Organic Kefir cultured lowfat milk	19	1.9	2.1	0.3	2.1		0.2	0	4	440	240		0017077001328
+Lifeway Organic Kefir cultured lowfat milk	19	1.9	2.1	0.3	2.1		0.2	0	4	440	240		0017077001328	cup:240
 Cucina Pesto Basil	395	3.7	6.2	39	2.8	2	5.3	880	4	1105 270	100		4088600074948
 Sainsbury's 2 Red Velvet Cupcakes	421	2.9	59.8	18.7	44	0.9	5	67	4	202 282 322 341 415 422 450 471 475 476 525	52		00100151
 Chef Select Katsu Curry with Rice & Vegetables	134	9.7	13.5	4.2	2.6	1.5	1.3	216	4		314		4335619315440
 Sainsbury's Madagascan Vanilla Custard	193	3.1	14.8	13.4	11.4	0.5	8.3	30	4		125		01115215
 Curly Mac Brami Protein Pasta	357	21.4	64.3	3.6	0	8.9	0	36	1		56		0853479006918
-Friendly Farms Lowfat Cottage Cheese Small Curd 2% Milkfat	79	10.6	4.4	2.2	4.4	0	1.3	430	4	202 290 330 407 410 412 415 471	114		4099100131871
+Friendly Farms Lowfat Cottage Cheese Small Curd 2% Milkfat	79	10.6	4.4	2.2	4.4	0	1.3	430	4	202 290 330 407 410 412 415 471	114		4099100131871	cup:228
 Great Value Cottage Cheese Small Curd	106	9.6	4.4	3.9	3.5	0	2.6	363	4	202 290 330 407 410 412 471	113		0078742372365
 Vico Curly cacahuete	461	13	54	20	1.5		3	600	4		30		3336971209133
 Isali Red curry poulet et riz parfumé	174	7	12.4	10.5	3.2		4.4	400	-				5413110013160
@@ -95,44 +95,44 @@ Bjorg Soja cuisine semi-épais bio	190	3.3	2.9	18	2.3	1.4	1.7	72	4	306 322 412	2
 Picard Poulet au curry et au lait de coco, duo de riz	131	6.7	16	4.4	1.6	0.7	2.8	200	4		300		3270160812936
 Picard Ratatouille cuisinée Bio	44	1.2	4	2.2	3.6	1.7	0.4	173	3		300		3270160598373
 Barilla Tomates Cuisinées	68	1.3	6	4	5	1.5	0.4	400	4				8076809570596
-Kallø Organic Beef Stock Cubes 8 Pack	7	0.1	0.6	0.5	0.1		0.3	320	3		11		5013665112259
+Kallø Organic Beef Stock Cubes 8 Pack	7	0.1	0.6	0.5	0.1		0.3	320	3		11		5013665112259	stock cube:11
 Goldium Crémeux Tartine & Cuisine	225	5.4	4.3	21	4.3	0.2	14	300	-				6111259092501
-Cuetara Digesta Light 200G Marie Cookies	447	6.1	69	17	0.7	3.9	1.8	340	4	223 500 503	6		8434165437418
+Cuetara Digesta Light 200G Marie Cookies	447	6.1	69	17	0.7	3.9	1.8	340	4	223 500 503	6		8434165437418	biscuit:6.1
 Bjorg Avoine cuisine	79	0.6	3.5	6.7	0.5	1	0.6	72	4	412		1	3229820786865
 Ben's Original Riz au curry et légumes	168	3.6	33	3.7	1.2	1.7	0.4	248	3	330			3487400006776
 Cucina Tomato passata	27	1.6	3.8	0.2	3.8	1.8	0.1	12	1	330	250		4088600338620
-Trader Joe's Crunchy Curls	464	10.7	60.7	25	0	3.6	5.4	1000	3		28		00927529
-Great Value Cottage Cheese Small Curd 1% Milkfat	70	10.5	4.4	0.9	4.4	0	0.9	430	4	330 407 410 412 471	114		0078742372389
+Trader Joe's Crunchy Curls	464	10.7	60.7	25	0	3.6	5.4	1000	3		28		00927529	curl:0.9
+Great Value Cottage Cheese Small Curd 1% Milkfat	70	10.5	4.4	0.9	4.4	0	0.9	430	4	330 407 410 412 471	114		0078742372389	cup:228
 Trader Joe's Small Curd Low Fat Cottage Cheese	80	11.5	4.4	1.8	3.5	0	0.9	283	4	290 406 410	113		00062206
-Alexia House Cut Fries	155	2.4	25	4.2	1.2	2.4	0	238	3	330	84		0834183000997
-Cucina Chopped Tomatoes in a Rich Tomato Juice	22	1.4	3.2	0.1	3.2	1	0	20	1	330	200		4088600478425
-Oikos Fusion Strawberry Flavored Cultured Dairy Drink	63	11.1	4.3	0.7	1.9	2.4	0.2	51	4	331 440	207		0036632041012
+Alexia House Cut Fries	155	2.4	25	4.2	1.2	2.4	0	238	3	330	84		0834183000997	fry:2.9
+Cucina Chopped Tomatoes in a Rich Tomato Juice	22	1.4	3.2	0.1	3.2	1	0	20	1	330	200		4088600478425	can:400
+Oikos Fusion Strawberry Flavored Cultured Dairy Drink	63	11.1	4.3	0.7	1.9	2.4	0.2	51	4	331 440	207		0036632041012	bottle:207
 Céréal bio Recette indienne quinoa et curry	145	5.4	12	6.7	1.3	7.5	0.9	240	4		220		3175681085398
-Boulder Canyon Authentic Foods Avocado Oil Canyon Cut Kettle Cooked Potato Chips Sea Salt 	500	7.1	57.1	28.6	3.6	3.6	5.4	643	3		28		0708163121937
-Chobani flip Peanut Butter Cup	141	7.5	17.5	4.5	16	0	3	70	4	440	128		0818290010124
+Boulder Canyon Authentic Foods Avocado Oil Canyon Cut Kettle Cooked Potato Chips Sea Salt 	500	7.1	57.1	28.6	3.6	3.6	5.4	643	3		28		0708163121937	chip:2
+Chobani flip Peanut Butter Cup	141	7.5	17.5	4.5	16	0	3	70	4	440	128		0818290010124	container:128
 Trader Joe's Seasoned Waffle Cut Fries	167	2.4	19	8.3	1.2	2.4	1.2	155	-		84		00735940
 Cully & Sully Chicken & Vegetable Soup	68	1.9	4.7	4.3	2.3	1.3	2.6	315	4	330	100		5391511420209
 Jamie Oliver Tikka Masala Curry Paste	196	3.9	6.6	15.3	4	8.1	4.4	632	3	330			5030101031882
 WeightWatchers Couscous Oriental légumes cuisinés et poulet	93	6.8	11	2.1	2.2	1.4	0.3	264	4		300		3248832940522
 D'Aucy CURRY DE POIS CHICHES aux Épices Douces	89	3.5	9.3	3.5	2.5	3.2	1	348	3		100		3017800509937
-PC Blue Menu Steel Cut Oats	400	12.5	72.5	7.5	1.2	10	1.2	38	1		40		0060383781323
-Kallø Very Low Salt Organic Chicken Stock Cubes	7	0.1	0.8	0.4	0.2	0	0.2	39	4		500	1	5013665107538
+PC Blue Menu Steel Cut Oats	400	12.5	72.5	7.5	1.2	10	1.2	38	1		40		0060383781323	cup:160
+Kallø Very Low Salt Organic Chicken Stock Cubes	7	0.1	0.8	0.4	0.2	0	0.2	39	4		500	1	5013665107538	stock cube:500
 Les Fermes Cavendish Flavour Crisp Classic Straight Cut Fries	165	2.4	24.7	7.1	0	2.4	0.6	506	4	412 450	85		0056210259981
-One Peanut butter cup	367	33.3	41.7	11.7	1.7	13.3	8.3	300	4	955	60		0788434104753
-Yves Veggie Cuisine Original Veggie Ground Round	198	29.8	26.4	1.7	3.3	9.9	0	893	4	412	55		0060822003016
-Chocxo Milk Chocolate Pistachio Cups	571	7.1	42.9	35.7	35.7	0	17.9	143	4	322	14		0068116108430
+One Peanut butter cup	367	33.3	41.7	11.7	1.7	13.3	8.3	300	4	955	60		0788434104753	bar:60
+Yves Veggie Cuisine Original Veggie Ground Round	198	29.8	26.4	1.7	3.3	9.9	0	893	4	412	55		0060822003016	cup:165.2
+Chocxo Milk Chocolate Pistachio Cups	571	7.1	42.9	35.7	35.7	0	17.9	143	4	322	14		0068116108430	pistachio cup:14
 Cuisine Onion soup	67	4.6	6	3.2	2.1	1.1	2.1	270	-		285		0056409130299
-Activia Strawberry Yogurt Cups	80	4	12	2	9	0	1.5	45	-		100		0056800511758
-Cappola Prosciutto Dry Cured Ham	300	30	0	20	0	0	8.3	2100	-		30		0063100139889
-Made Good Mornings Organic Baked Oat Cups	400	5.7	62.9	17.1	22.9	8.6	4.3	300	-		35		0687456928289
+Activia Strawberry Yogurt Cups	80	4	12	2	9	0	1.5	45	-		100		0056800511758	contenant:100
+Cappola Prosciutto Dry Cured Ham	300	30	0	20	0	0	8.3	2100	-		30		0063100139889	slice:15
+Made Good Mornings Organic Baked Oat Cups	400	5.7	62.9	17.1	22.9	8.6	4.3	300	-		35		0687456928289	oat cup:35
 Fleury Michon Emincés de Poulet - 100% Cuisse	167	22	0.8	8.4	0.8		2	708	4	326	75		3095758913013
 Bjorg Soja cuisine fluide	175	3.1	4.3	16	1.9	0.7	1.8	40	4	322 412		1	3229820134642
 Ambrosia Devon Custard	96	2.8	14.8	2.9	10.6	0.5	1.5	44	4	100 160b	130		5000354800870
 Knorr Vegetable Stock cubes 8 x imp	8	0.5	0.5	0.6	0.5	0.5	0.4	380	4		450		5000184161165
-Bush's Best Maple & Cured Bacon Baked Beans	108	5.4	21.5	0.8	8.5	3.1		485	4	150c	130		0039400019701
+Bush's Best Maple & Cured Bacon Baked Beans	108	5.4	21.5	0.8	8.5	3.1		485	4	150c	130		0039400019701	cup:260
 Great value Cut green beans	12	0.8	2.5	0	0.8	0.8	0	242	3		120		0078742369440
 Céréal Bio Curry Thaï	108	6.6	8.1	4.1	1.5	6.4	1	212	3		240		3175681281936
-ICE BREAKERS ICE CUBES Spearmint Sugar Free Gum	250	0	87	0	0		0	0	4	102 133 321 322 414 421 428 950 951 955 961 965 967	2		03484706
+ICE BREAKERS ICE CUBES Spearmint Sugar Free Gum	250	0	87	0	0		0	0	4	102 133 321 322 414 421 428 950 951 955 961 965 967	2		03484706	piece:2.3
 Co-op GoodFuel Naked Chicken Katsu Curry	89	6.8	11.2	1.5	1.7	1.7	0.4	165	-		400		5000129393507
 Maribel Jahodová pomazánka se sníženým obsahem cukru	169	0.5	39.9	0.2	38.4	2	0.1	4	4	440	100		4056489955160
 Cucina Mini Pinsa	269	9	45.4	4.9	4.5	3.6	0.9	275	-		130		4070757049887
@@ -143,19 +143,19 @@ Regain Soja cuisine BIO 20 cl	188	2.8	5.7	17	2.1	0.3	1.9	40	4	322 407 415	100	1	
 Galletas Gullon Cuor di Cereale	446	7.8	54	14	1	14	2	260	4	1200 306 322 502 503			8410376043686
 BiO Organic Cucumber	14	0.6	2.2	0	1.8	0.5	0	0	1				20239756
 SAINT ELOI riz complet cuisson 10 mn étui 500gr	357	7.7	74.5	2.6	0	2.5	0.4	4	1		100		3250391418107
-Gullon Cuordi Cereale Tradizionale, Alto Contenuto Di Fibra	455	7.9	57	19	16	12	1.7	300	4	1200	15		8410376039986
+Gullon Cuordi Cereale Tradizionale, Alto Contenuto Di Fibra	455	7.9	57	19	16	12	1.7	300	4	1200	15		8410376039986	biscuit:15
 Itsu Katsu rice noodles cup	338	7	74.6	2.5	7	2.5	0.5	1095	3		63		5060262485262
-Trader Joe's Milk Chocolate Peanut Butter Cups	559	5.9	58.8	32.4	52.9	2.9	17.6	132	4	322	34		00221290
+Trader Joe's Milk Chocolate Peanut Butter Cups	559	5.9	58.8	32.4	52.9	2.9	17.6	132	4	322	34		00221290	piece:11.3
 Planta fin tartine et cuisson Doux	450	0.5	0.5	50	0.5	0	13	120	-		100		91219729
-Great Value Fat Free Cottage Cheese Small Curd 0% Milfat	71	11.5	6.2	0	4.4	0	0	381	4	202 290 330 407 410 412 415 471	113		0078742373393
+Great Value Fat Free Cottage Cheese Small Curd 0% Milfat	71	11.5	6.2	0	4.4	0	0	381	4	202 290 330 407 410 412 415 471	113		0078742373393	cup:226
 Burman's Tikka Masala Curry Sauce	71	1.3	8.6	4.3	4.3	1.4	0	271	4	160c 270	70		4099100079159
-Made Good Organic Baked Oat Cups	429	5.7	60	17.1	22.9	8.6	4.3	300	4	322 422 500	35		0687456218045
-Reese's Miniature Cups	520	7.7	61.5	26.9	53.8	3.8	11.5	269	3		26		0034000432271
+Made Good Organic Baked Oat Cups	429	5.7	60	17.1	22.9	8.6	4.3	300	4	322 422 500	35		0687456218045	oat cup:35
+Reese's Miniature Cups	520	7.7	61.5	26.9	53.8	3.8	11.5	269	3		26		0034000432271	piece:8.7
 Trader Joe's KEFIR made with Whole Milk CULTURED MILK VITAMIN D Mango	75	3.3	7.5	3.3	7.5		1.9	46	4	440			00565455
-Trader Joe's Ridge Cut Kettle Cooked Potato Chips with Sea Salt	536	7.1	60.7	28.6	3.6	3.6	1.8	268	3		28		00917490
-Crazy Cuizine Mandarin Orange Chicken	186	9.3	25	5	10	0	0.7	357	4	407	140		0078139735162
+Trader Joe's Ridge Cut Kettle Cooked Potato Chips with Sea Salt	536	7.1	60.7	28.6	3.6	3.6	1.8	268	3		28		00917490	chip:1.9
+Crazy Cuizine Mandarin Orange Chicken	186	9.3	25	5	10	0	0.7	357	4	407	140		0078139735162	cup:140
 Trader Joe's Squiggly Knife Cut Style Noodles with Soy and Sesame Sauce	326	12.6	63.2	2.6	6.3	2.1	0.5	968	4	150a 160c 296 575	95		00744720
-Huel daily greens Apple, Cucumber & Mint	7	0	2.8	0	0.3	1.1		4	4	330 341 960	355		0860013752903
+Huel daily greens Apple, Cucumber & Mint	7	0	2.8	0	0.3	1.1		4	4	330 341 960	355		0860013752903	can:355
 Panzani Pz sce tom cuis nat 425g f12	50	1.2	6.3	2	5.3	1.1	0.2	352	4		100		3038359011412
 Delicious Desserts Custard	97	2.2	15	3	11.4	0.4	1.5	47	4	160a 160c			4088600225302
 Picard Ratatouille cuisinée	46	1.2	3.7	2.6	3.2	1.4	0.4	192	3		100		3270160114382
@@ -170,58 +170,58 @@ Blue Dragon Thai Green Curry paste	196	2.5	19	12	13		0.8	880	4	140 330			5010338
 Cuétara Social Tea Biscuits	406	6.2	81.2	7.8	21.9	3.1	3.1	359	4	223 322 500 503	32		0667888328284
 Silk • Whitewave Colorado 🇺🇸 Cultured Coconut, Unsweet, Plain. Made in 🇨🇦 for 🇺🇸	90	1	9	6	1	2	5	35	4	333 341 440	175		0025293003897
 Jaouda Crème Cuisson	190	2.5	4.5	18	0		12.7	0	4				6111242104617
-Thai Kitchen Red curry paste	59	0	20	0	0	0	0	1900	3		5		0737628003006
-Cavendish Flavour Crisp Sweet Potato Straight Cut Fries - Crispy	153	1.2	21.2	7.1	10.6	1.2	1.2	412	4	1400 415	85		0056210254405
-McCain Superfries - Sweet Potato Crinkle Cut	176	1.2	28.2	7.1	8.2	2.4	2.9	188	4	100 1400 160c 415	85		0055773002768
-Cavendish Farms Shoestring Cut Courjulienne	141	2.4	24.7	3.5	0	2.4	0.4	153	4	450	85		0056210411235
+Thai Kitchen Red curry paste	59	0	20	0	0	0	0	1900	3		5		0737628003006	tsp:5
+Cavendish Flavour Crisp Sweet Potato Straight Cut Fries - Crispy	153	1.2	21.2	7.1	10.6	1.2	1.2	412	4	1400 415	85		0056210254405	piece:4.7
+McCain Superfries - Sweet Potato Crinkle Cut	176	1.2	28.2	7.1	8.2	2.4	2.9	188	4	100 1400 160c 415	85		0055773002768	piece:4
+Cavendish Farms Shoestring Cut Courjulienne	141	2.4	24.7	3.5	0	2.4	0.4	153	4	450	85		0056210411235	piece:3
 Jordans Morning Crisp - Granola clusters with chocolate curls	455	9.1	65.5	18.2	21.8	5.5	7.3	9			55		0737282310700
-Lactantia Beurre de culture salé	700	0	0	80	0	0	50	400	2		10		0066096123405
+Lactantia Beurre de culture salé	700	0	0	80	0	0	50	400	2		10		0066096123405	tsp:5
 Maille Cucumbers	0	1	0	0	0	2.7	0	533	-		30		8722700053101
-McCain Superfries Extra Crispy Crinkle Cut	165	1.2	24.7	7.1	1.2	1.2	4.1	376	4		85		0055773000726
-McCain Crinkle Cut	118	1.2	21.2	3.5	1.2	1.2	0.2	124	4	160b	85		0055773005042
+McCain Superfries Extra Crispy Crinkle Cut	165	1.2	24.7	7.1	1.2	1.2	4.1	376	4		85		0055773000726	piece:5
+McCain Crinkle Cut	118	1.2	21.2	3.5	1.2	1.2	0.2	124	4	160b	85		0055773005042	piece:5.3
 Kettle KRINKLE CUT Potato Chips Salt & Fresh Ground Pepper	500	8	54	30	0	6	3	560		330	100		0084114902733
-Made Good ORGANIC BAKED OAT CUPS banana chocolate chip	400	5.7	60	17.1	22.9	8.6	4.3	300	4	500	35		0687456218014
-Cavendish Farms Restaurant Style Drive-Thru Fries Thin Cut	188	2.4	25.9	9.4	0	2.4	0.6	518	4	412 450	85		0056210255501
-Teagle Matcha cuisine	545	45.5	18.2	27.3	0		27.3	91	-		11		0646223842463
-Reese Peanut Butter Cups	489	8.5	61.7	25.5	57.4	2.1	10.6	255	-		47		0056600769748
+Made Good ORGANIC BAKED OAT CUPS banana chocolate chip	400	5.7	60	17.1	22.9	8.6	4.3	300	4	500	35		0687456218014	oat cup:35
+Cavendish Farms Restaurant Style Drive-Thru Fries Thin Cut	188	2.4	25.9	9.4	0	2.4	0.6	518	4	412 450	85		0056210255501	morceaux:2
+Teagle Matcha cuisine	545	45.5	18.2	27.3	0		27.3	91	-		11		0646223842463	scoop:11
+Reese Peanut Butter Cups	489	8.5	61.7	25.5	57.4	2.1	10.6	255	-		47		0056600769748	piece:15.7
 Cupcakes barbe à papa	300	2	46	12	32	0	4		-				0777550901230
 Le p'tit frais st-GUILLAUME Cheddar Curds	400	23.3	6.7	30	0		20	500	-				0064786106295
-Amul (India) Cheese Cube	320	20	0	28	0	0	16	1400	-		25		3948262020039
+Amul (India) Cheese Cube	320	20	0	28	0	0	16	1400	-		25		3948262020039	piece:25
 Bjorg Amande cuisine	92	1.2	1.7	8.7	1.5	1	0.8	36	4	322 412		1	3229820763729
 Tikka masala curry paste	220	2.5	14	16.9	6.2	4.8	1.7	2160	-				5052675001771
 Laboratorios Almond S.l Coconut Milk Cuisine	110	1	2.2	10.8	0.7	0.3	10.2	16	4	412		1	8428532230092
-Lifeway KEFIR cultured lowfat milk Strawberry	59	4.6	8.3	0.8	8.3	0	0.6	52	4	440	240	1	0017077103084
-Better Oats Steel Cut Oatmeal Original	394	12.1	66.7	9.1	0	9.1	0	227	3	570	33		0042400015932
-Trader Joe's Greek Chickpeas with Parsley & Cumin	246	6.2	20	15.4	0	6.2	2.7	538	3	330	130		00602051
+Lifeway KEFIR cultured lowfat milk Strawberry	59	4.6	8.3	0.8	8.3	0	0.6	52	4	440	240	1	0017077103084	cup:240
+Better Oats Steel Cut Oatmeal Original	394	12.1	66.7	9.1	0	9.1	0	227	3	570	33		0042400015932	pouch:33
+Trader Joe's Greek Chickpeas with Parsley & Cumin	246	6.2	20	15.4	0	6.2	2.7	538	3	330	130		00602051	cup:260
 Trader Joe's Squiggly Knife Cut Style Noodles with a Spicy Garlic Sesame Sauce	407	13.3	58.4	13.3	7.1	2.7	1.8	619	4	150a 1510 296 306	113		00777407
 Ben's Original Katsu Curry Inspired Flavour	146	2.9	29.1	1.9	2.2	1.5	0.2	196	4	160c	110		5010034015647
 Bob's Red Mill Steel Cut Oats	386	9.1	70.5	8	2.3	9.1	1.1	0	1		44		0039978039576
-Alexia Sweet Potato Waffle Cut Fries	176	2	19	9	6	2	1	260	4	1400 415	84		0834183007149
-Built Puff Peanut Butter Cup	375	42.5	35	6.2	15	0	5	275	4	422	40		0840229306428
+Alexia Sweet Potato Waffle Cut Fries	176	2	19	9	6	2	1	260	4	1400 415	84		0834183007149	pc:9.3
+Built Puff Peanut Butter Cup	375	42.5	35	6.2	15	0	5	275	4	422	40		0840229306428	bar:40
 Friendly Farms Lowfat Cottage Cheese Small Curd 2% Milk Fat	88	11.1	6	2.1	3.4	0.4	1.3	239	4	202 290 338 410 412	117		4099100131376
 Fritos Jalapeño Cheddar Flavored Cheese Cup	143	0	10	8.3	3.3	0	0	733	4	160b 260 330 331 466 471 472e 621	30		0028400000246
-Good Culture Cottage Cheese	91	12.7	1.8	4.1	1.8	0	2.7	345	3		110		0859977005125
+Good Culture Cottage Cheese	91	12.7	1.8	4.1	1.8	0	2.7	345	3		110		0859977005125	cup:220
 Las Cuarenta Spanische Oliven, entsteint, geschwärzt	127	0.5	0	13.2	0		2.2	800					4316268618151
-Tillamook Sharp Cheddar Thick Cut Shredded Cheese	429	21.4	3.6	35.7	0	0	21.4	714	4	160b 235	28		0072830011044
-Trader Joe's Tzatziki Creamy Garlic Cucumber Dip	100	3.6	7.1	8.9	3.6	0	5.4	339	4	171 330 407 410 412 428	28		00204057
-WestEnd Cuisine Chicken Skewers	132	21.1	2.6	3.1	0.9	0	0.9	605	4		114		0621588316804
+Tillamook Sharp Cheddar Thick Cut Shredded Cheese	429	21.4	3.6	35.7	0	0	21.4	714	4	160b 235	28		0072830011044	cup:112
+Trader Joe's Tzatziki Creamy Garlic Cucumber Dip	100	3.6	7.1	8.9	3.6	0	5.4	339	4	171 330 407 410 412 428	28		00204057	tbsp:14
+WestEnd Cuisine Chicken Skewers	132	21.1	2.6	3.1	0.9	0	0.9	605	4		114		0621588316804	skewer:57
 Cedar's Tzatziki Cucumber Garlic Dill	89	7.1	10.7	5.4	7.1	0	3.6	339	4	235 428 440	28		0044115128402
-Justin's Mini Dark Chocolate Peanut Butter Cups	625	8.3	50	41.7	37.5	4.2	20.8	354	4	322	24		0855188003974
+Justin's Mini Dark Chocolate Peanut Butter Cups	625	8.3	50	41.7	37.5	4.2	20.8	354	4	322	24		0855188003974	piece:12
 Pois chiches HVE Bien cultivés d'aucy 250g	120	6.7	15	2.5	0.3	5.5	0.3	4	1				3017800502051
-Chef's Cupboard Mashed Potatoes	364	9.1	81.8	0	0	4.5	0	91	4	222 330 450 471	22		4099100252170
+Chef's Cupboard Mashed Potatoes	364	9.1	81.8	0	0	4.5	0	91	4	222 330 450 471	22		4099100252170	cup flakes:66.1
 Courgettes cuisinées à la provençale d'aucy 380g	79	1.4	4.9	5.5	4.9	2.2	0.7	264	3				3017800509999
 St Hubert Oméga 3 Doux Tartine & Cuisson	468	0	0	52	0		15	168	4	160a 322	10		3366321051686
-Lifeway KEFIR cultured lowfat milk MIXED BERRY	49	3.1	7.3	0.8	7.3	0	0.6	52	4	440	240	1	0017077128322
+Lifeway KEFIR cultured lowfat milk MIXED BERRY	49	3.1	7.3	0.8	7.3	0	0.6	52	4	440	240	1	0017077128322	cup:240
 Tasty Bite Thai Curry mit Gemüse und Erdnüssen	103	3.7	8	5.7	5.9	2.3	1.6	276	4	412	285		5010034009097
-Reese's Miniature Cups Milk Chocolate & Peanut Butter	500	7.7	61.5	26.9	53.8	3.8	18.7	269	4	319 330	26		0034000432905
+Reese's Miniature Cups Milk Chocolate & Peanut Butter	500	7.7	61.5	26.9	53.8	3.8	18.7	269	4	319 330	26		0034000432905	piece:8.7
 Cassegrain Lentilles cuisinées	105	6.4	8.2	3.9	0.5	5.8	1.2	308	4	300 415	205		3083681037746
-Ashfields Dry Cured British Cooked Ham	117	22.9	0.2	2.7	0.2	0	0.9	586	-		17		4069365348840
+Ashfields Dry Cured British Cooked Ham	117	22.9	0.2	2.7	0.2	0	0.9	586	-		17		4069365348840	slice:17
 Jesse & Ben's Classic Sea Salt House-Cut Fries	152	1.3	19	7.6		1.3	0.6	241			79		0860011417606
 Bonduelle Protein bowl lentilles corail riz rouge et cumin	126	6.3	10.8	5	1.4	6.1	0.9	284	4	415	250		3083681191967
 Ben & Jerry's Peanut Butter Cup	310	6.5	24	21	23	1.2	12	173	4	322 407 412	142		8711327374515
 Picard Curry de lentilles corail et légumes	101	5.3	10	3.6	2.3	3	2.3	152	3		300		3270160871223
 Cup Noodles Soba Wok Style - Chilli	208	5.5	27.3	7.9	5.7	0	3.6	480	4	150c 306 330 451 500 621 635	92		5997523315535
-Cuetara S.l.u Tosta Rica	463	7.5	73	15	20	2.9	1.5	272	4	150d 223 322 500 503	6		8434165483965
+Cuetara S.l.u Tosta Rica	463	7.5	73	15	20	2.9	1.5	272	4	150d 223 322 500 503	6		8434165483965	galleta:5.9
 NEW chef's broth itsu noodles & broth katsu curry	305	7.5	58.7	4.3	5.2			1498	3		63		5061035300171
 Panzani Sauce tomate cuisinée aux petits légumes	137	2.8	14	7.3	9.3	2	0.5	1160	4		280		3038359913075
 Sainsbury's Custard Creams	474	5.5	68.8	19	26.5	3	10	176	4	160a 500 503			00302838
@@ -239,54 +239,54 @@ Tesco Garden Pea & Wiltshire Cured Ham soup	66	3.7	6.6	2.2	2.4	1.9	1.3	200	3	250
 Aroy-D Green Curry Paste	101	3.2	14	2.9	8.3	3	0.8	5429	3		60		0016229906191
 Butler Soy Curls	400	36.7	26.7	16.7	3.3	20	3.3	0			30		0850501000012
 Cuétara Maria	424	7	80	8	24	2	1.8	372	4	150d 223 322 500 503	6		8434165443358
-Reese's Peanut Butter Cups Milk Chocolate & Peanut Butter	511	10.6	57.5	29.8	51.1	4.3	10.6	367	4	319 322 330 476	31		0034000405688
-Libby's Cut Green Beans	12	0.8	2.5	0	0.8	0.8	0	317	3		120		0037100033188
+Reese's Peanut Butter Cups Milk Chocolate & Peanut Butter	511	10.6	57.5	29.8	51.1	4.3	10.6	367	4	319 322 330 476	31		0034000405688	piece:15.5
+Libby's Cut Green Beans	12	0.8	2.5	0	0.8	0.8	0	317	3		120		0037100033188	cup:240
 Aldi Homestyle Chips - Straight Cut	174	3.1	29.2	4	0.3	4.1	0.5	140	4	1400 160c 415 450 500			4088600101125
-Nissin Cup Noodles Beef Soup	453	10.9	64.1	17.2	3.1	3.1	7.8	1797	4	150a 319 330 363 364 401 452 627 631	64		0070662030011
+Nissin Cup Noodles Beef Soup	453	10.9	64.1	17.2	3.1	3.1	7.8	1797	4	150a 319 330 363 364 401 452 627 631	64		0070662030011	package:64
 Riz Cuisine Bio Bjorg	202	0.6	18	14	1	1	1.1	60	4			1	3229820181431
 Sprague Cannery Organic Soup Coconut Curry Sweet Potato	48	0.8	8.4	1.8	2.4	0.8	1.4	200	3		250	1	0061148179195
-Chi eye Milk Chocolate Peanut Butter Cups	548	6.5	51.6	35.5	48.4	3.2	19.4	323	4	322	31		4099100032826
+Chi eye Milk Chocolate Peanut Butter Cups	548	6.5	51.6	35.5	48.4	3.2	19.4	323	4	322	31		4099100032826	piece:10.3
 Marks & Spencers Reduced Fat Crinkle Cut Crisps Ready Salted	469	7.3	65.8	18.8	0.6	3.5	1.6	380	3		100		00767743
 HappyVore Pois & Fève Curry	113	20	3.5	1.3	0.5	3.6	0.3	590			60		3760324300343
-Great Value Cottage Cheese Large Curd 4% Milkfat Minimum	97	10.6	4.4	4	3.5	0	2.7	363	4	270 330 338 407 410 412	113		0078742372341
-S&B Golden curry hot	476	7.3	45	28	9.8	0	17	4160	4	150a 296 621 627 631	18		0074880030068
+Great Value Cottage Cheese Large Curd 4% Milkfat Minimum	97	10.6	4.4	4	3.5	0	2.7	363	4	270 330 338 407 410 412	113		0078742372341	cup:226
+S&B Golden curry hot	476	7.3	45	28	9.8	0	17	4160	4	150a 296 621 627 631	18		0074880030068	pack:90
 Kroger Small Curd Cottage Cheese Low Fat	80	13	5	2.5	4	0	1.5	370	4	200 330 410 412			0011110450456
 The good crisp Crinkle cut potato chips	536	7.1	57.1	32.1	0	3.6	3.6	429	3		28		0851562007804
 Aldi Cuban Black Beans	113	5.6	17.6	2.8	1.4	4.2	0.4	268	3		142		4069365794777
-Applegate Cured Bacon	500	42.9	0	35.7	0	0	14.3	2214	3		14		0025317118002
-Friendly Farms Cottage Cheese Small Curd 4% Milkfat Minimum	106	11.5	4.4	4.4	3.5	0	2.7	381	4	202 290 410 412	113		4099100131383
+Applegate Cured Bacon	500	42.9	0	35.7	0	0	14.3	2214	3		14		0025317118002	pan fried slice:7
+Friendly Farms Cottage Cheese Small Curd 4% Milkfat Minimum	106	11.5	4.4	4.4	3.5	0	2.7	381	4	202 290 410 412	113		4099100131383	cup:226
 Good Culture Sour Cream	200	3.3	6.7	16.7	3.3	0	11.7	67	1		30		0850011288665
-Mae ploy Red curry paste 400g	136	6.1	24.2	1.6	7.3	13.5	0	5586	3		10		0044738102346
+Mae ploy Red curry paste 400g	136	6.1	24.2	1.6	7.3	13.5	0	5586	3		10		0044738102346	tsp:5
 Matcha Love Japanese Culinary Matcha	0	0	1.1	0	0	0	0	0	1		1		0835143011367
-Millville Steel Cut Oats Quick	375	12.5	67.5	6.2	0	10	1.2	0	1		40		4099100078046
-Nissin CUP NOODLES Chicken Flavor	451	9.9	64.8	16.9	2.8	2.8	8.5	2500	4	330 363 401 452 627 631	71		0070662130032
+Millville Steel Cut Oats Quick	375	12.5	67.5	6.2	0	10	1.2	0	1		40		4099100078046	cup:160
+Nissin CUP NOODLES Chicken Flavor	451	9.9	64.8	16.9	2.8	2.8	8.5	2500	4	330 363 401 452 627 631	71		0070662130032	package:71
 Tillamook Neapolitan Ice Cream (2/3 cup)	232	4.2	25.3	13.7	24.2	1.1	7.4	58	4	322 330 410 412 415 417 418 440	95		0072830081320
 Trader Joe's Cottage Cheese Small Curd	97	10.6	4.4	4.4	2.7	0	2.7	283	4	290 406 410	113		00062190
-Breakstone's 2% Milkfat Lowfat Cottage Cheese Small Curd	88	11.1	6	2.1	3.4	0.9	1.3	171	4	270 412 415	117		0021000030453
+Breakstone's 2% Milkfat Lowfat Cottage Cheese Small Curd	88	11.1	6	2.1	3.4	0.9	1.3	171	4	270 412 415	117		0021000030453	cup:234
 Bunny-Luv Baby-Cut Carrots	35	1.2	8.2	0	4.7	3.5	0	76	1		85		0033383902050
 Gatorade Thirst Quencher Lime Cucumber	22	0	6.1	0	5.8		0	44	4	102 133 330 331 340 414	12		0052000135084
 Great Value Crinkle Cut Pre-fried & Deep Frozen French Fries	131	2.4	18.8	3.5	1.2	2.4	1.2	329	4	150a 450	85		0078742430263
-Lean Cuisine Tortilla Crusted Fish with rice, poblano peppers & corn in sour cream	142	6.6	20.4	3.5	1.8	0.9	0.9	195	4	160b 260 330 500 541	226		0013800447302
+Lean Cuisine Tortilla Crusted Fish with rice, poblano peppers & corn in sour cream	142	6.6	20.4	3.5	1.8	0.9	0.9	195	4	160b 260 330 500 541	226		0013800447302	package:226
 Pringles Snack Cups BBQ	524	0	57.1	33.3	4.8	4.8	7.1	667	4	296 330 471 621 627 631	21		03873407
 Fleury Michon Duo de poissons riz cuisiné sauce beurre citron	130	5	16	4.9	1.3	1.1	2	236	3		280		3302740084690
 Old El Paso Sauce à cuisiner Fajita	41	1.3	7.3	0.4	5.4	1.5	0.1	420	4	262 330 509	50		8410076470553
 ROAR Organic Cucumber Watermelon	4	0	1.7	0	0.4		0	0	4	296 330 960 968	227		0851949004341
-Tesco Curly The Caterpillar Cake	410	4.8	57.8	17.1	43.7	2.6	10.5	200	4	101 140 160a 160c 163 202 322 330 413 414 415 422 450 471 475 500 901 903	54		5018374525383
-Reese's Caramel Big Cup	506	8.2	61	26	55	0	11	299	4	319 322 330 339 420 422 471 476 500	39		0034000252183
+Tesco Curly The Caterpillar Cake	410	4.8	57.8	17.1	43.7	2.6	10.5	200	4	101 140 160a 160c 163 202 322 330 413 414 415 422 450 471 475 500 901 903	54		5018374525383	th of a cake:648
+Reese's Caramel Big Cup	506	8.2	61	26	55	0	11	299	4	319 322 330 339 420 422 471 476 500	39		0034000252183	piece:39
 Yasso Frozen Greek yogurt cup (caramel)	140	4.7	17.6	1.8	12.9	1.2	1.2	41	-		85		0840473400385
-Amy's Soups Thai Curry Sweet Potato Lentil	95	1.8	8	6.2	0	1.2	2	320	3		400		0042272007684
+Amy's Soups Thai Curry Sweet Potato Lentil	95	1.8	8	6.2	0	1.2	2	320	3		400		0042272007684	can:400
 Good Culture Whole Milk Classic Cottage Cheese	93	12.7	2	4	2	0	2.7	307	3		150		0859977005545
-GuTSY Culture Pop Soda	13	0	2.8	0	2.3			14	4	330	355	1	0850017346130
+GuTSY Culture Pop Soda	13	0	2.8	0	2.3			14	4	330	355	1	0850017346130	can:355
 Kodiak BROWNIE POWER CUP Chocolate Fudge	491	14.9	65.7	13.4	37.3	7.5	7.5	343	4	322 500	67		0705599013287
-Kodiak Flapjack Power Cup Blueberry & Maple	397	19	61.9	9.5	25.4	6.3	4.8	476	4	341 500	63		0705599011931
+Kodiak Flapjack Power Cup Blueberry & Maple	397	19	61.9	9.5	25.4	6.3	4.8	476	4	341 500	63		0705599011931	container:63
 Lifeway Organic Kefir cultured whole milk mixed berry	190	10	18	8	18	0	4.5	125	4	440	240	1	0017077074322
 Pringles Snack Cups	524	4.8	57.1	33.3	4.8		9.5	476	4	100 102 110 129 132 133 150a 160c 262 270 296 322 330 331 471 500 621 627 631			0038000182631
 Tillamook Cracker Cuts Sharp White Cheddar	433	23.3	3.3	36.7	0	0	23.3	733	4	160b	30		0072830901604
-Unreal Dark Chocolate Almond Butter Cups	533	6.7	53.3	40	33.3	13.3	16.7	267	4	322	15		0857484006307
-Knorr Cube bouillon	250	0	16.7	16.7			16.7	19333	4	102 110 150a 160b 319 330 621 631	6		0048001219892
+Unreal Dark Chocolate Almond Butter Cups	533	6.7	53.3	40	33.3	13.3	16.7	267	4	322	15		0857484006307	cup:15
+Knorr Cube bouillon	250	0	16.7	16.7			16.7	19333	4	102 110 150a 160b 319 330 621 631	6		0048001219892	cube:12
 Intermarché Jambon Cuit Supérieur Avec Couenne	145	20	1	7	0.5	0.5	2.5		-				3250393484780
 Nutry Nuts Milk Choc Peanut Butter Cups	533	28	22	42	3.4	0.7	29	440	-		42		5060708600440
-Cucina Mezzelune	187	5.9	29.7	4.7	1.3	1.4	1	460	-		250		4069365665411
+Cucina Mezzelune	187	5.9	29.7	4.7	1.3	1.4	1	460	-		250		4069365665411	pack:250
 Delaco Desert pe baza de lapte cu aromă de vanilie	113	2.4	18.4	3.3	13.5		2	39	-		170		5202178010934
 Planta Fin Cuisson Pratique	621	0	0	69	0	0	6.4	348	4	160a 322 330		1	8719200056626
 Picard Potage cuisiné aux 9 légumes bio	36	1.1	2.2	2.2	1.6	1.2	1.5	80	3		250		3270160134854
@@ -305,42 +305,42 @@ Naturalia Seedless Baby Cucumbers	16	0.6	2.5	0.1	1.7	0.6	0	5	1				0059749879903
 Chocxo Chocolatier 🇨🇦 85% Cocoa Dk Chocolate Coconut Cups	571	7.1	35.7	42.9	21.4	14.3	28.6	0	4	322	14		0068116105613
 Cucina Antica Ketchup	133	0	33.3	0	26.7	0	0	1000	3		1		0677294994003
 Yves Veggie Cuisine Ultimate Veggie Burger	165	16.5	7.2	8.2	1	1.7	0.5	464	4	150c 407 466			0060822400372
-Cadbury Curlywurly	456	4.7	71.2	17.7	50.2		9.3	260	4	322 442 471 476 500 509	22		7622201450229
+Cadbury Curlywurly	456	4.7	71.2	17.7	50.2		9.3	260	4	322 442 471 476 500 509	22		7622201450229	bar:21.5
 Cavendish Farms Crinkle Cut Frozen Fried Potatoes	129	2.4	23.5	4.1	0	2.4	0.4	141	4	150a 450	85		0056210406231
 Cavendish Farms Straight Cut	118	2.4	23.5	2.4	0	2.4	0.2	176	4	150a 450	85		0056210404237
 Cuban Lunch	569	12.3	44.6	38.5	35.4	4.6	16.9	162	4	322	65		0627843840800
-Hostess Cupcakes	406	2.9	69.6	13	44.9	1.4	3.6	333	4	1520 171 200 202 322 406 410 412 414 415 422 435 466 471 491 500 514	69		0777550013605
+Hostess Cupcakes	406	2.9	69.6	13	44.9	1.4	3.6	333	4	1520 171 200 202 322 406 410 412 414 415 422 435 466 471 491 500 514	69		0777550013605	cupcake:34.5
 Hostess Vanilla Cupcakes	435	2.9	65.2	17.4	46.4	0	5.8	333	4	102 129 1520 171 200 202 322 406 410 412 414 415 422 435 452 466 471 491 514	69		0777550349827
 No Name Ice cream cups	400	8	80	0	80		0	100	4	160b 500 503			0060383202620
-Reese's Big Cup Reese's Pieces	494	10.1	59.5	27.8	54.4	3.8	11.4	278	4	102 110 129 133 171 319 322 330 476 903	79		0056600793378
+Reese's Big Cup Reese's Pieces	494	10.1	59.5	27.8	54.4	3.8	11.4	278	4	102 110 129 133 171 319 322 330 476 903	79		0056600793378	package:79
 Lidl Closed Cup Mushrooms	7	1	0.3	0.2	0.3	0.7	0.1	40			1		20892623
 Catelli Ready Cut Macaroni	353	12.9	71.8	1.8	1.2	3.5	0.4	4	1		85		0064200116473
 Cuihong Red hot chilli sauce	700	5	10	75	0	0	0		-		20		0800794304892
-McCain Superfries Straight Cut with Sea Salt	118	1.2	20	4.7	1.2	1.2	0.4	124	4		85		0055773000696
+McCain Superfries Straight Cut with Sea Salt	118	1.2	20	4.7	1.2	1.2	0.4	124	4		85		0055773000696	piece:4.7
 Mr.noodles Mr. Noodles instant noodles curry chicken	442	11.6	65.1	16.3	0		8.1	1116	4	150a 621 627			0059491000761
-Null Restaurant Style Drive-Thru Fries Thin Cut	188	2.4	25.9	9.4		2.4	0.6	518	4	175 450	85		0056210255525
+Null Restaurant Style Drive-Thru Fries Thin Cut	188	2.4	25.9	9.4		2.4	0.6	518	4	175 450	85		0056210255525	piece:2
 Tesco Red Thai Curry Paste	51	1.2	8.9	0.8	3.1	1.7	0.1	472	4	160c	100		5057545735527
 Lactantia Creme a cuisson	333	2	0	33.3	0		23.3	33	4	407 410 412 460 466 471			0068200202709
-Bobs Red Mill Whole Grain Steel Cut Oats	364	11.4	70.5	4.5	0	9.1	0.9	0	1		44		0039978323736
+Bobs Red Mill Whole Grain Steel Cut Oats	364	11.4	70.5	4.5	0	9.1	0.9	0	1		44		0039978323736	cup:176
 Aylmer Accents Garlic & Olive Oil Petite Cut Stewed Tomatoes	35	2	7	0.2	6	1	0	180	3	330	125	1	0058807659013
-Beanvivo Coconut Curry Chickpeas	115	4.6	16.2	3.5	3.1	3.1	1.9	315	-		130		0850014369927
+Beanvivo Coconut Curry Chickpeas	115	4.6	16.2	3.5	3.1	3.1	1.9	315	-		130		0850014369927	cup:260
 Lamontajme Pistaches Cubiertos De Chocolate	534	11	46	34	40	5	12	160	4	1400 322 904	100		0663936776502
-Covered Bridge Crinkle Cut All Dressed Potato Chips	480	8	60	24	4	4	2	860	4	330	50		0673879001722
-Great Value Chicken Strips Breaded Chicken Cutlettes	250	9.2	23.7	13.2	0	1.3	2				76		0627735276045
+Covered Bridge Crinkle Cut All Dressed Potato Chips	480	8	60	24	4	4	2	860	4	330	50		0673879001722	chip:1.8
+Great Value Chicken Strips Breaded Chicken Cutlettes	250	9.2	23.7	13.2	0	1.3	2				76		0627735276045	strip:38
 Janes hand cut battered haddock	240	10.4	18.4	12.8	1	0.8	1.2	304	-				0069299221947
 Lactantia Cultured Butter Unsalted	700	0	0	80	0	0	50	10	2		10		0066096123054
-Pepperidge Farm Goldfish Vanilla Cupcake Grahams	433	3.3	70	16.7	26.7	3.3	3.3	333	4	322 341 450 500	30		0014100208167
+Pepperidge Farm Goldfish Vanilla Cupcake Grahams	433	3.3	70	16.7	26.7	3.3	3.3	333	4	322 341 450 500	30		0014100208167	cup:60
 President's Choice Steel Cut Oats Maple & Brown Sugar	356	8.9	73.3	5.6	17.8	11.1	1.1	116	4	150a 412	45		0060383114640
 Selection Crème à cuisson 35%	333	2	0	33	0		23	13	4	407 410 412 466	15	1	0059749936477
-Lay's Roasted cumin, lamb, skewer flavour	540	6	54	34	6	0	18	680	4	330 621 951	50		6924743927148
-Mr. Noodles Noodles in a Cup Spicy Chicken	422	12.5	60.9	15.6	3.1	3.1	7.8	1688	4	150a 160c 412 621 627 631	64		0059491002550
+Lay's Roasted cumin, lamb, skewer flavour	540	6	54	34	6	0	18	680	4	330 621 951	50		6924743927148	paquet:70
+Mr. Noodles Noodles in a Cup Spicy Chicken	422	12.5	60.9	15.6	3.1	3.1	7.8	1688	4	150a 160c 412 621 627 631	64		0059491002550	container:64
 Isola Bio Coco cuisine	173	1.4	3.3	17	1.6	0.4	15.6	20	4	412		1	8023678423409
 Pantry Culture Peanut Butter	600	20	26.7	46.7	13.3	6.7	10	400	4		15		0628634781005
 Beurre de culture	700	0	0	80	0		50	0	2				0068200879550
-Built Peanut Butter Cup	375	42.5	35	6.2	15	0	5	275	4	322 422 428	40		0840229306657
-Chocxo Dark Chocolate Peanut Butter Cups	571	14.3	28.6	42.9	21.4	7.1	21.4	179	-		14		0068116104913
+Built Peanut Butter Cup	375	42.5	35	6.2	15	0	5	275	4	322 422 428	40		0840229306657	bar:40
+Chocxo Dark Chocolate Peanut Butter Cups	571	14.3	28.6	42.9	21.4	7.1	21.4	179	-		14		0068116104913	chocolate cup:14
 Go Bio! Organic Bouillon Cubes Vegetable	444	6.7	33.3	33.3	0		13.3	0	-				0687789051012
-La Cocina Thick Cut Tortilla Chips	540	6	60	30	2	6	2	190	-		50		0057802153601
+La Cocina Thick Cut Tortilla Chips	540	6	60	30	2	6	2	190	-		50		0057802153601	chip:1.7
 Compliments Chicken Flavour Instant Noodles in a Cup	446	10.8	56.9	20	7.1		9.2	1231	-		65		0055742502367
 Greenfield Natural Meat Dry Cured Salami with White Cheddar Cheese, Dry Sweetened Cranberr	297	9.5	24.3	17.6	20.3	1.4	10.8	257	-		74		0063100444051
 Nature's Path Steel Cut Oats	150	5	27	2.5	0		0	0	-				0729906410019
@@ -351,11 +351,11 @@ La Mandorle Coco cuisine (6 % MG)	60	0.3	1.5	6	0.2		5.5	4	4	412		1	3760030726123
 Dark Chocolate Coconut Cups	571	7.1	35.7	42.9	21.4	14.3	28.6	0	-				0068116105620
 Mrs. Cubbison's Garlic Pepper Crispy Onions	571	5.7	42.9	42.9	0		2.9	571	-				0074714087091
 Patak's Sauce de cuisson Tandoori	104	0.8	12	6.4	8	0.8	2.4	312	-		120		0069276175089
-Poitrine de dinde cuite Olymel	100	16.7	0	3.3			0.8	783	-		52		0057459573005
+Poitrine de dinde cuite Olymel	100	16.7	0	3.3			0.8	783	-		52		0057459573005	tranche:13
 Quaker Steel Cut Quick 3 Min Oatmeal Brown Sugar Cinnamon	375	10.4	75	5.2	20.8		1	479	-				0055577108857
 Steel Cut Oats	386	11.4	70.5	5.7	2.3	11.4	1.1	0	-				0039978341402
-Cuérata Maria Biscuits	433	6.7	83.3	8.3	23.3	3.3	3.3	350	-		30		0667888536542
-Oikos Plain Greek Yogurt Cup	70	9	4	2	3	0	1.5	30	-		100		0053700938623
+Cuérata Maria Biscuits	433	6.7	83.3	8.3	23.3	3.3	3.3	350	-		30		0667888536542	biscuit:6
+Oikos Plain Greek Yogurt Cup	70	9	4	2	3	0	1.5	30	-		100		0053700938623	container:100
 Céréal Bio Cuisine riz et soja a l'espagnole	159	5.5	24	3.7	1.4	3.9	0.5	388	3		220		3175681204140
 Lean Cusine white cheddar	124	8	15.5	3.1	1.8	0.4	2	354	-				0013800891013
 Pickled Cucumbers	18	0	3.6	0	0	0	0	1286	-				5283010410211
@@ -366,14 +366,14 @@ MAGGI KUB OR Bouillon 48 Cubes - 192g	3	0.5	0.5	0.5	0.5	0.5	0.1	384	4	150a	125		
 Cuisine Evasion Soupe Ramen	48	4.9	6.2	0.5	1	1	0.2	400	4	500	350		3270160724260
 LES légumes CUISINÉS Légumes à La Basquaise	80	1.1	4.3	6	3.7	1.9	0.6	197	3		100		3270160115365
 Knorr Chicken Stock cubes 8 x	7	0.5	0.6	0.5	0.5	0.5	0.4	372	4	392	100		5000184161028
-Knorr Vegetable Stock Cubes	7	0.5	0.5	0.6	0.5	0.5	0.4	384	4		11		8722700750116
+Knorr Vegetable Stock Cubes	7	0.5	0.5	0.6	0.5	0.5	0.4	384	4		11		8722700750116	pot:11
 Soya Cuisine	138	3.1	1.8	13	1.2	0.4	1.4	20	4	407 414 415		1	3259010600015
 REWE Bio Sojacreme Cuisine	181	3.6	2.7	17.1	0.9		2.1	60	4	412		1	4388860426809
 Lidl Straight cut chips	167	3	28.8	3.6	0.5	3.5	0.4	79	3		100		20991371
 Potts Thai Green Curry Paste	128	1.9	16.6	6	11.9	3.6	0.4	880	3	270			5060178332995
 Sojasun Haché végétal prêt à cuisiner	180	17	5	8.7	3.2	6.9	0.9	440	4	461			3273220086308
 Céréal Bio Pois Chiches Au Cumin & Curry	160	18	18	4.9	0.8	6	0.7	300	3		220		3175681308930
-Gullón Cuore di Cereale Croccante	446	6.9	70	14	16	6	1.3	433	4	306 322 500 503	14		8410376039375
+Gullón Cuore di Cereale Croccante	446	6.9	70	14	16	6	1.3	433	4	306 322 500 503	14		8410376039375	cookie:13.6
 Picard Blanquette de veau à la crème d'Isigny et riz cuisiné	126	9	10	5.1	1	1	1.8	260	3				3270160862337
 Jardin Bio étic Couscous poulet et curcuma	119	4.6	14	4	1.5	4.1	0.9	256	3				3456300007930
 La Belle Chaurienne Saucisse de Toulouse aux Lentilles cuisinées	157	9.4	8.3	9	0.2	2.4	3.2	280	3		300		3245362031959
@@ -382,92 +382,92 @@ Panzani Sauce Tomate Cuisinée Oignons & Ail	160	2.9	16	9	10	1.7	0.7	760	4	160b	
 Picard Boulettes de viande cuites kefta	222	14	9.4	14	1	1.3	5.3	319	3		100		3270160603718
 Reflets de France 2 Saucisses de Montbéliard IGP À cuire	345	16	1.7	30	0.5		12	880	4	250	150		3245390038609
 Tiptree Chip tory lemon curd	387	2.2	60	15	60	0	8.5	124	4	330 440	20		0043647680037
-Cuties - Seedless California Mandrins - Easy Peel	54	0.6	13.1	0.3	10.7	1.8	0	0			168		0014668340019
+Cuties - Seedless California Mandrins - Easy Peel	54	0.6	13.1	0.3	10.7	1.8	0	0			168		0014668340019	clementine:84
 Freshona Crinkle Cut Beetroot in Sweetened Vinegar	41	1	7.5	0.1	7.5	2.1	0	40	3				40891712
 Dr. Schaer SpA Curvies bbq	493	4.5	61	25	4	4.3	2.5	336	4	300 330 471	24		8008698031032
 Good Culture Cream Cheese Spread Plain	267	3.3	6.7	26.7	6.7	0	16.7	250	3		30		0859977005156
 Nissin Cup Noodles Soba Wok Style Teriyaki	204	5.5	26.3	8.1	4.1		3.7	600	4	150a 306 451 500 621 635	180		5997523315559
-Cuties Seedless Clementine Mandarins	102	1	22	0.5	18	3	0	0			168		0014668350018
+Cuties Seedless Clementine Mandarins	102	1	22	0.5	18	3	0	0			168		0014668350018	clementine:84
 Patak's Mild curry paste Sweet curry	262	3.9	5.6	22.3	0.7	6.4	1.6	1920	3	260 330	15		5011308700375
-S&B Japanese Curry Mix	499	5	50	30	15	5	17.5	3250	4	1400 296 621 627 631	20		0074880057379
+S&B Japanese Curry Mix	499	5	50	30	15	5	17.5	3250	4	1400 296 621 627 631	20		0074880057379	pack:200
 suja ORGANIC Apple Celery Cucumber Kale Collards Lemon Juice	25	0.6	5.6	0	5.1			21	1		354	1	0854208005080
 Esselunga Vellutata broccoli, lenticchie, curry	53	2.9	7	1	1.5	2.4	0.2	212	3		400		8002330030742
-Amy's INDIAN MATTAR PANEER Curried Peas & Cheese with Chana Masala	131	4.6	17.3	4.6	2.8	1.8	1.6	261	3	270	283		0042272000586
+Amy's INDIAN MATTAR PANEER Curried Peas & Cheese with Chana Masala	131	4.6	17.3	4.6	2.8	1.8	1.6	261	3	270	283		0042272000586	tray:283
 Panzani sauce tomate cuisinee nat 650g f12	58	1.5	7.9	2	6.3	1.3	0.3	356	4				3038359011429
 Ratatouille cuisinée en Provence - Bocal 520g	79	0.9	6.7	5.1	5.9	1.5	0.6	280	4		130		3368956845869
-Archer Cowboy Cut Grass-Fed Beef Jerky Old Fashioned	263	42.1	3.5	8.8	0	0	2.6	1000	3		57		0850011381151
+Archer Cowboy Cut Grass-Fed Beef Jerky Old Fashioned	263	42.1	3.5	8.8	0	0	2.6	1000	3		57		0850011381151	package:57
 Aroy-D Red Curry Paste	133	6.7	20	2.7	6.7	6.7	0.7	5200	3		15		0016229906207
 Built Puff Peanuts butter cup	375	42.5	35	6.2	15	0	5	275	4	322 422 428	40		0840229306466
-Chef's Cupboard Chicken Flavored Ramen	451	28.2	40.8	19.7	4.2	2.8	2.1	1577	4	100 306 412 452 501 627 631	71		4061462719462
+Chef's Cupboard Chicken Flavored Ramen	451	28.2	40.8	19.7	4.2	2.8	2.1	1577	4	100 306 412 452 501 627 631	71		4061462719462	container:71
 Cuisine Ibo Bouillon de poule	6	0.1	0.4	0.4	0		0.1	440	3	392			3609060004606
-E. Flahavan & Sons Irish Steel Cut Oatmeal Quick to Cook	375	12.5	72.5	5	2.5	10	0	0			40		0704174000308
-Jesse & Ben's Sweet Potato Tallow House-Cut Fries	152	1.3	20.3	8.9	1.3	2.5	4.4	266	3		79		0860011417644
+E. Flahavan & Sons Irish Steel Cut Oatmeal Quick to Cook	375	12.5	72.5	5	2.5	10	0	0			40		0704174000308	cup:121.2
+Jesse & Ben's Sweet Potato Tallow House-Cut Fries	152	1.3	20.3	8.9	1.3	2.5	4.4	266	3		79		0860011417644	pc:6.6
 Kallo Organic vegetable stock cubes	7	0.1	0.7	0.5	0.1	0	0.2	360	3		100		5013665103554
-Lean Cuisine Four Cheese Pizza	229	11.8	35.3	4.7	4.1	1.8	1.8	347	4	330 415	170		0013800047199
-Lean Cuisine Vermont White Cheddar Mac & Cheese	119	7.5	15.5	3.1	1.8	0.4	2	350	4		226		0013800366047
-Mrs. Cubbison's Cheddar Crisps	40	3	1	2.5	0	0	1.5	80	4	160b	7		0074714088463
-Petite Cuisine Mozzarella Sticks	276	13.2	25	13.2	1.3	1.3	5.9	776	4	150a 160c 412 450 461 500	76		0050665624134
-Prairie Farms Cottage Cheese Small Curd	88	11	5	4.5	4	0	3	480	4	202 290 410 412 415 471	114		0072730315150
-Tesco Chicken Stock Cubes	6	0.3	0.5	0.3	0.2	0.1	0.2	320	4		450		5051898663643
-Too Good Vanilla Blended Yogurt-Cultured Ultra-Filtered Low Fat Milk	53	8	2.7	1.3	1.3		0.7	23	4	418	150		0036632039071
+Lean Cuisine Four Cheese Pizza	229	11.8	35.3	4.7	4.1	1.8	1.8	347	4	330 415	170		0013800047199	pizza:170
+Lean Cuisine Vermont White Cheddar Mac & Cheese	119	7.5	15.5	3.1	1.8	0.4	2	350	4		226		0013800366047	package:226
+Mrs. Cubbison's Cheddar Crisps	40	3	1	2.5	0	0	1.5	80	4	160b	7		0074714088463	crisp:1.2
+Petite Cuisine Mozzarella Sticks	276	13.2	25	13.2	1.3	1.3	5.9	776	4	150a 160c 412 450 461 500	76		0050665624134	piece:25.3
+Prairie Farms Cottage Cheese Small Curd	88	11	5	4.5	4	0	3	480	4	202 290 410 412 415 471	114		0072730315150	cup:228
+Tesco Chicken Stock Cubes	6	0.3	0.5	0.3	0.2	0.1	0.2	320	4		450		5051898663643	cube:450
+Too Good Vanilla Blended Yogurt-Cultured Ultra-Filtered Low Fat Milk	53	8	2.7	1.3	1.3		0.7	23	4	418	150		0036632039071	container:150
 An N Cuon Fischsauce	108	27	0.5	0.5	0.5	0	0.1	9680	3		100		0736211362315
 Bob's Red Mill Organic Steel Cut Oats	386	13.6	70.5	4.5	2.3	9.1	0	0	1		44		0039978013859
-Chicago Custom Movie theater butter	800	0	0	93.3			13.3	0	4	160b	15	1	0670171881403
-Chobani flip Red Velvet Cupcake	125	7	17.2	3.1	11.6	0.6	0.6	46	4	150c 322 412 440 500	128		0818290017406
+Chicago Custom Movie theater butter	800	0	0	93.3			13.3	0	4	160b	15	1	0670171881403	tbsp:15
+Chobani flip Red Velvet Cupcake	125	7	17.2	3.1	11.6	0.6	0.6	46	4	150c 322 412 440 500	128		0818290017406	container:128
 Cucina Tortelloni	299	12	49	5.5	2.1	2.9	1.6	551	-		100		4061462475207
 Curtice Authentic Mayonnaise	733	1.1	2.2	79.4	2.2	0.2	6.1	600	3			1	9120092676196
-Kemps Cottage Cheese 4% Milkfat Min. Small Curd	97	10.6	4.4	4.4	3.5		2.7	416	4	202 290 407 410 412 415 433 471	113		0041483011572
+Kemps Cottage Cheese 4% Milkfat Min. Small Curd	97	10.6	4.4	4.4	3.5		2.7	416	4	202 290 407 410 412 415 433 471	113		0041483011572	snack cup:113
 Lifeway KEFIR cultured lowfat milk PEACH	25	1.9	3.5	0.3	3.5	0	0.3	0	4	440	240		0017077108324
 McCann's Quick & Easy Steel Cut Irish Oatmeal	375	10	67.5	6.2	2.5	7.5	1.2	0	1		40		0072463000354
 Meijer Cottage Cheese Small Curd	71	10.6	5.3	0.9	4.4		0.4	416	4	202 330 407 410 412 433 471	113		0041250913146
-Organics Organic steel cut oats	375	15	67.5	7.5	0	10	1.2	0	1		40		0079893116594
+Organics Organic steel cut oats	375	15	67.5	7.5	0	10	1.2	0	1		40		0079893116594	cup:160
 Snackrite Thick Cut Ridged Variety - Thai Sweet Chicken	520	5.6	53.6	30.8	3.2	3.6	2.8	496	4	160c 330	25		4088600558295
 Too Good Mixed Berry Blended Yogurt-Cultured Ultra-Filtered Low Fat Milk	53	8	2.7	1.3	1.3	0	0.7	23	4	418	150		0036632039316
-deep Indian Kitchen Chicken Curry	125	10.2	12.5	4.3	0.4	1.6	1	212	4	1400 160c 330	255		0011433061124
-Mrs. Cubbison's Kitchen Croutons	429	14.3	71.4	14.3	0	0	0	1161	4	160b 282 300 319 627 631	7		0074714085523
+deep Indian Kitchen Chicken Curry	125	10.2	12.5	4.3	0.4	1.6	1	212	4	1400 160c 330	255		0011433061124	tray:255
+Mrs. Cubbison's Kitchen Croutons	429	14.3	71.4	14.3	0	0	0	1161	4	160b 282 300 319 627 631	7		0074714085523	tbsp:3.5
 Bio Village Soja cuisine	186	3.3	2.4	17	2.3	1.2	1.9	0	4	322 407 415		1	3564707103251
-Explore Cuisine Organic Brown Rice Ramen Noodles	357	7.1	78.6	0	0	5.4	0	0	-		56		0855433008549
+Explore Cuisine Organic Brown Rice Ramen Noodles	357	7.1	78.6	0	0	5.4	0	0	-		56		0855433008549	z:2.8
 Heinz La sauce tomate cuisinée	73	1.1	9.3	3.5	6	0	0.4	364	4				8410066118700
 General Mills Cocoa puffs cuckoo chocolatey milk frosted corn puffs	389	5.6	86.1	5.6	33.3		0	361	4	500			0016000151543
-Icebreakers Ice Breakers Ice Cubes Arctic Grape Sugar Free Gum	217	0	87	0	0	0	0	0	4	129 133 296 321 322 330 414 420 421 428 950 951 961 965 967	2		03454501
+Icebreakers Ice Breakers Ice Cubes Arctic Grape Sugar Free Gum	217	0	87	0	0	0	0	0	4	129 133 296 321 322 330 414 420 421 428 950 951 961 965 967	2		03454501	piece:2.3
 Kettle Krinkle Cut Potato Chips Habanero Lime	500	7.1	52.9	28.2	0	7.1	1.8	459	3	330	28		0084114902061
 Picard Riz Basmati cuisiné aux petits légumes	132	2.2	20	5	0.3	0.5	0.6	156	3				3270160594993
 Albanese Gummi Bear Cubs	321	7.1	71.4	0	42.9				4	102 110 129 133 330 428 440	14		0634418523341
-Bob's Red Mill Gluten Free Steel Cut Oats	373	11.4	70.5	4.5	0	9.1	0	0	1		44		0039978013736
-Free 2 B Dark Chocolate Sun Cups Minis	600	10	43.3	43.3	30	6.7	16.7	233	3		30		0895444001795
+Bob's Red Mill Gluten Free Steel Cut Oats	373	11.4	70.5	4.5	0	9.1	0	0	1		44		0039978013736	cup:176
+Free 2 B Dark Chocolate Sun Cups Minis	600	10	43.3	43.3	30	6.7	16.7	233	3		30		0895444001795	piece:10
 Happy Harvest Cut Green Beans	17	0.8	3.3	0	1.7	2	0	248	3				4099100109429
 Kettle KRINKLE CUT Potato Chips	500	7.1	53.6	32.1	0	7.1	3.6	571	3	330	28		0084114902078
-Old Wisconsin Natural Cut Zero Sugar Turkey Sticks Smoked Sausage	240	24	2	16	0	0	4	1200	-		25		0073170622099
-lean CUISINE CHICKEN TERIYAKI with broccoli, carrots and asian-style noodles in	100	6.6	14.9	2.9	3.3	1.2	0.4	241	4	150a	241		0013800136602
-Herbox Beef Bouillon Cubes	143	0	28.6	0	0		0	26000	4	150c 270 627 631	4		0033600000101
-Lifeway KEFIR cultured lowfat milk Raspberry	58	4.6	8.3	0.8	8.3	0	0.6	52	4	440	240	1	0017077104081
+Old Wisconsin Natural Cut Zero Sugar Turkey Sticks Smoked Sausage	240	24	2	16	0	0	4	1200	-		25		0073170622099	stick:25
+lean CUISINE CHICKEN TERIYAKI with broccoli, carrots and asian-style noodles in	100	6.6	14.9	2.9	3.3	1.2	0.4	241	4	150a	241		0013800136602	package:241
+Herbox Beef Bouillon Cubes	143	0	28.6	0	0		0	26000	4	150c 270 627 631	4		0033600000101	cube:3.5
+Lifeway KEFIR cultured lowfat milk Raspberry	58	4.6	8.3	0.8	8.3	0	0.6	52	4	440	240	1	0017077104081	cup:240
 Lifeway Original unsweetened kefir cultured whole milk, original	62	4.2	3.8	3.3	3.8		2.1	52	4	440	240	1	0017077101325
 Napolact Pofticios IAURT DE BĂUT CU BANANE și aromă de biscuiti 1,8% grăsime	64	2.9	9.8	1.8	9.5		1.2	24	-		200		5941065016078
 Tesco Feta Cubes	277	16.7	0.7	23			16	867	-		30		5059697768866
-Maya Kaimal Jalfrezi Curry Indian Simmer Sauce Sweet Red Pepper & Tomato	89	1.3	7.9	7.9	4	2.6	2	474	4	415	56		0891756000785
+Maya Kaimal Jalfrezi Curry Indian Simmer Sauce Sweet Red Pepper & Tomato	89	1.3	7.9	7.9	4	2.6	2	474	4	415	56		0891756000785	cup:224
 Ducros Curcuma moulu	291	9.7	44.4	3.2	3.2	22.7	1.8	27	1				3166296555338
 Marks & Spencers The Good Rasher Dry Cured Unsoked Bacon Rashers	170	19.3	1.8	9.9	0.4	0.7	3.4		-				29548736
-Skinny Dipped Milk Chocolate Peanut Butter Cups	533	13.3	46.7	33.3	26.7	13.3	13.3	567	-		15		0851562008641
+Skinny Dipped Milk Chocolate Peanut Butter Cups	533	13.3	46.7	33.3	26.7	13.3	13.3	567	-		15		0851562008641	cup:15
 culture pop soda WATERMELON & lime	13	0	2.8	0	2.3			13	4	330	355	1	0850017346024
-Kefir cultured lowfat milk smoothie	58	4.6	8.3	0.8	8.3	0	0.6	52	4	440	240	1	0017077107082
+Kefir cultured lowfat milk smoothie	58	4.6	8.3	0.8	8.3	0	0.6	52	4	440	240	1	0017077107082	cup:240
 Kellogg's Crunchy Oat Granola Dark Chocolate Curls	469	9.3	65	17	13	9.5	4	4	4	322	45		5059319016481
-Northern Catch Sardines Center Cut in Mustard Sauce	150	15.8	0	9.2			2.9	708	-		120		4069365165775
-Ashfields Dry Cured British Oak Smoked Ham	124	24.7	0.6	2.4	0.6		0.6	600	-		17		4069365349007
-Cut green beans	9	0.9	1.8	0	0.9	0.9	0	124	3		113		0037100180004
-Cut sweet potatoes	49	0.6	11.7	0	5.6	1.2	0	31	4	960	162		0034700245461
+Northern Catch Sardines Center Cut in Mustard Sauce	150	15.8	0	9.2			2.9	708	-		120		4069365165775	can:120
+Ashfields Dry Cured British Oak Smoked Ham	124	24.7	0.6	2.4	0.6		0.6	600	-		17		4069365349007	slice:17
+Cut green beans	9	0.9	1.8	0	0.9	0.9	0	124	3		113		0037100180004	cup:113
+Cut sweet potatoes	49	0.6	11.7	0	5.6	1.2	0	31	4	960	162		0034700245461	cup:242.9
 Kirkland Signature Jamón Selva Negra Preferente Cubierto con Saborizante Natural	116	18	3	3.5		0	1.5	721	-		100		0196633912473
 Marks & Spencers Greek style yogurt with live cultures and a layer of mango and	138	2.9	12.9	8.3	12.1	0.5	5.4	31	-				29481484
 Herta Jambon Cuit Supérieur, Fumé	113	21	0	3.2	0	0	1.3	732	4	250 316	35		3154230809685
 Cured, formed, cooked and honey roasted ham slices	121	20.7	3.2	2.7	3.2	0.5	1.1	1	-				10032344
 Soba Cup Noodles Teriyaki	205	5.5	26.3	8.1	4.1	0	3.7	600	4	150a 306 330 451 500 621 635	180		5997523313159
 Rapunzel Bouillon cube de légumes aux herbes	6	0.3	0.3	0.5	0.3	0	0.2	400	3		10		4006040004608
-The Spice Tailor Keralan Coconut Curry	238	3	7.1	21	2.2	2.3	15	1	3		113		5052675030009
+The Spice Tailor Keralan Coconut Curry	238	3	7.1	21	2.2	2.3	15	1	3		113		5052675030009	pack:226
 Marie Curry de légumes lait de coco	119	2.5	13	5.7	3.4	3	2	240	3		300		3248830002994
 The Spice Tailor Classic Korma Curry	195	3.1	8.3	16.4	4.7	1	8.7	417	4	160c	150		5052675000200
 Picard Céréales et quinoa cuisinés aux petits légumes	143	4.1	20	4.6	2.6	2.8	0.7	168	3		150		3270160591763
 Tesco British Cucumber	15	1	3.6	0	3.1	0.8	0	0	1				10015599
 Morrison's the best Thick cut soya and linseed	273	12.2	37	7.2	3.5	5.6	0.8	324	4	260 282 300 471 472e	44		5010251980759
-Morrisons Thick cut multi-seed loaf	288	11.4	40.7	7.6	2.6	6	0.7	262	4	282 300 471 472e	42		5010251737087
+Morrisons Thick cut multi-seed loaf	288	11.4	40.7	7.6	2.6	6	0.7	262	4	282 300 471 472e	42		5010251737087	slice:42
 Priméal Gazpacho Tomato Cucumber	28	0.5	2.5	1.6	2.3	0.8	0.3	276	3		250	1	3380380091001
 Ambrosia Custard	96	2.8	14.8	2.9	10.6	0.5	1.5	44	4	100 160b			5000354918926
 Bonne Maman Lemon curd	330	1.9	58	10	53	0	6.8	20	3				3608580024408
@@ -495,7 +495,7 @@ Cassegrain Trio de poivrons cuisinés et sarrasin	63	1.7	9.4	1.6	5.1	2.3	0.3	336
 Batchelors Cup a Soup Cream of Vegetable	52	0.5	7.8	2	0.9	0.5	1.4	164	4	392 471	261		5000175409078
 Cup Noodles Big Soba Wok Style Teriyaki	201	5.3	25.8	8	3.9	0	3.7	600	4	150a 306 330 451 500 621			5997523315856
 The Curators Pork Puffs Original Salted	532	72	0	25.6			11.2	1600	3		25		5060549450143
-Aldi Thai Red Curry Kit	129	1.7	4.3	11.3	2.9	1.7	9.4	375	3		126		4088600294292
+Aldi Thai Red Curry Kit	129	1.7	4.3	11.3	2.9	1.7	9.4	375	3		126		4088600294292	pack:252
 Carrefour Cuillers pâtissiers	343	7.5	74	1.5	44	1.2	0.4	176	4	336 415 422	17		3560070850792
 Cully & Sully A Lightly Smoked Haddock & Salmon Chowder	82	2.9	7.3	4.3	1.6	1.1	2.5	256	3		100		5391511420780
 Intermarché Jambon cuit de qualité supérieure	114	21.5	0.5	2.8	0.5	0.5	1	576	4	250 301			3250392815707
@@ -522,7 +522,7 @@ Chef Select Chicken Katsu Curry	34	3.3	2.3	1.1	0.1	0.8	0.3	59	4		380		4335619070
 Mayflower Medium Curry Sauce Mix	77	1.1	8.3	3.8	2	0.8	1.3	669	4	621			5019520001508
 The Tofoo Sweet Chilli Cubes	230	20.2	6.6	13.1	6.6	2.6	1.2	104	3	330			5034467002319
 Abbot Kinney's GREEK STYLE NATURAL Coconut with live yoghurt cultures	127	3	3.8	11	1.3	0	9.9	0	4	412			8711812480783
-Leon Keralan Style Lentil And Chickpea Curry	109	4.7	11.6	4	2.1	4	4.7	2	4	100	250		5060699971253
+Leon Keralan Style Lentil And Chickpea Curry	109	4.7	11.6	4	2.1	4	4.7	2	4	100	250		5060699971253	pack:250
 Taureau aile doypack basmati curry vert 220g	147	2.8	28	2.4	2.5	1.3	0.5	244	4	322	220		3760341070694
 Cuisine évasion 2 Soupes Thaï Au Poulet Et Aux Vermicelles	53	5.1	5.6	0.9	0.5	0.9	0.6	168	4	306 415			3270160390212
 Auchan Bio BIOTartine et cuisine - Doux	522	0.5	0.5	58	0.5	0.5	15	180	4	322	10		3596710424634
@@ -539,11 +539,11 @@ Tesco Finely Sliced Witshire Cured Ham	126	24.7	0.1	2.9	0.1	0.5	1	880	3	250 252	
 Bjorg Les P'tits Curieux Crack Au Choc	379	9.4	76	2.7	20	6.6	0.8	132	3	306			3229820801643
 Galbani mozzarella cucina 400g	260	20	2.2	19	1.6	0	13	360	3	330	30		8000430132014
 William Saurin Riz coco curry et poulet rôti	151	5.6	22	4.2	1.1	1.6	1.7	392	4				3261055951441
-La Vie Tofu à Cuisiner	144	17	0	8.1	0	1.2	1.3	320	3		100		3770018078892
+La Vie Tofu à Cuisiner	144	17	0	8.1	0	1.2	1.3	320	3		100		3770018078892	bloc:100
 Biomel Belgian Chocolate Dairy-free cultured milk for digestive and immune	51	0.6	5.1	2.6	4.9	2	2.3	39	4	412 418	100		5060455490240
 Cucina Fusilli	170	6	31.6	1.3	1.6	4.1	0.2	0	1		100		4088600119700
 Oxo Vegetable Stock Cubes	10	0.5	1.5	0.4	0.7	0.4	0.1	177	4	621	100		5000175411217
-Reese's THiNS White Peanut Butter Cups	545	9.1	54.5	33.3	45.5	3	15.2	227	4	319 322 330 476	33		0034000490639
+Reese's THiNS White Peanut Butter Cups	545	9.1	54.5	33.3	45.5	3	15.2	227	4	319 322 330 476	33		0034000490639	piece:11
 Marque Repère Tartine et cuisson Oméga3	450	0.5	0.5	50	0.5	0	13	160	4	160 202 270 322 471	10		3564700573631
 Good Culture 2% Low-Fat Classic	82	12.7	3.6	1.8	3.6	0	1.4	345	3		110		0859977005514
 James Farm Cut Okra	25	1	6	0									0760695010325
@@ -557,39 +557,39 @@ Culinea Hühnerfrikassee	87	8.7	4.2	3.8	1.5	3.6	0.9	420	3	222	28		20001780
 Justin's Crispy Dark Chocolate Peanut Butter Cups	568	8.1	51.4	37.8	40.5	5.4	18.9	324	4	322	37		0840379101973
 Nestlé Curiously Cinnamon	412	6.1	73.4	9	24	6.4	1	315	4	160b 306 322	30		5011476102131
 Newgate Vegetable Stock Cubes	7	0	0.6	0.5	0.2	0.1	0.2	327	4		100		20995195
-Trader Joe's Carolina Gold Style BBQ Flavored Ridge Cut Potato Chips	500	7.1	64.3	25	7.1	3.6	1.8	179	4	100 160c 260 330	28		00719469
-Bob's Red Mill Quick Cooking Steel Cut Oats	389	11.1	69.4	6.9	0	11.1	1.4	0	1		36		0039978039606
+Trader Joe's Carolina Gold Style BBQ Flavored Ridge Cut Potato Chips	500	7.1	64.3	25	7.1	3.6	1.8	179	4	100 160c 260 330	28		00719469	chip:1.9
+Bob's Red Mill Quick Cooking Steel Cut Oats	389	11.1	69.4	6.9	0	11.1	1.4	0	1		36		0039978039606	cup:144
 Del Monte Fresh Cut cut green beans	32	0.8	7.2	0.4	1.6		0	154	3				0024000577713
-Explore Cuisine Organic Edamame & Mung Bean Fettuccine	339	42.9	37.5	6.2	5.4	21.4	0.9	0	1		56		0854183006027
+Explore Cuisine Organic Edamame & Mung Bean Fettuccine	339	42.9	37.5	6.2	5.4	21.4	0.9	0	1		56		0854183006027	z:2.8
 Stokely's Cut green beans	12	0.8	2.5	0	0	0.8	0	12	1				0070222026539
 Trader Joe's Thai style yellow curry sauce	183	0	18.3	11.7	10	0	2.5	1200	4	330 415	60		00785570
-WinCo Foods Green Beans cut	15	1	3	0	1	1	0	290	3		120		0070552602373
-House foods, vermont curry soup mix, apple & honey	526	5.3	47.4	36.8	15.8	5.3	18.4	4632	4	1400 150a 160c 260 322 330 621 627 631	19		0077377048690
+WinCo Foods Green Beans cut	15	1	3	0	1	1	0	290	3		120		0070552602373	cup:240
+House foods, vermont curry soup mix, apple & honey	526	5.3	47.4	36.8	15.8	5.3	18.4	4632	4	1400 150a 160c 260 322 330 621 627 631	19		0077377048690	package:228.9
 American Center Cut Bacon	333	33.3	0	26.7	0	0	6.7	1600	3	250 316	15		4099100110005
 Cucina Chopped Tomatoes With Herbs	19	1.1	2.9	0.1	2.9	1.2	0	12	3	330	200		4088600478401
 Cucina Spaghetti	139	5.1	27.2	0.6	0.6	1.9	0.5	12	1		244		4061462596315
-Lean Cuisine Sesame Chicken	149	5.9	22.4	3.9	5.9	0.8	0.8	345	4	336 500	255		0013800654557
+Lean Cuisine Sesame Chicken	149	5.9	22.4	3.9	5.9	0.8	0.8	345	4	336 500	255		0013800654557	package:255
 Picard Riz cuisiné a l'indienne	130	3.7	20	3.6	0.6	2.2	1.2	144	3		150		3270160873517
 365 Everyday Value Steak cut french fries	143	2.4	26.2	3	1.2	3.6	0	30	1	330	84		0099482418847
-365 Whole Foods Market Organic Shoestring Cut Fries	153	2.4	26.2	5.4		7.1		54	1	330	84		0099482404970
-A Dozen Cousins Cuban Black Beans	100	5.4	16.9	0.8	0.8	3.8	0	292	3		130		0812446030004
-Aldi Thai green curry kit	117	1.4	5.1	9.8	2.8	1.3	8	425	3		126		4088600294285
+365 Whole Foods Market Organic Shoestring Cut Fries	153	2.4	26.2	5.4		7.1		54	1	330	84		0099482404970	piece:3
+A Dozen Cousins Cuban Black Beans	100	5.4	16.9	0.8	0.8	3.8	0	292	3		130		0812446030004	cup:260
+Aldi Thai green curry kit	117	1.4	5.1	9.8	2.8	1.3	8	425	3		126		4088600294285	pack:252
 Alexia Waffle Cut Seasoned Fries	173	31	0	11.9			4.8	65	4	1400 330 415 500	84		0834183007033
 Appleton farms Dry-Cured Ham Prosciutto	214	25	0	12.5	0	0	5.4	1857	3		28		4099100038170
 Bolthouse Baby-Cut Carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0198306025282
 Bolthouse Fresh Baby-Cut Carrots	41	1.2	9.4	0	5.9	2.4	0	0	1		85		0198306025275
-Bruce's Yams Cut Sweet Potatoes In Syrup	72	1.2	17.5	0	5.4	2.4	0	42	3		166		0017600043214
-Chobani Creations Chobani Caramel Sundae Greek Yogurt Cup	127	6.7	14	4.7	12.7		3	50	4	150a 410 412	150		0818290019653
+Bruce's Yams Cut Sweet Potatoes In Syrup	72	1.2	17.5	0	5.4	2.4	0	42	3		166		0017600043214	cup:249.2
+Chobani Creations Chobani Caramel Sundae Greek Yogurt Cup	127	6.7	14	4.7	12.7		3	50	4	150a 410 412	150		0818290019653	container:150
 Clancy’s Cheese curls	536	7.1	53.6	35.7	3.6	3.6	3.6	857	4	160b 270 330	28		4061462837852
-Co-op Chicken Katsu Curry	130	12.8	8.7	4.5	3.4	1.5	0.9	307	3	270	242		5000129395297
+Co-op Chicken Katsu Curry	130	12.8	8.7	4.5	3.4	1.5	0.9	307	3	270	242		5000129395297	pack:484
 Cocojune Organic Greek-style Cultured Coconut	107	5.7	5.7	7.5	1.9	3.1	6.3	3	4	440	159		0850052630317
-Cup Noodles STIR FRY Korean BBQ Flavor Stir Fry Style Asian Noodles in Sauce	451	9.8	65.9	15.9	8.5	2.4	7.3	1232	4	150c 319 322 330 452 627 631 955	82		0070662404034
+Cup Noodles STIR FRY Korean BBQ Flavor Stir Fry Style Asian Noodles in Sauce	451	9.8	65.9	15.9	8.5	2.4	7.3	1232	4	150c 319 322 330 452 627 631 955	82		0070662404034	package:82
 Dash Sparkling water infused with wonky cucumbers	2	0	0.5	0	0		0	0	4	330		1	5060489730015
-Healthy Choice Power Bowls Cuban-Style Pork	126	7.4	17.1	3	3.3	2.6	0.9	223	4	322	269		0072655001329
+Healthy Choice Power Bowls Cuban-Style Pork	126	7.4	17.1	3	3.3	2.6	0.9	223	4	322	269		0072655001329	meal:269
 Heart and Steel Steel Cut Granola	467	13.3	60	23.3	23.3	6.7	5	233	4		30		0850028332481
 Kodiak Flapjack Power Cup	393	16.4	60.7	11.5	23	4.9	5.7	492	4	341 500	61		0705599011955
 Lacroix Blackberry cucumber water	0	0	0	0	0	0	0	0	1				0012993441227
-Lean Cuisine Balance Bowls Marina Chicken & Broccoli	81	7.4	9.5	1.6	1.4	1.8	0.7	184	4	330	283		0013800240583
+Lean Cuisine Balance Bowls Marina Chicken & Broccoli	81	7.4	9.5	1.6	1.4	1.8	0.7	184	4	330	283		0013800240583	package:283
 Lifeway Kefir Cultured Nonfat Milk	38	4.2	3.8	0	3.8	0	0	50	4	440	240		0017077501323
 Made Good Organic Baked Oat Cups Berry Vanilla	400	5.7	60	17.1	25.7	8.6	4.3	314	4	322 422 500	35		0687456218069
 Poisson croûte d'épices cuisinez facile	313	10	56	2.7	9	13	0.4	3160	4				3256225437221
@@ -599,85 +599,85 @@ Tillamook Campfire Peanut Butter Cup	261	4.3	26.1	16.3	25	1.1	9.8	76	4	322 412 4
 Trader Joe's Dark chocolate mango & passion fruit creme thin cups	567	6.7	50	40	40	6.7	26.7	0	4	160a 322 330	30		00782197
 Trader Joe's Sauerkraut with Pickled Persian Cucumbers	17	0	6.7	0	3.3	3.3	0	667	3		30		00530941
 Trader Joe's Thai style red curry soup	56	2.6	4.5	3	1.1	0	2.2	285	4	160b	267		00813075
-Tuk In Curry In-A-Naan Chicken Tikka	193	9.7	22	6.9	3.5	2.5	1.5	315		282	180		5060460300091
-Appleton Farms Center Cut Bacon	467	46.7	0	26.7	0	0	10	1330	3	250 316	15		4099100110029
-Arby's Seasoned Curly Fries	214	2.4	25	11.9	0.6	2.4	3	464	4	450	84		0043301370007
+Tuk In Curry In-A-Naan Chicken Tikka	193	9.7	22	6.9	3.5	2.5	1.5	315		282	180		5060460300091	pack:180
+Appleton Farms Center Cut Bacon	467	46.7	0	26.7	0	0	10	1330	3	250 316	15		4099100110029	pan fried:7.5
+Arby's Seasoned Curly Fries	214	2.4	25	11.9	0.6	2.4	3	464	4	450	84		0043301370007	cup:63
 Atkins Endulge Peanut Butter Cups	471	5.9	52.9	35.3	35.3	11.8	20.6	324	4	1200 306 322 471 955 965			0637480711500
-Balconi Wafer Cubes Hazelnuts	520	6.2	62	27	29	0	24	160	4	322 500	30		8001585008186
-Base Culture Sourdough Bread	300	10	26.7	20	3.3	10	5	633	4	270 415 500	30		0852537005870
-Bean Vivo Organics Coconut Curry Chickpeas	115	4.9	16.3	3.5	3.2	3.2	1.8	318	3		283		0850014369187
-Bella Sun Luci Sun Dried Tomatoes Julienne-Cut	300	20	60	0	40	20	0	100	1		5		0035342810048
+Balconi Wafer Cubes Hazelnuts	520	6.2	62	27	29	0	24	160	4	322 500	30		8001585008186	wafer:4.3
+Base Culture Sourdough Bread	300	10	26.7	20	3.3	10	5	633	4	270 415 500	30		0852537005870	slice:30
+Bean Vivo Organics Coconut Curry Chickpeas	115	4.9	16.3	3.5	3.2	3.2	1.8	318	3		283		0850014369187	package:283
+Bella Sun Luci Sun Dried Tomatoes Julienne-Cut	300	20	60	0	40	20	0	100	1		5		0035342810048	tsp:6.7
 Chef's cupboard Chicken broth	4	0.4	0.4	0	0.4			353	4		227		4099100004472
 Cuisine Garbanzos Sin Sal Añadida	71	5.1	9.2	1.5	0.4	5.2	0.2	320	1		195		7807910036753
 Del Monte Fresh Cut Sweet Peas	62	2.9	12.9	0	4.6	3.3		307	3		241		0024000013150
-E. Flahavan & Sons Irish Steel Cut Oatmeal	375	10	72.5	5	2.5	7.5	0	0			40		0704174000209
+E. Flahavan & Sons Irish Steel Cut Oatmeal	375	10	72.5	5	2.5	7.5	0	0			40		0704174000209	cup:160
 Evolved Hazelnut Butter Keto Cups	650	10	35	50	5	25	17.5	150	4		20		0850006293186
-Favorite Day Dark Chocolate Peanut Butter Cups	520	0	52	36	44	4	20	300	4	322	25		0085239921722
-Great Value Cottage Cheese Small Curd 4% Milkfat Minimum	88	10.6	4.4	4.4	3.5	0	2.7	363	4	202 290 330 407 410 412 415 471	113		0078742372358
+Favorite Day Dark Chocolate Peanut Butter Cups	520	0	52	36	44	4	20	300	4	322	25		0085239921722	piece:12.5
+Great Value Cottage Cheese Small Curd 4% Milkfat Minimum	88	10.6	4.4	4.4	3.5	0	2.7	363	4	202 290 330 407 410 412 415 471	113		0078742372358	cup:226
 Hormel Black Label Center Cut Bacon	438	36.8	0	31.6	0.9	0	13.2	1947	4	250 316	19		0037600103213
-Jimmy Dean Thick Cut Bacon	556	33.3	0	50	0	0	16.7	1778	3	250 316	18		0077900536083
+Jimmy Dean Thick Cut Bacon	556	33.3	0	50	0	0	16.7	1778	3	250 316	18		0077900536083	pan fried slice:9
 Justin's Milk Chocolate Peanut Butter Cups	575	10	50	37.5	40	2.5	20	300	4	322	40		0894455000247
-Knudsen Low Fat Cottage Cheese 2% Milkfat Small Curd	80	10	8	2	5	0	1.5	340	4	330 412 415	115		0049900345040
-Land O'Lakes Mini moos creamer half half cups count	111	0	0	11.1	0	0	5.6	111	4	331 407 450 472e	9	1	0034500632799
-Lean Cuisine Chicken Enchilada Suiza	118	4.3	20	1.8	2.4	0.8	0.8	231	4	160b 260 330 466 471	255		0013800171153
-Lean Cuisine Herb Roasted Chicken	80	8	7.5	2	1.8	0.9	0.4	257	4	150c 270 322 330 407 414 415	226		0013800166081
-Reese's PB&J Strawberry Big Cup	512	8.2	61	26	56	0	11	260	4	129 132 319 322 330	40		0034000455225
+Knudsen Low Fat Cottage Cheese 2% Milkfat Small Curd	80	10	8	2	5	0	1.5	340	4	330 412 415	115		0049900345040	cup:230
+Land O'Lakes Mini moos creamer half half cups count	111	0	0	11.1	0	0	5.6	111	4	331 407 450 472e	9	1	0034500632799	container:9
+Lean Cuisine Chicken Enchilada Suiza	118	4.3	20	1.8	2.4	0.8	0.8	231	4	160b 260 330 466 471	255		0013800171153	package:255
+Lean Cuisine Herb Roasted Chicken	80	8	7.5	2	1.8	0.9	0.4	257	4	150c 270 322 330 407 414 415	226		0013800166081	package:226
+Reese's PB&J Strawberry Big Cup	512	8.2	61	26	56	0	11	260	4	129 132 319 322 330	40		0034000455225	piece:40
 S&B Japanese Curryblock, Extra Scharf (Golden Curry Extra Hot)	468	7.1	49	26	2	1	3	4485	4	150a 296 621 627 631	110		0074880030730
-Trader Joe's Lemon Curd	333	3.3	63.3	8.3	63.3	0	6.7	67	4	330 440	30		00078504
-Cuisine Adventures Green Chile Chicken Firecrackers	250	9.5	21.4	14.3	1.2	1.2	1.8	381	4	322 460	84		0056409404321
-Delizza Patisserie Belgian Custard Cream	310	4.8	28.6	19.1	16.7	1.2	11.9	103	4	322 401 450	84		0676670001069
+Trader Joe's Lemon Curd	333	3.3	63.3	8.3	63.3	0	6.7	67	4	330 440	30		00078504	tbsp:30
+Cuisine Adventures Green Chile Chicken Firecrackers	250	9.5	21.4	14.3	1.2	1.2	1.8	381	4	322 460	84		0056409404321	piece:28
+Delizza Patisserie Belgian Custard Cream	310	4.8	28.6	19.1	16.7	1.2	11.9	103	4	322 401 450	84		0676670001069	eclair:14
 Juicy marbles Thick-cut Filet	156	18	2.4	7	1.3	5.9	0.8	312	4	461	113		3830074230365
 Kroger Large Curd Cottage Cheese Whole Milk	88	10.6	4.4	4.4	3.5		2.7	327	4	200 330 407 410 412	113		0011110445001
-Nissin Cup Noodles Shrimp Soup	453	10.9	64.1	17.2	3.1	3.1	7.8	1683	4	150a 319 330 363 364 401 452 627 631	64		0070662030028
-Sargento Mozzarella Shredded Cheese, Traditional Cut	321	25	7.1	21.4	0	0	10.7	679	4	235 460	28		0046100400128
+Nissin Cup Noodles Shrimp Soup	453	10.9	64.1	17.2	3.1	3.1	7.8	1683	4	150a 319 330 363 364 401 452 627 631	64		0070662030028	container:64
+Sargento Mozzarella Shredded Cheese, Traditional Cut	321	25	7.1	21.4	0	0	10.7	679	4	235 460	28		0046100400128	cup:112
 Smithfield Bacon Thick Cut	500	25	0	41.7	0	0	16.7	1862	3	250 316	12		0070800041251
 Wyler's instant bouillon beef cubes	0	0	0	0	0		0	24324	4	129 150c 270 307 310 320 322 327 330 500 552 621 627 631	4		0041258751177
-Del Monte Cut green beans with natural sea salt	17	0.8	2.5	0	0.8	0.8	0	313	3		121		0024000013938
+Del Monte Cut green beans with natural sea salt	17	0.8	2.5	0	0.8	0.8	0	313	3		121		0024000013938	cup:242
 Happy Farms Cubes Mild Cheddar Cheese	393	21.4	3.6	32.1	0		17.9	643	4	160b			4099100100556
-Base Culture Ancient Grain Bread	235	8.8	52.9	0	2.9	8.8	0	559			34		0850055483064
-Chef's Cupboard Italian Style Bread Crumbs	357	13.3	70	0	6.7	3.3		967	4	270 282 322 330 412 471 472e 481 516 917	30		4099100166088
+Base Culture Ancient Grain Bread	235	8.8	52.9	0	2.9	8.8	0	559			34		0850055483064	slice:34
+Chef's Cupboard Italian Style Bread Crumbs	357	13.3	70	0	6.7	3.3		967	4	270 282 322 330 412 471 472e 481 516 917	30		4099100166088	cup:90.1
 Coconut Cult Probiotic Coconut Yogurt Harvest Strawberry	212	3.5	10.6	15.9	8.8	1.8	15.9	18			57		0850007391287
-Eat Meati Mushroom Root Protein Crispy Cutlets	152	13.6	11.2	6.4	0.8	6.4	0.8	448	4	160c 414 415 450 500	125		0810094940140
+Eat Meati Mushroom Root Protein Crispy Cutlets	152	13.6	11.2	6.4	0.8	6.4	0.8	448	4	160c 414 415 450 500	125		0810094940140	cutlet:125
 Essential Waitrose Custard	127	2.8	14.6	6.3	10.2	0.5	4.2		4	160a 410			5000169869116
-Field Day Organic Crinkle Cut Fries	141	2.4	21.2	5.3	0	3.5	0.6	59			85		0042563606244
+Field Day Organic Crinkle Cut Fries	141	2.4	21.2	5.3	0	3.5	0.6	59			85		0042563606244	cup:85
 Foster Clark's VANILLA Culinary Essence	212	0	50	0	0		0	0	4	150d 1520			5352101434501
 Grown In Idaho Super Crispy Hand Cut Style Fries	165	2.4	25	7.1	1.2	2.4	1.2	417	4	1400 160b 415 450 500	84		0043301611643
-Huel Thai Green Curry	374	22.4	57	8.4	6.5	7.5	2.8	449	4	161b 330 502	107		5060925293562
-Kodiak Flapjack Power Cup Cinnamon & Maple	406	18.8	60.9	10.9	25	4.7	6.2	531	4	322 341 500	64		0705599011917
+Huel Thai Green Curry	374	22.4	57	8.4	6.5	7.5	2.8	449	4	161b 330 502	107		5060925293562	pouch:107
+Kodiak Flapjack Power Cup Cinnamon & Maple	406	18.8	60.9	10.9	25	4.7	6.2	531	4	322 341 500	64		0705599011917	cup:64
 Kroger Mini seedless cucumbers	16	0.6	2.5	0.1	1.7	0.6	0	5	1				0011110222985
-Lean Cuisine Tex-Mex Rice & Black Beans	102	5	16.3	1.8	2.5	3.2	0.9	201		202 211 260 330	283		0013800810168
+Lean Cuisine Tex-Mex Rice & Black Beans	102	5	16.3	1.8	2.5	3.2	0.9	201		202 211 260 330	283		0013800810168	package:283
 Marks And Spencer Vegan Green Thai Curry & Jasmine Rice	128	3.7	16.9	4.6	1.7	2.1	1.3	6760	-				00360616
-Maya Kaimal Everyday Dal Black Lentil, Tomato & Cumin	115	4	14.3	4.8	2.2	2.2	1.8	265	3	330	272		0891756000440
+Maya Kaimal Everyday Dal Black Lentil, Tomato & Cumin	115	4	14.3	4.8	2.2	2.2	1.8	265	3	330	272		0891756000440	package:272
 Trader Joe's Cuban Style Citrusy Garlic Seasoning Blend	0	0	0	0	0		0	5625	1	330			00659673
 Unreal Chocolate peanut butter cup	533	6.7	46.7	40	33.3	6.7	20	267	4	322	15		0855571005172
-Breakstone's 4% Milkfat Min. Small Curd Cottage Cheese	103	10.3	5.1	4.3	3.4	0.2	3	265			117		0840371200384
-Breakstone's Cottage Doubles Pineapple Small Curd	98	9.8	10.5	1.5	8.3	0	0.4	301	4	202 330	133		0021000008605
+Breakstone's 4% Milkfat Min. Small Curd Cottage Cheese	103	10.3	5.1	4.3	3.4	0.2	3	265			117		0840371200384	cup:234
+Breakstone's Cottage Doubles Pineapple Small Curd	98	9.8	10.5	1.5	8.3	0	0.4	301	4	202 330	133		0021000008605	container:133
 Carapelli huile d olive Ma cuisine	821	0	0	91	0		15	0	2			1	8002470033757
-Cattleman's Cut Double Smoked Smoked Sausages	500	25	7.1	39.3			16.1	1429	4	250 316	28		0044900302857
+Cattleman's Cut Double Smoked Smoked Sausages	500	25	7.1	39.3			16.1	1429	4	250 316	28		0044900302857	piece:14
 Cock Brand Yellow Curry Paste	136	3.6	15	4.8	5		2.6	4520	-				0084909003164
-Cucina & Amore Italian Pasta Sauce Basilico	56	1.6	7.2	2.4	4.8	2.4	0	344	3		125		0728119198721
-Cucina & Amore Italian Pasta Sauce Puttanesca	88	1.6	8.8	4.8	5.6	2.4	0.8	488	4		125		0728119198707
+Cucina & Amore Italian Pasta Sauce Basilico	56	1.6	7.2	2.4	4.8	2.4	0	344	3		125		0728119198721	cup:250
+Cucina & Amore Italian Pasta Sauce Puttanesca	88	1.6	8.8	4.8	5.6	2.4	0.8	488	4		125		0728119198707	cup:250
 Culinea Nasi Goreng	102	5.5	13.4	2.5	1.8	1.8	0.4	340	-		375		4056489846482
 Ellenos Lemon Curd	153	8.7	16.7	6	14.7	1.3	3.3	60	4		150		0857290006386
-Herr's Jalapeño Poppers flavored Cheese Curls	536	3.6	53.6	35.7	3.6	0	10.7	1214	4	102 110 160c 262 270 330 621 627 631	28		0072600081727
-Kodiak Muffin in a Cup	388	17.9	61.2	10.4	22.4	6	5.2	493	4	322 341 500	67		0705599013522
-Lean Cuisine Apple Cranberry Chicken	114	5.1	19.5	1.5	8.1	2.2	0.6	188	4	330	272		0013800553300
-Maya Kaimal Coconut Curry Indian Simmer Sauce Coconut Cream & Lemongrass	89	1.8	8.9	6.2	3.6	1.8	3.6	375	3		56		0810166387897
+Herr's Jalapeño Poppers flavored Cheese Curls	536	3.6	53.6	35.7	3.6	0	10.7	1214	4	102 110 160c 262 270 330 621 627 631	28		0072600081727	curl:1.9
+Kodiak Muffin in a Cup	388	17.9	61.2	10.4	22.4	6	5.2	493	4	322 341 500	67		0705599013522	cup:67
+Lean Cuisine Apple Cranberry Chicken	114	5.1	19.5	1.5	8.1	2.2	0.6	188	4	330	272		0013800553300	package:272
+Maya Kaimal Coconut Curry Indian Simmer Sauce Coconut Cream & Lemongrass	89	1.8	8.9	6.2	3.6	1.8	3.6	375	3		56		0810166387897	cup:224
 Nissin chicken cup noodles	453	9.4	64.1	17.2	3.1	3.1	7.8	1812	4	330 627 631	64		0070662038031
-Oh Snap! Carrot Cuties Pickled Baby Carrots	29	0	5.7	0	1.4	2.9	0	857	4	211 433	70		0074329123405
+Oh Snap! Carrot Cuties Pickled Baby Carrots	29	0	5.7	0	1.4	2.9	0	857	4	211 433	70		0074329123405	z:28
 Owyn 32g Plant Protein No Nut Butter Cup	61	9.7	1.8	1.8	0	1.8	0.3	106	4	322 412 418	330	1	0850026969290
-Sun·maid Zante Currants	300	2.5	77.5	0	65	5	0	25	1		40		0041143049419
+Sun·maid Zante Currants	300	2.5	77.5	0	65	5	0	25	1		40		0041143049419	cup:160
 Wegmans Carrots Baby Cut	35	1.2	8.2	0	4.7	3.5	0	76	-		85		0077890137635
 Yocrunch Cookies 'n cream oreo & vanilla m&ms yogurt cup	71	2.9	13.5	0.9	10.6		0.6	45	4	202 296 322 331 341 500			0046675014003
-Breakstone's 2% Milkfat Lowfat Cottage Cheese Large Curd	85	11.1	6	2.1	4.3		1.3	308	4	412 415	117		0021000300532
-Danone Two Good Blueberry Yogurt-Cultured Ultra-Filtered Milk	53	8	2	1.3	1.3	0	0.7	24	4	418	150		0036632039026
+Breakstone's 2% Milkfat Lowfat Cottage Cheese Large Curd	85	11.1	6	2.1	4.3		1.3	308	4	412 415	117		0021000300532	cup:234
+Danone Two Good Blueberry Yogurt-Cultured Ultra-Filtered Milk	53	8	2	1.3	1.3	0	0.7	24	4	418	150		0036632039026	cup:150
 Hochland Mărgăluțe de brânză cu smântână	130	13	3.8	3.4	3.8		2.3		-				5941238016058
 LambWeston Super crispy crinkle cut fries	179	2.4	25	8.3	1.2	2.4	2.4	393	4	1400 160b 415 450 500	84		0043301611674
 Park Street Deli Mild Fresh Cut Salsa	17	0	3.4	0	3.4	0	0	431	4	202 211 270 330 415	29		4061463274816
-Spectrum Culinary Organic Coconut Oil Refined	800	0	0	93.3	0	0	80	0	2		15	1	0022506135604
+Spectrum Culinary Organic Coconut Oil Refined	800	0	0	93.3	0	0	80	0	2		15	1	0022506135604	tbsp:15
 365 Whole Foods Market Kefir Cultured Milk Plain	71	3.8	4.6	4.2	4.2	0	1.9	50	1		240		0099482526306
 Dolciando Cubetti di zenzero ricoperti di cioccolato fondente	444	3.5	77.6	14.1	43	3.5	8.9	84	-				8017596120137
-365 Whole Foods Market Uncured Center Cut Smokehouse Bacon	533	26.7	6.7	53.3	0	6.7	16.7	1800	3		15		0099482413491
+365 Whole Foods Market Uncured Center Cut Smokehouse Bacon	533	26.7	6.7	53.3	0	6.7	16.7	1800	3		15		0099482413491	cooked slice:7.5
 Culineo Przecier pomidorowy	29	1.4	4.7	0.5	4	1.5	0.1	8	-		500		5901844101722
 House Foods Organic Tofu Cutlet	153	12.9	3.5	9.4	0	0	1.2	12	1		85		0076371021050
 Maya Kaimal Fine Indian Foods Kashmiri Curry Indian Simmer Sauce	107	1.8	7.1	8.9	1.8	1.8	0.9	468	3		56		0891756000181
@@ -685,28 +685,28 @@ Chocxo Pistachio Cups	571	7.1	42.9	42.9	35.7	0	18	143	4	100 150c 322	14		0068116
 M&S Food Collection Sicilian Lemon & Lime Curd West Country Yogurt	165	3.1	20.6	7.8	19.4	0.5	5	32	-		150		29482849
 Sainsbury's Chicken Katsu Curry	100	8.4	13.4	1.8	1.5	1.6	0.8	104			400		5063334035433
 Taste4 Tikka Masala Curry Paste	254	7	15	22	7.5	7	22	1101	4	160c 260 330	190		4056489895541
-Abbot’s Thick-Cut Veggie Pattie	177	19.5	13.3	6.2	0.9	3.5	0.9	407			113		0850002856347
-Aldi Steamed Cut Green Beans	29	1.2	5.9	0	2.4	3.5			-		85		4099100216363
-Cafe Spice Chicken Curry	137	7.9	17.6	4	1.3	1.3	0.7	264	-		227		01144154
-Cultured Dairy Beverage	56	1.6	11.3	0	11.3	0	0	16	4	202	62	1	0072820170928
+Abbot’s Thick-Cut Veggie Pattie	177	19.5	13.3	6.2	0.9	3.5	0.9	407			113		0850002856347	patty:113
+Aldi Steamed Cut Green Beans	29	1.2	5.9	0	2.4	3.5			-		85		4099100216363	cup:126.9
+Cafe Spice Chicken Curry	137	7.9	17.6	4	1.3	1.3	0.7	264	-		227		01144154	package:454
+Cultured Dairy Beverage	56	1.6	11.3	0	11.3	0	0	16	4	202	62	1	0072820170928	bottle:62
 Danone Two Good Meyer Lemon Yogurt-Cultured Ultra-Filtered Milk	53	8	2	1.3	1.3		0.7		4	330 410			0036632039330
-Kettle Brand Dill Pickle Krinkle Cut Potato Chips	536	7.1	53.6	32.1	0	7.1	3.6	446	4		28		0084114902054
+Kettle Brand Dill Pickle Krinkle Cut Potato Chips	536	7.1	53.6	32.1	0	7.1	3.6	446	4		28		0084114902054	chip:3.1
 Leader Price Jambon cuisiné à l'os / Cooked ham on the bone	138	20	1.8	6	0.9	0.9	2.4		-				3263859091224
 Lunch Buddies Applesauce Cups	71	0	17.7	0	15.9	0.9	0	0			113		4061463585448
-McCain Quick Cook Straight Cut Fries	224	2.4	31.8	9.4	0	2.4	0.6	459	4	160c 450 500	85		0072714009754
+McCain Quick Cook Straight Cut Fries	224	2.4	31.8	9.4	0	2.4	0.6	459	4	160c 450 500	85		0072714009754	plece:2.7
 Unconventional Cubetti di Tofu	241	12	5	18	5	5.3	2.2	550	-		100		8002670507041
 Vitasia Yellow Curry Sauce	167	1.7	10	13.3	5	0	8.3	350	-		60	1	4056489550464
 Sunset Greenhouse grown cultivar tomatoes	27	1.1	4.3	0	3.3	1.1	0	0	-		92		0057836021525
 Asda Thick Cut Back Bacon Rashers	487	32.7	0.7	40.7			14.7		-				5063717207242
 Cucina Nobile Aldi Mozzarella Classic	248	17.5	1.5	19	1.5	0.5	12.9	197	-		30		2014000073023
 Cucina Torta Tiramisù	398	3.7	53	18.4		1.1	9.6		-		100		4068706974281
-Indomie Chicken Curry Noodles	475	10	62.5	21.2	2.5	2.5	10	1600	-		80		8994963002374
+Indomie Chicken Curry Noodles	475	10	62.5	21.2	2.5	2.5	10	1600	-		80		8994963002374	pack:80
 Just Bare Pre-Cut Boneless Skinless Chicken Breast Bites	89	20.5	0	0.9	0	0	0	170	-		112		0077013615774
-Trader Joe's Organic Sri Lankan Curry & Seasoned Rice With Cashews	163	2.9	15.5	10.1	1.1	1.1	6.7	133	-		375		00752596
+Trader Joe's Organic Sri Lankan Curry & Seasoned Rice With Cashews	163	2.9	15.5	10.1	1.1	1.1	6.7	133	-		375		00752596	container:375
 Chef's Cupboard 3 Bean soup mix, prepared, 1 cup	129	6.5	26.9	1.6	4.3	6.5		570	-		93		4061459136173
-Mayorga Organic Café Cubano	2	0	0	0					-		227		0691779614422
+Mayorga Organic Café Cubano	2	0	0	0					-		227		0691779614422	cup:226.8
 Sea Cuisine Tilapia	277	15.2	14.3	17.9	0.9	0.9	7.1	527	-		112		0035493003696
-Chef's Cupboard Balsamic & Sundried Tomato Pearled Couscous	345	12.1	70.7	1.7	6.9	3.4	0	793	-		58		4069365849774
+Chef's Cupboard Balsamic & Sundried Tomato Pearled Couscous	345	12.1	70.7	1.7	6.9	3.4	0	793	-		58		4069365849774	cup dry:116
 Snack Day Crinkle Cut Ready Salted	524	5.9	50.4	32.5			2.3	393	-		100		4335619181946
 Fresh cut salsa	17	0	3.4	0	3.4		0	431	-				4099100006056
 Organic Baby Cut Carrots	41	1.2	9.4	0	5.9	2.4	0	76	-				0071464019778
@@ -715,56 +715,56 @@ Panna Da Cucina Uht	208	3.2	4.3	20	4.3		11	0	-				4034900027429
 The collective great dairy Kefir Coconut Cultured Drink	57	3	8.2	2.6	6.7		1.9	36	4	270	250	1	5056138200459
 Pip & Nut Dark Chocolate Almond Butter Cups	608	11.5	37.4	46.4	26.6	7	19.4	168	4	322	17		5060367180970
 The Spice Tailor Thai Green Curry Kit	218	2.3	6.1	20.1	3.2	1.9	16.2	556	3		138		5052675000989
-Newgate Chicken Stock Cubes	7	0.1	0.8	0.4	0	1.2	0.2	137	4	330	450	1	20995201
+Newgate Chicken Stock Cubes	7	0.1	0.8	0.4	0	1.2	0.2	137	4	330	450	1	20995201	cube:450
 Łowicz Black Currant Jam	132	1.1	28	0.5	28		0.1	0	4	440			5900397750869
-Wasabi Chicken Katsu Curry With Rice	155	4.8	21.1	6	1.2		2.3	330	4	1400 150 160 170 270 296 300 306 322 330 471 473 500 621 627 631	450		5056297000006
-Vitasia Thai Noodles With Green Curry Sauce	137	3.6	24	2.7	2.9	1.2	1.2	380	4	270 307 339 500	330		20224561
-Vemondo Cumberland Style Sausages	171	7.2	11.9	9.6	1.6	3.9	0.8	362	4	162 300 401 412 461	100		4335619123236
-Cucina Stir-In Pasta Sauce Tomato & Basil	89	1.5	6.3	6.1	5.5	1.2	0.8	1	4	330	75		4088600304717
+Wasabi Chicken Katsu Curry With Rice	155	4.8	21.1	6	1.2		2.3	330	4	1400 150 160 170 270 296 300 306 322 330 471 473 500 621 627 631	450		5056297000006	pack:450
+Vitasia Thai Noodles With Green Curry Sauce	137	3.6	24	2.7	2.9	1.2	1.2	380	4	270 307 339 500	330		20224561	container:330
+Vemondo Cumberland Style Sausages	171	7.2	11.9	9.6	1.6	3.9	0.8	362	4	162 300 401 412 461	100		4335619123236	sausage:50
+Cucina Stir-In Pasta Sauce Tomato & Basil	89	1.5	6.3	6.1	5.5	1.2	0.8	1	4	330	75		4088600304717	pot:150
 Heinz Curry Chickpeaz	95	4.6	9.1	3.9	1.1	2.5	2	240	3		250		5000157158857
-BRAMWELLS -12 VEGETABLE STOCK CUBES No Artificial	290	5	27	18	9	0	9	15810	4		10		4061462322396
+BRAMWELLS -12 VEGETABLE STOCK CUBES No Artificial	290	5	27	18	9	0	9	15810	4		10		4061462322396	cube:10
 Cucina Creamy Lasagne Sauce	82	0.2	8	5.4	3.6	0.1	0.7	264	4	100 270 415	118		4088600304670
 Cucina Stir-In Pasta Sauce Sun-Dried Tomato	97	1.2	8.5	6.3	5.2	0.9	0.7	404	4	330	75		4088600304694
-Specially Selected Aldi Cumberland Sausages	170	8.4	1.4	14.5	0.3	0.5	5.1	281	-		112		4088600054568
-Inspired cuisine Beef lasagne	138	6.5	13.8	5.9	0.5	1.7	2.9	315	4	415	333		4088600003665
+Specially Selected Aldi Cumberland Sausages	170	8.4	1.4	14.5	0.3	0.5	5.1	281	-		112		4088600054568	sausage:112
+Inspired cuisine Beef lasagne	138	6.5	13.8	5.9	0.5	1.7	2.9	315	4	415	333		4088600003665	pack:1000
 Compliments Salt-Free Cut Green Beans	12	0.8	3.2	0	0.8	1.6	0	0	1		125	1	0055742374025
 Marque Repère Homard canadien entier cuit	87	19	0.6	0.9	0.5		0.2	480	3				3564706504578
 Cuisine L'angélique Farine Amaranthe	367	13.3	66.7	6.7	0	10	1.7	17			30		0004216100920
-Dole Fruit Cups Mandarin Oranges in Water	33	0.5	7.5	0	5.6	0.9	0	0	4	330 960	107	1	0065250042705
+Dole Fruit Cups Mandarin Oranges in Water	33	0.5	7.5	0	5.6	0.9	0	0	4	330 960	107	1	0065250042705	container:107
 Morrisons Thickly Sliced Wiltshire Cured Ham	134	23.8	0.1	4.2	0.1	0.5	1.4	1120	4	250 252 262 326	31		5010525102481
 Del Monte Seasoned French Style Cut Green Beans	12	0.8	2.4	0	0.8	0.8	0	144	3		125	1	0060000439408
-Explore Cuisine Organic Black Soybean Spaghetti	341	40	40	7.1	5.9	22.4	1.8	0	1		85		0854183006454
+Explore Cuisine Organic Black Soybean Spaghetti	341	40	40	7.1	5.9	22.4	1.8	0	1		85		0854183006454	box:170
 Hershey Reese's Minis Milk Chocolate & Peanut Butter Cups	513	7.7	59	28.2	56.4	2.6	12.8	231	4	319 322 330 476	39		0056600793644
 Lac Brome 2 Cuisses De Canard Confites	260	26	2	16	0	0	4.5	470	3		100		0779207002536
 T&T Baby Corn in Brine - Cut	24	1.2	4.7	0	1.2	2.4	0	18	3	330	85		0776703480387
-Miyoko's Creamery Cultured Vegan Butter	700	1	0	70			60	450	3		10		0857554005889
-Thai Kitchen Green Curry Paste Pâte Au Cari Vert	88	0	16.7	0	16.7	0	0	2333	3		15		0737628004003
-Yves Veggie Cuisine Veggie Pepperoni	150	23.3	6.7	1.7	3.3	3.3		867	4	343 412	30		0060822001166
+Miyoko's Creamery Cultured Vegan Butter	700	1	0	70			60	450	3		10		0857554005889	tsp:5
+Thai Kitchen Green Curry Paste Pâte Au Cari Vert	88	0	16.7	0	16.7	0	0	2333	3		15		0737628004003	tbsp:15
+Yves Veggie Cuisine Veggie Pepperoni	150	23.3	6.7	1.7	3.3	3.3		867	4	343 412	30		0060822001166	slice:3
 Hoya Vegan Laksa Curry with Steamed Rice	164	3.9	24.8	5.2	0.6	1.2	1.5	155	4	170	330		4711508730110
 Amy's Kitchen Thai Red Curry Jasmin Rice with Vegetables	141	3.2	16.6	7.1	2.8	1.1	3.2	293	3		283		0042272909223
 ChocXO Coconut Cups	80	1	5	6	3	2	4	0	3		14		0068116105637
 Chocxo 85% Cacao Dark Chocolate Peppermint Cups	571	7.1	42.9	42.9	28.6	7.1	32.1	0	4		14		0068116106191
 Cuisine Adventures Spanakopita	289	8.8	31.6	15.8	1.8	2.3	4.4	316	4	1104 270 410 412 415 460	86		0770240451749
-Dole Fruit Salad Cup (with extra Cherries) in Water	33	0.5	8.4	0	6.5	0.9	0	0	4	330 960	107	1	0065250041746
-Giant Tiger Marche Uncooked Stuffed Broccoli & Cheese Chicken Cutlettes	169	14.1	13.4	7.7	2.1	2.8	1.8	458	4	160b 202 322 412 415 425 460 500	142		0774223504156
+Dole Fruit Salad Cup (with extra Cherries) in Water	33	0.5	8.4	0	6.5	0.9	0	0	4	330 960	107	1	0065250041746	container:107
+Giant Tiger Marche Uncooked Stuffed Broccoli & Cheese Chicken Cutlettes	169	14.1	13.4	7.7	2.1	2.8	1.8	458	4	160b 202 322 412 415 425 460 500	142		0774223504156	piece:142
 Great Value Cut Broccoli, frozen	35	2.4	7.1	0	1.2	2.4	0	35	1		85		0628915751758
-McCain Superfries Extra Crispy Straight Cut with Sea Salt	153	1.2	23.5	5.9	1.2	1.2	0.5	353	4	450	85		0055773000702
+McCain Superfries Extra Crispy Straight Cut with Sea Salt	153	1.2	23.5	5.9	1.2	1.2	0.5	353	4	450	85		0055773000702	piece:4.2
 Schneiders Pork Cutlets Schnitzel	240	16	19.2	10.4	0.8	0.8	2	440	4	330	125		0063100133184
 Sharwood's Tikka Masala Curry Sauce	116	1.8	10.6	7	7.4	1.9	3	284	4	160c 270	105		5000197156868
 Spice Cargo • Cargo d Epices • McCormick Canada Ground Cumin	0	0.1	0	0					1				0066200931124
-Western Family • Pattison Food Grp Cultivated Blueberries	50	0.4	12.5	0.6	8.8	3.8	0	0	1		80		0062639175726
+Western Family • Pattison Food Grp Cultivated Blueberries	50	0.4	12.5	0.6	8.8	3.8	0	0	1		80		0062639175726	cup:160
 Audrey's Patisserie Chocolate Cupcakes	354	2.7	61.1	11.5	46	1.8	4	540	4	150c 171 200 202 322 330 341 406 412 415 422 435 450 452 471 472e 481 491 500	113		0067585682052
-Auga Soupe au curry épicée	76	1.2	7.2	4.8	3.6	1.2	4.4	368	3		250	1	4779039731419
+Auga Soupe au curry épicée	76	1.2	7.2	4.8	3.6	1.2	4.4	368	3		250	1	4779039731419	cup:250
 Chef Georges Jambon cuit style maison	133	20	3.3	3.3	0		1	424	4				0055652075104
-Chocxo 60% Cacao Dark Chocolate Almond Butter Cups	170	3	12	9	9	2	5	30	4	322	28		0068116106108
-Chocxo 70% Cacao Dark Chocolate Peanut Butter Cups	170	4	12	12	7	3	7	55	4	322	28		0068116106115
-Compliments Cut Baby Corn	8	0.8	1.6	0	0.8	0.8	0	72	3	330	125	1	0055742538007
+Chocxo 60% Cacao Dark Chocolate Almond Butter Cups	170	3	12	9	9	2	5	30	4	322	28		0068116106108	piece:14
+Chocxo 70% Cacao Dark Chocolate Peanut Butter Cups	170	4	12	12	7	3	7	55	4	322	28		0068116106115	piece:14
+Compliments Cut Baby Corn	8	0.8	1.6	0	0.8	0.8	0	72	3	330	125	1	0055742538007	cup:250
 Compliments Naturally Simple Thai Red Curry Chicken	109	4.9	17.7	2.3	2.3	0.9	1.1	271	4	412 415	350		0055742546521
-Cows Creamery Cultured Butter Sea Salt	700	1	0	80	0	0	50	1000	2		10		0828675000022
+Cows Creamery Cultured Butter Sea Salt	700	1	0	80	0	0	50	1000	2		10		0828675000022	tsp:5
 Cuisine minceur Poulet grillé & légumes	71	5.2	8.5	1.7	1.4	1.4	0.7	278	4	270 407 415	212		0055000610605
 Deep n' Delicious Chocolate Brownie Mini Cake Cups	341	3.5	47.1	17.6	34.1	2.4	7.1	159	4	340 406 415 460 471 481 570	85		0055773004861
 Deliciously Ella Double Chocolate Caramel Cups	450	7.3	50.2	23.4	30.2	5.1	15.3	160	3		36		5060482840520
-Explore Cuisine Organic Edamame Spaghetti	341	43.5	35.3	7.1	5.9	23.5	1.2	6	1		85		0854183006492
+Explore Cuisine Organic Edamame Spaghetti	341	43.5	35.3	7.1	5.9	23.5	1.2	6	1		85		0854183006492	box:170
 F'real Reese's Peanut Butter Cup Milkshake	194	3	27.8	8.4	24.9	0.4			4	319 322 330 407 410 412 476	237	1	0813993006566
 Free2b Chocolate Sunflower Butter Cups	600	10	42.5	45	30	5	17.5	190	4	322	40		0687785001400
 Free2b Dark Chocolate Sunflower Butter Cups	600	10	45	45	27.5	7.5	17.5	238	3		40		0687785001417
@@ -773,30 +773,30 @@ Green Giant Cut Broccoli & Cauliflower with Cheese Sauce	40	2.4	6.4	1.6	2.4	1.6	
 Healthy Choice Power Bowl - Cauliflower Curry	104	5.4	17.9	1.2	1.4	2.9	0.2	143	3		280		0072655001985
 Hershey Big Cup with Reese's Puffs	500	11.8	58.8	29.4	50	2.9	10.3	338	4	150a 319 322 330 339 476	34		0056600206267
 Hostess Chocolate Flavour Cupcakes	400	2.5	65	15	47.5	1.2	3.8	350	4	1520 171 200 202 322 406 410 412 414 415 422 435 466 471 491 500 514	80		06796038
-Jell-O Milk Chocolate Pudding Cups	477	4.5	45.5	31.8	40.9	0	4.5	0	4	1103 202 270 306 322	44		0055415088266
-Justin's Organic Dark Chocolate Cashew Butter Cups	575	7.5	52.5	37.5	37.5	2.5	17.5	250	4	322	40		0840379188455
+Jell-O Milk Chocolate Pudding Cups	477	4.5	45.5	31.8	40.9	0	4.5	0	4	1103 202 270 306 322	44		0055415088266	piece:11
+Justin's Organic Dark Chocolate Cashew Butter Cups	575	7.5	52.5	37.5	37.5	2.5	17.5	250	4	322	40		0840379188455	packet:40
 Konscious Plant-Based California Roll with Avocado and Cucumber	265	3.9	48	5.4	3.4	1.5	0.5	289	4	160d 270 330 415 425 500	204		0877168000001
-Morrisons Thick Cut Sunflower & Pumpkin Seed Loaf	261	10.7	43	6.6	2.7	5.9	0.9	332	4	282 471 472d	44		5010251737094
-Nibblers Smokey Bacon Natural Cheese Snacking Curds	367	23.3	3.3	30	0	0	20	600	4		30		0061120103798
+Morrisons Thick Cut Sunflower & Pumpkin Seed Loaf	261	10.7	43	6.6	2.7	5.9	0.9	332	4	282 471 472d	44		5010251737094	slice:44
+Nibblers Smokey Bacon Natural Cheese Snacking Curds	367	23.3	3.3	30	0	0	20	600	4		30		0061120103798	cup:120
 No Name Cumin moulu	0	0	0	0	0		0	0	1				0060383714086
-Reese's Big Cup with Caramel	481	8.9	60.8	25.3	54.4	2.5	11.4	304	4	319 322 330 420 422 471 476 500	79		0056600760424
+Reese's Big Cup with Caramel	481	8.9	60.8	25.3	54.4	2.5	11.4	304	4	319 322 330 420 422 471 476 500	79		0056600760424	package:79
 Reese's Big Cup with Potato Chips	507	11	57.5	28.8	47.9	4.1	9.6	1082	4	319 322 330 476	73		0056600793712
 Russell Stover No Sugar Added Peanut Butter Cups	500	8.8	52.9	35.3	0	2.9	17.6	206	4	322 965	34		0077260096227
 Second Cup Café Marshmallow Square	393	3.6	78.6	7.1	44.6	0	2.7	179	4	330 406 422	56		0834633001987
 ShawZ Chocolate Blonde Chocolate Coconut Butter Cups	600	5	35	55	15	10	40	15	3		20		0728488820070
 ShawZ Chocolate Oatmilk Chocolate Coconut Butter Cups	600	5	35	55	15	10	40	15	3		20		0728488820063
 Sol Cuisine Chickpea Sweet Potato Burger	120	6	13	5	2	3	0.5	240	4	460	71		0628025019236
-Sol Cuisine Extreme Griller Burgers	141	12.7	11.3	5.6	1.4	4.2	0.7	352	4	150c 460	71		0628025019328
+Sol Cuisine Extreme Griller Burgers	141	12.7	11.3	5.6	1.4	4.2	0.7	352	4	150c 460	71		0628025019328	galette:71
 Sprague Curried Chickpeas	136	4.8	21.6	3.6	5.6	4.8	0.3	320	3		125		0061148174848
-St. Albert 31% M.F. Cheddar Cheese Curds	100	6	2	8	0	0	5	210	3		100		0621861450126
+St. Albert 31% M.F. Cheddar Cheese Curds	100	6	2	8	0	0	5	210	3		100		0621861450126	cup:400
 Tasteful Chicken Flavour Stock Cubes	300	8	20	20	0	0	10	21800	4	392 621	5		0667888173457
 Tesco Straight Cut Oven Chips	174	2.1	30.9	4.1	0.7	2.5	0.5	160	4	100 160c	104		5054402150875
 Vh Mango Curry Simmering Sauce	176	3.2	26.4	6.4	19.2	2.4	2	488	4	330 338	125	1	0058744151519
 Western Family Cut Green Beans	12	0.8	2.4	0	0.8	0.8	0	68	3		125	1	0062639175122
-Wholly Veggie Organic Crinkle Cut Fried	129	2.4	16.5	5.9	1.2	1.2	1.2	24			85		0628250511192
+Wholly Veggie Organic Crinkle Cut Fried	129	2.4	16.5	5.9	1.2	1.2	1.2	24			85		0628250511192	piece:5
 Yves Veggie Cuisine Organic chickpeas	88	4.8	12.8	1.6	0	4	0.2	100	3		125	1	0060822800288
 David Del Curto Blueberries	58	0.9	10.6	0.3	10	2.4	0	1	1				7808755600673
-Farmer's Market Baby-Cut Miniatures Carrots	35	1.2	8.2	0	4.7	2.4		76	-		85		0060383885830
+Farmer's Market Baby-Cut Miniatures Carrots	35	1.2	8.2	0	4.7	2.4		76	-		85		0060383885830	cup:113.3
 Glico Curry Medium 220G	500	4.5	45.5	36.4	13.6	4.5	22.7	4000	4	1400 150c 270 330 471	22		0073141560054
 Nature Valley Granola cups	486	8.6	60	25.7	22.9	6.5	10	457	4	322 500			0065633515628
 Patak's Pate de curry	267	6.7	20	23.3	6.7	20	2	1867		260 330	15		0069276332451
@@ -804,13 +804,13 @@ To Fu Superior Fried Bean Curd	165	16.5	2.4	10.6	0	0	1.8	0	3		85		0066203731370
 Toundra Cucumber	16	0.6	2.5	0.1	1.7	0.6	0	5	1				0627893000049
 Aldi King Prawns in a Thai Green Curry	116	12	5.3	5.1	1.6	0.6	4.5	622	4	440	117		4088600568584
 Reese's Peanut Butter Cups minis unwrapped	500	8.3	60.1	26	55.7	0	11.7	0	4	319 322 476			0034000470693
-Tesco Finest Wiltshire Cured Ham	126	24.7	0.1	2.9	0.1	0.5	1	877	3	250 252	40		5059697767647
+Tesco Finest Wiltshire Cured Ham	126	24.7	0.1	2.9	0.1	0.5	1	877	3	250 252	40		5059697767647	slice:20
 Western Family Broccoli & Cauliflower, Frozen, Cut	24	2.4	4.7	0	2.4	2.4	0	24	1		85		0062639310059
 Crisco All-Vegetable One Cup Shortening Sticks	583	0	0	66.7			16.7		4	330	12		0051500387405
 Cucina Peeled plum Tomatoes	20	1.2	3	0.1	3	1.2	0	3	1	330			4088600478418
 Cuisine camino Pepites De Chocolat	600	6.7	46.7	40	33.3	6.7	23.3	13			15		0752612240021
 Cuisine vie Bol poulet, Sésame et brocoli	154	9.5	20.9	4.5	5	3	0.7	249	4				0055000202107
-Curta Solid yellowfin, light tuna in olive oil	80	13	0	3.5	0	0	0.5	170	3		49		0772468045366
+Curta Solid yellowfin, light tuna in olive oil	80	13	0	3.5	0	0	0.5	170	3		49		0772468045366	cup:98
 Del Monte Orchard Peach Fruit Cups	62	0.3	15.1	0	10.7	0.9	0	13	3	330	112	1	0060000028817
 Farm Boy Vegan Chocolate Cupcakes	400	3.6	50.9	20	29.1	3.6	4.5	364	4	1100 330 412 415 466	55		0808912025537
 Green Giant Cut Wax Beans	12	0.8	1.6	0	0.8	1.2	0	176	3			1	0190569166603
@@ -819,59 +819,59 @@ Hershey Reese's Big Cup King Size	506	11.4	57	29.1	50.6	3.8	11.4	354	4	319 322 3
 House Vermont Vermont Curry	526	5.3	42.1	36.8	15.8	0	21.1	4579	4	1400 150c 160c 322 330 621 631	19		0077377862067
 Hungry-Man Xl Nashville-style Hot Fried Chicken Cutlettes	114	5.4	13.3	4.3	2.7	1.1	1.4	480	4	160c 211 262 330 340 385 412 415 450 451 621	369		0691479120124
 Kettlemans Custard Tarts	307	4	44	12	29.3	0	6	267	4	160a	75		2010310007994
-McCain Frozen Fried Potatoes - Straight Cut	118	1.2	21.2	3.5	1.2	1.2	0.4	124	4	160b 450	85		0055773005004
+McCain Frozen Fried Potatoes - Straight Cut	118	1.2	21.2	3.5	1.2	1.2	0.4	124	4	160b 450	85		0055773005004	morceaux:5
 Nature's Flair Very Berry Plant-Based Cupcakes	400	3.6	54.5	20	34.5	1.8	4.5	291	4	330 341 412 415 450 466 500	55		0628634118269
 P.S. Modern Cuisine Tropic Thunder	240	0	56	0	56	0	0	0	3	330	25	1	0742383974454
 President's Choice Chicken Nuggets Coated Chicken Breast Cutlettes	217	10.1	24.6	11.6	0	0	2.2	377	4	412 500	69		0060383204907
 Rawesome Tzatziki - Non-Dairy Cultured Cashew	196	6.4	12.9	15	2.9	1.4	2.5	304	3		28		0628504862070
-Reese's Reese Thins Dark Chocolate & Peanut Butter Cups	500	9.1	54.5	34.1	45.5	6.8	18.2	159	4	319 322 330 476	44		0056600793552
+Reese's Reese Thins Dark Chocolate & Peanut Butter Cups	500	9.1	54.5	34.1	45.5	6.8	18.2	159	4	319 322 330 476	44		0056600793552	piece:11
 Sunrise Farms Breaded Chicken Burger Cutlettes	220	14	11	13	0	1	2.5	450	4	326 339 412 450 461 520 541	100		0629093283598
-Western Family Cultivated Frozen Blueberries	50	0.4	12.5	0.6	8.8	3.8	0	0	1		80		0062639314842
+Western Family Cultivated Frozen Blueberries	50	0.4	12.5	0.6	8.8	3.8	0	0	1		80		0062639314842	cup:160
 duBreton Jambon blanc cuit classique	127	20	1.8	2.7	1.8		1.8	745	3				0775225035358
 Activia DR 145ge CAP Recyde quepend CUP Recycle FOLS Recyc	113	5.7	15	3	9.8	1.7	1.2	59			165		5060360509297
-Chocxo Almond Butter Cups	571	7.1	35.7	42.9	35.7	7.1	17.9	71	3		14		0068116103343
+Chocxo Almond Butter Cups	571	7.1	35.7	42.9	35.7	7.1	17.9	71	3		14		0068116103343	piece:14
 Cuetara Biscuits Maria	150	2	23	5	5	1	1	115	4	223 500 503 955 965	31		0854200465356
 Cuisine Poirier Mayo & César	733	1.3	0	80	0	0	6.7	467	3		15	1	0817360000027
-Dole Diced Peach Fruit Cup	47	0.9	11.2	0	8.4	0.9	0	3	4	330	107	1	0065250779809
+Dole Diced Peach Fruit Cup	47	0.9	11.2	0	8.4	0.9	0	3	4	330	107	1	0065250779809	contenant:107
 Emco Super mysli bez cukru - čokoláda a kokos	391	8.7	42	17	2.9	20	5.7	20	4				11111221
 Fumoirs Gosselin Smoked Bacon Thick Cut	280	14	2	24	2	0	10	940		316	50		0882865001879
 Global Choice Cumin Seeds (Jeera)	400	20	40	20	0	20	2	200	1		5		0692058004835
 GoBIO Cubes De Bouillon De Poulet	18	0	2	1	0	0	0	2	1		4		0687789051173
 Highwood Crossing Steel cut oats	380	14	68	8	0	10	1	6	-		50		0628891728003
 Machalany Pickled wild cucumber	18	0	3.6	0	0	0	0	1286	3		28		5283010410129
-McCain Superfries Crinkle Cut with Sea Salt	129	1.2	20	4.7	1.2	1.2	0.4	124	4		85		0055773000689
+McCain Superfries Crinkle Cut with Sea Salt	129	1.2	20	4.7	1.2	1.2	0.4	124	4		85		0055773000689	piece:4.5
 High Liner Signature Cuts Haddock Crispy Breaded Fillet	218	10.3	19.5	11.5	0	1.1	1.1	379	4	330	87		0061763042263
 President's Choice Cultured Coconut Milk	46	0.6	4	2.6	0	0	2.3	9	4	440	175		0060383198688
 Silk Unsweetened Cultured Coconut Yogurt Vanilla CAN	80	1	9	5	1	3	4.5	40	-		175		0025293003903
 Cucina Spinach & Ricotta Tortellini	165	6.4	26.7	3.3	1.8	3.4	2.4	468	4		150		4061459803570
 Evive Smoothie cubes Sunrize	52	0.7	12.6	0.3	8.1	3	0.1		4	960			0628110947253
 Four Seasons Gourmet Foods Straight Cut Chips	163	2.4	27.6	4.2	0.3	2.4	0.4	193	4	100 160c	100		4061459249149
-McCain Straight Cut	118	1.2	21.2	3.5	1.2	1.2	1.1	124	3		85		0055773000900
+McCain Straight Cut	118	1.2	21.2	3.5	1.2	1.2	1.1	124	3		85		0055773000900	morceaux:5
 Aldi Cold Press Kiwi Apple Cucumber Spinach Lemon Ginger	45	0.3	10.8	0.2	9.3	0.6	0	4	1		100	1	5060268001558
-Cadbury Curlywurly imp	454	2.1	71	18	50	0.7	9.3	264	4	322 442 471	22		7622201427252
-Co-Op Gold Straight Cut Fries	141	2.4	21.2	5.3	0	1.2	2.4	65	4	450	85		0057316214683
+Cadbury Curlywurly imp	454	2.1	71	18	50	0.7	9.3	264	4	322 442 471	22		7622201427252	bar:21.5
+Co-Op Gold Straight Cut Fries	141	2.4	21.2	5.3	0	1.2	2.4	65	4	450	85		0057316214683	piece:7.7
 Compliments Chocolat pour cuisson Sensation	536	7.1	60.7	28.6	42.9	1	17.9	0			28		0623682112344
 Culinary Treasures Chipotle Aioli	667	1.3	6.7	66.7	6.7	0	3.3	633	3	385	15	1	0066019200237
 Fantino & Mondello Pancetta cuite originale	327	18.2	1.8	27.3	1.8		9.1	385		250 251 316			0629002070318
-Frank Catches The Wave Original THICK-CUT rippled Chips	520	6	58	28	2	6	3	480	3		50		0057664008460
+Frank Catches The Wave Original THICK-CUT rippled Chips	520	6	58	28	2	6	3	480	3		50		0057664008460	chip:2.8
 Gingemdre & curcuma	30	0	6	0.2	1	0	0.1	3				1	0859127001731
 Great Value Steel Cut Oats	350	15	65	6.2	0	10	1.2	0			40		0628915242461
 Habitant Pickled cubed beets	50	1	13.3	0	10	1.1	0	167	4				05982808
 Knorr Mélange à Soupe 6 Cubes (bouillon Clair De Poulet)	259	0	17.2	25.9	0	0	17.2	10000			6		05522149
 Knorr Vegetable Cubes	345	1.7	17.2	25.9	0		17.2	15345	4	150 150c 319 415 621 627 631			05522945
-McCain Bistro Style Super Crisps, Straight Cut	176	2.4	25.9	8.2	1.2	1.2	0.6	376	4	160b	85		0055773003970
+McCain Bistro Style Super Crisps, Straight Cut	176	2.4	25.9	8.2	1.2	1.2	0.6	376	4	160b	85		0055773003970	piece:6.1
 Melissa NAGHS Organic Porridge Oats iginal Custard Powder	356	12	72	1.5	3.8	3.4	0.3	0	1		100		5201193218738
 Modhani Dahi / Curd	64	3.2	4.8	3.2	4.8	0	2	52	1		125		0628451926658
 Myprotein Japanese Style Chicken Curry with rice	99	9.9	9	2.3	2	1.1	0.8	257	3		325		5060558351363
-No Name Chicken Strips Breaded Chicken Cutlettes	238	9.5	23.8	11.9	0	2.4	2.4	405			42		0060383213312
-No Name Ham & Cheese Uncooked Stuaffed Breaded Chicken Breast Cutlettes	310	21	17	18	3	1	5	589	4	202 330 412	142		0060383681081
-Nova Era Bakery Portuguese Style Custard Tarts	280	4	41.3	10.7	24	0	4.7	240	4		75		0628451751281
+No Name Chicken Strips Breaded Chicken Cutlettes	238	9.5	23.8	11.9	0	2.4	2.4	405			42		0060383213312	strip:42
+No Name Ham & Cheese Uncooked Stuaffed Breaded Chicken Breast Cutlettes	310	21	17	18	3	1	5	589	4	202 330 412	142		0060383681081	morceau:142
+Nova Era Bakery Portuguese Style Custard Tarts	280	4	41.3	10.7	24	0	4.7	240	4		75		0628451751281	tarte:75
 Selection Cut green beans	41	2.4	9.4	0	2.4	3.5	0	0	1				0059749973274
-Selection Jambon Cuit	109	16.4	5.5	1.8	0	0	0.7	655	4	250 262 326	55		0059749968928
+Selection Jambon Cuit	109	16.4	5.5	1.8	0	0	0.7	655	4	250 262 326	55		0059749968928	slice:13.8
 Swiss chalet Cup Of Chicken Noodle Soup	28	1.6	4	0.6	0.8	0.4		284	4		250	1	0066701010205
-Symphony Straight Cut French Fries	118	1.2	21.2	3.5	1.2	1.2	0.2	24	4	450	85		0055773531756
-Blue Menu Regular Steel Cut Oats	378	13.3	68.9	6.7	2.2	11.1	1.1	0	1		45		0060383114657
-Covered Bridge All Dressed Crinkle Cut Kettle Cooked Chips	480	8	60	24	4	6	2	860	-		50		0673879001616
+Symphony Straight Cut French Fries	118	1.2	21.2	3.5	1.2	1.2	0.2	24	4	450	85		0055773531756	piece:4.5
+Blue Menu Regular Steel Cut Oats	378	13.3	68.9	6.7	2.2	11.1	1.1	0	1		45		0060383114657	sachet:45
+Covered Bridge All Dressed Crinkle Cut Kettle Cooked Chips	480	8	60	24	4	6	2	860	-		50		0673879001616	chip:1.8
 Great Value Bear Cub Grahams	467	6.7	73.3	15	23.3	0	1.3	350	4	322 500 503			0628915827378
 H&H Thai Honey Mango Signature Cut	325	2.5	80	0	57.5		0	238					0889053018480
 Haiku Riz Blanc Cuit Vapeur	170	3	35	1.8	2.5		0	0	-				0055789720748
@@ -880,14 +880,14 @@ Premiere Moisson Jambon blanc cuit	140	20	0	3	0		2	840	-				0029145126048
 Rowse Cut comb in acacia	329	0.5	81.5	0.5	80.8		0.2	12	2				5011273013005
 Saputo tradition Cubes feta	267	20	0	20	0		13.3	1633	-				0068966100257
 la Cuisine de Jean-Philippe Buche chocolat framboises	240	3.2	35.2	14.4	29.6	4	8	128	4	322 406 412 440			0890142001580
-Asda Custard Creams	496	5.1	68	22	29	1.2	13	146	4	160a 500 503	100		5054070313572
-La Cucina Italiana Splendido prosciutto	300	26.7	0	20			8.3	1867	3		30		0060383196912
+Asda Custard Creams	496	5.1	68	22	29	1.2	13	146	4	160a 500 503	100		5054070313572	tsp:100
+La Cucina Italiana Splendido prosciutto	300	26.7	0	20			8.3	1867	3		30		0060383196912	slice:10
 McCain Superfries Rosemary & Garlic Crinkle Cut	165	2.4	24.7	7.1	1.2	2.4	0.6	353	3		85		0055773003109
 PC Free From / Simplement Bon Chicken Strips Breaded Chicken Breast Cutlettes	250	14.5	18.4	13.2	1.3	1.3	2.6	342	4	100 160b	76		0060383206581
-One Degree Organic Foods Organic Sprouted Steel Cut Oats	400	17.8	66.7	6.7	0	11.1	1.1	0	1		45		0675625325076
+One Degree Organic Foods Organic Sprouted Steel Cut Oats	400	17.8	66.7	6.7	0	11.1	1.1	0	1		45		0675625325076	cup:180
 Yves Veggie Cuisine Mediterranean Harissa Veggie Sausages	210	24	11	8	3		0.5	740	-				0060822400402
 Canteen Foods Cumin Cookies	150	1.7	22	7	8	1	2	50	-		30		0833508001589
-Bowlfull Black Lentil Curry & Basmati Rice	154	4.6	24	4.6	0	0.6	0.6	243	-		350		0667888601035
+Bowlfull Black Lentil Curry & Basmati Rice	154	4.6	24	4.6	0	0.6	0.6	243	-		350		0667888601035	sachet:350
 Cuisine Adventures Soupe à l’oignon	67	3.9	6	3.2	1.4	2	2.1	337	-		285		0056409123826
 Lay's Lays cuite au four	460	6	80	12	8		2	160	-				0060410044001
 Quaker Foods Apples And Cinnamon Instant Oatmeal Cup	372	9.3	76.7	4.7	25.6	7	0.9	442	4		43		0055577013052
@@ -896,101 +896,101 @@ Sans nom Straight cut fried potatoes	118	2.4	23.5	2.4	0	2.4	0.4	176	4	150 150c 1
 Two Bite Cupcakes Chocolat	41	0.3	5.6	2	4.3		0.6		4	102 110 127 1520 175 330 435 471			0770981741079
 evive smoothie cubes VIVA Banana, Strawberry & Dragon Fruit	81	4.4	15.6	0.7	9.6	3	0.1	100	4	960	135		0628110947079
 Akita Sauce pour trompettes- Sauce à cuisson	133	0.7	33.3	0	26.7		0	200	-				0777915888053
-Anita’s Whole Grain Steel Cut Oats	375	12.5	67.5	6.2	0	10	0	0	-		40		0623636700207
+Anita’s Whole Grain Steel Cut Oats	375	12.5	67.5	6.2	0	10	0	0	-		40		0623636700207	cup:160
 Aroy-D Yellow Curry Paste	134	3.8	18	4.2	9.3		0.7	5480	-				0016229906429
 Calbee Potato Chips (Curry Flavour)	543	5.3	51.4	36	2.2	3.6	14.6	451	-		25		4901330300081
 Catelli Spaghetti Curcuma	365	12.9	74.1	1.8	1.2		0.5	0	-				0064200130035
 Chapman's Chocolate Peanut Butter Cup Premium Ice Cream	144	1.1	19.7	6.9	13.3	0.5	4.8	51	-		188		0062942001910
-Charcuterie Fortin Jambon cuit a l ancienne	145	16.4	0	9.1	0	0	2.7	782	-		55		0628555001107
-Chocxo Dark Milk Chocolate Cookies & Creme Cups	571	7.1	42.9	42.9	28.6	7.1	28.6	71	-		14		0068116107174
+Charcuterie Fortin Jambon cuit a l ancienne	145	16.4	0	9.1	0	0	2.7	782	-		55		0628555001107	slice:27.5
+Chocxo Dark Milk Chocolate Cookies & Creme Cups	571	7.1	42.9	42.9	28.6	7.1	28.6	71	-		14		0068116107174	cup:14
 Compliments Steak cut fried potatoes low sodium	118	2.4	23.5	2.4	0	2.4	0	60					0055742542288
-Crave Spicy Thai Chicken Penang Curry	410	21	66	6	8	1	1	0	-		312		0057000013080
+Crave Spicy Thai Chicken Penang Curry	410	21	66	6	8	1	1	0	-		312		0057000013080	package:312
 Crown Supreme Hearts Of Palm Cut	38	1.7	5	0	0	1.7	0	310	-		60		0843167072646
 Cubes de bouillon	12	0.3	0.8	0.8	0		0.4	908	-				0667888460113
 Cucina Sourdough Pizza Bases	327	9.4	52.5	8.2	2.9	2.7	1	307	-		55		4069365513347
-Curato Passata Strained Tomatoes	25	1.7	3.3	0	3.3	1.7	0	142	-		60	1	0772468046134
+Curato Passata Strained Tomatoes	25	1.7	3.3	0	3.3	1.7	0	142	-		60	1	0772468046134	cup:240
 Del Monte Red Grapefruit Cup	63	0.5	14.7	0	12.6	0	0	21	-		190	1	0060000890988
-Double Dutch Syrup Waffles Custom	471	5.9	64.7	20.6	23.5		5.9	132	-		34		0069031001011
+Double Dutch Syrup Waffles Custom	471	5.9	64.7	20.6	23.5		5.9	132	-		34		0069031001011	cookie:34
 Gattuso Cup of Noodles Chicken Flavour	364	14.5	70.9	1.8	1.8		0.7	1727	-				0063211176728
 Givat Small Curd Cottage Cheese	106	9.7	3.5	5.3	3.5		3.1	451	-		113		0014353000051
 Good Protein All-in-One Shake Vanilla Cupcake	386	47.7	29.5	11.4		15.9	5.7			1100 1101	44		0628678203983
-Grand River Foods Chicken Strips, Breaded Seasoned Chicken Cutlettes	220	12.2	12.2	12.2	0	0	3.7	280	-		41		0059072053766
-Great Value Seasoned lattice cut fries	141	2.4	24.7	4.1	0	2.4	0.5	188	-		85		0628915830743
-Irrésistible Cultivated Blueberries	50	0.4	12.5	0.6	8.8	2.5		0	-		80		0059749977708
+Grand River Foods Chicken Strips, Breaded Seasoned Chicken Cutlettes	220	12.2	12.2	12.2	0	0	3.7	280	-		41		0059072053766	strip:41
+Great Value Seasoned lattice cut fries	141	2.4	24.7	4.1	0	2.4	0.5	188	-		85		0628915830743	piece:14.2
+Irrésistible Cultivated Blueberries	50	0.4	12.5	0.6	8.8	2.5		0	-		80		0059749977708	cup:119.9
 Lactantia Beurre de culture non salé	700	0	0	80	0		50	0	2				0066096123016
 Longo's Curato Organic Artisan Pappardelle	300	10	61	1.5	2	3	0		-		100		0772468027294
 Mrs. Cubbison's Croûtons pour salade césar	429	14.3	71.4	14.3	0	0	0	1143	-				0074714086162
 No Name Cut Wax Beans	16	0.8	4	0	0	2.4	0	76	-		125	1	0060383042554
-Reese's Miniature Cups With Pretzels imp	500	8.8	61.8	26.5	52.9	2.9	11.8	294	4	319 322 330 466	34		0034000249916
+Reese's Miniature Cups With Pretzels imp	500	8.8	61.8	26.5	52.9	2.9	11.8	294	4	319 322 330 466	34		0034000249916	piece:8.5
 Selection Cucumber Dressing / Vinaigrette Concombre	300	0.3	6.7	30	3.3	0	1.7	800	-		30	1	0059749999359
-Shirakiku Custard Creams	300	2.2	37.8	14.4	18.9	3.3	2.2	128	-		90		0074410773212
+Shirakiku Custard Creams	300	2.2	37.8	14.4	18.9	3.3	2.2	128	-		90		0074410773212	piece:90
 Shirakiku Riz gluant cuit	152	2.9	34.8	0.2	0	0.5	0.1		-				0073505352592
 Sweet Shoppe Cuillères en chocolat	667	0	55.6	38.9	55.6		27.8	0	-				0667888105793
 Tetley Black Currant Tea	0	0.1	0	0	0	0	0	0	-				0057174024332
-Thai Kitchen Yellow Curry Paste	206	5.9	17.6	11.8			1.8	2529	-		17		0737628012008
-XP labs New Zealand Whey Peanut Butter Cup IsoXP	375	78.1	3.1	3.1	3.1		1.6		-		32		0628823200225
+Thai Kitchen Yellow Curry Paste	206	5.9	17.6	11.8			1.8	2529	-		17		0737628012008	tbsp:17
+XP labs New Zealand Whey Peanut Butter Cup IsoXP	375	78.1	3.1	3.1	3.1		1.6		-		32		0628823200225	scoop:32
 Aylmer Accents Original Green Pepper, Celery & Onion Petite Cut Stewed	32	0.8	7.2	0	5.6	0.8		152		330	125		0058807659006
-Compliments Baby-Cut Carrots	35	1.2	8.2	0	4.7	2.4	0	76	-		85		0068820100010
-Dao Xiang Cun Su Style Spiced Salt Pastry	393	6.6	49.2	19.7	19.7	4.9	6.6	107	-		61		6935820234493
+Compliments Baby-Cut Carrots	35	1.2	8.2	0	4.7	2.4	0	76	-		85		0068820100010	baby carrot:6.1
+Dao Xiang Cun Su Style Spiced Salt Pastry	393	6.6	49.2	19.7	19.7	4.9	6.6	107	-		61		6935820234493	unit:61
 Hot Preserved Bean Curd	15	1	1	1	0	0	0	220					6922286888018
 McCain Crinkle cut french fried potatoes	153	2.4	25.9	4.1	0		0.4	106	4				0055773000849
-Tim Hortons Original K-Cups	0	0	0	0				2	-		237	1	0063209083885
+Tim Hortons Original K-Cups	0	0	0	0				2	-		237	1	0063209083885	cup prepared:237
 Traditional Medicinals Cup of Calm Tea, Organic Tea	0	0.1	0.2	0	0		0	0	-				0032917101631
-Bob's Red Mill Organic Quick Cooking Steel Cut Oats	389	11.1	69.4	6.9	0	11.1	1.4	0	-		36		0039978009623
+Bob's Red Mill Organic Quick Cooking Steel Cut Oats	389	11.1	69.4	6.9	0	11.1	1.4	0	-		36		0039978009623	cup:144
 Fever-tree Sparkling Cucumber Tonic Water	20	0	5	0	5		0	0	4	330			0812136030178
 Kettle Brand Potato Chips Krinkle Cut Sea Salt	525	7.5	55	32.5	0		2.5	400	-				0084114115935
 M'lord Hearts of Palm Fine Cut	42	2.8	5.6	0.6	1.4		0	338	-				0055789011808
 Nature's Path Organic Steel Cut Oats	375	12.5	67.5	6.2	0		0	0	-				0729906410033
 Sol Cuisine Meatless Crispy Chik'n Bites with BBQ Sauce	225	16.2	20	10	1.2		1.2	412	-				0628025016419
-Yves Veggie Cuisine Veggie Chick'n Nuggets	240	16	17	13	1	4	1	710	-		100		0060822010007
-Selection Ice Cream Cups	400	6	80	0	0	0	0	100	-		5		0059749997331
+Yves Veggie Cuisine Veggie Chick'n Nuggets	240	16	17	13	1	4	1	710	-		100		0060822010007	nugget:20
+Selection Ice Cream Cups	400	6	80	0	0	0	0	100	-		5		0059749997331	cup:5
 Barres tendres cuites au four	407	3.7	63	16.7	29.6	6.2	1.9	222					0816695000559
 Flocon d’avoine à cuisson	390	12	69	7	1	10	1.5	0	-				0772065340376
 2 Cuisses De Poulet De Grain Confites	160	18	0	10	0		2.5	340	-				0679205001022
-Authentic Asia Green Thai Curry	143	5.4	19.1	4.9	1.7	0.9	4	234	-		350		0628451143185
+Authentic Asia Green Thai Curry	143	5.4	19.1	4.9	1.7	0.9	4	234	-		350		0628451143185	box:350
 Baby cut carrots	41	1.2	9.4	0	4.7		0	71	-				0605806125317
 Barres tendres cuites au four aux pépites de chocolat	444	7.4	59.3	22.2	22.2		3.7	222	-				0816695000566
 Breaded chicken mini cutlettes	222	14.4	12.2	13.3	0	1.1	2.2	456	-				0629093303593
-Bresaola Italian Dry-Cured Beef	167	30	0	5	0	0	1.7	0	-		30		0808912020747
+Bresaola Italian Dry-Cured Beef	167	30	0	5	0	0	1.7	0	-		30		0808912020747	tranche:10
 Campbell's Thai Chicken Curry	52	1.6	5.6	2.4	1.6	0.4	0.8	260	-		250	1	0063211281729
 Canadian Sea Cucumber	333	66.7	6.7	3.3	0		0	2800	-				0040232731716
 Catelli Rotini Turmeric curcuma	365	12.9	74.1	1.8	1.2		0.5	0	-				0064200130059
-Cavendish Farms Crispy Skin-On Straight Cut Fries	165	2.4	25.9	5.9	0	2.4	0.6	306	-		85		0056210041340
+Cavendish Farms Crispy Skin-On Straight Cut Fries	165	2.4	25.9	5.9	0	2.4	0.6	306	-		85		0056210041340	piece:3.9
 Cavendish Farms Flavour Crisp Spicy Cracked Pepper Straight Cut Fries	188	2.4	24.7	9.4	0	2.4	0.6	459	-		85		0056210254306
 Compliments Crinkle Cut	118	2.4	22.4	2.9	0	2.4	0.4	271	-		85		0055742579482
 Compliments Cupcakes Carrottes	380	5	51	18	27		3	350	-		100		0068820134503
 Compliments Pepites de poulet pannés entierement cuites	245	9.4	22.6	13.2	0		1.9	396	-				0055742551709
-Cool Plus Cultured Dairy Beverage	65	0.8	14.5	0	14.5	0	0	16	-		62	1	0748729220049
+Cool Plus Cultured Dairy Beverage	65	0.8	14.5	0	14.5	0	0	16	-		62	1	0748729220049	houteille:62
 Couscous au curcuma sans gluten	129	2.7	28	3.8	0	0.4	0	0	-				0847025034029
-Covered Bridge Cheddar Cheese Crinkle Cut Chips	500	8	58	26	2	4	3	1100	-		50		0673879001418
+Covered Bridge Cheddar Cheese Crinkle Cut Chips	500	8	58	26	2	4	3	1100	-		50		0673879001418	chip:1.8
 Cracker Barrel Macaroni et fromage cuit au four	318	12.9	44.7	10.6	4.7		5.3	894	-				0068100901351
-CuisChef Regular Thin Pizza Slices	267	6.7	50	4.2	1.7	1.7	0.5	467	-		60		0775225500047
-Cuisine Soleil Buckwheat Flour	333	13.3	71.1	3.3	2.2	8.9	0.7	11	-		45		0851424000011
-Cultures De Chez Nous Poireaux Leek	57	1.1	13.6	0	3.4	2.3	0	23	-		88		0661999002507
+CuisChef Regular Thin Pizza Slices	267	6.7	50	4.2	1.7	1.7	0.5	467	-		60		0775225500047	crust:60
+Cuisine Soleil Buckwheat Flour	333	13.3	71.1	3.3	2.2	8.9	0.7	11	-		45		0851424000011	cup:180
+Cultures De Chez Nous Poireaux Leek	57	1.1	13.6	0	3.4	2.3	0	23	-		88		0661999002507	cup:117.3
 Curry powder	250	10	30	10	0	20	0	350	-				8901588100057
 Devon Custard	100	3.1	16.2	2.3	11.5	0	1.2	46	-				0060383010751
-East Coast lifestyle Thick Cut Salt Child	540	6	60	30	0	6	2	400	-		50		0673879001432
-Eat Love Organic Luxurious Peanut Butter Choco Cup	558	11.5	46.2	38.5	30.8	5.8	17.3	144	-		52		0627987948585
+East Coast lifestyle Thick Cut Salt Child	540	6	60	30	0	6	2	400	-		50		0673879001432	chip:1.8
+Eat Love Organic Luxurious Peanut Butter Choco Cup	558	11.5	46.2	38.5	30.8	5.8	17.3	144	-		52		0627987948585	unit:52
 Eminces de jambon cuit orignal	91	14.5	0	2.7	0		0.9	855	-				0065305521018
 Gardein Lightly Breaded Plant-Based Turk'y Cutlets (Canada)	180	13.3	12.7	8.7	0.7	0.7	0.7	380	-		150		0842234001145
-Gobio Champignons - Cubes de bouillon biologique	364	0	36.4	18.2			9.1	14727	-		6		0687789051135
+Gobio Champignons - Cubes de bouillon biologique	364	0	36.4	18.2			9.1	14727	-		6		0687789051135	cube:11
 Goodly Coconut Chicken Curry Soup	170	5	21	7	8	3	5	930	-		250	1	0186521000122
-Great Value Cultivated Blueberries	50	0.4	12.5	0.6	8.8	3.8	0	0	-		80		0628915012590
-Great Value Extra Thick Cut Bacon	333	11.9	2.4	31	0	0	10.7	690	-		42		0628915361865
+Great Value Cultivated Blueberries	50	0.4	12.5	0.6	8.8	3.8	0	0	-		80		0628915012590	cup:160
+Great Value Extra Thick Cut Bacon	333	11.9	2.4	31	0	0	10.7	690	-		42		0628915361865	tranche:42
 Great Value Mangue et cari sauce à cuisson	138	1.5	13.1	9.2	7.7	0.8	3.8	654	-				0628915829433
 Jambon blanc cuit	100	13.3	3.3	3.3	0		1	1100	-				0055652777282
 Japanese Curry Mix	500	5	50	30	15	5	17.5	3250	-				0074880057409
 Kfi Coconut Curry Sauce	112	1.6	9.6	8.8	4.8	1.6	5.6		-		125	1	0814668000407
-Kirkland Thick Cut Bacon	380	16	0	34	0	0	12	720	-		50		0196633819970
+Kirkland Thick Cut Bacon	380	16	0	34	0	0	12	720	-		50		0196633819970	tranche:50
 Knorr Beef boullion cubes	300	10	20	20			20	14000	-		5		0068400804918
 Knorr Curry rouge thaïlandais	348	8.7	68.1	3.6	7.2		2.2	1493	-				0055220000194
 Knorr Pork boulillon cubes	333	16.7	0	25	0	0	16.7	10000	-				0062646070229
-Life Smart Cut Wax Beans	12	0.8	2.4	0	0.8	1.6	0	0	-		125	1	0059749997492
-Lilo Milk Chocolate & Peanut Butter Cups	562	12.5	43.8	37.5	43.8	2.8	18.8	156	-		36		0628250394634
-Mann's Single cut better romaine	18	1.2	3.5	0	1.2	2.4		6	-		85		0716519089961
+Life Smart Cut Wax Beans	12	0.8	2.4	0	0.8	1.6	0	0	-		125	1	0059749997492	cup:250
+Lilo Milk Chocolate & Peanut Butter Cups	562	12.5	43.8	37.5	43.8	2.8	18.8	156	-		36		0628250394634	piece:12
+Mann's Single cut better romaine	18	1.2	3.5	0	1.2	2.4		6	-		85		0716519089961	leave:14.2
 Mini cupcakes	380	4	56	18	38	2	7	240	-				0882875047119
 Mrs. Cubbison's Wonton Strips	571	14.3	57.1	28.6	0	0	4.3	500	-				0074714087107
-Naak Boost Drink Mix Salted Cucumber	369	0	92	0	63	0	0	720	-		65		0628173250949
+Naak Boost Drink Mix Salted Cucumber	369	0	92	0	63	0	0	720	-		65		0628173250949	scoop:43.3
 Naked Sigapore style curry	111	4.2	21.4	0.6	1.3	1.6	0.2	360	-				5050665045330
 No Name Cut Green Beans	15	1	4	0	0	0	0	340	-				0060383042547
 No Name Mini cups	333	6.7	88.9	0	0		0	111	-				0060383202606

@@ -1,25 +1,25 @@
 St Dalfour Strawberry Fruit Spread	202	0	50	0	48	1.1	0	20	4	440	20		0084380957444
 Natures Garden Probiotic Strawberry Yoggies Yoggies	400	0	75	12.5	55	15	10	50	4	1400 270	20		0846548085273
 Milka Chocolate de leite dos Alpes Strawberry	560	4	55	34.5	55	1	19.5	100	4	322 330	20		7622200007332
-Oikos Pro Strawberry-Banana	57	8	4.3	0.8	3.7	0	0.5	50	4	950 955	300	1	0056800510522
-Chobani Greek Yogurt Strawberry Blended	76	7.6	11.2	0	10	0.6	0	62	4	410 412 440	170		0894700010267
-Milbona High Protein Drink Strawberry Flavour	65	10.6	5.3	0.2	5.3	0	0.1	51	4	162	330	1	4056489723233
-Roshen Lovita Jelly Cookies Strawberry Flavour	400	3.4	69.1	11.8	39.6		5.7	153	4	330 428 903	15		4823077634277
-Bonne Maman Strawberry Jam	333	0.7	86.7	0	86.7	2.9	0	0	3		15	1	0088702024999
+Oikos Pro Strawberry-Banana	57	8	4.3	0.8	3.7	0	0.5	50	4	950 955	300	1	0056800510522	bottle:300
+Chobani Greek Yogurt Strawberry Blended	76	7.6	11.2	0	10	0.6	0	62	4	410 412 440	170		0894700010267	cup:226.7
+Milbona High Protein Drink Strawberry Flavour	65	10.6	5.3	0.2	5.3	0	0.1	51	4	162	330	1	4056489723233	bottle:330
+Roshen Lovita Jelly Cookies Strawberry Flavour	400	3.4	69.1	11.8	39.6		5.7	153	4	330 428 903	15		4823077634277	cookie:15
+Bonne Maman Strawberry Jam	333	0.7	86.7	0	86.7	2.9	0	0	3		15	1	0088702024999	tbsp:15
 Drizzilicious Strawberry Chocolate	429	1.8	71.4	16.1	32.1	0	8.9	107	4	330	28		0853762002900
-Chobani Greek Yogurt Strawberry	73	7.3	10	0	9.3	0.7	0	37	4	410 440	150		0894700010045
+Chobani Greek Yogurt Strawberry	73	7.3	10	0	9.3	0.7	0	37	4	410 440	150		0894700010045	container:150
 Kirkland Organic Strawberry Spread	267	0.7	60	0	60						15	1	0196633806239
 Milbona Strawberry Milk Product	71	10	6.7	0.3	5.5	0.1	0.2	87	4	955 968	100		4056489467953
 OIKOS TRIPLE ZERO Strawberry Flavored	60	10	4	0	3.3	0	0	37	4	960	150		0036632020192
-Kashi 🇺🇸Solana Beach California Strawberry 7-Grain Soft-Baked Cereal Bars	371	2.9	71.4	8.6	28.6	8.6	0.9	243	4	322 415 422 450 500	35		0018627112877
-Bonne Maman Strawberry Preserves	241	0.4	59	0.1	59	1.2	0	0	4	440	20		0088702015607
-Aldi Strawberry Conserve	233	0.5	56	0.2	55.4	1.9	0	3	4	440	15		4061461340384
+Kashi 🇺🇸Solana Beach California Strawberry 7-Grain Soft-Baked Cereal Bars	371	2.9	71.4	8.6	28.6	8.6	0.9	243	4	322 415 422 450 500	35		0018627112877	bar:35
+Bonne Maman Strawberry Preserves	241	0.4	59	0.1	59	1.2	0	0	4	440	20		0088702015607	tbsp:20
+Aldi Strawberry Conserve	233	0.5	56	0.2	55.4	1.9	0	3	4	440	15		4061461340384	tbsp:15
 Smucker's Strawberry Jam	333	0.7	86.7	0	66.7	0	0	0	4	330 440 471	15	1	0051500025925
-Siggi's Simple Ingredient Skyr Strawberry	96	9.6	10.4	1.7	7.8	0	1.3	30	4	440	115		0068200325057
-Naked Strawberry Banana Machine	56	0.4	14	0	11.1	1.3	0	7	4		450	1	0082592194152
+Siggi's Simple Ingredient Skyr Strawberry	96	9.6	10.4	1.7	7.8	0	1.3	30	4	440	115		0068200325057	cup:230
+Naked Strawberry Banana Machine	56	0.4	14	0	11.1	1.3	0	7	4		450	1	0082592194152	bottle:450
 GoGo SqueeZ Organic Variety Pack (Apple Apple/Apple Strawberry/Apple Banana/Apple	67	0.3	17.8	0.4	14.4	3.3	0	0	1				0848860046246
 Activia Strawberry	78	4	12	2.9	10.3	0	1.4	43	4	428			0056800098273
-Smucker's Natural Strawberry Fruit Spread	211	0	52.6	0	52.6		0	0	4	330 440	19		0051500141304
+Smucker's Natural Strawberry Fruit Spread	211	0	52.6	0	52.6		0	0	4	330 440	19		0051500141304	tbsp:19
 Solero Strawberry Twist	140	1.6	25	3.1	17.6	2.9	2.8	35	-		68		8721274813623
 Smuckers Uncrustables Peanut Butter & Strawberry Jam Sandwich	362	10.3	48.3	15.5	17.2	3.4	3.4	379	4	202 300 330 440 471 930	58		0051500825631
 Nyrri Strawberry Milk Shake	46	9.2	0.6	0.8	0.3	0	0.5	55	4	340 440 950 955	325	1	0811130034359
@@ -27,52 +27,52 @@ Noka Organic Superfood Smoothies Strawberry Pineapple	100	4.2	20	1.2	10.8	4.2	0	
 Noka Superfood Smoothie Strawberry Pineapple + Prebiotic Fiber	100	4.2	20	1.2	10.8	4.2	0	0	4				0851554006068
 Kellogg's Nutri Grain Strawberry	351	5.4	70.3	8.1	35.1	5.4	1.4	284	4	322 330 331 341 401 407 412 421 422 460 501	37		0064100284029
 GoGo Squeez Apple Strawberry	50	0.3	12.2	0	8.9	1.1	0	0	1				0890000001219
-Member's Mark Organic Fruit Twist Strawberry Mango	333	0	83.3	0	66.7	5.6	0	28	4	440	18		0193968375027
+Member's Mark Organic Fruit Twist Strawberry Mango	333	0	83.3	0	66.7	5.6	0	28	4	440	18		0193968375027	twist:18
 Premier Protein Strawberry and Cream Protein Shake	49	9.2	0.9	0.9	0.3	0.3	0.2	71	4	340 343 452 466 950 955	325	1	0643843806172
-Oikos Pro Strawberry Banana Flavored With Other Natural Flavors	58	11.1	2.4	0.7	1.9	0	0.5	120	4	440	207	1	0036632042866
+Oikos Pro Strawberry Banana Flavored With Other Natural Flavors	58	11.1	2.4	0.7	1.9	0	0.5	120	4	440	207	1	0036632042866	bottle:207
 Sparkling Ice Kiwi Strawberry Flavored Sparkling Water	1	0	0	0	0			0	4	102 133 212 330 421 445 955	240	1	0016571910327
 Bear Variety Pack Strawberry, Raspberry	300	0	65	0	40	10	0	0	3		20		0817946020555
-Shamrock Farms Rockin' Protein Builder Protein Shake Strawberry	54	8.5	3.1	1	2.3	0.8	0.6	82	4	129 340 407 452 955	354	1	0028300004337
+Shamrock Farms Rockin' Protein Builder Protein Shake Strawberry	54	8.5	3.1	1	2.3	0.8	0.6	82	4	129 340 407 452 955	354	1	0028300004337	bottle:354
 Pilos Creamy Yogurt Strawberry	99	3	15	4	13		2.6	60	4		100		4056489110132
 Bonne Maman Strawberry fruit Spread	200	0.7	46.7	0	46.7	6.6	0	0	4	440	15	1	0088702108019
 Bonne Maman Strawberry Conserve	241	0.4	59	0.1	59	1.2	0	0	4	440	100		3045320094008
-Chobani Strawberry Banana Greek Yogurt Drink	72	4.8	8.2	1.7	7.2	0.5	1.2	0	4	160a 410 440	207	1	0818290011794
-Bear Fruit Rolls Apple-Pear Strawberry	300	0	65	0	45	10	0	0	3		20		0817946020036
-Smash Foods Strawberry Superfood Fruit Spread	156	0	31.2	0	0	6.2	0	0	4	440	16		0860001517507
+Chobani Strawberry Banana Greek Yogurt Drink	72	4.8	8.2	1.7	7.2	0.5	1.2	0	4	160a 410 440	207	1	0818290011794	bottle:207
+Bear Fruit Rolls Apple-Pear Strawberry	300	0	65	0	45	10	0	0	3		20		0817946020036	pack:20
+Smash Foods Strawberry Superfood Fruit Spread	156	0	31.2	0	0	6.2	0	0	4	440	16		0860001517507	thsp:16
 Bear Yoyos Strawberry Multipack 5 x	280	1.9	63	0	42	10	0	0	3		20		5060139430364
 Soreen Strawberry lunchbox loaves	420	7.3	63.6	15.3	5.8	1.4	0.2	64	4	282 296 422 440	30		5088722225647
 The Foodie Market Freeze Dried Strawberry Slices	346	8.1	54.3	3.9	53.3	16	0.3	16	3		28		4061459993844
-Shamrock Farms Rockin' Protein Max Strawberry	53	8.6	3.3	1	2.2	0.9	0.5	82	4	340 407 955	582	1	0028300885998
+Shamrock Farms Rockin' Protein Max Strawberry	53	8.6	3.3	1	2.2	0.9	0.5	82	4	340 407 955	582	1	0028300885998	bottle:582
 Catalina Crunch Protein Cereal:Strawberry Strudel	220	16	23	8	2.8	9	2.8	0	4	341 412 500	36		0850069201241
 Stonyfield Organic Organic 12 strawberry lowfat yogurt probiotic smoothie	94	5.1	14.5	1.7	12.8		0.9	73	-		100		0052159704285
-Arla Strawberry Protein Yogurt with Sweetener	72	10	6.6	0.2	6.3		0.1	47	4	440 960a	200		6413300018042
+Arla Strawberry Protein Yogurt with Sweetener	72	10	6.6	0.2	6.3		0.1	47	4	440 960a	200		6413300018042	pot:200
 Smashing Strawberry Urban Fruit Snack Pack Strawberry	293	2	67.3	0.2	58.1	6.1	0	0	3				5060139431842
 Go Pure Fruit & Oat Bars Strawberry	357	3.6	71.4	7.1	35.7	7.1	0.7	73	4	162 322 422	28		0064042498089
-Sweet Shoppe Sour Straws Strawberry Flavour	425	2.5	90	5	60	0	2.5	125	4	129 171 296 330 331 422 428 471	40		0667888090648
-Yoplait Strawberry Yogurt	39	3.5	6.1	0	4.3	0	0	57	4	129 202 406 410 428 440 955	115		0056920124845
+Sweet Shoppe Sour Straws Strawberry Flavour	425	2.5	90	5	60	0	2.5	125	4	129 171 296 330 331 422 428 471	40		0667888090648	piece:10
+Yoplait Strawberry Yogurt	39	3.5	6.1	0	4.3	0	0	57	4	129 202 406 410 428 440 955	115		0056920124845	cup:230
 iÖGO Nano Strawberry	50	2	9	1	9	0	0.4	0	4			1	0629025350046
-Mott's Fruitsations strawberry	90	0.2	23	0	21	0.9	0	0	4		113		0065912005031
-Alani Protein Shake Strawberry Shortcake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	4	340 452 460 466 501 950 955	355	1	0810030519782
+Mott's Fruitsations strawberry	90	0.2	23	0	21	0.9	0	0	4		113		0065912005031	container:113
+Alani Protein Shake Strawberry Shortcake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	4	340 452 460 466 501 950 955	355	1	0810030519782	bottle:355
 Jordans Country Crisp Strawberry	436	9.2	67	13	20	5.8	1.9	12	4		100		5010477367570
 Activia Strawberry Kefir	72	3.1	7.9	3.1	7.9	0.2	2	46	4		280		5060360507897
-Kirkland Signature Sparkling Flavored Water Kiwi Strawberry	1	0	0	0	0	0	0	0	4	212 330 385 414 955	503	1	0196633850621
-Nature's Bakery Strawberry Oatmeal Crumble Bar	350	5	67.5	7.5	32.5	7.5	0	212	4	296 330 331 422 440 500	40		0047495800135
-Rxbar Strawberry Peanut Butter Protein Energy Bites	400	16	50	20	32	10	4	180	4		50		0193908008527
-GoGo squeeZ Organic Apple Strawberry	78	0	15.6	0	12.2	2.2	0	0	1		90		0848860049858
-Creative Snacks Pretzels Strawberry & Yogurt	467	3.3	73.3	16.7	43.3	3.3	15	317	4	322 330	30		0816512012512
+Kirkland Signature Sparkling Flavored Water Kiwi Strawberry	1	0	0	0	0	0	0	0	4	212 330 385 414 955	503	1	0196633850621	bottle:503
+Nature's Bakery Strawberry Oatmeal Crumble Bar	350	5	67.5	7.5	32.5	7.5	0	212	4	296 330 331 422 440 500	40		0047495800135	bar:40
+Rxbar Strawberry Peanut Butter Protein Energy Bites	400	16	50	20	32	10	4	180	4		50		0193908008527	bite:25
+GoGo squeeZ Organic Apple Strawberry	78	0	15.6	0	12.2	2.2	0	0	1		90		0848860049858	pouch:90
+Creative Snacks Pretzels Strawberry & Yogurt	467	3.3	73.3	16.7	43.3	3.3	15	317	4	322 330	30		0816512012512	pretzel:5
 Healthy Habits Strawberry jam	245	0.7	59.5	0.1	57.3	1.5	0	0	1		100		5202535177058
 Arla Protein Strawberry Yogurt	71	10	5.7	0.6	5.3		0.4	51	4	960a	200		8718166007628
-Hershey's Syrup Delicious Strawberry Flavor	263	0	63.2	0	57.9		0	0	4	129 211 330 415	19		03431801
+Hershey's Syrup Delicious Strawberry Flavor	263	0	63.2	0	57.9		0	0	4	129 211 330 415	19		03431801	tbsp:19
 Morinaga Hi-Chew Strawberry	415	1.3	81.7	9.1	61.5	0		4	4	296 330 428 473 491 570	5		0873983000028
-Chupa Chups Strawberry & Cream	170	1	42	0	41	0	0	35	4	290 330 338	345	1	8801069402451
+Chupa Chups Strawberry & Cream	170	1	42	0	41	0	0	35	4	290 330 338	345	1	8801069402451	can:345
 :ratio ratio Yogurt - Strawberry	113	16.6	6	2.3	2		1	67	4	407 955	150		0070470164854
-Chobani Zero Sugar Strawberry Cheesecake	40	8	0.7	0	0	0	0	47	4	412 960	150		0818290018687
-Charlotte's CrustOffs Sandwiches Peanut Butter & Strawberry Jam	375	13.8	40	18.8	12.5	2.5	3.8	362	4	300 330 331 440	80		0628834181988
-Comercializadora Eloro Strawberry and banana nectar	72	0	17.4	0	16.6	0.9	0	24	4	330 466 955	335	1	0076406023103
-Frosted Strawberry Pop-Tarts	385	4.2	74	8.3	32.3	1	2.6	323	4	110 129 133 150a 322 330 341 415 428 450 500	96		0038000222719
+Chobani Zero Sugar Strawberry Cheesecake	40	8	0.7	0	0	0	0	47	4	412 960	150		0818290018687	container:150
+Charlotte's CrustOffs Sandwiches Peanut Butter & Strawberry Jam	375	13.8	40	18.8	12.5	2.5	3.8	362	4	300 330 331 440	80		0628834181988	sandwich:80
+Comercializadora Eloro Strawberry and banana nectar	72	0	17.4	0	16.6	0.9	0	24	4	330 466 955	335	1	0076406023103	can:335
+Frosted Strawberry Pop-Tarts	385	4.2	74	8.3	32.3	1	2.6	323	4	110 129 133 150a 322 330 341 415 428 450 500	96		0038000222719	pastry:48
 General Mills Strawberry Cheerios Protein	405	21.6	64.9	6.8	32.4	5.4	0	568	4	306 340	37		0016000226357
 Häagen-Dazs Strawberry Ice Cream	226	3.8	21.8	14.3	21.1	0.8	8.3	45	3		133		0074570024001
-Oikos Fusion Strawberry Flavored Cultured Dairy Drink	63	11.1	4.3	0.7	1.9	2.4	0.2	51	4	331 440	207		0036632041012
+Oikos Fusion Strawberry Flavored Cultured Dairy Drink	63	11.1	4.3	0.7	1.9	2.4	0.2	51	4	331 440	207		0036632041012	bottle:207
 Oikos Triple Zero Strawberry	60	10	4.7	0	3.3	0	0	37	4	296 331 960	150		0036632008367
 Sparkling Ice Strawberry Watermelon Flavored Sparkling Water	2	0	0	0					4	212 296 330 385 445 955	237		0016571950859
 Snapple Kiwi Strawberry Flavored Juice Drink	75	0	18.3	0	18.3			4	4	330 414 445	240	1	0076183003107
@@ -82,7 +82,7 @@ Crofter’s Organic / Biologique Strawberry Premium Fruit Spread	30	0.1	8	0	7		0
 President's Choice Strawberry spread	200	0.7	53.3	0	46.7	6.7		33		330	15	1	0061483058353
 General Mills Strawberry Banana Cheerios	385	7.7	79.5	6.4	30.8	7.7	1.3	385	4	330 339	39		0065633188518
 Jell-O Strawberry Jelly Powder	381	9.5	90.5	0	90.5	0	0	357	4	297 355 428	21		0066188013201
-Poppi Soda Citron fraise / Strawberry Lemon Soda	8	0	2.5	0	1.4	0.8	0	0	4	960	355	1	0810063710668
+Poppi Soda Citron fraise / Strawberry Lemon Soda	8	0	2.5	0	1.4	0.8	0	0	4	960	355	1	0810063710668	can:355
 Liberté Strawberry	130	2.9	12.6	7.4	12	0	4.6	40	4		175		0065684155286
 Trubar Strawberry Shorty Got Cake	380	24	48	16	14	20	8	240	4	322	50		0850065948591
 Prime strawberry watermelon	20	0	5	0					4	330 340 641 950 955			0810116120376
@@ -91,82 +91,82 @@ Western Family Strawberry Jubilee Ice Cream	122	1.6	15.4	5.9	13.8	0	3.7	37	-		18
 Leclerc🇨🇦 Go Pure Banana Strawberry Fruit & Oat Bars	357	3.6	71.4	7.1	35.7		0.7	71	-				0064042498096
 Tradition Rasberry And Strawberry Lemonade 50 Calories	20	0	5.2	0	4.8	0	0	0	4	163 202 330 960	250	1	0775462264054
 Double Fruit Fraises Strawberry Tartinade de fruits Fruit Spread	20	0.1	5	0	5		0	0	-				0069848063042
-Activia Strawberry Yogurt Cups	80	4	12	2	9	0	1.5	45	-		100		0056800511758
+Activia Strawberry Yogurt Cups	80	4	12	2	9	0	1.5	45	-		100		0056800511758	contenant:100
 Kashi Strawberry Banana Smoothie Loops	384	7.6	82	3.8	29.6	13.2	0.6	526	-		50		0018627116356
-Made Good Organic Granola Bites strawberry	417	8.3	70.8	12.5	25	8.3	1.7	21	4	440	24		0687456223483
-Quaker Yogourt Strawberry Flavour Granola Bars	429	5.7	71.4	12.9	31.4	2.9	7.1	314	-		35		0055577107430
+Made Good Organic Granola Bites strawberry	417	8.3	70.8	12.5	25	8.3	1.7	21	4	440	24		0687456223483	pouch:24
+Quaker Yogourt Strawberry Flavour Granola Bars	429	5.7	71.4	12.9	31.4	2.9	7.1	314	-		35		0055577107430	bar:35
 Bobo's Strawberry Lemonade Oat Bites	378	5.4	67.6	10.8	27	5.4	6.8	122	-		37		0829262005864
-Oikos Pro Strawberry Banana Drinkable Greek Yogurt	57	8	4.3	0.8	3.7	0	0.5	50	-		300	1	0056800510645
+Oikos Pro Strawberry Banana Drinkable Greek Yogurt	57	8	4.3	0.8	3.7	0	0.5	50	-		300	1	0056800510645	botle:300
 Welch's Natural Strawberry fruit spread	194	0	57.9	0	57.9	0	0	0	4	440	19		0041800501274
-Chobani Flip Chocolate Covered Strawberry	141	7.8	16.4	4.7	15.6	0.8	3.1	43	3		128		0818290014801
+Chobani Flip Chocolate Covered Strawberry	141	7.8	16.4	4.7	15.6	0.8	3.1	43	3		128		0818290014801	container:128
 Conditess Strawberry sponge cake roll, strawberry	429	3.5	50.3	23.6	33.1	0.9	8.7	220	4	202 262 322 330 331 333 401 422 440 471 475 500	40		20207366
 Drizzlicious Chocolate strawberry	429	3.5	70.5	15.9	24.7	3.5	8.8	317	4	330	28		0850061874450
-Nature's Bakery Oatmeal Crumble Strawberry	375	5	72.5	7.5	32.5	7.5	0	262	4	296 330 331 422 440 500	40		0047495800326
-Newtons - Strawberry	345	2.3	72.4	5.2	41.4	9.3	1.2	291	4	211 322 330 440 500	43		0044000046507
-Smucker's Strawberry Fruit Spread	250	0	65	0	55	0	0	0	4	330 440	20		0051500057223
+Nature's Bakery Oatmeal Crumble Strawberry	375	5	72.5	7.5	32.5	7.5	0	262	4	296 330 331 422 440 500	40		0047495800326	package:40
+Newtons - Strawberry	345	2.3	72.4	5.2	41.4	9.3	1.2	291	4	211 322 330 440 500	43		0044000046507	cookie:21.5
+Smucker's Strawberry Fruit Spread	250	0	65	0	55	0	0	0	4	330 440	20		0051500057223	tbsp:20
 Strawberry Cheerios Protein	405	21.6	64.9	6.8	32.4	5.4	0	568	4	170 340	37		0016000226340
 The Collective Suckies Strawberry	76	3.9	9	2.8	7.9		1.9	32	4		100		5056138201807
 Berryhill Strawberry Preserves	250	0	65	0	65				4	330 440	20		4099100148688
 Grown Right Organic Strawberry Lemonade	51	0	13.1	0	13.1	0.1	0	13	4	330	237	1	0041152102730
-Rxbar Strawberry Bar	365	23.1	46.2	13.5	26.9	11.5	1.9	269	4		52		0193908005984
-ST Dalfour Strawberry Spread	200	0	50	0	50			0	-		20		0084380957000
-Strawberry Drink Mix	333	0	100	0	33.3		0	0	4	330 960	3		0810979007371
+Rxbar Strawberry Bar	365	23.1	46.2	13.5	26.9	11.5	1.9	269	4		52		0193908005984	bar:52
+ST Dalfour Strawberry Spread	200	0	50	0	50			0	-		20		0084380957000	tbsp:20
+Strawberry Drink Mix	333	0	100	0	33.3		0	0	4	330 960	3		0810979007371	packet:3
 Strawberry Chupa Chups Lollipop	386	0.6	93	1	81		0.6	72	4	100 140 296 330	12		49814521
-Lidl Strawberry Fruit Spread	154	0.7	34.4	0.6	34.1	2.2	0.1	4	4	440	18		4335619020979
+Lidl Strawberry Fruit Spread	154	0.7	34.4	0.6	34.1	2.2	0.1	4	4	440	18		4335619020979	tbsp:18
 Danone Activia Strawberry Yogurt	87	3.5	12.2	2.8	11.3	2	1.9	52	4	440	115		5060360506128
-Huel Strawberry Banana Black Edition	77	6.8	5.6	3.3	1	1.2	1.1	64	4	418 960a 960c	500	1	5060925292138
-Pop-Tarts PopTarts Frosted Strawberry	385	4.2	74	8.3	32.3	1	2.6	323	4	110 129 133 150a 322 330 341 415 428 450 500	96		0038000317316
-Yoplait Original Strawberry Banana	82	2.9	15.9	0.9	11.2		0.6	50	4	120 428 440	170		0070470003139
+Huel Strawberry Banana Black Edition	77	6.8	5.6	3.3	1	1.2	1.1	64	4	418 960a 960c	500	1	5060925292138	bottle:500
+Pop-Tarts PopTarts Frosted Strawberry	385	4.2	74	8.3	32.3	1	2.6	323	4	110 129 133 150a 322 330 341 415 428 450 500	96		0038000317316	pastry:48
+Yoplait Original Strawberry Banana	82	2.9	15.9	0.9	11.2		0.6	50	4	120 428 440	170		0070470003139	container:170.1
 Dairly SKYR Yoghurt Drink with Fruit Pieces Strawberry & K	80	6.5	10	1.5	10		1.1	32	4		350		5901939103624
-Oikos Pro Strawberry Flavored Greek Yogurt	87	13.3	4	2	2	0	1.7	30	4	202	150		0036632042576
-Bobo's PB&J Strawberry	383	6.7	65	13.3	28.3	3.3	6.7	117	4	330 415 422 440	60		0829262004751
-Nerds Candy Grape & Strawberry	400	0	93.3	0	93.3	0	0	0	4	129 132 133 296 903	15		0079200616007
+Oikos Pro Strawberry Flavored Greek Yogurt	87	13.3	4	2	2	0	1.7	30	4	202	150		0036632042576	container:150
+Bobo's PB&J Strawberry	383	6.7	65	13.3	28.3	3.3	6.7	117	4	330 415 422 440	60		0829262004751	bar:60
+Nerds Candy Grape & Strawberry	400	0	93.3	0	93.3	0	0	0	4	129 132 133 296 903	15		0079200616007	tbsp:15
 Trader Joe's Organic Reduced Sugar Strawberry Preserves	139	0	38.9	0	33.3	0	0	56	3	330	18		00952279
 Abbott Strawberry electrolyte solution ready-to-drink	21	0	5.4	0	3.7			304	4	129 133 330 950 955	355	1	0070074539843
-Member's Mark Freeze Dried Strawberry Slices	393	7.1	82.1	5.4	60.7	14.3					28		0193968326425
-Bauducco Wafer Strawberry	500	3.6	60.7	28.6	42.9	3.6	14.3	143	4	330 500	28		0875754008295
-Kellogg's Strawberry Pastry Crisps	400	4	80	8	28	4	4	320	4	129 150a 296 322 330 331 341 401 415 422 450 466 471 472e 500	25		0038000490668
-Kirkland Signature Organic Strawberry Spread	222	0	50	0	50			0	4	330 440	18		0096619873296
+Member's Mark Freeze Dried Strawberry Slices	393	7.1	82.1	5.4	60.7	14.3					28		0193968326425	z:28
+Bauducco Wafer Strawberry	500	3.6	60.7	28.6	42.9	3.6	14.3	143	4	330 500	28		0875754008295	cookie:7
+Kellogg's Strawberry Pastry Crisps	400	4	80	8	28	4	4	320	4	129 150a 296 322 330 331 341 401 415 422 450 466 471 472e 500	25		0038000490668	pouch:25
+Kirkland Signature Organic Strawberry Spread	222	0	50	0	50			0	4	330 440	18		0096619873296	tbsp:18
 Maribel Organic strawberry jam	158	0.7	35.1	0.3	35.1	3.7	0.1	12	4	440	100		4335619167155
-Poppi Strawberry lemon	8	0	1.6	0	1.3	0.9	0	0	3	960a	330	1	4062139027613
+Poppi Strawberry lemon	8	0	1.6	0	1.3	0.9	0	0	3	960a	330	1	4062139027613	can:330
 Clusters Yogurt Oats Strawberry	178	4.8	25	6	11.9	2.1	1.2	28	4				5391115000302
 Nature's Path Organic Frosted Berry Strawberry Flavored Toaster Pastries	404	3.8	69.2	8.7	36.5	1.9	3.8	240	4	160c 330 331 336 341 500	104		0058449410003
-Vitamin Water Kiwi Strawberry Vitamin A Nutrient Enhanced Water Beverage	22	0	5.4	0	5.4	0	0	0	4	330	591	1	0786162650054
+Vitamin Water Kiwi Strawberry Vitamin A Nutrient Enhanced Water Beverage	22	0	5.4	0	5.4	0	0	0	4	330	591	1	0786162650054	bottle:591
 Mott's Strawberry Daiquiri Mix	150	0	35.8	0	35.8	0	0	17	4	202 211 330 415	120	1	0065912009039
-MADE GOOD • Riverside Natural Foods Organic Strawberry Granola Bars	417	8.3	75	10.4	25	8.3	1.2	42	4	406 440	24		0687456213170
+MADE GOOD • Riverside Natural Foods Organic Strawberry Granola Bars	417	8.3	75	10.4	25	8.3	1.2	42	4	406 440	24		0687456213170	bar:24
 Maribel Strawberry Extra Jam	241	0.4	57.8	0.3	57.7	1.2	0.1	4	4	330 440	15		20000653
 Natura Organic Soy Strawberry	56	2.8	6.8	2	5.6	0.4	0.2	30	4	415	250	1	0063667301705
-Kellogg's Strawberry Milkshake Flavour Frosted Flakes	385	5.1	89.7	0	30.8	2.6	0	462	4	101 160a	39		0059724102200
+Kellogg's Strawberry Milkshake Flavour Frosted Flakes	385	5.1	89.7	0	30.8	2.6	0	462	4	101 160a	39		0059724102200	cup:39
 Quaker Chewy Granola Bar - Strawberry Yogourt	429	5.7	71.4	12.9	31.4		7.1	314	4	306 321 322 330 401 420 422 500			0055577107379
-Siggi's Skyr Strawberry Yogurt	90	9	10	2	8	0	1.5	30			100		0068200326566
+Siggi's Skyr Strawberry Yogurt	90	9	10	2	8	0	1.5	30			100		0068200326566	container:100
 Mott's Strawberry Kiwi Flavoured Apple Fruit Snack	45	0.2	11.7	0	9.9		0	0	-				0065912005291
 Maxim’s HK Strawberry Crunch Snowy	287	4	48.7	8.7	26		4	40	-		15		4892030048956
 Selection Strawberry Jam	333	0	86.7	0	66.7			0	-		15	1	0059749904315
 Oasis Strawberry And Banana	20	0	5.2	0	4.4			4	-		250		0067311338123
 Arla Protein Strawberry & Raspberry Flavour Shake	52	5.7	4.8	0.9	4.7		0.6	71	4	331 407 418	482		5711953081354
-Lifeway KEFIR cultured lowfat milk Strawberry	59	4.6	8.3	0.8	8.3	0	0.6	52	4	440	240	1	0017077103084
+Lifeway KEFIR cultured lowfat milk Strawberry	59	4.6	8.3	0.8	8.3	0	0.6	52	4	440	240	1	0017077103084	cup:240
 kellogg's Special K Strawberry Pastry Crisps	400	4	80	8	28	4	4	320	4	296 322 330 331 341 401 422 450 466 471 472e 500	25		0038000167782
 Bonne Maman Strawberry And Wild Strawberry 370G	241	0.4	59	0.1	59		0	0	4	440			3045320094015
 Friendly Farms Strawberry Greek Lowfat Yogurt	53	8	2.7	1.3	1.3	0	0.7	23	4	440 960	150		4099100323313
-JUNKLESS Chewy Granola Bars Strawberry	419	6.5	67.7	12.9	19.4	3.2	0	48	4	306 322	31		0851100003374
-Seven Sundays Rise & Shine Granola Strawberry Banana	567	16.7	16.7	50	13.3	13.3	16.7	0	3		30		0850053830099
+JUNKLESS Chewy Granola Bars Strawberry	419	6.5	67.7	12.9	19.4	3.2	0	48	4	306 322	31		0851100003374	bar:31
+Seven Sundays Rise & Shine Granola Strawberry Banana	567	16.7	16.7	50	13.3	13.3	16.7	0	3		30		0850053830099	cup:90
 Trader Joe's Greek Yogurt Strawberry Vanilla	133	3.3	12.7	7.3	10.7	0	4.7	40	4	330 410 440	150		00973472
-Legend Strawberry Flavored Protein Pastry	295	32.8	6.6	14.8	1.6	14.8	1.6	590	4	102 1200 129 322 330 401 414 415 422 460 500 955 968	61		0810035970557
+Legend Strawberry Flavored Protein Pastry	295	32.8	6.6	14.8	1.6	14.8	1.6	590	4	102 1200 129 322 330 401 414 415 422 460 500 955 968	61		0810035970557	pastry:61
 Monster Energy Ultra Strawberry Dreams	2	0	1.3	0	0	0	0	55	4	202 211 330 331 955 968	473	1	0070847891857
 PerformX Hydration Drink Strawberry Banana	4	0	0.6	0	0.3	0	0	0	4	160a 296 340 950 955	355	1	0810038690629
 Simply nature Strawberry preserves	225	0	60	0	60	0	0	0	4	330 440	20		4061461976330
-365 Whole Foods Market Organic Strawberry Fruit Spread	211	0	52.6	0	52.6	0	0	0	4	330 440	19		0099482161514
-Alani Nu Strawberry Sunrise	4	0	0.8	0	0	0	0	56	4	202 211 330 331 414 445 955	355	1	0810030519133
+365 Whole Foods Market Organic Strawberry Fruit Spread	211	0	52.6	0	52.6	0	0	0	4	330 440	19		0099482161514	tbsp:19
+Alani Nu Strawberry Sunrise	4	0	0.8	0	0	0	0	56	4	202 211 330 331 414 445 955	355	1	0810030519133	can:355
 Bai Shala COCONUT Strawberry	3	0	0.3	0	0.3	0	0	20	4	330 414 960		1	0813694027198
 Bare Strawberry banana Granola	400	10	75	10	23.3	11.7	1.7	42	4	306	60		0013971005684
-Dannon GREEK strawberry cheesecake	53	8	6	0	4.7	0	0	30	4	202 330 331 950 955	150		0036632028488
-Fairlife STRAWBERRY 2% REDUCED FAT ultra-filtered milk	60	5.6	5.1	1.9	2.4		1.1	63	4	407 950 955	414	1	0811620020404
+Dannon GREEK strawberry cheesecake	53	8	6	0	4.7	0	0	30	4	202 330 331 950 955	150		0036632028488	container:150
+Fairlife STRAWBERRY 2% REDUCED FAT ultra-filtered milk	60	5.6	5.1	1.9	2.4		1.1	63	4	407 950 955	414	1	0811620020404	bottle:414
 Gatorlyte Electrolyte Beverage Strawberry Kiwi	381	4.8	50.8	17.5	31.7	0	0	778	4	129 327 330 960	63		0052000047912
 Nature Valley Strawberry Wafer Bar	556	5.6	58.3	33.3	25	5.6	16.7	222	4	322 500	36		0016000220393
 Nature's Bakery Strawberry & Apple Oatmeal Crumble Bars	350	5	67.5	6.2	35	7.5	0	287	4	330 331 440 500	40		0047495815016
-Pampa Fruit Spread Strawberry	263	0	65	0	45		0	0	4	150c 211 330 440	20		0876941004052
+Pampa Fruit Spread Strawberry	263	0	65	0	45		0	0	4	150c 211 330 440	20		0876941004052	tbsp:20
 Powerade Zero Strawberry Smash	0	0	0	0	0	0	0	67	4	129 330 331 340 385 444 950 955	360	1	0049000554175
-Prime Strawberry Watermelon Hydration Drink	4	0	1	0	0.4			2	4	330 340 950 955	500	1	0850003560977
+Prime Strawberry Watermelon Hydration Drink	4	0	1	0	0.4			2	4	330 340 950 955	500	1	0850003560977	bottle:500
 Prime energy - strawberry watermelon flavoured	3	0	1.1	0	0	0	0	15	4	202 211 327 330 950 955	355	1	0850040427271
 Quest Protein Milkshake Strawberry	56	10.9	1	1	0.5	0	0.2	72	4	322 339 418 452 955	414	1	0888849016068
 That's it Fruitola Strawberry	367	22.9	68.6	2.1	37.1	8.6	0	193	2		70		0810090992365
@@ -175,20 +175,20 @@ SO Delicious Strawberry Banana Coconut Yogurt Alternative	87	0.3	16	2.7	11.3	1.3
 dmBio Fruit spread, strawberry 55% fruit	178	0.5	42	0.5	42	1.3	0.1	12	4	440			4070765069990
 Aldi Strawberry flavored sparkling water	3	0	0	0	0	0	0	0	4				4099100316988
 Bodyarmor Strawberry Banana	16	0	4.2	0	3.8	0		4	4	160e 300 340 414 445	500	1	0858176002829
-General Mills Strawberry Vanilla Chex	425	5	82.5	8.8	20	2.5	0	625	4	306 392	40		0016000225824
-Glico Pocky strawberry cream covered biscuit sticks	500	6.7	70	20	33.3	3.3	11.7	217	4	322 476 500 524	30		0073141152518
+General Mills Strawberry Vanilla Chex	425	5	82.5	8.8	20	2.5	0	625	4	306 392	40		0016000225824	cup:40
+Glico Pocky strawberry cream covered biscuit sticks	500	6.7	70	20	33.3	3.3	11.7	217	4	322 476 500 524	30		0073141152518	piece:1.8
 Little Bellies Strawberry Pick-Me Sticks	391	0	62.5	15.6	0		0	0	4	392 450			0810024400850
 Great Value Greek Strawberry	76	8.2	12.9	0	8.2	0	0	29	4	296 331	170		0078742158693
-Grüns Kids Superfoods Greens Gummies Strawberry Burst	267	0	80	0	46.7	26.7		9	4	330 331 440	15		0850064220636
+Grüns Kids Superfoods Greens Gummies Strawberry Burst	267	0	80	0	46.7	26.7		9	4	330 331 440	15		0850064220636	pack:15
 Icelandic Provisions Strawberry & Lingonberry Skyr	87	10	9.3	1.3	6.7	0	0.7	33	4	410 440	150		0854074006037
-Jfc Strawberry flavor ramune soft drink	45	0	11	0	9.5	0	0	10	4	330 331	200	1	0011152216805
-Kellogg's Special K Strawberry Protein Meal Bars	400	26.7	46.7	13.3	20	20	8.9	378	4	322 330 415 420 422	45		0038000791314
+Jfc Strawberry flavor ramune soft drink	45	0	11	0	9.5	0	0	10	4	330 331	200	1	0011152216805	bottle:200
+Kellogg's Special K Strawberry Protein Meal Bars	400	26.7	46.7	13.3	20	20	8.9	378	4	322 330 415 420 422	45		0038000791314	bar:45
 Too good blended strawberry yogurt	53	8.7	0.7	0.7	0		0	23	4	418	150		0036632039019
 Belvita Soft Bakes Strawberry Filled	368	4.8	62	10	18	9.2	0.9	248	4	1200 296 322 330 331 422 440 500 965			7622210695406
 BN - Cookies - Mini Strawberry	435	5.1	74.6	13	32.8	2.1	6	197	4	330 331 420 422 440 472e 502	35		3061990141118
-Insidea Protein Strawberry	70	12.5	3.5	0.3	2.9	0.2	0.2	60	4	330 331 410 950 955	200		4088600212531
+Insidea Protein Strawberry	70	12.5	3.5	0.3	2.9	0.2	0.2	60	4	330 331 410 950 955	200		4088600212531	pot:200
 Kiddylicious Strawberry Fruity Bakes 6 x (132g)	359	4.8	61	9.7	33	4.4	1.2	120	4	440 500	22		5060040250945
-Skyr fat free strawberry yogurt	60	8.5	7.5	0.2	6.8	0	0.1	47	4		450		4016241030580
+Skyr fat free strawberry yogurt	60	8.5	7.5	0.2	6.8	0	0.1	47	4		450		4016241030580	pot:450
 Yeo Valley Strawberry Bio Live Yoghurt	98	4.5	10.9	4	10.7	1.6	2.8	63	4		100		5014067153833
 Fearne & Rosie Strawberry Jam	153	0	35	0	35	3	0	0	4	440			5065008402114
 Born winner Strawberry cheesecake	458	5.7	57	23	34	3.1	12	44	4	163 322 330 422	100		5060961650695
@@ -197,17 +197,17 @@ Yeo Valley Organic Kefir Strawberry Fermented Yoghurt	79	4.2	11.1	1.9	9.5	0.1	1.
 Häagen-Dazs Strawberry Cheesecake Ice Cream	253	3.6	28.8	13.6	25.7	0.4	9.3	112	4	440 500	87		3415581176025
 Sante Granola fruit strawberry cranberry cherry	452	9.1	69	14	19	6.6	1.8	220	4	322 500	50		5900617002969
 Nakd Fruit & Fibre Strawberry & Raspberry Bar	389	11	42	16	33	14	2.6	8	4		44		5060088700532
-Brooklea Strawberry with Sweetness	72	12.5	4.7	0.3	2.2	0.4	0.3	60	4	330 331 410 950 955	200		4088600354835
+Brooklea Strawberry with Sweetness	72	12.5	4.7	0.3	2.2	0.4	0.3	60	4	330 331 410 950 955	200		4088600354835	pouch:200
 Milbona High Protein Strawberry Yogurt	83	12.4	7.5	0.4	5.3	0	0.2	0	4	330	200		4056489710837
 Monster Energy Zero Sugar Strawberry Shot	3	0	1.7	0	0	0	0	110	4	200 331 950 955 968	355	1	0070847899778
-Pillars Drinkable Greek Yogurt Strawberry Banana	37	6.2	3.4	0	1.7	0.6	0	28	4	440 960	355	1	0859982007022
-Zevia Strawberry Lemon Burst	0	0	0	0	0			0	4	330	355	1	0849429004523
+Pillars Drinkable Greek Yogurt Strawberry Banana	37	6.2	3.4	0	1.7	0.6	0	28	4	440 960	355	1	0859982007022	bottle:355
+Zevia Strawberry Lemon Burst	0	0	0	0	0			0	4	330	355	1	0849429004523	can:355
 Arizona Kiwi strawberry fruit juice cocktail	42	0	10	0	9.6	0	0	0	4	160a 330 414 445	237	1	0613008735432
-Chobani Less Sugar Ripe Strawberry Yogurt	80	8	7.3	2	6	0.7	1	33	4	440	150		0818290011497
-Annie’s Summer strawberry gummies	316	0	84.2	0	52.6	0	0	211	4	330 331 440 903	19		0013562127665
+Chobani Less Sugar Ripe Strawberry Yogurt	80	8	7.3	2	6	0.7	1	33	4	440	150		0818290011497	container:150
+Annie’s Summer strawberry gummies	316	0	84.2	0	52.6	0	0	211	4	330 331 440 903	19		0013562127665	pouch:19
 Chobani Greek Yogurt Strawberry Banana	87	7.3	10.7	1.7	9.3	0.7	1	37	4	410 412 440	150		0894700010328
-Too Good Strawberry	82	8.7	3.6	1	0	0.4	0.7	27	4	330 331 440	150		0036632040565
-Belvita DUO CRUNCH Strawberry & Yogurt	453	7.1	69.2	14.4	25.7	4.2	3	217	4	296 322 330 331 333 422 440 450 500 503	51		7622210020130
+Too Good Strawberry	82	8.7	3.6	1	0	0.4	0.7	27	4	330 331 440	150		0036632040565	container:150
+Belvita DUO CRUNCH Strawberry & Yogurt	453	7.1	69.2	14.4	25.7	4.2	3	217	4	296 322 330 331 333 422 440 450 500 503	51		7622210020130	biscuit:25.3
 Bloom pop Strawberry cream prebiotic soda	6	0	1.4	0	0.8	0	0	0	4	330 331 960	355	1	0842595138375
 Friendly Farms Greek Yogurt Strawberry Banana	53	2	10.3	0.2	10.1	0.9	0.1	25	4	410 440			4061459115161
 Joyburst Renew strawberry-lemonade	0	0	0.2	0	0	0	0	3	4	296 330 955	500	1	0687910004801
@@ -215,23 +215,23 @@ Nerds Juicy Gummy Clusters Strawberry Punch	321	0	78.6	0	64.3	0	0	89	4	102 129 1
 Rxbar Strawberry Peanut Butter Bar	433	30	35	20	26.7	6.7	3.3	400	4		60		0193908008572
 Simply Nature FRUIT STRIPS Strawberry	357	0	85.7	0	71.4	7.1	0	0	4	440	14		4099100149715
 Strawberry Crème Special K Cereal	405	42.9	30.9	19.1	0	11.9	1.2	619	4	955	42		0041192109157
-Trader Joe's Strawberry yogurt O's	400	7.1	81	6	26.2	4.8	2.4	357	4	171 270 322	42		00861618
-Trader Joes Sour Strawberry Candy Belts	367	3.3	83.3	1.7	63.3	0	1.7	0	4	330	30		00789325
-Bliss Marsh Mallow Strawberry Matcha	380	3	63	11	45	9.5	7.5	40	4	1200 141 322 330 422	20		5060180036836
+Trader Joe's Strawberry yogurt O's	400	7.1	81	6	26.2	4.8	2.4	357	4	171 270 322	42		00861618	cup:42
+Trader Joes Sour Strawberry Candy Belts	367	3.3	83.3	1.7	63.3	0	1.7	0	4	330	30		00789325	piece:10
+Bliss Marsh Mallow Strawberry Matcha	380	3	63	11	45	9.5	7.5	40	4	1200 141 322 330 422	20		5060180036836	bar:20
 Bonne Maman Strawberry Fruit Spread Less Sugar	150	0	40	0	40	4.2	0	0	4	440			0088702108347
-Crofter's Strawberry Just Fruit Spread	167	0.7	40	0	40			0	4	330 440	15		0067275000319
-Howard Marc Chocolatier Strawberry Shortcake Bites	500	3.6	67.9	21.4	53.6	0	21.4	161	4	296 322 500	28		0813085604212
+Crofter's Strawberry Just Fruit Spread	167	0.7	40	0	40			0	4	330 440	15		0067275000319	tbsp:15
+Howard Marc Chocolatier Strawberry Shortcake Bites	500	3.6	67.9	21.4	53.6	0	21.4	161	4	296 322 500	28		0813085604212	plece:3.1
 Member's Mark Sparkling Water Strawberry Lemonade	0	0	0	0	0			0	4	202 212 296 330 385 955	503	1	0193968284664
 Milbona Strawberry Flavoured Sweetened Yogurt Drink	72	2.5	12	1.5	12	0	1	39	-		100		4335619021969
-Strawberry Vanilla Chex	425	5	82.5	8.8	20	2.5	0	625	4	392	40		0016000225831
-FAGE Total Yogurt with Strawberry	80	8	8.7	1.7	7.3	0	1	30	4	415	150		0689544081463
-Nature Valley Crispy Creamy Wafer Bars Strawberry	556	5.6	58.3	33.3	25	5.6	16.7	222	4	322 500	36		0016000220874
-Once Upon A Farm TRACTOR WHEELS Organic Toddler Soft-Baked Bar Strawberry, Pumpkin &	421	5.3	57.9	21.1	26.3	15.8	15.8	105	3	500	19		0810003512611
+Strawberry Vanilla Chex	425	5	82.5	8.8	20	2.5	0	625	4	392	40		0016000225831	cup:40
+FAGE Total Yogurt with Strawberry	80	8	8.7	1.7	7.3	0	1	30	4	415	150		0689544081463	container:150
+Nature Valley Crispy Creamy Wafer Bars Strawberry	556	5.6	58.3	33.3	25	5.6	16.7	222	4	322 500	36		0016000220874	bar:36
+Once Upon A Farm TRACTOR WHEELS Organic Toddler Soft-Baked Bar Strawberry, Pumpkin &	421	5.3	57.9	21.1	26.3	15.8	15.8	105	3	500	19		0810003512611	wheel:19
 Power Crunch Protein Energy Bar Strawberry Crème	550	32.5	27.5	35	12.5	1	17.5	300	4	322 330 500 503 955 960 965	40		0644225727139
-Trader Joe's Dark chocolate covered strawberry pieces	263	2.6	39.5	9.2	31.6	5.3	6.6	53	4	322	38		00605779
-Yoplait whips! strawberry mist	124	4.4	22.1	2.2	19.5		1.3	58	4	120 428 471 941	113		0070470001098
+Trader Joe's Dark chocolate covered strawberry pieces	263	2.6	39.5	9.2	31.6	5.3	6.6	53	4	322	38		00605779	piece:6.3
+Yoplait whips! strawberry mist	124	4.4	22.1	2.2	19.5		1.3	58	4	120 428 471 941	113		0070470001098	container:113
 Stonyfield Organic Kids Strawberry Banana Lowfat Yogurt Smoothie	71	3	11.1	1	9.1	0	0.5	51	4				0052159700829
-Marks & Spencers Water Kefir Strawberry & Rhubarb	4	0	1.1	0	1	0.2		8	-		250	1	5059572107070
+Marks & Spencers Water Kefir Strawberry & Rhubarb	4	0	1.1	0	1	0.2		8	-		250	1	5059572107070	can:250
 Strawberry Lemon Prebiotic Soda	125	0	33.3	0	33.3		0	0	4				0810063710019
 Trader Joe's Strawberry Slices Freeze-Dried	327	7.6	66	3.7	49.9	15.1		12	-				4068706789632
 Yoplait Petits Filous Greek Style Thick & Creamy Strawberry	69	3.2	7.1	2.7	6.4		1.8		-				3329770091948
@@ -248,20 +248,20 @@ Gerber Puffs Soufflés Strawberry Apple Flavour	400	10	90	0	20	0	0	0			10		00150
 Brisk Strawberry Iced Tea	20	0	4.9	0	4.8	0	0	34	4	129 133 202 212 330 338 385 414 415 452 950 955	710	1	0098000100028
 Compliments Strawberry jelly powder – nsa	10	1	1	0	0		0	34	4	297 331 355 428 951	2		0055742508123
 G Fit Watermelon Strawberry Electrolyte Beverage	3	0	0.5	0	0.3	0	0	45	4	330	375		0057271163460
-Gatorade Strawberry Kiwi Electrolyte Beverage	8	0	2.4	0	2	0	0	83	4	129 327 330 445	591	1	0057271163392
+Gatorade Strawberry Kiwi Electrolyte Beverage	8	0	2.4	0	2	0	0	83	4	129 327 330 445	591	1	0057271163392	bottle:591
 Grizzly Strawberry Kiwi Caffeinated Energy Drink	2	0	0.6	0	0	0	0	114	4	211 330 331 950 955	473	1	0885229002062
 Hi-Chew Strawberry	414	1.7	81	8.6	62.1	0	5.2	0	4	296 322 330 428 473	58		0851681008300
-Le choix du président Strawberry mist	0	0	0	0				50	4	202 212 330 960	500	1	0060383140335
-Pop-Tarts Frosted Strawberry Flavour Pastries	385	4.2	74	8.3	32.3	1	2.6	323	4	129 133 171 322 330 415 428 500	96		0064100130920
-Rockstar Kiwi Strawberry Splash Energy Drink	55	0	14.4	0	14.4	0	0	5	4	129 202 211 330	473	1	0069000160602
+Le choix du président Strawberry mist	0	0	0	0				50	4	202 212 330 960	500	1	0060383140335	bottle:500
+Pop-Tarts Frosted Strawberry Flavour Pastries	385	4.2	74	8.3	32.3	1	2.6	323	4	129 133 171 322 330 415 428 500	96		0064100130920	pastry:48
+Rockstar Kiwi Strawberry Splash Energy Drink	55	0	14.4	0	14.4	0	0	5	4	129 202 211 330	473	1	0069000160602	can:473
 Strawberry Dark Lindt Excellence	533	6.7	50	30	50	6.7	20	33	4	322	30		0743434000665
 Tropicana Orange Strawberry Banana 100% Juice and Purée Blend	52	0.4	12	0	11.2	0	0	6	4	330	250	1	0048500019634
-Arla Raspberry & Strawberry Flavoured Shake	77	9.4	6.3	1.6	6.3		1	296	4	407 440	225		5711953185786
+Arla Raspberry & Strawberry Flavoured Shake	77	9.4	6.3	1.6	6.3		1	296	4	407 440	225		5711953185786	bottle:225
 Blue Menu Twice The Fruit - Strawberry	167	0	40	0	33.3	0	0	0	4	330 410 440	15	1	0060383755577
-Liberté Greek Extra Creamy Strawberry Banana	122	7	13	4.3	12.2	0	2.6	35	4	440	115		0065684119882
+Liberté Greek Extra Creamy Strawberry Banana	122	7	13	4.3	12.2	0	2.6	35	4	440	115		0065684119882	cup:230
 Nissin Crunchy Granola With Matcha Strawberry And Red Bean	466	8.8	62.8	19.5	17	5.2	7	300	4	1200 1400 170 307b 414 471 473 500	40		4897053640538
 President's Choice Sparkling water Calamansi citrus & strawberry	0	0	0	0	0	0	0	0	4		355	1	0060383058807
-Smucker's Peanut butter & strawberry spread sandwich	362	10.3	48.3	15.5	17.2	3.4	3.4	379	4	202 330 440 471	58		0051500434758
+Smucker's Peanut butter & strawberry spread sandwich	362	10.3	48.3	15.5	17.2	3.4	3.4	379	4	202 330 440 471	58		0051500434758	sandwich:58
 SunRype Fruit to Go Strawberry	321	1.4	78.6	0	64.3	7.1	0	0	4	440	14		0061522980010
 Dare MAXI FRUITS Soft Oatmeal Cookies Strawberry	387	3.2	67.7	12.9	32.3		3.2	355	4	129 202 322 330 410 440 500	31		0063348004291
 Strawberry Bubly	0	0	0	0	0	0	0	2	4		240	1	0069000149157
@@ -269,43 +269,43 @@ Loblaws Rhubarb Strawberry Pie	292	1.8	36.3	15.9	15.9	1.8	6.2	159	4	1400 202 281
 Delici Strawberry Shortcake Mousse	276	2.6	31.6	14.5	26.3	0.4	9.2	39	-		76		0812190020870
 Fage Fruiuts Strawberry Thick & Smooth Strained Yoghurt	106	7.3	10.3	4	9.2		2.9	36	4				5201054057339
 President's Choice Strawberry Rice Rusks	357	4.8	95.2	0	0	0.9	0	119	4	306			0060383199708
-Riviera Set style yogourt strawberry	83	4.2	8.3	2.9	8.3	0	2.1	42	-		120		0064912085517
-Applesnax Apple And Strawberry Fruit Snack	50	0.2	12.2	0	8.9	1.1	0	0	-		90		0055369903455
-Bonora Wafers with strawberry flavoured cream filling	541	4	59	32	42	0.6	30.5	88	-		11		5202576630468
+Riviera Set style yogourt strawberry	83	4.2	8.3	2.9	8.3	0	2.1	42	-		120		0064912085517	container:120
+Applesnax Apple And Strawberry Fruit Snack	50	0.2	12.2	0	8.9	1.1	0	0	-		90		0055369903455	sachet:90
+Bonora Wafers with strawberry flavoured cream filling	541	4	59	32	42	0.6	30.5	88	-		11		5202576630468	piece:11.2
 Shirakiku Ramune Carbonated Drink Strawberry	40	0	9.5	0	8.5		0	0	-			1	0074410741808
-Skotidakis Strawberry-Banana	93	13.3	6	2	2.7	0	1.3	23	4	960	150		0775075900059
-Kellogg's Special k Strawberry Flavour crisps	400	4	80	8	28	4	4	320	4	296 322 330 331 341 401 422 450 466 471 500	25		0064100128347
-Strawberry Cream Power Crunch	659	32.5	27.5	37.5	12.5	0	20	300	4	322 330 500 503 955 960	40		0644225700484
+Skotidakis Strawberry-Banana	93	13.3	6	2	2.7	0	1.3	23	4	960	150		0775075900059	container:150
+Kellogg's Special k Strawberry Flavour crisps	400	4	80	8	28	4	4	320	4	296 322 330 331 341 401 422 450 466 471 500	25		0064100128347	crisp:12.5
+Strawberry Cream Power Crunch	659	32.5	27.5	37.5	12.5	0	20	300	4	322 330 500 503 955 960	40		0644225700484	barre:40
 Healthy Crunch School Approved Granola Bars - Chocolate Strawberry	417	12.5	66.7	14.6	8.3	16.7	2.1	167	-		24		0665081004370
-Del Monte Strawberry And Lemon Sorbet	74	0.1	18.1	0.1	13.3	0.5	0	0	-		188	1	0055000209946
+Del Monte Strawberry And Lemon Sorbet	74	0.1	18.1	0.1	13.3	0.5	0	0	-		188	1	0055000209946	cup:250.7
 Jell-O Strawberry	6	1	0	0	0		0	45	4	330 331 355 428 951			0066188004490
 Jell-O Strawberry Cheesecake Gâteau Au Fromage Aux Fraises	131	2	25	2.5	22	0.2	1.5	105	4	270			0066188102707
 Cove Org Kombucha strawberry lime	13	0	3.4	0	2.8	0	0		-			1	0628250842920
-Del Monte Strawberry Jam Confiture de Fraises	333	0	86.7	0					-		15	1	0676189101014
+Del Monte Strawberry Jam Confiture de Fraises	333	0	86.7	0					-		15	1	0676189101014	bottle:15
 Dora Strawberry	167	0	40	0	26.7		0	0	-		500	1	0064819327291
 Liberte Greek Strawberry	104	7.4	13.1	2	12.6		1.1		-				0065684004720
-Roar Plus Strawberry Watermelon/ Berry Lemonade	279	0	69.6	0	27.9			1532	4	330 412 960	7		0628250053364
+Roar Plus Strawberry Watermelon/ Berry Lemonade	279	0	69.6	0	27.9			1532	4	330 412 960	7		0628250053364	packet:7.2
 Sans nom Strawberry jam	333	0	86.7	0	66.7	0	0	0	-				0060383670467
-Selection Natural Strawberry Sparkling Spring Water	0	0	0	0	0	0	0	4	1		375	1	0059749970006
+Selection Natural Strawberry Sparkling Spring Water	0	0	0	0	0	0	0	4	1		375	1	0059749970006	h cups:375
 Hot Kid Organic Toddler Mum-Mum Strawberry Rice Biscuits	400	0	100	0	20	0	0	300	-				0686352808572
-Kellogg's Protein Waffles Strawberry Blast	257	14.3	30	8.6	10	1.4	2.9	371	4	160b 322 330 341 466 500 541	70		0064100150775
+Kellogg's Protein Waffles Strawberry Blast	257	14.3	30	8.6	10	1.4	2.9	371	4	160b 322 330 341 466 500 541	70		0064100150775	waffle:35
 Made Good Crispy Light Granola Strawberry	455	9.1	72.7	14.5	14.5	7.3	2.7	145	4		55		0687456283074
 Kashi Strawberry 7 Grain Soft Baked Cereal Bars	371	2.9	71.4	8.6	28.6		0.9	243	-				0018627112884
-Oikos Strawberry Cheesecake Yogurt	137	4.2	11.6	8.4	9.5	0	6.3	37	-		95		0056800510096
-Binggrae Melona - Strawberry Ice Bar	171	0.7	30	5	20	0	4.3	36	-		70	1	8801104948395
-Kellogs Mini Wheats Strawberry	345	9.1	72.7	1.8	20	10.9		18	-		55		0059724101623
-Chocovia Strawberry & Kadaif Filled Squares	578	8.9	55.6	33.3	53.3	2.2	13.3	100	-		45		8692345534283
+Oikos Strawberry Cheesecake Yogurt	137	4.2	11.6	8.4	9.5	0	6.3	37	-		95		0056800510096	contenant:95
+Binggrae Melona - Strawberry Ice Bar	171	0.7	30	5	20	0	4.3	36	-		70	1	8801104948395	barre:70
+Kellogs Mini Wheats Strawberry	345	9.1	72.7	1.8	20	10.9		18	-		55		0059724101623	biscuit:2.4
+Chocovia Strawberry & Kadaif Filled Squares	578	8.9	55.6	33.3	53.3	2.2	13.3	100	-		45		8692345534283	piece:15
 Dare Bear Paws Veggies+Fruits Strawberry & Yogourt	464	7.1	60.7	21.4	25	7.1	10.7	232	-				0063348022202
-Fibre 1 Chewy Bars Oats & Chocolatey Strawberry Flavour	371	2.9	74.3	10	22.9	22.9	5.7	214	-		35		0065633231450
-Kashi Layered Fruit Bars Strawberry Banana	338	0.7	81.1	0	67.6	0	0	0	-		15		0840378500036
-Kirkland Signature Sparkling Flavoured Water - Kiwi Strawberry Flavour	1	0	0	0	0				-		503	1	0096619672363
-Nature's Path Strawberry Cheesecake Flavoured Gluten Free Granola	457	11.3	66	18.9	24.5	5.7	2.8	236	-		53		0058449251118
-Selection Cereal Bars Strawberry	342	2.6	65.8	6.6	28.9	5.3	0.5	250	-		38		0059749979665
+Fibre 1 Chewy Bars Oats & Chocolatey Strawberry Flavour	371	2.9	74.3	10	22.9	22.9	5.7	214	-		35		0065633231450	bar:35
+Kashi Layered Fruit Bars Strawberry Banana	338	0.7	81.1	0	67.6	0	0	0	-		15		0840378500036	bar:14.8
+Kirkland Signature Sparkling Flavoured Water - Kiwi Strawberry Flavour	1	0	0	0	0				-		503	1	0096619672363	bottle:503
+Nature's Path Strawberry Cheesecake Flavoured Gluten Free Granola	457	11.3	66	18.9	24.5	5.7	2.8	236	-		53		0058449251118	cup:106
+Selection Cereal Bars Strawberry	342	2.6	65.8	6.6	28.9	5.3	0.5	250	-		38		0059749979665	bar:38
 Selection Strawberry Blackberry	50	0	12	0	10		0	0	-				0059749904346
-Ensure Plus Calories Strawberry Natural & Artificial Flavours	149	5.5	21.3	4.7	8.5	0	0.4	89	-		235	1	0055325004042
-Maison Perrier - Forever Strawberry	0	0	0	0				0	-		1000	1	0055000209847
-Quest Bake Shop Frosted Cookies Strawberry Cake	400	20	40	28	4	12	8	320	-		25		0888849014514
-Tropicana Strawberry Peach Refreshers	36	0	8.8	0	8.4				-		250	1	0048500206416
+Ensure Plus Calories Strawberry Natural & Artificial Flavours	149	5.5	21.3	4.7	8.5	0	0.4	89	-		235	1	0055325004042	bottle:235
+Maison Perrier - Forever Strawberry	0	0	0	0				0	-		1000	1	0055000209847	bottle:1000
+Quest Bake Shop Frosted Cookies Strawberry Cake	400	20	40	28	4	12	8	320	-		25		0888849014514	cookie:25
+Tropicana Strawberry Peach Refreshers	36	0	8.8	0	8.4				-		250	1	0048500206416	cup:250
 Bobo’s Strawberry Stuff'd Oat Bites	140	2	28	4	11	2	2.5	50	-		37		0829262004461
 No name strawberry turnovers	100	1	17	3.5	7	1	2	70	-				0060383192457
 The Summer Edition Apricot-Strawberry	45	0	10.7	0	10.7	0	0		-				0629071000919
@@ -314,10 +314,10 @@ Xixo Ice Tea Strawberry	29	0	7	0	7	0	0	80	4	330		1	5999885747061
 Mackays Scottish Strawberry Preserve	270	0.3	67.2	0	66.9		0	0	4	330 440	100		0637793001008
 Minute Maid Strawberry Lemonade	29	0	8.3	0	7.5	0	0	8	4	330	240	1	0025000019708
 VitaLife Strawberry Mint Peach Organic Sparkling Probiotic Drink	23	0.3	4.8	0	4.5	0	0	3	3		355	1	4099100262544
-S. Pellegrino Essenza Tangerine & Wild Strawberry	0	0	0	0				3	4		330	1	0041508803007
-Madegood ORGANIC GRANOLA BITES strawberry	417	8.3	70.8	12.5	25	8.3	0	20	4	440	24		0687456223537
+S. Pellegrino Essenza Tangerine & Wild Strawberry	0	0	0	0				3	4		330	1	0041508803007	can:330
+Madegood ORGANIC GRANOLA BITES strawberry	417	8.3	70.8	12.5	25	8.3	0	20	4	440	24		0687456223537	pouch:24
 Pop-Tarts Crunchy Poppers Frosted Strawberry Crunch	393	3.6	78.6	7.1	32.1	3.6	3.6	375	4	102 110 129 133 322 330 331 428 440	28		0038000295577
-Variety Pack Fruit by the Foot 6 Count Strawberry, Berry and Rainbow	381	0	81	4.8	47.6	0	2.4	238	4	129 133 296 330 331 407 410 415	21		0016000194304
+Variety Pack Fruit by the Foot 6 Count Strawberry, Berry and Rainbow	381	0	81	4.8	47.6	0	2.4	238	4	129 133 296 330 331 407 410 415	21		0016000194304	roll:21
 Nestlé Strawberry Vanilla	93	6.1	11.4	2.7	10.7		1.8	40	4	120 150a 330 331 410 412 415	85		3023290453674
 Smucker’s Strawberry Jelly	331	0.5	81.5	0.5	66.5	0.6	0.1	4	4	330 440	13		0051500006962
 Waterloo Strawberry Sparkling Water	0	0	0	0	0	0	0	0	4		340		0819215020471
@@ -330,91 +330,91 @@ Bloom Clear Protein Strawberry Watermelon	328	80	1.6	1.2	0.4		0.4	280	4	1100 110
 Body armor Zero sugar watermelon strawberry	1	0	0	0	0	0	0	0	4	330 340 414 445		1	0810113832616
 Bolthouse Farms Strawberry Banana 100% Juice Smoothie	56	0.2	12.7	0.1	10.7	0.9	0	2	4	440	450	1	0071464270407
 Brisk Strawberry Melon Iced Tea	19	0	5	0	4.7			33	4	202 330 338 414 452	360	1	0012000161230
-GoGo squeeZ Apple Strawberry Fruit On The Go	78	0	17.8	0	13.3	3.3	0	0	1		90		0890000001080
+GoGo squeeZ Apple Strawberry Fruit On The Go	78	0	17.8	0	13.3	3.3	0	0	1		90		0890000001080	pouch:90
 Good & Gather Freeze-Dried Strawberry Slices	357	7.1	82.1	3.6	53.6	21.4	0	0	1		28		0085239276686
-Great Value Strawberry Cream Cheese Spread	290	3.2	16.1	25.8	16.1	0	16.1	274	4	129 133 200 202 211 412	31		0078742442662
-Katz Strawberry Toaster Pastries	368	3.5	66.7	10.5	22.8	1.8	5.3	246	4	170 306 330 331 341 406 415 422 450 466 500	57		0850021905880
+Great Value Strawberry Cream Cheese Spread	290	3.2	16.1	25.8	16.1	0	16.1	274	4	129 133 200 202 211 412	31		0078742442662	tbsp:15.5
+Katz Strawberry Toaster Pastries	368	3.5	66.7	10.5	22.8	1.8	5.3	246	4	170 306 330 331 341 406 415 422 450 466 500	57		0850021905880	pastry:57
 Made Good Organic Chewy Granola Bars- Strawberry	417	8.3	70.8	8.3	25	8.3	0	21	4		24		0687456215983
 Monster Energy Strawberry Shot	47	0	12.1	0	11.2	0	0	76	4	200 330 331 955		1	0070847899693
-Nature's Bakery FIG BAR Strawberry	351	5.3	66.7	8.8	33.3	5.3	0	132	4	330 410 422 440 500	57		0047495210194
+Nature's Bakery FIG BAR Strawberry	351	5.3	66.7	8.8	33.3	5.3	0	132	4	330 410 422 440 500	57		0047495210194	bar:28.5
 Nature's Path Organic Love Crunch Strawberry Cheesecake	467	10	66.7	16.7	23.3	6.7	3.3	233	4	306 322 330	30		0058449251095
 Siggi's Strawberry Banana	93	10	10	1.3	7.3	0	0.7	30	4	440	150		0840290700316
-Siggi's Strawberry Smoothie	67	3.3	9.6	1.5	7.5	0	0.8	44	4	440	240	1	0898248001688
+Siggi's Strawberry Smoothie	67	3.3	9.6	1.5	7.5	0	0.8	44	4	440	240	1	0898248001688	bottle:240
 Simply Nature Strawberry Granola Bites	417	8.3	70.8	10.4	25	8.3	0	21	4		24		4061459077896
 Smucker's Strawberry preserves	250	0	65	0	60	0	0	0	4	330 440			0051500000953
-Spindrift Strawberry Lemonade	2	0	0.6	0	0.3	0	0	0	1		355	1	0850017142046
-V8 Energy Strawberry Banana	22	0	5.3	0	4.9			18	4	296	227		0051000247797
+Spindrift Strawberry Lemonade	2	0	0.6	0	0.3	0	0	0	1		355	1	0850017142046	can:355
+V8 Energy Strawberry Banana	22	0	5.3	0	4.9			18	4	296	227		0051000247797	can:226.8
 Great Value Original Strawberry Low Fat Yogurt	76	2.9	15.3	0.9	12.9	0	0.6	47	4	129 202 296 331 407 428	225		0078742369259
-Great Value Strawberry Awake Sweetened Crispy Wheat and Rice Cereal with	368	7.9	86.8	1.3	28.9	7.9	0	500	4		38		0078742181592
-Great Value Whipped Strawberry Cream Cheese Spread	273	4.5	18.2	18.2	18.2	0	11.4	295	4	235 330 410 412 415	22		0078742127033
-Open Nature Granola Strawberry Vanilla	452	8.1	74.2	14.5	24.2	6.5	1.6	202	4		62		0079893110554
-Trader Joe's Organic Frosted Toaster Pastries Strawberry	346	3.8	64.4	7.7	33.7	1.9	3.8	221	4	330 331 336 341 500	104		00805179
-Breyers Ice cream Natural Strawberry	167	2.2	22.2	7.8	21.1	0	5	50	4		90		0077567254344
-Great Value Strawberry Preserves	250	0	65	0	45	0	0	0	4	330 440	20		0078742369938
-Pepperidge Farm Milano Strawberry White Chocolate	538	3.8	65.4	26.9	38.5	0	17.3	154	4	322 414 500	26		0014100055297
-The Greek Gods Strawberry with Honey Greek Yogurt	112	4.1	14.7	4.1	13.5		2.9	62	4	440	170		0078355570059
+Great Value Strawberry Awake Sweetened Crispy Wheat and Rice Cereal with	368	7.9	86.8	1.3	28.9	7.9	0	500	4		38		0078742181592	cup:38
+Great Value Whipped Strawberry Cream Cheese Spread	273	4.5	18.2	18.2	18.2	0	11.4	295	4	235 330 410 412 415	22		0078742127033	tbsp:11
+Open Nature Granola Strawberry Vanilla	452	8.1	74.2	14.5	24.2	6.5	1.6	202	4		62		0079893110554	cup:82.7
+Trader Joe's Organic Frosted Toaster Pastries Strawberry	346	3.8	64.4	7.7	33.7	1.9	3.8	221	4	330 331 336 341 500	104		00805179	pastry:52
+Breyers Ice cream Natural Strawberry	167	2.2	22.2	7.8	21.1	0	5	50	4		90		0077567254344	cup:134.9
+Great Value Strawberry Preserves	250	0	65	0	45	0	0	0	4	330 440	20		0078742369938	tbsp:20
+Pepperidge Farm Milano Strawberry White Chocolate	538	3.8	65.4	26.9	38.5	0	17.3	154	4	322 414 500	26		0014100055297	cookie:13
+The Greek Gods Strawberry with Honey Greek Yogurt	112	4.1	14.7	4.1	13.5		2.9	62	4	440	170		0078355570059	cup:253.7
 Too Good Strawberry Banana	91	5.1	11.1	3	8.1	0	2	30	4	440	99		0036632040701
 McVities BN Strawberry flavour biscuits	398	5.3	75	8.4	32	2.5	3.7	189	-				5000168041629
-Activia Strawberry Yogurt	71	3.5	11.5	1.3	8	0	0.9	58	4	440	113		0036632026156
-Body Armor Strawberry Banana Lyte	4	0	1.1	0	0.4			7	4	160e 296 330 340 414 445 960	454		0810113830223
+Activia Strawberry Yogurt	71	3.5	11.5	1.3	8	0	0.9	58	4	440	113		0036632026156	unit:113
+Body Armor Strawberry Banana Lyte	4	0	1.1	0	0.4			7	4	160e 296 330 340 414 445 960	454		0810113830223	bottle:453.6
 So Natural Freeze Dried Strawberry Crisps	353	5.9	88.2	0	70.6	1	0	0	3		17		0876941009897
-Trader Joe's Fruit Frenzy Bars Raspberry, Lemon & Strawberry	120	0	29	0	28	1	0	10	4	330 410 412	118		00938716
+Trader Joe's Fruit Frenzy Bars Raspberry, Lemon & Strawberry	120	0	29	0	28	1	0	10	4	330 410 412	118		00938716	bar:118
 Yoplait Original Strawberry Low Fat Yogurt 8 Count	88	3.5	15.3	1.2	11.2	0	0.6	62	4	120 428 440	170		0070470403878
 Beech-Nut Strawberry Oaty Bars	318	4.5	63.6	11.4	36.4	4.5	0	0	3				0052200041338
-Ben & Jerry's Strawberry Cheesecake	241	3.5	27	13.5	22.7	0	7.1	106	4	270 322 407 412 440 500	141		0076840400218
-Bobo's PB&Js Strawberry	383	6.7	65	11.7	26.7	3.3	6.7	150	4	330 415 422 440	60		0829262006496
+Ben & Jerry's Strawberry Cheesecake	241	3.5	27	13.5	22.7	0	7.1	106	4	270 322 407 412 440 500	141		0076840400218	cup:210.4
+Bobo's PB&Js Strawberry	383	6.7	65	11.7	26.7	3.3	6.7	150	4	330 415 422 440	60		0829262006496	bar:60
 Bobo's Strawberry Stuffed Oat Bite	378	5.4	67.6	10.8	27	5.4	6.8	108	3		37		0829262002177
-Fruit Riot Sour Mango With Strawberry Peach	179	0	25	7.1	21.4	0	7.1	0	4	296 330	28		0850050515081
+Fruit Riot Sour Mango With Strawberry Peach	179	0	25	7.1	21.4	0	7.1	0	4	296 330	28		0850050515081	piece:9.3
 Great Value Freeze Dried Banana & Strawberry Fruit Crisps	375	8.3	91.7	0	66.7	16.7	0	0	1		12		0078742260020
-Lovebird- Grain Free Cereal Strawberry	367	3.3	80	5	16.7	6.7	3.3	167	3		30		0860005141999
-Noosa Strawberry Rhubarb Finest Yoghurt	115	4.8	14.1	4.8	13.2	0.4	3.1	53	4	410 428 440	227		0853923002503
-Propel Kiwi strawberry electrolyte water beverage	0	0	0	0	0		0	46	4	202 330 385 452 950 955	500	1	0052000506402
-Pure Organic Strawberry Banana Layered Fruit Bars	339	0	81.4	0	67.8	0	0	0	4	330 440	15		0190912100773
-Tillamook Seriously Strawberry Farmstyle Cream Cheese Spread	312	6.2	18.8	25	18.8	0	15.6	328	4	330 440	32		0072830702225
+Lovebird- Grain Free Cereal Strawberry	367	3.3	80	5	16.7	6.7	3.3	167	3		30		0860005141999	cup:40
+Noosa Strawberry Rhubarb Finest Yoghurt	115	4.8	14.1	4.8	13.2	0.4	3.1	53	4	410 428 440	227		0853923002503	container:227
+Propel Kiwi strawberry electrolyte water beverage	0	0	0	0	0		0	46	4	202 330 385 452 950 955	500	1	0052000506402	bottle:500
+Pure Organic Strawberry Banana Layered Fruit Bars	339	0	81.4	0	67.8	0	0	0	4	330 440	15		0190912100773	bar:14.7
+Tillamook Seriously Strawberry Farmstyle Cream Cheese Spread	312	6.2	18.8	25	18.8	0	15.6	328	4	330 440	32		0072830702225	tbsp:16
 Trader Joe's Organic Apple Strawberry Fruit Sauce Crushers	56	0	13.3	0	11.1	2.2	0	11	1		90		00550109
-Breyers Vanilla Chocolate Strawberry	143	3.6	23.2	5.4	5.4	0	3.6	80	4		56		0077567281920
-Canadian Bakery Strawberry Wafers	500	3.7	63	29.6	0	0	3.7	94	4	129 322 420 951	27		0067312005277
+Breyers Vanilla Chocolate Strawberry	143	3.6	23.2	5.4	5.4	0	3.6	80	4		56		0077567281920	cup:112
+Canadian Bakery Strawberry Wafers	500	3.7	63	29.6	0	0	3.7	94	4	129 322 420 951	27		0067312005277	cookie:9
 Central West Strawberry	39	0.6	6	0.2	5.6	3.8	0	2	1				0671704000001
-Pumpkin Tree Organic Peter Rabbit Strawberry & Banana Fruit Puree	62	0.9	15	0	10.6	0.9	0	9	1		113		0815367010100
-Stonyfield Organic Kids Strawberry Banana Lowfat Yogurt Pouch	91	5	13.1	2	9.1	0	1	81	4	440	99		0052159703387
+Pumpkin Tree Organic Peter Rabbit Strawberry & Banana Fruit Puree	62	0.9	15	0	10.6	0.9	0	9	1		113		0815367010100	z:2.8
+Stonyfield Organic Kids Strawberry Banana Lowfat Yogurt Pouch	91	5	13.1	2	9.1	0	1	81	4	440	99		0052159703387	pouch:99
 Gogo Squeez Apple strawberry zucchini applesauce	67	1.1	15.6	0	12.2		0	0	-				0848860043092
-Magic Spoon Protein Pastries Frosted Strawberry	304	19.6	46.4	12.5	5.4	10.7	3.6	357	4	1200 150c 296 322 415 422 440 500 960 968	56		0810104462785
+Magic Spoon Protein Pastries Frosted Strawberry	304	19.6	46.4	12.5	5.4	10.7	3.6	357	4	1200 150c 296 322 415 422 440 500 960 968	56		0810104462785	pastry:56
 Gelatelli Ice Cream With Vanilla Flavor & Strawberry Syrup (With Sweeteners)	135	3.7	15.5	3.9	6.4	0.5	3.1		-				4335619098466
-Better Goods Handcrafted Strawberry Fruit Spred	45	0	11	0	10	0	0	0	-		19		0194346570287
+Better Goods Handcrafted Strawberry Fruit Spred	45	0	11	0	10	0	0	0	-		19		0194346570287	tbsp:19
 Food Lion Strawberry Whole Milk	88	3.3	12.1	3.3	11.7	0	1.9	46	-		240	1	0035826205476
-Streamline Less Sugar Strawberry Jam	166	0.4	40	0.3	39	1.2	0	24	4	202 440	15		5701116208223
+Streamline Less Sugar Strawberry Jam	166	0.4	40	0.3	39	1.2	0	24	4	202 440	15		5701116208223	tsp:15
 For Goodness Shakes Strawberry Protein Shake	66	10.6	5.4	0.2	5.1		0.1	44	4	120 955	330	1	5060075672781
 Sainsbury's Strawberry and banana smoothie	48	0.2	11.5	0.1	10.9		0	4	4			1	5060162210223
 Bonne Maman - French Strawberry & Wild Strawberry Jam, 370g (13oz)	241	0.4	59	0.1	59	0	0	0	4	440	100		3045320082074
 Hartley's Seedless Strawberry Jam	240	0.5	59	0.5	59		0	31	4	330 331 440	15		5060391624518
 Volvic Strawberry Flavored Water	1	0	0	0	0	0	0	4	4	212 330 950 955	250	1	3057640308338
-Volvic strawberry	10	0	2.3	0	2.3	0	0	4	4	330 960a	750	1	3057640406843
-Monster Ultra Strawberry Dreams	2	0	0.8	0	0			63	4	110 129 133 211 330 331 445 950 968	500	1	5061013944199
-Müller x Myprotein Shake Strawberry Flavour	48	6.5	5	0.5	5	0	0.1	39	4	160a 955	385		4025500297084
+Volvic strawberry	10	0	2.3	0	2.3	0	0	4	4	330 960a	750	1	3057640406843	bottle:750
+Monster Ultra Strawberry Dreams	2	0	0.8	0	0			63	4	110 129 133 211 330 331 445 950 968	500	1	5061013944199	can:500
+Müller x Myprotein Shake Strawberry Flavour	48	6.5	5	0.5	5	0	0.1	39	4	160a 955	385		4025500297084	bottle:385
 Pro Mlk Strawberry Protein Shake	61	7.7	6.6	0.4	6.3		0.3	82	4	162 339 407 460 466 950 955	330	1	5000316001420
 Aldi Strawberry Jam	247	0.5	60	0.5	45		0.2	40	4	330 331 440			4088600116983
 Lidl Simply Strawberry Jam	241	0.2	58.9	0.1	58.1	0.7	0.1	4	4	330 440	15		4056489917908
 Łowicz Strawberry Jam	142	0.7	33	0.5	33	0	0.1	0	4	440			5900397750807
 Skyr Strawberry	68	8.5	7.5	0.2	6.8	0	0	48	4		225		4016241040565
-Milbona Icelandic Style Strawberry Skyr	56	8.9	4.5	0.2	3.8	0.5	0.1	39	4	327 330 415 440 950 951	150		4056489491224
-Tesco finest Strawberry Conserve	235	0.5	57.7	0.3	53.7	0.1	0.1	40	4	330 331 440	15		5000436288282
+Milbona Icelandic Style Strawberry Skyr	56	8.9	4.5	0.2	3.8	0.5	0.1	39	4	327 330 415 440 950 951	150		4056489491224	pot:450.5
+Tesco finest Strawberry Conserve	235	0.5	57.7	0.3	53.7	0.1	0.1	40	4	330 331 440	15		5000436288282	tbsp:15
 L'Angélys Full Fruit - Strawberry Sorbet	120	0.6	26	0.5	25	5.3	0.1	4	4	440	63		3760039982544
 Aldi mamia Strawberry Biscotti	365	6.8	56.9	11.3	24.1	4.2	2	250	4	500			4088600331980
-Cowbelle Strawberry Flavour Milkshake	61	7.7	6.6	0.4	6.3	0	0.2	82	4	162 339 407 460 466 950 955	330	1	4061459436785
-Jell-O Strawberry Gelatin Dessert	364	9.1	86.4	0	86.4			409	4	129 297 331 355 428	22		0043000200513
+Cowbelle Strawberry Flavour Milkshake	61	7.7	6.6	0.4	6.3	0	0.2	82	4	162 339 407 460 466 950 955	330	1	4061459436785	bottle:330
+Jell-O Strawberry Gelatin Dessert	364	9.1	86.4	0	86.4			409	4	129 297 331 355 428	22		0043000200513	package:176
 Golden Acre Thick & Creamy Strawberry Pasteurised Fruit Yogurt	129	2.7	15.6	6.2	14.1	0.5	4.1	44	4	330 331 410 440	125		5060188693239
-Kellog's Nutrigrain Power-Fuls Soft Baked Oat Bites Strawberry	400	15	55	15	22.5	2.5	2.5	325	4	322 330 341 422 471 500	40		0038000297212
+Kellog's Nutrigrain Power-Fuls Soft Baked Oat Bites Strawberry	400	15	55	15	22.5	2.5	2.5	325	4	322 330 341 422 471 500	40		0038000297212	pouch:40
 Tesco Strawberry Jam Classic Recipe	254	0.3	62	0.3	61	1	0	8	4	330 331 440	100		5000119002501
 Charles Antona Strawberry with clementine extra organic jam	229	0.5	67	0.8	47		0.2	8	4	440	100		3425471312105
 GT's T s enlightened strawberry synergy organic vegan raw kombucha	13	0	3.4	0	3.4	0	0	2	3		240	1	0722430400167
-KeVita Organic Sparkling Probiotic Drink Strawberry Acai Coconut	9	0	2	0	1.8			6	4	960	450	1	0853311003617
-Keto Pint Strawberry Zero Added Sugar Ice Cream	159	4.1	4.1	12.2	2.2	2.6	7	107	4	330 410 412 960	270		0860000268721
+KeVita Organic Sparkling Probiotic Drink Strawberry Acai Coconut	9	0	2	0	1.8			6	4	960	450	1	0853311003617	bottle:450
+Keto Pint Strawberry Zero Added Sugar Ice Cream	159	4.1	4.1	12.2	2.2	2.6	7	107	4	330 410 412 960	270		0860000268721	pint:270
 Protein 2O Clear Protein Drink Strawberry Watermelon	18	4	1.4	0				44	4	331 338 340 960 968	500		0858379004514
 SOLERO 95 kcal x3 Strawberry Twist = 90 ml/68 g 39	140	1.6	24	3	18	2.9	2.7	32	4	330 410 412 417 471	68		8711327676589
-Trader Joe's Strawberry Preserves made with Fresh Strawberries	250	0	65	0	60	0	0	0	4	440	20		00877855
+Trader Joe's Strawberry Preserves made with Fresh Strawberries	250	0	65	0	60	0	0	0	4	440	20		00877855	tbsp:20
 Trader Joe's this strawberry walks into a bar... CEREAL BARS	378	5.4	75.7	6.8	43.2	2.7		203	4	322 330 336 410 422 440 500	37		00504676
-Once Upon A Farm Strawberry Banana Swirl Smoothie	71	0.9	13.3	2.2	8.8	1.8	1.8	0	1		113		0852823006482
-Go Ahead Strawberry Yogurt Breaks	399	5.1	71.9	10.1	35.4	3.9	4.5	219	4	170 322 327 330 331 422 440 450 472e 500 503 965	18		5000168038056
+Once Upon A Farm Strawberry Banana Swirl Smoothie	71	0.9	13.3	2.2	8.8	1.8	1.8	0	1		113		0852823006482	pouch:113
+Go Ahead Strawberry Yogurt Breaks	399	5.1	71.9	10.1	35.4	3.9	4.5	219	4	170 322 327 330 331 422 440 450 472e 500 503 965	18		5000168038056	slice:17.8
 Ratio Strawberry Cheesecake	113	16.7	9	3.5	3	0	1.5	0	4	407 955	150		0070470224466
 Stonyfield ORGANIC Probiotic Smoothie Strawberry	62	3.4	9.6	1.1	8.5	0	0.6	48	4	440	177	1	0052159013363
 Berry Hill Strawberry Preserve	250	0	65	0	65	0	0	0	4	202 330 440	20		4099100112795
@@ -423,110 +423,110 @@ Brainiac Protein Smoothie Strawberry Banana	80	7.1	9.7	0.9	6.2	0.9	0	13	4	270 30
 Brew Dr Strawberry Fields	17	0	4.3	0	3.6			0	3		414	1	0857161008914
 Celsius Kiwi strawberry	3	0	0	0	0	0	0	1	4	330 363	355	1	0889392001549
 Dole Strawberry Lemonade	46	0	11.7	0	11.7			67	4	129 202 212 330 331 385 414 452	240	1	0012000064500
-Eggplant Protein waffles strawberry delight	271	14.3	32.9	8.6	10	0.7	2.9	414	4	160b 322 330 341 500 541	70		0038000293061
-Ensure Max Protein nutrition shake Creamy Strawberry	45	9.1	1.8	0.6	0.3	1.2	0.2	70	4	127 466 950 955	330	1	0070074681719
-Friendly Farms Nonfat Greek Yogurt Strawberry On The Bottom	73	8	10	0	8.7	0.7	0	40	4		150		4061459566260
+Eggplant Protein waffles strawberry delight	271	14.3	32.9	8.6	10	0.7	2.9	414	4	160b 322 330 341 500 541	70		0038000293061	waffle:35
+Ensure Max Protein nutrition shake Creamy Strawberry	45	9.1	1.8	0.6	0.3	1.2	0.2	70	4	127 466 950 955	330	1	0070074681719	carton:330
+Friendly Farms Nonfat Greek Yogurt Strawberry On The Bottom	73	8	10	0	8.7	0.7	0	40	4		150		4061459566260	container:150
 GoGo Squeez Yogurtz Strawberry Low Fat Yogurt	106	4.7	17.6	1.8	16.5	0	1.2	59	4	440	85		0840426100157
-Great Value Frosted Strawberry Shredded Wheat	350	8.3	81.7	1.7	20	10	0	17	4	129 133 321 428	60		0078742024554
+Great Value Frosted Strawberry Shredded Wheat	350	8.3	81.7	1.7	20	10	0	17	4	129 133 321 428	60		0078742024554	biscuit:2.9
 Great Value Neapolitan chocolate, vanilla, and strawberry ice cream	198	3.5	25.6	9.3	19.8	0	5.8	70	4	407 410 412 417 466 471			0078742315805
-Halo Top Strawberry Cheesecake Ice Cream	160	5	30	5	16	5	1.5	130	4	270 296 322 410 422 460 466 471 500 960 968	100		0070640025282
+Halo Top Strawberry Cheesecake Ice Cream	160	5	30	5	16	5	1.5	130	4	270 296 322 410 422 460 466 471 500 960 968	100		0070640025282	cup:150
 Izze Sparkling Strawberry	28	0	6.5	0	5.6	0	0	10	4	330	248	1	0836093011353
-Kellogg's Strawberry whole grain cereal, strawberry	350	8.3	85	1.7	21.7	10	0	17	4	330 428	60		0038000199509
+Kellogg's Strawberry whole grain cereal, strawberry	350	8.3	85	1.7	21.7	10	0	17	4	330 428	60		0038000199509	biscuit:2.4
 Lipton Strawberry Lemonade Iced Tea	19	0	5.1	0	4.9	0	0	36	4	202 330 338 385 414 452 950 955		1	0098000100882
 Member's Mark Strawberry Shortcake Cookie Thins	500	3.3	66.7	20	33.3	0	10	367	4	322 500	30		0193968557966
-Members Mark Ultra-Filtered Milk Shake (Strawberry)	47	8.8	0.9	0.7	0.6	0	0.4	88	4	418 452 950 955 960	340	1	0193968902667
-Nabisco Teddy Grahams Strawberry	433	6.7	73.3	15	23.3	3.3	1.7	300	4	322 500	30		0044000080099
-Olipop Strawberry Vanilla	14	0	1.8	0	1.4	2.7	0	7	4	960	222	1	0850062639621
+Members Mark Ultra-Filtered Milk Shake (Strawberry)	47	8.8	0.9	0.7	0.6	0	0.4	88	4	418 452 950 955 960	340	1	0193968902667	bottle:340
+Nabisco Teddy Grahams Strawberry	433	6.7	73.3	15	23.3	3.3	1.7	300	4	322 500	30		0044000080099	piece:1.2
+Olipop Strawberry Vanilla	14	0	1.8	0	1.4	2.7	0	7	4	960	222	1	0850062639621	can:222
 Pirq Protein + Superfoods - strawberry	62	9.2	1.2	1.8	0	0.3	0.3	108	4	100 322	325	1	0857690008300
-Pop-Tarts Protein Slammin' Strawberry	373	9.8	67.6	6.9	30.4	1	2	265	4	100 110 129 133 150c 322 330 341 415 422 428 450 500	102		0038000330575
-Rxbar Strawberry Peanut Butter	433	30	35	20	26.7	6.7	3.3	400	4		60		0193908008589
+Pop-Tarts Protein Slammin' Strawberry	373	9.8	67.6	6.9	30.4	1	2	265	4	100 110 129 133 150c 322 330 341 415 422 428 450 500	102		0038000330575	pastry:51
+Rxbar Strawberry Peanut Butter	433	30	35	20	26.7	6.7	3.3	400	4		60		0193908008589	bar:60
 Starbucks Refresher Concentrate Strawberry Açaí	56	0	13.3	0	13.3	0	0	0	4	330	180	1	0762111619129
 Stonyfield ORGANIC PROBIOTIC yogurt STRAWBERRY WHOLE MILK	94	3.5	11.8	3.5	9.4	0	2.4	53	4	440	170		0052159000134
-Sunbelt Bakery Soft Baked Bars Sweet Fruit Filling Strawberry Flavored	359	5.1	66.7	9	38.5	5.1	2.6	179	4	171 322 440 471 500	39		0024300031731
-Tillamook Oregon Strawberry Farmstyle Greek Lowfat Yogurt	93	9.3	10	2	8	0	1.3	23	4	412	150		0072830440011
+Sunbelt Bakery Soft Baked Bars Sweet Fruit Filling Strawberry Flavored	359	5.1	66.7	9	38.5	5.1	2.6	179	4	171 322 440 471 500	39		0024300031731	bar:39
+Tillamook Oregon Strawberry Farmstyle Greek Lowfat Yogurt	93	9.3	10	2	8	0	1.3	23	4	412	150		0072830440011	container:150
 Trader Joe's Low Fat Kefir Strawberry	58	3.8	7.5	1	7.5	0	0.6	52	4	440	240	1	00582353
 Trader Joe's Strained Thick & Creamy Greek Yogurt Strawberry	112	8.2	12.9	4.7	10.6	0	2.9	41	4	330	170		00825627
 Belvita Strawberry and Yoghurt	451	7.1	69.2	14.4	25.7	4.2	3	217	4	296 322 330 331 333 422 440 450 500 503	51		7622210296085
 C4 Performance Energy Strawberry Blast	0	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595121759
-Dannon Light + Fit Greek strawberry	53	8	5.3	0	4	0		30	4	202 296 331 950 955	150		0036632032485
+Dannon Light + Fit Greek strawberry	53	8	5.3	0	4	0		30	4	202 296 331 950 955	150		0036632032485	container:150
 Good2grow Strawberry Kiwi Antioxidant Blend Juice	34	0	7.9	0	7.3		0	8	4	330	177	1	0883990661846
-Kashi Strawberry Banana Smoothie Loops Cereal	368	7.9	84.2	4	23.7	10.5	0	395	4	306	38		0018627114727
-Reese's PB&J Strawberry Big Cup	512	8.2	61	26	56	0	11	260	4	129 132 319 322 330	40		0034000455225
+Kashi Strawberry Banana Smoothie Loops Cereal	368	7.9	84.2	4	23.7	10.5	0	395	4	306	38		0018627114727	cup:38
+Reese's PB&J Strawberry Big Cup	512	8.2	61	26	56	0	11	260	4	129 132 319 322 330	40		0034000455225	piece:40
 Sana Fit Granola no added sugar strawberry & cherry	413	8.6	65	12	6.7	13	1.5	60	4	965	100		5900617037213
-Snack pack Juicy Gels Strawberry	91	0	22.8	0	21.7			43	4	129 330 355 407 410	92		0027000419229
-Stonewall Kitchen Strawberry Jam	194	0	50	0	44.4			0	4	330 440	18		0711381000663
+Snack pack Juicy Gels Strawberry	91	0	22.8	0	21.7			43	4	129 330 355 407 410	92		0027000419229	gel snack:92
+Stonewall Kitchen Strawberry Jam	194	0	50	0	44.4			0	4	330 440	18		0711381000663	tbsp:18
 Trader Joe's Organic Sparkling Lemon + Strawberry Apple Cider Vinegar Beverage	10	0	2.5	0	2.2			4	4		355	1	00644327
-Darrell Lea Australian Licorice Strawberry	333	3.3	73.3	1.7	36.7		0.7	91	4	296 330 422	30		0811737007510
+Darrell Lea Australian Licorice Strawberry	333	3.3	73.3	1.7	36.7		0.7	91	4	296 330 422	30		0811737007510	piece:6
 Dole Peach In Strawberry Flavour Jelly	72	0	19.5	0	17.9	0.8		24	4	296 297 331 407 410	123		0038900030322
 Welch's Strawberry Kiwi	41	0	9.8	0	9.1	0.2	0	12	4		296		0041800349005
-Yumi Strawberry Super Bar	353	5.9	70.6	10.3	17.6	20.6	0	147	4	306 322 330 440 500	34		0850033324198
-Aldi Strawberry Fruit Spread	200	0	40	0	40	0			4	330 415 440	20		4099100112863
+Yumi Strawberry Super Bar	353	5.9	70.6	10.3	17.6	20.6	0	147	4	306 322 330 440 500	34		0850033324198	bar:34
+Aldi Strawberry Fruit Spread	200	0	40	0	40	0			4	330 415 440	20		4099100112863	tbsp:20
 Annie's Organic Minis Strawberry Mango Cherry	316	0	78.9	0	52.6			211	4	100 330 331 440 903	19		0013562127559
-Chobani Greek Yogurt, Strawberry, Zero Sugar	40	8	3.3	0		0.7		40	4	412 960	150		0818290018298
+Chobani Greek Yogurt, Strawberry, Zero Sugar	40	8	3.3	0		0.7		40	4	412 960	150		0818290018298	container:150
 Chocolate Strawberry Cheerios	389	8.3	80.6	5.6	30.6	8.3	0	500	4	150c 339 340			0016000180055
 Coconut Cult Probiotic Coconut Yogurt Harvest Strawberry	212	3.5	10.6	15.9	8.8	1.8	15.9	18			57		0850007391287
 Kellogg's Kellogs By Kids Strawberry, Apple, Carrot	363	8.5	68	2.8	8.1	16	0.6	92	-				5059319000664
 Mamia Aldi Strawberry fruity bars	289	3.7	50.4	6.6	33.1	7.9	0.7	72	4	440 500	20		4088600547954
 Nu Strawberry banana premium 100% fruit smoothie	51	0.6	11.6	0.5	10	1.8	0.1	0	1		100	1	3556740114011
 Pillsbury Strawberry premium cake mix	372	2.3	81.4	4.7	44.2		1.2	837	4	129 321 330 341 415 460 477 481 500 541			0013300600283
-Pop-Tarts Pop tarts unfrosted strawberry	385	5.2	72.9	9.4	26	1	3.1	365	4	110 129 150c 322 330 341 415 450 500	96		0038000222511
-Pure Protein Strawberry Milkshake	43	9.2	1.5	0.3	0.2	1.2	0	77	4	127 322 340 343 452 466 950 955	325	1	0749826002033
+Pop-Tarts Pop tarts unfrosted strawberry	385	5.2	72.9	9.4	26	1	3.1	365	4	110 129 150c 322 330 341 415 450 500	96		0038000222511	pastry:48
+Pure Protein Strawberry Milkshake	43	9.2	1.5	0.3	0.2	1.2	0	77	4	127 322 340 343 452 466 950 955	325	1	0749826002033	shake:325
 Siggi's STRAWBERRY flavor yogurt	67	9.3	2.7	2	1.3	0	1	23	4	440	150		0850004694701
-Smucker's Low Sugar Strawberry Preserves	147	0	35.3	0	29.4		0	0	4	330 410 440	17		0051500016695
+Smucker's Low Sugar Strawberry Preserves	147	0	35.3	0	29.4		0	0	4	330 410 440	17		0051500016695	tbsp:17
 Atkins Protein-Rich Shake Strawberry	49	4.6	0.6	2.8	0.3	0.3	0.6	65	4	127 133 322 343 407 452 466 950 955	325	1	0637480065078
-Benton’s Jaffa Cake Sweet Strawberry	400	4	72	10	52	0	6	60	4	322 330 331 420 440 471 500 503	25		4061463879929
-Bettergoods Strawberry Champagne Vinaigrette	200	0	23.3	11.7	20	0	1.7	667	4	202 211 415	30	1	0194346188260
+Benton’s Jaffa Cake Sweet Strawberry	400	4	72	10	52	0	6	60	4	322 330 331 420 440 471 500 503	25		4061463879929	cookie:12.5
+Bettergoods Strawberry Champagne Vinaigrette	200	0	23.3	11.7	20	0	1.7	667	4	202 211 415	30	1	0194346188260	tbsp:15
 Bon Appetit Strawberry Cheese Cake Donuts	420	5	55	20	34	1	14	390	4	129 1520 160a 200 202 211 270 281 322 330 331 414 415 422 450 471 481 500 541 570			0035751118346
-Great Value Kiwi Strawberry Drink Mix	0	0	0	0	0	0	0	8750	4	330 331 950 955	3		0078742077123
-Great Value Light Greek Strawberry	53	8	5.3	0	3.3	0.7	0	27	4	296 950 955	150		0078742046136
+Great Value Kiwi Strawberry Drink Mix	0	0	0	0	0	0	0	8750	4	330 331 950 955	3		0078742077123	packet:6
+Great Value Light Greek Strawberry	53	8	5.3	0	3.3	0.7	0	27	4	296 950 955	150		0078742046136	container:150
 Nature's Nectar Orange Strawberry Banana	50	0.4	12.1	0	10.4		0		4				4099100224689
 Noka Superfood Smoothie Strawberry Banana Immune Support	100	4.2	19.2	1.2	14.2	2.5	0	0	4		120		0851554006464
 Yoplait Original Strawberry Low Fat Yogurt	88	2.7	18.6	0.4	12.4	0	0	44	4	428	113		0070470996172
-Yoplait original Strawberry	88	3.5	14.7	1.2	10.6		0.6	56	4	120 428 440	170		0070470409610
-Good & Gather Organic Strawberry & Beet Snack Bar	364	9.1	68.2	9.1	27.3	9.1	0	0	4	422	22		0085239995037
-Great Value Lowfat Strawberry Yogurt	76	2.9	15.3	0.6	12.9	0	0.6	48	4	296 331 407 428	170		0078742143323
+Yoplait original Strawberry	88	3.5	14.7	1.2	10.6		0.6	56	4	120 428 440	170		0070470409610	container:170
+Good & Gather Organic Strawberry & Beet Snack Bar	364	9.1	68.2	9.1	27.3	9.1	0	0	4	422	22		0085239995037	bar:22
+Great Value Lowfat Strawberry Yogurt	76	2.9	15.3	0.6	12.9	0	0.6	48	4	296 331 407 428	170		0078742143323	container:170
 Harvest Hill Beverage Strawberry watermelon juice	50	0	12.1	0	11.2	0	0	8	4	330	240	1	0889497000171
-Nature's Path Organic Berry Strawberry Flavored Toasted Pastries	404	5.8	76.9	7.7	34.6	1.9	3.9	293	4	160c 330 336 500	52		0058449410089
-Nestle nesquick Nesquick flavored powder strawberry	375	0	100	0	91.7	0	0	85	4	160a 170 330 407	12		0028000905682
+Nature's Path Organic Berry Strawberry Flavored Toasted Pastries	404	5.8	76.9	7.7	34.6	1.9	3.9	293	4	160c 330 336 500	52		0058449410089	pastry:52
+Nestle nesquick Nesquick flavored powder strawberry	375	0	100	0	91.7	0	0	85	4	160a 170 330 407	12		0028000905682	tbsp:6
 Stonyfield Organic Kids Strawberry Lowfat Yogurt Smoothie	71	3	11.1	1	9.1	0.2	0.5	45	4	440	92	1	0052159703288
-Stonyfield Organic Whole Milk Strawberry Beet Berry	101	5	12.1	3	9.1	0	2	81	4	440	99		0052159701116
+Stonyfield Organic Whole Milk Strawberry Beet Berry	101	5	12.1	3	9.1	0	2	81	4	440	99		0052159701116	pouch:99
 Welch's Strawberry Kiwi Juice Drink	50	0	12.1	0	11.7		0	11	4	129 330 331 414 445	240	1	0041800453009
 Electrolit ZERO Strawberry Banana	0	0	0	0	0			69	4	325 330 444 445 955	360	1	0887725001297
 Royal Family Strawberry Cheesecake Mochi	355	2.5	72.5	7.5	25	0	2.5	45	-		40		4711931037381
 Toucan Coconut Milk Drink Strawberry Flavor	33	0.4	2	2.5	1.4	0	1.6	45	-		490	1	0850016330062
-Brooklea Xefir Yogurt Strawberry Flavoured Kefir Yogurt	76	4.9	9.7	3	8.3	0	2	43	-		117		4061463657985
+Brooklea Xefir Yogurt Strawberry Flavoured Kefir Yogurt	76	4.9	9.7	3	8.3	0	2	43	-		117		4061463657985	pot:351.4
 Dannon activia lowfat yogurt drink strawberry acai berry	70	3	11	1.5	10		1	0	-				0036632029584
 Gerber Purees strawberry banana yogurt toddler baby food pouches	91	1	21.2	0	17.2		0		4	270 428 440			0015000044992
 Hershey’s milk shake strawberry flavor	88	1.7	16.1	1.8	16.1		1.4	57	-			1	8901071732437
-Häagen-Dazs New York Strawberry Cheesecake	227	3	33.3	15.2	18.2	0	9.1	80	-		132		0074570606863
-Knott's Berry Farm Strawberry Shortbread	421	3.5	56.1	19.3	22.8	1.8	7	228	4	129 211 322 330 440 471	57		0031535595617
+Häagen-Dazs New York Strawberry Cheesecake	227	3	33.3	15.2	18.2	0	9.1	80	-		132		0074570606863	cup:197.9
+Knott's Berry Farm Strawberry Shortbread	421	3.5	56.1	19.3	22.8	1.8	7	228	4	129 211 322 330 440 471	57		0031535595617	pack:57
 Minute Maid Aguas Frescas Juice Beverage Strawberry	19	0	4.7	0	4.7			23	4	202 211 330 385 452 955	473	1	0025000131363
 Organix Soft Oaty Bar Strawberry & Apple	409	5.8	59	15	26		1.8		-				5024121436116
-Prana Overnight Oat & Chia strawberry shortcake	400	10	72	9	26	12	2	0	-		50		0877693005694
-Simple Truth Protein Greek Yogurt Coating Granola Bars Strawberry	378	27	51.4	10.8	18.9	18.9	4.1	338	-		37		0011110153616
-Southern Grove Dried Strawberry	321	0	78.6	0	53.6	3.6	0	0	-		28		4069365430194
-Natures Premium Strawberry and cream fruit pearls	92	1.5	18.5	1.5	16.9	1.5	0	8	4	414 418 440	65		0882193014589
+Prana Overnight Oat & Chia strawberry shortcake	400	10	72	9	26	12	2	0	-		50		0877693005694	cup:150.2
+Simple Truth Protein Greek Yogurt Coating Granola Bars Strawberry	378	27	51.4	10.8	18.9	18.9	4.1	338	-		37		0011110153616	bar:37
+Southern Grove Dried Strawberry	321	0	78.6	0	53.6	3.6	0	0	-		28		4069365430194	pouch:28
+Natures Premium Strawberry and cream fruit pearls	92	1.5	18.5	1.5	16.9	1.5	0	8	4	414 418 440	65		0882193014589	cup:65
 Tiptree Strawberry Preserve With Champagne	270	0	66	0	65		0	0	-				0043647737014
-Great Value Strawberry Banana Gelatin Dessert	250	80	0	0	0	0	0	2000	4	129 297 355 428 950	2		0078742228358
+Great Value Strawberry Banana Gelatin Dessert	250	80	0	0	0	0	0	2000	4	129 297 355 428 950	2		0078742228358	package:10
 Plum mighty 4 tots snacks strawberry kale amaranth	62	2.6	12.4	0.4	7.1	1.8	0	9	1	330	113		0846675005373
-Watermelon, grape, strawberry fruit-flavored snacks	348	0	78.3	2.2	47.8	0	0	65	4	110 129 133 330 331 903 905 905a	23		0078742013756
-Simple Truth Oatmilk Strawberry Ice Cream	170	0	25	8	15	4	8	40	-		100		0011110146038
+Watermelon, grape, strawberry fruit-flavored snacks	348	0	78.3	2.2	47.8	0	0	65	4	110 129 133 330 331 903 905 905a	23		0078742013756	pouch:23
+Simple Truth Oatmilk Strawberry Ice Cream	170	0	25	8	15	4	8	40	-		100		0011110146038	cup:149.9
 Mini fruit bars apple + strawberry	300	0	60	0	50	10	0	75			100		0810090990255
 Natures Nectar Strawberry Guava Mojito Mocktail	40	0	10.1	0	9.7	0.4	0	0	-		227		4061462531163
-Premier Protein Strawberry Milkshake	359	76.9	5.1	5.1	2.6	2.6	2.6	410	-		39		0643843805311
-Strawberry - Naked Whey Naked Whey	405	67.6	21.6	5.4	18.9	2.7	1.4	203	-		37		0850042128169
-Strawberry Frozen Dessert	211	0.8	31.7	8.1	17.9	4.1	6.5	85	-		123		00678308
+Premier Protein Strawberry Milkshake	359	76.9	5.1	5.1	2.6	2.6	2.6	410	-		39		0643843805311	scoop:19.5
+Strawberry - Naked Whey Naked Whey	405	67.6	21.6	5.4	18.9	2.7	1.4	203	-		37		0850042128169	scoop:18.5
+Strawberry Frozen Dessert	211	0.8	31.7	8.1	17.9	4.1	6.5	85	-		123		00678308	cup:184.5
 Oikos Pro Strawberry And Banana Yogurt	57	8	4.3	0.8	3.7		0.5	0	-				10520938
-Clancy’s Strawberry Yogurt Covered Pretzels	467	3.3	73.3	20	46.7		15	333	-		30		4061461901332
-Lala Strawberry Low Fat Milk	62	3.3	9.6	1	9.6		0.6	46	-		240	1	0819393021383
-Danone Actimel Strawberry	72	2.8	11	1.4	11	1	1	39	4	330 331	100		5410146407024
+Clancy’s Strawberry Yogurt Covered Pretzels	467	3.3	73.3	20	46.7		15	333	-		30		4061461901332	pretzel:5
+Lala Strawberry Low Fat Milk	62	3.3	9.6	1	9.6		0.6	46	-		240	1	0819393021383	oml:10
+Danone Actimel Strawberry	72	2.8	11	1.4	11	1	1	39	4	330 331	100		5410146407024	bottle:100
 Grandessa Strawberry jam	245	0.6	61	0.5	47		0.1		4	440	15		4088600321158
 Organix Strawberry rice cake clouds	383	6.5	86	0.9	8.6	3	0.1	28	1				5024121805127
 Crownfield Strawberry Crisp (Lidl)	403	7.3	65.6	11.1	18	5.5	4.5	8	4				20175092
 Yoplait Petits Filous Fromage Frais, Strawberry & Apricot	88	5.3	10.4	2.4	9.9	0	1.6	48	4				3329770051577
-Müller Strawberry deliciously creamy yogurt	105	4.3	12.4	3.9	12	2.4	2.5	67	4	330 412 440	136		4025500277239
+Müller Strawberry deliciously creamy yogurt	105	4.3	12.4	3.9	12	2.4	2.5	67	4	330 412 440	136		4025500277239	pot:136
 Alpro Strawberry Yoghurt	63	3.6	7	2	6.6	1	0.3	44	4	270 304 306 331 412 440			5411188141525
-Danone Skyr (Strawberry)	61	6	8.7	0.2	8.5		0.1	47	4	440	270		5060360508795
+Danone Skyr (Strawberry)	61	6	8.7	0.2	8.5		0.1	47	4	440	270		5060360508795	bottle:270
 Maribel Strawberry vanilla extra jam	237	0.3	57.5	0.1	57.5	1.3	0.1	4	4	440			4335619109896
 Chobani No Sugar Added Greek Yogurt Strawberry	66	8.1	4.2	1.7	2.9	0.2	1.1	33	-		150		9310653107126
 Jordans Morning/Matin Granola - Strawberry & Blueberry	418	10.9	67.3	10.9	18.2	4	1.8	9	4		55		0737282354575
@@ -534,12 +534,12 @@ President's Choice Crispy Snacks with Strawberry Filling	400	4	76	8	24	8	2	280	4
 Danone Creamy Strawberry	90	3	16	1.5	13	0	1	46	4	440	100		0056800528015
 Hartley's Strawberry Jelly	66	1.2	15	0.5	14		0.1	40	4	100 120 260 330 331 428	150		5000354160899
 Orange Strawberry Sunny D	24	0	6.4	0	6	0	0	48	4	202 296 330 385 452 466 900 900a 955	250	1	0050200585302
-Powerade Strawberry Lemonade	21	0	5.8	0	5.8	0	0	68	4	129 330 331 340 385	710	1	06749002
+Powerade Strawberry Lemonade	21	0	5.8	0	5.8	0	0	68	4	129 330 331 340 385	710	1	06749002	bottle:710
 Righteous Dairy Free Strawberry Rhubarb Sorbetto	150	0.4	39	0	33	1	0	0	4	412 417	188	1	0812827003375
 Strawberry Sparkling Fruit2O	0	0	0.2	0	0	0	0	0	4	212 296 330 385 955	502	1	0019063001176
 Applesnax Apple & Strawberry Fruit Snack	50	0.2	12.2	0	8.9	0	0	0	1		90		0055369903011
 Bakoma Protein Yogurt: Strawberry	76	8.7	7.1	1.5	6.7		1.1	60	4	955	230		5900197030895
-Great Value Walmart Strawberry Yogurt Protein Bars	405	29.7	48.6	10.8	21.6	2.7	5.4	311	4	322 330 422	37		0628915828108
+Great Value Walmart Strawberry Yogurt Protein Bars	405	29.7	48.6	10.8	21.6	2.7	5.4	311	4	322 330 422	37		0628915828108	bar:37
 Orbitz Blueberry Melon Strawberry Lava Lamp SODA Drink	43	0	11	0	10	0	0	2	4	330 331 415 418	300	1	0066479838308
 Organic Meadow Organic Whole Milk Yogourt Strawberry	80	3	11	3	7	0	1.5		4	440			0062325753801
 7 Select Kiwi Strawberry Sparkling Soda	39	0	9.6	0	9.6	0	0	8	4	102 133 211 330	355	1	0421401014722
@@ -550,22 +550,22 @@ Cal & Gary's Strawberry Ice Cream	122	2.1	12.2	6.9	11.7	0	4.8	19	4	407 412 417	1
 Cal & Gary's Strawberry Sorbet	85	0.2	21.8	0	18.1	0.5	0	0	4	412 417	188	1	0685666007848
 Carnaby Sweet Strawberry Puffs	325	5	75	0	55	0	0	25	4	129 171 330 420 428	40		0057800869108
 Chapman's Strawberry Shortcake Premium Ice Cream	117	0.5	17.6	5.3	11.2	0	3.2	19	4	211 330 406 407 410 412 440 466 471	188	1	0062942002788
-Chapman's The Only Strawberry Super Premium Plus Ice Cream	181	1.1	25	8	19.7	0.5	5.3	21	4	406 410 412 440	188	1	0062942005536
+Chapman's The Only Strawberry Super Premium Plus Ice Cream	181	1.1	25	8	19.7	0.5	5.3	21	4	406 410 412 440	188	1	0062942005536	pint:494.7
 Compliments Strawberry Cereal Bars	342	5.3	65.8	7.9	28.9	5.3	0.8	263	4	129 202 281 296 322 330 401 415 422 452 460 466 501	38		0055742346022
 Compliments Strawberry Puffs	341	4.9	82.9	0	58.5	0	0	24	4	330 428 440	41		0055742562392
 Compliments Strawberry jam	133	0.7	33.3	0	33.3				4	330 410 440	15	1	0055742548242
 Compliments Strawberry-Flavoured Sundae Syrup	367	0.7	91.7	0	61.7	0	0	25	4	211 330 415	60	1	0055742559026
 Dairyland Strawberry Milk Beverage	64	2.8	10.4	1	10.4	0	0.6	72	4	407	250	1	0068700305061
-Drumstick Strawberry Cheesecake Frozen Dessert	117	1.1	19.7	3.7	14.9	0	3.2	59	4	270 330 407 440 466 471 500	188	1	0055000208840
+Drumstick Strawberry Cheesecake Frozen Dessert	117	1.1	19.7	3.7	14.9	0	3.2	59	4	270 330 407 440 466 471 500	188	1	0055000208840	cup:250.7
 E.D.Smith Rhubarb Strawberry Pie Filling	133	0.1	34.9	0	28.9	1.2	0	48	4	129 330	83	1	0067200003330
-Electrolit Strawberry-Kiwi Electrolyte Beverage	21	0	5	0	5	0	0	69	4	129 296 325	625	1	0887725000887
+Electrolit Strawberry-Kiwi Electrolyte Beverage	21	0	5	0	5	0	0	69	4	129 296 325	625	1	0887725000887	bottle:625
 Fruitopia Strawberry Passion Awareness	36	0	9.6	0	9.2	0	0	8	4	330	250	1	0059600070173
-Gatorade Kiwi Strawberry Electrolyte Water Beverage	0	0	0	0	0	0	0	52	4	202 330 385 435 452 950 955	591	1	0057271164177
+Gatorade Kiwi Strawberry Electrolyte Water Beverage	0	0	0	0	0	0	0	52	4	202 330 385 435 452 950 955	591	1	0057271164177	bottle:591
 Happy Reindeer Strawberry Licorice	350	2.5	80	3.8	55	0	2.5	12	4	322 330 415 903	40		0190098832031
 Hartley's Strawberry Jam	243	0.5	60	0.5	59	0	0	12	4	440			5060391624433
 Hershey's Delicious Strawberry Flavour Syrup	253	0	62	0	57	0	0	19	4	129 211 330 415	79		0056600903180
 Häagen-Dazs Strawberry Cheesecake exträaz Ice Cream	223	2.7	25	12.8	20.2	0	8	66	4	330 500	188	1	0055000205801
-Koala Strawberry Creme Cable Candy	375	2.5	85	3.8	60	0	2.5	162	4	129 202 270 325 330 331 428 471	40		0055656004629
+Koala Strawberry Creme Cable Candy	375	2.5	85	3.8	60	0	2.5	162	4	129 202 270 325 330 331 428 471	40		0055656004629	piece:10
 Lady Sarah Strawberry Flavoured Cream Filled Wafers	500	3.3	73.3	23.3	53.3	0	10	67	4	1101 223 296 322 500	30		0063517038720
 Milk 2 Go 1% M.F. Strawberry Partly Skimmed Milk	61	3.2	9.5	1.1	9.5	0	0.6	74	4	407 412	473	1	0068700100215
 Muji Strawberry Marshmallow	336	2.8	79.9	0.6	53.6	0	0	36	-				4550182603453
@@ -574,49 +574,49 @@ Naked Strawberry banana juice smoothie	61	0.3	14.5	0	8.4	1	0	0	4		296	1	00825920
 Nestlé Strawberry Scoop Milk Chocolate Bar	548	4.8	61.9	31	59.5	0	16.7	83	4	322 476	42		0059800745901
 Nestlé Strawberry Smarties	467	4.4	77.8	15.6	73.3	2.2	8.9	44	4	163 322 476 903	45		05987237
 Nutrifresh Basil Seed Drink with Strawberry Flavour	21	0	4.8	0	3.8	0	0	9	4	129 330 418 955	290	1	8855044052292
-Oasis Smoothie Strawberry Banana	44	0.4	10.4	0	8.8	0.4	0	8	4		250	1	0067311192121
+Oasis Smoothie Strawberry Banana	44	0.4	10.4	0	8.8	0.4	0	8	4		250	1	0067311192121	cup:250
 Panda Natural Strawberry Licorice	110	1	24	0	16			40	4		32		0075172079475
-Prime Strawberry Banana Hydration Drink	4	0.2	0.6	0	0.4	0	0	4	4	330 340 414 445 950 955	500	1	0810116124312
+Prime Strawberry Banana Hydration Drink	4	0.2	0.6	0	0.4	0	0	4	4	330 340 414 445 950 955	500	1	0810116124312	bottle:500
 Prime Strawberry Watermelon Energy Drink	3	0	0.8	0	0	0	0	15	4	202 211 327 330 950 955	355	1	0850040427783
-Red Bull Sugarfree Apricot-Strawberry Energy Drink	3	0	0	0	0	0	0	56	4	163 330 331 415 950 955	355	1	0629071001374
-Rockstar Strawberry Energy Drink	59	0	14.6	0	14.6	0	0	4	4	129 202 211 330	473	1	0818094009164
-Smucker's Peanut Butter & Strawberry Spread Sandwiches	362	10.3	48.3	15.5	17.2	3.4	3.4	379	4	202 330 440 471	58		0051500175200
+Red Bull Sugarfree Apricot-Strawberry Energy Drink	3	0	0	0	0	0	0	56	4	163 330 331 415 950 955	355	1	0629071001374	can:355
+Rockstar Strawberry Energy Drink	59	0	14.6	0	14.6	0	0	4	4	129 202 211 330	473	1	0818094009164	can:473
+Smucker's Peanut Butter & Strawberry Spread Sandwiches	362	10.3	48.3	15.5	17.2	3.4	3.4	379	4	202 330 440 471	58		0051500175200	sandwich:58
 Snapple Kiwi Strawberry Fruit Beverage	40	0	9.7	0	9.5	0	0	3	4	330 414 445	473	1	0076183004340
 SunRype Apple Strawberry Banana Carrot Fruit to Go	321	1.4	78.6	0	64.3	7.1	0	71	4	440	14		0061522023977
 Sweet Shoppe Strawberry Filled Candy	389	0	100	0	72.2	0	0	28	4	129 133 330 440	18		0667888091522
 Sweet Sixteen Sour Filled Strawberry Classic Little Licorices	350	2.5	85	1.2	70	0	0	125	4	129 270 296 325 330 331 422 428 471	40		0771665719261
-Toaster Strudel Strawberry Flavour Pastries with Cream Cheese Style Filling	315	3.7	48.1	13	16.7	1.9	4.6	296	4	129 133 150c 202 211 270 331 410 412 415 435 471 491 500	54		0069052712019
-Twizzlers Strawberry Twists	333	2.8	77.8	1.4	38.9	0	0.8	208	4	129 322 330 905 905a	36		0056600825024
-Vitaminwater Blueberry Strawberry Nutrient Enhanced Water Beverage	22	0	5.4	0	5.2	0	0	46	4	330 422	591	1	0786162651600
+Toaster Strudel Strawberry Flavour Pastries with Cream Cheese Style Filling	315	3.7	48.1	13	16.7	1.9	4.6	296	4	129 133 150c 202 211 270 331 410 412 415 435 471 491 500	54		0069052712019	pastry:54
+Twizzlers Strawberry Twists	333	2.8	77.8	1.4	38.9	0	0.8	208	4	129 322 330 905 905a	36		0056600825024	piece:9
+Vitaminwater Blueberry Strawberry Nutrient Enhanced Water Beverage	22	0	5.4	0	5.2	0	0	46	4	330 422	591	1	0786162651600	bottle:591
 Smucker's Double Fruit Strawberry	133	0.7	33.3	0	33.3	0	0	7	4	110 129 202 330 410 440 471	15	1	0051500051757
 Nexba Kombucha Strawberry & Peach	2	0	0	0	0	0	0	8	4	330 960 968		1	5060770730274
 Stur Strawberry Watermelon Liquid Water Enhancer	0	0	0	0	0		0	0	4	296 330 960		1	0853471004318
-Activia Strawberry Lactose Free Yogurt	78	3.5	12.2	2.2	8.7	0	1.3	43	4	296 331 428	115		0056800091298
+Activia Strawberry Lactose Free Yogurt	78	3.5	12.2	2.2	8.7	0	1.3	43	4	296 331 428	115		0056800091298	cup:230
 Bodyarmor Strawberry Banana Hydration Drink	25	0	6.1	0	6.1	0	0	6	4	330 340 414 445	473	1	0067000012327
 Bodyarmor Strawberry Grape Hydration Drink	25	0	6.1	0	6.1	0	0	6	4	330 340	473	1	0067000012303
 Double fruits Strawberry regular	267	0.7	66.7	0	60	0	0	33	4	211 330 412	15	1	0069848062700
 Fluffy Stuff Strawberry Snow Balls Cotton Candy	383	0	100	0	100	0	0	0	4		60		0062851523305
 Folláin Strawberry Spread	157	0.5	40	0	37	17		0	4	440	50		5099682001271
 Jack 'n Jill Dewberry (R) Strawberry 33g	485	3	69.7	21.2	33.3	0	12.1	273	4	129 319 322 330 332 422 440	33		4800016113048
-Klondike Strawberry & Vanilla Frozen Dessert Cone	122	0.6	18.9	5	12.2	1.1	4.4	22	4	322 330 340 407 410 412 440 442 471	180	1	0058779143589
+Klondike Strawberry & Vanilla Frozen Dessert Cone	122	0.6	18.9	5	12.2	1.1	4.4	22	4	322 330 340 407 410 412 440 442 471	180	1	0058779143589	cone:180
 Made Good Organic Chewy Granola Bar - Strawberry	417	8.3	70.8	10.4	25	8.3	1.2	42	4	406	24		0687456211053
-Onken naked STRAWBERRY	88	4	11	2.8	11	1.7	1.7	28	3		110		7610900229420
+Onken naked STRAWBERRY	88	4	11	2.8	11	1.7	1.7	28	3		110		7610900229420	pouch:110
 President's Choice Pure Strawberry	333	0	86.7	0	66.7	0	0	0	4	330 440	15	1	0060383860387
-Québon 1% Strawberry Milk	66	3.2	11.2	1.1	11	0	0.6	38	4	129 407	473	1	0055872103175
+Québon 1% Strawberry Milk	66	3.2	11.2	1.1	11	0	0.6	38	4	129 407	473	1	0055872103175	container:473
 Snack Pack Strawberry-Orange	4	0	1	0	0	0	0	40	4	110 129 330 355 407 410 415 955	99		0058807412366
 Strawberry Blonde Bakery Carrot Cake	308	1.9	66.4	8.7	32.7	1.9	2.9	327	4	150c 1510 1520 270 322 330 407 415 460 471 500	52		0628451167334
 Yoplait Yop strawberry raspberry lactose free	65	3	10.5	1	9.5	0	0.5		4			1	0056920131737
 Uncle Tobys OVERNIGHT OAT SACHETS Strawberry & Vanilla Flavour	382	11.1	63.7	7.4	17.1	7.4	1.4	14	4		35		9300605162242
-Myprotein CLEAR Whey Isolate Strawberry	360	76.9	0	0				38	4	950 955	26		5056379507799
+Myprotein CLEAR Whey Isolate Strawberry	360	76.9	0	0				38	4	950 955	26		5056379507799	scoop:26
 Sparkling Ice Starburst Strawberry flavoured sparkling water-based beverage	2	0	0	0	0	0	0	2	4	129 212 330 385 414 445 955	503	1	0016571960667
 Brooklea Greek Authentic Yogurt with Strawberry	77	8.5	10.4	0	9.2	0.3	0	42	4	440	150		4088600180762
-Iögo Creamy Strawberry Yogurt	86	3.4	14.3	1.4	12	0	0.9	51	4	331 428 440	175		0629025410139
+Iögo Creamy Strawberry Yogurt	86	3.4	14.3	1.4	12	0	0.9	51	4	331 428 440	175		0629025410139	cup:233.3
 Potchi Strawberry Cream	338	0	81.5	0	51.9		0	0	-				4800818808906
-Rockstar Strawberry Peach Punch	59	0	14.4	0	14.4		0	5	4	129 202 211 330 331	473	1	0069000161418
+Rockstar Strawberry Peach Punch	59	0	14.4	0	14.4		0	5	4	129 202 211 330 331	473	1	0069000161418	can:473
 Compliments Strawberry Shortcake Ice Cream	101	1.6	17	2.7	12.8	0	1.9	40	-		188	1	0055742557220
 Crofters Strawberry Jam	200	0.7	53.3	0	46.7	0	0	33	4	330 440	15	1	0067275007547
-E.D. Smith Triple Fruits Strawberry with Raspberry & Plum	167	0	40	0	40	0	0	33			15	1	0067200001558
-Iögo Creamy DUO Strawberry Peach	78	3.5	13.9	1.3	10.4		0.9	39	4	160a 440	115		0629025404688
+E.D. Smith Triple Fruits Strawberry with Raspberry & Plum	167	0	40	0	40	0	0	33			15	1	0067200001558	tbspoon:15
+Iögo Creamy DUO Strawberry Peach	78	3.5	13.9	1.3	10.4		0.9	39	4	160a 440	115		0629025404688	cup:230
 Nestlé Drumstick Strawberry Cheesecake Cones	154	2.3	24.6	5.4	17.7	0.8	3.8	54	-		130	1	0055000174558
 Organic Meadows Organic Strawberry Ice Cream	154	3.2	14.4	9.6	13.3	0	5.9	43	4		188	1	0062325610067
 Parle Fab strawberry	520	4	68	24	40	0	12	140	-		25		8901719656712
@@ -625,27 +625,27 @@ Strawberry Milkshake	45	8.5	1.1	0.7	0.3	0.3	0	38	4	322 418 466 950 955	355	1	085
 Gourmet puffies Strawberry Banana	357	14.3	71.4	2.9	14.3	14.3		0	4		7		0628619881164
 Made Good Strawberry Crispy Square	409	4.5	77.2	9	52.8		4.5	136	4	415			0687456213385
 Of&G Organic strawberry powder	391	6.2	62.5	15.6	0			0	3	392	6		0810024401833
-Pure Protein Strawberry Greek Yogurt Protein Bar	360	40	38	8	8	2	5	230	4	270 306 330 422 428 466 955 965	50		0067002309623
+Pure Protein Strawberry Greek Yogurt Protein Bar	360	40	38	8	8	2	5	230	4	270 306 330 422 428 466 955 965	50		0067002309623	bar:50
 GoGo SqueeZ Organic Variety Pack (Apple Strawberry Kiwi Banana/Apple Pineapple	50	0.4	13.3	0	10	2.2	0	0	-				0848860049186
 No Name Neapolitan Chocolate, Vanilla And Strawberry Flavoured Ice Milk	74	0.5	14.4	1.6	9.6		1.1		4	162 407 412 415 433			0060383132828
 Right Roy’s Diary Free Strawberry Rhubarb Sorbetto	80	0.2	20.7	0	17.6	0.5	0	0	-		188	1	0812827004679
-Selection Strawberry Cheese Puff Pastry Food Bites	344	4.7	39.1	18.8	12.5	1.6	7.8	180	4	129 160b 171 202 211 270 330 331 407 410 412 415	64		0059749971980
+Selection Strawberry Cheese Puff Pastry Food Bites	344	4.7	39.1	18.8	12.5	1.6	7.8	180	4	129 160b 171 202 211 270 330 331 407 410 412 415	64		0059749971980	bite:21.3
 Strawberry Milk	64	2.8	10.8	1	10	0	0.6	38	4	407	250	1	0055872113174
 evive smoothie cubes VIVA Banana, Strawberry & Dragon Fruit	81	4.4	15.6	0.7	9.6	3	0.1	100	4	960	135		0628110947079
 Ben & Jerry's Strawberry Cheezecake	217	1.1	33.9	8.9	20.6	0.6	5	78	-		180		0076840004454
 Compliments Jam pure strawberry	333	0.7	86.7	0	60				-		15	1	0055742344523
-Compliments Strawberry Rhubarb Pie	292	2.7	37.2	15	15	0.9	6.2	159	-		113		0055742575217
+Compliments Strawberry Rhubarb Pie	292	2.7	37.2	15	15	0.9	6.2	159	-		113		0055742575217	pie:676.6
 Crystal Light Liquid Drink Mix strawberry lemonbabe	0	0	0	0	0		0	120	4	129 330 331 392 414 955			06812014
 Dare Strawberry Cookies	464	3.6	71.4	17.9	46.4		14.3	196	-				0063348005540
 E.D. Smith Strawberry with Raspberry & Plum No Sugar Added	133	0	33.3	0	26.7				-		15	1	0067200002333
 Earths Best Erath best sunny days strawberry	368	5.3	63.2	7.9	26.3	0	0	263	-				0023923236196
-Evive Strawberry Frappé	153	10	17.3	5.3	9.3	2.7	1	133	-		150		0628110947260
-Glutino Oats & Chocolatey Strawberry Flavour	371	2.9	74.3	10	22.9	22.9	5.7	229	-		35		0065633231597
-Goldfish Strawberry Shortcake Flavored Grahams	433	3.3	70	16.7	26.7	3.3	3.3	467	-		30		0014100289999
-Irrésistible SKYR Strawberry	90	9	9	2	8	0	1	45	-		100		0059749969215
+Evive Strawberry Frappé	153	10	17.3	5.3	9.3	2.7	1	133	-		150		0628110947260	rondelle:150
+Glutino Oats & Chocolatey Strawberry Flavour	371	2.9	74.3	10	22.9	22.9	5.7	229	-		35		0065633231597	bar:35
+Goldfish Strawberry Shortcake Flavored Grahams	433	3.3	70	16.7	26.7	3.3	3.3	467	-		30		0014100289999	cup:60
+Irrésistible SKYR Strawberry	90	9	9	2	8	0	1	45	-		100		0059749969215	container:100
 Irrésistibles Strawberry Fraises	45	0	11	0	10		0	0	-				0059749962568
-Kellogg's Eggo Thick & Fluffy Strawberry Delight Belgian Style Waffles	291	5.5	47.3	10.9	16.4	1.8	2.7	436	-		55		0064100142404
-Krema Strawberry Delight Yogurt	148	2.6	15.7	7.8	12.2	0	5.2	39	-		115		0059161554457
+Kellogg's Eggo Thick & Fluffy Strawberry Delight Belgian Style Waffles	291	5.5	47.3	10.9	16.4	1.8	2.7	436	-		55		0064100142404	waffle:55
+Krema Strawberry Delight Yogurt	148	2.6	15.7	7.8	12.2	0	5.2	39	-		115		0059161554457	cup:230
 Meiji Hello Panda - Strawberry	524	4.8	61.9	28.6	28.6	0	14.3	357	-				0072320153018
 Milk 2 Go Strawberry Partly Skimmed Milk	61	3.2	9.7	1	9.4		0.6	74	-			1	0068700106385
 Parents' Choice Organic Banana, Strawberry & Beetroot Juice Baby Food Purée	110	0	27	0.1	22	2	0	0	-				0628915178050
@@ -653,53 +653,53 @@ Peace Tea Strawberry Lemonade	24	0	5.8	0	5.2		0		-				0067000010835
 President's Choice Unsweetened Apple Strawberry Sauce	45	1	11	0	9	1			-		100	1	0060383200626
 Strawberry Crush	51	0	12.4	0	12.4			20	-		375	1	05656200
 Strawberry flavoured cream wafers	567	0	56.7	36.7	33.3		26.7	133	-				6291007500370
-Sweet Nutrition Strawberry Cheesecake Soft Baked Protein Cookies	514	22.9	20	37.1	14.3	2.9	20	457	-		35		0628678859142
+Sweet Nutrition Strawberry Cheesecake Soft Baked Protein Cookies	514	22.9	20	37.1	14.3	2.9	20	457	-		35		0628678859142	biscuit:11.7
 Tonys Strawberry Chocolate	500	10	50	30	10	0	0	100	-		10		6932066906948
 Yoplait Source Yogurt Strawberry Peach Fieldberry Raspberry	40	4	6	0	4			55	-		100		0056920060716
 Yumearth Organic Licorice Strawberry	350	2.5	80	3.8	50		1.2	62	-				0810165018600
 Activia Strawberry Probiotic Yogurt	80	4	12	2	10	0	1.5	45	-		100		0056800513943
 Clouditz Mini Strawberry Filled Biscuits	467	6.7	66.7	23.3	36.7	3.3	13.3	250	-		30		0850064550016
 Daryl's Bar Strawberry Cream	417	40.7	29.6	16.7		9.3			-		54		0628055751267
-Sour Patch Kids Strawberry	359	0	89.7	0	76.9	0	0	77	-		39		0057700017753
+Sour Patch Kids Strawberry	359	0	89.7	0	76.9	0	0	77	-		39		0057700017753	piece:3.5
 GoGo SqueeZ Variety Pack (Apple Apple, Apple Strawberry, Apple Banana) Fruit Sauce	67	0.3	17.8	0.4	14.4	3.3	0	0	-				0848860047809
 Gogo Quinoa Strawberry Pops	367	6.7	83.3	1.7	23.3	13.3	0.3		-				0885320010768
 Kiju Strawberry Watermelon Juice	20	0	5.2	0	4.4		0		-			1	0189727001269
-Nature's Path Frosted Berry Strawberry Toaster Pastries	404	5.8	75	7.7	36.5	0	3.8	269	-		52		0058449188087
+Nature's Path Frosted Berry Strawberry Toaster Pastries	404	5.8	75	7.7	36.5	0	3.8	269	-		52		0058449188087	pastry:52
 Once Upon a Farm Organic Dairy-Free Smoothie Strawberry Banana	95	2.9	14.3	3.3	9.5	1.9	1		-				0810003511058
-Irresistibles Ice Cream Sandwich, Strawberry	133	3.3	16.7	6.7	12.2	1.1	1.7	33	-		90	1	0059749995566
+Irresistibles Ice Cream Sandwich, Strawberry	133	3.3	16.7	6.7	12.2	1.1	1.7	33	-		90	1	0059749995566	sandwich:90
 Righteous Chocolate Dipped Strawberry Gelato	117	2.1	18.1	4.3	17	0.5	2.7	27	-		188	1	0812827004709
 Apple zucchini spinach strawberry	47	1.6	11.7	0	7.8	1.6	0	0	-				0628915178067
 Banana and strawberry	379	7.7	85.6	0	85.3	0	0		-				5352101750199
-Blessed Strawberry Mylk	401	71.9	6.2	7.8	0	3.1	0.9	1250	-		32		0628233390004
+Blessed Strawberry Mylk	401	71.9	6.2	7.8	0	3.1	0.9	1250	-		32		0628233390004	mesure:32
 Britannia Treat Buzzy Strawberry	516	6.5	67.7	22.6	35.5	0	12.9	210	-				8901063166059
-Cliff Blocks Energy Chews Strawberry	317	1.7	78.3	0	38.3	1.7	0	167	-		60		0722252101174
+Cliff Blocks Energy Chews Strawberry	317	1.7	78.3	0	38.3	1.7	0	167	-		60		0722252101174	packet:60
 CoolWay Strawberry Cheesecake Frozen Dessert	120	9.3	21.3	2.7	16	2.1	2	60	-		188		0628055401322
 Dora Strawberry and Blueberry Jam	167	0	40	0	33.3		0	0	-				0064819327369
-Eggo Protein Strawberry Blast	271	14.3	32.9	8.6	10	1.4	2.9	414	-		70		0064100150416
-General Mills Chocolate And Strawberry Flavoured	395	10.5	81.6	5.3	28.9	7.9	1.1	500	-		38		0065633216549
-General Mills Strawberry Lucky Charms	389	8.3	83.3	4.2	33.3	5.6	0.8	611	-		36		0065633234697
-Glucerna Diabetes Meal Replacement, Strawberry	95	4.8	11.8	3.7	1.4	2.4	0.3	105	-		237		0055325004097
+Eggo Protein Strawberry Blast	271	14.3	32.9	8.6	10	1.4	2.9	414	-		70		0064100150416	waffle:35
+General Mills Chocolate And Strawberry Flavoured	395	10.5	81.6	5.3	28.9	7.9	1.1	500	-		38		0065633216549	cup:38
+General Mills Strawberry Lucky Charms	389	8.3	83.3	4.2	33.3	5.6	0.8	611	-		36		0065633234697	cup:36
+Glucerna Diabetes Meal Replacement, Strawberry	95	4.8	11.8	3.7	1.4	2.4	0.3	105	-		237		0055325004097	bottle:237
 Good White Chocolate Strawberry	425	17.5	40	30	0	27.5	12.5	162	-				0840659001450
 Greaves Pure Strawberry Jam	333	0	86.7	0	86.7		0	0	-				0772064250140
 Irrésistibles Orange, strawberry & bannana	48	0	11.6	0	10.8		0		-				0059749954709
-Kiju Strawberry Watermelon Fruit Juice	20	0	5	0	4	0		5	-		200	1	0189727000569
-La Petite Bretonne Strawberry & Cheese Danish	394	7	54.9	15.5	15.5	1.4	6.3	85	-		71		0055598622103
+Kiju Strawberry Watermelon Fruit Juice	20	0	5	0	4	0		5	-		200	1	0189727000569	box:200
+La Petite Bretonne Strawberry & Cheese Danish	394	7	54.9	15.5	15.5	1.4	6.3	85	-		71		0055598622103	danish:142
 Life Smart Mieux être Strawberry Vanilla Icelandic Style Yogourt	112	6.2	17.5	1.2	12.5	0	0.6	50	-				0059749982597
-Maeil Biofeel Strawberry	63	1.6	14.3	0	12.7	0	0	16	-		63	1	0765444406312
+Maeil Biofeel Strawberry	63	1.6	14.3	0	12.7	0	0	16	-		63	1	0765444406312	bottle:63
 Monster rehab strawberry lemonade	5	0	1.5	0	0.7		0	39301	-		458	1	0070847039020
 Pacific Strawberry Yogurt	97	4	11.4	4	8	0	2.9		4	440			0813006000260
 President's Choice 100% Juice Blend Banana Strawberry	45	0.5	11	0	9		0		-				0060383201012
 President's Choice Banana Strawberry Smoothie melts	333	5	83.3	0	66.7	16.7	0	0	-				0060383202477
-President's Choice Blue Menu Twice the Fruit Strawberry & Rhubarb	119	0.5	28.6	0	23.8				-		21		0060383781262
+President's Choice Blue Menu Twice the Fruit Strawberry & Rhubarb	119	0.5	28.6	0	23.8				-		21		0060383781262	tbsp:21
 President's Choice British columbia strawberry fruit spread	333	0.7	86.7	0	66.7	0			-				0060383142896
 President's Choice Kéfir Strawberry	69	4.3	11.2	1.1	10.1		0.8	43	-		188	1	0060383138004
-Prime Strawberry Watermelon Hydration+ Stick	222	0	66.7	0	22.2	0	0	333	-		9		0810116123285
-Rockstar Strawberry Lime Energy Drink	2	0	0.2	0	0	0	0	44	-		473	1	0069000162842
+Prime Strawberry Watermelon Hydration+ Stick	222	0	66.7	0	22.2	0	0	333	-		9		0810116123285	stick:9
+Rockstar Strawberry Lime Energy Drink	2	0	0.2	0	0	0	0	44	-		473	1	0069000162842	mg:473
 Selection Apple Strawberry Snack	80	0.2	20.8	0	18.4	0.8	0	0	-		125	1	0059749978125
-Sparkling Ice Strawberry Watermelon	0	0	0	0	0	0	0	2	-		503	1	0016571960650
+Sparkling Ice Strawberry Watermelon	0	0	0	0	0	0	0	2	-		503	1	0016571960650	bouteille:503
 Strawberry serenity	12	0	3.3	0	3.3	0	0	0					0722430400174
 SunRype Fruit Plus Veggies strawberry banana	44	0.4	11.2	0	10	0.4	0		-				0057961020455
-Sweet Bandit Sour Ooze Strawberry	342	0	86	0	24.6	0	0	13	-		114		0060631929965
+Sweet Bandit Sour Ooze Strawberry	342	0	86	0	24.6	0	0	13	-		114		0060631929965	tube:114
 Tsuboichi Strawberry Matcha Powder	392	3	95	1					-		10		4967262014588
 Walden Farms strawberry syrup	7	0	1.7	0				217	-		60	1	0072457220683
 Yoplait Yop Strawberry Banana	65	3	10.5	1	9.5	0	0.5		-				0056920130198
@@ -708,28 +708,28 @@ Bobo's Oat Bars Strawberry Stuff'd Oat Bites	378	5.4	70.3	10.8	27	2.7	8.1	122	-	
 Boost Original Strawberry	97	4.2	14.3	2.5	5.9		0.3	112	-		237	1	0041679158913
 Compliments Greek Yogurt, Strawberry	80	8	13	0	12	0	0	30	-				0055742550443
 Made Good Strawberry Granola Bars, Organic	417	8.3	75	10.4	25		1.3	42	-				0687456211039
-Nestlé Kit Kat Strawberry Milk	552	4	62.1	31.9					-		12		4902201182980
+Nestlé Kit Kat Strawberry Milk	552	4	62.1	31.9					-		12		4902201182980	chocolate:11.6
 Simply Strawberry Juice	44	0	10.8	0	10.4			6	-		250	1	0059600038449
 SunRype Strawberry Kiwi Juice	120	0.2	31	0	30		0		4	330			0057961027638
-Truffettes De France French Mallows Strawberry And Milk Chocolate	386	2.3	75	8	65.9	2.3	4.5	45	-		44		0837246101556
+Truffettes De France French Mallows Strawberry And Milk Chocolate	386	2.3	75	8	65.9	2.3	4.5	45	-		44		0837246101556	piece:14.7
 Bear Strawberry Real Fruit Yoyos	300	2	65	0	40		0	0	-				0817946020265
 Crofter's Premium Fruit Spread- Strawberry Banana	30	0.1	8	0	7	0	0		-				0067275006090
 Darrell Lea Australian Licorice Strawberry Flavour	350	2.5	77.5	1.2	37.5		0.2	88	-				0811737007718
 Anabolix nutrition Mammoth mass gainers Strawberry	391	18.8	71.9	3.1	3.1	1.2	1.2	46	-		80		0625486101029
 Booch Kombucha - Strawberry Apple	18	0	4.4	0	4	0	0	2	-		250	1	0628110753304
-Canada Dry Strawberry Lemonade Ginger Ale Zero Calories	1	0	0	0	0			23	-		355	1	0062100012284
-Coop Gold Strawberry Rhubarb Fruit Spread	133	0.7	33.3	0	26.7	6.7	0	67	-		15	1	0057316202956
+Canada Dry Strawberry Lemonade Ginger Ale Zero Calories	1	0	0	0	0			23	-		355	1	0062100012284	can:355
+Coop Gold Strawberry Rhubarb Fruit Spread	133	0.7	33.3	0	26.7	6.7	0	67	-		15	1	0057316202956	tbsp:15
 H&H Thai Strawberry Choco Dip	350	0	87.5	0					-		40		0889053019135
-Kellogg's Frosted Strawberry Poptarts	385	3.1	72.9	9.4	32.3	1	3.1	333	-		96		0064100138421
-Kind Sunflower Seeds & Strawberry	475	12.5	42.5	32.5	17.5	15	7.5	88	-		40		0602652669392
-Oasis Strawberry Banana	43	0.3	10	0	8	0.3	0	5	-		300	1	0067311447122
-Oikos Pro 18g Protein Strawberry Yogurt	70	11.3	4.3	0.9	2.6	0	0.4	35	-		115		0053700510133
-Poppers Strawberry	357	2.9	48.6	17.1	34.3	0	8.6	471	-		70		0628834872220
-Poppi Strawberry Lemon Sample Can	9	0	2.3	0	1.4	0.9	0	0	-		222	1	0810063712211
+Kellogg's Frosted Strawberry Poptarts	385	3.1	72.9	9.4	32.3	1	3.1	333	-		96		0064100138421	pastry:48
+Kind Sunflower Seeds & Strawberry	475	12.5	42.5	32.5	17.5	15	7.5	88	-		40		0602652669392	bar:40
+Oasis Strawberry Banana	43	0.3	10	0	8	0.3	0	5	-		300	1	0067311447122	bottle:300
+Oikos Pro 18g Protein Strawberry Yogurt	70	11.3	4.3	0.9	2.6	0	0.4	35	-		115		0053700510133	cup:230
+Poppers Strawberry	357	2.9	48.6	17.1	34.3	0	8.6	471	-		70		0628834872220	cake:35
+Poppi Strawberry Lemon Sample Can	9	0	2.3	0	1.4	0.9	0	0	-		222	1	0810063712211	canette:222
 Pran Strawberry Drink	21	0	5.4	0	4.6	0			-		240		0840205721092
-Snapple Zero Kiwi Strawberry	0	0	0	0	0				-		473	1	0076183008850
+Snapple Zero Kiwi Strawberry	0	0	0	0	0				-		473	1	0076183008850	bouteille:473
 Una Cororo Gummy Strawberry Flavor	275	0	70	0		0	0	10	-		40		4902750782419
-Wild child Strawberry geloato Bar	121	2.9	17.1	5	8.6		4.3	64	-		70		0628110211439
+Wild child Strawberry geloato Bar	121	2.9	17.1	5	8.6		4.3	64	-		70		0628110211439	bar:70
 Strawberry banana cocktail	35	0	9	0	8.5	0	0		-				0056412705125
 Lucien Bio Organic Strawberry	73	0	20	0	20		0	0	-				3330720256713
 Puffed Grain Snack Strawberry	357	14.3	85.7	0	0		0		-				0681131339773
@@ -755,113 +755,113 @@ Lidl Soft bakes strawberry filling	344	4.6	55.4	9.4	10.3	9.5	0.7	184	4	1200 296 
 The Collective Strawberry And Banana Suckie	70	4.1	7	2.6	6.2		1.6	48	4				5056138201746
 Danone Light & Free delicious Strawberry Greek Style Yoghurt	56	4.3	7.2	0.1	6.2	0.1	0.1	63	4	270 331 333 407 440 950 955	100		5060360501758
 Naked Strawberry and Banana Smoothie	45	0.1	11	0	9.3	0.5	0	0	4			1	5022313000800
-Aldi Freeze Dried Strawberry Slices	351	7.4	71.9	1.2	63.3	11.3	0.1	0	1		10		4069365422809
+Aldi Freeze Dried Strawberry Slices	351	7.4	71.9	1.2	63.3	11.3	0.1	0	1		10		4069365422809	bag:10
 Yazoo Strawberry Milk Drink	57	3	8.7	1.1	8.7	0	0.7	40	4	160a 418			5410438036420
 Organix Soft Oaty Bars - Strawberry & Apple	409	7.4	56.5	15.2	22.2	13	1.7	0	4		23		5024121100536
 The Juice Strawberry & Banana Smoothie	53	0.5	11.7	0.5	9.8	0	0	11	1		750	1	4061463960641
 Equinox Organic White Peace And Strawberry Kombucha	19	0	3.4	0	3.4			0	-				5060452360874
-Milbona High Protein Strawberry Kefir	52	6	4.1	1.3	3.9	0.1	0.8	0	-		339	1	4335619037953
+Milbona High Protein Strawberry Kefir	52	6	4.1	1.3	3.9	0.1	0.8	0	-		339	1	4335619037953	bottle:339
 Elle & Vire Dairy dessert Mon Grec - Strawberry and lemon	140	4.1	14.1	7.5	13.7	0	5.2	56	4	406 440	125		3451790011856
 Annie's Homegrown Annie's organic bunny fruit snacks summer strawberry pouches	350	0	85	0	55	0	0	243	4	330 331 440 903	23		0013562011070
-Gogogo Squeez Apple/Strawberry squeeze	67	0	16.7	0	13.3	1.1	0	0	1		90		0890000001189
+Gogogo Squeez Apple/Strawberry squeeze	67	0	16.7	0	13.3	1.1	0	0	1		90		0890000001189	pouch:90
 Refreshe Strawberry Creme	4	0	1.3	0	0	0	0	0	4	212 330 950 951	237		0021130255016
 Yoplait Strawberry Flavour Drinkable Yogurt	65	3	10.4	0.8	10.4		0.5	48	4		150		3329770087552
 Creamfields Apricot Strawberry Raspberry Fromage Frais	83	6.9	11.7	0.9	8.8		0.6	40	4	160c 330 331 415			5057545877753
-Drizzilicious Frosted Strawberry Bites	429	3.6	71.4	14.3	28.6	3.6	8.9	250	4		28		0850079592292
+Drizzilicious Frosted Strawberry Bites	429	3.6	71.4	14.3	28.6	3.6	8.9	250	4		28		0850079592292	piece:1
 Dutch Mill Proyo Strawberry	69	1.5	13.5	1	12	0.5	0.5	36	4	330 440	200	1	8851717907838
 Fanta Strawberry	46	0	12.7	0	12.5	0	0	14	4	129 211 330		1	0049000026207
 Harvest Morn Crisp cereal strawberry	436	9	67.6	12.8	18	7	5.6	12	4		100		4088600248493
-Kellogg's Frosted strawberry toaster pastries, strawberry	385	3.9	73.1	9.6	30.8	1.9	2.9	317	4	110 129 133 150c 322 330 341 415 428 450 500	52		0038000317101
+Kellogg's Frosted strawberry toaster pastries, strawberry	385	3.9	73.1	9.6	30.8	1.9	2.9	317	4	110 129 133 150c 322 330 341 415 428 450 500	52		0038000317101	pastry:52
 Müller Rice Strawberry	100	3	17.9	1.8	12	0.9	1.1	79	4	120 330 331 412	170		4025500278090
 SPARKLING ICE CAFFEINE Strawberry Citrus	1	0	0	0	0	0	0	0	4	212 330 385 955	473	1	0016571952839
 Synergy Strawberry Lemonade	13	0	3.4	0	3.4		0	2	1				0722430910161
 Tesco Strawberry Jam	257	0.3	63	0.2					4	330 331 440	15		5057545734872
-YumEarth Organic lollipops Vitamin C strawberry berry cherry	363	0	88.7	0	64.5	0	0	0	4	330	18		0810165011953
+YumEarth Organic lollipops Vitamin C strawberry berry cherry	363	0	88.7	0	64.5	0	0	0	4	330	18		0810165011953	pop:6
 Clear American Strawberry Flavored Sparkling Water Beverage	0	0	0	0	0			0	4	212 330 950 951	360	1	0078742372433
 Lindt Hello Strawberry Cheesecake	559	7.3	53	35	51	0	20	108	4		39		4000539221408
-Pocky Strawberry Cream Covered Biscuit Sticks	490	7.5	70	20	32.5	0	11.2	225	4	322 476 500 524	40		0073141150057
+Pocky Strawberry Cream Covered Biscuit Sticks	490	7.5	70	20	32.5	0	11.2	225	4	322 476 500 524	40		0073141150057	box:40
 Simply Orange Juice Simply Lemonade with Strawberry	46	0	11.2	0	10.8	0.1	0	6	4		240	1	0025000040863
-Bear Strawberry Real Fruit Yoyos Sours	300	0	65	0	45	10	0	0	1		20		0817946020319
+Bear Strawberry Real Fruit Yoyos Sours	300	0	65	0	45	10	0	0	1		20		0817946020319	pack:20
 CapriSun Strawberry Kiwi	25	0	6.3	0	6.3				4	330	237	1	0087684011591
 General Mills Cheerios Veggie Blends Apple Strawberry Sweetened Oat & Corn Cereal	386	6.8	81.8	4.5	20.5	6.8	0.2	545	4	340	44		0016000222335
-GoGo SqueeZ Variety Pack (Apple Apple/Apple Strawberry/Apple Banana) Fruit On The	78	0	17.8	0	14.4						90		0848860043139
+GoGo SqueeZ Variety Pack (Apple Apple/Apple Strawberry/Apple Banana) Fruit On The	78	0	17.8	0	14.4						90		0848860043139	pouch:90
 Kind Strawberry Sunflower Seed	475	12.5	42.5	32.5	17.5	15	7.5	88	4	322 392	40		0602652433542
 SO Delicious Strawberry With Chocolate Shavings	133	0.7	14.7	8	9.3	0	7.3	10	4	327 410 440	150		0036632080882
-founders street Ice Cream Strawberry Cheese Cale Ice Creme	198	2.3	25.6	9.3	19.8	0	5.8	58	4	129 330 407 410 415 471	86		0195464604335
-:ratio TRIO Strawberry	100	10	2	6	0.7		1.3	13	4	955	150		0070470165929
+founders street Ice Cream Strawberry Cheese Cale Ice Creme	198	2.3	25.6	9.3	19.8	0	5.8	58	4	129 330 407 410 415 471	86		0195464604335	cup:129
+:ratio TRIO Strawberry	100	10	2	6	0.7		1.3	13	4	955	150		0070470165929	container:150
 Aldi Strawberry yogurt	82	3.5	15.3	1.2	11.2		0.6	94	4	330 428 440	170		4099100206470
-Asahi Calpico Strawberry	28	0.2	6.8	0	5.8	0.2	0	16	4	129 270 330 331 440 955 965	500	1	0850005927242
+Asahi Calpico Strawberry	28	0.2	6.8	0	5.8	0.2	0	16	4	129 270 330 331 440 955 965	500	1	0850005927242	bottle:500
 Barebells Protein Soda-Wild Strawberry	14	2.8	0.3	0	0	0	0	3	4	212 329 330 968	355	1	0850064950212
 Blackburns Strawberry Jelly	250	0	65	0	55	0	0	0	4	330 440	20		0070270502214
 Breyers Strawberry Shortcake	179	2.4	29.8	5.4	20.2	0	4.2	89	4	129 160b 322 330 410 412 417 471 500	84		0077567003904
 Cocojune Strawberry Rhubarb Organic Cultured Coconut	158	0.9	9.6	13.2	6.1	1.8	11.4	9	3		114		0852614006493
-D'Arbo Strawberry Fruit Spread	225	0.5	55	0	55			0	4	440	20		0011368002223
+D'Arbo Strawberry Fruit Spread	225	0.5	55	0	55			0	4	440	20		0011368002223	tbsp:20
 General Mills Chocolate Strawberry Cheerios	389	8.3	80.6	5.6	30.6		0	500	4	150c 306 339 340			0016000167162
 Glucerna Hunger smart strawberry shake	61	5.1	4.7	2.7	2	1.4	0.3	101	4	127 322 330 331 343 418 422 466 950 955	296	1	0070074665351
 Gnc Strawberry Lean Bar	180	15	22	6	8	7	2	170	4	101 1400 322 330 415 422 955	50		0048107193904
 GoGo Squeez Active Fruit Pouch: Strawberry and Guava blend	64	0	15.5	0	11.8	1.8	0	0	1		110		0848860050168
 Gogo Squeez Yogurtz Strawberry	106	4.7	17.6	1.8	16.5	0	1.2	71	4	440	85		0848860040633
-Huel Black Edition Ready-to-drink Strawberry Banana	80	7	5.8	3.4	1	1.2	1.2	66	4	412 960	500	1	5060925292329
-Kind Strawberry Banana Oat Bar	400	7.5	70	12.5	22.5	7.5	2.5	200	4	322	40		0602652670596
+Huel Black Edition Ready-to-drink Strawberry Banana	80	7	5.8	3.4	1	1.2	1.2	66	4	412 960	500	1	5060925292329	bottle:500
+Kind Strawberry Banana Oat Bar	400	7.5	70	12.5	22.5	7.5	2.5	200	4	322	40		0602652670596	bar:40
 Laffy Taffy Candy Strawberry and Taffy	405	0	78.6	8.3	64.3		8.3	143	4	110 127 133 263 296 401	42		0079200149369
 Lucerne Nonfat strawberry Greek yogurt	76	7.6	10.6	0.5	10	0.1	0.2	44	4	330 410 440	170		0021130328291
 Meijer Strawberry Whey Protein	400	66.7	17.8	6.7	6.7	0	4.4	0	4	1520 322 330 414 415 422 466 950 955	45		0708820026339
 Member's Mark "PB&J" Wafer Sticks Peanut Butter Filled Wafer Sticks with Strawberry	433	8.3	65	16.7	41.7	3.3	1.7	200	4	322	60		0193968351809
 Millville Toaster tarts pastries frosted strawberry	365	3.1	64.6	8.3	29.2	1	4.2	292	4	150a 160c 170 202 330 428 500 541			4061462576485
 Mothers Garden Probiotic strawberry yoggies	400	0	75	12.5	55	15	10	50	4	270 322 440	20		0846548082654
-Nesquik Banana Strawberry	60	3.4	9.9	1.1	9.4	0	0.6	46	4	127 330 407 418 466	240	1	0028000895044
+Nesquik Banana Strawberry	60	3.4	9.9	1.1	9.4	0	0.6	46	4	127 330 407 418 466	240	1	0028000895044	cup:240
 Oath Nutrition Clear Protein Kiwi Strawberry	357	71.4	3.6	1.8	3.6	0	1.8	446	4	100 296 330 955	28		0847280095346
-Peak Promise Protein Shake (Strawberry)	50	8.8	0.8	1.1	0.3	0.5	0.3	68	4	340 466 950 955	397		0027541346053
-Pillsbury Toaster Strudel pastries strawberry	306	4.5	49.1	10.9	17.3	0.9	4.1	291	4	129 133 202 319 330 410 412 415 435 450 471 500	110		0018000426980
-Quaker Instant oatmeal strawberry and cream	372	9.3	74.4	5.8	27.9	7	1.2	512	4		43		0030000568064
+Peak Promise Protein Shake (Strawberry)	50	8.8	0.8	1.1	0.3	0.5	0.3	68	4	340 466 950 955	397		0027541346053	bottle:396.9
+Pillsbury Toaster Strudel pastries strawberry	306	4.5	49.1	10.9	17.3	0.9	4.1	291	4	129 133 202 319 330 410 412 415 435 450 471 500	110		0018000426980	pastry:55
+Quaker Instant oatmeal strawberry and cream	372	9.3	74.4	5.8	27.9	7	1.2	512	4		43		0030000568064	package:43
 Rudi's Sandos Peanut Butter & Strawberry Spread	281	12.3	33.3	15.8	8.8	3.5	2.6	246	4	330 440	57		0031493000239
-Rxbar Strawberry	365	23.1	46.2	13.5	26.9	11.5	1.9	269	4		52		0193908006288
-Seven Select Rebuild High Protein Shake Strawberry	48	8.5	0.7	1.1	0.2	0.5	0.2	65	4	340 466 950 955	414	1	0052548587321
-Signature Select Strawberry preserves, strawberry	250	0	65	0	50			0	4	330 440	20		0021130461523
-Smash foods Sunflower butter, and strawberry	420	16	54	16	36	8	1	360	4	440	50		0850055550407
+Rxbar Strawberry	365	23.1	46.2	13.5	26.9	11.5	1.9	269	4		52		0193908006288	bar:52
+Seven Select Rebuild High Protein Shake Strawberry	48	8.5	0.7	1.1	0.2	0.5	0.2	65	4	340 466 950 955	414	1	0052548587321	bottle:414
+Signature Select Strawberry preserves, strawberry	250	0	65	0	50			0	4	330 440	20		0021130461523	tbsp:20
+Smash foods Sunflower butter, and strawberry	420	16	54	16	36	8	1	360	4	440	50		0850055550407	bite:10
 Special K Plus Strawberry Crème	405	42.9	31	19	0	11.9	1.2	619	4	955	42		0041192104046
-Strawberry Banana Cheerios	378	8.1	81.1	6.8	29.7	8.1	0	432	4	340	37		0016000185173
+Strawberry Banana Cheerios	378	8.1	81.1	6.8	29.7	8.1	0	432	4	340	37		0016000185173	cup:37
 Tesco Strawberry Granola	432	9.9	66.4	12.5	16.3	7.4	1.8	12	3				5059697717314
 That's it Apple + Strawberry Crisps	400	0	90	0	70	20	0	0	1		10		0810090991559
-Trader Joe's Crustless Peanut Butter & Strawberry Jam Sandwiches	318	11.1	39.7	14.3	12.7	3.2	2.4	135	4	440	63		00797429
+Trader Joe's Crustless Peanut Butter & Strawberry Jam Sandwiches	318	11.1	39.7	14.3	12.7	3.2	2.4	135	4	440	63		00797429	sandwich:63
 Trader Joes Strawberry Fields Gummy Candy	303	0	78.8	0	63.6	0	0	0	4	270 330 331 903	33		00798778
 Tropicana Strawberry lemonade	46	0	11.7	0	10.8	0	0	8	4		240	1	0048500205488
 Walls Berry Farm Organic Strawberry Fruit Spread	194	0	50	0	50	0	0	0		330	18		0042774708010
-Yoplait Strawberry Cheesecake	63	9.5	3.2	0.9	1.9		0.6	32	4	428 955	158		0070470219899
+Yoplait Strawberry Cheesecake	63	9.5	3.2	0.9	1.9		0.6	32	4	428 955	158		0070470219899	container:158
 Yoplait Strawberry Protein Yogurt	63	9.5	3.2	0.9	1.9		0.6	32	4	428 955	158		0070470217789
-Activia Probiotic Yogurt Drink Strawberry	77	3.4	12.1	1.7	10.6	1	1	34	4	414	207	1	0036632035752
-Bettergoods Lemon Strawberry Sorbet	156	0	36.7	1.1	26.7		1.1	6	4	405 417 440	90		0194346383337
+Activia Probiotic Yogurt Drink Strawberry	77	3.4	12.1	1.7	10.6	1	1	34	4	414	207	1	0036632035752	bottle:207
+Bettergoods Lemon Strawberry Sorbet	156	0	36.7	1.1	26.7		1.1	6	4	405 417 440	90		0194346383337	cup:3.9
 Crownfield Fruit Bakes Strawberry	396	5	71.1	8.4	29.2	7.8	3.7	148	4	296 330 331 333 422 440 450 472e 500	33		4056489792260
-Gatorade Thirst Quencher Strawberry Watermelon 20 Fluid	24	0	6.1	0	5.9		0	46	4	129 330 331 340 414	591	1	0052000134568
+Gatorade Thirst Quencher Strawberry Watermelon 20 Fluid	24	0	6.1	0	5.9		0	46	4	129 330 331 340 414	591	1	0052000134568	bottle:591
 Gerber Lil' Bits Oatmeal Banana Strawberry Cereal (Crawler)	400	6.7	73.3	6.7	0	6.7	0	0	3	340	15		0015000070311
 Great Value Original Strawberry Banana	76	3.5	14.1	0.9	10.6	0	0.6	58	4	129 202 296 331 407 428	170		0078742021393
-Kellogs Strawberry milkshake Frosted Flakes	385	5.1	89.7	0	30.8	2.6	0	462	4	101 160a	39		0064100148048
-Mamma Chia Organic Chia Prebiotic Squeeze Strawberry Lemonade	71	2	12.1	2.5	3	6.1	0	0	4	330	99		0856516005769
-Oui by Yoplait Whole Milk French Style Yogurt strawberry fruit on the bottom	100	3.5	15.6	5	13.5	0	3.2	53	4	440	141		0070470496627
-Outshine strawberry Fruit ice bar 3 oz	79	0	20.8	0	19.8	1	0	0	4	330 410 412	101		0041548563909
-Pop Tarts Frosted Strawberry Milkshake	400	4	72	12	30	2	4	394	4	102 110 129 132 133 322 341 415 428 450 472e 500 903	50		0038000176517
-Poppi Strawberry Lemon Prebiotic Soda	9	0	1.8	0	1.4	0.9		0	4	960	222	1	0810063711528
-Prana Granolove Protein - Summer Strawberry Granola	459	15	63	20	19	9	4.5	10	4	306 330	109		0877693006202
-Pur Aqua Strawberry Citrus Sparkling Frost + Caffeine	1	0	0.2	0	0			4	4	202 211 330 385 950 955	473	1	4061464913462
+Kellogs Strawberry milkshake Frosted Flakes	385	5.1	89.7	0	30.8	2.6	0	462	4	101 160a	39		0064100148048	cup:39
+Mamma Chia Organic Chia Prebiotic Squeeze Strawberry Lemonade	71	2	12.1	2.5	3	6.1	0	0	4	330	99		0856516005769	pouch:99
+Oui by Yoplait Whole Milk French Style Yogurt strawberry fruit on the bottom	100	3.5	15.6	5	13.5	0	3.2	53	4	440	141		0070470496627	container:141
+Outshine strawberry Fruit ice bar 3 oz	79	0	20.8	0	19.8	1	0	0	4	330 410 412	101		0041548563909	bar:101
+Pop Tarts Frosted Strawberry Milkshake	400	4	72	12	30	2	4	394	4	102 110 129 132 133 322 341 415 428 450 472e 500 903	50		0038000176517	pastry:50
+Poppi Strawberry Lemon Prebiotic Soda	9	0	1.8	0	1.4	0.9		0	4	960	222	1	0810063711528	can:222
+Prana Granolove Protein - Summer Strawberry Granola	459	15	63	20	19	9	4.5	10	4	306 330	109		0877693006202	cup:218
+Pur Aqua Strawberry Citrus Sparkling Frost + Caffeine	1	0	0.2	0	0			4	4	202 211 330 385 950 955	473	1	4061464913462	can:473
 Safe + Fair Strawberry shortcake granola	400	6.7	70	11.7	26.7		0	133	4		30		0810023590279
-Sweet Nothings Organic Strawberry Squeezable Smoothie Pops	70	0.9	17.5	0	13.2	1.8	0	0	1		114		0850032677028
-Trader Joe's Apple + Strawberry Fruit Bar	267	0	56.7	0	43.3	10	0	33	3		30		00524179
+Sweet Nothings Organic Strawberry Squeezable Smoothie Pops	70	0.9	17.5	0	13.2	1.8	0	0	1		114		0850032677028	pop:57
+Trader Joe's Apple + Strawberry Fruit Bar	267	0	56.7	0	43.3	10	0	33	3		30		00524179	bar:30
 Coastal Bay Strawberry Flavored Hard Candy	357	0	92.9	0	71.4	0	0	0					7790580409302
 Craisins Strawberry-flavored Dried Cranberries	334	0	85.1	0	73	9.1	0	0	4	330	33		0031200034458
-Dannon Danimals Strawberry Banana Smoothie	54	2.2	11.8	0	9.7			32	4		93		0036632036414
+Dannon Danimals Strawberry Banana Smoothie	54	2.2	11.8	0	9.7			32	4		93		0036632036414	bottle:93
 Hapi Bing Bing Cone Snack With Strawberry Filling	556	7.4	59.3	33.3	40.7	0	25.9	93	4	322 500 570	27		0011152421254
-Little Debbie Strawberry Shortcake Rolls	377	1.6	67.2	11.5	45.9	0	4.9	230	4	129 200 322 330 331 435 440 471 491 500 541	61		0024300041334
+Little Debbie Strawberry Shortcake Rolls	377	1.6	67.2	11.5	45.9	0	4.9	230	4	129 200 322 330 331 435 440 471 491 500 541	61		0024300041334	roll:61
 PediaSure Grow & Gain Strawberry	109	3.2	15.5	4.1	5.5	1.4	0.7	41	4	322 418 450 466 471	220	1	0070074687643
-Signature Strawberry	250	0	65	0	45			0	4	330 440	20		0021130461967
-Toast'em, pop-ups, toaster pastries, frosted strawberry	365	9.4	64.6	8.3	29.2	1	4.2	292	4	129 133 202 296 330 422 428 500 541	96		0030700158008
-Trader Joe's Soft Strawberry Licorice Twists	367	3.3	76.7	3.3	36.7	3.3	0	97	4	296 330 422 904	30		00580250
+Signature Strawberry	250	0	65	0	45			0	4	330 440	20		0021130461967	tbsp:20
+Toast'em, pop-ups, toaster pastries, frosted strawberry	365	9.4	64.6	8.3	29.2	1	4.2	292	4	129 133 202 296 330 422 428 500 541	96		0030700158008	pastry:48
+Trader Joe's Soft Strawberry Licorice Twists	367	3.3	76.7	3.3	36.7	3.3	0	97	4	296 330 422 904	30		00580250	piece:7.5
 Great Value Hydrate strawberry Drink Mix	312	0	81.2	0	68.8	0	0	3125	4	330 960	16		0194346109128
-Ice Cream For Bears Strawberry Ice Cream	246	5.3	20.2	14.9	16.7	0.9	9.6	110	1		114		0850075024018
+Ice Cream For Bears Strawberry Ice Cream	246	5.3	20.2	14.9	16.7	0.9	9.6	110	1		114		0850075024018	cup:172.7
 Activia Gut Health Strawberry	48	4.6	7	0.1	6.6		0.1	99	4	270 331 407 440 950 955	115		5060360506289
 Beech-Nut Apple, Peach & Strawberry Puree	60	1	15	0	11	1	0	0	1	330	99		0052200011027
 Bellwether Farms, Sheep Milk Yogurt, Strawberry	100	4.7	12.3	2.9	7.1	1.2	2.1	41	4	440	170		0705118500403
 Ben & Jerry's Non-dairy Strawberry Cheezecake	234	1.4	36.2	9.2	22	0.7	5	85	4	270 322 410 440 500	141		0076840004034
-Black Forest Stretch Island Fruit Strips Strawberry	357	0	78.6	0	50	7.1			4		14		0041420067884
+Black Forest Stretch Island Fruit Strips Strawberry	357	0	78.6	0	50	7.1			4		14		0041420067884	strip:14
 BodyArmor Lyte Strawberry Banana	3	0	0.8	0	0.2	0	0	38	4	330 414 960	532	1	0810113832692
 Bonne Maman Yoghurt Rubarb and Strawberry	105	3.4	15	3.3	14.2		2.3	40	3				3608580023807
 Breakstone's Cottage Doubles Strawberry Small Curd	98	9	9	1.9	7.5	0	1.1	293	4	202 330	144		0021000008612
@@ -869,132 +869,132 @@ Bulk.com Dope Pre-Workout Powder, Strawberry & Lime	0	0	0	0	0	0	0	0	-				5055950
 Danimals Strawberry/Strawberry Kiwi Smoothies	54	2.2	11.8	0	9.7		0		4				0036632036469
 Gerber Gentle Teething Wafers Strawberry Apple Spinach	375	0	87.5	0	12.5	0	0	62	3	306			0015000049645
 Gerber Hearty Bits Multigrain Banana Apple Strawberry Cereal (Toddler) imp	400	6.7	80	6.7	20	6.7	0		-				0015000070359
-Good & Gather Pomegranate, Mango and Strawberry Fruit Strips	357	0	85.7	0	71.4	7.1		0	4	440	14		0085239041017
-Great Value Freeze Dried Strawberry Fruit Crisps	400	3.6	89.3	0	60.7	17.9	0	0	3		8		0078742260044
+Good & Gather Pomegranate, Mango and Strawberry Fruit Strips	357	0	85.7	0	71.4	7.1		0	4	440	14		0085239041017	strip:14
+Great Value Freeze Dried Strawberry Fruit Crisps	400	3.6	89.3	0	60.7	17.9	0	0	3		8		0078742260044	cup:15
 Halls soothers strawberry	380	0.1	95	0.2	74		0.2		4	160c 270 325 330 332 422	100		5034660508038
 J&J Snack Lemon & Strawberry Real Italian Ice	72	0	18.7	0	14.4			4	4	150c 330 412 415	139		0073321000233
 Karma Probiotic Water Strawberry Lemonade	4	0	1.1	0	0.9		0		4	330			0854651003794
-Kellogg's Frosted mini wheals strawberry whole grain cereal	350	8.3	83.3	1.7	20	10	0	17	4	330 428	60		0038000199462
+Kellogg's Frosted mini wheals strawberry whole grain cereal	350	8.3	83.3	1.7	20	10	0	17	4	330 428	60		0038000199462	biscuit:2.4
 Oatly Matcha Latte, Strawberry Flavour	65	1.1	8.3	2.8	5	1	0.3	63	4	418	100	1	7394376624131
 PediaSure Strawberry Shake	243	7	33	9	9	1	1.5	90	4	161b 322 407 466 960	237	1	0070074580562
 Polar Strawberry Watermelon Seltzer	0	0	0	0					4	212 330 385 951	355	1	0071537001891
-Prime Strawberry Banana	5	0	1	0	0.2			3	4	330 340 414 445 641 950 955	500	1	0810116123506
+Prime Strawberry Banana	5	0	1	0	0.2			3	4	330 340 414 445 641 950 955	500	1	0810116123506	bottle:500
 RXBAR Minis Strawberry	385	23.1	46.2	13.5	26.9	11.5	0	269	4		26		0193908007384
 Tillamook Oregon Strawberry Ice Cream	211	3.2	26.3	10.5	25.3		6.3	47	4	330 410 417 418 440	95		0072830081108
-Trader Joe's Organic Strawberry-Mango Peel Away Fruit Leather Buttons	321	0	78.6	0	50	7.1		36	4	440	14		00613910
+Trader Joe's Organic Strawberry-Mango Peel Away Fruit Leather Buttons	321	0	78.6	0	50	7.1		36	4	440	14		00613910	package:14
 Trader Joes Organic lowfat yogurt strawberry smoothie	73	3.4	13	1.1	13		0.6	48	4	440	177	1	00928571
-Wild Society Clear Whey Isolate Protein with Electrolytes Strawberry Coconut	321	71.4	3.6	0					4	296 322 330 331 340 433 960	28		0198168223161
-Yoplait Simply Go-Gurt Strawberry Yogurt 8 Count	89	3.6	17.9	0.9	14.3	0	0	54	4	407 428	57		0070470137674
+Wild Society Clear Whey Isolate Protein with Electrolytes Strawberry Coconut	321	71.4	3.6	0					4	296 322 330 331 340 433 960	28		0198168223161	scoop:28
+Yoplait Simply Go-Gurt Strawberry Yogurt 8 Count	89	3.6	17.9	0.9	14.3	0	0	54	4	407 428	57		0070470137674	tube:57
 Abbott Glucerna Oigonal Strawberry	59	5.1	4.6	2.5	2.1	1.3	0.2	101	4	127 322 407 418 422 466 950 955	237	1	0070074673066
 Aldi Strawberry Protein Yogurt Drink	77	6.7	6.6	1.5	5.7	0	0.9	50	-		300		4061463051004
 Annie's Homegrown Organic Strawberry Really Peely Fruit Tape 6 Count	381	0	81	4.8	57.1	4.8	0	48	4	330 440	21		0013562002412
 Bobo's Oat Bars PB&Js Strawberry	383	6.7	65	11.7	26.7	3.3	6.7	150	4	330 415 422 440	60		0829262004690
 Bolthouse Farms Protein Shake Strawberry Naturally Flavored	67	6.7	7.3	1.1	6.7	0.2	0.6	91	4	340 407 414 418	450	1	0071464018900
-Carnation Strawberry Sensation Flavor Nutritional Powder Drink Mix	361	13.9	75	0	44.4	0	0	319	4	330 331 407	36		0050000504909
+Carnation Strawberry Sensation Flavor Nutritional Powder Drink Mix	361	13.9	75	0	44.4	0	0	319	4	330 331 407	36		0050000504909	packet:36
 Cerebelly Smart Bars Strawberry Beet	375	12.5	58.3	12.5	12.5	16.7	0	83	4				0850003898520
 Clover valley, sparkling water, strawberry, strawberry	0	0	0	0	0			0	4	212 330 950 955	240	1	0070925008139
-Cure Strawberry Kiwi	329	0	78.9	0	52.6	0	0	3158	4	330 331	8		0850025251464
+Cure Strawberry Kiwi	329	0	78.9	0	52.6	0	0	3158	4	330 331	8		0850025251464	packet:7.6
 Dole Orange Strawberry Banana	46	0	10.8	0	10			4	4	330	240		0048500206812
-Eggo Strawberry Waffles	257	5.7	41.4	8.6	8.6	1.4	2.1	529	4	322 330 341 500 541	70		0038000403408
+Eggo Strawberry Waffles	257	5.7	41.4	8.6	8.6	1.4	2.1	529	4	322 330 341 500 541	70		0038000403408	waffle:35
 Equip Prime Protein Strawberry	423	76.9	0	7.7	0	0	0	1635	4	960			0850020087075
 GoGo squeeZ Apple Strawberry Rhubarb	67	0	15.6	0	12.3	2.2			1		90		0848860048844
-Good & Gather Fruit Strips Strawberry	357	0	85.7	0	71.4	7.1	0	0	4	440	14		0085239040898
-Good & Gather Strawberry mango sparkling water	0	0	0	0	0		0	0	4		355	1	0085239038413
-Great Value Strawberry Gelatin Dessert	381	4.8	95.2	0	90.5	0	0	238	4	129 297 331 355 428	21		0078742241845
-Jumex Strawberry-Banana Nectar	42	0	10.4	0	10.4	0.4	0	27	4	315 330 955	240	1	0076406063109
-Jumex Strawberry-Banana Nectar From Concentrate	42	0	10.4	0	10.4	0	0	27	4	315 330 955	240	1	0076406065608
-Kellogg's Nutri Grain Strawberry Breakfast Bars	351	5.4	67.6	9.5	29.7	5.4	1.4	351	4	129 150c 296 322 330 341 401 407 412 422 460 461 471	37		0038000359484
-Kroger Strawberry cream frosted shredded wheat	210	5	49	1	12	10	0	20	4	129 133 321 428	60		0011110787088
-La Yogurt Probiotic Strawberry	82	3.5	15.3	0.6	11.2	0	0.3	50	4	129 202 341 410 440	170		0053600000512
+Good & Gather Fruit Strips Strawberry	357	0	85.7	0	71.4	7.1	0	0	4	440	14		0085239040898	strip:14
+Good & Gather Strawberry mango sparkling water	0	0	0	0	0		0	0	4		355	1	0085239038413	can:355
+Great Value Strawberry Gelatin Dessert	381	4.8	95.2	0	90.5	0	0	238	4	129 297 331 355 428	21		0078742241845	package:168
+Jumex Strawberry-Banana Nectar	42	0	10.4	0	10.4	0.4	0	27	4	315 330 955	240	1	0076406063109	cup:240
+Jumex Strawberry-Banana Nectar From Concentrate	42	0	10.4	0	10.4	0	0	27	4	315 330 955	240	1	0076406065608	cup:240
+Kellogg's Nutri Grain Strawberry Breakfast Bars	351	5.4	67.6	9.5	29.7	5.4	1.4	351	4	129 150c 296 322 330 341 401 407 412 422 460 461 471	37		0038000359484	bar:37
+Kroger Strawberry cream frosted shredded wheat	210	5	49	1	12	10	0	20	4	129 133 321 428	60		0011110787088	biscuit:2.9
+La Yogurt Probiotic Strawberry	82	3.5	15.3	0.6	11.2	0	0.3	50	4	129 202 341 410 440	170		0053600000512	container:170
 Made Good Organic Crispy Light Granola Strawberry	467	8.3	73.3	15	15	6.7	3.3	142	4	422	60		0687456283197
-Maison Perrier Forever Strawberry Strawberry Flavored Sparkling Water	0	0	0	0	0			0	4	290	330	1	0074780898034
+Maison Perrier Forever Strawberry Strawberry Flavored Sparkling Water	0	0	0	0	0			0	4	290	330	1	0074780898034	can:330
 Meijer Orange Strawberry Banana 100% Juice	50	0.4	12.1	0	10.4	0	0	6	4		240	1	0708820301443
 Ocean Spray White Cran Strawberry	42	0	11.2	0	10.8		0	17	4	330 331	240	1	0031200024336
 Oilos Pro Strawberry Greek Yogurt	57	10.3	4	0	3.4	0	0	49	-		175		10515834
 Optimum Nutrition ESSENTIAL AMIN.O. ENERGY Juicy Strawberry	1	0	0.3	0				28	4	202 212 296 330 331 334 641	355	1	0748927060607
-Oreo Japan Strawberry Oreos	464	4.6	67	20.6	46.4	10.3	0	361	4	500 503	19		6901668935748
-Pillsbury Cream Cheese and Strawberry Toaster Strudel Pastries 6 Count	318	4.5	48.2	11.8	16.4	0.9	4.5	291	4	129 133 202 211 270 319 330 331 410 412 414 415 435 450 466 471 500	110		0018000426973
-Q organics Strawberry Vanilla Granola	404	8.8	70.2	14	14	8.8	1.8	114	4	306	57		0079893166445
-Sara Lee Strawberry cheesecake	269	2.6	30.8	14.1	23.1	0	7.7	244	4	129 150c 160e 202 270 320 322 330 401 407 410 428 435 460 471 500 570	78		0032100048231
-Shamrock Farms Reduced fat strawberry mmmmilk	85	4	12.1	2.3	12.1	0	1.3	56	4	129 340 407 412	354	1	0028300003231
+Oreo Japan Strawberry Oreos	464	4.6	67	20.6	46.4	10.3	0	361	4	500 503	19		6901668935748	pc:9.7
+Pillsbury Cream Cheese and Strawberry Toaster Strudel Pastries 6 Count	318	4.5	48.2	11.8	16.4	0.9	4.5	291	4	129 133 202 211 270 319 330 331 410 412 414 415 435 450 466 471 500	110		0018000426973	pastry:55
+Q organics Strawberry Vanilla Granola	404	8.8	70.2	14	14	8.8	1.8	114	4	306	57		0079893166445	cup:85.5
+Sara Lee Strawberry cheesecake	269	2.6	30.8	14.1	23.1	0	7.7	244	4	129 150c 160e 202 270 320 322 330 401 407 410 428 435 460 471 500 570	78		0032100048231	slice:78
+Shamrock Farms Reduced fat strawberry mmmmilk	85	4	12.1	2.3	12.1	0	1.3	56	4	129 340 407 412	354	1	0028300003231	bottle:354
 Starbucks Pink Drink - Strawberry Acai	38	0	7.6	0.6	7.2	0.4	0.4	4	4	330 418 440	237	1	0098100100553
-Strawberry goodpop	51	0	12.3	0	10.3		0	0	4	330 412	49		0856920005775
+Strawberry goodpop	51	0	12.3	0	10.3		0	0	4	330 412	49		0856920005775	pop:48.7
 Sunny Delight Beverages Citrus punch drink, orange strawberry, orange strawberry	25	0	6.2	0	5.8			56	4	110 129 296 330 452 466 955	240	1	0050200553103
-Trader Joe's Apple Strawberry flavored Fruit Leather Wrap	321	0	78.6	0	71.4	7.1			4	440	14		00429740
+Trader Joe's Apple Strawberry flavored Fruit Leather Wrap	321	0	78.6	0	71.4	7.1			4	440	14		00429740	bar:14
 Trader Joe's Rhubarb & Strawberry Soda	21	0	5.5	0	5.5				-		237	1	00606004
 Tropicana Strawberry Kiwi Juice	51	0	12.9	0	10.9		0	11	4	330	450	1	0048500018378
-Vega Protein Made Simple Strawberry Banana	385	57.7	26.9	7.7	23.1	3.8	0	654	4	330	26		0838766001531
+Vega Protein Made Simple Strawberry Banana	385	57.7	26.9	7.7	23.1	3.8	0	654	4	330	26		0838766001531	scoop:13
 Bubly Strawberry sparkling water	0	0	0	0	0			0	4		360	1	0012000171529
-Danone Dannon, danonino, dairy snack, strawberry, strawberry banana & peach	120	6	14	4	14	0	2	50	4	296 331 412	50		0036632027252
-Good & Gather Organic Strawberry Raspberry Multigrain Snack Bars	360	4	60	12	36	4	2	120	4	414 440 500	25		0191907996081
+Danone Dannon, danonino, dairy snack, strawberry, strawberry banana & peach	120	6	14	4	14	0	2	50	4	296 331 412	50		0036632027252	container:50
+Good & Gather Organic Strawberry Raspberry Multigrain Snack Bars	360	4	60	12	36	4	2	120	4	414 440 500	25		0191907996081	bar:25
 Great Value Strawberry Greek Nonfat Yogurt	73	8	10	0	9.3	0.7		33	4	296 331	150		0078742050447
 Jumex Jumeirah Strawberry Banna	42	0	10.4	0	10.4	0	0	21	4	330 466 955	240	1	0076406062201
 La Croix Naturally Essenced Pina Fraise 'Pineapple Strawberry' Sparkling Water	0	0	0	0	0		0	0			355	1	0073360771040
-La Yogurt Lite & Sensible Strawberry	53	3.5	8.8	0	7.1	0	0	41	4	110 129 202 211 330 428 951	170		0053600000550
+La Yogurt Lite & Sensible Strawberry	53	3.5	8.8	0	7.1	0	0	41	4	110 129 202 211 330 428 951	170		0053600000550	container:170
 La yogurt, original blended lowfat yogurt, strawberry fruit cup	88	2.9	17.1	0.9	15.3	0	0.6	53	4	129 202 341 410 440	170		0053600000086
 Little Journey Apple Banana Strawberry with Yogurt	71	0.9	14.1	1.8	13.2	0.9		4	1		113		4061464396425
 Mucci Farms Savorries Sweet Strawberry Tomatoes Green House Grown	41	1.2	8.2	0	4.7	2.4			-		85		0699058770104
 Ocean Spray White cranberry strawberry juice	42	0	11.2	0	10.8		0	15	4	330 331	240	1	0031200281302
 Safeway Strawberry banana organic kefir cultured whole milk	77	3.9	7.7	2.9	7.7	0	1.9	48	4		104	1	0017077034128
-Silk Strawberry Dairy-Free Yogurt Alternative	87	4	12	2.3	8	1.3		60	4	306 330 340 440	150		0025293002784
-Stonyfield Organic Organic lowfat yogurt, strawberry	101	5	16.2	2	13.1	0	1	81	4	440	99		0052159701246
+Silk Strawberry Dairy-Free Yogurt Alternative	87	4	12	2.3	8	1.3		60	4	306 330 340 440	150		0025293002784	container:150
+Stonyfield Organic Organic lowfat yogurt, strawberry	101	5	16.2	2	13.1	0	1	81	4	440	99		0052159701246	pouch:99
 Yoplait Kids Raspberry/Strawberry Banana Variety Pack 8 Count	88	2.6	18.6	0.4	13.3	0	0	44	4	330 428	113		0070470438269
-YumEarth Organic Fruit Snacks Banana Blast, Strawberry Smash, Very Very	354	0	80.8	0	60.6	0	0	0	4	330 440	20		0810165016453
-Oikos Pure Strawberry	90	8	11	1.5	9		1	25	-		100		0056800027105
-B&G All Fruit Strawberry Spread	194	0	50	0	38.9			56	4	330 440	18		0072400007200
-Devi’s Strawberry Lemon Burst	0	0	0	0	0		0	0	-		355	1	0849429004530
-Dole Peaches in strawberry flavored gel	81	0	19.5	0	17.9	0.8	0	24	4	296 297 331 407 410	123		0038900033262
-GoGo Squeez Apple Strawberry Fruit Blend on the Go	67	0	16.7	0	13.3	1.1	0	0	1		90		0890000001110
-Hy-Vee Strawberry Vanilla Ice Cream Sandwiches	172	6.2	42.2	2.3	6.2	4.7	0	172	4	1200 150c 322 407 410 412 420 466 471 500 953 955	64		0075450076738
-O Organics Organic strawberry fruit spread	167	0	44.4	0	38.9	0	0	28	4	330 440	18		0079893390215
-Orchard Bar Strawberry Raspberry & Walnut Bar	425	12.5	62.5	15	42.5	5	1.2	225	4	330 331 440	40		0858059002113
+YumEarth Organic Fruit Snacks Banana Blast, Strawberry Smash, Very Very	354	0	80.8	0	60.6	0	0	0	4	330 440	20		0810165016453	snack pack:19.8
+Oikos Pure Strawberry	90	8	11	1.5	9		1	25	-		100		0056800027105	container:100
+B&G All Fruit Strawberry Spread	194	0	50	0	38.9			56	4	330 440	18		0072400007200	tbsp:18
+Devi’s Strawberry Lemon Burst	0	0	0	0	0		0	0	-		355	1	0849429004530	can:355
+Dole Peaches in strawberry flavored gel	81	0	19.5	0	17.9	0.8	0	24	4	296 297 331 407 410	123		0038900033262	cup:123
+GoGo Squeez Apple Strawberry Fruit Blend on the Go	67	0	16.7	0	13.3	1.1	0	0	1		90		0890000001110	pouch:90
+Hy-Vee Strawberry Vanilla Ice Cream Sandwiches	172	6.2	42.2	2.3	6.2	4.7	0	172	4	1200 150c 322 407 410 412 420 466 471 500 953 955	64		0075450076738	sandwich:64
+O Organics Organic strawberry fruit spread	167	0	44.4	0	38.9	0	0	28	4	330 440	18		0079893390215	tbsp:18
+Orchard Bar Strawberry Raspberry & Walnut Bar	425	12.5	62.5	15	42.5	5	1.2	225	4	330 331 440	40		0858059002113	bar:40
 Plum Kids Plum jammy sammy kids snacks peanut butter strawberry	379	6.9	65.5	12.1	34.5	3.4	1.4	121	4	330 422 440 500	29		0846675002433
 Santa Cruz Organic Organic Strawberry Lemonade	38	0	9.2	0	8.8				4		240	1	0036192122466
-Walmart Strawberry Cheese Danish	259	3	19	18	7	1	4	210	4	129 133 1400 1520 160e 202 211 270 322 330 331 406 410 415 460 466 471 481	50		0078742121352
+Walmart Strawberry Cheese Danish	259	3	19	18	7	1	4	210	4	129 133 1400 1520 160e 202 211 270 322 330 331 406 410 415 460 466 471 481	50		0078742121352	danish:416.7
 Abbott Ensure Strawberry 8FL Oz	105	3.8	17.3	2.5	9.7	1.3	0.4	89	4	127 322 407 466			0070074649320
-Bettergoods Strawberry Lemonade Fruit Twists	333	0	83.3	0	66.7	5.6	0	28	4	440	18		0194346188840
+Bettergoods Strawberry Lemonade Fruit Twists	333	0	83.3	0	66.7	5.6	0	28	4	440	18		0194346188840	pouch:18
 Blackberry patch Strawberry Syrup 3 Ingredients	300	0	73.3	0	70		0	0					0746143413832
 Clear American Strawberry Sparkling Water Beverage	0	0	0	0	0		0	0	4	212 951			0078742060934
 Colonial Times Strawberry Blueberry Granola	240	8	36	8	8	5	1	0	3				0610708965091
 Crofter's Strawberry Premium Fruit Spread	167	0	44.4	0	38.9		0		4	330 440			0067275007844
 Dole Strawberry pineapple drink mix	0	0	0	0	0	0	0	10	-				0859801007691
-Elevation Protein Meal Bars Strawberry Naturally Flavored	400	26.7	46.7	13.3	31.1	11.1	8.9	356	4	322 392 422	45		4099100116311
+Elevation Protein Meal Bars Strawberry Naturally Flavored	400	26.7	46.7	13.3	31.1	11.1	8.9	356	4	322 392 422	45		4099100116311	bar:45
 Florida's Natural Lemonade with strawberry	2	0	0.4	0					4		240	1	0016300169279
 Glaceau Strawberry and blackberry	0	0	0	0	0	0	0	0	4	501			0786162006226
-Javvy Clear Protein Refreshers Strawberry Acai	321	55.2	27.6	0	0	16.6	0	304	4	296 330	18		0850074802266
+Javvy Clear Protein Refreshers Strawberry Acai	321	55.2	27.6	0	0	16.6	0	304	4	296 330	18		0850074802266	scoop:18.1
 Joyburst Strawberry Lemonade Protein Soda	34	8.5	0.3	0	0	0	0	45	4	202 211 296 330 338 955	355	1	0687910008564
 Kellogg's Frosted flakes strawberry milkshake	378	5.4	89.2	0	29.7	2.7	0	514	4				0038000273476
-Kellogg's Unfrosted strawberry	396	4.2	71.9	10.4	26	1	3.1	375	4	110 129 150c 322 330 341 415 450 500	96		0038000223044
-Little Debbie Strawberry Shortcake Rolls Twin Wrapped	389	1.1	69.5	11.6	48.4	0	5.3	232	4	129 150a 171 200 322 330 331 435 440 471 491 500 541	95		0024300043383
-Mamma Chia Chia Prebiotic Squeeze Snack Strawberry Lemonade	71	2	12.2	2.6	3	6.1	0	0	4		99		0856516005806
-Miss Jones Baking Strawberry White Chocolate Blondie Bar Mix	410	2.6	61.5	15.4	41	0	10.3	333	-		39		0850024782341
-Naked Boosted Smoothie Strawberry Banana Machine	54	0.3	14.2	0	8.5	1	0	0	4		295		0082592194107
-Trader Joe's Strawberry Mini Mochi Gummie	333	0	70	6.7	40	0	3.3	50	-		30		00788823
-Vital Proteins Collagen Sparkling Water, Strawberry	4	0.6	0.3	0	0		0	3	1		355	1	0810089956743
-365 Whole Foods Market Organic Strawberry Flavored Fruit & Grain Bars	378	5.4	67.6	9.5	32.4	2.7	1.4	230	4	322 330 341 412 415 422 440 450	37		0099482484330
+Kellogg's Unfrosted strawberry	396	4.2	71.9	10.4	26	1	3.1	375	4	110 129 150c 322 330 341 415 450 500	96		0038000223044	pastry:48
+Little Debbie Strawberry Shortcake Rolls Twin Wrapped	389	1.1	69.5	11.6	48.4	0	5.3	232	4	129 150a 171 200 322 330 331 435 440 471 491 500 541	95		0024300043383	cake:47.5
+Mamma Chia Chia Prebiotic Squeeze Snack Strawberry Lemonade	71	2	12.2	2.6	3	6.1	0	0	4		99		0856516005806	pouch:99
+Miss Jones Baking Strawberry White Chocolate Blondie Bar Mix	410	2.6	61.5	15.4	41	0	10.3	333	-		39		0850024782341	g prepared:1
+Naked Boosted Smoothie Strawberry Banana Machine	54	0.3	14.2	0	8.5	1	0	0	4		295		0082592194107	bottle:295
+Trader Joe's Strawberry Mini Mochi Gummie	333	0	70	6.7	40	0	3.3	50	-		30		00788823	plece:2
+Vital Proteins Collagen Sparkling Water, Strawberry	4	0.6	0.3	0	0		0	3	1		355	1	0810089956743	can:355
+365 Whole Foods Market Organic Strawberry Flavored Fruit & Grain Bars	378	5.4	67.6	9.5	32.4	2.7	1.4	230	4	322 330 341 412 415 422 440 450	37		0099482484330	bar:37
 Allen's Strawberry Banana Drink	35	0.1	9	0				10	4	129 330 331	200	1	0056412700120
 Atkins Strawberry Cheesecake Dessert Bar	382	20.6	44.1	23.5	2.9		14.7	324	-				0637480054607
-Bear Fruit Minis Strawberry	60	0	14	0	9	2	0	5	-		20		0817946020395
-Brooklea Strawberry Thick & Creamy Yogurt	129	2.6	15.1	6.5	14.6	0.1	4.4	40	-		150		4061461279738
+Bear Fruit Minis Strawberry	60	0	14	0	9	2	0	5	-		20		0817946020395	pack:20
+Brooklea Strawberry Thick & Creamy Yogurt	129	2.6	15.1	6.5	14.6	0.1	4.4	40	-		150		4061461279738	pot:150
 Brookside Plus+ Probiotic Yoghurt - Strawberry	103	3	16	2.7					-		100		6161107151485
-Chobani Zero Sugar Strawberry Cheesecake Shake	50	10	6	0	0	0	0	70	4	415 960	100		0818290018960
-Clean Simple Eats Clear Protein Powder strawberry pina colada	357	71.4	10.7	1.8	3.6		1.8	125	4	330 960	28		0810093784288
+Chobani Zero Sugar Strawberry Cheesecake Shake	50	10	6	0	0	0	0	70	4	415 960	100		0818290018960	m:0.5
+Clean Simple Eats Clear Protein Powder strawberry pina colada	357	71.4	10.7	1.8	3.6		1.8	125	4	330 960	28		0810093784288	scoop:28
 Clearly Canadian Summer Strawberry	25	0	6.2	0	6.2				4	330	325	1	0066479000026
 Dannon Light + Fit Zero Sugar - Strawberry	33	7.3	4	0	0	0.7	0		4	330 412 440			0036632038661
 Fit&Active Strawberry Watermelon Liquid Water Enhancer	0	0	0	0	0		0	0	4	1520 202 296 330 950 955			4099100137910
 Happy Baby Organic Superfood Puffs, Strawberry & Beet	357	0	85.7	0	14.3	0		0	4	306 341 450			0852697001538
-Kids strawberry shortcake protein snack	562	34.4	21.9	37.5	12.5	3.1	18.8	266	4	322 330 500 503 955 960	32		0644225730153
+Kids strawberry shortcake protein snack	562	34.4	21.9	37.5	12.5	3.1	18.8	266	4	322 330 500 503 955 960	32		0644225730153	cookie:32
 Kroger Greek Yogurt Drink Strawberry Banana	68	4.8	8.2	1	7.7	0	0.5	53	4		207	1	0011110142443
-Kroger Strawberry Fruit Spread	200	0	40	0	40	0	0	0	-		20		0011110004024
+Kroger Strawberry Fruit Spread	200	0	40	0	40	0	0	0	-		20		0011110004024	tbsp:20
 Kroger Strawberry sparkling water	1	0	0.2	0				3	1		1000	1	0011110490957
-Little Debbie Strawberry Shortcake Mini Muffins	375	4.2	60.4	12.5	37.5	0	3.1	417	-		48		0024300045394
-Little Spoon Strawberry Banana Shake	71	0.9	13.3	2.2	8.8	1.8	1.3	0	-		113		0850073237229
-Maple Grove Farms Sugar Free Low Calorie Syrup Strawberry	33	0	10	0		6.7		183	4	202 211 330 338 420 466 950 951 955	30	1	0074683799940
+Little Debbie Strawberry Shortcake Mini Muffins	375	4.2	60.4	12.5	37.5	0	3.1	417	-		48		0024300045394	pouch:48
+Little Spoon Strawberry Banana Shake	71	0.9	13.3	2.2	8.8	1.8	1.3	0	-		113		0850073237229	smoothie:113
+Maple Grove Farms Sugar Free Low Calorie Syrup Strawberry	33	0	10	0		6.7		183	4	202 211 330 338 420 466 950 951 955	30	1	0074683799940	bottle:5
 Market Basket Low-fat yogurt strawberry	94	4.1	17.6	0.9	14.1	0	0.6	56	-				0049705682319
 Monster Reserve Kiwi Strawberry	26	0	6.6	0	6.2		0	55	4	129 202 211 331 955			0070847891901
 Organics Strawberry Lemonade	42	0	10.4	0	10.4		0		4	330			0079893404813
 Pedialyte AdvancedCare with Immune Support Strawberry Lemonade	10	0	2.8	0	1.9	0.3	0	103	4	129 133 330 950 955			0070074643021
-Private Selection Gourmet Strawberry Preserves	250	0	65	0	60	0	0	0	-		20		0011110123411
+Private Selection Gourmet Strawberry Preserves	250	0	65	0	60	0	0	0	-		20		0011110123411	tbsp:20
 PurAqua Belle Vie Sparkling Water Strawberry	0	0	0	0	0		0	0	1				4099100310993
 Smucker's Bright-Eyed Berry Peanut Butter & Strawberry Jam Sandwich	400	15	41.2	22.5	15	5	5	288	4	202 300 330 440 471 472e 481 930	80		0051500516508
-Strawberry banana yogurt smoothie	58	2.4	10.6	0.7	7.7	1	0.5	41	4	202 330 440 960	207	1	0819393020522
+Strawberry banana yogurt smoothie	58	2.4	10.6	0.7	7.7	1	0.5	41	4	202 330 440 960	207	1	0819393020522	bottle:207

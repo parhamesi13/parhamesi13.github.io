@@ -1,26 +1,26 @@
 Armor délice La Madeleine D Armor X13	465	6.2	55	25	32	0	16	340	4	160 330 450 500	33		3368390000985
 Arm&hammer 15001450 Baking Soda	0	0	0	0	0		0	0					0033200011309
-Armour Vienna Sausage	200	11.7	1.7	16.7	1.7	0	5	1067	4	250	130		0054100925022
+Armour Vienna Sausage	200	11.7	1.7	16.7	1.7	0	5	1067	4	250	130		0054100925022	can:130
 Armstrong Marble Cheddar	381	23.8	4.8	33.3	0	0	21.4	714	4				0061120101374
-Armstrong Pizza Mozzarella	333	23.3	3.3	26.7	0	0	16.7	733	4	235 460	30		0061120102241
-Armstrong Old Fort Cheddar	300	30	3.3	16.7	0	0	11.7	700	-		30		0061120100452
+Armstrong Pizza Mozzarella	333	23.3	3.3	26.7	0	0	16.7	733	4	235 460	30		0061120102241	cup:120
+Armstrong Old Fort Cheddar	300	30	3.3	16.7	0	0	11.7	700	-		30		0061120100452	cm cube:10
 Armstrong High In Protein Marble	300	30	3.3	16.7	0	0	11.7	700	-		30		0061120104467
 Armando Rigatoni	354	14	70.2	1.3	3.2	2.7	0.3	2	1		100		8005709105805
 Armando La Pasta Mista	354	14	70.3	1.3	3.2	2.7	0.3	2					8005709204546
 Body Armor Lyte Peach Mango Sports Drink	4	0	1.1	0	0.4	0	0	6	4	296 330 340 414 445 960	473		0810113833309
 Body armor Zero sugar watermelon strawberry	1	0	0	0	0	0	0	0	4	330 340 414 445		1	0810113832616
 Bodyarmour Body armor	25	0	6.1	0	6.1			6	4	330 340	473	1	0858176002119
-Body Armor Strawberry Banana Lyte	4	0	1.1	0	0.4			7	4	160e 296 330 340 414 445 960	454		0810113830223
-Armour Hearty homestyle corned beef hash, corned beef	178	9.3	9.3	11	0.4	0.8	4.2	415	4	250	397		0054100019370
+Body Armor Strawberry Banana Lyte	4	0	1.1	0	0.4			7	4	160e 296 330 340 414 445 960	454		0810113830223	bottle:453.6
+Armour Hearty homestyle corned beef hash, corned beef	178	9.3	9.3	11	0.4	0.8	4.2	415	4	250	397		0054100019370	can:397
 Body Armor Nutrition Electrolyte sport water	0	0	0	0	0		0	0	1	501	237	1	0858176002157
 Mulino Bianco Mulino B. fette Armonie Cereali	395	12.2	68.4	7.1	4.1	5.1	1	714	3		10		8076809519984
-Armor Délices La madeleine d'Armor pur beurrepur beurre	465	6.2	55	25	32		16	334	4	160 330 450 500	33		3368390000848
-Armour LunchMakers Cheese Pizza	100	3.5	11.9	4.5	4.5	0.5	2.5	189	4	200 202 211 235 282 322 330 331 412 415 460	69		0046600033871
-Armour LunchMakers Pepperoni Flavored Sausage Pizza	293	9.3	33.3	13.3	12	1.3	6	467	4	160c 202 211 235 250 282 316 320 321 322 330 412 414 415	75		0046600033864
+Armor Délices La madeleine d'Armor pur beurrepur beurre	465	6.2	55	25	32		16	334	4	160 330 450 500	33		3368390000848	madeleine:33
+Armour LunchMakers Cheese Pizza	100	3.5	11.9	4.5	4.5	0.5	2.5	189	4	200 202 211 235 282 322 330 331 412 415 460	69		0046600033871	package:69
+Armour LunchMakers Pepperoni Flavored Sausage Pizza	293	9.3	33.3	13.3	12	1.3	6	467	4	160c 202 211 235 250 282 316 320 321 322 330 412 414 415	75		0046600033864	package:75
 Body Armor Nutrition Sour Apple Body Armor	20	0	5	0	1			30	4	330 340 414 445	473	1	0810113833699
 Body Armor Blackout Berry	25	0	6.2	0	6	0	0	7	4	330 340	828	1	0858176002331
 Body Armor Tropical punch	23	0	5.4	0	5.4			6	4	330 340 414 445	355	1	0858176002546
-Body Armor BodyArmor Orange Mango	22	0	5.2	0	5.2			6	4	160e 330 340 414 445	591	1	0810113830001
+Body Armor BodyArmor Orange Mango	22	0	5.2	0	5.2			6	4	160e 330 340 414 445	591	1	0810113830001	bottle:591
 BodyArmor Body Armor Orange Mango 12 Fl Oz	23	0	5.9	0	5.9			8	4	160e 330 340 414 445	355	1	0858176002812
 Body Armour Lemon Lime Super Drink Sugar Free	0	0	0	0	0			2	4	330 340 414 445	591	1	0810113831466
 Armstrong Mozzarella Real Cheese Snacks	286	21.4	3.6	21.4	3.6		10.7		-		28		0061120102999
@@ -31,102 +31,102 @@ Armstrong Combo - Mozzarella and Salami	381	19	0	33.3	0	0	11.9	1476	4		45		00611
 Armstrong Marble Cheddar Cheese	400	23.3	3.3	30	0	0	20	833	4	160b	30		0061120102357
 Armstrong Old Cheddar	400	23.3	3.3	30	0	0	20	833	4	160b 235 460	30		0061120101862
 Armstrong Fromage cheddar mexicain	400	23.3	3.3	30	0	0	20	833	4	160b 202 260			0061120102548
-Armstrong Sliced Cheddar Cheese Marble	400	25	5	30	0	0	20	750	4		20		0061120100292
+Armstrong Sliced Cheddar Cheese Marble	400	25	5	30	0	0	20	750	4		20		0061120100292	slice:20
 Armstrong Medium Cheddar Natural Cheese	300	30	3.3	16.7	0	0	11.7	700	-		30		0061120100469
 Armstrong Natural Cheese Tex Mexican	333	26.7	3.3	26.7	0	0	16.7	733	-				0061120101800
-Armstrong Triple Cheddar	400	23.3	3.3	30	0	0	20	833	-		30		0061120102180
-Armstrong Cheddar Cheese, Shredded, Lactose Free	400	23.3	3.3	30	0	0	20	833	-		30		0061120103330
+Armstrong Triple Cheddar	400	23.3	3.3	30	0	0	20	833	-		30		0061120102180	de tasse:120
+Armstrong Cheddar Cheese, Shredded, Lactose Free	400	23.3	3.3	30	0	0	20	833	-		30		0061120103330	cup:120
 Armstrong High in Protein Marble-Marbré	286	28.6	0	19	0	0	11.9	714	-		21		0061120104504
 Armstrong Marble Cheese	300	30	3.3	16.7	0	0	11.7	700	-		30		0061120104528
 Armstrong Monterey Jack	333	23.3	3.3	26.7	0	0		733	-		30		0061120100285
-Armstrong Mozzarella Grated	333	23.3	3.3	26.7	0	0	16.7	733	-		30		0061120106560
-Armstrong Swiss	375	25	5	25	0	0	17.5	400	-		20		0061120102104
+Armstrong Mozzarella Grated	333	23.3	3.3	26.7	0	0	16.7	733	-		30		0061120106560	cup:120
+Armstrong Swiss	375	25	5	25	0	0	17.5	400	-		20		0061120102104	slice:20
 Armstrong Swiss cheese sliced	333	28.6	0	28.6	0	0	19	333	-				0061120102883
 Armstrong Tex Mex	333	26.7	3.3	26.7	0		16.7	733	-		30		0061120102203
 Armstrong Mozzarella sticks	381	23.8	4.8	28.6	0	0	16.7	762	-		21		0061120101299
 Arm & Hammer pure Baking Soda	0	0	0	0	0	0	0	25000	1	500			0033200975311
-Body Armor Lyte Dragonfruit Berry	4	0	1.2	0	0.3	0.3		6	4	296 330 340 960	591		0810113830056
-Armour Chili with beans	144	8	11.7	7.2	0.8	2.6	2.6	493	4	150c 270 322 327 627 631	397		0054100029010
-Armour Star vienna sausage	183	10	3.3	15	1.7	0	5	948	4	250 316	60		0054100952011
+Body Armor Lyte Dragonfruit Berry	4	0	1.2	0	0.3	0.3		6	4	296 330 340 960	591		0810113830056	bottle:591
+Armour Chili with beans	144	8	11.7	7.2	0.8	2.6	2.6	493	4	150c 270 322 327 627 631	397		0054100029010	cup:397
+Armour Star vienna sausage	183	10	3.3	15	1.7	0	5	948	4	250 316	60		0054100952011	sausage:15
 Armour Summer Sausage	339	16.1	3.6	28.6	3.2		12.5	1250	4	250 316 330	56		0027815001305
-Armour Vienna Sausage Hot & Spicy	146	7	2	10	1	0	3	304	4	160c 250	130		0054100937025
-Body Armor Mamba forever bodyarmor	25	0	6.2	0	5.9			6	4	340	355	1	0850009942630
-Armour, chicken vienna sausage in chicken broth	200	11.7	1.7	16.7	0	0	5	883	4	250 316	60		0054100831422
-Armour Chicken Vienna Sausage	218	11.7	1.7	16.7	0	0	5	883	4	250 316	60		0054100179906
+Armour Vienna Sausage Hot & Spicy	146	7	2	10	1	0	3	304	4	160c 250	130		0054100937025	can:130
+Body Armor Mamba forever bodyarmor	25	0	6.2	0	5.9			6	4	340	355	1	0850009942630	bottle:355
+Armour, chicken vienna sausage in chicken broth	200	11.7	1.7	16.7	0	0	5	883	4	250 316	60		0054100831422	sausage:15
+Armour Chicken Vienna Sausage	218	11.7	1.7	16.7	0	0	5	883	4	250 316	60		0054100179906	sausage:15
 Body Armor Fit Sparkling Sports Drink	1	0	0	0	0			39	-		355	1	0810113833538
 Armour Bologna	321	10.7	7.1	25	3.6		7.1	1000	-				0027815020306
-Armour Chicken Hot Dogs	233	11.6	7	16.3	2.3	0	4.7	930	-		43		0027815020481
-Armour Classic home style beef stew	90	3.1	8.2	4.7	1.2	0.8	1.8	506	4	150a 627 631	255		0054100338518
+Armour Chicken Hot Dogs	233	11.6	7	16.3	2.3	0	4.7	930	-		43		0027815020481	frank:43
+Armour Classic home style beef stew	90	3.1	8.2	4.7	1.2	0.8	1.8	506	4	150a 627 631	255		0054100338518	cup:255
 Armour Chicken Breast	89	19.6	1.8	0.9	0	0	0	554	4	261 262	56		0027815091467
 Armour Smoked Turkey Breast	107	16.1	5.4	3.6	1.8		0.9	982	4	250 262 316 326			0027815179677
 Armour Italian Style Meatballs	310	13.1	6	25	2.4	2.4	8.3	619	4	500 541	84		0027815000711
-Armour Lunchmakers pepperoni cracker crunchers	404	12.3	33.3	24.6	14	1.8	10.5	1035	4	200 250 270 320 321 322 330 331 341 450 500	56		0027815111363
+Armour Lunchmakers pepperoni cracker crunchers	404	12.3	33.3	24.6	14	1.8	10.5	1035	4	200 250 270 320 321 322 330 331 341 450 500	56		0027815111363	package:56
 Armour Potted Meat	212	14.1	0	17.6			5.9	1106	4	250 306 316 330	85		0017000009469
 Armour Original Meatballs	318	16.6	6.9	29.1	1.4	0	11.1	1	4	150c 330 339 500 541	85		0027815000704
 Armour Treet luncheon loaf	250	14.3	5.4	19.6	1.8	0	3.6	871	4	211 250 316	56		0017000013237
-Armour, smoked vienna sausage	200	11.7	1.7	16.7	1.7	0	5	1050	4	250	60		0054100939029
-Armour, vienna sausage, barbecue	173	9.3	5.3	13.3	4	0	4	853	4	150c 250 330	75		0054100936028
-Armour Hard Salami Thick Cut	429	21.4	3.6	39.3	3.6	0	12.5	1714	4	250 320 321 330	28		0027815020719
+Armour, smoked vienna sausage	200	11.7	1.7	16.7	1.7	0	5	1050	4	250	60		0054100939029	sausage:15
+Armour, vienna sausage, barbecue	173	9.3	5.3	13.3	4	0	4	853	4	150c 250 330	75		0054100936028	sausages sauce:18.8
+Armour Hard Salami Thick Cut	429	21.4	3.6	39.3	3.6	0	12.5	1714	4	250 320 321 330	28		0027815020719	piece:4.7
 Body Armor Fruit Punch	22	0	5.4	0	5.2			6	4		591	1	0810113830018
 Armour Black Forest Ham	89	16.1	3.6	1.8	1.8	0	0	1054	-				0027815179691
 Armour Original Meatballs Made with Pork and Chicken	318	14.1	7.1	25.9	1.2	2.4	8.2	800	4	150c 330 339 500 541			0027815002364
-Armour Pepperoni	500	21.4	3.6	46.4	3.6	0	17.9	1851	4	250 320 321 330	28		0027815003484
+Armour Pepperoni	500	21.4	3.6	46.4	3.6	0	17.9	1851	4	250 320 321 330	28		0027815003484	slice:1.9
 Body Armor Nutrition Sports drink sports beverage	25	0	5.9	0	5.9		0	8	4	330 340 414	237	1	0858176002034
 Armour Cup N Crisp Pepperoni	464	21.4	3.6	42.9	0	0	14.3	1786	4	250 320 321 330	28		0027815021150
-Armour Turkey Pepperoni	240	32.1	3.6	14.3	0	0	5.4	1379	4	160c 250 320 321 330	28		0027815350014
-Armour Vienna bites	200	12	2	16	2	0	5	1080	4	250 316	50		0054100931108
+Armour Turkey Pepperoni	240	32.1	3.6	14.3	0	0	5.4	1379	4	160c 250 320 321 330	28		0027815350014	slice:1.8
+Armour Vienna bites	200	12	2	16	2	0	5	1080	4	250 316	50		0054100931108	cup:100
 Body Armor Nutrition Superdrink	30	0	7.6	0	7.6			6	4	330 340	236	1	0858176002089
 Armour Vienna Sausage BOURBON BBQ Flavored Sauce	187	9.3	8	13.3	6.7	0	4	1027	4	150c 1520 250 415 955	75		0054100938268
 Armour, sandwich creations, pulled pork in bbq sauce	120	17.6	6.3	2.5	2.8	0.7	0.7	317	4	150c 296 330 415	142		0054100162502
-Armour-Eckrich Meats Pasteurized process sliced american cheese	368	21.1	5.3	31.6	0	0	21.1	1789	4	200 260 322 330 331	19		0030900010410
-Armour-Eckrich Meats Raskas, Cream Cheese Spread & Greek Nonfat Yogurt	188	12.5	12.5	12.5	9.4	3.1	7.8	297	4	202 270 330 331 410 412 415	32		0030900011561
-Armour Chicken Cracker Crunchers	294	11.8	30.9	14.7	11.8	1.5	5.1	838	4	200 250 262 322 326 341 450 500	68		0046600033833
+Armour-Eckrich Meats Pasteurized process sliced american cheese	368	21.1	5.3	31.6	0	0	21.1	1789	4	200 260 322 330 331	19		0030900010410	slice:19
+Armour-Eckrich Meats Raskas, Cream Cheese Spread & Greek Nonfat Yogurt	188	12.5	12.5	12.5	9.4	3.1	7.8	297	4	202 270 330 331 410 412 415	32		0030900011561	tbsp:16
+Armour Chicken Cracker Crunchers	294	11.8	30.9	14.7	11.8	1.5	5.1	838	4	200 250 262 322 326 341 450 500	68		0046600033833	package:68
 Armour LunchMakers Nachos Chips, Salsa & Cheese	275	3.7	29.6	14.8	8.6		3.7	642	4	129 133 160b 160c 202 211 296 338 385 412 415			0027815118294
 Body Armor Tropical Passionfruit	23	0	5.4	0	5.4			6	4	160a 160e 330 414 960	355	1	0810113830261
 Albanese U.S. Army Gummies	300	3.3	70	0	43.3			67	-		30		0634418526854
 Armstrong Extra Old Cheddar Cheese	400	23.3	3.3	30	0	0	20	833	-		30		0061120102777
 Butter Arms Take Out Al Pastor Grilled Chicken	155	18.8	4.7	7.1	2.4	0	2.4	588	-		85		0075278990063
-Body Armor Sports drink	1	0	0	0				0	4	160e 330 340 414 445	355	1	0810113831428
+Body Armor Sports drink	1	0	0	0				0	4	160e 330 340 414 445	355	1	0810113831428	z:29.6
 Smackin' Crow-Armstrong Deep Dish Pizza	583	20	20	50	3.3	10	5	373	-		30		0850073049365
 Armour Classic Hot Dogs	349	9.3	9.3	30.2	7	0	10.5	1279	-				0050100006013
 ARMAAN Extra Virgin Olive Oil	800	0	0	93.3	0	0	13.3	0	2				0860008224200
 Armando Lo Spaghetto	350	12	73.5	2.5	3.7	7.5	0.6	0	-				8005709202016
 Armour Chicken Hotdogs	233	11.6	7	18.6	2.3	0	4.7	977	-				0027815020498
-Armstrong Marble Cheese High Protein	300	30	3.3	16.7	0	0	11.7	700	-		30		0061120104481
-Royal Armenia Instant Coffee	448	2.3	82	12					-		20		4850026000364
-Armour Vienna Sausages Hot & Spicy	162	9.2	3.1	12.3	1.5	0	3.8	1000	-		130		0054100541000
+Armstrong Marble Cheese High Protein	300	30	3.3	16.7	0	0	11.7	700	-		30		0061120104481	cup:120
+Royal Armenia Instant Coffee	448	2.3	82	12					-		20		4850026000364	stick:20
+Armour Vienna Sausages Hot & Spicy	162	9.2	3.1	12.3	1.5	0	3.8	1000	-		130		0054100541000	can:130
 Armstrong Garlic and Herb Cheddar	120	7	1	9			6		-		30		06110710
 Armando Fusilli	343	13.2	66.6	1.5	1	3.1	0.4	10	-		125		8005709404601
 Armada Delikate Thunfischsalat mit Pasta	167	8.4	9.8	9.9	1.7		0.9	520	-				4061458085557
 Asda Armagh braru apple pork sausages	263	10	4.4	22	4	1.7	8.1	520	3				5054070135839
 Farm Range Everyday Favourites Arm Range Deep Fry Southern Fr	220	17	18.6	9.7	0.9		5.1	1	-				5391533074701
 Armstrong Cheddar cheese	381	23.8	4.8	33.3	0	0	21.4	810	-				0061120101404
-Armstrong Marble Cheddar Slices	400	25	5	30	0	0	20	800	4	160b	20		0061120102166
-Armstrong Mozzarella	350	25	5	25	0	0	17.5	750	4		20		0061120102685
-Arms Race Nutrition Foundation Protein Blend - Vanilla Waffle Cone	412	68.7	13.7	6.9	8.2		6.9	206	-		36		0005153105527
+Armstrong Marble Cheddar Slices	400	25	5	30	0	0	20	800	4	160b	20		0061120102166	slice:20
+Armstrong Mozzarella	350	25	5	25	0	0	17.5	750	4		20		0061120102685	slice:20
+Arms Race Nutrition Foundation Protein Blend - Vanilla Waffle Cone	412	68.7	13.7	6.9	8.2		6.9	206	-		36		0005153105527	scoop:36.4
 Armstrong Cheddar fort	400	23.3	3.3	30	0	0	20	633	-		30		0061120052720
-Armstrong Monterey Jack With Jalapenos	333	23.3	3.3	26.7	0	0	20	733	-		30		0294103410150
-Armstrong Triple Cheddar Lactose Free	400	23.3	3.3	30	0	0	20	833	-		30		0061120103354
+Armstrong Monterey Jack With Jalapenos	333	23.3	3.3	26.7	0	0	20	733	-		30		0294103410150	cm cube:10
+Armstrong Triple Cheddar Lactose Free	400	23.3	3.3	30	0	0	20	833	-		30		0061120103354	cup:120
 Armstrong Triple cheddar Shredded Cheese	400	23.3	3.3	30	0	0	20	833	-				0061120106836
-Fromagerie Marie Kade Armenian String Cheese	333	23.3	3.3	23.3	0	0	16.7	1333	-		30		0778546050000
-Armadale Farm Quark Cheese	146	12.2	1.2	9.8	1.2	0	6.1	15	-		82		0777155991025
-Armichaels Good Effing Pickles	12	0	2.5	0.1	1.2	0	0	875	-		80	1	0859200001245
+Fromagerie Marie Kade Armenian String Cheese	333	23.3	3.3	23.3	0	0	16.7	1333	-		30		0778546050000	am cube:10
+Armadale Farm Quark Cheese	146	12.2	1.2	9.8	1.2	0	6.1	15	-		82		0777155991025	cup:246.2
+Armichaels Good Effing Pickles	12	0	2.5	0.1	1.2	0	0	875	-		80	1	0859200001245	pickle:80
 Armstrong Garlic & Herb Flavoured Cheddar	400	23.3	3.3	30	0	0	20	833	-				0061120101114
 Armstrong Light Marble Cheddar	300	30	3.3	16.7	0	0	11.7	700	-		30		0082200102470
 Armstrong Medium cheese	400	23.3	3.3	30	0	0	20	833	-				0061120052218
-Armstrong Shredded Parmesan Cheese	433	23.3	3.3	33.3	0	0	23.3	1033	-		30		0061120103910
+Armstrong Shredded Parmesan Cheese	433	23.3	3.3	33.3	0	0	23.3	1033	-		30		0061120103910	cup:120
 Armstrong Sliced Cheddar Cheese Medium-Mi-Fort	381	23.8	4.8	33.3	0		21.4	619	-				0061120102890
-Armstrong Sour Cream & Onion Curds	367	23.3	3.3	30	0	0	20	600	-		30		0061120103811
-Armstrong Saucisson	381	19	4.8	33.3	4.8	0	11.9	1143	-		21		0061120103071
+Armstrong Sour Cream & Onion Curds	367	23.3	3.3	30	0	0	20	600	-		30		0061120103811	cup:120
+Armstrong Saucisson	381	19	4.8	33.3	4.8	0	11.9	1143	-		21		0061120103071	stick of sausage:21
 Armstrong food service Montreal Bacon	353	15.3	2.4	31.8	1.2	0	12.9	659	-		85		0072211131248
-Grass Root Dairies - Salmon Arm Non-Homogenized Milk (3.9% M.G.) - Grass fed Only	76	3.2	4.8	4.8	4.8		3.6		-		250		0776730000374
-Armstrong Melts Processed Cheddar Cheese Slices	316	15.8	15.8	18.4	5.3		13.2	1263	-		19		0061120040390
-Armstrong Mild Cheddar (White)	600	35	5	45	0	0	30	1250	-		20		2000414003558
-Armstrong Monterey Jack With Jalapeño	333	23.3	3.3	26.7	0	0	20	733	-		30		0061120100605
-Armstrong Natural Cheese	400	23.3	3.3	30	0	0	20	833	-		30		0061120102221
-Armstrong Old Cheddar Cheese Shredded	400	23.3	3.3	30	0	0	20	833	-		30		0003120101862
-Armstrong Swirls Real Cheese Snack	292	20.8	4.2	20.8	4.2	0	10.4	708	-		24		0061120104337
-Saputo Armstrong Marble Cheddar Cheese Slices	400	25	5	30			20	700	-		20		0061120102944
+Grass Root Dairies - Salmon Arm Non-Homogenized Milk (3.9% M.G.) - Grass fed Only	76	3.2	4.8	4.8	4.8		3.6		-		250		0776730000374	cup:250
+Armstrong Melts Processed Cheddar Cheese Slices	316	15.8	15.8	18.4	5.3		13.2	1263	-		19		0061120040390	slice:19
+Armstrong Mild Cheddar (White)	600	35	5	45	0	0	30	1250	-		20		2000414003558	slice:20
+Armstrong Monterey Jack With Jalapeño	333	23.3	3.3	26.7	0	0	20	733	-		30		0061120100605	cm cube:10
+Armstrong Natural Cheese	400	23.3	3.3	30	0	0	20	833	-		30		0061120102221	cup:120
+Armstrong Old Cheddar Cheese Shredded	400	23.3	3.3	30	0	0	20	833	-		30		0003120101862	de tasse:120
+Armstrong Swirls Real Cheese Snack	292	20.8	4.2	20.8	4.2	0	10.4	708	-		24		0061120104337	stick:24
+Saputo Armstrong Marble Cheddar Cheese Slices	400	25	5	30			20	700	-		20		0061120102944	slice:20
 Armstrong	400	23.3	3.3	30	0		20	833	-				0061120102395
 Armstrong mmmmm....BACON	367	23.3	3.3	26.7	0	0	16.7	800	-				0061120103491
 Armstrong tex mex cheese	367	23.3	3.3	30	0	0	20	800	-				0061120101824

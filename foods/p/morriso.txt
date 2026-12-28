@@ -4,9 +4,9 @@ Morrisons the Best Scottish Whole Rolled Porridge Oats	368	10	63.2	8.2		8.2	1.5	
 Morrisons White Sourdough - Sliced Half Boule	247	7.8	46.4	2.3	2.7	4.9	0.3	300	3				5010525258713
 Morrisons Ecuador dark chocolate 85%	600	11.1	23.4	48.3	13.8	13.8	30.6	0	4	322			5010525126524
 Morrisons Houmous	224	8.2	8.2	16	0.8	7.4	2	1	3	202	50		09014947
-Morrisons Medium sliced brown bre	215	10.2	36.5	1.8	2.2	6.8	0.5	1	4	282 570	40		5010251737148
+Morrisons Medium sliced brown bre	215	10.2	36.5	1.8	2.2	6.8	0.5	1	4	282 570	40		5010251737148	slice:40
 Morrisons Wholemeal pitta	277	10.9	48.3	2.7	3.4	7.8	0.4	352	3	282	60		5010251850403
-Morrisons The Best Seeded Sourdough	268	9.2	41.1	6	3.7	6.5	0.6	306	3		63		5010525258737
+Morrisons The Best Seeded Sourdough	268	9.2	41.1	6	3.7	6.5	0.6	306	3		63		5010525258737	g per slice:1
 Morrisons Mighty malties	365	10	73	1.8	11	10	0.3	108	4		40		5010251750611
 Morrisons Spreadable	683	0.4	1.3	75	0.1	0.5	30.6	360	2				5010525201320
 Morrisons the Best SCOTCH BEEF JARTER POUNDERS Mad	239	23.5	3.6	14.4	0.2	0.5	5.8	216		502			5010251731108
@@ -16,19 +16,19 @@ Morrison's The Best Morrisons authentic Greek yogurt	131	6	4.3	10	3.3	0	7.1	48	1
 Morrisons Greek Style Yogurt	102	4	4.2	7.6	4.2	0.5	5.1	0	1		100		5010251430896
 Morrisons Fruit and fibre	387	8.8	69	6.5	21		4.3	112	-				5010251523239
 Morrisons White easy cook rice	114	2.5	24.6	0.3	0.1	1.3	0.1		-				5010251903017
-Morrisons Scotch Pancakes	263	6	49	4.3	20	1.7		393	-		30		5010525460239
+Morrisons Scotch Pancakes	263	6	49	4.3	20	1.7		393	-		30		5010525460239	pancake:30
 Morrison's the best Thick cut soya and linseed	273	12.2	37	7.2	3.5	5.6	0.8	324	4	260 282 300 471 472e	44		5010251980759
-Morrisons Thick cut multi-seed loaf	288	11.4	40.7	7.6	2.6	6	0.7	262	4	282 300 471 472e	42		5010251737087
+Morrisons Thick cut multi-seed loaf	288	11.4	40.7	7.6	2.6	6	0.7	262	4	282 300 471 472e	42		5010251737087	slice:42
 Morrisons Salted butter	745	0.6	0.6	82.2	0.6	0.1	52.1	600	2				5010251425953
 Morrisons Crunchy Peanut Butter	600	24	16.7	44	8.7	8	6.7	187	3		15		5010251450382
 Morrisons Tomato Puree	86	3.9	14.9	0.3	14.9	3.8	0.2	200	1	330			5010251564119
-Morrisons Wholemeal Sunflower & Spelt Loaf	243	10.7	34.3	5.2	2.5	7	0.9	259	4	260 282 300 471 472e	44		5010251737032
+Morrisons Wholemeal Sunflower & Spelt Loaf	243	10.7	34.3	5.2	2.5	7	0.9	259	4	260 282 300 471 472e	44		5010251737032	slice:44
 Morrisons The Best Vegetable Crisps	518	5.4	43	33.8	21.9		2.3	416					5010251872627
-Morrisons the Best Dominican Republic Dark Chocolate	620	8.5	26.5	50.5	20.5	11	31.5		4	322	20		5010525126500
+Morrisons the Best Dominican Republic Dark Chocolate	620	8.5	26.5	50.5	20.5	11	31.5		4	322	20		5010525126500	piece:10
 Morrisons Tortilla Wraps Wholemeal	282	9.8	43.3	3.4	2		2		-				5010525449074
 Morrisons Baked Beans in Tomato Sauce	75	4.1	12	0.3	2.3	4	0.1	118	-		220		5010525378220
 Morrisons Roasted Veg Cous Cous	161	4.6	22	5.6		1.9			-		100		09020177
-Morrisons Mor Scottish Rough Oatcakes 250g	456	9.9	54.7	20	0.4	9	8	392	3	500	21		5010251830351
+Morrisons Mor Scottish Rough Oatcakes 250g	456	9.9	54.7	20	0.4	9	8	392	3	500	21		5010251830351	oatcake:10.5
 Morrisons Corn Flakes 500g	386	7.6	85.1	1.1	6.6	3	0.3	272	3				5010251624561
 Morrisons Wholeweat fusilli	145	5.7	27.4	0.6	0.7	3.9	0.1	8	1		100		5010251460787
 Morrisons Date, Walnut & Honey Loaf	248	6.1	47.4	2.7	10.7	4.8	0.3	256	3				0282399002005
@@ -36,16 +36,16 @@ Morrisons Chopped Tomatoes in Tomato Juice	20	0.9	2.8	0.5	2.7	0.9	0.1	36	1	330		
 Morrisons Kefil	54	3	6.3	1.8	5.3	0	1.1	40				1	5010525116600
 Morrisons Thickly Sliced Wiltshire Cured Ham	134	23.8	0.1	4.2	0.1	0.5	1.4	1120	4	250 252 262 326	31		5010525102481
 Morrisons Egg noodles	174	5	30.9	2.8	0.7	2.5	0.2	52	3				5010525235950
-Morrisons Thick Cut Sunflower & Pumpkin Seed Loaf	261	10.7	43	6.6	2.7	5.9	0.9	332	4	282 471 472d	44		5010251737094
+Morrisons Thick Cut Sunflower & Pumpkin Seed Loaf	261	10.7	43	6.6	2.7	5.9	0.9	332	4	282 471 472d	44		5010251737094	slice:44
 Morrisons Unsmoked bacon	290	25.2	0.2	20.8	0.2		8.7	1416	-				5010251603863
 Morrisons Prince Juice From Concentrate	77	0.3	18.7	0	12.3				-		100	1	5010525320670
 Morrisons 100% Peanuts Smooth Peanut Butter	606	26.4	11.9	48.3	5.7	8.8	7.7	0	1		15		5010251767435
 Morrisons Microwave Rice Basmati	137	3.2	30.8	1.6	0.2	0.8	1	20	3				5010251601883
 Morrisons Rice Crackles	385	7.9	84.8	1.3	4.9	1.6	0.4	212	3		30		5010525010175
 Morrisons Wheat Biscuits	358	11	69	2	4.4	10	0.6	112	3				5010251523208
-Morrison Cream Crackers	450	10	68.8	13.8	1.2	3	6.2	350	3	500	8		5010251713623
-Morrisons Disgestives	488	6.7	62.8	22.6	16.8	3.6	8.9	334	4	330 500 503	14		5010251830160
-Morrisons Oat & Barley Loaf	255	9.5	48.8	1.7	3.3	3.6	0.5	271	4	260 282 300 471 472e	42		5010251980766
+Morrison Cream Crackers	450	10	68.8	13.8	1.2	3	6.2	350	3	500	8		5010251713623	cracker:8
+Morrisons Disgestives	488	6.7	62.8	22.6	16.8	3.6	8.9	334	4	330 500 503	14		5010251830160	biscuit:14
+Morrisons Oat & Barley Loaf	255	9.5	48.8	1.7	3.3	3.6	0.5	271	4	260 282 300 471 472e	42		5010251980766	slice:42
 Morrisons Porridge	367	12.1	56.1	8.4	1	9.1	1.3	0	1		100		5010251425922
 Morrisons Nut & Seed Granola	476	11	56.2	21.4	16.3	7.4	3.5	0	3		45		5010251743392
 Morrisons Simply Granola	436	9.9	66.4	12.9	13.8	7.2	4.3	0	4		30		5010251638056
@@ -58,7 +58,7 @@ Morrisons Feta	303	16.2	0.7	26.1	0.7	0	17.7	868	3		30		5010251592839
 Morrisons Mayo	685	0.8	3.9	74	1	0.5	5.4	424	4	392 415		1	5010525250007
 Morrisons Chickpeas	128	7.4	16.1	2.9	0.4	4.5	0.3	0	1	300			5010251958178
 Morrisons Olive Spread	380	1	0	42					4	160a 330	10		5010525201337
-Morrisons Red Kidney Beans	108	6.9	15.7	0.6	0.6	6.2	0.1	0	1	300 509	120		5010251535584
+Morrisons Red Kidney Beans	108	6.9	15.7	0.6	0.6	6.2	0.1	0	1	300 509	120		5010251535584	can:240
 Morrisons Italian Chopped Tomatoes	21	1.2	3.1	0.2	3	1.1	0.1	0	1	330			5010251494041
 Morrisons Granary Loaf	273	9	49.2	2.7	4.6	5.8	0.6	1370	4	300 472e 481			0273050001352
 Morrisons Soft Cheese	263	4.7	3.7	25.7	3.7	0.7	15.3	143			30		5010525189680
@@ -70,18 +70,18 @@ Morrisons Le Gruyère	396	27	0.1	32	0.1	0	19	600	3				5010525062983
 Morrisons Extra fruity muesli	337	6.8	66.2	3.3	29.6	7.7	1	0	4	220			5010251581079
 Morrisons Italian Ricotta	115	7	3	8.3					-				5010251457077
 Morrisons Dark Chocolate Rice Cakes	471	6.7	62.4	21.3	28.2	5.1	13.5	28	-				5010525442914
-Morrisons Whole carrots	23	0.5	2.7	0.5	2.5	2.7	0.2	25	-		95		5010251535713
+Morrisons Whole carrots	23	0.5	2.7	0.5	2.5	2.7	0.2	25	-		95		5010251535713	can:190
 Morrisons Market Street Pineapple	50	0.5	12.3	0.1	11.1	1.2			-				5010251746911
 Morrisons Unsmoked Back Bacon	280	24.3	0.4	20.2		0.2	8.4		-				4088600170541
 Morrisons Scotch Eggs	245	10.6	14.4	15.8	0.7		4.6		-				5010525249759
 Morrisons Mackerel Fillets in Curry Sauce	237	13.2	3.5	18.8	2.4	0.5	3.5	304	-		62		5010525200385
-Morrisons Milk Chocolate Rice Cakes	474	7.3	63.2	20.5	33	3.8	13.1	55	-		17		5010525442921
+Morrisons Milk Chocolate Rice Cakes	474	7.3	63.2	20.5	33	3.8	13.1	55	-		17		5010525442921	cake:17
 Morrisons Mixed Olives With Feta	46	0.3	0.9	4.5					-				5010525277455
 Morrisons Mini Garlic And Coriander Naans	267	7.8	47	4.7	1.5	2.9	0.5	291	-				5010525225258
 Morrisons Cannellini Beans	98	6.3	14.2	0.7	0.4	4.2	0.2	13	1	300 509	120		5010251958130
 Morrisons Baked Beans	83	4.3	13.4	0.6	4.6	3.7	0.1	184	4		205		5010251426820
 Morrisons Coconut milk	148	0.1	2.7	14.9	1.4	0.5	13	320	4	412 466 473	100	1	5010251604372
-Morrisons Custard creams	489	5.6	68.5	21.1	27.4	1.4	12.8	172	4	160a 500 503	12		5010251628828
+Morrisons Custard creams	489	5.6	68.5	21.1	27.4	1.4	12.8	172	4	160a 500 503	12		5010251628828	biscuit:12
 Morrisons Lemon Juice	35	0.4	7.1	0.5	5.2		0	0	1	224		1	5010251638230
 Morrisons Tomato ketchup	98	1.2	22.6	0.2	18.8	1.2	0.1	324	4				5010525125732
 Morrisons Toasted sesame oil	828	0	0	92	0	0	11.6	0	2		15		5010251481706
@@ -96,7 +96,7 @@ Morrisons Spreadable butter	523	0.3	1.5	57.2	0.1	0.5	20.4	360	2				5010525201313
 Morrisons Wheat Crisp Bread	365	11.7	67.9	3.3	4.1	8.5	0.6	460	3		100		5010251689669
 STREHOTH Morrisons HALLOUMI WITH A MILD FLAVOUR, P	304	18.9	2.7	24.1	1.7	0.1	15.1	1000	-		29		09025028
 Morrisons All Butter Shortbread	524	4.5	61.6	28.7	16.3	0.8	19	189	3				5010525263212
-Morrisons Sliced bloomer	270	8.8	48.4	3.9	4.4	3.7	0.4	386	4	282 300 330 500 503 516	57		5010525057019
+Morrisons Sliced bloomer	270	8.8	48.4	3.9	4.4	3.7	0.4	386	4	282 300 330 500 503 516	57		5010525057019	slice:57
 Morrisons Spiced chicken biriyani	113	6.1	12.6	3.4	1.6	3.8	0.7	100	4	160c			5010525235196
 Morrisons Stonebaked White Pitta	248	8.3	50	0.8	4.5	3.5	0.2	203	3	282	60		5010251850434
 Morrisons Tortilla Wraps Wheat & White	280	8.5	48.9	4.3	2.8	5.9	2	216	4	202 282 296 422 450 471 500 920	61		5010525240428
@@ -104,8 +104,8 @@ Morrisons Salted Spreadable	641	0.3	1.7	70.2	0.1	0.5	25.2	440	4	160a			501052522
 Morrisons Creamy Chicken & Greens	76	7.1	7.9	1.5	1.5	1.6	0.7	121	-		380		5010525235165
 Morrisons Strength 4 Extra Mature Cheddar	412	24.4	3.8	33.2	0.1	7.3	21.3	640	-				5010525207537
 Morrisons British Butter Unsalted	740	1	1	82	1	0	52	0	2		10		5010251618997
-Morrisons Olive Oil	821	0	0	91.2	0	0	13.3	0	2		15	1	5010251916222
-Morrison's Bourbon creams	487	6.3	65.9	21.4	25.2	2.8	12.1	88	4	500 503	14		5010251630937
+Morrisons Olive Oil	821	0	0	91.2	0	0	13.3	0	2		15	1	5010251916222	tbsp:15
+Morrison's Bourbon creams	487	6.3	65.9	21.4	25.2	2.8	12.1	88	4	500 503	14		5010251630937	biscuit:14
 Morrisons Extra Virgin Olive Oil	823	0	0	91.4	0	0	13.1	0	2		15		5010251916208
 Morrisons Cottage cheesr low fat	89	12.1	6.4	1.6					-				5010251638278
 Morrisons Margherita with pesto pizza	251	9.7	29.7	9.9	2.7	1.9	3.9	332	4	330	212		5010525017365
@@ -122,31 +122,31 @@ Morrisons Soft cheese smooth and creamy 50% reduced fat	143	9.2	4.3	9.8	4.3	0.8	
 Morrisons Vegetables cubes	8	0.1	0.9	0.4	0.2	0.1	0.2	300	4				5010251556244
 Morrisons Whole wheat spaghetti	145	5.7	27.4	0.6	0.7	3.9	0.1	8	1		100		5010251624066
 Morrisons Cheese	393	23.2	2.3	32.3	0.1		20.5				30		5010525207445
-Morrisons Extra Virgin Coconut Oil	827	0	0	92	0	0	86.7	0	2		15		5010251758860
-Morrisons Breaded chicken mini fillets	207	17.9	14.1	8.4	0.1	0.7	1.3	268			100		5010251603535
+Morrisons Extra Virgin Coconut Oil	827	0	0	92	0	0	86.7	0	2		15		5010251758860	tbsp:15
+Morrisons Breaded chicken mini fillets	207	17.9	14.1	8.4	0.1	0.7	1.3	268			100		5010251603535	fillets:100
 Morrisons Cool tortilla chips	493	7.5	63.7	22.6	2.6		2.5	612	4	160c 330			5010251868279
 Morrisons Gray	32	0.2	3.1	2	0	0.1	1.1	0	4	322			5010251560494
 Morrisons Large Sourdough Bloomer The Best XL Californian Style Sourdough Bloomer	251	6.9	49.8	2	0.8	1.9	0.2		1		100		0253703002752
 Morrisons Sea salt and cider vinegar crisp	521	3.5	56.7	30.3	0.6	3.8	3	676	4		125		5010525167701
 Morrisons Stir fry rice noodles	181	2.8	34.3	3.3	0.1	1.2	0.2	52	-				5010525235998
-Morrisons Tortilla wraps	289	7.7	54.4	3.8		2.8	1.8	233	4	282 296 422 450 471 500 920	61		5010525240411
+Morrisons Tortilla wraps	289	7.7	54.4	3.8		2.8	1.8	233	4	282 296 422 450 471 500 920	61		5010525240411	wrap:61
 Morrisons Yeast Extract Rich and Savoury	243	36.6	21.4	0.8	0.1	2.1	0.5	3560	3				5010525381442
 Morrisons Beetroot & Seed Crackers	491	11.2	54.5	24	4.3		6.5	340	-				5010525092256
 Morrisons Halloumi	300	20.7	3.6	22.5	2.5	0.1	15	1062	-		100		5010525216492
-Morrisons Madagascan Vanilla Ice Cream	175	2.9	12.5	12.6	12.4	0.1	9.1	100	-		96	1	5010525354125
+Morrisons Madagascan Vanilla Ice Cream	175	2.9	12.5	12.6	12.4	0.1	9.1	100	-		96	1	5010525354125	tub:480
 Morrisons Nourish good for your gut	53	3	6.7	1.6	5.7		0.9	40	-				5010525116617
-Morrisons Italian Fusilli	153	5.6	27.7	1.7	0.7	2.4	0.5		-		240		5010251594185
+Morrisons Italian Fusilli	153	5.6	27.7	1.7	0.7	2.4	0.5		-		240		5010251594185	pack:960
 Morrisons Red cherry and vanilla cordial	20	0	5	0	4.7	0	0		-			1	5010525108896
 Morrisons Salmon Fillet	232	25.2	0	14.6	0	0	2.8	47	-		110		5010525181592
 Morrisons Spreadable Made With Real Butter	683	0.4	1.3	75	0.1	0.5	30.6	354	2		10		5010525404257
-Morrisons Malted milk biscuits	485	7.1	65.2	21.2	17.1	2.5	10.1	252	-		9		5010251630814
+Morrisons Malted milk biscuits	485	7.1	65.2	21.2	17.1	2.5	10.1	252	-		9		5010251630814	buscuit:9
 Morrisons Tiger Bloomer	0	0	0	0					-		100		0241278001058
 Morrisons 6 Large Free Range Eggs	131	12.6	0	9	0	0	2.5	160	1		68		5010251564836
 Morrisons Steak mince less than 5% fat	121	20.4	0	4.3	0	0.5	1.8	197			100		5010251774464
 000 of wol ROH 88 Morrisons Easy Cook LONG GRAIN B	110	3	19.3	1.3	0.2	4.7	0.3	0			185		5010251461227
-Morrisons Medium White Bread	233	9.2	45	1.1	2.8	2.5	0.3	356	4	282 300 472e	36		5010251737131
+Morrisons Medium White Bread	233	9.2	45	1.1	2.8	2.5	0.3	356	4	282 300 472e	36		5010251737131	slice:36
 Morrisons Natural Cottage Cheese	105	12	3.7	4.5	3.3	0.5	3	4	3		150		5010525281452
-Morrisons Protein noodles	184	8.9	29.1	2.8	0.1	3.2	0.2	87	4		135		5010525235981
+Morrisons Protein noodles	184	8.9	29.1	2.8	0.1	3.2	0.2	87	4		135		5010525235981	pack:270
 Morrisons Sweet Chilli Crisps - The Best	427	7.1	66.7	13.8	4.2	4	2.4	364	4	160c	25		5010525353418
 Morrisons Uht unsweetened soya	19	2	0.1	1.1	0.1	0.2	0.2	52	4	418		1	5010251425540
 Morrisons the Best 2 Salmon en croute	297	11.3	21.1	18.5	1.4	0.8	8.6	276	4	322 415			5010525125497
@@ -155,17 +155,17 @@ Morrisons Worcester sauce	118	1.3	26.6	0.6	20.1	0.6	0.1	1084	3		100	1	5010251525
 Morrisons honey nut corn flakes	403	7.7	82	4.3	27.7	2.3	1	3017	3		30		5010251797067
 Morrisons All butter croissants	367	9.3	49.2	14.1	6	2.8	8.4	296	3	300			5010251759799
 Morrisons Jalapenos	14	0.3	1.4	0.2	0.4	2.5	0.1	1016	4	224 509			5010525002828
-Morrisons Lightly Seeded Medium Sliced White Bread	242	9.1	40.3	4	2.5	4.4	0.5	392	4	282 300 322 472e	44		5010525258638
-Morrisons Malted Blooner	270	8.9	48.1	3.9	3.3	3.9	0.5	325	4	282 300 330 516	57		5010525057026
+Morrisons Lightly Seeded Medium Sliced White Bread	242	9.1	40.3	4	2.5	4.4	0.5	392	4	282 300 322 472e	44		5010525258638	slice:44
+Morrisons Malted Blooner	270	8.9	48.1	3.9	3.3	3.9	0.5	325	4	282 300 330 516	57		5010525057026	slice:57
 Morrisons Market Street Strawberry Doughnuts	263	5.4	49.8	3.8	14.6	3.9	0.4	13	4	163 202 300 327 330 341 440 450 466 471 472e 500			0243911001005
 Morrisons Melba Toast	380	12	77	2	4	4.5	1.5	435	4	300 322	20		5010251468462
-Morrisons Stir Fry Protein Noodles	192	9.4	28	3.8	0.7	4.1	0.3	56	4		150		5010525365053
+Morrisons Stir Fry Protein Noodles	192	9.4	28	3.8	0.7	4.1	0.3	56	4		150		5010525365053	pack:300
 Morrisons Tomato & chilli pasta sauce	39	1.2	6	0.8	6		0.1	264	4	220			5010251460329
 Morrisons the Best Garlic Mushroom, Truffle & Mascarpone Pizza	288	10.7	32.5	12.2	2.7	2.5	5.1	370	4		204		5010525315508
 The Best Morrisons	264	10.7	30.6	10.3	3.1	2.9	4.2	366	3	330	100		5010525315546
 Morrisons Creamed Rice Pudding	73	2.9	13.4	0.8	5.8	0.4	0.5	39	4	500			5010251425816
 Morrisons Goat’s cheese	339	18.6	0.1	29.3	0.1		19.7	520					5010251473015
-Morrisons Golden syrup porridge	108	3.5	19.5	1.3	7.7	1.9	0.2	20	4		205		5010251581024
+Morrisons Golden syrup porridge	108	3.5	19.5	1.3	7.7	1.9	0.2	20	4		205		5010251581024	pot:205
 Morrisons Pesto Alla Genovese	447	4.8	5.8	44.6	3.8	1.4	7.3	356					5010525135427
 Morrisons Special flakes	374	7.3	83.1	0.9	12.3	0.8	0.3	216	3		30		5010251541110
 Morrisons White bloomer	268	8.4	47.8	3.9	4.1	4.1	0.3	384	4	282 300 330 516	57		5010525057033
@@ -173,7 +173,7 @@ Morrisons	343	9.4	71.6	1.3	1.7	3.7	0.3	16					5010251694649
 Morrisons Almonds	629	21.1	6.9	55.8	4.2		4.4	16					5010251618249
 Morrisons Pickled Sliced Beetroot	33	0.5	6.2	0.3	5.8	1.8	0.1	181	3		100		5010251504634
 Morrisons Semi Skimmed Milk	49	3.6	4.8	1.7	4.8		1	43	-		100		5010251268208
-Morrisons 4 Sliced Brioche Buns	326	10.4	54.2	7	8.8	2.8	3.4	252	4	160a 282 300 471 472e	50		5010251795476
+Morrisons 4 Sliced Brioche Buns	326	10.4	54.2	7	8.8	2.8	3.4	252	4	160a 282 300 471 472e	50		5010251795476	bun:50
 Morrisons Black Pepper And Sea Salt Bloomer	286	10	40.5	8.1	2.1	5.9	1.3	1603	4	300 450 472e 481 921			0225918001059
 Morrisons Walnuts	696	14.7	3.3	68.5	2.6		7.5		-				5010525202228
 Morrisons Chicken & Sweetcorn Soup	72	2.5	10.1	2.1	1.6	1.1	0.8	44	4		300		5010525281568
@@ -185,10 +185,10 @@ Morrisons Squeezy fromage frais	83	5.9	9.3	2.4	8.6	0.3	1.6	44	-				5010251876342
 Morrisons All purpose	301	6.4	50.2	4.6	13.7	16.9	0.8	5612	-				5010251863724
 Morrisons Choco Hoops	371	9.2	75	2	20		0.7	172	-		30		5010251523185
 Morrisons Filo pastry sheets	292	10.8	56.8	1.8	3.2	3	0.2	575	4	202 282	40		5010251986096
-Morrisons Gressini Breadsticks	414	11.4	72.9	7.1	2.9	4.3	1.4	443	3		7		5010251519584
+Morrisons Gressini Breadsticks	414	11.4	72.9	7.1	2.9	4.3	1.4	443	3		7		5010251519584	breadstick:7
 Morrisons The Best Fruit, Nuts & Seeds	494	17.2	37.7	29.4	29.5	5.1	3	4	3	220			5010251746539
 Morrisons Thickly sliced dry cured yorkshire ham	119	24.7	1	1.8	1	9.9	0.6	704	-				5010251986317
-Morrisons Toastie Wholemeal	216	10.2	36.4	1.8	4.8	6.8	0.4		-		50		5010251157410
+Morrisons Toastie Wholemeal	216	10.2	36.4	1.8	4.8	6.8	0.4		-		50		5010251157410	slice:50
 Morrisons SAVERS Cooked Chicken Pieces	121	24.7	0.1	2.3	0.1	0.5	0.7	0	4	451	100		5010525220314
 Morrisons Cooked Ham	95	16.7	2	2.1	2	0.5	0.7	523	4	250 262 301 326 451	100		5010525324807
 Morrisons Mor Vegetable Oil 1L	825	0	0	91.7	0	0	7.3	0					5010251481843
@@ -198,7 +198,7 @@ Morrisons Lemon drizzle squares	357	3.6	46.5	13.5	22.8	23	7.9	380	-				841007662
 Morrisons Medium cheddar	396	22.9	3.5	32.3	0.1	0	19.4	688	-				5010525207544
 Morrisons Rich Tea 3000	454	7.6	72	14.2	15.7	2.7	5.6	256			9		5010525384740
 Morrisons Corned beef	219	26.5	0.1	12.4	0.1	0.5	5	660	-		25		5010525118352
-Morrisons The Best Seville Orange And Ginger Marmalade	43	0	10.3	0.1	9.6	0.2	0.1	4	-		100		5010525152929
+Morrisons The Best Seville Orange And Ginger Marmalade	43	0	10.3	0.1	9.6	0.2	0.1	4	-		100		5010525152929	tbsp:100
 Morrisons savers fromage frais	78	5.8	9.4	1.8	8.8		1.2	40	-				5010525062266
 The Fishmongers Morrisons Sweetcure Herrings	197	9.1	23.1	7.5	20	0.6	2.2	745	-		65		5010251794981
 Morrisons Edam chees	317	25.3	0	24	0	0	16	292	3		25		5010251750956
@@ -222,14 +222,14 @@ Morrisons Nourish Strawberry Yogurt Drinks	44	2.5	4.1	1.8	4.1	0.5	0.6	32	4	163 4
 Morrisons Puffed Wheat	358	13.2	67.7	1.8	1.6	9.3	0.4	0	1		16		5010251541080
 Morrisons Yogurt	56	4.8	5.5	1.5							125		5010251431039
 Morrisons mini Italian breadsticks	409	11.5	71.6	7.6	2.8	4.2	1.2	436	3				5010251628910
-Morrisons Free range eggs	131	12.6	0	9	0	0	2.6	136	1		58		5010251564850
+Morrisons Free range eggs	131	12.6	0	9	0	0	2.6	136	1		58		5010251564850	egg:58
 Morrisons Spray Cream	273	2.7	7.7	24.4	7.6	1.3	16.7	30	4	407 471 941 942			5010251602842
 Morrisons Baked by Us Seeded xl californian style sourdough	253	8.6	43.4	7.1	1.1	7.8	0.3	148	3	330			0236068003251
 Morrisons Beef & Pork Meatballs	282	18.2	7.4	19.9	1.2	0.5	7.8	276	3	223 300	78		5010525320120
 Morrisons Cauliflower cheese	91	3.2	5.6	5.9	2.7	1	2.6	148	3				5010251725657
 Morrisons Chip shop mushy peas	81	5	13.5	0.4	1.2	1.9	0.2	130	4	141 160a	200		5010251958086
 Morrisons Cinnamon Buns	337	6.6	53.7	10.2	21.6	2.1	4.4	196	4	100 160b 300 330 406 412 420 422 450 500	95		5010251702337
-Morrisons Curry sauce	64	0.9	8.9	2.5	3.3	0.7	1.1	246	4	270	110		5010251424840
+Morrisons Curry sauce	64	0.9	8.9	2.5	3.3	0.7	1.1	246	4	270	110		5010251424840	jar:440
 Morrisons Dried mango	311	1.7	71	0.8	58.8	6.3	0.3	80	3	223			5010251618508
 Morrisons Frosted Flakes	387	6.3	87.3	1	22.3	2	1	707	3		30		5010251795353
 Morrisons Savers Grated Cheese	405	22.5	5.8	32.4	0.1		20.1	614	4	160a 160b			5010525207704
@@ -237,13 +237,13 @@ Morrisons Toastie White	232	9.1	45	1.2	2.8		0.2	360	4	282 300 472e			50102517371
 Morrisons Baker's Butter croissants	325	7.1	49.3	10	6.8	4.7	6.1	142	4				0277542001301
 Morrisons Butter Beans	89	5.9	13	0.5	1.1	4.6	0.1	12	1	509			5010251958192
 Morrisons Chargrilled veg	42	1.2	5.5	1.1	5.5	2.6	0.1	312	3		80		5010251464242
-Morrisons Cheese pizza	264	10.6	34.1	9.2	2.5	1.3	4.1	359	4	160a	148		5010525050478
+Morrisons Cheese pizza	264	10.6	34.1	9.2	2.5	1.3	4.1	359	4	160a	148		5010525050478	pizza:296
 Morrisons Cloudy Apple Juice 1 Litre	43	0.2	10.3	0	10.3	0.6	0	0	1		150	1	5010251593171
 Morrisons Desiccated coconut	684	7.6	12	64.4	6.4	13.2	57.6	20	1	223	25		5010251870678
 Morrisons Free From Honey and Nut Granola	476	10.1	60	20.2	15.7	6.9	2.9	52	4				5010525017716
-Morrisons Greek Style Yogurt with honey	142	3	13.6	8.4	10	0.5	5.5	52	4		150		5010251431022
+Morrisons Greek Style Yogurt with honey	142	3	13.6	8.4	10	0.5	5.5	52	4		150		5010251431022	pot:450.5
 Morrisons Light Soy Sauce	56	1.6	12.5	0	12.2	0	0	5625	4	150a 202 270		1	5010251953166
-Morrisons Long grain rice microwave	148	3.1	30.7	1	0.1	1.7	0.6	20	3		125		5010251602170
+Morrisons Long grain rice microwave	148	3.1	30.7	1	0.1	1.7	0.6	20	3		125		5010251602170	pack:250
 Morrisons Mackerel Fillets	177	22.6	0.1	9.5	0.1	0.5	2.1	48	1		43		5010251788614
 Morrisons Passata with onion & garlic	34	1.6	5.8	0.1	4.6	1.2	0.1	120	3	330			5010251614579
 Morrisons Plant Revolution Green Pesto	406	3	8.7	39.7	2.7	1.1	4.4	420					5010525135601
@@ -267,9 +267,9 @@ Morrisons The Best - All butter shortbread biscuits	511	5.9	59.8	27.3	15.9	1.3	1
 Morrisons orange juice	42	0.5	9.2	0.1	9.2	0.1	0	0	-				5010251427810
 Morrisons times dairy Greek style	143	5	12	8.4	8.3	0.1	5.5	80			100		5022463175915
 FAT FREE Morrisons GREEK STYLE yogurt DELICIOUSLY	62	7	8	0.1	8	0.5		64	1		125		5010525244556
-Morrisons Garlic & cheese pizza bread with mozzarella cheese	335	8.9	40.9	14.6	3.1	2.6	3.5	615	3		65		5010251595724
+Morrisons Garlic & cheese pizza bread with mozzarella cheese	335	8.9	40.9	14.6	3.1	2.6	3.5	615	3		65		5010251595724	quarter pizza:65
 Morrisons More Card Price 3 for £10 from trusted BRITISH FAR	269	16.6	3.2	21	1.5	0.6	8.1	127			100		5010525059211
-Morrisons Puff Pastry Sheet	404	6.5	40.5	23.7	3.1	1.3	10.7	185	4	160a 202 300 330 471	100		5010525246550
+Morrisons Puff Pastry Sheet	404	6.5	40.5	23.7	3.1	1.3	10.7	185	4	160a 202 300 330 471	100		5010525246550	pack:333.3
 Morrisons The Best Chicken Gravy Granules	32	0.3	2.9	2.2		0.1	1.2	331	-		100		5010251745457
 Morrisons Tomato & Basil Pasta Sauce	53	1.1	5.9	2.4	4.6	1.9	0.2	180	3		100		5010251217633
 Morrisons Barrel aged feta	305	15.9	0.7	26.5	0.7	0	17.8	1036	-				5010525057293
@@ -290,16 +290,16 @@ Morrisons Roast Chicken Breast slices	131	27	0.4	2.2	0.4	0	0.6	268	4	262 326			5
 Morrisons Roasted red pepper soup	59	1	6.7	2.9	5.1	1	0.5	168	3				5010251476733
 Morrisons Walnuts pieces	696	14.7	3.3	68.5	2.6	3.5	7.5						5010251552550
 Morrisons Wholewheat Penne	143	4.3	27	1.1	1.5	3.7	0.3	12	-		171		5010525209173
-Morrisons lightly salted rice cakes	375	7.5	76.2	2.5	1.2	3.8	0	300	3		8		5010251348788
+Morrisons lightly salted rice cakes	375	7.5	76.2	2.5	1.2	3.8	0	300	3		8		5010251348788	cake:8
 Long Grain Rice By Morrisons	114	2.5	24.6	0.3	0.1	1.3	0.1	2	1				5010251903024
-Morrison's Country Style Peppered Gravy Mix	545	0	54.5	27.3	9.1	0	4.5	2364	4	340 341 407 471	11		0070233003147
+Morrison's Country Style Peppered Gravy Mix	545	0	54.5	27.3	9.1	0	4.5	2364	4	340 341 407 471	11		0070233003147	tbsp:8.2
 Morrisons 6 Herby Sausages	168	15.8	7.1	7.8	2	3.2	0.6	472	4	322 461			5010525163192
 Morrisons BRITISH DRY CURED HAM no added water Rea	133	22.7	1.4	3.9	0.8	0.5	1.4		4	251 262 301 326 450 451 452	38		5010525118307
 Morrisons Cranberry sauce	195	0.2	47	0.5	43.2	0.7	0.1	56	-		15		5010525170411
 Morrisons Dark Chocolate	540	6.4	50	32.8	44	8.8	20.8	0	-		25		5010525222196
 Morrisons Emmental	361	26.8	0.4	28	0.1		17.7	386	-				5010525216706
 Morrisons Mango & lime	156	32.6	1.1	1.6	1.1	0.5	0.5	102	-		100		5010525188225
-Morrisons Onion and chives cottage cheese	80	12.3	4.3	1.4	3.9	0.5	0.8	157	3		150		5010251638261
+Morrisons Onion and chives cottage cheese	80	12.3	4.3	1.4	3.9	0.5	0.8	157	3		150		5010251638261	pack:300
 Morrisons Spreadable Reduced Fat	523	0.3	1.5	57.2	0.1	0.5	20.4	354	2		10		5010525404233
 Morrisons all butter stem ginger cookies	457	5	67.5	18	37.9	2.5	10.8	324	4	450 500 503			5010251830146
 Morrisons fat free quark	66	11.8	3.8	0.3	3.5	0.5	0.1		-		100		5010251933168
@@ -313,7 +313,7 @@ Morrisons Unwaxed lemons	20	1	3.2	0.3	3.2	0	0.1	0	-				5010251952411
 Morrisons Whole Scottish Milk	65	3.4	4.7	3.6	4.7		2.3	44	-				5010251267270
 Morrisons 2 Lightly smoked scottish salmon fillets	226	21.2	0.5	15.3	0	1	2.2	272	-				5010525121086
 Morrisons British Lincolnshire Sausages	346	13	7.1	30	0.6	1.3	11	556	-		53		4088600310220
-Morrisons Carrot and coriander soup	34	0.4	5.7	0.8	3.1	1.2	0.2	185	-		300		5010525281551
+Morrisons Carrot and coriander soup	34	0.4	5.7	0.8	3.1	1.2	0.2	185	-		300		5010525281551	tub:600
 Morrisons Coronation chicken	167	12.1	11.5	8	10.3	0.6	0.9	240	-				5010251758518
 Morrisons Dark chocolate chips	519	6.8	56.8	27.9	50.2	6.8	17	43	-		100		5010251521501
 Morrisons Garlic Baguette	357	8	45.9	15.3	2.8	2.2	7.8	361	-		51		5010525210339
@@ -328,36 +328,36 @@ Morrisons Smoked Salmon	203	24.3	0.5	11.4	0.5		2.2	1180	-				5010251569282
 Morrisons Spinach & Ricotta	188	6.3	25.4	6.5	3.6		2.1	184	-				5010525125480
 Morrisons Unsmoked streaky bacon	367	35.9	0.2	24.5	0.2	0.9	9	1716	-				5010525059112
 Morrisons the Best Wholemeal rolls	242	10.5	39.7	2.9	3.9		1	272	-				5010251834779
-Morrison’s White Sourdough Bloomer	0	0	0	0					-		100		0282368002104
+Morrison’s White Sourdough Bloomer	0	0	0	0					-		100		0282368002104	kca:0.4
 Morrisons British Beef Meat Balls	315	18.1	2.7	25.6	0.3	0.7	10.8	279	-		100		5010525065533
 Morrisons Pomegranite Molasses	268	0.9	65.4	0.1	51.1				-				5010251772392
 Morrisons Serrano Ham Rollitos	280	14	2.4	23.7	1.8		11.6	752	-		24		5010251906766
 Morrisons Stone baked flatbread	244	8.9	26.3	10.7	1.5	3.4	5.6		-		100		5010525272559
 Morrisons West Country Butter With Sea Salt Crystals	735	0.8	0.6	81	0.6		52.1	1180	2		10		5010251845751
-The Best Morrisons White Sourdough	247	7.8	46.4	2.3	2.7	4.9	0.3	295	-		50		5010525433004
-MITEL DITION Morrisons the Best HAND COOKED Skin O	504	6	54	28.8	3.2	4	2	552	-		25		5010525419251
+The Best Morrisons White Sourdough	247	7.8	46.4	2.3	2.7	4.9	0.3	295	-		50		5010525433004	slice:50
+MITEL DITION Morrisons the Best HAND COOKED Skin O	504	6	54	28.8	3.2	4	2	552	-		25		5010525419251	bag:125
 Morrisons Stir Fry Mixed Pepper Stir Fry Sweet And Crisp	40	1.2	3.1	1.8	3.1	3.3	0.4	51	-		100		5010525232447
 Morrisons Tuna With chilli and garlic	177	21.1	2.5	9.2					-		80		09017900
-Morrisons Chicken burgers	357	13.9	20.9	25	1.2	1.2	4.8	243	-		56		5010251710943
+Morrisons Chicken burgers	357	13.9	20.9	25	1.2	1.2	4.8	243	-		56		5010251710943	burger:56
 Morrisons Chicken in White Sauce	36	3.2	2	1.8	0.3		0.5		-				5010525092980
 Morrisons Digestive Biscuits	461	7.7	59.2	20	19.6	6.9	8.3	197	-		100		5010525409085
 Morrisons Italian Penne	161	3	30.2	1.6	3.1	0.6	0.4		-				5010251594239
 Morrisons Mor Diet Tonic & Lime 1ltr	1	0.1	0	0	0	0	0		-				5010251509080
 Morrisons Salt & Vinegar Rice Cakes	378	9.1	80.5	2.1	0.5	0.3	0.4	2	-		8		5010525442945
 Morrisons Sweet potaoes fried	241	3.3	37.1	7.6	16		1.1	196	-				5010251687832
-Morrisons The Best Hand Cooked Chinese Inspired Salt & Pepper Ridged Crisps	503	6.6	54.1	28	1.7	4.2	3.3	0	-		25		5010525442891
+Morrisons The Best Hand Cooked Chinese Inspired Salt & Pepper Ridged Crisps	503	6.6	54.1	28	1.7	4.2	3.3	0	-		25		5010525442891	pack:125
 Morrisons the Best Halkidiki, Amfissa & Kalamata Olives	227	1.3	5.5	22.4	0.1	2	3.2		-				5010525408989
 Morrisons 100% Pure Canadian Maple Syrup	189	0.6	45.4	0.5	42	0.2	0.4	6	-		189	1	5010525384665
 Morrisons Mild Cheddar cheese slices	414	23.3	4.8	33.5	0.3		20.3	604	-				5010525216614
 Morrisons Salmon fillets	232	25.2	2.8	14.6			2.8	47	-		110		5010525436227
 Morrisons Whole grain Sour bread	0	0	0	0					-		100		0267758002353
 Wm Morrison Supermarkets Manzanilla Single Variety Extra Virgin Olive Oil	820	0	0	91.3			18.7		-		15	1	5010525437682
-Morrisons Apple and Blackcurrent Squash	1	0	0.1	0				7	-		500	1	5010525356044
+Morrisons Apple and Blackcurrent Squash	1	0	0.1	0				7	-		500	1	5010525356044	glass:500
 Morrisons Egg Waffles	464	7.6	51	25.2	30.5	1.2	2.6	1	-		42		5010525445687
 Morrisons Extra Mature Cheddar	412	24.4	3.8	33.2	0.1		21.3	629	-		100		5010525378817
-Morrisons Halkdiki Olive Focaccia	279	7.6	40.1	8.8	3.9	4.5	1.4	374	-		85		0240827001600
-Morrisons Orange, Pineapple & Mango Juice	15	0.1	3.4	0	3	0	0	39	-		300		5010525420738
-Morrisons Smoky Salami	448	26.5	2.4	36.5	0.1	1.2	14.6	1942	-		80		5010525382906
+Morrisons Halkdiki Olive Focaccia	279	7.6	40.1	8.8	3.9	4.5	1.4	374	-		85		0240827001600	roll:85
+Morrisons Orange, Pineapple & Mango Juice	15	0.1	3.4	0	3	0	0	39	-		300		5010525420738	glass:300
+Morrisons Smoky Salami	448	26.5	2.4	36.5	0.1	1.2	14.6	1942	-		80		5010525382906	pack:320
 Morrisons The Greengrocer's Royal Gala Apples	49	0.3	10.7	0.1	10.1	1.3	0	0	1				5010251784432
 Morrisons Seedless Red Grapes	73	0.7	15.7	0.2	15.5	0.9	0.1	2	1				5010251731153
 Morrisons Orange Juice Drink	21	0.2	2.9	0	2.9	0.1	0	0	4	330 955	150	1	5010251672272
@@ -375,17 +375,17 @@ Morrisons Tomato & Olive Pasta Sauce	90	1.5	5.9	6.4	4.9	1.6	1	256	3	270	88		5010
 Morrison’s The Best all butter fudge	453	1.2	76.7	15.7	72.5	0.1	10.6	160	4				5010251838166
 Morrisons Cornichons	29	1.5	4.8	0.1	4.4	1.4	0	452	3	509			5010251504795
 Morrisons Double Cream	467	1.5	1.6	50.5	1.6	1.4	31.4	40	1			1	5010251341352
-Morrisons Fruit shortcake	479	6.8	70	18.1	21.5	4.4	8.4	288	4	500 503	7		5010525022499
+Morrisons Fruit shortcake	479	6.8	70	18.1	21.5	4.4	8.4	288	4	500 503	7		5010525022499	biscuit:7
 Morrisons Mor Scalloped Sea Salt Crackers 185g	497	8.1	61.8	23.6	2.4	6.2	3.5	440	4		30		5010251845294
 Morrisons Ready Salted Crisps	533	5.8	52.8	32.2	0.5	4.2	3.3	476	3		25		5010251433644
 Morrisons Red Pesto	308	4.8	10.4	26.9	5	2.7	3.5	333	3	1105	48		5010251460510
 Morrisons Risotto Rice	351	7.1	77.9	0.9	1.1	1.2	0.1	39	1		75		5010251902973
 Morrisons Savers Chopped Tomatoes in Tomato Juice	19	0.9	3.1	0.2	2.6	0.5	0.1	40	1	330			5010251521419
-Morrisons Scalloped Garlic Crackers 185g	478	8.3	69.6	17.8	2.2	2	2.3	409	4		30		5010251628958
+Morrisons Scalloped Garlic Crackers 185g	478	8.3	69.6	17.8	2.2	2	2.3	409	4		30		5010251628958	cracker:6
 Morrisons Cream of tomato soup	53	0.8	6.2	2.6	5	1.1	0.2	168	4	160c 330			5010251476634
 Morrisons Cumberland Sausages	243	14.1	9.1	16.5	1.1	1.2	6.2	515	4	223 300 450 451 503	53		5010251442547
 Morrisons Dandelion and burdock	1	0	0.2	0	0	0	0	0	4	202 330 950	250	1	5010251508939
-Morrisons Chopped tomatoes in tomato sauce	20	0.8	2.8	0.5	2.8	0.9	0.1	36	1	330	200		5010251775959
+Morrisons Chopped tomatoes in tomato sauce	20	0.8	2.8	0.5	2.8	0.9	0.1	36	1	330	200		5010251775959	can:100
 Morrisons Jalapeño houmous	325	7.5	9.8	27.3	0.8	5.1	2.6	280	3	202			09015012
 Morrisons Lightly salted Tortilla Chips	477	4.8	61.9	22.1	0.7	5.7	2.6	307	3		100		5010251868262
 Morrisons Pecans	700	9.2	5.8	70.1	4.3	4.7	5.7	0	1		40		5010525202181
@@ -393,7 +393,7 @@ Morrisons Low Fat Greek Style Yoghurt	67	5.5	6	2.2	6	0.5	1.5	43	1				50102514309
 Beef Lasagne Morrisons	122	5.9	12.3	5.2	2.9	1.3	2.4	216	4	160b			5010525209838
 Morrisons Apple Juice from Concentrate	44	0	10.7	0	9.6	0	0	0	1		150	1	5010525320663
 Morrisons BBQ Sauce	127	0.7	32.7	0.7	26.7	0.7	0	427	4	150a	15		5010525125657
-Morrisons BOLOGNESE PASTA SAUCE V VEGAN 1/5 A DAY	41	1.3	8	0.2	6.4	1.3	0.1	312			125		5010251588689
+Morrisons BOLOGNESE PASTA SAUCE V VEGAN 1/5 A DAY	41	1.3	8	0.2	6.4	1.3	0.1	312			125		5010251588689	jar:500
 Morrisons Butternut Squash Gnocchi	119	2.4	25.4	0.5	3.4	2.1	0.1	146	3	202 270			5010525223551
 Morrisons Caramelised Biscuits Cake	583	5.6	61.1	33.3	63.8	0.4	2.3	13	4	202 260 322 330 415 450 471 481 500 501 570	90		0250341001000
 Morrisons Crushed ginger	31	1	5.6	0.1	0.8	2	0	120	4	202 260 330 415			5010251921974
@@ -401,18 +401,18 @@ Morrisons Garlic Bread Slices	366	8.2	48.4	15	3	1.8	6.6	324	4	160a 300 471 920	2
 Morrisons Grated Italian Style Cheese	479	47	2.9	31.1	2.5	0	20.6	1153	3	1105			5010525319377
 Morrisons Gravy granules for meat	32	0.1	3.2	2.1	0	0.1	1.2	316	4	150a 270 322	75		5010525246994
 Morrisons Kiwi, Melon and Strawberry	38	0.8	7.1	0.3	7	1.4	0	0	1				5010251944065
-Morrisons Mort SRAN CHORIZO RING Dry cured, naturally smoked	446	22	4	38	3	0.2	14.4	1330	4	202 235 250 306 316 331 339	50		5010251733003
+Morrisons Mort SRAN CHORIZO RING Dry cured, naturally smoked	446	22	4	38	3	0.2	14.4	1330	4	202 235 250 306 316 331 339	50		5010251733003	sausage:200
 Morrisons Olive Bloomer	257	6	37.3	4.6	0.9	4.8	0.7	1363	3	270 330			0282499002257
 Morrisons Pear Quarters in juice	38	0.3	8.5	0	8.5	1.4	0	0	1	330			5010251596776
 Morrisons Pink Pickled Slaw	47	0.7	9.3	0.1	8.1	2.7	0.1	256	3				5010525389455
 Morrisons Salsa	55	1.3	6.6	2.3	6.1	1.4	0.1	120	4	160c 202 412			09023734
-Morrisons Seeded Brioche Burger Buns	307	9.8	49.6	6.5	6.7	5.6	3.1	222	4	160a 282 300 471 481 570	54		5010525402123
+Morrisons Seeded Brioche Burger Buns	307	9.8	49.6	6.5	6.7	5.6	3.1	222	4	160a 282 300 471 481 570	54		5010525402123	bun:54
 Morrisons Strawberry Crisp	434	10.1	68.4	11.9	19	6.1	4.7	0	4		45		5010251581017
-Morrisons The Best 4 All Butter Croissants	421	9.1	42.8	23.3	5.5	1.9	15.2	276	4	300	64		5010525183541
+Morrisons The Best 4 All Butter Croissants	421	9.1	42.8	23.3	5.5	1.9	15.2	276	4	300	64		5010525183541	crossaint:64
 Morrisons The Best Oat & Raisin Cookies	436	5.6	60.8	18	30.8	4.4	12.8	316	4	220 450 500 503	25		5010525384900
 Morrisons The best salmon, smoked haddock & king prawn fish pie	129	8.2	9.1	6.5	1.3	0.8	3	204	4	100 160b 170 412			5010251764687
 Morrisons Tomato and three bean soup	56	3.3	8.9	0.4	2.4	2.1	0.1	176	3		200		5010525445564
-Morrisons Wholemeal medium sliced	221	12.4	46.7	1.2	2.4	7.3	0.3	364	4	282 300 472e 481	33		5010251381433
+Morrisons Wholemeal medium sliced	221	12.4	46.7	1.2	2.4	7.3	0.3	364	4	282 300 472e 481	33		5010251381433	slice:33
 Morrisons Zesty Pesto Flavour Ridge Cut Crisps	524	6.8	52.7	30.9	1.6	3.8	2.2	484	4	100 330 392			5010525317182
 Morrisons setted MEDIUMSLICED WHITE BAKED IN BRITAIN Morriso	48	0.5	7.5	1.6	4.5	0.4	0.1	200	4	300 330			5010251550228
 Morrisons 8 Double Choc Cookies	521	6.6	58.1	29.3	27	2.5	13.7	128	4	322 415 500 502			5010525094304
@@ -422,7 +422,7 @@ Morrisons Berry Granola	437	10.8	65.6	13.2	16.1	6.2	4.9	0	3				5010251743378
 Morrisons Caesar dressing	352	1.8	5	36	2.8	0.5	3.1	476	4	202 415			5010525130521
 Morrisons Caffè Latte Ice Cream	164	2.5	14.7	10.5	12.2		7.2	48				1	5010251724971
 Morrisons Cauliflower Gnocchi	186	3.3	38.7	0.6	2.9	4.4	0.3	276	3	202 270			5010525223520
-Morrisons Cherry tomato & chilli pasta sauce	78	2.2	6.6	4.6	5.4	0.6	0.7	205	3	330	88		5010525135458
+Morrisons Cherry tomato & chilli pasta sauce	78	2.2	6.6	4.6	5.4	0.6	0.7	205	3	330	88		5010525135458	jar:350
 Morrisons Chicken Stock Cubes	7	0.1	0.9	0.4	0.1	0.2	0.2	296	4	330			5010251556237
 Morrisons Free from penne	156	2.9	35	0.3	0.1	0.8	0.3	56	4	471	100		5010525094564
 Morrisons Garlic Mayo	272	0.6	11.8	24.6	8.1	0.3	2	520	4	412 415			5010525125664
@@ -448,12 +448,12 @@ Morrisons Savers Mushy Peas	77	5.5	11.1	0.5	1.1	3.1	0.1	124	4	141 160a			5010251
 Morrisons Soured Cream	196	2.6	4.2	18.8	4.2	1.3	12.2	88	-		30	1	5010251689638
 Morrisons Spanish Style Potato & Onion Tortilla	146	4.8	10.8	8.9	1.5	1.6	1.4	346	3		100		5052514017093
 Morrisons Straight cut chips	161	3.2	27.5	3.6	0.4	3	0.4	24	4		100		5010251716631
-Morrisons Strawberry Protein Yogurt	68	10.5	5.1	0.5	3.7	0.5	0.1	24	4	163 955	200		5010525244433
+Morrisons Strawberry Protein Yogurt	68	10.5	5.1	0.5	3.7	0.5	0.1	24	4	163 955	200		5010525244433	pot:200
 Morrisons Sweet potato & edamame burguer	164	6.4	10.6	9.1	2.4	5	1	360	3				5010251736936
 Morrisons Sweetened condensed milk	387	7.7	59.8	13	59.8	0.1	8.1	104	3	509			5010251672821
 Morrisons The Best 6 Thick British Pork Sausages	269	16.6	3.2	21	1.5	0.6	8.1	500	4	223 300 327 451			5010251797524
 Morrisons The Best Part Baked Stone Baked Baguettes	299	9.8	60.7	1.2	2.7	2.9	0.3	400	4	300			5010525182001
-Morrisons The Best Stone Baked Ciabatta Rolls	291	9.4	56.7	2.2	3.3	3.2	0.4	433	4		56		5010525182018
+Morrisons The Best Stone Baked Ciabatta Rolls	291	9.4	56.7	2.2	3.3	3.2	0.4	433	4		56		5010525182018	roll:56
 Morrisons The Best Strawberries	33	0.6	6.1	0.5	6.1	1	0	0	1				5010251748540
 Morrisons The best wiltshire cured ham	122	24.6	1	2.2	0.3	0.1	0.7	832	3	250 252			5010251986331
 Morrisons Tomato and Garlic Pasta Sauce	43	1.6	8	0.2	7.5	1.3	0.1	264	3		100		5010251460305
@@ -461,42 +461,42 @@ Morrisons Vanilla custard	189	4.6	13.5	13	10.5		8.3	39	4	410	125		5010251660453
 Morrisons Velvet Houmous	316	7.4	10.4	26	0.9	5.6	3.7	288	3	202			5010525145334
 Morrisons Whole Long Life Milk	64	3.4	4.6	3.6	4.6		2.3	110					5010251332800
 Morrisons protein fat free yoghurt mango	67	10.3	5	0.5	3.8	0.5	0.1	28	4	161b 955	100		5010525244457
-Morrisons Counted green pesto with fragrant basil	180	4.3	6.2	14.8	0.9	2.3	2.1	448	4	100 270	48		5010251778295
+Morrisons Counted green pesto with fragrant basil	180	4.3	6.2	14.8	0.9	2.3	2.1	448	4	100 270	48		5010251778295	jar:192
 Morrisons Fruit and nut muesli	377	8.3	60.5	9.8	25.5	7	3.7	0	4	220			5010251581086
 Morrisons Italian tagliatelle	129	4.5	23.3	1.7	0.4	1.5	0.5	12	1				5010251595526
 Morrisons Mackerel fillets in tomato sauce	183	14.3	2.3	12.6	2.3	1.6	2.8	292	3		100		5010251526292
-Morrisons Mince Pies	457	4.1	68.8	17.8	28.2	2.7	5.9	124	4	150a 220 260 330 415 471	51		5010251608189
+Morrisons Mince Pies	457	4.1	68.8	17.8	28.2	2.7	5.9	124	4	150a 220 260 330 415 471	51		5010251608189	pie:51
 Morrisons Pineapple juice	47	0.5	11.2	0	11	0			-			1	5010251765042
 Morrisons Pitted green olives	162	1	0.5	17	0.3	2.3	3	2000	3	270			5010251508250
-Morrisons Sardines in tomato sauce	145	18.2	1.3	7.3	1.3	0.5	1.8	262			60		5010251767459
+Morrisons Sardines in tomato sauce	145	18.2	1.3	7.3	1.3	0.5	1.8	262			60		5010251767459	can:120
 Morrisons Still Yorkshire Vale Spring Water	0	0	0	0	0	0	0	76	1			1	5010251698159
 Morrisons Sultanas	322	3	74.6	0.2	57.2	5.2	0.1	80	3		30		5010251425793
 Morrisons Baby plum tomatoes	19	0.9	2.5	0.3	2.5	1.2	0.1	10	1				5010251724728
 Morrisons Clotted cream rice pudding	190	3.3	16	12.4	8.6	0.6	7.3	32	3				5010251843344
 Morrisons Mixed Beans	85	4.8	13	0.8	0.9	3.6	0.3	12	-				5010251535560
-Morrisons Vegetables stock pot	200	5.7	22.9	7.1	17.1	8.6	0	4829	4	417	7		5010251919902
+Morrisons Vegetables stock pot	200	5.7	22.9	7.1	17.1	8.6	0	4829	4	417	7		5010251919902	pot:28
 Morrison’s Lime Juice Cordial	55	0	11	0	9.5	0	0	0	-		20	1	5010251510727
 Morrisons The Best Chunky Mixed Nuts with Marcona Almonds	666	20.5	5.1	61.1	3.1	6.7	6.8	0	1				5010251746522
-Morrisons All butter shortbread with chocolate chunks	523	5	60.9	28.6	23.6	1.4	18.6	250	4	322	22		5010525407180
+Morrisons All butter shortbread with chocolate chunks	523	5	60.9	28.6	23.6	1.4	18.6	250	4	322	22		5010525407180	biscuit:22
 Morrisons Pickled onions	53	1.5	10.1	0.2	7.2	2.5	0.1						5010251504672
-Morrisons Pizza pepperoni	539	17.4	3.1	50.6	0.1	0.5	20.1	1836	-		25		5010525382890
-Morrisons Protein Fat Free Salted Caramel Yogurt	72	10.7	5.8	0.5	4.2	0.5	0.1	51	4	150a 955	200		5010525244440
+Morrisons Pizza pepperoni	539	17.4	3.1	50.6	0.1	0.5	20.1	1836	-		25		5010525382890	pack:100
+Morrisons Protein Fat Free Salted Caramel Yogurt	72	10.7	5.8	0.5	4.2	0.5	0.1	51	4	150a 955	200		5010525244440	pot:200
 Morrisons Red Thai Chicken Curry	98	8	10.6	2.4	2.3	1.2	1	157	-		450		5010525299716
-Morrisons Salted Cashews	600	19.1	22.4	47	5.9	5.3	8.2	366			40		5010525247632
+Morrisons Salted Cashews	600	19.1	22.4	47	5.9	5.3	8.2	366			40		5010525247632	pack:120.1
 Morrisons Savers Mature white cheddar	393	23.2	2.3	32.3	0.1	0	20.5	656	3		100		5010525207605
 Morrisons Stonebaked margherita	237	11.5	32.4	5.9	4.3	4.2	3.9	342	3	330	131		5010525391878
 Morrisons the Best HAND COOKED Skin On SEA SALT &	494	6.9	54.2	26.6	0.9	4.9	3.1	413	4	330			5010525167695
 Morrison’s Mango chunks	66	0.7	14.1	0.2	13.8	2.6	0.1		-		80		5010525016061
-Morrisons - The Best Fior ltte Mozzarella, Cherry Tomato and Basil Pesto Pizza	243	9.5	28.5	9.8	4.8	1.4	3.9	354	3	330	258		5010525315584
+Morrisons - The Best Fior ltte Mozzarella, Cherry Tomato and Basil Pesto Pizza	243	9.5	28.5	9.8	4.8	1.4	3.9	354	3	330	258		5010525315584	pizza:258
 Morrisons All butter mature cheddar cheese crumbles	551	13.9	41.6	35.8	1.1	4.3	24.4	572	4	160c			5010251736875
-Morrisons Back bacon	286	23.3	0.2	21.4	0.2	1.2	9	1357		250 251 252 301	58		5010251603917
+Morrisons Back bacon	286	23.3	0.2	21.4	0.2	1.2	9	1357		250 251 252 301	58		5010251603917	rasher:29
 Morrisons Cherry ade	1	0	0	0	0		0		4	202 330 331 950 955			5010251509028
 Morrisons Chinese Takeaway Style Salt & Pepper Ridge Cut	501	5.5	57.9	26.8	0.9	3.3	2.2	432	-		25		5010525167626
 Morrisons Gigli	413	16.4	81.6	1.2	2	5.3	0.3	21	1		75		5010525135403
-Morrisons Gouda cheese slices	354	23.3	2.5	27.9			17.5	508	-		24		5010525216744
+Morrisons Gouda cheese slices	354	23.3	2.5	27.9			17.5	508	-		24		5010525216744	slice:24
 Morrisons Honey roast ham	123	23.9	2	2	2	0.7	0.7	616	4	250 262 301 326 450 451 452	24		5010525220222
 Morrisons Mango and passion fruit smoothie	54	0.5	11.6	0.5	11.6	0.8	0.1	0				1	5010525116716
-Morrisons Microwave wholegrain rice With Red and Wild Rice	176	4.6	34.6	1.5	0.3	3	0.5	68	-		110		5010251823490
+Morrisons Microwave wholegrain rice With Red and Wild Rice	176	4.6	34.6	1.5	0.3	3	0.5	68	-		110		5010251823490	pack:220
 Morrisons Morello cherry conserve	259	0.6	62.7	0.4	59.2	1.1	0.1	40	4	330 331			5010251755562
 Morrisons Perfectly butter	414	0.2	1	45.4	1	0.5	11.5	488	4	160a 202 270 471			5010525201344
 Morrisons Pitta garlic and coriander	264	9.8	51	1.6	3.6	2.9	0.3	360	4	282			5010251865292
@@ -515,9 +515,9 @@ Morrisons Large Salted Peanuts	657	25.9	16.1	52.5	3.4		10	360	-				5010525004631
 Morrisons Malted Rye Barley Bread	233	5	44	3	1.3	7	0.4	30	4	300 472e			0246245001192
 Morrisons Market Street Chicken Breast Fillets	135	30.3	0.1	1.4	0.1	0.5	0.5	39	-		330		5010525167985
 Morrisons Mor Dark Chocolate Rice Cakes 102g	499	6.7	67.8	21.9	24	1.9	13.2	0	-				5010525164885
-Morrisons Mushroom and Garlic Crispbakes	196	4.9	25	7.9	2.9	3	1.6	361	-		107		5010251603368
+Morrisons Mushroom and Garlic Crispbakes	196	4.9	25	7.9	2.9	3	1.6	361	-		107		5010251603368	crispbake:107
 Morrisons Pineapple pieces	69	0.5	16.5	0	16.5		0	0	-				5010251621829
-Morrisons Plant Revolution 6 Bangin' Burgers	139	17.1	3.5	4.9	0.6	5.9	0.2	343	-		49		5010525163185
+Morrisons Plant Revolution 6 Bangin' Burgers	139	17.1	3.5	4.9	0.6	5.9	0.2	343	-		49		5010525163185	burger:49
 Morrisons Red kidney beans in chilli sauce	106	6.9	16.1	0.5	3.7	4.2	0.2	200	-				5010251535591
 Morrisons Savers Blueberries	58	0.9	10.6	0.3	10	2.4	0	1	1				5010525292175
 Morrisons Skimmed Milk	35	3.6	4.9	0.1	4.9	0	0	44	-				5010251268222
@@ -532,7 +532,7 @@ Morrisons Apple and mango juice	46	0.2	10.7	0	10.7		0	0	-				5010251551195
 Morrisons Medjool Dates	279	2.2	64.3	0.4	59.3	4.8	0.1	28	-		100		5010525292595
 Morrisons High Bake Water Biscuit	408	9.8	75	6.8	0.1	3.9	3	40	-				5010251519669
 Morrisons Potato waffles	207	2.7	29	8.4	0.4		1	140	4	461			5010251462804
-Morrisons Soft rolls	231	9.9	42.2	1.4	3.3	5	0.3	327	-		60		5010251390879
+Morrisons Soft rolls	231	9.9	42.2	1.4	3.3	5	0.3	327	-		60		5010251390879	roll:60
 Morrisons Soya unsweetened	36	3.3	0.4	2.2	0.1		0.5	20	-				5010251372639
 Morrisons The Grengrocers Caesar Dressing	366	2.3	7.5	36.2	1.8				-		100	1	5010525314006
 Morrisons Vegetables gravy granules	31	0.2	3.2	2	0.1	2.7	1.2	308	4	150c 322			5010251560524
@@ -549,13 +549,13 @@ Morrisons Lentil and bacon soup	55	3.4	7.5	1.1	0.6	0.8	0.4	204	-				501025147670
 Morrisons Macaroni cheese	85	2.3	11.5	3.2	1.9	0.6	1.1	232	-				5010251542148
 Morrisons Margherita pizza	253	8.7	32.8	9.3	3.3	1.6	4.2	332	-				5010525022550
 Morrisons Mushroom Spag Bol	79	2.6	11.8	2	1.9	1.6	0.3	200	-				5010525178950
-Morrisons Orzo rice	373	11.7	74.9	2	2.9	4.3	0.5		-		75		5010251461036
-Morrisons Part baked crusty rolls white	279	9	56	1.3	3.2	3.7	0.3	422	-		68		5010251759461
+Morrisons Orzo rice	373	11.7	74.9	2	2.9	4.3	0.5		-		75		5010251461036	dry:75
+Morrisons Part baked crusty rolls white	279	9	56	1.3	3.2	3.7	0.3	422	-		68		5010251759461	roll:68
 Morrisons Pinto Beans	163	13.1	15.7	1.1	1.5	18.9	0		-				5010251554875
 Morrisons Pumpkin and gouda thins with sourdough	457	20.8	44.9	19.6	2.3	9.1	6.5	480					5010525179919
 Morrisons Red Leicester Cheese	400	26.7	11	33	0	0	19	667	-		30		5010525211541
 Morrisons Savers Pasta Sauce	34	1	6.1	0.4	3.3	1	0.1	193	4	330	100		5010525381305
-Morrisons Shortbread Bites	521	6.6	64.2	27	25	2.2	12		-		14		5010251931348
+Morrisons Shortbread Bites	521	6.6	64.2	27	25	2.2	12		-		14		5010251931348	biscuit:14.3
 Morrisons Southern Fried Chicken Mini Fillets	240	19.1	18.9	9.4	2	1.6	1	320	-		138		5010251603542
 Morrisons Stone baked Ciabatta	221	8.6	38.3	3.4					-		175		0294805001403
 Morrisons The Best Butter Chicken	127	1.5	9.1	9					-		100		5010525405438
@@ -566,39 +566,39 @@ Reduced fat Garlic and Herb Soft cheese - Morrisons	153	9	7	9.7	4	0.7	5.7		-		30
 Morrisons Little Gem Lettuce	16	0.8	1.8	0.5	1.8	0.9			-		80		5010251724360
 Morrisons Savers Mozzarella	234	17	1	18	1		12		-				5010525203478
 Morrisons Salted jumbo cashews	622	20.5	18.8	50.9	5.6		10.9	280	-				5010251633082
-Morrisons 4 All Butter Sultana Scones	344	7.4	53.2	10.4	21.9	2.1	6.3	388	-		72		5010251785859
+Morrisons 4 All Butter Sultana Scones	344	7.4	53.2	10.4	21.9	2.1	6.3	388	-		72		5010251785859	scone:72
 Morrisons Aubergine Mezze	169	1	1.4	16.6	1.2	5	2.6	548	-				5010525117294
 Morrisons Belgian chocolate and orange cookies	454	5.5	60.6	20.6	37	1.8	10.3	148	-				5010525165332
-Morrisons Bistro style salad	22	2	2.1	0.2					-		80		5010525078502
+Morrisons Bistro style salad	22	2	2.1	0.2					-		80		5010525078502	pack:160
 Morrisons Canelloni	87	2.7	17.3	0.4	0.7	1	0.1	0	-				5010251461050
-Morrisons Chedder chorizo	339	21.6	1.7	27.1	1.2	1	14.4	940	-		20		5010251906797
+Morrisons Chedder chorizo	339	21.6	1.7	27.1	1.2	1	14.4	940	-		20		5010251906797	roll:10
 Morrisons Chive & onion Twists	492	11.5	57.1	23.5	5.2	3.2	13.1	660	-				5010525092157
 Morrisons Fruit and Nut Mix	503	18.1	24	34.9	24	10.2	4.3	0	-				5010525223094
-Morrisons Garlic and herb chicken	257	16.1	24.1	11.2	1.6	2.1	3.3	820	-		130		5010525431055
+Morrisons Garlic and herb chicken	257	16.1	24.1	11.2	1.6	2.1	3.3	820	-		130		5010525431055	pack:260
 Morrisons Herb Tomato Purée	86	3.9	14.9	0.3	14.9		0.2	192	-				5010251614593
 Morrisons Kipper fillets	301	19.6	0.5	24.4	0	0.3	6.3	980	-				5010251697046
-Morrisons Milk chocolate jam teacakes	412	2.7	73.4	11.8	48.9	0.7	8.1	130	-		14		5010251886273
+Morrisons Milk chocolate jam teacakes	412	2.7	73.4	11.8	48.9	0.7	8.1	130	-		14		5010251886273	teacake:14
 Morrisons Peach Slices In Water	31	0.3	6.4	0.2	6.1	1.4	0.1		-				5010525043869
 Morrisons Pickled beetroot baby	38	0.8	7.2	0.1	7	2.2	0		-				5010251504610
 Morrisons Pizza salami & Fior Di Latte	262	10.8	33.5	8.8	4.8	3	3.2	360	-				5010525017389
-Morrisons The Best Coconut Masala	109	1.7	6.1	8	3.3	2.9	5.8	198	-		113		5010525357379
+Morrisons The Best Coconut Masala	109	1.7	6.1	8	3.3	2.9	5.8	198	-		113		5010525357379	jar:376.7
 Morrisons Vegetable Chilli	72	2.2	10	2.1	4		0.2	200	-				5010525017174
 the Best Morrisons Green Vegetable Medley with A Lemon and Garlic Dressing	69	3.2	3.6	3.5	1.5	5.2	0.4	390	-		125		5010525297002
-Morrisons Bacon & Maple Sausages	269	14.4	6.6	20.4	4.5	0.8	7.4	578	-		67		5010525368382
+Morrisons Bacon & Maple Sausages	269	14.4	6.6	20.4	4.5	0.8	7.4	578	-		67		5010525368382	sausage:66.6
 Morrisons Decaff Gold Coffee	1	0.2	0.3	0	0		0	0	-				5010251619499
 Morrisons Smoked Haddock	98	23.1	0.5	0.3					-		100		5010525012889
-Morrisons Hot Counter Shout Chicken Thighs	196	22.7	0	10.9					-		80		0268942003750
+Morrisons Hot Counter Shout Chicken Thighs	196	22.7	0	10.9					-		80		0268942003750	thigh:80
 Morrisons Mackerel Fillets In Spring Water	177	18.3	1	11	0.1	0.5	2.6	0	-		85		5010525450278
-Morrisons Red Velvet Cake	427	3.6	55.6	20.8	41.1	1.9	5.2	191	-		64		5010525258775
+Morrisons Red Velvet Cake	427	3.6	55.6	20.8	41.1	1.9	5.2	191	-		64		5010525258775	cake:383.2
 Morrisons Savers Battered White Fish Fillets	198	9.6	19.6	8.8	0.4	1.1	0.7	165	-		100		5010525249513
 Morrisons Tropical Smoothie	53	0.3	12.8	0	11.6				-		150	1	5010525249605
-Morrisons White Sourdough Half Bloomer	368	13.6	70.7	4.3	4.3	2.9	0.7	393	-		28		0282368002357
+Morrisons White Sourdough Half Bloomer	368	13.6	70.7	4.3	4.3	2.9	0.7	393	-		28		0282368002357	slice:28
 Morrison's 12 Large Free Range Eggs	131	12.6	0	9	0	0	2.5	160	1		68		5010251564867
 Morrisons Extra Tasty Boneless Chicken Breast Joint	162	25.4	0.1	6.5	0.1	0.5	2	244	4	451			5010251929314
-Morrisons Tagliatelle	155	4.9	31.2	0.8	1.2	1.8	0.2	0	1		180		5010251624059
+Morrisons Tagliatelle	155	4.9	31.2	0.8	1.2	1.8	0.2	0	1		180		5010251624059	cooked:180
 Morrisons British Soured Cream	170	2.3	2.7	16.5	2.7	0.5	12.2	88			100		5010251689621
 Morrisons Seedless black grapes	71	0.6	15.6	0.4	15	1.4	0.1	0	1				5010251731146
-Morrisons 2 Tiramisu Desserts	279	3.5	36.2	12.2	19.6	1.8	10.7	79	4	330 406 415 417 450 471 500 503	100		5010251432654
+Morrisons 2 Tiramisu Desserts	279	3.5	36.2	12.2	19.6	1.8	10.7	79	4	330 406 415 417 450 471 500 503	100		5010251432654	pot:100
 Morrisons 4 Blueberry Muffins	392	4.1	44.8	21.4	22.9	1.9	1.9	132	4	160a 415 450 471			5010251558866
 Morrisons Bacon Grill	156	6.2	3.4	13	0.1	0.3	5	520	4	250 451	50		5010251494706
 Morrisons Fish Fingers	182	11.7	17.8	6.9	0.8	0.9	0.7	188	4	100 160c			5010251713616
@@ -609,7 +609,7 @@ Morrisons Free From Pure Oats	369	10.6	57.7	7.8	1	11.2	1.4	4	1				5010251719786
 Morrisons Reformed Honey Cured Ham With Added Water	115	16.5	2.9	2.9	2.9		1	592	4	250 262 301 450 451 452	11		5010251455578
 Morrisons Organic Salted Butter	745	0.6	0.6	82.2	0.6	0	52.1	600	2				5010251524175
 Morrisons Kiwi fruit	60	0.9	11	0.6	8.9	2.4	0.1	2	1				5010251737650
-Morrisons Sardines in sunflower oil	325	19.5	0.3	27.3	0.1	0.1	3.9	284	3		45		5010251767152
+Morrisons Sardines in sunflower oil	325	19.5	0.3	27.3	0.1	0.1	3.9	284	3		45		5010251767152	can:90
 Morrisons 4 Lamb Grillsteaks	250	21.1	9.8	13.9	0.4	0.5	6.6	240	3	503	85		5010251629801
 Morrisons 8 White Wraps With More	284	7.8	53.6	3.7	3.4	2.7	1.8	412	4	282 330 422 450 471 500	64		5010251634096
 Morrisons Cauliflower Cheese Grills	234	5.6	23.8	12.4	1.8	2.4	3.5	240	4		93		5010251603399
@@ -617,10 +617,10 @@ Morrisons Chicken Tikka Masala with pilau rice	174	7.7	20.1	6.7	3.6	1.2	1.8	200	
 Morrisons Conchiglie durum wheat shell pasta	156	4.9	31.2	0.3	2	1.8	0.2	0	1		75		5010251460848
 Morrisons Cornflour	361	0.8	86.5	1.2	0.1	0.7	0.6	20	2		100		5010251895114
 Morrisons Crunchy slaw	153	0.9	5.3	13.6	4.9	2.9	1	189	4	202 415	100		5010525181264
-Morrisons Egg custard tart	288	6.1	35.6	13.3	17.2	0.6	5.3	40	4	160a	85		5010251702191
+Morrisons Egg custard tart	288	6.1	35.6	13.3	17.2	0.6	5.3	40	4	160a	85		5010251702191	tart:85
 Morrisons Guacamole	175	1.2	7.9	14.6	2.5	3.8	3.5	232	3	202 300 330	100		09016255
-Morrisons Hash browns	177	2.4	25.8	6.3	0.2	4	0.5	168	4	450 464	116		5010251462811
-Morrisons Lamb and Mint Burgers	81	7.3	1.1	5.2					4	160c 223 300 451	320		5010525249056
+Morrisons Hash browns	177	2.4	25.8	6.3	0.2	4	0.5	168	4	450 464	116		5010251462811	piece:38.7
+Morrisons Lamb and Mint Burgers	81	7.3	1.1	5.2					4	160c 223 300 451	320		5010525249056	burger:320
 Morrisons Mango chutney	259	0.3	60.4	1.6	51.8	0.9	0.4	944	4	160c 260			5010251603795
 Morrisons Mozzarella sticks	320	10.7	27.2	18.2	2.1	2.6	6.8	296	4	450 461 500	15		5010525050720
 Morrisons Orange juice smooth	60	0.9	13.8	0.2	13.5	0.2	0.1	7	1		150	1	5010251765066
@@ -646,7 +646,7 @@ Morrisons Spanish Diced Chorizo	461	19.1	4	41	2.7	0	14.4	1400	4	316 331 451			50
 Morrisons Spanish Serrano Ham	246	31.3	0	13.4	0	0	5.1	1900	3	252			5010251569435
 Morrisons Steak mince	121	20.4	0	4.3	0	0.5	1.8	200			125		5010251907008
 Morrisons Sweet chilli ridged crisps	525	4.2	57.9	29.9	3.6	2.2	3.2	340	4	160c			5010525013145
-Morrisons 30g Fajita seasoning Classic	275	8.8	43.8	3.8	12.5	12.5	0	6888	4	551	8		5010251953258
+Morrisons 30g Fajita seasoning Classic	275	8.8	43.8	3.8	12.5	12.5	0	6888	4	551	8		5010251953258	pack:32
 Morrisons Caramel Rice Cakes	372	6.5	81.6	2.2	24.5	3.2	0.5	2600	4				5010251519614
 Morrisons Chunky oven chips	133	1.9	17.5	5.8	0.8	1.8	0.7	195	3				5010251767503
 Morrisons Market Street 6 Large White Baps	214	9.2	46.4	4.4	7.4	5.8	1.3	2012	4	300 472e 481	80		0216294001504
@@ -660,7 +660,7 @@ Morrison Wild Red Salmon	75	11	0	3.4	0	0	0.7	150	3		213		5010251526070
 Morrisons 4 Strawberry Cones	315	2.4	41.3	15.3	22.6	1.5	12.3	68	4	160a 163 270 322 330 410 412 415 440 471	65		5010525048697
 Morrisons 4 Sweet Potato And Edamame Burgers	235	7.8	25.2	10.2	3.1	5.5	3.1	328	3				5010525163123
 Morrisons Blackcurrant Jam	236	0.3	57.8	0	57.8	1.5	0	92	4	330 331 440			5010525220024
-Morrisons Breaded Chicken Goujons	284	20.5	23.1	12	2	0.7	1.6	241	4	160c	118		5010525317342
+Morrisons Breaded Chicken Goujons	284	20.5	23.1	12	2	0.7	1.6	241	4	160c	118		5010525317342	pack:236
 Morrisons CARROT & PARSNIP SOUP	41	0.5	5.3	1.8	2.5	0.8	0.9	212	4				5010251476726
 Morrisons CHiken tikka masala with pilau rice	161	8	17.1	6.5	3.2	1.3	2.5	252	4	160c			5010525240190
 Morrisons Cake Shop 5 White Chocolate Chip Cookies	468	4.5	66.1	20.5	38.5	0.7	9.2	140	4	322 422 450 471 500			5010525152592
@@ -668,13 +668,13 @@ Morrisons Cheese & Onion Quiche	269	8	17.5	18.4	2.7	0.6	8.8	200	4	160a 160b 330 
 Morrisons Chicken Jalfrezi with Pilau Rice	133	6.6	18.9	3.2	2.4	1	0.5	164	4	160c			5010251596936
 Morrisons Chilli & Garlic Halkidiki Olives	203	1	0.8	21	0.1	3.4	2.8	892	3	270 330			5010251890577
 Morrisons Chinese Style Microwave Rice	132	2.5	26.5	1.5	2.3	1.3	0.2	172	4	1510 160c 412	125		5010525381466
-Morrisons Chunky cod fish fingers	192	11.6	20.3	7	0.9	0.7	0.6	220	4	160c	150		5010525187624
-Morrisons Corn Tortilla Wraps	309	9.1	57.6	4.4	5.2	1.5	0.6	352	4	202 296 422 500	40		5010251953302
+Morrisons Chunky cod fish fingers	192	11.6	20.3	7	0.9	0.7	0.6	220	4	160c	150		5010525187624	fish finger:50
+Morrisons Corn Tortilla Wraps	309	9.1	57.6	4.4	5.2	1.5	0.6	352	4	202 296 422 500	40		5010251953302	tortilla:40
 Morrisons Counted Low Fat French-Style Dressing	65	0.7	10.6	2.1	8.6	0.6	0.4	588	4	161b 202 415	15	1	5010525093192
 Morrisons Dried soft apricots	217	8.3	47.3	0.9	43.7	23.7	0.3	267	3	220			5010251614739
 Morrisons Duo Chocolate Spread	547	3.7	59.9	32.2	56.4	1.6	5.2	80	4	322	15		5010251450436
 Morrisons Fruit & Fibre	72	0.5	16.8	0.1	16.2	0.7	0	1	4				00002857
-Morrisons Garlic Baguettes	335	7.5	45.5	13.3	2.4	1.7	5.7	332	4	160a 300 471	48		5010525391786
+Morrisons Garlic Baguettes	335	7.5	45.5	13.3	2.4	1.7	5.7	332	4	160a 300 471	48		5010525391786	baguette:192
 Morrisons Hand cooked cheddar and onion crisps	518	5.4	52.9	30.7	1.2	4.5	2.5	412	4	160c 330	25		5010525167640
 Morrisons Jam & Cream Horns	409	5.1	44.1	23.4	18.8	0.7	13.5	192	4	330 440 471	52		5010525058832
 Morrisons King Prawn & Chicken Paella	148	6.8	17	5.5	1.8	1.6	1.4	172	3	250 252 392			5010251943891
@@ -693,15 +693,15 @@ Morrisons Rye Sourdough Crackers	380	10.2	67.1	5.5	9.8	10.6	0.7	452	3				5010525
 Morrisons Salad Cream Light	189	1.6	15.4	13.3	11.8	0.5	1.2	372	4	101 202 412 415	100		5010525125725
 Morrisons Saltana Bran	343	8.7	67.3	1.9	23.1	10.9	0.3	108	3		40		5010251523253
 Morrisons Shredded beef chilli and rice	111	7.9	12.6	1.8	2	6.5	0.5	80	3				5010525235202
-Morrisons Stonebaked Four Cheese Pizza	257	12.3	31.3	8.8	2.4	2	5.9	355	4	160a	153		5010525272467
+Morrisons Stonebaked Four Cheese Pizza	257	12.3	31.3	8.8	2.4	2	5.9	355	4	160a	153		5010525272467	pizza:306
 Morrisons Takeaway Chicken Balti	128	10.3	4.5	7.4	2.6	1.2	0.8	240	4	160c	200		5010525363950
 Morrisons Thai style green chicken curry	146	7.3	17	5.1	2.1	1	1.7	220	3				5010525020389
-Morrisons The Best Halloumi Burgers	288	12.7	17.4	18.1	1.6	2.4	8.8	661	4	300 415 450 461 464 500	87		5010525401102
+Morrisons The Best Halloumi Burgers	288	12.7	17.4	18.1	1.6	2.4	8.8	661	4	300 415 450 461 464 500	87		5010525401102	burger:87
 Morrisons The Best Prosciutto Portobello Mushroom And Mascarpone Pizza	247	10.2	31.2	8.6	3.2	2.2	3.7	328	4	250 301 330			5010525315553
 Morrisons The best beef gravy granules	32	0.3	2.9	2.1	0.1	0.1	1.1	336	4	150c 160c	100		5010251745440
 Morrisons Tikka masala cooking sauce	81	1.2	9.3	4.2	5.2	0.8	0.8	228	4	160c 270			5010525091464
 Morrisons Trifle Sponges 8pk	358	8.4	71.3	3.9	40.1	2.2	1	320	4	202 422 450 500	20		5010251554011
-Morrisons Veggie Cheese & Onion Crispbakes	200	5.9	22.4	9.2	2.3	1.8	2.5	361	4		111		5010525278162
+Morrisons Veggie Cheese & Onion Crispbakes	200	5.9	22.4	9.2	2.3	1.8	2.5	361	4		111		5010525278162	crispbake:111
 Morrisons Vitamin D Chesnut Mushrooms	8	1	0.3	0.2	0.3	0.7	0	0	1		100		5010525424460
 Morrisons West Country Cheddar with Black Truffle	409	22.8	2	34.2	0.2	1.1	22.2	656	4		100		5010525440804
 Morrisons Wild Pacific Pink Salmon	138	23.6	0	4.8	0	0.1	0.9	320	3				5010525093024
@@ -713,7 +713,7 @@ Morrisons BBQ chicken skewers	209	20	10.7	9.2	5.7	1.7	1.9	488	4	150a 160c 450 45
 Morrisons Bacon Flavour Noodles	146	3.3	19	6	2.2		3	160	4	150a 160c 502			5010251618867
 Morrisons Baked Beans with Sausages	115	5.5	12.9	3.9	4.4	3.1	1.3	260	4	160c 450			5010251908012
 Morrisons Baking Powder	152	2.3	30.1	0	0	11	0	10000	4	450 500			5010525152035
-Morrisons Basil & Pine Nut Ravioli	172	7.2	24.4	4.8	0	0.8	1.4	1	4	300	165		5010525086279
+Morrisons Basil & Pine Nut Ravioli	172	7.2	24.4	4.8	0	0.8	1.4	1	4	300	165		5010525086279	pack:330
 Morrisons Beetroot salad	32	1	5	0.5	4.7	1.7	0	48	4	202 220 412 415			09020191
 Morrisons Boil in Bag Rice Easy Cook Long Grain	113	2.5	24.6	0.3	0.1	1.3	0.1	0					5010251903031
 Morrisons Breakfast Pork Patties	118	9.2	2.2	8	0.1	0.2	2.9	232	3		46		5010525385020
@@ -721,7 +721,7 @@ Morrisons British cooked ham	101	20.3	0.8	1.8	0.3	0.6	0.6	608	4	250 262 301 326 
 Morrisons Brussels pate	210	10.7	5	16.1	1.5	0.9	7	620	4	250 261 301 326 412 471			5010251757351
 Morrisons Cake Shop on Market Street 5 White Chocolate Chip Cookies	468	4.5	66.1	20.5	38.5	0.7	9.2	140	4	322 422 450 471 500			0289891001000
 Morrisons Caramelised Onion Houmous	208	6.5	14.9	12.5	4.8	5.5	1.4	208	4	150a 202			09015005
-Morrisons Chicken Flavour Noodles	165	3.8	21.6	6.9	0.5	0.9	2.7	201	4	160c 500 501	135		5010251618843
+Morrisons Chicken Flavour Noodles	165	3.8	21.6	6.9	0.5	0.9	2.7	201	4	160c 500 501	135		5010251618843	packs:270
 Morrisons Chicken slices	212	14.1	5.5	14.7	0.2	0.5	3.8	540	4	262 326 451			5010525207483
 Morrisons Chocolate Sundae	191	5.2	17.7	10.7	13.4	1.5	6.5	48	4	322 410 428 450 471 472b 500	125		5010525183480
 Morrisons Dark Soy Sauce	66	1.4	15.1	0	14.1		0	4520	4	150a 270		1	5010251953159
@@ -729,14 +729,14 @@ Morrisons Deglet Noir Dates	265	2.5	58.5	0.5	58.5	7.5	0.5	0			20		5010525292601
 Morrisons Gluten free fusilli	157	2.8	35.1	0.3	0.1	0.8	0.1	5	4	471	150		5010251538097
 Morrisons Gravy Granules for Beef	32	0.2	3	2.1	0	0.1	1.1	352	4	150c 322			5010251560487
 Morrisons Hazelnut chocolate spread	546	4.5	57.3	32.6	53.4		5.6	80	4	322			5010251595854
-Morrisons Instant Hot Chocolate Drink	50	1	9.6	0.7					-		228		5010251953173
+Morrisons Instant Hot Chocolate Drink	50	1	9.6	0.7					-		228		5010251953173	drink:228
 Morrisons Mandarin segments	34	0.7	7.7	0	7.7	0.3	0	8	1	330			5010251595892
 Morrisons Parmigiano reggiano cheese & garlic twists	505	14.3	50.6	26.6	3.5	4.2	17.9	676	3				5010251953036
 Morrisons Pickled Beetroot	37	1.5	7	0.1	4	1.2	0.1	40	1				5010251724599
 Morrisons Plant Revolution	629	0.3	3.3	68.2	1.9	0.5	4.8	376	4	202 415		1	5010525170497
 Morrisons Potato Salad	185	1.4	12.9	13.9	1.9	1.4	1.1	630	3	202 270	50		5010251435044
 Morrisons Pure Oats	380	14.1	60	6.9	0.8	11	1.1	40	1				5010525022390
-Morrisons Reduced fat Custard	77	2.2	14.3	1.2	9.4	0.1	0.8	40	4	100 160b 451	125		5010251776178
+Morrisons Reduced fat Custard	77	2.2	14.3	1.2	9.4	0.1	0.8	40	4	100 160b 451	125		5010251776178	pack:500
 Morrisons Roasted Jumbo Cashews	604	15.3	29.7	46.4	5	3	9.2	16			100		5010525202358
 Morrisons Salmon slices	192	21.8	0.5	11.3	0.1	0.3	1.9	1136	3				5010525153469
 Morrisons Salted peanuts	598	25.7	12.7	47.4	5.4	8.7	4.8	400			40		5010251915287
@@ -756,13 +756,13 @@ Morrisons The Greengrocer's Brazils	692	14.3	3.1	68.2	2.4	4.3	17.4	0	1		40		5010
 Morrisons Thin Cut French Fries	178	3	31.4	3.7	0.4	3.8	0.4	20	4		100		5010251716600
 Morrisons Thin Stonebaked Vegetable Supreme 10”	202	9.4	21.8	8.3	3.4	1.6	3.3	244	4	330	100		0218337004008
 Morrisons Tomato & Mascarpone sauce	162	2.2	7.4	13.4	5.8	0.8	5.5	240			100		5010525135465
-Morrisons Udon Noodles	131	5.3	26.6	0	1.6	2.1	0.1	167	4	270 401	150		5010251701361
+Morrisons Udon Noodles	131	5.3	26.6	0	1.6	2.1	0.1	167	4	270 401	150		5010251701361	pouch:150
 Morrisons evaporated milk	175	7.8	14.5	9.5	14.5	0	5.7	172	1				5010251672845
 Morrisons milk chocolate chips	553	5.7	60.4	31.8	57.5	1.4	19.3	56	4	322			5010251521495
 Morrisons Bagels	260	9.4	48.2	2.4	4.5	4	0.3	226	4	282	87		5010525064246
-Morrisons Black Sesame Seeds	67	0.2	1.9	6.4	1.1	0.5	5.6	39	-		100	1	5010251604365
-Morrisons Carvery honey roast ham	115	21.2	1.7	2.4	1.7	0.5	0.8	972	-		25		5010525095615
-Morrisons Chapatti	269	8.6	47	4.1	2.5	2.4	1.8	324	4	202 282 330 422 450 500	45		5010251604006
+Morrisons Black Sesame Seeds	67	0.2	1.9	6.4	1.1	0.5	5.6	39	-		100	1	5010251604365	can:400
+Morrisons Carvery honey roast ham	115	21.2	1.7	2.4	1.7	0.5	0.8	972	-		25		5010525095615	slice:25
+Morrisons Chapatti	269	8.6	47	4.1	2.5	2.4	1.8	324	4	202 282 330 422 450 500	45		5010251604006	chapatti:45
 Morrisons Farfalle	156	4.9	31.2	0.8	1.2	1.8	0.2	12	1		75		5010525013077
 Morrisons Fig rolls	379	4.4	64.8	10.4	37.6	4.5	4.8	180	4	330 500 503			5010251567059
 Morrisons Golden Syrup	319	0	79	0	79	0	0	120	4		100		5010251673934
@@ -770,15 +770,15 @@ Morrisons Halloumi, Roasted Vegetables & Harissa wrap	239	9.4	26.2	10.5	3.6	1.4	
 Morrisons Lime Juice	31	0.3	6.7	0.2	1.4	0.4			3	224	5	1	5010251638544
 Morrisons Mediterranean vegetable cous cous	187	5	23.4	7.5	4.7		1	224	-		100		5010251902874
 Morrisons Olive oil cooking spray	478	0.5	0.5	52.7	0.5	0	7.4	0	4	202 322 330 415	1	1	5010251842347
-Morrisons Orange lollies	95	0.7	22.3	0.2	22.3	0.6	0.1	20	3		73	1	5010251736769
+Morrisons Orange lollies	95	0.7	22.3	0.2	22.3	0.6	0.1	20	3		73	1	5010251736769	lolly:73
 Morrisons Organic Semi Skimmed Milk	120	8.6	11.5	4.3	11.5		2.6	0			100	1	5010525244228
 Morrisons Rice cakes	493	5.2	71.7	20.4	27.1	1.1	16.4		-				5010525164892
-Morrisons The Best Creamy Maris Piper Mash	94	1.7	13.1	3.6	1.8	1.3	2.2	164			200		5010525256771
+Morrisons The Best Creamy Maris Piper Mash	94	1.7	13.1	3.6	1.8	1.3	2.2	164			200		5010525256771	pack:400
 Morrisons Vitamin D Chestnut Mushrooms	8	1	0.3	0.2	0.3	0.7	0	0	1		100		5010251744306
 Morrisons market street Fish Pie	123	7	11.2	5.3	0.8	0.9	2	212	4	100 170	400		5010525263632
 Morrisons Sweet Peppers	33	1	5.6	0.3	3.3	1.8	0.1	10	1				5010525237336
 Morrisons - Nourish Smokin’ Chicken & Chorizo Paella	98	7.1	11.8	2	2	2.4	0.5	184	3	250 252 392	100		5010525235172
-Morrisons All butter muffins	238	9.4	42.8	2.8	2.8	2.5	1.5	314	4	282	65		5010251412021
+Morrisons All butter muffins	238	9.4	42.8	2.8	2.8	2.5	1.5	314	4	282	65		5010251412021	muffin:65
 Morrisons Blackforest fruits	42	0.9	8.2	0.1	8.2	2.2					80		5010251931034
 Morrisons British roast chicken breast	107	20.8	0.6	2.3	0.1	0.5	0.6	120	4	262 326 407 450 451 452	100		5010525220277
 Morrisons Cottage pie	117	5.7	12.5	4.5	1.7	1.8	2.1	140	4	428			5010525210025
@@ -787,7 +787,7 @@ Morrisons Falafel & Spiced Houmous Wrap	117	2.9	18.7	3	2.5	1.6	0.7	185	4	160c 29
 Morrisons Lasagne sheets free from gluten	188	3.5	42	0.5	0.2	3	0.1	2400	4	471			5010251707295
 Morrisons Market Street Walnuts Walnuts	696	14.7	3.3	68.5	2.6	3.5	7.5	8	-				5010525223056
 Morrisons Ne Occasion For E Candidate Must Have Te Has Extra	294	6.3	51.9	6.4	18.7	1.6	0.9	312	4	282			5010251925538
-Morrisons No Added Sugar Cranberry Juice Drink	7	0	1.7	0	0.8			0	4	330 955	150	1	5010251775379
+Morrisons No Added Sugar Cranberry Juice Drink	7	0	1.7	0	0.8			0	4	330 955	150	1	5010251775379	glass:150
 Morrisons ONION BHAJIS WITH MANGO CHUTNEY Oge A pa	195	4.8	32.2	4.6	21.4	3.3	0.4	400		260	100		5010525066363
 Morrisons Passata With Basil	29	1.4	4.9	0.3	4.4	1.6	0.1	43	-				5010251614562
 Morrisons Red Pepper And Ricotta Pesto	297	3.5	12.9	25.4	7.5	1.5	4	1			100		5010525357591
@@ -803,23 +803,23 @@ Morrisons 3 Cheese & Onion Spread	250	10.8	6.5	19.9	2.1	0.5	7.1	316	4	160b			090
 Morrisons Apple juice with elderflower	47	0.5	9.8	0.5	9.8	0.5	0.1	5	1		150	1	5010251593119
 Morrisons BBQ saucer barbecue flavour potato and rice snacks	540	3.6	56.4	32.8	3.4		3.6	904	4	160c 330			5010251980407
 Morrisons Belgian Chocolate Chip Shortbread	522	4.9	60.8	28.6	23.5	1.2	18.5	248	4	322			5010525263199
-Morrisons Buttermilk pancakes	237	6.4	40.6	5.2	15	1.3	0.6	338	4	202 282 330 450	100		5010525055749
+Morrisons Buttermilk pancakes	237	6.4	40.6	5.2	15	1.3	0.6	338	4	202 282 330 450	100		5010525055749	tsp:100
 Morrisons Chicken Mini Breast Fillets	120	26.9	0.9	0.8		0.9	0.2		-			1	5010525168203
-Morrisons Choco hazelnut	421	7.2	69.3	11.7	19.9	4.6	2.4	24	4	322	30		5010525010113
-Morrisons Chocolate Chip Brioche Rolls	332	7.8	49	11	11	2.9	2.9	256	4	160a 300 322 471 475 481	85		5010251758600
+Morrisons Choco hazelnut	421	7.2	69.3	11.7	19.9	4.6	2.4	24	4	322	30		5010525010113	bowl:30
+Morrisons Chocolate Chip Brioche Rolls	332	7.8	49	11	11	2.9	2.9	256	4	160a 300 322 471 475 481	85		5010251758600	roll:85
 Morrisons Classic vegetable soup	42	1.1	6.3	1	2.5		0	200	4	160c 300			5010251476665
 Morrisons Cod fish cakes	185	9.3	19.7	7.3	0.9	1.5	1.2	200	3				5010251590439
 Morrisons Couscous	203	7.5	38.1	1.4	1.8	3.7	0.3	4	3				5010251554721
 Morrisons Cream Of Chicken Soup	67	3.2	4.3	4	0.6	0.4	0.7	184	4	160a 160c			5010251476641
-Morrisons Cream cheese stuffed peppers	329	2.7	9.6	30.8	4.1	0.6	2.6	144	4	202 300 330 410 509	100		5010251890553
+Morrisons Cream cheese stuffed peppers	329	2.7	9.6	30.8	4.1	0.6	2.6	144	4	202 300 330 410 509	100		5010251890553	pack:151.5
 Morrisons Dry cured applewood smoked ham	123	24.5	1.2	2.1	0.9		0.7	728	4	250 262 301 326			5010251918172
 Morrisons Feta salad	217	5.8	1.2	20.5	0.1	2.4	5	656	3	270 330			5010525249469
 Morrisons Flapjack Bites	445	5.5	58.8	20.2	23.9	3	9.7	68	4				5010525208695
-Morrisons Four Cheese Tortelloni	331	11.9	46.1	10.4	4.8	2.3	2.8	415	4	1105 330 331	150		5010251595465
-Morrisons Free from Brown Sliced Loaf	212	2.9	33.7	5.1	1	11	0.5	383	4	200 282 415 422 464	41		5010525116150
+Morrisons Four Cheese Tortelloni	331	11.9	46.1	10.4	4.8	2.3	2.8	415	4	1105 330 331	150		5010251595465	pack:300
+Morrisons Free from Brown Sliced Loaf	212	2.9	33.7	5.1	1	11	0.5	383	4	200 282 415 422 464	41		5010525116150	slice:41
 Morrisons Free from seeded sliced load	221	6	23.3	8.1	0.7		0.8	380	4	200 282 415 422 464 471			5010525116143
-Morrisons Fruit loaf	321	6.3	61.7	4.6	29.8	3.9	0.7	256	4	202 300 330 412 415 466 481	36		5010251759591
-Morrisons Giant Cheese Puffs	532	5.2	59.2	30.4	6.4	0	4	628	-		25		5010525317199
+Morrisons Fruit loaf	321	6.3	61.7	4.6	29.8	3.9	0.7	256	4	202 300 330 412 415 466 481	36		5010251759591	slice:36
+Morrisons Giant Cheese Puffs	532	5.2	59.2	30.4	6.4	0	4	628	-		25		5010525317199	bag:125
 Morrisons Gravy granules for chicken	33	0	3.3	2.1	0.1	0.1	1.1	292	4				5010251928522
 Morrisons Green tea with jasmine	1	0.1	0.2	0	0	0	0	0	1				5010251604792
 Morrisons Habenero chilli jam	293	1.2	70.3	0.6	54.1	1.4	0.5	404	3				5010525095820
@@ -842,7 +842,7 @@ Morrisons Pepperoni Stonebaked Pizza	297	12.1	31.9	13.1	3.4	1.5	6.3	492	4	160c 2
 Morrisons Pickled Red Cabbage	37	0.8	6.6	0.2	1.4		0.1	384	-				5010251504764
 Morrisons Plain flower	343	9.4	71.6	1.3	1.7		0.3		-				5010251694632
 Morrisons Poppy seed rolls	309	9.6	59.7	2.6					-		68		5010525182025
-Morrisons Porcini mushroom & Truffle Girasoli	183	5.5	28.7	4.8	6.2	1.6	1	80	4		165		5010525421070
+Morrisons Porcini mushroom & Truffle Girasoli	183	5.5	28.7	4.8	6.2	1.6	1	80	4		165		5010525421070	pack:330
 Morrisons Potato, Carrot & Swede Mash	58	0.9	8.5	1.8	1.6	1.9	1.1	149	3				5010251950011
 Morrisons Salted butter toffee Swiss milk chocolate	545	7.4	57.7	31.3	54.7		18.9	152	4	322 500			5010251714651
 Morrisons Scottish sardines in lemon & thyme infused oil	281	19.2	0.9	22.3	0.9		4.3	260	-				5010251788669
@@ -851,12 +851,12 @@ Morrisons Smoked bacon medallions	184	33.4	2.7	4.2	2.7	0.6	1.5	792	4	250 252 301
 Morrisons Soft Figs	202	3.6	40.5	0.3	38.7	11.5	0.1	112	3	202			5010251672081
 Morrisons Sparkling sicilian lemonade	20	0	4.9	0	4.9	0.1	0	0	4	955			5010251761112
 Morrisons Stem Ginger in syrup	282	0.1	69.6	0.2	69.6	0.8	0.1	13					5010251552512
-Morrisons Stone baked Spinach and Ricotta Pizza	205	9.1	27.8	6.1	3.2	2.3	3.6	299	3	330	342		5010525288352
+Morrisons Stone baked Spinach and Ricotta Pizza	205	9.1	27.8	6.1	3.2	2.3	3.6	299	3	330	342		5010525288352	pizza:342
 Morrisons Sun Dried Tomatoes	194	3.8	11.5	13.3	6.9	6.7	2.4	1080	-				09013971
-Morrisons Super Toastie Extra Thick Sliced White	231	8.1	45	1.3	2.8	3.2	0.3	382	4	282 300 472e	67		5010251737124
+Morrisons Super Toastie Extra Thick Sliced White	231	8.1	45	1.3	2.8	3.2	0.3	382	4	282 300 472e	67		5010251737124	slice:67
 Morrisons Tartare sauce	369	0.7	19.1	32.1	12.5	0.3	2.3	920		202			5010251525301
-Morrisons The Best West Country Butter Roasted Chicken Breast	114	24.1	0.3	1.7	0.3	0	0.6	356	4	262 326 451	30		5010525078823
-Morrisons The best cottage pie with ale gravy	112	6.3	12.6	4.1	1.2	1.2	2.2	240	4	100 150a 150c 160c 260 954	400		5010251764434
+Morrisons The Best West Country Butter Roasted Chicken Breast	114	24.1	0.3	1.7	0.3	0	0.6	356	4	262 326 451	30		5010525078823	pack:120
+Morrisons The best cottage pie with ale gravy	112	6.3	12.6	4.1	1.2	1.2	2.2	240	4	100 150a 150c 160c 260 954	400		5010251764434	pack:400
 Morrisons The best scotch need quarter pounders	257	23.7	2	16.9	0.3	1.2	7	272	3	223 300			5010525063591
 Morrisons Tomato Ketchup - Reduced Sugar and Salt	75	1.8	15.9	0.5	11.6	0.3	0.2	112					5010525125763
 Morrisons Unsmoked Gammon Joint	150	20.7	0.1	7.3	0.1	0.5	2.7	1300	-				5010251611226
@@ -873,7 +873,7 @@ Morrisons Apple juice	38	0	9.5	0	9.5	0	0	0	-			1	5010251597414
 Morrisons Balsamic dressing	329	0.6	23.1	25.9	20.5	20.5	25.9	304	-			1	5010251734239
 Morrisons Belgian Chocolate & Salted Caramel Cookies	288	2.7	38.3	13.7	21.4	0.5	6.4	173	4	322 422 450 471 500	100		5010525402208
 Morrisons Breaded ham	105	19.9	1.6	2	1	0.5	0.7	852	-				5010251914891
-Morrisons British Reduced Fat Crème Fraîche	178	2.7	6.6	15.5	1	0.2	3.1		-		30	1	5010525250281
+Morrisons British Reduced Fat Crème Fraîche	178	2.7	6.6	15.5	1	0.2	3.1		-		30	1	5010525250281	ml portion:1
 Morrisons Broad beans	45	5	4	0.6	0.7	4.3	0.1	16	-		100		5010251464082
 Morrisons Chicken Mini fillets	132	29.3	0.9	1.2	0.9	0.1	0.4	208	-		100		5010525282480
 Morrisons Chickpeas (canned)	119	6.8	15.4	2.2	0.5	4.9	0.4	16	-		246		5010251903802
@@ -885,7 +885,7 @@ Morrisons French style Roast coffee	490	7.2	63.1	22.4	36.1	3.5	9.9	164	-				5010
 Morrisons Freshly Squeezed Orange Juice	43	0.8	9.3	0.2	8.6		0.1	0	-				5010251479611
 Morrisons Garlic & Coriander Nan	275	7	48.3	4.5	3.4	3.4	0.3	320	-				5010251829812
 Morrisons Grapeseed oil	125	0	0	13.9	0	0	1.6	0	2			1	5010251481683
-Morrisons Hoisin Duck in a Tortilla Wrap	192	9.3	28.2	4.2	4.1	1.9	1.5	283	4	260 296 450 500	200		5010525319261
+Morrisons Hoisin Duck in a Tortilla Wrap	192	9.3	28.2	4.2	4.1	1.9	1.5	283	4	260 296 450 500	200		5010525319261	pack:200
 Morrisons Jammy wheels	497	6.7	62.8	23.6	24.4	3.2	9.3	100	-				5010525094427
 Morrisons Marrowfat Peas In Water	88	6	13	0.5	1.4	3.7	0.2	144	4	141 160a	90		5010251621386
 Morrisons Mild white cheddar	393	23.2	2.3	32.3	0.1	23.2	20.5	656	-				5010525207636
@@ -899,9 +899,9 @@ Morrisons Red fruits Yogurt	73	4.3	11.3	1	10.2		0.7	40	-				5010251604723
 Morrisons Reduced sugar baked beans	82	4.8	12.6	0.5	3.3	4	0.1	192	-				5010251775355
 Morrisons Smooth brusselss pate with caramelised shallots	304	8.8	10.7	25	4.3		9.1	632	-				5010251721994
 Morrisons Sparkling Lemon & Lime flavoured spring water	1	0.3	0.2	0.2	0.1		0.1	40	1				5010251484851
-Morrisons Sweet ‘n’ Smoky Barbecue Beef Koftas	294	20.5	6.5	20.4	4.6			180	-		96		5010525320182
+Morrisons Sweet ‘n’ Smoky Barbecue Beef Koftas	294	20.5	6.5	20.4	4.6			180	-		96		5010525320182	kebab:48
 Morrisons Sweetcorn in water	84	2.9	12.2	2	5.7	2.5	0.4	8	1		80		5010251834472
-Morrisons The Best All Butter Belgian White Chocolate Cookies	495	5.8	61.8	24.7	35.6	1.2	14.9	276	-		25		5010251830030
+Morrisons The Best All Butter Belgian White Chocolate Cookies	495	5.8	61.8	24.7	35.6	1.2	14.9	276	-		25		5010251830030	cookie:25
 Morrisons Tomato and basil soup	47	1.2	5.4	2	4.3	1.2	0.2	180	-				5010251415688
 Morrisons Tuna	109	24.9	1	1	1	12.7	0.3	400	-		100		5010525004617
 Morrisons Wok ready medium noodles	157	5.3	28.8	1.7	0	2.5	0.2	92	-		150		5010251701354
@@ -911,13 +911,13 @@ Morrisons tortilla Spanish	246	9.3	11.4	17.9	1.1	0.9	5	622	-		100		5052514017086
 Morrisons Butter Brioche Rolls	363	7.6	55	12.1	13.5		5.1	340	-				5010251758617
 Morrisons Pimiento Stuffed Olives	144	1.2	0.1	14.6	0.1		2.6	2000	4	202 270 401 412 509			5010251508502
 Morrisons Bruschetta Grazing Platter	312	14.5	23.2	17.1					-		150		5010525382623
-Morrisons Plant Revolution No-fish Fingers	193	10.9	10.7	11.1	1	3.3	1	287	-		100		5010525278094
+Morrisons Plant Revolution No-fish Fingers	193	10.9	10.7	11.1	1	3.3	1	287	-		100		5010525278094	ven cooked:100
 Morrisons Quick cook fusilli	156	4.9	31.2	0.8	1.2	1.8	0.2	12	1		75		5010525209180
 Morrisons Steak Hash	134	8.5	15.6	3.8	2.7	1.5	0.5	138	4	150a 150c 260 428 954	400		5010525136806
 Morrisons Sweet & Smoky Chicken Pieces	135	27.3	2.1	1.8	0.2	0.6	0.5				100		5010525220574
 The Best by Morrisons Caffè Latte Ice Cream	186	2.5	22	9.7	13.8	0.7	6.1	31	-				5010525354118
-CLE Morrisons TEDDY SHAPES= MADE WITH FLUFFY MASHE	239	2.6	27.1	12.7	2.5	1.6	1.3	333	4		84		5010525281940
-Free From Morrisons Morrisons free from gluten, milk lightly salted Cr	491	6.7	63.6	22.4	1.3	4.2		307			45		5010525381343
+CLE Morrisons TEDDY SHAPES= MADE WITH FLUFFY MASHE	239	2.6	27.1	12.7	2.5	1.6	1.3	333	4		84		5010525281940	pack:420
+Free From Morrisons Morrisons free from gluten, milk lightly salted Cr	491	6.7	63.6	22.4	1.3	4.2		307			45		5010525381343	bag:180
 Morrison's Signature Collection Sourdough	210	6.9	50.6	1.1	1.1	5	0.2	18	4				0251712003500
 Morrisons 4 Tuna Steaks	107	25.2	0	0.7	0	0	0.2	68	-				5010525050454
 Morrisons After Dinner Mints	464	4.6	64.2	20	58.7	4.2	12.2	0	4	322			5010525092362
@@ -925,7 +925,7 @@ Morrisons Berry smoothie mix	45	0.9	8.4	0.3	8.3		0	0	-				5010251772705
 Morrisons Chilli cheese dip	249	2.6	9.4	22.2	4.3	0.5	5.5	252	4	202	100		09023789
 Morrisons Choc & Nut Granola	438	9.6	71.3	15.1	19.1	6.9	5.3		-		45		5010251743385
 Morrisons Choccy buttons	562	2.8	57.8	35	36.2	2.8	21.6	1000	4	322			5010251537519
-Morrisons Fishermans pie with mash potato	112	7.4	11.6	3.9	1.1	0.7	2.5	176	4	412 440	400		5010251493921
+Morrisons Fishermans pie with mash potato	112	7.4	11.6	3.9	1.1	0.7	2.5	176	4	412 440	400		5010251493921	pie:400
 Morrisons Free From Red Berry Granola	415	10.9	62.3	11	15	11.4	1.1	0	4				5010525017723
 Morrisons Mature White Cheedar	393	23.2	2.3	32.3	0.1			656	-		30		5010525378886
 Morrisons Pepperoni	469	17.2	1.3	43.8	0.5	0.4	17.5	1452	4	250 301 392			5010525220673
@@ -935,19 +935,19 @@ Morrisons Sweetner	375	3.5	88.2	0.4	51.5		0.2	316	-				5010251676904
 Morrisons The Best Almond Stuffed Halkidiki Olives	175	2.8	1.3	17	1.3		2.2	1125	-		15		5010525408965
 Morrisons The Best E AS the Best PUNJABI STYLE SAAG MASALA Mellow tom	54	1.7	5.4	2.4	2.9	1.9	1.1	1		330	113		5010525405445
 The Best Morrisons Serrano Ham	251	33.7	0.1	12.7	0.1		5.1	7		252 301	100		5010525440040
-f}} &lt; Morrisons .PICKLED. New RED ONIONS SLICED Ve	92	0.6	21	0.1	20.8	2	0	188			52		5010525399775
+f}} &lt; Morrisons .PICKLED. New RED ONIONS SLICED Ve	92	0.6	21	0.1	20.8	2	0	188			52		5010525399775	drained portion:52
 Mild Salsa Dip By Morrisons	34	1.2	6	0.4	4.2	1.4	0	244	-		50		5010525442822
 Montorsi Morrisons Herb Ham	112	22	0	2.8	0	0	1	760	-				8005153009445
 Morrisons 2 Cod Fillet Fishcakes	184	9	18.8	7.7	0.8	1.5	0.6	292	-		100		5010251697275
 Morrisons 4 Fruits Cake Slices	359	4.7	55.9	12.4	37.4	4.4	1.2		-		34		5010251783053
-Morrisons Battered Chicken Nuggets	195	12.5	15.7	9	0.6	0.7	1.6	295	-		96		5010525282428
+Morrisons Battered Chicken Nuggets	195	12.5	15.7	9	0.6	0.7	1.6	295	-		96		5010525282428	nugget:19.2
 Morrisons Best chocolate brazil nuts	614	12.5	27.4	49	24.2	6.5	18.8		-				5010525202587
 Morrisons Bread	252	8.5	50.4	1.1	4.1	3.2	0.2	360	-				5010525208664
 Morrisons Brown Basmati Rice	114	3.6	20.8	1.1	0.2	3	0.3	8	-		185		5010251461319
 Morrisons Ceaser dressing	400	3.3	4.6	40.8	2.5	0.5	3.9	472	-				5010251734208
 Morrisons Cheese and Onion Flavour Crisps	533	5.7	51.3	34.3	2.8	3.5	3.4	480	-		25		5010251433668
 Morrisons Chicken in breadcrumbs	232	15.6	14.5	12.1	0.9	1.1	1.9	192	-				5010251710813
-Morrisons Chicken nuggets	248	12.8	15.9	14.6	0.3	0.9	3.2	216	-		95		5010251710929
+Morrisons Chicken nuggets	248	12.8	15.9	14.6	0.3	0.9	3.2	216	-		95		5010251710929	nugget:19
 Morrisons Chicken salad	173	13.9	20.6	3.4	2	2	0.6	228	-				5010251658955
 Morrisons Chocolate flavoured milk	60	3.7	9.2	0.9	8.7	0	0.6	38	-		200	1	5010251528623
 Morrisons Classic Crunchy Salad	24	1.3	3.1	0.3	2.5	1.6	0.1	24	-		100		5010525313900
@@ -962,14 +962,14 @@ Morrisons Free Range Eggs Small	131	12.6	0	9			2.5	153	-		48		5010525168647
 Morrisons Fusilli	156	4.9	31.2	0.8	1.2	1.8	0.2		-		180		5010251461029
 Morrisons Garlic and Herb Dressing	310	1.1	5.9	31.2	2.4	0.5	3.3	460	-				5010251758044
 Morrisons Greek style halloumi	234	7.9	24.3	11.4	2.9	1.2	2.5	400	-				5010525216461
-Morrisons KING PRAWNS WITH 111111 SWEET CHILLE DIP	85	10.6	9.5	0.3	9.3	0.9	0.1	539			80		5010525385334
+Morrisons KING PRAWNS WITH 111111 SWEET CHILLE DIP	85	10.6	9.5	0.3	9.3	0.9	0.1	539			80		5010525385334	pack:80
 Morrisons Lasagne	147	7.6	12.3	7.2	2.9				-		400		5010525422473
-Morrisons Lemon Cheesecake	364	4.4	38.1	21.3	21	1.2	10.2	102	-		79		5010525183107
+Morrisons Lemon Cheesecake	364	4.4	38.1	21.3	21	1.2	10.2	102	-		79		5010525183107	cheesecake:474.1
 Morrisons Mango & bannana bars	295	2.5	64	0.5	53.5	12.3	0.2	48	-				5010525010250
 Morrisons Market St Peanuts & cashews	594	26.6	13.4	46.8	5.4	6.2	9		-				5010251618096
-Morrisons Mozarella slices	304	26.2	1.7	21.2	1.2		12.9	958	-		24		5010525216591
-Morrisons Multi Seed Loaf	296	11.5	43.9	6.8	2	6.8	1.2	300	-		33		5010251834847
-Morrisons Neapolitan	272	2.2	27.8	16.8	22.8	1	14.6	48	-		50		5010251881575
+Morrisons Mozarella slices	304	26.2	1.7	21.2	1.2		12.9	958	-		24		5010525216591	slice:24
+Morrisons Multi Seed Loaf	296	11.5	43.9	6.8	2	6.8	1.2	300	-		33		5010251834847	slice:33
+Morrisons Neapolitan	272	2.2	27.8	16.8	22.8	1	14.6	48	-		50		5010251881575	sandwich:50
 Morrisons Nutty Chocolate Cones	283	3.8	38.9	12.2	23.9	1.4	8.7	52	-			1	5010525050560
 Morrisons Organic chopped tomatoes	24	1.2	3.5	0.3	3.5		0.2	40	-				5010251903765
 Morrisons Pineapple Juice Drink - No added sugar	26	0.2	6	0	6				-		100		5010251672296
@@ -988,13 +988,13 @@ Morrisons Soft Egg Waffles	479	8.1	50	27	33		12	316	-				5010251925590
 Morrisons Southern Fried Chicken Wrap	215	6.8	29.4	7.3	4.5	1.9	2.2	1	-		200		5010525319278
 Morrisons Strawberry Greek style yoghurt	51	4.8	7.5	0.2	5.7		0.1	52	-				5010525062358
 Morrisons Strawberry trifle	146	1.8	17.4	7.5	14.3	0.8	4.5	60	-				5010251623335
-Morrisons Thai jasmine rice	163	2.8	34.2	1.2	0.1	2	0.3	26	-		125		5010251601890
+Morrisons Thai jasmine rice	163	2.8	34.2	1.2	0.1	2	0.3	26	-		125		5010251601890	pack:250
 Morrisons The Best 2 Cod Fishcakes with parsley sauce melting centre	185	0.7	16.1	8.7	0.6	0.8	2.1	4080	-				5010251688143
-Morrisons The Best Dry Cured Smoked Streaky Bacon	444	28.1	3.8	35	0.6	0.6	13.1	1869	-		16		5010525319582
-Morrisons The Best Smoked Haddock Fishcakes	194	10.1	15.6	9.9	0.6		2.7	300	-		140		5010251688150
+Morrisons The Best Dry Cured Smoked Streaky Bacon	444	28.1	3.8	35	0.6	0.6	13.1	1869	-		16		5010525319582	rashers:16
+Morrisons The Best Smoked Haddock Fishcakes	194	10.1	15.6	9.9	0.6		2.7	300	-		140		5010251688150	fishcake:140
 Morrisons Thr corn the cob	80	4.5	11.9	2.4	3.1	6.4	0.4	1000	-				5010251743590
-Morrisons Tomato & Basil Stir in Sauce	82	1.4	7.1	5.1	5.1	1.3	0.4	357	4		77		5010251587804
+Morrisons Tomato & Basil Stir in Sauce	82	1.4	7.1	5.1	5.1	1.3	0.4	357	4		77		5010251587804	pot:154
 Morrisons Tomato chutney	121	1.6	25.8	0.9	22.8		0	500	-				5010251508472
 Morrisons Tuna and sweetcorn on malted bread	177	11.6	22.6	3.9	2.7	2.4	0.5	252	-		100		5010251797890
-Morrisons Unsmoked gammon steaks	121	24.7	0.4	2.1	0.4	0.7	0.7	842	-		101		5010251716365
+Morrisons Unsmoked gammon steaks	121	24.7	0.4	2.1	0.4	0.7	0.7	842	-		101		5010251716365	gammon steak:101
 Morrisons Veg paella	114	2	17	3.9	2.2	1.3	0.5	168	-				5010525178967

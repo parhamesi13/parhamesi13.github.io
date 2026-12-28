@@ -12,7 +12,7 @@ Boivin Le petit Crèmeux	300	13.3	3.3	26.7	0	0	15	1033	4	202 330 452	30		0621879
 St Michel Petites Madeleines	419	5.5	54	21	23	1.5	2	284	4	331 422 500	17		3178530410105
 Carrefour Petits pois Extra-fins	80	5.2	11	0.6	2.6	5.1	0	180	3		140		5400101173224
 Gerblé Petit Déj' Fruits Rouges à l'Épeautre	458	8.7	64	17	17	7.1	1.6	84	4	330 500	15		3175681290440
-Peter Pan Peanut Butter	625	25	21.9	50	9.4	6.2	10.9	391	4		32		0045300005492
+Peter Pan Peanut Butter	625	25	21.9	50	9.4	6.2	10.9	391	4		32		0045300005492	tbsp:16
 Maître Jean Pierre Petits Pains Grillés Blé Complet	450	10	66	10	4.2	6.9	0.9	400	4	300			4056489039518
 Lu belVita PETIT DÉJEUNER ONTBIJT CHOCOLAT CHOCOLADE	439	7.9	66	14	27	6.8	3.6	248	4	322 450 472e 492 500 503	12		7622210713780
 Lu Véritable Petit Beurre Pocket	440	8	73	12	23	3	7.8	138	4	330 500 503	25		3017760000062
@@ -28,10 +28,10 @@ Petit Navire Filets de maquereaux vin blanc & aromates	155	13	0.8	11	0.6	0.3	3	4
 Evian Mineralwasser, PET, 1.5L	0	0	0	0	0	0	0	0	1		250	1	3068320084602
 Petit Navire Filets maquereaux moutarde à l'ancienne	148	14	1.1	9.6	0.3	0.3	1.6	360	4	412 415	169		3019081241193
 Petit Navire Filets de maquereaux	154	13	0.8	11	0	0	3	320	4	412			3019081241230
-President Choice Eau petillante calamondin et fraise - Menu Bleu	0	0	0	0	0	0	0	0	4		355	1	0060383059095
-Prana Overnight Chia with Oats - berry fairy-petits fruits	400	10	72	9	24	12	2	0	4	330	50		0877693004475
+President Choice Eau petillante calamondin et fraise - Menu Bleu	0	0	0	0	0	0	0	0	4		355	1	0060383059095	can:355
+Prana Overnight Chia with Oats - berry fairy-petits fruits	400	10	72	9	24	12	2	0	4	330	50		0877693004475	cup:150.2
 Evian 75cl PET	0	0	0	0	0	0	0	0	1		250	1	3068320014067
-St Michel Petites Madeleines Chocolat	425	5.4	55	21	29	1.7	3.1	276	4	322 422	31		3178530407938
+St Michel Petites Madeleines Chocolat	425	5.4	55	21	29	1.7	3.1	276	4	322 422	31		3178530407938	madeleine:15.5
 Swiss DELICE Petits Suisses Dark Noir 72%	590	7.7	43.6	43.6	28.2	10.3	25.6	10	4		39		7616500943476
 Auchan Petits pois carotte	50	2.8	7	0.4	3.7	4.1	0.1		-		130		0112121111111
 La Boulangère Bio Pain de mie Bio petites tranches complet & levain sans sucres ajoutés	261	10	42	4.6	4.1	5.9	0.4	440	4	300	18		3760049797909
@@ -41,20 +41,20 @@ Schär SALINIS - Petits bretzels	482	0.9	72	21	2	0.7	9.9	1000	4	322 450 466 500	
 Lu Véritable Amie petit beurre	440	8	73	12	23	3	7.8	560	4	330 500 503			7622210988034
 Gerblé Bio Petit Dej Muesli Figue Abricot Au Blé Ancien	452	7.6	63	17	16	8.2	1.7	144	3	330 500			3175681272927
 Le petit frais gervais nature 3,9 % 60 g x 12	88	9.3	3.8	3.9	3.8		2.7	32	1	203	60		3033491451713
-Pete & Gerry's Organic Free Range Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0815652002148
+Pete & Gerry's Organic Free Range Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0815652002148	egg:50
 Panzani Sauce Tomate concentrée cuisinée aux petits légumes	137	2.8	14	7.3	9.3	2	0.5	1160	4				3038359004544
 Lu Véritable Petit écolier Pocket Chocolat au Lait	498	6.2	65	23	39	2.8	14	256	4	322 330 450 476 500 503	25		7622210422026
 Henry's Petit Surfin	440	7.6	76.5	10.8	24.2	2.4	5.3	353	4	500 503	85		3362600011006
 Belvita original - Biscuits petit déjeuner miel & pépites de chocolat	448	7.4	68	15	29	5.6	2.5	256	4	322 450 472e 500 503	14		7622210713902
-Saputo Parmesan Petals	433	23.3	3.3	33.3			23.3	1032	-		30		0063549109825
+Saputo Parmesan Petals	433	23.3	3.3	33.3			23.3	1032	-		30		0063549109825	de tasse:120
 Carrefour Bio Organic Petit Beurre Biscuits	441	8	73	12	26	3.3	7.8	440	4	330 500 503	17		3560070439881
 Marque Repère Petits Pains Grillés Blé Complet	408	10	66	10	4.2	6.9	0.9	440	4	300	12		3564700582633
-Pete & Gerry's Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140			50		0815652002155
+Pete & Gerry's Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140			50		0815652002155	egg:50
 Carrefour BIO Petits flocons d'Avoine complète	373	11	68.7	7.6	1	8.7	1.3	4	1				3560071270285
 Pet 1l Ocean Spray Class	39	0	9.3	0	9.3	0	0	0	4		200	1	1200101017825
 Malongo Café moulu pur arabica des petits producteurs	0	0.1	0	0	0	0	0	0	1				3187570015447
 Marie Petites Gambas	133	6.8	15	4.9	1.9	1	0.8	296	3		280		3166352967211
-Pet 1.5l Orangina Reg Orange	39	0.1	9.2	0.1	9.1	0	0	4	4	202 330	200		3124480200433
+Pet 1.5l Orangina Reg Orange	39	0.1	9.2	0.1	9.1	0	0	4	4	202 330	200		3124480200433	glass:200
 Marie Poisson à l'andalouse riz safrané aux petits légumes	102	7.4	9.3	3.7	1.1	1	0.6	240	3		300		3166352967037
 Nestlé Le Petit Pot de Crème au Chocolat	179	4.7	17.6	9.9	17	1.6	5.8	40	4	322	100		3023290035801
 Belvita Petit Déjeuner Chocolat	439	7.9	66	14	27	6.8	3.6	248	4	322 450 472e 492 500 503	50		7622210713803
@@ -66,41 +66,41 @@ Le Petit Basque Douceur de brebis nature	132	4.8	5.4	10	3.3	0.2	7	44	2		100		328
 Le Petit Paris Harissa tube	68	3.2	11	1	5.6	3.6	0.4	635	3	330	63		6194003220306
 Jardin Bio étic Lentilles façon petit salé	135	8	17	2.3	0.6	7.2	0.3	260	4	300	250		3760020508883
 La Petite Bretonne Madeleines	360	8	52	14	28	0	4	200	4	281			0055598001007
-Papadopoulos Petit-Beurre Biscuits	464	7.1	71.4	14.3	17.9	0	7.1	429	4	322 450 500 503	28		0084673540575
+Papadopoulos Petit-Beurre Biscuits	464	7.1	71.4	14.3	17.9	0	7.1	429	4	322 450 500 503	28		0084673540575	biscuit:7
 Nestlé S.PELLEGRINO eau minérale naturelle gazeuse 50cl PET snacking	0	0	0	0	0	0	0	0			200	1	8002270116544
 Flocons d'avoine petits - paquet 500g	380	10	59	9.1	1.3	10	1.7	4	1		40		3256228686619
-Lu Petit Écolier chocolate confection	480	6.4	68	24	40	4	14	248	4	322 450 500	25		0694990083640
+Lu Petit Écolier chocolate confection	480	6.4	68	24	40	4	14	248	4	322 450 500	25		0694990083640	biscuit:12.5
 Petit Navire Thon entier au nature	109	25	0	1	0	0	0.5	400	3				3019081239626
 Kraft Foods Petits coeurs chocolat	507	5.9	63	25	29	2.9	16	336	4	322 500 503	28		3056440032696
 Gerblé Petit dej’ pepites de chocolat & miel	466	8.4	62	19	19	6.5	3.5	72	4	330 500			3175681290433
 Carrefour BIO Petit beurre tablette Chocolat noir	493	7.5	60	24	35	4.7	15	160	3	336 392 500 503	2		3270190128519
 Petit Navire Thon entier au naturel albacore	109	25	0	1	0	0	0.5	400	3				3019081239862
 Fleury Michon Risotto poulet & cèpes, crème fraîche, petits oignons	129	5.6	14	5.6	0.8	0.5	2.9	264	4		280		3302740606106
-Pete and Gerry Pete & Gerry's Pasture Raised Large Eggs	140	12	0	10	0	0	10	140			50		0815652002414
+Pete and Gerry Pete & Gerry's Pasture Raised Large Eggs	140	12	0	10	0	0	10	140			50		0815652002414	large egg:50
 Cassegrain Petits pois carotte	60	3.6	7.6	0.7	3.8	4.2	0.1		-		130		0084000482042
 Cassegrain Petits pois	70	4.8	8.4	0.8	2.4	5.2	0.1		-		70		0084000482035
 Petit Navire Rilettes de thon	275	17	1.5	22	0.4	1.5	1.8	360	4				3019089042228
-Nestlé Petit nesquik	160	4.2	21.6	6.1	17.8	0.5	4	212	4	331	60		3023290007310
-Bonne Maman - Le petit Quatre-Quarts pur beurre, 300g (10 sachets	434	6	49	24	28	1	15	224	4	331 500	30		3178530404142
+Nestlé Petit nesquik	160	4.2	21.6	6.1	17.8	0.5	4	212	4	331	60		3023290007310	petit suisse:60
+Bonne Maman - Le petit Quatre-Quarts pur beurre, 300g (10 sachets	434	6	49	24	28	1	15	224	4	331 500	30		3178530404142	cake:30
 Petit beurre	427	6.6	60	17.5	15.3	1.2	8.5	92	4	322 450 500 503	58		6111259342828
 Jardin Bio étic Petits beurre fourres chocolat	478	6.8	68	19	26	4.1	10	220	3	500 503			3456300018042
 Petit Navire Rillettes de saumon	263	16	1.8	21	0.4	1.5	1.7	360	4		100		3019089042242
 Chabrior Petits pains grillés au blé complet	379	12	65	6	3.2	8.3	0.6	600	4		38		3250390002550
 Marque Repère Petits Pains Grillés Au blé complet	414	12	68	6.3	2.8	6.3	0.6	160	4	300	12		3564700121511
-Schär CIABATTINE - Petits pavés précuits	231	4.6	42	3.3	3.9	6.8	0.6	480	4	330 334 464	50		8008698010259
+Schär CIABATTINE - Petits pavés précuits	231	4.6	42	3.3	3.9	6.8	0.6	480	4	330 334 464	50		8008698010259	roll:50
 Dare Petit beurre	448	6.9	75.9	12.1	20.7	4.7	3.4	466	4	322 500 503			0063348011503
 La Petite Bretonne Gruau Oatmeal	420	6	60	16	24	1	5	300	4	1520 412 415 420 500 570	50		0055598001922
 Maître Jean Pierre Petits pains grillés au froment	407	9.5	73	7.8	8.6	3.5	0.7	400	4	300	100		4056489039532
 Fuze Tea Pet 1.25l Fuzetea Peche Hib	19	0	4.3	0	4.3	0	0	12	4	296 300 330 331 960		1	5449000232304
 Petit Navire Filets de maquereaux Huile d'Olive Vierge Extra	233	20	0	17	0	0	3.7	360	3				3019081241599
-Lu Le Petit Beurre	481	6.6	65	21	25	2.4	14	629	4	450 472e 500 503	8		7622201499679
-Peter’s Yard Rosemary & Sea Salt Sourdough Crackers	411	11	67	9.2	3.2	7.7	0.7	787	3		3		5060198820847
+Lu Le Petit Beurre	481	6.6	65	21	25	2.4	14	629	4	450 472e 500 503	8		7622201499679	biscuit:8.3
+Peter’s Yard Rosemary & Sea Salt Sourdough Crackers	411	11	67	9.2	3.2	7.7	0.7	787	3		3		5060198820847	piece:3.2
 May Tea Pet 1.2l Maytea Peche	20	0	4.8	0	4.7	0	0	12	4	296 300 330 331		1	3124480195319
 St Michel Petites madeleines aux œufs saint Michel	469	6.2	52	26	27	1.2	2.4	160	4	503	17		3178530416701
 Carrefour BIO Petits pains grillés à l'épeautre	384	11	68	5.8	3.8	7.6	0.6	400	3				3560071417444
 Petits pains grillés au blé complet - paquet 400g	410	10	66	10.4	5	6.3	0.9	400	4	300	37		3256221094428
 Belvita petit déjeuner goût noisette et chocolat	452	7.6	68	15	26	4.3	1.8	360	4	322 330 500 503	12		3017760803991
-Peter Pan Honey roasted peanut butter	588	20.6	32.4	44.1	23.5	5.9	8.8	382	4		34		0045300222233
+Peter Pan Honey roasted peanut butter	588	20.6	32.4	44.1	23.5	5.9	8.8	382	4		34		0045300222233	tbsp:17
 Bonne Maman Petites madeleines	437	5.5	56	22	29	1.1	14	348	4	331 422 500	13		3178530423839
 Jardin Bio étic Lentilles vertes petits légumes	76	5.7	9.4	0.9	0.7	3.5	0.2	284	3		400		3478820023757
 Carrefour BIO Petits pains grillés aux céréales	404	12	69	7.8	4.2	4.7	1	480	4	300	50		3270190191377
@@ -135,7 +135,7 @@ La Petite Bretonne Molasses cookie	420	6	70	14	36	2	5	420	-				0055598001793
 Carrefour BIO Petits pains grillés au froment	394	9.6	73	6.4	6.2	3.2	0.7	440	3				3560071235840
 Petits pains grillés au blé complet - 225g	408	10	66	10	4.2	6.9	0.9	400	4	300	25		3256220110259
 Eau petillante	0	0	0	0	0		0	0	-				0060383135829
-Bonne Maman Petits chocos Chocolat	504	7.4	63	24	32	3	9.6	184	4	322 330 500 503	10		3178530423136
+Bonne Maman Petits chocos Chocolat	504	7.4	63	24	32	3	9.6	184	4	322 330 500 503	10		3178530423136	biscuit:10
 Cassegrain Petits Pois 1/4	75	5	9.1	0.9	3.6	5.3	0.1	320	4		140		3083680482035
 Envia Petits Suisses	137	9.1	3.8	9.5	3.8		6.1	40	3	203	60		20681999
 St Michel Petit beurre	471	7.1	71	17	23	2.9	11	440	4	330 500 503	12		3178530414240
@@ -146,7 +146,7 @@ Belvita petit déjeuner	438	7.8	66	14	22	6.1	1.4	560	4	322 450 500 503	12		76222
 Jardin Bio étic Chips de lentilles aux petits oignons	411	11	69	8.9	1.1	5.5	0.8	400	4	392	25		3456300004328
 Pet 50cl Oasis Tropical	28	0.1	6.6	0	6.6		0	12	4	160c 296 300 330 331	100	1	3124480167057
 Jardin Bio étic Petits beurre	453	6.1	72	15	20	2.8	10	260	3	500 503	38		3456300014402
-Peter Pan Crunchy Peanut Butter	636	24.2	21.2	51.5	15.2	6.1	10.6	303	4		33		0045300005409
+Peter Pan Crunchy Peanut Butter	636	24.2	21.2	51.5	15.2	6.1	10.6	303	4		33		0045300005409	tbsp:16.5
 Texas Pete Hot sauce ounce	0	0	0	0				2300	4	211 415	5	1	0075500100048
 Pete & Gerry's Organic Free Range Eggs	140	12	0	10	0	0	3	140	-		50		0815652002193
 Picard Falafels boulghour aux petits légumes	118	4.2	15	3.6	2.2	3.5	1.3	440	3		350		3270160862924
@@ -184,8 +184,8 @@ Picard Petit salé aux lentilles vertes	156	11	6.7	8.4	0.5	4	3.5	340	4	250 300 3
 St Michel Petites Madeleines Pépites Chocolat	452	5.5	56	22	30	1.2	3.5	304	4	322 422 450 500	1		3178530414394
 Pâtisserie tradition Petite madeleine aux oeufs	426	5.3	51	21	28	2.1	1.9	440	4	422 450 471 500			3259426039980
 Pasquier Petits Pains Grillés Blé Complet	404	11	69	7.2	5.9	7.9	0.8	308	4		13		3182189999768
-Peter's Yard Original Sourdough Crispbread	367	13	69	2.8	4	8.1	1.2	640	3		8		5060198821295
-Peter's Yard Sea Salt Sourdough Flatbreads	412	11	65	10	4	9.4	0.8	747	3		8		5060198820694
+Peter's Yard Original Sourdough Crispbread	367	13	69	2.8	4	8.1	1.2	640	3		8		5060198821295	piece:8.4
+Peter's Yard Sea Salt Sourdough Flatbreads	412	11	65	10	4	9.4	0.8	747	3		8		5060198820694	cracker:8
 Marks & Spencers All Butter Scottish Shortbread Petticoat Tails	512	5.5	59.1	27.8	15.6	1.8	16.4	680	3		15		29336654
 Saupiquet Filets de Sardines à la Tomate et ses petits légumes	113	12	3.2	5.7	2.8		1.7	1	4	412	100		3165958322011
 Yoplait Petits Filous Greek Style Thick & Creamy Strawberry	69	3.2	7.1	2.7	6.4		1.8		-				3329770091948
@@ -206,18 +206,18 @@ Pasquier Petites de Ch	347	8.3	49	16	16	2.5	7.8	400	4	300 322 412 471	50		325654
 Metro Biscuits Petit Beurre	300	6.7	43.3	11.7	20	3.3	8.3	474	4	322 500	30		0059749880572
 Biocoop Petit beurre blé complet	437	9.5	68	13	22	5	7.5	440	3	330 500 503	47		3760121210531
 Champomy L'original - Jus de pomme pétillant	46	0	11.5	0	10	0.2	0	4	4	290	200	1	3192200002117
-Riviera Crème fraiche petit pot	300	2	0	33.3	0	0	20	33	1		15	1	0064912085807
+Riviera Crème fraiche petit pot	300	2	0	33.3	0	0	20	33	1		15	1	0064912085807	tbsp:15
 Borsa Petit pains grillés	414	12	62	11	2	9.3	1.2	400	4	300			3182189999867
 Jam & jam Rose petals jam	248	0	62	0	59			0	4	330 440			3800030270926
 Petit Navire Tartinades de thon, tomates séchées et thym	152	14	6	7.7	3.5	0.4	0.9	400	4	412 415			3019081238391
 ESKA pétillante sparkling	0	0	0	0				0	4	290	375	1	0671785100010
 Petit navire Emietté de Thon le mariné Citron & Thym	226	25	0	14	0	0	2.1	400	4	412			3019081235604
-La Petite Bretonne Chocolate Chip Oatmeal Cookies	422	5.5	60.5	17.6	28	3.1	7.6	253	4	1520 401 412 415 420 500 570	50		0055598001854
+La Petite Bretonne Chocolate Chip Oatmeal Cookies	422	5.5	60.5	17.6	28	3.1	7.6	253	4	1520 401 412 415 420 500 570	50		0055598001854	galleta:50
 Saint amand St Amand Eau Minérale Naturelle pétillante aromatisée CITRON 50CL	0	0	0	0	0	0	0	3	4	290		1	3162850121988
 Paturages Petits-Suisses Nature	136	9.1	3.7	9.4	3.3	0	6.8	36	3	202	120		3250390011569
 Aylmer Accents Garlic & Olive Oil Petite Cut Stewed Tomatoes	35	2	7	0.2	6	1	0	180	3	330	125	1	0058807659013
 Dare Biscuits Petit Beurre	419	6.5	77.4	11.3	16.1		3.2	435	-				0063348001504
-La Petite Bretonne Chocolate Chips Croissants	426	7.4	51.9	20.4	18.5	1.9	11.1	370	4	200 322 471 481	57		0055598981279
+La Petite Bretonne Chocolate Chips Croissants	426	7.4	51.9	20.4	18.5	1.9	11.1	370	4	200 322 471 481	57		0055598981279	piece:57
 Auchan Petits Pains Grillés Complet sans sucres ajoutés biologique	388	12	68	5.7	2.2	8.5	0.5	480	4	300	12		3596710458141
 Petit Quebec Très Doux - Very Mild Cheddar	300	26.7	0	23.3	0	0	13.3	700	-				06853020
 President's Choice Eau petillante	0	0	0	0	0	0	0	0	1				0060383188283
@@ -226,9 +226,9 @@ Minerva Petingas em Azeite	218	23	0.5	14	0.5		3.6	590	-				5606677001668
 Eau petillante creme soda	0	0	0	0	0		0	0	-				0060383016661
 Eau petillante mandarine PC	0	0	0	0	0		0	0	-				0060383054625
 Jardin Bio étic Petits pois et jeunes Carottes	61	3.5	8.7	0.4	4.8	4.4	0	212	3		100		3307130802557
-Petit Navire Au Coeur de la région Piémontaise	143	6.8	6.4	10	0.8	1	0.9	322	4	161b 224 412	220		3019080021536
+Petit Navire Au Coeur de la région Piémontaise	143	6.8	6.4	10	0.8	1	0.9	322	4	161b 224 412	220		3019080021536	unite:220
 Kuhne Petits croquants	34	0.4	7	0.1	6.4	0.3	0	1087	4				3104710005564
-Tesco 6 Petit Pains	296	8.9	59.8	1.3	3.8	4.2	0.4	1	3	300	45		5054269960853
+Tesco 6 Petit Pains	296	8.9	59.8	1.3	3.8	4.2	0.4	1	3	300	45		5054269960853	petit pain:45
 Bonne Maman Petits Muffins (Myrtilles)	437	4.7	52	24	28	1.3	2.2	240	4	331 422 500	15		3178530427011
 Léa Nature Jardin Bio Velouté petits pois légumes verts	34	1.5	1.7	2	0.8	1.4	0.2	272	3				3456300016369
 Biocoop Biscuits petit épeautre sésame	490	9.8	61	22	22	4.5	7.7	232	3	500 503	50		3760121211095
@@ -244,32 +244,32 @@ Borsa Petits Pains Grilles	405	9.1	73	7.4	7.4	4.1	0.9	400	4	300	37		317450000003
 Petits pois extra fins et carottes d'aucy 530g	58	4	8.3	0	3	4.3	0	200	3		100		3017800003558
 Pet 50cl Peach Tea Arizona	21	0	4.9	0	4.8	0	0	0	4	300 330	500		0613008730710
 Peter Pan Honey Roast Creamy Peanut & Honey Spread	594	20.6	32.4	41.2	23.5	5.9	8.8	382	4		34		0045300005423
-Petit Navire Super Salade Boulgour, Tuna, Gentiles And Basil	194	10	12	11	1.2	3.7	1.3	400	4	412	100		3019089045151
+Petit Navire Super Salade Boulgour, Tuna, Gentiles And Basil	194	10	12	11	1.2	3.7	1.3	400	4	412	100		3019089045151	g pour:1
 Marque Repère Petits pains grillés	411	9.8	73	8.1	8.5	3.5	0.7	440	4	300			3564700121504
 Marque Repère Petits pains grillés briochés	417	9.9	70	10	8.2	3.5	0.9	390	4	300	38		3564700815229
-Petite Cuisine Mozzarella Sticks	276	13.2	25	13.2	1.3	1.3	5.9	776	4	150a 160c 412 450 461 500	76		0050665624134
+Petite Cuisine Mozzarella Sticks	276	13.2	25	13.2	1.3	1.3	5.9	776	4	150a 160c 412 450 461 500	76		0050665624134	piece:25.3
 Petit Pot Dark Chocolate	180	4	17	11	14	1	6	90	4	440	100		0850025807258
 Babybio Petits Beurre	456	6.4	74.6	14.1	16.4	2.5	8.9	76	3	500			3288132500255
 Bio Village Petits pains grillés au froment	407	10	72	7.8	7.1	4.2	0.7	440	4	300			3564707143226
 Lu Petit Écolier dark chocolate 45% COCOA	520	4	68	24	36	4	16	220	4	322 450 500	25		0694990012503
 Picard Riz Basmati cuisiné aux petits légumes	132	2.2	20	5	0.3	0.5	0.6	156	3				3270160594993
-Pete & Gerry's Organic Eggs	142	12.5	0	8.9	0	0	3.6	143			56		0815652002346
+Pete & Gerry's Organic Eggs	142	12.5	0	8.9	0	0	3.6	143			56		0815652002346	egg:56
 Peter Pan Creamy Original Peanut Butter, 56 oz., 56 OZ	656	25	18.8	53.1	9.4	6.2	9.4	406	4		32		0045300299327
 Peter Pan Honey Roast Peanut butter	588	20.6	29.4	47.1	20.6	5.9	8.8	329	4		34		0045300005416
-Pumpkin Tree Organic Peter Rabbit Strawberry & Banana Fruit Puree	62	0.9	15	0	10.6	0.9	0	9	1		113		0815367010100
-Signature Kitchens Petite diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0021130338290
+Pumpkin Tree Organic Peter Rabbit Strawberry & Banana Fruit Puree	62	0.9	15	0	10.6	0.9	0	9	1		113		0815367010100	z:2.8
+Signature Kitchens Petite diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0021130338290	cup:242
 Carrefour BIO Pétales de blé complet et riz	372	8.4	78	1.5	16	6	0.2	400	3		30		3560070754588
 Hikari Miso Soupe miso tofu instantanée petits oignons	20	1.1	2.5	0.5	1.4	0.5	0	440	4	516			4902663010203
 Petticoat Tails Shortbread	512	5.5	59.1	27.8	15.6	1.8	16.4	268	-		100		29412976
 Dal Salumiere Petto di pollo al forno a fette	89	17	2.2	1.3	0.5	0	0.4	826	-		100		4335619450813
 Pet 1.5l Schweppes Zero Lemon	2	0	0	0	0		0	0	4	202 330 444 445 950 955	200	1	3124480002129
 Les Petits Cirés Yaourt Saveur Framboise	92	3.1	13	3.1	12	0	2.1	36	4		125		3278699700113
-Petit Navire Effilochés De Thon	207	27	0	11	0		1.7	393			130		3019089045632
+Petit Navire Effilochés De Thon	207	27	0	11	0		1.7	393			130		3019089045632	pack:130
 Petit Navire Thon entier à l'huile d'olive vierge extra	181	27	0	8.1	0	0	1.2	400	3		160		3019081240905
 Petit Navire Salade de thon, boulgour, pois chiches, poivrons, herbes de Provence	154	10	11	7.1	1.2	2.8	0.8	393			220		3019089045168
 Schär Petit beurre	458	2.7	80	14	16	0.8	9.4	400	4	330 450 471	165		8008698012857
 Bjorg Petit dej’ vitalité	451	8.5	62	17	15	8	3.3	168	4	322 392 500 503			3229820806822
-Petits Pois Carottes Extra-fins, Boîte De 800 Grammes, Marque Freshona	52	2.8	7	0.5	3	4.1	0.1	200	4		530		20040482
+Petits Pois Carottes Extra-fins, Boîte De 800 Grammes, Marque Freshona	52	2.8	7	0.5	3	4.1	0.1	200	4		530		20040482	can:530
 U Petites crêpes bretonnes bio 6x240g	280	6.8	30	14	14	2	1.5	72	3		40		3256226091712
 Wwatchers Petites escalopes de volaille à la moutarde pommes de terre	95	8.9	7.6	3	0.6	1.1	0.7	312	3		300		3248830002123
 Lu Petit écolier chocolat au lait	498	6.2	65	23	39	2.8	14	256	4	322 330 450 476 500 503			7622210421999
@@ -313,7 +313,7 @@ Pâturages Petits fromages frais nature 3,6% bio 6x60g	88	9.4	3.6	3.6	3.3	0	2.7	
 Petitjean Garniture pour bouchées à la Reine	114	4	8.8	6.9	0.5	0.5	2.7	340	4	300			3038353920109
 Chaque Jour Sans Gluten Petit beurre sans gluten	450	3.8	79	13.1	18.9	0.7	8.6	320	4	450 500 503			06174801
 Ww Tomates Farcies, Boulgour cuisiné aux petits légumes	75	4	8	2	2	1	1	296	3		300		3248830690214
-Bonne Maman Petits Carrés	514	6.6	61	26	28	4.9	17	122	4	330	12		3178530426915
+Bonne Maman Petits Carrés	514	6.6	61	26	28	4.9	17	122	4	330	12		3178530426915	biscuit:12
 Carrefour Palets aux Courgettes et Petits Légumes	114	4.3	8.1	6.5	2.9	3.3	0.8	312	4				3560070379057
 Grillon d'Or Petits flocons d'avoine sans gluten	364	12	59	6.7	1.2	10	1.4	4	1		40		3421557920677
 Carrefour Petit fromage frais	87	9	4.1	3.8	4.1	0.5	2.6	52	3	202	60		3560071457136
@@ -340,25 +340,25 @@ Liebig Poule vermicelles & petits légumes	19	1.2	3.2	0.1	0.2	0.2	0	288	4			1	30
 Paquito Pj clementine pet 1l	41	0.3	10	0	9.2	0	0	0	1		150	1	3250391138654
 Marque Repère Pétales goût salé	502	2.9	60	27	0.5	3.8	2.3	840	4		15		3564700009437
 Le Petit Basque Douceur de brebis, citron	151	4.5	12	9.3	9.6		6.5	40	4		100		3280241101101
-Bonne Maman Petits feuilletés	500	7.1	63.4	25	25	3.4	2.2	244	4	322 500 503	6		3178530424928
+Bonne Maman Petits feuilletés	500	7.1	63.4	25	25	3.4	2.2	244	4	322 500 503	6		3178530424928	biscuit:5.8
 Fou D'o Eau minérale pétillante Citron	0	0	0	0	0	0	0	4	4			1	2006050061273
 Ifri pétillante aromatisée aux arômes naturels de citron & citron vert	0	0	0	0	0	0	0	3	4	290	100	1	6130093068206
 Yoplait Petits Filou - Tub's, goût fraise, framboise et pêche	91	3.8	11.9	2.7	10.8		1.8	56	4	412			3329770080041
 Agidra Petits pains grillés suédois bio	408	11	62	11	1.8	7.8	1	440	3	300			3580280744834
 Chabrior Petits pains grillés sans sel	389	10	74	5	7.5	3.9	0.4	4	3		38		3250392813963
 Phare d'Eckmühl Petites sardines de Méditerranée	204	24	0	12	0		2.9	360	3				3263670798524
-Great Value Petite Diced Tomatoes in tomato juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0078742092171
+Great Value Petite Diced Tomatoes in tomato juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0078742092171	cup:242
 Jardin Bio étic Petit fourrés cacao noisette	481	6.8	67	20	27	3.1	4	232	3	392 500 503			3456300021691
-Member's Mark Petite dill pickles	18	0	3.5	0	0			776	4	433	28		0193968072674
+Member's Mark Petite dill pickles	18	0	3.5	0	0			776	4	433	28		0193968072674	pickle:11.3
 Petit Navire Thon entier filet d’huile d’olive	180	28	0	7.6	0	0	1.2	360	3				3019089045953
 YF Farms Petite Carrots	35	1.2	8.2	0	4.7	3.5	0	76	1				0078783515127
 Pingo Doce Pétalas Crocantes Caramelo Salgado	534	6.9	58	30	49	2.5	18	1000	4	170			5607047020135
 Kroger Petite medley snacking tomatoes	18	0.9	3.9	0.2	1.3	1.2		5	-		65		0011110911933
 Marketside Organic Petite Baby Peeled Carrots	41	0.6	8.2	0	4.7	3.5	0	76	1		85		0681131091244
-Petit Pot Dark Chocolate French Dessert	174	4.3	17.4	10.4	13.9	0.9	6.1	100	4	440	115		0860000323260
-Great Value No salt added petite diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	-		121		0078742020228
+Petit Pot Dark Chocolate French Dessert	174	4.3	17.4	10.4	13.9	0.9	6.1	100	4	440	115		0860000323260	jar:115
+Great Value No salt added petite diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	-		121		0078742020228	cup:242
 Nectar Petit	50	0	12.5	0	9.5		0		-				0024474313015
-Petey’s Bing	12	0	2.9	0	2.6			6	4	202 211 330 950 955	340		0890817001013
+Petey’s Bing	12	0	2.9	0	2.6			6	4	202 211 330 950 955	340		0890817001013	can:340.2
 Nuestra Alacena Pétalos Pechuga Pavo	96	22	0.5	0.7				629	-				8480017316875
 Piteu Petingas Em Azeite	120	12	0.5	8.5					-				5601029001327
 EDEKA hayunga Peter Kölln Mazola Rapsöl	828	0.1	0.1	92	0.1		7	40	2		10		4000540040302
@@ -378,18 +378,18 @@ Lindt Creation Petits Desserts	537	4.9	53.7	34.1	48.8	2.4	19.5	73	4	322 500	41		
 Le Petit Mas Organic Garlic, Québec Grown	111	5.3	18.6	0.2	1.2	5.8	0	9	1				0625865002008
 President's choice Petits fruits et chocolat noir Granola avec framboises lyophilisées	418	9.1	75.5	10.9	22.7	8.2	5.5	77					0060383037925
 Primo Petites Coquilles	365	12.9	75.3	1.8	2.4	3	0.5	0	1		85		0055900001251
-La petite bretonne Pure Butter Madeleine	423	7.7	46.2	23.1	26.9	0	13.5	212			26		0055598000567
+La petite bretonne Pure Butter Madeleine	423	7.7	46.2	23.1	26.9	0	13.5	212			26		0055598000567	madeleine:26
 La petite poule	119	1	13	7	12		4.5	15000	4	322	22		0067456702162
-Petit Beurre Tea biscuits	440	8.3	76.7	11	21.3	0	5.3	333	4	450 500 503	30		0059807400193
-Sprague Petite Soup Creamy Tomato	56	0.7	5.3	3.9	3.5	0.7	1.8	208	3		284	1	0061148170840
+Petit Beurre Tea biscuits	440	8.3	76.7	11	21.3	0	5.3	333	4	450 500 503	30		0059807400193	cookie:3.8
+Sprague Petite Soup Creamy Tomato	56	0.7	5.3	3.9	3.5	0.7	1.8	208	3		284	1	0061148170840	can:284
 Steinfeld’s Petite Dill Pickles	11	0.4	3.6	0	0		0	416				1	0041820105582
 Isack’s Bagel Petits Pains Twist 6’S	267	10.7	45.3	4	4	1	2	493	4	472d	75		0056931511337
 La Petite Bretonne Biscuits avoine et raisin	440	8	70	14	32	4	4	300	-				0055598002899
-President’s Choice Blue Menu Eau Pétillante Melon d'Eau	0	0	0	0	0		0	0	4		355	1	0060383209797
+President’s Choice Blue Menu Eau Pétillante Melon d'Eau	0	0	0	0	0		0	0	4		355	1	0060383209797	can:355
 Sans nom Petits pois	40	3.2	8	0.4	2.4	0.1	0	92	3			1	0060383674007
 Dare Petits plaisirs thé social	444	7.4	77.8	11.1	18.5	3.7	1.1	111	4	322 500	27		02185873
 Dare Biscuits Petits Plaisirs (digestifs)	481	7.4	70.4	18.5	18.5		1.5	315	4	322 500			0055653139904
-La Petite Bretonne Mini Chocolatine	489	8.5	59.6	23.4	19.1	2.1	10.6	74	4	281 322	47		0055598977609
+La Petite Bretonne Mini Chocolatine	489	8.5	59.6	23.4	19.1	2.1	10.6	74	4	281 322	47		0055598977609	mini choco:23.5
 Maple 3 Eau d’érable petillante	10	0	2.5	0	2.3		0		-			1	0627843602767
 Prêt à Manger Petite Green Goddess salad	145	4.3	9	9.7	1	2.2	2.6	252	3		255		5059977011811
 Île de france Petit brie	300	20	0	26.7	0		15		-		30		3480341005006
@@ -397,7 +397,7 @@ Le Petit Paris Sauce à Pizza de Tunisie	39	1.9	7.6	0.5	5.2	1.2	0.3	400	-				619
 Peter’s Yard Wholegrain Sourdough Crisp bread	377	10.2	70	4.3	3.3	9.6	0.5	720	3		100		5060198821486
 Petit quebec Cheddar cheese	286	28.6	0	21.4	0		14.3	714	-				0068100029574
 Selection Petits pains	110	4	21	1	2	1	0.2	160	-				0059749898508
-Kirkland Petits pains brioches	289	8.9	46.7	7.8	6.7	2.2	5.6	556		1100 1101	45		01067071
+Kirkland Petits pains brioches	289	8.9	46.7	7.8	6.7	2.2	5.6	556		1100 1101	45		01067071	bun:45
 Del Monte Pois Petit Jardin	48	2.4	7.2	0.4	2.4		0	160	-				0060000510206
 Great Value Tout petit ail	17	1	3.3	0	3.3	0	0	567					0628915611168
 Jus petillant bio	36	0	8.4	0	8		0	0					0627843181163
@@ -418,20 +418,20 @@ Selection Petits pois	40	3.2	8	0.4	3.2		0	104	-				0059749887434
 Selection Petits pois et carottes	45	3	9	0	3		0	76	-				0059749887427
 Aylmer Accents Original Green Pepper, Celery & Onion Petite Cut Stewed	32	0.8	7.2	0	5.6	0.8		152		330	125		0058807659006
 Starbucks Mélange petit déjeuner	1	0.2	0.3	0	0		0	0	-				0762111008343
-La Petite Bretonne Mini Oat Cookies Double Choco	432	6.8	63.6	18.2	34.1	4.5	8	295	4	322 422	44		0055598571203
+La Petite Bretonne Mini Oat Cookies Double Choco	432	6.8	63.6	18.2	34.1	4.5	8	295	4	322 422	44		0055598571203	biscuit:22
 Petaccia Penne	365	14.1	70.6	1.8	3.5	3.5	0.5		-				0065038120014
 Dare Petits Plaisirs	452	6.5	71	19.4	25.8		11.3	258	-				0055653140801
 Bioitalia Fusilli aux petits pois biologiques	341	23.5	52.9	2.4	0		0	0	-				0661475056048
-Bleu Et Bon Mélange De Petits Fruits - Mixed Berries	50	0.7	11.4	0.2	5.7	2.9	0	0	-		140		0628055778608
+Bleu Et Bon Mélange De Petits Fruits - Mixed Berries	50	0.7	11.4	0.2	5.7	2.9	0	0	-		140		0628055778608	cup:140
 Christie Belvita Petit-dejeuner	380	8	66	12	20		3	340	-				0066721000842
 Compliments Petits gâteaux miniatures glacés	437	2.8	62	19.7	46.5	0	6.3	282	-				0068820133315
 Gerber Macaroni au fromage avec petits pois et carottes	107	4	11.3	4	2		0	200	-				0015000049836
 Graine de lin brun moulu à froid avec mélange de petits fruits	533	20	26.7	40	6.7		3.3	67	-				0625070001025
-Great Value Petite Peas	82	4.7	14.1	0	4.7	4.7		106	-		85		0628915751802
+Great Value Petite Peas	82	4.7	14.1	0	4.7	4.7		106	-		85		0628915751802	cup:170
 Irrésistibles Petites palourdes entières	55	9.1	3.6	0	0	0	0	382	-				0059749872973
 Jus de pomme pétillant	46	0	12.6	0	12.6	0	0	0	-				0775462750014
 La Petite Bretonne Galette à la mélasse	420	6	70	14	36		5	420	-				0055598001601
-La Petite Bretonne Strawberry & Cheese Danish	394	7	54.9	15.5	15.5	1.4	6.3	85	-		71		0055598622103
+La Petite Bretonne Strawberry & Cheese Danish	394	7	54.9	15.5	15.5	1.4	6.3	85	-		71		0055598622103	danish:142
 Ocean Spray Boisson pétillante Canneberge et mangue	21	0	5.9	0	5.3		0		-				0031200018922
 Parent's Choice Bouchées au yourgourt mélange de petits fruits	429	14.3	71.4	7.1	57.1		0	214	-				0683744898210
 Petits pains mollets	90	3	17	1.5	2		0.3	170	-				0628915611595
@@ -440,10 +440,10 @@ Two Bite 3 Petits Gâteaux Vanille	423	1.4	56.3	21.1	42.3		6.3	296	-				07709817
 Jus de pomme et canneberge pétillant	46	0	10.3	0	9.7		0						0775462750069
 Aylmer Accents Cracked Black Pepper & Roasted Garlic Petite Cut Stewed	28	0.8	5.6	0	3.2	1.6	0	120	-		125	1	0058807717072
 Aylmer Spicy Red Pepper, Petite Cut Stewed Tomatoes	28	0.8	5.6	0.3	3.2	0.8		192	-		125	1	0058807717058
-Maison Fayard Petit Salé Aux Lentilles	131	10	9.3	6	0	1.9	2.4	379	-		420		0848378003779
-St Donat Pets De Soeur A La Cannelle	489	6.7	57.8	26.7	22.2	2.2	11.1	300	-		45		0058569170870
-Swiss Delice Petits Suisses Dark Chocolate 72%	590	7.7	43.6	43.6	28.2	10.3	25.6	10	-		39		2640500943476
-La Petite Bretonne Mini Galettes Cookies Molasses	432	6.8	72.7	13.6	36.4	2.3	4.5	341	-		44		0055598565301
+Maison Fayard Petit Salé Aux Lentilles	131	10	9.3	6	0	1.9	2.4	379	-		420		0848378003779	can:420
+St Donat Pets De Soeur A La Cannelle	489	6.7	57.8	26.7	22.2	2.2	11.1	300	-		45		0058569170870	pastry:45
+Swiss Delice Petits Suisses Dark Chocolate 72%	590	7.7	43.6	43.6	28.2	10.3	25.6	10	-		39		2640500943476	piece:5.6
+La Petite Bretonne Mini Galettes Cookies Molasses	432	6.8	72.7	13.6	36.4	2.3	4.5	341	-		44		0055598565301	cookie:22
 Limonade pétillante à la framboise	46	0	11.4	0	10.9		0	0	-				0775462750083
 7 7 Boisson Pétillante	39	0	8.5	0	8.5	0	0		-				0667141000704
 Boisson à l'eau pétillante aromatisée naturellement	0	0	0	0	0		0		-				0067000111280
@@ -465,52 +465,52 @@ Petits pois	82	4.7	14.1	0	5.9		0	112	-				5201262224011
 Pogo petit dejeuner	279	10.3	23.5	16.2	5.9		4.4	706	-				0069192000502
 Soda pétillant	45	0	11.3	0	11.3		0		-				0060383126742
 Yogourt Végane Petits Fruits	97	1.1	15.4	3.4	6.9	2.3	2		-				0773798012752
-Sprague petite SOUP CHICKEN & RICE	56	2.1	8.1	2.1	2.5	1.1	0.9	215	-		284	1	0061148170819
+Sprague petite SOUP CHICKEN & RICE	56	2.1	8.1	2.1	2.5	1.1	0.9	215	-		284	1	0061148170819	can:284
 Belvoir Fruit Farms Boisson Petillante Ginger Beer	17	0	4.4	0	4.4	0	0	0	3		250	1	5022019090112
-Peter's Yard Oregano & Olive Oil Sourdough Crackers	428	12	64	12	3.1	7.2	1.8	629	3		3		5060198821219
-Peter's Yard Seeded Sourdough Flatbreads	422	13.3	60	12.2	4.4	8.9	1.1	878	3		9		5060198820717
+Peter's Yard Oregano & Olive Oil Sourdough Crackers	428	12	64	12	3.1	7.2	1.8	629	3		3		5060198821219	cracker:3
+Peter's Yard Seeded Sourdough Flatbreads	422	13.3	60	12.2	4.4	8.9	1.1	878	3		9		5060198820717	flatbread:9
 Yoplait Petits Filous Fromage Frais 18X47G	88	5.3	10.4	2.4	9.9		1.6	48	4				3329770051621
-Petit Suisse Montebourg with fruits Apricot	100	6.7	13.3	1.7	11.7	0	1.7	33	4	160c 331	60		0839066001566
+Petit Suisse Montebourg with fruits Apricot	100	6.7	13.3	1.7	11.7	0	1.7	33	4	160c 331	60		0839066001566	cup:60
 Sainsbury's White Petits Pains	285	8.5	58.8	1.1	3.8	2.9	0.2	436	3	300	50		01344905
 Bonne Maman Petit Muffins	465	5.2	52	26	33	1	2.5	232	4	330 500	14		3178530403459
 Lidl Pet Christmas Costume Packaging	283	5.8	44.5	8.7	16.3	1.5	3.1	291	4	160a 202 282 300 322 401 471 472e 481	100		20712518
 Belvoir Fruit Farms Boisson petillante Belvoir Fleur de Surea	32	0	7.9	0	7.8		0	0	3	330		1	5022019010110
 Petit Mango Nectar	58	0	14.2	0	10.8	0	0	12	4	330 466	200		0024474002605
-Trader Joe's Petite Peas	75	5	13.8	0	5	5	0	75			80		00122689
+Trader Joe's Petite Peas	75	5	13.8	0	5	5	0	75			80		00122689	cup:120
 Mt. Olive Kosher Petite Dills	0	0	0	0				1107	4	102 211 224 433	28		0009300002189
 Bolthouse farms, premium sweet carrot petites	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0071464180959
-Del Monte Petite Cut Diced Tomatoes	24	0.8	4.8	0	2.4	0.8	0.1	103	3	330	126		0024000011071
+Del Monte Petite Cut Diced Tomatoes	24	0.8	4.8	0	2.4	0.8	0.1	103	3	330	126		0024000011071	cup:252
 Food Club Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0036800068988
 Kroger Diced Petite Peeled Tomatoes In Tomato Juice	21	0.7	3.4	0	2	0.7		0	3	330	121		0011110810182
 Freshona Petit oignon	31	0.8	5.3	0.5	3.4	2	0.1	160	4	220 330			40891705
 Great Value Italian-Style Petite Diced Tomatoes with basil, garlic & oregano	20	0.8	4.1	0	2.4	0.8		203	3	330	123		0078742092188
 Hyvee Petite cut diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0075450017557
-Le petit français Mini Baguettes	250	8.3	51.7	0.8	3.3	1.7	0	567	4		60		0719166025009
-Milwaukee's Petite Dill Pickles	18	0	3.6	0				929	4	102 224 433	28		0054100172600
+Le petit français Mini Baguettes	250	8.3	51.7	0.8	3.3	1.7	0	567	4		60		0719166025009	piece:60
+Milwaukee's Petite Dill Pickles	18	0	3.6	0				929	4	102 224 433	28		0054100172600	pickle:9.3
 Peter Rabbit Organics Organic Peter Rabbit Apple, Carrot & Squash Fruit & Vegetable Puree	56	0.8	12	0.4	5.6	1.6	0	12	1		125		0815367010001
 Petit Néctar de naranja	55	0	14	0	14				-			1	0024474382936
 Pumpkin Tree Organic Peter Rabbit Apple, Pea & Spinach Fruit & Vegetable Puree	64	1.6	13.6	0	7.2	1.6	0	8	1		125		0815367010025
 Pumpkin Tree Organic Peter Rabbit Banana, Mango, Broccoli & Kale Fruit & Vegetable	72	1.6	14.4	0.4	11.2	1.6	0	16000	1		125		0815367010285
 Pumpkin Tree Organic Peter Rabbit Pear, Carrot & Beet Fruit & Vegetable Puree	64	1.6	13.6	0	7.2	2.4	0	8	1		125		0815367010308
 San Biszkopty Petitki	382	10.4	72.9	6.9	38.2	3.5	1.7	191	-		100		7622201692278
-Contadina Petite Diced	20	0.8	4.8	0	3.2	1.6	0	198	3	330	126		0024000048336
-Private Selection Petite Gold Potatoes	47	1.2	10.6	0	0.6	1.2			1		170		0011110795427
-Publix Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	151	3	330	121		0041415085411
-Happy Harvest Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0.1	149	3	330	121		4061459077506
+Contadina Petite Diced	20	0.8	4.8	0	3.2	1.6	0	198	3	330	126		0024000048336	cup:252
+Private Selection Petite Gold Potatoes	47	1.2	10.6	0	0.6	1.2			1		170		0011110795427	bag:680
+Publix Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	151	3	330	121		0041415085411	cup:242
+Happy Harvest Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0.1	149	3	330	121		4061459077506	cup:242
 Petits Pains Brioche Hamburger Buns	358	11.6	42.1	15.8	5.3	2.1	8.4	556	3		95		0858016005218
-Member's Mark Petite White Hoagie Rolls	267	10	55	1.7	3.3	1.7	0	583	4	415 472e 517 541	60		0222169206981
+Member's Mark Petite White Hoagie Rolls	267	10	55	1.7	3.3	1.7	0	583	4	415 472e 517 541	60		0222169206981	roll:60
 Petite Pretzels	393	10.7	82.1	1.8	3.6	7.1	0	125	3				0049705105993
-Three Little Pigs Trois petits cochons petits toasts	438	12.5	75	6.2	18.8	3.8	0	1381	4		16		0045885800062
+Three Little Pigs Trois petits cochons petits toasts	438	12.5	75	6.2	18.8	3.8	0	1381	4		16		0045885800062	toast:2.3
 Loop mission Thé glacé pétillant	8	0	2	0	1	0	0	4	4	960	355		0056719900933
 Verstegen Peterselie	43	3.7	3.5	0.6	0.9	4.3	0.1	54					8712200094674
-Kroger Whole Sweet Petites	89	0	21.4	0	21.4			750	-		28		0011110145024
+Kroger Whole Sweet Petites	89	0	21.4	0	21.4			750	-		28		0011110145024	pickle:7
 Waitrose & Partners 6 Bake At Home Petit Pains	250	7.4	54	1.2	3.8	2.8	0.2	400	-				29553853
 Danone Gervais petit suisse	137	9.2	3.7	9.5	3.7		6.7		-		60		0035061451652
 Le Phare Du Cap Bon Petites sardines de Méditerranée à la harissa	184	18	1	12		1	2.5		-		100		00018784
-Petit Bonheur Party Cupcakes	474	4.4	53	27	36	0.6	16	94	-		60		7623186359064
+Petit Bonheur Party Cupcakes	474	4.4	53	27	36	0.6	16	94	-		60		7623186359064	cupcake:60
 Sainsbury’s Ham Hock, Petit Pois & Mint Quiche Summer Edition	263	7.5	22.6	15.5	2.9	1.5	8.2		-		100		5063334001155
 Organic petit biscuit au chocolat	520	8	60	24	36	4	14	160	-				0817252013913
-Lu Le Petit Biscotte	487	5.1	72	19.9	40.7	1.3	9.7	322	4	150a	24		7622201499617
+Lu Le Petit Biscotte	487	5.1	72	19.9	40.7	1.3	9.7	322	4	150a	24		7622201499617	biscuit:11.8
 Peter's Yard Sourdough Crispbread Selection	367	13	69	2.8	4	8.1	1.2	640	3				5060198820892
 Ile De France Petit Camembert	292	20	0.4	24	0.4		16.8	560	-				3161712996108
 Chêne d'Argent Petit Brie de France	342	17	1	30	0.5	0	21	520	3		30		4056489203469
@@ -521,7 +521,7 @@ Fentimans Petit Pain Pack	42	0.7	9.2	0.1	9.2	0.5	0.1	4			250	1	4056489238102
 Peters Craft Bakery Ginger Parkins	454	4.8	72.3	15.9	35		5.7	67	4	450 501	100		5060202390809
 Lu Le Petit Chocolat Noir	502	5.6	62	25	36	4.5	15	224	3		25		7622202370472
 Peter's Yard Charcoal & Rye Sourdough Crispbread	391	0.5	77.1	5.5	6.5		3	792	3				5060198820922
-Peter’s Yard Original Sourdough Crackers	367	13	69	2.8	4	8.1	1.2	630	-		40		5060198821325
+Peter’s Yard Original Sourdough Crackers	367	13	69	2.8	4	8.1	1.2	630	-		40		5060198821325	cracker:40
 Favorina All butter shortbread petticoat tails	516	6.1	61.2	27	17.4	2	15.8	252	-				4056489518600
 Yoplait Petits Filous Apple and Raspbery drink	44	2.9	4.8	1.4	4.3		0.9	44	-				3329770079502
 Petits pois très fins et jeunes carottes	47	2.2	7.2	0.2	2.8	4	0.1	200	-				5410153144516
@@ -532,7 +532,7 @@ Iceland Part Baked Petit Pans 6pk	264	9.2	54	0.9	1	1.6	0.1	480	3	300			501048294
 Ferme de l'Abbaye Petits pois extra fins	80	5.4	10	0.8	1.7	5.7	0.1	200	3				3017800015100
 Mondelez Lu Le Petit Citron	447	4.9	53	25	26	0.8	5.9	232	4	422 450 471 500			7622201500061
 O Organics Organic Petite Diced Tomatoes	21	0	4.2	0	2.5	0.8	0	186	3	330	120		0079893601854
-Simply Perfect Petite Sweet Potatoes	85	1.5	20	0	3.9	3.1	0	54	1		130		0868823000108
+Simply Perfect Petite Sweet Potatoes	85	1.5	20	0	3.9	3.1	0	54	1		130		0868823000108	petite potato:130
 Algida Petite Bar Chocoberry	308	2.6	31	16.7	28.6	3.1	13.8	48	4	160a 163 322 330 407 410 412 417 442 466 471	42		8721274616729
 Bolthouse Fresh Baby petite carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0198306025268
 Little Sheep Petit Mouton Sauce Pour Hot Pot 130G	320	20	32	14	8	4	0	10480	4	621 635	25		6935953361738
@@ -542,24 +542,24 @@ Peter's Yard Pink peppercorn sourdough crackers	369	11	77	3.5	7.6		1.4	640	3				
 Petrella Peppasweet Vegan	246	1.6	7.8	22.6	4.5		22.3	292	4	202 330 412 500	20		4020300961197
 Side Delights Gourmet Petite Potatoes	74	2	17.6	0	0.7	1.4	0	0			148		0813652010798
 Signature Select Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8		12	1	330	121		0021130320554
-Signature Select Petite Diced Tomatoes with Garlic & Olive Oil	21	0.8	4.1	0.8	2.5	0.8	0	248	3	330	121		0021130338108
-Trader Joe's Rosemary Petit Batard	233	7	46.5	0	0	2.3	0	488	3		43		00833325
-365 petite Green Peas	82	4.7	14.1	0	4.7	4.6	0	0			87		0099482404949
+Signature Select Petite Diced Tomatoes with Garlic & Olive Oil	21	0.8	4.1	0.8	2.5	0.8	0	248	3	330	121		0021130338108	cup:242
+Trader Joe's Rosemary Petit Batard	233	7	46.5	0	0	2.3	0	488	3		43		00833325	loaf:300.7
+365 petite Green Peas	82	4.7	14.1	0	4.7	4.6	0	0			87		0099482404949	cup:130.5
 Alnavit Petits pains de sils	212	3.9	43	1.9	1.2		0.8	720	4	415 524			4260012974539
-C&w California & washington ultimate petite mixed	71	3.5	12.9	0.6	4.7	3.5	0	18	3		85		0070332001297
+C&w California & washington ultimate petite mixed	71	3.5	12.9	0.6	4.7	3.5	0	18	3		85		0070332001297	cup:113.3
 Entenmann's Madeleines petite butter cakes	426	6.4	44.7	25.5	27.7	0	14.9	138	4		52		0072030018638
-Food Club Petite Diced Tomatoes With Green Chilies	21	0.8	4.1	0	2.5	0.8	0	231	3	330	121		0036800120464
+Food Club Petite Diced Tomatoes With Green Chilies	21	0.8	4.1	0	2.5	0.8	0	231	3	330	121		0036800120464	cup:242
 H-E-B Sweet Petite Carrots	35	1	8	0	5	2	0	1	-		85		0041220939459
 Hunt's Petite Diced	25	0.8	5	0	2.5	1.7	0	12	1	330	121		0027000001011
 Mt. Olive Simply Pickles Kosher Petite Dills	27	0.9	3.9	0.2	1.1	1.6	0.1	528	4	433	28		0009300005234
-Organics Organic Peter Rabbit Apple & Grape Fruit Puree	31	0	7.1	0	4.4	1.8	0	0	1		113		0815367010087
-Pete & Gerry's Pure Egg Whites	52	10.9	0	0	0	0	0	166	1		46		0815652000014
+Organics Organic Peter Rabbit Apple & Grape Fruit Puree	31	0	7.1	0	4.4	1.8	0	0	1		113		0815367010087	pouch:113
+Pete & Gerry's Pure Egg Whites	52	10.9	0	0	0	0	0	166	1		46		0815652000014	tbsp:15.3
 Pumpkin Tree Organic Peter Rabbit Banana, Raspberry & Blueberry Fruit Puree	88	1.8	20.4	0	14.2	1.8	0	0	1		113		0815367010261
-The Kroger Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0011110119759
+The Kroger Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0011110119759	cup:242
 Trader Joe's Petite Pumpkin Spice Cookies	464	3.6	64.3	21.4	46.4	0	16.1	179	4	160c 322 500 503 903	28		00573672
 Les Petites Fermieres Muenster Cheese	381	23.8	4.8	33.3	0	0	21.4	643	3		21		0651219303064
 Pillsbury Petritz pie crusts	444	5.6	50	22.2	5.6	0	11.1	395	4	102 110 223 500	18		0018000851348
-Petit Pot Vanilla Bean	183	3.5	14.8	12.2	13	0.6	12.2	104	4	440	115		0860000323277
+Petit Pot Vanilla Bean	183	3.5	14.8	12.2	13	0.6	12.2	104	4	440	115		0860000323277	jar:115
 Crispak Fresh Peeled & Cut Carrot Petites	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0033383088037
 Del Monte Petite Cut Diced Tomatoes With Zesty Jalapenos	18	0.6	3.8	0	1.9	0.6	0	0	4	330	126		0024000034728
 Food Club Petite Diced Tomatoes With Sweet Onion	37	0.8	8.3	0	5	0.8	0	405	4	330	121		0036800133662
@@ -570,54 +570,54 @@ Birds Eye Butter Petite Peas & Carrots	66	2.8	10.4	1.9	4.7	3.8	0.9	302	4	410 415
 Jutrzenka Petit Beurre	438	6.6	76	11	24		4.9	328	-				5900352000602
 Market Basket Petite Pretzels	393	10.7	82.1	1.8	3.6	7.1	0	1714	3				0049705802106
 Nancy's Petite Quiche Florentine	253	8.9	21.5	15.2	3.8	1.3	7.6	278	4	322 905 905a	79		0077298044306
-Peter Luger Enterprises Steak sauce by gourmet-food	200	0	46.7	0	26.7	1.7	0	667	4	150c	15	1	0740169018873
+Peter Luger Enterprises Steak sauce by gourmet-food	200	0	46.7	0	26.7	1.7	0	667	4	150c	15	1	0740169018873	tbsp:15
 Petit Pot Oatmilk Chocolate	148	1.7	16.5	8.7	12.2	0.9	6.1	61	4	406	115		0860003466414
 Tesco Petits Pois & Baby Carrots In Water	45	2.7	6.1	0.5	0	0	0	0					5051790308772
 Amazon Grocery Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	-				0842379163173
-Birds Eye Petite Peas	80	4.6	13.8	0	4.6	4.6	0	230	1		87		0070332001587
+Birds Eye Petite Peas	80	4.6	13.8	0	4.6	4.6	0	230	1		87		0070332001587	cup:130.4
 Clover Valley Petite diced tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0072940990604
-Dei Fratelli Petite Diced Tomatoes Onion, Celery & Peppers	28	0.8	6.5	0	4.9	0.8	0	171	3	330	123		0070900502065
-Great Value Organic petite diced tomatoes	21	0	4.2	0	2.5	0.8	0	183	3	330	120		0078742128528
+Dei Fratelli Petite Diced Tomatoes Onion, Celery & Peppers	28	0.8	6.5	0	4.9	0.8	0	171	3	330	123		0070900502065	cup:246
+Great Value Organic petite diced tomatoes	21	0	4.2	0	2.5	0.8	0	183	3	330	120		0078742128528	cup:240
 Lauretana Eau pétillante	0	0	0	0	0		0	400	1				8004192201001
-Le Petit Français Authentic French Baguettes	255	8.5	53.2	1.1	4.3			553	4		47		0719166300441
+Le Petit Français Authentic French Baguettes	255	8.5	53.2	1.1	4.3			553	4		47		0719166300441	pieces:142.4
 Marin French Cheese Petite Breakfast Fresh Brie	393	21.2	3.5	31.7	0	0	21.2	529	3		28		0074310100408
 Mt. Olive PicklePak Kosher Dill Petites	10	0	2	0				1100	4	102 202 211 433	51		0009300100120
-Pillsbury Pet ritz pie crusts	429	4.8	47.6	23.8	4.8	0	9.5	405	4	102 110 223 500	21		0018000851386
+Pillsbury Pet ritz pie crusts	429	4.8	47.6	23.8	4.8	0	9.5	405	4	102 110 223 500	21		0018000851386	crust:168
 Pre Petite Sirloin Steaks	121	20.7	0	4.3	0	0	2.1	46			140		0860000803373
 Pumpkin Tree Organic Peter Rabbit Apple, Carrot & Pumpkin Fruit & Vegetable Puree	56	0.8	12	0	8	1.6	0	16	1		125		0815367010193
-Pumpkin Tree Organic Peter Rabbit Banana, Mango & Orange Fruit Puree	88	1.8	19.5	0	13.3	0.9	0	0	1		113		0815367010124
+Pumpkin Tree Organic Peter Rabbit Banana, Mango & Orange Fruit Puree	88	1.8	19.5	0	13.3	0.9	0	0	1		113		0815367010124	package:113
 Signature select Whole petite green beans	36	2.4	7.1	0	2.4	2.4			1		168		0021130090051
-Sw Petite-cut tomatoes	36	0.8	7.9	0	6.3	0.8	0	349	4	330	125		0011194323844
+Sw Petite-cut tomatoes	36	0.8	7.9	0	6.3	0.8	0	349	4	330	125		0011194323844	cup:250
 Vincinni Petit beurre	385	9.2	66	8.9	20.3	2	4		-				5310115000549
 Carrefour Petits pains grillés	407	9.5	73	7.8	8.6	3.5	0.7		-		100		0274290007418
-Great Value Petite Diced Tomatoes With Garlic & Olive Oil	30	0.9	5.2	0	1.7	0.9	0	328	3	330	116		0078742064925
-Marks & Spencers Bake At Home Petit Pain	266	9	52.6	1.6	3.3	2.8	0.3	392	3		50		29439980
+Great Value Petite Diced Tomatoes With Garlic & Olive Oil	30	0.9	5.2	0	1.7	0.9	0	328	3	330	116		0078742064925	cup:232
+Marks & Spencers Bake At Home Petit Pain	266	9	52.6	1.6	3.3	2.8	0.3	392	3		50		29439980	petit pain:50
 Milwaukee's Wisconsin'S, Petite Kosher Dill Pickles	18	0	3.6	0	3.6		0	943	4	102 224 433	28		0054100172709
 P'tit Québec Framage marbré - Petit Québec	333	23.3	0	26.7	0	0	16.7	800	4		30		06887726
-Petit Pot Organic (french rice pudding)	133	4.4	21.2	3.5	12.4	0	1.8	88	3		115		0865302000123
-365 Everyday Value Petite diced tomatoes with jalapeno & cilantro, jalapeno & cilantro	17	0.8	3.4	0	1.7	1.7	0	325	3	330	117		0099482442194
-Bonne Maman Le petit Cake framboise	444	6	50	25	26.9	2		1	-		25		3178530430066
-Cento Petite Diced Tomatoes	25	0.8	5.8	0	3.3	1.7		182	3	330	121		0070796300059
-Dean Pet, 2% reduced fat milk	54	3.3	5	2.1	5	0	1.2	54	1		240	1	0087932600515
+Petit Pot Organic (french rice pudding)	133	4.4	21.2	3.5	12.4	0	1.8	88	3		115		0865302000123	jar:115
+365 Everyday Value Petite diced tomatoes with jalapeno & cilantro, jalapeno & cilantro	17	0.8	3.4	0	1.7	1.7	0	325	3	330	117		0099482442194	cup:234
+Bonne Maman Le petit Cake framboise	444	6	50	25	26.9	2		1	-		25		3178530430066	cake:25
+Cento Petite Diced Tomatoes	25	0.8	5.8	0	3.3	1.7		182	3	330	121		0070796300059	cup:242
+Dean Pet, 2% reduced fat milk	54	3.3	5	2.1	5	0	1.2	54	1		240	1	0087932600515	cup:240
 Fromager D'Affinois Petit D'Affinois, Creamy Soft Ripened Cheese	321	14.3	0	32.1	0	0	21.4	607	3		28		0746395098085
-Hanover, weis, petite broccoli florets	29	2.4	3.5	0	1.2	2.4	0	12	1		85		0041497032877
-Harris-Teeter Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	165	3	330	121		0072036410726
+Hanover, weis, petite broccoli florets	29	2.4	3.5	0	1.2	2.4	0	12	1		85		0041497032877	cup:85
+Harris-Teeter Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	165	3	330	121		0072036410726	cup:242
 Les Petites Fermieres Cheddar Cheese	381	23.8	4.8	33.3	0	0	16.7	643	3		21		0651219303026
-Lu, le petit beurre biscuits	424	9.1	72.7	12.1	24.2	3	6.1	697	4	330 500 503	33		0694990008100
+Lu, le petit beurre biscuits	424	9.1	72.7	12.1	24.2	3	6.1	697	4	330 500 503	33		0694990008100	cookie:8.2
 Marin French Cheese Petite camembert	357	17.9	3.6	32.1			17.9	571	3		28		0074310300600
-Petitpot Dark chocolate french pudding	220	5	19	14	17	1	7	105	3		100		0867518000027
+Petitpot Dark chocolate french pudding	220	5	19	14	17	1	7	105	3		100		0867518000027	jar:100
 Petits Pains Brioche Hot Dog Buns	353	11.8	41.2	16.2	5.9	1.5	8.8	553	3		68		0858016005225
-Private Selection Petite Red Potatoes with Smoked Gouda, Onion & Thyme	88	1.8	20.4	0	0.9			53	4	160b 270 412	113		0011110080264
+Private Selection Petite Red Potatoes with Smoked Gouda, Onion & Thyme	88	1.8	20.4	0	0.9			53	4	160b 270 412	113		0011110080264	cup:226
 Red Gold Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	151	3	330	121		0072940113188
 Scott pete, braunschweiger liver sausage	321	14.3	5.4	25	1.8	0	8.9	1036	4	250 262 316 325	56		0070055019357
-Uncle Peters Pastie	212	4.4	20.6	12.3	0.6	1.2	5.3	259	3		340		0654367206010
-Winco Foods Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0070552602175
-Carrot Patch Pete	536	3.6	64.3	28.6	60.7	0	25	71	4	102 110 127 129 132 133 322	28		0041269460037
+Uncle Peters Pastie	212	4.4	20.6	12.3	0.6	1.2	5.3	259	3		340		0654367206010	lbs:453.3
+Winco Foods Petite Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0070552602175	cup:242
+Carrot Patch Pete	536	3.6	64.3	28.6	60.7	0	25	71	4	102 110 127 129 132 133 322	28		0041269460037	piece:84.1
 Hunt's Petite Diced, Garlic & Olive Oil	25	0.7	5	0	3.3	1.7		116		330	121		0027000002551
 Wegmans Petite Diced Tomatoes	21	0	4.2	0	2.5	0.8	0	183	-				0077890411834
 Au pain doré Petit pi. Rustique	262	9.2	55.4	1.5	0	3.1		615	-		65		2077882005490
 Bayern Bayerische Gelbwurst Petersilie	251	12	1.6	22	0.5	0.6	9		-		100		4335619162006
-Bettergoods Red Petite Potatoes with Olive Oil, Italian Herbs and Parmesan	110	3	20	3	2	2	0	370	4	270 552	100		0194346210923
+Bettergoods Red Petite Potatoes with Olive Oil, Italian Herbs and Parmesan	110	3	20	3	2	2	0	370	4	270 552	100		0194346210923	potatoe:33.3
 Duo de petit beurre fourrage au chocolat au lait	486	5.2	67	22	38		12	216	-		21		2006050056705
 Horlicks chocolate Delight flavour 500g pet	370	10	78	2	14			145	-		100		8901030825668
 M&S Food 6 Petits Pains	245	7.3	50.4	1	2.7	2.4	0.2	405	-		50		29484942
@@ -626,29 +626,29 @@ Pet 2% Reduced Fat Milk	54	3.3	5	2.1	5	0	1.2	54	-		240	1	0087932004283
 Peter rabit	62	0.9	15	0	10.6	0.9	0		1				0815367010780
 Petey's Bing Black Energizing Juice Beverage	8	0	2	0	1.4			1	4	200 330	355	1	0890817001006
 Petey's Bing Raz Energizing Juice Beverage	3	0	2.8	0	2.5		0	0	4	202 296 330 955			0890817001051
-Petit Pot - Pistachio	183	3.5	14.8	11.3	13	0.6	7	91	4	440	115		0850025807234
-Petit Pot Creme Brulee Vainilla	210	3	18	13	16		7	90	-		100		0850025807197
+Petit Pot - Pistachio	183	3.5	14.8	11.3	13	0.6	7	91	4	440	115		0850025807234	jar:115
+Petit Pot Creme Brulee Vainilla	210	3	18	13	16		7	90	-		100		0850025807197	pot:100
 Ready Seafood Coldwater Pink Shrimp Petite	71	14.1	0	1.2	0	0	0	435	-				0027241436856
 Red Gold Petite Diced Tomatoes Green Chilies	21	0.8	4.1	0	2.5	0.8	0	231		330	121		0072940112150
 Roland Smoked Petite Oysters In Corn Oil	277	16.9	20	13.8		1.5	3.1	431	-		65		0041224245600
-Sodastream Classics Dr. Pete	375	0	91.7	0	83.3		0	83	4	150c 211 338 955	12	1	0811572023898
+Sodastream Classics Dr. Pete	375	0	91.7	0	83.3		0	83	4	150c 211 338 955	12	1	0811572023898	tsp:5
 Sprouts Farmers Market Petite Diced Roma Tomatoes	25	1	5	0	3		0		-				0646670314582
 Sprouts Farmers Market Petite Diced Tomatoes In Juice	21	0.8	4.1	0	2.5	0.8	0	149	-				0874875007828
 Winco Foods Petite Peas	80	4.6	13.8	0	4.6	4.6	0	144	-				0070552301153
-Muir glen, organic petite diced tomatoes	23	0.8	4.6	0	3.1	0.8	0	154	3		130		0725342429431
+Muir glen, organic petite diced tomatoes	23	0.8	4.6	0	3.1	0.8	0	154	3		130		0725342429431	cup:260
 Nasze domowe Rose pettals with sugar	271	0.6	67	0	65	0.6	0	0	-				5902036002032
-Petite brussels sprouts	41	3.5	8.2	0	0	3.5	0	12	1		85		0021130090150
-Petite diced tomatoes	21	0	4.2	0	2.5	0.8	0	12	1	330	120		0078742165912
-Italian-style petite diced tomatoes	20	0.8	4	0	2.4	0.8	0	198	3	330	126		0078742245898
-Pete & Gerry's Organic Jumbo Eggs	143	12.7	0	9.5	0	0	3.2	143	-		63		0815652002544
+Petite brussels sprouts	41	3.5	8.2	0	0	3.5	0	12	1		85		0021130090150	cup:85
+Petite diced tomatoes	21	0	4.2	0	2.5	0.8	0	12	1	330	120		0078742165912	cup:240
+Italian-style petite diced tomatoes	20	0.8	4	0	2.4	0.8	0	198	3	330	126		0078742245898	cup:252
+Pete & Gerry's Organic Jumbo Eggs	143	12.7	0	9.5	0	0	3.2	143	-		63		0815652002544	egg:63
 Petit Pot Dark Chocolate Creamy French Dessert	180	4	17	11	14	1	6	90	4	440	100		0850025807289
-Petit biscuit	420	9.2	72	9.5	22.2	2.6	4.8	700	4	322 500 503	25		0783963008077
-Petite diced tomatoes in tomato juice	21	0.8	3.3	0	2.5	0.8	0	149	3	330	121		0041512127458
-Petite peas	75	5.4	14	0	5.4	4.3	0	11	1		93		0688267006807
-Piknik petit biscuit	434	8.6	77.1	8.6	20	0	5.7	240	4	450 500	35		3858881091955
+Petit biscuit	420	9.2	72	9.5	22.2	2.6	4.8	700	4	322 500 503	25		0783963008077	piece:6.2
+Petite diced tomatoes in tomato juice	21	0.8	3.3	0	2.5	0.8	0	149	3	330	121		0041512127458	cup:242
+Petite peas	75	5.4	14	0	5.4	4.3	0	11	1		93		0688267006807	cup:139.5
+Piknik petit biscuit	434	8.6	77.1	8.6	20	0	5.7	240	4	450 500	35		3858881091955	pc:8.8
 St Michel Petite madeleine	441	5.8	55	22	23	1.1	2.3		-		100		08365491
 Tesco Petit Pois And Ham Hock Soup	52	5	4.9	0.6	2.7	3.3	0.2	98	-		300		5063250533464
-Betty Crocker Exclusives Petite Sponge Cake Mix	393	3.3	68.9	11.5	41	1.6	9.8	426	-		61		0016000225350
+Betty Crocker Exclusives Petite Sponge Cake Mix	393	3.3	68.9	11.5	41	1.6	9.8	426	-		61		0016000225350	package mix:244
 Birds Eye Petite Sweet Peas	80	5.7	14.9	0	5.7	4.6	0	0	-		87		0014500010889
 Bolthouse Farms Organics Premium sweet petites	41	1.2	9.4	1.1	5.9	2.4		76	-		85		0071464022983
 Bonjour Campagne Petits pois	82	5.1	11	0.8	3.6		0.2	256	-				3700225130762
@@ -659,46 +659,46 @@ Ibis Petto di Pollo arrosto light	108	18	4.5	2	0.1		0.7	600	-				8002980003073
 La petite bretonne Madeleines banne chocolat	333	8.3	45.8	14.6	25		6.2	292	-		24		0055598001151
 Lenti Fette di Petto di Pollo Arrosto	104	21	1.5	1.8	0.5		0.6		-				8003339006615
 Migros Erbsen Petits Pois Piselli	90	6	18	0.7	1.8	6	0.1	300	-				7613312523254
-Natural Nectar Petit Biscuit au Chocolat	480	8	64	24	40		14	200	-		25		0817252017980
+Natural Nectar Petit Biscuit au Chocolat	480	8	64	24	40		14	200	-		25		0817252017980	cookie:12.5
 Petes pure Artesian water	3	0	0	0	0	0	0	0	1				00400121
-Petey's Bing Blu	8	0	2	0	1.4		0	3	-		355	1	0890817001396
+Petey's Bing Blu	8	0	2	0	1.4		0	3	-		355	1	0890817001396	can:355
 Petit Juice	48	0	12.4	0	7		0		-				0024474381045
 Petit Pineapple nectar	50	0	12.4	0	7		0	12	-				0024474313053
 Petit Pot Chocolate French Pudding	180	5	17	10	14	1	6	90	-		99		0850025807586
-Petit melo Belgian Chocolate Covered Marshmallows	433	3.3	63.3	16.7	60		11.7	50	-		30		0094419330599
+Petit melo Belgian Chocolate Covered Marshmallows	433	3.3	63.3	16.7	60		11.7	50	-		30		0094419330599	piece:10
 Petito	536	8	58	30	45	1		0	-		100		8690526047881
 Petterssons Habaneropirr ölkorv	287	13.4	2.7	25.1	0.4		10.4		-		100		7350004398225
 Pickerfresh Kosher Petite Dills	23	1.7	3.3	0	0	3.3	0	867	-				0888559001064
 Sapor di Cascina Arrosto di petto di tacchino	94	18	1	2	0.6		0.6		-				8024370118341
-Signature Select Whole Petite Green Peas	82	4.7	14.1	0	4.7	4.7	0	0	-		85		0021130340675
+Signature Select Whole Petite Green Peas	82	4.7	14.1	0	4.7	4.7	0	0	-		85		0021130340675	cup:170
 Sweet onion petals	464	3.6	53.6	28.6	3.6	3.6	1.8	1071	4	150c 270 330			0720495920002
 True Goodness by Meijer Organic petite tomatoes	21	0	4.2	0	2.5	1.2	0	183	-				0719283894472
 LECLERC (2x=37g=150cal) TRADITION 1905 (Berry-Petits fruits)	405	2.7	67.6	13.5	37.8	2.7	5.4	257	-		37		0064042006833
 La Petite Bohec Galletas de Avena con Chispas sabor a chocolate y quinoa - La Petite	414	6	60.5	16.6		4	7.6		-		100		0055598002929
-Les pères trapistes La petite poule	500	4.5	59.1	31.8	45.5	4.5	20.5	9	-		22		0067456704166
+Les pères trapistes La petite poule	500	4.5	59.1	31.8	45.5	4.5	20.5	9	-		22		0067456704166	unite:22
 Marie Petites gambas & tagliatelles pesto	367	19	42	13	4.8	3.1	2.5		-		280		00770503
 Peters Yard Smoked Chilli Sourdough Flatbreads	403	12	72	9.5	4.8	8.1	0.7		-		32		05253180
 Tagliatelles Petit Epautre	375	14	67	4	3.3	7	0.9		-		100		0391900000000
 Bologne - Le Petit Charcutier	255	12.7	3.6	20	0	0	6.4	855	-		55		0059749997393
 Bijou Petits beurre chocolat	510	6.3	66	24	39	2.4	15		-		100		10427710
 Daucy Petits pois	80	5.4	10	0.8	1.7	5.7	0.1		-		85		0014260503416
-Mt. Olive Sweet Heat Petites Gherkins	143	0	32.1	0	32.1			607	-		28		0009300003032
+Mt. Olive Sweet Heat Petites Gherkins	143	0	32.1	0	32.1			607	-		28		0009300003032	pickle:9.3
 P'tit Deli Le petit lapin	403	5.2	54	18	32	2	4.2		-		28		06121396
-Pete And Gerry’s Organic Eggs	250	21.4	0	17.9					-		28		0815652002216
+Pete And Gerry’s Organic Eggs	250	21.4	0	17.9					-		28		0815652002216	egg:28
 Petit Beurre LU	440	8	72	12	23.2	3.2	7.6		-		25		11776026
-Petit Pot Mango Tapioca Pudding	148	2.6	20	7	14.8		4.3	78	-		115		0850025807647
+Petit Pot Mango Tapioca Pudding	148	2.6	20	7	14.8		4.3	78	-		115		0850025807647	jar:115
 Petit pain au chocolat	368	13	67	4.6	9.1		2.9		-		80		0209034011093
 Petits pains au beurre M-Classic	295	9.8	47.7	6.9	3.4	3.1	4		-		65		10164419
 Shine Super petit déjeuner avoine,chia et cacahuète	400	13	55	12	12	10	2		-		30		01742420
 Tesco Petit Pois And Ham Hock	56	3.9	6.2	1.3	2.3	2.3	0.6	220	-		100		5063445803013
-Texas Pete Mild Buffalo Sauce	167	0	3.3	16.7	0	0	3.3	2000	-		30		0075500100215
+Texas Pete Mild Buffalo Sauce	167	0	3.3	16.7	0	0	3.3	2000	-		30		0075500100215	tbsp:15
 Dean's pet non-alcoholic egg nog	150	3.3	17.5	6.7	16.7	0	4.2	88	-				0087932601222
 Petite Diced Tomatoes in tomatoe juice	21	0.8	4.1	0	2.5	0.8	0	149	-				0051933049208
 Highland Speciality Scottish SHORTBREAD Petticoat	511	5.2	65.3	25.7	16.4	3.9	9.5	216	4	160a 481 500			5010909006121
-Peter's Yard Sourdough Crispbread	367	13	69	2.8	4	8.1	0.2	40	3		100		5060198820939
+Peter's Yard Sourdough Crispbread	367	13	69	2.8	4	8.1	0.2	40	3		100		5060198820939	piece:100
 Frosta Petresilie	38	2.8	3.6	0.5	1.1	3.9	0.1	32					4008366015030
 Glacéau Smartwater Petillante	0	0	0	0	0		0		4	290			5449000221544
-Marks & Spencers Petit Pains (4 pack)	279	9.2	56.6	1	4	3.3	0.2	392	4	300	70		29404407
+Marks & Spencers Petit Pains (4 pack)	279	9.2	56.6	1	4	3.3	0.2	392	4	300	70		29404407	roll:70
 Menissez French Petitis Pains	240	7	50	0.7	3.2	2.7	0.2	480	3	300	100		3495566020949
 Tesco Petits pois & baby carrots	44	2.7	5.9	0.5	2.2	2.7	0.3	64	1				5051790769986
 M-Budget Petits pois fins	78	5.9	8.6	0.9	2.2	5.9	0.2	168	-		140		7613312249253
@@ -710,13 +710,13 @@ Birds Eye Petits Pois	68	4.9	7.5	0.7	4.9	6	0.1		-				5000116126149
 Peter's Yard Sourdough Crispbread Spelt & Poppy Seed	387	14.1	75.1	4.8	4.3		1.4	680	-				5060198820946
 Yoplait Petits Filous	84	8	5.3	3.4	4.8		2.2	48	-				3329770065611
 Krisprolls Petit pain	51	1.4	9	0.8	1		0.3		-		13		2358070032581
-M&S Percy Pig Petrifying Party	343	0.9	84.4	0.2	59.2	0.5	0.1	12	-		8		29477449
+M&S Percy Pig Petrifying Party	343	0.9	84.4	0.2	59.2	0.5	0.1	12	-		8		29477449	percy pig:8
 Ready Steady Cook Petit Pains	264	9.2	53.8	0.9	1.1	1.7	0.1	433	-		100		1000040199619
 4 Petits Pains	252	8.5	51	1.1	2.7	1.9	0.5		-		100		2006050075201
 M&S Food Tenderstem broccoli, petits pois & cavolo nero	87	4.6	5.7	4	2.8	4.9	2.2	92	3		110		29373932
 Marks & Spencer Vegetable Pasta Bake With Broccoli & Petit Pois	105	4.4	14.5	3.8	1.7	1.4	1.6	180	4		350		00837996
 Riviera Petit pot style yogourt ferme	83	4.2	8.3	2.9	8.3	0	2.1	42	4		120		0064912085524
-Fever-Tree Limonade sicilienne Pétillante	20	0	5	0	4.5			8	4	330	200	1	5060108450771
+Fever-Tree Limonade sicilienne Pétillante	20	0	5	0	4.5			8	4	330	200	1	5060108450771	bouteille:200
 Le Sieur Petits Pois (fantaisie)	48	2.4	9.6	0	5.6	2.4	0	216	3		125	1	0069052011358
 Leader Price Bio petits pois	40	3.6	4.8	0	1.3	3.4	0	240	3				3263851449313
 La Petite Cabane Sauce BBQ à l'érable	167	1.3	40	0	33.3	3.3	0	1118	3		30	1	0838619000810
@@ -724,8 +724,8 @@ Cémoi Petit Hérisson	442	4.2	63	19	51		13	60	4	322 428			3173287403165
 Morrisons 6 Baked Petits Pains	281	9	56.5	1.3	3.2	3.7	0.3	448	4	300			5010251759454
 Allessia Petites palourdes	109	19.6	3.6	1.8	0	0	0	286		330	54		0061659013322
 Dunnes Stores Frozen Petits Pois & Sweetcorn	91	4.8	14	0.9	2.3	5.1	0.2						5099874226956
-Marks & Spencers à Petites Galettes Papadum à Base De Farine De Har	482	16.8	39.5	26.8	5	6.8	7.3	1280			22		00256186
-Peters Drumsticks	333	4.9	38	17.5	25.9		14.1	98			51		9310080105764
+Marks & Spencers à Petites Galettes Papadum à Base De Farine De Har	482	16.8	39.5	26.8	5	6.8	7.3	1280			22		00256186	bag:66.1
+Peters Drumsticks	333	4.9	38	17.5	25.9		14.1	98			51		9310080105764	ice cream:51
 Yoplait Petits Filous Apricot & Strawberry	85	5.4	10.4	2.4	9.9		1.6	48	4				3329770051553
 Dunnes Stores 4 White Petit Pains	240	7.1	52.1	0.8	3.5	2.8	0.1	0	-				5099874217305
 From Our Chefs™ Bacon Wrapped Petite Tender Medallions	165	18.8	0	9.4	0	0	3.5	371	-		170		0060249014862
@@ -755,23 +755,23 @@ Compliments Eau petillante	0	0	0	0	0		0	0	-			1	0055742570083
 Coop Baby carrots and petit pois	60	4.1	6.6	0.7	1.5	5.4	0.2	110	-				5000128268059
 Dark Chocolate Purition Petition Protein And Fibre	0	0	0	0	14.6	8.5	5.2	2308			5		5060334564604
 Evian Eau petillante	0	0	0	0	0		0	0	-				0079298500356
-Irresistible SHRIMP • CREVETTES SMALL • PETITES RAW • CRUES Tail-off • Peeled	64	13.6	0	1.2	0	0	0.4	608	-		125		0059749956215
+Irresistible SHRIMP • CREVETTES SMALL • PETITES RAW • CRUES Tail-off • Peeled	64	13.6	0	1.2	0	0	0.4	608	-		125		0059749956215	crevette:5.7
 La Petite Bretonne Choco quinoa	420	6	62	18	28		8	250	-				0055598002912
 La Petite Bretonne Madeleine	488	7	53.5	25.6	30.2	0	8.1	372	-				0055598001359
 La Petite Bretonne Madeleine beurre citron	423	7.7	46.2	23.1	26.9		13.5	212	-				0055598000253
 Le petit Salami	273	14.5	3.6	21.8	0	0	8.2	855	-				0059749945820
-Leanfit Whey Protein / Protéines de petit-lait	419	80.6	3.2	6.5			3.2	210	-		31		0804642004293
+Leanfit Whey Protein / Protéines de petit-lait	419	80.6	3.2	6.5			3.2	210	-		31		0804642004293	scoop:31
 Lidl Petits pois & ham soup	54	3.2	5.7	1.4	2.5		0.9	240	-				4056489174479
 Nobel Petagu Gummies	340	12	72	2	72			120	-		50		4902124072306
 Paradeigma Petite Bouchée Cacao Noisettes	433	6.7	66.7	15	26.7		3.3	0	-				3760152700476
 Peter & Pat’s Chicken And Vegetables	190	6.6	30.6	5	3.3	0.8	0.8	314	-		121		0859588005804
-Peter & Pat’s Périgord Peter & Pats Pierogies	190	5	33.1	5	3.3	1.7	0.4	314	4	330	121		0858013010222
+Peter & Pat’s Périgord Peter & Pats Pierogies	190	5	33.1	5	3.3	1.7	0.4	314	4	330	121		0858013010222	pierogy:30.2
 Petit Beurre Pépites de Chocolat	457	7.5	69	16	26	3.5	9.9	600	-				3700867000089
 Petit Camembert	291	21	0.5	23	0.5		15	640	-				3252950009849
 Petition Beure	443	10	70	13.3	16.7	3.3	6.7	467	-				8600939141588
 Petits flocons d'avoine	390	12	69	7	1	10	1.5	0	1				0627843536697
 Pretzel pete	433	8.4	72	13	5.2	2.9	1.2	865	-		160		0739748027726
-Riviera Petit Pot Goat Yogourt - Strawberry	108	4.2	14.2	4.2	11.7	0	2.5	25	-		120		0064912001128
+Riviera Petit Pot Goat Yogourt - Strawberry	108	4.2	14.2	4.2	11.7	0	2.5	25	-		120		0064912001128	container:120
 Riviera Petit Pot de beurre	750	0	0	80	0	0	50	500	2				0064912081021
 Riviera Petit pot chocolat noisette	110	5	8	3.5	8	0	2.5	50	-				0064912085593
 Sainsburys Petit pois in water	56	4.8	5.2	0.6	1.7		0.1	4	-				00120821
@@ -781,12 +781,12 @@ Very good Saucisses Petit Déjeuner	156	14.4	6.7	6.7	1.1	3.3	2.2	367	-		90		0628
 Wildroots Delice matinal biologique aux trois petits fruits	370	11.1	68.5	5.6	18.5		0.6	407	-				0816983020290
 Du Petit-Prē Banana And Chocolate Cake	355	3.2	51.6	14.5					-		62		0896923001916
 Les Grands Bois Petite Pause	20	0.6	4.2	0	1.1	0	0	1	-		355	1	0628055784487
-Pete Authentique Pepperoni Bacon Pizza	242	9.5	27	10.4	2.4	1.4	4.3	602	-		211		0628634550151
-Peter's Yard Pumpkin & Sunflower Seed Crackers	421	12	65	12	4.4	7.4	1.1	680	-		4		5060198821233
+Pete Authentique Pepperoni Bacon Pizza	242	9.5	27	10.4	2.4	1.4	4.3	602	-		211		0628634550151	pizza:633.6
+Peter's Yard Pumpkin & Sunflower Seed Crackers	421	12	65	12	4.4	7.4	1.1	680	-		4		5060198821233	cracker:4
 Petaccia Rotini	310	12	60	1.5	3	3	0.4		-				0065038120021
 Petaccia Spaghetti	365	14.1	70.6	1.8	3.5	3.5	0.5		-				0065038120007
-Logan Petit Lot Almond Butter	600	20	20	53.3	6.7	13.3		400	-		15		0628176265155
-Lu Le Petit Chocolat Biscuit	496	6.4	64	23.2	39.2	2.8	14.4	252	-		25		7622201387907
+Logan Petit Lot Almond Butter	600	20	20	53.3	6.7	13.3		400	-		15		0628176265155	tbsp:15
+Lu Le Petit Chocolat Biscuit	496	6.4	64	23.2	39.2	2.8	14.4	252	-		25		7622201387907	biscuit:12.5
 Pete’s Olive Oil	857	0	0	100					2		14		8011388002526
 La Petite Bretonne Grandma	380	6	66	10	30		4	160	-				0055598001519
 Petits pains mini twist 12's	267	10.7	45.3	4	4		2	493	4	472d			0056931510507
@@ -796,8 +796,8 @@ Belvita Bouchées Petit-déjeuner	440	8	72	16	24	6	3	270	-				0066721004581
 Bioitalia Mezze penne aux petits pois	341	23.5	52.9	2.4	0		0	0	-				0661475055041
 Bon bon petits fruit vegan	350	2.5	82.5	0	60	0	0	90	-				92357033000599
 Bonbons ours pétillants végétaliens	320	0	78	0	52		0	80	-				0845547000027
-Canada volumes import Cup Cake (Petit Gâteau)	346	7.7	42.3	17.3	30.8	0	3.8	231	-		26		0681240000199
-Chateau Fougeres French Petit Fours	379	10.3	26.4	25.3	2.3	1.1	16.1	540	-		87		3700009281741
+Canada volumes import Cup Cake (Petit Gâteau)	346	7.7	42.3	17.3	30.8	0	3.8	231	-		26		0681240000199	piece:26
+Chateau Fougeres French Petit Fours	379	10.3	26.4	25.3	2.3	1.1	16.1	540	-		87		3700009281741	piece:14.5
 Chia au frigo rêve de petits fruits	420	10	68	12	24	16	2	0	-				0877693002846
 Crevette petoncle	90	17	2	1	0	0	0.1	160	-				0628504106082
 Cupcakes petits gâteaux assortis	408	2.8	56.3	21.1	43.7	1.4	6.3	282	-				0770981730639
@@ -815,10 +815,10 @@ Jean Nicolas Petit pois	80	5.4	10	0.8	1.7	5.7	0.1	200	-				3156250112325
 Jus de pomme poire canneberge pétillante	46	0	12.6	0	12	0	0		-				0775462750045
 Jus de pommes petillant	36	0.4	8.4	0	8		0	0	-		250	1	0627843181149
 Kirkland Boisson pétillante	0	0	0	0	0		0	0	-				0096619228553
-Kraft Guimauve Petite	333	1.7	83.3	0	56.7			83	-		30		0068100060790
+Kraft Guimauve Petite	333	1.7	83.3	0	56.7			83	-		30		0068100060790	cup:45
 La Fournée Dorée Petits Pains Bretzel Moelleux	313	9	55.2	7.5	11.9	3	0.7	597	-				31770118
 La Fournée Dorée Petits pains moelleux au bretzel	313	9	50.7	7.5	10.4		1.5	537	-				0855381002460
-La Maison Pets de soeur	448	4.5	61.2	20.9	32.8	1.5	7.5	142	-		67		0055376050944
+La Maison Pets de soeur	448	4.5	61.2	20.9	32.8	1.5	7.5	142	-		67		0055376050944	roll:67
 La Petite Bretonne Biscuits avoine choco	420	6	60	18	28	4	8	250	-				0055598002653
 Lasagne petezza	134	6	14.7	5.7	3	1.4	1.6	221	-				0628634550328
 Le Petit Chaperon Rouge Onions Confit	267	0	66.7	0	60	0	0	0	-		15	1	0825436000123
@@ -829,7 +829,7 @@ Leclerc Vital petits fruits	393	7.1	78.6	7.1	21.4		1.8	125	-				0064042557045
 Les Comtes de Provence Gelée de pétales de Roses	267	0	73.3	0	73.3		0		-				3324490003080
 Limonade pétillante camerise	32	0	8.4	0	8.4	0	0	0	-				0628011511171
 Lu Le Petit Choc Bis	496	6.4	64	23.2	39.2		14.4		-		25		7622202299711
-Matcha Ninja Pink Lemonade Sparkling Matcha Pétillant	4	0.3	0.3	0	0	0.3	0	0	-		355	1	0628011850010
+Matcha Ninja Pink Lemonade Sparkling Matcha Pétillant	4	0.3	0.3	0	0	0.3	0	0	-		355	1	0628011850010	can:355
 Mondoux Petites Poules Pondeuses	524	9.5	57.1	33.3	52.4	0	19	48	-				0771665300605
 Natrel petit fromage	400	25	0	35	0		22.5	700	-				0067400002157
 Nature's Path Biscuit petit déjeuner	460	8	72	16	22		2	440	-				0058449160069
@@ -841,13 +841,13 @@ Ocean Spray Boisson pétillante allégée canneberge	3	0	0.9	0	0.3		0		-				0031
 Olivia Bay Scallops / Pétoncles de baie	72	15.2	2.4	0				128	-		125		0628827003396
 Oreo Cupcakes - petits gâteaux	440	2.2	56	23.1	40.7		6.6	297	-				0770981734958
 Pennine petites plumes	353	12.9	71.8	1.8	1.2	4.7	0.4		-				0064200130325
-Pete Authentique All Dressed Bacon	218	9.2	23.6	9.8	2.3	1.1	3.4	575	-		174		0628634550120
+Pete Authentique All Dressed Bacon	218	9.2	23.6	9.8	2.3	1.1	3.4	575	-		174		0628634550120	pizza:696
 Peter and Pat's Pierogies	215	4.1	33.1	5.8	0.8	0.8	0.4	248	-				0859588005606
 Peter's Pork & Pickle Sausage Roll	322	9.1	29.5	18.1	2.5	2.3	7.2	492	-		100		5011187104943
 Peter's Yard Sourdough Crispbread Seeded Wholegrain	383	10.9	77.4	6.3	2.4		0.7	720	-				5060198820106
 Petit Pain à Déjeuner	246	7.7	47.7	1.5	9.2		0	308	-				0626114120061
 Petit Pois Rôtis et Croquants	180	12	31	2.5	2	8	0.3	290	-				09000282
-Petit Quebec Very Mild Cheddar	429	23.8	0	33.3	0	0	21.4	714	-		21		0068200479361
+Petit Quebec Very Mild Cheddar	429	23.8	0	33.3	0	0	21.4	714	-		21		0068200479361	p:21
 Petit haricots rouges	350	23	61	1	2	15	1		-				0058504145062
 Petit pain calabrese	235	9.6	46.1	1.7	0.9		0.4	548	-				0232596602997
 Petit quebec marbré	400	23.3	3.3	33.3	0	0	23.3	733	-				0068200476810
@@ -855,57 +855,57 @@ Petits maquereaux fumés a l’huile d’olive	195	29	0	8.8	0		3.2	1400	-				370
 Petits pois carottes	64	3.2	12.8	0.5	3.2		0	245	-				0062426995575
 Petits pois surgeles biologiques	70	4	12	0.3	4	4	0.1	90	-				0032601025229
 Petoncles congelés	264	10.9	54.5	1.8	3.6		0.9	0	-				0060383695125
-Petteza La petezza	239	10.5	33	7.2	8.1	1	2.9	560	-		209		0628634550137
-Pom Signature Petits Pains Sucrés De Style Hawaïen	257	8.6	48.6	4.3	5.7	2.9	0.6	386	-		35		0061077231223
+Petteza La petezza	239	10.5	33	7.2	8.1	1	2.9	560	-		209		0628634550137	pizza:627.6
+Pom Signature Petits Pains Sucrés De Style Hawaïen	257	8.6	48.6	4.3	5.7	2.9	0.6	386	-		35		0061077231223	petit pain:35
 Première moisson Petits pains-croissants originaux	333	8	48	13.3	8	1.3	8	493	-				0029145681714
 Pétoncles	90	17	2	1	0	0	0.1	160	-				0025014200314
 Pétoncles géants sauvages	205	15.7	1.2	15.7	0	0	4.2	361	-				0060383217587
 Pétoncles nouilles	333	17.8	66.7	0	2.2	0	0	1867	-				0087303863778
 Seventh Heaven Gin Tonic Pamplemousse Boisson Non-Alcoolisée Pétillante	28	0	6.8	0	6.8		0		-				0057496011805
-Sielski’s Petite Dill Pickle	17	0	3.3	0	0			983	-		30		0069694014762
+Sielski’s Petite Dill Pickle	17	0	3.3	0	0			983	-		30		0069694014762	pickle:30
 Specially Selected British Petits Pois	81	5.5	11.2	0.7	5.9	4	0.1	0	-		80		4088600040516
-Sprague Petite Soup THAI COCONUT CHICKEN	70	3.2	9.9	2.5	1.8	1.4	0.5	229	-		284		0061148170826
-Villagio Petits Pains	237	7.9	47.4	2.6	5.3	2.6	0.8	526	-		38		0055617989859
+Sprague Petite Soup THAI COCONUT CHICKEN	70	3.2	9.9	2.5	1.8	1.4	0.5	229	-		284		0061148170826	can:284
+Villagio Petits Pains	237	7.9	47.4	2.6	5.3	2.6	0.8	526	-		38		0055617989859	roll:38
 Yarych Petit Beurre Biscuits	433	6.7	70	11.7	20	3.3	0	367	-		30		4820154487832
 Del Monte Pink Glow Petit Pineapple	51	0.6	13.5	0	10.3	1.3	0	0	-		100		0717524811141
-Di Manno Petits Pains Croustillants	267	10	53.3	1.7	1.7	1.7	0	550	-		60		0778017009803
+Di Manno Petits Pains Croustillants	267	10	53.3	1.7	1.7	1.7	0	550	-		60		0778017009803	petit pain:60
 Première Moisson Petite Miche Campagnarde	267	8	54.7	0.7	0	2.7	0	547	-		75		2060726006999
 Proteine de petit lait	366	85.4	7.3	1.2	0		0	171	4	322 415 960			0621375130101
 Tesco finest Kale, petit pois & tender stem broccoli	117	4.3	12	4.3	0.7	6.6	2.5		-		175		5059697699672
 La Baguetterie Petits Pains Ciabatta Rolls	240	8	49	1.5	0		0.3	620	-				0628553080142
-La Petite Bretonne Mini Molasses Cookies	409	4.5	68.2	13.6	31.8		4.5	295	-		22		0055598561204
+La Petite Bretonne Mini Molasses Cookies	409	4.5	68.2	13.6	31.8		4.5	295	-		22		0055598561204	mini:22
 Aia Petto Di Pollo Arrosto Cotto Al Forno	95	17	3.9	1.3	3.9		1.3		-		100		8008110039103
 Alpenrose Petite Poule Chocolat Noir	500	4.5	59.1	31.8	45.5	4.5	20.5	9	-		22		0070924001629
-Boulangerie Elmont Petit Pains	220	8	46	0.8	0	2	0.2	520	-		50		0028795000036
-Byblos Petits Naan	300	11.1	54.4	3.9	4.4	2.2	0.4	289	-		90		0067603101206
-Chocolat Favoris Chocolat au Lait Pétillant	525	7.5	57.5	32.5	52.5	2.5	20	75	-		40		0765528832600
+Boulangerie Elmont Petit Pains	220	8	46	0.8	0	2	0.2	520	-		50		0028795000036	of package:60.2
+Byblos Petits Naan	300	11.1	54.4	3.9	4.4	2.2	0.4	289	-		90		0067603101206	naan:10
+Chocolat Favoris Chocolat au Lait Pétillant	525	7.5	57.5	32.5	52.5	2.5	20	75	-		40		0765528832600	barre:80
 Cidrerie St-nicolad Le Résolu Mout De Pomme Petilland	50	0.1	12.8	0	11.1	0		6	-		180		0312837005012
 Compliments Medley Petites Potatoes	77	2	17.5	0.1	1	2.1		5	-		100		0068820114406
-J&D Peters Farm and Bakery Unbleached Flour Tortillas	279	8.8	44.1	7.4	0	5.9	2.9	618	-		68		0773280504246
-J&D Peters Spelt Tortillas	294	8.8	50	5.9		8.8		588	-		34		0773285602053
-Kopenhagen Petittone Gotas De Chocolate	486	7.2	48.8	28.8	35	2.2	17.5	98	-		80		7891823934305
-La Maison Gourmande Petit Pain De Ménage	217	8.3	43.3	2.5	1.7	1.7	0.3		-		60		0813837001108
-La Petite Bretonne Cookies	409	4.5	59.1	15.9	31.8	0	4.5	341	-		22		0055598581301
-La Petite Bretonne Danoise - Strawberry	368	5.3	50.9	15.8	17.5	1.8	6.1	368	-		57		0055598612005
-La Petite Bretonne Danoise Fraise Fromage	394	7	54.9	15.5	15.5	1.4	6.3	85	-		71		0055598622202
-La Petite Bretonne Danoise Pomme Caramel	333	5.3	49.1	12.3	15.8	1.8	5.3	61	-		57		0055598632003
-La Petite Bretonne Mini Choco	489	8.5	59.6	23.4	19.1	2.1	10.6	74	-		47		0021130480494
-La Petite Bretonne Oat Cookies	440	6	64	18	30	4	5	340	-		50		0065598001847
+J&D Peters Farm and Bakery Unbleached Flour Tortillas	279	8.8	44.1	7.4	0	5.9	2.9	618	-		68		0773280504246	tortilla:68
+J&D Peters Spelt Tortillas	294	8.8	50	5.9		8.8		588	-		34		0773285602053	tortilla:34
+Kopenhagen Petittone Gotas De Chocolate	486	7.2	48.8	28.8	35	2.2	17.5	98	-		80		7891823934305	unidade:11.4
+La Maison Gourmande Petit Pain De Ménage	217	8.3	43.3	2.5	1.7	1.7	0.3		-		60		0813837001108	slice:60
+La Petite Bretonne Cookies	409	4.5	59.1	15.9	31.8	0	4.5	341	-		22		0055598581301	cookie:22
+La Petite Bretonne Danoise - Strawberry	368	5.3	50.9	15.8	17.5	1.8	6.1	368	-		57		0055598612005	danish:57
+La Petite Bretonne Danoise Fraise Fromage	394	7	54.9	15.5	15.5	1.4	6.3	85	-		71		0055598622202	danish:142
+La Petite Bretonne Danoise Pomme Caramel	333	5.3	49.1	12.3	15.8	1.8	5.3	61	-		57		0055598632003	danish:57
+La Petite Bretonne Mini Choco	489	8.5	59.6	23.4	19.1	2.1	10.6	74	-		47		0021130480494	croissant:23.5
+La Petite Bretonne Oat Cookies	440	6	64	18	30	4	5	340	-		50		0065598001847	cookie:50
 Le Petit Maraîcher Caramel Double Bluet	333	0.6	53.3	13.3	46.7	0	6.7	47	-		15	1	0628942651540
 Le Petit Maraîcher Caramel Double Fraises Et Fleur De Sel	333	0.5	53.3	13.3	46.7		6.7	200	-		15	1	0628942651533
-Les Dèlices De L'île D'Orléans Le Petit Sec Aux Noisettes	383	31.7	5	26.7	3.3	1.7	6.7		-		60		0848831006651
+Les Dèlices De L'île D'Orléans Le Petit Sec Aux Noisettes	383	31.7	5	26.7	3.3	1.7	6.7		-		60		0848831006651	saucisson:60
 Les Ptits Ritt Jus De Pomme Petillant	44	0	10.4	0	10	0	0	2	-		250	1	0890526000222
 Pete's Frootique Pete's Sesame Kaizer 4pk	293	9.3	53.3	5.3	8	2.7	0.7	587	-		75		0207766304490
 Petit Quebec Mozzarella Part Skim Cheese	333	23.3	0	26.7			16.7	800	-		30		0068100024821
-Petite Bretonne Mini Cookies	455	4.5	68.2	18.2	36.4	0	4.5	182	-		22		0055598581202
-Petite Bretonne Strawberry Danish	394	7	54.9	15.5	15.5	1.4		85	-		71		0065598622103
-Petite Caroline Ambrosia Apples	53	0	14.7	0	10.7	3.3	0	0	-		150		0775462910135
-Pioneer Butchery And Charcuterie Petite tuscan salami	275	18.8	1.2	21.2	0	0	21.2	75	-		80		0628011478153
-Pioneer Petite Mediterranean Salami	275	18.8	2.5	21.2	1.2	0	8.8	788	-		80		0628011478160
-Safeway Parm Cheese Petals	400	26.7	3.3	30	0	0	20		-		30		0246538203999
+Petite Bretonne Mini Cookies	455	4.5	68.2	18.2	36.4	0	4.5	182	-		22		0055598581202	mini cookie:22
+Petite Bretonne Strawberry Danish	394	7	54.9	15.5	15.5	1.4		85	-		71		0065598622103	danish:142
+Petite Caroline Ambrosia Apples	53	0	14.7	0	10.7	3.3	0	0	-		150		0775462910135	pomme:150
+Pioneer Butchery And Charcuterie Petite tuscan salami	275	18.8	1.2	21.2	0	0	21.2	75	-		80		0628011478153	package:80
+Pioneer Petite Mediterranean Salami	275	18.8	2.5	21.2	1.2	0	8.8	788	-		80		0628011478160	package:80
+Safeway Parm Cheese Petals	400	26.7	3.3	30	0	0	20		-		30		0246538203999	tbsp:15
 Smoked Brisket Smoke Meat Pete	218	23.6	3.6	12.7	0	0	3.6	855	-		55		0066626001494
 Waitrose & Partners Bake At Home Petit Pain	277	8.3	55.8	1.4	3.8	4.1	0.3	519	-				5063210004089
-chocolaTas White Chocolate with Grapefruit and organic Rose Petals	553	5.3	55.3	34.2	55.3	0	21.1	92	-		38		0717932069455
+chocolaTas White Chocolate with Grapefruit and organic Rose Petals	553	5.3	55.3	34.2	55.3	0	21.1	92	-		38		0717932069455	square:2.4
 90 Petites Joies	400	0	85	7.5	57.5		7.5		-				0058496456689
 95 Petites Joies	450	5	70	17.5	60	0	10	150	-				0058496456603
 Apetitki Petit Beuerre	441	7.8	70	14	18		6.1	3480	-				5906395586004

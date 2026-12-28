@@ -9,30 +9,30 @@ Picard Pizza 3 Fromages	266	12	26	12	3.4	2.5	6.1	440	3				3270160371983
 Picard Aubergine, tomate, mozzarella gratin	136	4.2	8.6	9.2	2.7	1.2	2	128	3		225		3270160113040
 Miss Vickie’s Pickle chips	536	7.1	60.7	28.6	3.6	3.6	3.6	500	4	160c 330	28		0028400800860
 Poêlée de Gnocchis - Picard	159	5	24	4.1	8.4	2.7	1.4	240	3	330	300		3270160860333
-Tapatio Salsa Picante Hot Sauce	0	0	0	0				1800	4	211 260 415	5		0077885710614
+Tapatio Salsa Picante Hot Sauce	0	0	0	0				1800	4	211 260 415	5		0077885710614	tsp:5
 Valentina Salsa Picante	30	0	6	0	0	0	0	64	3		5	1	0097339000061
 Taylor Farms Creamy Dill Pickle Salad Kit	150	3	11	11	3	2	2.5	400	4	296 392 415 460	100		0030223060567
-Doritos Rollo Dill Pickle Blast	500	6	62	26	2	6	3	520	-		50		0060410087565
+Doritos Rollo Dill Pickle Blast	500	6	62	26	2	6	3	520	-		50		0060410087565	piece:2
 Picard Poulet au curry et au lait de coco, duo de riz	131	6.7	16	4.4	1.6	0.7	2.8	200	4		300		3270160812936
 Picard Ratatouille cuisinée Bio	44	1.2	4	2.2	3.6	1.7	0.4	173	3		300		3270160598373
 Deluxe Gorgonzola DOP Piccante	342	20	0	29	0	0	19	760	3		30		20053475
-Pace Picante Sauce	33	0	6.7	0	3.3	3.3	0	833	4		30		0041565000067
-Lay's Dill Pickle	536	7.1	53.6	35.7	3.6	3.6	5.4	571	4		28		0028400201285
-Boulder Canyon Grillo's Pickles Avocado Oil Classic Dill Pickle Kettle Style Potato	536	7.1	57.1	28.6	0	3.6	3.6	750	4	100 330	28		0708163260926
+Pace Picante Sauce	33	0	6.7	0	3.3	3.3	0	833	4		30		0041565000067	tbsp:15
+Lay's Dill Pickle	536	7.1	53.6	35.7	3.6	3.6	5.4	571	4		28		0028400201285	chip:1.6
+Boulder Canyon Grillo's Pickles Avocado Oil Classic Dill Pickle Kettle Style Potato	536	7.1	57.1	28.6	0	3.6	3.6	750	4	100 330	28		0708163260926	chip:1.4
 Grillo's Pickles Spear Classic Dill	18	0	3.6	0	0	0	0	714	3		28		0858996005048
 Picard Poêlée de légumes à la provencale	63	1.3	4	4.3	3.4	1.4	0.7	134	2		300		3270160754656
-President's Choice Pickled Eggplant	400	0.7	93.3	0	66.7	3.3	0	0	3	330	30		0060383860394
+President's Choice Pickled Eggplant	400	0.7	93.3	0	66.7	3.3	0	0	3	330	30		0060383860394	cup:300
 Picard Surgeles Pizza 4 saisons	191	6.7	24	7.2	2.7	2.7	2.6	340	3	300 330	420		3270160717668
 Picard Crevettes à l’indienne, lentilles corail et légumes	93	8.1	7.6	2.8	1.7	3.1	1.4	132	4		350		3270160695621
 L'ILLA Especialidades Sobrasada Picante	590	7.6	4.9	60	0	0	22	1160	4	252 301 325			8412450000028
-Miss Vickie's R kettle cooked potato chips Spicy Dill Pickle flavored	514	5.1	59.1	28.3	5.1	5.1	3.9	488	4	330	39		0028400725743
+Miss Vickie's R kettle cooked potato chips Spicy Dill Pickle flavored	514	5.1	59.1	28.3	5.1	5.1	3.9	488	4	330	39		0028400725743	package:38.9
 Picard Paëlla à la Valenciana	140	7.6	15	5.1	1.5	1.6	1.2	284	4	250 301	300		3270160697861
 Picard 4 filets de Cabillaud panure croustillante	193	12	17	8.1	1.8	1.3	0.9	181	4		125		3270160193301
 Picard Pommes Noisettes	178	2.3	24	8.2	0.5	2.9	0.7	160	4		100		3270160062454
 Picard Aiguillettes de poulet au miel et épices, semoule et légumes	123	8.4	17	1.5	4.9	4.7	0.3	140	4		330		3270160862481
 Picard 4 portions de Colin d'Alaska	184	13	14	8	1.6	1.3	0.8	244	4		125		3270160173822
 Picard Colin d'Alaska au citron et au basilic, risotto verde	85	6.2	11	1.6	1.2	2.1	1	108	4		350		3270160725915
-Branston Small chunk pickle	159	0.6	35	0.8	29	7.1	0.3	1560	4	150d	14		5060336505209
+Branston Small chunk pickle	159	0.6	35	0.8	29	7.1	0.3	1560	4	150d	14		5060336505209	tbsp:14
 Aldi Sliced Beets Pickled	52	0	13.8	0	8	1.2	0	207	4				4099100108354
 Picard Chili con carne et riz	120	6.3	14	3.8	1.5	2.9	1.4	200	4	160b	400		3270160860722
 Picard Émincés de poulet, tagliatelles complètes et légumes façon wok	103	8.9	12	1.6	3.2	2.2	0.4	156	4		350		3270160726165
@@ -45,12 +45,12 @@ Picard Cordons Bleus	207	16	14	9.7	0.6	1	2.6	400	4		100		3270160883790
 PICARD Surgelé Velouté lentilles corail	84	4.9	6.2	3.2	0.8	5.7	2.1	200	3		250		3270160687114
 Picard Palak dal et riz basmati	146	3.8	15	7.3	1.4	3.3	2.6	168	3		350		3270160863372
 Lantana Dill Pickle Hummus	233	6.7	16.7	15	6.7	3.3	1.3	467	4	102 202 211 330	30		0770333032046
-Summer Fresh Hummus Dill Pickle	333	6.7	20	26.7	3.3	3.3	1.7	700	4	260 262 296 330	30		0773200718999
+Summer Fresh Hummus Dill Pickle	333	6.7	20	26.7	3.3	3.3	1.7	700	4	260 262 296 330	30		0773200718999	tbsp:15
 Picard Crevettes,Saint-Jacques et petites pâtes, sauce au basilic	151	8.6	16	5.6	1.6	1.3	1.2	180	3		350		3270160694631
-Bick's Yum Yum Sweet Pickles	89	0.4	21.4	0	21.4	0	0	375	4	102	28		0056595041003
+Bick's Yum Yum Sweet Pickles	89	0.4	21.4	0	21.4	0	0	375	4	102	28		0056595041003	morceaux:3.5
 Putter’s Sandwich Pickles	0	0	0	0	0	0		833	-		30		0066015003122
-ACE Bakery Ciabatta Piccola	238	8.6	47.6	1.4	0	1.9	0.3	448	-		105		0876681011389
-Mi Tierra Tortilla Chips - Pico De Gallo Flavoured	500	6	62	26	2	4	4	480	-		50		0757528053574
+ACE Bakery Ciabatta Piccola	238	8.6	47.6	1.4	0	1.9	0.3	448	-		105		0876681011389	roll:105
+Mi Tierra Tortilla Chips - Pico De Gallo Flavoured	500	6	62	26	2	4	4	480	-		50		0757528053574	chip:2.8
 Picard Légumes à la mexicaine	96	4.5	9.6	3.4	3	4.7	0.5	132	3				3270160873227
 Bassé Noix de Cajou Cornichons à l'Aneth Dill Pickle Cashews	540	18	32	42	6	4	7	620	-		50		0626394399706
 Picard Butter chicken et riz pilaf	141	8.4	16	4.6	2.4	0.8	1.6	136	4	160c	350		3270160396337
@@ -77,11 +77,11 @@ Picard Poulet sauce citron vert et coriandre, purée de patate douce	114	5	11	5.
 Picard Boulettes vegetariennes a la sauce cajun	163	9.4	15	6.1	4	5.1	0.8	248	4		400		3270160101245
 Picard Petit salé aux lentilles vertes	156	11	6.7	8.4	0.5	4	3.5	340	4	250 300 316	350		3270160865291
 Picard Sautéed Forest Vegetables Mixture Of Cooked Vegetables	102	2	11	5.1	0.4	2.1	0.6	84	4		225		3270160592173
-Daily Crunch Dill Pickle Sprouted Almonds	464	21.4	21.4	39.3	3.6	10.7	3.6	750	3		28		0850017973275
+Daily Crunch Dill Pickle Sprouted Almonds	464	21.4	21.4	39.3	3.6	10.7	3.6	750	3		28		0850017973275	cup:112
 Picard Brandade parmentier de morue	138	5.9	8.5	8.7	0.8	1.2	2.1	292	3		300		3270160490615
 Bigs Dill Pickle Flavored Sunflower Seeds	633	26.7	16.7	50	3.3	6.7	5	5700	4	262 330 415 621 627 631	30		0896887002202
-PIC's Peanut Butter Pic's Really Good Peanut Butter Smooth No Salt	604	26.3	11.3	49	3.7	9	7	4	2		30		9421901881177
-Quaker Dill Pickle Rice Crisps	429	7.1	71.4	16.1	7.1	3.6		929	4	306 330	28		0030000576717
+PIC's Peanut Butter Pic's Really Good Peanut Butter Smooth No Salt	604	26.3	11.3	49	3.7	9	7	4	2		30		9421901881177	tsp:15
+Quaker Dill Pickle Rice Crisps	429	7.1	71.4	16.1	7.1	3.6		929	4	306 330	28		0030000576717	piece:1.8
 Grillo's Pickles Chips	18	0	3.6	0	0	0	0	714	3		24		0858996005000
 Trader Joe's Dill Pickle Flavored Potato Chips	500	7.1	64.3	25	3.6	0	0	964	4	330	28		00709156
 Picard Boulette de Poulet Semoule	131	7.3	14	4.6	2.6	1.8	1.5	280	3		300		3270160865284
@@ -101,37 +101,37 @@ Picard Crêpes Jambon Emmental	127	6.8	18	2.8	2.6	1.2	1.8	320	4	428			3270160470
 Picard La Charmeuse	76	0	19	0	18	0.8	0	0	4	412	58		3270160845170
 Picard Moussaka	159	6.6	5.8	12	3.2	1.9	4.1	240	4	1105 330	280		3270160290994
 Picard Chili con carne	119	6.2	14	3.7	1.5	3	1.3	150	3				3270160861040
-Taylor Farms Dill Pickle	140	2	10	11	3	2	2	320	4	296 392 415	100		0030223041979
+Taylor Farms Dill Pickle	140	2	10	11	3	2	2	320	4	296 392 415	100		0030223041979	cup:100
 Patak's Pataks On the Side Lime Pickle	187	2.3	2.5	16.9	2.2		1.2	3560	3	260			5011308000307
 Picard La Passionnée Fraise Pastèque	71	0.3	17	0.5	14	0.8	0.5	20	4		55		3270160739073
 Picard Parmentier de Canard, Surgelé	139	7.8	9.8	7.5	2.2	1.1	3.2	288	4	392 471	350		3270160634279
 Picard Pizza N°3 - Légumes, Pesto, Parmesano Reggiano	195	6.1	30	5.2	1.4	1.7	1.7	404	4	300 330			3270160890170
 Picard Émincés de poulet conchiglie complètes et légumes à l'italienne	98	7.9	10	2.2	2.7	3.1	0.7	128	4		350		3270160862870
-Piccotti Platter of Olives Castelvetrano	233	1.3	6.7	26.7	0	6.7	0	933	3		15		0817543022563
-Three Farmers Fava Bean Snack Dill Pickle	340	28	58	4	2	22	0.6	540	4	296 330	50		0679339000649
+Piccotti Platter of Olives Castelvetrano	233	1.3	6.7	26.7	0	6.7	0	933	3		15		0817543022563	olive:3.8
+Three Farmers Fava Bean Snack Dill Pickle	340	28	58	4	2	22	0.6	540	4	296 330	50		0679339000649	cup:100
 Picard Emincés se dinde sauce au citron, linguines complètes	93	7.6	10	2	1.6	2.1	0.8	144	3		350		3270160864164
-No Name Dill pickles (polskie ogorki	11	2.2	2.2	0	2.2	2.2	0	756	4	100 433	45		0060383035464
+No Name Dill pickles (polskie ogorki	11	2.2	2.2	0	2.2	2.2	0	756	4	100 433	45		0060383035464	pickle:45
 Pickle	149	1	7	13	1	2	3	6000		260	30		8906001055327
-Prana Bean Me Up — Spicy Dill Pickle Bean and Nut Mix	400	24	42	18	10	10	2	580	4	160c 296 306 330 500	50		0877693005809
+Prana Bean Me Up — Spicy Dill Pickle Bean and Nut Mix	400	24	42	18	10	10	2	580	4	160c 296 306 330 500	50		0877693005809	cup:150.2
 Handfuel Spicy Dill Pickle Cashews	500	17.5	30	40	5	5	7.5	675	4	330 414	40		0628504835166
-Twigz Craft Pretzels Zesty Dill Pickle	440	6	62	18	0	2	1	980	4	1400 160a 262 306 330 331 552 627 631	50		0990312143529
-Miss Vickie's Spicy Dill Pickle	520	6	60	28	4	4	3	660	4	160c 260 262 330	50		0060410053317
+Twigz Craft Pretzels Zesty Dill Pickle	440	6	62	18	0	2	1	980	4	1400 160a 262 306 330 331 552 627 631	50		0990312143529	pretzel:1.5
+Miss Vickie's Spicy Dill Pickle	520	6	60	28	4	4	3	660	4	160c 260 262 330	50		0060410053317	chip:1.9
 Quaker Crispers Dill Pickle Flavour	500	6.7	66.7	20	3.3	3.3	5	900	4	150a 260 262 322 330 471 500 621	30		0066721026484
 Pico de gallo	34	1.4	5.3	0.3	3.2	1.8	0.1	12	1				0060243018095
 Well-Pict Berries	49	1.2	5.8	0.8	5.4	4.3	0.1	2	1				0780353783965
 Picard Poulet Tikka et riz basmati	146	12	15	4	1	1.6	1.4	176	4	407	350		3270160218653
 Old El Paso Medium Salsa Picante Restaurant Style	30	2	6	0	4	2	0	560		330	50	1	0058300854014
-Bick's Hot & Spicy Pickled Hot Banana Pepper Rings	17	0.7	3.4	0	0	0	0	1552	-		29		0056595046107
+Bick's Hot & Spicy Pickled Hot Banana Pepper Rings	17	0.7	3.4	0	0	0	0	1552	-		29		0056595046107	piece:2.1
 Picard Filets de Merlu blanc du Cap façon meunière	156	15	7.9	7.1	2.1	0.7	0.9	252	3		100		3270160743599
 Picard Frites à la patate douce	143	1.2	19	6.1	8.1	3.6	0.5	126	3		50		3270160509355
 Picard Les Frites	136	2.7	23	3.3	0.5	1.9	0.4	87	4		125		3270160128587
 Picard Poêlée De Legumes Verts x2	65	4	6.1	1.9	2.6	4.1	0.2	75	3		40		3270160119745
-lays x miss Vickie's spicy dill pickle	540	6	56	34	4	4	4	660	-		50		0060410071182
+lays x miss Vickie's spicy dill pickle	540	6	56	34	4	4	4	660	-		50		0060410071182	chip:1.2
 Spicy Dill Pickle Chips	520	6	60	30	2		3	660	-				0060410053270
-Bick's Polskie Ogórki Dill Pickles	12	0.5	2.4	0	0	0	0	902	-		41		0056595042406
+Bick's Polskie Ogórki Dill Pickles	12	0.5	2.4	0	0	0	0	902	-		41		0056595042406	piece:41
 Bold Spicy Dill Pickle Almonds	600	20	20	54	4	10	4	460	-				0041570146668
 Mango & chilli pickle	133	0	13.3	10	6.7		0	4933	-				8906001055389
-Prana Spicy Dill Pickle Beans	400	24	42	18	10	10	2	580	-		50		0877693006271
+Prana Spicy Dill Pickle Beans	400	24	42	18	10	10	2	580	-		50		0877693006271	cup:150.2
 Sandwich pickles	13	0.3	3.3	0	0		0	900	-				05949502
 Picard Gnocchi aux cèpes et aux champignons de Paris	169	6.3	24	5.1	6.1	2	2.6	280	3		300		3270160865420
 Picard Poêlée à la campagnarde	80	2.1	9.6	3.4	1.4	1.6	0.3	177	3		100		3270160595143
@@ -146,7 +146,7 @@ Picard Blanquette de veau à la crème d'Isigny et riz cuisiné	126	9	10	5.1	1	1
 Picard Filet de poulet sauce chorizo et gnocchis et legumes du soleil	126	7.6	14	3.9	2.2	1.6	1.3	200	2		350		3270160865321
 Picard Bouchées de legumes	194	6.1	19	10	2	3	2.4	169	3		23		3270160874613
 Picard Poulet et mini-Farfalles, Sauce aux 3 Fromages	146	8.3	16	5.3	1.5	1.1	3.3	220	4	1105	300		3270160863976
-Picard Buddha Bowl Saté	118	6.7	8.6	5.4	1.8	4.1	1.7	232	4		350		3270160865017
+Picard Buddha Bowl Saté	118	6.7	8.6	5.4	1.8	4.1	1.7	232	4		350		3270160865017	part:350
 Picard Boulettes de viande cuites kefta	222	14	9.4	14	1	1.3	5.3	319	3		100		3270160603718
 Picard Bâtonnets de poulet panés	235	13	23	10	0.9	1.1	1.5	360	4		100		3270160202461
 Picard Semoule au poulet	147	8.5	16	5.3	2	1.3	0.7	200	4		100		3270160571789
@@ -160,21 +160,21 @@ Picard 2 Dos De Cabillaud Façon Fish And Chips	153	14	7.5	7	1.5	0.9	0.7	348	4	4
 Aldi Pickled Pink Onions	52	0.5	11.6	0.1	10.7	1.3	0	156	4	163 202			4088600563893
 Trader Joe's Kosher dill pickle chips	0	0	0	0	0	0	0	750	4		28		00764391
 Vlasic Pickle Balls Corn Puffs	500	6.7	63.3	23.3	0	0	1.7	967	4	102 143 262 330 621 627 631	30		0054100009647
-Trader Giotto's Chicken Piccata - trader joe	172	15.4	6.2	9.7	0	0.4	3.5	352	4	330 460	227		00976619
+Trader Giotto's Chicken Piccata - trader joe	172	15.4	6.2	9.7	0	0.4	3.5	352	4	330 460	227		00976619	package:454
 Well Pict Strawberries	46	1	11	0	7	2.9	0	1	1		100		0780353784047
 Del Monte natures Pick PI CH PLE STORAGE: Keep refrigerated	50	0.5	11.1	0.1	11.1	1.2	0	0					4061462476228
-Cheetos Flamin' Hot Dill Pickle Flavored Puffs	536	7.1	60.7	28.6	3.6	3.6	3.6	500	4	160c 414	28		0028400790536
+Cheetos Flamin' Hot Dill Pickle Flavored Puffs	536	7.1	60.7	28.6	3.6	3.6	3.6	500	4	160c 414	28		0028400790536	piece:2.2
 Famous Dave's Sweet 'n Spicy Pickle Chips	71	0	17.6	0	17.6			600	4	100 433	28		0780993227218
 Nature's Pick Bananas	89	1.1	23	0.1	12	2.6	0.1	3	-		116		4088600161143
 Picard Riz Basmati cuisiné aux petits légumes	132	2.2	20	5	0.3	0.5	0.6	156	3				3270160594993
-Picca Milk Chocolate with Kadaif & Pistachio	540	8	52	32	48	4	20	70	4	322	50		8692345533620
-Pringles Dill Pickle	536	3.6	60.7	32.1	3.6	3.6	8.9	571	4	262 330 471 621	28		0038000304965
+Picca Milk Chocolate with Kadaif & Pistachio	540	8	52	32	48	4	20	70	4	322	50		8692345533620	tablet:100
+Pringles Dill Pickle	536	3.6	60.7	32.1	3.6	3.6	8.9	571	4	262 330 471 621	28		0038000304965	chip:2
 Picard Purée de patate douce à la crème	72	0.9	11	2.1	5.8	2.3	1.4	148	3		150		3270160503148
 Picard Velouté fève épinards	74	2.5	3.3	5	0.5	3.4	0.9	108	3		300		3270160681594
-Grillo's Pickles Sandwich Makers Dill Slices	22	0	3.5	0	0	0		635	-		28		0858996005802
+Grillo's Pickles Sandwich Makers Dill Slices	22	0	3.5	0	0	0		635	-		28		0858996005802	slice:28.3
 Pick Téliszalámi	524	19	0.5	47					-				5998003102614
 Picard La mangue-passion	101	0.5	25	0.5	24	0.5	0.1	4	3				3270160840250
-Dare Veggie Crisps dill pickle flavour	433	6.7	76.7	10	6.7	3.3	1	667	-		30		0055653645153
+Dare Veggie Crisps dill pickle flavour	433	6.7	76.7	10	6.7	3.3	1	667	-		30		0055653645153	cracker:1.9
 Picard Cordons Bleus Au Comté Aop	206	18	8.7	10.7	0.5	0.9	3.4	446	4		150		3270160881895
 Bahlsen Pick up! Fourré au lait	516	6.3	61	27	34	2.1	17	200	4	322 330 422 450 500	28		4017100266713
 Picard Bâtonnet glacé au fruits	54	0.5	13	0.5	11	1.1	0.1	4	1		45		3270160730636
@@ -262,33 +262,33 @@ Picard Salade à la scandinave	164	6	18	7.1	0.8	2.7	1.6	280	3		150		327016089006
 Aldi Pickled Red Cabbage	24	0.7	4.6	0.1	3.9	1.2	0	332	3				4088600571799
 Picard Riz cuisiné a l'indienne	130	3.7	20	3.6	0.6	2.2	1.2	144	3		150		3270160873517
 Boars head Dull pickle hummas	250	7.1	14.3	21.4	0	3.6	1.8	1070	4	330 412	28		0042421163124
-Cheetos Flamin Hot Dill Pickle Flavored Crunchy	536	3.6	57.1	35.7	3.6	3.6	5.4	500	4	110 129 621	28		0028400764629
+Cheetos Flamin Hot Dill Pickle Flavored Crunchy	536	3.6	57.1	35.7	3.6	3.6	5.4	500	4	110 129 621	28		0028400764629	piece:1.3
 Fresh Deli Pickling Dill Pickle Chips	25	0	3.6	0	0	0	0	750	1		28		4061464684676
 La Costeña Nachos Pickled Jalapeño Peppers	10	0.3	1.1	0.2	0	1.5	0.1	996	3		100		0076397105154
-Member's Mark Petite dill pickles	18	0	3.5	0	0			776	4	433	28		0193968072674
-Mezzetta Golden Greek Peperoncini (Pickled)	17	0	3.3	0	0	3.3	0	1300	4	102 223 330	30		0073214001057
+Member's Mark Petite dill pickles	18	0	3.5	0	0			776	4	433	28		0193968072674	pickle:11.3
+Mezzetta Golden Greek Peperoncini (Pickled)	17	0	3.3	0	0	3.3	0	1300	4	102 223 330	30		0073214001057	piece:10
 PictSweet Air Fry Asparagus	42	2.4	6	1.2	2.4	2.4	0	410	3		83		0070560901666
 Siete Spicy Dill Pickle	500	7.1	60.7	25	3.6	7.1	3.6	750	3	330	28		0810091781265
 Tabasco Salsa picante	0	0	0	0	0	0	0	2800	4	415	5	1	0011210006256
 Trader Joe's Sauerkraut with Pickled Persian Cucumbers	17	0	6.7	0	3.3	3.3	0	667	3		30		00530941
-Trader Joe's Dill Pickle Mini Falafel	235	9.4	25.9	9.4	2.4	8.2	1.2	647	4	330 341 450 500	85		00720243
+Trader Joe's Dill Pickle Mini Falafel	235	9.4	25.9	9.4	2.4	8.2	1.2	647	4	330 341 450 500	85		00720243	piece:8.5
 Picard Crushed raspberries	44	1.2	5.8	0.8	5.4	4.3	0.1	0	-				3270160688371
 Asda LIME PICKLE Tangy and fiery, with zesty lime	173	2.5	3.5	15	0.5	7.4	1.5	2360	3				5054781938880
 Bramwells Sweet Pickle Ingredients: Vegetables In Varying Pr	113	0.7	24.7	0	21.3	0.7	0	527	4	150c 260	15		4061461407315
 Bulgogi Beef Rice Bowl with Korean red pepper sauce and pickled mooli	162	11.2	14.4	6.4	3.8		1.2	316	3		365		0723746532344
-Hottie Bites Hot N' Spicy Pickle Snacking Chips	15	0	1	0	0	0	0	673	4	211 433	98		0074329123399
+Hottie Bites Hot N' Spicy Pickle Snacking Chips	15	0	1	0	0	0	0	673	4	211 433	98		0074329123399	container:98
 Paisley Farms Sweet Pickled Beets	71	1.2	17.6	0	15.3	1.9	0	47	4				0076762330228
 Trader Joe's Organic kosher sandwich pickles	0	0	0	0	0	0	0	1036	4		28		00910729
-Utz Ripples Fried Dill Pickle Flavored	536	7.1	53.6	32.1	3.6	3.6	8.9	607	4	330	28		0041780271709
+Utz Ripples Fried Dill Pickle Flavored	536	7.1	53.6	32.1	3.6	3.6	8.9	607	4	330	28		0041780271709	chip:1.4
 Grillo's Pickles Hot Spears	18	0	3.6	0	0	0	0	750	3		28		0858996005055
-Oh Snap! Carrot Cuties Pickled Baby Carrots	29	0	5.7	0	1.4	2.9	0	857	4	211 433	70		0074329123405
+Oh Snap! Carrot Cuties Pickled Baby Carrots	29	0	5.7	0	1.4	2.9	0	857	4	211 433	70		0074329123405	z:28
 Vlasic Purely Pickles	0	0	0	0				150	4	414	100		0054100000637
 Doritos Collisions Tangy Pickle Cool Ranch	536	7.1	64.3	25	3.6	3.6	3.6	679	4	102 129 133 262 296 330 414 621 627 631	28		0028400725217
 Mission CHICHARRONES PORK RINDS Picante	500	57.1	0	32.1	0	0	10.7	2643	4	110 129 150c 621	14		0073731087015
-Kettle Brand Dill Pickle Krinkle Cut Potato Chips	536	7.1	53.6	32.1	0	7.1	3.6	446	4		28		0084114902054
+Kettle Brand Dill Pickle Krinkle Cut Potato Chips	536	7.1	53.6	32.1	0	7.1	3.6	446	4		28		0084114902054	chip:3.1
 Good & gather Organic Bread And Butter Pickle Chips	0	0	0	0	0			786	-		28		0850074614005
 Hand Picked Cherry Tomatoes	26	1.1	3.6	0.5	3.6	1.3	0.1	4	-				5000129392876
-Love Beets Perfectly Pickled Beets Sliced & Ready to Eat	59	1.2	12.9	0	9.4	2.4	0	71	-		85		0858760006486
+Love Beets Perfectly Pickled Beets Sliced & Ready to Eat	59	1.2	12.9	0	9.4	2.4	0	71	-		85		0858760006486	cup:170
 Nature's Pick Flat Peaches	43	0.7	10.4	0.3	8				-				4061463479648
 Pick'd Apple & Beetroot Juice	0	0	0	0					-				4069365117200
 Salsa Picante Clasica	47	1.3	6	1.3	2.7	0	0	2940	-				7501003393081
@@ -302,7 +302,7 @@ Just Picked Blueberries	58	0.9	10.6	0.3	10	2.4	0	1	1				0691529004886
 Canamena Sliced Pickled Turnips	18	0	4.3	0	3.6	0	0	1536	3		28		0628693657204
 El Molino Salsa Picante	33	1.7	6.7	0.2	3.3	1.7	0	700	3	202 330	60	1	0068681064247
 Great Value Dill Pickle Flavoured Potato Chips	520	8	54	30	2	4	2	620	4	262 330 621	50		0627735019017
-Lay's Dill Pickle Flavoured Potato Chips	540	6	54	34	2	4	4	600	4	262 621	50		0060410047477
+Lay's Dill Pickle Flavoured Potato Chips	540	6	54	34	2	4	4	600	4	262 621	50		0060410047477	chip:1.1
 Mother May I Dill Pickle Hummus	167	6.7	16.7	10	0	3.3	1.3	633	4	102 202 211 330	30		0627987164091
 No Name Baby dill Pickles	9	0.4	4.3	0	0	4.3		609	4	100 433	23		0060383674519
 No Name Dill Pickle Flavour Chips	540	6	58	32	2	4	3	800	4	260 262 296 552 627 631	50		0060383992484
@@ -311,8 +311,8 @@ Putter's Banana Piments Pickled	0	0.2	1	0	1	0	0	220	4	102 211		1	0066015002552
 Western Family Extra Garlic Baby Dill Pickles	13	0.7	3.3	0	0	0	0	800	4	100 433	30		0062639187712
 Maple Leaf Bone-In Pork Shoulder Picnic Roast	178	18.9	0.4	11.2	0	0		50	1				0217910911696
 S & F Polish Dill Pickles	33	0.7	10	0	6.7	0	0	383	3			1	0069694002523
-Spitz Dill Pickle Flavor Sunflower Seeds	600	22	18	52	4	6	5	2400	4	260 262 330 621	50		0069579027696
-Bicks Dill Pickles	12	0.5	2.4	0	0	0	0	902	4	433	41		0056595042307
+Spitz Dill Pickle Flavor Sunflower Seeds	600	22	18	52	4	6	5	2400	4	260 262 330 621	50		0069579027696	cup:50
+Bicks Dill Pickles	12	0.5	2.4	0	0	0	0	902	4	433	41		0056595042307	piece:41
 Blue Diamond Spicy Dill Pickle Almonds	600	20	20	54	4	10	4	460	4	260 330			0041570146620
 Compliments (Sobeys brands) Dill Pickles / Cornichons à L'aneth	5	0.1	1	0		2.5		600			40		0055742356106
 Dakota Rinds Dill Pickle	460	70	0	32.5	0	0	12.5	1350	4		20		0628693144001
@@ -320,49 +320,49 @@ Kernels Dill Pickle Cornichons à l'Ancienne	40	3.3	5.4	0.5	5.2	0	0.2	175	4	260 
 Picnic Perfect Quarter Lb Beef Patties	250	17	0	20	0	1	14	350	4		112		0047126152213
 Steinfeld’s Petite Dill Pickles	11	0.4	3.6	0	0		0	416				1	0041820105582
 Clic Pickled Garlic	33	0	6.7	0.7	6.7		0	5667				1	0058504714626
-Dunn's Dill Pickle Popcorn	480	8	56	26	2	10	2	1140	4	296 621	50		0885250101826
+Dunn's Dill Pickle Popcorn	480	8	56	26	2	10	2	1140	4	296 621	50		0885250101826	cup:8
 Machalany Pickled wild cucumber	18	0	3.6	0	0	0	0	1286	3		28		5283010410129
 Three Farmers Dill Pickle Roasted Fava Beans	375	25	60	5	0	17.5	0.2	650	4	296 330			0679339000656
-Selection Spicy Dill Pickle Chips	520	4	56	32	0	4	3	640	4	262 330	50		0059749997799
+Selection Spicy Dill Pickle Chips	520	4	56	32	0	4	3	640	4	262 330	50		0059749997799	chip:1.8
 Bick's Baby Dills Garlic Pickles	14	0.3	3.3	0	0	0	0	900	4	433	30		05940501
 Habitant Pickled cubed beets	50	1	13.3	0	10	1.1	0	167	4				05982808
-No Name Sweet Gherkin Pickles	117	1	30	0	26.7	3.3	0	417	4	100 140 173 433 520	30		0060383095574
+No Name Sweet Gherkin Pickles	117	1	30	0	26.7	3.3	0	417	4	100 140 173 433 520	30		0060383095574	pickle:15
 President's Choice Loads Of Creamy Dill Pickle Flavour Potato Chips	500	8	56	28	6	4	2	840	4	260 262 270 330 552			0060383134044
 Western Family Bread & Butter Pickles	117	0.7	26.7	0	23.3	3.3	0	167	4	100 433			0062639187736
 Bick's Hamburger Slices Garlic Pickles	10	0.3	3.3	0	0		0	900	-		30		05943003
-Double Horse Garlic Pickle	103	3.3	16.7	3.3	0	6.7	0	2380	-		30		8904011506549
+Double Horse Garlic Pickle	103	3.3	16.7	3.3	0	6.7	0	2380	-		30		8904011506549	tbsp:15
 Van holten’s pickle warheads	4	0	0	0	0	0	0	1071	4	102 202 211			0038200000315
-Compliments Pickled Hot Pepper Rings	17	0.7	6.7	0	3.3	3.3		700	4	102	30		0055742531282
+Compliments Pickled Hot Pepper Rings	17	0.7	6.7	0	3.3	3.3		700	4	102	30		0055742531282	slice:3
 Pickled Leek in Brine	53	0.8	12.1	0	9.2	0.5	0	2674	3	202 211	38		8936062102715
-President's Choice Kettle Cooked Spicy Dill Pickle Chips	500	4	64	26	2	4	2	380	-		50		0060383069834
+President's Choice Kettle Cooked Spicy Dill Pickle Chips	500	4	64	26	2	4	2	380	-		50		0060383069834	chip:2
 Little Bellies Pick-Me Sticks	391	6.2	62.5	15.6	15.6		10.9	0	3	392			0810024401857
 Batts Piccalilli	139	1.2	31	0.5	22	0.5	0.1	32	4	101			4335619180192
 Club house Pickling spice	173	6.7	12	9.1	5.8	6.9	1.3	1041					0066200012717
 Le choix du président Zesty garlic deli-sliced dill pickles	18	0.7	3.6	0	3.6		0	857	4	100 433			0060383641191
-Summer Fresh Dill Pickle Potato Salad	157	1.4	17.9	9.3	3.6	1.4	0.7	507	4	202 260 262 296 330 415 433	140		0773200719729
+Summer Fresh Dill Pickle Potato Salad	157	1.4	17.9	9.3	3.6	1.4	0.7	507	4	202 260 262 296 330 415 433	140		0773200719729	cup:140
 Garlic baby dills pickles	4	0.1	1	0	0	1	0	0	4	100	23		0055742526769
-Great Value Dill Pickle	17	0.7	3.3	0	0	0	0	450	-		30		0628915611427
+Great Value Dill Pickle	17	0.7	3.3	0	0	0	0	450	-		30		0628915611427	pickie:40
 No Name Dill Pickles With Garlic	11	2.2	2.2	0	2.2	0	0	667	-				0060383035457
-Selection Sweet Mix Pickles	83	0.3	20	0	20			350	-		30		0059749991094
+Selection Sweet Mix Pickles	83	0.3	20	0	20			350	-		30		0059749991094	cup:240
 Western Family Dill Pickle Chips	520	8	52	32	0	6	2	820	-		50		0062639371869
 Dill Pickle	520	6	58	30	0	4	2	660	4	260 262 296 330 552			0066343215426
 Great Value Small Pickles	17	1	3.3	0	3.3		0	733	-		30		11422082
 Hardbite Spicy Dill Pickle	500	10	60	24	8	8	0	420	4	330			0673513106509
-Planters Spicy Dill Pickle Flavoured Peanuts	600	24	18	50	6	8	6	680	-		50		0058716991624
-Naturally Amped Dill Pickle Kraut	17	1	3.3	0	3.3	0	0	767	-		30		0628011074003
+Planters Spicy Dill Pickle Flavoured Peanuts	600	24	18	50	6	8	6	680	-		50		0058716991624	cup:150.2
+Naturally Amped Dill Pickle Kraut	17	1	3.3	0	3.3	0	0	767	-		30		0628011074003	tbsp:15
 President's Choice PC Spicy Pickle Mayo	467	0	0	53.3	0	0	3.3	600	-		15	1	0060383081515
-Ruffles Creamy Dill Pickle	540	6	56	34	4	6	4	480	-		50		0060410087220
+Ruffles Creamy Dill Pickle	540	6	56	34	4	6	4	480	-		50		0060410087220	chip:2.2
 Old El Paso Restaurante salsa picante douce	30	0	6	0	4	1	0	620	-		50	1	0058300854007
-Arz Fine Foods Sliced Pickled Turnips	29	0	5.9	0				971	-		34		0828696060586
+Arz Fine Foods Sliced Pickled Turnips	29	0	5.9	0				971	-		34		0828696060586	turnip:17
 Carrot Pickle	233	0	13.3	16.7	0	10	0	2067	-				0788821003607
 Cedar Pickled cherkins	0	0	0	0			0	1200	-				0062356504328
 Dill Pickles Cornichons	33	3.3	10	0	10	0	0	500	-		30		0887643000488
 Great Value Dill Pickle Sauce	367	0.7	6.7	36.7	3.3	0	3.3	1100	-		30	1	0627735285177
-Habitant Pickled Sliced Beets	61	0.9	12.1	0	12.1	3	0	45	-		33		05982701
+Habitant Pickled Sliced Beets	61	0.9	12.1	0	12.1	3	0	45	-		33		05982701	piece:8.2
 Heinz Pickle Cornichons Sauce Style Mayonnaise Style Sauce	70	0.1	1	7	1	0	1	105	-		15	1	06841414
-Hippie Snacks Dill Pickle Crunchers	467	10	63.3	20	3.3	6.7	6.7	733	-		30		0625691110045
-Jinmi Foods Original Kimchi Spicy Pickled Cabbage	33	1.3	6.7	0		1.7		833	-		30		0777991000882
-La Costena Picked Jalapeños	33	1.3	6.7	0	3.3	3.3	0	1167	-		30		0076397889061
+Hippie Snacks Dill Pickle Crunchers	467	10	63.3	20	3.3	6.7	6.7	733	-		30		0625691110045	piece:1.5
+Jinmi Foods Original Kimchi Spicy Pickled Cabbage	33	1.3	6.7	0		1.7		833	-		30		0777991000882	tbsp:10
+La Costena Picked Jalapeños	33	1.3	6.7	0	3.3	3.3	0	1167	-		30		0076397889061	tbsp:15
 Longos Sweet pickles	133	0.3	33.3	0	30	3.3	0	500	-				0772468026938
 Mad Mexican Pico de Gallo Mild/Doux	67	1	6.7	5	3.3		0	267	-				0184359000062
 Mango Pickle	133	0	13.3	10	6.7	0	0	4733	-				8906001055426
@@ -370,41 +370,41 @@ Matt & Steve's The Extreme Pickle Spear	20	0.5	5	0	0	0	0	900	-				0833968000740
 Mixed bonless pickle	265	0	5.9	26.5	0	0	5.9	1000	-				8961005070356
 Moishes Potato Salad with Sweet Pickles	193	1.4	12.1	15.7	2.9		1.1	457	-				0688343316844
 No Name Sliced Pickled Beets	67	1	16.7	0	13.3	3.3	0	183	-		30		0060383674977
-No Name Sour Pickled Onions	16	0.7	3.3	0	3.3	3.3		667	-		30		0060383781156
-Pace Mild Picante Salsa Sauce	22	0	4.4	0	2.2	2.2	0	556	-		45		0041565003242
+No Name Sour Pickled Onions	16	0.7	3.3	0	3.3	3.3		667	-		30		0060383781156	onion:4.3
+Pace Mild Picante Salsa Sauce	22	0	4.4	0	2.2	2.2	0	556	-		45		0041565003242	tbsp:22.5
 Patak's Mango Indian Style Pickle	167	0	13.3	15	3.3	3.3	1	4533	-				0069276312057
 Philadelphia Dill Pickle Dip	133	3.3	13.3	6.7	10		5	733	-		30		0068100896312
 Pica Pica Sauce original piri piri	150	0.7	3.3	15	0	0	1	533	-		30	1	0628942161292
 Pickled Raddish	36	0	10.7	0	7.1	3.6	0	1321	-				4902175222491
 President's Choice Bread & Butter Sucrés Sweet Pickles	107	0.4	25	0	21.4	0	0	571	-				0060383017712
 President's Choice Pico de gallo	50	0.7	3.3	4.2	1.7	1.7	0.3	283	-		60		0060383171018
-President’s Choice Beef Picadillo Enchil-layers	130	5.7	18.3	4	1	1.3	1.3	227	-		300		0060383103927
-Quaker Crispy Minis Spicy Dill Pickle Flavour Brown Rice Cakes	467	6.7	73.3	16.7		6.7	1.3	500	-		15		0055577191316
+President’s Choice Beef Picadillo Enchil-layers	130	5.7	18.3	4	1	1.3	1.3	227	-		300		0060383103927	bowl:300
+Quaker Crispy Minis Spicy Dill Pickle Flavour Brown Rice Cakes	467	6.7	73.3	16.7		6.7	1.3	500	-		15		0055577191316	rice cake:1.9
 Selection Sliced Beets Pickled	67	1	13.3	0	10	3.3	0	100	-				0059749885966
-Strub's Garlic Whole Dill Pickles	17	0.3	1.7	0	1.7	0	0	867	-		60		0067773190239
-Strubs Dill Pickle	8	0.3	1.7	0	1.7	0	0	867	-		60		0067773190291
-Strubs Pickled Banana Peppers	17	0.7	3.3	0	0	3.3	0	1433	-		30		0067773470119
-Sunshine Farms Organic Pickled Baby Dills	17	0.7	3.3	0	0	0	0	767	-		30		0625077850107
+Strub's Garlic Whole Dill Pickles	17	0.3	1.7	0	1.7	0	0	867	-		60		0067773190239	pickle:60
+Strubs Dill Pickle	8	0.3	1.7	0	1.7	0	0	867	-		60		0067773190291	pickle:60
+Strubs Pickled Banana Peppers	17	0.7	3.3	0	0	3.3	0	1433	-		30		0067773470119	ring:2
+Sunshine Farms Organic Pickled Baby Dills	17	0.7	3.3	0	0	0	0	767	-		30		0625077850107	pickle:15
 The Laughing Cow Dill Pickle Flavour Process Cheese Product	150	12	6	9	6	0	6	689	-		17		3073781207484
 Tomato pickle	217	3.3	13.3	16.7	6.7	0	3.3	5723	-				0785018012541
-Wonderful Pistachios Dill Pickle Pistachios	640	22	24	50	6	8	6	360	-		50		0014113702881
-Zesty Dill Pickle Twigz	500	7.1	71.4	17.9	0	0	1.8	679	-		28		0990484700339
+Wonderful Pistachios Dill Pickle Pistachios	640	22	24	50	6	8	6	360	-		50		0014113702881	tas se:100
+Zesty Dill Pickle Twigz	500	7.1	71.4	17.9	0	0	1.8	679	-		28		0990484700339	pretzel:1.6
 Ace Ciabatta Piccola	250	8	54	1	3		0.3	500	-				0628553071027
-Bick's Dill Pickles Garlic	12	0.5	2.4	0	0	0	0	878	-		41		0056595042208
-Foster's Pickled Asparagus Spears	33	3.3	3.3	0	3.3	0	0	630	-		30		0088566555127
-Prana MACHU PICHU Exotic Superfruit & Nuts Trail Mix	420	14	50	22	32	8	3	40	-		50		0877693003072
+Bick's Dill Pickles Garlic	12	0.5	2.4	0	0	0	0	878	-		41		0056595042208	piece:41
+Foster's Pickled Asparagus Spears	33	3.3	3.3	0	3.3	0	0	630	-		30		0088566555127	spear:10
+Prana MACHU PICHU Exotic Superfruit & Nuts Trail Mix	420	14	50	22	32	8	3	40	-		50		0877693003072	cup:150.2
 Carzan Local Meats Beef jerky - Spicy Dill Pickle	300	40	15	7.5	10	5	2.5	1800	-		20		0628942681851
 Casa Das Tias Creamy Dill Pickle Aïoli	600	0.7	6.7	60	0	0	3.3	467	-		15	1	0628176021676
 Choysco Pickled Ginger	18	0	3.6	0	0	0	0	536	-		28		8855363007942
-Far field farms Dill Pickle Roasted Edamame	423	42.3	19.2	19.2	3.8	15.4	3.8	577	-		26		0851335000087
+Far field farms Dill Pickle Roasted Edamame	423	42.3	19.2	19.2	3.8	15.4	3.8	577	-		26		0851335000087	bag:26
 Gårdschips Salsa Pico De Gallo	499	8.3	48	29	1.5	6.2	1.8	472	-				7350045596598
 Kraft Claussen Pickles Kosher Dill Wholes	13	0.7	0	0				700	-		30		0062639187743
 Piccadeli Crembi	484	6.2	75.8	17.1	31.7	0.6	9	189	-		32		6291003032080
-Pickle-Licious Crispy Pickle Flavored Cucumber Chips	400	8	74	9	50	8	4	660	-		50		0810059620391
+Pickle-Licious Crispy Pickle Flavored Cucumber Chips	400	8	74	9	50	8	4	660	-		50		0810059620391	cup:30
 Picnic Ciabatta	269	8.7	50	3.4	2.8	2.6	0.5	393	-				8720326042608
-Putter's Sweet & Spicy Pickle Chips	67	0.7	16.7	0	13.3	3.3	0	383	-		30		0066015020198
-Strubs Whole Dill Pickles	8	0.3	1.7	0	1.7	0	0	867	-		60		0067773190277
-Summerfresh Hummus Dill Pickle	333	6.7	20	26.7	3.3	3.3	1.7	700	-		30		0786200718999
+Putter's Sweet & Spicy Pickle Chips	67	0.7	16.7	0	13.3	3.3	0	383	-		30		0066015020198	slice:5
+Strubs Whole Dill Pickles	8	0.3	1.7	0	1.7	0	0	867	-		60		0067773190277	pickle:60
+Summerfresh Hummus Dill Pickle	333	6.7	20	26.7	3.3	3.3	1.7	700	-		30		0786200718999	tbsp:15
 Waterbridge The Mix Teddy Bear Picnic	375	7.5	85	0	70			25	-		40		0777034027050
 Arriba Spicy Dill Pickle Flavour	500	6	62	28	2	4	2	740	-				0066343242880
 Dill Pickle flavored Zippers	442	34.9	34.9	18.6	2.3	2.3	1.2	1093	-				0834450007193
@@ -423,54 +423,54 @@ Nature's Pick Cucumber	15	0.7	3.6	0.1	1.7	0.5	0	0	1		80		4088600352725
 Branston Piccalilli	123	0.8	26	0.8	22	0.5	0.2	800	4	101	100		5060336501287
 Picard Cheesecake au citron	338	6.3	39	17	30	0.5	10	204	4	330 407 412 415 440 500	85		3270160820290
 Pickerd Vanilleglasur	605	3.8	51	43	51	0	36	64	4	472c			40225159
-Trader Joe's Organic sweet bread & butter pickles	125	0	32.1	0	21.4			607	4		28		00912334
+Trader Joe's Organic sweet bread & butter pickles	125	0	32.1	0	21.4			607	4		28		00912334	chip:9.3
 Nature's pick Blueberries	58	0.9	10.6	0.3	10	2.4	0	1	1				4061462252266
 Picnic Ketjap manis	235	5.8	52	0	51	0	0	3960	4			1	8720326045517
 Bing Gre Korean Style Pickled Vegetables Kimchi	36	3.6	7.1	0	3.6	3.6	0	750	3		28		0798984728330
-Blue Diamond Almonds Bold Spicy Dill Pickle	607	21.2	7.1	52.9	3.5	10.6	3.5	459	4	260 330	28		0041570143575
+Blue Diamond Almonds Bold Spicy Dill Pickle	607	21.2	7.1	52.9	3.5	10.6	3.5	459	4	260 330	28		0041570143575	nut:1
 Edgell Chick Peas Picked & Soaked	85	4.5	15.7	1.3	0.3	3.8	0.2	130	3		75		9300462153889
 Franks Red hot dill pickle	0	0	0	0	0	0	0	3400	4	270 415	5	1	0041500012605
 Great Value Dill Pickle Ranch FlavoredSnack Mix	533	16.7	43.3	33.3	0	6.7	3.3	900	4	150c 270 327 330 412 415 466 621	30		0194346393671
 Grillo's Pickles Dill Chips	18	0	3.6	0	0	0	0	714	3				0858996005383
 Jeff's Garden Pickled Red Onions	71	0	14.3	0	10.7	0	0.1	143	4	392	28		0073214007271
 Kroger Spicy Dill Pickle Potato Chips	536	3.6	57.1	32.1	3.6	3.6	7.1	679	4	330	28		0011110096357
-Morton Canning pickling salt	0	0	0	0	0	0	0	39963	3		2		0024600010863
+Morton Canning pickling salt	0	0	0	0	0	0	0	39963	3		2		0024600010863	tsp:6
 Trader Joe's Pico De Gallo Salsa Mild	17	0	3.3	0	0	0	0	367	3		30		00939201
-Calavo de Mexico SA de CV Pico de Gallo Guacamole	133	3.3	8.3	11.7		5	1.7	350	3		30		0070740615239
+Calavo de Mexico SA de CV Pico de Gallo Guacamole	133	3.3	8.3	11.7		5	1.7	350	3		30		0070740615239	tbsp:7.5
 Mt. Olive Pickle Hamburger Dill Chips	0	0	0	0				917	4	102 211 433	28		0009300001304
-Shan (Private) Mixed Pickles	300	6.7	13.3	23.3	3.3	6.7	3.3	3167	3	260 330	30		0788821010025
+Shan (Private) Mixed Pickles	300	6.7	13.3	23.3	3.3	6.7	3.3	3167	3	260 330	30		0788821010025	tbsp:15
 Mt. Olive Pickle Sweet Gherkins	143	0	32.1	0	32.1			607	4	102 211 433	28		0009300000482
-National Mango pickle in oil	267	1.7	11.7	23.3	8.3	1.7	3.3	2100	3	202 223 260 330	30		0620514000688
-Del Monte Sweet pickle relish	133	0	33.3	0	33.3	0.5	0	833	4	150c 260 415 433	15		0041660105155
+National Mango pickle in oil	267	1.7	11.7	23.3	8.3	1.7	3.3	2100	3	202 223 260 330	30		0620514000688	tbsp:15
+Del Monte Sweet pickle relish	133	0	33.3	0	33.3	0.5	0	833	4	150c 260 415 433	15		0041660105155	tbsp:15
 Deutsche Kuche German style pickles	38	0.7	7.3	0.4	6.6	0.5	0.1	1488	3				4069366099017
 Majestic Picklery Smoky Bbq Bread & Butter Chips	107	0	25	0	25	0	0	607	4	100	28		0009300007542
-Pichai Fish-Sauce Nam pla	67	13.3	6.7	0	6.7	0	0	315	4	150c 260 330	15	1	8850213102006
-Planters Cashews Dill Pickle Flavored	607	14.3	32.1	46.4	7.1	3.6	8.9	571	4	330	28		0029000296732
-Valentina Salsa picante mexican sauce	0	0	0	0	0.3	0.1	0	2300	3		5		0097339000047
+Pichai Fish-Sauce Nam pla	67	13.3	6.7	0	6.7	0	0	315	4	150c 260 330	15	1	8850213102006	tbsp:15
+Planters Cashews Dill Pickle Flavored	607	14.3	32.1	46.4	7.1	3.6	8.9	571	4	330	28		0029000296732	piece:1.9
+Valentina Salsa picante mexican sauce	0	0	0	0	0.3	0.1	0	2300	3		5		0097339000047	tsp:5
 Costa Brava Chorizo Picante	356	21	2.7	29	2.1		11		-		100		8402001030239
-Heinz Pickle Tomato Ketchup	88	0	23.5	0	23.5	0	0	1000	4		17		01318009
-La Costeña Whole Jalapeño Pickled Peppers	17	0	6.7	0	3.3	3.3	0	700	3		30		0076397001289
-Milwaukee's Petite Dill Pickles	18	0	3.6	0				929	4	102 224 433	28		0054100172600
+Heinz Pickle Tomato Ketchup	88	0	23.5	0	23.5	0	0	1000	4		17		01318009	tbsp:17
+La Costeña Whole Jalapeño Pickled Peppers	17	0	6.7	0	3.3	3.3	0	700	3		30		0076397001289	piece:15
+Milwaukee's Petite Dill Pickles	18	0	3.6	0				929	4	102 224 433	28		0054100172600	pickle:9.3
 Olympia Pace dips medium picante	33	0	6.7	0	6.7	3.3		833	4		30	1	0041565000241
-Pace The Original Picante Sauce	33	0	6.7	0	6.7	3.3		833	4		30	1	0041565188345
+Pace The Original Picante Sauce	33	0	6.7	0	6.7	3.3		833	4		30	1	0041565188345	tbsp:15
 Pictsweet Farms Steam'ables Edamame with Sea Salt	122	9.5	13.5	3.4	2.7	4.1		324	3		74		0070560977715
-Prana Spicy Dill Pickle Edamame And Nut Mix	440	24	42	18	10	10	2	580	4	160c 296 306 330 500	50		0877693006172
-Sonoma Brinery Fresh Pickles Manhattan Style Whole Koshers	17	0	3.3	0	0	0	0	733	3		30		0883061000109
+Prana Spicy Dill Pickle Edamame And Nut Mix	440	24	42	18	10	10	2	580	4	160c 296 306 330 500	50		0877693006172	cup:150.2
+Sonoma Brinery Fresh Pickles Manhattan Style Whole Koshers	17	0	3.3	0	0	0	0	733	3		30		0883061000109	pickle:90.1
 Trader Joe's Pickled Jalapeño Pepper Slices	18	0	3.6	0	3.6	3.6	0	643	4		28		00784900
 Well done Pickled cornichons	34	0.4	7.8	0.7	6.1	0.3			-		100		2098765875917
 Wickles Wicked Pickle Chips	89	0	28.6	0	28.6	0.4	0	607	4	102	28		0635617000190
-Kühne Sweet & sour hand picked dill pickles	30	0.9	4.9	0.2	4.7	1.3	0.1	640	4		80		0039045402739
-La Costena Jalapenos green pickled jalapeno pepeprs	17	0	3.3	0	4.7	3.3	0.1	1233	3		30		0076397001128
-Mezzetta Pickled Red Onions	71	0	14.3	0	10.7	0	0	143	3	392	28		0073214009091
-Mt. Olive Simply Pickles, Bread & Butter Chips	107	0	25	0	25			786	4	433	28		0009300005319
+Kühne Sweet & sour hand picked dill pickles	30	0.9	4.9	0.2	4.7	1.3	0.1	640	4		80		0039045402739	piece:20
+La Costena Jalapenos green pickled jalapeno pepeprs	17	0	3.3	0	4.7	3.3	0.1	1233	3		30		0076397001128	pepper:15
+Mezzetta Pickled Red Onions	71	0	14.3	0	10.7	0	0	143	3	392	28		0073214009091	slice:2.3
+Mt. Olive Simply Pickles, Bread & Butter Chips	107	0	25	0	25			786	4	433	28		0009300005319	chip:4.7
 Oh Snap! Cool Beans Pickled Green Beans	30	0	6	0	2	2	0	1200	4	1520 211 433	50		0074329123412
 Pace The Original Picante Sauce Mild	33	0	6.7	0	3.3	3.3	0	833	4		30	1	0041565000173
 Pace dips hot picante	0	0	0	0	0	0		3400	4		5	1	0041565000296
 Picon california sweet roll	352	7	49.3	14.1	16.9	1.4	7	239	4	102 110 127 129 132 133 171 211 435 471 472e 927 927a	71		0035751117233
 Carl Kuhne Barrel pickles	18	0	3.6	0	3.6			536	4		28		0078192040562
-Great value, picante sauce, mild	32	0	6.5	0	3.2	3.2	0	710	4		31		0078742050126
+Great value, picante sauce, mild	32	0	6.5	0	3.2	3.2	0	710	4		31		0078742050126	tbsp:15.5
 Safeway Pickle slicers	107	0	25	0	21.4	0	0	607	4	102 433	28		0021130473366
-The Pictsweet Yam Patties	105	1.8	24.6	0	8.8	1.8	0	149	4	110 129	57		0070560941662
+The Pictsweet Yam Patties	105	1.8	24.6	0	8.8	1.8	0	149	4	110 129	57		0070560941662	patty:57
 Woodstock Organic Sliced Kosher Dill Pickles	18	0	3.6	0	0			295	4	414 415	28		0042563013677
 Zarrin Pickled Mixed Vegetables	18	0	3.6	0	0	3.6	0	750	3		28		0764363186015
 Great Value Sliced Dill Pickles	18	0	3.6	0	0	0	0	929	4	433			0078742232935
@@ -483,27 +483,27 @@ Grillo's Pickles Pickle de Gallo	17	0	3.3	0	0	0	0	533					0850011910023
 Pick-One Granola Original	427	13	51	19	27	8	3	85	-		100		7500326323096
 Pickles	24	0.7	4.9	0.2	4.8	0.5	0.1	1	-				8058269192440
 Picosos Spicy Tortilla Chips Habanero Lime	464	7.1	60.7	21.4	0	0	0	1607	-				0078732001435
-Reggano Dill Pickle Pasta Salad	350	10	70	1.2	2.5	2.5	0	1775	-		40		4061462589898
+Reggano Dill Pickle Pasta Salad	350	10	70	1.2	2.5	2.5	0	1775	-		40		4061462589898	cup:80
 Pickle Chips	0	0	0	0	0	0	0	1379	4	102 133 202 211 433	28		0021130473076
 Pictsweet Farms Vegetable fried Rice	141	3	25.9	3	3	1.5	0.4	467	4	330	135		0070560956468
 Quelly Picada rebozar	443	10	65	15	2.7	3.8	1.4	669	-		100		8411145201726
 Simple Truth Kosher Dill Pickle Spears	0	0	0	0				857	4	102 433	28		0011110153500
-Majestic Pickelry Maple Bourbon Pickles	107	0	25	0	25		0	786	4	100	28		0009300007566
+Majestic Pickelry Maple Bourbon Pickles	107	0	25	0	25		0	786	4	100	28		0009300007566	z:2.8
 Picnic Tomato Ketchup	96	1.3	22	0.5	19	1.1		669	-				8720326052393
 Tickles pickles Kimchi	21	1.2	1.6	0.5	1.2	2.3			-		100		0737452886103
 Hampton Farms Spicy Dill Pickle Peanuts	567	23.3	16.7	46.7	3.3	10	6.7	533	-		30		0081864224108
 INSPIRED TO COOK by Sainsbury's Pickled White Slaw	44	0.5	5.3	0.3	1.8	0.6	0.1		-				00455282
-Mt. Olive Clearly Pickles Kosher Dill Chips	7	0	1.8	0				929	-		28		0009300004466
-Preserved harvest Hot pickled garlic	107	0	25	0	21.4	0	0	0	-		28		0049646203802
+Mt. Olive Clearly Pickles Kosher Dill Chips	7	0	1.8	0				929	-		28		0009300004466	chip:5.6
+Preserved harvest Hot pickled garlic	107	0	25	0	21.4	0	0	0	-		28		0049646203802	clove:7
 Trader Joe's Organic sweet pickle relish	100	0	26.7	0	20		0	800	-				00693615
 Cirio Ceci Piccoli	122	6.5	15.9	2.6	0.8	4.8	0.4	0	-				80160380
 Nature's Pick Broccoli	31	2.6	6	0.3	1.6	2.4		30	-		80		4088600184739
 Spilva Pickles	7	0	1.4	0				1337	-				4770135205200
 Lays Fried Dill Pickle With Ranch Potato Chips	571	7.1	53.6	35.7	3.6	3.6	5.4	500	-		28		0028400733892
-Blue Diamond Almonds Nut Thins Dill Pickle	433	6.7	76.7	10	0	3.3	0	833	-		30		0041570158760
-Goldfish Spicy Dill Pickle Crisps	467	6.7	70	20	6.7	3.3	1.7	1033	-		30		0014100057079
-Jackson’s Olive Oil Dill Pickle Potatoe Chips	500	7.1	60.7	25	3.6	7.1	3.6	607	-		28		0810192260355
-Nestor’s Foods Organic Sweet Pickled Beets	35	2	9	0	5	2	0	67	-		100		0707595002166
+Blue Diamond Almonds Nut Thins Dill Pickle	433	6.7	76.7	10	0	3.3	0	833	-		30		0041570158760	cracker:1.8
+Goldfish Spicy Dill Pickle Crisps	467	6.7	70	20	6.7	3.3	1.7	1033	-		30		0014100057079	piece:0.7
+Jackson’s Olive Oil Dill Pickle Potatoe Chips	500	7.1	60.7	25	3.6	7.1	3.6	607	-		28		0810192260355	piece:4
+Nestor’s Foods Organic Sweet Pickled Beets	35	2	9	0	5	2	0	67	-		100		0707595002166	piece:25
 Tabitha Brown Dill Pickle Organic Popcorn	429	7.1	57.1	21.4	3.6	14.3	0	821	-		28		0085239926529
 Y Griega Hummus con picos	341	7.8	23.5	22.2	1.5	4.9	2.8	380	-		120		8432089118482
 Lime Pickle	67	3.3	10	0	3.3		0	7100	-				0785018012299
@@ -524,25 +524,25 @@ Nature's Pick Baby Spinach	19	2.6	0.2	0.6		1	0.1		-		76		4088600009575
 Sainsbury's Pickled gherkins	34	0.9	5.5	0.5	5.3	1.8	0.1	292	3				01758566
 Aldi Nature's Pick Raspberries	49	1.2	5.8	0.8	5.4	4.3	0.1	13	1		80		4088600192574
 MELIS Pickled Gherkins	23	1.6	3.9	0.1	1.5	2.5	0	1500		509			8699073290603
-Nature's pick Egg Noodles	152	5	30.8	1.5	0	1.6	0.2	97	3		204		4088600104751
+Nature's pick Egg Noodles	152	5	30.8	1.5	0	1.6	0.2	97	3		204		4088600104751	pack:408
 Sainsbury's Pickled cornichons	33	1	4.3	0.9	4.3	1.6	0.2	460	3	224			00286497
-Nature’s Pick Mini Bananas	89	1.1	22.8	0.3	12.2	2.6	0	2	1		62		4088600161150
+Nature’s Pick Mini Bananas	89	1.1	22.8	0.3	12.2	2.6	0	2	1		62		4088600161150	banana:62
 Bahlsen 10x Pickup Mini Original	510	6.6	63	25	36	2.8	14	192	4	322 330 450 500			4017100407567
 Manzanilla Picante	205	1.2	2.7	20.4	0		4.1	960	4	300 330 621 635			8437008051499
 Garner's Pickled Cabbage	70	1	15	0.5	14.5	2.2	0.1	720	3				5023746473247
 Sainsbury's Pickled Pink slaw	70	0.7	15.8	0.5	13.3		0.1	1	3				00455275
 By sainsbury's Pink Pickled Slaw	43	0.9	8.7	0.5	7.6		0.1	440	-				00391443
-Nature's Pick	55	0.8	11	0.5					-		90		4061462252136
+Nature's Pick	55	0.8	11	0.5					-		90		4061462252136	kiwi:90
 Piccolo organic kids	417	48	48	2.6	1.6	15	2		-				5060452492322
 Picard Tartelette au Chocolat et au Caramel Beurre Salé	456	4.7	53	25	34	1.7	17	204	4	322 440	65		3270160829873
 Sainsbury's Pickled Gherkins in Vinegar	25	0.9	4.4	0.5	3.4	1.4	0.1	228	3	224	40		00286473
 Piccolo Stars, Carrot & Multigrain	451	10.5	70	13.4	3.5	4.2	1.3	68	3		5		5060452491240
-Quorn 10 Picnic Eggs	250	14	18	13	1.8	4.4	1.4	440	4	160c 202 440 503	40		5019503047639
+Quorn 10 Picnic Eggs	250	14	18	13	1.8	4.4	1.4	440	4	160c 202 440 503	40		5019503047639	picnic egg:20
 Lidl Pickled green peppers	21	1.2	3.5	0	0.8	1.3	0	1288	3	211 224 330	100		4056489126300
 Bramwells Sweet Pickle	112	0.7	25	0.5	22		0.1	640	4	150c 260			4088600247649
 Coop Dill-icious Dill Pickle Flavour Crisps	525	7.2	63	26	1.3	4.7	2.3	300	4	160c 330	30		5000129399998
 Parsons Pickled Mussels 155G	97	14.4	3	2.7	0	0	0.4	590	3	260			50988242
-Rowntree's Rowntrees Pick & Mix Pouch 150g	346	0.1	84.8	0.1	53.5	0.5	0.1	90	4	100 141 160a 163 270 296 330 331 414 903	150		8445290094148
+Rowntree's Rowntrees Pick & Mix Pouch 150g	346	0.1	84.8	0.1	53.5	0.5	0.1	90	4	100 141 160a 163 270 296 330 331 414 903	150		8445290094148	bag:150
 Sarsons Sweet Pickled Onions	21	0.5	4.3	0.1	4.3	2	0	637	4	223 509 954	81		5060336502963
 Bahlsen Pick Up Salted Caramel	502	6.1	64	24	36	2.8	13	275	4	322 330 422 450 500	28		4017100283321
 Heinz Pickle Flavoured Ketchup imp	104	1.2	23	0.1	23		0	708	4		15		8715700125763
@@ -562,7 +562,7 @@ Klostergarten Mixed Pickles	42	1	7.2	0.2	6.9		0.1	512	4	220 300 330			29043194
 Pickwell Farms Diced Tomatoes	21	0.8	4.1	0	2.5	0.8	0	12	1	330	121		0051933048904
 Pickwell Farms Golden Sweet Whole Kernel Corn	60	1	9	0.5	2	1	0	10	3		125		0051933010406
 Van Holten's Pickle Tin-A Pouch Dill Flavored Big Papa	0	0	0	0	0		0	1321	4	102 202	20		0038200000902
-Talk O' Texas Okra Pickles	18	0	3.6	0	0	0	0	1393	4	433	28		0070573555559
+Talk O' Texas Okra Pickles	18	0	3.6	0	0	0	0	1393	4	433	28		0070573555559	piece:14
 Dr. Picks Nachos Extremos	481	5.6	62.8	24				1770	3		25		7771259690450
 Glico Winter Chocolate Picky	510	8.7	60.4	23.9	33.2	2.8	2.9	194	4				4901005010529
 Love Beets Perfectly Pickled Beets	59	1.2	12.9	0	9.4	2.4	0	71	3	202	85		0858760006547
@@ -570,15 +570,15 @@ Sol&Mar Picos- Wholemeal Breadsticks	326	8.7	62.2	3.4	1.4	6.2	0.5	1363	3				4335
 Pick'd Orange Juice With Pulp	28	0.6	5.6	0.2	3.9		0.1	2	3	202	250	1	4061461158323
 Pickwell Farms No Salt Added Tomato Sauce	15	1	3	0	2	1	0	10	4	330	61		0051933049000
 Pics Natural Creamy Peanut butter	594	25	21.9	50	6.2	9.4	7.8	391	3		32		0041735031303
-Pics Pitted Dates	325	2.5	80	0	62.5	7.5			1		40		0041735033345
+Pics Pitted Dates	325	2.5	80	0	62.5	7.5			1		40		0041735033345	date:6.7
 Rekolte Pickled Jalapeno Peppers	20	0.4	4.5	0	0	0	0	0		260 330 509			8682397562099
 Van Holtens Garlic Joe pickle	0	0	0	0	0	0	0	148	4	102 202 211			0038200091252
-Wegman's Dill Pickle Hummus	233	6.7	6.7	23.3	6.7	6.7	6.7	833	4	260 296 330	30		0077890544280
-Baycliff Natural Pickled Ginger	200	0	46	0	33	0	0	65	3		15		0047834065058
+Wegman's Dill Pickle Hummus	233	6.7	6.7	23.3	6.7	6.7	6.7	833	4	260 296 330	30		0077890544280	tbsp:15
+Baycliff Natural Pickled Ginger	200	0	46	0	33	0	0	65	3		15		0047834065058	tbsp:15
 Garner's Pickled Eggs	127	12.7	1	8	0.2	0	2.6	3745	3				5023746473377
 Nature's Pick Orange	46	0.8	8	0.2	7.6	2.7	0	2	1				4088600023281
 Picnic Voorgegaarde kipschnitzel	223	14	17	11	0.6	0	2.2	400	3	392	100		8719218012454
-Pics Quick Rolled Oats	375	12.5	67.5	6.2	0	10	0	0	1		40		0041735057662
+Pics Quick Rolled Oats	375	12.5	67.5	6.2	0	10	0	0	1		40		0041735057662	cup:121.2
 Aldi Pickled sliced beetroot	24	1	3.8	0.1	3.8	2	0		4	202 260 954	40		4061459011975
 Cvs Pharmacy Flavor-infused sprouted almonds, zesty dill pickle	571	25	6.3	39.3	3.6	21.4	3.6	821429	4		28		0050428074978
 Kedainiu Konservai Pickled Cucumbers In Brine	9	0.4	2.5	0	1.2	0.2	0	375	3	260	80		4770583201335
@@ -590,11 +590,11 @@ Aunt Nellies whole PICKLED BEETS	56	0	13.9	0	13.9	0	0	208	4		36		0044300054660
 Ayoh Dill Pickle Mayo	429	0	0	50	0	0	3.6	607	4	330 334 415	14		0850062339033
 Bedekar Mixed Pickle	90	5	10	5	0	8	0	6000	3		10		0694642113121
 Bloom Fresh Premium Hand Picked Goldenberries	75	1.9	15.9	0	8.4	14	0	9			107		0894764002352
-Caulipower Dill Pickle Pizza	250	8.8	30.6	10.6	2.5	1.2	3.8	550	4	341 415 450 500	160		0854934007358
+Caulipower Dill Pickle Pizza	250	8.8	30.6	10.6	2.5	1.2	3.8	550	4	341 415 450 500	160		0854934007358	pizza:320
 Cleveland Kitchen Dill Pickle Kraut	18	0	3.6	0	0	0	0	857	3		28		0883061000574
 Cleveland Kitchen Hot-N-Spicy Pickles Pickle Bites	10	1	2	0	1		0	758	4	211	99		0859774007513
 Corn Nuts Kicking’ Dill Pickle	464	7.1	71.4	16.1	0	3.6	3.6	714	4	296 330 621	28		0071159354528
-Crispers Dill pickle	484	6.5	67.7	22.6	3.2	3.2	6.5	742	4	150c 223 262 322 330 500 621	31		0044000086848
+Crispers Dill pickle	484	6.5	67.7	22.6	3.2	3.2	6.5	742	4	150c 223 262 322 330 500 621	31		0044000086848	cracker:1.3
 Great Gherkins Bread and Butter pickle chips	107	0	25	0	25	0	0	786	4	433 509	28		4061461972202
 M&S Food Pickled red onions	101	0.4	23.6	0.1	23.6	1.8	0	150	3		30		29055845
 Miss Vickie's Spicey Dill Pickle Kettle Chips	536	7.1	60.7	28.6	3.6	3.6	3.6	500	4	160c 330	28		0028400761772
@@ -603,50 +603,50 @@ Pick Original Hungarian Salami	524	25	0.5	47	0.5		19	1680	3	250			5998003186690
 Pickd Mango Chunks	57	0.7	15	0.4	13.6	1.4	0	0	1		140		0695058131174
 Pico Salted Caramel dark chocolate	540	3.5	55	33	53	5	19	150	4		20		9340784001925
 Pics Blue Corn Tortilla Chips	464	10.7	64.3	21.4	0	7.1	1.8	179	-				0041735074317
-Pics Classic Pinto Beans	85	4.6	15.4	0	0.8	3.8	0	269	3	385	130		0041735091888
+Pics Classic Pinto Beans	85	4.6	15.4	0	0.8	3.8	0	269	3	385	130		0041735091888	cup:260
 Pictsweet farms vegetables for grilling	61	1.4	10.8	1.4	4.1		0	419	4				0070560976640
 Prana Machu Pichu	433	13.3	50	23.3	15.3	5.3	2	33	3		15		0877693001719
 Rold Gold Selects Dill Pickle Pretzel Twists	464	7.1	71.4	12.5	3.6	0	1.8	1036	4		28		0028400758833
-Safie Crispy dill pickled carrots	18	0	3.6	0	3.6	2	0	1107	3		28		0041798001916
+Safie Crispy dill pickled carrots	18	0	3.6	0	3.6	2	0	1107	3		28		0041798001916	piece:14
 Simple Truth Protein Crisp Crackers, Dill Pickle, Naturally Flavored, Non GMO	400	33.3	36.7	20	3.3	20	1.7	1467	4	270 330 415	30		0011110157164
 Southern Grove Dill Pickle flavored cashews	571	0	28.6	50	7.1	7.1	8.9	321	4	296 330	28		4069365563694
 Specially Selected Crispy stuffed Shrimp -Dill Pickle Ranch	278	6.9	27.8	15.3	2.8	1.4	2.8	958	4	100 296 406 415 450 461 500	72		4061464689862
 SuckerPunch Classic Kosher Dill Pickle Pack Chip Cut	15	0	2.9	0	1.5	0	0	485	3		68		0859994006686
-The Pictsweet Cut Okra	36	1.2	7.1	0	2.4	2.4	0	24	1		84		0070560855051
+The Pictsweet Cut Okra	36	1.2	7.1	0	2.4	2.4	0	24	1		84		0070560855051	cup:112
 Waitrose Ploughman's Pickle	143	0.6	33.7	0.5	28.2	2.4	0	400	4	150a	20		5000169550427
 Waitrose Sardine piccanti	224	24.6	0.5	13.7	0	0.2	3.4	248	3				5000169035108
-Woodstock Bread & Butter Pickle Chips	107	0	25	0	21.4	0	0	357	3		28		0042563013646
+Woodstock Bread & Butter Pickle Chips	107	0	25	0	21.4	0	0	357	3		28		0042563013646	piece:8
 Yee Haw Pickle No Frills Dills	18	0	3.6	0	0	0	0	400	3		28		0851266004000
 Aunt Nellie's Pickled Beets & Onions	52	0	13.8	0	13.8	0	0	207	4		29		0044300054684
-Big Mama Pickled Sausage	346	10.8	2.2	30.3	0	0	0	1514	4	129 250 316	68		0026200392905
-Boar's Head Kosher Dill Pickle Spears	18	0	3.6	0				714	4	211	28		0042421064865
-Brunckhorst's Boar'S Head, Kosher Dill Half-Cut Pickles	18	0	3.6	0	0		0	714	4	211	34		0042421064889
+Big Mama Pickled Sausage	346	10.8	2.2	30.3	0	0	0	1514	4	129 250 316	68		0026200392905	sausage:68
+Boar's Head Kosher Dill Pickle Spears	18	0	3.6	0				714	4	211	28		0042421064865	spear:28
+Brunckhorst's Boar'S Head, Kosher Dill Half-Cut Pickles	18	0	3.6	0	0		0	714	4	211	34		0042421064889	pickle:68
 Campbell's Pace Picante	33	0	6.7	0	3.3	3.3	0	833	4		30	1	0041565000197
 Clamato Picante tomato cocktail	25	0.4	5.4	0	4.6	0.4	0	329	4	129 330 627 631	240	1	0014800512755
-Del Monte Sliced Pickled Beets	71	0.8	17.3	0	16.5	1.6	0	189	4		127		0024000014096
-Domaine Picard Jambon à l'ancienne	122	23	0.5	3.1	0.5	0	1.4	800	4	160c 250 261 262 316 326	32		01595234
+Del Monte Sliced Pickled Beets	71	0.8	17.3	0	16.5	1.6	0	189	4		127		0024000014096	cup:254
+Domaine Picard Jambon à l'ancienne	122	23	0.5	3.1	0.5	0	1.4	800	4	160c 250 261 262 316 326	32		01595234	slice:32
 Food Lion Kosher Dill Pickle Slices	50	0	12.6	0	0		0	3	4	102 211 433	28		0035826029836
 Food Lion Kosher Dill Pickle Spears	18	0	3.6	0	0		0	929	4	102 211 433	28		0035826029850
-Freshness Guaranteed Potato Salad Amish with sweet pickle and egg	179	2.1	21.4	8.6	0	0	0	279	4	202 211 330 385 415	140		0078742132334
-Kettle KRINKLE CUT Potato Chips Dill Pickle	536	7.1	57.1	32.1	0	3.6	3.6	446	4	330	56		0084114112484
-Kindling Protein Pretzels Dill Pickle	130	8	16	4.5	1	3	0	490	4	330	30		0850067402015
+Freshness Guaranteed Potato Salad Amish with sweet pickle and egg	179	2.1	21.4	8.6	0	0	0	279	4	202 211 330 385 415	140		0078742132334	cup:280
+Kettle KRINKLE CUT Potato Chips Dill Pickle	536	7.1	57.1	32.1	0	3.6	3.6	446	4	330	56		0084114112484	bag:56
+Kindling Protein Pretzels Dill Pickle	130	8	16	4.5	1	3	0	490	4	330	30		0850067402015	piece:1.7
 Little Bellies Organic Berry Yoghurt Pick-Up Sticks	416	8.2	62.5	13.9	8.3	4.3	1.3	21		392			9337824003650
 Mt. Olive Pickle Pepperoncini	50	0	12.6	0	0		0	5669	4	102 211 222 330	28		0009300000895
 Mt. Olive Simply Pickles Kosher Petite Dills	27	0.9	3.9	0.2	1.1	1.6	0.1	528	4	433	28		0009300005234
-Oh Snap! Kosher Dill Whole Pickle	12	0	7.1	0	0	0	0	2036	4	211 433	28		0074329123368
+Oh Snap! Kosher Dill Whole Pickle	12	0	7.1	0	0	0	0	2036	4	211 433	28		0074329123368	pickle:28
 Park Street Deli Fried Pickle & Ranch Dip	167	3.3	6.7	13.3	3.3	0	8.3	867	4	202 211 410 415 428	30		4061461404024
 Pics Sweet Gherkins	7	0	0	0	0	0	0	607	4	433 955			0041735056863
-Pictsweet Farms Butternut Squash	54	1.2	14.5	0	2.4	1.2	0	0	1		83		0070560863018
+Pictsweet Farms Butternut Squash	54	1.2	14.5	0	2.4	1.2	0	0	1		83		0070560863018	cup:110.7
 Pictsweet Farms Halved Brussels Sprouts, Butternut Squash & Onions	52	2.1	11.3	0	3.1	3.1	0	15	1		97		0070560970952
 Rick's Picks Snacking Pickles - Cumin Lime Dill Pickle Spears	20	0	3.9	0	3.9	2	0	824	4		51		0184706000769
 Roland Baby Corn Pickled	54	0	10.7	0	7.1			750	3		28		0041224451407
-Shirakiku Pickled Plums	71	0	17.9	0	3.6	3.6	0	4286	4	129 202 621	20		0074410120115
-Smackin' Dill Pickle Flavored Sunflower Seeds	667	24.2	21.2	51.5	3	9.1	6.1	939	4	330 621 627 631	33		0860008266279
+Shirakiku Pickled Plums	71	0	17.9	0	3.6	3.6	0	4286	4	129 202 621	20		0074410120115	piece:10
+Smackin' Dill Pickle Flavored Sunflower Seeds	667	24.2	21.2	51.5	3	9.1	6.1	939	4	330 621 627 631	33		0860008266279	tbsp:16.5
 Taste Of Inspirations Medium Pico de Gallo Salsa	7	0	3.3	0	3.3	0	0	417	4	202 211 270 330 415			0725439801430
 Tesco Sweet Pickled Whole Beetroot	31	0.9	5.7	0.1	5.7	2	0	44			221		5000119108869
-Trader Joe's Dill Pickle Mustard	0	0	0	0	0	0	0	1000	4		5		00713450
+Trader Joe's Dill Pickle Mustard	0	0	0	0	0	0	0	1000	4		5		00713450	tsp:5
 Trader Joe's Mango Pineapple Pico de Gallo Salsa	33	0	10	0	6.7	0	0	267	3		30		00820776
-Trader Joe's Pico de Gallo Salsa Hot	32	0	6.5	0	3.2	3.2	0.1	274	4		31		00944854
+Trader Joe's Pico de Gallo Salsa Hot	32	0	6.5	0	3.2	3.2	0.1	274	4		31		00944854	tbsp:15.5
 Walmart Mild Pico De Gallo	17	0	7.1	0	3.6	1.9	0.1	321	4		28		0681131276344
 Woodstock Kosher Dill Pickles	0	0	1	0	0	0	0	290	4	414 415	28		0042563013660
 Bubbies Baby Kosher Dill Pickles	50	0	12.6	0	0	0	0	4	3		28		0038261857354
@@ -655,64 +655,64 @@ Food Club Hamburger Pickle Chips	0	0	0	0	0	0.3	0	1379	4	102 133 433	28		00368001
 Goya Hot Pickled Peppers	0	0	0	0	0	0	0	60	3	222	5		0041331038546
 Inka Crops Plantain Chips Chile Picante	500	3.6	67.9	25	3.6	7.1	3.6	508	4	330	28		0819046000109
 Mezzetta Giardiniera pickled vegetables	16	0	3.1	0	0	0	0	1302	4	222	32		0073214001026
-Mrs. Wages Pickling salt	0	0	0	0	0		0	39375	3		2		0072058846824
+Mrs. Wages Pickling salt	0	0	0	0	0		0	39375	3		2		0072058846824	tsp:6.4
 Mt. Olive Pickle Sandwich Stuffers	88	0	21.2	0	21.2	0.3	0	600	4	102 211 636	28		0009300000673
 Pace Foods Pace dips medium picante	33	0	6.7	0	3.3	3.3	0	833	4		30	1	0041565000586
-Pictsweet Farms Baby Lima Beans	133	7.2	25.3	0.6	1.2	6	0	6	1		83		0070560831086
-Pictsweet Mixed vegetables	68	2.3	14.8	0	4.5	3.4	0	23	1		88		0070560979115
-Pictsweet, chopped collard greens	40	2.3	5.7	0		3.4		23	1		87		0070560876773
+Pictsweet Farms Baby Lima Beans	133	7.2	25.3	0.6	1.2	6	0	6	1		83		0070560831086	cup:166
+Pictsweet Mixed vegetables	68	2.3	14.8	0	4.5	3.4	0	23	1		88		0070560979115	cup:132
+Pictsweet, chopped collard greens	40	2.3	5.7	0		3.4		23	1		87		0070560876773	cup:87
 Shoprite Sweet Pickle Relish	133	0	26.7	0	13.3	0.2	0	600	4	102 211 415 433	15		0041190005932
 Goya Salsa Picante Hot Sauce	0	0	0	0	0			2500	4	129 466	5		0041331038553
 A.M. Braswell Jr Pickled Garlic	133	6.7	30	0	3.3	0	0	1300	3	202 211 338	30		0041695392636
 Amish Wedding Foods Sweet Dill Pickles	89	0	21.4	0	7.1	0	0	571	3		28		0049646900749
 Big John's Pickled Eggs	140	16	2	8	0	0	3	640	4	127 129 211 330	50		0030561402012
-Clancy’s Dill Pickle Popcorn	536	7.1	50	35.7	3.6	7.1	5.4	714	-		28		4061464692299
+Clancy’s Dill Pickle Popcorn	536	7.1	50	35.7	3.6	7.1	5.4	714	-		28		4061464692299	cup:14
 Co-op Cheese and Pickle Sandwich	273	11.8	29.2	11.1	5.9	2.7	6.6	533	-		144		5000129339536
 Deep Amba Haldar Fresh Turmeric Pickle	62	0	12.5	0	0	0	0	5000	3	211 260	16		0011433159760
 Deep Mango Titbit Katki Pickle	300	0	80	0	65	0	0	800	3		20		0011433117081
 Full Circle Organic Sweet Bread & Butter Pickle Slices	107	0	25	0	25	0.2	0	321	4		28		0036800115118
 Goya Octopus In Pickled Sauce	195	14.2	10.6	10.6	0	0	0.9	257	3		55		0041331036382
 Katie Farms Pickled Okra	54	3.6	10.7	0	0	0	0	893	4		28		0040232071010
-Kroger Pickles	0	0	0	0	1	0.3	0	1552	4	100 414	28		0011110161321
+Kroger Pickles	0	0	0	0	1	0.3	0	1552	4	100 414	28		0011110161321	pickle chip:2.8
 Kroger Sliced Pickled Beets	71	0	14.3	0	14.3	0	0	179	4		28		0011110805270
 Meijer Pickled Sliced Beets	71	0	14.3	0	14.3	0	0	179	4		29		0041250941705
 S&W Premium Sliced Pickled Beets	55	0.8	13.4	0	11	1.6	0	213	3		127		0011194276720
 Signature Kitchens Pickled Sliced Beets	190	0	47.6	0	47.6	0	0	1	4		29		0021130332199
-Signature Select PICS Mixed Vegetables	467	6.7	60	23.3	6.7	6.7	0	733	3	223 341 500 503	15		0021130306541
+Signature Select PICS Mixed Vegetables	467	6.7	60	23.3	6.7	6.7	0	733	3	223 341 500 503	15		0021130306541	cracker:5
 Asda Piccallilli	91	0.8	20	0.5	17	0.5	0.1	92	4	202 223 260			5054070839287
 Fir Cracker The Original Firecracker' pickled sausages	235	16.2	4.4	17.6	0	2.9	5.1	2206	4	129 316			0026200322001
 Garners Gin Pickled Gherkins	42	0.7	9	0.5	8.3	1.4	0.1	656	-				5012427310704
 Gerber Simply Pick-Ups Chicken Parmesan Ravioli	94	3.9	13.3	2.3	3.1	1.6	0.8	195	4	407	128		0015000009236
 Great Value Dill Pickle Spears	39	1.3	5.7	0.4	1.3	2.5	0.2	105	4	211 433	28		0078742233048
-Jmd Matouk's, Hot Pepper Sauce, Salsa Picante	0	0	0	0	0			1800	4	102 202 415	5	1	0036494020347
+Jmd Matouk's, Hot Pepper Sauce, Salsa Picante	0	0	0	0	0			1800	4	102 202 415	5	1	0036494020347	tsp:5
 Lays Dill pickle chips	536	7.1	53.6	35.7	3.6		5.4	750	4				0028400312837
 Meijer Shredded Pickles	0	0	0	0	0		0	0	4	211	28		0708820401938
 National Foods Crushed Pickle Mixed In Oil	267	0	0	23.3	0	6.7	0	1400	-				0620514015699
 Oh Snap! Sassy Bites Sweet N' Spicy Pickle Snack	54	0	13.3	0	12.2	0	0	469	-			1	0074329123252
-Park Street Deli Dill Pickle Hummas	161	3.6	14.3	8.9	3.6	3.6		571	4	330	28		4099100225709
+Park Street Deli Dill Pickle Hummas	161	3.6	14.3	8.9	3.6	3.6		571	4	330	28		4099100225709	tbsp:14
 Piccolo Fruit & Grain Bakes	386	5.3	68	9.5	27	3.7	1.8	60	-				5060452492469
 Pick Me Up Provisions Granulated Sugar	375	0	100	0	100	0	0	0	2		8		0718103443418
-Pickled eggs	120	10	2	6			2	640	4	127 129 211 330	50		0030561400018
+Pickled eggs	120	10	2	6			2	640	4	127 129 211 330	50		0030561400018	egg:50
 PictSweet Farms Seasoned Vegetables for the Air Fryer Red Potatoes, Onions & Sweet	104	1	15.6	4.2	1	1	0.5	406	4		96		0070560901512
 Pictsweet Farms Sweet Potatoes	85	1.7	20.3	0	4.2	3.4		55	1		118		0070560970600
 Tesco Pickled onions	14	0.4	2	0.2	1	1.8	0	252	4	223	50		5010204029184
-Tijuana Mama Pickled Sausage	191	11.8	2.9	14.7	1.5		5.1	824	4	129 180 316	68		0026200391908
-Utz Fried Dill Pickle Potato Chips	536	7.1	53.6	32.1	3.6	3.6	8.9	607	3	330	28		0041780190215
+Tijuana Mama Pickled Sausage	191	11.8	2.9	14.7	1.5		5.1	824	4	129 180 316	68		0026200391908	sausage:68
+Utz Fried Dill Pickle Potato Chips	536	7.1	53.6	32.1	3.6	3.6	8.9	607	3	330	28		0041780190215	chip:1.4
 Walmart Hot Pico De Gallo	36	0	7.1	0	3.6	0	0	321					0681131276351
 Whole Baby Dill Pickles	10	0	1.9	0	1	0	0	1095	3				0049646900848
 Aunt Nellie's Baby Whole Pickled Beets	50	0	13.3	0	13.3	0	0	200	4		30		0044300054677
-Ba-Tampe Hour sour pickles	18	0	3.6	0	0	0	0	821	3	202	28		0074301001004
+Ba-Tampe Hour sour pickles	18	0	3.6	0	0	0	0	821	3	202	28		0074301001004	pickle:84.8
 Bale Sandwiches & Bakery Pickled Vegetables	89	0	21.4	0	17.9	0	0	679	-		28		0037481003879
 Clancy's (Aldi) Spicy Dill Pickle Potato Chips	536	3.6	57.1	32.1			5.4	714	4	330	28		4061464485556
-Deep River Snacks New York Spicy Dill Pickle Kettle Cooked Potato Chips	500	7.1	50	32.1	0	3.6	0	643	-		28		0850668000511
+Deep River Snacks New York Spicy Dill Pickle Kettle Cooked Potato Chips	500	7.1	50	32.1	0	3.6	0	643	-		28		0850668000511	chip:1.6
 El Mexicano Snack Style Pickled Pork Skins	100	10.7	0	5.4	0	0	0	507		330	57		0042743170978
-El yucateco, salsa picante de chile habanero hot sauce	0	0	0	0	0		0	1800	4	129 330 385 415	5	1	0816493010132
+El yucateco, salsa picante de chile habanero hot sauce	0	0	0	0	0		0	1800	4	129 330 385 415	5	1	0816493010132	tsp:5
 Famous Dave's Sweet 'n Spicy Pickle Spears	89	0	21.4	0	17.9	0.4	0	607	4	100 433	28		0780993613080
-Farmhouse Culture Garlic dill pickle crunchy kraut wild fermented cabbage	17	0	3.3	0	0	0	0	579	3		30		0850273005031
+Farmhouse Culture Garlic dill pickle crunchy kraut wild fermented cabbage	17	0	3.3	0	0	0	0	579	3		30		0850273005031	tbsp:15
 Food Lion Kosher Baby Dill Pickles	18	0	3.6	0	0		0	929	4	102 211 433	28		0035826077707
 Foster's Pickled Products Asparagus Original	33	3.3	3.3	0	3.3		0	630					0088566555189
 Gerber Graduates pasta pickups chicken and carrot ravioli	82	3.5	14.1	1.2	1.2	1.2	0	227	4	1400 407 412 415			0015000009038
-Great Value Hamburger Dill Chips Pickles	18	0	3.6	0				929	4	211 433	28		0078742232973
+Great Value Hamburger Dill Chips Pickles	18	0	3.6	0				929	4	211 433	28		0078742232973	chip:5.6
 H-E-B Dill pickle chips	536	3.6	57.1	32.1	0	3.6	8.9	679	4	296 330			0041220208111
 Hannaford Kosher Dill Pickle Spears	18	0	3.6	0	0	0	0	929	4	102 211 433	28		0041268115266
 Hannaford Polish Dill Pickle Spears	18	0	3.6	0	0	0	0	929	4	102 211 433	28		0041268115259
@@ -725,52 +725,52 @@ La Morena Sliced Green Pickled Jalapeno Peppers	10	0	2	0	1		0	480	3		30		0727452
 Mt. Olive Mt olive simply pickles kosher dill sandwich stuffers	0	0	0	0	0	0	0	929	4	433	28		0009300005296
 Mt. Olive PicklePak Kosher Dill Petites	10	0	2	0				1100	4	102 202 211 433	51		0009300100120
 Pace dips mild picante	33	0	6.7	0	3.3	3.3	0	833	4		30	1	0041565000579
-Pickapeppa sauce	100	0	20	0	20	0	0	1000	3		5	1	07215551
-Picky Bars Ah, Fudge Nuts!	422	15.6	51.1	17.8	28.9	6.7	3.3	244	3	306	45		0853982004265
+Pickapeppa sauce	100	0	20	0	20	0	0	1000	3		5	1	07215551	tsp:5
+Picky Bars Ah, Fudge Nuts!	422	15.6	51.1	17.8	28.9	6.7	3.3	244	3	306	45		0853982004265	bar:45
 Pics 1% Low Fat Milk	44	3.2	5.2	1	4.8	0	0.6	52	1		240	1	0041735133250
-Pics Hummus	214	7.1	14.3	16.1	3.6	3.6	1.8	411	4	330 412	28		0041735094315
+Pics Hummus	214	7.1	14.3	16.1	3.6	3.6	1.8	411	4	330 412	28		0041735094315	tbsp:14
 Pics Solid White Tuna in Water	126	24.2	0	3.2	0	0	1.1	284	-		95		0041735064882
 PictSweet Farms Broccoli Florets, Cauliflower & Carrots	45	1.5	8.9	0	3	3	0	52	1		82		0070560978118
-PictSweet Farms Vegetables for Roasting Sweet Potato, Cauliflower, Brussels Sprouts	51	2	11.2	0	3.1	3.1	0	41	1		98		0070560970853
-Pictsweet Farms Red Potatoes, Carrots, Onions & Zucchini	73	1	12.4	0	3.1	2.1	0	26	1		97		0070560970815
+PictSweet Farms Vegetables for Roasting Sweet Potato, Cauliflower, Brussels Sprouts	51	2	11.2	0	3.1	3.1	0	41	1		98		0070560970853	cup:98
+Pictsweet Farms Red Potatoes, Carrots, Onions & Zucchini	73	1	12.4	0	3.1	2.1	0	26	1		97		0070560970815	cup:97
 Pictsweet Skillet Broccoli & Cauliflower	49	2.4	7.3	1.2	2.4	2.4	0	451	-				0070560902069
-Poshi Sliced Dill Pickles	11	1.1	2.3	0	0	1.8	0	800	-		56		0857513007633
+Poshi Sliced Dill Pickles	11	1.1	2.3	0	0	1.8	0	800	-		56		0857513007633	package:56
 Princess Pickled Asparagus	36	3.6	7.1	0	0		0	643					0895521000390
 Signature Select Pickle Chips Hamburger Dill	0	0	0	0	0	0	0	1379	4	102 133 202 211 433	28		0021130473151
-Snack Club Hidden Valley Ranch And Dill Pickle Snack Mix	533	16.7	43.3	33.3	3.3	6.7	3.3	900	4	150a 270 330 412 415 466 621	30		0087076519414
+Snack Club Hidden Valley Ranch And Dill Pickle Snack Mix	533	16.7	43.3	33.3	3.3	6.7	3.3	900	4	150a 270 330 412 415 466 621	30		0087076519414	cup:120
 Sprouts Farmers Market Organic Baby Pickles Kosher Dill	0	0	0.4	0	0	0	0	929	4				0646670515835
-StarKist Tuna Salad Kit Dill Pickle Flavor	216	10.8	22.5	8.8	4.9	1	3	598	4	260 262 322 330 341 415 500 503	102		0080000523129
+StarKist Tuna Salad Kit Dill Pickle Flavor	216	10.8	22.5	8.8	4.9	1	3	598	4	260 262 322 330 341 415 500 503	102		0080000523129	kit:102
 Street Deli Pico de Gallo Medium	24	0.6	4.7	0	2.4	1.2	0	141	3		85		4061462389221
-Suckerpunch Sweet Spiced Bread & Butter Pickle Chips	107	0	25	0	17.9		0	196	3		28		0859994006013
+Suckerpunch Sweet Spiced Bread & Butter Pickle Chips	107	0	25	0	17.9		0	196	3		28		0859994006013	chip:6.2
 The Pickle Juice Company food bxof	0	0	0	0	0	0	0	342	4	102 433	240	1	0183633000088
-The Pictsweet Brussels sprouts	59	3.5	10.6	0	2.4	3.5	0	18	1		85		0070560929110
-The Pictsweet Chopped green peppers	30	1.2	6	0	3.6	1.2	0	6	1		83		0070560968287
-Tillen Farms Pickled Dilly Beans Spicy	17	0	3.3	0	3.3		0	733	3		30		0087754120024
-Trader Joe's Dill Pickle Spears	0	0	1.8	0	1.3	1.8	0.2	1036	4		28		00548670
+The Pictsweet Brussels sprouts	59	3.5	10.6	0	2.4	3.5	0	18	1		85		0070560929110	sprout:17
+The Pictsweet Chopped green peppers	30	1.2	6	0	3.6	1.2	0	6	1		83		0070560968287	cup:110.7
+Tillen Farms Pickled Dilly Beans Spicy	17	0	3.3	0	3.3		0	733	3		30		0087754120024	cup:120
+Trader Joe's Dill Pickle Spears	0	0	1.8	0	1.3	1.8	0.2	1036	4		28		00548670	spear:37.3
 Trader Joe's Pickled Red Onions	54	0	12.5	0	7.1	0	0	0	4		28		00835312
 Trader Joe's Popcorn in a Pickle	536	7.1	53.6	32.1	0	10.7	3.6	893	4	330	28		00554282
 Trader Joe's Spicy Kosher Dill Pickles	18	0	3.5	0	0	3.6	0	634	3	260 330	28		00701907
 Winco Foods Sandwich Sliced Dill Pickles	18	0	3.6	0	0		0	929	4	102 433	28		0070552700284
 Winco Foods Whole Kosher Dill Pickles	18	0	3.6	0	0		0	929	4	102 133 433	28		0070552700130
 Zarrin Pickled garlic	54	2.7	13.5	0	5.4	3.6	0	432			28		0764363180761
-Bnei-Darom Pickled Hot Peppers	20	0.9	5	0.1	0	0	0	2572	3	260	28		7290002015666
+Bnei-Darom Pickled Hot Peppers	20	0.9	5	0.1	0	0	0	2572	3	260	28		7290002015666	pepper:28
 Campicarn Preparado Carne Picada Bovino	182	17	2	11	0.5	0.1	6.1	320	-				22052551
 Famous Dave's Devil's Spit Pickle Chips	89	0	21.4	0	17.9	0.4	0	617	4	100 433	28		0780993543219
 Goikoa Chorizo de Navarra picante	499	25	1	44	0.7		17	1280	3	250 252 392			5010292922350
 Great Value Whole Dill Pickles	18	0	3.6	0	0	0	0	943	4	211 433	28		0078742233024
 Inka Corn Inca Corn Chile Picante	437	6.7	66.7	16.7	0	6.7	1.7	383333	-		30		7750526002790
 Kroger Old fashioned bread & butter pickle chunks	107	0	25	0	25		0	617	4	100 414	28		0011110892577
-La Costena Green pickled jalapeno peppers	17	0	3.3	0	0	3.3	0	1233	3		30		0076397001104
+La Costena Green pickled jalapeno peppers	17	0	3.3	0	0	3.3	0	1233	3		30		0076397001104	pepper:15
 Milwaukee's Wisconsin'S, Petite Kosher Dill Pickles	18	0	3.6	0	3.6		0	943	4	102 224 433	28		0054100172709
 Oh Snap! Pickling Whole Hot N' Spicy Pickle	0	0	0	0	0	0	0	1161	4	211 433	28		0074329123375
 Picard Tagliatelles au saumon	110	5.7	12	4.2	1	0.9	1.5		-		300		07112227
 Pickled Planet Lil' kim chee RAW SAUERKRAUT	33	0	7.1	0	3.6	3.6	0	357	3		28		0886263000045
-Pictsweet Breaded okra	136	3.4	29.6	0.6	4.5	2.3	0	705	4		88		0070560983907
+Pictsweet Breaded okra	136	3.4	29.6	0.6	4.5	2.3	0	705	4		88		0070560983907	cup:117.3
 Seven Select Pickle Bites	15	0	2	0	0	0	0	673	4	211 433	28		0052548613716
-Sprout’s Kettle Style Potato Chips Dill Pickle	500	10.7	60.7	25	7.1	7.1	5.4	714	4	330 334	28		0646670534805
+Sprout’s Kettle Style Potato Chips Dill Pickle	500	10.7	60.7	25	7.1	7.1	5.4	714	4	330 334	28		0646670534805	chip:2
 Tartu Mill Filini Piccoli pasta	353	11.2	72	2.2	3.4	5.1	0.4	4					4750020050580
 Tortilla wraps picnic	326	9.4	54.6	7.3	3.2	2.3	0.9	360	-		40		8720326052089
-Vero Pica Fresca	367	0	90	0	73.3	0	0	767	4	102 129 133 211 296 330 414 420	30		0759686001619
+Vero Pica Fresca	367	0	90	0	73.3	0	0	767	4	102 129 133 211 296 330 414 420	30		0759686001619	piece:6
 Picnic Taugé	30	2.6	3.4	0.2	3.4	1.7	0	17	1				8720326104153
 Agrosik Polish Dill Pickles	18	0	3.6	0	3.6			464	3		28		0666254001011
 Aldi-Benner Dill Pickle Potato Chips	536	3.6	57.1	32.1	0	3.6	7.1	799	4	262	28		0041498216948
@@ -779,13 +779,13 @@ Baxters Sliced beetroot pickled in sweet malt vinegar	27	1.2	5.1	0.1					4	260 9
 Coahuila Foods Coahuila, Pickled Pork Skins	107	14.3	0	5.4			2.7	1071	4		56		0714721000019
 Doux South Specialties Doux South, Drunken Tomatoes - Pickled Red Wine Tomatoes	33	0	6.7	0	3.3			333	3		30		0863498000071
 Doux South Specialties Spicy Cucumber Pickles	50	0	10	0	10		0	1118	3		30		0863498000057
-Fazlani Foods Green Chilli Pickle	150	5	10	10	0	5	2.5	3650	3	211 260	20		0810609020299
-Finest Distributing Finest, Hot Sauce Picakle	0	0	0	0				3200	4	415	5	1	0027246101209
-Good sense, dill pickle peanuts, roasted & seasoned	575	22.5	20	47.5	0	7.5	6.2	625	4	330 621	40		0030243878418
-Hawaii zuke, spiced takuwan pickled radish with chili	89	0	21.4	0	7.1	3.6	0	1500	4	102 211	28		0073581000288
+Fazlani Foods Green Chilli Pickle	150	5	10	10	0	5	2.5	3650	3	211 260	20		0810609020299	pack:333.3
+Finest Distributing Finest, Hot Sauce Picakle	0	0	0	0				3200	4	415	5	1	0027246101209	tsp:5
+Good sense, dill pickle peanuts, roasted & seasoned	575	22.5	20	47.5	0	7.5	6.2	625	4	330 621	40		0030243878418	cup:121.2
+Hawaii zuke, spiced takuwan pickled radish with chili	89	0	21.4	0	7.1	3.6	0	1500	4	102 211	28		0073581000288	piece:5.6
 Haywards Pickled Onions	22	2	4	0	0	2	0	1	4	223	269		0872513000675
-Inka Crops Chile Picante Flavored Crunchy Giant Corn	393	7.1	75	14.3	0	17.9	5.4	964	4	330	28		0819046000420
-Juanita's Foods Menudo picoso	53	4.9	4.5	1.8	0.4	1.2	0.6	465	4		245		0070132002012
+Inka Crops Chile Picante Flavored Crunchy Giant Corn	393	7.1	75	14.3	0	17.9	5.4	964	4	330	28		0819046000420	cup:84.8
+Juanita's Foods Menudo picoso	53	4.9	4.5	1.8	0.4	1.2	0.6	465	4		245		0070132002012	cup:245
 Kid Picks Organic Raw Walnuts	640	16	12	64	3	8	6	2			25		00034548
 Market Pantry Pickled jalapeno slices	17	0	3.3	0	3.3			1033	3	223	30		0085239260197
 Mazapan De La Rosa S.A. De Cv De La Rosa, Picositos Spicy Peanuts	567	33.3	10	46.7	10	3.3	26.7	1200	3	330	30		0724869004473
@@ -794,26 +794,26 @@ Milwaukee's, dill pickles	18	0	3.6	0	3.6			929	4	102 433	28		0054100171801
 Mt. Olive Kosher dill spears simply pickles	18	0	3.6	0				857	4	433	28		0009300006811
 Mt. Olive Pickle Sweet Baby Gherkins	125	0	28.6	0	25	0.2	0	446	4	102 211 433	28		0009300000185
 Pacific Brussizzle Sprouts - semi-sweet pickled Brussels sprouts	36	0	7.1	0	3.6			857	3		28		0609465517056
-Patak's Medium brinjal eggplant pickle	333	0	40	23.3	33.3	6.7	0	1867	3	260	15		0069276012605
-Patak's Medium lime pickle	167	0	6.7	16.7	0	6.7	0	3467	3	260	15		0069276012155
+Patak's Medium brinjal eggplant pickle	333	0	40	23.3	33.3	6.7	0	1867	3	260	15		0069276012605	tbsp:15
+Patak's Medium lime pickle	167	0	6.7	16.7	0	6.7	0	3467	3	260	15		0069276012155	tbsp:15
 Pc Hand-Picked Apples	57	0.2	13.8	0	10.6	2.4	0	0	1		123		0060383703684
-Pico Pica Taco Sauce	0	0	0	0			0	1000	4	211 415	5		0070132005013
-Pico pica, hot sauce	0	0	0	0			0	1800	4	330 415	5		0070132011656
-Pico pica, real mexican style hot sauce	0	0	0	0	0	0	0	1300	4	211 260 330 415	5		0070132005006
-Pictsweet Cut green beans	37	1.2	8.6	0	3.7	2.5	0	0	1		81		0070560979160
-Pictsweet Farms Edamame Soybeans in the Pod	122	9.5	13.5	3.4	2.7	4.1	0	0	1		74		0070560978361
-Pictsweet Spring vegetables with asparagus & ground peppercorn seasoning	36	1.2	7.2	0	3.6	1.2	0	157	4		83		0070560978262
+Pico Pica Taco Sauce	0	0	0	0			0	1000	4	211 415	5		0070132005013	tsp:5
+Pico pica, hot sauce	0	0	0	0			0	1800	4	330 415	5		0070132011656	tsp:5
+Pico pica, real mexican style hot sauce	0	0	0	0	0	0	0	1300	4	211 260 330 415	5		0070132005006	tsp:5
+Pictsweet Cut green beans	37	1.2	8.6	0	3.7	2.5	0	0	1		81		0070560979160	cup:121.5
+Pictsweet Farms Edamame Soybeans in the Pod	122	9.5	13.5	3.4	2.7	4.1	0	0	1		74		0070560978361	cup:148
+Pictsweet Spring vegetables with asparagus & ground peppercorn seasoning	36	1.2	7.2	0	3.6	1.2	0	157	4		83		0070560978262	cup:110.7
 Real Pickles Organic red cabbage	33	3.3	3.3	0				600	3		30		0182108000035
 Sam's choice, hot spicy maple bourbon pickle chips	107	0	25	0	25			571	4	100 433	28		0078742155395
 Shin-Shin Foods Co., Ltd., Pickled Cucumber	36	3.6	3.6	0	3.6	3.6	0	1714	4	150c 270 363 621 640	28		4901602122564
-The Pictsweet Blackeye Peas	148	9.9	25.9	0.6	1.2	4.9	0	0	1		81		0070560811415
-The Pictsweet Green Peas	90	4.5	14.6	0.6	3.4	5.6	0	6	1		89		0070560900515
-The Pictsweet Mixed Vegetables	68	2.3	12.5	0	4.5	2.3	0	23	1		88		0070560950114
-The Pictsweet Southern Classics Cut Okra	42	1.2	8.3	0	2.4	2.4	0	18	1		84		0070560856157
-The Puckered Pickle Alpino, Original Italian Style Muffalata, Premium Italian Topping	179	0	0	16.1	0	0	1.8	1536	3		28		0732702129887
+The Pictsweet Blackeye Peas	148	9.9	25.9	0.6	1.2	4.9	0	0	1		81		0070560811415	cup:162
+The Pictsweet Green Peas	90	4.5	14.6	0.6	3.4	5.6	0	6	1		89		0070560900515	cup:133.5
+The Pictsweet Mixed Vegetables	68	2.3	12.5	0	4.5	2.3	0	23	1		88		0070560950114	cup:133.3
+The Pictsweet Southern Classics Cut Okra	42	1.2	8.3	0	2.4	2.4	0	18	1		84		0070560856157	cup:112
+The Puckered Pickle Alpino, Original Italian Style Muffalata, Premium Italian Topping	179	0	0	16.1	0	0	1.8	1536	3		28		0732702129887	tbsp:14
 The Virginia Diner Virginia Diners, Virginia Peanuts, Dill Pickle	564	25	21.4	46.4	3.6	7.1	7.1	664	4	262	28		0085582014614
 Tony packo's, sweet mix pickles & peppers, sweet mix	161	0	39.3	0	32.1			607	4		28		0032063109017
-Trade Segment Management Fiesta Pico, Chileta Sandia	400	0	100	0	93.8		0	406	4	102 129 133 322 330	16		0636276221193
+Trade Segment Management Fiesta Pico, Chileta Sandia	400	0	100	0	93.8		0	406	4	102 129 133 322 330	16		0636276221193	piece:16
 Tukas Pickled cucumbers	14	0.4	2	0	1	0.4		1574	3		27		8690508635211
 Chex Mix Spicy Dill Pickle	441	5.9	73.5	14.7	8.8	2.9	5.9	735	4	102 133 150a 160c 262 296 297 321 322 330 331 414 500 627 631	34		0016000229099
 Cleveland Kitchen Dill Pickles Chips	18	0	3.6	0	0	0	0	750			28		0859774007322
@@ -821,14 +821,14 @@ Famous Dave's Sweet 'n Spicy Pickle Relish	133	0	33.3	0	33.3	0	0	800	4	100 433		
 Fried pickle & ranch dip	167	6.7	10	13.3	3.3	0	8.3	733	-				0850010222561
 Golden Flake Dill Pickle	536	7.1	57.1	32.1	3.6		10.7	1250	-				0072080015670
 Good & Gather Dill Pickle Cashews	571	14.3	32.1	46.4	3.6	3.6	8.9	268	4				0085239270363
-Lantana Dil Pickle Hummus	70	2	5	4.5	2	5	0	140	-		100		0770333032022
+Lantana Dil Pickle Hummus	70	2	5	4.5	2	5	0	140	-		100		0770333032022	tbsp:50
 Old El Paso Pickled hot jalapeno	16	0	3.2	0	0		0	613					0046000852812
 Palacios Picante Chorizo	500	25	0	42.9	0		17.9	1786	-				0648230001420
 Pickled red beet eggs	156	13.3	2.2	11.1	0	0	2.2	271	-		44		0099517000351
-Pictsweet Farms Lightly Breaded Okra with Corn Meal & Seasonings	98	1.1	13	4.3	2.2	2.2	0.5	207			92		0070560901710
+Pictsweet Farms Lightly Breaded Okra with Corn Meal & Seasonings	98	1.1	13	4.3	2.2	2.2	0.5	207			92		0070560901710	cup:92
 Qt Dill & Garlic Flavored Pickles	18	0	3.6	0				750	-		28		0076282002551
 Sprouts Inca Corn, Giant Corn Picante	464	7.1	75	17.9	0		5.4	679		330			0646670314278
-Strub's Sweet Pickled Beets Sliced	67	1	16.7	0	13.3	3.3	0	167			30		0067773152596
+Strub's Sweet Pickled Beets Sliced	67	1	16.7	0	13.3	3.3	0	167			30		0067773152596	tranche:30
 Taylor Farms Dill Pickle Chopped Kit with Creamy Dill Pickle Ranch Dressing	140	2	10	11	2	2	2	320	4	296 392 415	100		0030223041863
 Tulip Picnic bog	178	17	0.5	12	0.2		4.6	2	-		100		5707196261684
 Aldi SPECIALLY SELECTED Pink Pickled Onions with White	40	0.7	8	0.2	7.3	1.9		153	4	163 202	100		4069365113974
@@ -837,29 +837,29 @@ Ba-Tampte Pickle Products New kraut	36	0	10.7	0	3.6	3.6	0	786		222	114		00743010
 Beanfields Bean & Rice Chips Pico De Gallo	460	12	56	24	4	14.3	2	780	4		28		0852565003039
 Clancy's Fried Pickle Ranch flavor wavy potatoe chips	536	7.1	57.1	32.1	3.6	3.6	5.4	1000	-				4099100171273
 Corn Nuts Chile Picante with Limon Crunchy Corn Kernels	458	8.3	70.8	16.7		4.2	2.1	875	4	160c 330 621	100		0071159001750
-Crav’n Dill Pickle Pretzel Braids	464	7.1	67.9	17.9	3.6	3.6	1.8	1143	4	100 296 330 334	28		0036800004320
-Darling Pickle Dips Original Dill	161	3.6	7.1	14.3	3.6	3.6	7.1	500	-		28		0868437000303
+Crav’n Dill Pickle Pretzel Braids	464	7.1	67.9	17.9	3.6	3.6	1.8	1143	4	100 296 330 334	28		0036800004320	pretzel:2
+Darling Pickle Dips Original Dill	161	3.6	7.1	14.3	3.6	3.6	7.1	500	-		28		0868437000303	tbsp:14
 Diana Picnic Vanilla	500	6.7	73.3	20	26.7	3.3	10	73	-				0748757000071
 Dietz & watson deli complements pickles kosher	18	0	3.6	0	0	0	0	821	4	211			0031506694530
 Dill & Garlic Pickles	18	0	3.6	0	0	0	0	1536	3		28		0645173911649
 Epicure Original Whole Pickles	34	0.6	6.4	0.2	6.4	0.9	0.1	393	-		100		5011673103955
 Foster's Pickled Products Okra Original	42	0	8.3	0	8.3		0	2000	-				0088566000474
 Fresh dill pickle snacking cuts	15	0	2	0	0	0	0	673	4	211 433	98		0074329123313
-Grillo's Pickles Thickles	18	0	3.5	0	0	3.5	0	776			28		0858996005734
+Grillo's Pickles Thickles	18	0	3.5	0	0	3.5	0	776			28		0858996005734	piece:18.9
 H-E-B Pica Puffs	433	10	70	11.7	0		0	700	-				0041220342181
 H-E-B Pickle me dilly	18	0	3.6	0	3.6		0	1429	4	102 202 211 433			0041220215638
 Hearty dill pickle	0	0	0	0	0	0	0	148	4	102 202 211	28		0038200000018
 Hot & spicy pickle	0	0	0	0	0	0	0	1464	4	102 202 211	28		0038200000117
-Koops Dill Pickle Mustard	0	0	0	0				1200	-		5		0070281000150
+Koops Dill Pickle Mustard	0	0	0	0				1200	-		5		0070281000150	tsp:5
 Kosher Hot Pickle Chips	18	0	3.6	0	0	0	0	762	4	211	28		0713733990028
 Live Love Pop Dill Pickle Popcorn	571	7.1	60.7	32.1	3.6	14.3	3.6	964	4	262	28		0859772005757
-Metro Deli Spicy Dill Pickle Kettle Cooked Potato Chips	513	5.1	59	28.2	5.1	5.1	3.8	615	-		39		0767367009076
+Metro Deli Spicy Dill Pickle Kettle Cooked Potato Chips	513	5.1	59	28.2	5.1	5.1	3.8	615	-		39		0767367009076	package:39
 Miguel Vergara Carne picada de ternera	244	16	2.1	19			8.6	504	-		100		8436548601690
 Mt. Olive Real dill pickle juicers	3	0	0	0	0	0.5	0	867	4				0009300002950
 National Crushed Pickle MIXED IN OIL	267	0	13.3	23.3	6.7	0	0	1400	-				0620514015705
 Nature's Pick British Iceberg Lettuce	17	0.7	3	0.5	1.6	1.4	0.3		-				4088600087436
-Nature’s Promise Pickles	18	0	3.6	0				929	4		28		0688267196812
-Olive My Pickle Carrot and Dill Kraut	18	0	7.1	0	0	3.6	0	714	-		28		0865708000048
+Nature’s Promise Pickles	18	0	3.6	0				929	4		28		0688267196812	spear:41.8
+Olive My Pickle Carrot and Dill Kraut	18	0	7.1	0	0	3.6	0	714	-		28		0865708000048	cup:224
 Open Nature Bread & Butter Pickles	107	0	25	0	25		0	607	4	433			0079893123752
 Parapharm Ropolis picături	395	78.9	9.9	4.9	3.3	3.3	1.6	164	-		30		6421971000020
 Piccolo (little) Pizza	243	9.3	37.9	6.4	0		2.5	479	-				00629539
@@ -867,10 +867,10 @@ Picket Fence 2% Milk	50	3.3	5	2.1	5	0	1.2	48	-		240		0094922924346
 Pickled Planet Sauerkraut raw	18	0	7.1	0	3.6	3.6		357			28		0886263000038
 Pickled Planet i-boost HERBAL KRAUT	18	0	7.1	0	3.6	3.6		357			28		0886263000120
 Pickled baby beets	25	0	5	0	4	1	0	270	-				0049646200368
-Picnik butter + mct unsweetened original creamer	85	3.4	1.7	7.6	0	1.7	5.1	110	4	331 340 414 418	60	1	0856241006154
+Picnik butter + mct unsweetened original creamer	85	3.4	1.7	7.6	0	1.7	5.1	110	4	331 340 414 418	60	1	0856241006154	cup:240
 Pics Yellow Fin Tuna In Water	116	26.3	0	1.1	0	0	0	305	-		95		0041735059352
 Pictsweet Farms Vegetables for Roasting Broccoli Florets, Red Potatoes & Carrots with	74	2.1	12.8	1.1	2.1	2.1	0	404	-				0070560976633
-Pictsweet farms Seasoned roasting vegestables	64	1.1	10.6	2.1	4.3	3.2		330	-		94		0070560970723
+Pictsweet farms Seasoned roasting vegestables	64	1.1	10.6	2.1	4.3	3.2		330	-		94		0070560970723	cup:94
 Priya Amla pickle	233	3.3	16.7	16.7	5	0	3.3	4733	-				0785018012022
 Priya Mango Pickle	183	3.3	10	13.3	3.3	0	3.3	5100	-				0785018012343
 Priya Tomato pickles	217	3.3	13.3	16.7	6.7	0	3.3	5433	-				0785018012558
@@ -879,79 +879,79 @@ Safie Sweet Pickled Beets	89	0	21.4	0	21.4	0	0						0041798002401
 Salty Dill Pickles	17	0	3.3	0	0	0	0	1733	3	330	30		0863433000401
 Snackish Pickle Punch Potato Crisps	130	8	14	7		3	1			270 330			0850074575313
 Somos Taco Filling Hearty Veggie Picadillo In Red Salsa	92	10	8.5	3.1	0.8	3.1	0.4	446					0850029632139
-Specially Selected Stuffed Sweet Picante Peppers	187	3	11.3	14.3	9.3	2.3	7.7	610	4	202 211 260 270 330 509	30		4061463488817
+Specially Selected Stuffed Sweet Picante Peppers	187	3	11.3	14.3	9.3	2.3	7.7	610	4	202 211 260 270 330 509	30		4061463488817	peppers drained:15
 SunRidge Farms Chile Picante Plantain Chips	500	0	63.3	26.7	0		3.3	333	-				0086700671269
 Tessemae’s Organic Spicy Dill Pickle Ranch	600	0	3.3	63.3	0	0	5	733	4		30		0818148745291
 Trader Joe's Sweet Picanté Peppers with Creamy Cheese Filling	167	3.3	16.7	10	10	3.3	5	500		260 270 330	30		00733212
 Well-Pict Berries Strawberries	0	0	0	0	0	0	0	0	-				0780353784283
 Winco Foods Whole Dill Pickles	0	0	0	0	0		0	1179	4	102 133 433	28		0070552700123
-Basse Bases dill Pickle Cashews	533	16.7	33.3	40	6.7	3.3	6.7	633	-		30		0626394398853
+Basse Bases dill Pickle Cashews	533	16.7	33.3	40	6.7	3.3	6.7	633	-		30		0626394398853	cup:120
 Fragata Aliño Picantita	147	1.4	0	14.7	0		2.5	1400	-				8410134027897
 French’s Dill Pickle Mustard Spread	237	3.3	3.3	23.3			23.3	1200	4	202 270	15		0041500012995
 Herr's Creamy Dill Pickle Ripple Potato Chips	536	7.1	57.1	32.1	3.6	3.6	8.9	750	4	296 330 621 627 631	28		0072600065932
 Nature's Pick Green Beans	31	1.8	7.1	0.1	1.4	3.4	0	6	-		80		4088600192963
 Picante tomato cocktail	25	0.4	5.4	0	4.6	0.4	0	334	4	129 330 627 631	240	1	0014800512762
-Top Fox Spicy Dill Pickle Snacking Duo	567	16.7	23.3	50	6.7	10	5	1330	-		30		0850054248275
+Top Fox Spicy Dill Pickle Snacking Duo	567	16.7	23.3	50	6.7	10	5	1330	-		30		0850054248275	cup:120
 Trader Joe's perfectly pickled pups	316	8.9	26.6	19	1.3	2.5	5.1	1080	4	330 336 500	79		00739962
-Somos Pico de Gallo	33	0	6.7	0	3.3	0	0	500	-		30		0850029632375
-Bubbie’s Kosher Dill Pickle Chips	0	0	0	0				1071			28		0038261857705
-Bud and Elsie's Dill Pickle Popcorn	170	1	11	14	1	2	1.5	240	4	322 330	100		0186003000091
+Somos Pico de Gallo	33	0	6.7	0	3.3	0	0	500	-		30		0850029632375	tbsp:15
+Bubbie’s Kosher Dill Pickle Chips	0	0	0	0				1071			28		0038261857705	slice:4.7
+Bud and Elsie's Dill Pickle Popcorn	170	1	11	14	1	2	1.5	240	4	322 330	100		0186003000091	cup:75.2
 Crunchy mixed vegetable pickles	36	0	7.1	0	3.6	3.6	0	786	1		28		0052851829965
 Dill pickles	18	0	3.6	0	3.6			1643	4	102 202 211 433	28		0070152400010
-Feel Good Fried Pickles GF	129	1.2	14.1	7.1	1.2	0	0.6	847	4	341 415 450 500	85		0899039002891
-Half sour pickles	14	0	2.8	0	0	0	0	833	3		36		0858996005369
+Feel Good Fried Pickles GF	129	1.2	14.1	7.1	1.2	0	0.6	847	4	341 415 450 500	85		0899039002891	slice:12.1
+Half sour pickles	14	0	2.8	0	0	0	0	833	3		36		0858996005369	pickle:72
 Kosher Dill Pickles	18	0	3.6	0					4	102 211 433	28		0070038331513
 La cuisine des saveurs 2 Ficelles Picardes	153	5.7	15	7.7	2.8	1	4.6		-		185		12291214
-Majestic Picklery Red Wine Vinegar Bread & Butter Chips	107	0	25	0	25	0.6	0	786	4	100	28		0009300007528
-Mozzetta Pickled Red Onions	71	0	14.3	0	10.7	0	0	143	4	392	28		0073214005758
+Majestic Picklery Red Wine Vinegar Bread & Butter Chips	107	0	25	0	25	0.6	0	786	4	100	28		0009300007528	chip:4.7
+Mozzetta Pickled Red Onions	71	0	14.3	0	10.7	0	0	143	4	392	28		0073214005758	slice:2.3
 Nalley Premium Pickles	0	0	0	0				1053	4	102 433	28		02042747
 Natures Pick Sweet Peppers	21	0.8	4.3	0.5		2.2			-		100		4088600084381
 Picante provolone cheese	357	25	3.6	28.6	0	0	17.9	893	3		28		0042421151633
-Picante sauce	32	0	6.5	0	3.2	3.2	0	742	4		31		0708820032200
+Picante sauce	32	0	6.5	0	3.2	3.2	0	742	4		31		0708820032200	tbsp:15.5
 Picard Soup tom kha kai	90	4.7	6.3	5.2	2.7	0.5	4.6		-		350		08199058
 Pickled cucumbers in brine	4	0.7	0	0.4	0	0	0	1000	3	260	28		0794711001448
-Pickled okra & vegetables	250	0	50	0				15500	4		4		0072058617264
+Pickled okra & vegetables	250	0	50	0				15500	4		4		0072058617264	tsp:4
 Pig pickin' bbq flavored pork skins	571	50	14.3	32.1	0	0	10.7	2571	4	262 296 330 621 627 631	14		0087848064388
 Planters Dill Pickle Cashews	607	14.3	28.6	46.4	7.1	3.6			4	330	28		0029000330153
-Sliced pickled beets	69	0	13.8	0	13.8	0	0	190	4		29		0688267150333
+Sliced pickled beets	69	0	13.8	0	13.8	0	0	190	4		29		0688267150333	slice:7.2
 Sour pickles	18	0	3.6	0	3.6			1321	4	102 202 211 433	28		0070152801558
 Sweet lil' pickles	143	0	35.7	0	35.7			786	4	433	28		0041660105001
-Taco toppings kit with pico de gallo, green cabbage, jicama, jalapeno	29	1.2	7.1	0	3.5	2.4	0	12	1		85		0046567719672
+Taco toppings kit with pico de gallo, green cabbage, jicama, jalapeno	29	1.2	7.1	0	3.5	2.4	0	12	1		85		0046567719672	cup:85
 Trade Segment Management Fiesta Pico, Vero Lollipop, Mango, Chili	400	0	100	0	75		0	469	4	102 129 133 330	16		0636276221186
-Aldi Brand Pickle Salsa	0	0	0	0	0		0	821	-		28		4061461909598
+Aldi Brand Pickle Salsa	0	0	0	0	0		0	821	-		28		4061461909598	thsp:14
 Bob's pickle pops	11	0	3.6	0	0	0	0	446	4	102 202 211 412 415 422 433			0891972002778
 Mt. Olive Pickled Red Onions	106	0	24.7	0	21.2			776	-		28		0009300007641
-Pick Me Up Chocolate Peanut	560	14	42	38	32	6	14	320	-		50		0718103455909
+Pick Me Up Chocolate Peanut	560	14	42	38	32	6	14	320	-		50		0718103455909	package:50
 Pickled Gherkin	15	0.6	3.2	0.5	1.9	1	0.1	520	-				8713282000126
 Achaar mixed pickle	125	0	12.5	9.4	0		0	4812		211			0011433113960
-Ahmed Foods Mixed Pickle In Oils	250	5	15	20	0	4	3	3000	-		20		0054529512469
-Aldi Bread & Butter Chips (Pickles)	107	0	25	0	25	0	0	786	-		28		4069365131077
+Ahmed Foods Mixed Pickle In Oils	250	5	15	20	0	4	3	3000	-		20		0054529512469	tbsp:20
+Aldi Bread & Butter Chips (Pickles)	107	0	25	0	25	0	0	786	-		28		4069365131077	chip:4.7
 Aldi Bread & Butter Pickles	36	0	7.1	0	7.1		0	607	-				4099100184631
 Ancient Grain Puffs Dill Pickle Puffs	450	5	60	22.5	0	5	2.5	675	-		20		0860012675913
 Aunt Nellie's diced PICKLED BEETS	83	0	20	0	16.7	0	0	200	-				0044300054707
-Bolthouse Farms Dill Pickle Ranch Yogurt Dressing & Dip	117	3.3	10	8.3	6.7		3.3		-		30		0071464023508
-Bush's Best Dill Pickle Flavored Baked Beans	92	5.4	16.9	0	3.1	3.1	0	385	-		130		0039400001126
+Bolthouse Farms Dill Pickle Ranch Yogurt Dressing & Dip	117	3.3	10	8.3	6.7		3.3		-		30		0071464023508	tbsp:15
+Bush's Best Dill Pickle Flavored Baked Beans	92	5.4	16.9	0	3.1	3.1	0	385	-		130		0039400001126	cup:260
 Buttuskist PICK NIX Savoury Crackers	422	8.9	75.6	10	6.7		5.6	378	-				0752046793575
-Clancy's FRIED Pickle RANCH FLAVORED WAVY POTATO CHIPS	536	7.1	57.1	32.1					-		28		4061459088410
+Clancy's FRIED Pickle RANCH FLAVORED WAVY POTATO CHIPS	536	7.1	57.1	32.1					-		28		4061459088410	chip:2.3
 Cleveland kitchen Dilly Garlic Pickle Chips	10	1	2	0	1	1		758	-		99		0859774007131
 Dill pickle popcorn seasoning	299	0	59.7	0	0	0	0	9851	4	270 330 334			0046457311603
 Essential Everyday Bread & Butter Sandwich Slices Pickles	89	0	21.4	0	21.4		0	607	-				0041303005576
 Foster's Pickled Products Garlic Original	107	3.6	21.4	0	3.6	3.6	0	339	-				0088566000511
-Freedom’s Choice Kosher Dill Pickle Slices	0	0	0	0	0		0	786	-		28		0842798107161
+Freedom’s Choice Kosher Dill Pickle Slices	0	0	0	0	0		0	786	-		28		0842798107161	slab:14
 Freshly Pick German Pickled Gherkins	25	0.3	4.6	0	4.5	1		520	-				6299200051873
 Garden Pickled Dill Gherkins	36	0	7.1	0	3.6	0	0	446	-				0709806711058
 Great Gherkins Red Wine Vinegar Bread And Butter Pickle Chips	107	0	25	0	0	25	0	0	-		28		4069365714911
 Grillo's Pickles	18	0	3.6	0	0	0	0	714					0858996005567
-Grillos Blazing Hot Pickles	18	0	3.6	0	0	0	0	893	-		28		0858996005680
+Grillos Blazing Hot Pickles	18	0	3.6	0	0	0	0	893	-		28		0858996005680	chip:5.6
 H-E-B Picante	33	0	6.7	0	3.3	3.3	0	733	-				0041220910922
-H-E-B Pickle Me Sweet Bread and Butter Pickles	143	0	35.7	0	35.7		0	714	-		28		0041220967353
+H-E-B Pickle Me Sweet Bread and Butter Pickles	143	0	35.7	0	35.7		0	714	-		28		0041220967353	slice:5.6
 H-E-B Pickle dilley	18	0	3.6	0	3.6	0	0	1429	-		28		0041220967100
 Harvest Pickled Asparagus	13	1.3	1.3	0	0	0	0	250	-		76		0049646203437
 Hippeas Chickpea Puffs - Dill Pickke	429	10.7	60.7	17.9	3.6	7.1	0	1000	-		28		0810122081081
 Inka Corn Crunchy Giant Corn Chili Picante Flavored	458	5.6	73	16	1.6	7.8	1.6		-		100		7750526000031
 Love Beets Perfectly Pickled BEETS Honey Ginger	82	1.2	20	0	16.5	2.4	0	53	-		85		0858760006424
 Lowell Old country style polish dill pickles	33	0	6.7	0	6.7	0	0	600	-		30		0617115014190
-Lwada Pickled Red Pepper	33	0	6.7	0	6.7	3.3		467	-		30		0853553006339
+Lwada Pickled Red Pepper	33	0	6.7	0	6.7	3.3		467	-		30		0853553006339	pc:15
 Madame Gougousse Pickled Salad	143	3.6	28.6	1.8	17.9	10.7	0	929	-				0042287700617
 Maestri SPIANATA PICCANTE Dry-Cured Calabrese Salami	357	25	0	28.6	0		10.7	1607	-				0856726007461
 Nature's Pick Brown Onions	43	0.9	12.3	0.1		2.3			-				4088600185101
@@ -965,13 +965,13 @@ Picky All In Almond Bar	422	15.6	53.3	15.6	33.3	4.4	2.2	144	-				0853982004012
 Picky Chai and Catch Me	422	13.3	53.3	15.6	35.6	6.7	1.1	267	-				0853982004357
 Picnic Salade met quinoa, soja-gember-sesamdressing, notenmix en	215	7.4	14	13	3.8	4.6	1.7	84	-				8720326127497
 Pico goma	333	0	83.3	0	66.7	0	0	2083	-				0759686651029
-Pics Black bean & corn salsa	44	2.9	8.8	0	5.9	2.9	0	471	-		34		0041735015761
+Pics Black bean & corn salsa	44	2.9	8.8	0	5.9	2.9	0	471	-		34		0041735015761	tbsp:17
 Pics Greek Nonfat Yogurt Vanilla	76	8.8	10.6	0	8.8	0.6	0		-				0041735075635
 Pics Seasoned Bread Crumbs Italian	393	14.3	71.4	5.4	7.1	3.6	0	1286	-				0041735014108
 Pics Split Top White Bread	269	7.7	50	1.9	3.8	0	0	462	-				0041735071224
 Pics by Price Chopper Vegetable oil	857	0	0	100	0		14.3	0	-				0041735005069
-Pictsweet Air Fryer Sweet Potato Bites	93	0.8	15.3	3	8.5	0	0	127	-		118		0070560901833
-Pictsweet Farms Air Fryer Red Potato Bites	113	1.7	19.1	3	0	1.7	0.4	383	-		115		0070560901864
+Pictsweet Air Fryer Sweet Potato Bites	93	0.8	15.3	3	8.5	0	0	127	-		118		0070560901833	cup:118
+Pictsweet Farms Air Fryer Red Potato Bites	113	1.7	19.1	3	0	1.7	0.4	383	-		115		0070560901864	cup:115
 Priya Red Chilli Pickle	250	3.3	20	16.7	5	0	3.3	5930	-		30		0785018012497
 Roland Kosher Dill Pickles	0	0	0.4	0	0		0	821	-				0041224457607
 Rél Snacks Roasted Edamame Beans Dill Pickle	423	42.3	23.1	19.2	3.8	19.2	3.8	538	-		26		0850039274091
@@ -979,16 +979,16 @@ Seven Select Crunchy Pickle Bites	15	0	2	0	0		0	673	-				0052548613709
 Simple Truth Gluten free rice crackers pico de gallo	433	6.7	80	8.3	3.3	3.3	0	350	-				0011110059734
 Snack Day Dill Pickle Classic Cut	536	7.1	53.6	32.1	3.6	3.6	3.6	607	-				4056489428251
 Sour Pickle	286	3.6	71.4	0	42.9	7.1	0	3857	-				0730742105564
-StarKist Dill Pickle Tuna Salad	94	14.1	8.2	0.6	3.5	0		565	-		85		0080000523181
-Strub's Bread & Butter Pickles	100	0.3	23.3	0	20	0	0	400	-		30		0067773190260
+StarKist Dill Pickle Tuna Salad	94	14.1	8.2	0.6	3.5	0		565	-		85		0080000523181	pouch:85
+Strub's Bread & Butter Pickles	100	0.3	23.3	0	20	0	0	400	-		30		0067773190260	tranche:6
 SuckerPunch Gourmet Kosher Dill Whole Pickles	36	0	7.1	0	0	0	0	1107	-				0859994006259
 Tapatio Pickle	0	0	0	0	0		0	1179	4	102 202 211			0038200000162
 Tesco Shredded red cabbage, carrot, red onion and red chilli pickled in	104	1	25.8	0.4	19	2.4	0.2	180	-		50		5059697682865
 Trader Joe's Pickled fermented jalapeño slices	17	0	3.4	0	0		0	1172	-				00647762
 V8 Grillo's Dill Pickle Bloddymary Mix	26	0.9	5.3	0	4.4	0.9	0	450	-		227		0051000291691
-Van Holten’s Champs Pickle In A Pouch	0	0	0	0	0	0		1214	-		28		0038200000957
+Van Holten’s Champs Pickle In A Pouch	0	0	0	0	0	0		1214	-		28		0038200000957	pickle:140
 VictoSweet Farms Seasoned Pickled Brussels Sprouts	71	3.5	11.8	0	3.5	3.5	0	412	-				0070560902212
-Vlasic Kosher Dill Pickles	0	0	0	0				776	-		28		0054100462008
+Vlasic Kosher Dill Pickles	0	0	0	0				776	-		28		0054100462008	pickle:28.3
 Wegmans Dill Pickles Spicy	0	0	0	0	0		0	1071	-				0077890496152
 Wegmans Organic Sweet Bread & Butter Pickle Chips	107	0	25	0	25		0	786	-				0077890436332
 preserved HARVEST Bread n' Butter Pickles	96	0.9	21	0.5	19	1.4	0.2	1078	4				0049646203604
@@ -996,5 +996,5 @@ Continente Linguiça Picante	339	16	2.4	29	0.9		9.8	905	-				5601312304159
 Doritos Pickles ranch	500	6	62	26	2	6	3	600	-		50		0060410076385
 El ducal Frijoles rojos molidos picante medio	131	5.4	15.4	6.2	1.5	3.8	0.8		-		130		0088313009040
 Ikea Pickled garlic	25	1	4	1			0.5		-		7		1005810270000
-Kindling Protein Pretzels Dill Pickle Flavor	433	26.7	50	15	3.3	6.7	0	1667	-		30		0860012278275
+Kindling Protein Pretzels Dill Pickle Flavor	433	26.7	50	15	3.3	6.7	0	1667	-		30		0860012278275	piece:1.7
 M&S Food Pickled Hot Cauli N' Roots	76	0.7	16.1	0.5	12.4	2.1		433	-		100		29525591

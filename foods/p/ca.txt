@@ -6,13 +6,13 @@ Oreo Biscotti al cacao magro ripieni di crema al gusto vaniglia	476	5.3	68	20	38
 Caprice des dieux Fromage à pâte molle	333	15	0.8	30	0.1	0.5	21	560	3		25		3161711000622
 Carrefour Palets Bretons Spécialité de Pont-Aven au beurre	529	6.2	60	29	20	1.5	19	440	3	500	17		3245390084422
 Carrefour BIO Ratatouille	68	1.1	5.3	4.3	4.3	2	0.6	228	3		100		3270190174356
-LU Prince Biscuits au cacao maigre et fourrés parfum chocolat	465	7.1	67	18	34	5.1	5.7	216	4	322 500 503	20		7622210450098
+LU Prince Biscuits au cacao maigre et fourrés parfum chocolat	465	7.1	67	18	34	5.1	5.7	216	4	322 500 503	20		7622210450098	cookie:20
 Alesto Cashews	600	20.5	19.8	47.6	6.5	5.2	9	0	1		30		20267605
 Poulain Noisettes & cacao	522	5.4	60	28	59	3.5	5.1	40	4	322	15		16256163
 Hacendado Caldo de Pollo Frango	7	0.5	0.5	0.8	0.5	0.5	0.2	300			250	1	8402001028823
 Lindt Sprungli Dark absolute 99% cacao	567	14.2	9	49	0.5	0	29	24	3		2		3046920028721
-Sprague Cannery Lentil & Vegetable Soup	60	3.2	8.4	1.2	1.2	3.6	0.1	120	3		250	1	0061148179010
-Kirkland Signature Fancy Whole Cashews with Sea Salt	571	17.9	28.6	46.4	2	1	2.5	85	3		50		0096619142453
+Sprague Cannery Lentil & Vegetable Soup	60	3.2	8.4	1.2	1.2	3.6	0.1	120	3		250	1	0061148179010	cup:250
+Kirkland Signature Fancy Whole Cashews with Sea Salt	571	17.9	28.6	46.4	2	1	2.5	85	3		50		0096619142453	cup:100
 Bénénuts cacahuètes grillées & salées	631	27	13.5	54	4.8	7.7	8.9	393	3		30		3168930007340
 Carrefour BIO Ravioli vegetariens	86	2.4	12	2.7	3.7	1.5	0.1	332	3				3270190174349
 Carrefour Huile d'olive	822	0	0	91	0	0	15	0	2			1	3560070854998
@@ -26,43 +26,43 @@ Kirkland Signature Cashew Clusters with Almonds and Pumpkin Seeds	564	17.6	38.8	
 La Boulangère Tartine De Campagne	274	8.9	43	6.5	2.6	3.9	0.5	480	4	282 300	38		3760049791006
 Lindt Excellence 70% Cacao Noir Intense	566	9.5	35	41	30	12.2	24	8	3		10		3046920022651
 Lindt Le 70% Cacao Noir Intense	567	9.6	35	38	30	12	22	12	4	322	100		3046920021043
-Kirkland Signature Fancy Whole Unsalted Cashews	602	17	21	50	7	6	9	6	1		50		0096619928910
+Kirkland Signature Fancy Whole Unsalted Cashews	602	17	21	50	7	6	9	6	1		50		0096619928910	cup:100
 J.D: Gross Noir Degustation 70% Caramel	526	7.1	40.3	35.2	4.4	1.2	2.8	10	4	322	125		20177218
-Kodiak Power Cakes Flapjack & Waffle Mix Buttermilk	349	23.8	58.7	4	6.3	7.9	0.8	714	4	341 500	63		0705599011610
-Samyang Carboana Buldak Spicy Ramen	423	6.3	63.8	13.8	3.8	2.3	7.7	1023	4	160c 322 330 412 500 501	130		8801073113893
-Papadopoulos Caprice	477	7.4	67	19	48	4.3	8.4	156	4	150c 304 306 322 420	6		5201004021328
+Kodiak Power Cakes Flapjack & Waffle Mix Buttermilk	349	23.8	58.7	4	6.3	7.9	0.8	714	4	341 500	63		0705599011610	cup:126
+Samyang Carboana Buldak Spicy Ramen	423	6.3	63.8	13.8	3.8	2.3	7.7	1023	4	160c 322 330 412 500 501	130		8801073113893	package:130
+Papadopoulos Caprice	477	7.4	67	19	48	4.3	8.4	156	4	150c 304 306 322 420	6		5201004021328	stick:5.8
 Costco Wholesale Canada Extra-Large Peanuts	580	26	20	48	0	8	6	400	3		50		0096619234998
-Cascadian Farm Blueberry Almond Crunch Cereal	444	9.3	66.7	18.5	11.1	9.3	5.6	500	3		54		0021908120232
+Cascadian Farm Blueberry Almond Crunch Cereal	444	9.3	66.7	18.5	11.1	9.3	5.6	500	3		54		0021908120232	cup:54
 Lidl Pistaches de Californie grillées et salées	614	23.6	7.8	51.6	7.7	12.1	6.2	600	3		30		4335619014442
 Alesto Selection Anacardo/Caju natural	600	20.5	19.8	47.6	6.5	5.2	9	8	1		100		40893532
 Andros Be Nuts ! - Pâte à tartiner Cacahuète	614	21	20	49	15	4.4	9	280	4	322			3608580124047
 Bonne Maman Pâte à tartiner noisettes et cacao	551	6.7	53	34	51	3.3	5.2	40	4	322	10		3608580065340
-Carmy Richards 100% Peanuts! Creamy	594	25	21.9	50	6.2	9.4	7.8	0	2		32		0074822610631
+Carmy Richards 100% Peanuts! Creamy	594	25	21.9	50	6.2	9.4	7.8	0	2		32		0074822610631	tbsp:16
 Fin Carré Extra Dark 74% Cocoa	571	9.9	32	42	26	12.6	26	8	4	322	20		20022464
 NESTLÉ DESSERT Caramel 170g	549	7.2	53.1	33.2	50.2	3.7	19.3	64	4	322	21		7613032471842
 Samyang Buldak HOT Chicken Flavour Ramen Carbonara Flavour	392	9.1	61	12	4.3	2.6	5.9	1220	4	1420 160c 270 306 322 330 339 341 412 422 500 501 551 621 627 631 635 960	130		8801073116467
 Cape Cod Original Sea Salt Kettle Cooked Potato Chips	460	8	64	20		6	2	440	3		50		0020685084423
 Andros Be Nuts! 100% Cacahuète	628	27	15	49	6.1	9.6	6.3	4	1		5		3608580157885
 Catalina Crunch Cinnamon Toast Protein Cereal	417	30.6	41.7	16.7	0	16.7	1.4	500	4	341 412 500	54		0850017468993
-Calbee Harvest Snaps Original Baked Veggie Snacks	460	18	58	18	2	14	2	270	3		50		0071146012455
-Real Canadian Natural Spring Water	0	0	0	0	0	0	0	2	1		500	1	0060383758783
+Calbee Harvest Snaps Original Baked Veggie Snacks	460	18	58	18	2	14	2	270	3		50		0071146012455	cup:33.3
+Real Canadian Natural Spring Water	0	0	0	0	0	0	0	2	1		500	1	0060383758783	bottle:500
 Findus Tranches panées de Cabillaud MSC	180	14	15	6.9	0.6	0.7	0.5	216	4				3599740007501
-Russell Stover Candies Elegant collection a decadent 16 piece private reserve chocolate	488	4.7	60.5	25.6	51.2	2.3	16.3	93	4	1103 202 211 322 330 500	43		0077260062512
-Kashi 🇺🇸Solana Beach California Honey Almond Flax, GO LEAN Crunch	403	16.7	65.3	9.7	22.2	8.3	1.4	278	4	306	72		0018627597612
+Russell Stover Candies Elegant collection a decadent 16 piece private reserve chocolate	488	4.7	60.5	25.6	51.2	2.3	16.3	93	4	1103 202 211 322 330 500	43		0077260062512	assorted piece:14.3
+Kashi 🇺🇸Solana Beach California Honey Almond Flax, GO LEAN Crunch	403	16.7	65.3	9.7	22.2	8.3	1.4	278	4	306	72		0018627597612	cup:72
 S. Pellegrino Carbonated Natural Mineral Water	0	0	0	0	0	0	0	3	1		355	1	0041508800129
 Ethiquable Beurre Bio Cacahuète	622	26	13	50	5.8	8.3	6.8	12	1		100		3760091727732
 Gerblé cookie CACAO PÉPITES	414	8	61	18	0	8.9	3.3	84	4	322 500 503 965	11		3175681105423
 Cadbury Bourn Vita 500Gram Pauch	284	5.1	59.3	0.4	35.2	17.8	0.4	17	4	100 1200 153 160c 161b 163 260 296 420 428	24		09141209
 Carrefour Sauce bearnaise	357	0.7	7.1	36	3.1	0.5	3	880	4	160 330 412 415	15		3560071193133
-Kashi 🇺🇸Solana Beach California Chocolate Chip Chia 7-Grain & Quinoa bars. Made in 🇨🇦 from	450	7.5	67.5	17.5	22.5	7.5	3.8	262	4	322 500	40		0018627102557
+Kashi 🇺🇸Solana Beach California Chocolate Chip Chia 7-Grain & Quinoa bars. Made in 🇨🇦 from	450	7.5	67.5	17.5	22.5	7.5	3.8	262	4	322 500	40		0018627102557	bar:20
 Safe Catch Ahi Yellowfin Tuna	129	30.6	0	0.6	0	0	0	259	3		85		0859480006589
 Lidl 100% Cacahuetes	103	4.6	1.8	8.3	0.6	1.4	1.8	5	1		100		4056489620938
-Nature Valley Salted Caramel Nut	495	26	26.1	29.5	15.8	10.7	6.8	368	4	306 322 422	40		8410076901033
-Boulder Canyon Avocado Oil Classic Sea Salt Kettle Style Potato Chips	536	10.7	57.1	32.1	0	3.6	5.4	429	3		28		0708163260933
+Nature Valley Salted Caramel Nut	495	26	26.1	29.5	15.8	10.7	6.8	368	4	306 322 422	40		8410076901033	bar:40
+Boulder Canyon Avocado Oil Classic Sea Salt Kettle Style Potato Chips	536	10.7	57.1	32.1	0	3.6	5.4	429	3		28		0708163260933	chip:2
 Califia Farms Organic Almondmilk Unsweetened	25	0.8	0.8	2.1	0	0.4	0	59	3		237	1	0813636023356
-Cassegrain Ratatouille cuisinée à la provençale	72	1.3	5.7	4.1	5.5	3.4	0.6	319	3		380		3083681095296
-Yupik Raw Cashews	550	17.5	30	42.5	5	2.5	7.5	12	1		40		0805509998595
-Kashi Solana Beach California 🇺🇸 Kashi GO LEAN Original Cereal	346	19.2	71.2	2.9	13.5	19.2	0.6	212	1		52		0018627114833
+Cassegrain Ratatouille cuisinée à la provençale	72	1.3	5.7	4.1	5.5	3.4	0.6	319	3		380		3083681095296	can:380
+Yupik Raw Cashews	550	17.5	30	42.5	5	2.5	7.5	12	1		40		0805509998595	cup:121.2
+Kashi Solana Beach California 🇺🇸 Kashi GO LEAN Original Cereal	346	19.2	71.2	2.9	13.5	19.2	0.6	212	1		52		0018627114833	cup:52
 Lucien Georgelin Pâte à tartiner aux noisettes francaises et cacao	552	8.6	56	33	55	0	3	52	4	322	15		3330720237361
 Alesto Pistaches de Californie grillées à sec	623	23	7.8	52.9	7.8	12	6.3	4			30		4335619014459
 Carrefour BIO Pâté de campagne supérieur	320	13	1.6	29	0.7	0.5	9.5	440	3				3560071170318
@@ -70,14 +70,14 @@ Tower Gate Jaffa Cakes	381	3.6	65.4	11.3	47	1.7	6.3	96	4	322 330 420 440 450 471
 Cadbury Original Oreo	483	5.2	71.9	19.6	38.9		9.7	420	4	322	100		7622202225512
 Bjorg Muesli Superfruits Raisins, Cassis, Cranberry, Myrtille	359	12	60	6	13	10	0.9	16	3		70		3229820782560
 Florette Baby Carottes	38	1	6.5	0	3.2	3.3	0	28	1				3280220872015
-Florida Crystals Organic Raw Cane Sugar	536	7.1	64.3	28.6	0	3.6	3.6	411	2		4		0075779311145
+Florida Crystals Organic Raw Cane Sugar	536	7.1	64.3	28.6	0	3.6	3.6	411	2		4		0075779311145	tsp:4
 CMI (Carrefour Marchandises Internationales) Lait frais demi-écrémé	47	3.3	4.8	1.6	4.8	0.7	1	40	1		100	1	3560070475711
 Carrefour Pomme Sans sucres ajoutés*	63	0	13	0.6	11	2	0.2	0	1	300			3560070969678
 15001217 Carbonara Buldak Spicy Ramen	371	6.9	63.8	16.2	7.7	1.5	6.9	1023	4	160c 322 330 339 412 500 501	130		8801073142312
-Country Harvest Canada's Grain Bread	279	15.1	43	5.8	7	3.5	1.2	384	4		86		0060885000519
+Country Harvest Canada's Grain Bread	279	15.1	43	5.8	7	3.5	1.2	384	4		86		0060885000519	slice:43
 Lindt 85% Cacao	584	12.5	22	46	15		27		-		10		00259191
 Kuchenzauber Croissants Cacao Noisette	478	7.2	46.9	28.5	16.7	2.4	13.9	188	4	262 322 330 422 481	48		20399412
-Cape Cod Kettle Cooked Potato Chips	464	7.1	64.3	21.4	0	7.1	0	446	3		28		0020685000645
+Cape Cod Kettle Cooked Potato Chips	464	7.1	64.3	21.4	0	7.1	0	446	3		28		0020685000645	chip:1.5
 Fin Carré Whole Nut Milk Chocolate with Roasted Hazelnuts	582	9	45.1	39.7	40.2	4.2	15.5	83	4	322	4		20005771
 Nestlé Chicorée & Café, RICORÉ® L'Original, Boîte de 100g	50	3.4	5	1.6	4.9	0.9	1	40	4		200		3033710073467
 Andros Be Nuts! Pâte à tartiner Cacahuète Croquant	612	22	18	49	12	5.4	8.7	212	4	322			3608580124108
@@ -88,10 +88,10 @@ Cadbury Bournville Cocoa	56	3.8	4.9	1.9	4.9	0.7	1.3	47	1	501	204		5034660021445
 Vico Chips de lentilles saveur oignons caramelisés	452	13	54	19	1.7	7.7	1.7	400	4	270 330	30		3336972109104
 Valor 82% Cacao Supreme Dark	560	12	22	44	16	6	28	42	4	322	33		8410109104950
 Belbake Cacao	389	23.3	10	21.9	0.9	29.1	13.9	12	1	501	5		4056489232872
-Quaker Apple Cinnamon Rice Cakes	385	3.8	84.6	0	23.1	0	0.4	0	4	322	13		0030000169001
+Quaker Apple Cinnamon Rice Cakes	385	3.8	84.6	0	23.1	0	0.4	0	4	322	13		0030000169001	cake:13
 Jordans Country Crisp - Chocolat Noir 70% Cacao	446	8.8	66	15	23	5.6	8.3	8	4	322	550		5010477348395
 Campbell's Tomato Soup	75	1.7	16.7	0	10	1.7	0	400	4	330 340	120	1	0051000000118
-Starkist Wild Caught Light Tuna in Water	95	23	0	0.7	0	0	0	405	3		74		0080000495242
+Starkist Wild Caught Light Tuna in Water	95	23	0	0.7	0	0	0	405	3		74		0080000495242	pouch:74
 Rigoni di Asiago Nocciolata - Pâte à tartiner au cacao et noisettes	545	5.4	55	33	53	4.8	5.5	0	4	322	2		8052575090292
 Carrefour Petits pois Extra-fins	80	5.2	11	0.6	2.6	5.1	0	180	3		140		5400101173224
 Canada Dry Ginger Ale	37	0	9.9	0	9.6	0	0	0	4	150a 211 330	355	1	06224017
@@ -99,17 +99,17 @@ Carrefour Sauce Bourguignonne	357	1.2	6.7	36	4	0.8	3	1000	4	412 415			3560071193
 Balconi Apricot Cake Slice	368	4.8	58	13	36	0	7.4	152	4	330 440 450 471 503	28		80757283
 Nature Valley Protein Salted Caramel Nut	497	26	26.6	29.7	15.7	10.2	6.8	292	4	322 422	40		8410076610744
 Campbell's Chicken Noodle	50	2.1	5.6	1.4		0.7	0.3	618	4	160a 621	120	1	0051000012517
-Lundberg Family Farms Brown Rice Cakes Lightly Salted	389	6.2	87.5	3.1	0	6.2	0	156	3		16		0073416000148
+Lundberg Family Farms Brown Rice Cakes Lightly Salted	389	6.2	87.5	3.1	0	6.2	0	156	3		16		0073416000148	cake:16
 Arla Protein Salted Caramel Flavour Pudding	73	10	7.7	1.5	4.6		1	164	4	407 412 450 451 960a 968	200		5711953201806
 Elle & Vire Carré Frais Ail & Fines Herbes	85	16	4.5	0.3	2.9	0.5	0.2	520	4		25		3480341000704
-Cadbury Dairy Milk	535	7.3	57	30	56	2.1	18	96	4	442 476	28		7622300845759
+Cadbury Dairy Milk	535	7.3	57	30	56	2.1	18	96	4	442 476	28		7622300845759	chunk:4.6
 Califia Farms Almondmilk	15	0.4	0.4	1.3	0	0.2	0	58	4	322 410 418	237	1	0852909003305
 Coca-Cola Zero Caffeine Free	0	0	0	0	0		0	4	4	150d 290 331 338 950 951 952	330	1	5449000233295
 Cassegrain Ratatouille	72	1.3	5.7	4.1	5.5	3.4	0.6	324	3		165		3083680973939
 CARTE D'OR Glace Crème Glacée Vanille de Madagascar 900ml	96	1.2	13	4.4	9	0.2	2.9	24	4	160 412 471	100		8711327385603
 Québon Crème à café 10%	100	2.7	6.7	10	6.7	0	6.7	100	4	331 407 410	15	1	0055872120677
 Soul of Canada Pur sirop d'erable bio	361	0	90	0	80	0	0	40	2			1	3144550013800
-Kersen Boneless Canadian Sardines, Fillets In Sunflower Oil	300	20	0	26	0	0	4	420	3		50		0060138113669
+Kersen Boneless Canadian Sardines, Fillets In Sunflower Oil	300	20	0	26	0	0	4	420	3		50		0060138113669	can:200
 Arte Lactico Caprino S.l Kéfir natural sabor suave	74	3.9	5.1	4.2	2.3		2.9	0	1		100		8436547770137
 Lidl Crème dessert saveur chocolat caramel	81	10	6.5	1.6	4.9	0.4	1	118	4	150d 160a 339 407 955	150		4056489920045
 Eat Natural Tendre plaisir Cacahuètes	420	10.2	50.6	17.6	44.9	9.3	2.8	2	3		30		8000500455043
@@ -120,35 +120,35 @@ Carapelli Huile d'olive vierge extra Bio Classico	821	0	0	91	0	0	14	0	2			1	8002
 Pelletier Pain grillé de campagne à la farine complète de blé	387	12	71	4.9	2.6	5.1	2.1	720	4	270 300	42		3017760542890
 Habitant French-Canadian Pea Soup	68	3.2	11.2	2	1.2	3.2	0.8	320	4		250	1	0063211311112
 Carrefour Chocolat lait	536	7.8	57	30	57	2.5	18	96	4	322	100		3245412211393
-Le Campagnolo de St-Methode Sesame Oat Loaf	250	9.7	45.8	4.2	2.8	5.6	0.7	347	4	200 282 322	72		0068505100717
+Le Campagnolo de St-Methode Sesame Oat Loaf	250	9.7	45.8	4.2	2.8	5.6	0.7	347	4	200 282 322	72		0068505100717	slice:36
 Funkie La pâte à tartiner cacao noisette	263	4.8	35	14	30	4.8	1.4	88	3		15		3770008009653
-Del Monte Canned Corn	48	0.8	10.4	0.8	5.6	1.6	0	204	3		125		0024000163022
-Nutrilich I can't Believe it's not Butter! Original	429	0	0	42.9			2	36	4	322	14		0040600345002
-Cabot Creamery Whole Milk Greek Yogurt Plain	135	8.2	5.3	9.4	2.4	0	5.9	47	4		170		0078354303559
-Calbee HARVEST SNAPS Lightly Salted Crispy Baked Veggie Snacks	464	17.9	57.1	17.9	0	14.3	0	268	3	392	28		0071146002456
-Cascadian Farm Organic Blueberry Vanilla Granola	481	9.6	63.5	21.2	13.5	7.7	5.8	135	4	306	52		0021908133171
+Del Monte Canned Corn	48	0.8	10.4	0.8	5.6	1.6	0	204	3		125		0024000163022	cup:250
+Nutrilich I can't Believe it's not Butter! Original	429	0	0	42.9			2	36	4	322	14		0040600345002	tbsp:14
+Cabot Creamery Whole Milk Greek Yogurt Plain	135	8.2	5.3	9.4	2.4	0	5.9	47	4		170		0078354303559	cup:226.7
+Calbee HARVEST SNAPS Lightly Salted Crispy Baked Veggie Snacks	464	17.9	57.1	17.9	0	14.3	0	268	3	392	28		0071146002456	piece:1.3
+Cascadian Farm Organic Blueberry Vanilla Granola	481	9.6	63.5	21.2	13.5	7.7	5.8	135	4	306	52		0021908133171	cup:104
 Cassegrain Lentilles préparées	94	6.6	14	0.5	0.5	3.1	0.1	304	4	509	100		3083680613576
 Eat Natural Protéines cacahuètes, amandes, caramel & sel de mer	499	21.6	31.6	30.3	16.8	6.9	3.9	204	4		40		8000500435731
-Chicken of the Sea Wild-Caught Sardines in Water	174	15.9	0	11.6	0	0	3.6	391	3		69		0048000007070
+Chicken of the Sea Wild-Caught Sardines in Water	174	15.9	0	11.6	0	0	3.6	391	3		69		0048000007070	can drained:69
 Drizzilicious Birthday Cake Bites	429	3.6	75	14.3	25	1.8	7.1	304	4		28		0857900005402
-Kopiko Torabika Cappuccino	440	4	84	10	60	0	10	240	4	340 452 471 481	25		8996001414002
+Kopiko Torabika Cappuccino	440	4	84	10	60	0	10	240	4	340 452 471 481	25		8996001414002	sachet:25
 Le Choix du Primeur Banane BIO - CAT. 2	89	1.1	23	0.3	12.2	2.6	0.1	0	1				5050372220952
 Bjorg Croustillant 3 noix noisette, amande & noix de cajou	452	11	59	17	14	9.7	2	16	4	306 414	100		3229820797861
 Le Campagnolo St-Méthode 9 Grains entiers Whole Grains Loaf	250	12.5	40.3	4.2	1.4	8.3	0.7	361	4	200 282 322	72		0068505300308
 Cadbury Brunch bar choc chip	427	6.1	65	16	27	4.7	8.3	212	4	322 420 471 476	32		7622201824334
-Campbell's Chicken Broth	4	0.4	0.4	0	0.4	0	0	252	4		250	1	0063211148114
-Lindt Pure Dark 100% Cacao	620	14	28	54	0	16	34	20	3		50		0743434012576
-Kashi 🇺🇸Solana Beach California Strawberry 7-Grain Soft-Baked Cereal Bars	371	2.9	71.4	8.6	28.6	8.6	0.9	243	4	322 415 422 450 500	35		0018627112877
-Quaker CRISP minis Caramel Chocolate	375	6.2	81.2	3.1	31.2	0	1.9	188	4	322	16		0055577107966
+Campbell's Chicken Broth	4	0.4	0.4	0	0.4	0	0	252	4		250	1	0063211148114	cup:250
+Lindt Pure Dark 100% Cacao	620	14	28	54	0	16	34	20	3		50		0743434012576	bar:50
+Kashi 🇺🇸Solana Beach California Strawberry 7-Grain Soft-Baked Cereal Bars	371	2.9	71.4	8.6	28.6	8.6	0.9	243	4	322 415 422 450 500	35		0018627112877	bar:35
+Quaker CRISP minis Caramel Chocolate	375	6.2	81.2	3.1	31.2	0	1.9	188	4	322	16		0055577107966	cake:16
 Califia Farms Oatmilk	46	0.4	5.8	2.5	1.2	0	0	44	3	340	240	1	0813636021888
-Kallo Lentil and Pea Cakes with Beetroot and Balsamic Flavour Seasoning	400	25	51	12	3.6	6	1.1	433	4		9		5013665115373
-Kirkland Signature Grade A Cage-Free Eggs	140	12	0	10	0	0	3	140	1		50		0096619102556
+Kallo Lentil and Pea Cakes with Beetroot and Balsamic Flavour Seasoning	400	25	51	12	3.6	6	1.1	433	4		9		5013665115373	cake:9.4
+Kirkland Signature Grade A Cage-Free Eggs	140	12	0	10	0	0	3	140	1		50		0096619102556	egg:50
 Whole Earth Beurre de Cacahuètes 99% cacahuètes	595	29	12	46	5.9	8.4	8.6	276	3		100		5013665115571
 Van Houten Cacao en poudre non sucré	380	19.6	11.2	21.2	0.8	28.4	12.8	32	1	501 525	25		4006985906203
 Califia Farms Oat Barista Blend	54	0.8	5.4	2.9	1.7	0.4	0.2	48	3	340	240	1	0813636021611
-Quaker Chocolate Rice Cakes	400	6.7	80	6.7	26.7	0	0	267	4	306 322	15		0030000169476
+Quaker Chocolate Rice Cakes	400	6.7	80	6.7	26.7	0	0	267	4	306 322	15		0030000169476	cake:15
 Frank's RedHot Original Cayenne Pepper Sauce	23	1	2.7	0				190	3		5	1	0041500805023
-Milton's Roasted Vegetable Cauliflower Crust Pizza	183	9.5	21.4	6.3	4	1.6	4	452	4	415 460	126		0655122201745
+Milton's Roasted Vegetable Cauliflower Crust Pizza	183	9.5	21.4	6.3	4	1.6	4	452	4	415 460	126		0655122201745	pizza:504
 Carnation Evaporated Milk	133	6.7	13.3	6.7	6.7	0	3.3	100	4	407	15	1	0059000003115
 Sprague Cannery Plant-Based Triple Bean Chili	80	5.2	10.6	1.9	2.1	2.6	0.2	158	4		425		0061148176019
 Campiello Le dolcezze dell'aurora	489	6.2	65	22	22	3	10	200	4	322 500 503			8000590113106
@@ -158,32 +158,32 @@ Kraft Rancher's Choice Campagne	367	1	6.7	36.7	3.3	0	5	767	4	160c 200 338 385 41
 Catelli Selection du jardin	36	1.6	7.2	0.8	4.8		0	296					0064200327961
 Chocolates Valor Cacao Puro	375	25.5	16.3	16	0.7	31.7	10.2	12	3	501 525	250		8410109121551
 Ethiquable Beurre Bio Cacahuète Crunchy	622	26	13	50	5.8	8.3	6.8	360	3				3760278866964
-AmyLu Caramelized Onion & Aged White Cheddar Charbroiled Chicken Burgers	152	17	2.7	8	0.9	0	2.7	554	3	392	112		0092227975322
+AmyLu Caramelized Onion & Aged White Cheddar Charbroiled Chicken Burgers	152	17	2.7	8	0.9	0	2.7	554	3	392	112		0092227975322	burger:112
 Carnation Evaporated Milk / Leche Evaporada	133	6.7	10	6.7	10	0	5	100	4	340 407	30	1	0050000010110
-Hot Tamales Chewy spicy candies	350	0	90	0	62.5		0	75	4	102 110 129 133 1400 296 297 330 331 903	40		0070970474088
-Cascadian Farm Organic Oats and Honey Granola	435	9.7	74.2	11.3	22.6	4.8	1.6	89	4		62		0021908133218
+Hot Tamales Chewy spicy candies	350	0	90	0	62.5		0	75	4	102 110 129 133 1400 296 297 330 331 903	40		0070970474088	piece:2
+Cascadian Farm Organic Oats and Honey Granola	435	9.7	74.2	11.3	22.6	4.8	1.6	89	4		62		0021908133218	cup:93
 Funkie Les Fourrées - Beurre de Cacahuète & Cacao	438	13	58	17	13	6	3	52	3		40		3770008009882
 Mercadona Crema de Cacahuete Cremosa	607	30	12	46.7	5.3	8	6.7	0	1		15		8480000168832
 Holland & Barrett Curry Cauliflower Bites	222	7.8	17	12	3.2	9.6	1	360	3				5059604656255
 Alesto Noix de cajou grillées et salées	621	21.3	22	48.8	5.7	4.2	8.5	320	3		30		4056489104230
 BN - Casse Croute Biscuits, 375g	381	7.5	76.2	5	25.6	2.5	1.9	1	4	500 503 920	12		3061990143594
-Kallø Lentil Cakes	373	26	59	1.9	1.4	6.9	0.4	0	1		100		5013665114017
+Kallø Lentil Cakes	373	26	59	1.9	1.4	6.9	0.4	0	1		100		5013665114017	cake:6.7
 Log Cabin Original Syrup	367	0	90	0	33.3			183	4	200 211 338 452 471	30		0043000000373
-KIRKLAND Signature Cage-Free Eggs Grade Aa Large	140	12	0	10	0.3	0	3	140	1		50		0096619635917
+KIRKLAND Signature Cage-Free Eggs Grade Aa Large	140	12	0	10	0.3	0	3	140	1		50		0096619635917	large egg:50
 Hacendado La Casera Fresa Morango	27	2.8	3.8	0	3.7		0	48	4	415			8402001046391
 Cascadian Farm Organic Mixed Berry Cereal	500	8.3	75	10	8.3	10	4.2	550	4	306	60		0021908139326
-Ghirardelli Intense Dark 72% Cacao Dark Chocolate	525	8	44	44	28	12	28	0	4	322	25		0747599607219
+Ghirardelli Intense Dark 72% Cacao Dark Chocolate	525	8	44	44	28	12	28	0	4	322	25		0747599607219	piece:12.5
 Califia Farms Coconut & Almondmilk Blend	19	0.4	0.4	1.7	0	0.4	0.4	59	4	322 410 418	237	1	0852909003428
 Campbell's Cream of Chicken Soup	100	1.7	7.5	6.7	0		1.7	725	4	160a 160b 621	120		0051000010315
 Ferrero Pâte à tartiner Nutella noisettes et cacao - 750g	539	6.3	57.5	30.9	56.3	3.6	10.6	43	4	322	15		3017620421006
 Fuze Tea Peach 1 Can	19	0	4.4	0	4.4	0	0	12	4	296 330 331 960a	330	1	5449000232311
 Carrefour BIO Pâte à tartiner	524	6.7	61	28	58	3.7	4.2	44	4	322	20		3560071507480
 Fleischmann's Canada Corn Starch	375	0	87.5	0	0		0	0					0761720951033
-Kashi 🇺🇸Solana Beach California Toasted Berry Crisp, GO LEAN Cereal	384	16.4	68.5	8.2	21.9	16.4	0.7	274	4	306 422 500	73		0018627597490
-President Choice Eau petillante calamondin et fraise - Menu Bleu	0	0	0	0	0	0	0	0	4		355	1	0060383059095
+Kashi 🇺🇸Solana Beach California Toasted Berry Crisp, GO LEAN Cereal	384	16.4	68.5	8.2	21.9	16.4	0.7	274	4	306 422 500	73		0018627597490	cup:73
+President Choice Eau petillante calamondin et fraise - Menu Bleu	0	0	0	0	0	0	0	0	4		355	1	0060383059095	can:355
 Quaker Rice Cakes	500	8.3	75	16.7	8.3	0	2.5	583	4	304 330	12		0055577107874
 Catelli Garden Select Six Vegetable Recipe Tomato & Basil	40	0.8	7.2	1.2	4	1.6	0.2	304			125	1	0064200010122
-Kupiec Rice Cakes Milk Chocolate	467	6.7	66.7	20	33.3	0	13.3	0	-		15		5906747179694
+Kupiec Rice Cakes Milk Chocolate	467	6.7	66.7	20	33.3	0	13.3	0	-		15		5906747179694	piece:15
 Cooler Focus B6 + Cafein	20	0	4.8	0	4.8	0	0	0	-		100	1	5942016310146
 Gerblé Cacao céréales	455	9.8	62	17	14	7.5	2.2	68	4	322 500	10		3175681261372
 Carrefour BIO Huile d\'olive vierge extra	823	0	0	91	0	0	13	0	2			1	3560070910366
@@ -193,11 +193,11 @@ Lucien Georgelin Pâte à tartiner bio noisette cacao	552	8.6	56	33	55	3.7	3	52	
 Brossard Savanes Marble Cake, 300g (10.6 oz)	431	5.9	45	24	24	5.3	3.2	200	4	322 331 414 422 500	28		3660140948258
 Carrefour BIO Pain de mie complet	273	8.4	46	5.1	5.2	4.6	0.4	440	4		36		3560071232719
 Carrefour France Muesli de quinoa y chocolate	424	9.1	67	12	16	6.8	4.4	32	3	392			3560071407650
-Kirkland Organic Fruit & Vegetable Pouches Apple Mango Yellow Carrot Peach	67	1	14.4	0	11.1	2.2	0	0	1		90		0096619206216
+Kirkland Organic Fruit & Vegetable Pouches Apple Mango Yellow Carrot Peach	67	1	14.4	0	11.1	2.2	0	0	1		90		0096619206216	pouch:90
 Snack-A-Jacks Snack a Jacks Caramel Rice Cakes	387	6.1	86.4	1.7	18.8	11.2	0.3	196	4	150d 160b 322			5000108884231
 Danone Hipro banane saveur beurre de cacahuète	56	9.4	4.4	0.1	4	0.1	0.1	43	4	950 955	160		0034361724633
 Catalina Crunch Chocolate Peanut Butter Protein Cereal	389	30.6	38.9	13.9	0	13.9	1.4	167	4	341 412 500	54		0850017468184
-Quaker Caramel rice cakes	385	0	84.6	0	23.1	0	0	192	4	322	13		0030000169100
+Quaker Caramel rice cakes	385	0	84.6	0	23.1	0	0	192	4	322	13		0030000169100	cake:13
 Whole Earth Beurre de Cacahuètes Crunchy	595	29	12	46	5.9	8.4	8.6	276	3				5013665115557
 Carrefour Original Le Pain aux céréales	253	8.2	36	6.9	2.3	6.9	0.8	480	4	200 262 300	62		3560071010058
 Carrefour BIO Avoine Haver	43	0.5	7.2	1.2	5	0.8	0.2	32	3			1	3245413451804
@@ -206,25 +206,25 @@ Cassegrain Aubergines cuisinées à la provençale	83	1.2	6.7	5.2	5.6	2.2	0.6	30
 Saclà Caviar de Tomates à l'Ail	189	2.2	7.5	15.9	6	3.4	1.9	800	4	220 270			8001060000933
 Carbonara Buldak Spicy Ramen cup	407	7.6	65	13	6	2.8	5.3	1377	4	160c 322 330 412 500 501	100		8801073211667
 Alani Cotton Candy Energy	10	0	3	0	0	0	0	51	4	202 211 330 331 950 955 968	355		0810030519171
-Barebells Protein Bar Cookies & Caramel	381	36.4	38.2	12.7	1.8	7.3	6.4	273	4	1200 322 422 955 965	55		0850054108548
-Boulder Canyon Kettle Style Potato Chips	536	7.1	57.1	32.1	0	7.1	5.4	429	3		28		0708163118531
-Peanut M&M's Chocolate Candies	500	7.1	60	28.2	49.4	3.5	10.6	53	4	102 110 129 132 133 1400 322 414 903	28		0040000533214
-Good Calories Cashew & Coconut	380	5.4	56	13	49		7.5				35		5903548003340
-Kirkland Signature Caramel S'mores Clusters	455	4.5	68.2	18.2	54.5	0	11.4	273	4	322 339 392 407 422 500	22		0096619967247
+Barebells Protein Bar Cookies & Caramel	381	36.4	38.2	12.7	1.8	7.3	6.4	273	4	1200 322 422 955 965	55		0850054108548	bar:55
+Boulder Canyon Kettle Style Potato Chips	536	7.1	57.1	32.1	0	7.1	5.4	429	3		28		0708163118531	chip:2
+Peanut M&M's Chocolate Candies	500	7.1	60	28.2	49.4	3.5	10.6	53	4	102 110 129 132 133 1400 322 414 903	28		0040000533214	piece:2.4
+Good Calories Cashew & Coconut	380	5.4	56	13	49		7.5				35		5903548003340	bar:35
+Kirkland Signature Caramel S'mores Clusters	455	4.5	68.2	18.2	54.5	0	11.4	273	4	322 339 392 407 422 500	22		0096619967247	piece:22
 Carrefour Cacao 100%	299	24	11	11	1	30	7.6	20	1	501	100		3560071194345
 Nakd Protein Bars Caramel	423	17	33	21	28	15	3.7	4	4		45		5060088700136
 Silk Canada Original Almond Lactose & Dairy-free	24	0.4	3.2	1	2.8	0.4	0.1	60	4	170 418	250	1	0025293001008
 Campbell's Cream of Mushroom	96	1.6	6.4	7.2	0.8	0.8	1.2	680	4	621	125	1	0063211012613
-Lindt EXCELLENCE 70% CACAO DARK-NOIR Dark chocolate	575	10	47.5	40	30	12.5	25	8	4		40		0037466018898
+Lindt EXCELLENCE 70% CACAO DARK-NOIR Dark chocolate	575	10	47.5	40	30	12.5	25	8	4		40		0037466018898	square:10
 Tim Hortons French Vanilla Cappuccino	432	4.2	83.3	7.3	66.7	0	6.2	375	4	340 412 471	48		0063209093709
 Bertolli rich extra virgin organic glass 12x .750l canada	800	0	0	90	0	0	15	2	2		10	1	0041790601190
-Montellier Carbonated Natural Spring Water	0	0	0	0	0	0	0	1	4	290	355	1	0056918000502
+Montellier Carbonated Natural Spring Water	0	0	0	0	0	0	0	1	4	290	355	1	0056918000502	can:355
 Catelli Garden Select Six Vegetable Recipe Garlic & Onion	40	0.8	7.2	0.4	4	1.6	0	296	3	330	125	1	0064200010146
 Catelli Healthy Harvest Whole Wheat Spaghetti	353	14.1	69.4	2.4	2.4	9.4	0.5	5			85		0064200115926
 Kirkland Signature Canola Oil Cooking Spray	0	0	0	0	0	0	0	0	4	322 943b 944			0096619420100
-Kirkland Tuna canned	91	21.8	0	0	0	0	0	327			55		0096619676828
-Kashi Moisson à la cannelle	345	10.9	78.2	1.8	14.5	10.9	0	0	4		55		0018627114956
-McCain Deep'n Delicious Cookies & Cream Cake	376	3.5	50.6	17.6	31.8	1.2	9.4	341	-		85		0055773003567
+Kirkland Tuna canned	91	21.8	0	0	0	0	0	327			55		0096619676828	cup drained:220
+Kashi Moisson à la cannelle	345	10.9	78.2	1.8	14.5	10.9	0	0	4		55		0018627114956	biscuit:2
+McCain Deep'n Delicious Cookies & Cream Cake	376	3.5	50.6	17.6	31.8	1.2	9.4	341	-		85		0055773003567	cake:509
 Daddy Cassonade pure canne	400	0	100	0	100	0	0	0	2				3165433724019
 Rigoni Di Asiago Nocciolata Pâte à tartiner Cacao et Noisettes	544	8.1	54	32	51	3.6	5.7	48	4	322			8052575090278
 Funkie Les fourrées cacao noisette	423	7.8	68	15	21	4.2	2	12	3		40		3760336830586
@@ -247,8 +247,8 @@ Buckwud Canadian maple syrup	271	0.5	65	0.5	61	0.5	0.1	8	2		25		5011273014903
 Carrefour Amande Sans sucres	26	0.7	1.7	1.7	0.5	0.5	0.2	40	4		200	1	3560071014094
 Cathedral City Our Mature Cheddar	416	25.4	0.1	34.9	0.1	0	21.7	720	3		30		5000295142893
 Nerds Candy - Rainbow	385	0	92.3	0	92.3	0	0	0	4	102 110 129 132 133 296 414 903	15		0079200558338
-Marketside Organic Cage Free 18 Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0681131122801
-Carbine Spicy vodka sauce	53	1.8	7.1	1.8	5.3	0.4	0	655	3		113		0850024735453
+Marketside Organic Cage Free 18 Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0681131122801	egg:50
+Carbine Spicy vodka sauce	53	1.8	7.1	1.8	5.3	0.4	0	655	3		113		0850024735453	cup:226
 Cafe Bustelo Espresso Instant Coffee	397	14.4	40.2	15.4	0	19.8	0	74	1		237		0074471011087
 Cascadian Farm Honey Nut O's	395	9.3	83.7	3.5	25.6	9.3		419	4		43		0021908455594
 Gerblé Noisette cacao	398	7.8	52	15	12	16	1.9	72	4	322 420 422	40		3175681302723
@@ -265,13 +265,13 @@ Lindt Excellence Bold Dark 95% Cacao	625	5	25	57.5	2.5	17.5	35	25			40		07434340
 NESQUIK Cacao	72	3.6	9.8	1.8	9.5	0.5	1.1	56	4	322	200		3033710065967
 Capilano MGO30+ Manuka Honey	300	0	85	0	80	0	0	0			20		0627814011512
 Jacquot Chocolat Noir Dark Chocolate 74% Cacao Cocoa	575	10	45	40	25	12.5	25	10	4	322	40		0667888095155
-Planters Unsalted Cashews	600	18	28	46	6	4	8	10	2		50		0058716991716
+Planters Unsalted Cashews	600	18	28	46	6	4	8	10	2		50		0058716991716	cup:151.5
 Kashi 🇺🇸Solana Beach California Chocolate Crunch GoLean Cereal. 🇨🇦Made in Canada with dome	408	18.3	62	12.7	19.7	16.9	2.8	225	4	322 414	71		0018627102632
 Boulangerie Grissol Melba Canapé Nature	364	9.1	68.2	4.5	4.5		0	818	4	150c			0056951420510
-Grenade Protein Bar, Chocolate Chip Salted Caramel	400	35	36.7	15	1.7	3.3	8.3	225	4	1200 322 422 428 955 965	60		0847534004261
+Grenade Protein Bar, Chocolate Chip Salted Caramel	400	35	36.7	15	1.7	3.3	8.3	225	4	1200 322 422 428 955 965	60		0847534004261	bar:60
 Cadbury Dairy milk fruit & nut	500	7.8	55	27	54	3.2	13	45	4	442 476			7622201783297
-Carnation Simply Hot Chocolate	389	11.1	80.6	1.4	75	2.8	1.1	375	4		36		0055000382311
-Catelli Spaghetti Protein+	357	20	68.2	2.4	2.4	9.4	0.6	5			85		0064200130714
+Carnation Simply Hot Chocolate	389	11.1	80.6	1.4	75	2.8	1.1	375	4		36		0055000382311	tbsp:12
+Catelli Spaghetti Protein+	357	20	68.2	2.4	2.4	9.4	0.6	5			85		0064200130714	package:340
 Selection Canola Oil	800	0	0	90			5		2		10	1	0059749888745
 Silk Protéines Amandes et cajou Vanille	36	3.2	0.4	2.4			0.2	0	-		250		0036632072344
 Carrefour France NOIR - PUUR 74% Cacao	576	9.6	32	42	27	12	26	12	4	322	20		3270190127765
@@ -285,9 +285,9 @@ Valor Dark Chocolate 70% Cacao	530	11	34	36	29	14	23	42	4	322	33		8410109050509
 Califia Farms Unsweetened Vanilla Almondmilk	17	0.4	0.4	1.2	0	0.4	0	58	4	322 410 418	240	1	0852909003695
 Poulain Intense 70% de Cacao	68	4.2	7.5	2.1	6.7	1.6	1.2	44	4		15		3664346326872
 Boulder Canyon Classic Sea Salt Kettle Style Potato Chips	536	7.1	60.7	28.6	0	3.6	14.3	429	3		28		0708163261695
-Catalina Crunch Dark Chocolate Protein Cereal	417	30.6	41.7	13.9	0	16.7	1.4	500	4	412	36		0860479001546
-Kirkland Signature Supreme Cauliflower Crust Pizza	225	10.1	22.5	10.9	2.9	0.7	5.8	652	4	160c 250 270 330 415	138		0096619031955
-California Olive Ranch Global Medium Extra Virgin Olive Oil	867	0	0	93.3	0	0	13.3	0	2		15	1	0850687100056
+Catalina Crunch Dark Chocolate Protein Cereal	417	30.6	41.7	13.9	0	16.7	1.4	500	4	412	36		0860479001546	cup:72
+Kirkland Signature Supreme Cauliflower Crust Pizza	225	10.1	22.5	10.9	2.9	0.7	5.8	652	4	160c 250 270 330 415	138		0096619031955	pizza:552
+California Olive Ranch Global Medium Extra Virgin Olive Oil	867	0	0	93.3	0	0	13.3	0	2		15	1	0850687100056	tbsp:15
 Gerblé Fourré Cacao sans sucres	456	6.9	64	22	0	3.1	4.8	256	4	322 330 414 500 503 965	15		3175681123014
 Quaker Protein Granola Chocolate Brownie with Salted Caramel	416	21	35	17	7	20	2.8	0	-				5000328042886
 Kyknos Tomato paste canned	90	4.2	16.1	0.2	15	3.5	0	32	-				5201066111128
@@ -308,10 +308,10 @@ Pierre Martinet Mes Carottes râpées à la ciboulette	79	1.1	5.6	5.2	5	2.8	0.4	
 Carloteña De Asados S.l Pechuguita de Pollo Asada al Horno	100	26.8	0.4	2	0.4		0.6	2	4	250 301 452	100		8437010848230
 Cadbury Creme Egg	442	3.1	72	15	65	1.1	8.9	60	4	160c 442	40		7622210344205
 California Olive Ranch 100% California Extra Virgin Olive Oil	433	0	0	46.7	0	0	3.3	2	2		15	1	0850687110529
-Cento Canned San Marzano tomatoes	26	0.9	5.2	0	3.5	0	0	36	3		115		0070796400087
-M&M's Chocolate Candies	507	10.1	58.8	26.4	48.7	4.1	10.1	51	4	102 110 129 133 1400 322 414 903	49		0040000000327
+Cento Canned San Marzano tomatoes	26	0.9	5.2	0	3.5	0	0	36	3		115		0070796400087	cup:230
+M&M's Chocolate Candies	507	10.1	58.8	26.4	48.7	4.1	10.1	51	4	102 110 129 133 1400 322 414 903	49		0040000000327	pack:49.3
 Nature Valley Crunchy Canadian Maple Syrup	452	8.6	64.3	17.9	26.9	6.4	2.1	1	4	322 500	42		8410076801203
-Starbucks Café mocha coffee & protein	42	6.2	3.7	0.7	0.6	2	0.4	21	4	460 466 955	355		0098100101482
+Starbucks Café mocha coffee & protein	42	6.2	3.7	0.7	0.6	2	0.4	21	4	460 466 955	355		0098100101482	bottle:355
 Tropicana No Calcium OJ	45	0.8	10.8	0	9.2	0	0	0	1	296 330	240	1	0048500205723
 Cascadian Farm Organic Honey Oat Crunch Cereal	400	7.7	83.1	3.8	16.9	4.6	0	369	4		65		0021908459882
 Castello Havarti Cheese Slices	392	21.4	0	32.1	0	0	21.4	679			28		0654858705893
@@ -319,7 +319,7 @@ Log Cabin Sugar Free Syrup	33	0	13.3	0	0	0		944	4	150c 200 211 330 338 420 452 4
 Snackajack Snack A Jacks Rice & Corn Cakes	385	6.2	84.6	1.5	18.5	11.5	0.4	185	4	322	13		5000328028392
 Calve Ketçap	85	0.8	20	0.3	16		0	629	-		20		8690637508622
 Léa Nature Purée de cacahuètes avec morceaux bio	625	29	12	50	5.1	5.5	9.7	0	1				3456300011494
-Savour Bakes Multigrain Rice Cakes	400	11.4	75.7	5.7	0.9	5.7	0.8	80	3		7		4061462288722
+Savour Bakes Multigrain Rice Cakes	400	11.4	75.7	5.7	0.9	5.7	0.8	80	3		7		4061462288722	rice cake:7
 Cassegrain Lentilles Préparées, Carottes et Oignons	93	6.6	14	0.5	0.5	3.1	0.1	304	4	509	130		3083680652094
 Carrefour Biscuits avoine chocolat	468	8.4	61	20	17	6.7	2.7	72	4	330 392 503	11		3560071455279
 Profil pack pure canne bio kraft daddy 750g	400	0	100	0	100	0	0	0	2				3165433864012
@@ -331,28 +331,28 @@ Silk Almond & Cashew Protein Unsweetened	36	3.2	0.8	2.4	0	0.4	0.2	64	4	170 322 3
 M&S Food Collection Canadian Maple Syrup	280	0.1	67.1	0.4	63.7	0.5	0.4				15		29075317
 Bertolli bold extra virgin canada	800	0	0	90	0	0	15	0	2		10	1	0041790006704
 Kashi 🇺🇸Solana Beach California Dark Mocha Almond. Product of 🇺🇸USA	400	8.6	65.7	14.3	20	11.4	2.9	171	4	322 422			0018627114314
-LightLife Smart Dogs Plant-Based Hot Dogs Canada	140	18.6	4.7	4.7	4.7	4.7	0.9	814	4	160c 407 412 415 620	43		0043454000370
-Nestlé Carnation Hot Chocolate - Rich & Creamy	389	2.8	83.3	8.3	66.7	2.8	6.9	417	4	407 472d	36		0065000134124
+LightLife Smart Dogs Plant-Based Hot Dogs Canada	140	18.6	4.7	4.7	4.7	4.7	0.9	814	4	160c 407 412 415 620	43		0043454000370	link:43
+Nestlé Carnation Hot Chocolate - Rich & Creamy	389	2.8	83.3	8.3	66.7	2.8	6.9	417	4	407 472d	36		0065000134124	tbsp:12
 Betty Crocker SuperMoist Devil's Food Flavour cake mix	368	5.3	84.2	2.6	42.1	2.6	2.6		4	341 415 466 481 500 541	38		0065633205833
 Lactantia Half & Half Cream / Crème à café	20	0.5	1	1.5	1	0	1	10	4	331 407 410	15	1	0068200511146
 Bonne Maman Tartinades noisettes et cacao	550	5	55	35	50	5	5	50	4	322			0088702176858
 Carrefour Greek yogurt	124	4	4.5	10	4.5	0.5	6.7	36	4				5941312003424
-Catelli Garden Select Country Mushroom	36	1.6	5.8	0.4	4	1.6	0	248		330	125	1	0064200010139
+Catelli Garden Select Country Mushroom	36	1.6	5.8	0.4	4	1.6	0	248		330	125	1	0064200010139	mililiter:1
 Simple V Cacao	400	20	40	20	0	20	10	0	1	501	5		0060383049447
 Canada Dry Diet Ginger Ale	0	0	0	0	0		0	48	4	211 296 330 331 385 950 951			06224114
-Kallo Rice Cake Thins	480	7	59	22	22		14	0	3		12		5013665117872
-Kraft Catalina	300	0.7	26.7	20	23.3	0	3.3	1000	4	129 202 338 385 415	30	1	0068100903614
+Kallo Rice Cake Thins	480	7	59	22	22		14	0	3		12		5013665117872	thin:12.5
+Kraft Catalina	300	0.7	26.7	20	23.3	0	3.3	1000	4	129 202 338 385 415	30	1	0068100903614	spoonful:15
 Califia Farms Unsweetened Vanilla Almondmilk (Fortified)	17	0.4	0.4	1.2	0			58	4	322 412 418	240	1	0813636022335
 Catelli Penne	353	17	58	2	1	4	0.5	4	1		200		0064200130721
 Dr. Isabelle Pro Nutrition Protein Bars Crunchy Caramel	400	38	38	14	4	26	1	440	-				0627788001397
 Grace 100% Pure Coconut Water 500ml Can	22	0.4	5.2	0	4.4	0.2	0	26	1		500		0055270871409
 Candia Lait 1/2 écrémé	41	3.3	4.8	1	4.8		0.6	40	1		250	1	3176571983008
-Sprague Cannery Triple Bean Chili	80	5.3	10.7	2	2	2.7	0.2	167	-		300		0061148376211
+Sprague Cannery Triple Bean Chili	80	5.3	10.7	2	2	2.7	0.2	167	-		300		0061148376211	cup:240
 Naturalia Oeufs calibre gros	152	12.4	1	10.5			3.4		-		105		0059749992206
 Signé Caméline Camelina Oil	800	0	0	90	0		10	0	-				0628055067016
 Carrefour Yaourt nature au lait entier	63	3.9	4.1	3.4	4.1		2.1	65	3		125		3560070845408
 Carrefour Sardines à l'huile d'olive vierge extra	234	24	0	15	0	0.5	3.7	340	3		95		3245412542831
-La Boulangère Pain Carré Doré 525g	279	9.8	48	4.2	9.8	5.2	0.4	320	4	300 500	87		3760049798265
+La Boulangère Pain Carré Doré 525g	279	9.8	48	4.2	9.8	5.2	0.4	320	4	300 500	87		3760049798265	tranche:43.7
 Carrefour Bio Organic Petit Beurre Biscuits	441	8	73	12	26	3.3	7.8	440	4	330 500 503	17		3560070439881
 Bg Caprice des Dieux	333	15	0.8	30	0.5	1.7	21	560	3		25		3161710000128
 Cassegrain Chili de haricots rouges a la mex	67	4	10	0.3	1.7	4	0.1	352	3		100		3083681177763
@@ -360,7 +360,7 @@ Lucien Georgelin Pâte à tartiner noisettes cacao	541	8.3	55	32	53	4	5	48	4	322
 Magdalenas Lázaro Lemon Cakes	429	5.3	50	24	34	0.2	2.4	156	4	281 330 412 420 422 450 471 477 500	25		8411037892476
 Cadbury Dairy milk chocolate bar	528	7.3	56	30	56	2.1	18	80	4	322 476	100		7622300735838
 Funkie Les PAF cacao	366	9.7	73	2.3	19	8.5	0.8	8	3		40		3760336830678
-Kodiak Cakes Chewy Granola Bar Chocolate Chip	400	20	57.1	10	22.9	5.7	2.9	271	4	322	35		0705599016288
+Kodiak Cakes Chewy Granola Bar Chocolate Chip	400	20	57.1	10	22.9	5.7	2.9	271	4	322	35		0705599016288	bar:35
 Calypso Ocean blue lemonade 16 fl oz	47	0	12	0	12		0	0	4	133 330	473	1	0079581184010
 Campbell's Chunky Classic Chicken Noodle with White Meat Chicken	50	3.8	5.8	1.2	1.2	0.4	0.4	0	4	160a 270 322 627 631	240		0051000038852
 Cadbury Dairy Milk Little Bar	533	7.3	57	30	56	2.1	18	96	4	442 476	18		96119341
@@ -369,7 +369,7 @@ Califia Farms Organic Oatmilk Original	34	1.3	5.9	0.6	1.7		0	68		340	237	1	08136
 Cascadian Farm French Vanilla Almond	439	8.8	68.4	12.3	24.6	5.3	1.8	246	4	306	57		0021908133126
 Unreal Dark chocolate caramel peanut nougat bars	474	10.5	57.9	23.7	31.6	5.3	7.9	184	4	322	19		0858135003621
 Cadbury Shots	475	1.6	77.7	18.2	73.4		18	10	4				7622202307171
-Kodiak Power Cakes Flapjack & Waffle Mix Chocolate Chip	387	26	58	6	20	6	2	680	4	341 500	50		0705599013379
+Kodiak Power Cakes Flapjack & Waffle Mix Chocolate Chip	387	26	58	6	20	6	2	680	4	341 500	50		0705599013379	flapjack:12.5
 Continente Caju	619	23	18.2	48.8	7	7.3	9.6	6					5601312876243
 Bellarom Chicorée Café	322	11	59	0.5	7.5	20	0.1	192	1		4		20920210
 Callaway Blue Spring water	0	0	0	0	0	0	0	0			16		0851831000017
@@ -397,7 +397,7 @@ Carrefour BIO Galettes Wafels	378	6.5	87	0.7	0.6	1.5	0	112	3		100		3560071469672
 Carrefour Croustillant tout chocolat	447	9.4	62	16	20	8.4	6.1	8	3				3560071407711
 Specially Selected Canadian Maple Syrup	348	0	87	0	82	0	0	787	2		15	1	4088600225425
 Gerblé Cake fourré saveur fraise	421	4	58	19	31	3.8	2.4	60	4	1510 322 330 331 333 401 412 422 440			06163772
-Lindt Excellence Milk Sea Salt Caramel	550	5.4	57	32	57		20	240	4	322	10		3046920010382
+Lindt Excellence Milk Sea Salt Caramel	550	5.4	57	32	57		20	240	4	322	10		3046920010382	kocka:10
 Magura Prăjitură cu cacao	439	3.2	53.7	23	39	0	10.2	160	4	202 322 420 422 450 500			5941047814005
 Four Seasons Cannellini Beans in Water	93	6.6	12	0.5	1	8.8	0.1	40		509			4088600140889
 Carrefour Bio Organic Oat Flakes	372	14	59	7	0.7	10	1.3	4	1		40		3560071190965
@@ -408,44 +408,44 @@ Coca-Cola Coca Cola Zéro Sucres Zéro Caféine	0	0	0	0	0	0	0	4	4	150d 331 338 9
 Carrefour BIO Croustillant graines de courge et de tournesol	425	11	61	14	15	6.2	1.9	8	3				3560071407773
 William Saurin Le Cassoulet Mitonné	115	7.3	8.9	4.7	0.6	3.8	1.8	324	4	509			3261055930439
 Bio Village Noir Dégustation 74% cacao	569	8.5	34	42	30	11	26	4			10		3564707000864
-Kallø Sea Salt & Cider Vinegar Veggie Cakes	422	24	50	12	1.4	6	1.2	401	4	330	9		5013665116738
+Kallø Sea Salt & Cider Vinegar Veggie Cakes	422	24	50	12	1.4	6	1.2	401	4	330	9		5013665116738	lentil cake:9.3
 Nescafé Cappuccino soluble	29	0.7	5.2	0.5	3.5	0.3	0.5	36	4	331 340 452	164		7613032568436
 Carrefour Huile d\'olive	823	0	0	91	0	0	13	0	2			1	3270190008262
 Carrefour Lait demi-écrémé Stérilisé UHT	47	3.3	4.8	1.6	4.8	0	1	40	1			1	3270190025337
 Cauldron Middle Eastern Falafels	221	7.6	20	9.9	3.8	11	1	520	4	500	50		5013683305589
 Orangina - Cool Can	42	0.1	10	0	9.8	0.1	0	4	4	202	330	1	3124480184337
-Sanders Dark Chocolate Sea Salt Caramels	450	5	70	17.5	45	2.5	11.2	900	4		40		0035900264429
+Sanders Dark Chocolate Sea Salt Caramels	450	5	70	17.5	45	2.5	11.2	900	4		40		0035900264429	piece:20
 Sunset Campari Tomatoes	29	1.2	5.9	0	3.5	1.2	0	6			85		0057836020641
-Premier Protein Caramel Protein Shake	160	30	2	3	1	0	0.5	350	4	340 407 452 460 466 950 955	325	1	0643843714903
+Premier Protein Caramel Protein Shake	160	30	2	3	1	0	0.5	350	4	340 407 452 460 466 950 955	325	1	0643843714903	shake:325
 Tropicana Pure Premium Orange Juice Calcium And Vitamin D No Pulp	46	0.8	10.8	0	9.2	0.3	0.1	0	1	330	240	1	0048500202777
 California Olive Ranch Global Blend Medium Extra Virgin Olive Oil	867	0	0	93.3	0	0	13.3	0	2		15	1	0850687104009
-Fit & Active Lightly Salted Rice Cakes	400	10	80	0	0	0	0	150	3		10		4099100128208
+Fit & Active Lightly Salted Rice Cakes	400	10	80	0	0	0	0	150	3		10		4099100128208	cake:10
 Marque Repère Petits pois et jeunes carottes	63	3.4	8.8	0.6	3.7	4.2	0.2	228	4				3564700004807
-Calidad Corn Tortilla Chips	500	7.1	64.3	25	0	7.1	3.6	321	3		28		0077948009068
+Calidad Corn Tortilla Chips	500	7.1	64.3	25	0	7.1	3.6	321	3		28		0077948009068	chip:2.3
 Catalina Crunch Protein Snack Mix	424	30.3	39.4	21.2	3	15.2	3	939	4	150c 306 322 330 341 412 415 500	33		0850069201234
-Catalina Crunch Protein Snack Mix Cheddar Flavored	429	28.6	28.6	25.7	2.9	14.3	7.1	1000	4	150a 160b 160c 270 306 322 330 341 412 415 500	35		0850069201180
+Catalina Crunch Protein Snack Mix Cheddar Flavored	429	28.6	28.6	25.7	2.9	14.3	7.1	1000	4	150a 160b 160c 270 306 322 330 341 412 415 500	35		0850069201180	cup:70
 Crownfield Granola coconut, cashew and almond	427	9.3	65.5	12.5	15.5	7.6	2.2	20	4		100		4056489438564
 Eat Natural Protein Peanuts, Almonds & Salted Caramel	495	26	31.2	28.5	19.8	5.5	5	204			40		8000500416921
 Oikos Salted Caramel Protein Shake	48	8.5	0.8	1	0.3	1.4	0.7	107	4	322 418	355		0036632024251
 On the Border Café Style	536	7.1	57.1	28.6	0	3.6	5.4	411	3		28		0781138710114
-Quaker PROTEIN RICE CRISPS Chocolate Caramel	464	21.4	57.1	16.1	7.1	3.6	1.8	482	4	306 960	28		0030000579763
+Quaker PROTEIN RICE CRISPS Chocolate Caramel	464	21.4	57.1	16.1	7.1	3.6	1.8	482	4	306 960	28		0030000579763	crisp:1.8
 Sainsbury's British potato, carrot, and Swede mash	72	1	13.2	2.2	1.9	2.2	1.3	138	3		200		01024388
 Simply Orange Medium Pulp With Calcium And Vitamin D	46	0.8	10.8	0	9.6		0	0	1		240	1	0025000044830
-Cascadian Farm Fruitful O's Cereal	405	5.4	89.2	4.1	29.7	5.4	0	270	4	160b	37		0021908455532
+Cascadian Farm Fruitful O's Cereal	405	5.4	89.2	4.1	29.7	5.4	0	270	4	160b	37		0021908455532	cup:37
 Nestlé Cappuccino Cereal Bar	382	7.3	67.2	9	18	5.2	4.4	124	4	322 420 422			5900020046918
 Primal Kitchen Caesar Dressing & Marinade	500	0	6.7	53.3	0	0	6.7	900	4	392 412 414	30	1	0856769006353
 Sun Pacific California Mandarins	54	0.6	13.1	0	10.7	1.8			1		84		0054107221011
-Cadbury Brunch Chunky Choc Chips	429	6.1	64.3	16.4	27.5	4.6	8.6	211	4	420 422 471	28		7622202254291
+Cadbury Brunch Chunky Choc Chips	429	6.1	64.3	16.4	27.5	4.6	8.6	211	4	420 422 471	28		7622202254291	bar:28
 Catalina Crunch Protein Cereal:Strawberry Strudel	220	16	23	8	2.8	9	2.8	0	4	341 412 500	36		0850069201241
 Diet caffeine free coke	0	0	0	0				11	4	150a 212 330 338 951	355		04992903
-MadeGood Organic Drizzled Granola Bar Birthday Cake Flavor	393	8.3	70.8	14.6	25	4.2	6.2	146	4	330 406 422	24		0687456914169
-Larabar Cashew Cookie	479	8.3	56.2	25	33.3	6.2	4.2	21	3		48		0021908509259
-Fresh & Easy Pound Cake	380	5	57	14	36	1	1.5	320	4		100		20044701
+MadeGood Organic Drizzled Granola Bar Birthday Cake Flavor	393	8.3	70.8	14.6	25	4.2	6.2	146	4	330 406 422	24		0687456914169	bar:24
+Larabar Cashew Cookie	479	8.3	56.2	25	33.3	6.2	4.2	21	3		48		0021908509259	bar:48
+Fresh & Easy Pound Cake	380	5	57	14	36	1	1.5	320	4		100		20044701	loaf:100
 Manger Juste Beurre de cacahuète	622	28	11	50	5.5	8.1	9.5	0	1		30		3700146221747
 Go Nuts Beurre de cacahuètes Bio	599	26.1	14.8	49.1	5.9	8.6	8.4	8	1				3770008500129
 Brossard - Savane Mini Chocolate Marble Cakes x7, 210g (7.5oz)	432	5.3	48	23	24	5.5	3.5	212	4	202 322 422 450 471 500	30		3660140953351
 Le Rustique Camembert	268	21	1	20	0.5	0	14	600	3		30		3153126826003
-Rivercote Lightly Salted Corn Cakes	383	7.7	84	1.4	0.4	1.7	0.2	122	3		7		20226909
+Rivercote Lightly Salted Corn Cakes	383	7.7	84	1.4	0.4	1.7	0.2	122	3		7		20226909	corn cake:6.9
 Fleury Michon Le Chili Con Carne et son riz blanc	123	6.2	15	3.4	1.2	3.7	1.1	240	2		300		3302740484100
 Cassegrain DAHL DE LENTILLES à l'indienne	64	3.5	8	1.5	1.5	2.4	1	344	3		100		3083681177794
 Multivitamin Capri-Sun	30	0	7.1	0	7.1	0	0	0	4	300	200	1	4000177158319
@@ -456,31 +456,31 @@ Ferrero Candies Raffaello	627	7.4	38.6	48.3	33.6		29.5	107	4	322 500	10		8000500
 Montellier Lemon Flavour Carbonated Natural Spring Water	0	0	0	0	0	0	0	1	4	290	500	1	0056918000304
 Bernard Sirop D'erable Canada catégorie A foncé	350	0	88.3	0	85	0	0	8	2		60	1	0062558540001
 Carrefour 2 Pomme Poire - 2 Pomme Pêche - 4 Pomme Sans sucres ajoutés*	63	0	13	0.6	11	2	0.2	0	1	300			3560070809714
-Casa Mendosa Tortillas Original	281	7.8	48.4	7	3.1	1.6	1.6	500	4	202 282 297 412 450 460 471 500	64		0063400170100
-St-Méthode Campagnolo White Loaf	250	11.1	44.4	2.8	2.8	6.9	0.6	403	4	200 282 322	72		0068505100656
+Casa Mendosa Tortillas Original	281	7.8	48.4	7	3.1	1.6	1.6	500	4	202 282 297 412 450 460 471 500	64		0063400170100	tortilla:64
+St-Méthode Campagnolo White Loaf	250	11.1	44.4	2.8	2.8	6.9	0.6	403	4	200 282 322	72		0068505100656	slice:36
 Catelli Smart Rotini - White Pasta With Added Fibre	353	11.8	71.8	1.8	1.2	7.1	0.4	4			85		0064200150163
-Belsoy Soya dessert, caramel	80	2.4	12	2.4	8.8	1	1.2	72	4	407 440	125		0674491111790
+Belsoy Soya dessert, caramel	80	2.4	12	2.4	8.8	1	1.2	72	4	407 440	125		0674491111790	cup:125
 Coca-Cola Cherry-flavoured calorie-free cola	0	0	0	0	0			8	4	150a 212 338 950 951	355	1	06781901
 Shoppe Sour Straps Candy	375	2.5	82.5	2.5	50	2.5	0	188	4	102 129 133 171 296 330 331 471	40		0667888094608
 Carlsberg Danmark A/S Coca-Cola Original Taste	42	0	10.6	0	10.6	0	0	0	4	150d 338	330	1	5740700988349
 Compliments 100% Pure Canola Oil	800	0	0	90	0		5	0	2			1	0055742373158
 Frank's Sauce au piment de Cayenne	0	0	0	0	0		0	3800	3		500	1	0056200974665
 Bjorg Nappés intenses Eclats de fèves de cacao	509	8.5	58	25	25	9	11	104	4	392 414 500 503	100		3229820804439
-Casa Mendosa Tortillas Whole Wheat	266	12.5	59.4	9.4	3.1	7.8	2.3	719	4	202 297 412 460 471	64		0063400170056
-Grenache Caramel Spread	333	0.5	66.7	4.8	38.1	0	1.4	119	4	202 322 407	21		0069809017602
+Casa Mendosa Tortillas Whole Wheat	266	12.5	59.4	9.4	3.1	7.8	2.3	719	4	202 297 412 460 471	64		0063400170056	tortilla:64
+Grenache Caramel Spread	333	0.5	66.7	4.8	38.1	0	1.4	119	4	202 322 407	21		0069809017602	tbsp:21
 Kashi 🇺🇸Solana Beach California Honey Almond Flax, Chewy Granola Bar	400	8.6	65.7	14.3	20		1.4	286	4	422			0018627104810
-Katjes Cosmic Visions sweet and sour vegan gummy candy	343	0	82.9	0	60			14	4	330 415	35		0850074597032
+Katjes Cosmic Visions sweet and sour vegan gummy candy	343	0	82.9	0	60			14	4	330 415	35		0850074597032	bag:140
 Kraft Creamy Caesar Dressing	333	3.3	10	30	3.3		5	932	4	160c 200 270 385 415 435	30	1	0068100903584
-Little Bites Party Cake Muffins	372	2.3	58.1	18.6	37.2	0	3.5	349	4	133 202 322 341 412 415 422 450 466 471 475 481 500 903	43		0072030960142
+Little Bites Party Cake Muffins	372	2.3	58.1	18.6	37.2	0	3.5	349	4	133 202 322 341 412 415 422 450 466 471 475 481 500 903	43		0072030960142	pouch:43
 Dr. Oetker Casa di Mama Deluxe	460	18	63	14	6	4	7	960	-		310		0058336173028
-Castano White Bread	260	8.8	46.6	4.4			0.8		-		50		7803468005074
-Nestlé Carnation Hot Chocolate Beverage Mix	389	2.8	83.3	8.3	66.7	2.8	6.9	417	4	407 472d	36		0065000116052
+Castano White Bread	260	8.8	46.6	4.4			0.8		-		50		7803468005074	slice:25
+Nestlé Carnation Hot Chocolate Beverage Mix	389	2.8	83.3	8.3	66.7	2.8	6.9	417	4	407 472d	36		0065000116052	tbsp:12
 Campbell's Beef Broth	4	0.4	0.4	0	0.4	0	0	12	4		250	1	0063211198959
 Kashi 🇺🇸Solana Beach California Variety: Chocolate Chip Chia & Honey Oat Flax 7-Grain with	450	7.5	67.5	17.5	22.5	7.5	3.8	262	-		40		0018627102601
 La Bottega Della Torta Lemon Cake	364	5.5	58.2	12.7	30.9		1.8	255	4	200 322 330 450 471 500	55		0667888443369
 Canada Dry	0	0	0	0	0		0		4	150a 211 296 330 331 385 950 951			06201812
 Mondelez Canada Sour patch kids berries	375	0	90	0	77.5	0	0	8			40		0057700017258
-Rao's Caramelized Onion Marinara	96	1.6	7.2	6.4	5.6	0.8	0.8	264	3		125		0747479101721
+Rao's Caramelized Onion Marinara	96	1.6	7.2	6.4	5.6	0.8	0.8	264	3		125		0747479101721	cup:250
 Kraft Miracle Whip calorie wise	200	0.7	20	13.3	13.3	0	2	933	4	1400 202 460	15	1	0068100048636
 Campbell's Chunky Vegetable Beef	52	2.8	7.2	1.4	1.6	1.2	0.6	340	-		240		0063211283730
 International Delight Macchiato Au Caramel	233	0	40	10	40	0	6.7		4	340 407 435 471 481	15		0056800760873
@@ -488,7 +488,7 @@ Quaker Crispy Minis Caramel Corn Flavour	357	7.7	84.6	0	23.1		0	192	4	322			0055
 Sweet Sixteen Original Candy Mix	325	2.5	75	0	2.5	0	0	62	-		39		0771665166256
 Great Value Canola oil	800	0	0	90			5		2		10	1	0627735267258
 Catelli Orzo	353	14.1	74.1	1.8	3.5		0.4		-				0064200130103
-Catelli Smart Spaghettini	353	11.8	71.8	1.8	1.2	7.1	0.4	12	-		85		0064200150200
+Catelli Smart Spaghettini	353	11.8	71.8	1.8	1.2	7.1	0.4	12	-		85		0064200150200	box:340
 Signé Caméline Roasted Camelina Seeds / Graines de Caméline Grillées	600	26.7	26.7	40	6.7	20	3.3	0	-		15		0628055067269
 Cœur de Lion Camembert	273	20	1	21	0.5	0	14	560	3		30		3176582033334
 Carrefour BIO Tartines craquantes sarrasin	368	12	73	2.4	2.7	4.2	1	144	3		23		3560071251871
@@ -497,39 +497,39 @@ Andros Pate à tartiner cacahuète	612	22	18	49	12	5.4	8.7	212	4	322			360858014
 LIDL Realforno Cantuccini Cantuccini	438	9.5	66.7	14	30.5	3.6	2	112	4	330 471 500 503	30		4056489697381
 Carrefour Yaourt à la GRECQUE NATURE	107	3.2	4.4	8.5	4	0.1	6	36	3		150		3245412511561
 Schär PAIN CAMPAGNARD AUX GRAINES - Grandes tranches aux graines	270	4.5	47	5.3	4.2	8.5	0.7	600	4	460	50		8008698022214
-Carrefour Filets de Maquereaux au Naturel	172	23	0	9	0	0	3	356	3		95		3560071175856
+Carrefour Filets de Maquereaux au Naturel	172	23	0	9	0	0	3	356	3		95		3560071175856	can:95
 Cap Rousset Sardines au naturel	149	23	0.5	6.3	0	0	2.2	271			100		3251870003838
 Cassegrain Légumes & Quinoa à la provençale	99	1.9	8.7	5.7	4.7	2.5	0.8	352	3		188		3083681148916
 Bisson - Ekibio Choco Bisson cacao	490	6.9	64	22	26	4.2	10	252	3	500			3760005025176
 Reflets de France Cancoillotte IGP nature	138	16	0.5	8	0		5.6	720	4	450 451 452	100		3245390032034
 Carrefour Carottes râpées au jus de citron de sicile	94	0.9	4.7	7.3	4.4	3	0.5	272	4	412 415	100		3270190212980
-Cadbury Brunch bar raisin	444	8	57.7	19.1	35.6	5.4	3.4	86	4	322 420 422 471 476	70		7622201824198
+Cadbury Brunch bar raisin	444	8	57.7	19.1	35.6	5.4	3.4	86	4	322 420 422 471 476	70		7622201824198	bar:70
 Cadbury Dairymilk buttons	537	6.7	56.7	30	56.7	3.3	16.7	100	4	442	30		7622210286956
 Cadbury Brunch Choc Chip	428	6.2	65	16	28	4.5	8.5	240	4	322 420 422 471 476	28		7622202219214
-Kodiak Cakes Soft-Baked Sandwich Breakfast Bars	380	20	46	16	20	10	2	270	4	306 322 330 422 440 500	50		0705599018398
-Nescafé Café Au Lait	24	1.2	1.9	1.2	1.6	0.4	0.7	20	3	331 340	190		7613033174667
+Kodiak Cakes Soft-Baked Sandwich Breakfast Bars	380	20	46	16	20	10	2	270	4	306 322 330 422 440 500	50		0705599018398	bar:50
+Nescafé Café Au Lait	24	1.2	1.9	1.2	1.6	0.4	0.7	20	3	331 340	190		7613033174667	coffee:190
 Northern Catch wild alaska PINK SALMON	129	20	0	4.7	0	0	1.2	400	3		85		4099100102550
-Wild catch Wild elite pure tuna	118	28.2	0	0	0	0	0	247	1		85		0859480006015
-Southern Grove California Raisins	300	2.5	77.5	0	65	5	0	25	1		40		4099100092509
+Wild catch Wild elite pure tuna	118	28.2	0	0	0	0	0	247	1		85		0859480006015	z:2.8
+Southern Grove California Raisins	300	2.5	77.5	0	65	5	0	25	1		40		4099100092509	cup:160
 Van Camp's Pork and Beans in Tomato Sauce	92	4.6	17.7	0.8	6.2	4.6	0	300	4	500	130		0052000011227
-Annie's Bunny Grahams B-Day Cake	467	3.3	73.3	16.7	30	3.3	1.7	333	4	160b 306 330 500	30		0013562109234
-Boulder Canyon Wavy Sea Salt	536	7.1	53.6	32.1	0	3.6	3.6	536	3		28		0708163261060
-Canyon Bakehouse Ancient Grain Bread	241	3.6	46.4	5.4	7.1	3.6	0.3	339	4	415	28		0853584002294
-Cascadian Farm Organic Blueberry Almond soft-baked Granola Bites	433	6.7	56.7	20	20	16.7	1.7	100	4	500	30		0021908143514
-Cascadian Farm Organic Raisin Bran Cereal	328	7.8	79.7	1.6	25	10.9	0	453	4		64		0021908455518
-Cascadian Farms organic Cinnamon apple cereal	429	7.1	66.7	16.7	9.5	9.5	6	357	4		42		0021908136738
+Annie's Bunny Grahams B-Day Cake	467	3.3	73.3	16.7	30	3.3	1.7	333	4	160b 306 330 500	30		0013562109234	pack:30
+Boulder Canyon Wavy Sea Salt	536	7.1	53.6	32.1	0	3.6	3.6	536	3		28		0708163261060	chip:2
+Canyon Bakehouse Ancient Grain Bread	241	3.6	46.4	5.4	7.1	3.6	0.3	339	4	415	28		0853584002294	slice:28
+Cascadian Farm Organic Blueberry Almond soft-baked Granola Bites	433	6.7	56.7	20	20	16.7	1.7	100	4	500	30		0021908143514	bite:10
+Cascadian Farm Organic Raisin Bran Cereal	328	7.8	79.7	1.6	25	10.9	0	453	4		64		0021908455518	cup:51.2
+Cascadian Farms organic Cinnamon apple cereal	429	7.1	66.7	16.7	9.5	9.5	6	357	4		42		0021908136738	cup:42
 Planters Cashew Halves & Pieces	571	17.9	32.1	46.4	7.1	3.6	8.9	179	3		28		0029000016088
-Premier Protein Caffe latte	467	3.3	70	16.7	33.3	3.3	6.7	217	4	340 343 452 460 466 950 955	30		0643843806028
+Premier Protein Caffe latte	467	3.3	70	16.7	33.3	3.3	6.7	217	4	340 343 452 460 466 950 955	30		0643843806028	cookie:7.5
 Remedy Organics Cacao Essentials 100% Plant Based Shake	51	5.6	5.1	2.3	2.5	1.4	0.3	0	4	322 412 414 418	355		0859539007017
-Simple Mills Nut Butter Stuffed Sandwich Cookies Cocoa & Cashew Butter	500	8.3	58.3	29.2	25	4.2	10.4	521	4	392 500	24		0810021671611
+Simple Mills Nut Butter Stuffed Sandwich Cookies Cocoa & Cashew Butter	500	8.3	58.3	29.2	25	4.2	10.4	521	4	392 500	24		0810021671611	cookie:12
 Cadbury Buttons X5	535	7.3	57	30	8.1	2.1	18	96	4	442	100		7622210296450
 Campina Halfvolle Melk	49	3.7	4.9	1.5	4.9	0	1	51	1		200	1	5410438046443
 Cascadian Farm Coconut Cashew Granola	536	7.1	57.1	28.6	10.7	7.1	14.3	125	4	306	28		0021908133157
 Coca-Cola Zero Sugar Zero Calorie Cola, 67.6 fl oz	0	0	0	0	0		0	11	4	150a 212 338 950 951	360	1	0049000050141
-Land O'Lakes Butter with Canola Oil	643	0	0	78.6			28.6	607	2		14		0034500151290
-Navitas Organics Organic Cacao Powder	417	33.3	50	8.7	0	0	0	0	1		6		0858847000871
-dr Praeger's California Veggie Burgers	183	8.5	18.3	8.5	2.8	5.6	0.7	366	3		71		0080868000107
-Cadbury Dairy Milk Freddo Chocolate Bar	530	7.5	56.5	30.5	56	0.7	18.5	92	4	442 476	18		7622210249555
+Land O'Lakes Butter with Canola Oil	643	0	0	78.6			28.6	607	2		14		0034500151290	tbsp:14
+Navitas Organics Organic Cacao Powder	417	33.3	50	8.7	0	0	0	0	1		6		0858847000871	tbsp:6
+dr Praeger's California Veggie Burgers	183	8.5	18.3	8.5	2.8	5.6	0.7	366	3		71		0080868000107	burger:71
+Cadbury Dairy Milk Freddo Chocolate Bar	530	7.5	56.5	30.5	56	0.7	18.5	92	4	442 476	18		7622210249555	bar:18
 Gerblé - Choco Hazelnut Filled Cake, 200g (7.1oz)	477	7.4	60	22	31	4.7	3.2	72	4	322 336 503	20		3175680013231
 Go Nuts Beurre de cacahuètes	599	26.1	14.8	49.1	5.9	8.6	8.4	8	1		100		3770008500037
 Pois cassés à la paysanne Bio - 300 g - Jardin Bio	82	4.8	12	1	1	3	0.3	272	3		100		3760020508562
@@ -539,7 +539,7 @@ Dark Excellente Chocolat Noir 92% cacao	581	15	14	49	10	12.4	33	8	4	322	10		8410
 Ghirardelli 72% Cacao Dark Chocolate Chips	533	0	46.7	46.7	26.7	13.3	26.7	0	4	322	15		0747599410413
 Capri Sun Fruit Punch	28	0	6.8	0	6.2	0	0	8	4	330	177	1	0087684001073
 Joyfuel Peanut Milk Chocolate Salted Caramel Flavour	382	36	33.2	17	2.7	3.2	8.4	0	4	1200 322 422 965			3609200011686
-Schär PAIN CAMPAGNARD - Grandes tranches	235	4.1	44	2.7	2.6	2.7	0.5	440	4	464	48		8008698002599
+Schär PAIN CAMPAGNARD - Grandes tranches	235	4.1	44	2.7	2.6	2.7	0.5	440	4	464	48		8008698002599	slice:48
 Carrefour Classic Classic maxi tranches complet	267	9.2	44	4.7	4.8	5.8	0.5	440	4	282	39		3560071472719
 Capitán Maní Crema de cacahuete	608	30	12	47	5.4	8.2	6.6	170	-				8425190182206
 Casa Azzurra Mozzarella	216	17	1	16	1	0	11	275	3	330	100		3760056260113
@@ -557,60 +557,60 @@ Carrefour BIO 100% Cacao	61	4.5	5	2.1	4.2	1.9	1.4	40	1		10		3560071266950
 Van houten L'Original - Cacao en poudre non sucré	379	20	11	21	0.9	28	13	32	1		25		4006985902304
 Deliciously Ella Cacao & Orange Oat Bars	418	7	57.7	16.7	24.2	5.7	9	16	3				5060482841978
 Carapelli Vinaigre balsamique	197	1	42	0	42		0	40	2		100	1	8002470029217
-Carrefour BIO Galettes de riz Chocolat Noir	492	7.3	60	23	22	6.4	14	4	3		14		3560071469771
+Carrefour BIO Galettes de riz Chocolat Noir	492	7.3	60	23	22	6.4	14	4	3		14		3560071469771	cookie:14
 Funkie Le Granola Cacahuètes	430	14.3	60	12.7	13.3	9.3	2.3	27	3		30		3760336830296
 Way To Go salted caramel Vollmilchschokolade	547	7	54.3	33.1	52.8	1.9	20.5	340	4	322			4056489719601
 Carrefour Sélection 90% Cacao Noir	622	12	16	54	9.7	13	34	12	4		16		3560071005214
 Casa Azzurra Ricotta	150	7.5	3	12	3		8.4	0	4	330	100		3760056260519
-fin CARRE Nuss Kracher Dunkle Voll-Nuss	587	8.6	34.4	44.3	30	8	17.9	2	4	322	29		20815356
+fin CARRE Nuss Kracher Dunkle Voll-Nuss	587	8.6	34.4	44.3	30	8	17.9	2	4	322	29		20815356	piece:4.1
 Califia Farms Oat Milk	54	0.8	6.6	2.9	2.8	0.8	0.2	47	4	170 340 341	100		0813636021932
 Carrefour Braised rusks Wholemeal Wheat	370	14	59	5.6	3.8	14	0.7	368	4	300	100		3560070401826
-Sondey Lightly Salted Rice Cakes	387	8.5	79	3.3	0.4	3.5	0.8	122	3		6		20083892
+Sondey Lightly Salted Rice Cakes	387	8.5	79	3.3	0.4	3.5	0.8	122	3		6		20083892	cake:6.5
 Cassegrain Flageolets préparés 1/2	98	6.5	13	0.8	0.5	6.2	0.1	324	4		132		3083680085335
 Carrefour France Céréales Cœur fondant	419	9.2	65	12	29	7.2	2.7	152	4	322	30		3560070800209
 Carrefour BIO Petit beurre tablette Chocolat noir	493	7.5	60	24	35	4.7	15	160	3	336 392 500 503	2		3270190128519
 Carrefour Palets Bretons	514	7	62	26	27	2.2	17	392	4	322 330 500	31		3560071231019
 Jardin bio Pâte à tartiner Noir cacaopasta imp	553	7.1	41	38	34	9.5	6.1	16	4	322	15		3478820005654
 Cauldron Express Garlic & Ginger Marinated Tofu	175	14	1.4	13	0.7	0.4	1.6	480	3	330 516	80		5013683305466
-Slap Ya Mama Cajun Seasoning	49	1.9	6.6	0.8	1.1	3.6	0.3	23904	3		4		0817885000021
+Slap Ya Mama Cajun Seasoning	49	1.9	6.6	0.8	1.1	3.6	0.3	23904	3		4		0817885000021	tsp:4
 Baker's Unsweetened Chocolate Baking Bar 100% Cacao	500	14.3	28.6	50	0	21.4	32.1	0	3		14		0043000054017
 Tunnock's Milk Chocolate Caramel Wafer Biscuit	448	3.6	69.2	17.4	34.7	2.5	12.7	268	4	322 500	30		50823093
-Cadbury Milk Chocolate Covered Biscuit Fingers	514	7.1	61.9	27.1	30.5	1.9	14.8	171	4	322 476 500 503	21		0072417161575
+Cadbury Milk Chocolate Covered Biscuit Fingers	514	7.1	61.9	27.1	30.5	1.9	14.8	171	4	322 476 500 503	21		0072417161575	biscuit:5.2
 Bella Sun Luci California Sundried Tomatoes	368	5.3	31.6	26.3	15.8	5.3	2.6	53	3	220	19		0035342770359
-Milk Duds Candy	433	1.7	73.3	16.7	56.7		10	250	4	1400 322 471 500	30		0010700021526
-Trader Joe's 77% Cacao Dark Chocolate Bar	520	8	40	40	28	16	24	0	4	322	25		00488754
+Milk Duds Candy	433	1.7	73.3	16.7	56.7		10	250	4	1400 322 471 500	30		0010700021526	dud:3
+Trader Joe's 77% Cacao Dark Chocolate Bar	520	8	40	40	28	16	24	0	4	322	25		00488754	square:12.5
 Cathedral City Our Extra Mature Cheddar	417	25.4	0.1	34.9	0.1	0	21.7	708	3		30		5000295141599
 Domino Premium Pure Cane Granulated Sugar	375	0	100	0	100	0	0	0	2		8		0049200045503
-Fresh & Easy Café expresso en grains	1	0	0	0	0	1.3	0	0	4		79		20044558
+Fresh & Easy Café expresso en grains	1	0	0	0	0	1.3	0	0	4		79		20044558	twist:39.5
 Cap RoussetFerrigno Sardines à l'huile de tournesol	222	26	0.5	13	0.5	0	3.3	340	3		45		3251870002770
-Andy Capp's Hot Fries	500	7.1	67.9	21.4	3.6	3.6	8.9	1036	4	319 471 621	85		0026200471594
+Andy Capp's Hot Fries	500	7.1	67.9	21.4	3.6	3.6	8.9	1036	4	319 471 621	85		0026200471594	container:85
 Cabot Creamery Reduced Fat Greek Yogurt Plain	76	9.4	4.7	2.1	2.4		1.2	50	4		170		0078354311516
-Cascadian Farm Cinnamon Crunch Cereal	417	5.6	83.3	8.3	30.6	8.3	0	389	4		36		0021908121734
-Catalina Crunch Blueberry Muffin Protein Cereal	361	27.8	44.4	13.9	2.8	16.7	1.4	472	4	341 500	36		0850044112098
-Catalina Crunch Honey Graham Flavored Protein Cereal	417	31.5	40.7	14.8	0	16.7	1.9	519	4	412	54		0860479001553
+Cascadian Farm Cinnamon Crunch Cereal	417	5.6	83.3	8.3	30.6	8.3	0	389	4		36		0021908121734	cup:36
+Catalina Crunch Blueberry Muffin Protein Cereal	361	27.8	44.4	13.9	2.8	16.7	1.4	472	4	341 500	36		0850044112098	cup:72
+Catalina Crunch Honey Graham Flavored Protein Cereal	417	31.5	40.7	14.8	0	16.7	1.9	519	4	412	54		0860479001553	cup:72
 Chobani Coffee Creamer Caramel Macchiato	233	0	33.3	10	33.3		6.7	33	4		15	1	0818290015488
 Chosen Foods Steakhouse Caesar Dressing & Marinade	400	3.3	6.7	40	3.3	0	5	733	4	270	30	1	0815074022496
 Grimmway Farms Baby Carrots	35	1.2	8.2	0	4.7	3.5	0	76	1		85		0033383666020
-I can't Believe it's not Butter! Creamy Original	429	0	0	42.9	0		14.3	643	4	322	14		0040600224253
+I can't Believe it's not Butter! Creamy Original	429	0	0	42.9	0		14.3	643	4	322	14		0040600224253	tbsp:14
 Kind Sweet & Salty Caramel Almond High Protein Granola	417	25	48.3	18.3	6.7	16.7	4.7	367	4	306 322	60		0602652675805
-King Oscar Wild Caught Sardines in Extra Virgin Olive Oil	271	18.8	0	21.2	0	0	4.7	412	3		85		0034800002001
-Valor Chocolates 70% Cacao Dark Chocolate with Orange	519	10	34	35	29	12.1	22	40	4	322 330 339 401	33		8410109050523
+King Oscar Wild Caught Sardines in Extra Virgin Olive Oil	271	18.8	0	21.2	0	0	4.7	412	3		85		0034800002001	can drained:85
+Valor Chocolates 70% Cacao Dark Chocolate with Orange	519	10	34	35	29	12.1	22	40	4	322 330 339 401	33		8410109050523	bar:100
 Carrefour BIO Galettes de blé noir	169	5.8	31	1.6	0.5	3.8	0.3	520	3		50		3560070391073
-Cadbury Twirl	530	7	58	29	58	2.3	17	100	4	442	22		7622210989246
+Cadbury Twirl	530	7	58	29	58	2.3	17	100	4	442	22		7622210989246	finger:21.5
 Brossard - Cake Anglais (English Cake Style), 400g (14.1oz)	351	4.1	61	9.3	37	3.2	1	132	4	330 336 401 420 500	57		3088866541056
 Carrefour Mermelada de fresa light	84	0.5	20	0	19	1.1	0	0	4	202 330 440			8431876313932
 Planters Lightly Salted Mixed Nuts Peanuts, Almonds, Cashews Brazil Nuts &	607	21.4	17.9	53.6	3.6	7.1	7.1	143	3		28		0029000016699
 Simply Nature Coconut cacao super foods granola	467	10	66.7	20	26.7	10	11.7	117	4				4099100029536
 Trader Joe's Vegetable Root Chips Sweet Potato, Cassava & Taro	500	0	67.9	25	7.1	7.1	1.8	304	4		28		00783019
-Boulder Canyon Authentic Foods Avocado Oil Canyon Cut Kettle Cooked Potato Chips Sea Salt 	500	7.1	57.1	28.6	3.6	3.6	5.4	643	3		28		0708163121937
-Boulder Canyon Grillo's Pickles Avocado Oil Classic Dill Pickle Kettle Style Potato	536	7.1	57.1	28.6	0	3.6	3.6	750	4	100 330	28		0708163260926
-Countryside Creamery Spreadable Butter with Canola Oil	643	0	0	71.4	0	0	35.7	643			14		4099100112993
-Great Value Sliced Carrots	20	0	4	0	2	1	0	250	3		120		0078742434230
+Boulder Canyon Authentic Foods Avocado Oil Canyon Cut Kettle Cooked Potato Chips Sea Salt 	500	7.1	57.1	28.6	3.6	3.6	5.4	643	3		28		0708163121937	chip:2
+Boulder Canyon Grillo's Pickles Avocado Oil Classic Dill Pickle Kettle Style Potato	536	7.1	57.1	28.6	0	3.6	3.6	750	4	100 330	28		0708163260926	chip:1.4
+Countryside Creamery Spreadable Butter with Canola Oil	643	0	0	71.4	0	0	35.7	643			14		4099100112993	tbsp:14
+Great Value Sliced Carrots	20	0	4	0	2	1	0	250	3		120		0078742434230	cup:240
 Premier Protein Costco Café Latte Protein Shake	49	9.2	1.2	0.9	0.3	0.3	0.3	80	4	340 343 452 466 950 955	325	1	0643843806011
 Carapelli Huile d'olive vierge extra Vivace	823	0	0	91	0	0	14	0	2			1	8002470023147
 Funky Veggie Pâte À Tartiner Granola - Cacao Noisette	503	8.3	49	29	20	6.7	3.8	20	3		20		3760336830722
 Candia lactose free	48	3.2	6	1.2	6		0.8	0	-				5285001101702
-Trek Salted Caramel Protein Flapjack	448	19	46	20	24	3.8	9.6	472	-		50		5060088701416
+Trek Salted Caramel Protein Flapjack	448	19	46	20	24	3.8	9.6	472	-		50		5060088701416	bar:50
 Cassegrain Petits pois carotte	60	3.6	7.6	0.7	3.8	4.2	0.1		-		130		0084000482042
 Carrefour France Parmigiano Reggiano	402	32	0	30	0	0	20	640	3		30		3560070157198
 Carrefour Pesto Verde	447	2.6	3.2	46	1.8	4.2	6.6	680	4	1105 270 471	100		3245413808196
@@ -620,7 +620,7 @@ Céréal bio Tendres carrés de blé aux aubergine, poivron, basilic	191	14	19	6
 Hacendado Arroz campestre con pollo	29	1.5	4.8	0.5	0.4	0.2	0.1		-				8402001042287
 Carrefour Sardines au naturel	161	22	0	8.1	0	0.5	2.6	400	3				3560071267995
 Carrefour France Toast crock' céréales complètes	359	9.9	67	3.1	3.6	13	0.7	520	3		100		3560071504090
-Carrefour France Crackers Bio	426	15	50	15	1.9	13	1.9	708	3		100		3245413458513
+Carrefour France Crackers Bio	426	15	50	15	1.9	13	1.9	708	3		100		3245413458513	cracker:25
 Le Saunier de Camargue Fleur De Sel	0	0	0	0	0	0	0	37700	2				3183280000544
 J. Garcia Carrion Limonada natural	23	0.1	5.6	0	5.6	0	0	4	4	160a 300	250	1	8410261657424
 Campo verde - Fromage	211	3.5	11	17	0	0	8	400	4	1442 202 234 330 331 339 407 450 452			6111266680883
@@ -632,7 +632,7 @@ Cadbury Minis Mix Eggs	516	5.8	61	27	59	1.9	15		-				12111202
 Carrefour BIO 8 Pains au lait	357	8.7	53	12	13	2	1	440	4	300	35		3560070370436
 Carrefour France Barres céréales fraise🍓	356	6.6	64	6	21	10	0.8	28	4	306 322	100		3560071269500
 Amora caesar juluis	230	2.1	5.4	22	2.8	0.5	2.4	600	4	415	100	1	8711200461004
-Carr's Table Water Crackers Cracked Pepper	400	10	75	7.5	1.2	1	0.5	120	3		20		0059290576214
+Carr's Table Water Crackers Cracked Pepper	400	10	75	7.5	1.2	1	0.5	120	3		20		0059290576214	piece:3.3
 Nos Régions Ont Du Talent Cancoillotte Nature	155	13	0.5	11	0.5	0	7.2	640	3	331	100		3564709051727
 Aldi Biscuits cacaotés fourrés saveur vanille	464	4.5	72	17	37		5.5	440	4	322 500 503	22		26026299
 Cadbury Caramilk	480	6	62	26	52	2	16	110	4	322 500	50		0061200000603
@@ -645,72 +645,72 @@ Margarine Thibault Margarine Canola Omega-3 - Retail	700	0	0	80	0		15	600	4	160a
 Silk Oat Fortified Beverage, Original, Shelf Stable CAN	36	0.8	3.6	2	1.2	0.4	0.2	40	4	1100 307 340 410 418	250	1	0056800715811
 Vivo Check Cacao	333	9.3	62	5.6	3.5	17	1.6	310	4	170 321 955 960 965	30		7800120162236
 Catelli Capelli D'Angelo Pasta	353	14.1	74.1	1.8	3.5		0.4		1		100		0064200116602
-President's Choice Canadian Blueberries	50	0.4	12.5	0.6	8.8	2.5	0	0	1		80		0060383030841
+President's Choice Canadian Blueberries	50	0.4	12.5	0.6	8.8	2.5	0	0	1		80		0060383030841	cup:120
 Campbell's Classic Chicken Noodle	40	2	4.8	1.2	0.4	0.4	0.4	332	4	160a 621	250		0063211284164
-Canada true Maple cream cookies	478	4.3	69.6	21.7	39.1	0	8.7	756	4	102 110 129 133 150c 500 503	23		0771098011482
-Catelli Garlic & Onion Garden Select Pasta Sauce	40	0.8	7.2	0.4	4	1.6	0	296	3	330	125	1	0064200327879
+Canada true Maple cream cookies	478	4.3	69.6	21.7	39.1	0	8.7	756	4	102 110 129 133 150c 500 503	23		0771098011482	cookie:23
+Catelli Garlic & Onion Garden Select Pasta Sauce	40	0.8	7.2	0.4	4	1.6	0	296	3	330	125	1	0064200327879	cup:250
 Christie Caramilk Chewy Chips Ahoy!	457	2.9	65.7	20	37.1	0	10	286	4	102 110 132 150a 160c 322 500 503	35		0066721026392
 Clearly Canadian Sparkling Water Beverage	28	0	7.7	0	7.7	0	0	8	4	330	325	1	06647957
 Dr. Praeger's Organic California Veggie Burgers	182	6.1	20.2	8.1	4	7.1	1	354	3		99		0080868303000
-Natural Bakery Canadian Rye Bread	264	7.5	50.9	3.8	1.9	1.9	0.4	434	3	282	53		0063004005006
+Natural Bakery Canadian Rye Bread	264	7.5	50.9	3.8	1.9	1.9	0.4	434	3	282	53		0063004005006	slice:26.5
 Nestlé Candy Coated Milk Chocolate	467	4.4	77.8	15.6	73.3	2.2	8.9	56	4	163 322 414 476 903	45		05986034
 Nestlé Caramilk Frozen Dessert	101	1.1	16	3.7	12.8	0	3.2	48	4	150c 160b 202 322 330 331 407 410 466 471	188	1	0055000382175
 Panache 100% Pure Canadian Maple Syrup	367	0	91.7	0	80	0	0	17	2		60	1	0623682124101
 Renee's Gourmet Mighty Caesar	533	1.3	0	60	0		3.3	568	4	415		1	0062287077502
 Talla’s Cantina Lattecino Granola	140	7	15	7	5	4	1	40	3		34		0637813364373
 Carrefour BIO Muesli de superfrutas sin azúcares añadidos	350	9.4	64	4.5	13	9	0.7	8	3				3560071407537
-Leclerc Celebration 🇨🇦 Caramel Truffle & Milk Chocolate Cookies	467	3.3	70	23.3	46.7	3.3	13.3	150	4	322 500	30		0064042003412
+Leclerc Celebration 🇨🇦 Caramel Truffle & Milk Chocolate Cookies	467	3.3	70	23.3	46.7	3.3	13.3	150	4	322 500	30		0064042003412	biscuit:15
 Northern Catch Solid White Tuna Albacore in Water	92	25.7	0	1.3			0.4	246			113		4099100095739
-Spoon Size Shredded Wheat Original - Canada	383	10.6	80.9	2.1	0	12.8	0.4	0	1	321	47		0628154010098
+Spoon Size Shredded Wheat Original - Canada	383	10.6	80.9	2.1	0	12.8	0.4	0	1	321	47		0628154010098	cup:47
 Cassegrain Lentilles vertes butternut rôtie et haricots rouges	122	5	10	5.5	4.5	6.1	1.3	180	4	412 415	250		3083681178692
 Campbell's Golden Butternut Squash	68	1.2	10.4	2.8	4	1.2	1.6	118	4	160a 330 471	250	1	0063211143171
 Gay Lea Spreadables butter with canola oil	700	1	0	80	0	0	35	750	4	322	10		0066013808422
-Kashi 🇺🇸Solana Beach California Organic Blueberry Bliss, Oat Granola	389	9.3	81.5	3.7	20.4	5.6	0.7	241	4	306 500	54		0018627104179
+Kashi 🇺🇸Solana Beach California Organic Blueberry Bliss, Oat Granola	389	9.3	81.5	3.7	20.4	5.6	0.7	241	4	306 500	54		0018627104179	cup:54
 Les Fermes Cavendish Flavour Crisp Classic Straight Cut Fries	165	2.4	24.7	7.1	0	2.4	0.6	506	4	412 450	85		0056210259981
-MadeGood Chocolate Drizzled Granola Bars, Birthday Cake Flavour / Flavor	458	8.3	70.8	14.6	25	4.2	6.2	146	4	330	24		0687456914138
+MadeGood Chocolate Drizzled Granola Bars, Birthday Cake Flavour / Flavor	458	8.3	70.8	14.6	25	4.2	6.2	146	4	330	24		0687456914138	bar:24
 Mars Canada Snickers : Bites	463	9.8	61	22	53.7	2.4	8.5	232	4	322	41		0058496424893
 Maxwell House Café	1	0.2	0.3	0	0	19.1	0	0	1				0066188004742
-Olivieri Cannelloni	206	10.6	32.2	3.9	5.6	1.7	1.9	283	4	330	180		0058441900779
+Olivieri Cannelloni	206	10.6	32.2	3.9	5.6	1.7	1.9	283	4	330	180		0058441900779	cannelloni:45
 President's Choice Caramelized Onion Hummus	267	6.7	16.7	20	3.3	3.3	1.7	383	4	150c 330	30		0060383207014
 Snack a Jacks Rice and Corn Cakes	410	8.6	78.1	5.7	1	3.8	1	533	4	330	10		5000328024240
 Trubar Strawberry Shorty Got Cake	380	24	48	16	14	20	8	240	4	322	50		0850065948591
 Bassé Pipas de Calabaza	633	29.8	14.7	49.1	1.3	3	8.5	256	3		50		0626394277400
 Boromir Cake Infused with Vanilla Syrup, Walnuts & Cherries	354	7.6	45	16	21		5.3	240	-				5941300012353
-Cadbury Mini Eggs	500	5	67.5	22.5	65	2.5	15	62	4	102 129 133 171 322 414	40		0061200018585
+Cadbury Mini Eggs	500	5	67.5	22.5	65	2.5	15	62	4	102 129 133 171 322 414	40		0061200018585	cup:160
 Gourmet Noix de Cajou	600	15	30	50	10	5	10	425	3				0667888286898
-Kirkland Signature Macadamia Milk Chocolate Salted Caramel Clusters	550	5	50	35	45	5	25	75	4	150a 322	20		0096619297672
-Pc Orfanics Whole Raw Cashews	567	16.7	30	43.3	6.7	3.3	8.3	0	1		30		0060383055820
-Campbells Campbell's soupe tomate	80	1.6	16	0.8	9.6	0.8	0	512	4	160c 330	125	1	0063211019537
-Kashi 🇺🇸Solana Beach California GO Lean Crunch Cereal	378	16.2	71.6	6.1	23	16.2	0.7	176	4	306	74		0018627597636
+Kirkland Signature Macadamia Milk Chocolate Salted Caramel Clusters	550	5	50	35	45	5	25	75	4	150a 322	20		0096619297672	piece:20
+Pc Orfanics Whole Raw Cashews	567	16.7	30	43.3	6.7	3.3	8.3	0	1		30		0060383055820	cup:120
+Campbells Campbell's soupe tomate	80	1.6	16	0.8	9.6	0.8	0	512	4	160c 330	125	1	0063211019537	cup condensed:250
+Kashi 🇺🇸Solana Beach California GO Lean Crunch Cereal	378	16.2	71.6	6.1	23	16.2	0.7	176	4	306	74		0018627597636	cup:74
 Bouillon fondue canton	67	0.7	13.3	1.3	6.7	0	0	633	4	330	15	1	0055266222901
 Carrefour Extra Houmous	324	6.7	8.5	28	0.8	5.7	3.6	376	3	202 270 330			3560071010522
-Madegood ORGANIC DRIZZLED GRANOLA BARS birthday cake flavour	458	8.3	70.8	14.6	0	4.2	6.2	167	4	330	24		0687456214139
+Madegood ORGANIC DRIZZLED GRANOLA BARS birthday cake flavour	458	8.3	70.8	14.6	0	4.2	6.2	167	4	330	24		0687456214139	bar:24
 Canada Dry Cranberry Ginger Ale ZERO SUGAR	1	0	0	0	0	0	0	30	4	129 133 211 296 330 331 950 951	355		06222514
 Catelli Fusilli	353	14.1	74.1	1.8	3.5		0.4	6	1				0064200116633
-Ghirardelli Dark Chocolate Sea Salt Caramel	467	6.7	60	26.7	46.7	6.7	16.7	200	4	322 331	15		0747599409967
-Leclerc Celebration Caramel Truffle Cookies	469	3.1	68.8	21.9	46.9	3.1	14.1	141	4		32		0064042007151
+Ghirardelli Dark Chocolate Sea Salt Caramel	467	6.7	60	26.7	46.7	6.7	16.7	200	4	322 331	15		0747599409967	square:15
+Leclerc Celebration Caramel Truffle Cookies	469	3.1	68.8	21.9	46.9	3.1	14.1	141	4		32		0064042007151	biscuit:16
 Original Can Chk Pineapple 240ml	52	4.1	13	0.1	13		0		-			1	6281100514831
-Planters Noix de cajou en moitiés	560	18	28	46	6	4	8	560			50		0058716992768
-Prague Cannery Tuscany-Style Minestrone	56	2.4	9.6	1	2.4	2	0.1	224	3		250		0061148179164
+Planters Noix de cajou en moitiés	560	18	28	46	6	4	8	560			50		0058716992768	de tasse:150.2
+Prague Cannery Tuscany-Style Minestrone	56	2.4	9.6	1	2.4	2	0.1	224	3		250		0061148179164	cup:250
 Britannia Good Day-Cashew Cookies	515	5.9	67.6	23.5	22.1	0	11.8	235	-				8901063151352
 Catelli Elbow Protein Pasta	353	20	68.2	2	2.4	9.4	0.5	5	1		85		0064200130738
-Safe Catch Yellowfin Tuna	127	30.9	0	0.9					-		55		0859480006671
+Safe Catch Yellowfin Tuna	127	30.9	0	0.9					-		55		0859480006671	cup:220
 Tradition Rasberry And Strawberry Lemonade 50 Calories	20	0	5.2	0	4.8	0	0	0	4	163 202 330 960	250	1	0775462264054
-Cadbury mr. Big	500	2	68	24	54	2	14	110			50		0061200018769
+Cadbury mr. Big	500	2	68	24	54	2	14	110			50		0061200018769	tablette:50
 Califia Farms Organic Unsweetened Almond Milk	24	0.8	0.8	2	0	0.4	0.2	60	3		250	1	0813636024247
 Maitre Prunille Noix de cajou grillées sans sel	621	21	25	47	6.2	4.5	8.7	8	1		100		3502490099153
 Chocolat noir dégustation 85% de cacao Tablette de 100g	585	11	22	47	15	15	29	12	4	322	10		3256220259576
 Canada Dry Diet cranberry ginger ale	0	0	0	0	0		0		-				06201317
-Cappola Prosciutto Dry Cured Ham	300	30	0	20	0	0	8.3	2100	-		30		0063100139889
+Cappola Prosciutto Dry Cured Ham	300	30	0	20	0	0	8.3	2100	-		30		0063100139889	slice:15
 Carrefour Wrap sensations	362	9.3	54	8	1.3	3	0.9	520	4	202 282 296 412 422 450 466	62		3560070386352
-Dr. Oetker Casa di Mama 3 Meat Pizza	238	10.1	31.6	7.6	2.8	1.8	3.5	539	-		395		0058336173035
-Dr. Oetker Casa di Mama Cheese Pizza	234	9.3	30.7	8.3	3.4	2	4.9	429	-		205		0058336745805
+Dr. Oetker Casa di Mama 3 Meat Pizza	238	10.1	31.6	7.6	2.8	1.8	3.5	539	-		395		0058336173035	pizza:395
+Dr. Oetker Casa di Mama Cheese Pizza	234	9.3	30.7	8.3	3.4	2	4.9	429	-		205		0058336745805	pizza:410
 Lindt Mild Dark 85% Cacao	650	10	32.5	55	15	12.5	32.5	12	-		40		0743434017137
 Tasty Rewards / Premiers et Délices Brown Rice Cakes All Dressed Flavour	467	6.7	73.3	13.3	6.7	6.7	1.3	767	-				0055577109120
 Product of Canada Maple Syrop	367	0	90	0	88.3				2		60	1	0627713379379
 HiPRO Banane Saveur Beurre De Cacahuète	56	9.4	4.4	0.1	4.1	0	0.1		4	150a 440 950 955	160		3033491724633
 Canneberges séchées	325	0.8	82.5	0.5	65	5	0	5	-				0805509080405
-Ozery Canuck Bites/Bouchées	500	7.7	57.7	26.9	26.9	7.7	7.7	365	-		26		0664164132146
+Ozery Canuck Bites/Bouchées	500	7.7	57.7	26.9	26.9	7.7	7.7	365	-		26		0664164132146	bite:26
 Carrefour Peanut Butter creamy	660	23	26	50	9	5.7	7.8	400	3		15		3560071492991
 Carrefour BIO Mayonnaise à la moutarde de Dijon	733	1.3	2.8	80	1.7	0	7.7	560	4	330			3560070503445
 Sojasun Boisson de soja Calcium Vitamine D	39	3.3	2.4	1.7	2.4		0.3	48	4	418			3273220080207
@@ -736,8 +736,8 @@ U Chocolat noir 72 % de cacao	575	8.5	33	43	29	11	27	8	4		10		3256220268363
 Havanna Milk caramel spread	305	6	55	6.5	55	0	3.9	100	4		20		7791875005353
 Carrefour Yaourt grec	128	5.6	4	10	4		7.1	64	1				3560071411220
 Nurishh Vegan Camembert Style 140 g	270	1	17	22	3	0	19	640	4	160 270			3073781161298
-Ghirardelli 60% Cacao Bittersweet Chocolate Chips	533	3.3	53.3	40	40	6.7	23.3	0	4	322	15		0747599612749
-Hershey's Caramel Syrup	263	0	68.4	0	52.6	0	0	316	4	102 110 150a 331 415	19		03436602
+Ghirardelli 60% Cacao Bittersweet Chocolate Chips	533	3.3	53.3	40	40	6.7	23.3	0	4	322	15		0747599612749	chip:0.9
+Hershey's Caramel Syrup	263	0	68.4	0	52.6	0	0	316	4	102 110 150a 331 415	19		03436602	tbsp:19
 Carrefour Sardines SS Huile Citron Basilic	170	20	1.2	10	0.7	0	2.3	400	4	415	95		3560070972180
 Cadbury Milk Chocolate spread	573	4	54	38	53.3	2	8.7	333	4	322	15		5000183501108
 Badia Cayenne Pepper	37	1.1	6	0.2	4.8	3.2	0	2	1				0033844002244
@@ -747,29 +747,29 @@ Cadbury DAIRY MILK buttons	535	7.3	57	30	56	2.1	18	96	4	442	20		5034660518679
 Elmhurst Milked Cashews Unsweetened	54	1.7	2.9	4.2	0.4	0	0.6	4	1		240	1	0018944001069
 Cabot Creamery Cheddar Cheese	393	25	3.6	32.1	0	0	21.4	1429	3		28		0078354708439
 Come a casa LASAGNE Bolognese high prot	140	9.7	10.1	6.5	2.6	0.8	2	308	4		400		5413848278619
-Siete Cassava Flour	260	2	48	6	2	6	4	560	4	415	50		0865336000014
+Siete Cassava Flour	260	2	48	6	2	6	4	560	4	415	50		0865336000014	tortilla:25
 Candia Le Lait sans Lactose Léger, doux & digeste	41	3.3	4.8	1	4.8	0	0.6	40	1			1	3533636760002
 Boulder Canyon Avocado Oil Spicy Green Chili Kettle Style Potato Chips	530	7.1	56.5	28.3	3.5	3.5	3.5	742	4	330	28		0708163261046
-Cary's Sugar Free Low Calorie Syrup	10	0	3	0			0	0	4	150c 202 211 330 420 466 950 951 955	30	1	0053900000328
+Cary's Sugar Free Low Calorie Syrup	10	0	3	0			0	0	4	150c 202 211 330 420 466 950 951 955	30	1	0053900000328	tbsp:15
 Conditess Strawberry sponge cake roll, strawberry	429	3.5	50.3	23.6	33.1	0.9	8.7	220	4	202 262 322 330 331 333 401 422 440 471 475 500	40		20207366
 Isopure Zero Carb Protein Powder, Creamy Vanilla	355	80.6	0	1.6	0	0	0	613	4	322 415 955	31		0089094026264
-Made Good Organic drizzled, granola bars, birthday cake flavor	458	8.3	70.8	14.6	25	4.2	6.2	167	4	330 406 422	24		0687456214160
-Member's Mark whole CASHEWS WITH SEA SALT	607	17.9	32.1	46.4	7.1	3.6	8.9	357	3		28		0078742444444
-Nature Valley Sweet & Salty Nut Cashew Chewy Granola Bar	471	5.9	64.7	17.6	26.5	2.9	7.4	412	4	322 422 500	35		0016000503052
+Made Good Organic drizzled, granola bars, birthday cake flavor	458	8.3	70.8	14.6	25	4.2	6.2	167	4	330 406 422	24		0687456214160	bar:24
+Member's Mark whole CASHEWS WITH SEA SALT	607	17.9	32.1	46.4	7.1	3.6	8.9	357	3		28		0078742444444	piece:1.8
+Nature Valley Sweet & Salty Nut Cashew Chewy Granola Bar	471	5.9	64.7	17.6	26.5	2.9	7.4	412	4	322 422 500	35		0016000503052	bar:35
 Premier Protein Protein Shake Café Latte	49	9.2	1.5	0.9	0.3	0.6	0.2	677	4	340 407 452 466 950 955	325	1	0643843716655
-Purely Elizabeth Grain-Free Coconut Cashew Nut Granola	567	16.7	20	43.3	16.7	6.7	15	350	3		30		0855140002700
+Purely Elizabeth Grain-Free Coconut Cashew Nut Granola	567	16.7	20	43.3	16.7	6.7	15	350	3		30		0855140002700	cup:90
 Cascadian Farm Hearty Morning Fiber Cereal	344	9.4	79.7	4.7	15.6	17.2	0	281	4		64		0021908455525
-Jones Canadian Bacon	118	19.6	2	2.9	2		1	902	4	250 262 326	51		0033900000856
+Jones Canadian Bacon	118	19.6	2	2.9	2		1	902	4	250 262 326	51		0033900000856	slice:17
 Koia Protein Shake, Cacao Bean	54	5.1	3.7	2	1.1	2	0.1	68	4	322 410 418	355		0854092006019
 Member's Mark whole CASHEWS LIGHTLY SALTED	571	17.9	32.1	46.4	7.1	3.6	8.9	179	3		28		0078742224961
 Organic Sugar In The Raw Turbinado Cane Sugar	375	0	100	0	100		0	0					0044800503200
-Wesson Canola Oil	800	0	0	93.3	0	0	6.7	0	2		15	1	0069588690867
+Wesson Canola Oil	800	0	0	93.3	0	0	6.7	0	2		15	1	0069588690867	tbsp:15
 Boulder Canyon Classic Sea Salt Potato Chips	600	10.6	56.4	35.3	0		5.3	423	3		28		0708163118388
 Cascadian Farm Organic Honey Oat Crunch Cereal with Almonds	407	7.4	81.5	4.6	16.7	5.6	0	450	4	322	54		0021908486796
 Cobram Estate Extra Virgin Olive Oil California Classic	800	0	0	93.3	0	0	16.7	0	2		15	1	0810017170128
-Kind Caramel Almond & Sea salt bar	527	16	19	40	14	17	8	290	4	322	30		5000159535182
-Milk Chocolate M&M's Chocolate Candies	483	3.4	73.8	20.7	66.6	3.4	12.1	70	4	102 110 129 132 133 1400 322 414 903	29		0040000497523
-Premier Protein Café Latte	49	9.2	1.5	0.9	0.3	0.6	0.3	68	4	340 407 452 466 950 955	325		0643843718291
+Kind Caramel Almond & Sea salt bar	527	16	19	40	14	17	8	290	4	322	30		5000159535182	bar:30
+Milk Chocolate M&M's Chocolate Candies	483	3.4	73.8	20.7	66.6	3.4	12.1	70	4	102 110 129 132 133 1400 322 414 903	29		0040000497523	box:87.1
+Premier Protein Café Latte	49	9.2	1.5	0.9	0.3	0.6	0.3	68	4	340 407 452 466 950 955	325		0643843718291	shake:325.3
 Quaker White Cheddar Rice Cakes	500	0	75	16.7	0	0	0	583	4	270 330	12		0030000169094
 Sea Castle Sardines Skinless & Boneless In Pure Olive Oil	256	24.4	0	16.7	0	0	3.9	267	3		100		0040822043007
 Starbucks Caramel Macchiato Inspired Flavor Almondmilk & Oatmilk Creamer	200	0	33.3	6.7	33.3		6.7	133	4	412 418 500	15	1	0050000993345
@@ -777,7 +777,7 @@ Cadbury Heros	488	4.9	65	23	57	1.5	13	110	-				7622201384661
 Hacendado Mini Caocream	509	6	63	25	31	4	11	236					8402001041525
 Saratoga Sparkling Carbonated Spring Water	0	0	0	0	0	0	0	0	4	290			0070960000112
 Carrefour BIO Sirop d'agave	313	0	80	0.5	79	0.5	0.1	80	1		100		3560071549787
-Grimmway Farms Carrots	43	0	9	0	5.1	2.6	0	71	-		78		0033383664019
+Grimmway Farms Carrots	43	0	9	0	5.1	2.6	0	71	-		78		0033383664019	carrot:78
 Lidl Barista - Lapte integral, standardizat, omogenizat, pentru cafea	66	3.5	4.5	3.8	4.5		2.6		-		100	1	4335619053748
 Carrefour 10 Pains Au Lait	366	9	52	13	11	2.3	2.3	340	4	160 300	35		3270190024835
 Carrefour France Goûters fourrés à la framboise	454	6.7	66	17	28	4.5	2.4	168	4	330 392 500 503			3560071266257
@@ -806,7 +806,7 @@ Carrefour France Mozzarella	235	17	1.3	18	0.8	0	12	280			100		3560070060252
 Funkie OUF! La pâte à tartiner Cacao Cacahuètes	243	7.3	33	9.5	27	4.7	1.8	8	3		15		3770008009899
 Carrefour Noix de cajou sans sel ajouté	614	20	22	49	5.2	5.2	8.7	16	3		125		3245412901454
 Cauldron Authentic Tofu	118	13	2.9	7.1	0.7	1.9	1.2	12	3	516	100		5013683305442
-Cauldron Lincolnshire sausages	176	19.6	10.8	6.7	0.5	2.8	0.7	555	4	341 461 503 508	92		5013683305527
+Cauldron Lincolnshire sausages	176	19.6	10.8	6.7	0.5	2.8	0.7	555	4	341 461 503 508	92		5013683305527	sausage:46
 Gallina Blanca S.a.u Caldo Casero de Pollo	5	0.4	0.2	0.3	0.1	0	0	300	4		250	1	8410300349051
 Monique ranou Carottes	78	0.8	7	4.6	5.8	2.5	0.4	250	4	202 415	100		3250390473275
 Carrefour BIO Muesli 35 % fruits, noix et graines	380	8.8	63	8.3	17	8.9	2.8	8	3				3560071407568
@@ -838,7 +838,7 @@ Idilia Foods S.l Cola Cao el Original	68	3.4	9.6	1.7	9.1	0.5	1.1	48	4		14		84100
 Bonne Maman Pâte à tartiner aux noisettes et au cacao	551	6.7	53	34	51	3.3	5.2	40	4	322	100		3608580065319
 Carrefour BIO Pain complet 3 céréales	175	5	29	2.2	2.1	8.9	0.3	440	3				3560071459468
 Carrefour BIO SOJA à la VANILLE	46	3.2	4	1.8	4	0.7	0.3	60	4		100		3245411157944
-Tunnock's Caramel Wafer Biscuits	431	3.6	69.2	17.4	34.7	2.5	12.7	264	4	322	30		5010975070095
+Tunnock's Caramel Wafer Biscuits	431	3.6	69.2	17.4	34.7	2.5	12.7	264	4	322	30		5010975070095	biscuit:30
 Carrefour France Goûters fourrés au chocolat noir	481	8.2	63	21	29	4	6.6	220	4	414 500 503			3560071433642
 Mozzarella di Bufala Campana DOP	268	14.5	0.8	23	0.8		15	200	3				20531805
 Carrefour Bio Rye Toasts	350	10	66	1.8	1.8	15	0.3	560	3		26		3560071014179
@@ -861,25 +861,25 @@ Auchan Pâte à tartiner Noisettes et Cacao Bio et équitable	537	6.1	58	31	55	3
 Cadbury Wispa	544	6.6	56	32	55	2.2	19	96	4	442	36		7622210470126
 Olga Dessert café 4 pots de 100 g	84	3.3	13.8	1.7	10.5		0.3	72	4		100		3273220085196
 Carrefour Cream Cheese Spread Pasteurized	252	4.5	3	25	3	0	16	400	3				3245411216818
-Fin Carré Lidl Milk Cooking Chocolate	551	6.8	52.5	33.9	49.2	4.1	20.5	56	4	322	10		4056489027188
-I Can't Believe It's Not Butter! Olive oil vegetable oil spread	429	0	0	42.9	0		14.3	643	4	322	14		0040600221993
-Kirkland Signature Cashews	600	16.7	26.7	50	10	6.7	8.3	383	3		30		0096619032464
+Fin Carré Lidl Milk Cooking Chocolate	551	6.8	52.5	33.9	49.2	4.1	20.5	56	4	322	10		4056489027188	piece:10
+I Can't Believe It's Not Butter! Olive oil vegetable oil spread	429	0	0	42.9	0		14.3	643	4	322	14		0040600221993	tbsp:14
+Kirkland Signature Cashews	600	16.7	26.7	50	10	6.7	8.3	383	3		30		0096619032464	cup:120
 Roshen Multi Cake Lemon Cream flavour	495	4.2	70.9	21.3	37		12.6	252	4	160a 270 500			4823077645983
 Cadbury Dairy Milk Fruit and Nut Chocolate Bar	495	8.3	55.5	26	54.5	1.3	14.5	80	4	442 476	100		7622300736019
 Cadbury dairy milk daim120g	537	6.3	56.7	30.7	56.7	1.7	17	170	4		30		7622210154125
 Sainsbury's Taste the Difference 100% Pure Canadian Red Maple Syrup	267	0	65.3	0	65.3	0	0	0	2		15		00457637
-Canyon Bakehouse Mountain White Gluten Free Bread	265	5.9	47.1	4.4	8.8	2.9	1	397	4	415	34		0853584002003
-Marketside Cage Free 12 Large Brown Eggs	140	12	0	10	0.3	0	3	140	1		50		0681131122771
+Canyon Bakehouse Mountain White Gluten Free Bread	265	5.9	47.1	4.4	8.8	2.9	1	397	4	415	34		0853584002003	slice:34
+Marketside Cage Free 12 Large Brown Eggs	140	12	0	10	0.3	0	3	140	1		50		0681131122771	egg:50
 Califia Farms Organic Almondmilk	25	0.8	0.8	2.1	0	0.4	0	58	3		240	1	0813636023837
 Campbell's Spaghettios Original	67	2	13.6	0.6	4.2	0.9	0.2	225			448		0051000232830
-Canyon Bakehouse 100% Whole Grain Bread Country White	250	3.6	46.4	5.4	7.1	0	0	393	4	415	28		0853584002287
-Canyon Bakehouse Gluten Free Multigrain Bread	267	6.7	50	5	4.1	1.1	0.1	1222	4	415	30		0072250916547
+Canyon Bakehouse 100% Whole Grain Bread Country White	250	3.6	46.4	5.4	7.1	0	0	393	4	415	28		0853584002287	slice:28
+Canyon Bakehouse Gluten Free Multigrain Bread	267	6.7	50	5	4.1	1.1	0.1	1222	4	415	30		0072250916547	slice:30
 Carrefour BIO Croustillant fruits rouges	426	9.3	66	12	19	9.2	1.4	4	3				3560071407681
 Drizzilicious Lemon cake bites	429	3.6	75	14.3	25	1.8	7.1	286	4	100 330	28		0850061874641
 In the Raw Turbinado Cane Sugar	30	0	8	0	8	0	0	0			8		0044800001478
-Jones Uncured Canadian Bacon	118	19.6	2	2.9	2		1	1020	4		51		0033900074093
-Member's Mark Cage Free Grade A Large Eggs	140	12	0	10	0	0	3	140			50		0193968321154
-Nerds Candy Grape & Strawberry	400	0	93.3	0	93.3	0	0	0	4	129 132 133 296 903	15		0079200616007
+Jones Uncured Canadian Bacon	118	19.6	2	2.9	2		1	1020	4		51		0033900074093	slice:17
+Member's Mark Cage Free Grade A Large Eggs	140	12	0	10	0	0	3	140			50		0193968321154	egg:50
+Nerds Candy Grape & Strawberry	400	0	93.3	0	93.3	0	0	0	4	129 132 133 296 903	15		0079200616007	tbsp:15
 Northern Catch CHUNK LIGHT TUNA in WATER	77	17.6	0.7	0.7	0	0	0	246	3		142		4061461000349
 Tesco Lightly Salted Rice Cakes	381	8.9	77.2	3.2	1.3	4.1	0.7	22	3		7		5057753918163
 Unreal Dark Chocolate Caramel Peanut Nougat Bar	474	10.5	57.9	23.7	31.6	5.3	7.9	184	4	322	19		0857484006529
@@ -887,23 +887,23 @@ Cadbury Brunch Bar	418	5.4	67.9	14.6	31.4	4.3	7.5	186	4	322 420 422 471 476	28		
 Cascadian Farm Purely O's Cereal	395	10.5	81.6	3.9	2.6	10.5	0	474	3	306	38		0021908455587
 Cava Tzatziki	125	7.1	3.6	8.9	3.6	0	5.4	214	3		28		0898328002284
 G.H. Cretors Cheese & Caramel Mix	500	3.6	67.9	21.4	42.9	3.6	7.1	571	4	160b 270 322 500	28		0732494000524
-M&M's Milk Chocolate Candy, Full Size	480	4.2	73.1	18.8	64.7	2.1	12.5	73	4	102 110 129 132 133 1400 322 414	48		0040000000310
-Mike and Ike Original Fruits Cherry Assorted Fruit Flavored Candy	367	0	90	0	60	0	0	33	4	102 110 129 133 1400 296 297 330 331 903	30		0070970475337
+M&M's Milk Chocolate Candy, Full Size	480	4.2	73.1	18.8	64.7	2.1	12.5	73	4	102 110 129 132 133 1400 322 414	48		0040000000310	pack:47.9
+Mike and Ike Original Fruits Cherry Assorted Fruit Flavored Candy	367	0	90	0	60	0	0	33	4	102 110 129 133 1400 296 297 330 331 903	30		0070970475337	piece:1.9
 One Degree Organic Foods Sprouted Quinoa Cacao Granola	467	6.7	66.7	20	20	6.7	1.7	167	3	306	30		0675625359064
 Trader Joe's Almonds, Chocolate & Cashews Trek Mix	533	13.3	36.7	40	20	10	8.3	83	4		30		00950275
 Carrefour Pain Bio	265	8.9	54	1.2	1.5	2.7	0.2	1745	4		100		2023040000005
 Picard Chili con carne et riz	120	6.3	14	3.8	1.5	2.9	1.4	200	4	160b	400		3270160860722
-Aldi Spring water2 cases	0	0	0	0	0			0	1		500	1	4099100168839
+Aldi Spring water2 cases	0	0	0	0	0			0	1		500	1	4099100168839	botle:500
 Calbee Harvest Snaps	480	16	54	22	4	12	3	460	4	392	50		0071146008519
 Cascadian Farm Brownie Crunch	400	7.5	85	5	30	5	0	312	4		40		0021908131993
 Cathedral City Cheddar Cheese	416	25.4	0.1	34.9	0.1	0	21.7	720	-				00089019
 Kallø Belgian Milk Chocolate Organic Rice Cake Thins	477	7	62	24	26		14	0	3		100		5013665117858
 fin CARRE Hazelnut Milk Chocolate	554	7.9	51.6	34.6	50.4	2.5	16.9	87	4	322	17		20029838
 the berry that cares Camposol Blueberries	58	0.9	10.6	0.3	10	2.4	0	1	1		551	1	7751262003942
-Isopure Clear Low Carb Protein	360	80	12	0	4			60	4	330 960	25		0089094025090
+Isopure Clear Low Carb Protein	360	80	12	0	4			60	4	330 960	25		0089094025090	scoop:25
 Juan Valdez 100% Cafe Premium Colombiano	296	19.4	42.6	1.1	0	19.1	0.2	39	1				0715374544042
-Kopiko Cappuccino Candy	438	0	87.5	12.5	43.8	0	6.2	248	4	150c 150d 322	16		0723751022380
-Trader Joe's Dark Chocolate Mocha Rice Cake Thins	500	8.3	58.3	25	20.8	8.3	14.6	0	4	322	24		00677066
+Kopiko Cappuccino Candy	438	0	87.5	12.5	43.8	0	6.2	248	4	150c 150d 322	16		0723751022380	piece:4
+Trader Joe's Dark Chocolate Mocha Rice Cake Thins	500	8.3	58.3	25	20.8	8.3	14.6	0	4	322	24		00677066	rice cake:12
 Trader Joe's Roasted Cauliflower & Cheese Ravioli	277	8.4	31.3	13.3	4.8	2.4	4.2	518	4	1105 330			00569224
 S.u.n Sticks Caramelised Onion	473	9.3	55	23	3.3	6.9	1.8	708	-		100		5000328078038
 Aldi Savour Bakes Corn Cakes	390	8.6	88.6	1.4	0	1.4	0	29			7		4061462288708
@@ -938,7 +938,7 @@ Céréal Bio Les Tendres Carrés blé, petits pois, courgette & curry	208	13	19	
 Lightbody Délices au Caramel	505	5.3	58	28	40		16	256	4	322 337 440 451 502			5030765018748
 Candia GrandLait - Demi-écrémé	47	3.3	4.8	1.6	4.8	0	1	40	1			1	3533631572006
 Itineraire de nos regions Cancoillotte	153	15	1.4	9.7	0	0	6.5	520	4	451 452			3250391651436
-Carozzi Gran Cereal Cacao	446	7.4	63.6	18	22.6	5.9	3.9	228	4	150d 322 500 503 514	39		7802215303241
+Carozzi Gran Cereal Cacao	446	7.4	63.6	18	22.6	5.9	3.9	228	4	150d 322 500 503 514	39		7802215303241	unidade:9.8
 Carrefour BIO Croustillant 3 noix	455	9.8	63	17	17	6.6	1.9	12	3				3560071407629
 Cassegrain Petits Pois & Carottes	60	3.6	7.6	0.7	3.8	4.2	0	308	4		130		3083680482042
 Cabane Chez Dany Ahorn Syrup aus Kanada in der Dose	350	0	88	0	83.3		0	0	2			1	0621240001536
@@ -953,48 +953,48 @@ Cap'n Crunch Cereal	400	3.3	86.7	5	40	3.3	3.3	767	4	102 110 306	30		005557710666
 Catelli Spaghetti	300	12	63	1.5	3	3	0.3	5	1		85		0064200116442
 Montellier Lime Flavour Carbonated Natural Spring Water	0	0	0	0	0	0	0	1	4	290	500	1	0056918000472
 Skittles Original candy	399	0	92.5	3.8	75	0	3.8	0	4	102 1400 330 331 903	40		0058496896577
-Camino Hot Chocolate	364	9.1	81.8	3	63.6	3	1.5	91	4	410 412	33		0752612000052
+Camino Hot Chocolate	364	9.1	81.8	3	63.6	3	1.5	91	4	410 412	33		0752612000052	tbsp:11
 McDonald's McCafe Frappe Caramel Coffee Bottle, 13.7 fl oz	63	1.5	11.2	1.5	10.9	0	0.8	44	4	407 500	411	1	0049000075328
 Buldak Carbonara Flavour Hot Chicken Flavour Ramen carbonara flavour	427	7	66	15	5	2	6	1200	4	101 1420 160c 270 306 322 330 339 341 412 422 500 501 551 621 627 631 635 960	130		8801073144484
 GINGER DELIGHTS Candy • Big Sky Mango	400	0	100	0	100	0	0	0	4				0628371190016
 Kirkland Dipped & Chewy Caramel Granola Bar	452	6.5	71	16.1	41.9	3.2	8.1	129	4	322 422 440 500	31		0096619512621
-MADE GOOD MORNINGS brioche à la cannelle	400	6.7	66.7	13.3	23.3	6.7	3.3	283	4		30		0687456214320
+MADE GOOD MORNINGS brioche à la cannelle	400	6.7	66.7	13.3	23.3	6.7	3.3	283	4		30		0687456214320	bar:30
 Marque Repère Carottes Râpées	82	1	7.7	4.5	7.2	2.9	0.3	248	4	202 415			3564700330838
 Pepsi Max Carbonated Low Calorie Cola Flavoured Soft Drink with Sweeteners	0	0	0	0	0		0	0	4	150d 202 330 338 950 951	250	1	4060800103307
-So Delicious Cashew Milk Non Dairy Frozen Dessert Dark Chocolate Truffle	300	3	36	18	28	2	14	140	4	410 412	188		0744473276219
+So Delicious Cashew Milk Non Dairy Frozen Dessert Dark Chocolate Truffle	300	3	36	18	28	2	14	140	4	410 412	188		0744473276219	cps:250.7
 Le Jardin De Corentin Pate à tartiner noisette cacao	542	9.7	53	32	52	4.8	4.3	56	4	322			3330720270139
 70% Cacao Orange Almond Dark Lindt Excellence	600	6.7	46.7	43.3	30	10	26.7	10	4	440	30		0743434013245
 Baker's Premium 70% Cacao Dark Chocolate	467	6.7	46.7	40	26.7	13.3	23.3	0	4	322	15		0066188008719
 Cadbury CARAMILK Salted Caramel	480	6	60	26	52	2	16	280	4	322 500	50		06109224
 Cadbury Caramilk King Size	487	6.4	61.5	25.6	51.3	1.3	15.4	109	4	322 500	78		0061200228373
-Calypso southern peach lemonade	44	0	11.2	0	10.8	0	0	0	3	330	473	1	0079581184034
+Calypso southern peach lemonade	44	0	11.2	0	10.8	0	0	0	3	330	473	1	0079581184034	bottle:473
 Campbell's Chicken Noodle Soup	44	3.2	5.6	1.2	0.8	0.4	0.4	332	4	150a 160a 621	250		0063211283808
 D Organic Biologique Corn Cakes Galettes de Maïs	400	6.7	86.7	0	0	6.7	0	167	3		15		0667888485505
 Double Dutch Caramel Stroopwafel Biscuits	438	6.2	62.5	21.9	34.4	0	10.9	281	4	322 500	32		0069031001127
 Flourish Protein Pancake & Waffle Mix Birthday Cake	360	30.7	50.7	5.3	1.3	9.3	1.3	427	4	160a 160b 322 414 903 968	75		0627987018578
 Gala Bakery Angel Food Cake	289	2.2	62.2	2.2	42.2	0	0	733	4	282 466	45		0852801001010
 Great Value Roasted Cashews with Sea Salt	575	17.5	35	42.5	7.5	2.5	8.8	112			40		0627735000138
-Hornby Foods • 🇨🇦Comox BC Canada Chocolate Chip Peanut Butter, Organic O Snack Energy Bar	449	13.3	53.3	22.2	17.8	4.4	4.4	156	3		45		0628055058311
+Hornby Foods • 🇨🇦Comox BC Canada Chocolate Chip Peanut Butter, Organic O Snack Energy Bar	449	13.3	53.3	22.2	17.8	4.4	4.4	156	3		45		0628055058311	bar:1
 Lantana Sriracha Carrot Hummus made with White Beans and topped with	167	6.7	16.7	10	6.7	6.7	0	383	3	330	30		0855432004801
-Lindt Excellence Caramel & Sea Salt Dark Noir	525	5	62.5	30	50	7.5	17.5	125	4	322	40		0037466064376
+Lindt Excellence Caramel & Sea Salt Dark Noir	525	5	62.5	30	50	7.5	17.5	125	4	322	40		0037466064376	square:10
 President's Choice Almond cantuccini mini biscotti	469	12.5	62.5	18.8	28.1	3.1	4.7	111	3	503	32		0060383758486
-Quaker Harvest Crunch Canadian Maple	438	10.5	71.4	13.3	22.9	7.6	4.3	71	4		105		0055577105511
+Quaker Harvest Crunch Canadian Maple	438	10.5	71.4	13.3	22.9	7.6	4.3	71	4		105		0055577105511	cup:105
 Real Canadian Superstore Halal Seasoned Whole Rotisserie Chicken	180	23	0	10	0	0	0	270	3		100		0061483021067
 Rude Health Almond with Calcium	56	0.5	10	1.5	4.7	0.5	0.3	31				1	5060120285744
 Saporito Canola oil	800	0	0	90	0	0	5	0		570	10	1	0688054000193
-Saputo Ricotta di campagna	182	9.1	7.3	12.7	3.6	0	8.2	173	4	202 270 500 524	55		0063549104912
+Saputo Ricotta di campagna	182	9.1	7.3	12.7	3.6	0	8.2	173	4	202 270 500 524	55		0063549104912	cup:220
 Silk Almond-Coconut Fortified Beverage, Unsweetened, CAN	35	1	1	3	0	0	1	280	4	322 410 418	250	1	0025293002500
 T&T Foods Unsalted Cashews	310	9	15	23	5	2	5	0	1				0776703042523
-Zero Sugar 7Up Mini Cans	0	0	0	0	0	0	0	23	4	211 330 331 950 951	222	1	0065400008087
-Rummo Penne Rigate No 88 (Canada)	412	12.9	69.4	1.8	3.5	3.5	0.4	0	1		85		0010978305618
+Zero Sugar 7Up Mini Cans	0	0	0	0	0	0	0	23	4	211 330 331 950 951	222	1	0065400008087	can:222
+Rummo Penne Rigate No 88 (Canada)	412	12.9	69.4	1.8	3.5	3.5	0.4	0	1		85		0010978305618	package:509
 Samyang Buldak Cream Carbonara Artificial Spicy Chicken Flavor Stir-Fried	429	7.1	60.7	17.1	7.9	1.4	7.9	1171	4	160c 306 322 330 412 422 500 501 621	140		8801073143203
-Bimbo Canada Classic Italian Bread	250	9.4	46.9	3.1	0	0	0	656	4	200 282 322 471 481	32		0060347012906
-Felicia Oat and Cauliflower Pasta	353	9.4	74.1	3.5	0	7.1	0.6	5	3		85		0628022600024
+Bimbo Canada Classic Italian Bread	250	9.4	46.9	3.1	0	0	0	656	4	200 282 322 471 481	32		0060347012906	slice:32
+Felicia Oat and Cauliflower Pasta	353	9.4	74.1	3.5	0	7.1	0.6	5	3		85		0628022600024	of package:1024.1
 Cadbury Dairy Milk Candy Cane	524	7.1	61.9	28.6	59.5	2.4	16.7	83	4	322 901	42		0061200017236
-Carnation Chocolat chaud	389	2.8	83.3	8.3	69.4	2.8	6.9	472	4	340 407 428 472e	36		0065000116076
+Carnation Chocolat chaud	389	2.8	83.3	8.3	69.4	2.8	6.9	472	4	340 407 428 472e	36		0065000116076	tbsp:12
 Wholly Veggie! Buffalo Cauliflower Wings	193	3	27.7	7.2	1.2	1.2	0.7	386	4	260 322 415 500	83		0628250511253
-Betty Crocker Super Moist Rainbow Bit cake mix	368	2.6	81.6	3.9	42.1	0	2.6	763	4	102 110 129 133 341 415 466 481 500 541 570	38		0065633205925
-Campbell's Cream of Chicken	88	1.6	7.2	5.6	0.8	0	1.2	672			125	1	0063211010312
+Betty Crocker Super Moist Rainbow Bit cake mix	368	2.6	81.6	3.9	42.1	0	2.6	763	4	102 110 129 133 341 415 466 481 500 541 570	38		0065633205925	package:380
+Campbell's Cream of Chicken	88	1.6	7.2	5.6	0.8	0	1.2	672			125	1	0063211010312	cup condensed:250
 Catelli Classic Penne Rigate	353	12.9	71.8	1.8	1.2	3.5	0.4	4	1		85		0064200130837
-Cavendish Flavour Crisp Sweet Potato Straight Cut Fries - Crispy	153	1.2	21.2	7.1	10.6	1.2	1.2	412	4	1400 415	85		0056210254405
+Cavendish Flavour Crisp Sweet Potato Straight Cut Fries - Crispy	153	1.2	21.2	7.1	10.6	1.2	1.2	412	4	1400 415	85		0056210254405	piece:4.7
 Cémoi Chocolat extra noir 82 % cacao	625	12.5	14	47.5	6		12	400	4	322			0052302508500

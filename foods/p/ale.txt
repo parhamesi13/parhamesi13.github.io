@@ -16,7 +16,7 @@ Alesto Soft Pitted Dates	285	2.2	64	0.3	57	6.9	0.1	12	3	202	25		20534479
 Alesto Noix de cajou grillées et salées	621	21.3	22	48.8	5.7	4.2	8.5	320	3		30		4056489104230
 Alesto Mieszanka studencka	507	15.5	37.2	31.6	26.8	10	4.6	12	3				4056489124320
 Pindas Alesto	626	24.7	11.1	51.8	5.3	8.3	7.9	16	3		100		20615420
-Alesto Lemon & Pistachio Protein Balls	438	16	45.1	20	38	6.4	5.3	9	2		45		4335619315853
+Alesto Lemon & Pistachio Protein Balls	438	16	45.1	20	38	6.4	5.3	9	2		45		4335619315853	packet:45
 Alesto Milled Flaxseed	492	21.4	1.3	38	0.9	28.8	4	52			25		4056489757825
 Alesto Pekannusskerne	725	11.5	4.2	71.4	4.1	10	6.8	0	1		30		4056489682677
 Alexia Sweet Potato Fries	165	1.2	28.2	5.9	7.1	3.5	0	165	4	1400 415	85		0834183007125
@@ -29,22 +29,22 @@ Alesto Pistachios	605	26.5	10.3	49.2	5.6	7	6.3	712	3				4056489030959
 Alesto Walnuts	712	15.5	3.7	69.1	3	6.8	6.8	8	1		100		20816438
 Alesto Peanuts Roasted & Salted	619	24.4	11	51.2	5.2	8.2	7.8	320	3		100		20014384
 Alesto SNACK MIX with Macadamia, roasted & salted	647	22.1	10.4	55.7	5.4	7	7.4	303	3		30		20772970
-Alexia House Cut Fries	155	2.4	25	4.2	1.2	2.4	0	238	3	330	84		0834183000997
+Alexia House Cut Fries	155	2.4	25	4.2	1.2	2.4	0	238	3	330	84		0834183000997	fry:2.9
 schweppes Ginger Ale	35	0	9.1	0	8.8	0	0	13	4	150a 211 330	375	1	0016600000296
 Alesto Pumpkin seeds	579	24.4	15.2	45.6	1.1	5.3	7	20	-		30		4056489238805
 Canada Dry Cranberry Ginger Ale ZERO SUGAR	1	0	0	0	0	0	0	30	4	129 133 211 296 330 331 950 951	355		06222514
 Canada Dry Diet cranberry ginger ale	0	0	0	0	0		0		-				06201317
 Alesto Studentenfutter Classic	531	13.1	33.9	36.5	31.4	7	4.5	8	1		30		20005726
 Alesto Mandeln geröstet & gesalzen	643	24.9	5.8	56	3.8	8	4.8	320	3		100		20558123
-Alesto Soft Pitted Apricots	217	2.7	47.3	0.3	45.7	7	0.3	27	3	202 220	30		4056489900344
+Alesto Soft Pitted Apricots	217	2.7	47.3	0.3	45.7	7	0.3	27	3	202 220	30		4056489900344	apricot:15
 Alesto Pitted Prunes	237	2.3	52.3	0.7	30.7	7	0.3	53	3	202	30		4335619071643
 Alesto Seed Mix	576	23	12.7	46.3	1.3	8.7	6	0	1		25		4056489479475
 Aleatory Dates	293	2	66.7	0.7	55.7	7	0.3	0	3	202	30		4335619180659
 Zevia Ginger Ale	0	0	0	0	0		0	0	-				0894773001445
 Alesto Almonds Honey & Salt	545	17.2	35.7	35.8	32.6	5.5	3	324	4	414	100		4056489018995
-Alesto lidl Salted Caramel Raw Fruit & Nut Bars	393	10.1	56.1	17.6	37.9	7	1.2	0	4		35		4056489822813
+Alesto lidl Salted Caramel Raw Fruit & Nut Bars	393	10.1	56.1	17.6	37.9	7	1.2	0	4		35		4056489822813	bar:35
 Alesto Višně bez pecek, sušené, slazené	305	2.8	69.7	0.6	55.8	4.2	0.2	12	3		30		4056489150237
-Alexia Sweet Potato Waffle Cut Fries	176	2	19	9	6	2	1	260	4	1400 415	84		0834183007149
+Alexia Sweet Potato Waffle Cut Fries	176	2	19	9	6	2	1	260	4	1400 415	84		0834183007149	pc:9.3
 Alesto Banana Chips	500	2.1	60	27.1	15.3	3.9	22.6	0	4		30		4335619180901
 Fever Tree Soda Au Gingembre Ginger Ale	33	0	7.9	0	7.1		0	8	4	150a 330		1	5060108450089
 Alesto Rolled strips of dried apple purée, pear purée and	330	1.8	68.9	1.6	41.1	10.8	0.7	28			20		4335619180635
@@ -61,29 +61,29 @@ Alesto Cranberries	329	0.4	75.9	0.8	71.3	5.5	0.1		3				4056489167037
 Alesto Bio Seed mix	618	23	8.8	53	2.3	7	6	8	1				20846497
 Alexandre FAMILY FARM A2/A2 Organic 100% Grass-Fed Probiotic Whole Kefir	75	4.2	3.8	3.8	2.9	0	2.5	35	1		240	1	0854442007482
 Alexia Sweet Potato Tots	190	2.4	28.6	7.1	10.7	2.4	0.6	369	4	1400 415	84		0834183007170
-Alexandre Family Farm A2/A2 Organic 100% Grass-Fed Plain Yogurt Whole Milk Extra Cream Top	65	3.5	4.7	3.5	3.5	0	2.4	38	1		170		0854442007291
+Alexandre Family Farm A2/A2 Organic 100% Grass-Fed Plain Yogurt Whole Milk Extra Cream Top	65	3.5	4.7	3.5	3.5	0	2.4	38	1		170		0854442007291	cup:226.7
 Alesto Roasted Peanuts In Shell	624	27.1	9.8	51.2	5.1	7.9	7	20	1		100		20104191
 Alesto Chouchou	525	14.4	52.1	28	43.4	3.6	4.7	4	3				20840808
 Alesto Mix Apéritif	633	22	13.6	53	5.1	6.7	7.5	180	1		30		4335619250215
 Canada Dry Pomegranate Ginger Ale	38	0	9.8	0	9.6	0	0	14	4	129 133 211 330	500	1	06211615
 Alesto Cashews roasted & salted	621	21.3	22	48.8	5.7	4.2	8.5	320	3		100		4056489105381
-Canada Dry Zero Sugar Raspberry Lemonade Ginger Ale	2	0	0	0	0	0	0	22	4	102 129 202 211 296 330 331 414 445 950 951	500	1	06222213
+Canada Dry Zero Sugar Raspberry Lemonade Ginger Ale	2	0	0	0	0	0	0	22	4	102 129 202 211 296 330 331 414 445 950 951	500	1	06222213	bottle:500
 President's Choice Ginger Ale	37	0	9.6	0	9.6	0	0	4	4	150a 212 330	375	1	0060383055370
 Schweppes Mini Ginger Ale	36	0	9	0	9	0	0	14	4	150a 211 330	222	1	01661034
 Alesto Tropical Mix	470	9.5	32	32	27	8	12	20	4	220	30		4056489757832
 Cove Probiotic Soda Ginger Ale	1	0.1	0.8	0	0	0.5	0.1	0	4	330 968	355	1	0628308140176
-Fromagerie Alexis de Portneuf Soft Surface Ripened Cheese	400	16.7	3.3	36.7			23.3	500	-		30		0069143411241
-Canada Dry Raspberry Lemonade Ginger Ale	37	0	9.9	0	9.6			14	-		355	1	06221913
+Fromagerie Alexis de Portneuf Soft Surface Ripened Cheese	400	16.7	3.3	36.7			23.3	500	-		30		0069143411241	cube:30
+Canada Dry Raspberry Lemonade Ginger Ale	37	0	9.9	0	9.6			14	-		355	1	06221913	can:355
 Alesto Mélange de noix et pistaches	598	22.8	19.2	46.1	6.5	7.6	6.1	393	4	160c 340 551	30		20559625
 Alessi Risotto With Porcini Mushrooms	112	2.5	25.6	0	0.6	0.6		512	4	554 621 627 631	160		0071072003121
 Canada Dry Ginger Ale Zero Sugar	1	0	0	0	0	0	0	34	4	150c 211 296 330 331 385 950 951	500	1	0078000148428
-Alessi Balsamic vinegar	107	0	26.7	0	26.7		0	0	2		15	1	0071072011294
+Alessi Balsamic vinegar	107	0	26.7	0	26.7		0	0	2		15	1	0071072011294	tbsp:15
 Alexandre Family Farm A2/A2 Organic 100% Grass-Fed Probiotic Lowfat Kefir	46	4.2	3.8	1.8	2.9	0	1.2	38			240	1	0854442007499
 Alesto Cruspies Paprika	561	15	44	35	7.5	4.8	4	864	4	296 330 450 500	30		20005702
-Canada dry Rasberry lemonade ginger ale	1	0	0	0	0			22	-		355	1	06222116
+Canada dry Rasberry lemonade ginger ale	1	0	0	0	0			22	-		355	1	06222116	can:355
 Alesto Sea Salt & Black Pepper Cashews	549	17.1	25.8	44	5.4	3	7.4	0	-		25		4335619316515
 Alesto Pistache Snack Mix	598	22.8	19.2	46.1	6.5	7.6	6.1	393	4		50		20716639
-Alesto Peanut Butter Protein Balls	411	20	40	18	32	6.6	3.3	12	4		45		4335619315860
+Alesto Peanut Butter Protein Balls	411	20	40	18	32	6.6	3.3	12	4		45		4335619315860	bag:45
 Alesto Cranberry & Raisin	310	1.4	73.7	0.7	69.3	1.5	0.1	20	3	220			4056489479598
 Alesto Salted Giant Corn	427	6	71.7	11.3	0.3	21	1.3	413	3		30		4056489709589
 Alesto Spanische Mandeln blanchiert und geröstet	666	25.3	3.6	58.6	3.6	11.5	5.2	32	1		30		4056489694403
@@ -97,53 +97,53 @@ Aleso Anacardo/Castaña-de-cajú tostado/torrada	621	21.3	22	48.8	5.7	4.2	8.5	12
 Alexia Crispy Onion Rings	288	5	36.2	13.8	3.8	2.5	1.2	450	4	412	80		0834183001055
 Aleyna Sliced Green Jalapeño Peppers	17	1.1	1.3	0.3	0.4	2.2	0.1	1200	3		100		5025820000738
 Alexia Waffle Cut Seasoned Fries	173	31	0	11.9			4.8	65	4	1400 330 415 500	84		0834183007033
-Alessi Grissini Torinesi Thin Breadsticks	438	12.5	75	6.2	6.2	6.2	0	812	3		29		0071072030509
-Alexandre Family Farm A2/A2 Organic Whole Milk Extra Cream Top	88	3.3	4.6	5.8	4.6	0	4.2	40	1		240	1	0854442007000
-Alessi Pasta fazool soup	333	14.3	69	1.2	16.7	14.3	0	1645	4	554 621 627 631	42		0071072003701
+Alessi Grissini Torinesi Thin Breadsticks	438	12.5	75	6.2	6.2	6.2	0	812	3		29		0071072030509	bread stick:3.2
+Alexandre Family Farm A2/A2 Organic Whole Milk Extra Cream Top	88	3.3	4.6	5.8	4.6	0	4.2	40	1		240	1	0854442007000	cup:240
+Alessi Pasta fazool soup	333	14.3	69	1.2	16.7	14.3	0	1645	4	554 621 627 631	42		0071072003701	cup:126.1
 Alexandria Trading Boisson Cocktail	64	0	15.6	0.2	13.6	1.6	0	26	4	330	8		0718791821468
-Alec’s Brown Butter Peach Cobbler Ice Cream	213	3.3	25.4	12.3	21.3	0.8	8.2	131	4	322 330 410 412 440 500	122		0850015096143
+Alec’s Brown Butter Peach Cobbler Ice Cream	213	3.3	25.4	12.3	21.3	0.8	8.2	131	4	322 330 410 412 440 500	122		0850015096143	cup:182.9
 Alesto Sunflower Seeds	668	22	7	60.2	1.7	6	6.6	4	1		100		4056489238812
 Alessi Italian organic spaghetti	357	12.5	73.2	1.8	1.8	3.6			1		56		0071072001202
-Alessi Traditional balsamic vinegar reduction	333	0	93.3	0	93.3	0	0	0	2		15	1	0071072021804
-Alexia Yukon Select Fries	141	2.4	24.7	3.5	1.2	2.4	0	235	3	330	85		0834183001024
-Alessi Coarse sea salt	0	0	0	0				40000			1		0071072012154
-Alessi Farro Porcini Mushroom	340	14	70	2	2	6	0	880	3		50		0071072801345
+Alessi Traditional balsamic vinegar reduction	333	0	93.3	0	93.3	0	0	0	2		15	1	0071072021804	tbsp:15
+Alexia Yukon Select Fries	141	2.4	24.7	3.5	1.2	2.4	0	235	3	330	85		0834183001024	fry:3.5
+Alessi Coarse sea salt	0	0	0	0				40000			1		0071072012154	tsp:4.8
+Alessi Farro Porcini Mushroom	340	14	70	2	2	6	0	880	3		50		0071072801345	cup:150
 Alexia Organic Yukon Select Fries With A Touch Of Sea Salt	143	2.4	21.4	4.8	0	3.6	0	242	3	330	84		0834183007026
 Great Value Ginger Ale	39	0	10.4	0	10.4		0	10	4	150c 212 330	355	1	0078742114675
-Holy Faith Northern Monk Alcohol Free Pale Ale	8	0.1	1.5	0					4		330	1	5060520547015
+Holy Faith Northern Monk Alcohol Free Pale Ale	8	0.1	1.5	0					4		330	1	5060520547015	can:330
 Alesto Cocktail Peanuts	607	28.6	14.3	53.6	3.6	10.7	8.9	321	-				4056489506409
 Alexandre Eco Dairy 2% Reduced Fat Milk	54	4.2	5.4	2.1	5.4	0	1.2	56					0860414000122
 Caffeine free diet ginger ale	0	0	0	0	0			21	4	150c 211 296 330 331 385 950 951	355	1	07821206
-Sainsbury's Steak & Ale PUFF PASTRY PIE	289	10.4	25	16.2	1	1		165	-		167		5063334007270
+Sainsbury's Steak & Ale PUFF PASTRY PIE	289	10.4	25	16.2	1	1		165	-		167		5063334007270	third:167
 Alesto Roasted And Salted Peanuts	615	27.1	7.3	51.2	3.7	8.2	6.5	393	3		100		4056489823964
-Adnams Ghost Ship Beyond the Pale Ale	12	0.3	2.7	0					3		500	1	5016878012156
+Adnams Ghost Ship Beyond the Pale Ale	12	0.3	2.7	0					3		500	1	5016878012156	bottle:500
 Alesto (Lidl) Prunes	162	2.5	34	0.4	34	6	0.1	12	3	202			20676568
 Alesto Honey Roast Peanuts And Cashews	600	20.2	24.2	46	15.8	4.4	8	138	4	415	30		4056489823971
-Alesto Blueberry Muffin Bar	400	9.1	48	18	45.1				-		35		4056489822776
+Alesto Blueberry Muffin Bar	400	9.1	48	18	45.1				-		35		4056489822776	bar:35
 Alexakis Souvlaki pita bread	241	8.8	43.7	2.8	2.9	5.4	0.5	480	3	260 270 282			0264955119792
 Fever Tree Premium Ginger Ale	34	0	8.4	0	7.1			0	4	330		1	5060108450096
 President's Choice Cranberry Ginger Ale	37	0	9.9	0	9.9	0	0	5	4	212 296 330 334	375	1	0060383863449
-President's Choice Diet Ginger Ale	0	0	0	0	0	0	0	27	4	150a 211 296 330 331 385 950 951	222	1	0060383063245
-President's Choice Mini Diet Ginger Ale	0	0	0	0	0	0	0	27	4	150a 211 296 330 331 385 950 951	222	1	0060383204358
+President's Choice Diet Ginger Ale	0	0	0	0	0	0	0	27	4	150a 211 296 330 331 385 950 951	222	1	0060383063245	can:222
+President's Choice Mini Diet Ginger Ale	0	0	0	0	0	0	0	27	4	150a 211 296 330 331 385 950 951	222	1	0060383204358	can:222
 Alesto Pipa De Girasol Gigante Sal	590	32.5	6.6	46	3.1	10	6.2	20	-		25		4056489800637
 Alesto Roasted and salted mixed nuts	592	20.5	9.3	49.2	5.5	14.8	5.4	396	3				4056489648574
 Alexia Dauphine patate douce	167	1.2	27.4	5.4	10.7	3.6	0	321	4	1400 415	84		0834183004582
-Sober Carpenter Blonde Ale Non-alcoholic Craft Beer	13	0	2.7	0	2.3	0	0	4	4		473	1	0854531000417
-Canada Dry Blackberry Ginger Ale Zero	1	0	0	0	0			30	4	129 133 150 150a 211 296 330 331 950 951	355	1	06220817
+Sober Carpenter Blonde Ale Non-alcoholic Craft Beer	13	0	2.7	0	2.3	0	0	4	4		473	1	0854531000417	can:473
+Canada Dry Blackberry Ginger Ale Zero	1	0	0	0	0			30	4	129 133 150 150a 211 296 330 331 950 951	355	1	06220817	canette:355
 Canada Dry Blackberry Ginger Ale	132	0	33	0	33			50	4	129 133 150a 211 330			06206215
 Alesto Dried Figs	304	3.1	57.8	2.9	54.3	12.4	0.4	80	-				4056489166948
 Canada Dry Ginger Ale zéro sucre	0	0	0	0	0			34	4	150a 211 296 330 331 385 950 951	222	1	0062100011287
 Canada Dry Caffeine free ginger ale	37	0	10.1	0	9.8	0	0	15	4	150a 211 330	296	1	07816806
 Lemon Ginger Ale Cathys kombucha	45	0	11	0	11		0	6	-		250	1	0040232266195
-Alexis de Portneuf Brie de Saint-Raymond Double Crème	357	16.7	3.3	30			20	367	-		30		0069143414006
+Alexis de Portneuf Brie de Saint-Raymond Double Crème	357	16.7	3.3	30			20	367	-		30		0069143414006	cm cube:10
 Canada Dry Lemonade ginger ale	39	0	9.3	0	9.3		0		-				06218210
 Fever-tree Ginger Ale	35	0	9.1	0	7.7			0	-			1	0812136030208
 Canada Dry Cranberry ginger ale	38	0	9.4	0	9.4		0		-				06200910
 Selection Ginger ale	37	0	9.9	0	9.9	0	0	5	-				0059749882644
 Ginger ale	90	0	22	0	22		0						06213312
-Alexis de Portneuf Le Calendos	367	20	3.3	30	0	0	20	533	-		30		0069143103191
+Alexis de Portneuf Le Calendos	367	20	3.3	30	0	0	20	533	-		30		0069143103191	wheel:300
 Alexis de Portneuf Le Pleine Lune Full Moon	400	16.7	3.3	33.3	0	0	23.3	533	-		30		0069143103092
-Canada Dry Strawberry Lemonade Ginger Ale Zero Calories	1	0	0	0	0			23	-		355	1	0062100012284
+Canada Dry Strawberry Lemonade Ginger Ale Zero Calories	1	0	0	0	0			23	-		355	1	0062100012284	can:355
 Calorie-free diet ginger ale	0	0	0	0	0		0		-				0060383074630
 Diet Ginger Ale	0	0	0	0	0				-				0064480001155
 Ginger ale canneberge	41	0	9.5	0	9.5	0	0		-				0062100010488
@@ -153,30 +153,30 @@ Alesto Soft Dried Figs	233	3.1	49	0.2	44	44.3	0.1	108	3	202			4056489438342
 Alex's Awesome Sourdough Mozzarella Pizza	235	10.6	32.4	7.1	1.2	5.3	2.9	524	3	330	170		0860997002605
 Alesto Berry Fruit & Nut Bar	387	10	62	14	45	7	2	8	4		35		4056489822769
 Alesto Honey Roasted Peanuts And Cashews	609	20.6	22.8	47.2	13	5.5	22.8	118	4	415	100		4056489851059
-Shasta Ginger Ale	30	0	7.2	0	7.2			11	4	150c 212 330 955	237	1	04244527
-Alecs Triple Chocolate Blackout Cookie	221	4.1	26.2	11.5	20.5	1.6	7.4	131	4	410 412 500	122		0850015096174
+Shasta Ginger Ale	30	0	7.2	0	7.2			11	4	150c 212 330 955	237	1	04244527	can:237
+Alecs Triple Chocolate Blackout Cookie	221	4.1	26.2	11.5	20.5	1.6	7.4	131	4	410 412 500	122		0850015096174	cup:182.9
 Alesto Dry Roasted Peanuts	621	29	6.7	51.6	2.6	6.9	9.5	668	4	414			4056489238829
 Alexandra Family Farm Chocolate Milk	88	4.2	10.4	3.3	8.8	0	2.1	31	3		240	1	0854442007055
 Alexia Brussels Sprouts & Uncured Bacon	90	5.3	6.8	4.5	1.5	2.3	2.6	278	4	270	133		0034183002131
-Alexia Cauliflower & Broccoli Au Gratin	109	6	6.2	9	3	2	5	370	4	270	128		0034183002148
+Alexia Cauliflower & Broccoli Au Gratin	109	6	6.2	9	3	2	5	370	4	270	128		0034183002148	cup:256
 Seagram's Ginger Ale	37	0	10.1	0	9.9		0		4	150c 202 211 330			0072979004174
 Summit Ginger Ale	39	0	10.4	0	10.4	0	0	10	4	212 330	355	1	4061462999079
 Alexandre Family Farm 100% Grass-Fed A2/Organic Lowfat Yogurt	41	3.5	4.7	0.9	4.7	0	0.6	44	1		170		0854442007451
-Alexandre Family Farm Grassfed Milk	68	3.6	4.8	4	3.6		2.4	30			250		0854442007130
+Alexandre Family Farm Grassfed Milk	68	3.6	4.8	4	3.6		2.4	30			250		0854442007130	cup:249.6
 Canada Dry Caffeine free diet ginger ale	0	0	0	0	0		0	33	4	150a 211 296 330 331 385 950 951	240	1	0078000148466
-Alessi All Natural Himalayan Fine Pink Salt	0	0	0	0	0	0	0	40000			1		0071072801765
+Alessi All Natural Himalayan Fine Pink Salt	0	0	0	0	0	0	0	40000			1		0071072801765	tsp:4.8
 Alec's Ice Cream Tahitian vanilla bean	221	4.1	18.9	14.8	18.9		9	45	4	410	122		0850015096006
-Alessi Organic Balsamic Vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011720
-Alexia Crispy Onion Rings with Panko Breading & Sea Salt	288	3.8	36.2	15	3.8	1.2	1.2	488	4	412	80		0834183007057
+Alessi Organic Balsamic Vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011720	tbsp:15
+Alexia Crispy Onion Rings with Panko Breading & Sea Salt	288	3.8	36.2	15	3.8	1.2	1.2	488	4	412	80		0834183007057	ring:16
 Alexia Potato Puffs with Roasted Garlic & Cracked Black Pepper	176	1.2	17.6	11.8	1.2	1.2	1.2	517	4		85		0834183007088
 Alec's Pistachio Crunch	295	4.9	27	19.7	18	4.9	8.2	98	4	412	122		0850015096150
 Alesto Cashewnoten ongezouten	627	18.7	22	50.7	6	3.7	9.3	33	-		30		20615413
 Alesto Raisin Mini Snack Packs	329	3.6	75.7	3.6	70.7	5.7	0.7	57	3		14		4335619180918
-Alexandre Family Farm 100% Grass-Fed A2/A2 Organic Vanilla Bean Yogurt Extra Cream Top	88	3.5	9.4	4.1	8.2	0	2.4	32	3		170		0854442007420
-Alexia Yukon select hashed browns with onion, garlic and white pepper	80	1.3	18.7	0	1.3	1.3	0	413			75		0834183007231
+Alexandre Family Farm 100% Grass-Fed A2/A2 Organic Vanilla Bean Yogurt Extra Cream Top	88	3.5	9.4	4.1	8.2	0	2.4	32	3		170		0854442007420	cup:226.7
+Alexia Yukon select hashed browns with onion, garlic and white pepper	80	1.3	18.7	0	1.3	1.3	0	413			75		0834183007231	cup:100
 Seagram's Ginger Ale Soda	37	0	9.6	0	9.3		0		4	150c 211 330			0072979004167
 Alessi Organic White Balsamic Vinegar	15	0	4	0	4			0	1		15	1	0071072011737
-Alec's Ice Cream Peanut Butter Fudge Honeycomb	279	5.7	27.9	17.2	24.6	0.8	8.2	139	4	322 412 500	122		0850015096099
+Alec's Ice Cream Peanut Butter Fudge Honeycomb	279	5.7	27.9	17.2	24.6	0.8	8.2	139	4	322 412 500	122		0850015096099	cup:182.9
 Alesto Nuez Natural	713	15.7	10.3	69		6.7	6.7		-				09275513
 Alesto Sweetened dried cranberries	350	0	82.5	0	70	5	0	0	-				4056489652793
 Alexia Rosemary Fries	143	2.4	25.9	3.5	1.2	2.4	0.6	423	4	1400 330 415	85		0834183100246
@@ -185,7 +185,7 @@ Lido Alemana	340	4	48	16	26	0	14	240	-				7413400500019
 Alexia Organic Sweet Potato Fries	131	1.2	21.4	4.8	9.5	3.6	0.6	131	4	415 575	84		0834183100086
 Sodastream Ginger ale syrup	16	0	4	0	2.7			8	4	150c 211 330 331 955	375	1	0811572023812
 Alesto By Lidl Honey Roasted Almonds By Lidl	571	17.9	28.6	46.4	17.9	10.7	3.6	286	-		28		4335619118706
-Alesto by Lidl Cocoa Dusted California Almonds	607	17.9	28.6	46.4	10.7	10.7	3.6	143	-		28		4056489980049
+Alesto by Lidl Cocoa Dusted California Almonds	607	17.9	28.6	46.4	10.7	10.7	3.6	143	-		28		4056489980049	piece:1
 Alex Slani kreker od prosa i lana	439	4.6	74.1	15.3	2.6	6.6	5.2		-				8606107907536
 Brooklyn Cured Uncured Pork Salami with Belgian Ale & Lemon Zest	286	25	0	17.9	0	0	7.1	1321	-				0748528767486
 Reed's Ginger ale with cranberry	39	0	9.9	0	9.3	0.3	0		-				0008274006759
@@ -195,12 +195,12 @@ Alesto Choco pretzel mix	517	15	43.3	30.3	20.3	5.7	7	537	-		30		4056489794745
 Alessi Broccoli And Cheese Pasta	200	9	35	2.5	3	2	1.5	810	-		56		0071072803554
 Alesto Cerneaux de noix bio	690	14.7	11	64	3	5.7	5.7		-		15		0036416363132
 Alesto Unsalted Dry Roasted Almonds	607	21.4	21.4	53.6	3.6	10.7	3.6		-		28		4335619118645
-Canada Dry Cherry Ginger Ale	41	0	10.8	0	10.8			14	-		567		0078000038880
+Canada Dry Cherry Ginger Ale	41	0	10.8	0	10.8			14	-		567		0078000038880	bottle:567
 Alesto (Lidl) Thai Sweet Chilli Style - Coated Peanuts	561	15	44	35	7.6	4.9	4.1	865	4	330	30		4056489309253
 Golden Wonder CHIPPIE lliam Alex king to HIPPIES *	496	6.8	52.8	28	0.8	3.2	2.4	788	4	330 508 621	25		5010052110591
 Alesto Nuez con cáscara premium	697	15	10	65	3.6	4.6	6.2	16			30		20335618
 Alesto Chilli Flavoured Cashews And Peanuts	598	21.1	15.6	48.5	5.4	7.3	6.8	656	4	160c 330 503	30		4056489851042
-Higgidy Slow Braised Steak & Craft Ale Pie	219	11.6	21.9	8.8	1.1	1.9	5.1	332	3		200		5060136256073
+Higgidy Slow Braised Steak & Craft Ale Pie	219	11.6	21.9	8.8	1.1	1.9	5.1	332	3		200		5060136256073	pie:200
 Higgidy Steak and Sussex ale pie	220	9.6	21.9	10.8	1.6	1.4	6.5		3		250		5060136254154
 Alesto Peanuts	571	23.2	23.8	41.1	4.4	6.6	6.6	393	4	330	100		4056489901518
 Alesto Honey Roast Peanuts	612	21.9	20.1	48.3	12.7	7.2	8.4	12	4	415	100		4056489851028
@@ -216,56 +216,56 @@ Pieminister Moo British Beef syeak & craft ale pie	223	7.9	21.9	11.2	2.2		5.4	21
 Aldi Alex's Lemonade Stand Baked Lemon Ricotta Cheese	212	10.6	21.2	8.8					4	270 401 450	28		4061464739901
 Hannaford Ginger Ale	11	0	2.7	0	2.7			0	4	150c 212 330	355		0041268192489
 M&S Collection British Ale & Onion Chutney	293	0.8	55.3	7.4	47.2	1	0.6	4	3		10		29273799
-White Rock Ginger Ale Soda Ginger ale	34	0	9.1	0	3.1	0	0	8	-		296	1	0072063010029
+White Rock Ginger Ale Soda Ginger ale	34	0	9.1	0	3.1	0	0	8	-		296	1	0072063010029	bottle:296
 Ale-8-One Bottling The Original ALE81	35	0	8.8	0	8.8		0	3	4	150c 211 330 338 422	340	1	0072275000221
-Alec's Culture Cup Probiotic Ice Cream	268	5.4	26.8	16.1	17.9	5.4	12.5	71	4	500	56		0850015096440
-Alejandro's 1oz Flour Tortilla Medium	326	7	48.8	10.5	0	0	4.7	651	4	282 321 471 900 900a	43		0050455122000
+Alec's Culture Cup Probiotic Ice Cream	268	5.4	26.8	16.1	17.9	5.4	12.5	71	4	500	56		0850015096440	cup:56
+Alejandro's 1oz Flour Tortilla Medium	326	7	48.8	10.5	0	0	4.7	651	4	282 321 471 900 900a	43		0050455122000	tortilla:43
 Ales to Unsalted Dry Roasted Pistachios In Shell	567	20	30	46.7	6.7	10	5	0	3		30		4056489312253
 Alesto Mango Pure Fruit Wind Ups	330	1.8	68.9	1.6	41.1	10.8	0.7	28	3				4056489595168
 Alesto Salted Roasted Deluxe Whole Cashews	571	17.9	28.6	46.4	3.6	3.6	8.9	304	3		28		4056489589433
 Alesto Unsweetened Dried Mango	350	2.5	85	0	0	1.6	0	0	1				4056489344438
 Alesto Yeast Extract Cashews	532	18.4	27.2	40.8	5.6	5.2	1.2	456	4	330 414	25		4335619273467
-Alexandra Meat Pierogi	283	16.2	23.2	13.1	7.1	1	4	397	4	621 631	99		0619078457397
-Boylan Bottling Ginger Ale	42	0	10.4	0	10.1		0	18	4	150c 330	355	1	0760712000000
-Alessi Premium gnocchi di patate italian potato dumplings	168	3.2	36	0.4	0	1.2	0	448	3	200 270	125		0071072003329
-Alessi Rosemary Breadsticks	379	10.3	75.9	5.2	3.5	3.4	1.7	966	3		29		0071072030554
-Alessi Sun Dried Tomatoes in Extra Virgin Olive Oil	350	10	30	20	20	0	0	950	4	202 220 330	10		0071072012208
-Alexia Loaded Cauliflower with White Cheddar & Uncured Bacon	80	4.4	3.5	5.3	0.9	1.8	2.7	319	4	270	113		0034183000113
+Alexandra Meat Pierogi	283	16.2	23.2	13.1	7.1	1	4	397	4	621 631	99		0619078457397	pierogi:33
+Boylan Bottling Ginger Ale	42	0	10.4	0	10.1		0	18	4	150c 330	355	1	0760712000000	bottle:355
+Alessi Premium gnocchi di patate italian potato dumplings	168	3.2	36	0.4	0	1.2	0	448	3	200 270	125		0071072003329	cup:125
+Alessi Rosemary Breadsticks	379	10.3	75.9	5.2	3.5	3.4	1.7	966	3		29		0071072030554	breadstick:3.2
+Alessi Sun Dried Tomatoes in Extra Virgin Olive Oil	350	10	30	20	20	0	0	950	4	202 220 330	10		0071072012208	piece:10
+Alexia Loaded Cauliflower with White Cheddar & Uncured Bacon	80	4.4	3.5	5.3	0.9	1.8	2.7	319	4	270	113		0034183000113	cup:168.7
 Alexia Mexican-Style Street Corn	150	4.4	16.8	7.1	6.2	3.5	3.5	265	3	270	113		0034183000106
 Alexia Sweet Potato Crinkle Cut Fries	190	2.4	26.2	6	9.5	2.4	0	310	4	1400 415	84		0834183007156
 Bravo Ginger ale	38	0	9	0	9	0	0	8				1	2050001359162
 Alexian Truffle Mouse, Pork, Turkey Liver And Chicken Live Mousse	536	8.9	1.8	53.6	0	0	19.6	589	3		56		0042251000491
 Pukka Steak & Ale Just For Two	227	7	24.8	10.8	2.5	1.5	5.3	396	4	621			5030756006983
-Vigo Importing Alessi Risotto with sun dried tomatoes	339	7.1	75	0	3.6	1.8	0	1071	4	554 621 627 631	56		0071072003145
+Vigo Importing Alessi Risotto with sun dried tomatoes	339	7.1	75	0	3.6	1.8	0	1071	4	554 621 627 631	56		0071072003145	cup:169.7
 Fever-Tree Refreshlingy light - Ginger Ale	18	0	4.6	0	4.6		0		4	330		1	5060108451635
 Publix Ginger Ale Soda	39	0	9.6	0	9.3			10	4	150c 212 330	355	1	0041415054363
 Refreshe Diet Ginger Ale	0	0	0	0	0			10	4	150a 212 330 950 951	237		0021130252749
 Refreshe Ginger Ale	39	0	10.3	0	10.3			10	4	150a 211 330	237		0021130252718
 Safeway Diet Ginger Ale	0	0	0.3	0	0			3	4	150a 212 330 950 951	355		0021130242757
 Ale-8-One Bottling Soft Drink	0	0	0	0	0		0	4	4	150c 212 330 338 950 955	355	1	0072275200102
-Alec's Strawberry Crumble	238	2.5	23.8	13.9	21.3	0.8	9	66	4	322 410 412 440 500	122		0850015096129
-Aleia's Gluten Free Foods Coat & Crunch Extra Crispy	438	12.5	75	6.2	12.5	0	0	625	4	412	8		0855930001180
-Alessi Cacio E Pepe 4 Minuti Pasta	357	14.3	62.5	4.5	7.1	3.6	2.7	1500	4	554 621 627 631	56		0071072803530
-Alessi Garlic Breadsticks	400	13.3	80	5	3.3	6.7	1.7	700	3		14		0071072030547
-Alesto Raw California Almonds	567	20	20	50	3.3	13.3	3.3	0	1		30		4056489309895
+Alec's Strawberry Crumble	238	2.5	23.8	13.9	21.3	0.8	9	66	4	322 410 412 440 500	122		0850015096129	cup:183.2
+Aleia's Gluten Free Foods Coat & Crunch Extra Crispy	438	12.5	75	6.2	12.5	0	0	625	4	412	8		0855930001180	package:64
+Alessi Cacio E Pepe 4 Minuti Pasta	357	14.3	62.5	4.5	7.1	3.6	2.7	1500	4	554 621 627 631	56		0071072803530	cup:56
+Alessi Garlic Breadsticks	400	13.3	80	5	3.3	6.7	1.7	700	3		14		0071072030547	breadstick:7
+Alesto Raw California Almonds	567	20	20	50	3.3	13.3	3.3	0	1		30		4056489309895	cup:120
 Alesto Tropical trail mix	470	9.5	32	32	27	8	13	20	4	220			4056489479581
 Alexandre Heavy whipping cream	400	0	0	40	0	0	26.7	0	1		15	1	0854442007093
 Alexia Organic oven crinkles with sea salt	143	2.4	22.6	4.8	0	2.4	0	202		330	84		0834183003028
 Coop Co-op Diet Ginger Ale	3	0.5	0.5	0.5	0.5	0.3	0.1	8	4	202 330 331 950			5000128158855
 Polar Premium Ginger Ale	33	0	8.3	0	8.3	0	0	0	4	150c 330		1	0071537020014
 White Rock (Peds ED) Ginger Ale	364	0	90.9	0	86.4			91	4	150c 211 330	22	1	0072063007920
-Zevia Zero Calorie Soda - Ginger Ale Naturally Flavored	0	0	0	0	0	0	0	0	4	330 960	355	1	0894773001117
-Alec's Pasture Raised Organic Ice Cream	246	4.1	23	15.6	21.3	0.8	10.7	41	4	322 410 412 501	122		0850015096075
+Zevia Zero Calorie Soda - Ginger Ale Naturally Flavored	0	0	0	0	0	0	0	0	4	330 960	355	1	0894773001117	can:355
+Alec's Pasture Raised Organic Ice Cream	246	4.1	23	15.6	21.3	0.8	10.7	41	4	322 410 412 501	122		0850015096075	cup:182.1
 Alec’s ice cream	221	3.3	23.8	13.1	23	0.4	8.2	41	4	410 412	100		0850015096068
 Aleias Plain Bread Crumbs	429	7.1	78.6	7.1	7.1	0	0	536	4	412	14		0855930001135
 Alessi Italian organic linguine	357	12.5	73.2	1.8	1.8	3.4	0	0	1				0071072001219
 Alessi Organic Rogatoni	364	12.7	74.5	1.8	1.8		0	0					0071072001233
 Alessi Risotto Milanese Style with Saffron	321	7.1	75	0	1.8	3.6	0	1268	4	554 621 627 631	56		0071072003107
-Alessi Sesame Breadsticks	438	12.5	68.8	12.5	0	6.2	0	688	3		16		0071072030523
-Alessi Vinegar	7	0	0	0	0		0	0	2		15	1	0071072011447
-Alessi White Balsamic Vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011324
-Alessi White balsamic raspberry vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011362
-Alessi reduction	200	0	55	0	50	0	0	475	4	202 211 222 270 415 627 631	20	1	0071072021743
+Alessi Sesame Breadsticks	438	12.5	68.8	12.5	0	6.2	0	688	3		16		0071072030523	breadstick:8
+Alessi Vinegar	7	0	0	0	0		0	0	2		15	1	0071072011447	tbsp:15
+Alessi White Balsamic Vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011324	tbsp:15
+Alessi White balsamic raspberry vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011362	tbsp:15
+Alessi reduction	200	0	55	0	50	0	0	475	4	202 211 222 270 415 627 631	20	1	0071072021743	tbsp:20
 Alesto by Lidl Pistachios, roasted and salted	615	24	11	51	7	8	7	600	3				4335619185067
 Alexandra's Potato And Cheese	192	8.1	29.3	5.1	7.1	3	3	414			99		0619078457236
 Alexandre Eco Dairy A2/A2 Organic Chocolate 4% Whole Milk	96	3.8	10.8	4.6	8.8	0.8	3.3	40	4		240	1	0850065259000
@@ -278,24 +278,24 @@ Polar Ginger Ale	0	0	0	0	0			0	4	150c 212 330 637 951	240	1	0071537020519
 Reed's Real Ginger Ale	140	0	35	0	33	0.3		40	4	330	355		0008274006650
 Schweppes Caffeine free ginger ale	36	0	9.9	0	9.9		0		4	150c 211 330			0078000206746
 Spindrift Ginger Ale Soda	9	0	2.3	0	0			0	3		355	1	0850065443089
-Alessi Risotto	339	10.7	67.9	3.6	3.6	1.8	1.8	1411	4	554 621 627 631	56		0071072003152
+Alessi Risotto	339	10.7	67.9	3.6	3.6	1.8	1.8	1411	4	554 621 627 631	56		0071072003152	cup:169.7
 Bcga Concept Original Ginger Ale	45	0	11.6	0	10.4	0	0	0	3	330	355	1	0855235002011
 Bruce Cost Jasmine Tea Ginger Ale	45	0	11.6	0	10.4	0	0	0	3	330	355	1	0855235002035
-Morton & Bassett Spices Aleppo pepper	0	0	0	0				0					0016291441910
+Morton & Bassett Spices Aleppo pepper	0	0	0	0				0					0016291441910	tsp:2
 Summit Brewing Nialas Dark Irish Ale	31	0	7.6	0					-		355	1	0025569141926
 Alessi Tomato Paste	133	5	20	0	13.3	3.3	0	50	3		30		0071072001905
-Aleia's Gluten Free Foods Savory Stuffing Mix	429	7.1	78.6	7.1	7.1	0	0	1071	4	412	19		0855930001609
+Aleia's Gluten Free Foods Savory Stuffing Mix	429	7.1	78.6	7.1	7.1	0	0	1071	4	412	19		0855930001609	cup:76
 Aleia's Original real panko	429	7.1	78.6	7.1	0	0		464	4	412	14		0855930001432
 Alessi Italian Style Red Peppers	17	0	3.3	0	3.3	0	0	233	3	330	30		0071072003817
 Alessi Premium Italian Organic Penne Pasta	375	12.5	75	1.8	3.6	3.6	0	0	1		56		0071072001226
-Alessi, premium white balsamic reduction	400	0	93.3	0	86.7	0	0	0	3		15	1	0071072021811
-Alessi, premium white balsamic reduction, raspberry	333	0	93.3	0	86.7	0	0	0	3		15	1	0071072021828
-Alessi, premium white wine vinegar	0	0	0	0	0			0	2		15	1	0071072011461
-Alessi, whole peeled tomatoes with basil	20	0.8	4.1	0	3.3	1.6	0	16	3	330	122		0071072004159
-Alexia Mashed Cauliflower with Sea Salt	53	1.8	5.3	3.1	1.8	1.8	1.8	407	3	270	113		0034183000045
-Vigo Importing Alessi, premium all natural marinara sauce	83	1.7	5	7.5	3.3	1.7	0.8	350	1		120		0071072004012
-Alexia Brown Butter Green Beans	84	1.2	5.9	6.2	0.9	2.2	2.8	199	4	270	321		0034183005101
-Alexia Sweet Potato Fries With Sea Salt	179	2.4	27.4	6	8.3	2.4	0.6	393	4	1400 415	84		0834183001215
+Alessi, premium white balsamic reduction	400	0	93.3	0	86.7	0	0	0	3		15	1	0071072021811	tbsp:15
+Alessi, premium white balsamic reduction, raspberry	333	0	93.3	0	86.7	0	0	0	3		15	1	0071072021828	tbsp:15
+Alessi, premium white wine vinegar	0	0	0	0	0			0	2		15	1	0071072011461	tbsp:15
+Alessi, whole peeled tomatoes with basil	20	0.8	4.1	0	3.3	1.6	0	16	3	330	122		0071072004159	cup:244
+Alexia Mashed Cauliflower with Sea Salt	53	1.8	5.3	3.1	1.8	1.8	1.8	407	3	270	113		0034183000045	cup:226
+Vigo Importing Alessi, premium all natural marinara sauce	83	1.7	5	7.5	3.3	1.7	0.8	350	1		120		0071072004012	cup:240
+Alexia Brown Butter Green Beans	84	1.2	5.9	6.2	0.9	2.2	2.8	199	4	270	321		0034183005101	container:321
+Alexia Sweet Potato Fries With Sea Salt	179	2.4	27.4	6	8.3	2.4	0.6	393	4	1400 415	84		0834183001215	piece:6
 Diet Shasta Ginger Ale	0	0	0	0	0		0		4	150a 212 296 330 950 955			04248329
 Pieminister Plant Based ‘Steak and Craft Ale Pie’	228	4.8	24.6	12.2					4	440	260		5060095864128
 ALERA Good Foods Chicken Nuggets	240	8.9	18.6	14.5	0.9			592	-				5292097001489
@@ -313,54 +313,54 @@ Alesto Raw Cashews	600	20	26.7	46.7	6.7	3.3	10	0	-				4056489210290
 Alesto Salted dry roasted california pistachios	567	20	30	46.7	6.7	10	5	450	-				4056489653271
 Alesto Star Mix Nacho Cheese Style	524	15.4	46.7	31.8	5.1	5.3	4.6		-				4335619136991
 Alexandre Family Farm Half and half	167	3.3	1.7	16.7	1.7		11.7	33	-		30	1	0854442007147
-Alexia Roasted & Ready Baby Golden Potatoes with Himalayan Salt	82	2.1	18.6	0.5	2.1	2.1	0	196	-		97		0834183007712
-Alexia Roasted & Ready baby heirloom potatoes with steak seasoning	96	2.9	19.2	1	1.9	1.9	0	231	-		104		0834183007736
+Alexia Roasted & Ready Baby Golden Potatoes with Himalayan Salt	82	2.1	18.6	0.5	2.1	2.1	0	196	-		97		0834183007712	cup:145.6
+Alexia Roasted & Ready baby heirloom potatoes with steak seasoning	96	2.9	19.2	1	1.9	1.9	0	231	-		104		0834183007736	cup:155.9
 Canada Dry Zero sugar Ginger Ale and Lemonade	1	0	0	0	0		0		4	102 202 211 296 330 331 414 445 950 951			07837508
 Dry Ginger Ale	25	0	6.2	0	6.2	0	0	3	4	330	355	1	0890763000047
 Faygo Ginger Ale	31	0	7.5	0	7.5		0		-				0073800004622
 Lidl Steak And Ale Crisps	518	5.3	53.2	30.5	1.2	4.8	2.2	334	4	330 500			4088600569383
 Lister's Steak, Ale & Caramelised Onion Crisps	515	5.5	55.5	31.5	6.5	6.2	4.2		-				0701197836099
-Organic ginger ale pack	39	0	9.9	0	9.9		0	0	4	150c 330	355	1	0099482479923
+Organic ginger ale pack	39	0	9.9	0	9.9		0	0	4	150c 330	355	1	0099482479923	can:355
 Alec’s Triple Chocolate Ice Cream	246	3.3	29.5	13.1	21.3	4.9	7.1	131	-		122		0850015096501
-Alexander the grape, sir isaac lime, strawberry short kook,	100	0	25.3	0	20			21	4	129 202 211 330 331 440	170		0072392859986
+Alexander the grape, sir isaac lime, strawberry short kook,	100	0	25.3	0	20			21	4	129 202 211 330 331 440	170		0072392859986	pop:42.5
 Alexandra's Pierogi, Plum	153	4.5	30.6	1.4	11.7	1.8	0	55			111		0619078457274
 Ginger ale and lemonade caffeine free soda	39	0	10.1	0	10.1			14	4	102 202 211 330 414 445	355	1	0078000030259
 Ginger ale tokyo green tea, ginger ale	39	0	10.3	0	10			0	4	212 330 385	360	1	0071537021233
 Schweppes, diet ginger ale	0	0	0	0				31	4	150c 211 296 331 950 951	355	1	0078000207460
 Caffeine free ginger ale	36	0	9.4	0	9.2		0						0078000003963
 Real ginger ale	39	0	9.9	0	9.3	0.3	0	0	4	330			0008274665000
-Ale 8 Paw Paw	34	0	8.5	0	8.5			6	-		355	1	0072275630220
-Alec's Culture Cup Dark Chocolate Honeycomb Crunch	250	5.4	25	16.1	16.1	7.1	12.5	62	-		56		0850015096471
+Ale 8 Paw Paw	34	0	8.5	0	8.5			6	-		355	1	0072275630220	bottle:355
+Alec's Culture Cup Dark Chocolate Honeycomb Crunch	250	5.4	25	16.1	16.1	7.1	12.5	62	-		56		0850015096471	container:56
 Alessi Organic Garlic & Herb Bruschette	433	10	66.7	13.3	3.3		0	933	-				0071072030615
 Alessi Whole Black Peppercorns	0	0	0	0	0	0	0	0	-				0071072003619
 Alesto Asian Style trail mix	500	12.5	56.2	25	3.1	6.2	4.7	500	-				4056489589365
 Alesto Dry Honey Roasted Peanuts	571	25	21.4	46.4	7.1	7.1	5.4	161	-				4056489506386
 Alesto Haze N’ Raisin	531	12.5	34.4	40.6	21.9	9.4	3.1	0	-				4056489589549
-Alesto Peanut Butter Cups, Oh My! Trail Mix	438	9.4	56.2	25	43.8	6.2	3.1	141	-		32		4056489589525
+Alesto Peanut Butter Cups, Oh My! Trail Mix	438	9.4	56.2	25	43.8	6.2	3.1	141	-		32		4056489589525	cup:128
 Alesto Shanghai smaak - saveur	537	13.7	48	33.3	8	4.7	5	1367	-				4335619352667
 Alesto Sunny trail mix	531	18.8	31.2	40.6	18.8	6.2	4.7	266	-				4056489589518
 Alesto Unsweetened Dried Banana Slices	321	3.6	75	0	57.1	7.1	0	0	-				4056489344476
 Alesto by Lidl	607	21.4	17.9	53.6	3.6	7.1	7.1	161	-				4056489506430
-Alesto by Lidl Dried Berry Medley	325	0	82.5	0	65	5	0	0	-		40		4056489979920
-Alesto by Lidl Dried Pineapple (No Sugar Added)	325	2.5	82.5	0	55	7.5	0	75	-		40		4335619202351
+Alesto by Lidl Dried Berry Medley	325	0	82.5	0	65	5	0	0	-		40		4056489979920	cup:160
+Alesto by Lidl Dried Pineapple (No Sugar Added)	325	2.5	82.5	0	55	7.5	0	75	-		40		4335619202351	piece:3.1
 Alesto by Lidl Low Sodium Lightly Salted Dry Roasted Almonds	607	21.4	21.4	50	3.6	10.7	3.6	196	-		28		4335619118683
 Alex’s meat	321	10.7	0	30.4	0		10.7	714	-				0680866010889
-Canada Dry Peach Mango Ginger Ale	1	0	0	0	0			32	-		355	1	0062100012048
+Canada Dry Peach Mango Ginger Ale	1	0	0	0	0			32	-		355	1	0062100012048	canette:355
 GingsengUp Ginger Ale	34	0	8.5	0	8.5		0	0	-				0033629125014
-H-E-B Ginger•ale	42	0	10.7	0	10.1	0		10	-		355	1	0041220259496
+H-E-B Ginger•ale	42	0	10.7	0	10.1	0		10	-		355	1	0041220259496	can:355
 Irish ginger ale	0	0	0.3	0	0		0	0	-				0071698014068
 Kroger Ginger Ale	36	0	9.5	0	9			5	-		222	1	0011110128751
 Market Basket Ginger Ale	371	0	100	0	100		0	0	-				0049705947869
 Schweppes Raspberry Ginger Ale	30	0	8	0	8		0		-				07835500
 Hacendado Atún aleta amarilla	91	20	0.5	1	0.1		0.4		-		100		2324357004480
-Alec’s Probiotic ice cream Cup	250	3.6	23.2	16.1	17.9	5.4	10.7	36	-		56		0850015096464
+Alec’s Probiotic ice cream Cup	250	3.6	23.2	16.1	17.9	5.4	10.7	36	-		56		0850015096464	cup:56
 Alesto Amandes	619	24	5.7	53	5.6	11.4	4.5		-		100		05642953
 Alesto Cacahuètes grillées et salées	619	24.4	11	51.2	5.2		7.8		-		100		01440256
 Alesto Dried Strawberries	340	1	80	1	71.7	4.3		93	-		30		4335619369719
 Alesto Dried pineapple	375	0	92.5	0	77.5	2.5	0	287	-		40		4056489979937
 Alesto Mix apéro	645	23	10	54	5		7		-		645		08431727
 Alesto by Lidl Raw Almonds	564	21.2	21.2	49.4	3.5	14.1	3.5	0	-		28		4335619118614
-Alex's Lemonade Stand Lemon Cream Covered Almonds	567	10	50	36.7	46.7	3.3	20	67	-		30		4061463964755
+Alex's Lemonade Stand Lemon Cream Covered Almonds	567	10	50	36.7	46.7	3.3	20	67	-		30		4061463964755	piece:3.8
 Alexia Hot Honey Carrots	73	0	11.3	2.4	7.3	2.4		177	-		124		0034183009109
 Pipoca Alentejana Chicharrones	627	49	0	48			18	3	-				8410944821333
 Ginger ale (Zero Sugar)	0	0	0	0	0		0	200	-				0072979004846
@@ -369,22 +369,22 @@ Alesto Cashew Crush Raw Fruit & Nut Bar	418	10	53.4	23.4	35.7	7.2	4	100	3		35		2
 Alesto Sour Cream And Chive Peanuts	553	23.7	23.5	38.4	5.2	9.5	5.9	295	4	330	30		4056489901525
 Morrisons Skin On Steak, Ale & Caramelised Onion Ridged Cridpd	506	9.9	50.9	28.1	1.2	5.4	2.1	448	4	160c 330	25		5010525167664
 Tesco Low Calorie Ginger Ale	1	0	0.1	0	0.1	0	0	0	4	150a 202 330 331 950 955			5000119092267
-Charlie Bigham’s Steak & Ale Fresh Pastry Pie	239	9.3	21	12.8	2.6	1.4	6	292	4	250 300 428	270		5033665213961
+Charlie Bigham’s Steak & Ale Fresh Pastry Pie	239	9.3	21	12.8	2.6	1.4	6	292	4	250 300 428	270		5033665213961	pie:270
 Nirvana Brewery Hoppy Pale Ale	9	0.1	1.4	0.1	0.1	0	0	40	1			1	5060507640289
-Tesco Steak & ale pie puff pastry	228	10.8	24.4	10.2	2.8	2.5	7.1	254	4	160a	253		5054402152534
+Tesco Steak & ale pie puff pastry	228	10.8	24.4	10.2	2.8	2.5	7.1	254	4	160a	253		5054402152534	pie:506.1
 Lucozade: Alert Cherry Blast	17	0	4.1	0	4	0	0	20	-			1	5054267011458
 Alesto Mandeln Meersalz	644	24	6	56.3	4.6	8.5	4.7	400					4056489315865
 Alesto Salt & Vinegar Peanuts	587	23.3	13.9	46.8	5.4	8.7	5.2	480	4	296 330			4056489851035
-Pieminister MOO British beef steak and craft ale pie	259	7.6	25	14	2.3		6.9	299	4		255		5060095864081
+Pieminister MOO British beef steak and craft ale pie	259	7.6	25	14	2.3		6.9	299	4		255		5060095864081	pie:255
 Specially selected- Aldi Steak & Craft Ale	285	9.6	23	16.7	0.5	1.8	6.4	180	-				4088600199979
-Alesto Mango & Passion fruit snacking fruit	382	6	64.5	10.5	39.8	3	0.2	20	-		40		4056489850984
+Alesto Mango & Passion fruit snacking fruit	382	6	64.5	10.5	39.8	3	0.2	20	-		40		4056489850984	packet:40
 Alesto Cacao & Orange Protein Balls	384	23	43	12	35	6	2.8	0	4		45		4056489822721
 Alesto 4 Seed Mix	540	28	8.7	40.7	2.7	14	5.7	13	-		30		4335619437364
 Alesto Pistachios Roasted Salted	614	23.6	7.8	51.2	7.7	12.1	6.2	2	-		30		4335619014367
 Alesto Sweet Chili Crunch	426	15.5	43.9	16.8	3.9	18.4	1.6		4	160c 330			4056489479826
 Sainsbury's taste THE DIFFERENCE BEEF & ALE PIE TO	117	7.8	8.6	5.4	1.3	1.2			4	150a 428	380		5063334011017
 Alesto Soft and pitted dates	288	2.5	65.2	0.2	52.7	7.5	0.1	76	-				4056489438359
-Specially Selected (Aldi) Ale via Orange Lollies	95	0.3	23.4	0	21.4	0	0	11	-		73	1	4061462362965
+Specially Selected (Aldi) Ale via Orange Lollies	95	0.3	23.4	0	21.4	0	0	11	-		73	1	4061462362965	lollie:73
 Alesto Pineapple Snacking Fruit	352	2.2	73	4.5	58	5.8	1.2				40		4056489850991
 Asda Steak & Ale mash	349	23	38	11	1	1.4	1.2	192	-		100		5057172262304
 Alesto Strawberry and Banana snacking fruit	360	1.8	77.2	4	42.5		0.5	50	-		40		4056489851011
@@ -395,44 +395,44 @@ Lidl Alexandra Salad Potatoes	64	1.8	14.9	0.1	1.1	1.8	0.1	4	1		100		20073930
 Compliments Diet Ginger Ale	0	0	0	0	0	0	0	6	4	150a 212 296 330 950 951	355	1	0055742335811
 Compliments Ginger Ale	37	0	9.3	0	8.5	0	0	4	4	150a 212 330	355	1	0055742335804
 Freeway Ginger ale	9	0	2	0	2		0	13	4	150a 202 330 331 950 955	250	1	4056489914334
-Tesco Finest Streak & Ale Pie	256	10.4	26.6	11.7	1.5	1.5	6.1	142	3		250		5057008425132
+Tesco Finest Streak & Ale Pie	256	10.4	26.6	11.7	1.5	1.5	6.1	142	3		250		5057008425132	pie:250
 Alesto Cashewkerne geröstet & ungesalzen	625	18.7	21.9	50.6	5.9	3.8	9.3	12					4056489235422
 Alesto Milled Chia Seeds	64	2.8	1.2	4.3	0	4.9	0.5	0	1				0207000940194
 Charlie Bingham's Steak & Ale Pie	227	10.6	16.3	13.1	2.7	0.8	6.3	101	4	250 300 428	300		5033665216085
 Alesto Bakewell Tart Raw Fruit & Nut Bar	394	7.5	50.3	17	45.6	4.9	3.3	100	4		35		20114473
 Alesto Organic Maca powder	320	13	55	1	32	20	1		1		10		20360405
 Alesto Supergreens blend	310	40.3	20.5	2	4.7	24.4	0.4	496	1				20360474
-Canada Dry Black Cherry Ginger Ale	39	0	9.3	0	9.3	0		14	4	129 133 211 330	355	1	0062100011577
+Canada Dry Black Cherry Ginger Ale	39	0	9.3	0	9.3	0		14	4	129 133 211 330	355	1	0062100011577	bouteille:355
 Waitrose Steak & ale pie	244	8.3	21.6	13.5	1.4	1.5	5.9	152	3				5000169654460
 Sainsburys Steak and ale puff pastry pie	253	9.1	25.7	12.3	1.4	1.8	5	236					00374354
 Epic AF Ales Infinite IPA	10	0.3	1.3	0.3	0.1			0	1		330	1	0604565869791
 Alesto Nutty Protein Crunch	615	26.1	8.8	51	5.6	7.8	7.1		4	330	41		20177010
 Alesto Texas style BBQ crunch	419	8.9	69	10.4	7.2		1.3	656	4	160c 330			20176969
-Morrisons The best cottage pie with ale gravy	112	6.3	12.6	4.1	1.2	1.2	2.2	240	4	100 150a 150c 160c 260 954	400		5010251764434
+Morrisons The best cottage pie with ale gravy	112	6.3	12.6	4.1	1.2	1.2	2.2	240	4	100 150a 150c 160c 260 954	400		5010251764434	pack:400
 By Asda SOF ESS LE MUESL BOWLS OF GOODNESS Alew secy Ad k	370	9.8	67	5.2	19	8.4	0.9	20	4				5063089875599
-Canada Dry Peach Mango Ginger Ale Soda	39	0	9.3	0	9.3			14	4	102 110 129 150a 211 330	355	1	0062100011607
+Canada Dry Peach Mango Ginger Ale Soda	39	0	9.3	0	9.3			14	4	102 110 129 150a 211 330	355	1	0062100011607	bottle:355
 McGargles Irish pale ale battered cod fillets	219	12.6	16	10.9	1	0.8	1.8	296	-		119		5397199000405
 President's Choice Ginger Ale Sparkling Water	0	0	0	0	0	0	0	0	-			1	0060383016692
 President's Choice Ginger ale le choix du président	37	0	9.6	0	9.6		0		4	150c 212 330			0060383651282
 Sodastream Ginger Ale	17	0	4.1	0	4.1		0		-				7290113762510
-Street Legal Dealcoholized India Pale Ale	19	0.4	4.2	0	0	0	0	6	-		473	1	0696852063821
+Street Legal Dealcoholized India Pale Ale	19	0.4	4.2	0	0	0	0	6	-		473	1	0696852063821	can:473
 Morrisons Steak And Real Ale Chutney Sandwich	217	11.1	31	4.8	9.6		0.7	374	-				5010525243382
 Schweppes Cranberry Raspberry Ginger Ale	39	0	10.1	0	10.1		0		4	129 211 330			0016600001293
-Alessia Brushetta Aux Artichauts	33	1.7	6.7	0	3.3	0	0	100	-		30		0061659018549
-Alexander's Fudge	76	0.4	12	3.1	10.7				-		225		0628250240085
-Alexis de Portneuf Cendré de lune	433	16.7	3.3	36.7	0	0	23.3	500	-		30		0069143102514
+Alessia Brushetta Aux Artichauts	33	1.7	6.7	0	3.3	0	0	100	-		30		0061659018549	tbsp:15
+Alexander's Fudge	76	0.4	12	3.1	10.7				-		225		0628250240085	container:225
+Alexis de Portneuf Cendré de lune	433	16.7	3.3	36.7	0	0	23.3	500	-		30		0069143102514	cube:30
 Alexis de Portneuf Soft surface ripened cheese	400	16.7	3.3	33.3	0		23.3	467	-				0069143414525
-Banded Peak Dry Camp Pale Ale	13	0	2.8	0	0.8			1	-		355	1	0836902000356
-Bock Ale Cream Ale Non Alcoholic	60	1	12	0				15	-		473	1	0845078010939
+Banded Peak Dry Camp Pale Ale	13	0	2.8	0	0.8			1	-		355	1	0836902000356	can:355
+Bock Ale Cream Ale Non Alcoholic	60	1	12	0				15	-		473	1	0845078010939	can:473
 Compliments Cranberry ginger ale	37	0	9.3	0	8.5				-				0055742511543
 Des Cantons Pic de l'Ours Ale Blonde	365	23.5	61.2	1.8	3.5	5.9	1.2	82	-				0628214000175
-Fromagerie Alexis De Portneuf Saint-Honoré	400	16.7	3.3	33.3	0	0	23.3	467	-		30		0069143011557
+Fromagerie Alexis De Portneuf Saint-Honoré	400	16.7	3.3	33.3	0	0	23.3	467	-		30		0069143011557	o:1
 Ginger Ale Epicé à l’orange	30	0	7.5	0	7.5		0	0	-				0898195001878
-Instead Blonde Ale Non-Alcoholic Beer	11	0.3	2.5	0				1	-		355	1	0771815080043
+Instead Blonde Ale Non-Alcoholic Beer	11	0.3	2.5	0				1	-		355	1	0771815080043	can:355
 Lemonade Ginger Ale	39	0	9.3	0	9.3		0		-			1	0062100011119
 Lidl Steak & Ale Pie	261	8.1	24.8	14.1	1.7	1.1	5.7	260	-				4056489045526
 Lucozade Alert	22	0	4.7	0	4.5			83	-		250	1	5054267014534
-Muskoka Springs Pale Ginger Ale	37	0.3	8.7	0.1	8.7	0	0	0	-		355	1	0621680622322
+Muskoka Springs Pale Ginger Ale	37	0.3	8.7	0.1	8.7	0	0	0	-		355	1	0621680622322	bottle:355
 Prana Alegria	560	20	28	46	12	12	3	720	-				0877693001641
 President's Choice Apple, Maple & Ale Sauce	200	1.5	46	0	15		0	400	-				0060383715908
 Selection Diet Ginger Ale	0	0	0	0	0		0		-				0059749882651
@@ -441,44 +441,44 @@ Vrai Pomegranate Ginger Ale	37	0	9.9	0	9.6				-				06211518
 Western Family Backyard Diet Ginger Ale	0	0	0	0					-				0062639343187
 Alexis De Portneuf L’Evanjules	333	16.7	0	30			20	767	-		30		0069143102538
 Aleyna Roasted vegetable dip	77	1.5	6.9	4.3	5.5	2.4	0.5	800	-				5025820009366
-Canada Dry Peach - Mango Ginger Ale Zero	1	0	0	0	0			34	-		500	1	0062100012079
+Canada Dry Peach - Mango Ginger Ale Zero	1	0	0	0	0			34	-		500	1	0062100012079	bottle:500
 Co Op Steak And Ale Pie	236	10	23	11	1.9	1.4	4.8	208	-		100		5000129336122
 Curious Steak Ale And Cheese Handpie	320	12.8	20.8	20.8	0.8	0.8	12.8	472	-		125		0628774008055
 Landwash Brewery Brackish Sour Ale	17	0	4	0					-		473	1	0628308240692
-Whitewater Shifting Tides Non-alcoholic Pale Ale	20	0.3	4.2	0	1.7	0	0	1	-		355	1	0051497430559
+Whitewater Shifting Tides Non-alcoholic Pale Ale	20	0.3	4.2	0	1.7	0	0	1	-		355	1	0051497430559	canette:355
 Alessia Soft Nougat With Sour Cherry	433	6.7	80	10	53.3	3.3	1.3	33	-		30		0061659023321
-Alexis De portneuf La Sauvagine soft Cheese	400	16.7	3.3	36.7	0	0	23.3	500	-		30		0203655004359
+Alexis De portneuf La Sauvagine soft Cheese	400	16.7	3.3	36.7	0	0	23.3	500	-		30		0203655004359	o:1
 Alexis de Portneuf La sauvagine	400	16.7	3.3	36.7	0	0	23.3	500	-		30		0220375006869
-Alexis de Portneuf Le Bonaparte	355	19.4	3.2	29			19.4	516	-		31		0069143011700
-Alexis de Portneuf Maître Jules Double Crème	333	16.7	3.3	26.7	0	0	20	567	-		30		0069143103054
-Alex’s Meat & Provisions Veal and Pork Raviolis	236	11.1	25.7	9.7	0.7	0.7	4.2	326	-		144		0680866070012
-Alé Cocktail Ole Mocktail	8	0	2	0	2			6	-		355	1	0002796768063
-Big Rock Brewery Pacer Golden Ale	14	0.3	3.4	0	1.4			1	-		355	1	0064294928853
-Big Rock Pacer Hazy Pale Ale	17	0.1	3.7	0	1.1			1	-		355	1	0064294928884
-Boreal Hors Sentiers Wheat Ale	14	0	3.1	0	1.1			1	-		355	1	0771815101717
-Bow River Brewing Blonde Ale	13	0.6	2.5	0	0	0		4	-		473	1	0628250969825
-Canada Dry Strawberry Lemonade Ginger Ale	1	0	0	0	0			23	-		355	1	0062100012277
-Central City Brewers Street Legal Pool Hopper Pale Ale	15	0.6	3.1	0	0	0	0	3	-		355	1	0628113398816
-Farm Boy Non-Alcoholic Pale Ale	23	0.6	4.5	0					-		355	1	0808912031132
-Farmery Craft Soda Ginger Ale	36	0	8.9	0	8.9			30	-		473	1	0830021006305
-Haley Handpies Steak 'N' Ale Pie	262	9.6	29.4	11.4	1.1	1.4	2.7	351	-		188		0710497559966
-Harmons Lunchbox Non Alcoholic Layered Ale	17	0.1	4.2	0	0	0			-		355	1	0627987697322
+Alexis de Portneuf Le Bonaparte	355	19.4	3.2	29			19.4	516	-		31		0069143011700	wheel:492.1
+Alexis de Portneuf Maître Jules Double Crème	333	16.7	3.3	26.7	0	0	20	567	-		30		0069143103054	wheel:300
+Alex’s Meat & Provisions Veal and Pork Raviolis	236	11.1	25.7	9.7	0.7	0.7	4.2	326	-		144		0680866070012	piece:12
+Alé Cocktail Ole Mocktail	8	0	2	0	2			6	-		355	1	0002796768063	can:355
+Big Rock Brewery Pacer Golden Ale	14	0.3	3.4	0	1.4			1	-		355	1	0064294928853	can:355
+Big Rock Pacer Hazy Pale Ale	17	0.1	3.7	0	1.1			1	-		355	1	0064294928884	can:355
+Boreal Hors Sentiers Wheat Ale	14	0	3.1	0	1.1			1	-		355	1	0771815101717	can:355
+Bow River Brewing Blonde Ale	13	0.6	2.5	0	0	0		4	-		473	1	0628250969825	can:473
+Canada Dry Strawberry Lemonade Ginger Ale	1	0	0	0	0			23	-		355	1	0062100012277	can:355
+Central City Brewers Street Legal Pool Hopper Pale Ale	15	0.6	3.1	0	0	0	0	3	-		355	1	0628113398816	can:355
+Farm Boy Non-Alcoholic Pale Ale	23	0.6	4.5	0					-		355	1	0808912031132	can:355
+Farmery Craft Soda Ginger Ale	36	0	8.9	0	8.9			30	-		473	1	0830021006305	can:473
+Haley Handpies Steak 'N' Ale Pie	262	9.6	29.4	11.4	1.1	1.4	2.7	351	-		188		0710497559966	pie:376
+Harmons Lunchbox Non Alcoholic Layered Ale	17	0.1	4.2	0	0	0			-		355	1	0627987697322	can:355
 Kinder Cere Alé	500	6.5	64.7	22.9	27.1	3.5	12.9		-		17		7171913605606
-Lake Of The Woods Brewing No Wake Non-Alcoholic Blonde Ale	8	0.1	1.4	0	0	0	0	4	-		355	1	0805057002881
+Lake Of The Woods Brewing No Wake Non-Alcoholic Blonde Ale	8	0.1	1.4	0	0	0	0	4	-		355	1	0805057002881	can:355
 Meridian Foods Dark Ale Chedder	400	26.7	0	33.3		0			-		30		0207656008996
-Mikkeller Non-alcoholic Winter Ale	22	0	5.3	0	1.1	0	0		-		330	1	5740017100823
-Moody Ale Salted Lime Lager	21	0.3	4.5	0	2.5			11	-		355	1	0876398001826
-Moody Ales Non-alcoholic Tropical Pale Ale	21	0.3	4.5	0	2.5			6	-		355	1	0876398001697
-Phillips Brewing Iota Peach Wheat Ale	25	0.3	5.6	0	0.6	0	0	7	-		355	1	0818278006361
-Phillips Iota Blackberry Lemon Ale	24	0.3	5.6	0	0.3	0	0	7	-		355	1	0818278005159
+Mikkeller Non-alcoholic Winter Ale	22	0	5.3	0	1.1	0	0		-		330	1	5740017100823	can:330
+Moody Ale Salted Lime Lager	21	0.3	4.5	0	2.5			11	-		355	1	0876398001826	canette:355
+Moody Ales Non-alcoholic Tropical Pale Ale	21	0.3	4.5	0	2.5			6	-		355	1	0876398001697	can:355
+Phillips Brewing Iota Peach Wheat Ale	25	0.3	5.6	0	0.6	0	0	7	-		355	1	0818278006361	can:355
+Phillips Iota Blackberry Lemon Ale	24	0.3	5.6	0	0.3	0	0	7	-		355	1	0818278005159	cannette:355
 Sam's Smiths Sam's Brown Ale (Non-alcoholic)	21	0.2	4.3	0	2.4		0		-		550	1	5010149201478
-Sea Change Brewing Straight Edge Pale Ale Non-Alcoholic Beer	17	0.2	3.8	0	0	0	0	5	-		473	1	6280111434879
-Sober Carpenter Scottish Ale	13	0	2.7	0	0.6	0	0	0	-		473	1	0628173120266
-Tesco Steak & Ale Pie	245	10.6	20.6	13.1	1.7	1.1	6	216	-		166		5063942013052
-Tuesday Freebomb pale ale	14	0.3	2.8	0				1	-		355	1	0628942334290
+Sea Change Brewing Straight Edge Pale Ale Non-Alcoholic Beer	17	0.2	3.8	0	0	0	0	5	-		473	1	6280111434879	can:473
+Sober Carpenter Scottish Ale	13	0	2.7	0	0.6	0	0	0	-		473	1	0628173120266	can:473
+Tesco Steak & Ale Pie	245	10.6	20.6	13.1	1.7	1.1	6	216	-		166		5063942013052	of a pie:498.5
+Tuesday Freebomb pale ale	14	0.3	2.8	0				1	-		355	1	0628942334290	canette:355
 Tweed Cranberry Ginger Ale	4	0	0.6	0	0	0	0	13	-		355	1	0688083019135
-Western Family Cranberry Ginger Ale	37	0	9	0	9			4	-		355	1	0062639376598
-White Water Brewing Tangerine Blonde Ale	20	0.3	4.2	0	2		0	1	-		355	1	0051497526979
+Western Family Cranberry Ginger Ale	37	0	9	0	9			4	-		355	1	0062639376598	can:355
+White Water Brewing Tangerine Blonde Ale	20	0.3	4.2	0	2		0	1	-		355	1	0051497526979	canette:355
 Ale blonde	13	0.2	2.1	0	0.4		0		-				0629255280014
 Alege natura pateu	258	10.2	5.8	21.8	0.1	0	5.8	680	-				5941416008226
 Canine Pale Ale	70	3.7	0.6	5.9	0.3	0.3	2.8		-				0628634305003

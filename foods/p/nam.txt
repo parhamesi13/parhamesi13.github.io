@@ -1,23 +1,23 @@
-No Name Smooth Peanut Butter	600	20	26.7	46.7	6.7	6.7	10	233	3		15		0060383004408
-No Name Unsweetened Apple Sauce	48	0.8	11.2	0	9.6	1.6	0	0	1		125	1	0060383032258
-No Name Large Size Eggs	152	12.4	1	10.5	0.3	0	3.3	124	1		105		0060383222932
-No Name Crunchy Peanut Butter	600	20	26.7	46.7	6.7	0	10	200			15		0060383007621
+No Name Smooth Peanut Butter	600	20	26.7	46.7	6.7	6.7	10	233	3		15		0060383004408	tbsp:15
+No Name Unsweetened Apple Sauce	48	0.8	11.2	0	9.6	1.6	0	0	1		125	1	0060383032258	cup:250
+No Name Large Size Eggs	152	12.4	1	10.5	0.3	0	3.3	124	1		105		0060383222932	egg:52.5
+No Name Crunchy Peanut Butter	600	20	26.7	46.7	6.7	0	10	200			15		0060383007621	tbsp:15
 No Name Black Beans	90	6	19	0.5	1	6	0	125	3		125	1	0060383674045
 No Name Dark Red Kidney Beans	72	5.6	14.4	0.4	0.8	4	0	100	3		125	1	0060383014445
 No Name Salted Butter	700	1	0	80	0	0	50	650					0060383681890
 No Name Dark Chocolate	500	5	67.5	25	57.5	5	15	0	4	322 476	40		0060383042400
 No Name Lightly Salted Ripple Cut Potato Chips	540	8	56	32	16	6	2	220			50		0060383894597
-No Name Old Cheddar Cheese	367	23.3	3.3	30	0	0	20	833	4	160b	30		0060383175450
+No Name Old Cheddar Cheese	367	23.3	3.3	30	0	0	20	833	4	160b	30		0060383175450	cm cube:10
 No Name Chunk Light Tuna Packed In Water	91	25.5	0	0.9	0	0	0.5	155	3		55		0060383105686
 No Name Unsalted Butter	700	1	0	80	0	0	17.8	0	2		10		0060383685003
 No Name Honey	326	0.6	81.7	0	79.8	0	0	4	2				0060383723750
-No Name Whooe Wheat Pitas	280	12	58	1	2	6	0.4	320		282	50		0060383021177
+No Name Whooe Wheat Pitas	280	12	58	1	2	6	0.4	320		282	50		0060383021177	pita:50
 No Name Chickpeas	88	5.6	14.4	2	0	3.2	0.2	104	3		125	1	0060383664350
 No Name Regular Potato Chips	520	8	54	32	0	4	3	480			50		0060383992545
-No Name Everything Bagels	288	10	56.2	3.1	3.8	3.8	0.6	388	4	282 481	80		0060383007348
+No Name Everything Bagels	288	10	56.2	3.1	3.8	3.8	0.6	388	4	282 481	80		0060383007348	bagel:80
 No Name Liquid Honey	300	0.5	80	0	80	0	0	0	2		20		0060383781248
-No Name Honey Graham Wafers	455	6.1	75.8	13.6	18.2	6.1	1.2	394	3	500 503	33		0060383043988
-No Name Quick Oats	350	12.5	70	6.2	0	15	1.2	0	1		40		0060383159917
+No Name Honey Graham Wafers	455	6.1	75.8	13.6	18.2	6.1	1.2	394	3	500 503	33		0060383043988	piece:6.6
+No Name Quick Oats	350	12.5	70	6.2	0	15	1.2	0	1		40		0060383159917	cup:80
 No Name Ketchup aux tomates	100	1.3	26.7	0	26.7	0	0	933	4			1	0060383075293
 No Name Sour Cream	167	3.3	6.7	15	3.3		10	67	4	407 410 412	30		0060383004033
 No Name Vegetable Oil	800	0	0	90	0		15	0	4	175			0060383122720
@@ -25,7 +25,7 @@ No Name Relish verte sucrée	100	0.7	26.7	0	26.7	0	0	133					0060383034788
 No Name Pure White Vinegar	0	0	0	0	0	0	0	13	2		16		0060383018269
 No Name Maraschino Cherries in Extra Heavy Syrup	200	0	40	0	40		0	0	4	129 202 211 330		1	0060383037178
 No Name Pure Tomato Paste	67	3.3	13.3	0	10	3.3	0	67	1		30	1	0060383032210
-No Name Sesame Rice Crackers	433	6.7	80	10	0	0	1.3	467	4	392	30		0060383714376
+No Name Sesame Rice Crackers	433	6.7	80	10	0	0	1.3	467	4	392	30		0060383714376	cracker:2.1
 No Name / Sans Nom • Loblaws Instant Hot Chocolate Mix	429	2.9	82.9	10	65.7	2.9	8.6	400	4	100 160b 340 460 471 554	35		0060383128838
 No Name Rotini	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1		85		0060383098292
 No Name Chicken Broth	4	0.4	0.4	0	0.4		0	352	4	627 631 903			0060383216085
@@ -38,33 +38,33 @@ No Name White Kidney Beans	72	5.6	14.4	0.4	0	4.8	0	80			125	1	0060383664367
 No Name All Dressed Potato Chips	520	6	56	30	4	2	3	700	4	100 260 262 296 330 552 627 631	50		0060383992460
 No Name Crushed Tomatoes	36	1.3	8	0	4	1.6	0	176	3	330	125	1	0060383070632
 No Name Original Pasta Sauce	56	1.6	14.4	0	6.4	3.2	0	496	4	330	125	1	0060383119898
-No Name Cheese Rice Crackers	400	6.7	83.3	5	0	0	1.3	333	4	392	30		0060383714345
+No Name Cheese Rice Crackers	400	6.7	83.3	5	0	0	1.3	333	4	392	30		0060383714345	cracker:2.1
 No Name Corn Chips	540	6	60	32	0	4	3	460	3		50		0060383091408
 No Name Flaked Light Tuna Packed In Water	91	23.6	0	1.8	0	0	0.2	0	3		55		0060383371609
 No Name Popping Corn	360	8	76	4	0	10	0.6	0	1				0060383003036
-No Name Apple Beverage	40	0	10	0	10	0	0	5	4	150c 296	200	1	0060383080143
+No Name Apple Beverage	40	0	10	0	10	0	0	5	4	150c 296	200	1	0060383080143	container:200
 No Name Bouillon de légumes	2	0.1	0.4	0	0.4	0.1	0	276	3			1	0060383216122
-No Name Cinnamon Raisin Bagels	271	9.4	56.5	1.8	7.1	2.4	0.6	388	4	175 200 282	85		0060383007331
+No Name Cinnamon Raisin Bagels	271	9.4	56.5	1.8	7.1	2.4	0.6	388	4	175 200 282	85		0060383007331	bagel:85
 No Name Evaporated milk	133	6.7	13.3	6.7	6.7	0	6.7	100	4	407	15	1	0060383196387
 No Name Hot chocolate	150	1	29	3.5	23	1	3	56	4	340 460 471 554	35		0060383126476
 No Name Golden Seedless Raisins	325	2.5	80	0	65	2.5	0	25	3		40		0060383057916
-No Name Chips	520	6	58	30	0	6	3	240	3		50		0060383070946
+No Name Chips	520	6	58	30	0	6	3	240	3		50		0060383070946	chip:1.8
 No Name Soy Sauce	67	6.7	13.3	0	6.7		0	3467	4	150c 211 270			0060383730369
 No Name Worcestershire sauce	60	0	20	0	20	0	0	1100	4	150c			0060383026226
 No Name Mushroom Pieces	20	2.4	2.4	0	0		0	232	-			1	0060383007010
 No Name Olives pitted	167	1.3	6.7	13.3	0	0	2	667	-		15		0060383676223
 No name Pure olive oil	800	0	0	90	0		15	0	2			1	0060383985462
 No Name Dry roasted peanuts	640	24	20	52	4	6	9	480	4	627 631	50		0060383223434
-No Name Thin Crust Veggie Pizza	190	7.3	30.7	4.9	3.4	2.4	1.7	346	4	1100	205		0060383072018
+No Name Thin Crust Veggie Pizza	190	7.3	30.7	4.9	3.4	2.4	1.7	346	4	1100	205		0060383072018	pizza:410
 No name Sans nom • Loblaws Drk Rst peanut butter	667	20	26.7	53.3	6.7	6.7	10	267	-				0060383038717
 No name-Sans nom • Loblaws Whole Wheat Pita	244	11.1	53.3	1.1	2.2		0.4	356	-				0060383695682
-No Name Sliced Green Olives	167	1.3	6.7	13.3	0	0	2.7	1067	3	202 270	15		0060383642785
+No Name Sliced Green Olives	167	1.3	6.7	13.3	0	0	2.7	1067	3	202 270	15		0060383642785	tbsp:15
 No Name Sœur cream crème sure 14%	50	1	2	4	1		2.5	30	-				0060383118068
 No Name Vinaigrette ranch	467	1	6.7	46.7	6.7		6.7	767	4	202 338 385 415			0060383985035
-No Name Wheat Tortillas	297	7.8	50	7.8	3.1	3.1	2.3	516	-		64		0060383187200
+No Name Wheat Tortillas	297	7.8	50	7.8	3.1	3.1	2.3	516	-		64		0060383187200	tortilla:32
 No Name Sour Cream 5%	83	3.3	6.7	5	6.7		3.3	100	-		30	1	0060383072346
 No name Sans nom • Loblaws Cocoa Powder	400	20	40	20	0	20	10	0	1	501	5		0060383193836
-No Name Potato & Cheddar Flavour Perogies	171	5.7	30	3.3	4.3	1.9	0.5	314	4	160b 262 322 627 631	210		0060383107024
+No Name Potato & Cheddar Flavour Perogies	171	5.7	30	3.3	4.3	1.9	0.5	314	4	160b 262 322 627 631	210		0060383107024	perogy:30
 No Name Regular Ripple Cut Potato Chips	520	6	58	30		4	2	480	3		50		0060383992552
 No Name Salt & Vinegar Flavour Potato Chips	520	6	56	32	0	6	2	800	4	260 262 296 330 552	50		0060383992514
 No Name Sour Cream & Onion Flavour Potato Chips	520	6	58	30	4	4	2	600	4	270 296 330 552	50		0060383992521
@@ -72,75 +72,75 @@ No Name Stuffed Manzanilla Olives With Pimento Paste	167	1.3	6.7	13.3	0	1	2.7	12
 No Name Tomato Sauce	13	0.5	3	0	1.5	2.1	0	40	3	330	60	1	0060383651138
 No Name Chopped Spinach	40	4	5.3	0.7	0.4	4	0.1	100	1		75		0060383030827
 No Name Oatmeal cookies	455	6.1	69.7	18.2	24.2	3	4.5	348	4	150a 322 500 503			0060383779344
-No Name • Sans Nom • Loblaw’s Cavatappi, 100% Duram Wheat Pasta	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1		85		0060383781743
+No Name • Sans Nom • Loblaw’s Cavatappi, 100% Duram Wheat Pasta	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1		85		0060383781743	cup:72.8
 no name sans nom • Loblaws Spinach thin crust Pizza	204	8.3	30.1	6.3	3.9	1.9	1.9	379	4	1100	206		0060383064181
 No Name Chicken Noodle Soup Mix	333	9.5	71.4	2.4	4.8	4.8	0.5	3714	4	627 631	21		0060383055615
 No Name Ice cream cups	400	8	80	0	80		0	100	4	160b 500 503			0060383202620
-No Name Milk Chocolate	525	7.5	65	25	60	2.5	15	62	4	322 476	40		0060383042417
+No Name Milk Chocolate	525	7.5	65	25	60	2.5	15	62	4	322 476	40		0060383042417	square:4
 No Name Original Syrup	367	0	90	0	53.3			117	4	150a 200 211 466		1	0060383003784
-No Name Pasteurized Cream Cheese	333	10	3.3	30	3.3	0	20	300	4	410	30		0060383008390
-No Name Spaghetti	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1		85		0060383040000
+No Name Pasteurized Cream Cheese	333	10	3.3	30	3.3	0	20	300	4	410	30		0060383008390	tbsp:15
+No Name Spaghetti	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1		85		0060383040000	package:934.1
 No Name Sweetened Apple Sauce	96	0.8	23.2	0	20.8	0.8	0	0	4		125	1	0060383032296
 No name Oregano Leaves	0	0	0	0	0	0	0	0	1				0060383054120
-No Name Part Skim Mozzarella Shredded Cheese	267	26.7	3.3	16.7	0	0	11.7	600	4	460	30		0060383195830
+No Name Part Skim Mozzarella Shredded Cheese	267	26.7	3.3	16.7	0	0	11.7	600	4	460	30		0060383195830	de tasse:120
 No Name Pear Halves in fruit juice	48	0.6	12	0	7.2	2.4	0		4	175 330			0060383644369
 No Name Whole white potatoes	60	1.8	13.8	0	0	1.8	0	0	3		167	1	0060383054915
 No Name Baking Powder	0	0	0	0			0	4400	3	341 500			0060383010638
-No Name Cream of Mushroom Soup	80	1.6	6.4	5.6	0	0.8	0.4	760	4	150 150a 171	125	1	0060383035396
-No Name Dill pickles (polskie ogorki	11	2.2	2.2	0	2.2	2.2	0	756	4	100 433	45		0060383035464
+No Name Cream of Mushroom Soup	80	1.6	6.4	5.6	0	0.8	0.4	760	4	150 150a 171	125	1	0060383035396	cup:250
+No Name Dill pickles (polskie ogorki	11	2.2	2.2	0	2.2	2.2	0	756	4	100 433	45		0060383035464	pickle:45
 No Name Medium Cheese	421	23.7	2.6	34.2	0		21.1	684	4	160b			0060383061357
-No Name Original Bagels Nature	271	9.4	55.3	1.8	5.9	2.4	0.6	376	3	1100 200 282	85		0060383007355
+No Name Original Bagels Nature	271	9.4	55.3	1.8	5.9	2.4	0.6	376	3	1100 200 282	85		0060383007355	bagel:85
 No Name Regular Round Tortilla Chips	480	6	66	22	0	4	2	160	3		50		0060383210458
-No Name Sweet & Salty Almond Chewy Nut Bars	429	5.7	71.4	14.3	34.3	2.9	4.3	357	4	322 392 422	35		0060383981471
+No Name Sweet & Salty Almond Chewy Nut Bars	429	5.7	71.4	14.3	34.3	2.9	4.3	357	4	322 392 422	35		0060383981471	bar:35
 No Name Whole Kernel Corn	80	2.4	17.6	0.8	3.2	2.4	0	92	3		125	1	0060383002619
 No Name 100% Canadian Pure Creamed Honey	300	0.5	80	0	80	0	0	0	2		20		0060383121914
-No Name Beef Broth	2	0.4	0	0		0		244	4	150 150a 627 631	250		0060383216115
-No Name Original Trail Mix	540	20	32	38	26	6	6	0			50		0060383879884
+No Name Beef Broth	2	0.4	0	0		0		244	4	150 150a 627 631	250		0060383216115	cup:250
+No Name Original Trail Mix	540	20	32	38	26	6	6	0			50		0060383879884	cup:150.2
 No Name Pecan halves	733	10	13.3	73.3	3.3	10	6.7	0	1		30		0060383018481
-No Name Ripe Olives	133	1.3	6.7	10	0	0	1.3	700		579	15		0060383679187
+No Name Ripe Olives	133	1.3	6.7	10	0	0	1.3	700		579	15		0060383679187	tbsp:7.5
 No Name Space pops	80	0	21.3	0	16	0	0	0	4	100 330 412		1	0060383655389
 No Name 100% Extra Virgin Olive Oil	800	0	0	90			15		2		10	1	0060383985486
 No Name Basil Leaves	0	0.1	0	0	2	5.6	0.2	0	1				0060383054199
 No Name Marble Farmer's Cheese	333	23.3	3.3	26.7	0		16.7	733	4	160b			0060383006662
 No Name Onion soup mix	286	7.1	57.1	1.4	14.3		0	9429	4	627 631			0060383201234
-No Name Peas and carrots	45	3	10	0	4	4	0	55	1		85		0060383866983
+No Name Peas and carrots	45	3	10	0	4	4	0	55	1		85		0060383866983	cup:170
 No Name Refried Pinto Beans	230	13	41	2	2	11	0.3	1160			125		0060383121839
 No Name Coeurs d'artichauts	40	4	7	0	1		0	960	-				0060383697082
 No Name Cottage Cheese	88	12	4.8	2	4		1.2	224	4	290 330 412 415	125		0060383130183
-No Name Eggs	170	14	1	12	0	0	4	160	-		116		0060383664138
+No Name Eggs	170	14	1	12	0	0	4	160	-		116		0060383664138	egg:58
 No Name Original coding mix	375	8.3	75	4.2	0	0	0	1917	4	150a			0060383214500
 No Name Pasta - Small Shells	365	0	78.8	1.8	2.4		0.5	0	-				0060383098308
-No Name Roasted Peanuts	36	1.5	1	3	0.2	8.9	0.4	9	-		56		0060383182229
-No Name Garlic Toast	300	8.8	47.5	8.8	2.5	2.5	1.2	538	4	202 282 330 415 471	80		0060383012731
+No Name Roasted Peanuts	36	1.5	1	3	0.2	8.9	0.4	9	-		56		0060383182229	g edible portion:1
+No Name Garlic Toast	300	8.8	47.5	8.8	2.5	2.5	1.2	538	4	202 282 330 415 471	80		0060383012731	slice:40
 No Name Lemon Juice From Concentrate	0	0	0	0	0	0	0	0	1	211			0060383047412
 No Name All-purpose Flour	367	13.3	76.7	0	0	3.3	0	0	-				0060383197094
-No Name Ancient Grains Bread	253	10.7	48	3.3	6.7	5.3	0.7	373	-		75		0060383087012
-No Name Caesar croutons	429	14.3	71.4	7.1	0	0	4.3	857	-		7		0060383009380
-No Name Dattes entières dénoyautées	325	2.5	82.5	0	72.5	7.5		0	-		40		0060383057855
-No Name Sweetened Dried Cranberries	325	1	85	0	72.5	5			-		40		0060383057886
+No Name Ancient Grains Bread	253	10.7	48	3.3	6.7	5.3	0.7	373	-		75		0060383087012	slice:37.5
+No Name Caesar croutons	429	14.3	71.4	7.1	0	0	4.3	857	-		7		0060383009380	cup:28
+No Name Dattes entières dénoyautées	325	2.5	82.5	0	72.5	7.5		0	-		40		0060383057855	cup:80
+No Name Sweetened Dried Cranberries	325	1	85	0	72.5	5			-		40		0060383057886	cup:120.1
 No Name 100% Pure Corn Oil	800	0	0	90			10		2		10	1	0060383676476
-No Name 12 Grain Bread	253	10.7	48	4	6.7	8	0.7	373	-		75		0060383087005
+No Name 12 Grain Bread	253	10.7	48	4	6.7	8	0.7	373	-		75		0060383087005	slice:37.5
 No Name 14 % Sour Cream	167	3.3	6.7	15	3.3	0	10	68	-		30	1	0060383112059
 No Name Celebration Trail Mix	520	16	40	34	30		7	210	-				0060383879877
 No Name Cheddar Mi-Fort	367	23.3	3.3	30	0		20	833	-				0060383006709
 No Name Dried Apricots	300	2.5	72.5	0	60		0		-				0060383057947
 No Name Fudge Bars	167	3.3	30	3.3	23.3		1.7	50	-			1	0060383891381
-No Name Long Grain Brown Rice	356	6.7	75.6	3.3	0	4.4	0.7	0	-		45		0060383705688
+No Name Long Grain Brown Rice	356	6.7	75.6	3.3	0	4.4	0.7	0	-		45		0060383705688	cup:180
 No Name Sardines	179	20.2	1.2	10.7	0	0	3	202	-				0060383223649
 No Name Seasoned Croutons Assaisonnés	429	14.3	71.4	7.1	0		4.3	1000	-				0060383010966
 No Name Semi-Salted Butter	700	1	0	80	0		50	350	2				0060383681906
-No Name While Meat Frozen Spinach	40	4	5.3	0.7	0	4	0	100	-		75		0060383030834
+No Name While Meat Frozen Spinach	40	4	5.3	0.7	0	4	0	100	-		75		0060383030834	package:300
 No Name Whole Almonds Amandes Entières	600	20	20	50	3.3	13	3.3	0	-				0060383018962
 No Name Whole Kernel Crisp Corn	60	2	11	1.5	4	1.6	0.3	0	-		125	1	0060383127688
-No Name Whipped Topping	233	0.7	20	16.7	13.3	0	16.7	67	4	160b 407 433 435 471 481 942	15		0060383640422
+No Name Whipped Topping	233	0.7	20	16.7	13.3	0	16.7	67	4	160b 407 433 435 471 481 942	15		0060383640422	tbsp:3
 No Name Cream-Style Corn	88	2.4	17.6	0.8	4.8	0.8	0	176	-		125	1	0060383042530
 No Name Fromage cheddar fort	367	23.3	3.3	30	0		20	833	-				0060383006723
-No Name Semi Sweet Baking Chocolate	500	5	60	30	45	5	17.5	10	-		20		0060383096410
+No Name Semi Sweet Baking Chocolate	500	5	60	30	45	5	17.5	10	-		20		0060383096410	piece:10
 No name strawberry turnovers	100	1	17	3.5	7	1	2	70	-				0060383192457
-Bikani Namkeen Bhujia	610	15	37.5	45	0		15	798	-		40		8905950002000
+Bikani Namkeen Bhujia	610	15	37.5	45	0		15	798	-		40		8905950002000	cup:120.1
 Kaiku ñam	100	7	6.8	4.6	4.6	1.7	1.8	130				1	8432425096795
-Namzen Coconut Water	28	0	6.8	0	5.6	0		6	-		250	1	0847380002121
-No Name Bouillon concentré	200	4	40	0	10		0	6900	4	150 330 415 471 627 631	10		0060383717643
+Namzen Coconut Water	28	0	6.8	0	5.6	0		6	-		250	1	0847380002121	container:250
+No Name Bouillon concentré	200	4	40	0	10		0	6900	4	150 330 415 471 627 631	10		0060383717643	tsp:5
 No Name Diced Tomatoes with Herbs & Spices	24	0.8	5.6	0	3.2	1.6	0	224	3	330	125	1	0060383674304
 No Name pasta - Elbow Macaroni	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1		85		0060383033705
 No Name / Sans nom • Loblaws Potato, Sour Cream, & Chives Perogies	167	5.7	31.4	2.1	6.7	1.4	0.5	267	4	270 322 407 410 412	210		0060383039721
@@ -152,36 +152,36 @@ No Name Beans in Tomato Sauce	93	5.7	19.3	0.3	4.3	5	0.1	227	3		300		006038306633
 No Name Cherry pie filling	145	1.2	36.1	0	30.1	0	0	6	4	129 315	83	1	0060383101138
 No Name Flakes of Ham	182	16.4	0	12.7	0	0	4.5	1018	3	250 316	55		0060383780166
 No Name Hot beef & bean burrito	261	8.5	33.1	11.3	3.5	2.8	3.5	310	4	211 260 412	142		0060383118273
-No Name Ketchup Flavour Potato Chips	500	6	60	26	4	4	2	880	4	150c 260 262 296 330 552	50		0060383992491
+No Name Ketchup Flavour Potato Chips	500	6	60	26	4	4	2	880	4	150c 260 262 296 330 552	50		0060383992491	chip:1.9
 No Name Peas & Carrots	40	2.4	7.2	0.4	1.6	3.2	0	120	3		125	1	0060383042578
 No Name Peas in Assorted Sizes	40	3.2	8	0.4	2.4	2.4	0	88	3		125	1	0060383042561
 No Name Six bean blend	88	5.6	16.8	0.8		5.6		92	3		125	1	0060383674113
 No Name Slow-Cooked Style Beans in Tomato Sauce	90	5.3	18.3	0.5	4	4.7	0.1	227	4		300		0060383789602
-No Name Summer Sausage - Smoked, Sliced	81	6	3	5	1	0	3.3	345	4	250 262 316 326 450 575	45		0060383018887
-no name Large Flake 100% Whole Grain Oats	350	12.5	67.5	6.2	0	10	1	0	1		40		0060383159924
+No Name Summer Sausage - Smoked, Sliced	81	6	3	5	1	0	3.3	345	4	250 262 316 326 450 575	45		0060383018887	slice:22.5
+no name Large Flake 100% Whole Grain Oats	350	12.5	67.5	6.2	0	10	1	0	1		40		0060383159924	cup:80
 No Name 100% Pure Canola Oil	800	0	0	90	0	0	5	0	2		10	1	0060383018429
-No Name Sesame Seed Bagels	271	9.4	54.1	2.4	4.7	3.5	0.6	388		1100 200 282	85		0060383007393
+No Name Sesame Seed Bagels	271	9.4	54.1	2.4	4.7	3.5	0.6	388		1100 200 282	85		0060383007393	bagel:85
 Hills Legacy (old name)🇨🇦 Garlic Venison & Pork sausage	283	14.2	0.9	24.8	0	0	8.8	558	3		113		0051270107906
 No Name / Sans nom • Loblaws Peaches & Cream Whole Kernel Corn	72	1.6	14.4	1.2	6.4	2.4	0.3	100	3		120	1	0060383654306
-No Name Potato & Bacon Flavour Perogies	162	5.7	31.9	1.9	5.2	2.4	0.2	357	4	322	210		0060383141288
+No Name Potato & Bacon Flavour Perogies	162	5.7	31.9	1.9	5.2	2.4	0.2	357	4	322	210		0060383141288	perogy:30
 No Name Sans Nom Bay Leaves	0	0	0	0	0	0	0	0	1				0060383054113
 No Name Unsweetened Orange Juice from Concentrate	40	0.8	8.8	0	7.2	0	0	4	1		250	1	0060383037277
 No Name • Sans Nom • Loblaws Butternut Squash, Raw, Mashed, Frozen	35	1	9	0	2	3	0	0	1		85		11983246
-No Name/Sans Nom Vanilla Ice Cream Sandwiches	133	1.7	23.3	4.2	10.8	0.8	2.5	83	4	150c 322 407 410 412 466 471 500	120	1	0060383189662
+No Name/Sans Nom Vanilla Ice Cream Sandwiches	133	1.7	23.3	4.2	10.8	0.8	2.5	83	4	150c 322 407 410 412 466 471 500	120	1	0060383189662	sandwich:120
 No name Sans nom brand • Loblaws group Potato & Bacon Flavour Perogies. Keep Frozen, Cook 	162	5.7	31.9	1.9	5.2	2.4	0.2	357	4	322	210		0060383695149
 no name sans nom • Loblaws Potato & Cheddar Flavour Perogies	171	5.7	30	3.3	4.3	1.9	0.5	314	4	160b 322 330	210		0060383141264
 No Name All Beef Hot Dogs	289	13.2	10.5	21.1	2.6	0	9.2	1079	4	250 262 316 326	38		0060383052959
 No Name Apple Juice from Concentrate	44	0	11.2	0	10	0	0	4	1		250	1	0060383030209
 No Name Baby dill Pickles	9	0.4	4.3	0	0	4.3		609	4	100 433	23		0060383674519
-No Name Beans Maple-Style	100	5	23.3	0.5	8.3	4.7	0.1	167	4	150a	300		0060383688707
-No Name Beans with Pork & Molasses	103	5.3	21.7	0.7	6.7	5.3	0.2	213	4		300		0060383122829
+No Name Beans Maple-Style	100	5	23.3	0.5	8.3	4.7	0.1	167	4	150a	300		0060383688707	cup:300
+No Name Beans with Pork & Molasses	103	5.3	21.7	0.7	6.7	5.3	0.2	213	4		300		0060383122829	cup:300
 No Name Chicken Hot Dogs	184	13.2	5.3	13.2	0	0	3.9	816	4	250 262 316 326	38		0060383172114
 No Name Chicken Noodle Condensed Soup	48	2.4	7.2	1.2	0	0	0.3	592	4	160a 627 631	125	1	0060383035402
-No Name Citrus pepper flaked light tuna	153	20	0	8.2	0	0	1.2	306	3		85		0060383780883
+No Name Citrus pepper flaked light tuna	153	20	0	8.2	0	0	1.2	306	3		85		0060383780883	can:85
 No Name Cream Cheese Spread	233	10	10	16.7	6.7	0	11.7	417	4	270 410 412 415	30		0060383092924
 No Name Crispy Skin-On Restaurant-Style Fried Potatoes	165	2.4	24.7	7.1	0	2.7	0.6	350	4	412			0060383704407
 No Name Cumin moulu	0	0	0	0	0		0	0	1				0060383714086
-No Name Deluxe Panzerotti	240	8	35	8	7.5	1.5	1.5	290	4	1102 160b 200 270 322 340 415 460 541	200		0060383694937
+No Name Deluxe Panzerotti	240	8	35	8	7.5	1.5	1.5	290	4	1102 160b 200 270 322 340 415 460 541	200		0060383694937	panzerotti:100
 No Name Dill Pickle Flavour Chips	540	6	58	32	2	4	3	800	4	260 262 296 552 627 631	50		0060383992484
 No Name Dipped Chocolate Chip Granola Bars	452	3.2	71	16.1	38.7	3.2	8.1	161	4	322 392 422	31		0060383157548
 No Name Fully Cooked Breaded Chicken Burgers	265	9.7	24.8	14.2	0.9	0.9	1.8	451	4	412	113		0060383213398
@@ -189,9 +189,9 @@ No Name Gaufrettes sucrées avec garniture crémeuse noisette	514	5.7	65.7	25.7	
 No Name Lemon Iced Tea	43	0	10.7	0	9.6	0	0	15	4	330 331	375	1	0060383144319
 No Name Lemonade	48	0	12.8	0	11.5	0	0	3	4		375	1	0060383126193
 No Name Medium Cheddar Cheese	300	30	3.3	16.7	0	0	11.7	700	4	160b	30		0060383152086
-No Name Medium Roast Ground Coffee	0	0	0	0	0	0	0	0	1		15		0060383037703
+No Name Medium Roast Ground Coffee	0	0	0	0	0	0	0	0	1		15		0060383037703	tbsp:7.5
 No Name Milk chocolate with hazelnuts	525	7.5	62.5	27.5	57.5	2.5	15	50	4	322 476	40		0060383003982
-No Name Onion Rice Crackers	400	6.7	83.3	5	0	0	0.7	317	4	392	30		0060383714369
+No Name Onion Rice Crackers	400	6.7	83.3	5	0	0	0.7	317	4	392	30		0060383714369	craquelin:2.1
 No Name Original Hot Dogs	237	13.2	7.9	15.8	0	0	5.3	1026	4	250 262 316 326	38		0060383017385
 No Name Oven-Ready Lasagna	353	14.1	74.1	1.2	3.5	3.5	0.5	6	1		85		0060383679194
 No Name Penne Rigate	365	11.8	78.8	1.8	2.4	4	0.5	0	1		85		0060383098315
@@ -199,21 +199,21 @@ No Name Pink Lemonade	40	0	10.9	0	10.1	0	0	4	4		375	1	0060383144302
 No Name Poudre de cari	0	0	0	0	0		0	0	1				0060383054021
 No Name Produit de fromage rapé avec parmesan	400	33.3	13.3	26.7	0	0	16.7	2133	4	460	15		0060383012014
 No Name Salted Tops Soda Crackers	421	8.3	66.7	12.5	4.2	12.5	4.2	662	4	500	24		0060383015817
-No Name Smooth Light Peanut Butter	540	13.3	46.7	33.3	6.7	6.7	6.7	300	3		15		0060383640538
+No Name Smooth Light Peanut Butter	540	13.3	46.7	33.3	6.7	6.7	6.7	300	3		15		0060383640538	tbsp:15
 No Name Sour Cream 0%	67	6.7	10	0	6.7	0	0	117	4	171 407 414 428 460 466	30	1	0060383014735
 No Name Stuffed manzanilla with pimento paste	133	0.7	6.7	13.3	0	1	2.7	1600	4	202 270 401 412	15		0060383093518
-No Name Vanilla crème-filled wafers	500	3.8	65.4	23.1	23.1	0	19.2	0	4	322 500	26		0060383022723
+No Name Vanilla crème-filled wafers	500	3.8	65.4	23.1	23.1	0	19.2	0	4	322 500	26		0060383022723	gaufrette:8.7
 No Name White Chocolate	550	7.5	60	30	57.5	0	17.5	100	4	322	40		0060383003968
 No nameSpicy chips No Name	520	6	58	30	4	4	2	900	4	160c 330 552 627 631	50		0060383021382
 No names Cheese Flavoured Crunchy Snacks	560	4	56	36	4	0	4	860	4	270 330 627 631	50		0060383660093
-Per 2 Slices 140 Bread (No Name Brown)	241	8.6	46.6	2.6	3.4	5.2	0.7	483	4	200 282 471	58		0060383022815
+Per 2 Slices 140 Bread (No Name Brown)	241	8.6	46.6	2.6	3.4	5.2	0.7	483	4	200 282 471	58		0060383022815	slice:29
 No Name 12 Eggs, Medium Size	143	12.1	1.1	9.9	0	0	3.3	126	1		91		0060383664152
 No Name Chicken flavour instant noodle soup	459	9.4	62.4	21.2	1.2	4.7	10.6	1600	4	306 621 627 631	85		0060383030094
 No Name Long grain parboiled rice	333	6.7	80	0	0	2.2	0	0	1		45		0060383008321
 No Name Apple Cider Vinegar	0	0	0	0	0	0	0	0	2			1	0060383047337
 No Name / Sans Nom • Loblaws Extra-Fine Egg Noodles	365	14.1	70.6	4.1	3.5	3.5	1.2		1				0060383080365
 No Name Beef flavour instant noodle soup	459	9.4	62.4	20	1.2	4.7	9.4	1741	4	150a 306 621 627 631	85		0060383030070
-No Name Hamburger Buns	267	8.9	48.9	3.3	4.4	2.2	0.7	467	4	200 282 471 481	45		0060383022921
+No Name Hamburger Buns	267	8.9	48.9	3.3	4.4	2.2	0.7	467	4	200 282 471 481	45		0060383022921	bun:45
 No Name Margarine	700	1	0	80	0		20	550	4	160b 202 322			0060383706975
 No Name Multi Colour Mini Marsh Mallows	333	3.3	83.3	0	43.3			67	4	428 450	30		0060383988173
 No Name Original Bread	259	8.6	50	2.6	3.4	1.7	0.7	466	4	200 282	58		0060383022846
@@ -221,7 +221,7 @@ No Name Red Wine Vinegar	0	0	0	0	0	0	0	13	2			1	0060383069131
 No Name Sans Nom • Loblaws Chocolate Chip Cookies	485	6.1	69.7	21.2	27.3	3	6.1	0	4	322 500 503	33		0060383779337
 No Name Sauce soya	67	6.7	13.3	0	13.3		0	5400	4	150c 211 270		1	0060383730352
 No Name Vanilla Ice Cream	74	0.5	13.8	1.6	10.1		1.1	53	4	407 412 415 433 471	188		0060383068172
-No Name Whole Wheat Bagels	259	9.4	50.6	1.8	0	0	0	0	4	1100 200 282	85		0060383007409
+No Name Whole Wheat Bagels	259	9.4	50.6	1.8	0	0	0	0	4	1100 200 282	85		0060383007409	bagel:85
 No Name Long Grain White Rice Riz Blanc à Grains Longs	185	3.7	44.4	0	0	0	0	0	-		180		0060383008338
 No Name Skim Milk Powder	360	36	52	0	52		0	420	-				0060383779139
 No Name Sultana raisins	325	5	80	0	67.5	5	0	12	3		40		0060383057930
@@ -230,47 +230,47 @@ No Namesans Nom Apple Juice from concentrate	45	0	11.5	0	10.5	0	0	5	-		200	1	006
 No Name Chewy Chocolate chip granola bars	417	4.2	79.2	8.3	25	4.2	1.2	188	4	322 392 422	24		0060383051921
 No Name Miniature Marshmallows	333	3.3	80	0	56.7		0	52	4	428			0060383988197
 No Name 100% Juoce Blend Orange - with Pulp	40	0.4	10	0	9.2	0	0	4			250	1	0060383091262
-No Name Bacon	340	14	4	30	4	0	12	840	3	250 316	50		0060383501105
+No Name Bacon	340	14	4	30	4	0	12	840	3	250 316	50		0060383501105	slice:25
 No Name Bagels	271	9.4	52.9	2.9	4.7	3.5	0.2	388	4	1100 200	85		0060383007386
-No Name Blueberry Bagels	280	8	58.7	2	8	2.7	0.5	387	4	200 282	75		0060383023959
+No Name Blueberry Bagels	280	8	58.7	2	8	2.7	0.5	387	4	200 282	75		0060383023959	bagel:75
 No Name Brisures de chocolat mi-sucré	533	6.7	66.7	26.7	60		16.7	0	4	322			0060383092856
 No Name Cheddar fort	367	23.3	3.3	30	0		20	833	4	160b			0060383006655
-No Name Chicken Strips Breaded Chicken Cutlettes	238	9.5	23.8	11.9	0	2.4	2.4	405			42		0060383213312
+No Name Chicken Strips Breaded Chicken Cutlettes	238	9.5	23.8	11.9	0	2.4	2.4	405			42		0060383213312	strip:42
 No Name Colorant à café	500	0	50	25	0		25	0	4	160b 322 340 471			0060383216771
 No Name Creme de champignion	50	1.7	5.8	2.5	0	0	0.3	667	4	627	120		0060383746421
-No Name Ham & Cheese Uncooked Stuaffed Breaded Chicken Breast Cutlettes	310	21	17	18	3	1	5	589	4	202 330 412	142		0060383681081
+No Name Ham & Cheese Uncooked Stuaffed Breaded Chicken Breast Cutlettes	310	21	17	18	3	1	5	589	4	202 330 412	142		0060383681081	morceau:142
 No Name Herbal tea	0	0	0	0	0	0	0	500					0060383025946
 No Name Marble Cheddar Cheese	300	30	3.3	16.7	0	0	11.7	700	4	160b	30		0060383175443
-No Name Melange a soupe	286	7.1	57.1	1.4	14.3	14.3	0	9429	4	627 631	7		0060383201241
-No Name Mozzarella râpé	333	26.7	6.7	23.3	0	0	16.7	733	4	235 460	30		0060383099350
-No Name Pitted Prunes	275	2.5	67.5	0	32.5	7.5	0	38		202	40		0060383057909
+No Name Melange a soupe	286	7.1	57.1	1.4	14.3	14.3	0	9429	4	627 631	7		0060383201241	pouch:28
+No Name Mozzarella râpé	333	26.7	6.7	23.3	0	0	16.7	733	4	235 460	30		0060383099350	de tasse:120
+No Name Pitted Prunes	275	2.5	67.5	0	32.5	7.5	0	38		202	40		0060383057909	cup:160
 No Name Spaghetti club size	365	11.8	79	1.8	2.4	4.7	0.5	0	1				0060383033712
-No Name Sweet Gherkin Pickles	117	1	30	0	26.7	3.3	0	417	4	100 140 173 433 520	30		0060383095574
-No Name White Pitas	300	12	60	1	2	2	0.4	300		282	50		0060383021160
-No Name Whole Green Beans	24	1.2	5.9	0	1.2	3.5	0	0	1		85		0060383867041
+No Name Sweet Gherkin Pickles	117	1	30	0	26.7	3.3	0	417	4	100 140 173 433 520	30		0060383095574	pickle:15
+No Name White Pitas	300	12	60	1	2	2	0.4	300		282	50		0060383021160	pita:50
+No Name Whole Green Beans	24	1.2	5.9	0	1.2	3.5	0	0	1		85		0060383867041	cup:113.3
 No Name / Sans nom • Loblaws Extra Broad Egg Noodles	365	14.1	70.6	4.1	3.5	3.5	1.2				85		0060383080372
-No Name 100% Whole Wheat Bread	240	9.3	48	2.7	4	5.3	0.7	480	-		75		0060383022853
+No Name 100% Whole Wheat Bread	240	9.3	48	2.7	4	5.3	0.7	480	-		75		0060383022853	slice:37.5
 No Name Black eyed peas	91	6.8	17	0.6	0	3.4	0	159			88	1	0060383674052
-No Name Breaded White Meat Chicken Strips	243	11.4	18.6	12.9		1.4	2.1	400			70		0060249004337
+No Name Breaded White Meat Chicken Strips	243	11.4	18.6	12.9		1.4	2.1	400			70		0060249004337	strip:35
 No Name Caesar dressing	333	3.3	3.3	33.3	3.3	0	5	800	-				0060383985011
 No Name Chip sel et vinaigre	520	6	56	32	2	4	5	820	2				0060383141646
 No Name Lasagne à la viande	99	5.7	14.1	2.4	2.7	1.2	1.2	267	4	150a 322 330			0060383898700
 No Name Marble famer’s cheese	333	23.3	3.3	26.7	0		16.7	733	4	160b			0060383866044
-No Name Microwave Popping Corn	390	7.3	53.7	19.5	0	9.8	9.8	293	-		41		0060383002466
+No Name Microwave Popping Corn	390	7.3	53.7	19.5	0	9.8	9.8	293	-		41		0060383002466	sac:82
 No Name Minced Ginger	0	0	0	0	0	0	0	0	-				0060383993559
 No Name Mixed Vegetables	53	2.4	12.9	0	3.5	3.5	0	40	-				0060383867003
 No Name Mozza	300	30	3.3	20	0	0	11.7	667	4				0060383152819
-No Name Nutmeg, Ground	504	5.3	28.5	36.3	3	20.8	25.9	16					0060383054151
+No Name Nutmeg, Ground	504	5.3	28.5	36.3	3	20.8	25.9	16					0060383054151	tsp:2
 No Name Shredded nacho cheese blend	333	23.3	3.3	26.7	0		16.7	768	-				0060383736446
 No Name Sliced peaches	42	0.6	10.8	0	8.4		0		-			1	0060383644352
 No Name Smoked Pork Sausages	330	14	3	29	2	0	11	3880	-				0060383081256
-No Name Thin Crust Deluxe Pizza	205	6.3	29.8	7.3	2.9	2.4	2.9	371	4	1100	205		0060383072025
+No Name Thin Crust Deluxe Pizza	205	6.3	29.8	7.3	2.9	2.4	2.9	371	4	1100	205		0060383072025	pizza:410
 No Name Tomato juice	20	0.8	4.4	0	2.8	0.8	0	212	-		250	1	0060383018504
-No Name Whole tomatoes	16	0.8	4	0	2.4	0.8	0	184	4		125	1	0060383010072
+No Name Whole tomatoes	16	0.8	4	0	2.4	0.8	0	184	4		125	1	0060383010072	cup:250
 No Name Whole whear flour	333	13.3	73.3	1.7	0	6.7	0	0	1	1100			0060383018917
 No name Sliced blanched almonds	633	20	20	53.3	3.3	10	3.3	17	-		30		0060383019006
 No Name Cheddar Bacon potato chips	520	6	58	30	2		2	800	4	160c 270 327 330			0060383021375
-No Name Cheddar Cheese Slices	300	15	15	17.5	5	0	12.5	1400	4	1104 160b 202 322 330 407 466	20		0060383163105
+No Name Cheddar Cheese Slices	300	15	15	17.5	5	0	12.5	1400	4	1104 160b 202 322 330 407 466	20		0060383163105	tranche:20
 No Name Chicken Strips	238	9.5	23.8	11.9	0	2.4	2.4	405	4	412			0060383213343
 No Name Confiture de framboise	333	0.7	86.7	0	53.3		0	0	4	330 440			0060383678678
 No Name Cream of celery condensed soup	72	1.6	8.8	3.2	0.8	0.8	0.4	504	4	171	125		0060383059637
@@ -278,14 +278,14 @@ No Name Pretzels en batonnet	380	10	82	2	2	2	0.6	1080	4	503 524			0060383012854
 No Name Saucisson à L'ail	240	12	7	18	1		6	970	4	250 262 316 326 330			0060383475208
 No Name original English muffins	215	7.7	43.1	1.5	1.5	3.1	0.6	354	4	200 223 282 297 341 481			0060383009205
 No Name Chocolate Ice Cream	74	0.5	13.8	1.6	10.6	0.5	1.1	40	4	407 412 415 433 471	188	1	0060383068158
-No Name Medium Size Eggs	143	12.1	1.1	9.9	0	0	3.3	126	-		91		0060383093976
-No Name Farine tout usage	333	13.3	73.3	0		3.3			-		30		0060383008024
+No Name Medium Size Eggs	143	12.1	1.1	9.9	0	0	3.3	126	-		91		0060383093976	medium egg:45.5
+No Name Farine tout usage	333	13.3	73.3	0		3.3			-		30		0060383008024	cup:120
 No Name Garlic Sausage	250	14	4	20	3	0	8	1160					0060383045999
 No Name Jus de lime	0	0	0	0	0		0	0		211			0060383170431
 No Name Lemon Jelly Powder	381	9.5	90.5	0	85.7		0	452	4	102 297 355 428			0060383038311
 No Name Low Fat Old Cheddar Cheese	300	30	3.3	16.7	0	0	11.7	700	-		30		0060383175467
 No Name Marmelade trois fruits avec pectine	333	0	86.7	0	53.3		0	0	-			1	0060383678692
-No Name Mozzarella Cheese Slices	368	23.7	2.6	28.9	2.6		18.4	658	4		38		0060383075255
+No Name Mozzarella Cheese Slices	368	23.7	2.6	28.9	2.6		18.4	658	4		38		0060383075255	slice:19
 No Name Neapolitan Chocolate, Vanilla And Strawberry Flavoured Ice Milk	74	0.5	14.4	1.6	9.6		1.1		4	162 407 412 415 433			0060383132828
 No Name Pizza Sauce	50	1.7	11.7	0	5	3.3	0	417	-		60	1	0060383654375
 No Name Plum Sauce	150	0.3	36.7	0	30		0	117	4				0060383987053
@@ -296,9 +296,9 @@ No Name 68% Vegetable Oil Margarine	600	1	0	70	0		15	350	2				0060383891237
 No Name Beef Consommé Condensed	12	2.4	0.8	0	0.8		0	736	-			1	0060383035433
 No Name Boisson aux pommes	40	0	10.4	0	9.6	0	0	4					0060383997830
 No Name Boisson aux raisins	35	0	9	0	8.5	0	0		-				0060383728779
-No Name Breaded White Meat Chicken Dino Nuggets	219	9.4	20.3	12.5	0	1.6	1.6	344	-		64		0060249010109
+No Name Breaded White Meat Chicken Dino Nuggets	219	9.4	20.3	12.5	0	1.6	1.6	344	-		64		0060249010109	nugget:21.3
 No Name Canola Oil	800	0	0	90	0		5	0	2				0060383695156
-No Name Chicken Nuggets	241	9.3	24.1	13	0	1.9	1.9	407	-		54		0060383213350
+No Name Chicken Nuggets	241	9.3	24.1	13	0	1.9	1.9	407	-		54		0060383213350	nugget:27
 No Name Chocolate Baking Crumbs	429	9.5	71.4	11.9	28.6	4.8	4.8	333	-				0060383869731
 No Name Chocolate Chip Waffles	300	5.7	45.7	10	11.4		2.9	443	-				0060383987701
 No Name Cinnamon Sticks	0	0	0	0	0		0	0	-				0060383054281
@@ -311,13 +311,13 @@ No Name Fromage	300	30	3.3	16.7	0		11.7	700	-				0060383152857
 No Name Fruit salad with cherries	75	0.9	17.8	0	16.8	0.9	0		-			1	0060383722722
 No Name Green Peas	59	4.7	14.1	0	4.7		0	71	-				0060383101411
 No Name Ham cooked	100	16	2	4	2	0	1	860	-				0060383195250
-No Name Hot Dog Buns	110	4	21	1.5	2	1	0.4	190	-		45		0060383679613
-No Name Italian Thick Sliced Bread	239	7	49.3	2.8	2.8	4.2	1.4	437	-		71		0060383076269
-No Name Knackwurst Smoked Pork Sausage	248	12.4	4.4	20.4	1.8	0	7.1	796	-		113		0060383081263
+No Name Hot Dog Buns	110	4	21	1.5	2	1	0.4	190	-		45		0060383679613	bun:45
+No Name Italian Thick Sliced Bread	239	7	49.3	2.8	2.8	4.2	1.4	437	-		71		0060383076269	tranche:35.5
+No Name Knackwurst Smoked Pork Sausage	248	12.4	4.4	20.4	1.8	0	7.1	796	-		113		0060383081263	saucisse:113
 No Name Lait evapore	67	6.7	6.7	2	6.7		1.3	100	-				0060383196370
-No Name Marble Cheddar - Light	300	30	3.3	16.7	0	0	11.7	700	-		30		0060383991357
-No Name Mashed Butternut Squash	41	1.2	10.6	0	2.4	3.5	0	0	-		85		0060383038366
-No Name Medium Cheddar Cheese Slices	395	23.7	2.6	31.6	2.6	0	21.1	763	-		38		0060383075248
+No Name Marble Cheddar - Light	300	30	3.3	16.7	0	0	11.7	700	-		30		0060383991357	cm cube:10
+No Name Mashed Butternut Squash	41	1.2	10.6	0	2.4	3.5	0	0	-		85		0060383038366	de tasse:255.3
+No Name Medium Cheddar Cheese Slices	395	23.7	2.6	31.6	2.6	0	21.1	763	-		38		0060383075248	slice:19
 No Name Melange de panure	417	8.3	75	8.3	0		0	2917	-				0060383214531
 No Name Mozzarella	342	23.7	2.6	26.3	0		15.8	816	-				0060383061364
 No Name Peanut Oil	800	0	0	90			15		2		10	1	0060383676490
@@ -332,32 +332,32 @@ No Name Riz blanc à grains longs	333	6.7	80	0	0	2.2	0	0	-				0060383668815
 No Name Riz etuvé a grains longs	354	6.2	81.2	0	0		0	0	-				0060383675363
 No Name Social Tea Biscuits	419	6.5	77.4	11.3	16.1		1	387	4	175 500 503			0060383691882
 No Name Thompson seedless raisins	300	2.5	77.5	0	65	1	0	25	-		40		0060383057923
-No Name Unbleached All-purpose Flour	367	13.3	76.7	0	0	3.3	0	0	-		30		0060383186326
+No Name Unbleached All-purpose Flour	367	13.3	76.7	0	0	3.3	0	0	-		30		0060383186326	cup:120
 No Name Variety Pack Stirred Yogurt	70	3	14	0	11		0	40	-				0060383050016
 No Name Walnut Halves	700	16.7	13.3	66.7	3.3	6.7	6.7	0	-				0060383016371
 No Name Whole Hearts Of Palm	28	2.4	4.8	0.4	1.6		0	376	-				0060383693466
-No Name flaked light tuna spicy Thai chili	82	16.4	9.1	1.8	5.5	0	0.4	382	-		55		0060383780876
+No Name flaked light tuna spicy Thai chili	82	16.4	9.1	1.8	5.5	0	0.4	382	-		55		0060383780876	can:82.5
 No Name shredded cheddar & Monterey Jack cheese blend	367	23.3	3.3	30	0		20	767	-				0060383099343
-No Name sourdough English muffins	231	9.2	43.1	2.3	1.5	3.1	0.6	354	4	200 282 297 341 471	65		0060383009373
+No Name sourdough English muffins	231	9.2	43.1	2.3	1.5	3.1	0.6	354	4	200 282 297 341 471	65		0060383009373	muffin:65
 No name popcorn	390	7.3	53.7	19.5	0		9.8	293	-				0060383002459
 No Name Crackers & cheese	379	10.3	44.8	17.2	10.3		5.2	862	4	1101 160b 200 270 341 392 415 500 503			0060383151126
 No Name Simili-bacon	357	42.9	28.6	14.3	0		0	1929	4	101 127 150 150c 322			0060383993153
 No Name Tomates	16	0.8	1.7	0.3	1.7	1.4	0	3	-		1130		0060383076306
-No Name Yyyy	236	12.7	5.5	18.2	0	1.8	5.5	891	4	250	55		0060383007430
+No Name Yyyy	236	12.7	5.5	18.2	0	1.8	5.5	891	4	250	55		0060383007430	slice:27.5
 No Name Marinated quatered artichoke hearts	64	2.4	6.4	4	0.8	2.4	0.8	440	-		125	1	0060383697075
 Sans nom-No Name • Loblaws Black Tea	1	0.1	0.2	0	0		0	0	-				0060383002350
-No Name Beef Meatballs	250	16.7	11.7	15	1.7	1.7	5.8	467	4		60		0060383059071
+No Name Beef Meatballs	250	16.7	11.7	15	1.7	1.7	5.8	467	4		60		0060383059071	meatball:15
 No Name Chili sauce	133	2	33.3	0	26.7		0	1533	-				0060383705695
-No Name Marble Shredded Farmer's Cheese	333	23.3	3.3	26.7			16.7	733	-		30		0060383223724
+No Name Marble Shredded Farmer's Cheese	333	23.3	3.3	26.7			16.7	733	-		30		0060383223724	cup:120
 No Name Apple Juice	44	0	11.2	0	9.6		0		-				0060383887537
 No Name Beef Burgers	292	12.4	3.5	23.9	0.9		11.5	381	-				0060383373337
 No Name Bouillon concentré poulet	150	2	40	0	10		0	8000	-				0060383022471
-No Name Broad Egg Noodles	365	14.1	70.6	4.1	3.5	3.5	1.2	12	-		85		0060383008802
+No Name Broad Egg Noodles	365	14.1	70.6	4.1	3.5	3.5	1.2	12	-		85		0060383008802	cup:56.7
 No Name Buttermilk Pancakes	231	5.1	42.3	5.1	10.3		0.6	410	-				0060383987787
 No Name Chewy choco granola bar	385	3.8	76.9	7.7	30.8	3.8	1.5	173	-				0060383125196
 No Name Coffee cream	133	2.7	6.7	10	6.7		6.7	100	-				0060383705206
-No Name Cream Cheese Product With Herbs And Roasted Garlic	267	6.7	10	23.3	6.7		15	433	-		30		0060383187859
-No Name Cream Cheese With Herbs and Roasted Garlic	233	6.7	10	16.7	6.7	0	10	433	-		30		0060383187866
+No Name Cream Cheese Product With Herbs And Roasted Garlic	267	6.7	10	23.3	6.7		15	433	-		30		0060383187859	tbsp:15
+No Name Cream Cheese With Herbs and Roasted Garlic	233	6.7	10	16.7	6.7	0	10	433	-		30		0060383187866	tbsp:15
 No Name Cream Of Chicken Condensed Soup	64	2.4	8	2.4	0	0	0.8	520	-		125	1	0060383746445
 No Name Cream cheese	200	10	10	13.3	10		8.3	450	-				0060383187842
 No Name Cut Green Beans	15	1	4	0	0	0	0	340	-				0060383042547
@@ -376,83 +376,83 @@ No Name Mild cheddar cheese	367	23.3	3.3	30	0	0	20	833	-				0060383674458
 No Name Mini cups	333	6.7	88.9	0	0		0	111	-				0060383202606
 No Name Mirepoix melange spéciale de legume	24	1.2	5.9	0	3.5		0	53	-				0060383187279
 No Name Mélange caramel écossais	400	0	93.3	0	73.3	0	0	500	-				0060383205898
-No Name Old Cheddar Cheese Slices	421	23.7	2.6	34.2	2.6	0	23.7	842	-		38		0060383075262
+No Name Old Cheddar Cheese Slices	421	23.7	2.6	34.2	2.6	0	23.7	842	-		38		0060383075262	slice:19
 No Name Olives reines espagnoles	100	2	6.7	6.7	0	0	2	1533	-				0060383012205
 No Name Peach Beverage	40	0	9.6	0	8.8		0	40	-				0060383997823
-No Name Peach Drink Mix	400	0	95	0	95				-		20		0060383073824
+No Name Peach Drink Mix	400	0	95	0	95				-		20		0060383073824	tsp:5
 No Name Peach Slices In Water	27	0.6	6.6	0	5.4	1.2	0		-				0060383200022
 No Name Pear Halves In Water	36	0.6	9.6	0	4.8		0		-				0060383200039
 No Name Peas Assorted Sizes	40	3.2	8	0.4	2.4	2.4	0	88	-		125	1	0060383673994
 No Name Peppermint herbal tea	0	0	0	0	0	0	0	667	-				0060383025915
-No Name Pigs In A Blanket Mini Weiner's Puff Pastry	303	9.2	21.1	21.1	1.3	1.3	7.9	763	-		76		0060383070687
+No Name Pigs In A Blanket Mini Weiner's Puff Pastry	303	9.2	21.1	21.1	1.3	1.3	7.9	763	-		76		0060383070687	piece:19
 No Name RN- Medium Shells Pasta	365	11.8	78.8	1.8	2.4	4.7	0.5		-		85		0060383081188
 No Name Sans nom Suisse	368	26.3	2.6	28.9	0		18.4	421	-				0060383061371
-No Name Sliced Almonds	633	20	20	53.3	3.3	10	3.3	17	-		30		0060383643881
+No Name Sliced Almonds	633	20	20	53.3	3.3	10	3.3	17	-		30		0060383643881	cup:90.9
 No Name Sliced Pickled Beets	67	1	16.7	0	13.3	3.3	0	183	-		30		0060383674977
-No Name Sour Pickled Onions	16	0.7	3.3	0	3.3	3.3		667	-		30		0060383781156
+No Name Sour Pickled Onions	16	0.7	3.3	0	3.3	3.3		667	-		30		0060383781156	onion:4.3
 No Name Tartinade au fromage à la crème avec fines herbes et ail rôti	267	6.7	10	23.3	6.7		15	433	-				0060383142438
 No Name Thousand Island Dressing	267	0.7	20	20	16.7	0	3.3	933	-		30	1	0060383985028
-No Name Vegetable & Beef Cantonese Style Egg Rolls	175	7	29.8	4.4	5.3	1.8	0.7	368	-		57		0060383072308
+No Name Vegetable & Beef Cantonese Style Egg Rolls	175	7	29.8	4.4	5.3	1.8	0.7	368	-		57		0060383072308	egg roll:57
 No Name White rice long grain	333	6.7	80	0	0	2.2	0	0	-				0060383669638
 No Name Whole Mushrooms	20	1.6	3.2	0	0		0	216	-				0060383047603
 No Name Naturally Imperfect Red Potatoes	70	2	16	0.1	1	2			-		100		0060383199821
-Nama Udon Nouilles Udon	145	5	30.5	0.8	0.5	1	0.1	185	-		200		0871392007782
-No Name Cheesy Garlic Fingers	311	9.7	37.8	13.8	2.6	2	5.1	342	-		196		0060383089221
-No Name Lemonade Drink Mix	400	0	95	0	95				-		20		0060383073831
-No Name Milk Chocolate And Almond	525	7.5	62.5	27.5	52.5	2.5	15	62	-		40		0060383058012
-No Name Orange Juice Box	35	0	9	0	9	0	0	5	-		200	1	0060383080105
+Nama Udon Nouilles Udon	145	5	30.5	0.8	0.5	1	0.1	185	-		200		0871392007782	emballage:200
+No Name Cheesy Garlic Fingers	311	9.7	37.8	13.8	2.6	2	5.1	342	-		196		0060383089221	pizza:293.9
+No Name Lemonade Drink Mix	400	0	95	0	95				-		20		0060383073831	tsp:5
+No Name Milk Chocolate And Almond	525	7.5	62.5	27.5	52.5	2.5	15	62	-		40		0060383058012	square:4
+No Name Orange Juice Box	35	0	9	0	9	0	0	5	-		200	1	0060383080105	container:200
 No Name Pumpkin Pureee	32	0.8	8	0.3	3.2	3.2	0	4	-		125	1	0060383089818
-no name Italian Bun	268	9.8	54.5	1.8	3.6	1.8			-		112		0060383077815
+no name Italian Bun	268	9.8	54.5	1.8	3.6	1.8			-		112		0060383077815	bun:112
 Crispy Namak Para	600	7.5	42.5	45	0	2.5	5	600	-				0627265010751
 Matri (Namak Para)	600	10	43.3	43.3	0		6.7	700	-				0620514101521
 Nam Holdings Alka 65, Alkaline Water + Electrolytes	0	0	0	0				0	1	501	240	1	0865068000153
-Pichai Fish-Sauce Nam pla	67	13.3	6.7	0	6.7	0	0	315	4	150c 260 330	15	1	8850213102006
-Haldiram Snacks Pvt Plain Bhujia Namkeen	571	20	31.4	40	0	5.7	10	0	3		35		8904063230171
+Pichai Fish-Sauce Nam pla	67	13.3	6.7	0	6.7	0	0	315	4	150c 260 330	15	1	8850213102006	tbsp:15
+Haldiram Snacks Pvt Plain Bhujia Namkeen	571	20	31.4	40	0	5.7	10	0	3		35		8904063230171	cup:35
 No Name Craquelins sandwich	500	6.7	60	26.7	10	3.3	6.7	733	-		30		0060383003708
 Namaste Foods Organic yellow cake mix	349	2.3	86	0	44.2	0	0	977	4	336 500	43		0850403000592
-No Name Fettucine	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1		85		0060383781729
+No Name Fettucine	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1		85		0060383781729	package:935
 Royce Nama Chocolate	480	5.3	34.7	36	32.4	1.6	24	52	4		8		4903379020548
-Oyster Original Nam Pla	67	13.3	6.7	0	6.7		0	7932	3		15	1	8850213107506
+Oyster Original Nam Pla	67	13.3	6.7	0	6.7		0	7932	3		15	1	8850213107506	tbsp:15
 Jfc Nama Wakame Salted Seaweed	62	5	10	0		10		9			40		0011152003405
 Namdong Beef flavour instant noodle with a sachet of chilli mix	454	8.2	59	19.3	1.1	1	0.5	360	4	101 330 412 451 500 508 621 627 631	83		8721201997471
 Namdong Chicken Jjigae K-noodles	90	1.9	13.2	3	0.6		0.3	262	4	101 270 330 412 508 621 627 631	570		8721317713071
-Gold Mine Natural Organic nama shoyu	67	6.7	6.7	0	0		0	1920	3		15	1	0707881351015
-Maesri Thai Noodle Sauce (Namya)	57	0.5	12.1	0.6	0	0	0	307	4	621	57		8850539240482
-Namaste Foods Organic perfect flour blend	326	2.2	73.9	0	0	6.5	0	87	4	415	46		0850403000288
-Namaste Foods Perfect Flour Blend	348	6.5	80.4	2.2		4.3		33	4	415	46		0850403000240
+Gold Mine Natural Organic nama shoyu	67	6.7	6.7	0	0		0	1920	3		15	1	0707881351015	tbsp:15
+Maesri Thai Noodle Sauce (Namya)	57	0.5	12.1	0.6	0	0	0	307	4	621	57		8850539240482	tbsp:14.2
+Namaste Foods Organic perfect flour blend	326	2.2	73.9	0	0	6.5	0	87	4	415	46		0850403000288	cup:138.1
+Namaste Foods Perfect Flour Blend	348	6.5	80.4	2.2		4.3		33	4	415	46		0850403000240	tbsp:9.2
 No Name Mélange de fruits	43	0.7	11.4	0	8.6	1.4	0	0	-		140		0060383022761
 Namaste Foods Waffle & pancake mix	306	4.1	71.4	0	2	2	0	653	3	306 336 500	49		0850403000059
-Namprik Maesri Spring Rolls Sauce	233	0	53.3	0	23.3						30	1	8850539000024
-No Name Thin crust cheese pizza	251	11.5	32.2	8.7	3.8	2.2	3.8	432	4	1100	183		0060383063719
-Namaste Foods Arrowroot Starch	344	0	87.5	0	0	3.1	0	0	3		32		0850403000325
-Namaste Foods Organic sorghum flour	353	11.8	73.5	2.9	0	8.8	0	0			34		0850403000424
-No Name Cheddar & bacon beef steak burgers, cheddar & bacon	283	18.6	0.9	22.1	0	0	9.7	354	4	202 235 250 316 460	113		0742158147175
-No Name Salmon Fillets	261	16.2	0.7	19	0	0	2.5	437	4	330	142		0742158788637
+Namprik Maesri Spring Rolls Sauce	233	0	53.3	0	23.3						30	1	8850539000024	tbsp:15
+No Name Thin crust cheese pizza	251	11.5	32.2	8.7	3.8	2.2	3.8	432	4	1100	183		0060383063719	pizza:366
+Namaste Foods Arrowroot Starch	344	0	87.5	0	0	3.1	0	0	3		32		0850403000325	cup:128
+Namaste Foods Organic sorghum flour	353	11.8	73.5	2.9	0	8.8	0	0			34		0850403000424	cup:136
+No Name Cheddar & bacon beef steak burgers, cheddar & bacon	283	18.6	0.9	22.1	0	0	9.7	354	4	202 235 250 316 460	113		0742158147175	patty:113
+No Name Salmon Fillets	261	16.2	0.7	19	0	0	2.5	437	4	330	142		0742158788637	fillet:142
 Duonos Namai Pyragas "Medutis"	167	0	6.7	16.7	6.7	0	1.7	1200	-				00307680
-No Name Berry Blend	43	0.7	11.4	0.4	6.4	2.9	0	0	-		140		0060383057640
+No Name Berry Blend	43	0.7	11.4	0.4	6.4	2.9	0	0	-		140		0060383057640	cup:140
 No name light cream cheese	200	10	10	13.3	10	0	8.3	450	4	270 407 410 412 415	30		0060383030452
 No Name Pizza croûte mince	246	10.9	30.9	9.1		3			-		175		0060383063726
 Bon Aqua Coca-Cola Company product (specific product name obscured)	42	0	10.6	0					-		100		8656021373184
-No Name Italian Meatbalks	267	13.3	11.7	18.3	1.7	1.7	6.7	433	4		60		0060383059088
+No Name Italian Meatbalks	267	13.3	11.7	18.3	1.7	1.7	6.7	433	4		60		0060383059088	meatball:15
 Shirakiku Udon cup nama sanukiya	290	7	64	1	3	3	0	1520	-				0074410551667
-Namdong Creamy Cheese K-Noodles Flavour	137	2.5	18.6	5.6	1.4	1	0.7	669	-		284		8721317700033
+Namdong Creamy Cheese K-Noodles Flavour	137	2.5	18.6	5.6	1.4	1	0.7	669	-		284		8721317700033	pot:284
 Paldo Namja ramyun new korean hot ramen ounce packs	417	8.7	67	12.2	2.6	6.1	6.1	1609	-		115		0648436100736
 Raju Namkeen Surati Garhiya	567	7.7	52	36.7	0	2	24.7	1300	-		30		8904214505226
 Select & Go Naminės salotos	167	2.9	8.7	14	2.1		1.4	1	-		100		4056489083764
 Raju Namkeen Bhatha Kani	494	15.9	53.6	24	0	1.1	11.6	1141	-		28		8904214500078
-Jollibee Namkeen Chak Boom Tomato	500	5	62.5	25	12.5	2.5	12.5	600	-		40		8906069611466
-No Name Portuguese bun	353	12.9	65.9	3.5	1.2	3.5	0.5	906	-		85		0058857056152
+Jollibee Namkeen Chak Boom Tomato	500	5	62.5	25	12.5	2.5	12.5	600	-		40		8906069611466	pack:40
+No Name Portuguese bun	353	12.9	65.9	3.5	1.2	3.5	0.5	906	-		85		0058857056152	bun:85
 Namkeen	494	10.6	63.5	17.6	10.6	7.1	10.6	459	-				8906010505318
 Organic Nam Hom Coconut Water	27	0	6.7	0	5.5	0	0		-				0889568000727
 Namdong Beef Jjigae	98	1.8	13	4.1		0.8	0.4		-				01091564
 Famous Names Signature Collection	453	3.7	51	22	44		13	8	4	1103 322 476 524	100		5055037002737
 Haldiram Dal biji namakeen	540	15.6	45.4	32.9	0	6.2	13.7	388	4	141			8904004401226
-No Name whole wheat English muffins	213	8	42.7	2	2.7	5.3	0.5	360	-		75		0060383009397
-No Name California blend mixed vegetables	24	1.2	5.9	0	2.4	2.4	0	35	1		85		0060383032586
+No Name whole wheat English muffins	213	8	42.7	2	2.7	5.3	0.5	360	-		75		0060383009397	muffin:75
+No Name California blend mixed vegetables	24	1.2	5.9	0	2.4	2.4	0	35	1		85		0060383032586	cup:113.3
 No Name / Sans Nom • Loblaws Tomato Sauce	42	1.7	10	0	5	3.3	0	330	3	330	60	1	0060383035495
 No Name Apple Pie Filling	120	0.6	30.1	0	24.1	1.2	0		4	315 330		1	0060383101121
 No Name Luncheon Meat	218	14.5	5.5	14.5	0	0	2.7	1055	4	250 316	55		0060383045685
-No Name Mortadella	309	18.2	1.8	25.5	1.8	0	9.1	1091	4	250 262 316 326 450	45		0060383018825
+No Name Mortadella	309	18.2	1.8	25.5	1.8	0	9.1	1091	4	250 262 316 326 450	45		0060383018825	slice:22.5
 No Name Pepperoni - Smoked, Sliced	77	6	2	5	0	0		325	4	250 262 316 326 450	45		0060383115289
 No Name Slow-Cooked Style Beans With Pork & Molasses	103	5.3	21.3	0.7	6	5.3	0.2	157	4		300		0060383789619
 No Name Peach halves	54	0.6	13.2	0	10.8	0.6	0		4	175 330		1	0060383644345
@@ -466,69 +466,69 @@ No name Rosemary leaves	0	0	0	0	0		0	0	1				0060383054267
 No name Thyme Leaves	107	5.6	10.5	1.7	1.1	14	0.5	9	1				0060383714123
 No Name Instant coffee	0	0	0	0	0	0	0	10	1		4		0060383848408
 EverFresh Namkeen	584	11	43.5	40.7	0						400		8958901259015
-No Name Ground almonds / Amandes moulues	633	20	8.8	53.3	3.3	10	3.3	17			30		0060383644024
+No Name Ground almonds / Amandes moulues	633	20	8.8	53.3	3.3	10	3.3	17			30		0060383644024	cup:120
 No Name Pizza Mozzarella Cheese / Fromage	367	23.3	3.3	26.7	0		16.7	308	4				0060383152888
 No Name Vanilla Pudding	111	1	19.2	3	14.1	0	1	121	4	481	99		0060383665708
 No Name Vinaigrette ranch légère	200	1	20	13.3	6.7		1.7	900	2			1	0060383030636
 No Name pasta - Bow ties	365	11.8	78.8	1.8	2.4	4.7	0.5	0	1				0060383081249
-Nam Fruits Crispy Banana Chips	460	2	70	20	50	20	16	50			50		0628774012106
-Nam Fruits Crispy Jackfruit Chips	460	4	64	20	52	8	14	0			50		0628774012090
+Nam Fruits Crispy Banana Chips	460	2	70	20	50	20	16	50			50		0628774012106	cup:100
+Nam Fruits Crispy Jackfruit Chips	460	4	64	20	52	8	14	0			50		0628774012090	piece:3.6
 Marks & Spencer Nam pla fish sauce	55	5.1	8.6	0.1	7.5	0.5	0.1	7474			15	1	00568371
 No Name Butterscotch	121	2	22.2	3	17.2	0	1	111	4	481			0060383665692
-No Name Cheese Smoked Pork Sausages	257	13.3	3.5	21.2	1.8	0	8	780	4	250 262 316 326 500	113		0060383081232
+No Name Cheese Smoked Pork Sausages	257	13.3	3.5	21.2	1.8	0	8	780	4	250 262 316 326 500	113		0060383081232	sausage:113
 No Name Dill pickle flavour potato crisps	520	6	56	32	2	4	4	820	4	260 262 296 330 334 471 627 631			0060383142827
-No Name French onion sour cream dip	167	3.3	6.7	13.3	3.3		8.3	467	4	202 331 407 410	30		0060383130169
+No Name French onion sour cream dip	167	3.3	6.7	13.3	3.3		8.3	467	4	202 331 407 410	30		0060383130169	tbsp:15
 No Name Fruit punch drink mix	400	0	100	0	95	0	0	0	4	162 296 330			0060383126438
 No Name Jus d’orange	44	0.8	10.4	0	8	1	0	3	1				0060383166908
 No Name Pickled Chunk beets	67	1	16.7	0	13.3		0	183	-			1	0060383674984
 No Name Pommes de terre rissolées	141	2.4	23.5	5.3	0	2	0.5	24	4		85		0060383683948
 No Name Shrimp flavoured oriental noodles and soup mix	459	10.6	65.9	16.5	2.4	3.5	8.2	1635	4	306 627 631	85		0060383030100
 No Name Tortilla Chips Nacho Cheese	520	6	62	28	4	6	3	620	4	160b 160c 270			0060383183066
-No Name Walnut Pieces	700	16.7	13.3	66.7	3.3	6.7	6.7				30		0060383018443
+No Name Walnut Pieces	700	16.7	13.3	66.7	3.3	6.7	6.7				30		0060383018443	cup:120
 Null No Name Marble Cheese Stick	286	28.6	0	16.7			9.5	571	4	160b	21		0060383736804
 Sans nom No Name Banana Pudding	111	1	19.2	3.5	14.1		1	141	4	481			0060383671594
 No Name Cacao	400	20	40	20	0	20	10	0					0060383193829
 No Name Cornichon sucrés	117	1	30	0	26.7	3.3	0	417	4	100 140 433			0060383735265
 No Name Diced potatoes	60	1.8	13.8	0	0	1.8	0	204				1	0060383719661
 No Name Fat-Free Cottage Cheese	72	12	5.6	0	5.6	0	0	224	4	171 290 330 407 412 471			0060383132408
-No Name Frozen Blueberries	50	0.4	12.5	0.6	8.8	2.5	0	0	-		80		0060376062880
+No Name Frozen Blueberries	50	0.4	12.5	0.6	8.8	2.5	0	0	-		80		0060376062880	cup:160
 No Name Granulated Sweetener	391	0	97.8	0	97.8	0	0	2	4	955			0060383126711
 No Name Medium Grain Calrose Rice	356	6.7	80	0	80	0	0	0	-		50		0060383696924
 No Name Naturally Imperfect Strawberries	35	0.7	9.3	0	4.3	2.1			-		140		0060383093129
-Nam Fruits Dried Mango Slices	325	2.5	77.5	0	62.5	7.5	0	88	-		40		0628774012083
+Nam Fruits Dried Mango Slices	325	2.5	77.5	0	62.5	7.5	0	88	-		40		0628774012083	slice:13.3
 No Name Neapolitan Ice Cream	74	1.1	13.8	1.6	9.6	0	1.1	48	4	407 412 415 433 471	188	1	0060383068165
-No Name Noix de coco rapée sucrée	533	3.3	53.3	33.3	33.3	13.3	30	100	3	1520	15		0060383657505
+No Name Noix de coco rapée sucrée	533	3.3	53.3	33.3	33.3	13.3	30	100	3	1520	15		0060383657505	tbsp:7.5
 No Name Ripple Cut Potato Chips Sour Cream & Onion Flavour	500	6	60	28	4		2	620	4	270 296 330			0060383044145
 No Name Sweet and Sour Sauce	167	0	40	0	36.7	0.2	0	117	4	160a 211 330	30	1	0060383789046
 No Name Crispy Rice Marshmallow Squares	409	4.5	81.8	6.8	40.9		2.3	273	4	322 330 406 422			0060383083274
 No Name Crème a café	133	2.7	6.7	10	6.7	0	6.7	100					0060383204815
-No Name Diced Onions	18	0.6	4.7	0	2.4	2.4	0	12	-		85		0060383181727
+No Name Diced Onions	18	0.6	4.7	0	2.4	2.4	0	12	-		85		0060383181727	cup:170
 No Name Fig Bars	375	3.1	75	6.2	37.5		3.1	375	4	322			0060383192587
 No Name Hashbrowns	141	2.4	23.5	5.3	0	2.4	0.5		4				0060383890773
 No Name Mandarin Oranges In Light Syrup	84	0.5	19.6	0	16.8	0	0			330			0060383722685
 No Name Marble Cheddar Cheese Slices	368	21.1	2.6	31.6	2.6		21.1		4	160b	38		0060383075231
-No Name Maria biscuits	433	6.7	80	10	20	3.3	5	300	-		30		0060383996604
+No Name Maria biscuits	433	6.7	80	10	20	3.3	5	300	-		30		0060383996604	biscuit:6
 No Name Potato patties	183	1.7	25	8.3	0		0.7	350	4				0060383010485
 No Name Potatoe Puffs	188	2.4	23.5	9.4	0	2.4	0.1	353					0060383890780
 No Name Pâtés impériaux légumes	149	5.3	26.3	3.5	4.4		0.4	325	4	281 471 481			0060383682002
 No Name Sour Cream & Onion Flavour Rings	520	4	60	30	8	2	3	660	4	296 322 330	50		0060383032104
 No Name Strawberry flavoured sirop	25	0	6.3	0	3.7	0	0		4	160b 202 296			0060383002015
 No name Bols de fruits variés	84	0.5	19.6	0	16.8	1	0	5	-		107	1	0060383988098
-Nam Hom Coconut Water	130	0	32	0	31	0	0	65	-		473	1	8859129902533
+Nam Hom Coconut Water	130	0	32	0	31	0	0	65	-		473	1	8859129902533	package:473
 Namdong Chicken Jjigae K-Noodles Flavour	456	8.8	58.3	19	2.6	0.8	0.6	332	-		84		8721201997464
 No Name 100% Pure Corn Starch	350	0	90	0	0		0	0	2				0060383694340
 No Name 4 Pizzas perroroni	245	9.6	32.2	8.7	5.3	1	2.9	428	-				0060383180584
-No Name Breaded Chicken Burgers	265	9.7	24.8	14.2	0.9	0.9	1.8	451	4	412	113		0060383213367
+No Name Breaded Chicken Burgers	265	9.7	24.8	14.2	0.9	0.9	1.8	451	4	412	113		0060383213367	patty:113
 No Name Breaded Chicken Swiss Cutlets	225	14.8	12	12.7	2.1	0.7	3.5	408	-		142		0060249013315
 No Name Buffalo Chicken Wings	176	17.6	3.3	9.9	1.1	0	2.7	659	-				0060383190934
-No Name Butter Flavour Microwave Popping Corn	390	7.3	53.7	19.5	0	9.8	9.8	293	-		41		0060383209353
+No Name Butter Flavour Microwave Popping Corn	390	7.3	53.7	19.5	0	9.8	9.8	293	-		41		0060383209353	bag:82
 No Name Butter Syrup	417	0	100	0	71.7		0	25	-			1	0060383074616
 No Name Cheddar slices	300	15	15	17.5	5	0	12.5	1400	-				0060383162177
 No Name Chopped Walnuts	700	15	12.5	65	2.5		6.2	0	-				0060383018450
 No Name Chopped ham	100	16	2	4	2	0	1	820	-				0060383195212
 No Name Citrouille en purée	36	1.2	8.4	0.3	3.6		0.2		-				0060383077037
 No Name Crackers & Cheese Processed Cheese Product	379	10.3	44.8	17.2	6.9		5.2	862	-				0060383151157
-No Name Cream Cheese Product With Jalapeno	267	6.7	6.7	23.3	3.3		15	383	-		30		0060383193645
+No Name Cream Cheese Product With Jalapeno	267	6.7	6.7	23.3	3.3		15	383	-		30		0060383193645	tbsp:15
 No Name Cream chesse	267	6.7	6.7	23.3	6.7		15	500	-				0060383223717
 No Name Creamy cucumber dressing	333	0.3	6.7	33.3	6.7	0	5	1033	-				0060383655594
 No Name Decaf coffee	0	0	0	0	0	0	0	0	-				0060383037710
@@ -540,26 +540,26 @@ No Name Fudge brownie	406	3.1	87.5	3.1	59.4	3.1	0.9	312	-				0060383069643
 No Name Gauffres bleuets	286	7.1	42.9	10	7.1		1.4	500	-				0060383987725
 No Name Gaufres nature	329	7.1	40	15.7	4.3		2.1	657	-				0060383987756
 No Name Hearts Of Palm	28	2.4	4.8	0.4	1.6	2.4	0	376	-				0060383693473
-No Name Icecrem sandwiches	150	2.5	25	5	12.5	1	3.3	75	-		120	1	0060383184742
+No Name Icecrem sandwiches	150	2.5	25	5	12.5	1	3.3	75	-		120	1	0060383184742	sandwich:120
 No Name Italian Dressing	50	0.3	6.7	1.7	3.3	0	0	1100	-				0060383655600
 No Name Jello	381	9.5	90.5	0	85.7			381	-				0060383014506
 No Name Lasagna And Meat Sauce	107	5.6	18.6	1.6	1.9		0.7	219	-				0060383988968
 No Name Lasagne Alfredo avec brocoli	112	4.7	18.6	2.3	0.9		0.5	209	-				0060383988944
 No Name Mandarine Oranges in orange gel	73	0	17.9	0	15.4		0	49	-				0060383993511
-No Name Medium Barbecue Chicken Wings	176	16.5	8.8	8.8	5.5	0	2.7	692	-		91		0060383190941
-No Name Medium cheddar cheese Light	300	30	3.3	16.7	0	0	11.7	700	-		30		0060383152840
+No Name Medium Barbecue Chicken Wings	176	16.5	8.8	8.8	5.5	0	2.7	692	-		91		0060383190941	wing:30.3
+No Name Medium cheddar cheese Light	300	30	3.3	16.7	0	0	11.7	700	-		30		0060383152840	cube:30
 No Name Mini cheese pizza	250	9.2	33.2	9.2	6	2.2	4.3	418	-				0060383200176
 No Name New-England Style Clam Chowder	52	2.4	8.4	1	0	0	0.4	312	-				0060383678913
 No Name Oignon haché	0	0	0	0	0		0	0	-				0060383054205
 No Name Old 100% real cheese	421	23.7	2.6	34.2	0		21.1	684	-				0060383061340
-No Name Pain hot dog steamé	279	9.3	51.2	3.5	4.7	2.3	0.9	419	-		43		0060383679620
+No Name Pain hot dog steamé	279	9.3	51.2	3.5	4.7	2.3	0.9	419	-		43		0060383679620	bun:43
 No Name Part Skim Mozzarella Cheese	300	30	3.3	20			11.7	667	4		30		0060383175481
 No Name Pasta Sauce	40	1.6	9.6	0	4	1.6	0	544					0060383703714
 No Name Pepites de poulet	241	9.3	24.1	13	0	1.9	1.9	407	-				0060383213329
 No Name Pineapple Pieces	36	0.5	9.2	0	7.1	1	0	0	-		140		0060383005740
 No Name Pitted dates	325	2.5	82.5	0	72.5	7.5	0	0	-				0060383057831
 No Name Pizza	240	9.4	32.8	8.3	6.2	2.1	3.6	458	-				0060383200183
-No Name Pork Back Ribs, Texas BBQ	207	8.6	15.7	12.1	11.4	0.7	4.3	414	-		140		0060249013728
+No Name Pork Back Ribs, Texas BBQ	207	8.6	15.7	12.1	11.4	0.7	4.3	414	-		140		0060249013728	rack:560
 No Name Purée de pomme sucré	96	0.8	23.2	0	20.8		0	0	-				0060383153854
 No Name Riz Basmati	333	8.9	77.8	0	0		0	0	-				0060383136840
 No Name Salade de Fruits	75	0.4	18.7	0	16.8		0	0	-			1	0060383722715
@@ -568,32 +568,32 @@ No Name Shredded Mild Cheddar	400	23.3	0	33.3	0	0	23.3	700	-		30		0060383195823
 No Name Smoked Ham	110	18	1	4.5	0	1	1.5	900	-				0060383147273
 No Name Sockeye Salmon	109	21.8	0	2.7	0	0	0.7	291	-				0060383014100
 No Name Sweet pickled onions	93	0.7	20	0	13.3		0	433	-				0060383095567
-No Name Swiss Cheese Slices	368	26.3	2.6	28.9	2.6		18.4	289	-		38		0060383075279
+No Name Swiss Cheese Slices	368	26.3	2.6	28.9	2.6		18.4	289	-		38		0060383075279	slice:19
 No Name Trempette a la creme sure	167	3.3	6.7	13.3	3.3	0	8.3	433	-				0060383027520
 No Name Uncooked Grnd Chicken	160	18	1	10			3	85	-		100		0067714007633
-No Name Uncooked Stuffed Breaded Chicken Breast	197	12.7	13.4	10.6	2.1	0.7	1.8	401	-		142		0060383092788
+No Name Uncooked Stuffed Breaded Chicken Breast	197	12.7	13.4	10.6	2.1	0.7	1.8	401	-		142		0060383092788	piece:142
 No Name Zoo Animals	346	0.8	88.5	0	53.8	3.8	0	192	-				0060383990817
 No Name Édam et mozzarella râpés	333	26.7	3.3	23.3	0		15	700	-				0060383099336
 No name Fruit cocktail	78	0.6	19.2	0	15.6	1.2	0		-			1	0060383034443
-No name Tomato basil light tuna	106	16.5	1.2	3.5			0.6	259	-		85		0060383780869
+No name Tomato basil light tuna	106	16.5	1.2	3.5			0.6	259	-		85		0060383780869	can:85
 Sans nom No Name white cake mix	395	2.3	83.7	7	46.5	2.3	3.5	651	-				0060383037338
-No Name Extra Large Eggs	147	12.1	0.9	10.3	0	0	3.4	121	-		116		0060383864163
+No Name Extra Large Eggs	147	12.1	0.9	10.3	0	0	3.4	121	-		116		0060383864163	extra large egg:58
 No Name Ham & Cheese Stuffed Breaded Chicken Breast	218	14.8	12	12.7	2.1		3.5	408	-				0060383779955
 No Name Mixed Bean Salad	120	4.8	19.2	3.2	2.4	4.8	0.3	288			125	1	0060543674090
 No Name Pomme de terre feites coupe ondulée	141	2.4	23.5	4.1	0		0.4	141	4	150 150c 160c			0060383686383
-No Name Spicy Cheddar Flavour Tortilla Chips	500	6	66	26	2	4	2	740	-		50		0060383070328
+No Name Spicy Cheddar Flavour Tortilla Chips	500	6	66	26	2	4	2	740	-		50		0060383070328	chip:2.2
 Verka Namak Para	600	7.5	42.5	45	0	2.5	5	600	-		40		0884282111964
 No Name Chocolate Ice Milk	74	0.5	13.8	1.6	9.6	0.5	1.1	27	4	407 412 415 433	188	1	0060383132804
 No Name Chocolate covered almonds	540	0	56	32	48	4	16	40	-				0060383141691
 No Name Creamy Ranch Tortilla Chips	520	6	64	28	2	4	2	680	4	175 260 262 270 296 327 330 627 631	50		0060383070335
 No Name Doritos	500	6	66	24	4	6	2	740	4	160b 160c 296 327 330 552	50		0060383079314
-No Name Battered Chicken Balls	217	13.3	18.3	10	0	1.7	1.7	433	4	322	60		0060383070298
+No Name Battered Chicken Balls	217	13.3	18.3	10	0	1.7	1.7	433	4	322	60		0060383070298	chicken ball:20
 No Name Diced Roma Tomatoes	24	0.8	5.6	0	3.2	0.8	0	88	-		125	1	0060383075309
 No Name Fettuccine Noodle	365	11.8	78.8	1.8	2.4	4.7	0.5	0	-		85		0060323781727
 No Name Peach Halves In Light Syrup	66	1.2	15	0	13.8	0.6	0	9	-		167	1	0060383034382
-No Name Reduced fat marble cheddar cheese	333	23.3	3.3	26.7			16.7	767	-		30		0055742523096
+No Name Reduced fat marble cheddar cheese	333	23.3	3.3	26.7			16.7	767	-		30		0055742523096	package:300
 No names Fruit punch	40	0	9.6	0	8.8		0		-				0060383997809
-Nama Udon Japanese Style Udon Noodle	145	5	30.5	0.8	0.5	1	0.1	185	-		200		0871392007713
+Nama Udon Japanese Style Udon Noodle	145	5	30.5	0.8	0.5	1	0.1	185	-		200		0871392007713	packaee:200
 No Name 75% Vegetable Oil Margarine	700	1	0	80	0		35	500	-				0060383667740
 No Name Baked pizza pouches	240	12	28	9	3		3.5	450	-				0060383038618
 No Name Bean & cheese	225	9.2	31.7	7.7	2.1		2.8	408	-				0060383118259
@@ -601,8 +601,8 @@ No Name Berry punch	190	0	49.2	0	41.3	0	0	0	-				0060383017347
 No Name Blueberry Pie Filling	145	0.4	36.1	0	27.7	1.2	0		-				0060383101145
 No Name Bouillon concentré de bœuf	200	4	40	0	10		0	6900	-		10	1	0060383022464
 No Name Bouillon de boeuf	4	0.8	0	0	0		0	728	-				0060383121952
-No Name Breaded Pickle Spears	188	3.5	28.2	7.1	4.7	1.2	0.6	765	-		85		0060383070830
-No Name Cheese Slice	276	17.2	13.8	17.2	3.4	0	12.1	1414	-		29		0060383163112
+No Name Breaded Pickle Spears	188	3.5	28.2	7.1	4.7	1.2	0.6	765	-		85		0060383070830	piece:42.5
+No Name Cheese Slice	276	17.2	13.8	17.2	3.4	0	12.1	1414	-		29		0060383163112	tranche:29
 No Name Chicken and Rice condensed soup	40	1.6	7.2	0.8	0	0	0.2	520	-				0060383035426
 No Name Chocolate & Vanilla Girl Guide Cookies	517	0	69	24.1	34.5	13.8	12.1	276	-				0060383205881
 No Name Chocolate Syrup Club Size	333	3.3	90	0	83.3	3.3	0	233	-				0060383022037
@@ -622,13 +622,13 @@ No Name Fromage monterey jack	333	23.3	3.3	26.7	0	0	20	733	-				0060383114299
 No Name Fromage à la crème	457	0.6	65.7	20	57.1		8.6	143	-				0060383013394
 No Name Fruit Cocktail In Mixed Fruit Juice	54	0.6	13.2	0	10.2	0.6	0	6	-		167	1	0060383644376
 No Name Fruit Medley	340	2	74	5	46	6	4	80	-				0060383141929
-No Name Fully Cooked Real Bacon Boys	429	42.9	0	21.4			7.1	2143	-		7		0060383994860
+No Name Fully Cooked Real Bacon Boys	429	42.9	0	21.4			7.1	2143	-		7		0060383994860	tbsp:7
 No Name Gateau au fromage tourbillon au chocolat	440	8	44	26	26	2	12	270	-		128		0060383205317
 No Name Glacé Cherries	306	0.1	75.1	0.4	61.9	1.2	0.1		-		100		0060383657376
 No Name Grape jelly powder	381	4.8	90.5	0	85.7				-				0060383100964
 No Name Honey garlic	187	8.8	15.4	9.9	11		2.2	505	-				0060383190996
 No Name Hot prepared horseradish	80	0	20	0	0	0	0	500	-				0060383096922
-No Name Italian Meatballs	267	13.3	11.7	18.3	1.7	1.7	6.7	433	-		60		0080787059088
+No Name Italian Meatballs	267	13.3	11.7	18.3	1.7	1.7	6.7	433	-		60		0080787059088	boulette:15
 No Name Jelly powder cherry	381	4.8	90.5	0	90.5		0	24	-				0060383038304
 No Name Jerky au boeuf	80	11	2	3	2		1.5	540	-				0060383186944
 No Name Lemon pie filling and dessert mix	370	0	96.3	0	70.4	0	0	278	-				0060383041403
@@ -638,7 +638,7 @@ No Name Margarine Spread	450	1	0	50	0		15	500	-				0060383660802
 No Name Margerine	600	1	0	70		0	15	350	-		10		0060383891251
 No Name Merbré au caramel	80	1.1	15.4	1.6	11.7	0	1.1	51	-				0060383849177
 No Name Merry Mingle Mix	540	12	52	32	34	4	12	210	-		50		0064777377338
-No Name Mild Sugar Cured Bacon	348	12.1	0	33.3	0		12.1	788	-		66		0060383085407
+No Name Mild Sugar Cured Bacon	348	12.1	0	33.3	0		12.1	788	-		66		0060383085407	slice:33
 No Name Mini beignes saupoudrés	400	5	55	18.3	26.7		10	583	-				0060383014742
 No Name Mini saucisses fumées en pâte	356	10	21.1	25.6	2.2		8.9	622	-				0060383779504
 No Name Miniature cobs of corn	24	1.6	4.8	0	1.6	2.4		108	-		125	1	0060383678524
@@ -652,120 +652,120 @@ No Name Pear slices	90	0.2	22.2	0	19.8	1.2	0	0	-				0060383016500
 No Name Pecan Pieces	733	10	13.3	73.3	3.3		6.7	0	-				0060383643928
 No Name Peches	54	0.6	13.2	0	10.8	0.6	0		-				0060383644383
 No Name Plain Stirred Yogurt	57	4	7.4	1.4	3.4	0	0.9	51	-				0060383656492
-No Name Popcorn Shrimp (Uncooked)	224	8.2	18.8	14.1	0	1.2	1.8	706	-		85		0060249004832
-No Name Pretzels And Cheese Snack	357	10.7	46.4	14.3	7.1	0	5.4	893	-		28		0060383151140
-No Name Refried Pinto Beans With Green Chilies	87	5.7	16.7	0.7	0.7	4	0.1	470	-		300		0060383121846
+No Name Popcorn Shrimp (Uncooked)	224	8.2	18.8	14.1	0	1.2	1.8	706	-		85		0060249004832	piece:4.2
+No Name Pretzels And Cheese Snack	357	10.7	46.4	14.3	7.1	0	5.4	893	-		28		0060383151140	unit:28
+No Name Refried Pinto Beans With Green Chilies	87	5.7	16.7	0.7	0.7	4	0.1	470	-		300		0060383121846	cup:240
 No Name Roasted Garlic Purée	300	0	20	20	0	0	0	0	-				0060383993566
 No Name Salsa	42	1.7	10	0	6.7		0	767	-				0060383748234
 No Name Sans nom	72	5.6	14.4	0.4	0	4.8	0	104	-				53251015
 No Name Saucisses fumées avec pain de maïs	240	8	30.7	9.3	4		2.7	787	-				0060383665944
 No Name Semi-sweet chocolate chips	533	6.7	66.7	26.7	60		16.7	0	-				0060383078928
-No Name Shredded cheese nn nacho	300	26.7	3.3	16.7	0	0	11.7	700	-		30		0060383195847
-No Name Shrimp flavour oriental noodles and soup mix	459	9.4	61.2	20	1.2	4.7	9.4	1624	-		85		0060383049812
+No Name Shredded cheese nn nacho	300	26.7	3.3	16.7	0	0	11.7	700	-		30		0060383195847	cup:90.1
+No Name Shrimp flavour oriental noodles and soup mix	459	9.4	61.2	20	1.2	4.7	9.4	1624	-		85		0060383049812	package:85
 No Name Simili-bacon en miettes	357	42.9	28.6	14.3	0	14.3	0	1929	-				0060383714093
 No Name Spaghetti Bolognese	98	4.2	17.2	1.6	2.8	2.3	0.7	270	-				0060383988920
-No Name Special Blend Of Vegetables Diced Vegetables	24	1.2	5.9	0	2.4	2.4	0	41	-		85		0060383191030
+No Name Special Blend Of Vegetables Diced Vegetables	24	1.2	5.9	0	2.4	2.4	0	41	-		85		0060383191030	cup:170
 No Name Stringable pizza mozzerella	286	28.6	4.8	16.7	0	0	9.5	714	-				0060383109042
-No Name Sweetened Flaked Coconut	533	3.3	53.3	33.3	33.3	13.3	33.3	100	-		15		0060383657529
+No Name Sweetened Flaked Coconut	533	3.3	53.3	33.3	33.3	13.3	33.3	100	-		15		0060383657529	tbsp:7.5
 No Name Tart Shells	421	5.3	52.6	23.7	15.8	5.3	5.3	236	-				0060383104290
 No Name Thai white ling grain rice	356	6.7	77.8	0.9	0	2.2	0.4	0	-				0060383651015
 No Name Vanilla & Chocolate Creme Filled Cookies	500	4.5	72.7	20.5	36.4	0	9.1	205	-				0060383683689
-No Name Vegetable Cantonese-style Egg Rolls	158	5.3	29.8	2.6	5.3	1.8	0.4	298	-		57		0060383072315
+No Name Vegetable Cantonese-style Egg Rolls	158	5.3	29.8	2.6	5.3	1.8	0.4	298	-		57		0060383072315	egg roll:57
 No Name Vol-au-vent	556	7.4	46.3	38.9	1.9		18.5	407	-				0060383012748
 No Name White dinner roles	243	8.6	48.6	2.9	4.3	2.9	0.7	443	-				0060383023683
 No Name Whole wheat dinner rolls	243	10	47.1	2.9	5.7	4.3	0.7	429	-				0060383023690
-No Name Wild Sole Fillets	72	12.8	0	2			0.4	80	-		125		0060249018068
+No Name Wild Sole Fillets	72	12.8	0	2			0.4	80	-		125		0060249018068	fillet:62.5
 No Name Zesty Pasta Sauce	48	1.6	11.2	0	4.8		0	544	-				0060383703707
-No name Chopped dried dates	325	2.5	85	0	62.5	7.5		25	-		40		0060383157043
-No name Frozen Pineapple	47	0.7	12	0	9.3	1.3	0	0	-		150		0874488000209
-No-name Breaded Mac And Cheese Bites	235	4.7	35.3	8.2	7.1	1.2	1.2	788	-		85		0060249014336
-No Name Cinnamon Raisin Bread	304	8.9	59.5	3.8	21.5	3.8	1.3	367	-		73		0233081104255
-No Name Kaiser Bubs	261	8.7	54.8	1.7	3.5	2.6	0.4	461	-		115		0060383077808
+No name Chopped dried dates	325	2.5	85	0	62.5	7.5		25	-		40		0060383157043	cup:160
+No name Frozen Pineapple	47	0.7	12	0	9.3	1.3	0	0	-		150		0874488000209	cup:120
+No-name Breaded Mac And Cheese Bites	235	4.7	35.3	8.2	7.1	1.2	1.2	788	-		85		0060249014336	piece:42.5
+No Name Cinnamon Raisin Bread	304	8.9	59.5	3.8	21.5	3.8	1.3	367	-		73		0233081104255	x:36.5
+No Name Kaiser Bubs	261	8.7	54.8	1.7	3.5	2.6	0.4	461	-		115		0060383077808	petit pain:115
 No Name Mini concombre	12	0.6	1.6	0.2	1.4	0.7		4	-				0060383075446
 No Name Naturally Imperfect Potatoes	80	2	18	0.1	1	1	0	5	-		100		0060383152000
 No Name Naturally Smoked Skinless Mennonite-style Sausage	180	18	0	12	0	0	4	880	-		100		0060383102562
 No name Double chocolate fudge	500	4.5	72.7	20.5	36.4	4.5			-		22		0060383683672
-Les Beignes Nammy Apple Potato Donuts Artisanal	432	5.4	59.5	18.9	37.8	0	9.5	405	-		37		0628288220110
-Loblaws No Name Mini Rice Crisps	467	6.7	73.3	16.7	6.7	0	2	667	-		15		0060383064594
-Mae Anong Namprik	400	6.7	46.7	20	40	6.7		700	-		15		0030891051928
-Nam vang Fried Onion Paste	167	6.7	13.3	10	6.7	0	0	7400	-		15		8853230005404
-Namaste Gujarat Roasted Chickpeas	119	5	22.5	1.2	4.2	4.6	0	299	-		240		0678671000676
+Les Beignes Nammy Apple Potato Donuts Artisanal	432	5.4	59.5	18.9	37.8	0	9.5	405	-		37		0628288220110	donut:37
+Loblaws No Name Mini Rice Crisps	467	6.7	73.3	16.7	6.7	0	2	667	-		15		0060383064594	chip:2.1
+Mae Anong Namprik	400	6.7	46.7	20	40	6.7		700	-		15		0030891051928	bag:454.5
+Nam vang Fried Onion Paste	167	6.7	13.3	10	6.7	0	0	7400	-		15		8853230005404	tbsp:15
+Namaste Gujarat Roasted Chickpeas	119	5	22.5	1.2	4.2	4.6	0	299	-		240		0678671000676	cup:120
 Nambu Restaurant Sauce Sésame	400	2	26.7	33.3	20	0	2.7	1000	-		15	1	0628942603686
 Nambu Restaurant Sauce Thaï	200	3.3	50	0	50	3.3	0	1733	-		30	1	0628942603679
 Nambu Restaurant Sauce au poivre	233	1.3	6.7	23.3	6.7	0	2	1067	-		15	1	28942603
 Namdong Kimchi Jjigae K-noodles Flavour	100	1.9	15	3.4	0.8	0.9	0.3	349	-		507		8721317713088
 No Name (Superstore) Vanilla Ice Cream Sandwich	133	1.7	23.3	4.2	10.8	0.8	2.5	83	-		120	1	2068424076351
-No Name 2% Cottage Cheese	80	11.2	4.8	2	4	0	1.2	328	-		125		62931120
+No Name 2% Cottage Cheese	80	11.2	4.8	2	4	0	1.2	328	-		125		62931120	cup:250
 No Name All Dressed Flavour Rice Chips	460	6	72	16	6	4	2	336	-		50		0060383681265
-No Name Bacon Mild Sugar Cured Uncooked	340	14	4	30	4		12	840	-		50		0060321501105
+No Name Bacon Mild Sugar Cured Uncooked	340	14	4	30	4		12	840	-		50		0060321501105	slice:25
 No Name Base De Bouillon De Poulet	250	1.7	50	0		0	0	0	-		6		0055144525575
-No Name Berry Blends	43	0.7	11.4	0.4	6.4	2.9	0	0	-		140		0060383747640
-No Name Breaded Fish Burgers	209	10.1	22.5	9.3	2.3	0.8	1.9	349	-		129		0060383091767
-No Name Breaded Mozzarella Cheese Sticks	329	14.1	28.2	18.8	1.2	3.5	5.9	694	-		85		0060249009608
-No Name Brioche-style Thick Sliced Loaf	282	10.6	49.4	5.3	9.4	2.4	1.2	412	-		85		0060383078409
-No Name Brown Gravy Mix	397	15.9	63.5	4.8	0	0	4.8	3175	-		6		0060383085346
+No Name Berry Blends	43	0.7	11.4	0.4	6.4	2.9	0	0	-		140		0060383747640	cup:140
+No Name Breaded Fish Burgers	209	10.1	22.5	9.3	2.3	0.8	1.9	349	-		129		0060383091767	piece:64.5
+No Name Breaded Mozzarella Cheese Sticks	329	14.1	28.2	18.8	1.2	3.5	5.9	694	-		85		0060249009608	piece:28.3
+No Name Brioche-style Thick Sliced Loaf	282	10.6	49.4	5.3	9.4	2.4	1.2	412	-		85		0060383078409	slice:42.5
+No Name Brown Gravy Mix	397	15.9	63.5	4.8	0	0	4.8	3175	-		6		0060383085346	package:25.2
 No Name Buffalo Hot Sauce	20	0	0	2	0	0	0	2600	-		5	1	0060383103415
-No Name Buttermilk Breaded Chicken Breast Bites	207	16.2	18	8.1	0.9	0.9	1.4	387	-		111		0060249004375
+No Name Buttermilk Breaded Chicken Breast Bites	207	16.2	18	8.1	0.9	0.9	1.4	387	-		111		0060249004375	g portion:1
 No Name California Blend	24	1.2	5.9	0	2.4	2.4			-		85		0060383039936
-No Name Caramel Ice Cream Club Size	74	0.5	13.8	1.6	8	0	1.1	80	-		188	1	0060383083724
-No Name Chicken And Vegetable Potstickers	185	7.6	23.9	6.5			1.6	11	-		92		0060249011304
-No Name Chocolate Fudgicle	217	1.7	26.7	11.7	16.7	0	8.3	25	-		60	1	0060383117603
-No Name Chunk Light Tuna	91	23.6	0	0	0	0	0	400	-		55		0060321105686
-No Name Cocoa Powder	400	20	40	20	0	20	10	0	-		5		0603832193836
+No Name Caramel Ice Cream Club Size	74	0.5	13.8	1.6	8	0	1.1	80	-		188	1	0060383083724	de tasse:250.7
+No Name Chicken And Vegetable Potstickers	185	7.6	23.9	6.5			1.6	11	-		92		0060249011304	piece:23
+No Name Chocolate Fudgicle	217	1.7	26.7	11.7	16.7	0	8.3	25	-		60	1	0060383117603	bar:60
+No Name Chunk Light Tuna	91	23.6	0	0	0	0	0	400	-		55		0060321105686	cup drained:165.2
+No Name Cocoa Powder	400	20	40	20	0	20	10	0	-		5		0603832193836	tbsp:5
 No Name Cod fillet	64	15.2	0	0.4	0	0		108	-		125		0872733000288
-No Name Cookies And Cream Ice Cream Sandwich	150	1.7	26.7	4.2	12.5	0.8	2.5	96	-		120	1	0060383114664
-No Name Cracked Wheat Bread	253	10.7	49.3	2.7	2.7	4	0.7	547	-		75		0060383022884
+No Name Cookies And Cream Ice Cream Sandwich	150	1.7	26.7	4.2	12.5	0.8	2.5	96	-		120	1	0060383114664	sandwich:120
+No Name Cracked Wheat Bread	253	10.7	49.3	2.7	2.7	4	0.7	547	-		75		0060383022884	slice:37.5
 No Name Deep Fried Pickles	284	17.6	22.9	13.5	2.9	6.5	0.3	359	-		170		0060249006102
 No Name Diced Tomatoes	17	0.8	4.2	0	1.7	1.7		175	-		120		0060383651107
-No Name Dill pickles	11	0.2	4.4	0		2.2		600	-		45		0060329464488
-No Name English Style Fish	235	8.2	22.4	12.9	2.4	1.2	2.4	329	-		85		0060383091743
-No Name English muffin	228	8.8	45.6	1.8	1.8	1.8	0.5	421	-		57		0060363007412
-No Name Fish Sticks	192	11.7	16.7	9.2	0.8	0.8	1.7	300	-		120		0060383091750
-No Name Food Basics Broccoli And Cheddar Cheese Stuffed Chicken	197	12.7	12	11.3	2.1	0.7	2.8	352	-		142		0059072053797
+No Name Dill pickles	11	0.2	4.4	0		2.2		600	-		45		0060329464488	pickle:45
+No Name English Style Fish	235	8.2	22.4	12.9	2.4	1.2	2.4	329	-		85		0060383091743	piece:85
+No Name English muffin	228	8.8	45.6	1.8	1.8	1.8	0.5	421	-		57		0060363007412	mufin:57
+No Name Fish Sticks	192	11.7	16.7	9.2	0.8	0.8	1.7	300	-		120		0060383091750	fish stick:30
+No Name Food Basics Broccoli And Cheddar Cheese Stuffed Chicken	197	12.7	12	11.3	2.1	0.7	2.8	352	-		142		0059072053797	cutlette:142
 No Name Frozen Bone In Skin On Chicken Thighs	248	15.9	0	19.5			5.3	75	-		113		0060383699321
-No Name Fudge Granola Bars Barres Granola Au Fudge	423	3.8	73.1	11.5	34.6	3.8	5.8	135	-		26		0060383098001
-No Name Garlic Bread	293	9.3	46.7	8	2.7	2.7	1.3	533	-		75		0060383060367
-No Name Garlic Bread With Cheese	293	10.7	40	10.7	1.3	2.7	3.3	560	-		75		0060383070199
-No Name Honey Garlic Pork Sausage	274	11.5	7.1	22.1	2.7	0	8	920	-		113		0060383102210
-No Name Large Eggs	152	12.4	1	10.5				124	-		105		0060383664176
+No Name Fudge Granola Bars Barres Granola Au Fudge	423	3.8	73.1	11.5	34.6	3.8	5.8	135	-		26		0060383098001	bar:26
+No Name Garlic Bread	293	9.3	46.7	8	2.7	2.7	1.3	533	-		75		0060383060367	loaf:300
+No Name Garlic Bread With Cheese	293	10.7	40	10.7	1.3	2.7	3.3	560	-		75		0060383070199	loaf:300
+No Name Honey Garlic Pork Sausage	274	11.5	7.1	22.1	2.7	0	8	920	-		113		0060383102210	sausage:113
+No Name Large Eggs	152	12.4	1	10.5				124	-		105		0060383664176	large egg:52.5
 No Name Lean Ground Chicken (tubes)	160	18	0	10		0		85	-		100		0628703374923
-No Name Maple Pecan Danish	403	6.5	45.5	20.8	15.6	1.3			-		77		0260679404008
-No Name Meat Loaf With Macaroni & Cheese	200	13.3	6.7	13.3	0	0	4.4	711	-		45		0060383038175
-No Name Mint Chocolate	525	5	65	27.5	57.5	0	17.5	62	-		40		0060383058050
+No Name Maple Pecan Danish	403	6.5	45.5	20.8	15.6	1.3			-		77		0260679404008	danish:77
+No Name Meat Loaf With Macaroni & Cheese	200	13.3	6.7	13.3	0	0	4.4	711	-		45		0060383038175	slice:22.5
+No Name Mint Chocolate	525	5	65	27.5	57.5	0	17.5	62	-		40		0060383058050	square:4
 No Name North Pole-itan	69	0.5	13.3	1.6	8.5	0	1.1	43	-		188	1	0060383093716
-No Name Old Cheddar Cheese Light	300	30	3.3	16.7	0	0	11.7	700	-		30		73831754
-No Name Original Cheesecake	320	4.7	40.6	15.6	25.8	0.8	7.8	312	-		128		0060383205300
-No Name Pepperoni And Bacon Pizza Busters	240	7	35	8.5	7	2	1.8	330	-		200		0060383112318
-No Name Pizza Bites	259	9.9	28.4	12.3		1.2	3.7	432	-		81		0060249008601
-No Name Pizza Busters	235	7.5	37	7	6	2.5	1.5	295	-		200		0060383112325
-No Name Pizza Mozzarella Cheese	333	23.3	3.3	26.7	0	0	16.7	767	-		30		0060383866037
+No Name Old Cheddar Cheese Light	300	30	3.3	16.7	0	0	11.7	700	-		30		73831754	cm cube:10
+No Name Original Cheesecake	320	4.7	40.6	15.6	25.8	0.8	7.8	312	-		128		0060383205300	cheesecake:512
+No Name Pepperoni And Bacon Pizza Busters	240	7	35	8.5	7	2	1.8	330	-		200		0060383112318	panzerotti:100
+No Name Pizza Bites	259	9.9	28.4	12.3		1.2	3.7	432	-		81		0060249008601	bite:13.5
+No Name Pizza Busters	235	7.5	37	7	6	2.5	1.5	295	-		200		0060383112325	panzerotti:100
+No Name Pizza Mozzarella Cheese	333	23.3	3.3	26.7	0	0	16.7	767	-		30		0060383866037	cube:30
 No Name Popcorn Kernals	140	4	26	2	0	4	1	0	-		50		0055144523557
-No Name Pork Breakfast Sausages	317	14.3	3.2	27	0	0	9.5	762	-		63		0060249014121
+No Name Pork Breakfast Sausages	317	14.3	3.2	27	0	0	9.5	762	-		63		0060249014121	sausage:31.5
 No Name Potato & Bacon Perogies	162	5.7	31.9	1.9	5.2	2.4	0.2	357	-		210		0603832141288
 No Name Quick Oat	350	12.5	67.5	6.2	0	10	1	0	-		40		6006583159276
-No Name Raw Walnut Crumbs	700	16.7	13.3	66.7	3.3	6.7	6.7	3	-		30		0064777435083
-No Name Rolled whole grain oats	350	12.5	70	6.2	0	15	1.2	0	-		40		0006038319991
-No Name Salt & Pepper Chicken Wings	176	17.6	0	12.1	0	0	3.3	451	-		91		0060383191023
-No Name Sesame Seed Bagel	259	9.4	51.8	2.4	4.7	2.4	0.5	529	-		85		0069386007393
-No Name Shells	365	11.8	78.8	1.8	2.4	4.7	0.5	0	-		85		0084693033705
-No Name Sour Soothers	325	2.5	77.5	0	52.5		0	62	-		40		0064777405956
-No Name Spicy Breaded Chicken Strips	289	11.8	19.7	18.4	1.3	1.3	4.6	487	-		76		0060249018600
-No Name Spicy Smoked Sausage	265	11.5	5.3	22.1	1.8	0	8	832	-		113		0060383102203
-No Name Steamed Hot Dog Buns	279	9.3	51.2	3.5	4.7	2.3	0.9	419	-		43		0060383667962
+No Name Raw Walnut Crumbs	700	16.7	13.3	66.7	3.3	6.7	6.7	3	-		30		0064777435083	cup:90.1
+No Name Rolled whole grain oats	350	12.5	70	6.2	0	15	1.2	0	-		40		0006038319991	cup:80
+No Name Salt & Pepper Chicken Wings	176	17.6	0	12.1	0	0	3.3	451	-		91		0060383191023	wing:30.3
+No Name Sesame Seed Bagel	259	9.4	51.8	2.4	4.7	2.4	0.5	529	-		85		0069386007393	bagel:85
+No Name Shells	365	11.8	78.8	1.8	2.4	4.7	0.5	0	-		85		0084693033705	cup:113.3
+No Name Sour Soothers	325	2.5	77.5	0	52.5		0	62	-		40		0064777405956	piece:5.7
+No Name Spicy Breaded Chicken Strips	289	11.8	19.7	18.4	1.3	1.3	4.6	487	-		76		0060249018600	strip:38
+No Name Spicy Smoked Sausage	265	11.5	5.3	22.1	1.8	0	8	832	-		113		0060383102203	sausage:113
+No Name Steamed Hot Dog Buns	279	9.3	51.2	3.5	4.7	2.3	0.9	419	-		43		0060383667962	bun:43
 No Name Strawberry Ice Milk	74	0.5	14.4	1.6	10.6	0	1.1	53	-		188	1	0060383068189
 No Name Summer Sausage	230	13	4	18	1	0	6	970	-		100		0060383038120
-No Name Sweet Banana Chips	540	0.4	66	32	32	4	30	20	-		50		0064777406465
+No Name Sweet Banana Chips	540	0.4	66	32	32	4	30	20	-		50		0064777406465	cup:66.7
 No Name Thick Cut Bacon	340	14	4	30	4	0	12	840	-		50		0060383039691
 No Name Ukranian-Style Garlic Sausage	260	15	6	19	1		7	1050	-		100		0060383044541
-No Name Uncooked Stuffed Breaded Chicken Breast Cutlettes	211	14.1	17.6	9.9	2.8	0.7	2.5	500	-		142		0060383092795
-No Name Vanilla Ice Cream Sandwich	142	1.7	25	4.2	11.7	0.8	2.5	83	-		120	1	0060383114671
-No Name Whole Leaf Spinach	40	4	5.3	0.7	0	4		100	-		75		0440383030834
-No Name Whole wheat Italian thick sliced bread	239	8.5	47.9	2.8	4.2	5.6	0.7	437	-		71		0060383089412
+No Name Uncooked Stuffed Breaded Chicken Breast Cutlettes	211	14.1	17.6	9.9	2.8	0.7	2.5	500	-		142		0060383092795	piece:142
+No Name Vanilla Ice Cream Sandwich	142	1.7	25	4.2	11.7	0.8	2.5	83	-		120	1	0060383114671	sandwich:120
+No Name Whole Leaf Spinach	40	4	5.3	0.7	0	4		100	-		75		0440383030834	package:300
+No Name Whole wheat Italian thick sliced bread	239	8.5	47.9	2.8	4.2	5.6	0.7	437	-		71		0060383089412	slice:35.5
 No name Extra Lean Ground Beef - 11% Fat	160	21	0	8		0	3	65	-		100		0201709821884
 No name Nacho Tortillas Chips	500	6	66	24	4	6	2	740	-		50		0060383079307
-No name Seasoned chicken breast	88	19.2	0	1.6			0.4	248	-		125		0060383697235
+No name Seasoned chicken breast	88	19.2	0	1.6			0.4	248	-		125		0060383697235	breast:125
 No name White Chocolate Macadamia Cookies	393	7.1	42.9	25	14.3	3.6	7.1		-		28		0206148706990
 Rokiškįo Kefyras naminis	52	3.2	4.1	2.5	4.1		1.5		-		100		17702454
-Wonder No Name Rye Bread	229	7.1	45.7	2.1	1.4	7.1	0.4	471	-		70		0063400000643
+Wonder No Name Rye Bread	229	7.1	45.7	2.1	1.4	7.1	0.4	471	-		70		0063400000643	slice:35
 Crème glacé no name	80	1.1	14.4	1.9	10.6		1.3	48	-				0060383849153
 Namkino Dal Moong	460	20	50	20	10	2	0	760	-				8964000821169

@@ -1,7 +1,7 @@
 Bacata Food Group Rosted Pumpkin Seed Oil	830	0	0	93	0		18				10	1	0627843052012
 Kühne Röstzwiebeln	610	6	40	46	10	4	23	432	3		100		4012200032947
 Alpenfest style Rösti Classic	96	1.8	13	3.6	0.2	1.3	0.3	360	4	330			4056489551911
-McCain Rösti	190	2	26	8	0.5	3	1	520	3		35		8710438081275
+McCain Rösti	190	2	26	8	0.5	3	1	520	3		35		8710438081275	piece:35
 Broghies grain rosta	353	6.7	72	2.7	1.7	0	0.4	32	3		5		0850428001093
 Rostoy Frutas Mezcladas	53	0.3	12.8	0	12.8		0	4	-			1	8410261775142
 Rostoy Selección Mélanges de fruits	53	0.3	12.8	0	12.8	1.7	0	4	4	330		1	8410261775098
@@ -12,16 +12,16 @@ Harvest Basket Rösti Original	96	1.8	13	3.6	0.2		0.3	1	-				4335619079021
 RoStar Coconitos	418	8.7	74	9.3	21	2.1	4.6	240	4	223 322 450 503			5941101000191
 Maggi 5 Minuten Terrine, Kartoffelbrei mit Röstzwiebeln & Crôutons	103	1.7	12.9	4.7	1.3		2.4	360	-		307		7613037639452
 REWE Bio Rostbratwurst, Schwein	282	15	1	24	0.5	0	12	720	3	331			4388860126501
-Grocholl Rösti	93	1.8	15.3	2.3	0.6	2.4	0.2	320	3	223	125		4007951002660
+Grocholl Rösti	93	1.8	15.3	2.3	0.6	2.4	0.2	320	3	223	125		4007951002660	cup:125
 Harvest Basket SCORE Harve est Rösti rondje BLOEMOLIE 15-20 min 3	158	2.1	20	7.1	0.5	2.7	1	340	4	464	30		4056489655817
-Aldi Per rosti (140g) 1378kJ/330kcal 13.39 18.7g Fat 3	236	3.6	24	13.4	5.8	2.6	3.9	380	4	160a 160c 330 339 406 500	140		4061461758936
+Aldi Per rosti (140g) 1378kJ/330kcal 13.39 18.7g Fat 3	236	3.6	24	13.4	5.8	2.6	3.9	380	4	160a 160c 330 339 406 500	140		4061461758936	rosti:140
 K-Classic Röstzwiebeln	590	6	40	44	9	5	21	480	-				4337185875243
 Paxo Potato Rosti Cakes To Plate 20 Minutes Red On	130	2.6	24.7	1.8	2.6	2.6	0.3	425	4	471	87		5000354923661
 Hello Fresh Thüringer Rostbratwurst	265	14	1	22.6	0.5		10.2	800	-				4260700130100
-Aldi Carrot, Beetroot and Broccoli Rosti	259	3.8	19.3	17.7	4.7	3.6	5.1	386	-		139		4061461759438
+Aldi Carrot, Beetroot and Broccoli Rosti	259	3.8	19.3	17.7	4.7	3.6	5.1	386	-		139		4061461759438	rosti:139
 Aldi Indian Inspired Rosti Basket	215	5.3	19.6	12	3.9	3.9	2	378	-		100		4061461762582
 Great Value Honey rosted Almonds	571	25	21.4	46.4	10.7		3.6	214	4	415			0078742367071
-Remedy & Rostore Hormone Balance Tea	0	0	0	0				0	-		28		0197644838349
+Remedy & Rostore Hormone Balance Tea	0	0	0	0				0	-		28		0197644838349	tea bag:28.3
 Southern Grove Almonds Oven Rosted with Sea Salt	607	21.4	21.4	53.6	3.6		3.6	196	-				4099100230338
 Rostocker Frühstücksknacker	364	18	1	32	0.6		13	1023	-		50		4012941835647
 Aldi Mediterranean potato Rosti Bakes	215	2.8	24.3	11.4	5.8	2.4	2.6		-		137		4061461761417
@@ -30,7 +30,7 @@ Kluth Röst-Nüsse mit Pecannusskernen	629	21	12	54	4.8	8.5		4	-		100		400808817
 Bofrost Rostis de pomme de terre	176	2.2	25	6.8	0.9	3.2	0.6		-		50		0058789056695
 Buddig Rostisserie Flavored Chicken Breast	140	16	2	8					-		50		0077400996424
 Chit Chat Rostade Kikärtor Chokladtäcka	484	11	59	21	38		12	39	-				7350005810450
-Waitrose Potato Rosti	196	2.5	23.5	9.5	1.2	3.1	1.3	232	4		94		5000169032602
+Waitrose Potato Rosti	196	2.5	23.5	9.5	1.2	3.1	1.3	232	4		94		5000169032602	rosti:31.3
 M&S Food Potato Rosti	131	1.6	19	4.9	1.6	2.2	0.5	200	3				00892308
 Schwartz Mediterranean rosted vegetables	317	10.1	62.1	1.7	18.8	6.5	0.5	4900	4	150a 160c			5000225017512
 Rostar Picnic Cocoa	448	8.8	75.1	12	22.6	2	5.7	320	-				5941101000023
@@ -38,8 +38,8 @@ Tesco Finest Rostello ham chestnut mushrooms & mascarpone pizza	236	10.7	28.8	8.
 Tesco Finest Wood fired rostello ham, chestnut mushrooms & mascarpone 12'' pizza	232	11.3	27.3	8.1	2.7	2.3	3.8	520	3	250 300 301 330	218		5053947757426
 Kupfer Original Nürnberger Rostbratwürste	351	14	1	32	1	0.5	12	800	4	331			4018703070479
 M&S Food Potato Rosti Cakes	150	1.3	16.5	5.5	0.5	2.3	0.6	232	3		75		00480901
-Saongwon Crispy Kimchi Rosti	222	3.6	27	11	1		1.5	472	4	327 412 450 500	100		0628418100206
-Fantaine Santé Roster Garlic Protein Hummus	230	10	14	16	3	3	2		-		100		0770333028155
+Saongwon Crispy Kimchi Rosti	222	3.6	27	11	1		1.5	472	4	327 412 450 500	100		0628418100206	rosti:100
+Fantaine Santé Roster Garlic Protein Hummus	230	10	14	16	3	3	2		-		100		0770333028155	container:100
 Great Value Rosted and salted sunflower seeds	660	16	22	58	4		7	400	-				0605388880253
 Rosted & salted cashews	580	16	26	44	6		10	400	-				88161349000699
 Rostern Small Chocolate	80	0.8	8.1	5					-		100		4044337101067

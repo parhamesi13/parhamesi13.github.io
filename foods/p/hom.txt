@@ -1,17 +1,17 @@
 La recolte St-Méthode Oat Home Style Bread	256	10	37	3	2	4	0.5	260	4	200 282 322	86		0068505100366
-Rao's Homemade Marinara	80	1.6	4.8	6.4	4	0.8	0.8	352	3		125		0747479000079
-Dairyland Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068700011009
+Rao's Homemade Marinara	80	1.6	4.8	6.4	4	0.8	0.8	352	3		125		0747479000079	cup:250
+Dairyland Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068700011009	cup:250
 Dot's Homestyle Pretzels Seasoned Pretzel Twists	500	7.1	67.9	21.4	0	3.6	1.8	893	4	270 330 412 415 466 621	28		0855712008017
-Rao's Homemade Alfredo	161	4.8	3.2	14.5	1.6	0	9.7	677	4	415	62		0747479001182
-Rao's Homemade Tomato Basil	64	1.6	4.8	4	3.2	0.8	0.4	336	3		125		0747479001052
+Rao's Homemade Alfredo	161	4.8	3.2	14.5	1.6	0	9.7	677	4	415	62		0747479001182	cup:248
+Rao's Homemade Tomato Basil	64	1.6	4.8	4	3.2	0.8	0.4	336	3		125		0747479001052	cup:250
 Kirkland Signature Homogenized Milk	59	3.3	5	3.3	5	0	2.1	52	1		240	1	0096619000036
 Bob's Red Mill Homestyle Granola Maple Sea Salt	500	10	56.7	26.7		6.7	15		4	306	30		0039978001733
-Idahoan Buttery Homestyle Mashed Potatoes	393	7.1	71.4	8.9	3.6	3.6	5.4	1607	4	222 306 330 450 482	28		0029700001414
-Pepperidge Farm Farmhouse Homestyle Oat Bread	265	8.2	51	4.1	8.2	2	1	429	4	200 282 322 330 481	49		0014100070337
-Dot's Homestyle Pretzels Original Seasoned Pretzel Twists	500	7.1	67.9	21.4	0	3.6	1.8	893	4	270 330 412 415 466 621	28		0850031719248
+Idahoan Buttery Homestyle Mashed Potatoes	393	7.1	71.4	8.9	3.6	3.6	5.4	1607	4	222 306 330 450 482	28		0029700001414	cup dry:112
+Pepperidge Farm Farmhouse Homestyle Oat Bread	265	8.2	51	4.1	8.2	2	1	429	4	200 282 322 330 481	49		0014100070337	slice:49
+Dot's Homestyle Pretzels Original Seasoned Pretzel Twists	500	7.1	67.9	21.4	0	3.6	1.8	893	4	270 330 412 415 466 621	28		0850031719248	piece:1.8
 Trader Joe's Homestyle Cherry Pistachio Pecan Granola	483	10	63.3	21.7	23.3	8.3	5.8	267	3		60		00810005
-BRIANNA'S Home Style Rich Poppy Seed Dressing	533	0	22.6	41.9	19.4	0	3.2	65	4	306 330 415	31		0027271112287
-Stonemill Kitchens Homestyle Red Potato Salad with Mustard	164	1.4	20	9.3	5	1.4	1.4	443		330	140		0071117141825
+BRIANNA'S Home Style Rich Poppy Seed Dressing	533	0	22.6	41.9	19.4	0	3.2	65	4	306 330 415	31		0027271112287	tbsp:15.5
+Stonemill Kitchens Homestyle Red Potato Salad with Mustard	164	1.4	20	9.3	5	1.4	1.4	443		330	140		0071117141825	cup:280
 Prego Homestyle Alfredo	133	1.7	5	11.7	1.7	0	5.8	650	4	415	60		0051000197597
 Dot's Homestyle Pretzels Parmesan Garlic Seasoned Pretzel Twists	500	7.1	67.9	17.9	0	0	1.8	929	4	270 330 621	28		0850031719859
 Rao's Homemade Sensitive Marinara	104	1.6	4.8	8.8	3.2	0.8	1.2	264	3		125		0747479000604
@@ -19,55 +19,55 @@ Bob's Red Mill Homestyle Granola Cranberry Almond	467	10	63.3	20	23.3	6.7	10	217
 Rao's Homemade Pizza	75	1.7	5	5	3.3	1.7	0	300	3		60		0747479000611
 Hormel Mary Kitchen Corned Beef Hash Homestyle	161	7.2	9.7	10.2	0.4	0.8	4.2	411	4	250	236		0037600807449
 Kirkland Thai Hom Mali Jasmine Rice	346	7.7	76.9	0	0	1.9	0	0			52		0096619698332
-Great Value Homogenous Milk	64	3.6	5.2	3.2	5.2	0	2	38			250	1	0057726001095
+Great Value Homogenous Milk	64	3.6	5.2	3.2	5.2	0	2	38			250	1	0057726001095	cup:250
 Nature’s Path Gluten Free Homestyle Instant Oatmeal	170	6	30	2.5	0	4	0.5	0	1		40		0058449450658
 Beatrice Homogenized milk 3.25% M.F	160	9	12	8	12	0	5	90	1		240		0065700100269
 Chef Georges Homestyle Cooked Ham	129	20	0	5.7	0	0	2.1	886	4	250 316			0055652894545
-Dot's Homestyle Pretzels Honey Mustard Flavored Seasoned Pretzel Twists	464	7.1	71.4	17.9	14.3	1.8	0	929	4	160c 296 330 334 414	28		0855712008796
-Dot's Homestyle Pretzels Honey Mustard	464	7.1	71.4	17.9	14.3	3.6	0	929	4	160c 296 330 414	28		0850031719705
+Dot's Homestyle Pretzels Honey Mustard Flavored Seasoned Pretzel Twists	464	7.1	71.4	17.9	14.3	1.8	0	929	4	160c 296 330 334 414	28		0855712008796	piece:1.9
+Dot's Homestyle Pretzels Honey Mustard	464	7.1	71.4	17.9	14.3	3.6	0	929	4	160c 296 330 414	28		0850031719705	package:28
 Rao's Homemade Four Cheese	72	1.6	3.2	4.8	3.2	0	1.2	320	4		125		0747479001502
-Rao's Homemade Roasted Garlic	88	1.6	5.6	6.4	3.2	0.8	0.8	264	3		125		0747479001557
+Rao's Homemade Roasted Garlic	88	1.6	5.6	6.4	3.2	0.8	0.8	264	3		125		0747479001557	cup:250
 Horizon Organic Homestyle Vanilla Real Dairy Creamer	267	0	33.3	10	33.3	0.4	6.7	30	4		15	1	0742365007774
 Hidden Valley The Original Ranch Homestyle	400	0	3.3	40	3.3		5	833	4	338 415	30		0071100210422
 Meadow Fresh Reduced fat homous	239	8.2	10.7	16.9	0.7	5.6	1.9	184	3	202	50		20843434
-Rao's Homemade Vodka Sauce	72	2.4	5.6	4.8	4	0.8	1.2	248	4		125		0747479000130
+Rao's Homemade Vodka Sauce	72	2.4	5.6	4.8	4	0.8	1.2	248	4		125		0747479000130	cup:250
 Our Home Veggie Stix - Extra Goodness	500	3.6	64.3	25			3.6	1071	4	160c	28		0755355005117
-Nature's Path Gluten Free Homestyle Instant Oatmeal imp	425	15	75	6.2	0	10	1.2	0	1		40		0058449450573
+Nature's Path Gluten Free Homestyle Instant Oatmeal imp	425	15	75	6.2	0	10	1.2	0	1		40		0058449450573	packet:40
 Cedar's Original Hommus	286	7.1	10.7	21.4	0	3.6	3.6	393	3	330			0044115416011
-Breyers Homemade Vanilla Ice Cream	212	3.5	24.7	10.6	21.2	0	7.1	94	4	160b 410 412 417 471	85		0077567226006
+Breyers Homemade Vanilla Ice Cream	212	3.5	24.7	10.6	21.2	0	7.1	94	4	160b 410 412 417 471	85		0077567226006	cup:127.4
 Campbell's Condensed Homestyle Chicken Noodle Soup	64	2.4	7.2	2.4	0.8	0.8	0.8	384	4		125	1	0063211024579
 Bush's Best Homestyle Baked Beans	115	4.6	22.3	0.8	9.2	3.8	0	430	4		130		0039400015949
-Tesco 2 Bake at Home White Baguettes with Sourdough	290	10.1	58.4	1	3.9	3.4	0.3	480	4	300	56		5059512743702
-Bigs Simply Salted Pumpkin Seeds Homestyle Roasted	514	27	29.7	32.4	2.7	8.1	6.8	3297	3		37		0816012011121
-Eggo Homestyle Waffles	257	5.7	44.3	6.4	7.1	1.4	1.4	471	4	322 341 500 541	70		0038000402609
+Tesco 2 Bake at Home White Baguettes with Sourdough	290	10.1	58.4	1	3.9	3.4	0.3	480	4	300	56		5059512743702	of a baguette:112
+Bigs Simply Salted Pumpkin Seeds Homestyle Roasted	514	27	29.7	32.4	2.7	8.1	6.8	3297	3		37		0816012011121	cup:112.1
+Eggo Homestyle Waffles	257	5.7	44.3	6.4	7.1	1.4	1.4	471	4	322 341 500 541	70		0038000402609	waffle:35
 Countrycrock Homestyle	714	0	0	78.6	0	0	42.9	750	4	160a 322 330	14		0027400800757
-Rao's Homestyle Rao's bolognese pasta sauce	88	2.4	5.6	6.4	3.2	0.8	1.6	280	4	330	125		0747479000123
-Cheesecake Factory At Home Our Famous "Brown" Bread Wheat Sandwich Loaf	276	10.3	51.7	3.4	10.3	3.4	0	362	4	150a 322 412 471	29		0039677377108
+Rao's Homestyle Rao's bolognese pasta sauce	88	2.4	5.6	6.4	3.2	0.8	1.6	280	4	330	125		0747479000123	cup:250
+Cheesecake Factory At Home Our Famous "Brown" Bread Wheat Sandwich Loaf	276	10.3	51.7	3.4	10.3	3.4	0	362	4	150a 322 412 471	29		0039677377108	slice:29
 Frank G's Hole in the Wall Homemade Arrabbiata Pasta Sauce	64	1.6	4.8	4.8	3.2	0	0.4	344	3		125		0657806453549
-Homestyle flour tortillas	302	7.9	50.8	7.1	3.2	4.8	2.4	635	4	200 297 450 466 500	63		0073731002353
-Tesco 2 Bake At Home Multigrain Baguettes With Sourdough	296	10	56.8	2.5	3.6	3.6	0.4	471	4	300	56		5059512727047
+Homestyle flour tortillas	302	7.9	50.8	7.1	3.2	4.8	2.4	635	4	200 297 450 466 500	63		0073731002353	tortilla:63
+Tesco 2 Bake At Home Multigrain Baguettes With Sourdough	296	10	56.8	2.5	3.6	3.6	0.4	471	4	300	56		5059512727047	baguette:112
 Aldi Homestyle Chips - Straight Cut	174	3.1	29.2	4	0.3	4.1	0.5	140	4	1400 160c 415 450 500			4088600101125
-Hannah Classic Organic Hommus	250	7.1	14.3	17.9	3.6	3.6	1.8	446	3		28		0768183001046
+Hannah Classic Organic Hommus	250	7.1	14.3	17.9	3.6	3.6	1.8	446	3		28		0768183001046	tbsp:14
 Annie's Homegrown Macaroni and cheese shells aged	366	12.7	67.6	5.6	5.6	4.2	2.8	746	4		71		0013562300983
 Botticelli Roasted garlic homemade pasta sauce	67	1.7	8.3	2.5	5	3.3	0.8	375	3		120		0855019000356
-Rao's Homemade CREAMY MARINARA with Mascarpone Cheese	96	1.6	4.8	7.2	4	0.8	4.8	320	3	330	125		0747479101967
+Rao's Homemade CREAMY MARINARA with Mascarpone Cheese	96	1.6	4.8	7.2	4	0.8	4.8	320	3	330	125		0747479101967	cup:250
 Rao's Homemade Penne Rigate	375	12.5	75	1.8	3.6	3.6		0	1		56		0747479100069
 Cedars Organic Grecian Golden Hour Hommus	179	3.6	14.3	12.5	3.6	3.6	0	357	4	330 412	28		0044115403158
-Epic Homestyle Savory Chicken Bone Broth	14	3.1	0.2	0	0.2	0.2	0	164	3	270	414	1	0732153027428
+Epic Homestyle Savory Chicken Bone Broth	14	3.1	0.2	0	0.2	0.2	0	164	3	270	414	1	0732153027428	jar:414
 Piątnica Serek homogenizowany waniliowy	138	7.2	13	6.3	13		4.4	40	4		150		5900531011016
-Duncan Hines Home Style Frosting Cream Cheese	400	0	65.7	17.1	62.9		4.3	200	4	102 129 171 202 270 330 331 435 450	35		0644209471133
+Duncan Hines Home Style Frosting Cream Cheese	400	0	65.7	17.1	62.9		4.3	200	4	102 129 171 202 270 330 331 435 450	35		0644209471133	tbsp:17.5
 Home Pride Wheat Enriched Bread	241	8	52.5	1.2	7	5.5	0.2	11	4	170 300 322 341 471 472e 481 516 517 916 930	26		0072250011181
 Litehouse Homestyle Ranch Dressing & Dip	400	3.3	6.7	40	3.3	0	6.7	767	4	270 407 410 412 415	30	1	0077661125113
-Rao's Homemade Basil Pesto	508	6.3	9.5	49.2	3.2	4.8	7.9	1556	4	270	63		0747479000154
-Rao's Homemade Margherita Pizza Sauce	67	1.7	5	5	3.3	1.7	0	333	3		60		0747479001168
+Rao's Homemade Basil Pesto	508	6.3	9.5	49.2	3.2	4.8	7.9	1556	4	270	63		0747479000154	cup:252
+Rao's Homemade Margherita Pizza Sauce	67	1.7	5	5	3.3	1.7	0	333	3		60		0747479001168	cup:240
 McCain Home Chips	143	2.3	21	5	0.5	1.8	0.6	75	4	100 1400 160c	100		5010228001081
 Lactantia PūrFiltre homogenized milk 3.25% M.F	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068200010014
-Québon Lait homogénéisé - 3,25% M.G	64	3.6	5.2	3.2	5.2	0	2	38	1		250	1	0055872705010
+Québon Lait homogénéisé - 3,25% M.G	64	3.6	5.2	3.2	5.2	0	2	38	1		250	1	0055872705010	cup:250
 Lucerne 3.25% Homogenized Milk	64	3.6	5.2	3.2	5.2	0	2	38	1		250	1	0821954078132
 Tropicana Homestyle Orange Juice Some Pulp	44	0.8	10.8	0	9.2	0	0	0	1		250	1	0048500201626
 Best Buy Homestyle Instant Mashed Potatoes	368	10.5	78.9	0.5	0	5.3	0.5	53	4	222 330 450 471	19		0055742552751
 Tropicana Orange Juice Homestyle 1.89L	44	0.8	10.8	0	9.2		0	0					0048500001783
-Farm House Homestyle White	253	8.9	49.4	3.2	5.1	2.5	0.6	405	4	270 322	79		0056573000190
+Farm House Homestyle White	253	8.9	49.4	3.2	5.1	2.5	0.6	405	4	270 322	79		0056573000190	slice:39.5
 McCain Breakfast Homefries	118	1.2	21.2	3.5	1.2	1.2	0.2	29	4		85		0055773000757
 The a2 Milk Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	44	1		250	1	0628011256232
 Paysan Homestyle Cretons	255	18.2	3.6	18.2	0	0	1.8	655	-		55		0064515910025
@@ -77,97 +77,97 @@ Cavendish Farms Simply Homestyle with Sea Salt Traditional Straight Cut Frozen F
 Mikes Homestyle Italian Sausage Meat Sauce	88	4.8	8	4	4.8	1.6	0.8	472	-		125	1	0628456252646
 Sainsbury's 2 Bake at Home White Baguettes	288	9.8	58	1.2	3.5	3.4	0.3	436	4	300	56		00411424
 Fleischmann's Simply Homemade simply homemade Cornbread	370	3.7	77.8	3.7	29.6	3.7	0	889	4	341 415 450 500	27		0040100000678
-Rao's Homemade Fusilli	375	12.5	75	1.8	3.6	3.6	0	0	1		56		0747479100052
+Rao's Homemade Fusilli	375	12.5	75	1.8	3.6	3.6	0	0	1		56		0747479100052	cup:74.7
 Blue Bell Ice Cream Homemade Vanilla	198	4.7	31.1	12.3	22.6	0	6.6	99	4	102 110 129 330 407 466	106		0071899051015
-Cedar's Hot Honey Organic Hommus	286	7.1	17.9	21.4	7.1	3.6	1.8	393	4	330 412	28		0044115403219
-Cedar's Organic Mediterranean Hommus with Toppings	286	7.1	10.7	25	0	3.6	3.6	375	4	330 412	28		0044115403028
-Cedar's Organic Original Hommus	267	7.1	10.7	21.4		3.6	3.6	393	4	330 412	28		0044115403011
+Cedar's Hot Honey Organic Hommus	286	7.1	17.9	21.4	7.1	3.6	1.8	393	4	330 412	28		0044115403219	tbsp:14
+Cedar's Organic Mediterranean Hommus with Toppings	286	7.1	10.7	25	0	3.6	3.6	375	4	330 412	28		0044115403028	tbsp:14
+Cedar's Organic Original Hommus	267	7.1	10.7	21.4		3.6	3.6	393	4	330 412	28		0044115403011	tbsp:14
 Dot's Homestyle Pretzels Honey Mustard Seasoned Pretzel Twists	464	7.1	71.4	17.9	14.3	0	0	929	4	296 330 414	28		0855712008789
 Harvest Basket Homestyle Chips	129	2.2	21.2	3.4	0.2	2.5	0.4	79	4	1400	100		20991364
-Impossible Homestyle Meatballs	247	14.1	10.6	16.5	0	2.4	4.1	518	4	306 330 461	85		0816697023044
-Rao's Homemade ARRABBIATA Spicy Marinara	80	1.6	4.8	5.6	3.2	0.8	0.8	328	3		125		0747479101936
-Bush’s best chili magic chili starter classic homestyle	77	3.8	13.8	0.4	1.5	3.1	0	769	4		130		0039400019008
+Impossible Homestyle Meatballs	247	14.1	10.6	16.5	0	2.4	4.1	518	4	306 330 461	85		0816697023044	meatball:28.3
+Rao's Homemade ARRABBIATA Spicy Marinara	80	1.6	4.8	5.6	3.2	0.8	0.8	328	3		125		0747479101936	cup:250
+Bush’s best chili magic chili starter classic homestyle	77	3.8	13.8	0.4	1.5	3.1	0	769	4		130		0039400019008	cup:260
 Golden Star Thai Hom Mali Jasmine Rice	300	5	66.7	0	0	1.1	0.2	14	1		60		0085968001207
 Hidden Valley Ranch Homestyle Seasoning Dressing & Dip Mix	4	0	1	0				45			100		0071100213850
-Great Value Buttery Homestyle Complete Potatoes	393	7.1	71.4	8.9	3.6	3.6	3.6	1610	4	171 222 330 340 450 471 627 631	28		0078742069814
+Great Value Buttery Homestyle Complete Potatoes	393	7.1	71.4	8.9	3.6	3.6	3.6	1610	4	171 222 330 340 450 471 627 631	28		0078742069814	cup:56
 Heat & Eat White Crusty Baguettes Bake-At-Home	254	8.9	49.9	1.4	3.7	2.9	0.4	360	4	300	109		0281314001505
-Smithfield Breakfast Sausage Hometown Original	321	18.2	3.6	25.5	1.8		9.1	800	4	310 320 326 330	55		0070800276967
-Armour Hearty homestyle corned beef hash, corned beef	178	9.3	9.3	11	0.4	0.8	4.2	415	4	250	397		0054100019370
-Hannah Organic Hommus Roasted Red Pepper	161	7.1	14.3	8.9	3.6	3.6	0	446	3	330	28		0768183003538
-Pop Secret Homestyle Butter Microwave Popcorn	520	8	48	32	0	8	16	1160	4	392	25		0023896178646
-Dot’s Original Homestyle Pretzels	500	7.1	67.9	21.4	0	3.6	1.8	0	-		28		0015665000821
+Smithfield Breakfast Sausage Hometown Original	321	18.2	3.6	25.5	1.8		9.1	800	4	310 320 326 330	55		0070800276967	cooked link:18.3
+Armour Hearty homestyle corned beef hash, corned beef	178	9.3	9.3	11	0.4	0.8	4.2	415	4	250	397		0054100019370	can:397
+Hannah Organic Hommus Roasted Red Pepper	161	7.1	14.3	8.9	3.6	3.6	0	446	3	330	28		0768183003538	tbsp:14
+Pop Secret Homestyle Butter Microwave Popcorn	520	8	48	32	0	8	16	1160	4	392	25		0023896178646	tbsp:12.5
+Dot’s Original Homestyle Pretzels	500	7.1	67.9	21.4	0	3.6	1.8	0	-		28		0015665000821	package:28
 Homepride Self Raising Flour	340	9.6	72	0.7	1.7		0.1	448	4	341 450 500			5010142008685
-Wasabi Home Bento BBQ Beef Yakisoba	123	5.6	16.1	3.4	5		0.7	256	4	1400 150 1510 220 260 300 330 415 500 501 621 635	400		5056297000723
+Wasabi Home Bento BBQ Beef Yakisoba	123	5.6	16.1	3.4	5		0.7	256	4	1400 150 1510 220 260 300 330 415 500 501 621 635	400		5056297000723	pack:400
 Annie's Homegrown Vegan Mac Shells and Sweet Potato Pumpkin	355	11.3	75.8	0.8	1.6	6.5	0	355	4	322	62		0013562001705
-Duncan hines, creamy home-style frosting, milk chocolate	400	0	62.9	14.3	54.3		7.1	257	4	202 270 306 322 330 331 435 450 471 481	35		0644209004393
-Pillsbury Southern Homestyle Buttermilk Biscuits	316	5.2	44.8	12.1	6.9	0.9	7.8	845	4	415 450 500 541	58		01818208
+Duncan hines, creamy home-style frosting, milk chocolate	400	0	62.9	14.3	54.3		7.1	257	4	202 270 306 322 330 331 435 450 471 481	35		0644209004393	tbsp:17.5
+Pillsbury Southern Homestyle Buttermilk Biscuits	316	5.2	44.8	12.1	6.9	0.9	7.8	845	4	415 450 500 541	58		01818208	biscuit:58
 Homen's All-In-One Ramen - Nouilles Japonnaises	468	10.6	57.8	21.6	2.4		9.9	2236	4	150 500 501 621			4901104850033
 Kroger Homestyle Cheese and Garlic Croutons	429	14.3	71.4	14.3	0		0	929					0011110813534
-Rao's Homemade Mushroom & Bell Pepper	71	1.8	6.2	4.4	3.5	1.8	0.4	425			113		0747479000093
-Rao's Homemade Rigatoni	375	12.5	75	1.8	3.6	3.6	0	0	1		56		0747479100137
-Trader Joe's Homestyle Flour Tortillas	309	9.1	47.3	9.1	1.8	1.8	0.9	582	4	322 330 450	55		00930758
+Rao's Homemade Mushroom & Bell Pepper	71	1.8	6.2	4.4	3.5	1.8	0.4	425			113		0747479000093	cup:226
+Rao's Homemade Rigatoni	375	12.5	75	1.8	3.6	3.6	0	0	1		56		0747479100137	cup:74.7
+Trader Joe's Homestyle Flour Tortillas	309	9.1	47.3	9.1	1.8	1.8	0.9	582	4	322 330 450	55		00930758	tortilla:55
 Annie's Homegrown Deluxe Aged Cheddar Macaroni & Cheese Made with Organic Pasta imp	310	12	49	8	5	4	4.5	770	4	270 401 415	100		0013562302109
 Bush's Best Golden Hominy	33	0.6	7.7	1.1	0	1.8	0	0	3		130		0039400017127
-Great Value Jasmine Rice Thai Hom Mali	400	6.7	77.8	0	0	0	0	0	1		50		0078742053004
+Great Value Jasmine Rice Thai Hom Mali	400	6.7	77.8	0	0	0	0	0	1		50		0078742053004	cup:200
 Hill Country Fare Quick Grits Enriched White Hominy	351	5.4	81.1	0	0	5.4	0	0	-				0041220830404
-Home Run Inn Classic Cheese Pizza	312	12.5	28.9	17.2	1.6	1.6	6.2	633	3		128		0031205060001
+Home Run Inn Classic Cheese Pizza	312	12.5	28.9	17.2	1.6	1.6	6.2	633	3		128		0031205060001	slice:128
 Trader Joe's Organic Chunky Homestyle Guacamole	133	0	10	15	3.3	3.3	3.3	400	3	330	30		00714983
 Caprice Thai Hom Mali Rice	170	3	40	0	0	1	0		-				8852116020920
 Rao's Homemade Linguine	375	12.5	75	1.8	1.8	3.6	0	0	1		56		0747479100014
 Rao's Homemade Thin Spaghetti	375	12.3	74.1	1.8	3.5	3.5	0.1	0	1		57		0747479100182
 Hormel Homestyle Chili With Beans	142	6.5	11.3	7.7	2.4	1.6	3.2	413	4	330	247		0037600020848
 Essenhaus Foods Homestyle noodles	400	16	70	6	2	4	2	20	1		50		0013951555178
-Heinz Homestyle Bistro Au Jus Gravy	17	0	3.3	0	0	0	0	567	4	150c 270 322 415 621	60		0013000798501
+Heinz Homestyle Bistro Au Jus Gravy	17	0	3.3	0	0	0	0	567	4	150c 270 322 415 621	60		0013000798501	cup:240
 Marketside Bake at Home French Baguette	246	8.8	50.9	0.9	1.8	1.8	0	561	4	300 330	57		0681131090889
-Mission Homestyle fajita flour tortillas	310	7.1	45.2	9.5	0	2.4	4.8	762	4	200 297 412 450 466 500	42		0073731070055
+Mission Homestyle fajita flour tortillas	310	7.1	45.2	9.5	0	2.4	4.8	762	4	200 297 412 450 466 500	42		0073731070055	tortilla:42
 Rao's Homemade Farfalle	375	12.5	75	1.8	3.6	3.6	0	0	1		56		0747479100120
-Steinfeld's Home Style Sauerkraut	17	0	3.3	0			0	633	3	211 222	30		0041820000054
-Annie's Homegrown Organic dressing thousand island	290	0	16.1	22.6	16.1	0	3.2	1180	4	415	31		0092325333239
-Cedar's Organic Roasted Red Pepper Hommus	214	3.6	14.3	14.3	3.6	3.6	1.8	393	3		28		0044115416028
+Steinfeld's Home Style Sauerkraut	17	0	3.3	0			0	633	3	211 222	30		0041820000054	tbsp:15
+Annie's Homegrown Organic dressing thousand island	290	0	16.1	22.6	16.1	0	3.2	1180	4	415	31		0092325333239	tbsp:15.5
+Cedar's Organic Roasted Red Pepper Hommus	214	3.6	14.3	14.3	3.6	3.6	1.8	393	3		28		0044115416028	tbsp:14
 Mrs. Miller's Homemade Noodles Mrs. Miller's Wide Egg Noodles	368	15.8	68.4	3.5	3.5	3.5	0.9	35	1		57		0092819250400
 Rao’s Homemade Calabrian Chili Marinara	80	1.6	5.6	5.6	4	1.6	0.8	312			125		0747479101929
-H-E-B Homestyle Flour Tortillas	306	8.2	46.9	9.2	0	2	4.1	1061	4	297 341 450	49		0041220600847
+H-E-B Homestyle Flour Tortillas	306	8.2	46.9	9.2	0	2	4.1	1061	4	297 341 450	49		0041220600847	tortilla:49
 Nature's Nectar Homestyle Lemonade	46	0	12.1	0	11.7		0	0	4				4099100171952
-Superb Bakehouse Classic Homestyle Waffles	267	5	30	15	3.3	1.7	1.7	208	4	330 336 415 500	60		0860012966929
+Superb Bakehouse Classic Homestyle Waffles	267	5	30	15	3.3	1.7	1.7	208	4	330 336 415 500	60		0860012966929	waffle:60
 Mayfield Homemade Vanilla Ice Cream	200	4	23	10	22	0	6	85	-		100		0075243201484
-Organic garlic hommus	179	7.1	17.9	8.9	3.6	3.6	0	429	3		28		0044115416035
+Organic garlic hommus	179	7.1	17.9	8.9	3.6	3.6	0	429	3		28		0044115416035	tbsp:14
 Homestyle Power Oats	400	24.6	53.8	10.8	21.5	9.2	1.5	231					0815918011297
-Bluebell Homemade Vanilla Ice cream	203	5.1	23.7	10.2	22.9	0	5.9	81	-		118		0071899037354
+Bluebell Homemade Vanilla Ice cream	203	5.1	23.7	10.2	22.9	0	5.9	81	-		118		0071899037354	cup:176.9
 Campbell’s Homestyle Chicken & Rice	44	2.4	6.6	1	0.7	0.7	0.4	323	-		458		0051000289537
 Del Monte Homestyle Sauerkraut	17	0	3.3	0					-		30		0024000256618
 Obela Hommus Classic	248	8	9.3	18.7	1	5.4	2.3	478	3	202 330	65		9346321000475
 Yumi's Traditional Hommus	244	5	8.5	21	0.5		2.5	410	3	202 260 330 575	20		9317444001564
 Wasabi Home Bento Sweet chilli chicken	138	5.7	18.6	4.8	7		0.4	334	4	150 1510 160 220 223 260 330 500 501 621	450		5056297000136
 Marque Repère Homard canadien entier cuit	87	19	0.6	0.9	0.5		0.2	480	3				3564706504578
-Tastino Bake at Home Rolls	268	9.1	54.3	1	3.8	2.5	0.3	393	4	262 472e	50		4056489124177
-Village Bakery 4 Bake at Home White Rolls	281	9	56.5	1.3	3.2	3.7	0.3	446	3	300	68		4088600011899
+Tastino Bake at Home Rolls	268	9.1	54.3	1	3.8	2.5	0.3	393	4	262 472e	50		4056489124177	petit pain:50
+Village Bakery 4 Bake at Home White Rolls	281	9	56.5	1.3	3.2	3.7	0.3	446	3	300	68		4088600011899	roll:68
 Lactantia 3.25% Lactose Free Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068200466057
-Dairyland 3.25% Ultrafiltered Homogenized Milk	72	7.2	3.6	3.2	3.6	0	2	28	1		250	1	0068700104084
+Dairyland 3.25% Ultrafiltered Homogenized Milk	72	7.2	3.6	3.2	3.6	0	2	28	1		250	1	0068700104084	cup:250
 Nature's Path Homestyle Waffles	300	1.4	48.6	10	5.7	1.4	2.1	257	4		70		0058449590521
 Trois Vallées Lait 3,25% homogénéisé, additionné de vitamine D	64	3.6	4.8	3.2	4.8	0	2	44	1			1	0776223000249
-Dairyland 3.25% Lactose Free Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068700102653
+Dairyland 3.25% Lactose Free Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068700102653	cup:250
 Great Value Homestyle Waffles	314	5.7	42.9	12.9	4.3	1.4	2.1	629	4	322	70		0681131712934
 Heinz Homestyle Chili Sauce	67	0.7	20	0	13.3	0	0	1000	3		15	1	05736601
 Homestead Bread Spelt Bread, Sourdough Whole Grain	255	8.5	48.9	2.1	0	6.4	0	88	3		700		0087782000015
-Kirkland Signature Jasmine Rice (Thai Hom Mali )	356	8.9	77.8	0.9	0	2.2	0.2	0			45		0096619685059
+Kirkland Signature Jasmine Rice (Thai Hom Mali )	356	8.9	77.8	0.9	0	2.2	0.2	0			45		0096619685059	cup:180
 Mikes Bolognese homestyle meat sauce	96	4	8	5.6	4.8	1.6	1.2	408	3	330	125	1	0628456252639
-Mrs. Dunster’s Homestyle Apple Cider Crescent Donuts	463	5.6	48.1	29.6	24.1	1.9	11.1	333	4	1100 466	54		0059548240126
+Mrs. Dunster’s Homestyle Apple Cider Crescent Donuts	463	5.6	48.1	29.6	24.1	1.9	11.1	333	4	1100 466	54		0059548240126	donut:27
 Natur Home style spread	133	0.7	33.3	0	26.7		0	0				1	0066581020417
 Neilson Fresh Homogenized 3.25% milk	64	3.2	4.8	3.2	4.8		2	50					0066800000046
 Rooster Thai Hom Mali Scented Jasmine Rice	356	6.7	80	0	0	0	0	0	1		45		0057197306101
 Home goodness Bouillon de poulet	3	0.7	0	0	0	0	0	220			150	1	0628988201914
 Au p'tit marché Bisque de homard	69	3.3	6.9	3.3	1.5	0	2.2	196	4	407 410 412			0628839006170
-Golden Home Ultra Thin Pizza Crust	289	8.9	60	2.2	2.2	2.2	1.1	178	-		45		0023402087004
-Rana Raviolis au homard du maine	247	10	33.2	8.9	7.9	5.8	5.3	547	4		190		0877448008697
+Golden Home Ultra Thin Pizza Crust	289	8.9	60	2.2	2.2	2.2	1.1	178	-		45		0023402087004	crust:135.1
+Rana Raviolis au homard du maine	247	10	33.2	8.9	7.9	5.8	5.3	547	4		190		0877448008697	cup:95
 Dairyland 3.25% Homogenized Milk With Vitamin D	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068700112003
 Save On Foods Homestyle loaf	260	10	48	2.5	1		0.1	480	3	330			0062639450410
-Deep Homestyle Paratha	338	7.7	49.2	12.3	1.5	4.6	3.1	477	3	500	65		0011433150811
+Deep Homestyle Paratha	338	7.7	49.2	12.3	1.5	4.6	3.1	477	3	500	65		0011433150811	piece:65
 Nutrilait 3.25% Homogenized Milk	64	3.2	4.8	3.2	4.8		2	50	-				0066589010120
-Litehouse Homestyle Ranch Dip & Spread	97	1	3	9	2	0	0.5	112	4	407 410 414	30		0077661170786
-President's Choice Homestyle Buttermilk Crispy Breaded Seasoned Chicken Breasts	179	18.6	10.7	6.4	0.7	0	1.1	450	4	330 500 520 541	140		0060383071226
+Litehouse Homestyle Ranch Dip & Spread	97	1	3	9	2	0	0.5	112	4	407 410 414	30		0077661170786	tbsp:15
+President's Choice Homestyle Buttermilk Crispy Breaded Seasoned Chicken Breasts	179	18.6	10.7	6.4	0.7	0	1.1	450	4	330 500 520 541	140		0060383071226	piece:140
 Renee's gourmet Homestyle Ranch	500	3.3	3.3	53.3	0	0	13.3	533	-		30	1	0062287112043
-Dot's Homestyle Pretzels	480	8	68	20	2	2	2	900	4	270 330 412 466 500 503 524 621	50		0015665001101
-Covered Bridge Homestyle Ketchup Kettle Cooked Potato Chips	520	6	60	26	6	6	2	620	-		50		0673879000657
+Dot's Homestyle Pretzels	480	8	68	20	2	2	2	900	4	270 330 412 466 500 503 524 621	50		0015665001101	piece:1.8
+Covered Bridge Homestyle Ketchup Kettle Cooked Potato Chips	520	6	60	26	6	6	2	620	-		50		0673879000657	chip:1.8
 Farmers 3.25% Homogenized Milk	64	3.6	5.2	3.2	5.2	0	2	38	-		250	1	0067997090803
 Holy Homous A fresh gourmet garlic bean dip ORIGINAL	267	6.7	16.7	20	0	3.3	1.7	250	-				0623993022301
 Homestyle Applesauce	71	0.3	19.5	0	16.8		0	0	-				0055369900034
@@ -176,21 +176,21 @@ Natrel Homogenized milk Organic 3.25%	64	3.6	4.8	3.2	4.4	0	2	44	-		250	1	0055872
 Neilson Homogenized 3.25% Milk	64	3.2	4.8	3.2	4.8		2	50	-		250	1	0066800000084
 President's Choice Milk 3.25% Homogenized	64	3.2	5.2	3.2	4.8	0	2.4	36	-		250	1	0060383870430
 Western Family Homestyle Chicken Broccoli & Spinach Lasagna	123	7	14.7	4.3	1	1.3	1.7	227	-		300		0062639284282
-Bob's Red Mill Granola Homestyle Peanut Butter	473	12.7	61.8	20	18.2	7.3	7.3	236	-		55		0039978003706
+Bob's Red Mill Granola Homestyle Peanut Butter	473	12.7	61.8	20	18.2	7.3	7.3	236	-		55		0039978003706	cup:110
 Boston Market Sweet and sour chicken home style meals	161	5	27	3.8	8.8	0.5	0.5	388	-				0717854322829
 Campbells Chunky Chili Homestyle Maison	92	5.9	10.6	2.8	2.1	2.4	1.1	261	-		425		0063211144895
 Delices d'autrefois Homestyle maison rosee sauce	64	1.6	10.4	2.4	4.8	1.6	0.4	264	-		125	1	0778657000024
 Happy Planet 3.5% Milk Grass Fed Organic Homogenized	68	3.2	5.2	3.6	4.8	0	2	42	-		250	1	0779172513020
 Homo milk	60	3.6	5.2	3.2	5.2	0	2		-				0057726002016
-Island City Baking Multigrain Homestyle	255	8.2	40	6.4	2.7	4.5	0.5	400	-		110		0680129028248
+Island City Baking Multigrain Homestyle	255	8.2	40	6.4	2.7	4.5	0.5	400	-		110		0680129028248	slice:55
 Kellogg's Rice Krispies Homestyle	394	3	78.8	9.1	39.4	0	3	394	-				0064100145924
 Lucerne Homogenized Milk	64	3.6	5.2	3.2	5.2		2		-				0821954078965
 Natrel 3.25% Milkfat Homogenized Milk	64	3.6	5.2	3.2	5.2		2	38	-		250	1	0064420010049
 Québon Homogenized Milk	160	9	12	8	11		5	110	-				0055872016017
 Safie home style marinated beets	100	0	23.3	0	23.3		0		-				0041798001459
-Uncle Bens Homestyle Chicken Flavour And Wild Rice	356	8.9	75.6	1.1	4.4	0	0.7	1044	-		45		0058496459642
-Uncle Yiannis Home Style Beets	150	6.7	30	0	20	6.7	0	1200	-		30		0707595401167
-Western Family Homestyle Shepard's Pie	83	5.3	5.7	4	1.7	1	1.7	283	-		300		0062639336356
+Uncle Bens Homestyle Chicken Flavour And Wild Rice	356	8.9	75.6	1.1	4.4	0	0.7	1044	-		45		0058496459642	package:135.1
+Uncle Yiannis Home Style Beets	150	6.7	30	0	20	6.7	0	1200	-		30		0707595401167	piece:30
+Western Family Homestyle Shepard's Pie	83	5.3	5.7	4	1.7	1	1.7	283	-		300		0062639336356	tray:900.9
 Clark Classic Homestyle Baked Beans	142	6.7	28.3	0.4	10	7.5		425	-		120		0064300221008
 Farm Boy Homestyle Chicken Gravy	117	3.3	8.3	7.5	0	0	5	417	-		60	1	0014239000731
 Iga Homestyle Sourdough Loaf	200	8	42	1	1	7	0.4	430	-		100		0010000004359
@@ -198,24 +198,24 @@ Chair de homard cuite	106	20	1.2	0.6	0	0	0	376	-				0067534003402
 Home style chicken noodle	24	2	2.8	0.4	0	0	0.1	340	-				0623682125344
 Homestyle Tuna Casserole	154	8.8	12.3	7.9	0.9	0.9	3.5	317	-				0661815006511
 Homogenized milk	64	3.2	5.6	3.2	4.8	0	2	42	-				0060477000804
-Aldi Bake at Home White Baguettes	290	8.7	59.3	1.2	4	3.8	0.3	1221	3	300	68		4088600229928
+Aldi Bake at Home White Baguettes	290	8.7	59.3	1.2	4	3.8	0.3	1221	3	300	68		4088600229928	baguette:136
 Annie's Homegrown Annie's organic bunny fruit snacks summer strawberry pouches	350	0	85	0	55	0	0	243	4	330 331 440 903	23		0013562011070
 Annie's Homegrown Annies	348	0	82.6	0	47.8	0	0	239	4	330 331 440 903	23		0013562011056
 Our Home Parm Crisps Four Cheese Baked Cheese Snack	571	44	2	38	0	0	26	1200	3		28		0893222000879
 Tropicana Pure Premium Orange Juice Homestyle Some Pulp	110	2	26	0	22		0	0	1		240	1	0048500202753
 Aldi Bake At Home Protein Rolls	282	20.6	26.4	8.8	2.8	7.8	1	430	4	262	67		4061463667793
 Aunt Bessie's Crispy Homestyle Mini Roasties	116	1.9	19	3.1	1	1.8	0.4	125	4	1400 150	100		5000227506267
-Cedar's All Natural Hommus	179	3.6	14.3	10.7	3.6	3.6	0	679	4	330 412	28		0044115008117
+Cedar's All Natural Hommus	179	3.6	14.3	10.7	3.6	3.6	0	679	4	330 412	28		0044115008117	tbsp:14
 Cedar's Zesty Lemon Hommus	179	3.6	17.9	10.7	3.6	3.6	0	286	4	330 412	28		0044115008186
-La Banderita Homestyle Flour Tortillas	338	6.7	50	8.3	1.7	1.7	4.2	500	4		60		0027331010874
+La Banderita Homestyle Flour Tortillas	338	6.7	50	8.3	1.7	1.7	4.2	500	4		60		0027331010874	tortilla:60
 Annie's Homegrown Organic Vegan Mac Elbow Rice Pasta & Sauce	371	6.5	74.2	4	1.6	1.6	1.6	823	4	270 322	62		0013562002214
 Kroger Homestyle Mashed Potatoes	143	1.4	17.1	7.9	0.7		5	407	4	202 450			0011110386441
 Bob's Red Mill Granola Coconut Spice Homestyle	500	10	56.7	26.7	16.7	6.7	20	23	4	306	30		0039978021731
-Great Value Homestyle Meatballs	294	13	7	21	3	2	9	530	4		85		0078742086729
-Hormel Mary kitchen homestyle roast beef hash	148	6.8	10.2	8.9	0.4	1.3	3.8	419	4	150c	236		0037600807456
+Great Value Homestyle Meatballs	294	13	7	21	3	2	9	530	4		85		0078742086729	meatball:14.2
+Hormel Mary kitchen homestyle roast beef hash	148	6.8	10.2	8.9	0.4	1.3	3.8	419	4	150c	236		0037600807456	cup:236
 South Mountain Creamery Whole Homogenized Milk	67	3.3	4.6	3.8	4.6		2.5		1		240	1	0812813020287
 Cedar's Roasted Red Pepper Hommus	179	3.6	14.3	12.5	3.6	3.6		429	4	330 412	28		0044115016037
-Channels Home style chicken noodle	35	2.6	3.7	1.1	0.4	0.4	0.3	323	4	407	458		0051000288028
+Channels Home style chicken noodle	35	2.6	3.7	1.1	0.4	0.4	0.3	323	4	407	458		0051000288028	can:458
 Country Crock Homestyle Heavy Whipping Cream Dairy Free	300	0	0	30	0		23.3	33	4	160a 322 410 412 471 473	15	1	0011115001950
 Dot's Homestyle Pretzels BBQ Flavored Seasoned Pretzel Twists	464	7.1	71.4	17.9	14.3	0	0	929	4	160c 330	28		0850031719972
 Dot's Homestyle Pretzels Buffalo Seasoned Pretzel Twists	500	7.1	67.9	21.4	0	0	1.8	1214	4	330 621 627 631	28		0015665000890
@@ -225,10 +225,10 @@ Gordo's Homestyle Recipe Queso Dip	233	10	3.3	16.7	3.3	0	10	733	4	160b 200 202 4
 HomeTown Hungry Jack Butter Flavored Syrup	367	0	90	0	66.7	0	0	283	4	150c 200 211 331 466	30	1	0013300009628
 Kroger Homestyle Waffles	300	8.6	40	10	2.9	1.4	1.4	714	4	322 450 500			0011110789709
 P.F. Chang’s Home Menu General Chang’s Chicken	144	6.1	20.2	4.2	7.7	0.6	0.5	266	4	270	312		0031000620301
-Progresso Homestyle Chicken Soup	40	2.8	5.3	0.8	0.8	0.5	0.3	293	4		396		0041196123630
-Rao's Homemade Roasted Garlic Pizza	83	1.7	8.3	5	3.3	1.7	0	300	3		60		0747479101738
-Rao's Homemade Vodka Arrabbiata	80	2.4	5.6	4.8	4.8	0.8	1.2	272	4		125		0747479101714
-Trader Joe's Homestyle Pancakes	216	4.3	37.1	6	8.6	0.9	0.9	353	4	341 415 450 500	116		00970020
+Progresso Homestyle Chicken Soup	40	2.8	5.3	0.8	0.8	0.5	0.3	293	4		396		0041196123630	can:396
+Rao's Homemade Roasted Garlic Pizza	83	1.7	8.3	5	3.3	1.7	0	300	3		60		0747479101738	cup:240
+Rao's Homemade Vodka Arrabbiata	80	2.4	5.6	4.8	4.8	0.8	1.2	272	4		125		0747479101714	cup:250
+Trader Joe's Homestyle Pancakes	216	4.3	37.1	6	8.6	0.9	0.9	353	4	341 415 450 500	116		00970020	pancke:38.7
 Annie's Homegrown Bernie’s Farm Macaroni & Cheese	270	10	48	4	4	3	2	390	4		100		0013562000562
 Cedar's Balsamic Caramelized Onion Hommus	250	3.6	14.3	16.1	3.6	3.6	1.8	375	4	412	28		0044115008148
 Cedar's Mediterranean Pine Nut Hommus	286	7.1	10.7	25	0	3.6	3.6	357	3		28		0044115403417
@@ -236,11 +236,11 @@ Heinz Home style chicken gravy	50	0	5	2.5	0	0	0.8	400	4	150c 322 340 471 627 631
 Home Run Inn Sausage & Uncured Pepperoni Classic Pizza	288	13.7	23.3	15.1	1.4	1.4	5.5	644	4	160c	146		0031205051009
 Home Run Inn Uncured Pepperoni Classic Pizza	346	15.7	29.9	18.1	0.8	1.6	7.1	992	4	160c	127		0031205070000
 Light 'n Fluffy Homestyle Egg Noodles	375	14.3	69.6	4.5	3.6	3.6	0.9		1				0033400180188
-Productos Chata Pozole Pork And Hominy Soup	220	15.9	29.4	4.9	0	6.1	1.8	808	4	150c 330 621	236		0889445000079
+Productos Chata Pozole Pork And Hominy Soup	220	15.9	29.4	4.9	0	6.1	1.8	808	4	150c 330 621	236		0889445000079	cup:708.7
 Rao's Homemade Tomato Herb	72	1.6	4.8	4.8	4	0.8	0.8	280	3		125		0747479001601
 Rao's Made For Home Chicken Parmesan with Spaghetti	150	8.4	13.7	6.6	2.2	1.3	1.8	317	3		227		0747479300018
-Archway Homestyle Soft Molasses Cookies	370	3.7	70.4	9.3	37	3.7	5.6	481	4	202 322 422 500	27		0027500613714
-Duncan Hines Creamy home-style frosting	400	0	65.7	17.1	62.9		4.3	200	4	102 202 330 331 435 450 471	35		0644209405008
+Archway Homestyle Soft Molasses Cookies	370	3.7	70.4	9.3	37	3.7	5.6	481	4	202 322 422 500	27		0027500613714	cookie:27
+Duncan Hines Creamy home-style frosting	400	0	65.7	17.1	62.9		4.3	200	4	102 202 330 331 435 450 471	35		0644209405008	tbsp:17.5
 Rao's Homemade Four Cheese Alfredo	177	4.8	1.6	16.1	1.6		9.7	710	4	415	62		0747479101745
 Asda Bake at home 2 stonebaked baguettes	289	9.8	58	1.2	3.5	3.4	0.3	440	4	1510 300			5057172668410
 Cedar's Garlic Hommus	143	7.1	17.9	5.4	3.6	3.6		357	4	330 412	28		0044115008216
@@ -248,57 +248,57 @@ Cedar's Hommus classic original	214	7.1	14.3	16.1	3.6	3.6	1.8	411	4	330 412			00
 Chosen Foods Homestyle Balsamic Dressing & Marinade	400	0	10	40	6.7	0	5	533	3		30	1	0815074023837
 Countryside Creamery Homestyle Spread	357	0	0	42.9	0	0	10.7	714	4	322			4088500699753
 Turkey Hill Homemade Vanilla	195	3.4	24.1	10.3	18.4	0	6.9	92	4	150a 160b 407 466 471			0020735161661
-365 Everyday Value Organic homestyle waffles	286	7.1	42.9	10	7.1	4.3	1.4	429	4	322 341 450 500	70		0099482436964
+365 Everyday Value Organic homestyle waffles	286	7.1	42.9	10	7.1	4.3	1.4	429	4	322 341 450 500	70		0099482436964	waffle:35
 Annie's Homegrown Organic Strawberry Really Peely Fruit Tape 6 Count	381	0	81	4.8	57.1	4.8	0	48	4	330 440	21		0013562002412
-Bimbo Home Style Pound Cake	427	5.3	56	20	26.7	1.3	8	379	4	102 129 1520 200 202 281 322 341 415 420 422 471 475 481 500 521 541	75		0074323010855
-Brookdale Corned Beef Hash Homestyle	149	7.3	9.8	10.1	0.5	0.8	4.3	412	4	250	396		4099100025293
+Bimbo Home Style Pound Cake	427	5.3	56	20	26.7	1.3	8	379	4	102 129 1520 200 202 281 322 341 415 420 422 471 475 481 500 521 541	75		0074323010855	slice:37.5
+Brookdale Corned Beef Hash Homestyle	149	7.3	9.8	10.1	0.5	0.8	4.3	412	4	250	396		4099100025293	container:396
 Campbell's Homestyle Chicken Noodle Soup	50	2.5	6.7	1.7	0.4	0	0.4	742	4	621	120	1	0051000024572
-Cedar's Dark Chocolate Hommus	286	3.6	39.3	14.3	25	3.6	1.8	125	3	234	28		0044115008384
+Cedar's Dark Chocolate Hommus	286	3.6	39.3	14.3	25	3.6	1.8	125	3	234	28		0044115008384	tbsp:14
 Cedar's Garlic Hommus with Toppings	250	7.1	14.3	17.9	3.6	3.6	1.8	411	4	330 412	28		0044115403035
-Cedar's Herby Tomato - Reserve Hommus	214	7.1	10.7	14.3	3.6	3.6	0	464	-		28		0044115103430
+Cedar's Herby Tomato - Reserve Hommus	214	7.1	10.7	14.3	3.6	3.6	0	464	-		28		0044115103430	tbsp:14
 Cedar's Lemon Hommus	179	3.6	14.3	12.5	3.6	3.2	0	393	4	330 412			0044115403189
 El Sol Cacique Homestyle Organic Salsa	17	0	3.3	0	3.3		0	600	3	330			0858613371037
-Good & Gather Homestyle Turkey Meatballs	176	16.5	9.4	8.2	2.4	0	2.9	612	3		85		0085239020845
-HEINZ HomeStyle Beef Gravy	42	1.7	6.7	1.7	0	0	0	600	4	150a 322 627 631	60		0013000798006
+Good & Gather Homestyle Turkey Meatballs	176	16.5	9.4	8.2	2.4	0	2.9	612	3		85		0085239020845	meatball:21.2
+HEINZ HomeStyle Beef Gravy	42	1.7	6.7	1.7	0	0	0	600	4	150a 322 627 631	60		0013000798006	cup:240
 Homai Premium Sushi Rice	356	6.7	80	0	0.1	1.5	0.2	2	1		45		0073176280057
-Homestyle sauce, arrabbiata	56	1.6	4.8	3.2	4	0.8	0.8	320	3		125		0020038920323
+Homestyle sauce, arrabbiata	56	1.6	4.8	3.2	4	0.8	0.8	320	3		125		0020038920323	cup:250
 Lindy's Homemade Tropical Italian Ice Combo	68	0	16.3	0	13	0	0	8	4	102 296 322 330 407 412 415	177	1	0815294000205
-Mission Homestyle Soft Taco Flour Tortillas	312	6.2	48.4	9.4	0	1.6	3.1	625	4	200 297 412 450 466 500	64		0073731002384
+Mission Homestyle Soft Taco Flour Tortillas	312	6.2	48.4	9.4	0	1.6	3.1	625	4	200 297 412 450 466 500	64		0073731002384	tortilla:64
 Our Home Parm Crisps Four Cheese	571	46.4	0	39.3	0	0	25	1214			28		0840093500915
-Pawleys Island Specialty Foods Palmetto Cheese Spread Original Homestyle Pimento Cheese	467	13.3	3.3	43.3			16.7	567	4	1105 202 235 262 385 412 415 460	30		0896040001004
+Pawleys Island Specialty Foods Palmetto Cheese Spread Original Homestyle Pimento Cheese	467	13.3	3.3	43.3			16.7	567	4	1105 202 235 262 385 412 415 460	30		0896040001004	tbsp:15
 Rao's Homemade Bacon Alfredo	177	4.8	1.6	16.1	1.6	0	9.7	774	4	415	62		0747479101851
 Annie's Annies homegrown organic red wine olive oil vinaigrette	483	0	3.5	48.3	0	0	6.9	596	4	415	29		0092325333307
-Annie's Homegrown Organic Asian Sesame Dressing	419	0	12.9	38.7	9.7	0	3.2	918	4	415	31		0092325333468
-Annie's Homegrown Organic Balsamic Vinaigrette	345	0	6.9	34.5	3.5	0	3.5	207	4	415	29		0092325333505
+Annie's Homegrown Organic Asian Sesame Dressing	419	0	12.9	38.7	9.7	0	3.2	918	4	415	31		0092325333468	tbsp:15.5
+Annie's Homegrown Organic Balsamic Vinaigrette	345	0	6.9	34.5	3.5	0	3.5	207	4	415	29		0092325333505	tbsp:14.5
 Annie's Homegrown Organic green goddess dressing	333	0	3.3	36.7	3.3	0	3.3	914	4	415	30		0092325333444
-Great Value Homestyle Vanilla Flavored Ice Cream	213	3.4	27	10.1	20.2	0	6.7	101	4	407 410 412 466	89		0078742007908
+Great Value Homestyle Vanilla Flavored Ice Cream	213	3.4	27	10.1	20.2	0	6.7	101	4	407 410 412 466	89		0078742007908	cup:133.4
 Lindy's Homemade Italian Ice	129	0	31.8	0	31.8	0	0	18	4	129 322 330 407 412 415	85		0815294000083
 Rao's Homemade Rao's Creamy Roasted Garlic sauce	104	2.4	6.4	7.2	0.8	0.8	4.8	320	-		125		0747479102117
 Amish Kitchens Homestyle Extra Wide Egg Noodles	393	16.1	69.6	6.2	1.8	1.8	1.8	18	1		56		0070200996427
 Home Pride Hot Dog Sliced Enriched Buns	279	9.3	55.8	3.5	9.3	2.3	0	512	4	170 200 282 300 322 341 471 472e 481 516 517 916 930	43		0072250006576
 Hormel square table Homel Turkey Breast & Gravy	79	11.4	2.9	1.4	1.4	0	0.7	650	4	150c 330 412 415	140		0037600478502
 Kid Vids Educational Entertainment Dot's, Homestyle Pretzels	464	7.1	64.3	21.4	3.6	3.6	0	1286	4	270 330 412 415 466 621	28		0609207082187
-Weis Real turkey homestyle gravy	42	1.7	5	1.7	0	0	0	483	4	150c 322 471	60		0041497274390
-Breakfast Best Homesyle Waffles	271	8.6	40	10	2.9	1.4	1.4	714	4	322 450 500	70		4099100079692
-Campbell's HOME STYLE italian-style wedding spinach & meatballs in chicken broth	51	2.8	5.2	1.3	0.9	0.7	0.5	301	4		458		0051000287953
+Weis Real turkey homestyle gravy	42	1.7	5	1.7	0	0	0	483	4	150c 322 471	60		0041497274390	cup:240
+Breakfast Best Homesyle Waffles	271	8.6	40	10	2.9	1.4	1.4	714	4	322 450 500	70		4099100079692	waffle:35
+Campbell's HOME STYLE italian-style wedding spinach & meatballs in chicken broth	51	2.8	5.2	1.3	0.9	0.7	0.5	301	4		458		0051000287953	can:458
 Cedar's Organic Balsamic Caramelized Onion Hommus With Toppings	286	25.5	10.7	21.4	3.6	3.6	3.6	393	-		28		0044115403141
-Gaza Classic Sea Salt Homestyle Potato Chips	536	7.1	57.1	32.1	0	0	3.6	446			28		0850062393349
+Gaza Classic Sea Salt Homestyle Potato Chips	536	7.1	57.1	32.1	0	0	3.6	446			28		0850062393349	chip:2
 Kinders Homestyle Stuffing Mix	429	8.6	62.9	17.1	2.9	2.9	0	1629	4		35		0755795500197
-Simple Truth Organic Homestyle chicken tenders	202	19	9.5	9.5	2.4	0		464	4	336 500	84		0011110083333
+Simple Truth Organic Homestyle chicken tenders	202	19	9.5	9.5	2.4	0		464	4	336 500	84		0011110083333	piece:33.6
 Simple Truth Organic Homestyle waffles	271	5.7	40	10	7.1		1.4	414					0011110012302
 Aunt Bessie Homestyle vegetable gravy	22	0.1	5.3	0.1	0.4		0	144	-				5025820006501
-Cooked Perfect Homestyle Meatballs	235	16.5	8.2	15.3	3.5	2.4	5.3	682	4		85		0036669028567
-Eggo Homestyle	257	5.7	42.9	7.1	5.7	1.4	1.4	471	4	322 341 500 541	70		0038000402401
+Cooked Perfect Homestyle Meatballs	235	16.5	8.2	15.3	3.5	2.4	5.3	682	4		85		0036669028567	meatball:14.2
+Eggo Homestyle	257	5.7	42.9	7.1	5.7	1.4	1.4	471	4	322 341 500 541	70		0038000402401	waffle:35
 H-E-B White corn tortillas homestyle	211	2.6	42.1	2.6	0	5.3	0	250	-				0041220587421
-Kellogg's Homestyle Eggo Waffles	257	5.7	42.9	7.1	5.7	1.4	1.4	471	4	341 500	70		0038000940644
+Kellogg's Homestyle Eggo Waffles	257	5.7	42.9	7.1	5.7	1.4	1.4	471	4	341 500	70		0038000940644	waffle:35
 Nature's Nectar Homestyle raspberry lemonade	46	0	11.7	0	11.2		0		4				4099100301212
-Trader Joe's Homestyle Tuna Salad with Albacore Tuna, Celery & Green Onions	284	15	1	25	1		2	310	-		100		00596367
+Trader Joe's Homestyle Tuna Salad with Albacore Tuna, Celery & Green Onions	284	15	1	25	1		2	310	-		100		00596367	cup:200
 Annie's Homegrown Gluten Free Rice Pasta & Cheddar Micro Cup	386	8.8	70.2	7	3.5	1.8	5.3	684	4	322	57		0013562610518
 Non-Homogenized Whole Milk Yogurt	88	3.5	10.6	3.5	8.8	0	2.4	51	3		170		0687652600514
 Tesco Ripen At Home Bananas	90	1.2	20.3	0.5	18.1	1.4		4	-		100		10001882
-365 Whole Foods Market Gluten Free Homestyle Waffles	303	6.6	39.5	13.2	6.6	1.3	2	592	4	322 341 415 450 500	76		0099482523428
-Homestyle Oatmeal Raisin Soft Baked Cookies	400	4	72	12	36	4	6	340	4	150c 322 500	25		0041820823233
-Squeezable homestyle relish	0	0	0	0				933	4	102 133 211 412 433 955	15		0054100019004
+365 Whole Foods Market Gluten Free Homestyle Waffles	303	6.6	39.5	13.2	6.6	1.3	2	592	4	322 341 415 450 500	76		0099482523428	waffle:38
+Homestyle Oatmeal Raisin Soft Baked Cookies	400	4	72	12	36	4	6	340	4	150c 322 500	25		0041820823233	cookie:25
+Squeezable homestyle relish	0	0	0	0				933	4	102 133 211 412 433 955	15		0054100019004	tbsp:15
 Chili Homestyle	143	0	28.6	0	0	0	0	10000					0850004216835
 Clancy's Honey Mustard Homestyle Seasoned Pretzel Twists	464	7.1	75	12.5	14.3	3.6	0	714	-		28		4061463972200
 Homestyle Potato Chips Original Flavor My Dad’s Chips	571	7.1	53.6	35.7	0	7.1	5.4	357	-		28		0051497352882
@@ -321,124 +321,124 @@ Heinz Homemade	61	0.4	13	0.3	12	2.3	0.1	12	1		100		5000157079947
 Guerrero Homestyle Burritos	265	8.4	46.4	4.2	4.5	2.7	2.1	886	-		71		9305000010327
 McCain Home Chips Crinkle	209	2.8	29	8.5	0.7	3	1	156	4	100 1400 160c	100		5010228000978
 Homann Pikanter Nudelsalat	221	3	15.9	16.2	3.5		1.9	660	-				4030800040636
-Sainsbury's Bake At Home Multigrain Baguette	258	8	49.8	2.1	2.4	3.2	0.3	1	-		125		5063334022105
+Sainsbury's Bake At Home Multigrain Baguette	258	8	49.8	2.1	2.4	3.2	0.3	1	-		125		5063334022105	baguette:125
 Sainsbury's Bake At Home Seeded Rolls	316	10.1	58	3.7	3		0.5	441	-		100		5063334022112
 Homei Whole Unpeeled Straw Mushrooms	14	1.8	1.8	0	0	1.8	0	213	3		110		0054152201136
 Tesco Bake at home baguettes	295	8.9	59.8	1.3	3.7	4.2	0.4	440	3	300	75		5010204585390
 Giazza Pizza Fresh Homemade Cheese	236	10	27.9	10	2.1	1.4	4.3	28	4		140		0880066460143
 Hubbard Peanut Home cooked salted peanuts	571	25	21.4	50	0	7.1	7.1	429	3		28		0762155200109
-Boston Market Country Fried Beef Steak with Signature, Homestyle Mashed Potatoes &	131	4.8	12	7	1.3	0.5	2.9	318	4	160c 222 320 321 330 450 471 500 541	374		0738912022413
-Sweet Home Farm Granola French Vanilla With Almonds	456	8.8	71.9	14	24.6	5.3	1.8	132	4		57		0075070350560
+Boston Market Country Fried Beef Steak with Signature, Homestyle Mashed Potatoes &	131	4.8	12	7	1.3	0.5	2.9	318	4	160c 222 320 321 330 450 471 500 541	374		0738912022413	package:374
+Sweet Home Farm Granola French Vanilla With Almonds	456	8.8	71.9	14	24.6	5.3	1.8	132	4		57		0075070350560	cup:76
 Tortillas Mexico Home style corn tortillas	158	3.5	35.1	1.8	0	3.5	0	0	4	202 282 297 466			0015696033348
 Bettergoods Homestyle chicken pot pie	258	5.8	21.7	16.7	0.8	0.4	5	271	4	407	240		0194346253258
-Kellogg's Rice Krispies Treats Homestyle Original	394	3	78.8	9.1	36.4	0	3	394	4	321 322 422 428 472e	33		0038000244742
+Kellogg's Rice Krispies Treats Homestyle Original	394	3	78.8	9.1	36.4	0	3	394	4	321 322 422 428 472e	33		0038000244742	bar:33
 Annie's Homegrown organic cheesy ravioli	74	2.1	16.1	0.4	4.1	1.6	0.4	264	3	330	242		0013562313020
-Gelson’s Home Style Tortilla Chips	500	7.1	53.6	28.6					3		28		0023631111952
-Slaton Bakery Home made vanilla wafers	500	7.1	71.4	21.4	25	3.6	8.9	1210	3	500	28		0851944004001
-Bob Evans All Natural Mashed Potatoes Homestyle Classic	114	2.1	13.6	5.7	0	1.1	3.2	279	3		140		0075900003260
-Golden Home Protein Ultra Thin Pizza Crust	240	36	18	3	0	2	1	580	4	280 281 297 338 341 435 471	50		0023402087356
-Armour Classic home style beef stew	90	3.1	8.2	4.7	1.2	0.8	1.8	506	4	150a 627 631	255		0054100338518
-Cambell’s AJ - Home Style Broccoli & Cheddar Soup	96	1.7	6.5	7	1.1	0.8	2.5	420	4	270	355		0051000289520
+Gelson’s Home Style Tortilla Chips	500	7.1	53.6	28.6					3		28		0023631111952	chip:3.5
+Slaton Bakery Home made vanilla wafers	500	7.1	71.4	21.4	25	3.6	8.9	1210	3	500	28		0851944004001	wafer:3.5
+Bob Evans All Natural Mashed Potatoes Homestyle Classic	114	2.1	13.6	5.7	0	1.1	3.2	279	3		140		0075900003260	cup:280
+Golden Home Protein Ultra Thin Pizza Crust	240	36	18	3	0	2	1	580	4	280 281 297 338 341 435 471	50		0023402087356	crust:50
+Armour Classic home style beef stew	90	3.1	8.2	4.7	1.2	0.8	1.8	506	4	150a 627 631	255		0054100338518	cup:255
+Cambell’s AJ - Home Style Broccoli & Cheddar Soup	96	1.7	6.5	7	1.1	0.8	2.5	420	4	270	355		0051000289520	can:355
 Nuffin Hommus Dip	290	5.5	10.5	24.5	1	3.9	2.5	405	3		20		9330370013012
 (Home Bargains) CINEMA STYLE MICROWAVE POP CORN Batted	442	9.1	45	23	0.8	9.5	11	983	3		100		10421901
 Asda extra special Bake At Home Stone Baked Rolls	282	9.6	43.8	7.6	3.1	5.8	1.9	1728	4	300			5063089168554
 Bob's Red Mill Homestyle Pancake & Waffle Mix - Just add water	130	4	24	1.5	6	1	1	943	3	336 341			0039978002372
-Campbells Home style Mexican Style Street Corn Soup	350	6	36	20	9	4	7	1490	4		100		0051000289513
+Campbells Home style Mexican Style Street Corn Soup	350	6	36	20	9	4	7	1490	4		100		0051000289513	can:100
 Country Crock Homestyle Dairy Free Unsalted Butter	714	0	0	78.6	0	0	42.9	0	4	160a 322 330	14		0027400800658
 Earthly Grains Thai Hom Mali Jasmine Rice	356	6.7	80	0	0	2.2	0	0	1		45		4061462564505
-Effie's Homemade Biscuits Almond	500	9.4	56.2	28.1	18.8	6.2	10.9	422	3	500	32		0891077002222
-Eggo Minis Homestyle Waffles	258	5.4	45.2	6.5	7.5	1.1	1.6	333	4	160a 322 341 500 541	93		0038000017148
+Effie's Homemade Biscuits Almond	500	9.4	56.2	28.1	18.8	6.2	10.9	422	3	500	32		0891077002222	biscuit:10.7
+Eggo Minis Homestyle Waffles	258	5.4	45.2	6.5	7.5	1.1	1.6	333	4	160a 322 341 500 541	93		0038000017148	waffle:31
 Evergreen Thick and Fluffy Homestyle Waffles	274	8.1	40.3	9.7	11.3	4.8	1.6	532	4	341 450 500	62		0850026648294
-Fresherized Foods Homestyle Guacamole	150	0	6.7	13.3	0	3.3	1.7	383	4		30		0037600698221
-Gillian's, home-style stuffing	321	0	50	7.1	0	0	0	679	4	415	14		0763775329119
-Great Value Fully Cooked Homestyle Chicken Fries	233	14.4	16.7	12.2	1.1	1.1	2.8	822	4	336 500	90		0078742021317
+Fresherized Foods Homestyle Guacamole	150	0	6.7	13.3	0	3.3	1.7	383	4		30		0037600698221	tbsp:15
+Gillian's, home-style stuffing	321	0	50	7.1	0	0	0	679	4	415	14		0763775329119	cup:28
+Great Value Fully Cooked Homestyle Chicken Fries	233	14.4	16.7	12.2	1.1	1.1	2.8	822	4	336 500	90		0078742021317	piece:11.2
 Healing Home Foods Maple Cinnamon Graham Bites	500	14.3	32.1	35.7	17.9	7.1	1.8	71	3		28		0855025005437
-Home Browns Lightly Seasoned & Chopped Potatoes	219	3.1	20.3	12.5	1.6	1.6	3.1	422	4	202 450	64		0044979006908
+Home Browns Lightly Seasoned & Chopped Potatoes	219	3.1	20.3	12.5	1.6	1.6	3.1	422	4	202 450	64		0044979006908	patty:64
 Home Style Mexican-style Chicken Tortilla soup	55	2.8	8.7	0.9	1.1	1.1	0.2	321	4	407	458		0051000287977
 Homepride Pasta Bake Creamy Tomato & Herb	104	1.8	7.3	7.3	5.8	1.2	0.7	372	4	330 415	100		5000354908910
 Marks & Spencers Home Style Chips	133	2.1	19.7	4.5	0.1	2.7	0.5	0	4	160c	100		00260602
 Member's Mark Homestyle Guacamole Chunky	150	0	6.7	13.3	0	2.7	3.3	400	3				0193968035853
 Old Home Greek Yogurt	140	16	7	6	3	0	3.5	100	4		170		0070322106384
 P.F. Changs Home Menu Honey Chicken	196	11.7	22.1	6.7	11.7	0	0.9	669	4	270 339 341 450 500	163		0031000620080
-Pillsbury Original Grands Southern Homestyle Biscuits	310	5.2	46.6	12.1	6.9	1.7	7.8	845	4	202 415 450 500 541	58		01818606
+Pillsbury Original Grands Southern Homestyle Biscuits	310	5.2	46.6	12.1	6.9	1.7	7.8	845	4	202 415 450 500 541	58		01818606	biscuit:58
 Publix Homestyle Red Potato Salad	200	2.1	14.3	14.3	1.4	1.4	2.5	350	4	202 211 234 330 385 415			0041415056626
 Rao's Homemade Pizza Arrabbiata	75	1.7	5	5	3.3	1.7	0	300	3		60		0747479061094
-Rosina Meatballs Homestyle	271	15.3	7.1	21.2	1.2	2.4	8.2	624	4	150a 407 410 412 415	85		0077083407217
-Sweet Home Farm Granola Maple Pecan With Real Maple Syrup	455	7.3	72.7	14.6	25.4	5.5	1.8	127	4		55		0075070350577
-The Cheesecake Factory At Home Our Famous Brown Bread	286	10.7	53.6	3.6	14.3	3.6			4	150a 322	28		0039677958857
+Rosina Meatballs Homestyle	271	15.3	7.1	21.2	1.2	2.4	8.2	624	4	150a 407 410 412 415	85		0077083407217	meatball:14.2
+Sweet Home Farm Granola Maple Pecan With Real Maple Syrup	455	7.3	72.7	14.6	25.4	5.5	1.8	127	4		55		0075070350577	cup:82.5
+The Cheesecake Factory At Home Our Famous Brown Bread	286	10.7	53.6	3.6	14.3	3.6			4	150a 322	28		0039677958857	roll:28
 Trader Joe's Homestyle Angus Beef Meatballs	311	17.7	5.2	22.9	0	0	10.4	354	4		96		00812429
 Veggies Made Great Home style Cornbread	281	5.3	43.9	8.8	17.5	1.8	5.3	351	4	341 450 500	57		0704863100012
 365 Whole Foods Market Homestyle Waffles	293	5.3	44	12	8	4	0.7	347	4	322 341 450 500	75		0099482452933
 Asian Home Gourment Spice Paste For Singapore Hainanese Chicken Rice	557	0.9	6	59.9	5.5	0.5	6.5	3033	3		20		0015205438206
-Asian Home Gourmet Spice paste for Singapore laksa	250	5	25	15	15	5	0	3750	3		20		0015205360002
-Basha Hommus Original	267	6.7	13.3	20	3.3	3.6	1.7	383	3	202 211 330	28		0647671500134
+Asian Home Gourmet Spice paste for Singapore laksa	250	5	25	15	15	5	0	3750	3		20		0015205360002	tbsp:13.3
+Basha Hommus Original	267	6.7	13.3	20	3.3	3.6	1.7	383	3	202 211 330	28		0647671500134	tbsp:14
 Bush's Best White Hominy	54	0.8	10.8	0.8	0	3.1	0	500	3		130		0039400017288
-Cedar's Reserve Roasted Red Pepper Hommus	179	7.1	10.7	12.5	0	3.6			3		28		0044115103409
+Cedar's Reserve Roasted Red Pepper Hommus	179	7.1	10.7	12.5	0	3.6			3		28		0044115103409	tbsp:14
 Cedar's Snack Pack with Chips Garlic Hommus	259	7.1	28.2	10.6	2.4	3	1.2	365	-		85		0044115833023
 Deep Dahi Homestyle Lowfat Yogurt	21	1.6	2.1	0.7	1.6	0	0.7	0	3		227		0011433119726
-El Paraiso Delicious Home Style Tostadas	372	6.1	50.4	15.3	1.2	4.3	2.3	8	3		38		0046772777740
-Food Lion Enriched Homestyle White Sliced Bread	269	7.7	50	1.9	3.8	0	0	462	4	282	26		0035826091239
-Food Lion Homestyle Pizza Sauce	48	1.6	7.9	1.6	4.8	1.6	0	397	4	330	63		0035826097446
+El Paraiso Delicious Home Style Tostadas	372	6.1	50.4	15.3	1.2	4.3	2.3	8	3		38		0046772777740	tostada:19
+Food Lion Enriched Homestyle White Sliced Bread	269	7.7	50	1.9	3.8	0	0	462	4	282	26		0035826091239	slice:26
+Food Lion Homestyle Pizza Sauce	48	1.6	7.9	1.6	4.8	1.6	0	397	4	330	63		0035826097446	cup:252
 Food Lion Waffles Homestyle	429	12.2	57.1	14.3	4.1	2	2	1020	4	450	70		0035826091451
-Fresh Thyme Homestyle Salsa Mild	36	0	7.1	0	7.1	0	0	429	4	330 415	28		0841330109328
+Fresh Thyme Homestyle Salsa Mild	36	0	7.1	0	7.1	0	0	429	4	330 415	28		0841330109328	tbsp:14
 Homai Organic Brown Rice	356	6.7	75.6	2.2	0	4.4	0.6	4	1		45		0073176115151
 Home Run Inn Sausage Classic Pizza	282	13.4	23.9	14.1	1.4	1.4	4.9	606	4		142		0031205050002
-Homefree Gluten Free Chocolate Mini Cookies	484	3.2	64.5	22.6	32.3	3.2	4.8	323	4	322 336 392 415 500	31		0857313001756
+Homefree Gluten Free Chocolate Mini Cookies	484	3.2	64.5	22.6	32.3	3.2	4.8	323	4	322 336 392 415 500	31		0857313001756	cookie:4.4
 Homefree Gluten Free Vanilla Mini Cookies	452	3.2	67.7	19.4	32.3	3.2	1.6	355	4	336 392 415 500			0857313001626
 Homemade Taste Tortillas	235	5.9	42.6	3.7		1.5	0.7	221	4	450 500 924a	68		0035272418017
 Hubbard Peanut Home Cooked Salted Virginia Peanuts	571	25	21.4	50	0	7.1	7.1	429	3		28		0762155120100
 Joseph's Garlic Lovers Hommus	214	7.1	17.9	14.3	3.6		0	304	3	330			0712462001173
-Juanita's Hominy	69	1.5	13.8	0.8	0	1.5	0	123	3		130		0070132006034
+Juanita's Hominy	69	1.5	13.8	0.8	0	1.5	0	123	3		130		0070132006034	cup:260
 Kirkland Signature Thai Hom Mali Jamsine Rice	346	7.7	76.9	0	0	1.9	0	0	1				0096619698325
-La Burrita Homestyle Tortillas	306	8.1	50	7.3	5.2	2.6	3.9	1	4	202 223 282 297 450 471 481 521	62		0037232002045
-Land O'Frost Homestyle Brown Sugar Ham	120	16	6	4	2		1	1179	3	250 316	50		0051900016097
+La Burrita Homestyle Tortillas	306	8.1	50	7.3	5.2	2.6	3.9	1	4	202 223 282 297 450 471 481 521	62		0037232002045	tortilla:62
+Land O'Frost Homestyle Brown Sugar Ham	120	16	6	4	2		1	1179	3	250 316	50		0051900016097	slice:12.5
 Marketside Homestyle Guacamole	167	1.7	10	15	2.1	6.7	3.3	667	3	330	30		0681131239424
 Metropolitan Market Homestyle Cinnamon Bread	307	7.1	38.8	12.7	1.4	4.3	1.2	153	3				0284353007996
 Millville Smooth & Creamy Enriched White Hominy	351	8.1	78.4	1.4	0	5.4	0	0	1		37		0041498115562
-Mueller's Hearty Homestyle Egg Noodles	375	14.3	69.6	4.5	3.6	3.6	0.9	18	1		56		0047325908512
+Mueller's Hearty Homestyle Egg Noodles	375	14.3	69.6	4.5	3.6	3.6	0.9	18	1		56		0047325908512	cup:37.3
 Obela Hommus Spicy Harissa	224	7.4	9.4	17.4	1	6.2	2	531	3	202 330			9346321000239
 Ortega Homestyle Mild Salsa	31	0	6.2	0	3.1	1.6	0	781	4	330	32		0039000565233
 Our Home Cheese crisps	536	35.3	31.7	28.2	0	3.5	17.6	1129	4	160b 250 316	28		0023278101071
 Pop Secret Homestyle Butter Premium Popcorn	520	8	48	32		8	16	1160	4	319	25		0023896246901
-Rao's Homemade Tomato Basil Sauce	64	1.6	4.8	4	3.2	0.8	0.4	336	3		125		0747479001069
+Rao's Homemade Tomato Basil Sauce	64	1.6	4.8	4	3.2	0.8	0.4	336	3		125		0747479001069	cup:250
 Safeway Homestyle Waffles	381	8.1	55.1	14.3	4.1	2	2	1	4	322 450	70		0021130095766
-Smart Ones Weight watchers homestyle beef pot roast	75	7.1	7.5	1.6	1.6	1.2	0.6	192	4		255		0025800029105
+Smart Ones Weight watchers homestyle beef pot roast	75	7.1	7.5	1.6	1.6	1.2	0.6	192	4		255		0025800029105	package:255
 Snyder's of Hanover Homestyle Pretzel Rings	400	13.3	76.7	5	3.3	3.3	0	833	4		30		0077975093467
-Super Lucky Elephant Premium Jasmine Rice Thai Hom Mali	346	7.7	76.9	0	0	1.9		0			52		0028571004067
+Super Lucky Elephant Premium Jasmine Rice Thai Hom Mali	346	7.7	76.9	0	0	1.9		0			52		0028571004067	cup:208
 Waitrose bake at home white baguettes	278	8.3	56.1	1.4	3.4		0.3	528	-				5000169579985
-365 Everyday Value, Organic Homestyle Mini Waffles	266	6.2	40.6	9.4	6.2	4.7	1.6	484	4	322 341 450 500	64		0099482436995
+365 Everyday Value, Organic Homestyle Mini Waffles	266	6.2	40.6	9.4	6.2	4.7	1.6	484	4	322 341 450 500	64		0099482436995	mini waffle:8
 Annie's Homegrown Annie's Uncured Pepperoni Mini Pizza Bagels 9 Count	250	10.7	30.9	8.3	3.6	2.4	3	583	4	330	84		0013562001750
 Applegate Naturals Homestyle Breaded Chicken Breast Tenders	211	17	19.8	7.1	1.4	0	1.4	0	3		84		0025317005586
-B & G Ortega Medium Homestyle Salsa	32	0	6.5	0	3.2	2.1	0.1	742	4	330	31		0039000567565
-Boston Market Home style meals beef steak & pasta	96	5.5	12.8	2.5	0.8	0.8	0.9	343	4	150c 330 415	397		0738912022338
-Cooked Perfect Homestyle Meatballs All Natural	282	13	6	19	2	1	7	400	4		85		0036669062233
+B & G Ortega Medium Homestyle Salsa	32	0	6.5	0	3.2	2.1	0.1	742	4	330	31		0039000567565	tbsp:15.5
+Boston Market Home style meals beef steak & pasta	96	5.5	12.8	2.5	0.8	0.8	0.9	343	4	150c 330 415	397		0738912022338	package:397
+Cooked Perfect Homestyle Meatballs All Natural	282	13	6	19	2	1	7	400	4		85		0036669062233	meatball:14.2
 Darigold Whole Homogenized Milk	67	3.3	5.4	3.3	5	0	2.1	52	1		240		0026400275305
 Dorothy Lynch Home Style Dressing & Condiment	333	0	30	23.3	30	0	3.3	400	4	330 415	30		0041743582163
-Food Club Homogenized Evaporated Milk	133	6.7	10	6.7	10	0	5	100	4	340 407	30	1	0036800902176
-HEINZ HomeStyle Turkey Gravy	42	0	5	2.5	0	0	0	417	4	150c 322 330 440 471 627 631	60		0013000798402
-Home Run Inn Classic Four Cheese Pizza	340	15.6	30.6	17	1.4	2	6.8	952	4		147		0031205066003
-Home Run Inn Ultra Thin Cheese Pizza	310	11.5	30.1	15.9	1.8	1.8	6.2	646	3		113		0031205320006
-HomePlate Peanut Butter Peanut Butter Spread Creamy	594	21.9	25	46.9	9.4	6.2	9.4	391	2		32		0813657020006
+Food Club Homogenized Evaporated Milk	133	6.7	10	6.7	10	0	5	100	4	340 407	30	1	0036800902176	tbsp:15
+HEINZ HomeStyle Turkey Gravy	42	0	5	2.5	0	0	0	417	4	150c 322 330 440 471 627 631	60		0013000798402	cup:240
+Home Run Inn Classic Four Cheese Pizza	340	15.6	30.6	17	1.4	2	6.8	952	4		147		0031205066003	pizza:735
+Home Run Inn Ultra Thin Cheese Pizza	310	11.5	30.1	15.9	1.8	1.8	6.2	646	3		113		0031205320006	pizza:113
+HomePlate Peanut Butter Peanut Butter Spread Creamy	594	21.9	25	46.9	9.4	6.2	9.4	391	2		32		0813657020006	tbsp:16
 Homegrown Raw Berry Antioxidant	50	0.8	10	0.1	8.7	2.3	0	0			200	1	9421903084064
-Juanita's Menudo Beef Tripe & Hominy Soup	72	5.5	6.4	1.7	0	0.8	0.6	458	4		236		0070132002005
-Kasia's Pierogi potato & cheese homestyle filled dumplings	212	6.1	40.4	3.5	2	1	1.5	313	3	270	84		0709481000010
-Mrs. Miller's Homemade Peanut Butter Marshmallow Whip	353	11.8	47.1	17.6	47.1	0	2.9	206	4	1520 211 334 460 507	17		0092819530038
-Pennsylvania Dutch Hearty homestyle egg noodles	375	14.3	69.6	5.4	3.6	3.6	1.8	18	1		56		0015100026256
+Juanita's Menudo Beef Tripe & Hominy Soup	72	5.5	6.4	1.7	0	0.8	0.6	458	4		236		0070132002005	cup:236
+Kasia's Pierogi potato & cheese homestyle filled dumplings	212	6.1	40.4	3.5	2	1	1.5	313	3	270	84		0709481000010	pierogi:28
+Mrs. Miller's Homemade Peanut Butter Marshmallow Whip	353	11.8	47.1	17.6	47.1	0	2.9	206	4	1520 211 334 460 507	17		0092819530038	tbsp:17
+Pennsylvania Dutch Hearty homestyle egg noodles	375	14.3	69.6	5.4	3.6	3.6	1.8	18	1		56		0015100026256	cup:37.3
 Severino Homemade Pasta Homemade Classic Marinara Sauce	75	1.7	9.2	3.3	5.8	2.5	0.8	367	3		120		0029737004037
 Smart Ones Homestyle Turkey Breast With Stuffing	44	3.4	5.5	0.9	0.8	0.6	0.6	0	4	415 460	255		0025800019410
-The Moran Group Incorporated Home Churned, Vegetable Oil Spread	357	0	0	35.7	0	0	10.7	679	4	202 270 322 415 471 475	14		0051933190306
+The Moran Group Incorporated Home Churned, Vegetable Oil Spread	357	0	0	35.7	0	0	10.7	679	4	202 270 322 415 471 475	14		0051933190306	tbsp:14
 Albers Enriched Hominy Quick Grits	359	7.7	82.1	1.3		6.4			1		39		0041449056203
 Allens Golden Hominy	55	0.8	12.5	0.4	0.8	0.8	0	352	3		128		0034700764108
-Annie's Homegrown Macaroni & cheese	386	12.3	64.9	8.8	5.3	5.3	5.3	772	4	322	57		0013562000593
+Annie's Homegrown Macaroni & cheese	386	12.3	64.9	8.8	5.3	5.3	5.3	772	4	322	57		0013562000593	package:57
 Cooked Perfect Homestyle Meat Balls	23	0	6.2	0	5.9			45	4	133 330 331 340	355	1	0052000320169
-Deep, dahi homestyle, whole milk yogurt	66	3.5	4.8	3.5	3.5	0	2.2	44	3		227		0011433119740
-Effie's Homemade Biscuits	511	8.3	66.7	25	22.2	2.8	16.7	472	3	500	28		0891077002024
+Deep, dahi homestyle, whole milk yogurt	66	3.5	4.8	3.5	3.5	0	2.2	44	3		227		0011433119740	cup:227
+Effie's Homemade Biscuits	511	8.3	66.7	25	22.2	2.8	16.7	472	3	500	28		0891077002024	biscuit:9.3
 Flanders Homestyle Patties Quarter Pound Beef Patties	298	14.9	5.3	24.6	2.3	2.3	8.5	1	4		114		0020323005148
 Food City Mexican Style Hominy	72	1.5	14.6	0.8	1.5	2.3	0	211	3		130		0031903046390
 Food Club Golden Hominy	72	1.6	14.4	0.8	0.8	2.4	0	320	1		128		0036800088344
 Food Lion Home Style Gravy	42	1.7	6.7	0.8	1.7	0	0	450	4	150a 363 627 631	60		0035826010551
 Home Run Inn Ultra Thin Bacon Lovers Pizza	262	11.4	21.5	14.1	1.3	3.4	5.4	617	4	500	149		0031205390009
-Homestyle minestrone soup, homestyle	41	1.6	9.4	0.2	1.6	1.2	0	282	4	322 330	245		0021130372348
+Homestyle minestrone soup, homestyle	41	1.6	9.4	0.2	1.6	1.2	0	282	4	322 330	245		0021130372348	cup:245
 Italian Village Cheese Ravioli Homestyle Pasta	177	6.5	31.4	2.8	0.8	0.8	1.2	145	4	407	110		0031332111249
 Kitchens Of Sara Lee Delux Homestyle Apple Pie	293	1.7	33.6	16.4	15.5	0.9	7.8	302	4		116		0032100047692
 Kroger Golden Hominy	72	1.6	14.4	0.8	0.8	2.4	0	320	3	223	125		0011110809865
@@ -457,265 +457,265 @@ Cedar's Hommus Artichoke Kalamata	214	7.1	17.9	12.5	3.6	3.6	0	411	4	330 412	28		
 Cedar's Hommus Chipotle	161	3.6	14.3	10.7	3.6		0	500	4	330 412	28		0044115008315
 Daiya Homestyle Ranch Dressing	400	0	6.7	43.3	3.3	6.7	43.3	900	4	415	30		0871459009001
 Deli Originals Hommus	330	7	16.5	26.5			3.5		3	202 260 330 575	20		4088700062357
-Golden Home Classic Pizza Crust	144	4.4	26.5	2.1	0.4	1	0.9	207	4	297 322 341 450	680		0023402087080
+Golden Home Classic Pizza Crust	144	4.4	26.5	2.1	0.4	1	0.9	207	4	297 322 341 450	680		0023402087080	crust:680
 Golden Star Organic White Thai Hom Mali Jasmine Rice RTH	186	3.6	37.9	2.5	0	0.7	0.4	121	3		140		0085968701008
 Grandma Sycamore's HOME-MAID BREAD Honey Whole Wheat Bread	237	10.5	50	0	7.9	5.3	0	420	4	322 330 472e	38		0078700016263
 Homepride Chilli sauce	56	1.5	10.5	0.5	6.8	1.7	0.1	284	4	330 415			5000354909030
 Idahoan Scalloped homestyle casserole	150	3	24	5	4	1.4	3	440	4	100 160c 222 415 500	140		0029700012625
-La Preferida Homestyle Beans Frijoles Charros	77	4.5	13.8	0.8	0.8	5.7	0.2	308	3	250 316	247		0071524100156
-Mexicali Rose Instant fatfree homestyle refried beans	357	21.4	67.9	0	0	25	0	1000			28		0099643000027
-Oasis Original Hommus	113	3.3	13.3	3.3		3.3		270	3		30		0092378120008
+La Preferida Homestyle Beans Frijoles Charros	77	4.5	13.8	0.8	0.8	5.7	0.2	308	3	250 316	247		0071524100156	cup:247
+Mexicali Rose Instant fatfree homestyle refried beans	357	21.4	67.9	0	0	25	0	1000			28		0099643000027	cup:112
+Oasis Original Hommus	113	3.3	13.3	3.3		3.3		270	3		30		0092378120008	tbsp:15
 Robin Hood Bread Flour Homestyle White	367	13.3	73.3	0	0		0	0	4	101 1100			0059000015194
 Simple Truth Homestyle Waffles	325	2.5	53.8	11.2	6.2	2.5	1.2	462	4	322 341 450 500			0011110105493
 Smithfield Hometown Original Links	415	15.1	3.8	35.8	1.9	0	13.2	1283	4	310 330			0070800222186
-Albuquerque Tortilla Homestyle Flour Tortillas	302	7.9	47.6	7.9	0	1.6	1.6	822	4	200 297 412 450 466 500	63		0098754001008
-Aldi Homestyle Spread Country Recipe	357	0	0	42.9	0	0	10.7	714	4	160a 270 322 471	14		0041498193041
-Anheuser-Busch Inbev Grands Southern Homestyle Honey Butter Biscuits 8ct	310	5.2	46.6	12.1	5	1	4.5	470	4	415 450 500 541 955	58		01821600
+Albuquerque Tortilla Homestyle Flour Tortillas	302	7.9	47.6	7.9	0	1.6	1.6	822	4	200 297 412 450 466 500	63		0098754001008	tortilla:63
+Aldi Homestyle Spread Country Recipe	357	0	0	42.9	0	0	10.7	714	4	160a 270 322 471	14		0041498193041	tbsp:14
+Anheuser-Busch Inbev Grands Southern Homestyle Honey Butter Biscuits 8ct	310	5.2	46.6	12.1	5	1	4.5	470	4	415 450 500 541 955	58		01821600	biscuits:58
 Annie's Annies homegrown organic vegan worcestershire sauce	100	0	20	0	20	0	0	1500	4	415	5	1	0092325000063
 Annie's Homegrown Organic bernies farm fruit snacks	348	0	82.6	0	47.8	0	0	239	4	330 331 440 903	23		0013562001262
 Annie's Homegrown Organic caesar dressing	333	3.3	6.7	36.7	0	0	5	500	4	415	30		0092325333178
-Annie's Homegrown Organic shiitake sesame dressing	414	3.4	3.4	44.8	0	0	3.4	897	4	415	29		0092325333536
+Annie's Homegrown Organic shiitake sesame dressing	414	3.4	3.4	44.8	0	0	3.4	897	4	415	29		0092325333536	tbsp:14.5
 Asian Home Gourmet Szechuan Hot & Sour Soup	154	7.7	30.8	0	15.4	7.7	0	6615	4	150 150c			0015205439104
-Banquet Homestyle bakes	149	4.6	24.6	3.6	5.1	1.5	1	451	4	160c 250 320 321 330 621	195		0050100408886
-Best Foods Home style mayonnaise	714	0	0	78.6	0		10.7	643	4	385	14		0048001012745
-Blue Ribbon Classics Homemade Vanilla	171	3.7	26.8	6.1	20.7	0	4.9	67	4	150a 407 410 412 433 466 471	82		0070640020058
+Banquet Homestyle bakes	149	4.6	24.6	3.6	5.1	1.5	1	451	4	160c 250 320 321 330 621	195		0050100408886	cup:195
+Best Foods Home style mayonnaise	714	0	0	78.6	0		10.7	643	4	385	14		0048001012745	tbsp:14
+Blue Ribbon Classics Homemade Vanilla	171	3.7	26.8	6.1	20.7	0	4.9	67	4	150a 407 410 412 433 466 471	82		0070640020058	cup:123
 Bowers Homegrown Breaded Catfish Strips	221	10.6	15	13.3	0	0.9	2.3	575	-		113		0850044181070
-Bubba's Home Slice bagels 6, everything with flax seeds	318	11.8	62.4	2.9	7.1	2.4	0	541	4		85		0039217118178
-Don pancho 8” Homestyle Flour Tortilla	294	7.8	49	7.8	2	2	2.9	725	-		51		0079341020985
+Bubba's Home Slice bagels 6, everything with flax seeds	318	11.8	62.4	2.9	7.1	2.4	0	541	4		85		0039217118178	bagel:85
+Don pancho 8” Homestyle Flour Tortilla	294	7.8	49	7.8	2	2	2.9	725	-		51		0079341020985	tortilla:51
 Down Home Bakery Peanut Spread	515	30.3	27.3	33.3	9.1	6.1	6.1	242	4	967	33		0609132002427
-Earth's Best Organic homestyle organic mini pancakes	211	5.3	36.8	5.3	10.5	5.3	0	79	4	341 450 500	19		0023923266384
-Effie's Homemade Cocoa biscuits	464	7.1	64.3	21.4	21.4	3.6	14.3	393	3	500	28		0891077002086
-Favorite Day Homemade Vanilla Ice Cream	218	3.4	26.4	10.3	21.8	0	6.9	63	4	160b 330 412 415 466 471	87		0198420649081
+Earth's Best Organic homestyle organic mini pancakes	211	5.3	36.8	5.3	10.5	5.3	0	79	4	341 450 500	19		0023923266384	pancake:9.5
+Effie's Homemade Cocoa biscuits	464	7.1	64.3	21.4	21.4	3.6	14.3	393	3	500	28		0891077002086	biscuit:9.3
+Favorite Day Homemade Vanilla Ice Cream	218	3.4	26.4	10.3	21.8	0	6.9	63	4	160b 330 412 415 466 471	87		0198420649081	cup:3.8
 Good Home Style Potato Chips	571	7.1	53.6	35.7	0	3.6	14.3	321	-				0077019000154
-Grandma Sycamore's Home-Maid Bread Hamburger Buns	281	9.4	51.6	3.9	6.2	3.1	0.8	500	4	282 322 341 472e	64		0078700800596
+Grandma Sycamore's Home-Maid Bread Hamburger Buns	281	9.4	51.6	3.9	6.2	3.1	0.8	500	4	282 322 341 472e	64		0078700800596	bun:64
 Great Value White Hominy	54	0	12.3	0	0.8	0.8	0	346	-				0078742010205
-Hartville Kitchen Homestyle Ranch Dressing	333	3.3	6.7	33.3	3.3	0	5	833	-		30	1	0177459123694
-Home Chef Garlic herb butter salmon	131	8.3	8.3	8	1.6	0.6	4.5	346	4	330 415	312		0840134308579
+Hartville Kitchen Homestyle Ranch Dressing	333	3.3	6.7	33.3	3.3	0	5	833	-		30	1	0177459123694	tbsp:15
+Home Chef Garlic herb butter salmon	131	8.3	8.3	8	1.6	0.6	4.5	346	4	330 415	312		0840134308579	container:312
 Home Pride Hamburger Sliced Enriched Buns	283	7.5	54.7	3.8	9.4	1.9	0	509	4	170 200 282 300 322 341 471 472e 481 516 517 916 930	53		0072250006583
 Homemade style egg pasta	375	14.3	75	2.7	1.8	5.4	0	116	3	330	56		0719196000212
-Hormel Homestyle Turkey And Gravy	89	15.8	1.4	2.1	0	0	1	575	-		146		0037600439466
-Hormel Homestyle mashed potatoes	120	1.4	12.7	7	1.4	0.7	4.2	366	4	1105 171 202 234 262 450	142		0037600810722
-Idahoan Loaded baked homestyle casserole	107	2.9	16.4	3.2	2.1	1.4	1.8	479	4	150c 160c 222 330 415 471 500 627 631	28		0029700012700
-Jennifer’s Homemade Original Breadsticks	321	7.1	50	8.9	0	3.6	0	643			28		0860003976180
+Hormel Homestyle Turkey And Gravy	89	15.8	1.4	2.1	0	0	1	575	-		146		0037600439466	cup:292
+Hormel Homestyle mashed potatoes	120	1.4	12.7	7	1.4	0.7	4.2	366	4	1105 171 202 234 262 450	142		0037600810722	cup:211.9
+Idahoan Loaded baked homestyle casserole	107	2.9	16.4	3.2	2.1	1.4	1.8	479	4	150c 160c 222 330 415 471 500 627 631	28		0029700012700	cup:42
+Jennifer’s Homemade Original Breadsticks	321	7.1	50	8.9	0	3.6	0	643			28		0860003976180	breadstick:3.5
 Joseph's Organic Garlic Hommus	250	7.1	14.3	17.9	3.6	3.6	1.8	429	-				0712462001104
 Joseph's Original Hommus	214	7.1	17.9	14.3	3.6	3.6	0	357	-				0712462013169
 Kwik Trip Homestyle Roasted Chicken	212	18.8	0	15.3	0	0	4.1	765	-				0039779045202
-La Morena Sauce homemade chipotle	71	0	9.5	2.4	9.5		2.4	1333	3		40		0727452000708
-Lidl Homestyle Coleslaw	155	0.9	17.3	9.1	15.5	1.8	1.4	209	4	202 211 316 330 415	110		4056489504627
-Old Home Creamy Peanut Butter	594	25	21.9	50	0	9.4	6.2	203	2		32		0070322005366
-Old Home White enriched bread	269	7.7	50	2.9	5.8	1.9	0	462	4	282 322 330 472e	52		0078700804068
-Our Family Homemade style pizza sauce	48	1.6	7.9	1.6	4.8	1.6	0	397	4	330	63		0070253267987
-P.F. Chang's Home Menu Chicken Fried Rice	137	6.6	20.9	2.8	1.4	0.9	0.5	270	4	330 415	211		0031000700003
-Perdue Original homestyle chicken breast cutlets	247	14.1	16.5	14.1	1.2	0	2.9	541	4	412 500	85		0072745001659
+La Morena Sauce homemade chipotle	71	0	9.5	2.4	9.5		2.4	1333	3		40		0727452000708	tbsp:20
+Lidl Homestyle Coleslaw	155	0.9	17.3	9.1	15.5	1.8	1.4	209	4	202 211 316 330 415	110		4056489504627	cup:220
+Old Home Creamy Peanut Butter	594	25	21.9	50	0	9.4	6.2	203	2		32		0070322005366	tbsp:16
+Old Home White enriched bread	269	7.7	50	2.9	5.8	1.9	0	462	4	282 322 330 472e	52		0078700804068	slice:26
+Our Family Homemade style pizza sauce	48	1.6	7.9	1.6	4.8	1.6	0	397	4	330	63		0070253267987	cup:252
+P.F. Chang's Home Menu Chicken Fried Rice	137	6.6	20.9	2.8	1.4	0.9	0.5	270	4	330 415	211		0031000700003	cup:211
+Perdue Original homestyle chicken breast cutlets	247	14.1	16.5	14.1	1.2	0	2.9	541	4	412 500	85		0072745001659	cutlet:85
 Pillsbury Grands! Southern Homestyle Biscuits	310	5.2	44.8	12.1	6.9	1.7	7.8	810	4	415 450 500 541	58		01818800
-Planters Home Roasted Peanuts	571	25	25	46.4	14.3	7.1	7.1	375	4	415	28		0029000018457
-Rao's Homemade Fettuccine	375	12.5	75	1.8	3.6	3.6			1		56		0747479100144
-Roundy's Grade A Ultra-Pasteurized Homogenized Half & Half	133	3.3	3.3	10	3.3	0	6.7	83	1	331	30	1	0011150501927
-Sprouts Farmers Market Organic Homestyle Waffles	100	2.1	17.9	2.1	2.1	0.7	0.4	193	4	322 450 500	140		0646670512773
-Stouffer's Roast turkey breast medallions & stuffing in a homestyle gravy with	88	5.3	11.3	2.4	1.3	0.9	1.1	263	4	100 150c 160b 270 322 325 330 331 340 407 414	453		0013800133083
+Planters Home Roasted Peanuts	571	25	25	46.4	14.3	7.1	7.1	375	4	415	28		0029000018457	pack:28
+Rao's Homemade Fettuccine	375	12.5	75	1.8	3.6	3.6			1		56		0747479100144	dry:1
+Roundy's Grade A Ultra-Pasteurized Homogenized Half & Half	133	3.3	3.3	10	3.3	0	6.7	83	1	331	30	1	0011150501927	tbsp:15
+Sprouts Farmers Market Organic Homestyle Waffles	100	2.1	17.9	2.1	2.1	0.7	0.4	193	4	322 450 500	140		0646670512773	waffle:70
+Stouffer's Roast turkey breast medallions & stuffing in a homestyle gravy with	88	5.3	11.3	2.4	1.3	0.9	1.1	263	4	100 150c 160b 270 322 325 330 331 340 407 414	453		0013800133083	package:453
 That's Smart! homestyle APPLE SAUCE	62	0	16.8	0	13.3	2.7	0	0	4		113		0193476001982
-Weis Quality Grade A Light Cream Ultra-Pasteurized Homogenized, Light	200	0	0	20	0	0	10	133	4	331 407	15	1	0041497097685
-Wellsley Farms Authentic Thai Hom Mali Jasmine Rice	360	6	80	0	0	0	0	0			50		0888670053942
+Weis Quality Grade A Light Cream Ultra-Pasteurized Homogenized, Light	200	0	0	20	0	0	10	133	4	331 407	15	1	0041497097685	tbsp:15
+Wellsley Farms Authentic Thai Hom Mali Jasmine Rice	360	6	80	0	0	0	0	0			50		0888670053942	cup:200
 Wellsley Farms Thai Hom Mali Jasmine Rice	360	8	80	1	0	0	0	14	1		50		0888670032220
-Annie's Homegrown Organic French Dressing	367	0	10	33.3	10	0	3.3	610	4	415	30		0092325333246
+Annie's Homegrown Organic French Dressing	367	0	10	33.3	10	0	3.3	610	4	415	30		0092325333246	tbsp:15
 Annie's Homegrown Organic Goddess Dressing	400	3.3	6.7	40	0	3.3	3.3	1151	4	415	30		0092325333529
 Applesnax Homestyle Applesauce	71	0	17.7	0	15.9	0.9	0	0	4		113		0055369900898
 Bear Creek Country Kitchens Creamy potato slow-cooked homestyle flavor crafted with delica	385	5.1	69.2	9	7.7	5.1	5.1	2282	4	102 171 340 471 621 627 631	39		0760263000161
-Blue Bunny Homemade vanilla flavored ice cream	200	4.6	21.5	10.8	21.5	0	6.9	69	4	410 471	65		0070640012572
-Boston Market Home Style Meals Swedish Meatballs	140	6.7	15.6	5.9	2.2	1.1	2.7	272	4	150c 270 322 410 412 415 627 631	371		0738912022369
-Brookshire's Homestyle Chili	102	6.8	7.2	5.1	1.3	0.8	1.7	419	4	150c 322 621	236		0092825108252
+Blue Bunny Homemade vanilla flavored ice cream	200	4.6	21.5	10.8	21.5	0	6.9	69	4	410 471	65		0070640012572	cup:130
+Boston Market Home Style Meals Swedish Meatballs	140	6.7	15.6	5.9	2.2	1.1	2.7	272	4	150c 270 322 410 412 415 627 631	371		0738912022369	package:371
+Brookshire's Homestyle Chili	102	6.8	7.2	5.1	1.3	0.8	1.7	419	4	150c 322 621	236		0092825108252	cup:236
 Cedar's Organic Hommus Garlic Lovers	250	7.1	14.3	14.3		3.6	1.8	411	4	330 412	28		0044115448210
-Del Sol Homestyle true blue cheese	433	3.3	16.7	36.7	13.3	0	5	847	4	202 211 235 270 306 330 415 460	32		0027271116285
-Duncan Hines Creamy home-style buttercream premium frosting	400	0	65.7	17.1	62.9		5.7	203	4	102 129 171 202 260 330 331 435 450 471	35		0644209471041
-Food Lion Homemade Vanilla Style Ice Cream	200	2.9	25.7	10	20	0	5.7	65	4	160b 407 412 415 433 466 471	70		0035826089212
-Frang Homestyle White Bread	267	10	50	3.3	6.7	3.3	0	474	4	282 300 341 471 481 516 517	30		0072220100778
-Great Value Homestyle Chicken Flavored Gravy	32	0	4.8	1.6	0	0	0	371	4	160c	62		0194346055203
-Great Value Homestyle Chicken Noodle Condensed Soup	49	2.4	7.3	0.8	0	0	0	776	4	621 627 631	123		0078742122847
+Del Sol Homestyle true blue cheese	433	3.3	16.7	36.7	13.3	0	5	847	4	202 211 235 270 306 330 415 460	32		0027271116285	tbsp:16
+Duncan Hines Creamy home-style buttercream premium frosting	400	0	65.7	17.1	62.9		5.7	203	4	102 129 171 202 260 330 331 435 450 471	35		0644209471041	tbsp:17.5
+Food Lion Homemade Vanilla Style Ice Cream	200	2.9	25.7	10	20	0	5.7	65	4	160b 407 412 415 433 466 471	70		0035826089212	cup:140
+Frang Homestyle White Bread	267	10	50	3.3	6.7	3.3	0	474	4	282 300 341 471 481 516 517	30		0072220100778	slice:30
+Great Value Homestyle Chicken Flavored Gravy	32	0	4.8	1.6	0	0	0	371	4	160c	62		0194346055203	cup:248
+Great Value Homestyle Chicken Noodle Condensed Soup	49	2.4	7.3	0.8	0	0	0	776	4	621 627 631	123		0078742122847	cup:246
 Hacienda Mexican Foods L.L.C Home Style Corn Tortilla Chips	571	14.3	32.1	39.3	0	7.1	5.4	0	3		28		0702564701316
-Heinz Home-style pork gravy	33	1.7	5	0.8	0	0	0	593	4	150c 621	60		0013000798907
-Hidden Homestyle Pancake Mix	350	16.7	66.7	6.7	3.3	6.7	0.8	550	4	341 450 500 968	60		0196852402656
-Home Chef Southwestern Corn Chowder	64	1.9	11.1	1.6	2.4	1.2	0.9	256	-		425		0840134310213
+Heinz Home-style pork gravy	33	1.7	5	0.8	0	0	0	593	4	150c 621	60		0013000798907	cup:240
+Hidden Homestyle Pancake Mix	350	16.7	66.7	6.7	3.3	6.7	0.8	550	4	341 450 500 968	60		0196852402656	cup mix:120
+Home Chef Southwestern Corn Chowder	64	1.9	11.1	1.6	2.4	1.2	0.9	256	-		425		0840134310213	container:425
 Home Juice 100% Juice	46	0.4	12.1	0	11.7		0	0			240	1	0072718101522
-Home Pride White sliced bread	243	7.6	49.7	1.7	6.7	5	0.3	10	4	170 300 322 341 471 472e 481 516 517 916 930	26		0072250011198
-Homefree Gluten Free Lemon Burst Mini Cookies	500	6.7	70	20	33.3	3.3	3.3	322	4	322 336 392 416 500	30		0857488004309
-Homemade Cookies 'n cream ice cream	241	4.8	30.1	12	25.3		7.2	139	4	322 341 407 410 412 466 500	83		0076310440034
-Homemade Premium Quality Ice Cream	245	3.6	30	12.7	27.3	0.9	7.3	55	4	129 133 322 330 407 410 412 466	110		0076310440058
-Homemade United dairy farmers mint chocolate chip ice cream	245	4.5	28.2	13.6	26.4	0.9	8.2	55	4	102 133 322 407 410 412 466	110		0076310440140
-Homemade Vanilla ice cream	209	4.5	24.6	10.9	24.6	0	6.4	65			110		0076310440003
-Homemade salsa	31	0	6.2	0	3.1	0	0	266	3	330	32		0897528002018
+Home Pride White sliced bread	243	7.6	49.7	1.7	6.7	5	0.3	10	4	170 300 322 341 471 472e 481 516 517 916 930	26		0072250011198	slice:26
+Homefree Gluten Free Lemon Burst Mini Cookies	500	6.7	70	20	33.3	3.3	3.3	322	4	322 336 392 416 500	30		0857488004309	cookie:3.8
+Homemade Cookies 'n cream ice cream	241	4.8	30.1	12	25.3		7.2	139	4	322 341 407 410 412 466 500	83		0076310440034	cup:166
+Homemade Premium Quality Ice Cream	245	3.6	30	12.7	27.3	0.9	7.3	55	4	129 133 322 330 407 410 412 466	110		0076310440058	cup:166.7
+Homemade United dairy farmers mint chocolate chip ice cream	245	4.5	28.2	13.6	26.4	0.9	8.2	55	4	102 133 322 407 410 412 466	110		0076310440140	cup:164.9
+Homemade Vanilla ice cream	209	4.5	24.6	10.9	24.6	0	6.4	65			110		0076310440003	cup:164.2
+Homemade salsa	31	0	6.2	0	3.1	0	0	266	3	330	32		0897528002018	tbsp:16
 Homestead Creamery A2A2 Whole Homogenized Milk	71	3.8	5	4.2	0	0	0	54	1		240	1	0875252000173
-Joseph's Chocolate Hommus Dip	286	3.6	39.3	14.3	25	3.6	1.8	125	3	234	28		0712462001203
-Juanita's Foods The Original Mexican Style Hominy	69	1.5	13.8	0.8	0	1.5		211	3		130		0070132006003
-Kodiak Cakes Protein-packed cornbread mix homestead style	350	20	67.5	2.5	20	7.5	0	864	4	341 450 500	40		0705599012808
+Joseph's Chocolate Hommus Dip	286	3.6	39.3	14.3	25	3.6	1.8	125	3	234	28		0712462001203	tbsp:14
+Juanita's Foods The Original Mexican Style Hominy	69	1.5	13.8	0.8	0	1.5		211	3		130		0070132006003	cup:260
+Kodiak Cakes Protein-packed cornbread mix homestead style	350	20	67.5	2.5	20	7.5	0	864	4	341 450 500	40		0705599012808	cup:160
 Kroger Homestyle Pasta Sauce, Marinara	62	1.6	10.2	1.6	7	2.3	0	437	3	330	128		0011110014481
 Lindy's Homemade Homemade, Premium Italian Ice, Orange	56	0	14.7	0	11.9	0	0	11	4	102 110 129 322 330 407 412 415 440	177	1	0815294000137
 Marketside Bake At Home Italian Loaf	232	8.9	48.2	0.9	0	1.8	0	518	4	200 282 297 412 471	56		0681131090872
-Marks & Spencers Bake At Home Petit Pain	266	9	52.6	1.6	3.3	2.8	0.3	392	3		50		29439980
-Maruchan Home Style Japanese Noodles	480	10.7	60.4	21.3	3.5	5.3	8.9	995	4	270 319 322 330 415 621 627 631	56		0041789007668
+Marks & Spencers Bake At Home Petit Pain	266	9	52.6	1.6	3.3	2.8	0.3	392	3		50		29439980	petit pain:50
+Maruchan Home Style Japanese Noodles	480	10.7	60.4	21.3	3.5	5.3	8.9	995	4	270 319 322 330 415 621 627 631	56		0041789007668	container:112.6
 Michaels of Brooklyn Home style gravy	38	0.8	5.3	1.5	3.8	1.5		271	3		133		0855019004118
 Mrs. Miller's Homemade Noodles Mrs. Miller's Medium Egg Noodles	368	15.8	68.4	3.5	3.5	3.5	0.9	35	1		57		0092819250417
-Old Home Crunchy Peanut Butter	594	25	21.9	50	0	9.4	6.2	203	2		32		0070322005342
-Open Nature Homestyle Angus Beef Meatballs	282	15.3	7.1	21.2	1.2	0	9.4	418	3		85		0079893111988
-Rao's Homemade Alfredo Arrabbiata	161	4.8	1.6	16.1	1.6	0	9.7	726	4	415	62		0747479101844
-Rudi’s Gluten free homestyle original bread	243	0	51.4	4.1	10.8	2.7		405	4	415	37		0856750002005
+Old Home Crunchy Peanut Butter	594	25	21.9	50	0	9.4	6.2	203	2		32		0070322005342	tbsp:16
+Open Nature Homestyle Angus Beef Meatballs	282	15.3	7.1	21.2	1.2	0	9.4	418	3		85		0079893111988	meatball:14.2
+Rao's Homemade Alfredo Arrabbiata	161	4.8	1.6	16.1	1.6	0	9.7	726	4	415	62		0747479101844	cup:248
+Rudi’s Gluten free homestyle original bread	243	0	51.4	4.1	10.8	2.7		405	4	415	37		0856750002005	slice:37
 Teasdale White Hominy	55	1.5	10.6	0.8	1.1	4.9		324	3	222	100		0071240012375
-Tyson Any'tizers homestyle chicken fries	256	15.6	15.6	14.4	0	0	3.3	600	4	160c 341 401 450 500 541 627 631	90		0023700028846
-Van's Homestyle Pancakes	205	5.8	39.8	2.3	10.2	1.1	0	392	4	322 341 450 500	87		0089947606032
-Anheuser-Busch Inbev Grands homestyle, reduced fat golden wheat, 8 big biscuits	279	4.9	47.5	7.4	8.2	3.3	2.5	787	4	415 500 541	61		01817500
-Asian home gourmet, spice paste for indonesian rendang curry, hot	231	0	15.4	15.4	7.7	7.7	0	2846	3		13		0015205610206
+Tyson Any'tizers homestyle chicken fries	256	15.6	15.6	14.4	0	0	3.3	600	4	160c 341 401 450 500 541 627 631	90		0023700028846	piece:12.9
+Van's Homestyle Pancakes	205	5.8	39.8	2.3	10.2	1.1	0	392	4	322 341 450 500	87		0089947606032	pancake:43.5
+Anheuser-Busch Inbev Grands homestyle, reduced fat golden wheat, 8 big biscuits	279	4.9	47.5	7.4	8.2	3.3	2.5	787	4	415 500 541	61		01817500	biscuit:61
+Asian home gourmet, spice paste for indonesian rendang curry, hot	231	0	15.4	15.4	7.7	7.7	0	2846	3		13		0015205610206	tbsp:13
 Aunt Jemima Homestyle Waffels	257	5.7	42.9	7.1	4.3	1.4	1.4	486	4	322 450 500	70		0019600062004
 BAKE ME ??? AT HOME H GREGGS 4 SAUSAGE ROLLS The N	320	8.9	23.3	21.4	0		12.6	1456	4	160a 223 334 339 407 450 460 466 471 472e	103		5057742000121
 Blue Bell Creameries L.P Blue Bell, Ice Cream, Strawberries & Homemade Vanilla	202	3.6	27.4	8.3	26.2	0	5.4	61	4	160b 330 407 466	84		0070890466200
 Borden Meadow Gold, Homogenized Half & Half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0015700133033
 Chabaso Bakery Bake@Home Classic French Baguette	246	8.8	50.9	0	0	1.8	0	526	4	330	57		0606991071205
-Concept 2 Bakers Bake At Home, Organic Batard, Multigrain	281	12.3	43.9	7	1.8	8.8	0.9	526	3		57		0709275480530
-Dakota's Pride Home-style baked beans, home-style	108	4.6	20.8	0.8	9.2	4.6	0	438	4	150c 250 316	130		0041498120443
-Deep Home Style, Ginger Paste	62	0	12.5	0	0	0	0	3250	4	211 260 415	16		0011433117159
-Duck Commander Family Foods Miss kay's homemade cream cheese pound cake	380	4.2	47.9	18.3	32.4	0.4	6.3	254	4	102 202 211 281 322 330 331 412 440 466 500	71		0856360005052
-Effie's Homemade Rye cakes	471	8.8	61.8	23.5	20.6	5.9	10.3	471	3	500	34		0891077002079
-Flora Homestyle Sauce Tomato Basil	40	1.6	6.4	0.8	5.6	0.8	0	320	3		125		0020038920248
-Guernsey Dairy Stores Homogenized vitamin d milk	62	3.3	5	3.3	4.6	0	2.1	50	1		240	1	0019969001034
+Concept 2 Bakers Bake At Home, Organic Batard, Multigrain	281	12.3	43.9	7	1.8	8.8	0.9	526	3		57		0709275480530	of a loaf:341.3
+Dakota's Pride Home-style baked beans, home-style	108	4.6	20.8	0.8	9.2	4.6	0	438	4	150c 250 316	130		0041498120443	cup:260
+Deep Home Style, Ginger Paste	62	0	12.5	0	0	0	0	3250	4	211 260 415	16		0011433117159	tbsp:16
+Duck Commander Family Foods Miss kay's homemade cream cheese pound cake	380	4.2	47.9	18.3	32.4	0.4	6.3	254	4	102 202 211 281 322 330 331 412 440 466 500	71		0856360005052	cake:1145.2
+Effie's Homemade Rye cakes	471	8.8	61.8	23.5	20.6	5.9	10.3	471	3	500	34		0891077002079	cookie:17
+Flora Homestyle Sauce Tomato Basil	40	1.6	6.4	0.8	5.6	0.8	0	320	3		125		0020038920248	cup:250
+Guernsey Dairy Stores Homogenized vitamin d milk	62	3.3	5	3.3	4.6	0	2.1	50	1		240	1	0019969001034	cup:240
 Home Chef Kitchen Lasagna	88	5.6	5.8	4.8	1.8	0.8	2.5	215	4	330 460	396		0855883613133
 Home Free Chocolate Chip Mini Cookies	484	6.5	67.7	22.6	35.5	3.2	3.2	290	4	322 336 392 415 500	31		0857313001879
-Homemade Natural vanilla bean ice cream	218	4.5	22.7	11.8	22.7	0	7.3	60	3		110		0076310440164
+Homemade Natural vanilla bean ice cream	218	4.5	22.7	11.8	22.7	0	7.3	60	3		110		0076310440164	cup:164.9
 Homestyle sesame seed sandwich rolls	259	9.4	45.9	4.7	4.7	1.2	0.6	435	4	322			0688267543098
 Homestyle some pulp 100% premium orange juice	46	0.8	10.8	0	8.8	0	0	0	1		240	1	0021130095247
-Hy-Vee Buttery Homestyle Mashed Potatoes	393	7.1	75	5.4	3.6	3.6	3.6	1607	4	222 319 321 330 412 450 471 552 554	28		0075450163032
-Joseph's Mediterranean Cuisine Everything hommus	179	3.6	14.3	10.7	3.6	3.6	0	679	4	330 412	28		0712462001135
-Juanita's Soup, chicken & hominy	58	4.2	7.2	1.3	0.4	0.8	0.4	447	4	330	237		0070132007505
-Juanita's, menudo without hominy	48	6.2	1.3	2	0.4	0.4	0.7	683	4		227		0070132002500
-Klosterman Split top homestyle wheat bread	258	9.7	45.2	3.2	6.5	3.2	0	442	4	282 300 471 481 516 517	31		0051721007144
+Hy-Vee Buttery Homestyle Mashed Potatoes	393	7.1	75	5.4	3.6	3.6	3.6	1607	4	222 319 321 330 412 450 471 552 554	28		0075450163032	cup:56
+Joseph's Mediterranean Cuisine Everything hommus	179	3.6	14.3	10.7	3.6	3.6	0	679	4	330 412	28		0712462001135	tbsp:14
+Juanita's Soup, chicken & hominy	58	4.2	7.2	1.3	0.4	0.8	0.4	447	4	330	237		0070132007505	cup:237
+Juanita's, menudo without hominy	48	6.2	1.3	2	0.4	0.4	0.7	683	4		227		0070132002500	cup:227
+Klosterman Split top homestyle wheat bread	258	9.7	45.2	3.2	6.5	3.2	0	442	4	282 300 471 481 516 517	31		0051721007144	slice:31
 La Tapatia Tortilleria Golden Sun, Homestyle Tortilla Chips	464	7.1	67.9	21.4	0	7.1	3.6	393	3		28		0743209181209
-Lindy's Homemade Lindy's, Homemade, Italian Ice, Lemon	56	0	14.4	0	11.7	0	0	8	4	322 330 407 412 415	180	1	0815294000076
+Lindy's Homemade Lindy's, Homemade, Italian Ice, Lemon	56	0	14.4	0	11.7	0	0	8	4	322 330 407 412 415	180	1	0815294000076	cup:180
 Lindy's Homemade Premium italian ice	56	0	15.2	0	11.9	0	0	8	4	150c 322 330 407 412 415	177	1	0815294000144
-Maruchan Home style japanese noodles savory soy sauce yakisoba	452	10.4	62.6	17.4	5.2	7	7.8	1374	4	150c 319 322 500 621 627 631	58		0041789007088
-Mr. Beverages Old Time Cocktail Mixes Holy Schimitt's, Homemade Horseradish	100	0	20	0				200	3		5		0793573142115
+Maruchan Home style japanese noodles savory soy sauce yakisoba	452	10.4	62.6	17.4	5.2	7	7.8	1374	4	150c 319 322 500 621 627 631	58		0041789007088	container:115
+Mr. Beverages Old Time Cocktail Mixes Holy Schimitt's, Homemade Horseradish	100	0	20	0				200	3		5		0793573142115	tsp:5
 Mrs. Miller's Homemade Noodles Old Fashioned Kluski Egg Noodles	368	15.8	68.4	3.5	3.5	3.5	0.9	35	1		57		0092819250448
 On-Cor Home Style Gravy & Meatloaf Slices	118	6.5	4.7	8.8	0.6	1.2	3.5	488	4	150c	170		0070575040800
-Productos Chata S.A. De C.V Chata, Home Style Chilorio Shredded, Seasoned Turkey Meat	200	14.6	1.8	16.4	0	0	2.7	600	3		55		0889445000024
+Productos Chata S.A. De C.V Chata, Home Style Chilorio Shredded, Seasoned Turkey Meat	200	14.6	1.8	16.4	0	0	2.7	600	3		55		0889445000024	cup:220
 Publix Jasmine thai hom mali rice	356	6.7	80	0	0	1.1	0.2	14	1		45		0041415065420
 R. C. Bigelow Home blend iced tea	29	0.8	6.7	0	6.7	0	0	2	3	330	240	1	0072310729124
-Rao's Homemade Artichoke sauce	71	0.9	3.5	5.3	2.6	1.8	0.9	283	3		113		0747479000703
-Rao's Homemade Homemade roasted eggplant sauce	62	0.9	3.5	4.4	2.6	0.9	0.4	354	3		113		0747479000062
-Rao's, homemade, roasted peppers with golden raisins & pine nuts	167	0	10	13.3	6.7	0	0	83	3	330	30		0747479000024
-Rokisko, homemade butter	707	0	0	78.6	0	0	57.1				14		4770245045802
-Sabor Mexicano Home Made Tortilla Chips Original	467	6.7	63.3	23.3	0	6.7	3.3	67			28		0853094004177
-Seitz Black forest girl, homemade spaetzles, egg noodles	364	14.6	67.3	3.6	3.6	3.6	0.9	9	1		55		0075502008830
+Rao's Homemade Artichoke sauce	71	0.9	3.5	5.3	2.6	1.8	0.9	283	3		113		0747479000703	cup:226
+Rao's Homemade Homemade roasted eggplant sauce	62	0.9	3.5	4.4	2.6	0.9	0.4	354	3		113		0747479000062	cup:226
+Rao's, homemade, roasted peppers with golden raisins & pine nuts	167	0	10	13.3	6.7	0	0	83	3	330	30		0747479000024	tbsp:15
+Rokisko, homemade butter	707	0	0	78.6	0	0	57.1				14		4770245045802	tbsp:14
+Sabor Mexicano Home Made Tortilla Chips Original	467	6.7	63.3	23.3	0	6.7	3.3	67			28		0853094004177	chip:3.5
+Seitz Black forest girl, homemade spaetzles, egg noodles	364	14.6	67.3	3.6	3.6	3.6	0.9	9	1		55		0075502008830	cup:27.5
 Severino Homemade Pasta Eggplant	106	3.1	13	4.3	2.5	2.5	0.9	417	4	160b	161		0029737547046
-Severino Pasta Mfg Serverino Pasta Company, Homemade Classic Alfredo Sauce	115	3.5	3.5	9.7	1.8	0	6.2	345	4		113		0029737004044
-Shore Lunch Homestyle chili with beans	342	13.2	65.8	4	7.9	15.8		1660	4		38		0024739160224
-Sorbee Ihop At Home, Sugar Free Syrup	33	0	11.7	0	0			233	4	150c 202 211 330 420 452 466 950 955	60	1	0075660710033
-Southern Home Roasted turkey breast	89	14.3	7.1	1.8	0	0	0	893	4	250 262 316 326	28		0060788003708
+Severino Pasta Mfg Serverino Pasta Company, Homemade Classic Alfredo Sauce	115	3.5	3.5	9.7	1.8	0	6.2	345	4		113		0029737004044	cup:226
+Shore Lunch Homestyle chili with beans	342	13.2	65.8	4	7.9	15.8		1660	4		38		0024739160224	cup:38
+Sorbee Ihop At Home, Sugar Free Syrup	33	0	11.7	0	0			233	4	150c 202 211 330 420 452 466 950 955	60	1	0075660710033	cup:240
+Southern Home Roasted turkey breast	89	14.3	7.1	1.8	0	0	0	893	4	250 262 316 326	28		0060788003708	slice:28
 Southern Home Turkey Breast	107	16.1	5.4	1.8	1.8	0	0	946	4	250 262 316 326	56		0607880037371
-Wal-Mart Stores Markteside, Bake At Home, Pumpernickel Bread Boule	263	8.8	52.6	1.8	1.8	3.5	0	404	4		57		0681131123594
+Wal-Mart Stores Markteside, Bake At Home, Pumpernickel Bread Boule	263	8.8	52.6	1.8	1.8	3.5	0	404	4		57		0681131123594	of a loaf:518.2
 Annie's Homegrown Fruit Snacks	348	0	82.6	0	52.2	0	0	217	4	330 331 440			0013562238378
 Annie's Homegrown Organic Bunny Grahams S'mores	433	6.7	70	15	23.3	3.3	1.7	350	4	160b 306 500			0013562121854
 Annie's Homegrown Organic bunny fruit snacks Summer Strawberry	70	0	19	0	11		0	55	4	330 331 440 903			0013562111077
 Harper's homemade white bread	238	7.1	47.6	0	2.4	2.4	0	571	4				0831201001110
-Home style flour tortillas	298	7	47.4	8.8	0	1.8	4.4	509	4	200 223 282 297 322 341 450 471 500	57		0027331000189
+Home style flour tortillas	298	7	47.4	8.8	0	1.8	4.4	509	4	200 223 282 297 322 341 450 471 500	57		0027331000189	tortilla:57
 Homemade style ice cream vanilla	184	3.1	17.3	11.2	16.3	0	7.1	87	4	160b 202 211 407 410 412 433 471			0041415135437
-Homestyle Chocolate Chip Soft Baked cookie	440	4	68	18	32	0	10	640			25		0041820823240
+Homestyle Chocolate Chip Soft Baked cookie	440	4	68	18	32	0	10	640			25		0041820823240	cookie:25
 Hommus Crisps	176	7.1	21.2	7.1	3.5	7.1	0	265	-				0092378171000
 Laird Superfood Homemade Pancakes & Waffles	400	5	70	8.8	25		6.2	925		500			0810005131124
 Litehouse Homestyle Ranch	400	3.3	6.7	40	3.3		3.3	767	4	270 407 410 412 415			0077661027325
-Marie’s Creamy Homestyle Ranch	464	0	7.1	46.4	3.6	0	7.1	786	4	270 412 415	28		0071840203005
-P.F. Chang's Home Menu Chicken Lo Mein	138	7.1	17.6	4.5	3.2	1.3	0.5	337	-		312		0031000670757
+Marie’s Creamy Homestyle Ranch	464	0	7.1	46.4	3.6	0	7.1	786	4	270 412 415	28		0071840203005	tbsp:14
+P.F. Chang's Home Menu Chicken Lo Mein	138	7.1	17.6	4.5	3.2	1.3	0.5	337	-		312		0031000670757	bowl:312
 Pillsbury Grands southern homestyle	305	5.1	45.8	11.9	6.8	1.7	7.6	814	4	450			0018000001231
 The Kroger Home Style Zesty Italian Croutons	429	14.3	71.4	14.3	0	0	0	1000	-				0011110813572
 Abbott Glucerna Shake 24 Pack - Homemade Vinilla	59	5.1	4.6	2.5	2.1	1.3	0.2	101	4	322 330 331 343 407 418 422 466 950			0070074598918
-Breakfast Best Waffles homestyle	186	4.3	31.4	4.3	2.9	1.4	0.7	443	4	322 341 450 500	70		4099100079685
-Campbell's Home Style Harvest Tomato With Basil	54	1.3	11	0.5	7.8	0.9	0.3	279	4	330	463		0051000288004
+Breakfast Best Waffles homestyle	186	4.3	31.4	4.3	2.9	1.4	0.7	443	4	322 341 450 500	70		4099100079685	waffle:35
+Campbell's Home Style Harvest Tomato With Basil	54	1.3	11	0.5	7.8	0.9	0.3	279	4	330	463		0051000288004	can:463
 Cedar's Avocado Hommus	250	7.1	14.3	17.9	3.6		1.8	375	-				0044115008308
 Cedar's Organic Everything Hommus	179	3.6	14.3	10.7	3.6	3.6	0	536	-				0044115403110
-Classic turkey homestyle gravy	32	0	4.8	0.8	0	0	0	371	4	150c 270 330 407 627 631	62		0074175442552
+Classic turkey homestyle gravy	32	0	4.8	0.8	0	0	0	371	4	150c 270 330 407 627 631	62		0074175442552	cup:248
 Cooked Perfect Organic Homestyle Meatballs - GAP	247	15.3	5.9	18.8	1.2		7.1	471	-				0036669062356
-Desi Natural Homestyle Indian Dahi	76	4.7	7.1	3.5	7.1	0	2.4	76		235	170		0053600164443
+Desi Natural Homestyle Indian Dahi	76	4.7	7.1	3.5	7.1	0	2.4	76		235	170		0053600164443	cup:254.9
 Dubble Bubble Hometun baseball bubbke gum	333	0	88.9	0	88.9			0	-				0059642005805
 Dutch Country Kettles Homemade apple butter	105	0	21.1	0	15.8	0	0	0		330			0698241100315
-Essential Everyday Homestyle Waffles	186	4.3	31.4	4.3	2.9	0	0.7	443	4	322 341 450 500	70		0041303011751
+Essential Everyday Homestyle Waffles	186	4.3	31.4	4.3	2.9	0	0.7	443	4	322 341 450 500	70		0041303011751	waffle:35
 Flora Homestyle Orecchiette	357	12.5	76.8	0	0	1.8	0	0	-				0020038005044
 Frank's Fresh Fruit Mini Market Homestyle Plantain Chips	546	3.6	67.9	21.4	0	7.1	14.3	143	-				0719710281561
-Freedom's Choice Homestyle Creamy Pesto Chicken Pasta	206	10	17.1	11.2	1.8	1.2	4.4	297	-		340		0842798109264
+Freedom's Choice Homestyle Creamy Pesto Chicken Pasta	206	10	17.1	11.2	1.8	1.2	4.4	297	-		340		0842798109264	package:340
 Good & Gather Gluten free homestyle waffles	312	2.5	52.5	11.2	6.2		1.9	462	4	322 450 500			0085239157954
-Good & gather homestyle guacamole	167	0	6.7	16.7	0	3.3	3.3	433	4		30		0085239037485
+Good & gather homestyle guacamole	167	0	6.7	16.7	0	3.3	3.3	433	4		30		0085239037485	tbsp:15
 H-E-B Mi Tienda Homestyle Corn Tostadas	469	6.2	68.8	18.8	0	6.2	7.8	656					0041220459940
-Heinz Homestyle Roasted Garlic & Rosemary Gravy	58	0	6.7	2.5	0	0	0	450	4		60		0013000014663
-Home Chef Pizza Dough	246	8.8	49.1	1.8	1.8	1.8	0.9	579	-		57		0840134308883
-Home Chef Thai-style chicken coconut curry soup	127	6.9	8.6	7.3	2.9	0.4	4.5	229	-		245		0840134307794
+Heinz Homestyle Roasted Garlic & Rosemary Gravy	58	0	6.7	2.5	0	0	0	450	4		60		0013000014663	cup:240
+Home Chef Pizza Dough	246	8.8	49.1	1.8	1.8	1.8	0.9	579	-		57		0840134308883	dough piece:456
+Home Chef Thai-style chicken coconut curry soup	127	6.9	8.6	7.3	2.9	0.4	4.5	229	-		245		0840134307794	cup:245
 Home Churned Country style margrin	357	0	0	42.9	0	0	10.7	714	4	202 322 330 471	14		0051933190511
 Home Pride White bread	290	9.7	54.8	4.8	9.7	3.2	0	581	-				0045000125049
 Home style soup	38	2.5	4.2	1	0.4	0.4	0.4	329	4	270 410 415 621	240	1	0051000016591
 Homemade Kosher Pain Levain	227	9.3	44	1.3	0	4	0.4	533	-		75		0774567728010
-Homemade Pain pumpernickel	213	8	44	1.3	2.7	2.7	0.3	413	-		75		0774567100083
+Homemade Pain pumpernickel	213	8	44	1.3	2.7	2.7	0.3	413	-		75		0774567100083	slice:37.5
 Homemade vanilla ice cream cups	198	4.9	22.2	9.9	22.2	0.5	6.2	80	4	407 466			0071899003755
-Homestyle Beef Gravy	48	0	6.5	2.4	0		1.6	419	4	150c 322 330 340 450 471 554 627 631	62		0688267080852
+Homestyle Beef Gravy	48	0	6.5	2.4	0		1.6	419	4	150c 322 330 340 450 471 554 627 631	62		0688267080852	cup:248
 Homestyle healthy request savory chicken with brown rice soup	46	2.1	6.7	1	1.7	0.4	0.2	171	4	100 270 407 410 415	240	1	0051000169044
-Homestyle sauce	50	1.7	8.3	0.4	5.8	1.7	0	364	3	330	121		0070900501549
+Homestyle sauce	50	1.7	8.3	0.4	5.8	1.7	0	364	3	330	121		0070900501549	cup:242
 Joseph's Mediterranean Cuisine Lemon Hommus	179	3.6	17.9	14.3	3.6	3.6	0	304	-				0712462001159
 Joseph's Roasted Red Pepper Hommus	214	7.1	17.9	14.3	3.6		0	357	-				0712462000183
 Joseph's Spicy Hommus	161	3.6	14.3	10.7	3.6		0	536	-				0712462013244
-Julio's Home style queso	266	14.8	5.5	19.7		0.7	13.8	1140	-		29		0718262115003
-Kellog Homestyle rice krispies treats	394	3	78.8	9.1	39.4	0	3	409	4	321 322 422 428 472e	33		0038000271410
-Kellogs Rice Krispies Treats Homestyle	394	3	78.8	9.1	39.4	0	3	409	4	322 422 428 472e	33		0038000308222
-Kodiak cakes homestyle protein packed power waffles	303	15.8	31.6	14.5	5.3	3.9	1.3	408	4	322	76		0705599013782
-Lidl Homestyle pizza sauce	41	1.6	6.6	0.8	3.3	1.6	0	410	-		61		20730758
+Julio's Home style queso	266	14.8	5.5	19.7		0.7	13.8	1140	-		29		0718262115003	tbsp:14.5
+Kellog Homestyle rice krispies treats	394	3	78.8	9.1	39.4	0	3	409	4	321 322 422 428 472e	33		0038000271410	bar:33
+Kellogs Rice Krispies Treats Homestyle	394	3	78.8	9.1	39.4	0	3	409	4	322 422 428 472e	33		0038000308222	bar:33
+Kodiak cakes homestyle protein packed power waffles	303	15.8	31.6	14.5	5.3	3.9	1.3	408	4	322	76		0705599013782	waffle:38
+Lidl Homestyle pizza sauce	41	1.6	6.6	0.8	3.3	1.6	0	410	-		61		20730758	cup:244
 Mama’s Homestyle Ajvar	150	2.5	12.5	10	2.5	2.5	2.5	725	-				0850012499022
 Margaret Holmes White Hominy	55	0.8	12.5	0.4	5.5	0.8	0	352		222	128		0041443113162
-Morningstar Farms Homestyle Chik'n Tenders	250	21.2	18.8	10	1.2	2.5	1.2	550	-		80		0028989103147
+Morningstar Farms Homestyle Chik'n Tenders	250	21.2	18.8	10	1.2	2.5	1.2	550	-		80		0028989103147	tender:40
 Obela Hommus Garlic & Crispy Chilli Oil	114	3.1	1	8.3	0.1	0.5	1.6	46	-		20		9346321002240
 Olive Tapenade Hommus	214	7.1	17.9	12.5	3.6	3.6	0	411	-				0712462001036
 PEScience Homestyle Buttermilk Protein Waffle & Pancake Mix	381	23.8	44.4	9.5	4.8	3.2	6.3	619	4	322 341 412 500 521 950 955			0810011190382
-Quorn Homestyle Chiqin Cutlets	185	10.8	17.7	9.2	3.1	4.6	0.8	438	-		130		0833735003165
-Simple Truth Organic Thai Hom Mali Jasmine Rice	356	6.7	80	0	0	0	0	0	-		45		0011110153722
-Smithfield Hometown Original Bacon	500	33.3	0	41.7			16.7	1500		250 316	12		0070800410613
+Quorn Homestyle Chiqin Cutlets	185	10.8	17.7	9.2	3.1	4.6	0.8	438	-		130		0833735003165	cutlet:130
+Simple Truth Organic Thai Hom Mali Jasmine Rice	356	6.7	80	0	0	0	0	0	-		45		0011110153722	cup:180
+Smithfield Hometown Original Bacon	500	33.3	0	41.7			16.7	1500		250 316	12		0070800410613	slice:12
 Trader Joe's Homogenized Vitamin D Milk	67	3.3	4.6	3.8	4.2	0	2.1	35	-		240	1	00062060
 Tws Marketing Group HomeMaker Premium 100% Orage Juice	46	0.4	10.8	0	9.2		0	0			240	1	0732463247516
 Wegmans Homestyle Cheese Sauce	150	6.7	6.7	11.7	5	0	6.7	633	-				0077890516539
 Weis Quality Homestyle baked beans	100	3.8	20	0.8	7.7	5.4	0	315	-				0041497206148
-Cedar's Reserve HOMMUS olive tapenade	250	7.1	10.7	17.9	0	3.6	1.8	482	-		28		0044115103423
+Cedar's Reserve HOMMUS olive tapenade	250	7.1	10.7	17.9	0	3.6	1.8	482	-		28		0044115103423	thsp:14
 Cedar’s Reserve Organic Hommus Labanese Za’atar & Tahini	286	10.7	10.7	21.4	0	3.6	1.8	357	-		28		0044115403448
-Dot's Home style Pretzels Original Pretzels	500	7.1	67.9	21.4	0	3.6	1.8	893	4	270 322 330 500 503	28		0015665001330
+Dot's Home style Pretzels Original Pretzels	500	7.1	67.9	21.4	0	3.6	1.8	893	4	270 322 330 500 503	28		0015665001330	plece:1.8
 Home St Sprouted Good Seed Bread	217	5.9	31.7	7.6	1.6	9.8	1.1	200	4	412	63		9421017850623
-Home Style Select BBQ Corn Chips	529	3.5	60	28.2	3.5	7	7	705	4	129 150c 621	28		0195464335185
+Home Style Select BBQ Corn Chips	529	3.5	60	28.2	3.5	7	7	705	4	129 150c 621	28		0195464335185	chip:1.1
 Joseph's Mediterranean Cuisine Original Hommus	214	7.1	17.9	14.3	3.6		0	357	-				0712462000114
 Little Spoon Mini Pancakes Homestyle	182	5.5	31.8	3.6	6.4	2.7	0.5	227	4	341 450	110		0850085658043
-Thai hom mali jasmine rice	356	6.7	80	0	0	0	0	0			45		0041498208226
-True Goodness Organic Homestyle Guacamole	167	0	10	13.3	0	3.3	3.3	433	-		30		0719283248718
+Thai hom mali jasmine rice	356	6.7	80	0	0	0	0	0			45		0041498208226	cup dry:180
+True Goodness Organic Homestyle Guacamole	167	0	10	13.3	0	3.3	3.3	433	-		30		0719283248718	tbsp:15
 Campbell's homestyle soup chicken pasta	40	2.4	5.4	1	0	0.3	0.3	269	4	621	298		0051000229779
 Campbell's homestyle soup clam chowder	71	2.1	6.2	4.2	0.4	0.8	0.6	371	4	322 363 621 627 631	240	1	0051000032348
-Evergreen Homestyle Protein Waffles	242	16.1	29	7.3	9.7	3.2	1.6	532	4	341 450 460 500	62		0850026648379
-Fresh homemade salsa	33	0	10	0	6.7	0	0	750	3	211 330	30		0853045002184
+Evergreen Homestyle Protein Waffles	242	16.1	29	7.3	9.7	3.2	1.6	532	4	341 450 460 500	62		0850026648379	waffle:62
+Fresh homemade salsa	33	0	10	0	6.7	0	0	750	3	211 330	30		0853045002184	tbsp:15
 Heinz Home style Brown Gravy	42	0	6.7	1.7	1.7	0	0	433	4	150a	60		0013000001502
-Home style baked beans	115	4.6	21.5	1.1	7.7	4.6	0	354	4	150c 160c 250 316	130		0013000505000
-Home style dressing	183	0	40	0	33.3	6.7	0	600	4	330 415	30		0041743581326
+Home style baked beans	115	4.6	21.5	1.1	7.7	4.6	0	354	4	150c 160c 250 316	130		0013000505000	cup:260
+Home style dressing	183	0	40	0	33.3	6.7	0	600	4	330 415	30		0041743581326	tbsp:15
 Homegrown organic peanut butter chocolate chip	440	8	68	12	28	4	4	467	3	500	25		0013562126996
-Homeland Protein Cookie Bars	500	20	45	30	27.5	10	11.2	525	4	322 500	40		0020635192499
-Homemade ice cream	188	3.5	22.4	10.6	17.6	0	7.1	59	4	407 412 466 471 516	85		0041270461733
-Homestyle Ranch Sixty Dressing	200	3.3	6.7	20	3.3	0	3.3	677	4	338 415	30	1	0071100210743
-Homestyle bread crumbs	333	10	66.7	2.7	1	0	0.7	1200	3	270 500	30		0077544400047
-Homestyle butter & herb mashed potatoes, butter & herb	348	8.7	73.9	2.2	4.3	4.3	0	1696	4	222 270 321 330 450 471 621	23		0070253299339
-Homestyle cheese sauce	216	8	9.6	16	7.2	0	9.6	528	4	270 412 415	125		0077890341445
-Homestyle hash brown casserole	133	3.7	14.1	7.4	2.2	1.5	3.7	341	4	150c 160a 160e 200 202 270 322 407 410 412 415 450 452 466 621	135		0013120000034
-Homestyle hush puppy seasoned cornmeal mix	340	5.7	77.4	1.9	17	1.9	0	1604	4	341 450 500 521	53		0039156000190
-Homestyle pork flavored gravy, homestyle pork	32	1.6	4.8	1.6	0	0	0	581	4	150c 471 621	62		0041303075708
-Homestyle pretzels	464	7.1	57.1	21.4	0	3.6	0	1357	4	270 330 412 415 466 621	28		11886206
-Homestyle ranch dip, homestyle	200	6.7	10	16.7	6.7	0	10	533	4	270 415	30		0099482472054
-Homestyle red potato salad	200	2.1	14.3	14.3	0.7	1.4	2.5	321	4	202 211 330 385 415	140		0041415232624
-Homestyle sausage hash	169	8.5	8.9	11	0.4	1.7	3.8	462	4		236		0037600814003
-Homestyle stuffing filled with a traditional bread stuffing blended	193	14.3	10.7	10	0.7	0.7	1.8	407	4	160b 270 306 330 500	140		0073461930131
-Hommus	143	7.1	17.9	5.4	3.6	3.6	0	357	4	330 412	28		0044115201037
-Homogenized fat free milk	38	3.8	5.4	0	5	0	0	56	1		240	1	0074175007607
-Jr golden homestyle fluffy biscuits	294	5.9	44.1	10.3	5.9	0	4.4	824	4	450 500 541	34		01811108
+Homeland Protein Cookie Bars	500	20	45	30	27.5	10	11.2	525	4	322 500	40		0020635192499	bar:10
+Homemade ice cream	188	3.5	22.4	10.6	17.6	0	7.1	59	4	407 412 466 471 516	85		0041270461733	cup:127.4
+Homestyle Ranch Sixty Dressing	200	3.3	6.7	20	3.3	0	3.3	677	4	338 415	30	1	0071100210743	tbsp:15
+Homestyle bread crumbs	333	10	66.7	2.7	1	0	0.7	1200	3	270 500	30		0077544400047	cup:90.1
+Homestyle butter & herb mashed potatoes, butter & herb	348	8.7	73.9	2.2	4.3	4.3	0	1696	4	222 270 321 330 450 471 621	23		0070253299339	cup:69
+Homestyle cheese sauce	216	8	9.6	16	7.2	0	9.6	528	4	270 412 415	125		0077890341445	cup:250
+Homestyle hash brown casserole	133	3.7	14.1	7.4	2.2	1.5	3.7	341	4	150c 160a 160e 200 202 270 322 407 410 412 415 450 452 466 621	135		0013120000034	cup:270
+Homestyle hush puppy seasoned cornmeal mix	340	5.7	77.4	1.9	17	1.9	0	1604	4	341 450 500 521	53		0039156000190	cup:212
+Homestyle pork flavored gravy, homestyle pork	32	1.6	4.8	1.6	0	0	0	581	4	150c 471 621	62		0041303075708	cup:248
+Homestyle pretzels	464	7.1	57.1	21.4	0	3.6	0	1357	4	270 330 412 415 466 621	28		11886206	piece:1.6
+Homestyle ranch dip, homestyle	200	6.7	10	16.7	6.7	0	10	533	4	270 415	30		0099482472054	tbsp:15
+Homestyle red potato salad	200	2.1	14.3	14.3	0.7	1.4	2.5	321	4	202 211 330 385 415	140		0041415232624	cup:186.7
+Homestyle sausage hash	169	8.5	8.9	11	0.4	1.7	3.8	462	4		236		0037600814003	cup:236
+Homestyle stuffing filled with a traditional bread stuffing blended	193	14.3	10.7	10	0.7	0.7	1.8	407	4	160b 270 306 330 500	140		0073461930131	piece:140
+Hommus	143	7.1	17.9	5.4	3.6	3.6	0	357	4	330 412	28		0044115201037	tbsp:14
+Homogenized fat free milk	38	3.8	5.4	0	5	0	0	56	1		240	1	0074175007607	cup:240
+Jr golden homestyle fluffy biscuits	294	5.9	44.1	10.3	5.9	0	4.4	824	4	450 500 541	34		01811108	biscuit:34
 Kroger Homestyle Seasoned Herb Croutons	35	1	5	1	0	0	0	75	4	270 330 392	14		0011110137777
-Mrs. campbell's, chow chow, home-style southern relish	62	0	18.8	0	12.5			125	4	270 330 415	16		0073209000072
+Mrs. campbell's, chow chow, home-style southern relish	62	0	18.8	0	12.5			125	4	270 330 415	16		0073209000072	tbsp:16
 Pillsbury Grands! Southern Homestyle Honey Butter Biscuits 8 Count	293	5.2	46.5	10.3	8.6	1.7	4.3	810	4	415 450 500 541 955	58		0018000002160
-Plain yogurt home style	110	4.8	11.4	4.8	3.1	0	3.1	70	4	440	227		0746299070170
-Puttanesca homestyle sauce, puttanesca	72	0.8	7.2	4	5.6	1.6	0.8	344	3		125		0020038920347
-Southern homestyle	310	5.2	48.3	10.3	10.3	1.7	5.2	810	4	415 450 500 541 955	58		01829903
+Plain yogurt home style	110	4.8	11.4	4.8	3.1	0	3.1	70	4	440	227		0746299070170	cup:227
+Puttanesca homestyle sauce, puttanesca	72	0.8	7.2	4	5.6	1.6	0.8	344	3		125		0020038920347	cup:250
+Southern homestyle	310	5.2	48.3	10.3	10.3	1.7	5.2	810	4	415 450 500 541 955	58		01829903	biscuit:58
 Thai Hom Mali Rice	340	6	78	0		2			-		50		5096160330137
-Thai hom mali coconut jasmine rice	175	3.3	35	2.9	0	1.7	2.1	225	3		120		0028571200063
+Thai hom mali coconut jasmine rice	175	3.3	35	2.9	0	1.7	2.1	225	3		120		0028571200063	package:240
 Toni's Own Homemade Anisette Cookies	21	0.4	4	0.4	1.3	0	0.1	15		500	397		0181302004009
-White hominy	62	1.5	13.1	0.8	0	1.5	0	315	3	222	130		0041303006436
+White hominy	62	1.5	13.1	0.8	0	1.5	0	315	3	222	130		0041303006436	cup:260
 Giant Eagle Homestyle waffles (gluten free)	325	2.5	53.8	11.2	6.2	2.5	1.2	462	-				0030034944933
 Sealtest Homogenized milk	64	3.6	4.8	3.2	4.4	0	2	44	-		250		0064420000224
 3 Sisters Homemade banana chips	540	2	66	28	20				-		50		4809015876015
@@ -723,18 +723,18 @@ Alannah's Dips Authentic Mediterranean Classic with Pine Nut & Olive Oil Hommus	
 Amish homemade strawberry jam ounces	45	0	13	0	12			0	-				0092819700356
 Annie’s Organic Homestyle waffles	171	4.3	28.6	5	4.3	1.4	0	471	-				0013562122363
 Bristol Homestyle Luncheon Loaf	161	10.7	5.4	10.7			3.6	1054	-		56		0075069155015
-Campbells Homestyle Cheese Tortellini with Italian Sausage Soup	48	1.9	6.9	1.3	1.9	0.9	0.6	322	-		463		0051000291813
-Dutch Farms Homestyle Hash Brown Patties	219	3.1	21.9	12.5	1.6	3.1	3.9	500	-		64		0091945017888
-Effie’s Homemade Gruyere Biscuits	469	12.5	53.1	25	12.5	3.1	14.1	625	-		32		0891077002246
-Effie’s Homemade Lightly Sweet Biscuits Walnut with Cranberry & Fennel	500	9.4	62.5	25	21.9	3.1	9.4	438	-		32		0891077002239
+Campbells Homestyle Cheese Tortellini with Italian Sausage Soup	48	1.9	6.9	1.3	1.9	0.9	0.6	322	-		463		0051000291813	can:463
+Dutch Farms Homestyle Hash Brown Patties	219	3.1	21.9	12.5	1.6	3.1	3.9	500	-		64		0091945017888	patty:64
+Effie’s Homemade Gruyere Biscuits	469	12.5	53.1	25	12.5	3.1	14.1	625	-		32		0891077002246	biscuit:10.7
+Effie’s Homemade Lightly Sweet Biscuits Walnut with Cranberry & Fennel	500	9.4	62.5	25	21.9	3.1	9.4	438	-		32		0891077002239	biscuit:10.7
 Eggplant Spread Homemade Hot	116	0.9	10.7	8	9.8	0.9	0.9		-				4850009747934
-Golden Star Brown Thai Hom Mali Jasmine Rice	320	6	70	2	0	4	0.6	0	-		50		0085968001955
+Golden Star Brown Thai Hom Mali Jasmine Rice	320	6	70	2	0	4	0.6	0	-		50		0085968001955	cup:200
 Golden hominy	62	0.8	13.1	1.2	0	2.3	0	462	-				0041220831555
 H-E-B Beef & Pork Meatballs Homestyle	345	19	4.8	27.4	0	1.2	9.5		-		84		0041220875450
-Home Bake Cheesy Broccoli	109	5.5	7.3	6.4	1.8	1.8	3.6	300	-		110		0025155000767
+Home Bake Cheesy Broccoli	109	5.5	7.3	6.4	1.8	1.8	3.6	300	-		110		0025155000767	cup:164.9
 Home Chef Cavatappi and beef meatballs	144	8.4	16.8	5.7	2	1.3	2.4	299	-		298		0840134308586
-Home Chef Cheesy Chicken Broccoli Rice Casserole	152	6.2	15.2	6.9	0.7	0.7	4.1	476	-		145		0840134309262
-Home Chef Green chili & Cheese Tamales	190	5.6	16.2	12	1.4	2.8	3.2	282	-		142		0840134311067
+Home Chef Cheesy Chicken Broccoli Rice Casserole	152	6.2	15.2	6.9	0.7	0.7	4.1	476	-		145		0840134309262	cup:145
+Home Chef Green chili & Cheese Tamales	190	5.6	16.2	12	1.4	2.8	3.2	282	-		142		0840134311067	tamale:142
 Home style falafel	214	8.3	28.6	9.5	4.8	7.1	1.2	476	-				0071270393833
 Homemade pretzels	464	7.1	64.3	21.4	0	3.6	0	1286	-				0037000791270
 Homestyle Hummus with Olive Oil	286	7.1	21.4	17.9	3.6	3.6	1.8	357	-				0850037363070
@@ -743,51 +743,51 @@ Homestyle Tortillas	297	8.1	51.4	8.1	0	2.7	2.7	757	-				0077815002383
 Hommus Trio	285	7	14	21	0		3	200	-				0768183002692
 Homogenized Vitamin D Milk	64	3.6	5.2	3.2	4.8	0	2	52	-				0073661100259
 Idahoan Scalloped Homestyle Cassatile	357	7.1	78.6	3.6	0	7.1	3.6	1357	-				0029700131623
-JJ's Bakery Crispy Rice Treats Home Style	391	4.3	73.9	8.7	30.4	0	4.3	304	-		23		0011284005056
+JJ's Bakery Crispy Rice Treats Home Style	391	4.3	73.9	8.7	30.4	0	4.3	304	-		23		0011284005056	bar:23
 Lemon Hommus	113	3.3	13.3	3.3	0	3.3	0	270	-				0092378190056
 Lidl Homestyle Vanilla Ice Cream	200	3.3	24.4	10	20		6.7	128	-				4056489309796
 Lidl Homestyle baked beans	123	5.4	23.1	0.8	7.7	4.6	0	292	-				4056489211112
 Nature's Nectar Homestyle Strawberry Lemonade	46	0	11.2	0	10.8		0		-				4099100178500
 Organic Roasted Red Pepper Hommus	250	3.6	14.3	14.3	3.6	3.6	1.8	411	-				0712462001197
-Ortega Homemade Tostada Shells	483	6.9	58.6	24.1	0	6.9	10.3	517	-		29		0041501623497
-P. F. Chang's Home Menu Chicken Teriyaki	103	5.8	16	1.3	5.4	1	0.2	279	-		312		0031000100926
+Ortega Homemade Tostada Shells	483	6.9	58.6	24.1	0	6.9	10.3	517	-		29		0041501623497	shell:14.5
+P. F. Chang's Home Menu Chicken Teriyaki	103	5.8	16	1.3	5.4	1	0.2	279	-		312		0031000100926	bowl:312
 Slaton Bakery Homemade Vanilla Waffers	500	7.1	71.4	17.9	25	3.6	8.9	339	-		28		0851944004148
 Suntrail Farms Ripen at Home Plums	42	0.6	8.8	0.1	8.8	1.6	0.1	39	-		100		03265796
 Swad Panner lower fat homestyle cheese	321	25	3.6	17.9	0		12.5		-				0051179900806
-Take Home Chicken Drunken Noodles	210	12	32	3.5	2.9	1.2	0.3	547	-		170		0810114061282
+Take Home Chicken Drunken Noodles	210	12	32	3.5	2.9	1.2	0.3	547	-		170		0810114061282	cup:170
 Take Home Tonight Korean BBQ Styled Beef	135	5.5	17.8	4.7	4	1.1	1.8	356	-		275		0810114060476
-Tyson Homestyle Chicken Breasts	241	12.5	16.1	14.3	0.9	0.9	3.1	661	-		112		0023700060310
+Tyson Homestyle Chicken Breasts	241	12.5	16.1	14.3	0.9	0.9	3.1	661	-		112		0023700060310	plece:112
 White Hominy 108Oz	46	0.8	10.8	0	0	0	0	423	-				0041220831562
 Whole homogenized milk	68	3.6	5.3	3.6	5.1		2.4	53	-				0026400417637
 Banquet Homestyle bakes creamy cheesy chicken alfredo	163	6.4	18.3	7.4	4	1.5	2.5	382	4	171 270 330 472e 481 621 627 631	202		0050100408596
-H-E-B My Hometown Twisters	448	3.4	65.5	20.7	44.8	0	10.3	431	-		29		0041220593248
+H-E-B My Hometown Twisters	448	3.4	65.5	20.7	44.8	0	10.3	431	-		29		0041220593248	cookie:14.5
 Home Town Candies Gummy lightsabers	100	2	24	0	15	0	0		-				0024354580056
-Homegrown	54	0.7	13.6	0.7	8.6	2.9	0	0	-		140		0828904658994
-Kraft Mac And Cheese Homestyle	185	7.9	18.2	8.8	1.2	0.9	4.7	335	-		340		0021000081585
-PF Chang's Chicken Pad Thai (Home Menu)	109	6.4	16	1.9	5.5	1	0.3	298	-		312		0031000105099
+Homegrown	54	0.7	13.6	0.7	8.6	2.9	0	0	-		140		0828904658994	cup:140
+Kraft Mac And Cheese Homestyle	185	7.9	18.2	8.8	1.2	0.9	4.7	335	-		340		0021000081585	package:340
+PF Chang's Chicken Pad Thai (Home Menu)	109	6.4	16	1.9	5.5	1	0.3	298	-		312		0031000105099	bowl:312
 Paw patrol homestyle waffles	257	5.7	38.6	8.6	2.9	1.4	1.4	429	4	322 341 500 541	70		0038000196027
 Promina Ala Homemade ayam brokoli labu kuning	400	12	76	6	4	4			-		25		0089686530278
 Rice krispies home style chocolate	140	1	24	4	12		1.5		-		33		0064100146952
 Annie's Homegrown Gluten Free Quinoa Rice Pasta & White Cheddar	365	10.6	67.1	7.1	5.9	4.7	3.5	600	4		85		0013562002573
 Annie's Homegrown Gluten Free Rice Pasta & Cheddar Micro Cup 2 Pack	386	8.8	70.2	7	3.5	1.8	5.3	684	4	322	57		0013562000579
-CO-OP Irresistible Stone Baked Bake At Home White Baguettes	249	8	50.4	1.1	2.7	2.6	0.2	330	-		125		5000129391725
+CO-OP Irresistible Stone Baked Bake At Home White Baguettes	249	8	50.4	1.1	2.7	2.6	0.2	330	-		125		5000129391725	baguette:125
 Cornell Dairy Homogenized Milk Vitamin D	62	3.3	5	3.3	5	0	1.9	50	-		240	1	0819206002226
-Dot's Homestyle Pretzels Parmasean Garlic Pretzel Twists	464	7.1	67.9	17.9	0	0	1.8	1180	-		28		0850031719866
-Golden Home Deli Sourdough	233	9.3	48.8	0	0		0	512	-		43		0023402081163
-Great Value Homestyle Beef Flavored Gravy	48	0	6.5	2.4	0	0	1.6	484	-		62		0194346055227
+Dot's Homestyle Pretzels Parmasean Garlic Pretzel Twists	464	7.1	67.9	17.9	0	0	1.8	1180	-		28		0850031719866	piece:1.8
+Golden Home Deli Sourdough	233	9.3	48.8	0	0		0	512	-		43		0023402081163	slice:43
+Great Value Homestyle Beef Flavored Gravy	48	0	6.5	2.4	0	0	1.6	484	-		62		0194346055227	cup:248
 Home Style Select Yellow Round Tortilla Chips	500	3.6	67.9	21.4	0	7.1	5.4	607	-		28		0195464335161
 Homestyle Waffles by Publix	271	5.7	40	10	4.3	1.4	1.4	600	-		70		0041415213548
-Homestyle waffles	186	4.3	31.4	4.3	2.9	0	0.7	443	4	322 341 450 500	70		0041303011812
+Homestyle waffles	186	4.3	31.4	4.3	2.9	0	0.7	443	4	322 341 450 500	70		0041303011812	waffle:35
 Idohoan Buttery HomeStyle Mashed Potato’s	170	3	30	3.5	0.6	0.6	0.9	203	-		100		0029700351410
 Itchiran Home Ramen	349	11.6	48.1	10.9	3.9	1.6	3.1	1961	-		129		0190902000021
 Jade Mountain Thai Hom Mali Jasmine Rice	346	7.7	76.9	0	0	1.9	0	0	-		52		0074865966740
-Kraft Homestyle Ranch	433	0	6.7	43.3	3.3	0	6.7	867	-		30		0021000084869
-Mrs. campbell's, chow chow, home-style southern relish, hot	94	0	18.8	0	12.5			125	4	160c 270 330 415	16		0073209000058
-Park Street Deli Baked Potato Homestyle Soup	101	2.2	7.7	6.8	1.3	0.7	4	335	-		454		4061461371715
-Rao’s Homemade Balsamic Marinara	88	1.6	6.4	6.4	4.8	0.8	0.8	360	-		125		0747479500432
+Kraft Homestyle Ranch	433	0	6.7	43.3	3.3	0	6.7	867	-		30		0021000084869	thsp:15
+Mrs. campbell's, chow chow, home-style southern relish, hot	94	0	18.8	0	12.5			125	4	160c 270 330 415	16		0073209000058	tbsp:16
+Park Street Deli Baked Potato Homestyle Soup	101	2.2	7.7	6.8	1.3	0.7	4	335	-		454		4061461371715	container:454
+Rao’s Homemade Balsamic Marinara	88	1.6	6.4	6.4	4.8	0.8	0.8	360	-		125		0747479500432	cup:250
 Severino Homemade Pasta Kids Cuts Dinosaur Pasta	357	14.3	69.6	1.8	3.6	3.6	0.4		-		56		0029867022147
-Take Home Pork Dan Dan Noodles	135	6.5	17.1	4.7	2.4	0.6	1.5	412	-		170		0810114061299
-The Cheese Factory At Home Brown Bread Bakery Buns	256	9.8	50	3	11	2.4	0	354	-		82		0039677399506
+Take Home Pork Dan Dan Noodles	135	6.5	17.1	4.7	2.4	0.6	1.5	412	-		170		0810114061299	cup:170
+The Cheese Factory At Home Brown Bread Bakery Buns	256	9.8	50	3	11	2.4	0	354	-		82		0039677399506	bun:82
 The Fresh Salad Potato, Egg & Homestyle Bacon Salad	199	3.3	10.3	15.9	1.7	1.6	1.6	278	-		250		4061461397012
 Homestyle popcorn	120	2	18	5	0		2.5	210	-				0076150011562
 Asian home gourmet thai tom yum soup spice paste	35	0.3	4	2	3		0.4	1190	-				0015205409107
@@ -806,9 +806,9 @@ Pasteurised and Homogenised Semi Skimmed Milk	46	3.5	4.7	1.5	4.7		1.1	0	-				509
 Hot & Spicy Chicken Strips - New York Diner (Home bargains)	211	18.5	8.7	10.9	0.1	0.7	4.8		-		92		10241271
 Black Swan Hommus Dip	229	6	12	16	4		4	850	4	1412 202 211 330 415 466	10		9310228002979
 Hovis Home Bakes Rustic Seeded Rolls	315	10.5	53.3	5.8	2.5	4.4	1.1	312	3	300			5010003064157
-Tesco Bake At Home Ciabatta Rolls	283	7.5	54.4	3.3	3.4	3	0.6	416	3	300	60		5059697395246
+Tesco Bake At Home Ciabatta Rolls	283	7.5	54.4	3.3	3.4	3	0.6	416	3	300	60		5059697395246	roll:60
 Black Swan Reduced fat HOMMUS	189	6	12	12	3	5.3	1	380	4	202 211 260 270 415 466	10		9310228001408
-Sainsbury's 4 Bake At Home White Rolls	291	9.8	58.4	1.4	3	3.1	0.5	429	4	300 472e	75		00411417
+Sainsbury's 4 Bake At Home White Rolls	291	9.8	58.4	1.4	3	3.1	0.5	429	4	300 472e	75		00411417	roll:75
 The Homegrown Orange Juice	41	0.6	9.2	0.2	9.2	0.4		2			200	1	9421903084019
 Home Bargains Smoky Flavoured Crumbles	540	9.3	59.2	28.9	2.4	2.5	13.4		4	160c			5060139570145
 Homepride Pasta Bake Tomato & Bacon	95	1.1	6.9	6.8	5	0.7		356	4	160c 301 415 450	100		5000354908927
@@ -830,7 +830,7 @@ Guerro Homestyle Soft Taco	265	8.3	46.5	4.2	4.6	27.1	2.1	885	-		48		930500001031
 Tesco Bake At Home Ciabatta	273	7.7	52.4	3.1	3	2.3	0.6	386	-		100		5059697756931
 Asda Bake at home Stone baked Baguette	273	8.3	56	1.2	2.9	3.3	0.3	551	-		100		5063089499191
 East At Home Bhuna Sauce	87	1.2	6.8	6.4	5.2		0.4	433	-		175		5065011388184
-Collection Hom Mali Jasmine Rice	353	7.6	79	0.6	0.2	0.7	0.2	0			50		00613873
+Collection Hom Mali Jasmine Rice	353	7.6	79	0.6	0.2	0.7	0.2	0			50		00613873	pack:500
 The Homegrown Juice Lemon Honey Ginger	45	0.2	10	0	9.9	2	0		3			1	9421903084354
 Bake at home Dinner rolls	240	7	50	0.7	3.2	8.3	0.2	472	3	300	100		3495566236968
 Homegrown Berry Anti Tox	64	0.7	15	0.1	12.7	2	0	9	1		200		9421903084293
@@ -857,13 +857,13 @@ Coop Ripen at home plums	52	0.7	9.9	0.3	9.9	1.5	0	3	1				5000128919135
 Mellow Farm hommus DIP	164	6.2	11.5	9.3	0.5	5.4	1.1	184	4	202 211 330 415	20		9312726072225
 Graham's Fresh Pasteurised Homogenised Semi-Skimmed Milk	48	3.5	4.7	1.7	4.7		1.1	44	-				5025840000206
 Obela Hommus	250	8.5	15.3	16.6	0.3	7.1	1.5	637	3	202 330			9346321000208
-Spring Home 13000218 Glutinous rice ball	375	5	47.5	20	10	5	10	5	4	320 471	40		8888003320026
-Chris Tzatziki Homestyle	107	5.3	8.1	6	5.7	0.6	2.1	377	-		60		9312726001270
+Spring Home 13000218 Glutinous rice ball	375	5	47.5	20	10	5	10	5	4	320 471	40		8888003320026	piece:20
+Chris Tzatziki Homestyle	107	5.3	8.1	6	5.7	0.6	2.1	377	-		60		9312726001270	pack:60
 Homann Kartoffelsalat Westfälische Art	148	1.4	16.6	8.1	6.1		0.6	480	-				4030800038060
-Home bargains Chicken Nuggets	214	14	17	9.8	0.7	1.1	1.1	271	4	1400 450 451	22		10272893
+Home bargains Chicken Nuggets	214	14	17	9.8	0.7	1.1	1.1	271	4	1400 450 451	22		10272893	nugget:22
 Homepride Chicken cooking sauce	107	1.6	24.3	0.5	21	1.3	0.1	328	4	150a			5000354909108
-Homestead Farm Large Eggs	152	12.4	1	10.5	0	0	3.3	124	-		105		0811616009932
-Litehouse Homestyle Ranch Dressing And Dip	395	2.3	7	41.9	4.7	0	7	814	-		43		0077661158104
+Homestead Farm Large Eggs	152	12.4	1	10.5	0	0	3.3	124	-		105		0811616009932	large egg:52.5
+Litehouse Homestyle Ranch Dressing And Dip	395	2.3	7	41.9	4.7	0	7	814	-		43		0077661158104	package:43
 Maria's Homestyle Noodles Chickpea Reginette	390	22	58	7	11	11	1	64	-				0859442001447
 Willow Farm Hommus Dip	165	6	11.5	9.5	0.5		1	460	-		20		9312726002888
 Avalon Dairy 3.25% Homogenized Milk	67	3.3	5	3.3	5	0	2.1	33	1		240		0066184011003
@@ -872,27 +872,27 @@ Northumberland Homogenized Milk 3.25%	64	3.6	5.2	3.2	5.2	0	2	38	1		250	1	0060477
 Lanchester Dairies LANCHESTER Fresh. milk pasteurised homogenised sem	46	3.4	4.7	1.7	4.7		1.1	39	-				5030150000099
 Oat pantry Our Inner Bag Is Home Compostable Perfect For Warm	375	12	69	3.9	17	8.2	0.7				40		5060857780048
 Wexford Home Preserves Raspberry Jam	223	0.8	58	0.4	53	4	0	4	-				5099350000070
-Asda Bake At Home Stone Oven Part Baked Bread Sticks	259	8	49.7	2.5	3.5	2.9	0.4	397	-		70		3495566789891
+Asda Bake At Home Stone Oven Part Baked Bread Sticks	259	8	49.7	2.5	3.5	2.9	0.4	397	-		70		3495566789891	stick:70
 Asda Extra Special Homey roast ham	115	21	3.3	1.7	3.2	1	0.6	1080	-				5057172725519
 Bar Harbor Bisque de homard	67	3.6	4.8	3.6	1.8		0.3	291	-				0070718001620
 Baxters Bisque de homard	68	2.4	5.2	4	2		2.4	104	-				0074691077610
 Central Dairies Milk Homogenized	64	3.6	4.8	3.2	4.4	0	2	44	-		250	1	0057498010318
 Ciemme Homemade style kale gnocchi	164	3.6	35.2	0.6	0		0	560	-				8033087773668
-Don Pancho Homestyle Yellow Corn Tortilla Chips	520	8	66	24	2	6	2	270	-		50		0079341006606
+Don Pancho Homestyle Yellow Corn Tortilla Chips	520	8	66	24	2	6	2	270	-		50		0079341006606	chip:2.2
 Eugene’s Original Homous	233	6.7	16.7	16.7	3.3	3.3	1.3		-		30		0627843303305
 Farquar’s Homogenized Milk	64	3.6	4.8	3.2	4.4	0	2	44	-		250	1	0771752101122
-Greek House Restaurant Homous	263	3.3	13.3	20	0	3.3	1.7	560	-		30		0848885000100
-Greek House Restaurant Homous Classic	267	6.7	16.7	20	0	3.3	1.7	500	-		30		0848885000193
+Greek House Restaurant Homous	263	3.3	13.3	20	0	3.3	1.7	560	-		30		0848885000100	tbsp:15
+Greek House Restaurant Homous Classic	267	6.7	16.7	20	0	3.3	1.7	500	-		30		0848885000193	tbsp:15
 Grimm's Pepperoni garlic & homey	150	8	4	11	3	0	4.5	430	4	250 316			0055898114469
-Holy Homous	267	6.7	16.7	20	0	3.3	1.7	250	-		30		0623993022202
-Homepride Peri Peri Cooking Sauce	38	1.3	5.7	0.7	3.6		0.1	279	4		485		5000354928994
+Holy Homous	267	6.7	16.7	20	0	3.3	1.7	250	-		30		0623993022202	tbsp:15
+Homepride Peri Peri Cooking Sauce	38	1.3	5.7	0.7	3.6		0.1	279	4		485		5000354928994	jar:485
 Irrésistibles Homestyle Meat Lasagna	120	7.7	14	4	2.3	1.7	2	237	-		300		0059749953412
 Kawartha Dairy 3.25% Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	44	-		250	1	0062229011021
 Maleny Dairies Homogenised & Pasturised Full Cream Milk	65	3.3	4	4	3.8		2.8		-		250	1	9332930000050
 McCain Frozen Home Chips	151	1.9	21	6	0.6	2	0.7	116	-				5010228006048
-Nam Hom Coconut Water	130	0	32	0	31	0	0	65	-		473	1	8859129902533
-Paradise bakery Homestyle white bread	243	7.3	47.8	1.9	1.3	1.9	0.4	401	-		78		0623479301692
-Spring Home Roll Pastry	300	8	60	0	0	0	0	400	-		5		3599003125508
+Nam Hom Coconut Water	130	0	32	0	31	0	0	65	-		473	1	8859129902533	package:473
+Paradise bakery Homestyle white bread	243	7.3	47.8	1.9	1.3	1.9	0.4	401	-		78		0623479301692	slice:39
+Spring Home Roll Pastry	300	8	60	0	0	0	0	400	-		5		3599003125508	feuille:5
 Western Family Homestyle Meat Sauce & 3 Cheese Lasagna	143	7	16	5.3	3	1.3	2.3	343	-		300		0062639366896
 Western Family Homestyle italian sausage lasagna	170	6.7	18	7.7	3	1.7	2.7	357	-				0062639329730
 Xin Rui Cuttlefish Ball Homestyle	120	11	18	0.5	2	1	0	610	-		100		0896548000172
@@ -901,100 +901,100 @@ Heinz Homestyle Chicken Noodle	60	3.2	8	1.4	0.8	0.4	0.2	388	4		250	1	00570000137
 Home Bargains Red pesto	226	4.5	4.9	20.3	3.7		3		-				10159231
 Home Made Quality Carrot Salad	90	2	10	5	8		0.8		-		1		0830389000014
 Wally Parr Homestyle Mac And Cheese	115	5.5	18	2.2	4.5	0	0.1	335	-		200		0771633204287
-Meadow Fresh 3.25% Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	44	-		250	1	0180208000184
+Meadow Fresh 3.25% Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	44	-		250	1	0180208000184	cup:250
 Beatrice Milk 3.25% Homogenized	64	3.6	4.8	3.2	4.8	0	2	36	-		250	1	0068200551050
 Dutchmen Dairy Home Milk	64	3.2	4.8	3.2	4.8	0	2	50	-		250	1	0069741000205
 Farmers Homogenized Milk	64	3.6	5.2	3.2	5.2		2	38	-		250	1	0067997021005
-Homestead Farms Free Run Extra Large Eggs	147	12.1	0.9	10.3			3.4	121	-		116		0811616009925
-Mom’s Homestyle Hot Salsa	33	1.3	6.7	0	3.3	0	0	450	-		30		0627987194326
+Homestead Farms Free Run Extra Large Eggs	147	12.1	0.9	10.3			3.4	121	-		116		0811616009925	egg:58
+Mom’s Homestyle Hot Salsa	33	1.3	6.7	0	3.3	0	0	450	-		30		0627987194326	tbsp:15
 Presidents Choice Homestyle French Onion Dip	167	3.3	13.3	11.7	6.7	0	6.7	467	-		30		0060383093419
-Adl Homogenized 3.25% Milk	64	3.2	4.8	3.2	4.8	0	2	44	-		250	1	0065114005532
+Adl Homogenized 3.25% Milk	64	3.2	4.8	3.2	4.8	0	2	44	-		250	1	0065114005532	cup:250
 Annie's Homegrown Bunny fruit flavoured snacks	304	0	82.6	0	47.8		0	239	-		23		0013562111510
 Bisque de homard	110	6.8	5.1	6.8	0	0	3.8	297	-				0627843825234
-Black River Homestyle Burgers	167	16.7	3.3	9.2	0	0	3.8	467	-		120		0627907113413
+Black River Homestyle Burgers	167	16.7	3.3	9.2	0	0	3.8	467	-		120		0627907113413	burger:120
 Blueberry Homestyle Waffles	297	2.7	52.7	9.5	9.5	5.4	0.7	554	-				0620133001974
-Brothers Home Smoked Bacon	473	16.4	1.8	43.6	0	0	16.4	309	-		55		0775265111111
-Campbell’s Homestyle Vegetable	56	1.6	10.4	0.8	4	1.6	0	384	-		125	1	0063211055177
+Brothers Home Smoked Bacon	473	16.4	1.8	43.6	0	0	16.4	309	-		55		0775265111111	piece:13.8
+Campbell’s Homestyle Vegetable	56	1.6	10.4	0.8	4	1.6	0	384	-		125	1	0063211055177	cup condensed:250
 Clover leaf Produit de la mer a saveur de homard	100	7	18	0.3	3		0.1	510	-				0061362809007
 Co-op Homestyle Beef Meatballs	210	17	3	14	1			470	-		100		0207025711229
 Cranberry Sauce - Homestyle	150	0.3	38.3	0	35	3.3	0		-				0875121001119
 Crispy & Fluffy Homestyle Chips	116	1.9	18	3.6	0.5		0.4	84	4	1400			5000227512169
 Danone Serek homogenizowany	102	5.3	13.2	2.9	12.1		2		-				5900643048542
 Essential Waitrose Bake at Home Petit Pain	278	8.3	56.1	1.4	3.8	4.1	0.1	528	-		54		5000169579978
-Farm Boy Homestyle Peach Pie	210	2	31	8	19	1	4	100	-		100		0808912016405
-Fish Home Brand Spicy Braised Beltfish	262	16	4.7	20	2	1.8	9.5	1040	-		55		6943487700879
-Food Fare - Wendys Homestyle Chicken Burger	160	17	13	5	0	0	1	670	-		100		0201245822994
+Farm Boy Homestyle Peach Pie	210	2	31	8	19	1	4	100	-		100		0808912016405	pie:1204.8
+Fish Home Brand Spicy Braised Beltfish	262	16	4.7	20	2	1.8	9.5	1040	-		55		6943487700879	cup:165.2
+Food Fare - Wendys Homestyle Chicken Burger	160	17	13	5	0	0	1	670	-		100		0201245822994	piece:100
 Fried banane homestyle	550	2.5	65	30	30	5	2.5		-				0099101100030
-Gold Label Homestyle Italian Meatballs	233	18.3	3.3	16.7	0	1.7	7.5	400	-		60		0180509530083
-Gold Label Homestyle dips – Classic - Buffalo chicken	167	16.7	6.7	6.7	0	0	3.3	567	-		30		0180509530670
+Gold Label Homestyle Italian Meatballs	233	18.3	3.3	16.7	0	1.7	7.5	400	-		60		0180509530083	meatball:15
+Gold Label Homestyle dips – Classic - Buffalo chicken	167	16.7	6.7	6.7	0	0	3.3	567	-		30		0180509530670	tbsp:15
 Grace Hominy Corn	370	8	78	9	1	7	0.2		-				0055270846490
 Great Value Homestyle	300	5.7	41.4	12.9	4.3	1.4	1.4	600	-				0628915641950
-Grimm's Home Style Roast Beef	148	18.5	0	7.4	0	0	5.6	1056	-		54		0055898156476
-Home Fries By Compliments	153	2.4	25.9	4.7	1.2	2.4	0.6	41	-		85		0055742577525
-Homestyle Two-bite Chocolate Chip Cookies	433	3.3	63.3	20	33.3	0	8.3	317	-		30		0770981097114
+Grimm's Home Style Roast Beef	148	18.5	0	7.4	0	0	5.6	1056	-		54		0055898156476	slice:13.5
+Home Fries By Compliments	153	2.4	25.9	4.7	1.2	2.4	0.6	41	-		85		0055742577525	cup:127.4
+Homestyle Two-bite Chocolate Chip Cookies	433	3.3	63.3	20	33.3	0	8.3	317	-		30		0770981097114	cookie:10
 Homestyle guacamole	100	1.3	10	6.7	0		1.3	350	-				0616112703670
 Homestyle ketchup	520	6	60	26	6	6	2	620	-				0673879000923
-Hometown Quality Sour Bud Bites	350	7.5	80	0	47.5		0	38	-		40		0628719267417
-Irresistibles Homestyle Meatballs	283	16.7	3.3	21.7	0	0	6.7	450	-		60		0059749941198
+Hometown Quality Sour Bud Bites	350	7.5	80	0	47.5		0	38	-		40		0628719267417	piece:4.4
+Irresistibles Homestyle Meatballs	283	16.7	3.3	21.7	0	0	6.7	450	-		60		0059749941198	meatball:15
 Irrésistibles Bouchées de homard	170	6	16	9	1	1	3	260	-				0059749961752
 Irrésistibles Homestyle three-meat pie	240	11	20	14	1	1	5	320	-				0059749942126
 Italian homestyle meatballs	204	16.8	8.8	11.5	3.5	0.9	4.4	381	-				0058329001505
 Jerry Rader Homestyle Turkey Lasagna	138	13.3	10.5	5	1.7	0.6	2.5	249	-		181		0627987100037
-Johnston's Homestyle Bistro Potato Salad	136	2.1	15	7.9	5.7	1.4	1.4	257	-		140		0059849011876
-Jonathan Garnier Home style Meatloaf	234	11.1	30.3	8.3	1.4	1.1	2.9	271	-		350		0625245312321
-Kastelen's Homemade Style Ukrainian Garlic Sausage	233	18.3	5	16.7	0	0		883	-		60		0059049000021
+Johnston's Homestyle Bistro Potato Salad	136	2.1	15	7.9	5.7	1.4	1.4	257	-		140		0059849011876	cup:280
+Jonathan Garnier Home style Meatloaf	234	11.1	30.3	8.3	1.4	1.1	2.9	271	-		350		0625245312321	tray:350
+Kastelen's Homemade Style Ukrainian Garlic Sausage	233	18.3	5	16.7	0	0		883	-		60		0059049000021	slice:20
 Kellogg's Carré aux rice krispies home style	424	3	72.7	12.1	36.4	0	4.5	394	-				0064100146907
 Knorr Homestyle stock bouillon	182	5.5	18.2	7.3	0	0	5.5	6000	-				0068400244868
 Lactose free 3.25% Homogenized Milk	64	3.2	4.8	3.2	4.8		2	50	-				0068700100864
 Live Nuts Hometown BBQ	556	15.6	26.7	46.7	11.1	6.7		511	-		45		0687121575503
-Lou's Barbeque Lou’s homestyle turkey roast	136	17.1	5	5	0	0	1.4	279	-		140		0773220109050
+Lou's Barbeque Lou’s homestyle turkey roast	136	17.1	5	5	0	0	1.4	279	-		140		0773220109050	package:420.4
 M&M Food Market Homestyle Shepherd’s Pie	113	5.7	10.7	5.3	2.3	1.3	2.3	237	-		300		0661815022498
 M&M Food Market Supreme Homestyle Meat Loaf	207	13.3	15.3	8	10	0	3	467	-				0661815016244
 McCain Savoury Homefries	141	2.4	23.5	4.7	1.2		0.4	400	-				0055773004601
-Metro Homestyle Whole Wheat Brrad	240	10	42	4	4	4		440	-		50		0244901602998
-Noodle House Home Style Noodles	365	11.4	75.3	1.5	2.5	1.5	0	514	-		100		6949682806156
-O&B At Home Biff's Ratatouille	93	1.6	9.3	5.5	4.4	2.7	0.8	760	-		183		0770974136936
+Metro Homestyle Whole Wheat Brrad	240	10	42	4	4	4		440	-		50		0244901602998	slice:25
+Noodle House Home Style Noodles	365	11.4	75.3	1.5	2.5	1.5	0	514	-		100		6949682806156	piece:100
+O&B At Home Biff's Ratatouille	93	1.6	9.3	5.5	4.4	2.7	0.8	760	-		183		0770974136936	emballage:549.5
 Paradis végétarien Vege-mix homard	97	1	21	1	3	3	0	228	-		100		0842373069419
 Pinces et bras de homard	100	21	0	0.5	0	0	0	380	-				0824243003617
 President's Choice Brochettes de homard a griller	116	13	0	7.2	0		5.1	507	-				0060383032685
-Presidents Choice Homestyle Butter Pie Crust	455	4.5	45.5	27.3	0	0	15.9	341	-		22		0060383063641
+Presidents Choice Homestyle Butter Pie Crust	455	4.5	45.5	27.3	0	0	15.9	341	-		22		0060383063641	of pie crust:176
 Primucci (Pizza Nova) Homestyle Tomato Sauce with Fresh Basil	88	1.6	8.8	4.8	5.8		0.3	256	-		125	1	0628451270003
 Reine Des Sauces Home Style Pasta Sauce	80	5.6	5.6	3.6	3.2	0.8	1.2	336	-		125	1	0771800151017
-SMART Ones Home Style Beef Pot Roast with Vegetables & Gravy	71	7.5	7.5	1.6	1.6	1.2	0.6	192	-		255		0057000036805
+SMART Ones Home Style Beef Pot Roast with Vegetables & Gravy	71	7.5	7.5	1.6	1.6	1.2	0.6	192	-		255		0057000036805	package:255
 Scotsburn Homogenized milk	64	3.2	4.8	3.2	4.8	0	2	50	-		250		0063124201401
 Swiss Chalet Home style garvy	33	1.7	5	0.8			0.3	517	-		60	1	0066701009940
 Western Family Homestyle Vegetable Lasagna	97	4.7	13.7	2.7	2.7	1.7	1.2	303	-		300		0062639366209
-Wild Fork Homestyle Macaroni & Cheese	170	8.3	20.3	6.7	1.3	0.7	3	280	-		300		0990002025265
+Wild Fork Homestyle Macaroni & Cheese	170	8.3	20.3	6.7	1.3	0.7	3	280	-		300		0990002025265	package:300
 Avalon Homogenized Milk 3.25%	64	3.2	4.8	3.2	4.8				-		250	1	0066939004212
 Eby Manor 4.8% Whole Milk Non-Homogenized	80	4	5.6	4.8					-		125	1	0873097000044
-European Quality Meats and Sausages Texas Homestyle Chicken Burgers	124	19.5	3.5	4	0	0	0.9	487	-		113		0829810932703
-Grass Root Dairies - Salmon Arm Non-Homogenized Milk (3.9% M.G.) - Grass fed Only	76	3.2	4.8	4.8	4.8		3.6		-		250		0776730000374
+European Quality Meats and Sausages Texas Homestyle Chicken Burgers	124	19.5	3.5	4	0	0	0.9	487	-		113		0829810932703	burger:113
+Grass Root Dairies - Salmon Arm Non-Homogenized Milk (3.9% M.G.) - Grass fed Only	76	3.2	4.8	4.8	4.8		3.6		-		250		0776730000374	cup:250
 Home Soy 12000043 Brown Sugar Soy Milk	47	2.3	5.8	1.5	4.5	0.5	0.2	10	-		250	1	9556007000860
 Longos Homestyle Cranberry Sauce	117	0	30	0	23.3	0	0	3	-		30		0772468038146
-Marie's Homestyle 100% Whole Wheat Bread	262	9.5	47.6	4.8	2.4	7.1	0	298	-		42		0410406010266
+Marie's Homestyle 100% Whole Wheat Bread	262	9.5	47.6	4.8	2.4	7.1	0	298	-		42		0410406010266	slice:42
 Adam's Halal Deli Homestyle Chicken Breast	106	21.2	1.8	0.9	1.8			564	-		57		0882391135284
-Bakery at home bargains 5 Sausage Rolls	358	9	20.9	25.4	3	3	10.4	1	-		67		10361474
-Basoli Homemade Vegetable Korma	168	1.6	6.4	15.2	2.4	1.6	4.8	336	-		125		0796520114623
+Bakery at home bargains 5 Sausage Rolls	358	9	20.9	25.4	3	3	10.4	1	-		67		10361474	one sausage roll:67
+Basoli Homemade Vegetable Korma	168	1.6	6.4	15.2	2.4	1.6	4.8	336	-		125		0796520114623	cup:250
 Beatrice Homo Milk	67	3.3	5.4	3.8	5.4		2.5	54	-		240		0068200100562
-Big Bruce Homestyle Shepherd’s Pie	123	6.2	9.7	7.5	2.2	1.3	4	313	-		227		0771633201460
-California Sandwiches Famous Homemade Tomato Sauce	56	1.6	4.8	3.6	3.2	0	0.4	160	-		125	1	0627843717386
+Big Bruce Homestyle Shepherd’s Pie	123	6.2	9.7	7.5	2.2	1.3	4	313	-		227		0771633201460	tray:908
+California Sandwiches Famous Homemade Tomato Sauce	56	1.6	4.8	3.6	3.2	0	0.4	160	-		125	1	0627843717386	cup:62.5
 Classic Homestyle Market Selections Butter Chicken	91	9.7	6.3	3.1	1.4	1.1	1.7	483	-		350		0628097940216
-Co-Op HOMESTYLE CHICKN TENDERS 12PC W/ SAUCE HOT-570 g	190	16	8	10					-		100		0287022518991
+Co-Op HOMESTYLE CHICKN TENDERS 12PC W/ SAUCE HOT-570 g	190	16	8	10					-		100		0287022518991	chicken tender:50
 Co-op Homemades Sausage Ring	210	17	3	14	0	0	5	690	-		100		0209549807495
-Compliments Crispy Homestyle Chicken	210	16	11	11	0	0	2	440	-		100		0005574258147
+Compliments Crispy Homestyle Chicken	210	16	11	11	0	0	2	440	-		100		0005574258147	edible portion:100
 Country Style Homestyle Peaches	39	1.1	9.7	0	8.6	1.7		0	-		175		0602024719878
-Denninger Home Fries	153	2.4	27.1	4.1	0	2.4	0.6	576	-		85		0202833006765
-Drake Meats Traditional Homestead Smokies	307	12	2.7	26.7				1293	-		75		0771327105296
+Denninger Home Fries	153	2.4	27.1	4.1	0	2.4	0.6	576	-		85		0202833006765	piece:5.7
+Drake Meats Traditional Homestead Smokies	307	12	2.7	26.7				1293	-		75		0771327105296	wiener:75
 Eby Manor 4.8% Non-homogenized Milk	80	3.6	5.6	4.8	5.2	0	3.6	42	-		250	1	0873097000105
-Farmhouse Bakery Homestyle White Bread	250	7.4	44.1	3.7	2.9	1.5	0.7	309	-		68		0122222224627
-Fleetwood Acres Homestyle Bakery Banana Cookies	483	6.7	55	26.7	26.7	5	2.5	150	-		60		0060684000017
+Farmhouse Bakery Homestyle White Bread	250	7.4	44.1	3.7	2.9	1.5	0.7	309	-		68		0122222224627	tranche:34
+Fleetwood Acres Homestyle Bakery Banana Cookies	483	6.7	55	26.7	26.7	5	2.5	150	-		60		0060684000017	cookie:60
 Fujiya Home Pie Almond	543	7.1	61.4	30		0	0	486	-		7		4902555277561
-Giant Value Homestyle Whole Wheat Bread	255	9.1	50.9	3.6	1.8	5.5	0.4	545	-		55		0774223564808
+Giant Value Homestyle Whole Wheat Bread	255	9.1	50.9	3.6	1.8	5.5	0.4	545	-		55		0774223564808	tranche:27.5
 GoGo Squeez Homestyle apple cinnamon Fruit Sauce	52	0.2	11.3	0	10.3	1	0	2	-		97		0848860050052
-Gold Label Home Style Meals Chicken Fajita Filling Mix	91	10.9	5.5	2.7	1.8	0	0.5	209	-		55		0180509530694
+Gold Label Home Style Meals Chicken Fajita Filling Mix	91	10.9	5.5	2.7	1.8	0	0.5	209	-		55		0180509530694	cup:110
 Gold Label Homestyle jumbo meatballs	186	9.3	7.9	12.9	0.7	1.4	4.3	457	-		140		0180509481873
 Gold label- homestyle meals Pulled pork	171	13.6	17.9	5	15.7	0.7	1.4	229	-		140		0180509481989
-Home Coming Cookie Traditional Chocolate Chip	464	3.6	60.7	21.4	32.1	0	5.4	232	-		28		0673334600064
-Home Cooks Grilled Chicken Teriyaki	108	8.4	10.7	3.6	5.2		0.6	331	-		440		5065021209400
-Home Town Pork And shepherd’s Purse wonton	236	10.7	14.6	14.6	1.7	2.8	2.2	410	-		178		0873468000840
+Home Coming Cookie Traditional Chocolate Chip	464	3.6	60.7	21.4	32.1	0	5.4	232	-		28		0673334600064	cookie:28
+Home Cooks Grilled Chicken Teriyaki	108	8.4	10.7	3.6	5.2		0.6	331	-		440		5065021209400	container:440
+Home Town Pork And shepherd’s Purse wonton	236	10.7	14.6	14.6	1.7	2.8	2.2	410	-		178		0873468000840	piece:17.8
 Homemade Cantor Black Bread	217	8.3	46.7	0.8	1.7	1.7	0	450	-		60		0774567100052

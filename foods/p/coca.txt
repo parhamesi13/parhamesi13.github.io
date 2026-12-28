@@ -1,16 +1,16 @@
 Coca-Cola Original Taste	42	0	10.6	0	10.6	0	0	0	4	150d 290 338	250	1	5449000054227
 Coca-Cola	45	0	11.2	0	11.2	0	0	0	4	150d 338	100	1	5449000000439
 Coca cola Hawai Tropical	41	0	10	0	9.5	4	0	10			250	1	5449000036872
-Coca-Cola Zero 500ml	0	0	0	0	0	0	0	20	4	150d 331 338 950 951 952	500	1	5449000131836
-Coca Cola Coca-Cola Zero Sugar	0	0	0	0	0		0	10	4	150d 331 338 950 951 960c	330	1	5449000131805
-Coca-Cola Diet Coke	0	0	0	0				11	4	150a 212 330 338 951	355		04965802
+Coca-Cola Zero 500ml	0	0	0	0	0	0	0	20	4	150d 331 338 950 951 952	500	1	5449000131836	flasche:500
+Coca Cola Coca-Cola Zero Sugar	0	0	0	0	0		0	10	4	150d 331 338 950 951 960c	330	1	5449000131805	can:330
+Coca-Cola Diet Coke	0	0	0	0				11	4	150a 212 330 338 951	355		04965802	can:355
 Coca-Cola Coke Zero	0	0	0	0	0			8	4	150a 212 338 950 951	355	1	06731906
 Coca-Cola goût original	42	0	10.6	0	10.6	0	0	0	4	150d 338	250	1	5449000267412
 Coca-Cola Original	42	0	10.6	0	10.6		0	0	4	150d 338	330	1	5449000214911
 Coke Coca-Cola Original Taste	41	0	11.3	0	11.3		0	14	4	150a 338	222		0049000061017
 Coca-Cola Zero Caffeine Free	0	0	0	0	0		0	4	4	150d 290 331 338 950 951 952	330	1	5449000233295
 Coca Cola Coca-Cola Zero	0	0	0	0	0		0	8	4	150d 290 331 338 950 951 952 960c	330	1	5000112519945
-Coca-Cola fanta Orange 0,33	19	0	4.5	0	4.5			8	4	160 202 412	330		5449000011527
+Coca-Cola fanta Orange 0,33	19	0	4.5	0	4.5			8	4	160 202 412	330		5449000011527	can:330
 Coca-Cola Dasani Water	0	0	0	0	0		0	0	1			1	06717401
 Coca-Cola Original Taste Soda	40	0	11	0	11	0	0	0	4	150a 338	500	1	0049000024685
 Coca-Cola Fanta Orange	44	0	10.7	0	10.7		0	0	4	202 296 300 330 331 414 444 950 951 959	250	1	5449000004840
@@ -43,7 +43,7 @@ Coca-Cola Dasani purified water	0	0	0	0	0		0	0	1				0049000048056
 Coca-Cola Coca zéro sans caféine	0	0	0	0	0	0	0	4	4	150d 331 338 950 951	250	1	5449000201935
 Coca-cola Nestea Thé Glacé Citron Naturel	32	0	8.6	0	8.6			10	4		500	1	0083900006266
 Coca-Cola Cherry Coke	11	0	3.1	0	3.1		0		4	338	355	1	06772408
-Coca-Cola Coke Spiced Zero Sugar	0	0	0	0	0			14	4	150a 211 331 338 950 951 955	355	1	0067000012716
+Coca-Cola Coke Spiced Zero Sugar	0	0	0	0	0			14	4	150a 211 331 338 950 951 955	355	1	0067000012716	can:355
 Coca-Cola Stevia	0	0	1	0	1		0		-				06788409
 Cherry Coca-Cola Zero Sugar	0	0	0	0	0			11	4	150c 212 338 950 951	355	1	0049000047561
 Coca-Cola Zero Sugar Y3000	0	0	0	0	0	0	0	4	4	150a 211 331 338 950 951 955	330	1	5449000252920
@@ -52,7 +52,7 @@ Coca-Cola Classic	43	0	10.7	0	10.7			10	4	150d 338	375	1	9300675001410
 Coca-Cola Cola Mini	42	0	10.6	0	10.6		0	0	4	150d 290 338	200	1	5449000011114
 Coca Cola Razzleberry peace tea	23	0	5.9	0	5.9			34	4	202 211 330 338 385 452 950 955	473	1	0049000557695
 Coca-Cola Gold peak Sweet tea	33	0	8.9	0	8.9	0	0	1	3	338	360	1	0049000074154
-Oreo Coca-Cola	483	3.5	72.4	20.7	41.4	0	6.9	293	4	129 150c 290 322 338 500	29		0044000078324
+Oreo Coca-Cola	483	3.5	72.4	20.7	41.4	0	6.9	293	4	129 150c 290 322 338 500	29		0044000078324	cookie:14.5
 Coca-Cola Aquarius limón	18	0	4.3	0	4.3		0	20	4	296 300 330 331 340 414 445 950 955	250	1	5449000164957
 Coca-Cola Fuze Tea sans sucre	1	0	0	0	0	0	0	20	4	300 330 331 950 951 955	100	1	5449000335135
 Coca-Cola Caffeine Free Diet Coke	0	0	0	0	0	0	0	11	4	150a 211 330 950 951	375	1	06744104
@@ -65,7 +65,7 @@ Coca-Cola Cherry-flavoured Cola	40	0	11	0	11		0		4	150a 338			06753801
 Coca-Cola érable du Québec	39	0	10.4	0	10.4		0		-				06791306
 CocaCola Diet Coke	0	0	0	0	0			11	-		222	1	06744405
 Coca-Cola Five alive	190	1.6	46	0	42.9		0		-				05969237
-Coca Cola Aquarius Zero Azúcar	1	0	0	0	0	0	0	20	4	330 414 445 576 950 951 955	1500	1	5449000171771
+Coca Cola Aquarius Zero Azúcar	1	0	0	0	0	0	0	20	4	330 414 445 576 950 951 955	1500	1	5449000171771	bottle:1500
 Coca-Cola Zéro sucres	0	0	0	0	0		0	4	4	150d 331 338 950 951 960c		1	5000112558265
 Coca-Cola Napój gazowany o smaku cola	0	0	0	0	0		0	8	4	150d 290 331 338 950 951 952	200		5449000158895
 Coca-Cola Coca Cola Zero 1,5l	0	0	0	0	0	0	0	8	4	150d 290 331 338 950 951	250	1	5000112594218
@@ -75,41 +75,41 @@ Coca-Cola Coke Zero: Cherry Float	0	0	0	0	0	0	0	16	4	150a 211 331 338 950 951 95
 Coca-Cola Drink cans	39	0	11	0	11		0		-			1	0049000058468
 Cherry Float Coca-Cola Zero Sugar	0	0	0	0	0	0	0	16	-		591	1	0049000561715
 Coca-Cola Hawai Ananas	48	0	12	0	7		0	10	4	160a 202 211 330 331 414 445 950 955		1	5449000036919
-Coca-Cola Zero Sugar 330	0	0	0	0	0	0	0	8	4	150d 331 338 950 951	330		5000112678284
+Coca-Cola Zero Sugar 330	0	0	0	0	0	0	0	8	4	150d 331 338 950 951	330		5000112678284	can:330
 Coca-Cola Tea Lemon Lemongrass	19	0	4.4	0	4.4	0	0	12	4	330 331 960a	250	1	5449000235947
 Coca-Cola Original 0,5 Liter	42	0	10.6	0	10.6	0	0	0	4	150d 338	250	1	5000112548068
 Manilife Coca Dusted Peanuts	545	20	36	34	29	7.9	6	360	3		25		5060560281214
-Coca-Cola Orange Cream Zero Sugar	0	0	0	0				16	4	150c 211 331 338 950 951	591		0049000558739
+Coca-Cola Orange Cream Zero Sugar	0	0	0	0				16	4	150c 211 331 338 950 951	591		0049000558739	bottle:591
 Coca-Cola Zero Sugar Cans	0	0	0	0	0			11	4	150a 212 338 950 951	355	1	0049000058499
 Coca-Cola Bottle, 1.75 Liters	39	0	10.8	0	10.8	0	0	12	4	150a 338	360	1	0049000057942
-Coca-cola Coke - Classic	42	0	11	0	11			13	4	150c 338	237	1	04918202
+Coca-cola Coke - Classic	42	0	11	0	11			13	4	150c 338	237	1	04918202	bottle:237
 Coca-Cola Caffeine free	0	0	0	0	0		0		-				0049000060904
 Coca-Cola Sprite zero	0	0	0	0				11	-		222		0049000093506
 Crunchy Cocao Spread	571	3.6	53.6	35.7	35.7	7.1	10.7		-				5202474090111
 Coca-Cola Coca Cola Move	40	0	11	0	11	0	0	7	4	150a 338	500	1	0067000011788
 Coca-Cola Framboise	40	0	11	0	11		0	0	4	150 338	500	1	06788603
 Coca-Cola Coca cola no sugar 1.25	0	0	0	0	0	0	0	4	4	150d 331 338 950 951	250	1	9300675079488
-Coca-Cola Grapefruit Soda	0	0	0	0	0	0	0	20	4	102 202 211 330 331 950 951	222	1	0067000112430
-Coca-Cola Y3000 Naturally Flavoured Cola	40	0	11	0	11	0	0	7	4	150a 338	500	1	0067000012082
+Coca-Cola Grapefruit Soda	0	0	0	0	0	0	0	20	4	102 202 211 330 331 950 951	222	1	0067000112430	can:222
+Coca-Cola Y3000 Naturally Flavoured Cola	40	0	11	0	11	0	0	7	4	150a 338	500	1	0067000012082	bottle:500
 Coca-Cola Zero Sugar Cola Mini Bottles	0	0	0	0	0	0	0	8	4	150a 212 338 950 951	300	1	06792402
 Coca-Cola Pineapple Orange Passion Ginger Juice	20	0.3	4.7	0	4.1	0.3	0	10	4	300 330 950 955 960a	330	1	5290003010037
 Coca-Cola AHA Sparkling Water Beverage - Peach + Honey	0	0	0	0	0	0	0	1	4		355	1	06794206
 Boisson Gazeuse Coca-cola Classique (format Pratico)	39	0	11	0	11		0		4	150c 338		1	0067000104831
-Coke Coca cola spiced	45	0	11.8	0	11.8			7	-		355	1	0067000012754
+Coke Coca cola spiced	45	0	11.8	0	11.8			7	-		355	1	0067000012754	can:355
 Coca-Cola Aha!	0	0	0	0	0	0	0		-				06793702
 Coca-Cola Coca cola a la fraise	255	0	67.3	0	67.3		0	64	-				06753403
 Coca-Cola Cerise coca cola energy	42	0	10.3	0	10.3		0		-				0067000010699
 Coca-Cola Coca Cola zero sugar vanilla	0	0	0	0	0		0		-				06710709
 Gaufrettes coca milk	531	9.4	59.4	28.1	25	3.1	25	219	-				0076580180722
-Coca Cola Coke Raspberry Spiced	45	0	11.7	0	11.7			7	-		222	1	0067000012822
-Coca Cola Spiced	44	0	11.8	0	11.8			7	-		500	1	0067000012785
+Coca Cola Coke Raspberry Spiced	45	0	11.7	0	11.7			7	-		222	1	0067000012822	can:222
+Coca Cola Spiced	44	0	11.8	0	11.8			7	-		500	1	0067000012785	bottle:500
 Oreo X Coca-Cola	483	3.4	72.4	20.7	41.4	0	6.9	293	-		29		0066721029164
 Artek NAPOLITANE crema de cocao	506	0	66.5	24.5	38.5	0	15.5	200	-				4840095014171
 Fruit nut and coca bar	457	5.7	54.3	22.9	45.7	5.7	8.6	0	-				96196687
 Appletiser (Coca-Cola) 100% Sparkling Apple Juice	47	0	11	0	10.5	0	0	24	4	290		1	6001048000902
 Coca Cola Fanta exotic	53	0	13.1	0	13.1	0	0	0	3			1	90490705
 Coca Cola Dr Pepper Zeroo	0	0	0	0	0		0	2	4	150d 211 338 950 951	250		5449000121134
-Cadbury Old Gold Dark Chocolate 70% Coca	554	9.6	36.4	38.8	28.8	12	22.8	12	4		25		9300617313694
+Cadbury Old Gold Dark Chocolate 70% Coca	554	9.6	36.4	38.8	28.8	12	22.8	12	4		25		9300617313694	square:6.2
 Coca-Cola Vanilla Flavored Cola	42	0	11.8	0	11.8			10	4	150a 338	355	1	04936509
 The Coca-Cola Diet coke Kate Moss	0	0	0.2	0	0	0	0	0	4	150d 330 338 950 951		1	5449000673039
 Coca-Cola Eredeti Íz	45	0	11.2	0	11.2	0	0	0	4	150d 290 338	100	1	5993330000022
@@ -119,7 +119,7 @@ Coke Coca-Cola Zero Raspberry Spiced	0	0	0	0				55	4	150c 211 331 338 950 951 95
 Coca-Cola Low Kilojoule Soft Drink	0	0	0.2	0	0	0	0	11	4	150 211 330 338 950 951	440	1	5449000664693
 Coca-Cola Purified water	0	0	0	0	0	0	0	0	1				04974208
 Coca-Cola Sprite Tropical Mix	41	0	10.7	0	10.7			19	4	330	591	1	0049000068696
-Coca-Cola Zero Sugar Mr Pibb	0	0	0	0	0			7	4	150c 211 212 330 338 950 951	533	1	0049000561111
+Coca-Cola Zero Sugar Mr Pibb	0	0	0	0	0			7	4	150c 211 212 330 338 950 951	533	1	0049000561111	can:533
 Coca-Cola 3 Liters	39	0	10.8	0	10.8		0		-				0049000012590
 Coca-Cola Refresco	41	0	11.4	0	11.4	0	0	0	4	150c 338			0049000047790
 Coca-Cola Mexican pop bottles	42	0	11	0	11			24	-		355	1	0049000044225
@@ -127,21 +127,21 @@ Coca-Cola Mexican sprite	39	0	10.4	0	10.1	0	0		4	211 330			0049000047820
 Coca Cola lemon taste	43	0	10.6	0				0	-		330	1	5449000346421
 Coca-Cola Zero Sugar Hương Vani	0	0	0	0					-		320	1	8935049501763
 Cocadas	391	4.3	65.2	13	47.8	8.7	13	152	-				7704872004359
-Coca Cola Thumbs Up (Indian coke)	126	0	31.8	0	31.2	0	0	0	-		300	1	3948764041259
+Coca Cola Thumbs Up (Indian coke)	126	0	31.8	0	31.2	0	0	0	-		300	1	3948764041259	can:300
 Coca-Cola Intergalactic	1	0	0	0	0	0	0	12	4	150d 331 338 950 951		1	5449000309822
 Coca-Cola Coca cola senza caffeina	44	0	11.1	0	11.1	1.5	0	0	4	150d 290 338			5449000000989
 Coca-cola diet (UK)	1	0	0	0	0	0	0	0	4	150d 330 338 950 951			5449000053909
 Cocacola Coca-cola Zero Lemon	1	0	0	0				5	-		250	1	5449000266880
-Coca-cola zero oreo flavour	0	0	0	0	0		0	5	4	150d 290 950 951 955	250	1	5000112671940
+Coca-cola zero oreo flavour	0	0	0	0	0		0	5	4	150d 290 950 951 955	250	1	5000112671940	can:250
 Coca-Cola Coc Cola Zero 8pk	0	0	0	0	0		0	8	4	150d 331 338 950 951	330	1	5449000031341
-Coca-Cola Coca Cola Cherry Zero Bottle 500ml	0	0	0	0				8	4	150d 290 331 338 950 951	500	1	5449000214744
-Coca-Cola Pipeline Punch 617 Punch Monster Ch En	36	0	9	0	8.6			16	4	129 202 211 331 955	500		5056784900338
-Coca Cola Cherry Float	42	0	10.3	0	10.3		0	0	-		330	1	5449000344724
-Coca-Cola Dr Pepper	18	0	4.3	0	4.3	0	0	20	4	150d 202 338 950 951	330	1	5000112673876
+Coca-Cola Coca Cola Cherry Zero Bottle 500ml	0	0	0	0				8	4	150d 290 331 338 950 951	500	1	5449000214744	bottle:500
+Coca-Cola Pipeline Punch 617 Punch Monster Ch En	36	0	9	0	8.6			16	4	129 202 211 331 955	500		5056784900338	can:500
+Coca Cola Cherry Float	42	0	10.3	0	10.3		0	0	-		330	1	5449000344724	can:330
+Coca-Cola Dr Pepper	18	0	4.3	0	4.3	0	0	20	4	150d 202 338 950 951	330	1	5000112673876	can:330
 Coca-Cola Coka cola	0	0	0	0	0		0	0	4	150d 330 338 950 951	250	1	5000112583915
 Coca-Cola Life	27	0	6.8	0	6.8	0		10	4	150c 212 338 960	591	1	0049000065220
 Coca Cola Dr Pepper Zero	0	0	0	0	0		0	4	4	150d 202 270 338 950 951 955	250	1	5449000121042
-Coca-Cola Coke Vanilla	44	0	11	0	10.8		0	10	4	150a 338	600	1	9300675020589
+Coca-Cola Coke Vanilla	44	0	11	0	10.8		0	10	4	150a 338	600	1	9300675020589	bottle:600
 CocaCola Zero Sugar Sweet Tea	0	0	0	0				20	4	338 950 951	355	1	0049000074178
 Coca Cola Diet Coke No Caffiene	0	0	0	0	0	0	0	0	4	150d 330 338 950 951	330	1	5449000154774
 Coca Cola Starlight - Limited Edition	42	0	11.3	0	11.3	0	0	9	4	150c 150d 338	213		0049000547436
@@ -150,8 +150,8 @@ Coca-Cola Sprite 1.75	9	0	2	0	2		0	4	4	331 951		1	5449000132505
 CocaCola Mello Yellow	49	0	13.2	0	13		0		4	102 211 330 385 410		1	0049000016796
 Coca-Cola Gold Peak California Raspberry Tea	26	0	6.4	0	6.4	0	0	2	4	330	547	1	0049000067927
 Coca-Cola Sprite Zero 2ltr	1	0	0	0	0		0	12	4	330 331 334 950 951		1	5449000104885
-Coca Cola Coca-cola Vanilla	44	0	11.8	0	11.8				4	338	567		0049000031171
-Coca-Cola Zero Azucar	0	0	0	0	0		0	35	4	150a 211 338 950 951	200	1	7801610350652
+Coca Cola Coca-cola Vanilla	44	0	11.8	0	11.8				4	338	567		0049000031171	bottle:567
+Coca-Cola Zero Azucar	0	0	0	0	0		0	35	4	150a 211 338 950 951	200	1	7801610350652	vaso:200
 Coca Cola Mr. Pibb Kickin' Cherry Soda	42	0	11.6	0	11.6	0	0	11	4	150a 202 212 270 338 339	567		0049000561098
 Coca Cold Coca Cola Zero Uk	0	0	0	0	0		0	4	4	1504 951	100	1	5000112669657
 Coca-Cola Coca cola zero suger zero caffeine	0	0	0	0	0		0		4	150d 331 338 950 951		1	5449000300942
@@ -170,16 +170,16 @@ Coca-Cola Coca cola mini cans cola	41	0	11.3	0	11.3		0	14	4	150c 338	222	1	00490
 Coca-Cola Cocacola caffeine free	39	0	11	0	11		0	13	4	150c 338			04925406
 Coca-Cola Diet Cherry Coke	0	0	0	0	0	0	0	8	4	150a 338	591	1	04902706
 Coca-Cola Unsweetened black iced tea drink	0	0	0	0	0		0	40	1	338	360	1	0049000074185
-Essential Everyday Milk Chocolate Hot Cocao Mix	393	3.6	85.7	3.6	78.6	0	1.8	536	4	340 428 471	28		0041303004661
-Coca-Cola Orange Cream	0	0	0	0				17	4	150c 338	567		0049000558753
-Coca-Cola Spiced Zero Sugar	0	0	0	0				95	4	150c 338 951 955	100		0049000555417
+Essential Everyday Milk Chocolate Hot Cocao Mix	393	3.6	85.7	3.6	78.6	0	1.8	536	4	340 428 471	28		0041303004661	envelope:28
+Coca-Cola Orange Cream	0	0	0	0				17	4	150c 338	567		0049000558753	bottle:567
+Coca-Cola Spiced Zero Sugar	0	0	0	0				95	4	150c 338 951 955	100		0049000555417	bottle:100
 Coca-Cola Aha blueberry pomegranate	0	0	0	0	0		0	0	4				0049000532258
 Coca-Cola Cocacola orange vanilla bottles case	0	0	0	0	0		0		4	405 415			0049000078947
 Coca-Cola Mello yello soda	48	0	13.2	0	13		0		4	102 211 330 385 410			0049000027617
 Bowl & Basket Hot cocao milk chocolate	385	2.6	87.2	5.1	71.8	2.6	3.8	436	-				0041190082957
 Coca Cola Big berry blast naturally flavored water drink	17	0	4.3	0	4.3	0	0	0	4	101 300 330 955			0883315090276
 Coca-Cola Coca cola zero calorie cola	0	0	0	0	0		0		-				0049000043006
-Coca-Cola Orange Cream Coke Zero Sugar	0	0	0	0				16	4	150c 211 331 338 950 951 955	355	1	0049000558746
+Coca-Cola Orange Cream Coke Zero Sugar	0	0	0	0				16	4	150c 211 331 338 950 951 955	355	1	0049000558746	can:355
 Coca-cola Oreo coke	0	0	0	0	0			20	4	150c 338 951 955	222	1	0049000556872
 Coke Coca Cola Starlight	0	0	0	0	0		0		-				0049000547443
 Bon Aqua Coca-Cola Company product (specific product name obscured)	42	0	10.6	0					-		100		8656021373184
@@ -196,8 +196,8 @@ Coca-Cola Dream World Zero Sugar	0	0	0	0	0		0		-				0049000549126
 Coca-Cola Energy cherry	41	0	11.5	0	11.5		0		-				0049000081510
 Coca-Cola Ultimate	41	0	10.8	0	10.8				-				0049000552096
 Coca-Cola with Coffee Zero sugar	0	0	0	0	0		0	4000	-				0049000542417
-Coca-Cola Cocacola caffeine free soda	0	0	0	0				11	-		375		0049000058475
-Coca Cola 8oz Coke, Glass	42	0	11	0	11			13	-		237	1	0049000105261
+Coca-Cola Cocacola caffeine free soda	0	0	0	0				11	-		375		0049000058475	can:375
+Coca Cola 8oz Coke, Glass	42	0	11	0	11			13	-		237	1	0049000105261	bottle:237
 Coca Cola Tic Tac	0	0	0	0	0		0	0	-				0009800004102
 Coca de brioche y crema pastelera	313	7.3	50.7	8.3	22.7	0	3.8		-				8480000158550
 Coca-cola glass bottle	40	0	10.3	0	10.3	0	0		-				7422110106749
@@ -222,7 +222,7 @@ Coca-Cola Diet Coke 4pck	1	0	0	0	0		0	0	-		330	1	5449000171481
 Coca-Cola Strawberry and watermelon	13	0	2.5	0	1.9		0	33	1				9369998156221
 Coca-Cola Dreamworld	40	0	11	0	11		0		-			1	0067000011443
 Coca-Cola Dreamworld Zero	0	0	0	0	0				-				0067000011467
-Coca-Cola Fanta Pear	19	0	4.7	0	4.7	0	0	0			330	1	5449000342263
+Coca-Cola Fanta Pear	19	0	4.7	0	4.7	0	0	0			330	1	5449000342263	can:330
 Coca-Cola Limited Edition Starlight Zero Sugar	0	0	0	0	0		0		-				0067000010958
 Coca-Cola Starlight	40	0	11	0	11		0		-				06701905
 Coca-Cola made with cane sugar	42	0	11	0	11		0		4	150c 338			0067000113734
@@ -230,16 +230,16 @@ Extra Rich Hot Coca Mix	393	7.1	85.7	3.6	71.4	7.1	1.8	214	-				0628915751888
 Coca-Cola Fanta cream soda	40	0	10	0	10		0	23	-				8935049501565
 Coca-Cola Original Taste PMP	43	0	10.6	0	10.6		0	0	-				5000112631531
 The Coca Cola Mezzo mix berry love	42	0	10.6	0	10.6		0	0	-		330	1	5000112677430
-Coca Cola Cherry Float 0 Sugar	0	0	0	0	0			14	-		355	1	0067000014543
+Coca Cola Cherry Float 0 Sugar	0	0	0	0	0			14	-		355	1	0067000014543	canette:355
 Coca-Cola Coca cola zero sucre zero cafeine	0	0	0	0	0		0		-				0067000011177
 Coca-Cola Cola à saveur de cerise	40	0	10.8	0	10.8	0	0		-				06700508
 Coca-Cola Fruitopia	143	0.2	39.7	0	36.5		0		-				0059600061614
 Coca-Cola Holiday Creamy Vanilla	45	0	11.8	0	11.8			7	-		355	1	0067000014253
-Coca-Cola Orange Cream Zero	0	0	0	0				14	-		355		0067000013669
+Coca-Cola Orange Cream Zero	0	0	0	0				14	-		355		0067000013669	can:355
 Super Coca Bottles	325	5	77.5	0	52.5	0	0		-				0055415894287
-Coca-Cola Zero - Oreo	0	0	0	0	0			18	-		222	1	0067000013362
+Coca-Cola Zero - Oreo	0	0	0	0	0			18	-		222	1	0067000013362	can:222
 Copelia Coconut candy cocadas	400	6.7	62	14.7	46	4.7	11.3	113	-		15		7703111002699
-Coca Cola Sprite Chill	40	0	10.8	0	10.8			17	-		500	1	0067000012914
+Coca Cola Sprite Chill	40	0	10.8	0	10.8			17	-		500	1	0067000012914	boutelle:500
 Coca cola creations	0	0	0	0	0				-				0067000011801
 Coca cola vanilla coffee	20	0	5.1	0	5.1	0	0		-				0067000011047
 Coca-Cola Zero Move	0	0	0	0	0		0		-				06701701

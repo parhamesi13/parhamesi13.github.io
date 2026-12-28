@@ -1,7 +1,7 @@
-Dairyland Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068700011009
-Dairylea Triangles	211	12.2	4.5	14.7	4.5	1.3	9.6	576	4	330 451 500	16		7622210317629
+Dairyland Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068700011009	cup:250
+Dairylea Triangles	211	12.2	4.5	14.7	4.5	1.3	9.6	576	4	330 451 500	16		7622210317629	triangle:15.6
 Dairyland Fromage Cottage Cheese	80	11.2	5.6	1.2	5.6		0.8	344	4	290 407 410 412 415 433	125		0068700048043
-Dairyland Cottage Cheese 2%	88	11.2	6.4	2	4.8	0	1.6	344	4	290 407 410 412 415 433 471	125		0068700463006
+Dairyland Cottage Cheese 2%	88	11.2	6.4	2	4.8	0	1.6	344	4	290 407 410 412 415 433 471	125		0068700463006	cup:250
 Dairylea strip cheese processed cheese-snack supermix	305	20	3.1	26	3.5	0	17	382	4	330 500	100		5000136251487
 Dairyland Beurre salé	700	0	0	80	0	0	50	450	4				0068700045059
 Dairyland Sour cream	167	3.3	6.7	15	6.7		8.3	83	-		30	1	0068700107726
@@ -18,12 +18,12 @@ Dairyland Whipping Cream 33%	300	2	0	33.3	0	0	20	33	4	407 460 466	15	1	006870010
 Dairyland 3.25% Lactose Free Milk	64	3.2	4.8	3.2	4.8	0	2	50	-		250	1	0068700103520
 Dairyland Organic Half And Half Cream	133	3.3	6.7	10	6.7	0	6.7	33	-		15	1	0068700103698
 Dairylea lunchers	290	16	26	13	2.4	1.4	6.1	480	4	200 223 262 301 322 326 330 331 500 503			7622201388959
-Mondelez Dairylea Lunchers Ham 'n' Cheese	290	16	26	13	2.4	1.4	6	472	4	200 223 250 262 301 322 326 330 331 500 503	65		7622202261602
+Mondelez Dairylea Lunchers Ham 'n' Cheese	290	16	26	13	2.4	1.4	6	472	4	200 223 250 262 301 322 326 330 331 500 503	65		7622202261602	tub:65
 Dairylea Cheese Slices	223	15	8.4	14	6.6	2.6	8.8	580	4	270 451 452	25		5000224009853
-Dairyland 3.25% Ultrafiltered Homogenized Milk	72	7.2	3.6	3.2	3.6	0	2	28	1		250	1	0068700104084
+Dairyland 3.25% Ultrafiltered Homogenized Milk	72	7.2	3.6	3.2	3.6	0	2	28	1		250	1	0068700104084	cup:250
 Dairyland 1% M.F. Chocolate Milk Beverage	60	3.2	10.4	1	10	0.4	0.6	68	4	340 407 412	250	1	0068700102981
 Dairyland 1% Partly Skimmed Lactose Free Milk	44	3.6	4.8	1	4.8	0	0.6	48	1		250	1	0068700282652
-Dairyland 3.25% Lactose Free Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068700102653
+Dairyland 3.25% Lactose Free Homogenized Milk	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068700102653	cup:250
 Dairyland EGGNOG original	96	2.4	17.6	1.6	16.8	0	0.8	76	4	102 110 340 407 412	120	1	0068700038952
 Dairyland Strawberry Milk Beverage	64	2.8	10.4	1	10.4	0	0.6	72	4	407	250	1	0068700305061
 Dairyland Skim Milk	36	3.6	5.2	0	5.2	0	0	50	1		250	1	0068700011078
@@ -32,21 +32,21 @@ Dairyland Ultrafiltered partly skimmed milk	62	7.5	3.8	2.1	3.8	0	1.5	29	1		240	1
 Dairyland 3.25% Homogenized Milk With Vitamin D	64	3.2	4.8	3.2	4.8	0	2	50	1		250	1	0068700112003
 Dairyland Whipping Cream	300	2	0	33.3	0	0	20		4	407 460 466			0068700103650
 Dairyland Whipped Cream	267	2.7	20	20	13.3		13.3		4	407 466 471 942			0066800107073
-Dairyland Chocolate partly skimmed milk	61	3.4	9.7	1.1	9.3	0	0.7	53	4	407	473	1	0068700100635
+Dairyland Chocolate partly skimmed milk	61	3.4	9.7	1.1	9.3	0	0.7	53	4	407	473	1	0068700100635	carton:473
 Dairyland 1% Chocolate milk	60	3.5	10	1	9.5	0.5	0.8	85	4	340 407 412	200	1	0068700108730
-Dairyland Chocolate 2% Milk	72	7.2	5.6	2	4.8	0.4	1.4	44	-		250	1	0068700109102
+Dairyland Chocolate 2% Milk	72	7.2	5.6	2	4.8	0.4	1.4	44	-		250	1	0068700109102	cup:250
 Dairyland Creamo Half & Half Cream 10% M.f	133	3.3	6.7	10	6.7	0	6.7	40					0068700100444
-Dairyland Cottage Cheese 4%M.F	96	10.4	5.6	4	4	0	2.8	344	4	290 407 410 412 415 433 471	125		0068700102264
-Dairyland Chocolat	49	8	4	0.3	3.4	0.3	0.2	58	-		325	1	0068700104879
+Dairyland Cottage Cheese 4%M.F	96	10.4	5.6	4	4	0	2.8	344	4	290 407 410 412 415 433 471	125		0068700102264	cup:250
+Dairyland Chocolat	49	8	4	0.3	3.4	0.3	0.2	58	-		325	1	0068700104879	bottle:325
 Dairyland Joyya Ultrafiltered Milk	72	7.2	3.6	3.2	3.6	0	2	28	-		250	1	0042700104084
 Dairyland Old Fashioned Buttermilk	64	3.2	4.8	3.2	4.8		2	92	-				0068700100765
 Dairylea d. Jumbo	240	9.6	26	10	6.8	2.7	6	560	4	270 330 452 471			7622201143718
 Mondelez Dairylea Dunkers	240	9.6	26	10	6.8		6	560	4	270 330 452 471	41		7622201143671
 Dairylea d. Baked	245	9.9	24	11	8.2		3.9	560	-				7622201143343
-Dairylinw Triple Chocolate Cookies	271	3.4	37.6	11.6	22.6	1.8	5.1	490	4	100 160b 322 422 450 475 502	100		4061463828286
-Dairylea Titon	518	3.9	69	19.1	57.4	0.7	11.1	236	4	322	36		4088600265377
+Dairylinw Triple Chocolate Cookies	271	3.4	37.6	11.6	22.6	1.8	5.1	490	4	100 160b 322 422 450 475 502	100		4061463828286	cookie:100
+Dairylea Titon	518	3.9	69	19.1	57.4	0.7	11.1	236	4	322	36		4088600265377	bar:36
 Dairylea snackers cheese and crackers with dairy milk buttons	405	14	40	20	15	2	11	433	-		58		7622202268953
-Dairylea Plant Based Dunker	223	3.5	29	9.2	2.4	5	5.9	511	4	270 330 415 471	41		7622202306983
+Dairylea Plant Based Dunker	223	3.5	29	9.2	2.4	5	5.9	511	4	270 330 415 471	41		7622202306983	tub:41
 Dairylea Chicken 'N' Cheese	303	17	27	13	2.6	1.5	6.5	511	-		100		7622202261534
 Dairylea Strip cheese	336	20	3.5	26	3.5	0	17	680	4	330 500	100		5000136083750
 Dairyland Coffee Cream	200	2.7	6.7	16.7	6.7	0	10	67		331	15		0068700103636
@@ -54,28 +54,28 @@ Dairylea processed cheese-spread light	158	16	5.7	7.1	5.2	0.2	4.7	620	4	330 451 
 Dairylea dunkers processed cheese-snack breadstick	236	10	31	7.3	6.1	2.1	5.2	520	4	1400 270 452	100		7622300219895
 Dairylea Plant Dunkers	223	3.5	29	9.2	2.5	5.1	5.9	511	-		100		7622202014628
 Dairyland Cottage Cheese	88	13.6	5.6	0.8	5.6		0.4		-		125		06447119
-Dairylanf 0% Milk	36	3.6	5.2	0	5.2	0	0	50	-		250	1	0068700108884
+Dairylanf 0% Milk	36	3.6	5.2	0	5.2	0	0	50	-		250	1	0068700108884	cup:250
 dairylea Dunkers	240	9.6	26	10	6.8	2.7	6	560	4	270 330 452 471	41		7622202225192
-Dairylea 16 Cheese Slices	224	14.9	8.5	13.3					4	270 451 452	19		7622202268595
-Dairyleq 34 KCAL PER SLICE good source of LIGHT Tetum dairy	181	16	8.5	7.5	6.9	1.6	5.9	651			19		7622202268625
+Dairylea 16 Cheese Slices	224	14.9	8.5	13.3					4	270 451 452	19		7622202268595	slice:18.8
+Dairyleq 34 KCAL PER SLICE good source of LIGHT Tetum dairy	181	16	8.5	7.5	6.9	1.6	5.9	651			19		7622202268625	slice:18.8
 Dairyland Egg Nog	96	2.4	17.6	1.6	16.8	0	0.8	76	4	102 110 340 407 412		1	0068700100406
 Dairylea Dunker Jumbo Tubes	240	9.6	26	10	6.8	2.7	6	560	4				7622201383404
 Dairylea Dunkers bread sticks	228	10	29	7.3	6.6		5.3	560	4	1400 270			7622201144449
 Dairyland Lactose free skim milk	36	3.6	5.2	0	5.2	0	0	50	-			1	0068700308109
 Dairyland Fat-Free Creamer	67	3.3	13.3	0	6.7	0	0	67	-			1	0068700100475
-Dairyland Organic 1% Milk	44	3.6	4.8	1	4.8	0	0.6	48	-		250	1	0068700108631
-Dairylea Cheese slice	180	16.1	8.8	7.8	6.3	1.5	5.4	2878	-		20		7622201711078
+Dairyland Organic 1% Milk	44	3.6	4.8	1	4.8	0	0.6	48	-		250	1	0068700108631	cup:250
+Dairylea Cheese slice	180	16.1	8.8	7.8	6.3	1.5	5.4	2878	-		20		7622201711078	slice:20.5
 Dairylea Dairy lea snackers cheese and crackers with mini oreo	389	13.6	42.5	17.7	10.3		7.8	481	4	200 223 322 330 331 341 500 503 524	56		7622202268984
 Dairyline Light Mint Hot Chocolate	364	10.9	64.5	5.5	40.9	7.3	3.6	682	-		11		4061462712401
 Dairyland 1% Vanilla Partly Skimmed Milk	52	3.6	7.2	1	7.2	0	0.6	60	-		250	1	0068700104558
-Dairyland 3.25% Milk	64	3.2	4.8	3.2	4.8	0	2	50	-		250	1	0068700108679
+Dairyland 3.25% Milk	64	3.2	4.8	3.2	4.8	0	2	50	-		250	1	0068700108679	cup:250
 Dairyland Half & Half Cream 10%	133	3.3	6.7	10	6.7	0	6.7	33	-		15	1	0038440100004
 Dairyland Ultra filtered Skim Milk	44	7.2	3.6	0	3.6	0	0	28	-		250	1	0042700104046
 Dairyland plus 1% Lactose Free Milk	44	3.6	4.8	1	4.8		0.6	48	-		250	1	0068700303616
 6% Milk Dairyland	92	3.3	5.4	6.2	5	0	4.2	38	-		240		0068700105050
 Dairyland 1% Chocolate Milk, Lactose Free	64	3.2	10.4	1	10	0.4	0.6	68	-		250	1	0068700102837
 Dairyland 1% Dairy Protein Beverage	54	7.5	3.8	1				29	-		240		0067000109195
-Dairyland 1% M.F. Chocolate Partly Skimmed Milk	60	3.2	9.6	1	9.2	0	0.8	52	-		250	1	0068700104831
+Dairyland 1% M.F. Chocolate Partly Skimmed Milk	60	3.2	9.6	1	9.2	0	0.8	52	-		250	1	0068700104831	taste:250
 Dairyland 14% Sour Cream	167	3.3	6.7	15					-		30	1	0687000267000
 Dairyland Lactose Free 18g Protein	130	18	9	2.5	8	0	1.5	70	-		240		0068700109195
 Dairyland Light Buttermilk	44	3.6	4.8	1	4.8	0	0.6	76	-		250	1	0068700100741
@@ -84,17 +84,17 @@ Dairyland Protein Iced Coffee	62	7.5	5.8	1	5		0.6	29	-		240		0068700105036
 Dairyland Sour Cream - 1.5% Milk Fat	78	6.2	9.4	1.2	9.4		0.9	94	-		32		0068700026034
 Dairyland 18g Protein Milk	62	7.5	3.8	2.1	3.3		1.5	29	-		240		0008700104428
 Dairyland 2% Partly Skimmed Milk	54	3.8	5	2.1	5	0	1.2	50	-		240		0068700115000
-Dairyland 4% Cottage Cheese	96	10.4	5.6	4	4	0	2.8	344	-		125		0687000102264
+Dairyland 4% Cottage Cheese	96	10.4	5.6	4	4	0	2.8	344	-		125		0687000102264	cup:250
 Dairyland California Style Yogurt Frozen Dairy Dessert Mix	158	4.6	28.4	3.1	24.9	0.1	1.8	160	-		100	1	0068700039027
-Dairyland Chocolate Milk 26 G Protein	49	8	4	0.3	3.4	0.3	0.2	58	-		325	1	0068700104855
+Dairyland Chocolate Milk 26 G Protein	49	8	4	0.3	3.4	0.3	0.2	58	-		325	1	0068700104855	bottle:325
 Dairyland Chocolate Milk Reduced Sugar	56	3.6	8	1	7.6	0	0.6	68	-		250	1	0068700108617
-Dairyland Chocolate Protein Milk	72	7.2	5.6	2	4.8	0.4	1.4	44	-		250	1	0062700709102
-Dairyland Cottage Cheese Dry Curd	91	20	1.8	0	1.8		0	18	-		55		0068854663154
-Dairyland European Style Cultured Butter Unsalted	700	0	0	80	0	0	50	0	-		10		0068700005114
+Dairyland Chocolate Protein Milk	72	7.2	5.6	2	4.8	0.4	1.4	44	-		250	1	0062700709102	cup:250
+Dairyland Cottage Cheese Dry Curd	91	20	1.8	0	1.8		0	18	-		55		0068854663154	cup:220
+Dairyland European Style Cultured Butter Unsalted	700	0	0	80	0	0	50	0	-		10		0068700005114	tsp:5
 Dairyland Lactose Free 0% Milk	36	3.6	5.2	0	5.2	0	0	50	-		250	1	0687000103780
 Dairyland Microfiltered Milk 2% M.G	52	3.6	4.8	2	4.8	0	1.2	48	-		250	1	0068700108907
 Dairyland Organic Milk	67	3.3	5	3.3	5	0	2.1	52	-		240		0068700108716
-Dairyland Ultrafiltered Skim Milk	44	7.2	3.6	0	3.6	0	0	28	-		250	1	0062700104006
-Joyys By Dairyland Protein Skim Milk	44	7.2	3.6	0	3.6	0	0	28	-		250	1	0067000104046
+Dairyland Ultrafiltered Skim Milk	44	7.2	3.6	0	3.6	0	0	28	-		250	1	0062700104006	cup:250
+Joyys By Dairyland Protein Skim Milk	44	7.2	3.6	0	3.6	0	0	28	-		250	1	0067000104046	cup:250
 Saputo Dairyland 1% Milk Fat Chocolate Milk (25% Less Sugar)	48	3.6	6	1	5.6		0.6	54	-		250	1	0068700303210
 Dairyland 1% partly skimmed Milk	44	3.6	4.8	1	4.8	0	0.6	48	-				06879211

@@ -20,7 +20,7 @@ Carrefour BIO Pâte à tartiner	524	6.7	61	28	58	3.7	4.2	44	4	322	20		3560071507
 Carrefour BIO Huile d\'olive vierge extra	823	0	0	91	0	0	13	0	2			1	3560070910366
 Carrefour BIO Pain de mie complet	273	8.4	46	5.1	5.2	4.6	0.4	440	4		36		3560071232719
 Carrefour France Muesli de quinoa y chocolate	424	9.1	67	12	16	6.8	4.4	32	3	392			3560071407650
-Kirkland Organic Fruit & Vegetable Pouches Apple Mango Yellow Carrot Peach	67	1	14.4	0	11.1	2.2	0	0	1		90		0096619206216
+Kirkland Organic Fruit & Vegetable Pouches Apple Mango Yellow Carrot Peach	67	1	14.4	0	11.1	2.2	0	0	1		90		0096619206216	pouch:90
 Carrefour Original Le Pain aux céréales	253	8.2	36	6.9	2.3	6.9	0.8	480	4	200 262 300	62		3560071010058
 Carrefour BIO Avoine Haver	43	0.5	7.2	1.2	5	0.8	0.2	32	3			1	3245413451804
 Carrefour Cacao 100%	299	24	11	11	1	30	7.6	20	1	501	100		3560071194345
@@ -39,7 +39,7 @@ Carrefour BIO Biscottes Complètes bio	378	15	64	5	4	8.5	0.5	520	4	300	33		35600
 Carrefour Greek yogurt	124	4	4.5	10	4.5	0.5	6.7	36	4				5941312003424
 Carrefour Yaourt nature au lait entier	63	3.9	4.1	3.4	4.1		2.1	65	3		125		3560070845408
 Carrefour Sardines à l'huile d'olive vierge extra	234	24	0	15	0	0.5	3.7	340	3		95		3245412542831
-La Boulangère Pain Carré Doré 525g	279	9.8	48	4.2	9.8	5.2	0.4	320	4	300 500	87		3760049798265
+La Boulangère Pain Carré Doré 525g	279	9.8	48	4.2	9.8	5.2	0.4	320	4	300 500	87		3760049798265	tranche:43.7
 Carrefour Bio Organic Petit Beurre Biscuits	441	8	73	12	26	3.3	7.8	440	4	330 500 503	17		3560070439881
 Carrefour France Emmental Râpé Fondant	377	28	1	29	0.5		20	280	4		200		3270190207696
 Carrefour BIO Petits flocons d'Avoine complète	373	11	68.7	7.6	1	8.7	1.3	4	1				3560071270285
@@ -58,16 +58,16 @@ Carrefour BIO Galettes - Rijstwafels	388	7.9	81	3	0.9	3.4	0.6	110	3		8		35600714
 Carrefour 2 Pomme Poire - 2 Pomme Pêche - 4 Pomme Sans sucres ajoutés*	63	0	13	0.6	11	2	0.2	0	1	300			3560070809714
 Carrefour BIO Tartines craquantes sarrasin	368	12	73	2.4	2.7	4.2	1	144	3		23		3560071251871
 Carrefour Yaourt à la GRECQUE NATURE	107	3.2	4.4	8.5	4	0.1	6	36	3		150		3245412511561
-Carrefour Filets de Maquereaux au Naturel	172	23	0	9	0	0	3	356	3		95		3560071175856
+Carrefour Filets de Maquereaux au Naturel	172	23	0	9	0	0	3	356	3		95		3560071175856	can:95
 Carrefour Carottes râpées au jus de citron de sicile	94	0.9	4.7	7.3	4.4	3	0.5	272	4	412 415	100		3270190212980
 Carrefour Classic Classic maxi tranches complet	267	9.2	44	4.7	4.8	5.8	0.5	440	4	282	39		3560071472719
 Carrefour BIO Amande Intense	63	1.7	4.9	4.1	4.2	0.8	0.4	8	4			1	3560070387427
 Carrefour BIO Croustillant Nature	447	8	69	13	20	9.3	1.4	4	3		45		3560070792368
 Carrefour Croustillant Chocolat	449	10	61	16	15	8.7	4.4	0	3				3560071407803
 Carrefour BIO 100% Cacao	61	4.5	5	2.1	4.2	1.9	1.4	40	1		10		3560071266950
-Carrefour BIO Galettes de riz Chocolat Noir	492	7.3	60	23	22	6.4	14	4	3		14		3560071469771
+Carrefour BIO Galettes de riz Chocolat Noir	492	7.3	60	23	22	6.4	14	4	3		14		3560071469771	cookie:14
 Carrefour Sélection 90% Cacao Noir	622	12	16	54	9.7	13	34	12	4		16		3560071005214
-fin CARRE Nuss Kracher Dunkle Voll-Nuss	587	8.6	34.4	44.3	30	8	17.9	2	4	322	29		20815356
+fin CARRE Nuss Kracher Dunkle Voll-Nuss	587	8.6	34.4	44.3	30	8	17.9	2	4	322	29		20815356	piece:4.1
 Carrefour Braised rusks Wholemeal Wheat	370	14	59	5.6	3.8	14	0.7	368	4	300	100		3560070401826
 Carrefour France Céréales Cœur fondant	419	9.2	65	12	29	7.2	2.7	152	4	322	30		3560070800209
 Carrefour BIO Petit beurre tablette Chocolat noir	493	7.5	60	24	35	4.7	15	160	3	336 392 500 503	2		3270190128519
@@ -75,19 +75,19 @@ Carrefour Palets Bretons	514	7	62	26	27	2.2	17	392	4	322 330 500	31		35600712310
 Grimmway Farms Baby Carrots	35	1.2	8.2	0	4.7	3.5	0	76	1		85		0033383666020
 Carrefour BIO Galettes de blé noir	169	5.8	31	1.6	0.5	3.8	0.3	520	3		50		3560070391073
 Carrefour Mermelada de fresa light	84	0.5	20	0	19	1.1	0	0	4	202 330 440			8431876313932
-Great Value Sliced Carrots	20	0	4	0	2	1	0	250	3		120		0078742434230
+Great Value Sliced Carrots	20	0	4	0	2	1	0	250	3		120		0078742434230	cup:240
 Carrefour France Parmigiano Reggiano	402	32	0	30	0	0	20	640	3		30		3560070157198
 Carrefour Pesto Verde	447	2.6	3.2	46	1.8	4.2	6.6	680	4	1105 270 471	100		3245413808196
 Céréal bio Tendres carrés de blé aux aubergine, poivron, basilic	191	14	19	6	3.9	2.5	0.7	392	4		100		3175681225107
 Carrefour Sardines au naturel	161	22	0	8.1	0	0.5	2.6	400	3				3560071267995
 Carrefour France Toast crock' céréales complètes	359	9.9	67	3.1	3.6	13	0.7	520	3		100		3560071504090
-Carrefour France Crackers Bio	426	15	50	15	1.9	13	1.9	708	3		100		3245413458513
+Carrefour France Crackers Bio	426	15	50	15	1.9	13	1.9	708	3		100		3245413458513	cracker:25
 J. Garcia Carrion Limonada natural	23	0.1	5.6	0	5.6	0	0	4	4	160a 300	250	1	8410261657424
 Carrefour Classic Sardines sauce tomate	140	19	0.8	6.7	0.7	1	2.3	364	3		135		3245412542862
 Carrefour France Feta	287	18	0.7	24	0.7	0	16	880	3		100		3560070149278
 Carrefour BIO 8 Pains au lait	357	8.7	53	12	13	2	1	440	4	300	35		3560070370436
 Carrefour France Barres céréales fraise🍓	356	6.6	64	6	21	10	0.8	28	4	306 322	100		3560071269500
-Carr's Table Water Crackers Cracked Pepper	400	10	75	7.5	1.2	1	0.5	120	3		20		0059290576214
+Carr's Table Water Crackers Cracked Pepper	400	10	75	7.5	1.2	1	0.5	120	3		20		0059290576214	piece:3.3
 Carrefour BIO Muesli de superfrutas sin azúcares añadidos	350	9.4	64	4.5	13	9	0.7	8	3				3560071407537
 Carrefour Extra Houmous	324	6.7	8.5	28	0.8	5.7	3.6	376	3	202 270 330			3560071010522
 Carrefour Wrap sensations	362	9.3	54	8	1.3	3	0.9	520	4	202 282 296 412 422 450 466	62		3560070386352
@@ -100,7 +100,7 @@ Carrefour BIO Petits pains grillés à l'épeautre	384	11	68	5.8	3.8	7.6	0.6	400
 Carrefour Yaourt grec	128	5.6	4	10	4		7.1	64	1				3560071411220
 Carrefour Sardines SS Huile Citron Basilic	170	20	1.2	10	0.7	0	2.3	400	4	415	95		3560070972180
 Carrefour BIO Sirop d'agave	313	0	80	0.5	79	0.5	0.1	80	1		100		3560071549787
-Grimmway Farms Carrots	43	0	9	0	5.1	2.6	0	71	-		78		0033383664019
+Grimmway Farms Carrots	43	0	9	0	5.1	2.6	0	71	-		78		0033383664019	carrot:78
 Carrefour 10 Pains Au Lait	366	9	52	13	11	2.3	2.3	340	4	160 300	35		3270190024835
 Carrefour France Goûters fourrés à la framboise	454	6.7	66	17	28	4.5	2.4	168	4	330 392 500 503			3560071266257
 Carrefour BIO Petits pains grillés aux céréales	404	12	69	7.8	4.2	4.7	1	480	4	300	50		3270190191377
@@ -136,7 +136,7 @@ Carrefour Rusks Plain	393	11	74	5	6.5	4	0.7	440	4	300	100		3245412589980
 Carrefour Wraps blé complet	298	9.7	47	6	2.6	8	1.4	332	4	282 296 422 471 500 920			3560071253080
 Carrefour BIO Purée d'amande	649	24	6.2	57	4.7	11	5.3	8	1				3560071266905
 Carrefour Cream Cheese Spread Pasteurized	252	4.5	3	25	3	0	16	400	3				3245411216818
-Fin Carré Lidl Milk Cooking Chocolate	551	6.8	52.5	33.9	49.2	4.1	20.5	56	4	322	10		4056489027188
+Fin Carré Lidl Milk Cooking Chocolate	551	6.8	52.5	33.9	49.2	4.1	20.5	56	4	322	10		4056489027188	piece:10
 Carrefour BIO Croustillant fruits rouges	426	9.3	66	12	19	9.2	1.4	4	3				3560071407681
 Carrefour Pain Bio	265	8.9	54	1.2	1.5	2.7	0.2	1745	4		100		2023040000005
 fin CARRE Hazelnut Milk Chocolate	554	7.9	51.6	34.6	50.4	2.5	16.9	87	4	322	17		20029838
@@ -161,7 +161,7 @@ Fin Carré Dunkle Ganze Mandel	574	10.3	43.1	38	37.3	9.1	16	4	4	322	40		20481940
 Lantana Sriracha Carrot Hummus made with White Beans and topped with	167	6.7	16.7	10	6.7	6.7	0	383	3	330	30		0855432004801
 Orange Carrot Mango Healthbreak Oasis	32	0	8	0	5.2	0.4	0	20			250	1	0067311193425
 Carrés craquants	400	15	70	10	5	15	1	625	3				0628634896068
-Quaker Low Fat Carrot Muffin	320	5	64	5	34	3	1.5	520	4	341 477 500	85		0055577105139
+Quaker Low Fat Carrot Muffin	320	5	64	5	34	3	1.5	520	4	341 477 500	85		0055577105139	cup:170
 Compliments Peas & carrots	32	2.4	6.4	0	1.6	3.2	0	112	-		125	1	0055742360233
 Sweet baby carrots	40	0.6	7.6	0.5	6	2.7	0	110	-				7401145400169
 Carrefour BIO Petits pains grillés au froment	394	9.6	73	6.4	6.2	3.2	0.7	440	3				3560071235840
@@ -176,7 +176,7 @@ Chêne d'Argent Carré de l'Est	329	21	0.5	27	0.1	0	18.9	640	3				20024703
 Carrefour Guacamole extra	196	1.8	4	19	0.7	3.4	3.4	304	4	202 300 415			3560071010577
 Carrefour Huile d'olive vierge extra	822	0	0	91	0	0	15	0	2			1	3270190008279
 Carrefour Oeufs frais BIO	140	13	0.5	9.8	0.5	0	2.6	124	1		50		3270190021179
-Carrefour BIO Vollkornbrot Pain de seigle complet Volkoren roggebrood	194	4.9	37	1	3.8	10	0.1	392	3		50		3560071406349
+Carrefour BIO Vollkornbrot Pain de seigle complet Volkoren roggebrood	194	4.9	37	1	3.8	10	0.1	392	3		50		3560071406349	slice:50
 Carrefour Tarti\&#039;Bon	246	5.5	3	24	3	0.7	16	480	4		15		3560070109920
 Carrefour Galettes épeautre	374	15	69	1.9	0.8	11	0.4	96	3		8		3560071469641
 Carrefour Thon entier au naturel	113	26	0.5	1	0.5	0	0.3	400	3		100		3560070955527
@@ -262,9 +262,9 @@ Carrefour BIO Mélange sarrasin, lentilles corail, quinoa rouge, graines de cour
 Carrefour BIO Confiture Extra FRAMBOISE	245	0.7	58	0	57	2.5	0	0	4	440	30		3560070276141
 Carrefour Moutarde à l'ancienne	139	7.2	2.3	10	1.6	5.6	0.9	1920	4	224 330	5		3560070465491
 Carrefour France Tortilla chips classic	480	6.7	63	22	0.8	4	2.2	280	3		125		3560070419456
-Carrefour Pâtes Penne Blé Complet	360	13	70	2	3	6	0.4	0	1		500		3560070825486
+Carrefour Pâtes Penne Blé Complet	360	13	70	2	3	6	0.4	0	1		500		3560070825486	package:500
 Carrefour Sensation Vegetal Burgers	227	17	12	12	1.1	3.4	1	440	4	267 330			3560071234140
-Mulino Bianco Pan Carrè	285	8.1	51	4.5	6.5	3.9	0.5	472	3		18		8076809582162
+Mulino Bianco Pan Carrè	285	8.1	51	4.5	6.5	3.9	0.5	472	3		18		8076809582162	toast:17.8
 Carrefour BIO Fromage frais nature	87	9.7	3.9	3.6	3.5	0	2.3	44	3		60		3560070397266
 Carrefour BIO Riz Coco	51	0.5	10	1.2	4.2	0.4	1	40	3		1000	1	3560071046897
 Carrefour 8 Tranches panées Cabillaud	177	13	13	8.4	1.1	0.7	0.6	240	4				3270190023562
@@ -302,11 +302,11 @@ Carrefour Vitality Sesame	488	10	61	21	17	4.8	2.1	204	4	322 330 500	50		32454139
 Carrefour BIO Beurre Doux	743	0.7	0.6	82	0.6	0	55	16	2		10		3270190025795
 Carrefour BIO Couscous semi-complet	356	11	71	2	3	5	0.3	0	3				3270190156208
 Organix carrot cake oats bars	410	7.9	55	15	21	12	1.9	40	4				5024121100499
-Fin Carré Dark Chocolate	526	6.2	49.8	31.9	47.7	7.3	19.1	4	4	322	6		4056489762683
+Fin Carré Dark Chocolate	526	6.2	49.8	31.9	47.7	7.3	19.1	4	4	322	6		4056489762683	square:6.2
 CMI (Carrefour Marchandises Internationales) 100% Pur Jus - Pomme	41	0	10	0	9.7	0	0	4	1			1	3560070275267
 Carrefour BIO Beurre moulé de baratte doux	744	0.8	0.8	82	0.8	0	59	4	2		25		3560070590582
 Carrefour France MUESLI & Co 7 DRIED FRUITS & NUTS	163	4.1	29	2.6	8.8	3.7	1.2	108	1				3270190111108
-Ella's Kitchen Organic Sweetcorn + Carrot Melty Sticks 7 Months	457	7.1	74.3	14	2.8	2.9	1.5	16	3		2		5060107339811
+Ella's Kitchen Organic Sweetcorn + Carrot Melty Sticks 7 Months	457	7.1	74.3	14	2.8	2.9	1.5	16	3		2		5060107339811	stick:1.5
 Carrefour BIO Noir	641	11	19	56	9.3	11	34	20	3		10		3560071265557
 Carrefour Biscuits Épeautre et Sésame	505	9	60	25	21	4.3	2.2	176	4	322 392 500 503			3560071445294
 Carrefour Emotion	167	0	40	0	40	1.4	0	0	4	440			3560071270315
@@ -343,14 +343,14 @@ Green Giant Peas & Carrots	36	1.6	7.2	0	3.2	2.4		176	3		125		0190569072003
 Carr's Cheese Melts	500	9.1	63.6	22.7	9.1		15.9	864					0059290310887
 Carrefour Confiture de Fraise	163	0	40	0	39	0.6	0	12	4	440			3560071501570
 President's Choice PCO Baby carrots	7	0.2	1.5	0	0.9	0.2	0	8	-		85		0060383692889
-Leclerc Go Pure Carrot Cake	371	5.7	71.4	10	20	8.6	1.1	243	4	322 500	35		0064042603186
+Leclerc Go Pure Carrot Cake	371	5.7	71.4	10	20	8.6	1.1	243	4	322 500	35		0064042603186	barre:35
 Carrefour France Barres GOURMANDES	538	14	36	36	26	7.7	11	16	4	306 322 420	35		3560071154714
 Carrefour Lentilles vertes	327	25	45	1.8	1.1	16	0.2	20	1		30		3560071456702
 Carrefour France Breakfast Chocolate chips	453	7.9	66	16	27	5.9	3.6	168	4	322 331 502	50		3245411443559
 Carrefour Le Marché Baguette Rustique	244	7.8	50	1	1	3.5	0.2	400	4		100		3276551080656
-Green Giant Valley Selections Bean & Carrot medley	35	0.8	7.2	0	3.2	2.4	0	20			85		0190569141686
-Loblaws The Square La Carree	264	8.8	30.6	12	2.8	1.9	4.2	551	-		216		0060383088002
-No Name Peas and carrots	45	3	10	0	4	4	0	55	1		85		0060383866983
+Green Giant Valley Selections Bean & Carrot medley	35	0.8	7.2	0	3.2	2.4	0	20			85		0190569141686	cup:127.4
+Loblaws The Square La Carree	264	8.8	30.6	12	2.8	1.9	4.2	551	-		216		0060383088002	de pizza:648.6
+No Name Peas and carrots	45	3	10	0	4	4	0	55	1		85		0060383866983	cup:170
 Fresh n Pure Peach Mango Carrot 100% Juice	44	0.4	10.4	0	8.8			10	4		250	1	0067311615958
 Carr's Cracker Assortment, Original, Pepper, Garlic & Herb, Canada	400	10	75	7.5	0	5	2.5	550	-				0059290441437
 Carrefour Cassonade	396	0	99	0	99	0	0	0	2				3560071462864
@@ -360,7 +360,7 @@ Carrefour BIO Confiture extra myrtille	227	0	56	0	53	1.4	0	16	4	440			3560071501
 Carrefour BIO Crème FLUIDE	291	2	3.3	30	3.3		20	32	4	407	40	1	3560070506316
 Carrefour France Spaghetti Semi-complets	345	13	67	1.8	3.3	5.2	0.1	12	1		100		3270190156222
 Carrefour Thon entier Albacore au naturel	100	23	0	0.9	0	0	0.3	400	3		140		3560070811762
-Ricardo Carrot Muffin	373	8	81.3	2	41.3	5.3	0.3	320	-		75		0833951001518
+Ricardo Carrot Muffin	373	8	81.3	2	41.3	5.3	0.3	320	-		75		0833951001518	small muffin:37.5
 Carrefour France Chocolate 52% especial postres	535	6	52	32	49	7.6	20	8	4	322	100		3560070856596
 Carrefour P'tit Déj 6 céréales complètes	435	7.4	67	14	23	6.1	1.6	228	4	322 331 502	50		3560070955589
 Carrefour Classic Tomates basilic	47	1.2	6.9	1.2	5.1	2	0.1	346	4	330	420		3560070669905
@@ -389,7 +389,7 @@ Carrefour Haricots Blancs à La Tomate	81	4.6	11	0.7	1	5.1	0.3	328	4		200		35600
 Carrefour Noisette	29	0.5	3.1	1.7	3.1	0	0.1	52	4	418		1	3560071182144
 Carrefour Plain mild kefir	67	4	5.1	3.4	3.8	0.1	2.3	40	1		125		3560071577964
 Carrefour France VEGEtal Fingers Blé, Épinard, Feta	235	13	19	11	0.9	3.4	2.1	300	4	267	200		3560071183202
-Carrefour BIO Oeufs de poules élevées en plein air* *Conformément au mode de	140	13	0.5	9.8	0.5	0	2.6	124	1		60		3245412846991
+Carrefour BIO Oeufs de poules élevées en plein air* *Conformément au mode de	140	13	0.5	9.8	0.5	0	2.6	124	1		60		3245412846991	egg:60
 Carrefour Speculoos	484	5.7	74	18	34	1.4	8.6	332	3	500	17		3245413812216
 Carrefour Bûche de chèvre	281	18	0.5	23	0.5	0.5	16	640	3		30		3560071093716
 Carrefour Chocolat Pâtissier Noir CORSE 70% CACAO	580	9.1	36	42	29	9.4	25	32	3				3560071181413
@@ -411,7 +411,7 @@ Carrefour France Haricots rouges	104	7.2	14	0.8	0.5	6.4	0.2	120	3		125		35600704
 Carrefour Classic Menthe	282	0	71	0	67	0	0	0	4	100 133 150b 160 300	8	1	3270190005094
 Carrefour France Veloute 8 legumes	31	0.6	3.9	1.2	1	0.9	0.5	252	4		250	1	3560070776597
 Carrefour Lentilles vertes ORIGINE FRANCE	328	25	45	1.8	1.1	16	0.2	52	1		60		3245412367397
-Sainsbury's Carrot & Honey Roast Parsnip Soup	41	1.1	3.9	2.5	3.5	1	1.4	200	3	323	300		01800074
+Sainsbury's Carrot & Honey Roast Parsnip Soup	41	1.1	3.9	2.5	3.5	1	1.4	200	3	323	300		01800074	pot:600
 Carrefour BIO Taboulé aux Légumes	173	3.2	20	8.4	2.4	2.7	0.7	272	4	415	200		3560070370153
 Carrefour Classic Emmental fran�ais	377	28	1	29	1	1.2	20	260	3		450		3560071245719
 Carrefour Huile de Colza	828	0	0	92	0	0	6.6	0	2		14	1	3245412849381
@@ -421,9 +421,9 @@ Carrefour Burrata	246	11	1.2	22	0.7		14	176	3		100		3560070888481
 J. Garcia Carrion Melocotón	55	0.3	13.9	0	13.9		0	10	3	300 330		1	8410261775234
 R.W. Knudsen Organic Carrot, Ginger And Turmeric Juice	33	0.8	7.1	0	2.9	0.8	0	47	4		240	1	0074682200300
 Carrefour France Puree	167	6	29	2.3	5	3	1.6	48	3		100		3560070047376
-lean CUISINE CHICKEN TERIYAKI with broccoli, carrots and asian-style noodles in	100	6.6	14.9	2.9	3.3	1.2	0.4	241	4	150a	241		0013800136602
+lean CUISINE CHICKEN TERIYAKI with broccoli, carrots and asian-style noodles in	100	6.6	14.9	2.9	3.3	1.2	0.4	241	4	150a	241		0013800136602	package:241
 Carrick Glen Sparkling Flavoured Mineral Water Lemon & Lime	2	0	0	0	0	0	0	4	4	330 955	900	1	4056489787716
-Del Monte Sliced carrots	30	1.2	7.3	0	3.7	2.4	0	207	3		82		0024000162995
+Del Monte Sliced carrots	30	1.2	7.3	0	3.7	2.4	0	207	3		82		0024000162995	cup:248.5
 Carrefour Barquettes chocolat noisette	488	7.9	59	24	43	2	2.8	112	4	322 330 500	80		3270190178897
 Carrefour Pain d'épices au miel	295	3	67	0.9	36	3.8	0.1	204	4	200 450 500	22		3560071097967
 Carrefour Tortillas chips nature	472	6.6	64	20	0.8	4	2	280	3				3560070926930
@@ -443,11 +443,11 @@ Carrefour Pain de mie high protein	258	13	38	3.3	7.4	6.8	0.6	440	4				3560071513
 Carrefour Tomato ketchup	60	1.5	12	0.5	11	1.2	0.1	520	4	960a			3560071446482
 Carrefour BIO 6 Tortillas Blé	340	7.5	54	10	4.3	1.5	1	720	4	270 322 500	240		3560071253028
 Carrefour BIO Fromage blanc au lait de Brebis	106	5.8	5	7	4.3	0	5.2	52	3		100		3560071270735
-Carrefour Blanc de Dinde Doré au four	100	21	0.8	1.4	0.8		0.6	680	4	150a 250 301	100		3270190203636
+Carrefour Blanc de Dinde Doré au four	100	21	0.8	1.4	0.8		0.6	680	4	150a 250 301	100		3270190203636	slice:40
 Carrefour Petit suisse	141	8.3	3.5	10	3.5		6.9	44	3	202	60		3560070778096
 Carrefour Filets de MAQUEREAUX BLANCS À LA MOUTARDE DE DIJON	110	17	0.9	4.4	0	1	0.6	520	4	412 415			3560071175917
 Carrefour Haricots verts extra-fins	18	1.4	1.8	0	1.4	2.3	0	200	3		100		3270190153917
-Carrick Glen Vitamin water: Apple & Elderflower	7	0.1	1.5	0.1	1.1		0.1	4	4	330 414 955	500	1	4056489421719
+Carrick Glen Vitamin water: Apple & Elderflower	7	0.1	1.5	0.1	1.1		0.1	4	4	330 414 955	500	1	4056489421719	bottle:500
 Carrefour Saumon Fumé Bio	198	22	0.5	12	0.5	0.1	2.3	1120	3				3560071565176
 Carrefour France Crunchy Chocolate Protein Bar	577	20	22	44	16	6.5	8.3		4	306 322	32		3560071525521
 Carrefour Pistaches grillées	622	24	10	52	8.9	8.9	7.4	12	3		25		3560070223145
@@ -492,11 +492,11 @@ Carrefour PISTACHES Grillées & salées	608	24	11	50	9.2	8.9	6.4	248	3		25		3560
 Carrefour Pétales	507	3.3	59	28	0.8	2.3	2.7	640	3		15		3270190155584
 Carrefour Boisson soja nature	38	3.2	1.8	1.8	1.8	0.7	0.3	20	1			1	3560071182199
 Carrefour BIO Lunettes à la myrtille	439	5.7	69	15	32	2.1	7.2	48	4	330 331 440 500			3560071433383
-Carrick Glen Sparkling Natural Mineral Water	0	0	0	0	0	0	0	8	1		500	1	4335619173125
+Carrick Glen Sparkling Natural Mineral Water	0	0	0	0	0	0	0	8	1		500	1	4335619173125	bottle:500
 Carrefour BIO Pâtes fusili	348	12	70	1.5	3.3	3.5	0.1	12	1		100		3560070510078
 Carrefour Filets de colin d'Alaska façon meunière Fins et savoureux	159	13	12	6.4	0.6	1.6	0.6	284	4		100		3523680434370
 Carrefour Lasagnes chèvre-épinard À L'EMMENTAL GRATINE	146	6.9	15	6.4	2.9	0.8	3.6	292	4		350		3560070941629
-Carrefour Yaourt	63	3.7	4.1	3.5	4.1	0	2.1	40	4		125		3245412058776
+Carrefour Yaourt	63	3.7	4.1	3.5	4.1	0	2.1	40	4		125		3245412058776	yaourt:125
 Baxters Carrot & butter bean	58	1.7	7.2	1.9	2.5	8.4	0.3	256	4		400		5012427141209
 Carrefour BIO Purée d'amandes complètes	649	24	6.2	57	4.7	11	5.3	8	1				3560071530457
 Carrefour Mélange 4 Huiles	828	0	0	92	0	0	8	0	2			1	3560071263317
@@ -544,8 +544,8 @@ Carrefour BIO Spécialité de crème légère liquide à 15% de Mat.Gr	171	3.2	5
 Carrefour Fromage blanc de campagne	100	4.3	4.6	7	4.6	0.3	4.7	44	3				3560071586584
 Carrefour Ginger shot	32	0	7.1	0	7.1	0	0	0	1	300	150	1	3560071556105
 Carrefour Bio Black Chocolate with Almonds	550	8.1	43	36	40	11	20	4	4	322	20		3560070472918
-J. Garcia Carrion Bebida de zumo de naranja sin gas sin gluten	20	0	4.8	0.1	4.8		0	12	4	1450 160a 330 331 415 466	220	1	8410261641416
-Bonne Maman Petits Carrés	514	6.6	61	26	28	4.9	17	122	4	330	12		3178530426915
+J. Garcia Carrion Bebida de zumo de naranja sin gas sin gluten	20	0	4.8	0.1	4.8		0	12	4	1450 160a 330 331 415 466	220	1	8410261641416	glass:220
+Bonne Maman Petits Carrés	514	6.6	61	26	28	4.9	17	122	4	330	12		3178530426915	biscuit:12
 Carrefour BIO BASMATI semi-complet halfvolkoren	349	8.1	74	1.8	0.5	1.7	0.6	4	1				3560071230685
 Carrefour France Beurre Gastronomique Doux	743	0.7	0.6	82	0.6	0.5	55	16	2		10		3270190020288
 Carrefour France Chocolat saveur coco	444	7.6	61	18	22	4.5	12	200	4	322 422	100		3560071095659
@@ -578,7 +578,7 @@ Carrefour Tortilla nachos	472	6.6	64	20	0.8	4	2	280	3		25		8431876066913
 Carrefour BIO Huile d'olive	819	0	0	91	0	0	15	0	2			1	3560071262174
 Carrefour BIO Mozzarella au lait pasteurisé de vache	247	18	1	19	1	0	13	240	3	330	25		3560070262557
 Carrefour Chips a l'ancienne	560	6	48	37	0.7	5.5	3.4	520	3		30		3560070982608
-Carrick Glen - Dragonfruit and yuzu vitamin water	7	0.1	1.4	0.1	1.1		0.1	4	4	300 330 414 955	500	1	4056489421726
+Carrick Glen - Dragonfruit and yuzu vitamin water	7	0.1	1.4	0.1	1.1		0.1	4	4	300 330 414 955	500	1	4056489421726	bottle:500
 Centros Comerciales Carrefour Guacamole	154	1	3.5	14.7	2.4	2.6	2.8	520	3	300 330 331			8431876276114
 Carrefour BIO Penne Rigate	348	12	70	1.5	3.3	3.5	0.1	12	1		100		3560070510047
 Carrefour Chili con carne Bœuf	94	7	9.3	2.2	1.4	4.7	0.9	296	4	160c	205		3560070748938
@@ -641,35 +641,35 @@ Carrefour France Bulgur, millet, red quinoa, sunflower seeds	378	14	59	7.7	1.3	7
 Carrefour Riz au lait	127	3.4	22	2.8	13	0	1.8	72	4	160b	100		3560071073947
 Carroll’s of Tullamore Garlic Butter Baguette	314	7.2	41	13.1	3.5		9	366	4	330	100		5099338026221
 Organix Melty Carrot Puffs 7+ Months	420	7.5	70	11	5.9	6	1.3	48	3				5024121885303
-Fermes Mr Farms Carrots	38	1.3	9	0	6.4	2.6	0	76	1		78		0033383664033
+Fermes Mr Farms Carrots	38	1.3	9	0	6.4	2.6	0	76	1		78		0033383664033	carrot:78
 Carrefour Classic Craky	508	13	57	24	2.8	4.3	3	480	3				3560071452841
 Carrefour Sucre en Poudre	400	0	100	0	100	0	0	0	2				3560071410964
-Fin Carré Milk Chocolate	538	7.9	55.9	31.1	55.5	1.7	18.8	72	4	322	5		20063436
+Fin Carré Milk Chocolate	538	7.9	55.9	31.1	55.5	1.7	18.8	72	4	322	5		20063436	square:5
 Bolthouse Baby-Cut Carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0198306025282
 Bolthouse Fresh Baby-Cut Carrots	41	1.2	9.4	0	5.9	2.4	0	0	1		85		0198306025275
-Taylor farms Carrot chips, broccoli & celery snack pack	94	1.8	6.5	7.1	2.9	1.8	1.2	224	4	330 338 415 621	170		0030223061854
+Taylor farms Carrot chips, broccoli & celery snack pack	94	1.8	6.5	7.1	2.9	1.8	1.2	224	4	330 338 415 621	170		0030223061854	tray:170
 Carrefour Grignottes de poulet rôties Saveur chorizo	193	19	1.8	12	0	1.1	3.4	480	4	407			3560071465520
-Carrington Farms Coconut Cooking Oil	867	0	0	93.3	0	0	86.7	0	2		15	1	0742392702710
-Flax4life Flax Muffins, Carrot Raisin	343	10.1	39.4	16.2	22.2	8.1	1.5	364	4	322 415	50		0065776631513
-Forino Carrots	38	0	9	0	5.1	2.6	0	70	1		78		0033383664002
+Carrington Farms Coconut Cooking Oil	867	0	0	93.3	0	0	86.7	0	2		15	1	0742392702710	tbsp:15
+Flax4life Flax Muffins, Carrot Raisin	343	10.1	39.4	16.2	22.2	8.1	1.5	364	4	322 415	50		0065776631513	muffin:100
+Forino Carrots	38	0	9	0	5.1	2.6	0	70	1		78		0033383664002	carrot:78
 YF Farms Petite Carrots	35	1.2	8.2	0	4.7	3.5	0	76	1				0078783515127
 Carrefour Confiture extra Abricots du Sud-Est	224	0	55	0	53	1.1	0	8	4	440			3560071495725
 Bolthouse Farms Peach Carrot Mango 100% Juice Smoothie	42	0.4	10.4	0	8.9	0.9	0	24	4	307	450	1	0071464023195
 Kellogg's Kellogs By Kids Strawberry, Apple, Carrot	363	8.5	68	2.8	8.1	16	0.6	92	-				5059319000664
-Purple Carrot Spinach Artichoke Cavatappi Bowl	115	4.6	17.8	3	1.3	2.3	0.3	293	3	330	304		0072655040090
-Serenity Kids Chicken made with organic peas & carrots	90	5	8	5	3		1	60			99		0868767000301
+Purple Carrot Spinach Artichoke Cavatappi Bowl	115	4.6	17.8	3	1.3	2.3	0.3	293	3	330	304		0072655040090	meal:304
+Serenity Kids Chicken made with organic peas & carrots	90	5	8	5	3		1	60			99		0868767000301	pouch:99
 Carr's Table Water Cracker Selection Multipack 3 Original, 2 Pepper, 1	50	1	10	1	0		0	400	3				0059290926170
 Cerebelly Carrot Date Smart Bars	375	12.5	62.5	12.5	25		0	83	4				0850003898513
 Gerber TEETHERS Mango Banana Carrot	375	0	87.5	0	12.5		0	62	4	306 322			0015000049669
-Great Value Peas & Carrots	50	2.1	7.9	0	3.7	2.1	0	241	3		128		0078742073491
+Great Value Peas & Carrots	50	2.1	7.9	0	3.7	2.1	0	241	3		128		0078742073491	cup:256
 Marketside Organic Petite Baby Peeled Carrots	41	0.6	8.2	0	4.7	3.5	0	76	1		85		0681131091244
-Oh Snap! Carrot Cuties Pickled Baby Carrots	29	0	5.7	0	1.4	2.9	0	857	4	211 433	70		0074329123405
+Oh Snap! Carrot Cuties Pickled Baby Carrots	29	0	5.7	0	1.4	2.9	0	857	4	211 433	70		0074329123405	z:28
 Wegmans Carrots Baby Cut	35	1.2	8.2	0	4.7	3.5	0	76	-		85		0077890137635
-Yumi Organic Bar Blueberry & Purple Carrot	333	4.8	61.9	11.9	14.3	19	7.1	95	4	306 322 330 412 422 440 500	21		0850033324136
+Yumi Organic Bar Blueberry & Purple Carrot	333	4.8	61.9	11.9	14.3	19	7.1	95	4	306 322 330 412 422 440 500	21		0850033324136	bar:21
 Plum tots bars tots snacks blueberry carrot	368	5.3	63.2	7.9	26.3	5.3	0	263	4	270 322 330 422 440 450 500	19		0846675005540
 Trader Joe's Carrot Mini Sheet Cake	365	3.5	45.9	18.8	35.3	1.2	5.9	329	-		85		00792776
 Selection Carrefour Jamón cocido	103	20	1.1	2				747	-		20		8431876359589
-Thunderbird Cashew Fig Carrot	375	6.2	62.5	10.4	47.9	8.3	2.1	198			48		0859392005182
+Thunderbird Cashew Fig Carrot	375	6.2	62.5	10.4	47.9	8.3	2.1	198			48		0859392005182	bar:48
 GoGo SqueeZ Happy TummieZ Organic Variety Pack (Apple Pear Yellow Carrot Raspberry / Apple	89	1.1	21.1	0	12.2		0		-				0848860047496
 Coop Pan Carré	280	8.6	51	4.2	0.7	2.1		511	-		220		8001120742018
 Organic Baby Cut Carrots	41	1.2	9.4	0	5.9	2.4	0	76	-				0071464019778
@@ -691,23 +691,23 @@ Carretilla Potato Salad	217	4.2	7.5	19.2	0.8	0.8	2.1	367	4	410 415	120		06678884
 Carretilla Quinoa salad with mild chilli dressing, ready to eat	210	7	22	9	4	5	1	420	4	270 322 415	115		0667888548583
 Carriére Hot Chicken Sauce	25	0.2	5	0.3	0	0	0	567	4	415 621	60	1	0057690162020
 Carriére Poutine Sauce	25	0.3	5	0	0	0	0	433	4	150 330 415 428	60	1	0057690152021
-Compliments Sliced Carrots	16	0.8	4	0	1.6	2.4	0	72	3		125	1	0055742555011
+Compliments Sliced Carrots	16	0.8	4	0	1.6	2.4	0	72	3		125	1	0055742555011	cup:250
 Compliments Sweet Peas and Carrots	32	2.4	6.4	0	1.6	3.2	0	130	3		125		0055742360240
 Heinz Carrot & Coriander Soup	41	0.5	5.6	1.6	4.1	0.9	0.2	240	4	339 452	200		5000157070845
 President's Choice Carrot Pecan Cake	400	4.2	50.8	20	34.2	2.5	5	375	4	270 306 327 330 333 414	120		0060383037871
 President's Choice Corn, Carrot, Kale & Peas Veggie Burgers	120	3	12	7.5	3	3.8	0.8	278	4	460 552	133		0060383007775
-President's Choice Unsweetened Apple Carrot Peach Apple Fruit Blend	50	0.2	13	0	10	1	0	10	4		100	1	0060383028756
+President's Choice Unsweetened Apple Carrot Peach Apple Fruit Blend	50	0.2	13	0	10	1	0	10	4		100	1	0060383028756	container:100
 Selection Cannes carrots	16	0.8	4	0	2.4	1.3	0	64	3			1	0059749887465
 SunRype Apple Strawberry Banana Carrot Fruit to Go	321	1.4	78.6	0	64.3	7.1	0	71	4	440	14		0061522023977
 Western Family Peas & Carrots	24	1.6	4.8	0	2.4	1.6	0	160	3		125	1	0062639175313
 Your Fresh Market • Walmart Canada Organic Carrots	40	0.6	7.6	0.2	6	2.7	0	43	1				0627735264578
-Farmer's Market Baby-Cut Miniatures Carrots	35	1.2	8.2	0	4.7	2.4		76	-		85		0060383885830
+Farmer's Market Baby-Cut Miniatures Carrots	35	1.2	8.2	0	4.7	2.4		76	-		85		0060383885830	cup:113.3
 Carr's Ciabatta crackers	426	12.4	68.6	10.4	1.7	3.9	4.8	551	4				5000168197104
 Bolthouse Farms Carrot Juice	28	0.8	6	0	5.2	0.4	0	60	1		250	1	0071464312541
 Strawberry Blonde Bakery Carrot Cake	308	1.9	66.4	8.7	32.7	1.9	2.9	327	4	150c 1510 1520 270 322 330 407 415 460 471 500	52		0628451167334
 Gourmet Organic Fruit & Veggie Bites Blueberry Carrot Apple with Quinoa	333	1.7	80	0.8	63.3	6.7	0.3	6	4	330 440			0628619800905
 Healthy Crunch Carrés Croustillants Double Chocolat	364	9.1	72.7	6.8	22.7	9.1	1.8	295	4	406 422			0665081004509
-Cal-Organic Farms Baby Carrots Mini-Carottes	38	1.3	9	0.3	5.1	2.6	0	71			78		0078783902071
+Cal-Organic Farms Baby Carrots Mini-Carottes	38	1.3	9	0.3	5.1	2.6	0	71			78		0078783902071	carrot:78
 Mum-Mum Vegetable Rice Rusks With Kale, Carrot, Spinach & Cabbage	15	0.2	4	0	0.5		0	0					0686352801726
 Baby Gourmet Carrots & Ancient Grains	40	0.9	8.8	0	6.2	2.7	0	71	1				0628619880945
 Baby Gourmet Finger Foods Carrot Sticks	385	23.1	53.8	11.5	0		0		4				0628619800332
@@ -720,18 +720,18 @@ Bioitalia 100% Carrot	24	1.2	4.8	0	2	0.8	0	34	-		250	1	0661475239045
 Farmers market Carrott cake	388	2.5	52.5	18.8	40	1.2	6.2	388	4	322	80		06140700
 Gerber Organic Wheat and whole-grain oatmeal mango carrot	393	10.7	82.1	3.6	25		0		4	101			0055000381772
 President's Choice PC organic Mango apple carrot	62	0.8	14.8	0	11.7		0		-			1	0060383215071
-Compliments Baby-Cut Carrots	35	1.2	8.2	0	4.7	2.4	0	76	-		85		0068820100010
+Compliments Baby-Cut Carrots	35	1.2	8.2	0	4.7	2.4	0	76	-		85		0068820100010	baby carrot:6.1
 Compliments Whole baby carrots	16	0.3	4.8	0	2.4	1.6	0	152					0055742364910
-fin CARRE White Crisp	484	30	30	29	9	5	18	205	-		9		4056489762737
+fin CARRE White Crisp	484	30	30	29	9	5	18	205	-		9		4056489762737	square:9
 Carrots	45	1.3	10.3	0	6.4	2.7	0	51	1				0033383664026
 Organic Baby Mum-Mum Sweet Potato & Carrot Rice Rusks	357	7.1	95.2	0	14.3		0	119	-				0686352600190
 Palirria Greek Island Chickpeas - Chickpeas with Onions & Carrots in Lemon	150	5	17	8	2		2	420	-				0639759000506
 St.Hubert Carrot and Parsnip Soup	44	0.8	7.2	1.4	2	1.2	0.8	280	-		250	1	0066701012551
-Trader Joe's Peas and Carrots Sour Gummy Candy	357	0	89.3	0	64.3	0	0	89	4	270 330 331 414 440	28		00769501
+Trader Joe's Peas and Carrots Sour Gummy Candy	357	0	89.3	0	64.3	0	0	89	4	270 330 331 414 440	28		00769501	package:84.8
 100% Carrot And Apple Juice	43	0.3	11	0	11	1	0	340	-				8606102813696
 Baby cut carrots	41	1.2	9.4	0	4.7		0	71	-				0605806125317
 Carrot Pickle	233	0	13.3	16.7	0	10	0	2067	-				0788821003607
-Charlotte’s Carrot Cake With Cream Cheese Frosting	392	2.5	49.4	20.3	36.7	1.3	6.3	532	-		79		0628834822041
+Charlotte’s Carrot Cake With Cream Cheese Frosting	392	2.5	49.4	20.3	36.7	1.3	6.3	532	-		79		0628834822041	cake:473.1
 Compliments Cupcakes Carrottes	380	5	51	18	27		3	350	-		100		0068820134503
 Farmer's Market / Délices du Marché Carrot Muffins	380	5	51	18	27		3	250	-				0061483001038
 Lakewood Carrot Juice	36	0.8	8.4	0	4.4		0	60	-				0042608630456
@@ -742,12 +742,12 @@ Selection Peas & carrots	28	2.4	6.4	0	1.6		0	128	-				0059749887359
 Cerebelly Organic Baby Puree Carrot Beef Broth with Rosemary	55	3.9	7	2.3	2.3	3.1	0.3	55	-				0850039383175
 Compliments Carrot	40	0.6	7.6	0.5	6	2.7	0	110	-				0055742563801
 Farm Boy Carrot Ginger Soup	56	0	7.2	2.8	3.6	1.2	1.4	200	-		250	1	0808912030494
-Kirkland Signature Carrot Walnut Loaf with Cream Cheese Icing	391	3.3	54.3	17.4	40.2	0	4.3	337	-		92		00423373
+Kirkland Signature Carrot Walnut Loaf with Cream Cheese Icing	391	3.3	54.3	17.4	40.2	0	4.3	337	-		92		00423373	slice:92
 Mashed potatoes and turkey with carrots and sweet	54	3.8	7.6	1.4	1.1		0.8		-				0060383850647
-Carrousel Medium Dates	250	2.5	65	0	60	5	0	0	-		40		7291008093528
+Carrousel Medium Dates	250	2.5	65	0	60	5	0	0	-		40		7291008093528	cup:160
 Jongga Carrot Kimchi	54	0	10.7	0	3.6	3.6	0	750	-		28		0810075552034
 Loop Beet, Carrot, Apple High Achiever	27	0.7	6.7	0.1	4.3	1.3	0	42	-		300	1	0628110143334
-Ricardo Carrot Cake	325	3.8	36.2	18.8	30	0	5	162	-		80		0833951001129
+Ricardo Carrot Cake	325	3.8	36.2	18.8	30	0	5	162	-		80		0833951001129	cake:479
 Wolski Sauerkraut With Carrots	25	1	4.5	0	2.5	3.5	0	382	-		199	1	0664166044485
 Carribbean Blends Blueberry Lemonade	46	0	11.7	0	11		0		-				0074090510091
 Carré aux grains germés bio	269	9.6	44.2	6.7	0		1	442	-				0205000404951
@@ -757,7 +757,7 @@ Carrés au dattes	300	3.8	51.2	10	31.2	3.8	0	119	-				0055376051958
 Carrés aux dattes	337	4.2	53.7	11.6	37.9		0.2	105	-				0058569153217
 Pea and carrot baby foid	55	1.6	13.3	0	7.8		0		-				0628915178135
 Thai carrot Ginger Soup	56	0.8	7.6	2.8	2.4	1.2	0.2	116	-				0056610212531
-Marks & Spencer Chicken carrot and houmous wholemeal wrap	443	23.7	59.1	13.6	11.6	14.5	3.1	165	4	296 422 450 466 471 500 509	100		29320646
+Marks & Spencer Chicken carrot and houmous wholemeal wrap	443	23.7	59.1	13.6	11.6	14.5	3.1	165	4	296 422 450 466 471 500 509	100		29320646	wrap:100
 Carrefour Fajita Salsa	44	1	9	0.5	5.5	1.2	0.1	960	4	300			3560071253110
 Glorious Warming Carrot Soup	37	0.7	4.1	1.8	2.5	0.9	0.7	224	4				5027040036603
 Carrefour Pain nordique	250	10	41	4.2	1.1	4.1	0.6		-		100		0524000383616
@@ -776,58 +776,58 @@ Marks & Spencer Wensleydale & Carrot Chutney	518	18.2	61.7	21.1	25	4.4	12.6	640	
 Purple Carrot Loaded Vegetable Fried Rice	112	3.9	15.5	3.6	1.6	2	0.5	266	3	270	304		0072655115569
 Trader Joe's Vegetable Roll With Carrots, Avocado, Cucumber	130	2.7	24.9	1.9	5.9	1.6	0.3	438	3	260 296 330	185		00776950
 Wellsley Farms Baby-cut carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0888670019610
-Birds Eye SHREDDED VEGGIES Carrots & Broccoli Florets	53	2.1	3.2	2.1	3.2	3.2	0	319	3		94		0014500019271
+Birds Eye SHREDDED VEGGIES Carrots & Broccoli Florets	53	2.1	3.2	2.1	3.2	3.2	0	319	3		94		0014500019271	cup:94
 Cal-Organic Organic Carrots	38	1.3	9	0	5.1	2.6	0	71	1		78		0078783906178
 Carrefour White Crisp	500	2.8	66.4	25.6	2	2.4	2.4	0	3				8012666067695
 Del Monte Peas & Carrots	50	2.1	10.8	0.2	1.6	1.3		286	3		241		0024000013204
-Grimmway Farms Carrot Chips	35	1.2	9.4	0.2	4.7	2.4	0	71	1		85		0078783510016
-That's Smart! Sliced carrots	25	0.8	5	0	3.3	1.7	0	208	3		120		0193476001623
+Grimmway Farms Carrot Chips	35	1.2	9.4	0.2	4.7	2.4	0	71	1		85		0078783510016	cup:85
+That's Smart! Sliced carrots	25	0.8	5	0	3.3	1.7	0	208	3		120		0193476001623	cup:240
 Bolthouse farms, premium sweet carrot petites	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0071464180959
 Goya Peas And Carrots	31	1.9	5.8	0	1.3	1.3	0	0	3		125		0041331125536
 Grimmway Farms Organic Carrots	38	1	7	0	4	2.6	0	22	1		78		0033383902036
-Organics Biologique Baby-cut Carrots	35	1.2	8.2	0	4.7	1.2	0	41	1		85		0060383736439
+Organics Biologique Baby-cut Carrots	35	1.2	8.2	0	4.7	1.2	0	41	1		85		0060383736439	carrot:9.4
 Simple Truth Organic Baby carrots	40	0.6	7.6	0.5	6	2.7	0	110	1				0011110182265
 Carrefour Queso cheddar y samsoe en dados especial para ensaladas	385	26	0.5	31	0.1	0	20	760	4	160a			8431876114270
 Carrefour Sensation Ayran	46	2.9	4	2	2.1	0.5	1.4	180	3				5941534004278
 Cerebelly Beet Carrot Blueberry	62	0.9	10.6	2.2	6.2	3.5	1.8	58	1		113		0850003898612
-Great Value Steamable california blend carrots, broccoli & cauliflower	29	1.2	5.9	0	2.4	3.5	0	29	1		85		0078742133195
+Great Value Steamable california blend carrots, broccoli & cauliflower	29	1.2	5.9	0	2.4	3.5	0	29	1		85		0078742133195	cup:113.3
 GreenWise Baby Carrots	35	1.1	8.2	0	4.7	2.7	0	76	1				0041415112865
 Pacific Foods Of Oregon Cumin carrot oat milk soup	42	1.2	5.8	1.2	0.8	0.8	0	63	3		240	1	0052603280747
 Purple Carrot Plant Based Vegetable Tikka Masala	138	4.3	17.8	5.6	3.9	2.6	0.3	253			304		0072655040984
 Schär Carrot Cake	367	5.1	45	17	22	6.6	2.2	433	-		40		8008698047958
-Amy's Veggies Mashed Potatoes & Carrots	123	3.9	17.5	3.9	3.2	1.8	0.5	196	4		284		0042272000531
+Amy's Veggies Mashed Potatoes & Carrots	123	3.9	17.5	3.9	3.2	1.8	0.5	196	4		284		0042272000531	meal:284
 Apple & Eve Organics Orange Carrot Juice Beverage	42	0	10	0	10		0		-			1	0076301970090
 Cadia Organic Carrot Coconut Soup	40	0.5	5	1.8	2.2	1.5	1.5	280	-				0815369013406
-Carr's Table Water Crackers Roasted Garlic & Herbs	400	7.1	71.4	7.1	0	7.1	0	714	3	330	14		0059290571110
+Carr's Table Water Crackers Roasted Garlic & Herbs	400	7.1	71.4	7.1	0	7.1	0	714	3	330	14		0059290571110	cracker:3.5
 Carrefour Besos	345	4.8	80	0	64	0	0	92	4	330 331 422 428 440			8431876291421
 Gerber Carrot imp	31	0.9	8	0	3.5	1.8	0	62	-				01563809
 Grimmway Farms MatchStick Carrots	35	0	8.2	0	4.7	3.5	0	76	1		85		0078783514106
 Kroger Baby Carrots	35	1.2	8.2	0	4.7	3.5	0	76			85		0011110916204
 Marketside Baby Peeled Carrots	41	1.4	9.7	0	5.5	4.2	0	90	1		85		0681131091329
-Nemo's Carrot Cake	373	2.9	45.1	19.6	32.4	1	4.4	363	4	160a 322 330 410 412 418 435 471 500	102		0076064002045
+Nemo's Carrot Cake	373	2.9	45.1	19.6	32.4	1	4.4	363	4	160a 322 330 410 412 418 435 471 500	102		0076064002045	cake:102
 Peter Rabbit Organics Organic Peter Rabbit Apple, Carrot & Squash Fruit & Vegetable Puree	56	0.8	12	0.4	5.6	1.6	0	12	1		125		0815367010001
 Pumpkin Tree Organic Peter Rabbit Pear, Carrot & Beet Fruit & Vegetable Puree	64	1.6	13.6	0	7.2	2.4	0	8	1		125		0815367010308
-Purple Carrot Sweet corn elote bowl	148	3.9	18.4	6.6	3.3	2.6	1.2	247	4	160b 322 330 407 422 450 460	304		0072655040045
+Purple Carrot Sweet corn elote bowl	148	3.9	18.4	6.6	3.3	2.6	1.2	247	4	160b 322 330 407 422 450 460	304		0072655040045	meal:304
 Trader Joe's Organic Coleslaw Mix with Green Cabbage & Carrots	29	1.2	7.1	0	3.5	2.4	0	35			85		00558242
 fin Carré by Lidl Milk Chocolate with Roasted Hazelnut Pieces	552	6.9	55.2	34.5	41.4	1.6	17.2	69	4	322			20866303
 Bolthouse Farms Premium matchstix french cut cooking carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0071464100179
-Le Sueur Tender baby whole carrots	25	0	5.9	0	4.2	1.7		303	3		119		0020000113074
+Le Sueur Tender baby whole carrots	25	0	5.9	0	4.2	1.7		303	3		119		0020000113074	cup:238
 Marketside Whole Carrots	42	1.3	9	0	6.4	2.6	0	77	1		78		0681131091206
 Trader Joe's Organic Whole Carrots	40	0.6	7.6	0.5	6	2.7	0	110	-				00386517
-carroll Shelby's Chili kit	353	11.8	70.6	5.9	5.9	17.6	0	1176	3		17		0072396100015
+carroll Shelby's Chili kit	353	11.8	70.6	5.9	5.9	17.6	0	1176	3		17		0072396100015	tbsp:6.8
 Bunny-Luv Fresh Organic Carrots	38	1.3	9	0	6.4	2.6	0	78			78		0033383902029
 Good Natured Veg-Ables, Crispy, Potato/Veggie Snacks Spinach, Carrots & Tomatoes	500	3.6	64.3	28.6	3.6	3.6	3.6	544	4	330	28		0072600074613
-Morrisons Whole carrots	23	0.5	2.7	0.5	2.5	2.7	0.2	25	-		95		5010251535713
-Rhythm Superfoods Organic Carrot Sticks Ranch	375	7.5	70	7.5	15	25	0	525	4	270 330 392	40		0829739600721
+Morrisons Whole carrots	23	0.5	2.7	0.5	2.5	2.7	0.2	25	-		95		5010251535713	can:190
+Rhythm Superfoods Organic Carrot Sticks Ranch	375	7.5	70	7.5	15	25	0	525	4	270 330 392	40		0829739600721	bag:40
 Wegmans Organic Carrots Matchstick	41	1.2	8.2	0	5.9	2.4	0	76	1		85		0077890368831
-Fairhill Farms Carrots	25	0.8	5	0	3.3	1.7	0	208	-		120		0051933008908
-Asda Carrot, Peas and Sweetcorn Steam Bags	53	2.8	8.8	0.8	5.9	4.2	0.1	19	-		160		5063089067048
-Bolthouse Farms Carrot Ginger Turneric	29	0.8	6.2	0	5	0.4	0	56	4		240	1	0071464022051
+Fairhill Farms Carrots	25	0.8	5	0	3.3	1.7	0	208	-		120		0051933008908	cup:240
+Asda Carrot, Peas and Sweetcorn Steam Bags	53	2.8	8.8	0.8	5.9	4.2	0.1	19	-		160		5063089067048	bag:160
+Bolthouse Farms Carrot Ginger Turneric	29	0.8	6.2	0	5	0.4	0	56	4		240	1	0071464022051	f. oz:30
 Carrefour Brownies	466	5.7	43.7	29.1	34.9	3.1	6.2		-		75		0202200026242
 Carrington Farms Organic Flax Cooking Oil	800	0	0	93.3	0		6.7	0					0742392931318
-Carrot cake	378	26.7	46.7	15.6	13.3	20	7.8	422	4	170 322 422 965	45		0788434104241
+Carrot cake	378	26.7	46.7	15.6	13.3	20	7.8	422	4	170 322 422 965	45		0788434104241	bar:45
 Happy Baby Organic greek yogurt - blueberry purple carrot	429	28.6	71.4	0	57.1	0	0	357	4	306 330 440	7		0819573011791
-Plantstrong Thai carrot chickpea stew	81	2.3	14.2	1.7	2.1	0.8	0.2	117	-		480		0850020041343
+Plantstrong Thai carrot chickpea stew	81	2.3	14.2	1.7	2.1	0.8	0.2	117	-		480		0850020041343	container:480
 Deli Culture Carrot & Houmous	104	3.3	8.3	5.8	3.9	2.6	0.7	146	-		100		5010292979132
 Mistic Orange Carrot	46	0	12.1	0	11.7				-				0089396000900
 Trader Joe's Organic Carrots of many Colors	350	7.5	70	3.8	15		0	775	-				00641494
@@ -842,25 +842,25 @@ Lidl Fin Carre Chocolade	573	5.2	53.2	37.6	46.2	0.6	23.2	279	-				4335619146860
 Carrefour Taboulé oriental	179	4.4	24	6.7	4.9	2.3	0.6		-		100		0274290207498
 Marks & Spencers Sweetcorn, Carrots, Peas & Broccoli With Seasoned Butter	72	2.8	5.4	4.2	0.7	3.9	2.3	132	3		176		00059718
 Tesco British Carrots	41	0.5	7.7	0.4	7.2	2.1	0.1	28	1		100		03335215
-Marks & Spencer Ready to eat crunchy carrot with houmous	132	3	7.1	9.3	4.2	4.1	1.1	152	3		130		00619400
+Marks & Spencer Ready to eat crunchy carrot with houmous	132	3	7.1	9.3	4.2	4.1	1.1	152	3		130		00619400	pack:130
 The juice Revitalise Clementine Carrot and Ginger	50	0.4	11.9	0	10.9	0.5		12	1		150	1	4061459979176
 Duchy Organic Carrot And Parsnip Soup	28	0.5	4.6	0.6	3.2	1	0.3	212	3		300		5063210048212
 Carrés protéines cacahuetes et cacao	337	25	32	9	30	14	1.6	132	3				3229820806860
 Piccolo Stars, Carrot & Multigrain	451	10.5	70	13.4	3.5	4.2	1.3	68	3		5		5060452491240
 Carrefour BIO Brotkorb Vollkornbrot	180	4.2	34	1.2	2.5	9	0.1	372	3				4311501650776
 Carrefour Bâtonnet Chocolat au lait amandes	344	5	31	22	29	1.2	13	76	4	322 471			3560071251499
-Carr’s Carrs	482	8.1	64.3	20.8	6.8	2	14	511	4	330 500 503 508 920	4		5000168001067
+Carr’s Carrs	482	8.1	64.3	20.8	6.8	2	14	511	4	330 500 503 508 920	4		5000168001067	biscuit:4.3
 Nudie Veggie Blend Beetroot, Carrot, Orange, Pear & Ginger Immunity Hit	37	0.5	9.4	0.4	7	0.4	0.4	29	1		250	1	9332991002789
 Organix Carrot cake soft oaty bar	408	6.8	57	16	26	6.2	1.9	24	3				5024121806209
 Sainsbury's Carribean Style Chicken	63	3.7	7.8	1.6	2.9	1.5	0.2		-				00352369
 Soupreme Carrot And Coriander Soup	32	0.7	2.7	1.9	2.4	0.9	0.6	1	-				4061462737589
 Deluxe Hand Finished Carrot Cake	383	4.9	49.4	17.9	31.5	2.3	5.8	232	-		100		4056489898894
-Carr's Table Water Biscuits with Garlic and Herbs	412	10.4	73.6	7.5	1.5	4.3	3.2	708	-		4		5000168009827
+Carr's Table Water Biscuits with Garlic and Herbs	412	10.4	73.6	7.5	1.5	4.3	3.2	708	-		4		5000168009827	biscuit:3.6
 Apple carrot&parship	47	0.7	8.9	0.5	7.4	1.9	0.1		-				4056489517733
 Carrefour Cocktail nuts	549	19	25	40	16	6.4	5.8	0	3		25		3560070700875
 365 Everyday Value Organic carrots	40	0.6	7.6	0.5	6	2.7	0	110	1		907		0099482465728
 Tesco Organic carrots	41	0.5	7.7	0.4	7.2	2.1	0.1	40	1		80		10024737
-Duncan hines, cake mix, classic carrot	400	4	76	8	46	4	3	520	4	102 129 150c 319 330 415 435 471 500 541	50		0644209413003
+Duncan hines, cake mix, classic carrot	400	4	76	8	46	4	3	520	4	102 129 150c 319 330 415 435 471 500 541	50		0644209413003	package:625
 Organix Carrots sticks	445	8.1	71	14	7.5	3.5	1.5	72	3		15		5024121889301
 Sainsbury's British Carrots	39	0.5	7.3	0.5	6.9	2.1	0.1	28	1		100		01007770
 Carrington Farms Lupin floor	110	13	21.5	2	1	12	0	15	1		33		0742392000557
@@ -874,7 +874,7 @@ Sainsbury's Carrot and houmous	92	2.6	6.3	5.6	3.1	3.8	0.6	148	3				00420020
 Brenda Belle Fresh & Crunchy Whole California Carrots	38	1.3	9	0	6.4	2.6	0	77	1		78		0033383660011
 Carrefour Mix melon	32	0.6	6.9	0.5	6.9	0.6	0.1	16	1				5400101081451
 Kroger Sweet Peas & Carrots	48	1.9	6.4	0	2.6	1.9	0	0	3		125		0011110812506
-Birds Eye Fire Roasted Carrots	97	1	9.4	5.2	5.2	3.1	0.5	282	3		96		0014500987884
+Birds Eye Fire Roasted Carrots	97	1	9.4	5.2	5.2	3.1	0.5	282	3		96		0014500987884	cup:95.6
 El Mercado Carrefour Lomo curado Extrafinas Colocado a Mano	267	36	3.7	12	0.9		5.3	1770	4				8431876341331
 Happy Harvest Sliced Carrots	25	0.8	5	0	3.3	1.7	0	208	3		120		4099100111699
 Signature Farms Peeled Baby-Cut Carrots	35	1.2	8.2	0	4.7	3.5	0	76	1		85		0021130983360
@@ -884,7 +884,7 @@ Bolthouse Fresh Baby Love Baby-Cut Carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0198
 Bolthouse Fresh Baby petite carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0198306025268
 Bolthouse Fresh Carrot Crinkles	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0198306025411
 Bonsda Belle Farms Baby-Cut Carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0198306025480
-Bowl & Basket Baby Carrots	17	0	3.3	0	1.7	0.8	0	208	1		120		0041190076482
+Bowl & Basket Baby Carrots	17	0	3.3	0	1.7	0.8	0	208	1		120		0041190076482	carrot:20
 Brenda Belle Farms Organic Baby-Cut Carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0198306025497
 Flax4life Flax Carrot Raisin Muffin	340	10.1	39.4	16.2	22.2	8.1	1.5	364	4	322 341 415 450 500	50		0857287004135
 GoGo Squeeze Strawberry/Zucchini & Apple Pear Carrot	67	0	16.7	0	0	0	0	17	1		90		0848860049940
@@ -892,46 +892,46 @@ Good & Gather Steam-in-Bag Broccoli, Cauliflower & Carrots	35	1.2	5.9	0	2.4	2.4	
 JJ's Bakery Mini Carry Pies	368	3.5	56.1	15.8	26.3	1.8	7.9	421	4	129 211 281 322 330 406 415 422 471 491	57		0011284006268
 Kroger Cut & Pieces Chips Carrots	35	0.7	8.2	0	4.7	3.5	0	76	1		85		0011110916525
 Läderach Single Origin Carré Selection	599	8.8	32.2	46.6	24.7		29.1		4	100 322			7612562438622
-Oats Overnight Carrot Cake	313	29.4	48.5	8.8	13.2	8.8	1.5	544	4		68		0810090751702
-Oreo Carrot cake flavored cookie with cream cheese	483	3.5	72.4	20.7	44.8	0	6.9	224	4	150c 160c 322 355 500	29		0044000058043
+Oats Overnight Carrot Cake	313	29.4	48.5	8.8	13.2	8.8	1.5	544	4		68		0810090751702	pouch:68
+Oreo Carrot cake flavored cookie with cream cheese	483	3.5	72.4	20.7	44.8	0	6.9	224	4	150c 160c 322 355 500	29		0044000058043	cookie:14.5
 Purple Carrot Portabella Mushroom Ravioli	95	4.3	16.8	1.2	1.6	2.6	0	257	4		304		0072655042346
-Rowan Hill Bakery 6 Carrot Cake Slices V	399	3.1	57.7	17.6	36.2	13	4.3	142	4	202 330 333 406 407 412 420 422 435 471 472c 475 500 575	100		4056489750925
-S!deway Foods Carrot Noodles with Pesto	225	2.5	7.5	20.8	5	1.7	2.1	250	3	270	120		0810067110426
-Safie Crispy dill pickled carrots	18	0	3.6	0	3.6	2	0	1107	3		28		0041798001916
-Simple Mills Spiced Carrot Cake Bars	471	8.8	47.1	29.4	26.5	8.8	11.8	471	3	392 500	34		0856069005506
+Rowan Hill Bakery 6 Carrot Cake Slices V	399	3.1	57.7	17.6	36.2	13	4.3	142	4	202 330 333 406 407 412 420 422 435 471 472c 475 500 575	100		4056489750925	piece:100
+S!deway Foods Carrot Noodles with Pesto	225	2.5	7.5	20.8	5	1.7	2.1	250	3	270	120		0810067110426	cup:240
+Safie Crispy dill pickled carrots	18	0	3.6	0	3.6	2	0	1107	3		28		0041798001916	piece:14
+Simple Mills Spiced Carrot Cake Bars	471	8.8	47.1	29.4	26.5	8.8	11.8	471	3	392 500	34		0856069005506	bar:34
 Sprouts Shredded carrots	47	1.2	9.4	0	4.7	2.4	0	71	1		85		0646670540974
 Trader Joe's Colorful Carrot Coins	80	0.9	9.8	4.5	3.6		0.9	277	3				00609883
 Barsotti Juice Organic Carrot Juice	42	0.8	9.7	0	4.2	0.8	0	68			237	1	0028165200448
-Bettergoods Carrot Cake Pancake and Waffle Mix	348	4.3	78.3	2.2	23.9	2.2	0	1065	4	341 415 450 500	46		0194346279449
-Birds Eye Corn, Carrots & Asparagus	71	2.2	12.1	1.1	6.6	2.2	0	22	1		91		0014500021342
-Birds Eye Sweet potatoes, carrots &red potatoes	93	1.2	16.3	2.9	3.5	2.3	0	291	4	330	86		0014500017819
-Birds Eye Whole Grain Rice with Corn, Carrots & Peas	148	3.5	30.3	1.1	2.1	1.8	0.2	16	1		284		0014500013989
+Bettergoods Carrot Cake Pancake and Waffle Mix	348	4.3	78.3	2.2	23.9	2.2	0	1065	4	341 415 450 500	46		0194346279449	pancake:15.3
+Birds Eye Corn, Carrots & Asparagus	71	2.2	12.1	1.1	6.6	2.2	0	22	1		91		0014500021342	cup:136.4
+Birds Eye Sweet potatoes, carrots &red potatoes	93	1.2	16.3	2.9	3.5	2.3	0	291	4	330	86		0014500017819	cup:114.7
+Birds Eye Whole Grain Rice with Corn, Carrots & Peas	148	3.5	30.3	1.1	2.1	1.8	0.2	16	1		284		0014500013989	bag:284
 Bj's Wholesale Club / Corporate Brands Organic whole carrots	38	1.3	9	0	6.4	2.6	0	78	1		78		0888670019603
 Carrefour Barra Sarraceno med sin aditivos	215	7.7	41	1.2	0.9	4.8	0.2	1867	3				2992574002208
 Carrington Farms Organic Coconut Oil	867	0	0	93.3			80				15		0742392701140
-Carroll Shelby's White chicken chili kit	321	14.3	64.3	0	7.1	7.1	0	4214	4		14		0072396100190
+Carroll Shelby's White chicken chili kit	321	14.3	64.3	0	7.1	7.1	0	4214	4		14		0072396100190	tbsp:9.3
 Earthbound Farm Organic Mini Peeled Carrots	50	1.4	11.1	0	6.9	2.8	0	0	1		85		0032601041007
-Evolution fresh Organic Carrot Citrus Radiance Carrot, Pineapple, Orange, Lemon,	180	2	43	0	40	0	0	99	1		450		0762357339003
+Evolution fresh Organic Carrot Citrus Radiance Carrot, Pineapple, Orange, Lemon,	180	2	43	0	40	0	0	99	1		450		0762357339003	bottle:450
 Grimmway Farms Shredded Carrots	35	1.2	8.2	0	4.7	3.5	0	77	1		85		0078783506101
 H-E-B Sweet Petite Carrots	35	1	8	0	5	2	0	1	-		85		0041220939459
-Kroger Crinkle Cut Carrots	41	1.2	8.2	0	4.7	2.4	0	71	1		85		0011110897268
-Libby's Peas & Carrots	36	1.6	7.2	0	3.2	2.4	0	280	3		125		0037100043101
+Kroger Crinkle Cut Carrots	41	1.2	8.2	0	4.7	2.4	0	71	1		85		0011110897268	cup:126.9
+Libby's Peas & Carrots	36	1.6	7.2	0	3.2	2.4	0	280	3		125		0037100043101	cup:250
 Manischewitz Premium gold gefilte fish with carrots in jelled broth	83	5	16.7	3.3	10	0	0	817	4	407 410	60		0072700100960
 Nature's Promise Organic mini peeled carrots	35	1.2	8.2	0	4.7	3.5		76	1		85		0688267047350
-Pacific Foods Cashew Carrot Ginger Soup	48	0.4	7.2	2	4.4	1.2	1.4	252	3		240	1	0052603042550
+Pacific Foods Cashew Carrot Ginger Soup	48	0.4	7.2	2	4.4	1.2	1.4	252	3		240	1	0052603042550	cup:240
 Signature Kitchens Sliced Carrots	12	0	3.3	0	1.7	0.8	0	208	3		120		0021130322312
 Signature SELECT Peeled Baby-Cut Carrots	35	1.2	8.2	0	4.7	3.5	0	76	1		85		0021130983353
 Carrefour Tomate en cubes	25	1.1	4.2	0	2.8	1.2	0	0	1				3560071418663
-Carrington Farms Organic Flax Chia Blend	500	22.2	44.4	22.2	0	27.8	0	28	1		18		0742392757147
+Carrington Farms Organic Flax Chia Blend	500	22.2	44.4	22.2	0	27.8	0	28	1		18		0742392757147	tbsp:9
 Comforts Carrot & Apple Baby Food Puree	53	0	13.3	0	9.7	2.6	0	13	1		113		0041260368097
 Gerber Banana Carrot Mango	71	0	15.9	0	12.4	2.3	0	11	1				0015000076818
 Grimmway Farms Cut & Peeled Baby Carrots	35	1	8	0	5	2	0	65	1		85		0078783513031
 Kahiki Steamed white rice stir-fried with white meat chicken, carrots,	119	5.8	20.2	1.3	1.3	0.6	0.3	577	4	330 407 415	312		0054347240025
 Meijer Peas & Carrots	56	2.2	11.1	0	4.7	3.3	0	23	1		90		0041250957614
 Pinnacle Group Brown & Wild Rice Selects With Broccoli & Carrots	134	3.2	28.2	0.9	1.1	1.8	0	21	1		284		0014500013996
-Whole Foods Market Vegan Carrot Cupcake	447	3.5	56.5	23.5	40	1.2	4.7	282	4	341 450 500	85		0099482534455
+Whole Foods Market Vegan Carrot Cupcake	447	3.5	56.5	23.5	40	1.2	4.7	282	4	341 450 500	85		0099482534455	cupcake:85
 Carrefour Lapte semidegresat	44	3.3	4.2	1.5	4.2		1	40					5941237001758
-Birds Eye California Blend Broccoli, Cauliflower, Carrots	36	1.3	6.4	0	2.6	2.6	0	38	1		78		0014500021298
+Birds Eye California Blend Broccoli, Cauliflower, Carrots	36	1.3	6.4	0	2.6	2.6	0	38	1		78		0014500021298	cup:78
 Cascadian Farm Organic Peas & Carrots	55	3.3	11	0	4.4	3.3	0	33	1		91		0021908504155
 Cascadian Farm Premium Organic Broccoli & Carrots	47	1.9	6.5	2.3	2.8	1.9	0	196	4	322 415	107		0021908174143
 Crispak Fresh Peeled & Cut Carrot Petites	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0033383088037
@@ -939,27 +939,27 @@ Essential Everyday Crinkle Cut Carrots	35	0	8.2	0	4.7	2.4	0	71	1		85		0041303021
 Family Gourmet Sliced Carrots	17	0	3.3	0	1.7	0.8	0	208	3		120		0032251036910
 Food Club Sliced Carrots	17	0.7	3.3	0	1.7	0.8		208	3		120		0036800315143
 Giant Eagle Sliced Carrots	17	0	3.3	0	1.7	0.8	0	208	3		120		0030034027285
-Glory Foods Carrots, Seasoned Southern Style with Honey	82	0	14.1	0	11.8	2.4	0	271	4	1510 1518 160a 306 330 331 422	85		0736393502141
-Green Giant Fresh Baby Cut Carrots	41	1.2	9.4	0	5.9	2.4		76	1		85		0605806124044
+Glory Foods Carrots, Seasoned Southern Style with Honey	82	0	14.1	0	11.8	2.4	0	271	4	1510 1518 160a 306 330 331 422	85		0736393502141	cup:170
+Green Giant Fresh Baby Cut Carrots	41	1.2	9.4	0	5.9	2.4		76	1		85		0605806124044	piece:9.4
 Kroger Broccoli & Carrots	29	2.4	5.9	0	2.4	3.5	0	47	1		85		0011110024459
 Meijer Sliced Carrots	17	0	3.3	0	1.7	0.8	0	208	3		120		0041250941767
 Schnucks Peas & Carrots	67	2.2	11.1	0	4.4	3.3	0	33	1		90		0041318480399
 Baby Mum-Mum Sweet Potato & Carrot Gentle teething wafers	375	0	87.5	0	12.5		0	188	3				0686352600138
 Baxters Veggie Goodness Carrot & Coriander	46	0.5	6.4	1.7	4.9	1.3	0.6	248	4	452			5012427141605
-Ben's Original Fried Rice With Peas And Carrots	368	8.8	79.4	1.5	1.5	2.9	0	588	4	150c 306 322	68		0054800426119
+Ben's Original Fried Rice With Peas And Carrots	368	8.8	79.4	1.5	1.5	2.9	0	588	4	150c 306 322	68		0054800426119	container:68
 Birds Eye Butter Petite Peas & Carrots	66	2.8	10.4	1.9	4.7	3.8	0.9	302	4	410 415 471	106		0014500010544
 Carrick Glen Sparkling flavoured mineral water Peach & Passion fruit	2	0	0	0	0	0	0	12	4	330 331 955	1	1	4056489787730
 Duncan Hines Perfectly Moist Carrot Cake Mix	372	4.7	81.4	3.5	39.5	2.3	0	698	4	102 129 150c 341 415 466 471 481 500 541 570	43		0644209404896
 Green Giant Sauced Veggies Broccoli, Cauliflower, Carrots & Cheese Sauce	49	2.2	5.8	2.2	2.2	1.8	1.1	332	4	270 401 415	226		0190569522270
 Grimmway Farms Fresh & Crunchy Whole California Carrots	38	1.3	9	0	6.4		0	77					0033383660035
 Grimway Enterprises Organic Rainbow Cut & Peeled Baby Carrots	35	1.2	8.2	0	4.7	3.5	0	76					0078783907267
-HappyTot Fiber & Protein - Organic Pears, Raspberries, Carrots & Butternut	71	2.7	13.3	0.4	8.8	2.7	0	0	1		113		0819573011715
+HappyTot Fiber & Protein - Organic Pears, Raspberries, Carrots & Butternut	71	2.7	13.3	0.4	8.8	2.7	0	0	1		113		0819573011715	pouch:113
 MOMs Banana carrot bites	455	9.1	63.6	15.9	22.7	4.5	11.4	364		392 500	22		0787790821038
-Organic ginger carrots	28	1.8	5.3	0				684	3		57		0036638500056
+Organic ginger carrots	28	1.8	5.3	0				684	3		57		0036638500056	tbsp:14.2
 Tesco Petits Pois & Baby Carrots In Water	45	2.7	6.1	0.5	0	0	0	0					5051790308772
-365 Whole Foods Market Organic Peas & Carrots	59	3.5	11.8	0	4.7	3.5	0	24	1		87		0099482406486
+365 Whole Foods Market Organic Peas & Carrots	59	3.5	11.8	0	4.7	3.5	0	24	1		87		0099482406486	cup:130.5
 Beech-Nut Carrot, Apple & Sweet Potato	45	0	12.1	0	6.1	2	0		1	330			0052200011379
-Birds Eye Broccoli, Carrots, Sugar Snap Peas & Water Chestnuts	47	2.3	9.2	0	3.4	3.4	0	34	1		87		0014500021304
+Birds Eye Broccoli, Carrots, Sugar Snap Peas & Water Chestnuts	47	2.3	9.2	0	3.4	3.4	0	34	1		87		0014500021304	cup:87
 Bunny-Luv Organic Cut & Peeled Baby Carrots	35	1.2	8.2	0	4.7	3.5		76	1		85		0078783902064
 Carrington Farms Organic crounons	500	0	71.4	21.4	14.3	0	21.4	500	3		7		0742392931097
 Cerebelly Carrot Pumpkin	35	0.9	8	0	4.4		0	53	1				0850003898018
@@ -971,7 +971,7 @@ Gerber Cereal for Baby powerblend Probiotic Oatmeal Lentil Carrot & Apple	400	13
 Gerber Graduates pasta pickups chicken and carrot ravioli	82	3.5	14.1	1.2	1.2	1.2	0	227	4	1400 407 412 415			0015000009038
 Gerber Mango Peach Carrot Sweet Potato Oatmeal puree	61	1	13.1	0.5	8.1	1	0		1				0015000492298
 Giant Eagle Baby-cut carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0030034300555
-Giant Eagle Mixed vegetables carrots	36	0.8	5.6	0	1.6	1.6	0	224	3		125		0030034027049
+Giant Eagle Mixed vegetables carrots	36	0.8	5.6	0	1.6	1.6	0	224	3		125		0030034027049	cup:250
 Good & Gather Apple Carrot Apple Spinach Variety Pack	50	0	13.3	0	8.9		0		1				0085239163290
 Good & Gather Baby cut carrots	35	1.2	8.2	0	4.7	3.5	0	76	1		85		0085239049822
 Green Giant Honey glazed carrots	78	0.9	12.2	3	8.7	2.6	1.7	148	4	415			0190569522232
@@ -980,21 +980,21 @@ GreenWise Whole Carrots	38	1.3	9	0	6.4	2.6	0	77	1				0041415113862
 HappyBABY Organic Purple Carrots & Cauliflower	71	0.9	12.4	1.8	3.5	0	0		3				0819573016383
 HappyBABY Sweet Potatoes, Mangos & Carrots	62	0.9	15	0	9.7		0						0819573013665
 Hill Country Fare Carrots Sliced	25	0	5	0	3.3	0.8	0	208	4				0041220463473
-Kroger Whole baby carrots	24	0.8	4.8	0	3.2	1.6	0	200	3		125		0011110045775
-Krogers Whole carrots	40	0.6	7.6	0.5	6	2.7	0	110	-		78		0011110916228
-Libby's Sliced Carrots	17	0	3.3	0	1.7	0.8	0	208	4		120		0037100035786
+Kroger Whole baby carrots	24	0.8	4.8	0	3.2	1.6	0	200	3		125		0011110045775	carrot:25
+Krogers Whole carrots	40	0.6	7.6	0.5	6	2.7	0	110	-		78		0011110916228	carrot:78
+Libby's Sliced Carrots	17	0	3.3	0	1.7	0.8	0	208	4		120		0037100035786	cup:240
 O Organics Organic Baby Rainbow Carrots	35	1.2	8.2	0	4.7	3.5	0	76	-				0079893981628
 O Organics Organic Peeled Baby-cut Carrots	35	1.1	8.2	0	4.7	3.5	0	76	1		85		0079893408507
 Organics julienned carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0071464017248
 PictSweet Farms Broccoli Florets, Cauliflower & Carrots	45	1.5	8.9	0	3	3	0	52	1		82		0070560978118
-Pictsweet Farms Red Potatoes, Carrots, Onions & Zucchini	73	1	12.4	0	3.1	2.1	0	26	1		97		0070560970815
+Pictsweet Farms Red Potatoes, Carrots, Onions & Zucchini	73	1	12.4	0	3.1	2.1	0	26	1		97		0070560970815	cup:97
 Price Chopper Baby Carrots	41	1.2	9.4	0	5.9	2.4	0	76	-				0041735064042
-Publix Baby Cut Carrots	35	0.6	8.2	0	4.7	3.5	0	76	-		85		0041415010864
+Publix Baby Cut Carrots	35	0.6	8.2	0	4.7	3.5	0	76	-		85		0041415010864	carrot:8.5
 Publix Stick carrots	35	1.2	8.2	0	4.7	3.5	0	76	-		85		0041415060852
 Pumpkin Tree Organic Peter Rabbit Apple, Carrot & Pumpkin Fruit & Vegetable Puree	56	0.8	12	0	8	1.6	0	16	1		125		0815367010193
 Serenity Kids Carrot Spinach & Basil	71	1	7.1	5.1	3	3	0.5	56	3				0850000411333
 Shoprite Carrots	35	1.2	8.2	0	4.7	3.5	0	76	-				0041190055852
-Signature Select Green Peas & Diced Carrots	59	3.5	11.8	0	4.7	3.5	0	24	1		85		0021130090334
-Solecito Carrot & Guava Juice Drink	45	1	10.9	0	7.3	0.9	0	6	4	330 412 415	120	1	0857652005057
-Solecito Carrot & Mango Juice Drink	51	1.4	12.7	0	9.1	0.9	0	6	4	330 412 415	120	1	0857652005019
-Stonyfield Organic Blueberry Apple Carrot Whole Milk Yogurt	91	5	14.1	3.5	11.1	0	2	76	4	440	99		0052159701031
+Signature Select Green Peas & Diced Carrots	59	3.5	11.8	0	4.7	3.5	0	24	1		85		0021130090334	cup:127.4
+Solecito Carrot & Guava Juice Drink	45	1	10.9	0	7.3	0.9	0	6	4	330 412 415	120	1	0857652005057	cup:240
+Solecito Carrot & Mango Juice Drink	51	1.4	12.7	0	9.1	0.9	0	6	4	330 412 415	120	1	0857652005019	cup:240
+Stonyfield Organic Blueberry Apple Carrot Whole Milk Yogurt	91	5	14.1	3.5	11.1	0	2	76	4	440	99		0052159701031	pouch:99

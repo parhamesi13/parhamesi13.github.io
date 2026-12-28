@@ -53,15 +53,15 @@ Freshprep Tuscan Pork Orzo	190	10.5	25.9	5.4	4.6	2.2	1.5	285	-		410		09904858044
 FreshPrep Lemon Caper Chicken Piccata	130	9.6	11.9	4.9	3.9	2.1	1.8	205	-		385		0990485804111
 Freshprep Masala Spiced Chicken Thighs	112	8.1	6	6.3	3.5	1.6	3.1	109	-		430		0990485802889
 Freshprep Shawarma, Chicken & Cranberry Pilaf	127	8.8	14.6	3.8	4.2	1.7	1	129	-		480		0990485803664
-Earthling FRESHPREP Chocolate Protein Cake Cup	171	10.5	10.5	9.5	8.9	3.7	3.7	63	-		190		0628693456357
+Earthling FRESHPREP Chocolate Protein Cake Cup	171	10.5	10.5	9.5	8.9	3.7	3.7	63	-		190		0628693456357	cup:190
 FreshPrep Beef Meatballs and Rice Pilaf	205	7.7	14.1	12.3	1.8	1.5	4.1	321	-		390		0990485803077
 FreshPrep Chicken Gyoza & Soy Dipping Sauce	158	6.3	21.6	5.3	5.8	1.6	1.3	1000	-		190		0990485802308
 FreshPrep Chicken Thighs And Feta Mashed Potato	191	10	11.9	11.6	2.1	1.6	6.7	226	-		430		0690485802940
-FreshPrep Classic Basil Pesto	388	5	8.8	37.5			4.4	688	-		80		0990485801851
-FreshPrep Classic Vodka Sauce	88	2.4	5.6	6.4	4	0.8	3.2	392	-		125	1	0990485801868
+FreshPrep Classic Basil Pesto	388	5	8.8	37.5			4.4	688	-		80		0990485801851	potion:80
+FreshPrep Classic Vodka Sauce	88	2.4	5.6	6.4	4	0.8	3.2	392	-		125	1	0990485801868	container:250
 FreshPrep Coconut Miso Steelhead Curry	127	9.1	11.4	5.2	1.8	1.8	1.6	91	-		385		0990485804098
-FreshPrep Fresh Cavatelli	259	9.4	52.9	1.8	1.2	2.4	0.4	4	-		85		0990485801844
-FreshPrep Fresh Hand Cut Penne	282	10.6	57.6	1.8	0	2.4	0.5	35	-		85		0990485802148
+FreshPrep Fresh Cavatelli	259	9.4	52.9	1.8	1.2	2.4	0.4	4	-		85		0990485801844	package:340
+FreshPrep Fresh Hand Cut Penne	282	10.6	57.6	1.8	0	2.4	0.5	35	-		85		0990485802148	paquet:340
 FreshPrep Garlic Brown Sugar Chicken	140	9.2	16.2	4.5	5	1.5	1.5	222	-		400		0090485802582
 FreshPrep Hearty Beef Shepherd’s Pie	153	7	14.7	7.9	6.5	2.8	2.6	114	-		430		0990485801202
 FreshPrep Herb Crusted Pork Ratatouille	131	10.7	7.5	7.2	2.7	3.2	1.9	205	-		375		0990485804258
@@ -69,7 +69,7 @@ FreshPrep Hot Buffalo Steelhead	130	10.4	7	7.2	4.1	1.7	1.7	307	-		345		099048580
 FreshPrep Italian Shrimp Scampi	105	11.1	6.3	4.5	2.4	1.8	2.1	234	-		380		0990485804203
 FreshPrep Jerk Chicken & Sweet Potato Bowl	145	10.7	13.2	5.8	4.9	2.2	1.6	225	-		365		0990485804050
 FreshPrep Lemon Chicken Caesar Bowl	177	14.1	8.5	10.2	3.3	2.3	2	203	-		305		0090485804197
-FreshPrep Lemon Cream Cheese Spread	300	6.7	10	26.7	10	0	16.7	350	-		30		0990485801776
+FreshPrep Lemon Cream Cheese Spread	300	6.7	10	26.7	10	0	16.7	350	-		30		0990485801776	tbsp:15
 FreshPrep Lemon Steelhead Power Bowl	149	9.2	18.2	4.6	2.5	2.3	1	140	-		435		0990485804272
 FreshPrep Mediterranean Shrimp & Grain Bowl	99	8.1	12.9	2.3	3	1.5	0.8	139	-		395		0990485803978
 FreshPrep Poblano Pepper Mac & Asada Beef	180	7.8	15.5	9.8	4.2	1.5	3	138	-		400		0990485802704
@@ -99,7 +99,7 @@ Freshprep Chili-Lime Steelhead & Elote Mash	187	9.9	7.5	13.6	4.3	2.1	2.4	248	-		
 Freshprep Chimichurri Beef & Cauliflower Mash	154	9.2	6	10.6	4.1	1.7	3.9	22	-		415		0990485802087
 Freshprep Chimichurri Steelhead Bowl	168	9.5	7	11.9	4.6	1.9	1.9	122	-		370		0990485804609
 Freshprep Chipotle, Chicken & Potato Bowl	158	11.9	13.9	6.4	5	2.8	1.2	186	-		360		0990485803589
-Freshprep Classic Egg Salad Sandwich	191	9.1	16.1	10.9	1.7	1.7	2.2	335	-		230		0990485800557
+Freshprep Classic Egg Salad Sandwich	191	9.1	16.1	10.9	1.7	1.7	2.2	335	-		230		0990485800557	sandwich:230
 Freshprep Coconut Ginger Shrimp Bowl	175	10.1	16.9	7.9	4.8	1.7	1.7	203	-		355		0990485804371
 Freshprep Creamy Dill Steelhead	129	9.6	12.9	4.2	3.5	1.6	1.6	125	-		425		0990485802247
 Freshprep Creamy Horseradish Steelhead	153	7.3	16.5	6.4	4.2	2.6	1.1	160	-		425		0990485801943
@@ -117,8 +117,8 @@ Freshprep Holiday Cranberry Chicken And Gravy	157	9.7	13.3	7	7.2	2	3.6	229	-		44
 Freshprep Hot Honey Greek Chicken	200	12.6	11.1	12.1	7.1	1.8	2.4	197	-		380		0990485803992
 Freshprep Italian Sage Butter Chicken Breast	129	10.4	9	6.6	1.6	2.2	2.7	219	-		365		0990485804401
 Freshprep Korean Braised Short ribs	251	12.6	19.8	12.9	9.4	1.6	4.8	811	-		435		0090485801929
-Freshprep Korean Style Veggie & Rice and Noodle Bowl With Gochujang Sesame Tofu	157	8.6	17	6.8	5.4	1.6		211	-		370		0990485802605
-Freshprep Lemon Chicken Bowl	142	10.7	7.9	7.9	6	2.2	2.5		-		365		0990485803671
+Freshprep Korean Style Veggie & Rice and Noodle Bowl With Gochujang Sesame Tofu	157	8.6	17	6.8	5.4	1.6		211	-		370		0990485802605	bowl:370
+Freshprep Lemon Chicken Bowl	142	10.7	7.9	7.9	6	2.2	2.5		-		365		0990485803671	potion:365
 Freshprep Lemon Thyme Chicken Breast w Carrot Mash and Zucchini	195	9.6	5.9	14.4	4.8	1.3			-		375		0990485801653
 Freshprep Lemongrass Pork Stir Fry	155	8.9	18.6	5.2	4.9	0.9	1.6	362	-		425		0990485801431
 Freshprep Mandarin Salad	136	4.3	11.3	9	5.8	2.6		133	-		345		0990485800823
@@ -129,7 +129,7 @@ Freshprep Meatballs & Whipped Feta	179	8.3	6.2	12.9	2.1	1.4	6.9	260	-		420		0090
 Freshprep Mediterranean Shrimp Ratatouille	98	8.6	7.2	4.2	4.7	1.9	1.2	242	-		430		0090485804364
 Freshprep Mexican Pork Burrito Bowl	128	8.2	8.5	7.5	3.8	2.2	1.8	270	-		400		0990485803848
 Freshprep Miso-Glazed Steelhead	146	9.4	17.3	4.4	4.7	1.5	0.6	158	-		405		0990485802841
-Freshprep Olive Oil & Herb Focaccia	253	9.3	48	2.7	0	1.3	0.5	533	-		75		0090485802001
+Freshprep Olive Oil & Herb Focaccia	253	9.3	48	2.7	0	1.3	0.5	533	-		75		0090485802001	loaf:375
 Freshprep Orchard Salad	204	4.4	12.2	16.3	7	2.2	3	126	-		270		0990485800854
 Freshprep PB & J Protein Yogurt Cup	219	15.6	12.2	12.2	7.4	1.5	3	126	-		270		0990485803381
 Freshprep Panko Crusted Cod & Potatoes	239	9.6	12.4	17.2	0.6	1.1	1.4	82	-		355		0990485803213

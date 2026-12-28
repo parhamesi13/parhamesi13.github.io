@@ -1,6 +1,6 @@
-Oatbox Avoine Barista	64	0.8	8.4	2.8	2.8	0.4	0.2	44	3	1100 340	250	1	0836665000716
+Oatbox Avoine Barista	64	0.8	8.4	2.8	2.8	0.4	0.2	44	3	1100 340	250	1	0836665000716	cup:250
 Oatbox Oat Bar Blueberry Organic	375	8.3	66.7	10.4	12.5	20.8	1.2	62	4	440			0628055843757
-Oatbox Granola Dark Chocolate Fusion	400	12.7	61.8	12.7	14.5	9.1	2.7	136	-		55		0628055843177
+Oatbox Granola Dark Chocolate Fusion	400	12.7	61.8	12.7	14.5	9.1	2.7	136	-		55		0628055843177	cup:110
 Oatbox Almond Butter and Blueberry Granola	400	12.7	61.8	12.7	12.7	9.1	1.8	173	3				0836665000150
 Oatbox Maple and Pecans Oatmeal	400	15	65	10	15	10	1.2	75	4		40		0836665000044
 Oatbox Barre d'avoine Double choco	333	8.3	66.7	8.3	16.7		0.2	62					0628055843740
@@ -9,7 +9,7 @@ Oatbox Coconut and Cocoa Granola	455	10.9	56.4	21.8	12.7	9.1	9.1	173	3				083666
 Oatbox Organic vanilla bar	375	8.3	66.7	12.5	12.5	16.7	1.7	62	-				0628055843818
 Oatbox White Chocolate and Raspberry Granola	400	10.9	61.8	12.7	12.7	7.3	3.6	173	-		55		0628055843146
 Oatbox Instant oatmeal	400	12.5	67.5	10	17.5	10	3.8		-		40		0628055843122
-Nature's path, fruit juice sweetened millet rice cereal with oatbran	400	13.3	73.3	6.7	13.3	10	0	383	3		30		0058449770077
+Nature's path, fruit juice sweetened millet rice cereal with oatbran	400	13.3	73.3	6.7	13.3	10	0	383	3		30		0058449770077	cup:40
 Oatbox Original Fortified Oat Beverage	56	1.2	8.4	1.8	2	0	0.2	42	3	1100 340	250	1	0836665000709
 Oatbox Barre d’avoine Cacao et framboise	333	8.3	70.8	8.3	16.7	20.8	1.2	62					0628055843719
 Oatbox Overnight Oats	400	15	65	10	12.5	15	1.2	2	4	440	40		0628055843009
@@ -23,15 +23,15 @@ Oatbox Overnight Oats Almond Butter & Cherry	157	7	21	5	7	4	1	80	-				0628055843
 Oatbox Overnight Oats Field Berries	400	15	65	10	12.5	12.5	1.2		-				0628055843030
 Oatbox Salted Caramel Granola	418	12.7	60	16.4	12.7		8.2	273	-				0628055843139
 Oatbox White Chocolate and Coffee Granola	418	10.9	60	14.5	14.5		9.1		-				0628055843184
-Oatbox Non-dairy beverage	64	0.8	8.4	2.8	2.8	0.4	0.2	44	-		250	1	0836665000785
+Oatbox Non-dairy beverage	64	0.8	8.4	2.8	2.8	0.4	0.2	44	-		250	1	0836665000785	cup:250
 Tesco Oatbran	369	15.1	46.9	10	1.3	15.6	1.6	4	1		40		5057753924881
 Country Hearth Oatbran with a touch of honey	438	6.2	62.5	15.6	25	6.2	6.2	469	-		16		0070733782634
 Oatbedient Oat M!lk Barista	53	1	7.6	2.1	2.3	0.2	0.3	17	-		100	1	9551014092013
 Oatbox Mixed Berries Instant Oatmeal	400	15	70	7.5	17.5		1.2		-				0628055843092
 Oatbox Overnight Oats Chia, Maca and Hemp with Protein	400	27.5	55	11.2	10	10	1		-				0836665000075
 Oatbox Strawberry Banana Kid's Snack Bar	333	8.3	70.8	6.2	16.7	16.7	1.2	62	-				0628055843733
-Oatbox Gruau Frigo Protéiné	385	18.5	58.5	10.8	10.8	16.9	0.8	15	-		65		0836665001157
-Summerhill Market Oatbran Sesame Sticks	560	10	44	40	0	4	6	1120	-		50		0056647155764
+Oatbox Gruau Frigo Protéiné	385	18.5	58.5	10.8	10.8	16.9	0.8	15	-		65		0836665001157	cup:130
+Summerhill Market Oatbran Sesame Sticks	560	10	44	40	0	4	6	1120	-		50		0056647155764	cup:100
 Oatbox Birthday Cake Granola	455	10.9	56.4	21.8	12.7	9.1	9.1	173	-				0836665000037
 Oatbox Blueberry bar	417	8.3	66.7	12.5	12.5	16.7	1.7	62	-				0628055843863
 Oatbox Carrot Cake Granola	400	10.9	63.6	10.9	12.7	9.1	1.8	191	-				0836665000020
@@ -42,7 +42,7 @@ Oatbox Overnight Oats Mango and Coconut	425	15	60	15	10	12.5	7.5		-				083666500
 Oatbox Pecan, Cranberry and Spices Oatmeal	400	15	67.5	11.2	17.5	10	1.2		-				0836665000068
 Oatbox White Chocolate & Espresso Oatmeal	425	12.5	67.5	12.5	20	7.5	5	50	-				0836665000129
 Oatbox White Chocolate and Pumpkin Spice Oatmeal	425	12.5	65	12.5	17.5	10	5		-				0836665000112
-Lindt Lindor Dark Oatbased	500	2.8	38.9	36.1	30.6	0	36.1	28	-		36		0743434018356
-Oatbox Strawberry & Cranberry Oat Bar	375	12.5	60	11.2	17.5	12.5	1	138	-		40		0628055843429
+Lindt Lindor Dark Oatbased	500	2.8	38.9	36.1	30.6	0	36.1	28	-		36		0743434018356	ball:12
+Oatbox Strawberry & Cranberry Oat Bar	375	12.5	60	11.2	17.5	12.5	1	138	-		40		0628055843429	bar:40
 Oatbox pear and datr	350	17.5	55	10	20	10	1	212	-				39454454
 Oatbran sesame sticks	560	10	44	40	0	4	6	1120	-				0055144444043

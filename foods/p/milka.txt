@@ -8,16 +8,16 @@ Milka hazelnut	552	7.2	52	34	51	2.9	17	100	4				7622202262630
 Milka Chocolate	557	7.6	51	35	49	3.2	17	96	4		90		7622202257421
 Milka Darkmilk	536	7.3	51	33	49	5.3	20	44	-				7622201823825
 Milka Mmmax Whole Hazelnuts	560	7.9	48	36	47	3.5	16	92	4				7622210703569
-Milka crema cherry	513	4.3	61	28	58	1.1	16	87	4	322 330 420 440	20		7622201098544
+Milka crema cherry	513	4.3	61	28	58	1.1	16	87	4	322 330 420 440	20		7622201098544	square:6.7
 Milka Choco Supreme	533	6.7	56	31	43	2.8	18	112	4	322 500	30		7622300292508
 Milka Choco & Cake	428	5.5	56	21	30	1.4	4.1	230	4	415 422 450 472b 475	35		7622300784751
 Milka oreo	559	5	56	35	50	0.2	19	180		500 503	20		7622210834751
-delikatna pianka z alpejskiego mleka oblana czekoladą Milka	427	3.4	55	22	44	1.8	10	47	4	1103 202 330 406 420 476	22		7622202295539
+delikatna pianka z alpejskiego mleka oblana czekoladą Milka	427	3.4	55	22	44	1.8	10	47	4	1103 202 330 406 420 476	22		7622202295539	bar:11
 Milka Bubbly Alpine milk	541	6.5	56	32	54	2.3	19	108	4	322 476			7622210369444
 Milka Trio chocolat	540	5.8	58	31	57	2	19	136	4	322	40		7622210999078
 Milka noisette	549	7.5	53	34	51	2.8	16	128	4	322			7622210999139
 Cookies Milka Choco Moo	494	7.6	67	21	28	2.1	11	272	4	322 330 472e 476 500 503	13		7622210405302
-Mondelez Schweiz Milka Choco Mini Stars	509	7.1	63	25	35	2	11	244	4	330 476 500 503	38		7622300441715
+Mondelez Schweiz Milka Choco Mini Stars	509	7.1	63	25	35	2	11	244	4	330 476 500 503	38		7622300441715	cookie:6.2
 Milka chocolate Hazelnuts	551	7.2	52.1	34.1	50.9	3	17.4	0	4	322	17		4025700001023
 Milka Czekolada Mleczna	540	6.7	57.3	31.3	55.3	2	19.3	0	4	322	15		7622202262463
 Milka Choco Cookies	496	6.3	63	24	34	1.7	13	312	4	322 450 500	28		7622300356767
@@ -27,10 +27,10 @@ Milka aux noisettes	552	3.8	57	34	57	2.1	5.7	72	4	322	15		7622201515492
 Milkadamia Unsweetened Vanilla Macadamia Milk	17	0.4	0.4	1.5		0.4	0.2	46	4	322 410 418	240	1	0858045004510
 Milka Lait Melk Praliné Croquant	546	6.5	55	32	53	2.8	15	80	-				7622202256509
 Milka au lait du pays alpin	539	6.5	57	31	55	2.3	19	112	4	322	17		7622210720566
-milka Alpenmilch	539	6.5	57	31	55	2.3	19	112	4		15		7622202257124
-Milka 100% ALPINE MILK Chocolat au Lait, 100% au Lait CH	539	6.5	57	31	55	2.3	19	110	4	322	28		7622202257759
+milka Alpenmilch	539	6.5	57	31	55	2.3	19	112	4		15		7622202257124	sor:15
+Milka 100% ALPINE MILK Chocolat au Lait, 100% au Lait CH	539	6.5	57	31	55	2.3	19	110	4	322	28		7622202257759	piece:7
 Milka Chips Ahoy!	564	5	55	36	50	1.6	21	108	4	322 341 500 503	20		7622210269249
-Milka Choc&Choc	454	5.6	58	22	40	1.6		232	4	422 450 471 475 476 500	25		7622210413147
+Milka Choc&Choc	454	5.6	58	22	40	1.6		232	4	422 450 471 475 476 500	25		7622210413147	cookie:25
 Milka Tablette Noisette	563	8.2	47	37	45	3.7	16	88	4	322	17		3045140118502
 Milka MMMAX Oreo	557	4.8	56	34	48	1.6	19	152	4	524			7622210750495
 Milka Choco Moo 200 gr	495	6.9	68	21	34	2	11	272	4	322 330 476 500 503	13		7622300503079
@@ -48,7 +48,7 @@ Milka Chocolate Hazelnut Ice Cream Bar	358	4.4	32	23	28	1.9	14	76	4	410 412 476	
 Milka Pralina Chocolate	366	4.3	36	22.4	0	1.6	14.2	164	-		90	1	5900130040387
 Milka Tablette au chocolat au lait	539	6.5	57	31	55	2.3	19		-		100		0045400041512
 Milka Alpine Milk Chocolate Assortment	545	5.6	57	32	55	1.4	18	122	-				7622202338335
-Milka Bubbly White	535	5.5	60	30	59	1.2	18	106	4	322 476	95		7622210369543
+Milka Bubbly White	535	5.5	60	30	59	1.2	18	106	4	322 476	95		7622210369543	bar:95
 Pl Milka	508	6.2	57	28	53	3	15	88	4		17		3045140280902
 Milkadamia Barista Macadamia Milk	33	0.4	3.3	1.9	2.9		0.4	44	4	322 418	240	1	0858045004442
 Milka mliječna	530	6.3	59	29	58		18	148	4				7622300424695
@@ -57,19 +57,19 @@ Milka Chocolate bar	540	6	60	30	58	2	18	160	-				7622300133894
 Milka Cake and choc	423	5.4	56.5	21	31	1.5	4.1	292	4	322 415 422 450 472b 475	35		7622210943286
 Milka Schokolade Schneewunder	561	5.2	56	35	49	1.2	19	144	-				7622201131050
 Milka DarkChoco Wafer ricoperto di cioccolato fondente	540	6.3	55.7	33.3	36.7	5.7	19		-				7622202873492
-Milka Alpine milk chocolate	533	6.7	60	30	56.7	3.3	20	117	-		30		0070221003333
+Milka Alpine milk chocolate	533	6.7	60	30	56.7	3.3	20	117	-		30		0070221003333	piece:3.8
 Milkadamia Unsweeteneded Barista Macadamia Milk	19	0.4	0.4	1.7	0	0.4	0.2	52	4	322 410 418	240	1	0858045004923
-Milka negro	396	7.3	57.1	14.3	45.7	1.7	8.3	273	-		70		7622202370021
-Milka MMMAX Crunchy Biscoff Creme with Wafer	557	4.9	57	34	46	1.4	19	149	-		30		7622202365027
+Milka negro	396	7.3	57.1	14.3	45.7	1.7	8.3	273	-		70		7622202370021	alfajor:70
+Milka MMMAX Crunchy Biscoff Creme with Wafer	557	4.9	57	34	46	1.4	19	149	-		30		7622202365027	piece:7.6
 Milka Alpine Chocolate	540	6.5	57.6	30.9	54	3.6	19.1	112	4		28		7622202257841
 Milka Zartbitter Extra cocoa	557	7.6	47	36	44	5.5	22	76	4		17		7622200006472
 Milka Darkmilk Kakao Splitter	556	5.8	49	36	48	0.2	22	28	4				7622201107932
-Mills 100% ALPINE MILK CHOCOLATE Milka SUSTAINABLY SOURC	560	7.9	48	36	47	3.5	16	86	4	322	28		7622202257780
+Mills 100% ALPINE MILK CHOCOLATE Milka SUSTAINABLY SOURC	560	7.9	48	36	47	3.5	16	86	4	322	28		7622202257780	piece:7
 Milka Jacobs cappuccino choco	414	6.5	69	11	52	4.7	10		-				8711000680162
 Milka Schokolade Weihnachts-Geschenk	540	5.6	57	32	53	1.7	17	124	4	471 500 501 503 524			7622201139568
 Milka Oreo Strawberry Flavour	518	5.7	61	27	50	2.1	16	208	4	500 501 503 524	18		7622201637989
 Milka Raspberry creme	508	4.3	59	28	57	1.2	16	88	4	120 322 330 420 440 476			7622300530518
-Milka Haselnuss	567	6.7	56.7	33.3	50	3.3	16.7	100	4	322	30		0070221003319
+Milka Haselnuss	567	6.7	56.7	33.3	50	3.3	16.7	100	4	322	30		0070221003319	piece:3.8
 Milka darkmilk Haselnuss	551	8.1	46	36	45	5.7	18	40	4				7622201814007
 Milkadamia Creamy Macadamia Milk	25	0.4	2.9	1.5	2.5	0.3	0.2	46	4	322 410 418	240	1	0858045004282
 Milka Naps	530	6.6	58.5	29.5	58	1.8	17.5	170			100		7622300295127
@@ -77,12 +77,12 @@ Milka chocolate tablet milk	535	6.5	58.5	29.5	58	1.9	17.5	172	4	322	100		4025700
 Milka Luflee Caramel	505	5.4	61	26.5	58.5	1.5	15.5	160			100		7622210040671
 Milka Wholenut	565	8	50.6	37.1	46.4	3.7	16	89	-				7622202286476
 Milka tuc	515	6.6	61	26	50	2.9	15	328	4	223 322 476 500 503	35		7622210286123
-Milka Dark Chocolate Confection	571	7.1	52.4	35.7	42.9	4.8	21.4	107	4	322	42		0070221003210
-Milka Milk And White Chocolate Confection	550	7.5	60	30	57.5	2.5	17.5	178	4	322	30		0070221003388
-Milka Raisins & Nuts	500	7.1	59.5	26.2	57.1	2.4	14.3	119	4	322	42		0070221003326
+Milka Dark Chocolate Confection	571	7.1	52.4	35.7	42.9	4.8	21.4	107	4	322	42		0070221003210	section:4.2
+Milka Milk And White Chocolate Confection	550	7.5	60	30	57.5	2.5	17.5	178	4	322	30		0070221003388	piece:6
+Milka Raisins & Nuts	500	7.1	59.5	26.2	57.1	2.4	14.3	119	4	322	42		0070221003326	section:4.2
 Milka Alpenmilch schokolade & lu kekse	516	6.4	62	26	50	1.6	15.2	240	4	322 450 476 500 503 524	17		0891128148183
 Tassimo Milka Hot Chocolate Beverage	375	12.5	58.3	10.4	54.2	4.2	6.2	635	4	322 950 955	24		0043000033425
-Milka Erdbeer strawberry	545	6.1	57.6	33.3	57.6	0	18.2	91			33		0070221003340
+Milka Erdbeer strawberry	545	6.1	57.6	33.3	57.6	0	18.2	91			33		0070221003340	piece:6.6
 Milka White Chocolate	548	4.8	64.3	28.6	61.9		19	155	4	322			0070221003364
 Milkadamia buttery spread	714	0	0	78.6	0		42.9	643	4	322			0858045004718
 Milka Choco and cookie	544	7.5	54.1	31.5	45		17.4	390	-				0891128145205
@@ -91,10 +91,10 @@ Milka, alpine milk chocolate, cherry cream	516	4.4	58	29.2	56	1.2	16.4	1000	4	32
 Milka chocolate bar oreo 1x3.52 oz	576	6.1	57.6	36.4	45.5	3	21.2	197	4	322 500 501	33		0070221009915
 Milka	514	5.4	48.6	25.7	43.4		14.3		-				7622204279438
 Milka Chocolate Flavor Mousse	379	4.3	70.7	8.6	52.1	1.4	4.3	43	-				0891128141115
-Milka Milk chocolate topped biscuit	366	3.4	69	6.9	51.7	1.4	3.4	138	-		29		0891128141139
+Milka Milk chocolate topped biscuit	366	3.4	69	6.9	51.7	1.4	3.4	138	-		29		0891128141139	biscuit:14.5
 Milka oreo sandwich	516	6	59.8	27.7	48.9	2.2	15.8	598	-				0891128148329
 Milka Cookie sensations	514	4.1	60	28	38	2	9.8		-		156		11181202
-Milka Oreo White Chocolate	562	4.4	59	34	53	0.5	19	380	-		100		0891128143317
+Milka Oreo White Chocolate	562	4.4	59	34	53	0.5	19	380	-		100		0891128143317	pc:6.7
 Milka Srawberry Cheesecake	529	5.4	60.1	29.4	48	1.2	16.8	480	-				0891128145236
 Milka choco covered biscuit	456	6	56	22.4	40	1.6	8.8	192	-				0891128141504
 Milka Extra	556	9.5	48	35	46	4.5	15	0	-				7622201722036

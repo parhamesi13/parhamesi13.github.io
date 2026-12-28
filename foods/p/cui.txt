@@ -1,6 +1,6 @@
 Tipiak Couscous Sachet Cuisson	360	13	72	1.1	0.4	3.7	0.3	0	1				3165440006702
-Cassegrain Ratatouille cuisinée à la provençale	72	1.3	5.7	4.1	5.5	3.4	0.6	319	3		380		3083681095296
-Belsoy Cuisine Bio Organic	200	0	6.7	16.7	6.7		3.3	67	4	322 412	15	1	0674491111752
+Cassegrain Ratatouille cuisinée à la provençale	72	1.3	5.7	4.1	5.5	3.4	0.6	319	3		380		3083681095296	can:380
+Belsoy Cuisine Bio Organic	200	0	6.7	16.7	6.7		3.3	67	4	322 412	15	1	0674491111752	tbsp:15
 Herta Jambon cuit supérieur	113	22	0.8	2.4	0	0	1	550	4	300	35		3154230810131
 Céréal Bio Lentilles cuisinées, riz & soja	153	6.4	13	6.4	1.6	8.9	1.1	288	4		250		3175681170872
 Cassegrain Courgettes cuisinées avec tomates et oignons à l'huile d'olive vierge	63	1.7	7.3	2.5	6	2.1	0.4	300	3		180		3083681094459
@@ -19,7 +19,7 @@ Milky Food Professional Fromage fondu Tartine & Cuisson	298	7	9	26					3				6111
 Bonne Maman Biscuits A La Cuillere	371	8.5	74	4.3	56	0.9	1.3	204	4		8		3178530404678
 Sea Cuisine Tortilla Crusted Tilapia	188	15.2	11.6	8	0.9	0	1.3	518	4	330 450 500	112		0079300011962
 Céréal Bio Le tofu cuisiné pesto & graines de courge	204	14	7.8	12	2.2	4.4	2.2	400	3				3175681292840
-Lidl Produit à base de viande de poulet traité en solution, cuite	118	18	2	4	1	0	2	630	4	250 262 326 407 450	10		4056489555056
+Lidl Produit à base de viande de poulet traité en solution, cuite	118	18	2	4	1	0	2	630	4	250 262 326 407 450	10		4056489555056	slice:10
 Jambon cuit	109	20	1.8	2.7	1.8		0.9	618					0775225020217
 Ratatouille cuisinée à la provençale d'aucy 380g	61	1.1	5.6	3.2	4.6	2.6	0.4	248	3		190		3017800510025
 Céréal Bio Tofu cuisiné Tomate, Mozzarella & Basilic	206	15	7.2	12	1.7	4.8	2.5	364	3		90		3175681292857
@@ -29,7 +29,7 @@ Barilla Tomates Cuisinées	68	1.3	6	4	5	1.5	0.4	400	4				8076809570596
 Goldium Crémeux Tartine & Cuisine	225	5.4	4.3	21	4.3	0.2	14	300	-				6111259092501
 Bjorg Avoine cuisine	79	0.6	3.5	6.7	0.5	1	0.6	72	4	412		1	3229820786865
 WeightWatchers Couscous Oriental légumes cuisinés et poulet	93	6.8	11	2.1	2.2	1.4	0.3	264	4		300		3248832940522
-Yves Veggie Cuisine Original Veggie Ground Round	198	29.8	26.4	1.7	3.3	9.9	0	893	4	412	55		0060822003016
+Yves Veggie Cuisine Original Veggie Ground Round	198	29.8	26.4	1.7	3.3	9.9	0	893	4	412	55		0060822003016	cup:165.2
 Cuisine Onion soup	67	4.6	6	3.2	2.1	1.1	2.1	270	-		285		0056409130299
 Fleury Michon Emincés de Poulet - 100% Cuisse	167	22	0.8	8.4	0.8		2	708	4	326	75		3095758913013
 Bjorg Soja cuisine fluide	175	3.1	4.3	16	1.9	0.7	1.8	40	4	322 412		1	3229820134642
@@ -38,17 +38,17 @@ Cassegrain Poivrons cuisinés piment Espelette	70	1.5	8.2	3.2	6	1.4	0.6	396	3		1
 Regain Soja cuisine BIO 20 cl	188	2.8	5.7	17	2.1	0.3	1.9	40	4	322 407 415	100	1	3250391318445
 SAINT ELOI riz complet cuisson 10 mn étui 500gr	357	7.7	74.5	2.6	0	2.5	0.4	4	1		100		3250391418107
 Planta fin tartine et cuisson Doux	450	0.5	0.5	50	0.5	0	13	120	-		100		91219729
-Crazy Cuizine Mandarin Orange Chicken	186	9.3	25	5	10	0	0.7	357	4	407	140		0078139735162
+Crazy Cuizine Mandarin Orange Chicken	186	9.3	25	5	10	0	0.7	357	4	407	140		0078139735162	cup:140
 Panzani Pz sce tom cuis nat 425g f12	50	1.2	6.3	2	5.3	1.1	0.2	352	4		100		3038359011412
 Picard Ratatouille cuisinée	46	1.2	3.7	2.6	3.2	1.4	0.4	192	3		100		3270160114382
 Planta Fin Margarine tartine & cuisson	531	0.5	0.5	59	0.5		22	120	4	322 330 471	5		8719200254619
 Petit Navire Thon entier au naturel cuisson vapeur	114	26.4	0	0.9	0	0	0.3	400	3				3019080063505
 Chaussee aux Moines Fromage à pâte pressée non cuite au lait de vache pasteurisé	307	20	0	25	0	0	18	640	3	235	30		3114270400334
 Jaouda Crème Cuisson	190	2.5	4.5	18	0		12.7	0	4				6111242104617
-Teagle Matcha cuisine	545	45.5	18.2	27.3	0		27.3	91	-		11		0646223842463
+Teagle Matcha cuisine	545	45.5	18.2	27.3	0		27.3	91	-		11		0646223842463	scoop:11
 Bjorg Amande cuisine	92	1.2	1.7	8.7	1.5	1	0.8	36	4	322 412		1	3229820763729
 Laboratorios Almond S.l Coconut Milk Cuisine	110	1	2.2	10.8	0.7	0.3	10.2	16	4	412		1	8428532230092
-WestEnd Cuisine Chicken Skewers	132	21.1	2.6	3.1	0.9	0	0.9	605	4		114		0621588316804
+WestEnd Cuisine Chicken Skewers	132	21.1	2.6	3.1	0.9	0	0.9	605	4		114		0621588316804	skewer:57
 Courgettes cuisinées à la provençale d'aucy 380g	79	1.4	4.9	5.5	4.9	2.2	0.7	264	3				3017800509999
 St Hubert Oméga 3 Doux Tartine & Cuisson	468	0	0	52	0		15	168	4	160a 322	10		3366321051686
 Cassegrain Lentilles cuisinées	105	6.4	8.2	3.9	0.5	5.8	1.2	308	4	300 415	205		3083681037746
@@ -57,7 +57,7 @@ Raynal et Roquelaure Cassoulet toulousain, cuisiné à la graisse d'oie	123	8.9	
 Aubergines cuisinées à la provençale d'aucy 380g	72	1.1	5.1	4.6	5.1	2.7	0.6	236	3				3017800509968
 Fleury Michon Jambon cuit de qualité supérieure	115	22	0.4	2.8	0.4		1	525	4	250 301	40		3302740047121
 Riz Cuisine Bio Bjorg	202	0.6	18	14	1	1	1.1	60	4			1	3229820181431
-Lean Cuisine Tortilla Crusted Fish with rice, poblano peppers & corn in sour cream	142	6.6	20.4	3.5	1.8	0.9	0.9	195	4	160b 260 330 500 541	226		0013800447302
+Lean Cuisine Tortilla Crusted Fish with rice, poblano peppers & corn in sour cream	142	6.6	20.4	3.5	1.8	0.9	0.9	195	4	160b 260 330 500 541	226		0013800447302	package:226
 Fleury Michon Duo de poissons riz cuisiné sauce beurre citron	130	5	16	4.9	1.3	1.1	2	236	3		280		3302740084690
 Old El Paso Sauce à cuisiner Fajita	41	1.3	7.3	0.4	5.4	1.5	0.1	420	4	262 330 509	50		8410076470553
 Intermarché Jambon Cuit Supérieur Avec Couenne	145	20	1	7	0.5	0.5	2.5		-				3250393484780
@@ -74,7 +74,7 @@ Isola Bio Coco cuisine	173	1.4	3.3	17	1.6	0.4	15.6	20	4	412		1	8023678423409
 Yves Veggie Cuisine Veggie Meatballs	217	23.3	13.3	8.3	1.7		0.8	550	-				0060822000381
 La Mandorle Coco cuisine (6 % MG)	60	0.3	1.5	6	0.2		5.5	4	4	412		1	3760030726123
 Patak's Sauce de cuisson Tandoori	104	0.8	12	6.4	8	0.8	2.4	312	-		120		0069276175089
-Poitrine de dinde cuite Olymel	100	16.7	0	3.3			0.8	783	-		52		0057459573005
+Poitrine de dinde cuite Olymel	100	16.7	0	3.3			0.8	783	-		52		0057459573005	tranche:13
 Céréal Bio Cuisine riz et soja a l'espagnole	159	5.5	24	3.7	1.4	3.9	0.5	388	3		220		3175681204140
 The Bridge Bio organic avoine cuisine	98	0.5	7.7	7.2	0.6	0	0.9	40	4	322 412		1	8019428005001
 Picard Boulettes de viande cuites recette suédoise	243	14	7.7	17	0.8	0.2	6.7	520	3				3270160602148
@@ -92,14 +92,14 @@ Reflets de France 2 Saucisses de Montbéliard IGP À cuire	345	16	1.7	30	0.5		12
 Panzani sauce tomate cuisinee nat 650g f12	58	1.5	7.9	2	6.3	1.3	0.3	356	4				3038359011429
 Ratatouille cuisinée en Provence - Bocal 520g	79	0.9	6.7	5.1	5.9	1.5	0.6	280	4		130		3368956845869
 Cuisine Ibo Bouillon de poule	6	0.1	0.4	0.4	0		0.1	440	3	392			3609060004606
-Lean Cuisine Four Cheese Pizza	229	11.8	35.3	4.7	4.1	1.8	1.8	347	4	330 415	170		0013800047199
-Lean Cuisine Vermont White Cheddar Mac & Cheese	119	7.5	15.5	3.1	1.8	0.4	2	350	4		226		0013800366047
-Petite Cuisine Mozzarella Sticks	276	13.2	25	13.2	1.3	1.3	5.9	776	4	150a 160c 412 450 461 500	76		0050665624134
+Lean Cuisine Four Cheese Pizza	229	11.8	35.3	4.7	4.1	1.8	1.8	347	4	330 415	170		0013800047199	pizza:170
+Lean Cuisine Vermont White Cheddar Mac & Cheese	119	7.5	15.5	3.1	1.8	0.4	2	350	4		226		0013800366047	package:226
+Petite Cuisine Mozzarella Sticks	276	13.2	25	13.2	1.3	1.3	5.9	776	4	150a 160c 412 450 461 500	76		0050665624134	piece:25.3
 Bio Village Soja cuisine	186	3.3	2.4	17	2.3	1.2	1.9	0	4	322 407 415		1	3564707103251
-Explore Cuisine Organic Brown Rice Ramen Noodles	357	7.1	78.6	0	0	5.4	0	0	-		56		0855433008549
+Explore Cuisine Organic Brown Rice Ramen Noodles	357	7.1	78.6	0	0	5.4	0	0	-		56		0855433008549	z:2.8
 Heinz La sauce tomate cuisinée	73	1.1	9.3	3.5	6	0	0.4	364	4				8410066118700
 Picard Riz Basmati cuisiné aux petits légumes	132	2.2	20	5	0.3	0.5	0.6	156	3				3270160594993
-lean CUISINE CHICKEN TERIYAKI with broccoli, carrots and asian-style noodles in	100	6.6	14.9	2.9	3.3	1.2	0.4	241	4	150a	241		0013800136602
+lean CUISINE CHICKEN TERIYAKI with broccoli, carrots and asian-style noodles in	100	6.6	14.9	2.9	3.3	1.2	0.4	241	4	150a	241		0013800136602	package:241
 Herta Jambon Cuit Supérieur, Fumé	113	21	0	3.2	0	0	1.3	732	4	250 316	35		3154230809685
 Picard Céréales et quinoa cuisinés aux petits légumes	143	4.1	20	4.6	2.6	2.8	0.7	168	3		150		3270160591763
 Jardin Bio étic Lentilles Bio déjà cuites	114	8.6	16	0.6	0.2	5.1	0.1	116					3456300019476
@@ -132,34 +132,34 @@ Freshona Betteraves rouges, entières, cuites à la vapeur	44	2.3	7.2	0.5	6.7	0	
 Picard Riz cuisiné à l'italienne surgelé	103	1.9	17	2.6	2.5	1.5	0.3	212	3		150		3270160755721
 Madrange Mon Jambon Supérieur Cuisiné à l'os	109	21	0.7	2.5	0.7		1	760	4		40		3180940084272
 Ebly Blé Cuisiné à la tomate et au basilic	174	6.1	27	2.3	0.5	5.6	0.3	0	4	160c 330	110		3487400004390
-La Vie Tofu à Cuisiner	144	17	0	8.1	0	1.2	1.3	320	3		100		3770018078892
+La Vie Tofu à Cuisiner	144	17	0	8.1	0	1.2	1.3	320	3		100		3770018078892	bloc:100
 Marque Repère Tartine et cuisson Oméga3	450	0.5	0.5	50	0.5	0	13	160	4	160 202 270 322 471	10		3564700573631
-Explore Cuisine Organic Edamame & Mung Bean Fettuccine	339	42.9	37.5	6.2	5.4	21.4	0.9	0	1		56		0854183006027
-Lean Cuisine Sesame Chicken	149	5.9	22.4	3.9	5.9	0.8	0.8	345	4	336 500	255		0013800654557
+Explore Cuisine Organic Edamame & Mung Bean Fettuccine	339	42.9	37.5	6.2	5.4	21.4	0.9	0	1		56		0854183006027	z:2.8
+Lean Cuisine Sesame Chicken	149	5.9	22.4	3.9	5.9	0.8	0.8	345	4	336 500	255		0013800654557	package:255
 Picard Riz cuisiné a l'indienne	130	3.7	20	3.6	0.6	2.2	1.2	144	3		150		3270160873517
-Lean Cuisine Balance Bowls Marina Chicken & Broccoli	81	7.4	9.5	1.6	1.4	1.8	0.7	184	4	330	283		0013800240583
+Lean Cuisine Balance Bowls Marina Chicken & Broccoli	81	7.4	9.5	1.6	1.4	1.8	0.7	184	4	330	283		0013800240583	package:283
 Poisson croûte d'épices cuisinez facile	313	10	56	2.7	9	13	0.4	3160	4				3256225437221
 Cuisine Garbanzos Sin Sal Añadida	71	5.1	9.2	1.5	0.4	5.2	0.2	320	1		195		7807910036753
-Lean Cuisine Chicken Enchilada Suiza	118	4.3	20	1.8	2.4	0.8	0.8	231	4	160b 260 330 466 471	255		0013800171153
-Lean Cuisine Herb Roasted Chicken	80	8	7.5	2	1.8	0.9	0.4	257	4	150c 270 322 330 407 414 415	226		0013800166081
-Cuisine Adventures Green Chile Chicken Firecrackers	250	9.5	21.4	14.3	1.2	1.2	1.8	381	4	322 460	84		0056409404321
-Lean Cuisine Tex-Mex Rice & Black Beans	102	5	16.3	1.8	2.5	3.2	0.9	201		202 211 260 330	283		0013800810168
+Lean Cuisine Chicken Enchilada Suiza	118	4.3	20	1.8	2.4	0.8	0.8	231	4	160b 260 330 466 471	255		0013800171153	package:255
+Lean Cuisine Herb Roasted Chicken	80	8	7.5	2	1.8	0.9	0.4	257	4	150c 270 322 330 407 414 415	226		0013800166081	package:226
+Cuisine Adventures Green Chile Chicken Firecrackers	250	9.5	21.4	14.3	1.2	1.2	1.8	381	4	322 460	84		0056409404321	piece:28
+Lean Cuisine Tex-Mex Rice & Black Beans	102	5	16.3	1.8	2.5	3.2	0.9	201		202 211 260 330	283		0013800810168	package:283
 Carapelli huile d olive Ma cuisine	821	0	0	91	0		15	0	2			1	8002470033757
-Lean Cuisine Apple Cranberry Chicken	114	5.1	19.5	1.5	8.1	2.2	0.6	188	4	330	272		0013800553300
+Lean Cuisine Apple Cranberry Chicken	114	5.1	19.5	1.5	8.1	2.2	0.6	188	4	330	272		0013800553300	package:272
 Leader Price Jambon cuisiné à l'os / Cooked ham on the bone	138	20	1.8	6	0.9	0.9	2.4		-				3263859091224
 Sea Cuisine Tilapia	277	15.2	14.3	17.9	0.9	0.9	7.1	527	-		112		0035493003696
-Inspired cuisine Beef lasagne	138	6.5	13.8	5.9	0.5	1.7	2.9	315	4	415	333		4088600003665
+Inspired cuisine Beef lasagne	138	6.5	13.8	5.9	0.5	1.7	2.9	315	4	415	333		4088600003665	pack:1000
 Marque Repère Homard canadien entier cuit	87	19	0.6	0.9	0.5		0.2	480	3				3564706504578
 Cuisine L'angélique Farine Amaranthe	367	13.3	66.7	6.7	0	10	1.7	17			30		0004216100920
-Explore Cuisine Organic Black Soybean Spaghetti	341	40	40	7.1	5.9	22.4	1.8	0	1		85		0854183006454
+Explore Cuisine Organic Black Soybean Spaghetti	341	40	40	7.1	5.9	22.4	1.8	0	1		85		0854183006454	box:170
 Lac Brome 2 Cuisses De Canard Confites	260	26	2	16	0	0	4.5	470	3		100		0779207002536
-Yves Veggie Cuisine Veggie Pepperoni	150	23.3	6.7	1.7	3.3	3.3		867	4	343 412	30		0060822001166
+Yves Veggie Cuisine Veggie Pepperoni	150	23.3	6.7	1.7	3.3	3.3		867	4	343 412	30		0060822001166	slice:3
 Cuisine Adventures Spanakopita	289	8.8	31.6	15.8	1.8	2.3	4.4	316	4	1104 270 410 412 415 460	86		0770240451749
 Chef Georges Jambon cuit style maison	133	20	3.3	3.3	0		1	424	4				0055652075104
 Cuisine minceur Poulet grillé & légumes	71	5.2	8.5	1.7	1.4	1.4	0.7	278	4	270 407 415	212		0055000610605
-Explore Cuisine Organic Edamame Spaghetti	341	43.5	35.3	7.1	5.9	23.5	1.2	6	1		85		0854183006492
+Explore Cuisine Organic Edamame Spaghetti	341	43.5	35.3	7.1	5.9	23.5	1.2	6	1		85		0854183006492	box:170
 Sol Cuisine Chickpea Sweet Potato Burger	120	6	13	5	2	3	0.5	240	4	460	71		0628025019236
-Sol Cuisine Extreme Griller Burgers	141	12.7	11.3	5.6	1.4	4.2	0.7	352	4	150c 460	71		0628025019328
+Sol Cuisine Extreme Griller Burgers	141	12.7	11.3	5.6	1.4	4.2	0.7	352	4	150c 460	71		0628025019328	galette:71
 Yves Veggie Cuisine Organic chickpeas	88	4.8	12.8	1.6	0	4	0.2	100	3		125	1	0060822800288
 Cuisine camino Pepites De Chocolat	600	6.7	46.7	40	33.3	6.7	23.3	13			15		0752612240021
 Cuisine vie Bol poulet, Sésame et brocoli	154	9.5	20.9	4.5	5	3	0.7	249	4				0055000202107
@@ -168,7 +168,7 @@ duBreton Jambon blanc cuit classique	127	20	1.8	2.7	1.8		1.8	745	3				0775225035
 Cuisine Poirier Mayo & César	733	1.3	0	80	0	0	6.7	467	3		15	1	0817360000027
 Compliments Chocolat pour cuisson Sensation	536	7.1	60.7	28.6	42.9	1	17.9	0			28		0623682112344
 Fantino & Mondello Pancetta cuite originale	327	18.2	1.8	27.3	1.8		9.1	385		250 251 316			0629002070318
-Selection Jambon Cuit	109	16.4	5.5	1.8	0	0	0.7	655	4	250 262 326	55		0059749968928
+Selection Jambon Cuit	109	16.4	5.5	1.8	0	0	0.7	655	4	250 262 326	55		0059749968928	slice:13.8
 Haiku Riz Blanc Cuit Vapeur	170	3	35	1.8	2.5		0	0	-				0055789720748
 Pam Spray Baking cuisson imp	800	0	0	100	0		0	0					0064144040919
 Premiere Moisson Jambon blanc cuit	140	20	0	3	0		2	840	-				0029145126048
@@ -177,19 +177,19 @@ Yves Veggie Cuisine Mediterranean Harissa Veggie Sausages	210	24	11	8	3		0.5	740
 Cuisine Adventures Soupe à l’oignon	67	3.9	6	3.2	1.4	2	2.1	337	-		285		0056409123826
 Lay's Lays cuite au four	460	6	80	12	8		2	160	-				0060410044001
 Akita Sauce pour trompettes- Sauce à cuisson	133	0.7	33.3	0	26.7		0	200	-				0777915888053
-Charcuterie Fortin Jambon cuit a l ancienne	145	16.4	0	9.1	0	0	2.7	782	-		55		0628555001107
+Charcuterie Fortin Jambon cuit a l ancienne	145	16.4	0	9.1	0	0	2.7	782	-		55		0628555001107	slice:27.5
 Shirakiku Riz gluant cuit	152	2.9	34.8	0.2	0	0.5	0.1		-				0073505352592
 Sweet Shoppe Cuillères en chocolat	667	0	55.6	38.9	55.6		27.8	0	-				0667888105793
 Sol Cuisine Meatless Crispy Chik'n Bites with BBQ Sauce	225	16.2	20	10	1.2		1.2	412	-				0628025016419
-Yves Veggie Cuisine Veggie Chick'n Nuggets	240	16	17	13	1	4	1	710	-		100		0060822010007
+Yves Veggie Cuisine Veggie Chick'n Nuggets	240	16	17	13	1	4	1	710	-		100		0060822010007	nugget:20
 Barres tendres cuites au four	407	3.7	63	16.7	29.6	6.2	1.9	222					0816695000559
 Flocon d’avoine à cuisson	390	12	69	7	1	10	1.5	0	-				0772065340376
 2 Cuisses De Poulet De Grain Confites	160	18	0	10	0		2.5	340	-				0679205001022
 Barres tendres cuites au four aux pépites de chocolat	444	7.4	59.3	22.2	22.2		3.7	222	-				0816695000566
 Compliments Pepites de poulet pannés entierement cuites	245	9.4	22.6	13.2	0		1.9	396	-				0055742551709
 Cracker Barrel Macaroni et fromage cuit au four	318	12.9	44.7	10.6	4.7		5.3	894	-				0068100901351
-CuisChef Regular Thin Pizza Slices	267	6.7	50	4.2	1.7	1.7	0.5	467	-		60		0775225500047
-Cuisine Soleil Buckwheat Flour	333	13.3	71.1	3.3	2.2	8.9	0.7	11	-		45		0851424000011
+CuisChef Regular Thin Pizza Slices	267	6.7	50	4.2	1.7	1.7	0.5	467	-		60		0775225500047	crust:60
+Cuisine Soleil Buckwheat Flour	333	13.3	71.1	3.3	2.2	8.9	0.7	11	-		45		0851424000011	cup:180
 Eminces de jambon cuit orignal	91	14.5	0	2.7	0		0.9	855	-				0065305521018
 Great Value Mangue et cari sauce à cuisson	138	1.5	13.1	9.2	7.7	0.8	3.8	654	-				0628915829433
 Jambon blanc cuit	100	13.3	3.3	3.3	0		1	1100	-				0055652777282
@@ -198,11 +198,11 @@ Québon Crème à cuisson plus épaisse	50	0.3	1	5	0	0	3	27	-		15		0055872650655
 Ready Cuisine Ginger Beef	236	10.7	27.1	9.3	17.9	0.7	1.8	521	-		140		0628773109050
 Sauce de cuisson à la vodka	62	1.8	7.1	3.1	4.4		1.3	195	-				0677294991286
 Yves Veggie Cuisine Ancient Grains Veggie Chick'n Tenders	260	16	20	14	1		1	650	-		100		0060822010038
-Yves Veggie Cuisine Jumbo Veggie Dogs	118	19.7	5.3	1.3	1.3	1.3		632	-		76		0060822000701
-Canabec 2 Cuisses De Poulet À La Portuguaises	230	16	2	17	1	1	4	150	-		100		0877914002631
-Cuisine Du Domaine Lasagne Cochonne	160	11	8	10	2	1		20	-		100		0628719741009
+Yves Veggie Cuisine Jumbo Veggie Dogs	118	19.7	5.3	1.3	1.3	1.3		632	-		76		0060822000701	weiner:76
+Canabec 2 Cuisses De Poulet À La Portuguaises	230	16	2	17	1	1	4	150	-		100		0877914002631	g de viande:1
+Cuisine Du Domaine Lasagne Cochonne	160	11	8	10	2	1		20	-		100		0628719741009	pcs:100
 Cuisine Solutions Slices Grass-Fed Beef Sirloin	150	23	1	6	0	0	3	370	-		100		0217464036951
-Royal Jambon Cuit Haché	133	11.7	5	7.5	3.3	0	2.5	850	-		60		0061483011563
+Royal Jambon Cuit Haché	133	11.7	5	7.5	3.3	0	2.5	850	-		60		0061483011563	slice:30
 Chair de homard cuite	106	20	1.2	0.6	0	0	0	376	-				0067534003402
 Chocolat à cuire	591	4.5	54.5	40.9	45.5		27.3		-				0752612230039
 Cuites a la marmite saveur de chili doux et de creme sure	500	6	60	28	2		3	620	-				0623682124347
@@ -210,107 +210,107 @@ Nouilles cuites au four/saveur thaïlandaise	364	12.7	70.9	2.7	3.6		0.9	1727	-		
 Pain cuit sur la sole	24	0.9	4.7	0.3	0.4	0.2	0.1		-				0055078134812
 Poitrine de dindon cuite	109	20	3.6	0.9	0		0.4	891	-				0065137732835
 Saucise de porc non cuite	270	14	3	22	0		8	770	-				0627907096099
-Inspired Cuisine Peri Peri Chicken	109	10	12.1	1.9	1.2	1.7	0.2	1	4		319		4061461179137
-Nsp Red Cuisine ASIA GREEN GARDEN Japanese Style KATSU NOODLES V V	131	3.2	23.2	2.4	2.7	1.9	0.6	204	4		250		4061461612207
+Inspired Cuisine Peri Peri Chicken	109	10	12.1	1.9	1.2	1.7	0.2	1	4		319		4061461179137	pod:319
+Nsp Red Cuisine ASIA GREEN GARDEN Japanese Style KATSU NOODLES V V	131	3.2	23.2	2.4	2.7	1.9	0.6	204	4		250		4061461612207	box:250
 Biona Mild Odourless Coconut Oil Cuisine	900	0	0	100	0		86.5	0	2				5032722314382
-Life Cuisine Korean BBQ Style Beef Bowl	112	6.7	16.4	1.9	4.5	1.1	0.7	283	4	150c	269		0013800873958
+Life Cuisine Korean BBQ Style Beef Bowl	112	6.7	16.4	1.9	4.5	1.1	0.7	283	4	150c	269		0013800873958	package:269
 Snv Hauts de cuisse de poulet hallas	206	17	0.5	15	0.5		4.9	80					3571320022395
-Lean Cuisine Signature Swedish Meatballs with pasta in gravy	116	6.6	17.4	2.3	1.6	0.8	0.8	267	4	1400 150c 270 330 415	258		0013800188076
-Sea Cuisine Honey Chipotle Salmon	196	13.4	16.1	8	1.8	0.9	0.9	312	4	428 452 500	112		0035493014654
+Lean Cuisine Signature Swedish Meatballs with pasta in gravy	116	6.6	17.4	2.3	1.6	0.8	0.8	267	4	1400 150c 270 330 415	258		0013800188076	package:258
+Sea Cuisine Honey Chipotle Salmon	196	13.4	16.1	8	1.8	0.9	0.9	312	4	428 452 500	112		0035493014654	fillet:149.3
 L'etal Du Volailler Hauts de cuisse de poulet	208	16.9	0.5	15.5	0.5		7.3	120	-		100		20243616
-Cuisine Adventures French Onion Soup	70	4.2	6	3.5	1.8	0.7	2.1	256	4	150a 466	285		0056409124564
+Cuisine Adventures French Onion Soup	70	4.2	6	3.5	1.8	0.7	2.1	256	4	150a 466	285		0056409124564	soup:285
 Gourmet Finest Cuisine Pomodoro-Mozzarella Gnocchi	135	3.7	24	2.5	0.8	1	1	400	4	200 270 330	24		4068706678486
 Gourmet Finest Cuisine Vanille-Creme-Törtchen	554	6.7	56	34	42		17	160	4	322 503			4061458173346
-Innovasian Cuisine Tender beef and broccoli florets with a savory soy garlic sauce	86	5.1	14.2	1.8	10.7	1	0.5	457	4	129 150c 202 211 260 270 327 330 414 415 500	197		0695119120604
+Innovasian Cuisine Tender beef and broccoli florets with a savory soy garlic sauce	86	5.1	14.2	1.8	10.7	1	0.5	457	4	129 150c 202 211 260 270 327 330 414 415 500	197		0695119120604	cup:197
 Inspired Cuisine Macaroni Cheese	171	7.5	16.4	8.3	0.9	0.5	4.9	208	3		400		4088600402864
-Lean Cuisine Glazed Chicken	97	6.7	13.4	1.9	2.6	0.7	0.6	227	4	150c	269		0013800312518
+Lean Cuisine Glazed Chicken	97	6.7	13.4	1.9	2.6	0.7	0.6	227	4	150c	269		0013800312518	package:269
 Sea Cuisine SALMON Teriyaki Sesame	153	15.2	7.1	8.9	0	0	0.9	554	4		112		0035493014678
 Cuisine Avena Integral 100% Natural Tradicional	350	12.5	57.3	7.8	1	9.4	1.3	3	1		30		7807910037118
-Lean Cuisine CHICKEN PARMESAN with spaghetti in tomato sauce	123	7.1	14.3	2.9	2.6	1.3	1	253	4	330	308		0013800166074
-Lean Cuisine Signature Spaghetti with Meatballs in tomato sauce	104	6.3	16	1.7	1.9	1.5	0.6	249	4	1400 150c 270 330 338 363 414 415	269		0013800103901
-California Cuisine Signature Spinach & Mushroom Pizza	214	10.4	31.2	5.2	2.3	1.7	2.3	220	4	270 322 415	173		0013800135209
-Lean Cuisine Chicken Fettuccine	122	7.3	16	3.1	1.1	0.8	1.1	237	4	160b 270 407	262		0013800188038
-Lean Cuisine Classic Cheese Ravioli with tomato sauce	98	3.7	12.9	2.1	2.9	0.8	1.2	228	4	330 415	241		0013800166869
-Lean Cuisine Classic French Bread Pepperoni Pizza	209	10.8	31.1	4.7	3.4	1.4	1.7	446	4	160c 211 250 260 270 297 320 321 330 415	148		0013800151919
-Lean Cuisine Glazed Turkey Tenderloins with whipped sweet potatoes and dressing	114	5.5	17.3	2.4	9.4	1.2	0.4	208	4	150c 270 330 407 414 415	255		0013800172037
-Lean Cuisine Marketplace frozen sweet and spicy korean style beef	129	6	20.2	2.8	6	1.2	0.8	266	4	150c 363	248		0013800245694
-Lean Cuisine Pepperoni Pizza	235	12.4	34.7	5.3	3.5	1.8	2.1	424	4	160c 250 320 321 330 450	170		0013800047175
+Lean Cuisine CHICKEN PARMESAN with spaghetti in tomato sauce	123	7.1	14.3	2.9	2.6	1.3	1	253	4	330	308		0013800166074	package:308
+Lean Cuisine Signature Spaghetti with Meatballs in tomato sauce	104	6.3	16	1.7	1.9	1.5	0.6	249	4	1400 150c 270 330 338 363 414 415	269		0013800103901	package:269
+California Cuisine Signature Spinach & Mushroom Pizza	214	10.4	31.2	5.2	2.3	1.7	2.3	220	4	270 322 415	173		0013800135209	package:173
+Lean Cuisine Chicken Fettuccine	122	7.3	16	3.1	1.1	0.8	1.1	237	4	160b 270 407	262		0013800188038	package:262
+Lean Cuisine Classic Cheese Ravioli with tomato sauce	98	3.7	12.9	2.1	2.9	0.8	1.2	228	4	330 415	241		0013800166869	package:241
+Lean Cuisine Classic French Bread Pepperoni Pizza	209	10.8	31.1	4.7	3.4	1.4	1.7	446	4	160c 211 250 260 270 297 320 321 330 415	148		0013800151919	pizza:148
+Lean Cuisine Glazed Turkey Tenderloins with whipped sweet potatoes and dressing	114	5.5	17.3	2.4	9.4	1.2	0.4	208	4	150c 270 330 407 414 415	255		0013800172037	package:255
+Lean Cuisine Marketplace frozen sweet and spicy korean style beef	129	6	20.2	2.8	6	1.2	0.8	266	4	150c 363	248		0013800245694	package:248
+Lean Cuisine Pepperoni Pizza	235	12.4	34.7	5.3	3.5	1.8	2.1	424	4	160c 250 320 321 330 450	170		0013800047175	pizza:170
 Lean Cuisine Salisbury Steak with Macaroni & Cheese	97	7.8	10	2.6	1.1	0.7	1.3	260	4	150c 428	269		0013800166197
 Lean Cuisine Shrimp Alfredo with pasta and broccoli in garlic alfredo sauce	100	5.7	13.6	2.5	1.1	1.1	0.7	243	4	270 330 339 451 452	280		0013800834423
-Lean Cuisine Shrimp Scampi	124	5.7	17.7	3.2	1.4	0.7	1.1	233	4	450 452	283		0013800171320
-Lean Cuisine Supreme Pizza	218	10	34.1	4.7	3.5	1.8	1.5	324	4	160c 250 320 321 330 450	170		0013800047182
-Explore Cuisine Organic Black Bean Spaghetti	321	44.6	33.9	5.4	5.4	19.6	0.9	9	1		56		0854183006003
-Kid cuisine dino nuggets	192	4.9	25.3	7.8	4.9	2	1.4	265	4	306 322 412 420 450 471 500 503 955 965	245		0031000196776
-Lean Cuisine Signature Baked Chicken	102	5.7	12.3	3.3	1.2	0.8	1.4	275	-		244		0013800166890
+Lean Cuisine Shrimp Scampi	124	5.7	17.7	3.2	1.4	0.7	1.1	233	4	450 452	283		0013800171320	package:283
+Lean Cuisine Supreme Pizza	218	10	34.1	4.7	3.5	1.8	1.5	324	4	160c 250 320 321 330 450	170		0013800047182	pizza:170
+Explore Cuisine Organic Black Bean Spaghetti	321	44.6	33.9	5.4	5.4	19.6	0.9	9	1		56		0854183006003	cooked serving:56
+Kid cuisine dino nuggets	192	4.9	25.3	7.8	4.9	2	1.4	265	4	306 322 412 420 450 471 500 503 955 965	245		0031000196776	meal:245
+Lean Cuisine Signature Baked Chicken	102	5.7	12.3	3.3	1.2	0.8	1.4	275	-		244		0013800166890	package:244
 Cuisine Master Frozen Mackerel Fillet	190	21	5	9			4	65	-				18267389
-Inspired Cuisine BBQ Pulled Pork and Rice	116	7.6	16.3	1.9	5.3	1.5	0.5	142	4	150a	355		4061463069115
+Inspired Cuisine BBQ Pulled Pork and Rice	116	7.6	16.3	1.9	5.3	1.5	0.5	142	4	150a	355		4061463069115	pack:355
 Inspired Cuisine Chilli Chicken Miso Ramen	58	6.5	5.5	0.8	1	1.2	0.2	350	-		310		4061459060553
-Inspired Cuisine Mashed Potato	95	1.6	14.8	2.8	0.7	2.2	1.8	120	3		450		4061462449338
+Inspired Cuisine Mashed Potato	95	1.6	14.8	2.8	0.7	2.2	1.8	120	3		450		4061462449338	pack:450
 Inspired Cuisine Chicken & Chorizo Paella	84	9.1	8.7	1.6	2.2	2.3	0.5	169	4	250 301 392	356		4069365511480
-Inspired cuisine Chicken and prawn paella	167	13.2	12.4	6.8	1.6	1.2	0.5	179	3	250 252 392	380		4088600252315
-Inspired Cuisine Protein Jerk Chicken	121	8.1	16.9	1.9	3.2	2.2	0.3	106	-		356		4088600395975
+Inspired cuisine Chicken and prawn paella	167	13.2	12.4	6.8	1.6	1.2	0.5	179	3	250 252 392	380		4088600252315	pack:380
+Inspired Cuisine Protein Jerk Chicken	121	8.1	16.9	1.9	3.2	2.2	0.3	106	-		356		4088600395975	pack:356
 Inspired Cuisine Inspired Cusisine	234	10.2	36	5.1	6.1	1.9	1	130	-		100		4061464643703
 Birds Eye Green Cuisine 22 Chicken-Free Dippers	312	10	27	17	0.7	5.7	1.4	400	4	450 461 500			5000116126712
-Inspired Cuisine Sweet & Sour Chicken	95	8.2	11.9	1.4	3.8	0.9	0.2	144	4	150a	380		4061462108532
-Inspired cuisine Chicken jakafrezi	111	6.2	13.2	3.4	1.7	1.4	0.5	249	4	160c	400		4088600068657
+Inspired Cuisine Sweet & Sour Chicken	95	8.2	11.9	1.4	3.8	0.9	0.2	144	4	150a	380		4061462108532	pack:380
+Inspired cuisine Chicken jakafrezi	111	6.2	13.2	3.4	1.7	1.4	0.5	249	4	160c	400		4088600068657	pack:400
 Biona Mild Coconut Oil Cuisine	900	0	0	100	0		86.5	0	2				5032722313590
 Franprix Jambon cuit supérieur	114	21.2	0.5	2.8	0	0	1	736	4	250 316			3263859541613
 Inspired Cuisine Cauliflower Cheese	79	5.1	5.2	3.8	2.9	1.7	2.5	250	3	502	200		4088600046020
 Explore Cuisine Organic Chickpea Fusilli	357	19.6	62.5	3.6	3.6	10.7	0	27	3		56		0854183006270
-Lean Cuisine Butternut Squash Ravioli	89	5.7	17.5	2.1	7.9	1.8	0.9	214	4		280		0013800144065
+Lean Cuisine Butternut Squash Ravioli	89	5.7	17.5	2.1	7.9	1.8	0.9	214	4		280		0013800144065	package:280
 Sea cuisine Pineapple Chili, Glazed Cod	97	15.9	4.4	1.8	2.6	0	0.9	212	4	296 415 428 460 500	113		0035493003290
 Aldi Inspired Cuisine Large Chicken & Vegetable Spring Rolls	194	6.1	22.6	8.5	4.1	1.9	1.5	743	3		54		4088600483481
-Crazy Cuisine Mandarin Orange chicken	179	9.3	22.9	5.7	10.7	0.7	1.1	379	4	407	140		0078139735186
+Crazy Cuisine Mandarin Orange chicken	179	9.3	22.9	5.7	10.7	0.7	1.1	379	4	407	140		0078139735186	cup:140
 Cuisine Adventures Brie & Berries Phyllo Bites	250	8	33	13.6	10.2	1.1	4.5	341	4	460	88		0056409413248
 Cuisine Queso Mozzarella Rallado Light	190	31.5	0.9	6.8	0.9		3.1	359		509	100		7758759000422
 Joseph's Mediterranean Cuisine Taboule Salad	180	2	13	13	2	3	1.5	450		330			0712462001128
-Lean Cuisine Fried Chicken with Mashed Potatoes gravy and corn	111	5.1	13.5	4	1	0.7	1	273	4	100 1400 150c 160b 270 325 330 331 339 340 407 414 450 500	297		0013800427847
+Lean Cuisine Fried Chicken with Mashed Potatoes gravy and corn	111	5.1	13.5	4	1	0.7	1	273	4	100 1400 150c 160b 270 325 330 331 339 340 407 414 450 500	297		0013800427847	package:297
 Lean Cuisine Mac & Cheese With Broccoli	83	5.1	12.6	1.6	2	2	0.8	186	4		253		0013800293640
 Lean Cuisine Mediterranean Style Chicken Gyro	206	9.4	29.4	5.9	1.8	1.2	2.1	306	4		170		0013800319173
-Lean cuisine, chicken with peanut sauce	114	8.2	13.7	2.8	4.3	1.2	0.6	235	4	260 330	255		0013800101549
+Lean cuisine, chicken with peanut sauce	114	8.2	13.7	2.8	4.3	1.2	0.6	235	4	260 330	255		0013800101549	package:255
 Life Cuisine Meatlovers Zoodles Bowl	112	5.8	5.8	7.1	2.4	1.4	3.1	269	4	160c 250 320 321 330 452			0013800654731
 Mon Cuisine Beef stuffed cabbage	81	3.5	9.5	3.2	7.1	1.1	1.2	152	4	150c 330	283		0051328705535
-Sea cuisine Sweet Bourbon Salmon	217	20	5	13.3	4.2	0.8	2.9	358	4	150a	120		0079300868689
+Sea cuisine Sweet Bourbon Salmon	217	20	5	13.3	4.2	0.8	2.9	358	4	150a	120		0079300868689	fillet:120
 Cuisine Pan Integral Grano Entero con masa madre	251	10.8	42.8	4.1	3.7	5.1	1.2	382	4	150 200 270 282 341 471 481 517	59		7807910047964
-Lean Cuisine Comfort Cravings Chicken Fried Rice	122	6.7	19.2	3.9	1.2	0.8	1	259	4	150a 330 415	255		0013800552396
-Lean Cuisine Garlic Sesame Asian-Style Noodles With Beef	240	16	35	4.5	9	2	2	510	4	150c	226		0013800332721
+Lean Cuisine Comfort Cravings Chicken Fried Rice	122	6.7	19.2	3.9	1.2	0.8	1	259	4	150a 330 415	255		0013800552396	package:255
+Lean Cuisine Garlic Sesame Asian-Style Noodles With Beef	240	16	35	4.5	9	2	2	510	4	150c	226		0013800332721	package:226
 Sea Cuisine Citrus Herb Salmon	214	20.5	4.5	10.7	3.6	0	2.2	295	4		112		0035493014623
-Lean cuisine White meat chicken, garlic, spinach, caramelized onions & parmesan	159	6.2	18.6	7.1	2.6	1.8	1.8	381	4	460	113		0013800556677
+Lean cuisine White meat chicken, garlic, spinach, caramelized onions & parmesan	159	6.2	18.6	7.1	2.6	1.8	1.8	381	4	460	113		0013800556677	wrapper:113
 Inspired Cuisine Protein Chicken Tikka Masala	106	7.9	12.5	2.4	2	1.4	0.8	164	4	160c	380		4061462108518
 Sea Cuisine Asian Grill Rubbed Salmon	219	19.2	5.4	12.9	4.5	0.4	2.7	393	4		224		0035493014616
-Cuisine Adventures SPANAKOPITA Spinach & feta phyllo triangles	235	8.2	23.5	12.9	1.2	1.2	3.5	341	4	160b 270 460	85		0770240000107
+Cuisine Adventures SPANAKOPITA Spinach & feta phyllo triangles	235	8.2	23.5	12.9	1.2	1.2	3.5	341	4	160b 270 460	85		0770240000107	piece:28.3
 Cuisine Solutions Sliced grass-fed beef sirloin	141	22.3	1.2	5.9	1.2	0	2.9	365	3		85		0243217022643
-Fresh Cuisine Meatball Pasta	114	8.8	12.1	3.2	2.7	1.9	0.8	175	3		365		4061463069092
+Fresh Cuisine Meatball Pasta	114	8.8	12.1	3.2	2.7	1.9	0.8	175	3		365		4061463069092	pack:365
 Innovasian Cuisine Rice bowl	137	5.5	24.3	2	9	0.8	0.4	184	4	330 415 500	255		0695119160105
-Inspired Cuisine Thai Green Curry	110	8.1	10.4	3.5	1.1	2	2.6	215	4		350		4088600568065
-Lean CUISINE Roasted Turkey & Vegetables	71	5.9	9.4	1.6	3.1	1.2	0.4	255	-		255		0013800721105
+Inspired Cuisine Thai Green Curry	110	8.1	10.4	3.5	1.1	2	2.6	215	4		350		4088600568065	pack:350
+Lean CUISINE Roasted Turkey & Vegetables	71	5.9	9.4	1.6	3.1	1.2	0.4	255	-		255		0013800721105	package:255
 Lean Cuisine Korean BBQ Style Chicken	125	6.3	18.8	2.7	3.9	1.2	0.8	275	4	330 415	255		0013800501813
-Lean Cuisine Unwrapped Chicken Burrito	115	7.4	16	2.2	1.9	1.5	1.1	190	4	160b 330	269		0013800845801
-StarLite Cuisine Vegan Taquitos Beef Style	240	8	36	8	0	6	0	160	-		50		0037427307207
+Lean Cuisine Unwrapped Chicken Burrito	115	7.4	16	2.2	1.9	1.5	1.1	190	4	160b 330	269		0013800845801	package:269
+StarLite Cuisine Vegan Taquitos Beef Style	240	8	36	8	0	6	0	160	-		50		0037427307207	taquito:50
 Explore Cuisine Organic thai brown rice noodles	357	7.1	78.6	2.7	0		0.9	0	-				0855433008150
-Kid Cuisine Spongebob squarepants chicken breast nuggets	177	5.6	22.5	6.8	7.2	1.6	1.6	249	4	160b 270 322 341 412 415 450 471 477 500 503	249		0031000196011
-Lean Cuisine CHICKEN IN SWEET BBQ SAUCE with mashed potatoes	104	6.6	12	3.3	4.6	0.8	1.7	249	4	150c 160b 270	241		0013800318404
-Lean Cuisine Classic Macaroni & Beef in tomato sauce with mozzarella cheese	97	6.3	14.5	1.7	3	1.1	0.7	245	4	150c 270 330 363	269		0013800188083
-Lean Cuisine Classic Macaroni & Cheese pasta in a cheddar cheese sauce	95	4.6	15.5	1.8	1.8	0.7	1.1	265	4	270 415	283		0013800188052
-Lean Cuisine Grilled Chicken Caesar	100	7.5	11.6	2.5	0.4	0.8	1	228	4		241		0013800552419
-Lean Cuisine Lasagna with Meat Sauce	98	6.4	13.5	2	3	1.3	1	215	4	150c 322 330 415 472e	297		0013800166685
-Lean Cuisine Maple Bourbon Chicken	137	6.7	18.8	3.9	5.9	1.2	1	247	4	414	255		0013800266804
-Lean Cuisine SANTA FE-STYLE RICE & BEANS in a sour cream and mild chile sauce	112	4.1	18	2.4	2.7	1.4	0.9	194	4	160b 260 330	294		0013800172198
-Lean Cuisine SPINACH ARTICHOKE RAVIOLI in a parmesan sauce with vegetables	94	4.3	12.5	2.7	2.7	1.6	1.4	259	4		255		0013800558060
-Lean Cuisine Signature Chicken Club Sandwich	194	10.6	28.8	4.1	4.1	2.4	1.2	329	4	160a 160e 200 250 260 270 316 322 330 415 471	170		0013800170002
-Lean Cuisine Signature Roasted Turkey Breast with herb dressing and cinnamon apples	109	5.1	17	2.2	9.8	0.7	0.4	279	4	150c 270 330 407 414	276		0013800166616
+Kid Cuisine Spongebob squarepants chicken breast nuggets	177	5.6	22.5	6.8	7.2	1.6	1.6	249	4	160b 270 322 341 412 415 450 471 477 500 503	249		0031000196011	meal:249
+Lean Cuisine CHICKEN IN SWEET BBQ SAUCE with mashed potatoes	104	6.6	12	3.3	4.6	0.8	1.7	249	4	150c 160b 270	241		0013800318404	package:241
+Lean Cuisine Classic Macaroni & Beef in tomato sauce with mozzarella cheese	97	6.3	14.5	1.7	3	1.1	0.7	245	4	150c 270 330 363	269		0013800188083	package:269
+Lean Cuisine Classic Macaroni & Cheese pasta in a cheddar cheese sauce	95	4.6	15.5	1.8	1.8	0.7	1.1	265	4	270 415	283		0013800188052	package:283
+Lean Cuisine Grilled Chicken Caesar	100	7.5	11.6	2.5	0.4	0.8	1	228	4		241		0013800552419	package:241
+Lean Cuisine Lasagna with Meat Sauce	98	6.4	13.5	2	3	1.3	1	215	4	150c 322 330 415 472e	297		0013800166685	package:297
+Lean Cuisine Maple Bourbon Chicken	137	6.7	18.8	3.9	5.9	1.2	1	247	4	414	255		0013800266804	pack:255
+Lean Cuisine SANTA FE-STYLE RICE & BEANS in a sour cream and mild chile sauce	112	4.1	18	2.4	2.7	1.4	0.9	194	4	160b 260 330	294		0013800172198	package:294
+Lean Cuisine SPINACH ARTICHOKE RAVIOLI in a parmesan sauce with vegetables	94	4.3	12.5	2.7	2.7	1.6	1.4	259	4		255		0013800558060	package:255
+Lean Cuisine Signature Chicken Club Sandwich	194	10.6	28.8	4.1	4.1	2.4	1.2	329	4	160a 160e 200 250 260 270 316 322 330 415 471	170		0013800170002	package:170
+Lean Cuisine Signature Roasted Turkey Breast with herb dressing and cinnamon apples	109	5.1	17	2.2	9.8	0.7	0.4	279	4	150c 270 330 407 414	276		0013800166616	package:276
 Lean Cuisine Signature Steak Portabella	90	6.6	6.1	4.2	0.9	1.4	1.9	377	4	150c 270 414	212		0013800156501
-Lean Cuisine Spaghetti with Meat Sauce	95	4.6	16.3	1.2	2.1	1.2	0.3	233	4	150c 330 460	326		0013800166357
+Lean Cuisine Spaghetti with Meat Sauce	95	4.6	16.3	1.2	2.1	1.2	0.3	233	4	150c 330 460	326		0013800166357	package:326
 Lean Cuisine Tuscan Style Beef with Kale & Pepitas	97	6.6	8.8	3.3	1.8	3	0.8	190	4	1422 330			9356335005441
-Inspired Cuisine Duck & Hoisin Gyoza	183	8.5	27.6	3.7	8.7	3.5	1.5	1685	4		54		4061464541009
+Inspired Cuisine Duck & Hoisin Gyoza	183	8.5	27.6	3.7	8.7	3.5	1.5	1685	4		54		4061464541009	gyoza:18
 Cuisine Solutions Roasted Sliced Turkey Breast	143	26.2	1.2	4.2	0	0	0.6	274	3		84		0705044026381
-Joseph's Mediterranean Cuisine Everything hommus	179	3.6	14.3	10.7	3.6	3.6	0	679	4	330 412	28		0712462001135
-Jyoti Indian Cuisine Jyoti Natural Foods, Punjabi Chhole	141	4.7	16.4	7	2.3	3.9	0.8	461	3		128		0077502146154
-Lean Cuisine Classic Fettuccine Alfredo	114	4.6	18.7	1.3	1.5	0.8	0.6	218	4	100 270 407	262		0013800166517
+Joseph's Mediterranean Cuisine Everything hommus	179	3.6	14.3	10.7	3.6	3.6	0	679	4	330 412	28		0712462001135	tbsp:14
+Jyoti Indian Cuisine Jyoti Natural Foods, Punjabi Chhole	141	4.7	16.4	7	2.3	3.9	0.8	461	3		128		0077502146154	cup:256
+Lean Cuisine Classic Fettuccine Alfredo	114	4.6	18.7	1.3	1.5	0.8	0.6	218	4	100 270 407	262		0013800166517	package:262
 Rowe Cuisine Root Vegetable Chips	500	7.1	60.7	25	17.9	7.1	5.4	161	3		28		0700613158760
-StarLite Cuisine Vegan Rolled Tacos Chipotle Style	207	8.6	31	8.6	0	3.4	1.7	207	3		58		0037427307436
-Wildly Delicious Preserve Wildly Delicious Fine Foods, Pizza Drizzling Oil, Pro Cuisine	800	0	0	90			5	600	2		10	1	0621787013627
-Cuisine Innovations Braised Short Rib Ravioli	258	9	37.1	7.9	1.1	2.2	2.2	416	4	150a 160c 330 415	89		0785002101558
+StarLite Cuisine Vegan Rolled Tacos Chipotle Style	207	8.6	31	8.6	0	3.4	1.7	207	3		58		0037427307436	taco:58
+Wildly Delicious Preserve Wildly Delicious Fine Foods, Pizza Drizzling Oil, Pro Cuisine	800	0	0	90			5	600	2		10	1	0621787013627	tsp:5
+Cuisine Innovations Braised Short Rib Ravioli	258	9	37.1	7.9	1.1	2.2	2.2	416	4	150a 160c 330 415	89		0785002101558	piece:29.7
 cuisine ADVENTURES Mini Quiche	296	9.9	25.9	19.8	2.5	1.2	8.6	481	4				0056409129798
 Cuisine Queso Gouda Laminado	355	25.2	1.5	27.9	0.6	0	17.9	679	-				7807910038016
 Cuisine Queso Gouda Laminado Sin Lactosa	368	25.3	0.3	26.5	0	0	0	1776	-				7807910050551
@@ -319,44 +319,44 @@ Cuisine Solutions Sliced Grass-fed Beef Sirloin In Juices	155	25	0	6	0	0	3	161	-
 Cuisine solutions Beef Sirloin, Steak Seasoning	143	22.6	1.2	6	0	0	3	2857	-		84		0243217027426
 Dairy Land Cuisine Milk	64	3.4	4.7	3.5	4.7		2.2	44	-				5011056021906
 Joseph's Mediterranean Cuisine Lemon Hommus	179	3.6	17.9	14.3	3.6	3.6	0	304	-				0712462001159
-Life Cuisine Carb Wise Meat Lovers Cauliflower Pizza Bowl	159	7.8	5.7	11.7	2.5	2.1	5.3	304	-		283		0013800581471
-Sea Cuisine Galileo Citrus Cod	97	15.9	3.5	2.2	2.6			379	-		113		0035493002545
-Sea Cuisine Mediterranean Salmon	194	13.2	13.2	8.8	0	0	0.9	511	4	102 110 129 132 133 150c 220 452 500 627	113		0035493000787
+Life Cuisine Carb Wise Meat Lovers Cauliflower Pizza Bowl	159	7.8	5.7	11.7	2.5	2.1	5.3	304	-		283		0013800581471	bowl:283
+Sea Cuisine Galileo Citrus Cod	97	15.9	3.5	2.2	2.6			379	-		113		0035493002545	fillet:151.2
+Sea Cuisine Mediterranean Salmon	194	13.2	13.2	8.8	0	0	0.9	511	4	102 110 129 132 133 150c 220 452 500 627	113		0035493000787	filet:113.4
 Sea Cuisine Tortilla Tilapia	161	15.2	8	7.1	0	0	1.3	304	-		112		0035493000794
 StarLite Cuisine Vegan Rolled Tacos Santa Fe Style	241	8.6	32.8	8.6	0	1.7	0	224	-		58		0037427307405
 Joseph's Mediterranean Cuisine Original Hommus	214	7.1	17.9	14.3	3.6		0	357	-				0712462000114
-Lean Cuisine Lemon Garlic Shrimp Stir Fry	74	4.6	12	0.9	2.1	1.4	0.5	198	4	270 327 331 407 450 452	283		0013800333131
+Lean Cuisine Lemon Garlic Shrimp Stir Fry	74	4.6	12	0.9	2.1	1.4	0.5	198	4	270 327 331 407 450 452	283		0013800333131	package:283
 Loue Cuisse de poulet fermier	186	18.3	0.1	12.5	0.1		4.6		-		250		0217823036738
-Cuisine Solutions Barley Risotto	137	3.3	20.9	3.9	2	3.3	1.3	242	4		153		0705044026688
+Cuisine Solutions Barley Risotto	137	3.3	20.9	3.9	2	3.3	1.3	242	4		153		0705044026688	cup:229.7
 KID CUISINE Carnival Mini Corn Dogs Frozen Meal With Corn and Fudge	197	4.8	30.1	6	8.8	2.4	1.4	305	4	160c 250 316 322 327 339 404 450 500	249		0031000196639
 KID CUISINE Friends Forever Macaroni & Cheese Frozen Meal With Corn &	126	2.3	21.3	3.6	3	2	1.5	133	4	160b 270 330 331 412 415 428 477 903	301		0031000196073
 La cuisine des saveurs 2 Ficelles Picardes	153	5.7	15	7.7	2.8	1	4.6		-		185		12291214
 Lean Cuisine Chicken and Broccoli Alfredo	81	7.4	6.7	2.8	3.2	1.4	0.9	201	4	270 330 415	283		0013800570482
-Lean cuisine, chicken teriyaki	81	5.3	12.4	1	6.2	1.4	0.2	206	4	322 407 415	209		0013800691637
-Lean cuisine, comfort shrimp alfredo	78	5.1	11.8	1.4	1.6	0.8	0.6	255	4	100 270 330 415	255		0013800447326
-Lean cuisine, comfort, cheddar bacon chicken	88	10.2	5.3	3.1	2.2	0.9	1.6	252	4	150c 160b 250 270 316	226		0013800442260
-Lean Cuisine Protein Kick Marinara Chicken And Broccoli	83	7.9	9.1	1.6	1.6	1.6	0.6	198	-		253		0013800784681
+Lean cuisine, chicken teriyaki	81	5.3	12.4	1	6.2	1.4	0.2	206	4	322 407 415	209		0013800691637	package:209
+Lean cuisine, comfort shrimp alfredo	78	5.1	11.8	1.4	1.6	0.8	0.6	255	4	100 270 330 415	255		0013800447326	package:255
+Lean cuisine, comfort, cheddar bacon chicken	88	10.2	5.3	3.1	2.2	0.9	1.6	252	4	150c 160b 250 270 316	226		0013800442260	package:226
+Lean Cuisine Protein Kick Marinara Chicken And Broccoli	83	7.9	9.1	1.6	1.6	1.6	0.6	198	-		253		0013800784681	package:253
 Cache Cuisine Matcha Pancake & Waffle Mix	312	9.4	65.6	2.3			0.3	273	-				0836662000320
 Costco Cuisine Solutions Sliced grass-fed beef serloin	143	22.6	1.2	6	1.2	0	3	369	-		84		0243217023558
-Cuisine Adventures Butter Chicken Naan Bites	288	8.8	31.2	13.8	2.5	2.5	3.1	438	-		80		0056409409913
+Cuisine Adventures Butter Chicken Naan Bites	288	8.8	31.2	13.8	2.5	2.5	3.1	438	-		80		0056409409913	piece:20
 Cuisine Solution Sliced Grass-Fed Beef Sirloin	133	22.6	1.2	6	0	0	3	2857	-		84		0243217029666
 Cuisine Solutions Sliced Roasted Turkey Breast with Citrus Herbs	141	25.9	0	4.1	0	0	0.6	270	-		85		0220728019584
 Cuisine Solutions Sous Vide Seared Salmon In Soy Honey Ginger Sauce	134	16.2	4.2	5.6	4.2	0	1.1	515	-		142		0225274030137
 Cuisine minceur Poulet en sauce au vin	75	6.6	9.4	1.2	1.4	0.9	0.5	245	-		212		0055000612210
 East West Cuisine Chicken Katsu	186	13.6	16.4	7.9	7.1	1.4	1.8	607	-		140		0674438822161
 Lafleur Bacon tout cuit	467	33.3	0	40	0		13.3	1067	-		15		0065305924413
-Lean Cuisine Creamy pasta Primavera	87	5.8	12.3	1.4	2.2	2.2	0.7	207	-		276		0013800906250
+Lean Cuisine Creamy pasta Primavera	87	5.8	12.3	1.4	2.2	2.2	0.7	207	-		276		0013800906250	package:276
 Maison Fâtur Jambon Cuit à l'Ancienne Découenne Dégraissée à la Truffe d'Eté 3%	183	21	0.6	10	0.6	0.4	3.9	680	-				3268680026131
 Sous Vide Cuisine Solutions Sliced Grass-Fed Beef Sirloin	143	22.6	1.2	6	0	0	3	369	-		84		0243217026634
 Boursin Cuisine ail&fines herbes	167	6.7	6.7	13.3	1.7	1.7	8.3		-		60		0041757025878
-CuiHong Mala Dipping Sauce	500	25	35	30	2			4550	-		20		6945006300997
-Lean Cuisine Indian Style Butter Chicken	137	7.1	18.4	3.9	2	1.2	1.6	275	-		255		0013800177025
+CuiHong Mala Dipping Sauce	500	25	35	30	2			4550	-		20		6945006300997	bag:10
+Lean Cuisine Indian Style Butter Chicken	137	7.1	18.4	3.9	2	1.2	1.6	275	-		255		0013800177025	package:255
 Lean Cuisine Pasta Carbonara	126	6.3	17.5	3.3	1.9		1.1	4758	-		269		0013800137999
-Sea Cuisine Cheddar Biscuit Tilapia	170	13.4	14.3	6.2	0.9		1.3	402	-		112		0035493002460
+Sea Cuisine Cheddar Biscuit Tilapia	170	13.4	14.3	6.2	0.9		1.3	402	-		112		0035493002460	piece:84
 Bilash Cuisine Hot Butter Chicken	130	11.8	4.2	6.9	3.8	1.8		170	-		400		4061461679835
 Boursin cuisine Shallot & Chive	133	3	4	8	1	1	5		-		60		0041757025885
-Crazy Cuizine Sweet Fire Chicken	157	6.4	23.6	3.6	15.7	0.7	0.7	207	-		140		0078139735544
-Cuisine Adventures Mac & Cheese Bites	219	7.3	28.1	8.3	1	1		604	-		96		0056409569471
+Crazy Cuizine Sweet Fire Chicken	157	6.4	23.6	3.6	15.7	0.7	0.7	207	-		140		0078139735544	cup:186.7
+Cuisine Adventures Mac & Cheese Bites	219	7.3	28.1	8.3	1	1		604	-		96		0056409569471	piece:24
 Cuisine Ají Pebre	53	0	11.7	0	5			3033	-		6		7807910037224
 Cuisine Leche En Polvo	354	33	53	1.1	53			478	-		100		7792052180917
 Cuisine Solutions Prime Rib With Au Jus	194	24.7	1.8	9.7	0.9	0	4.4	273	-		113		0221229038388
@@ -364,7 +364,7 @@ Cuisine Solutions Seared Salmon	136	16.4	4.3	5.7	4.3	0	1.1	521	-		140		022527403
 Dulano sélection Jambon cuit doré	115	20	2	3	1		2		-		100		13839428
 Grand frais Crevettes entières cuites	89	22	0.5	0.7	0.5		0.5		-		100		02111278
 Isola bio Cocco cuisine	173	1.4	3.3	17	1.6	0.4	15.6		-		30		01412428
-Lean Cuisine BBQ Chicken Sandwich	200	11.8	25.9	5.3	4.7	1.8	2.1	341	-		170		0013800611468
+Lean Cuisine BBQ Chicken Sandwich	200	11.8	25.9	5.3	4.7	1.8	2.1	341	-		170		0013800611468	package:170
 Lean cuisine Alfredo pasta with chicken and broccoli	99	7.1	13.8	1.8		1.1			-		283		04540144
 Lean cuisine Beef and chorizo bowl	380	20	36	17		3			-		283		00080109
 Mousse D Or Biscuits cuillère	363	8	75	3	36		0.9		-		100		06106111
@@ -372,12 +372,12 @@ Aubergines cuisinées à la Provençale	83	1.2	6.5	5.2	5.6	2.2	0.6		-		100		0084
 Garlic, Ginger, & Soy Cod - Sea Cuisine	107	14.3	4.5	2.7	2.7		1.3		-		112		0035493002477
 Voelkel Hafer Cuisine	148	0.6	5.2	14	2.2		1.6	16	4	412		1	4015533048821
 Inspired cuisine Kebab wraps	261	10.7	42.1	4	3.1	6.5	0.7	256	4	202 282 330 341 450 466 500	165		4088600379418
-Inspired Cuisine Tagliatelle	149	5.2	27.8	1.6	0.3	1.4	0.5	20			220		4088600183541
+Inspired Cuisine Tagliatelle	149	5.2	27.8	1.6	0.3	1.4	0.5	20			220		4088600183541	pack:880
 Netto Moules cuisinees a la mariniere	42	5.2	2.4	1.2	0.1	0.4	0.6	600	4		100		3250393220579
 Birds Eye Green cuisine meat free sausage rolls	216	8.4	22	10	0.6	2.3	4.4	440	4	160a 162 461			5000116125593
 Aldi Inspired Cuisine Vegetable Gyoza	157	3.9	25.1	4.1	1.8	2.3	0.7	504	4		100		4061464540996
-Inspired Cuisine (Aldi) Carrot & Swede Mash	83	2.3	11.9	3	2.7	2.4	1.9	417	3		450		4061462480720
-Inspired Cuisine Chicken tikka masala with palau rice	165	7.6	15.9	7.6	2.6	1.4	1.9	269	4	160c	349		4088600068688
+Inspired Cuisine (Aldi) Carrot & Swede Mash	83	2.3	11.9	3	2.7	2.4	1.9	417	3		450		4061462480720	pack:450
+Inspired Cuisine Chicken tikka masala with palau rice	165	7.6	15.9	7.6	2.6	1.4	1.9	269	4	160c	349		4088600068688	pack:349
 Inspired Cuisine Tomatoes Cherry X 08janze Fanty	273	10.2	27.4	11.9	9.8		1.1	424	4	202 260 954			4088600377100
 Inspired Cuisine Chicken Shawarma	107	10.5	10.7	2.3	3.5	1.6	0.3	131	3		372		4069365047897
 Super U Jambon cuit supérieur sans couenne	111	20	1	3	0.5		1.2		-		100		2273695030371
@@ -400,51 +400,51 @@ Sol Cuisine Mushroom Rice Burger	60	8	7	1.5	1	2	0.2	260	4	460	71		0628025019250
 Sol Cuisine Spicy Black Bean Burger	100	6	16	2	2	3	0.3	340	4	322 460	71		0628025019298
 Sélection Sauce à cuisson forte à l'ail	200	0.7	53.3	0	46.7	0	0	1468	3	211 330	15	1	0059749879842
 BirdsEye Green cuisine meat free dippers	286	8.8	23	17	0.6		1.4	440	-				5000116125982
-Inspired Cuisine Teriyaki Noodles	89	9.2	10.1	0.8	2.4	2.1	0.3	261	4	330 501	350		4088600568058
+Inspired Cuisine Teriyaki Noodles	89	9.2	10.1	0.8	2.4	2.1	0.3	261	4	330 501	350		4088600568058	meal:350
 Lean Cuisine Thai red Chicken Curry with rice	102	4.3	15.9	2	2.1	1.2	1.4	245	4	1422 450 451 452	380		9300462119014
 Gourmet Finest Cuisine Schweizer Käseplatte	403	27	0.5	33	0.5	0	22	640					4061458142786
 International Cuisine Chicken Korma	151	5.5	20.2	4.8	1.8	2.3	3.2	140	4	1442 330			4061461764210
 Worldwide Cuisine Mango Chutney	208	0.3	50.4	0.4	46	0.6	0	983	-		100		0794712789833
 Bilash Cuisine Chicken Tikka Masala	175	11.4	3.2	11.5	2.6	1.9	4.5	369	4	160c	400		4061459011647
-Express cuisine Piri Piri Chicken Sandwich	213	7.8	27.5	7.6	2.2	2.3	1	629	-		185		5060020235801
+Express cuisine Piri Piri Chicken Sandwich	213	7.8	27.5	7.6	2.2	2.3	1	629	-		185		5060020235801	pack:185
 Inspired Cuisine Steamed Asian Style Wheat Dumplings filled with Chicken and	167	8.8	21.4	4.7	1.6	2.2	1	452	3				4061464541016
 Irrésistibles Craquelins de riz cuits au four	433	10	80	8.3	0		1	500	4		20		0059749936309
 Jambon cuit supérieur avec couenne	151	21	1	7	0.8		3		-		60		2273693027489
 World authentica cuisine Puttanesca	94	1.9	8.5	6.6	5.7	0.9	0.9	311	-			1	0065302300036
 Bilash Cuisine Goan Style Prawn Curry	122	6.4	4.5	8.4	3	1.5	4.8	1			400		4061461601157
-BlueWater Crevette ail et herbe simple-à-cuire	86	9.5	4.8	3.8	0	1	1.4	543			105		0062218125692
+BlueWater Crevette ail et herbe simple-à-cuire	86	9.5	4.8	3.8	0	1	1.4	543			105		0062218125692	shrimp:17.5
 Inspired Cuisine Naked Beef Burrito	153	11.2	15.2	4.6	0.3	4.8	1.9	257	4	150a 450 451	347		4061461153892
 Avril Cuisiné Southwestern Salad	28	1.9	2.2	1.6	0.5	0.5	0.4	58	-		400		0083747003800
 Bob's Red Mill Flocon d avoine a cuisson rapide	385	13.5	69.2	5.8	1.9		1	0	-				0039978323880
 Cache Cuisine Pancake And Waffle Mix	357	10.7	75	1.8	12.5	1.8	0.4	518	4				0836662000481
 Compliments Lanières de poulet lancées entièrement cuites	167	11.1	20.8	4.9	0		0.7	458	-				0055742551679
 Crevettes cuites	60	15	0	0.5	0	0	0	480	-				0068689151260
-Cuisine Soleil Coconut Flour	467	16.7	56.7	20	16.7	26.7	20	100	-		30		0851424000462
+Cuisine Soleil Coconut Flour	467	16.7	56.7	20	16.7	26.7	20	100	-		30		0851424000462	cup:120
 Côte d'Or Chocolat pour cuisiner	560	6	54	36	44	8	22	0	-				7622300020941
 Flamingo Ailes de poulet roti au four, coupées assaisonnée et cuite	190	18	3	12	3		3.5	510	-				0065137837943
 Flocons d’avoine à cuisson rapide biologique	400	12.5	67.5	7.5	0	10	1.2		-				0628739120563
-Great Value Bâtonnets de Mozzarella Non Cuits Avec Piments Jalapeños	267	13.3	22.7	13.3	4	1.3	5.3	440	-		75		0628915012156
+Great Value Bâtonnets de Mozzarella Non Cuits Avec Piments Jalapeños	267	13.3	22.7	13.3	4	1.3	5.3	440	-		75		0628915012156	stick:25
 Great value Aerosol De Cuisson	800	0	0	100	0		0	0	-				0681131912709
-Korean Cuisine Peeled Roasted Chestnuts	200	4	46	0	8	8	0	0	-		50		0623431620007
+Korean Cuisine Peeled Roasted Chestnuts	200	4	46	0	8	8	0	0	-		50		0623431620007	bag:25
 La cuisine des saveurs Aspic Oeuf macédoine	110	8.5	2.7	7	0.5	1.2	0.8	600	-		90		2006050058563
 Paysan Jambon cuit a l’ancienne	91	16.4	1.8	1.8	1.8	0	0.7	1182	-				0068104354030
 Paysan Poitrine dinde cuite	100	14	2	3	2		0.8	42	-				0068104035014
 Riz à grain long partiellement cuit	191	3.4	41.6	0	0		0	0	-				0770338990983
 Sea Cuisine Pineapple Thai Chili Cod	101	15.8	4.4	1.9	3.2	0	0.6	215	-		158		0061763003035
 Selection Chocolat pour la cuisson mi-sucré	476	4.8	61.9	31	47.6	9.5	19	0	-				0059749946858
-Sol Cuisine Breaded Crispy Chik'n	183	15.5	18.3	6.3	1.4	4.2	0.7	479	-		71		0628025016501
-Cuisine Adventures Eggs & cheese bites	158	13.2	9.6	7	2.6	0.9	4.4	360	4	160b 322 460	114		0056409375997
+Sol Cuisine Breaded Crispy Chik'n	183	15.5	18.3	6.3	1.4	4.2	0.7	479	-		71		0628025016501	patty:71
+Cuisine Adventures Eggs & cheese bites	158	13.2	9.6	7	2.6	0.9	4.4	360	4	160b 322 460	114		0056409375997	morceaux:57
 Kirkland Riz brun et Quinoa cuits	157	5.7	26.4	3.6	0.7		0	214	4	322			0096619237418
 Poitrine de dinde cuite et assaisonee	90	18	2	0	0	0	0	780	4	250 316			0063100286972
 Sensation Croustilles Cuites En Marmite	250	2	32	13	1	1	1.5	132	-		50		0623682115024
 Sol Cuisine Meatless Chik'n Tenders	200	13	17	9	1		1	370	-				0628025016303
 StarLite Cuisine Vegan Rolled Tacos Garlic Chicken Style	250	12.5	32.1	8.9	0	0	0	223	-				0037427507416
 Inspired Cuisine Beef Ragu	158	9.1	16.3	6	2.8	1.8	2.6	600	-		350		4088600568041
-Kirkland Signature Cuisse De Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506629655
-Kirkland Signature Haut De Cuisse De Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506933585
-Plaisir Gastronomique Cuisses De Poulet Confites	260	23	1	18	0	1	5	500	-		100		0623798008937
+Kirkland Signature Cuisse De Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506629655	piece:62.5
+Kirkland Signature Haut De Cuisse De Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506933585	piece:62.5
+Plaisir Gastronomique Cuisses De Poulet Confites	260	23	1	18	0	1	5	500	-		100		0623798008937	cup:200
 Boulettes de viande à l'italienne entièrement cuites	196	19.6	7.1	10.7	0		2.7	171	-				0060249014091
-Express Cuisine Chicken Tikka With Salad & Mayo	232	6.7	27.2	10.9	2.2	1.7	1.5	526	-		200		5060020237478
+Express Cuisine Chicken Tikka With Salad & Mayo	232	6.7	27.2	10.9	2.2	1.7	1.5	526	-		200		5060020237478	wrap:200
 4 Saucisses De Toulouse Entièrement Cuites	220	16	6	16	0		5	400	-				0623798007954
 Arachides cuites en marmite - Sel de mer et poivre noir	620	22	22	50	4	8	8	540	-				0055742551976
 Betteraves cuites et épluchées	48	1.6	9.6	0	7.2	1.6	0	82	-				3279370000720
@@ -461,8 +461,8 @@ Crevettes blanches du Pacifique cuites	60	15	0	0.5	0	0	0.2	600	-				073114972771
 Croustilles cuites à la marmite original	540	6	52	32	2		3	480	-				0667888253579
 Cuihong Chili Oil	800	2	10	85	0	0	0	15	-		20		0800794304854
 Cuisine Adventures Broccoli Cheddar Soup	77	4.2	4.6	5.6	1.4	1.1	2.8	211	-				0056409403379
-Cuisine Adventures Mini Green Chile Chicken Firecrackers	214	10.7	20.2	10.7	1.2	1.2	1.2	333	-		84		0056409565541
-Cuisine Aventures Mini Sausages 281g Pack	273	12.5	28.4	12.5	2.3	1.1	3.4	693	-		88		0056409402150
+Cuisine Adventures Mini Green Chile Chicken Firecrackers	214	10.7	20.2	10.7	1.2	1.2	1.2	333	-		84		0056409565541	piece:14
+Cuisine Aventures Mini Sausages 281g Pack	273	12.5	28.4	12.5	2.3	1.1	3.4	693	-		88		0056409402150	piece:17.6
 Cuisine Du Domaine Sauce rosée	80	2	10	4.5	4	2	1.5	330	-				0628719741436
 Cuisine Solutions Sirloin Steak	150	23	1	6					-		100		0217464037439
 Cuisse de poulet aux olives & citron	143	13.6	0.7	10	0		2.5	521	-				0623798006537
@@ -471,7 +471,7 @@ Cuisses de pintade confites	214	22.2	0	14.3	0	0	4	437	-				0877914002280
 Cuisses de poulet portugais	140	15	2	8	1		2	330	-				0623798008487
 Côtes de dos de porc entièrement cuites	164	12.9	12.1	8.6	11.4	0.7	2.9		-				0062675153504
 Dinde cuite	83	13.3	3.3	0.3	0		0	933	-				0055652777312
-Finn's Cuisine Korean-Style Waffles With Red Bean	275	6.2	43.8	8.8	20	2.5	2.5	156	-		80		8809109118645
+Finn's Cuisine Korean-Style Waffles With Red Bean	275	6.2	43.8	8.8	20	2.5	2.5	156	-		80		8809109118645	piece:20
 Flocon avoine a cuisson biologiques	400	12.5	67.5	7.5	0	10	1.2		-				0628739120259
 Flocons D’avoine a cuisson rapide	379	13.6	71.6	6.2	1.2	9.9	1.2		-				0872632371281
 Flocons d'avoine à cuisson rapide du Québec biologiques	400	12.5	67.5	1.2	0		0		-				0628739120419
@@ -480,7 +480,7 @@ Griffin Caribbean Jerk Potato Cuisine	78	2.6	19	0	2.6		0	164	-				0773611210587
 Gruau Quaker 1 minute pour la cuisson	400	13.3	66.7	6.7	0	10	1.3	0	-				0055577102022
 Hauts de cuisses de poulet	240	16	0	19	0	0	6	75	-				0222347827250
 Huile de tournesol à cuisson biologique	727	0	0	81.8	0		9.1	0	2				0069593121301
-Inspired Cuisine Korean bbq pork bowl	103	5	14.9	2.3	3.5	1	0.4	279	-		380		4088600524566
+Inspired Cuisine Korean bbq pork bowl	103	5	14.9	2.3	3.5	1	0.4	279	-		380		4088600524566	pack:380
 Jambon Cuit Italien	93	17.3	2.7	2.7	2.7		0.7	867	-				0059749885249
 Jambon blanc cuit Parisien	100	13.3	3.3	3.3	0		1	1100	-				0055652777176
 Jambon cuir hache	127	14.5	7.3	4.5	0		1.8	1127	-				0055652777169
@@ -511,7 +511,7 @@ President's Choice Craquelins de pita cuits au four	433	10	70	13.3	3.3		1.3	600	
 Ready Cuisine Honey Garlic Pork	243	9.3	28.6	10	17.1	0.7	1.4	571	-		140		0628773109067
 Ready Cuisine Sweet & Sour Pork	214	10	20.7	10	12.1	0	1.4	493	-		140		0628773109074
 Ritz Chips cuites	451	5.9	72.5	15.7	9.8		1	882	-				0066721013651
-Roch Jambon Cuit	109	14.5	7.3	2.7	0	0	0.9	927	-		55		0773640190102
+Roch Jambon Cuit	109	14.5	7.3	2.7	0	0	0.9	927	-		55		0773640190102	slice:27.5
 Roti de boeuf a l'ail cuit	127	15.9	3.2	4.8	1.6		1.6	1016	-				0061483056922
 Roti de poitrine de dinde désossée assaisonnée et mon-cuit	100	20	1	1	0	0	0.3	300	-				0065137833891
 Sauce de cuisson Teriyaki	192	1.6	44.8	0.4	39.2	0	0.1	1288	-				0623682123456
@@ -534,50 +534,50 @@ Yves Veggie Cuisine Veggie Chick'n Burgers	133	17.3	8	3.3	1.3		0.3	520	-				0060
 Yves Veggie Cuisine Veggie Dogs	170	13.2	20.8	4.7	5.7		0.4	528	-				0060822400358
 Beau Bon Bien Cuit Extra Lean Ground Beef	180	21	0	10	0	0		65	-		100		0221117408101
 Bien Cuit Provigo Lean Ground Beef	230	20	0	16			6		-				0212670616690
-Bravo’s Cuisine Beef Birria	178	25.8	5.2	6.2	1.2	1.2	2.6	404	-		100		0691959005354
-Cache Cuisine Brown sugar packet	400	0	100	0	100				-		5		0058744152110
-Chocolat Favoris Mi Cuit Fleur De Sel	471	5.9	55.3	25.9	37.6	2.4	14.1	165	-		85		0765528804737
+Bravo’s Cuisine Beef Birria	178	25.8	5.2	6.2	1.2	1.2	2.6	404	-		100		0691959005354	package:500
+Cache Cuisine Brown sugar packet	400	0	100	0	100				-		5		0058744152110	pack:5
+Chocolat Favoris Mi Cuit Fleur De Sel	471	5.9	55.3	25.9	37.6	2.4	14.1	165	-		85		0765528804737	unit:85
 CuiHong Chinese Spicy Dip	402	21.2	49.8	12.8				3500	-		100		6945006300362
-Cuisine Adventures Artichoke And Parmesan Flutes	312	10	26.2	18.8	5	1.2	6.2	488	-		80		0056409423094
-Cuisine Adventures Beef And Cheese Rolled Tacos	267	6.7	18.7	17.3	1.3	2.7	3.3	613	-		75		0056409382773
-Cuisine Adventures Puff Pastry Bites	300	6.7	24.4	20	3.3	1.1	10	356	-		90		0056409411916
-Cuisine Fraicheur Urbaine Chicken Pita	186	11.8	15	9.1	1.8	1.4		332	-		220		0689826250426
-Cuisine Fraicheur Urbaine Egg Salad Sandwich	213	8.9	24.3	9.5	3	0.6	1.8	438	-		169		0639725401658
+Cuisine Adventures Artichoke And Parmesan Flutes	312	10	26.2	18.8	5	1.2	6.2	488	-		80		0056409423094	piece:16
+Cuisine Adventures Beef And Cheese Rolled Tacos	267	6.7	18.7	17.3	1.3	2.7	3.3	613	-		75		0056409382773	morceaux:25
+Cuisine Adventures Puff Pastry Bites	300	6.7	24.4	20	3.3	1.1	10	356	-		90		0056409411916	piece:18
+Cuisine Fraicheur Urbaine Chicken Pita	186	11.8	15	9.1	1.8	1.4		332	-		220		0689826250426	unit:220
+Cuisine Fraicheur Urbaine Egg Salad Sandwich	213	8.9	24.3	9.5	3	0.6	1.8	438	-		169		0639725401658	sandwich:169
 Cuisine Fraîcheur Urbaine Baguette Niçoise Au Jambon	204	7.5	24.9	8.3	0.4	1.5	2.6	430	-		265		0639725401450
-Cuisine Fraîcheur Urbaine Chicken Cesear Salad	193	6.4	10.6	14	1.9	1.5	2.7	341	-		264		0639725399580
-Cuisine Fraîcheur Urbaine Pita Pizza	225	10.4	29.2	7.5	2.1	1.7	5.4	612	-		240		0689826250044
-Cuisine Fraîcheur Urbaine Sandwich Poulet Club	179	13.2	20	6.3	1.6	3.7	1.3	395	-		190		0689826249666
-Cuisine Fraîcheur Urbaine Trio Club	205	12.4	23.2	6.6	2.3	0.8	1.2	514	-		259		0639725401573
-Cuisine SOLEIL Flax Flour	533	16.7	30	43.3	0	26.7	3.3	33	-		30		0851424000219
-Cuisine Soleil Flour Mix	371	14.3	62.9	5.7	2.9	8.6	1.1	286	-		35		0851424000264
-Cuisine Solutions Sliced Grass-Fed Beef	150	23	1	6			3	370	-		100		0217464035992
-Cuisine fraîcheur urbaine Thaï Chicken Tortilla	196	10.8	27	4.9	2	1	1.7	353	-		204		0639725400217
+Cuisine Fraîcheur Urbaine Chicken Cesear Salad	193	6.4	10.6	14	1.9	1.5	2.7	341	-		264		0639725399580	container:264
+Cuisine Fraîcheur Urbaine Pita Pizza	225	10.4	29.2	7.5	2.1	1.7	5.4	612	-		240		0689826250044	unit:240
+Cuisine Fraîcheur Urbaine Sandwich Poulet Club	179	13.2	20	6.3	1.6	3.7	1.3	395	-		190		0689826249666	sandwich:190
+Cuisine Fraîcheur Urbaine Trio Club	205	12.4	23.2	6.6	2.3	0.8	1.2	514	-		259		0639725401573	unit:259
+Cuisine SOLEIL Flax Flour	533	16.7	30	43.3	0	26.7	3.3	33	-		30		0851424000219	cup:120
+Cuisine Soleil Flour Mix	371	14.3	62.9	5.7	2.9	8.6	1.1	286	-		35		0851424000264	cup:140
+Cuisine Solutions Sliced Grass-Fed Beef	150	23	1	6			3	370	-		100		0217464035992	of pouch:400
+Cuisine fraîcheur urbaine Thaï Chicken Tortilla	196	10.8	27	4.9	2	1	1.7	353	-		204		0639725400217	sandwich:204
 Factor Haut de cuisse de poulet au champignon	156	9.4	10.6	8.3	1.9	1.4	2.8	222	-		360		00387043
 Fantino & Mondello Jambon Cuit	109	20	0	3.6	0	0	0.9	891	-		55		0629002072381
-Green Cuisine Extra Firm Tofu	141	16.5	3.5	8.2	1.2	2.4	1.8	5882	-		85		0068532000998
-Green Cuisine Kimchi Kraut	18	1.1	7.1	0	3.6	3.6		607	-		28		0068532487928
+Green Cuisine Extra Firm Tofu	141	16.5	3.5	8.2	1.2	2.4	1.8	5882	-		85		0068532000998	package:425
+Green Cuisine Kimchi Kraut	18	1.1	7.1	0	3.6	3.6		607	-		28		0068532487928	cup:112
 Green Cuisine Sweet Chilli Tempeh	216	14	24	6.2	17	5		50	-				0068532654368
-Inspired Cuisine Katsu Noodles	124	10.5	11.9	3.2	2.3	2.7	1.5	258	-		335		4069366071037
-Kali's Indian Cuisine Chicken Coconut Mango Curry	114	10.7	7.1	5		0	1.4	536	-		140		0773220108497
-Kirkland Signature Chicken Thighs / Hauts de cuisse de poulet	120	20	0	4	0	0	1.2	96	-		125		0255506232756
-Kirkland Signature Haut Cuisse Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506632358
+Inspired Cuisine Katsu Noodles	124	10.5	11.9	3.2	2.3	2.7	1.5	258	-		335		4069366071037	pack:335
+Kali's Indian Cuisine Chicken Coconut Mango Curry	114	10.7	7.1	5		0	1.4	536	-		140		0773220108497	cup:209.9
+Kirkland Signature Chicken Thighs / Hauts de cuisse de poulet	120	20	0	4	0	0	1.2	96	-		125		0255506232756	piece:62.5
+Kirkland Signature Haut Cuisse Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506632358	piece:62.5
 La Fisherie Moules entièrement cuites	79	11.4	2.9	2.9	1.4	0.7		479	-		140		0773925921056
-Les Essentiels de la Cuisine Feta Crumble	300	16.7	3.3	23.3			15	667	-		30		0020868221746
-Les Spécialités Prodal Jambon cuit à l'ancienne	91	16.4	1.8	1.8				1200	-		55		0068104035243
-Marina’s Cuisine Vareneki - Potato And Onion	193	5.5	41.3	0.9	0.9	1.8	0.1	550	-		109		0876158000069
+Les Essentiels de la Cuisine Feta Crumble	300	16.7	3.3	23.3			15	667	-		30		0020868221746	tbsp:15
+Les Spécialités Prodal Jambon cuit à l'ancienne	91	16.4	1.8	1.8				1200	-		55		0068104035243	tranche:11
+Marina’s Cuisine Vareneki - Potato And Onion	193	5.5	41.3	0.9	0.9	1.8	0.1	550	-		109		0876158000069	piece:18.2
 Mon Cuisine Beef Moussaka	119	5.3	10.6	6.6	2.2	1.3	2.2	141	-		227		0051328713837
 Notre Excellence Jambon Cuit	120	18	4	3	4	0	1	860	-		100		0627735287652
-Olymel Cuisse De Poulet Teriyaki	128	16	8	3.2	4	0	0.8	264	-		125		0247678215101
+Olymel Cuisse De Poulet Teriyaki	128	16	8	3.2	4	0	0.8	264	-		125		0247678215101	thigh:125
 Olymel Haut De Cuisse Teriyaki Poulet	128	16	8	3.2	4	0	0.8	264	-		125		0247678615420
 PA Supermarket Jambon Blanc Cuit Parusien	110	14	6	3	1	0	1	1050	-				0271058505599
 Panache Jambon Cuit Blanc	110	20	2	2.5	1	0	1	810	-				2072620010194
-Paysan Dinde cuite	91	14.5	1.8	2.7	1.8	0	0.9	891	-		55		0068104035083
-Simple Cuisine Salmon with Teriyaki sauce	135	8.8	16.2	4.1	3.8	1.2	0.7	279	-		340		0857361001951
-Sol Cuisine Fajita-Style Chik'n Strips	130	23	6	2	1	1	0.2	490	-		100		0628025016532
-Sol Cuisine Hot & Spicy Chik'n Wings	180	15	13	8	2	0	1	520	-		96		0628025016426
-West End Cuisine Grilled Mediterranean Style Chicken Skewers	180	21	3	10	1		1	350	-		100		0621582374947
-Yves Veggie Cuisine Mexican Ground Round	150	16.7	10	5	1.7	5	0.8	667	-		60		0063100006068
-Yves Veggie Cuisine Yves Ham NEW	164	23.6	12.7	1.8	1.8	3.6	0.4	655	-		55		0063100006037
+Paysan Dinde cuite	91	14.5	1.8	2.7	1.8	0	0.9	891	-		55		0068104035083	slice:11
+Simple Cuisine Salmon with Teriyaki sauce	135	8.8	16.2	4.1	3.8	1.2	0.7	279	-		340		0857361001951	tray:340
+Sol Cuisine Fajita-Style Chik'n Strips	130	23	6	2	1	1	0.2	490	-		100		0628025016532	package:300.3
+Sol Cuisine Hot & Spicy Chik'n Wings	180	15	13	8	2	0	1	520	-		96		0628025016426	wing:24
+West End Cuisine Grilled Mediterranean Style Chicken Skewers	180	21	3	10	1		1	350	-		100		0621582374947	skewer:50
+Yves Veggie Cuisine Mexican Ground Round	150	16.7	10	5	1.7	5	0.8	667	-		60		0063100006068	package:359.3
+Yves Veggie Cuisine Yves Ham NEW	164	23.6	12.7	1.8	1.8	3.6	0.4	655	-		55		0063100006037	slice:13.8
 Aerosol de cuisson	0	0	0	0	0		0	0	-				0872425000770
 Bacon cuit	467	33.3	0	33.3	0		13.3	1800	-				0661815017296
 Bacon entierement cuit, style à la poêle	281	18.8	6.2	18.8	0	0	6.2	750	-				0661815020616

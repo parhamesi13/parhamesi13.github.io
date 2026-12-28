@@ -11,14 +11,14 @@ Saupiquet Filets de maquereaux grillés natures	206	18	0.5	15	0.5	0	3.9	472	3		8
 Fleury Michon Filet De Saumon Purée De Brocolis	109	6.8	8.6	5	2.4	1.2	1.9	264	3		300		3302740483103
 Saupiquet Filets de maquereaux marinade au Citron et à l'Olive	233	11	0.5	21	0.5	0.4	3.8	480	4	415			3165957813015
 Marque Repère Filets maquereau naturel	238	19	0	18	0	0	4.1	220	3		95		3564700747322
-Carrefour Filets de Maquereaux au Naturel	172	23	0	9	0	0	3	356	3		95		3560071175856
+Carrefour Filets de Maquereaux au Naturel	172	23	0	9	0	0	3	356	3		95		3560071175856	can:95
 Saupiquet Filets de Maquereaux (Sauce Tomate et Basilic)	173	11	2.8	13	1.8	0.6	2.9	376	4	415	100		3165957222015
 Fleury Michon Filet De Poulet Rôti	112	23	0.5	2	0.5		0.6	600	4	150a 300	27		3302740057670
 Odyssée Filets de maquereaux au naturel 176g	190	22	0.6	11	0.5	0.5	3.6	356	3		100		3250392798390
 Saupiquet Filets de Maquereaux à la Sauce Escabèche	224	11	2.3	19	1.2	0.3	3.5	360	4	412	100		3165958535015
 Nixe Filets de Maquereau Grillés	140	26.6	0	3.7	0	0	1.1	360	3		81		4056489943556
 Saupiquet Filets de maquereaux grillés	329	17	0.5	29	0.5	0.2	5.4	393	4		120		3165950216080
-Clover Leaf Filets de sardines	202	20.2	1.2	11.9	0	0	2.4	476			84		0061362460079
+Clover Leaf Filets de sardines	202	20.2	1.2	11.9	0	0	2.4	476			84		0061362460079	can drained:84
 Petit Navire Filets de maquereaux Huile d'Olive Vierge Extra	233	20	0	17	0	0	3.7	360	3				3019081241599
 Le Gaulois Crousty Chicken Long Filet's	215	15	22	7.1	0	1.3	0.8	440	4		100		3266980784614
 Cité marine Filets de colin d'Alaska MSC panés - 220g - Frais	204	12	19	8.4	1.1		0.8	180	4				3492500045020
@@ -37,9 +37,9 @@ Phare d'Eckmühl Filets de maquereaux au naturel	229	19	0	17	0	0	3.9	360	3				32
 Connétable Filets maquereaux au naturel	220	19	0	16	0	0	3.8	354	3		79		3263670806427
 Saupiquet Filets de Maquereaux a la Catalane	167	11	3.2	12	2.6		2.7	336	4	412 415			3165950210651
 Odyssée Filets de Maquereaux Tomate	193	12	2.1	15	1.6	0.8	3.4	244	4	415			3250390953401
-Pikok Szynka Z Fileta Z Indyka	115	19	2.7	3	2	0.6	0.9	800	4	250 301 451	22		4056489185161
+Pikok Szynka Z Fileta Z Indyka	115	19	2.7	3	2	0.6	0.9	800	4	250 301 451	22		4056489185161	plaster:11
 Tarczyński Parówki Premium z fileta z kurczaka	242	13	4.3	19	0.9	0.5	6.5	826	4	250 301	180		5908230515903
-Banquet Original Crispy Chicken Mega Filets - Crispy Chicken	248	11.5	20.4	13.3	0.8	0.8	2.7	575	4	330 415 450 500	113		0031000000004
+Banquet Original Crispy Chicken Mega Filets - Crispy Chicken	248	11.5	20.4	13.3	0.8	0.8	2.7	575	4	330 415 450 500	113		0031000000004	patty:113
 King Oscar File Macrou în Ulei	313	16	1.1	27			6	480					5901489037790
 Saupiquet Filets de Thon Huile d'Olive Vierge Extra	166	28	0	6	0		1	440	3		81		3165950110012
 Filets de maquereaux	172	18.5	0.2	10.8	0		2.6	416	3		125		6111249190279
@@ -54,12 +54,12 @@ Carrefour Filets de MAQUEREAUX BLANCS À L'ESCABÈCHE	211	15	1.1	16	1.1	0.6	2.9	
 Phare d'Eckmühl Filets de maquereaux - sauce moutarde de Dijon bio	217	13	3.1	17	1.4	0.1	3.3	360	4	412 415			3263670008487
 Phare d'Eckmühl Filet de maquereaux au citron bio et basilic bio	203	18	1.3	14	0.8	0.1	3.1	211	4	412	75		3263670235616
 Odyssee Filets de Maquereaux	153	12.4	0.7	9.4	0.7	0	2.2	483	4	509			3250390103738
-L'Atelier Père Dodu Nuggets De Poulet 100% Filet	228	16	18	10	0.7	1.1	1	200	3		200		3596690773104
+L'Atelier Père Dodu Nuggets De Poulet 100% Filet	228	16	18	10	0.7	1.1	1	200	3		200		3596690773104	nugget:28.6
 Ocean Sea Filet de colin d'Alaska à la Bordelaise	141	13	5.7	7.3	0.5		0.7	380	4				4056489147213
-Gortons Breaded Fish Filet	222	9.3	23.1	10.2	2.8	1.9	0.9	472	4	100 150a 160b 160c 319 452 500 541	108		0044400154505
+Gortons Breaded Fish Filet	222	9.3	23.1	10.2	2.8	1.9	0.9	472	4	100 150a 160b 160c 319 452 500 541	108		0044400154505	fillet:54
 Ficello Fromage à Pâte Filée	305	23	2.5	22.5	1	0	14	760	3	270 330			5011069171629
 Saupiquet Filets de Sardines à la Tomate et ses petits légumes	113	12	3.2	5.7	2.8		1.7	1	4	412	100		3165958322011
-Arnold sorensen Fileti čilskega šura	188	26	0	9.3			1.5	295	-		82		4751003926786
+Arnold sorensen Fileti čilskega šura	188	26	0	9.3			1.5	295	-		82		4751003926786	sgocciolato:82
 Balthor Filets de Harengs fumés à l'huile	227	21	0	16	0	0	3.3	520	3				3200071022001
 Colruyt Kipfilet Filet de Poulet	96	23	0	0.6	0	0	0.2	669	-		30		5400141753882
 Hyacinthe Parmentier Filets de Sardines	191	23	0	11	0		2.7	400	3		49		3019089044406
@@ -76,7 +76,7 @@ Plukon Filets de poulet	111	23	0.5	1.7	0.5	0	0.6	80	1				5413458017578
 Reflets de France Filets de maquereaux	206	13	4.7	15	3.1	0.7	3.3	360	3		88		3560071175375
 Filet De Maquereaux Au Naturel	200	18.2	0	14.5	0	0	3.6	1309	-				0773751000185
 Filets de Hareng	140	10	2	10	2	0	2	400	-				0069694014335
-High Liner Fish Taco Filet	218	10.3	19.5	10.3	0	1.1	1.1	310	-		87		0061763042256
+High Liner Fish Taco Filet	218	10.3	19.5	10.3	0	1.1	1.1	310	-		87		0061763042256	fillet:87
 Carrefour Filets de colin d'Alaska MSC (*) Panés	204	12	19	8.4	1.1	1.7	0.8	180	4				3523680433663
 Fleury michon Filet de Poulet - 25% de Sel*	116	24	0.5	2	0.5	1.4	0.6	165	4	150a 267	30		3095754972014
 Carrefour Filets de sardines au citron et basilic	157	22	1.8	6.7	0	0.2	2.1	308	4	415	70		3560070262281
@@ -138,17 +138,17 @@ Volae Filet de poulet	105	23	0.5	1.6	0.5	0.5	0.5		-		100		01122123
 Kersen Filets de sardines	300	20	0	26	0	0	3.8	420	3		50		0060138017745
 Aurora Filets d'anchois plats	200	26.7	0	10	0	0	2	6000	-				0061659000056
 Saupiquet Filet de maquereau	164	12.7	3.6	10.9	0	1.8	1.8	291	-				0773751003230
-SeaQuest Filet de saumon	96	18.4	0	2.4	0	0	0.4	208	-		125		0061483002981
+SeaQuest Filet de saumon	96	18.4	0	2.4	0	0	0.4	208	-		125		0061483002981	piece:125
 Clover leaf Sardines filets désossés jalapeño fumé dans l'huile	226	17.9	3.6	15.5	0	0	3.6	464	-				0061362460093
-Gardein Suprême Chick'n Filets	204	15.5	16.9	8.5	0.7	0.7	0.7	599	4	160c 330 340 415 461	142		0842234409972
+Gardein Suprême Chick'n Filets	204	15.5	16.9	8.5	0.7	0.7	0.7	599	4	160c 330 340 415 461	142		0842234409972	filet:142
 Saupiquet Filet de maquereaux	166	13	3	11.2	0.6		2.1	284	-				0773751005111
 Saupiquet Filets de maquereaux gout fume	182	16.4	0	10.9	0		2.7	400	-				0773751003148
-SeaQuest Filets de sole sauvage	72	12.8	0	2	0	0	0.4	296			125		0060383691257
+SeaQuest Filets de sole sauvage	72	12.8	0	2	0	0	0.4	296			125		0060383691257	filet:62.5
 Selection Macarons à noix de coco avec filet chocolaté	433	3.3	50	23.3	40	6.7	20	100	-				0059749948937
 Compliments Filet de saumon rose sauvage du pacifique	145	20.9	0	6.4	0	0	1.8	68	-				0055742566451
 Compliments Filet de sole sauvage	63	12.7	0	1.8	0	0	0.4	296	-				0055742566444
 Filet de sole	90	20	0	0.7	0		0.2	0	-				0627770133099
-Ilios Filets De Harengs Tomates	208	13.3	5	15	5	0	3.3	483	-		60		0751488673254
+Ilios Filets De Harengs Tomates	208	13.3	5	15	5	0	3.3	483	-		60		0751488673254	boite:180.2
 Seaquest filets de Pangasius	88	18.4	0	1.6	0	0	0.2	24	-		125		0061483005005
 Smoke Herring Filets	226	16.1	0	19.4	0	0	3.2	274	-				0069694017596
 Gardein Supreme F'sh Filets	259	15.5	25.9	10.3	1.7	3.4	0.7	569	-		58		0842234401112
@@ -158,25 +158,25 @@ Filet de saumon sockeye sauvage	136	23.2	0	5.6	0	0	0.8	80	-				0678044000043
 Filet poisson panés	225	9.8	23.5	10.8	2		1	343	-				0061763012037
 Filet sole	80	17	0	1	0		0.3	200	-				0061763039539
 Filets de sole	160	9.6	19.2	4.8	0.8		0.8	440	-				0060249002364
-Connétable Filets de sardines	209	23	0	13	0	1.8	3.1	400	4		55		3263670015379
+Connétable Filets de sardines	209	23	0	13	0	1.8	3.1	400	4		55		3263670015379	cup:220
 Hormel Lemon Garlic Pork Loin Filet	116	17.9	1.8	4.5	0	0	1.8	491	4		112		0037600258364
-Banquet Mega Filets Spicy Crispy Chicken	248	11.5	19.5	13.3	0.9	0.9	2.7	575	4	330 415	113		0031000008451
+Banquet Mega Filets Spicy Crispy Chicken	248	11.5	19.5	13.3	0.9	0.9	2.7	575	4	330 415	113		0031000008451	patty:113
 Gastronomia di mare Filetto di salmone con pelle	224	21	0	16	0	0	2.3	36			100		4335619418394
-Gardein Ultimate Plant-Based Chick'n Filet	248	16.9	14.8	7.7	0.7	0.7	0.7	599	4	171 330 415 450 461 500	142		0842234002494
-Gardein Ultimate Plant-Based Chick'n Filets	211	15.5	16.9	8.5	0.7	0.7	0.7	634	4	171 270 330 415 450 461 500	142		0842234002326
+Gardein Ultimate Plant-Based Chick'n Filet	248	16.9	14.8	7.7	0.7	0.7	0.7	599	4	171 330 415 450 461 500	142		0842234002494	filet:142
+Gardein Ultimate Plant-Based Chick'n Filets	211	15.5	16.9	8.5	0.7	0.7	0.7	634	4	171 270 330 415 450 461 500	142		0842234002326	filet:142
 Golden food Filet de colin d alaska	161	13	12	6.5	0.6	1.1	0.6	284	-		100		2006050189946
 Loc marée Filets de merlu blanc	155	14	12	5.7		0.9	0.6		4		110		2006050140541
 Bosnia And Herzegovina Paprika Fileta	9	0	3.5	0.2	1.8	0	0	265	3		57		0733426010307
-Santa Catarina Filete De Atum Ao Natural	102	22	0	1.5	0	0	0.5	472	-		84		5604450210030
+Santa Catarina Filete De Atum Ao Natural	102	22	0	1.5	0	0	0.5	472	-		84		5604450210030	can:84
 Gedik Çok Tahıllı Çıtır Piliç Fileto	274	14	16.7	16.3	0		2.8		4	262 500	100		8697422942647
 Tesco Salom Filet	228	15.8	0	18.3					-				5051007166737
-Deutsche Küche Herring Filets In Mango Pepper Sauce	212	12.9	7.1	14.1	4.7	0	2.9	306	-		85		4061462939334
+Deutsche Küche Herring Filets In Mango Pepper Sauce	212	12.9	7.1	14.1	4.7	0	2.9	306	-		85		4061462939334	can:257.6
 Délifin Filet de York ultrafin	123	23	1	3					-		100		4068261077670
 Florida Filete De Atún	150	26	0	5			1	0	-		100		7751158011822
 Conad Filetti di Platessa del Pacifico	82	17	0	1.5	0	0	0.4	79	-				8003170103474
 Saupiquet Filet de sardines huile d’olive	232	21	0.5	16	0.2		3.6		-		70		0165257822017
 Dreimaster Thunfisch Filets in eigenem Saft	109	24.9	0	1	0	0	0.3	292	3				42396024
-Asda Wild Salmon Filets	170	21.1	0	9.6	0	0	2		-		90		5051413418208
+Asda Wild Salmon Filets	170	21.1	0	9.6	0	0	2		-		90		5051413418208	fillet:90
 Bofrost Cœurs de filet de lieu noir	81	18.3	0.1	0.9		0.1	0.1		-		100		00000468
 Tesco British chicken Breast Filers	115	21.5	0	3.3	0	0	0.8	71	-		100		5059697385971
 Assi Seasoned File Fish	304	53.6	17.9	2.7	17.9		1.8	3500	3		56		0081652293125
@@ -184,10 +184,10 @@ Moritz Filet de porc fumé	188	31	0.1	7	0.1		6	480	4	250 301			11022770
 Natural Catch Spicy Yellowfin Tuna Filets	153	24.7	0	5.3	0	0	1.2	247	4	160c	85		0860011175070
 Natural Catch Yellowfin Tuna Filets	153	24.7	0	5.3	0	0	1.8	271	3		85		0860011175056
 El Golfo Filete Tempura Merluza	236	11	14	13	1.1	0	4.6	313	4	412 450 500	100		7801323000691
-Stouffer's Fish Filet	184	10.2	18.8	8.2	1.2	0.4	2	247	4	270 401 407 415 450 466 471 500	255		0013800102010
+Stouffer's Fish Filet	184	10.2	18.8	8.2	1.2	0.4	2	247	4	270 401 407 415 450 466 471 500	255		0013800102010	package:255
 Tarczyński Parowki z fileta z indyka	231	14	2.8	18	0.5		5.1	983	3		100		5908230529290
 filets de saumon rose sauvage Seaquest	96	18.4	0	2.4	0		0.4	208			125		0061483002295
-Smithfield Pork loin filet mesquite flavored	123	16.8	3.5	4.4	2.6	0	1.3	370	4	330	113		0070800746880
+Smithfield Pork loin filet mesquite flavored	123	16.8	3.5	4.4	2.6	0	1.3	370	4	330	113		0070800746880	ounc:28.3
 Smithfield Roasted Garlic & Herb Fresh Pork Loin Filet	125	17.9	1.8	4.5		0	1.8	330	4	330	112		0070800746873
 BluGlacier Atlantic Salmon Filet	212	20.4	0	13.3	0	0	3.1	58	-		113		0236274415572
 Hormel Center cut original pork loin filet	132	23.2	1.1	4.4	1.1		1.7	684	4		91		0037600274685
@@ -197,32 +197,32 @@ Smithfield Steakhouse mushroom fresh pork loin filet	156	22.2	2.2	5.6			2.2	289	
 Verde Organic Filet Minton	147	22.3	0	5.9	0	0	2.1	56			170		0857598101349
 Followfish Wildlachs Filets	183	23	1	9.9	0.5		1.6	288	-				4250073455382
 Hormel Mesquite Bbq Pork Loin Filet	107	18.8	0.9	3.6	0.9		1.3	509	4		112		0037600497671
-Michaels Of Brooklyn Filetto Di Pomodoro	38	1.5	5.3	1.5	3.8	1.5		195	3		133		0855019004026
+Michaels Of Brooklyn Filetto Di Pomodoro	38	1.5	5.3	1.5	3.8	1.5		195	3		133		0855019004026	cup:266
 siļķu fileja Viči tradicionālā	173	11.7	0	13.3	0	0	3.3	1667	4	202 211 621	60		4770190035781
-Chef's Requested Chicken Breast Filets	124	18.8	2.4	4.1	0.6	0.3	0.6	341	4	261 326 330	170		0722175383725
+Chef's Requested Chicken Breast Filets	124	18.8	2.4	4.1	0.6	0.3	0.6	341	4	261 326 330	170		0722175383725	chicken filet:170
 NEW Maggi SIMPLY ADD CHICKEN MINI 15 FILETS ASR FR	394	14.9	59.1	9.8	7.6	5.2	0.8	1074	4		100		8445291658790
-Perdue, perfect portions, boneless skinless chicken thigh filets	116	17.9	0	5.4	0	0	1.3	259	4	415	112		0072745068706
-Tony Chachere's Creole Gumbo File	0	0	0	0	0	0	0	0					0071998000181
+Perdue, perfect portions, boneless skinless chicken thigh filets	116	17.9	0	5.4	0	0	1.3	259	4	415	112		0072745068706	piece:112
+Tony Chachere's Creole Gumbo File	0	0	0	0	0	0	0	0					0071998000181	tsp:2
 Crispy breaded chicken breast filets	165	18.8	14.1	2.9	0	0	1.2	306	4	466			0085239189405
 All natural pirk filet	125	17.9	3.6	3.6	2.7	0	0.9	420	-				0070919019622
 Boni Kipfilet Filet de poulet	100	20	0.5	2.5	0.5	1.2	0.9	2	-		30		5400141624748
-Filets de Atum Spiced Tuna Fillets	163	23.5	0	7.8	0		1.2	496	-		119		5600409202385
+Filets de Atum Spiced Tuna Fillets	163	23.5	0	7.8	0		1.2	496	-		119		5600409202385	dir:59.5
 Hormel Pork Loin Filet Herb Dry Seasoned	107	18.8	0.9	3.6	0	0	1.3	598	-		112		0037600217538
 Rim Rock Farms Chicken Breast Filets	188	15.2	13.4	8.9	1.8	0	1.8	580	-		112		0694022406553
-Rock River Cattle Brazilian Steakhouse Seasoned Top Sirloin Filet	114	19.3	0.7	3.6	0	0	1.1	771	-		140		0079041743498
+Rock River Cattle Brazilian Steakhouse Seasoned Top Sirloin Filet	114	19.3	0.7	3.6	0	0	1.1	771	-		140		0079041743498	z:140
 Leclerc Filet de merlu blanc menière	150	14	11	6	1		1		-		120		0200470029987
 Migros Filet de saumon Atlantique sans peau	188	20	1.6	12					-		100		7623186781957
 Sea Gold Thunfisch Filets	164	28.8	0	5.4			1	433	-				42493921
 Tindle Crispy Filets	239	15	15	12	0.1	4.9	2.9	396	-				8885019420252
 Kaufland Tuna filets canned	100	23	0.7	0.6	0.5	0	0.2	472	-				8410131088303
-Angus beef filets	196	16.1	0	15.2	0	0.2	5.4	402	4	250 316	112		0722175912185
+Angus beef filets	196	16.1	0	15.2	0	0.2	5.4	402	4	250 316	112		0722175912185	filet:112
 Optigal Minifilet Filettini Chicken	118	25	0	2	0	0	0.5	39	-				2149354009807
 Perutnina Ptuj Piščančji File	110	23	0	2		0	0.4		-		200		3838977026047
 Spar Kalkoenfilet / Filet de dinde	96	20	0.5	1.4	0.5		0.5	551	-		100		5400210677323
 Boni Selection Paardenfilet Filet de cheval	403	76.7	0.7	3.3			1.7		-				5400141789652
 Edeka Schild-Markelen-Filet Im Tomatensouce	97	15.7	3.2	2.3	2.4		0.7		-		125		4311501168035
-Kirkland Signature Filetes de Pollo Sin Hueso y Sin Piel	97	20.5	0	0	0	0	0	179	-		112		0096619070879
-Life smart Naturalia Filet goberge - Naturalia	72	16	0	0.8	0	0	0	34	-		125		0059749982467
+Kirkland Signature Filetes de Pollo Sin Hueso y Sin Piel	97	20.5	0	0	0	0	0	179	-		112		0096619070879	servings per:4.7
+Life smart Naturalia Filet goberge - Naturalia	72	16	0	0.8	0	0	0	34	-		125		0059749982467	filet:125
 Sea Quest Filets de sole sauvage	72	17.6	0	0.4	0	0	0.2	120	-		125		0061483002387
 Smithfield Original recipe fresh pork loin filet	112	17.9	0	4.5	0	0	1.8	196	-				0070800216345
 Trader Joe's Oakwood Smoked Trout Filet	179	25	0	8.9	0	0	1.8	268	-		56		0279606207148
@@ -234,14 +234,14 @@ Il Capitano Bianchi Fileti Lososa U Paradajz Sosu	180	11.7	5.6	12.3	4.2		1.7	900
 Kroger Peppercorn Pork Loin Filet	123	16.8	3.5	4.4	1.8	0	1.3	591	-		113		0011110662699
 Lidl 1 Filets Cabillaud Façon Fish And Chips	200	12	13	11	1.1	0.7	1		-		100		08971784
 Lidl Filet Colin a la bordelaises	141	13	5.7	7.3	0.5		0.7		-		200		11117704
-Meijer Breaded Fish Filets	213	11.1	24.1	8.3	0.9	0.9	0.9	315	-		108		0713733426978
+Meijer Breaded Fish Filets	213	11.1	24.1	8.3	0.9	0.9	0.9	315	-		108		0713733426978	piece:54
 Mein Snack Pack Chicken Breast Filet Toscana spices	89	22.7	0.7	2.7	0	0	0.5	6133	-		150		4000145765808
-Ocean Sea By Lidl Crunchy Breaded Fish Filets	238	11.9	29.8	9.5	1.2	1.2	1.2	524	-		84		4056489932086
-Perdue–Harvestland Chicken Thigh Filets	134	17.9	0	7.1	0	0	1.8	85	-		112		0207477507791
+Ocean Sea By Lidl Crunchy Breaded Fish Filets	238	11.9	29.8	9.5	1.2	1.2	1.2	524	-		84		4056489932086	fillet:84
+Perdue–Harvestland Chicken Thigh Filets	134	17.9	0	7.1	0	0	1.8	85	-		112		0207477507791	filet:112
 Piacersi CONAD 5 Cereali Integrali, Filetti di Pollo e Verdure	417	22	62	12	7	13	2.1	700	-		350		8003170102507
 Trader Joe's Cod Filet	79	17.6	0	0.9				53	-		113		0274137012971
 Trader Joes Alaskan Wild Sockeye Salmon Filet	132	22	0	4.4	0		0.9	44	-		113		0220948212994
-Tyson Classic Garlic & Herb Boneless Skinless Chicken Breast Filets	129	20.6	1.8	4.1	0.6	0	1.2	288	-		170		0027182725507
+Tyson Classic Garlic & Herb Boneless Skinless Chicken Breast Filets	129	20.6	1.8	4.1	0.6	0	1.2	288	-		170		0027182725507	piece:170
 Bacalao filetes salted alaskan pollock	95	21.8	0	0.9	0	0	0	9191	-				0037071400019
 Crispy Chicken Sandwich Filets	221	14.2	20.4	8.8	0.9	0	2.7	549	-				0075278997338
 Hot & Spicy Crispy Chik’n Filet	235	20	20	9.4	2.4	2.4	1.8	553	-				0028989104847
@@ -308,7 +308,7 @@ Flamingo Filet de poulet	210	14	19	9	1	2	1	370	-				0065137877291
 Naturalia Filets de Sole	80	18	0	0.5	0	0	0	115	-				0059749982474
 Naturalia Haddock Filet	75	18	0	0.4	0	0	0.2	71	-				0059749982443
 Poitrines de poulet sans peau filet	110	23	0	2.5	0	0	0.5	45	-				0237579109005
-President’s Choice Miso Maple Flavour Breaded Salmon Filets	184	15.2	16	6.4	4.8	0.8	1.2	312	-		125		0060383097271
+President’s Choice Miso Maple Flavour Breaded Salmon Filets	184	15.2	16	6.4	4.8	0.8	1.2	312	-		125		0060383097271	fillet:125
 Rio Mare Filet de saumon	176	20	0	11.2	0	0	2	400	-				8004030732315
 Saupiquet Filet de sardines	145	16.4	0	8.2	0	0	0.9	764	-				0773751003490
 Save On Foods Chicken Breast Filets - Boneless	104	23.2	0.8	0.8			0.2	36	-		125		0283931509112
@@ -318,23 +318,23 @@ Filets de goberge d'Alaska en pâte	205	6.2	17.8	12.5	1.7		0.9	40	4				006221815
 Iglo Filetes Recheados Tomate e Mozzarella	257	13	17	15	1.9	1	1.6		-		100		5000116126125
 Rock Harbour Marinated Salmon Filet	186	20.4	1.8	10.6	0.9	0	1.8	221	-		113		0628233001412
 St Hubert Filet De Poitrine Poulet	256	12.8	15.4	15.4	2.6	0	1	359	-		39		0066701007267
-Brunswick Filets de sardines	153	18.8	0	8.2	0	0	1.2	388	-		85		0066613122037
+Brunswick Filets de sardines	153	18.8	0	8.2	0	0	1.2	388	-		85		0066613122037	can:85
 C'est prêt! Filet saumon érable chipot / Maple Chipotle Salmon Fam	240	21.2	5.8	14.4	5.3	0.5	3.4	385	-		104		2068490004357
 Choripdong Seasoned Wild Filefish	300	66.7	6.7	1.7	6.7			2667	-		30		0761898667866
 Farm Boy Chicken Breast Cutlet Alabama Filet Removed	180	23	1	9	1	0	1	440	-		100		0271178008253
-Feature Foods Herring Filets	200	9.1	16.4	10.9	14.5	0	1.8	691	-		55		0063723120400
+Feature Foods Herring Filets	200	9.1	16.4	10.9	14.5	0	1.8	691	-		55		0063723120400	filet:11
 Filet Gourmet Pesto Orzo And Basilic Chicken	162	11.2	15.8	5.8	1	1.5	1.2	250	-		400		0297781012999
-Fjörd Océanic Filet Truite	140	20	0	6					-		100		8133970031858
-For Happy Family Spicy Dried Filefish	333	20	60	1.3	33.3	0	0.7	933	-		30		8809102953069
-M&m Bacon Wrapped Beef Filet Mignons	176	15.3	0.6	12.4		0.6	5.3	141	-		170		0661815005958
-Maple Leaf Prime Boneless Skinless Chicken Breasts Filet Removed	120	22.4	0	2.8	0	0	0.4	44	-		125		0222387731104
+Fjörd Océanic Filet Truite	140	20	0	6					-		100		8133970031858	fillet:200
+For Happy Family Spicy Dried Filefish	333	20	60	1.3	33.3	0	0.7	933	-		30		8809102953069	morceaux:3.3
+M&m Bacon Wrapped Beef Filet Mignons	176	15.3	0.6	12.4		0.6	5.3	141	-		170		0661815005958	filet:170
+Maple Leaf Prime Boneless Skinless Chicken Breasts Filet Removed	120	22.4	0	2.8	0	0	0.4	44	-		125		0222387731104	piece:83.3
 Naturallis Filé de Frango Parmegiana com Purê de Couve Flor	120	14	8.6	3.6	3.5	1.6	1		-		300		6548964631668
-Ricardo Filet De Porc A L'ail Fines Herbes	152	19.2	2.4	7.2	0	0.8	0.8	392	-		125		0223834013286
-Saveon Chicken Breast Filets	104	23.2	0.8	0.8	0	0	0.2	36	-		125		0292615308712
+Ricardo Filet De Porc A L'ail Fines Herbes	152	19.2	2.4	7.2	0	0.8	0.8	392	-		125		0223834013286	piece:250
+Saveon Chicken Breast Filets	104	23.2	0.8	0.8	0	0	0.2	36	-		125		0292615308712	breast:125
 Spar natur pur Bio-ente filet	229	19	0	17	0		5	2	-		240		9100000003566
 Summerhill Market Breaded Sole Filet	220	20	17	7	1	1	1.5	1190	-		100		0209609003874
-Tavola Filet Of Sole With Lemon Dill Aioli	145	9.8	15.8	4.5	1	1	1	293	-		400		0876180001225
-Top Chef Pollock Filets	53	12.4	0	0.4	0	0	0.1	336	-		113		0068689146181
+Tavola Filet Of Sole With Lemon Dill Aioli	145	9.8	15.8	4.5	1	1	1	293	-		400		0876180001225	container:400
+Top Chef Pollock Filets	53	12.4	0	0.4	0	0	0.1	336	-		113		0068689146181	filet:113
 Whole Foods Wild King Salmon Filet	152	16	0	9.6	0	0	1.6	40	-		125		0213476023903
 Fileja Tricolore	361	11.8	71.6	1.5	3	3.4	0.2		-				8032793500117
 Fileja agli spinaci	361	11.8	71.6	1.5	3	3.4	0.2		-				8032793500087

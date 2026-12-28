@@ -10,8 +10,8 @@ Casa Azzurra Mozzarella	216	17	1	16	1	0	11	275	3	330	100		3760056260113
 Casa Azzurra Parmigiano Reggiano Aop	402	32	0	30	0	0	20	640	3				3760056260076
 Casa Azzurra Ricotta	150	7.5	3	12	3		8.4	0	4	330	100		3760056260519
 Carrefour BIO Muesli de superfrutas sin azúcares añadidos	350	9.4	64	4.5	13	9	0.7	8	3				3560071407537
-Galletas Gullon Galletas Chip Choco Sin Gluten Sin Azúcares Añadidos	444	5.5	63	23	0.7	4.5	6	232	4	322 500 503 965	10		8410376037883
-Mercadona Bebida de soja 0% azúcares	32	2.8	0.8	1.6	0	0.4	0	0	3		250	1	8480000293145
+Galletas Gullon Galletas Chip Choco Sin Gluten Sin Azúcares Añadidos	444	5.5	63	23	0.7	4.5	6	232	4	322 500 503 965	10		8410376037883	cookie:10
+Mercadona Bebida de soja 0% azúcares	32	2.8	0.8	1.6	0	0.4	0	0	3		250	1	8480000293145	vaso:250
 Gullón Mini Chip Choco Zero Sin Azúcares	441	5.9	58	23	0.5	9.6	5.5	60			4		8410376064070
 Galletas Gullon Galleta ligera sin sal y sin azúcar	408	9	58	13	2.8	17	1.5	4	4	224 322 502 965			8410376002201
 Nescafé Azera Americano	288	19.5	43.2	1.8	0	19.5	0.2	41	1				8445290044891
@@ -32,8 +32,8 @@ Mercadona Pan tostado 100% integral bajo en sal y en azúcares	388	17.7	61	5.7	2
 Casa azzurra Parmigiano Reggiano AOP 200g	402	32	0	30	0	0	20	640	3				3760056264906
 Europraline S.l Chocolate Extrafino 80% NOIR 0% azúcares añadidos	514	10	26	43	1.1		27	24	4	322 965			8410679234514
 Minerva Petingas em Azeite	218	23	0.5	14	0.5		3.6	590	-				5606677001668
-Coca Cola Aquarius Zero Azúcar	1	0	0	0	0	0	0	20	4	330 414 445 576 950 951 955	1500	1	5449000171771
-Mercadona Batido cacao 0% azúcares añadidos	37	2.3	5.9	0.5	5.6		0.3	79	4	407 412 418 451 950	200	1	8480000229670
+Coca Cola Aquarius Zero Azúcar	1	0	0	0	0	0	0	20	4	330 414 445 576 950 951 955	1500	1	5449000171771	bottle:1500
+Mercadona Batido cacao 0% azúcares añadidos	37	2.3	5.9	0.5	5.6		0.3	79	4	407 412 418 451 950	200	1	8480000229670	brick:200
 Azumaya Tofu	82	8.2	2.4	4.7	1.2	1.2	0.6	6	3		85		0074326000129
 Mercadona Gelatina 0 azúcar	1	0	0.2	0	0		0	56					8402001009143
 Lidl Filete Atum Em Azeite	341	19	0.7	29	0	0	4.7	292	3		100		4335619285644
@@ -43,32 +43,32 @@ Gerblé MATIN multicereales sin azucar	362	8.2	70	3.8	1.3	7.3	0.7	320	4		100		31
 Galletas Artiach S.a.u Marbú Dorada 0% Azúcares Añadidos	422	6.5	65	17	0.7	4.3	1.7	356	4	223 304 306 500 503 965	6		8436048964622
 Hero España Confitura de melocotones 0% azúcares añadidos	45	0.5	13.2	0.1	4.6	1.5	0	0	4	202 300 330 440 509 955 965	20		8410175068484
 Galletas Gullon Zero sin azúcares María	408	7	75	11	0.5	0	1.3	400	4	223 322 500 503 965	30		8410376010701
-Peroni Nastro Azzurro 0.0%	23	0.2	5.6	0	0.8				4		330	1	0048000214065
+Peroni Nastro Azzurro 0.0%	23	0.2	5.6	0	0.8				4		330	1	0048000214065	bottle:330
 Mercadona Yogur Natural 0% grasa 0% azúcar	36	4.3	4.5	0.1	4.5		0	52	4		125		8480000202109
 Esgir S.l Mix cereales 0% azúcares añadidos	374	11	70.9	3.6	1.8	7.1	0.6	134	4	322	100		8414472103909
 Casa Azzurra Burrata Di Bufala	281	8.6	0.8	27	0.7		19	224	4				3760056265309
-Azuma Gourmet Seaweed Salad	90	3.3	9.8	4.1	4.9	4.9	0.8	492	4	102 133 406 415	122		0745329000019
+Azuma Gourmet Seaweed Salad	90	3.3	9.8	4.1	4.9	4.9	0.8	492	4	102 133 406 415	122		0745329000019	cup:244
 San Benedetto Agua mineral con frutos rojos zero azúcares	12	0.1	3	0	3		0	8	4	300 330 331 952		1	8429359002817
 Hacendado Cola zero azúcar zero cafeína	0	0	0.1	0	0		0	8	4	150d 338 950 951 952	33		8480000290366
 7up Pink Zero Azúcar	1	0	0	0	0	0	0	68	4	160d 202 296 300 330 331 414 444 950 951 955	250	1	8410494304515
-Esporao Azeite-portugal extra virgin olive oil	800	0	0	93.3			10	0	2		15	1	5601989997760
-Goya Sazon azafran econopak	0	0	0	0	0	0	0	15240	4	102 129 164 621	1		0041331037778
+Esporao Azeite-portugal extra virgin olive oil	800	0	0	93.3			10	0	2		15	1	5601989997760	lablespoon:15
+Goya Sazon azafran econopak	0	0	0	0	0	0	0	15240	4	102 129 164 621	1		0041331037778	tsp:4
 Piteu Petingas Em Azeite	120	12	0.5	8.5					-				5601029001327
 Azin Foods Mazafati	90	1	24	0	21	2	0	0	1				0627843979517
 Aztec Chipotle Flavour pür grains	177	5.9	33.6	3.6	1.8	5	0.5	364	3		220		0068100903201
 Les Aliments Nutri-Delices Azim pain de kamut	140	4	26	1.5	1	3	0.2	75	3				0062138001786
-Peroni Azzuro	24	0.3	5.8	0					-		330		8008440414014
+Peroni Azzuro	24	0.3	5.8	0					-		330		8008440414014	can:330
 Azumaya Extra firm Tofu	94	9.4	2.4	4.7	1.2	1.2	0.6	6	3		85		0074326000136
-Azteca Flour Tortillas	354	8.3	62.5	7.3	2.1	2.1	0.8	750	4	341 422 450	48		0041289895505
+Azteca Flour Tortillas	354	8.3	62.5	7.3	2.1	2.1	0.8	750	4	341 422 450	48		0041289895505	tortilla:24
 Azul Coconut Water	29	0	6.9	0	5.7	0	0	27	4	223 296 466	245	1	0036426300714
-Donas azucaradas sugared donuts	434	5.7	52.8	22.6	24.5	1.9	11.3	736	4	102 129 171 200 281 282 322 341 407 412 415 450 466 471 500	53		0074323028140
+Donas azucaradas sugared donuts	434	5.7	52.8	22.6	24.5	1.9	11.3	736	4	102 129 171 200 281 282 322 341 407 412 415 450 466 471 500	53		0074323028140	piece:26.5
 de Azi Supa Crema Cu Rosii	72	0.9	11.7	2	4.5	1.8	0.4		-		390		5941334013982
 Smuckers Mermelada de fresa sin azúcar	111	0.2	27.2	0.1	2.9	2			-		15		0051500617793
 Colun Yoghurt Protein Plus! Sin Azúcar Añadida sabor Frutilla	56	7.4	5.9	0.3	4.3		0.2	60	4	202 428 955 960	150		7802920011271
 Bilash Nescafé Azera decaff Americano	329	12.3	71.8	0.9	0	0.9	0.1	24	1				7613035415201
 Regimel Mermelada 0% Azúcar Durazno	46	0.3	6.6	0	2		0	14	4	160a 202 211 296 330 331 440 955	15		7801305002477
 Regimel Mermelada | 0% Azúcar Frutilla	42	0.3	6.1	0.2	6.1			15	4	129 202 211 330 440 900 900a 955	15		7801305003368
-Coca-Cola Zero Azucar	0	0	0	0	0		0	35	4	150a 211 338 950 951	200	1	7801610350652
+Coca-Cola Zero Azucar	0	0	0	0	0		0	35	4	150a 211 338 950 951	200	1	7801610350652	vaso:200
 Gayo Azul Gouda cheese slices	333	23.8	0	28.6	0	0	19	667	3		21		0672583334140
 Mira Azul coconut water with pineapple	27	0	6.7	0	6.3	0	0		1			1	0036426109164
 Azteca Original Thin Soft & Tender Flour Tortillas	350	7.5	62.5	7.5	0	2.5	0	750	4	341 422 450	40		0041289895703
@@ -76,14 +76,14 @@ Azteca Ultragrain Tortillas	316	7.9	52.6	7.9	2.6	5.3	4	500	4	223 296 422 471	38	
 Nature's Heart ALMENDRA sin azúcar	15	0.6	0.5	1.1	0.1		0.1	47			200	1	0018871097005
 Azteca Milling Nixta masa corn flour	367	6.7	76.7	5	0	6.7	0	50	4	466	30		0037297914543
 Chocolates Valor Chocolate negro sin azucar	480	11	48	36	0	14	23	16	4	322 960 965	33		0072247435983
-Paleo Protein Powder Aztec Vanilla	400	86.7	3.3	3.3	0	3.3	0	767	4	322	30		0850052007010
+Paleo Protein Powder Aztec Vanilla	400	86.7	3.3	3.3	0	3.3	0	767	4	322	30		0850052007010	scoop:30
 Quaker Avena Integral Instant Sabor Sin Azúcar Arándano	65	2.4	11.3	1.1	2.1	7.5	0.2	21	4		40		7500478039630
-Azure Market Creamy Peanut Butter Salted	633	26.7	23.3	46.7	6.7	6.7	6.7	167	3		30		0685051935565
-Bimbo Bakeries Donas Azucaradas	438	5.7	54.3	22.9	24.8	1	11.4	733	4	102 129 171 200 281 282 322 341 407 412 415 450 466 471 500	105		0074323091137
+Azure Market Creamy Peanut Butter Salted	633	26.7	23.3	46.7	6.7	6.7	6.7	167	3		30		0685051935565	tbsp:15
+Bimbo Bakeries Donas Azucaradas	438	5.7	54.3	22.9	24.8	1	11.4	733	4	102 129 171 200 281 282 322 341 407 412 415 450 466 471 500	105		0074323091137	piece:26.2
 Amalfi Polvilho Azedo	360	0	90	0					-		20		7896035921334
-G.T Japan Maeda-en, red bean ice cream, azuki	200	2.9	27.1	10	21.4	0	5.7	71	4	407 410 412 466 471	70		0019022105181
+G.T Japan Maeda-en, red bean ice cream, azuki	200	2.9	27.1	10	21.4	0	5.7	71	4	407 410 412 466 471	70		0019022105181	cup:140
 Morinaga's Milk Caramel, Azuki	444	4	76.6	8.1	76.6	0	8.1	123	4	322 420	25		0074410729981
-Aztec Ensalada Wild Tuna	217	11.7	12.5	13.3	0.8	2.5	2.1	275	3		120		0812410000613
+Aztec Ensalada Wild Tuna	217	11.7	12.5	13.3	0.8	2.5	2.1	275	3		120		0812410000613	can:120
 Ecovida Galletas Digestive Sin Azúcar	410	5.9	41.1	19.9	1.6	9.2	10.2	55	4	319 965	30		7803520003673
 Fit & Easy Lunch Box Proteinowy W Stylu Azjatyckim	185	11	10	10.7				338	-				5902211667223
 Nutri Snacks Galleta sin azúcar Chocolate	396	8.3	66.7	16.7	0	14.6	4.2	229	-		24		0873617001742
@@ -92,7 +92,7 @@ Yes Griego sin azúcar fresa	87	8	9.3	1.7	8	0	0.7		-		150		0787003003244
 Azul Coconut water with Mango	26	0	6.7	0	6.3	0	0	26	-		490	1	0036426108167
 Nature's Heart Almendra Vainilla Sin Azúcar	14	0.5	0.7	1.1	0.1		0.1	46	4	322 412 415	200	1	8445291857971
 Minato, rice cake (azuki daifuku)	348	2.4	84.7	0	84.7	0	0	12	4	428	59		4971679010286
-Azuma Organic Natto	195	15	12.5	8.8	2.5	7.5		0	-		40		4970030028649
+Azuma Organic Natto	195	15	12.5	8.8	2.5	7.5		0	-		40		4970030028649	pack:40
 Continente Polvilho Azedo	346	0.5	85.1	0.1	2	1.5	0.1	4	-				5601312108535
 Danone Oikos Yoghurt griego natural sin azúcar	78	10	6.7	2.8	5.2			25	-				7506443108967
 Harina de maiz azul	367	6.7	76.7	5	0		0	0	-				0015878012703
@@ -107,20 +107,20 @@ Yogurt Fresa con toppings - Estrella Azul	266	5	43	8					-		190		0088209730430
 Nescafé Azera Americano Instant Coffee with Ground Beans	288	19.5	43.2	1.8	0	19.5	0.2	41	1				7613034065520
 Azores Cambridge Bakery Portuguese Dinner Rolls	280	10	54	2	2	2	0.4	528	4		50		0622810120220
 Virginias Turrón blando almendra sin azúcares añadidos	512	15.8	35	37	1.6	7.7	3.3	12	-				8437019744311
-Hari Maza Harina De Maiz Azul	110	2	23	1			0	0	-		100		7503004489008
+Hari Maza Harina De Maiz Azul	110	2	23	1			0	0	-		100		7503004489008	tbsp:50
 Pain Azer Bread	298	14	59.6	0	0.5	7	0	263	-				0020190519854
 Molineta Azafran Safron	352	11.4	61.5	5.8	42.4	3.9	1.6	148	1				8437015684086
 Nescafe Azera americano INSTANT COFFEE WITH FINELY GROUND BEANS	1	0.1	0	0	0	0.3	0	0	-				7613035302884
 Azeite Virgem Extra	821	0	0	91.2	0	0	13.1	0	2				5603952002143
-Azra’s Original Chickpea Burgers	112	5	22.5	2.5	2.5	5	0.2	312	-		80		0627987289435
+Azra’s Original Chickpea Burgers	112	5	22.5	2.5	2.5	5	0.2	312	-		80		0627987289435	patty:80
 Aztecs Revenge Sriracha Sauce	0	0	0	0	0	0	0	3200	-				0853511003301
 Frozen Sweet Azuki Bean Bars	108	1.5	23.1	0	15.4	1.5	0		-				0074410732301
-Evive Smoothie Azteque	119	4.4	23	1.9	13.3	3.7	1.1	48	-		135		0628110947246
+Evive Smoothie Azteque	119	4.4	23	1.9	13.3	3.7	1.1	48	-		135		0628110947246	wheel:135
 Azores Hot Dog Bun	233	8.3	45	3.3	1.7	1.7	0	450	-		60		0622810121500
 Azores Mini Kaiser	255	9.1	47.3	3.6	1.8	1.8	0	491	-		55		0062281013285
 Azores White Sliced Bread	235	8.8	47.1	2.9	2.9	2.9	1.5	500	-		34		0622810110207
-Katz Azz Mild Ghost Pepper	188	25	6.2	6.2	3.1	0	3.1	1094	-		32		0011042017031
-Luker Tradicional Chocolate De Mesa Sin Azucar	22	0.5	0.9	1.9	0	0.5	1.2	2	-		200	1	7702088215491
-Niseko Azuki Beans And Condensed Milk Ice Cream Bar	189	3.2	32.6	5.3	29.5	0	4.7	32	-		95	1	4711506424028
+Katz Azz Mild Ghost Pepper	188	25	6.2	6.2	3.1	0	3.1	1094	-		32		0011042017031	piece:8
+Luker Tradicional Chocolate De Mesa Sin Azucar	22	0.5	0.9	1.9	0	0.5	1.2	2	-		200	1	7702088215491	square:200
+Niseko Azuki Beans And Condensed Milk Ice Cream Bar	189	3.2	32.6	5.3	29.5	0	4.7	32	-		95	1	4711506424028	bar:95
 Azeiterio	800	0	0	93.3	0	0	13.3	0	-				0062962004052
 Quinoa Azim	300	10	50	2.5	0		0.5	125	-				0062138001816

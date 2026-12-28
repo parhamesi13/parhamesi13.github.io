@@ -1,70 +1,70 @@
-Stouffer's Chicken Pesto Rigatoni	181	10.5	17.3	8	1.3	0.8	2.5	308	4	150a 330 407 472e	237		0013800047083
-Stouffer's Chicken Alfredo	135	7.7	14.5	5.1	1.3	1	2.7	313	4	415 471 472e	297		0013800101150
-Stouffer's Classic Lasagna with Meat & Sauce	121	7.1	13.8	4	2.4	1	2	354	4		297		0013800103215
-Trader Joe's Steak & Stout Pies	283	12	22.6	16.3	1.1	1.1	8.8	417	4	150c 415	283		00519595
-Stouffer's Meatloaf	100	7.1	9.3	5.4	1.8	1.1	2.5	329	4	428	280		0013800100726
+Stouffer's Chicken Pesto Rigatoni	181	10.5	17.3	8	1.3	0.8	2.5	308	4	150a 330 407 472e	237		0013800047083	package:237
+Stouffer's Chicken Alfredo	135	7.7	14.5	5.1	1.3	1	2.7	313	4	415 471 472e	297		0013800101150	package:297
+Stouffer's Classic Lasagna with Meat & Sauce	121	7.1	13.8	4	2.4	1	2	354	4		297		0013800103215	package:297
+Trader Joe's Steak & Stout Pies	283	12	22.6	16.3	1.1	1.1	8.8	417	4	150c 415	283		00519595	pie:283
+Stouffer's Meatloaf	100	7.1	9.3	5.4	1.8	1.1	2.5	329	4	428	280		0013800100726	package:280
 Stouffer's Greek Chicken Fit Wrap	228	9	31	7.6	1.4	2.1	2.4	469	4	322 412 500	145		0055000202183
 Stouffer's Macaroni & Cheese	147	6.5	15.9	6.8	1.8	0.6	2.6	344	4	1104 160b 270 415 460	340		0055000610278
 Stouffer's Veau Parmigiana	102	5.6	14.6	2.5	2.2		1.1	233	-				0055000623056
 Stouffer's Stuffed Peppers	73	3.2	9.1	2.7	2.7	0.9	1.1	341	4	150c 270 330 414	220		0013800100672
-Stouffer's Cheesy Chicken and Broccoli Pasta Bake	136	8.1	11.9	6.4	1.7	0.8	3	360	4	270 407 471	236		0013800190741
-Stouffer's Spaghetti With Meat Sauce	126	5.6	16.5	4.1	1.8	1.2	1.2	256	4	330 471	340		0013800120076
-Stouffer's Family size vegetable lasagna freshly made pasta layered between	117	5.2	15.2	3.9	2.6	0.9	1.5	322	4		230		0013800555106
-Stouffer's French Bread Pizzas	251	11.4	26.9	10.8	4.8	2.4	10.8	1090	4	260 270 282 297 415 471	334		0013800151834
-Stouffer's Roast Turkey	99	6.6	11	3.3	1.1	0.7	1.5	338	4	100 150c 160b 322 407 414 471	272		0013800101723
-Stouffer's Meat Lovers Lasagna	169	8	14.1	8.9	1.9	0.9	3.8	366	4	160c	213		0013800836625
-Stouffer's Fettuccine Alfredo	196	3.5	18.4	11	0.6	0.3	1.3	93	4	100 270 327 415 472e	326		0013800120069
-Stouffer's Salisbury Steak	125	8.1	9.9	5.9	1.5	0.7	2.9	357	4	428	272		0013800100702
-Stouffer's, fit kitchen, oven roasted chicken	69	6.9	8	1.1	1.3	1.3	0.5	200	4	150c 1520 270 322 330 414 415	375		0013800293466
-Stouffer's Macaroni And Beef	101	4.7	12.9	3.6	2.7	1.1	1.4	263	4	330	365		0013800447845
+Stouffer's Cheesy Chicken and Broccoli Pasta Bake	136	8.1	11.9	6.4	1.7	0.8	3	360	4	270 407 471	236		0013800190741	cup:236
+Stouffer's Spaghetti With Meat Sauce	126	5.6	16.5	4.1	1.8	1.2	1.2	256	4	330 471	340		0013800120076	package:340
+Stouffer's Family size vegetable lasagna freshly made pasta layered between	117	5.2	15.2	3.9	2.6	0.9	1.5	322	4		230		0013800555106	cup:230
+Stouffer's French Bread Pizzas	251	11.4	26.9	10.8	4.8	2.4	10.8	1090	4	260 270 282 297 415 471	334		0013800151834	pizza:167
+Stouffer's Roast Turkey	99	6.6	11	3.3	1.1	0.7	1.5	338	4	100 150c 160b 322 407 414 471	272		0013800101723	package:272
+Stouffer's Meat Lovers Lasagna	169	8	14.1	8.9	1.9	0.9	3.8	366	4	160c	213		0013800836625	cup:213
+Stouffer's Fettuccine Alfredo	196	3.5	18.4	11	0.6	0.3	1.3	93	4	100 270 327 415 472e	326		0013800120069	package:326
+Stouffer's Salisbury Steak	125	8.1	9.9	5.9	1.5	0.7	2.9	357	4	428	272		0013800100702	package:272
+Stouffer's, fit kitchen, oven roasted chicken	69	6.9	8	1.1	1.3	1.3	0.5	200	4	150c 1520 270 322 330 414 415	375		0013800293466	package:375
+Stouffer's Macaroni And Beef	101	4.7	12.9	3.6	2.7	1.1	1.4	263	4	330	365		0013800447845	package:365
 Stouffer’s Five cheese lasagna freshly made pasta layered between a blend of	114	5.9	14.8	3.4	4.2	1.3	1.5	257	4	330 407 415	237		0013800030535
-Stouffer's Macaroni & cheese freshly made pasta in a real cheddar sauce with	124	5.6	13.5	5.3	1.5	0.9	2.6	315	4	160b	340		0013800447920
-Stouffer’s Teriyaki Chicken Air Fryer Meals	116	6.4	14.1	3.9	4.8	1.3	0.6	441	-		311		0013800767806
-Stouffer's Romano Crusted Chicken	162	8.3	17.9	6.2	1.4	0.7	2.4	303	4	150c 270 330 336 500	290		0013800168337
-Stouffer's Baked Ziti	113	4.7	13.2	3.9	2.7	1.2	1.9	319	4	330 471	257		0013800197368
-Stouffer's Chicken enchiladas	145	7.7	18.4	4.3	1.9	1.4	2.2	454	4	330	207		0013800551733
-Stouffer's Chicken Bacon Ranch Pasta	157	9.3	16.4	6.3	3	0.5	2.8	275	4	250 316 410	396		0013800470089
-Stouffer's Chicken Pot Pie	130	7.9	13.3	4.8	1.6	1.3	2.4	212	4	160b 415	255		0637480090322
-Stouffer's Grandma's Chicken & Vegetable Rice Bake	148	7.6	16.5	5.9	2.1	0.2	1.9	322	4	270 407	236		0013800190864
-Stouffer's Turkey Tetrazzini Casserole	150	6.5	13.2	7.9	2.4	0.6	2.1	274	4	407	340		0013800447906
-Stouffer’s Satisfying servings salisbury steak	128	8	10.4	6.2	1.6	0.7	3.1	366	4	1400 150c 270 327 330 363 412 415 471	453		0013800448354
-Stouffer Baked chicken	250	22	19	9	4	1	3.5	860	4	100 150c 160b 407 415 471	251		0013800101709
-Stouffer's Fish Filet	184	10.2	18.8	8.2	1.2	0.4	2	247	4	270 401 407 415 450 466 471 500	255		0013800102010
-Stouffer's Freshly made egg noodles, tuna, mushrooms, celery & peas in a creamy	115	5.9	11.2	5.3	2.1	0.6	1.8	235	4	270	340		0013800447883
+Stouffer's Macaroni & cheese freshly made pasta in a real cheddar sauce with	124	5.6	13.5	5.3	1.5	0.9	2.6	315	4	160b	340		0013800447920	package:340
+Stouffer’s Teriyaki Chicken Air Fryer Meals	116	6.4	14.1	3.9	4.8	1.3	0.6	441	-		311		0013800767806	package:622
+Stouffer's Romano Crusted Chicken	162	8.3	17.9	6.2	1.4	0.7	2.4	303	4	150c 270 330 336 500	290		0013800168337	package:290
+Stouffer's Baked Ziti	113	4.7	13.2	3.9	2.7	1.2	1.9	319	4	330 471	257		0013800197368	cup:257
+Stouffer's Chicken enchiladas	145	7.7	18.4	4.3	1.9	1.4	2.2	454	4	330	207		0013800551733	enchilada:207
+Stouffer's Chicken Bacon Ranch Pasta	157	9.3	16.4	6.3	3	0.5	2.8	275	4	250 316 410	396		0013800470089	package:396
+Stouffer's Chicken Pot Pie	130	7.9	13.3	4.8	1.6	1.3	2.4	212	4	160b 415	255		0637480090322	pack:255
+Stouffer's Grandma's Chicken & Vegetable Rice Bake	148	7.6	16.5	5.9	2.1	0.2	1.9	322	4	270 407	236		0013800190864	cup:236
+Stouffer's Turkey Tetrazzini Casserole	150	6.5	13.2	7.9	2.4	0.6	2.1	274	4	407	340		0013800447906	package:340
+Stouffer’s Satisfying servings salisbury steak	128	8	10.4	6.2	1.6	0.7	3.1	366	4	1400 150c 270 327 330 363 412 415 471	453		0013800448354	package:453
+Stouffer Baked chicken	250	22	19	9	4	1	3.5	860	4	100 150c 160b 407 415 471	251		0013800101709	package:251
+Stouffer's Fish Filet	184	10.2	18.8	8.2	1.2	0.4	2	247	4	270 401 407 415 450 466 471 500	255		0013800102010	package:255
+Stouffer's Freshly made egg noodles, tuna, mushrooms, celery & peas in a creamy	115	5.9	11.2	5.3	2.1	0.6	1.8	235	4	270	340		0013800447883	package:340
 Stouffer's Spinach Soufflé	130	4.3	5.7	7.1	2.1	1.4	1.4	314	4		140		0013800105851
-Stouffer's Stuffed Pepper	64	3.5	7.8	2.8	2.5	0.7	1.1	266	4	150c 330 414	283		0013800100665
-Stouffer's Chicken à La King Casserole	133	6.3	15.2	5.1	1.9	0	1.3	291	4	270 407	158		0013800120083
+Stouffer's Stuffed Pepper	64	3.5	7.8	2.8	2.5	0.7	1.1	266	4	150c 330 414	283		0013800100665	package:283
+Stouffer's Chicken à La King Casserole	133	6.3	15.2	5.1	1.9	0	1.3	291	4	270 407	158		0013800120083	cup:158
 Stouffer's Fried Chicken	139	7.6	12.8	6.4	0.8	0.8	1.8	359	4	100 150a 160b 160c 407 415 471	251		0013800100399
 Stouffer's Mac & Cheese	138	5.8	15.1	6.2	1.8	0.4	2.7	13	4	100 160b 270 415	225		0013800103420
-Stouffer's Orange Chicken	125	7.4	14.1	4.5	4.5	1.3	0.8	441	-		311		0013800619761
+Stouffer's Orange Chicken	125	7.4	14.1	4.5	4.5	1.3	0.8	441	-		311		0013800619761	package:622
 Stouffer's Ultimate Five Cheese Mac	199	9.7	15	11.5	2.2	0.4	6.2	442	4	160b 270 415	226		0013800833723
 Stouffer's Vegetable Lasagna	156	6.2	14.8	7.8	2.9	1.2	2.5	358	4		243		0013800190024
-Stouffer's Chicken Parmesan	135	7.1	15.3	5.3	2.4	1.2	1.5	306	4	150c 160c 270 330 336 500	340		0013800101716
+Stouffer's Chicken Parmesan	135	7.1	15.3	5.3	2.4	1.2	1.5	306	4	150c 160c 270 330 336 500	340		0013800101716	package:340
 Stouffer's Lasagna	129	6.2	15.8	4.6	4.6	1.2	2.5	267	4	330 407 415	240		0013800200310
 Stouffer's Lasagna with Meat & Sauce	134	8	13.9	5	2.9	1.3	2.5	424	4		238		0013800581891
-Stouffer's Roast turkey breast medallions & stuffing in a homestyle gravy with	88	5.3	11.3	2.4	1.3	0.9	1.1	263	4	100 150c 160b 270 322 325 330 331 340 407 414	453		0013800133083
-Stouffers Mild chicken enchiladas shredded white meat chicken & vegetables	152	8.1	18.1	5.2	1.9	1.9	2.4	452	4	330	210		0013800190239
-Stouffer's Classics large size five cheese lasagna, five cheese	122	5.9	13.9	4.6	3.4	0.8	2.5	241	4	330 407 415	237		0013800447197
+Stouffer's Roast turkey breast medallions & stuffing in a homestyle gravy with	88	5.3	11.3	2.4	1.3	0.9	1.1	263	4	100 150c 160b 270 322 325 330 331 340 407 414	453		0013800133083	package:453
+Stouffers Mild chicken enchiladas shredded white meat chicken & vegetables	152	8.1	18.1	5.2	1.9	1.9	2.4	452	4	330	210		0013800190239	piece:210
+Stouffer's Classics large size five cheese lasagna, five cheese	122	5.9	13.9	4.6	3.4	0.8	2.5	241	4	330 407 415	237		0013800447197	cup:237
 Stouffer's Large family size chicken parmesan	137	6.7	16.4	5.1	1.9	1.1	1.3	282	4	160b 160c 270 330 407 415 471	372		0013800232809
-Guinness Draught Alcohol Free Stout	17	0.3	3.8	0	0.7		0	0	-		440	1	5000213029237
+Guinness Draught Alcohol Free Stout	17	0.3	3.8	0	0.7		0	0	-		440	1	5000213029237	can:440
 Stouffer's Beef Enchiladas Cantina Style	139	6.4	16.8	5	1.5	1	2.5	218			202		0013800329554
-Stouffer's Mac-Fulls Pepperoni Pizza Mac & Cheese Bowl	157	7.6	12.9	8.3	2.5	1	4	404	-		396		0013800115577
-Stouffers Three Cheese Rigatoni	117	4.6	17.7	3.2	2.5	1.1	1.2	367	4	471	283		0013800566744
+Stouffer's Mac-Fulls Pepperoni Pizza Mac & Cheese Bowl	157	7.6	12.9	8.3	2.5	1	4	404	-		396		0013800115577	package:396
+Stouffers Three Cheese Rigatoni	117	4.6	17.7	3.2	2.5	1.1	1.2	367	4	471	283		0013800566744	package:283
 Stout beef chili	125	8	11.3	5.2	2.1	2.4	1.9	400	4	150a 1510 260 330			0030300073800
 Euphoria Chocolate Espresso Stout Truffle	400	6.7	46.7	26.7	40	6.7	16.7	68	4	1103 322	15		0050469066628
 Stouffer's BBQ Recipe Pork Mac & Cheese Bowl	152	9.6	14.9	6.1	2.8	0.5	3.5	283	-				0013800161567
-Stouffer's Cheese Lovers Lasagna	109	5.4	14.6	3.3	2.9	1.3	1.5	285	-		239		0013800838650
-Stouffer's Pepperoni Pizza Mac & Cheese	149	7.4	12.6	7.8	2.6	0.7	3.7	390	-		269		0013800893505
+Stouffer's Cheese Lovers Lasagna	109	5.4	14.6	3.3	2.9	1.3	1.5	285	-		239		0013800838650	cup:239
+Stouffer's Pepperoni Pizza Mac & Cheese	149	7.4	12.6	7.8	2.6	0.7	3.7	390	-		269		0013800893505	package:269
 Stouffer's Bifteck et fromage bistro crustini	250	7	28.1	11.7	5.5		6.2	436	4	1100 1101 270 322 327 330 340 481 905 905a	128		0043695346787
 Biere Sans Alcool Stout Framboise	21	0.4	4.9	0	1.9	0.6		1	-		473	1	0627987335408
-Stouffer's Bistro Grilled Chicken Parmesan	262	16.5	31.5	8.2	5.3	2.4	3.2	376	-		340		0055000615129
+Stouffer's Bistro Grilled Chicken Parmesan	262	16.5	31.5	8.2	5.3	2.4	3.2	376	-		340		0055000615129	piece:170
 Stouffersfried chicken breast	131	8.8	12.4	5.6	1.6		2	386	-				0013800234919
 Yellow Bhut Jolokia Stout Barbecue	217	1	53.3	0	46.7		0	1317	-				0787269844667
-Collective Arts Emerald Stout	31	0.6	6.8	0	3.4	0	0	1	-		355	1	0186360052061
+Collective Arts Emerald Stout	31	0.6	6.8	0	3.4	0	0	1	-		355	1	0186360052061	can:355
 Cook Steak And Stout Stew	156	12.9	12.1	6.5	3.8	1.1	2.3	1150	-				5056517314845
-FLY Craft Beer Stout (Non-Alcoholic)	25	0.4	5.7	0				3	-		473	1	0628678675360
-Harmons Non Alcoholic Stout	20	0.6	4.5	0	2.3	0	0	0	-		355	1	0628942165351
-Lagabière Bière Sans ALCOOL STOUT	15	0.4	3.1	0				6	-		473	1	0810756001257
+FLY Craft Beer Stout (Non-Alcoholic)	25	0.4	5.7	0				3	-		473	1	0628678675360	can:473
+Harmons Non Alcoholic Stout	20	0.6	4.5	0	2.3	0	0	0	-		355	1	0628942165351	canette:355
+Lagabière Bière Sans ALCOOL STOUT	15	0.4	3.1	0				6	-		473	1	0810756001257	can:473
 One For The Road Brewing Still Struggling Espresso Stout	13	0.1	2.8	0					-		355	1	0628634362501
-Pinty's Stout Beer Chicken Wings	270	17	13	18	0	1	4	260	-		100		0069094635703
+Pinty's Stout Beer Chicken Wings	270	17	13	18	0	1	4	260	-		100		0069094635703	wing:50
 Stouffer’s Cheddar Potato Bake	174	5.2	15.6	10.4	1.5	1.1	3	352	-				0071921004231

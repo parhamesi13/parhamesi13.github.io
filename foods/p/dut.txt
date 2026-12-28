@@ -1,26 +1,26 @@
-Old Dutch Lightly Salted Ripple Chips	540	8	56	32	0	6	2	230	-		50		0066343212838
-Stroehmann Dutch Country 100% Whole Wheat Bread	237	10.5	44.7	2.6	5.3	5.3	0	395	4	282 322 330 472e	38		0071673020503
+Old Dutch Lightly Salted Ripple Chips	540	8	56	32	0	6	2	230	-		50		0066343212838	chip:2
+Stroehmann Dutch Country 100% Whole Wheat Bread	237	10.5	44.7	2.6	5.3	5.3	0	395	4	282 322 330 472e	38		0071673020503	slice:38
 Dutchie Greek Style Yoghurt	110	11	11	3	4.2		2	70	-		143		8851717910579
 Double Dutch Caramel Stroopwafel Biscuits	438	6.2	62.5	21.9	34.4	0	10.9	281	4	322 500	32		0069031001127
-Old Dutch BBQ Potato Chips	540	4	56	32	4	4	2	780	-		50		0066343137124
+Old Dutch BBQ Potato Chips	540	4	56	32	4	4	2	780	-		50		0066343137124	chip:1.7
 Old Dutch Popcorn Twists Salted Toffee	540	4	52	36	16	2	3	440	-		50		0066343050928
-Old Dutch Salt And Vinegar Chips	250	2	32	13	1	2	1	250	-		50		0066343212258
+Old Dutch Salt And Vinegar Chips	250	2	32	13	1	2	1	250	-		50		0066343212258	chip:1.9
 Rokeby Protein Smoothie Dutch Chocolate	67	7.1	6.4	1.5	5.9	0	1.1	25	4	407	425	1	9336243005023
 Rodelle Dutch processed gourmet baking cocoa powder	333	16.7	50	16.7	0	2	8.3	583			6		0085981311451
 Old Dutch Lightly Salted Rip-L Potato Chips	540	8	56	32	0	6	2	230	3		50		0066343214870
 Old Dutch Ringolos	500	4	66	26	4		2	920	4	321 621 627 631			0059119350759
-Old Dutch Chips au ketchut	500	6.1	60.6	25.8	6.1	3	2.3	939	4	160c 330 621 627 631	66		0066343179254
-Old Dutch BBQ Chips	540	6	56	32	4	4		500	4	160c 552	50		0066343212388
+Old Dutch Chips au ketchut	500	6.1	60.6	25.8	6.1	3	2.3	939	4	160c 330 621 627 631	66		0066343179254	package:66
+Old Dutch BBQ Chips	540	6	56	32	4	4		500	4	160c 552	50		0066343212388	chip:1.7
 Old Dutch Bac'n Puffs	560	56	2	38			14	1740			50		0066343398198
-Old Dutch Original Potato Chips	531	6.2	53.1	34.4	0	3.1	3.1	469	-		32		0066343005058
+Old Dutch Original Potato Chips	531	6.2	53.1	34.4	0	3.1	3.1	469	-		32		0066343005058	package:32
 Old Dutch sour cream & green onion	500	7.5	62.5	25	5		1.2	575	-				0066343137704
 Kelderman Dutch Stone Baked Rye Bread 9 Slices	223	7.5	44	0.8	4.6	5.8	0.1	440	4	200 282			8710899007104
-Straus Family Creamery Organic Dutch Chocolate	216	4.4	23.1	16.5	20.9	1.1	11	56	4		91		0784830100108
+Straus Family Creamery Organic Dutch Chocolate	216	4.4	23.1	16.5	20.9	1.1	11	56	4		91		0784830100108	cup:182
 Turkey Hill Dutch Chocolate Ice Cream	218	3.4	27.6	10.3	20.7	0.9	6.9	86	4	407 466 471	87		0020735161722
 Somersaults crunchy nuggets dutch cocoa	536	17.9	46.4	32.1	10.7	7.1	3.6	214	4	392	28		0898403002048
-Isopure Low Carb Protein Powder, Dutch Chocolate	333	75.8	3	3		1.5	1.5	636	4	300 322 341 415 530 955	33		0089094021177
+Isopure Low Carb Protein Powder, Dutch Chocolate	333	75.8	3	3		1.5	1.5	636	4	300 322 341 415 530 955	33		0089094021177	scoop:33
 Lil' Dutch Pita Crackers Sea Salt	400	6.7	76.7	8.3	3.3	3.3	3.3	183	4	322	30		0086106152935
-Stroehmann Dutch country	237	10.5	44.7	2.6	5.3	5.3		395	-		38		0071673020541
+Stroehmann Dutch country	237	10.5	44.7	2.6	5.3	5.3		395	-		38		0071673020541	slice:38
 Double Dutch Gluten Free Stroopwaffles	424	3	63.6	18.2	27.3	0	7.6	273	4	322 415 500			0069031001271
 Chapman's No Sugar Added Lactose Free Dutch Chocolate Ice Cream	90	1.6	11.7	4.8	2.1	0.5	3.2	32	4	407 410 412 466 471 955 965	188	1	0062942000883
 Old Dutch Baked Ketchup Flavoured Potato Crisps	420	6	78	9	10	6	1	860	4	260 262 296 322 330	50		0066343222370
@@ -31,66 +31,66 @@ Old Dutch Jalapeño Cheddar Flavour Rip-L Potato Chips	520	6	58	30	2	4	2	740	4	3
 Old Dutch Rip-L Chips	520	6	58	30	0	4	2	460	3		50		0066343214580
 Rodelle Cocoa, Dutch Processed	250	16.7	50	8.3	0	33.3	0	167	1		6		0085981304262
 Double Dutch Blueberry bleuet	438	6.2	69.9	18.8	37.5	0	9.4	281	4	322 330 422 440 500	32		0069031001967
-Old Dutch Baked Pretzel Thins Low Fat	340	8	70	5	2	2	0.6	1180	3		50		0066343576978
+Old Dutch Baked Pretzel Thins Low Fat	340	8	70	5	2	2	0.6	1180	3		50		0066343576978	cup:33.3
 Old Dutch Restaurante Lightly Salted Bite Size Rounds	500	6	64	26	0	4	2	200	3		50		0066343252582
 Chapman's Dutch Chocolate ice cream	90	0.6	13.3	4.3	4.8	0.5	2.7	21	-		188	1	0062942000029
-Dutch Crunch Sea Salt & Malt Vinegar	480	4	60	24	2	4	2	740	4	260	50		0066343165608
+Dutch Crunch Sea Salt & Malt Vinegar	480	4	60	24	2	4	2	740	4	260	50		0066343165608	chip:2.1
 Dutchman's Gold Liquid Honey buckwheat	300	0	85	0	80		0	0	2				0067185305009
-Old Dutch Cheese Pleesers	520	6	62	28	4	2	3	880	4	270 621 627 631	50		0066343350042
-Dutch Street Lemon Cheesecake	400	4	59	16	1	2	7	230	4	202 270 281 306 330 331 392 401 415 418 420 422 433 450 460 466 471 500	100		0810122991021
+Old Dutch Cheese Pleesers	520	6	62	28	4	2	3	880	4	270 621 627 631	50		0066343350042	cup:28.6
+Dutch Street Lemon Cheesecake	400	4	59	16	1	2	7	230	4	202 270 281 306 330 331 392 401 415 418 420 422 433 450 460 466 471 500	100		0810122991021	cake:50
 Dutch Crunch Kettle Cooked Jalapeno Cheddar	500	6	62	24	2		3	540	4	150c 330			0066343165288
 Maïs éclaté Twists Old Dutch	600	4	50	42	0	1.9	3	640	3				0066343347172
-Old Dutch Salt n’ vinegar	500	3	65.2	25.8	1.5	3	1.5	727	4	260 262 296 330 552	66		0066343179094
-Double Dutch Syrup Waffles Custom	471	5.9	64.7	20.6	23.5		5.9	132	-		34		0069031001011
+Old Dutch Salt n’ vinegar	500	3	65.2	25.8	1.5	3	1.5	727	4	260 262 296 330 552	66		0066343179094	package:66
+Double Dutch Syrup Waffles Custom	471	5.9	64.7	20.6	23.5		5.9	132	-		34		0069031001011	cookie:34
 Dutch Crunch Sea Salt & Malt Vinegar Kettle Cooked	500	7.1	60.7	25	0	3.6	1.8	750	-				0066343138640
 Dutchman's Gold Pure Bee Pollen	300	20	40	4	40	0	4	0	-				0067185082511
 Old Dutch Corn Chips Original	541	7.1	60	30.6	0	4.7	2.4	388	-				0066343200644
-Old Dutch Ketchup Chips	525	5	60	27.5	7.5	2.5	2.5	750	-		40		0066343137414
+Old Dutch Ketchup Chips	525	5	60	27.5	7.5	2.5	2.5	750	-		40		0066343137414	package:40
 Old Dutch Original	530	4.5	56.1	30.3	0		2.3	470	-				0066343178868
 Old Dutch Potato Chips	520	6	62	28	2	4	2	800	-				0066343119472
 Trader Joe's Stroopwafel Dutch Caramel Waffle Cookies	475	2.5	62.5	25	35	0	12.5	288	-				00610407
 Old Dutch Restaurant Salsa	42	1.7	8.3	0	3.3	1.7	0	583	4	330	60	1	0066343522104
-Old Dutch Gourmet Seasoned Spindles Pretzels	480	8	68	18	2	2	2	1080	-		50		0066343577494
-Old Dutch All Dressed Chips	520	6	60	28	6	2	2	500	-		50		0066343213644
+Old Dutch Gourmet Seasoned Spindles Pretzels	480	8	68	18	2	2	2	1080	-		50		0066343577494	cup:50
+Old Dutch All Dressed Chips	520	6	60	28	6	2	2	500	-		50		0066343213644	chip:1.9
 Old Dutch Arriba	500	5.6	65.3	26.4	5.6	4.2	2.1	417	-		72		0066343237572
-Old Dutch Ketchup Potato Chips	531	6.2	59.4	28.1	6.2	3.1	1.6	422	-		32		0066343005768
+Old Dutch Ketchup Potato Chips	531	6.2	59.4	28.1	6.2	3.1	1.6	422	-		32		0066343005768	per pack:32
 Old Dutch Mecican chili	500	8	60	26	2	4	2	740	-				0066343215266
-Old Dutch Salt & Vinegar Potato Chips	515	6.1	54.5	31.8	1.5	3	2.3	1091	-		66		0066343181998
+Old Dutch Salt & Vinegar Potato Chips	515	6.1	54.5	31.8	1.5	3	2.3	1091	-		66		0066343181998	package:66
 Old Dutch Sea Salt & Malt Vinegar Crunchy Potato Chips	480	8	60	24	2	4	2	900	-				0066343191300
-Old Dutch Caramel Popcorn Twist	600	3.6	52.7	41.8	20	1.8	2.7	600	-		55		0066343348278
-Old Dutch Corn Chips	500	6	66	24	0	6	2	460	-		50		0066343362656
-Old Dutch Extra Salt & Vinegar	520	6	54	32	2	4	2	1080	-		50		0066343216652
-Old Dutch Ketchup Veggie Crisps	470	3	59.1	24.2	6.1	1.5	2.3	1409	-		66		0066343220468
-Old Dutch Sour Cream & Green Onion Chips	500	6	64	24	6	4	2	560	-		50		0066343361840
+Old Dutch Caramel Popcorn Twist	600	3.6	52.7	41.8	20	1.8	2.7	600	-		55		0066343348278	handful:55
+Old Dutch Corn Chips	500	6	66	24	0	6	2	460	-		50		0066343362656	chip:2.5
+Old Dutch Extra Salt & Vinegar	520	6	54	32	2	4	2	1080	-		50		0066343216652	chip:2.4
+Old Dutch Ketchup Veggie Crisps	470	3	59.1	24.2	6.1	1.5	2.3	1409	-		66		0066343220468	package:66
+Old Dutch Sour Cream & Green Onion Chips	500	6	64	24	6	4	2	560	-		50		0066343361840	chip:2.9
 Dutch crunch jalapeno	500	7.5	62.5	25	2.5	5	2.5	525	-				0066343126326
 Dutch crunch original	520	8	60	28	0	4	2	440	-				0066343165028
 Bolthouse Farms Protein Plus Dutch Chocolate Banana Protein Shake	67	6.7	8	1.3	6.7	0.7	0.8	62	4	322 340 410 418	450		0071464021245
 Dutch Mill Proyo Strawberry	69	1.5	13.5	1	12	0.5	0.5	36	4	330 440	200	1	8851717907838
-Melissa's Baby Dutch Yellow Potatoes	90	2	20	0	1	2	0				113		0045255118803
+Melissa's Baby Dutch Yellow Potatoes	90	2	20	0	1	2	0				113		0045255118803	potatoe:22.6
 Rokeby Dutch Chocolate Protein Snack	92	9.4	10.2	1.8	4.9	0.9	1	92	4	234 428 960 968	160		9336243007324
-Trader Joes's Dutch Griddle Cakes	350	6	34	21	15	1	2	280	4	322 330 341 500	100		00747417
-RipVan Dutch Caramel & Vanilla Wafels	364	3	57.6	18.2	9.1	18.2	10.6	258	4	322 422 500	33		0856282003013
-Daelmans The Authentic Dutch Stroopwafels Minis	424	3.1	62.5	21.9	31.2	0	12.5	250	4	322 330 471 500	32		0875311007013
-Lil' Dutch Maid Old fashioned ginger snaps cookies	400	3.3	60	13.3	26.7	0	6.7	220	4	150c 322 341 500 503	30		0086106003916
+Trader Joes's Dutch Griddle Cakes	350	6	34	21	15	1	2	280	4	322 330 341 500	100		00747417	griddle cake:50
+RipVan Dutch Caramel & Vanilla Wafels	364	3	57.6	18.2	9.1	18.2	10.6	258	4	322 422 500	33		0856282003013	wafel:33
+Daelmans The Authentic Dutch Stroopwafels Minis	424	3.1	62.5	21.9	31.2	0	12.5	250	4	322 330 471 500	32		0875311007013	waffle:8
+Lil' Dutch Maid Old fashioned ginger snaps cookies	400	3.3	60	13.3	26.7	0	6.7	220	4	150c 322 341 500 503	30		0086106003916	cookie:6
 A Dutch Masterpiece Rembrandt, Extra Aged Gouda Cheese	429	28.6	0	35.7			25	857	3		28		0672583331699
 Dutch Farms Heavy whipping cream	333	0	6.7	33.3	0	0	23.3		4	407 433 471			0091945007711
 Dutch Farms Muenster Cheese Slices	382	23.5	0	29.4	0	0	17.6	618	4	160b	34		0091945301147
-Pennsylvania Dutchman Pieces & Stems Mushrooms	27	1.7	2.6	0	0.9	0.9	0	339	3	385	113		0071592007746
+Pennsylvania Dutchman Pieces & Stems Mushrooms	27	1.7	2.6	0	0.9	0.9	0	339	3	385	113		0071592007746	can drained:113
 Waitrose & Partners Dutch organic Highland All Butter Shortbread Rounds	518	6.1	62.2	26.9	24.6	1.3	16.2	44	3				5000169149836
 Old Dutch Restaurant Style Tostados Yellow Corn Tortilla Chips	500	7.1	67.9	25	0	7.1	1.8	357	3		28		0074690060460
-Blue Bell Dutch Chocolate Ice Cream	210	3.7	23.5	7.4	0	0	0	62	4	407 410 412 466	81		0071899624271
-Member's Mark Dutch Waffle Caramel Filled Cookie	455	6.1	63.6	21.2	33.3	0	10.6	288	4	322 500	33		0193968344658
-Le Chic Dutch Style Lemon Cheesecake	400	4	60	16	40	1	7	230	4	202 281 306 330 331 401 415 418 420 422 450 460 466 471 500	50		0810122991038
-Dutch Farm Chicken With Broccoli & Cheese	155	15.5	15.5	3.5	2.1	0.7	1.4	394	-		142		0091945993328
-Dutch Bros Coconut Mocha Iced Latte	72	2.5	12.1	1.5	10.6	0.2	1	37	-		405	1	0811130034175
+Blue Bell Dutch Chocolate Ice Cream	210	3.7	23.5	7.4	0	0	0	62	4	407 410 412 466	81		0071899624271	cup:81
+Member's Mark Dutch Waffle Caramel Filled Cookie	455	6.1	63.6	21.2	33.3	0	10.6	288	4	322 500	33		0193968344658	piece:33
+Le Chic Dutch Style Lemon Cheesecake	400	4	60	16	40	1	7	230	4	202 281 306 330 331 401 415 418 420 422 450 460 466 471 500	50		0810122991038	cake:50
+Dutch Farm Chicken With Broccoli & Cheese	155	15.5	15.5	3.5	2.1	0.7	1.4	394	-		142		0091945993328	piece serving:142
+Dutch Bros Coconut Mocha Iced Latte	72	2.5	12.1	1.5	10.6	0.2	1	37	-		405	1	0811130034175	bottle:405
 Emporium Dutch Gouda	365	23	0.5	30	0.5	0	21	720	3		25		4088600048284
 Dutch Mill Delight	79	1.6	17.8	0	17	0.5	0	35	4		100	1	8851717904967
-Lil' Dutch Maid Vanilla Wafers	419	3.2	67.7	16.1	32.3	0	8.1	419	4	322 341 500 503	31		0086106003022
+Lil' Dutch Maid Vanilla Wafers	419	3.2	67.7	16.1	32.3	0	8.1	419	4	322 341 500 503	31		0086106003022	cookie:3.4
 Trader Joe's Dutch Sliced Goat's Milk Cheese	393	21.4	3.6	32.1	0	0	25	571	3		28		00988247
-McVitie's Dutch Shortcake	535	4.8	61.1	29.9	29.3	1.2	15	251	4	1414 322 450 500	17		5000396057836
-Smart Way Dutch Hot Cocoa Mix Milk Chocolate Flavor	387	3.2	87.1	3.2	67.7	0	3.2	677	4	170 340	31		0011110112057
+McVitie's Dutch Shortcake	535	4.8	61.1	29.9	29.3	1.2	15	251	4	1414 322 450 500	17		5000396057836	biscuit:16.7
+Smart Way Dutch Hot Cocoa Mix Milk Chocolate Flavor	387	3.2	87.1	3.2	67.7	0	3.2	677	4	170 340	31		0011110112057	tbsp:10.3
 Waitrose Dutchy organic houmous	277	6.7	11.5	21.7	0.6	4.6	2.6	20	3		100		5000169665954
-Waitrose Sliced Dutch Gouda	345	23.5	0	27.9	0	0	19.4	747			100		5000169025574
+Waitrose Sliced Dutch Gouda	345	23.5	0	27.9	0	0	19.4	747			100		5000169025574	slice:25
 Archway Soft Dutch Cocoa Cookies	419	6.5	71	14.5	35.5	3.2	4.8	355	4	202 322 422 500	31		0027500613721
 Dutch Bakery Stropie- Syrup Wafers	441	4.4	62.5	18.8	34.4	1.2	9.7	219	4	322 330 471 500 503 570	32		8710739300822
 Dutch Country Cheese Aged 3 Year Cheddar Cheese	393	21.4	3.6	32.1	0	0	17.9	643	3		28		0769602551005
@@ -98,86 +98,86 @@ Dutch Country Cheese Extra Sharp Cheddar Cheese	393	21.4	3.6	32.1	0	0	17.9	643	3
 Dutch Farms Butter	714	0	0	78.6	0		50	0					0091945410207
 Dutch Farms Freshly Grated Parmesan	400	40	0	30	0		20	1800	4	282 460			0091945250018
 Dutch Farms Original Cream Cheese	333	6.7	6.7	33.3	3.3	0	20	350	4	410 412 415	28		0091945678881
-Dutch Farms Sweet Cream Butter	714	0	0	78.6			50	643	2		14		0091945410160
+Dutch Farms Sweet Cream Butter	714	0	0	78.6			50	643	2		14		0091945410160	tbsp:14
 Dutches Sweet Potatoes	114	0.6	27.1	0	9.6	1.8	0	33	3		166		0832460158881
-Lil Dutch Maid Holiday cookies	421	5.3	68.4	15.8	26.3	0	5.3	289	4	102 129 133 322 341 500 503	19		0086106022603
+Lil Dutch Maid Holiday cookies	421	5.3	68.4	15.8	26.3	0	5.3	289	4	102 129 133 322 341 500 503	19		0086106022603	cookie:6.3
 Old Dutch Mexican Street Corn	500	7.1	64.3	28.6	0	3.6	1.8	714	4	330			0074690061696
 Old Dutch Restaurant Style Tortilla Chips Zesty Taco	529	7.1	60.7	28.6	1.8	7.1	12.8	714	4	262 270 330 621	28		0074690061986
-Old Dutch Tiny Twists	321	7.1	71.4	1.8	3.6	3.6	0.3	1393	3		28		0074690072104
+Old Dutch Tiny Twists	321	7.1	71.4	1.8	3.6	3.6	0.3	1393	3		28		0074690072104	pretzel:1.8
 Promix Grass-fed Whey Isolate Dutch Chocolate	364	70.5	20.5	3.4	15.9	4.5	2.3	273	4	322	44		0742488239182
 Rip Van Dutch Carmel And Vanilla Wafels	424	3	69.7	18.2	18.2	24.2	10.6	424	4	322 415 422 500	33		0850020705221
 Waitrose Dutchy organic whole wheat pasta	161	5.9	30.5	0.7	0.5	4.6	0.2	0					5063210060627
-Das Dutchman Essenhaus Apple Butter	100	0	26.7	0	6.7	0	0	0	1		15	1	0013951444229
-Dutch Farms Jumbo eggs	143	9.5	0	9.5	0	0	3.2	143	1		63		0091945100504
+Das Dutchman Essenhaus Apple Butter	100	0	26.7	0	6.7	0	0	0	1		15	1	0013951444229	tbsp:15
+Dutch Farms Jumbo eggs	143	9.5	0	9.5	0	0	3.2	143	1		63		0091945100504	egg:63
 Old Dutch Premium Tortilla chips	536	7.1	64.3	25	0	7.1	1.8	357	3		28		0074690059952
 Pennsylvania Dutch Diet Birch Beer	0	0	0	0	0		0	17637	4	129 150c 211 330 414 951	340		0071573422834
-RipVan Mini Wafels Caramel Filbert Stroopwafel Dutch Caramel & Vanilla	412	5.9	64.7	17.6	11.8	23.5	11.8	294			17		0860003335987
+RipVan Mini Wafels Caramel Filbert Stroopwafel Dutch Caramel & Vanilla	412	5.9	64.7	17.6	11.8	23.5	11.8	294			17		0860003335987	wafel:8.5
 Borden Dutch Chocolate Milk	96	3.8	12.5	3.8	11.2		2.1	100	4	407	240		0815473010513
-Dutch Farms American Singles Pasteurized Prepared Cheese Product	286	14.3	9.5	21.4	4.8	0	11.9	1333	4	160b 200 270 331	21		0091945300126
+Dutch Farms American Singles Pasteurized Prepared Cheese Product	286	14.3	9.5	21.4	4.8	0	11.9	1333	4	160b 200 270 331	21		0091945300126	slice:21
 Dutch Farms Boneless Chicken Wings Original	161	16.1	13.4	5.4	0	0	0.9	696	4	341 450 500	112		0091945001450
 Dutch Farms Mild Cheddar Cheese	393	21.4	7.1	32.1	0	0	17.9	643	3		28		0091945280800
-Dutch Farms Natural swiss cheese slices	382	26.5	0	29.4	0	0	17.6	206	3		34		0091945301239
-Dutch Farms Provolone Cheese Slices	353	26.5	2.9	26.5	0	0	17.6	896	3		34		0091945301123
-Dutch Farms Taco Cheese	393	25	3.6	32.1	0	0	17.9	643	4	160c 235 460	28		0091945708885
-Lil' Dutch Maid Saltine crackers, saltine	312	6.2	56.2	6.2	0	0	6.2	812	4	270 322 341 500 503	16		0086106072028
-Pennsylvania Dutch Hearty homestyle egg noodles	375	14.3	69.6	5.4	3.6	3.6	1.8	18	1		56		0015100026256
+Dutch Farms Natural swiss cheese slices	382	26.5	0	29.4	0	0	17.6	206	3		34		0091945301239	slice:17
+Dutch Farms Provolone Cheese Slices	353	26.5	2.9	26.5	0	0	17.6	896	3		34		0091945301123	slice:17
+Dutch Farms Taco Cheese	393	25	3.6	32.1	0	0	17.9	643	4	160c 235 460	28		0091945708885	cup:112
+Lil' Dutch Maid Saltine crackers, saltine	312	6.2	56.2	6.2	0	0	6.2	812	4	270 322 341 500 503	16		0086106072028	cracker:3.2
+Pennsylvania Dutch Hearty homestyle egg noodles	375	14.3	69.6	5.4	3.6	3.6	1.8	18	1		56		0015100026256	cup:37.3
 Weavers Dutch Country Seasonings Farm Dust	57	1.8	11	0.3	4.5	2.3	0.1	210	3				0851178004112
-Dutch Apple Pie, Dutch Apple	331	2.9	42.6	16.2	19.8	1.5	5.9	176	4	100 160b 202 211 281 322 330	136		4099100009576
+Dutch Apple Pie, Dutch Apple	331	2.9	42.6	16.2	19.8	1.5	5.9	176	4	100 160b 202 211 281 322 330	136		4099100009576	pie:680
 Lil' Dutch Maid Peanut Butter Creme Cookies	432	5.4	67.6	16.2	35.1	0	6.8	284	-		37		0086106017241
 Dutch Farms Parmesan Cheese	429	39.3	3.6	28.6	0	0	17.9	1714	-				0091945108890
-Lil' Dutch Maid Duplex Creme Cookies	417	2.8	66.7	16.7	33.3	0	8.3	361	-		36		0086106017210
+Lil' Dutch Maid Duplex Creme Cookies	417	2.8	66.7	16.7	33.3	0	8.3	361	-		36		0086106017210	cookie:12
 Lil' Dutch Maid Sugar Cookies	480	4	68	20	24	4	10	240	-		25		0086106152775
-Pennsylvania Dutchman Chunky style portabella mushrooms, chunky style	27	2.7	3.5	0	0	2.7		195	3	385	113		0071592007920
+Pennsylvania Dutchman Chunky style portabella mushrooms, chunky style	27	2.7	3.5	0	0	2.7		195	3	385	113		0071592007920	can drained:113
 Perk Energy Dutch Hot Chocolate	356	40	35.6	11.1	22.2	8.9	8.9	1200	4	415 955	22		0798304471991
-Promix Pasture-raised Micellar Casein / Dutch Chocolate	365	70.3	16.2	2.7	16.2	2.7	1.4	149	4	322	37		0742488239236
-B Free Dutch Crunch Sandwich Roll	291	3.6	58.2	8.2	5.8	10.9	0.6	3640	4	101 415 422 450 500 920	55		0840202208374
+Promix Pasture-raised Micellar Casein / Dutch Chocolate	365	70.3	16.2	2.7	16.2	2.7	1.4	149	4	322	37		0742488239236	scoop:18.5
+B Free Dutch Crunch Sandwich Roll	291	3.6	58.2	8.2	5.8	10.9	0.6	3640	4	101 415 422 450 500 920	55		0840202208374	roll:55
 Dutch Farms Dutch Farm Queso Mozarella Palito	286	25	0	21.4	0	0	12.5	679	3				0091945770189
-Dutch Farms Mozzarella cheese	286	25	7.1	21.4	3.6	0	10.7	679	-		28		0091945908889
+Dutch Farms Mozzarella cheese	286	25	7.1	21.4	3.6	0	10.7	679	-		28		0091945908889	cup:112
 Dutch Farms Sharp Cheddar Cheese	393	21.4	7.1	32.1	0	0	17.9	643	-				0091945200198
 Dutch Farms Shaved Parmesan Cheese	429	39.3	3.6	28.6	0	0	17.9	1714	-				0091945508904
 Dutch Farms Soft Cream Cheese	333	6.7	6.7	33.3	6.7	0	20	350	-				0091945678904
 Dutch Farms Swiss singles	286	14.3	14.3	21.4	4.8	0	11.9	1190	-				0091945300133
 Dutch Farms Triple cheddar	393	25	3.6	32.1	0	0	21.4	643	-				0091945108951
 Lil' Dutch Maid Chocolate Chip Cookies	444	2.8	63.9	19.4	27.8	0	9.7	375	-		36		0086106152614
-Old Dutch Gourmet White Popcorn	170	3	14	12	0	4	1	140	3		28		0074690050478
+Old Dutch Gourmet White Popcorn	170	3	14	12	0	4	1	140	3		28		0074690050478	cup:10.2
 Old Dutch Puffcorn	571	3.6	53.6	39.3	0	3.6	3.6	726	4		28		0074690055268
 Old Dutch Tostados	500	7.1	71.4	25	0	7.1	1.8	357	3		28		0074690060330
-Rip Van Wafels Dutch Caramel & Vanilla Wafels Minis Only 2g of Sugar	438	0	62.5	18.8	12.5	25	12.5	312	4	322 422 500	8		0851532008909
+Rip Van Wafels Dutch Caramel & Vanilla Wafels Minis Only 2g of Sugar	438	0	62.5	18.8	12.5	25	12.5	312	4	322 422 500	8		0851532008909	wafel:8
 Straus Family Creamery Organic Dutch Chocolate Ice Cream	260	5.8	21.2	17.3	18.3	0	12.5	47	4				0784830100122
 Van's Dutch Imports Dutch speculaas cookies	500	8.3	66.7	20.8	33.3	1.7	8.3	417	4	450 500			0037712246112
-Borden Dairy Dutch Chocolate Milk	92	3.3	11.2	3.8	10.8	0.4	2.5	80	4	407	240	1	0815473010469
-Daelmans Daelmans Banket B.V Dutch carmel wafer minis	438	3.1	65.6	15.6	34.4	0	9.4	250	4	322 330 500	32		0853754003014
-Designer Wellness Designer Egg Dutched Chocolate Whole Egg Multifunction Protein Powder	375	75	9.4	3.1		3.1		1062	4	322 960	32		0844334011581
+Borden Dairy Dutch Chocolate Milk	92	3.3	11.2	3.8	10.8	0.4	2.5	80	4	407	240	1	0815473010469	cup:240
+Daelmans Daelmans Banket B.V Dutch carmel wafer minis	438	3.1	65.6	15.6	34.4	0	9.4	250	4	322 330 500	32		0853754003014	waffel:8
+Designer Wellness Designer Egg Dutched Chocolate Whole Egg Multifunction Protein Powder	375	75	9.4	3.1		3.1		1062	4	322 960	32		0844334011581	scoop:16
 Dutch Gold Honey Miel Dutch Gold	286	0	81	0	76.2	0	0	0	2		21		0073138202066
-Dutch Maid Butter Ring Cookies	440	4	64	16	16	0	8	325	4	322 341 500 503	29		0086106013984
+Dutch Maid Butter Ring Cookies	440	4	64	16	16	0	8	325	4	322 341 500 503	29		0086106013984	cookie:5.8
 Dutch farms Egg Bagel	228	8.9	46.8	1.3				316	-		79		0091945051011
-Lil' Dutch Maid Almond Windmill Cookies	419	6.5	64.5	12.9	22.6	3.2	6.5	246	4	150c 322 341 500 503	31		0086106002674
-Mrs. Smith's Dutch Apple Pie	260	1.5	38.9	10.7	19.9	0.8	5.3	240	4	415 471	131		0027700679015
+Lil' Dutch Maid Almond Windmill Cookies	419	6.5	64.5	12.9	22.6	3.2	6.5	246	4	150c 322 341 500 503	31		0086106002674	cookie:10.3
+Mrs. Smith's Dutch Apple Pie	260	1.5	38.9	10.7	19.9	0.8	5.3	240	4	415 471	131		0027700679015	pie:1048
 Old Dutch Cheddar Cheese Flavored Popcorn	536	10.7	57.1	32.1	7.1	10.7	3.6	762	4	102 110 270	28		0074690051574
 Old Dutch Flavored Potato Chips	500	7.1	57.1	28.6	0	3.6	1.8	798	4		28		0074690240862
 Old Dutch Kettle Chips	500	7.1	57.1	28.6	3.6	3.6	3.6	943	4	160c 330	28		0074690240282
-Old Dutch Restaurante style salsa	33	0	6.7	0	0	3.3	0	533	4		30		0074690093444
+Old Dutch Restaurante style salsa	33	0	6.7	0	0	3.3	0	533	4		30		0074690093444	tbsp:15
 Old Dutch White Cheddar Flavored Popcorn	536	7.1	64.3	25	3.6	10.7	5.4	308	4	330	28		0074690051734
-Sara Lee Oven fresh dutch apple pie	264	2.5	38	11.6	19.8	0.8	5	298	4	296	121		0032100083638
-Bolletje, dutch crispbakes, light crisp toasts, original	421	13.2	79	4.7	10.5	2.6	2.6	179	4	322 433 470a	19		0025261006028
-Coborn's Dutch Apple Pie	294	1.6	39.7	15.1	19.8	0.8	6.3	151	4	202 282 415	126		0733147239124
-Dutch Farms Habanero Jack Cheese Slices	353	20.6	2.9	29.4	0	0	17.6	588	3		34		0091945301291
-Dutch Farms Thick Cut Premium Sliced Bacon	571	35.7	0	50			17.9	2140	3	250 316	14		0091945999030
+Sara Lee Oven fresh dutch apple pie	264	2.5	38	11.6	19.8	0.8	5	298	4	296	121		0032100083638	pie:968
+Bolletje, dutch crispbakes, light crisp toasts, original	421	13.2	79	4.7	10.5	2.6	2.6	179	4	322 433 470a	19		0025261006028	slice:9.5
+Coborn's Dutch Apple Pie	294	1.6	39.7	15.1	19.8	0.8	6.3	151	4	202 282 415	126		0733147239124	pie:252
+Dutch Farms Habanero Jack Cheese Slices	353	20.6	2.9	29.4	0	0	17.6	588	3		34		0091945301291	slice:17
+Dutch Farms Thick Cut Premium Sliced Bacon	571	35.7	0	50			17.9	2140	3	250 316	14		0091945999030	slice:14
 Dutch Gold Organic Honey	286	0	81	0	76.2	0	0	0	2		21		0073138305095
 Dutch Gold Pure Honey From Buckwheat Blossoms	286	0	81	0	76.2			0	2		21		0073138204107
-Dutch farms, extra sharp cheddar cheese	393	25	3.6	32.1	0	0	21.4	643	4	160b 235	28		0091945108944
-Dutch farms, premium sliced bacon	500	37.5	0	37.5			15.6	1812	3	250 316	16		0091945999009
+Dutch farms, extra sharp cheddar cheese	393	25	3.6	32.1	0	0	21.4	643	4	160b 235	28		0091945108944	cup:112
+Dutch farms, premium sliced bacon	500	37.5	0	37.5			15.6	1812	3	250 316	16		0091945999009	cooked slice:8
 Old Dutch Onion & garlic flavored potato chips	536	7.1	53.6	32.1	3.6	3.6	3.6	679	4	150c 330	28		0074690201580
 Old Dutch Premium tortilla chips, restaurante style strips	500	6.7	66.7	26.7	0	6.7	3.3	267	3		30		0074690060170
 Old Dutch Pretzel Rods	393	10.7	78.6	3.6	3.6	3.6	0	1179	3		28		0074690072234
-Old Dutch Pretzel Sticks	357	9.6	67.8	1.5	1.9	6.8	0.3	189	3		28		0074690072074
+Old Dutch Pretzel Sticks	357	9.6	67.8	1.5	1.9	6.8	0.3	189	3		28		0074690072074	piece:0.9
 Old Dutch RIP-L Potato Chips	536	7.1	57.1	35.7	0	3.6	3.6	482	3		28		0074690038292
 Old Dutch Restaurante style premium tortilla chips	500	7.1	67.9	25	0	7.1	1.8	304	3		28		0074690060040
 Old Dutch Tender White Popcorn	571	7.1	50	35.7	3.6	10.7	3.6	1052	4	330	28		0074690045726
-Swoffle Dark chocolate dipped 1 dutch waffle	463	4.9	65.8	24.4	29.3	4.9	11	183	4	322 415 500	41		0863852000075
-Wild Dutchman Sunflower Seeds	467	23.3	23.3	33.3	3.3	10	3.3	50	3		30		0855188005060
+Swoffle Dark chocolate dipped 1 dutch waffle	463	4.9	65.8	24.4	29.3	4.9	11	183	4	322 415 500	41		0863852000075	waffle:41
+Wild Dutchman Sunflower Seeds	467	23.3	23.3	33.3	3.3	10	3.3	50	3		30		0855188005060	cup:40
 Dutch Tradition Gouda Cheese	393	25	0	32.1			21.4	750	4	160a			0226661010602
-Baby dutch yellow potatoes	71	1.8	15.9	0	0.9	2.7	0	16			113		0884853631693
+Baby dutch yellow potatoes	71	1.8	15.9	0	0.9	2.7	0	16			113		0884853631693	potatoe:37.7
 Dutch Country Kettles Homemade apple butter	105	0	21.1	0	15.8	0	0	0		330			0698241100315
 Dutch Farms Chicken Breast Nuggets	200	12.9	22.4	5.9	1.2	0	1.8	553	-				0091945001436
 Dutch Farms Italian fancy shredded cheese	357	25	3.6	25	0	0	16.1	714	-				0091945408884
@@ -186,41 +186,41 @@ Dutch Farms Orange Juice	46	0.8	10.8	0	9.6	0.4	0	0					0091945083401
 Dutch Farms Original Whipped Topping	250	0	33.3	16.7	16.7	0	8.3	0	-				0091945680150
 Dutch Farms Pepper Jack Singles	286	14.3	9.5	23.8	4.8	0	11.9	1333	-				0091945300140
 Dutch Farms Whole Vitamin D Milk	62	3.3	5	3.3	4.6	0	2.1	50	-				0091945007407
-Legion Egg+ Egg Protein Powder, Dutch Chocolate	371	62.9	17.1	7.1	0	2.9	5.7	1171	-		35		11221809
-Lil Dutch maid Lemon Crème Cookies	471	5.9	73.5	17.6	35.3	2.9	7.3	191	-		34		0086106152522
-Little Dutch Boy Spring Cookies	500	7.1	57.1	28.6	17.9	0	12.5	357	-		28		0073664004318
-M&S Food Dutch Shortcake	533	5.3	61.7	29.1	29	1.3	14	228	-		18		00880732
-Dutch Red Potatoes	71	1.8	15.9	0	0.9	2.7	0				113		0045255126808
+Legion Egg+ Egg Protein Powder, Dutch Chocolate	371	62.9	17.1	7.1	0	2.9	5.7	1171	-		35		11221809	scoop:35
+Lil Dutch maid Lemon Crème Cookies	471	5.9	73.5	17.6	35.3	2.9	7.3	191	-		34		0086106152522	cookie:11.3
+Little Dutch Boy Spring Cookies	500	7.1	57.1	28.6	17.9	0	12.5	357	-		28		0073664004318	cookie:9.3
+M&S Food Dutch Shortcake	533	5.3	61.7	29.1	29	1.3	14	228	-		18		00880732	biscuit:18
+Dutch Red Potatoes	71	1.8	15.9	0	0.9	2.7	0				113		0045255126808	potatoe:37.7
 Dutch Tradition Gouda Holland Cheese	429	25	0	32.1			25	786	4	160a	28		0226661014334
-Rip Van Wafels Dutch Caramel & Vanilla	364	3	57.6	18.2	9.1	18.2	10.6	273	4	322 422 500	33		0850067385127
-Swoffle, Caramel Filled Dutch Waffle	455	3	69.7	18.2	27.3	0	10.6	227	4	322 415	33		0863852000006
+Rip Van Wafels Dutch Caramel & Vanilla	364	3	57.6	18.2	9.1	18.2	10.6	273	4	322 422 500	33		0850067385127	wafer:33
+Swoffle, Caramel Filled Dutch Waffle	455	3	69.7	18.2	27.3	0	10.6	227	4	322 415	33		0863852000006	wraffle:33
 Country Dairy Dutch Chocolate Milk	92	3.3	10.8	3.8	10.4		2.5	79	-				0044041000537
-Dutch Bros Caramel Mocha	72	2.5	12.3	1.5	10.9	0.2	1	37	-		405	1	0811130034151
-Dutch Farms Applewood smoked premium sliced bacon	571	35.7	0	50	0	0	17.9	2070	-		14		0091945999023
+Dutch Bros Caramel Mocha	72	2.5	12.3	1.5	10.9	0.2	1	37	-		405	1	0811130034151	bottle:405
+Dutch Farms Applewood smoked premium sliced bacon	571	35.7	0	50	0	0	17.9	2070	-		14		0091945999023	piece:7
 Dutch Farms Half&half	133	3.3	3.3	11.7	3.3	0	6.7	83	-				0091945007902
-Dutch Farms Homestyle Hash Brown Patties	219	3.1	21.9	12.5	1.6	3.1	3.9	500	-		64		0091945017888
+Dutch Farms Homestyle Hash Brown Patties	219	3.1	21.9	12.5	1.6	3.1	3.9	500	-		64		0091945017888	patty:64
 Dutch Farms Multi Grain Bagels	228	8.9	45.6	1.9	3.8		0	304	-				0091945052155
-Dutchland Foods Lattice D'Lights Egg, Sausage & Cheese in a Butter Croissant Pastry	353	11.8	30.6	20	4.7	1.2	10.6	565	-		85		0898591002493
+Dutchland Foods Lattice D'Lights Egg, Sausage & Cheese in a Butter Croissant Pastry	353	11.8	30.6	20	4.7	1.2	10.6	565	-		85		0898591002493	pastry:85
 Lil’ Dutch Maid Almond Windmill	444	5.6	66.7	16.7	25	0	8.3	375	-				0086106002209
-Maple Leaf Natural Dutch Style Smoked Gouda Cheese	357	25	3.6	28.6	0	0	17.9	643	-		28		0758590129754
+Maple Leaf Natural Dutch Style Smoked Gouda Cheese	357	25	3.6	28.6	0	0	17.9	643	-		28		0758590129754	inch cube:28
 Melissa's Dutch Yelloe Peewee Potatoes	71	1.8	15.9	0	0.9	2.7	0		-				0045255143546
 Pennsylvania Dutch Birch Beer	48	0	11.8	0	11.6			8	-		355	1	0071573000056
-Rip Van Wafels Dutch Caramel & Vanilla Wafels Only 3g of Sugar	364	3	57.6	18.2	9.1	18.2	10.6	273	-		33		0850007857967
+Rip Van Wafels Dutch Caramel & Vanilla Wafels Only 3g of Sugar	364	3	57.6	18.2	9.1	18.2	10.6	273	-		33		0850007857967	wafer:33
 Special dutch cocolate powder	411	5.4	76.8	8.9	64.3	1.8	8	339	-				0049405242707
 A Dutch Masterpiece Vermeer 6 Month Aged Gouda Cheese	423	24.7	0	35.3				811	-		28		0672583332641
 Baskin Robins India Dutch Chocolate	219	3.9	23.9	11.5	21.7	0.7	6.6	58	-		59		8906006852495
-Blue Bell The Great Divide Ice Cream (Vanilla and Dutch Chocolate)	211	4.6	23.9	11	22.9	0	6.4	83	-		109		0071899037460
+Blue Bell The Great Divide Ice Cream (Vanilla and Dutch Chocolate)	211	4.6	23.9	11	22.9	0	6.4	83	-		109		0071899037460	cup:163.4
 Dutch Bros Vanilla Carmel Iced Latte	56	1.9	9.7	1	8.3	0	0.6	18	-		360	1	0811130034625
 Dutch Farms Orange Chicken	301	12.4	36.3	11.5	16.8	0.9	2.2	938	-		113		0091945001481
-Dutch farms grade a medium brown organic eggs	136	13.6	0	9.1	0	0	3.4	136	-		44		0091945100108
+Dutch farms grade a medium brown organic eggs	136	13.6	0	9.1	0	0	3.4	136	-		44		0091945100108	egg:44
 Hiland Dutch Chocolate Whole Milk Vitamin D3 Added	89	3.4	11.9	3.4	10.6	0	2.1	98	-		236	1	0072060001266
-Smart Way Soft Baked Dutch Cookies	440	4	72	14	36	0	8	320	-		25		0011110056085
-The Dutch Kettle Caramel Pecan Apple Butter	127	0	20	6.7	20	13.3		7	-		15		0891841002403
+Smart Way Soft Baked Dutch Cookies	440	4	72	14	36	0	8	320	-		25		0011110056085	cookie:25
+The Dutch Kettle Caramel Pecan Apple Butter	127	0	20	6.7	20	13.3		7	-		15		0891841002403	tbsp:15
 Dutch Crunch Original Kettle Chips	536	7.1	60.7	28.6	0		3.6	482	-				0074690004082
 Dutch syrup waffles/stroopwafels	469	3.1	71.9	18.8	31.2	3.1	9.4	234	-				0860003142806
 Lil Dutch maid	388	6.2	68.8	9.4	0	0	3.1	500	-				05503326
 Pennsylvania Dutch mushroom toppers	75	1.7	8.3	4.2	5	1.7	0	617	-				0071592111177
-Ma Raeburn’s Dutch Pancake Bites	345	5.6	39	19	17	1	1.8	372	4	180 202 325 326 330 500	8		8712941606242
+Ma Raeburn’s Dutch Pancake Bites	345	5.6	39	19	17	1	1.8	372	4	180 202 325 326 330 500	8		8712941606242	pancake bite:8.3
 Hoyt’s Cinnamon Dutch Ground	60	0.9	13	1	12	1.3	1	2	-		100		9300725011536
 Old Dutch BBQ Corn Chips	520	6	60	28	2	4	2	460	4	621	50		0066343201160
 Old Dutch Mexican Chili Flavoured Rip-L Potato Chips	500	8	60	26	2	4	2	740	4	150a 330	50		0066343150796
@@ -228,15 +228,15 @@ Dutch Crunch Mesquite BBQ Flavoured Crunchy Potato Chips	500	6	58	28	6	4	2	940	4
 Double Dutch Skinny Tonic Water	19	0	4.4	0	4.4	0	0	0	4	330	150	1	5060434790842
 Emporium Dutch Maasdam	372	24	0.5	30	0.5	0.5	21	520	3		25		4088600048260
 Old Dutch Rip L sour cream and green onion	500	6	64	24	6	4	2	560	4	270 330	50		0066343150376
-Double Dutch Mini waffle bites maple	471	2.9	70.6	17.6	32.4	2.9	8.8	221	-		34		0069031001547
+Double Dutch Mini waffle bites maple	471	2.9	70.6	17.6	32.4	2.9	8.8	221	-		34		0069031001547	waffle:8.5
 Dutch Bakery Ciabatta Rolls	264	8.1	48.5	3.3	1.8	3.8	0.7	380	3	300	60		8719089007559
 Dutchman's Gold Liquid Honey	300	0.5	85	0	80	0	0	4	2		20		0067185103759
 Dutch Traditions Double Salted Licorice	300	0	75	0.2	40	0	0.2	100	4	150c 510	40		0829185991145
 Dutch Crunch Honey Dill Potato Chips	500	6	62	24	8	4	2	600	-		50		0066343168944
-Kaas Koper Dutch Gouda	400	23.3	0	33.3	0	0	23.3	767	-		30		0889398904516
-Old Dutch Arriba Nacho Cheese Chips	500	6	64	26	6	4	2	420	-		50		0066343243160
-Old Dutch Baked Mini Twists Pretzels	340	8	72	2	2	2	0.4	1400	-		50		0066343583532
-Old Dutch Cheddar & Sour Cream Chips	520	6	62	28	4	2	3	660	-		50		0066343212968
+Kaas Koper Dutch Gouda	400	23.3	0	33.3	0	0	23.3	767	-		30		0889398904516	o:1
+Old Dutch Arriba Nacho Cheese Chips	500	6	64	26	6	4	2	420	-		50		0066343243160	chip:2.4
+Old Dutch Baked Mini Twists Pretzels	340	8	72	2	2	2	0.4	1400	-		50		0066343583532	cup:40
+Old Dutch Cheddar & Sour Cream Chips	520	6	62	28	4	2	3	660	-		50		0066343212968	chip:2
 Old Dutch Hint of Lime Rounds	500	6	64	28	2		2	680	-				0066343252216
 Old Dutch Honey Roasted Peanuts	631	21.5	24.6	50.8	9.2	6.2	9.2	162	-		65		0066343510460
 Old Dutch Onion And Garlic	520	8	56	30	4	4	2	720	-				0066343119762
@@ -244,92 +244,92 @@ Old Dutch Ridgies Honey BBQ	520	6	58	28	10	10	2	880	4	160c 330 552 627 631	50		0
 Save on Foods Deep Dutch Brownie	441	5.1	50.8	22	35.6		8.5	61	-		59		0062639456085
 Thomas Dux Dutch smoked cheese	316	19.2	4	25.6	4		4	1172	-		25		93560764
 Dutch Parmesian and garlic	130	2	14.5	7	0.5	1	0.5	160	4	1104 270 330			0066343165738
-Old Dutch Kettle Cooked Sea Salt & Malt Vinegar	480	8	60	24	2	4	2	660	4	260 262 296	50		0066343188430
+Old Dutch Kettle Cooked Sea Salt & Malt Vinegar	480	8	60	24	2	4	2	660	4	260 262 296	50		0066343188430	chip:2.1
 Old Dutch Ridgies extra honey BBQ flavour	520	6	58	28	10	2	2		-				0066343362526
 Old dutch	260	3	29	15	3		1	120	4	260 262 296 330 552			0066343152318
-D Dutchman A2 Milk	64	3.2	4.8	3.2	4.8		2	50	-		250	1	0069741004203
+D Dutchman A2 Milk	64	3.2	4.8	3.2	4.8		2	50	-		250	1	0069741004203	cup:250
 Dutchmen Dairy Home Milk	64	3.2	4.8	3.2	4.8	0	2	50	-		250	1	0069741000205
-Old Dutch Restaurante Style Salsa Con Queso	167	3.3	13.3	10	3.3	0	3.3	667	-		30		0007469009328
+Old Dutch Restaurante Style Salsa Con Queso	167	3.3	13.3	10	3.3	0	3.3	667	-		30		0007469009328	tbsp:15
 Old Dutch Spicy Ketchup Chips	460	6	66	20	4	2	2	880	-		50		0066343168166
 Compliments Dutch rusks	367	13.3	73.3	3.3	13.3		1.3	283	-				0055742552485
-Dutch Crunch Jalapeño & Cheddar Chips	500	7.1	60.7	25	3.6	3.6	1.8	536	-		28		0066343138480
-Dutch Crunch Kettle Cooked Cracked Black Pepper & Balsamic Vinegar	500	8	60	26	2	4	2	600	-		50		0066343165868
+Dutch Crunch Jalapeño & Cheddar Chips	500	7.1	60.7	25	3.6	3.6	1.8	536	-		28		0066343138480	package:28
+Dutch Crunch Kettle Cooked Cracked Black Pepper & Balsamic Vinegar	500	8	60	26	2	4	2	600	-		50		0066343165868	chip:2
 Dutch Speculas Cookies	500	5.6	69.4	22.2	41.7	2.8	8.3	500	-				0055976101503
 Irresistibles Dutch Chocolate Ice Cream	117	1.1	17	4.8	12.8	0.5	3.2	29	-		188	1	0059749958271
-Isopure Dutch Chocolate Protein Powder 1g Carb	355	80.6	3.2	1.6	0	3.2	1	742	-		31		0089094026349
-Kaas Koper Dutch Smoked Cheese	321	18.9	3.6	25	0	0	17.1	1204	-		28		0889398904561
-Old Dutch Canada Pop corn twist	600	5.5	49.1	41.8	0	1.8	2.7	636	-		55		0066343348148
-Old Dutch Cheddar Cheese Pretzel Pieces	500	6	52	28	4	2	14	1080	-		50		0066343579276
-Old Dutch Corn Chip Bowls	540	4	50	40	0	4	3	500	-		50		0066343253695
+Isopure Dutch Chocolate Protein Powder 1g Carb	355	80.6	3.2	1.6	0	3.2	1	742	-		31		0089094026349	scoop:31
+Kaas Koper Dutch Smoked Cheese	321	18.9	3.6	25	0	0	17.1	1204	-		28		0889398904561	cm cube:9.3
+Old Dutch Canada Pop corn twist	600	5.5	49.1	41.8	0	1.8	2.7	636	-		55		0066343348148	package:55
+Old Dutch Cheddar Cheese Pretzel Pieces	500	6	52	28	4	2	14	1080	-		50		0066343579276	cup:75
+Old Dutch Corn Chip Bowls	540	4	50	40	0	4	3	500	-		50		0066343253695	croustille:2.5
 Old Dutch Crispy Bacon chips	520	8	58	28	2	4	2	580	-				0066343215051
 Old Dutch Croustille	520	6	58	30	0	4	2	460	-				0066343150246
 Old Dutch Croustilles	540	8	56	32	0	6	2	230	-				0066343150666
 Old Dutch Crunchys	540	6	56	32	2	2	3	880	-				0066343350462
-Old Dutch Dutch Crunch Original	513	7.7	59	28.2		2.6	2.6	462	-		39		0066343119892
-Old Dutch Honey Mustard And Onion Pretzel Pieces	480	6	56	28	10	2	12	820	-		50		0066343579146
+Old Dutch Dutch Crunch Original	513	7.7	59	28.2		2.6	2.6	462	-		39		0066343119892	chip:1.6
+Old Dutch Honey Mustard And Onion Pretzel Pieces	480	6	56	28	10	2	12	820	-		50		0066343579146	cup:75
 Old Dutch Jalapeño Cheddar Chips	500	6	62	26	2	4	2	600	-		50		0066343191270
 Old Dutch Ketchup Veggie Chips	460	2	60	24	6	2	2	1420	-		50		0066343225388
 Old Dutch Mesquite Bbq	500	6.1	60.6	25.8	4.5	4.5	2.3	1015	-				0066343185552
 Old Dutch Mexican chilli	500	7.6	59.1	25.8	1.5	3	1.5	742	-				0066343179834
-Old Dutch Popcorn Twists	600	5	50	40	0	0	2.5	650	-		20		0066343139036
+Old Dutch Popcorn Twists	600	5	50	40	0	0	2.5	650	-		20		0066343139036	package:20
 Old Dutch Restaurante Multigrain Yellow Corn Bite Size Rounds Rounds	500	6	64	26	0	10	2	280	-		50		0066343253572
-Old Dutch Ridges Extra - Honey BBQ	525	5	60	30	10	2.5	2.5	500	-		40		0066343125886
-Old Dutch Salt 'n Vinegar Potato Chips	500	7.7	59	25.6	2.6	2.6	2.6	590	-		39		0066343005348
+Old Dutch Ridges Extra - Honey BBQ	525	5	60	30	10	2.5	2.5	500	-		40		0066343125886	package:40
+Old Dutch Salt 'n Vinegar Potato Chips	500	7.7	59	25.6	2.6	2.6	2.6	590	-		39		0066343005348	package:39
 Old Dutch Smokey Bbq Chips	520	6	64	26	4	4	2	680	-		50		0066343215716
-Old Dutch Sour Cream And Onion Ring	550	6.7	53.3	35	11.7	1.7	2.5	517	-		60		0059119174911
+Old Dutch Sour Cream And Onion Ring	550	6.7	53.3	35	11.7	1.7	2.5	517	-		60		0059119174911	package:60
 Old Dutch Veggie Crisps	460	4	60	24	6	2	2	1280	-		50		0066343225418
-Old Dutch Veggie Crisps All Dressed	470	3	59.1	24.2	6.1	1.5	2.3	1273	-		66		0066343220598
+Old Dutch Veggie Crisps All Dressed	470	3	59.1	24.2	6.1	1.5	2.3	1273	-		66		0066343220598	package:66
 Old Dutch Veggies Crisps	480	4	58	26	6	2	2	1100	-		50		0066343225258
 Old dutch ccorn chips	523	7	59.3	27.9	2.3	4.7	2.3	453	-				0066343200774
-Sobeys Deep Dutch brownies	441	5.1	50.8	22	37.3	3.4	8.5	153	-		59		0243727706996
-Loblaws Dutchie Donuts	320	5.6	49.6	11.2	18.4	1.6	4.8	368	-		125		0237392703497
+Sobeys Deep Dutch brownies	441	5.1	50.8	22	37.3	3.4	8.5	153	-		59		0243727706996	piece:59
+Loblaws Dutchie Donuts	320	5.6	49.6	11.2	18.4	1.6	4.8	368	-		125		0237392703497	donut:125
 Old Dutch Cheesy Puffcorn	560	4	52	36	4	2	3	640	-		50		0066343040776
 Co-op Dutch Edam Slices	316	26	0	24			17	126	-		20		5000129356267
-Country Grocer Dutch Crunch Bread	286	10	55.7	3.6	2.9	2.9	1.4	314	-		70		0826955050590
+Country Grocer Dutch Crunch Bread	286	10	55.7	3.6	2.9	2.9	1.4	314	-		70		0826955050590	slice:35
 D Dutchman Dairy Old Fashioned Coffee Ripple Ice Cream	230	4	20	15	18		10	75	-		100		0069741010952
-Double Dutch Chocolate salted Caramel	438	3.1	62.5	21.9	43.8	3.1	9.4	438	-		32		0069031001493
-Double Dutch Stroopwafel	438	3.1	62.5	21.9	43.8	3.1	9.4	3688	-		32		0069031002100
-Dutch Crunch All Dressed	500	7.6	60.6	25.8	4.5	3	2.3	545	-		66		0066343182254
-Dutch Crunch Spicy Ketchup Chips	470	6.1	66.7	19.7	4.5	3	1.5	879	-		66		0066343182384
-Dutch Dreams Stroopwafels	441	2.9	70.6	17.6	23.5	0	5.9	132	-		34		0069031001721
+Double Dutch Chocolate salted Caramel	438	3.1	62.5	21.9	43.8	3.1	9.4	438	-		32		0069031001493	gaufre:32
+Double Dutch Stroopwafel	438	3.1	62.5	21.9	43.8	3.1	9.4	3688	-		32		0069031002100	waffle:32
+Dutch Crunch All Dressed	500	7.6	60.6	25.8	4.5	3	2.3	545	-		66		0066343182254	package:66
+Dutch Crunch Spicy Ketchup Chips	470	6.1	66.7	19.7	4.5	3	1.5	879	-		66		0066343182384	package:66
+Dutch Dreams Stroopwafels	441	2.9	70.6	17.6	23.5	0	5.9	132	-		34		0069031001721	cookie:34
 Dutch Popcorn Twists White Chocolate Mocha	560	4	50	38	14	2		280	-		50		0066343051024
-Dutch Stollen Fruit bread with Almond Filling	278	7.4	59.3	3.7	33.3	3.7	0.7	130	-		54		0849274001333
-Dutch Traditions School Chalk Licorice	375	2.5	87.5	2.5	75			62	-		40		0829185991404
-Dutch Traditions Syrup Wafers	476	3.2	66.7	19	34.9		9.5	238	-		32		0799181001813
-Dutch crunch All dressed Kettle Cooked Chips	500	7.5	60	25	5	2.5	2.5	650	-		40		0066343125930
+Dutch Stollen Fruit bread with Almond Filling	278	7.4	59.3	3.7	33.3	3.7	0.7	130	-		54		0849274001333	slice:27
+Dutch Traditions School Chalk Licorice	375	2.5	87.5	2.5	75			62	-		40		0829185991404	piece:4
+Dutch Traditions Syrup Wafers	476	3.2	66.7	19	34.9		9.5	238	-		32		0799181001813	piece:31.5
+Dutch crunch All dressed Kettle Cooked Chips	500	7.5	60	25	5	2.5	2.5	650	-		40		0066343125930	package:40
 Dutchmen Dairy 1% M.F. Partly Skimmed Milk	46	3.8	5	1	5	0	0.6	50	-		240		0069741000809
-Dutchmen Dairy Chocolate 2% Milk	68	3.2	9.2	2	4.8	0	1.2	48	-		250	1	0069741000427
-Dutchmen Dairy Chocolate Milk	68	3.2	9.2	2	4.8	0	1.2	48	-		250	1	0069741000434
-Frico Dutch Aged Gouda 34% Moisture	400	26.7	0	33.3	0	0	23.3	800	-		30		0236179104694
-Heinde & Verre Dutch Speculaas Milk 50%	564	10	37	41	35		25	79	-		35		8719326531359
-Kaas Koper Dutch Maasdam	367	26.7	0	26.7	0	0	16.7	467	-		30		0212772006023
-Mary Macleod’s Shortbread Dutch Chocolate Shortbread	500	5	50	30	15	5	20	225	-		20		0694659000520
+Dutchmen Dairy Chocolate 2% Milk	68	3.2	9.2	2	4.8	0	1.2	48	-		250	1	0069741000427	cup:250
+Dutchmen Dairy Chocolate Milk	68	3.2	9.2	2	4.8	0	1.2	48	-		250	1	0069741000434	cup:250
+Frico Dutch Aged Gouda 34% Moisture	400	26.7	0	33.3	0	0	23.3	800	-		30		0236179104694	cm cube:10
+Heinde & Verre Dutch Speculaas Milk 50%	564	10	37	41	35		25	79	-		35		8719326531359	bar:35
+Kaas Koper Dutch Maasdam	367	26.7	0	26.7	0	0	16.7	467	-		30		0212772006023	cm cube:10
+Mary Macleod’s Shortbread Dutch Chocolate Shortbread	500	5	50	30	15	5	20	225	-		20		0694659000520	cookie:20
 Metro Dutchie Donuts	328	5.6	49.6	12	16.8	0		384	-		125		0243799105994
-Old Dutch (Canada) Adobo Ridgies	540	6	58	30	2	4	3	780	-		50		0066343219790
+Old Dutch (Canada) Adobo Ridgies	540	6	58	30	2	4	3	780	-		50		0066343219790	chip:2.2
 Old Dutch (Canada) Sour Cream, Green Onion, & Bacon Ridgies	520	8	56	30	4	4	2	540	-		50		0066343421636
-Old Dutch All Dressed Pretzels	480	6	56	28	8	2	12		-		50		0066343579436
-Old Dutch Arriba Creamy Ranch	500	8	64	26	6	4	2	440	-		50		0066343243450
-Old Dutch Arriba Nacho Chips	509	5.5	65.5	25.5	5.5	3.6		418	-		55		0066343340760
-Old Dutch Cheese Puffs	578	0	53.3	37.8		2.2	3.3	956	-		45		0066343345086
-Old Dutch Cheese Stick	562	6.2	43.8	37.5	6.2	0	2.5	1062	-		16		0059119136285
-Old Dutch Creamy Dill	520	6	60	30	4	2	2	600	-		50		0066343212753
-Old Dutch Crispy Bacon	520	8	58	28	2	4	2	640	-		50		0066343361070
-Old Dutch Crispy Bacon Flavoured Chips	520	8	58	28	2	4	2	640	-		50		0066343213194
+Old Dutch All Dressed Pretzels	480	6	56	28	8	2	12		-		50		0066343579436	cup:75.8
+Old Dutch Arriba Creamy Ranch	500	8	64	26	6	4	2	440	-		50		0066343243450	chip:2.4
+Old Dutch Arriba Nacho Chips	509	5.5	65.5	25.5	5.5	3.6		418	-		55		0066343340760	package:55
+Old Dutch Cheese Puffs	578	0	53.3	37.8		2.2	3.3	956	-		45		0066343345086	package:45
+Old Dutch Cheese Stick	562	6.2	43.8	37.5	6.2	0	2.5	1062	-		16		0059119136285	paquet:16
+Old Dutch Creamy Dill	520	6	60	30	4	2	2	600	-		50		0066343212753	chip:2
+Old Dutch Crispy Bacon	520	8	58	28	2	4	2	640	-		50		0066343361070	chip:2
+Old Dutch Crispy Bacon Flavoured Chips	520	8	58	28	2	4	2	640	-		50		0066343213194	chip:2
 Old Dutch Dill Pickle Flavoured Cornichons	520	6	58	30	0	4	2	500	-		50		0066343213514
-Old Dutch Honey BBQ Potato Chips	520	6	58	28	10	2	2	500	-		50		0066343188348
-Old Dutch Hot Honey Pizza	384	6.1	62.1	25.8	6.1	4.5	2.3	500	-		66		0066343172842
-Old Dutch Kettle Cooked All Dressed Chips	500	8	60	26	4	4	2	560	-		50		0066343168746
-Old Dutch Party Mix	491	5.5	67.3	23.6	3.6	3.6	1.8	745	-		55		0066919341023
+Old Dutch Honey BBQ Potato Chips	520	6	58	28	10	2	2	500	-		50		0066343188348	chip:2.4
+Old Dutch Hot Honey Pizza	384	6.1	62.1	25.8	6.1	4.5	2.3	500	-		66		0066343172842	paquet:66
+Old Dutch Kettle Cooked All Dressed Chips	500	8	60	26	4	4	2	560	-		50		0066343168746	chip:2.3
+Old Dutch Party Mix	491	5.5	67.3	23.6	3.6	3.6	1.8	745	-		55		0066919341023	package:55
 Old Dutch Pretzel Pieces	500	4	54	32	2	2	14		-		50		0066343579351
-Old Dutch Restaurante Lime Tortilla Chips	500	6	66	26	2	4	2	660	-		50		0066343252255
+Old Dutch Restaurante Lime Tortilla Chips	500	6	66	26	2	4	2	660	-		50		0066343252255	chip:2.6
 Old Dutch Restaurante Red & White Triangles	520	8	64	24	2	6	2	360	-		50		0066343362786
-Old Dutch Sour Cream and Onion Chips	520	6	60	26	6	4	2	500	-		50		0066343213224
+Old Dutch Sour Cream and Onion Chips	520	6	60	26	6	4	2	500	-		50		0066343213224	chip:1.8
 Old Dutch Spicy Hot Honey Pizza	500	6	62	26	6	4	2	500	-		50		0066343216072
-Old Dutch Tortilla Chips	476	7.1	57.1	26.2	2.4	4.8	2.4	869	-		84		0066343237442
-Old Dutch Triba Extreme Blazing Buffalo	464	7.1	57.1	25	3.6	3.6	1.8	857	-		28		0066343146393
-Old Dutch Zesty Taco Chips	520	6	64	26	2	4	2	780	-		50		0066343243290
-Old dutch Dill pickle potato chips	520	6	58	30	0	4	2	660	-		50		0066343137544
-Rip-L Chips By Old Dutch	520	6	58	30	0	4	2	460	-		50		0066343362076
-Sobeys 2 Dutch Crouch Bread	271	8.6	51.4	4.3	4.3	2.9	0.6	429	-		70		0259260104694
-Sobeys Dutch-Style Crunch Bread	229	7.1	42.9	2.1	1.4	2.9	0.3	357	-		70		0288666104694
+Old Dutch Tortilla Chips	476	7.1	57.1	26.2	2.4	4.8	2.4	869	-		84		0066343237442	paquet:84
+Old Dutch Triba Extreme Blazing Buffalo	464	7.1	57.1	25	3.6	3.6	1.8	857	-		28		0066343146393	package:28
+Old Dutch Zesty Taco Chips	520	6	64	26	2	4	2	780	-		50		0066343243290	chip:2.3
+Old dutch Dill pickle potato chips	520	6	58	30	0	4	2	660	-		50		0066343137544	package:50
+Rip-L Chips By Old Dutch	520	6	58	30	0	4	2	460	-		50		0066343362076	chip:2.1
+Sobeys 2 Dutch Crouch Bread	271	8.6	51.4	4.3	4.3	2.9	0.6	429	-		70		0259260104694	slice:35
+Sobeys Dutch-Style Crunch Bread	229	7.1	42.9	2.1	1.4	2.9	0.3	357	-		70		0288666104694	tranche:35
 Trader Joe’s Dutch Smoked Cheese	286	17.9	0	21.4	0	0	14.3	1500	-		28		0221598404395

@@ -1,7 +1,7 @@
 Gerblé sablé NATURE	426	6	74	14	0	5.1	1.1	72	4	322 330 503 965	11		3175681134904
 Alpro Geröstete Mandel Ohne Zucker	14	0.5	0.4	1.1	0.1	0.3	0.1	60	4	322 412 418	100	1	5411188112709
 Gervais Le Petit Suisse	136	9.3	3.6	9.5	3.6		6.7	32	1	203	60		3033491451683
-Gerblé Biscuit Sesame	467	10	64	18	17	4.6	2	152	4	322 336 500 503	10		3175680011480
+Gerblé Biscuit Sesame	467	10	64	18	17	4.6	2	152	4	322 336 500 503	10		3175680011480	biscuit:10
 Gerblé Sésame	423	11	63	18	17	4.6	2	138	4	322 336 500 503	12		3175681308190
 Alpro Sojadrink, Schokoladen-Geschmack, Protein 1L	69	5	5.3	2.8	5	1.3	0.6	63	4	340 418	100		5411188130055
 Gerblé Figue & Son	450	9.6	55	18	16	14	1.6	76	4	322 330	8		3251490332080
@@ -23,7 +23,7 @@ Lucien Georgelin Pâte à tartiner aux noisettes francaises et cacao	552	8.6	56	
 Picard Duo Pasta Gegrilde Courgettes / Pasta with Roast Courgettes	100	4.3	13	3	2.2	1.5	1.6	169		270	300		3270160865086
 Gerblé - Wholegrain Biscuit, 210g (7.5oz)	440	9.5	65.5	14.3	21.4	7.1	1.2	95	4	322 330 503	8		3251490320001
 Gerblé Pavot Citron	463	9.4	62	18	16	7.6	1.6	80	4	322 500	12		3175681066632
-General Mills Honey Nut Cheerios	378	8.1	81.1	5.4	32.4	8.1	0	568	4	340	37		0016000124790
+General Mills Honey Nut Cheerios	378	8.1	81.1	5.4	32.4	8.1	0	568	4	340	37		0016000124790	cup:37
 Gerblé Gouter 4S Saveur Pommes	84	1.4	12	3.1	1.6	1	0.3	20	4	296 322	18		3175681209282
 Gerblé Goûter aux raisins	432	9.4	64	14	21	6.1	1.3	0	4	502	18		3251491787810
 Gerblé Biscuits 3 graines Kasha, Sésame, Pavot	448	9.5	60	17	17	8.7	1.6	168	3	330 500			3175681257535
@@ -31,7 +31,7 @@ General Mills Multi Grain Cheerios	400	6.7	80	5	20	3	1	533	4	150 160b 306	30		00
 General Mills Iberica S.a.u BLÉ NATURE Extra Moelleux	302	9.1	53.2	5.2	2.1	1.6	1.2	400	4	422 450 471 500	58		8410076472953
 Gerblé - Organic Lemon Ginger Cookie, 132g (4.7oz)	446	8	66	15	17	7.5	1.3	68	3	330	11		3175681257566
 Gerblé Petit Déj' Fruits Rouges à l'Épeautre	458	8.7	64	17	17	7.1	1.6	84	4	330 500	15		3175681290440
-Gerblé Cookie Chocolat saveur noisette Sans sucres	445	8	64	20	0	6	3.6	71	4	322 330 500 503 965	11		3175681290297
+Gerblé Cookie Chocolat saveur noisette Sans sucres	445	8	64	20	0	6	3.6	71	4	322 330 500 503 965	11		3175681290297	cookie:10.8
 Gerber Yogurt blends snack	235	4.9	28.7	10.7	4		5.3	880	-		150		0015000047757
 Gerblé Biscuits Matin Chocolat	440	9.3	60	16	16	9.3	1.5	68	4	322 330 500			3175681297104
 Gerblé Sablés sans sucres saveur citron yuzu	424	6	72	15	0	5.1	1.2	88	4	322 330 503 965	11		3175681134935
@@ -41,23 +41,23 @@ Lucien Georgelin Confiture fraise sans sucre ajoutes	89	0.6	21.7	0.5	21.7	8.9	0	
 Gerblé Moelleux Chocolat Noix	434	7.3	49	23	13	9.6	3	92	4	322 330 420 422 500	23		3175681135895
 Gerblé Soja Orange	443	11	66	14	18	5.1	1.4	144	4	322 500	14		3175680011442
 Gerblé sablé SAVEUR COCO	427	6.2	72	15	0	4.1	1.5	80	4	322 330 503 965	11		3175681116832
-General Mills Cinnamon Toast Crunch	415	4.9	80.5	9.8	29.3	4.9	1	561	4	150c 321 322 339 471	41		0065633132115
+General Mills Cinnamon Toast Crunch	415	4.9	80.5	9.8	29.3	4.9	1	561	4	150c 321 322 339 471	41		0065633132115	cup:41
 Le petit Gerblé nature	449	10	68	14	18	5.3	1.3	76	3	500	8		3175681280502
-Crystal Geyser Alpine Spring Water	0	0	0	0	0	0	0	2	1		500		0075140005154
+Crystal Geyser Alpine Spring Water	0	0	0	0	0	0	0	2	1		500		0075140005154	bottle:500
 Cranberries Getrocknet & Gesüsst	330	0.5	76.2	0.9	67.8	6.4	0.1	4	3		30		20150907
 Gerblé Sablé sésame saveur vanille	442	8.1	66	18	0	5.4	1.7	128	4	322 330 503 965	11		3175681116863
 Barilla Pesto Genovese 190g	492	4.7	11	47	5	3	5.3	1259	4	270	100		8076809513746
 Gerblé Crousti Miel Sésame	441	8.2	60	16	16	12	1.5	104	4	322 336 500	10		3175681026766
 General Mills Reese's Puffs	410	7.7	76.9	10.3	30.8	5.1	1.3	590	4	150c 339	39		0065633132856
 Boulangerie Grissol Melba Toast grains germés avec semences	371	11.4	68.6	8.6	2.9	11.4	1.1	400	4	306	35		0056951412508
-General Mills Lucky Charms with unicorn marshmallows	389	8.3	83.3	4.2	33.3	5.6	0.8	639	4	102 105 129 133 306 339 428	36		0065633132122
+General Mills Lucky Charms with unicorn marshmallows	389	8.3	83.3	4.2	33.3	5.6	0.8	639	4	102 105 129 133 306 339 428	36		0065633132122	cup:36
 Gervais fromage frais nature sucré	137	7	11.7	7	7.2		4.8	200					6111032008583
-GetPRO	50	8.3	5.7	0.5	5.3	0.2	0.3	67	4	330 331 440 950 955	300		5060360507538
+GetPRO	50	8.3	5.7	0.5	5.3	0.2	0.3	67	4	330 331 440 950 955	300		5060360507538	bottle:300
 Jacquet Burgers géant à la farine complète	269	9.4	44	5	4.8	5.8	0.6	440	4				3029330801924
 Jacquet Pain Burger Géant	275	9.7	47	4.5	5.4	3.8	0.5	393	4		82		3029330801900
-General mills total whole grain flakes	350	7.5	82.5	2.5	15	10	0	475	3		40		0016000275638
+General mills total whole grain flakes	350	7.5	82.5	2.5	15	10	0	475	3		40		0016000275638	cup:40
 Gelda Gold Basmati Rice	356	8.9	80	0	0	2.2	0	0	1				0062781700029
-General Mills Oatmeal Crisp	397	10.3	79.3	6.9	22.4	8.6	0.9	207	4	150c 160b 321 414 500	58		0065633158122
+General Mills Oatmeal Crisp	397	10.3	79.3	6.9	22.4	8.6	0.9	207	4	150c 160b 321 414 500	58		0065633158122	cup:58
 Gerblé Cacao céréales	455	9.8	62	17	14	7.5	2.2	68	4	322 500	10		3175681261372
 Lucien Georgelin Pâte à tartiner 40% noisettes du Lot-et-Garonne et cacao	555	9.3	49	35	48	6.9	8.8	64	4	322			3330720238191
 Lucien Georgelin Pâte à tartiner bio noisette cacao	552	8.6	56	33	55	3.7	3	52	4	322	100		3330720237378
@@ -71,27 +71,27 @@ Gerblé Biscuiti Muesli si ovaz	449	9.9	63	16	13	6.6	1.4	100	4	322 336 500	14		3
 Urban Fruit Gently baked mango	305	2.9	68	0.3	57	8	0.1	28	3				5060139430104
 Baresa Pesto alla Genovese	468	4.3	13.2	43.6	6.1	3	5.8	1259	4	270 300	100		20425555
 Lidl Biscuits Germe de Blé et Pépites de Chocolat	467	9.1	65	18	21	4.2	2.8	276	4	322 336 503	10		4056489369134
-Genius Gourmet Sparkling Protein Drink	37	8.5	0.3	0	0	0		27	4	211 330 955	355	1	0850082111220
+Genius Gourmet Sparkling Protein Drink	37	8.5	0.3	0	0	0		27	4	211 330 955	355	1	0850082111220	can:355
 Gerblé Noisette cacao	398	7.8	52	15	12	16	1.9	72	4	322 420 422	40		3175681302723
-Heinz Alpha-getti	83	1.8	14.3	2.3	4.5	1	0.4	374	4	160c	398	1	0057000131609
-General Mills Avoine Croquante	389	9.3	81.5	4.6	22.2	9.3	0.9	213	1		54		0065633158184
+Heinz Alpha-getti	83	1.8	14.3	2.3	4.5	1	0.4	374	4	160c	398	1	0057000131609	can:398
+General Mills Avoine Croquante	389	9.3	81.5	4.6	22.2	9.3	0.9	213	1		54		0065633158184	cup:54
 Gerblé Matin Noisette	455	10	59	18	16	8.6	1.6	64	4	322 500			3175681302686
 Geant Vert Cœurs de Palmiers	27	2.4	2.9	0.1	1.1	2.4	0	332	3	300 330	110		3254474018635
-General Mills Wheaties cereal	342	7.9	84.2	1.3	13.2	10.5	0	579	3	306	38		0016000275652
+General Mills Wheaties cereal	342	7.9	84.2	1.3	13.2	10.5	0	579	3	306	38		0016000275652	cup:38
 General Mills Rice Chex	375	7.5	87.5	2.5	7.5	5	0	775	3		40		0016000171022
 Gerblé Matin Miel	445	9.3	64	15	14	8.6	1.4	0	4	322 330 500	17		3175681297098
 Gerblé Fourré Cacao sans sucres	456	6.9	64	22	0	3.1	4.8	256	4	322 330 414 500 503 965	15		3175681123014
 General Mills Tortillas de trigo	299	9.1	53.2	5.2	2.1	1.6	1.2	400	4	422 450 471 500	41		0046000283265
 Gerblé Barre amande	420	7.9	67	13	57	4.1	1.2	20	4	422	25		3175681851832
 Gerblé Bio Petit Dej Muesli Figue Abricot Au Blé Ancien	452	7.6	63	17	16	8.2	1.7	144	3	330 500			3175681272927
-Bon Gelati Eis Mandel 6er Pack	347	5.6	29.7	22.5	26.9	1.5	13.7	32	4	322 410 412 471 476	84		4056489223368
+Bon Gelati Eis Mandel 6er Pack	347	5.6	29.7	22.5	26.9	1.5	13.7	32	4	322 410 412 471 476	84		4056489223368	bar:84
 Le petit frais gervais nature 3,9 % 60 g x 12	88	9.3	3.8	3.9	3.8		2.7	32	1	203	60		3033491451713
 Gerblé Germe de blé à saupoudrer	374	30	35	9.6	14	14	1.7	8	1		100		3175681110106
-Pete & Gerry's Organic Free Range Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0815652002148
+Pete & Gerry's Organic Free Range Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0815652002148	egg:50
 Germinal Fiocchi di Avena	375	14	59	7	0.7	10	1.3	8	1		30		8001091004658
 Gerblé Sésame Chocolat	482	10	60	20	21	5.6	4.4	240	4	322 330 500	100		3175681790285
 General Mills Lucky Charms with Magic Gems	389	8.3	83.3	4.2	33.3	5.6	0.8	611	4	102 339 414 422 428	36		0065633134348
-Général mills Cinnamon Toast Crunch Rolls	415	4.9	80.5	9.8	29.3	4.9	0	561	4	150c 211 321 322 339 471	41		0065633435162
+Général mills Cinnamon Toast Crunch Rolls	415	4.9	80.5	9.8	29.3	4.9	0	561	4	150c 211 321 322 339 471	41		0065633435162	cup:41
 Nature’s Bounty Gélifiés avec biotine	0	0	0	0	0		0	0					0029537589208
 Barilla PESTO alla GENOVESE SENZA AGLIO	492	4.7	11	47	5	3	5.3	1280	4	270	100		8076809580724
 Florelli Pesto alla Genovese	403	3.4	2.4	42	0.6	1	5.2	1000	3				3760077538482
@@ -99,22 +99,22 @@ Lucien Georgelin Pâte à tartiner noisettes cacao	541	8.3	55	32	53	4	5	48	4	322
 Dm Protein Riegel mit Himbeere-Crisp-Geschmack	407	30	43	13	24	3.6	7.9	264	4	120 322 330 422	40		4070765055436
 Gut Bio Gemüsepfanne Französische Arr	54	1.7	6.8	1.7	3		0.2	340	3		100		29043989
 Deutsche Küche German Style Sauerkraut	24	1.2	4.7	0	1.2	3.5	0	518	3		85		4099100129274
-Pete & Gerry's Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140			50		0815652002155
+Pete & Gerry's Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140			50		0815652002155	egg:50
 Kania Kurkuma gemahlen	291	9.7	44.4	3.2	3.2	22.7	1.8	27	1				4056489142560
 Gerblé Biscuits caramel épeautre	437	9.2	62	15	17	8.5	1.4	176	4	330 500	11		3175681263130
 Gerblé Biscuit chocolat noir	494	7.6	62	23	34	4.3	11	208	4	322 330 500 503	12		3175680012937
 Gerblé Cake fourré saveur fraise	421	4	58	19	31	3.8	2.4	60	4	1510 322 330 331 333 401 412 422 440			06163772
-Bon Gelati Bourbon vanilla glace Lidl	213	3	22	12.5	19.6	0.2	11.4	20	4	160 412 471	25		40875125
+Bon Gelati Bourbon vanilla glace Lidl	213	3	22	12.5	19.6	0.2	11.4	20	4	160 412 471	25		40875125	scoop:25
 Sondey Biscuits au Germe de Blé Soja et Orange	457	11	65	16	18	4.4	1.3	140	4	322 500			4056489843580
 Gerble - Organic Chocolate Cookie Flavored w/ Banana, 132g (4.7oz)	459	9	59	19	14	7.8	3	144	4	330 500	15		3175681272941
-Genius Gourmet Sparkling Protein	39	9	0.3	0	0	0	0	28	4	296 338 955	335	1	0850067740537
+Genius Gourmet Sparkling Protein	39	9	0.3	0	0	0	0	28	4	296 338 955	335	1	0850067740537	can:335
 Saclà Pesto alla genovese	397	3	12	37	8.6		4.8	1200	4	270			8001060042308
 Specially Selected Pesto Alla Genovese	263	3.6	2.9	26	2.1	3.3	4.9	86	4	270 300	48		4088600054513
 Gerblé Biscuits à l'orange Orange et au graines de Chia	452	8.6	65	16	18	6.6	1.5	88	4	330 500	11		3175681257511
 Connétable Sardines Généreuses Piment & huile de tournesol	195	23	0	15	0	0	3.3	400	4				3263670128116
-General Mills Corn Chex	385	7.7	84.6	2.6	10.3	5.1	0	718	3	500	39		0016000487963
+General Mills Corn Chex	385	7.7	84.6	2.6	10.3	5.1	0	718	3	500	39		0016000487963	cup:31.2
 Kretschmer Wheat Germ	400	26.7	53.3	10	6.7	13.3	0	0	1		15		0818158012192
-General Mills Lucky Charms	389	8.3	83.3	4.2	33.3	5.6	0	611	4	133 306 339 428	36		0016000169678
+General Mills Lucky Charms	389	8.3	83.3	4.2	33.3	5.6	0	611	4	133 306 339 428	36		0016000169678	cup:36
 Gerblé - Choco Hazelnut Filled Cake, 200g (7.1oz)	477	7.4	60	22	31	4.7	3.2	72	4	322 336 503	20		3175680013231
 Gelatelli No Sugar Added Vanilla Flavour	123	4	18	4.1	5		2.8	170	-		100		4335619195165
 Lucien Georgelin Pâte à tartiner noisette Bio	563	12	50	31	49		4.6	40	4	322			3330720237255
@@ -125,8 +125,8 @@ Connétable Sardines généreuses sauce tomate sans huile	170	18	1.6	10	1	0.6	3	
 Gerblé Petit dej’ pepites de chocolat & miel	466	8.4	62	19	19	6.5	3.5	72	4	330 500			3175681290433
 Gerblé Pain complet au sarrasin	224	7.5	33	3.6	4.2	15	0.5	440	4	1510 464 471	40		3175681272903
 General Mills Strawberry Cheerios Protein	405	21.6	64.9	6.8	32.4	5.4	0	568	4	306 340	37		0016000226357
-Pete and Gerry Pete & Gerry's Pasture Raised Large Eggs	140	12	0	10	0	0	10	140			50		0815652002414
-Germany High Protein Fruta/ Con Trozos/Com Pedaços	57	8.3	4.1	0.3	3.9	0.1	0.2	59			125		4056489857396
+Pete and Gerry Pete & Gerry's Pasture Raised Large Eggs	140	12	0	10	0	0	10	140			50		0815652002414	large egg:50
+Germany High Protein Fruta/ Con Trozos/Com Pedaços	57	8.3	4.1	0.3	3.9	0.1	0.2	59			125		4056489857396	envase:125
 Gerblé Fraise	73	0.5	13	0	3.2	14	0	0	4	1400 202 330 333 440 955 965			3175681854482
 Lucien Georgelin Pâte a tartiner noisettes au chocolat blanc	549	7.5	57	32	55		8.1	56	4	322			3330720237521
 Gerlinéa Biscuit Chocolat Céréales	440	17	57	14	14	8.1	2	152	4	322 336 503	100		3175681797420
@@ -147,7 +147,7 @@ Gerolsteiner Sparkling Natural Mineral Water	0	0	0	0	0	0	0	11	4	290	360	1	007550
 BioBio Bio-Linsenwaffeln gesalzen	378	25	59	2.2	2.4	11	0.4	208	3				4316268727297
 Gerber Puffs Blueberry	343	0	85.7	0	14.3			0	3	306	7		0015000045296
 Gerblé Galette Riz Chocolat Noir	463	8.3	67	17	22	4.5	10	32	4	322 476	16		3175681213920
-Gerber Corn	53	1.8	8.8	1.3	7.1	0.9	0	4			113		01531703
+Gerber Corn	53	1.8	8.8	1.3	7.1	0.9	0	4			113		01531703	jar:113
 Bobbie Organic Gentle Infant Formula Milk-based Powder With Iron	67	1.5	6.8	3.7				20	4	304 306 322	150	1	00007591
 Alpro Mandel Vanille Geschmack	57	3	6.7	1.8	3.8	1.3	0.1	0	4	322 410 418	100	1	5411188120742
 Jacquet Géant brioché	288	9.6	48	5.4	7.9	4.3	0.8	458	4		75		3029330801931
@@ -158,13 +158,13 @@ Gerblé Sablé nature aux graines de chia	458	8	62	18	16	8.1	1.7	176	4	322 330 5
 Alesto Mandeln geröstet & gesalzen	643	24.9	5.8	56	3.8	8	4.8	320	3		100		20558123
 Gerlinéa Biscuit saveur vanille citron	449	21	58	14	18	3.4	1.2	128	4	150a 500	6		3175681845961
 Gerblé Sélégerme	355	37	27	7	6.9	18	1.3	28	1		10		3175681197350
-Nutrition Geeks Collagen Glow Up	357	90	0	0	0		0	2			14		5065017882037
+Nutrition Geeks Collagen Glow Up	357	90	0	0	0		0	2			14		5065017882037	tbsp:7
 Gerblé Galette Maïs Chocolat au Lait	445	7.1	74.2	14.2	21.3	1.9	8.4	20	4	322	16		3175681213807
 Albi Getränke - Apfel klar	46	0.1	10.6	0.5	10.2	0.5	0.1	0	1			1	4003240906008
-General Mills Raisin Nut Bran	369	7.7	81.5	5.4	29.2	10.8	1.5	431	4	322 422	65		0016000157811
+General Mills Raisin Nut Bran	369	7.7	81.5	5.4	29.2	10.8	1.5	431	4	322 422	65		0016000157811	cup:65
 Lucien Georgelin Fraise bio	178	0.5	45	0.5	44	1.9	0.1	20	4	440			3330720258090
 Exquisa Quark-Genuss Himbeere	81	7	12.2	0.2	11.8		0.1	3934	4		100		4019300173624
-General Mills Cinnamon Cheerios Protein	405	21.6	64.9	6.8	32.4	5.4	0	568	4	306 340	37		0016000226364
+General Mills Cinnamon Cheerios Protein	405	21.6	64.9	6.8	32.4	5.4	0	568	4	306 340	37		0016000226364	cup:37
 Rummo SpA Pesto a La Genovese	422	5.1	9.9	40	3	0.8	6.2	1400	4	270 300	10		8008343279963
 Le Naturelle Gelato Squisito e Leggero gusto cioccolato	144	12	14	3.5	12	4.4	2.8	168	4	1200 412 471			8002790029386
 Lucien Georgelin Croc' Choc à la Pâte à tartiner	442	8.6	67	14.4	31.8	5.1	1.3	130	4	160a 322	30		3572420000405
@@ -182,23 +182,23 @@ Gerble - Gluten and Lactose Free Madeleines, 200g (7.1oz)	411	4.6	49	22	21	4.4	2
 Andros Pêche morceaux généreux	78	0.9	17	0.3	17	1.9	0	8	4	300 333 440			3608580796312
 Nature Valley Crunch • General Mills Peanut Butter Granola bars	457	8.7	65.2	19.6	26.1	6.5	2.2	391	4	322 500	46		0065633074712
 General Mills Apple Cinnamon Flavour Chex	409	4.5	84.1	8	25	2.3	0.9	614	4	433	44		0065633184916
-General Mills Minis	415	7.3	75.6	9.8	29.3	4.9	1.2	585			41		0065633205291
-General Mills Rice Chex au riz	387	6.5	87.1	1.6	6.5	3.2	0.6	839	3		31		0065633197978
+General Mills Minis	415	7.3	75.6	9.8	29.3	4.9	1.2	585			41		0065633205291	cup:41
+General Mills Rice Chex au riz	387	6.5	87.1	1.6	6.5	3.2	0.6	839	3		31		0065633197978	cup:31
 Classic Fromage De Chèvre Geitenkaas	172	9.5	3	14	3	0	10	400	4				3270190023104
 Ldc Gésiers de volaille confits	156	23	0	7.1	0	0	2.2	560	4	250 316			3266980035303
-General Mills Loaded Cocoa Puffs	429	4.8	73.8	14.3	28.6	4.8	3.6	310	-		42		0016000206823
+General Mills Loaded Cocoa Puffs	429	4.8	73.8	14.3	28.6	4.8	3.6	310	-		42		0016000206823	cup:42
 General Mills Oatmeal Crisp Honey Crunch	383	10	81.7	5	25	8.3	0.8	217	-		58		0065633184947
 Gerblé - Sugar Free Orange Chocolate Chip Shortbread, 132g (4.7oz)	435	6.4	72	16	0.5	3.2	2.1	88	4	322 450 500 965	11		3175681228382
-Green Giant / Géant Vert Asian Blend / Mélange Asiatique	85	5.2	14	1.8	1.8	4.2	0.1	210	-		400		0190569430926
+Green Giant / Géant Vert Asian Blend / Mélange Asiatique	85	5.2	14	1.8	1.8	4.2	0.1	210	-		400		0190569430926	package:400
 Gerber Puffs soufflés	400	10	90	0	20		0	0	-				0015000045920
 Barre figue Gerblé	349	4.2	68	5.7	49	7.5	0.6	92	4	422	25		3175681851825
-Gerblé - No Sugar Added Apple Blackcurrant Cake Filling, 180g (6.4oz)	371	5.1	66	13	3.7	5.4	1	128	4	322 330 422 500 965	18		3175681270749
+Gerblé - No Sugar Added Apple Blackcurrant Cake Filling, 180g (6.4oz)	371	5.1	66	13	3.7	5.4	1	128	4	322 330 422 500 965	18		3175681270749	biscuit:18
 General Mills International Sárl Refried Beans	86	5.3	12.2	0.5	0.5	5.5	0.5	484	3		54		8727200500209
 Gelatelli Mixed berries with a fruity sauce	126	1.7	23.2	2.5	21.3	1.8	2.2	24	4	330 412 471	110	1	4056489267331
 Gerblé chocolat NOIR	462	7.1	40	32	1.2	18	22	0	4	322 501 965	13		3175681016590
-General Mills Iberica S.a.u Avena Cracker	473	8.7	61.5	19.8	26.8	7	3.4	256	4	322 500	42		8410076601513
+General Mills Iberica S.a.u Avena Cracker	473	8.7	61.5	19.8	26.8	7	3.4	256	4	322 500	42		8410076601513	package:42
 Dulano Gebraden Ham / Jambon Rôti	115	20	2	3	1	0.5	1	680	4	250 301 450			20398972
-General Mills Chex Cinnamon gluten free	400	5	82.5	8.8	20	5	0	575	4		40		0016000103719
+General Mills Chex Cinnamon gluten free	400	5	82.5	8.8	20	5	0	575	4		40		0016000103719	cup:40
 dmBio Amaranth gepufft	375	13	66	4.9	1.2	7.6	1.2	4	1		25		4058172464522
 Gerblé biscuit fondant CHOCO LAIT	433	7.4	62	20	4.6	6.8	8.8	132	4	322 502 965	10		3175681210714
 Gelatelli Cookie dough	271	3.4	29.8	15.2	25.3	0.5	9.8	79	4	322 412 500	411		4335619011731
@@ -207,13 +207,13 @@ Las Cuarenta Spanische Oliven, entsteint, geschwärzt	127	0.5	0	13.2	0		2.2	800	
 Amul gee	900	0	0	100	0	0	65	0	2		14		8901262030243
 Enfamil Gentlease Infant Formula	68	1.6	7.3	3.6				14	4		148	1	0300875100691
 Gerblé Génoise chocolat orange sans sucres	295	4.6	66	7.6	0	4.7	4.2	96	4	322 330 331 420 422 440 503 965			3175681187962
-General Mills Strawberry Vanilla Chex	425	5	82.5	8.8	20	2.5	0	625	4	306 392	40		0016000225824
+General Mills Strawberry Vanilla Chex	425	5	82.5	8.8	20	2.5	0	625	4	306 392	40		0016000225824	cup:40
 Nutrition Geeks Magnesium Glycinate 3-in-1	0	0	0	0					4	464 572	2		9508366632640
-Gelatelli Pistachio Ice Cream Bar	320	4	31	19.7	24.9	1.6		77			77		4335619173545
+Gelatelli Pistachio Ice Cream Bar	320	4	31	19.7	24.9	1.6		77			77		4335619173545	ice cream:77
 Pete & Gerry's Organic Free Range Eggs	140	12	0	10	0	0	3	140	-		50		0815652002193
 Tasty Bite Thai Curry mit Gemüse und Erdnüssen	103	3.7	8	5.7	5.9	2.3	1.6	276	4	412	285		5010034009097
 Gentilini Fette Biscottate ai 5 Cereali con Semi di Lino	402	13	67	8	7	3.8	1	315	-		100		8007465002039
-Mimosa Gelatina Láctea Colagénio Morango Magro	29	5	1.8	0.1				92	-		120		5603722524998
+Mimosa Gelatina Láctea Colagénio Morango Magro	29	5	1.8	0.1				92	-		120		5603722524998	unidade:120
 Exceptional by ASDA Pesto Alla Genovese	434	5.5	3	44	1	24	13	472	-				5063089870198
 Cirio Pelati Geschälte Tomaten	27	1.1	4.2	0.2	3.8	1.1	0.1	8	1	330	100		8000320010026
 Belazu Traditional Genovese Pesto	377	4.7	1.4	38.8	0.3	0.8	6.2	1534	3	330	100		5030343834098
@@ -230,16 +230,16 @@ Gerblé Biscuit moelleux pomme saveur framboise	394	7.5	60	13	27	5.6	3	84	4	330 
 Lucien Georgelin Croc'tout Choc	417	9	66	11	31	6.4	3.6	180	4	322	30		3572420000436
 Bio Village Biscottes germe de blé x 34	395	11	73	5.4	5.4	5.3	0.6	440	4	300	33		3564707084055
 Auchan Duo De Génoises	369	5.1	57	13	35	1.5	7.5	156	4	450 471 500 503	28		3596710756476
-General Mills Basic breakfast cereal	364	7.3	80	3.6	21.8	9.1	0.9	491	4	306 322 422 500	55		0016000157644
+General Mills Basic breakfast cereal	364	7.3	80	3.6	21.8	9.1	0.9	491	4	306 322 422 500	55		0016000157644	cup:55
 General Mills Honey Nut Cheerios Protein	378	21.6	64.9	6.8	32.4	5.4	0	568	1		37		0016000236615
-Genius Sparkling protein	37	8.5	0.3	0	0	0	0	27	4	202 211 296 330 338 955	355	1	0850067740858
-Genova Yellowfin Tuna in Olive Oil	186	25.7	0	9.7	0	0	1.8	442	3		113		0048000132659
-Gerber Graduates arrowroot cookies imp	400	0	60	10	20			100	4	322 341 450 500	5		0015000005962
-Polar Georgia Peach	0	0	0	0			0	0	4		355		0071537003383
-General Mills Cinnamon chex	400	5	82.5	8.8	20	5		575	4		40		0016000170995
+Genius Sparkling protein	37	8.5	0.3	0	0	0	0	27	4	202 211 296 330 338 955	355	1	0850067740858	can:355
+Genova Yellowfin Tuna in Olive Oil	186	25.7	0	9.7	0	0	1.8	442	3		113		0048000132659	can:113
+Gerber Graduates arrowroot cookies imp	400	0	60	10	20			100	4	322 341 450 500	5		0015000005962	biscuit:5
+Polar Georgia Peach	0	0	0	0			0	0	4		355		0071537003383	can:354.9
+General Mills Cinnamon chex	400	5	82.5	8.8	20	5		575	4		40		0016000170995	cup:40
 Healthy Choice General Tso’s Spicy Chicken	99	5.5	16.1	1.2	3.8	1	0.3	199	4	270 322 407 415	292		0072655001060
 Connétable - Sardines Genereuses à La Catalane	175	17	1.5	11	1.5	1.9	2.7	400	-				3263670128710
-Priano Alla Genovese Pesto	450	5	5	43.3	1.7	1.7	7.5	1250	3	270	60		4061462887598
+Priano Alla Genovese Pesto	450	5	5	43.3	1.7	1.7	7.5	1250	3	270	60		4061462887598	cup:240
 Edeka Bio Reiswaffeln, gesalzen	379	8	79.5	2.5	0.5	3.4	0.6	98	-		8		4311501141090
 General Mills Bluey Lightly Sweetened Corn Cereal	375	7.5	85	2.5	10	7.5		450	3	500	160		0016000228214
 General Mills Fruit Roll-Ups Variety Pack 72 Count	357	0	78.6	7.1	50	0	3.6	357	4	129 133 296 330 331 440	14		0016000495821
@@ -264,41 +264,41 @@ Gelatelli Protein Ice Bar Vanilla	251	10.4	24.8	12.4	19.6	3.2	8.9	90	4	1200 322 
 Schweppes Lemonade (lemoni me geusi pergamonto-iviskos)	2	0	0.1	0	0.1			4	4	160a 202 290 296 300 330 331 414 445 950 952 955 959 960a	330	1	5449000272256
 Barres banane Gerblé Sport	385	5.3	74	7	59	4.8	0.7	8	4	422	25		3175681158382
 Barilla Pesto alla Genovese	492	4.7	11	47	5	3	5.3	1259	4	270	90		8076809580762
-Schweppes Portokali me geusi anthos portokaliou	3	0	0.4	0	0.4			52	4	202 296 330 412 950 959	330	1	5449000272218
+Schweppes Portokali me geusi anthos portokaliou	3	0	0.4	0	0.4			52	4	202 296 330 412 950 959	330	1	5449000272218	koutaki:330
 Lucien Georgelin Croc' Tout Choc à la pâte à tartiner	456	7.5	67	16	32	7	5	200	4	322 471	30		3572420000399
 Bechtle Traditional German Egg Pasta Spaetzle - Farmer Style	365	15.3	69.4	3.5	3.5	3.5	1.2	24	1		85		0658842612044
 Papadopoulou Gemista Chocolate	483	6.3	68	20	29	2.7	11	328	4	450	200		5201004040633
-Wong Wing Poulet général tao	125	8.5	18	2.2	10.5	0.5	0.5	175	4	150a 211 415	200		0069459021271
+Wong Wing Poulet général tao	125	8.5	18	2.2	10.5	0.5	0.5	175	4	150a 211 415	200		0069459021271	pouch:200
 Gerber Puffs Soufflés Strawberry Apple Flavour	400	10	90	0	20	0	0	0			10		0015000045913
 U Biscottes germe de blé bio x36 tranches - boîte 300g	396	11	74	5.2	5	4.6	0.6	520	4	300	25		3256220280051
-General Mills Count Chocula	389	5.6	86.1	4.2	33.3	5.6	0.6	472	4	102 150 170 339 428	36		0065633451742
-General Mills Golden Grahams Crunch	390	4.9	85	3.7	32	5	0.5	747	4	339 500	100		0065633132955
+General Mills Count Chocula	389	5.6	86.1	4.2	33.3	5.6	0.6	472	4	102 150 170 339 428	36		0065633451742	cup:36
+General Mills Golden Grahams Crunch	390	4.9	85	3.7	32	5	0.5	747	4	339 500	100		0065633132955	tsp:100
 General Mills Starburst All Pink Fruit by the Foot	381	0	81	4.8	42.9	0	2.4	238	4	296 330 331 407 410 415	21		0065633163645
-Green Giant / Géant Vert Mixed Vegetables / Mélange de légumes	59	2.4	14.1	0	3.5	3.5	0	47	1		85		0190569423249
+Green Giant / Géant Vert Mixed Vegetables / Mélange de légumes	59	2.4	14.1	0	3.5	3.5	0	47	1		85		0190569423249	cup:128.8
 Hershey's Genuine Chocolate Flavour Syrup	237	2.6	60.5	1.1	50	2.6	0.5	39	4	202 415 435 471	38		0056600903135
-Roar Georgia Peach Naturally Flavoured Vitamin Enhanced Beverage	4	0	1.9	0	0.4	0	0	21	4	296 330 960 968	532	1	0628250053265
+Roar Georgia Peach Naturally Flavoured Vitamin Enhanced Beverage	4	0	1.9	0	0.4	0	0	21	4	296 330 960 968	532	1	0628250053265	bottle:532
 Bonne Maman Gelée Groseilles	241	0.6	59	0.1	59	1	0	0	4	440	370		3045320001679
 Carrefour BIO Carrefour Organic Wheat Germ Crispbread	396	11	74	5.2	5	4.6	0.6	520	4	300	33		3270190128533
 Genuine health Fermented organic vegan proteins	110	20	3.8	2.5	0	1	0	0	3		26		0624777013706
-Snack pack Juicy Gels Lemon Lime	4	0	1	0		1		35	4	102 133 330 355 407 410 415 955	99		0058807123453
+Snack pack Juicy Gels Lemon Lime	4	0	1	0		1		35	4	102 133 330 355 407 410 415 955	99		0058807123453	cup:99
 True Sea Moss Sea Moss Gel Superfood	17	0	6.7	0				233	1		30		5065006235813
 Lidl Gelatelli bourban vanilla ice cream coated with betry sorbet	126	1.7	23.2	2.5	21.3	1.8	2.2						4056489410843
 Baby Mum-Mum Blueberry & Goji Berry Gentle teething wafers	357	7.1	95.2	0	14.3	2.3	0	119	4				0686352600206
 Gerber Oat Banana & Mango	429	10.7	67.9	12.5	21.4	7.1	0	232	3	340	28		0065000133615
 Bear Snacks Gently Dried Fruit Rolls	300	2	65	0	40		0	0	1				0817946020210
-General Mills Cheerios Chewy Bars	389	22.2	61.1	9.7	30.6	13.9	5.6	389	-		36		0065633237636
+General Mills Cheerios Chewy Bars	389	22.2	61.1	9.7	30.6	13.9	5.6	389	-		36		0065633237636	bar:36
 Delverde Gemelli	353	14.1	70.6	1.2	3.5		0.4	0	-				0077908000630
 Gerber Triple Goodness Cereal For gut wellness Blueberry Yogurt	393	10.7	71.4	12.5	21.4	7.1		250	-		28		0055000214995
 Sacla Pesto alla Genovese - Basilic Pesto	460	4.9	9.8	44.3	3.3		6.6	512	-				0015229410981
 Epik Eats Tofu General Tao	165	12.9	12.9	5.9	9.4	1.2	0	376	-		85		0990312472193
 General Mills Barres Muffins moelleuses	400	5.7	65.7	17.1	22.9	14.3	4.3	457	-				0065633193017
-General Mills Cheerios Fraise Protéines	385	20.5	64.1	6.4	30.8	5.1	1	564	-		39		0065633237346
+General Mills Cheerios Fraise Protéines	385	20.5	64.1	6.4	30.8	5.1	1	564	-		39		0065633237346	cup:39
 General Mills Chex - Peanut Butter	429	7.1	75	10.7	21.4		1.8	643	-				0065633127241
 Gerblé Matin Crousti Avoine Miel	453	8	61	18	16	7.7	1.4	72	4	322 330			3175681308213
 Gélatine	278	55.6	0	0	0		0	0	-				0058354860245
 Maple Leaf Mild genoa salami	367	26.7	3.3	26.7	0	0	8.3	2033	-				0063100134969
 Primo Coquilles géantes	353	11.8	72.9	1.8	3.5	3.5	0.4	0	-				0055900002296
-General Mills Oatmeal Crisp Chocolate Almond	397	10.3	79.3	6.9	22.4	8.6	0.9	224	-		58		0065633236387
+General Mills Oatmeal Crisp Chocolate Almond	397	10.3	79.3	6.9	22.4	8.6	0.9	224	-		58		0065633236387	cup:58
 Gerlinea Crousti Chocolat	445	6	60	24	1.4	7.1	15	152	4	322 414 950 965	17		3175681224797
 Lucien Georgelin Abricot bio	182	0.5	44	0.5	43		0.1	32	4	440	100		3330720258106
 Lucien Georgelin Myrtille	213	0.5	51	0.5	49		0.1	20	4	440			3330720251114
@@ -316,7 +316,7 @@ Lucien Georgelin Croc choc	446	7.9	66	15	35	4.8	5.7	176	4	322	30		3572420000481
 Iglo 15 Gemüsestäbchen	185	3.7	23	8.1	2.6	2.6	0.6	320	2		142		4250241204231
 DmBio Kaffee Klassik gemahlen	1	0.2	0.3	0	0		0	0					4058172487255
 Mercadona Gelatina 0 azúcar	1	0	0.2	0	0		0	56					8402001009143
-Petit Navire Super Salade Boulgour, Tuna, Gentiles And Basil	194	10	12	11	1.2	3.7	1.3	400	4	412	100		3019089045151
+Petit Navire Super Salade Boulgour, Tuna, Gentiles And Basil	194	10	12	11	1.2	3.7	1.3	400	4	412	100		3019089045151	g pour:1
 Develey VW Ketchup Gewürz	152	1.2	35	0.2	29.5	0	0.1	760	4		100	1	4006824998819
 Bonne Maman Gelle	242	0.8	59	0.1	59	1	0	0	4	440	100		3045320001716
 Alpro Sojadrink, Schokoladen-Geschmack 250ml	61	3.1	7.9	1.8	7.6	0.9	0.4	56	4	340 407 412 415	250	1	5411188121947
@@ -331,25 +331,25 @@ Gerber Organic Oatmeal Cereal	59	2	10	1	1	1	0	5	1		15		0015000070212
 K-Classic Gemüsemais	78	2.8	11	1.7	5.8	3.7	0.4	216	-				4337185461378
 Nanik Georgian Lemonade	47	0	11.8	0					4		1000	1	4860001120239
 ültje Erdnüsse pikant gewürzt	590	25	16	46	5.5	7.3	6	640	4	414 420	30		4004980411906
-General Mills Betty crocker pancake and baking mix	366	4.9	73.2	4.9	4.9	2.4	1.2	927	4	341 472e 500 541	41		0016000430594
+General Mills Betty crocker pancake and baking mix	366	4.9	73.2	4.9	4.9	2.4	1.2	927	4	341 472e 500 541	41		0016000430594	cup mix:123.1
 Edeka Gemüse Gyoza	126	3.3	24	1.2	3.5		0.3	680	4				4311501080412
 Gem Pack Strawberries	32	0.7	7.7	0.3	4.9	2	0	10	1		140		0854877007019
 Gelatelli Protein ice Bar	254	10.3	21.7	13.8	16.1	4	10.3	79	4	1200 322 407 412 471 476 960a 967	50		4335619136748
 Gelatelli Proteïne ijs bar Lidl	297	9.8	26.3	16.8	19.2	3.6	11.9	92	4	1200 322 407 410 412 471 476 500 503 960a 967	50		4056489411703
 Lucien Georgelin Orange Citron Pamplemousse	198	0.5	48	0.5	48	0	0.1	20	4	300 440			3330720258083
-General Mills Bluey Cereal	375	7.5	85	2.5	10	7.5	0	450	4	306 500	40		0016000227835
+General Mills Bluey Cereal	375	7.5	85	2.5	10	7.5	0	450	4	306 500	40		0016000227835	cup:26.7
 General Mills Chocolate chex	419	4.7	81.4	8.1	23.3	4.7		581	4		43		0016000170988
 General Mills Cocoa puffs cuckoo chocolatey milk frosted corn puffs	389	5.6	86.1	5.6	33.3		0	361	4	500			0016000151543
 General Mills Very Berry Cheerios	389	8.3	80.6	5.6	30.6		0	472	4	340			0016000169319
 Genuine Muscle Milk Zero Sugar	48	7.6	2.7	1.4	0	1.5	0.3	73	4	322 340 407 452 466 950 955	330	1	0052000051933
-Gerber Lil’ Crunchies	500	0	57.1	28.6				500	4	170 306	7		0015000048303
-Lotus Gevulde wafel vanille bel	447	3.4	58	22	31	2.7	12	220	4	1103 202 322 330 471 481	31		3215061072737
+Gerber Lil’ Crunchies	500	0	57.1	28.6				500	4	170 306	7		0015000048303	piece:0.4
+Lotus Gevulde wafel vanille bel	447	3.4	58	22	31	2.7	12	220	4	1103 202 322 330 471 481	31		3215061072737	wafel:31
 Lucien Georgelin Pâte à tartiner pistache chocolat blanc	550	9.8	54	32.5	54	1.7	4.6	60	4	322	100		3330720238733
 General Mills Cocoa Puffs	389	5.6	86.1	5.6	33.3	5.6		333	4	150c 500	36		0016000151284
 Lidl Sondey Gewürz-Spekulatius	447	5.8	70.2	18.7	27.2	2.5	9.4						4335619425163
-Muscle Milk Genuine Protein Powder	386	45.7	31.4	12.9	2.9	8.6	4.3	200	4	306 471 950 955	70		0660726503171
-Pete & Gerry's Organic Eggs	142	12.5	0	8.9	0	0	3.6	143			56		0815652002346
-Talenti Pacific Coast Pistachio Gelato	223	6	31	14	29	0	7	65	4	410 412 417	121		0186852000372
+Muscle Milk Genuine Protein Powder	386	45.7	31.4	12.9	2.9	8.6	4.3	200	4	306 471 950 955	70		0660726503171	scoop:35
+Pete & Gerry's Organic Eggs	142	12.5	0	8.9	0	0	3.6	143			56		0815652002346	egg:56
+Talenti Pacific Coast Pistachio Gelato	223	6	31	14	29	0	7	65	4	410 412 417	121		0186852000372	cup:181.4
 Gerblé Pain de mie sans gluten	231	4.8	41	4.6	1.6		0.4	392	4	1510 412 464 471			06163861
 Gerblé Cake fourré saveur chocolat noisette	412	4.4	50	21	23	5.1	2.7	228	4	1510 322 330 341 401 412 422 440 509			3175681072206
 Gelatelli Ice Cream With Vanilla Flavor & Strawberry Syrup (With Sweeteners)	135	3.7	15.5	3.9	6.4	0.5	3.1		-				4335619098466
@@ -394,7 +394,7 @@ Gerblé Pain de mie avec de la farine complète sarrasin et aux graines	276	3.5	
 Gerblé Barres noisette pépites de chocolat	410	9	56	18	1.7	10	2.7		4	322 420 965	30		3175681309364
 Sablés nature Gerblé Sans Gluten et Sans Lactose	468	1.1	79	16	20	1.6	1.4	116	4	322 503			3700211234078
 Gerlinéa Biscuit Speculoos	462	16	61	15	17	5.6	1.3	108	4	322			3175681303782
-Papadopoulos Toast Gefsi 2 Wheat	266	8.6	50	3.1	5.7	2.8	0.5	437			23		5201004059239
+Papadopoulos Toast Gefsi 2 Wheat	266	8.6	50	3.1	5.7	2.8	0.5	437			23		5201004059239	feta:23.2
 Gerblé Sablés Framboise Rooibos	414	6.1	72	14	0	5.6	1.2	128	4	322 330 503 965	12		3175681155589
 Gerlinéa Fit&Protein - Barres Protéinées saveur Amande Chocolat -	407	29	21	21	5	21	5.3	232	4	322 420 422 955 965			3175681298545
 Bonne Maman Gelée de Coing	240	0.2	59	0.1	59	1	0	0	4	440			3045320001693
@@ -420,21 +420,21 @@ Connétable Sardines généreuses à l\'huile de tournesol	227	23	0	15	0	0	3.3	4
 Gelatelli High Protein Cookies & Cream	142	10.5	18.6	3.5	11.4	4.6	2.2	90	4	412 500 502 968	290		4335619173255
 Gerblé Noix de pécan sirop d'érable	430	8.4	61	14	12	13	1.3	244	4	296 322 330 500 503	11		3175681103870
 Barilla sauce pesto genovese monoportion 90g	517	4.7	6	52	4.2	2.9	7.4	1400	4	270			8076809580427
-Jell-O Strawberry Gelatin Dessert	364	9.1	86.4	0	86.4			409	4	129 297 331 355 428	22		0043000200513
+Jell-O Strawberry Gelatin Dessert	364	9.1	86.4	0	86.4			409	4	129 297 331 355 428	22		0043000200513	package:176
 Just Spices Rührei Gewürz	193	8.9	26	3.6	24	12	0.7	15560	3				4260401174946
 Knorr Gemüse Bouillon	4	0.5	0.6	0.5	0.5	0.5	0.1		4		150		8711200365524
 ja! Deutsche Markenbutter mild gesäuert	743	0.7	0.6	82	0.6	0	54	12	2				4388840216802
-General Mills Fruit Roll-Ups	357	0	85.7	7.1	50	0	3.6	357	4	129 133 296 330 331 440	14		0016000189102
-General Mills Gushers Variety Pack Family Pack	348	0	78.3	4.3	43.5		2.2	174	4	133 296 330 331 406 407 415 422	23		0016000147096
+General Mills Fruit Roll-Ups	357	0	85.7	7.1	50	0	3.6	357	4	129 133 296 330 331 440	14		0016000189102	roll:14
+General Mills Gushers Variety Pack Family Pack	348	0	78.3	4.3	43.5		2.2	174	4	133 296 330 331 406 407 415 422	23		0016000147096	pouch:23
 General Mills Blueberry Cheerios	389	8.3	80.6	5.6	27.8	5.9	0	472	4	339			0016000163485
 General Mills Chocolate Cheerios imp	389	8.3	80.6	5.6	27.8	8.3	0	500	4	150c 340	36		0016000163478
 Hu Gems - Baking Chocolate	600	6.7	46.7	40	4	6.7	26.7	5	3		15		0850009647832
 Innovasian General Tso's Chicken	218	7.6	37.1	4.1	20	0.6	0.9	518	4	1400 150c 211 270 339 341 415 450 500 627 631	170		0695119120000
 Ja! Super-sweet Gemüsemais	77	2.9	11	1.8	5.2	1.6	0.4	180	3		140		4388860400755
 Kania Bio pesto Alla Genovese	368	5.6	4.3	36.1	2.6	1.8	6.8	1000	3	270			20828868
-Tillamook German Chocolate Cake	250	5.4	29.3	14.1	25	4.3	7.6	71	4	322 412 417	92		0072830081405
+Tillamook German Chocolate Cake	250	5.4	29.3	14.1	25	4.3	7.6	71	4	322 412 417	92		0072830081405	cup:137.9
 Dr. Oetker Germ 3er-Packung	338	42.3	14.2	6.5	0	26.6	1	50	4	491			9008200011438
-Bean Fruits Gently Baked Mango	317	3	79	0.6	57	8	0.3	28			35		5060139436564
+Bean Fruits Gently Baked Mango	317	3	79	0.6	57	8	0.3	28			35		5060139436564	pack:35
 Okko Maca Gelatinizada en polvo	400	20	60	0.5	40	20	0.5	0					7503027946564
 Betty Crocker German Chocolate cake mix	357	4.8	88.1	3.6	40.5	2.4	2.4	857	4	341 415 466 481 500 541	42		0016000207738
 Deutsche Küche German Bean Soup	74	3.7	12.7	0.8	1.2	3.7		430	4	412	244		4099100124187
@@ -449,13 +449,13 @@ Aldi Deli slized Genoa salami	317	19.4	1.8	24.7	1.8	0	8.8	1305	4	250 392	57		409
 Divided Sunset Beef Gelatin Powder	333	88.9	0	0	0	0	0	222	4	428			0850005606925
 D’Gari unflavored Gelatin	278	55.6	0	0	0	55.6	0	0	4	428			0735257013014
 Genova Albacore Tuna In Pure Olive Oil	195	25.7	0	9.7			0.8	0	3		113		0048000002150
-Genova Yellowfin Tuna In Extra Virgin Olive Oil With Sea Salt	195	24.8	0	10.6	0	0	2.2	442	3		113		0048000132758
-Max Balance Proteinriegel mit Milchschokoladen Keks Geschmack	413	31	35	21	3.4		10	204	4	322 422 500 503 955 965	45		4311596031528
+Genova Yellowfin Tuna In Extra Virgin Olive Oil With Sea Salt	195	24.8	0	10.6	0	0	2.2	442	3		113		0048000132758	can drained:113
+Max Balance Proteinriegel mit Milchschokoladen Keks Geschmack	413	31	35	21	3.4		10	204	4	322 422 500 503 955 965	45		4311596031528	riegel:45
 Rossmann Kartoffel Kracher Gewürzsalz	142	7.5	14	3	8.2	15	0.6	16400	3		80		4305615982519
-Snack pack Juicy Gels Strawberry	91	0	22.8	0	21.7			43	4	129 330 355 407 410	92		0027000419229
-Talenti Caribbean coconut gelato, caribbean coconut	242	3.9	28.1	12.5	26.6	1.6	9.4	62	4	410	128		0186852000327
-Talenti Sea Salt Caramel Gelato	250	4.7	32	10.9	25	0.8	7	156	4	322 410	128		0186852000242
-365 German mustard	0	0	0	0	0.1	0	0	1000	3		5		0099482407100
+Snack pack Juicy Gels Strawberry	91	0	22.8	0	21.7			43	4	129 330 355 407 410	92		0027000419229	gel snack:92
+Talenti Caribbean coconut gelato, caribbean coconut	242	3.9	28.1	12.5	26.6	1.6	9.4	62	4	410	128		0186852000327	cup:191.9
+Talenti Sea Salt Caramel Gelato	250	4.7	32	10.9	25	0.8	7	156	4	322 410	128		0186852000242	cup:191
+365 German mustard	0	0	0	0	0.1	0	0	1000	3		5		0099482407100	tsp:5
 Gelatelli Protein Ice Bar Erdnuss-Geschmackt	294	10.7	26.1	16.1	20.3	2.5	10.2	130	4	1200 322 407 410 412 440 471 476 960a 967	50		4335619136755
 Jell-O Gelatin Dessert, Orange	364	9.1	86.4	0	86.4		0	368	4	110 129 297 320 331 355 428	22		0043000200049
 Genova Solid Light Tuna In Olive Oil	179	25	0	8.9	0	0	1.8	446	3		57		0048000732651
@@ -464,15 +464,15 @@ Eurobake German Rye Bread	211	7	45.6	1.8	1.8	5.3	0	509	4	282 491	57		06898930020
 Gerber Oatmeal Cereal	400	13.3	66.7	6.7	6.7		0		1	340			0015000070519
 Gerblé Brownies sans sucres	373	6.4	51	22	0	2.4	4.1	144	4	1510 322 330 412 420 422 500 965	25		3175681302969
 Gerlinéa Beurre de cacahuete	633	23	15	52	5.5	6.3	6.6	0	1		15		3175681309074
-Hip Pop, Get Real	17	0.1	2.9	0.5	2.2	2.4	0.1	1	4		330		5060512671926
+Hip Pop, Get Real	17	0.1	2.9	0.5	2.2	2.4	0.1	1	4		330		5060512671926	can:330
 Further Food Gelatin Powder	450	90	10	0	0	0	0	300	4	428			0860706002636
 Gelbe Fass Kvas	25	0	4	0	2	0	0	0	-			1	4607056587507
-Genius Blueberry Muffins Gluten Free	394	5	63.8	23.8	26.2	1.6	3.1	170	4	202 282 330 415 422 450 471 475 481 501	80		5060195902461
+Genius Blueberry Muffins Gluten Free	394	5	63.8	23.8	26.2	1.6	3.1	170	4	202 282 330 415 422 450 471 475 481 501	80		5060195902461	muffin:80
 Genius Gluten Free Plain Bagels X4	270	2.9	50	4.4	1.2	7.4	0.4	440	4	422 464	71		5060195906360
-Gerber Prune (Supported Sitter)	107	0.9	23.2	0	14.3	1.8		9	1		56		0015000003012
+Gerber Prune (Supported Sitter)	107	0.9	23.2	0	14.3	1.8		9	1		56		0015000003012	tub:56
 Gerber TEETHERS Mango Banana Carrot	375	0	87.5	0	12.5		0	62	4	306 322			0015000049669
 Gevalia Decaf House Blend Ground Coffee	397	14.4	40.2	15.4		19.8		74	1				0043000042977
-Talenti Coffee cookie crumble gelato layers	261	4.5	36.9	11.7	29.7	0.9	7.2	63	4	322 410 412 440 500	111		0186852001287
+Talenti Coffee cookie crumble gelato layers	261	4.5	36.9	11.7	29.7	0.9	7.2	63	4	322 410 412 440 500	111		0186852001287	cup:166.5
 Trader Joe's General Tsao Stir Fry Sauce	208	0	48.6	1.4	48.6	0	0	1083	4	330 415	72		00574730
 Vital Proteins Beef Gelatin	350	85	0	0	0		0	150	4	428			0850232005102
 Coop Mandeln geschält gemahlen	624	22	5.4	54	3.5	14	4.1	0	-				7627535315299
@@ -480,23 +480,23 @@ Genuss Plus Fruchtschnitte Exotic	348	5.8	64	6.6	46		0.7	63	-		100		406813407223
 Gerber Toddler treats	412	5.4	53.7	18.6	13.5	4.2	2.1	356	4	500			0015000706432
 dmBio Gebrannte Mandeln	520	13	46	30	43	7.1	2.3	4					4070765046243
 Müllermilch 26 Pecan Pie Geschmack	67	3.3	10.3	1.4	9.7		1	56	-		421		42507598
-Gerber Banana Cookies	409	0	72.7	13.6	18.2	0	0	182	4	500	11		0015000005092
-Peeled Organic mango gently dried fruit, mango	325	5	72.5	0	52.5	5	0	0	1		40		0185889000652
-Gelée D'herbe CHIN CHIN Verte	80	0	20	0	17	0	0	7	4	102 133 407 425	120		4710487018011
+Gerber Banana Cookies	409	0	72.7	13.6	18.2	0	0	182	4	500	11		0015000005092	cookie:5.5
+Peeled Organic mango gently dried fruit, mango	325	5	72.5	0	52.5	5	0	0	1		40		0185889000652	cup:80
+Gelée D'herbe CHIN CHIN Verte	80	0	20	0	17	0	0	7	4	102 133 407 425	120		4710487018011	piece:600
 Gerber 2 Nd Foods Turkey And Gravy	80	7	2.8	4	0		1.4	14000					0015000012175
-Genius Soft white rolls	272	2.3	46	7.1	3.2	5.9	0.5	320	4	415 422 464	70		5060195900054
+Genius Soft white rolls	272	2.3	46	7.1	3.2	5.9	0.5	320	4	415 422 464	70		5060195900054	roll:70
 Gerber Purees strawberry banana yogurt toddler baby food pouches	91	1	21.2	0	17.2		0		4	270 428 440			0015000044992
 Häagen-Dazs Gelato 150 Caramel Swirl	187	5	22.9	7.2	19.1	5.2	4.9	132	-				3415587166921
 Sundae Shoppe Caramel Cookie Crunch Gelato	212	3.8	31.2	8.8	26.2	0	7.5	69	-				4099100304589
-Whole Foods Market General Tso's Chicken	168	6.2	30.3	2.4	6.5	0.9	0.4	312	-		340		0099482549909
-General Mills Chocolatey Chocolate Lucky Charms	389	5.6	86.1	4.2	33.3	5.6	0	319	-		36		0016000222052
-Genius Gluten Free Double chocolate muffin	425	4.9	59	19	32	2.7	4.5	228	4	202 282 322 415 422 471 475 481 501	80		5060195907398
-Great Value Strawberry Banana Gelatin Dessert	250	80	0	0	0	0	0	2000	4	129 297 355 428 950	2		0078742228358
+Whole Foods Market General Tso's Chicken	168	6.2	30.3	2.4	6.5	0.9	0.4	312	-		340		0099482549909	container:340
+General Mills Chocolatey Chocolate Lucky Charms	389	5.6	86.1	4.2	33.3	5.6	0	319	-		36		0016000222052	cup:36
+Genius Gluten Free Double chocolate muffin	425	4.9	59	19	32	2.7	4.5	228	4	202 282 322 415 422 471 475 481 501	80		5060195907398	muffin:80
+Great Value Strawberry Banana Gelatin Dessert	250	80	0	0	0	0	0	2000	4	129 297 355 428 950	2		0078742228358	package:10
 Clever Erdnüsse Geröstet & Gesalzen	609	25	11	50	5.3		7.7	472	-		30		9010437048446
 Fiamma Vesuviana Genoise Pesto Sauce	427	3.1	7.5	42.7				920	-				8009755077710
 Lieblings Hähnchenbrust ofengebacken hauchfein geschnitten	107	21	1	2	0.9		0.8	865	-				4316268742405
 Yoeggs Gelato	227	26.5	34.8	3.5				91	-		130		8057018741120
-Gelatelli By Lidl Black Cherry Fruit Bars	83	0	21.4	0	21.4				-		84		4056489733362
+Gelatelli By Lidl Black Cherry Fruit Bars	83	0	21.4	0	21.4				-		84		4056489733362	bar:84
 Datteln getrocknet und entsteint	323	2.1	74	0.5	73			0	-				9120087698219
 Ostepølse med feta-ost BOB, røget	258	17	0.3	21	0.3		8.4	1	-				4335619224667
 Geeta’s Premium lime & chilli chutney	253	1.9	58	1.3	50	1.7	0.1	1840	3	260			5021185700658
@@ -516,7 +516,7 @@ Righteous Dairy Free Chocolate Peanut Butter Plant Based Gelato	300	4	43	14	36	4
 Righteous Dairy Free Roasted Pistachio Plant Based Gelato	100	1.2	17.5	2.5	17.5	0	0.6	125	4	306 322 410 412	80	1	0812827003863
 Shj Gelée de noix de coco	74	0	18.5	0	18.5	0	0	56	4	102 129 133 330	100		4710174103464
 Thaizone General Tao chicken breast pieces	210	15	16	10	2		1	1800	4	150 150c 202 211	125		0883259010194
-Dulano 6 BRATWURST SAUSAGES MADE IN GERMANY 540ge	296	12	1	27	1	0	12	787	4	331	90		4335619012707
+Dulano 6 BRATWURST SAUSAGES MADE IN GERMANY 540ge	296	12	1	27	1	0	12	787	4	331	90		4335619012707	sausage:90
 Farm Boy Egg Nog Chocolate Swirl Gelato	112	2.7	21.3	2.4	20.2	0.5	1.3	37	4	407 410 412	188	1	0808912027562
 Getpro Chocolate Flavour Mousse With Magnesium, Vitamin B9, And Sweetener	84	10	5.5	2.3	4.3	1.2	1.6	98	4	331 428 472b 955	200		5060360507699
 Montezuma's Happy Hippy 74% Cocoa Organic Orange & Geranium Dark Chocolate	587	10	33	44	25	10	26	120	3				5060719920162
@@ -532,7 +532,7 @@ General Mills Ranch Flavour Bugles	500	6	64	26	6	2	22	1080	4	321 330 500 621 627
 General Mills Trix	406	6.2	84.4	4.7	31.2	3.1	0.6	469	4	296 330 339	32		0065633150836
 Général Mills Canada Mini biscuits aux grains de chocolat	429	4.8	64.3	19.1	30.9		8.3	216	4	150 322 336 500	42		0065633185678
 Healthy Choice Poulet épicé général Tao	101	5.2	17.6	1.1	3.9	1.3	0.3	190	4		306		0072655404656
-Kronõ Gel Maple And Coffee	278	0.3	69.4	0	66.7			444			36		0877974002046
+Kronõ Gel Maple And Coffee	278	0.3	69.4	0	66.7			444			36		0877974002046	pouch:36
 Mario's Gelati Chocolate Peanut Butter Gelato	180	4.8	19.2	10.4	16.8	1.6	4	94	4	410 412 471	125	1	0058989120233
 Mario's Gelati Hedgehog Gelato	144	3.2	20.8	5.6	19.2	1.6	2.8	80	4	407 412 415 471	125	1	0058989120141
 Mario's Gelati Mango Sorbetto	88	0	22.4	0	21.6	0.8	0	0	4	412 415	125	1	0058989110104
@@ -548,7 +548,7 @@ Smart Sweets Jolly Gems	333	0	93.3	0	6.7	26.7	0	0	4	296 330 960	15		066980910165
 Nature’s Nuts Nature's Gems Trail Mix	240	9	20	16	12	4	2	20	3	220	50		0682264600846
 Dora Gelée de raisins concord	50	0	12	0.1	10	0	0		4	211 330 440			0064819327390
 General Mills Edge	379	19	69	5.2	19	15.5	0.7	500	4	150 160b 306 322 392 500	58		0006563346124
-General Mills Sugar Cookie Toast Crunch	415	4.9	80.5	9.8	29.3	4.9	1	585	4	321 322 339 471	41		0065633142923
+General Mills Sugar Cookie Toast Crunch	415	4.9	80.5	9.8	29.3	4.9	1	585	4	321 322 339 471	41		0065633142923	cup:41
 Genetik Nutrition Energy Bar - Peanut Butter Chocolate	372	15.6	46.7	13.3	10	6.7	3.3	69	4	322 415 471 955	90		0404753001510
 Les Jardins de Gellone Creme de poivron	74	1.5	7	4.1	6.9		0.3	640	4	270 415	100		3025057098012
 Michelina's General Tao Chicken	153	4	28.2	2.6	6.2	0.4		197	4	160c 202 270 330 341 407 500 541	227		4787233275790
@@ -561,8 +561,8 @@ Gerber Mango Apple Pear purée	62	0	18	0	12.5	1.6	0	8	1		128		08872180
 Gerber Soothe 'n' Chew Teething Sticks Banana	300	6.7	80	3.3	13.3	0	0	133	4	422 471 500			0055000201742
 Gerber Wheat Biscuit	464	14.3	64.3	17.9	21.4		0	161	3	340			0065000321272
 Les Fermes Marcello Pesto Génois	500	3.6	3.6	53.6	0	3.6	8.9	500			28		0833280000015
-Mastro Salami genoa	333	26.7	0	26.7			8.3	1900	-		30		0060085051908
-General Mills Cheerios Oat Crunch	418	7.1	78.6	8	30.4	5.4	0.9	446	4	160b 306 392 500	56		0065633164420
+Mastro Salami genoa	333	26.7	0	26.7			8.3	1900	-		30		0060085051908	slice:7.5
+General Mills Cheerios Oat Crunch	418	7.1	78.6	8	30.4	5.4	0.9	446	4	160b 306 392 500	56		0065633164420	cup:56
 General Mills Cocoa Puffs Loaded imp	429	4.8	73.8	14.3	28.6	4.8	3.6	310	4	150c 306 322 392	42		0016000206793
 Genius Food Soft white farmhouse gluten free	252	2	44.8	5.9	5.5	6.2	0.5	328	4	415 422 464	35		5060746960506
 Gerbe d'or et de blé Pain blanc léger	219	6.2	43.8	1.2	0	3.1	0	375	4	1100 202 282			0056525900134
@@ -570,22 +570,22 @@ Leclerc Gelée éponge	341	2.3	63.6	9.1	31.8		1.1	250					0064042002439
 Nestlé Gerber	429	14.3	60.7	14.3	32.1		0	232	-				0065000684452
 Océan Spray Sauce Aux Canneberges (en Gelée)	157	1.4	41.4	0	32.9		0	0	4			1	0031200444981
 Chef Georges	266	15.6	1.6	21.9	0		7.8	641	-				0055652070222
-Fleury Michon General Tao Chicken With Vegetable Rice	167	8.7	22	4	6	1	0.5	240	-		300		0774756203229
+Fleury Michon General Tao Chicken With Vegetable Rice	167	8.7	22	4	6	1	0.5	240	-		300		0774756203229	tray:300
 General Mills Cheerios Veggie Blends Blueberry Banana	378	8.1	81.1	5.4	21.6	5.4	0.8	541	4	306 340 392	37		0065633222748
 General mills Honey Nut Cheerios Cereal	110	2	23	1.5	9	2	0.3	0					0065633279469
 Gerber Apple Mango Raspberry Oat Avocado	61	1	12.1	1	7.1		0	5	1				0055000382199
 Gerber Puffs Waffles Berry Flavour	357	1.4	85.7	0	14.3	4.9	0	0	4	306 322			0055000385299
 Leahy orchards Purée de pommes genre maison	87	0.2	22	0	20		0	0	-			1	0055369902922
 Applesnax Purée de pomme genre maison	100	0.3	26	0	23	0.8	0	0	4		125	1	0055369903837
-General Mills Fruity Cheerios	395	7.9	81.6	5.3	31.6	7.9	1.1	421	4	100 129 133 306 340	38		0065633227514
+General Mills Fruity Cheerios	395	7.9	81.6	5.3	31.6	7.9	1.1	421	4	100 129 133 306 340	38		0065633227514	cup:38
 General Mills Oat Crunch	411	7.1	76.8	10.7	26.8	5.4	0.9	482	4	160b 306 339 392 500			0065633181274
-Dole Fruit mélangés dans une gelée aromatisée à la cerise	41	0.2	9.8	0	1.6	0.8	0	37	4	123 150 150c 296 297 331 407 410 955 965	123		0065250030047
+Dole Fruit mélangés dans une gelée aromatisée à la cerise	41	0.2	9.8	0	1.6	0.8	0	37	4	123 150 150c 296 297 331 407 410 955 965	123		0065250030047	container:123
 Great Value Friandise en Gélatine	341	4.9	80.5	0	51.2		0	73	4	325 330 331 428 903			0628915830446
 Mastro Genoa Salami Hot	333	26.7	0	26.7	0		10	1900	-				0060085052073
 Black Diamond Genre cheddar slices	238	19	9.5	16.7	4.8		9.5	1381	-				0068200888828
-Boulangerie Georges Pain	258	9.7	48.4	3.2	4.8	3.2	0.8	452	-		62		0069156001040
+Boulangerie Georges Pain	258	9.7	48.4	3.2	4.8	3.2	0.8	452	-		62		0069156001040	tranche:31
 General Mills Bugles	520	6	64	28	6	2	22	1080	-				0065633458130
-George Pain blanc tranché épais	262	8.8	48.8	3.1	5	2.5	1.2	512	-		80		0069156001156
+George Pain blanc tranché épais	262	8.8	48.8	3.1	5	2.5	1.2	512	-		80		0069156001156	tranche:40
 Georges Pain 16 cereales	243	12.2	41.9	2.7	2.7	5.4	0.5	446	-		74		0069156001170
 Gerber Cereales pour bebe	429	12.5	64.3	14.3	25		0	0	-				0015000141547
 Gerber Croque douceur	300	6.7	80	3.3	13.3	0	0	133	-				0055000201766
@@ -593,23 +593,23 @@ Gerber Mealtime for Baby Turkey & Veggies	68	2.5	9.9	2.5	4.3	1.2	0						00550002
 Gerber Organic Wheat and whole-grain oatmeal mango carrot	393	10.7	82.1	3.6	25		0		4	101			0055000381772
 Irresistibles Poulet général tao	140	4.9	21.5	3.4	3.4	0.8	0.6	226	-		265		0059749932899
 Noah Martin's German salami allemand	390	21	2	33	1	0	12	1480	-		55		0840545011013
-Talenti Caramel Cookies Crunch Gelato	181	3.2	22.9	8.5	20.7	0.5	5.3	51	4	322 410 412 417 500	188	1	0058779144555
+Talenti Caramel Cookies Crunch Gelato	181	3.2	22.9	8.5	20.7	0.5	5.3	51	4	322 410 412 417 500	188	1	0058779144555	cup:250.7
 Welch's Freezies Géants Limonade	47	0	12	0	10.7	0	0		-				0064331180275
 Bob's Red Mill Wheat Germ	400	26.7	53.3	6.7	6.7	13.3	1.3	0					0039978002167
-General mills Almond Oatmeal Crisp	397	19	69	5.2	20.7	6.9	0.9	198	-		58		0065633076235
-Gerber Garden Veggies	49	2.5	11.1	0.3	2.5	1.9					162	1	0055000200462
+General mills Almond Oatmeal Crisp	397	19	69	5.2	20.7	6.9	0.9	198	-		58		0065633076235	cup:58
+Gerber Garden Veggies	49	2.5	11.1	0.3	2.5	1.9					162	1	0055000200462	jar:162
 Righteous Chocolate Dipped Strawberry Gelato	117	2.1	18.1	4.3	17	0.5	2.7	27	-		188	1	0812827004709
 Doigts de dame géants	367	6.7	70	8.3	26.7		0.7	400	-				0062858100622
 Genuine Health Fermented Organic Vegan Proteins Plus	400	66.7	16.7	8.3	0	3.3		867	-		30		0624777013690
 Géant Vert Jardiniere	32	0.8	6.4	0	2.4	0.8	0	224	-				0190569071624
 Boulangerie Grissol Baguettes grain germé	467	13.3	63.3	20	6.7		1.7	567	-				0056951449412
 Confiture mirabelle lucien georgelin	73	0	20	0	20		0	0	-				3330720258304
-Fantino & Mondello Genoa Salami de Gênes	403	22.4	22.4	26.9	1.5	1.5	11.9	1194	-		67		0629002195196
+Fantino & Mondello Genoa Salami de Gênes	403	22.4	22.4	26.9	1.5	1.5	11.9	1194	-		67		0629002195196	container:67
 Gefen Beets	32	1.6	5.6	0	4.8	0	0	0	-				0710069011021
 General Mills Avoine croquante - Erable et noix	379	10.3	81	4.3	22.4	8.6	0.9	216	-				0065633423473
-General Mills Chocolate And Strawberry Flavoured	395	10.5	81.6	5.3	28.9	7.9	1.1	500	-		38		0065633216549
+General Mills Chocolate And Strawberry Flavoured	395	10.5	81.6	5.3	28.9	7.9	1.1	500	-		38		0065633216549	cup:38
 General Mills Céréales Avoine Croquante (érable & Noix)	220	6	47	2.5	13		0.5	125	-				0065633279360
-General Mills Strawberry Lucky Charms	389	8.3	83.3	4.2	33.3	5.6	0.8	611	-		36		0065633234697
+General Mills Strawberry Lucky Charms	389	8.3	83.3	4.2	33.3	5.6	0.8	611	-		36		0065633234697	cup:36
 Genuine Health Whey Protein Isolate +	374	71.8	11.5	2.9	2.9	11.5		129	-		35		0624777000416
 Genuine drinking chocolate	576	6.1	54.5	36.4	51.5		21.2	91	-				5902020305309
 Gerber	70	0	20	0	15	1	0	10000	-				0055000374057
@@ -623,34 +623,34 @@ German Salami	340	26	2	25	1		9	1900	-				0060085208180
 Gummy bears oursons gélatine	385	5.1	69.2	10.3	43.6	0	6.4	77	-				0057800846871
 Gusta Plant-based general toa	175	17.5	16.2	5.6	7.5	1.2	0.6	612	-		80		0627552108062
 Hot Genoa Salami	367	26.7	0	26.7	0	0	11.7	1433	-				0627907061554
-Kellogs Rice Krispies With MILK chocolate Gems	400	5	75	5	40	0	5	425	-		20		0064100150836
+Kellogs Rice Krispies With MILK chocolate Gems	400	5	75	5	40	0	5	425	-		20		0064100150836	bar:20
 La gelato	277	5.3	30.3	16	28.2	1.1	8.5	53	-				0628504727676
 Lancia Coquilles géantes	353	14.1	74.1	1.8	3.5		0.4		-				0059100007457
 Mandarines dand gelée à l'orange	73	0.2	18.7	0	17.1		0	45	-				0065250030337
 Pain 9 grains germés	235	8.8	44.1	1.5	2.9	8.8	0.3	324	-				0770278500112
-President's Choice General Tao Chicken	146	5.1	23.1	3.7	6.3	0.9	0.7	234	-		350		0060383044015
+President's Choice General Tao Chicken	146	5.1	23.1	3.7	6.3	0.9	0.7	234	-		350		0060383044015	tray:350
 Righteous Dark Chocolate Caramel Sea Salt Gelato	117	3.2	19.1	3.7	16.5	1.6	2.7	250	-		188		0812827004587
 Saint Honoré torta gelato	267	3.7	26	16	24		11	44	-				8000300254327
 Smucker's Gelée de fraises	333	0.7	86.7	0	66.7		0	27	-				0051500044742
 Sparkle gel	257	0	62.9	0	51.4	0	0	71	-				0020591825394
-Stefano Faita Gelato Italian-Style Vanilla	144	2.1	18.6	6.4	9.6	0	4.3	35	-		188	1	0628110146717
-Stefano Gelato Sicilian Cannoli	154	2.1	22.9	5.9	12.2	0.5	3.2	29	-		188	1	0628110146731
-Vh Custom General Toa Stir-Fry Sauce	133	0.7	23.3	4.2	18.3		0.5	667	-		60		0058744153520
+Stefano Faita Gelato Italian-Style Vanilla	144	2.1	18.6	6.4	9.6	0	4.3	35	-		188	1	0628110146717	cup:250.7
+Stefano Gelato Sicilian Cannoli	154	2.1	22.9	5.9	12.2	0.5	3.2	29	-		188	1	0628110146731	cup:250.7
+Vh Custom General Toa Stir-Fry Sauce	133	0.7	23.3	4.2	18.3		0.5	667	-		60		0058744153520	cup:240
 Gemeli Garofalo pasto	365	11.8	75.3	1.2					-		85		0085164120153
 President's Choice Mixed Little Gems Yellow	92	2.5	21	0					-		125		0060383779924
 The original gelatine	278	55.6	0	0	0		0	0	-				0058354860238
-General Mills Cinnamon Toast Crunch Loaded	429	4.8	76.2	11.9	28.6	4.8	3.6	286	-		42		0065633222816
-General Mills Cotton Candy Lucky Charms	389	8.3	83.3	4.2	30.6	5.6	0.8	611	-		36		0065633236417
+General Mills Cinnamon Toast Crunch Loaded	429	4.8	76.2	11.9	28.6	4.8	3.6	286	-		42		0065633222816	cup:42
+General Mills Cotton Candy Lucky Charms	389	8.3	83.3	4.2	30.6	5.6	0.8	611	-		36		0065633236417	cup:36
 Genuine health Fermented vegan proteins vanilla	400	66.7	13.3	10	0	3.3		900	-		30		0624777007217
-Georges Pain George Blé Entier Tranché Épais	238	10	42.5	3.1	2.5			475	-		80		0069156001163
-Glicks Dark Chocolate Gelt	533	6.7	60	30	53.3	6.7	30	0	-		15		0073490152153
-Krono Gel Tropical	333	0	83.3	0	55.6			139	-		36		0847589041143
+Georges Pain George Blé Entier Tranché Épais	238	10	42.5	3.1	2.5			475	-		80		0069156001163	stice:40
+Glicks Dark Chocolate Gelt	533	6.7	60	30	53.3	6.7	30	0	-		15		0073490152153	bag:15
+Krono Gel Tropical	333	0	83.3	0	55.6			139	-		36		0847589041143	pouch:36
 Pepperoni Reg Hines Creek General Store	260	17	3	20	1	1	8	990	-		100		00008891
 Ping Ge Duck Feet	135	17.5	4.4	4.8					-		26		6950320001611
 President's Choice Ruby & Gold Little Gem Potatoes	73	0.9	18.2	0		1.8		32	-		110		0060383018603
 Silver Hills Sprouted power multigrain - pain de blé germé	200	12	41	3	5	6	0.4	0	-		100		0055991041068
-Snack Pack Juicy Gels Cherry	11	0	2.2	0	0	0	0	71	-		92		0058807410805
-Wild child Strawberry geloato Bar	121	2.9	17.1	5	8.6		4.3	64	-		70		0628110211439
+Snack Pack Juicy Gels Cherry	11	0	2.2	0	0	0	0	71	-		92		0058807410805	unit:92
+Wild child Strawberry geloato Bar	121	2.9	17.1	5	8.6		4.3	64	-		70		0628110211439	bar:70
 Aloe vera gel	0	0	0	0	0		0	0	-				0026395101283
 Bruschetta Gewürz	301	11.9	49	4.2	17.7		0.7	116	-				4049162022082
 Carré aux grains germés bio	269	9.6	44.2	6.7	0		1	442	-				0205000404951
@@ -670,56 +670,56 @@ Sweet Georgia browns	486	5.7	38.6	34.3	25.7	4.3	10	121	-				00026008
 The Deli German Unsmoked Baked Hame	161	19	1	9	1		3.6	640	4	250 301 451	20		4061459743111
 Gerolsteiner Mineralwasser	0	0	0	0	0		0	0	1		200	1	4001513007650
 more VITS Get More Vitamin D 500 Ml	1	0	0	0	0		0	0	4	202 327 330 955	500	1	5060338920017
-Bear Fruit Gently Baked Pineapple	347	3	80	1.7	66.7	7.7	0.3	13			30		5060139436632
+Bear Fruit Gently Baked Pineapple	347	3	80	1.7	66.7	7.7	0.3	13			30		5060139436632	per serving:30
 Cucina nobile Pesto alla genovese	446	4.9	9.4	43	2.5		6.4	1102	-		30		2024000026141
 Tesco German Salami	287	22.3	2.3	21.1	0.6	0.4		1420	4	250 300 316	31		5000358553765
-Belbake Haselnüsse gemahlen	674	16.3	6	63.3	3.9	7.7	5.3	4	2		32		20003395
+Belbake Haselnüsse gemahlen	674	16.3	6	63.3	3.9	7.7	5.3	4	2		32		20003395	tbsp:16
 Genius Scotch Pancakes	166	0.7	39	0.7	13	0.4	0.1	11	4	330 415 422 450 464 471 475 501	100		5060195905578
 Sweet Family Bio Gelierzucker 2:1	394	0	97	0	97	0	0	8	2		500		4008671821906
 dmBio Tortellini Gemüse	301	9.1	55	4.3	2.3	2.7	0.5	396	4				4067796002508
-General Mills Cocoa Puffs Cereal Bar	400	7.5	75	8.8	22.5		0	262	4	150c 500	40		0016000455771
+General Mills Cocoa Puffs Cereal Bar	400	7.5	75	8.8	22.5		0	262	4	150c 500	40		0016000455771	bar:40
 General Mills Raisin Nut Bran Cereal	367	8.2	81.6	6.1	28.6	12.2	2	429	4	322 422	49		0016000275294
 General mills Cereal	419	3.2	80.7	9.7	29	6.5	1.6	590	4	150c 321 322 339	31		0016000434721
-General mills reeses puffs cereal	410	7.7	76.9	11.5	30.8	5.1	1.3	564	4	150a 339	39		0016000121850
+General mills reeses puffs cereal	410	7.7	76.9	11.5	30.8	5.1	1.3	564	4	150a 339	39		0016000121850	cup:39
 Gerber Chicken and Gravy	127	9.9	2.8	8.4			2.1	56	3		71		0015000012120
-General Mills Cinnamon Toast Crunch TREATS	417	0	75	12.5	62.5	20.8	4.2	834	4	102 110 129 133 150c 322 339 420 422 428	24		0016000467583
-General Mills Gushers Variety Pack	348	0	78.3	4.3	43.5	0	2.2	174	4	129 133 296 330 331 406 407 415 422	23		0016000147331
-Talenti Gelato - Madagascan Vanilla Bean	203	3.9	25	10.2	25	0	6.2	56	4	322 410 412	128		0186852000389
+General Mills Cinnamon Toast Crunch TREATS	417	0	75	12.5	62.5	20.8	4.2	834	4	102 110 129 133 150c 322 339 420 422 428	24		0016000467583	bar:24
+General Mills Gushers Variety Pack	348	0	78.3	4.3	43.5	0	2.2	174	4	129 133 296 330 331 406 407 415 422	23		0016000147331	pouch:23
+Talenti Gelato - Madagascan Vanilla Bean	203	3.9	25	10.2	25	0	6.2	56	4	322 410 412	128		0186852000389	cup:191.9
 Talenti Gelato black raspberry chocolate chip gluten free	240	3.9	24	13.2	23.1	0.8	7.7	51	4	410 412 417	129		0186852000617
 Gerber Banana cookies imp	389	0	66.7	11.1	22.2	0	0	167	4	306 341 472e 500 501	9		0015000005504
-La Favorita Fish Pesto Alla Genovese	586	8.5	3.4	57	1.5	6.7	9.8	1440	3		30		8005978200010
+La Favorita Fish Pesto Alla Genovese	586	8.5	3.4	57	1.5	6.7	9.8	1440	3		30		8005978200010	tbsp:15
 Mühlhäuser Premium gelee	240	0.6	59	0.1	48		0	240	4	330 440	20		4026701001517
 General Mills Cookie crisp	389	5.6	86.1	4.2	33.3	5.6	0	528			36		0016000169630
 General Mills Cheerios Veggie Blends Apple Strawberry Sweetened Oat & Corn Cereal	386	6.8	81.8	4.5	20.5	6.8	0.2	545	4	340	44		0016000222335
-General Mills Golden Grahams	484	5	85	5	30	5	0	725	4	339 500	40		0016000120259
-General Mills Gushers Tropical	348	0	78.3	4.3	43.5		2.2	174	4	129 133 296 330 331 406 407 415 422	23		0016000147324
+General Mills Golden Grahams	484	5	85	5	30	5	0	725	4	339 500	40		0016000120259	cup:40
+General Mills Gushers Tropical	348	0	78.3	4.3	43.5		2.2	174	4	129 133 296 330 331 406 407 415 422	23		0016000147324	pouch:23
 Gold Edition Parmigiano Reggiano DOP, gehobelt	402	32	0	30	0		20	640	3		30		8000407049246
 Talenti Gelato, Coffee Chocolate Chip	241	5.3	27.1	12.8	24.8	0.8	8.3	56	4	322 410	133		0186852000495
 Gefro Kräuterwürze	196	18	26	1.9	14	3.7	0.2	0	4	330 621			4250589701256
-Gelatelli Mermaid Cones	278	3.6	35.2	13.4	26.2	0.9	11.3	68	4	322 330 412 471 904	72		4335619013032
-General Mills Chocolate Cheerios	389	8.3	80.6	5.6	27.8	8.3	0	500	4	150a 340	36		0016000231184
+Gelatelli Mermaid Cones	278	3.6	35.2	13.4	26.2	0.9	11.3	68	4	322 330 412 471 904	72		4335619013032	cone:72
+General Mills Chocolate Cheerios	389	8.3	80.6	5.6	27.8	8.3	0	500	4	150a 340	36		0016000231184	cup:36
 General Mills Chocolate Strawberry Cheerios	389	8.3	80.6	5.6	30.6		0	500	4	150c 306 339 340			0016000167162
-General Mills Cinnamon Toast Crunch minis imp	415	4.9	75.6	12.2	29.3	7.3		512	4	321 322 339 392	41		0016000197077
-General Mills Dulce de Leche Toast Crunch	415	4.9	80.5	9.8	29.3	7.3	0	561	4	150c 321 322 339	41		0016000179233
+General Mills Cinnamon Toast Crunch minis imp	415	4.9	75.6	12.2	29.3	7.3		512	4	321 322 339 392	41		0016000197077	cup:41
+General Mills Dulce de Leche Toast Crunch	415	4.9	80.5	9.8	29.3	7.3	0	561	4	150c 321 322 339	41		0016000179233	cup:41
 General Mills Frosted Cheerios	378	8.3	83.3	4.2	33.3	8.3	0.8	500	4	306 339	36		0016000163676
 General Mills Frosted Lemon Cherios	389	8.3	80.6	4.2	30.6	8.3	0	375	4	339	36		0016000200074
-General Mills Ghost Protein Bar	415	30.8	35.4	20	3.1	12.3	13.8	277	4	322 407 420 422 960 965	65		0016000353220
+General Mills Ghost Protein Bar	415	30.8	35.4	20	3.1	12.3	13.8	277	4	322 407 420 422 960 965	65		0016000353220	bar:32.5
 General Mills Honey Vanilla Cheerios	389	11.1	80.6	5.6	25	8.3	0	472	4	340	36		0016000188846
-Genius Gourmet Genius Keto Bar- Creamy Peanut Butter Chocolate	581	32.3	12.9	45.2	1.6	6.5	32.3	210	4	1200 322 955 968	31		0850010013053
-Genuine Mexican Chocolate	500	4.5	77.3	15.9	68.2	4.5	6.8		3		22		0030467000015
+Genius Gourmet Genius Keto Bar- Creamy Peanut Butter Chocolate	581	32.3	12.9	45.2	1.6	6.5	32.3	210	4	1200 322 955 968	31		0850010013053	bar:31
+Genuine Mexican Chocolate	500	4.5	77.3	15.9	68.2	4.5	6.8		3		22		0030467000015	tablet:88
 Gerber Natural With Vitamin C, Fruit & Veggie Favorites Variety Pack	90	1	20.1	0	16	1	0	5	3		99		0015000044787
 Gerber Peas (Sitter)	50	2	7	0	2	2	0	5	1		113		0015000076023
 Gerber Puffs Sweet Potato imp	357	0	85.7	0	26.1	2.8	0.2	4	4	306 322	7		0015000045227
 Happy Village Organic Gently Dried Strawberries	325	2.5	75	0	57.5	5	0	0	3		40		0889896924832
 P.F. Chang’s Home Menu General Chang’s Chicken	144	6.1	20.2	4.2	7.7	0.6	0.5	266	4	270	312		0031000620301
-Realgood General TSO'S Bowl	71	9	2.7	2.4	0.8	1.6	0.2	286	4	412 500 968	255		0850036168096
+Realgood General TSO'S Bowl	71	9	2.7	2.4	0.8	1.6	0.2	286	4	412 500 968	255		0850036168096	bowl:255
 Simple Truth protein GRANOLA CLUSTERS German Chocolate Cake	456	16.2	58.8	17.6	19.1	8.8	13.2	154	4	306	68		0011110153661
 Spreegold Gewürzgurken Gurkentopf Frisch Eingemacht	28	0.5	5.4	0.1	4.8	0.4	0	520	3				4007415029943
 Starbucks Creamy Vanilla Gelato	100	6	10	3.5	9	0	2	95	4	955	100		0098100100775
-Barilla Pesto Creamy Genovese Sauce	500	5	20	43.3	6.7	6.7	5	1267	4		60		0076808008906
+Barilla Pesto Creamy Genovese Sauce	500	5	20	43.3	6.7	6.7	5	1267	4		60		0076808008906	cup:240
 Boar's Head Genoa Salame	388	28.2	3.5	28.2			10.6	1693	4	251	28		0042421160574
-Columbus Craft Meats Charcuterie Snack Tray Genoa Salame, Fontina Cheese & Rosemary	412	21.2	34.1	18.8	2.4	1.2	8.2	988	4	250 251	85		0073007864760
-Dark chocolate crispy quinoa gems	467	6.7	63.3	26.7	50	6.7	16.7	0	4	414 903	40		0855571005097
+Columbus Craft Meats Charcuterie Snack Tray Genoa Salame, Fontina Cheese & Rosemary	412	21.2	34.1	18.8	2.4	1.2	8.2	988	4	250 251	85		0073007864760	package:85
+Dark chocolate crispy quinoa gems	467	6.7	63.3	26.7	50	6.7	16.7	0	4	414 903	40		0855571005097	piece:0.8
 De Cecco Pesto Alla Genovese Pasta Sauce	520	8	4	48	4	4	8	1320	3	270	25		0024094008131
 Genius Gluten Free Spicy Fruit Loaf	299	4	51.3	7.9	17	3.6	0.8	296	4	422 464	29		5060195900498
 Gerber Cereal for Baby	400	6.7	73.3	6.7	20	6.7	0		1	340			0015000070038
@@ -728,12 +728,12 @@ Gerber Lil' Bits Oatmeal Banana Strawberry Cereal (Crawler)	400	6.7	73.3	6.7	0	6
 Gerber Nature select baby apple juice imp	51	0	11.9	0	11		0		1			1	0015000020712
 Gerber Organic Variety Pack: Pear Spinach, Pear Mango Avocado & Apple	50	1	11	0	10	1.5	0	40	1				0015000074586
 Kaufland K Classic Pesto Alla Genovese	463	5.9	2.9	47	1.5		7.1	1080	-				4337185061752
-Mirrotek General tso sauce	167	0	40	0	33.3	0		933	4		15		0731050000749
+Mirrotek General tso sauce	167	0	40	0	33.3	0		933	4		15		0731050000749	tbsp:15
 Seggiano Fresh Basil Pesto Genovese	567	8.3	3.3	56.7	1.7		10	1120	3		60		0812603020008
 Yugen Botanical Sparkling Tea Y?gen Kombucha Kiwi Mate	15	0	3.8	0	3.8		0	0			320	1	5407005240304
-Arla Protein bæger	72	10	6.6	0.2	6.3		0.1	47	4	440 960	200		6413300019421
+Arla Protein bæger	72	10	6.6	0.2	6.3		0.1	47	4	440 960	200		6413300019421	pot:200
 Dole Packaged Mandarins In Orange Gel	58	0	13.8	0	13.8	0.7	0	0	4	110 296 297 327 331 407 410	123		0038900030339
-Gelatelli White Chocolate Almond Bars	333	4.4	32.2	21.1	30	1.1	13.3	94	4	322 410 412 471 476	90		20805463
+Gelatelli White Chocolate Almond Bars	333	4.4	32.2	21.1	30	1.1	13.3	94	4	322 410 412 471 476	90		20805463	bar:90
 Vemondo Veganes Geschnetzeltes	202	25	3.2	8.5	1.3	6.2	1.1	1040	4	267	100		4335619039780
 Docile, Gelatines, Banana	350	5	75	0	70	0	0	39	4	102 110 127 129 133 1400 330 331 428 903	40		7896451908810
 Edwards Georgia Style Pecan Pie	442	3.5	53.1	23.9	31	1.8	8	230	4	202 322 471	113		0041458021087
@@ -744,56 +744,56 @@ Deutsche Kuche German style pickles	38	0.7	7.3	0.4	6.6	0.5	0.1	1488	3				4069366
 Dulano German Bockwurst	228	11	1	20	1		8	552	4	250 300 450	100		4056489351221
 Eridanous Gewürzmischung Bifteki	250	9.7	40.3	3.9	18.1		0.6	1200	-				20656454
 FrankenLand DuoPudding Vanille- & Schoko-geschmack	136	3.1	18.1	5.6	14.5		3.7						4099936004738
-General Mills Cheerios Oat Crunch Almond	407	7.4	75.9	11.1	27.8	5.6	0.9	407	4	150a 340 392 500	54		0016000168510
+General Mills Cheerios Oat Crunch Almond	407	7.4	75.9	11.1	27.8	5.6	0.9	407	4	150a 340 392 500	54		0016000168510	cup:54
 General Mills Chex mix snack mix	448	6.9	79.3	12.1	6.9	6.9	1.7	793	4	170 321 330 339 500 627 631	29		0016000159808
 General Mills French cereal	405	5.4	86.5	4.1	32.4	2.7	0	486	4	100 150c	37		0016000151970
-General Mills Maple Cinnamon Cheerios Heart Nut Medley	389	11.1	72.2	11.1	16.7	11.1	1.9	389	4	340 500	54		0016000214514
+General Mills Maple Cinnamon Cheerios Heart Nut Medley	389	11.1	72.2	11.1	16.7	11.1	1.9	389	4	340 500	54		0016000214514	cup:54
 General Mills Toasted almond	537	29.3	22	41.5	2.4	7.3	12.2	415	4	968	41		0016000279797
 General Mills Wonderworks Keto	375	37.5	40	15	2.5	10	10	300	4	170 322 968			0016000172838
-General mills Cinnamon Toast Crunch Treat Bar	417	4.2	75	12.5	37.5	4.2	4.2	375	4	129 133 150c 322 339 420 422 428	24		0016000508293
+General mills Cinnamon Toast Crunch Treat Bar	417	4.2	75	12.5	37.5	4.2	4.2	375	4	129 133 150c 322 339 420 422 428	24		0016000508293	bar:24
 Gerber Gentle Teething Wafers Strawberry Apple Spinach	375	0	87.5	0	12.5	0	0	62	3	306			0015000049645
 Gerber Hearty Bits Multigrain Banana Apple Strawberry Cereal (Toddler) imp	400	6.7	80	6.7	20	6.7	0		-				0015000070359
 Gerber Rice Single Grain Cereal (Supported Sitter) imp	400	6.7	80	3.3	6.7	0	0	67	4	322			0015000070502
 HT Traders Genuine Maple Syrup	333	0	88.3	0	88.3	0	0	8	2		60	1	0072036982445
-Honey Stinger Energy Gel Fruit Smoothie	323	0	93.5	0	0	0	0	161	4	330	31		0810815020434
+Honey Stinger Energy Gel Fruit Smoothie	323	0	93.5	0	0	0	0	161	4	330	31		0810815020434	packet:31
 Nutrition Geeks Vitamin D3 + K2	0	0	0	0					4	460			5065017882013
 Wheat germ / weizenkeime / germes de blé	368	27.2	35.1	9.5	10	16.3	1.8	7	1		100		7627537765214
-Geisha Whole Oysters In Water	117	17.2	1.4	4.8	0	0	1.7	324	3		145		0071140006504
+Geisha Whole Oysters In Water	117	17.2	1.4	4.8	0	0	1.7	324	3		145		0071140006504	can:145
 Gem Gem Ginger Candy	375	0	75	0	75	0	0	0	4				0857281004186
-General Mills Chocolate Lucky Charms	389	5.6	83.3	4.2	33.3	15.6	0	139	4	102 129 339 428	36		0016000151581
-General Mills Mini Soft Baked Chocolate Chip Cookies	464	3.6	67.9	21.4	32.1	3.6	8.9	232	4	322 336 500	28		0018000137794
+General Mills Chocolate Lucky Charms	389	5.6	83.3	4.2	33.3	15.6	0	139	4	102 129 339 428	36		0016000151581	cup:36
+General Mills Mini Soft Baked Chocolate Chip Cookies	464	3.6	67.9	21.4	32.1	3.6	8.9	232	4	322 336 500	28		0018000137794	pouch:28
 General Mills Pumpkin Spice Cheerios	389	8.3	80.6	6.9	30.6	8.3		417	4	500	36		0016000127326
 Georgia Grown Fresh blueberries	83	1.1	21	0.5	14.4	3.5	0	1	1				0033383222417
 Gerber Carrot imp	31	0.9	8	0	3.5	1.8	0	62	-				01563809
 Gerber Multigrain Oatmeal & Fruit	429	12.5	64.3	16.1	25	3.6	0	179	4	1100 322 340			0065000138160
-Great Value Pineapple Gelatin Dessert	381	4.8	90.5	0	90.5	0	0	429	4	102 110 297 331 355 428	21		0078742241791
-Great Value Strawberry Gelatin Dessert	381	4.8	95.2	0	90.5	0	0	238	4	129 297 331 355 428	21		0078742241845
-Hillshire Genoa Salame	397	20.5	15.4	28.2	0	1.3	11.5	1192	4	392	78		0044500201819
-House of Tsang General Tso Sauce	237	0	52.6	2.6	47.4	0	0	1211	4	415	19		0075050319754
-Hu Dark Chocolate Gems	633	0	46.7	46.7	26.7	10	26.7	50	3		30		0850180006756
+Great Value Pineapple Gelatin Dessert	381	4.8	90.5	0	90.5	0	0	429	4	102 110 297 331 355 428	21		0078742241791	package:84
+Great Value Strawberry Gelatin Dessert	381	4.8	95.2	0	90.5	0	0	238	4	129 297 331 355 428	21		0078742241845	package:168
+Hillshire Genoa Salame	397	20.5	15.4	28.2	0	1.3	11.5	1192	4	392	78		0044500201819	package:78
+House of Tsang General Tso Sauce	237	0	52.6	2.6	47.4	0	0	1211	4	415	19		0075050319754	tbsp:19
+Hu Dark Chocolate Gems	633	0	46.7	46.7	26.7	10	26.7	50	3		30		0850180006756	tbsp:15
 La Campagna Pesto Alla Genovese	505	4.8	7.7	50	4.1	2.7	8.3	787	4	1105 270 471	100		5712873838745
-Talenti Dairy-Free Gelato Double Cookie Crunch	227	1.6	34.6	13.4	26	0.8	6.3	118			127		0186852001614
+Talenti Dairy-Free Gelato Double Cookie Crunch	227	1.6	34.6	13.4	26	0.8	6.3	118			127		0186852001614	cup:189.6
 Tegut Geflügelwürstchen	193	13	0.5	15	0.5		6.5	720	-				4305720011173
 Applegate Naturals Applegate natural uncured genoa salami trio	357	25	3.6	28.6	0	0	10.7	1524	4	428	28		0025317668569
-Carl Kuhne Kg Traditional german barrel sauerkraut	34	1.2	4.7	0	1.2	2.4	0	518	3		85		0078192050554
+Carl Kuhne Kg Traditional german barrel sauerkraut	34	1.2	4.7	0	1.2	2.4	0	518	3		85		0078192050554	cup:170
 Crystal Geyser	0	0	0	0	0	0	0	0					0075140400010
 Dole Mixed Fruit In Black Cherry Gel	81	0	19.5	0	18.7	0.8	0	24	4	150a 296 297 331 407 410	123		0038900030087
-Fond O' Foods German Butter	771	0	0	85.7	0		57.1	0	2		14		0857689001091
-General Mills Wheaties Protein Maple Almond	422	34.4	43.8	15.6	9.4	9.4	6.2	359	4		64		0016000224636
+Fond O' Foods German Butter	771	0	0	85.7	0		57.1	0	2		14		0857689001091	tbsp:14
+General Mills Wheaties Protein Maple Almond	422	34.4	43.8	15.6	9.4	9.4	6.2	359	4		64		0016000224636	cup:64
 Gerber Cherry banana vanilla	54	1.4	13.4	0.4	9.2	1.9	0.1	5	4	428 440			0015000081096
 General Mills Maple Cheerios Cereal	393	7.1	78.6	5.4	32.1	7.1	0	446		340	28		0016000140240
 Danone GetPRO Chocolate Flavour	51	6.1	3.4	1.4	2.6		1	79	-		330		5060360507651
-Dole Peaches in strawberry flavored gel	81	0	19.5	0	17.9	0.8	0	24	4	296 297 331 407 410	123		0038900033262
-Gefen Chunk light tuna	89	23.2	0	0	0	0	0	375	3		56		0710069113602
+Dole Peaches in strawberry flavored gel	81	0	19.5	0	17.9	0.8	0	24	4	296 297 331 407 410	123		0038900033262	cup:123
+Gefen Chunk light tuna	89	23.2	0	0	0	0	0	375	3		56		0710069113602	cup:224
 General Mills And golden grahams cereal	450	5	85	3.8	30	5	0	750	-				0016000498167
 Ito En Matcha Genmaicha Tea	0	0	0	0	0			8	1		240	1	0835143010544
-R.R.J. Brokerage Old jerusalem style gefilte fish	128	14.9	10.6	3.2	8.5	0	0	671	4	407 410 415	47		0071956210270
-Rickland Orchards Frozen Greek Yogurt Gelato	155	11.3	21.6	3.6	17.5	5.2	2.1	82	4	322 407 410 412 415 440	97		0819944010217
-General Mills Chex Mix	429	8.2	75.5	12.2	8.2	4.1		1143	4	150c 160c 170 262 297 321 339 500 627 631	49		0016000476738
+R.R.J. Brokerage Old jerusalem style gefilte fish	128	14.9	10.6	3.2	8.5	0	0	671	4	407 410 415	47		0071956210270	piece:47
+Rickland Orchards Frozen Greek Yogurt Gelato	155	11.3	21.6	3.6	17.5	5.2	2.1	82	4	322 407 410 412 415 440	97		0819944010217	unit:97
+General Mills Chex Mix	429	8.2	75.5	12.2	8.2	4.1		1143	4	150c 160c 170 262 297 321 339 500 627 631	49		0016000476738	pouch:49
 General Mills Creamy Peanut Butter & Dark Chocolate Bars	525	20	27.5	45	5	10	8.8	175	4	322			0016000170728
-Georgia's Stuffed Baby Bella Mushrooms Artichoke, Spinach & Cheese Blend	111	7.8	3.3	7.8	2.2	1.1	5	178	4	202 235 460	90		0070475657146
+Georgia's Stuffed Baby Bella Mushrooms Artichoke, Spinach & Cheese Blend	111	7.8	3.3	7.8	2.2	1.1	5	178	4	202 235 460	90		0070475657146	cap:30
 Gerber Puffs Peach (Crawler)	357	0	85.7	0	14.3		0	0	4	306 322			0015000045258
-Gerber Soothe’n’chew teething sticks imp	333	0	73.3	0	13.3			133	4	306 322 422 500	15		0015000046187
+Gerber Soothe’n’chew teething sticks imp	333	0	73.3	0	13.3			133	4	306 322 422 500	15		0015000046187	teething stick:15
 Gerber Truly tropical blend fruit & veggie melts	429	14.3	85.7	0	57.1		0	143	4	428			0015000047900
 Parent's Choice Gentle Premium Infant Formula Milk-Based Powder with Iron	100	2.3	10.8	5.3	0	0	0	1120	-				0194346038633
 Crystal Geyser Water	0	0	0	0	0	0	0		1				0075140325030
@@ -802,25 +802,25 @@ Gedik Çok Tahıllı Çıtır Piliç Fileto	274	14	16.7	16.3	0		2.8		4	262 500	1
 Gefen Red Beets	32	1.6	5.6	0	4.8	1.6	0	0			125		0710069011014
 General mills cocoa puffs great chocolatey taste	389	5.5	86.1	5.5	35	5.8	0.8	342	4	392 500	36		0016000151291
 Gold Peak Georgia Peach Tea	25	0	6.5	0	6.3	0	0	6	4	330	524		0049000067934
-D'gari Gelatin dessert	385	15.4	84.6	0	84.6	0	0	77	4	127 133 296 330 428 950 955	13		0735257013175
+D'gari Gelatin dessert	385	15.4	84.6	0	84.6	0	0	77	4	127 133 296 330 428 950 955	13		0735257013175	tbsp:13
 Edeka Bio Geflügelwiener	224	14	1.3	18	0.5		6.6	800	-				4311501048818
 General mills cereal mix muddy buddies mint chocolate ounce	423	3.9	76.9	11.5	38.5	3.9	7.7	254	4	321 322 500	26		0016000118553
 German White Djath	255	8	4	23	4		0.9	983	-				4008960203666
 Geyer Freres Premium French Soda	38	0	9.2	0	9.2			0	4	330 444	240	1	0647613000371
-Pesto genovese	307	3.3	10	30	6.7	3.3	3.3	1120	3	575	30		0048176840013
+Pesto genovese	307	3.3	10	30	6.7	3.3	3.3	1120	3	575	30		0048176840013	tbsp:15
 Bechtle Traditional German Egg Noodles Broad Noodles	364	12.5	69.6	2.7	0.8	3.6	0.7	18			57		0658842652170
-Bettergoods Tiramisu Gelato	220	4.1	29.3	8.9	26	0	6.5	49	-		123		0194346067220
+Bettergoods Tiramisu Gelato	220	4.1	29.3	8.9	26	0	6.5	49	-		123		0194346067220	cup:184.4
 Clever Pesto Alla Genovese	405	4.5	4.1	41	1.9		5.4	1101	-				9008684048395
 Jell-O Gelatin Dessert, Lemon	364	9.1	86.4	0	86.4		0	554	4	102 110 297 320 331 355 428	22		0043000200551
-General Mills Boo Berry	390	4.9	85.4	3.7	26.8	2.4		439	-		41		0016000238558
-General Mills Cinnamon Toast Crunch Bar	348	7.6	63.6	9.1	18.2	4.5	3	424	-		66		0018000109784
+General Mills Boo Berry	390	4.9	85.4	3.7	26.8	2.4		439	-		41		0016000238558	cup:31.5
+General Mills Cinnamon Toast Crunch Bar	348	7.6	63.6	9.1	18.2	4.5	3	424	-		66		0018000109784	package:66
 German cooked sausages selection	270	12.3	0.5	25.9		0.5		21	4	250 251 262 300 301 331	100		00494908
 Concept+ Sports Protein Coffee Classic Coffee Geschmack	369	73	7.7	4.5	3.9	1.9	3.1	530	-		30		4061289011794
 GENUSS WELT feinster Hummus Pikant	295	6.9	14.4	22.3	3.2		2	590	-		100		42515388
 Gelatelli Ice Cream Stick	302	0.9	22.8	19.5					-				20301408
 Gelatina art Lala	8	1.8	0.3	0			0	17	-				7501020565058
 General Mills Cookies and cream	438	3.1	75	14.1	31.2	0	6.2	375	-				0016000308138
-General Mills Fruit By The Foot	381	0	81	4.8	47.6		2.4	238	-		21		0016000234048
+General Mills Fruit By The Foot	381	0	81	4.8	47.6		2.4	238	-		21		0016000234048	roll:21
 General Mills Pj masks midnight berry with marshmallows cereal	378	5.4	86.5	2.7	32.4	2.7	0	514	-				0016000184336
 General Mills Trix treats	417	4.2	75	14.6	37.5	0	6.2	312	-				0016000173637
 Gentlease Toddler Nutritional Drink	500	13.9	52.8	27.8	16.7	2.8	11.1	194	-				0300875129036
@@ -831,16 +831,16 @@ Senor Rico Gelatin Snack	30	1	5.1	0	5.1		0		-				0097928110133
 Sisterto Vital Gebäck Sonnenblumenkerne + Korinthen	448	11.6	51.2	26.9	11.2	7.9	3.3		-		100		4069365725597
 Skittles gelatin Wildberry	389	5.6	88.9	0	88.9		0	389	-				0072392018130
 Talenti Mini Gelato Bars	218	3.6	24.5	12.7	20	1.8	6.4	59	-				0186852001669
-Bettergoods Lemon Raspberry Parfait Gelato	171	0.8	34.1	2.8	29.3		2.4	8	-		123		0194346067237
+Bettergoods Lemon Raspberry Parfait Gelato	171	0.8	34.1	2.8	29.3		2.4	8	-		123		0194346067237	cup:186.4
 Danone Gervais petit suisse	137	9.2	3.7	9.5	3.7		6.7		-		60		0035061451652
-Gu Raberry lemonade energy gel	312	0	71.9	0	21.9			172	-		32		0769493104649
+Gu Raberry lemonade energy gel	312	0	71.9	0	21.9			172	-		32		0769493104649	packet:32
 Carte d'Or Soft & Crunchy Gelato Variegato al Cacao	216	3.4	34	6.3	26	3.4	5.4	79	-		100		8721274818840
-Clover Valley (Dollar General) Apple Cinnamon Fruit & Grain Bar	378	5.4	67.6	8.1	32.4	8.1	2.7	270	-		37		0030700753531
-Enervit Carbo Gel C2:1	267	0	66.7	0	26.7				-		60	1	8007640866258
+Clover Valley (Dollar General) Apple Cinnamon Fruit & Grain Bar	378	5.4	67.6	8.1	32.4	8.1	2.7	270	-		37		0030700753531	bar:37
+Enervit Carbo Gel C2:1	267	0	66.7	0	26.7				-		60	1	8007640866258	gel:60
 Gelatelli Açaí Banana	148	0.4	32	1.8	27	1.1	0.9	47	-				4335619418981
-Gelsons Dark Chocolate	607	7.1	35.7	46.4	25	10.7	28.6	0	-		28		0092163089718
-General Mills k pop demon hunters Cinnamon toast crunch	415	4.9	80.5	9.8	29.3	4.9		561	-		41		0016000237872
-Genius Gourmet Creamy Peanut butter Chocolate	581	32.3	16.1	45.2	3.2	6.5	32.3	210	-		31		0850027900940
+Gelsons Dark Chocolate	607	7.1	35.7	46.4	25	10.7	28.6	0	-		28		0092163089718	bar:84.1
+General Mills k pop demon hunters Cinnamon toast crunch	415	4.9	80.5	9.8	29.3	4.9		561	-		41		0016000237872	cup:41
+Genius Gourmet Creamy Peanut butter Chocolate	581	32.3	16.1	45.2	3.2	6.5	32.3	210	-		31		0850027900940	bar:31
 Geonh Theoni Extra Virgin Olive Oil	800	0	0	93.3			13.3	0	-		15	1	5202631111420
 Géant Vert Maïs extra croquant	77	2.4	11.8	1.7	7.4	2.5	0.4		-		80		12544743
 Volpi Fontina Cheese and Genoa Salami	423	21.2	1.8	35.3				1393	-		57		0765171235926
@@ -848,7 +848,7 @@ Iced Gem Biscuits	423	6.7	83.3	7.3	40	2.3	7.3	290	-				4800129181002
 Peaches strawberry gel	82	0	16.4	0	13.9	0.8	0		-				4099100154375
 General mills	429	6.1	73.5	12.2	10.2	4.1	2	809	-				0016000476752
 Geramont	243	18	0.5	19	0.5		13	1700	-		30		0131903740011
-Bear Gently baked mango	317	3	71	0.6	57	8	0.3	28	3		25		5060139436687
+Bear Gently baked mango	317	3	71	0.6	57	8	0.3	28	3		25		5060139436687	bag:25
 Lidl W Dulano BAVARIAN HAMT MADE IN GERMANY CONTAINS 6	103	20	1	2	0.9	0.5	0.8	600	4	250 261 301 326 450	100		20753733
 Italiamo Pesto alla genovese	402	6.2	4.1	39.7	3.2		5.6	1000	4	270 300	100		4056489202974
 Genius Tiger bloomer	212	4.2	41	5.5	2	15.9	0.5	415	4	464 920	80		5060746961299
@@ -884,42 +884,42 @@ Fulfil White Chocolate Cookies & Cream Geschmack	360	32.5	35	13.8	1.2	7.2	7	28	-
 The Deli PEEL HERE deli GERMAN SMOKED HAM Gently cooked, sm	161	19	1	9	1	0	3.6	652			100		4061459743180
 Gentleness Farm Keifer protein Mango	82	9.5	10.6	0.2	9.1		0.1	44	4		160		5391508961760
 German Smoked Cheese with Ham Slices	299	21	2	23	0.9	0.5	15	680	4	250 301 331 340 450 452			4088600046594
-Gelatelli Cornish Clotted Cream Soft Scoop Ice Cream	214	3	22.3	12.5	19.8			91	-		44		4335619369900
-Sainsbury's German Pizza Pepperoni	446	15.5	4	41	2.5		16	1140	4	160c 301 392	20		00497138
+Gelatelli Cornish Clotted Cream Soft Scoop Ice Cream	214	3	22.3	12.5	19.8			91	-		44		4335619369900	scoop:44
+Sainsbury's German Pizza Pepperoni	446	15.5	4	41	2.5		16	1140	4	160c 301 392	20		00497138	slice:3.3
 Tamara Gelée de pommes	242	0.5	60	0.5	60	0.5	0.1	4	-		100		2006050183807
 Waitrose German Cambozola	434	13.5	0.5	42	0.5		25.4	688	-				5000169663905
-Primo Taglio Genoa salame	353	21.2	3.5	28.2	0	0	10.6	1517	4	250 251 392	28		0021130153138
+Primo Taglio Genoa salame	353	21.2	3.5	28.2	0	0	10.6	1517	4	250 251 392	28		0021130153138	slice:7.1
 Kotanyi Oregano gerebelt	51	3.3	4.7	0.9	1.9	5.5	0.2	32	1				9001414015421
-peeled Snacks Gently Dried Fruit Mango	321	3.6	75	0	53.6	3.6	0	0	1		28		0185889000126
+peeled Snacks Gently Dried Fruit Mango	321	3.6	75	0	53.6	3.6	0	0	1		28		0185889000126	bag:28
 Genius Toastie	258	1.8	45	5.4	3.7	8.5	0.4	396	4	415 422 464	33		5060195907374
-General Mills Creme Caramel Flan Snack Cups	133	3.5	23.9	2.7	21.2	0	1.3	80	4	407 410 415	113		0073491024015
+General Mills Creme Caramel Flan Snack Cups	133	3.5	23.9	2.7	21.2	0	1.3	80	4	407 410 415	113		0073491024015	snack cup:113
 Great Lakes Gelatin Collagen Hydrolysate	375	91.7	0	0	0	0	0	0			12		0322654002361
 Hengstenberg Gewürzgurken, scharf-würzig	38	0.8	7.3	0.5	7.1	0.5	0.1	800	3		30		4008100141605
 Kalnik Gegarter Schweinbauch, geräuchert	231	19.4	0.9	16.6	0.8		6.4	1000	4	250 301			4009238002561
 Milka Schokolade Weihnachts-Geschenk	540	5.6	57	32	53	1.7	17	124	4	471 500 501 503 524			7622201139568
-the Tasmanian Honey Genuine Tasmanian Leatherwood Honey	70	0	17	0	17	0	0	2			20		9314488103506
+the Tasmanian Honey Genuine Tasmanian Leatherwood Honey	70	0	17	0	17	0	0	2			20		9314488103506	tbsp:20
 General Mills Cinnamon sweetened rice cereal	429	5.4	82.1	8.9	21.4	3	1.8	607	4				0016000148833
-General Mills Game Up Sports Chews Power Punch	321	0	85.7	0	50	0	0	254	4	296 330 331 440 903	28		2000000028494
+General Mills Game Up Sports Chews Power Punch	321	0	85.7	0	50	0	0	254	4	296 330 331 440 903	28		2000000028494	pouch:28
 Hackney Gelato Pistachio Gelato	182	3.6	21	7.7	14	0	3.3	136	4	140 407 410 412 471		1	5060540310729
 Puffins Getrocknete Ananas	380	3	87	0.5	85	7.9	0.1	4	1		40		5901685101875
-Whole Foods Market Raspberry Cheesecake Italian Gelato	200	2	30	7	27	0	6	45	4	330 410 412 440	100		0099482480240
+Whole Foods Market Raspberry Cheesecake Italian Gelato	200	2	30	7	27	0	6	45	4	330 410 412 440	100		0099482480240	cup:150
 50 Pistazien Kerne geschält	605	27	10	49	5.6	7.6	6.3	12	1				4061458141345
 Applegate Organics Uncured Genoa Salami	357	25	3.6	25	0	0	10.7	1500	4		28		0025317656009
 Bakers Corner Orange gelatin dessert	381	4.8	90.5	0	90.5	0	0	429	4	428			4099100107579
 Casey's General Store Iced Sugar Cookie w/ Sprinkles	451	2.8	66.2	19.7	43.7	1.4	9.9	239	4	102 110 129 133 202 322 330 406 412 414 440 450 452 500 570	71		0098437101223
-Clif Shot Energy Gel	294	0	70.6	0	35.3	2.9	0	176	4	332	34		0722252176226
+Clif Shot Energy Gel	294	0	70.6	0	35.3	2.9	0	176	4	332	34		0722252176226	packet:34
 Crystal Geyser Flavored blended juice beverage	35	0	8.7	0	7.6			0	4		355	1	0654871001132
 Gefen Ketchup	133	0	33.3	0	26.7	0	0	1000	3	260			0710069123106
-Geisha Mandarin Oranges, Whole Segments in Light Syrup	64	0	15	0	13.6	0	0	0	3	330	140		0071140401309
-Gelson’s Home Style Tortilla Chips	500	7.1	53.6	28.6					3		28		0023631111952
-General Mills Apple Cinnamon Chex Cereal	429	4.8	83.3	8.3	23.8	4.8		571	4		42		0016000178243
+Geisha Mandarin Oranges, Whole Segments in Light Syrup	64	0	15	0	13.6	0	0	0	3	330	140		0071140401309	cup:280
+Gelson’s Home Style Tortilla Chips	500	7.1	53.6	28.6					3		28		0023631111952	chip:3.5
+General Mills Apple Cinnamon Chex Cereal	429	4.8	83.3	8.3	23.8	4.8		571	4		42		0016000178243	cup:42
 General Mills Cheerios Oat Crunch Berry	407	7.4	77.8	9.3	20.4	5.6	0.9	426	4	150c 340 392 500			0016000189140
 General Mills Cinnamon Chex Cereal	400	3.3	80	8.3	20	3.3	0	600	4		30		0016000487895
 General Mills Franken berry	390	4.9	85.4	3.7	26.8	0	0	464	4	129 296 330 339 428			0016000178199
 General Mills Honey nut sweetened whole grain oat cereal with	393	7.1	78.6	3.6	32.1	7.1	0	581	4	340	28		0016000483668
 General Mills Kix cereal family size	400	7.5	85	2.5	10	10	0	550	3	500	30		0016000625709
-General Mills Steam Crisp Extra Sweet Niblets	63	2.1	12.6	1.1	5.3	2	0	200	3		95		0020000108216
-Georgia Grinders Hazelnut Butter	190	4	5	19	1	3	1.5	28	3		30		0851031005263
+General Mills Steam Crisp Extra Sweet Niblets	63	2.1	12.6	1.1	5.3	2	0	200	3		95		0020000108216	cup:190
+Georgia Grinders Hazelnut Butter	190	4	5	19	1	3	1.5	28	3		30		0851031005263	tbsp:15
 Georgia Sourdough Rosemary Olive Oil Crackers	429	10.7	64.3	12.5	3.6	3.6	0	536	3		28		0850012544012
 Gerber Apple	62	0	12.4	0	9.7	0.9	0	4425			113		01563003
 Germinal Sfogliatina bio crema cacao	544	7	51	34	22	3.1	12	440	4				8001091003187
@@ -930,28 +930,28 @@ Mocha Genius Smoothie	44	0.7	7.4	1.7	5.1	0.7	1.4	30	3		296	1	0856314005268
 Natur pur Pesto alla genovese	356	6.4	5.4	34	1.7	1.6	6.4		3	270 392			9100000447032
 Nutrex Hawaii Bioastin Hawaiin Astaxanthin 12MG - 120 Gel Caps	4	0	0	0.4	0	0	0	0	4	422 428			0732894400344
 Spar Geriebene Walnüsse	691	17	11	63	2.6	6.1	6.1	4	1				9100000048970
-Talenti Layers black raspberry vanilla gelato	236	3.6	30.7	10.9	24.6	0.9	7	51	4	322 410 412 440	110		0186852001119
+Talenti Layers black raspberry vanilla gelato	236	3.6	30.7	10.9	24.6	0.9	7	51	4	322 410 412 440	110		0186852001119	cup:165
 Tastelli Kids Apple Squeezy Fruit Gel	40	0	11	0	7	3	0	40	4	1200 327 330 331 406 410 415 418	100		0324545337026
 Tastelli Kids Mango Squeezy Fruit Gel	40	0	11	0	7	3	0	48	4	1200 327 330 331 406 410 415 418	100		0834055368033
 Wilton Neon gel food color set	400	0	85.7	7.1	77.1	2.9	4.3		4	102 127 133 202 211 330 422		1	0070896124258
 Wismettac Asian Foods Sukoyaka Genmai	352	5.6	77.8	2.8	0	5.6	0	0	1		54		0074410010775
-general Mills Honey nut Cheerios treats	417	4.2	70.8	14.6	37.5	4.2	6.2	354	4	100 150c 322 340 420 422 428 502	24		01609875
+general Mills Honey nut Cheerios treats	417	4.2	70.8	14.6	37.5	4.2	6.2	354	4	100 150c 322 340 420 422 428 502	24		01609875	bar:24
 Aldi Geflügel-Bratwurst, gewürzt, im Schafsaitling, frisch, zum Braten	128	17.2	0.5	6.4	0.5	0	2.2	560	4	300 331	60		4068264030726
 Manischewitz Sweet gefilte fish	67	5	11.7	0	5	0	0	517	4	340 407 410	60		0072700100816
 Yehuda Gelfilte fish sweet no msg	118	5.9	11.8	5.9	5.9	2	1	471	4	407	51		0073490152924
 Delhaize Gerookte Zalm - Saumon Fumé Räucherlachs (Salmo Salar)	170	24	0.5	8	0.5		1.2	983	-		100		5400119591485
-Gelatelli Panna Cotta Frozen Dairy Dessert, Berry	328	3	31.3	20.9	22.4	3	13.4	22	4	322 330 410 412 471	67		20548438
+Gelatelli Panna Cotta Frozen Dairy Dessert, Berry	328	3	31.3	20.9	22.4	3	13.4	22	4	322 330 410 412 471	67		20548438	bar:67
 Gen V Organic Grape Tomatoes	19	0.9	2.5	0.3	2.5	1.2	0.1	3	1				0628938000109
 Gentile Spaghetti	346	14	69	1.5	4	4	0.5	4	1		100		8033874020081
-Khong Guan Biscuit Factory Fancy Gems	433	6.7	83.3	8.3	23.3	0	5	183	4	102 127 132 223 503	30		0084501032319
+Khong Guan Biscuit Factory Fancy Gems	433	6.7	83.3	8.3	23.3	0	5	183	4	102 127 132 223 503	30		0084501032319	biscuit:1.4
 Pfanni Gekochter Kloß Teig, Der Feine	100	1.6	21	0.5	1.7	1	0.1	360	4	300 330 412			4000400130792
-Siviero Maria Vanilla gelato	209	3.7	27	9.4	26	0	8	60	4	401 410 471	80		8006922079188
-Valsoia Almond Milk Dairy Free Gelato Mini Bars Dipped In Chocolate	300	2	32	20	26	4	14	20	4	322 407 410 412 471 477	50		0813973020070
+Siviero Maria Vanilla gelato	209	3.7	27	9.4	26	0	8	60	4	401 410 471	80		8006922079188	cup:80
+Valsoia Almond Milk Dairy Free Gelato Mini Bars Dipped In Chocolate	300	2	32	20	26	4	14	20	4	322 407 410 412 471 477	50		0813973020070	bar:50
 Gefen Prune Juice, Prune	75	0.8	17.1	0	9.6	0.4	0	4	1		240		0710069127401
-General Mills Cinnamon Toast Crunch Soft Baked Oat Bars	407	3.7	70.4	14.8	25.9	11.1	5.6	315	4	322 392 422 500	27		0016000200937
-General Mills Hamburger Helper Beef Pasta Twin Pack	353	11.8	73.5	1.5	2.9	2.9	0	1740	4	150c	34		0016000419773
-General Mills Mott's Assorted Fruit Flavored Snacks 10 Count	348	0	82.6	0	43.5			130	4	296 330 331 440 903	23		0016000442627
-General Mills Toast crunch sugar cookie sweetened whole wheat and rice cereal	419	6.5	80.7	9.7	29	3.2	0	590	4	321 322 339	31		0016000143913
+General Mills Cinnamon Toast Crunch Soft Baked Oat Bars	407	3.7	70.4	14.8	25.9	11.1	5.6	315	4	322 392 422 500	27		0016000200937	bar:27
+General Mills Hamburger Helper Beef Pasta Twin Pack	353	11.8	73.5	1.5	2.9	2.9	0	1740	4	150c	34		0016000419773	cup as pkgd:102
+General Mills Mott's Assorted Fruit Flavored Snacks 10 Count	348	0	82.6	0	43.5			130	4	296 330 331 440 903	23		0016000442627	pouch:23
+General Mills Toast crunch sugar cookie sweetened whole wheat and rice cereal	419	6.5	80.7	9.7	29	3.2	0	590	4	321 322 339	31		0016000143913	cup:41.3
 Gerber Grain & grow Oatmeal Banana Cereal imp	400	6.7	73.3	6.7	13.3	6.7	0	67	1		15		0015000210151
 Gerber Lil' Bits Whole Wheat Apple Blueberry Cereal (Crawler)	60	1	12	0.5	3	1	0	10	4	322 340	15		0015000070335
 Marks & Spencer Topper Get Going Berry Boost	476	18	30	28	22	16	2.8	52	1				29308354
@@ -962,7 +962,7 @@ Beckmann’s german farm bread Bread	242	8.9	48.9	0	0	6.7	0	384	3		45		073734900
 Bon Gelati Amarena Eis	193	2.3	28.9	7.5	24.6	0.2	6.6	20	4	322 330 331 412 471			40896656
 BonÀrea Gelatina sabor cola	74	0	20.2	0	18.3		0	120	-				8413585017882
 Bowl and Basket General Tsao Stir Fry Sauce	133	0	33.3	0	26.7	0	0	767	4	150c 202 330	30	1	0041190089468
-Carbs Fuel Energy Gel - Original	364	0	90.9	0	52.7	0		191	4	330 331	55	1	0860010908105
+Carbs Fuel Energy Gel - Original	364	0	90.9	0	52.7	0		191	4	330 331	55	1	0860010908105	packet:55
 Chef Select Gegrillte Artischocken / Artichauts Grillés	343	1.9	4	34.9	1.6	2.5	3	400	3	300 330			4056489486060
 Conagra Brands Snack Pack Lemon Lime Juicy Gels	0	0	1.1	0	0	0	0	38	4	102 133 330 355 407 415 955	92		0027000554715
 Coral Reef Juice Small Batch Orange Juice Gently Pasteurized From The Sweetest Oranges	46	0.8	10.8	0	9.2		0	0	1				0016300133102
@@ -972,23 +972,23 @@ Dole Wiggles Gels - Orange	57	0.8	13	0	13	0	0	4070	4	160a 407 410	123		003890003
 Earth's Best Organic Gentle Infant Formula with Iron	67	1.3	7.2	3.5	6.9		1.5	20	4	161b 304 322	150	1	0023923101074
 Edeka Herzstücke Gemüse-Mischung Asiatische Art	66	2.6	12.3	0.5	3.4	1	0.1	12	1		250		4311501656198
 Edeka Pecorino Romano gerieben	406	25	0	34	0		23	1880	3				4311501141571
-Gefen Chicken noodle soup cup	462	7.7	63.1	20	1.5	0	9.2	1846	4	296 627 631	65		0710069061323
+Gefen Chicken noodle soup cup	462	7.7	63.1	20	1.5	0	9.2	1846	4	296 627 631	65		0710069061323	cup:65
 Gendey Babies Kosher Dill	18	0	3.6	0	0		0	1052	4	433	28		0041660001723
-General Mill's Sweetened whole grain oat cereal flavored with peanut butter & cocoa	400	10	70	13.3	26.7	6.7	3.3	633	4	150c 340	30		0016000359932
-General Mills 16 Count Fruit Flavored Variety Pack	357	0	85.7	7.1	50	0	3.6	357	4	110 129 133 296 330 331 406 407 410 415 422 440	14		0016000147058
+General Mill's Sweetened whole grain oat cereal flavored with peanut butter & cocoa	400	10	70	13.3	26.7	6.7	3.3	633	4	150c 340	30		0016000359932	cup:40
+General Mills 16 Count Fruit Flavored Variety Pack	357	0	85.7	7.1	50	0	3.6	357	4	110 129 133 296 330 331 406 407 410 415 422 440	14		0016000147058	roll:14
 General Mills Apple Cinnamon toast cruch	415	4.9	80.5	9.8	29.3	4.9	0	585	4	150a 321 322 339			0016000180390
-General Mills Blueberry Chex	425	5	82.5	8.8	20	2.5	0	575	4		40		0016000492349
+General Mills Blueberry Chex	425	5	82.5	8.8	20	2.5	0	575	4		40		0016000492349	cup:40
 General Mills Cheeseburger macaroni meal	353	8.8	73.5	1.5	8.8	2.9	0	1853	4	330	34		0016000402126
 General Mills Churros cinnamon toast crunch breakfast cereal imp	439	7.3	78	11	24.4	9.8		561	4	322 339	41		0016000145115
 General Mills Franken Berry Halloween Breakfast Cereal	388	5.4	86.1	4	25.9	3.7	0.5	459	4	129 296 330 339 428	41		0016000275829
 General Mills Fruity Lucky Charms	389	5.6	86.1	4.2	33.3	5.6	0	583	4	129 133 296 330 339 428	36		0016000173187
 General Mills Golden Grahams Cereal	375	5	85	5	30	5	0	725	4	500	40		0016000122246
-General Mills Gushers Flavor Mixers	355	0.1	84.9	0.6	78.6	0.2	0.3	3	4	110 129 406 407 415 422	31		0016000515284
+General Mills Gushers Flavor Mixers	355	0.1	84.9	0.6	78.6	0.2	0.3	3	4	110 129 406 407 415 422	31		0016000515284	piece:2.6
 General Mills Lucky Charms Instant Oatmeal	359	7.7	76.9	5.1	30.8		0	295	4	129 133 150c 428			0016000179455
 General Mills Wicked Elphaba Caramel Apple	389	5.6	86.1	4.2	30.6	5.6	0	472	4	133 500	36		0016000232464
 Genova Mediterranean Tuna Bowl Lentil & Grain	132	11.4	14.1	3.2	1.8	2.3	0.7	432	4	412	220		0048000132666
-Gerber Apple Chicken Power Blend	88	0.9	14.2	2.7	8	0.9	0.4	13	1		113		0015000073596
-Gerber Apple Strawberry Blueberry Oatmeal Cereal	62	0.9	12.4	0.9	6.2	0.9		4	1		113		0015000076177
+Gerber Apple Chicken Power Blend	88	0.9	14.2	2.7	8	0.9	0.4	13	1		113		0015000073596	tub:113
+Gerber Apple Strawberry Blueberry Oatmeal Cereal	62	0.9	12.4	0.9	6.2	0.9		4	1		113		0015000076177	tub:113
 Gerber Baby food nd foods apple strawberry banana gmo	27	0	6.6	0	5.3	0.4	0		1				0015000076092
 Gerber Grain & grow Puffs Fig Berry	25	0	6	0	1	0	0	0	4	260 306 322	7		0015000045616
 Gerber Green Bean imp	25	1.4	3.2	0.2	2.5	2.2	0	4	1				0015000076016
@@ -996,5 +996,5 @@ Gerber Lil Crunchies snack for baby	500	0	57.1	28.6	0	0	0	500	4	306			0015000048
 Gerber Mango (Sitter)	80	1	19	0	14	1	0	5	1		113		0015000076870
 Gerber Multigrain Cereal (Sitter)	400	6.7	73.3	6.7	20	6.7	0	33	1	340	15		0015000070526
 Gerber Organic Lil' Crunchies White Cheddar Broccoli	210	6	28	8	1		1	2400	4				0015000049010
-Gerber Pear Pineapple (Sitter)	70	0	17	0	12	2	0	0	1		113		0015000076757
+Gerber Pear Pineapple (Sitter)	70	0	17	0	12	2	0	0	1		113		0015000076757	tub:113
 Gerber Probiotic Oatmeal Banana Baby Cereal	400	6.7	80	6.7	13.3	6.7	0	67	1	340	15		0015000070083

@@ -1,8 +1,8 @@
 Lactantia Half & Half Cream / Crème à café	20	0.5	1	1.5	1	0	1	10	4	331 407 410	15	1	0068200511146
 Selection Half-Salted Butter	700	1	0	80	0	0	50	350	2				0059749894791
-Land O'Lakes Half Sticks Butter	714	0	0	78.6	0		50	643	2		14		0034500151351
+Land O'Lakes Half Sticks Butter	714	0	0	78.6	0		50	643	2		14		0034500151351	tbsp:14
 Warburtons Half & Half Medium	248	9.9	43.7	2.7	2.7	4.2	0.7	370	4	282 300 471 472e	40		5010044008615
-Land o lake Half And Half Creamer	40	1	1	3	1	0	2	15	1	331	30		0034500632027
+Land o lake Half And Half Creamer	40	1	1	3	1	0	2	15	1	331	30		0034500632027	tbsp:15
 Silk Half & Half	133	0	6.7	10	0	0	10	133	4	1100 306 418 500	15	1	0036632075918
 Campina Halfvolle Melk	49	3.7	4.9	1.5	4.9	0	1	51	1		200	1	5410438046443
 Hovis Sourdough seeded sliced half cob	269	10.3	44.5	5	1.9	2.8	0.4	1	3		100		5010003070752
@@ -14,13 +14,13 @@ Morrisons White Sourdough - Sliced Half Boule	247	7.8	46.4	2.3	2.7	4.9	0.3	300	3
 Lactantia Half & Half Cream	133	2.7	6.7	10	6.7		6.7	67	-				0068200032153
 Natrel Crème à café Half & Half	133	2.7	6.7	10	6.7		6.7		-				0064420663115
 Sainsbury's Taste The Difference White Sourdough Half Bloomer	266	9.2	48.9	3.3	1.5	2	0.4	374	3	300	100		00252751
-Simply Nature Organic Half and Half	133	3.3	3.3	11.7	3.3		6.7	33	1		30		4099100271577
+Simply Nature Organic Half and Half	133	3.3	3.3	11.7	3.3		6.7	33	1		30		4099100271577	tbsp:15
 Jumbo Halfvolle melk	47	3.7	4.6	1.6	4.6	0		39	-		250	1	8717228611711
 Emporium Half fat mature cheddar	273	32.7	0.1	15.8	0.1	0	9.9	661	3				4088600278612
 Horizon Organic Half and Half	133	3.3	3.3	10	3.3		6.7	50			30	1	0742365216701
 Organic Valley Grassfed Half & Half	133	1.7	3.3	11.7	3.3	0.6	6.7	33	1		30	1	0093966006896
 AriZona Diet Half & Half Iced Tea Lemonade	3	0	0.6	0	0.3	0	0	0	4	296 330 414 955	240	1	0613008730444
-Cooperative Regions Of Organic Producer Pools Half & half ultra pasteurized	133	3.3	3.3	11.7	3.3	0	6.7	33	1		30	1	0093966510522
+Cooperative Regions Of Organic Producer Pools Half & half ultra pasteurized	133	3.3	3.3	11.7	3.3	0	6.7	33	1		30	1	0093966510522	tbsp:15
 Sara Lee White Bread Half Loaf	250	7.1	46.4	3.6	10.7	3.6	0	446	4	200 282 322 330 472e	28		0072945766105
 Arnold Palmer LITE Half & Half Iced Tea Lemonade	24	0	5.6	0	5.3	0	0	0	4	330 955	340	1	0613008725914
 Alpro Not Milk Halfvol / Demi Plantaardig - Végétal	44	0.7	5.6	1.8	0	1	0.3	43	4	322 340 418	100		5411188135005
@@ -28,53 +28,53 @@ Ben & Jerry's Half Baked	267	4.2	32	13	26	1.3	8.1	79	4	322 407 412 500	87		87113
 Dairyland Lactose Free Half and Half	133	3.3	6.7	10	6.7	0	6.7	100	-		15	1	0066800100678
 Island Farm Half and Half Cream	133	2.7	6.7	10	6.7		6.7		-		15	1	0057726001347
 Dairyland Organic Half And Half Cream	133	3.3	6.7	10	6.7	0	6.7	33	-		15	1	0068700103698
-Nestlé Parlour Vanilla Caramel Half Dipped Bars	200	2.5	23.8	10	20	0	7.5	81	-		80	1	0055000210966
-Arizona Classic Half & Half Iced Tea Lemonade	23	0	5.9	0	5.4			3	4	330 414 445 950 955	355		0613008719302
-AriZona Arnold Palmer Lite Half & Half Iced Tea Lemonade	24	0	5.9	0	5.6			1	4	330 414 445 950 955	340		0613008720858
-Great Value Half & Half	133	3.3	3.3	10	3.3	0	6.7	50	1	331	30	1	0605388187154
-Ben & Jerry's Half baked froyo	181	4.7	35.4	2.8	23.6	0.8	1.6	77	4	322 410 412 500	127		0076840101535
-WinCo Half & Half	133	3.3	3.3	10	3.3	0	6.7	100	1		30	1	0070552402065
+Nestlé Parlour Vanilla Caramel Half Dipped Bars	200	2.5	23.8	10	20	0	7.5	81	-		80	1	0055000210966	barre:80
+Arizona Classic Half & Half Iced Tea Lemonade	23	0	5.9	0	5.4			3	4	330 414 445 950 955	355		0613008719302	can:710
+AriZona Arnold Palmer Lite Half & Half Iced Tea Lemonade	24	0	5.9	0	5.6			1	4	330 414 445 950 955	340		0613008720858	drink:340.2
+Great Value Half & Half	133	3.3	3.3	10	3.3	0	6.7	50	1	331	30	1	0605388187154	tbsp:15
+Ben & Jerry's Half baked froyo	181	4.7	35.4	2.8	23.6	0.8	1.6	77	4	322 410 412 500	127		0076840101535	cup:190.5
+WinCo Half & Half	133	3.3	3.3	10	3.3	0	6.7	100	1		30	1	0070552402065	tbsp:15
 Carrefour BIO BASMATI semi-complet halfvolkoren	349	8.1	74	1.8	0.5	1.7	0.6	4	1				3560071230685
 Nut Pods Half & Half Alternative Almond + Coconut	50	0	0	5	0	0	3.3	17	4	322 340 414 418	30	1	0850026212716
 Kroger Half & Half	133	3.3	3.3	10	3.3	0	6.7	100	1	331	30	1	0011110502667
 Land O Lakes Half and Half	133	3.3	3.3	10	3.3	0	6.7	50	1	331	30	1	0034500631921
-Maple Leaf Farms Roast Half Duck	214	22.4	0	12.9	0	0	4.1	494	4	325 466	85		0073981349840
+Maple Leaf Farms Roast Half Duck	214	22.4	0	12.9	0	0	4.1	494	4	325 466	85		0073981349840	third duck:85
 Sara Lee Honey Butter Bread-Half Loaf	245	7.5	48.5	1.3	11.9	4.9	0.3	65	4	200 282 322 330 466 471 472e	28		0072945613058
 Wwf Operating Half and half ultra-pasteurized	133	3.3	3.3	10	3.3	0	6.7	50			30	1	0742365003820
 Food Lion Half & Half Milk And Cream	133	3.3	3.3	10	3.3	0	6.7	83	1		30	1	0035826089571
-Land O'Lakes Mini moos creamer half half cups count	111	0	0	11.1	0	0	5.6	111	4	331 407 450 472e	9	1	0034500632799
+Land O'Lakes Mini moos creamer half half cups count	111	0	0	11.1	0	0	5.6	111	4	331 407 450 472e	9	1	0034500632799	container:9
 ripple HALF & HALF DAIRY-FREE ALTERNATIVE	133	0	0	13.3				133	4	322 412 414 418	30	1	0810029770118
 Lipton Half & Half Iced Tea Lemonade	20	0	5	0	5		0	36	4	202 330 338 385 414 452 950	500		0012000387869
 Just Ice Tea Half Tea & Half Lemonade	19	0	4.9	0	4.9			0	4	330	473	1	0195372531556
 O organics Half & Half Blend Organic Baby Spinach & Spring Mix	24	2.4	3.5	0	1.2	2.4	0	71	-				0079893161266
 Simple Truth Organic Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	33	-		30	1	0011110046352
-Organic half & half	133	3.3	3.3	11.7	3.3	0	6.7	100	1	331	30	1	0079893409849
+Organic half & half	133	3.3	3.3	11.7	3.3	0	6.7	100	1	331	30	1	0079893409849	tbsp:15
 Pâturages Halfvolle Melk	50	3.5	5.2	1.6	5.2		1.1	0	-		100		5414661001071
-Sainsbury's Taste The Difference Cracked Black Pepper White Sourdough Half Bloomers	254	9.1	46.5	3.2	1.3	1.5	0.5		-		100		00526401
+Sainsbury's Taste The Difference Cracked Black Pepper White Sourdough Half Bloomers	254	9.1	46.5	3.2	1.3	1.5	0.5		-		100		00526401	hundred grams:100
 Au Pain Doré 52664 Ciabatta Half Baguette	267	9.3	53.3	2		2.7	0	587			75		0057483526640
 President's Choice • Loblaws Smoked Half Ham 19% Meat Protien - Fully Cooked	90	19	0	1.5	0	0	0.5	830	3	267	100		0060383059200
 Ben & Jerry's Half Baked Ice Cream	234	3.7	28.7	11.7	22.9	1.1	6.9	72	4	100 160b 322 407 412 500	188	1	0058779142759
 Ben & Jerry's Peanut Butter Half Baked Non-Dairy Frozen Dessert	206	2.2	32.2	7.8	17.2	1.7	4.4	72	4	322 410 412	180	1	0058779142636
 Ben & Jerry's Peanut Butter half baked	234	4.3	28.2	11.7	21.8	1.1	6.4	106	4	100 160b 407 412 500	188	1	0058779142704
-Meat District Shaq 100% Angus Beef Half Pound Patties	256	17.2	0	19.8	0	0	7.5	66			227		0810067729093
-President's Choice Gourmet Swiss Water Process Decaffeinated Half Caff Medium Roast Fine	0	0	0	0	0	0	0	0	1		15		0060383050979
+Meat District Shaq 100% Angus Beef Half Pound Patties	256	17.2	0	19.8	0	0	7.5	66			227		0810067729093	galette:227
+President's Choice Gourmet Swiss Water Process Decaffeinated Half Caff Medium Roast Fine	0	0	0	0	0	0	0	0	1		15		0060383050979	tbsp:7.5
 Laiterie de l'Outaouais Half & Half Cream	133	2.7	6.7	10	6.7	0	0	67	4	331 407	15	1	0856451000775
 Selection Half & Half Coffee Creme	133	3.3	6.7	10	6.7	0	6.7	100	4	331 407 410	15	1	0059749993265
 Great Value Half & Half Cream	133	2.7	6.7	10	6.7	0	6.7	67	-		15	1	0628915243635
 Harmony Half & Half Cream	133	3.3	6.7	10	6.7		6.7		1				0839032001026
 Natrel Half & Half Cream	133	2.7	6.7	10	6.7		6.7	33	1		15	1	0064420320223
 Organic Meadow Organic half & half cream	133	2.7	6.7	10	6.7		6.7		-			1	0062325111137
-Trader Joe's Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	50	1		30	1	00540018
-Ben & Jerry's Half Baked Snackable Chocolate & Chip Cookie Dough Fudge Brownies	393	3.6	64.3	12.5	39.3	1.8	5.4	196	-		28		0076840002535
+Trader Joe's Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	50	1		30	1	00540018	tbsp:15
+Ben & Jerry's Half Baked Snackable Chocolate & Chip Cookie Dough Fudge Brownies	393	3.6	64.3	12.5	39.3	1.8	5.4	196	-		28		0076840002535	tbsp:14
 Dairyland Creamo Half & Half Cream 10% M.f	133	3.3	6.7	10	6.7	0	6.7	40					0068700100444
-Kicking Horse Half Ass Coffee Coffee	29	7.1	0	0				143	-		14		0629070500267
+Kicking Horse Half Ass Coffee Coffee	29	7.1	0	0				143	-		14		0629070500267	tbsp:7
 Lac Brome Lake Half Duck Confit, Fully Cooked	200	16	1	14	1	0	4.5	120	-		100		0779207001102
 Irresistibles Half Baguettes	253	9.3	52	1.3	2.7	2.7	0	507	-		75		0059749984836
 President's Choice Half & half lemonade with iced tea	48	0	11.7	0	10.9	0	0		-				0060383132057
 77 Heritage Half&Half limonade and iced tea	24	0	5.6	0	5.6	0	0	4	-		250	1	0667141000964
-Arizona Arnold Palmer Half & Half Iced Tea Lemonade	21	0	5.1	0	5.1				-		375	1	0613008766887
-Dempsters Half Loaf White	238	9.5	47.6	2.4	4.8	3.2	0.5	397	-		63		0068721081234
-Trophy Cashew Half Roasted With Sea Salt	600	16	30	48	6	8	9	360	-		50		0059966105465
+Arizona Arnold Palmer Half & Half Iced Tea Lemonade	21	0	5.1	0	5.1				-		375	1	0613008766887	cup:250
+Dempsters Half Loaf White	238	9.5	47.6	2.4	4.8	3.2	0.5	397	-		63		0068721081234	slice:31.5
+Trophy Cashew Half Roasted With Sea Salt	600	16	30	48	6	8	9	360	-		50		0059966105465	cup:150.2
 Cathedral City Half Fat Mature Cheddar	143	14.1	0.5	9.6	0.5	0.5	2.7	149			68		00389457
 The Foodie Market Walnut halfs	696	14.7	3.3	68.5	2.6	3.5	7.5		-				4088600560236
 O Organics Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	33			30	1	0079893122458
@@ -90,7 +90,7 @@ H-E-B Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	100			30	1	0041220781416
 Lucerne Dairy Farms Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	0	1	331	30	1	0021130070923
 Arizona Half & Half, Iced Tea & Mango	21	0	5.8	0	5.4	0	0	4	4	330 950 955	240	1	0613008725853
 Darigold Half & Half	133	3.3	3.3	10	3.3		6.7	60	1		30	1	0026400227809
-Earthbound Farm Organic Half & Half Baby Spinach Bay Argula	32	2.8	3.5	0.4	1.4	2.1		0	1		142		0032601901868
+Earthbound Farm Organic Half & Half Baby Spinach Bay Argula	32	2.8	3.5	0.4	1.4	2.1		0	1		142		0032601901868	cup:71
 Marva Maid Dairy Marva maid half & half	133	3.3	3.3	11.7	3.3	0	6.7	100	4	331 407	30	1	0070480020324
 Roli Roti Half Chicken Lemon Pepper Sous Vide	190	19	1.2	11.9	1.2	0	3.6	464	3	330			0860000106245
 A2 Half and Half	133	3.3	3.3	10	3.3	0.6	6.7	50	1				0813267020199
@@ -98,21 +98,21 @@ Byrne Dairy Half & half	133	3.3	3.3	11.7	3.3		6.7	100	-		100	1	0043119004217
 GreenWise Half & Half	133	3.3	3.3	10	3.3	0	6.7	67	1		30	1	0041415339637
 Land O'Lakes Lactose free half and half	133	2.7	3.3	10	3.3		6.7	50	3		30	1	0034500632751
 Simple Truth Organic Half & Half Milk & Cream	133	3.3	3.3	11.7	3.3	0	6.7	33	1		30	1	0011110102096
-Stonyfield Organic Organic half & half	133	3.3	3.3	11.7	3.3	0	6.7	33	1		30	1	0052159040710
+Stonyfield Organic Organic half & half	133	3.3	3.3	11.7	3.3	0	6.7	33	1		30	1	0052159040710	tbsp:15
 Wegmans Organic Half & Half	117	3.3	3.3	10	3.3	0.6	6.7	50	1		30	1	0077890486641
-Ahold half & half	133	3.3	3.3	11.7	3.3	0	6.7	83	1	331	30	1	0688267020292
-Dean Ultra-Pasteurized Half & Half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0041900079499
-Dean's Country Fresh Lehigh valley dairy pure half & half ultra-pasturized	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0041900079123
+Ahold half & half	133	3.3	3.3	11.7	3.3	0	6.7	83	1	331	30	1	0688267020292	tbsp:15
+Dean Ultra-Pasteurized Half & Half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0041900079499	tbsp:15
+Dean's Country Fresh Lehigh valley dairy pure half & half ultra-pasturized	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0041900079123	tbsp:15
 Hood Half & Half Ultra Pasteurized	133	11.1	3.3	10	3.3	0	6.7	83	1		30	1	0044100103674
-Johanna Dairies Dairy farms ultra-pasteurized half & half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0070600000373
-Prairie Farms Premium Half & Half	117	3.3	3.3	10	3.3		6.7	51	1	340	30		0072730274112
+Johanna Dairies Dairy farms ultra-pasteurized half & half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0070600000373	tbsp:15
+Prairie Farms Premium Half & Half	117	3.3	3.3	10	3.3		6.7	51	1	340	30		0072730274112	tbsp:15
 Meijer Half & Half	133	3.3	3.3	10	3.3	0	6.7	85	1	331 340	30	1	0708820130371
 Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	100	1				0041220781409
-Member's Mark Half and Half	133	3.3	3.3	10	3.3	0	6.7	50	-		30	1	0193968326326
-Nature's Harvest 9 Grain Half Loaf Bread	286	10.7	46.4	5.4	10.7	3.6	0	446	-		28		0078700804426
+Member's Mark Half and Half	133	3.3	3.3	10	3.3	0	6.7	50	-		30	1	0193968326326	tbsp:15
+Nature's Harvest 9 Grain Half Loaf Bread	286	10.7	46.4	5.4	10.7	3.6	0	446	-		28		0078700804426	slice:28
 Oakhurst Half and Half	117	0	3.3	10	3.3	0	6.7	100	-		30	1	0073438003233
 Food Lion Fat Free Half And Half	67	3.3	10	0	6.7	0	0	83	4	331 340 407 471	30	1	0035826202772
-Umpqua Dairy Half & Half Cream	117	3.3	3.3	10	3.3	0	6.7	50	-		30	1	0071203002092
+Umpqua Dairy Half & Half Cream	117	3.3	3.3	10	3.3	0	6.7	50	-		30	1	0071203002092	tbsp:15
 Halfmoon colby	393	21.4	0	32.1	0	0	21.4	607	4	160b			0077017301109
 Byrne Dairy Half and Half	133	3.3	3.3	11.7	3.3	0	6.7	100	-				0043119004156
 Half and half	133	3.3	3.3	11.7	0	0	6.7	67	-				0092202006393
@@ -129,93 +129,93 @@ Lidl Multigrain pan half sliced	250	10.5	41.5	3.2	2.8	5.8	0.8	1	-		40		20925475
 M&S Bakery Collection Crafted Seeded Sourdough Half Loaf	241	10.9	35	5	0.9	6.2	0.8	400	3		80		29308378
 Tesco Boneless Salmon Half Side	222	23.6	0	14.2	0		2	40	-				5052910872937
 Coop Half Roast Chicken	181	27	0.5	8.2	0.5	0.5	2.1	5416	4		100		5000128632980
-Sainsbury's 2 Handcrafted Half Ciabattas	267	8.2	45.5	5	4.4	3.5	1	315	3		135		01145915
+Sainsbury's 2 Handcrafted Half Ciabattas	267	8.2	45.5	5	4.4	3.5	1	315	3		135		01145915	pack:270
 Cathedral City High protein half fat cheddar	272	30.7	0.1	16.5	0.1	0.1	11.2		-		100		5000295163522
 PAT The BAKER Wholegrain Half Pan	235	9.8	42.4	1.4	2.1		0.4	520	-				5011041002286
-Deseret Farms Pear halfs	364	0	100	0	77.3	9.1	0	0	3		120		0402153810008
+Deseret Farms Pear halfs	364	0	100	0	77.3	9.1	0	0	3		120		0402153810008	piece:40
 Honest Tea Organic fair trade half tea half lemonade gluten free	20	0	5	0	5		0	0	3	330	500		0657622531551
 Warburtons Half and half thins	251	10	44.5	2.9	3.9	3.6	1	360	4	170 282 300 415 466 471 481 920	40		5010044009087
-Clover Sonoma Organic half & half	117	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0070852000596
+Clover Sonoma Organic half & half	117	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0070852000596	tbsp:15
 Bona Halvarine halfvol	351	0	0	39	0		10	120	4	322 330 471			8719200262959
 Half&Half Arnold Palmer big bottle	22	0	5.6	0	5.3			1	4	330 414 445 950 955	355	1	0613008727000
-South Mountain Creamery Half & Half	125	3.6	3.6	10.7	3.6	0	7.1	71	1		28		0812813020140
+South Mountain Creamery Half & Half	125	3.6	3.6	10.7	3.6	0	7.1	71	1		28		0812813020140	tbsp:14
 365 Whole Foods Organic half & Half	133	0	3.3	11.7	3.3	0	6.7	33	1		30	1	0099482520380
 Aldi Half & Half	117	3.3	3.3	10	3.3	0	6.7	67	1		30	1	4099100140729
 Amazon Grocery Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	83	1	331	30	1	0842379165757
 Arizona Arnold Palmer 100% Natural Half&Half Lemonade	36	0	9.2	0	8.8	0	0	2	4	330 414 445	500	1	0613008743857
-Cream-O-Land Dairy Half & Half	133	3.3	3.3	10	3.3	0	6.7	83	1		30	1	0088365000507
+Cream-O-Land Dairy Half & Half	133	3.3	3.3	10	3.3	0	6.7	83	1		30	1	0088365000507	tbsp:15
 Great Value Half-Length Spaghetti	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0078742037011
 Hood Half & Half	133	3.3	3.3	10	3.3	0	6.7	83	1		30		0044100103162
 Lowes Foods Half Chicken Grape Wrap	264	8	19.6	16.6	3.1	1.2	4.9	276	4	202 223 282 297 304 306 341 428 450 500	163		0250397303509
-Market side All American half sub	198	16.5	20.9	5.5	0.5	1.1	2.7	687	4	170 235 282 300 460	182		0681131433716
+Market side All American half sub	198	16.5	20.9	5.5	0.5	1.1	2.7	687	4	170 235 282 300 460	182		0681131433716	sandwich:182
 Schnucks Ultra-Pasteurized Half and Half	133	3.3	3.3	11.7	3.3	0	6.7	83	1	331	30	1	0041318531398
 Swoon Half lemonade and half tea	1	0	0.6	0	0	0.3	0	1	4	330 960			0858344005454
 Uncle Matt’s Organic Half and half black tea lemonade	12	0	2.9	0	1.7	0	0	8	4	960	240	1	0697068520474
 Wellesley Farms Half and Half	133	0	3.3	11.7	3.3	0	6.7	100	1		30	1	0888670098806
 365 Whole Foods Market Organic Half & Half	40	1	1	3	1	0	2	15	1		30	1	0099482504731
 Brisk Iced Tea + Lemonade Half & Half	17	0	4.8	0	4.5		0	34	4	129 150a 202 330 338 385 414 452 950 955	355	1	0012000034015
-Brunckhorst's Boar'S Head, Kosher Dill Half-Cut Pickles	18	0	3.6	0	0		0	714	4	211	34		0042421064889
+Brunckhorst's Boar'S Head, Kosher Dill Half-Cut Pickles	18	0	3.6	0	0		0	714	4	211	34		0042421064889	pickle:68
 Cadoro Country half loaf	200	6	40	0	0	2	0	480	3		50		0608866321026
 Food Lion Half and Half	133	3.3	3.3	11.7	3.3		6.7	83	1		30	1	0035826089922
 Friendly Farms Fat Free Half & Half	10	1	2	0	2		0	20000	4	171 331 340 407 471		1	4099100140767
 Kemps Half & Half Ultra-Pasteurized	389	11.1	11.1	33.3	11.1	0	22.2	0	1		30		0041483006448
-Straus Family Creamery Organic Half & Half	117	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0784830002013
-Dillon Companies Half & Half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0041260897887
+Straus Family Creamery Organic Half & Half	117	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0784830002013	tbsp:15
+Dillon Companies Half & Half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0041260897887	tbsp:15
 Food Lion Half & Half	133	3.3	3.3	10	3.3		6.7	83	1		30	1	0035826089908
 Hood Half And Half	133	3.3	3.3	10	3.3	0	6.7	83	1		30	1	0044100162237
-Lucerne Half & half	133	3.3	3.3	11.7	3.3	0	6.7	50	1		30	1	0021130071081
+Lucerne Half & half	133	3.3	3.3	11.7	3.3	0	6.7	50	1		30	1	0021130071081	tbsp:15
 4c Half & Half Iced Tea Lemonade Mix	336	0	89.5	0	0	0		0	4	129 150a 330 950 955	4		0041387323108
 Dean Dairy Pure Fat Free Half & Half	67	3.3	10	0	6.7	0	0	83	4	331 340 407	30		0041900079161
 Fox's Half Coated Winter Spiced Cookies	496	6	62.9	24.2	35.3		13.1	156	4	322 450 500 503	25		5010035001090
 Kingsford Half Slab St. Louis Style Center Cut Pork Ribs	214	9.3	20.7	10.7	17.1	0.7	4.3	550	4		140		0792338718299
 Sprouts Farmers Market Organic Half & Half	133	3.3	3.3	11.7	0	0	6.7	67	1				0646670513534
-Trader Joe's Half Moon Cookies	393	3.6	75	10.7	50	3.6	5.4	821	4	1510 322 341 415 450	28		00567244
+Trader Joe's Half Moon Cookies	393	3.6	75	10.7	50	3.6	5.4	821	4	1510 322 341 415 450	28		00567244	cookie:28
 Arizona Arnold Palmer, Half & Half Iced Tea Lemonade, Zero	3	0	0.6	0	0.3				4	296 330 414 445 955	355	1	0613008728571
 Arizona Diet Half and Half Tea Lemonade	3	0	0.6	0	0.3	0	0	0	4	296 330 414 955	237	1	0613008730482
 Arizona Hal & half iced tea lemonade	160	0	39	0	38			0	4	296 330 950 955	355	1	0613008735302
-Califia Farms Better Half Original Coconut Cream & Almondmilk	67	0	3.3	5	3.3	0	3.3		4	322 410 418	30	1	0813636020232
+Califia Farms Better Half Original Coconut Cream & Almondmilk	67	0	3.3	5	3.3	0	3.3		4	322 410 418	30	1	0813636020232	tbsp:15
 Clover Sonoma Half & Half	116	3.4	3.4	10.1	2	0.3	4	30	1		60		0070852993287
-Dynamic Design Studios Half & Half Lemonade Tea	42	0	10.6	0	10.1			0	4	330	567		0743234000414
+Dynamic Design Studios Half & Half Lemonade Tea	42	0	10.6	0	10.1			0	4	330	567		0743234000414	bottle:567
 Dynamic Design Studios Peach Half & Half	40	0	10	0	9.6		0	0	4		240	1	0743234001589
-First Street Half & Half	133	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0041512064500
+First Street Half & Half	133	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0041512064500	tbsp:15
 Friendly farms Fat Free Half and Half	83	3.3	13.3	0	6.7	0	0	100	4	171 331 340 407 471	30	1	4099100190748
-Giant Eagle Rich & creamy half and half	117	3.3	3.3	10	3.3	0	6.7	33	1		30	1	0030034930417
+Giant Eagle Rich & creamy half and half	117	3.3	3.3	10	3.3	0	6.7	33	1		30	1	0030034930417	tbsp:15
 Hannaford Half & Half	133	3.3	3.3	10	3.3	0	6.7	83	1		30	1	0041268194780
 Hiland Half & Half	133	3.3	3.3	10	3.3	0	6.7	50	-				0072060002089
-Knudsen Half And Half	133	3.3	3.3	11.7	3.3	0	6.7	83	1	331	30	1	0049900172691
+Knudsen Half And Half	133	3.3	3.3	11.7	3.3	0	6.7	83	1	331	30	1	0049900172691	tbsp:15
 Kroger Half & Half Fat Free	67	3.3	10	0	6.7	0	0	85	4	171 471	30	1	0011110500724
-Land o lakes traditional half and half	133	1.7	3.3	10	3.3	0	6.7	50	1	331	30	1	0034500632515
-Lucerne Fat Free Half & Half	67	3.3	10	0	6.7			83	4	331 340 407 471	30		0021130071524
-Member's Mark Half & Half	133	3.3	3.3	10	3.3	0	6.7	83	1	331	30	1	0078742044941
+Land o lakes traditional half and half	133	1.7	3.3	10	3.3	0	6.7	50	1	331	30	1	0034500632515	tbsp:15
+Lucerne Fat Free Half & Half	67	3.3	10	0	6.7			83	4	331 340 407 471	30		0021130071524	tbsp:15
+Member's Mark Half & Half	133	3.3	3.3	10	3.3	0	6.7	83	1	331	30	1	0078742044941	tbsp:15
 Organic Valley Lactose Free Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	33	1		30	1	0093966005127
-Organics Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	33			30	1	0079893122465
-Pearl Dairy Good & gather half & half	117	3.3	3.3	10	3.3	0.6	6.7	67	1	340	30	1	0085239045589
-Roundy's Grade A Ultra-Pasteurized Homogenized Half & Half	133	3.3	3.3	10	3.3	0	6.7	83	1	331	30	1	0011150501927
-Smith Bros. Farms Half & Half	117	3.3	3.3	10	3.3	0	6.7	67	1		30	1	0034538435218
+Organics Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	33			30	1	0079893122465	tbsp:15
+Pearl Dairy Good & gather half & half	117	3.3	3.3	10	3.3	0.6	6.7	67	1	340	30	1	0085239045589	tbsp:15
+Roundy's Grade A Ultra-Pasteurized Homogenized Half & Half	133	3.3	3.3	10	3.3	0	6.7	83	1	331	30	1	0011150501927	tbsp:15
+Smith Bros. Farms Half & Half	117	3.3	3.3	10	3.3	0	6.7	67	1		30	1	0034538435218	tbsp:15
 Stop & Shop Ahold Ultra-Pasteurized Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	100	1		30	1	0688267020285
-Trader Joe's Organic Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	33	1		30	1	00931540
+Trader Joe's Organic Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	33	1		30	1	00931540	tbsp:15
 Wegmans Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	100	1		30	1	0077890486726
 Winco Foods Half and half	133	3.3	3.3	11.7	3.3		6.7	83	1	331	30	1	0070552402072
-Wyler's Light Half Iced Tea	294	0	88.2	0	0		0	882	4	102 129 133 330 950	3		0072392352296
+Wyler's Light Half Iced Tea	294	0	88.2	0	0		0	882	4	102 129 133 330 950	3		0072392352296	stick:3.4
 Costco Applewood Smoked Master Carve Half Ham	143	19	3.6	5.4	2.4	0	1.8	679	4	250 261 262 316	84		0248500012318
-Farmland Ultra-Pasteurized Half-And-Half	133	3.3	3.3	11.7	0	0	6.7	33	4	331 407	30	1	0813868020130
-Harris-Teeter Grade A Half Half And Ultra-Pasteurized	133	3.3	3.3	10	3.3	0	6.7	67	1		30	1	0072036631176
-Land Lakes Land o lakes, lowfat half and half	83	3.3	3.3	5	3.3	0	3.3	50	4	340 407	30	1	0034500631044
-Shamrock Farms Half & Half	133	3.3	6.7	10	3.3	0	6.7	85	4	331 407	30	1	0028300000568
-Wegmans Sourdough Rye Half	271	10.4	54.2	1	0	4.2		625	-		48		0077890571712
+Farmland Ultra-Pasteurized Half-And-Half	133	3.3	3.3	11.7	0	0	6.7	33	4	331 407	30	1	0813868020130	tbsp:15
+Harris-Teeter Grade A Half Half And Ultra-Pasteurized	133	3.3	3.3	10	3.3	0	6.7	67	1		30	1	0072036631176	tbsp:15
+Land Lakes Land o lakes, lowfat half and half	83	3.3	3.3	5	3.3	0	3.3	50	4	340 407	30	1	0034500631044	tbsp:15
+Shamrock Farms Half & Half	133	3.3	6.7	10	3.3	0	6.7	85	4	331 407	30	1	0028300000568	tbsp:15
+Wegmans Sourdough Rye Half	271	10.4	54.2	1	0	4.2		625	-		48		0077890571712	slice:48
 Arizona Lite half & half iced tea lemonade	24	0	6.2	0	5.6	0	0	4	4	330 414 950 955	340	1	0613008725921
 Arizona Zero half & half iced tea lemonade	0	0	0.4	0	0.4	0	0	4	4	296 330 414 955	240	1	0613008730499
 Borden Meadow Gold, Homogenized Half & Half	133	3.3	3.3	10	3.3	0	6.7	102	1	331	30	1	0015700133033
-Celestial Seasonings Half & Half Cold Brew Black Tea With Natural Lemonade Flavor	0	0	0	0	0			0	4	330	2		0070734527432
-Half Moon Bay Trading Co., Jalapeno Pepper Sauce, Hot N' Tasty	0	0	0	0	0	0	0	1800	4		5	1	0751059900086
+Celestial Seasonings Half & Half Cold Brew Black Tea With Natural Lemonade Flavor	0	0	0	0	0			0	4	330	2		0070734527432	teg bag:2
+Half Moon Bay Trading Co., Jalapeno Pepper Sauce, Hot N' Tasty	0	0	0	0	0	0	0	1800	4		5	1	0751059900086	tsp:5
 Hovis Soft White Half 400G	233	8.7	44.6	1.7	3.5	2.4	0.3	360	4	282 300 471 472e 481	40		5010003062092
 Hy-Vee Half and Half	117	3.3	3.3	10	3.3		6.7	67	1	340	30	1	0075450097146
-Hy-Vee Ultra-Pasteurized Half & Half	133	3.3	3.3	10	3.3	0	6.7	102	1	340	30	1	0075450174953
-Kroger, fat free half & half milk & cream	67	3.3	10	0	6.7	0	0	83	4	171 331 340 407 471	30	1	0011110502698
+Hy-Vee Ultra-Pasteurized Half & Half	133	3.3	3.3	10	3.3	0	6.7	102	1	340	30	1	0075450174953	tbsp:15
+Kroger, fat free half & half milk & cream	67	3.3	10	0	6.7	0	0	83	4	171 331 340 407 471	30	1	0011110502698	tbsp:15
 Lipton Half and Half Iced Tea Lemonade 20 Fluid Ounce Plastic Bottle	20	0	5.2	0	5			35	4	202 330 338 385 414 452 950	600	1	0012000629907
 Signature half club sandwich	169	10.6	14.1	7.8	1.4	0.7	2.5	500	4	250 262 316 407 415	142		20044213
-Sunnyside Farms Organic half & half milk	133	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0717544207825
-Vic's, half salt lite white popcorn, half salt	464	10.7	64.3	17.9	0	14.3	1.8	357	3		28		0046555000201
+Sunnyside Farms Organic half & half milk	133	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0717544207825	tbsp:15
+Vic's, half salt lite white popcorn, half salt	464	10.7	64.3	17.9	0	14.3	1.8	357	3		28		0046555000201	cup:9.3
 Califia Farms Vanilla better half coconut cream half-n-half	50	0	3.3	5	0		3.3	83	4	322 410			0813636021598
 Farmland Fresh Dairies Half and Half	117	3.3	3.3	10	3.3	0	6.7	100	-				0813868020147
 Harris Teeter Half And Half	133	3.3	3.3	11.7	3.3	0	6.7	83	-		30	1	0072036741592
@@ -224,29 +224,29 @@ Marketside New York Deli Half Sub	247	16.5	22.5	9.9	1.6				-		182		0681131433778
 Alexandre Family Farm Half and half	167	3.3	1.7	16.7	1.7		11.7	33	-		30	1	0854442007147
 Chobani half and half	133	3.3	3.3	10	3.3		6.7	67	-				0818290018991
 Clover Valley Half and half	133	3.3	3.3	11.7	3.3	0	6.7	50	-		30	1	0070744010061
-Good & gather half & half	117	3.3	3.3	10	3.3	0	6.7	67	1	340	30	1	0085239045541
-Half & Half Ultra-Pasteurized	133	3.3	3.3	10	3.3	0	6.7	85	1	331	30	1	0078742044934
+Good & gather half & half	117	3.3	3.3	10	3.3	0	6.7	67	1	340	30	1	0085239045541	tbsp:15
+Half & Half Ultra-Pasteurized	133	3.3	3.3	10	3.3	0	6.7	85	1	331	30	1	0078742044934	tbsp:15
 Heinz Half lemonade half iced tea	90	0	24	0	22		0	0	-				0043000046005
 Market Basket Half and half	133	3.3	3.3	11.7	3.3	0	6.7	83	-		30	1	0049705688700
-Marketside Turkey & Cheddar Half Sub	192	17	18.1	5.5	1.1	1.1	2.7	549	-		182		0681131433822
+Marketside Turkey & Cheddar Half Sub	192	17	18.1	5.5	1.1	1.1	2.7	549	-		182		0681131433822	sandwich:182
 Natural by Nature Organic Half & Half	133	3.3	3.3	10	3.3	0	6.7		-				0857330000312
 Nature's Promise Organic half and half	133	3.3	3.3	11.7	3.3	0	6.7		-				0688267173691
 SE Grocer Half & Half ultra pasteurized	133	3.3	3.3	10	3.3	0	6.7	83	-		30	1	0038259110621
 Seven 7 Select Half & Half Lemonade Iced Tea	23	0	5.5	0	5.1		0		-				0052548590413
 Shoprite Half & Half	67	3.3	10	0	6.7	0	0	100	-		30	1	0041190468676
-Snapple Diet half and half	2	0	0.2	0				3	4	330 950 955	473	1	0076183003183
+Snapple Diet half and half	2	0	0.2	0				3	4	330 950 955	473	1	0076183003183	bottle:473
 Wegmans Ultra-Pasteurized Half & Half	133	3.3	3.3	11.7	3.3	0	6.7	100	-		30	1	0077890486719
 Whole Foods Market Organic half & half	133	3.3	3.3	11.7	3.3		6.7		-				0099482489113
-Ultra-Pasteurized Fat Free Half And Half	67	3.3	10	0	10	0	0	85	4	171 331 340 407 471	30	1	0028300000490
-Fresh half & half	133	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0072730273108
+Ultra-Pasteurized Fat Free Half And Half	67	3.3	10	0	10	0	0	85	4	171 331 340 407 471	30	1	0028300000490	tbsp:15
+Fresh half & half	133	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0072730273108	tbsp:15
 Half lemonade & iced tea, lemonade	45	0	11.3	0	11	0	0	6	4	202 211 330	355	1	0041318590654
-Half sour pickles	14	0	2.8	0	0	0	0	833	3		36		0858996005369
+Half sour pickles	14	0	2.8	0	0	0	0	833	3		36		0858996005369	pickle:72
 Organic Valley Grassmilk Half N Half	133	0	3.3	11.7	3.3	0	6.7	33			30	1	0093966000689
-Organic Valley Organic half & half cream	200	3.3	23.3	11.7	23.3	0	6.7	33	4		30	1	0093966005820
-Pasteurized half & half	133	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0021130072002
+Organic Valley Organic half & half cream	200	3.3	23.3	11.7	23.3	0	6.7	33	4		30	1	0093966005820	tbsp:15
+Pasteurized half & half	133	3.3	3.3	10	3.3	0	6.7	50	1		30	1	0021130072002	tbsp:15
 Plus Halfvolle melk	49	3.7	4.8	1.6	4.8		1	39	-		100	1	8718989999056
-The Kroger Half & half	67	3.3	10	0	6.7	0	0	83	4	171 331 340 407 471	30	1	0011110502643
-Ultra-pasteurized fat free half & half	67	3.3	10	0	6.7	0	0	83	4	331 340 407 471	30	1	0036800418097
+The Kroger Half & half	67	3.3	10	0	6.7	0	0	83	4	171 331 340 407 471	30	1	0011110502643	tbsp:15
+Ultra-pasteurized fat free half & half	67	3.3	10	0	6.7	0	0	83	4	331 340 407 471	30	1	0036800418097	tbsp:15
 Whole Foods Market Halfsies Vanilla & Chocolate Ice Cream	208	4.2	21.9	12.5	19.8		7.3	62	-		96		0099482526290
 Zero calorie half & half iced green tea	0	0	0	0	0	0	0	0	4	968	473	1	0856820160093
 Brennans Half Family Toast	219	8.7	43	1.4	2.4	2.8		433	-		35		5011059002452
@@ -266,7 +266,7 @@ Seventh Man Uptown Half & Half Iced Tea + Lemonade	15	0	3.8	0	3.8		0	0	-				0855
 Steaz Organic Yerba Mate Unsweetened Half and Half	10	0	0.4	0					-		100		0856820162127
 Winco Foods Half&half	133	3.3	3.3	11.7	3.3		6.7	83	-		30	1	0070552402058
 Brooklyn Best Classic Half & Half	23	0	5.4	0	5.2			0	-		444	1	0613008775339
-Fatfree Half&Half	83	3.3	13.3	0	6.7	0	0	68	4	331 340 407 414 471	30	1	0041415034631
+Fatfree Half&Half	83	3.3	13.3	0	6.7	0	0	68	4	331 340 407 414 471	30	1	0041415034631	tbsp:15
 Halfvolle Melk	49	3.7	4.9	1.5	4.9		1	52	-				00008571
 I can't believe it's not Butter! Half-fat margarine	351	0	0	39	0		10		-				8719200284548
 Kirkland Signature Máster Carve Half Ham	143	19	3.6	5.4	2.4	0	1.8	679	-		84		0248500116689
@@ -286,9 +286,9 @@ M&S Bakery Half Baguette	292	9.2	60	1	4	3.3	0.2	390	4	300	100		00192811
 Waitrose Half Fat Mayonaise	322	1	10.4	30.7	5.4	0	2.2	356	-				5000169020111
 Cathedral City Grated Half Fat Cheddar Cheese	273	30.2	1.5	16.3	0.1	0	11	747	-		100		5000295163560
 Half fat British mature cheddar slices	260	30	0.4	15.2	0.4	0	10.4	768	-		25		4088600446363
-Tesco Yuletide Half & Half Sandwich	214	11.4	27.8	5.8	3.1	2.5	1.3	287	-		198		5063250553653
+Tesco Yuletide Half & Half Sandwich	214	11.4	27.8	5.8	3.1	2.5	1.3	287	-		198		5063250553653	pack:198
 Lidl Deluxe Scottish Salmon Half Side	233	22	0.6	15.8	0.1	0.5	2.7		-		100		4335619313095
-Morrisons White Sourdough Half Bloomer	368	13.6	70.7	4.3	4.3	2.9	0.7	393	-		28		0282368002357
+Morrisons White Sourdough Half Bloomer	368	13.6	70.7	4.3	4.3	2.9	0.7	393	-		28		0282368002357	slice:28
 Pret A Manger Shawarma Spiced Chicken Half Flatbread	149	8.9	19.3	3.4	4.7	2.6	0.6		-		150		5059977013198
 Tropical Fields Half Dipped Mango With Milk Chocolate	417	2.6	71	12	65	4	7.3	102	-		40		0810019604638
 Deluxe Crispy Roast Irish Half Duckling With 10 Pancakes & Hoisin Sauce	326	16.8	12.4	23.2	4.5	0.4	6	372	4	150a 202 260 330	225		20313043
@@ -297,9 +297,9 @@ Hewitt's Half & Half cream 10%	133	2.7	6.7	10	0	0	6.7	33	1		15	1	0057853313177
 Clever Pfirsich-Hälften leicht gesüßt	60	0.5	14	0.5	12		0	4	3	330			9003740087950
 Califia Farms Better Half Unsweetened Coconut Cream & Almondmilk	33	0.7	0	3.3	0		2.7	67	4	322 410 418		1	0813636020942
 The Levantine Table Slow-Cooked Half Duck	234	23	5.4	13.1	5.4	1	3.8	452	4				5000169612361
-Lidl White pan half sliced	235	9.5	44.5	1.5	3.5	2.8	0.5	392	4	260 282 300 471 472 481	40		20546915
+Lidl White pan half sliced	235	9.5	44.5	1.5	3.5	2.8	0.5	392	4	260 282 300 471 472 481	40		20546915	slice:40
 Marks & Spencers The Big Daddy Loaded Half Egg Peanut	547	9.6	48.1	34.4	41.5	3.4	17.6	228	4	471	100		29481644
-Island Farms Half & Half Cream 10%	133	2.7	6.7	10			6.7	33	-		15		0057726101320
+Island Farms Half & Half Cream 10%	133	2.7	6.7	10			6.7	33	-		15		0057726101320	tbsp:15
 Hellmann’s half the fat mayonnaise	40	0.1	1	4	0	0	0.3	115	-				11358323
 Hewitt Half And Half Cream	133	3.3	6.7	10	6.7	0	6.7	33	-		15	1	0057853813172
 Kawartha Dairy Half & half	133	2.7	6.7	10	6.7		6.7	67	-				0062229021013
@@ -309,50 +309,50 @@ McCloskey's Half Cottage Brown	237	8.6	42.8	3.5	2.4		1.2	400	-				5099297000935
 Kawartha Dairy Half & Half Cream 10%	133	3.3	6.7	10	6.7	0	6.7	67	-		15	1	0062229021471
 Lactantia (parmalat) Half & Half Cream	133	2.7	6.7	10	6.7		6.7	67	-		15	1	06828288
 Dairyland Half & Half Cream 10%	133	3.3	6.7	10	6.7	0	6.7	33	-		15	1	0038440100004
-Yupik California Walnuts Halfs And Pieces	650	15	12.5	65	2.5	7.5	8.8	2	-		40		0805509020241
+Yupik California Walnuts Halfs And Pieces	650	15	12.5	65	2.5	7.5	8.8	2	-		40		0805509020241	cup:80
 A2 Half And Half Cream	133	3.3	6.7	10	6.7	0	6.7	33	-		15	1	0628011256348
 Dairyland Organic Half & Half Cream 10%	133	3.3	6.7	10	6.7	0	6.7	33	-		15	1	0068700100499
 Greenshell Mussels in the Half Shell	100	15	4	3	0	0	1	270	-				0663812200084
 Half and half Cream	133	2.7	6.7	10	0	0	6.7		-				0060485007147
 Irish Yogurts Clonakilty Half Fat Crème Fraîche	183	4.1	7	15	5.1	0.5	11	60	-				5390053003048
-Marks & Spencers All Butter Biscuits with Toffee Flavour Pieces and Dates, Half Coated	492	5.3	66	22.4	30.8	2.5	13	346	-		20		29518562
+Marks & Spencers All Butter Biscuits with Toffee Flavour Pieces and Dates, Half Coated	492	5.3	66	22.4	30.8	2.5	13	346	-		20		29518562	biscuit:20
 Naturally Smoked Half Ham	130	20	0	5	0	0	1.5	1010	-				0286132520580
 Nestlé Half & Half Ice Tea lemonade	23	0	5.9	0	5.6	0	0		-				0055000174121
 Sobeys Barbecue Rotisseries Chicken Half, Cooked	210	19	0	15	0	0	4.5	110	-		450		0216579307994
-Weat Cluster Pita Half And Half	373	12.7	76.3	0.8	4.2	2.5	0	237	-		59		0628942122507
+Weat Cluster Pita Half And Half	373	12.7	76.3	0.8	4.2	2.5	0	237	-		59		0628942122507	pita:59
 Farmboy Half Chicken Pot Pie	267	8.1	26.7	14.8	0.7	0.7	4.4	400	-		135		0292560105992
 Waitrose Piri Piri Spiced British Half Chicken	200	22.9	0.6	11.5		1.4	3	134	-		247		5063210085446
 Première Moisson Half-Baguettes	261	8	54.5	1.1	0	2.3	0	568	-				0029145681912
 Santa Cruz Organic Organic Half & Half Iced Tea Lemonade	36	0	8.8	0	8.8	0	0		-				0036192127829
-Celebration Mini Half Coated Mappe Leaf Cookies	462	7.7	73.1	17.3	34.6	0	11.5	308	-		26		0064042223179
+Celebration Mini Half Coated Mappe Leaf Cookies	462	7.7	73.1	17.3	34.6	0	11.5	308	-		26		0064042223179	pouch:26
 Deluxe Scottish Salmon Half Side	240	23.6	0.5	14.8	0.1	0.5	2.7	122	-		100		4335619347366
-Farm Boy Half And Half Iced Tea Lemonade	45	0	11.5	0	10.9	0	0	3	-		375	1	0808912037226
+Farm Boy Half And Half Iced Tea Lemonade	45	0	11.5	0	10.9	0	0	3	-		375	1	0808912037226	cup:250
 Foodland BBQ Seasoned Half Chicken	210	19	0	15					-		100		0216561307995
 Gordon Choix Half and Half Cream	133	3.3	6.7	10	6.7	0	6.7	67	-		15	1	0620868092254
 Harmon's Half-day non-alc hazy ipa	20	0.6	3.9	0					-		355	1	0627987697346
-Independent Grocers Half Garlic Crusty Loaf	308	7.7	40.4	13.5	1.9	1.9	1.9	481	-		52		0217240001999
+Independent Grocers Half Garlic Crusty Loaf	308	7.7	40.4	13.5	1.9	1.9	1.9	481	-		52		0217240001999	tranche:52
 Irresistible Half moon Boneless Smoked Ham	160	19	5	7	4	0	3	850	-		100		0246626622473
 Irresistibles Half Moon Boneless Smoked Ham	160	19	5	7		5	3	850	-		100		0036203914981
 Irresistibles Half Moon Ham	120	19	4	3	4	0	1	860	-		100		0246626221553
 Irresistibles Metro Half-moon Smoked Ham	160	19	5	7	4	0	3	850	-				0246626116804
-Loblaws Half Garlic Crusty Loaf	308	7.7	40.4	13.5	1.9	1.9	1.9	481	-		52		0217240202006
-Nespresso Half Caffeinated Coffee	2	0.1	0.4	0					-		230	1	7630585322056
-Olivier’s Half Ciabatta Baguette	299	10.4	50.7	5.2	0	3	0.7	657	-		67		0883923000179
+Loblaws Half Garlic Crusty Loaf	308	7.7	40.4	13.5	1.9	1.9	1.9	481	-		52		0217240202006	slice:52
+Nespresso Half Caffeinated Coffee	2	0.1	0.4	0					-		230	1	7630585322056	capsule:230
+Olivier’s Half Ciabatta Baguette	299	10.4	50.7	5.2	0	3	0.7	657	-		67		0883923000179	baguette:203
 Panache Half Portuguese Chicken	176	20	0.8	10.4	0	0.8	2.8	248	-		125		0228689208818
 Panache Portuguese Seasoned Half Chicken	176	20	0.8	10.4	0	0.8	2.8	248	-		125		0228689409659
-Pom Half-loaf White Bread	238	9.5	47.6	2.4	4.8	3.2	0.5	397	-		63		0061077191237
-Rolling Meadow Half & Half Cream	133	3.3	6.7	10	6.7	0	6.7	33	-		15	1	0033325800109
-Safeway Cantaloupe Half	36	0.6	7.8	0.2	7.8	0.6	0.1	18	-		167		0208993605497
-Save On Foods Harvest Apple Lattice Pie Half	288	2.5	42.4	11.9	22	1.7	4.2	153	-		118		0015586000009
-Save-On-Foods Marble Rye Half Loaf	220	7.6	42.4	1.7	0.8	3.4		466	-		118		0022173000007
+Pom Half-loaf White Bread	238	9.5	47.6	2.4	4.8	3.2	0.5	397	-		63		0061077191237	slice:31.5
+Rolling Meadow Half & Half Cream	133	3.3	6.7	10	6.7	0	6.7	33	-		15	1	0033325800109	tbsp:15
+Safeway Cantaloupe Half	36	0.6	7.8	0.2	7.8	0.6	0.1	18	-		167		0208993605497	cup:250.4
+Save On Foods Harvest Apple Lattice Pie Half	288	2.5	42.4	11.9	22	1.7	4.2	153	-		118		0015586000009	pie:944
+Save-On-Foods Marble Rye Half Loaf	220	7.6	42.4	1.7	0.8	3.4		466	-		118		0022173000007	slice:59
 Sobeys Maple Bacon Half Rack Pork Back Ribs	212	16.9	9.3	11.9	7.6	0.8	4.2	364	-		118		0239481908998
-Sweet Potato Kitchen Artisanal White Sourdough Half Loaf	474	8.8	49.1	28.1	28.1	1.8	8.8	351	-		57		0208047005990
+Sweet Potato Kitchen Artisanal White Sourdough Half Loaf	474	8.8	49.1	28.1	28.1	1.8	8.8	351	-		57		0208047005990	cookie:57
 Tower Gate Half Coated Milk Chocolate Cookies	506	6.5	58.7	26.7	31.9	2.4	14.2	260	-		23		4056489913344
-Vachon Half Moon Chocolate Cake	426	4.3	66	17	42.6	2.1	5.3	404	-		47		0060737051317
+Vachon Half Moon Chocolate Cake	426	4.3	66	17	42.6	2.1	5.3	404	-		47		0060737051317	cake:47
 Waitrose British Half Roasted Chicken	194	25.2	0.7	9.9	0.6	0.5	2.8	216	-				5063210079162
-Western Family Scallops On Half Shell	122	15.6	3.3	5			3.3	478	-		90		0062639385651
-Whole Foods Apple Pie Half	325	2.6	57	11.3	34.4	2.6	6.6	106	-		151		0210735009999
-Whole Foods Market Michigan Mixed Berry Pie Half	257	2.3	38.9	10.3	15.4	3.4	5.7		-		175		0240406009492
+Western Family Scallops On Half Shell	122	15.6	3.3	5			3.3	478	-		90		0062639385651	piece:30
+Whole Foods Apple Pie Half	325	2.6	57	11.3	34.4	2.6	6.6	106	-		151		0210735009999	pie:453.5
+Whole Foods Market Michigan Mixed Berry Pie Half	257	2.3	38.9	10.3	15.4	3.4	5.7		-		175		0240406009492	de tarte:525.5
 Brisk Half&Half watermelon Lemonade	10	0	2.5	0	2.4		0	169	-				0069000008164
 Half & Half - Ice Tea Lemonade	24	0	6	0	5.6		0		-				0613008722753
 Half Half Organic Cream	321	2.1	2.9	35.7	0	0	21.4		-				0180208004359

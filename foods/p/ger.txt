@@ -1,7 +1,7 @@
 Gerblé sablé NATURE	426	6	74	14	0	5.1	1.1	72	4	322 330 503 965	11		3175681134904
 Alpro Geröstete Mandel Ohne Zucker	14	0.5	0.4	1.1	0.1	0.3	0.1	60	4	322 412 418	100	1	5411188112709
 Gervais Le Petit Suisse	136	9.3	3.6	9.5	3.6		6.7	32	1	203	60		3033491451683
-Gerblé Biscuit Sesame	467	10	64	18	17	4.6	2	152	4	322 336 500 503	10		3175680011480
+Gerblé Biscuit Sesame	467	10	64	18	17	4.6	2	152	4	322 336 500 503	10		3175680011480	biscuit:10
 Gerblé Sésame	423	11	63	18	17	4.6	2	138	4	322 336 500 503	12		3175681308190
 Gerblé Figue & Son	450	9.6	55	18	16	14	1.6	76	4	322 330	8		3251490332080
 Gerblé Pomme Noisette	457	10	63	17	11	5.9	1.5	4	4	322 336	100		3175681851849
@@ -20,7 +20,7 @@ Gerblé Goûter aux raisins	432	9.4	64	14	21	6.1	1.3	0	4	502	18		3251491787810
 Gerblé Biscuits 3 graines Kasha, Sésame, Pavot	448	9.5	60	17	17	8.7	1.6	168	3	330 500			3175681257535
 Gerblé - Organic Lemon Ginger Cookie, 132g (4.7oz)	446	8	66	15	17	7.5	1.3	68	3	330	11		3175681257566
 Gerblé Petit Déj' Fruits Rouges à l'Épeautre	458	8.7	64	17	17	7.1	1.6	84	4	330 500	15		3175681290440
-Gerblé Cookie Chocolat saveur noisette Sans sucres	445	8	64	20	0	6	3.6	71	4	322 330 500 503 965	11		3175681290297
+Gerblé Cookie Chocolat saveur noisette Sans sucres	445	8	64	20	0	6	3.6	71	4	322 330 500 503 965	11		3175681290297	cookie:10.8
 Gerber Yogurt blends snack	235	4.9	28.7	10.7	4		5.3	880	-		150		0015000047757
 Gerblé Biscuits Matin Chocolat	440	9.3	60	16	16	9.3	1.5	68	4	322 330 500			3175681297104
 Gerblé Sablés sans sucres saveur citron yuzu	424	6	72	15	0	5.1	1.2	88	4	322 330 503 965	11		3175681134935
@@ -49,11 +49,11 @@ Gerblé Barre amande	420	7.9	67	13	57	4.1	1.2	20	4	422	25		3175681851832
 Gerblé Bio Petit Dej Muesli Figue Abricot Au Blé Ancien	452	7.6	63	17	16	8.2	1.7	144	3	330 500			3175681272927
 Le petit frais gervais nature 3,9 % 60 g x 12	88	9.3	3.8	3.9	3.8		2.7	32	1	203	60		3033491451713
 Gerblé Germe de blé à saupoudrer	374	30	35	9.6	14	14	1.7	8	1		100		3175681110106
-Pete & Gerry's Organic Free Range Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0815652002148
+Pete & Gerry's Organic Free Range Large Brown Eggs	140	12	0	10	0	0	3	140	1		50		0815652002148	egg:50
 Germinal Fiocchi di Avena	375	14	59	7	0.7	10	1.3	8	1		30		8001091004658
 Gerblé Sésame Chocolat	482	10	60	20	21	5.6	4.4	240	4	322 330 500	100		3175681790285
 Deutsche Küche German Style Sauerkraut	24	1.2	4.7	0	1.2	3.5	0	518	3		85		4099100129274
-Pete & Gerry's Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140			50		0815652002155
+Pete & Gerry's Organic Pasture Raised Large Brown Eggs	140	12	0	10	0	0	3	140			50		0815652002155	egg:50
 Gerblé Biscuits caramel épeautre	437	9.2	62	15	17	8.5	1.4	176	4	330 500	11		3175681263130
 Gerblé Biscuit chocolat noir	494	7.6	62	23	34	4.3	11	208	4	322 330 500 503	12		3175680012937
 Gerblé Cake fourré saveur fraise	421	4	58	19	31	3.8	2.4	60	4	1510 322 330 331 333 401 412 422 440			06163772
@@ -67,8 +67,8 @@ Gerblé Moelleux Pépites de Chocolat	382	5.8	49	23	0	3.7	3.7	184	4	1510 322 336
 Gerblé Fourré Figue	358	4.6	67	11	2.6	5.6	0.9	192	4	322 327 330 422 440 500 965	18		3175681290303
 Gerblé Petit dej’ pepites de chocolat & miel	466	8.4	62	19	19	6.5	3.5	72	4	330 500			3175681290433
 Gerblé Pain complet au sarrasin	224	7.5	33	3.6	4.2	15	0.5	440	4	1510 464 471	40		3175681272903
-Pete and Gerry Pete & Gerry's Pasture Raised Large Eggs	140	12	0	10	0	0	10	140			50		0815652002414
-Germany High Protein Fruta/ Con Trozos/Com Pedaços	57	8.3	4.1	0.3	3.9	0.1	0.2	59			125		4056489857396
+Pete and Gerry Pete & Gerry's Pasture Raised Large Eggs	140	12	0	10	0	0	10	140			50		0815652002414	large egg:50
+Germany High Protein Fruta/ Con Trozos/Com Pedaços	57	8.3	4.1	0.3	3.9	0.1	0.2	59			125		4056489857396	envase:125
 Gerblé Fraise	73	0.5	13	0	3.2	14	0	0	4	1400 202 330 333 440 955 965			3175681854482
 Gerlinéa Biscuit Chocolat Céréales	440	17	57	14	14	8.1	2	152	4	322 336 503	100		3175681797420
 Gervais Fromage À La Créme	255	6	6	23	0		15.6	240					6111032008125
@@ -77,7 +77,7 @@ St-Méthode Pain Belge au Blé germé	224	12.1	39.7	2.6	1.7	6.9	0.5	328	-		58		0
 Gerolsteiner Sparkling Natural Mineral Water	0	0	0	0	0	0	0	11	4	290	360	1	0075502386679
 Gerber Puffs Blueberry	343	0	85.7	0	14.3			0	3	306	7		0015000045296
 Gerblé Galette Riz Chocolat Noir	463	8.3	67	17	22	4.5	10	32	4	322 476	16		3175681213920
-Gerber Corn	53	1.8	8.8	1.3	7.1	0.9	0	4			113		01531703
+Gerber Corn	53	1.8	8.8	1.3	7.1	0.9	0	4			113		01531703	jar:113
 Gerblé Campagnard Sans gluten et sans lactose	240	4.2	40	4.3	10	12	0.6	316	4	464 471			06164010
 Gerblé Croquant miel sésame	524	12	49	30	34	5	4.4	4	4		27		3175680905383
 Gerblé Sablé nature aux graines de chia	458	8	62	18	16	8.1	1.7	176	4	322 330 500			3175681135864
@@ -96,7 +96,7 @@ Gerble - Gluten and Lactose Free Madeleines, 200g (7.1oz)	411	4.6	49	22	21	4.4	2
 Gerblé - Sugar Free Orange Chocolate Chip Shortbread, 132g (4.7oz)	435	6.4	72	16	0.5	3.2	2.1	88	4	322 450 500 965	11		3175681228382
 Gerber Puffs soufflés	400	10	90	0	20		0	0	-				0015000045920
 Barre figue Gerblé	349	4.2	68	5.7	49	7.5	0.6	92	4	422	25		3175681851825
-Gerblé - No Sugar Added Apple Blackcurrant Cake Filling, 180g (6.4oz)	371	5.1	66	13	3.7	5.4	1	128	4	322 330 422 500 965	18		3175681270749
+Gerblé - No Sugar Added Apple Blackcurrant Cake Filling, 180g (6.4oz)	371	5.1	66	13	3.7	5.4	1	128	4	322 330 422 500 965	18		3175681270749	biscuit:18
 Gerblé chocolat NOIR	462	7.1	40	32	1.2	18	22	0	4	322 501 965	13		3175681016590
 Gerblé biscuit fondant CHOCO LAIT	433	7.4	62	20	4.6	6.8	8.8	132	4	322 502 965	10		3175681210714
 Gerblé Biscuit Moelleux Muesli	424	9	57	19	17	8	1.6	44	4	322 422 500			3175681302693
@@ -109,7 +109,7 @@ Gerblé - No Sugar Added Cocoa Filled Vanilla Cookie, 176g (6.3oz)	436	4.8	65	20
 Gerblé Matin Crousti Avoine Myrtille	447	7.8	62	17	17	7.6	1.5	0	4	322 330 422			3175681308220
 Gerblé Biscuit moelleux pomme saveur framboise	394	7.5	60	13	27	5.6	3	84	4	330 422 440 500	23		3175681771772
 Bio Village Biscottes germe de blé x 34	395	11	73	5.4	5.4	5.3	0.6	440	4	300	33		3564707084055
-Gerber Graduates arrowroot cookies imp	400	0	60	10	20			100	4	322 341 450 500	5		0015000005962
+Gerber Graduates arrowroot cookies imp	400	0	60	10	20			100	4	322 341 450 500	5		0015000005962	biscuit:5
 Gerblé Biscuit moelleux chocolat	433	8.5	58	17	19	7	2.7	72	4	322 422 500			3175681302709
 Gerblé - Sugar Free Chocolate Cake, 196g (7oz)	354	6.4	50	20	0	3.2	3.4	168	4	1510 322 336 412 415 420 422 500 965	28		3175681134997
 Gerblé - Sugar Free Genoise Chocolate Raspberry Cookie, 140g (5oz)	290	3.9	65.8	6.3	0	5.5	3.1	63	4	322 330 331 420 422 440 503 965	13		3175681226111
@@ -137,8 +137,8 @@ Abbaye de sept fons Germacao Bio	372	10	68	4	54	11	2	28	3		100		3264950120066
 Gerblé Crousti'pause noisette cacao	451	7	68	16	37	3.6	2.4	20	4	322 330	10		3175681072084
 Gerber Rice Single Grain Cereal (Supported Sitter)	400	6.7	80	3.3	6.7	0	0	67	4	322 340	15		0015000070007
 Gerber Organic Oatmeal Cereal	59	2	10	1	1	1	0	5	1		15		0015000070212
-Gerber Lil’ Crunchies	500	0	57.1	28.6				500	4	170 306	7		0015000048303
-Pete & Gerry's Organic Eggs	142	12.5	0	8.9	0	0	3.6	143			56		0815652002346
+Gerber Lil’ Crunchies	500	0	57.1	28.6				500	4	170 306	7		0015000048303	piece:0.4
+Pete & Gerry's Organic Eggs	142	12.5	0	8.9	0	0	3.6	143			56		0815652002346	egg:56
 Gerblé Pain de mie sans gluten	231	4.8	41	4.6	1.6		0.4	392	4	1510 412 464 471			06163861
 Gerblé Cake fourré saveur chocolat noisette	412	4.4	50	21	23	5.1	2.7	228	4	1510 322 330 341 401 412 422 440 509			3175681072206
 Gerblé Barres Amande, abricot, graines de courge	386	11	57	14	3.9	9	1.7	0	-				3175681307674
@@ -173,22 +173,22 @@ Marque Repère Biscuits aux germes de blé et pépites de chocolat	450	9.1	66	15
 Gerblé - Sugar Free Hazelnut Chocolate Chip Shortbreat	433	6	71	17	0	3.7	2	160	4	322 503 965			3175681259034
 Andechser Natur Do NOT add English if Barcode is sold only in German-speaking	42	3.4	3.8	1.5	3.8	0	1	52	1		250		4104060031960
 Gerblé Noix de pécan sirop d'érable	430	8.4	61	14	12	13	1.3	244	4	296 322 330 500 503	11		3175681103870
-Tillamook German Chocolate Cake	250	5.4	29.3	14.1	25	4.3	7.6	71	4	322 412 417	92		0072830081405
+Tillamook German Chocolate Cake	250	5.4	29.3	14.1	25	4.3	7.6	71	4	322 412 417	92		0072830081405	cup:137.9
 Dr. Oetker Germ 3er-Packung	338	42.3	14.2	6.5	0	26.6	1	50	4	491			9008200011438
 Betty Crocker German Chocolate cake mix	357	4.8	88.1	3.6	40.5	2.4	2.4	857	4	341 415 466 481 500 541	42		0016000207738
 Deutsche Küche German Bean Soup	74	3.7	12.7	0.8	1.2	3.7		430	4	412	244		4099100124187
 Gerber Oatmeal Single Grain Cereal (Supported Sitter)	400	13.3	66.7	6.7	6.7	6.7	0	33	1	340	15		0015000070014
 Gerber Puffs Vanilla imp	25	0	6	0	1		0	0	4	306 322			0015000045289
 Ludwig Schokolade German dark chocolate	531	5.1	61.5	30.8	46.1	7.7	17.9	0	4	322	7		0053035085900
-365 German mustard	0	0	0	0	0.1	0	0	1000	3		5		0099482407100
+365 German mustard	0	0	0	0	0.1	0	0	1000	3		5		0099482407100	tsp:5
 Eurobake German Rye Bread	211	7	45.6	1.8	1.8	5.3	0	509	4	282 491	57		0689893002089
 Gerber Oatmeal Cereal	400	13.3	66.7	6.7	6.7		0		1	340			0015000070519
 Gerblé Brownies sans sucres	373	6.4	51	22	0	2.4	4.1	144	4	1510 322 330 412 420 422 500 965	25		3175681302969
 Gerlinéa Beurre de cacahuete	633	23	15	52	5.5	6.3	6.6	0	1		15		3175681309074
-Gerber Prune (Supported Sitter)	107	0.9	23.2	0	14.3	1.8		9	1		56		0015000003012
+Gerber Prune (Supported Sitter)	107	0.9	23.2	0	14.3	1.8		9	1		56		0015000003012	tub:56
 Gerber TEETHERS Mango Banana Carrot	375	0	87.5	0	12.5		0	62	4	306 322			0015000049669
 Gerber Toddler treats	412	5.4	53.7	18.6	13.5	4.2	2.1	356	4	500			0015000706432
-Gerber Banana Cookies	409	0	72.7	13.6	18.2	0	0	182	4	500	11		0015000005092
+Gerber Banana Cookies	409	0	72.7	13.6	18.2	0	0	182	4	500	11		0015000005092	cookie:5.5
 Gerber 2 Nd Foods Turkey And Gravy	80	7	2.8	4	0		1.4	14000					0015000012175
 Gerber Purees strawberry banana yogurt toddler baby food pouches	91	1	21.2	0	17.2		0		4	270 428 440			0015000044992
 Clever Erdnüsse Geröstet & Gesalzen	609	25	11	50	5.3		7.7	472	-		30		9010437048446
@@ -196,7 +196,7 @@ Gerber Arrowroot biscuits	400	6	80	10	20	0	0	100	4	322 450 500 503	10		005500040
 Rogers Wheat Germ	333	33.3	40	10	13.3	13.3	2	0	1		15		0060179120152
 Breton Grains germés	444	11.1	66.7	19.4	11.1	1	8.3	833	3	306 500 503	18		0055653639305
 Premiere Moisson Carrés aux grains germés	280	10	48	6	0	2	0.6	400	3		50		0029145006067
-Dulano 6 BRATWURST SAUSAGES MADE IN GERMANY 540ge	296	12	1	27	1	0	12	787	4	331	90		4335619012707
+Dulano 6 BRATWURST SAUSAGES MADE IN GERMANY 540ge	296	12	1	27	1	0	12	787	4	331	90		4335619012707	sausage:90
 Montezuma's Happy Hippy 74% Cocoa Organic Orange & Geranium Dark Chocolate	587	10	33	44	25	10	26	120	3				5060719920162
 Gerber Mango Apple Pear purée	62	0	18	0	12.5	1.6	0	8	1		128		08872180
 Gerber Soothe 'n' Chew Teething Sticks Banana	300	6.7	80	3.3	13.3	0	0	133	4	422 471 500			0055000201742
@@ -211,7 +211,7 @@ Gerber Mealtime for Baby Turkey & Veggies	68	2.5	9.9	2.5	4.3	1.2	0						00550002
 Gerber Organic Wheat and whole-grain oatmeal mango carrot	393	10.7	82.1	3.6	25		0		4	101			0055000381772
 Noah Martin's German salami allemand	390	21	2	33	1	0	12	1480	-		55		0840545011013
 Bob's Red Mill Wheat Germ	400	26.7	53.3	6.7	6.7	13.3	1.3	0					0039978002167
-Gerber Garden Veggies	49	2.5	11.1	0.3	2.5	1.9					162	1	0055000200462
+Gerber Garden Veggies	49	2.5	11.1	0.3	2.5	1.9					162	1	0055000200462	jar:162
 Boulangerie Grissol Baguettes grain germé	467	13.3	63.3	20	6.7		1.7	567	-				0056951449412
 Gerber	70	0	20	0	15	1	0	10000	-				0055000374057
 Gerber Croutilles de Quinoa	500	14.3	57.1	21.4	0		0	0	-				0055000382106
@@ -240,7 +240,7 @@ Gerber Graduates lil meals pasta stars with chicken and vegetables	71	2.9	10	2.1
 Gerber Lil' Bits Oatmeal Banana Strawberry Cereal (Crawler)	400	6.7	73.3	6.7	0	6.7	0	0	3	340	15		0015000070311
 Gerber Nature select baby apple juice imp	51	0	11.9	0	11		0		1			1	0015000020712
 Gerber Organic Variety Pack: Pear Spinach, Pear Mango Avocado & Apple	50	1	11	0	10	1.5	0	40	1				0015000074586
-Arla Protein bæger	72	10	6.6	0.2	6.3		0.1	47	4	440 960	200		6413300019421
+Arla Protein bæger	72	10	6.6	0.2	6.3		0.1	47	4	440 960	200		6413300019421	pot:200
 Gerlinéa Snack Dark & White Chocolate	345	20	29	12	16	30	6.8	120	-				5410063043770
 Jumbo Geraspte Cheddar	389	25	1.8	31	0	0	23	787			20		8717228611360
 Deutsche Kuche German style pickles	38	0.7	7.3	0.4	6.6	0.5	0.1	1488	3				4069366099017
@@ -251,11 +251,11 @@ Gerber Rice Single Grain Cereal (Supported Sitter) imp	400	6.7	80	3.3	6.7	0	0	67
 Wheat germ / weizenkeime / germes de blé	368	27.2	35.1	9.5	10	16.3	1.8	7	1		100		7627537765214
 Gerber Carrot imp	31	0.9	8	0	3.5	1.8	0	62	-				01563809
 Gerber Multigrain Oatmeal & Fruit	429	12.5	64.3	16.1	25	3.6	0	179	4	1100 322 340			0065000138160
-Carl Kuhne Kg Traditional german barrel sauerkraut	34	1.2	4.7	0	1.2	2.4	0	518	3		85		0078192050554
-Fond O' Foods German Butter	771	0	0	85.7	0		57.1	0	2		14		0857689001091
+Carl Kuhne Kg Traditional german barrel sauerkraut	34	1.2	4.7	0	1.2	2.4	0	518	3		85		0078192050554	cup:170
+Fond O' Foods German Butter	771	0	0	85.7	0		57.1	0	2		14		0857689001091	tbsp:14
 Gerber Cherry banana vanilla	54	1.4	13.4	0.4	9.2	1.9	0.1	5	4	428 440			0015000081096
 Gerber Puffs Peach (Crawler)	357	0	85.7	0	14.3		0	0	4	306 322			0015000045258
-Gerber Soothe’n’chew teething sticks imp	333	0	73.3	0	13.3			133	4	306 322 422 500	15		0015000046187
+Gerber Soothe’n’chew teething sticks imp	333	0	73.3	0	13.3			133	4	306 322 422 500	15		0015000046187	teething stick:15
 Gerber Truly tropical blend fruit & veggie melts	429	14.3	85.7	0	57.1		0	143	4	428			0015000047900
 German White Djath	255	8	4	23	4		0.9	983	-				4008960203666
 Bechtle Traditional German Egg Noodles Broad Noodles	364	12.5	69.6	2.7	0.8	3.6	0.7	18			57		0658842652170
@@ -270,7 +270,7 @@ By sainsbury's German Salami Slices	310	20	1	25	1	0.5	10	1520					01227901
 Aldi German peppered roast pork loin	132	20.6	2	4.6	0.8	0	1.9	660	-				4088600019147
 The Deli PEEL HERE deli GERMAN SMOKED HAM Gently cooked, sm	161	19	1	9	1	0	3.6	652			100		4061459743180
 German Smoked Cheese with Ham Slices	299	21	2	23	0.9	0.5	15	680	4	250 301 331 340 450 452			4088600046594
-Sainsbury's German Pizza Pepperoni	446	15.5	4	41	2.5		16	1140	4	160c 301 392	20		00497138
+Sainsbury's German Pizza Pepperoni	446	15.5	4	41	2.5		16	1140	4	160c 301 392	20		00497138	slice:3.3
 Waitrose German Cambozola	434	13.5	0.5	42	0.5		25.4	688	-				5000169663905
 Kotanyi Oregano gerebelt	51	3.3	4.7	0.9	1.9	5.5	0.2	32	1				9001414015421
 Kalnik Gegarter Schweinbauch, geräuchert	231	19.4	0.9	16.6	0.8		6.4	1000	4	250 301			4009238002561
@@ -284,8 +284,8 @@ Mrs. Gerry's Steakhouse Potato Salad	176	2.4	16.8	11.2	4.8	1.6	2.8	392	4	1105 16
 Beckmann’s german farm bread Bread	242	8.9	48.9	0	0	6.7	0	384	3		45		0737349000100
 Delhaize Gerookte Cobourg	197	24	0.5	11	0.5	0	4	6	3	250 252 262 301 331	25		5400119586979
 Edeka Pecorino Romano gerieben	406	25	0	34	0		23	1880	3				4311501141571
-Gerber Apple Chicken Power Blend	88	0.9	14.2	2.7	8	0.9	0.4	13	1		113		0015000073596
-Gerber Apple Strawberry Blueberry Oatmeal Cereal	62	0.9	12.4	0.9	6.2	0.9		4	1		113		0015000076177
+Gerber Apple Chicken Power Blend	88	0.9	14.2	2.7	8	0.9	0.4	13	1		113		0015000073596	tub:113
+Gerber Apple Strawberry Blueberry Oatmeal Cereal	62	0.9	12.4	0.9	6.2	0.9		4	1		113		0015000076177	tub:113
 Gerber Baby food nd foods apple strawberry banana gmo	27	0	6.6	0	5.3	0.4	0		1				0015000076092
 Gerber Grain & grow Puffs Fig Berry	25	0	6	0	1	0	0	0	4	260 306 322	7		0015000045616
 Gerber Green Bean imp	25	1.4	3.2	0.2	2.5	2.2	0	4	1				0015000076016
@@ -293,7 +293,7 @@ Gerber Lil Crunchies snack for baby	500	0	57.1	28.6	0	0	0	500	4	306			0015000048
 Gerber Mango (Sitter)	80	1	19	0	14	1	0	5	1		113		0015000076870
 Gerber Multigrain Cereal (Sitter)	400	6.7	73.3	6.7	20	6.7	0	33	1	340	15		0015000070526
 Gerber Organic Lil' Crunchies White Cheddar Broccoli	210	6	28	8	1		1	2400	4				0015000049010
-Gerber Pear Pineapple (Sitter)	70	0	17	0	12	2	0	0	1		113		0015000076757
+Gerber Pear Pineapple (Sitter)	70	0	17	0	12	2	0	0	1		113		0015000076757	tub:113
 Gerber Probiotic Oatmeal Banana Baby Cereal	400	6.7	80	6.7	13.3	6.7	0	67	1	340	15		0015000070083
 Gerber Soothe N Chew	333	0	73.3	0	13.3		0	133	4	306 422 500	15		0015000046088
 Gerber Spaghetti Rings	94	3.5	13.5	2.9	4.7		0.9	194	4				0015000005351
@@ -302,21 +302,21 @@ Lidl Thai Ger Sweet Chili Sauce	200	0	53.3	0	46.7	0	0	800	4	160c 415	30	1	405648
 Gerber 2nd Foods Sweet Potato (Sitter)	62	0.9	14.2	0	8	0.9	0.1	9			113		0015000076047
 Gerber Banana Apple Pear	435	4.3	100	0	87	4.3	0		1				0015000076429
 Gerber Banana Blueberry Blackberry Oatmeal	80	1	17	0.5	11		0	20	3				0015000074449
-Gerber Butternut Squash	35	0.9	7.1	0	3.5	0.9	0	4	1		113		0015000076030
+Gerber Butternut Squash	35	0.9	7.1	0	3.5	0.9	0	4	1		113		0015000076030	tub:113
 Gerber Mealtime for Baby Ham and Gravy	113	11.3	2.8	5.6	2.8	0	2.1	49	3				0015000012151
 Gerber Pea imp	22	0.9	3.5	0	1.8	0.9	0	4	1				0015000003074
 Gerber Peach	300	0	75	0	60		0		1				0015000076405
 Gerber Pear	70	0	17	0	12		0		1				0015000076061
 Hofmann German Style Mustard	0	0	0	0	0	0	0	26	4		5		0033589090124
-Pete & Gerry's Pure Egg Whites	52	10.9	0	0	0	0	0	166	1		46		0815652000014
+Pete & Gerry's Pure Egg Whites	52	10.9	0	0	0	0	0	166	1		46		0815652000014	tbsp:15.3
 Vis Marine Gerookte Norse Zalmfilet	152	21.2	0	7.2					-		25		8710624327026
 Gerber Banana Carrot Mango	71	0	15.9	0	12.4	2.3	0	11	1				0015000076818
 Gerber Puffs Banana (Crawler) imp	357	0	85.7	0	14.3				4	150c 306 322	7		0015000045210
-Kretschmer Wheat Germ Honey Crunch	400	26.7	60	6.7	20	6.7	0	0	3		15		0818158012352
+Kretschmer Wheat Germ Honey Crunch	400	26.7	60	6.7	20	6.7	0	0	3		15		0818158012352	tbsp:7.5
 Marca Italia Grana Padano Gerieben	398	33	0	29	0		18	600	-		100		8007559055132
 Ja! Cashewkerne (geröstet & gesalzen)	596	17.2	21.9	47.3	6.6	5.5	9	276	3				4337256653893
-Aldi German style cornichons	46	0	10.7	0	7.1		0	536	4		28		4099100266221
-Gerber Banana (Sitter)	88	0.9	22.1	0	17.7	0.9		4			113		0015000076054
+Aldi German style cornichons	46	0	10.7	0	7.1		0	536	4		28		4099100266221	pickle:7
+Gerber Banana (Sitter)	88	0.9	22.1	0	17.7	0.9		4			113		0015000076054	pack:113
 Gerber Natural Sweet Potato	62	0.9	12.4	0	7.1	0.9	0		1				01531509
 Gerber Organic Pear Blueberry Apple Avocado (Sitter)	71	1	15.2	1	10.1		0		1				0015000074920
 Gerber Organic for Baby Puffs Cranberry Orange	286	0	85.7	0	14.3		0	0	4	260 306 322			0015000045630
@@ -336,56 +336,56 @@ Gerber Banana Raspberry & Yogurt with Vanilla	91	1	20.2	0.5	17.2	1	0		1				00150
 Gerber Cereal for Baby powerblend Probiotic Oatmeal Lentil Carrot & Apple	400	13.3	73.3	6.7	6.7	6.7	0	100	4	322 340			0015000080037
 Gerber Graduates lil crunchies baked whole grain corn imp	429	0	71.4	28.6	0		0	73	4	160c 307			0015000048341
 Gerber Graduates pasta pickups chicken and carrot ravioli	82	3.5	14.1	1.2	1.2	1.2	0	227	4	1400 407 412 415			0015000009038
-Gerber Juice	59	0	12.7	0	10.2	0	0	13	1		120	1	0015000020842
+Gerber Juice	59	0	12.7	0	10.2	0	0	13	1		120	1	0015000020842	cup:240
 Gerber Mango Peach Carrot Sweet Potato Oatmeal puree	61	1	13.1	0.5	8.1	1	0		1				0015000492298
 Gerber Organic Pear Peach Strawberry, imp	60	0	15.2	0	10.1	2	0	10					0015000074388
 Gerber Strawberry & kiwi	30	0	6.8	0	5.9		0		4				0015000012526
 Gerber TEETHERS Gentle Teething Wafers Blueberry Apple Beet	375	0	87.5	0	12.5		0	62	4	306 322			0015000049683
 Vleeswaren De Nil Paardenvlees, Ambachtelijk, Gerookt	109	23.2	5	1	1.9		0.5	1220	-				5413131041616
-Wurstkönig German Brand Franks	288	12.1	1.5	25.8	0	0	9.1	848	4	250 262 316	66		0033589134781
-Delba, famous german sunflower seed bread	191	7.3	32.4	3.7	0	8.8	1.5	500	3		68		0740699001741
-Gerber Banana Blueberry	81	1	17.2	1	11.1	1		10	4	428 440	99		0015000081065
+Wurstkönig German Brand Franks	288	12.1	1.5	25.8	0	0	9.1	848	4	250 262 316	66		0033589134781	frank:66
+Delba, famous german sunflower seed bread	191	7.3	32.4	3.7	0	8.8	1.5	500	3		68		0740699001741	piece:68
+Gerber Banana Blueberry	81	1	17.2	1	11.1	1		10	4	428 440	99		0015000081065	pouch:99
 Gerber Organic plant-tastic sweet potato cherry smash with oats	71	2	14.1	0.5	7.1	1	0						0015000044145
 Gerber Teethers Gentle Teething Wafers Banana Peach	375	0	87.5	0	12.5	0	0	0	3	306	8		0015000049621
-Gerber ocean World Cookies Pumpkin, Apple & Cinnamon	433	0	73.3	10	26.7	6.7	0	333	4	322 341 450 500	15		0015000706395
-Gerrit J. Verburg Gustafs, Bears Candy	338	5	80	0	67.5	0	0	10	4	150a 428 510	40		0086232516052
-Gerrity's Dessert Shells	250	4.2	58.3	0	33.3			375	4	160b 281 322 341 415 450 466 471 500	24		0012900007003
-Bakery France Baguette St. Germain	214	7.1	44.6	0	0	1.8		536	3		56		0048556054108
-Duncan hines, signature cake mix, german chocolate	410	2.6	76.9	10.3	46.1	2.6	3.9	974	4	341 415 466 471 500 541	39		0644209411603
-Gerrit J Verburg Gerrit's, Sour Satellite Wafers Filled With Sour Power	375	0	92.5	0	62.5	0	0	300	4	110 129 132 334 500	40		0086232321045
-Gerrit J Verburg Gustaf's, Freeway, Pink Cadillacs Soft Fruit Mix, Fruit Gummies	345	2.5	82.5	0.2	57.5	0	0.2	28	4	260 296 428 903	40		0086232319035
-Read German Potato Salad	96	0.8	17.6	2.8	6.4	0.8	1.6	400	4	250 316	125		0070672711504
+Gerber ocean World Cookies Pumpkin, Apple & Cinnamon	433	0	73.3	10	26.7	6.7	0	333	4	322 341 450 500	15		0015000706395	cookie:3
+Gerrit J. Verburg Gustafs, Bears Candy	338	5	80	0	67.5	0	0	10	4	150a 428 510	40		0086232516052	piece:6.7
+Gerrity's Dessert Shells	250	4.2	58.3	0	33.3			375	4	160b 281 322 341 415 450 466 471 500	24		0012900007003	shell:24
+Bakery France Baguette St. Germain	214	7.1	44.6	0	0	1.8		536	3		56		0048556054108	loaf:448
+Duncan hines, signature cake mix, german chocolate	410	2.6	76.9	10.3	46.1	2.6	3.9	974	4	341 415 466 471 500 541	39		0644209411603	package:469.9
+Gerrit J Verburg Gerrit's, Sour Satellite Wafers Filled With Sour Power	375	0	92.5	0	62.5	0	0	300	4	110 129 132 334 500	40		0086232321045	piece:1.3
+Gerrit J Verburg Gustaf's, Freeway, Pink Cadillacs Soft Fruit Mix, Fruit Gummies	345	2.5	82.5	0.2	57.5	0	0.2	28	4	260 296 428 903	40		0086232319035	piece:4
+Read German Potato Salad	96	0.8	17.6	2.8	6.4	0.8	1.6	400	4	250 316	125		0070672711504	cup:250
 The Fairy Tale Bakery Fairy Tale Bakery, German Rye Bread	219	7	47.4	1.8	0	3.5	0	44	3		57		0094922639325
-Deutsche Kuche German potato blend	155	4.5	20	6.4	0.9	0.9	0.9	273	-		110		4099100190984
+Deutsche Kuche German potato blend	155	4.5	20	6.4	0.9	0.9	0.9	273	-		110		4099100190984	cup:110
 Gerber Apple Banana With Oatmeal (Sitter)	77	1	16	1	10	1	0						0015000073695
 Gerber Nd foods chicken noodle dinner	71	1.8	8	2.2	2.7	0.9	0.4						0015000073084
 Gerber Organic Value Pack: Pear Peach Strawberry, Carrot Apple Mango & Apple	51	0	13.1	0	10.1	1	0						0015000074371
 Premium germans sweet chocolate baking bar	500	7.1	64.3	32.1	50	7.1	17.9	0					0043000055526
-Fresh Thyme Thai-Ger Sweet Chili Sauce	206	0	50	0	47.1	0	0	765	-		34		0841330116463
+Fresh Thyme Thai-Ger Sweet Chili Sauce	206	0	50	0	47.1	0	0	765	-		34		0841330116463	tbsp:17
 Gerber Fruit & Veggie Favorites Variety Pack 16 Count	44	0.4	10.6	0	8.8	0.4	0		-				0015000186739
 Gerber Mango	52	0.5	10.2	0.3	0	1	0	12					01568008
-Gerber Natural Banana With Vitamin C (Sitter)	429	4.8	100	0	95.2	4.8	0	5			99		0015000044558
+Gerber Natural Banana With Vitamin C (Sitter)	429	4.8	100	0	95.2	4.8	0	5			99		0015000044558	pouch:99
 Gerber Organic Apple	56	0	14	0	11	1	0						01528204
 Gerber Organic Oatmeal Millet Quinoa Cereal (Sitter)	60	2	11	1	1		0	0	-				0015000210182
 Gerber Organic Variety Pack: Mango Apple Carrot Kale, Apple Peach & Banana	91	1	21.2	0	17.2	3	0	3					0015000074333
 Gerber Puffs Apple Cinnamon imp	357	0	85.7	0	14.3		0	0					0015000045265
-Germack Motor City Trail Mix	467	10	56.7	23.3	46.7	6.7	6.7	67	-		30		0088401249020
+Germack Motor City Trail Mix	467	10	56.7	23.3	46.7	6.7	6.7	67	-		30		0088401249020	tbsp:10
 German potato salad	157	2.9	15.7	9.3	3.6	1.4	1.8	336	-				0036217774403
 K-Classic Bauernschinken mild geräuchert	243	26	10	15	0.5		6.4		-		100		4063367258794
 Meica Real german Sausage	244	12.2	0	21.1			8.9	700	-		90		0087856858207
 Melkan Goudse geraspte kaas jong belegen 30+	288	28.9	1.7	18			12.5		-		20		8718989755218
 Tesco 11 German Peppered Salami Slices	307	20.5	1.8	23.8	0.4	1.4	9.1	1361	-		100		5057753032050
-Trader Joe's German Iced Gingerbread	455	6.1	66.7	18.2	30.3	3	12.1	182	4	450 500	33		00795210
+Trader Joe's German Iced Gingerbread	455	6.1	66.7	18.2	30.3	3	12.1	182	4	450 500	33		00795210	cookie:99.1
 Gerber Freeze-dried yogurt snacks	429	14.3	71.4	7.1	57.1	0	0	290					0015000048297
 Gerber Graduates for toddlers apple cinnamon cereal bar	368	5.3	68.4	5.3	42.1	5.3	0	187	4	322 330 415 422 466			0015000013615
-Gerber oatmeal cereal 8 oz	400	13.3	66.7	6.7	6.7	6.7			-		15		0015000687724
-Gerrit's Satellite Wafers Blue Raspberry Sour Powder	361	0	88.9	0	50		0	56	4	296 322 330 500 551	36		0086232340039
+Gerber oatmeal cereal 8 oz	400	13.3	66.7	6.7	6.7	6.7			-		15		0015000687724	cup:60
+Gerrit's Satellite Wafers Blue Raspberry Sour Powder	361	0	88.9	0	50		0	56	4	296 322 330 500 551	36		0086232340039	piece:1.3
 Ambrosiae Granola bio à base de sarrasin germé et super aliments	435	9.2	66	14	24		5.4	3	-				8052204790241
-German fine bread	263	7	52.6	3.5	8.8	7	0	684	3		57		0000127534563
+German fine bread	263	7	52.6	3.5	8.8	7	0	684	3		57		0000127534563	slice:28.5
 Gusteria Geräucherter Fadenkäse Tel Peyniri	290	24	1.9	21	0.5		14	669	-				9006037014820
-Maggi, spaetzle authentic german dumplings	370	10.9	73.9	3.3	2.2	2.2	0	370	3	334 500	46		0028000691806
-Natural casing german brand franks	288	12.1	1.5	25.8	0	0	9.1	848	4	250 262 316	66		0033589123266
-Pete & Gerry's Organic Jumbo Eggs	143	12.7	0	9.5	0	0	3.2	143	-		63		0815652002544
+Maggi, spaetzle authentic german dumplings	370	10.9	73.9	3.3	2.2	2.2	0	370	3	334 500	46		0028000691806	cup:139.4
+Natural casing german brand franks	288	12.1	1.5	25.8	0	0	9.1	848	4	250 262 316	66		0033589123266	link:66
+Pete & Gerry's Organic Jumbo Eggs	143	12.7	0	9.5	0	0	3.2	143	-		63		0815652002544	egg:63
 Gerber Wonder foods puffed multigrain snack	500	14.3	57.1	28.6	14.3	0	0	71	-				0015000045876
 Bergader Basils geräucherter Chili/Paprika	253	18.8	0.4	19.5	0.4		12.8		-				2130374002787
 Bio+ Karotten geraspelt / Carottes râpées / Carote grattugiate	26	0.7	6.1	0.2					-				4061463668394
@@ -395,7 +395,7 @@ Gerber Butter squash	44	0.9	6.2	0	2.7	0.9	0		-				01533109
 Gerber Durazno	56	0.9	13.6	0.2	9.6	0.7	0	3	-				7501058614131
 Gerber Foods	79	4.6	11.2	1.6	2	1.3	0.7	197	4		152		0015000056056
 Gerber HarvestBowl Mediterranean Style	91	2.3	14.1	2.7	3.1	1.6	0.4	133	-				0015000807924
-Gerber Healthy Digestion - Mango, Banana, Apple	71	1	14.1	1	9.1	2		10	-		99		0015000081003
+Gerber Healthy Digestion - Mango, Banana, Apple	71	1	14.1	1	9.1	2		10	-		99		0015000081003	pouch:99
 Gerber Natural Apple Prune with Vitamin C	53	0	13.3	0	10.6		0		-				01563100
 Gerber Nature select baby fruit juice	76	0	16.1	0	15.3		0		-				0015000020729
 Gerber Organic Banana Mango (Sitter)	89	1.1	21.1	0	16.7	1.1	0		-				0015000228491
@@ -409,7 +409,7 @@ Gerlinea Chocolat orange	415	22	50	14	39	3.5	8		-		100		10124482
 Albert Heijn Wit tarwebroodje met 18% gerookte zalmsnippers	218	9.2	30	6.3	1.1	2.2	2.9	464	-				2228331004759
 Gerblé Pain sans gluten	242	4	42	4.7		7.3			-		22		03617241
 Gėrybių Ragas Džiovinti Drakonų Vaisiai	380	5	79	4.5					-		100		4779023392398
-Pete And Gerry’s Organic Eggs	250	21.4	0	17.9					-		28		0815652002216
+Pete And Gerry’s Organic Eggs	250	21.4	0	17.9					-		28		0815652002216	egg:28
 Dr Gerard Ring	438	6.2	62.5	18.8	25	0	9.4	156	-				5906372279028
 German brand franks	273	10.6	6.1	22.7	1.5	0	7.6	864	-				4099100065756
 Deutschlander german sausages	1	0.2	0.3	0	0	0	0	0	-				0087856858108
@@ -418,16 +418,16 @@ Dulano Peppered German Salami	382	20	1	33	0.5	0.5	14.2	1298	4	250 301	5		4335619
 Ja! Geriebener Gouda	370	29	3	29	0.1	0	20	720	3		50		4388860204148
 Waitrose German wafer thin Brunswick ham	119	23.7	0.5	2.3	0.5		1	772	3	316			5000169582305
 Edeka Gouda gerieben 48% Fett i. Tr	343	22.6	1.7	27.3	0	0.3	18.9	760	3				4311501702048
-Aldi German Peppered Salami	400	20	2	34			14	3	4	250 301	20		4088600562537
-Coop German Style Ham	301	54.1	1.4	8.6	1.4		3	2627	-		37		5000129349481
+Aldi German Peppered Salami	400	20	2	34			14	3	4	250 301	20		4088600562537	slice:5
+Coop German Style Ham	301	54.1	1.4	8.6	1.4		3	2627	-		37		5000129349481	slice:18.5
 The Deli German Salami&Smoked Cheese Selection 08 Feb	349	23	1.5	28	0.5		10	1680	4	428			4088600044668
 Freya's German Wholemeal Sourdough	259	9.3	42.5	4.5	3		0.7	373	-				9414987011781
-Waitrose German Brunswick Ham	111	20	0.5	3.2	0.5	0.5	1.1	988	-		100		5000169670699
+Waitrose German Brunswick Ham	111	20	0.5	3.2	0.5	0.5	1.1	988	-		100		5000169670699	pack:100
 Sainsbury's German Smoked Cheese	299	20.7	0.5	24	0.5		15.8	1320	4	339 452			00450584
-Premiere Moisson Baguette aux grains germés biologique	267	9.3	52	3.3	0	4	0.4	587	3		75		0029145681226
+Premiere Moisson Baguette aux grains germés biologique	267	9.3	52	3.3	0	4	0.4	587	3		75		0029145681226	de baguette:300
 Alesto Cashewkerne geröstet & ungesalzen	625	18.7	21.9	50.6	5.9	3.8	9.3	12					4056489235422
 Beste Ernte Konserve - Gemüse - Geröstete Paprika mit Olivenöl	44	0.7	8.6	0.3	6.9	2.5	0.1	315	3	330			4316268457354
-Dulano German Salami	378	20	1	33	0.5	0.5	14.2	393	-		5		4335619254114
+Dulano German Salami	378	20	1	33	0.5	0.5	14.2	393	-		5		4335619254114	slice:5.2
 Pams Sliced gerkins	33	1.6	6.4	0	5.2	0	0	552	-		25		9415077033096
 Deli Culture German Style Salami	413	20	1.5	36	0.5	1.8	13	1534	4	250 301			5010292965135
 Delicatessen Fine Eating German Frankurters	263	15.5	0.8	22	0.8	0	6.2	3	4	250 301 450 471 621			4010198030631
@@ -437,11 +437,11 @@ Bauern Gut Salami geräuchert	332	19	1	28	0.5		11.2	1400	-		100		4008533211937
 Gerber Organic Biscuits Apple Flavour	40	0	6	1.5	2		0	0	4	322 501 503			0055000377775
 Gerber org pear banana blueberry	78	0.8	21.9	0	14.8	1.6	0		-			1	0055000374064
 Nutriforce Pain dr Kamut germé	294	11.8	58.8	1.5	2.9		0.3	338	-				0770278501560
-Piller's German salami	352	24.1	1.9	27.8			13	1630	-		54		0069401004536
+Piller's German salami	352	24.1	1.9	27.8			13	1630	-		54		0069401004536	slice:9
 Waitrose & Partners German Beechwood Smoked Streng	299	20.7	0	24	0	0	15.8	1300	4	339 452	100		5000169663677
 Bob's Red Mill Germe de blé	409	27.3	45.5	9.1	18.2		0	0	-				0039978311504
 Brandt German Salami	400	20	1.8	34.5	0		12.7	1564	-				0773321159503
-Compliments German-Style Smoked Sausages	300	12	3	27	2	1	9	710	-		100		0055742549249
+Compliments German-Style Smoked Sausages	300	12	3	27	2	1	9	710	-		100		0055742549249	sausage:100
 Gerber Apple Puree	55	0	12.5	0	11.7	0.8	0		-				36335558
 Gerber Raviolis au fromage en sauce tomate avec légumes assortis	113	3.3	16	4	4.7	2		102	-		150		0015000049850
 Gerber banan mango avocado	78	1.1	18.9	1.1	11.1		0		-			1	0055000382205
@@ -453,8 +453,8 @@ Quaker Germe de blé	400	20	46.7	10	6.7		2		-				0055577105207
 Schneiders German Salami	464	28.6	7.1	35.7	0	0	12.5	1786	-				0063100132521
 Waitrose German smoked salami	302	21.7	0.5	23.5	0.5		8.7	1600	-				5000169582220
 Gerber Biscotte de riz	375	0	100	0	0		0	0					0055000382861
-Farmers Gold German Egg Noodles	376	15.3	68.2	3.5	3.5	1.2		35	-		85		0620698314182
-Gerard Family foods Agave syrup	300	0	75	0	75	0	0	0			10		9311106999992
+Farmers Gold German Egg Noodles	376	15.3	68.2	3.5	3.5	1.2		35	-		85		0620698314182	package:509
+Gerard Family foods Agave syrup	300	0	75	0	75	0	0	0			10		9311106999992	serve:10
 Compliments Grains germes a l'asiatique	200	6	38	3	4		0.4	1200	-				0055742533309
 Croutons gerbes et ail	357	1.4	71.4	7.1	0	0	0	500	-				0059749983884
 Dare Breton grains germés sel de mer	500	11.1	66.7	19.4	11.1		8.3	778	-				0055653639404
@@ -476,35 +476,35 @@ Gérard Sauce A Poutine	333	11.1	66.7	2.2	11.1	0	0	0	-		9		0628678194342
 Meatman's German Bratwurst	127	18	5	3.4	0.9	0.3	1	494	-		100		0892726000132
 Pain biologique aux grains germés	284	9.5	47.3	6.1	1.4	4.1	0.7	392	-				0029145065064
 Peppered German Salami	95	6	0.6	7.6	0	0.1	2.4	436	-				5052514015716
-Sainsbury's Cheese And Gerkin Brioche	295	10.2	42.3	8.4	12.5	2.9	4.3	1	-		66		5063334039035
+Sainsbury's Cheese And Gerkin Brioche	295	10.2	42.3	8.4	12.5	2.9	4.3	1	-		66		5063334039035	bun:66
 Sarrasin germe deshydrate	353	12.7	75	2.7	0	10	0.5		-				0628220000671
 Sprouted Germe	380	16	72	3	0		0	0	-				0697517001387
 Stapleton Sausage German Bratwurst	140	18	4	5	1	0	2	440	-		100		0877135001017
-Sunterra German Style Seed Bread	273	9.8	37.8	10.7	4.4	6.7	1.3	329	-		45		0203305005798
+Sunterra German Style Seed Bread	273	9.8	37.8	10.7	4.4	6.7	1.3	329	-		45		0203305005798	slce:45
 Tofu germé Extra-Ferme	106	12	0	6	0		0.7	1600	-				0628025016136
 Good Food German-Style Beef Patties	127	6.5	10.1	6.7	1.2		1.8	33	-		504		0681603603791
-Chez Gerard Sauce à spaghetti	83	5	10	2.9	6.7	0.8	0.8	275	-		120		0628678194069
-Freybe German-Style Charcuterie Salami	100	7	0	8	0	0	3	450	-		100		0064359106516
-Agrarfrost Germany Minions Tatter Tots	221	2.3	29.1	10.5	1.2	3.5	1.7	360	-		86		4003880100095
+Chez Gerard Sauce à spaghetti	83	5	10	2.9	6.7	0.8	0.8	275	-		120		0628678194069	cup:240
+Freybe German-Style Charcuterie Salami	100	7	0	8	0	0	3	450	-		100		0064359106516	piece:16.7
+Agrarfrost Germany Minions Tatter Tots	221	2.3	29.1	10.5	1.2	3.5	1.7	360	-		86		4003880100095	piece:21.5
 Aldi Gerookte schouderham	119	17	3	4.5	2.5		1.5		-		150		23066465
-Compliments Dry-Cured, Naturally Smoked German Salami	352	24.1	1.9	27.8	0	0	11.1	1333	-		54		0055742581270
+Compliments Dry-Cured, Naturally Smoked German Salami	352	24.1	1.9	27.8	0	0	11.1	1333	-		54		0055742581270	slice:9
 Coop JB German Pork Sausage	230	14	3	17	0	0	6	560	-		108		0209019304776
 Farmersgold Spaetzle German Egg Noodles	376	15.3	68.2	3.5	3.5	3.5	1.2	35	-		85		0620698314212
-Foodland German Style Salami, Cooked	600	40	0	46.7			16.7	2267	-		15		0273148008386
+Foodland German Style Salami, Cooked	600	40	0	46.7			16.7	2267	-		15		0273148008386	slice:3
 Gerard Seafood Stuffed Shell	123	7.1	9.1	6.3	1.1	0.6	1.7	331	-		350		0628678194366
-Gerber Biscuits	444	5.6	77.8	11.1	22.2	0	5.6	0	-		9		0055000213920
-Gerties Chocolate Peanut Butter Pie	413	9.3	24	32	13.3	2.7	13.3	113	-		75		0627987983852
+Gerber Biscuits	444	5.6	77.8	11.1	22.2	0	5.6	0	-		9		0055000213920	biscuit:4.5
+Gerties Chocolate Peanut Butter Pie	413	9.3	24	32	13.3	2.7	13.3	113	-		75		0627987983852	tarte:150
 Gérard Lasagne A La Viande	172	10	20	6	4.8	2	3.2	152	-		250		0628678194052
 Gérard Paté A Viande	352	10.4	20.8	24	0.8	0	9.6		-		125		0628678194014
 Iga Comp Salami German	360	23	1	29	0	1	10	1340	-				2073148008847
 Ivan's Sausage German Sausage	250	14	8	17	7			760	-		100		0225142011558
-Ivan's Sausage Sweet German Sausage	250	14	8	17	7	0	7	770	-		100		0225150007284
-Le Fournil Ancestral Grains germés / Germinated grains	257	8.6	42.9	4.3	0	5.7	0.6	343	-		35		0083593400303
-Meadow Creek Sausage & Meat German Bratwurst	120	19.2	0	4.8	0	0	1.6	360	-		125		0843661005041
+Ivan's Sausage Sweet German Sausage	250	14	8	17	7	0	7	770	-		100		0225150007284	sausage:44.4
+Le Fournil Ancestral Grains germés / Germinated grains	257	8.6	42.9	4.3	0	5.7	0.6	343	-		35		0083593400303	slice:35
+Meadow Creek Sausage & Meat German Bratwurst	120	19.2	0	4.8	0	0	1.6	360	-		125		0843661005041	saucisse:125
 Morrisons German Pepperoni	469	17.2	1.3	43.8	0.5	0.4	17.5	1428	-		100		5010525423920
 Mother Dough Bread Co. (Freson Bros) German Rye Sourdough	220	6	44	2		20		42	-		50		0240125003993
 Oktoberfest German Mustard	210	6	28	6	27	6		0	-		10		4069365987513
-Saint Germain Bakery Yolk Custard Mooncake	338	1.5	3.8	35.4			20	38	-		65		0827348011372
+Saint Germain Bakery Yolk Custard Mooncake	338	1.5	3.8	35.4			20	38	-		65		0827348011372	per piece:65
 Saint-Germain Spaghetti Sauce	92	7.5	7.5	3.3	3.3	2.5	1.7	350	-		120		0021688109897
 Carré aux grains germés	280	9.3	46.7	6.7	1.3	4	1.3	453	-				0205000405255
 Carré aux grains germés biologique	269	9.6	44.2	6.7	0		1	442	-				0205000604757

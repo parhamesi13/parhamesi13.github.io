@@ -1,16 +1,16 @@
 Dr. August Oetker Nahrungsmittel KG Bereich Tiefkühlkost Ristorante Pizza Vegetale	193	6.7	22	7.9	3.5	2	2.6	388	3	260 300 330	100		4001724039143
 Fratelli Beretta Bresaola della Valtellina PGI	165	34	0.5	3	0.5		1.1	1475	4	100 250 252	70		8007660019290
-Fratelli Beretta Prosciutto di Parma	267	26.7	0	16.7	0	0	6.7	1833	-		30		8007660156186
-Beretta Prosciutto di Parma	267	26.7	0	16.7	0	0	6.7	1833	-		30		8007660019481
+Fratelli Beretta Prosciutto di Parma	267	26.7	0	16.7	0	0	6.7	1833	-		30		8007660156186	slice:15
+Beretta Prosciutto di Parma	267	26.7	0	16.7	0	0	6.7	1833	-		30		8007660019481	slice:15
 Fratelli Beretta Prosciutto	214	25	0	12.5	0	0	5.4	1857	-		28		0073541808282
 Fratelli Beretta Prosciutto di San Daniele DOP	270	27	0.5	18	0.5			1967	-				8007660010846
-Fratelli Beretta Beretta Power Pack Salami Almonds Cheese Crisps	512	32.6	7	39.5	2.3	4.7	11.6	744	4	250	43		0073541749806
+Fratelli Beretta Beretta Power Pack Salami Almonds Cheese Crisps	512	32.6	7	39.5	2.3	4.7	11.6	744	4	250	43		0073541749806	package:43
 Fratelli Beretta Roll & Go Prosciutto and Mozzarella	214	26.8	1.8	12.5	0	0	6.2	1839	-				0073541820222
 Fratelli beretta mount olive coppa	357	25	0	28.6	0	0	5.4	1036	4		28		0073541410607
-Beretta Parma Ham	267	26.7	0	16.7	0	0	6.7	1833			30		0073541104803
+Beretta Parma Ham	267	26.7	0	16.7	0	0	6.7	1833			30		0073541104803	slice:15
 Berezka Pork & Beef Pelmeni	214	11.9	21.4	9	0.6		3.3		-				3800228361030
 Fratelli Beretta Roll & Go Sweet Soppressata & Mozzarella	300	26.5	1.8	21.2			8.8	1235	-		57		11111610
-Fraternity Beretta Pepperoni	357	25	0	28.6	0	0	8.9	1640	-		28		0073541707608
+Fraternity Beretta Pepperoni	357	25	0	28.6	0	0	8.9	1640	-		28		0073541707608	package:84.8
 Beretta uncured antipasto	214	25	0	12.5	0		5.4	1857	-				0073541305316
 Green Beret Vanilla	349	58.1	20.3	4.4	0	2.9	4.4	1163	-				0850004759905
 Fratelli Beretta Coppa	322	26	0.5	24	0.5		9	1720	4	250 252 301			8007660755426
@@ -21,6 +21,6 @@ Beretta Prosciutto	100	13.3	0	5	0	0	1.7	1100	-		30		0073541160809
 Beretta Beef Jerky	260	42	2	10	0	0	3	1400	-				0833307000127
 Beretta Organic Chicken Dogs	200	14	2	12	0	0	3	540	-				0833307000462
 Fratelli Beretta Italian antipasto	300	26.7	0	23.3	0	0	8.3	1767	-				8007660219522
-Beretta Beef Jerky Honey Garlic Ginger	400	38	12	22	8	0	7	980	-		50		0833307007379
-Beretta Chicken Pot Pie	258	7.1	15.4	18.7	1.1	1.1	11.5	225	-		182		0833307004002
-Beretta Farms Ground Bison	220	19	0	15	0	0	5	65	-		100		0833307003654
+Beretta Beef Jerky Honey Garlic Ginger	400	38	12	22	8	0	7	980	-		50		0833307007379	package:50
+Beretta Chicken Pot Pie	258	7.1	15.4	18.7	1.1	1.1	11.5	225	-		182		0833307004002	pie:910
+Beretta Farms Ground Bison	220	19	0	15	0	0	5	65	-		100		0833307003654	cup:200

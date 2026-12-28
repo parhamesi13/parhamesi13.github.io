@@ -1,10 +1,10 @@
 Nexba Mixed Berry Kombucha	2	0	0	0	0	0	0	8	4	330 960 968		1	5060770730281
-Remedy Wild Berry No Sugar Kombucha	1	0	0	0	0				-		355	1	9350271004704
-Kirkland Signature Organic Kombucha Ginger Lemonade	15	0	4	0	3.8	0	0	4	3		473	1	0096619274802
+Remedy Wild Berry No Sugar Kombucha	1	0	0	0	0				-		355	1	9350271004704	can:355
+Kirkland Signature Organic Kombucha Ginger Lemonade	15	0	4	0	3.8	0	0	4	3		473	1	0096619274802	bottle:473
 Health Ade KOMBUCHA Passion Fruit Tangerine	17	0	3.8	0	3.6	0	0	0	4		473	1	0851861006867
-Brew Dr Island Mango Kombucha	17	0	4.1	0	3.6				1		414		0857161008464
+Brew Dr Island Mango Kombucha	17	0	4.1	0	3.6				1		414		0857161008464	bottle:414
 Ciao Dragon Kombucha	15	0	2.4	0	1.7	0	0	0	4	290 960a	330	1	3770037280016
-Synergy The Real Kombucha Trilogy	11	0	2.5	0	2.5		0	2	3		473	1	0722430110165
+Synergy The Real Kombucha Trilogy	11	0	2.5	0	2.5		0	2	3		473	1	0722430110165	bottle:473
 Ciao Kombucha Peche	17	0	2.7	0	1.2	0	0	0	4	290 960a	330	1	3770037280023
 VitaLife Kombucha	19	0	4.9	0	4.7	0	0	4	3		473	1	4099100021356
 GT's Gingerade Organic & Raw Kombucha	11	0	2.5	0	2.5	0	0	2	3		473	1	0722430200163
@@ -13,11 +13,11 @@ Ciao Kombucha Fruits Rouges	14	0	2	0	1.4	0	0	0	4	290 960a	330	1	3770037280054
 Ciao Kombucha Mangue Passion	16	0	2.4	0	2.2	0	0	0	4	290 960a	330	1	3770037280078
 Health-Ade Kombucha Pink Lady Apple	17	0	4	0	4			0	4		473	1	0851861006126
 Biogroupe Kombucha Lemon	11	0	2.5	0	2.5	0	0	0	1			1	3760192490740
-Costco Organic Kombucha Ginger Lemonade	19	0.1	4.7	0.1	4	0.8	0	0	3		473	1	0096619190546
+Costco Organic Kombucha Ginger Lemonade	19	0.1	4.7	0.1	4	0.8	0	0	3		473	1	0096619190546	bottle:473
 Remedy Kombucha Wild Berry	2	0	1.5	0	0		0	0	4	960 968			9350271002151
 Solevita Kombucha Ginger And Lemon	16	0	2.3	0	1.7	0	0	0	4	290 960a	100	1	4056489965893
 CIAO Kombucha	14	0	2.2	0	1.9	0	0	0	4	290 960a			3770037280085
-Brew Dr. Kombucha Clear Mind	14	0	3.6	0	2.9	0	0	0	3		414	1	0851107003001
+Brew Dr. Kombucha Clear Mind	14	0	3.6	0	2.9	0	0	0	3		414	1	0851107003001	bottle:414
 Humm Mango Passionfruit Probiotic Kombucha	10	0	2.5	0	2.3			0	4		355	1	0855218008054
 Synergy Honeycrisp Apple Kombucha	13	0	3	0	3			2	3		473	1	0722430790169
 Ciao Kombucha saveur Menthe	13	0	1.9	0	1.6	0	0	0	4	290 960a	330		3770037280030
@@ -30,8 +30,8 @@ Remedy Kombucha Ginger Lemon	3	0	2	0	0		0	0	4	960 968			9350271001758
 Rise Kombucha Mango & Papaya	2	0	0.5	0	0.5		0	0	-				0818762001810
 Kombucha	2	0	0.4	0	0.4		0	0	-				0818762001919
 Ciao KOMBUCHA Gingembre Hibiscus	19	0	3	0	2.4	0	0	0	4	290 960a		1	3770037280009
-Brew Dr Superberry Kombucha	17	0	4.1	0	3.1	0	0	1	3		414		0851107003032
-Nori Komi Furikake Furikake Rice Seasoning	500	16.7	33.3	25	33.3	12.1	4.6	4167	3		6		0011152276410
+Brew Dr Superberry Kombucha	17	0	4.1	0	3.1	0	0	1	3		414		0851107003032	fluid ounce:29.6
+Nori Komi Furikake Furikake Rice Seasoning	500	16.7	33.3	25	33.3	12.1	4.6	4167	3		6		0011152276410	tbsp:6
 Health-Ade Kombucha Mango Lemonade	17	0	4.2	0	4			0			473	1	0811184032240
 Gt's Synergy Trilogy The Real Kombucha	11	0	2.5	0	2.5			2	3		473	1	0722430110486
 Kombucha Framboise	11	0	2.5	0	2.5		0	0	3		100	1	3760192494151
@@ -40,17 +40,17 @@ Synergy Mystic Mango Raw Kombucha	12	0	3.3	0	3.3	0	0	2	3		240	1	0722430500171
 President's Choice Raspberry Hibiscus Kombucha	3	0	0.8	0	0.8		0		4	290			0060383205287
 Rise Kombucha Kiwi & Pineapple	2	0	0.5	0	0.5		0	0	4	290 415 960			0818762001803
 Synergy Divine Grape Kombucha	17	0	4.2	0	4.2	0	0	2	3		240	1	0722430800172
-Gutsy Kombucha flamboyant	13	0	3.4	0	3.1	0	0	3	-		355	1	0892701001253
+Gutsy Kombucha flamboyant	13	0	3.4	0	3.1	0	0	3	-		355	1	0892701001253	can:355
 Cove Org Kombucha strawberry lime	13	0	3.4	0	2.8	0	0		-			1	0628250842920
-Pc Organic raw kombucha Mango Tumeric	6	0	1.5	0	1.3			2	-		473	1	0060383019334
+Pc Organic raw kombucha Mango Tumeric	6	0	1.5	0	1.3			2	-		473	1	0060383019334	bottle:473
 Rise Kombucha Peach & Mango	14	0	3.4	0	3.4		0	0	-				0818762002015
 Remedy Kombucha Mango Passion	2	0	1.5	0	0		0	0	-				9350271002168
 Kombucha Drink	10	0	2.5	0	2.5		0		-				0722430600475
 Kombucha Gingembre	12	0	3.6	0	2.8		0	0	-				0628110675309
 Kombucha organic	2	0	0.4	0	0.4		0	0	-				0818762001902
 Rise kombucha bio pastheque & menthe	4	0	1	0	1		0	75	-				0818762001834
-Hip Pop Apple & Elderflower Organic Kombucha	16	0.9	2.5	0.3	2.5		0.1	0	4		330	1	5060512670943
-Kevita Live Probiotic Kombucha Pineapple Peach	9	0	2	0	2			6	4	960	450		0853311003600
+Hip Pop Apple & Elderflower Organic Kombucha	16	0.9	2.5	0.3	2.5		0.1	0	4		330	1	5060512670943	can:330
+Kevita Live Probiotic Kombucha Pineapple Peach	9	0	2	0	2			6	4	960	450		0853311003600	bottle:449.5
 GT's Synergy Raw Kombucha	13	0	3	0	3		0	2	3		473	1	0722430830162
 Synergy Raw Kombucha - Lemon Berry	13	0	3.4	0	3.4		0	2	3		473	1	0722430710167
 Health-Ade Kombucha	15	0	3.6	0	3.4				3		473	1	0851861006164
@@ -64,11 +64,11 @@ Nexba Kombucha	2	0	0.2	0	0	0	0	0	4	330 960 968	100	1	9348207001200
 GT's T s enlightened strawberry synergy organic vegan raw kombucha	13	0	3.4	0	3.4	0	0	2	3		240	1	0722430400167
 Welpac Dashi Kombu Dried Seaweed	200	0	40	0	10	20	0	2600	1		5		0011152134079
 Kombucha Energy Gingembre	11	0	2.5	0	2.5		0	0	3			1	3760192493284
-Glow Up Health-Ade Kombucha Citrus Immune Boost	18	0	4	0	3.7			0	1		454		0811184031441
-GT's Watermelon Wonder Kombucha	15	0	3.8	0	3.8	0.3	0	2	1		473	1	0722430340166
+Glow Up Health-Ade Kombucha Citrus Immune Boost	18	0	4	0	3.7			0	1		454		0811184031441	bottle:453.6
+GT's Watermelon Wonder Kombucha	15	0	3.8	0	3.8	0.3	0	2	1		473	1	0722430340166	bottle:473
 Synergy Golden Pineapple Kombucha	13	0	3.4	0	3.4		0	2	3		240	1	0722430420165
 Synergy The Real Kombucha Sacred Life	13	0	3.4	0	3.4		0		1				0722430920160
-Health-Ade Berry Lemonade Kombucha	15	0	3.6	0	3.4				4		473		0811184031250
+Health-Ade Berry Lemonade Kombucha	15	0	3.6	0	3.4				4		473		0811184031250	bottle:473.2
 Kevita LIVE PROBIOTIC KOMBUCHA Ginger	9	0	2.2	0	2			6	4	960	450	1	0853311003587
 Big Easy Bucha Bayou Berry Kombucha	15	0	3.8	0	1.7		0	0	-				0856180007847
 Lychee Peach Kombucha	20	0	4.5	0	3.5	0	0	0	-				0859514007735
@@ -83,20 +83,20 @@ Tonica Kombucha au gingembre	22	1.1	5.1	0	4.5		0	10	4	290 296		1	0627843240013
 Yogi Organic Biologique Green Tea Kombucha	0	0	0	0	0		0	0	-				0076950650213
 Gutsy Kombucha +	14	0.3	3.7	0	3.7		0	0	-				0627843837046
 Rise Kombucha Raspberry & Vanilla	2	0	0.5	0	0.5		0	0	-				0818762001827
-Fous De L'Ile Kombucha Goyave Rose	14	0	3.7	0	3.1				3		355	1	0628110675637
+Fous De L'Ile Kombucha Goyave Rose	14	0	3.7	0	3.1				3		355	1	0628110675637	can:355
 Lemon Ginger Ale Cathys kombucha	45	0	11	0	11		0	6	-		250	1	0040232266195
 Fous de lile kombucha	13	0	3.7	0	3.2		0	0	3				0628110675248
 Cove Kombucha	13	0	3.1	0	2.8	0	0		-			1	0628250842869
-Fou De L'île Ginger Kombucha	14	0	3.7	0	3.1				-		355	1	0628110675590
-Fous De L’île Kombucha Litchi Passion	14	0	3.7	0	0.3	0	0	0	-		355	1	0628110675620
+Fou De L'île Ginger Kombucha	14	0	3.7	0	3.1				-		355	1	0628110675590	can:355
+Fous De L’île Kombucha Litchi Passion	14	0	3.7	0	0.3	0	0	0	-		355	1	0628110675620	canette:355
 GT’s Synergy Raw Kombucha — Trilogy	10	0	2.5	0	2.5	0	0	2	-		240	1	0722430110479
 Gutsy Kombucha Ginger	0	0	0	0	0	0	0						0892701001307
 Gutsy Kombucha+ Sparkling & Alive Beverage	13	0	2.8	0	2.8	0	0		-				0892701001260
 Kombucha Club Clementine	17	0	4.2	0	4.2		0	0					0627843973850
 Kombucha cola	2	0	1.5	0	0	0	0	0	-			1	9350271003103
 President's Choice Blueberry Matcha Kombucha	25	0	6	0	6	0	0		-				0060383019341
-Rise Kombucha Orange & Turmeric	12	0	3.1	0	2.9				-		414	1	0818762001056
-Simple Truth Raspberry Lemon Ginger Kombucha	19	0.2	4.4	0	4.2			0	4		473	1	0011110123732
+Rise Kombucha Orange & Turmeric	12	0	3.1	0	2.9				-		414	1	0818762001056	bottle:414
+Simple Truth Raspberry Lemon Ginger Kombucha	19	0.2	4.4	0	4.2			0	4		473	1	0011110123732	bottle:473
 Synergy Raw kombucha	12	0	3.3	0	3.3		0		-				0722430910178
 Tofino Kombucha Kombucha	18	0	4.4	0	4.4	0	0	0	-				0628176608082
 Tonica Kombucha	8	0.1	3.4	0	1.1	0	0	0	-				0628055923206
@@ -111,7 +111,7 @@ Golden Pineapple Raw Kombucha	12	0	3.3	0	3.3		0		-				0722430420172
 Kombucha Superberry, Ginger lemon, Clear mind	19	0	4.6	0	3.6		0	0	-				0857161008662
 Kombucha original	10	0	2.5	0	2.5		0		-				0722430000176
 Lychee & jasmine kombucha	11	0	2.8	0	2.8	0	0	0	-				0818762001070
-Prospecteur Kombustible - Cherry	28	0	6.8	0	6.8	0	0	9	-		355	1	0628504689837
+Prospecteur Kombustible - Cherry	28	0	6.8	0	6.8	0	0	9	-		355	1	0628504689837	can:355
 Raw Kombucha	12	0	3.3	0	3.3	0	0		-				0722430900179
 KeVita Organic Master Brew Kombucha Tart Cherry	13	0	3.3	0	3.1		0		-				0813513020157
 Booch Kombucha - Strawberry Apple	18	0	4.4	0	4	0	0	2	-		250	1	0628110753304
@@ -124,12 +124,12 @@ Momo Elderflower kombucha	19	0.1	2.8	0.1	2.8		0.1	40	3			1	0604565053749
 One Living Raspberry & Pomegranate Kombucha	15	0	3.8	0	3.6		0	12	4		100	1	5060587581182
 Equinox Kombucha	18	0	3.5	0	3.4		0	0	-				5060452360447
 Equinox Organic White Peace And Strawberry Kombucha	19	0	3.4	0	3.4			0	-				5060452360874
-Aldi Organic Kombucha Key Lime	19	0.4	4	0	3.8	0	0	0	3		473	1	4061461625641
+Aldi Organic Kombucha Key Lime	19	0.4	4	0	3.8	0	0	0	3		473	1	4061461625641	f oz:29.6
 All About Kombucha	13	0.1	2.8	0.5	2.7	1.7	0.2	4	3			1	5392001006309
 Gts Peach Paradise Synergy Kombucha	11	0	2.5	0	2.5			2	3		473	1	0722430750484
 365 Whole Foods Market Organizer c Ginger Lemon Kombucha	17	0.4	3.6	0	3.6	0	0	0	3		473	1	0099482519100
 Brew Dr Organic Kombucha	15	0	3.8	0	3		0	0	3				0857161008723
-Fix8 Sicilian citrus kombucha	14	0	2.6	0	2.6	0	0	4	4		250	1	5070000550022
+Fix8 Sicilian citrus kombucha	14	0	2.6	0	2.6	0	0	4	4		250	1	5070000550022	can:250
 Momo Kombucha Ginger-Lemon	19	0.1	2.9	0.1	2.9	0.6	0.1	40	3			1	0604565053725
 No1 Living Raspberry Kombucha	0	0	1	0	0		0	0	4	960a			5060587580178
 Yugen Botanical Sparkling Tea Y?gen Kombucha Kiwi Mate	15	0	3.8	0	3.8		0	0			320	1	5407005240304
@@ -138,39 +138,39 @@ Equinox Organic Ginger Kombucha	13	0.1	3.1	0.1	3		0.1	0	4				5060452360430
 Health-Ade Organic Watermelon Kombucha	13	0	3.4	0	3.2		0	0	4				0811184030253
 KeVita Organic Master Brew Kombucha Raspberry Lemon	9	0	2	0	2			6	4	960	450	1	0853311003624
 Mother kombucha hopped passion fruit	8	0	2	0	1.7			7	3		354	1	0868569000172
-One Living Mango Kombucha With Lime	18	0	4.4	0	4.3				-		275		5060587581106
+One Living Mango Kombucha With Lime	18	0	4.4	0	4.3				-		275		5060587581106	bottle:275
 Kombucha Mixed Berry	3	0	1.8	0	0	0	0	0	4	960 968			0850005941842
-The Juice Low Sugar Passion Fruit Kombucha	1	0.1	0	0.1	0	0	0	47	-		300	1	4061459257380
+The Juice Low Sugar Passion Fruit Kombucha	1	0.1	0	0.1	0	0	0	47	-		300	1	4061459257380	bottle:300
 Kombu	250	0	50	0	0	25	0	2375					0811670031474
-Simple Truth Organic Kombucha Raspberry Hibiscus	17	0.2	4	0	3.8			0	-		473	1	0011110123695
+Simple Truth Organic Kombucha Raspberry Hibiscus	17	0.2	4	0	3.8			0	-		473	1	0011110123695	bottle:473
 One Living Mango & Lime Kombucha	18	0	4.4	0	4.3		0	0	-				5060587581205
 Ginger lemon kombucha	3	0	1.8	0	0	0	0	0	-				0850005941651
 Gm D-Toc Kombucha Passion Fruit	3	0	0	0	0	0	0	200	-				8809583811834
 Health Ade Peach Strawberry Lychee Kombucha	17	0	3.8	0	3.8			0	-		473	1	0811184032363
-M&S Food Fiery ginger kombucha	18	0.9	2.9	0.1	2.9	0.5	0.1	39	-		250	1	5059572001811
-Lipton Kombucha mango passion	11	0	2.4	0	2.1			1	-		330	1	8720181968709
-Hip Pop Cherry & Blackberry CBD kombucha	18	0.3	2.9	0.4	2.9		0.4	4	4		330	1	5060512670806
+M&S Food Fiery ginger kombucha	18	0.9	2.9	0.1	2.9	0.5	0.1	39	-		250	1	5059572001811	can:250
+Lipton Kombucha mango passion	11	0	2.4	0	2.1			1	-		330	1	8720181968709	portie:330
+Hip Pop Cherry & Blackberry CBD kombucha	18	0.3	2.9	0.4	2.9		0.4	4	4		330	1	5060512670806	can:330
 Marks & Spencers Kombucha -fiery ginger	18	0.9	2.9	0.1	2.9	0.5	0.1				250		29381043
-Hip Pop Kombucha	15	0.6	2.5	0.3	2.3	0.3	0.2	39	4		330	1	5060512670967
+Hip Pop Kombucha	15	0.6	2.5	0.3	2.3	0.3	0.2	39	4		330	1	5060512670967	can:330
 One Living Kombucha Ginger & Tumeric	17	0	4.1	0	4.1	0	0	0	1				5060587581175
-Equinox Sicilian Lemon Kombucha	15	0	3.1	0	2.7			0	-		330	1	5060452361017
-The Juice Kombucha Ginger & Lime	1	0.1	0	0.1				48	-		330	1	4061459257397
-Sainsbury's Kombucha - Blood Iran’s And Grapefruit	17	0.5	3.1	0.5	3.1	0.5	0.1	8	-		330	1	5063334035235
+Equinox Sicilian Lemon Kombucha	15	0	3.1	0	2.7			0	-		330	1	5060452361017	can:330
+The Juice Kombucha Ginger & Lime	1	0.1	0	0.1				48	-		330	1	4061459257397	bottle:330
+Sainsbury's Kombucha - Blood Iran’s And Grapefruit	17	0.5	3.1	0.5	3.1	0.5	0.1	8	-		330	1	5063334035235	bottle:330
 Bros living drinks Organic Cola - Kombucha	3	0.2	0.2	0.2	0.2	0	0		4	960 968	330	1	5060593390068
 Equinox Organic kombucha	17	0	3.1	0	3		0	0	4			1	5060452360010
 Goodness Group Kombucha Mango	2	0	0	0	0	0	0	8	4	330 960 968		1	5060770730298
 One Living Passion Fruit & Gojo Kombucha	16	0	4	0	4		0	12				1	5060587581199
 Plants Kombucha Ginger, Mint & Lime	18	0.5	3.7	0.2	3.5	0	0	4	1			1	5060482842876
-Fix8 Kombucha	13	0	2.5	0	2.5	0	0	5	4		250	1	5070000550015
+Fix8 Kombucha	13	0	2.5	0	2.5	0	0	5	4		250	1	5070000550015	can:250
 No 1 Living Gingembre Kombucha	10	0	0.2	0	0	0	0	0	-		330		5060587580451
-Equinox Organic Blood Orange Kombucha	18	0	3.6	0	3.1		0	0	3		250	1	5060452360829
+Equinox Organic Blood Orange Kombucha	18	0	3.6	0	3.1		0	0	3		250	1	5060452360829	can:250
 Marks & Spencers Kombucha Raspberry	14	0.5	2.6	0.1					-				5059572001804
-No.1 Living Ginger Kombucha	3	0	0.2	0					4	960	250	1	5060587580109
-Sainsbury's Kombucha	17	0.2	3.2	0.5	3.2			10	4	290	330	1	5063334035242
+No.1 Living Ginger Kombucha	3	0	0.2	0					4	960	250	1	5060587580109	can:250
+Sainsbury's Kombucha	17	0.2	3.2	0.5	3.2			10	4	290	330	1	5063334035242	bottle:330
 Hip Pop Ginger & Yuzu Kombucha	10	0.2	2	0.5	0.1	0	0.1	100	3		100	1	5060512670981
 The Juice Wild berry Kombucha	2	0.1	0	0.1	0	0	0	0	-		330	1	4061459257403
 GT's Synergy Cosmic Cranberry Raw Kombucha	13	0	3.4	0	3.4		0	2	4	968		1	0722430300160
-Los Bros Kombucha	3	0	0	0	0			0	4	960 968	330	1	5060593391232
+Los Bros Kombucha	3	0	0	0	0			0	4	960 968	330	1	5060593391232	bottle:330
 Remedy Organic Kombucha Ginger Lemon No Sugar	3	0	0.3	0.3	0	0.3	0.3	2	4	960 968	330	1	9350271000027
 Simple Truth Blueberry ginger kombucha	16	0	3.8	0	3.8		0	2	3		240	1	0011110893475
 You+I Kombucha	11	0	2.9	0	2.9	0	0	0	4				5060548920180
@@ -178,7 +178,7 @@ ComKom Companion kombucha	20	0	5	0	5		0	0	3		355	1	0852344008040
 Aqua ViTea Elderberry Kombucha	10	0.9	1.8	0	1.5		0	0	3		340		0853624007869
 Brew Dr. Kombucha Sipjoy - Lemonade + Tea	6	0	1.4	0	1.4			1	3	330	355	1	0850044821105
 Caballero Maliny kompot	90	0.4	21	0.3	17		0	0	3				8595008111800
-Health-Ade Kombucha Mint Limeade	17	0	4	0	3.6			0	4		473	1	0811184030208
+Health-Ade Kombucha Mint Limeade	17	0	4	0	3.6			0	4		473	1	0811184030208	bottle:473
 Humm Probiotic Kombucha ZERO SUGAR	3	0	2.8	0	0		0	0	4				0850036042198
 Humm Probiotic kombucha	8	0	2.2	0	2	0	0	0	4	330	355	1	0850036042129
 Humm Probiotic kombucha blackberry	8	0	2.2	0	1.9		0	0	4			1	0855218008184
@@ -194,7 +194,7 @@ Millennium Products Organic Raw Kombucha, Hibiscus No 7	13	0	3.4	0	3.4		0	2	1		2
 Millennium Products Raspberry Chia Kombucha	32	0.8	5.1	1.3	3.4	1.7	0	4	1		237	1	0722430220161
 Synergy Raw Kombucha Blood Orange	11	0	2.5	0	2.5			2	1		473	1	0722430760162
 Gts Lemon Berry Kombucha	13	0	3.4	0	3.4			2	3		473	1	0722430710488
-Live Soda Sparkling Probiotic Kombucha Spicy Cherry Berry	35	0	8	0	8			0	4		360	1	0815298020032
+Live Soda Sparkling Probiotic Kombucha Spicy Cherry Berry	35	0	8	0	8			0	4		360	1	0815298020032	bottle:360
 Rose Mist and Earl Grey Kombucha	7	0.4	1.8	0	1.8	0	0	0	3		227	1	0866530000107
 Yamasa, Kombu Ponzu	67	0	13.3	0	10			3130	4	330 406 621	30	1	4903001044133
 Counter Culture Against The Current Kombucha	14	0	3.6	0	3.5		0	4			100	1	0769503848020
@@ -203,12 +203,12 @@ Hip Pop CBD Kombucha	15	0.4	2.8	0.1	2.8		0.1	0	4		338	1	5060512670790
 Humm Mango Passionfruit Kombucha	10	0	2.4	0	2.2	0	0	0	4	330	237	1	0853736005548
 Island city Pear kombucha	20	0	4.5	0	3.5	0	0	0	-				0859514007759
 Lunds & Byerlys Peach Mango Kombucha	11	0	3.1	0	3.1	0	0	0	-		227		0072431011283
-Simple Truth Organic Blueberry Ginger Kombucha	17	0.2	3.8	0	3.8			0	4		473	1	0011110123701
+Simple Truth Organic Blueberry Ginger Kombucha	17	0.2	3.8	0	3.8			0	4		473	1	0011110123701	bottle:473
 Solevita Organic kombucha	15	0	3.6	0	3.6		0		3				4056489430216
 Wellness Kombucha	20	0	4.5	0	3.5	0	0	0	3				0859514007766
 Aqua ViTea Peach Kombucha	13	0.3	2	0	1.7	0	0	0	4				0853624007890
 Ardena Böreklik Kombi	262	10	1.5	24	1.8	0	12	16	3		100		5706792200530
-Central Market Kombucha	11	0	2.5	0	2.5			0	3		473	1	0041220093472
+Central Market Kombucha	11	0	2.5	0	2.5			0	3		473	1	0041220093472	bottle:473
 GT's Tantric Turmeric Organic & Raw Kombucha	417	0	100	0	100		0	83	3		240	1	0722430320168
 Greenwise Dragon fruit watermelon kombucha	18	0	4.5	0	3.8	0	0	0	3		444	1	0041415580862
 H-E-B Kombucha	11	0	2.3	0	1.5		0	0	3				0041220415373
@@ -219,20 +219,20 @@ Humm Pomegranate Lemonade Kombucha	10	0	2.5	0	2.2				1		355	1	0853736005364
 Humm coconut lime kombucha	10	0	2.4	0	2.2	0	0	0	4		240	1	0853736005418
 Kombucha Guava Passionfruit	17	0.4	3.6	0.1	3.4	0.2	0	0	4		473	1	0850048644137
 Marin Kombucha Apple Juniper Active Culture Probiotic Tea	13	0	3	0	0.8			0	3		236	1	0864820000127
-Marin Kombucha Pinot Sage Active Culture Probiotic Tea	13	0	3	0	0.8			0	3		236	1	0864820000110
+Marin Kombucha Pinot Sage Active Culture Probiotic Tea	13	0	3	0	0.8			0	3		236	1	0864820000110	fi oz:29.5
 Millennium Products Organic Raw Kombucha	13	0	3.4	0	3.4		0	2	1		240	1	0722430160160
 Mother Kombucha Arise Mango Peach Ginger	8	0	2	0	1.7			7	3		354	1	0868569000189
 Natural Grocers Organic Ginger Kombucha	7	0	1.5	0	0.8			0	-		473	1	0849327005349
-Nature's Promise Organic Kombucha Blueberry Ginger	10	0	1.9	0	0.8			0	3		473	1	0688267177699
-Simple Truth Organic Kombucha raspberry lemon ginger	18	0	4.7	0	4.5	0.2	0	4	4		449	1	0011110038838
+Nature's Promise Organic Kombucha Blueberry Ginger	10	0	1.9	0	0.8			0	3		473	1	0688267177699	bottle:473
+Simple Truth Organic Kombucha raspberry lemon ginger	18	0	4.7	0	4.5	0.2	0	4	4		449	1	0011110038838	bottle:449
 Wild Tonic Jun Kombucha	76	0.2	18.7	0	18.2	0.2	0	3	3		355	1	0852288006188
-Wild Tonic blackberry Mint kombucha	20	0	5.1	0	4.8			0	-		355	1	0810029090025
+Wild Tonic blackberry Mint kombucha	20	0	5.1	0	4.8			0	-		355	1	0810029090025	bottle:355
 Great Life Craft Brewed Kombucha, Blueberry	22	0	5	0	4.6		0	0	3		240	1	0684700999002
 Humm Strawberry lemonade kombucha	21	0	5.4	0	3.3		0	0	1		240	1	0853736005449
 Kobe, bumbu komplit kalasan	350	0	75	0				6500	3		20		8995899110416
-Live Soda Kombucha - Cola	292	0	66.7	0	66.7			0	4		360	1	0815298020025
+Live Soda Kombucha - Cola	292	0	66.7	0	66.7			0	4		360	1	0815298020025	bottle:360
 Marin Kombucha, Kombucha Tea	13	0	3	0	0.8			0	3		236	1	0864820000141
-Ahold Organic kombucha	7	0	1.5	0	0.8			0	3		473	1	0688267177682
+Ahold Organic kombucha	7	0	1.5	0	0.8			0	3		473	1	0688267177682	bottle:473
 Better Booch Organic Green Kombucha Tea	10	0	2.1	0	2.1			4			240	1	0851153004021
 Element Kombucha Yellow stinger ginger nettle	9	0	2.2	0	2.2	0	0	0	3		414	1	0029882617311
 Great Life Buddha's Brew, Kombucha, Peach Mint	22	0	5	0	4.6			0	3		240	1	0684700999095
@@ -241,7 +241,7 @@ Mozian & Associates Kombucha	17	1.3	3	0	3			0	3		237	1	0804879396635
 Organics kombucha	17	0	4.2	0	3.3	0	0	10	4	330	240	1	0070734527418
 Reed's, Kombucha, Lemon Ginger Raspberry	21	0	5.1	0	4.6			4	3		240	1	0008274000511
 V2 Wellness Salu Te, Kombucha, Blue Ginger	18	0	4.6	0	4.2	0	0	4	3		240	1	0868269000120
-Brew Dr. Kombucha Crisp Apple	18	0	4.5	0	3.8	0	0	0		296	397		0850044821136
+Brew Dr. Kombucha Crisp Apple	18	0	4.5	0	3.8	0	0	0		296	397		0850044821136	bottle:396.9
 365 Whole Foods Market Organic Peach Passionfruit Kombucha	17	0.4	3.6	0.1	3.2				-		473	1	0099482527723
 Better Booch Strawberry Lemonaide Kombucha	13	0	3.7	0	2	0.8	0	6	4		355	1	0850029903871
 BlackBerry Mint Kombucha	17	0	3.9	0	2.3		0	0	-				0810029090179
@@ -253,7 +253,7 @@ Humm Kombucha Zero Peach Tea	3	0	3	0	0		0	0	-				0855218008306
 Kombucha Ginger	11	0.4	1.7	0	1.3	0	0	0	1		237	1	0853624007111
 Lipton Kombucha	11	0	2.5	0	2.1			1	-		330	1	8711327696310
 Mishima Roasted Black Seaweed Nori Komi Furikake	400	20	40	20	20	20	0	5800			5		0074410059552
-Niigata Nasho Short Grain White Rice - Komeya No Okone	333	6.7	77.8	0			0		-		45		4544948000105
+Niigata Nasho Short Grain White Rice - Komeya No Okone	333	6.7	77.8	0			0		-		45		4544948000105	cup:180
 Orange Splash Kombucha	2	0	1.5	0	0	0	0	0	4	960 968			0850005941750
 Premium Organic Kombucha	11	0.4	2.1	0	2.1	0	0	0	1		237	1	0853624007043
 Sprouts Organic kombucha blueberry lavender	20	0.6	4.5	0	4.5		0	0	-				0646670517723
@@ -269,7 +269,7 @@ Rosemary, mint, sage, green tea clear mind kombucha	12	0	2.9	0	2.4			0	3		207	1	
 Very elderberry companion kombucha, very elderberry	8	0	2.2	0	2.2			0	3		355	1	0852344008019
 355 365 Organic Pear Elderflower Kombucha	17	0.2	3.6	0.1	3.6	0		1	-		473	1	0099482535926
 Babe Kombucha Hawaiian Pog	17	0	3.4	0	3.4		0		-				0860000668040
-Better Booch Ginger Boost Kombucha	13	0	3.7	0	2	0.8	0	6	-		355	1	0851153004731
+Better Booch Ginger Boost Kombucha	13	0	3.7	0	2	0.8	0	6	-		355	1	0851153004731	can:355
 Blueberry Kombucha	10	0.3	2	0	1.7	0	0	0	4				0853624007883
 Brew Dr. Kombucha Orange Oasis (Citrus Earl Grey)	14	0	3.6	0	3.1		0	0	-				0857161008778
 Brew Dr. Kombucha Vanilla Oak	17	0	4.3	0	3.6			1	-		414	1	0857161008693
@@ -287,10 +287,10 @@ Kombucha, mango passion	2	0	1.5	0	0	0	0	0	-				0850005941712
 Organic Strawberry Peach Mint Kombucha	15	0.2	3.2	0	2.7	0	0	0	-				0099482519124
 Probiotic kombucha	10	0	2.4	0	2.2	0	0	0	-				0853736005500
 Shen Zen Tea Ginger Kombucha	18	0	4	0	2	0	0	0	-		454		0850009848000
-Simple Truth Organic Kombucha Cranberry Apple	27	0.2	6.8	0	6.3			0	-		473	1	0011110123725
+Simple Truth Organic Kombucha Cranberry Apple	27	0.2	6.8	0	6.3			0	-		473	1	0011110123725	bottle:473
 Teazen Kombucha Citron	300	0	80	0	0	0	0	3200	-		5		8809685980247
 Wegmans Organic Tangerine lemon Kombucha	11	0.3	2.5	0	2.5	0.3	0	0	-				0077890514566
-Better Booch Kombucha	13	0	3.7	0	2	0.8	0	6	-		355	1	0851153004755
+Better Booch Kombucha	13	0	3.7	0	2	0.8	0	6	-		355	1	0851153004755	can:355
 Biora Kombucha Caesar	100	0	0	10	0		10	0	-		30	1	0628719221013
 Dunnes Stores Kombucha Rose And Apple	18	0.3	3.9	0.2	3.6	0	0.1	9	-		330	1	20112004
 Lipton Kombucha Raspberry Flavour	10	0	2.5	0	2.1				-		250	1	4062139018956
@@ -305,12 +305,12 @@ Ruby Sipper Kombucha	10	0	2.5	0	1.1				-				0712319999325
 Sparkling kombucha	11	0	3.1	0	2.3	0	0	0	-				4099100276244
 Honeycrisp apple kombucha	16	0	4.1	0	3.4		0	0	-				0041415550865
 Equinox Organic kombucha wild berry	15	0	2.7	0	2.7		0	0	4			1	5060452360034
-Lipton KOMBUCHA RASPBERRY FLAVOUR LOW IN SUGAR LIG	10	0	2.5	0	2.1		0	0			250	1	4062139019045
+Lipton KOMBUCHA RASPBERRY FLAVOUR LOW IN SUGAR LIG	10	0	2.5	0	2.1		0	0			250	1	4062139019045	can:250
 Lo Bros Kombucha	3	0.2	0.2	0.2	0.2		0	1	4	968	330	1	5060593390006
 No1 Living Focus - Kombucha Adaptogen	14	0	2.5	0	2.5	0	0	40	4		250	1	5060587580680
 Good Earth Kombucha Original	9	0	2.3	0	2	0	0	0	3		250	1	5000208010264
 Holland & Barrett Focus Kombucha	4	0.5	0.5	0.5	0.5	0.5	0.1	4	-		250	1	5060587580741
-Eti Benim’O Kombo	520	7.6	57	28	24		18	0	-		56		8690526962115
+Eti Benim’O Kombo	520	7.6	57	28	24		18	0	-		56		8690526962115	stick:11.2
 Humm Probiotic kombucha mango passion fruit	10	0	2.6	0	2.4			0	4		340		0855218008948
 Holos Kombucha Ginger & Hibiscus	17	0.1	3.8	0.1	3.3		0.1						0721782693753
 Remedy Organic Kombucha Wild Berry	7	0.1	0.1	0.1		0.1	0.1		-		250		9350271002311
@@ -323,8 +323,8 @@ Happy Belly Kombucha Lemon Iced Green Tea	14	0	5.4	0	3.4	0	0	1	4	330 968	355	1	0
 Happy Belly Kombucha Passion Fruit Kombucha	14	0	3.4	0	3.4	0	0	3	4		355	1	0628110490339
 Happy Belly Kombucha Pineapple Hops Kombucha	14	0	3.4	0	3.4	0	0	3	4		355	1	0628110490070
 Happy Belly Kombucha Strawberry Hibiscus Ginger Kombucha	14	0	3.4	0	3.4	0	0	3	4		355	1	0628110490018
-Nexba Apple Pear & Ginger Kombucha	2	0	0	0	0	0.2	0	2	4	330 968	330		9348207004553
-Remedy Organic Kombucha Mango Passion	3	0	0	0	0	0	0	1	4	960 968	330	1	9350271001871
+Nexba Apple Pear & Ginger Kombucha	2	0	0	0	0	0.2	0	2	4	330 968	330		9348207004553	can:330
+Remedy Organic Kombucha Mango Passion	3	0	0	0	0	0	0	1	4	960 968	330	1	9350271001871	serving size:330
 True Büch Ginger Kombucha	13	0	3.7	0	3.1	0	0	0	3		355	1	0628347700010
 True Büch Mojito Mint Kombucha	13	0	3.7	0	3.1	0	0	0	3		355	1	0628347700034
 True Büch Root Beer Kombucha	13	0	3.7	0	3.1	0	0	0	3		355	1	0628347700058
@@ -353,7 +353,7 @@ Blueberry Kombuchas	24	0.4	4.8	0	4.8		0	0	4	290			0628055923107
 Captain Kombucha Original	18	0	4.4	0	4.4		0	0	-				5600787049459
 Citrus Cayenne Kombucha	12	0	2.9	0	2.4	0.3	0	294	3				0629118400078
 Genie Kombucha dry apple	16	0.2	4	0	3	0	0	40	-		330		5060629370255
-Healthy Hooch Kombucha	10	0	2.4	0	2.4				-		250	1	0628176390512
+Healthy Hooch Kombucha	10	0	2.4	0	2.4				-		250	1	0628176390512	bottle:500
 Kombucha cerise et prune	2	0	1.5	0	0		0	0	-			1	9350271001802
 Kombuchia	3	0	0	0	0	0	0	0	-			1	0628110149749
 Organic Kombucha Cosmic Cranberry	12	0	3.3	0	3.3		0		-			1	0722430300177
@@ -364,16 +364,16 @@ Sodastream Kombucha	10	0.2	2.5	0	0		0	0	-				0850002548204
 Synerchi Kombucha	16	0.2	4	0	4		0	0	-				5391526040027
 The Gutsy Captain Kombucha	0	0	0	0	0		0		-				5600821262264
 Tonica Kombucha Luminous Peach	18	0.4	4	0	4	0	0	0	-		250	1	0628055923114
-Alchemy Kombucha rhubarb Ginger	12	0	2.8	0	0.8				-		250	1	0628250303056
-Cove org Kombucha Ginger	13	0	3.1	0	2.8			3	-		355	1	0628308140152
+Alchemy Kombucha rhubarb Ginger	12	0	2.8	0	0.8				-		250	1	0628250303056	portio:250
+Cove org Kombucha Ginger	13	0	3.1	0	2.8			3	-		355	1	0628308140152	can:355
 Komili Yeşil zeytin	170	0.4	6.4	17		6.4	3		-		100		8681917320119
 KeVita Organic Master Brew Kombucha Lavender Melon	13	0	3.1	0	2.9		0		-				0813513020317
-Biora Kombucha Organic Dressing Caesar	100	0.3	3.3	10	0	0		383	-		30		0628719221082
+Biora Kombucha Organic Dressing Caesar	100	0.3	3.3	10	0	0		383	-		30		0628719221082	tbsp:15
 Blueberry Mint Kombucha	22	0.6	5.1	0	4.5	0.6	0		-				0954341917575
 Cathy's Kombucha Blood Orange Kombucha	19	0	4.6	0	4.6			6	-		240		0040232266164
 Cherry kombucha	9	0	2.4	0	2.4		0	0	-				0628110823380
 Club kombucha	17	0	4.2	0	4.2	0	0	0	-				0627843973874
-Cooler Peach Basil Kombucha	10	0	2.5	0	1.7			0	-		355	1	0628176059235
+Cooler Peach Basil Kombucha	10	0	2.5	0	1.7			0	-		355	1	0628176059235	can:355
 Craft Kombucha	8	0	3.2	0	2.1		0	0	-				0628504732007
 Farm Boy Ginger kombucha	21	0.5	4.8	0	4.5	0	0	0	-		375	1	0808912014906
 Flirt Kombucha	7	0	1.7	0	1.7		0	0	-				0628011511027
@@ -414,11 +414,11 @@ Kombucha rose framboise	19	0	4	0	4	0	0		-				0627987321555
 Kombucha thé vert citronelle	14	0	3.7	0	3.1			0	-				0628110675583
 Kombucha ultraviolet	8	0	2.4	0	1.6		0		-				0629118410039
 Kombucha à la framboise	25	0	5.4	0	4.8		0	0	-				0628250426014
-Komo Walnut Mushroom Bolognese	88	5.3	7	5.3	1.8	1.8	0.4	263	-		114		0627987619591
+Komo Walnut Mushroom Bolognese	88	5.3	7	5.3	1.8	1.8	0.4	263	-		114		0627987619591	pacquet:456
 Koë Kombucha	10	0	3.7	0	3.4		0		-				0810031200047
-Living Kombucha Bloch - Raspberry Lemonade	18	0	4.4	0	4	0	0	2	-		250	1	0628110753403
+Living Kombucha Bloch - Raspberry Lemonade	18	0	4.4	0	4	0	0	2	-		250	1	0628110753403	cup:250
 Living Kombucha Booch Tropical Pineapple	13	0	3.1	0	2.5	0	0	3	-		355	1	0628110753465
-Loon Kombucha Very Cranberry	23	0	5.6	0	3.1	0	0	0	-		355	1	0628250010343
+Loon Kombucha Very Cranberry	23	0	5.6	0	3.1	0	0	0	-		355	1	0628250010343	can:355
 Mystic Mango Kombucha	17	0	4.2	0	4.2		0		-				0722430500478
 Organic Cranberry Kombucha	14	0	4	0	4		0	0	-				0628250843972
 Origin kombucha La forestière	10	0	2	0	1.6	0		0	-				0627843794325
@@ -426,54 +426,54 @@ Passion Kombucha	20	0	4.6	0	4		0	0	-				0628110798015
 Passion kombucha Eardley Bleuet Canneberge	20	0	4.6	0	4		0	0	-				0628110798046
 Pear ginger chamomile kombucha	12	0	2.8	0	1.2	0	0	0	-				0628250303001
 Pineapple Coconut Kombucha	23	0.6	4.8	0	4.5	0	0	0	-				0808912016160
-Prism Kombucha Boreal Blueberry	14	0.3	3.4	0	3.4	0	0	3	-		355	1	0804589410775
-Prism Kombucha Strawberry Rhubarb	14	0.3	3.4	0	3.4	0	0	3	-		355	1	0804589410997
+Prism Kombucha Boreal Blueberry	14	0.3	3.4	0	3.4	0	0	3	-		355	1	0804589410775	can:355
+Prism Kombucha Strawberry Rhubarb	14	0.3	3.4	0	3.4	0	0	3	-		355	1	0804589410997	can:355
 Pur Kombucha	7	0	1.6	0	1.6		0	0	-				0628250843057
 Raspberry Kombucha	14	0	3.7	0	3.7	0	0	0	-				0628504193235
 Sacred Life Raw Kombucha	12	0	3.3	0	3.3		0		-				0722430920177
-Shine Kombucha Alpine Blueberry	14	0	3.7	0	3.1				-		355	1	0762497032932
+Shine Kombucha Alpine Blueberry	14	0	3.7	0	3.1				-		355	1	0762497032932	can:355
 UNITY raw kombucha	12	0	3.3	0	3.3	0	0		-				0722430003177
 Very Berry Kombucha organic	9	0	2.4	0	2.4			0	-				0062639371265
 Zero Sugar Kombucha	3	0	1.7	0	0	0	0	0	-				0628110149763
 Kombucha Floral	12	0	3.1	0	2.9		0		-				0627843760993
 Body Energy Club Energy Organic Kombucha	10	0	2.3	0	1.7	0	0	0	-		354	1	0783970719942
-Booch Ginger Kombucha	16	0	4	0	3.6	0	0	0	-		250	1	0628110753410
+Booch Ginger Kombucha	16	0	4	0	3.6	0	0	0	-		250	1	0628110753410	cup:250
 Booch Kombucha, Cherry Hibiscus	18	0	4.4	0	4	0	0	2	-		250	1	0628110753533
 Clarity Kombucha Raspberry Mint Hibiscus Kombucha	13	0	3.1	0	2.5	0	0	0	-		355	1	0628693511148
-Cooler Strawberry Mojito Kombucha	10	0	2.5	0	1.7	0	0	0	-		355	1	0628176059259
-Coop Gold Watermelon Lemonade Kombucha	17	0	3.9	0	2.8	0	0	0	-		355	1	0057316212948
-Coop Root Beer Ginger Kombucha	17	0	3.9	0	2.3	0	0	0	-		355	1	0057316212955
+Cooler Strawberry Mojito Kombucha	10	0	2.5	0	1.7	0	0	0	-		355	1	0628176059259	can:355
+Coop Gold Watermelon Lemonade Kombucha	17	0	3.9	0	2.8	0	0	0	-		355	1	0057316212948	can:355
+Coop Root Beer Ginger Kombucha	17	0	3.9	0	2.3	0	0	0	-		355	1	0057316212955	can:355
 Counterpart Beets And Berries Kombucha	13	0	3.1	0	2.6			4	-		227		0691327169695
 Cove Strawberry Lemonade Kombucha	14	0	3.3	0	3			3	-		330	1	0628250842005
 Cove kombucha Blueberry pomegranate	27	0	6.7	0	6.1			7	-		165	1	0627843761617
 Cultured Kombucha Earl Noir Kombucha	14	0	3.6	0	3.2				-		250	1	6289427631132
 Cultured Kombucha Kombucha- Fuzzy Peach	15	0	3.8	0	3.3				-		240		0628942763076
-Cultured Kombucha Red Currant Mojito Kombucha	14	0	3.6	0	3.2				-		250	1	0628942763113
-Elevation Kombucha Bliss	23	0.1	5.4	0.1	4.2	0.3	0	0	-		355	1	0628942313783
+Cultured Kombucha Red Currant Mojito Kombucha	14	0	3.6	0	3.2				-		250	1	0628942763113	can:250
+Elevation Kombucha Bliss	23	0.1	5.4	0.1	4.2	0.3	0	0	-		355	1	0628942313783	bottle:355
 Farm Boy Organic Kombucha Cranberry Cucumber	21	0.5	4.8	0	4.5	0	0	0	-		375	1	0808912014920
 Farmboy Kombucha	16	0	4	0	3.7	0		0	-		375	1	0808912016214
-Goodmore Kombucha Ginger Kombucha	14	0	3.4	0	3.1	0		3	-		355	1	0628478500259
-Gutsy Kombucha adapt2	35	1	9	0	9			10	-		100		0892701001628
-Happy Belly Apple Spice Kombucha	16	0	3.6	0	3.6			3	-		250	1	0628110490117
-Happy Belly Kombucha Saskatoon Berry Kombucha	14	0	3.4	0	3.4			3	-		355	1	0628110490476
-Kindred Power Green Kombucha	13	0.3	3.1	0	3.1	0	0	0	-		355	1	0628504073414
-Kootenay Kombucha Kombucha	15	0	3.9	0	3.9				-		355	1	0667744995223
-Les Chants du Fleuve Kombucha Bleuet & Camerise	16	0	3.4	0	3.4				-		355	1	0628504710074
-Les Chants du Fleuve Kombucha Poire & Fleur D’oranger	21	0	5.1	0	5.1				-		355	1	0628504710142
-Lipton Kombucha - Strawberry Mint Flavour	10	0	2.4	0	2.1	0	0	0	-		250	1	4062139018925
-Longos Bodacious Blood Orange Kombucha	7	0	2.4	0	2.1	0	0	0	-		340	1	0772468043386
-Loon Kombucha Sour Apple Kombucha	23	0	5.6	0	3.1	0	0	0	-		355	1	0628250010350
-Loon Kombucha Violet Lemongrass	23	0	5.6	0	3.1	0		0	-		355	1	0628250010336
+Goodmore Kombucha Ginger Kombucha	14	0	3.4	0	3.1	0		3	-		355	1	0628478500259	can:355
+Gutsy Kombucha adapt2	35	1	9	0	9			10	-		100		0892701001628	m:0.3
+Happy Belly Apple Spice Kombucha	16	0	3.6	0	3.6			3	-		250	1	0628110490117	can:250
+Happy Belly Kombucha Saskatoon Berry Kombucha	14	0	3.4	0	3.4			3	-		355	1	0628110490476	can:355
+Kindred Power Green Kombucha	13	0.3	3.1	0	3.1	0	0	0	-		355	1	0628504073414	can:355
+Kootenay Kombucha Kombucha	15	0	3.9	0	3.9				-		355	1	0667744995223	can:355
+Les Chants du Fleuve Kombucha Bleuet & Camerise	16	0	3.4	0	3.4				-		355	1	0628504710074	can:355
+Les Chants du Fleuve Kombucha Poire & Fleur D’oranger	21	0	5.1	0	5.1				-		355	1	0628504710142	can:355
+Lipton Kombucha - Strawberry Mint Flavour	10	0	2.4	0	2.1	0	0	0	-		250	1	4062139018925	can:250
+Longos Bodacious Blood Orange Kombucha	7	0	2.4	0	2.1	0	0	0	-		340	1	0772468043386	bouteille:340
+Loon Kombucha Sour Apple Kombucha	23	0	5.6	0	3.1	0	0	0	-		355	1	0628250010350	can:355
+Loon Kombucha Violet Lemongrass	23	0	5.6	0	3.1	0		0	-		355	1	0628250010336	can:355
 Mindset Kombucha Pink Grapefruit With Lions Mane	11	0	2.8	0	2.8	0	0	7	-		355	1	0877269000085
-Nature's Emporium Organic Mango Kombucha	16	0	4.1	0	3.8	0	0	0	-		370	1	0016655204663
-Prism Kombucha Ginger Lemonade Sparkling Fermented Tea	14	0.3	3.4	0	3.4	0	0	3	-		355	1	0628942954696
-Prism Kombucha Prairie Wildflower	14	0.3	3.4	0	3.4	0	0	3	-		355	1	0628942954733
+Nature's Emporium Organic Mango Kombucha	16	0	4.1	0	3.8	0	0	0	-		370	1	0016655204663	bottle:370
+Prism Kombucha Ginger Lemonade Sparkling Fermented Tea	14	0.3	3.4	0	3.4	0	0	3	-		355	1	0628942954696	can:355
+Prism Kombucha Prairie Wildflower	14	0.3	3.4	0	3.4	0	0	3	-		355	1	0628942954733	canette:355
 Prism Kombucha Prairie Wildflower Sparkling Fermented Tea	14	0.3	3.4	0	3.4	0	0	3	-		355	1	0804589410799
-Prism Peach Kombucha	14	0.3	3.4	0	3.4			3	-		355	1	0628942954689
-Synergy Raw Kombucha Honeycrisp Apple	12	0	2.9	0	2.9	0	0	2	-		240	1	0722430790176
-Tofino Kombucha Ginger & Lemon Kombucha	18	0.3	4.2	0	3.9	0		1	-		355	1	0628176608327
+Prism Peach Kombucha	14	0.3	3.4	0	3.4			3	-		355	1	0628942954689	can:355
+Synergy Raw Kombucha Honeycrisp Apple	12	0	2.9	0	2.9	0	0	2	-		240	1	0722430790176	m:1
+Tofino Kombucha Ginger & Lemon Kombucha	18	0.3	4.2	0	3.9	0		1	-		355	1	0628176608327	can:355
 Tofino Raspberry Kombucha	20	0	4.8	0	4.8	0	0	0	-		250	1	0628176608105
-Wild Brewing Cold Bister Kombucha	11	0	2.8	0	2	0	0	0	-		355	1	0185390000073
+Wild Brewing Cold Bister Kombucha	11	0	2.8	0	2	0	0	0	-		355	1	0185390000073	can:355
 Cactus Kombucha Maple Cramberry	5	0	1.1	0	1.1		0	0	-				0628693116190
 Cherry Smash Kombucha	14	0	3.9	0	3.4	0	0	0	-				0628110149565
 Cranberry Rosemary Kombucha	12	0	3.6	0	2.8			0	-				0628110675453

@@ -1,4 +1,4 @@
-M&S Food Wholewheat Penne	341	13.3	62.4	2.1	2.5	9.4	0.4	40	1		64		00671729
+M&S Food Wholewheat Penne	341	13.3	62.4	2.1	2.5	9.4	0.4	40	1		64		00671729	slice:32
 Baresa Wholewheat Spaghetti	344	13	65	1.9	3.4	7.4	0.4	4	1		80		4056489632061
 Sainsbury's Wholewheat biscuits	358	12	68.6	2	4.4	10	0.6	112	3				00130530
 Tesco Wholewheat Fusilli	168	5.7	27.4	0.6	0.7	3.9	0.1	8	1		170		5000119319906
@@ -7,7 +7,7 @@ Tesco Low Fat Special Flakes Rice & Wholewheat	373	8	80	1.3	13.7	4.7	0.3	130	3		
 Co Op Wholewheat Biscuits	359	13	68	2.3	3	8	0.5	92	3				5000128051019
 Sainsbury's Wholewheat Medium Noodles	158	5.9	30.7	0.7	0.5	2.5	0.1	20	3		100		00322775
 Tesco Low Fat Red Fruit Special Flakes Rice & Wholewheat	370	7.4	79.9	1.5	15.6	3.5	0.4	240	3		30		5051140851460
-Essential waitrose wholewheat biscuits	358	12	68	2	4.4	10	0.6	112	3		100		5000169051658
+Essential waitrose wholewheat biscuits	358	12	68	2	4.4	10	0.6	112	3		100		5000169051658	biscuit:50
 Morrisons Wholeweat fusilli	145	5.7	27.4	0.6	0.7	3.9	0.1	8	1		100		5010251460787
 Tesco Wholewheat Spaghetti	168	5.4	32.9	0.8	1.1	3.8	0.2	39			170		5057373964694
 Delverde Wholewheat Organic No 141 Spaghetti	353	11.8	63.5	1.8	3.5	7.1	0.4	0	-				0077908071418
@@ -20,7 +20,7 @@ Sainsbury's Wholewheat Tagliatelle	157	5.3	29.4	1	1.6	4.4	0.2	4	1		100		00127103
 Wholewheat spaghetti	349	12	63	3.3	4.4		0.6		-				5000128735551
 Waitrose & partners Giant wholewheat couscous	129	5.2	22.7	0.8	0.7	5.2	0.2	4	3		75		5000169165034
 Marks & Spencer Wholewheat Couscous	142	5.4	25.9	1.2	1	3.2	0.6	4	1		50		29074730
-Ballymore Crust Wholewheat brown bread	232	7.6	42.1	1.8	4.5	5.3	0.3	476	3	500	38		4088600461427
+Ballymore Crust Wholewheat brown bread	232	7.6	42.1	1.8	4.5	5.3	0.3	476	3	500	38		4088600461427	slice:38
 Sainsbury's Wholewheat Spaghetti	164	6.1	29.5	1.2	0.7	5.3	0.2	4					01168068
 Asda Wholewheat Penne Pasta	147	4.8	28	0.9	0.5	3.7	0.2	4	1		83		5054781025276
 Baxters Food Group Minestrone With Wholewheat Pasta	41	1.2	8	0.2	2.6	1.3	0.1	1	3	330	100		5012427650305
@@ -51,6 +51,6 @@ Tesco Organic Wholewheat Spaghetti CORRECTED	181	6.1	35.8	0.8	1.2	3.3	0.2	4			10
 Dunnes Stores Wholewheat Fusilli	344	12	65	2.5	34	8.4	0.4	0	-				5099874241287
 Marks & Spencer Giant wholewheat couscous	129	5.2	22.7	0.8	0.7		0.2		-				29073986
 Atome Bakery Sourdough Wholewheat Loaf	240	8.7	50	1.7	0	6.7	0.2	447	-		150		0628719571033
-Fresh St Market Wholewheat Bread	350	15	65	5	5	10	0	700	-		20		0010000001402
-Iga Wholewhat 60% Bread	250	10.7	44.6	2.7	3.6	5.4	0		-		56		0010000003741
+Fresh St Market Wholewheat Bread	350	15	65	5	5	10	0	700	-		20		0010000001402	slice:20
+Iga Wholewhat 60% Bread	250	10.7	44.6	2.7	3.6	5.4	0		-		56		0010000003741	slice:28
 Wholewheat Bread	250	10	45	2.5	3.3	5	0.8	383	-				0055771301603

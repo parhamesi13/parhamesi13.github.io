@@ -14,7 +14,7 @@ Harrys Brioche Tranchée Recette Classique	345	8	51	11	15	5	4.3	440	4		27		32288
 Fleury Michon les tranches végé Haricots fumé au bois de chêne	135	8.1	10	6	0.5	4.2	0.4	720	4	150a 267			3302740087103
 Les Patissades Brioche Tranchée Aux Pépites De Chocolat	347	8.4	53	11	20	6.1	2.6	400	4	160a 322 471 481	73		26014098
 Villagio Classico - Pain blanc tranché	254	8.5	47.9	2.8	4.2	2	0.6		4	200 282 322 471 481	71		0061077771248
-Jacquet Maxi Tranches Sans sucre ajouté Nature	261	8	43	5	3.4	5	0.4	440	4		39		3029330022411
+Jacquet Maxi Tranches Sans sucre ajouté Nature	261	8	43	5	3.4	5	0.4	440	4		39		3029330022411	tranche:39.3
 Leerdammer original 8 tranches 200g	352	26	0.1	27.5	0.1	0	18.5	600	3		25		8721800402055
 La Boulangère Bio Pain de mie Bio petites tranches complet & levain sans sucres ajoutés	261	10	42	4.6	4.1	5.9	0.4	440	4	300	18		3760049797909
 Fleury Michon les tranches Végé Lentilles Corail	144	8.1	12	6.2	0.5	3.8	0.4	720	4	161b 267			3302740103346
@@ -26,12 +26,12 @@ Harrys Brioche tranchée nature ss additif	345	8	51	11	15	5	4.3	440	4		26		32288
 Brioche Pasquier Brioche Tranchée -30% De Sucres	330	6.5	47	11	8.8	7.4	1.4	200	4	471	32		3256549997296
 Schär PAIN CAMPAGNARD AUX GRAINES - Grandes tranches aux graines	270	4.5	47	5.3	4.2	8.5	0.7	600	4	460	50		8008698022214
 Everyday Gouda jeune en tranches	346	24	0	28	0	0	19	720	3		30		5400141298604
-Schär PAIN CAMPAGNARD - Grandes tranches	235	4.1	44	2.7	2.6	2.7	0.5	440	4	464	48		8008698002599
+Schär PAIN CAMPAGNARD - Grandes tranches	235	4.1	44	2.7	2.6	2.7	0.5	440	4	464	48		8008698002599	slice:48
 Carrefour Classic Classic maxi tranches complet	267	9.2	44	4.7	4.8	5.8	0.5	440	4	282	39		3560071472719
 Bien Pain de mie grandes tranches nature sans sucres ajoutés 500G	286	7.6	48	6.3	2.4	3.5	0.6	440	4	300	33		3760049794380
 Lidl Pain de mie Grandes Tranches 7 céréales	283	8.2	46	6.5	6.2	4	0.9	440	4	282 300 471	39		20712785
-La Fournée dorée La Gâche Tranchée Pépites Chocolat	350	8.2	51	12	17	4.5	4.9	480	4	160a 322 471	73		3587220551507
-Marque Repère Pain de mie grandes tranches complet	255	9.3	40	4.8	6.2	7.4	0.8	440	4	282 300 471 481	78		3564700596968
+La Fournée dorée La Gâche Tranchée Pépites Chocolat	350	8.2	51	12	17	4.5	4.9	480	4	160a 322 471	73		3587220551507	tranche:36.5
+Marque Repère Pain de mie grandes tranches complet	255	9.3	40	4.8	6.2	7.4	0.8	440	4	282 300 471 481	78		3564700596968	tranche:39
 U Pain mie à la farine complète grande tranches 500g	273	8.4	46	5.1	5.2	4.6	0.4	440	4		36		3256228667113
 Fleury Michon Le Tranché Fin - Dégustation	115	22	0.5	2.8	0.5		1	600	4		30		3095756102013
 Jacquet 22 TRANCHES SANS CROUTE Nature Sans Sucres Ajoutés	273	8.7	48	4.2	5.5	4.3	0.5	440	4	200 282 300 322 415 471	22		3029330068549
@@ -42,12 +42,12 @@ Arivia Liability Tranches saveur Cheddar	295	0	22	23	0	0	21	1000	4	160a 160c 330
 Saveurs De Nos Régions Gâche tranchée pur beurre	365	7.2	51	14	14	3.3	9.3	400	4	471 481			20055431
 Auchan Pain tranché au seigle	216	6.8	41	1.3	2.5	6	0.2	480	4	200 262 300			3596710425525
 Harrys Longue conservation Grandes tranches nature	283	8.2	50.4	4.7	8	3	0.5	452	4	282	39		3228851000315
-Marque Repère Pain de mie Grandes tranches 7 Céréales	283	8.2	46	6.5	6.2	4	0.9	440	4	282 300 471	78		3564700288450
+Marque Repère Pain de mie Grandes tranches 7 Céréales	283	8.2	46	6.5	6.2	4	0.9	440	4	282 300 471	78		3564700288450	tranche:39
 Pain de mie spécial sandwich nature grandes tranches	284	7.2	49	5.8	4.7	3.6	0.5	440	4		36		3256220870511
 Lidl Cake aux Fruits - Tranché	396	4.4	59	15	34	1.8	1.6	180	4	330 415 422 471 500	25		20928704
 Carrefour BIO Grandes tranches Nature	285	8	51	5	5.8	2.1	0.4	480	4				3560071442033
-Brioche Pasquier Brioche tressée tranchée	342	8	50	13	14	2.6	5	362	4	300	45		3256540035119
-Kraft Extra Cheddar tranches	357	21.4	7.1	21.4	3.6	0	8.9	1571	4	1104 160b	28		06836713
+Brioche Pasquier Brioche tressée tranchée	342	8	50	13	14	2.6	5	362	4	300	45		3256540035119	slice:45
+Kraft Extra Cheddar tranches	357	21.4	7.1	21.4	3.6	0	8.9	1571	4	1104 160b	28		06836713	slice:28
 Del Monte Pêche tranchées dans du jus de fruit	54	0.6	13.2	0	12	1.2	0			330			0060000132408
 Fleury Michon Le Supérieur Au Torchon 2 Tranches Sans Couenne	115	22	0.5	2.8	0.5	0	1	560	4	250 301	40		3095758048012
 Carrefour Brioche Tranchée	340	7.9	52	11	12	2.3	2.9	384	4	160 471	56		3270190207924
@@ -67,7 +67,7 @@ Reflets de France Brioche vendéenne tranchée IGP	366	7.5	52	14	13	1.8	9.3	440	
 Harrys Tranche Épaisse Nature	283	7.4	47	6	5.2	5.5	0.5	440	4		55		3228857002238
 Kraft Tranches de cheddar	404	24	2.3	33	0.3		21	720			25		5017838825045
 Carrefour 8 Tranches panées Cabillaud	177	13	13	8.4	1.1	0.7	0.6	240	4				3270190023562
-Transparent Labs Protein powder	372	80.2	2.9	2.9	2.9	0	0	602	4	322	35		0874659001387
+Transparent Labs Protein powder	372	80.2	2.9	2.9	2.9	0	0	602	4	322	35		0874659001387	scoop:34.9
 Brioche Fonteneau Brioche tranchée bio	349	8.7	49	12	11	1.2	8.2	400	4				3279840003091
 La Boulangère Pain De Mie Tranché Aux Graines De Lin Et Tournesol Et à La Farine De	297	12	37	9.6	4.2	7.2	1	392	4	282			8794049798609
 Elephant Nuit Tranquille	4	0.5	0.5	0.5	0		0.1	4	4		2		8720608030330
@@ -83,7 +83,7 @@ La fournee doree La Gâche Tranchée au sucre x 14 tranches	338	8	53	10	16	0	4.7
 Pain de mie grandes tranches aux céréales - 14 tranches - 550g	283	8.2	46	6.5	6.2	4	0.9	480	4	282 300 471	79		3256222646978
 Brioche Pasquier Gâche tranchée aux œufs frais, beurre et crème fraîche	338	8.4	52	11	13	1.6	6.7	400	4	471	35		3256540003491
 Compliments Tranche de fromage suisse	395	26.3	2.6	31.6	0		18.4	289	-				0055742559156
-Gadoua Pain de Ménage Blanc Authentique Tranché Épais	260	9.4	47.9	3.1	4.2	3.1	1	385	-		90		0056573053820
+Gadoua Pain de Ménage Blanc Authentique Tranché Épais	260	9.4	47.9	3.1	4.2	3.1	1	385	-		90		0056573053820	tranche:45
 Brioches Fonteneau Gâche Tranchée Pur Beurre A La Crème Fraiche	363	7.5	47	15	13	2.4	10	348	4				3564709052014
 Betteraves tranchées	50	1	10	0	10	0	0	300	-				05945409
 Accro Tranché À L'Italienne	230	30	16	4.4	3	3.2	0.5	708	4	270 300	100		3760367390714
@@ -92,8 +92,8 @@ Bien Brioche tranchee bio* nature 400g	349	8.7	55	10	13	2.2	1	360	4				370067960
 Tranches Burger' Cheddar & Emmental Président 20 Tranches	229	13	4.5	17	4.5	0	12	960	4	160b 330 407 452			3032220061377
 Findus Tranches panées de Merlu blanc MSC	170	13	14	6.7	0.6	1	0.6	228	3				3599740007280
 Pain de mie nature Bio village 15 tranches	286	8.2	50	5.1	5.6	2.7	0.5	520	4		70		3564707087483
-Transparent Labs Hydrate Electrolyte Formula	56	0	12.5	0				6250	4	296 330 552	8		0874659000595
-Trans Ocean Seafood Snackers	94	7.1	16.5	0	4.7	0	0	459	4	322 407 420 450 631	85		0715166138046
+Transparent Labs Hydrate Electrolyte Formula	56	0	12.5	0				6250	4	296 330 552	8		0874659000595	scoop:8
+Trans Ocean Seafood Snackers	94	7.1	16.5	0	4.7	0	0	459	4	322 407 420 450 631	85		0715166138046	pkg:85
 Pain de mie aux céréales et graines Maxi Tranches • Sneden	285	9	45	6.8	6.4	4.9	0.8	392	4	282 300 471	39		3245412567223
 Brioche tranchée	349	8.7	55	10	13	2.2	1	900	-		27		06211226
 Carrefour Cheddar tranches	409	25	0	33	0	0	21	640	4	160	18		3560070168651
@@ -120,18 +120,18 @@ Marque Repère Brioche tranchée	341	8.6	51	11	13	2.2	3.8	328	4	160 417 471 481	
 Chabrior Brioche tranchée BIO	358	8.8	50.6	12.7	10.5	2.8	8.4	440	3		31		3250392485030
 Brioche Pasquier Brioche Tranchée	362	8.5	52	13	11		4.3	400	4	471	34		3256540002227
 Paturages Cheddar les tranchettes	388	25.7	1	31.2	0.5		20.5	680	4	160	20		3250392450311
-Three Ladies Brand Bánh Tráng Rice Paper	353	1.5	83.8	0	0	0	0	706	3		68		0737483778088
-transOCEAN Simply Surimi Seafood	82	9.4	10.6	0	4.7	0	0	518	4		85		0715166162010
+Three Ladies Brand Bánh Tráng Rice Paper	353	1.5	83.8	0	0	0	0	706	3		68		0737483778088	sheet:11.3
+transOCEAN Simply Surimi Seafood	82	9.4	10.6	0	4.7	0	0	518	4		85		0715166162010	cup:170
 RIO mare Trancetti di Tonno Maritati Sottovuoto	240	24	0	16			2.5	472	-		70		8004030470163
 22 Tranches Sans Croûte à La Farine Complète	265	9.6	46	3.4	6.6	5.8	0.5	1100	-		22		0022440071761
 Cracker Barrel Pizza Mozzarella Slices - Tranches	350	25	0	30	0	0	17.5	800	4		20		06863920
 Jambon fumé forêt noire tranché (Vurginia)	80	13	4	1	1	0	0.5	660					0275366004997
 Null Kalamata tranchées	267	1.3	6.7	30	0	0	3.3	1600		202 270			0055823085895
-Banh Trang Rice paper	353	1.5	83.8	0				706	-		68		0779139094043
-Kraft Tranches minces produit de fromage fondu	237	15.8	15.8	13.2	10.5	0	7.9	1474	4	1104 200 270 331 401 407 428 466	19		06836218
+Banh Trang Rice paper	353	1.5	83.8	0				706	-		68		0779139094043	sheet:13.6
+Kraft Tranches minces produit de fromage fondu	237	15.8	15.8	13.2	10.5	0	7.9	1474	4	1104 200 270 331 401 407 428 466	19		06836218	tranche:19
 Black Diamond Fromage suisse tranches slices swiss	263	21.1	10.5	18.4	5.3		13.2	1526	-				0068200877877
 Del Monte Pêches tranchées	66	1.2	16.2	0	14.4		0			330			0060000108700
-George Pain blanc tranché épais	262	8.8	48.8	3.1	5	2.5	1.2	512	-		80		0069156001156
+George Pain blanc tranché épais	262	8.8	48.8	3.1	5	2.5	1.2	512	-		80		0069156001156	tranche:40
 Irresistibles Plateau 3 fromages en tranches	353	26.5	5.9	26.5	0		17.6	647	-				0059749954914
 Selection Fromage en tranche	263	15.8	10.5	15.8	5.3		10.5	1368	-				0059749947602
 Sans nom Pêche tranchée dans un sirop léger	66	1.2	16.2	0	14.4	0.6	0	9		330			0060383034405
@@ -148,7 +148,7 @@ Sardo Olives vertes tranchées	133	0.7	6.7	13.3	0	0	2.7	767	-				0055823020551
 Selection Cheddard doux marbré tranchés	395	23.7	2.6	34.2	0	0	21.1	684	-				0059749973670
 Selection Olives tranchées	25	0.1	1	2.5	0		0.4	200	-				0059749897891
 Tranche de boeuf gyro	265	13.2	9.6	19.1	0.7	0.7	7.4	721	-				0624967600099
-Georges Pain George Blé Entier Tranché Épais	238	10	42.5	3.1	2.5			475	-		80		0069156001163
+Georges Pain George Blé Entier Tranché Épais	238	10	42.5	3.1	2.5			475	-		80		0069156001163	stice:40
 Ananas en tranche	48	0.8	10.4	0	5.6		0	0	-				0060383008567
 Mini betteraves tranchée	15	0.3	3	0	3	0	0	75	-				0667888279777
 Mûre tranchées	133	0.7	0	13.3	0		2	700	-				0067800003655
@@ -159,68 +159,68 @@ Suisse fromage tranché	348	26.1	0	26.1	0		17.4	348	-				0059749933063
 Monoprix Ananas au jus d'ananas 4 tranches entières	54	0	13	0	13	1	0	0	1				3350031721281
 Marque Repère Pain d'Épices aux Figues spécial foie gras 14 tranches fines	326	3.4	73	1.1	40	4.3	0.1	216	4	150c 450 500			3564700747551
 Trans Ocean Crab supreme	94	7.1	15.3	0	3.5			529	4	407 420 450 631	85		0715166086071
-transOCEAN Crab Classic Imitation Crab	94	7.1	15.3	0	4.7	0	0	459	4	322 407 420 450 631	85		0715166138145
+transOCEAN Crab Classic Imitation Crab	94	7.1	15.3	0	4.7	0	0	459	4	322 407 420 450 631	85		0715166138145	cup:170
 Nurishh Tranches végétales cheddar	280	0	25	20	0	0	18		-		20		12277162
-Irresistibles Kiwis tranchés congelés	57	0.7	13.6	0.7	7.1	2.9		0	-		140		0059749992114
+Irresistibles Kiwis tranchés congelés	57	0.7	13.6	0.7	7.1	2.9		0	-		140		0059749992114	cup:140
 Chavroux Tranches douces & moelleuses	371	23	0	31	0		22	511	-		21		5410942830712
-Transparent Labs 100% Grass-Fed Beef Protein Isolate	354	73.7	14.7	4.4	0	8.8	1.5	1032	-		34		0874659003046
+Transparent Labs 100% Grass-Fed Beef Protein Isolate	354	73.7	14.7	4.4	0	8.8	1.5	1032	-		34		0874659003046	scoop:33.9
 FOL EPI tranché au lait pasteurisé extra fondant, 29% de MG	368	20	0.5	32	0.5		21	470	4	160b	21		3090291389462
 200G 10 Tranches Emmental President	368	29	0.5	28	0		17	390					3228021950280
 Glaceau SmartWater+ Tranquility Ashwaganda Tangerine Extract	1	0	0	0	0	0	0	0	1			1	0786162410764
-Transactional Foods Siriracha Hot Chili Sauce	33	0	6.7	0	6.7	6.7	0	1333	4	415	15	1	0810036561990
+Transactional Foods Siriracha Hot Chili Sauce	33	0	6.7	0	6.7	6.7	0	1333	4	415	15	1	0810036561990	tbsp:15
 Transocean Imitation crab	94	7.1	15.3	0	4.7		0	459	4	322 407 420 450 631			0715166138022
 Transparency Foods Monk Fruit Extract	0	0	0	0	0		0	0	4				0198715024876
 Transparent Labs Creatine HMB, Unflavored	0	0	0	0	0	0	0	0			7		0874659000175
-Transparent Labs LEAN Cutting Pre-Training Formula	35	0	7	0				35	4	552	14		0874659000274
-Transparent Labs Mocha Latte Whey Protein Isolate	364	85	6.1	0	0	0	0	485	4	322	33		0615435708232
+Transparent Labs LEAN Cutting Pre-Training Formula	35	0	7	0				35	4	552	14		0874659000274	scoop:14.2
+Transparent Labs Mocha Latte Whey Protein Isolate	364	85	6.1	0	0	0	0	485	4	322	33		0615435708232	scoop:33
 Trans-Ocean Products Lobster Classic Chunk Style	94	9.4	12.9	0	3.5	0	0	459	4	322 420 450 631	85		0715166052014
-Transocean Crab Classic	90	7.7	15.4	0	5.1	0	0	462	4	322 407 450 631	78		0715166138039
+Transocean Crab Classic	90	7.7	15.4	0	5.1	0	0	462	4	322 407 450 631	78		0715166138039	pc:26
 Transparent Labs Grass-Fed Protein High Protein Shake	37	8.5	0.3	0	0	0	0	73	4	340 418	355	1	0874659002605
 Delpeyrat Jambon serrano grandes tranches	265	29	0.7	16	0		6.3	1680	-				3067163639574
-Transparent Labs 100% Grass-Fed Whey Protein Isolate Salted Chocolate Caramel	349	75.3	8.1	2.7	2.7	2.7	1.3	1344	4		37		0874659001530
-Transparent Labs 100% Grass-Fed Whey Protein Isolate, Milk Chocolate	372	80.2	2.9	2.9	0	0	0	602	4	322	35		0874659000960
-Transparent Labs Stim free pre workout	25	0	4.9	0	0	0	0	739	-		20		0874659000144
-Transparent labs Whey Protein Isolate Chocolate peanut butter	378	75.7	8.1	2.7	2.7	2.7	0	281	4		37		0781159839559
-transOCEAN Products Simply Surimi Seafood Stick Style	80	10.2	10.2	0	4.5	0	0	466	4		88		0715166162027
+Transparent Labs 100% Grass-Fed Whey Protein Isolate Salted Chocolate Caramel	349	75.3	8.1	2.7	2.7	2.7	1.3	1344	4		37		0874659001530	scoop:37.2
+Transparent Labs 100% Grass-Fed Whey Protein Isolate, Milk Chocolate	372	80.2	2.9	2.9	0	0	0	602	4	322	35		0874659000960	stick pack:34.9
+Transparent Labs Stim free pre workout	25	0	4.9	0	0	0	0	739	-		20		0874659000144	scoop:20.3
+Transparent labs Whey Protein Isolate Chocolate peanut butter	378	75.7	8.1	2.7	2.7	2.7	0	281	4		37		0781159839559	scoop:37
+transOCEAN Products Simply Surimi Seafood Stick Style	80	10.2	10.2	0	4.5	0	0	466	4		88		0715166162027	piece:44
 Premier Tranbär Bärdryck	45	0	11	0	10				-			1	7340083468711
-Transparent Labs Vanilla Peanut Butter Whey Protein Isolate	383	71.4	10.2	7.7	2.6	0	0	765	4		39		0874659000045
-Transparent Labs Mass Gainer Weight Gainer Supplement	382	27.1	55.8	6.5	6	2.5	6	302	4	322	199		0874659001639
-Stahlbush Island Farms Sliced Beets / Betteraves En Tranches	41	1.2	9.4	0	8.2	2.4	0	76	1		85		0638882000889
+Transparent Labs Vanilla Peanut Butter Whey Protein Isolate	383	71.4	10.2	7.7	2.6	0	0	765	4		39		0874659000045	scoop:39.2
+Transparent Labs Mass Gainer Weight Gainer Supplement	382	27.1	55.8	6.5	6	2.5	6	302	4	322	199		0874659001639	scoop:99.5
+Stahlbush Island Farms Sliced Beets / Betteraves En Tranches	41	1.2	9.4	0	8.2	2.4	0	76	1		85		0638882000889	cup:170
 Aldi Tranquility Trail Mix	500	10.7	53.6	28.6	39.3	7.1	7.1		4	322			4099100226386
-Everyday transform hq Chocolate peanut butter meal replacement shake	390	48.8	24.4	14.6	2.4	12.2	4.9	878	4	100 1450 341 363 407 414 415 466 955	41		0850026913538
-Transparent Labs Hydrate	62	0	12.3	0				6173	4	296 330 552 960	8		0874659002568
-Core Nutritionals Transformers Mixed Berry Cheesecake	395	76	9.1	6.1	3	0	4.6	261	-		33		0850057789447
-Mangue tranche	325	5	77.5	1	55	5	0	2	1		40		0805509080825
+Everyday transform hq Chocolate peanut butter meal replacement shake	390	48.8	24.4	14.6	2.4	12.2	4.9	878	4	100 1450 341 363 407 414 415 466 955	41		0850026913538	scoop:41
+Transparent Labs Hydrate	62	0	12.3	0				6173	4	296 330 552 960	8		0874659002568	scoop:8.1
+Core Nutritionals Transformers Mixed Berry Cheesecake	395	76	9.1	6.1	3	0	4.6	261	-		33		0850057789447	scoop:32.9
+Mangue tranche	325	5	77.5	1	55	5	0	2	1		40		0805509080825	cup:120
 Phase trans fat free liquid butter alternative	857	0	0	100	0	0	17.9	393	-				0026700125232
-Transparent Labs 100% Grass-Fed Whey Protein Isolate Chocolate Peanut Butter	378	75.7	8.1	2.7	2.7	2.7	0	649	4		37		0874659001394
-Transparent Labs BCAA Glutamine	50	0	9.9	0					-		20		0874659001417
-Transparent Labs Grass-Fed Protein+ Oatmeal Chocolate Chip Flavored Protein Bars	450	25	36.7	25	18.3	5	7.5	283	-		60		0874659001653
-Transparent Labs GRASS-FED PROTEIN+ Chocolate Sea Salt Brownie Flavored Protein Bars	338	20	27.5	20	13.8	5	5	312			80		0874659001981
-Transparent Labs 100% Grass-Fed Casein Protein	343	71.4	11.4	1.4	5.7	2.9	0	857	-		35		0874659000540
-Transparent Labs Bill	37	0	9.3	0				841	-		21		0874659000298
-Transparent Labs GREENS Superfoods + Prebiotic Fiber	309	24.7	61.8	0		37.1		62	-		16		0874659001202
-Transparent Labs Organic Vegan Rice & Pea Protein	406	73.7	8.8	8.8	5.9	2.9	1.5	944	-		34		0874659001592
-Transparent Labs Protein+ Bar - Peanut Butter Chocolate Chip	467	25	38.3	26.7	16.7	5	8.3	467	-		60		0874659000687
-Tràng An Belgi Egg Soft Waffles	474	7.3	51.7	26.5	26.5	2.1	12.2	319	-		10		8935265210029
+Transparent Labs 100% Grass-Fed Whey Protein Isolate Chocolate Peanut Butter	378	75.7	8.1	2.7	2.7	2.7	0	649	4		37		0874659001394	scoop:37
+Transparent Labs BCAA Glutamine	50	0	9.9	0					-		20		0874659001417	scoop:20.2
+Transparent Labs Grass-Fed Protein+ Oatmeal Chocolate Chip Flavored Protein Bars	450	25	36.7	25	18.3	5	7.5	283	-		60		0874659001653	bar:60
+Transparent Labs GRASS-FED PROTEIN+ Chocolate Sea Salt Brownie Flavored Protein Bars	338	20	27.5	20	13.8	5	5	312			80		0874659001981	bar:80
+Transparent Labs 100% Grass-Fed Casein Protein	343	71.4	11.4	1.4	5.7	2.9	0	857	-		35		0874659000540	scoop:35
+Transparent Labs Bill	37	0	9.3	0				841	-		21		0874659000298	scoop:21.4
+Transparent Labs GREENS Superfoods + Prebiotic Fiber	309	24.7	61.8	0		37.1		62	-		16		0874659001202	scoop:16.2
+Transparent Labs Organic Vegan Rice & Pea Protein	406	73.7	8.8	8.8	5.9	2.9	1.5	944	-		34		0874659001592	scoop:33.9
+Transparent Labs Protein+ Bar - Peanut Butter Chocolate Chip	467	25	38.3	26.7	16.7	5	8.3	467	-		60		0874659000687	bar:60
+Tràng An Belgi Egg Soft Waffles	474	7.3	51.7	26.5	26.5	2.1	12.2	319	-		10		8935265210029	package:10
 Selection Amandes tranchées	633	20	20	53.3	3.3	10	3.3		-		30		0059749979115
 Harrys Brioche tranchée pépites de chocolat	357	7	50.5	13	16.6	5.2	2.7		-		27		1228055005347
 Johnbince Amande tranchée	675	22.5	10	60		7.5	5		-		40		0055144522796
 Mobilpesca Salmone Selvaggio Trance Con Pelle Surgelate Al Naturale	125	27	0	1.9	0	0	0.5	90	-		125		8020108164451
-Transocean Snow Style Ocean Legs	88	10	11.2	0	2.5	0	0	400	-		80		0715166323022
-Transparent Labs Bulk Pre-work out Pina Colada	24	0	4.8	0				345	-		21		0874659000380
+Transocean Snow Style Ocean Legs	88	10	11.2	0	2.5	0	0	400	-		80		0715166323022	piece:20
+Transparent Labs Bulk Pre-work out Pina Colada	24	0	4.8	0				345	-		21		0874659000380	scoop:20.6
 True tranquility Valerian root	0	0	0	0	0		0	0	-				0030768003432
 Sentant en tranches et sa marinade	125	20	7.1	1.6	1.2	1		1000	-		125		07428201
 Viande bœuf fumé en tranched	126	22	5	4	5	5	2		-		100		08841063
 Jonassen & co as Quinoa Bar Goji&Tranebær 35g Perkier	370	12.7	51.1	11.2	39.1	10.1	1.5	120	4				5060319170363
 Oluf Lorentzen As Baxters Tranebærgelé 210g	234	0.1	57.8	0.1	57.8		0.1	56	4	330 331 440			5012427334908
 Irresistibles Havarti - Fromage tranché	447	20	0	40	0	0	24	280	3	235	27		0059749933018
-Appenzeller en tranche	280	19	0	23	0	0	14	1298		331	20		7610900214624
+Appenzeller en tranche	280	19	0	23	0	0	14	1298		331	20		7610900214624	slice:20
 Carrefour Thon albacore en TRANCHES Pêché à la canne	114	25	0	1.6	0	0	0.4	480	3				3560070955558
 Mowi Gourmet Infusions Tranci di Salmone Marinati	189	18	0.5	13	0.5		1.9	400	4	262 300 330 331 500 551	110		5906259840013
 Les Aliments JOHNVINCE Tranches de mangues	340	0.2	86	0.2	68	2		132	4	102 110 223 330	50		0055144440533
 Schneider Jambon fumé tranché	50	6	1	2	1	0	1	144	3	250 316	40		0063100438463
 Transhing Rice Paper	312	0	81.2	0	0	0	0	531	-		16		8934966017494
-Bridor Pain birger trancher	286	8.6	55.7	2.9	7.1	2.9	0.6	457	-		70		0057483528545
+Bridor Pain birger trancher	286	8.6	55.7	2.9	7.1	2.9	0.6	457	-		70		0057483528545	unit:70
 Compliments Brioche tranchée pépites de chocolat	356	8.2	56.2	11	15.1	2.7	5.5	315	-				0068820135951
 Compliments Pommes tranchées	50	0.3	12.9	0	10		0	0	-				0055742550665
 Compliments Tranche fromage jaune	237	15.8	10.5	13.2	5.3		7.9	1316	-				0055742562811
@@ -239,7 +239,7 @@ Amandes tranchées grillées	571	28.6	14.3	50	0		4.3	0	-				0787359178320
 Bananes séchées tranchées	546	2	58	32	16		14		-				0001630005120
 Berry Bones Hotel Transylvania	338	6.2	78.1	0	56.2	0	0		-				0628235191296
 Bologne en tranches	255	10.9	7.3	20	0	0	6.4	873	-				0063100049584
-Caputo's Wild Tranquilidad 75% Chocolate Bar	500	10	43.3	36.7	25	13.3	23.3	0	-		30		0196852907199
+Caputo's Wild Tranquilidad 75% Chocolate Bar	500	10	43.3	36.7	25	13.3	23.3	0	-		30		0196852907199	bar:60
 Carottes tranchées	25	1	5	0.2	3		0	0	-				0057690180819
 Cedar Betteraves tranchees	20	0.8	4.8	0	4		0	144	-				0062356500801
 Cheddar en tranches	400	23.3	6.7	30	0	0	20	500	-				0064786203048
@@ -255,13 +255,13 @@ Earth Island Mozzarella style Tranches (sans produits laitiers)	300	0	20	22.5	0	
 Edam fromage en tranches	320	24	0	24	0		16	800	-				8710912003267
 Fresh Gourmet Amandes tranchées roties au miel	571	14.3	42.9	42.9	28.6		2.9	286	-				0787359178313
 Fromage suisse en tranches	350	25	5	30	0		17.5	525	-				0623682116199
-Georges Pain blac tranché	250	8.9	48.2	2.7	5.4	1.8	0.9	500	-		56		0069156001149
+Georges Pain blac tranché	250	8.9	48.2	2.7	5.4	1.8	0.9	500	-		56		0069156001149	slice:28
 Gingembre cristalise en tranche	300	0	77.5	0	72.5	0	0		-				0847446001655
 Gingembre en tranches	150	0	37	0	33	1	0		-				6922163620854
 Great Value Amandes tranchées	567	16.7	23.3	50	3.3	13.3	3.3	0	-				0628915408966
 Great Value Pain tranché épais style italien	254	9.9	47.9	2.1	4.2	1.4	0.4	366	-				0627735222004
 Great Value Peches tranchées	73	0.7	18.7	0	14		0	0	-				0628915612059
-Gusta Burger de seitan à trancher	212	23.8	8.8	10	1.2	2.5	1.2	562	-		80		0627552104026
+Gusta Burger de seitan à trancher	212	23.8	8.8	10	1.2	2.5	1.2	562	-		80		0627552104026	seitan:800
 Hamburgers avec tranche style cheddar	267	12.7	25.5	13.3	2.4		5.5	618	-				0629172053418
 Huile de maïs sans gras trans*	800	0	0	90	0		10	0	2				0774182723919
 Irrésistibles Mortadelle tranchée	255	16.4	0	20	0	0	7.3	891	-				0059749976640
@@ -284,21 +284,21 @@ Tentacules tranchées de pieuvre	165	29.4	4.7	2.4	0		0	471	-				0836443032991
 Tranches de mangue biologique	325	5	77.5	1	55	5	0		-				0055144414800
 Tranches de poulet déjeuner	194	13.9	2.8	13.9	2.8		4.2	944	-				0061483057660
 Tranches jambon sandwich porc nourri aux omega 3	320	16	0	28.4	0		11.2	988	-				0227268606090
-Transform Meal Replacement All-In-One Shake Frosted Lemonade	402	50.3	25.1	15.1	2.5	12.6	6.3	603	-		40		0850040611892
+Transform Meal Replacement All-In-One Shake Frosted Lemonade	402	50.3	25.1	15.1	2.5	12.6	6.3	603	-		40		0850040611892	pouch:39.8
 Truite fumée tranchée	143	20	2.9	7.1	0	0	1.4	629	-				0623974070093
 Saumon arc-en-ciel fumé tranché	160	21	2	7	1		2	389	-				0263933509990
-Bang Trang Square Rice Paper	360	0	84	0	0	0	0	440	-		25		0061391236683
-Banh Trang Mong Rice Paper	348	3.5	83.1	0	4	0	0	657	-		100		8936510310013
+Bang Trang Square Rice Paper	360	0	84	0	0	0	0	440	-		25		0061391236683	piece:25
+Banh Trang Mong Rice Paper	348	3.5	83.1	0	4	0	0	657	-		100		8936510310013	sheet:7.1
 Banh Trang Vuong Cha Gio Rice Paper	338	3.4	78.9	1	0	1.5	0.4	1132	-				8936193330230
-Crespo Olives Noires Tranchées	133	0.7	0	13.3	0		2	1000	-		15		3076820005140
-Iga Mozzarella Tranches	250	30	5	12.5	0	0	7.5	750	-		20		2016961004757
-Iga Suisse Tranche	367	26.7	0	26.7	0	0	16.7	350	-		30		2070705005158
+Crespo Olives Noires Tranchées	133	0.7	0	13.3	0		2	1000	-		15		3076820005140	tbsp:7.5
+Iga Mozzarella Tranches	250	30	5	12.5	0	0	7.5	750	-		20		2016961004757	slice:20
+Iga Suisse Tranche	367	26.7	0	26.7	0	0	16.7	350	-		30		2070705005158	tranche:30
 Iga Tranche Dinde	90	16	2	2	2	0	0.4	780	-		50		2071121010696
-Les Fermes Valens Jambon Forêt Noire Tranché	127	20	1.8	3.6	1.8	0	0.9	800	-		55		13750213
-Nha Trang Deli Chicken Balls	168	12.6	12.6	7.4	4.2	0	2.1	1042	-		95		0620937000029
-Nha Trang Deli Viet Beef Balls	305	10.5	13.7	23.2	4.2	0	8.4	863	-		95		0620937000012
-Transhing Investement Rice Paper Thin	333	0	83.3	0	0	0	0	528	-		18		8934966011843
-Transhing Investment Bánh Phơ	351	7	80.7	0.9	0	1.8	0	132	-		57		0667660003682
+Les Fermes Valens Jambon Forêt Noire Tranché	127	20	1.8	3.6	1.8	0	0.9	800	-		55		13750213	slice:18.3
+Nha Trang Deli Chicken Balls	168	12.6	12.6	7.4	4.2	0	2.1	1042	-		95		0620937000029	ball:23.8
+Nha Trang Deli Viet Beef Balls	305	10.5	13.7	23.2	4.2	0	8.4	863	-		95		0620937000012	boulette:23.8
+Transhing Investement Rice Paper Thin	333	0	83.3	0	0	0	0	528	-		18		8934966011843	shect:9
+Transhing Investment Bánh Phơ	351	7	80.7	0.9	0	1.8	0	132	-		57		0667660003682	package:456
 AKRO Tranche De Pêche	342	7.9	86.8	0	57.9	0	0	53	-				0623658056658
 Amandes blanches tranchées	590	20	18	52	5		4		-				0001630000040
 Amandes naturelles tranchées	660	20	24	54	4	12	4		-				0064777384206

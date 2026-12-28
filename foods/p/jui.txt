@@ -1,10 +1,10 @@
 Ocean Spray Whole & Juicy Dried Cranberries	325	0.5	82.5	0	72.5	7.5	0	0	3		40		0031200029836
 Simply Orange 100% Orange Juice	46	0.8	10.8	0	9.6	0	0	0	1		240	1	0025000136788
-Oasis Apple Juice from concentrate	43	0	10.3	0	10	0	0	3	-		300	1	0067311010111
-Foco Coconut Juice	34	0.1	7.4	0.3	7.4	0	0	11	3	224 330	350	1	0016229901141
-Oadis Apple Juice	40	0	10.5	0	9.5	0	0	2			200	1	0067311010999
+Oasis Apple Juice from concentrate	43	0	10.3	0	10	0	0	3	-		300	1	0067311010111	bottle:300
+Foco Coconut Juice	34	0.1	7.4	0.3	7.4	0	0	11	3	224 330	350	1	0016229901141	canette:350
+Oadis Apple Juice	40	0	10.5	0	9.5	0	0	2			200	1	0067311010999	box:200
 Mott's 100% Juice Apple	51	0	12.3	0	11.8			13	1		237	1	0014800000344
-Tropicana Orange Juice	48	0.8	10.8	0	9.2	0	0	0	1		250	1	0048500205549
+Tropicana Orange Juice	48	0.8	10.8	0	9.2	0	0	0	1		250	1	0048500205549	cup:250
 Naturis Apple Juice	44	0.1	10.5	0.1	10	0.2	0.1	4	1		250	1	4056489126669
 POM Wonderful 100% Pomegranate Juice	68	0	16.5	0	14.4	0	0	2	1		236	1	0824150910565
 Oasis 100% No Pulp Orange Juice Not From Concentrate	44	0.8	10.4	0	8.4	0	0	4	1		250	1	0067311185208
@@ -17,12 +17,12 @@ Foco Coconut Juice 520 ml	30	0	7.6	0	7.6	0	0	12		224 330	240	1	0016229901479
 Simply Orange Juice Orange Juice - Pulp Free	46	0.8	10.8	0	9.6	0	0	0	1		240	1	0025000136634
 V8 Original 100% Vegetable Juice	60	3	13	0	10	3	0	920	4	330	340	1	0051000012920
 Ocean Spray Zero Sugar Cranberry Juice	2	0	0.8	0	0	0	0	12	4	297 330 331 960	240	1	0031200023339
-Minute Maid 100% Orange Juice	48	0.8	11.3	0	10.1			7	1		355		0025000061530
+Minute Maid 100% Orange Juice	48	0.8	11.3	0	10.1			7	1		355		0025000061530	bottle:354.9
 ReaLemon 100% Lemon Juice	0	0	0	0					1	211 221 223	5	1	0014800582284
-Dole Pineapple 100% Juice	56	0	13.6	0	12.4	0	0	4	1		177	1	0038900009144
+Dole Pineapple 100% Juice	56	0	13.6	0	12.4	0	0	4	1		177	1	0038900009144	can:177
 Welch's Grape Flavored Juice Drink from Concentrate	47	0	11.5	0	10.8	0	0	8475	4	129 300 330 331	296	1	0041800326006
 Great Value 100% Apple Juice	44	0	11.2	0	10	0	0	4	1		250	1	0605388926456
-Grown Right Organic Mango Orange 100% Juice	40	0	10.4	0	9.6			6	4	175	250	1	0067311352136
+Grown Right Organic Mango Orange 100% Juice	40	0	10.4	0	9.6			6	4	175	250	1	0067311352136	cup:250
 Oasis Apple-grape juice	44	0	10.8	0	9.6	0	0	4	4		250	1	0067311016335
 Jordans Frusli Juicy Blueberries Chewy Cereal Bars 6 x (180g)	385	5.7	72.9	6.9	28.6	4.9	1.5	12	4	440			5010477323194
 Minute Maid Zero Sugar Mango Passion Juice	2	0	0.4	0	0	0	0	8	4	330 950 951	250	1	0059600010520
@@ -30,8 +30,8 @@ Pc Pulp-free orange juice 100%	44	0.8	10	0	8	0	0	6	1		250	1	0060383054472
 ReaLemon Lemon Juice	0	0	0	0					1		5	1	0065912581214
 Simply Nature Super Food 100% Juice	54	0	12.9	0	12.5	0.8	0	6	1		240	1	4099100028782
 Don Simon Pure Orange Juice	44	0.8	10	0.1	10	0	0	4	1		250	1	8410261761503
-Pressed Juicery Wellness Smoothie Acai Berry	57	0.7	11.8	1	8.4	1	0	14	4	330	296	1	0813121024387
-V8 Low Sodium Vegetable Juice	19	0.8	3.8	0	2.9	0.4	0	58	4	330	240	1	0051000152787
+Pressed Juicery Wellness Smoothie Acai Berry	57	0.7	11.8	1	8.4	1	0	14	4	330	296	1	0813121024387	bottle:296
+V8 Low Sodium Vegetable Juice	19	0.8	3.8	0	2.9	0.4	0	58	4	330	240	1	0051000152787	h. oz:30
 Tropicana 100% Orange Juice	46	0.8	10.8	0	9.2	0.3	0.1	5	1		240		0048500018330
 Maille Cider Vinegar Softened With Concentrated Apple Juice	64	0.5	11	0.5	11	0.5	0.1	4	2	224	100	1	3036810230860
 Simply Juices and Drinks Simply Orange Pulp Free	46	0.8	10.8	0	9.6				1		240	1	0025000100000
@@ -39,9 +39,9 @@ Tropicana Pure Premium Orange Juice Calcium And Vitamin D No Pulp	46	0.8	10.8	0	
 Honest Kids Apple Juice	20	0	5.1	0	4.5		0	8	4	330	177	1	0657622419774
 Rougemont Mellow Doux Apple Juice	35	0	9	0	8.5			5	1		200	1	0067311010029
 Oasis 100% Juice Orange Pure Breakfast	40	0.4	10	0	8.8			8	4	330	250	1	0067311018339
-Oasis Orange Juice	43	0.7	10	0	8.3	0	0	3	1		300	1	0067311020110
+Oasis Orange Juice	43	0.7	10	0	8.3	0	0	3	1		300	1	0067311020110	bottle:300
 Oasis 100% Pineapple Juice	44	0.4	10.8	0	9.2	0.4	0	4	4	330	250		0067311028338
-Simply Orange Orange Juice With Pulp	48	0.8	11.2	0	10	0.4	0	0	1		250	1	0059600060228
+Simply Orange Orange Juice With Pulp	48	0.8	11.2	0	10	0.4	0	0	1		250	1	0059600060228	glass:250
 PW Pomegranate juice	64	0.4	16	0	13.6	0	0	0	1			1	0824150701484
 President's Choice 100% Orange Juice With Pulp	44	0.8	10	0	8	0.4	0	6	1		250	1	0060383054458
 Bolthouse Farms Green Goodness Juice Smoothie	48	0.4	11.6	0.1	9.6	0.8	0	6	-			1	0071464316549
@@ -50,19 +50,19 @@ Apple & Eve Apple Juice	47	0	10.5	0	10.2		0		1				0076301590052
 Tesco Apple And Mango Juice	48	0.4	10.7	0	10.7	0.9	0	40	-		100	1	5052910759160
 Harvest Hill Beverage Apple juice bottle	46	0	11.7	0	11.2			4	1	330	240	1	0889497008245
 Rocks Juicy Oranges Whole Fruit Squash	18	0	4.5	0	4.5		0	0	3	330	100	1	5023762000137
-V8 Promegranate Blueberry 100 % Juice	38	0.4	9.2	0	7.9	0	0	40	4	160a 296	240	1	0051000169839
+V8 Promegranate Blueberry 100 % Juice	38	0.4	9.2	0	7.9	0	0	40	4	160a 296	240	1	0051000169839	f. oz:30
 Martinelli's 100% pure apple juice from US grown fresh apples	61	0.3	14.5	0	13.2	0	0	0				1	04124498
-Cucina Chopped Tomatoes in a Rich Tomato Juice	22	1.4	3.2	0.1	3.2	1	0	20	1	330	200		4088600478425
+Cucina Chopped Tomatoes in a Rich Tomato Juice	22	1.4	3.2	0.1	3.2	1	0	20	1	330	200		4088600478425	can:400
 Florida's Natural No Pulp 100% Premium Orange Juice From Concentrate Pasteurized	46	0.8	11	0	9.3	0	0	0	1		237	1	0016300168203
 Honest Kids Organic Appley Ever After Juice Drink	20	0	5.1	0	4.5		0	6	4	330	177	1	0657622011855
 Solevita Apple Juice Not From Concentrate	44	0	10.5	0	10.1	0.4	0	4	1	300	200	1	4056489105138
 Florida's Natural 100% Premium Orange Juice from Concentrate	46	0.8	11	0	9.3	0	0	0	1		237	1	0016300168210
 V8 100% Vegetable Juice	19	0.8	3.8	0	2.9		0	24	3	330		1	0051000121578
 Snapple Kiwi Strawberry Flavored Juice Drink	75	0	18.3	0	18.3			4	4	330 414 445	240	1	0076183003107
-Appletiser 100% Apple Juice	46	0	10.8	0	10.2	0	0	0			250	1	5449000227409
+Appletiser 100% Apple Juice	46	0	10.8	0	10.2	0	0	0			250	1	5449000227409	can:250
 Simply Orange 100% Pure & Natural Orange Juice	45	0.6	9.6	0.1	9.6	0.3	0.1	5			250	1	0059600060211
-Well Juicery Prwgreen	42	4.8	6	0	4.2	0.3	0	20			333	1	0990500300017
-Rougemont Apple Juice	80	0	21	0	19	0	0	5	-		200	1	0067311100072
+Well Juicery Prwgreen	42	4.8	6	0	4.2	0.3	0	20			333	1	0990500300017	bottle:333
+Rougemont Apple Juice	80	0	21	0	19	0	0	5	-		200	1	0067311100072	box:200
 Paul Brassar Apple Pear Sparkling Juice	36	0	8.4	0	8				-		250	1	0627843181156
 Florida Bottling Organic Super Beet Juice with Lemon Juice	42	1.3	9.3	0	7.2	0.4	0	80	1		237	1	0042608470717
 V8 100% juice	38	0.4	9.2	0	7.5	0	0	38	4	160a 296 330	240	1	0051000153395
@@ -74,13 +74,13 @@ Florida's Natural Ruby Red Grapefruit Juice	42	0.4	10	0	9.2	0	0	4	1		240		001630
 Antioxidant Solutions Tart Cherry Juice	50	0.8	12.1	0	9.2	0.4	0	0			240	1	0604774292373
 Good Belly Prebiotic & Probiotic Juice Drink Pomegranate & Blackberry Flavored	38	0	9.6	0	6.7	1.2		2	4	330 412	240	1	0891770002161
 Sam's 100% Orange Juice Squeezed Fresh Daily	47	0.5	9.6	0.1	9.2	0.3	0	5	1		100	1	0078742275802
-Uncle Matt’s Organic Orange Juice	46	0.8	10.8	0	9.2	0.3	0	0	1		240	1	0697068520580
+Uncle Matt’s Organic Orange Juice	46	0.8	10.8	0	9.2	0.3	0	0	1		240	1	0697068520580	fl:30
 Organic apple juice from concentrate	46	0	11.7	0	11.7	0	0	15	4	296	240	1	0078742157894
 James White Beet It Organic Beetroot Juice 1 Litre	36	0.6	8.4	0	7.6	0.5	0	31	1		250	1	5020934001008
-Simply Chopped Tomatoes In Tomato Juice	20	1.3	3	0.1	3	1.1	0	16	1	330	200		20164072
+Simply Chopped Tomatoes In Tomato Juice	20	1.3	3	0.1	3	1.1	0	16	1	330	200		20164072	can:400
 Ocean Spray Dole Orange Juice	89	1.7	21.6	0	17.8	0	0	13	4		237	1	0012000071744
 Tropicana Pure Premium Orange Juice Original No Pulp	48	0.8	11	0	9.6	0	0	0			355	1	0048500017753
-Arizona mucho mango fruit juice cocktail	42	0	10	0	9.7			0	4	330 414 445	650	1	0613008735418
+Arizona mucho mango fruit juice cocktail	42	0	10	0	9.7			0	4	330 414 445	650	1	0613008735418	can:650
 Welch 100% Grape Juice - Concord Grape	58	0.4	15.8	0	15			6	1	300 330	240	1	0041800261000
 Simply Orange Simply Peach Juice Drink	42	0	10.8	0	10.4	0	0	6	4		240	1	0025000040849
 Kirkland Signature Ocean Spray Cranberry Juice Blend	42	0	12.1	0	10	0	0	12	4	440		1	0096619596447
@@ -106,23 +106,23 @@ Great Value Orange Juice	48	1.2	10.4	0	8.4	0.4	0	8	-				0628915009354
 Kirkland Kirkland Signature Organic Juice	40	0	10	0	9	0	0		4	330			0096619074952
 Tropicana 100% Pure & Natural No Pulp Orange Juice	46	0.8	10.4	0	8.9				-		260		0048500018354
 Simply Mango and Pineapple Juice	44	0.1	10.8	0	13.7	0.1	0	6	4		250	1	0059600038326
-Compliments Apple Juice Box	45	0	11.5	0	10			5	-		200	1	0055742562637
+Compliments Apple Juice Box	45	0	11.5	0	10			5	-		200	1	0055742562637	box:200
 Fairlee Orange Juice	44	0	10.5	0					-				0058056200189
 Lemon juice	0	0	0	0	0	0	0	0	-				0858502003049
 Foco Tamarind Juice	89	1	21	0.6	19	0	0	12	4		350	1	0016229901158
 Welch's 100% Grape Juice White Grape	62	0.4	15.4	0	15.4			7	3	224 330	227		0041800227006
 Baresa PEELED TOMATOES in tomato juice	28	1.4	4.1	0.4	3.6	1.2	0	35	1	330	80		20164027
-Trader Joe's Soft & Juicy Mango	343	2.9	82.9	0	60	2.9	0	71	4	220 422	35		00987417
-Juice Monster Energy + Juice	53	0	13.5	0	12.7			19	4	129 202 211 330 401 414 415 445 955	473		0070847029014
+Trader Joe's Soft & Juicy Mango	343	2.9	82.9	0	60	2.9	0	71	4	220 422	35		00987417	piece:11.7
+Juice Monster Energy + Juice	53	0	13.5	0	12.7			19	4	129 202 211 330 401 414 415 445 955	473		0070847029014	can:473.2
 Danone Volvic Juicy au Jus de Fraise	20	0.5	4.9	0.5	4.9	0	0	4	4		250	1	3057640467233
 Dole Mandarin Oranges in 100% fruit juice	66	0.8	14.8	0	13.1	0.8	0	4	4	330	122		0038900042554
-Trader Joe's Soft & Juicy Mandarins	350	0	90	0	75	5		188	3	220	40		00980265
+Trader Joe's Soft & Juicy Mandarins	350	0	90	0	75	5		188	3	220	40		00980265	piece:3.3
 Antioxidant Solutions 100% Blueberry Juice Not From Concentrate	46	0	11.4	0	11						237	1	0604774293028
 Ocean Spray Diet Cranberry Flavored Juice Drink	2	0	0.8	0	0.4		0	17	4	129 297 330 331 440 950 955	240	1	0031200200310
 Trader Joe's Yellow Cling Peach Halves In White Grape Juice From Concentrate	48	0.6	11.3	0	8.6	0.6		0	1	330	124		00441032
 Bolthouse Farms Amazing mango fruit juice smoothie	58	0.4	13.8	0	12.5	0.8	0	6	4		240	1	0071464309527
 Mogu mogu 25% mango juice with Nata de Coco	36	0	8.9	0.1	7.8	0	0	12	4	102 110 211 330	200	1	8850389105467
-CAPRiSUN PACIFIC COOLER Mixed Fruit Flavored Juice from Concentrate	28	0	6.8	0	6.2			8	4	330	177	1	0087684000953
+CAPRiSUN PACIFIC COOLER Mixed Fruit Flavored Juice from Concentrate	28	0	6.8	0	6.2			8	4	330	177	1	0087684000953	pouch:177
 Florida's Natural No Pulp 100% Premium Orange Juice From Concentrate With Calcium &	46	0.8	11.2	0	9.6			4	1		240	1	0016300165769
 MANGO Juicy Juice 100% JUICE	46	0	11.7	0	11.2			6	4	330	240	1	0889497118883
 Nature's Nectar Orange Juice	46	0.8	10.8	0	9.6		0	0	1				4099100056891
@@ -131,37 +131,37 @@ R.W. Knudsen Pomegranate Juice	67	0.4	16.2	0	14.2	0.1	0	15	1		240	1	007468210308
 Dole Pineapple orange juice	120	1	30	0	27	0	0	10	4	330	240	1	0048500256756
 Nature's Nectar Guava Mango Juice	46	0	10.8	0	10.4		0		4	150c 330			4099100061482
 Conserve Italia Valfrutta Organic Chopped Tomatoes in Tomato Juice	30	1.2	4.7	0.2	3.7	0.8	0.1	5	1	330			8001440126802
-Oasis Summer Fruits Juice Drink	18	0	4.1	0	4			31	4	202 211 330 331 452 950 951	500	1	5449000124999
+Oasis Summer Fruits Juice Drink	18	0	4.1	0	4			31	4	202 211 330 331 452 950 951	500	1	5449000124999	bottle:500
 Tesco Orange Juice Smooth	43	0.6	10	0	10	0.3	0	4	1			1	5052910759214
 Kellogg's Special K Juicy Red Berry	386	6	68	7.7	27	9.9	4.9	232	4	170 306 322 330 420 422	22		5059321004636
 Del Monte Fruit cocktail in juice	50	0.4	12	0	11	0.6	0	12	1				0024000124023
-Sainsbury's CHOPPED TOMATOES in tomato juice	24	1.2	3.5	0.5	3.5	0.9	0.1	28	1	330	200		01268423
+Sainsbury's CHOPPED TOMATOES in tomato juice	24	1.2	3.5	0.5	3.5	0.9	0.1	28	1	330	200		01268423	tin:400
 Juiceburst Apple	42	0.5	10.5	0.5	9.4	0.5	0.1	4	4	202	500		5038512005041
-Innocent pure fruit juice SMOOTH ORANGE	41	0.9	9.1	0	8.7	0.7	0	4			150	1	5038862102704
-Monster Juiced Mango Loco	48	0	12	0	11			20	4	160a 202 211 330 331 332 401 415 955	500	1	5060517885137
+Innocent pure fruit juice SMOOTH ORANGE	41	0.9	9.1	0	8.7	0.7	0	4			150	1	5038862102704	glass:150
+Monster Juiced Mango Loco	48	0	12	0	11			20	4	160a 202 211 330 331 332 401 415 955	500	1	5060517885137	can:500
 Innocent Smooth Orange Juice	41	0.9	9.1	0	8.7	0.7	0	0	1		150	1	5038862102506
-Trip Sparkling flavoured drink with fruit juices from concentrate, added	9	0	2	0	2		0	0	4	960a	330	1	5060884851865
+Trip Sparkling flavoured drink with fruit juices from concentrate, added	9	0	2	0	2		0	0	4	960a	330	1	5060884851865	can:330
 Welch's Fruit Punch Flavored Juice Drink from concentrate	40	0	10.5	0	9.8	0	0	10	4	129	295	1	0041800490004
-Tropicana Smooth Orange Juice	40	0.8	9.3	0	8.6	0	0	0	1		250	1	5022313729824
-Black Forest Juicy Burst Fruit Flavored Snacks Mixed Fruit	318	4.5	72.7	0	59.1	0	0	114	4	330 331 428 440 903	22		0041420081149
+Tropicana Smooth Orange Juice	40	0.8	9.3	0	8.6	0	0	0	1		250	1	5022313729824	bottle:250
+Black Forest Juicy Burst Fruit Flavored Snacks Mixed Fruit	318	4.5	72.7	0	59.1	0	0	114	4	330 331 428 440 903	22		0041420081149	pouch:22
 Ocean Spray Juice	42	0	12.1	0	9.6		0	8	4	440	240	1	0031200203113
 Tesco Apple Juice	47	0.1	11.1	0	11.1	0	0	6	1		150	1	5057753097431
 The Juice 100% Pure Pressed Orange Juice smooth	42	0.5	9.1	0.1	8.6	0.2	0	4	1		150	1	4088600160023
 Arizona Kiwi strawberry fruit juice cocktail	42	0	10	0	9.6	0	0	0	4	160a 330 414 445	237	1	0613008735432
 Bloom Sparkling Energy Juicy Orange	10	0	2	0	0	0.3	0	0	4	212 330 955	355	1	0842595136616
-Dole Apple Juice	47	0.2	11.3	0	10.7			4	4	296	450	1	0012000071751
+Dole Apple Juice	47	0.2	11.3	0	10.7			4	4	296	450	1	0012000071751	bottle:450
 J79 Just Fruits 100% Watermelon Juice	39	0	9.8	0	9.2	0	0	22	1		490	1	0810036563352
-Nature's Path Fruit Juice Corn Flakes Cereal	400	7.5	90	0	10	2.5	0	425	4		40		0058449600565
+Nature's Path Fruit Juice Corn Flakes Cereal	400	7.5	90	0	10	2.5	0	425	4		40		0058449600565	cup:40
 Nerds Juicy Gummy Clusters Strawberry Punch	321	0	78.6	0	64.3	0	0	89	4	102 129 133 296 330 331 414 428 440 903	28		0079200085292
 PomeGreat Pomegranate Juice Drink with Sweetener 1 Litre	18	0.1	4.2	0	4.2		0	0	4	960		1	5060070660028
-Pressed Juicery Greens	57	0.7	11.8	1	8.4	1	0	14	4		296	1	0813121024288
+Pressed Juicery Greens	57	0.7	11.8	1	8.4	1	0	14	4		296	1	0813121024288	bottle:296
 Tropicana No Pulp Low Acid Orange Juice	45	0.8	10.8	0	9.2	0	0	0	1		240	1	0048500205686
 Langer Juice Apple Juice	51	0	12.7	0	12.2			6	1		237	1	0041755001065
 Martinelli’s Apple Juice	58	0.4	14.6	0	12.9	0	0	0	1		240	1	0041244020102
 Nature's Nectar Apple Juice	46	0	11.7	0	11.7	0	0	15	1		240	1	4099100036381
 Suave Flavored Fruit Juice Cocktail Blend	58	0	15	0	14.2	0.1	0	6	4	300 330 440	240	1	0041800401277
 good2grow Apple Juice	45	0	11.3	0	10.2		0	3	4		177	1	0883990661006
-Alani Nu Juicy Peach	3	0	0.8	0		0.3		0	4	202 211 330 331 950 955 968	355		0810030513827
+Alani Nu Juicy Peach	3	0	0.8	0		0.3		0	4	202 211 330 331 950 955 968	355		0810030513827	can:355
 Apple & Eve Apple eve juice no sugar added variety	45	0	10.5	0	10		0		4	330			0076301222298
 Harvest Hill Beverage Cherry juice multi serve bottle	50	0	12.1	0	11.2	0	0	8	4	330	240	1	0889497008214
 Juiced Monster Energy + Juice Viking Berry	35	0	8.8	0	7.6			8	4	129 133 202 330 955 968	500	1	5056784908846
@@ -170,13 +170,13 @@ Bolthouse Farms Organics juice	29	0.8	6.2	0	5.4	0.4	0	62	1		240	1	0071464016357
 Caprisun All natural juice variety fruit punch	51	0	11.9	0	11.3		0		4	300 330			0087684004418
 Dole Pineapple Orange Banana Juice	46	0.4	10.8	0	10.4			4	4	330	240		0048500206850
 Florida Bottling Pure Cranberry Juice	33	0	7.9	0	4.6	0	0	4	1		240	1	0042608456667
-Great Value Lemon 100% Juice	0	0	0	0	0		0	0	3	211 223	5	1	0078742369662
+Great Value Lemon 100% Juice	0	0	0	0	0		0	0	3	211 223	5	1	0078742369662	tsp:5
 Hawaiian Punch Fruit Juicy Red Natural & Artificial Fruit Punch Flavored Juice Drink	17	0	4.6	0	4.6		0	44	4	129 133 202 330 414 440 445 452 955	240	1	0014800646085
 Member's Mark 100% Orange Juice	46	0.8	10.8	0	9.2	0	0	0	1		240	1	0193968016890
 Mott's for Tots Apple Juice Beverage	25	0	6.7	0	6.2	0.1	0	7	4		240	1	0014800318203
-V8 Deliciously Green 100% Juice	38	0.4	8.9	0	7.6	0	0	23	4	160a 330	236	1	0051000286055
+V8 Deliciously Green 100% Juice	38	0.4	8.9	0	7.6	0	0	23	4	160a 330	236	1	0051000286055	f. oz:29.5
 Welch 100% Red Grape Juice, Red Grape	58	0.4	16.2	0	15			8	1	330	240	1	0041800226009
-Four Seasons Pineapple Slices in juice	12	0.1	2.8	0	12.2				-		144		4061461582845
+Four Seasons Pineapple Slices in juice	12	0.1	2.8	0	12.2				-		144		4061461582845	can:432.4
 Kirkland Pomegrante juice	68	0	16.5	0	14.3		0		-				0096619030378
 Fruit punch, 100% apple, pear and grape juice from concentrate with	45	0	11.3	0	10.7			6	1	330	177	1	0883990651205
 Organic grapefruit juice, grapefruit	38	0.4	8.8	0	7.9	0.3	0	0	1		240	1	0697068520146
@@ -198,42 +198,42 @@ Dole Pineapple Tidbits packed in Pineapple Juice	70	1	17	0	16	1	0	0			125	1	0065
 Compliments • Sobeys Cranberry juice 100%, Organic, from concentrate	32	0	8	0	4.4	0	0	10	1		250	1	0055742511369
 Our Finest Orange Juice	44	0.8	10.4	0	8.8	0	0	0	1			1	0628915000566
 Santa Cruz Organic Pure Lemon Juice	0	0	0	0	0	0.4	0	0	1		5	1	0036192127157
-Schneiders Juicy Jumbos All Beef Wieners	253	13.3	6.7	18.7	1.3	0	9.3	893	3		75		0063100183943
+Schneiders Juicy Jumbos All Beef Wieners	253	13.3	6.7	18.7	1.3	0	9.3	893	3		75		0063100183943	wiener:75
 Tropicana 100% Fresh Pressed Apple Juice with Added Vitamin C	48	0.4	11.6	0	10.8	0	0	6	1		250	1	0048500019795
 Tropicana Orange Strawberry Banana 100% Juice and Purée Blend	52	0.4	12	0	11.2	0	0	6	4	330	250	1	0048500019634
-Bolthouse Farms 100% Vegetable Juice	29	0.9	6.2	0.1	5.6	0.4	0	62	1		450	1	0071464200404
+Bolthouse Farms 100% Vegetable Juice	29	0.9	6.2	0.1	5.6	0.4	0	62	1		450	1	0071464200404	bottle:450
 No Name Pear Halves in fruit juice	48	0.6	12	0	7.2	2.4	0		4	175 330			0060383644369
 Minute Maid Juice	36	0	9.6	0	9.2		0		4	330 410	250	1	0059600000422
 Compliments Tomato juice	18	0.8	4.4	0	2.8	1.2	0	208	3		250	1	0055742530841
-Great Value Splash Orange Mango Juice	22	0.5	5	0	4.5	0	0	2	4	330	200	1	0627735268392
-Innocent Juicy Water Lemon Lime	21	0.8	4.5	0	4.5	0.4	0	7	4		330	1	5038862003445
+Great Value Splash Orange Mango Juice	22	0.5	5	0	4.5	0	0	2	4	330	200	1	0627735268392	box:200
+Innocent Juicy Water Lemon Lime	21	0.8	4.5	0	4.5	0.4	0	7	4		330	1	5038862003445	can:330
 Irresistibles Orange Juice	44	0.4	10.4	0	8.4	0	0	2	1		250	1	0059749954624
 Oasis Tropical Fruits Juice	20	0	5.2	0	4.4				4	160a 330	250	1	0067311338147
-Snack pack Juicy Gels Lemon Lime	4	0	1	0		1		35	4	102 133 330 355 407 410 415 955	99		0058807123453
+Snack pack Juicy Gels Lemon Lime	4	0	1	0		1		35	4	102 133 330 355 407 410 415 955	99		0058807123453	cup:99
 SunRype 100% Pure Apple Juice	48	0.1	12	0	12		0		1			1	0057961000228
 Sunrype Organic 100% Pure Apple Juice	19	0	4.8	0	4	0.2	0		1		250	1	0057961033059
 Tropicana Orange Juice Homestyle 1.89L	44	0.8	10.8	0	9.2		0	0					0048500001783
 LOOP Mission Orange Juice	44	0.8	10.4	0	8.4	0	0	5	1			1	0056719900452
 Bolthouse Farms Red Goodness Juice Smoothie	64	0.4	16	0.1	10.8		0	26	4	1400 440			0071464017101
 Kiju Organic Grape Apple Juice	44	0	11.2	0	11.2	1	0		-				0189727001023
-Null Juicy Jumbos Original Weiners	333	12	4	29.3	4	0	9.3	867	4	250 262 316 326	75		0062000158068
+Null Juicy Jumbos Original Weiners	333	12	4	29.3	4	0	9.3	867	4	250 262 316 326	75		0062000158068	wiener:75
 Fresh n Pure Peach Mango Carrot 100% Juice	44	0.4	10.4	0	8.8			10	4		250	1	0067311615958
-Kirkland Orange juice Pulp-Free	44	0.8	10	0	8	0	0	6	1		250	1	0060383048426
+Kirkland Orange juice Pulp-Free	44	0.8	10	0	8	0	0	6	1		250	1	0060383048426	cup:250
 Pc Orange Juice With Pulp	44	0.8	10	0	8	0.4	0	6	-		250	1	0060383090920
 No Name Lemon Juice From Concentrate	0	0	0	0	0	0	0	0	1	211			0060383047412
 Lassonde Industries Watermelon Dragon Fruit Refreshing Fruit Juice Beverage	40	0	9.6	0	9.6	0	0	12	4	330	250	1	0067311635598
 Simply Orange Orange Juice Lots Of Pulp	48	0.8	11.2	0	10	0.4	0	0	1		250	1	0059600060235
-500g Juicee Gumm-ehs	333	2.6	76.9	0	46.2	0	0	38	4	110 270 325 330 428 903	39		0055653242406
+500g Juicee Gumm-ehs	333	2.6	76.9	0	46.2	0	0	38	4	110 270 325 330 428 903	39		0055653242406	candy:5.6
 President's Choice Thick & juicy turkey burgers	134	15.5	1.4	7	0	0	1.4	246	4		142		0060383763589
-Allen's Apple Juice	28	0	7.2	0	6.4	0	0	6	-		250	1	0056412981437
+Allen's Apple Juice	28	0	7.2	0	6.4	0	0	6	-		250	1	0056412981437	cup:250
 Del Monte Orange Juice	40	0.1	10	0	3.8				-		250		0067311297185
 Irrésistible Orange Juice	44	0.4	10.4	0	8.4	0	0	6			250	1	0059072056774
 Lakewood Pure Prune Juice	85	0.8	20.7	0	15.2	1.7	0	17	-		237	1	0042608630098
 Oasis 100% Pure Orange Juice	48	0.8	11.2	0	8.8		0		-				0067311038443
 Oasis 100% pure orange juice avec pulpe	44	0.8	11.2	0	9.6		0	0	-				0067311083443
 Welch's Juicefuls	320	4	76	0	44		0	40	-				0034856253440
-Compliments Mandarin Oranges in Juice Made From Concentrate	53	0.4	12.4	0	9.8	0	0	0	-		112	1	0055742573190
-Tropicana Orange Juice No Pulp	46	0.6	10.8	0.2	8.9	0.3	0	0	-		325	1	0048500206652
+Compliments Mandarin Oranges in Juice Made From Concentrate	53	0.4	12.4	0	9.8	0	0	0	-		112	1	0055742573190	contenant:112.5
+Tropicana Orange Juice No Pulp	46	0.6	10.8	0.2	8.9	0.3	0	0	-		325	1	0048500206652	bottle:325
 Happy Planet Organic Valencia Orange Juice	48	0.4	11.2	0	8.8		0		-				0779172417021
 Mott's Fruitsations Organic Juice Ice Bars - Apple Blueberry/Country	75	0.2	17.5	0	12.5	0	0		-				0064331760088
 Natural One Orange Juice	40	0.8	9.6	0	8	0		0	-		250	1	7899916918959
@@ -241,9 +241,9 @@ Sun-rype Pure orange juice	45	0.5	11	0	11	0	0		-				0057961003854
 Fruit D'Or Nordic Cranberry Juice 100%	32	0	8.4	0	4.4	0	0	2	-		250	1	0662166000111
 Honest Fruit punch juice box	20	0.1	5	0	4.5		0		-				0657622013019
 Orange juice	44	0.8	10.4	0	8.8		0	0	-				0627735256528
-Rougemont Fruit Punch Boxed Juice	35	0	8.5	0	8	0	0	12	-		200	1	0067311340072
-Compliment Orange Juice	44	0.8	10.4	0	8.4	0.4	0	0	-		250	1	0055742583847
-Compliments Apple Juice From Concentrate	48	0.4	12	0	10	0	0	4	-		250	1	0055742560008
+Rougemont Fruit Punch Boxed Juice	35	0	8.5	0	8	0	0	12	-		200	1	0067311340072	box:200
+Compliment Orange Juice	44	0.8	10.4	0	8.4	0.4	0	0	-		250	1	0055742583847	cup:250
+Compliments Apple Juice From Concentrate	48	0.4	12	0	10	0	0	4	-		250	1	0055742560008	cup:250
 Unsweetened mcintosh apple juice from concentrate	44	0	10.8	0	10	0	0		-				0055742524284
 Black River pure cranberry juice	20	0	5.2	0	4	0.4	0	0	-				0771344004220
 Del Monte Pear Halves in Juice	56	0.3	13	0	9.6	1	0	12		330	100		0024000124962
@@ -260,12 +260,12 @@ Ocean Spray 100% Juice Cranberry Pomegranate	50	0	13.3	0	10.8		0		4	297		1	00312
 Tropicana Apple Juice	47	0.3	11.5	0	10.5	0	0	8	4	296	296	1	0048500001769
 suja ORGANIC Apple Celery Cucumber Kale Collards Lemon Juice	25	0.6	5.6	0	5.1			21	1		354	1	0854208005080
 Everyday Essentials Apple Juice	44	0.2	10.8	0	10.4	0.2	0	4	1		150	1	4088600222615
-Nature's Nectar 100% Lemon Juice From Concentrate, Lemon	0	0	0	0	0	0	0	0	3	211 223	5	1	4099100214710
+Nature's Nectar 100% Lemon Juice From Concentrate, Lemon	0	0	0	0	0	0	0	0	3	211 223	5	1	4099100214710	tsp:5
 Bolthouse Farms Strawberry Banana 100% Juice Smoothie	56	0.2	12.7	0.1	10.7	0.9	0	2	4	440	450	1	0071464270407
 Emergen-C Juicy Cherry Flavored Fizzy Drink Mix	357	2.6	84.6	7.7	64.1	2.6	6.4	538	4	340 341 466 471	39		0076314611201
 Foco Roasted Coconut Juice	31	0	7.7	0	7.7	0.5	0	12	3	224 330	100	1	0016229902643
 Lidl Orange Juice	49	0.6	10.3	0.2	10.3	0.5	0.1	4			100	1	4056489238935
-Realime 100% Lime Juice	0	0	0	0	0	0	0	0	3	211 223	5		0014800582055
+Realime 100% Lime Juice	0	0	0	0	0	0	0	0	3	211 223	5		0014800582055	tsp:5
 Simply Apple Apple Juice	46	0	11.2	0	10.4	0.2	0	2	1		240	1	0025000040986
 Sunsweet Amazin prune juice	75	0.4	18.3	0	10	1.2	0	12	1		240	1	0802763168641
 Dole Pinapple Juice	54	0.4	12.5	0	10.8	0	0	2	1		240	1	0048500206836
@@ -273,7 +273,7 @@ Martinelli's Sparkling Apple Juice	61	0.3	14.5	0	13.2	0	0	0			296	1	004124400105
 Monster Energy Juice Monster Voodoo Grape	32	0	8.2	0	7.6	0	0	40	4	129 133 202 296 330 331 445 955	473	1	0070847899433
 Ocean Spray Ruby Red Grapefruit Juice Drink	18	0	4.4	0	4.4		0	0	4	330 331	251		0031200276278
 Apple & Eve Fruit Punch 4 Juice Blend From Concentrate With Added Ingredients	45	0	11	0	10.5		0	2	4	327 330	200	1	0076301000155
-Dole Diced Pears In 100% Fruit Juice	80	0.9	19.5	0	15.9	1.8	0	4	4	330	113		0038900029005
+Dole Diced Pears In 100% Fruit Juice	80	0.9	19.5	0	15.9	1.8	0	4	4	330	113		0038900029005	container:113
 Minute Maid Pure Squeezed Orange Juice	46	0.8	11.2	0	10		0	6			240	1	0025000047893
 Ox & palm, corned beef with juices	268	19.6	0	19.6			8.9	536	3	250	56		0842552000011
 Trader Joe's 100% Pomegranate Juice	52	0.4	12.8	0	9.2	0	0	6	1		250		00803267
@@ -281,12 +281,12 @@ Simply Nature 100% Apple Juice	51	0	12.3	0	11.8			13	1		237	1	4099100081848
 Black Forest Juicy Burst	304	4.3	78.3	0	56.5	0	0	109	4	160a 296 330 331 428 440 903			0041420170218
 Knudsen Organic just pineapple ORGANIC 100% PINEAPPLE JUICE FROM CONCENTRATE	23	0.1	5.4	0	4.3	0.2	0	2	1		240	1	0074682107340
 R.W. Knudsen Organic Carrot, Ginger And Turmeric Juice	33	0.8	7.1	0	2.9	0.8	0	47	4		240	1	0074682200300
-So Good So You Wellness Juice Shots	50	0	12	0	10			0	1		50	1	0850005622833
+So Good So You Wellness Juice Shots	50	0	12	0	10			0	1		50	1	0850005622833	bottle:50
 Trader Joe's Tangerine Juice	46	0.4	10.4	0	10			0	1		240	1	00966498
-Trader Joe's Very Green 100% Juice Smoothie	57	0.6	13.1	0.1	11.8	0.6	0	4	4		473	1	00161954
+Trader Joe's Very Green 100% Juice Smoothie	57	0.6	13.1	0.1	11.8	0.6	0	4	4		473	1	00161954	bottle:473
 Tropicana No Pulp Lower Sugar Orange Juice	20	0.4	4.8	0	4.4	0.1	0	3	4	330 418	240		0048500205778
 V8 Splash Splash juice beverage	21	0	5.4	0	5	0	0		4	129 296 955		1	0051000127730
-All Well organic COLD PRESSED JUICE GO GREEN	36	1.5	7.9	0	2.4	2.1	0	24	1		330	1	0861528000176
+All Well organic COLD PRESSED JUICE GO GREEN	36	1.5	7.9	0	2.4	2.1	0	24	1		330	1	0861528000176	bottle:330
 Bolthouse Farms Amazing Mango 100% Juice Smoothie	58	0.4	13.6	0.1	11.6	0.4	0	4	4		450	1	0071464309503
 Florida's Natural With Pulp 100% Premium Orange Juice From Concentrate With Calcium &	46	0.8	11.2	0	10	0	0	2	1		240	1	0016300168234
 Great Value Orange Juice No Pulp	46	0.8	11	0	9.9	0.3	0	5	1		240		0078742377056
@@ -298,14 +298,14 @@ Trader Joe's Pineapple Juice	45	0.4	10.9	0	10.5	0.2	0	0	1				00666558
 Walmart 100% Orange Juice	50	0.4	12.1	0	11.7	0	0	4	1		240	1	0078742352169
 Welch's Variety juice	41	0	10.5	0	9.8		0		4	330 331 960			0041800479108
 Apple & Eve 100% Juice	45	0	11	0	10.5			2	4	330	200	1	0076301223004
-Mott's 100% Juice From Concentrate	0	0	0	0	0		0	0	3	211 221 223	5	1	0014800582260
-Dole Pineapple Juice	54	0.4	13.3	0	13.3	0.4	0	6	1		240	1	0038900773687
+Mott's 100% Juice From Concentrate	0	0	0	0	0		0	0	3	211 221 223	5	1	0014800582260	tsp:5
+Dole Pineapple Juice	54	0.4	13.3	0	13.3	0.4	0	6	1		240	1	0038900773687	can:240
 Natalie's Grapefruit Juice	42	0.4	9.7	0	9.2	0.3	0	5	1		237	1	0725341282563
 Amazon prune juice with pulp	75	0.8	17.9	0	9.6		0		1				0802763168658
 Anatolia Red Beet Juice	40	0.4	9.4	0	7.6	0.9	0	73	-		240	1	0194261000531
 Juice	102	0	25	0.1	25	0	0		1				5900334000156
 Trader Joe's Limeade Fresh Squeezed Juice Beverage	50	0	12.9	0	12.1	0	0	2			240	1	00967136
-100% Juice	50	0	12	0	11.5			8	4	330	200	1	0889497159763
+100% Juice	50	0	12	0	11.5			8	4	330	200	1	0889497159763	box:200
 Kaufland BIO organic tomato juice	19	0.7	3.3	0.5	3.2	0.7	0.1	228	-		100	1	4105550322926
 Four Seasons Sweet Pineapple Slices In Juice	51	0.5	12	0.5	12	0.5	0.5	4	1		91		4088600173108
 1.5l Volvic Juicy Fr.exo	21	0.5	4.9	0.5	4.9	0	0	4	4			1	3057640467578
@@ -316,14 +316,14 @@ Aldi orange juice with jucy bits	47	0.4	10.6	0	10.6	0.3	0	0	1				4088600227382
 Mockingbird Green Virgin Juice	36	0.5	7.2	0.1	6.8	2.4		12	-		100		5061005130104
 Kyknos Slightly Concentrated Tomato Juice	24	1.5	4	0.1	3.6	0.4	0	20		330			5201066171771
 Solevita 100% Pure Apple Juice from concentrate	42	0	10.2	0	9.7		0	4	1		250	1	4056489126652
-Tesco Green Seedless Grapes (Crisp & Juicy)	67	0.7	15.2	0.2	15.2	0.7	0.1	12	1		100		10066096
+Tesco Green Seedless Grapes (Crisp & Juicy)	67	0.7	15.2	0.2	15.2	0.7	0.1	12	1		100		10066096	punnet:500
 Lindt & Sprüngli Dark Chocolate with Almond, Lemon Juice and a Touch of Ginger	534	6.9	51	32	46		17	32			100		3046920010856
 Everyday Essentials Chopped Tomatoes in Tomato Juice	21	1.4	3.3	0.1	3.3	1	0	20	1	330			4088600478371
 M&S Food Percy Pig soft fruit flavour gums made with fruit juice	345	0.8	84.9	0.2	59.5	0.5	0.1	8	4	270 296 330 440 903	100		00132589
 The Juice Company Aldi Orange Juice With Bits	47	0.4	10.6	0	10.6	0.3	0	0			150	1	4061459979169
 Sappe Public MOGU MOGU Orangen Juice	50	0	13.4	0	11.9	0.3		42			320	1	8850389100677
 Innocent Juicy water raspberry and blackcurrant	21	0.1	4.5	0	4.5	0	0	0	4			1	5038862003438
-Tesco Pressed Apple Juice Not From Concentrate	49	0.3	11.2	0	11.2	0.5	0	40	1	300	150	1	5052910758996
+Tesco Pressed Apple Juice Not From Concentrate	49	0.3	11.2	0	11.2	0.5	0	40	1	300	150	1	5052910758996	glass:150
 Bumble Bee Chopped clams in clam juice	53	6.4	6.4	0	0	0	0	748	4	385 452	85		0798525161008
 Lidl Tomato juice	20	0.8	3.5	0.1	3.5		0.1	80	3	330			4056489238911
 The Grower's Harvest Orange Juice Smooth	47	0.5	10.5	0.1	10.5	0.1	0.1	4	1		150	1	5057753097721
@@ -335,16 +335,16 @@ Solevita Apple & Mango Juice not from concentrate	44	0	10.5	0	10.1	0.4	0	0	1	300
 Arizona Juicy Rickey Sparkling, Cherry - Lime	34	0	8.5	0	7.6	0	0	0	4	330 445 950	355	1	0613008735012
 Bolthouse Farms Orange Juice	50	0.8	11.2	0	10.4	0.4	0	10	1		240	1	0071464022082
 Dole Pineapple chunks in juice	52	0.8	12	0.8	12	1.1	0.8	4	1		122		0038900014759
-Evolution Fresh Organic Super Fruit Greens Cold-Pressed Fruit & Vegetable Juice	46	0.6	11.4	0	10.8	0	0	8	1		325	1	0762357042118
-Great Value Petite Diced Tomatoes in tomato juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0078742092171
+Evolution Fresh Organic Super Fruit Greens Cold-Pressed Fruit & Vegetable Juice	46	0.6	11.4	0	10.8	0	0	8	1		325	1	0762357042118	m:1
+Great Value Petite Diced Tomatoes in tomato juice	21	0.8	4.1	0	2.5	0.8	0	149	3	330	121		0078742092171	cup:242
 Juice burst orange	41	0.7	8.3	0.5	8.1	0.5	0	0	4		400	1	5038512002637
 Kroger 100% Juice Apple	46	0	11.7	0	11.2			4			240	1	0011110039620
 Lucozade Sport Juice Ice Kick	27	0	6.3	0	3.5		0	54	4	300 330 331 414 445 950 951	250	1	5054267015272
-Nature's path, fruit juice sweetened millet rice cereal with oatbran	400	13.3	73.3	6.7	13.3	10	0	383	3		30		0058449770077
+Nature's path, fruit juice sweetened millet rice cereal with oatbran	400	13.3	73.3	6.7	13.3	10	0	383	3		30		0058449770077	cup:40
 Ocean spray Zero sugar mixed berry juice	4	0	0.8	0	0	0	0	12	4	297 330 331 960	240	1	0031200023315
 Pressed Juicery Pressed Juice	51	0	11.9	0	10.2	0	0	0	3		59		0813121024578
 Simply Orange Juice Simple Light	21	0.4	5	0	4.6	0	0	4	4	330 440 960	240	1	0025000136887
-Trader Joe's Honeycrisp apple juice	34	0	8.2	0	7	0.3	0	4	4	290	355	1	00753746
+Trader Joe's Honeycrisp apple juice	34	0	8.2	0	7	0.3	0	4	4	290	355	1	00753746	can:355
 Tropicana Light Orange Juice	21	0.4	4.6	0	4.2	0	0	2	1	296 330	240	1	0048500205792
 Uncle Matts Calcium orange juice	46	0.8	11	0	9.3	0.3	0	0	1		237	1	0697068520139
 Good2grow Strawberry Kiwi Antioxidant Blend Juice	34	0	7.9	0	7.3		0	8	4	330	177	1	0883990661846
@@ -353,10 +353,10 @@ Kroger Orange Juice	50	0.8	12.1	0	3.5	0.4		0	1		240	1	0011110484802
 Monster Energy Juiced Khaotic	34	0	8.6	0	7.8		0	24	4	160 163 202 296 330 331 332 334 955 960	500		5060896620817
 Ocean Spray 100% Juice Cranberry	42	0	12.1	0	9.6		0	10	4	440	240	1	0031200201140
 Ocean Spray CRAN x PINEAPPLE Flavored Juice Drink	19	0	4.7	0	4.5		0	0	4	296 297 414 440	240		0031200028211
-Pompeii Lemon Juice	0	0	0	0					1		14		0075879251877
-Sappa Public MOGU MOGU Apple juice	45	0	11	0	9		0	20	4	330	320	1	8850389105399
-Snack pack Juicy Gels Strawberry	91	0	22.8	0	21.7			43	4	129 330 355 407 410	92		0027000419229
-Foco Mangosteen Juice Drink	49	0.1	11.7	0	11.7	0	0	13	1	330	350	1	0016229909048
+Pompeii Lemon Juice	0	0	0	0					1		14		0075879251877	tbsp:9.3
+Sappa Public MOGU MOGU Apple juice	45	0	11	0	9		0	20	4	330	320	1	8850389105399	bottle:320
+Snack pack Juicy Gels Strawberry	91	0	22.8	0	21.7			43	4	129 330 355 407 410	92		0027000419229	gel snack:92
+Foco Mangosteen Juice Drink	49	0.1	11.7	0	11.7	0	0	13	1	330	350	1	0016229909048	can:350
 Foco Sugar Cane Juice	12	0.1	3	0	3	0	0	0	3	330	350		0016229106102
 Juicy marbles Thick-cut Filet	156	18	2.4	7	1.3	5.9	0.8	312	4	461	113		3830074230365
 Ocean Spray Cranberry Juice Cocktail	46	0	11.7	0	10.4			4	3		240		0031200201065
@@ -364,21 +364,21 @@ Sunsweet Prune Juice	75	1.2	17.5	0	10.4	1.2	0	21	1		240	1	0070450113285
 Full Circle Apple Juice	50	0	11.7	0	11.7	0.1	0	15	1		237		0036800043114
 365 Whole Foods Market Organic Orange Peach Mango Juice	46	0.4	11.7	0	9.6	0	0	4	4		240	1	0099482532727
 Bolthouse Farms Peach Carrot Mango 100% Juice Smoothie	42	0.4	10.4	0	8.9	0.9	0	24	4	307	450	1	0071464023195
-Member's Mark Apple Juice	196	8.9	25.9	5.4	0.9	0.2	0.9	411	1		112		0193968585037
+Member's Mark Apple Juice	196	8.9	25.9	5.4	0.9	0.2	0.9	411	1		112		0193968585037	shrimp:12.4
 Motts Apple Juice, Zero Sugar	2	0	0.4	0	0	0	0	15	4	296 960	240	1	0014800009774
 Natures Nectar White grape 100% juice, white grape	62	0.4	15.8	0	15			15	4	224 300 330	240	1	4099100036374
 Ocean Spray 100% Grapefruit Juice From Concentrate, Grapefruit	38	0.8	8.8	0	7.1			8	1		240	1	0031200029997
 Ocean Spray Cranberry cherry juice	50	0	14.2	0	12.5	0.5	0	6	4	296 297 330			0031200034670
 Original Juice Veggie Juice	30	0.6	6.9	0	4.7			22	1	330	250		9350142002341
-So Good So You IMMUNITY ginger cayenne Cold-Pressed Probiotic Juice Shot	50	0	12	0	10						50	1	0851481006391
+So Good So You IMMUNITY ginger cayenne Cold-Pressed Probiotic Juice Shot	50	0	12	0	10						50	1	0851481006391	bottle:50
 Tropicana No pulp 100% reduced acid orange juice with calcium & vitamin a & c	46	0.8	10.8	0	9.2	0	0	0	1		240	1	0048500202814
 Aldi Apple Juice	45	0	11.5	0	11		0		4	330			4099100055665
 Aldi Orange juice	46	0.8	10.8	0	8.3	0	0	0	1		240	1	4099100056914
-Beetology Organic Beet + Veggie Juice	36	0.8	8.4	0	5.6	1.6	0	0	1		250	1	0073490159022
-El Mexicano Coconut juice	29	0	6.5	0.3	5.8	0.6	0.3	10	3	223	310	1	0042743190884
+Beetology Organic Beet + Veggie Juice	36	0.8	8.4	0	5.6	1.6	0	0	1		250	1	0073490159022	container:250
+El Mexicano Coconut juice	29	0	6.5	0.3	5.8	0.6	0.3	10	3	223	310	1	0042743190884	can:310
 Great Value 100% Orange Juice	46	0	11.2	0	10	0	0	12	1		240	1	0078742296609
 Juicy Juice Fruit Punch	50	0	11.7	0	10.8	0	0	8	4	330	240	1	0889497008207
-Knudsen Organic RW Knudsen Prune Juice	78	0.4	20	0	15.2	1.3	0.1	7	1		270	1	0074682107128
+Knudsen Organic RW Knudsen Prune Juice	78	0.4	20	0	15.2	1.3	0.1	7	1		270	1	0074682107128	bottle:270
 Lakewood Organic Beet Ginger Turmeric Juice Blend	42	1.2	9.6	0	8.3	0.8	0	79	1		240	1	0042608459323
 Langer Juice Juice	51	0	10.1	0	9.7	0	0	6	4	330	237	1	0041755008002
 Nature's Nectar 100% Juice Cranberry	46	0	11.7	0	11.7		0		4				4099100145311
@@ -392,7 +392,7 @@ Seven Select Organic Cold Pressed Juice	36	1.4	7.7	0	2.7	1.7	0	34	1		414	1	00525
 Simple Truth Organic Apple juice	50	0	12.1	0	11.2		0		1		240	1	0011110095305
 Simply Nature Apple Juice Drink from Concentrate	20	0	5	0	5		0		1				4099100059632
 Simply m s With raspberry 11% juice blend	44	0	11.2	0	10.6	0	0	6	4		340	1	02501808
-Snack Selects Sharp Yellow Cheddar Cheese, Cherry Juice-Infused Dried Cranberries &	429	16.7	23.8	28.6	16.7	2.4	11.9	452	4	160b 460	42		4099100072587
+Snack Selects Sharp Yellow Cheddar Cheese, Cherry Juice-Infused Dried Cranberries &	429	16.7	23.8	28.6	16.7	2.4	11.9	452	4	160b 460	42		4099100072587	pack:42
 Trader Joe's Orange Juice	46	0.8	11	0	8.9	0	0	0	1		237	1	00673426
 Tropicana Lemonade juice	42	0	10.8	0	10	0	0	8	4		240	1	0048500202678
 Welch's Sparkling red grape juice	46	0	11.7	0	11.2		0	4	4	211 224 330	240	1	0041800716005
@@ -403,11 +403,11 @@ Mott's 100% Apple White Grape Juice	54	0	12.9	0	12.5	0.7	0	13	4		240	1	001480000
 Old Orchard Reduced Sugar Juice Cocktail Blend From Concentrate	8	0	1.7	0	1.7		0	6	4	330 950 955	240	1	0075355112814
 Simply Beverages Simply Light Orange Juice Pulp Free	21	0.4	5.1	0	4.6			4	4	160a 330 440 960	237	1	0025000100710
 Welch's Strawberry Kiwi Juice Drink	50	0	12.1	0	11.7		0	11	4	129 330 331 414 445	240	1	0041800453009
-365 Everyday Value Mandarin Oranges In Pear Juice From Concentrate	58	0	12.3	0	11.6	0.7	0	4	1	330	138		0099482441678
-All Wello Cold Pressed Juice- Mango Power	61	0.3	14.8	0	11.5	0.9	0	5			330	1	0860008539045
+365 Everyday Value Mandarin Oranges In Pear Juice From Concentrate	58	0	12.3	0	11.6	0.7	0	4	1	330	138		0099482441678	cup:276
+All Wello Cold Pressed Juice- Mango Power	61	0.3	14.8	0	11.5	0.9	0	5			330	1	0860008539045	bottle:330
 Full Circle Market 100% Pomegranate Juice From Concentrate With Added Ingredient	67	0	16.7	0	16.7			15	4		240	1	0036800167490
 Great Value 100% Juice From Concentrate	46	0.8	11.2	0	10	0	0	6	1		240	1	0078742229126
-Juicy Juice 100% Juice	50	0	12	0	11			8	1	330	200	1	0889497852367
+Juicy Juice 100% Juice	50	0	12	0	11			8	1	330	200	1	0889497852367	box:200
 Ocean spray, cranberry juice cocktail, original	46	0	11.7	0	11.7			2	3		240	1	0031200200266
 Old Orchard 100% Juice	50	0	12.1	0	11.2			10	4	330	240	1	0075355112111
 Tipton-Grove Cranberry juice cocktail from concentrate	46	0	11.7	0	10.4			15	4		240	1	0051933052222
@@ -429,16 +429,16 @@ Italia Lemon Juice, Bottled	0	0	0	0				0		224	5	1	0041409013963
 Maguary Cashew Juice	50	0	10.8	0	10.8	0	0	0	-				7896000530356
 Blue monkey sparking juice	42	0	10.6	0	10.3	0	0		4				0059654511165
 Organic appley ever after juice drink	20	0	5	0	4.5	0	0		4	330			0657622815842
-Trader Joe's Sparkling Lychee Juice Beverage	20	0	5.2	0	4.8	0	0	2	-		250	1	00829946
+Trader Joe's Sparkling Lychee Juice Beverage	20	0	5.2	0	4.8	0	0	2	-		250	1	00829946	can:250
 H-E-B 100% Orange Juice, No Pulp	50	0.8	11.7	0	9.6		0	0	-				0041220579952
-Marks & Spencers Juicy Raspberry & Blackcurrant	30	0.2	7	0.1	7	0.2	0.1	36	-		330	1	5059572002016
+Marks & Spencers Juicy Raspberry & Blackcurrant	30	0.2	7	0.1	7	0.2	0.1	36	-		330	1	5059572002016	can:330
 Mott's Pineapple Passion Fruit Juice	50	0	12.1	0	11.7			15	-		240	1	0014800103731
 Ocean Spray 100% Juice Cranberry Concord Grape	54	0	15	0	13.3		0		-				0031200034663
 Pick'd Apple & Beetroot Juice	0	0	0	0					-				4069365117200
 Welch's Orange Pineapple Apple Juice	47	0	11.5	0	10.8			5	-		295	1	0041800377312
-Natures Nectar Clementine Juice	28	0	7.2	0	6.8	0	0	2	-		250	1	4061461085056
+Natures Nectar Clementine Juice	28	0	7.2	0	6.8	0	0	2	-		250	1	4061461085056	can:250
 Old Orchard Apple Cranberry Juice	2	0	0.4	0	0.4			13	-		237	1	0075355200016
-Sweet harvest Crushed pineapple and pineapple juice	64	0.7	14.3	0	12.9	0.7	0	0	-		140		4061459022759
+Sweet harvest Crushed pineapple and pineapple juice	64	0.7	14.3	0	12.9	0.7	0	0	-		140		4061459022759	cup:280
 Apple Juice	48	0	12.9	0	12.1	0	0		-				7460111151467
 Del Monte Juice Orange Ice Lollies	92	1.2	22	0	20	0.2	0	0	1		75	1	5010693601960
 The Juice Multivitamin Boost	48	0.4	11	0	9.6			0	4	160a	150		4061464787292
@@ -457,7 +457,7 @@ Five Alive Passionate Peach Citrus Fruit Juice Beverage	48	0.4	12.4	0	12	0	0	8	4
 Fresh'n Pure Dark Berries juice	100	0	26	0	22	0	0	16			250	1	0067311615460
 Innocent Orange juice wit bits	44	0.7	9.7	0	8.2	0.3	0	0	1		100	1	5038862100304
 Napolina Peeled Plum Tomatoes in a rich tomato juice	22	1.3	3.4	0.2	3.4	0.9	0	52	1	330	200		5010061001019
-Schneiders Juicy jumbo	253	13.3	6.7	18.7	1.3		9.3	893	4		75		0063100269128
+Schneiders Juicy jumbo	253	13.3	6.7	18.7	1.3		9.3	893	4		75		0063100269128	wiener:75
 Tasco Young Coconut Juice with Pulp	32	0	8	0	7.6	0.2	0	20	3	223	500	1	0804531110258
 Tim Hortons Pure Apple Juice	43	0	11	0	10	0.3	0	2	1		300	1	0063209091736
 Great Value Lemon Juice From Concentrate	0	0	0	0	0		0	0	1		5	1	0628915828009
@@ -465,7 +465,7 @@ Fruité Grape juice	40	0	10.4	0	10		0	12	4	330 331	250	1	00229999
 Del Monte Prunes In Juice	106	0.6	24	0	18	1.6	0	8	1		410		0024000199779
 BioItalia 100% Pomegranate Juice	56	0	12.8	0.4	12.4	0	0	8	1		250	1	0661475281044
 Black River Juice / Jus Black Cherry, pure & from concentrate	60	0.8	13.6	0	13.6	0	0	6	1		250	1	0771344004053
-Black River Juice / Jus Tart Cherry (Montmorency) 100%	48	0.8	10.4	0	10.4	0	0	1	1		250	1	0771344004060
+Black River Juice / Jus Tart Cherry (Montmorency) 100%	48	0.8	10.4	0	10.4	0	0	1	1		250	1	0771344004060	cup:250
 Black River Pomegranate Juice, pure from concentrate	150	0.4	36	0	28	0		0	1		250	1	0771344004138
 Dole Fruit Salad with Extra Cherries in 100% Juice from Concentrate	56	0.9	14	0	12.1	0.9	0	4	4		107	1	0065250030740
 Fairlee Vegetable juice	16	0.4	3.6	0	2.8	0.8	0	160	4			1	0067311896302
@@ -480,7 +480,7 @@ Tesco Pineapple Juice Not From Concentrate	50	0.4	11.5	0.1	11.5	0.2	0.1	4	1		150
 7 Select Go! Smart Tropical Glow Organic Pressed Juice	60	0.7	14.5	0	10.6	1.7	0	6	1		414	1	0421401014647
 Alani Juicy Peach Energy Drink	3	0	0.8	0	0	0	0	51	4	202 211 330 331 950 955 968	355	1	0810030516248
 Arizona Watermelon Fruit Juice Cocktail	36	0	9.2	0	8.8	0	0	0	4	330 414 445	250	1	0613008759711
-C4 Fruit Juicy Red Energy Drink	2	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595133066
+C4 Fruit Juicy Red Energy Drink	2	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595133066	can:473
 Ceres 100% Mango Juice Blend	48	0.4	12	0	8.8	0	0	4	1		250	1	0751217123463
 Clover Leaf Clam Juice	0	0	0	0	0	0	0	267	3		15	1	0061362442204
 Compliments Pure & Natural Ruby Red Grapefruit Juice	48	0.8	11.2	0	8.8	0	0	2			250	1	0055742566802
@@ -494,11 +494,11 @@ Naked Strawberry banana juice smoothie	61	0.3	14.5	0	8.4	1	0	0	4		296	1	00825920
 No Name Apple Juice from Concentrate	44	0	11.2	0	10	0	0	4	1		250	1	0060383030209
 Ocean Spray Craisins Infused with Pomegranate Juice	325	0.5	82.5	0	72.5	7.5	0	10	4		40		0031200003348
 Paradise Brand Calamansi Juice	52	0	12.7	0	12.3	0	0	7	3		520	1	0806840001715
-President's Choice Thick & juicy prime rib burgers	275	14.8	0	23.9	0	0	10.6	444	3		142		0060383166625
-Rubicon Exotic Aam Panna Green Mango Juice Drink	40	0	9.6	0	9.6	0	0	188	4	296 440	250	1	0064579332580
+President's Choice Thick & juicy prime rib burgers	275	14.8	0	23.9	0	0	10.6	444	3		142		0060383166625	burger:142
+Rubicon Exotic Aam Panna Green Mango Juice Drink	40	0	9.6	0	9.6	0	0	188	4	296 440	250	1	0064579332580	cup:250
 Rubicon Mango juice drink	52	0	13.2	0	12.8		0		4	330 415			0064579007013
 SunRype Apple Orange Peach Juice	48	0.2	12	0	11.6	0	0	10	4	330	250	1	0057961027645
-Tropicana Some Pulp Orange Juice	48	0.8	10.8	0	9.2	2.7	0	2	1		250	1	0048500203569
+Tropicana Some Pulp Orange Juice	48	0.8	10.8	0	9.2	2.7	0	2	1		250	1	0048500203569	cup:250
 Compliments Pure & Natural No Pulp Orange Juice	44	0.8	10.4	0	8.4	0.4	0	0	1		250	1	0055742553703
 Diana Sliced Peaches in Fruit Juice	33	0.7	7.3	0	6			0	1	330		1	0061308100052
 Oasis 100% Premium Orange Juice Without Pulp	42	0.4	10	0	8.1			8	1		260		0067311020332
@@ -510,13 +510,13 @@ Compliments 100% Pure & Natural Pineapple Juice (Not from Concentrate)	48	0.4	11
 Compliments Apple Grape Juice	45	0	11.5	0	10.5	0	0	8	1		200	1	0055742521122
 Fruit d'Or Nordic Pure Cranberry Juice (not from concentrate)	28	0	7.2	0	4.4	0	0	4	1		250	1	0662166001002
 Goyave juice	40	0	10	0	8.9	3	0		4			1	0067311615651
-Great Value 100% Apple Juice from Concentrate with Vitamin C Added	45	0.5	10.5	0	9.5	0	0	5			200	1	0627735268415
+Great Value 100% Apple Juice from Concentrate with Vitamin C Added	45	0.5	10.5	0	9.5	0	0	5			200	1	0627735268415	box:200
 Happy Planet Pomegranate & Blueberry Juice	50	0.3	11.9	0.2	10.4	0.2	0	5	4		250		0779172417366
-Kontiki Peach Dices in Pear juice	42	0.6	7.8	0	6.6	1.2	0	3	4	330	167	1	0055710102315
+Kontiki Peach Dices in Pear juice	42	0.6	7.8	0	6.6	1.2	0	3	4	330	167	1	0055710102315	cup:250.5
 Schneiders Juicy Jumbos Original	333	12	5.3	29.3	4	0	9.3	933	4	250	75		0063100136109
 Simply Orange Orange Juice	47	0.9	11.5	0	10	0	0	0	1		340	1	05965736
 Tim Hortons Pure Orange Juice, (not from concentrate)	47	0.7	10.7	0	8.7	0.7	0	0	1		300	1	0063209091729
-Trader Joe's 100% Pineapple Juice	44	0	10.8	0	10	0.4	0	14	1		250	1	00947053
+Trader Joe's 100% Pineapple Juice	44	0	10.8	0	10	0.4	0	14	1		250	1	00947053	can:250
 Tropicana Original Orange Juice No Pulp 1.89L	44	0.8	10.8	0	9.2	2.7	0	0	1			1	0048500001578
 tropicana pure PREMIUM Orange Juice 100% Pure and Natural	44	0.8	10.8	0	9.2	0	0	0	1			1	0048500018361
 Baby Gourmet Juicy Pear & Garden Greens	57	0.4	15	0.2	8.6	2.9	0	13	1			1	0628619000589
@@ -525,19 +525,19 @@ No Namesans Nom Apple Juice from concentrate	45	0	11.5	0	10.5	0	0	5	-		200	1	006
 Vitasoy Lychee juice drink	48	0	12	0	12		0	4	-		250	1	4891028711551
 Oasis assorted flavours Juice boxes	40	0	10.5	0	9.5		0					1	0067311225942
 Simply Orange 100% Pure Squeezed Pasteurized Orange Juice	46	0.8	10.8	0	9.6	0.3	0	0	1		240	1	0025000055423
-Subi Pineapple Mango Super Juice	303	30.3	60.6	0	15.2	15.2	0	455			7		0628250928006
+Subi Pineapple Mango Super Juice	303	30.3	60.6	0	15.2	15.2	0	455			7		0628250928006	mesure:6.6
 President's Choice Orange Juice W/ Calcium & Vitamin D	48	0.8	11.6	0	8.8	0	0	0	-		250	1	0060383054403
 Loop Mission Cold-Pressed Juice Morning Glory	48	0.8	10.8	0	10		0	0	4	175			0056719900186
 Compliments Pure and Natural With Pulp Orange Juice	44	0.8	10.4	0	8.4	0.4	0	0	1				0055742566772
 No Name Tomato juice	20	0.8	4.4	0	2.8	0.8	0	212	-		250	1	0060383018504
-Dole Crushed Pineapple packed in Pineapple Juice (Ananas broyés	60	0.6	13.8	0	12.6	1.2	0	0			167	1	0065250006561
-Dole Mandarin Oranges In Fruit Juice From Concentrate	65	0.9	15	0	13.1	0.9	0	4	-		107	1	0065250042071
+Dole Crushed Pineapple packed in Pineapple Juice (Ananas broyés	60	0.6	13.8	0	12.6	1.2	0	0			167	1	0065250006561	cup:7.3
+Dole Mandarin Oranges In Fruit Juice From Concentrate	65	0.9	15	0	13.1	0.9	0	4	-		107	1	0065250042071	contenant:107
 Dole Tropical gold pineapple chunks in pineapple juice	66	0.6	15.6	0	7.2	1.2	0	3			167	1	0065250014092
 Minute Maid Orange juice	44	0.8	10.8	0	9.6		0	0	-				0059600070036
 President's Choice Pulp-Free 100% Orange Juice	44	0.8	10	0	8	0	0	6			250	1	0060383090913
 Schneiders Three Cheese Jalapeno Juicy Jumbos	286	14.3	3.2	23.8	1.6	0	7.9	873	-		63		0063100269586
 Compliments Orange Juice With Pulp	110	2	26	0	21	1	0	0	-		250	1	0055742553710
-Dare Juicee Bears	325	0	80	0	47.5				-		40		0055653242208
+Dare Juicee Bears	325	0	80	0	47.5				-		40		0055653242208	candy:2.9
 Del Monte Morning Sunshine Orange Juice Blend	48	0.4	11.2	0	9.6	0	0	4	-		250	1	0067311283188
 Fruit punch juice	50	0	12	0	10.5	0.2	0	5	4	330			0060383200954
 Great Value Apple Juice	44	0	11.2	0	10.4		0		-				0628915009361
@@ -548,15 +548,15 @@ Ocean Spray 100% juice blend cranberry Concord grape	56	0	15.2	0	13.6		0		-				0
 Our finest Orange juice with pulp	44	0.8	10.4	0	8.8			6	-		250	1	0628915000573
 Parents' Choice Organic Banana, Strawberry & Beetroot Juice Baby Food Purée	110	0	27	0.1	22	2	0	0	-				0628915178050
 Patience Organic Wild Blueberry Juice	40	0	9.6	0	6.8	0	0	2	-		250	1	0662166223305
-President's Choice Cherry Peach Fruit Juice	18	0	4.5	0	4	0	0	2	-		200	1	0060383019259
+President's Choice Cherry Peach Fruit Juice	18	0	4.5	0	4	0	0	2	-		200	1	0060383019259	container:200
 President’s Choice Cold-Pressed Juice	30	0.3	7.2	0	5.7	0	0	15	-		333	1	0060383070427
 Pure juice	120	1	27	0.2	24	0.3	0	40	1				0628451439332
-SUBI Greens Super Juice Mix Pineapple Mango	293	21.3	56	1.3	6.7	14.3	0	0	-		7		0628250928105
+SUBI Greens Super Juice Mix Pineapple Mango	293	21.3	56	1.3	6.7	14.3	0	0	-		7		0628250928105	scoop:7
 Schneiders Juicy Jumbos	320	12	1.3	29.3	1.3		10.7	867	-				0062000158228
 Selection 100% Juice Blend Peach	44	0	10.8	0	9.6	0	0	10	-		250	1	0059749895507
 Simply Orange Orange Juice - 50% Less Sugar	21	0.4	5	0	4.2	0		4	-		240		0059600038494
-Welch's Juicefuls Juicy Fruit Snacks	313	3.5	73.9	0	46.1			78	4	160b 163 330 331 428 903	115		0034856115618
-Well Greens cold pressed juice	30	0.3	7.5	0	5.7	0.3	0	20			333	1	0628451439325
+Welch's Juicefuls Juicy Fruit Snacks	313	3.5	73.9	0	46.1			78	4	160b 163 330 331 428 903	115		0034856115618	bag:115
+Well Greens cold pressed juice	30	0.3	7.5	0	5.7	0.3	0	20			333	1	0628451439325	bottle:333
 R.W. Knudsen Organic Just Tart Cherry Juice	56	0.4	13.2	0	10.8			6			250	1	0074682123180
 Real Juicee Jelly Beans	350	0	87.5	0	65	0	0	50	4	102 330 331 903 905 905a			0055653381297
 Welch's Juicefuls Mixed Fruit Juicy Fruit Snacks	320	4	76	0	44		0	40	4	160b 163 330 331 428 903			0034856025610
@@ -565,51 +565,51 @@ Kiju Strawberry Watermelon Juice	20	0	5.2	0	4.4		0		-			1	0189727001269
 Patience Fruit Organic Classic Dried Cranberries Sweetened With Apple Juice	325	0.8	77.5	0	67.5		0	25	-				0662166551774
 Great Value Pear Halves in Fruit Juice Concentrate	54	0	13.8	0	9.6	0.6	0	0	-		167	1	0628915612066
 Our Finest Orange Juice No Pulp	44	0.8	10.4	0	8.8						250	1	0627735287638
-Dare Juicee Jelly Beans	350	0	87.5	0	65	0	0	38	-		40		0055653242109
+Dare Juicee Jelly Beans	350	0	87.5	0	65	0	0	38	-		40		0055653242109	candy:2.2
 100% Carrot And Apple Juice	43	0.3	11	0	11	1	0	340	-				8606102813696
 77 Heritage Apple juice	48	0.2	11.2	0	10		0		-				0667141000360
-Alō Watermelon Juice	38	0	9.7	0	9.1	0	0	22	-		320	1	0812475018295
+Alō Watermelon Juice	38	0	9.7	0	9.1	0	0	22	-		320	1	0812475018295	can:320
 Aurora Lime Juice	26	0.4	8.9	0	2.5	0.4	0		-				0061659022003
 Best Juice Mango Nectar	80	0	18.4	0.6	12.8		0.2		-				0062356503710
 Blueberry Juice	50	0.4	12.5	0	0	0	0	0	-				0628546007842
 Compliments Juice	48	0.4	11.2	0	9.2	0	0		-				0055742570939
-Compliments Orange Juice Blend	40	0	9.6	0	8	0	0	8	-		250	1	0055742577990
-Cottage Springs Non-Alcoholic Flavoured Sparkling Beverage With Splash Of Real Juice	6	0	1.4	0	1.4	0	0	3	-		355	1	0051497494933
+Compliments Orange Juice Blend	40	0	9.6	0	8	0	0	8	-		250	1	0055742577990	cup:250
+Cottage Springs Non-Alcoholic Flavoured Sparkling Beverage With Splash Of Real Juice	6	0	1.4	0	1.4	0	0	3	-		355	1	0051497494933	can:355
 Exotic Mixed Fruit Juice Beverage	50	0.2	13.8	0.1	12.5	0	0		-			1	0776476450136
-Good Protein Red Superfood Juice Mixed Berries	375	12.5	62.5	12.5	25	12.5	7.5	125	-		8		0628678203105
-Kiju Strawberry Watermelon Fruit Juice	20	0	5	0	4	0		5	-		200	1	0189727000569
+Good Protein Red Superfood Juice Mixed Berries	375	12.5	62.5	12.5	25	12.5	7.5	125	-		8		0628678203105	scoop:8
+Kiju Strawberry Watermelon Fruit Juice	20	0	5	0	4	0		5	-		200	1	0189727000569	box:200
 Kirkland Organic 100% Juice	40	0	10	0	9		0		-				0096619605736
 Lakewood Carrot Juice	36	0.8	8.4	0	4.4		0	60	-				0042608630456
 Member's mark Cranberrry juice cocktail	40	0	10.4	0	10			4	-		250	1	0056412503622
 Metro Always 100% pure orange juice	44	0.4	10.4	0	8.4		0		-				0059749965255
 Minute Maid Juice box	35	0.1	9.5	0	9	0	0		-				0059600010506
-Minute Maid Peach Mango Juice Box	20	0.1	5	0	4			8	-		200	1	0059600060457
+Minute Maid Peach Mango Juice Box	20	0.1	5	0	4			8	-		200	1	0059600060457	emballage:200
 No Name Apple Juice	44	0	11.2	0	9.6		0		-				0060383887537
 Organic Dark Berries Juice	40	0	10.4	0	8.8		0		-				0067311352464
 Organic Pomegranate Juice	65	0.4	16	0	16		0		-				0628176517117
 Organic Sparkling Juice	13	0	3.1	0	3		0	0	-			1	0627843181170
-Organic Traditions Wheat Grass Juice Powder	312	37.5	37.5	1.2	12.5	12.5	0	1375	-		8		0627733012409
-Pc Président's Choice 100% Orange Juice Box	40	0.5	10	0	8	0	0	0	-		200	1	0060383020453
+Organic Traditions Wheat Grass Juice Powder	312	37.5	37.5	1.2	12.5	12.5	0	1375	-		8		0627733012409	tsp:8
+Pc Président's Choice 100% Orange Juice Box	40	0.5	10	0	8	0	0	0	-		200	1	0060383020453	contenant:200
 President choice orange juice	40	0.5	10	0	8		0	0	-			1	0060383020460
 President's Choice 100% Juice Blend Banana Strawberry	45	0.5	11	0	9		0		-				0060383201012
 President's Choice Orange juice extra pulp	44	0.8	10.4	0	8.4	0	0		-				0060383048419
 President's Choice Organics 100% Cranberry Juice	32	0	8	0	4	0	0	4	-		250	1	0060383097059
 R.W. Knudsen Organic Just Grapefruit Juice	48	0.8	11.2	0	9.6	0	0	0	-		250	1	0074682200645
-Red Crown Organic Pomegranate Juice	64	0.4	16	0	16	0	0	6	-		250	1	0627843360988
+Red Crown Organic Pomegranate Juice	64	0.4	16	0	16	0	0	6	-		250	1	0627843360988	cup:250
 Rougemont Honeycrisp Apple Juice	44	0	10.8	0	9.6	0	0	6	-		250	1	0067311190240
 Selection Peach Flavored Cocktail Juice Box	45	0	11	0	10		0		-				0059749969932
 Simply orange 100% Orange Juice With Calcium	48	0.8	11.6	0	9.6	0.4			-		250	1	0059600060242
-Tim Hortons Apple Juice From Concentrate	47	0	11.7	0	11	0	0	10	-		300	1	0063209208004
-Vita Mango Juice Drink	32	0	7.6	0	7.6			36	-		250	1	4891028711629
+Tim Hortons Apple Juice From Concentrate	47	0	11.7	0	11	0	0	10	-		300	1	0063209208004	bottle:300
+Vita Mango Juice Drink	32	0	7.6	0	7.6			36	-		250	1	4891028711629	carton:250
 Welch's Organic Juice ice bar	75	0	17.5	0	15	0	0	0	-				0064331180107
 Western Family Mango Juice	48	0.2	12	0	11.2	0.4	0	8	-		250	1	0062639328542
 Western Family Unsweetened apple juice	44	0	10.8	0	10.4	0	0		-				0062639184681
-Yoga Pear Juice	64	0.4	15.6	0	14	0.8	0	4	-		250	1	0063460009501
+Yoga Pear Juice	64	0.4	15.6	0	14	0.8	0	4	-		250	1	0063460009501	cup:500
 Apple grape juice blend	55	1	12.5	0	11.5	0	0		-			1	0060383202224
 Minute Maid Orange Juice Zero Sugar	2	0	0.4	0	0			12	-		250	1	0059600038579
 Patience Fruit Organic Cranberry Juice	32	0	8.4	0	4.4			800	-		250	1	0662166221103
 President's Choice Orange mango juice blend from concentrate	48	0	12	0.2	10.4		0		-				0060383202231
-Simply Orange Otange juice With Pulp	48	0.8	11.2	0	10	0.4			-		250		0059600038555
+Simply Orange Otange juice With Pulp	48	0.8	11.2	0	10	0.4			-		250		0059600038555	cup:250
 Simply Strawberry Juice	44	0	10.8	0	10.4			6	-		250	1	0059600038449
 SunRype Strawberry Kiwi Juice	120	0.2	31	0	30		0		4	330			0057961027638
 Unsweetened apple juice from concentrate	40	0	10.5	0	9.5	0	0						0055742504576
@@ -617,12 +617,12 @@ Van Dyk's by Nature 100% Pure Wild Blueberry Juice	44	0	11.2	0	8.8	0	0	0	-				08
 Black River Pure Orange Juice	40	0.8	9.6	0	7.2	0.4	0	0	-		250	1	0771344004268
 Longos Orange Juice No Pulp	44	0.8	10.4	0	0.4	0.4	0	0	-		250	1	0772468043409
 Morrisons Prince Juice From Concentrate	77	0.3	18.7	0	12.3				-		100	1	5010525320670
-No Name Orange Juice Box	35	0	9	0	9	0	0	5	-		200	1	0060383080105
-Palm Corned Beef With Juices	273	20	0	20	0	0	9.1	655	-		55		0635168300886
+No Name Orange Juice Box	35	0	9	0	9	0	0	5	-		200	1	0060383080105	container:200
+Palm Corned Beef With Juices	273	20	0	20	0	0	9.1	655	-		55		0635168300886	de tasse:329.3
 Peach halves in grape juice from concentrate	53	0.7	13.3	0	11.3	1.3	0		-				0055742513912
 President's Choice 100% Orange Juice Blend	40	0	10.4	0	8.8	0		4	-		250	1	0060383080150
-Snack Pack Juicy Gels Cherry	11	0	2.2	0	0	0	0	71	-		92		0058807410805
-Sunrype Orange Mango Juice	40	0	10.5	0	9.5	0.5	0	18	-		200	1	0057961034766
+Snack Pack Juicy Gels Cherry	11	0	2.2	0	0	0	0	71	-		92		0058807410805	unit:92
+Sunrype Orange Mango Juice	40	0	10.5	0	9.5	0.5	0	18	-		200	1	0057961034766	box:200
 Tradition Plus Immunity Juice	46	0.2	10.8	0.1	8.3	1.2		3	-		240		0775462180026
 100% juice blend Guava	44	0.4	11.2	0	9.2	0	0		-				0064579007600
 AL Juice (Guava)	48	0	12	0	11.2	0.8	0		-				0774557911088
@@ -650,7 +650,7 @@ Peach in grape juice from concentrate	53	0.7	13.3	0	11.3	1.3	0		-				00557425139
 Appletiser (Coca-Cola) 100% Sparkling Apple Juice	47	0	11	0	10.5	0	0	24	4	290		1	6001048000902
 St Dalfour Orange with concentrated grape and date juices	208	0	54	0	48.4	2	0	10	4	440			5014271360423
 Robinsons Fruit Creations Juicy Peach & Raspberry Squash	3	0	0	0	0		0	12	4	202 223 330 331 466 950 955			5010102240421
-Aldi Peach slices in juice	43	0.6	9.7	0	9.7	0.8	0	12	1	330	206		4088600389752
+Aldi Peach slices in juice	43	0.6	9.7	0	9.7	0.8	0	12	1	330	206		4088600389752	can:412
 Shloer Red Grape Sparkling Juice Drink	21	0.1	4.8	0	4.8	0	0	0	4	296 330 960		1	5010388800166
 Tesco Orange juice	47	0.5	10.5	0.1	10.5	0.1	0.1	4	1		150	1	5057753097370
 Lidl Tropical Juice	50	0.4	11.6	0.1	11.6	0.6	0.1	4	1		150	1	4056489238942
@@ -677,24 +677,24 @@ Campbell's Tomato Juice	21	0.9	4.1	0	2.6	0.9	0	288	3		340	1	0051000012937
 Dole Tropical Gold Pineapple slices in 100% pineapple juice	65	0.4	14.9	0.1	12	1	0.1	40	1		100		0038900012267
 Freshona Peach Halves in Grape Juice	50	0.4	11	0.1	9	1.5	0	4	4	330			20301453
 365 Whole Foods Marjet Orange Juice (Calcium + Vitamin D)	46	0.8	10.4	0	9.6	0	0	0	4	327	240	1	0099482532710
-Bar Harbor Clam juice	0	0	0	0	0		0	200	3		15	1	0070718000920
+Bar Harbor Clam juice	0	0	0	0	0		0	200	3		15	1	0070718000920	tbsp:15
 Kirkland Organic Orange Juice	46	0	11	0.2	8.9	0.4	0	0	1		237	1	0096619450886
 Nature's Nectar 100% Juice Apple	50	0	12.1	0	11.7	0	0	12	1		240	1	4099100129625
 Safeway kitchens 100% Juice Apple Juice From Concentrate With Added Ingredient	46	0	11.7	0	11.7	0	0	15	1		240	1	0021130314300
-V8 Low Sodium 100% Vegetable Juice	18	0.6	3.7	0	3.1	0.6	0	58	4	330	163	1	0051000000675
+V8 Low Sodium 100% Vegetable Juice	18	0.6	3.7	0	3.1	0.6	0	58	4	330	163	1	0051000000675	can:163
 Ocean Spray Diet cranberry juice drink	3	0	0.7	0	0.3	0	0	9	4	129 297 330 331 440 950 955	295	1	0031200001917
 Simply Orange Juice Simply Lemonade with Strawberry	46	0	11.2	0	10.8	0.1	0	6	4		240	1	0025000040863
 Juicy Water Water Lemons & Limes	39	1	9.7	1	7.5	1	1	390	4			1	5051469120407
 Marks & Spencer Pressed Pink Lady Apple Juice	44	0.1	11	0.1	11	0.5	0.1	4	1				00677806
-Alani Juicy Peach Flavored Energy Drink	2	0	0.8	0	0			50	4	202 211 331 414 950 955 968	248	1	0810030517443
-Del Monte Cherry Mixed Fruit with Cherry Flavor in 100% Juice	53	0	13.3	0	11.5	0.9	0	9	4	127	113		0024000034124
+Alani Juicy Peach Flavored Energy Drink	2	0	0.8	0	0			50	4	202 211 331 414 950 955 968	248	1	0810030517443	can:248
+Del Monte Cherry Mixed Fruit with Cherry Flavor in 100% Juice	53	0	13.3	0	11.5	0.9	0	9	4	127	113		0024000034124	cup:113
 Dole Fruit Juice	62	0.8	14.2	0	12.4	0.9	0	0	4	330	113		0038900020606
 Mother's Maid Apple Juice	50	0	12.5	0	11.2	0	0		1				0042396667108
 Apple & Eve Very Berry Juice Blend	45	0	11	0	10.5		0		1	300 330		1	0076301000148
-Badia Lemon juice	0	0	0	0					3	211 221 223	15		0033844004040
+Badia Lemon juice	0	0	0	0					3	211 221 223	15		0033844004040	tbsp:15
 Bolthouse farms Fruit & vegetable juice daily greens	33	0.4	7.8	0	6.7	0.4	0	71	4	340 415 440	240	1	0071464016630
 Dole Light pineapple juice	23	0	5.6	0	5.1	0	0	0	4	330 440	177	1	0038900000080
-Dole Mango Chunks In Juice	66	0.8	15.6	0	13.9	0.8	0	0	4		122		0038900028206
+Dole Mango Chunks In Juice	66	0.8	15.6	0	13.9	0.8	0	0	4		122		0038900028206	cup:244
 Foco Mango And Passion Fruit Juice Drink	48	0	12	0	12	0	0	0	4	330	350		0016229909055
 Great Value White Grape Juice	58	0.4	15.8	0	15	0	0	15	1	224 330	240	1	0078742226897
 Hawaiian Punch Polar blast juice drink	25	0	6.2	0	6.2		0	44	4	133 202 330 414 440 445 452 955	240	1	0014800646948
@@ -735,7 +735,7 @@ Monster Energy Juice Pacific Punch	44	0	11.2	0	11			17	4	129 133 202 211 330 331
 Ocean Spray Cranberry Lime Juice Drink	42	0	11.7	0	10.4		0	23	4	331	251		0031200200433
 Ocean Spray White Cranberry Flavord Juice Drink	42	0	10.8	0	10.4	0	0	17	4	330 331	240		0031200281272
 Pepsi With a splash of mango juice	42	0	11.6	0	11.6	0	0		-			1	0012000181962
-Safeway 100% Lemon Juice	0	0	0	0					3	211 222	13		0021130313495
+Safeway 100% Lemon Juice	0	0	0	0					3	211 222	13		0021130313495	tsp:13
 Simple Truth Immunity Support Juice	50	0	12.9	0	12.9		0		4			1	0011110108029
 Simply smoothie 100% Orchard Berry Juice Blend, Orchard Berry	54	0.4	13.3	0	11.7	0.4		0	4		240	1	0025000040061
 Tree Top Juice Blend	51	0	12.7	0	10.6			4	4		237	1	0028700121313
@@ -755,23 +755,23 @@ Citrus World Orange Pineapple Juice Blend	54	0.4	12.9	0	12.5	0.3	0	0	1		237		001
 Full Circle Market Organic Yellow Cling Peach Slices In Organic Peach Juice And Pear	41	0	9.8	0	9	0	0	8	4		122		0036800379435
 Knouse Apple Juice	80	0	20.4	0	16.8	1.8	0	9	4		113		0037323114411
 Kroger Diced Petite Peeled Tomatoes In Tomato Juice	21	0.7	3.4	0	2	0.7		0	3	330	121		0011110810182
-Organic no pulp orange juice	46	0.8	10.8	0	9.2	0	0	0	1		240	1	0079893414201
-Chaokoh Young coconut juice with pulp	31	0	7.4	0	6.6	0	0	21			350	1	0044738209564
+Organic no pulp orange juice	46	0.8	10.8	0	9.2	0	0	0	1		240	1	0079893414201	glass:240
+Chaokoh Young coconut juice with pulp	31	0	7.4	0	6.6	0	0	21			350	1	0044738209564	can:350
 Florida's Natural With Pulp 100% Premium Orange Juice From Concentrate Pasteurized	46	0.8	10.8	0	9.2		0	0					0016300168272
 Freshona Peach slices in grape juice	40	0.4	8.6	0.5	8.5	1.2	0	0	1		80		4056489379478
 Good & Delish 100% Juice Prune Juice	75	1.2	17.5	0	10.4	1.2	0	15	1		240	1	0049022791893
-Hawaiian Punch Fruit juicy red	17	0	4.4	0	4.4			44	4	129 133 202 330 414 440 445 452 955	296	1	0014800646702
+Hawaiian Punch Fruit juicy red	17	0	4.4	0	4.4			44	4	129 133 202 330 414 440 445 452 955	296	1	0014800646702	bottle:296
 Juicy juice 100 percent juice	48	0	12	0	11.2	0	0	0	4	330			0889497894428
 Nilo Passion Fruit Juice	51	0	12.3	0	11.8	0.2		49			237	1	0850048489332
 Ocean Spray Juice granberry	46	0	11.7	0	10.4		0	2	3		240	1	0031200203007
 Sacramento Tomato Juice from Concentrate	18	0.6	4.3	0	2.5	0.6	0	256	3	330	163	1	0072940760009
-Sainsbury's Ruby red grapefruit segments in fruit juice	49	0.5	11.5	0.5	8.8	0.5	0.1	16	1	509	180		00423816
+Sainsbury's Ruby red grapefruit segments in fruit juice	49	0.5	11.5	0.5	8.8	0.5	0.1	16	1	509	180		00423816	third of a can:180
 Signature Kitchens 100% Apple Juice	46	0	11.7	0	11.7	0.2	0	15	1		240	1	0021130310081
 Simple Truth Organic Tropical passion fruit juice blend	53	0	13.2	0	13.2			13	4	330 440	227		0011110852250
 The Kroger 100% Grape Juice	62	0	15	0	14.6		0		1	300 330	240	1	0011110039729
 Trader Joe's 100% Cranberry Juice	29	0.4	7.1	0	7.1			0	1		240	1	00769044
 Vinut 100% Passion fruit juice	40	0	10	0	9.6	0	0	25	1		500	1	8935330210053
-pressed JUICERY Tropical Wellness Smoothie	54	0.3	13.9	0	10.8	1.4	0	3	4		296	1	0813121024301
+pressed JUICERY Tropical Wellness Smoothie	54	0.3	13.9	0	10.8	1.4	0	3	4		296	1	0813121024301	bottle:296
 365 Everyday Value Organic Prune Juice	75	0.4	17.5	0	11.2	0.8	0	21	1		240	1	0099482420888
 Aldi Orangr Juice	46	0.8	10.8	0	9.2				1		227	1	4099100299694
 Apple & Eve Organics Orange Carrot Juice Beverage	42	0	10	0	10		0		-			1	0076301970090
@@ -781,20 +781,20 @@ California Gold Prune Juice	180	1	55.4	0	24	4	0	30	1		240	1	0898886113163
 Cherry Bay Orchards Tart cherry concentrate natural juice to promote healthy sleep	267	3.3	60	0	46.7	0	0	117			30	1	0853955000904
 Cido Cherry Juice Drink	50	0	12.1	0	12.1	0	0	0	-			1	4750042303947
 Costco Organic Orange Juice	46	0.4	11	0	8.9	0	0	0	1		240	1	0015571730591
-Dole Cherry mixed fruit in 100% fruit juice	71	0.9	16.8	0	15.9	0.9	0	4	4	330	113		0038900772208
+Dole Cherry mixed fruit in 100% fruit juice	71	0.9	16.8	0	15.9	0.9	0	4	4	330	113		0038900772208	cup:113
 Dynamic Health Organic tart cherry ultra juice concentrate	400	0	93.3	0	46.7		0						0790223724950
 Evolution Fresh Organic Grapefruit Juice	40	0.2	8	0.2	6.6	0.8	0	2	1		227		0762357059604
 Florida Bottling Pure pomegranate juice	67	0.4	16.2	0	13.8	0	0	8			240	1	0042608532026
 Food Club Original 100% premium orange juice	46	0.8	10.8	0	9.2	0.4	0	0	1		240	1	0036800457539
 Good & Gather 100% Orange Juice	46	0.8	11.2	0	9.6	0	0	6	4	327	240	1	0085239087893
-Great Value 100% Lime Juice	0	0	0	0	0		0	0	3	211 223	5	1	0078742296357
-GreenWise (Publix) Orange juice	46	0.8	10.8	0	9.2	0	0	0	1		240	1	0041415089204
+Great Value 100% Lime Juice	0	0	0	0	0		0	0	3	211 223	5	1	0078742296357	tsp:5
+GreenWise (Publix) Orange juice	46	0.8	10.8	0	9.2	0	0	0	1		240	1	0041415089204	fi oz:30
 Juice tropicana apple plastic bottle	47	0.2	11.3	0	10.7		0	4	4	296	450	1	0048500008614
 Lakewood Organic pineapple ginger fresh pressed juice	54	0.4	12.9	0	10.8	0	0	1	1		240	1	0042608459217
-Lakewood Pure lemon juice	6	0	0	0	0	0	0	0	1		5	1	0042608470946
+Lakewood Pure lemon juice	6	0	0	0	0	0	0	0	1		5	1	0042608470946	tsp:5
 Langer Juice Cranberry Juice Cocktail From Concentrate	46	0	11.8	0	11.4		0	6	4	330	237	1	0041755008101
 Market Basket Premium Original Orange Juice	110	2	26	0	22	0	0	0	1		240	1	0049705684122
-Meijer 100% Natural Cherry Juice	54	0.4	12.5	0	9.6	0	0	10	1		240	1	0719283591814
+Meijer 100% Natural Cherry Juice	54	0.4	12.5	0	9.6	0	0	10	1		240	1	0719283591814	cup:240
 Meijer Orange Strawberry Banana 100% Juice	50	0.4	12.1	0	10.4	0	0	6	4		240	1	0708820301443
 Nature's Nectar Lime juice	0	0	0	0	0		0	0	3	211 223			4099100214727
 Ocean Spray Cran-Mango, Cranberry Mango Juice Drink From Concentrate	46	0	12	0	11.3		0	4	4	297 330 414 445	295	1	0031200025319
@@ -810,31 +810,31 @@ Smart Juices Organic tart cherry juice	54	0.4	13.3	0	10	0.4	0	8			240	1	08943570
 Snapple Apple juice drink from concentrate	42	0	10	0	10		0	2	4	330	240	1	0076183643877
 Snapple Mango madness juice drink	42	0	9.6	0	9.6		0	2	4	160a 330	240	1	0076183000496
 So Good So You Detox Cold-Pressed Probiotic Juice Shot	60	0	13.9	0	9.9	0	0	50	1		50	1	0851481006414
-Trader Joe's Concord Grape Juice	286	9.2	36.4	10.9	2	3	4.1	161			48		00473156
+Trader Joe's Concord Grape Juice	286	9.2	36.4	10.9	2	3	4.1	161			48		00473156	pudding:48
 Trader Joe's Orange Peach Mango 100% Juice	50	0.4	12.1	0	10	0	0	6	4		240	1	00665711
 Trader Joe's POWER of seven PURPLE ORGANIC JUICE BLEND	54	0.8	12.5	0	10.4	0.8	0	12	1		240		00531870
 Trader Joe's Sparkling White Tea With Pomegranate Juice Beverage	4	0	1.2	0	1.2		0	18	4	290 300 330			00732925
-Tree Top 100% Apple Juice	47	0	11.8	0	10.5	0.3		3	1		296	1	0028700109878
+Tree Top 100% Apple Juice	47	0	11.8	0	10.5	0.3		3	1		296	1	0028700109878	bottle:296
 Tropicana Strawberry Kiwi Juice	51	0	12.9	0	10.9		0	11	4	330	450	1	0048500018378
 Tropicana Trop light some pulp juice	21	0.4	5.4	0	4.2		0	4	4	296 330 418 960	240	1	0048500202920
 Vita Life Pomegranate 100% Juice	67	0.2	16.5	0	14.7	0	0	10	1		450	1	4061462819148
-Wrigley's Juicy Fruit Original Chewing Gum	250	0	100	0	0			0	4	102 171 321 322 420 421 903 950 951 965 967	2		0022000111128
+Wrigley's Juicy Fruit Original Chewing Gum	250	0	100	0	0			0	4	102 171 321 322 420 421 903 950 951 965 967	2		0022000111128	piece:2
 pressed JUICERY Daily Greens + SWEET APPLE	31	0.2	7.3	0	6.2	0	0	19	-		450	1	0813121020181
 365 Everyday Value Coconut water 100% pulp free juice	21	0	5.4	0	4.6	0	0	25	1		240	1	0099482442217
 Ahold Original 100% vegetable juice, original	21	0.8	4.2	0	2.9	0.8	0	267	4	330	240	1	0688267122613
 Campa lemon juice	46	0	11.5	0	11.5	0	0	5	4	211 330 331			8904132975453
-Caprisun 100% Juice	45	0	11.9	0	11.3	0	0	14	4	330	177	1	0087684001103
+Caprisun 100% Juice	45	0	11.9	0	11.3	0	0	14	4	330	177	1	0087684001103	pouch:177
 Caprisun Tropical punch juice pouch pouches	41	0	10	0	10			0	4	330	200	1	0087684001028
-Carla Buddig Honey Ham with natural juices	161	16.1	3.6	8.9	3.6		3.6	1070	4	250 262 316 326 407	56		0077400128535
-DeeBee's Organics Super Juice Organic Freezie Pops	61	0	14.6	0	12.2	0	0	0	4	330 412	41		0838913001704
+Carla Buddig Honey Ham with natural juices	161	16.1	3.6	8.9	3.6		3.6	1070	4	250 262 316 326 407	56		0077400128535	package:56
+DeeBee's Organics Super Juice Organic Freezie Pops	61	0	14.6	0	12.2	0	0	0	4	330 412	41		0838913001704	bar:41
 Great Value 100% Juice Red Beet	29	0	7.5	0	6.7	0.4	0	58	1		240	1	0078742018126
 Great Value Cranberry Grape Juice Cocktail	54	0	13.3	0	13.3	0	0	15	4	297	240	1	0078742226019
-Great Value Pear Halves In 100% Juice	48	0	12.1	0	8.9	1.6	0	0	1		124		0078742370606
+Great Value Pear Halves In 100% Juice	48	0	12.1	0	8.9	1.6	0	0	1		124		0078742370606	cup:248
 Great Value Tomato juice	21	0.8	4.2	0	2.5	0.4	0	287	3		237	1	0078742062099
 Harvest Hill Beverage Juice berry	50	0	12.1	0	11.2		0	8	4	330	240	1	0889497008238
 Juicy Juice Peach apple juice	50	0	12.1	0	11.2	0	0	8	4	330	240	1	0889497000164
-Kroger 100% Juice Lemon	0	0	0	0	0		0	0	3	211	5	1	0011110702050
-Kroger Pineapple Tidbits, In Pineapple Juice	57	0.8	13.9	0	12.3	0.8	0	8	1	330	122		0011110831552
+Kroger 100% Juice Lemon	0	0	0	0	0		0	0	3	211	5	1	0011110702050	tsp:5
+Kroger Pineapple Tidbits, In Pineapple Juice	57	0.8	13.9	0	12.3	0.8	0	8	1	330	122		0011110831552	cup:244
 Langer Juice Juice cocktail from concentrate	46	0	11.8	0	10.6		0	6	4	330 440	237	1	0041755002116
 Lucky Leaf Apple juice	50	0	12.9	0	10.8			10	1		240	1	0028500120714
 Ocean Spray Juice Drink	42	0	11.2	0	10.8		0	2	4	297 330 414 445	240	1	0031200023636
@@ -842,19 +842,19 @@ Ocean Spray White cranberry strawberry juice	42	0	11.2	0	10.8		0	15	4	330 331	24
 Simply Beverages Simply Watermelon Juice	38	0	9.6	0	8.8		0	6	4		240	1	0025000102110
 Simply Nature Organic Immunity Blend 100% Juice	42	0	10.1	0	8.9	0.4	0	11	1		237	1	4061464588653
 Smart Juice Organic antioxidant force ounces	54	0.4	12.5	0	10.8	0.4		8	1		240	1	0894357002585
-So Natural Coconut Water And Pineapple Juice	33	0	8.6	0	8.6	0	0	28	3	330 331	360	1	0810036562157
+So Natural Coconut Water And Pineapple Juice	33	0	8.6	0	8.6	0	0	28	3	330 331	360	1	0810036562157	fl:30
 Vita Apple juice	45	0.3	11	0	11	0	0	3					4840022002127
 Welch Cocktail fruit juice	62	0	15.4	0	15			8	4	300 330	240	1	0041800401260
 Welch Orange pineapple juice	44	0	11.2	0	10.5		0	21	4	102 160a 330 331 414 440 445 955	296	1	0041800348008
 R.W. Knudsen Organic Very Veggie Vegetable Juice Blend Original	21	0.8	4.6	0	3.3	0.8	0	208	3	330	240	1	0074682107319
 Ahold 100% Juice	29	0	7.5	0	2.9		0	13	1		240	1	0688267063763
-Beetology Organic Beet + Berry Juice	40	0.8	7.6	0	6.8	2		0	1		250	1	0073490159015
-Del Monte Diced peaches fruit cup snacks in 100% juice	53	0	14.2	0	11.5	0.9	0	9	4		113		0024000511168
+Beetology Organic Beet + Berry Juice	40	0.8	7.6	0	6.8	2		0	1		250	1	0073490159015	bottle:250
+Del Monte Diced peaches fruit cup snacks in 100% juice	53	0	14.2	0	11.5	0.9	0	9	4		113		0024000511168	cup:113
 Florida Bottling Pure pomegranate fresh pressed juice	67	0.4	16.2	0	13.8	0	0	10	1		240	1	0042608470120
 Great Value Grape juice from concentrate	62	0.4	15.8	0	15			15	1	330	240	1	0078742226903
 Harvest Hill Beverage 100% Juice From Concentrate	62	0	15.8	0	14.2			10	4	330	240	1	0889497108365
-Kroger 100% Juice	0	0	0	0	0			0	3		5	1	0011110702074
-Simple Truth Organic Fire Roasted Diced Tomatoes In Tomato Juice	21	0.8	4.1	0	2.5	0.8	0	165	3	330	121		0011110888594
+Kroger 100% Juice	0	0	0	0	0			0	3		5	1	0011110702074	tsp:5
+Simple Truth Organic Fire Roasted Diced Tomatoes In Tomato Juice	21	0.8	4.1	0	2.5	0.8	0	165	3	330	121		0011110888594	cup:242
 Simply Beverages Simply Light Orange Juice Pulp Free With Calcium And Vitamin D	21	0.4	5	0	4.6			4	4	330 440 960	240	1	0025000100635
 Simply Beverages Simply Low Acid Orange Juice	46	0.8	10.8	0	9.6		0	0	4	327	240	1	0025000044885
 Welch's 100% Juice	55	0.4	13.9	0	13.1			8	4	330	237	1	0041800271009
@@ -864,12 +864,12 @@ Italia Garden Lemon Juice	0	0	0	0		0	0	0		224	5	1	0041409013956
 Juiced Monster Energy Mango Loco	48	0	12	0	11.2			19	4	160a 202 211 296 330 331 332 401 414 415 955	500	1	5056784914182
 Juicy Drop	344	0	84.4	0	56.2	6.2	0	47	4	102 129 133 1400 202 296 331 334 414 420 428 440			0041116232190
 Kroger Prune juice	75	0.4	17.9	0	10.8	1.2	0	12	-		240	1	0011110134615
-Nerds Juicy Gummy Clusters 202g	321	0	78.6	0	64.3			89	4	102 129 133 296 330 331 414 428 440 903	28		0079200085391
+Nerds Juicy Gummy Clusters 202g	321	0	78.6	0	64.3			89	4	102 129 133 296 330 331 414 428 440 903	28		0079200085391	piece:4.7
 Original vegetable juice	17	0.8	3.7	0	2.8	0.8	0	271	4	330			0051000138033
 Pomegranate Plum 100% Juice	54	0	12.9	0	12.1		0		4	330			4099100130010
 Simply Grape Juice	42	0	10.8	0	10.4			6	-		240	1	0025000136610
 Sunsweet Amazon Prune Juice	75	0.4	18.3	0	10	1.7		12			240		0802763164841
-The Juice Low Sugar Passion Fruit Kombucha	1	0.1	0	0.1	0	0	0	47	-		300	1	4061459257380
+The Juice Low Sugar Passion Fruit Kombucha	1	0.1	0	0.1	0	0	0	47	-		300	1	4061459257380	bottle:300
 Trader Joe's Passion Fruit Orange Guava 100% Juice Blend	44	0	12.4	0	11.6	0.8	0	36			250	1	00833660
 Trader Joe's Sparkling Green Tea With Pineapple Juice Beverage	10	0	1.2	0	0.8				4	290 330	100		00703086
 Welch's Concord grape juice	42	0	10	0	9.2	0	0	3	4	300 330 440 960			0041800286003
@@ -880,7 +880,7 @@ Barkeep's Dose Seltzer Water flavored with Lemon and Ginger Juice Organic	10	0.2
 Dr. Antonio Martins Coco Coconut Juice Pure Organic	19	0.7	3.7	0	2.6	0.6	0	102			500	1	4260183213178
 Fresh Pressed Apple Juice	50	0.4	11.7	0	11.2		0	0					0022198003144
 Minute Maid Orange juice drinks	47	0.7	11.2	0	10.2			7	-		295	1	0025000056857
-Nature’s Nectar Pineapple Juice	56	0.6	13.6	0	10.7			0			177	1	4061464978669
+Nature’s Nectar Pineapple Juice	56	0.6	13.6	0	10.7			0			177	1	4061464978669	can:177
 North Coast Organic Apple Juice	46	0	11.7	0	10	0	0	4	-		240	1	0022014320509
 Ocean Spray 100% Juice Cranberry Elderberry	50	0	12.9	0	11.7		0		4	297 330	240	1	0031200014528
 Ocean Spray GRAN x GRAPE Cranberry Grape Juice Drink	46	0	12.3	0	11.3		0						0031200015525
@@ -890,10 +890,10 @@ So Good So You ENERGY pineapple ginger Cold-Pressed Juice Shot	15	0	3	0	3						5
 Trader Joe's Cold Pressed Pineapple Juice	65	1.4	14.7	0	12.4	2	0	0			355	1	00633567
 Trader Joe's Organic Cranberry Apple Juice Blend	54	0	13.3	0	13.3		0		4				00563499
 Trader Joe's Watermelon cucumber juice	38	0	9.6	0	9.6		0	12	4	330	240	1	00518543
-Vinut Pineapple juice	40	0	9.8	0	9.4	0	0	24			500	1	8935330210046
+Vinut Pineapple juice	40	0	9.8	0	9.4	0	0	24			500	1	8935330210046	fi oz:29.6
 Vita Coco Coconut Juice Drink with pulp	20	0	5.1	0	4.3	0.4	0	26			488	1	0898999012698
 100% Pear Fruit Juice Blend, Pear	50	0	12.9	0	10.4	0.8	0	4	1		240	1	0751217152685
-Bettergoods Organic Fruit Punch Juice Drink	40	0	10	0	9	0	0	0	4	330	200	1	0194346210893
+Bettergoods Organic Fruit Punch Juice Drink	40	0	10	0	9	0	0	0	4	330	200	1	0194346210893	box:200
 Juice Cocktail From Concentrate	21	0	5.4	0	5.4		0	15	4	296 955	240	1	0021130313808
 Mott’s Light Apple Juice Drink	21	0	5	0	5			12	4	296 955	240	1	0014800321005
 Old Orchard Frozen grape juice	267	0	63.3	0	60		0	51		330	60	1	0075355112531
@@ -904,41 +904,41 @@ Tropicana Pure Premium Orange Juice Grovestand Lots Of Pulp	46	0.8	10.8	0	9.2		0
 100% Cranberry Juice	33	0	8.3	0	7.5	5.1	0	4	1		240	1	0079893110110
 Juice from concentrate	47	0	11.9	0	11.2			8	1	330	295	1	0889497000126
 100% Apple Juice From Concentrate	50	0	12.1	0	10.8			10	1		240	1	0028700121665
-Cherry mixed in 100% fruit juice, cherry mixed	71	0.9	16.8	0	15.9	0.9	0	4	4	330	113		0038900773908
+Cherry mixed in 100% fruit juice, cherry mixed	71	0.9	16.8	0	15.9	0.9	0	4	4	330	113		0038900773908	container:113
 Four Seasons Mandarin Segments In Juice	34	0.7	7.7	0	7.7			8	-		100		4061462623691
 Juice cocktail from concentrate syrup	50	0	12.9	0	12.9			33	4	297 330 331	240	1	0070038344810
 Light apple juice cocktail from concentrate	25	0	6.2	0	5.8	0	0	15	4	296 955	240	1	0078742015507
 No pulp orange juice beverage with vitamins & minerals	21	0.4	5.4	0	3.8			2	4	160b 330 343	240	1	0021130095544
 Cold Organic Pressed Juice	43	0.7	9.9	0	7.5	2.2	0	17					0052548682538
 Energy pomengranate blueberry juice	21	0	5.1	0	4.2	0	0		4	296			0051000245434
-Nature's Nectar Lemon Juice from concentrate	0	0	0	0				0	-		5		4061462283550
+Nature's Nectar Lemon Juice from concentrate	0	0	0	0				0	-		5		4061462283550	tsp:5
 Don Simon Orange Juice	45	0.6	9.6	0.1	9.6	0.3	0.1	5					0017619064019
 Florida Natural No Pulp 100% Premium Orange Juice From Concentrate	47	0.7	11.5	0	10.1			3	-		296	1	0016300120041
 Florida's Natural Light Orange Juice	21	0.4	5	0	4.6		0		-				0016300168289
-Glug! Pink Guava Juice	44	0	11	0	10.5			2	-		320	1	5038167009173
+Glug! Pink Guava Juice	44	0	11	0	10.5			2	-		320	1	5038167009173	container:320
 Grapetiser 100% Red Grape Juice Sparkling	53	0	13	0	12	0	0	11	-		300	1	5449000341181
 Great Value Mango peach flavored juice	50	0	12.5	0	12.5	0	0		-				0078742001500
 H-E-B Organic Concord Grape Juice	62	0.4	15.4	0	15		0		-				0041220649341
 Lakewood Organic Organic pure blood orange juice	54	0.8	12.5	0	11.2	0.4	0	0	-		240	1	0042608459613
 Langers Orange Juice	51	0	12.2	0	11		0		-				0041755009610
-Nature's Nectar Fruit Punch Flavored Juice Drink	25	0	5.7	0	5.7	0	0	3	-		177	1	4061459625493
-Nature's Nectar SPARKLING JUICE Blackberry	28	0	7.2	0	6.8	0	0	2	-		250	1	4061461085063
+Nature's Nectar Fruit Punch Flavored Juice Drink	25	0	5.7	0	5.7	0	0	3	-		177	1	4061459625493	pouch:177
+Nature's Nectar SPARKLING JUICE Blackberry	28	0	7.2	0	6.8	0	0	2	-		250	1	4061461085063	can:250
 Solevita 100% Orange Juice - No Pulp	46	0.8	10.8	0	9.2	0	0	0	-				4056489505365
 Trader Joe's 100% Cherry juice	71	0.8	17.1	0	13.3			10	-		240		00830140
 Trader Joe's to the POWER C juice blend	54	0.4	13.3	0	10.8		0	12	-		240	1	00727907
 Ultimate Defense juice	46	0.8	10.8	0	10		0	0					0697068520191
 Welch Juicefuls	321	3.6	75	0	46.4	0	0	54	-		28		0034856010012
 Welch's Organic juice ice bars	70	0	16.3	0	14	0	0	0	-				0064331380477
-Welch’s Zero Sugar Black Cherry Juice	4	0	0.8	0	0			15	-		240	1	0041800203406
+Welch’s Zero Sugar Black Cherry Juice	4	0	0.8	0	0			15	-		240	1	0041800203406	fl:30
 Asda Orange Juice	45	0.6	9.4	0.5	8.2		0.5	12	-				5063089223727
 Blue monkey Sparkling lychee juice	34	0	8.5	0	8.2	0	0	8	-		330	1	0059654590016
-Juice Lab Wellness Uplift Super Shot	42	0	8.5	0	7.5		0		-		60	1	93579896
-Natures Nectar Pineapple Juice 100% 1.89l	54	0	13.8	0	0			12	-		240	1	4061459558999
+Juice Lab Wellness Uplift Super Shot	42	0	8.5	0	7.5		0		-		60	1	93579896	bottle:60
+Natures Nectar Pineapple Juice 100% 1.89l	54	0	13.8	0	0			12	-		240	1	4061459558999	ioz:30
 Alain Milliat Orange Juice	45	0.5	10	0	9.5	0.5	0	5	-		200	1	3556009994538
-Dole Light Pineapple Juice Drink	24	0	5.9	0	5.3	0	0	3	-		170		0038900009182
+Dole Light Pineapple Juice Drink	24	0	5.9	0	5.3	0	0	3	-		170		0038900009182	can:170.1
 Juiced Monster Bad Apple	36	0	8.2	0					-		500	1	5056784910610
 Marketside Pinnaple juice	62	1.4	14.1	0	12.4	2	0	0	-		355	1	0194346178124
-Marks & Spencers Orange juice	38	0.6	8.2	0.2	7.6	0	0.1	4	-		350	1	5059572001392
+Marks & Spencers Orange juice	38	0.6	8.2	0.2	7.6	0	0.1	4	-		350	1	5059572001392	bottle:350
 Martinelli‘s Sparkling apple juice	60	0.4	14.8	0	13.2	0	0	0	-		250	1	0041244206018
 QminC Orange Juice	48	0.4	11.6	0		0.8		0	-		250	1	8859577502422
 Rica Orange Juice	55	0.8	13.5	0	13.1	0	0	2	-		237	1	7460111151405
@@ -962,20 +962,20 @@ Tropicana Orange & Mango Juice	47	0.8	10	0	10	0.8	0	0	1		150	1	5022313312101
 Tesco Orange Juice smooth from concentrate	47	0.5	10.5	0.1	10.5	0.1	0.1	0	1		150	1	5000119010643
 Jamed James White Drinks Organic Carrot Juice	31	1	7	0	7	0	0	0	1			1	5020934000278
 Morrisons Lemon Juice	35	0.4	7.1	0.5	5.2		0	0	1	224		1	5010251638230
-Tesco Orange juice smooth. 100% pure juice	45	0.6	10	0	10	0.1	0.1	5	1		150	1	5010204845647
+Tesco Orange juice smooth. 100% pure juice	45	0.6	10	0	10	0.1	0.1	5	1		150	1	5010204845647	glass:150
 The Juice Mango & Passion Fruit Smoothie	61	0.4	13.6	0.5	11	0	0	12	1		150	1	4061463959232
 The juice Smoothie	51	0.6	12	0.5	9.9	0.5	0.1	4	1		150	1	4088600388793
 Coop 100% Pressed Tropical Juice	51	0.3	12	0.3	11.3	0.3	0.1	5	1	300	150	1	5000128994019
 Innocent Summer Fruits Juice 1.35L	45	0.2	10.7	0	10	1.2	0	0			150	1	5038862130196
 Aldi Fruit Cocktail in Juice	47	0.4	11	0	9.3	0.5	0	4	4	127 300 330	206		4088600107691
-Cawston Press Rhubarb Sparkling Juice Drink	18	0.1	4.1	0.1	3.9			0	4		250	1	5060054132640
-Perfect Ted Healthy Energy Juicy Peach	17	0.4	3.5	0	2.9		0	4	4		250	1	5060941970263
-The Juice Gut Health Support Juice	10	0.1	1.8	0.1	1.3	0	0.1	0	4	327 330 955	150	1	4061461383961
+Cawston Press Rhubarb Sparkling Juice Drink	18	0.1	4.1	0.1	3.9			0	4		250	1	5060054132640	can:250
+Perfect Ted Healthy Energy Juicy Peach	17	0.4	3.5	0	2.9		0	4	4		250	1	5060941970263	can:250
+The Juice Gut Health Support Juice	10	0.1	1.8	0.1	1.3	0	0.1	0	4	327 330 955	150	1	4061461383961	glass:1
 Frobishers Orange A Jubilant Juice	36	0.5	8.8	0	8.8	0.3	0	0	1				5032952200196
 McDonald’s UK Apple Juice	46	0.2	11	0	10	0.6			-		100	1	1210002009720
 Sun quench Sun Quemch 50% Hi Juice Apple	5	0	1.2	0	0.8	0	0	8	4	202 223 296 300 331 950 955	100	1	4088600244068
 Shloer White Grape Sparkling Juice Drink	15	0.1	3.3	0	3.3				4	300 330 955	100	1	5010388202069
-The Juice Kombucha Ginger & Lime	1	0.1	0	0.1				48	-		330	1	4061459257397
+The Juice Kombucha Ginger & Lime	1	0.1	0	0.1				48	-		330	1	4061459257397	bottle:330
 The juice Mango gut health juice shot	86	0.9	12	2.9	9.6		2.3	4	-		100	1	4088600552538
 Asda Chopped Tomatoes in Tomato Juice	22	1.1	3.8	0.5	3.8	0.8	0.1	4	1	330	200		5054781025702
 Asda Just Essentials Orange Juice From Concentrate	47	0.5	10	0.5	10	0	0	0	1				5054781219354
@@ -992,7 +992,7 @@ Yeshu Coconut Tree brand original coconut juice	53	0.8	7.8	2.4	7.3	0	2	12	3		245
 Fruit Shoot Apple & Blackcurrant Juice Drink	5	0	0.8	0	0.8	0	0	12	4	300 330 331 950		1	50412716
 Tropicana Orange Juice With Bits	41	0.8	9.3	0	8.6	0.4	0	0	1		150	1	5022313332154
 Freshona Fruit Cocktail in Grape Juice	42	0.2	9.9	0	8	0.8	0	2	4	127 330	205		20319342
-Greggs Fairtrade Orange Juice	46	0.5	10	0	10	0.2	0	0	1		150	1	5010663817858
+Greggs Fairtrade Orange Juice	46	0.5	10	0	10	0.2	0	0	1		150	1	5010663817858	bottle:150
 Aldi Orange Juice (smooth)	47	0.4	10.6	0.1	10.6	0.3	0.1	5	1		150	1	4088600227399
 Asda Red Grape Juice	66	0.5	16	0	16	0.1	0	12	1				5051413484562
 Bickford's Pure Cherry Juice	60	0	15	0	11	0	0	2800	1			1	9349277000575

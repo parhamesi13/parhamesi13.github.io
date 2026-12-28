@@ -3,18 +3,18 @@ Land O Lakes Butter with Canola Oil	643	0	0	78.6	0	0	28.6	607	2		14		00345001511
 Selection Canola Oil	800	0	0	90			5		2		10	1	0059749888745
 Compliments 100% Pure Canola Oil	800	0	0	90	0		5	0	2			1	0055742373158
 Great Value Canola oil	800	0	0	90			5		2		10	1	0627735267258
-Land O'Lakes Butter with Canola Oil	643	0	0	78.6			28.6	607	2		14		0034500151290
-Countryside Creamery Spreadable Butter with Canola Oil	643	0	0	71.4	0	0	35.7	643			14		4099100112993
+Land O'Lakes Butter with Canola Oil	643	0	0	78.6			28.6	607	2		14		0034500151290	tbsp:14
+Countryside Creamery Spreadable Butter with Canola Oil	643	0	0	71.4	0	0	35.7	643			14		4099100112993	tbsp:14
 Margarine Thibault Margarine Canola Omega-3 - Retail	700	0	0	80	0		15	600	4	160a 202 322 330	10		0059764031645
 Gay Lea Spreadables butter with canola oil	700	1	0	80	0	0	35	750	4	322	10		0066013808422
-Wesson Canola Oil	800	0	0	93.3	0	0	6.7	0	2		15	1	0069588690867
+Wesson Canola Oil	800	0	0	93.3	0	0	6.7	0	2		15	1	0069588690867	tbsp:15
 Saporito Canola oil	800	0	0	90	0	0	5	0		570	10	1	0688054000193
 Mazola Canola Oil	800	0	0	90	0	0	5	0	2		10	1	0761720001783
 President's Choice Canola Oil Spray	900	0	0	100	0	0	7.3	1					0060383198114
 Member's Mark Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0078742226996
 Kirkland Signature Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0096619632596
 Land O Lakes Light Butter With Canola Oil	357	0	0	42.9	0	0	14.3	4590	4	202 211 270	14		0034500151849
-Pure natural canola oil	800	0	0	93.3	0		6.7	0	2		15	1	0027000690840
+Pure natural canola oil	800	0	0	93.3	0		6.7	0	2		15	1	0027000690840	tbsp:15
 Maison Orphée Organic Unrefined Canola Oil Organic	800	0	0	90	0		5	0			10	1	0069593120144
 President's Choice Canola Oil	800	0	0	90	0		5	50				1	0060383677800
 Canola oil	800	0	0	90	0	0	5	0	2				0872440003169
@@ -22,10 +22,10 @@ Huile canola	800	0	0	90	0		5	0	2				0059749980098
 Huile de canola	800	0	0	90	0		5	0	2				0059749888769
 Carlini Original Canola Spray	0	0	0	0	0	0	0	0	4	322			4099100027211
 Best Foods Canola Cholesterol Free Mayonnaise Dressing	267	0	6.7	26.7	0	0	0	764	4	200 385	14		0048001213944
-Challenge Butter with Canola Oil	643	0	0	71.4	0	0	0	643	2		14		0047200152597
+Challenge Butter with Canola Oil	643	0	0	71.4	0	0	0	643	2		14		0047200152597	tbsp:14
 Simple Truth Organic Canola Oil	800	0	0	93.3	0	0	6.7	0	2				0011110886750
-Great Value Canola Oil Non-Stick Cooking Spray	0	0	0	0	0	0	0	0	4	322			0078742229430
-Good Club Canola Oil	857	0	0	100			7.1	0	2		14		0036800500273
+Great Value Canola Oil Non-Stick Cooking Spray	0	0	0	0	0	0	0	0	4	322			0078742229430	second spray:1
+Good Club Canola Oil	857	0	0	100			7.1	0	2		14		0036800500273	tbsp:14
 No Name 100% Pure Canola Oil	800	0	0	90	0	0	5	0	2		10	1	0060383018429
 Mazola Huile de canola	800	0	0	90	0	0	5	0	2		10	1	0761720985199
 Selection Canola Oil Hule	800	0	0	90			60				10	1	0059749888752
@@ -46,30 +46,30 @@ Great Value Canola Olive Oil	800	0	0	90			10		-		10	1	0627735270111
 Canola Oil with antifoam	800	0	0	90	0	0	5	0	-				0059842148029
 Huile de canola sans cholesterol	800	0	0	90	0		5	0	-				0688054000216
 Woolworths Australian Canola Oil Spray	792	0	1	89	1	0	6.6	5	4	322 943a 944	5		9300633207359
-Kroger Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0011110856340
+Kroger Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0011110856340	tbsp:14
 Wesley Farms Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0888670187296
-Kroger Pure Canola Oil	857	0	0	100	0	0	7.1	0	1		14		0011110856326
-Clover Valley Spreadable Butter With Canola Oil	714	0	0	78.6	0	0	32.1	393	2		14		0079176093260
+Kroger Pure Canola Oil	857	0	0	100	0	0	7.1	0	1		14		0011110856326	tbsp:14
+Clover Valley Spreadable Butter With Canola Oil	714	0	0	78.6	0	0	32.1	393	2		14		0079176093260	tbsp:14
 Capullo Canola oil	857	0	0	100	0		7.1	0	2		14		0761720951385
-Great Value Butter with Canola Oil	714	0	0	78.6			32.1	393	2		14		0078742030722
-Trader Joe's Canola Oil	857	0	0	100	0	0	7.1	0	2		15	1	00520294
-Harris-Teeter Pure Canola Oil	857	0	0	100			7.1	0	2		14		0072036320162
-Smart balance, spreadable butter & non-gmo canola oil blend	714	0	0	78.6			28.6	607	2		14		0033776017705
+Great Value Butter with Canola Oil	714	0	0	78.6			32.1	393	2		14		0078742030722	tbsp:14
+Trader Joe's Canola Oil	857	0	0	100	0	0	7.1	0	2		15	1	00520294	tbsp:15
+Harris-Teeter Pure Canola Oil	857	0	0	100			7.1	0	2		14		0072036320162	tbsp:14
+Smart balance, spreadable butter & non-gmo canola oil blend	714	0	0	78.6			28.6	607	2		14		0033776017705	tbsp:14
 Mazola corn and canola oils	857	0	0	100	0	0	10.7	0			14		0761720987520
-Lidl Canola Oil	857	0	0	100			7.1	0	-		14		4056489733058
+Lidl Canola Oil	857	0	0	100			7.1	0	-		14		4056489733058	tbsp:14
 Fresh Thyme Canola Oil - Expeller Pressed	857	0	0	100	0	0	7.1	0	2		14		0841330108574
-Trader Joe's Farm Raised Hardwood Smoked Trout Fillets Skinless in Canola Oil	182	26	0	9.1	0	0	0.6	636	3		77		00444057
+Trader Joe's Farm Raised Hardwood Smoked Trout Fillets Skinless in Canola Oil	182	26	0	9.1	0	0	0.6	636	3		77		00444057	can:77
 Good & Gather Canola non stick cooking spray	0	0	0	0	0		0	0	4	322			0085239058282
 Carlini Pure Canola Oil	800	0	0	93.3	0	0	6.7	0	2		15	1	4099100122480
-Essential Everyday Pure Canola Oil	857	0	0	100	0		7.1	0	2		14		0041303019382
-Land o lakes spread butter with canola oil	714	0	0	78.6	0	0	28.6	643	2		14		0034500152051
-Safeway 100% Canola Oil	800	0	0	93.3	0		6.7	0	2		15	1	0021130512867
+Essential Everyday Pure Canola Oil	857	0	0	100	0		7.1	0	2		14		0041303019382	tbsp:14
+Land o lakes spread butter with canola oil	714	0	0	78.6	0	0	28.6	643	2		14		0034500152051	tbsp:14
+Safeway 100% Canola Oil	800	0	0	93.3	0		6.7	0	2		15	1	0021130512867	tbsp:15
 Spectrum Canola Oil	800	0	0	93.3	0	0	7.1	0			14		0022506137103
-Valu Time 100% Pure Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0011225028830
+Valu Time 100% Pure Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0011225028830	tbsp:14
 Family Gourmet Canola Oil	857	0	0	100	0	0	7.1	0	1		15		0032251003417
 Restaurant Item Canola Oil	800	0	0	93.3			6.7	0			15		0022506137202
-Smart Balance Spreadable butter and canola & extra virgin olive oil blend	714	0	0	78.6	0		28.6	607	2		14		0033776017750
-Spectrum Eggless vegan light canola mayo	233	0	6.7	23.3	0	0.1	0	433	4	100 306 392 415	15		0022506202160
+Smart Balance Spreadable butter and canola & extra virgin olive oil blend	714	0	0	78.6	0		28.6	607	2		14		0033776017750	tbsp:14
+Spectrum Eggless vegan light canola mayo	233	0	6.7	23.3	0	0.1	0	433	4	100 306 392 415	15		0022506202160	tbsp:15
 Spectrum Naturals Canola Mayonnaise	714	0	0	78.6	0	0	3.6	679	3		14		0022506201323
 Challenge Butter Spreadable Butter With Canola Oil	657	0	0	71.4	0	0.7	25	500	2		14		0047200152795
 Field Day Canola Oil	857	0	0	100	0		7.1	0			14		0042563603595
@@ -77,72 +77,72 @@ Field Day Canola Oil Cooking Spray	0	0	0	0	0	0	0	0	2				0042563603601
 Food Lion Spreadable Butter With Canola Oil	571	0	0	64.3	0	0	21.4	643	2		14		0035826095657
 Meijer Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0041250966456
 Food Club Cooking Spray Canola Oil	0	0	0	0			0	0	4	322			0036800350618
-Food Club Pure Canola Oil	857	0	0	100			7.1	0	1		14		0036800350489
+Food Club Pure Canola Oil	857	0	0	100			7.1	0	1		14		0036800350489	tbsp:14
 Food Club Salted Sweet Cream Spreadable Butter With Canola Oil	714	0	0	78.6	0		28.6	607	2		14		0036800299344
 Kroger Canola Oil Cooking Spray	0	0	0	0			0	0	4	322			0011110856807
-Non stick canola oil cooking spray, canola oil	0	0	0	0	0	0	0	0	4	322			0011110032102
+Non stick canola oil cooking spray, canola oil	0	0	0	0	0	0	0	0	4	322			0011110032102	sec. spray:0.8
 Schnucks Pure Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0041318280135
 Signature Kitchens Canola Cholesterol Free Mayonnaise	333	0	6.7	33.3	0	0	0	700	4	160a 338 385 415	15		0021130601165
 The Hain Celestial Group Canola Spray Oil	0	0	0	0			0	0	4	322			0022506138063
 Hill Country Fare Canola Oil	800	0	0	93.3	0	0	6.7	0	2				0041220007103
 Pam Original Canola Oil Blend	0	0	0	0	0		0	0	4	322			0064144000142
-365 by Whole Foods Market Expeller Pressed Canola Oil	857	0	0	100	0	0	7.1	1	2		14		0099482471965
+365 by Whole Foods Market Expeller Pressed Canola Oil	857	0	0	100	0	0	7.1	1	2		14		0099482471965	tbsp:14
 Always Save 100% Pure Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0070038610472
-Appel Feinkost Gmbh & Co. Kg Appel, Skinless Smoked Trout In Canola Oil	182	26	0	9.1	0	0	0.6	636			77		0080943004648
-Bma Canola And Extra Virgin Avocado Oil	880	0	0	93.3	0	0	10.7	0	2		15	1	0830811002760
+Appel Feinkost Gmbh & Co. Kg Appel, Skinless Smoked Trout In Canola Oil	182	26	0	9.1	0	0	0.6	636			77		0080943004648	can:77
+Bma Canola And Extra Virgin Avocado Oil	880	0	0	93.3	0	0	10.7	0	2		15	1	0830811002760	tbsp:15
 Breakstone's Spreadable Butter With Canola Oil	714	0	0	78.6	0	0	28.6	571			14		0021000301966
 Canoe Premium Quality Wild Rice	160	7	34	0		3			-		100		0072734001592
 Carlini Original Canola Oil Spray	0	0	0	0	0	0	0	0	4	322 943b 944			4099100297317
 Crisco Pure canola oil	857	0	0	100	0	0	7.1	1	2		14		0051500251515
 Kirkland Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0096619710102
-Pompeian Canola Oil And First Cold Press Extra Virgin Olive Oil	800	0	0	93.3	0		6.7	0	2		15	1	0070404000227
-Publix Canola Oil	857	0	0	100			7.1	0	2		14		0041415061323
-Signature 100% Canola Oil	800	0	0	93.3	0		6.7	0	2		15	1	0021130513116
-Stater Bros. Markets Canola Oil	857	0	0	100	0		7.1	0	2		14		0074175412203
-Winco Foods 100% Pure Canola Cooking Oil	857	0	0	100			7.1	0	2		14		0070552900233
-Essential Pure canola oil	857	0	0	100	0	0	7.1	0	2		14		0041303019375
-Hy-Vee Canola Oil	857	0	0	100	0		7.1	0	2		14		0075450048148
-Louana 100% Pure Canola Oil	857	0	0	100	0		7.1	0	2		14		0073391900334
-Signature 100% Blended Canola & Vegetable Oil	800	0	0	93.3	0		6.7	0	2		15	1	0021130512935
+Pompeian Canola Oil And First Cold Press Extra Virgin Olive Oil	800	0	0	93.3	0		6.7	0	2		15	1	0070404000227	tbsp:15
+Publix Canola Oil	857	0	0	100			7.1	0	2		14		0041415061323	tbsp:14
+Signature 100% Canola Oil	800	0	0	93.3	0		6.7	0	2		15	1	0021130513116	tbsp:15
+Stater Bros. Markets Canola Oil	857	0	0	100	0		7.1	0	2		14		0074175412203	tbsp:14
+Winco Foods 100% Pure Canola Cooking Oil	857	0	0	100			7.1	0	2		14		0070552900233	tbsp:14
+Essential Pure canola oil	857	0	0	100	0	0	7.1	0	2		14		0041303019375	tbsp:14
+Hy-Vee Canola Oil	857	0	0	100	0		7.1	0	2		14		0075450048148	tbsp:14
+Louana 100% Pure Canola Oil	857	0	0	100	0		7.1	0	2		14		0073391900334	tbsp:14
+Signature 100% Blended Canola & Vegetable Oil	800	0	0	93.3	0		6.7	0	2		15	1	0021130512935	tbsp:15
 365 Everyday Value, Organic Canola Oil	0	0	0	0	0	0	0	0	2				0099482450847
-Amish Country Tenderpop Canola Oil, Buttery Popcorn Oil	886	0	0	100			7.1	0			14		0046457316004
-Clover Valley Canola oil	857	0	0	100	0	0	7.1	0	2		14		0751884984381
-Gem Expeller Pressed Canola Oil	800	0	0	93.3	0	0	6.7	0	2		15	1	0041618500544
-Giant Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0688267159633
-Kerrygold Irish Butter With Canola Oil	714	0	0	78.6	0		35.7	500	2		14		0767707002231
-La Tourangelle Organic Canola Oil	857	0	0	100			7.1	0	2		14		0857190000811
+Amish Country Tenderpop Canola Oil, Buttery Popcorn Oil	886	0	0	100			7.1	0			14		0046457316004	tbsp:14
+Clover Valley Canola oil	857	0	0	100	0	0	7.1	0	2		14		0751884984381	tbsp:14
+Gem Expeller Pressed Canola Oil	800	0	0	93.3	0	0	6.7	0	2		15	1	0041618500544	tbsp:15
+Giant Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0688267159633	tbsp:14
+Kerrygold Irish Butter With Canola Oil	714	0	0	78.6	0		35.7	500	2		14		0767707002231	tbsp:14
+La Tourangelle Organic Canola Oil	857	0	0	100			7.1	0	2		14		0857190000811	tbsp:14
 Rejoice Canola Oil Cooking Spray	0	0	0	0	0		0	0	4	160a 202 322 943b 944			0849607090515
-SE Grocers Canola oil	857	0	0	100					2		14		0607880101379
-Stop and Shop Canola oil	857	0	0	100			7.1	0	2		14		0688267051906
-Winco foods, non-stick canola oil cooking spray	0	0	0	0	0	0	0	0	4				0070552900165
+SE Grocers Canola oil	857	0	0	100					2		14		0607880101379	tbsp:14
+Stop and Shop Canola oil	857	0	0	100			7.1	0	2		14		0688267051906	tbsp:14
+Winco foods, non-stick canola oil cooking spray	0	0	0	0	0	0	0	0	4				0070552900165	sec spray:1
 Kroger Spreadable Butter with Canola Oil	571	0	0	64.3	0	0	21.4	643					0011110115799
 Mazola Canola cooking spray	0	0	0	0	0		0	0	4	322 900 900a			0761720205600
 Palermo Canola & extra virgin oil	867	0	0	93.3	0		6.7	0					0885616006697
 Wegmans Canola oil	857	0	0	100	0		7.1	0	2				0077890797778
-100% Canola Oil	800	0	0	93.3	0	0	26.7	0	2		15	1	0021130512522
+100% Canola Oil	800	0	0	93.3	0	0	26.7	0	2		15	1	0021130512522	tbsp:15
 Crisol Canola oil	194	0	0	26.9	0	0	7.5	0	2				7460193740405
 Food Lion Original Canola Cooking Spray	0	0	0	0	0	0	0	0	4	322			0035826046659
 Happy Belly Amazon brand canola oil	857	0	0	100	0		7.1	0	2				0842379155215
-Trader Joe's Organic Canola Oil Spray	0	0	0	0	0	0	0	0					00703796
+Trader Joe's Organic Canola Oil Spray	0	0	0	0	0	0	0	0					00703796	second spray:0.8
 Winco Foods Spreadable Butter with Canola Oil	643	0	0	78.6			28.6	643	-				0070552404182
-Butter With Canola Oil	714	0	0	78.6	0		28.6	607	2		14		0034500151672
-100% Pure Canola Oil	857	0	0	100			7.1	0	2		14		0741643042070
-Canola Oil & Extra Virgin Olive Oil	857	0	0	100	0	0	7.1	0	2		14		0850073005743
-Canola oil cooking spray	0	0	0	0				0	2				14917158
-Pure canola oil	857	0	0	100	0	0	7.1	0	2		14		0041303019399
-Salted sweet cream spreadable butter with canola oil	714	0	0	78.6			28.6	607	2		14		0036800393172
+Butter With Canola Oil	714	0	0	78.6	0		28.6	607	2		14		0034500151672	tbsp:14
+100% Pure Canola Oil	857	0	0	100			7.1	0	2		14		0741643042070	tbsp:14
+Canola Oil & Extra Virgin Olive Oil	857	0	0	100	0	0	7.1	0	2		14		0850073005743	tbsp:14
+Canola oil cooking spray	0	0	0	0				0	2				14917158	second spray:1.9
+Pure canola oil	857	0	0	100	0	0	7.1	0	2		14		0041303019399	tbsp:14
+Salted sweet cream spreadable butter with canola oil	714	0	0	78.6			28.6	607	2		14		0036800393172	tbsp:14
 Amazing Canola Oil	800	0	0	93.3	0		6.7	0	2				0850018711203
 Canoe Wild Rice	378	8.9	80	0	0	2.2	0	0	-				0072734152218
 Canola Oil & Extra Virgin Oil	800	0	0	93.3	0	0	13.3	0	2				0094922040503
 Clover Valley Original Canola Oil Cooking Spray	0	0	0	0	0		0	0	-				0075436131130
 Market Basket 48oz Canola Oil	857	0	0	100	0		7.1	0	-				0049705022481
 Palermo Canola and Extra Virgin Oil	867	0	0	93.3			13.3	0	-				0885616009957
-Essentials Everyday Canola Oil	857	0	0	100			7.1	0	-		14		0041303100295
+Essentials Everyday Canola Oil	857	0	0	100			7.1	0	-		14		0041303100295	tbsp:14
 Costa Mini Cañonazo	510	4.2	63.3	26.7	47.5	2.5	18.3	126	-		12		7750885023191
-Meijer Spreadable Butter With Canola Oil	643	0	0	71.4	0	0	28.6	571	-		14		0708820322516
-Sicilia Canola Oil	857	0	0	100			10.7	0	-		14		0072071964802
+Meijer Spreadable Butter With Canola Oil	643	0	0	71.4	0	0	28.6	571	-		14		0708820322516	tbsp:14
+Sicilia Canola Oil	857	0	0	100			10.7	0	-		14		0072071964802	tbsp:14
 Non-Aerosol Canola Oil	0	0	0	0	0		0	0	-				0064144009428
-Pams Canola Oil	813	0	0	91.3	0		66.7	0	4	319 900 900a	15		9415077150045
+Pams Canola Oil	813	0	0	91.3	0		66.7	0	4	319 900 900a	15		9415077150045	tbsp:15
 Costco Canola oil cooking spray	891	0	0	99	0	0	29	0	4	322	100		0096619206841
 CanO Water Sparkling Spring Water	0	0	0	0	0	0	0	0	1			1	0787099226954
 Canola Harvest 100% Pure Canola Oil	800	0	0	90	0	0	50	0	2		10	1	0059842445302
@@ -155,10 +155,10 @@ Canola Harvest Margarine	700	1	0	80	0		10	700	2		2		0059842119166
 Coles Canola Oil	807	0	0	91.3	0	0	6.7	55	2				9300601250745
 Compliments Pure canola & extra virgin olive oil	800	0	0	90	0		10	0	2				0055742564341
 Great Value Huile de canola	800	0	0	90	0		5	0	2				0681131760140
-Hanes Hummus Hot Date Hummus Preiumum Craft Hummus No Canola or Soy Oil Vegan	200	6.7	33.3	3.3	13.3	6.7	1	250	-		30		0627843608288
+Hanes Hummus Hot Date Hummus Preiumum Craft Hummus No Canola or Soy Oil Vegan	200	6.7	33.3	3.3	13.3	6.7	1	250	-		30		0627843608288	tbsp:15
 Irrésistibles Huile de canola	800	0	0	90	0		5	0	2				0059749926768
-Meji Cano Whole Wheat Tortilla (10”)	324	10.3	54.4	7.4	1.5	4.4	1.5	529	-		68		0626114105037
-Mr. Goudas Canola Oil	800	0	0	93.3			0.7	0	2		15	1	0065349005499
+Meji Cano Whole Wheat Tortilla (10”)	324	10.3	54.4	7.4	1.5	4.4	1.5	529	-		68		0626114105037	tortilla:68
+Mr. Goudas Canola Oil	800	0	0	93.3			0.7	0	2		15	1	0065349005499	table spoon:15
 Sans nom Canola Oil	800	0	0	90	0	0	5	0	2				0060383781620
 Compliments Organic Canola Oil	800	0	0	90			5		-		10	1	0055742568202
 Sunfrie Canola Oil	800	0	0	90				0	2		10	1	0056347002306
@@ -166,7 +166,7 @@ Crisco Canola Oil	800	0	0	90			60			330	10	1	0196005708383
 365 Whole Foods Market Canola Oil	900	0	0	100	0	0	7.3	1					0099482791957
 Canola oip	800	0	0	90	0		5	0	2				0059842144021
 Gold Canola Oil	800	0	0	90	0	0	5	0	2				0057316015341
-Hanes Hummus Roasted Garlic & Dill Hummus No Canola or Soy Oil Vegan Gluten Free	133	6.7	23.3	1.7	3.3	3.3	0.3	417	-		30		0627843608271
+Hanes Hummus Roasted Garlic & Dill Hummus No Canola or Soy Oil Vegan Gluten Free	133	6.7	23.3	1.7	3.3	3.3	0.3	417	-		30		0627843608271	tbsp:15
 Margarine à l’huile de canola	700	0	0	80	0		10	450	2				0059749872836
 Meji Cano Burrito Tortillas	330	8.5	56.4	7.4	1.1	2.1	1.6	532	-		94		0246114190002
 President's Choice Canola & Olive	800	0	0	90			10		-		10	1	0060383622770
@@ -174,13 +174,13 @@ Saporito Canola-Olive Oil	800	0	0	90			10		-		10	1	0688054000803
 Selection Huile canola saveur de beurre	800	0	0	100	0		0	0	-				0059749917407
 Western Family Canola oil cooking spray	800	0	0	100	0		40	0	-				0062639354251
 Western Family Canola oil spray	800	0	0	100			100	0	-				0062639354275
-Canola Harvest (Sysco) Canola Olive Oil Blend	800	0	0	90	0	0	60	0	-		10	1	0059842443315
+Canola Harvest (Sysco) Canola Olive Oil Blend	800	0	0	90	0	0	60	0	-		10	1	0059842443315	tsp:5
 Bunge Loders Croklan Buttery Style Canola Oil	800	0	0	90	0	0	5	0	-		10	1	0774182303876
 Farm Oil Canola Cooking Oil	800	0	0	90			5		-		10	1	0808912032955
 Founders & Farmers Canola Oil	800	0	0	90			25		-		10	1	0685666003192
-Menu Cano Whole Wheat Tortillas	319	9.6	54.3	7.4	1.1	4.3	1.6	532	-		94		0626114131012
+Menu Cano Whole Wheat Tortillas	319	9.6	54.3	7.4	1.1	4.3	1.6	532	-		94		0626114131012	ortilla:94
 Reginelli Canola Oil With Extra Virgin Olive Oil	800	0	0	90			10		-		10	1	0856842001435
-Seattle Chocolate Holy Canoli	543	5.7	54.3	37.1	45.7	5.7	37.1	157	-		35		0081014111685
+Seattle Chocolate Holy Canoli	543	5.7	54.3	37.1	45.7	5.7	37.1	157	-		35		0081014111685	bar:70
 T&T Canola Oil	800	0	0	90			5		-		10	1	0776703067410
 Unico Canola Oil	800	0	0	90					-		10	1	0067800001255
 Canola & olive oil blend	800	0	0	90	0		10	0	-				0060383677770

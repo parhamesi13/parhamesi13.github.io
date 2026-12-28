@@ -1,5 +1,5 @@
 Mang Pedro's Sunflower Seeds Original	320	16	6	26					-		50		0806840004341
-Germany High Protein Fruta/ Con Trozos/Com Pedaços	57	8.3	4.1	0.3	3.9	0.1	0.2	59			125		4056489857396
+Germany High Protein Fruta/ Con Trozos/Com Pedaços	57	8.3	4.1	0.3	3.9	0.1	0.2	59			125		4056489857396	envase:125
 Mercadona Garbanzos Pedrosillano	90	5.5	9.5	2.2	0	3.9	0.5	320	3	223 385			8480000260338
 Pedras Limão	30	0	7.6	0	6.1		0	0	1			1	56002980
 Abbott Pedialyte (Grape) - Advance Rehydration	4	0	1.2	0	1.2		0	138	4	330 950			0070074676081
@@ -8,7 +8,7 @@ Pedon Insalata Couscous e ceci	147	3.2	23.8	5	2	2.9	0.6		-				8008703162027
 Abbott PediaSure Complete	0	0	0	0	0	0	0	2	4	322 343 407 466		1	0055325594956
 Pedon 4 Bean Linguine	365	17.6	67.1	2.4	1.2	5.9	0.4	0	-				0084655404260
 Abbott Pedialyte	12	0	0	0	0	0	0	104	-				0055325803652
-mi ABC Selera pedas migoreng spicy cheese stir dry noodles	471	10.6	61.2	21.2	3.5	3.5	10.6	1318	-		85		8992388134502
+mi ABC Selera pedas migoreng spicy cheese stir dry noodles	471	10.6	61.2	21.2	3.5	3.5	10.6	1318	-		85		8992388134502	bag:85
 Pediatric presidents choice	102	3.8	14	3.4	8.1		0.9		-				0060383005597
 Pederson's Natural Farms Jalapeño Uncured Smoked Sausage	360	16	1.5	28	0	0	10	900	3		50		0641227750813
 PediaSure Grow & Gain Strawberry	109	3.2	15.5	4.1	5.5	1.4	0.7	41	4	322 418 450 466 471	220	1	0070074687643
@@ -16,21 +16,21 @@ PediaSure Strawberry Shake	243	7	33	9	9	1	1.5	90	4	161b 322 407 466 960	237	1	00
 Abbott Pedialyte advanced care	294	0	70.6	0	70.6		0	3824	4	133 330 552 950 955			0070074669700
 Pedialyte AdvancedCare with Immune Support Strawberry Lemonade	10	0	2.8	0	1.9	0.3	0	103	4	129 133 330 950 955			0070074643021
 Pedialyte Iced Berry With Immune Support	10	0	2.8	0	2	0.3		138	4	133 330 950 955	355	1	0070074689968
-Pedialyte Pedialute	8	0	2	0	1.7	0	0	108	4	330	1000	1	0070074803364
-Pedialyte Electrolyte Solution	10	0	2.8	0	1.9	0.2		138	4	129 133 330 950 955	1000	1	0070074668567
+Pedialyte Pedialute	8	0	2	0	1.7	0	0	108	4	330	1000	1	0070074803364	container:1000
+Pedialyte Electrolyte Solution	10	0	2.8	0	1.9	0.2		138	4	129 133 330 950 955	1000	1	0070074668567	container:1000
 Abbott Pedialyte Zero Sugar Berry Frost	1	0	0.3	0	0			67	-		360	1	0070074679679
 Abbott Pediasure Grow & Gane	101	3	13.9	3.8	3.8	0.4	0.6	38	-				0070074675367
 Pedialyte Coconut Burst	6	0	1.6	0	1.2	0	0	138	4	330 331 950 955	500	1	0070074676043
-GoGo squeeZ Pedal Peach Fruit & Veggies on the Go	67	0.6	15.6	0	11.1	2.2	0	6	1		90		0848860002044
+GoGo squeeZ Pedal Peach Fruit & Veggies on the Go	67	0.6	15.6	0	11.1	2.2	0	6	1		90		0848860002044	pouch:90
 White Rock (Peds ED) Ginger Ale	364	0	90.9	0	86.4			91	4	150c 211 330	22	1	0072063007920
 Abbott Pedialyte AdvancedCare Berry Frost	294	0	70.6	0	70.6		0	3824	4	133 330 552 950 955			0070074669717
 Abbott Pedialyte Organic	11	0	2.5	0	2.5	0	0	103	4	330 960			0070074673028
 Abc Hot & Sweet Chili Sauce (Sambal Manis Pedas)	40	0	9	0	7	1	0	270	-			1	0711844120099
 Parent's Choice Pediatric Electrolyte Solution	35	0	9	0	9		0	148		330	237	1	0078742064154
-Pederson's natural farms mild uncured kielbasa	260	18	2	22	0	0	8	960	3		50		0641227730006
-Pederson's Applewood smoked uncured bacon	450	10	5	45	5		15	1100	-		20		0641227421003
-Pedialyte Electrolytes	284	0	70.9	0	49.6	7.1		4610	4	129 330 552 950 955	14		0070074678504
-Abbott Pedialyte Strawberry Fruit Punch Grape Apple Electrolyte Powder	333	0	77.8	0	66.7			2670	4	129 133 150c 296 330 552 950 955	9		0070074560915
+Pederson's natural farms mild uncured kielbasa	260	18	2	22	0	0	8	960	3		50		0641227730006	piece:400
+Pederson's Applewood smoked uncured bacon	450	10	5	45	5		15	1100	-		20		0641227421003	slice:20
+Pedialyte Electrolytes	284	0	70.9	0	49.6	7.1		4610	4	129 330 552 950 955	14		0070074678504	packet:14.1
+Abbott Pedialyte Strawberry Fruit Punch Grape Apple Electrolyte Powder	333	0	77.8	0	66.7			2670	4	129 133 150c 296 330 552 950 955	9		0070074560915	packet:9
 Abbott Pedialyte immune support	10	0	2.8	0	1.9	0.3	0	136	-				0070074682129
 Abbott Pedialyte orange breeze advance care+	294	0	70.6	0	70.6		0	3824	-				0070074674285
 Kate Farms Pediatric Standard 1.2 Chocolate	120	4.8	14.4	4.8	0	1.2	0	64	-				0811112030683
@@ -38,7 +38,7 @@ Parent's Choice Pediatric shake	101	3.5	14.1	4	5.7	0.4	0.2	44	-				0078742059990
 Pedialyte Sport Electrolyte Solution	8	0	2.5	0	1.4		0	136	-				0070074678399
 Pediatric electrolyte assorted flavors powder packs	23	0	0	3	0	0	2		-				0041260366710
 Pedros chips	308	5.1	43.6	7.7	0.6	2.6	1.3	615	-				0860000861724
-PediaSure Grow & Gain	101	3	13.9	3.8	3.8	0.4	0.6	38	-		237	1	0070074690490
+PediaSure Grow & Gain	101	3	13.9	3.8	3.8	0.4	0.6	38	-		237	1	0070074690490	bottle:237
 Family Wellness Advanced Care Pediatric Electrolyte Oral Solution	8	0	2	0	2			140	-		500	1	0032251998744
 Organic pediatric electrolyte solution	11	0	2.5	0	2.5		0	103	-				0681131006422
 Pedialyte Sport	284	0	70.9	0	49.6	7.1	0	4610	-				0070074678474
@@ -51,9 +51,9 @@ Pedon More than Pasta® Chickpea Pasta	353	18.8	55.3	5.9	2.9	9.4	0	0	-				008465
 Pedon Farro	378	11.1	75.6	2.2	0		0	0	-				0873993005051
 Pedon Rotini de pois verts	329	22.4	55.3	2.4	2.4		0	0	-				0084655404116
 Pedon More than Pasta® Red Lentil Pasta	329	27.1	49.4	1.8	2.4		0	0	-				0084655404147
-Bodega Di Don Pedro Codfish Portuguese Style	167	25	0	8.3	0	0	1.4	847	-		72		0061969200412
-Mamy Pedro’s Bakery Pan De Sal	262	10	52.5	2.5	5	2.5	0.5	452	-		80		0627843193968
+Bodega Di Don Pedro Codfish Portuguese Style	167	25	0	8.3	0	0	1.4	847	-		72		0061969200412	tin drained:72
+Mamy Pedro’s Bakery Pan De Sal	262	10	52.5	2.5	5	2.5	0.5	452	-		80		0627843193968	bun:50
 Mang Pedro's Black Cherry Mini Cake	280	11.1	57.8	2.9	8.9	3.3	0.4	451	-		45		0691852982776
-Mang Pedro's Chicharon Salt and Vinegar Flavour	600	40	6.7	46.7			13.3	1467	-		15		0006840003863
-Mang Pedro's Salt and Vinegar Fried Out Pork Fat	600	40	6.7	46.7				1467	-		15		0068400003868
+Mang Pedro's Chicharon Salt and Vinegar Flavour	600	40	6.7	46.7			13.3	1467	-		15		0006840003863	cup:30
+Mang Pedro's Salt and Vinegar Fried Out Pork Fat	600	40	6.7	46.7				1467	-		15		0068400003868	cup:30
 Supplement nutritionnel pediatrique	240	8	33	8	1	0	2	3600	-				0627735261188

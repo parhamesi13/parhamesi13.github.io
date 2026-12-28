@@ -5,10 +5,10 @@ Reese's C4 Whey Protein Peanut Butter & Chocolate Flavour	383	68	8.6	6.6	5	0	3.9
 C4 Cereal killer	2	0	0	0	0	0	0	8	4	211 330 950 955	473	1	0842595139266
 C4 Whey Protein	377	72.5	5.8	5.8	2.9	0	4.3	522	4	322 415 950 955	34		0842595135879
 C4 Performance Energy Strawberry Blast	0	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595121759
-Skittles C4 Energy	0	0	0	0				8	4	202 211 296 330 950 955	473		0842595121766
+Skittles C4 Energy	0	0	0	0				8	4	202 211 296 330 950 955	473		0842595121766	can:473
 C4 Protein Drink	20	4.2	0.4	0	0	0		6	-		473	1	0842595142242
-C4 Fruit Juicy Red Energy Drink	2	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595133066
-C4 Sport Pre-workout Powder	0	0	0	0					-		9		0842595130829
+C4 Fruit Juicy Red Energy Drink	2	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595133066	can:473
+C4 Sport Pre-workout Powder	0	0	0	0					-		9		0842595130829	scoop:9
 C4 Frozen Bombsicle	1	0	0	0	0			12	4	202 296 330 950 955	473	1	59510659
 C4 Jolly Rancher Blue Raspberry	2	0	0.2	0	0	0	0		4	330 955		1	0842595134957
 C4 Sparkling Cherry Berry Lime Zero Sugar	0	0	0	0	0	0	0	0	4	212 330 331 950 955	355	1	0842595119831
@@ -16,7 +16,7 @@ C4 Performance Energy C4 Popsicle Cherry	1	0	0	0	0			10	4	212 296 330 950 955	47
 C4 Performance Energy Drink	1	0	0	0	0			8	4	211 296 330 950 955	473	1	0842595139310
 C4 Performance Energy Zero Sugar Popsicle.Grape	1	0	0	0	0	0	0	7	4	212 296 330 331 950 955	473		0842595131277
 C4 Extreme Energy	0	0	0	0	0	0	0	0	4	129 330 552 955	8		0842595100617
-Reese's C4 Whey Protein	348	62.2	10	6.2	5	2.5	5	473	4	322 415 466 955	40		0842595135886
+Reese's C4 Whey Protein	348	62.2	10	6.2	5	2.5	5	473	4	322 415 466 955	40		0842595135886	scoop:40.2
 C4 Sport Pre-Workout Blue Raspberry	56	0	11.1	0				667	-		9		0810390029198
 C4 Sport Pre-Workout	75	0	14.9	0	0	0	0	896	-				0810390029174
 C4 Performance Energy Strawberry Watermelon Ice	1	0	0	0				10	4	202 296 330 950 955	355	1	0842595113020
@@ -26,9 +26,9 @@ C4 Peach Mango Nectar	0	0	0	0					4	212 330 331 950 955	355	1	0842595117080
 C4 Performance Energy Jolly Rancher Peach Zero Sugar	1	0	0	0	0			8	4	202 211 330 950 955	473	1	0842595135466
 C4 Smart Energy Sparkling Watermelon Burst Energy Drink	0	0	0	0	0		0	0	4	212 296 330 331 950 955			0842595125092
 Popsicle C4 Performance Energy	1	0	0	0	0			10	4	212 296 330 950 955	473	1	0842595133592
-C4 Hersheys Milk Chocolate Whey Protein	386	71.4	7.7	6	5.1		4	563	-		35		5056569902618
+C4 Hersheys Milk Chocolate Whey Protein	386	71.4	7.7	6	5.1		4	563	-		35		5056569902618	scoop:35
 C4 Original Pre-Workout	91	0	18.2	0	0	0	0	0	-				0842595110609
-C4 Performance Energy	1	0	0	0				4	-		473	1	0842595139563
+C4 Performance Energy	1	0	0	0				4	-		473	1	0842595139563	can:473
 C4 Performance Energy Pink Lemonade	2	0	0.4	0					-		473	1	0842595139778
 C4 Starburst Strawberry	0	0	0	0	0			0	-		355	1	0842595117714
 C4 Ultimate Energy Berry Powerbomb	0	0	0	0					-		473	1	0842595129595
@@ -37,13 +37,13 @@ C4 energy frozen bombsiclen	1	0	0	0				11	-		355	1	0842595109733
 C4 ultimate	0	0	0	0	0			208	-				0842595118698
 C4 superbrain performance fuel	0	0	0	0	0		0	0	-				0842595116243
 C4 ultimate pre work out perfomance	29	0	5.9	0	0	0	0	0	-				0842595112290
-C4 Watermelon Burst	3	0	0	0					4	296 330 955	330	1	5056569900607
+C4 Watermelon Burst	3	0	0	0					4	296 330 955	330	1	5056569900607	can:330
 Cellucor C4 Pre-Workout	0	0	0	0					-		7		5056569901284
 C4 Millions Bubblegum Energy Drink	3	0	0	0					-		500	1	5056569901635
-Cellucor C4 Original Pre-workout Pink Lemonade	0	0	0	0					-		6		0842595120523
-C4 Ultimate Pre-Workout (Arctic Snow Cone)	31	0	6.2	0	0				-		16		0842595126303
-C4 Energy Drink Orange Slice	1	0	0	0					-		473	1	0842595133035
+Cellucor C4 Original Pre-workout Pink Lemonade	0	0	0	0					-		6		0842595120523	scoop:6.5
+C4 Ultimate Pre-Workout (Arctic Snow Cone)	31	0	6.2	0	0				-		16		0842595126303	scoop:16.2
+C4 Energy Drink Orange Slice	1	0	0	0					-		473	1	0842595133035	m:1
 C4 Original twisted limeade	1	0	0	0					-		473		0242595706558
-C4U Kitchen Honey Lime Chicken Over Rice	147	7	10.9	8.8	1.2	0.5	2.6	335	-		430		0081785465499
-C4U Kitchen's Slow Cooked Beef, Rice & Veggies	121	8.4	15.6	3.1	1.2	1.2	0.6	60	-		510		0001568219378
-Cellucor C4 ripped cherry limeade	0	0	0	0					-		6		0842595102642
+C4U Kitchen Honey Lime Chicken Over Rice	147	7	10.9	8.8	1.2	0.5	2.6	335	-		430		0081785465499	meal:430
+C4U Kitchen's Slow Cooked Beef, Rice & Veggies	121	8.4	15.6	3.1	1.2	1.2	0.6	60	-		510		0001568219378	meal:510
+Cellucor C4 ripped cherry limeade	0	0	0	0					-		6		0842595102642	scoop:6

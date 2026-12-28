@@ -7,21 +7,21 @@ Brets Chips Tajine au poulet	527	6.4	51	32	2.9	4.8	2.7	400	4		30		3497917004226
 Les légumes cuisinés Tajine De Légumes	88	2	5.4	5.7	3.6	3.7	0.7	160	3		250		3270160873210
 Fleury Michon Tajine de poulet	98	5.4	13	2.4	4.5	1.2	0.5	240	4		300		3302740103308
 Tajine de légumes aux épices douces d'aucy 380g	63	1.9	7.1	2.4	5.1	2.7	0.5	232	4				3017800516959
-Snak Club Tajin Watermelon Rings	333	0	86.7	0	50	0	0	1000	-		30		0087076516109
+Snak Club Tajin Watermelon Rings	333	0	86.7	0	50	0	0	1000	-		30		0087076516109	piece:7.5
 Taj Mahal Chana Masala	160	6.4	18.4	6.4	3.2	4.8	2.4	275	3		125		0059443600063
-Tajubo Sour Blue Raspberry Sour String	377	3.3	86.7	3.3	63.3	0	3.3	0	4	133 171 296 330 420	30		0060631928371
+Tajubo Sour Blue Raspberry Sour String	377	3.3	86.7	3.3	63.3	0	3.3	0	4	133 171 296 330 420	30		0060631928371	piece:1
 Taj Mahal Baingan bharta	104	3.2	8.8	7.2	4	3.2	0.8	280	3				0059443600025
-Taj Mahal Pav Bhaji	128	7.2	5.6	8	1.6	4	2.4	376	3		125		0059443600094
+Taj Mahal Pav Bhaji	128	7.2	5.6	8	1.6	4	2.4	376	3		125		0059443600094	cup:250
 Tajine de poulet	103	6.9	10.9	4	1.1		0.4	140	-				0627788000123
 Tajin apple rings	333	0	86.7	0	50	0	0	1000	-				0087076806118
 Snack Club Tajin Crunchy Peanuts	533	16.7	30	36.7	13.3	6.7	8.3	600	-		30		0087076817398
-Snak Club Tajin chili & lime gummy bears	357	0	85.7	0	50			1000	-		28		0087076359065
+Snak Club Tajin chili & lime gummy bears	357	0	85.7	0	50			1000	-		28		0087076359065	pack:28
 Tajin Chili & Lime Peanuts	533	23.3	16.7	46.7	3.3	6.7	6.7	1200	3	330	30		0052679420320
-Tajín Mild hot sauce with lime	0	0	0	0	0		0	2200	4	202 211 260 330 415	5	1	0633148100129
-Mission Tostadas with tajin	500	8.3	62.5	25	0	8.3	4.2	417	4	330 466	24		0073731700068
+Tajín Mild hot sauce with lime	0	0	0	0	0		0	2200	4	202 211 260 330 415	5	1	0633148100129	tsp:20
+Mission Tostadas with tajin	500	8.3	62.5	25	0	8.3	4.2	417	4	330 466	24		0073731700068	tostada:8
 Snak Club Tajin chili & lime peach rings	367	0	86.7	1.7	53.3		0	933	4	102 110 129 171 296 297 330 334			0087076646479
-Go Mitre Tajin Snack Bites	346	7.7	69.2	3.9	38.5	7.7		308		306 330	13		0750302636413
-Snak Club Tajin Peach Rings	333	0	83.3	0	50	0	0	767	4	102 110 129 297 330	30		0087076806477
+Go Mitre Tajin Snack Bites	346	7.7	69.2	3.9	38.5	7.7		308		306 330	13		0750302636413	pack:13
+Snak Club Tajin Peach Rings	333	0	83.3	0	50	0	0	767	4	102 110 129 297 330	30		0087076806477	ring:7.5
 Snak Club Tajin Toasted Corn, Chili & Lime	500	6.7	66.7	20		6.7		1900		330	30		0087076646431
 7-Eleven Mango w/ Tajin	58	0.6	14.6	0.3	13.5	1.8	0	111	-				0052548728151
 Snak club with tajin watermelon rings	344	0	87.5	0	56.2	0	0	812	-				0087076646103
@@ -29,7 +29,7 @@ Tajin gummy bears	333	0	86.7	0	50	0	0	0	-		30		0087076809065
 snak club Tajin Mango Rings Chile Lime Seasoned	300	0	83.3	0	50	0	0	900	4	102 297 330 331	30		0087076809041
 Mango with tajin	60	0	16	0	14		0	210	4	330 415			0041548262116
 Snak Club Tajin Toasted Corn	500	6.7	66.7	23.3		6.7	1.7	1433	-		30		0087076216436
-Snak Club Tajin peanuts	533	23.3	10	46.7	3.3	6.7	6.7	1200	-		30		0087076516406
+Snak Club Tajin peanuts	533	23.3	10	46.7	3.3	6.7	6.7	1200	-		30		0087076516406	cup:120
 Tostadas con/with tajin	500	8.3	62.5	25	0	8.3	4.2	417	4	330 466			0048564600021
 Tajima Farms Waygu Ground Beef	295	17.9	0	25	0	0	8.9	58	-		112		0647086001356
 Seffon Farms Tajin Chili & Lime Pistachios	567	20	30	46.7	6.7	10	26.7	1570	-		30		0343250060944
@@ -43,15 +43,15 @@ Taj Amla Candy Sweet	400	1.6	90	1	76	8	0	35	-		20		0788364447869
 Taj Original Paratha	324	6.3	43.8	13.8	3.8	2.5	7.5	440	3	500	80		5017079000829
 Taj Mahal Dal makhani	144	5.6	12	8	3.2	4.8	4.8	408	-		125		0059443600070
 Taj Mahal Flavour Of India Spinach dal	176	6.4	14.4	9.6	4	4	5.6	528	-		125		0059443600018
-Tajubo Sour String Gummies	377	3.3	86.7	3.3	63.3	0	3.3	0	-		30		0060631928395
+Tajubo Sour String Gummies	377	3.3	86.7	3.3	63.3	0	3.3	0	-		30		0060631928395	piece:1
 Tajubo Soy’s String	377	3.3	86.7	3.3	63.3	0	3.3	0	-		30		0060631933023
 President's Choice Tajine marocain	56	0.8	7.2	3.2	2.4	0.8	0.3	608	-				0060383041892
 Taj Mahal Dal tadka	136	6.4	16.8	4.8	0	4	1.2	440	-		125	1	0059443600032
 Taj Mahal Loose Leaf Black Tea	0	0	0	0	0	0	0	0	-				0068400612223
 Taj Mahal Navratan Korma Vegetable Medley in a Creamy Sauce	96	4	10.4	4	4.8	1.6	2	200	-		125		0059443600100
-Taj Mahal Organic White Basmati Rice	356	6.7	80	1.1	0	0	0	0	-		45		0059443915112
+Taj Mahal Organic White Basmati Rice	356	6.7	80	1.1	0	0	0	0	-		45		0059443915112	cup dry:180
 Tajin Fruity Chamoy	0	0	0	0				2400	-		5	1	0633148104028
 Tajine aux fruits séchés	130	4	23.7	3	4		0.3	207	-				0776239010539
-Tajubo Gummy Bites	353	1.5	86.7	0				0	-		60		0060631931852
-Tajubo Sour Strawberry	377	3.3	86.7	3.3	63.3	0	3.3	0	-		30		0060631928418
+Tajubo Gummy Bites	353	1.5	86.7	0				0	-		60		0060631931852	paque:60
+Tajubo Sour Strawberry	377	3.3	86.7	3.3	63.3	0	3.3	0	-		30		0060631928418	piece:1
 Tajine qui taquine de keftas	102	8.4	5.6	5.6	2.8		1.9	153	-				0627843985907

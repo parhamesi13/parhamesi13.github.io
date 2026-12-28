@@ -2,13 +2,13 @@ Null Dark Chocolatey Cranberry	520	16	46	34	36	8	8	40			50		0626394319902
 Null Sweet apple cider	40	0	9.6	0	8.8	0	0	20		202			0775462000225
 Null Bouillon poulet	4	0.4	0.4	0	0.4	0.7	0	308	4	414			0060383216191
 Null Toast melba huile d'olive et romarin	160	0	31	2	2		0.3	96					0056951420459
-Null Restaurant Style Drive-Thru Fries Thin Cut	188	2.4	25.9	9.4		2.4	0.6	518	4	175 450	85		0056210255525
+Null Restaurant Style Drive-Thru Fries Thin Cut	188	2.4	25.9	9.4		2.4	0.6	518	4	175 450	85		0056210255525	piece:2
 Null Base de poulet rôti	250	16.7	33.3	0	16.7	0	0	5833	4				0098308242147
 Null Cheddar doux	400	23.3	6.7	30	0		26.7	500					0064786003419
 Null French vanilla premium ice cream	122	0.6	16.7	5.6	9.4	0	4.1	22	4	175 202 407 410 412 466 471	180		0062942000227
 Null Garden blend	20	0.4	3.6	0	3.2	0.8	0	192	4				0059749891240
-Null Heritage thick sliced bacon	381	9.5	0	38.1			28.6	1286	4	250 316	42		0059620726722
-Null Juicy Jumbos Original Weiners	333	12	4	29.3	4	0	9.3	867	4	250 262 316 326	75		0062000158068
+Null Heritage thick sliced bacon	381	9.5	0	38.1			28.6	1286	4	250 316	42		0059620726722	slice:42
+Null Juicy Jumbos Original Weiners	333	12	4	29.3	4	0	9.3	867	4	250 262 316 326	75		0062000158068	wiener:75
 Null Potato Gnocchi	154	5	37	0.4	1		0	210	4	200 270 471			0779921116113
 Null Pépites de chocolat mi-sucrés	533	6.7	66.7	26.7	46.7		16.7	0	4	322			0060383652050
 Null Salsa Extra Chunky Hot	33	1.7	8.3	0	5	1.7	0	300	3	330	60		0060383701857
@@ -20,11 +20,11 @@ Null Classic Original Recipe Iced Tea Powder	407	0	100	0	96.3				4	330	375		0066
 Null Original	325	2.5	75	0	2.5		0	62	4	102 110 129 133 171 270 296 297 325 330 331 350 420 422 428 440 901 903 905 905a 905b	40		0771665164863
 Null Popsicle	94	0	22.9	0	14.6		0	0	4	296 330 410 412		1	0058779616427
 Null Vh Sweet & Sour	170	0	43	0	37		0	200	4			1	0058744151236
-Null Turtles	529	5.9	58.8	29.4	50	2.9	11.8	162	4	322	34		0059800504669
+Null Turtles	529	5.9	58.8	29.4	50	2.9	11.8	162	4	322	34		0059800504669	morceaux:17
 Null Ailes de poulet	200	17	2	13			4	690			100		0850715000037
-Null All-Purpose Flour - Enriched And Pre-Sifted	367	13.3	76.7	0	0	3.3	0	0	1	1100 928	30		0060383013752
+Null All-Purpose Flour - Enriched And Pre-Sifted	367	13.3	76.7	0	0	3.3	0	0	1	1100 928	30		0060383013752	cup:120
 Null Amandes enrobées de chocolat	560	8	56	32	48		16	40	4	322 414 904			0059749970105
-Null Caramilk Ice Cream Bar	275	2.5	32.5	15	28.8	1.2	11.2	156	4	150a 1520 202 330 331 407 410 440 466 471	80	1	0055000382472
+Null Caramilk Ice Cream Bar	275	2.5	32.5	15	28.8	1.2	11.2	156	4	150a 1520 202 330 331 407 410 440 466 471	80	1	0055000382472	bar:80
 Null Chipotle Ranch Dressing	467	1	10	46.7	3.3		3.3	350	4	160c 202 211 330 338 415	30	1	0060383144913
 Null Chocolate Chez	424	6.1	81.8	7.6	27.3	3	0.9	606	4	175 306 433 452			0065633475861
 Null Chunky Blue Cheese	467	3.3	0	46.7	0	0	3.3	800				1	0062287112029
@@ -36,18 +36,18 @@ Null Parkay	600	0	0	70	0	0	15	600			10		0068200701226
 Null Sauce vin rouge et fines herbes	48	1.6	8	1.2	4.8		0.2	304	3	330			0057000330170
 Null Signature Italian Dressing	267	1.3	6.7	26.7	6.7	0	5	1800			30	1	0070200837799
 Null Tomate séchées au soleil	64	1.6	7.2	3.2	4	1.6	0.4	384		330			0057000330118
-Null Une selection de chocolats noir	516	3.2	54.8	29	48.4	3.2	16.1	0			31		0074540891435
-Null Fully Cooked BBQ Pork Back Ribs	250	23.6	5	15	5	0.7	5.7	257			140		0623798008821
+Null Une selection de chocolats noir	516	3.2	54.8	29	48.4	3.2	16.1	0			31		0074540891435	piece:15.5
+Null Fully Cooked BBQ Pork Back Ribs	250	23.6	5	15	5	0.7	5.7	257			140		0623798008821	cup:280
 Null Barista oat	52	1.2	10	0.8	6.8	0.4	0.1	4			250	1	8436586781071
 Null Tomato Sauce Onions, Herbs & Spices	83	1.7	16.7	0.3	5		0	467					0058807390749
-Null Avoine et raisins secs	421	5.3	68.4	15.8	36.8	5.3	3.9	355	4	175 500	38		0061483010191
+Null Avoine et raisins secs	421	5.3	68.4	15.8	36.8	5.3	3.9	355	4	175 500	38		0061483010191	cookie:38
 Null BBQ fumé au bois de pommes	540	8	58	30	4		3	440	4				0060410053218
 Null Biscuits	333	3.7	74.1	1.1	18.5		0	778	4	415 450			0628305000299
 Null Buffles au gratin	540	8	52	34	2		4	600	4	412 414			0060410047286
-Null Butter Chicken Cooking Sauce	135	0	12	10	6	2	4.5	390	4	160c 175 270 330	200		0069276130149
+Null Butter Chicken Cooking Sauce	135	0	12	10	6	2	4.5	390	4	160c 175 270 330	200		0069276130149	package:200
 Null Cheez puffs jalapeno	536	7.1	53.6	35.7	3.6	3.6	3.6	679	4	160b 175 270			0070617004715
 Null Croquant	567	5.6	55.6	35.6	2.2		5	878	4	270 330 621			0060410018750
-Null Main st bistro roasted garlic mashed potatoes	97	3.2	16.9	2	0.8	1.6	1.2	395	4	202 330	124		0071117612660
+Null Main st bistro roasted garlic mashed potatoes	97	3.2	16.9	2	0.8	1.6	1.2	395	4	202 330	124		0071117612660	cup:248
 Null Montreal Smoked Meat	210	16	6	13	3	0	6	780		250 262 316	100		0882756681647
 Null Nature's Seasons	0	0	0	0	0	0	0	30909		552			0066010070365
 Null Pogo	240	8	28	10.7	1.3	2.7	2.7	867	4	175 250 262 316			0069192000151
@@ -56,7 +56,7 @@ Null Sriracha	33	0.3	6.7	0.3	6.7		0.3	1467	4	202 211 415			0628176089515
 Null Vinaigrette et trempette Ranch Façon maison	400	2	6.7	40	6.7		3.3	767	4	270 407 410 412 415			0077661115985
 Almond Breeze Null	17	0.4	0.4	1.5	0	0.4	0.4	50	4	322 418	240	1	0041570089767
 Null Belgian Choc	369	12.4	53	8.3	43	0	5.2	1080	4	322 340 415 472e 529 551 951			7612100054017
-Null Rice Paper	353	1.5	83.8	0				706			68		0779139094081
+Null Rice Paper	353	1.5	83.8	0				706			68		0779139094081	piece:13.6
 Null Arachides jumbo en écale	580	24	22	50	4	8.6	8	0	1				0064210009536
 Null Beef broth	4	0.8	0.4	0	0.4		0	328	4	150 150c			0055742549829
 Null No Name Marble Cheese Stick	286	28.6	0	16.7			9.5	571	4	160b	21		0060383736804
@@ -72,13 +72,13 @@ Null Chocolate fondue	540	6	62	32	58		18	90	4	322			0055266501044
 Null Corn relish	133	2	33.3	0	20		0	533	4	102 433			05947407
 Null Cream cheese	333	6.7	6.7	33.3	6.7		20	267	4	202 400 405 407 410 412			0057726001910
 Null Creamfirst vanilla ice cream	133	1.6	14.4	7.4	12.8	0	4.8		4	160b 407 412 433 466			0060383113148
-Null Dark Chocolate Cranberries	460	2	74	18	60	6	12		4	322 414	50		0060383216962
+Null Dark Chocolate Cranberries	460	2	74	18	60	6	12		4	322 414	50		0060383216962	cup:200
 Null Fondue Chinoise	250	16.7	50	0	16.7		0	11000	4	330 415 627 631			0066200018719
 Null Frozen yogurt caramel pecan crunch	106	1.6	19.1	2.7	14.4		1.3	64	4	150c 322 331 407			0060383865955
-Null Light tex mex shredded cheese	300	26.7	3.3	20			13.3	800			30		0628915787290
+Null Light tex mex shredded cheese	300	26.7	3.3	20			13.3	800			30		0628915787290	cup:90.9
 Null Mélange a pain au banane	371	2.9	85.7	2.9	42.9		0.6	543	4	414 415 500 541			0041449474878
 Null Orange maison jus de raisin	44	0	10.8	0	10.4		0	16	4	175 330 331			0068980275177
-Null Pea Pops Dill Pickle Pow	357	25	60.7	5.4	0	23.3	0.7	500		296 330	30		0679339000311
+Null Pea Pops Dill Pickle Pow	357	25	60.7	5.4	0	23.3	0.7	500		296 330	30		0679339000311	cup:90.9
 Null Riz brocoli et fromage	356	8.9	73.3	3.3	2.2		2.2	911	4	160b 270			0058496443481
 Null Rolo Hide me Eggs	500	4.5	63.6	25	56.8	2.3	15.9	102	4	322 330 500			0059800505420
 Null Salsa douce	40	2	8	0	4		0	720		330			0046000853246

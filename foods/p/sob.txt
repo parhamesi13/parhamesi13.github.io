@@ -1,19 +1,19 @@
 L'ILLA Especialidades Sobrasada Picante	590	7.6	4.9	60	0	0	22	1160	4	252 301 325			8412450000028
 Nissin SOBA Classic	213	5.4	26.1	9.7	4.6		4.5	760	4	150c 306 330 451 500 621 635	90		5997523313111
 Compliments Perogies • Sobeys Potato Cheddar Cheese	150	5	30	1.5	4	2	0.3	290	4	160b	90		0055742377781
-T&T • Uncle T Food • Loblaws Buckwheat Soba Noodles	353	10.6	71.8	1.2	0.8	4.7	0.4	459	3		85		0776703261788
+T&T • Uncle T Food • Loblaws Buckwheat Soba Noodles	353	10.6	71.8	1.2	0.8	4.7	0.4	459	3		85		0776703261788	package:340
 Compliments • Sobeys Raw Honey, Unpasteurized	300	0.5	80	0	80	0	0	0	2		20		0055742553321
 Nissin Foods Kft Soba Wok Style	206	5.9	25.8	8.3	4.4	0	3.6	511	4	306 330 451 500 621 635	90		5997523315511
-Compliments • Sobeys Large Free-Range Chicken Eggs	152	12.4	1	10.5	0	0	3.3	124	1		105		0055742561999
+Compliments • Sobeys Large Free-Range Chicken Eggs	152	12.4	1	10.5	0	0	3.3	124	1		105		0055742561999	large egg:52.5
 Cup Noodles Soba Wok Style - Chilli	208	5.5	27.3	7.9	5.7	0	3.6	480	4	150c 306 330 451 500 621 635	92		5997523315535
 Hakubaku Organic Soba	344	12.2	67.8	1.1	2.2	1.1	0	0	1		90		0837328001026
-Sobisk Cheddar Cheese Crackers	464	10.7	67.9	14.3	3.6	3.6	7.1	679	-		28		0810121150290
+Sobisk Cheddar Cheese Crackers	464	10.7	67.9	14.3	3.6	3.6	7.1	679	-		28		0810121150290	cracker:1
 Missing Soba Wok Style	198	4.2	24.8	8.5	2.8		4	480	4	150c 306 412 451 500 501 621 635	240		5997523324278
 Compliments • Sobeys 12 Medium Organic Free-Range Eggs, Brown	143	12.1	1.1	9.9	0	0	3.3	126			91		0055742506327
 Compliments • Sobeys Cranberry juice 100%, Organic, from concentrate	32	0	8	0	4.4	0	0	10	1		250	1	0055742511369
-Compliments • Sobeys 12 Extra-Large Eggs	147	12.1	0.9	10.3			3.4	121			116		0055742357516
+Compliments • Sobeys 12 Extra-Large Eggs	147	12.1	0.9	10.3			3.4	121			116		0055742357516	egg:58
 Compliments • Sobeys Cocoa	400	20	60	20	0	20	10	0	1	501	5		0055742358902
-Sapporo Ichiban Chow Mein Yaki Soba Japanese Style Noodles	471	8.8	63.7	20.6	4.9	4.9	9.8	853	-		102		0076186070083
+Sapporo Ichiban Chow Mein Yaki Soba Japanese Style Noodles	471	8.8	63.7	20.6	4.9	4.9	9.8	853	-		102		0076186070083	package:102
 Blue Dragon Dried Soba Noodles	353	11.8	74.1	1.2	14.1	3.5	0.4	400	-				0672774106198
 Nissin Big Soba Wok Style	180	5.6	25.5	8.2	4.1	3	3.6	3280	4	621	100		5997523315818
 Nissin Cup Noodles Soba Wok Style Teriyaki	204	5.5	26.3	8.1	4.1		3.7	600	4	150a 306 451 500 621 635	180		5997523315559
@@ -24,7 +24,7 @@ Soban Premium orange chicken puffs	500	3.3	56.7	30	3.3	0	3.3	1667	4	150c 160c 26
 Sobisk Peanut Butter Sandwich Cookies	500	7.1	71.4	21.4	28.6	0	7.1	286	4	150 322 500 503	14		0810121151235
 Cidrines Pan Sobao Sweet Bread	304	10.7	57.1	2.7	8.9	1.8	0.9	500	4	472e 920	56		0013421001204
 Sobisk Duplex Sandwich Cookie	504	6.3	69.3	18.9	25.2	0	12.6	157			16		0810121150504
-Nissin Soba Chili	208	5.5	27.3	7.9	5.7		3.6	472	4	150c 306 330 451 500 621 635	92		5997523312176
+Nissin Soba Chili	208	5.5	27.3	7.9	5.7		3.6	472	4	150c 306 330 451 500 621 635	92		5997523312176	kop:92
 Compliments • Sobeys Large Eggs	132	9.4	1.9	9.4	0.3	0	2.8	125	1		53		03260100
 Compliments • Safeway / Sobey’s Garlic Hummus	200	6.7	20	11.7	0	3.3	1.7	533	4		30		0055742566178
 Compliments • Sobeys Original Complete Pancake & Waffle Mix, Just add water	400	10	73.3	6.7	13.3	3.3	1.7	800	4	341 500 541	30		0055742515268
@@ -32,68 +32,68 @@ Compliments • Sobeys Unsweetened Apple Snack	60	0.3	12.4	0	11	1	0	0	1		113		00
 Compliments • Sobey’s / Safeway Avocado chunks, Frozen	167	3.3	10	15	0	6.7	3.3	7			30		0055742550672
 Compliments • Sobey’s / Safeway Tomato Paste	67	3.3	16.7	0	10	3.3	0.1	7	1	330	30	1	0055742374605
 Compliments • Sobey’s Brussels Sprouts, frozen	35	3	7	0	2	3	0	15	1		85		0557420510416
-Sempio • Canada Six Fortune Buckwheat Soba Noodles	352	8.8	75.8	1.1	0	1.1	0	1044	3		91		8801005560511
+Sempio • Canada Six Fortune Buckwheat Soba Noodles	352	8.8	75.8	1.1	0	1.1	0	1044	3		91		8801005560511	bundle:91
 Nissin Soba Noodles Duck	203	4.4	25.7	8.8	4.1		3.3	452	4	150a 306 330 451 500 621 635	87		5997523315757
 Complements • Sobeys 12 Large Eggs, brown	132	11.3	1.9	9.4	0	0	2.8	123	1				0055742357530
 Compliments (Sobeys brands) Dill Pickles / Cornichons à L'aneth	5	0.1	1	0		2.5		600			40		0055742356106
 Compliments • Sobeys Roast Garlic-Topped Hummus	233	6.7	13.3	16.7	0	3.3	1.7	450	3	330	30		0055742566208
-Sober Carpenter Blonde Ale Non-alcoholic Craft Beer	13	0	2.7	0	2.3	0	0	4	4		473	1	0854531000417
+Sober Carpenter Blonde Ale Non-alcoholic Craft Beer	13	0	2.7	0	2.3	0	0	4	4		473	1	0854531000417	can:473
 Assi Organic soba	357	12.5	69.6	1.8	0	2.7	0	0	1		56		0081652086987
 Compliments • Sobeys 12 Medium Eggs, white	143	12.1	1.1	13.2	0	0	3.3	126	-				0055742357493
 Hakubaku Soba	344	12.2	67.8	1.1	2.2	1.1	0	0	-				0837328003020
-Sobeys 100% whole Wheat bread	271	12.9	48.6	4.3	2.9	8.6	0.6	371	-		70		0215561202392
-Sobeys Oatmeal Raisin Cookie	452	6.5	71	16.1	35.5	3.2	8.1	403	-		31		0285212105990
-Sobeys White Panini Buns	225	8.8	42.5	1.9	1.2			462	-		80		0237652104699
-Sobeys Whole Wheat Bread	271	12.9	48.6	4.3	2.9	8.6		371	-		70		0215561602994
+Sobeys 100% whole Wheat bread	271	12.9	48.6	4.3	2.9	8.6	0.6	371	-		70		0215561202392	slice:35
+Sobeys Oatmeal Raisin Cookie	452	6.5	71	16.1	35.5	3.2	8.1	403	-		31		0285212105990	cookie:31
+Sobeys White Panini Buns	225	8.8	42.5	1.9	1.2			462	-		80		0237652104699	bun:80
+Sobeys Whole Wheat Bread	271	12.9	48.6	4.3	2.9	8.6		371	-		70		0215561602994	slice:35
 Sobeys Raw Pork Chops	120	24	0	2.5	0	0	1	55	-				00049289
 Hakubaku Organic Soba Noodles	355	11.8	70.2	1.8	0	3.1	0	920	3		90		0837328000029
 Lotus Foods Organic Buckwheat & Brown Rice Soba Rice Noodles	357	10.7	76.8	1.8	1.8	3.6	0	0	1		57		0708953641058
 King Soba Organic Buckwheat Ramen Noodles	320	12.9	70	2.9	2.9	10	0.7	14	1		70		0619286609076
 Bibigo SOBABA Crunchy Glazed Chicken	235	15.9	22.9	13.2	6.2	0.9	2.2	529	4	160c 415 450	113		0807176540701
-King Soba Organic 100% Buckwheat Noodles	340	12	76	3	2	10	0.6	10	1		50		0619286608000
+King Soba Organic 100% Buckwheat Noodles	340	12	76	3	2	10	0.6	10	1		50		0619286608000	of package:250
 Hakubaku Organic Cha Soba Noodles	353	10.7	71.4	0.9	0	3.6	0	0	1		56		0837328000067
 Simply Asia Japanese style soba noodles	339	12.5	71.4	1.8	3.6	5.4	0	518	4	401 500	56		0854285000084
 Granvita Hojuelitas sobre vainilla	429	10.9	58.1	17.1	5.5	8.5	4.4		-		11		0094331036890
-Sobisk Peanut Butter On Cheese Sandwich Crackers	521	12.5	58.3	25	8.3	4.2	8.3	900	-		24		0810121151440
-Soban Korean Pantry Korean sweet & spicy puffs	506	3.3	63.3	26.6	3.3	1.9	11.6	341	4	160c 330 621 635 951	30		0818562022893
-Nissin Foods Kft Soba Wok Style Teriyaki	198	4.4	25.1	8.3	2.6		4.1	551	4	306 412 451 500	240		5997523329051
+Sobisk Peanut Butter On Cheese Sandwich Crackers	521	12.5	58.3	25	8.3	4.2	8.3	900	-		24		0810121151440	pack:24
+Soban Korean Pantry Korean sweet & spicy puffs	506	3.3	63.3	26.6	3.3	1.9	11.6	341	4	160c 330 621 635 951	30		0818562022893	cup:15
+Nissin Foods Kft Soba Wok Style Teriyaki	198	4.4	25.1	8.3	2.6		4.1	551	4	306 412 451 500	240		5997523329051	pack as prepared:240
 Itsu Soba Noodles	101	3.6	20	0.5	0.2	1.6	0.1	59	3		174		5060262489956
-Bramwells Express BRAMWELLS Soba EXPRESS Noodle CLASSIC TA	177	4.2	23.9	6.7	2.7	2.4	3	291	4	150a 160c 202 211 412 466 500 635	190		4061463098863
+Bramwells Express BRAMWELLS Soba EXPRESS Noodle CLASSIC TA	177	4.2	23.9	6.7	2.7	2.4	3	291	4	150a 160c 202 211 412 466 500 635	190		4061463098863	pot:190
 Yutaka Soba Noodles	350	15	69	0.7	5.9	4.6	0.1	480	3				5014276700828
 King Soba Organic vermicelli noodles	351	7.2	71.9	2.8	0.8	4.6	0.6	8	1				0619286901019
 King Soba Organic Brown Rice Ramen	351	7.2	71.9	2.8	0.8	4.6	0.6	8	1		100		0619286609069
 Sobisk Chicken Flavored Crackers	467	6.7	66.7	16.7	13.3	3.3	10	487	4	223 330 341 500 503 621 627 631	30		0810121150306
 King Soba Pumpkin, Ginger & Rice Noodles	345	7.2	70.3	2.7	2	4.6	0.6	8	1		54		0619286609007
-Shirakiku Japanese style noodle chuka soba	357	12.5	75	0.9	1.8	3.6	0	54	3		56		0074410450557
+Shirakiku Japanese style noodle chuka soba	357	12.5	75	0.9	1.8	3.6	0	54	3		56		0074410450557	package:112
 Assi Soba Weizennudeln mit Buchweizen	364	10.9	76.4	1.8	1.8	1.8	0.9	927	3		55		0081652083085
 Eden Organic Spelt Soba Pasta	364	16.4	67.3	2.7	1.8	5.5	0	218			55		0024182210576
 Roland Organic Buckwheat Soba Noodles	333	7.7	72.4	1.6	9.6	0	0.3	1050	3		156		0041224723108
 Blue Dragon Soba Noodles	357	12.5	75	0.9	1.6	6.8	0.3	393	3		56		0711464019377
 King soba, chilli miso ramen	350	7.5	71.2	3.8	5	1.2	0.6	294	3		80		0619286609045
-Sobisj Thin Vegetable Baked Snack Crackers	467	6.7	66.7	16.7	10	3.3	6.7	563	4	341 500	30		0810121150283
+Sobisj Thin Vegetable Baked Snack Crackers	467	6.7	66.7	16.7	10	3.3	6.7	563	4	341 500	30		0810121150283	cracker:2
 Sobisk Cheddar Cheese Cracker	452	12.9	66.7	15.7	3.8		7.1	667	4	160c 341 500 503			0852704005153
 Wei chuan organic korean buck wheat soba	351	12.3	73.7	0.9	0	0	0	421	3		57		0072869230973
 King Soba Organic pad thai noodles	358	9.1	78.2	1.8	1.8	1.8	0.4	0	3		55		0619286901002
 Panaderia Pan Del Cielo Pan Sobao	268	8.9	53.6	1.8	7.1	1.8	0.9	357	3		56		0649241893981
-Koyo Organic Soba Asian Pasta	355	11.8	73.7	1.3	4	2.6	0	395	3		76		0813551001101
-Sobe, fruit strip snacks, mango, pineapple	321	0	78.6	0	64.3	7.1		36	4	440 901 904	14		0000790100027
-Sobisk Thin Wheats	467	10	66.7	20	10	6.7	10	497	4	100 223 322 500	30		0810121150276
+Koyo Organic Soba Asian Pasta	355	11.8	73.7	1.3	4	2.6	0	395	3		76		0813551001101	bundle:76
+Sobe, fruit strip snacks, mango, pineapple	321	0	78.6	0	64.3	7.1		36	4	440 901 904	14		0000790100027	pack:14
+Sobisk Thin Wheats	467	10	66.7	20	10	6.7	10	497	4	100 223 322 500	30		0810121150276	cracker:2
 Haio Japanese style buckwhaet noodles zaru soba	390	12	85	0	5	8	0	1490	-		100		0846034000063
 Wegmans Soba noodles	339	12.5	67.9	1.8	1.8	1.8	0	0	-				0077890462102
 Bramwells Soba Noodles Chilli Flavour	165	4.3	21.4	6.4	1.1	2.3	3	1	-		190		4061463098887
-Soban Korean Pantry Gourmet Ramen Topper	300	20	70	0	30	20		1600	-		10		0818562022930
-Shirakiku Noodle zaru soba	367	13.3	74.4	1.1	4.4	0	0	567	-		90		0074410411091
+Soban Korean Pantry Gourmet Ramen Topper	300	20	70	0	30	20		1600	-		10		0818562022930	tbsp:5
+Shirakiku Noodle zaru soba	367	13.3	74.4	1.1	4.4	0	0	567	-		90		0074410411091	bundle:90
 Tororo Soba Noodle	339	12.5	69.6	1.8	0	3.6	0		-		56		4904603113296
 Trader Joe's Soba stir fry	98	3.7	17.1	1.8	4.9		0	280	-				00628860
-Soban Korean Pantry Ramen Crunch	507	7.1	64.3	25	3.6	7.1	10.7	671	-		28		0818562023265
+Soban Korean Pantry Ramen Crunch	507	7.1	64.3	25	3.6	7.1	10.7	671	-		28		0818562023265	pouch:28
 Haeng Soban Kimchi Fried Rice Lunch Box	200	2.8	29.4	8.1	0.6	2.2	1.2	312	-		320		8809199650506
 Paul Söbbeke Bio-Koghurt	102	4.7	13.3	3	13.3	0.2	2		-		250		12278620
 Senbird Tea Sobacha Buckwheat Tea	0	0	0	0	0	0		0	-		250	1	0715706112734
 Sobeys Tortilla	295	8.2	49.2	7.4					-		61		0055915990144
-Sobisk Cheddar Cheese On Cheese Sandwich Crackers	521	8.3	62.5	25	8.3	4.2	12.5	867	-		24		0810121151457
-Sobisk Mini Peanut Butter Chocolate Chip Cookies	476	4.8	71.4	19	28.6	4.8	9.5	333	-		21		0810121152362
+Sobisk Cheddar Cheese On Cheese Sandwich Crackers	521	8.3	62.5	25	8.3	4.2	12.5	867	-		24		0810121151457	pack:24
+Sobisk Mini Peanut Butter Chocolate Chip Cookies	476	4.8	71.4	19	28.6	4.8	9.5	333	-		21		0810121152362	pack:21
 Sukina Soba	320	10	66	1.5		2.5			-		50		12178623
-Bramwells Express BRAMWELLS Soba EXPRESS Noodles YAKITORI FLAVOUR	169	3.8	22.3	6.9	1.6	1.2	2.8	207	4	100 150a 160c 202 211 270 412 466 500 621 635	173		4061463099143
+Bramwells Express BRAMWELLS Soba EXPRESS Noodles YAKITORI FLAVOUR	169	3.8	22.3	6.9	1.6	1.2	2.8	207	4	100 150a 160c 202 211 270 412 466 500 621 635	173		4061463099143	pot:173
 Cup Noodles Big Soba Yakitori Chicken	212	5.1	25.7	9.3	4.3		3.8	590			230		5997523315870
 Nissin Soba Cup Noodles Sukiyaji Beef	220	4.6	24.9	10.7	4.3	2	4.8	760	4	150a 306 330 451 500 621 635	100		5997523313210
 Obento Soba Noodles	171	6	36	0.8	0.9	1	0.2	320	-		180		9310432003502
@@ -104,544 +104,544 @@ Sobey's Spinach and Cheese Samosa	275	7.5	32.5	15	0	2.5	3.8	450	-		40		006278105
 Maggi Sopa Sabor Costilla con Fideos Sobre	19	0.5	3.8	0.2	0.3		0.1	359	-		212		7613030612247
 Sobeys San Fran Sourdough Bread	229	10	42.9	2.1	1.4		0.7	443	4	1100 1102 1104 1400 270 297 491	70		0259252104695
 Coles Soba Noodles	161	6.2	29.9	1.1	0.5	2.8	0.5	82	-		200		9348372607085
-Sobey's Sour Bud Bites	316	0	78.9	0.8	52.6	0	0	16	-		38		0064777119914
+Sobey's Sour Bud Bites	316	0	78.9	0.8	52.6	0	0	16	-		38		0064777119914	piece:3.2
 Sobeys Extra Lean Ground Beef	160	20	0	9	0	0	4	65	-		100		0212477709847
 Sobeys Extra Lean Ground Beef- Family Size Raw	160	20	0	9	0	0	4	65	-		100		0212472021470
 Sobeys Greek Yogurt With Mix Berry Parfait	136	6.7	21.8	3	12.9	2	2	32	-		403		0246071904506
 Sobeys Lean Ground Beef	220	19	0	15	0	0	6	65	-		100		0211665308640
-Sobeys Raisen Bread	300	10	58.6	2.9	18.6	4.3	0.4	400	-		70		0289899804993
+Sobeys Raisen Bread	300	10	58.6	2.9	18.6	4.3	0.4	400	-		70		0289899804993	piece:35
 Sobeys Rice flour	367	6.7	80	1.3	0	3.3	0	0	-		30		0061925652163
 Soba Asia Food Nudeln	340	14	69	2	0.5		0.2	1160	-				4969673007869
-Sobeys 14-Inch Hawaiian Pizza	214	11.2	27	6.5	4.2	1.9	3.7	586	-		215		0226306813995
+Sobeys 14-Inch Hawaiian Pizza	214	11.2	27	6.5	4.2	1.9	3.7	586	-		215		0226306813995	pizza:860
 Sobeys Cheese Pizza	245	12.5	28	9	3		5.5	645	-		200		0288781212991
-Sobeys Chipotle Chicken Take And Bake Pizza	230	8.8	31.3	7.4	7.4	1.4		493	-		217		0291918813992
+Sobeys Chipotle Chicken Take And Bake Pizza	230	8.8	31.3	7.4	7.4	1.4		493	-		217		0291918813992	pizza:868
 Sobeys Chocolate Boston Cream Donut	333	5	43.3	15	15		6.7	367	-		120		0289138804999
 Sobeys Deluxe Pizza 14in	223	11.2	26	7.9	3.3	1.9	4.2	600	-		215		0288214212994
 Sobeys Honey Glazed Donut	338	6.2	45	15					-		80		0289090105998
-Sobeys Meat Lovers Pizza	266	14	25.2	11.9	2.7	1.8	6.1	755	-		222		0271630212990
-Sobeys All Butter Croissant	381	7.9	46	19	6.3	1.6	9.5	508	-		63		0241646907005
-Sobeys Chicken Ceasar Wrap With Bacon	287	11.3	32	12	1.3		4	573	-		150		0217569906791
-Sobeys Guacamole Layered Dip	133	3.3	6.7	10	3.3	3.3	5		-		30		0222193706839
-Sobeys Ready Meat Lover Pizza	252	13.1	25.2	10.8	2.7	1.8	5.4	730	-		222		0271630010992
-Sobeys San Francisco Style Sourdough Bread Boule	213	8	44	1.3	2.7	2.7			-		75		0283129104693
-Sobeys Veal Lyoner Sausage	90	7	0	7		0	3	280	-		100		0235702906910
-Scallops sobeys	100	23	1	0.5	0.9	0	0.2	380	-		100		0273424012038
-Shirakiku Zaru Soba	333	11.7	68.3	1.7	1.7	5	0.3	1500	-		60		0074410453381
+Sobeys Meat Lovers Pizza	266	14	25.2	11.9	2.7	1.8	6.1	755	-		222		0271630212990	pizza:888
+Sobeys All Butter Croissant	381	7.9	46	19	6.3	1.6	9.5	508	-		63		0241646907005	unit:63
+Sobeys Chicken Ceasar Wrap With Bacon	287	11.3	32	12	1.3		4	573	-		150		0217569906791	wrap:300
+Sobeys Guacamole Layered Dip	133	3.3	6.7	10	3.3	3.3	5		-		30		0222193706839	tbsp:15
+Sobeys Ready Meat Lover Pizza	252	13.1	25.2	10.8	2.7	1.8	5.4	730	-		222		0271630010992	pizza:888
+Sobeys San Francisco Style Sourdough Bread Boule	213	8	44	1.3	2.7	2.7			-		75		0283129104693	loaf:449.1
+Sobeys Veal Lyoner Sausage	90	7	0	7		0	3	280	-		100		0235702906910	piece:10
+Scallops sobeys	100	23	1	0.5	0.9	0	0.2	380	-		100		0273424012038	scallop:25
+Shirakiku Zaru Soba	333	11.7	68.3	1.7	1.7	5	0.3	1500	-		60		0074410453381	bundle:120
 Soba noodle	190	8	40	0	0	2	0	105	-				6923052601831
 Sober Carpenter Cidre sans alcool	11	0	2.5	0	0	0	0	0	-				0854531000745
-Sobeys Apple Fritter Donut	304	4.8	43.2	12.8	12.8	1.6	4.8	384	-		125		0289129706998
+Sobeys Apple Fritter Donut	304	4.8	43.2	12.8	12.8	1.6	4.8	384	-		125		0289129706998	donut:125
 Sobeys Bake Shop Bread	227	10.7	42.7	2	2.7	1.3	0.7	440	-		75		0282723004798
 Sobeys Bake Shop Gourmet Cinnamon Bun W Cream Cheese Icing	355	4	53.5	16.5	27.5	2			-		200		0214586307990
 Sobeys Barbecue Rotisseries Chicken Half, Cooked	210	19	0	15	0	0	4.5	110	-		450		0216579307994
 Sobeys Best Buy / Valeur Plus Mozzarella Cheese	110	7	1	9				88	-		30		0235537005994
 Sobeys Butter Croissant Greek Yogurt And Cherry	350	6.2	40	17.5	13.8	1.2	10	350	-		80		0216787906798
-Sobeys Butter Crust Bread	286	8.6	52.9	5.7	4.3	2.9	1.4	500	-		70		0259264104690
-Sobeys Calabrese Bread	271	10	54.3	1.4	1.4	2.9		543	-		70		0277673503699
+Sobeys Butter Crust Bread	286	8.6	52.9	5.7	4.3	2.9	1.4	500	-		70		0259264104690	slice:35
+Sobeys Calabrese Bread	271	10	54.3	1.4	1.4	2.9		543	-		70		0277673503699	slice:35
 Sobeys Chicken Breast Halves Montreal Bbq, Raw	168	19.2	1.6	9.6	0.8	0	2.4	312	-		125		0250734406412
-Sobeys Chicken Burrito Bowl	144	4.6	14.6	7.8	2	1.7	1.3	281	-		459		0283541010992
-Sobeys Chicken Strips	257	12.2	28.4	10.8	1.4		2		-		74		0247543508000
+Sobeys Chicken Burrito Bowl	144	4.6	14.6	7.8	2	1.7	1.3	281	-		459		0283541010992	package:459
+Sobeys Chicken Strips	257	12.2	28.4	10.8	1.4		2		-		74		0247543508000	piece:37
 Sobeys Chicken Thighs Boneless Skinless Bbq Whiskey	136	18.4	2.4	5.6	2.4		1.2	320	-		125		0230914312177
-Sobeys Chilled Dinner 1/4 Chicken White, Potato And Veg	182	10.5	16.4	8.4	1.4	1	3.1	573	-		286		0242064208309
-Sobeys Chilled Dinner Twice Baked Potato	157	5	10	10.7	0.7	1.4	6.4	429	-		140		0242230306518
-Sobeys Chilled Dinners Chilled Dinner 1/4 Chicken White, Potato & Veg	182	10.5	16.4	8.4	1.4	1	3.1	573	-		286		0242064209290
-Sobeys Classic Assorted Dagwood	217	10.6	24.6	8.7	1	1.4	2.9	517	-		207		0285940009492
+Sobeys Chilled Dinner 1/4 Chicken White, Potato And Veg	182	10.5	16.4	8.4	1.4	1	3.1	573	-		286		0242064208309	package:572
+Sobeys Chilled Dinner Twice Baked Potato	157	5	10	10.7	0.7	1.4	6.4	429	-		140		0242230306518	cup:280
+Sobeys Chilled Dinners Chilled Dinner 1/4 Chicken White, Potato & Veg	182	10.5	16.4	8.4	1.4	1	3.1	573	-		286		0242064209290	package:572
+Sobeys Classic Assorted Dagwood	217	10.6	24.6	8.7	1	1.4	2.9	517	-		207		0285940009492	emballage:621.6
 Sobeys Cored Pineapple Whole	50	0.7	12.9	0	10	1.4	0	1	-		140		0254637804993
 Sobeys Crispy Chicken 2 Piece With Wedges	156	8.1	20	4.8	0	1.9	2.6	337	-		270		0210988105998
-Sobeys Dagwood sandwich	140	8	15.7	4.9	1.4	1	2.1	437	-		286		0226678009491
-Sobeys Deep Dutch brownies	441	5.1	50.8	22	37.3	3.4	8.5	153	-		59		0243727706996
+Sobeys Dagwood sandwich	140	8	15.7	4.9	1.4	1	2.1	437	-		286		0226678009491	package:572
+Sobeys Deep Dutch brownies	441	5.1	50.8	22	37.3	3.4	8.5	153	-		59		0243727706996	piece:59
 Sobeys Extra Lean Ground Beef, Raw	160	20	0	9	0	0	4	65	-		100		0212477709076
-Sobeys French Bread (Sliced)	271	10	51.4	2.9	1.4	2.9		500	-		70		0217771602993
-Sobeys French Style Bread	267	10.7	52	2.7	1.3	2.7	0.5	507	-		75		0257608102494
+Sobeys French Bread (Sliced)	271	10	51.4	2.9	1.4	2.9		500	-		70		0217771602993	slice:35
+Sobeys French Style Bread	267	10.7	52	2.7	1.3	2.7	0.5	507	-		75		0257608102494	loaf:449.1
 Sobeys French Toast Filled Donut Bites	351	2.7	54.1	13.5	29.7	2.7	6.8	459	-		37		0273169105996
-Sobeys Fresh Lean Ground Beef	210	20	0	14	0	0	5	65	-		100		0211666025850
-Sobeys Gourmet Cheese Hotdog Buns	309	12.7	45.5	8.2	3.6	1.8	3.6	582	-		55		0241871405697
-Sobeys Gourmet Cinnamon Bun With Cream Cheese Icing	356	4.3	53.7	16.5	27.1	1.6	7.4	351	-		188		0210402804995
-Sobeys Gourmet Twice Baked Potato	116	3.2	18.7	3.2	0.6	1.9	1	135	-		155		0260143403797
+Sobeys Fresh Lean Ground Beef	210	20	0	14	0	0	5	65	-		100		0211666025850	cup:200
+Sobeys Gourmet Cheese Hotdog Buns	309	12.7	45.5	8.2	3.6	1.8	3.6	582	-		55		0241871405697	bun:55
+Sobeys Gourmet Cinnamon Bun With Cream Cheese Icing	356	4.3	53.7	16.5	27.1	1.6	7.4	351	-		188		0210402804995	unit:188
+Sobeys Gourmet Twice Baked Potato	116	3.2	18.7	3.2	0.6	1.9	1	135	-		155		0260143403797	morceau:155
 Sobeys Hot Dog Buns	354	10.4	68.8	6.2	8.3	2.1	0.8	646	-		48		0227692203995
-Sobeys Hot pepperoni Sticks	210	17	0	16	0	0	6	790	-		200		0286361706991
-Sobeys Kaiser Bun	232	10.7	42.9	1.8	1.8	0		446	-		56		0288408504294
+Sobeys Hot pepperoni Sticks	210	17	0	16	0	0	6	790	-		200		0286361706991	package:200
+Sobeys Kaiser Bun	232	10.7	42.9	1.8	1.8	0		446	-		56		0288408504294	bun:56
 Sobeys Lamb loin Chops	140	21	2	4.5	1	0	2	280	-		100		0292743409930
 Sobeys Large White Kaiser Roll	225	8.5	42.3	3.5	2.8	1.4	0.6	408	-		71		0269850104690
-Sobeys Lean Ground Beef Burger	213	19.9	0	14.2	0	0	5	64	-		141		0211675305356
-Sobeys Low Fat Medium Cheddar	300	30	3.3	20					-		30		0235525010993
-Sobeys Low Fat Multigrain Bread	200	7	36	3	1	3	0.4	320	-		70		0272684304495
-Sobeys Meat Cabbage Rolls 2 Piece	145	5.2	10.7	8.6	2.1	1	2.8	341	-		290		0288310807490
-Sobeys Mediterranean Snake Box	130	7.3	12	6	2.3	0.7	2	410	-		300		0223917706999
+Sobeys Lean Ground Beef Burger	213	19.9	0	14.2	0	0	5	64	-		141		0211675305356	unit:141
+Sobeys Low Fat Medium Cheddar	300	30	3.3	20					-		30		0235525010993	cube:30
+Sobeys Low Fat Multigrain Bread	200	7	36	3	1	3	0.4	320	-		70		0272684304495	slice:35
+Sobeys Meat Cabbage Rolls 2 Piece	145	5.2	10.7	8.6	2.1	1	2.8	341	-		290		0288310807490	tray:290
+Sobeys Mediterranean Snake Box	130	7.3	12	6	2.3	0.7	2	410	-		300		0223917706999	emballage:300
 Sobeys Meringue Cookies	208	0	58.3	0	58.3	8.3		167	-		12		0217990105992
 Sobeys Mini Apple Strudel	450	5	65	20	27.5	2.5	8.8	475	-		40		0224238203990
 Sobeys Mini Apple Strudels	257	2.9	37.1	11.4	15.7		5		-		70		0224238303508
 Sobeys Mini Chocolate Fudge Cake	386	3.5	58.8	15.8	45.6	1.8	5.3	342	-		114		0288456104699
-Sobeys Mini Croissants Black Forrest	272	10.2	17.5	18.4	3.4	1.5	6.8	510	-		206		0225998307997
-Sobeys Old Cheese	300	30	3.3	20	0	0	11.7	800	-		30		0235532510493
-Sobeys Panache Fig And Thyme Artisan Crisps	407	11.1	70.4	9.3	25.9	7.4	1.1	0	-		27		0623682125078
-Sobeys Parmesan, Shredded	400	33.3	0	30	0	0	20	600	-		30		0265492305280
-Sobeys Ready For You Caesar Salad With Parmesan Cheese And Bacon	140	9	4	10.5	1.5	1.5	5	365	-		200		0289589011083
+Sobeys Mini Croissants Black Forrest	272	10.2	17.5	18.4	3.4	1.5	6.8	510	-		206		0225998307997	sandwiche:103
+Sobeys Old Cheese	300	30	3.3	20	0	0	11.7	800	-		30		0235532510493	cm cube:10
+Sobeys Panache Fig And Thyme Artisan Crisps	407	11.1	70.4	9.3	25.9	7.4	1.1	0	-		27		0623682125078	crisp:6.8
+Sobeys Parmesan, Shredded	400	33.3	0	30	0	0	20	600	-		30		0265492305280	cup:90.1
+Sobeys Ready For You Caesar Salad With Parmesan Cheese And Bacon	140	9	4	10.5	1.5	1.5	5	365	-		200		0289589011083	package:600.6
 Sobeys Regular Ground Beef	290	16	0	25	0	0	10	65	-		100		0211655113254
 Sobeys Roast Beef, Swiss Cheese, Gourmet Sandwich	253	9.7	16.2	16.5	1.2	1.2	4.1		-		340		0249366908999
 Sobeys SStrawberry Cheese Strudel	289	5.3	36.8	13.2	15.8	2.6	6.6	276	-		38		0233658303500
-Sobeys Sea Salt And Pepper Pork Ribs	224	20.8	0.8	14.4	0	0.8	4.8	640	-		125		0228785503022
-Sobeys Small Chicken Caeser Salad	100	9	4	6	2	2	2.5	390	-		100		0235269905524
-Sobeys Small Mixed Fruit Salad	36	0.7	9.3	0.1	7.9	1.4	0	7	-		140		0208582606140
-Sobeys Soft Italian Bread	271	10	52.9	2.9	4.3	2.9	0.6	500	-		70		0288547004792
-Sobeys Soft White Kaiser Buns 6pk	232	8.9	42.9	3.6	1.8	1.8	0.4	411	-		56		0268834504297
-Sobeys Sourdough Bread	257	10	51.4	2.1	1.4	2.9	0.4	543	-		70		0268072404007
+Sobeys Sea Salt And Pepper Pork Ribs	224	20.8	0.8	14.4	0	0.8	4.8	640	-		125		0228785503022	pieces:125
+Sobeys Small Chicken Caeser Salad	100	9	4	6	2	2	2.5	390	-		100		0235269905524	cup:50
+Sobeys Small Mixed Fruit Salad	36	0.7	9.3	0.1	7.9	1.4	0	7	-		140		0208582606140	cup:280
+Sobeys Soft Italian Bread	271	10	52.9	2.9	4.3	2.9	0.6	500	-		70		0288547004792	sice:35
+Sobeys Soft White Kaiser Buns 6pk	232	8.9	42.9	3.6	1.8	1.8	0.4	411	-		56		0268834504297	bun:56
+Sobeys Sourdough Bread	257	10	51.4	2.1	1.4	2.9	0.4	543	-		70		0268072404007	slice:35
 Sobeys Twice Bakes Potatoe	157	5	10	10.7	0.7	1.4	6.4	429	-		140		0242230305849
-Sobeys Whole Grain Bread Low Fat	286	11.4	52.9	4.3	1.4	4.3	0.6	429	-		70		0272684104699
-Sobeys Whole Wheat Kaiser Bun	268	11.3	50.7	3.5	2.8	4.2	0.7	423	-		71		0297001504297
-Sobey’s Bakery 100% Butter Chocolate Brioche	330	7	40	17	14	2	10	330	-		100		0239920804997
-Sobey’s Campfire, Hot BBQ Pork Sausage	240	14	0.7	20		0	6.7	793	-		150		0257900907162
-Sobey’s White Calabrese Buns	262	10	52.5	1.9	2.5	2.5		475	-		80		0227754104697
-Sobisk Toasted Peanut Butter Sandwich Crackers	500	8.3	62.5	20.8	8.3	4.2	8.3	800	-		24		0810121151501
+Sobeys Whole Grain Bread Low Fat	286	11.4	52.9	4.3	1.4	4.3	0.6	429	-		70		0272684104699	slice:35
+Sobeys Whole Wheat Kaiser Bun	268	11.3	50.7	3.5	2.8	4.2	0.7	423	-		71		0297001504297	bun:71
+Sobey’s Bakery 100% Butter Chocolate Brioche	330	7	40	17	14	2	10	330	-		100		0239920804997	unit:100
+Sobey’s Campfire, Hot BBQ Pork Sausage	240	14	0.7	20		0	6.7	793	-		150		0257900907162	sausage:150
+Sobey’s White Calabrese Buns	262	10	52.5	1.9	2.5	2.5		475	-		80		0227754104697	unit:80
+Sobisk Toasted Peanut Butter Sandwich Crackers	500	8.3	62.5	20.8	8.3	4.2	8.3	800	-		24		0810121151501	pack:24
 Sober Carpenter Irish Red Non-Alcoholic Craft Beer	13	0	2	0	0.8		0	2	-		355	1	0854531000899
 Sobey's Family Size Regular Ground Beef	290	16	0	25			10		-		100		0211655115432
 Sobeys 2 Strip Meal	156	8.1	20	4.8		1.9	2.6	337	-		270		0210988605498
-Sobeys Bakery Cinnamon Raisin Bread	300	8.6	57.1	5	20	2.9		357	-		70		0288923804992
+Sobeys Bakery Cinnamon Raisin Bread	300	8.6	57.1	5	20	2.9		357	-		70		0288923804992	slice:35
 Sobeys Boneless Cross Rib Simmering Steam	160	22	0	8	0	0	3	55	-		250		0211090721823
 Sobeys Butter Danish	286	4.8	38.1	12.4	13.3	1.9	7.6	238	-		105		0252836906791
-Sobeys Campfire BBQ PORK SAUSAGE	240	14	0.7	20			6.7	793	-		150		0253554005650
-Sobeys Cheese Flatbread	270	13.9	27.8	11.3	3.5	0.9	6.1	670	-		115		0213009706990
+Sobeys Campfire BBQ PORK SAUSAGE	240	14	0.7	20			6.7	793	-		150		0253554005650	sausage:150
+Sobeys Cheese Flatbread	270	13.9	27.8	11.3	3.5	0.9	6.1	670	-		115		0213009706990	unit:230
 Sobeys Chicken Breast Skewer	120	20	4	3	2	0		640	-				0222125507565
-Sobeys Chicken Pesto Sandwich	292	10.5	18.1	19.4	0.3	1	4.8	387	-		315		0242062908997
+Sobeys Chicken Pesto Sandwich	292	10.5	18.1	19.4	0.3	1	4.8	387	-		315		0242062908997	sandwich:315
 Sobeys Crispy Chicken 2 Piece 16% Protein	200	14	15	9		1	2.5	530	-				0241969304499
 Sobeys Danish Blueberry	290	4.3	41.9	11.8	14	1.1	4.8	247	-		93		0258498804994
-Sobeys Deli Meat Sub Sandwich	191	10.2	21.9	6.5	2.3	0.9	2.8	460	-		215		0233849414992
-Sobeys Devilled Eggs	172	9.4	4.7	12.5	3.1			406	-		64		0288478203998
-Sobeys Egg And Baby Spinach Salad Small	70	7	3	4	1	1		105	-		100		0235235308366
+Sobeys Deli Meat Sub Sandwich	191	10.2	21.9	6.5	2.3	0.9	2.8	460	-		215		0233849414992	sanduich:215
+Sobeys Devilled Eggs	172	9.4	4.7	12.5	3.1			406	-		64		0288478203998	piece:32
+Sobeys Egg And Baby Spinach Salad Small	70	7	3	4	1	1		105	-		100		0235235308366	cup:200
 Sobeys Executive Chef Salad Small	150	12	3	10	1	1	0.6	370	-		100		0228880206828
 Sobeys Family size extra lean ground beef	160	20	0	9					-		100		0212472323147
-Sobeys Gourmet Cinnamon Buns with Cream Cheese Icing	356	4.3	53.7	16.5	27.1	1.6	7.4	351	-		188		0210402104699
-Sobeys Hot Dog Bun	271	8.3	47.9	4.2	6.2	2.1	2.1	479	-		48		0227692403791
+Sobeys Gourmet Cinnamon Buns with Cream Cheese Icing	356	4.3	53.7	16.5	27.1	1.6	7.4	351	-		188		0210402104699	unit:188
+Sobeys Hot Dog Bun	271	8.3	47.9	4.2	6.2	2.1	2.1	479	-		48		0227692403791	bun:48
 Sobeys Italian Flatwich Sandwich	268	14	20.4	14.5	1.3	1.3	4.7	749	-		235		0265992706990
-Sobeys LA Rocca Strawberry Lemon Velvet Cake	362	0	37.1	23.3	19				-		116		0234305729995
-Sobeys Lean Ground Beef Burgers	213	19.9	0	14.2	0	0	5	64	-		141		0231481814439
+Sobeys LA Rocca Strawberry Lemon Velvet Cake	362	0	37.1	23.3	19				-		116		0234305729995	cake:1397.6
+Sobeys Lean Ground Beef Burgers	213	19.9	0	14.2	0	0	5	64	-		141		0231481814439	unit:141
 Sobeys Lean Ground Beef Raw	210	20	0	14	0	0	5	65	-				0211666413954
-Sobeys Mixed Berries Small	36	0.7	9.3	0.1	5.7	2.9	0	1	-		140		0208080507123
-Sobeys Multigrain Baguette	231	7.7	42.3	3.8	1.3	2.6		449	-		78		0249296501499
-Sobeys Pineapple And Strawberry, Small	43	0.7	10.7	0.1	7.9	1.4	0	1	-		140		0254594304826
+Sobeys Mixed Berries Small	36	0.7	9.3	0.1	5.7	2.9	0	1	-		140		0208080507123	cup:140
+Sobeys Multigrain Baguette	231	7.7	42.3	3.8	1.3	2.6		449	-		78		0249296501499	loaf:234.2
+Sobeys Pineapple And Strawberry, Small	43	0.7	10.7	0.1	7.9	1.4	0	1	-		140		0254594304826	cup:186.7
 Sobeys Roast Beef & Cheddar Cheese on Whole Wheat	181	11.9	20.6	6.2	1.9	1.9	3.1	500	-		160		0267033206490
 Sobeys Roasted Chicken Pot Pie	259	6.6	20.6	16.9					-		320		0242210105995
-Sobeys Safeway Metro Sobey's Safeway Spicy Thai Beef Bowl	139	4.9	17.6	5.3	6.9	0.8	1	241	-		245		0273260010991
-Sobeys San Fransisco Style Sour Dough Bread	213	8	44	1.3	2.7	2.7	0	440	-		75		0283129404007
+Sobeys Safeway Metro Sobey's Safeway Spicy Thai Beef Bowl	139	4.9	17.6	5.3	6.9	0.8	1	241	-		245		0273260010991	package:490
+Sobeys San Fransisco Style Sour Dough Bread	213	8	44	1.3	2.7	2.7	0	440	-		75		0283129404007	loaf:449.1
 Sobeys Sandwich	236	11.2	26.8	10	0.8	0.4	6	604	-		750		0220335000005
-Sobeys Tea Biscuit	364	5.5	41.8	20	3.6	0	20	1145	-		55		0223970804991
+Sobeys Tea Biscuit	364	5.5	41.8	20	3.6	0	20	1145	-		55		0223970804991	biscuit:55
 Sobeys Turkey & Beef Dagwood 1/4	140	8	15.7	4.9	1.4	3.1	2.1	437	-		286		0252658206499
-Sobeys Turkey Club With Bacon Red Pepper Wrap	225	12.5	21.1	9.6	1.8	1.1	3.2		-		280		0217110906799
+Sobeys Turkey Club With Bacon Red Pepper Wrap	225	12.5	21.1	9.6	1.8	1.1	3.2		-		280		0217110906799	rap:280
 Sobeys Wings 5 piece meal	190	8	17.7	10		1.7	1.7	437	-		300		0246590406291
-Best Buy (Sobeys) Tropical Trail Mix	520	14	44	34	24	6	10	120	-		50		0055742572711
-2 Piece Chicken Sobeys	195	8.8	18.2	10.2	0	1.8	2	325	-		400		0288992706999
-ArBru Sobru Ipa	8	0	1.7	0	1.7	0.3	0	6	-		355	1	0546987261145
-Chinese Food From Sobeys	220	7.7	28.7	8.7	10.3	1.7	1.3	240	-		300		0233513318472
+Best Buy (Sobeys) Tropical Trail Mix	520	14	44	34	24	6	10	120	-		50		0055742572711	cup:150.2
+2 Piece Chicken Sobeys	195	8.8	18.2	10.2	0	1.8	2	325	-		400		0288992706999	emballage:400
+ArBru Sobru Ipa	8	0	1.7	0	1.7	0.3	0	6	-		355	1	0546987261145	can:355
+Chinese Food From Sobeys	220	7.7	28.7	8.7	10.3	1.7	1.3	240	-		300		0233513318472	package:900.9
 Compliments Sobeys Extra Lean Ground Beef	160	20	0	9	0	0	4	85	-		100		0212472116800
-Compliments Sobeys Salted Cashews	550	10	55	32.5	47.5	2.5	12.5	112	-		40		0055742568851
-Dujosoo Soba Noodles With Spring Onion Sauce	294	7.1	60	2.4	48.2	0	0	647	-		85		6972933564376
-Itsuki Buckwheat Soba	353	11.8	67.1	2.4	0	3.5		1353	-		85		4901726002384
+Compliments Sobeys Salted Cashews	550	10	55	32.5	47.5	2.5	12.5	112	-		40		0055742568851	morceaux:5.7
+Dujosoo Soba Noodles With Spring Onion Sauce	294	7.1	60	2.4	48.2	0	0	647	-		85		6972933564376	sac:85
+Itsuki Buckwheat Soba	353	11.8	67.1	2.4	0	3.5		1353	-		85		4901726002384	cup:113.3
 Kanesu Uji Matcha Soba	361	13	74	1				276	-		100		4972328690507
-Kim Phat Soba Noodles	347	17.3	66.7	1.3	2.7	4		400	-		75		0628790001641
+Kim Phat Soba Noodles	347	17.3	66.7	1.3	2.7	4		400	-		75		0628790001641	package:300
 King Soba Brown Rice Paper With Tumeric	333	5.6	77.8	1.7	0	2.8	0.6	1128	-		18		0619286609373
 Lamkee Soba Noodle	338	12.6	72.4	1	5	2.7	0	718	-		100		92879928
-Obinata Sarashina Hachiwari Soba	350	12.5	70	1.9			0	575	-		80		4970068001515
+Obinata Sarashina Hachiwari Soba	350	12.5	70	1.9			0	575	-		80		4970068001515	bundle:80
 Okinawa soba Oriental style noodles	229	6.4	44.3	3.6	2.1	2.1	2.1	1000	-		140		0085315233336
-Onetang Organiz Buckwheat Soba Noodles	241	14.5	41	2.4	0	1.2	0	24	-		83		0628546003356
-Ready For You Safeway Sobeys Chicken Souvlaki Meal Kit	158	8.9	19.3	5.9	3	1	1	248	-		202		0283255622030
-Safeway And Sobeys Ground Chuck Burgers	240	16	2	18	1	0	8	440	-		100		0242237206101
-Sobe's 100% Butter Danish Apple Raspberry Cheese	286	4.8	38.1	12.4	12.4	1.9	7.6	229	-		105		0222840206491
-Sober Carpenter Scottish Ale	13	0	2.7	0	0.6	0	0	0	-		473	1	0628173120266
-Soberys Mini Danish Cherry	293	4.9	41.5	11	19.5	0	4.9	244	-		41		0243866804997
-Sobey Potatoes Wedges	143	2.9	22.9	4.3	0	2.9	0.3	314	-		70		0227356608296
-Sobey's Best Buy - Bacon (from assorted flavours)	426	10.3	1.5	42.6	1.5	0	14.7	779	-		68		0055742580549
-Sobey's Breaded buffalo chicken bites	214	15.7	18.6	10	0	1.4	0.7	629	-		70		0236522907002
-Sobey's Chocolate Bovarian Bismark	300	0	44.4	12.2	17.8	1.1		278	-		90		0626493406305
-Sobey's Cinnamon Bun With Cream Cheese Icing	356	4.3	53.7	16.5	27.1	1.6	7.4	351	-		188		0210402304495
-Sobey's French Rolls	233	8.3	43.3	2.5	1.7	1.7	0.5		-		60		0201182203993
-Sobey's Garlic Bread Loaf	328	9	44.8	11.9	1.5	3	2.2	522	-		67		0257653404000
-Sobey's Gourmet Cinnamon Buns	366	4.7	53.5	15.1	25	1.7			-		172		0210403104698
+Onetang Organiz Buckwheat Soba Noodles	241	14.5	41	2.4	0	1.2	0	24	-		83		0628546003356	package:912.1
+Ready For You Safeway Sobeys Chicken Souvlaki Meal Kit	158	8.9	19.3	5.9	3	1	1	248	-		202		0283255622030	unit:808
+Safeway And Sobeys Ground Chuck Burgers	240	16	2	18	1	0	8	440	-		100		0242237206101	unit:100
+Sobe's 100% Butter Danish Apple Raspberry Cheese	286	4.8	38.1	12.4	12.4	1.9	7.6	229	-		105		0222840206491	denish:105
+Sober Carpenter Scottish Ale	13	0	2.7	0	0.6	0	0	0	-		473	1	0628173120266	can:473
+Soberys Mini Danish Cherry	293	4.9	41.5	11	19.5	0	4.9	244	-		41		0243866804997	unit:41
+Sobey Potatoes Wedges	143	2.9	22.9	4.3	0	2.9	0.3	314	-		70		0227356608296	package:769.2
+Sobey's Best Buy - Bacon (from assorted flavours)	426	10.3	1.5	42.6	1.5	0	14.7	779	-		68		0055742580549	slice:34
+Sobey's Breaded buffalo chicken bites	214	15.7	18.6	10	0	1.4	0.7	629	-		70		0236522907002	piece:23.3
+Sobey's Chocolate Bovarian Bismark	300	0	44.4	12.2	17.8	1.1		278	-		90		0626493406305	donut:90
+Sobey's Cinnamon Bun With Cream Cheese Icing	356	4.3	53.7	16.5	27.1	1.6	7.4	351	-		188		0210402304495	unit:188
+Sobey's French Rolls	233	8.3	43.3	2.5	1.7	1.7	0.5		-		60		0201182203993	bun:60
+Sobey's Garlic Bread Loaf	328	9	44.8	11.9	1.5	3	2.2	522	-		67		0257653404000	loaf:536
+Sobey's Gourmet Cinnamon Buns	366	4.7	53.5	15.1	25	1.7			-		172		0210403104698	bun:172
 Sobey's Montreal Smoked Turkey Breast	110	21	3	1	1	0		990	-		100		0233651921060
-Sobey's Salmon KABOBS	120	16	1.6	4.8	0.8	0	0.8	36	-		125		0289050010041
-Sobey's Whole Wheat Kaiser Buns	268	11.3	50.7	3.5	2.8	4.2	0.7	423	-		71		0297001004797
-Sobeya 6" Chocolate Cheesecake	404	3.7	45.9	23.9	36.7	0.9	11.9	266	-		109		0247988917993
+Sobey's Salmon KABOBS	120	16	1.6	4.8	0.8	0	0.8	36	-		125		0289050010041	kabob:125
+Sobey's Whole Wheat Kaiser Buns	268	11.3	50.7	3.5	2.8	4.2	0.7	423	-		71		0297001004797	bun:71
+Sobeya 6" Chocolate Cheesecake	404	3.7	45.9	23.9	36.7	0.9	11.9	266	-		109		0247988917993	cheesecake:872
 Sobeyes Cherry Danish	286	4.8	38.1	12.4	13.3	1.9	7.6		-		105		0243871906792
-Sobeyes Cinnamon Raisin Bagels	300	10	53	6	5	3	2.5	320	-		100		0067603303198
+Sobeyes Cinnamon Raisin Bagels	300	10	53	6	5	3	2.5	320	-		100		0067603303198	bagel:100
 Sobeys / Pearlmark Yellowfin Tuna Steak	100	23	0	0	0	0	0	280	-		100		0221789704709
 Sobeys 1/3 Cake	339	5.4	37.5	19.6	32.1	1.8	12.5	357	-		56		0288583304498
-Sobeys 1/4 Chicken Dark Meat Rotisserie	205	18.8	0	15.2	0		4.5	112	-		112		0226584203990
-Sobeys 1/4 Chicken Dinner With Potato’s And Vegetables	182	10.5	16.4	8.4	1.4	1	3.1	643	-		286		0242064111616
-Sobeys 100% Butter Chocolate Brioche	330	7	40	17	14	2	10	330	-		100		0239920105995
-Sobeys 100% Butter Raisin Brioche	330	7	43	15	14	1	9	350	-		100		0267962906799
-Sobeys 100% Whole Wheat Dinner Bun	214	9.5	42.9	3.6	2.4	4.8	0.2	381	-		42		0217726404009
-Sobeys 100% Whole Wheat Hamburger Bun	233	9.3	41.9	3.5	2.3	4.7	0.2	395	-		43		0277751805295
-Sobeys 100% Whole Wheat Sandwich Bread	217	8.3	41.7	3.3	3.3	5	0.3	383	-		60		0217667304499
-Sobeys 100% Whole Wheat Soft Kaiser Buns	214	8.9	41.1	3.6	1.8	5.4		393	-		56		0228394203993
-Sobeys 14 Inch Pepperoni Pizza	235	12.4	27.6	8.2	2.9	1.8	4.7	635	-		170		0229303212990
+Sobeys 1/4 Chicken Dark Meat Rotisserie	205	18.8	0	15.2	0		4.5	112	-		112		0226584203990	leg:112
+Sobeys 1/4 Chicken Dinner With Potato’s And Vegetables	182	10.5	16.4	8.4	1.4	1	3.1	643	-		286		0242064111616	package:572
+Sobeys 100% Butter Chocolate Brioche	330	7	40	17	14	2	10	330	-		100		0239920105995	unit:100
+Sobeys 100% Butter Raisin Brioche	330	7	43	15	14	1	9	350	-		100		0267962906799	piece:100
+Sobeys 100% Whole Wheat Dinner Bun	214	9.5	42.9	3.6	2.4	4.8	0.2	381	-		42		0217726404009	bun:42
+Sobeys 100% Whole Wheat Hamburger Bun	233	9.3	41.9	3.5	2.3	4.7	0.2	395	-		43		0277751805295	bun:43
+Sobeys 100% Whole Wheat Sandwich Bread	217	8.3	41.7	3.3	3.3	5	0.3	383	-		60		0217667304499	slice:30
+Sobeys 100% Whole Wheat Soft Kaiser Buns	214	8.9	41.1	3.6	1.8	5.4		393	-		56		0228394203993	petit pain:56
+Sobeys 14 Inch Pepperoni Pizza	235	12.4	27.6	8.2	2.9	1.8	4.7	635	-		170		0229303212990	pizza:680
 Sobeys 14in Deluxe Caulifliwer Pizza	192	4.1	33.2	5.7	3.6	3.6	2.3	539	-		193		0263598914498
-Sobeys 2 Dutch Crouch Bread	271	8.6	51.4	4.3	4.3	2.9	0.6	429	-		70		0259260104694
+Sobeys 2 Dutch Crouch Bread	271	8.6	51.4	4.3	4.3	2.9	0.6	429	-		70		0259260104694	slice:35
 Sobeys 2 Pack Black Forest Ham Sub Sandwich	195	10.7	21.4	6.5	2.3	0.9	2.8	484	-		215		0233833908995
-Sobeys 3 Layer Mexican Dip	200	6.7	6.7	16.7	3.3	0	10	633	-		30		0235286105761
-Sobeys 3 Piece Chicken Strips And Wedges	158	9.4	19.4	4.8	0	1.5	3	339	-		330		0210989206496
-Sobeys 5" Caramel Brownie Cake	406	3.8	57.5	17	41.5	3.8	4.7	189	-		106		0257800108799
+Sobeys 3 Layer Mexican Dip	200	6.7	6.7	16.7	3.3	0	10	633	-		30		0235286105761	tbsp:15
+Sobeys 3 Piece Chicken Strips And Wedges	158	9.4	19.4	4.8	0	1.5	3	339	-		330		0210989206496	package:330
+Sobeys 5" Caramel Brownie Cake	406	3.8	57.5	17	41.5	3.8	4.7	189	-		106		0257800108799	cake:318.3
 Sobeys 6" Chocolate Cheesecake	425	3.8	47.2	24.5	36.8	1.9		255	-		106		0298711119993
-Sobeys 8" Strawberry Cheesecake	284	3.7	36.7	13.8	25.7	0.9		239	-		109		0268964926990
-Sobeys Al Pastor Chicken	243	17.1	2.9	18.6	1.4	0.7	4.3	536	-		140		0283527205664
+Sobeys 8" Strawberry Cheesecake	284	3.7	36.7	13.8	25.7	0.9		239	-		109		0268964926990	cheesecake:1090
+Sobeys Al Pastor Chicken	243	17.1	2.9	18.6	1.4	0.7	4.3	536	-		140		0283527205664	cup:140
 Sobeys Ambrosi parmigiano	400	33.3	0	30		0	20	200	-		15		0288294607307
-Sobeys Apple Danish	290	5.4	41.9	11.8	14	1.1	4.8	247	-		93		0288700804993
+Sobeys Apple Danish	290	5.4	41.9	11.8	14	1.1	4.8	247	-		93		0288700804993	danish:93
 Sobeys Artisan Belgian Bread	226	9.7	46.8	1.6	0	1.6	0.2	532	-		62		0271848504290
 Sobeys Artisan Sourdough Bread	226	9.7	46.8	1.6	0	1.6	0.2	548	-		62		0271846504292
-Sobeys Artisan Style Sourdough Bread	243	8.6	50	1.4	0	1.4	0.3	543	-		70		0283818104690
-Sobeys Artisan Style White Baguette	267	9.3	54.7	0.7	0	2.7	0	600	-		75		0217026703499
-Sobeys Asian Style Meal Sweet & Sour Pork Rice	207	7.5	27.1	7.5	10.7	1.1	1.2	139	-		280		0234148304779
-Sobeys Asian Style Sweet And Sour Pork W/ Lomein Noodles	218	8.9	27.5	7.9	11.1	1.4		246	-		280		0234677506316
-Sobeys Atlantic Salmon Fillet With Maple Chipotle Flavor	150	19	5	6	3	0	1	560	-		100		0228425307270
-Sobeys BBQ Chicken Leg	206	15.6	0	15.6	0	0	4.4		-		180		0286345703497
-Sobeys BBQ Chicken Legs	206	15.6	0	15.6	0	0	4.4	244	-		180		0297342307991
-Sobeys Baguette	231	7.7	46.2	1.9	1.3	1.3		436	-		78		0233356302294
+Sobeys Artisan Style Sourdough Bread	243	8.6	50	1.4	0	1.4	0.3	543	-		70		0283818104690	bread:419.2
+Sobeys Artisan Style White Baguette	267	9.3	54.7	0.7	0	2.7	0	600	-		75		0217026703499	loaf:375
+Sobeys Asian Style Meal Sweet & Sour Pork Rice	207	7.5	27.1	7.5	10.7	1.1	1.2	139	-		280		0234148304779	package:280
+Sobeys Asian Style Sweet And Sour Pork W/ Lomein Noodles	218	8.9	27.5	7.9	11.1	1.4		246	-		280		0234677506316	package:280
+Sobeys Atlantic Salmon Fillet With Maple Chipotle Flavor	150	19	5	6	3	0	1	560	-		100		0228425307270	unit:400
+Sobeys BBQ Chicken Leg	206	15.6	0	15.6	0	0	4.4		-		180		0286345703497	morceau:180
+Sobeys BBQ Chicken Legs	206	15.6	0	15.6	0	0	4.4	244	-		180		0297342307991	morceau:180
+Sobeys Baguette	231	7.7	46.2	1.9	1.3	1.3		436	-		78		0233356302294	loaf:52
 Sobeys Bake Shop 100% Butter Chocolate Brioche	330	7	40	17	14	2	10	330	-		100		0239920906790
-Sobeys Bake Shop Apple Strudel Fingers	368	5.3	50	18.4	15.8	0	7.9	329	-		38		0242131203992
-Sobeys Bake Shop Butter Crust Bread	286	8.6	52.9	5.7	4.3	2.9	1.4		-		70		0259264304496
-Sobeys Bake Shop Mostar Cookies	500	0	65.4	23.1	34.6	0	7.7	365	-		26		0233669206494
-Sobeys Bakery Everything Bagel	248	8	46	4.4	1.8	2.7	0.9	487	-		113		0268342604199
+Sobeys Bake Shop Apple Strudel Fingers	368	5.3	50	18.4	15.8	0	7.9	329	-		38		0242131203992	unit:38
+Sobeys Bake Shop Butter Crust Bread	286	8.6	52.9	5.7	4.3	2.9	1.4		-		70		0259264304496	slice:35
+Sobeys Bake Shop Mostar Cookies	500	0	65.4	23.1	34.6	0	7.7	365	-		26		0233669206494	cookie:13
+Sobeys Bakery Everything Bagel	248	8	46	4.4	1.8	2.7	0.9	487	-		113		0268342604199	bagel:113
 Sobeys Bakery Sourdough Loaf	226	9.7	46.8	1.6	0	1.6	0.2	548	-		62		0271846104690
-Sobeys Bakery Turtles Danish	366	6.5	41.9	19.4	9.7	2.2	7.5	301	-		93		0234399804998
+Sobeys Bakery Turtles Danish	366	6.5	41.9	19.4	9.7	2.2	7.5	301	-		93		0234399804998	danish:93
 Sobeys Beef Blade Pot Roast	180	19	0	12	0	0	5	70	-		100		0211966934692
-Sobeys Beef Medium Burger Cheesy, Raw	250	16	2	20	1	0	8	460	-		100		0242242912417
-Sobeys Beef Medium Ground Chuck	270	18	0	22	0	0	9	55	-		100		0242081716207
-Sobeys Beef Shepards Pie	134	6.4	8.8	8.5	1.3	1.3	4.1	415	-		388		0265003105996
-Sobeys Belgian Loaf	226	9.7	46.8	1.6	0	1.6	0.2	48	-		62		0271848104698
-Sobeys Black Forest Bar Cake	305	4.2	32.6	17.9	32.6			242	-		95		0242804509994
-Sobeys Black Forest Cake	300	4.4	36.7	15.6	26.7	1.1		289	-		90		0298062414990
+Sobeys Beef Medium Burger Cheesy, Raw	250	16	2	20	1	0	8	460	-		100		0242242912417	unit:100
+Sobeys Beef Medium Ground Chuck	270	18	0	22	0	0	9	55	-		100		0242081716207	cup:200
+Sobeys Beef Shepards Pie	134	6.4	8.8	8.5	1.3	1.3	4.1	415	-		388		0265003105996	unit:388
+Sobeys Belgian Loaf	226	9.7	46.8	1.6	0	1.6	0.2	48	-		62		0271848104698	loaf:371.3
+Sobeys Black Forest Bar Cake	305	4.2	32.6	17.9	32.6			242	-		95		0242804509994	cake:572.3
+Sobeys Black Forest Cake	300	4.4	36.7	15.6	26.7	1.1		289	-		90		0298062414990	piece:90
 Sobeys Black Forest Ham	100	16	3	3	0	0	1	830	-		100		0245755202723
-Sobeys Black Forest Ham & Swiss Sandwich	219	13.8	23.1	7.5	2.5	0.6	3.8	550	-		160		0217212105991
+Sobeys Black Forest Ham & Swiss Sandwich	219	13.8	23.1	7.5	2.5	0.6	3.8	550	-		160		0217212105991	unit:160
 Sobeys Blade Simmering Steak	180	19	0	12	0	0	5	70	-		100		0211620621593
-Sobeys Blueberry Bagel	280	8	56	3	7	3		290	-		100		0067603303181
-Sobeys Blueberry Pie	262	2.9	35	12.6	15.5	1.9	5.8	165	-		103		0237692509997
-Sobeys Bratwurst Sausage	133	18.2	2.4	5.5	1.8	0	1.8	630	-		165		0273676604753
-Sobeys Breaded Wings	238	13.1	11.5	15.4	0	0.8	3.1	554	-		130		0215966913503
-Sobeys Brie Prosciutto And Fig Flatbread	277	12.4	28.9	11.2	8.8	1.2	4.8	755	-		249		0289358307997
-Sobeys British Style Blueberry Scone	240	2	42	8	22	1	3	490	-		100		0268898406292
-Sobeys Broccoli & Bacon Salad	200	5	10	17	6	1		250	-		100		0267332812675
-Sobeys Broccoli Salad With Cheddar Cheese	160	8	7	12	4	2	4	380	-		100		0235231105273
-Sobeys Broccoli Salad With Cheddar, Small	160	8	7	12	4	2	4	380	-		100		0235231605100
-Sobeys Brocolli Salad	160	8	7	11	4	2	4	370	-		100		0235231904739
-Sobeys Brownie Cookies and Crew	333	5	46.7	16.7	36.7	1.7	10	350	-		60		0288845608296
-Sobeys Buffalo Chicken	160	18	8	7	0	1		530	-		100		0236521009264
-Sobeys Buffalo chicken flings	160	18	8	7	0	1	1.5	590	-		100		0236521113466
-Sobeys Butter Croissants	412	8.8	42.6	22.1	5.9	1.5	13.2	471	-		68		0268919105999
-Sobeys Butter tart Bar	441	5.1	47.5	25.4	32.2	1.7	10.2	212	-		59		0288660706993
-Sobeys Caesar Salad	94	6.3	4.3	6.7		2	2.7	267	-		255		0235233406620
-Sobeys Candy Cane Shortbread	484	3.2	54.8	29	19.4	3.2	16.1	242	-		31		0243857906792
-Sobeys Caramel Corn	440	2	72	16	56	2		420	-		50		0205631504853
-Sobeys Caramel Popcorn	440	2	72	16	56	2	4	420	-		50		0205631802409
-Sobeys Caramel Turtle Cheesecake - 6"	375	5	40.8	20.8	31.7	0	10.8	275	-		120		0273651917991
-Sobeys Carrots And Celery Snack Cup	74	2.6	10	3	3.5	2.6	0.2	148	-		230		0250419803512
+Sobeys Blueberry Bagel	280	8	56	3	7	3		290	-		100		0067603303181	bagel:100
+Sobeys Blueberry Pie	262	2.9	35	12.6	15.5	1.9	5.8	165	-		103		0237692509997	pie:1030
+Sobeys Bratwurst Sausage	133	18.2	2.4	5.5	1.8	0	1.8	630	-		165		0273676604753	sausage:165
+Sobeys Breaded Wings	238	13.1	11.5	15.4	0	0.8	3.1	554	-		130		0215966913503	wings with sauce:43.3
+Sobeys Brie Prosciutto And Fig Flatbread	277	12.4	28.9	11.2	8.8	1.2	4.8	755	-		249		0289358307997	flatbread:249
+Sobeys British Style Blueberry Scone	240	2	42	8	22	1	3	490	-		100		0268898406292	piece:100
+Sobeys Broccoli & Bacon Salad	200	5	10	17	6	1		250	-		100		0267332812675	cup:100
+Sobeys Broccoli Salad With Cheddar Cheese	160	8	7	12	4	2	4	380	-		100		0235231105273	cup:100
+Sobeys Broccoli Salad With Cheddar, Small	160	8	7	12	4	2	4	380	-		100		0235231605100	cup:100
+Sobeys Brocolli Salad	160	8	7	11	4	2	4	370	-		100		0235231904739	cup:100
+Sobeys Brownie Cookies and Crew	333	5	46.7	16.7	36.7	1.7	10	350	-		60		0288845608296	emballage:600
+Sobeys Buffalo Chicken	160	18	8	7	0	1		530	-		100		0236521009264	morceaux:33.3
+Sobeys Buffalo chicken flings	160	18	8	7	0	1	1.5	590	-		100		0236521113466	piece:33.3
+Sobeys Butter Croissants	412	8.8	42.6	22.1	5.9	1.5	13.2	471	-		68		0268919105999	croissant:68
+Sobeys Butter tart Bar	441	5.1	47.5	25.4	32.2	1.7	10.2	212	-		59		0288660706993	bar:59
+Sobeys Caesar Salad	94	6.3	4.3	6.7		2	2.7	267	-		255		0235233406620	unit:255
+Sobeys Candy Cane Shortbread	484	3.2	54.8	29	19.4	3.2	16.1	242	-		31		0243857906792	biscuit:31
+Sobeys Caramel Corn	440	2	72	16	56	2		420	-		50		0205631504853	cup:50
+Sobeys Caramel Popcorn	440	2	72	16	56	2	4	420	-		50		0205631802409	cup:50
+Sobeys Caramel Turtle Cheesecake - 6"	375	5	40.8	20.8	31.7	0	10.8	275	-		120		0273651917991	chesecake:718.6
+Sobeys Carrots And Celery Snack Cup	74	2.6	10	3	3.5	2.6	0.2	148	-		230		0250419803512	package:230
 Sobeys Ceaser Salad With Parmesan	94	6.3	3.9	6.7	1.2	2	2.7	255	-		255		0235233405975
-Sobeys Celebration Meat & Cheese Nibbler Tray	309	19.6	2.1	24.7	1	0	14.4	794	-		97		0224546404232
-Sobeys Chcocolate Glazed Croissant Donut	400	5.3	41.1	24.2	14.7	1.1	10.5	232	-		95		0273173706998
-Sobeys Cheddar Onion Sourdough Bread	253	10.7	48	4	1.3	2.7	2	547	-		75		0283131804994
-Sobeys Cheese & Onion Topped Sourdough Bun	267	11.6	48.8	2.9	2.3	2.3	1.2	512	-		86		0273756705004
-Sobeys Cheese & Onion Topped Sourdough Buns	267	11.6	48.8	2.9	2.3	2.3	1.2	512	-		86		0073756805498
-Sobeys Cheese Bread	300	13.8	40	10	2.5	2.5	5	412	-		80		0234152906792
-Sobeys Cheese Bun	327	12.7	45.5	10.9	5.5	1.8	5.5	564	-		55		0241870804996
-Sobeys Cheese Swirl Bun	289	12.2	47.8	6.7	3.3	2.2	2.8	589	-		90		0248875206497
-Sobeys Cheesecake Mad With Caramel Drumstick 6in	374	4.4	41.8	20.9	31.9	0	11	264	-		91		0234128917999
-Sobeys Cheesy Hamburger	250	16	2	20	1	0	8	460	-		100		0242242508009
-Sobeys Cherry And Yogurt Danish	350	6.2	40	17.5	13.8	1.2	10	350	-		80		0216787105993
-Sobeys Cherry Turnover	400	4.3	51.4	20	21.4	1.4	7.1	400	-		70		0233656803002
+Sobeys Celebration Meat & Cheese Nibbler Tray	309	19.6	2.1	24.7	1	0	14.4	794	-		97		0224546404232	package:678.3
+Sobeys Chcocolate Glazed Croissant Donut	400	5.3	41.1	24.2	14.7	1.1	10.5	232	-		95		0273173706998	donut:95
+Sobeys Cheddar Onion Sourdough Bread	253	10.7	48	4	1.3	2.7	2	547	-		75		0283131804994	loaf:449.1
+Sobeys Cheese & Onion Topped Sourdough Bun	267	11.6	48.8	2.9	2.3	2.3	1.2	512	-		86		0273756705004	bun:86
+Sobeys Cheese & Onion Topped Sourdough Buns	267	11.6	48.8	2.9	2.3	2.3	1.2	512	-		86		0073756805498	bun:86
+Sobeys Cheese Bread	300	13.8	40	10	2.5	2.5	5	412	-		80		0234152906792	tranche:40
+Sobeys Cheese Bun	327	12.7	45.5	10.9	5.5	1.8	5.5	564	-		55		0241870804996	petit pain:55
+Sobeys Cheese Swirl Bun	289	12.2	47.8	6.7	3.3	2.2	2.8	589	-		90		0248875206497	bun:90
+Sobeys Cheesecake Mad With Caramel Drumstick 6in	374	4.4	41.8	20.9	31.9	0	11	264	-		91		0234128917999	cheesecake:728
+Sobeys Cheesy Hamburger	250	16	2	20	1	0	8	460	-		100		0242242508009	unit:100
+Sobeys Cherry And Yogurt Danish	350	6.2	40	17.5	13.8	1.2	10	350	-		80		0216787105993	piece:80
+Sobeys Cherry Turnover	400	4.3	51.4	20	21.4	1.4	7.1	400	-		70		0233656803002	unit:70
 Sobeys Chicken Apple Brie Cheese Sandwich	241	12.2	20.7	12.2	2.2	1.1	3	381	-		270		0225329807493
-Sobeys Chicken Apple Brie Sandwich	293	10	23.3	17.7	6	1	4.3	340	-		300		0289084908994
+Sobeys Chicken Apple Brie Sandwich	293	10	23.3	17.7	6	1	4.3	340	-		300		0289084908994	sanduich:300
 Sobeys Chicken Avocado Flatbread Sandwich	275	14.6	20	15.8	1.7	1.7	3.8	500	-		240		0265988706997
-Sobeys Chicken Caesar Salad	100	9	4	6	2	2	2.5	400	-		100		0235269507124
-Sobeys Chicken Caesar With Parmesan Cheese Salad Small	100	9	4	6	2	2	2.5	390	-		100		0235269107522
-Sobeys Chicken Caesar Wrap With Bacon (White)	265	13.3	19	16	1	1	4.4	442	-		294		0217569706995
-Sobeys Chicken Caesar Wrap With Bacon - Whole Wheat	333	15.3	31	17.7	1	2.4	4.8	565	-		294		0289622706990
-Sobeys Chicken Crunch Sandwich	200	12.5	21.8	7.1	2.5	0.7	1.1	650	-		280		0265758605499
-Sobeys Chicken Parm Flatbread	243	11	27.1	10.6	3.9	1.6	3.5	592	-		255		0213008907008
-Sobeys Chicken Salad	258	12.9	1.1	22.6		0	5.4		-		93		0242146812950
-Sobeys Chicken Salad Sandwich	275	19.4	3.1	21.2	1.9	0.6	3.1	369	-		160		0240928105993
-Sobeys Chicken Spring Mix With Cheddar Salad	60	6	3	3	1	1	1.5	140	-		100		0235272510821
-Sobeys Chicken Strip Cold	257	12.2	28.4	10.8	1.4	0	2	716	-		74		0247543813999
-Sobeys Chicken Strips (Cooked)	257	12.2	28.4	10.8	1.4	0	2	797	-		74		0247543908558
-Sobeys Chicken Strips Hot	190	14	16	8	1	1		450	-		100		0224120705007
-Sobeys Chicken Strips With Chilli Crunch	210	14	17	10	0	1	5	460	-		100		0283941211517
-Sobeys Chicken Strips with Chili Crunch Marinade Hot	210	14	17	10	0	1	5	460	-		100		0283104709790
-Sobeys Chicken samosa	229	5	27.1	13.6	3.6	2.9	1.8	521	-		140		0237344203990
-Sobeys Chili Crispy Chicken, Power Bowl	196	3.8	14.1	14.3	3.6	2.2	0.9	311	-		495		0283942010997
-Sobeys Chilled Cold Plate	181	5.9	14.4	10.9	4.4	1.2	2.2	328	-		320		0249407507914
-Sobeys Chilled Dinner Hickory Smoked Pulled Pork, No Sauce Chilled Dinner	218	32.7	0	9.1	0	0	3.6	782	-		55		0235139305409
-Sobeys Chilled Penne Pasta	160	4.3	23.3	5.7	2.3	1.3	1	127	-		300		0242066907958
+Sobeys Chicken Caesar Salad	100	9	4	6	2	2	2.5	400	-		100		0235269507124	cup:50
+Sobeys Chicken Caesar With Parmesan Cheese Salad Small	100	9	4	6	2	2	2.5	390	-		100		0235269107522	cup:50
+Sobeys Chicken Caesar Wrap With Bacon (White)	265	13.3	19	16	1	1	4.4	442	-		294		0217569706995	wrap:294
+Sobeys Chicken Caesar Wrap With Bacon - Whole Wheat	333	15.3	31	17.7	1	2.4	4.8	565	-		294		0289622706990	package:294
+Sobeys Chicken Crunch Sandwich	200	12.5	21.8	7.1	2.5	0.7	1.1	650	-		280		0265758605499	sandwich:280
+Sobeys Chicken Parm Flatbread	243	11	27.1	10.6	3.9	1.6	3.5	592	-		255		0213008907008	unit:255
+Sobeys Chicken Salad	258	12.9	1.1	22.6		0	5.4		-		93		0242146812950	cup:279.3
+Sobeys Chicken Salad Sandwich	275	19.4	3.1	21.2	1.9	0.6	3.1	369	-		160		0240928105993	sandwich:160
+Sobeys Chicken Spring Mix With Cheddar Salad	60	6	3	3	1	1	1.5	140	-		100		0235272510821	cup:50
+Sobeys Chicken Strip Cold	257	12.2	28.4	10.8	1.4	0	2	716	-		74		0247543813999	piece:37
+Sobeys Chicken Strips (Cooked)	257	12.2	28.4	10.8	1.4	0	2	797	-		74		0247543908558	piece:37
+Sobeys Chicken Strips Hot	190	14	16	8	1	1		450	-		100		0224120705007	piece:50
+Sobeys Chicken Strips With Chilli Crunch	210	14	17	10	0	1	5	460	-		100		0283941211517	piece:100
+Sobeys Chicken Strips with Chili Crunch Marinade Hot	210	14	17	10	0	1	5	460	-		100		0283104709790	piece:100
+Sobeys Chicken samosa	229	5	27.1	13.6	3.6	2.9	1.8	521	-		140		0237344203990	unit:140
+Sobeys Chili Crispy Chicken, Power Bowl	196	3.8	14.1	14.3	3.6	2.2	0.9	311	-		495		0283942010997	package:495
+Sobeys Chilled Cold Plate	181	5.9	14.4	10.9	4.4	1.2	2.2	328	-		320		0249407507914	package:320
+Sobeys Chilled Dinner Hickory Smoked Pulled Pork, No Sauce Chilled Dinner	218	32.7	0	9.1	0	0	3.6	782	-		55		0235139305409	cup:220
+Sobeys Chilled Penne Pasta	160	4.3	23.3	5.7	2.3	1.3	1	127	-		300		0242066907958	package:600
 Sobeys Chipotle Chicken	200	17	0	14			4	260	-		100		0259089906073
-Sobeys Chocolate Croissants	441	8.8	48.5	25	14.7	2.9	14.7	412	-		68		0268920304497
-Sobeys Chocolate Fudge Bar Cake	378	3.3	56.7	16.7	43.3	2.2	6.7	289	-		90		0272105509997
-Sobeys Chocolate Fudge Cake	368	3.2	36.8	23.2			8.8		-		125		0287643917999
-Sobeys Chocolate Peppermint Mini Cupcake	423	2.8	63.4	18.3	47.9	1.4	6.3	324	-		71		0055742577891
+Sobeys Chocolate Croissants	441	8.8	48.5	25	14.7	2.9	14.7	412	-		68		0268920304497	croissant:68
+Sobeys Chocolate Fudge Bar Cake	378	3.3	56.7	16.7	43.3	2.2	6.7	289	-		90		0272105509997	cake:538.9
+Sobeys Chocolate Fudge Cake	368	3.2	36.8	23.2			8.8		-		125		0287643917999	cake:748.5
+Sobeys Chocolate Peppermint Mini Cupcake	423	2.8	63.4	18.3	47.9	1.4	6.3	324	-		71		0055742577891	cupcake:23.7
 Sobeys Chuck Burger	270	17.7	0	22	0	0	9.2	57	-		141		0231619612920
-Sobeys Ciabatta Baguette	250	7.9	48.7	2.6	0	2.6		539	-		76		0249425903293
-Sobeys Cinnamon Raisin Bagels	257	8.8	53.1	1.3	10.6	2.7	0.3	40	-		113		0255865403798
-Sobeys Classic Assorted Dagwood Sandwich - 1/2	158	8.1	14.2	7.4	1.3	1	2.6	442	-		310		0240908009495
+Sobeys Ciabatta Baguette	250	7.9	48.7	2.6	0	2.6		539	-		76		0249425903293	loaf:380
+Sobeys Cinnamon Raisin Bagels	257	8.8	53.1	1.3	10.6	2.7	0.3	40	-		113		0255865403798	bagel:113
+Sobeys Classic Assorted Dagwood Sandwich - 1/2	158	8.1	14.2	7.4	1.3	1	2.6	442	-		310		0240908009495	half:310
 Sobeys Classic Dagwood sandwich	158	8.1	14.2	7.4	1.3	1	2.6	442	-		310		0240897306001
-Sobeys Cobb Salad	60	5	5	2	2	1	0.5	150	-		100		0246094308206
+Sobeys Cobb Salad	60	5	5	2	2	1	0.5	150	-		100		0246094308206	cup:50
 Sobeys Cobb Salad (Pre-made)	50	6	3	2	1	1	0.5	120	-		100		0246094208469
 Sobeys Compliments Black Forest Ham	110	16	0	4.5	0	0	1.5	740	-				0213938411521
 Sobeys Compliments Old-Fashioned Black Forest Ham	100	16	3	3	0	0	1	830	-				0245755904665
 Sobeys Compliments Roast Beef	130	18	2	6				780	-				0231904019427
-Sobeys Cooked Shrimp	113	18.3	7.4	1.1			0.4	517	-		230		0229609804998
-Sobeys Cookies	419	6.5	61.3	16.1	29	3.2	8.1	339	-		31		0285152105999
-Sobeys Cored Pineapple	50	0.7	12.9	0.1	10	1.4	0	1	-		140		0254637105991
+Sobeys Cooked Shrimp	113	18.3	7.4	1.1			0.4	517	-		230		0229609804998	package:230
+Sobeys Cookies	419	6.5	61.3	16.1	29	3.2	8.1	339	-		31		0285152105999	cookie:31
+Sobeys Cored Pineapple	50	0.7	12.9	0.1	10	1.4	0	1	-		140		0254637105991	cup:280
 Sobeys Corned Beef	127	18.2	3.6	4.5	0	0	1.8	818	-		55		0231905004637
-Sobeys Crab Flavored Seafood Platter	100	5.3	16	2	6.7	1.3	0.3		-		150		0229607105998
-Sobeys Cranberry White Chocolate Shortbread Cookie	441	2.9	55.9	26.5	35.3	5.9	14.7	132	-		34		0286169706995
-Sobeys Crispy Chicken	250	15	13	16	0	1	3.5	330	-		100		0241966417499
-Sobeys Crispy Chicken 5 Piece Strip With Wedges	160	10.7	18.7	4.9	0	1.3	3.6	347	-		225		0224861408496
-Sobeys Crispy Chicken Wrap - White	233	9.9	26.5	9.2	1.4	1.4	4.2		-		283		0226109906795
+Sobeys Crab Flavored Seafood Platter	100	5.3	16	2	6.7	1.3	0.3		-		150		0229607105998	package:450.5
+Sobeys Cranberry White Chocolate Shortbread Cookie	441	2.9	55.9	26.5	35.3	5.9	14.7	132	-		34		0286169706995	cookie:34
+Sobeys Crispy Chicken	250	15	13	16	0	1	3.5	330	-		100		0241966417499	piece:100
+Sobeys Crispy Chicken 5 Piece Strip With Wedges	160	10.7	18.7	4.9	0	1.3	3.6	347	-		225		0224861408496	package:450
+Sobeys Crispy Chicken Wrap - White	233	9.9	26.5	9.2	1.4	1.4	4.2		-		283		0226109906795	wrap:283
 Sobeys Crispy Chicken Wrap Whole Wheat	314	12.7	40.6	11.3	1.8	3.2	4.9	583	-		283		0289404906792
-Sobeys Cubano-style Dagwood	180	11.9	24.6	4.1	1.2	1.2	3.3	668	-		244		0240939813993
-Sobeys Danish	286	4.8	38.1	12.4	13.3	1.9	7.6	229	-		105		0243871105997
-Sobeys Deluxe Chocolate Cake Slice	389	3.3	54.4	17.8	38.9	1.1	6.7	267	-		90		0229728304980
-Sobeys Deluxe Flatbread Pizza	221	10.9	23.5	9.5	3.5	1.1	4.2	586	-		285		0213003307995
-Sobeys Deluxe French Sub Rolls	271	9	51.4	3.1		2.1		542	-		144		0287702403791
-Sobeys Deviled Eggs	172	9.4	4.7	12.5	3.1	0	3.1	406	-		64		0289010715993
-Sobeys Diva Divine Chocolate Mousse	294	4.7	31.8	16.5	21.2	2.4	8.2	165	-		85		0226684304498
-Sobeys Double Fudge Dessert Cake	358	3.3	57.5	13.3	44.2	2.5	5.8	292	-		120		0220384524491
-Sobeys Dutch-Style Crunch Bread	229	7.1	42.9	2.1	1.4	2.9	0.3	357	-		70		0288666104694
+Sobeys Cubano-style Dagwood	180	11.9	24.6	4.1	1.2	1.2	3.3	668	-		244		0240939813993	sandwich:976
+Sobeys Danish	286	4.8	38.1	12.4	13.3	1.9	7.6	229	-		105		0243871105997	danish:105
+Sobeys Deluxe Chocolate Cake Slice	389	3.3	54.4	17.8	38.9	1.1	6.7	267	-		90		0229728304980	slice:90
+Sobeys Deluxe Flatbread Pizza	221	10.9	23.5	9.5	3.5	1.1	4.2	586	-		285		0213003307995	pain plat:285
+Sobeys Deluxe French Sub Rolls	271	9	51.4	3.1		2.1		542	-		144		0287702403791	sub roll:144
+Sobeys Deviled Eggs	172	9.4	4.7	12.5	3.1	0	3.1	406	-		64		0289010715993	piece:32
+Sobeys Diva Divine Chocolate Mousse	294	4.7	31.8	16.5	21.2	2.4	8.2	165	-		85		0226684304498	cake:85
+Sobeys Double Fudge Dessert Cake	358	3.3	57.5	13.3	44.2	2.5	5.8	292	-		120		0220384524491	cake:1445.8
+Sobeys Dutch-Style Crunch Bread	229	7.1	42.9	2.1	1.4	2.9	0.3	357	-		70		0288666104694	tranche:35
 Sobeys Earls Cajun Chicken Breast	176	20.8	1.6	9.6			2.8	376	-		125		0023895712957
 Sobeys Egg And Baby Spinach Salad Large	80	7	3	5	1	1	1.5	180	-		100		0235234716711
 Sobeys Egg Salad Sandwich Whole Wheat	238	10	21.9	12.5	3.1	1.9	2.5		-		160		0257222105994
-Sobeys Emmental Super Cut Switzerland	400	30	0	30	0	0	20	167	-		30		0226284409098
-Sobeys Executive Chef Salad	150	12	3	10	1	1	6	370	-		100		0228880909200
-Sobeys Executive Chef Salad Side	160	13	3	11	1	1	6	390	-		100		0228875504908
+Sobeys Emmental Super Cut Switzerland	400	30	0	30	0	0	20	167	-		30		0226284409098	cm cube:10
+Sobeys Executive Chef Salad	150	12	3	10	1	1	6	370	-		100		0228880909200	cup:100
+Sobeys Executive Chef Salad Side	160	13	3	11	1	1	6	390	-		100		0228875504908	cup:100
 Sobeys Extra Lean Groind Beef	160	20	0	9	0	0	4	65	-		100		0212472827256
-Sobeys Extra Lean Ground Beef 1	160	20	0	9	0	0	4	65	-		100		0212472917483
+Sobeys Extra Lean Ground Beef 1	160	20	0	9	0	0	4	65	-		100		0212472917483	piece:1
 Sobeys Extra Lean Ground Sirloin, Raw	150	20	0	8			3	65	-				0212466210842
 Sobeys FS Lean Ground Beef	210	20	0	14	0	0	5	65	-		100		0211666312738
-Sobeys Falafel Bowl	118	3.4	13.6	6.4	3	3.4	0.8	64	-		440		0283198010994
-Sobeys Festive Chicken Dagwood Sandwich	194	9	29.1	5.2	3.7	1.9	1.5	325	-		268		0233341813996
-Sobeys Flat Bread Pizza	282	12.8	27.4	12.8	0.9	1.7	4.3	803	-		117		0250215706994
-Sobeys Foot Long Hot Dog Buns	278	8.3	53.7	3.2	3.7	3.7	0.5	417	-		108		0242094206498
+Sobeys Falafel Bowl	118	3.4	13.6	6.4	3	3.4	0.8	64	-		440		0283198010994	package:440
+Sobeys Festive Chicken Dagwood Sandwich	194	9	29.1	5.2	3.7	1.9	1.5	325	-		268		0233341813996	unit:1072
+Sobeys Flat Bread Pizza	282	12.8	27.4	12.8	0.9	1.7	4.3	803	-		117		0250215706994	half:117
+Sobeys Foot Long Hot Dog Buns	278	8.3	53.7	3.2	3.7	3.7	0.5	417	-		108		0242094206498	bun:108
 Sobeys Fresh Lean Ground Pork	210	19	0	15	0	0	6	65	-				0213438112379
 Sobeys Fruit And Baby Spinach With Walnuts Salad	70	2	10	3	6	3		40	-		100		0235238308929
-Sobeys Fudge Brownie With Sprinkles	364	5.5	61.8	10.9	43.6	3.6	3.6	364	-		55		0288899307992
+Sobeys Fudge Brownie With Sprinkles	364	5.5	61.8	10.9	43.6	3.6	3.6	364	-		55		0288899307992	package:550
 Sobeys Fully Cooked Turkey Breast Roast - Montreal Style	110	21	3	1	1	0	0.4	990	-				0233651905756
-Sobeys Garlic Bread	328	9	44.8	11.9	1.5	3	2.2	522	-		67		0257653805296
-Sobeys Garlic Cheese Buns	312	8.3	35.4	14.6	2.1	2.1	3.1	458	-		48		0217631206491
+Sobeys Garlic Bread	328	9	44.8	11.9	1.5	3	2.2	522	-		67		0257653805296	loaf:536
+Sobeys Garlic Cheese Buns	312	8.3	35.4	14.6	2.1	2.1	3.1	458	-		48		0217631206491	bun:48
 Sobeys Garlic Spread	200	0.3	2	22	0	0	4	190	-		30		0235553002205
-Sobeys General Tao Chicken	221	7.5	32.9	7.1	13.9	1.4	1.2	371	-		280		0233517808375
-Sobeys Ginger Cookies	419	6.5	67.7	14.5	35.5	0	8.1	306	-		31		0285133206493
-Sobeys Glazed Apple Fritter	322	3.3	53.3	10	31.1	1.1	2.8	378	-		90		0626493406329
-Sobeys Gourmet Cheese Buns	300	14.3	37.1	11.4	1.4	1.4	6.4	643	-		70		0027199840627
-Sobeys Gourmet Cookie S’mores	515	5.9	70.6	22.1	38.2	2.9	8.8	338	-		68		0288380706990
-Sobeys Gourmet Shortbread Butter Turtles	500	5	60	27.5	52.5	0	22.5	75	-		40		0284062706999
-Sobeys Gourmet Turtles Cookies	500	4.4	61.8	26.5	51.5	1.5	22.1	74	-		68		0284037706993
-Sobeys Greek Salad	59	2.9	4.7	3.5	1.8	2.4	1.5	159	-		170		0228874002597
-Sobeys Greek Style Chicken Bowl	176	6.4	9.5	12.3	1.3	1.3	2.4	281	-		455		0283197307996
-Sobeys Greek With Feta Cheese Salad Large	45	2	4	2.5	2	2		110	-		100		0235243113976
-Sobeys Greek Yogurt Cherry Danish	350	6.2	40	17.5	13.8				-		80		0216787706992
-Sobeys Greek Yogurt With Mixed Berry	136	6.7	21.8	3	12.9	2	2	32	-		403		0246071605335
-Sobeys Greek yogurt	134	7.6	16.5	4.6	7.3	2	3	38	-		395		0246072005585
-Sobeys Grilled Chicken Breast Skewer	120	20	4	3	2	0		640	-		50		0222125107963
-Sobeys Grilled Chicken Skewers	150	20	1	7	0	0	0.5	140	-		100		0295082607531
+Sobeys General Tao Chicken	221	7.5	32.9	7.1	13.9	1.4	1.2	371	-		280		0233517808375	package:280
+Sobeys Ginger Cookies	419	6.5	67.7	14.5	35.5	0	8.1	306	-		31		0285133206493	biscuit:31
+Sobeys Glazed Apple Fritter	322	3.3	53.3	10	31.1	1.1	2.8	378	-		90		0626493406329	donut:90
+Sobeys Gourmet Cheese Buns	300	14.3	37.1	11.4	1.4	1.4	6.4	643	-		70		0027199840627	bun:70
+Sobeys Gourmet Cookie S’mores	515	5.9	70.6	22.1	38.2	2.9	8.8	338	-		68		0288380706990	biscuit:68
+Sobeys Gourmet Shortbread Butter Turtles	500	5	60	27.5	52.5	0	22.5	75	-		40		0284062706999	unit:40
+Sobeys Gourmet Turtles Cookies	500	4.4	61.8	26.5	51.5	1.5	22.1	74	-		68		0284037706993	unit:68
+Sobeys Greek Salad	59	2.9	4.7	3.5	1.8	2.4	1.5	159	-		170		0228874002597	package:170
+Sobeys Greek Style Chicken Bowl	176	6.4	9.5	12.3	1.3	1.3	2.4	281	-		455		0283197307996	package:455
+Sobeys Greek With Feta Cheese Salad Large	45	2	4	2.5	2	2		110	-		100		0235243113976	cup:100
+Sobeys Greek Yogurt Cherry Danish	350	6.2	40	17.5	13.8				-		80		0216787706992	piece:80
+Sobeys Greek Yogurt With Mixed Berry	136	6.7	21.8	3	12.9	2	2	32	-		403		0246071605335	unit:403
+Sobeys Greek yogurt	134	7.6	16.5	4.6	7.3	2	3	38	-		395		0246072005585	unit:395
+Sobeys Grilled Chicken Breast Skewer	120	20	4	3	2	0		640	-		50		0222125107963	skewer:50
+Sobeys Grilled Chicken Skewers	150	20	1	7	0	0	0.5	140	-		100		0295082607531	skewer:50
 Sobeys Ground Beef	150	20	0	8				65	-				0212472819626
-Sobeys Ground Chuck Burger	270	17.7	0	22	0	0	9.2	57	-		141		0231619013284
-Sobeys Ham & Scalloped Potatoes	138	10.5	9.8	6.5	1.2	1	3.8	498	-		400		0242116707361
-Sobeys Ham And Scalloped Potatoes	138	10.5	9.8	6.5	1.2	1	3.8	498	-		400		0242116209629
-Sobeys Ham Panache Smoked	114	21.4	1.4	3.6	1.4	1.4	0.7	486	-		70		0229410909202
-Sobeys Hamburger Bun	298	8.5	59.6	5.3	6.4	2.1		532	-		47		0237696805293
+Sobeys Ground Chuck Burger	270	17.7	0	22	0	0	9.2	57	-		141		0231619013284	unit:141
+Sobeys Ham & Scalloped Potatoes	138	10.5	9.8	6.5	1.2	1	3.8	498	-		400		0242116707361	package:400
+Sobeys Ham And Scalloped Potatoes	138	10.5	9.8	6.5	1.2	1	3.8	498	-		400		0242116209629	package:400
+Sobeys Ham Panache Smoked	114	21.4	1.4	3.6	1.4	1.4	0.7	486	-		70		0229410909202	slice:35
+Sobeys Hamburger Bun	298	8.5	59.6	5.3	6.4	2.1		532	-		47		0237696805293	bun:47
 Sobeys Herb Chicken Breast, Cold	183	20.4	0.7	11.3	0	0	10.6	92	-		142		0241311506472
 Sobeys Hickory Smoked Ham Butt	180	19	1	11	1	0	3.5	780	-		100		0263198415623
 Sobeys Homestyle Chicken Noodle Soup	100	4.8	5.6	6.4	1.2	0.8	1.2	332	-		250	1	0774147011082
-Sobeys Hot Italian Pork Sausage	121	18.8	2.4	4.2	1.2		0.9	636	-		165		0249547305128
-Sobeys Iced Cinnamon Roll Pinwheels	400	5	56.2	17.5	27.5	5	8.8	575	-		80		0285245105998
+Sobeys Hot Italian Pork Sausage	121	18.8	2.4	4.2	1.2		0.9	636	-		165		0249547305128	sausage:165
+Sobeys Iced Cinnamon Roll Pinwheels	400	5	56.2	17.5	27.5	5	8.8	575	-		80		0285245105998	unit:80
 Sobeys Imported Parmigiano Reggiano	120	10	0	9			6	200	-		30		0283466809695
-Sobeys In-Store Bakery Winnipeg Light Rye Bread	257	11.4	50	2.1	1.4	4.3	0.4	443	-		70		0271574104696
+Sobeys In-Store Bakery Winnipeg Light Rye Bread	257	11.4	50	2.1	1.4	4.3	0.4	443	-		70		0271574104696	slice:35
 Sobeys Italian Bread	260	10	52	1	2	2	0.6	700	-		50		0227619203992
-Sobeys Italian Duo Gourmet Sandwich	279	12.9	19.3	16.1	0.4	1.1	5.4	879	-		280		0288182908998
-Sobeys Kaiser roll	225	8.5	42.3	3.5	2.8	1.4	0.6	408	-		71		0269850004792
-Sobeys Korean Chicken	221	18.6	1.4	15.7	0.7	0	4.3		-		140		0234430713869
-Sobeys Korean Style Bulgogi Chicken Flat Bread	248	10	30.9	8.7	4.8	1.3	3.5	665	-		230		0242260706999
-Sobeys Korean Style Pulled Chicken	221	18.6	1.4	15.7	0.7	0	4.3	150	-		140		0234430710417
-Sobeys Lamb Chop Greek Lemon	144	20	1.6	6.4	0.8	0	2.8	456	-		125		0286980415298
-Sobeys Large Asian Vegetable Mix	34	2.3	5.7	0	3.4	1.1	0	11	-		87		0208066507635
+Sobeys Italian Duo Gourmet Sandwich	279	12.9	19.3	16.1	0.4	1.1	5.4	879	-		280		0288182908998	sandwich:280
+Sobeys Kaiser roll	225	8.5	42.3	3.5	2.8	1.4	0.6	408	-		71		0269850004792	bun:71
+Sobeys Korean Chicken	221	18.6	1.4	15.7	0.7	0	4.3		-		140		0234430713869	cup:140
+Sobeys Korean Style Bulgogi Chicken Flat Bread	248	10	30.9	8.7	4.8	1.3	3.5	665	-		230		0242260706999	unit:230
+Sobeys Korean Style Pulled Chicken	221	18.6	1.4	15.7	0.7	0	4.3	150	-		140		0234430710417	cup:140
+Sobeys Lamb Chop Greek Lemon	144	20	1.6	6.4	0.8	0	2.8	456	-		125		0286980415298	chop:125
+Sobeys Large Asian Vegetable Mix	34	2.3	5.7	0	3.4	1.1	0	11	-		87		0208066507635	package:435
 Sobeys Lean Beef Patty	180	21	0	10	0	0	4	65	-		100		0270600707085
 Sobeys Lean Ground Beef Family Size	210	20	0	14	0	0	5	65	-		100		0211666609388
 Sobeys Lean Ground Beef Market Trim	210	20	0	14	0	0	5	65	-				0210314615580
-Sobeys Lean Ground Beef Meatball Double Smoked Bacon Cheddar Cheese	247	20	3.3	17.3	0	0	7.3	453	-		150		0224264710905
-Sobeys Lean Ground Beef Meatball With Double Smoked Bacon And Cheddar Cheese	247	20	3.3	17.3	0	0	7.3	453	-		150		0271766212550
-Sobeys Light Marble Cheddar Cheese	300	30	3.3	20	0	0	11.7	800	-		30		0259192807496
-Sobeys Loaded Baked Potato	147	3.2	17.9	7.1	1.3	1.3	3.2	308	-		156		0260143203991
-Sobeys Mac And Cheese	150	6	12.9	8.1	2.1	0.9	3.6	480	-		333		0256311210403
-Sobeys Macaroni and cheese	150	6	12.9	8.1	2.1	0.9	3.6	480	-		333		0256311203993
-Sobeys Mango Pastry	296	6.2	42	11.1	14.8	1.2	6.2	32	-		81		0289338007299
+Sobeys Lean Ground Beef Meatball Double Smoked Bacon Cheddar Cheese	247	20	3.3	17.3	0	0	7.3	453	-		150		0224264710905	meatball:60
+Sobeys Lean Ground Beef Meatball With Double Smoked Bacon And Cheddar Cheese	247	20	3.3	17.3	0	0	7.3	453	-		150		0271766212550	unit:60
+Sobeys Light Marble Cheddar Cheese	300	30	3.3	20	0	0	11.7	800	-		30		0259192807496	cm cube:10
+Sobeys Loaded Baked Potato	147	3.2	17.9	7.1	1.3	1.3	3.2	308	-		156		0260143203991	package:312
+Sobeys Mac And Cheese	150	6	12.9	8.1	2.1	0.9	3.6	480	-		333		0256311210403	package:1000
+Sobeys Macaroni and cheese	150	6	12.9	8.1	2.1	0.9	3.6	480	-		333		0256311203993	package:1000
+Sobeys Mango Pastry	296	6.2	42	11.1	14.8	1.2	6.2	32	-		81		0289338007299	unit:81
 Sobeys Maple Bacon Half Rack Pork Back Ribs	212	16.9	9.3	11.9	7.6	0.8	4.2	364	-		118		0239481908998
-Sobeys Maple Cured Ham	130	21	2	4.5	1	0	1.5	740	-		100		0288815415572
-Sobeys Maple Leaf Natural Selections Oven Roasted Turkey	93	20.4	0	0.9	0	0	0.2	778	-		54		0275438008892
-Sobeys Marinated Greek Salad	120	4	6	9	2	2	3	420	-		100		0257202302061
-Sobeys Mash Potato	157	5	10	10.7	0.7	1.4	6.4	429	-		140		0242230906565
+Sobeys Maple Cured Ham	130	21	2	4.5	1	0	1.5	740	-		100		0288815415572	unit:1000
+Sobeys Maple Leaf Natural Selections Oven Roasted Turkey	93	20.4	0	0.9	0	0	0.2	778	-		54		0275438008892	slice:18
+Sobeys Marinated Greek Salad	120	4	6	9	2	2	3	420	-		100		0257202302061	cup:100
+Sobeys Mash Potato	157	5	10	10.7	0.7	1.4	6.4	429	-		140		0242230906565	cup:280
 Sobeys McLean Meats Oven Roasted Turkey	120	22	2	2	0	0		700	-		50		0258224506802
-Sobeys Mclean Meats Cooked Black Forest Ham	130	18	5	4	1	0	1	830	-		100		0221674416502
-Sobeys Meat Lovers Flatbread	282	14.8	23.2	14.8	2.8		6.3		-		142		0212992706994
+Sobeys Mclean Meats Cooked Black Forest Ham	130	18	5	4	1	0	1	830	-		100		0221674416502	slice:16.7
+Sobeys Meat Lovers Flatbread	282	14.8	23.2	14.8	2.8		6.3		-		142		0212992706994	unit:284
 Sobeys Meat Tray	327	20	1.3	26.7	0	1.3		907	-		150		0234013804991
-Sobeys Meatballs Bbq Cold Safeway	175	13.8	13.8	7.5	10	0	2.5	462	-		80		0273252411195
-Sobeys Mediterranean Style Snack Box	130	7.3	12	6	2.3	0.7	2	410	-		300		0223917807498
-Sobeys Medium Ground Chuck	270	17.7	0	22		0	9.2	57	-		141		0231619107969
-Sobeys Medium Ground Chuck Burger	270	17.7	0	22	0	0	9.2	57	-		141		0231619013079
-Sobeys Medium Ground Chuck Burger, Raw	270	17.7	0	22	0	0	9.2	57	-		141		0231619306720
-Sobeys Melon Mania	33	0.7	8	0.1	7.3	0.7	0.1	10	-		150		0208571101946
-Sobeys Milk Chocolate Almonds	550	10	52.5	35	45	5	15	50	-		40		0205885211958
-Sobeys Min Cheese Croissants	469	9.4	50	25	6.2	3.1	10.9	531	-		32		0222779703498
-Sobeys Mini Apple And Cherry Danish	293	4.9	41.5	11	17.1	0	4.9		-		41		0243868804995
-Sobeys Mini Blueberry Strudel	286	2.9	40	11.4	17.1	1.4	5	286	-		70		0271660303507
-Sobeys Mini Cherry Danish	293	4.9	41.5	11	19.5	0	4.9	244	-		41		0243866004793
-Sobeys Mini Ciabatta Buns 8pk	214	7.1	42.9	2.4	0	2.4		381	-		42		0288637203999
-Sobeys Mini Filled Croissant	378	6.7	53.3	17.8	20	6.7	7.8	378	-		45		0249300805292
-Sobeys Mini Monster Cookies	500	0	65.4	23.1	34.6	0	7.7	365	-		26		0233669906790
-Sobeys Mini Roasted Garlic Ciabatta Bun	214	7.1	42.9	2.4	0	2.4	0.5	381	-		42		0288659203991
-Sobeys Mixed Berries	36	0.7	9.3	0	5.7	2.9	0	1	-		140		0208080205944
-Sobeys Mixed Berries Cup	36	0.7	9.3	0.1	5.7	2.9	0	1	-		140		0208080306443
-Sobeys Mixed Berry Parfait	137	3.7	22.3	4	11.7	2	2.3	42	-		300		0235283905319
-Sobeys Mixed Deli Meat Sandwhich	191	10.2	21.9	6.5	2.3	0.9	2.8	460	-		215		0233834206496
+Sobeys Meatballs Bbq Cold Safeway	175	13.8	13.8	7.5	10	0	2.5	462	-		80		0273252411195	piece:40
+Sobeys Mediterranean Style Snack Box	130	7.3	12	6	2.3	0.7	2	410	-		300		0223917807498	box:300
+Sobeys Medium Ground Chuck	270	17.7	0	22		0	9.2	57	-		141		0231619107969	unit:141
+Sobeys Medium Ground Chuck Burger	270	17.7	0	22	0	0	9.2	57	-		141		0231619013079	unit:141
+Sobeys Medium Ground Chuck Burger, Raw	270	17.7	0	22	0	0	9.2	57	-		141		0231619306720	unit:141
+Sobeys Melon Mania	33	0.7	8	0.1	7.3	0.7	0.1	10	-		150		0208571101946	cup:224.9
+Sobeys Milk Chocolate Almonds	550	10	52.5	35	45	5	15	50	-		40		0205885211958	cup:160
+Sobeys Min Cheese Croissants	469	9.4	50	25	6.2	3.1	10.9	531	-		32		0222779703498	croissant:32
+Sobeys Mini Apple And Cherry Danish	293	4.9	41.5	11	17.1	0	4.9		-		41		0243868804995	unit:41
+Sobeys Mini Blueberry Strudel	286	2.9	40	11.4	17.1	1.4	5	286	-		70		0271660303507	piece:70
+Sobeys Mini Cherry Danish	293	4.9	41.5	11	19.5	0	4.9	244	-		41		0243866004793	unit:41
+Sobeys Mini Ciabatta Buns 8pk	214	7.1	42.9	2.4	0	2.4		381	-		42		0288637203999	bun:42
+Sobeys Mini Filled Croissant	378	6.7	53.3	17.8	20	6.7	7.8	378	-		45		0249300805292	unit:45
+Sobeys Mini Monster Cookies	500	0	65.4	23.1	34.6	0	7.7	365	-		26		0233669906790	cookie:13
+Sobeys Mini Roasted Garlic Ciabatta Bun	214	7.1	42.9	2.4	0	2.4	0.5	381	-		42		0288659203991	bun:42
+Sobeys Mixed Berries	36	0.7	9.3	0	5.7	2.9	0	1	-		140		0208080205944	cup:140
+Sobeys Mixed Berries Cup	36	0.7	9.3	0.1	5.7	2.9	0	1	-		140		0208080306443	cup:140
+Sobeys Mixed Berry Parfait	137	3.7	22.3	4	11.7	2	2.3	42	-		300		0235283905319	cup:300
+Sobeys Mixed Deli Meat Sandwhich	191	10.2	21.9	6.5	2.3	0.9	2.8	460	-		215		0233834206496	sandwich:215
 Sobeys Mixed Deli Meat Sub	191	10.2	21.9	6.5	2.3	0.9	2.8	42	-		215		0233840908995
-Sobeys Mixed Deli Meat Sub Sandwich - Black Forest Ham, Oven Roast Turkey	191	10.2	21.9	6.5	2.3	0.9	2.8	460	-		215		0233834105997
-Sobeys Mixed Fruit Salad Large	43	0.7	9.3	0.1	7.9	1.4		7	-		140		0208079310741
+Sobeys Mixed Deli Meat Sub Sandwich - Black Forest Ham, Oven Roast Turkey	191	10.2	21.9	6.5	2.3	0.9	2.8	460	-		215		0233834105997	sandich:215
+Sobeys Mixed Fruit Salad Large	43	0.7	9.3	0.1	7.9	1.4		7	-		140		0208079310741	cup:280
 Sobeys Mixed berries Fresh	36	0	9.3	0.1	5.7	2.9	0	1	-		140		0208080605546
-Sobeys Mjni Chocolate Chip Cookies	462	7.7	61.5	19.2	34.6	0	5.8	327	-		26		0242128406290
-Sobeys Monster Cookie	452	6.5	61.3	19.4	35.5	0	6.5	306	-		31		0285153206497
-Sobeys Monster Cookies	452	6.5	61.3	19.4	35.5	0	6.5	306	-		31		0285153804990
-Sobeys Montreal Style Turkey Breast	110	21	3	1	1	0	0.4	990	-		100		0233651410083
+Sobeys Mjni Chocolate Chip Cookies	462	7.7	61.5	19.2	34.6	0	5.8	327	-		26		0242128406290	cookie:13
+Sobeys Monster Cookie	452	6.5	61.3	19.4	35.5	0	6.5	306	-		31		0285153206497	cookie:31
+Sobeys Monster Cookies	452	6.5	61.3	19.4	35.5	0	6.5	306	-		31		0285153804990	biscuit:31
+Sobeys Montreal Style Turkey Breast	110	21	3	1	1	0	0.4	990	-		100		0233651410083	unit:100
 Sobeys Montreal smoked Meat	127	18.2	3.6	4.5	0	1.8	1.8	782	-		55		0263407609508
-Sobeys Mountain Grain Bread	243	10	42.9	4.3	2.9	2.9		329	-		70		0288769504292
+Sobeys Mountain Grain Bread	243	10	42.9	4.3	2.9	2.9		329	-		70		0288769504292	tranche:35
 Sobeys Mumbai Chicken Breast	128	20.8	1.6	4					-		125		0234444117790
 Sobeys Oat Bran Bread	400	15.7	71.4	5.7	4.3	5.7	0.7	657	-		70		0272682304497
 Sobeys Old Forest Salami	360	25	2	29	0	0	11	1630	-		100		0215650304983
-Sobeys Oven Roasted Pepercorn Spiced Turkey	120	20	4	2	0	2		520	-		50		0270087608417
-Sobeys Oven Roasted Peppercorn Spiced Turkey	120	20	4	2	0	2	0	520	-		50		0270087406136
-Sobeys Oven Roasted Peppercorn Turkey	120	20	4	2	0	2	0	520	-		50		0270087717966
-Sobeys Oven Roasted Turkey	120	20	4	2	0	0		640	-		50		0240960209291
-Sobeys Panache Oven Roasted Turkey	120	20	4	2	0	0	0.4	720	-		50		0220534905750
-Sobeys Panache Sundried Tomato Basil Turkey	120	20	4	2	0	0	0.4	620	-		50		0270080009778
-Sobeys Parmesan Cheese	400	33.3	0	30	0	0	20	600	-		15		0265389415061
-Sobeys Parmigiano Reggiano 24 Months	400	33.3	0	30	0	0	20	667	-		30		0268085313266
-Sobeys Pasta Salad	200	4.3	15	14.3	0.7	0.7	2.1	243	-		140		0224822201845
-Sobeys Pennette Pasta Salad With Feta Cheese	200	4.3	15	14.3	0.7	0.7	2.1	243	-		140		0224822306670
-Sobeys Pepperoni Flatbread	282	13.7	27.4	13.7	3.4	0.9	6	786	-		117		0212990706996
+Sobeys Oven Roasted Pepercorn Spiced Turkey	120	20	4	2	0	2		520	-		50		0270087608417	slice:12.5
+Sobeys Oven Roasted Peppercorn Spiced Turkey	120	20	4	2	0	2	0	520	-		50		0270087406136	slice:12.5
+Sobeys Oven Roasted Peppercorn Turkey	120	20	4	2	0	2	0	520	-		50		0270087717966	tranche:12.5
+Sobeys Oven Roasted Turkey	120	20	4	2	0	0		640	-		50		0240960209291	slice:12.5
+Sobeys Panache Oven Roasted Turkey	120	20	4	2	0	0	0.4	720	-		50		0220534905750	slice:12.5
+Sobeys Panache Sundried Tomato Basil Turkey	120	20	4	2	0	0	0.4	620	-		50		0270080009778	slice:12.5
+Sobeys Parmesan Cheese	400	33.3	0	30	0	0	20	600	-		15		0265389415061	tbsp:15
+Sobeys Parmigiano Reggiano 24 Months	400	33.3	0	30	0	0	20	667	-		30		0268085313266	cm cube:12
+Sobeys Pasta Salad	200	4.3	15	14.3	0.7	0.7	2.1	243	-		140		0224822201845	cup:280
+Sobeys Pennette Pasta Salad With Feta Cheese	200	4.3	15	14.3	0.7	0.7	2.1	243	-		140		0224822306670	cup:280
+Sobeys Pepperoni Flatbread	282	13.7	27.4	13.7	3.4	0.9	6	786	-		117		0212990706996	unit:234
 Sobeys Pesto Chicken and Havarti Sandwich	218	10.3	18.2	12.1	2.1	1.5	2.7	379	-		330		0225331807498
-Sobeys Pineapple & Berry Salad	43	0.7	10.7	0.1	7.9	2.1	0	1	-		140		0254595405744
-Sobeys Pineapple & Strawberry Small	43	0.7	10.7	0.1	7.9	1.4	0	1	-		140		0254594905757
-Sobeys Pineapple Chunks	53	0.7	12.7	0.1	10	1.3	0		-		150		0208578404163
-Sobeys Pizza Pretzels	247	8.7	40.7	5.3	4.7	2	2	427	-		150		0215968304491
+Sobeys Pineapple & Berry Salad	43	0.7	10.7	0.1	7.9	2.1	0	1	-		140		0254595405744	cup:280
+Sobeys Pineapple & Strawberry Small	43	0.7	10.7	0.1	7.9	1.4	0	1	-		140		0254594905757	cup:186.7
+Sobeys Pineapple Chunks	53	0.7	12.7	0.1	10	1.3	0		-		150		0208578404163	eup:300
+Sobeys Pizza Pretzels	247	8.7	40.7	5.3	4.7	2	2	427	-		150		0215968304491	unit:150
 Sobeys Pizza, Flat Bread Hawaiian	194	10.3	22.4	6.1	4.8	0.6	2.7	521	-		165		0288454706994
-Sobeys Popcorn Chicken	267	10	17.5	16.7	5	0.8	2.1	433	-		120		0249213604241
-Sobeys Pork & Beef Meatballs In Pomodoro Sauce	233	11.7	5	18.3	1.7	0	5	400	-		60		0246549613961
-Sobeys Pork Breakfast Sausage Patties	381	14.3	1.6	34.9			11.1	492	-		63		0055742582536
-Sobeys Pork Loin Center Chop Maple	216	18.4	6.4	12.8	3.2	0.8	4.8	712	-		125		0291822804550
-Sobeys Pork Loin Centre Chop Maple	216	18.4	6.4	12.8	3.2	0.8	4.8	712	-		125		0291822504856
-Sobeys Portion Maple Chipotle Salmon	204	18.6	5.3	12.4	2.7	0	2.7	575	-		113		0235936807984
-Sobeys Potato Buns	220	7	42	3	5	2		0	-		100		0288585206493
-Sobeys Prepared In-store Cooked Garlic Shrimp Griller	376	45.6	8.8	18.4	0	0	4	1280	-		125		0218315706993
+Sobeys Popcorn Chicken	267	10	17.5	16.7	5	0.8	2.1	433	-		120		0249213604241	piece:8
+Sobeys Pork & Beef Meatballs In Pomodoro Sauce	233	11.7	5	18.3	1.7	0	5	400	-		60		0246549613961	meatball:60
+Sobeys Pork Breakfast Sausage Patties	381	14.3	1.6	34.9			11.1	492	-		63		0055742582536	piece:63
+Sobeys Pork Loin Center Chop Maple	216	18.4	6.4	12.8	3.2	0.8	4.8	712	-		125		0291822804550	unt:187.4
+Sobeys Pork Loin Centre Chop Maple	216	18.4	6.4	12.8	3.2	0.8	4.8	712	-		125		0291822504856	unit:187.4
+Sobeys Portion Maple Chipotle Salmon	204	18.6	5.3	12.4	2.7	0	2.7	575	-		113		0235936807984	unit:113
+Sobeys Potato Buns	220	7	42	3	5	2		0	-		100		0288585206493	bun:100
+Sobeys Prepared In-store Cooked Garlic Shrimp Griller	376	45.6	8.8	18.4	0	0	4	1280	-		125		0218315706993	unit:250
 Sobeys Protein Snack Box	119	12.2	2.8	6.6	1.9	0.3	2.5	150	-		320		0223922206491
 Sobeys Pulled Chipotle Chicken	200	17	0	14			4	260	-		100		0259089906561
-Sobeys Pulled Roasted Chicken	210	19	0	15	0	0	4.5	75	-		100		0280789009054
-Sobeys Pumpernickel Bread	213	8	45.3	1.3	2.7	5.3		413	-		75		0299106304499
-Sobeys Pumpkin Spice Bar Cake	371	4.3	48.6	18.6	32.9	1.4	12.9	314	-		70		0236657509997
-Sobeys Pumpkin Tart	255	3.6	36.4	9.1	20	1.8	2.7	73	-		55		0243660105993
+Sobeys Pulled Roasted Chicken	210	19	0	15	0	0	4.5	75	-		100		0280789009054	cup:300.3
+Sobeys Pumpernickel Bread	213	8	45.3	1.3	2.7	5.3		413	-		75		0299106304499	loaf:449.1
+Sobeys Pumpkin Spice Bar Cake	371	4.3	48.6	18.6	32.9	1.4	12.9	314	-		70		0236657509997	cake:419.2
+Sobeys Pumpkin Tart	255	3.6	36.4	9.1	20	1.8	2.7	73	-		55		0243660105993	tart:55
 Sobeys Quarter Chicken White	205	18.8	0	15.2	0	0	4.5	112	-		112		0216568304492
-Sobeys Regular Ground Beef Raw	290	16	0	25	0	0	10	65	-		100		0211655120771
-Sobeys Regular Potato Wedges	143	2.9	22.9	5	0	2.9	0.3	314	-		70		0227354403794
-Sobeys Ricardo Chicken Breast	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0233688618384
+Sobeys Regular Ground Beef Raw	290	16	0	25	0	0	10	65	-		100		0211655120771	pack:100
+Sobeys Regular Potato Wedges	143	2.9	22.9	5	0	2.9	0.3	314	-		70		0227354403794	package:140
+Sobeys Ricardo Chicken Breast	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0233688618384	morceau:250
 Sobeys Roast Beef And Cheddar Sandwich	181	11.9	19.4	6.9	1.2	2.5	3.1	506	-		160		0240936206491
 Sobeys Roast Beef And Mashed Potato’s	101	9.3	7.5	4					-		375		0234262807491
-Sobeys Roast Turkey Sub Sandwich	191	10.7	22.3	6	2.8	0.9	2.3	493	-		215		0233836105995
-Sobeys Roasted Brussels And Carrots	43	2.4	8.5	0	2.4	2.4		37	-		82		0024391643916
+Sobeys Roast Turkey Sub Sandwich	191	10.7	22.3	6	2.8	0.9	2.3	493	-		215		0233836105995	sandwich:215
+Sobeys Roasted Brussels And Carrots	43	2.4	8.5	0	2.4	2.4		37	-		82		0024391643916	cup:109.3
 Sobeys Roasted Chipotle Chicken	190	15	1	14	0	0	4	510	-		100		0246660813998
 Sobeys Roasted Turkey	110	20	4	2	0	0		710	-		100		0240959209349
-Sobeys Safeway 100% Butter Danish Blurberry Cheese	286	4.8	37.1	12.4	12.4	1.9			-		105		0222835701291
-Sobeys Safeway Lean Ground Beef Burgers 2pk, Raw	213	19.9	0	14.2	0		5	63830	-		141		0211675109169
-Sobeys Salad	150	9	4	11	1	2	5	400	-		100		0235232312175
-Sobeys Salmon With Roasted Red Pepper And Garlic Glaze	152	20	4.8	5.6	1.6	0	0	624	-		125		0236007309680
-Sobeys Salt And Pepper Sausage	247	14	0	20.7	0	0	6.7	527	-		150		0263358911187
-Sobeys Salted Caramel Dessert Cake	442	2.9	51	26	41.3	1.9	10.6	327	-		104		0234167221996
-Sobeys Samosa Vegetable, Cooked	221	7.9	27.1	10	2.9	2.9	1.4	443	-		140		0245893203996
-Sobeys San Fran Sourdough Crusty Buns	225	10	42.5	2.5	2.5	0		450	-		40		0289523004799
-Sobeys San Francisco Style Bread Boule	213	8	44	1.3	2.7	2.7		440	-		75		0283129004795
-Sobeys Sesame Seed Bagel	274	9.7	47.8	5.3	3.5	3.5	0.4	434	-		113		0025586112039
-Sobeys Seven Grain Veggie Wrap	193	5.8	27.6	6.9	1.5	2.9	0.7	509	-		275		0288702706998
-Sobeys Shaved Turkey	91	15.9	2.3	2.3	0	0		795	-		44		0229533607535
+Sobeys Safeway 100% Butter Danish Blurberry Cheese	286	4.8	37.1	12.4	12.4	1.9			-		105		0222835701291	danish:105
+Sobeys Safeway Lean Ground Beef Burgers 2pk, Raw	213	19.9	0	14.2	0		5	63830	-		141		0211675109169	unit:141
+Sobeys Salad	150	9	4	11	1	2	5	400	-		100		0235232312175	cup:50
+Sobeys Salmon With Roasted Red Pepper And Garlic Glaze	152	20	4.8	5.6	1.6	0	0	624	-		125		0236007309680	unit:250
+Sobeys Salt And Pepper Sausage	247	14	0	20.7	0	0	6.7	527	-		150		0263358911187	sausage:150
+Sobeys Salted Caramel Dessert Cake	442	2.9	51	26	41.3	1.9	10.6	327	-		104		0234167221996	cake:1253
+Sobeys Samosa Vegetable, Cooked	221	7.9	27.1	10	2.9	2.9	1.4	443	-		140		0245893203996	samosa:140
+Sobeys San Fran Sourdough Crusty Buns	225	10	42.5	2.5	2.5	0		450	-		40		0289523004799	petit pain:40
+Sobeys San Francisco Style Bread Boule	213	8	44	1.3	2.7	2.7		440	-		75		0283129004795	loaf:449.1
+Sobeys Sesame Seed Bagel	274	9.7	47.8	5.3	3.5	3.5	0.4	434	-		113		0025586112039	bagel:113
+Sobeys Seven Grain Veggie Wrap	193	5.8	27.6	6.9	1.5	2.9	0.7	509	-		275		0288702706998	wrap:275
+Sobeys Shaved Turkey	91	15.9	2.3	2.3	0	0		795	-		44		0229533607535	tranche:22
 Sobeys Shepherds Pie	134	6.2	8.8	8.5	1.3	1.3		415	-		388		0265004105995
-Sobeys Shortbread Cookie	484	3.2	54.8	29	16.1	3.2		371	-		31		0285155206495
-Sobeys Shortbread With Chocolate Drizzle	500	2.9	52.9	29.4	20.6	2.9	14.7	338	-		34		0243796206496
-Sobeys Shredded Rotisserie Chicken	210	19	0	15			4.5	110	-		100		0280789604969
-Sobeys Shrimp & crab Flavoured Seafood Snack Pack	113	11.7	12.2	1.7	6.1	0.4	0.4	504	-		230		0229633304495
-Sobeys Small Bar Made With Caramel Drumstick	403	4.2	50	20.8	36.1	1.4	11.1	306	-		72		0242056710292
-Sobeys Small Caesar Salad With Cheese And Bacon	94	6.3	4.3	6.7	1.2	2		267	-		255		0235233705952
-Sobeys Smoked Turkey Breast	90	16	2	2	2	0			-		50		0220223514898
-Sobeys Smoked meat & Sweet Onion Mustard Croissant	231	12.3	18.5	12.3	5.1	1	6.7	605	-		195		0266347706993
-Sobeys Snack Tray	204	9.9	12.6	12.3	6.3	0.6	6.6	407	-		334		0227540408497
+Sobeys Shortbread Cookie	484	3.2	54.8	29	16.1	3.2		371	-		31		0285155206495	biscuit:31
+Sobeys Shortbread With Chocolate Drizzle	500	2.9	52.9	29.4	20.6	2.9	14.7	338	-		34		0243796206496	cookie:34
+Sobeys Shredded Rotisserie Chicken	210	19	0	15			4.5	110	-		100		0280789604969	cup:300.3
+Sobeys Shrimp & crab Flavoured Seafood Snack Pack	113	11.7	12.2	1.7	6.1	0.4	0.4	504	-		230		0229633304495	plateau:230
+Sobeys Small Bar Made With Caramel Drumstick	403	4.2	50	20.8	36.1	1.4	11.1	306	-		72		0242056710292	cake:431.1
+Sobeys Small Caesar Salad With Cheese And Bacon	94	6.3	4.3	6.7	1.2	2		267	-		255		0235233705952	unit:255
+Sobeys Smoked Turkey Breast	90	16	2	2	2	0			-		50		0220223514898	slice:12.5
+Sobeys Smoked meat & Sweet Onion Mustard Croissant	231	12.3	18.5	12.3	5.1	1	6.7	605	-		195		0266347706993	croissant:195
+Sobeys Snack Tray	204	9.9	12.6	12.3	6.3	0.6	6.6	407	-		334		0227540408497	package:334
 Sobeys Sobey Lean Ground Beef	210	20	0	14	0			65	-		100		0211665511149
 Sobeys Sobey's Maple Ham	100	16	2	2.5					-		100		0288815417613
-Sobeys Soft White Kaiser Buns	232	8.9	42.9	3.6	1.8	1.8		411	-		56		0268834203992
-Sobeys Sour Jubes	275	0	67.5	0	42.5	0		12	-		40		0220895903068
-Sobeys Sourdough Bread Boule	253	10.7	52	2	1.3	2.7		547	-		75		0283121404005
-Sobeys Sourdough Cheese Bread	253	10.8	47	4.2	1.2	2.4		542	-		83		0249418804996
-Sobeys Sourdough Loaf	242	9.7	46.8	1.6	0	1.6	0.2	548	-		62		0271846304496
-Sobeys Spicy Chicken Breast	130	22	5	3	0	1	0.5	710	-		100		0242343011927
-Sobeys Strawberry Cheese Danish	286	4.8	38.1	12.4	13.3	1.9	7.6	229	-		105		0222841105991
-Sobeys Strawberry Cheese Straddle	289	5.3	36.8	13.2	15.8	2.6	6.6	276	-		38		0233658304491
-Sobeys Strawberry With Goat Cheese And Almond	70	2	11	3	7	3		20	-		100		0235250210071
-Sobeys Strawberry, Goat Cheese, Almond Salad	70	2	11	3	7	3			-		100		0235250608298
-Sobeys Strawberry, Goat Cheese, Almond, Spinach Salad	100	3	14	4	9	3		10	-		100		0235250810752
-Sobeys Stuffing Rolls	278	6.9	22.2	18.1	1.4	1.4	5.6	736	-		72		0217288701295
-Sobeys Sugar Cookies Christmas Trees	464	3.6	60.7	21.4	28.6	0	10.7	357	-		28		0284177804993
-Sobeys Sweet & Sour Pork	218	8.9	27.5	7.9	11.1	1.4	1.2	246	-		280		0234677610952
-Sobeys Sweet And Sour Pork Lo Mein Noodles	218	8.9	27.5	7.9	11.1				-		280		0234677808588
-Sobeys Toast Beef Sub Sandwich	186	8.8	21.9	6.5	2.3	0.9	2.8	414	-		215		0233837105994
+Sobeys Soft White Kaiser Buns	232	8.9	42.9	3.6	1.8	1.8		411	-		56		0268834203992	bun:56
+Sobeys Sour Jubes	275	0	67.5	0	42.5	0		12	-		40		0220895903068	piece:4.4
+Sobeys Sourdough Bread Boule	253	10.7	52	2	1.3	2.7		547	-		75		0283121404005	loaf:600
+Sobeys Sourdough Cheese Bread	253	10.8	47	4.2	1.2	2.4		542	-		83		0249418804996	loaf:497
+Sobeys Sourdough Loaf	242	9.7	46.8	1.6	0	1.6	0.2	548	-		62		0271846304496	loaf:371.3
+Sobeys Spicy Chicken Breast	130	22	5	3	0	1	0.5	710	-		100		0242343011927	morceau:100
+Sobeys Strawberry Cheese Danish	286	4.8	38.1	12.4	13.3	1.9	7.6	229	-		105		0222841105991	danoise:105
+Sobeys Strawberry Cheese Straddle	289	5.3	36.8	13.2	15.8	2.6	6.6	276	-		38		0233658304491	unit:38
+Sobeys Strawberry With Goat Cheese And Almond	70	2	11	3	7	3		20	-		100		0235250210071	cup:50
+Sobeys Strawberry, Goat Cheese, Almond Salad	70	2	11	3	7	3			-		100		0235250608298	cup:50
+Sobeys Strawberry, Goat Cheese, Almond, Spinach Salad	100	3	14	4	9	3		10	-		100		0235250810752	cup:50
+Sobeys Stuffing Rolls	278	6.9	22.2	18.1	1.4	1.4	5.6	736	-		72		0217288701295	unit:72
+Sobeys Sugar Cookies Christmas Trees	464	3.6	60.7	21.4	28.6	0	10.7	357	-		28		0284177804993	cookie:28
+Sobeys Sweet & Sour Pork	218	8.9	27.5	7.9	11.1	1.4	1.2	246	-		280		0234677610952	package:280
+Sobeys Sweet And Sour Pork Lo Mein Noodles	218	8.9	27.5	7.9	11.1				-		280		0234677808588	package:280
+Sobeys Toast Beef Sub Sandwich	186	8.8	21.9	6.5	2.3	0.9	2.8	414	-		215		0233837105994	sandwich:215
 Sobeys Top Sirloin Steal	206	23	0	13			5		-		100		0215510214759
-Sobeys Traditional Breakfast Pork Sausage	120	19.3	2.4	3.6	1.2	0	1.2	639	-		83		0273696104813
-Sobeys Tuna Salad Sandwich - Whole Wheat	281	13.1	22.5	15.6	3.1	2.5	2.5	294	-		160		0247263105992
-Sobeys Turkey Breast Roast Montreal Style	110	21	3	1	1	0		990	-		100		0233651409582
-Sobeys Turkey Cranberry Sandwich	262	11.6	20.3	14.7	3.8	0.9	4.1	522	-		320		0234072908999
-Sobeys Twin Buns	254	8.5	52.1	2.8	2.8	2.8	0.6	549	-		71		0248759160549
-Sobeys Twin Rolls	254	8.5	52.1	2.8	2.8	2.8	0.6	549	-		71		0248759805297
-Sobeys Unbreaded Chicken Wings	177	16.9	3.1	10.8	0	0	3.1	408	-		130		0215932009773
-Sobeys Unsliced White Bread	243	8.6	42.9	3.6	2.9	1.4		400	-		70		0240260202398
+Sobeys Traditional Breakfast Pork Sausage	120	19.3	2.4	3.6	1.2	0	1.2	639	-		83		0273696104813	sausage:83
+Sobeys Tuna Salad Sandwich - Whole Wheat	281	13.1	22.5	15.6	3.1	2.5	2.5	294	-		160		0247263105992	sandwich:160
+Sobeys Turkey Breast Roast Montreal Style	110	21	3	1	1	0		990	-		100		0233651409582	unit:100
+Sobeys Turkey Cranberry Sandwich	262	11.6	20.3	14.7	3.8	0.9	4.1	522	-		320		0234072908999	sandwich:320
+Sobeys Twin Buns	254	8.5	52.1	2.8	2.8	2.8	0.6	549	-		71		0248759160549	bun:71
+Sobeys Twin Rolls	254	8.5	52.1	2.8	2.8	2.8	0.6	549	-		71		0248759805297	roll:71
+Sobeys Unbreaded Chicken Wings	177	16.9	3.1	10.8	0	0	3.1	408	-		130		0215932009773	wings and sauce:43.3
+Sobeys Unsliced White Bread	243	8.6	42.9	3.6	2.9	1.4		400	-		70		0240260202398	pain:419.2
 Sobeys Urban Fresh Artisan Style White Baguette	267	9.3	54.7	0.7	0	2.7	0	600	-		75		0217026903295
 Sobeys Urbanfresh 1/4 Dagwood Sandwich (288g)	174	10.1	20.8	5.2					-		288		0240941914497
-Sobeys Watermelon	30	0.7	7.3	0	6	0.7	0	1	-		150		0208580504578
-Sobeys White Baguette	231	7.7	6.4	19.2	1.3	1.3	0.3	436	-		78		0233356001999
-Sobeys White Big Boy Bun	234	9.4	43.8	3.1	3.1	1.6		406	-		64		0257977305793
-Sobeys White Big Boy Buns	234	9.4	43.8	3.1	3.1	1.6	0.3	406	-		64		0257977605497
-Sobeys White Brioche Hamberger Bun	279	9.3	46.5	8.1	11.6	2.3	2.3	349	-		43		0289306705004
-Sobeys White Brioche Hamburger Bun	279	9.3	46.5	8.1	11.6	2.3	2.3	349	-		43		0289306805292
-Sobeys White Hamburger Buns	292	8.3	56.2	5.2	6.2	2.1		542	-		48		0247691703494
-Sobeys White Hot Dog Bun	292	8.3	58.3	5.2	6.2	2.1		562	-		48		0227692404002
-Sobeys White Hot Dog Buns 8pk	292	8.3	58.3	5.2	6.2	2.1	0.6	562	-		48		0227692504290
-Sobeys White Kaiser Bun	225	8.5	42.3	3.5	2.8	1.4		408	-		71		0269850203997
-Sobeys White Sub Buns	282	9.2	53.4	4.6	4.6	1.5	0.8	405	-		131		0283405203997
-Sobeys White Tray Buns	257	8.6	51.4	2.9	2.9	2.9			-		35		0248467204597
+Sobeys Watermelon	30	0.7	7.3	0	6	0.7	0	1	-		150		0208580504578	cup:224.9
+Sobeys White Baguette	231	7.7	6.4	19.2	1.3	1.3	0.3	436	-		78		0233356001999	loaf:234.2
+Sobeys White Big Boy Bun	234	9.4	43.8	3.1	3.1	1.6		406	-		64		0257977305793	petit pain:64
+Sobeys White Big Boy Buns	234	9.4	43.8	3.1	3.1	1.6	0.3	406	-		64		0257977605497	bun:64
+Sobeys White Brioche Hamberger Bun	279	9.3	46.5	8.1	11.6	2.3	2.3	349	-		43		0289306705004	bun:43
+Sobeys White Brioche Hamburger Bun	279	9.3	46.5	8.1	11.6	2.3	2.3	349	-		43		0289306805292	bun:43
+Sobeys White Hamburger Buns	292	8.3	56.2	5.2	6.2	2.1		542	-		48		0247691703494	roll:48
+Sobeys White Hot Dog Bun	292	8.3	58.3	5.2	6.2	2.1		562	-		48		0227692404002	bun:48
+Sobeys White Hot Dog Buns 8pk	292	8.3	58.3	5.2	6.2	2.1	0.6	562	-		48		0227692504290	bun:48
+Sobeys White Kaiser Bun	225	8.5	42.3	3.5	2.8	1.4		408	-		71		0269850203997	bun:71
+Sobeys White Sub Buns	282	9.2	53.4	4.6	4.6	1.5	0.8	405	-		131		0283405203997	petit pain:131
+Sobeys White Tray Buns	257	8.6	51.4	2.9	2.9	2.9			-		35		0248467204597	bun:35
 Sobeys Whole Chicken	210	19	0	15	0	0	4.5	10	-		100		0236483414991
-Sobeys Whole Roasted Chicken	210	19	0	15	0	0	4.5	110	-		100		0226593212990
-Sobeys Whole Wheat Bun	233	9.3	41.9	3.5	2.3	4.7	0.2	395	-		43		0277751705007
-Sobeys Wings	238	13.1	11.5	15.4	0	0.8	3.1	554	-		130		0215966104697
-Sobeys Wings and sauce	279	10.3	15.2	20	5.5	0.6	3	576	-		165		0288980811353
-Sobeys Winnipeg Style Rye Bread	214	8.6	42.9	2.1	1.4	2.9		386	-		70		0240575104691
+Sobeys Whole Roasted Chicken	210	19	0	15	0	0	4.5	110	-		100		0226593212990	unit:100
+Sobeys Whole Wheat Bun	233	9.3	41.9	3.5	2.3	4.7	0.2	395	-		43		0277751705007	bun:43
+Sobeys Wings	238	13.1	11.5	15.4	0	0.8	3.1	554	-		130		0215966104697	wings and sauce:43.3
+Sobeys Wings and sauce	279	10.3	15.2	20	5.5	0.6	3	576	-		165		0288980811353	wings and sauce:55
+Sobeys Winnipeg Style Rye Bread	214	8.6	42.9	2.1	1.4	2.9		386	-		70		0240575104691	slice:35
 Sobeys Xtra Lean Ground Beef	160	20	0	9	0	0	4	65	-		100		0212472925167
-Sobeys Yogurt Cup	136	6.7	21.8	3	12.9	2	2	32	-		403		0246071303941
-Sobeys Zesty Italian Flatbread	295	11.8	27.8	16.5	2.5	1.3	5.1	806	-		237		0289453307991
+Sobeys Yogurt Cup	136	6.7	21.8	3	12.9	2	2	32	-		403		0246071303941	unit:403
+Sobeys Zesty Italian Flatbread	295	11.8	27.8	16.5	2.5	1.3	5.1	806	-		237		0289453307991	flatbread:237
 Sobey’s BBQ Whiskey Chicken Wings	200	16.8	2.4	14.4	2.4	0	4	312	-		125		0230898007137
-Sobey’s Bagel - Cinnamon/Raisin	290	10	60	1.5	12	3	0.3	45	-		113		0255865503696
-Sobey’s Boston Cream Donut	333	5	43.3	15	15	0	6.7	367	-		120		0289138706996
-Sobey’s Cheese Hotsog Bun	309	12.7	45.5	8.2	3.6	1.8	3.6	582	-		55		0241871705001
-Sobey’s Cherry Butter Croissant	350	6.2	40	17.5	13.8	1.2	10	350	-		80		0216787804995
-Sobey’s Chicken Salad Sandwich White Bread	262	15.6	21.9	12.5	2.5	1.2	1.9	350	-		160		0240911206492
-Sobey’s Chicken Tenders	257	12.2	28.4	10.8	1.4		2	797	-		74		0247543517002
+Sobey’s Bagel - Cinnamon/Raisin	290	10	60	1.5	12	3	0.3	45	-		113		0255865503696	bagel:113
+Sobey’s Boston Cream Donut	333	5	43.3	15	15	0	6.7	367	-		120		0289138706996	unit:120
+Sobey’s Cheese Hotsog Bun	309	12.7	45.5	8.2	3.6	1.8	3.6	582	-		55		0241871705001	bun:55
+Sobey’s Cherry Butter Croissant	350	6.2	40	17.5	13.8	1.2	10	350	-		80		0216787804995	morceau:80
+Sobey’s Chicken Salad Sandwich White Bread	262	15.6	21.9	12.5	2.5	1.2	1.9	350	-		160		0240911206492	sandwich:160
+Sobey’s Chicken Tenders	257	12.2	28.4	10.8	1.4		2	797	-		74		0247543517002	piece:24.7
 Sobey’s Compliments Lean Ground Beef	210	20	0	14	0	0	5	65	-		100		0211666126632
-Sobey’s Deli Oven Roasted Peppercorn Turkey	120	20	4	2	0	2	0.4	520	-		50		0270087322542
+Sobey’s Deli Oven Roasted Peppercorn Turkey	120	20	4	2	0	2	0.4	520	-		50		0270087322542	slice:12.5
 Sobey’s Deli Turkey Breast Deli - Montreal Style	110	21	3	1	1		0.4	990	-		100		0233651422390
 Sobey’s Deluxe Flatbread	213	10.3	21.9	9	3.2	0.6	3.9	594	-		155		0213003706996
 Sobey’s Finest Sausage & Meat Hungarian smoked sausages	300	21	2	22	0	0	8	1200	-		100		0243196809020
-Sobey’s NL Mountain Grain Bread	329	12.9	51.4	10	4.3	7.1	1.4	414	-		70		0272685104698
-Sobey’s Oatmeal Chocolate Chip Cookie	419	6.5	61.3	16.1	29	3.2	8.1	339	-		31		0285152406294
-Sobey’s Red Velvet Sliced Iced Cake	380	4	54	16	36	2	3	320	-		50		0241768804992
-Sobey’s Tortillas	295	8.2	49.2	7.4	4.9	1.6	1.6	525	-		61		0055915014444
-Sobey’s Turkey Cranberry Flatwich Sandwich	196	12.8	21.2	6.8	2.4	0.8	2	584	-		250		0265217706996
-T&T Buckwheat Soba Noodles	353	10.6	71.8	1.2	0	4.7	0.4	459	-		85		0776703307240
+Sobey’s NL Mountain Grain Bread	329	12.9	51.4	10	4.3	7.1	1.4	414	-		70		0272685104698	slice:35
+Sobey’s Oatmeal Chocolate Chip Cookie	419	6.5	61.3	16.1	29	3.2	8.1	339	-		31		0285152406294	cookie:31
+Sobey’s Red Velvet Sliced Iced Cake	380	4	54	16	36	2	3	320	-		50		0241768804992	slice:50
+Sobey’s Tortillas	295	8.2	49.2	7.4	4.9	1.6	1.6	525	-		61		0055915014444	tortillas:61
+Sobey’s Turkey Cranberry Flatwich Sandwich	196	12.8	21.2	6.8	2.4	0.8	2	584	-		250		0265217706996	sandwich:250
+T&T Buckwheat Soba Noodles	353	10.6	71.8	1.2	0	4.7	0.4	459	-		85		0776703307240	package:850
 Tokimi Zaru Soba	360	12	75	1.5	4	3	0	640	-		100		8357470002167
 Voilà by Sobeys Beef Strip Loin Steak (Raw)	212	20.4	0	14.2	0	0	6.2	53	-		113		0258775622198
-White Buns Sobeys	257	8.6	51.4	2.9	2.9	2.9		543	-		35		0248467104699
+White Buns Sobeys	257	8.6	51.4	2.9	2.9	2.9		543	-		35		0248467104699	petit pain:35
 Asian style soba noodle	350	14	65	2	0	1	0	760	-				6901206154945
 Nouilles de riz soba	353	10.6	76.5	1.8	1.2	3.5	0	0	-				0007064106413
 Nouilles sobs	353	11.8	74.1	1.2	14.1	3.5	0.4	400	-				0362774106198

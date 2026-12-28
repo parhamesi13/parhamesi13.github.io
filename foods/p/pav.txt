@@ -1,12 +1,12 @@
 Gerblé Pavot Citron	463	9.4	62	18	16	7.6	1.6	80	4	322 500	12		3175681066632
 Gerblé Biscuits 3 graines Kasha, Sésame, Pavot	448	9.5	60	17	17	8.7	1.6	168	3	330 500			3175681257535
-Pavesi Gocciole	488	6.5	64	22	22	4.1	6.2	212	4	322 500 503	12		8013355999143
+Pavesi Gocciole	488	6.5	64	22	22	4.1	6.2	212	4	322 500 503	12		8013355999143	biscotto:12
 Mercadona Pechuga de Pavo	89	19.5	0.9	1.3	0.9		0.5	747	4	250 301 407 451 508	100		8480000057105
 Jacquet Pavé à la Farine Complète	265	10	47	2.7	4.2	6.3	0.4	480	4		32		3029330068518
-Pavlidis Merenda	524	3.6	64	28	63	2.6	7.7	92	3		20		7622201126032
+Pavlidis Merenda	524	3.6	64	28	63	2.6	7.7	92	3		20		7622201126032	tbsp:20
 Garden Gourmet Pavé gourmand épinards et fromage	214	9.4	19	10.4	1	3.5	2.3	392	4	267	90		7613035694897
 Cereal bio Sablés sésame & pavot	490	8.6	59	23	19	6.5	2.3	100	4	322 503	10		3175681060494
-Schär CIABATTINE - Petits pavés précuits	231	4.6	42	3.3	3.9	6.8	0.6	480	4	330 334 464	50		8008698010259
+Schär CIABATTINE - Petits pavés précuits	231	4.6	42	3.3	3.9	6.8	0.6	480	4	330 334 464	50		8008698010259	roll:50
 Ocean Sea Pavés de saumon Rose du Pacifique	107	21	0	2.5	0	0	0.5	79	1		100		20174552
 Pavlakis Yogurt Greco Senza Lattosio 500g	59	10	4	0	4		0		-		100		8023788049056
 Céréal Bio CROQ'SOJA Curry et Pavot	182	14	6.6	10	1.9	4.9	1.8	440	3		100		3259011046300
@@ -32,9 +32,9 @@ Mercadona Pechuga Pavo Peito de Peru Finas Lonchas Fatias	78	17.8	0.6	0.5	0.6	0	
 Intermarché Pave Multicereale P&c 400g	266	9.5	46	3.7	2.1	5.3	0.4	480	4		100		3250393047664
 Asda Stonebaked Pave Rolls	292	9.8	58	1.4	3	3.1	0.5	440	4	1510 300			5057172668427
 Monique Ranou Pavé Panés végétaux Epinards Fromage	248	13	18	13	1.2	3.7	3.7	340	4	267 461	90		3250392859725
-Sainsbury's Walnut Pave	273	9.4	42	7.8	1.1	5.1	0.5	2062	3	300	100		01147537
+Sainsbury's Walnut Pave	273	9.4	42	7.8	1.1	5.1	0.5	2062	3	300	100		01147537	bread:100
 Nuestra Alacena Pétalos Pechuga Pavo	96	22	0.5	0.7				629	-				8480017316875
-Taj Mahal Pav Bhaji	128	7.2	5.6	8	1.6	4	2.4	376	3		125		0059443600094
+Taj Mahal Pav Bhaji	128	7.2	5.6	8	1.6	4	2.4	376	3		125		0059443600094	cup:250
 Litehouse Vinaigrette graines de pavot	167	0.7	20	10	20		1.3	700	2			1	0077661115329
 Endalada Ensalada de brotes y pavo	100	6.1	5.1	6.1	1.4		3.4	320	4	202 250 262 300 316 330 401 407 410 415 420 451 509 621 635			8480000806963
 Lidl Albóndigas pollo y pavo	176	14.2	6.8	9.5	0.2		2.9	401	4	224 301 412 450 464 500	100		20477455
@@ -53,8 +53,8 @@ Meggle Paprika u Pavlaci	136	5	2.7	11			6.9		-				8606106964127
 Peñaranda Pechuga de Pavo	92	19.5	1.7	0.8			0.3	1171	-		60		7502221580369
 D.C.'s smokehouse Jamon de pavo	95	16	1	3	1		1.1		-		21		1094922321281
 Ww Cabillaud fondue de poireaux et riz aux graines de pavot	104	7.4	12	2.7	1.5	1	1.1		-		280		0041250000457
-Lala Salchicha de pavo Plenia Pro	142	14	2.4	8.5	0	0	1.5	730	-		62		7501020572735
-Frontier Bakery Pav Bhaji Buns	262	7.1	50	2.4	2.4	2.4	0.5	452	-		42		0628242841320
+Lala Salchicha de pavo Plenia Pro	142	14	2.4	8.5	0	0	1.5	730	-		62		7501020572735	sausage:62.5
+Frontier Bakery Pav Bhaji Buns	262	7.1	50	2.4	2.4	2.4	0.5	452	-		42		0628242841320	bun:42
 Grand Frais Pavé de saumon à l'escabèche	222	20	0.8	16	0.6		2.6		-		312		00955294
 Pavé d’affinois mini	343	15	1	31	1		21		-		30		13079943
 Realvalle Pechuga de pavo	93	15	1.5	3			1.1		-		225		05649112
@@ -75,12 +75,12 @@ Marks & Spencers 6 Seeded Paves Rolls	269	8.7	50.6	2.5	2.6	4.5	0.3	3423	-		50		2
 Pav Bhaji	86	2.1	12.1	2.9	0	1.4	1.8	471	-				0839451000051
 Pavés de saumon COHO	190	25	1	9	0	0	2	250	-				0775200023103
 Pavés de saumon Coho - BBQ Tennessee	158	20.8	0.8	7.5	0		1.7	325	-				0775200023158
-Raja Bakery Pav Bhaji Buns White Bun	262	7.1	50	2.4	2.4	2.4	0.5	452	-		42		0872198000144
+Raja Bakery Pav Bhaji Buns White Bun	262	7.1	50	2.4	2.4	2.4	0.5	452	-		42		0872198000144	bun:42
 Vinaigrette citron et pavot	100	0.1	1	11	1		1	64	-				0069593121417
 Bridor Tuscan Loaf Pavé Toscan	253	9.3	52	2		2.7		547	-		75		0057483531088
 Pavão Calabresa	230	17	2	16	1	0	6	730	-		100		0215096308156
-Raja Bakery Bombay Pav Bhaji Buns	262	7.1	50	2.4	2.4	2.4	0.5	452	-		42		0872198000267
-Raja Bakery Pav Bhaji Buns	262	7.1	50	2.4	2.4	2.4	0.5	452	-		42		0872198000113
+Raja Bakery Bombay Pav Bhaji Buns	262	7.1	50	2.4	2.4	2.4	0.5	452	-		42		0872198000267	bun:42
+Raja Bakery Pav Bhaji Buns	262	7.1	50	2.4	2.4	2.4	0.5	452	-		42		0872198000113	bun:42
 Barres tendres - Saveurs pavot bleuet citron	515	6.1	66.7	27.3	15.2		6.1	227	-				0819597011357
 Bombay Pav Bhaji Buns	262	7.1	50	2.4	2.4	2.4	0.5	452	-				0872198000533
 Bâtons de sésame au pavot	554	10.7	46.4	35.7	0		5.4	1364	-				0772065387043

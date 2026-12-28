@@ -1,22 +1,22 @@
 Js Ttd Prawn cocktail	320	9.8	2.8	29.8	1.7	0.4	3.2		3		85		00328654
 Norgesmøllene Nøttemusli	376	12	60	7.3	7.8	11	0.9	168	4				7020655660148
 Bibigo Tteokbokki	244	8.9	55	1.1	8.9	1.1	0.3	544	4	160c 260 270 331 621 627 631 965	180		8801392037115
-Bibigo TTEOK BOKKI Rice Cakes with Cheese Flavored Sauce	264	4.8	55.2	2.8	4.5	0.8	1.6	544	4	160c 260 270 300 322 331 340 471 551 621 627 631 965	125		8801392042959
-Trader Joe's Tteok Bok Ki Korean Spicy Rice Cakes	200	3.6	43.6	1.1	7.1	2.1	0	300	4		140		00715515
-Sainsbury's TTD Sourdough White Loaf	239	8	46.3	1.6	2.5	3.6	0.1	291	3		50		5063334012236
+Bibigo TTEOK BOKKI Rice Cakes with Cheese Flavored Sauce	264	4.8	55.2	2.8	4.5	0.8	1.6	544	4	160c 260 270 300 322 331 340 471 551 621 627 631 965	125		8801392042959	cup:125
+Trader Joe's Tteok Bok Ki Korean Spicy Rice Cakes	200	3.6	43.6	1.1	7.1	2.1	0	300	4		140		00715515	cup frozen:140
+Sainsbury's TTD Sourdough White Loaf	239	8	46.3	1.6	2.5	3.6	0.1	291	3		50		5063334012236	slice:50
 K-Quick Tteobokki Hot Cup	255	4.1	54.5	2.8	4.8	3.4	0	421	4	1400 1510 160c 330 363 412 621 627 631 640 955			8809803870054
 Tteokbokki	248	4.1	53.7	2.9	6.6	5	0	656	4	1400 1422 1510 330 412 621 627 631 635 640			8809803870009
 Vatan Engros As Rolnik Surkål med Gulrøtter 900ml	19	0.6	3.1	0.5	2.3	1.2	0.1	376		300 330	80		5900919011454
-O'Food Sweet Chili Tteokbokki	245	3.4	53.8	1.7	6.2		0.3	545	4	160c 330 627 631	145		0810075550511
-Tthe Olson Baking Lemon Cream Cake Sliced	356	4.4	44.4	20	24.4	0	3.3	378	4	322 520	45		0079879400266
-Duch Farms Party Cheese Ttay	406	25	6.2	31.2	0	0	18.8	531	-		32		0091945151704
+O'Food Sweet Chili Tteokbokki	245	3.4	53.8	1.7	6.2		0.3	545	4	160c 330 627 631	145		0810075550511	pack:145
+Tthe Olson Baking Lemon Cream Cake Sliced	356	4.4	44.4	20	24.4	0	3.3	378	4	322 520	45		0079879400266	slice:45
+Duch Farms Party Cheese Ttay	406	25	6.2	31.2	0	0	18.8	531	-		32		0091945151704	slice:16
 Bibigo TteokBokki Sweet & Spicy	247	4.7	55.3	1.1	7.2	1.4	0.3	544	4	1400 1510 260 270 331 621 627 631 965	360		0807176540695
 First price Norske gulrøtter	29	0.9	4.6	0.2	4.6				-		100		10405137
-Arih Black Pepper Tteokbokki, Modern Noodle	408	6.9	66.9	13.1	16.2	3.1	6.2	1085	-		130		0850080626238
+Arih Black Pepper Tteokbokki, Modern Noodle	408	6.9	66.9	13.1	16.2	3.1	6.2	1085	-		130		0850080626238	bowl:130
 Mimine Original Soup Tteokbokki	216	7.4	42.1	2.1	8.9	0	0.3	805	-		190		8809725110153
 Snack shop Noodle tteok-bokki	298	5	58.3	4.1	10.6		2.3	661	-		218		8801045894034
 Bibigo spicy tteokbokki ramyun	393	7.9	63.6	11.8					-				9555050302808
-Mimine Tteokbokki Soup	221	6.3	44.2	1.8	9.5	0	0.3	768	-		190		8809725110160
+Mimine Tteokbokki Soup	221	6.3	44.2	1.8	9.5	0	0.3	768	-		190		8809725110160	cup:190
 Nordfjord Kjøttboller i tomatsaus	130	9.7	4.6	8	1.4	0.6		2	-				7032069107089
 Korean Bros Cheese Tteokbokki	250	5	54.2	2.9	8.3	0.8	2.1	625	-		120		0850078222138
 Ttokboki snack	517	3.3	66.7	26.7	26.7	0	8.3	567	-				8801019610554
@@ -25,10 +25,10 @@ Sainsbury's TTD Peppercorn Sauce	111	2.9	6.2	8.1	2.3	0.8	5	460	3		100		506333400
 Sainsbury's TTD Tropical Yoghurt Ice Lollies	106	1.3	23.3	0.8	18.1	0.5	0.3	31	-		77		5063334020347
 Sainsbury’s TTD Smoked Scottish Mackerel With black pepper	334	21.4	1	27.1	0.7		5	2	-		70		00357173
 Baskin Robbins Zzon Tteok Cream Pie	415	4.5	67.4	14	27.3		6.1	208	-		22		8809288635773
-Heiwa Tteokbokki	200	3.7	44.7	1	9.7	1.3	0.2	543	-		300		0871392008413
-Sainsbury’s TTD Cherry Bakewell Scones	306	6.3	46.6	10.4	20.1	1.1		441	-		83		5063334024734
+Heiwa Tteokbokki	200	3.7	44.7	1	9.7	1.3	0.2	543	-		300		0871392008413	paquet:300
+Sainsbury’s TTD Cherry Bakewell Scones	306	6.3	46.6	10.4	20.1	1.1		441	-		83		5063334024734	scone:83
 Sajo One-Bite Wheat rice cake for Tteokbokki	233	5	51	1	0	0		220	-				8801066700642
-Seoul Manim Spicy whole Mozzarella Grilled Rice cake Tteokbokki	176	6.5	33	2.7	5.7		0.7	506	-		320		8809232284101
+Seoul Manim Spicy whole Mozzarella Grilled Rice cake Tteokbokki	176	6.5	33	2.7	5.7		0.7	506	-		320		8809232284101	pack:320
 TTD Sainsburys Honey And Salted Caramel Butter	662	1.1	14.4	66.5	4.7	0.5	39.8	472	-				5063334019761
-Ttx Steamed Fish Head Sauce With Chopped Pepper	233	6.7	6.7	20	6.7	0	3.3	0	-		15		6930832001309
+Ttx Steamed Fish Head Sauce With Chopped Pepper	233	6.7	6.7	20	6.7	0	3.3	0	-		15		6930832001309	tbsp:15
 S pa ghe tti of Palm	24	1.2	5.9	0	1.2	3.5	0	376	-				7862129680159

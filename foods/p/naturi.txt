@@ -1,7 +1,7 @@
 Naturipe Blueberries	58	0.9	10.6	0.3	10	2.4	0	1	1			1	0812049006901
 Naturis Apple Juice	44	0.1	10.5	0.1	10	0.2	0.1	4	1		250	1	4056489126669
 Naturipe Strawberries	39	0.6	6	0.2	5.6	3.8	0	2	1				0812049005102
-Naturipe Blackberries	81	2	17.2	1	7.1	3	0.1	323	1		99		0812049007304
+Naturipe Blackberries	81	2	17.2	1	7.1	3	0.1	323	1		99		0812049007304	package:99
 Naturis REVIVE Super Smoothie	48	0.3	11.3	0	10.7	0.4	0	4	1		150	1	4335619010666
 Naturis Apple Lemon And Ginger Juice	48	0.1	11.1	0.1	10.5	0.2	0.1	4	1	300			4056489815778
 Naturis Super Smoothie	53	0.5	12.1	0	11.4	0.5	0	4	1		100	1	4335619010628
@@ -10,9 +10,9 @@ Naturis Coconut Water	20	0.1	4.5	0.1	4	0.5	0.1	16	4		150	1	20952983
 Naturis Strawberries and Bananas Smoothie	52	0.4	11.9	0	11.2	0.6	0	4	1		150	1	4335619010673
 Naturis Pineapple Banana & Coconut Smoothie	66	0.5	12	1.5	11.3	0.5	1.4	0	1		150	1	4335619010697
 Naturis Mango, Passion Fruit & Apple Smoothie	54	0.4	12.4	0	11.7	0.8	0	0	1		150	1	4335619010680
-Naturis Elevate	49	0.4	11.3	0.1	10.5	0.5	0.1	4	-		250	1	4056489480716
+Naturis Elevate	49	0.4	11.3	0.1	10.5	0.5	0.1	4	-		250	1	4056489480716	bottle:250
 Naturis Orange Juice	44	0.7	9.6	0.2	9.6	0.5	0.1	5			150		4056489975410
-Naturis Organic Ginger Shot	35	0	7.9	0	7.6	0.2			1		150	1	4335619001602
+Naturis Organic Ginger Shot	35	0	7.9	0	7.6	0.2			1		150	1	4335619001602	can:150
 Lidl Naturis truly juicy smoothie	58	0.5	13.5	0.1	12.5	0.5	0.1	4	1				4056489409496
 Naturis Rejuvenate	62	0.5	13.5	0.5	12.5	0.5	0.2	0	1			1	4056489409472
 Naturipe Dark Sweet Cherries	64	0.7	16.4	0	12.9	2.1	0	0			140		0812049001555

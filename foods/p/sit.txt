@@ -1,7 +1,7 @@
 Mama Sita's Oyster Sauce	93	5	18	1	18	0	0	3480	4	150 621 631	30		0025407804419
 Gerber Rice Single Grain Cereal (Supported Sitter)	400	6.7	80	3.3	6.7	0	0	67	4	322 340	15		0015000070007
 Gerber Oatmeal Single Grain Cereal (Supported Sitter)	400	13.3	66.7	6.7	6.7	6.7	0	33	1	340	15		0015000070014
-Gerber Prune (Supported Sitter)	107	0.9	23.2	0	14.3	1.8		9	1		56		0015000003012
+Gerber Prune (Supported Sitter)	107	0.9	23.2	0	14.3	1.8		9	1		56		0015000003012	tub:56
 Smoki Sits Chili Lime Flavoured Snack	502	11	50	28	1.7	3	2.4	2500	-				8600939508374
 Siti • Strong International Trading Walnuts, Shelled, Premium	700	13.3	13.3	66.7	3.3	6.7	6.7	0	1		30		0040232345067
 Clas Ohlson 7up Sitron Konsentrat, 440 ml	10	0	2.4	0	2.4		0	12	4	211 296 330 331 950 955	250	1	8719128117256
@@ -13,18 +13,18 @@ Sitter buttes Natural and Artisan Foods Tapenade	393	3.6	21.4	32.1	7.1	7.1	1.8	9
 Eldorado Iste Sitron Uten Sukker	1	0	0	0	0	0	0	0	4	300 330 331 950 951		1	7035620048722
 Gerber Mango (Sitter)	80	1	19	0	14	1	0	5	1		113		0015000076870
 Gerber Multigrain Cereal (Sitter)	400	6.7	73.3	6.7	20	6.7	0	33	1	340	15		0015000070526
-Gerber Pear Pineapple (Sitter)	70	0	17	0	12	2	0	0	1		113		0015000076757
+Gerber Pear Pineapple (Sitter)	70	0	17	0	12	2	0	0	1		113		0015000076757	tub:113
 Gerber 2nd Foods Sweet Potato (Sitter)	62	0.9	14.2	0	8	0.9	0.1	9			113		0015000076047
-Mama Sita's Caldereta Spicy Sauce Mix	300	0	60	0	40			7200	4	330 621	5		0025407803603
-Mama Sitas - Menudo/Afritada Mix	333	0	66.7	0	33.3	20.6	1.2	8833	3	330	6		0025407805201
-Mama sitas sising	300	0	60	0	20	0		6000	3	330	7		4806512022105
-Gerber Banana (Sitter)	88	0.9	22.1	0	17.7	0.9		4			113		0015000076054
+Mama Sita's Caldereta Spicy Sauce Mix	300	0	60	0	40			7200	4	330 621	5		0025407803603	tsp:5
+Mama Sitas - Menudo/Afritada Mix	333	0	66.7	0	33.3	20.6	1.2	8833	3	330	6		0025407805201	tsp:3
+Mama sitas sising	300	0	60	0	20	0		6000	3	330	7		4806512022105	tsp:3.3
+Gerber Banana (Sitter)	88	0.9	22.1	0	17.7	0.9		4			113		0015000076054	pack:113
 Gerber Organic Pear Blueberry Apple Avocado (Sitter)	71	1	15.2	1	10.1		0		1				0015000074920
-Mama sita's, chop suey stir fry mix	300	10	60	0	20			7300	4	1400 621 627 631	10		0025407805003
-Mama sita's, ginisang monggo, instant mung bean soup mix	383	25	65	3.3	5	18.3	2.5	1083	4	621	60		0025407806420
+Mama sita's, chop suey stir fry mix	300	10	60	0	20			7300	4	1400 621 627 631	10		0025407805003	tsp:2.9
+Mama sita's, ginisang monggo, instant mung bean soup mix	383	25	65	3.3	5	18.3	2.5	1083	4	621	60		0025407806420	envelope:60
 Gerber Apple Banana With Oatmeal (Sitter)	77	1	16	1	10	1	0						0015000073695
 Mama Sitas Tinola Ginger Soup Base	167	16.7	16.7	0	0	0	0	10000	-				4806512022785
-Gerber Natural Banana With Vitamin C (Sitter)	429	4.8	100	0	95.2	4.8	0	5			99		0015000044558
+Gerber Natural Banana With Vitamin C (Sitter)	429	4.8	100	0	95.2	4.8	0	5			99		0015000044558	pouch:99
 Gerber Organic Oatmeal Millet Quinoa Cereal (Sitter)	60	2	11	1	1		0	0	-				0015000210182
 Site Sea Salt And Vinegar Potato Chips	500	7.1	60.7	25	0	3.6	3.6	679	-		28		0810091780558
 Gerber Organic Banana Mango (Sitter)	89	1.1	21.1	0	16.7	1.1	0		-				0015000228491
@@ -32,28 +32,28 @@ Sitro	36	0	8.9	0	8.9		0		4	150c 211 330			4820137825323
 Valio Sitruunakremi	189	0.4	42	1.3	27		0.8	68	-		200		6408430142170
 Bonaqua Telemark med kullsyre (smak av sitron)	0	0	0	0	0	0	0	0	4	290	250	1	90490620
 Sitara Basmati Rice	356	8.9	80	1.1	2.2		0.4	0					0628915829693
-Sitara Whole Red Lentils	314	25.7	60	1.4	2.9	14.3	0.3	0	-		35		0627735269931
-Sitara Split Red Lentils	314	22.9	60	1.4	0	20	0.3	0	-		35		0627735284514
-Sitara Coconut Pound Cake	390	4	57	16	28	2		400	-		100		0627735286280
-Sitara Split Chickpeas(Chana Dal) Uncooked	343	22.9	60	5.7	2.9	20	0.6	43	-		35		0627735269825
-Sitara Toor Daal (Split Pigeon Peas)	143	8.6	22.9	1.4	2.9	5.7	0	0	-		35		0627735269955
-Situ's Kitchen Fatyres	195	11.3	26.3	6	2.3	2.3	3.4	481	-		133		0627987309584
-Situs Kitchen Chocolate Cake	337	2.4	54.2	13.3	39.8	1.2	3.6	205	-		83		0627987309645
+Sitara Whole Red Lentils	314	25.7	60	1.4	2.9	14.3	0.3	0	-		35		0627735269931	cup:7
+Sitara Split Red Lentils	314	22.9	60	1.4	0	20	0.3	0	-		35		0627735284514	gm:1
+Sitara Coconut Pound Cake	390	4	57	16	28	2		400	-		100		0627735286280	piece:50
+Sitara Split Chickpeas(Chana Dal) Uncooked	343	22.9	60	5.7	2.9	20	0.6	43	-		35		0627735269825	cup:175
+Sitara Toor Daal (Split Pigeon Peas)	143	8.6	22.9	1.4	2.9	5.7	0	0	-		35		0627735269955	cup:140
+Situ's Kitchen Fatyres	195	11.3	26.3	6	2.3	2.3	3.4	481	-		133		0627987309584	fatyre:44.3
+Situs Kitchen Chocolate Cake	337	2.4	54.2	13.3	39.8	1.2	3.6	205	-		83		0627987309645	cake:664
 Sitara Brown Chickpeas	314	20	60	5.7	2.9	22.9	0.9		-		35		0627735269832
-Alasko Sitfry veggies	41	2.4	8.4	0	1.2	2.4	0	24	-		85		0695058260959
-Esma + Sita Turmeric Seed Bar	525	15	50	32.5	32.5	5	3.8	38	-		40		0627987051407
-Esme + Sita Ginger Seed Bar	525	15	50	32.5	32.5	5	3.8	38	-		40		0627987051384
-Longos Curato Penne Site Rights	300	11	58	1.5	3	4	0.3	3	-		100		0772468027157
+Alasko Sitfry veggies	41	2.4	8.4	0	1.2	2.4	0	24	-		85		0695058260959	cup:113.3
+Esma + Sita Turmeric Seed Bar	525	15	50	32.5	32.5	5	3.8	38	-		40		0627987051407	bar:40
+Esme + Sita Ginger Seed Bar	525	15	50	32.5	32.5	5	3.8	38	-		40		0627987051384	barre:40
+Longos Curato Penne Site Rights	300	11	58	1.5	3	4	0.3	3	-		100		0772468027157	cup:100
 Mama Sita Tapa Marinade	133	0	26.7	0	26.7	0		2400	-		15	1	0025407805966
 Rinkas Chatmola Chand O Sitare	376	0	88.2	2.3	69.7				-		100		8908015694431
-Sitara Almond Cake Rusk	520	8	64	24	36	0	8	240	-		25		0627735286204
-Sitara Almond Pound Cake	400	5	55	18	28	2	2	400	-		100		0627735286273
-Sitara Banana Pecan Pound Cake	370	5	54	16	30	2	2	480	-		100		0627735286259
-Sitara Black-eyed Peas	314	22.9	60	1.4	2.9	17.1		0	-		35		0627735269962
-Sitara Chicken Samosa	261	8	31.8	11.4	1.1	2.3	1.1	261	-		88		0627735283258
-Sitara Chickpeas	343	17.1	60	7.1	2.9	20	0.9	0	-		35		0627735269856
-Sitara Dark Red Kidney Beans	343	22.9	60	0	2.9	14.3		0	-		35		0627735283234
+Sitara Almond Cake Rusk	520	8	64	24	36	0	8	240	-		25		0627735286204	piece:25
+Sitara Almond Pound Cake	400	5	55	18	28	2	2	400	-		100		0627735286273	piece:50
+Sitara Banana Pecan Pound Cake	370	5	54	16	30	2	2	480	-		100		0627735286259	piece:50
+Sitara Black-eyed Peas	314	22.9	60	1.4	2.9	17.1		0	-		35		0627735269962	cup:175
+Sitara Chicken Samosa	261	8	31.8	11.4	1.1	2.3	1.1	261	-		88		0627735283258	samosa:88
+Sitara Chickpeas	343	17.1	60	7.1	2.9	20	0.9	0	-		35		0627735269856	cup:175
+Sitara Dark Red Kidney Beans	343	22.9	60	0	2.9	14.3		0	-		35		0627735283234	cup:175
 Sitara Shelled Split Mung Beans Moong Dal	314	25.7	57.1	1.4	0	14.3	0.6	0	-		35		0027735269863
-Situ's Kitchen Veggie Pepperoni Calzone	198	6.2	25	7.3	2.1	4.2	4.2	500	-		96		0627987309614
-Situ’s Kitchen Hawaiian Calzone	174	6.1	25.2	5.2	3.5	2.6	2.6	400	-		115		62798730
-Western Family Sit Fry Blend	41	2.4	9.4	0	3.5	2.4		29	-		85		0062639358792
+Situ's Kitchen Veggie Pepperoni Calzone	198	6.2	25	7.3	2.1	4.2	4.2	500	-		96		0627987309614	calzone:96
+Situ’s Kitchen Hawaiian Calzone	174	6.1	25.2	5.2	3.5	2.6	2.6	400	-		115		62798730	calzone:115
+Western Family Sit Fry Blend	41	2.4	9.4	0	3.5	2.4		29	-		85		0062639358792	cup:85

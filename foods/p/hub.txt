@@ -23,7 +23,7 @@ St hubert 41 250 g doux ss hdp	392	1.3	4.4	41	2		19	160	4	1422 160a 202 270 331 
 St-Hubert Mélange à sauce POUTINE Gravy mix	300	4	60	0	20	0	0	6600	4	330 415	5		0066701000343
 St-Hubert Sauce Piri Piri	140	0.3	1	15	0	1	1	356	4	330 415 621	30	1	0066701011004
 St-Hubert Chicken and ribs sauce	233	3.3	53.3	0	33.3		0	1700	-			1	0066701010854
-St-Hubert Mozzarella Cheese Sticks	294	11	20	14	3	1	6	630	-		85		0066701005638
+St-Hubert Mozzarella Cheese Sticks	294	11	20	14	3	1	6	630	-		85		0066701005638	piece:17
 St-Hubert Sauce Rosbif	33	0.7	6.7	0	3.3		0	517	-				0066701004617
 St-Hubert Soupe Style Tex Mex	48	1.6	8	1	1.6	1.2	0.1		-		250	1	0066701012544
 St hubert omega 3 255 g doux	468	0	0	52	0		16	160	4	160a 322	10		3366321053321
@@ -32,28 +32,28 @@ St hubert omega 3 bio 230 g doux	495	0	0	55	0	0	20	180	4	322 440	10		33663210524
 St hubert 41 doux	392	1.3	4.4	41	2		19	160	4	1422 160a 202 270 331 471 476	10		3366321054229
 St-Hubert L'Original Demi-Sel	477	0	0	53	0		26	600	4	160a 202 270 322	10		3366321055523
 St-Hubert Sauce	33	1.7	6.7	0	0		0	467	4	415			0066701003207
-St-Hubert Chicken Wings	200	19	0	13	0	0	3.5	400	4	160c 621	100		0066701006819
+St-Hubert Chicken Wings	200	19	0	13	0	0	3.5	400	4	160c 621	100		0066701006819	wing:25
 St-Hubert Millefeuille	304	2.4	36.8	16	23.2	0.8	8	112	4	102 110 129 133 171 175 202 322 330 406 407 410 415 422 435 460 466 471 475			0066701010328
 St-Hubert Pork Back Ribs	214	15	15.7	10	11.4	0.7	3.6	393	4		140		0066701008691
-Wrigley's Hubba Bubba Max Outrageous Original Bubble Gum	312	0	75	0	62.5				4	129 322 422 950 951	8		0064900000881
+Wrigley's Hubba Bubba Max Outrageous Original Bubble Gum	312	0	75	0	62.5				4	129 322 422 950 951	8		0064900000881	morceau:8
 St-Hubert Pâté hot chicken	214	6.8	24.3	9.7	1	1	3.4	447	4	150 406	103		0066701008738
-St-Hubert Chicken wings spicy bbq	200	19	1	14			3.5	360	4	160c 621	100		0066701006826
+St-Hubert Chicken wings spicy bbq	200	19	1	14			3.5	360	4	160c 621	100		0066701006826	wing:25
 St-Hubert Soupe poulet et nouilles	36	2.4	5.2	0.6	0.4		0.2	312	-			1	0066701001500
 St-Hubert Côtes de dos de porc	221	17.1	12.9	10.7	7.9	0.7	4.3	429	4	160c 296 330	140		0066701009087
-St-Hubert Creamy coleslaw	200	1	9	18	7	1	1.5	260	-		100		0066701006178
-St Hubert Pork Back Ribs BBQ	207	17.1	12.9	10.7	7.9	0.7	4.3	429	-		140		0066701007076
-St-Hubert Chicken & Broccoli Gratin	191	8.5	18.6	9.6	3.7	1.1	3.7	314	-		188		0066701008677
+St-Hubert Creamy coleslaw	200	1	9	18	7	1	1.5	260	-		100		0066701006178	cup:200
+St Hubert Pork Back Ribs BBQ	207	17.1	12.9	10.7	7.9	0.7	4.3	429	-		140		0066701007076	rib:46.7
+St-Hubert Chicken & Broccoli Gratin	191	8.5	18.6	9.6	3.7	1.1	3.7	314	-		188		0066701008677	de gratin:564.6
 St-Hubert Chicken Breast Fillets	200	15	15	9	1	1	1	452	-				0066701011103
 St-Hubert Crème de poulet	54	3.7	6.1	1.4	0.7		1	271	-		295		0066701001524
 St-Hubert Mozarella Cheese Sticks	294	14.1	24.7	16.5	2.4	1.2	5.3	729	-		85		0066701005379
 St-Hubert Mélange à sauce brune	300	6	60	0	0		0	2320	4				0066701000107
-St-Hubert Quiche Lorraine	220	8.5	19.8	11.9	2.3	0.6	4	333	-		177		0066701009162
+St-Hubert Quiche Lorraine	220	8.5	19.8	11.9	2.3	0.6	4	333	-		177		0066701009162	de quiche:531.5
 St-Hubert Sauce poutine prête à servir	20	1.5	6	0	1.5		0	160	-				0066701009216
 St-Hubert Chicken Breast Strips	229	11.4	14.3	14.3	0	0	2.1	386	-		70		0066701011110
 St.Hubert Carrot and Parsnip Soup	44	0.8	7.2	1.4	2	1.2	0.8	280	-		250	1	0066701012551
 St-Hubert Sauce Thaïe	233	0.7	53.3	0	46.7		0	1033	-				0066701011035
 St-Hubert Sauce aux champions	30	0.6	6	0	2		0	500	-				0066701004594
-St Hub Quiche aux epinards	211	6.3	18.9	12	2.9	0.6	5.1	309	-		175		0066701009179
+St Hub Quiche aux epinards	211	6.3	18.9	12	2.9	0.6	5.1	309	-		175		0066701009179	quiche:530.3
 St Hubert Chicken Sandwich Filling	345	18.2	5.5	29.1	0	1.8	2.7	509	-				0066701006192
 St Hubert Garden Medley with Chicken Soup	28	2	4.4	0.2	1.6		0	184	-				0066701004242
 St-Hubert Braised Beef Pot Pie	239	6.4	24.8	12.8	0.9	1.1	4.6	422	-		190		0066701009414
@@ -62,13 +62,13 @@ St-Hubert Melange a sauce 3 poivres	333	16.7	66.7	0	0	0	0	5500	-				006670100051
 St-Hubert MÉLANGE À SAUCE À LA KING Sauce Mix	326	4.3	65.2	0	21.7	0	0	5435	-				0066701000077
 St-Hubert Pâté au faux poulet sans viande	234	5.3	26.6	12.2	2.1	1.6	4.8	351	-				0066701011318
 St-Hubert Saint-hubert quiche	236	10.7	18.7	13.8	1.8	0.9	5.3	324	-				0066701007823
-St-Hubert Salmon Pot Pie	221	6.2	24.6	10.8	2.1	1	2.6	292	-		195		0066701011707
+St-Hubert Salmon Pot Pie	221	6.2	24.6	10.8	2.1	1	2.6	292	-		195		0066701011707	pie:585.6
 St-Hubert Sauce aux poivres	25	0.7	5	0	0	0	0	367	-				0066701007304
 St-Hubert Sauce dinde	25	0.5	5	0	0	0	0	483	-				0066701004600
 St-Hubert Soupe aux legumes	16	0.4	3.2	0	1.6		0	284	-				0066701001548
 St-Hubert Soupe à l'oignon	28	0.8	5.2	0	2		0	236	-				0066701009209
 St-Hubert Chicken pot Pie Style Chowder	60	2	6	2.8	1.2	0.4	1.8	288	-		250	1	0066701012568
-St-Hubert Tourtière	305	11.6	24	17.8	1.1	1.1	5.5	356	-		275		0066701011929
+St-Hubert Tourtière	305	11.6	24	17.8	1.1	1.1	5.5	356	-		275		0066701011929	pie:275
 Hubbards Mushy peas	71	4.5	11.2	0.5	0.7	2.8	0.1	152	4	140 160a	100		01368888
 Hubbard's Foodstore Spaghetti	148	5.6	29	0.6	0.7	2.1	0.1	4	-		200		00359627
 Hubbard Keto Cocoa Seeds, Nuts & Coconut	574	20	28.6	46.4	5	12.8	12.8	78	-		50		9414763004105
@@ -79,7 +79,7 @@ Hubbard Peanut Home Cooked Salted Virginia Peanuts	571	25	21.4	50	0	7.1	7.1	429	
 St-Hubert Chicken pot pie	211	7.6	25.1	8.7	3.3	1.5	2.2	338	4	406	275		0066701011912
 Ben & Jerry's Chubby Hubby	315	6.3	30	19.1	23.9	1.6	10.6	198	4	322 407 412 500	444		0076840100125
 Hubbards Peach Slices	71	0.5	16.4	0.5	16.2	0.9	0.1		4	330			01854527
-Agv Products Agv, Neo Neo Ten Huba, Instant Cereal	73	1.5	15.8	0.4	8.5	0.8	0.4	7	4	425	260		4710626420118
+Agv Products Agv, Neo Neo Ten Huba, Instant Cereal	73	1.5	15.8	0.4	8.5	0.8	0.4	7	4	425	260		4710626420118	can:260
 Hubers Buffalo Chicken Wings	165	19	2.2	8.9	1.5		2.8	3	-		100		9010343891204
 Hubbards Muslie - White Package	416	12	71.6	10.4	18	8	2.2	16	-				9414763001777
 St-Hubert Gratin vegetarien	188	6.8	18.8	9.9	3.6	2.1	4.2	344	-				0066701010977
@@ -95,7 +95,7 @@ Hubbards Toasted Granola, Cocoa and Coconut	460	11.2	46.8	21.4	6.4	17.8	4.4	22	4
 Hubbards Light & Right Crispy Berry	385	10.4	74.3	4.3	19.1	7.5	0.7	82	4	296 332 422 440			9414763002156
 Hubbards Amazing Toasted Clusters - Vanilla & Almond	472	9.4	60.6	20	17.2	6.2	3	34	4	223	50		9414763003351
 Hubercasa Baby Beetroot	44	1.5	8.5	0	7.4	2	0	76	1		100		8413567021036
-Hubbards Amazing Keto Cinnamon & Cashew	581	20.1	15.8	47	4.8	13.5	13	142	4	223 960	50		9414763003863
+Hubbards Amazing Keto Cinnamon & Cashew	581	20.1	15.8	47	4.8	13.5	13	142	4	223 960	50		9414763003863	cup:100
 Hubbards Simply Natural Muesli Fruit And Nut	400	12	57.4	12.8	14	8	2	10	4	220 223	50		9414763002095
 Hubbards Amazing Muesli Toasted Almond & Pecan	414	12	58.8	16.5	13.7		3	200	-				9414763002415
 Hubbards Simply Toasted Muesli Berry	383	11.2	56	11.2	15.6	7.2	2.8	10	4	223 330 422	50		9414763004099
@@ -119,7 +119,7 @@ St Hubert Macaroni Salad	243	3.6	17.9	17.1	2.9	0.7	1.1	514	-				0066701009827
 St-Hubert Sauce à hot chicken	25	0.3	5	0	0	0	0	567	-				0066701006604
 Hubbards Clusters Chocolate	447	39.9	31.9	17	19.2	2.5	1.7	533	-		50		9414763004501
 Hubbards Granola High Protein Pecan & Almond	474	30	33.6	23.6	18	7.2	2	352	-		50		9414763004396
-Hubei Wolonhshengchu Food Wo Long Guoba	455	6.1	63.6	18.2	0	0	9.1	424	-		33		6931286060843
+Hubei Wolonhshengchu Food Wo Long Guoba	455	6.1	63.6	18.2	0	0	9.1	424	-		33		6931286060843	bag:197.6
 St-Hubert Bouillon aux légumes	231	3.1	46.2	0	15.4		0	12769	-				0066701003566
 St-Hubert Bouillon déshydraté	231	3.1	61.5	0	0	0	0	13538	-				0066701003573
 St-Hubert Gratin Chicken & brocoli	229	8.5	21.2	12.7	3.4		5.1	364	-				0066701010441
@@ -137,20 +137,20 @@ St-Hubert Sauce vin rouge	42	1.7	8.3	0	1.7	0	0	550	-				0066701000497
 St-Hubert St Hubert turkey gravey	25	0.4	5	0	2.5	0	0	388	-				0066701000237
 St-Hubert Sucre à La Crème	375	1	77.5	6.2	70	0	3.8	50	-				72517437
 St-Hubert « Tourtière végétarienne » sans viande St Hubert	214	7.6	23.3	10	1		3.3	367	-				0066701011127
-St. Hubert Croquette de poitrine de poulet	233	10	18.3	13.3		1.7	1.7	433	-		60		0066701010274
+St. Hubert Croquette de poitrine de poulet	233	10	18.3	13.3		1.7	1.7	433	-		60		0066701010274	nugget:20
 St Hubert Filet De Poitrine Poulet	256	12.8	15.4	15.4	2.6	0	1	359	-		39		0066701007267
-At-Hubert 3-Meat Pot Pie	215	9	23	9.5	0.5	1.5	2.5	330	-		200		0066701013299
-Believe Performance Fuel Huby Orange	359	0	89.7	0	3.4	0	0	1097	-		29		9660663732116
+At-Hubert 3-Meat Pot Pie	215	9	23	9.5	0.5	1.5	2.5	330	-		200		0066701013299	pie:1197.6
+Believe Performance Fuel Huby Orange	359	0	89.7	0	3.4	0	0	1097	-		29		9660663732116	scoop:29
 Hubbard's Honey And Macadamia Granola	451	14	53.8	17.8	13.2	10.6	2.2	78	-		50		9414763004365
 Hubbert’s Maple Mustard	400	1.3	20	33.3	13.3	0	2.7	400	-		15		0627843554936
-Huberdeau Believe Performance Fuel Huby Orange	359	0	89.7	0	3.4	0	0	1097	-		29		0628693732116
+Huberdeau Believe Performance Fuel Huby Orange	359	0	89.7	0	3.4	0	0	1097	-		29		0628693732116	mesure:29
 St Hubert Inspirations Chicken Minestrone Soup	40	2	7.2	0.4	0.8	1.2	0.1	188	-		250	1	0066701006222
-St Hubert Macaronis Salad	243	3.6	17.9	17.9	2.9	0.7	1.4	400	-		140		0066701009858
+St Hubert Macaronis Salad	243	3.6	17.9	17.9	2.9	0.7	1.4	400	-		140		0066701009858	de tasse:186.7
 St Hubert Pork Backribs	207	14.3	12.1	11.4	7.1	0	4.3	400	-		140		0066701012322
-St Hubert Poulet Et Légumes En Sauce Blanche	90	9	6	3.7	2	0.7		370	-		300		0066701011714
-St-Hubert Beef Chili With Vegetables	124	11.6	8	5.3	3.1	2.2	2	302	-		225		0066701012001
-St-Hubert Cookie Mix	373	8	80	2.7	40	2.7		613	-		38		0066701012407
-St-Hubert Lava Cakes	367	6.7	83.3	3.3	46.7	6.7	1	183	-		30		0066701012391
+St Hubert Poulet Et Légumes En Sauce Blanche	90	9	6	3.7	2	0.7		370	-		300		0066701011714	cup:240
+St-Hubert Beef Chili With Vegetables	124	11.6	8	5.3	3.1	2.2	2	302	-		225		0066701012001	pouch:450
+St-Hubert Cookie Mix	373	8	80	2.7	40	2.7		613	-		38		0066701012407	package:451.8
+St-Hubert Lava Cakes	367	6.7	83.3	3.3	46.7	6.7	1	183	-		30		0066701012391	package:361.4
 St-Hubert Minestrone spup	60	3.2	11.6	0.2	2.8	2	0.1	276	-		250	1	0066701012537
-YumYum St Hubert Bbq Sauce Chips	520	6	60	30		2	2	660	-		50		0062907020628
-YumYum St-Hubert BBQ Sauce Rippled Chips	520	6	60	30	4		2		-		50		0062907033130
+YumYum St Hubert Bbq Sauce Chips	520	6	60	30		2	2	660	-		50		0062907020628	chip:1.8
+YumYum St-Hubert BBQ Sauce Rippled Chips	520	6	60	30	4		2		-		50		0062907033130	chip:1.8

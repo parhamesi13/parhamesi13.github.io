@@ -1,8 +1,8 @@
 Quorn Mince	103	16	9.5	1.7	0.3	6.9	0.3	43	4	263 509			5019503018974
-Gorton's Crispy Battered 100% Whole Fillets (Not Minced)	227	8.2	20	12.7	1.8	1.8	0.9	573	4	1400 160c 319 330 415 452 500 541	110		0044400157506
+Gorton's Crispy Battered 100% Whole Fillets (Not Minced)	227	8.2	20	12.7	1.8	1.8	0.9	573	4	1400 160c 319 330 415 452 500 541	110		0044400157506	fillet:55
 Derlea Garlic Minced	300	4	20	20	20	3.7	4	0	3	202 330			0069391000280
-Nonni's Bakery Thin Addictives Papaye et Fruit de la Passion Biscuits Minces aux Amandes	435	13	65.2	10.9	34.8	4.3	2.2	261	4	500	23		0718604000172
-Spice World Minced Garlic	100	0	20	0	0	0	0	0	1	330	5		0070969001110
+Nonni's Bakery Thin Addictives Papaye et Fruit de la Passion Biscuits Minces aux Amandes	435	13	65.2	10.9	34.8	4.3	2.2	261	4	500	23		0718604000172	pack:23
+Spice World Minced Garlic	100	0	20	0	0	0	0	0	1	330	5		0070969001110	tsp:5
 Pizza Giuseppe croûte mince deluxe	233	9.7	23.3	10.7	1.9	1	5.8	456	-				0058336350405
 Lee Kum Kee Minced Garlic	258	4.7	22	16	15	2.6	2.4	1377	3	330	6		0078895405576
 Sainsbury's British fresh class A minced turkey breast	137	31	0.5	1.2	0.5	0.5	0.4	0	-		250		01745245
@@ -15,9 +15,9 @@ Vivera Plant-Based Mince	108	21	8.1	0.4	0.3	6.2	0.1	433	4	262 270			871830087035
 Vemondo Meat Free Mince	99	18.5	2.8	0.1	1.1	5.8	0	408	4	262	125		4335619062979
 H&B Soy Protein Mince	328	55	33	0.5	4.9	14	0.2	4	1		100		5059604647246
 Marks & Spencers British beef mince 5% fat	132	21.9	0.1	4.9	0.1	0.5	2	98	-		100		00489126
-Gorton's Minced Fish Sticks	228	10.1	22.8	10.1	1.3	1.3	1.3	392	4		79		0044400107006
-Spice World Minced Ginger	300	0	80	0	40			2600	4	211 415 422	5		0070969004401
-Great Value Stuffed Manzanilla Olives with Minced Pimento	179	0	0	16.7	0	0	3.3	1667	4	270 401 412	15		0078742369747
+Gorton's Minced Fish Sticks	228	10.1	22.8	10.1	1.3	1.3	1.3	392	4		79		0044400107006	stick:15.8
+Spice World Minced Ginger	300	0	80	0	40			2600	4	211 415 422	5		0070969004401	tsp:5
+Great Value Stuffed Manzanilla Olives with Minced Pimento	179	0	0	16.7	0	0	3.3	1667	4	270 401 412	15		0078742369747	olive:3
 Tiba Tempeh Mince	183	22	5	8	0	6.5		4	1		100		8720892384096
 Favorina Mince Pies	384	3.3	57.9	14.7	33	3.5	5.2	49	4	202 220 223 260 330 331 440 450 500	57		4056489555315
 Les Fermes Cavendish Frites coupe mince	188	2.4	25.9	9.4	0	2.4	0.6	526	4	412 450	85		0056210252197
@@ -28,9 +28,9 @@ Minced Coriander Cilantro in Sunflower Oil	59	0	0	5.9	0	0	0	1078	3	260 330	5		00
 Aldi British lean beef steak mince	122	20	1	4.5	0.5	0.5	1.9	104	-		100		4088600134475
 Suzie´s Galettes minces de riz soufflé	429	7.1	78.6	3.6	0	0	0	100	3		14		0022929429212
 Christie Minces croquantes	429	9.5	71.4	14.3	4.8	2	1.4	452	4		21		0066721008305
-Kraft Tranches minces produit de fromage fondu	237	15.8	15.8	13.2	10.5	0	7.9	1474	4	1104 200 270 331 401 407 428 466	19		06836218
+Kraft Tranches minces produit de fromage fondu	237	15.8	15.8	13.2	10.5	0	7.9	1474	4	1104 200 270 331 401 407 428 466	19		06836218	tranche:19
 No Name Minced Ginger	0	0	0	0	0	0	0	0	-				0060383993559
-Aurora Garlic Minced	100	4	20	0	0	0	0	0	-		5		0061659022980
+Aurora Garlic Minced	100	4	20	0	0	0	0	0	-		5		0061659022980	tsp:5
 Reese's minces au lait	545	6.8	56.8	34.1	52.3	2.3	18.2	170	4	322	44		0056600793545
 Pâte à pizza mince	267	6.7	50	4.2	1.7		0.5	467	-				0775225557027
 Minces aux légumes	467	6.7	63.3	23.3	6.7		5	967	4	100 1100 1101 341 500 503 621			0066721027184
@@ -45,15 +45,15 @@ Aldi British beef mince 20% fat	260	20	0.5	20	0.5	0.5	8.7	76	1		100		40886000905
 Meatless Farm Plant based mince	235	25.7	6.5	10.6	0.7	5.4	0.8	362	4	326 461			5060626405134
 TESCO CHILLI CON CARNE MEATY & WARMING Minced beef	105	7.3	6.8	4.8	2.8	2.8	1.5	200	4				5059512734007
 Sainburys 10% Fat Pork Mince	242	26	0.6	14.9	0.5	0.8	5.1	79			100		01862713
-Great Value Minced Garlic In Water	100	0	20	0	0	2.8	0	0	1	330	5		0078742231273
-Nice! Minced Garlic	100	0	20	0				0	-		5		0195602121694
+Great Value Minced Garlic In Water	100	0	20	0	0	2.8	0	0	1	330	5		0078742231273	tsp:5
+Nice! Minced Garlic	100	0	20	0				0	-		5		0195602121694	tsp:5
 Essential Waitrose & Partners British Pork Mince 8% Fat	129	20.7	0	5.1	0	0	1.7	59	-				5000169650165
-Frive Lamb Mince Keema Curry	115	9	11.1	3.8	1.1	1.5	2.2	208	-		398		0723762999121
-Delle Natura Sliced Salad Green Olives With Minced Pimento	200	0	13.3	16.7	0	6.7	3.3	1870	-		15		0810036561907
+Frive Lamb Mince Keema Curry	115	9	11.1	3.8	1.1	1.5	2.2	208	-		398		0723762999121	meal:398
+Delle Natura Sliced Salad Green Olives With Minced Pimento	200	0	13.3	16.7	0	6.7	3.3	1870	-		15		0810036561907	tbsp:7.5
 Tesco British Beef Steak Mince	210	19.7	0	14.5			6.5	120			125		5057373517067
 Ashfields / Aldi British lean beef steak mince	131	21	0	5			2.4						4088600475400
 Morrisons Mighty Mince	143	16.8	8.5	3.5	2.9	5.4	0.8	168	4				5010525163178
-Tesco All Butter Pastry Mince Pies with Brandy & Port	383	4.2	58.9	14.2	37.7	2.3	9.6	234	4	150a 163 170 202 260 330 450 500	53		5018374121035
+Tesco All Butter Pastry Mince Pies with Brandy & Port	383	4.2	58.9	14.2	37.7	2.3	9.6	234	4	150a 163 170 202 260 330 450 500	53		5018374121035	mince pie:53
 Ashfields Lean Chicken Mince	116	19.5	0	4.2	0	0	1	83			100		4088600418957
 Asda Lean Beef Steak Mince	172	29	0	6.3	0	0	3.1	114			250		5052449451764
 Lidl Reduced Fat Beef Mince	167	19.8	0	9.4	0	0	4	72			100		4056489241751
@@ -67,8 +67,8 @@ Everyday Essentials Beef Mince 25%	286	17.7	0.1	23.8	0	0.3	9.4	180	1		100		40614
 Knorr British Lamb Mince	98	4.9	6	6	4.5	1	3.7	6080	4	410 415	125		8710908892219
 Ktc Minced Ginger Paste	83	1	12	3	3	2	0.3	800	3	260 330			10136355
 Nishaan Minced garlic	76	4	13.3	0.2	7.8	2.4	0.1	393	3	260 330			5018605290820
-Plant Chef Tesco Meat-Free Mince	126	17.1	9.9	1.7	2.3	1.4	0.3	276	4		70		5057753938048
-Co-Op Mince Pies	389	3.6	58.2	14.7	32.7	3.3	4.7	0	4	170 202 220 223 260 330 331 440 450 500	55		5000129328929
+Plant Chef Tesco Meat-Free Mince	126	17.1	9.9	1.7	2.3	1.4	0.3	276	4		70		5057753938048	pack:411.8
+Co-Op Mince Pies	389	3.6	58.2	14.7	32.7	3.3	4.7	0	4	170 202 220 223 260 330 331 440 450 500	55		5000129328929	mince pie:55
 Tesco British Beef Lean Steak Mince - 5% Fat	132	21.9	0	4.9	0	0	2.1	90			100		5053526954062
 Tesco Irish lean beef steak mince	132	21.9	0	4.9	0	0	2.1	90			125		5057753034313
 Hollylane aldi Deep filled mince pies	398	3.7	61.3	14.6	24.3	3	4.6	87	4	170 202 220 223 260 330 331 422 440 450 500	54		4088600435633
@@ -82,8 +82,8 @@ Ashfield [Aldi] Lean Beef Mince Steak	131	21.6	0.3	4.8	0.3		1.9		-		100		4061459
 Waitrose Mincemeat	303	1.3	67.6	2.7	60.1	1.6	1.4		-				5063210071098
 Sainsbury's 12% Fat Beef Mince	206	25	0.5	11.8	0.5	0.5	5.4	72	1		100		00288217
 Aldi Lean Aberdeen Angus Steak Mince	124	21.9	0.5	4.6	0.5	0.5	2.1	100			100		4088600418292
-Marks & Spencer 6 All Butter Mince Pies	388	3.7	58.5	14.9	32.9	2.4	10.2	147	4	163 260 330 440 450 500	59		00994866
-Lee Kum Kee Lkk minced garlic	333	0	16.7	25		0	0	1417	3		6		0078895405552
+Marks & Spencer 6 All Butter Mince Pies	388	3.7	58.5	14.9	32.9	2.4	10.2	147	4	163 260 330 440 450 500	59		00994866	mince pie:59
+Lee Kum Kee Lkk minced garlic	333	0	16.7	25		0	0	1417	3		6		0078895405552	tsp:6
 Lidl Lean round mince	124	21.8	0.1	4	0.1		1.5	52			150		20168322
 Marks & Spencers British Minced Beef Chilli	123	14.8	7.3	3.3	2.9	2.6	0.8	320	3	330	313		29433063
 Tesco Organic British Beef Steak Mince 15% Fat	209	19.7	0	14.5	0	0	6.5	116			125		5051277013038
@@ -91,47 +91,47 @@ Higher Welfare Lean Chicken Mince	113	18.4	0	4.4	0	0	1.2	71			100		4056489710103
 Wellsley Farms Minced Garlic with Water	5	0	1	0				0	1	330	5		0888670105771
 Aldi Beef Mince 25%	286	17.7	0.1	23.8	0		9.4	180	-				4088600565781
 Birchwood Lidl Lean pork mince (5% Fat)	126	21	0	4.7	0	0	1.8	120			100		4056489148289
-Fit Foods PASTA BOLOGNESE with MINCED BEEF & TOMATO SAUCE	118	8.2	15.9	1.9	4	2.1	0.8	285	4	150c 330	400		5090383107002
+Fit Foods PASTA BOLOGNESE with MINCED BEEF & TOMATO SAUCE	118	8.2	15.9	1.9	4	2.1	0.8	285	4	150c 330	400		5090383107002	meal:400
 Waitrose Christmas Mincemeat	290	0.1	54	2.6	2.5	1.1	1.3	52	4	260 330			5000169020302
-Iberia Minced garlic in water	100	0	20	0	0	0	0	0	3	202	5		0075669108411
-Meijer Stuffed Manzanilla Thrown Olives With Minced Pimiento	167	0	0	16.7	0	0	16.7	1670	4	270 401 412	15		0041250947448
-Member's Mark Minced Garlic	100	0	20	0	0		0	0	1		5		0078742150512
-Signature SELECT MINCED Garlic	100	0	20	0	0	0	0	0	1	330	5		0021130980604
-Trader Joe's minced Garlic	100	0	20	0				0	1	330	5		00564830
+Iberia Minced garlic in water	100	0	20	0	0	0	0	0	3	202	5		0075669108411	tsp:5
+Meijer Stuffed Manzanilla Thrown Olives With Minced Pimiento	167	0	0	16.7	0	0	16.7	1670	4	270 401 412	15		0041250947448	olive:3
+Member's Mark Minced Garlic	100	0	20	0	0		0	0	1		5		0078742150512	tsp:5
+Signature SELECT MINCED Garlic	100	0	20	0	0	0	0	0	1	330	5		0021130980604	tsp:5
+Trader Joe's minced Garlic	100	0	20	0				0	1	330	5		00564830	tsp:5
 Weis Minced Garlic	100	0	20	0	0	0	0	0	1		5		0041497073351
-Great Value Minced Garlic	100	0	20	0	0	0	0	0	1	338	5		0078742431109
+Great Value Minced Garlic	100	0	20	0	0	0	0	0	1	338	5		0078742431109	tsp:5
 Plantein Plant Based Mince	127	20.2	2.8	3	1.1	7	0.7	460	4	150d 202 234 460	100		9330752004584
 Derlea Foods Minced Garlic	200	0	20	20	0	0	0	0	3	330	5		0069391100195
 Mccormick Minced garlic	0	0	0	0.4	0	0	0	0					0052100038377
-Premier Group Robertson's, Classic Mincemeat	307	1.3	64	3.3	62.7	1.3	1.3	7	4	260 330	75		0062058168385
+Premier Group Robertson's, Classic Mincemeat	307	1.3	64	3.3	62.7	1.3	1.3	7	4	260 330	75		0062058168385	cup:300
 Wegmans Minced Garlic in Water	100	0	20	0	0		0	0	1	330			0077890494349
-Aldi Garlic Minced	100	0	20	0				0	3	330	5		4099100066579
+Aldi Garlic Minced	100	0	20	0				0	3	330	5		4099100066579	tsp:5
 Asda Minced meat	172	29	0	6.3	0	0	3.1	114	-		100		5054781258087
 Badia Minced garlic in water	0	0	1	0	0		0	0	-				0033844003456
-Food Lion Stuffed Manzanilla Spanish Olives With Minced Pimientos	179	0	3.6	17.9	0	0	3.6	2071	4	270 330 401 412	14		0035826043702
-Great Value Stuffed Queen Olives with Minced Pimento	143	0	7.1	14.3	0	0	0	1643	4	270 401 412	14		0078742369761
-Member's Mark Minced garlic in water	100	0	20	0	0		0	0	1		5		0193968013417
-Safeway Minced Garlic	100	0	20	0	0		0	0	1		5		0021130980826
-Tesco 5% Fat Beef Mince	132	21.9	0	4.9	0	0	2.1		-		125		5057373997319
+Food Lion Stuffed Manzanilla Spanish Olives With Minced Pimientos	179	0	3.6	17.9	0	0	3.6	2071	4	270 330 401 412	14		0035826043702	olive:3.5
+Great Value Stuffed Queen Olives with Minced Pimento	143	0	7.1	14.3	0	0	0	1643	4	270 401 412	14		0078742369761	olive:7
+Member's Mark Minced garlic in water	100	0	20	0	0		0	0	1		5		0193968013417	tsp:5
+Safeway Minced Garlic	100	0	20	0	0		0	0	1		5		0021130980826	tsp:5
+Tesco 5% Fat Beef Mince	132	21.9	0	4.9	0	0	2.1		-		125		5057373997319	pack:250
 Waitrose British Beef Mince 20% Fat	255	18.1	0.5	19.9	0.5	0.9	8.7	51			100		5000169584859
-Bumble Bee Minced clams in clam juice	47	5.9	4.7	0.6	0	0	0	624	4	385 452	85		0798525160995
-First Street Minced Garlic	100	0	20	0					-		5		0041512181719
-Minced garlic in extra virgin olive oil	100	0	20	0	0	0	0	0	3	211 330	5		0078742001142
+Bumble Bee Minced clams in clam juice	47	5.9	4.7	0.6	0	0	0	624	4	385 452	85		0798525160995	cup:257.6
+First Street Minced Garlic	100	0	20	0					-		5		0041512181719	tsp:5
+Minced garlic in extra virgin olive oil	100	0	20	0	0	0	0	0	3	211 330	5		0078742001142	tsp:5
 Simple Truth Minced Garlic	100	0	20	0	0		0	0	1	330			0011110027214
-Walkers Mini Mince Pies	405	3.1	62.8	15.4	39.6	1.5	8.9	35	4	260 330	100		0039047031593
-Christopher Ranch Minced garlic in water	100	0	20	0	0		0	0	1	330	5		0074574835511
-Goya Manzanilla spanish olives stuffed with minced pimientos	179	0	0	17.9			3.6	1500	4	270 401 412	14		0041331013314
-Lee kum kee, minced ginger	0	0	0	0				600	3	330	5		0078895404555
+Walkers Mini Mince Pies	405	3.1	62.8	15.4	39.6	1.5	8.9	35	4	260 330	100		0039047031593	pie:32
+Christopher Ranch Minced garlic in water	100	0	20	0	0		0	0	1	330	5		0074574835511	tsp:5
+Goya Manzanilla spanish olives stuffed with minced pimientos	179	0	0	17.9			3.6	1500	4	270 401 412	14		0041331013314	olive:3.5
+Lee kum kee, minced ginger	0	0	0	0				600	3	330	5		0078895404555	tsp:5
 Wellsley Farms Spanish manzanilla olives stuffed with minced pimientos	179	0	0	17.9	0		3.6	1500	4	330 401 412	14		0888670019801
 Jindura Station Extra Lean Beef Mince	132	19.5	0.6	5	0.1		2.9	46			250		4088700037874
 Minced Garlic	100	0	20	0	0		0	0		330			4056489342779
 Stonemill Minced Onion	39	1.1	6.2	0.6	4.8	1.7	0.2	39					4069365504246
-Crosse & blackwell 29 ounce mincemeat plain	189	1.4	47.3	0	43.2	1.4	0	297	3		74		0051500286845
+Crosse & blackwell 29 ounce mincemeat plain	189	1.4	47.3	0	43.2	1.4	0	297	3		74		0051500286845	cup:296
 No Name Pizza croûte mince	246	10.9	30.9	9.1		3			-		175		0060383063726
 Neal Brothers Minces classiques bretzels	190	5	40	1.5	2	3	0.3		-		50		0056932601044
-Sam’s Club Minced Onion	348	8.9	75	0.5	37.4	9.2	0.1	170					0193968356064
-Select spanish olives stuffed with minced smoked salmon	214	0	7.1	21.4	0	0	7.1	1357	4	270 330 401 621	14		0041331014892
-Stuffed queen spanish olives with minced pimientos	143	0	7.1	14.3	0	0	0	2214	4	270 330 401 412	14		0035826043696
+Sam’s Club Minced Onion	348	8.9	75	0.5	37.4	9.2	0.1	170					0193968356064	tsp:2.4
+Select spanish olives stuffed with minced smoked salmon	214	0	7.1	21.4	0	0	7.1	1357	4	270 330 401 621	14		0041331014892	olive:3.5
+Stuffed queen spanish olives with minced pimientos	143	0	7.1	14.3	0	0	0	2214	4	270 330 401 412	14		0035826043696	olive:7
 Traditional mincemeat	187	1.1	47.3	0	42.9	2.2	0	187					0041115286002
 10% Fat British Beef Mince	170	20.3	0	9.9	0		4.5	80	-				5000169330272
 Ashfield British beef and pork mince 750g	283	19.6	0	22.8	0	0	10.6	72	-				4088600135403
@@ -145,14 +145,14 @@ Ocado Beef Mince	247	18	0.5	20		0.5	8.6	98	-		100		5055540004648
 Premium minced garlic in water superior quality	100	0	20	0	0	0	0	0	-				0718940000478
 Shan Minced Garlic	167	6.7	33.3	0	0			533	-		15		0788821018229
 Tesco Beef & Pork Mince - 23% Fat	220	14	0.2	18.2	0.2	0	7.6	57	-		125		5063446483436
-Spice World Minced Garlic Organic	100	0	20	0			0	0	-		5		0070969004234
+Spice World Minced Garlic Organic	100	0	20	0			0	0	-		5		0070969004234	tsp:5
 Tesco Mexican Style Seasoned Beef Mince	273	15.5	5.4	20.9	2.6	0.9	9	292	-		101		5063445791938
 Mincemeat	289	1	63	2.5	63		0		-				0059471805010
 Repas minceur	441	21	46	17	25	10	3.1		-		30		05878581
 Heck Simply Chicken Seasoned Mince	121	19	4.3	2.9	0	0.2	0.8	1400	4	221 300 330	100		5060317353348
 Aldi Ahsfields british reduced fat beef mince	174	21.9	0	9.6	0	0	4.2	90	1		100		4088600334479
 Tesco finest Aberdeen Angus Steak Mince 15% fat	209	19.7	0	14.5		0	6.5	98			125		5051277007211
-Pukka Vegan Minced Steak & Onion Pie	194	6.1	22.1	8.6	1.3	1.8	4.3	417	4	150a	215		5030756005986
+Pukka Vegan Minced Steak & Onion Pie	194	6.1	22.1	8.6	1.3	1.8	4.3	417	4	150a	215		5030756005986	pie:215
 Aldi British Pork Mince 12% Fat	184	19.8	0	11.6	0	0	4.7	60			100		4061461802592
 Tesco Mincemeat	282	1	61.9	2.8	58.1		1.2	40	4	150a 260 300 330			5000119085894
 Birchwood Mince (Beef)	318	9.9	62	2.1	30	8.5	0.8	3737	3		100		8712566144365
@@ -162,16 +162,16 @@ Marks & Spencers Luxury mincemeat	282	1.6	57.7	4.2	43		2	40	4	163 330			00480086
 Minced Garlic woolworths	80	4	16	2	4	2	2	100	1	330	5		9339687151219
 Pukka Minced beef and onion pie	275	6.6	21.9	17.6	1.5	1.1	8.7	360	4	621			5030756005856
 Sainsbury's 20% Fat Beef Mince	390	34.3	1.9	27.1	0.7	0.7	12.1	171			70		00181907
-Sainsbury's 9 Mini All Butter Mince Pies	413	3.5	67.6	13.8	36.3	2.2	7.1	110	4	260 330 422 440	24		01739206
+Sainsbury's 9 Mini All Butter Mince Pies	413	3.5	67.6	13.8	36.3	2.2	7.1	110	4	260 330 422 440	24		01739206	pie:24
 Tesco: British Turkey Breast Lean Mince - 2% Fat	118	25	0.5	1.7	0.5	0.5	0.7	80			125		5059512738531
-Morrisons Mince Pies	457	4.1	68.8	17.8	28.2	2.7	5.9	124	4	150a 220 260 330 415 471	51		5010251608189
+Morrisons Mince Pies	457	4.1	68.8	17.8	28.2	2.7	5.9	124	4	150a 220 260 330 415 471	51		5010251608189	pie:51
 Simply Beef Mince	287	16.5	0	24.6	0	0	10.6	71					4056489438724
 aah! BISTO MADE WITH 100% MINCEO LAMB CLASSIC SHEP	86	4.5	9.5	3	0.8	1.6	1.4	120	4	414			5000187118067
 Asda Flavourful Reduced Fat Beef Steak Mince	233	27	0.7	13	0.5	0.5	5.8	116					5057172580729
 Asda Soya mince	77	12	4.7	0.5	1.2	4.1	0.2	20	1				5057172552498
 Lidl Beef steak mince	127	21.9	0.1	4.2	0.1	0.5	2.1	40	-		100		4056489647126
 Sainsbury's 5% Fat British Beef Mince	167	31	0.5	4.7	0.5		2.1	92	-				00288248
-Waitrose Freefrom Mince Pies	386	3.2	61.1	13.8	30.5	2.9	4.5	62	4	220 260 330 415 471	56		5000169217849
+Waitrose Freefrom Mince Pies	386	3.2	61.1	13.8	30.5	2.9	4.5	62	4	220 260 330 415 471	56		5000169217849	mince pie:56
 Waitrose Mince Pies	385	3.7	64.1	12.1	40.1	2.4	8.2	84	4	150a 160 163 260 300 330 422 440 450			5000169632079
 Deluxe 6 All butter Mince pies	386	4.1	59.7	14.1	36.8	2.8	9	116	4	160a 163 202 260 330 422 450 500	100		4056489555544
 Vfc Vegan chicken mince	228	31	12	4.5	0.3	7.8	0.6	92	4				5060884431456
@@ -186,17 +186,17 @@ Ashfields Extra Lean Beef Mince	115	22.6	0.1	2.6	0	0	1.3	47	-		100		406146270355
 Sainsbury's 7% Fat Turkey Mince	146	21.9	2.2	5.4	0.5	0.5	1.2	146	-		100		01805383
 Sainsbury’s Taste The Difference Celementine & Whiskey Mincemeat	309	1.3	67.7	2.5	59.3	2	1.3	8	-				5063334005467
 Schwartz Savoy mince	329	14	62.5	2.1	2.4		0.8	5200	-				5000225026378
-Waitrose Golden Mince Pies With Limoncello	395	3.8	61.7	14.7	43.5	0.3	9.7	83	-		66		5063210065516
-Co-op British 15% Fat Beef Mince	213	20	0	15	0	0	6.7	67	-		450		5000129353006
+Waitrose Golden Mince Pies With Limoncello	395	3.8	61.7	14.7	43.5	0.3	9.7	83	-		66		5063210065516	pie:66
+Co-op British 15% Fat Beef Mince	213	20	0	15	0	0	6.7	67	-		450		5000129353006	pack:450
 Birchwood Grass Fed Lean Beef Steak Mince - 5% Fat	127	21.9	0.1	4.2	0.1	0.5	2.1	39	-		100		4056489899907
-Tesco Rum And Raisin Mince Pies	391	0.9	60.2	14.5	33	20.8	9.4	1023	-		63		5063445799620
+Tesco Rum And Raisin Mince Pies	391	0.9	60.2	14.5	33	20.8	9.4	1023	-		63		5063445799620	mince pie:63
 Pamapol Pork luncheou meat tinely minced	263	11	0.5	24	0.5	0.5	11	760	4	250 450 451 452 621 635	300		5907501002418
 M&S Collection Mini Mince Pies	403	3.6	64.6	14.1	36	1.8	9.2	160	4	163 260 300 330 440 450 500	100		00960328
 Mr Kipling Fruit Mince Pies	391	3.5	62.6	13.4	32.3		6.2	120	4	202 220 223 260 330 422 450 500	58		5000221203117
 Ashfields Lean Pork Mince	124	22.2	0.2	3.9	0.2	0.1	1.4	51			100		4088600138886
 Coles Minced Garlic	75	3.1	14.7	0.2	5.8	0.6	0.1	571	3	330	100		9300601029174
-Iceland Minced Beef Hot Pot	83	4.7	8.4	3.2	1.6	0.8	1.4	650	4		400		5010482951931
-Mr Kipling 6 Deep Filled Mince Pies	384	3.5	60.9	13.6	30.9	2	5.4	118	4	202 220 223 260 330 331 422 440 450 500	100		5000221604846
+Iceland Minced Beef Hot Pot	83	4.7	8.4	3.2	1.6	0.8	1.4	650	4		400		5010482951931	pack:400
+Mr Kipling 6 Deep Filled Mince Pies	384	3.5	60.9	13.6	30.9	2	5.4	118	4	202 220 223 260 330 331 422 440 450 500	100		5000221604846	tsp:100
 Ashfields Lean Turkey Mince	130	19.6	0.2	5.5	0.2	0.5	1.3	68	1		100		4088600031842
 Walkers Mince pies	408	3.5	60.9	16.3	40.3	2	4.4	150	4	220 260 330	62		0039047003880
 Coles Chicken Breast Mince	107	22.5	1	1.6	1	1	1	40			100		9300601503728
@@ -216,15 +216,15 @@ Asda 6 Crumble Mince Pies	439	3.7	67	17	38	2	11	72	4	202 260 281 322 330 450 500
 Butchers Selection Irish Lean Steak Mince	131	20.4	1.2	5	0	0	2.2	51			100		4088600555065
 Marks & Spencer M&S -FOOD- Mini meal BEEF HOTPOT BRITISH BEEF MINC	116	8.1	9.1	5	1.9	0.9	1.9	252					00371636
 The Pantry (Aldi) Mincemeat	284	1.1	63.9	2.4	58.1	1.1	1.2	32	4	150a 260	20		4088600428666
-Waitrose Brown Butter Mince Pies with Cognac	386	4.1	59.2	14.4	36.7	2.6	11.4	77	4	163 202 260 330 440 450 500	66		5000169632093
+Waitrose Brown Butter Mince Pies with Cognac	386	4.1	59.2	14.4	36.7	2.6	11.4	77	4	163 202 260 330 440 450 500	66		5000169632093	mince pie:66
 Discover the Choice Mince pies	374	4	55	15	28	1.6	5.9		4	150a 202 220 260 330 475			5020379159937
 M&S Bakery Our Best Ever Mince Pie	344	3	63.1	8.4	36.6	1.9	4.8	80	4	163 260 330 341 440	95		00952736
 Tesco Minced Lamb Hot Pot	84	4.3	10.6	2.4	1.4	1.6	0.8	0	4	440	366		5059697730535
 Tesco Turkey Thigh Mince 7% Fat	134	19.5	0.1	6.1	0	0.1	1.8	79			100		5059697684715
-Waitrose British Lean Beef Mince	126	20.3	0	4.9	0	0	2.2	200			100		5000169646229
+Waitrose British Lean Beef Mince	126	20.3	0	4.9	0	0	2.2	200			100		5000169646229	fifth:100
 Co Op Beef Mince	133	22	0	5	0	0	2.5	92					5000128594202
 Meridian Natures Energy Organic Mince Filling	264	1.6	56	2.7	52	2.8	0.3	0	3				5060132280904
-Asda 6 Luxury Mince Pies	352	4.6	53.8	12.8	32.3	2.3	7.4	91	4	150a 170 260 330 422	65		5063089609866
+Asda 6 Luxury Mince Pies	352	4.6	53.8	12.8	32.3	2.3	7.4	91	4	150a 170 260 330 422	65		5063089609866	mince pie:65
 Marks & Spencer Minced Beef	143	15.8	3.7	7	1.2	0.9	3	248	-		100		00809818
 Waitrose 4 Crumble Top Mince Pies With Cranberry & Orange	407	4.3	65.7	13.7	32	1.7	9.6	94	4	202 322 330 440 450 500 503	75		5000169652787
 Deluxe Lidl Irish Angus lean beef steak mince	133	21	0.1	5.3	0.1		2.4	52			162		4056489744344
@@ -233,10 +233,10 @@ Aldi Ashfields 3% Fat Extra Lean British Beef Mince	115	22.6	0.1	2.6	0	0	1.3	47	
 Ashfield Lean Beef Steak Mince	131	21.6	0.3	4.8	0	0	1.9	39	-		100		4061463750464
 Great Value Minced onion	39	1.1	6.2	0.6	4.8	1.7	0.2	39	1				0078742108841
 Holly Lane - Aldi Mince pies	394	3.5	63	14	32	2.9	5.5	92	-				4088600039473
-Sainsbury's Mince pies free from	220	2.1	35.7	7.4	18.6	1.4	2.1	24	4	260 330	100		01694055
+Sainsbury's Mince pies free from	220	2.1	35.7	7.4	18.6	1.4	2.1	24	4	260 330	100		01694055	pie:100
 Tesco Steak mince beef 15% fat	209	19.7	0	14.5	0		6.5	120	-				5057373517043
 Waitrose British beef mince	190	20.3	0.5	11.9	0.5	0.5	4.6	63			100		5000169646199
-Walker's Gingerbread Mince Pies	393	3.3	65.6	14.8	41	1.6	8.2	107	4	260 330	61		0039047700123
+Walker's Gingerbread Mince Pies	393	3.3	65.6	14.8	41	1.6	8.2	107	4	260 330	61		0039047700123	pie:61
 Specially Selected Aldi Brandy Mincemeat	297	0.9	67.7	2.1	56.8	2.1	1.2		4	150a 260 330	20		4088600537818
 Sainsbury's 20% Fat Pork Mince	250	16.3	0.7	20.2	0	0	7.8	55	-		100		00327893
 Lidl High Protein Mince	187	34.5	0.7	5	0.4	0.7	1.4	452	-				4335619438590
@@ -253,7 +253,7 @@ Tesco Lamb mince 10%fat	162	19.4	0	9.4	0	0	4.1	52	-		100		5057545435571
 Tostitos Cantina Minces et croustillantes	500	6	56	28	0		4	380	-				0060410046890
 Aldi 5 Star Beef Mince	143	22.2	1	5			2.9	51	-		100		4088700045138
 Drovers Choice Beef Mince	238	18	0.8	18	0.8	0.8	9		-		100		9310645446387
-Newgate Minced Beef And Onion	124	14.6	3.8	5.3	0.6	1.1	2.1		4		200		4056489175551
+Newgate Minced Beef And Onion	124	14.6	3.8	5.3	0.6	1.1	2.1		4		200		4056489175551	can:400
 Slimming World Minced Beef Hotpot	80	6.8	10	1.1	2.8	1.3	0.4	197	4	415	550		5010482267803
 Super Value Extra Lean Beef Steak Mince	121	22	0.5	3.6	0.5	0.5	1.5		-		400		5099839722615
 Maple Leaf Prime Extra Lean Minced Turkey	140	19	1	6		1	2	95	-		100		0222056203550
@@ -266,7 +266,7 @@ Christie Oreo thins minces	483	3.4	72.4	20.7	41.4		5.2	414	-				0066721009760
 Christie Ritz Craquelin BBQ Mince	440	6	72	16	6		2	600	-				0066721008800
 Craquelins aux légumes minces	500	6.7	73.3	20	10	3.3	1.7	867					0060383003739
 Croute a pizza mince	300	7.1	51.4	8.6	4.3		1.4	557	-				0623682123081
-Five Corners Meat Extra Lean Beef Mince	140	20	0	7	0	0	3	50	-		100		0290081919470
+Five Corners Meat Extra Lean Beef Mince	140	20	0	7	0	0	3	50	-		100		0290081919470	cup:200
 Great Value Pizza à croute mince épicée à la sicilienne	261	11.4	27.3	12.5	3.4		4	580	-				0628915561890
 Great Value Pizza à croûte mince triple chocolat	321	7.7	51.3	9	17.9	2.6	3.8	282	-				0628915829013
 Morrisons Minced Beef	253	18.8	0	19.8	0	0	7.5	0	-				5010251987116
@@ -274,7 +274,7 @@ Oreo minces creme a saveur de citron	483	3.4	72.4	20.7	37.9		5.2	328	-				006672
 Pizza croute mince carnivore	256	12.8	29.2	10.8	7.7	3.6	4.1	590	-				09001238
 President's Choice 5 Minced Fruit	280	0.5	70.7	0	48	1.3	0	320	-				0060383682378
 President's Choice Mincemeat	307	0.7	77.3	0.7	53.3	2.7	0.4	293	-				0060383682361
-Quality Brand Minced Ginger	83	3.3	10	3.3	0	0	0	3400	-		30		6854410019480
+Quality Brand Minced Ginger	83	3.3	10	3.3	0	0	0	3400	-		30		6854410019480	tbsp:15
 Ritz Croquante et minces	440	6	70	16	6		2	680	-				0066721008855
 Sani Mince sandwich multi grains	175	7	40.4	1.8	3.5		0	298	-				0835034107988
 Selection Dehydrated minced onion	0	2	0	0				0	-				0059749889407
@@ -289,31 +289,31 @@ Tesco 20% Fat beef mince	252	18.4	0	19.8	0	0	9.8	142	-		100		5051790487545
 Tesco Finest Mini Mince Pies 12 Pack	399	4.7	58.2	15.4	40.3		9.9	80	-				5053947691676
 Tesco Organic British Steak Mince 5% Fat	132	21.9	0	4.9	0	0	2.1	0	-		100		5059512726316
 Tesco Pork Mince 5%	126	20.5	0.2	4.8	0.2	0	1.7	0	-		100		5057545474174
-1mm Potato Minced Garlic Flavor Crisp	533	6.7	63.3	26.7	10	0	3.3	400	-		30		6926145721706
+1mm Potato Minced Garlic Flavor Crisp	533	6.7	63.3	26.7	10	0	3.3	400	-		30		6926145721706	sac:10
 Ashfields Beef Mince 10%	172	20.7	0.6	9.7	0.3		3.9	47	-		100		4061463750983
-Butcher's Box Extra Lean Ground Mince	170	21	0	9	0	0	3.5	55	-		100		0215267918870
-China Minced Shrimp & Fish Roe	125	15.8	6.7	3.3				600	-		120		6920732129111
-Compliments Minced Turkey	140	19	0	7	0	0	2	70	-		100		0055742569124
-Compliments Mincemeat Pie	354	3.5	52.2	15.9	23	2.7	7.1	212	-		113		0055742575286
-Desi Minced Garlic Paste	184	5	27.6	5.6	1	1.8	0.7	1357	-		15		0776476740206
+Butcher's Box Extra Lean Ground Mince	170	21	0	9	0	0	3.5	55	-		100		0215267918870	cup:200
+China Minced Shrimp & Fish Roe	125	15.8	6.7	3.3				600	-		120		6920732129111	pieces:400
+Compliments Minced Turkey	140	19	0	7	0	0	2	70	-		100		0055742569124	cup:200
+Compliments Mincemeat Pie	354	3.5	52.2	15.9	23	2.7	7.1	212	-		113		0055742575286	pie:676.6
+Desi Minced Garlic Paste	184	5	27.6	5.6	1	1.8	0.7	1357	-		15		0776476740206	tbsp:15
 Extra Lean Mince IGA JULY 26	160	20	0	9	0	0	4	65	-		100		0212477911745
-Farm Boy Mince Fruit Tarts	341	3.5	49.4	14.1	22.4	1.2	3.5	212	-		85		0808912016825
+Farm Boy Mince Fruit Tarts	341	3.5	49.4	14.1	22.4	1.2	3.5	212	-		85		0808912016825	tarte:85
 Farmfoods Angus Beef Mince	348	15	0.5	32	0.5		13	79	-		100		5036601879900
-Ikea VINTERSAGA Ginger Thins / Minces Au Gingembre	467	6.7	73.3	16.7	33.3	0	8.3	500	-		30		7315122011920
-Jacobson Mince Meat Shortbreads	325	2.5	57.5	11.2	40	2.5	2.5	62	-		40		5024682078114
+Ikea VINTERSAGA Ginger Thins / Minces Au Gingembre	467	6.7	73.3	16.7	33.3	0	8.3	500	-		30		7315122011920	biscuit:5
+Jacobson Mince Meat Shortbreads	325	2.5	57.5	11.2	40	2.5	2.5	62	-		40		5024682078114	tranche:40
 Manilife Mince Pie Butter	576	19	19	46	15	5	5	315	-		100		5060560281061
-Marks & Spencers Plan Kitchen Mince	136	21.5	4	2.9	1.7	3.9	0.4	472	-		70		29493258
+Marks & Spencers Plan Kitchen Mince	136	21.5	4	2.9	1.7	3.9	0.4	472	-		70		29493258	pack:116.7
 Metro Lean Minced Beef	160	21	0	8	0	0	3	65	-		100		0201709415625
 Mr Kipling All Butter Mince Pies	386	3	62	12.9	36.3	1.8	8.4	55	-		100		5000221609513
 Nature's Glean 10% Fat Brff Mince	174	21.9	0	9.6	0	0	4.2	90	-		100		4061463721174
-Nong Geng Ji Minced Garlic, Yellow Pepper Sauce	213	6.7	13.3	13.3	3.3	6.7	3.3	2967	-		15		6975046651865
+Nong Geng Ji Minced Garlic, Yellow Pepper Sauce	213	6.7	13.3	13.3	3.3	6.7	3.3	2967	-		15		6975046651865	tbsp:15
 Specially Selected Mince Pie	414	4.5	57.8	17.8	27.6	2.5	11.1	98	-		31		4061461413156
-T&T Minced Pork Buns	257	9.5	31.4	9.5	3.8	1	3.3	238	-		105		0776703089528
-Tesco Almond And Orange Mince Meat Slice	433	5.5	57	19.9	33.9	1.4	5.5	51	-		44		5059697680748
-Two-bite Minced Fruit	325	2.6	52.1	12	25.6	1.7	5.1	128	-		117		0770981360898
+T&T Minced Pork Buns	257	9.5	31.4	9.5	3.8	1	3.3	238	-		105		0776703089528	piece:105
+Tesco Almond And Orange Mince Meat Slice	433	5.5	57	19.9	33.9	1.4	5.5	51	-		44		5059697680748	slice:44
+Two-bite Minced Fruit	325	2.6	52.1	12	25.6	1.7	5.1	128	-		117		0770981360898	tart:29.2
 Waitrose Higher welfare British Beef mince	190	20.3	0.5	11.9	0.5	0.5	4.6	63	-				5000169646335
 Waitrose Lean Pork Mince	129	21	0	4.9			1.7	63	-				5000169650479
-West Point Naturals Textured Pea Protien Mince (70%)	400	72	12	6	0	4	1.6	420	-		25		0778659005393
+West Point Naturals Textured Pea Protien Mince (70%)	400	72	12	6	0	4	1.6	420	-		25		0778659005393	cup:100
 Wild By Nature Minced Lobster	60	12	1	0.5	0	0	0	470	-		100		0628693292122
 Barres minces de riz	70	1	11	2	4	1	0.3		-				76106826000599
 Chocolat noir mince et délicat	575	10	50	38.8	30	10	23.5	228	-				10656051

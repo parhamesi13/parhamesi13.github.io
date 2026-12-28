@@ -54,7 +54,7 @@ Lait Lactantia 1%	40	3.6	4.8	1	4.8	0	0.6	0	1		250	1	0068200010229
 Québon Lait	40	3.6	4.8	1	4.4		0.6	46					0055872034011
 Sauce à l’ail	600	2	6.7	60	0		3.3	800		330			0837702001000
 Malo Yaourt au Lait Entier saveur Vanille	97	3.3	14	3.1	14	0	2	36	4		125		3278692111169
-Nescafé Café Au Lait	24	1.2	1.9	1.2	1.6	0.4	0.7	20	3	331 340	190		7613033174667
+Nescafé Café Au Lait	24	1.2	1.9	1.2	1.6	0.4	0.7	20	3	331 340	190		7613033174667	coffee:190
 Bjorg Nappés lait	504	7.9	62	24	30	4	8.3	224	3		100		3229820804613
 Picard Poulet au curry et au lait de coco, duo de riz	131	6.7	16	4.4	1.6	0.7	2.8	200	4		300		3270160812936
 Yoplait Brassé citron au lait entier	92	3.3	12	2.7	10.8	1.5	1.8	52	4		74		13297703
@@ -166,7 +166,7 @@ Laiterie Les Fayes Le fromage blanc des limousins	74	7.5	3.9	3.2	3.9	0	2.2	30	1	
 Bio Village Yaourts nature lait entier	63	3.9	4.1	3.4	4.1	0	2.1	40	3		125		3564707087568
 Maison Colibri La Madeleine Classique - Coque chocolat au lait	461	6.1	50	26	32	1.4	9	116	4	322 336 420 422 500	26		3700157500718
 Carrefour BIO Lait de coco	170	0.9	3.1	17	1.9	6.8	15	16	4	412		1	3560071261634
-Glutino GLUTEN FREE WAFERS chocolat au lait	533	3.3	66.7	30	36.7	0	15	133	4	322 500 503	30		0678523010402
+Glutino GLUTEN FREE WAFERS chocolat au lait	533	3.3	66.7	30	36.7	0	15	133	4	322 500 503	30		0678523010402	wafer:7.5
 Pâturages Lait Facile à digérer	41	3.2	4.8	1	4.8	0	0.7	40	1		250	1	3250390883975
 Soignon Brassé Framboise au lait de chèvre	91	3.4	10	4.1	9.9		3	40	4	415 440			3523230048330
 Laird Superfood Creamer With Lion's Mane	133	0	20	6.7	20	0	6.7	100	4		15	1	0810005134606
@@ -191,20 +191,20 @@ Vitalait Lait demi- écrémé UHT	43	3	4.4	1.5	4.4	0	0.9	60	1	339		1	61915072202
 Carrefour BIO Lait Soja douceur	47	3.7	3	2.1	3	0.8	0.4	64	3		60		3560071478377
 Itineraire de nos regions Cancoillotte a l'ail 250g	152	14	2	9.4	0	1.5	6.4	480	4	451 452			3250391651467
 Le bon lait français	47	3.3	4.8	1.6	4.8	0	0.9	40	1		100		3560071267957
-Québon Lait homogénéisé - 3,25% M.G	64	3.6	5.2	3.2	5.2	0	2	38	1		250	1	0055872705010
+Québon Lait homogénéisé - 3,25% M.G	64	3.6	5.2	3.2	5.2	0	2	38	1		250	1	0055872705010	cup:250
 Bridelight Matière grasse laitière à tartiner	157	0	5.6	15	1.9		11	320	4	160a 202 466 471 476	10		3155250006238
 Luxlait Lait fermenté	48	3.3	5.3	1.6	5.3		1.1	40	1		250	1	5450168551015
 Nouvelle France Fromagerie Yogourt Au Lait De Brebis	80	4	3.2	4	2.5		2.9	41	1				0628055045052
 Laiterie Chagnon Beurre barraté fleur de sel	700	1	0	80	0	1.4	50	650	2				0063602510025
 Lactalis Lait écrémé 0% Beatrice	36	3.6	5.2	0	5.2		0	48				1	0055300110027
-Lindt Chocolat au lait noisettes	553	7.9	52.6	36.8	47.4	2.6	15.8	92	4		38		0037466082721
+Lindt Chocolat au lait noisettes	553	7.9	52.6	36.8	47.4	2.6	15.8	92	4		38		0037466082721	piece:7.6
 Fairlife Lait frappé nutritif au chocolat	44	8.8	1.2	0.7	0.6	0.3	0.4	68	4	407 452 460 466 950 955 960	340		0811620022927
 Lactantia Lait Purfiltre (écrémé)	36	3.6	5.2	0	5.2	0	0	50	1		250		0068200010328
 Lanctantia Lait Partiellement écrémé 1% m.g	44	3.6	4.8	1	4.8		0.6	48	1		250		0068200010212
 Nutrinor Cooperative Crème a café 10% lait nordique	133	3.3	6.7	10	6.7	0	6.7	0	1		15	1	0065244135109
 President's Choice Alfredo à l'ail rôti	168	3.2	7.2	14.4	2.4	0.8	7.2	528	4	270 415 900 900a	125	1	0060383986919
 Riviera Délice végétal au lait de coco	86	2.3	11.4	3.4	11.4		3.4	14	4	440	175		0064912087245
-Carbury Dairy Milk Milk Chocolate Chocolat Au Lait	526	7.9	57.9	31.6	57.9	2.6	18.4	92	4	322	38		0061200018424
+Carbury Dairy Milk Milk Chocolate Chocolat Au Lait	526	7.9	57.9	31.6	57.9	2.6	18.4	92	4	322	38		0061200018424	bar:38
 Galette de riz nappée de chocolat au lait , 100g	501	7.5	63	24	27	3	14	30	3		12		3256229266568
 Nutri Lait 3,25%	64	3.2	4.8	3.2	4.8		2	50	1				0066589010410
 Caramilk Lait frappé au caramel chocolat	94	3.2	15.5	2.3	14.8	0.3	1.3	88	4	110 127 129 133 407 412 460 466	310	1	0066800106526
@@ -216,7 +216,7 @@ Haiku Lait de coco	64	0.8	0.8	6.4	0.8		5.6	20	-			1	0055789066785
 Lactel Lait Bio Engagé Entier	65	3.3	4.8	3.6	4.8	0	2.2	40	1		250	1	3428272970161
 Envia Spécialité Laitière Myrtille, Mûre, Cassis & Cranberry	79	8.8	11	0	9.8	0	0	56	4	440	170		4056489055884
 Lait 2%	53	3.3	5	2	4.7		1	43			150	1	0055872021011
-Lindt EXCELLENCE Fusion 70% & Milk Cacao Lait	550	7.5	52.5	35	42.5	7.5	20	62	4		40		0743434018622
+Lindt EXCELLENCE Fusion 70% & Milk Cacao Lait	550	7.5	52.5	35	42.5	7.5	20	62	4		40		0743434018622	square:10
 Lactantia Lait PurFiltre 2%	52	3.6	4.8	2	4.8		1.2	48	-				0068200466019
 Life Smart Lait écrémé en poudre	360	36	52	0	52	0	0	420	-				0059749977951
 Carnation Lait écrémé évaporé	67	6.7	13.3	0	13.3	0	0	100	-				0059000003139
@@ -229,7 +229,7 @@ Lait	40	3.6	4.8	1	4.8		0.6	44	-				0065244133211
 Lait de coco supérieur	181	1.2	3.6	18.1	1.2		15.7		-				0677403512975
 Lait frais sans lactose 2% mg	52	3.6	4.8	2	4.8		1.2		-				0068700308093
 Natrel Lait partiellement ecremé biologique	40	3.6	4.8	1	4.4		0.6	46	-				0055872535174
-Milka 100% ALPINE MILK Chocolat au Lait, 100% au Lait CH	539	6.5	57	31	55	2.3	19	110	4	322	28		7622202257759
+Milka 100% ALPINE MILK Chocolat au Lait, 100% au Lait CH	539	6.5	57	31	55	2.3	19	110	4	322	28		7622202257759	piece:7
 Lindt Chocoletti Lait praliné noisettes	558	6.4	53	35	48		15	40	4	322	5		7610400084895
 Lu Pépito chocolat au lait	487	6.1	66	21	29	3	12	260	4	322 341 476 500 503	10		7622210717801
 Kerghillet Kéfir-lait fermenté	62	3	4.2	3.7	3.7		2.5	228	1			1	3442310011746
@@ -360,12 +360,12 @@ Les 300 Laitiers Bio Notre mixé bio fraise-framboise	95	3.5	11	4.1	11	0.4	2.7	4
 Spécialité Laitière Sucrée à La Vanille	77	7.6	11	0.5	11	0.5	0.1	36	4				3256229477155
 Yoplait Perle de lait coco	125	2.9	10.2	7.7	8.9		5.3	44	4	412	125		3329770080126
 Lindt Chocolat au lait praliné noisettes	565	8	48	37	47		15	52	4	322			3046920020206
-Lindt MILCH • AU LAIT• MILK	539	6.7	57.3	31.3	56		19.3	117	4	322	30		7610400013857
+Lindt MILCH • AU LAIT• MILK	539	6.7	57.3	31.3	56		19.3	117	4	322	30		7610400013857	row:30
 Ethiquable Chocolat Lait 56%	605	9.5	33	47	30	8.1	28	60	3				3760278863970
 Merveilles du Monde Tablette Lait noisettes et amandes pilées	565	8.5	47	37	46	3	18	64	4	322			3770024649062
 Carrefour Riz au lait	127	3.4	22	2.8	13	0	1.8	72	4	160b	100		3560071073947
-Fa!rlife Core Power Lait frappé riche en protéines Banane	170	26	8	4.5	7	1	2.5	280	4	407 452 466 950 955	414	1	0811620024082
-Laird Superfood Sweet + Creamy with Functional Mushrooms	562	0	50	37.5	37.5		37.5	125	3		8		0810005130448
+Fa!rlife Core Power Lait frappé riche en protéines Banane	170	26	8	4.5	7	1	2.5	280	4	407 452 466 950 955	414	1	0811620024082	bottle:414
+Laird Superfood Sweet + Creamy with Functional Mushrooms	562	0	50	37.5	37.5		37.5	125	3		8		0810005130448	tbsp:8
 Boni Selection MAGERE ÉCRÉMÉ lait	35	3.5	4.9	0.1	4.9	0	0.1	50			200	1	5400141847758
 Almhamra Lait Concentrè	131	6.3	9.5	7.5	9.3	0.5	3.4		-		100		6281020002616
 Milka Tablette au chocolat au lait	539	6.5	57	31	55	2.3	19		-		100		0045400041512
@@ -391,14 +391,14 @@ Organic Meadow Yogourt lait entier biologique bleuet	80	3	12	3	7	0	1.5		4	440			
 Danone Danette Dessert Laitier Au Chocolat	110	4	18	3.5	15	1	2	0	4	415	100		0056800911893
 Goodfood Délice crémeux et riche au lait de coco	86	2.3	10.9	4	7.4		4		-				09000025
 Laiterie de l'Outaouais Half & Half Cream	133	2.7	6.7	10	6.7	0	0	67	4	331 407	15	1	0856451000775
-Leclerc Celebration Cafe Au Lait Wafer Cookies	519	3.7	63	29.6	48.1	0	18.5	74	4	322	27		0064042006659
-Nutrinor Lait nordique 2%	52	3.6	4.8	2	4.8	0	1.2	50	1		250	1	0065244125117
+Leclerc Celebration Cafe Au Lait Wafer Cookies	519	3.7	63	29.6	48.1	0	18.5	74	4	322	27		0064042006659	wafer:13.5
+Nutrinor Lait nordique 2%	52	3.6	4.8	2	4.8	0	1.2	50	1		250	1	0065244125117	cup:250
 Québon Mélange de crème et de lait pour café 5%	67	2.7	6.7	6.7	6.7	0	2.7	100	1	331	15	1	0055872310573
 Santosh Naan à l'ail	270	9	48	4.5	3	1	1	300	4	1100 202 270 282 297 327	500		0836661004343
 Boréalait Lait au chocolat	92	4	9.6	4.4	8.8	0.4	3.2	72	4	407	250	1	0627987088953
 Lactantia Lait	44	3.6	4.8	1	4.8		0.6	48					0068200466033
 Natrel Lait ecreme	36	3.6	5.2	0	5.2		0	0	-				0064420010315
-Natrel Lait sans lactose 2%	44	3.6	2.8	2	2.8	0	1.2	24	1		250	1	0064420254016
+Natrel Lait sans lactose 2%	44	3.6	2.8	2	2.8	0	1.2	24	1		250	1	0064420254016	cup:250
 Riviera Lait de chèvre	48	2.8	4.4	2	4.4		1.2	40			1000		0064912085074
 Cha's Organics Lait De Coco Biologique Léger	100	0.5	3.3	8.3	1.7	0	7.5	8	-		60	1	0806253210421
 Chocolat lait Lindt	545	7	56	32	55		19	100	4	322			3046920012751
@@ -449,14 +449,14 @@ Earth's own So Fresh Lait de noid de cajou	20	0.4	2.8	1	2.4		0.2	40	-				0626027
 Great Value Lait écrémé en poudre instantané	90	9	13	0.2	13	0	0.1	105	-				0681131911085
 Hershey's Barre chocolat au lait et amandes	340	7	33	23	30		11	220	-				0056600610767
 Lactantia Lait 0%	36	3.6	5.2	0.1	5.2	0	0	38	-				0068200010342
-Laid Back Snacks Wholesome Yogi Fruit, nut & seed mix	500	10.7	50	28.6	35.7	7.1	7.1	22	-		45		0628011958037
+Laid Back Snacks Wholesome Yogi Fruit, nut & seed mix	500	10.7	50	28.6	35.7	7.1	7.1	22	-		45		0628011958037	bag:45
 Lait au chocolat le chocolaté 1% M.G	72	3.4	10.8	1.2	9.8	0	0.5	60	-				0065244100060
 Lait de Coco Léger	90	0.8	1.3	8.3	0.8		6.7		-				0621898110055
 Lait de coco	58	0	0	5.8	0		5		-				0059749962735
 Lait partiellement écrémé	44	3.6	5.2	1	5.2		0.6	46	-				0856451000874
 Liberté sans produits laitiers (vanille)	97	0.6	12	5.1	7.4		4.6		-				0065684114580
 No Name Lait de coco évaporé	100	0	6.7	6.7	6.7	0	6.7	100	-				0060383021191
-Pergale Desserts au lait	500	4.8	61.9	26.2	50	2.4	16.7	48	-		42		0667888527519
+Pergale Desserts au lait	500	4.8	61.9	26.2	50	2.4	16.7	48	-		42		0667888527519	morceaux:7
 Saputo Lait 2%	52	3.6	4.8	2	4.8		1.2	48	-				0066589020228
 Selection Tartinade à l'ail	700	0	0	80	0		10	450	-				0059749962537
 Natrel Lait 2%	52	3.6	5.2	2	5.2	0	1.2	42	-		250	1	0064420010100
@@ -490,14 +490,14 @@ Salami à l'ail	343	18.6	0.3	29.5	0.2	0.9	12.1	2800	-		100		00100148
 FOL EPI tranché au lait pasteurisé extra fondant, 29% de MG	368	20	0.5	32	0.5		21	470	4	160b	21		3090291389462
 Choc-o-Fair Chocolat Lait Caramel Salé	537	5.7	57.9	30.7	56.8	0	18.4	120	4	322			5413121362639
 Chocolat Villars Lait Eclats noisettes 100g	570	8.4	47	39	46	2.6	20	108	4	322			7610036002744
-NESCAFÉ Dolce Gusto Café Au Lait Decaffeinato	22	1.2	1.5	1.1	1.5	0.7	0.6	20	4	322 331 340	180		7613035397934
+NESCAFÉ Dolce Gusto Café Au Lait Decaffeinato	22	1.2	1.5	1.1	1.5	0.7	0.6	20	4	322 331 340	180		7613035397934	coffee:180
 Tesco Flocons d'avoine sans lait, sans farine, sans gluten	357	11.5	63.6	4.6	0.8	8	0.7	4	-		120		5052319333268
 Laila Basmati rice	377	8.2	83.3	0.8	0.2	1.1	0.2	67	1		60		5020580400101
 Laita Le Camembert	287	19	1	23	0.2		16	640	3				3184030003570
 Carrefour Bâtonnet Chocolat au lait amandes	344	5	31	22	29	1.2	13	76	4	322 471			3560071251499
 Laila Plain Mini Poppadoms	420	8.6	50	19.5	2	4.7	2.2	800	3		25		5020580269357
 Laila Coconut Oil	899	0	0	99	0	0	91	0	2			1	5020580012557
-Laila Brown Basmati Rice	155	2.7	30.4	2.2	0.4	1.9	0.3	47	-		125		5020580410483
+Laila Brown Basmati Rice	155	2.7	30.4	2.2	0.4	1.9	0.3	47	-		125		5020580410483	pack:250
 Saveurs des mauges Pate a l'ail a l'ancienne Au sel de Guerande	302	14	3.2	26	1.9		10	600	3				3340584108097
 Nestlé Lait concentré sucré	248	5.8	42.3	6.2	42.3	0	3.8	80			100		5410001015005
 Andros Le Délice noisette au lait d'amande	109	0.5	15.8	4.6	10.7	1.1	0.4	40	4		100		3608580890973
@@ -513,38 +513,38 @@ Laird Superfood Creamer With Functional Mushrooms	133	0	20	6.7	13.3	0	3.3	0	4	41
 Laird Superfood Sweet & Creamy Superfood Instant Latte	576	6.1	51.5	39.4	30.3		36.4	61			33		0855694006308
 Laird Superfood Vanilla Superfood Creamer- (Coconut Based Liquid Aseptic)	133	0	13.3	6.7	13.3	0	6.7	100	4	414	15	1	0810005130578
 Ikea Œufs chocolat au lait avec fourrage 50% praliné noisette	557	6.6	52	35	51		15	48	-		20		1505463380007
-Laird Superfood Cinnamon Superfood Creamer- (Coconut Based Liquid Aseptic)	133	0	20	6.7	20	0.5	3.3	100	4	414 418 500	15	1	0810005131636
+Laird Superfood Cinnamon Superfood Creamer- (Coconut Based Liquid Aseptic)	133	0	20	6.7	20	0.5	3.3	100	4	414 418 500	15	1	0810005131636	container:15
 Laird Superfood Hot Chocolate + Adaptogens Powdered Cacao Beverage	536	7.1	53.6	32.1	35.7		28.6	125	4				0810005130523
 Laird Superfood Hydrate Original	333	0	83.3	0	75		0	42	1				0855694006575
 Laird Superfood Pumpkin Spice Superfood Creamer (Cocounut Based Liquid Aseptic)	133	0	20	6.7	20		3.3	133	4	414 428 500	15	1	0810005130684
 Nestlé Lait concentré	141	6.5	10.8	8	10.8	0	5.3	120	-				5410001040007
 Laird Superfood Turmeric superfood creamer	192	1.8	4.1	18.5	2.6	0.7	16.6	30	3		2		0855694006391
-Laird Superfood Instant Latte	545	6.1	48.5	36.4	30.3	3	33.3	76	-		33		0810005133791
-Laird Superfood Reduced Sugar Superfood Creamer	273	0	0	27.3	0	0	18.2	0			6		0855694006438
+Laird Superfood Instant Latte	545	6.1	48.5	36.4	30.3	3	33.3	76	-		33		0810005133791	cup:99.1
+Laird Superfood Reduced Sugar Superfood Creamer	273	0	0	27.3	0	0	18.2	0			6		0855694006438	tsp:2.8
 Laird Superfood Homemade Pancakes & Waffles	400	5	70	8.8	25		6.2	925		500			0810005131124
 B'tween BIG ZERO Melkchocolade Chocolat au lait	342	7.3	70	9.8					-		40		8713500013587
 Duo de petit beurre fourrage au chocolat au lait	486	5.2	67	22	38		12	216	-		21		2006050056705
 Great Value Barre de lait glace au fudge	167	3.3	30	3.3	23.3	1.7	2.5	67	-		60		0628915381061
-Laird Superfood Protein Bar Plant-Vased with Adaptogens	378	22.2	44.4	15.6	17.8	13.3	6.7	333	4		45		0850025323079
-Laird Superfood Superfood Bar Double Chocolate Peanut Butter	422	22.2	44.4	17.8	17.8	15.6	6.7	422	4	322	45		0810005133548
+Laird Superfood Protein Bar Plant-Vased with Adaptogens	378	22.2	44.4	15.6	17.8	13.3	6.7	333	4		45		0850025323079	bar:45
+Laird Superfood Superfood Bar Double Chocolate Peanut Butter	422	22.2	44.4	17.8	17.8	15.6	6.7	422	4	322	45		0810005133548	bar:45
 Boni Lait sans lactose	46	3.3	4.8	1.5	4.8		1		-		200		02922119
-Laird Superfood Sweet and Creamy Superfood Creamer with Lion's Mane and Reishi	120	1	10	9	7		8	15			21		0810005133272
+Laird Superfood Sweet and Creamy Superfood Creamer with Lion's Mane and Reishi	120	1	10	9	7		8	15			21		0810005133272	pack:21
 Pâturage Lait	47	3.3	4.8	1.6	4.8	0.5	1		-		100		0070000184628
 Laird Protein + Adaptogen Superfood Bar	400	22.2	44.4	17.8	15.6	13.3	4.4	300	-		45		0810005132152
 Laird Superfood Matcha Superfood Instant Latte	536	7.1	57.1	28.6	35.7	3	25	107	-		33		0810005130097
-Laird Superfood Plant Based Protein: Original	130	26.2	5	2	4	4		310	-		37		0810005133005
+Laird Superfood Plant Based Protein: Original	130	26.2	5	2	4	4		310	-		37		0810005133005	cup:111.1
 Bovetti Pate à tartiner chocolat au lait et noisettes	615	10	36	47	30	3.3	10		-		8		0111112888872
 Irrésistible Chocolat au lait caramel et sel de mer	550	7.5	60	32.5	55	2.5	17.5		-		40		0059749986458
-GEORGIA Coffee Georgia Ice Cafe Au Lait	30	0.8	4.9	0.8				39	-		243		4902102160674
+GEORGIA Coffee Georgia Ice Cafe Au Lait	30	0.8	4.9	0.8				39	-		243		4902102160674	can:243
 Enjoy Lait noisette avoine	32	3.2	1.2	1.8	0.4	0.4	0.2		-		250		0068200157153
 Grand frais Lait de coco premium	174	1	2	18	2				-		100		0045133217604
 La laitière Glace vanille pécan	212	1.8	37	6.1	26	0.3	3.6		-		54		07323441
 Laird Superfood Creamer Pumpkin Spice	133	0	20	6.7	20	0	3.3	133	-		15	1	0810005134255
-Laird Superfood Vanilla Protein Coffee	303	60.6	18.2	0	0	0	0	667	-		16		0810005134712
+Laird Superfood Vanilla Protein Coffee	303	60.6	18.2	0	0	0	0	667	-		16		0810005134712	tbsp:4.1
 Lidl Lait soja bio	44	3.6	2.7	1.9	2.7	2	0.3	160	-		250		07882410
 Lol Sandwich au lait	302	8.4	52	6		2.3			-		45		00730174
 Mannapain Croûtons à l’ail	528	7.8	55	30	3.8	0.5	2.6		-		75		01249127
-Milk Lait Milk Chocolate	525	5	65	27.5	62.5	0	17.5	38	-		40		0063891604177
+Milk Lait Milk Chocolate	525	5	65	27.5	62.5	0	17.5	38	-		40		0063891604177	morceaux:6.7
 Nestlé Café au lait Dolce Gusto	400	21.2	29.4	20	29.1	8.2	12.5		-		10		12908815
 Queso Laive Mozzarella	307	23.3	0	23.3			16.7	297	-		30		7750151222013
 U Lait de coco	174	1.7	2.3	17	1.1	0.6	17		-		200		0054675108370
@@ -552,10 +552,10 @@ Kéfir lait fermenté à boire cerise - Kokaz	66	3.3	7.4	2.6	5.4		1.9		-		250		1
 Lait demi écrémé	47	3.3	4.8	1.6	4.8		1		-		250		0260000600000
 Perle de lait citron	138	2.8	12.4	8.1	10.9	0.1	5.4		-		125		03852133
 Laila Mango Pulp	120	0.5	27	0.5	24		0.1	40	4	330			5020580193218
-Laica Milk Chocolate Pralines With Creamy Pistachio Filling	539	6	58.1	31	57.3		18.3	110	4	141 322	11		8008743061021
+Laica Milk Chocolate Pralines With Creamy Pistachio Filling	539	6	58.1	31	57.3		18.3	110	4	141 322	11		8008743061021	chocolate:10.6
 Laila Balti Mix	542	14	48	30	0.5	12	1.5	480	4	102 133 160c 330 621	20		5020580022808
 Dolfin Chocolat Au Lait Au Caramel Et Beurre Salé	536	6.3	55	31	52		19	160	4	322			5413415905900
-Capsules NESCAFE DOLCE GUSTO Café Au Lait Intenso 16 Capsules	404	18.9	47.6	12.1	37.7	12.4	7.3	216	3	331 340	190		7613036069786
+Capsules NESCAFE DOLCE GUSTO Café Au Lait Intenso 16 Capsules	404	18.9	47.6	12.1	37.7	12.4	7.3	216	3	331 340	190		7613036069786	capsule:190
 Laila Pilau Basmati Rice	151	2.4	31	1.3	0.5	1.3	0.2	164	4	100	125		5020580562939
 Beautiful Dairy Kefir (lait fermenté)	59	3.3	4.6	2.9	2.8		2.9	40			250		5060337221474
 Laila Xtra Long Basmati Rice	377	8.2	83.3	0.8	0.8		0.2	0	-		60		5020580004965
@@ -564,14 +564,14 @@ Laima Milk chocolate with Hazelnuts, each square is 4.3g	569	11	44	38	41		16	92	
 Laila Basmati Rice Ready	149	2.4	32	1	0.4	1.3	0.1	755	-		125		5020580562878
 Délisse Fromage Blanc au lait demi-écrémé	69	6.4	4	3	4		1.9		-		100		0561580007433
 Laila Chilli & Lime Rice	147	2.8	30	1.4	1.4	1.7	0.2	157	-		125		5020580563059
-Laitier cor dairy	333	4.2	45.8	14.6	18.8	2.1	7.3	333			48		0813224006464
+Laitier cor dairy	333	4.2	45.8	14.6	18.8	2.1	7.3	333			48		0813224006464	donut:48
 Delicious Kitchen Lait de coco, Coconut milk	183	0.7	5	18.3	1.7	0	16.7	42	4	412	60	1	0628915831450
 Chalifoux Lait 2%	52	3.6	4.8	2	4.8	0	1.2	44			250		0064912051017
 Sélection Sauce à cuisson forte à l'ail	200	0.7	53.3	0	46.7	0	0	1468	3	211 330	15	1	0059749879842
 Toblerone Chocolat au lait	515	6.1	63.6	27.3	57.6		15.2	45	4	322 330			0070221007713
 Bon Gelati mimum; matière sèche issue du lait 14% minimum. Pe	338	3.7	30.6	21.9	27.5	1.7	15.4	24	4	322 410 412 471 476	100		4335619016576
-Garlic and butter rice Laila	154	2	34	1.1	0.5	1.3	0.1	181	4	100 471	125		5020580563035
-Woolworths 12 Cage Free Eggs - Barn Laid	143	12.2	1.3	9.9	1	0	3.3	136	1		104		9300633900984
+Garlic and butter rice Laila	154	2	34	1.1	0.5	1.3	0.1	181	4	100 471	125		5020580563035	pack:250
+Woolworths 12 Cage Free Eggs - Barn Laid	143	12.2	1.3	9.9	1	0	3.3	136	1		104		9300633900984	egg:52
 Ferme Vallée Verte Lait choco	88	3.6	9.6	4	9.2	0.4	2.4	0	3		250	1	9782980557736
 Laila Mung beans	310	24	46	1.1	1.5	10	0.3	12	1		50		5020580199845
 Lindt Chocolat au lait	615	7.7	46.2	46.2	38.5	0	34.6	4	3				0037466045092
@@ -579,7 +579,7 @@ Nestle Chocolat Chaud (chocolat Au Lait )	120	1	23	2	19	1	2	140	4	340 466			0065
 Suree Lait de coco 17-18% MG	165	0.5	2.9	17	2.5	0	15	60	-			1	8850344200176
 Waterbridge Chocolat lait Tanzanie	560	8	48	38	44	2	24	80	4	322	50		0777034013473
 Laila Chana Dal	363	23	50	5.4	2.6	11	0.5	40	1				5020580199821
-Lindt extra fin Orange chocolat au lait	554	6.3	55	34	53		21	110	-		125		7610400029858
+Lindt extra fin Orange chocolat au lait	554	6.3	55	34	53		21	110	-		125		7610400029858	box:125
 Nestlé Cornet Drumstick sans produis laitiers	192	2.5	24.2	10	15.8		6.7	67	4	150 150a 322 407 460 466 471		1	0055000383837
 Trois Vallées Lait 1%	44	3.6	4.8	1	4.8	0	0.6	46	-			1	0776223000157
 Laila Green Lentils	310	24	49	1.9	1.2	16.3	0.2	39	1		100		5020580161255
@@ -593,16 +593,16 @@ Liv99 Huile d’olive extra vierge à l’ail	800	0	0	93.3	0		13.3	0	2			1	06279
 Maison Riviera Délice végétal au lait de coco	100	3	13	4.5	8		4	8	-				0064912086767
 Nutrinor Lait barista	70	3	5	4	5	0	2.5	50	-		100	1	0065244181137
 President’s choice Chocolat au lait avec noix de coco	553	5.3	57.9	34.2	50	1	23.7	66	-		38		0060383209223
-Baxter Lait partiellement écrémé 2%	52	3.6	4.8	2	4.8	0	1.2	48			250	1	0065900222013
+Baxter Lait partiellement écrémé 2%	52	3.6	4.8	2	4.8	0	1.2	48			250	1	0065900222013	box:250
 Club House - La Grille Moutarde biologique à l’ail des ours	0	0.1	1	0		0		0	4	260 330 552	1		2000000123516
-Metro Pain à l'ail	293	6.7	37.3	13.3	1.3	1.3	3.3	600	4	282	75		0059749979931
+Metro Pain à l'ail	293	6.7	37.3	13.3	1.3	1.3	3.3	600	4	282	75		0059749979931	loaf:300
 Great Value Chocolat au lait	500	0	50	25	50		15	0	4	322			0628915002478
 Pc Pleine de césar à l’ail	467	3.3	3.3	50	0	0	5	767	-			1	0060383023652
 President's Choice Crème glacé lait de coco d'arachide et flocons chocolatés	165	2.7	14.4	10.6	12.8		7.4	96	4	322 410 412 471			0060383211370
 Amandes enrobées de chocolat au lait	200	3	24	12	21	2	5	10	-		40		0663936775253
 Aroy-D Lait de coco	60	1.2	1.2	6	0	0	5.4		-				62299169
 Avalon Yogourt Probiotique Fraise Lait Entier	91	3.4	13.7	2.9	12.6		1.7	43	-				0066939099072
-Baxter Lait 3.25	63	3.2	4.9	3.4	4.9	0	1.9	51	-		473	1	0065900100618
+Baxter Lait 3.25	63	3.2	4.9	3.4	4.9	0	1.9	51	-		473	1	0065900100618	carton:473
 Beatrice Lait au chocolat 1%	140	7	23	2	22		1	160	-				0068200001029
 Benjamissimo Lait de coco amandes grillées et mûres blanches	544	7.8	45.6	36.7	32.2	5.6	21.1	1	-		9		3800500043791
 Biscuits au beurre et chocolat au lait - Célébration Leclerc	160	2	21	7	11	1	4	60	-				42226420
@@ -620,18 +620,18 @@ Irrésistibles Barres Glacées Sans Produit Laitier	244	2.2	26.7	14.4	20	1.1	11.
 Irrésistibles Sans produits laitiers dessert glace	170	1.6	18.1	9.6	17	3.7	8	69	-				0059749983549
 Joe's Amandes enrobées de chocolat au lait	550	7.5	57.5	37.5	50	2.5	17.5		-				0664989609724
 Lactantia Lait au chocolat 12x237ml	68	3	11.4	1.1	11	0.4	0.6	49	-			1	0068200467597
-Laiki Gluten Free Crackers	464	10.7	60.7	21.4	0	7.1	8.9	393			28		0857040004495
+Laiki Gluten Free Crackers	464	10.7	60.7	21.4	0	7.1	8.9	393			28		0857040004495	cup:42
 Laila Everyday Rice	355	6	85	1	0.2		0.2	40	-				5020580161705
 Lait 2% Sealtest	55	3.8	5.1	2.1	4.6	0	1.3	44	-				0064420100818
-Lait Nutripur Saguenay Lac st Jean	52	3.6	4.8	2	4.8	0	1.2	50	-		250	1	0065244125100
+Lait Nutripur Saguenay Lac st Jean	52	3.6	4.8	2	4.8	0	1.2	50	-		250	1	0065244125100	cup:250
 Laura Secord Lapin chocolat au lait	550	7.5	55	37.5	50	2.5	22.5	75	-				0067300817233
-Leanfit Whey Protein / Protéines de petit-lait	419	80.6	3.2	6.5			3.2	210	-		31		0804642004293
+Leanfit Whey Protein / Protéines de petit-lait	419	80.6	3.2	6.5			3.2	210	-		31		0804642004293	scoop:31
 Lindt Oeufs au chocolat au lait	540	6	48	36	42		21	240	-				0037466032337
 Lucerne Lait écrémé	0	0.5	0.6	0	0.6		0	7	-				0821954078903
-Nutrinor Cooperative Lait	60	3.2	4.8	3.2	4.8	0	2	50	-		250	1	0065244124318
+Nutrinor Cooperative Lait	60	3.2	4.8	3.2	4.8	0	2	50	-		250	1	0065244124318	cup:250
 Nutrinor Lait 2% partiellement écrémé	21	1.4	1.9	0.8	1.9		0.5	18	-		250	1	0065244124363
 Nutrinor Lait 3,25%	60	3.2	4.8	3.2	4.8	0	2	50	-				0065244124332
-Pc Toum Garlic Dip & Sauce Trempette et Sauce à l'Ail	533	1	6.7	56.7	0	0	3.3	350	-		30		0060383070229
+Pc Toum Garlic Dip & Sauce Trempette et Sauce à l'Ail	533	1	6.7	56.7	0	0	3.3	350	-		30		0060383070229	tbsp:15
 President's Choice Lait partiellement écrémé frais	44	3.6	4.8	1	4.8		0.6	20	-				0060383759360
 President's Choice Œuf en chocolat au lait	512	2.6	71.6	23	66.5	2.6	12.8		-				0060383189686
 Québon Lait écrémé	32	3.6	4.8	0	4.4		0	46					0055872046014
@@ -645,9 +645,9 @@ Stonewall Kitchen Aïoli à l'ail roti	600	0	6.7	66.7	0		6.7	900	-				0711381321
 Trempette ranch crémeuse sans produits laitiers	133	3.3	10	11.7	3.3		10	633	-				0626027927139
 Daiya Dessert non laitier trio de fudge	165	1.1	18.1	10.1	12.8	1.1	9	56	4	322 410 412			0871459009803
 Nestlé Chocolat au lait muesli et caramel salé	548	9.5	57.1	31	52.4		16.7	119					0059800301886
-Ikea Vintersaga Chocolat Au Lait	575	7.5	52.5	35	47.5	2.5	22.5	75	-		40		7315122051704
+Ikea Vintersaga Chocolat Au Lait	575	7.5	52.5	35	47.5	2.5	22.5	75	-		40		7315122051704	piece:8
 Laiterie Chagnon Barista Whole Milk	68	3.6	4.8	4	4.8	0	2.4	44	-		250	1	0063602202036
-Laiterie Chagnon Barre Creme Glacé	250	1.5	26.5	14.7	19.1	0	10.3	37	-		68	1	0063602911686
+Laiterie Chagnon Barre Creme Glacé	250	1.5	26.5	14.7	19.1	0	10.3	37	-		68	1	0063602911686	bar:68
 Almond Dream Dessert non laitier au chocolat	152	1.6	20	7.2	13.6		0.8	68	-				0084253294232
 Amandes chocolat au lait	533	6.7	56.7	36.7	40	6.7	15	50	-				0621898050573
 Baguette à l’ail	341	7.3	43.9	17.1	0	2.4	2.4	659	-				0063400135055
@@ -660,10 +660,10 @@ Brins de chocolat au lait sarments du Médoc	540	8.2	56	31	54		20	80	-				376010
 Bâtonnets chocolat au lait	525	5	57.5	30	55		20	50	-				8711508501594
 Calendrier de Noël rempli de chocolat su lait	476	4.8	47.6	23.8	47.6	0	14.3	0	-				0067535606008
 Caro Chocolat au lait	550	5	60	32.5	57.5	2.5	20	62	-		40		0067456701110
-Choco Fav Chocolat au lait 32% dulce de leche	240	3	21	16	20	2.4	9	0	-		42		0765528116052
+Choco Fav Chocolat au lait 32% dulce de leche	240	3	21	16	20	2.4	9	0	-		42		0765528116052	bar:42
 Chocolat lait fleur de sel	525	7.5	55	32.5	52.5	2.5	20	475	-				0753182153520
 Chocolats Favoris Chocolat classique lait (pastilles)	550	7.5	52.5	35	50		22.5	75	-				0765528880021
-Chocolats Favoris S'mores chocolat au lait	526	7.9	55.3	34.2	47.4	2.6	21.1	105	-		38		0765528113440
+Chocolats Favoris S'mores chocolat au lait	526	7.9	55.3	34.2	47.4	2.6	21.1	105	-		38		0765528113440	bar:76
 Compliments Barres de lait glacé	167	3.3	31.7	3.3	25	1.7	2.5	67	-				0055742562873
 Compliments Œufs en chocolat au lait	513	5.1	71.8	23.1	64.1	2.6	12.8		-				0055742568400
 Crème glacée brownie et chocolat au lait	140	1	17	8	11		5		-			1	0062942003228
@@ -707,7 +707,7 @@ Lait de noix de coco en poudre	700	10	30	60	10	0	60	0	-				0875405003044
 Lait d’amande original non sucré	20	0.8	0.8	1.6	0		0.1	40	-				0059600048691
 Lait partiellement écrémé 2%	52	3.6	4.8	2	4.8	0	1.2	48	-				0066800021201
 Lait sans lactose	44	3.6	4.8	1	4.8		0.6	48	-				0066589100319
-Laiterie Chagnon Easter Milk, Choco-caramel	88	3.2	12.8	2.8	12.4	0.4	1.8	104	-		250	1	0063602061718
+Laiterie Chagnon Easter Milk, Choco-caramel	88	3.2	12.8	2.8	12.4	0.4	1.8	104	-		250	1	0063602061718	cup:250
 Laiterie Chagnon Fall Milk - Pumpkin Spices Flavored Whole Milk	88	3.2	12	3.2	12	0	1.8	42	-		250	1	0063602061749
 Laiterie Chagnon Pistachio Ice Cream	133	1.6	18.6	5.9	11.7	0	3.7	21	-		188	1	0063602059128
 Laiterie de l'Outaouais Milk 2%	52	3.6	4.8	2	4.8		1.2	42	-				0856451000928
@@ -720,7 +720,7 @@ Lindt L’infini fondant lait	630	3.7	42.6	48.1	38.9	1.9	37	46	-				003746601711
 Mayonnaise à l'ail	79	0.5	4	7	0		0.5	1600	-				0627843664888
 Mayonnaise à l'ail rôti et aux fines herbes	600	1.3	6.7	66.7	0		10	533	-				0808912018393
 Moutarde à l’ail rôti et vinaigre balsamique blanc	167	6.7	6.7	10	0	0	0	1267	-				0888072000124
-Naan Panjimi Garlic Minis Mini-pains à l’ail	280	8	48	6	6	2	0.6	500	-		50		0776343401346
+Naan Panjimi Garlic Minis Mini-pains à l’ail	280	8	48	6	6	2	0.6	500	-		50		0776343401346	naan mini:10
 Natrel Breuvage laitier 2% matières grasses sansactose	48	3.9	3.5	1.9	3.2		1.3	29	-				0055872107517
 Natrel Lait 3.8% Bio	170	8	12	10	12	0	6	105	-				0055872500301
 Natrel Mélange De Crème Et De Lait Pour Le Café (moka)	167	2	26.7	6.7	20		0.3	67	-				0055872720518
@@ -745,50 +745,50 @@ Sandwiches sans produits laitiers	200	3	29	8	16	1	6	120	-			1	0059749983570
 Saputo Nutri Lair	64	3.2	4.8	3.2	4.8	0	2	50	-				0066589100333
 Sauce BBQ Fumé à l’ail	17	0	3.3	0	0	0	0	400	-				0855263001840
 Saucisson à l'ail	304	14.3	3.6	26.8	1.8		9	320	-				0057393700130
-Selection Chocolat au Lait Creux	525	5	62.5	30	57.5	2.5	17.5	38	-		40		0059749973939
+Selection Chocolat au Lait Creux	525	5	62.5	30	57.5	2.5	17.5	38	-		40		0059749973939	package:360.4
 Siggi's Sans Produits Laitiers	120	6.3	7.4	6.9	4.6	0	4.6	51	-				0068200325590
 Soupe thai aux lentilles, tomates et lait de coco	330	17	65	2.5	17		0	400	-				0627987140477
 Tartiner aux noisettes avec caco et lait	500	5	50	35	20		22.5	50	-				0856320003371
 Boréalait Lait Au Chocolat 5% M.G./F.M	80	4	5.2	4.8	4.8	0	3.2	36	-		250	1	0627987088946
 Bouchées de chocolat au lait	465	5	65	25	5		15	40	4	110 150			0065362501251
 Grains de chocolat au lait	533	6.7	60	30	53.3		20	100	4	322			0056600902480
-Nespresso Chocolat au lait avec éclats de caramel salé	550	7.5	55	35	50	5	20	200	-		40		7630751747683
+Nespresso Chocolat au lait avec éclats de caramel salé	550	7.5	55	35	50	5	20	200	-		40		7630751747683	morceaux:5
 Proteine de petit lait	366	85.4	7.3	1.2	0		0	171	4	322 415 960			0621375130101
 Yogourt Lait de Brebis	74	5.1	3.4	4.6	2.3		2.9	46					0827925235009
 Agf Blendy Stick (Honey Tea Au Lait)	505	6.1	67.7	20.2	67.7	0	0	364	-		10		4901111660724
 Avril Lait De Coco Léger	84	1.2	1.2	8.4	1.2	0	8.4	12	-		83	1	0990310401331
-Boréalait Lait entier 5% M.G./F.M	80	4	5.2	4.8	4.8	0	3.2	36	-		250	1	0627987088939
-Chocolat Favoris Chocolat au Lait Pétillant	525	7.5	57.5	32.5	52.5	2.5	20	75	-		40		0765528832600
+Boréalait Lait entier 5% M.G./F.M	80	4	5.2	4.8	4.8	0	3.2	36	-		250	1	0627987088939	cup:250
+Chocolat Favoris Chocolat au Lait Pétillant	525	7.5	57.5	32.5	52.5	2.5	20	75	-		40		0765528832600	barre:80
 Chocolaterie Fleur de Sel Chocolat au lait	525	7.5	60	30	55	2.5		112	-		40		0628719867020
-Chocolats Favoris Fondue Au Chocolat Au Lait	535	7	53.5	34.9	48.8	2.3	20.9	81	-		43		0765528100082
+Chocolats Favoris Fondue Au Chocolat Au Lait	535	7	53.5	34.9	48.8	2.3	20.9	81	-		43		0765528100082	can:215
 Engvang Lait 0.1%	34	3.5	4.7	0.1	4.7		0.1		-		100	1	20503697
 Flaveur Chocolat au lait Fleur de sel	550	7.5	52.5	37.5	47.5	2.5	22.5	188	-		40		0832659000700
-Gnaw Chocolat au lait au café et au caramel	575	7.5	45	40	42.5	2.5	27.5	125	-		40		5060463492496
+Gnaw Chocolat au lait au café et au caramel	575	7.5	45	40	42.5	2.5	27.5	125	-		40		5060463492496	chocolate:80
 IGA des Sources Crevette Au Cari & Lait De Coco	120	5	12	5		1		420	-		450		0851730001313
 Intermarché Lait végétal avoine bio	43	0.5	7.2	1.4	4.7	0.8	0.2		-		200		0254492243517
-Kim Phat Laifen Rice Vermicelli	350	7	78	1	0	0	0	0	-		100		0628790000378
-Laid Back Snacks All Dressed (Seasoned almonds, cashews and pretzel mix)	560	15.6	31.1	44.4	6.7	6.7	7.8	667	-		45		0628011958303
-Laid Back Snacks C’mon Holidays	489	6.7	62.2	26.7	48.9	4.4	7.8	333	-		45		0628011958679
-Laid Back Tuscan Roadtrip	511	11.1	51.1	31.1	31.1	6.7	8.9	11	-		45		0628011958990
-Laidback Snacks Orchard Apple	286	3.6	64.3	0	39.3	7.1	0	14	-		28		0628011958167
-Laidback Snacks Sunshine Mango	321	3.6	78.6	1.8	53.6	3.6	0	4	-		28		0628011958976
-Laiki Gulden Free Crackers - Cheddar Cheese	464	7.1	60.7	21.4	3.6	7.1	5.4	714	-		28		0857040004440
-Laiki Hint Of Sea Salt Gluten-free Crackers	464	7.1	64.3	21.4	0	7.1	3.6	286	-		28		0857040004426
+Kim Phat Laifen Rice Vermicelli	350	7	78	1	0	0	0	0	-		100		0628790000378	bol:100
+Laid Back Snacks All Dressed (Seasoned almonds, cashews and pretzel mix)	560	15.6	31.1	44.4	6.7	6.7	7.8	667	-		45		0628011958303	bag:45
+Laid Back Snacks C’mon Holidays	489	6.7	62.2	26.7	48.9	4.4	7.8	333	-		45		0628011958679	cup:135.1
+Laid Back Tuscan Roadtrip	511	11.1	51.1	31.1	31.1	6.7	8.9	11	-		45		0628011958990	bag:45
+Laidback Snacks Orchard Apple	286	3.6	64.3	0	39.3	7.1	0	14	-		28		0628011958167	cup:112
+Laidback Snacks Sunshine Mango	321	3.6	78.6	1.8	53.6	3.6	0	4	-		28		0628011958976	cup:112
+Laiki Gulden Free Crackers - Cheddar Cheese	464	7.1	60.7	21.4	3.6	7.1	5.4	714	-		28		0857040004440	cracker:2.8
+Laiki Hint Of Sea Salt Gluten-free Crackers	464	7.1	64.3	21.4	0	7.1	3.6	286	-		28		0857040004426	craquelins:28
 Laila Golden Vegetable Rice	141	2.9	29	1.4	0.9	1.5	0.2	173	-		125		5020580562991
-Laiterie Chagnon Lait Au Chocolat 4 Saisons	72	3.2	10.8	1.8	10.4	0	1.2	56	-		250	1	0063602000243
-Laiterie de Coaticook Cheese Curds	400	30	0	33.3				450	-		30		0059263506002
+Laiterie Chagnon Lait Au Chocolat 4 Saisons	72	3.2	10.8	1.8	10.4	0	1.2	56	-		250	1	0063602000243	cup:250
+Laiterie de Coaticook Cheese Curds	400	30	0	33.3				450	-		30		0059263506002	cube:30
 Laitier Dairy Chocolate Boston Cream Donuts	333	5	43.3	16.7	13.3	1.7	7.5	367	-		60		0670465003139
-Laitier Dairy Raspberry Filled Donut	324	5.7	42.9	14.3	10.5	1.9	5.7	381	-		105		0670465003306
-Laura Secord Chocolat Au Lait Et Riz Croustillant	525	5	62.5	30	55	2.5	17.5	100	-		40		0067300868136
-Master Lai Wonton Soup	304	11.4	47.8	8.9	2.8	3.1	2.4	2500	-		100		6933037504934
+Laitier Dairy Raspberry Filled Donut	324	5.7	42.9	14.3	10.5	1.9	5.7	381	-		105		0670465003306	donut:105
+Laura Secord Chocolat Au Lait Et Riz Croustillant	525	5	62.5	30	55	2.5	17.5	100	-		40		0067300868136	piece:10
+Master Lai Wonton Soup	304	11.4	47.8	8.9	2.8	3.1	2.4	2500	-		100		6933037504934	pack:100
 Pan And L'ail Garlic Bread	306	8.3	43.1	11.1	1.4	2.8	2.1	542	-		72		0251338803003
 Penang Favourite Ah Lai Hokkien Prawn Noodle	400	11.8	73.6	6.4	10	9.1	5.5	855	-		110		9555133004575
-Ricardo Filet De Porc A L'ail Fines Herbes	152	19.2	2.4	7.2	0	0.8	0.8	392	-		125		0223834013286
-Rivière Saguenay Lait partiellement écrémé	44	3.6	5.2	1				46	-		250	1	0067186000101
-Sojà Tofu À L’ail	141	16.5	3.5	7.1	0	0	1.2	235	-		85		0627987862096
-Sélection Boules De Chocolats Au Lait	550	5	62.5	30	55	2.5	20	38	-		40		0059749977036
+Ricardo Filet De Porc A L'ail Fines Herbes	152	19.2	2.4	7.2	0	0.8	0.8	392	-		125		0223834013286	piece:250
+Rivière Saguenay Lait partiellement écrémé	44	3.6	5.2	1				46	-		250	1	0067186000101	cup:250
+Sojà Tofu À L’ail	141	16.5	3.5	7.1	0	0	1.2	235	-		85		0627987862096	piece:85
+Sélection Boules De Chocolats Au Lait	550	5	62.5	30	55	2.5	20	38	-		40		0059749977036	morceaux:6.7
 Tendre lait Milla	573	5.2	53	37	52	1	21		-		20		0692004893124
-Waterbridge Chocolat au lait brownie et pretzel	556	6.7	60	31.1	51.1	2.2	17.8	167	-		45		0777034029320
+Waterbridge Chocolat au lait brownie et pretzel	556	6.7	60	31.1	51.1	2.2	17.8	167	-		45		0777034029320	bar:180
 Érablière Des Sources Chocolat Au Lait À L'érable	540	6	62	30	58	2	18	80	-		50		0063805779359
 Amandes-chocolat au lait pur	500	7.5	60	30	52.5	5	12.5		-				0772065393105
 Arachides au chocolat au lait	525	12.5	50	35	40	5	12.5		-				0847446002362

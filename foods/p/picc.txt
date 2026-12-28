@@ -1,8 +1,8 @@
 Deluxe Gorgonzola DOP Piccante	342	20	0	29	0	0	19	760	3		30		20053475
-ACE Bakery Ciabatta Piccola	238	8.6	47.6	1.4	0	1.9	0.3	448	-		105		0876681011389
-Piccotti Platter of Olives Castelvetrano	233	1.3	6.7	26.7	0	6.7	0	933	3		15		0817543022563
-Trader Giotto's Chicken Piccata - trader joe	172	15.4	6.2	9.7	0	0.4	3.5	352	4	330 460	227		00976619
-Picca Milk Chocolate with Kadaif & Pistachio	540	8	52	32	48	4	20	70	4	322	50		8692345533620
+ACE Bakery Ciabatta Piccola	238	8.6	47.6	1.4	0	1.9	0.3	448	-		105		0876681011389	roll:105
+Piccotti Platter of Olives Castelvetrano	233	1.3	6.7	26.7	0	6.7	0	933	3		15		0817543022563	olive:3.8
+Trader Giotto's Chicken Piccata - trader joe	172	15.4	6.2	9.7	0	0.4	3.5	352	4	330 460	227		00976619	package:454
+Picca Milk Chocolate with Kadaif & Pistachio	540	8	52	32	48	4	20	70	4	322	50		8692345533620	tablet:100
 Batts Piccalilli	139	1.2	31	0.5	22	0.5	0.1	32	4	101			4335619180192
 Ace Ciabatta Piccola	250	8	54	1	3		0.3	500	-				0628553071027
 Piccadeli Crembi	484	6.2	75.8	17.1	31.7	0.6	9	189	-		32		6291003032080
@@ -21,7 +21,7 @@ Maestri SPIANATA PICCANTE Dry-Cured Calabrese Salami	357	25	0	28.6	0		10.7	1607	
 Machu Picchu	4	0	2.3	0	0	0	0		-				0850033206043
 Tracklements Piccalilli	67	1.6	11	1.1	7.8	2.1	0.1	680	-				5019378002825
 Barrette frutta secca Piccolo	409	8.4	69	19	38	4.7	2	0	-				8057971545469
-Deluxe Woodfired Sourdough Piccante Salami & Hot Honey Pizza	228	10.5	29.4	7	3	1.6	2.2	350	4	170 250 252 300 301 330	155		4335619122185
+Deluxe Woodfired Sourdough Piccante Salami & Hot Honey Pizza	228	10.5	29.4	7	3	1.6	2.2	350	4	170 250 252 300 301 330	155		4335619122185	pizza:469.7
 Marks & Spencer Classic piccalilli	76	1.4	14.3	1.1	12.2	1.7	0.3	452	3	330			00738156
 Piccolo Strawberry & Beetroot Biscuits	434	6.5	67	14	15	7	2.3	80	3	500			5060452492490
 Piccolo Mighty Oaty Bars	380	6.6	52.2	13.3	18.2	13.5	1.7	20	-				5060452491202
@@ -31,7 +31,7 @@ Piccolo Roast lamb dinner & vegetables with a hint of rosemary	52	3.3	5.9	1.3	3.
 Piccalilli	67	2.1	11	1.1	7.8	1.7	0	640	-				5019378001255
 Strawberry fruit bake - Piccolo kids	386	5.3	68	9.5	27	3.7	1.8		-		22		5060452492315
 Cafedirect 4 Organic Machu Picchu Peru Coffee	397	14.4	40.2	15.4		19.8		74	1				5018190009449
-M&S Collection Piccolini™ Vine Tomatoes	22	1.1	3.6	0.5	3.6	1.2	0.1	4	1		220		00169752
+M&S Collection Piccolini™ Vine Tomatoes	22	1.1	3.6	0.5	3.6	1.2	0.1	4	1		220		00169752	pack:220
 Marks & Spencer Piccolo Vine Tomatoes	22	1.1	3.6	0.5	3.6	1.3	0.1	4	1		100		00564380
 Tesco Sweet piccalilli	67	0.9	14.6	0.5	11.1		0.1	480	4	101 1422	15		5057967137954
 Lidl Piccolo Tomatoes	22	1.1	3.6	0.5	3.6	1.2	0.1	5	1		80		20768348
@@ -41,15 +41,15 @@ De Cecco Penne piccole rigate	353	14.1	69.4	1.8	3.5	2.4	0						0024094000784
 Piccolino Lasagne	141	7.8	11.9	6.7	2.7	0.9	3.9	360	-				5010482876135
 Piccolo Popped corn chips	426	7.5	74	10	4.3	3.8	1.2	120	3				5060452492346
 Piccolo Cooking Vegetable stock	8	0.1	0.9	0.4	0.2	0	0.2	38	-				5060452490885
-Piccolo Organic Fruit Sticks	294	1.8	70.6	0.6	64.7	7.1	0	47	-		17		5060452493107
+Piccolo Organic Fruit Sticks	294	1.8	70.6	0.6	64.7	7.1	0	47	-		17		5060452493107	stick:17
 Piccolo Pear, Banana, Coconut & Rice	116	1.2	16	4.5	9.7	1.9	3.9		-				5060452490304
 Piccolo Red&Go	54	0.9	9.5	0.5	7.8		0.1		-				5060452490533
 Piccolo Squeezy Yoghurt	87	2.8	11	3.4	8	0.2	2.3	0	-				5060452492544
 Zafarelli Liscio piccolo pasta	361	11.5	71	2	2.5	4	0.5	30	-		100		9310155504034
 Zizi Calzone Carne Piccante	230	11.7	24.8	8.7	3.2	2.9	3.3	1	-		200		5061010370076
-Dr. Oetker Suprema 'Nduja Tipo & Miele Piccante Pizza	231	9.2	27.7	9.2	4.6	2.3	4	526	-		173		0058336618406
+Dr. Oetker Suprema 'Nduja Tipo & Miele Piccante Pizza	231	9.2	27.7	9.2	4.6	2.3	4	526	-		173		0058336618406	pizza:519.5
 Ilios Piccoli	256	10	33.3	8.9	4.4		3.9	722	-				0751488670567
-Irrésistibles Samamk piccante	247	13.4	29.6	8.8	3.6	2.5	3.6	370	-		365		0059749919364
+Irrésistibles Samamk piccante	247	13.4	29.6	8.8	3.6	2.5	3.6	370	-		365		0059749919364	pizza:365
 Piccolo Mighty	318	6.6	52.2	13.3	18.2	13.5	1.7		-				5060452491295
 Piccolo Mini Stars Baby Pasta	354	11	75	1.1	4.3		0.2	4	-				5060452491080
 Piccolo Organic Apple & Apricot 4 Months+	58	0.5	11	0.5	10	2	0.1		-				5060452490007
@@ -59,8 +59,8 @@ Piccolo Sweet potato,apple,pear,beetroot	59	1.4	10	0.5	8.2		0.1		-				5060452490
 Rana Tagliatelle grilled chicken & piccata sauce	187	8.7	13.3	11	1.3		6.7	343	-				0877448005948
 FreshPrep Lemon Caper Chicken Piccata	130	9.6	11.9	4.9	3.9	2.1	1.8	205	-		385		0990485804111
 Altobello Soppressata Piccante	401	40	1.4	25.7			10	4000	-		70		8016936000238
-Coco Di Mama Pesto Tuna Piccante On Sourdough	238	8.6	28.8	9.4	2.2	2.2	1	1	-		250		5056555300152
-Macro Foods Chicken Piccata	146	11.9	7	7.9	1.4	1.1	0.8	163	-		369		0895607359664
-Queen’s Pasta Chicken, Mushroom & Provolone Piccante Tortellone	274	12.1	47.4	4.2	3.7	1.9	1.6	37	-		215		0622529003227
+Coco Di Mama Pesto Tuna Piccante On Sourdough	238	8.6	28.8	9.4	2.2	2.2	1	1	-		250		5056555300152	o:25
+Macro Foods Chicken Piccata	146	11.9	7	7.9	1.4	1.1	0.8	163	-		369		0895607359664	conteneur:369
+Queen’s Pasta Chicken, Mushroom & Provolone Piccante Tortellone	274	12.1	47.4	4.2	3.7	1.9	1.6	37	-		215		0622529003227	cup:107.5
 Peperoncini piccanti	104	0.2	1	11	0		1.5	170	-				0060383185664
 Picca hot chocolate bombs	575	12.5	50	37.5	42.5	5	25	50	-				8692345509915

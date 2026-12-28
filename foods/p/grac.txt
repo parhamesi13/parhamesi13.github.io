@@ -1,16 +1,16 @@
 Grace, coconut milk	133	0	3.6	13.3	1.2		12	18	4	223 412 435	83	1	0055270851326
 Grace Lait de coco	160	1	2	18	2	0	16	28	4	435 466		1	5035139217604
 Grace 100% Pure Coconut Water 500ml Can	22	0.4	5.2	0	4.4	0.2	0	26	1		500		0055270871409
-Grace, hot pepper sauce, very hot	0	0	0	0	0	16.6	1.9	2000	3		4		0055270839119
-Grace Coconut Water With Coconut Pieces	36	0	8.6	0.2	7.2	0.2	0.2	18	3	223	500	1	0055270833773
+Grace, hot pepper sauce, very hot	0	0	0	0	0	16.6	1.9	2000	3		4		0055270839119	tsp:4
+Grace Coconut Water With Coconut Pieces	36	0	8.6	0.2	7.2	0.2	0.2	18	3	223	500	1	0055270833773	can:500
 Grace Coconut water	15	0	3.6	0	2.9		0	31			100	1	5035139217888
 Grace Hot Pepper Sauce	0	0	0	0	0		0	2400	4	415		1	0055270840085
 Grace 100% Coconut Water	24	0	5.9	0	5.3	0	0	21	-		375	1	0055270870006
-Pollen + Grace Mezze Houmous + Rainbow Veg Grain Bowl	151	4.4	16	8	5.1	3.3	0.5	243	3	260	275		5060470841485
+Pollen + Grace Mezze Houmous + Rainbow Veg Grain Bowl	151	4.4	16	8	5.1	3.3	0.5	243	3	260	275		5060470841485	bowl:275
 Pollen + Grace Mexican Chipotle And Sweet Potato Burrito Bowl	105	3.1	18.9	1.6	5.1	3	0.1				275		5060470841584
 Grace Sweet Plantain Chips	500	3.6	71.4	21.4	32.1	7.1	10.7	36	3		85		0055270956526
-Grace Cock flavored soup mix, spicy	320	12	60	2	8	0	0	4960	4	320 321 412 621 627 631	25		0055270844168
-Grace Corned Beef	232	25	1.8	14.3	1.8		7.1	893	3	250	56		0055270961100
+Grace Cock flavored soup mix, spicy	320	12	60	2	8	0	0	4960	4	320 321 412 621 627 631	25		0055270844168	tbsp:12.5
+Grace Corned Beef	232	25	1.8	14.3	1.8		7.1	893	3	250	56		0055270961100	cup:224
 Grace Canada Virgin Coconut Oil	800	0	0	90	0	0	80	0	2		10	1	0055270855287
 Grace Coconut milk powder	700	10	30	60	10		50	110	4				0055270851647
 Grace Ginger Beer Drink	62	0	13.2	0	13.2	0	0	7	4	211 330	355	1	0055270842355
@@ -18,9 +18,9 @@ Grace Quinoa	210	8	36	4	0	4	0	11			45		0055270958766
 Grace Green Plantain Chips Salted	517	2.6	70	23	1.9	10	9.8	256	3		100		5035139217505
 Auchan Jambon SupérieurSans couenneConservation Sans Nitrite grâce aux	111	20	1	3	1	0.5	1.5	760			40		3596710484478
 Grace ALOE VERA DRINK white real aloe pieces	19	0	4.8	0	4.7		0	16	4	296 327 418 955		1	5035139213644
-Grace Natural Creamy Peanut Butter	594	18.8	31.2	43.8	12.5	31.2	9.4	406			32		0748252176905
-Grace Jamaican Jerk Seasoning	0	0	0	0	0		0	5833	3		6		0055270851449
-Pollen + Grace Mexican Chipotle	186	4.2	31.2	5.4					-		260		5060470842192
+Grace Natural Creamy Peanut Butter	594	18.8	31.2	43.8	12.5	31.2	9.4	406			32		0748252176905	thsp:16
+Grace Jamaican Jerk Seasoning	0	0	0	0	0		0	5833	3		6		0055270851449	tsp:6
+Pollen + Grace Mexican Chipotle	186	4.2	31.2	5.4					-		260		5060470842192	wrap:260
 Grace Chicken Vienna Sausages in Chicken Broth	194	9.7	1.6	16.1	0	0	4.8	952	4	250 316	62		05527241
 Grace Condensed milk	433	10	73.3	10	73.3	0	6.7	117	4		30		0055270953389
 Grace Jamaican Jerk Bbq Sauce	133	0	23.3	3.3	16.7	0	0	1167	4	202 330 334 440	30		0055270839515
@@ -35,20 +35,20 @@ Grace Blackeye Peas	80	5.6	14.4	0	0	2.4	0	224	-				0055270847749
 Grace Chick peas	80	4	13.6	1.6	0	4	0	224	-				0055270846377
 Grace Dry pigeon peas	72	4.8	12.8	0	0		0	224	-				0055270847732
 Grace Island Soda	51	0	12.4	0	12.1	0	0	0	-				0055270842331
-Grace Mackerel	109	12.7	9.1	2.7	3.6	0	0.9	527	-		55		0055270853252
+Grace Mackerel	109	12.7	9.1	2.7	3.6	0	0.9	527	-		55		0055270853252	boite:165.2
 Grace Oxtail Marinade	67	2	20	0	6.7		0	1400	-				0055270970683
 Grace's Cream Soda	51	0	12.4	0	12.1	0	0	0	-				0055270842348
 Pollen & Grace Mexican Bean and Sweet Potato Veg Box	105	3.1	19	1.6	5.1	3	0.1	196	3				5060470841157
-Grace Mackerel in Tomato Sauce Classic	90	11.5	9	2.6	3.8	0	0.6	385	3		78		0055270961124
+Grace Mackerel in Tomato Sauce Classic	90	11.5	9	2.6	3.8	0	0.6	385	3		78		0055270961124	can:156
 Grace hot pepper sauces	100	0	20	0	0	0	0	800	4	202 223	1		0055270839492
 Grace's Bes Sunflower Seeds & Chocolate Cookies	429	7.1	57.1	21.4	32.1	3.6	10.7	89	4	322 500			0723824020121
 Grace Animal Crackers, Vanilla Flavor	393	3.6	85.7	3.6	39.3	3.6	0	545	4		28		0748252173706
 Grace No Pulp Coconut Water	34	0	8.4	0	7.4	0	0	13	3	223	500	1	0055270832271
-Grace Green plantain chips	494	2	60	20	2	9	8	220	3		88		0055270956533
+Grace Green plantain chips	494	2	60	20	2	9	8	220	3		88		0055270956533	packet:87.5
 Grace Classic Coconut Milk	183	0	3.3	18.3		0	15	17	4	223 330 407 410 412 415 435 461	60	1	0055270953594
 Grace Green Banana Chips	571	3.6	53.6	35.7	0	7.1	17.9	300	3		28		0055270956519
-Pollen + Grace Indian Spiced Bombay Potato Grain Bowl	94	2	18.2	1.9	4	1.8	0.8	146	3		275		5060470841782
-Grace Baking Organic Multigrain Bread with Quinoa	250	8.3	44.4	4.2	2.8	2.8	0	472	4	300 322	36		0762612551225
+Pollen + Grace Indian Spiced Bombay Potato Grain Bowl	94	2	18.2	1.9	4	1.8	0.8	146	3		275		5060470841782	meal:275
+Grace Baking Organic Multigrain Bread with Quinoa	250	8.3	44.4	4.2	2.8	2.8	0	472	4	300 322	36		0762612551225	slice:36
 Grace, ackees in salt water	140	4	11	9	4	2	3.5	125	3		100		0055270762028
 Graces best sunflower seed cookies	464	7.1	57.1	21.4	28.6		8.9	214	-				0723824017077
 Grace Roma Cocoa	15	0	4	0	4	0	0		-				0055270855195
@@ -57,34 +57,34 @@ Pollen + Grace Thai Green Vegetable Curry	110	1.6	14	4.7	0.5	2.5	3.6		-		100		50
 Good graces Gluten free breaded fish fillets	159	11.5	26.5	0.9	1.8	1.8	0	611	4	1400 415 450 466 500	113		0075450301991
 Grace Jamaican Turnovers Style Patties	289	10.2	28.1	14.8	2.3		7.8	609	4	150c 282 319 330 500 621			0055270958551
 Grace Corn beef reduce salt	130	12	10	9	1		4	411	-				0055270962114
-Grace Jamaican Style Curry Powder	33	0	8.3	0	0		0	1250	3		1		0055270091012
-Grace Chicken Flavored Soup Mix	333	13.3	66.7	0	6.7	3.3	0	4867	4	1400 320 321 621 627 631	15		0055270844151
-Grace Coconut cream net wt	733	6.7	13.3	73.3	6.7	6.7	66.7	13	3		15		0055270851234
-Grace Hot jerk seasoning	67	0	16.7	0				6000	3		6		0055270851333
-Grace Natural Peanut Butter	594	18.8	31.2	43.8	12.5		9.4	406	4		32		0748252173607
+Grace Jamaican Style Curry Powder	33	0	8.3	0	0		0	1250	3		1		0055270091012	tsp:2
+Grace Chicken Flavored Soup Mix	333	13.3	66.7	0	6.7	3.3	0	4867	4	1400 320 321 621 627 631	15		0055270844151	tbsp:12
+Grace Coconut cream net wt	733	6.7	13.3	73.3	6.7	6.7	66.7	13	3		15		0055270851234	tbsp:15
+Grace Hot jerk seasoning	67	0	16.7	0				6000	3		6		0055270851333	tsp:6
+Grace Natural Peanut Butter	594	18.8	31.2	43.8	12.5		9.4	406	4		32		0748252173607	tbsp:16
 Grace, 100% pure coconut water	19	0	4.6	0	4.6			27	1		240	1	0055270833698
-Grace, caribbean traditions, thyme leaves	0	0	0	0	0	0	0	0	1				0055270857779
+Grace, caribbean traditions, thyme leaves	0	0	0	0	0	0	0	0	1				0055270857779	tsp:0.8
 Grace Baking Organic Multigrain Bread With Ancient Grains	278	11.1	44.4	5.6	2.8	2.8	0	444	4	322	36		0762612551232
 Free Grace Ground beef	257	16.8	0	20.4	0	22.1	8	66			113		0024627004616
 Good Graces Gluten Free Dark Chocolate Sea Salt Granola	450	11.7	66.7	16.7	25	8.3	2.5	467	4				0075450278491
 Good Graces Gluten Free Oats & Honey Protein Granola	125	5	20	4	0	0	0	65	-				0075450269079
 Grace Baked Beans in tomato sauce	123	3.8	25.4	0.8	4.6	6.9	0	323	-				0055270847879
 Grace Browning	267	0	66.7	0					3	211	15		0055270764015
-Grace Caribbean Curry, Scotch Bonnet Hot Pepper Sauce	100	0	20	0	0		0	800	4	202 223	5		0055270851753
-Grace Fruit Punch Syrup, Fruit Punch	233	0	60	0	60		0	0	4	129 211	60	1	0055270961049
+Grace Caribbean Curry, Scotch Bonnet Hot Pepper Sauce	100	0	20	0	0		0	800	4	202 223	5		0055270851753	tsp:5
+Grace Fruit Punch Syrup, Fruit Punch	233	0	60	0	60		0	0	4	129 211	60	1	0055270961049	cup:240
 Grace Jamaican Style Patties	297	10.9	27.3	15.6	2.3	2.3	7.8	594	4	150c 330 621	128		0055270958544
 Grace Jerk marinade	100	3.3	13.3	3.3	6.7		0.3	2400	4	202 211 330 334 415 440	30		0055270839720
 Grace Mackerel in Hot Tomato Sauce	90	12.8	3.8	2.6	2.6	0.3	1.3	436	4	412			0055270854013
 Grace Festival mix	367	6.7	76.7	2.2	13.3	3.3	0	667	4	341 500	30		0055270956694
 Grace Green Banana Chips Salted	559	3.5	53.5	35.7	3.5	7	17.8	400	-		100		5035139217499
-Grace, caribbean traditions, all purpose seasoning	0	0	0	0	0	0	0	17857	4	102 330 621			0055270955963
-Grace, reduced sodium corned beef	232	25	1.8	14.3	1.8	0	7.1	625	3	250	56		0055270961209
+Grace, caribbean traditions, all purpose seasoning	0	0	0	0	0	0	0	17857	4	102 330 621			0055270955963	tsp:2.8
+Grace, reduced sodium corned beef	232	25	1.8	14.3	1.8	0	7.1	625	3	250	56		0055270961209	cup:224
 Grace Chunky mackerel in tomato sauce	98	14.3	4.5	2.7	0.9	0.9	0.9	317	4	415	112		0055270962244
-Grace Ground Black Pepper	0	0	0	0	0	0	0	0	1				0055270955970
-Grace, callaloo garden vegetable	14	1.9	2.8	0	0	0	0	264	3		106		0055270762059
-Grace, caribbean traditions fish seasoning	0	0	0	0	0	0	0	30769	4	330 621	1		0055270956014
-Grace, special select ginger lemon tea	1	0	0.4	0	0			0	1		240	1	0055270954003
-Grace, special select, tea bags, pepperment	1	0	0.4	0	0			0	1		240	1	0055270954027
+Grace Ground Black Pepper	0	0	0	0	0	0	0	0	1				0055270955970	tsp:2.8
+Grace, callaloo garden vegetable	14	1.9	2.8	0	0	0	0	264	3		106		0055270762059	cup:212
+Grace, caribbean traditions fish seasoning	0	0	0	0	0	0	0	30769	4	330 621	1		0055270956014	tsp:5.2
+Grace, special select ginger lemon tea	1	0	0.4	0	0			0	1		240	1	0055270954003	cup:240
+Grace, special select, tea bags, pepperment	1	0	0.4	0	0			0	1		240	1	0055270954027	cup:240
 Grace Cherry	233	0	60	0	60		0	0	4	129 211 330		1	0055270842492
 Grace Tropical rhythms sorrel and ginger	58	0	14.6	0	14.6	0	0		4	129 330 414 445			0055270871904
 Pollen + Grace Garden Vegetable Pie	74	2	11.7	2.7	0.3	2.7	1.4	197	-				5060470841720
@@ -92,8 +92,8 @@ Pollen + Grace Houmous And Rainbow Veg	187	5	24.1	7.3	3.1	3	1.6	727	-		220		5060
 Grace COCONUT WATER with real coconut pieces	35	0	8.7	0.2	4.8		0		-				0055270831441
 Grace Say Aloe	75	0	18.3	0	17.5		0		-				0055270833667
 Grace Strawberry flavored syrup	233	0	60	0	60		0	0	-				0055270842447
-Grace Green Scotch Bonnet Hot Pepper Sauce	100	0	20	0				800	-		5		0055270851760
-Hugh & Grace Longevity Core+	346	76.9	3.8	0	0	0	0	0	-		26		0850017084216
+Grace Green Scotch Bonnet Hot Pepper Sauce	100	0	20	0				800	-		5		0055270851760	tsp:5
+Hugh & Grace Longevity Core+	346	76.9	3.8	0	0	0	0	0	-		26		0850017084216	scoop:26
 Good Graces	194	18.8	8.2	9.4	0	0	2.4	400	-				0075450268577
 Pollen & Grace Tikka Chickpea & Vegetable	106	3	17.2	2.5	1.9	2	0.7	206	4	160c	400		5060470842093
 Pollen + Grace Red Pepper Houmous + Rice Salad Bowl	103	3.2	15.6	2.8	2.7	3.1	0.4	727	3		275		5060470842147
@@ -107,30 +107,30 @@ Grace Jamaican Honey Jerk Seasoning	239	0.9	56	0.5	51		0.3	2880	3				50351392193
 Pollen + Grace Sticky BBQ Mushroom	269	6.7	38	9.4	9.4	6.2	1		-		275		5060470841409
 Grace B.B.Q Sauce Jerk	133	1.3	26.7	3.3	20	0	0.3	1300	-				16804701
 Grace Cane sugar island soda fruit punch	45	0	11	0	11	0		0	-				0055270842300
-Grace Corn Meal	367	6.7	80	3.3	0	6.7	0.7	0	-		30		0055270846452
+Grace Corn Meal	367	6.7	80	3.3	0	6.7	0.7	0	-		30		0055270846452	tbsp:10
 Grace Eau de Coco	22	0.4	5.2	0	4.4		0		-				0055270871638
 Grace Gruau instant	100	3.1	16.9	1.9	0	10.6	0.6	2					0055270952146
-Grace Jack Mackerel	145	23.6	0	5.5	0	0	1.8	327	-		55		0055270961636
+Grace Jack Mackerel	145	23.6	0	5.5	0	0	1.8	327	-		55		0055270961636	cup:220
 Grace Long Grain Parboiled Rice	333	6.7	77.8	0	0	0	0	0	-		45		0055270952931
 Grace Virginia Coconut Oil	900	0	0	100	0	0	100	0	2				62575133
 Grace Tropical Rhythms Pineapple Ginger	53	0.2	13.1	0	11.8	0.2	0	1	4	202 223 330 414 445	473	1	0055270872024
-Grace Hot & Spicy Chicken Vienna Sausages	194	9.7	3.2	16.1	0	0	4.8	1016	4	250 316	62		05527746
+Grace Hot & Spicy Chicken Vienna Sausages	194	9.7	3.2	16.1	0	0	4.8	1016	4	250 316	62		05527746	sausage:15.5
 Grâce Long grain white rice	356	4.4	80	0					-		45		0055270846599
 Grace Jamaican Patties	110	7	10	4.5	1	3	0.5	570	-		100		0055270971499
-Grace Bakery Sweet Bread / Pain Doux	280	10	54	4	8	4	2	300	-		50		0830271000184
+Grace Bakery Sweet Bread / Pain Doux	280	10	54	4	8	4	2	300	-		50		0830271000184	slice:25
 Grace Caribbean Seasoned Rice	356	6.7	73.3	4.4	0	2.2	3.3	1111	-				0055270953785
 Grace Chicken Noodle Soup	350	10	60	5	0	0	0	5900	-				0055270844311
 Grace Cock soup mix	357	14.3	64.3	3.6	14.3	0	0	5071	-				0055270844304
-Grace Exotic Cassava Chips	493	1.3	69.3	22.7	2.7	2.7	10.7	360	-		75		0055270973172
+Grace Exotic Cassava Chips	493	1.3	69.3	22.7	2.7	2.7	10.7	360	-		75		0055270973172	bag:75
 Grace Green Pigeon Peas	92	4.6	16.9	0.8	0	3.8	0	238	-				0055270847466
 Grace Hominy Corn	370	8	78	9	1	7	0.2		-				0055270846490
-Grace Jamaican Patty	190	6	19	10	1	2	3	590	-		100		0055270974025
+Grace Jamaican Patty	190	6	19	10	1	2	3	590	-		100		0055270974025	patty:100
 Grace Kola Champagne Flavoured Syrup	233	0	60	0	60				-		60	1	0055270842126
-Grace Meat Market Peameal Bacon	125	14.1	9.4	3.9	0	0	1.6	14062	-		64		0201252010377
+Grace Meat Market Peameal Bacon	125	14.1	9.4	3.9	0	0	1.6	14062	-		64		0201252010377	slice:64
 Grace Sundried Sorrel (Hibiscus)	300	0	75	0	5	35	0	0	-		20		0055270835531
 Grace Sweet Chili Hot Pepper Sauce	83	0	20	0	16.7		0	233	-				0055270840504
 Grace Tropical rhythems	56	0	14	0	14	0	0		-				0055270833223
-Grace Jamaican Style Beef Patty	190	6	19	10	1	1	3	590	-		100		0055270974001
-Grace Premium Coconut Milk	181	1.2	4.8	16.9	2.4	0	14.5	48	-		83		0055270973318
-Grace Tostones Exotic Green Plantain Chips	507	2.7	65.3	26.7	1.3	2.7	13.3	360	-		75		0055270973196
-Gracia Spanish Treasures Iberian Ham	356	32.2	0	24.4	0	0	7.8	1567	-		90		0627954151307
+Grace Jamaican Style Beef Patty	190	6	19	10	1	1	3	590	-		100		0055270974001	patty:100
+Grace Premium Coconut Milk	181	1.2	4.8	16.9	2.4	0	14.5	48	-		83		0055270973318	cup:249.2
+Grace Tostones Exotic Green Plantain Chips	507	2.7	65.3	26.7	1.3	2.7	13.3	360	-		75		0055270973196	bag:75
+Gracia Spanish Treasures Iberian Ham	356	32.2	0	24.4	0	0	7.8	1567	-		90		0627954151307	package:90

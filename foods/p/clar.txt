@@ -1,4 +1,4 @@
-Clark Sirod d'érable beans	120	5.6	25.6	0.4	8.8	5.6	0	352	4	150c	125		0064300227598
+Clark Sirod d'érable beans	120	5.6	25.6	0.4	8.8	5.6	0	352	4	150c	125		0064300227598	cup:250
 Clark Old Fashioned Beans With Pork	128	6.4	21.6	2	6.4	4	0.8	504	4		125		0064300223002
 Clark Beans with Tomato Sauce	104	5.6	21.6	0.4	4.8	4.8	0	376	4		125	1	0064300222456
 Wm Clark Baked Beans with Pork and Tomato Sauce	203	9.4	39.1	2.3	9.4	5	0.6	672	4		120		0064300221602
@@ -18,16 +18,16 @@ Albo Atún Claro en Aceite de Oliva Virgen Extra	236	26	0	15			2	394	-		50		8410
 Clark Fèves Au Lard (sirop D'érable)	270	12	58	1.5	20	7	0.3	800	3		125	1	0064300227260
 Clark Beans with pork	150	7	31	2	9	7	0.5	400	4		125		0064300222609
 Clark Fèves style déjeuner campagnard	128	4.8	28.8	0.8	12		0	432	-			1	0064300123296
-Clark Beans With Pork & Tomato Sauce	101	5.3	19.8	1.1	4.4	4.4	0.2	339	-		227	1	0064300221251
-Clark Burrito Chili and Lime	96	5.6	20	0.8	4	4.8	0	424	-		125	1	0064300692204
+Clark Beans With Pork & Tomato Sauce	101	5.3	19.8	1.1	4.4	4.4	0.2	339	-		227	1	0064300221251	can:227
+Clark Burrito Chili and Lime	96	5.6	20	0.8	4	4.8	0	424	-		125	1	0064300692204	cup:250
 Clark Apple Bacon Mesquite Baked Beans	128	5.6	24.8	0.8	8	5.6	0.2	336	-		125	1	0064300529104
 Clark Classic Homestyle Baked Beans	142	6.7	28.3	0.4	10	7.5		425	-		120		0064300221008
 Clark Small Red Beans - Sweet Chili	144	5.6	32	0.4	14.4	5.6	0	432	-		125	1	0064300692303
-Fèves Saveur De Tomates Rôties Épicées Clark	104	5.6	21.6	0.8	4.8	4.8	0.2	328	-		125	1	0064300529401
+Fèves Saveur De Tomates Rôties Épicées Clark	104	5.6	21.6	0.8	4.8	4.8	0.2	328	-		125	1	0064300529401	cup:250
 Ghee Clarified Butter	846	0	0	100	0		61.5	0	-				0063602002605
 Organic Ghee Clarified Butter	889	0	0	100	0	0	66.7	0	-				0627843381846
 Clarence Court Burford Browns 6 Large Eggs	131	12.6	0	9	0	0	2.5	156	1		50		5000306004240
-Clarence Court Traditional Leghorn Whites	131	12.6	0	9	0	0	2.5	156	1		60		5000306003984
+Clarence Court Traditional Leghorn Whites	131	12.6	0	9	0	0	2.5	156	1		60		5000306003984	egg:60
 Servio Grass Fed Non-GMO Traditional Ghee Clarified Butter	643	0	0	71.4	0	0	50	0			14		7798344910026
 H-E-B Claras de Huevo	42	10	1	0	0	0	0	150	-				0041220225408
 Santa Clara Deslactosada Light	36	3	5	0.5	5		0.3	52	-		240	1	7501055385782
@@ -37,13 +37,13 @@ Coco Earth Ghee Clarified Butter	807	0	0	90.7			58.7				15	1	9349580002976
 Foster Clarks Custard Powder - Smooth & Creamy - Vanilla	352	0.3	86	0.2	4.4		0	606	4	102 110			9300681399754
 Kelapo Ghee clarified butter	857	0	0	100	0	0	71.4	0			14		0857320002258
 La Clare Family Creamery Garlic & Herb Goat Cheese	321	14.3	7.1	25	3.6	0	16.1	375	3		28		0855336004594
-Beneficial Blends Ghee Clarified Butter	846	0	0	98.7	0	0	70.5	0			14		0857320002364
+Beneficial Blends Ghee Clarified Butter	846	0	0	98.7	0	0	70.5	0			14		0857320002364	tbsp:14.2
 Good & Gather Ghee Clarified Butter	867	0	0	93.3	0	0	66.7	0	2				0085239200001
 Lazarus Naturals Clari	312	0	75	0	50				4	330 440	16		0810061153085
 Simple Truth Organic Ghee clarified butter	900	0.3	0	99.9	0	0	61.9	2	2				0011110788665
-Tava Vanilla bean ghee clarified butter, vanilla bean	846	0	0	92.3	0	0	61.5	0	2		13		0861555000149
+Tava Vanilla bean ghee clarified butter, vanilla bean	846	0	0	92.3	0	0	61.5	0	2		13		0861555000149	tbsp:13
 Claras de huevo	54	10.9	2.2	0	0.3	0	0	196	-				0051933285606
-Ghee clarofied butter	857	0	0	100	0	0	71.4	0			14		4099100000207
+Ghee clarofied butter	857	0	0	100	0	0	71.4	0			14		4099100000207	tbsp:14
 F3 Energy Citrus Clarity Energy Drink	0	0	0	0	0		0	7	4	100 211 296 329 330 340 641 955	355	1	0850045501181
 Mrs. Clark Mayonnaise	667	0	0	73.3	0	0		600000	-		15		0070034101196
 Clarity and calm adaptofenic herbs	0	0	0	0	0	0	0	0	-				0742676441229
@@ -54,7 +54,7 @@ Clarence Court Burford Buff Eggs	131	12.6	0	9	0		2.5	153	-		100		5000306517580
 Clarkys Salsa Dip Hot	57	1.6	10.6	0.1	7.8		0.1	800	4	260 300		1	42255956
 Clarence Court Burford Browns 10 Assorted Size Eggs	131	12.6	0	9	0.3	0	2.5	153	1		100		5000306004233
 Pitaya Foods Clarity Smoothie Bowl	200	1.2	32.4	8.8	13.5	5.9	5.3		4	440	170		0853687004706
-Claras Wafer rolls	495	5.3	64.7	23.9	44.3	0.8	1.8	153	4	200 322	10		5060318660612
+Claras Wafer rolls	495	5.3	64.7	23.9	44.3	0.8	1.8	153	4	200 322	10		5060318660612	roll:10
 Clarence Court Braddock Whites Free Range Duck Eggs	140	12.7	0.3	9.8	0.3	0	2.6	310	-		100		5000306002543
 Savera Ghee Clarified Butter	900	0	0	100	0	0	60	0	2				0628451370031
 Clarence Court Duck Eggs	163	14.3	0	11.8			2.9	300	-				5000306517375
@@ -66,4 +66,4 @@ Clarence Court Burford Browns Medium Free Range Eggs	131	12.6	0.3	9	0	0	2.5	153	
 Clarity Kombucha Raspberry Mint Hibiscus Kombucha	13	0	3.1	0	2.5	0	0	0	-		355	1	0628693511148
 Clarj Canadian Beans	136	6.4	27.2	0.4	9.6	7.2	0	328	-		125	1	0064300222005
 Clark Beans	142	6.7	28.3	0.4	10	7.5	0	342	-		120		0064300222205
-Clark Cannellini Beans In Sundried Tomato Sauce	96	5.6	14.4	2.4	1.6	4	0.4	584	-		125	1	0064300692105
+Clark Cannellini Beans In Sundried Tomato Sauce	96	5.6	14.4	2.4	1.6	4	0.4	584	-		125	1	0064300692105	cup:250

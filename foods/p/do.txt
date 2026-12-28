@@ -6,26 +6,26 @@ Primevère Tartine doux	495	0	0	55	0		15	160	4	160a 322 392			3155251205296
 Nacho Cheese Flavored Doritos	536	7.1	60.7	28.6	0	3.6	3.6	607	4	102 110 129 270 330 621 627 631	28		0028400516464
 La Fournée Dorée La gâche tranchée	341	8.1	49	12	13	3.9	7.4	448	4	160a 471	34		3587220002252
 Douce france Nuggets de poulet	256	12	17	15	1.1	2.3	2.8	440	4	262 326			3435660367878
-Barebells Chocolate Dough	363	36.4	36.4	12.7	1.8	5.5	6.4	273	4	1200 322 422 955 965	55		0850000429260
+Barebells Chocolate Dough	363	36.4	36.4	12.7	1.8	5.5	6.4	273	4	1200 322 422 955 965	55		0850000429260	bar:55
 St-Hubert St hubert bio doux 230g ss hdp	495	0	0	55	0	0	20	180	4	322 440	10		3366321052386
-Doritos Nacho Cheese	529	7.1	60	28.2	3.5	3.5	3.5	600	4	102 110 129 270 330 621 627 631	28		0028400090896
+Doritos Nacho Cheese	529	7.1	60	28.2	3.5	3.5	3.5	600	4	102 110 129 270 330 621 627 631	28		0028400090896	package:28.3
 Parmentier Sardines à l'huile d'olive et herbes de Provence	227	23	0	15	0	0	3.5	472			95		3019081238681
-TRUBAR Protein Bar, Oh Oh Cookie Dough	190	12	24	8	8	13	4	0	4	322	50		0859146006175
+TRUBAR Protein Bar, Oh Oh Cookie Dough	190	12	24	8	8	13	4	0	4	322	50		0859146006175	bar:50
 Doritos Nacho Cheese Flavored Tortilla Chips	536	7.1	60.7	28.6	3.6	3.6	3.6	607	4	102 110 129 270 330 621 627 631	28		0028400517799
 CARTE D'OR Glace Crème Glacée Vanille de Madagascar 900ml	96	1.2	13	4.4	9	0.2	2.9	24	4	160 412 471	100		8711327385603
 El Manar Thon entier à l'huile d'olive vierge	339	24	0	27	0	0	5.4	440	3				6194029100415
 Pierre Martinet Mon Taboulé Oriental à l'huile d'olive vierge extra	183	4.5	25	6.7	5.4	2.1	0.8	360	3	202			3281780893915
-Doritos Simply NKD	536	7.1	64.3	25	3.6	3.6	3.6	536	4	270 330	28		0028400794756
+Doritos Simply NKD	536	7.1	64.3	25	3.6	3.6	3.6	536	4	270 330	28		0028400794756	chip:2.5
 Carapelli Huile d'olive vierge extra Bio Classico	821	0	0	91	0	0	14	0	2			1	8002470023727
 St Hubert Oméga 3® Doux	468	0	0	52	0		15	165	4	160a 322 440 471	10		3366321051983
 Céréal BIO Les Galettes Boulgour & Quinoa TOMATES & PAPRIKA DOUX	172	7.5	25	5.4	3.8	5	0.6	380	4				3175681028111
 Mutti Double Concentré De Tomates Bio	96	4	17	0.2	14	4.5	0.1	40	1				8005110001673
-Warburtons Soft White Our Dough	244	9.7	45.3	2.1	3.1	2.7	0.4	374	4	300	40		5010044010854
+Warburtons Soft White Our Dough	244	9.7	45.3	2.1	3.1	2.7	0.4	374	4	300	40		5010044010854	slice:40
 Sunny Via Sirop d'Agave Biologique Doseur 500g	320	0	80	0.5	79	0	0	4	1		100		3088542506508
 Dot's Homestyle Pretzels Seasoned Pretzel Twists	500	7.1	67.9	21.4	0	3.6	1.8	893	4	270 330 412 415 466 621	28		0855712008017
 Pierre Martinet Taboulé oriental à l'huile d'olive vierge extra 3%	183	4.5	25	6.7	5.4	2.1	0.8	360	3	202			3281780893892
 Côte d'Or Chocolat Bio noir 85%	607	10	24	50	14	13	30	52	3		18		7622210869616
-La Dolce Vita Classic Almond Biscotti	447	10.5	65.8	18.4	23.7	2.6	7.9	316	4	341 500	38		0601408305010
+La Dolce Vita Classic Almond Biscotti	447	10.5	65.8	18.4	23.7	2.6	7.9	316	4	341 500	38		0601408305010	piece:19
 Gdk Doner Gym Box	233	14.3	6.4	16.7	2	1	6.8		-		230		0111111112121
 Doritos goût nature	470	6.5	64	20	1.1	6.2	1.8	284	3	300 306 330 392			3168930173311
 Campiello Le dolcezze dell'aurora	489	6.2	65	22	22	3	10	200	4	322 500 503			8000590113106
@@ -38,7 +38,7 @@ Côte d'Or Noir 86% Extra intense	645	8.5	18	56	13	13	35	8	4	322	20		76224000139
 Tipiak Quinoa gourmand parfumé ép. douces	215	8.7	36	3.1	2.6	4.3	0.4	480	4		175		3600900020497
 Côte d'Or Chocolat noir Bio 70%	580	9.1	36	42	29	10	25	32	3		9		7622210724519
 Primevere Tartine & cuisson doux à tartiner et à cuire	567	0	0	63	0	0	17	140	4	100 160b 322 392			3155251204343
-Frito-Lay Doritos Cool Ranch Flavored Tortilla Chips	536	7.1	64.3	25	3.6	3.6	3.6	571	4	102 129 133 262 296 330 621 627 631	28		0028400516310
+Frito-Lay Doritos Cool Ranch Flavored Tortilla Chips	536	7.1	64.3	25	3.6	3.6	3.6	571	4	102 129 133 262 296 330 621 627 631	28		0028400516310	chip:2.5
 Doritos Cool Original 180g	480	6	60	22	2	5.7	2	433	4	160b 262 296 330 621 635	30		5000328741581
 Terra Delyssa Huile d’olive vierge extra	821	0	0	91	0	0	19	0	2			1	6191509910700
 Président Beurre Tendre Doux	745	0.7	1	82	1	0	57	12	2				3228022000243
@@ -55,21 +55,21 @@ Kashi 🇺🇸Solana Beach California Chocolate Crunch GoLean Cereal. 🇨🇦Ma
 Doritos Sweet Chilli Pepper Tortillas	477	6.4	60	22	4.5	5.5	2	440	4	160c 300 306 330 392 508 621 627			3168930173199
 Dorset Gloriously Nutty	402	12	55	13	8.3	9.8	1.6	20	1				5018357805549
 Vita d'Or Sunflower Oil	828	0	0	92	0	0	10	0	2			1	4056489135524
-Applegate Organics Uncured Beef Hot Dog	213	14.9	0	17	0	0	7.4	1021	3	500	47		0025317775328
+Applegate Organics Uncured Beef Hot Dog	213	14.9	0	17	0	0	7.4	1021	3	500	47		0025317775328	hot dog:47
 Lu La Paille d'Or aux framboises	363	4.5	82	1.2	51	2.4	0.2	48	4	322 330 440 500	21		7622210422163
 Puget Huile d’olive vierge extra	900	0	0	100	0	0	15	0	2		10		3178050000749
 La Fournée Dorée Brioche tranchée à la crème fraîche	310	8.3	50	8	11	4.1	2.7	528	4	160a 471	33		3587222521508
 ST HUBERT OMEGA 3 doux 255G	468	0	0	52	0		15	168	4	160a 322	10		3366321051549
 Fournée dorée Brioch Burgers	307	9.1	52.8	6.1	14.1	4.2	1.4	510	4	160a 471	62		3587220002306
-Chobani flip Cookie Dough	125	7	16.4	3.5	14.8	0.4	2.3	43	4	322 412 440	128		0818290016652
-Dole Pineapple 100% Juice	56	0	13.6	0	12.4	0	0	4	1		177	1	0038900009144
+Chobani flip Cookie Dough	125	7	16.4	3.5	14.8	0.4	2.3	43	4	322 412 440	128		0818290016652	container:128
+Dole Pineapple 100% Juice	56	0	13.6	0	12.4	0	0	4	1		177	1	0038900009144	can:177
 Dole Certified Organic Bananas	88	1.1	23	0.3	12.2	2.6	0.1	0	1		118		0643126971962
 Côte D'or Mignonnette noir de noir	522	5.5	55	29	52	7.6	17	4	4	322	20		7622200002290
 Double Fruit Raspberry no sugar added spread	133	0.7	33.3	0	33.3	0	0	0	4	202 330 412	15	1	0069848066685
-Made Good Soft Baked Mini Cookies Double Chocolate	500	4.2	58.3	25	29.2	4.2	10.4	229	4		24		0687456283098
-LightLife Smart Dogs Plant-Based Hot Dogs Canada	140	18.6	4.7	4.7	4.7	4.7	0.9	814	4	160c 407 412 415 620	43		0043454000370
-DOM Reserve Singles Smoked Salmon	187	24	2.7	8	0.8	0.1	1.3	1030	3		75		0772945910750
-Dose Ginger & Turmeric Shot	50	0	10	0.3	1.7	0	0.2	5			60	1	0859127001847
+Made Good Soft Baked Mini Cookies Double Chocolate	500	4.2	58.3	25	29.2	4.2	10.4	229	4		24		0687456283098	pouch:24
+LightLife Smart Dogs Plant-Based Hot Dogs Canada	140	18.6	4.7	4.7	4.7	4.7	0.9	814	4	160c 407 412 415 620	43		0043454000370	link:43
+DOM Reserve Singles Smoked Salmon	187	24	2.7	8	0.8	0.1	1.3	1030	3		75		0772945910750	package:75
+Dose Ginger & Turmeric Shot	50	0	10	0.3	1.7	0	0.2	5			60	1	0859127001847	bottle:60
 Galletas Gullon Doradas al horno zero sin azúcares	429	6	68	18	0.5	4	1.5	160	4	502 953 965	100		8410376009408
 Don Simon Pure Orange Juice	44	0.8	10	0.1	10	0	0	4	1		250	1	8410261761503
 Double Fruit Spread Blueberry	167	0	33.3	0	33.3			7	-		15	1	0069848067835
@@ -79,19 +79,19 @@ Huile d'olive extra vierge	800	0	0	90	0		15	0	2				0061308200035
 Lb&C Tartine doux	495	0	0	55	0	0	15	160	4	160a 322 392			3155253034290
 Carrefour Sardines à l'huile d'olive vierge extra	234	24	0	15	0	0.5	3.7	340	3		95		3245412542831
 St Hubert Omega 3 Sans Huile de Palme 500g Doux	468	0	0	52	0		17	168	4	160a 322 440 471	10		3366321052003
-La Boulangère Pain Carré Doré 525g	279	9.8	48	4.2	9.8	5.2	0.4	320	4	300 500	87		3760049798265
+La Boulangère Pain Carré Doré 525g	279	9.8	48	4.2	9.8	5.2	0.4	320	4	300 500	87		3760049798265	tranche:43.7
 Côte d’or L'original lait	520	7.4	57	28	55	3.7	17	92	4	322	25		5410081200551
 Les Eaux Minerales D'oulmes Bul'tropicale	44	0	11.8	0	8.9		0	0	4	330			6111035002052
 Doritos Protein	536	35.7	28.6	28.6	0	3.6	5.4	536	4	160c 270 330	28		0028400798372
-Dot's Homestyle Pretzels Original Seasoned Pretzel Twists	500	7.1	67.9	21.4	0	3.6	1.8	893	4	270 330 412 415 466 621	28		0850031719248
+Dot's Homestyle Pretzels Original Seasoned Pretzel Twists	500	7.1	67.9	21.4	0	3.6	1.8	893	4	270 330 412 415 466 621	28		0850031719248	piece:1.8
 Dominguez Family Enterprises Tortilla Chips	526	7	52.9	31.8	0	10.6	3.5	0	3		28		0048867312164
 Frito Lay Doritos	536	7.1	60.7	28.6		3.6	3.6	607	4	330 621 627 631	28		0028400047456
-simplyFUEL Protein Balls Chocolate Chip Cookie Dough	422	17.8	53.3	17.8	26.7	4.4	4.4	200	4	322	45		0852261007218
-Kûhne Cornichons aigres-doux Recette Paysanne	30	0.9	4.9	0.2	4.7	0.5	0.1	640	4		30		40122274
+simplyFUEL Protein Balls Chocolate Chip Cookie Dough	422	17.8	53.3	17.8	26.7	4.4	4.4	200	4	322	45		0852261007218	ball:22.5
+Kûhne Cornichons aigres-doux Recette Paysanne	30	0.9	4.9	0.2	4.7	0.5	0.1	640	4		30		40122274	pickle:30
 Oreo Double Cream	492	4.3	67	22	40	2.3	7.4	232	4	322 503 524	28		7622210148483
 Chipsy D'or Pipas	520	24.6	38.9	29	1.6	2.7	3.4	24	3				6111214004747
 Bio Village Huile d'Olive Vierge Extra	819	0	0	91	0	0	14	0	2			1	3564707000031
-Pågen Krisprolls Dorés	432	10	73	10	9.5	3.1	1.3	264	3		13		7311070032574
+Pågen Krisprolls Dorés	432	10	73	10	9.5	3.1	1.3	264	3		13		7311070032574	small bread:13
 Doritos cheese	480	6.8	61	22	3.7	5.5	2.2	350	4	150a 160b 270 300 306 330 392 635	100		3168930173373
 Bouton d'or Huile d'olive Bio BO 75cl	900	0	0	100	0	0	16	0	2		10	1	3250391594245
 Oluf Lorentzen As Parmigiano Reggiano Revet Fersk Parmesan DOP 60g	402	32	0	30	0	0	20	640	3		100		8010721001509
@@ -99,7 +99,7 @@ Dodoni Single Member – Agricultural Dairy Industry Of Epirus - Dodoni Feta Aut
 Dole Banana	90	1.1	19.7	0.2	15.6	2.7	0	2	1				0643126071631
 Aloha Chocolate Chip Cookie Dough	429	25	44.6	19.6	8.9	17.9	4.5	188	4	322 422	56		0842096106101
 Doritos Spicy Nacho	536	7.1	64.3	28.6	3.6		3.6	679	4	102 110 129 133 270 330 621 627 631			0028400516471
-Yasso Chocolate Chip Cookie Dough Frozen Greek Yogurt Bars	161	6.5	27.4	3.2	21	1.6	2.4	105	4	322 410 412 500	62		0851035003319
+Yasso Chocolate Chip Cookie Dough Frozen Greek Yogurt Bars	161	6.5	27.4	3.2	21	1.6	2.4	105	4	322 410 412 500	62		0851035003319	bar:62
 Trader Joe's Dolmas Vine Leaves stuffed with rice	143	2.4	14.3	7.1	1.2	2.4	1.2	500	3	330	84		00507523
 Alter Eco République Dominicaine 80%	622	7.3	28	51	19	11	31	4	3		10		3700214616994
 Harrys Doo Wap pépites choco	340	8	47	12	18	4.4	3.5	300	4		40		3228857001132
@@ -110,16 +110,16 @@ Le Petit Basque Douceur de brebis nature	132	4.8	5.4	10	3.3	0.2	7	44	2		100		328
 Lidl Huile d'olive Bio extra vierge	822	0	0	91.3	0	0	13.8	0	2			1	4056489322764
 Rougemont Mellow Doux Apple Juice	35	0	9	0	8.5			5	1		200	1	0067311010029
 Elmlea Double	295	1.8	3.2	31	3	0	22	39	4	160a 322 407 410 415 473	20	1	8719200204768
-Bimbo Big Daddy Double Chocolate Biscuit Cookie	440	6	66	19	31	4	6	460	4	202 322 401 412 415 422 500	100		0626233228020
+Bimbo Big Daddy Double Chocolate Biscuit Cookie	440	6	66	19	31	4	6	460	4	202 322 401 412 415 422 500	100		0626233228020	biscuit:100
 Doritos Flavoured Tortilla Chips	500	6	64	26	2	4	4	740	4	270 330 621 627 631	50		0060410052723
 Double Fruit Raspberry Fruit Spread	133	0.7	33.3	0	33.3	6.7	0	7	4	202 330 412 440	15	1	0069848063615
-Rudolph's Bavarian market bread with a touch of sour dough & rye	200	6	39	2.5	2	2	0.3	300		282	100		0057894009114
+Rudolph's Bavarian market bread with a touch of sour dough & rye	200	6	39	2.5	2	2	0.3	300		282	100		0057894009114	slice:50
 Doritos Sweet Chili Heat	500	6	62	26	2	4	3	640	4	262 296 621 627 631 955	50		0060410054420
-Dom Tortillas 100% Whole Wheat	279	8.2	45.9	6.6	1.6	4.9	1.6	525	4	175 202 281 297 407 466	61		0061077778582
-Doritos	500	8	62	26	2	4	3	740	4	102 110 129 160b 270 330 621 627 631	50		0060410076194
-Doritos Rollo Dill Pickle Blast	500	6	62	26	2	6	3	520	-		50		0060410087565
+Dom Tortillas 100% Whole Wheat	279	8.2	45.9	6.6	1.6	4.9	1.6	525	4	175 202 281 297 407 466	61		0061077778582	tortilla:61
+Doritos	500	8	62	26	2	4	3	740	4	102 110 129 160b 270 330 621 627 631	50		0060410076194	croustille:2.5
+Doritos Rollo Dill Pickle Blast	500	6	62	26	2	6	3	520	-		50		0060410087565	piece:2
 Alter Eco Dark Chocolate - Dominican Republic	646	10	13	58	0.3	16	35	4			100		3700214618998
-Dole Diced Mango	47	0.9	11.2	0	8.4	0.9	0	0	-		107	1	0065250773067
+Dole Diced Mango	47	0.9	11.2	0	8.4	0.9	0	0	-		107	1	0065250773067	contenant:107
 Tipiak Couscous Parfumé aux épices douces	162	5.7	31	1.3	1.5	2.4	0.2	268	4		150		3165440008782
 P'tit Québec Très Doux Very Mild	429	23.8	0	28.6	0	0	19	810	-				0068200475486
 Grillon d'Or Krounchy chocolat	442	9	65	15	18	7.2	2.4	4	3		50		3421557110313
@@ -135,9 +135,9 @@ Dolciando Barrette con Arachidi, Mandorle e Cioccolato fondente	487	13	43	28	25	
 Dot's Homestyle Pretzels Parmesan Garlic Seasoned Pretzel Twists	500	7.1	67.9	17.9	0	0	1.8	929	4	270 330 621	28		0850031719859
 Siete Mexican Double Chocolate Chip Grain-free Cookies	140	2	17	9	7	1	5	46	3	500	30		0810091782101
 Simply Doritos Zesty Cool Ranch	500	7.1	64.3	25	3.6	7.1	3.6	536	4	270 330	28		0028400800143
-Built Bar Cookie Dough Chunk	364	34.1	43.2	8	18.2	0	5.7	216	4	322 422 500 968	44		0840229303335
+Built Bar Cookie Dough Chunk	364	34.1	43.2	8	18.2	0	5.7	216	4	322 422 500 968	44		0840229303335	bar:44
 Dave's Killer Bread White Bread Done Right	275	7.5	52.5	5	5	5	0	450	3		40		0013764027879
-Double Q Pink salmon	129	20	0	4.7	0	0	1.2	412	3		63		0021100025113
+Double Q Pink salmon	129	20	0	4.7	0	0	1.2	412	3		63		0021100025113	cup:252
 Côte D'or L'original Noir Puur	528	5.1	56	30	53	7.5	18	4	4	322	25		5410081201039
 Montfleuri Beurre à teneur réduite en M.G. (60%) doux	547	1	0.8	60	0.8	0	42	20	2				3451790563256
 Mutti Double concentré de tomates	96	4.2	17	0.2	14	4.6	0.1	200	3		100		8005110005404
@@ -156,32 +156,32 @@ Marque Repère Sardines à l'huile d'olive extra vierge	222	24	0.5	14	0.5	0	3.1	
 L'Atelier Blini Houmous à la Libanaise Thym & Sésame Doré	322	7.2	7.5	27.7	0.2	7.3	2.7	396	3	330			3292070009947
 Sainsbury's Italian Tomato Purée Double Concentrate	89	4.3	15.3	0.5	14.9	2.9	0	3	1	330	100		00359047
 Deluxe Gorgonzola DOP Piccante	342	20	0	29	0	0	19	760	3		30		20053475
-Kirkland Protein Bar Chocolate Chip Cookie Dough	317	35	36.7	11.7	3.3	16.7	4.2	317	4	322 960 968	60		0096619508228
+Kirkland Protein Bar Chocolate Chip Cookie Dough	317	35	36.7	11.7	3.3	16.7	4.2	317	4	322 960 968	60		0096619508228	bar:60
 Domino Premium Pure Cane Granulated Sugar	375	0	100	0	100	0	0	0	2		8		0049200045503
-Dole Pineapple Slices	53	0.9	13.2	0	12.3	0.9	0	0	1	330	114		0038900001438
+Dole Pineapple Slices	53	0.9	13.2	0	12.3	0.9	0	0	1	330	114		0038900001438	slice:57
 Applegate Naturals Natural Uncured Beef Hot Dog	213	14.9	0	17			3.5	480	3		47		0025317775304
 Frito lay Simply Doritos White Cheddar	500	7.1	60.7	25	3.6	7.1	3.6	536	4	270 330	28		0028400800082
 Pepperidge farms Milano Double Dark Chocolate	500	3.6	60.7	25	32.1	0	14.3	125	4	322 500	28		0014100054023
 Poppi Doc Pop	8	0	2.5	0	1.4	0.8		0			355		0810063710309
-Ball Park Hot Dog Buns	280	8	50	3	4	2		270	4	200 282 322 330 341 466 472e	50		0050400751163
-Back To Nature Double Creme Cookies	529	2.9	67.6	26.5	44.1	2.9	10.3	338	4	322 500	34		0819898011957
+Ball Park Hot Dog Buns	280	8	50	3	4	2		270	4	200 282 322 330 341 466 472e	50		0050400751163	bun:50
+Back To Nature Double Creme Cookies	529	2.9	67.6	26.5	44.1	2.9	10.3	338	4	322 500	34		0819898011957	cookie:17
 Le Jardin d'Orante Salad Sauce | Dijonnaise | Without Oil	52	1.6	4.2	1.8	4	4.8	0.1	520	4	415	10	1	3217450004428
 Carapelli Huile d'olive vierge extra Vivace	823	0	0	91	0	0	14	0	2			1	8002470023147
 Carte D'Or Crème glacée Vanille de Madagascar	185	2.4	24	8.4	17	0.5	5.7	44	4	160 412 417 471	100		8711327615380
-Tipiak Chapelure Dorée	360	9.5	79.5	1.6	4.3	4.5	0.4	472	3		250		3165440007808
+Tipiak Chapelure Dorée	360	9.5	79.5	1.6	4.3	4.5	0.4	472	3		250		3165440007808	box:250
 Isigny Ste Mère Beurre d'Isigny doux, extra-fin	743	0.7	0.5	82	0.5		59	40	2				3254550020262
 Dorset Cereals Oat Granola	442	8.7	62.5	16.4	16.5	5	1.7	12	4		45		5018357804849
-La Fournée dorée La Gâche Tranchée Pépites Chocolat	350	8.2	51	12	17	4.5	4.9	480	4	160a 322 471	73		3587220551507
+La Fournée dorée La Gâche Tranchée Pépites Chocolat	350	8.2	51	12	17	4.5	4.9	480	4	160a 322 471	73		3587220551507	tranche:36.5
 Lune de miel Miel de Fleurs BIO liquide Doseur 500g	320	0	80	0.5	80	0	0.5	8	2				3088540255279
 D'Aucy CURRY DE POIS CHICHES aux Épices Douces	89	3.5	9.3	3.5	2.5	3.2	1	348	3		100		3017800509937
 Tramier Huile d'Olive Vierge Extra Sans Résidus de Pesticides	900	0	0	100	0	0	18	0	2			1	8410179018393
 Bouton d'or Moutarde de dijon bio	155	7.2	2.4	12	2.2	2.9	0.7	2280	3		15		3250391781966
 Costa Din don	509	2.7	72	23.4	36.8		12.3	293	4	150 322 341 500 503	36		7802215502514
 Primadonna Huile d'olive vierge extra d'Espagne	820	0	0	91.1	0	0	12.7	0	2		10		4056489141877
-Ding Dong Dingdong (R) 100g	500	17.9	53.6	25	7.1	14.3	10.7	750	4	102 110 133 621	28		4800092331909
-La Fournée Dorée Sliced Brioche	313	9	53.7	9	9	3	3.7	388	4	1100 160a 471	67		0855381002088
+Ding Dong Dingdong (R) 100g	500	17.9	53.6	25	7.1	14.3	10.7	750	4	102 110 133 621	28		4800092331909	cup:56
+La Fournée Dorée Sliced Brioche	313	9	53.7	9	9	3	3.7	388	4	1100 160a 471	67		0855381002088	slice:33.5
 Dost Almond Milk	27	0.5	3.2	1.3	3	0.2	0.1	55	4	322 418	100		6111250477628
-Dempster's Hot Dog Buns	255	8.5	46.8	3.2	4.3	2.1	0.6	340	4	200 282 322	47		0068721008033
+Dempster's Hot Dog Buns	255	8.5	46.8	3.2	4.3	2.1	0.6	340	4	200 282 322	47		0068721008033	bun:47
 Dare Pattes d'ours	425	7.5	67.5	12.5	27.5	2.5	3.8	425	4	422	40		0063348006936
 Double Fruit Confiture d'oranges	100	0.7	26.7	0	20	0	0	3	4	202 330 412 440 955	15	1	0069848049381
 Mtr Dosa	378	13.3	64.4	6.7	0	6.7	2.2	1333	3	296 500			8901042957968
@@ -189,7 +189,7 @@ Mag Mayonnaise Huile D'olive	667	1.3	0	73.3	0	0	6.7	567	3		15	1	0772643307982
 Dora Framboises Raspberry	167	0.7	46.7	0	33.3		0	0	4	175 330 412 440			0064819327307
 Irresistible Jus d'orange	44	0.4	10.4	0	8.4	0.3	0	6	1				0059749954617
 Dole Salade aux fruit	56	0.9	14	0	11.2	0.9	0	3	4	330		1	0065250777720
-Dorset Cereals Simply Nutty Muesli	373	10	64.5	6.4	14.5	8.2	0.9	9	-		110		0814930010486
+Dorset Cereals Simply Nutty Muesli	373	10	64.5	6.4	14.5	8.2	0.9	9	-		110		0814930010486	cup:110
 Au Pain Doré 10752 Multigrain Bread	280	9.3	50.7	4.7	2.7	4	0	413	-		75		0057483107528
 Lu La Paille d'or Fraises / Fraises des bois	363	4.2	82	1.1	51	1.9	0.2	88	4	296 322 330 331 440 500	21		3017760544795
 Double Fruit Fraises Strawberry Tartinade de fruits Fruit Spread	20	0.1	5	0	5		0	0	-				0069848063042
@@ -203,20 +203,20 @@ Amora Moutarde Douce Fine & Douce	198	5.2	5.7	16	4.4	2.1	1.1	1760	4	224 330 415	
 Carrefour BIO Huile d'olive vierge extra	822	0	0	91	0	0	15	0	2		45		3560070973743
 Flora 100% végétal Doux 250g	713	0.5	0.5	79	0.5	0	39	0	4	160 322			8719200274303
 Cool Ranch Flavor Doritos	536	7.1	64.3	28.6	3.6	3.6	3.6	679	4	102 129 133 262 296 330 621 627 631	28		0028400517775
-Dot's Homestyle Pretzels Honey Mustard Flavored Seasoned Pretzel Twists	464	7.1	71.4	17.9	14.3	1.8	0	929	4	160c 296 330 334 414	28		0855712008796
+Dot's Homestyle Pretzels Honey Mustard Flavored Seasoned Pretzel Twists	464	7.1	71.4	17.9	14.3	1.8	0	929	4	160c 296 330 334 414	28		0855712008796	piece:1.9
 Doritos Chilli Heatwave Flavour Corn Chips	478	6.4	60	22	4.5	5.5	2	433	4	160c 300 306 330 392 508 621 627	30		5000328029146
 Candia Le Lait sans Lactose Léger, doux & digeste	41	3.3	4.8	1	4.8	0	0.6	40	1			1	3533636760002
-Doritos Spicy Sweet Chili	536	7.1	64.3	25	3.6	3.6	3.6	679	4	160c 262 296 621 627 631 960	28		0028400516679
-Dot's Homestyle Pretzels Honey Mustard	464	7.1	71.4	17.9	14.3	3.6	0	929	4	160c 296 330 414	28		0850031719705
-Yasso frozen greek yogurt chocolate chip cookie dough	170	7.4	26.6	3.7	20.2	0	2.7	96	4	410 412 500	94		0840473400156
+Doritos Spicy Sweet Chili	536	7.1	64.3	25	3.6	3.6	3.6	679	4	160c 262 296 621 627 631 960	28		0028400516679	chip:2.3
+Dot's Homestyle Pretzels Honey Mustard	464	7.1	71.4	17.9	14.3	3.6	0	929	4	160c 296 330 414	28		0850031719705	package:28
+Yasso frozen greek yogurt chocolate chip cookie dough	170	7.4	26.6	3.7	20.2	0	2.7	96	4	410 412 500	94		0840473400156	cup:140.9
 Bouton d'or Huile de friture	900	0.5	0.5	100	0.5	0.5	9.6	4	2				3250390109334
-Nature's Bakery Brownie Double Chocolate	378	6.7	66.7	13.3	28.9	8.9	2.2	0	4	414 422 500	45		0047495400700
-Veggies Made Great Double Chocolate Muffins	176	7	33.3	5.3	17.5	1.8	2.6	263	4	322 341 450 500	57		0704863028187
+Nature's Bakery Brownie Double Chocolate	378	6.7	66.7	13.3	28.9	8.9	2.2	0	4	414 422 500	45		0047495400700	package:45
+Veggies Made Great Double Chocolate Muffins	176	7	33.3	5.3	17.5	1.8	2.6	263	4	322 341 450 500	57		0704863028187	muffin:57
 Lidl Grana Padano DOP rallado/ralado	398	33	0	29	0	0	18	600	3	1105	20		4056489192923
 Dolmio Sauce for Bolognese	45	1.3	8	0.6	4.9	1.1	0.1	264	4	330	112		4002359019999
 Nature's Own Perfectly Crafted 8 Hot Dog Rolls Brioche Style	349	8.8	54.4	3.5	10.5	1.8	0.9	421	4	322 341	57		0072250025249
-Warburtons Seeds And Grains Our Dough	265	11.2	41.2	5	3.5	5.1	0.8	354	4	300	40		5010044010861
-Aloha Chocolate Chip Cookie Dough Organic Protein Bars	429	25	44.6	19.6	8.9	17.9	4.5	188	4		56		0842096152221
+Warburtons Seeds And Grains Our Dough	265	11.2	41.2	5	3.5	5.1	0.8	354	4	300	40		5010044010861	slice:40
+Aloha Chocolate Chip Cookie Dough Organic Protein Bars	429	25	44.6	19.6	8.9	17.9	4.5	188	4		56		0842096152221	bar:56
 Milhafre dos Açores Manteiga Açoriana	742	0.5	0.5	82	0.5	1.1	54	600	2		5		5601049614330
 le Trésor des Dieux Sardines à l'huile d'Olive Vierge Extra	236	23.3	0	15.5	0	0	3.9	120	3		86		3188720001525
 Lindt Chocolat noir doux 85%	603	8.9	19	55	14		33		-		10		0040600029681
@@ -230,7 +230,7 @@ Connétable Sardines sans arêtes au citron et à l'huile d'olive vierge extra	2
 Cesar Moroni CHORIZO Doux	498	18	3	46	2.5		18	1440	4	250 252 301	100		3181450100599
 La Hollandaise Classique Douceur de lait	287	10	7	24	5		13	400	4	202 341 407 450 452			6111203007377
 Lesieur Mayonnaise fine et douce	653	0.7	2.6	71	1.8	0	5.4	520	4	160c 161b	100		3011360030504
-Epi d'Or Wrap de poulet et bacon sauce au poivre	317	9.8	51	7.8	3	2	1.5	354	4	282 296 422 500	60		3564700816479
+Epi d'Or Wrap de poulet et bacon sauce au poivre	317	9.8	51	7.8	3	2	1.5	354	4	282 296 422 500	60		3564700816479	tortilla:60
 Parmentier Sardines, huile d'olive vierge extra bio	227	23	0	15	0	0	3.5	480	3				3019089045724
 Huile d'olive vierge extra Bouteille 1L	900	0	0	100	0	0	14	0	2			1	3256221712155
 Barilla Pesto Basilico e Mozzarella di Bufala Campana DOP	558	2.9	12	55	4.6	1.8	6.8	1160	4	270	100		8076809586177
@@ -242,14 +242,14 @@ Barilla DooWap pépites chocolait ss additif	340	8.3	47.4	12.1	16.4	3.9	3.9	300	
 Ocean Spray Dole Orange Juice	89	1.7	21.6	0	17.8	0	0	13	4		237	1	0012000071744
 D'Onofrio Doemi tradizionali	483	7.6	65	21	20	0	9.8	164	4	450 500 503			8001122001021
 Planta fin tartine et cuisson Doux	450	0.5	0.5	50	0.5	0	13	120	-		100		91219729
-Tesco White Hot Dog Rolls	254	8.1	46.3	3.1	5.4	3.7	1.3	334	4	282 300 472e	70		5050179876512
+Tesco White Hot Dog Rolls	254	8.1	46.3	3.1	5.4	3.7	1.3	334	4	282 300 472e	70		5050179876512	bun:70
 Entenmann’s classic 8 Rich Frosted Donuts	491	3.8	50.9	32.1	30.2	0	20.8	340	4	160a 202 322 341 410 412 415 422 450 466 471 475 492 500 520 541	53		0072030959979
-Doctor In The Kitchen Flackers Organic Flax Seed Crackers - Sea Salt	533	20	33.3	40	0	30	3.3	867	3		30		0893615002091
+Doctor In The Kitchen Flackers Organic Flax Seed Crackers - Sea Salt	533	20	33.3	40	0	30	3.3	867	3		30		0893615002091	cracker:3.8
 Kopadic Clusters Yogurt Oats Double Choc	185	5.1	27	6.7	11	1.5	1.9	0	4	322	100		5391115000821
 Liquid Death Doctor Death	3	0	0.6	0	0.6	0	0	0	4	330 960	355	1	0840442200244
 Oreo Double stuff	483	3.4	72.4	24.1	44.8	0	8.6	310	4	322 341 500	29		0044000060138
 Kirkland French Double Crème Brie	357	17.9	0	32.1	0	0	25	679	-		28		0196633808851
-Dove Silky Smooth Promises Dark Chocolate	553	6.2	59.4	31.2	46.9	6.2	18.8	0	4	322	32		0040000596998
+Dove Silky Smooth Promises Dark Chocolate	553	6.2	59.4	31.2	46.9	6.2	18.8	0	4	322	32		0040000596998	piece:8
 Dost doğal süt	52	2.9	3.2	3.1	3.2		2.1	80	-		100	1	8695077015181
 Nākd Double Chocolish	405	7.6	53.2	17.2	44	7.1	5.3	220	-				96195413
 Delicia double concentre de tomates	91	4.1	18.4	0.1	0	0	0	0	1		380		6111162001201
@@ -262,75 +262,75 @@ Les Doris Thon	118	26	0	1.5	0	0	0.8	480	3		78		26015057
 Evernat Douceur Amande sans sucres ajoutés	25	0.7	1.6	1.7	0.5		0.2	20	4	412 415	200	1	3396411217395
 Cabane Chez Dany Ahorn Syrup aus Kanada in der Dose	350	0	88	0	83.3		0	0	2			1	0621240001536
 La Fournée Dorée Chinois crème pâtissière	280	6.1	46	7.6	19		2.5	300	4	160a 282 415 471	50		3587221227609
-Dom Reserve Singles Salmon Poke	208	17.6	8	9.6	7.2	0	1.2	672	4	330 415	125		0772945736251
+Dom Reserve Singles Salmon Poke	208	17.6	8	9.6	7.2	0	1.2	672	4	330 415	125		0772945736251	package:125
 Tropicana Jus d'Orange avec Pulpe	42	0.8	8.6	0	8.6	0.8	0	0	1		150	1	3502110009401
 Dole 100% Apple Juice	49	0.1	11.8	0	10	0.2	0	7	1		450	1	0065400010998
 Nature Valley Double Chocolate Flavour Granola Bars	385	7.7	73.1	11.5	15.4	5	3.8	250	4	322 422 500	26		0065633465329
 Optimum Nutrition Gold Standard 100% Whey Double Rich Chocolate	374	77.4	5.2	4.5	3.2	2.3	1.6	152	4	322 415 950 955	31		5060245600507
-Au Pain Doré Croissants Tout beurre	343	7.1	37.1	18.6	5.7	1.4	10	414	4	1100	70		0057483000324
+Au Pain Doré Croissants Tout beurre	343	7.1	37.1	18.6	5.7	1.4	10	414	4	1100	70		0057483000324	croissant:70
 Becel Margarine - huile d'olive	700	0	0	80	0		10	280	4	270 322 385	10		0068400364030
 Ben & Jerry's The Tonight Dough Ice Cream	255	3.7	30.3	13.8	22.9	1.1	6.9	90	4	322 407 412 500	188	1	0058779142780
 Ding Dong snack mix	520	14	54	28	10	16	12	500	4	102 110 133 621	50		4800092331664
 Double Dutch Caramel Stroopwafel Biscuits	438	6.2	62.5	21.9	34.4	0	10.9	281	4	322 500	32		0069031001127
 Le Gall Beurre de Baratte Grand Cru à la crème maturée non pasteurisée, Doux	730	0.7	0.6	82	0.6		53	12	2				3252920015306
 Maple Leaf Natural Top Dogs	263	13.2	7.9	18.4	0	0	6.6	658	4		38		06304418
-Starbucks Vanilla DoubleShot	47	2.7	7.7	0.7	6.5	0	0.3	38	4	407 414 433 466 501 900 900a 955	444	1	0069000040300
-Dole Pineapple chunks	60	0.6	13.8	0	12.6	1.2	0	0	1		167	1	0065250004765
+Starbucks Vanilla DoubleShot	47	2.7	7.7	0.7	6.5	0	0.3	38	4	407 414 433 466 501 900 900a 955	444	1	0069000040300	can:444
+Dole Pineapple chunks	60	0.6	13.8	0	12.6	1.2	0	0	1		167	1	0065250004765	can:397.6
 La Fournée Dorée 4 Brioch'Bagel	330	8.9	52	9	11		2.6	600	4	160a 471	75		3587220003525
-Beau Pattes d'ours Soft Cookies / Biscuits Tendres	400	7.5	70	11.2	27.5	2.5	3.8	425	4	322 422 500	40		0063348100931
+Beau Pattes d'ours Soft Cookies / Biscuits Tendres	400	7.5	70	11.2	27.5	2.5	3.8	425	4	322 422 500	40		0063348100931	pouch:40
 Dorset Cereals Dorset Cranberry, Cherry & Almond Muesli	383	10	63.3	8.3	23.3	6.7	0.8	8	3		60		0814930010103
 Dorset Cereals Honey Granola	494	13.1	49.2	26.7	12.6	7	2.7	12	4		45		5018357804863
-Le Rang 4 Saucisses hot dog	218	14.5	5.5	14.5	1.8	0	5.5	1055			55		0628070003303
+Le Rang 4 Saucisses hot dog	218	14.5	5.5	14.5	1.8	0	5.5	1055			55		0628070003303	wiener:55
 Nabisco Double Stuf Oreo	483	3.4	72.4	24.1	44.8	0	6.9	310	4	322 341 500	29		0044000033255
 Pc Double Cream Brie Cheese	379	17.2	3.4	31	0	0	20.7	517	3		29		0060383126841
 Tropicana jus d'orange pur et naturel à 100%	44	0.8	10.8	0	9.2	2.7	0	0	1		250	1	0048500203545
 Strong Roots Frites de patates douces	157	2	21	6.3	13	4	0.6	80	3		100		5391528181483
-Dorset Cereals Dorset Fabulous High Fibre Muesli	391	9.1	62.7	10.9	21.8	7.3	4.5	9			110		0814930010097
+Dorset Cereals Dorset Fabulous High Fibre Muesli	391	9.1	62.7	10.9	21.8	7.3	4.5	9			110		0814930010097	cup:110
 Carte d'Or Vanille de Madagascar	185	2.4	24	8.4	17	0.5	5.7	40	4	160 412 417 471	472		8721274825091
-La Doctora Fiesta Chips	560	6	56	34	2	6	2	360	4	296 330 627	50		0057802133009
+La Doctora Fiesta Chips	560	6	56	34	2	6	2	360	4	296 330 627	50		0057802133009	chip:1.2
 Taylor Farms Sweet Kale Chou Frisé Doux Chopped Kit with Poppyseed Dressing	180	4	18	12	10	3	2	180	4	415	100		0824862006440
-Doritos Spicy Garlic Chips	500	6	62	26	4	6		480	4	160c 330 621	50		0060410076460
-Doritos Sweet Lime Habanero Tortillas Chips	500	6	62	26	4	6	3	520			50		0060410085424
+Doritos Spicy Garlic Chips	500	6	62	26	4	6		480	4	160c 330 621	50		0060410076460	chip:2.5
+Doritos Sweet Lime Habanero Tortillas Chips	500	6	62	26	4	6	3	520			50		0060410085424	chip:2.5
 P'tit Québec Très doux	400	23.3	0	33.3	0		23.3	700	-				06853525
 Bouton d'or Cacahuètes grillées sans sel ajouté	628	27	11	51	5.9	7	6.8	4	3		30		3250391910564
 Societe Des Ets Bougro " Sodebo" Dolce Pizza Regina	179	10	25	3.7	1.7	2.9	2.2	520	4	250 316 451	200		3242272347552
 Becel Margarine Molle (huile D'olive)	700	0	0	80	0	0	10	700	2		10		0068400364092
 Dora Blueberry Jam-Style Spread	167	0	46.7	0	33.3		0	0	4	211 412 440	15	1	0064819327376
-La Fournée dorée Minis Brioches Slider Rolls	300	10	47.5	6.2	12.5	1	2.5	475	-		40		0059243002203
+La Fournée dorée Minis Brioches Slider Rolls	300	10	47.5	6.2	12.5	1	2.5	475	-		40		0059243002203	roll:40
 Null Toast melba huile d'olive et romarin	160	0	31	2	2		0.3	96					0056951420459
 Bouton d'or Omega3	486	0	0	54	0	0	17	180	4	160 322 392	12		3250393100468
 Compliments Hot dog buns steamed	286	11.9	50	3.6	22.7		3.4	1843	-		42		0068820125204
 Dom Reserve Singles Tuna Poke	136	23.2	6.4	1.2	5.6	0	0.2	456	-				0772945776257
-Natur Source OLIO D'OLIVA Premium Almonds	607	21.4	21.4	50	3.6	10.7	3.6	893	-		28		0068110330820
+Natur Source OLIO D'OLIVA Premium Almonds	607	21.4	21.4	50	3.6	10.7	3.6	893	-		28		0068110330820	cup:112
 Don Miguel Chicken & Cheese Mini Tacos	253	10.1	29.1	11.4	1.3	2.5	2.5	443	4	235 330 412 428 460 526	79		0027086371664
 Compliments Saucisse à hot-dog	211	13.2	5.3	15.8	0	0	3.9	592	-		38		0055742575651
 Salsa douce	42	1.7	8.3	0	5		0	650	-				0059749883177
-Kellogs Glazed Donut Hole Cereal	378	5.4	86.5	4.1	29.7	8.1	2.7	405	-		37		0059724102064
-Mina Hot Dog Sausages	214	10.7	5.4	16.1	0	0	4.5	1125	-		56		0063100474089
+Kellogs Glazed Donut Hole Cereal	378	5.4	86.5	4.1	29.7	8.1	2.7	405	-		37		0059724102064	cup:37
+Mina Hot Dog Sausages	214	10.7	5.4	16.1	0	0	4.5	1125	-		56		0063100474089	wiener:56
 Don Simón Simon life	20	0	4.8	0.1	4.8		0	12	4	160a 330 414 445 950 951		1	8410261643014
 St hubert bio 490 g doux sans huile de palme	495	0	0	55	0	0	20	180	4	322 440	10		3366321052355
 Vita d'Or Oméga3	451	0.5	0.5	50	0.5		13	160	4	160 202 270 322 471			20615284
 Le Trésor Des Dieux Sardines huile d'olive bio	236	23.3	0	15.5	0	0	3.9	124	3				3188720100754
 Aldi Double Oat Granola	489	12	51	24	12	9.8	2.6	12	3				4061461161705
 Carrefour Huile d'olive vierge extra	822	0	0	91	0	0	15	0	2			1	3270190008279
-L'Atelier Père Dodu Escalope Cordon Bleu de qualité supérieure	244	18	11	14	0.5	1.5	3.9	228	3		100		3596690773098
+L'Atelier Père Dodu Escalope Cordon Bleu de qualité supérieure	244	18	11	14	0.5	1.5	3.9	228	3		100		3596690773098	piece:50
 Carapelli Huile d'olive vierge extra Bio Delicato	823	0	0	91	0	0	14	0	2			1	8002470023154
 Nature de Breton Beurre doux traditionnel	743	0.7	0.6	82	0.6		55	16	2				3700342358322
 Sodebo Dolce Pizza - 4 Formaggi	233	11	28	7.9	2.7	2.9	4.9	480	3	1105	190		3242272345053
 Côte d'Or Noir Marzipan	465	5.8	58	22	54	5.8	7	4	4	1103 322 420	25		7622210172303
 Grillon d'Or Krounchy nature	439	9.1	68	13	20	5.9	1.7	20	3		100		3421557108150
-Trader Joe's Uncured Turkey Corn Dogs	239	8.5	33.8	7	14.1	1.4	1.4	592	4	160c 322 450 500	71		00971249
-Cento Double Concentrated Tomato Paste	121	6.1	24.2	0	15.2	3	0	212	3		33		0070796400100
+Trader Joe's Uncured Turkey Corn Dogs	239	8.5	33.8	7	14.1	1.4	1.4	592	4	160c 322 450 500	71		00971249	corn dog:71
+Cento Double Concentrated Tomato Paste	121	6.1	24.2	0	15.2	3	0	212	3		33		0070796400100	tbsp:16.5
 Dole Mandarin Oranges in 100% fruit juice	66	0.8	14.8	0	13.1	0.8	0	4	4	330	122		0038900042554
-Domino Premium Pure Cane Dark Brown Sugar	375	0	100	0	100	0	0	0	2		4		0049200904862
+Domino Premium Pure Cane Dark Brown Sugar	375	0	100	0	100	0	0	0	2		4		0049200904862	tsp:4
 Doritos Golden Sriracha	500	7.1	60.7	25	3.6	3.6	3.6	536	4	100 296 330 621 627 631	28		0028400759045
-Drumroll Snacks Vanilla Glazed Donuts	253	13.3	10.7	18.7	1.3	4	9.3	440	4	322 412 415 500 968	75		0850017604087
+Drumroll Snacks Vanilla Glazed Donuts	253	13.3	10.7	18.7	1.3	4	9.3	440	4	322 412 415 500 968	75		0850017604087	donut:25
 Fritolay Doritos Nacho cheese	536	7.1	64.3	28.6	3.6	3.6	3.6	750	4	102 110 129 270 330 621 627 631	28		0028400325059
 Gelatelli Cookie dough	271	3.4	29.8	15.2	25.3	0.5	9.8	79	4	322 412 500	411		4335619011731
-Pepperidge Farm Hot Dog Buns	280	10	52	4	12	2	1	440	4	471 472e 481	50		0014100070931
-Ragú Double Cheddar Sauce	148	3.3	1.6	13.1	1.6		3.3	607	4	160b 415	61		0036200002186
+Pepperidge Farm Hot Dog Buns	280	10	52	4	12	2	1	440	4	471 472e 481	50		0014100070931	bun:50
+Ragú Double Cheddar Sauce	148	3.3	1.6	13.1	1.6		3.3	607	4	160b 415	61		0036200002186	cup:244
 Ferrero Strawberry Jammie Dodgers	433	5.6	66.7	13.9		2.2		444	4	162 163 330 331 422 440 500 503	18		0072417328985
-One Maple Glazed Doughnut Protein Bar	367	33.3	41.7	11.7	1.7	6.7	7.5	233	4	422 965	60		0788434106757
+One Maple Glazed Doughnut Protein Bar	367	33.3	41.7	11.7	1.7	6.7	7.5	233	4	422 965	60		0788434106757	bar:60
 Bio Village Huile d'olive	819	0	0	91	0	0	15	0	2			1	3564707127837
 FritoLay Doritos Sweet & Tangy BBQ Flavored	536	7.1	64.3	25	3.6	3.6	3.6	679	4	110 129 132 262 296 621 631	28		0028400697354
 Pingo Doce Creme Pistachio e Avelã	542	7.7	57	31	54	2.1	9.5	40	4	100 141 322	100		5607047023525
@@ -378,7 +378,7 @@ Grillon d'Or Flocons d'avoine sans gluten	375	12	61	7.1	0.9	10	1.3	0	1		100		342
 Jardin Bio étic Double concentré de tomates	93	4.8	15	1	15	2.3	0.2	120	1				3760020501297
 Père Dodu Cordon bleu de dinde	201	14	15	9	1.2	1.8	2.1	400	4	202 300 331	100		3596690760494
 Amora Moutarde Douce Flacon Souple 260g	198	5.2	5.7	16	4.4	2.1	1.1	1760	4	224 330 415	10		8722700202387
-Skinny Whip Double Choc	360	3.1	57	8.1	39	23	6.9	72	4	1200 322 460	20		5056315500983
+Skinny Whip Double Choc	360	3.1	57	8.1	39	23	6.9	72	4	1200 322 460	20		5056315500983	bar:20
 Dairy manor Fresh double cream	467	1.5	1.6	50.5	1.6	0.5	31.4	20	1		100		20257415
 Carrefour Sauce vinaigrette Vinaigre balsamique Huile d'olive vierge extra 5%	479	0	5	51	5	0.5	5.6	800	2		15	1	3560070927975
 Solevita Jus d'orange sans pulpe	42	0.7	9	0.1	9	0.3	0	8	1			1	20245900
@@ -389,31 +389,31 @@ Léa Nature Potiron Patate douce Châtaigne	42	0.7	7.3	0.9	1.4	1.1	0.1	188	3				
 Carapelli Huile d'Olive Vierge Extra	821	0	0	91	0	0	13	0	2			1	8002470030879
 La Fournée Dorée 8 Navettes au beurre frais et à la crème fraîche	347	8.7	50	12	12	4.6	8.2	460	4	160a	50		3587220002269
 Marque Repère Beurre tendre doux 82% mg	744	0.8	0.6	82	0.6	0	55	40	2				3564700291955
-L'Atelier Père Dodu Nuggets De Poulet 100% Filet	228	16	18	10	0.7	1.1	1	200	3		200		3596690773104
+L'Atelier Père Dodu Nuggets De Poulet 100% Filet	228	16	18	10	0.7	1.1	1	200	3		200		3596690773104	nugget:28.6
 Dobrogea Eugenia Original	476	5.7	67.4	19.6	34.5	3.3	9.9	200	4	500 503	85		5941006101566
 Baresa Double concentrated Tomato Paste	97	4.7	15.7	0.5	13.2	5	0.1	280	3		140		20198114
 Le Chêne d\'Argent Le Bleu Doux & Crémeux	351	17	1	31	0.1	0	22	720	3				20024796
 Président RONDELE NOIX DE DORDOGNE 125g	315	6.5	4	30	2	0	19	360	4		30		3155250355084
-Trader Joe's Double Chocolate Wafer Cookies	500	6.7	60	26.7	26.7	3.3	20	1300	4	322 500	30		00740876
-Optimum Nutrition 100% Whey Protein Double Rich Chocolate	387	77.4	9.7	4.8	3.2	3.2	3.2	419	4	1100 1101 1104 322 950 955	31		0748927028614
+Trader Joe's Double Chocolate Wafer Cookies	500	6.7	60	26.7	26.7	3.3	20	1300	4	322 500	30		00740876	cookie:4.3
+Optimum Nutrition 100% Whey Protein Double Rich Chocolate	387	77.4	9.7	4.8	3.2	3.2	3.2	419	4	1100 1101 1104 322 950 955	31		0748927028614	scoop:31
 CÔTE D'OR Bloc melk amandel	529	8.9	53	30	51	4.4	14	312	4		30		7622210995025
 Doritos Protein Sweet & Tangy BBQ Flavored	536	35.7	28.6	28.6	3.6	3.6	3.6	0	4	160c 330 960	28		0028400798396
 Dairy Manor Double Cream	510	1.7	1.7	55.3	1.7	0	34.3	27	1		30	1	4056489899020
-Dole Apple Juice	47	0.2	11.3	0	10.7			4	4	296	450	1	0012000071751
+Dole Apple Juice	47	0.2	11.3	0	10.7			4	4	296	450	1	0012000071751	bottle:450
 Dole Orange Blend	49	0.4	11.6	0	11.3	0	0	2	4	418		1	0048500207000
-Doritos Simply NKD Nacho Cheese Flavored	535	7.1	64.3	25	3.2	3.6	3.6	536	4	270 330	28		0028400794329
+Doritos Simply NKD Nacho Cheese Flavored	535	7.1	64.3	25	3.2	3.6	3.6	536	4	270 330	28		0028400794329	chip:2.5
 Doritos Stax NKO	150	2	18	8	1	1	1	140	4	270 330	28		0028400798112
-Enjoy Life Double Chocolate Softbaked Cookies	464	3.6	71.4	17.9	46.4	7.1	3.6	304	4	392 415 425 500	28		0853522000214
+Enjoy Life Double Chocolate Softbaked Cookies	464	3.6	71.4	17.9	46.4	7.1	3.6	304	4	392 415 425 500	28		0853522000214	cookie:14
 Golden Double Stuf Oreo	517	3.4	72.4	24.1	41.4	0	8.6	276	4	322 500	29		0044000060244
-Liquid Death Doctor Death Flavored Sparkling Water	4	0	0.7	0	0.7			0	4	330 960	568	1	0840442200237
+Liquid Death Doctor Death Flavored Sparkling Water	4	0	0.7	0	0.7			0	4	330 960	568	1	0840442200237	can:568
 Pepperidge Farm Top Sliced Sweet Hawaiian Hot Dog Buns	300	8	52	4	8	2	0	420	4	322 466 471 472e 481 500 955	50		0014100045403
-Starbucks Doubleshot Energy	47	2.7	7.9	0.7	6.5	0.2	0.3	38	4	466 955	443		0012000028458
+Starbucks Doubleshot Energy	47	2.7	7.9	0.7	6.5	0.2	0.3	38	4	466 955	443		0012000028458	can:443
 Tesco Double Cream	467	1.5	1.6	50.5	1.6	0	9.4	27	1		30	1	5051399457208
 Doha Thon Joly	175	33	1	4.4	0.1	0	0.7	467	3		85		6111162001102
-Don Miguel Burrito	247	11.1	25.8	11.1	1.5	2	4	505	4	160a 160b 235 330 340 412 415 452 460	198		0027086798058
+Don Miguel Burrito	247	11.1	25.8	11.1	1.5	2	4	505	4	160a 160b 235 330 340 412 415 452 460	198		0027086798058	burrito:198
 Everyday Dose Mild Roast Coffee+	342	68.5	13.7	0				822			22		0860004373117
 Mondelez Philadelphia Doppelrahmstufe, 4er-packung	225	5.4	4.3	21	4.3	0.2	14	300					7622210147455
-Starbucks Doubleshot Energy Energy Coffee Beverage	47	2.7	7.7	0.7	6.5	0.2	0.3	38	4	466 955	443	1	0012000028496
+Starbucks Doubleshot Energy Energy Coffee Beverage	47	2.7	7.7	0.7	6.5	0.2	0.3	38	4	466 955	443	1	0012000028496	can:443
 Tate's Bake Shop Double Chocolate Chip Cookies	500	7.1	60.7	28.6	42.9	3.6	16.1	571	4	322 500	28		0810291001064
 Family Dollar Stores Lollipops	375	0	93.8	0	68.8	0	0	0	4	102 127 133 171 330	16		0032251199783
 Heinz Do NOT add English! This Barcode is not sold in English-speaking	40	1.6	5.9	0.1	5	0	0	24	4	296 955	50		8715700117140
@@ -423,15 +423,15 @@ DoGoodly Sundried Tomato Houmous	275	5.6	9.8	23	1	5.4	1.7	1	3	202 300 330 509	10
 Doritos Cool Ranch Flavored	536	7.1	64.3	28.6	3.6	4	3.6	679	4	102 129 133 262 296 330 621 627 631	100		0028400356787
 Gamesa Marias Doradas	439	2	74.8	12.6	24.9	0.6	3.9	55	4	223 481			7500478037254
 Larabar Chocolate Chip Cookie Dough Bars	220	4	25	12	16	3	3.5	24	3				0021908115368
-Oreo Double Stuf Gluten Free Chocolate Sandwich Cookies	483	1.7	72.4	24.1	44.8	1.7	8.6	293	4	322 415 500	29		0044000072995
-Artesano Bakery Bread Brioche Style Hot Dog Buns	281	10.5	49.1	3.5	7	3.5	1.8	421	4	200 282 322 330	57		0070162958822
+Oreo Double Stuf Gluten Free Chocolate Sandwich Cookies	483	1.7	72.4	24.1	44.8	1.7	8.6	293	4	322 415 500	29		0044000072995	cookie:14.5
+Artesano Bakery Bread Brioche Style Hot Dog Buns	281	10.5	49.1	3.5	7	3.5	1.8	421	4	200 282 322 330	57		0070162958822	bun:57
 Dole Pineapple Orange Banana Juice	46	0.4	10.8	0	10.4			4	4	330	240		0048500206850
 Doritos Dinamita Simply NKD Chile Limón	536	7.1	64.3	28.6	3.6	3.6	3.6	500	4	330			0028400805148
-Specially Selected Brioche Hot Dog Buns	250	8.9	55.6	8.9	11.1	2.2	2.2	533	4	471	45		4099100000344
+Specially Selected Brioche Hot Dog Buns	250	8.9	55.6	8.9	11.1	2.2	2.2	533	4	471	45		4099100000344	bun:45
 Talenti Double Dark Chocolate Gelato	250	5.7	21.8	12.5	19.8	1.5	8	80	4	322 410 417	132		0186852000341
-Back to Nature Double Classic Creme Sandwich Cookies	529	2.9	67.6	26.5	44.1	2.9	8.8	294	4	322 500 503	34		0819898010394
+Back to Nature Double Classic Creme Sandwich Cookies	529	2.9	67.6	26.5	44.1	2.9	8.8	294	4	322 500 503	34		0819898010394	cookie:17
 Bouton d'Or Jus de citron bio	27	0.5	2	0.5	2	0.5	0.1	4	1		15		3250392222581
-Country Kitchen Fine cinnamon donuts	439	3.5	54.4	24.6	22.8	1.8	7	526	4	281 322 341 450 500	57		0073402353005
+Country Kitchen Fine cinnamon donuts	439	3.5	54.4	24.6	22.8	1.8	7	526	4	281 322 341 450 500	57		0073402353005	donut:57
 Grillon d'Or Krounchy too chocolat	437	9.7	65	13	21	8.5	4.6	28	3		40		3421557110214
 Primevère bio doux	495	0	0	55	0		14	160	4	322	10		3155251211419
 Dos Pinos Delight Yogurt batido Natural	43	4	8	0.2	7.2		0.2	45	-				7441001602641
@@ -471,67 +471,67 @@ Magnum Deluxe Double Chocolate	330	4	31	20	29	1.1	14	36	4	407 412 417 442 471 47
 Florelli Les Tartinables Tapenade d'Olives Vertes	235	1.4	0.9	25	0.5	2.4	3.8	1000	3	270 300 330			3760077533173
 Bouton d'or Noix de cajou grillées sans sel ajouté	620	20	23	48	6.2	6	8.8	8	3		30		3250391906673
 Dole 100% Orange Juice	47	0.7	11.1	0	9.3	0	0	8	1		450	1	0065400010981
-La Fourne Dorée Butter Brioche Loaf	351	8.8	56.1	10.5	14	1.8	7	474	4	1100 160a 471	57		0855381002057
+La Fourne Dorée Butter Brioche Loaf	351	8.8	56.1	10.5	14	1.8	7	474	4	1100 160a 471	57		0855381002057	brioche:398.6
 Nestle Nescafe Rich Double Filter	397	14.4	40.2	15.4		19.8		74	1				10071571
 Pierre Martinet Taboulé oriental à l' huile d'olive vierge extra	183	4.5	25	6.7	5.4	2.1	0.8	360	3	202			3281780054347
 President's Choice Phyllo Pastry Dough Sheets	302	9.4	62.3	1.9	3.8	1.9	0	441	4		53		0060383104757
-Yves Veggie Dogs	118	21.1	5.3	1.3	2.6	3.4	0.2	632	4	407	38		0060822060316
+Yves Veggie Dogs	118	21.1	5.3	1.3	2.6	3.4	0.2	632	4	407	38		0060822060316	weiner:38
 Dole Pineapple Tidbits packed in Pineapple Juice	70	1	17	0	16	1	0	0			125	1	0065250005311
 Dorset Cereals Really Nutty Raisin Muesli With Crunchy Cashews And Crispy Almond	382	10	56.7	11.7	16.7	6	1.7	33	1		110		0814930010080
 Dorset cereals Simply Fruity muesli	349	8.6	68.4	2.9	20.1	7.3	0.6	20	3	220 330	45		5018357012534
-Mid-Day Squares Cookie Dough	515	18.2	36.4	33.3	15.2	12.1	15.2	364	3		33		0877977000476
-Dai Pai Dong Instant 2 in 1 Milk Tea Powder	500	8.3	58.3	25	16.7	0	25	250	4	322 340 471 481 551	12		4891444305655
+Mid-Day Squares Cookie Dough	515	18.2	36.4	33.3	15.2	12.1	15.2	364	3		33		0877977000476	square:33
+Dai Pai Dong Instant 2 in 1 Milk Tea Powder	500	8.3	58.3	25	16.7	0	25	250	4	322 340 471 481 551	12		4891444305655	sachet:12
 Doritos Cheese Supreme Corn Chips	521	7.8	59.3	27	2.2	4.8	3	248	4	270 330	27		9310015241925
 Doritos Sauce sour cream	201	1.1	7.5	18	2.4	0.5	3.1	252	4	270 415	40		3168930166108
 Doritos White Cheddar Blanc Chips	520	8	60	28	2	4	3	580	4	270 330	50		0060410034132
-Doritos Zesty Cheese Flavoured Tortilla Chips	514	5.7	58.6	30	2.9	4.3	3.6	686	4	102 110 133 621 627 631	70		0060410048528
+Doritos Zesty Cheese Flavoured Tortilla Chips	514	5.7	58.6	30	2.9	4.3	3.6	686	4	102 110 133 621 627 631	70		0060410048528	package:70
 Dunkaroos Chocolate Cookies & Double Chocolate Frosting	429	3.6	64.3	16.1	39.3	3.6	8.9	250	4	202 322 330 435 450 481 500	28		0065633189676
 Halo Top Chocolate Chip Cookie Dough	80	3.7	14.4	2.1	6.4	2.1	1.1	90	4	322 410 412 414 422 500 968	188	1	0851041008001
 Merci! Beurre doux	744	0.6	0.8	82	0.8	0.5	59	12	2				3250393414510
 Nestlé Oh Hello Cookie Dough KitKat	541	5.4	62.2	29.7	51.4	2.7	16.2	68	4	1101 322 500	37		0059800749381
-So Delicious Cashew Milk Non Dairy Frozen Dessert Cinnamon Cookie Dough,	222	1.5	28.9	11.1	20.7	0.7	8.1	163	4	1400 410 412 414 500	135		0744473000685
+So Delicious Cashew Milk Non Dairy Frozen Dessert Cinnamon Cookie Dough,	222	1.5	28.9	11.1	20.7	0.7	8.1	163	4	1400 410 412 414 500	135		0744473000685	cup:180
 So Delicious Coconut Milk Non-Dairy Frozen Dessert Gluten Free Cookie Dough	176	1.1	22.9	8.5	17	0.5	6.4	80	4	160b 410 412 500	188	1	0744473270460
 Don Chante Corn tortillas	179	3.6	35.7	1.8	0	3.6	0	71	4	1100 210 216 218 280 338 412 466	28		0728028357462
 Doritos Mild Salsa	35	1.5	6.5	0.2	4.8	0.8	0.1	600	4		40		5000328697796
-Made With Local🩶 Double Chocolate Protein Nut-Butter Cookie	397	23.5	42.6	19.1	19.1	17.6	3.7	412	3		68		0628055507529
+Made With Local🩶 Double Chocolate Protein Nut-Butter Cookie	397	23.5	42.6	19.1	19.1	17.6	3.7	412	3		68		0628055507529	cookie:68
 Dollarama D gourmet Hazelnut Spread with Cocoa	100	1	11	6	9	1	2	0	4		20		0667888490783
 Doritos Late Night Fully Loaded Nachos	500	6	62	26	2	4	3		4	102 110 262 621	50		0060410077603
-Doritos Zesty Cheese Tortilla Chips	520	6	58	30	4	4	3	600	4	102 110 129 160b 270 330 621 627 631	50		0060410054444
-Gadoua Sesame hot dog buns	278	9.7	50	4.9	2.8		1.4	444	4	200 282 471 481	72		0056573000213
+Doritos Zesty Cheese Tortilla Chips	520	6	58	30	4	4	3	600	4	102 110 129 160b 270 330 621 627 631	50		0060410054444	chip:2.8
+Gadoua Sesame hot dog buns	278	9.7	50	4.9	2.8		1.4	444	4	200 282 471 481	72		0056573000213	petit pain:72
 Healthy Crunch • 🇨🇦Whole Living Kitchen Double Chocolate Granola Bars	375	12.5	58.3	14.6	8.3		4.2	146	4	406 422			0665081002147
 La fournee doree La Gâche Tranchée au sucre x 14 tranches	338	8	53	10	16	0	4.7	440	4	160a			3587220221509
 Aicha Double concentré de tomates	123	4.6	24	0.4	9	3	0.1	200	3				6111021026000
 Bouchard artisan bio Cheddar doux bio	400	23.3	3.3	30	0		20	467	3				0621511040011
 Connétable Sardines à l'Ancienne à l'Huile d'Olive vierge extra au Citron	221	22	0	15	0	0	3.3	400	3				3263670012323
 Elmlea 100 Per Cent Plant Alternative To Dairy Double Cream	292	0.6	2.3	31	1.3		22	43	4	160a 322 410 412 471 570	100		8719200208100
-Farmer's Market / Délices du Marché Double Chocolate Muffins	389	5.3	55.8	16.8	31.6	3.2	4.7	253	4	322 415	95		0061483001045
-Magnum Double caramel ice cream	278	3.3	28.9	17.8	24.4	1.1	12.2	67	4	160b 175 202 322 331 407 410 412	90	1	0058779597023
+Farmer's Market / Délices du Marché Double Chocolate Muffins	389	5.3	55.8	16.8	31.6	3.2	4.7	253	4	322 415	95		0061483001045	muffin:95
+Magnum Double caramel ice cream	278	3.3	28.9	17.8	24.4	1.1	12.2	67	4	160b 175 202 322 331 407 410 412	90	1	0058779597023	bar:90
 Nestlé KitKat Double Chocolate	486	5.4	64.9	24.3	51.4	2.7	13.5	176	4	1101 270 322 407 420 500	37		0059800748933
 Compliments Huile d'olive extra vierge	800	0	0	90	0	0	15	0	2			1	0055742542004
 Oatbox Barre d'avoine Double choco	333	8.3	66.7	8.3	16.7		0.2	62					0628055843740
-Western Family Thin & Crispy Pizza Double Cheese	245	11.6	30.3	8.4	2.6	1.9	4.5	387	4	1100	155		0062639377175
+Western Family Thin & Crispy Pizza Double Cheese	245	11.6	30.3	8.4	2.6	1.9	4.5	387	4	1100	155		0062639377175	pizza:310
 Bouton d'or Moutarde de Dijon 370 gr	149	7.1	2.6	11.8	2.2	2.3	0.8	2512	3	224 330			3250390008385
 Marque Repère Beurre de bretagne doux	743	0.7	0.6	82	0.6	0	55	40	2		15		3564700014516
-Doritos Cool Ranch	500	6	62	26	4	4	3	680	4	262 296 330 627 631	50		0060410054468
+Doritos Cool Ranch	500	6	62	26	4	4	3	680	4	262 296 330 627 631	50		0060410054468	chip:2.5
 Doritos Munchies	480	6	66	22	2	4	3	980	4	102 110 129 160b 270 330 621	50		0060410054826
-Doritos Ultimate Garlic Parmesan Tortilla Chips	500	8	62	26	2	4	3	520	4	270 330	50		0060410085585
+Doritos Ultimate Garlic Parmesan Tortilla Chips	500	8	62	26	2	4	3	520	4	270 330	50		0060410085585	ship:2.5
 Dorset cereals Fruit & nut mueslu crunch	406	11.5	60.9	11.4	19.2	6.8	1.7	40	4	220 322			5018357803866
-Mejicano Tortillas huile d’olive	325	4.8	34.3	17.9	0.8	3.4	2.7	2446	4	1100 202 282 297 412 450 501 510	68		0626114507008
+Mejicano Tortillas huile d’olive	325	4.8	34.3	17.9	0.8	3.4	2.7	2446	4	1100 202 282 297 412 450 501 510	68		0626114507008	tortilla:68
 Null Cheddar doux	400	23.3	6.7	30	0		26.7	500					0064786003419
-Ohh! Double Chocolate Snacking Bites	333	6.7	66.7	6.7	13.3	33.3	3.3	267	-		15		0628678725140
+Ohh! Double Chocolate Snacking Bites	333	6.7	66.7	6.7	13.3	33.3	3.3	267	-		15		0628678725140	piece:15
 Sans nom Jus d'orange fait de concentré sans pulpe pur à 100%	48	0.8	10.8	0.2	10.8	0	0	0	1		250	1	0060383692193
-Selection Hot Dog for toasting	267	8.9	51.1	3.3	4.4	2.2	0.4	333	-		45		0059749898478
+Selection Hot Dog for toasting	267	8.9	51.1	3.3	4.4	2.2	0.4	333	-		45		0059749898478	bun:45
 St-Guillaume Fromage Cheddar blanc doux	400	23.3	6.7	30	0		20	500	-				0064786104017
 Barre protéinée d'origine végétale	380	24	48	16	18		7		4	322 392			0859146006731
 Doritos Spicy Nacho Flavored Tortilla Chips	500	6	64	26	2	4	3	660	4	102 110 129 133 270 330 621 627 631			0060410054505
 Mastro, Huile D'olive Extra Vierge 1 L	867	0	0	93.3	0		13.3	0	2				0060085960149
 Mercadona Galletas María Dorada	443	7	71	14	20	2.2	1.4	393	4	223 322 500 503	6		8480000141323
-Pattes d'ours Bear Paws Birthday Cake	429	7.1	64.3	16.1	35.7		10.7	321	4	171 270 322	28		0063348005960
+Pattes d'ours Bear Paws Birthday Cake	429	7.1	64.3	16.1	35.7		10.7	321	4	171 270 322	28		0063348005960	pouch:28
 Starbucks Double shot Energy Drink Caramel	47	2.7	7.7	0.7	6.5	0	0.3	38	4	407 466 501 955	444	1	0098100100287
 Dora Raspberry Jam With Pectin	333	0.7	86.7	0	66.7	0	0	0	4	283			0064819210630
-Dorset Cereals Divine Maple Pecan Granola	455	13.6	52.3	20.5	10.2	8	3.4	28	-		88		0814930010660
-Farmers Market Old Fashioned Mini Donuts	417	3.3	56.7	20	35	1.7	11.7	367	-		60		0061483009232
-Coaticook Crème glacée à l'ancienne - double chocolat	104	2.4	14.4	7.2	12	0.5	2.8	40	4	202	188	1	0059263020119
+Dorset Cereals Divine Maple Pecan Granola	455	13.6	52.3	20.5	10.2	8	3.4	28	-		88		0814930010660	cup:88
+Farmers Market Old Fashioned Mini Donuts	417	3.3	56.7	20	35	1.7	11.7	367	-		60		0061483009232	donut:15
+Coaticook Crème glacée à l'ancienne - double chocolat	104	2.4	14.4	7.2	12	0.5	2.8	40	4	202	188	1	0059263020119	de tasse:250.7
 Dollarama Kettle Cooked Sea Salt & Vinegar Chips	520	6	52	32	2	4	4	740	-		50		0667888563319
 Huile d'Olive Vierge Extra Le Moulin Antonin	884	0	0	100	0	0	16	0	2		100		3770012239237
 Agropur Brie Normandie Double Crème	333	20	3.3	30	0		20	600	-				0067400611571
@@ -540,39 +540,39 @@ Ben & Jerry's Chocolate Chip Cookie Dough (Non Dairy)	224	1.6	31.2	10.4	20.8		6.
 Cheddar doux	367	26.7	0	30	0		20	567	4				0064912001739
 Dora Strawberry	167	0	40	0	26.7		0	0	-		500	1	0064819327291
 Doritos Original Munchies Snack Mix	480	6	66	22	2	4	3	980	-				0060410067826
-Doritos Ultimate Garlic Parm	500	8	62	26	2	4	3	520	-		50		0060410085554
-EntreMont Double Creme Brie	367	16.7	0	33.3	0	0	23.3	567	-		30		0023004118854
+Doritos Ultimate Garlic Parm	500	8	62	26	2	4	3	520	-		50		0060410085554	chip:2.5
+EntreMont Double Creme Brie	367	16.7	0	33.3	0	0	23.3	567	-		30		0023004118854	cube de:30
 Huile d'olive	120	0	0	14	0		2	0	2				0069413031285
 Irresistibles 100% Extra Vierge Huile d'olive pressée à froid	800	0	0	90	0		15	0	2				0059749871877
 Matteo’s Cookie Dough Sugar Free Syrup	0	0	0	0	0		0	668	-				0055848500151
 Pastene Filets de maquereaux dans l’huile d’olives	286	24	0	22	0		2	600	-				0066086092902
 Petit Quebec Très Doux - Very Mild Cheddar	300	26.7	0	23.3	0	0	13.3	700	-				06853020
 Selection Jus d'orange extra pulpe	44	0.4	10.4	0	8.4		0		-				0059749965262
-Super Premium Plus Chocolate Chip Cookie Dough	202	1.6	26.1	10.1	16	0.5	6.4	43	-		188	1	0062942005581
+Super Premium Plus Chocolate Chip Cookie Dough	202	1.6	26.1	10.1	16	0.5	6.4	43	-		188	1	0062942005581	pint:500
 Dare Pattes d'ours légumes et fruits	464	7.1	60.7	21.4	25	7.1	10.7	232	4				0063348002204
-Doritos Zesty Cheese	520	6	58	30	4	4	3	680	4	621	50		0060410076217
-Dose Ginger & TUMERIC	50	0	10	0.3	1.7	0	0.2	5	-		60	1	0859127001144
+Doritos Zesty Cheese	520	6	58	30	4	4	3	680	4	621	50		0060410076217	chip:2.8
+Dose Ginger & TUMERIC	50	0	10	0.3	1.7	0	0.2	5	-		60	1	0859127001144	bouteille:60
 Fournée dorée Crêpes épaisses pancakes	329	5.7	47.1	12.9	17.1	1.4	2.1	414	-		70		0855381002811
 Grillon d'Or Muesli Fruits	354	9.7	61	5.4	15	11	1.2	4	3				3421557108099
 Picard Frites à la patate douce	143	1.2	19	6.1	8.1	3.6	0.5	126	3		50		3270160509355
 Huile d'olive Bouteille 50cL	900	0	0	100	0	0	14	0	2			1	3256221712162
 McCain Frites de patate douce	161	2	24	5.5	14	3.5	0.4	118	4	100 1400 160c 415 450 500	100		8710438116281
 Au Pain Doré Origine Origine Chocolatine Butter	441	8.8	48.5	25	14.7	2.9	14.7	412	-		68		2066392005991
-Dare Ultimate Boston Cream Donut Inspired Cookies	487	5.1	69.2	23.1	35.9	2.6	12.8	282	-		39		0055653171706
-Farmers Market Golden Dore Cake	393	5.4	50	19.6	26.8	0	3.6	304	-		56		0061483012294
+Dare Ultimate Boston Cream Donut Inspired Cookies	487	5.1	69.2	23.1	35.9	2.6	12.8	282	-		39		0055653171706	cookie:19.5
+Farmers Market Golden Dore Cake	393	5.4	50	19.6	26.8	0	3.6	304	-		56		0061483012294	loaf:391.6
 Fruit D'Or Nordic Cranberry Juice 100%	32	0	8.4	0	4.4	0	0	2	-		250	1	0662166000111
 Irrésistible Cookie Dough & Brownies Ice Cream	136	1.6	16	6.4	12.8	0.5	4	52	-		188	1	0059749907293
 Kimchi nappa doux bio	44	2.2	8.9	0.2	2.2		0	889	-				0181927000066
-Lightlife Jumbo Smart Dogs Plant-Based Hot Dogs	145	18.4	5.3	4.6	2.6	0	0.7	895	-		76		0043454000233
+Lightlife Jumbo Smart Dogs Plant-Based Hot Dogs	145	18.4	5.3	4.6	2.6	0	0.7	895	-		76		0043454000233	wiener:76
 Mayonnaise a l'huile d'olive	333	1.3	6.7	40	0	0	3.3	633	-				0059749977937
-Taco Bell Cheesy Double Decker Taco Cravings Kit	277	7.2	36.1	12	3.6	2.4	3	1120	-		83		0068100907315
-Compliments Brioche Hot Dog Buns	292	10.4	52.1	5.2	10.4	2.1	1	500	-		48		0068820134367
+Taco Bell Cheesy Double Decker Taco Cravings Kit	277	7.2	36.1	12	3.6	2.4	3	1120	-		83		0068100907315	package:1000
+Compliments Brioche Hot Dog Buns	292	10.4	52.1	5.2	10.4	2.1	1	500	-		48		0068820134367	bun:48
 Thon pâle entier dans l’huile d’olive	250	25	1.9	15.4	1.9		2.9	327	-				0061362433400
 Dollarama Sweet Relish	100	0	20	0	20	0	0	933	-		15	1	0667888547319
-Doritos Simply White Cheddar Nacho	500	8	62	26	4	6	3	520	-		50		0060410087022
-Doritos Tangy Gold Sriracha	500	6	62	26	4	6	3	520	-		50		0060410079164
-Dose Ginger And Honey Shot	67	0	16.7	0.2	10	0	0	3	-		60	1	0628308590100
-Selection Powdered Donuts	375	5.4	50	16.1	25	1.8	4.5	500	-		56		0059749983389
+Doritos Simply White Cheddar Nacho	500	8	62	26	4	6	3	520	-		50		0060410087022	chip:2.5
+Doritos Tangy Gold Sriracha	500	6	62	26	4	6	3	520	-		50		0060410079164	chip:2.5
+Dose Ginger And Honey Shot	67	0	16.7	0.2	10	0	0	3	-		60	1	0628308590100	bottle:60
+Selection Powdered Donuts	375	5.4	50	16.1	25	1.8	4.5	500	-		56		0059749983389	mini donut:14
 Walmart's Fresh Market Glazed Donut	357	4.8	57.1	11.9	21.4	2.4	6	226	-		42		0627735270425
 Fanta Boisson rafraîchissante au jus d'orange avec sucre et édulcorants	27	0	6.5	0	6.5	0	0	0	4	160 202 412 950 955	250	1	5449000052179
 Criscu doré végétal	900	0	0	100	0		30	10	-				0196005387342
@@ -591,7 +591,7 @@ Grillon d'Or Chocolune	374	9.3	72	3.6	20	7.8	1.8	160	3		30		3421557500909
 Grenade High Protein Cookie Dough	346	35	31	13	2.3	4.5	6	160	4	1200 322 422 955 965	60		5060811382394
 Pâturages BEURRE TENDRE DOUX bq	753	0.7	0.9	83	0.7	0	54	40	2		12		3250390499749
 Les Mouettes d'Arvor Sardines à l'huile d'olive vierge extra et au citron	217	24	0.1	13	0.1	0	3.2	248	3				3365622024061
-Jammie Dodgers Raspberry Flavor Shortcake Cookies	429	5.6	66.7	13.9	28.9	2.2	6.7	217	4	160b 163 223 330 331 422 440 500 503	18		0072417143700
+Jammie Dodgers Raspberry Flavor Shortcake Cookies	429	5.6	66.7	13.9	28.9	2.2	6.7	217	4	160b 163 223 330 331 422 440 500 503	18		0072417143700	biscuit:18
 Robinsons Double Concentrate Orange Squash No Added Sugar	1	0	0	0	0		0	12	4	202 223 330 331 444 445 466 950 955		1	5010102114135
 Robinsons Double Concentrate Apple & Blackcurrant Squash No Added Sugar	18	0	2.4	0	2.4	0	0	100	4	163 202 223 296 330 331 466 950 955	25	1	5010102115491
 Grillon d'Or Choco crisp chocolat	377	8.3	77	3	18	5.2	1.5	8	3		30		3421557500848
@@ -609,86 +609,86 @@ St hubert omega 3 255 g doux	468	0	0	52	0		16	160	4	160a 322	10		3366321053321
 Innocent Jus d'orange avec pulpe	64	1.1	14	0	13	1.3	0	0	1		150	1	5038862160506
 Les Eaux Minérale D'Oulmès Ain Atlas	0	0	0	0	0	0	0	48	1		1000	1	6111035001710
 Ben & Jerry's The Tonight Dough	400	6	32.9	22	36	2	11	140	4	322 407 412 500	143		0076840485116
-Oreo Double Stuf	483	3.5	72.4	24.1	44.8	0	6.9	259	4	322 341 500	29		0044000029524
+Oreo Double Stuf	483	3.5	72.4	24.1	44.8	0	6.9	259	4	322 341 500	29		0044000029524	cookie:14.5
 Hak Dopertjes Met Worteltjes	49	2.2	7.8	0.2	3.1	3.6	0.1	84	3				8720600064104
-Pepperidge Farm Milano Double Milk Chocolate	464	7.1	60.7	25	32.1	3.6	14.3	143	4	322 500	28		0014100047438
+Pepperidge Farm Milano Double Milk Chocolate	464	7.1	60.7	25	32.1	3.6	14.3	143	4	322 500	28		0014100047438	cookie:14
 Rio Mare Thon huile d’olive	410	17	0	38	0	0	6.2	520	3		104		8004030381681
 VIP MIX D'Orge	314	8.3	55	0	13	29	0	44	-				6111250478441
 Walkers Pure Butter Scottie Dogs Shortbread	542	4.2	62.5	29.2	20.8	0	16.7	312	3		24		0039047018136
 Carapelli Spray huile d'olive	821	0	0	91	0	0	15	0	2			1	8002470033344
 Entenmanns Donut Holes Glazed	462	3.8	53.8	25	34.6	0	11.5	308			52		0072030959962
-Scooby-Doo! Baked Graham Cracker Snacks Cinnamon	433	6.7	73.3	13.3	30	3.3		411	4	322 500	30		0030100182016
-Tasty Baking Tastykake Powdered Mini Donuts	389	3.7	59.3	16.7	27.8	3.7	8.3	463	4	1400 160b 171 200 202 281 282 322 330 341 415 416 422 450 500 541	54		0025600007860
+Scooby-Doo! Baked Graham Cracker Snacks Cinnamon	433	6.7	73.3	13.3	30	3.3		411	4	322 500	30		0030100182016	cracker:3.3
+Tasty Baking Tastykake Powdered Mini Donuts	389	3.7	59.3	16.7	27.8	3.7	8.3	463	4	1400 160b 171 200 202 281 282 322 330 341 415 416 422 450 500 541	54		0025600007860	donut:13.5
 Aldi Riche en omega 3 doux	451	0.5	0.5	50	0.5	0	13	160	4	160 202 270 322 471			4068262049492
 Doritos Minis Cheese Supreme	521	7.8	59.3	27	2.2	4.8	3	607	4	110 150c 270 300 306 330 392 621 635	27		9310015259470
 Mélange de noix et d'olives	645	23.5	10.6	54.5	5.8	8.3	7.8	252	4	330 551	30		20353032
 Serramel Pure Honey from Portugal with Doser	304	0	82	0	81		0	0	2		21		5602132651256
 Bouton d'Or Tomates séchées marinées à l'huile	147	2.3	4.3	12	4.3	6.3	1.3	1816	3	300 330	40		3250391531318
 Doritos Mexican Beef Taco Chips	484	6.2	61	23	1.4	5.8	2.1	208	4	160c 300 306 330 392	30		5000328077833
-Oreo Stuf of Doom Chocolate Sandwich Cookies	483	3.4	69	20.7	41.4	3.4	8.6	414	4	102 129 133 322 500	29		0044000085452
+Oreo Stuf of Doom Chocolate Sandwich Cookies	483	3.4	69	20.7	41.4	3.4	8.6	414	4	102 129 133 322 500	29		0044000085452	cookie:14.5
 Oskroba Chleb żytni pełnoziarnisty z dodatkiem siemienia lnianego	227	6.9	33	5.4	2	9.5	0.4	440	3				5900340015342
 Picard 2 Dos De Cabillaud Façon Fish And Chips	153	14	7.5	7	1.5	0.9	0.7	348	4	450 500			3270160744824
 Artesano Potato Hot Dog Buns	281	8.8	54.4	3.5	7	3.5	0	439	4	322	57		0070162958761
-Built Puff Cookie Dough Chunk	364	34.1	43.2	8	18.2	0	5.7	227	4	322 415 420 422 428	44		0840229305582
+Built Puff Cookie Dough Chunk	364	34.1	43.2	8	18.2	0	5.7	227	4	322 415 420 422 428	44		0840229305582	bar:44
 Cadbury Double Decker	459	3.7	74.1	16.7	55.6	1.5	8.7	72	4	170 322 442 471 503	54		7622210106421
 Dole Yellow Cling Sliced Peaches	57	0.4	12.3	0	11.5	0.4		0	4	330	122		0038900030988
-Don Lee Farms Angus Choice Beef Patties	239	20.4	2.7	16.8			5.3	460	4		113		0087427442439
-Doritos Simply Nkd Cool Ranch Flavored	536	0	64.3	28.6	3.6	3.6	3.6	500	4	270 330	28		0028400794367
+Don Lee Farms Angus Choice Beef Patties	239	20.4	2.7	16.8			5.3	460	4		113		0087427442439	patty:113
+Doritos Simply Nkd Cool Ranch Flavored	536	0	64.3	28.6	3.6	3.6	3.6	500	4	270 330	28		0028400794367	chip:2.5
 Dot's Homestyle Pretzels Honey Mustard Seasoned Pretzel Twists	464	7.1	71.4	17.9	14.3	0	0	929	4	296 330 414	28		0855712008789
 Goodles Smokey Dokey Gooey Gouda Mac With A Touch Of Smoke Flavor	351	20.3	64.9	5.4	8.1	9.5	2.7	824	4	160b 270	74		0850031990203
 MUSH minis Double Chocolate Chip	400	22.9	40	17.1	20	5.7	8.6	243	4		35		0850064930139
 Marque Repère Douceur à base de vinaigre balsamique	233	0.7	55	0	44	0	0	52	4	415		1	3564700731857
 Mleczna Dolina Śmietana	189	2.7	4	18	4	0	12	0	1				5900820025991
-Naked Protein Double Berry	69	4.4	12	0.3	9.3	0.9	0	49	4	418	450		0082592631954
-Nestle Toll House Chocolate Chip Cookie Dough	474	5.3	57.9	21.1	36.8		10.5	447	4	500	19		0050000622313
+Naked Protein Double Berry	69	4.4	12	0.3	9.3	0.9	0	49	4	418	450		0082592631954	bottle:450
+Nestle Toll House Chocolate Chip Cookie Dough	474	5.3	57.9	21.1	36.8		10.5	447	4	500	19		0050000622313	cookie:19
 Oreo Double Stuffed Zero Sugar	414	3.4	69	24.1	0	10.3	6.9	293	4	1200 322 341 420 500 950 955 965	29		0044000087258
 Pilsbury Cookie dough monster	447	5.3	57.9	21.1	36.8	2.6	9.2	303	4	110 322 414 500 541 901 903 904	38		0018000137039
-Rokeby Protein Smoothie Double Espresso	68	7.1	6.4	1.5	5.9	0	1.1	24	4	407	425	1	9336243005030
+Rokeby Protein Smoothie Double Espresso	68	7.1	6.4	1.5	5.9	0	1.1	24	4	407	425	1	9336243005030	bottle:425
 Skippy P.b. Bites Double Peanut Butter	571	17.9	42.9	35.7	28.6	0	25	1	4	322 422	28		0037600305419
 Smartfood Doritos Nacho Cheese	571	7.1	46.4	39.3	3.6	7.1	7.1	714			28		0028400695688
 Tasti Chewy Muesli Squares Double Choc	404	7.5	56.4	13.2	13	9.8	4.2	87	4	1200 322 422 471 492	35		9403110066767
-True Story Organic Grass-fed Uncured Beef Hot Dogs	234	12.8	0	21.3			9.6	766	3		47		0850388872078
+True Story Organic Grass-fed Uncured Beef Hot Dogs	234	12.8	0	21.3			9.6	766	3		47		0850388872078	link:47
 Amanhecer Doce Frutos Silvestres	200	0.6	47.7	0.6	45.8	1.2	0	39			10		5601227016512
 Dole Pinapple Juice	54	0.4	12.5	0	10.8	0	0	2	1		240	1	0048500206836
 Doritos Taco Mega Size Corn Chips 218 g	124	1.7	14	6.4	0.5	1	0.5	200	4	330 621 631	25		8690624201659
-Doritos minis nacho cheese	536	7.1	64.3	25	0	3.6	3.6	607	4	102 110 129 270 330 621 627 631	28		0028400700016
+Doritos minis nacho cheese	536	7.1	64.3	25	0	3.6	3.6	607	4	102 110 129 270 330 621 627 631	28		0028400700016	chip:0.7
 Lorna Doone Shortbread Cookies	483	3.4	69	24.1	17.2	0	5.2	517	4	322 500	29		0019320016837
-Lärabar Double Chocolate Truffle	467	6.7	60	22.2	40	8.9	7.8	289	3		45		0021908129419
-Pillsbury Cookie Dough Chocolate Chip	500	2.6	63.2	21.1	39.5	1.3	9.2	355	4	322	38		0018000817788
-Quest Protein Bar, Chocolate Chip Cookie Dough	417	41.7	26.7	14.3	1.7	20	4.5	372	4	1200 322 422 955 968	60		0888849000036
-Sweet Loren's Chocolate Chunk Cookie Dough	429	3.6	64.3	17.9	35.7	3.6	8.9	232	4	500	28		0860485000182
-Dole Diced Pears In 100% Fruit Juice	80	0.9	19.5	0	15.9	1.8	0	4	4	330	113		0038900029005
-Ghirardelli Double Chocolate brownie mix	406	3.1	81.2	7.8	56.2	3.1	3.1	328	4	322 500	512		0041449300221
-Nabisco Lorna doone shortbread cookies	488	4.7	67.4	23.3	18.6	2.3	4.7	520	4	322 500	43		0044000013141
+Lärabar Double Chocolate Truffle	467	6.7	60	22.2	40	8.9	7.8	289	3		45		0021908129419	bar:45
+Pillsbury Cookie Dough Chocolate Chip	500	2.6	63.2	21.1	39.5	1.3	9.2	355	4	322	38		0018000817788	cookie:19
+Quest Protein Bar, Chocolate Chip Cookie Dough	417	41.7	26.7	14.3	1.7	20	4.5	372	4	1200 322 422 955 968	60		0888849000036	bar:60
+Sweet Loren's Chocolate Chunk Cookie Dough	429	3.6	64.3	17.9	35.7	3.6	8.9	232	4	500	28		0860485000182	cookie:28
+Dole Diced Pears In 100% Fruit Juice	80	0.9	19.5	0	15.9	1.8	0	4	4	330	113		0038900029005	container:113
+Ghirardelli Double Chocolate brownie mix	406	3.1	81.2	7.8	56.2	3.1	3.1	328	4	322 500	512		0041449300221	package:512
+Nabisco Lorna doone shortbread cookies	488	4.7	67.4	23.3	18.6	2.3	4.7	520	4	322 500	43		0044000013141	pack:43
 Florette Écrasé de pommes de terre patate douce	61	1.3	11	0.8	3.3	2.3	0.5	650	3		200		3422440009332
 ST HUBERT OMEGA 470 g doux	468	0	0	52	0	0	15	168	4	160a 322	10		3366321051877
 Dodoni Strained yoghurt 2% fat	68	9.5	2.9	2	2.9		1.2	75			100		5201168715217
-Donkey Sauces Organic Habanero Pepper Sauce	0	0	0	0	0	0	0	4000			5	1	0860821000111
-Doritos Late Night Loaded Taco Tortilla Chips	500	7.1	60.7	25	3.6	3.6	3.6	536	4	160c 262 621	28		0028400730679
+Donkey Sauces Organic Habanero Pepper Sauce	0	0	0	0	0	0	0	4000			5	1	0860821000111	tsp:5
+Doritos Late Night Loaded Taco Tortilla Chips	500	7.1	60.7	25	3.6	3.6	3.6	536	4	160c 262 621	28		0028400730679	chip:2.5
 Doritos Simply Nkd Nacho Cheese Flavor	536	7.1	64.3	25	3.6	3.6	3.6	536	4	270 330	28		0028400797344
 Dot's Snack Mix	500	7.1	67.9	21.4	3.6	3.6	1.8	1071	-		28		0015665001477
-Ghirardelli Double chocolate hot cocoa mix, double chocolate	375	4.2	91.7	4.2	79.2	8.3	2.1	143	4	322	24		0747599616990
+Ghirardelli Double chocolate hot cocoa mix, double chocolate	375	4.2	91.7	4.2	79.2	8.3	2.1	143	4	322	24		0747599616990	tbsp:12
 Go Macro Double Chocolate + Peanut Butter Chips	431	15.4	56.9	15.4	13.8	3.1	3.8	108	4		65		0853555006559
 Taureau aile doypack basmati citron 220g	141	2.8	27	2.3	0	0.6	0.2	124	4	322	220		3760341070687
-365 Whole Foods Market Uncured Grass-Fed Beef Hot Dogs	228	15.8	1.8	17.5	0	0	7.9	713	4	326	57		0099482470647
-Brownberry Hot Dog Buns	281	8.8	52.6	3.5	7	1.8	0	509	4	160b 322 330	57		0073410138755
-Everyday Dose Medium Roast Coffee+	278	55.6	11.1	0				222			9		0860012610563
-Foster Farms Corn Dogs	240	9.3	24	12	8	1.3	3.3	627	4	250 261 262 316 326	75		0075278950050
-Magnum Double Raspberry	256	3.3	27.8	16.7	20	2.2	11.1	44	4	202 322 330 407 410 412 415 471 476	90		0077567271051
+365 Whole Foods Market Uncured Grass-Fed Beef Hot Dogs	228	15.8	1.8	17.5	0	0	7.9	713	4	326	57		0099482470647	hot dog:57
+Brownberry Hot Dog Buns	281	8.8	52.6	3.5	7	1.8	0	509	4	160b 322 330	57		0073410138755	bun:57
+Everyday Dose Medium Roast Coffee+	278	55.6	11.1	0				222			9		0860012610563	tbsp:9
+Foster Farms Corn Dogs	240	9.3	24	12	8	1.3	3.3	627	4	250 261 262 316 326	75		0075278950050	corn dog:75
+Magnum Double Raspberry	256	3.3	27.8	16.7	20	2.2	11.1	44	4	202 322 330 407 410 412 415 471 476	90		0077567271051	bar:90
 Taureau aile doypack basmasti epices du monde 220g	132	2.6	25	2.3	0	0.6	0.2	160	4	322	220		3760341070670
-Dove Promises dark chocolate candy	531	6.2	59.4	31.2	46.9	6.2	18.8	0	4	322	32		0040000525363
-Magnum Double Chocolate Ice Cream Bars	355	2.6	36.8	22.4	30.3	2.6	15.8	53	4	150a 322 407 410 412 471	76		0077567132291
-Stella d'oro, breakfast treats cookies, original	429	4.8	71.4	11.9	28.6	0	4.8	333	4	102 110 282 322 500 503 541	21		0073510001959
-Baltimore Dominicana Ranchero liquid seasoning	36	0	7.1	0	0	0	0	3929	4	211 222 330 385 466 621	14		0787545005249
-Dole Pineapple Juice	54	0.4	13.3	0	13.3	0.4	0	6	1		240	1	0038900773687
+Dove Promises dark chocolate candy	531	6.2	59.4	31.2	46.9	6.2	18.8	0	4	322	32		0040000525363	piece:8
+Magnum Double Chocolate Ice Cream Bars	355	2.6	36.8	22.4	30.3	2.6	15.8	53	4	150a 322 407 410 412 471	76		0077567132291	bar:76
+Stella d'oro, breakfast treats cookies, original	429	4.8	71.4	11.9	28.6	0	4.8	333	4	102 110 282 322 500 503 541	21		0073510001959	cookie:21
+Baltimore Dominicana Ranchero liquid seasoning	36	0	7.1	0	0	0	0	3929	4	211 222 330 385 466 621	14		0787545005249	tbsp:14
+Dole Pineapple Juice	54	0.4	13.3	0	13.3	0.4	0	6	1		240	1	0038900773687	can:240
 Domaćica Multigrain	462	6.9	61	20	26	4.6	9.9	106	-				3850102006830
 Doritos Queso 85g	126	1.4	12	8	0.6	2.2	0.9	168	4	110 330 551 621 627 631			7790310984192
 Picard Purée de patate douce à la crème	72	0.9	11	2.1	5.8	2.3	1.4	148	3		150		3270160503148
-Dot’s Original Homestyle Pretzels	500	7.1	67.9	21.4	0	3.6	1.8	0	-		28		0015665000821
+Dot’s Original Homestyle Pretzels	500	7.1	67.9	21.4	0	3.6	1.8	0	-		28		0015665000821	package:28
 Amora Moutarde Douce Verre de Table 230g	198	5.2	5.7	16	4.4	2.1	1.1	1760	4	224 330 415	10		8720182462046
 Oreo cookies double stuf 1x26.7 oz	483	3.5	72.4	24.1	44.8	0	6.9	310	4	322 341 500	29		0044000053727
 Les Conserveries Marocaines Doha Joly	175	33	1	4.4	1	0	0.7	460	3		85		6111162000464
-Tasti Protein Muesli Bar Double Choc	394	20	56.6	11.1	17.1	10.3	3.1	171	-		35		9403110066729
+Tasti Protein Muesli Bar Double Choc	394	20	56.6	11.1	17.1	10.3	3.1	171	-		35		9403110066729	bar:35
 Vitasia Cheese Corn Dogs	282	11.1	26.7	14	3.9	2.5	5.5	1130	-		122		4335619161627
 Donzela Tonno All'olio Di Oliva	196	21	0.5	12	0.5		1.8	393	-		80		8000935165074
 Flora Margarine Végétale Doux	713	0.5	0.5	79	0.5		31	0	4	160 322			8719200271333
@@ -705,7 +705,7 @@ Grillon d'Or Krounchy sans gluten amande	446	9	66	15	18	6.2	1.8	16	3				34215571
 Bouton d'or Moutarde à l'ancienne 350 gr	142	7.2	3	9.8	1.7	6.6	0.7	2200	4	224 330			3250390115151
 Italians do it better Pesto alla Genovese 135g	578	5.5	1	61	0.3	0	9.9	1400	3	270 330			3760253400008
 Grana Padano râpé DOP au lait cru 29%mg	398	33	0	29	0	0	18	600	3	1105			3256224311096
-Carrefour Blanc de Dinde Doré au four	100	21	0.8	1.4	0.8		0.6	680	4	150a 250 301	100		3270190203636
+Carrefour Blanc de Dinde Doré au four	100	21	0.8	1.4	0.8		0.6	680	4	150a 250 301	100		3270190203636	slice:40
 Côte d'Or Praliné Noir	542	5.1	52	33	49	6.3	15	16	4	322	14		7622400013942
 St Michel Doonuts	453	5.7	54	25	31	1.1	4.5	132	4	322 422 503	30		3178530412697
 St hubert 41 doux	392	1.3	4.4	41	2		19	160	4	1422 160a 202 270 331 471 476	10		3366321054229
@@ -737,8 +737,8 @@ Carrefour Amande douceur	33	0.6	4.1	1.5	4	0.5	0.1	20	4			1	3560071468187
 Odyssee Filets de sardines à l'huile d'olive vierge extra	221	22.4	0.5	14.6	0.5	0.5	4	372	3		70		3250391324385
 Le Petit Basque Douceur de brebis vanille	140	4	12	8.3	9.1	0.5	5.8	40	4		100		3280241101507
 Doritos Tortillas chips Nacho cheese	478	6.8	61	22	3.7	5.5	2.2	356	4	150a 160b 270 300 306 330 392 635			3168930174219
-Pingo Doce Tortitas de grão-de-bico Com Sal	367	14	70	2.7	1.4	6.5	0.4	220	3		8		5607047019634
-Côte D’Or Chocolat Noisettes Entières	563	7.6	43	38	40	7.9	15	4	4	322	100		7622202284359
+Pingo Doce Tortitas de grão-de-bico Com Sal	367	14	70	2.7	1.4	6.5	0.4	220	3		8		5607047019634	tortita:7.9
+Côte D’Or Chocolat Noisettes Entières	563	7.6	43	38	40	7.9	15	4	4	322	100		7622202284359	bar:100
 La Tourangelle Huile d'olive vierge extra	120	0	0	13.3	0	0	2.1	0	3		750	1	3245270003741
 Auchan Huile d'olive vierge extra. Origine: Espagne	900	0.5	0.5	100	0.5	0.5	15	4	2			1	3596710463091
 Bouton d'or Chips Paysanne Nature	532	6.3	55	31	0.4	3.8	2.6	440	3		100		3250392868895
@@ -756,7 +756,7 @@ Cap Océan Prêt à poêler cabillaud MSC à l'huile d'olive et basilic - 200g -
 Robinson's Real fruit double strength orange & pineapple, concentrated soft	1	0	0	0	0		0	8	4	202 223 330 331 466 950 955	250	1	5010102243309
 Wikinger 8 Hot Dogs	209	13	1	17	0.5		6.1	800	4	250 300 331 450 451	100		4010142026253
 GreenVale Pizza dough	310	9.1	58.7	3.8	2.7	2.4	0.7	366	4	1510 202 300 341 450 500	86		4088600421612
-Heinz Berliner Doughnuts	40	1.7	7.5	0.2	1.3	0.5	0		4		205		5000157079015
+Heinz Berliner Doughnuts	40	1.7	7.5	0.2	1.3	0.5	0		4		205		5000157079015	can:205
 Tajine de légumes aux épices douces d'aucy 380g	63	1.9	7.1	2.4	5.1	2.7	0.5	232	4				3017800516959
 Galletas Artiach S.a.u Marbú Dorada 0% Azúcares Añadidos	422	6.5	65	17	0.7	4.3	1.7	356	4	223 304 306 500 503 965	6		8436048964622
 Biovillage Beurre doux bio 82% mg	744	0.7	0.9	82	0.9	0	57	40	2				3564707000895
@@ -786,7 +786,7 @@ Grillon d'Or Karé Noisette	437	12	59	15	17	9.3	2.2	48	4	322	100		3421557920820
 Picard Bol vapeur assaisonné au miel,l'huile d'olive 1,3%	65	1.4	10	1.7	3.7	2.3	0.2	124	3				3270160874781
 Petit Navire MIETTES DE THON à l'huile d'olive vierge extra	213	20.5	0	14.5	0	0	2.1	400	3				3019081236106
 Doritos Original Salted Corn Chips	512	8	62.7	24.3	1	5.5	2.7	434	3	300 306 330 392	27		9310015241949
-The Northern Dough Pizza dough original	205	7.1	39.4	1.3	0.1	3.4	0.2	559	4		220		5060291110029
+The Northern Dough Pizza dough original	205	7.1	39.4	1.3	0.1	3.4	0.2	559	4		220		5060291110029	dough ball:220
 Picard Crevettes purée de patate douce au paprika fumé légumes verts sauce	114	6.2	6.1	6.8	3.6	1.7	1.2	188	4	415	300		3270160864133
 Sauce aigre-douce Ayam™	190	0	46	0.5	46	0.2	0.3	1080	4	1422 330 415	10		9556041611121
 Melissokomiki Dodekanisou Melekouni	498	14.9	39.1	29.8	23.3	6.7	3.7	32	3		60		5204710062067
@@ -795,7 +795,7 @@ Beurre doux 82%mg, plaquette de 250g	743	0.7	0.6	82	0.6	0	55	16	2				32562226468
 Côte d'Or Chocolat noir Pâte d'amande	464	6	58	22	54	4.8	7	0	4	1103 322 420	25		7622300311902
 Dorolina Gnocchi aux pommes de terre	154	3.6	33	0.3	0.3	2.2	0.1	393	4	270 330	100		3701002402447
 Aicha Double Concentré De Tomates 140 G	117	4.6	23.7	0.4	9	3	0	200	1				6111021022002
-Asda Tomato Purée Double Concentrate	80	4.4	13	0.5	13	3	0	47	1		100		5051413575994
+Asda Tomato Purée Double Concentrate	80	4.4	13	0.5	13	3	0	47	1		100		5051413575994	tsp:100
 Knorr Soupe Liquide Douceur de Potiron Chataigne	28	0.6	4.6	0.6	1.9	0.8	0.4	216	4		250		8712100760273
 La Fournée dorée 6 Petits Chinois	286	8	47	6.9	13		0.9	400	4	160a 282 415 471	50		3587221125271
 Mulino Bianco Fette Malto d'Orzo	398	11	73.2	6.2	11	5.7	1.3	320	4				8076809512084
@@ -836,7 +836,7 @@ Elle & Vire Le Beurre Lidl 82% MG Doux	744	0.7	0.8	82	0.8	0	57	20	2		10		3451790
 Grillon d'Or Ka'ré chocolat noisette	423	8.4	65	13	28	6.4	2.4	252	4	322			3421557500985
 LIDL Milbona Parmigiano Reggiano DOP Râpé	402	32.4	0	29.7	0	0	19.6	652	3		10		4056489616443
 Le Petit Basque Douceur de brebis, citron	151	4.5	12	9.3	9.6		6.5	40	4		100		3280241101101
-Barbera & Figli Frantoia huile d'olive	840	0	0	92	0	0	13	0	2		15	1	8002591301049
+Barbera & Figli Frantoia huile d'olive	840	0	0	92	0	0	13	0	2		15	1	8002591301049	tbsp:15
 Doves Farm Rye Wholemeal Flour Organic	330	6.3	66	1.6	1.2	14	0.3	12	1		100		5011766010054
 Fou D'o Eau minérale pétillante Citron	0	0	0	0	0	0	0	4	4			1	2006050061273
 Hugo Le cornichon français aigre-doux	36	1	5	0.5	4.5	2	0.5	760	4	100			3217450007009
@@ -851,39 +851,39 @@ Lesieur Huile d’olive vierge	900	0	0	100	0	0	15	0	2			1	3265470162161
 Sainsbury's Tomato Puree Double Concentrate	96	4.4	17.1	0.5	13.6	2.6	0.1	152	1		16		01215380
 All real Cashew Cookie Dough	365	33.3	26.7	11.7	20	15	3.3	67	4		60		0850039016011
 Doritos Salsa douce	35	1.4	6.6	0.2	4.7	0.7	0.1	600	4		40		3168930166078
-La Doria Ratatouille	42	0.9	4.2	1.8	3.9	2.7	0.1	196	4		390		5010793375754
+La Doria Ratatouille	42	0.9	4.2	1.8	3.9	2.7	0.1	196	4		390		5010793375754	can:390
 Robinsons Double strength apple and blackcurrant	2	0	0	0	0	0	0	12	4	223 296 330 331 466 950 955			5010102242852
 Bettergoods Greek Yogurt Pineapple Upside Down Cake	118	4.1	15.3	4.7	13.5	0	2.9	62	4	338 440	170		0194346194001
-Cheez-It Double cheese snack mix	464	10.7	64.3	21.4	3.6	3.6	3.6	1357	4	102 110 270 322 327 330 500 503 621 627 631	28		0024100493845
+Cheez-It Double cheese snack mix	464	10.7	64.3	21.4	3.6	3.6	3.6	1357	4	102 110 270 322 327 330 500 503 621 627 631	28		0024100493845	cup:56
 Farmer's Market Sweet Potato Puree / Puree De Patates Douces	80	1.6	17.6	0	5.6	2.4		36	3		125		0638882002036
-Halo Top Chocolate Chip Cookie Dough Light Ice Cream	136	6.8	28.4	3.4	12.5	6.8	1.7	119	4	322 422 460 466 471 500 960 968	88		0858089003142
-Keto Pint Chocalate chip cookie dough	211	5.2	5.9	17.4	2.6	5.6	10	148	4	322 410 412 960	270		0860000268738
-Little Debbie Mini Powdered Donuts	434	5.7	54.7	22.6	28.3		11.3	396	4	100 1400 171 200 202 282 322 330 412 416 422 450 466 471 500 541	53		0024300044311
+Halo Top Chocolate Chip Cookie Dough Light Ice Cream	136	6.8	28.4	3.4	12.5	6.8	1.7	119	4	322 422 460 466 471 500 960 968	88		0858089003142	cup:132
+Keto Pint Chocalate chip cookie dough	211	5.2	5.9	17.4	2.6	5.6	10	148	4	322 410 412 960	270		0860000268738	pint:270
+Little Debbie Mini Powdered Donuts	434	5.7	54.7	22.6	28.3		11.3	396	4	100 1400 171 200 202 282 322 330 412 416 422 450 466 471 500 541	53		0024300044311	donut:13.2
 Trader Joe’s Double Chocolate Croissants	400	7.1	42.4	22.4	12.9	2.4	14.1	294	4	1510 322	85		00758192
 Dobele Whole-grain Oat flakes	363	14.1	54.1	7	1.1	13.5	0.9	10	1		100		4750020043292
 Dole Mandarin Oranges	31	0.8	7.8	0	3.9	0.8	0	0	4	330	113		0038900042714
 Dolciando Ruotelle con cacao magro	396	6.6	58	15	45	1.5	6.9	216	4	322 450 471 500			8017596141514
 Goodles Down The Hatch	373	18.7	62.7	5.3	6.7	9.3	2	760	4	270 410	75		0850031990098
-Hostess Ding Dongs Chocolate Cake with creamy filling	431	2.8	58.3	22.2	41.7	2.8	13.9	389	4	200 202 235 322 341 415 422 435 450 466 471 481 500	36		0888109110611
+Hostess Ding Dongs Chocolate Cake with creamy filling	431	2.8	58.3	22.2	41.7	2.8	13.9	389	4	200 202 235 322 341 415 422 435 450 466 471 481 500	36		0888109110611	cakes:36
 Khetika Idli & Dosa Batter	139	1.7	29.3	1.6	0	1.9	0.6	142	3				8906156483259
-Let's Do...Organic Organic Cornstarch	375	0	87.5	0	0	0	0	0	3		8		0043182005296
+Let's Do...Organic Organic Cornstarch	375	0	87.5	0	0	0	0	0	3		8		0043182005296	tbsp:8
 Lidl 9 Mini Donut Zucchero E Cannella	388	8.4	43.6	19.5	14.4	2.4	9.6	456	4	450 471 481 500	18		4056489268307
-Nabisco Oreo Sandwiches Oreo Double Stuff Cookies Snack Pack	483	3.5	72.4	24.1	44.8	0	8.6	310	4	341 500	29		0044000060718
-A Dozen Cousins Cuban Black Beans	100	5.4	16.9	0.8	0.8	3.8	0	292	3		130		0812446030004
-A dozen cousins Rice cooked and bone broth	155	4.9	28.8	1.8	0	0.9	0	221	3		226		0812446030127
+Nabisco Oreo Sandwiches Oreo Double Stuff Cookies Snack Pack	483	3.5	72.4	24.1	44.8	0	8.6	310	4	341 500	29		0044000060718	cookie:14.5
+A Dozen Cousins Cuban Black Beans	100	5.4	16.9	0.8	0.8	3.8	0	292	3		130		0812446030004	cup:260
+A dozen cousins Rice cooked and bone broth	155	4.9	28.8	1.8	0	0.9	0	221	3		226		0812446030127	package:226
 Ben & Jerry's Cookie Dough Ice Cream Bar	339	5.1	37.3	20.3	28.8	1.7	13.6	68	4	322 407 410 412 500	59		0076840004546
 Cheez-It SNAP'd DOUBLE CHEESE baked snacks	500	6.7	64	25	3	4	3.3	0	4	100 160c 270 322 330	30		5053990177653
 Chocolame Bolo à Colher Brownie & Doce de Leite	364	7	53.3	13.9	47	1.3	4.2	0	4	170 202 281			5602017199378
 Chocolate Chip Cookie Dough oats overnight shake	377	24.6	55.7	8.2	13.1	8.2	1.6	574	4		61		0810090751184
-Dole Packaged Yellow Cling Diced Peaches In Water Sweetened With Monk Fruit	22	0.9	5.3	0	4.4	0.9	0	0	4	330	113		0038900029197
+Dole Packaged Yellow Cling Diced Peaches In Water Sweetened With Monk Fruit	22	0.9	5.3	0	4.4	0.9	0	0	4	330	113		0038900029197	cup:113
 Dole Pineapple chunks in juice	52	0.8	12	0.8	12	1.1	0.8	4	1		122		0038900014759
 Dole Strawberry Lemonade	46	0	11.7	0	11.7			67	4	129 202 212 330 331 385 414 452	240	1	0012000064500
 Donkey Brands Tortilla Chips	464	7.1	71.4	17.9	0	7.1	1.8	0	-				0894346001155
 Doritos Dinamita Chile Limón Rolled Tortilla Chips	536	7.1	64.3	28.6	0	3.6	3.6	679			28		0028400770644
 Dorset Cereals Berry Granola	454	10.3	63.3	17.6	17.2	5.7	2.1	12	4				5018357804788
 Dove Dark Chocolate	539	4.9	61.3	31.9	46.6	7.4	19.6	0	4	322	41		0040000459859
-Elevation Protein Meal Bars Double Chocolate	378	26.7	46.7	11.1	26.7	17.8	8.9	400	4	322 392 422	45		4099100116298
-Entenmanns Apple Cider Donut	451	3.9	56.9	23.5	37.3	2	13.7	333	4	202 296 341 406 410 412 415 450 452 466 500 520 541	51		0072030960470
+Elevation Protein Meal Bars Double Chocolate	378	26.7	46.7	11.1	26.7	17.8	8.9	400	4	322 392 422	45		4099100116298	bar:45
+Entenmanns Apple Cider Donut	451	3.9	56.9	23.5	37.3	2	13.7	333	4	202 296 341 406 410 412 415 450 452 466 500 520 541	51		0072030960470	donut:51
 Great Value Mini Corn Dogs	237	9.2	27.6	11.8	7.9	0	3.3	803	4	160c 250 316 322 327	76		0078742361659
 Gut&Günstig Monster Doppel Kekse	469	5.2	67	19	31	3.3	11	132	4	322 500 503	100		4311501660799
 Like air Drizzled rice cakes cookie dough	429	3.6	75	14.3	9	0	1	0	4	466	28		0810198540635
@@ -891,97 +891,97 @@ Lärabar Chocolate Chip Cookie Dough	489	8.9	55.6	26.7	35.6	6.7	7.8	133	3		45		0
 Marks & Spencer Double Chocolate Mini Bites	469	5.8	59.1	24	46	2.1	15	92	4	322 450 471 500	20		00332408
 Mid-Day Squares Chocolate cookie dough bar	515	18.2	33.3	36.4	15.2	12.1	18.2	318	3		33		0877977000209
 Motor City Pizza Double Pepperoni Detroit-Style Deep Dish Pizza	281	12.6	25.2	14.1	2.2	1.5	5.9	615	4	160a 160c 250 281 330 460 466 575	135		0870375005074
-Mush Double Chocolate Chip Refrigerated Protein Bar	400	23.1	36.9	18.5	20	6.2	7.7	185	4		65		0850064930023
+Mush Double Chocolate Chip Refrigerated Protein Bar	400	23.1	36.9	18.5	20	6.2	7.7	185	4		65		0850064930023	bar:65
 Petit Navire Thon entier filet d’huile d’olive	180	28	0	7.6	0	0	1.2	360	3				3019089045953
 Savoritz Sour dough pita crackers	464	13.3	70	11.7	3.3	3.3	0	600	3		30		4061459366990
-Simple Truth Uncured beef hot dogs	255	14.9	2.1	21.3	2.1	0	9.6	894	4		47		0011110016461
-Starbucks Double shot Energy - Zero Sugar	20	2.3	1.6	0.7	0	0.5	0.5	15			443	1	0098100101277
-Super Donut	339	8.1	43.5	16.1	21	1.6	6.5	403	4	160b 322 341 415 450 471 541	62		0091464260017
-Walmart White Hot Dog Buns	250	7.7	51.3	2.6	7.7	2.6		410	4	282 300 322 341 471 472e 517	39		0078742097282
-Applegate Organics The Great Organic Uncured Turkey Hot Dog	133	14.9	2.1	6.4	0	0	2.1	1000	3		47		0025317775229
-Cheez-It SNAP'D Double Cheese	500	6.7	63.3	26.7	3.3	3.3	5	833	4		30		0024100114412
-Dole Diced Peaches	53	0.9	12.4	0	11.5	0.9	0	0	4	330	113		0038900029708
+Simple Truth Uncured beef hot dogs	255	14.9	2.1	21.3	2.1	0	9.6	894	4		47		0011110016461	hotdog:47
+Starbucks Double shot Energy - Zero Sugar	20	2.3	1.6	0.7	0	0.5	0.5	15			443	1	0098100101277	can:443
+Super Donut	339	8.1	43.5	16.1	21	1.6	6.5	403	4	160b 322 341 415 450 471 541	62		0091464260017	donut:62
+Walmart White Hot Dog Buns	250	7.7	51.3	2.6	7.7	2.6		410	4	282 300 322 341 471 472e 517	39		0078742097282	bun:39
+Applegate Organics The Great Organic Uncured Turkey Hot Dog	133	14.9	2.1	6.4	0	0	2.1	1000	3		47		0025317775229	hot dog:47
+Cheez-It SNAP'D Double Cheese	500	6.7	63.3	26.7	3.3	3.3	5	833	4		30		0024100114412	crisp:1.5
+Dole Diced Peaches	53	0.9	12.4	0	11.5	0.9	0	0	4	330	113		0038900029708	container:113
 Dole Peaches & Creme	89	0	16.3	2.4	12.2	0.7	1.8	12	4	160a 330 338 407 410	123		0038900030117
-Doritos Spicy Sweet Chili Tortilla Chips	536	7.1	64.3	25	3.6	3.6	3.6	679	4	150c 262 296 621 627 631	28		0028400707633
+Doritos Spicy Sweet Chili Tortilla Chips	536	7.1	64.3	25	3.6	3.6	3.6	679	4	150c 262 296 621 627 631	28		0028400707633	chip:2.3
 H-E-B Beef Uncured Hot Dogs	310	14.3	2.4	26.2	2.4	0	10.7	690	4	270			0041220089017
-Halo Top Chocolate Chip Cookie Dought Pops	145	6.4	25.5	5.5	10.9	6.4	2.3	96	4	422 968	110		0857895008013
+Halo Top Chocolate Chip Cookie Dought Pops	145	6.4	25.5	5.5	10.9	6.4	2.3	96	4	422 968	110		0857895008013	pop:36.7
 Kirkland Signature Beef Hot Dogs	298	14	3.5	26.3	1.8	0	10.5	1018	4	251 262 316 325	57		0096619447817
-One Chocolate Chip Cookie Dough	367	33.3	40	11.7	1.7	10	8.3	233	4	322 422 955 965	60		0788434108812
+One Chocolate Chip Cookie Dough	367	33.3	40	11.7	1.7	10	8.3	233	4	322 422 955 965	60		0788434108812	bar:60
 So Delicious Dairy Free Cookie Dough Ice Cream	241	0.9	32.1	12.5	23.2	0	8.9	107	4	270 322 410 412 500	112		0744473470464
-Tastykake Frosted Mini Donuts	452	4.8	56.5	24.2	30.6	3.2	16.1	371	4	1400 160b 200 202 281 322 341 401 412 415 416 450 471 481 541 570	62		0025600007877
+Tastykake Frosted Mini Donuts	452	4.8	56.5	24.2	30.6	3.2	16.1	371	4	1400 160b 200 202 281 322 341 401 412 415 416 450 471 481 541 570	62		0025600007877	donut:15.5
 Dole Crushed Pineapple	51	0.7	12.1	0	10.7	0.7	0	8	1		122		0038900006136
 Dole Mandarin Oranges in Light Syrup	89	0.7	20.3	0	16.3	0.8			3	330	123		0038900042059
 Dole Peach In Strawberry Flavour Jelly	72	0	19.5	0	17.9	0.8		24	4	296 297 331 407 410	123		0038900030322
-Domino Light Brown Sugar	375	0	100	0	100	0	0	0	2		8		0049200908532
-Hostess Donettes	471	3.5	60	23.5	34.6	1.4	12.5	376	4	1400 202 235 322 330 412 416 422 450 466 471 500 541	85		0888109050047
-Pingo Doce Lata de Atum (Natural)	108	26	0	0.5	0	0	0.2	300	3		100		5607047002551
-Morrisons the Best Dominican Republic Dark Chocolate	620	8.5	26.5	50.5	20.5	11	31.5		4	322	20		5010525126500
+Domino Light Brown Sugar	375	0	100	0	100	0	0	0	2		8		0049200908532	tsp:4
+Hostess Donettes	471	3.5	60	23.5	34.6	1.4	12.5	376	4	1400 202 235 322 330 412 416 422 450 466 471 500 541	85		0888109050047	donut:14.2
+Pingo Doce Lata de Atum (Natural)	108	26	0	0.5	0	0	0.2	300	3		100		5607047002551	n the same day:100
+Morrisons the Best Dominican Republic Dark Chocolate	620	8.5	26.5	50.5	20.5	11	31.5		4	322	20		5010525126500	piece:10
 Pingo Doce Pétalas Crocantes Caramelo Salgado	534	6.9	58	30	49	2.5	18	1000	4	170			5607047020135
 Sun quench Cherries & Berries Squash DOUBLE STRENGTH. NO ADDED SUGAR	1	0	0.2	0	0.2	0	0	12	4	202 223 296 330 331 950 955			4061462462887
-A Dozen Cousins Rice Cooked In Bone Broth Spanish Yellow Rice	199	4.9	40.3	0.9	0.4	0.4	0	270			140		0812446030141
-Annie's Gluten Free Double Chocolate Chip Granola Bars	393	3.6	71.4	10.7	25	10.7	5.4	143	4	306 322	28		0013562224609
-Applegate Natural uncured turkey hot dog, uncured turkey	149	14.9	0	7.5	0	0	1.1	957	3		47		0025317775205
-Barebells Protein Bar Chocolate Dough	364	36.4	36.4	12.7	3.3	10	11.6	496	4	1200 322 422 955 965	55		0850000429628
-Ben & Jerry's Chocolate Chip Cookie Dough	246	1.4	39.9	9.4	23.9	0.7	7.2	29	4	100 322 407 412	138		0076840001743
-Clif BUILDERS PROTEIN + CAFFEINE Chocolate Chip Cookie Dough	426	29.4	42.6	14.7	26.5	2.9	8.8	353	4	322 422	68		0722252443007
+A Dozen Cousins Rice Cooked In Bone Broth Spanish Yellow Rice	199	4.9	40.3	0.9	0.4	0.4	0	270			140		0812446030141	cup:140
+Annie's Gluten Free Double Chocolate Chip Granola Bars	393	3.6	71.4	10.7	25	10.7	5.4	143	4	306 322	28		0013562224609	bar:28
+Applegate Natural uncured turkey hot dog, uncured turkey	149	14.9	0	7.5	0	0	1.1	957	3		47		0025317775205	hot dog:47
+Barebells Protein Bar Chocolate Dough	364	36.4	36.4	12.7	3.3	10	11.6	496	4	1200 322 422 955 965	55		0850000429628	bar:55
+Ben & Jerry's Chocolate Chip Cookie Dough	246	1.4	39.9	9.4	23.9	0.7	7.2	29	4	100 322 407 412	138		0076840001743	cup:206
+Clif BUILDERS PROTEIN + CAFFEINE Chocolate Chip Cookie Dough	426	29.4	42.6	14.7	26.5	2.9	8.8	353	4	322 422	68		0722252443007	bar:68
 Dollar FOLLÁIN BREAKFAST TOPPER Spoonfuls	129	0.7	28	0.9	26	3	0.3	8	4	440	100		5099682005040
-Don Lee Farms Plant-based chipotle black bean burger	239	6.2	32.7	9.7	2.6	4.4	1.8	487			113		0087427438135
-Donkey Brands Donkey authentic tortilla chips	464	7.1	71.4	17.9		7.1	1.8	125	3		28		0894346001162
+Don Lee Farms Plant-based chipotle black bean burger	239	6.2	32.7	9.7	2.6	4.4	1.8	487			113		0087427438135	burger:113
+Donkey Brands Donkey authentic tortilla chips	464	7.1	71.4	17.9		7.1	1.8	125	3		28		0894346001162	chip:2.3
 Doritos Flamin' Hot Nacho	536	7.1	60.7	28.6	3.6	3.6	3.6	679	4	102 110 129 270 330 621 627 631	28		0028400516440
-Duchess Powdered Sugar Donuts	447	3.5	58.8	22.4	31.8	1.2	10.6	471	4	160b 171 200 202 235 282 322 330 412 416 422 450 466 471 500 541	85		0070953891031
+Duchess Powdered Sugar Donuts	447	3.5	58.8	22.4	31.8	1.2	10.6	471	4	160b 171 200 202 235 282 322 330 412 416 422 450 466 471 500 541	85		0070953891031	donut:14.2
 Entenmann's Classic 8 Pumpkin Mini Donuts	431	3.9	56.9	21.6	35.3	0	9.8	186	-		51		0072030960500
 FritoLay Doritos Cool Ranch	536	6.7	61.8	26.9	5.4	5.4	3.4	551	4	102 129 133 262 296 330 621 627 631	74		0028400770569
-Old fashioned Mini donuts Hostess 3.59	446	3.6	58.9	21.4	37.5	1.8	12.5	304	4	200 202 235 322 341 406 422 450 471 500 575	56		0888109254650
+Old fashioned Mini donuts Hostess 3.59	446	3.6	58.9	21.4	37.5	1.8	12.5	304	4	200 202 235 322 341 406 422 450 471 500 575	56		0888109254650	donut:18.7
 Protein Pints Cookie Dough	178	11.1	8.9	11.1	5.6		5.6	211	4	322 412	90		0850067366010
 Bon Appetit Strawberry Cheese Cake Donuts	420	5	55	20	34	1	14	390	4	129 1520 160a 200 202 211 270 281 322 330 331 414 415 422 450 471 481 500 541 570			0035751118346
-Breakstone's Cottage Doubles Pineapple Small Curd	98	9.8	10.5	1.5	8.3	0	0.4	301	4	202 330	133		0021000008605
-Castleberry's Hot dog chili sauce	83	3.3	10	3.3	0	3.3	1.7	433	4	150c 160c 621	30		0030300001025
-Cattleman's Cut Double Smoked Smoked Sausages	500	25	7.1	39.3			16.1	1429	4	250 316	28		0044900302857
-Dole Fruit bowl variety	53	0.9	13.3	0	11.5	0.9	0	0	4	330	113		0038900773991
+Breakstone's Cottage Doubles Pineapple Small Curd	98	9.8	10.5	1.5	8.3	0	0.4	301	4	202 330	133		0021000008605	container:133
+Castleberry's Hot dog chili sauce	83	3.3	10	3.3	0	3.3	1.7	433	4	150c 160c 621	30		0030300001025	tbsp:15
+Cattleman's Cut Double Smoked Smoked Sausages	500	25	7.1	39.3			16.1	1429	4	250 316	28		0044900302857	piece:14
+Dole Fruit bowl variety	53	0.9	13.3	0	11.5	0.9	0	0	4	330	113		0038900773991	cup:113
 Doritos Classic mix	50	0	12.5	0	11.7		0		-				0028400062411
-Double Date Premium Medjool Dates	275	2.5	75	0	62.5	7.5	0	0	1		40		0851758007137
-Entenmann's Rich Frosted Donuts	492	3.4	45.8	32.2	27.1	1.7	20.3	373	4	160a 202 322 410 412 415 422 435 450 466 471 492 500 521 541	59		0072030000183
-Entenmann's Softees variety donuts	457	4.3	52.2	23.9	26.1	0	10.9	413	4	160a 202 322 410 415 422 450 466 471 475 500 521 541	46		0072030011080
-Francisco Seeded gourmet hot dog rolls	288	9.1	50	5.3	3	1.5	0.8	515	4	282 322 330 341 472e	66		0073040002099
+Double Date Premium Medjool Dates	275	2.5	75	0	62.5	7.5	0	0	1		40		0851758007137	date:20
+Entenmann's Rich Frosted Donuts	492	3.4	45.8	32.2	27.1	1.7	20.3	373	4	160a 202 322 410 412 415 422 435 450 466 471 492 500 521 541	59		0072030000183	donut:59
+Entenmann's Softees variety donuts	457	4.3	52.2	23.9	26.1	0	10.9	413	4	160a 202 322 410 415 422 450 466 471 475 500 521 541	46		0072030011080	donut:46
+Francisco Seeded gourmet hot dog rolls	288	9.1	50	5.3	3	1.5	0.8	515	4	282 322 330 341 472e	66		0073040002099	bun:66
 H-E-B Organics Organics Peanut Butter Dots Cereal	421	7.9	78.9	7.9	26.3	2.6	1.3	789		500			0041220968930
-Oreo Double Stuf Chocolate Sandwich Cookies	483	0	72.4	24.1	44.8	0	8.6	310	4	322 341 500	29		0044000060794
-St Pierre 6 Brioche Hot Dog Rolls	333	8.9	53.3	10	11.1	2.2	2.2	533	4	471	45		0811669020304
+Oreo Double Stuf Chocolate Sandwich Cookies	483	0	72.4	24.1	44.8	0	8.6	310	4	322 341 500	29		0044000060794	cookie:14.5
+St Pierre 6 Brioche Hot Dog Rolls	333	8.9	53.3	10	11.1	2.2	2.2	533	4	471	45		0811669020304	roll:45
 Suja Organic Mighty Dozen	25	0.4	5.9	0	5.1			21	1		237	1	0854208005967
-Sweet Loren's Sugar Cookie Dough	393	3.6	64.3	17.9	32.1	3.6	8.9	179	4	500	28		0865458000121
-Baltimore Dominicana S. A Baldom, Ranchero, Liquid Seasoning, Original	36	0	7.1	0	0	0	0	3929	4	211 222 330 385 466 621	14		0787545005232
-Dollar Only Wholesale Blend Of Corn Syrup & Pure Honey	286	0	81	0	76.2	0	0	0	2		21		0876274000011
+Sweet Loren's Sugar Cookie Dough	393	3.6	64.3	17.9	32.1	3.6	8.9	179	4	500	28		0865458000121	cookie:28
+Baltimore Dominicana S. A Baldom, Ranchero, Liquid Seasoning, Original	36	0	7.1	0	0	0	0	3929	4	211 222 330 385 466 621	14		0787545005232	tbsp:14
+Dollar Only Wholesale Blend Of Corn Syrup & Pure Honey	286	0	81	0	76.2	0	0	0	2		21		0876274000011	tbsp:21
 Doritos Collisions Tangy Pickle Cool Ranch	536	7.1	64.3	25	3.6	3.6	3.6	679	4	102 129 133 262 296 330 414 621 627 631	28		0028400725217
-Franz Hot Dog Buns	271	8.3	50	3.1	6.2	2.1	0	479	4	282 300 341 471 481 516 517	48		0072220001815
-Hostess Donettes Crunch Mini Donuts	448	3.4	62.1	20.7	41.4	1.7	12.1	310	4	1400 150a 200 202 281 322 330 406 412 416 422 450 466 471 500 541	58		0888109110642
+Franz Hot Dog Buns	271	8.3	50	3.1	6.2	2.1	0	479	4	282 300 341 471 481 516 517	48		0072220001815	bun:48
+Hostess Donettes Crunch Mini Donuts	448	3.4	62.1	20.7	41.4	1.7	12.1	310	4	1400 150a 200 202 281 322 330 406 412 416 422 450 466 471 500 541	58		0888109110642	donut:19.3
 Dolciando Cubetti di zenzero ricoperti di cioccolato fondente	444	3.5	77.6	14.1	43	3.5	8.9	84	-				8017596120137
-1.00oz Doritos Cra Cool Ranch	459	7.1	67.1	17.7	3.5	7.1	3.5	565	4	102 129 133 1400 262 296 621 627 631	28		0028400052979
+1.00oz Doritos Cra Cool Ranch	459	7.1	67.1	17.7	3.5	7.1	3.5	565	4	102 129 133 1400 262 296 621 627 631	28		0028400052979	package:28.3
 Alouette Brie double creme	357	17.9	3.6	32.1	0	0	17.9	607	3		28		0071448127253
-Country Kitchen Seasonal fine donuts	368	7	61.4	12.3	22.8	1.8	2.6	351	4	281 322 341 450 500	57		0073402356006
+Country Kitchen Seasonal fine donuts	368	7	61.4	12.3	22.8	1.8	2.6	351	4	281 322 341 450 500	57		0073402356006	donut:57
 Pingo Doce Frutos Silvestres Congelados	47	1.1	7.5	0.6	7.1	3.5	0.2	16			65		5601009975327
 Purely Elizabeth Double Chocolate Cookie Granola	433	10	60	20	20	10	11.7	283	4	336 500	30		0810589032206
 Ice Cream For Bears Dough Bear	274	5.3	24.8	16.8	21.2	0.9	9.7	93			113		0850075024001
 Naked Double Berry Protein Smoothie	49	4.4	7.6	0	5.3	1.3	0	44	4	418	450	1	0082592012067
-Benton's Double Filled Chocolate Sandwich Cookies with Vanilla Filling	483	3.5	69	24.1	41.4	3.5	8.6	345	4	322 500	29		4099100063653
-Benton's Double filled	483	3.4	72.4	20.7	48.3		8.6	310	4	322 341 500	29		4099100063639
-Doritos Protein Chips	522	34.8	26.1	28.3		4.3	4.3	522	-		46		0028400803946
-Kodiak Chewy Double Chocolate	400	20	57.1	11.4	22.9	5.7	2.9	329	4	322	35		0705599016387
+Benton's Double Filled Chocolate Sandwich Cookies with Vanilla Filling	483	3.5	69	24.1	41.4	3.5	8.6	345	4	322 500	29		4099100063653	cookie:14.5
+Benton's Double filled	483	3.4	72.4	20.7	48.3		8.6	310	4	322 341 500	29		4099100063639	cookie:14.5
+Doritos Protein Chips	522	34.8	26.1	28.3		4.3	4.3	522	-		46		0028400803946	package:46
+Kodiak Chewy Double Chocolate	400	20	57.1	11.4	22.9	5.7	2.9	329	4	322	35		0705599016387	bar:35
 Nespresso Double Espresso Chiaro	180	26	4	2					-				7630585326849
 Sugar Sweet Donuts Sugar Glazed Delight (Classic Donut)	404	3.2	45.7	22.3	20.2	1.1	4.8	245	-		94		0860011102830
 365 Whole Foods Market Double feature tram mix	559	14.7	38.2	41.2	23.5	5.9	7.4	147	-		34		0099482523824
 Dave's Killer Bread Chocolate Chip Cookie Dough Protein Bars	444	18.5	48.1	20.4	18.5	7.4	7.4	278	-		54		0013764002104
 Doritos Tortillas chips	503	5.8	59	26	1.9	5.7	25		-		100		5000328025827
-Genius Gluten Free Double chocolate muffin	425	4.9	59	19	32	2.7	4.5	228	4	202 282 322 415 422 471 475 481 501	80		5060195907398
-Hot dog enriched buns	282	7.7	51.3	2.6	5.1	2.6	0	462	4	282 322 330 341 472e	39		0078700446008
-Nature’s Bakery Double Chocolate Brownie Twin Packs	378	6.7	66.7	11.1	28.9	8.9	2.2	222	4	414 422 500	45		0047495410907
+Genius Gluten Free Double chocolate muffin	425	4.9	59	19	32	2.7	4.5	228	4	202 282 322 415 422 471 475 481 501	80		5060195907398	muffin:80
+Hot dog enriched buns	282	7.7	51.3	2.6	5.1	2.6	0	462	4	282 322 330 341 472e	39		0078700446008	bun:39
+Nature’s Bakery Double Chocolate Brownie Twin Packs	378	6.7	66.7	11.1	28.9	8.9	2.2	222	4	414 422 500	45		0047495410907	package:45
 Pingo Doce Mousse Queijo Creme Alho e Ervas	243	6	3	23	3	0	15	277	-		30		5607047023280
 Conad Fette Biscottate al Malto d'Orzo	433	13.3	83.3	5.6	12.2		3.3		-				8003170105386
 David Cookie Dough Caramel Brownie Crunch Flavored Bar	259	34.5	17.2	7.8		10.3	6	103	-		58		0850064303681
-Entenmann’s Clsssic Glazed Buttermilk Donuts	412	3.9	56.9	19.6	35.3	0	9.8	333	-		51		0072030960647
+Entenmann’s Clsssic Glazed Buttermilk Donuts	412	3.9	56.9	19.6	35.3	0	9.8	333	-		51		0072030960647	donut:51
 DelMonte Jus d’orange avec pulpe	44	0.4	10.8	0	9.6	0	0	4	-		250	1	0067311283331
 Dolores Salinas 280 g	144	17.6	1.6	7.5			0.7	259	-		100		7501045403281
 Mleko 2% Mleczna Dolina	50	3.3	4.8	2	4.8		1.2	39	-				5900820026783
 Village Bakery Sliced Hot Dog Rolls	274	8.8	47.8	4.4	6.1	4.2	1.3	520	-		63		4088600564135
-Prime Bites Chocolate Glazed Donut	338	29.2	29.2	13.8	9.2	3.1		431	-		65		0843562131580
+Prime Bites Chocolate Glazed Donut	338	29.2	29.2	13.8	9.2	3.1		431	-		65		0843562131580	brownie:65
 Tre Mulini Porcini e Asiago DOP	238	8.9	31	8.1	4.2	2.5	3.4	397	-		250		8017596140135
 Dolmio Spicy Chilli Bolognese	42	1.6	7.8	0.4	6	1.5	0.1	280	3	330	125		4002359634925
 Doritos Hot Salsa 300g imo	38	1.5	7.1	0.2	5.1	0.9	0.1	500	4		100		5000328601380
@@ -992,7 +992,7 @@ Dorset cereals Porridge Simply Vanilla Flavour	365	9.4	66.4	5.2	19.9	7.6	0.9	12	
 Zanae Dolminades	133	2.1	10	9	1.1	2	1.3	480	3	330	140		5201051001076
 Aldi Maïs Doux en Grains Sous Vide	76	2.8	10.5	1.7	5.8	0	0.4	200	3		142		26043357
 Kirkland Signature Poivrons doux farcis	200	10	22	3	7	2	0	752	3	330	283		0247496820129
-Dole Fruit Cups Mandarin Oranges in Water	33	0.5	7.5	0	5.6	0.9	0	0	4	330 960	107	1	0065250042705
+Dole Fruit Cups Mandarin Oranges in Water	33	0.5	7.5	0	5.6	0.9	0	0	4	330 960	107	1	0065250042705	container:107
 Dom Norwegian fjord Morue panée	168	12.4	9.7	8	0	0.9	0.4	319	4	415 450 500	113		0772945622271
 The coconut collab Double cream	301	0.5	10	29	2.3	3.1	25	16	4	160a 435 440 471 472e		1	5060426812484
 Bauli Doria Amaretti 250G	425	6.2	84	7	72	0.8	0.7	24	4	503			8000605010376

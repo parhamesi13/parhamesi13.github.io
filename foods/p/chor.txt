@@ -18,18 +18,18 @@ Brets Chips saveur poivrons grillés chorizo	522	6.3	52	31	2.4	4.8	2.6	600			30	
 Campbell's Pabst Beer Cheese With Potatoes And Chorizo	92	2.5	8.8	5	2.1	0.8	1.2	329	4	270 322	240		0051000294708
 Specially Selected Mild Spanish Chorizo Ring	418	21.3	4	34.9	4	0	12.2	1802	4	250 316 392	33		4088600398358
 Carrefour Grignottes de poulet rôties Saveur chorizo	193	19	1.8	12	0	1.1	3.4	480	4	407			3560071465520
-Simple Truth Plant Based Sausage Meatless Chorizo	250	29.3	7.6	10.9	1.1	0	1.6	554	4	160c	92		0011110129345
-ChoripDong Pork & Vegetables Dumplings	200	8.6	24.3	8.6	1.4	1.4	2.1	300	4	621 928	70		0761898685365
+Simple Truth Plant Based Sausage Meatless Chorizo	250	29.3	7.6	10.9	1.1	0	1.6	554	4	160c	92		0011110129345	sausage:92
+ChoripDong Pork & Vegetables Dumplings	200	8.6	24.3	8.6	1.4	1.4	2.1	300	4	621 928	70		0761898685365	dumpling:70
 Tofurky Émincé végétal Sty'e Chorizo	236	14.5	9.1	16.4	1.8	2	1.8	618	4	150c 160c 415	55		0025583002616
 Le Sauciflard Chorizo saucisson	400	25	5	31	1	2	11	1500	4	250 316	100		0629002081000
-ChoripDong French Vanilla	67	13.3	0	0	0	0	0	8133	4	340 407 435 466 471 481	15		0041271025187
-Choripdong Salted Shrimp (Wild)	50	10	0	0	0	0	0	9400	-		20		0761898406991
+ChoripDong French Vanilla	67	13.3	0	0	0	0	0	8133	4	340 407 435 466 471 481	15		0041271025187	tbsp:15
+Choripdong Salted Shrimp (Wild)	50	10	0	0	0	0	0	9400	-		20		0761898406991	tsp:10
 Chorizo	216	14.4	3.2	16	0		6.4	624	-				0627735012568
 Fantino & Mondello Dry Sausage Chorizo	400	26.7	6.7	30	0	0	10	1500	-		30		0629002072374
 Marks & Spencer Chorizo &réf promet tortillas	453	5.9	62	20.2	1.9	4.3	1.9	400	4	160c 330	25		00798150
 Lidl Deluxe Spicy chorizo	479	22	2.7	42	0.5	1	14	1495	4	202 235 250 252 301	25		20797249
 Sainsbury's PLANT PIONEERS Chorizo Style Shroomdogs	145	6	16	6.6	1.2		3.1	396	4	160c 163 223 461	40		00351218
-Sainsbury's taste THE DIFFERENCE Prosciutto Cotto Ham, Napoli Salami & Chorizo Wood-Fired 	249	12.5	30.7	8.1	3	1.7	3.2	563	4	160c 250 252 300 301 316 392 414 570	226		00256513
+Sainsbury's taste THE DIFFERENCE Prosciutto Cotto Ham, Napoli Salami & Chorizo Wood-Fired 	249	12.5	30.7	8.1	3	1.7	3.2	563	4	160c 250 252 300 301 316 392 414 570	226		00256513	half pizza:226
 Waitrose Sarta de chorizo ibérico	416	25.2	2	34.4	2	2	14	1392	3				5000169613702
 El Cierzo Chorizo	419	25	0.5	35	0.5		14	1259	3				8436601020611
 Sainsbury's Spicy Chorizo Ring	490	22.7	0.4	38	0.4	0.7	14	1084	4	250 252 392	225		01738339
@@ -38,65 +38,65 @@ Tofurky Chorizo, Plant-Based Sausage	283	26.1	12	14.1	3.3	3.3	1.1	467	4	160d	92	
 Upton's Naturals Chorizo Seitan	175	29.8	8.8	0.9	0	1.8	0	772	3		57		0689076762779
 MorningStar Farms Chorizo Crumbles	203	16.9	10.2	13.6	1.7	8.5	1.7	780	4	330	59		0028989102539
 Noel Chorizo Smoked	443	23	2.2	38	0.8		14	1400	-				8410783124855
-Red's Chicken Chorizo Burrito	261	12	28.2	11.3	1.4	0.7	4.2	486	4	160c 392	142		0850416002477
+Red's Chicken Chorizo Burrito	261	12	28.2	11.3	1.4	0.7	4.2	486	4	160c 392	142		0850416002477	burrito:142
 Reynaldo's Soy Chorizo Vegetarian	211	14.1	11.3	14.1	2.8	5.6	2.1	1042	4	150a 202 535	71		0048696001529
 San Luis Chorizo	253	10	5.7	28.6	1.4	1.4	8.6	414	3		70		0082425875111
 El Burrito Soyrizo Organic Plant-Based Chorizo	164	12.7	7.3	8.2	3.6	5.5	1.8	618	4	150c 415	55		0036998006090
 Costa Brava Chorizo Picante	356	21	2.7	29	2.1		11		-		100		8402001030239
-M&S Chicken & chorizo empanadas	253	9.5	30.2	9.9	2.7	2.5	1.4	216		252 301	108		00667180
-Hormel Chorizo Skillet	169	5.9	10.2	11.9	0.4	1.7	4.7	419	4	160c 223 392	236		0037600391979
+M&S Chicken & chorizo empanadas	253	9.5	30.2	9.9	2.7	2.5	1.4	216		252 301	108		00667180	empanadas:108
+Hormel Chorizo Skillet	169	5.9	10.2	11.9	0.4	1.7	4.7	419	4	160c 223 392	236		0037600391979	cup:236
 Cooked Perfect Scrambled Egg, Chorizo Sausage & Cheese	306	12.9	14.1	21.2	0	1.2	7.1	717			85		0036669021841
-Members Mark Black Bean, Corn, And Spicy Chorizo Soup	82	3.3	10.2	3.3	1.6	1.2	0.6	347	-		245		0193968347994
+Members Mark Black Bean, Corn, And Spicy Chorizo Soup	82	3.3	10.2	3.3	1.6	1.2	0.6	347	-		245		0193968347994	cup:245
 Squeaky Bean Cooking Chorizo	444	16	4.3	38					4	267 401 412 415 425 450 516	100		5010292969508
 Graze Chorizo And Honey Flavoured Nut Medley	569	19	27	44	11	7.3	6.1	374	4	160c 415			5055958709876
 Specially Selected Authentic Spanish Chorizo Ring	461	22	1.1	40	1.1	1.8	15	1640	4	250 252 301	30		4088600031071
 Ben's Original Favourites Paella Chorizo & Vegetable	158	4	27.6	3.1	1.2	1.4	0.4	236	4	160c 250	250		5010034016194
-Unearthed Spanish omelette with chorizo	239	8	14	17	1.1	1.6	3.7	472	3		250		5010292961243
+Unearthed Spanish omelette with chorizo	239	8	14	17	1.1	1.6	3.7	472	3		250		5010292961243	omelette:250
 Inspired Cuisine Chicken & Chorizo Paella	84	9.1	8.7	1.6	2.2	2.3	0.5	169	4	250 301 392	356		4069365511480
-Tesco Spanish Chorizo Sausage	386	23.5	1.2	31.6	0.9	1.7	11.4	1408	4	250 252 301	30		5052909256939
+Tesco Spanish Chorizo Sausage	386	23.5	1.2	31.6	0.9	1.7	11.4	1408	4	250 252 301	30		5052909256939	slice:5
 Specially Selected Spicy Spanish Chorizo Ring	408	20.9	3.5	34.5	3.5		12	1672	4	235	100		4088600398365
-Deluxe Tomato & Chorizo Soup	69	3.1	7.5	2.8	5.1	0.7	1.5	197	-		400		4056489848479
-Sainsburys Spanish Style Chicken Chorizo Soup	60	2.5	7.6	2	2.3	0.6	0.4	197	-		300		5063334001520
-TESCO finest 2 Cod & Chorizo Fishcakes	193	10.7	17.5	8.5	1	1.9	1.9	291	4	160c 250 252 270	134		5057545716144
+Deluxe Tomato & Chorizo Soup	69	3.1	7.5	2.8	5.1	0.7	1.5	197	-		400		4056489848479	tin:400
+Sainsburys Spanish Style Chicken Chorizo Soup	60	2.5	7.6	2	2.3	0.6	0.4	197	-		300		5063334001520	pot:600
+TESCO finest 2 Cod & Chorizo Fishcakes	193	10.7	17.5	8.5	1	1.9	1.9	291	4	160c 250 252 270	134		5057545716144	fishcake:134
 Tesco Finest Chicken, King prawn & Chorizo Paella	200	8.4	21.4	8.7	1.2	1.2	1.6	307	4	100 250 301 500	376		5059697760570
 Noel Chorizo Iberico	401	23	1.5	33	0.3		14		4	250 252			8410783133611
 Sol&Mar Tapas de chorizo	430	28	3	34	3	0	12	4	4	1400 250 252 301 392	100		20645113
 Charlie Bigham’s Paella with Chicken, King Prawns & Chorizo	131	8.1	14	4	2.1	1.1	0.9	400	4	250 392 428	400		5033665214968
 El Cierzo De Teruel Chorizo de Aragon	419	25	0.5	35	0.5		14	1280	3				8436601020635
-Pipers Kirkby Malham Chorizo Crisps	526	5	57	30	5	3	3.1	822	4		40		5033060100224
+Pipers Kirkby Malham Chorizo Crisps	526	5	57	30	5	3	3.1	822	4		40		5033060100224	packet:40
 Coop Sliced Chorizo	239	15	2	19	0.6		7.5	826	-				5902160702051
-Sainsbury's Chorizo ring	171	9.4	23.8	4.1	3.2	0.7	0.6	228	4	250 392	100		00381437
-Tesco Chicken & Chorizo Pasta	157	7.1	23.9	3.3	3.2	1.6	0.6	128	4	250 252 301	285		5059697738746
-Aldi Cod and chorizo fishcake	186	10.3	16.1	8.5	1.2	1.5	1.4		-		137		4088600049830
+Sainsbury's Chorizo ring	171	9.4	23.8	4.1	3.2	0.7	0.6	228	4	250 392	100		00381437	pack:100
+Tesco Chicken & Chorizo Pasta	157	7.1	23.9	3.3	3.2	1.6	0.6	128	4	250 252 301	285		5059697738746	container:285
+Aldi Cod and chorizo fishcake	186	10.3	16.1	8.5	1.2	1.5	1.4		-		137		4088600049830	fishcake:137
 Marks & Spencer Smoky Chorizo Slices	250	7.5	13.4	17.9	1.9		3.9	632	-				00489508
 Dfe Chicken & Chorizo Bites	274	11	15	19	4.2	0	5.8	1900	-		200		4010198017717
-Aromas Del Sar Iberico Chorizo	432	25	0.5	38	0.5	0.5	14	1500	-		2		8410783356171
+Aromas Del Sar Iberico Chorizo	432	25	0.5	38	0.5	0.5	14	1500	-		2		8410783356171	slice:2.5
 El Picaro Chorizo fort	411	19	2.8	36	2.8		16	1560	4	202 250 301			3346990026734
 Tesco Finest Spicy Spanish Chorizo	462	22.5	1.6	40.3	0.9	1.7	14.6	1560	4	250 301			5052910139979
-Aldi Specially Selected King Prawn, Chicken & Chorizo Paella	110	7.5	14.1	3	1.3	1.1	0.7	220	4	250 252 392	400		4088600282503
-Specially Selected Tomato & Chorizo Soup	84	2.8	8.2	4.3	5.7	0.6	1.1	140	4	301 325 330	200		4088600050515
-Aidells Chorizo Smoked Chicken Sausage	212	18.8	2.4	14.1	1.2	1.2	3.5	729	3		85		0764014373528
+Aldi Specially Selected King Prawn, Chicken & Chorizo Paella	110	7.5	14.1	3	1.3	1.1	0.7	220	4	250 252 392	400		4088600282503	pack:800
+Specially Selected Tomato & Chorizo Soup	84	2.8	8.2	4.3	5.7	0.6	1.1	140	4	301 325 330	200		4088600050515	tin:400
+Aidells Chorizo Smoked Chicken Sausage	212	18.8	2.4	14.1	1.2	1.2	3.5	729	3		85		0764014373528	link:85
 Asda Spicy Spanish chorizo	469	23	0.9	41	0.9		15	1720	4	202 235 250 252 301			5052449269307
 Freybe CHORIZO Sausages MINIS	320	16	4	28	0	0	10	720	4	250 316 340	25		0064359784837
 M&S Food Smoky Chorizo Flavour Peanuts	627	31.1	3.9	52.4	3.6	7.6	3.8	433			25		29373109
 Cacique Soy Chorizo	179	10.7	10.7	12.5	1.8	3.6	1.8	571	4	150c 202	56		0074562510208
-Campo Grande Iberico Chorizo Sausage	250	22	0	18	0	0	7	60	3		112		0850061600349
-Factor_ Chicken Chorizo & Cheese Egg Bites	225	13.4	5.6	16.9	1.4	0	7.7	451	-		142		0810158940376
-Plant Based By Asda Chorizo Sausages	197	9.9	13	11	2.1	5.7	0.9	307	4	160c 180 401 404 461	40		5063717199035
+Campo Grande Iberico Chorizo Sausage	250	22	0	18	0	0	7	60	3		112		0850061600349	link:112
+Factor_ Chicken Chorizo & Cheese Egg Bites	225	13.4	5.6	16.9	1.4	0	7.7	451	-		142		0810158940376	package:142
+Plant Based By Asda Chorizo Sausages	197	9.9	13	11	2.1	5.7	0.9	307	4	160c 180 401 404 461	40		5063717199035	sausage:20
 Sprouts Soy Chorizo plant based	225	14.1	11.3	15.5	4.2	5.6	2.1	1070	4		71		0646670524776
 Tesco Chorizo style bangers	154	11.5	15.2	4	3.3	5.8	1.7	1080	4	1400 160c 401 412 425 461	99		5057753913427
-Aldi Specially selected chicken, chorizo & roquito pepper Wood Fired pizza	245	12.7	29.8	7.7	5.6	2.8	3	364	4	160c 250 252 330	227		4088600035864
+Aldi Specially selected chicken, chorizo & roquito pepper Wood Fired pizza	245	12.7	29.8	7.7	5.6	2.8	3	364	4	160c 250 252 330	227		4088600035864	pizza:454
 Cacique Pork Chorizo	271	14.3	5.7	21.4	0	0	8.6	829	3	250			0074562509202
 Chorizo De San Manuel Chorizo	213	12	2.7	16	0		5.3	293	3		75		0082425131996
-Goya Refried Pinto Beans With Chorizo	115	6.2	18.5	1.9	0.8	4.6	0.4	408	4	330 627 631	130		0041331029001
+Goya Refried Pinto Beans With Chorizo	115	6.2	18.5	1.9	0.8	4.6	0.4	408	4	330 627 631	130		0041331029001	cup:260
 Hatfield Ground Sausage Chorizo	321	17.9	3.6	26.8	0	0	8.9	750	3		112		0070919030672
-Lightlife Meatless Chorizo Smart Sausages	153	20	5.9	5.9	0		1.2	624	4	160c 466	85		0043454100650
+Lightlife Meatless Chorizo Smart Sausages	153	20	5.9	5.9	0		1.2	624	4	160c 466	85		0043454100650	link:85
 Olé Mexican Foods Chorizo Sausage	271	12.9	2.9	25.7					4	250	71		0027331000592
 Palacios Mild spanish chorizo	500	25	0	42.9	0	0	17.9	1786	3		28		0648230001376
 Ranchero Chorizo	271	14.3	4.3	22.9	1.4	2.9	7.1	871			70		0074562005346
 Reynaldo's Beef Chorizo	366	8.5	7	35.2	1.4		15.5	930	4	127 160c 250 535			0048696000591
 Choresterol lowering spread	309	0.4	0.4	34	0.4		9	200	2				4056489251934
-Deluxe Cod & Chorizo Fishcakes	137	9.5	18.5	8.4	1.4	2.3	1.4	334	-		140		4056489901259
+Deluxe Cod & Chorizo Fishcakes	137	9.5	18.5	8.4	1.4	2.3	1.4	334	-		140		4056489901259	fishcake:140
 El Mexicano Pork Chorizo	243	14.3	4.3	18.6	0	2.9	7.1	1000	3	250	70		0042743179902
 Silva Sausage Chorizo	247	17.6	1.8	17.6	0	0.2	6.2	776	4		57		0050754003086
 6 Pork & Chorizo Sausages	298	17.4	6.1	22.1	1.5	2.3	7.8	760	4	160c 223 249 250 327 450	107		5059512741111
@@ -106,7 +106,7 @@ Chorizo All-Natural Burrito	207	10.1	18.1	10.1	0.9	1.3	4.8	322	4	160b 341 500	22
 Hormbles Chormbles Salted Fudge Chocolate Bar	438	31.2	28.1	34.4	0	3.1	21.9	438	4	322 960	32		0850070722001
 Jennie-O Turkey Sausage Chorizo	171	14.3	0	12.9	0	0	2.9	457	4	160c 330 392	70		0042222013321
 Kroger Chorizo Ground Sausage	321	16.1	5.4	26.8	1.8	1.8	8.9	1089	4	325	56		0011110605566
-Peyton's Beef Chorizo Con Carne De Res	268	11.1	8.9	28.9	2.2		11.1	1022	4	129 250 261 326	45		0070043015804
+Peyton's Beef Chorizo Con Carne De Res	268	11.1	8.9	28.9	2.2		11.1	1022	4	129 250 261 326	45		0070043015804	link:45
 Veggie chorizo supreme	270	11	36	9	5	2	4	460	4	330 461			0850841002035
 Don juan Chorizo rolls	240	22.7	1.3	16			4.7	920	3		75		0042629003048
 Goikoa Chorizo de Navarra picante	499	25	1	44	0.7		17	1280	3	250 252 392			5010292922350
@@ -120,7 +120,7 @@ El Burrito Mexican Products Soyrizo Meatless Soy Chorizo	145	12.7	10.9	8.2	3.6	5
 No Evil Chorizo el zapatista plant meat, chorizo	141	25.4	9.9	1.4	1.4	1.4	0	620	3		71		0859738005012
 Palacios Picante Chorizo	500	25	0	42.9	0		17.9	1786	-				0648230001420
 Abraham Salchichon salami, Jamon serrano, Uncured chorizo	248	39	0.4	10			4	1500	-		28		0736436520705
-Bar S Fully cooked chorizo	271	12.9	3.5	23.5	0	2.4	8.2	776	-		85		0015900067503
+Bar S Fully cooked chorizo	271	12.9	3.5	23.5	0	2.4	8.2	776	-		85		0015900067503	link:85
 Cacique Beef Chorizo	414	10	4.3	40	0	2.9	2.9	800	-		70		0074562005070
 Chana Chor	567	13.3	53.3	30	0	10	13.3	233	-		30		8904071701175
 Chorizo especial	393	10.7	1.8	39.3	0	0	14.3	857	-				0019064010443
@@ -134,14 +134,14 @@ Tesco Tortilla Chips Chorizo & Red Pepper	507	8.1	54.6	27.1	2.4	6.6	2.3	256	4	16
 Beef chorizo	443	10	4.3	42.9	1.4	0	20	871	3	250	70		0042743179919
 Dried uncured chorizo	321	21.4	0	25			8.9	1536	4		28		0616973007238
 Franprix Pizza chorizo	240	10	28	9.3	3.4	1.9	4.4		-		225		09682160
-Hormbles Chormbles Cookies & Crème Protein Bar	406	30.3	30.3	18.2	0	0	15.2	121	4	322 968	33		0850070722063
+Hormbles Chormbles Cookies & Crème Protein Bar	406	30.3	30.3	18.2	0	0	15.2	121	4	322 968	33		0850070722063	bar:33
 Pork chorizo	171	14.3	4.3	11.4	1.4	1.4	4.3	986	3	250 535	70		0048696000201
 Slimming World Chorizo Style Sausages	135	23	1.6	3.7	1.6	1	1.3	393	-				5010482954567
 Beehive Stackers Spicy Chorizo Cheddar Cheese & Crackers	392	20.2	16.4	27.8	2		14	978	-		50		9416444919104
 Chata Frijoles Refritos con Chorizo y Queso	165	7.9	12.6	10.8		3.6	4.2	447	-				7501023509837
 Co-op Diced Chorizo	317	22	2.5	24	2.5	2	8.9	1613	-				5000129398120
 El Popular Original Chorizo	304	14.3	1.8	26.8	0	0	8.9	536	-		56		0072385001132
-Hormbles Chormbles Protein Candy	467	33.3	36.7	23.3	0	0	10	467	-		30		0850070722209
+Hormbles Chormbles Protein Candy	467	33.3	36.7	23.3	0	0	10	467	-		30		0850070722209	bar:30
 Soy Chorizo	225	14.1	11.3	15.5	4.2	5.6	2.1	1085	-				4099100109948
 Spanish chorizo	461	22	1.1	40	1.1		15	1640	-				4088600031118
 Wild Planet Wild Tuna Chorizo	282	21.2	3.5	20	0		3.5	353	-				0829696001531
@@ -157,13 +157,13 @@ La Bandits Chorizo	286	14.3	2.9	24.3	0	0	10	729	-		70		0027331020453
 Lean cuisine Beef and chorizo bowl	380	20	36	17		3			-		283		00080109
 Lidl Mini Bread With Chorizo	288	13	39	8.7	4.4	1	2.8	590	-				4335619155398
 Logan's Salvadoran Chorizo	308	20.5	1.3	24.4	0	1.3	9	987	-		78		0026913000012
-Mama Lycha Chorizo Argentino	429	37.5	3.6	28.6	0	0	10.7	1660	-		56		0763441001028
-Mama Lyncha Chorizo Doreno Salvadorian Brand Sausage	461	25	1.8	39.3	0	0	14.3	1250	-		56		0763441000885
+Mama Lycha Chorizo Argentino	429	37.5	3.6	28.6	0	0	10.7	1660	-		56		0763441001028	link:56
+Mama Lyncha Chorizo Doreno Salvadorian Brand Sausage	461	25	1.8	39.3	0	0	14.3	1250	-		56		0763441000885	link:56
 Mamá Lychia Chorizo Hondureño	461	25	1.8	39.3	0	0	14.3	1250	-		56		0763441002049
 Mr Filbert's Snack Salami Chorizo	497	27.2	5.3	40.8	0.5	1	16.4	1495	-		38		5060145051683
-Mr. Filbert's Chorizo & Cider Tapas Chips	524	6.4	53	31	0.7	4.6	3.5	2	-		28		5060145054295
+Mr. Filbert's Chorizo & Cider Tapas Chips	524	6.4	53	31	0.7	4.6	3.5	2	-		28		5060145054295	chip:1.3
 Sainsbury's Spanish mini cooking chorizo sausages	457	15.8	0.5	43.1	0.5	1.9	17.3		-		100		00497107
-Tres Chorizo Corn And Bean Papusa	218	12	23.2	11.3	1.4	4.2	2.5	2980	-		142		0850026036794
+Tres Chorizo Corn And Bean Papusa	218	12	23.2	11.3	1.4	4.2	2.5	2980	-		142		0850026036794	pupusa:71
 Chorizo cantimpalo	281	15.8	1.8	22.8	1.8		7.9	912	-				0031886020066
 Chorizo peruano	461	25	1.8	39.3	0	0	14.3	1250	-				0080046262310
 Ground chorizo	561	24.6	1.8	49.1	1.8	1.8	17.5	1561	-				0031886010012
@@ -172,7 +172,7 @@ Plenty Reasons Plant-Based Chorizo	264	28	15	8.5	0.4	2.9	0.9	952	-				5905186422
 Premium chorizo	214	16.1	3.6	16.1	0		5.4	750	-				0050754109498
 Chorizo dulce extra	468	23	1	41	0.9		15	1	-				4335619324237
 Chorizo aubergines poivrons	142	5.5	5.7	10.5	3.6	2.7	2.8		-		315		12727728
-Inspired to Cook by Sainsbury's Spanish Diced Chorizo	326	22.3	3.4	24.6	1.8	1	8.4	4200	4	160c 250 252 316 331 392	75		01488401
+Inspired to Cook by Sainsbury's Spanish Diced Chorizo	326	22.3	3.4	24.6	1.8	1	8.4	4200	4	160c 250 252 316 331 392	75		01488401	pot:75
 Artysan Chorizo rojano IGP Dulce	392	21	1	34	0		14	1240	3				5010292948466
 Purepower Nutrition Chicken & Chorizo Paella	116	8	13.8	3	2.1	1.1	0.8	324	4	160c 250 301 330 392	400		5391533132487
 Tesco Diced Chorizo	386	23.5	1.2	31.6	0.9	1.7	11.4	1412	4	250 252 301	130		5053947026645
@@ -181,66 +181,66 @@ Morrisons Spanish chorizo & butterbean soup	70	3.7	6.7	2.7	3.2	2	1	192	4	120 140
 The Deli Spanish Chorizo Slices	389	18.5	6.6	32.1	1.5	0	11.8	1200	4	250 392	5		4061464938298
 Aldi The deli Chorizo and gouda	373	23.9	2	29.9	0.5	0	17.7	944	4	250 392 509			4088600406022
 Ainsley Harriott Instant Chicken And Chorizo Flavour Cup Soup	34	0.6	6.5	0.5	3.4	0.5	0.2	163	4	160c 330 331 340 392	220	1	5025820008765
-Morrisons Mort SRAN CHORIZO RING Dry cured, naturally smoked	446	22	4	38	3	0.2	14.4	1330	4	202 235 250 306 316 331 339	50		5010251733003
+Morrisons Mort SRAN CHORIZO RING Dry cured, naturally smoked	446	22	4	38	3	0.2	14.4	1330	4	202 235 250 306 316 331 339	50		5010251733003	sausage:200
 Properoni Chorizo	479	22	1	43	0.6		18	1440	3				5065015507024
-The Gym Kitchen Chicken & Chorizo Paella	86	7.9	8.9	1.7	2.3	1.6	0.5	169	4	160c 250 301 392	400		5060963011197
+The Gym Kitchen Chicken & Chorizo Paella	86	7.9	8.9	1.7	2.3	1.6	0.5	169	4	160c 250 301 392	400		5060963011197	pack:400
 Goikoa Chorizo De Navarra	499	25	1	44	0.7	0.4	17		3	251 252 392	100		5010292966682
 Tesco Frozen Diced Chorizo	284	17.7	1.8	22.7	0.5	1	8.5	1492					5057545652039
-M&S Food Plant Kitchen No Chicken & Chorizo	222	10.6	23.3	8.8	2.8	3.4	1	346	-		177		29320530
+M&S Food Plant Kitchen No Chicken & Chorizo	222	10.6	23.3	8.8	2.8	3.4	1	346	-		177		29320530	sandwich:177
 Suma Vegan Spicy Chorizo style stew	111	4.6	17.4	1.8	2.9	3.3	0.2	184	4	407			5017601046752
 Pajariel Chorizo de Leon	425	25	1	37	1		13	1320	3				5010292932052
 Waitrose & Partners Chorizo	351	22.5	4.5	26.9	1.5	0.5	13.4	1086	4	160c 250 316 331 392			5000169647981
 Marks & Spencer Pork & Caramelised Onion And Chorizo & Pork Sausage Roll	342	15.1	18.3	22.7	2.6	1.8	10.8	543	-		100		29343959
 Lidl Spanish style chorizo (mild)	446	16	1	42	1		16.8	1200	-				4056489100218
 Lidl Chorizo, Red Pepper & Cherry Tomatoe Tart	297	6.5	19.2	21	4.3	2.9	9.7	178	-		115		4335619072749
-Morrisons Chedder chorizo	339	21.6	1.7	27.1	1.2	1	14.4	940	-		20		5010251906797
+Morrisons Chedder chorizo	339	21.6	1.7	27.1	1.2	1	14.4	940	-		20		5010251906797	roll:10
 Chorizo Iberica Exremadura	404	27	2	32	2	0.5	13	1800	-				5010292966705
 Sainsbury's Spanish chorizo slices	326	22.3	3.4	24.6	1.8	1	8.7	1664	4	160c 250 252 316 331 392			01737769
 Waitrose Spanish Mild and Smoky Chorizo Ring	459	25	0.7	39.2	0.7	1.9	14.7	1268	4	250	100		5063210052448
 Marks & Spencers Spanish chorizo sausages for cooking	494	18.5	2	45.4	2	1.9	17	1412	4	250 252 301	100		00575188
 Sol&Mar Chorizo extra piquante	481	23	2.7	42	0.5	1.9	14	1520	4	250 252 301			20879723
 Marks & Spencers Chunky Chicken Chorizo & Rice Soup	56	2.4	5.7	2.5	1	0.7	0.5		4	250 252 301	300		00564762
-Muscle Foood High Protein Chicken & Chorizo Paella	121	9.2	8.5	5.3	1.8	1	1.1	188	4	250 301 415 575	380		5055904223289
+Muscle Foood High Protein Chicken & Chorizo Paella	121	9.2	8.5	5.3	1.8	1	1.1	188	4	250 301 415 575	380		5055904223289	pot:380
 Squeaky bean Spanish chorizo style slices	268	26	8.9	13	3.2	4.1	8.5	1176	4	300			5010292966569
-The Gym Kitchen Chicken & Chorizo Meatballs	137	19.3	3.2	4.9	1	1.4	1.3	354	4	160c 250 252 316 331 392	160		5065025700460
+The Gym Kitchen Chicken & Chorizo Meatballs	137	19.3	3.2	4.9	1	1.4	1.3	354	4	160c 250 252 316 331 392	160		5065025700460	pack:160
 Fanzine & Mondello Chorizo	120	8	2	9	0		3	457	4	250 316	30		0629002070868
 Morrisons Spanish Diced Chorizo	461	19.1	4	41	2.7	0	14.4	1400	4	316 331 451			5010251458968
 Sainsbury's Taste the difference Spanish chorizo	452	1	15	36.2	0.5		15.8	1420	3	250 252 331			00381949
 Salamina Chorizo douce	267	18.7	1.3	21.3	1.3	0	8	908	3	250 316	75		0689811030309
 Linda McCartney's Linda McCartney Vegetarian Chorizo & Red Pepper Sausages	147	12.5	10.2	4.9	3.6	3.6	0.6	396	4	461			5056053300708
 President's Choice Chorizo Taco Seasoning Mix	333	16.7	50	8.3	0	16.7	0	6500	4	160c 330	6		0060383034016
-Tesco Tortelloni Chicken & Chorizo	193	7	32.2	3.4	2	2.7	1.6	271	4	250 252 301	195		5057545807170
+Tesco Tortelloni Chicken & Chorizo	193	7	32.2	3.4	2	2.7	1.6	271	4	250 252 301	195		5057545807170	pack:390
 Specially Selected Spicy Chorizo & Turkeu Flavour Crinkle Cut Crisps	514	7.5	51	29.9	1.4	5.2	2.2	268	4	160c 330	30		4088600564975
 Waitrose Spanish Chorizo Ring	454	24.3	1	39.1	0.6	0.5	14.1	940	3	250 252 392	100		5000169377147
 Asda Spanish chorizo 225g	445	21	1.6	39	1.2	1.3	14		4	202 235 250 252 301	100		5063089485477
 Charcuti Chorizo	370	19	3.8	31	3.5		12	1200	-		70		5018095012971
-Deluxe Chorizo Style Pork Sausages	343	17.2	2.2	29.2	1.3	1.4	10.2	374	4	160c 223 300 451	121		20005108
+Deluxe Chorizo Style Pork Sausages	343	17.2	2.2	29.2	1.3	1.4	10.2	374	4	160c 223 300 451	121		20005108	sausage:60.3
 Lancashire Eccles Cakes Lancashire Chorley Cakes	415	4.3	64.6	14.8	40.3	2.5	7.7	157	4		100		5011403000035
-Lidl birchwood Chorizo a la parrilla	481	20	4.2	43	1.4	1.5	16	1120	4	250 252 316	50		4056489168881
+Lidl birchwood Chorizo a la parrilla	481	20	4.2	43	1.4	1.5	16	1120	4	250 252 316	50		4056489168881	sausage:50
 Marks & Spencer Chorizo & chilli cheddar rollitos	381	24	2.1	30.4	1.3	1.4	19.2	992	4	252 301	11		00093521
 Redondo Iglesias Spicy Chorizo (dry)	300	26.7	3.3	16.7	0	0	6.7	2000	4	1400 250	30		0628774411039
-Sainsbury's Chorizo And Burrata Arancini	271	7.5	21.8	16.6	2.5	2.4	6.9		4	160c 250 252 316 331 392 461	37		5063334038755
-Sainsbury's Smokey Chorizo Tortelloni	189	5.7	29.3	5	2.7	2.1	1.5	118	4	250 252 301 450 452	150		00336680
+Sainsbury's Chorizo And Burrata Arancini	271	7.5	21.8	16.6	2.5	2.4	6.9		4	160c 250 252 316 331 392 461	37		5063334038755	ball:36.7
+Sainsbury's Smokey Chorizo Tortelloni	189	5.7	29.3	5	2.7	2.1	1.5	118	4	250 252 301 450 452	150		00336680	pack:300
 Morrisons - Nourish Smokin’ Chicken & Chorizo Paella	98	7.1	11.8	2	2	2.4	0.5	184	3	250 252 392	100		5010525235172
 TESCO finest Spanish Inspired Smoky Chorizo & Butt	61	2.1	6.2	2.7	3.3	1.6	0.6	138	4	250 301	100		5059697270222
 Waitrose Plant Living No Chorizo Sausages	125	5.1	14.4	4.1	2.3	4.8	1.7	456	4	160c 163 223 461			5000169671474
 Asda No Chorizo Slides	225	7.9	6.8	18	2.1	5.9	2.1	1000	-				5063089105351
 Squeaky Bean Chorizo Style Pie	294	6.2	26.2	17.5	2.3	3.3	6	284	4	341 500	209		5010292977053
 Coop Cheese & Chorizo Tortelloni	204	7.3	28	6.3	2.4	3	1.4	248	-		100		5000128596190
-Goikoa Mini Chorizo	467	26.7	0	40	0	3.3	13.3	1500	-		30		8420962010787
+Goikoa Mini Chorizo	467	26.7	0	40	0	3.3	13.3	1500	-		30		8420962010787	piece:7.5
 Dunnes Stores Spanish Chorizo	397	30	0.5	26	0.5	1.7	8.6		-		130		5099874259527
 Lidl Deluxe spicy Chorizo and Red Pepper Quiche	269	8.8	19.1	17.2	2.4	1.1	8.4	316	-				4056489480402
 Marks & Spencer Chorizo puppies	182	6.7	7.5	12.1	2.2		3.2	480	-				29078592
 Tomato & Chorizo Mussels	90	13.5	4.1	2.1	1.1	0.5	0.5	460	4	160c 250 252 316 331 392			4061464029361
-Chorip Dong Soup Stock For Cold Noodles	29	0.3	6.9	0	6.6			514	-		350	1	0761898653777
+Chorip Dong Soup Stock For Cold Noodles	29	0.3	6.9	0	6.6			514	-		350	1	0761898653777	bag:350
 ChoripDong Dried Shiitake Mushrooms	350	20	65	0	15	5	0	0	-		20		0761898665923
-Chorizan Chorizo Santarrosano	275	14.2	1.7	23.3	0.8	0.8	7.5	283	-		120		0990312413646
-Dalisa Chorizo	280	13.3	5.3	22.7	0	1.3	8	267	-		75		0625020227383
+Chorizan Chorizo Santarrosano	275	14.2	1.7	23.3	0.8	0.8	7.5	283	-		120		0990312413646	sausage:120
+Dalisa Chorizo	280	13.3	5.3	22.7	0	1.3	8	267	-		75		0625020227383	sausage:75
 Deluxe Mature Cheddar And Chorizo Bake	293	12.6	4.7	24.5	1.4	1.4	14.6	437	-				4335619072084
 Goikoa Black Garlic Chorizo	409	24	1.8	34	1.8	0.5	12	1520	-				5010292969959
 Harvest creations Ground Chorizo	230	12	3	19	0	0	7	510	-				0057393400061
-Irrésistibles Raised Edge Chorizo Pizza	227	11.3	34	5.2	4.1	1.5	2.1	340	-		388		0059749951128
-Marks & Spencers Spanish Style Chicken & Chorizo Empanadas	254	11.3	27.6	11.1	2.9	1.9	2.1	413	-		26		29472260
+Irrésistibles Raised Edge Chorizo Pizza	227	11.3	34	5.2	4.1	1.5	2.1	340	-		388		0059749951128	pizza:388
+Marks & Spencers Spanish Style Chicken & Chorizo Empanadas	254	11.3	27.6	11.1	2.9	1.9	2.1	413	-		26		29472260	empanada:25.5
 Mastro Chorizo Salami	310	26	2	22	1	1	8	1700	-		100		0060085209965
 Sainsbury's Shropshire Red & Chorizo Bake [Limited Edition]	282	10.4	7.7	23	2.7	1.2	14.6	1160	-		38		5063334005764
 Salami de bœuf seché Chorizo	400	23.3	3.3	33.3	0	0	13.3	1433	-				0628055389965
@@ -248,97 +248,97 @@ Unearthed Galician chorizo	390	31	0.5	28.5	0.5	0	10.8	1200	-				5010292969355
 Waitrose Cod and chorizo fishcakes	165	8	18.4	6.3	2.9		0.9	272	-		145		5000169630600
 ChoripDong Seafood Mix	70	3	5	4	0	1	1	310	-		113		0761898718018
 Body Energy Club Chorizo Chicken & Egg White Wrap	183	11.3	19.7	6.3	1.4	0.7	1.8	296	-		284		0628090371444
-Circle K Chorizo Breakfast Wrap	259	9.3	29.3	11.5	1.5	1.5	3.3	526	-		270		0194283990000
-Loblaws Chorizo Breakfast Skillet Wrap	235	8.4	26.5	10.9	1.7	1.7	3.4	534	-		238		0061483021623
+Circle K Chorizo Breakfast Wrap	259	9.3	29.3	11.5	1.5	1.5	3.3	526	-		270		0194283990000	sandwich:270
+Loblaws Chorizo Breakfast Skillet Wrap	235	8.4	26.5	10.9	1.7	1.7	3.4	534	-		238		0061483021623	wrap:238
 Sainsbury's Chorizo De Navarra	519	24.5	0.8	46	0.8	2	17.4	1212	-		100		5063334025151
 Ashfield's Chicken & Chorizo Traybake	127	13.6	4.9	5.7	4.3	1.6		142	-		100		4061463960818
-Chorip dong Korean fusion rice cake cheese	214	5.1	47.9	0.7		3.3	0	228	-		215		0761898701096
+Chorip dong Korean fusion rice cake cheese	214	5.1	47.9	0.7		3.3	0	228	-		215		0761898701096	cup:860
 ChoripDong Vegetable Dumpling	188	8.2	30.6	3.5	2.4	3.5	1.8	365	-		85		0761898632796
 Choripdong Vermicelli (Oriental Style Noodle)	353	1.8	82.9	1.8					-		57		0761898315163
 Chorizo Bites	500	25	0	42.9	0	0	16.1	1107	-				0808912014685
 Chorizo Saucisson séché	400	26.7	6.7	30	0	0	10	1500	-				0629002071414
 Chorizo a la navarre	400	24	4	32	0	0	10	1600	-				0069401004895
 Chorizo style bangers	208	10.6	14.5	11.1	3.9	3.7	1		-		100		5056684900247
-Freybe Air Dried Chorizo Sausage	350	21	4	27	1	1	10	730	-		100		0064359784950
-Helmuts sausage kitchen Cherry Chorizo Sticks	190	23.8	9.5	7.1	4.8			1286	-		21		0628120206432
+Freybe Air Dried Chorizo Sausage	350	21	4	27	1	1	10	730	-		100		0064359784950	sausage:200
+Helmuts sausage kitchen Cherry Chorizo Sticks	190	23.8	9.5	7.1	4.8			1286	-		21		0628120206432	stick:21
 Italian Meat Master Chicken Chorizo Sausages	120	19	1	4	0	0	1	720	-		100		0628942301391
-Link Haus Baja Ya Ya Northern Mexican Fresh Chorizo	246	15.8	0.9	19.3	0	0.9	7	614	-		114		0794969207128
-Macro Foods Chicken Chorizo Breakfast Bowl	136	10.3	8.9	7	1.1	1.4	2.2	318	-		359		0729417465294
+Link Haus Baja Ya Ya Northern Mexican Fresh Chorizo	246	15.8	0.9	19.3	0	0.9	7	614	-		114		0794969207128	piece:114
+Macro Foods Chicken Chorizo Breakfast Bowl	136	10.3	8.9	7	1.1	1.4	2.2	318	-		359		0729417465294	container:359
 Morrisons Davidstow cheddar chorizoand jalapeno bake	300	9.3	6.3	26.2	2.4	0.9	18.2	400	-				5010525087641
-Okanagen Charcuterie Spicy Chorizo Charcuterie Snacks	190	23.8	4.8	7.1	0	0	2.4	810	-		21		0628120206456
+Okanagen Charcuterie Spicy Chorizo Charcuterie Snacks	190	23.8	4.8	7.1	0	0	2.4	810	-		21		0628120206456	sausage:21
 Rossdown Spicy Chorizo Ground Turkey	130	18	5	5	1	1	1.5	560	-		100		0628000600619
 Sauce bolognaise avoine & chorizo	80	3.2	8.8	4	4		0.8	200	-				0623798006513
 Saucisses chorizo doux	213	18.7	2.7	14.7	0	1.3	5.3	733	-				0181300088087
 Saucisson Chorizo Doux Tranché 100g	219	28.1	3.1	9.4	3.1	0	3.1	1719	-				0628114261638
 Saucisson salé à sec chorizo	367	23.3	3.3	30	3.3	0	10	1833	-				0661815019160
 Saucisson sec de porc chorizo piquant	340	22	2	28	2		10	2540	-				0880446000334
-Save-on Foods Save-on Chorizo Breakfast Wrap	246	8.9	25	12.1	1.6	1.6	4	544	-		248		0242985706991
+Save-on Foods Save-on Chorizo Breakfast Wrap	246	8.9	25	12.1	1.6	1.6	4	544	-		248		0242985706991	wrap:248
 Sombrero Chorizo Sausages Mild	300	14	3	26	1		9		-		100		0628204379250
 Spolumbo's Chorizo Pork Sausage	170	16	1	11	0	0	3.5	580	-				0207832608859
 Tortila With Chorizo	150	5	14	7.6	0.5	2.1	1.6	400	-				5063089006900
-Two Rivers Meats IPA Chorizo	202	17	1.1	13.8	0	1.1	4.8	574	-		94		0351515001147
+Two Rivers Meats IPA Chorizo	202	17	1.1	13.8	0	1.1	4.8	574	-		94		0351515001147	piece:94
 Uncuted Pork Chorizo	400	26.7	3.3	33.3	0	0	15	1467	-				0182504000448
-Western Family Uncooked Chorizo Pork Sausage Meat	220	16	1	17	0	1	7	550	-		100		0227027306001
-Wild fork Chicken Chorizo Sausage	104	20.8	0.8	2.4	0	0	0.4	312	-		125		0990002291264
+Western Family Uncooked Chorizo Pork Sausage Meat	220	16	1	17	0	1	7	550	-		100		0227027306001	package:400
+Wild fork Chicken Chorizo Sausage	104	20.8	0.8	2.4	0	0	0.4	312	-		125		0990002291264	sausage:125
 Borges Spanish Chorizo (sweet)	290	17	3	23	3	0	9	640	-		100		0225886206050
 ChoripDong Roasted Black Sesame Seeds	50	2	2	4	0	1	1	1	-		9		0761898715758
 Good Food Argentinian Choripan Burgers with Poblano Slaw	170	2.8	14.8	11.4	2.6		1.3	48	-		352		0681603602060
 Meadow Creek Chicken Chorizo Sausage	104	20.8	0.8	2.4	0	0	0.4	312	-		125		0843661005225
 President's choice Pc spanish chorizo semi dry cured sausage Hot	190	25	1	10	0		3.5	940	-		100		0060383153274
-Sainsbury’s Chicken & Chorizo Kofta Kebabs	100	10.3	3.5	4.9					-		220		00522120
-Sunworks Farm Organic Chicken Chorizo Sausage	174	16.5	0	11.8			4	594	-		85		0200409010758
-Borges Chorizo Traditional Sausage	320	11	14	24	2	0	2.5	5507	-		100		0229137506197
+Sainsbury’s Chicken & Chorizo Kofta Kebabs	100	10.3	3.5	4.9					-		220		00522120	kofta:110
+Sunworks Farm Organic Chicken Chorizo Sausage	174	16.5	0	11.8			4	594	-		85		0200409010758	link:85
+Borges Chorizo Traditional Sausage	320	11	14	24	2	0	2.5	5507	-		100		0229137506197	piece:100
 Borges Spanish Sausage Chorizo	290	17	3	23	3	0	9	640	-		100		0770773030343
 Chop N Block Orange & Walnut Chorizo	533	33.3	3.3	43.3	0	0	15	2100	-		30		0628347380045
-ChoripDong Bim Naegmyeon Noodles	255	7	54	1.2	4	0	0.5	10	-		200		0761898654255
+ChoripDong Bim Naegmyeon Noodles	255	7	54	1.2	4	0	0.5	10	-		200		0761898654255	bundle:200
 ChoripDong Boiled Fern Bracken	54	3.6	10.7	0	5.4	5.4	0	4	-		56		0761898611777
 ChoripDong Common Octopus	82	15.3	2.4	1.2				235	-		85		0761898665039
 ChoripDong Dried Anchovy Tiny 454 g	250	60	0	0	0		0	1650	-		20		0761898613702
 ChoripDong Korean BBQ Sauce for Pork Bulbogi	150	2	33	2	28	2		1930	-		100		0761898614037
-ChoripDong Korean Corn Crackers	400	3.3	83.3	6.7	16.7	0	0	83	-		30		0761843668542
-ChoripDong Korean Fusion Rice Cake (Sweet Potato)	200	4	46	0.5	5	0	0	150	-		100		0761898701126
-ChoripDong Korean Popcorn	400	0	86.7	3.3	3.3	0	0	67	-		30		0761898635247
+ChoripDong Korean Corn Crackers	400	3.3	83.3	6.7	16.7	0	0	83	-		30		0761843668542	piece:1.2
+ChoripDong Korean Fusion Rice Cake (Sweet Potato)	200	4	46	0.5	5	0	0	150	-		100		0761898701126	cup:100
+ChoripDong Korean Popcorn	400	0	86.7	3.3	3.3	0	0	67	-		30		0761898635247	cup:30
 ChoripDong Roasted Sesame	556	22.2	22.2	44.4	0	11.1	11.1	11	-		9		0761898716151
 Choripdong Korean Rice Cake	220	3	50	0	0	0	0	0	-		100		0761898763179
 Choripdong Pancake Mix Powder	350	9	77	1.1	5		0	840	-		100		8801013795134
 Choripdong Seasoned Wild Filefish	300	66.7	6.7	1.7	6.7			2667	-		30		0761898667866
 Choro Makers Candy Wafers	550	2.5	62.5	30	62.5	0	27.5	100	-		40		0879826017666
-Compliments Grilling Sausage Smoky Chorizo	320	13.6	1.6	28.8	0	0	11.2	528	-		125		0055742584110
-Costco Chorizo	350	21	4	27	1	1	10	1574	-		100		0064359784967
+Compliments Grilling Sausage Smoky Chorizo	320	13.6	1.6	28.8	0	0	11.2	528	-		125		0055742584110	sausage:125
+Costco Chorizo	350	21	4	27	1	1	10	1574	-		100		0064359784967	sausage:100
 De Tartine chèvre au chorizo	213	12	4.3	17.6	1.2		11.5		-		100		3700238339657
 Dulano Chorizo Slices	430	28	3	34	3	0	12	1574	-		25		4056489964650
-Empanada Queen Cheese And Chorizo Empanadas	385	18.5	27.7	21.5	0	1.5	9.2	71	-		65		0627987633184
-Fantino And Mondelo Dry Chorizo Sausage	400	26.7	6.7	30	0	0	10	1500	-		30		0629002072367
-Farm Boy Chorizo Piquant	429	21.4	0	35.7			14.3	964	-		28		0008912019925
+Empanada Queen Cheese And Chorizo Empanadas	385	18.5	27.7	21.5	0	1.5	9.2	71	-		65		0627987633184	piece:65
+Fantino And Mondelo Dry Chorizo Sausage	400	26.7	6.7	30	0	0	10	1500	-		30		0629002072367	slice:1.4
+Farm Boy Chorizo Piquant	429	21.4	0	35.7			14.3	964	-		28		0008912019925	package:224
 Farm Boy Plant Based Chorizo	170	15	9	9	0	5	1	400	-		100		0808912037677
 Fresh Prep Spicy Turkey Chorizo Elote Bowl	149	9.3	13.9	6.7	2.7	2.1	2.4	125	-		375		0090485803503
 Fresh Prep Turkey Chorizo And Peppers Rigatoni	118	8.2	11.4	4.8	3.6	1.6	1.4	143	-		440		0990485803657
 Freshprep Spicy Chorizo Mac And Cheese	179	8.8	18.4	8	4	1.9	3.2	227	-		375		0990485804548
 Freshprep Spicy Turkey Chorizo Elote Bowl	149	9.3	13.9	6.7	2.7	2.1	2.4	125	-		375		0990485803503
-Great Canadian Meat Hot Chorizo Smoked Sausage	387	29.3	4	28		2.7	10.7	1760	-		75		0825382500128
+Great Canadian Meat Hot Chorizo Smoked Sausage	387	29.3	4	28		2.7	10.7	1760	-		75		0825382500128	stick:75
 Higgidy Smoked Chorizo & Roast D Red Pepper Quiche	264	8.3	23.2	15.5	2.9	2.1	5.8	334	-				5060136256196
-Irresistibles Spicy Chorizo	333	26.7	3.3	23.3	0	0	8.3	1700	-		30		0059749988810
+Irresistibles Spicy Chorizo	333	26.7	3.3	23.3	0	0	8.3	1700	-		30		0059749988810	slice:7.5
 Luc’s Chorizo sausage	234	16.6	2.3	17.1	1.1	0.6		743	-		175		0204004008004
 Maison Fayard Saucisson Sec chorizo Spanish Style	490	28	1	41	1		15		-		100		0628451758075
 Marks & Spencers Spanish Chorizo And Cheese Tortill	230	8.4	5.6	18.3	1.3	2.3			-		100		29511839
-Meadow & Creek Spanish Chorizo Sausage	120	18.7	0.7	4.7	0	0.7	1.3	340	-		150		0843661000022
-Meadow & Creek Spanish Style Chorizo Sausage	120	18.4	0.8	4.8				352	-		125		0843661005096
-Meadow Creek Spanish Chorizo Torpedo Sausage	169	16.9	1.5	10.8	0	0	1.5	415	-		65		0843661007069
-Odd Sausage Chorizo verde	216	17.6	4	15.2	0	1.6	4.8		-		125		0628942053238
+Meadow & Creek Spanish Chorizo Sausage	120	18.7	0.7	4.7	0	0.7	1.3	340	-		150		0843661000022	sausage:150
+Meadow & Creek Spanish Style Chorizo Sausage	120	18.4	0.8	4.8				352	-		125		0843661005096	sausage:125
+Meadow Creek Spanish Chorizo Torpedo Sausage	169	16.9	1.5	10.8	0	0	1.5	415	-		65		0843661007069	piece:65
+Odd Sausage Chorizo verde	216	17.6	4	15.2	0	1.6	4.8		-		125		0628942053238	link:125
 Odd Sausage Spanish Chorizo	224	18.4	1.6	16	0	0.8	4.8	592	-		125		0628942053269
 Pajariel Chorizo	422	27	2.2	34	2.2	0.5		1495	-		100		5010292968853
-Pillera Chorizo	420	27.3	3.4	33	2.3	1.1	11.4	1784	-		88		0069401012562
-Presidents Choice Chorizo	240	17	2	19	0	1	6	560	-		100		0060383071448
+Pillera Chorizo	420	27.3	3.4	33	2.3	1.1	11.4	1784	-		88		0069401012562	sausage:88
+Presidents Choice Chorizo	240	17	2	19	0	1	6	560	-		100		0060383071448	sausage:100
 Rossdown Farms Meal starters Spicy Chorizo Turkey Sausage	147	18.7	4	6	1.3	1.3	2	560	-		75		0628000600633
-Safeway Chorizo Pork Sausage	121	18.8	2.4	3.6	0.6	0.6	0.9	612	-		165		0273361001836
-Solecito Chorizo Breakfast Burrito	179	6.9	21	7.6	1.7	1	2.4	369	-		290		0185747000213
+Safeway Chorizo Pork Sausage	121	18.8	2.4	3.6	0.6	0.6	0.9	612	-		165		0273361001836	sausage:165
+Solecito Chorizo Breakfast Burrito	179	6.9	21	7.6	1.7	1	2.4	369	-		290		0185747000213	piece:290
 Spolumbos Chorizo sausage	170	16	1	11		0	3.5	580	-		100		0207832810801
 Stapleton Sausage Turkey Chorizo	110	17	4	2	0	1	1	430	-		100		0877135001192
 Vancouver Soup Kale, Potato And Chorizo Soup	36	1.6	4.4	1.2	1.2	0.8	0.4	120	-		250	1	0627987167979
-Whole Foods Pork Chorizo	200	19	2	12	0	1	4	600	-		100		0213220009979
+Whole Foods Pork Chorizo	200	19	2	12	0	1	4	600	-		100		0213220009979	morceau:100
 Wild Fork Spanish Chorizo Sausage Meat	120	18	1	4.5	0	0	1.5	350	-		100		0843661007038
-Winnipeg Old Country Chorizo Smokies	260	22	4	17	1	1	6	970	-		125		0057254370083
-duBreton Chair à saucisse Chorizo / Chorizo Sausage Meat	230	16	3	17					-		100		0664158738811
+Winnipeg Old Country Chorizo Smokies	260	22	4	17	1	1	6	970	-		125		0057254370083	smokie:125
+duBreton Chair à saucisse Chorizo / Chorizo Sausage Meat	230	16	3	17					-		100		0664158738811	piece:100
 Chicken prawn and chorizo paella	121	5.9	17	3	0.7	0.9	0.8	296	-				5059697695940
 Chorizo Egg Scramble With Goat Cheese	220	15	17	10	2	2	4	510	-				0057000000851
 Chorizo portugais	293	22.7	1.3	21.3	0	0	8	800	-				0205427607744

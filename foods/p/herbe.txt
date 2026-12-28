@@ -3,7 +3,7 @@ Parmentier Sardines à l'huile d'olive et herbes de Provence	227	23	0	15	0	0	3.5
 Elle & Vire Carré Frais Ail & Fines Herbes	85	16	4.5	0.3	2.9	0.5	0.2	520	4		25		3480341000704
 Paysan Breton - Le Fromage Fouetté Madame Loïk - Ail et fines herbes	241	5.6	3	23	2.7	0	17	480	3				3412290071801
 Fromarsac L'original tartare ail & fines herbes	348	7	2.3	34.5	2.3	0	24.5	440	3	202	20		3272770094412
-Dare Breton Simplement Bien Fait Aneth et Fines Herbes Crackers	467	6.7	66.7	20	6.7	6.7	1.7	733	4	306 322 415 500 503	30		0055653639558
+Dare Breton Simplement Bien Fait Aneth et Fines Herbes Crackers	467	6.7	66.7	20	6.7	6.7	1.7	733	4	306 322 415 500 503	30		0055653639558	cracker:3
 Boursin Ail & Fines Herbes	385	8.5	3	37	2.2		25	520	3	202			3073781180848
 Tartare Fromage à tartiner Ail & Fines herbes	333	9	2.2	32	2.2	2.9	22	400	3		16		3272770014656
 HappyVore Boulettes tomate et herbes de Provence végétales et gourmandes 180g	222	15	5	15	2.4	4.3	1.6	312	4	267 461	176		3760324300121
@@ -51,7 +51,7 @@ Ail et herbes	100	0.7	20	3.3	13.3		0	2267	-				0057000035143
 Campbell's Herbed Chicken with Rice	40	1.6	6.8	0.8	0.4	0.4	0.2	308	-				0063211284119
 Campbell's Rich & Thick Stock, Herbed Chicken & Spices	36	1.2	6.8	0.4	0.8	0	0.1	240	-				0063211280555
 No Name Tartinade au fromage à la crème avec fines herbes et ail rôti	267	6.7	10	23.3	6.7		15	433	-				0060383142438
-Tre Stelle Natural Cream Cheese Product Herbs & Spices / Fines Herbes Et Épices	233	3.3	3.3	23.3	3.3		15	533	-		30		0060466093527
+Tre Stelle Natural Cream Cheese Product Herbs & Spices / Fines Herbes Et Épices	233	3.3	3.3	23.3	3.3		15	533	-		30		0060466093527	tbsp:15
 Trempette aux herbes fraîches	633	3.3	6.7	66.7	3.3		5	317	-				0817360001109
 Unico Pâte de tomates herbes italiennes	83	3.3	16.7	0	6.7	3.3	0	433	-		30	1	0067800000326
 Ail et herbes filets	240	9	27	11	5	1	3	640	-				0062218155798
@@ -63,7 +63,7 @@ Trader Joe's Herbes de Provence	0	0	0	0				0	1				00579278
 Dietz & Watson Herbed Turkey Breast	86	19	0	0.9	0	0	0	655	4	407	58		0031506016196
 Near East Herbed Chicken Couscous Mix 5.7 Ounce Paper Box	393	12.5	71.4	7.1	0.9	3.6	0.9	857	4		56		0072251001532
 Trader Joe's Herbed Tahini Sauce	271	8.5	8.5	23.7	0		4.2	373	-				00662536
-Herbes de provence spice blend	0	0	0	0			0	0	1		1		0092719373742
+Herbes de provence spice blend	0	0	0	0			0	0	1		1		0092719373742	tbsp:1
 Boursin Cuisine ail&fines herbes	167	6.7	6.7	13.3	1.7	1.7	8.3		-		60		0041757025878
 Herbalife F1 repas salé champignons et fines herbes	354	39	16	10	2.5	20	1.6		-		26		00000922
 Herbert Köttbullar	230	15	5.4	17	0.7		7.2	669					7350037196560
@@ -76,15 +76,15 @@ Charcuterie Charlevoisienne Pâté de foie aux fines herbes	160	18	2	9	0	0	3	660
 Spar veggie Crème fraîche vegan bio herbes	202	4.3	6.7	17	5.6	3.9	8.3				10		9100000981949
 Madame Loïk - ail & fines herbes	233	6.7	3.3	23.3	3.3		16.7	533	4				0194787000046
 Boursin mini ails et fines herbes	400	6.7	3.3	40		0	26.7	600	-				3073781182880
-BlueWater Crevette ail et herbe simple-à-cuire	86	9.5	4.8	3.8	0	1	1.4	543			105		0062218125692
-Herbert Adams Chunky Sous Vide Beef & Peppercorn	308	8	24.9	18.6	0.9		9.1	430	-		200		9311008003469
+BlueWater Crevette ail et herbe simple-à-cuire	86	9.5	4.8	3.8	0	1	1.4	543			105		0062218125692	shrimp:17.5
+Herbert Adams Chunky Sous Vide Beef & Peppercorn	308	8	24.9	18.6	0.9		9.1	430	-		200		9311008003469	pie:200
 Boulangerie Grissol Croutons ail et herbes	400	15	75	5	5		1	400	-				0056951459503
 Crevettes à l’ail et aux fines herbes	48	9.6	2.4	0.4	0		0.2	504	-				0731149358454
 Dare Vinta ail et fines herbes	500	10	70	22.5	10		5	500	4	1101 306 319 322 330 341 500 503			0055653633303
 Fromageboursin ail et fines herbes	567	6.7	46.7	40	10		20	733	-				0816475020326
 The aux herbes	0	0	0	0	0	0	0	0	-				80004495
 VegeNature Herbes de provence & onions (fermented cashew specialty)	400	10	16.7	33.3	0		8.3	700	-				0628055276036
-Your Fresh Market Oven Roasted Herbed Turkey Breast	104	16.7	4.2	2.1	0	0	0.4	875	-		48		0627735279428
+Your Fresh Market Oven Roasted Herbed Turkey Breast	104	16.7	4.2	2.1	0	0	0.4	875	-		48		0627735279428	tranche:16
 BlueWater Seafoods Herbes Citronnees Filets	240	9	21	13	4		2.5	520	-				0062218156696
 Ail aux fines herbes	167	6.7	33.3	0	0	0	0	1667	-				0871777000056
 Ails aux fines herbes dans l’huile	207	6.7	46.7	6.7	0		0	1800	-				0069413177693
@@ -116,12 +116,12 @@ Tourte aux herbes “Epirus”	255	6.6	29.2	13.2	1.9	1.9	4.7	453	-				5201231003
 Trempette aux fines herbes	667	3.3	6.7	70	3.3		5	667	-				0817658004805
 Château Fougères Brioche Fromage Ail & Fines Herbes	283	9.4	41.5	9.4	5.7	3.8		623	-		53		3700009283226
 Creekside Herbed Fromage Blanc	300	16.7	20	16.7	0	0	10	767	-		30		0201228012992
-Farm Boy Herbed Linguine	171	5.7	29.3	3.6	0.7	2.1	0.4	279	-		140		0291604706997
-Groupe Première Moisson Pâté de foie aux fines herbes	400	12.7	3.6	36.4	1.8	0	12.7	618	-		55		0029145685811
+Farm Boy Herbed Linguine	171	5.7	29.3	3.6	0.7	2.1	0.4	279	-		140		0291604706997	cup:140
+Groupe Première Moisson Pâté de foie aux fines herbes	400	12.7	3.6	36.4	1.8	0	12.7	618	-		55		0029145685811	tbsp:18.3
 Les fougères Saucisse fines herbes	152	16.8	5.6	6.4	4	0	2	472	-		125		0825248005132
 Pasquier Coq Au Poulet Et Porc Fines Herbes	162	20.8	3.1	6.9	0	0	2.3	454	-		130		0881012330664
-Ricardo Filet De Porc A L'ail Fines Herbes	152	19.2	2.4	7.2	0	0.8	0.8	392	-		125		0223834013286
-Sprucewood Handmade Cookie Herbes De Provence & Aged Cheddar Shortbread	483	13.8	27.6	34.5	0	0	20.7	621	-		29		0694656002206
+Ricardo Filet De Porc A L'ail Fines Herbes	152	19.2	2.4	7.2	0	0.8	0.8	392	-		125		0223834013286	piece:250
+Sprucewood Handmade Cookie Herbes De Provence & Aged Cheddar Shortbread	483	13.8	27.6	34.5	0	0	20.7	621	-		29		0694656002206	cookie:9.7
 Tablier Noir Bifteck herbes providence	180	21	1	10	0	0	1.5	300	-		100		0833307003937
 The big carrot Rotisserie chicken herbes provence	270	25	3	19	0		5	240	-		100		0210101019997
 Agrumes et fines herbes	67	0.7	6.7	3.3	6.7		0	733	-				0060383714697

@@ -8,7 +8,7 @@ Chabrior Crackers emmental et graines de courge x8 - BIO	455	18.8	44.6	19.9	1.9	
 Fleury Michon Poulet & Purée de Courgettes pointe de crème fraîche	114	5.7	11	4.9	2.6	1.5	2.5	240	4		300		3302740975103
 Soy Pané crousti fondant courgette, poivron, tomate, mozzarella	223	10	23	9	4	5	1.6	433	4		80		3175681297692
 Céréal Bio Les Tendres Carrés blé, petits pois, courgette & curry	208	13	19	8	3.5	4.1	0.9	1	4		100		3175681225084
-Cavendish Farms Shoestring Cut Courjulienne	141	2.4	24.7	3.5	0	2.4	0.4	153	4	450	85		0056210411235
+Cavendish Farms Shoestring Cut Courjulienne	141	2.4	24.7	3.5	0	2.4	0.4	153	4	450	85		0056210411235	piece:3
 Carrefour France Crackers Emmental Graines de courge BIO	429	17	51	15	1.7	13	2.9	560	3		200		3560070379736
 Florette PURÉE de COURGETTES	44	1.8	4.5	1.9	2.5	1.2	1.2	280	3		200		3422440006423
 Courgettes cuisinées à la provençale d'aucy 380g	79	1.4	4.9	5.5	4.9	2.2	0.7	264	3				3017800509999
@@ -18,7 +18,7 @@ Picard 8 Palets De Légumes Courgettes Jaune Et Verte Petits Pois Doux Carotte	8
 Bio Village Crackers Emmental Graines de Courge	437	18	48	17	2.4	10	4.8	760	3		25		3564707119221
 Carrefour BIO Mélange sarrasin, lentilles corail, quinoa rouge, graines de courges	354	19	55	5.1	1.8	7.2	0.9	4	1		50		3560071012403
 Cassegrain Courgettes à la Provençale 4/4	62	1.8	5.5	3.4	5.2	1.3	0.5	284	3		165		3083681042450
-Pacific Foods Soupe Crémeuse à La Courge Musquée	40	1.2	7.6	0.8	2.8	2	0.1	212	4		250		0052603054034
+Pacific Foods Soupe Crémeuse à La Courge Musquée	40	1.2	7.6	0.8	2.8	2	0.1	212	4		250		0052603054034	cup:250
 Naturellement bio Graines de courge crues	618	29.5	5.4	49.1	1.4	6	8.7	7	1				0083747000502
 Crackers bio emmental et graines de courge - paquet de 200g	449	20	46	18	0.5	11	5.5	720	3		25		3256224352471
 COURMAYEUR Eau Minérale Naturelle 1L	0	0	0	0	0	0	0	2	1		1000	1	8024884117809
@@ -43,9 +43,9 @@ Barres gaufrées courstillantes et crémeuse	556	13.9	50	33.3	22.2	8.3	13.9	361	
 Courgettes farcies	110	1.5	21.5	1.8	0	0.5	0.1	180	-				0062356540067
 Fusilli Pâte dee we pesto de courgettes	356	8.9	45.9	15.8	1.4	2.1	2.1	575	-				0850039593024
 Clarence Court Burford Browns 6 Large Eggs	131	12.6	0	9	0	0	2.5	156	1		50		5000306004240
-Clarence Court Traditional Leghorn Whites	131	12.6	0	9	0	0	2.5	156	1		60		5000306003984
+Clarence Court Traditional Leghorn Whites	131	12.6	0	9	0	0	2.5	156	1		60		5000306003984	egg:60
 M&S Food Courgettes	20	1.8	1.8	0.4	1.7	0.9	0.1	40	1		80		00849296
-Marks & Spencer Chargrilled Chicken Courgetti	64	7	2.5	2.6	0.8	1.3	0.8	177		300	370		00073592
+Marks & Spencer Chargrilled Chicken Courgetti	64	7	2.5	2.6	0.8	1.3	0.8	177		300	370		00073592	pack:370
 Farmer's Market Organic Butternut Squash / Courge Musquee	38	0.8	10.8	0	2.3	3.1	0	4	1		130		0638882002104
 Delhaize Garnalenkroon / Couronne de Crevettes	147	16	2.2	8.1	0.5	1.2		600	-		130		5400117611031
 Crous Escalope viennoise courgettes ble pilaf	130	6	14	5.4	1.2	1.7	1.3	224	-		450		00087124
@@ -60,22 +60,22 @@ Clarence Court Burford Browns 6 Eggs Assorted Sizes	131	12.6	0	9	0	0	2.5	0	1		10
 Marks & Spencer Courgette and Halloumi Triangles	271	7.4	29.9	14	2.7	1.9	3.5	412	3		25		00862394
 Courgette spanish omelette	173	5.3	16	9.1	2.8	2.4	1.4	312	3				5010292971990
 Fleurs des Champs Reste de courgette	65	1.4	6.4	3.4	5.1	1.5	0.6	850	4	330	100		2006050181223
-M&S Food Chicken & Mushroom Courgetti	74	9.4	1.8	3	1.1	1.3	1.3	180	-		370		29438228
+M&S Food Chicken & Mushroom Courgetti	74	9.4	1.8	3	1.1	1.3	1.3	180	-		370		29438228	pack:370
 Clarence Court Burford Buff Eggs	131	12.6	0	9	0		2.5	153	-		100		5000306517580
 Asda Courgettes	21	2	2	0.4	1.9	1.2	0.1	4	1				5057172194940
 Sainsbury's Courgettes	22	2	1.9	0.5	1.8	1.2	0.1	4	1				01085808
 Cuisine à Christine Macaroni au fromage et courges	141	2.9	25.7	2.7	1.7	1.1	0.7	95	4	1100 330 412 415 422	350		0628055430148
 Clarence Court Burford Browns 10 Assorted Size Eggs	131	12.6	0	9	0.3	0	2.5	153	1		100		5000306004233
 Happy Planet Crémeuse courge butternut	52	0.8	8.4	2	1.2	0.8	0.8	69			250	1	0779172616479
-Waitrose Cheddar Courgette And Pea Crustless Quiche	173	6.2	14	10	3.1	1.3	4.7	197	3		85		5000169671849
+Waitrose Cheddar Courgette And Pea Crustless Quiche	173	6.2	14	10	3.1	1.3	4.7	197	3		85		5000169671849	quarter:85
 Aldi Palets courgette	110	4.6	8.5	5.7	3.3	3.4	0.6	328	4		75		2006050156085
 Clarence Court Braddock Whites Free Range Duck Eggs	140	12.7	0.3	9.8	0.3	0	2.6	310	-		100		5000306002543
 President's Choice Courge musquée nouilles de legumes comgelées	60	2	14	0	3		0	0	-				0060383215477
 President's Choice Soupe courge musquée	110	2	22	1.5	7		0.5	400	-			1	0060383020224
-Freah Court Classic Guacamole	150	3.3	6.7	13.3	6.7	6.7	1.7	383	-		30		0850024767386
+Freah Court Classic Guacamole	150	3.3	6.7	13.3	6.7	6.7	1.7	383	-		30		0850024767386	tbsp:15
 Clarence Court Duck Eggs	163	14.3	0	11.8			2.9	300	-				5000306517375
 Waitrose Courgette, Feta & Pea Salad	278	11.8	23.6	13.7					-		240		5063210096541
-Arvisais La basse cour	459	4.5	59.1	27.3	54.5	4.5	18.2	0	-		22		0065362264170
+Arvisais La basse cour	459	4.5	59.1	27.3	54.5	4.5	18.2	0	-		22		0065362264170	piece:22
 Bio squoosh courgébleuet	67	1.1	16.7	0	13.3	1.1	0		-				0628619002118
 Courge musquée en dés	53	1.2	12.9	0	0		0	0	-				0059749961929
 Couronne de crevettes cuites	100	21	0	1	0	0	0.3	220	-				0678044000814

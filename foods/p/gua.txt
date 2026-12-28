@@ -3,14 +3,14 @@ Synergy Guava Goddess	13	0	3.4	0	3.4	0	0	0	1		473	1	0722430900162
 Wholly Guacamole minis	193	1.8	8.8	15.8	0	5.3	3.5	351			57		0616112682517
 L'atelier Blini Guacamole Extra	111	1.5	5.6	8.3	1.1	4.2	2.3	376	4	202 300 330 415			3292070006564
 Celsius Sparkling Kiwi Guava	3	0	0.6	0	0			1	4	330 955	355	1	0889392010145
-Kirkland Signature Organic Chunky Guacamole	127	1.4	8.5	11.3	1.4	5.6	1.4	465	3		71		0096619228027
+Kirkland Signature Organic Chunky Guacamole	127	1.4	8.5	11.3	1.4	5.6	1.4	465	3		71		0096619228027	unit:71
 Sunberry farms Guava nectar	60	0.9	14.7	0	12.5	1.7			4	330	232		0856128004815
 Old El Paso Sauce apéritif Guacamole	77	1.7	9.5	3.2	3	1.5	0.6	340	4	140 161b 300 330 575	15		8410076421449
-Good Foods Chunky Traditional Guacamole	117	3.3	6.7	11.7	0	6.7	1.7	467	3		30		0736798902539
-Guayaki Yerba Mate Organic Tropical Uprising Yerba Mate	13	0	2.8	0	2.4			2	4	330 960	458	1	0632432000046
+Good Foods Chunky Traditional Guacamole	117	3.3	6.7	11.7	0	6.7	1.7	467	3		30		0736798902539	tbsp:15
+Guayaki Yerba Mate Organic Tropical Uprising Yerba Mate	13	0	2.8	0	2.4			2	4	330 960	458	1	0632432000046	can:458
 Ifantis Guacamole salad	187	1.5	1.5	18.3	1	3.4	4	10	1	300			5201310722995
 Monster Ultra Vice Guava	2	0	1.1	0	0	0	0	78	4	129 211 330 331 414 445 950 955 968			0070847898146
-Good Foods Organic Chunky Guacamole	121	3	9.1	10.6	1.7	6.1	1.5	455	3		33		0736798001126
+Good Foods Organic Chunky Guacamole	121	3	9.1	10.6	1.7	6.1	1.5	455	3		33		0736798001126	tbsp:16.5
 Holy Moly Guacamole	144	1.6	2.5	13	0.5	6	3.5	296	3		100		5060504310000
 Ethiquable Guatemala grand cru alta verapaz	603	9	24	49	18	17	29	60	3		100		3760278861723
 Mister Free'd Tortilla Chips Avocado Guacamole Flavour	522	7.1	67	24	1.6	4.7	3.7	400	4	141 330	20		5060367450578
@@ -30,26 +30,26 @@ Ducros Melange pour guacamole	328	14	47	5.7	10		0.5	108	4	330 551			316629144010
 Better Good Guacamole Flavored Tortilla Chips	500	3.6	60.7	25	3.6	3.6	3.6	786	4	296 330	28		0194346191604
 Waterloo Sparkling Water Guava Berry	0	0	0	0	0	0	0	0				1	0819215023618
 Herdez Guacamole Salsa	194	0	6.5	16.1	3.2		3.2	774	4	102 110 133 316 330 415	31		0072878805728
-Hippie Snacks Avocado Crisps, Guacamole	500	16.7	43.3	30	3.3	10	10	1067	3	330	30		0625691140035
+Hippie Snacks Avocado Crisps, Guacamole	500	16.7	43.3	30	3.3	10	10	1067	3	330	30		0625691140035	crisp:2.5
 Compliments Guacamole	233	3.3	13.3	20	3.3	6.7	3.3	417	4	330 415	30		0055742566468
-Yucatan Authentic Guacamole Mild	167	3.3	10	15	3.3	6.7	1.7	450	4	330 415	30		0767119521696
+Yucatan Authentic Guacamole Mild	167	3.3	10	15	3.3	6.7	1.7	450	4	330 415	30		0767119521696	tbsp:15
 Yucatan Restaurant Style Guacamole	150	3.3	10	13.3	3.3	6.7	1.7	145	4	330 415	30		0767119721690
 Tesco Guacamole	154	1.3	4.3	14	2.2	3	3.2	279	3	300	100		5063445801309
 Banane de Guadeloupe & Martinique Bananes	93	1.2	20.5	0.3	15	3	0.1	0	1				3347761000663
 Wholly guacamole	200	3.3	10	16.7	0	2	3.3	350	-		30		0616112669587
 Freshana El Grande Guacamole Dip Mix	344	0	77.8	0	33.3		0	3111	-				0060841010071
 Irrésistibles Café moulu Guatemala	1	0.2	0.3	0	0		0	0	-				0059749958011
-El Sabroso guacachip Guacamole Tortilla Chips	480	6	64	26	2	4	2	520	-		50		0078907100086
+El Sabroso guacachip Guacamole Tortilla Chips	480	6	64	26	2	4	2	520	-		50		0078907100086	chip:2.6
 Guacamole	48	1	2	4	0	1	1	100	-				0060383046354
 El Sabroso Guacamole Tortillas Spicy Guacachip	500	7.1	57.1	28.6	0	3.6	3.6	714	4	102 129 133 171 330 621 627 631	28		0078907500749
 Jumex Guava Nectar Guava Nectar	42	0	10.4	0	9.6	0.9	0	16	4	330 955	335	1	0076406021604
 Wholly Guacamole Classic	211	1.8	8.8	17.5	1.8	5.3	3.5	474			57		0616112031001
-Craize Guava Toasted Snack Crackers	400	6.7	86.7	5	26.7	3.3	0	250		392	30		0860493002284
+Craize Guava Toasted Snack Crackers	400	6.7	86.7	5	26.7	3.3	0	250		392	30		0860493002284	cracker:2.5
 Foco Guanabana	48	0	12	0	12	0	0	8	4	330 466	350	1	0016229903534
 Kirkland Signature Chunky Guacamole	155	1.4	7	12.7	1.4	4.2	2.8	493	3	330	71		0096619227938
 Trader Joe's Organic Guava Fruit Spread	211	0	52.6	0	52.6	0	0	0	4	330	19		00813006
-Freshness Guaranteed 12 Grain And Seed Sandwich Loaf	265	10.2	42.9	7.1	4.1	4.1	0	449	3		49		0078742010618
-Guayaki Organic Unsweetened Traditional Tereré	1	0	0.2	0	0			0	4	296	473	1	0632432911502
+Freshness Guaranteed 12 Grain And Seed Sandwich Loaf	265	10.2	42.9	7.1	4.1	4.1	0	449	3		49		0078742010618	slice:49
+Guayaki Organic Unsweetened Traditional Tereré	1	0	0.2	0	0			0	4	296	473	1	0632432911502	bottle:473
 Itinéraire des Saveurs Guacamole PREMIUM - 180g	162	1.5	3.2	15	0.5	4.1	3.8	290	4	202 300 330 401	30		3250390751670
 Bjorg Muesli Énergie (cacao, banane, guarana)	362	11	65	4.8	4.5	9.6	1.3	24					3229820804248
 Guacamole à base d'avocat frais	125	1.4	3.6	11	1.2	4.2	1.7	336	4	300 330 401			3256220269728
@@ -58,53 +58,53 @@ Holy Moly Guacamole Chip & Dip	228	2.8	18	15	0.6	6	3.3	292	3		75		5060504311960
 Monster Energy Ultra Vice Guava	3	0	0.7	0	0	0	0	72	4	129 202 211 330 331 955 968	500	1	9342866001540
 Guayaki Organic Sparkling Cranberry Pomegranate Yerba Mate	23	0	5.4	0	4.8			0	3	330	355	1	0632432333304
 V8 Energy Watermelon Guava	22	0	5.3	0	4.9		0	22046	4	330 955	237	1	0051000292285
-Wholly Guacamole Chunky	200	0	6.7	16.7	0	3.3	3.3	367	3		30		0616112866719
-Good Foods Chunky Guacamole	121	1	3	10.6	0	2	0.5	150	3		33		0736798903116
+Wholly Guacamole Chunky	200	0	6.7	16.7	0	3.3	3.3	367	3		30		0616112866719	tbsp:15
+Good Foods Chunky Guacamole	121	1	3	10.6	0	2	0.5	150	3		33		0736798903116	tbsp:16.5
 Jarritos Jarrito, Guava	29	0	7	0	7			3	4	129 211 330	370	1	0090478410081
-Sabra Guacamole With Lime	161	0	9.7	14.5	0	6.5	3.2	484	4	415	31		0040822345743
+Sabra Guacamole With Lime	161	0	9.7	14.5	0	6.5	3.2	484	4	415	31		0040822345743	tbsp:15.5
 Tostitos Hint of guacamole	536	7.1	60.7	28.6	3.6	3.6	3.6	536	4	102 110 133	28		0028400518178
 Herdez Traditional Guacamole	200	3.3	6.7	16.7	1.3	3.3	3.3	367	1		30		0072878865722
 Trader Joe's Organic Chunky Homestyle Guacamole	133	0	10	15	3.3	3.3	3.3	400	3	330	30		00714983
 Trader Joe's Spicy Mango Habanero Guacamole	117	0	10	8.3	3.3	3.3	0	400	3	260	30		00810678
-Carman's Energy Guarana + Protein Choc Peanut Butter	402	15.5	45.5	23.5	20.5	8.5	8.8	155	4	322 422	40		9319133339613
+Carman's Energy Guarana + Protein Choc Peanut Butter	402	15.5	45.5	23.5	20.5	8.5	8.8	155	4	322 422	40		9319133339613	bar:40
 Freshness Guaranteed Lemon Pepper Flavored Fully-Cooked Rotisserie Chicken	298	22.6	1.2	22.6	0	0	7.1	476	4	330 392 407	84		0078742374116
-Walmart Chuncky Guacamole	150	3.3	6.7	13.3	0	6.7	1.7	450	-		30		0681131354813
+Walmart Chuncky Guacamole	150	3.3	6.7	13.3	0	6.7	1.7	450	-		30		0681131354813	tbsp:15
 La Croix Sparkling Water Guava Sao Paulo	0	0	0	0	0		0	0	1				0012993441135
-Aldi Classic Guacamole	150	3.3	10	13.3	1.5	6.7	1.7	367	3		30		4061459711738
+Aldi Classic Guacamole	150	3.3	10	13.3	1.5	6.7	1.7	367	3		30		4061459711738	tbsp:15
 Crunchmaster Avocado Toast Guacamole Crunchy, Baked Rice Crackers	433	6.7	76.7	10	3.3	3.3	1.7	467	4	330	30		0879890002506
 GoGo SqueeZ Variety Pack (Apple Apple, Apple Mango Guava, Apple Pineapple	67	0	14.4	0	12.2	1.1	0	0	-				0848860048714
 Natures Nectar Strawberry Guava Mojito Mocktail	40	0	10.1	0	9.7	0.4	0	0	-		227		4061462531163
-Ocean Bomb Sparkling Water Guava Flv	36	0	9.1	0	9.1	0	0	8	-		330	1	4712966543489
-Taylor Farms Guacamole Crunch	100	2	9	6	3	2	1	210	4	160c 330 414 415	100		0030223060062
+Ocean Bomb Sparkling Water Guava Flv	36	0	9.1	0	9.1	0	0	8	-		330	1	4712966543489	can:330
+Taylor Farms Guacamole Crunch	100	2	9	6	3	2	1	210	4	160c 330 414 415	100		0030223060062	cup:100
 7 Select Passionfruit Guava Sparkling Soda	37	0	8.7	0	8.5	0	0	8	4	129 202 211 330 414 445	355	1	0421401019963
 Celsius SPARKLING KIWI GUAVA FLAVOUR ENERGY DRINK	3	0.3	0	0	0	0	0	0	4	330 950 955	355	1	0889392607215
 Garden Fresh Gourmet Guacamole Tortilla Chips	460	8	56	24	2	0	2	800	4	102 110 133 171 270 306 330 621	50		0647671608021
-Guayaki Yerba Mate Enlighten Mint	26	0.2	6.3	0	6.1				4	330	458	1	0632432000114
+Guayaki Yerba Mate Enlighten Mint	26	0.2	6.3	0	6.1				4	330	458	1	0632432000114	can:458
 Guayakí Peach Yerba Mate Non Sparkling Beverage	4	0	0.9	0	0.7	0	0	3	4	960	458	1	0632432000374
 Herdez Mild Traditional Guacamole	167	3.3	6.7	16.7	0	3.3	1.7	317	3		30		0072878174947
-Rubicon Exotic Sparkling Guava Beverage	25	0	6.2	0	6.2	0	0	6	4	163 330 412 415	355	1	0064579332634
-Western Family Spicy Guacamole	150	3.3	6.7	10	1.6	6.7	1.7	383	3	260	30		0062639361426
-Yucatan Guacamole	90	1	6	8	1	4	1	260	4	330 415	57		0767119520682
-Sabra Guacamole Classic	167	3.3	6.7	15	0	3.3	3.3	500	3		30		0040822345699
+Rubicon Exotic Sparkling Guava Beverage	25	0	6.2	0	6.2	0	0	6	4	163 330 412 415	355	1	0064579332634	can:355
+Western Family Spicy Guacamole	150	3.3	6.7	10	1.6	6.7	1.7	383	3	260	30		0062639361426	tbsp:15
+Yucatan Guacamole	90	1	6	8	1	4	1	260	4	330 415	57		0767119520682	pot:57
+Sabra Guacamole Classic	167	3.3	6.7	15	0	3.3	3.3	500	3		30		0040822345699	tbsp:15
 Yucatan Guacamole authentic	167	0	10	15	3.3	6.7	1.7	406	4	330 415	30		07172104
 Yucatan Mild Guacamole	50	1	3	4	1	2	0.5	140	4	330 415	30		0767119328394
 Macha Foods Guacamole	154	0	11.5	11.5	3.8		0	577	4	102 129 133 171 334 414 415 621			0859082003610
-Honolulu Cookie Passion Orange Guava Mini Bites	462	3.8	53.8	26.9	19.2		15.4	404	4		26		0704276007434
+Honolulu Cookie Passion Orange Guava Mini Bites	462	3.8	53.8	26.9	19.2		15.4	404	4		26		0704276007434	cookie:5.2
 Sainsbury's Guacamole	154	1.3	4	14.2	1.2	2.9	3.2	197	3	300			01731323
 Calavo de Mexico SA de CV Authentic Guacamole	167	3.3	10	13.3	0		1.7	383	-				0070740616359
 Fontaine santé Guacamole	120	3	9	9	0		1.5	84	-				0770333040003
 Guanlong Dongguan Rice Vermicelli	349	8.4	77.6	0.1	1.9		0.1	0	-		67		6920077520109
 Guarana Antartica The Brazilian Original Guarana Soda	40	0	10.3	0	10.3			6	-		350	1	7891991013901
-President's Choice Original Chunky Guacamole	150	1.7	6.7	13.3		3.3	1.7	317	-		30		0060383046385
-Wholly Guacamole Chunky Guacamole Medium	200	3.3	10	16.7	0	3.3	8.3	333	-		30		0616112156728
+President's Choice Original Chunky Guacamole	150	1.7	6.7	13.3		3.3	1.7	317	-		30		0060383046385	tbsp:15
+Wholly Guacamole Chunky Guacamole Medium	200	3.3	10	16.7	0	3.3	8.3	333	-		30		0616112156728	tbsp:15
 Crunchmaster Avocado Toast Guacamole	130	2	23	3	1	1	0.5	140	-		100		0879890002827
 Herdez Guacamole	117	1.7	6.7	8.3	1.7	3.3	1.7	467	-		60	1	0072878438322
 We Guac Fresh Chunky Guacamole	167	0	6.7	16.7	0	0	3.3	367	-				0810044101256
 We guac® Fresh Chunky Guacamole Spicy	167	0	6.7	16.7	0	3.3	6.7	383	-		30		0810044101140
-Tandy’s Guava Jam	267	0	66.7	0	53.3	0	0	0	-		15		0810349004573
-President's Choice Pink Guava Paradise	50	0.7	12.1	0	9.3	1.4	0	0	-		140		0060383101404
-Heytea Guava Jasmine Milk Tea	44	0.7	7	1.4	6.3	0	1.1	65	-		350	1	6974348723447
-PC Blue Menu Passion Fruit Guava Sparkling Water	0	0	0	0	0	0	0	0	-		355	1	0060383097004
+Tandy’s Guava Jam	267	0	66.7	0	53.3	0	0	0	-		15		0810349004573	g tbsp:1
+President's Choice Pink Guava Paradise	50	0.7	12.1	0	9.3	1.4	0	0	-		140		0060383101404	cup:112
+Heytea Guava Jasmine Milk Tea	44	0.7	7	1.4	6.3	0	1.1	65	-		350	1	6974348723447	bottle:350
+PC Blue Menu Passion Fruit Guava Sparkling Water	0	0	0	0	0	0	0	0	-		355	1	0060383097004	can:355
 President's Choice Original Guacamole	150	1.7	6.7	13.3	0	3.3	1.7	317	-		30		0060383046736
 100% juice blend Guava	44	0.4	11.2	0	9.2	0	0		-				0064579007600
 AL Juice (Guava)	48	0	12	0	11.2	0.8	0		-				0774557911088
@@ -113,109 +113,109 @@ Guava Drink	48	0	11.6	0	10.4	0	0		-				0061483003483
 Guava Nectar	68	0	16.8	0.2	14.8	1.6	0.2		-				0062356503727
 Maté Grapefruit Guava	11	0.1	3.1	0	2.3		0		-				0628504157046
 Real guava juice	65	0	16	0	15	1	0		-				8901207018589
-Bai Chuan Hongruan Guava Fruit Flavor Sugar	400	0	100	0	75	0	0	50	4	330 950	12		6920339004118
+Bai Chuan Hongruan Guava Fruit Flavor Sugar	400	0	100	0	75	0	0	50	4	330 950	12		6920339004118	piece:3.1
 Marks & Spencers Chunky Guacamole	159	0.9	4.1	14.5	3.2	4.2	3	240	2	300 330	170		00835848
 Freshness guaranteed Chicken egg roll	225	8.8	25	8.8	2.5	2.5	1.9	575	4	306 322 330 407 410 412 415 433 450 466 500 552	80		0078742223735
-Member's Mark Classic Guacamole Minis	155	1.4	8.5	14.1	0	7	2.1	437	3		71		0193968100759
+Member's Mark Classic Guacamole Minis	155	1.4	8.5	14.1	0	7	2.1	437	3		71		0193968100759	container:71
 Taylor Farms Veggies & Guacamole	54	1.1	6.5	3.3	2.7	3.3	0.5	190			184		0030223061472
 El Sabroso Original Guacachip	500	7.1	64.3	25	3.6		1.8	500	4	102 110 133 270 330	28		0078907449741
 GoGo Squeez Active Fruit Pouch: Strawberry and Guava blend	64	0	15.5	0	11.8	1.8	0	0	1		110		0848860050168
 Member Mark Guacamole flavored tortilla chips	500	7.1	60.7	28.6	0	7.1	3.6	643	4	296 330 627 631	28		0193968564575
-Stop And Shop Guacamole	133	3.3	6.7	10	0	6.7	0	500	3		30		0810041599063
+Stop And Shop Guacamole	133	3.3	6.7	10	0	6.7	0	500	3		30		0810041599063	tbsp:6
 Trader Joe's Greek Yogurt Guava Passion Fruit	120	7.3	13.3	4	11.3	0	2.7	33	4		150		00644013
 Trader Joe's Guacasalsa	67	0	6.7	5	3.3	3.3	0	450	3		30		00755375
 365 Whole Foods Market Guacamole Traditional	158	1.8	10.5	14	0.6	7	1.8	404	4	260 330 415	57		0099482506438
 Aldi Chunky Guacamole	200	0	6.7	16.7	0	3.3	3.3	433	3	330			4099100283549
-Calavo de Mexico SA de CV Pico de Gallo Guacamole	133	3.3	8.3	11.7		5	1.7	350	3		30		0070740615239
-Iberia Guava Paste	338	0	80	2	70	4	0	25	4	330	40		0075669175024
-Park Street Deli Guacamole Classic	211	1.8	8.8	17.5	1.8	5.3	1.8	509	3		57		4099100005790
+Calavo de Mexico SA de CV Pico de Gallo Guacamole	133	3.3	8.3	11.7		5	1.7	350	3		30		0070740615239	tbsp:7.5
+Iberia Guava Paste	338	0	80	2	70	4	0	25	4	330	40		0075669175024	slice:40
+Park Street Deli Guacamole Classic	211	1.8	8.8	17.5	1.8	5.3	1.8	509	3		57		4099100005790	mini cup:57
 Zaaschila Guacamole & Habanero Hot Sauce	80	2	7	5	3	4	0.5	700	4	102 110 330 415	30		0636817122651
 Goya Guava Paste	321	0	78.6	0	28.6	3.6	0	71	4	129 211 330 440	28		0041331030700
 Sabra Guacamole	145	3.2	9.7	12.9	0	6.5	1.6	387	4		31		0040822341349
-Antarctica Guarana	100	0	26	0	26			30	4	150a 202 211 330	355	1	0678963100206
+Antarctica Guarana	100	0	26	0	26			30	4	150a 202 211 330	355	1	0678963100206	can:355
 Celsius Kiwi Guava Lime	188	0	37.7	0	0	0	0	188	4	330 414 955 968			0889392080629
 Frupack Nectar de guanabana	46	0.4	11.7	0	10.8	0.8	0	6	-		240	1	7709339111366
-Knjaz Miloš Mojito Guarana	47	0	11.6	0	10.4		0	4	4	445	500	1	8600037002828
-Sabra Smart Snackers Guacamole & Rolled Tortilla Chips	278	2.5	22.8	19	1.3	5.1	3.8	468	3		79		0040822343893
+Knjaz Miloš Mojito Guarana	47	0	11.6	0	10.4		0	4	4	445	500	1	8600037002828	bottle:500
+Sabra Smart Snackers Guacamole & Rolled Tortilla Chips	278	2.5	22.8	19	1.3	5.1	3.8	468	3		79		0040822343893	container:79
 Aldi Spicy Guacamole	150	3.3	10	13.3	0	6.7	1.7	383			30		4061459714708
 Bonne Maman Guava Preserves	250	0	65	0	65	3.2	0.1	7	4	440	20		0088702129519
 Freshness Guaranteed Chicken Drumsticks	152	17	0	8.9	0	0	2.2	143			112		0681131090278
 Freshness Guaranteed WHITE MEAT CHICKEN SALAD with Cranberries, Celery and Pecans	240	12	13	16	10	1	2.5	210	4	330	100		0078742223506
 Great Value Spicy guacamole mini cups	140	1.8	10.5	12.3	0	7	1.8	404	3		57		0681131221665
 Guangdong Foodstuff Import & Export Superior light soy sauce	67	6.7	6.7	0	6.7	2.9	0.6	7200	3	202	15		0722337819048
-Guayaki Organic Sparkling Grapefruit Ginger Yerba Mate	20	0	4.5	0	4.2			0	4	330 960	355	1	0632432333205
-Guayaki Organic Sparkling Lima Limon Yerba Mate	0	0.3	0	0	0		0	0			355	1	0632432333601
+Guayaki Organic Sparkling Grapefruit Ginger Yerba Mate	20	0	4.5	0	4.2			0	4	330 960	355	1	0632432333205	can:355
+Guayaki Organic Sparkling Lima Limon Yerba Mate	0	0.3	0	0	0		0	0			355	1	0632432333601	can:355
 Oca Organic Guava Passion Fruit Plant-Based Energy Drink	17	0	4.2	0	2.5	0	0		4	330 414			0024474007853
 Walmart Chunky Guacamole	150	3.3	6.7	13.3		6.7	1.7	467			30		0681131354806
-¡Yo Quiero! Chunky Guacamole	150	3.3	6.7	11.7	0	6.7	0	567	-		30		0810041590015
+¡Yo Quiero! Chunky Guacamole	150	3.3	6.7	11.7	0	6.7	0	567	-		30		0810041590015	tbsp:15
 Voelkel START SHOT Rote Bete Ingwer Guarana	36	1	7.5	0.5	6.3		0.1	44				1	4015533066184
-Ancel Guava Marmalade	237	0	57.9	0	52.6	2.6	0	0	4	110 127 129	19		0074566131317
+Ancel Guava Marmalade	237	0	57.9	0	52.6	2.6	0	0	4	110 127 129	19		0074566131317	tbsp:19
 Trader Joe's Passion Fruit Orange Guava 100% Juice Blend	44	0	12.4	0	11.6	0.8	0	36			250	1	00833660
 Dena Deans Cantina Guacamole	345	3.5	6.9	34.5			10.3	621	-		29		0071840300117
 Guacamole flavored Tortilla Chips	130	2	18	7	1		0.5	140	4	102 110 133 270 330			0078907450310
-Guayaki Organic Mint Tereré	11	0	2.7	0	2.3			0			473	1	0632432911205
+Guayaki Organic Mint Tereré	11	0	2.7	0	2.3			0			473	1	0632432911205	bottle:473
 suja ORGANIC IMMUNITY Strawberry Guava	18	0.3	4.2	0	3.7	0.3		3	4	327 960	354	1	0818617022694
 Fraises et Framboises Guariguette	39	0.6	6	0.5	5.6	3.8	0	10	-				3760260720007
 Presidents choice Passion fruit and guava Greek yogurt	160	8	11	9	10		6	26	-		115		0060383059965
 Bakoma SKYR Z CHIA Ananas Guava	88	4.7	14	1.3	13	0.6	0.9	32	-				5900197032967
 Freshness Guaranteed Traditional Fully Cooked Rotisserie Chicken	298	22.6	0	22.6	0	0	7.1	298	-		84		0262810503977
-Glug! Pink Guava Juice	44	0	11	0	10.5			2	-		320	1	5038167009173
-IYO Quiero! Organic Guacamole	167	3.3	10	13.3	0	6.7	1.7	433	-		30		0810041591937
+Glug! Pink Guava Juice	44	0	11	0	10.5			2	-		320	1	5038167009173	container:320
+IYO Quiero! Organic Guacamole	167	3.3	10	13.3	0	6.7	1.7	433	-		30		0810041591937	tbsp:15
 Soursop Guanabana	67	1.7	20	0	13.3	1.7	0		-				0811490021471
 Guatemala	397	14.4	40.2	15.4		19.8		74					0853086001306
 Candy Kittens Sweet Raspberry & Guava	348	0.1	85	0.2	62	0.5	0.1	52	4	270 296 330 440 903			5060384262949
 Old El Paso Chunky Guacamole Imp	71	0.9	8.2	3.6	2.9	0.9	0.5	312	4	140 161b 223 300 330			8410076421074
 V Guarana Energy Drink	4	0.4	0.4	0	0	0	0	122	4	202 211 330 331 500 950 955 968	250	1	94129823
 Lidl Chunky Guacamole	138	1.5	4.5	12.2	2.8	2.3	2.9	240	3				4056489198338
-Waitrose Guacamole	184	1.2	4	17.4	3.1	3.1	3.5	176	3	300	42		5000169579756
+Waitrose Guacamole	184	1.2	4	17.4	3.1	3.1	3.5	176	3	300	42		5000169579756	pot:170
 Vibe Acai Acai Original with Guarana	103	0	18.1	3.1	16.2	1.9	0.8	13	4	330 412 415	160		7895099442199
-Freshness Guaranteed Mild Guacamole Mini Cups	158	1.8	10.5	14	1.8	7	1.8	386	3		57		0681131221658
+Freshness Guaranteed Mild Guacamole Mini Cups	158	1.8	10.5	14	1.8	7	1.8	386	3		57		0681131221658	mini cup:57
 Guangdong PRB Bio-Tech Pearl River Bridge, Superior Dark Soy Sauce, Mushroom	133	6.7	26.7	0	13.3	2.7	0	2200	3			1	0722337816047
-Jumex Nectar, Guanabana, Guanabana	42	0	10.7	0	10.7	0	0	21	4	330 955	335	1	0076406022403
+Jumex Nectar, Guanabana, Guanabana	42	0	10.7	0	10.7	0	0	21	4	330 955	335	1	0076406022403	can:335
 Park Street Deli Guacamole Spicy Singles	211	1.8	8.8	17.5	8.8	5.3	2.6	446	3		57		4099100005806
 Freshness Guaranteed Raw Brazil Nuts	643	14.3	10.7	67.9	3.6	7.1	16.1	0	1		28		0078742221465
-Wholly Guacamole Spicy Guacamole Minis	193	1.8	10.5	15.8	1.8	5.3	3.5	474	3		57		0616112031018
+Wholly Guacamole Spicy Guacamole Minis	193	1.8	10.5	15.8	1.8	5.3	3.5	474	3		57		0616112031018	mini cup:57
 Freshness Guaranteed Apple pie	304	3.2	39.2	16.8	14.4	1.6	7.2	224	4	202 282 420 955			0078742298955
-Freshness Guaranteed No Sugar Added Oatmeal Raisin Cookies	350	5	57.5	12.5	10	5	5	400	4	330 341 471 500	40		0194346021215
-Hawaiian Sun Products Guava nectar	47	0	11.8	0	10.3		0	0	4		340	1	0079800010113
-Kern's Guava	50	0	12.6	0	12.1	0.3		4	4	296	340	1	0053859201111
-Taza Chocolate Guajillo Chili Dark Chocolate Mexicano	500	7.9	65.8	23.7	50	13.2	15.8	0	3		38		0898456001241
+Freshness Guaranteed No Sugar Added Oatmeal Raisin Cookies	350	5	57.5	12.5	10	5	5	400	4	330 341 471 500	40		0194346021215	cookie:40
+Hawaiian Sun Products Guava nectar	47	0	11.8	0	10.3		0	0	4		340	1	0079800010113	can:340
+Kern's Guava	50	0	12.6	0	12.1	0.3		4	4	296	340	1	0053859201111	can:340
+Taza Chocolate Guajillo Chili Dark Chocolate Mexicano	500	7.9	65.8	23.7	50	13.2	15.8	0	3		38		0898456001241	package:76
 Gloria Guava juice	50	0	12.1	0	9.2	1.2	0	4	4	330 415	240	1	7751271024471
-Khong Guan Biscuit Factory Fancy Gems	433	6.7	83.3	8.3	23.3	0	5	183	4	102 127 132 223 503	30		0084501032319
+Khong Guan Biscuit Factory Fancy Gems	433	6.7	83.3	8.3	23.3	0	5	183	4	102 127 132 223 503	30		0084501032319	biscuit:1.4
 Bonduelle Bistro Bowls Loaded Grilled Chicken and Guacamole	154	6.2	10.6	10.1	3.1	1.8	2.2	383	4	160b 235 392 415 460 627 631	227		0077745276670
 Just Made Passion Orange Guava	40	0.9	9.1	0	7.4	1.1	0	0	1		350	1	0853034007916
 Shaka Passion Orange Guava Herbal Tea	0	0	0	0	0	0	0	0	4	338	355	1	0854080006410
-Wholly Guacamole Extra Chunky Restaurant Style	167	0	6.7	13.3	1.5	3.3	3.3	433	3		30		0616112353561
-Avofresco Authentic Guacamole	150	3.3	10	11.7	0	6.7	1.7	400	4	415	30		0850058250441
+Wholly Guacamole Extra Chunky Restaurant Style	167	0	6.7	13.3	1.5	3.3	3.3	433	3		30		0616112353561	tbsp:15
+Avofresco Authentic Guacamole	150	3.3	10	11.7	0	6.7	1.7	400	4	415	30		0850058250441	tbsp:15
 Bang purple guava pear	0	0	0	0	0		0	8	4	202 955	473	1	0610764863119
 Celsius Sparkling kiwi guava fitness drink	3	0	0.6	0	0	0	0	0	4	101 160a 330 955			0889392010152
-Fresherized Foods Homestyle Guacamole	150	0	6.7	13.3	0	3.3	1.7	383	4		30		0037600698221
-Freshness Guaranteed Chocolate Chip Cookies	425	5	62.5	15	35	2.5	7.5	200	4	306 322 330 471 500	40		0078742092348
+Fresherized Foods Homestyle Guacamole	150	0	6.7	13.3	0	3.3	1.7	383	4		30		0037600698221	tbsp:15
+Freshness Guaranteed Chocolate Chip Cookies	425	5	62.5	15	35	2.5	7.5	200	4	306 322 330 471 500	40		0078742092348	cookie:40
 Guangdong Foodstuff Import & Export Guava candy	321	0	78.6	0	64.3	0	0	0	4	102 133 330			6920339098155
 Hawaiian Sun Guava Jelly	286	0	66.7	0	66.7		0	0	4	330 440	15		0079800000138
-Hawaiian Sun Guava Syrup	297	0	73	0	70.3	0	0	14	4	211	37		0079800042015
+Hawaiian Sun Guava Syrup	297	0	73	0	70.3	0	0	14	4	211	37		0079800042015	tbsp:18.5
 Kroger Mild Guacamole	150	3.3	6.7	11.7	0	6.7	1.7	500	3		30		0011110625854
 Member's Mark Homestyle Guacamole Chunky	150	0	6.7	13.3	0	2.7	3.3	400	3				0193968035853
 Mild Classic Guacamole	175	1.8	10.5	14	1.8	7	1.8	561	3		57		0688267583896
 Pineapple and guava	18	0.1	4.3	0	4.3		0	4	4	142 330 955		1	8410261642420
 Rw Knudsen Organic Pink Guava Dragon Fruit	50	0.4	12.5	0	9.6	0.4	0	2	1		240	1	0074682300345
-Shaws Guacamole	133	3.3	6.7	10	0	6.7	0	500	3		30		0810041599056
+Shaws Guacamole	133	3.3	6.7	10	0	6.7	0	500	3		30		0810041599056	tbsp:15
 Sun tropics Dragón fruit guava	54	0	13.8	0	8.3	0.8	0	0	4		240	1	0829354104970
 Tesco Mild Guacamole Topping 285G	156	1.2	9.8	12.3	4.2		1.3	120	4	161b 202 330 415			5052909354932
-Trader Joe's Avocado's Number Guacamole	167	0	10	13.3	0	6.7	1.7	400	3		30		00653558
-Trader Joe's Chunky Spicy Guacamole Auténtico	133	3.3	10	13.3	0	2	1.7	350	-		30		00966214
+Trader Joe's Avocado's Number Guacamole	167	0	10	13.3	0	6.7	1.7	400	3		30		00653558	tbsp:15
+Trader Joe's Chunky Spicy Guacamole Auténtico	133	3.3	10	13.3	0	2	1.7	350	-		30		00966214	tbsp:15
 Trader Joes Guava Taryelette	433	3.3	70	15	46.7	0	6.7	117	4	322 440	30		00836227
 Walmart Mild Guacamole	150	3.3	10	13.3	0	6.7	0	383	1				0681131160735
-Wholly Guac Organic Classic Guacamole Minis	175	1.8	8.8	15.8	0	5.3	2.6	351	3		57		0616112541388
+Wholly Guac Organic Classic Guacamole Minis	175	1.8	8.8	15.8	0	5.3	2.6	351	3		57		0616112541388	mini cup:57
 Yucatan Squeezable Guacamole, Restaurant Style, Medium	150	3.3	10	13.3		6.7	1.7	533	4	415	30		0767119713503
-Aldi Guacamole Avocado Verde	150	0	6.7	13.3	0	3.3	3.3	233	3		30		4061461697167
+Aldi Guacamole Avocado Verde	150	0	6.7	13.3	0	3.3	3.3	233	3		30		4061461697167	tbsp:15
 Cabo Fresh Guacamole Now Squeeze Mild	167	3.3	10	13.3	0	6.7	1.7	417	4	415			0811892028801
-Calavo Mild Guacamole	158	1.8	10.5	14	3.1	12.3	1.8	677	3	260 330	57		0070740616823
-Freshness Guaranteed Chicken Salad	223	13	8	19	6	0	3	380	4	211 222	100		0078742223490
-Freshness Guaranteed Macaroni salad, macaroni	193	3.3	19.3	11.3	6	1.3	2	533	4	202 211 330 407 410 412 415	150		0078742132310
-Freshness Guaranteed POTATO SALAD Deviled Egg	164	3.6	17.9	9.3	5	1.4	1.4	479	4	202 211 330 415	140		0078742213514
-Freshness Guaranteed Potato Salad Amish with sweet pickle and egg	179	2.1	21.4	8.6	0	0	0	279	4	202 211 330 385 415	140		0078742132334
-Good Foods Traditional Guacamole	121	3	9.1	10.6	0	6.1	0	455	3		33		0736798901846
+Calavo Mild Guacamole	158	1.8	10.5	14	3.1	12.3	1.8	677	3	260 330	57		0070740616823	mini cup:57
+Freshness Guaranteed Chicken Salad	223	13	8	19	6	0	3	380	4	211 222	100		0078742223490	cup:200
+Freshness Guaranteed Macaroni salad, macaroni	193	3.3	19.3	11.3	6	1.3	2	533	4	202 211 330 407 410 412 415	150		0078742132310	cup:200
+Freshness Guaranteed POTATO SALAD Deviled Egg	164	3.6	17.9	9.3	5	1.4	1.4	479	4	202 211 330 415	140		0078742213514	cup:280
+Freshness Guaranteed Potato Salad Amish with sweet pickle and egg	179	2.1	21.4	8.6	0	0	0	279	4	202 211 330 385 415	140		0078742132334	cup:280
+Good Foods Traditional Guacamole	121	3	9.1	10.6	0	6.1	0	455	3		33		0736798901846	tbsp:16.5
 Guac On! Guacamole Original	140	1.8	8.8	14	0	7	1.8	404	3		57		7503031236064
 Guacachip	500	7.1	64.3	25	3.6	3.6	1.8	500	4	102 110 133 270 330			0078907100017
 Guayaki Herbal Products Organic Lemon Elation Yerba Mate	22	0.2	5.5	0	2.6	0.2		1	3	330	458	1	0632432717777
@@ -223,19 +223,19 @@ Guayaki Herbal Products Organic Sparkling Classic Gold Yerba Mate	28	0	7	0	6.8		
 Hawaiian Sun Products Hawaiian Sun - Pass-O-Guava Nectar	44	0	11.2	0	10.6			4	4	160b 330	340	1	0079800011516
 Marketside Homestyle Guacamole	167	1.7	10	15	2.1	6.7	3.3	667	3	330	30		0681131239424
 Oak Street Deli Southwest Restaurant-Style Guacamole	133	3.3	10	10	0	6.7	0	350	3		30		4099100291810
-Park Street Deli Guacamole Spicy	140	1.8	8.8	12.3	1.8	7	3.5	474	3		57		4099100270877
+Park Street Deli Guacamole Spicy	140	1.8	8.8	12.3	1.8	7	3.5	474	3		57		4099100270877	mini cup:57
 Park Street Deli Southwest Restaurant-Style Guacamole	167	0	6.7	15	3.3		1.7	500	3	330			4099100005745
-Rosalinda’s Guacamole Tortilla Chips	520	6	64	26	2	4	2	520	-		50		0078907917806
-Sabra Guacamole Spicy	161	0	6.5	14.5	0	3.2	3.2	484	4	330	31		0040822345682
-Solely organic MANGO & GUAVA FRUIT GUMMIES	300	5	65	0	30	5	0	0	1		20		0856261006974
+Rosalinda’s Guacamole Tortilla Chips	520	6	64	26	2	4	2	520	-		50		0078907917806	piece:2.4
+Sabra Guacamole Spicy	161	0	6.5	14.5	0	3.2	3.2	484	4	330	31		0040822345682	tbsp:15.5
+Solely organic MANGO & GUAVA FRUIT GUMMIES	300	5	65	0	30	5	0	0	1		20		0856261006974	pouch:20
 Toluca Gourmet Guacamole Spicy Recipe	133	6.7	6.7	6.7	6.7	3.3	0	203	4	330 415			0893514000556
-Wholly Guacamole Chunky Minis	193	1.8	8.8	14	1.8	3.5	1.8	368	3		57		0616112031544
-Yucatan Guacamole Squeeze, Authentic Recipe Mild	167	3.3	10	15		6.7	1.7	467	3		30		0767119513509
-Yucatan Squeeze Guacamole, Authentic Flavor	167	0	10	13.3	3.3	6.7	1.7	406	4	330 415	30		0767119514506
+Wholly Guacamole Chunky Minis	193	1.8	8.8	14	1.8	3.5	1.8	368	3		57		0616112031544	mini cup:57
+Yucatan Guacamole Squeeze, Authentic Recipe Mild	167	3.3	10	15		6.7	1.7	467	3		30		0767119513509	tbsp:15
+Yucatan Squeeze Guacamole, Authentic Flavor	167	0	10	13.3	3.3	6.7	1.7	406	4	330 415	30		0767119514506	tbsp:15
 Yucutan Yucatan Guacamole	140	1.8	8.8	12.3	1.8	5.3	1.8	404	4	330 415	57		0767119510386
-Goya Guava jelly	276	0	66.7	0	42.9	0	0	0	4	202 330 440	21		0041331021012
-Herdez Organic Guacamole	233	0	10	20	3.3	3.3	3.3	567	3	330	30		0072878182065
-La costena, guacamole dip	200	0	16.7	13.3	6.7	0	3.3	700	4	102 270 321 330 412 466 621	30		0076397030258
+Goya Guava jelly	276	0	66.7	0	42.9	0	0	0	4	202 330 440	21		0041331021012	tbsp:21
+Herdez Organic Guacamole	233	0	10	20	3.3	3.3	3.3	567	3	330	30		0072878182065	tbsp:15
+La costena, guacamole dip	200	0	16.7	13.3	6.7	0	3.3	700	4	102 270 321 330 412 466 621	30		0076397030258	tbsp:15
 Profood Philippine guava juice nectar	56	0	14.4	0	13.6	0.4	0	28	4	127 330	250	1	0716221050402
 Rema 1000 Guacamoledip	110	2.2	6.8	8.1	2.8	1	2.6	551	4	141 160a 300 330 331 339 412 415 450 451 452	100		5705830005137
 Takis Guacamole	536	7.1	60.7	28.6	3.6		8.9	300	4	102 120 260 320 330 340 471 621 631			0757528008833
@@ -248,80 +248,80 @@ La Fe Guava Paste	338	0	80	2	70	4	0.8	25	4		40		0023545204382
 Plentiful Planet Natural Guacamole Trail Mix	500	8.3	63.3	20	10	5	3.3	1047	4	330	30		0030684700880
 Sabra Dipping Veggie Fusions Guacamole + Veggies	113	3.2	9.7	9.7	3.2	6.5	0	403	3		31		0040822343664
 Acai Sorbet with Guarana 900g. Top Brazil (inc free Cold box & Gel	108	2.4	20	2.7	17		0.6	0	4	330 412 415 417 466			0742978076075
-Cabo Fresh Guacamole Now Squeeze Fiesta	150	3.3	10	13.3	0	6.7	1.7	500	4	415	30		0811892024803
+Cabo Fresh Guacamole Now Squeeze Fiesta	150	3.3	10	13.3	0	6.7	1.7	500	4	415	30		0811892024803	tbsp:15
 Classic Guacamole	150	3.3	6.7	13.3	0	2.4	1.7	350	1				0646670541360
 El Sabroso Guacachip - Sanroso	500	7.1	64.3	25	3.6	3.6	1.8	500	4	102 110 133 270 330	28		0078907449727
-Freshness Guaranteed Cheesecake	354	4.4	38.1	20.4	21.2	0.9	8.8	204			113		0194346038794
+Freshness Guaranteed Cheesecake	354	4.4	38.1	20.4	21.2	0.9	8.8	204			113		0194346038794	cake:452
 Freshness Guaranteed Potato Salad Original	143	2.1	20	6.4	5	2.1	1.1	364	4	202 211 415	140		0078742026787
 Freshness Guaranteed Sliced Hawaiian Bread	265	10.2	46.9	5.1	6.1		2	469		282 300 516			0078742361383
 Freshness Guaranteed White Meat Chicken Salad Rotisserie Seasoned	230	13	10	13	6	0	2	450	4				0078742223513
 Great Value Guava Flavored	19	0	5	0	5	0	0		4	110 330	240	1	0078742001494
-Guayaki Berry Lemonade YERBA MATE	4	0	0.9	0	0.4		0	0	4		458	1	0632432000350
+Guayaki Berry Lemonade YERBA MATE	4	0	0.9	0	0.4		0	0	4		458	1	0632432000350	can:458
 Herdez Guacamole Salsa Mild	200	0	6.5	16.1	3.2	0	3.2	774	3				0072878856669
 Interbrand S.A.L X-tra Guava	60	0.5	15	0	14	0	0	23	4	330 440 460	100	1	0788930204155
-Sambazon Açai Superfruit Packs Original Açai Berry & Guaraná Blend	100	1	15	4	12	3	1	15	4	322 330	100		0818411000201
+Sambazon Açai Superfruit Packs Original Açai Berry & Guaraná Blend	100	1	15	4	12	3	1	15	4	322 330	100		0818411000201	pack:100
 Snak King Guacachip	500	7.1	53.6	25	3.6	3.6	3.6	536	4	102 110 270 330	28		0078907450341
 Target Classic Guacamole Singles	211	1.8	8.8	17.5	1.8	5.3	17.5	474	-		57		0085239139448
 Antarctica Guarana Zero	0	0	0	0	0	0	0		4	150c 211 330 950 951		1	0678963100275
-Bawls Acquisition Guarana soda	41	0	9.8	0	9.8			10	4	150c 211 330	296	1	0637910729006
+Bawls Acquisition Guarana soda	41	0	9.8	0	9.8			10	4	150c 211 330	296	1	0637910729006	bottle:296
 Cabo Fresh Guacamole Now Mild	175	2.6	10.5	14	1.8	7	1.8	421	4	330 415	57		0811892028580
-Comercializadora Eloro Jumex, guava nectar	50	0	11.7	0	10.4	1.2	0	17	4	296 330 955	240	1	0076406061600
-Crazy Fresh Authentic Guacamole	140	2	8	12	0	6	2	1180	-		50		0795631809251
-Crunchmaster Guacamole Crunchy, Baked Rice Crackers	433	6.7	76.7	10	3.3	3.3	0	467	4	330	30		0879890002759
+Comercializadora Eloro Jumex, guava nectar	50	0	11.7	0	10.4	1.2	0	17	4	296 330 955	240	1	0076406061600	cup:240
+Crazy Fresh Authentic Guacamole	140	2	8	12	0	6	2	1180	-		50		0795631809251	tbsp:25
+Crunchmaster Guacamole Crunchy, Baked Rice Crackers	433	6.7	76.7	10	3.3	3.3	0	467	4	330	30		0879890002759	cracker:2.5
 Don Enrique Guajillo Dried Chiles	50	2	8	1.5	2	4	0	4	-				0045255113471
 Freshness Guaranteed Chicken Fajita	141	23.5	3.5	3.5	1.2	1.2	0.6	706	4	330 407	85		0078742371993
-Gonzales Supremo Tostadas Guadalajara	387	9	82.7	2.2		2.5			3		60		0748703018983
+Gonzales Supremo Tostadas Guadalajara	387	9	82.7	2.2		2.5			3		60		0748703018983	tostada:12
 Guangdong Foodstuff Import & Export Superior dark soy sauce	127	6.7	20	0	6.7	0	0	9300	3	220	15	1	0722337817020
-Guayaki Yerba Mate Organic Sparkling	4	0.3	0.8	0	0.3	0	0	0	4	330 960	355	1	0632432333403
+Guayaki Yerba Mate Organic Sparkling	4	0.3	0.8	0	0.3	0	0	0	4	330 960	355	1	0632432333403	can:355
 HappyBABY Organic Apples, Guavas & Beets	71	0.9	15	0	11.5	1.8	0	13	1		113		0819573013207
-Hoc Guan Mfg Salted Black Beans	80	10	0	3.3	0	1.3	0	6640			15		4800217051019
-Industrias Guacamaya Sa De Cv La guacamaya Habanera Hot sauce	0	0	0	0	0	0	0	2236	4	110 202 260 316 330 415	5	1	0050959000620
-Industrias Guacamaya Sa De Cv La guacamaya hot sauce with lime juice	0	0	0	0	0		0	2200	4	260 316 330 415	5	1	0050959000040
+Hoc Guan Mfg Salted Black Beans	80	10	0	3.3	0	1.3	0	6640			15		4800217051019	tbsp:15
+Industrias Guacamaya Sa De Cv La guacamaya Habanera Hot sauce	0	0	0	0	0	0	0	2236	4	110 202 260 316 330 415	5	1	0050959000620	tsp:5
+Industrias Guacamaya Sa De Cv La guacamaya hot sauce with lime juice	0	0	0	0	0		0	2200	4	260 316 330 415	5	1	0050959000040	tsp:5
 Kombucha Guava Passionfruit	17	0.4	3.6	0.1	3.4	0.2	0	0	4		473	1	0850048644137
 Natalie's Guava Lemonade	56	0.3	14.1	0	13.2	0.6	0	3	3		355	1	0725341716129
 Original Guacamole	150	3.3	10	13.3	0		1.7	567	3				0810041590008
-Pitaya Plus Organic Acai + Guarana Smoothie Packs	111	1	13	6	10	2.3	1.3			330	100		0853687004287
+Pitaya Plus Organic Acai + Guarana Smoothie Packs	111	1	13	6	10	2.3	1.3			330	100		0853687004287	packet:100
 Quality Guaranteed Sliced Almonds	567	20	20	50	3.3	13.3	3.3	0	1		30		0688267568596
-Solecito Carrot & Guava Juice Drink	45	1	10.9	0	7.3	0.9	0	6	4	330 412 415	120	1	0857652005057
-Sun Hing Parrot brand, pink guava juice	42	0	10	0	9.2	0	0	23	4	129 330	240	1	0022652192018
+Solecito Carrot & Guava Juice Drink	45	1	10.9	0	7.3	0.9	0	6	4	330 412 415	120	1	0857652005057	cup:240
+Sun Hing Parrot brand, pink guava juice	42	0	10	0	9.2	0	0	23	4	129 330	240	1	0022652192018	can:480
 Sun Tropics 100% Juice, Passion Orange Guava	50	0	12.9	0	11.2	0.4	0	0	4	330	240	1	0829354100682
 We guac® Fresh Chunky Guacamole Original Natural	200	3.3	10	20	0	3.3	5	400	3	260			0810044100617
-Wegmans Guacamole	200	0	6.7	16.7		3.3	3.3	500	-		30		0077890536292
+Wegmans Guacamole	200	0	6.7	16.7		3.3	3.3	500	-		30		0077890536292	tbsp:15
 Wegmans Guacamole Snack Pack	193	1.8	10.5	15.8	1.8	5.3	3.5	474	-				0077890511770
-Whole Foods Market Traditional guacamole	167	3.3	10	13.3	0	6.7	0	400	4	260 330 415	30		0099482481650
+Whole Foods Market Traditional guacamole	167	3.3	10	13.3	0	6.7	0	400	4	260 330 415	30		0099482481650	tbsp:15
 Cabo Fresh Authentic Guacamole	133	3.3	10	11.7	3.3	6.7	0	417	4	330 415	30		0811892021895
-Conchita Guava Paste	316	0	73.7	0	68.4	5.3	0	42	4	330 440	19		0075370000103
-Concord Foods Mild guacamole seasoning mix, mild	250	0	50	0	0	0	0	3750	4	306	2		0041409002431
-Dean's Guacamole flavored dip, guacamole	310	3.5	6.9	31	3.5		10.3	586	4	102 110 129 133 202 211 270 330 410 412 415 428 466	29		0026700160318
-Foco 100% Pure Coconut Water With Pure Guava	21	0	5.2	0	5.2	0	0	21	1		330	1	0016229917616
+Conchita Guava Paste	316	0	73.7	0	68.4	5.3	0	42	4	330 440	19		0075370000103	tbsp:19
+Concord Foods Mild guacamole seasoning mix, mild	250	0	50	0	0	0	0	3750	4	306	2		0041409002431	tsp:4
+Dean's Guacamole flavored dip, guacamole	310	3.5	6.9	31	3.5		10.3	586	4	102 110 129 133 202 211 270 330 410 412 415 428 466	29		0026700160318	tbsp:14.5
+Foco 100% Pure Coconut Water With Pure Guava	21	0	5.2	0	5.2	0	0	21	1		330	1	0016229917616	box:330
 Guadalupe Queso Oaxaca	353	24.7	3.5	24.7	0	0	17.6	741	3		28		0890237001150
-Guangdong Foodstuff Import & Export PRB Sweetened Vinegar	233	0	60	0	53.3	0	0	0	3		15	1	0722337815088
-Meijer Large guacamole	117	0	6.7	10	0	3.3	0	533	4	102 1520 211 330	30		0708820203488
-Wholly Organic Organic classic guacamole minis	211	1.8	10.5	17.5	0	5.3	2.6	351	3		57		0616112698235
-Bawls Acquisition Guarana orange	47	0	11.5	0	11.2			8	4	110 211 330 414 445	296	1	0637910000013
-Calavo Authentic Guacamole	150	3.3	10	13.3	0	6.7	1.7	383	4		30		0070740616106
-Casa Sanchez Real Guacamole	117	0	6.7	10	0	3.3	0	533	3	330	30		0078732004122
-Concord Foods Classic guacamole mix	282	0	56.5	0	0	0	0	3672	4		2		0041409002493
-Dulzura Borincana Guava Paste	300	0	77.5	0	65	3	0	35	4	330 440	40		0669387005383
-Freshness Guaranteed Potato Salad Mustard	143	2.1	17.9	7.1	2.9	2.1	1.1	615	4	202 211 330 415 433	140		0078742132303
-Good Foods Spicy Chunky Guacamole	136	3	9.1	12.1	0	3	1.5	303	3		33		0736798903031
+Guangdong Foodstuff Import & Export PRB Sweetened Vinegar	233	0	60	0	53.3	0	0	0	3		15	1	0722337815088	tbsp:15
+Meijer Large guacamole	117	0	6.7	10	0	3.3	0	533	4	102 1520 211 330	30		0708820203488	tbsp:15
+Wholly Organic Organic classic guacamole minis	211	1.8	10.5	17.5	0	5.3	2.6	351	3		57		0616112698235	mini cup:57
+Bawls Acquisition Guarana orange	47	0	11.5	0	11.2			8	4	110 211 330 414 445	296	1	0637910000013	bottle:296
+Calavo Authentic Guacamole	150	3.3	10	13.3	0	6.7	1.7	383	4		30		0070740616106	tbsp:15
+Casa Sanchez Real Guacamole	117	0	6.7	10	0	3.3	0	533	3	330	30		0078732004122	tbsp:15
+Concord Foods Classic guacamole mix	282	0	56.5	0	0	0	0	3672	4		2		0041409002493	tsp:3.5
+Dulzura Borincana Guava Paste	300	0	77.5	0	65	3	0	35	4	330 440	40		0669387005383	fine slice:40
+Freshness Guaranteed Potato Salad Mustard	143	2.1	17.9	7.1	2.9	2.1	1.1	615	4	202 211 330 415 433	140		0078742132303	cup:280
+Good Foods Spicy Chunky Guacamole	136	3	9.1	12.1	0	3	1.5	303	3		33		0736798903031	tbsp:16.5
 Goya, nectar, guayaba	68	0	16.5	0	13.5	0.4	0	6	4	127 330	237	1	0041331027496
-Herdez Mild / medium traditional guacamole, mild / medium	117	0	6.7	10	3.3	3.3	0	400	3	330	30		0072878127462
-Industrias Guacamaya Sa De Cv La Guacamaya, Green Habanero Hot Sauce	0	0	0	0				2200	4	102 133 202 260 316 330 415	5	1	0050959000187
+Herdez Mild / medium traditional guacamole, mild / medium	117	0	6.7	10	3.3	3.3	0	400	3	330	30		0072878127462	tbsp:15
+Industrias Guacamaya Sa De Cv La Guacamaya, Green Habanero Hot Sauce	0	0	0	0				2200	4	102 133 202 260 316 330 415	5	1	0050959000187	tsp:5
 Native, organic juice drink, guava	33	0	8.8	0.2	7.5	1.7		0	3	330	240	1	0187759000410
-Signature Select Traditional guacamole avocado blended with tomatillos, jalapenos,	211	1.8	0	22.8		0	3.5	421	3		57		0021130068142
+Signature Select Traditional guacamole avocado blended with tomatillos, jalapenos,	211	1.8	0	22.8		0	3.5	421	3		57		0021130068142	snack pack:57
 Simple Truth Organic Unsweetened Guava	1	0	0	0	0			0	4		473		0011110846938
-Simple Truth Spicy Guacamole	200	3.3	10	16.7	0	6.7	3.3	267	3		30		0011110181268
-Walmart Spicy Guac	150	3.3	10	11.7	0	6.7	1.7	400	3		30		0681131160711
-Yucatan Organic Guacamole Mild	167	0	10	15	3.3	6.7	1.7	400	4	330 415	30		0767119571691
+Simple Truth Spicy Guacamole	200	3.3	10	16.7	0	6.7	3.3	267	3		30		0011110181268	tbsp:15
+Walmart Spicy Guac	150	3.3	10	11.7	0	6.7	1.7	400	3		30		0681131160711	tbsp:15
+Yucatan Organic Guacamole Mild	167	0	10	15	3.3	6.7	1.7	400	4	330 415	30		0767119571691	tbsp:15
 Cabo Fresh Organic Guacamole	167	3.3	10	13.3	3.3	6.7	1.7	450	-		30		0811892027897
-Freshness Guaranteed (Walmart) Sliced Plain French Bread	282	10.1	56.4	2	2	2		585	-		50		0200761301259
+Freshness Guaranteed (Walmart) Sliced Plain French Bread	282	10.1	56.4	2	2	2		585	-		50		0200761301259	slice:14.2
 Goya Guava and cheese pastries	349	4.7	39.5	18.6	11.6	0	9.3	198	-				0041331092913
 Great Value Strawberry Guava	0	0	0	0	0	0	0	500	4	129 202 211 296 330 331 950 955			0078742039954
 Avo Fresh Classic Guacamole	169	1.9	1.9	16.2	1.2	6.9	3.8	394	-		16		9327076001559
 Beech-Nut Beech Nut Guava, Pear & Strawberry	53	0.9	12.4	0	8.8	3.5		0			113		0052200172131
-Bermudez Dixee Sandwiches Guava	491	5.5	65.5	21.8	25.5	1.8	5.5	491	-		55		0054315431233
-Brookeshire’s Guacamole	167	0	10	13.3	0	6.7	1.7	600	-		30		0092825453277
+Bermudez Dixee Sandwiches Guava	491	5.5	65.5	21.8	25.5	1.8	5.5	491	-		55		0054315431233	package:55
+Brookeshire’s Guacamole	167	0	10	13.3	0	6.7	1.7	600	-		30		0092825453277	tbsp:15
 Bum Raw Essential Pre-Workout Guava Passion Fruit	0	0	0	0				603	-		13		0810193921071
 Chunky Guacamole	167	0	6.7	13.3	0		3.3	500	-				4099100270501
 Concord Foods Guacamole mix	24	0	4.8	0	0	0	0	333	-				0041409002509
@@ -329,15 +329,15 @@ De Mi Pais Guanabana	51	0	11	0	10.4	0	0			330			0896211004063
 Ellenos Greek Yogurt Pink Guava	133	8	16	4	14	1.3	2.7	53	4		150		0857290006638
 Giant Eagle Guacamole minis Mild	158	1.8	8.8	14	1.8	7	1.8	368	-				0030034911676
 Good & Gather Squeezable Guacamole Classic	167	3.3	10	15	0	6.7	1.7	450	-				0085239294444
-Good & gather classic guacamole	233	0	6.7	20	0	3.3	3.3	467	3		30		0085239037478
-Good & gather homestyle guacamole	167	0	6.7	16.7	0	3.3	3.3	433	4		30		0085239037485
+Good & gather classic guacamole	233	0	6.7	20	0	3.3	3.3	467	3		30		0085239037478	tbsp:15
+Good & gather homestyle guacamole	167	0	6.7	16.7	0	3.3	3.3	433	4		30		0085239037485	tbsp:15
 Grown Right Organic Guava Nectar	54	0	13.3	0	12.5		0		-			1	0041152102686
 Guacamole Tortilla chips	464	7.1	57.1	25	0	0	1.8	821	-				0647671608014
-Guacamole flavor sauce	67	0	3.3	6.7	0	0	0	700	4	202 211 330 415	30		0790208008563
+Guacamole flavor sauce	67	0	3.3	6.7	0	0	0	700	4	202 211 330 415	30		0790208008563	tbsp:15
 Guandú con Coco Del Monte 425g	93	3.3	14.2	2.5	2.5	3.3	2.5	154	-				7452017663755
 La Croix Naturally Essenced Guava São Paulo Sparkling Water	0	0	0	0	0		0	0	1				0012993221133
 LaCroix Naturally Essenced Guava São Paulo Sparkling Water	0	0	0	0	0	0	0	0	1				0012993112134
-Lidl Guacamole Mild	167	0	10	13.3	0	6.7	1.7	0	-		30		4056489151012
+Lidl Guacamole Mild	167	0	10	13.3	0	6.7	1.7	0	-		30		4056489151012	tbsp:15
 NOW® Real Food Guar Gum	357	0	71.4	0	0	71.4	0	0	-				0733739050403
 On The Border Guagamole Salsa	161	0	6.5	14.5	3.2		1.6	677					0781138701150
 Organic guava nectar	54	0	13.8	0	11.7		0	0	4	330	240	1	0829354101870
@@ -345,67 +345,67 @@ REWE Bio Apfel-Guavenmark	55	0.4	10.8	0.4	10.3		0.1	0	-				4388860595529
 Sabra Mexican Street Corn Guacamole	167	3.3	10	13.3	3.3		1.7	500	-				0040822345477
 Trader Joe's Guajillo salsa	50	3.3	6.7	0	3.3		0	700	-				00731195
 Walmart Spicy Guacamole	150	3.3	10	11.7	0	2	1.7	400	-				0681131160742
-Wholly Gauacamole Guacamole Classic	233	0	6.7	20	0	3.3	3.3	467	-		30		61615786
+Wholly Gauacamole Guacamole Classic	233	0	6.7	20	0	3.3	3.3	467	-		30		61615786	tbsp:15
 Wholly Guacamole Organic Classic Guacamole Trays	133	0	10	10	0		3.3	367	-				0616112682524
 Jaleas Ujarra's Guayaba 2.25	269	0	70	0	65			20			20		7441041002807
-Lidl Spicy Guacamole	140	1.8	10.5	12.3	1.8	7	1.8	404	-		57		4056489981176
+Lidl Spicy Guacamole	140	1.8	10.5	12.3	1.8	7	1.8	404	-		57		4056489981176	mini cup:57
 M&S Food Collection Spicy Guacamole	126	1.8	3.7	10.3	1.3	5.7	2.7			300			29400287
 Sabra Guacamole epicé	167	3.3	6.7	15					-		30		0040822345705
-True Goodness Organic Homestyle Guacamole	167	0	10	13.3	0	3.3	3.3	433	-		30		0719283248718
+True Goodness Organic Homestyle Guacamole	167	0	10	13.3	0	3.3	3.3	433	-		30		0719283248718	tbsp:15
 Better Booch Guava Cooler Kombucha	13	0	3.7	0	2	0.8	0	6	4		355	1	0850029903864
-Caribe Passion Orange Guava	34	0.3	8.4	0	8.2	0.3		1			355	1	0850000445833
-Guacamole seasoning mix, guacamole	278	0	55.6	0	0	0	0	4444	4	270 327 330	2		0036800388611
-Guajillo & red jalapeno aged tangy garlic sauce	100	0	20	0	0	0	0	1100	3		5		0617529519526
+Caribe Passion Orange Guava	34	0.3	8.4	0	8.2	0.3		1			355	1	0850000445833	bottle:355
+Guacamole seasoning mix, guacamole	278	0	55.6	0	0	0	0	4444	4	270 327 330	2		0036800388611	tsp:3.6
+Guajillo & red jalapeno aged tangy garlic sauce	100	0	20	0	0	0	0	1100	3		5		0617529519526	tsp:5
 Guava strawberry lemonade flavored juice beverage from concentrate,	42	0	10	0	10	0	0	12	4	160a 330	240	1	0099482477974
-Hatch chile guacamole	143	3.6	7.1	14.3	0	7.1	1.8	268	3	330	28		0021130068135
+Hatch chile guacamole	143	3.6	7.1	14.3	0	7.1	1.8	268	3	330	28		0021130068135	tbsp:14
 Hawaiian Sun Guava Jam	267	0	66.7	0	60			7			15		0079800000268
-Renaissance food group, spicy guacamole	90	2	8	7	2	4	0	440	3	211 223 330 539 554	50		0826766144211
+Renaissance food group, spicy guacamole	90	2	8	7	2	4	0	440	3	211 223 330 539 554	50		0826766144211	tbsp:25
 Sentinel Door Guard Lheritier, Marmolado Con Cacao	550	13.5	46	33	12	0	8.5	0	4	202 319 471	20		0792860007410
-Tropical Fields Dried Pink Guava Sweetened	333	0	81	0	66.7	2.4	0	262		223 330	42		0810019604935
+Tropical Fields Dried Pink Guava Sweetened	333	0	81	0	66.7	2.4	0	262		223 330	42		0810019604935	pc:4.2
 Guarina Leche	132	3	24	2.5	8	0	1.5	90	4	1101 221 322 341 500 503			7467581603342
 Guava Roll Candy	366	0	80	0	80		0	66	4	102			0709434800254
 Pink Guava Juice Drink	48	0	12	0	11.4	0	0		4	129 150 330			0896211002892
 Acai superfruit with guarana	110	1	13	6	10		1.5		-				0052525405105
 Alani Nu Kiwi Guava Energy Drink	3	0	1.1	0				56	-		355	1	0810030516842
 Bebida de jugo de guayaba	41	0	10	0	9.6	0	0		4	129 330			0850006748907
-Freshness Guaranteed Candy Cookie	419	4.7	62.8	16.3	37.2	0	7	221	-		43		0194346309283
+Freshness Guaranteed Candy Cookie	419	4.7	62.8	16.3	37.2	0	7	221	-		43		0194346309283	cookie:86
 Goya Foods guava paste	267	0	70	0	60	3.3	0	0	-				0041331030830
-Guac On! Pineapple Habanero	117	0	10	10	3.3	3.3	0	367	-		30		7503056687230
+Guac On! Pineapple Habanero	117	0	10	10	3.3	3.3	0	367	-		30		7503056687230	tbsp:15
 Guacamole Ranch snack mix	500	7.1	53.6	32.1	3.6	3.6	5.4	607	-				0850004680032
 Guava Coconut Candy	400	0	93.3	6.7	66.7	0	6.7	267					6917541780244
 Gëvalia Guatemala	397	14.4	40.2	15.4		19.8		74					0043000079768
-Hlb Baby Guava	69	2.6	14.3	0.9	8.9	5.4			-		35		0858335003636
+Hlb Baby Guava	69	2.6	14.3	0.9	8.9	5.4			-		35		0858335003636	guava:35
 Just Made Passion Orange Guava Juice	40	0.9	9.1	0	7.4	1.1	0	0	-		350	1	0853034007930
-Moi Strawberry guava, mini baguettes	420	8	46	24	22	2	8	280	-		50		0842039100173
+Moi Strawberry guava, mini baguettes	420	8	46	24	22	2	8	280	-		50		0842039100173	beignet:25
 Naked Tropical Guava	260	3	62	0					-		100		0082592011312
 Native Forest Unsweetened organic coconut cream no guar	200	3.3	3.3	23.3	3.3	0	20		-				0043182002042
 Non Toxx Guava & Kiwi Flavoured Sparkling	12	0	3	0	2.3				-		250	1	8690816986364
 Organic Guava Mango	222	0	55.6	0	50			0	-				0042774703046
-Oven Delights Guava cheese	345	6.2	42.5	16.8	15.9	1.8	7.1	425	-		113		0894537000462
-Pringles Spicy Guacamole	536	3.6	60.7	32.1	0	0	8.9	643	-		28		0038000336379
+Oven Delights Guava cheese	345	6.2	42.5	16.8	15.9	1.8	7.1	425	-		113		0894537000462	danish:113
+Pringles Spicy Guacamole	536	3.6	60.7	32.1	0	0	8.9	643	-		28		0038000336379	crisp:2
 Solely Organic Mango & Guava Whole Fruit Gummies	267	3.3	66.7	0	33.3	3.3	0	0	-				0850023073686
-Summit Kiwi Guava Waves Kiwi & Guava Energy Drink	3	0	0.3	0	0			0	-		355	1	4061462207693
+Summit Kiwi Guava Waves Kiwi & Guava Energy Drink	3	0	0.3	0	0			0	-		355	1	4061462207693	can:355
 Sun Tropics Passion Orange Guava Juice	55	0	13.9	0	8.5	0.8	0	0	-		237	1	0829354104260
 The Real Guave Pink Grapefruit	31	0	7.4	0	7.4			1967	-		330	1	4044703017794
 made in lSuperbAme Classic Mild Guacamole	175	1.8	10.5	12.3	1.8	7	1.8	386	-				0725439812252
 Go Go Squeeze Strawberry & Guave Fruit Blend	64	0	15.5	0	11.8	1.8	0	0	-		110		0848860050199
 Guayaki Organic Yerba Mate Revel Berry	26	0.3	6.2	0	5.9			0	-		340	1	0632432000541
 Maaza Guava	46	0.1	11.2	0	10.9		0	1	-		100	1	8720157468998
-Ortega Guacamole Taco Shells	486	5.7	54.3	25.7	0	5.7	11.4	386	-		35		0041501656631
+Ortega Guacamole Taco Shells	486	5.7	54.3	25.7	0	5.7	11.4	386	-		35		0041501656631	shell:11.7
 Sun Tropics Guava Juice	54	0	13.8	0	8.3	0.8	0	0	-		240	1	0829354105205
 Trade Joes Guava juce	50	0	12.5	0	12.5			12	-		240	1	00820592
 365 Whole Foods Market Strawberry Guava Juice	50	0	12.5	0	10.8	0.4	0	6	-		240	1	0099482529987
-Crunch Master, Avocado Toast, Guacamole	433	6.7	76.7	10	3.3	3.3		467	-		30		0879890002902
-Freshness Guaranteed Mini Orange Cranberry Creme Cake Loaf	394	2.8	52.1	19.7	31	0	3.5	394	-		71		0194346309313
+Crunch Master, Avocado Toast, Guacamole	433	6.7	76.7	10	3.3	3.3		467	-		30		0879890002902	cracker:2.5
+Freshness Guaranteed Mini Orange Cranberry Creme Cake Loaf	394	2.8	52.1	19.7	31	0	3.5	394	-		71		0194346309313	loaf:71
 Guava Dole Whip	122	0	20.7	4.2	10.3	0.9	2.3	9	-				0071202004240
-Iyo Quiero! Guacamole Cups	175	1.8	8.8	14	0	7	1.8	596	-		57		0810041590107
-Joozy Guava	40	0	10	0	9.7	0	0	0	-		100	1	8697520109089
-MI TIENDA by HEB Guayaba	61	0	15.5	0	14.8	0.6	0	3	-		330	1	0041220722181
-Pure Genius Strawberry Guava Protein Shot	100	23	2	0	0			55	-		100	1	0850076359522
+Iyo Quiero! Guacamole Cups	175	1.8	8.8	14	0	7	1.8	596	-		57		0810041590107	cup:57
+Joozy Guava	40	0	10	0	9.7	0	0	0	-		100	1	8697520109089	m:1
+MI TIENDA by HEB Guayaba	61	0	15.5	0	14.8	0.6	0	3	-		330	1	0041220722181	can:330
+Pure Genius Strawberry Guava Protein Shot	100	23	2	0	0			55	-		100	1	0850076359522	bottle:100
 Sailing Seas Gua Bao Steamed Bun	283	6.4	55	4.2	12.8			24	-		32		9349673001305
 Signature Select Guacamole Salsa	86	0	4.3	7.1	1.4			600	-		35	1	0021130195152
-Simplot Western Style Guacamole	193	1.8	7	17.5	0	5.3	2.6	439	-		57		0071179051902
-Taste of Inspirations Classic Mild Guacamole	167	3.3	10	13.3	0	6.7	1.7	383	-		30		0725439812245
+Simplot Western Style Guacamole	193	1.8	7	17.5	0	5.3	2.6	439	-		57		0071179051902	container:57
+Taste of Inspirations Classic Mild Guacamole	167	3.3	10	13.3	0	6.7	1.7	383	-		30		0725439812245	tbsp:15
 Whole Foods Market Mild Guacamole with No Tomato	176	1.8	10.6	15.9	1.8	7.1	2.6	212	-		57		12011148
 Accelerator island guava	3	0	0.3	0	0		0	42	-				0810014530475
 Boing De Guayaba	29	0	7.3	0	7.3	0	0	6000	-				7501039400081
@@ -454,39 +454,39 @@ Guacamole dip mix	357	14.3	71.4	7.1	0	0	0	357	-				0772291015888
 Herdez Guacamole traditionnel	167	3.3	6.7	15	0		1.7	317	-				0072878174954
 Mad Mexican Chunky Guacamole Mild	133	0	10	10	3.3	3.3	1.3	333	-				0184359000017
 Ocado Guacamole	155	1.7	5.1	14	1.3		2.4	388	-				5060034482796
-Parle Guava Chilli Flavoured Candy	385	0	96.3	0	79.1		0		-		3		8901719921995
+Parle Guava Chilli Flavoured Candy	385	0	96.3	0	79.1		0		-		3		8901719921995	piece:3
 President's Choice Guacamole	150	3.3	6.7	13.3		3.3	3.3	333	-		30		0060383046361
 Rubicon Guava Exotic Juice Drink	44	0	10.8	0	10.4	0	0		-				0064579007020
 Simply Organic Guacamole Mix	17	0.3	3.3	0.3	0		0	867	-				0089836192431
 Taylor Farms Veggies, chios and guacamole	153	2.5	16	8.6	2.5	4.3	1.2	288	-				0030223060390
-Thomaskis Artisanal Greek Yogurt Guava Pineapple	131	5.7	13.7	5.7	11.4	0	4	29	-		175		0627987724714
+Thomaskis Artisanal Greek Yogurt Guava Pineapple	131	5.7	13.7	5.7	11.4	0	4	29	-		175		0627987724714	cup:233.3
 Tropical Delight Guava Pineapple nectar	57	0	13.9	0	9.1	0	0	4	-		473	1	0686234123274
-Waisamama Cold Brew Guayusa - Vibrant Peach	10	0	2.5	0	2.5				-		355	1	0627987218985
-Western Family Guacamole	133	3.3	6.7	11.7	0	6.7	1.7	467	-		30		0062639375461
+Waisamama Cold Brew Guayusa - Vibrant Peach	10	0	2.5	0	2.5				-		355	1	0627987218985	can:355
+Western Family Guacamole	133	3.3	6.7	11.7	0	6.7	1.7	467	-		30		0062639375461	tbsp:15
 Western Family Mild guacamole	167	0	10	13.3	0	6.7	1.7	383	-				0062639361419
-Western Family Squeezable Guacamole	167	3.3	10	13.3	3.3		1.7	317	-		30		0062639379384
+Western Family Squeezable Guacamole	167	3.3	10	13.3	3.3		1.7	317	-		30		0062639379384	tbsp:15
 Wholly Guacamole Avo verde salsa	117	1.3	6.7	8.3	3.3	3.3	1.7	300	-		30		0616112691434
 Wholly Guacamole Spicy Pico Over Guacamole Layered Dip Hot	100	1.3	6.7	8.3		3.3	1	450	-		30		0616112691465
 Your Fresh Market Chunky Guacamole	200	1.3	10	16.7	0	3.3	3.3	367	-		30		0627735275239
-Your Fresh Market Walmart Chunky Guacamole Original	233	1.7	10	20	0	3.3	3.3	383	-		30		0627735275222
-Freah Court Classic Guacamole	150	3.3	6.7	13.3	6.7	6.7	1.7	383	-		30		0850024767386
-Guandy Cora ones Sweet Hearts	353	6.7	83.3	0	60	0		30	-		30		0760203011257
+Your Fresh Market Walmart Chunky Guacamole Original	233	1.7	10	20	0	3.3	3.3	383	-		30		0627735275222	tbsp:15
+Freah Court Classic Guacamole	150	3.3	6.7	13.3	6.7	6.7	1.7	383	-		30		0850024767386	tbsp:15
+Guandy Cora ones Sweet Hearts	353	6.7	83.3	0	60	0		30	-		30		0760203011257	gummies haart:4.3
 Everland Organic Coconut Cream Guar Gum Free	193	1.2	1.2	20.5	1.2	0	18.1		-				0059443200263
 Food Should Taste Good Guacamole Tortilla Chips	500	8.3	64.6	22.9	4.2		2.1	646	-				0021908100456
 Yucatan Organic Guacamole	175	1.8	10.5	14	1.8	7	1.8	456	-				0767119580686
-Compliments Guava And Passion Fruit Frozen Popsicle	107	0	28	0	21.3	1.3	0	0	-		75	1	0055742578454
-Great Value Creamy Guacamole	233	0	10	20	3.3	0	1.7	667	-		30		0627735273457
-Guangming Red Bean Ice Bar	125	2.1	28.1	0	18.8	3.1	0	36	-		96	1	6922214790130
+Compliments Guava And Passion Fruit Frozen Popsicle	107	0	28	0	21.3	1.3	0	0	-		75	1	0055742578454	barre:75
+Great Value Creamy Guacamole	233	0	10	20	3.3	0	1.7	667	-		30		0627735273457	tbsp:15
+Guangming Red Bean Ice Bar	125	2.1	28.1	0	18.8	3.1	0	36	-		96	1	6922214790130	bar:96
 Old El Paso Tortola Guacamole Chips	483	7.8	59.8	22.2	0.6		2.1				100		8410076483218
-Sabra Mexican Street Form Guacamole	167	3.3	3.3	13.3	3.3	3.3	13.3	3333	-		30		0040822345774
-Sobeys Guacamole Layered Dip	133	3.3	6.7	10	3.3	3.3	5		-		30		0222193706839
+Sabra Mexican Street Form Guacamole	167	3.3	3.3	13.3	3.3	3.3	13.3	3333	-		30		0040822345774	tbsp:15
+Sobeys Guacamole Layered Dip	133	3.3	6.7	10	3.3	3.3	5		-		30		0222193706839	tbsp:15
 Doritos guacamole	500	6	62	26	2		3	580	-				0060410055823
 100% Guacamole	143	3.6	7.1	10.7	0	7.1	3.6	607	-				0701575382507
-A-sha Guanmiao Noodle Hakka Sesame Oil Scallion	312	12.5	61.5	2.1	4.2	2.1	0.5	1542	-		96		4715635852998
+A-sha Guanmiao Noodle Hakka Sesame Oil Scallion	312	12.5	61.5	2.1	4.2	2.1	0.5	1542	-		96		4715635852998	package:96
 Amandes Guara grillées et salées	580	22	20	52	8	12	4	52	-				0083747000557
 Amandes guara	580	22	8	52	6	10	4		-				0083747000540
 Amandes guara crues	634	26	1.6	54	1.2	12	4		-				0083747000533
-AmericanDrop 100% Pink Guava Juice	45	0	11.2	0	10.7	0.5	0	35	-		490	1	8935360700678
+AmericanDrop 100% Pink Guava Juice	45	0	11.2	0	10.7	0.5	0	35	-		490	1	8935360700678	fl:29.6
 Arriba Creamy Guacamole tortilla chips	524	6	60.7	26.2	2.4		2.4	655	-				0066343236896
 Farine d'amande guara	95	4	3	8	0	4	1		-				0083747000564
 Frozen Cachitos Guava And Cheese	297	10.2	40.6	10.6					-		180		0628942379123
@@ -495,49 +495,49 @@ Guacamole Douce	161	0	9.7	12.9	0	3.2	3.2	258	-				0628235375801
 Guacamole Fraîche en Morceaux	175	1.8	8.8	15.8	0	0	3.5	368	-				0810044100730
 Guacamole squeeze à presser	50	1	3	4	1		0	160	-				0767119724509
 Guanába soursop corossol	88	1.2	17.5	0	13.8	3.8	0		-				0084466823335
-Guan’s Mushrooms White Beech	40	2	6	0.5	0	3	0	0	-		100		0800293900229
+Guan’s Mushrooms White Beech	40	2	6	0.5	0	3	0	0	-		100		0800293900229	container:151.5
 Guava jus drink	48	0	12.4	0	12.4		0		-				4891028164517
-Guayaki Yerba Mate Classic Gold	28	0.3	7	0	6.8				-		355	1	0632432000145
-Guayaki Yerba Mate Organic - Berry Lemonade	4	0	0.9	0	0.4				-		458	1	0632432000398
+Guayaki Yerba Mate Classic Gold	28	0.3	7	0	6.8				-		355	1	0632432000145	can:355
+Guayaki Yerba Mate Organic - Berry Lemonade	4	0	0.9	0	0.4				-		458	1	0632432000398	can:458
 Guayaki Yerba mate	24	0	6.1	0	6.1		0		-				0632432757797
 Homestyle guacamole	100	1.3	10	6.7	0		1.3	350	-				0616112703670
 Las Ch!cas Al Pastor Cooking Paste Fruity Guajillo	83	1.8	17	0.7	11	2.5	0.1		-		20		5000157154125
 PC guacamole	150	1.7	6.7	13.3	0	3.3	1.7	317	-				0060383046378
 Peony & Phoenix Dong Guan Rice Stick Noodles	350	10	77	0	0	0	0	0	-		100		6901675981035
 Regal Pink Guava Nectar	37	0.4	8.8	0	8	1.2	0		-				5027738012520
-Rubicon Exotic Pink Guava Berries Juice	40	0.4	10	0	9.2	0	0	2	-		250	1	0064579335031
+Rubicon Exotic Pink Guava Berries Juice	40	0.4	10	0	9.2	0	0	2	-		250	1	0064579335031	cup:250
 Simply Organic Guacamome	17	0.7	3.3	0.3	0		0	867	-				0089836192448
-Taylor Farms Guacamole Crunch Salad Kit	100	2	9	6	3	2	1	210	-		100		0030230060062
-American drop pink guava	45	0	11.2	0	10.7	0.5	0	35	-		490	1	8935270819897
+Taylor Farms Guacamole Crunch Salad Kit	100	2	9	6	3	2	1	210	-		100		0030230060062	cup:100
+American drop pink guava	45	0	11.2	0	10.7	0.5	0	35	-		490	1	8935270819897	fl:29.6
 GoGo SqueeZ Apple Mango Guava Fruit Sauce	56	0.4	13.3	0	11.1	1.1	0	0	-				0848860048899
 Guayaki Organic Lemon Elation Yerba Mate	22	0	5.7	0	5.7		0		-				0632432717791
 Guayaki Organic Raspberry Tereré	25	0	5.1	0	5.1		0		-				0632432915401
 Guayaki Organic Sparkling Classic Gold Yerba Mate	28	0	6.8	0	6.8		0	0	-				0632432333113
 Natural One Apple, Guava and Orange Blended Juice	40	0.4	9.6	0	9.6	0	0	0	-				0068100903454
-Agrofrut Guava Pulp	167	0.2	41.7	0	38.3	3.3		25	-		60		0819341000620
-Avo Guacamole	100	1	3.3	8.3	3.3	0	1.3	433	-		30		0627987388411
+Agrofrut Guava Pulp	167	0.2	41.7	0	38.3	3.3		25	-		60		0819341000620	cup:240
+Avo Guacamole	100	1	3.3	8.3	3.3	0	1.3	433	-		30		0627987388411	tbsp:15
 Avril Amandes Guara Crues / Guara almonds Raw	633	26.7	6.7	53.3	3.3	10	5	7	-		30		0990310402222
-Avril Wrap Tuna Spinach Guacamole	197	9.3	18.7	9	1.7	1.7	1	210	-		300		0209004011993
+Avril Wrap Tuna Spinach Guacamole	197	9.3	18.7	9	1.7	1.7	1	210	-		300		0209004011993	rap:300
 Blue Monkey Guava Juice	42	0	10.4	0	10				-		250	1	0059654562501
-Chef Nutri Guacamole	179	0	10.7	14.3	0	3.6	3.6	286	-		28		0628235375818
-Collective Arts Guava Gose Non Alcoholic Beer	31	0.6	6.8	0	3.4			1	-		355	1	0990016500130
+Chef Nutri Guacamole	179	0	10.7	14.3	0	3.6	3.6	286	-		28		0628235375818	z:2.8
+Collective Arts Guava Gose Non Alcoholic Beer	31	0.6	6.8	0	3.4			1	-		355	1	0990016500130	can:355
 Del Monte Guava Mango Juice Drink	46	0	11.2	0	10.4	0		4	-		240		0067311295455
 Del Monte Mango Pineapple Guava Juice	50	0	12.5	0	11.2	0		4	-		240		0067311282976
-Farm boy FB Chicken and guacamole sub	210	10.3	17.9	10.3	1	1.5	2.3	359	-		195		0293764908990
+Farm boy FB Chicken and guacamole sub	210	10.3	17.9	10.3	1	1.5	2.3	359	-		195		0293764908990	sandu ich:390
 Farm boy Guacamole	117	1.7	6.7	10	0	3.3	1.3	200	-		30		0808912020570
 Guan's Mushrooms Chestnut Mushrooms	40	2	7	0.5	0	3	0	0	-		100		0859267007372
-Guandy Christmas Gummies	347	3.3	80	0	66.7	0	0	37	-		30		0760203015088
-Guandy Scout Bears	347	0	80	0	66.7	0		37	-		30		0760203011295
+Guandy Christmas Gummies	347	3.3	80	0	66.7	0	0	37	-		30		0760203015088	unit:6
+Guandy Scout Bears	347	0	80	0	66.7	0		37	-		30		0760203011295	gummies bear:4.3
 Guang Zhou Jiu Jia Creamy Custard Mooncake With Cheese	420	8	50	20	22		4	210	-		50		6902230176682
-Guangzhou Restaurant Butter Egg Rolls	526	7.9	60.5	26.3	31.6	2.6	18.4	118	-		38		6978923270005
+Guangzhou Restaurant Butter Egg Rolls	526	7.9	60.5	26.3	31.6	2.6	18.4	118	-		38		6978923270005	pack:38
 Guan’s Mushrooms Brown Beech Mushroom	40	2	7	0.5	0	3	0	0	-		100		5771670007372
-Guayakí Yerba Mate Grapefruit ginger Sparkling	13	0.1	3.1	0	2.8				-		355	1	0632432000169
-Guayaquil Yerba Mate Drink	22	0.2	5.5	0	5.2				-		458	1	0632432000664
-Gutsy Guava Ginger Beer	14	0	3.1	0	3.1	0	0		-		355	1	0892701001383
+Guayakí Yerba Mate Grapefruit ginger Sparkling	13	0.1	3.1	0	2.8				-		355	1	0632432000169	canette:355
+Guayaquil Yerba Mate Drink	22	0.2	5.5	0	5.2				-		458	1	0632432000664	can:458
+Gutsy Guava Ginger Beer	14	0	3.1	0	3.1	0	0		-		355	1	0892701001383	can:355
 Hacienda Doka Doka Guava Cookies	325	5	50	12.5					-		40		0645860017289
-Honolulu Cookie Mini Bites Strawberry Guava	481	3.7	51.9	29.6	18.5	0	16.7	278	-		27		0704276008837
+Honolulu Cookie Mini Bites Strawberry Guava	481	3.7	51.9	29.6	18.5	0	16.7	278	-		27		0704276008837	cookie:5.4
 Huatian Guava C American Instant Coffee	390	2	95	0	0	0	0	155	-		20		6975038115566
-James Bun Guan Miao Noodles	360	12	74	2	2	2	0.4	340	-		50		0681240119006
+James Bun Guan Miao Noodles	360	12	74	2	2	2	0.4	340	-		50		0681240119006	piece:50
 Latin Dough Tequeños Filled With Guava & Cheese	255	5.5	29.1	12.7	10.9	1.8	3.6	1564	-		55		0021117030216
 Le Sirop de Monin Guava	338	0	84.5	0	81.2			0	-		30	1	0738337056796
 Lina's Guanciale	637	12.5	0	65.3	0	0	22	1780	-		100		0203736312014
@@ -548,19 +548,19 @@ Padkos Guava Fruit Roll	334	1.2	78	0.4	58.4	8.4	0.2	256	-		50		6003678950831
 Presidents Choice guava Lemonade	35	0	8.8	0	8.3				-		375		0060383093600
 Presidents choice Spicy guacamole	233	3.3	10	20	0	3.3	3.3	367	-		30		0060383076931
 RIPE FRUIT Guava & Green Grape Juice Drink	32	0	8.4	0	8.4	0.4		19	-		250	1	6973497208270
-River Rock Vital Guava, Line & Green Tea	8	0	1.9	0	1.9		0	12	-		450	1	5011020104833
-Shin Horng Guan Mao Noodles	350	14	71	2	3	1	0.5	430	-		100		4710575369629
-Shred’ems Guava Lime Go Tim Thcv+ Thc	333	0	77.8	1.7	61.1	0	1.7	194	-		18		0671148116108
+River Rock Vital Guava, Line & Green Tea	8	0	1.9	0	1.9		0	12	-		450	1	5011020104833	bottle:450
+Shin Horng Guan Mao Noodles	350	14	71	2	3	1	0.5	430	-		100		4710575369629	piece:100
+Shred’ems Guava Lime Go Tim Thcv+ Thc	333	0	77.8	1.7	61.1	0	1.7	194	-		18		0671148116108	gummy:4.5
 Soma Chocolatemaker Guasare Chocolate	576	6.1	45.5	42.4	30.3	12.1	24.2	0	-		33		0752830634053
 St. Dalfour Guava Fruit Spread	267	0	66.7	0	60				-		15	1	0810019373596
-Summerhill Guacamole	117	0	6.7	10	0	3.3	1.3	433	-		30		0990006002392
+Summerhill Guacamole	117	0	6.7	10	0	3.3	1.3	433	-		30		0990006002392	tbsp:15
 Suraj Guava juice	50	0	12.1	0	11.7	0		23	-		240		0061483019026
-T & T Guang Su Pastry	338	7.5	57.5	8.8	25	1.2	2.5	275	-		80		0776703365349
-The Cow Guava Flavored Milk Beverage	51	1	8.7	1.3	8.6	0	0.7	85	-		420		6975137383859
-Tryall Guava Lemon Clean Whey Isolate	356	84	1.2	0	0.4	0	0		-		25		4713025604776
-Venetian Meats Guanciale	567	13.3	0	56.7		0	16.7	2300	-		30		0200636606861
-Waisa Golden Pineapple Guayusa Drink	10	0	2.5	0	2.5				-		355	1	0627987218961
-Whole Foods Guacamole	165	2.4	9.4	15.3	1.2	7.1	2.4	235	-		85		0204861007240
+T & T Guang Su Pastry	338	7.5	57.5	8.8	25	1.2	2.5	275	-		80		0776703365349	pastry:80
+The Cow Guava Flavored Milk Beverage	51	1	8.7	1.3	8.6	0	0.7	85	-		420		6975137383859	bottle:420
+Tryall Guava Lemon Clean Whey Isolate	356	84	1.2	0	0.4	0	0		-		25		4713025604776	scoop:25
+Venetian Meats Guanciale	567	13.3	0	56.7		0	16.7	2300	-		30		0200636606861	tranche:6
+Waisa Golden Pineapple Guayusa Drink	10	0	2.5	0	2.5				-		355	1	0627987218961	m:1
+Whole Foods Guacamole	165	2.4	9.4	15.3	1.2	7.1	2.4	235	-		85		0204861007240	cup:85
 Arriba guacamole crémeux	520	6	60	26	2		2	660	-				0066343241968
 100% Happiness Guaranteed	325	5	75	0	0	0	0		-				0809981005536
 AlJuice Guava-Strawberry	120	0	30	0	28		0		-				0774557911125

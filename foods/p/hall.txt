@@ -1,13 +1,13 @@
-Saputo Halloumi	333	20	3.3	26.7	3.3	0	16.7	1100	3	202	30		0063549110289
+Saputo Halloumi	333	20	3.3	26.7	3.3	0	16.7	1100	3	202	30		0063549110289	cm cube:10
 Marka Hellas Halloumi	316	20	3	25	2		17.5	1000	3		225		8052879380754
 Tre Stelle Halloumi	309	18.2	1.8	21.8	1.8		14.5	1200	3				0060466102830
-Nestlé Smarties Halloween Box	500	4.5	65.9	25	43.2	2.3	13.6	102	4	1101 141 163 322 414 476 500 903	11		0059800750912
+Nestlé Smarties Halloween Box	500	4.5	65.9	25	43.2	2.3	13.6	102	4	1101 141 163 322 414 476 500 903	11		0059800750912	bar:11
 Emporium Cypriot Halloumi	316	20.2	1.8	25.2	1.7	0	18.6	1031	3		25		4061459179002
 Milbona Halloumi Mild & Salty	302	20	1.4	24	1.4	0.5	16	1000	3		100		20775995
 Tesco Halloumi	300	20.7	3.6	22.5	2.5	0.1	16.2	1062	3		30		5057373126719
 Halls Soothers Blackcurrant	377	0.1	94	0.1	73	0	0.1	32	4	153 270 322 325 330 332 422	100		5010455063142
 Halls Soothers Cherry	375	0	93.5	0	77		0		4	160c 163 270 325 330 332 422	100		5010455063135
-Nestlé Coffee Crisp Mini Halloween Candy Bar	500	4.5	65.9	25	43.2	2.3	13.6	102	-		44		0059800750950
+Nestlé Coffee Crisp Mini Halloween Candy Bar	500	4.5	65.9	25	43.2	2.3	13.6	102	-		44		0059800750950	bar:11
 Sylt Hallon & Blåbär	300	0.7	80	0	66.7		0	0	-				1303352660007
 Le Fromager des Halles Mousse au Chocolat à l'ancienne	356	8.3	25	25	20		15	124	4	322			3701002405110
 Le Fromager Des Halles Le fromager nature	223	6.3	4.4	20	4		14	400	3	270			3701002408586
@@ -16,21 +16,21 @@ Cypressa Cypriot halloumi	314	22.2	3.8	23	2.7	0.1	15	1200	3				5000362000002
 Carrefour Halloumi	332	22	2.1	26	2.1	0	18	1120	3				3560071458720
 Bob Vattenmelon och Hallon Lättdryck	28	0	6.4	0	6.4		0	0	4	330	250	1	7310090206538
 Emporium Selection Cheese Fries Halloumi-Style Cheese Sticks	321	25	7.1	25	3.6	0	12.5	446	3				4099100225648
-Halloween Oreos	483	3.4	72.4	17.2	44.8	0	17.2	293	4	102 110 322 341 500	29		0044000073206
+Halloween Oreos	483	3.4	72.4	17.2	44.8	0	17.2	293	4	102 110 322 341 500	29		0044000073206	cookie:14.5
 President's Choice/Le Choix du Président Herb & Garlic Halloom Semi-Soft Unripened Cheese	333	23.3	3.3	26.7	0	0	16.7	982	3	202	31		0060383025342
 Salerno Fromage Halloumi	333	23.3	0	26.7	0		16.7	700	3	202			0062488300812
 Krinos Halloumi	300	23.3	3.3	23.3	0	0	16.7	1200	-				0055498032903
 Halloumi Olympus	317	20	3	25	2			9835	-				5202178010446
-President's choice Cheese pc halloom semi-soft unripened	333	23.3	3.3	26.7			16.7	1200	-		30		0060383133214
+President's choice Cheese pc halloom semi-soft unripened	333	23.3	3.3	26.7			16.7	1200	-		30		0060383133214	pack:240
 Hallmark Farms Extra Lean Ground Chicken	130	20	0	6	0	0	1.5	45	-		100		0224566907003
-Hershey Halloween Chocolate	500	9.1	59.1	27.3	54.5		11.4	261	-		44		0056600769564
+Hershey Halloween Chocolate	500	9.1	59.1	27.3	54.5		11.4	261	-		44		0056600769564	piece:8.8
 Hallomie	533	30	43.3	26.7	6.7		16.7	1300	-				0062356544706
 Sainsbury's Cypriot Halloumi	313	20.2	1.8	25.2	1.7	0.5	18.6	1031	3		100		01729313
 Lidl Halloumi fries	311	14.9	18.5	19.5	2.2	1	8.7	824	4	202 339 461			4056489383550
 Lyttos Halloumi	316	23	2	24	2	0.2	16	1200	3		100		4061458112536
 Charalambides Christis Halloumi	325	23	2	25	1		17	1200	3				5290036001057
 Snv Hauts de cuisse de poulet hallas	206	17	0.5	15	0.5		4.9	80					3571320022395
-Utz Halloween Pretzels	352	7	77.5	3.5	0	7	0	1408	3	500	14		0041780192622
+Utz Halloween Pretzels	352	7	77.5	3.5	0	7	0	1408	3	500	14		0041780192622	bag:14.2
 Halls Soothers	379	0.1	95	0.1	76	0	0.1	32	4	160a 270 322 325 330 332 422	100		7622210412539
 Halls Relief	0	0	0	0	0		0	0	4	129 133 322 330			0312546629363
 Halls soothers strawberry	380	0.1	95	0.2	74		0.2		4	160c 270 325 330 332 422	100		5034660508038
@@ -53,39 +53,39 @@ Aldi Menyn Hallt Cymreig. Welsh Salted Butter	745	0.6	0.6	82	0.6	0	52	600	2				4
 Vatan Engros Ulker Halley Biscuit 10pk	440	5.8	67	17	41	1.6	9	160	4	223 322 330 420 428 442 450 476 500 503	30		8690504039556
 Lidl Halloween Scary Mix	323	5.6	73	0.5	46		0.1						4056489531333
 Marks & Spencers Cypriot Halloumi	278	18.9	1.2	21.7	0.7	1	13.8	1172	3		100		29103287
-Reggano Halloween Pasta	357	12.5	71.4	1.8	3.6	3.6	0	0	1		56		4099100220759
+Reggano Halloween Pasta	357	12.5	71.4	1.8	3.6	3.6	0	0	1		56		4099100220759	cup:56
 General Mills Franken Berry Halloween Breakfast Cereal	388	5.4	86.1	4	25.9	3.7	0.5	459	4	129 296 330 339 428	41		0016000275829
-Hafi Hallands Fruktindustri Lingonberry Preserve	30	0	8	0	7	0		0	4	202 330 440	18		0081643501048
+Hafi Hallands Fruktindustri Lingonberry Preserve	30	0	8	0	7	0		0	4	202 330 440	18		0081643501048	tbsp:18
 HallPass Peanut Creme Crispy Wafers	167	4.8	16.7	9.5	16.7	2.4	6	357	4	319 322 330 500 950 955 963 968	42		0810217650048
 Halls Soothe Menthols With Honey	10	0	0	0	0	0	0	0	4	102 129 133 322			0312546001879
-Snyder's of Hanover Halloween Mini Pretzels	50	1	11	0	0	0	0	140	3		14		0077975091852
+Snyder's of Hanover Halloween Mini Pretzels	50	1	11	0	0	0	0	140	3		14		0077975091852	bag:14
 Trader Joe's Halloween Joe-joes cookies	481	3.7	74.1	18.5	44.4	3.7	7.4	259	4	322 500 503	27		00963473
 Utz Halloween bats and jats pretzel treats	352	7	77.5	3.5	7	5.8	0	1690	3	500			0041780022684
 Yamas Halloumi	312	23	2.2	25	2.1		16	1000					5038961001106
-Nestle Toll House Milk Chocolate M&M's Halloween Mix Sugar Cookie Dough	450	5	60	17.5	35	0	7.5	275	4	102 110 129 132 133 1400 322 407 414 466 500 541 903	20		0050000837335
-Brach's Halloween candy brachs candy cornbag	355	0	90.3	0	71	0	0	197	4	102 110 127 428 904	31		0011300660764
+Nestle Toll House Milk Chocolate M&M's Halloween Mix Sugar Cookie Dough	450	5	60	17.5	35	0	7.5	275	4	102 110 129 132 133 1400 322 407 414 466 500 541 903	20		0050000837335	cookie:20
+Brach's Halloween candy brachs candy cornbag	355	0	90.3	0	71	0	0	197	4	102 110 127 428 904	31		0011300660764	piece:2.1
 Halls Soothers with Real Peach & Raspberry Juice	375	0	93.5	0	77		0		4	270 325 330 332 422	100		5034660508021
-H-E-B Halloween Orange Pumpkin Cookies	471	5.9	61.8	23.5	20.6	0	11.8	338	4	110 330 471 500 503	34		0041220848508
-Halls Defense Cough Drops Assorted Citrus 1X80 1N	250	0	60	0	40	0	0	200	4	129 322 330	6		0312546621886
+H-E-B Halloween Orange Pumpkin Cookies	471	5.9	61.8	23.5	20.6	0	11.8	338	4	110 330 471 500 503	34		0041220848508	cookie:17
+Halls Defense Cough Drops Assorted Citrus 1X80 1N	250	0	60	0	40	0	0	200	4	129 322 330	6		0312546621886	drop:3.1
 Mondelez Chocolate sandwich cookies - halloween edition	483	3.4	72.4	24.1	44.8	0	6.9	310	4	102 110 322 341 500	29		0044000053895
 Reese's Halloween Lovers Peanut Butter Cups	516	9.7	58.1	29	51.6		9.7	323	-				0034000940837
-yGRECO Halloumi Cheese	286	21.2	3.5	21.2	0	0	14.1	1058	3		28		0077901087010
+yGRECO Halloumi Cheese	286	21.2	3.5	21.2	0	0	14.1	1058	3		28		0077901087010	cube:28.3
 Waitrose Cypriot Halloumi PDO	321	19.2	1	26.7	1		19.2	1027	-				5000169669501
-Cvs Pharmacy Halloween Hunt Pumpkin Eggs	378	0	91.9	0	73			0	4	102 110 129 133 171 270 325 330 331 414 903 905 905a	37		0050428490006
-The bakery, halloween thumbprint cookies, vanilla butter creme	515	3	72.7	24.2	45.5	0	12.1	455	4	102 110 129 132 133 202 322 341 435 450 471 500	33		0078742111285
+Cvs Pharmacy Halloween Hunt Pumpkin Eggs	378	0	91.9	0	73			0	4	102 110 129 133 171 270 325 330 331 414 903 905 905a	37		0050428490006	pack:5.3
+The bakery, halloween thumbprint cookies, vanilla butter creme	515	3	72.7	24.2	45.5	0	12.1	455	4	102 110 129 132 133 202 322 341 435 450 471 500	33		0078742111285	cookie:16.5
 Cap’n crunch’s Halloween Crunch	410	5.1	84.6	5.1	43.6	2.6	1.3	718	4	102 110 129 133 296 321 331			0030000573655
 Annie's Halloween Pasta & Cheddar	380	14.1	67.6	5.6	5.6	4.2	2.8	549	4		71		0013562140497
 Arla Kesella Hallon Desertkvarg	140	8.1	14	5	13		3.5	40	-		250		4016241042385
-Favorite Day Halloween Tortilla Chips	500	3.6	57.1	28.6	0	3.6	3.6	411	-		28		0085239988053
+Favorite Day Halloween Tortilla Chips	500	3.6	57.1	28.6	0	3.6	3.6	411	-		28		0085239988053	chip:3.1
 Milbona HALLOUMI g.U	141	8.9	1.3	11.1	0.9		7.8		-				4335619466883
-Simply Nature Halloween Fruit Snacks Strawberry & Variety	357	0	85.7	0	71.4	7.1		0	4	440	14		4099100338775
+Simply Nature Halloween Fruit Snacks Strawberry & Variety	357	0	85.7	0	71.4	7.1		0	4	440	14		4099100338775	strip:14
 Tesco Halloumi slices	300	20.7	3.6	22.5	2.5	0.1	15	1072	-				5059697268151
 Utz Halloween Mini Cheese Ball Treats	563	0	56.3	35.2	0	0	7	1056	-		100		0041780023131
 Bty crk frt rollups mini rolls frt flvrd sncks halloween	400	0	90	5	50	0	0	400	4	129 133 296 330 331 440	10		0016000432918
 Bäuerliche Erzeugergemeinschaft Schwäbisch-Hall Bio-Bierschinken	185	17.9	0.7	12.3	0.5		5.2	787	-		100		4014829929110
-Halloween sprinkle mix	375	0	100	0	75			0	4	102 110 127 129 133 1400 171 321 322 414	4		0078742300733
-Chef Select Halloumi & Hot Honey Parcels	308	6.1	38.1	14.2	6.8	1.8	6.8	511	-		28		4335619404212
-Coop Halloumi Fries	283	11	25	15	2.5	2	6.3	504	-		28		5000129391909
+Halloween sprinkle mix	375	0	100	0	75			0	4	102 110 127 129 133 1400 171 321 322 414	4		0078742300733	tsp:4
+Chef Select Halloumi & Hot Honey Parcels	308	6.1	38.1	14.2	6.8	1.8	6.8	511	-		28		4335619404212	pastry puff:28
+Coop Halloumi Fries	283	11	25	15	2.5	2	6.3	504	-		28		5000129391909	halloumi fry:28.5
 Halloumi Cheese	321	21.4	0	28.6	0		17.9	1061					0071270357552
 Halls Mentas Sabor Sandía	333	0	100	0	66.7	0	0	0	-				7702133445132
 Honey Halls	382	0	95.5	0	95.5	0	0	2	4	102 162 330 332			6924513906205
@@ -93,15 +93,15 @@ Oreo Halloween cookie kit	395	2.6	71.1	9.2	47.4	2.6	5.3	342	-				0629014018353
 Pauliuns Bovete Krisp Supermüsli Hallon & Jordgubb	416	12	65.8	15.1	4	16.9	1.6		-				7310240406078
 Post Halloween Fruity Pebbles	389	2.8	86.1	4.2	33.3	0	0	528	-				0884912389008
 Trader Joe's Halloween Joe Joe’s	500	3.6	71.4	21.4	42.9	3.6	7.1	250	-				09426573
-Colby Ridge White And Holiday Mix (Halloween)	406	3.1	75	12.5	34.4	6.2	1.6	312	-		32		0040503402994
+Colby Ridge White And Holiday Mix (Halloween)	406	3.1	75	12.5	34.4	6.2	1.6	312	-		32		0040503402994	cup:25.6
 Franco Manca Halloumi And Hot Honey	196	8.3	24.3	6.6					-		242		5060005422431
-Papouis Halloumi Cheese	321	21.4	3.6	25	3.6	0	17.9	1140	-		28		5291803005148
+Papouis Halloumi Cheese	321	21.4	3.6	25	3.6	0	17.9	1140	-		28		5291803005148	z:28
 Halloumi semi soft cheese	321	21.4	0	25	0	0	17.9	893	-				0813178021025
 Utz halloween	352	0	77.5	3.5	7	7	0	1690	-				0041780012937
 Eridanous "Halloumi" Sticks	307	15.4	3.9	25.1	1.1	2.1	11	865	4	461	100		4056489356899
 Cypressa Cyprus Halloumi	318	22.5	3	24	2		17	1062	-		100		5000362105103
 Marks & Spencer Courgette and Halloumi Triangles	271	7.4	29.9	14	2.7	1.9	3.5	412	3		25		00862394
-Marks & Spencers Halloumi Shakshuka	118	6	8.9	5.6	3.8	4	3.1	216	3		400		29438211
+Marks & Spencers Halloumi Shakshuka	118	6	8.9	5.6	3.8	4	3.1	216	3		400		29438211	pack:400
 Waitrose Cypriot Halloumi light	253	23	2.7	16.7	2.3	0	12.7	930	-		30		5000169206744
 Bauerliche Erzeugergemeinschaft Schwabisch Hall Bio-Gutsherrenleberwurst	343	15	0	31	0		13	800	-				4014829927611
 Chef Select Halloumi Style Fries	358	9.7	24.8	24.2	3	3	10.9	455	-		16		4056489901167
@@ -111,17 +111,17 @@ Aldi Halloumi Burger Slices	308	19.5	2.1	24.6					-		50		4061463070562
 Ocado Cypriot Halloumi	344	23.5	1.9	26.6	1	1.4	18	920	3		30		5060034489337
 Aldi Halloumi	328	22	0.9	26	0.9	0.5	18	1120	3		100		4088600155814
 Milbona Halloumi	300	22	1.4	24	1.4	0	16	1200	3				20776015
-Asda Halloumi popcorn bites	306	11.8	25.9	17.1	1.8	2.9	7.6	694	4	202 339 452 461	17		5057172726073
+Asda Halloumi popcorn bites	306	11.8	25.9	17.1	1.8	2.9	7.6	694	4	202 339 452 461	17		5057172726073	piece:17
 Asda Cypriot Halloumi	318	22	0.5	25	0.5	0	15	944	3		32		5057172111459
 Alambra Halloumi cheese burger slices	300	20	1.4	24	1.4		16	3	-				5290093000598
 McCloskey's Halloween Brack With Ring	324	5.7	75.5	1.8	41.9	3.4	0.6	169	4	300 324 330 471 472e 482 920	100		5099297006500
-Morrisons The Best Halloumi Burgers	288	12.7	17.4	18.1	1.6	2.4	8.8	661	4	300 415 450 461 464 500	87		5010525401102
+Morrisons The Best Halloumi Burgers	288	12.7	17.4	18.1	1.6	2.4	8.8	661	4	300 415 450 461 464 500	87		5010525401102	burger:87
 Asda Halloumi	256	25	2.5	16	2.5	0	9.7	983	3				5054781982753
 Marks & Spencer Traditional Cypriot Halloumi	316	21	2	24.8	1		15.9	1032					29103270
 Sainsbury's Sainsburys Taste the Difference - Halloumi & Roasted Vegetables	249	8.2	26.4	11.9	1.9	1.6	4.8	444	4	296 330 450 500			00393690
 Alambra Traditional Halloumi Cheese	299	20	1.4	24	1.4		16	1107	3		100		5290093000659
 Morrisons Halloumi, Roasted Vegetables & Harissa wrap	239	9.4	26.2	10.5	3.6	1.4	5.8	388	4	296 450 500			5010525203317
-M&S Food Halloumi Fries	319	13.1	22.6	19.4	9.1	0.8	8.4	846	4	160c 461	24		29193585
+M&S Food Halloumi Fries	319	13.1	22.6	19.4	9.1	0.8	8.4	846	4	160c 461	24		29193585	fries:24
 Waitrose Summer 2 Chilli Halloumi Burgers	297	17.5	3.1	23.6	2.3	1.1	14.3	920	3				5000169624531
 Aldi Halloumi And Tzatziki Wrap	231	7.7	23.2	11.7	2.3	1.4	4.7	1	4	296 422 450 500	100		4061459093339
 Waitrose Cyprot Halloumi	328	21.6	0.9	26.4	0.9		18.2	1120	-				7004769206751
@@ -130,8 +130,8 @@ Bäuerliche Erzeugergemeinschaft Schwäbisch Hall Leberwurst Bio	277	12.1	1.2	24
 Coop Cypriot Halloumi	320	22	2.3	25	2.3		15	1052	-		30		5000129343724
 Spar Halloumi	316	23	2	24	2	0	16	1200	-				9100000720326
 Halloween	325	5	77.5	0	2.5	0	0	58	4	171 330 428 440 903			0628250516913
-Higgidy Cypriot Halloumi & Pesto Little Lattices	393	11.3	32.1	23.7	1.2	3.1	13	712	-		20		5060136256288
-Carnaby Sweet Halloween Kisses	425	0	85	8.8	57.5	0	3.8	0	-		40		0057800856078
+Higgidy Cypriot Halloumi & Pesto Little Lattices	393	11.3	32.1	23.7	1.2	3.1	13	712	-		20		5060136256288	lattice:20
+Carnaby Sweet Halloween Kisses	425	0	85	8.8	57.5	0	3.8	0	-		40		0057800856078	piece:10
 Cedar Halloum	160	9	13	8	2	0	5	390	-				0062356541231
 Crispy Halloumi Fries	298	11	25	17	3.3	1.4	5.7	528	-				5000129308747
 Dare Suprême Halloween	462	5.1	71.8	23.1	38.5		12.8	282	-				0055653170402
@@ -145,7 +145,7 @@ Nestlé Halloween break sweet potato	552	3.6	63.8	31	0	0	0	129	-				490220117957
 Smartfood Popcorn Halloween Pack	583	8.3	50	37.5	8.3	8.3	8.3	833	-				0060410052280
 Sweet Sixteen Halloween Box	325	5	75	0	55	0	0	38	-		40		0771665540001
 Tesco Coconut Oil alternative to Halloumi	278	1.2	32.7	15.8	0.2	0.2	14.1	700	-				5059697260483
-Two-bite Brownies With Halloween Themed Sprinkles	460	2	56	26	38	0	7	170	-		50		0770981092553
+Two-bite Brownies With Halloween Themed Sprinkles	460	2	56	26	38	0	7	170	-		50		0770981092553	browny:25
 Fully cooked hallal salami	203	15.3	1.7	15.3	0	0	5.1	898	-				0681408000092
 Halla thick noodles with spicy mala chili sauce	316	11.6	61.1	2.1	4.2	3.2	0.5	1432	-				0193937000240
 Hallmark Farms Extra Lean Ground Chicken Breast	100	22	1	1	0	0	0.4	35	-		100		0200946809747
@@ -154,26 +154,26 @@ Hallmark first choice chicken	80	16	0	2	0	0	0.5	280	-				0061951021995
 Hallo Baumkucken bites	462	5.2	51	25	36		16	98	-				5060979770651
 Halloween Gummy Bats	306	5.6	72.2	0	52.8	0	0		-				0667888485512
 Halloween popcorn	427	6.7	66.7	13.3	0		0.7	1000	-				0628110499424
-Kimberly’s Bakery Halloween Fristed Sugar Cookies	421	2.6	65.8	15.8	39.5	0	3.9	224	-		38		0770981354255
+Kimberly’s Bakery Halloween Fristed Sugar Cookies	421	2.6	65.8	15.8	39.5	0	3.9	224	-		38		0770981354255	cookie:38
 Le St-Vallier Type Halloumi	110	6	1	9	0		5	200	-				46120205
 President's Choice Halloom Cheese Sticks in Za'atar-Herbed Batter	299	12.6	18.4	19.5	2.3	1.1	9.2	655	-				0060383033804
 Hallmark Farms Lean Ground Turkey Thighs	140	19	0	7			2	55	-		100		0200094309038
 Macro Foods Hot Honey Halloumi Chicke	151	11.7	13.3	5.2					-		383		0211255982588
 Marks & Spencer Hallow Scream	459	6.2	73.3	15.1	25.5	2.3	9	228	-				29355778
 Asda Exceptional Halloumi	332	22	1.8	26	0.7	0	17	1062	-		30		5063089487082
-Compliments Halloom Bites	329	20	15.3	21.2	2.4	1.2	9.4	1000	-		85		0055742582628
-Create-a-treat Oreo Halloween Cookie	385	2.6	71.8	10.3	48.7	2.6	5.1	346	-		39		0629014041528
+Compliments Halloom Bites	329	20	15.3	21.2	2.4	1.2	9.4	1000	-		85		0055742582628	piece:17
+Create-a-treat Oreo Halloween Cookie	385	2.6	71.8	10.3	48.7	2.6	5.1	346	-		39		0629014041528	decorated cookie:39
 Hallmark Farms Extra Lean Ground Turkey	100	23	0	1	0	0	0.3	35	-		100		0200947509608
 Hallmark Farms Lean Ground Chicken Breast	100	22	1	1			0.4	35	-		100		0200946408827
 Hallmark Farms Lean Ground Chicken Thigh	150	18	1	9	0	0	2.5	45	-		100		0200095608857
-Hallmark Farms/ Save On Foods Chicken Breast	19	4.3	0.1	0.1	0	0	0	7	-		676		0061951105695
+Hallmark Farms/ Save On Foods Chicken Breast	19	4.3	0.1	0.1	0	0	0	7	-		676		0061951105695	breast:676
 Hallmark Lean Ground Turkey Breast	100	23	0	1	0	0	0	35	-		100		0200369008918
-Hallmark Mild Italian Turkey Sausage	150	17	4	7	1	1	2	540	-		100		0061951098447
-Hershey Halloween Snack Size Reese’s Cup	489	8.9	57.8	28.9	48.9	4.4	11.1	56	-		45		0056600769502
+Hallmark Mild Italian Turkey Sausage	150	17	4	7	1	1	2	540	-		100		0061951098447	sausage:100
+Hershey Halloween Snack Size Reese’s Cup	489	8.9	57.8	28.9	48.9	4.4	11.1	56	-		45		0056600769502	piece:15
 Iga Grilled Halloumi Salad	115	4.5	4	9.5	2.2	1	3	112	-		400		0990312398875
 Marks & Spencer Smoky Halloumi Burrito	217	8.7	23.4	9.3	1.7	2.3	5	472	-		263		29508570
-Mars Halloween candy	450	5	70	17.5	60	0	10	150	-		40		0058496471279
-Puck Lactose Free Halloumi	309	21.8	3.6	21.8	1.8	0	14.5	1073	-		55		0060466169079
+Mars Halloween candy	450	5	70	17.5	60	0	10	150	-		40		0058496471279	piece:13.3
+Puck Lactose Free Halloumi	309	21.8	3.6	21.8	1.8	0	14.5	1073	-		55		0060466169079	cm cube:13.8
 Waitrose & partner Halloumi filo pastries	325	11.9	28.5	17.8	2.6	1.7	6	583	-		128		5000169602218
 Waitrose Halloumi Lighter	233	22.8	4	14	3	0	8.8	1007	-				5063210085279
 Halley's comet	286	0	71.4	0	47.6	0	0	48	-				0689353615477

@@ -2,10 +2,10 @@ Simply Juices and Drinks Simply Orange Pulp Free	46	0.8	10.8	0	9.6				1		240	1	0
 Bee&Cee Food And Drinks Bv Miel	321	0.5	79.3	0.1	79.3	0	0	8	2		100		5425600101370
 The Drinks Bakery Drink Biscuits	438	10.7	36.1	28.8	0.9	1.3	18.2	560	4	160a	5		5060655530685
 Benefit Drinks Cleanse Prune Juice + Vitamin A, C & E 1 Litre	69	0.1	17	0.1	12	1.3	0	0					5060236490322
-Nik-L-Nip Mini Drinks	62	0	18.8	0	18.8	0	0	0	4	102 110 129 133 202 211 321 330 905 905c	16	1	0062851525101
-Sweet Shoppe Gummy soft drinks	333	8.3	75	0	52.8	0	0	0	4	102 110 129 133 171 296 330 331 422 428 440 903	36		0667888409075
-Monster Monters energy drinks	40	0	10.4	0	9.7			34	-		473	1	0070847890607
-Not Too Sweet Drinks Lychee Lemonade	28	0	6.8	0	6.8	0		14	-		355	1	0627987822984
+Nik-L-Nip Mini Drinks	62	0	18.8	0	18.8	0	0	0	4	102 110 129 133 202 211 321 330 905 905c	16	1	0062851525101	bottle:4
+Sweet Shoppe Gummy soft drinks	333	8.3	75	0	52.8	0	0	0	4	102 110 129 133 171 296 330 331 422 428 440 903	36		0667888409075	piece:6
+Monster Monters energy drinks	40	0	10.4	0	9.7			34	-		473	1	0070847890607	can:473
+Not Too Sweet Drinks Lychee Lemonade	28	0	6.8	0	6.8	0		14	-		355	1	0627987822984	can:355
 Honest Super Fruit Punch Organic Juice Drinks	20	0	4.5	0	4.5	0.2	0	8	4			1	0657622111753
 Two Good Smoothie Drinks - Peach	70	10	5	2	3	0	1	120	3	331	207	1	0036632039682
 Minute Maid Orange juice drinks	47	0.7	11.2	0	10.2			7	-		295	1	0025000056857
@@ -16,14 +16,14 @@ Bros living drinks Organic Cola - Kombucha	3	0.2	0.2	0.2	0.2	0	0		4	960 968	330	
 Karma Drinks Karma Cola	42	0	9.8	0	9.6		0	200	4			1	9421902090349
 The Drinks Bakery Parmesan, Toasted Pine Nuts & Basil	450	13.8	30.3	31.1	0.9	1.1	17.6	560	4	160a			5060655530692
 Morrisons Nourish Strawberry Yogurt Drinks	44	2.5	4.1	1.8	4.1	0.5	0.6	32	4	163 410 955			5010525100128
-Tropicana Snow Peach drinks	42	0	10.4	0				21			1000	1	6921294389371
+Tropicana Snow Peach drinks	42	0	10.4	0				21			1000	1	6921294389371	bottle:1000
 Nestlé Squashums Strawberry Yoghurt Drinks	76	2.8	13.1	1.3	12.7	1.4	0.9	40	4	162 440	90		8410100200736
-Big Red Drinks Big Red	46	0	12.4	0	12.2	0	0	11	4	129	600	1	0071817000378
+Big Red Drinks Big Red	46	0	12.4	0	12.2	0	0	11	4	129	600	1	0071817000378	pt:480
 Two Good Smoothie Drinks - Strawberry Banana	34	4.8	1.2	1	0.7		0.2	51	4	331 440	207	1	0036632039668
 Viking Drinks Plant Protein Shake Triple Chocolate	51	6.4	3.2	1.6	1.6		0.3	174	-				0850019837001
-The Drinks Bakery Drinks Biscuits Pecorino, Rosemary and Seaweed	443	12	35.6	29.1	2.3	1.6	15.1	551	-		4		5060655530715
-American Beverage Fruit Drinks	8	0	0.4	0	0.4		0	40	4	102 129 133 202 211 330 331 452 950 955	240	1	0074806015001
-Dannon Danimals mystery smoothie drinks	54	2.2	11.8	0	9.7	0	0	32	4		93	1	0036632010513
+The Drinks Bakery Drinks Biscuits Pecorino, Rosemary and Seaweed	443	12	35.6	29.1	2.3	1.6	15.1	551	-		4		5060655530715	biscuit:4.5
+American Beverage Fruit Drinks	8	0	0.4	0	0.4		0	40	4	102 129 133 202 211 330 331 452 950 955	240	1	0074806015001	bottle:240
+Dannon Danimals mystery smoothie drinks	54	2.2	11.8	0	9.7	0	0	32	4		93	1	0036632010513	bottle:93
 Mighty Drinks Mighty human vegan protein superberry	390	69.3	9.3	7	2.7	6.3	5	1193	-		30		5060674960111
 Sprite Lemon lime soda soft drinks	39	0	10.7	0	10.7		0		4	211 330 331			0049000019384
 Sanpellegrino Pomegranate & blackcurrant momenti italian sparkling drinks,	38	0	8.8	0	8.8			2	4	290 330	330	1	0041508510554
@@ -37,20 +37,20 @@ Mtn Dew Game Fuel, Soft Drinks Soda, Berry Lime	47	0	12.7	0	12.5			14	4	110 133 
 Benefit Drinks Enrich Carrot & Orange Plus Vitamins C & E	37	0.7	7.5	0	7.3	0.9	0	39	-				5060236490148
 Honest Goodness grapeness organic juice drinks	20	0	5	0	4.5	0	0		-				0657622102478
 Kirkland Sport drinks	25	0	6.4	0	5.9		0	42	-				0096619120475
-Vinut Coffee Drinks, Vietnamese Arabica & Robusta Bran, Iced Coffee	48	0.4	9.6	0.8	9.2	0	0.4	36	-		250	1	8935330211579
+Vinut Coffee Drinks, Vietnamese Arabica & Robusta Bran, Iced Coffee	48	0.4	9.6	0.8	9.2	0	0.4	36	-		250	1	8935330211579	can:250
 Brooklea Yogurt Drinks Strawberry	65	2.8	11.3	0.9	10	0	0.6	31	-				4061462925535
 Brooklea Immune support yogurt drinks	25	1.8	4.2	0.5	2.7	0.5	0.1	24	4	150a 160c 330 440 950 955	100		4088600187167
 Tesco Strawberry Yogurt Drinks	57	2.8	11.5	1.1	10	0.5	0.7	40	4	163 410	100		5051898691622
 Jway Milk Tea Boba 12 drinks variety set	269	1.3	55.1	5.8	28.2	0	5.1	38	4	150 160a 330 340 415 440 451 452 466 472d 955	78		0860007734526
 Rubro Drinks Iced Rooibos Lemon	19	0	4.9	0	4.9	0	0	0		300		1	6009900189543
 Brooklea cholestreal drinks	36	1.9	6.5	0.5	4.9		0.1		-				4088600218144
-Dentville Drinks Ginger Beer	23	0.1	5.6	0	4.2	0.6	0	4	-		355	1	0990312645344
+Dentville Drinks Ginger Beer	23	0.1	5.6	0	4.2	0.6	0	4	-		355	1	0990312645344	canette:355
 Pin drinks cool lime	0	0	0	0				0	-		250	1	8684508124011
-Sweet Shoppe Gummy Summer Drinks Candy	333	6.7	73.3	0	53.3	0	0	0	-		42		0667888428243
-Bestore Assorted Konjac Jelly drinks	44	0	11.1	0	1.1	0	0	44	-		90		6937003151702
-Dentville Drinks Rhubarb Juice	17	0.1	4.2	0	3.7	0.3		4	-		355	1	0627146050937
-James White Drinks Beet It Sport Energy Gel	290	2	70	0	54			79	-		43		5020934900929
-Solo Soft drinks	0	0	0	0				24	-		350	1	9315596008899
+Sweet Shoppe Gummy Summer Drinks Candy	333	6.7	73.3	0	53.3	0	0	0	-		42		0667888428243	piece:6
+Bestore Assorted Konjac Jelly drinks	44	0	11.1	0	1.1	0	0	44	-		90		6937003151702	pack:90
+Dentville Drinks Rhubarb Juice	17	0.1	4.2	0	3.7	0.3		4	-		355	1	0627146050937	can:355
+James White Drinks Beet It Sport Energy Gel	290	2	70	0	54			79	-		43		5020934900929	gel:43
+Solo Soft drinks	0	0	0	0				24	-		350	1	9315596008899	bottle:350
 Benefit Drinks	69	0.1	17	0.1	12	1.3	0	0	-				5060236490353
 Flirt drinks	2	0	0.5	0	0.5	0	0	0	-				0628011511133
 Strawberry kiwi energy drinks	0	0	0	0	0		0	52	-				0057271163132

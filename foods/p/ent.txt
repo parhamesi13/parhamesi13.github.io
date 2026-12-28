@@ -14,7 +14,7 @@ Carrefour Yaourt nature au lait entier	63	3.9	4.1	3.4	4.1		2.1	65	3		125		356007
 Dominguez Family Enterprises Tortilla Chips	526	7	52.9	31.8	0	10.6	3.5	0	3		28		0048867312164
 Elle & Vire La Crème Entière De Normandie 30%MG	292	2.3	3.2	30	3.2	0	21	32	4	407	30		3451790988042
 Cote D\'or Noir Amandes Entières	565	9.2	42	38	40	8.2	16	0	4	322	30		7622210995100
-Kozy Shack Enterprises LLC 🇺🇸 Original Recipe Tapioca Pudding	100	3.1	19.2	1.5	14.6	0	1.2	108	4		130		0073491530004
+Kozy Shack Enterprises LLC 🇺🇸 Original Recipe Tapioca Pudding	100	3.1	19.2	1.5	14.6	0	1.2	108	4		130		0073491530004	cup:260
 Joly Thon Entier	175	33	1	1.1	1	0	0.7	200	3				6111162000181
 Malo Yaourt au Lait Entier saveur Vanille	97	3.3	14	3.1	14	0	2	36	4		125		3278692111169
 Petit Navire Thon entier au nature	109	25	0	1	0	0	0.5	400	3				3019081239626
@@ -34,7 +34,7 @@ Petit Navire Thon entier au naturel cuisson vapeur	114	26.4	0	0.9	0	0	0.3	400	3	
 Compass Dattes entières dénoyautées	350	2.5	82.5	0	72.5	3	0	0	4	175	40		0068297217211
 Pastene Thon pâle entier à l'huile	196	23.2	0	10.7	0	0	1.8	393	3		56		0066086094807
 Metro Farine de blé entier	367	13.3	70	3.3	3.3		0	0		1100			0059749892599
-Simple V Muffins Anglais Blé Entier	211	8.8	42.1	2.6	3.5	5.3	0.9	351	4	200 282 297	57		0060383007423
+Simple V Muffins Anglais Blé Entier	211	8.8	42.1	2.6	3.5	5.3	0.9	351	4	200 282 297	57		0060383007423	muffin:57
 Life Smart / Mieux Être Chia Seeds Whole White Blanches Entieres	500	16.7	43.3	30	0	33.3	3.3		-				0059749979474
 Carrefour Thon entier au naturel	113	26	0.5	1	0.5	0	0.3	400	3		100		3560070955527
 Thon entier à l'huile	231	25.8	0	14.2	0	0	1.6	400	3				3341430551432
@@ -49,7 +49,7 @@ Saupiquet Thon entier Nature	93	22	0	0.5	0	0	0.2	400	4				3165950221961
 Envia Bio Yaourt Au Lait Entier	63	3.9	4.1	3.4	4.1		2.1	40	3		125		4056489010647
 EntreMont L'Emmental Français Extra fin	369	28	0.5	30	0.5	0	20	280	3		100		3123930711758
 Jordans Country crisp Framboises entières	433	9.2	66.3	13.2	20	6.2	1.8	12	4				5010477358790
-Nixe Thon Albacore entier au naturel	125	27.1	0	1.8	0	0	0.7	412	3		140		20275693
+Nixe Thon Albacore entier au naturel	125	27.1	0	1.8	0	0	0.7	412	3		140		20275693	can:140
 Bio Village Yaourts nature lait entier	63	3.9	4.1	3.4	4.1	0	2.1	40	3		125		3564707087568
 Entremont Dégustation	347	26	0.5	27	0.5	0	17	280	3		20		3123937110004
 Choceur Chocolate negro extrafino con avellanas enteras	590	8.9	42	41	36	9.2	16	4			100		4068263048968
@@ -58,8 +58,8 @@ Connétable Anchois entiers à l'huile d'olive vierge extra	250	23	0	17	0	0	2.5	
 Carrefour Crème entière Semi-épaisse	298	2	5	30	3.4	1.7	19	36	4	407 472e	20		3560071099213
 Canada Six Fortune Enterprises Edamame, peeled (Green Soy beans)	125	11.2	12.5	3.1	1.2	5	0.5	6	1		80		0871392001377
 Jardin Bio étic Tomates pelées entières au jus	23	1.2	3	0.5	3	0.9	0	32	1				3760020507947
-Milanaise Farine de blé entier à pain biologique	333	13.3	76.7	1.7	0	6.7	0.3	0	1		30		0627062110227
-Andalos Pain Pita Bread Blé Entier Whole Wheat	225	10	45	1.2	2.5	5	0.2	5	3	282	40		0774005002245
+Milanaise Farine de blé entier à pain biologique	333	13.3	76.7	1.7	0	6.7	0.3	0	1		30		0627062110227	cup:120
+Andalos Pain Pita Bread Blé Entier Whole Wheat	225	10	45	1.2	2.5	5	0.2	5	3	282	40		0774005002245	pita:40
 EntreMont L'emmental français	369	27	0.5	29	0.5	0	19	280	3				3123930710737
 Entremont Comté Le Fruité	410	26	0.5	34	0.5	0	22	320	3		100		3123930650132
 Milanaise Farine d avoine entiere biologique	240	9	40	5	1	10.6	1	2	1		60		0627062110111
@@ -69,11 +69,11 @@ President's Choice Peaches & cream whole kernel corn / mais à grains entiers de
 Kashi Barre de cereales entieres	130	2	26	2.5	9		0.5	80	-				0018627386292
 Lactel Lait Bio Engagé Entier	65	3.3	4.8	3.6	4.8	0	2.2	40	1		250	1	3428272970161
 Envia Crème Fleurette Entière Octueuse 30%	298	23	3.4	30.6	3.4	0.5	20.5	40	4	415		1	20842444
-No Name Dattes entières dénoyautées	325	2.5	82.5	0	72.5	7.5		0	-		40		0060383057855
-EntreMont Double Creme Brie	367	16.7	0	33.3	0	0	23.3	567	-		30		0023004118854
-M'Lord Coeurs d'Artichaut Entiers	30	2	6	0	1	2.3	0	420	-		128		0055789074803
+No Name Dattes entières dénoyautées	325	2.5	82.5	0	72.5	7.5		0	-		40		0060383057855	cup:80
+EntreMont Double Creme Brie	367	16.7	0	33.3	0	0	23.3	567	-		30		0023004118854	cube de:30
+M'Lord Coeurs d'Artichaut Entiers	30	2	6	0	1	2.3	0	420	-		128		0055789074803	cup:256
 No Name Whole Almonds Amandes Entières	600	20	20	50	3.3	13	3.3	0	-				0060383018962
-Sans Nom Farine Blé Entier	333	13.3	73.3	1.7	0	6.7	0	0	-		30		0060383013776
+Sans Nom Farine Blé Entier	333	13.3	73.3	1.7	0	6.7	0	0	-		30		0060383013776	cup:120
 Selection Amandes entières naturelles	640	22	18	54	4	12	4	0	-				0059749951012
 Carrefour Thon entier Albacore au naturel	100	23	0	0.9	0	0	0.3	400	3		140		3560070811762
 Bleuets entiers	372	7	86	1.2	27.9		0	558	-				0064100138070
@@ -88,8 +88,8 @@ Délisse Fromage blanc au lait entier	108	5.7	4.2	7.6	4.2	0	5	40	3		100		3564700
 Marque Repère Thon Peche Ocean naturel Entier	114	27	0	1	0	0	0.5	400	3		93		3564700459195
 Entenmanns Donut Holes Glazed	462	3.8	53.8	25	34.6	0	11.5	308			52		0072030959962
 Délisse Lait entier	64	3.2	4.8	3.6	4.8	0.5	2.2	40	1			1	3564700005576
-Schär Entertainment Crackers	433	3.3	80	13.3	6.7	3.3	6.7	900	4	322 330 336 412 500 503	30		0810757010906
-Entenmann's Little bites Party cakes	383	4.3	57.5	17	36.2	0	2.1	367	4	102 110 127 129 133 202 281 322 338 341 415 422 435 450 466 471 481 491 500 903	47		0072030022093
+Schär Entertainment Crackers	433	3.3	80	13.3	6.7	3.3	6.7	900	4	322 330 336 412 500 503	30		0810757010906	cracker:3
+Entenmann's Little bites Party cakes	383	4.3	57.5	17	36.2	0	2.1	367	4	102 110 127 129 133 202 281 322 338 341 415 422 435 450 466 471 481 491 500 903	47		0072030022093	pouch:47
 Bio Village Chocolat noir aux noisettes entières	586	8.6	37	43	33	8.5	18	4	4	322	20		3564707121736
 Carrefour BIO Yaourt nature au lait entier	63	3.9	4.1	3.4	4.1	0	2.1	52	3		125		3245413442338
 Petit Navire Thon entier à l'huile d'olive vierge extra	181	27	0	8.1	0	0	1.2	400	3		160		3019081240905
@@ -99,7 +99,7 @@ EntreMont L'emmental râpé extra fin (28 % MG)	369	27	0.5	29	0.5	0	19	280	3		10
 Corporacion Alimentaria Peñasanta Leche Entera	63	3.1	4.6	3.6	4.6		2.4	40			1500	1	8410297010200
 Marque Repère Thon Entier Albacore au Naturel	114	25	0	1	0	0	0.5	393	3		62		3564700559468
 Carrefour Yaourt au lait entier vanille	86	3.4	11	3.1	11	0	2	44	4		125		3560070936847
-Côte D’Or Chocolat Noisettes Entières	563	7.6	43	38	40	7.9	15	4	4	322	100		7622202284359
+Côte D’Or Chocolat Noisettes Entières	563	7.6	43	38	40	7.9	15	4	4	322	100		7622202284359	bar:100
 C'est qui le Patron ?! Yaourts nature au lait entier	62	3.7	4.1	3.4	4.1		2.1	40	3		125		3523230052856
 Thon Albacore entier au naturel	99	23	0.5	0.8	0.5	0	0.5	300	3		140		3580282390213
 Bio Organic Betteraves rouges BIO entières	44	2.3	7.2	0.1	6.7	0	0	0	1				20713232
@@ -125,28 +125,28 @@ Malo Yaourt au lait entier saveur citron BIO	89	3.1	12	3.2	11	0	2.2	36	4		125		3
 Bio Village Yaourt au lait entier de brebis Nature 2 x 125 g	97	5.4	4	6.6	2.7	0.5	4.7	40	1		125		3564707081931
 Mousline La Purée De Pomme De Terre Au Lait Entier	63	1.5	11.1	1.2	1.1	1	0.8	157	4	392 471	196		3760381261052
 Carrefour Extra Noisettes Entières Noir Puur	555	9.4	42	37	38	8.2	14	4	4	322			3560070776177
-Entenmanns Apple Cider Donut	451	3.9	56.9	23.5	37.3	2	13.7	333	4	202 296 341 406 410 412 415 450 452 466 500 520 541	51		0072030960470
+Entenmanns Apple Cider Donut	451	3.9	56.9	23.5	37.3	2	13.7	333	4	202 296 341 406 410 412 415 450 452 466 500 520 541	51		0072030960470	donut:51
 Petit Navire Thon entier filet d’huile d’olive	180	28	0	7.6	0	0	1.2	360	3				3019089045953
 Casino Thon Entier	99	23	0.5	0.8	0.5	0	0.3	300	3		100		3222477615946
-Entenmann’s Fudge Brownie Little Bites	473	3.6	60	23.6	41.8	1.8	7.3	273	4	322 410 415 466 471 481	55		0072030013428
+Entenmann’s Fudge Brownie Little Bites	473	3.6	60	23.6	41.8	1.8	7.3	273	4	322 410 415 466 471 481	55		0072030013428	pouch:55
 Entenmann's All butter loaf cake	370	5.6	51.9	16.7	31.5		9.3	444	4	200 202 281 338 341 415 422 435 450 466 471 481 491 500	54		0072030000213
 Entenmann's Classic 8 Pumpkin Mini Donuts	431	3.9	56.9	21.6	35.3	0	9.8	186	-		51		0072030960500
-Entenmann's Rich Frosted Donuts	492	3.4	45.8	32.2	27.1	1.7	20.3	373	4	160a 202 322 410 412 415 422 435 450 466 471 492 500 521 541	59		0072030000183
-Entenmann's Softees variety donuts	457	4.3	52.2	23.9	26.1	0	10.9	413	4	160a 202 322 410 415 422 450 466 471 475 500 521 541	46		0072030011080
-Entenmann's Little Bites Blueberry Muffins	383	4.3	55.3	17	31.9	2.1	3.2	426	4	202 281 322 338 341 415 422 435 450 466 471 481 491 500	47		0072030013398
-Wells Enterprises Blue ribbon classics orange dream bar	140	2	28	2	22	0	1	41	4	110 330 407 410 412 415 433 464 466 471	50		0070640300129
+Entenmann's Rich Frosted Donuts	492	3.4	45.8	32.2	27.1	1.7	20.3	373	4	160a 202 322 410 412 415 422 435 450 466 471 492 500 521 541	59		0072030000183	donut:59
+Entenmann's Softees variety donuts	457	4.3	52.2	23.9	26.1	0	10.9	413	4	160a 202 322 410 415 422 450 466 471 475 500 521 541	46		0072030011080	donut:46
+Entenmann's Little Bites Blueberry Muffins	383	4.3	55.3	17	31.9	2.1	3.2	426	4	202 281 322 338 341 415 422 435 450 466 471 481 491 500	47		0072030013398	pouch:47
+Wells Enterprises Blue ribbon classics orange dream bar	140	2	28	2	22	0	1	41	4	110 330 407 410 412 415 433 464 466 471	50		0070640300129	bar:50
 Lesley Stowe Entertaining Pack - Cranberry Hazelnut Crackers, Rosemary Raisin	400	13.3	60	13.3	20	6.7	0	667		330 500			0061243720209
-Entenmann’s Clsssic Glazed Buttermilk Donuts	412	3.9	56.9	19.6	35.3	0	9.8	333	-		51		0072030960647
+Entenmann’s Clsssic Glazed Buttermilk Donuts	412	3.9	56.9	19.6	35.3	0	9.8	333	-		51		0072030960647	donut:51
 Datteln getrocknet und entsteint	323	2.1	74	0.5	73			0	-				9120087698219
 Marque Repère Homard canadien entier cuit	87	19	0.6	0.9	0.5		0.2	480	3				3564706504578
 Garden patch Mais a grains entier	56	1.6	12	0.8	1.6	1.6	0	128			82		0057690121522
 El Manar Thon entier à l'huile de tournesol	182	16	0	16.1	0	0	3.3	520	3				6194029100293
-Adonis Pain pita blé entier	244	8.9	46.7	2.2	4.4	6.7	0.4	333	3	282	45		0770338100061
+Adonis Pain pita blé entier	244	8.9	46.7	2.2	4.4	6.7	0.4	333	3	282	45		0770338100061	pita:45
 Auger Pain blé entier style italien	257	9.5	48.6	4.1	2.7	5.4	0.4	365	4	282 322			0773213044115
 Olives Kalamata Entière	167	0	6.7	16.7	0		2	1533	3	202 270 330	15		0876620000047
 President's Choice Champignons entiers blancs	28	2.6	3.1	0.4	2.5	1	0.1	39	1				0060383059330
 Organic Meadow Yogourt lait entier biologique bleuet	80	3	12	3	7	0	1.5		4	440			0062325753818
-Aurora, Thon Pâle Entier, 99g	157	27.1	0	4.3	0	0	0.7	400	3		70		0061659000414
+Aurora, Thon Pâle Entier, 99g	157	27.1	0	4.3	0	0	0.7	400	3		70		0061659000414	can drained:70
 Grissol Biscottes 60 % blé entier	393	10.7	71.4	5.4	3.6	1	1.8	571	-		28		0056951450203
 Null Farine de sarrazin entiere	333	13.3	70	3.3	3.3		0.7	8					0627062111613
 Diatosta Biscottes à la farine de blé entier	110	4	19	2.5	2	2	0.4	120	-				5601560113213
@@ -155,7 +155,7 @@ Brookside Amandes entières enrobées de chocolat au lait	512	9.8	53.7	34.1	48.8
 Haricots Verts (Extra fins entiers)	48	2.8	11.1	0	2.8	4.2	0	0			85		0055686240035
 Les Soeurs En Vrac Canneberges entieres séchées	340	0	85	0	72.5	5	0	5	-		40		0623157000657
 Maïs à grains entiers	56	1.6	12	0.8	1.6	1.6	0	128	3				0057690100060
-Metro Pois jaunes entiers	310	19	68	1.5	2	5.7	0.4	14	-		35		0059749952552
+Metro Pois jaunes entiers	310	19	68	1.5	2	5.7	0.4	14	-		35		0059749952552	cup:140
 President's Choice Fettuccine à grains entiers	360	13.3	72	2	2.7		0.4		-				0060383993948
 Sans nom Amandes entières	640	20	18	54	4		4	0	-				0060383141912
 Selection Amandes entières Salées et grillées	620	22	20	54	4		4	420	-				0059749971751
@@ -184,8 +184,8 @@ Soufflés a grains entiers carottes et bleuets	357	14.3	85.7	0	14.3	0	0	29	-				
 Thon pâle entier	217	26.7	0	11.7	0		1.7	350	-				0065302002091
 Tomates entières sans sel ajouté	16	0.8	3.2	0	2.4	0.8	0						0067800002252
 Chapelure blé entier	400	13.3	60	5	13.3		1.7	1167	-				0066086144656
-Gadoua Avoine A Grain Entien	262	8.8	50	3.8	6.2	2.5		388	-		80		0056573000176
-Georges Pain George Blé Entier Tranché Épais	238	10	42.5	3.1	2.5			475	-		80		0069156001163
+Gadoua Avoine A Grain Entien	262	8.8	50	3.8	6.2	2.5		388	-		80		0056573000176	tranche:40
+Georges Pain George Blé Entier Tranché Épais	238	10	42.5	3.1	2.5			475	-		80		0069156001163	stice:40
 Amandes naturelles entières	578	22	20	50	3.2		3.4		-				0001630000071
 Betteraves entières marinées	50	0	13.3	0	1		0	167	-				05972500
 Couscous ble entier	289	13.3	62.2	2.2	2.2	8.9	0.4	0	-				0812050009120
@@ -208,159 +208,159 @@ Real Thon Entier	114	25	0	2.3	0	0	1.2	480	3		130		7862100604846
 Monoprix Ananas au jus d'ananas 4 tranches entières	54	0	13	0	13	1	0	0	1				3350031721281
 Hacendado Chocolate negro 72% cacao con almendras enteras	590	11	27	47	22	10	21	0	4	322	25		8480000124807
 Surlat Balance Perfecto Rica & Natural 100% Auténtica Entera	59	3.1	4.9	3.1	4.7	0	1.6	42	1		200	1	7808709503944
-Blk Enterprises Purified water enriched with fulvic acid	0	0	0	0	0	0	0	0	1		500	1	0853451003003
-Entenmann's Little Bites Fudge Brownies	436	5.5	56.4	21.8	41.8	1.8	6.4	255	4	410 415 466 471 477 481	55		0072030013688
+Blk Enterprises Purified water enriched with fulvic acid	0	0	0	0	0	0	0	0	1		500	1	0853451003003	bottle:500
+Entenmann's Little Bites Fudge Brownies	436	5.5	56.4	21.8	41.8	1.8	6.4	255	4	410 415 466 471 477 481	55		0072030013688	pouch:55
 Netto Cantal entre deux aop lp 250g	359	25	0.8	28	0	0	20	840	-				3250393434938
-Entenmann's Little Bites Frosted Snack Cake Muffins	383	4.3	55.3	17	36.2	0	3.2	340	4	102 127 129 133 202 322 341 415 422 435 450 466 471 481 491 500 903	47		0072030021621
-Entenmann's mini SNACK CAKES CRUMB CAKES	407	3.7	55.6	18.5	31.5	0	3.7	352	4	200 202 281 282 322 338 341 415 422 450 466 471 475 500	54		0072030959955
-Chef Select Costilla de cerdo / Entrecosto de porco	214	16.2	11.1	11.5	10.8	0.5	4.3	389	4	160c 330 331 450 451	121		4056489757528
-Entenmann's Classic Pumpkin Donuts	456	3.5	57.9	22.8	36.8	1.8	14	333	4	110 129 1400 150c 160a 202 322 406 415 422 435 450 466 471 491 500 521 541	57		0072030021102
-Entenmann's Softies Plain Donuts	450	5	47.5	27.5	20	0	12.5	450	4	160a 202 322 410 412 415 422 450 466 471 475 500 521 541	40		0072030014753
-Great Value Assorted Entertainment Crackers	471	5.9	70.6	17.6	11.8	5.9		1000	4	392 500	17		0194346136018
-Signature SELECT Entertaining Crackers Wheat	467	6.7	66.7	20	6.7	6.7	0	1000	4	223 500 503	15		0021130306022
-Bimbo Bakeries Entenmann's pop'ems glazed donut holes	423	3.9	59.6	19.2	34.6	0	9.6	332	4	202 322 406 410 412 415 422 435 450 452 466 471 500 521 541	52		0072030001616
-Entenmann's Little Bites Chocolate Chip Muffins	404	4.3	57.4	19.1	36.2	2.3	4.3	319	4	202 281 322 338 341 415 422 435 450 466 471 481 491 500	47		0072030018379
-Wells Enterprises Banana Fudge	138	4.6	27.6	1.1	20.7	0	1.1	76	4	102 412 415 466 471	87		0070640013395
-Demakes Enterprises Thin 'N Trim, Chicken Sausage	125	21.4	0	4.5	0	0	0.9	446	3		56		0052294007357
-Entenmann's Frosted devil's food donuts, frosted devil's food	468	3.2	54.8	27.4	35.5	1.6	16.1	274	4	1400 150c 202 322 406 415 422 435 450 466 471 491 492 500 521 541	62		0072030012018
-Entenmann's Iced Cake	367	4.4	58.9	14.4	41.1	3.3	6.7	267	4	200 202 281 406 410 415 422 435 471 500 541 570	90		0072030000657
+Entenmann's Little Bites Frosted Snack Cake Muffins	383	4.3	55.3	17	36.2	0	3.2	340	4	102 127 129 133 202 322 341 415 422 435 450 466 471 481 491 500 903	47		0072030021621	pouch:47
+Entenmann's mini SNACK CAKES CRUMB CAKES	407	3.7	55.6	18.5	31.5	0	3.7	352	4	200 202 281 282 322 338 341 415 422 450 466 471 475 500	54		0072030959955	cake:54
+Chef Select Costilla de cerdo / Entrecosto de porco	214	16.2	11.1	11.5	10.8	0.5	4.3	389	4	160c 330 331 450 451	121		4056489757528	half rack:121
+Entenmann's Classic Pumpkin Donuts	456	3.5	57.9	22.8	36.8	1.8	14	333	4	110 129 1400 150c 160a 202 322 406 415 422 435 450 466 471 491 500 521 541	57		0072030021102	donut:57
+Entenmann's Softies Plain Donuts	450	5	47.5	27.5	20	0	12.5	450	4	160a 202 322 410 412 415 422 450 466 471 475 500 521 541	40		0072030014753	donut:40
+Great Value Assorted Entertainment Crackers	471	5.9	70.6	17.6	11.8	5.9		1000	4	392 500	17		0194346136018	cracker:4.2
+Signature SELECT Entertaining Crackers Wheat	467	6.7	66.7	20	6.7	6.7	0	1000	4	223 500 503	15		0021130306022	cracker:5
+Bimbo Bakeries Entenmann's pop'ems glazed donut holes	423	3.9	59.6	19.2	34.6	0	9.6	332	4	202 322 406 410 412 415 422 435 450 452 466 471 500 521 541	52		0072030001616	piece:13
+Entenmann's Little Bites Chocolate Chip Muffins	404	4.3	57.4	19.1	36.2	2.3	4.3	319	4	202 281 322 338 341 415 422 435 450 466 471 481 491 500	47		0072030018379	pouch:47
+Wells Enterprises Banana Fudge	138	4.6	27.6	1.1	20.7	0	1.1	76	4	102 412 415 466 471	87		0070640013395	pop:43.5
+Demakes Enterprises Thin 'N Trim, Chicken Sausage	125	21.4	0	4.5	0	0	0.9	446	3		56		0052294007357	link:56
+Entenmann's Frosted devil's food donuts, frosted devil's food	468	3.2	54.8	27.4	35.5	1.6	16.1	274	4	1400 150c 202 322 406 415 422 435 450 466 471 491 492 500 521 541	62		0072030012018	donut:62
+Entenmann's Iced Cake	367	4.4	58.9	14.4	41.1	3.3	6.7	267	4	200 202 281 406 410 415 422 435 471 500 541 570	90		0072030000657	cake:538.9
 Kid Vids Educational Entertainment Dot's, Homestyle Pretzels	464	7.1	64.3	21.4	3.6	3.6	0	1286	4	270 330 412 415 466 621	28		0609207082187
-Monet Entertainer crackers	467	6.7	66.7	20	6.7	6.7	3.3	800	4	1101 223 330 341 503	15		0098533001311
-Northern American Baking Monet, Entertainment Crackers	467	6.7	66.7	20	6.7	0	0	900	4	1101 223 503	15		0098533001304
-Open Nature Entertaining Crackers Multigrain	419	10	73.3	10	3.3	3.3	0	677	3	341 500	30		0079893113494
-Lifeway Kefir Cultivado Con Leche Entera	69	4.1	6.2	3.1	6.2	0	1.8	51	4	440	240	1	0017077138321
+Monet Entertainer crackers	467	6.7	66.7	20	6.7	6.7	3.3	800	4	1101 223 330 341 503	15		0098533001311	cracker:5
+Northern American Baking Monet, Entertainment Crackers	467	6.7	66.7	20	6.7	0	0	900	4	1101 223 503	15		0098533001304	cracker:5
+Open Nature Entertaining Crackers Multigrain	419	10	73.3	10	3.3	3.3	0	677	3	341 500	30		0079893113494	cracker:7.5
+Lifeway Kefir Cultivado Con Leche Entera	69	4.1	6.2	3.1	6.2	0	1.8	51	4	440	240	1	0017077138321	bottle:240
 Good & Gather Wheat Entertaining Crackers	467	6.7	60	20	6.7	6.7	0	1000	-				0085239113592
-Life Smart Quinoa grains entiers - Mieux-être	378	13.3	64.4	5.6	0	6.7	0.7	0	-		45		0059749982146
-Publix Citrus Chicken Entrée	167	19.6	2.9	7.8	1		1	265	-		102		0041415795617
+Life Smart Quinoa grains entiers - Mieux-être	378	13.3	64.4	5.6	0	6.7	0.7	0	-		45		0059749982146	cup:180
+Publix Citrus Chicken Entrée	167	19.6	2.9	7.8	1		1	265	-		102		0041415795617	piece:102
 Vegetable Entertainer Crackers	467	6.7	66.7	20	6.7	6.7	0	1067	-		15		0098533340113
-Classic entertainment crackers	467	6.7	66.7	20	6.7	6.7	0	900	4	223 341 392 500 503	15		0011110853004
+Classic entertainment crackers	467	6.7	66.7	20	6.7	6.7	0	900	4	223 341 392 500 503	15		0011110853004	cracker:5
 Entremont CAMEMBERT de FRANCE Soft ripened cheese	367	16.7	0	33.3			23.3	567	-		30		0023004118861
 Entre pinares Queso tierno	362	20	0.7	31			22		-		100		2350385002426
-Soft Indicator Enterprise Japanese style Red bean moshi	339	1.9	78	2.3	43		1.3	39	3	200	35		4712905016050
+Soft Indicator Enterprise Japanese style Red bean moshi	339	1.9	78	2.3	43		1.3	39	3	200	35		4712905016050	mochi:35
 Dallmayr Kaffee Prodomo entcoffeiniert	1	0.2	0.3	0	0		0	72					4008167113713
 Delouis Moutarde entière au vinaigre de cidre	169	7	2.4	13	1.7	5.5	0.9	1960	3				3258831003968
 Alpura Semi Leche Entera	50	3.3	5	2.1	0	0	1.2	48	1			1	7501055905379
 Coles Crusty Entertainer Rolls	245	8.1	48.2	1.8	1.3	2.6	1	290	4		40		9300601349951
-Entenmann's Classic Apple Cider Donuts	450	3.3	56.7	23.3	38.3	0.8	13.3	333	4	202 296 322 406 410 412 415 450 466 471 475 491 500 521 541	60		0072030017389
-Entenmann's Cinnamon donuts, cinnamon	421	3.5	59.6	19.3	29.8	1.8	10.5	333	4	202 281 282 322 330 412 416 422 450 466 471 500 541	57		0072030019857
-Private Selection Rosemary Entertainment Crackers	467	0	66.7	20	6.7	0	0	0	4	1400 223 503	15		0011110885715
-Entenmanns Devils food classic	474	3.5	54.4	28.1	36.8	1.8	17.5	298	4	202 322 341 406 410 412 415 422 450 466 471 475 491 492 500 520 541	57		0072030959924
+Entenmann's Classic Apple Cider Donuts	450	3.3	56.7	23.3	38.3	0.8	13.3	333	4	202 296 322 406 410 412 415 450 466 471 475 491 500 521 541	60		0072030017389	donut:60
+Entenmann's Cinnamon donuts, cinnamon	421	3.5	59.6	19.3	29.8	1.8	10.5	333	4	202 281 282 322 330 412 416 422 450 466 471 500 541	57		0072030019857	donut:14.2
+Private Selection Rosemary Entertainment Crackers	467	0	66.7	20	6.7	0	0	0	4	1400 223 503	15		0011110885715	cracker:5
+Entenmanns Devils food classic	474	3.5	54.4	28.1	36.8	1.8	17.5	298	4	202 322 341 406 410 412 415 422 450 466 471 475 491 492 500 520 541	57		0072030959924	donut:57
 Jyc Enterprise Imperial Garden, Hand Rolled Chicken Egg Roll	174	7.7	24.8	5.1	1.8	2.2	0.7	343	4	330 624 627 631 924a	141		0880124014486
 Jyc Enterprise Shrimp Egg Roll	170	7.2	25.6	4.8	1.9	2.6	0.6	321	4	330 627 631 924a	141		0880124014479
-Louisiana Fish Fry Products Cajun Dirty Rice Entrée Mix	140	4	31	0.5	1	1	0	540	3		41		0039156006024
+Louisiana Fish Fry Products Cajun Dirty Rice Entrée Mix	140	4	31	0.5	1	1	0	540	3		41		0039156006024	cup:164
 Reggano Pasta entrees Angel Hair with Herbs	375	12.5	71.4	2.7	3.6	3.6	0.9	1071	4	100 150c 415 627 631			4099100003062
 Wellsley Farms Wheat Entertainment Crackers	467	6.7	66.7	20	6.7	6.7	0	1000	4	223 392 500 503	15		0888670033951
 Cuisine Pan Integral Grano Entero con masa madre	251	10.8	42.8	4.1	3.7	5.1	1.2	382	4	150 200 270 282 341 471 481 517	59		7807910047964
 Entenmann's Madeleines petite butter cakes	426	6.4	44.7	25.5	27.7	0	14.9	138	4		52		0072030018638
 Entertainment Production House Plantain chips	571	3.6	64.3	32.1	3.6	10.7	14.3	161	3		28		0040232325229
-S. Rosen's Party entertainers cocktail size bread caraway rye	250	8.3	45.8	4.2	0	2.1	0	667	4	150c 202 260 270 282 322 341	48		0073711250101
+S. Rosen's Party entertainers cocktail size bread caraway rye	250	8.3	45.8	4.2	0	2.1	0	667	4	150c 202 260 270 282 322 341	48		0073711250101	slice:48
 Wasil Frutillas Enteras	90	0.3	22	0.1	21.6	0	0	7	4	327 330	140		7801305005560
-Entenmann's Powdered Donuts	439	3.5	50.9	24.6	28.1	0	10.5	321	4	100 200 202 282 322 341 410 412 415 422 435 450 466 471 475 500 520 541	57		0072030015705
+Entenmann's Powdered Donuts	439	3.5	50.9	24.6	28.1	0	10.5	321	4	100 200 202 282 322 341 410 412 415 422 435 450 466 471 475 500 520 541	57		0072030015705	donut:14.2
 Louisiana Fish Fry Cajun Jambalaya Entree Mix	343	8.6	77.1	0	2.9	2.9		1457	4	150c	35		0039156006017
-Tomax Enterprise Tomax, Spice Pouch	375	8.3	58.3	12.5	0	33.3	8.3	0	1		12		4710059000444
+Tomax Enterprise Tomax, Spice Pouch	375	8.3	58.3	12.5	0	33.3	8.3	0	1		12		4710059000444	bag:12
 21granos Enteros Organico 21 Granos Enteros Y Semillas	234	12	40	2.9	8.9	8.9	0	382	4		45		0013764028364
-Breton Enterprises Biscotti Savoiardi Lady Fingers	400	8	80	2	48	0	0	20	3	503	25		0182741000126
+Breton Enterprises Biscotti Savoiardi Lady Fingers	400	8	80	2	48	0	0	20	3	503	25		0182741000126	cookie:5
 Entre Mont French Emmental Cheese Bites	419	29.9	0	29.9	0	0	18	240	3		17		0037982786646
 Entenmann's Mini sprinkled iced brownies	433	3.3	60	20	45	3.3	6.7	233	4	127 129 133 200 202 281 322 341 406 410 412 415 422 435 450 466 471 481 500 903			0072030024165
-Entenmann's Pumpkin Donut	442	3.8	57.7	21.2	38.5	0	9.6	288	-		52		0072030960562
+Entenmann's Pumpkin Donut	442	3.8	57.7	21.2	38.5	0	9.6	288	-		52		0072030960562	piece:13
 Grimway Enterprises Organic Rainbow Cut & Peeled Baby Carrots	35	1.2	8.2	0	4.7	3.5	0	76					0078783907267
 Nabisco Entertainment Crackers	467	6.7	80	10	0	0	0	500	4	500 503 552 621			0044000011635
-Peter Luger Enterprises Steak sauce by gourmet-food	200	0	46.7	0	26.7	1.7	0	667	4	150c	15	1	0740169018873
-Entenmann's DONUT Juniors 12 RICH FROSTED	0	0	0	0	0	0	0	0	4	1400 150c 160a 173 202 322 415 435 450 466 471 492 500 521	33		0072030000268
-Entenmann's Little Bites Apple Cinnamon Muffins	340	4.3	51.1	14.9	19.1		3.2	617	4	202 296 322 341 415 422 435 450 466 471 481 491 500	47		0072030025223
-Entenmann's Little Bites Pumpkin Muffins	383	2.1	57.5	17	31.9	2.1	3.2	340	4	202 281 338 341 415 422 435 450 466 471 481 491 500	47		0072030021638
-Entenmann's Little bites crumb cakes	480	4	64	22	34	2	10	270	4	422 471 500	50		0072030022024
-Entenmann's Little bites mini chocolate chip soft baked cookies	513	5.1	66.7	28.2	35.9	2.6	12.8	244	4	322 410 412 422 471 500	39		0072030023786
+Peter Luger Enterprises Steak sauce by gourmet-food	200	0	46.7	0	26.7	1.7	0	667	4	150c	15	1	0740169018873	tbsp:15
+Entenmann's DONUT Juniors 12 RICH FROSTED	0	0	0	0	0	0	0	0	4	1400 150c 160a 173 202 322 415 435 450 466 471 492 500 521	33		0072030000268	donut:33
+Entenmann's Little Bites Apple Cinnamon Muffins	340	4.3	51.1	14.9	19.1		3.2	617	4	202 296 322 341 415 422 435 450 466 471 481 491 500	47		0072030025223	pouch:47
+Entenmann's Little Bites Pumpkin Muffins	383	2.1	57.5	17	31.9	2.1	3.2	340	4	202 281 338 341 415 422 435 450 466 471 481 491 500	47		0072030021638	pouch:47
+Entenmann's Little bites crumb cakes	480	4	64	22	34	2	10	270	4	422 471 500	50		0072030022024	pouch:50
+Entenmann's Little bites mini chocolate chip soft baked cookies	513	5.1	66.7	28.2	35.9	2.6	12.8	244	4	322 410 412 422 471 500	39		0072030023786	pouch:39
 K-Classic Sauerkirschen, entsteint	65	0.7	14	0.5	13	0.8	0.1	12	-				4337185528545
 Kozy Shack Enterprises Original recipe chocolate pudding	108	3.1	20.8	1.9	16.9	0.8	1.1	123	4	407	130		0073491520005
-Wells Enterprises Fudge bar	140	3.3	27.3	1.7	21.5	0.4	1.2	70	4	412 415 466 471	121		0070640300075
-Wells Enterprises Vanilla sandwich flavored reduced fat ice cream between chocolate	238	3.2	42.9	7.1	20.6	1.6	4	175	4	150c 322 407 410 466 471 500	54		0070640014736
-Breton Enterprises Original gluten free cracklebred	421	5.3	84.2	2.6	0	5.3	0	737	4	322	19		0182741000010
+Wells Enterprises Fudge bar	140	3.3	27.3	1.7	21.5	0.4	1.2	70	4	412 415 466 471	121		0070640300075	bar:60.5
+Wells Enterprises Vanilla sandwich flavored reduced fat ice cream between chocolate	238	3.2	42.9	7.1	20.6	1.6	4	175	4	150c 322 407 410 466 471 500	54		0070640014736	sandwich:54
+Breton Enterprises Original gluten free cracklebred	421	5.3	84.2	2.6	0	5.3	0	737	4	322	19		0182741000010	slice:4.8
 Dedinas/Franzak Ent Krisp Delicious Cheeze Kurls	536	7.1	64.3	28.6	0	0	7.1	500	4	102 110 621	28		0075934001614
-Entenmann's Banana muffins, banana	383	2.1	57.5	14.9	36.2	2.1	3.2	340	4	202 341 415 435 450 466 471 481 491 500	47		0072030018423
-Entenmann's Cheese buns	376	5.9	49.4	17.6	23.5	1.2	7.1	263	4	1400 200 202 270 281 322 330 338 406 410 415 422 466 471 481 491	85		0072030002071
-Entenmann's Cookies soft baked original recipe chocolate chip oz	467	3.3	66.7	23.3	36.7	3.3	10	271	4	322 410 412 500	30		0072030001807
-Entenmann's Creme Puffs	471	3.9	58.8	23.5	35.3	2	11.8	189	4	129 133 150 202 296 322 330 422 435 440 450 466 471 472e	51		0072030022451
-Entenmann's Crunch cake louisiana	380	2.8	59.1	15.5	40.9	1.4	4.2	673	4	100 200 202 281 322 341 406 410 415 422 450 466 471 481 500 570	71		0072030004129
-Entenmann's Donut Holes	423	3.9	57.7	19.2	38.5	1	9.6	327	4	110 129 1400 150c 160a 202 322 406 415 422 435 450 466 471 491 500 521 541	52		0072030021867
-Entenmann's Lemon	389	3.7	51.9	18.5	29.6	0	3.7	414	4	160a 200 202 281 338 341 415 422 450 471 481 500 570	54		0072030019246
-Entenmann's Little Bites Banana Muffins	383	2.1	57.5	14.9	36.2	2.1	3.2	340	4	202 341 415 435 450 466 471 481 491 500	47		0072030022215
-Entenmann's Minis Pound Cake	409	4.5	52.3	20.4	29.6	0	8	409	4	200 202 281 322 338 341 412 415 422 435 450 466 471 481 491 500 570	44		0072030019680
-Entenmann's Minis fudge iced golden cakes	404	2.1	59.6	17	42.5	0	4.3	303	4	102 110 127 129 133 150 1520 200 202 322 341 406 422 435 450 466 471 491 500	47		0072030022871
-Entenmann's Pumpkin Loaf Cake	387	3.2	54.8	16.1	30.4	1.6	3.2	426	4	200 202 281 338 341 415 422 450 466 471 481 500 570	62		0072030019895
-Entenmann's Rich Frosted	550	3.3	41.7	43.3	21.7	1.7	23.3	283	4	160a 202 322 410 412 415 435 450 466 471 492 500 521 541	60		0072030008097
-Entenmann's Ultimate Black & White Cookies	484	3.2	61.3	25.8	45.2	0	11.3	274	4	1510 202 322 330 339 406 410 412 415 420 466 471 475 481 492 500 541 570	31		0072030019581
-Entenmann’s Chocolate creme filled cupcakes, chocolate	422	4.4	66.7	17.8	48.9		5.6	311	4	1520 200 202 322 341 406 422 435 450 452 471 491 500	45		0072030022802
-Entenmann's Pumpkin muffins	383	4.3	55.3	17	34	2.1	3.2	340	4	202 322 341 415 422 435 450 466 471 481 491 500	47		0072030022000
-Ackerman Food Enterprises Cookies	367	8.3	71.7	5	18.3	6.7	1.7	450	4	415 500	60		0650549120501
-Entenmann's Banana bread loaf cake, banana bread	339	4.8	51.6	11.3	29	1.6	2.4	484	4	200 202 281 338 341 415 422 450 471 500 570	62		0072030021775
-Entenmann's Cheese danish twist	396	5.7	50.9	18.9	26.4	1.9	7.5	383	4	1400 160b 200 202 270 281 282 322 330 338 341 406 410 415 422 450 466 471 481 491 500	53		0072030003146
-Entenmann's Chocolate chip muffins, chocolate chip	404	4.3	57.5	19.1	36.2	2.1	5.3	319	4	202 281 322 338 341 415 422 435 450 466 471 481 491 500	47		0072030021119
-Entenmann's Crumb topped donuts, crumb topped	491	3.6	61.8	25.5	38.2	3.6	14.5	364	4	202 211 282 322 406 410 412 415 422 450 466 471 475 491 500 521 541	55		0072030001210
-Entenmann's Iced Honey Bun	386	5.3	54.4	17.5	31.6	1.8	6.1	263	4	202 211 282 406 412 415 450 471 472e 481 500	57		0072030013657
-Entenmann's Muffins	404	4.3	57.5	19.1	34	0	4.3	362	4	202 322 341 415 422 435 450 466 471 481 491 500	47		0072030021706
-Entenmann's Party Cake	435	2.4	57.6	22.4	43.5	0	8.2	271	4	127 129 133 202 322 341 406 410 415 435 450 471 481 500 570 903	85		0072030021270
-Entertainment Production House El Sol Brands, Lightly Salted Plantain Chips	500	3.6	67.9	25	0	3.6	7.1	196	3		28		0040232325199
-Entertainment Production House Peggy's Peppers, Pepper Jelly, Raspberry	211	0	57.9	0	52.6	1.3	0	0	4	330 440	19		0040232194146
+Entenmann's Banana muffins, banana	383	2.1	57.5	14.9	36.2	2.1	3.2	340	4	202 341 415 435 450 466 471 481 491 500	47		0072030018423	pouch:47
+Entenmann's Cheese buns	376	5.9	49.4	17.6	23.5	1.2	7.1	263	4	1400 200 202 270 281 322 330 338 406 410 415 422 466 471 481 491	85		0072030002071	bun:85
+Entenmann's Cookies soft baked original recipe chocolate chip oz	467	3.3	66.7	23.3	36.7	3.3	10	271	4	322 410 412 500	30		0072030001807	cookie:10
+Entenmann's Creme Puffs	471	3.9	58.8	23.5	35.3	2	11.8	189	4	129 133 150 202 296 322 330 422 435 440 450 466 471 472e	51		0072030022451	pastry:51
+Entenmann's Crunch cake louisiana	380	2.8	59.1	15.5	40.9	1.4	4.2	673	4	100 200 202 281 322 341 406 410 415 422 450 466 471 481 500 570	71		0072030004129	cake:568
+Entenmann's Donut Holes	423	3.9	57.7	19.2	38.5	1	9.6	327	4	110 129 1400 150c 160a 202 322 406 415 422 435 450 466 471 491 500 521 541	52		0072030021867	piece:13
+Entenmann's Lemon	389	3.7	51.9	18.5	29.6	0	3.7	414	4	160a 200 202 281 338 341 415 422 450 471 481 500 570	54		0072030019246	loaf:323.4
+Entenmann's Little Bites Banana Muffins	383	2.1	57.5	14.9	36.2	2.1	3.2	340	4	202 341 415 435 450 466 471 481 491 500	47		0072030022215	pouch:47
+Entenmann's Minis Pound Cake	409	4.5	52.3	20.4	29.6	0	8	409	4	200 202 281 322 338 341 412 415 422 435 450 466 471 481 491 500 570	44		0072030019680	cake:44
+Entenmann's Minis fudge iced golden cakes	404	2.1	59.6	17	42.5	0	4.3	303	4	102 110 127 129 133 150 1520 200 202 322 341 406 422 435 450 466 471 491 500	47		0072030022871	cake:47
+Entenmann's Pumpkin Loaf Cake	387	3.2	54.8	16.1	30.4	1.6	3.2	426	4	200 202 281 338 341 415 422 450 466 471 481 500 570	62		0072030019895	loaf:371.3
+Entenmann's Rich Frosted	550	3.3	41.7	43.3	21.7	1.7	23.3	283	4	160a 202 322 410 412 415 435 450 466 471 492 500 521 541	60		0072030008097	piece:15
+Entenmann's Ultimate Black & White Cookies	484	3.2	61.3	25.8	45.2	0	11.3	274	4	1510 202 322 330 339 406 410 412 415 420 466 471 475 481 492 500 541 570	31		0072030019581	cookie:31
+Entenmann’s Chocolate creme filled cupcakes, chocolate	422	4.4	66.7	17.8	48.9		5.6	311	4	1520 200 202 322 341 406 422 435 450 452 471 491 500	45		0072030022802	cupcake:45
+Entenmann's Pumpkin muffins	383	4.3	55.3	17	34	2.1	3.2	340	4	202 322 341 415 422 435 450 466 471 481 491 500	47		0072030022000	pouch:47
+Ackerman Food Enterprises Cookies	367	8.3	71.7	5	18.3	6.7	1.7	450	4	415 500	60		0650549120501	cookie:60
+Entenmann's Banana bread loaf cake, banana bread	339	4.8	51.6	11.3	29	1.6	2.4	484	4	200 202 281 338 341 415 422 450 471 500 570	62		0072030021775	loaf:371.3
+Entenmann's Cheese danish twist	396	5.7	50.9	18.9	26.4	1.9	7.5	383	4	1400 160b 200 202 270 281 282 322 330 338 341 406 410 415 422 450 466 471 481 491 500	53		0072030003146	danish:424
+Entenmann's Chocolate chip muffins, chocolate chip	404	4.3	57.5	19.1	36.2	2.1	5.3	319	4	202 281 322 338 341 415 422 435 450 466 471 481 491 500	47		0072030021119	pouch:47
+Entenmann's Crumb topped donuts, crumb topped	491	3.6	61.8	25.5	38.2	3.6	14.5	364	4	202 211 282 322 406 410 412 415 422 450 466 471 475 491 500 521 541	55		0072030001210	donut:55
+Entenmann's Iced Honey Bun	386	5.3	54.4	17.5	31.6	1.8	6.1	263	4	202 211 282 406 412 415 450 471 472e 481 500	57		0072030013657	bun:114
+Entenmann's Muffins	404	4.3	57.5	19.1	34	0	4.3	362	4	202 322 341 415 422 435 450 466 471 481 491 500	47		0072030021706	pouch:47
+Entenmann's Party Cake	435	2.4	57.6	22.4	43.5	0	8.2	271	4	127 129 133 202 322 341 406 410 415 435 450 471 481 500 570 903	85		0072030021270	cake:509
+Entertainment Production House El Sol Brands, Lightly Salted Plantain Chips	500	3.6	67.9	25	0	3.6	7.1	196	3		28		0040232325199	chip:0.9
+Entertainment Production House Peggy's Peppers, Pepper Jelly, Raspberry	211	0	57.9	0	52.6	1.3	0	0	4	330 440	19		0040232194146	tbsp:19
 Falafel King Ent Falafel King, Sweet Red Pepper Hummus	143	3.6	14.3	8.9		3.6	0.7	464	3	330	28		0822986101065
-Jans Enterprises Jans, Dairy Farm, Evaporated Filled Milk	133	6.7	10	6.7	10		3.3	100	4	340 407	30	1	0838452002620
+Jans Enterprises Jans, Dairy Farm, Evaporated Filled Milk	133	6.7	10	6.7	10		3.3	100	4	340 407	30	1	0838452002620	tbsp:15
 Jans Enterprises Jans, Mixed Roots Chips	500	3.6	64.3	25	3.6	7.1	7.1	500	4	330	28		0838452003634
 Kid Vids Educational Entertainment Nectarines	285	5	65	0	40	6	0	12	3	220	40		0609207617648
-Kozy Shack Enterprises Original recipe rice pudding, original recipe	106	3.5	18.6	1.8	12.4	0	0.9	111	4		113		0073491001009
-Kwokcheng Enterprise Fullei Fresh, Organic Alfalfa/Clover Sprouts	35	3.5	4.7	0.6	0	2.4	0	18	1		85		0017442310123
-Kwokcheng Enterprise Fullei Fresh, Organic Clover Sprouts	35	3.5	4.7	0.6	0	2.4	0	18	1		85		0017442310208
+Kozy Shack Enterprises Original recipe rice pudding, original recipe	106	3.5	18.6	1.8	12.4	0	0.9	111	4		113		0073491001009	snack cup:113
+Kwokcheng Enterprise Fullei Fresh, Organic Alfalfa/Clover Sprouts	35	3.5	4.7	0.6	0	2.4	0	18	1		85		0017442310123	cup:85
+Kwokcheng Enterprise Fullei Fresh, Organic Clover Sprouts	35	3.5	4.7	0.6	0	2.4	0	18	1		85		0017442310208	cup:85
 Martech Enterprises Tayto, Potato Chips, Salt & Vinegar	522	6.9	48.6	32.5	2.2	3.7	3.9		4	330	100		0012159033204
-Open Nature Entertaining Crackers	419	6.5	77.4	9.7	3.2	3.2	0	71	4	1101 341 500 503	31		0079893113418
-Orange Peel Enterprises Dark chocolate almond & coffee crisp, chocolate	450	12.5	55	25	17.5	10	5	175	4	322 422	40		0769745700155
+Open Nature Entertaining Crackers	419	6.5	77.4	9.7	3.2	3.2	0	71	4	1101 341 500 503	31		0079893113418	cracker:7.8
+Orange Peel Enterprises Dark chocolate almond & coffee crisp, chocolate	450	12.5	55	25	17.5	10	5	175	4	322 422	40		0769745700155	bar:40
 Peasant Way Enterprises Shagbark Seed & Mill, Tortilla Chips, Black Bean+Corn	393	7.1	67.9	8.9	0	3.6	0	399	3		28		0852609003254
-Sam's Choice Entertainment collection belgian cookies	516	6.5	64.5	25.8	38.7	3.2	16.1	161	4	322 500 503	31		0078742111117
-Signature Select Entertaining Crackers Original	467	6.7	66.7	20	6.7	1.7	0	900	4	223 341 500 503	15		0021130306015
-Terry Enterprises Tomato ketchup	118	0	23.5	0	23.5			941	4		17		0865002000126
-Truco Enterprises Lp Cantina salsa	33	0	6.7	0	3.3	0	0	500	4	330	30		0781138704168
+Sam's Choice Entertainment collection belgian cookies	516	6.5	64.5	25.8	38.7	3.2	16.1	161	4	322 500 503	31		0078742111117	cookie:10.3
+Signature Select Entertaining Crackers Original	467	6.7	66.7	20	6.7	1.7	0	900	4	223 341 500 503	15		0021130306015	cracker:5
+Terry Enterprises Tomato ketchup	118	0	23.5	0	23.5			941	4		17		0865002000126	tbsp:17
+Truco Enterprises Lp Cantina salsa	33	0	6.7	0	3.3	0	0	500	4	330	30		0781138704168	tbsp:15
 Wells Enterprises Blue Ribbon Classics, Reduced Fat Ice Cream With Chocolate Or	184	2	28.6	6.1	20.4	0	4.1	52	4	129 133 150a 160b 330 407 410 412 433 440 471	49		0070640325740
-Entenmann's Soft'ees 12 Plain Donuts	472	5.6	47.2	27.8	19.4	0	12.5	472	4	160a 200 202 322 341 410 412 415 422 450 466 471 475 500 520 541	36		0072030960579
-Entenmann's Soft'ees 12 Variety Pack Donuts	452	4.8	52.4	26.2	23.8	0	11.9	405	-		42		0072030960036
-Entenmann’s Baker’s Delights Mini Apple Crumb Cakes	431	3.5	62.1	19	32.8		6	276	4	200 202 281 282 296 322 338 341 415 422 450 466 471 475 500	58		0072030025353
+Entenmann's Soft'ees 12 Plain Donuts	472	5.6	47.2	27.8	19.4	0	12.5	472	4	160a 200 202 322 341 410 412 415 422 450 466 471 475 500 520 541	36		0072030960579	donut:36
+Entenmann's Soft'ees 12 Variety Pack Donuts	452	4.8	52.4	26.2	23.8	0	11.9	405	-		42		0072030960036	donut:42
+Entenmann’s Baker’s Delights Mini Apple Crumb Cakes	431	3.5	62.1	19	32.8		6	276	4	200 202 281 282 296 322 338 341 415 422 450 466 471 475 500	58		0072030025353	cake:58
 La Milanaise Farine Seigle Entier	350	10	76.7	1.7	1.7	11.7	0.2	0	-		60		0627062111415
 Boni Marrons entiers	163	2.8	31	1.5	8	7.2	0.3	4	-				5400141641004
-Entenmann’s Glazed Donut Hole	462	3.8	53.8	25	34.6	0	11.5	308	-		52		00300001
+Entenmann’s Glazed Donut Hole	462	3.8	53.8	25	34.6	0	11.5	308	-		52		00300001	il:52
 Familia Beaudroit Yogur entero con porción de frutos rojos	99	4.5	13.6	4.5	0	0	1.4	64	-		160		7798327950056
-Global Brands Entertainment Crackers	500	7.1	64.3	25	10.7		10.7	1036	-		28		0876274003654
+Global Brands Entertainment Crackers	500	7.1	64.3	25	10.7		10.7	1036	-		28		0876274003654	cracker:3.5
 Good & Gather Entertainment Collection 6 Cracker Varieties	467	6.7	73.3	20	6.7		0	727	-				0085239113561
-H-E-B Crackers entertainer's selection	400	13.3	66.7	13.3	26.7	6.7	0	600	-		15		0041220966547
+H-E-B Crackers entertainer's selection	400	13.3	66.7	13.3	26.7	6.7	0	600	-		15		0041220966547	cracker:3.8
 Lesley Stowe Entertaining Pack - Cranberry And Hazelnut Crackers, Fig And Olive	400	13.3	60	13.3	20	6.7	0	667	-				0061243720506
 Quick Avena Total Berries & Seeds con Granos Enteros	446	9	61	18.4	28.7	4.8	1.5	65	-				7502261267398
 Signature Select Entertainment crackers classic assortment	433	10	83.3	8.3	0		0	700	-				0021130400263
 Wegmans Classic entertainment crackers	467	6.7	66.7	20	6.7	0	0	900	-				0077890623008
-Entenmann's Pop'ettes Mini Donuts Powdered	475	4.9	50.8	27.9	26.2	1.6	13.1	361	4	160a 202 282 322 341 410 412 415 422 435 450 466 471 475 500 520 541	61		0072030960517
+Entenmann's Pop'ettes Mini Donuts Powdered	475	4.9	50.8	27.9	26.2	1.6	13.1	361	4	160a 202 282 322 341 410 412 415 422 435 450 466 471 475 500 520 541	61		0072030960517	donut:15.2
 Le silence vous entoure - pomme citron	1	0.1	0.2	0	0		0	0	1				8717853491559
 Fenton Enterprises Kara, Sour Stars	366	0	90.2	0	65.8	0	0	38	4	133 296	41		0090272004264
 Kid Vids Educational Entertainment Vino Innovations, Blueberry Pomegranate	357	0	96.4	0	92.9	0	0	72	4	330 331 414	28		0609207144700
-Mediterranean vegetarian entree falafel mix, mediterranean	371	22.9	57.1	5.7	2.9	14.3	0	771	4	392	35		0073825120819
+Mediterranean vegetarian entree falafel mix, mediterranean	371	22.9	57.1	5.7	2.9	14.3	0	771	4	392	35		0073825120819	cup:140
 Sesame Entertainment Crackers	247	7	31.8	10.6	3.5				-				0011110853035
 Champêtre Betteraves rouges entières	45	2	10	0	8	2	0	75	-		100		0067499095801
 Compliments Couscous de blé entier	300	11	64	1.5	2	7	0.5		-		85		0055742510478
 Entenmann's Chocolate Fudge Iced Cake	375	3.8	58.8	15	40	2.5	4.4	262	-		80		0072030959887
-Entenmann's Classic Glazed Donuts	452	3.2	54.8	24.2	3.2	0	14.5	339	-		62		0072030025056
-Entenmann's Glazed Donuts	453	3.8	56.6	24.5	34	1.9	13.2	340	-		53		0072030960104
-Entenmann's Soft'ees 12 Assorted Frosted Donuts	436	4.8	52.4	26.2	16.7	0	11.9	405	-		42		0072030960708
-Entenmann’s Patriotic Rich Frosted Donuts	491	3.5	54.4	29.8	31.6		21.1	316	-		57		0072030961538
+Entenmann's Classic Glazed Donuts	452	3.2	54.8	24.2	3.2	0	14.5	339	-		62		0072030025056	donut:62
+Entenmann's Glazed Donuts	453	3.8	56.6	24.5	34	1.9	13.2	340	-		53		0072030960104	donut:53
+Entenmann's Soft'ees 12 Assorted Frosted Donuts	436	4.8	52.4	26.2	16.7	0	11.9	405	-		42		0072030960708	donuts:42
+Entenmann’s Patriotic Rich Frosted Donuts	491	3.5	54.4	29.8	31.6		21.1	316	-		57		0072030961538	donut:57
 Hmr Chicken Creole with Brown Rice Entrée	101	5.7	14.5	2.2	2.6	1.3	0.2	192	-		227		0709355468199
-Park Street Deli Pasta Entree Kit Spaghetti With Meatballs	92	3.2	15.6	2	1.6	1.6	0.4	156	-		250		4061461699048
+Park Street Deli Pasta Entree Kit Spaghetti With Meatballs	92	3.2	15.6	2	1.6	1.6	0.4	156	-		250		4061461699048	cup:250
 Tonino Avena Hojuelas Premium Sin Gluten Grano Entero	371	12.9	66.7	7.1		8.3	1.2		-				7702622713414
 All Seasons by Aldi Patatas Cocidas Enteras	52	1.2	11	0		1.9		299	-				4068263015984
 Bob's Red Mill Hojuelas de avena grano entero cocción rápida	355	13	60	7	2	9	1		-		100		0039978633767
 Bobs Red Mill 7 Granos Mezcla Para Hotcakes Y Waffles Grano Entero	190	8	27.2	5.5	2	5.2	0.8		-		100		0039978818829
-Entenmann’s Cotton Tails	481	3.8	50	30.8	25	1.9	13.5	346	-		52		0072030025612
-Better Living Brands Scalloped Entertaining Crackers (Garlic)	529	5.9	64.7	23.5				441	-		17		0021130394456
+Entenmann’s Cotton Tails	481	3.8	50	30.8	25	1.9	13.5	346	-		52		0072030025612	piece:13
+Better Living Brands Scalloped Entertaining Crackers (Garlic)	529	5.9	64.7	23.5				441	-		17		0021130394456	cracker:5.7
 Bonduelle Champignon Paris entier	19	1.8	0.7	0.6	0.2	2.4	0.1		-		50		0084001120189
-Entenmann's Apple Cider Donut Holes	423	3.8	57.7	21.2	38.5	0	9.6	308	-		52		0072030961965
-Entenmann's Glazed Buttermilk Donuts	412	3.9	56.9	19.6	35.3	0	9.8	333	-		51		0072030960616
-Entenmann’s Mini Iced Party Cake	421	3.5	61.4	17.5	42.1	0	4.4	281	-		57		0072030025681
+Entenmann's Apple Cider Donut Holes	423	3.8	57.7	21.2	38.5	0	9.6	308	-		52		0072030961965	piece:13
+Entenmann's Glazed Buttermilk Donuts	412	3.9	56.9	19.6	35.3	0	9.8	333	-		51		0072030960616	donut:51
+Entenmann’s Mini Iced Party Cake	421	3.5	61.4	17.5	42.1	0	4.4	281	-		57		0072030025681	cake:57
 Entracte Bagel Saumon Concombre	215	9.1	27	7.5	3.9	2.1	0.8		-		145		04057703
 Grand frais Crevettes entières cuites	89	22	0.5	0.7	0.5		0.5		-		100		02111278
-Signature Select Rosemary Entertaining Crackers	533	6.7	60	26.7	13.3	0	0	1200	-		15		0021130193639
-Signature Select Sweet Chili Entertaining Cracker	412	5.9	47.1	20.6	5.9	0	0	676	-		17		0021130333455
+Signature Select Rosemary Entertaining Crackers	533	6.7	60	26.7	13.3	0	0	1200	-		15		0021130193639	cracker:5
+Signature Select Sweet Chili Entertaining Cracker	412	5.9	47.1	20.6	5.9	0	0	676	-		17		0021130333455	cracker:5.7
 Entenmann's Blueberry Muffins	150	6	27	2	3	4	1.5		4	129 200 282 322 415 466 955			00004900
 Entrepinares Queso tierno	362	20	0.7	31	0.4		22		-		25		2350385002402
 SimplySunny Pflaumen getrocknet & entsteint	236	2.1	52	0.4	37		0.1		-		9		22039453
@@ -398,11 +398,11 @@ Acajous entiers	580	16.7	30	46.7	3.3	3.3	10	307	-				0804228160054
 Amandes blanches entières	590	20	18	52	4		4		-				0001630000026
 Amandes entieres	579	21.4	21.4	50	4.4	12.5	3.8		-				0059443105599
 Aurora Thon pâle entier	179	25	0	8.9	0		1.8	400	-				0061659000421
-Avril Tahini Sésame mi-entier Semi-hulled sesame	667	26.7	6.7	53.3	0	6.7	10	27	-		15		0990310404516
-Canne Berge Canneberge Séchée Entière	325	1	82.5	0.8	62.5	5	0	12	-		40		0628920101203
+Avril Tahini Sésame mi-entier Semi-hulled sesame	667	26.7	6.7	53.3	0	6.7	10	27	-		15		0990310404516	tbsp:15
+Canne Berge Canneberge Séchée Entière	325	1	82.5	0.8	62.5	5	0	12	-		40		0628920101203	cup:120.1
 Canneberges entieres	300	5	42.5	20	27.5	7.5	11.2		-				0628055031161
 Clover leaf Huître Du Pacifique Entières	60	9	1	1.5	1	0	0.5	250	-				0061362444406
-Compliments Entrees Stuffed & Breaded Chicken Cutlets Ham & Cheese	239	13.4	12.7	15.5	3.5	2.1	4.2	380	-		142		0055742504422
+Compliments Entrees Stuffed & Breaded Chicken Cutlets Ham & Cheese	239	13.4	12.7	15.5	3.5	2.1	4.2	380	-		142		0055742504422	piece:142
 Croutilles de mais et de grains entiers	250	4	27	14	2	4	2	320	-				0814353020802
 Côtes de dos de porc entièrement cuites	164	12.9	12.1	8.6	11.4	0.7	2.9		-				0062675153504
 Farine entiere bio	100	4	22	0.5	0		0.1	0	-				0627062110326
@@ -440,25 +440,25 @@ Tomates entières	20	1.6	4	0	2.4		0	256					0681131810265
 Tomates entières pelées biologiques	20	0.8	4	0	2.4	0.8	0	184	-				0083747001202
 Tortillas huile d’olive et blé entier	316	10.5	55.3	7.9	2.6		1.3	526	-				0626114506001
 Western Family Entertaining Crackers	450	5	65	20	10		1.5	900	-				0062639232191
-Whole Foods Salad Entree Turkey	145	7.8	5.9	10.5	1.5	1.5	2.7	257	-		408		0247441010995
+Whole Foods Salad Entree Turkey	145	7.8	5.9	10.5	1.5	1.5	2.7	257	-		408		0247441010995	contenant:408
 Hansung Enterprise Squid Nuggets	170	16	9	8	0	0	2	420	-				8801074601047
 Avril Sandwich Thon Ble Entier	195	11.5	22.5	7.5	3.5	3.5	1	330	-		200		0209345006993
-Boréalait Lait entier 5% M.G./F.M	80	4	5.2	4.8	4.8	0	3.2	36	-		250	1	0627987088939
-Canada Six Fortune Enterprise Preserved Duck Eggs	120	12	5.1	6	0	0	2.6	701	-		117		0871392002619
+Boréalait Lait entier 5% M.G./F.M	80	4	5.2	4.8	4.8	0	3.2	36	-		250	1	0627987088939	cup:250
+Canada Six Fortune Enterprise Preserved Duck Eggs	120	12	5.1	6	0	0	2.6	701	-		117		0871392002619	oeuf:58.5
 El MANAR Thon Pale Entier A L'huile D'olive Vierge	345	23.6	0	27.3	0	0	3.6	436	-		55		6194029102587
-Enter-D Vitamins D3+	260	0	64.9	0	0				-		6		0873024002523
+Enter-D Vitamins D3+	260	0	64.9	0	0				-		6		0873024002523	sachet:6.2
 Entrelagos Manjar Leche	400	5.3	65.3	12.7	42.2	0.2	6.9		-		45		7802245001483
 La Fisherie Moules entièrement cuites	79	11.4	2.9	2.9	1.4	0.7		479	-		140		0773925921056
 Loblaws - President’s Choice Haricots Verts Entiers	24	1.2	5.9	0	1.2	3.5	0	0	-		85		0603832180157
-Mingsi (Canada) Enterprises Takoyaki: Grilled Wheat Cakes with Octopus	167	5	20	6.7	0	0	0	400	-		60		0628176272238
+Mingsi (Canada) Enterprises Takoyaki: Grilled Wheat Cakes with Octopus	167	5	20	6.7	0	0	0	400	-		60		0628176272238	piece:20
 Pine House Bakery Ent Walnut Cookie Noyer Biscuit	520	2	64	26	22	0	9	170	-		50		0825438050171
 Spar natur pur Bio-ente filet	229	19	0	17	0		5	2	-		240		9100000003566
 Tak Fung Enterprises Shanghai Noodle Thick	280	8	56	2	12	0	0		-		25		0777577100234
 Tak Fung Enterprises Wonton Noodle (Egg, Thin)	280	12	48	6			2		-		25		0777577100111
-UpMeals Sirloin Steak Entree	131	8.9	16.2	3.7	0.8	2.9	1.6	84	-		383		0628090370393
-Watson Enterprise Fish Ball With Fish Egg Stuffing Sea Urchin Flavor	118	12.9	7.1	3.5	4.7	0	0	800	-		85		0800794015576
-Whole Foods Ginger Cashew Chicken Entree Salad	184	7.1	8.5	13.3	2.3		1.7	172	-		354		0261710010998
-Whole Foods Market Grilled Chicken Caesar Entree Salad	147	7.3	5.8	10.7	1		2.1	285	-		382		0261689010999
+UpMeals Sirloin Steak Entree	131	8.9	16.2	3.7	0.8	2.9	1.6	84	-		383		0628090370393	unit:383
+Watson Enterprise Fish Ball With Fish Egg Stuffing Sea Urchin Flavor	118	12.9	7.1	3.5	4.7	0	0	800	-		85		0800794015576	piece:21.2
+Whole Foods Ginger Cashew Chicken Entree Salad	184	7.1	8.5	13.3	2.3		1.7	172	-		354		0261710010998	unit:354
+Whole Foods Market Grilled Chicken Caesar Entree Salad	147	7.3	5.8	10.7	1		2.1	285	-		382		0261689010999	unit:382
 Amandes entières brutes de Californie	571	21.4	21.4	50	3.6		3.6	0	-				0682264600709
 Avelines Blanches Entières	632	16	16	62	4.4		4.2	0	-				0001630000095
 Avelines entieres	575	12.5	15	40	0	30	32.5	0	-				0055144522505

@@ -1,11 +1,11 @@
-Monster Rehab Wild Berry Tea	5	0	1.3	0	0.9			17	4	150c 327 329 330 331 340 955	458	1	0070847896371
+Monster Rehab Wild Berry Tea	5	0	1.3	0	0.9			17	4	150c 327 329 330 331 340 955	458	1	0070847896371	can:458
 Prime Rapid Rehydration	169	0	33.9	0	0			10169	-		6		0810116128389
 Abbott Pedialyte (Grape) - Advance Rehydration	4	0	1.2	0	1.2		0	138	4	330 950			0070074676081
-Gatorlyte Rapid Rehydration Electrolyte Beverage Pineapple Mango	8	0	2	0	2	0	0	83	4	102 129 327 330 960	591	1	0052000063547
+Gatorlyte Rapid Rehydration Electrolyte Beverage Pineapple Mango	8	0	2	0	2	0	0	83	4	102 129 327 330 960	591	1	0052000063547	bottle:591
 Gatorlyte Rapid Rehydration Cherry Lime	10	0	2.4	0	2			83	4	327 330	591	1	0052000049008
 Monster Rehab tea+peach energy drink	12	0	2.5	0	2.4		0	47	-		500	1	5056784917435
 Wakewater Electrolytes Rapid Rehydration	10	0	1	0				800	4	330	6		0628693083355
-Monster Rehab Peach Tea	5	0	1.3	0	1.3	0		41	-		458	1	0070847038108
+Monster Rehab Peach Tea	5	0	1.3	0	1.3	0		41	-		458	1	0070847038108	can:458
 Monster rehab strawberry lemonade	5	0	1.5	0	0.7		0	39301	-		458	1	0070847039020
 Oral Rehydration Therapy	284	0	73	0	48.7				-			1	0625972012501
 Vega Electrolyte réhydratant	95	0	23.8	0	0	0	0	2381	-				0838766107554
@@ -13,9 +13,9 @@ Rehab Monster Tea + Lemonade	5	0	1.5	0	0.7		0	50	4	325 327 330 340 950 955	458	1
 Gatorade Gatorlyte Rapid Rehydration	10	0	2.4	0	2			83	4	330 960	591	1	0052000050622
 Monster Energy Rehab tea + dragon fruit + energy drink, tea + dragon fruit	8	0	2.5	0	1.7		0	44	4	330 331 340 950 955	240	1	0070847031116
 M&S Food Collection Partially Rehydrated Pitted Prunes	220	1.7	54.7	0.7	31	5.7	0.3		-				29460311
-Seven Eleven ReHydrate Zero	2	0	0.2	0	0			73	4	330 331 414 445 950 955	591	1	0052548594015
-Trioral Oral rehydration salts	263	0	65.9	0	65.9		0	8268	-		20		0094922009050
-Seven Select Rehydrate - Cherry	20	0	4.9	0	4.6			71	-		591	1	0052548524319
+Seven Eleven ReHydrate Zero	2	0	0.2	0	0			73	4	330 331 414 445 950 955	591	1	0052548594015	bottle:591
+Trioral Oral rehydration salts	263	0	65.9	0	65.9		0	8268	-		20		0094922009050	stick pack:20.5
+Seven Select Rehydrate - Cherry	20	0	4.9	0	4.6			71	-		591	1	0052548524319	bottle:591
 Rehm Bratwurst grob	297	13	0.5	27	0.5		11	800	-				4006552139195
 Starbucks Rehausseur de café	267	2.7	40	10	40	0	3.3		-				0055000203517
 withinUs ReHydrate + TruMarine® Collagen, Organic Tropical Flavour	0	0	0	0	0	0	0	0	-				0628504021309

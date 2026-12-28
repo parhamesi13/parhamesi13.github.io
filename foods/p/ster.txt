@@ -30,8 +30,8 @@ Sternen Fair H-Vollmilch 3,5% Fett	65	3.4	4.8	3.6	4.8		2.5	40	-			1	426020388103
 Gaggli Suppen-Spaß Sternchen	365	14	69	3	3	3	1	40	-				4000398152172
 Thrifty Foods Sterling silver beef Boneless Blade Simmering Steak Raw	51	5.4	0	3.4	0	0	1.4	20	-		352		0211888410083
 Sterling Premium Beef Boneless Bottom Sirloin Tri Tip Grilling Steak	160	23	0	7	0	0	3	60	-		100		0231425336317
-Sterling Silver Extra Lean Ground Sirloin, Raw	210	20	0	14	0	0	5	65	-		100		0212466108910
-Sterling Silver Extra Lwan Ground Sirloin, Raw	210	20	0	14	0	0	5	65	-		100		0212466714180
+Sterling Silver Extra Lean Ground Sirloin, Raw	210	20	0	14	0	0	5	65	-		100		0212466108910	unit:100
+Sterling Silver Extra Lwan Ground Sirloin, Raw	210	20	0	14	0	0	5	65	-		100		0212466714180	unit:100
 Iga Sterling Silver Burger	277	17.9	0	22.3				54	-		112		0253799416891
 Sterling Silver Beef Boneless Inside Round Steak	110	23	0	2.5		0			-		100		0211759309683
 Sterling Silver Beef Capless Rib Grilling Steak	109	5.1	0	9.6	0	0	4.1	16	-		395		0212055132067
@@ -41,7 +41,7 @@ Safeway Sterling Silver Beef Boneless Inside Round Marinating Steak Family	110	2
 Safeway Sterling Silver Beef Boneless Inside Round Rouladen Style Thin Cut	110	23	0	2.5	0	0	1	60	-				0211718008947
 Safeway Sterling Silver Beef Boneless Sirloin Tip Marinating Steak	120	21	0	4.5	0	0		60	-		100		0231167716200
 Safeway Sterling Silver Beef Boneless Top Sirloin	170	19	2	9	1	0	3.5	0	-		100		0231541616461
-Safeway Sterling Silver Simmer Steak	120	22.4	0	4	0	0	1.6	72	-		125		0211904813485
+Safeway Sterling Silver Simmer Steak	120	22.4	0	4	0	0	1.6	72	-		125		0211904813485	unit:125
 Sterling Silver AAA Top Sirloin Family Size	170	21	0	9	0	0	3.5	0	-		100		0289363534586
 Sterling Silver Beef Boneless Cross Rib Simmering Steak	120	22	0	4	0	0	1.5	70	-		100		0211894910584
 Sterling Silver Beef Boneless Eye Of Round Marinating Steak	120	22	0	4	0	0	1.5	60	-		100		0212300506247
@@ -50,8 +50,8 @@ Sterling Silver Beef Boneless Inside Round Rouladen Style Thin Cut	110	23	0	2.5	
 Sterling Silver Beef Boneless Inside Round Thin Cut	110	23	0	2.5	0	0	1	60	-		100		0211718305121
 Sterling Silver Beef Boneless Sirloin Tip Marinating Steak Family Size	120	21	0	4.5			2	60	-				0231167517883
 Sterling Silver Beef Boneless Strip Loin Grilling Steak	210	20	0	14			6	60	-				0251323218782
-Sterling Silver Boneless Cross Rib Simmering Steak	120	22.4	0	4	0	0		72	-		125		0211894309685
-Sterling Silver Boneless Sirloin Maple Chipotle Grilling Steak	168	22.4	2.4	7.2	0.8	0	2.8	272	-		125		0288667809253
+Sterling Silver Boneless Cross Rib Simmering Steak	120	22.4	0	4	0	0		72	-		125		0211894309685	unit:125
+Sterling Silver Boneless Sirloin Maple Chipotle Grilling Steak	168	22.4	2.4	7.2	0.8	0	2.8	272	-		125		0288667809253	unit:250
 Sterling Silver Capless Rib Grilling Steak	350	16	0	31	0	0	13	55	-		100		0212055046425
 Sterling Silver Cross Rib Simmering Steak	120	22.4	0	4	0	0	1.6	72	-		125		0211894711730
 Sterling Silver Cut From Canada AAA Beef	120	22	0	4	0	0	1.5	60	-		100		0231181710901

@@ -8,7 +8,7 @@ St Dalfour Frutilla	202	0.4	50	0	50	1.1	0	8	4	440	20		5014271400426
 Hacendado Avena Tostada Semillas & Frutos Secos	438	13.2	53.7	16.6	4.7	12.5	3	16					8402001041723
 Gran cereale frutta	464	8.8	58	20	18	8.4	1.8	296	4	450 500 503	10		8076809514064
 Farmer Classic Waldbeeren Baies des bois Frutti di bosco	424	6	72	15.2	32	12	8		-				7613312507087
-Germany High Protein Fruta/ Con Trozos/Com Pedaços	57	8.3	4.1	0.3	3.9	0.1	0.2	59			125		4056489857396
+Germany High Protein Fruta/ Con Trozos/Com Pedaços	57	8.3	4.1	0.3	3.9	0.1	0.2	59			125		4056489857396	envase:125
 Charalambides Christis Yogurt Straggato Fruta	68	6.5	10.2	0.1	7.8		0	59	-		150		5292530007160
 Mercadona Muesli 50% frutas y frutos secos	367	6.8	60	9.3	26	7.8	5.1	44	3	330	45		8480000094926
 Mercadona Muesli Crunchy Frutos secos	458	8	63	18	22	6	2	200	4		45		8480000093578
@@ -25,7 +25,7 @@ Mercadona Muesli Frutas	364	9.1	59	7.6	15	10	3.9	32	3		45		8480000094919
 Frutropic Premium Coconut Milk	181	1.2	3.6	18.1	1.2	0	15.7	36	4	224 415 435 466	83	1	0667888049196
 Rostoy Frutas Mezcladas	53	0.3	12.8	0	12.8		0	4	-			1	8410261775142
 Amanhecer Doce Frutos Silvestres	200	0.6	47.7	0.6	45.8	1.2	0	39			10		5601227016512
-Beech-Nut Fruti Bites With Hidden Veggies	333	5.6	83.3	0	61.1	11.1	0	83	4	330 440	18		0052200041581
+Beech-Nut Fruti Bites With Hidden Veggies	333	5.6	83.3	0	61.1	11.1	0	83	4	330 440	18		0052200041581	pouch:18
 Pastoret Yoghourt Artesanal Al Estilo Griego Frutos Silvestres	140	3.9	12.4	8.3	12.4	0	5.8	0	-				8424790130105
 Crownfield Muesli Frutos E Sementes	377	7.9	60.5	9.7	24.8	8.2	5.1	28			50		20202859
 Marrakech Frut Max	38	0	9.5	0	7.9		0	100	4	160e 202 211 300 330 466 950 955			6111242926806
@@ -33,7 +33,7 @@ Galletas Gullon Biscotti con Avena e Frutti Rossi	435	8	63	15	26	8	2.3	212	4	270
 Galbusera Biscotti con Frutta/ Albicocca, arance, mandorle	472	9.6	57.9	20.5	21	8	2.7	240	4	330 450 500	12		8002190006512
 Mercadona Palitos frutos secos	487	13	54	23.4	2.7	4.3	2.6	1200	3	300			8480000133724
 Carrefour France Frutos rojos	369	5.5	70	5.9	28	9.1	1.1	288	4	150 306 322 330 420	100		3560071323202
-Mercadona Yogur líquido magro con frutos silvestres	33	3.3	4.4	0.3	4.1		0.2	43	4	418 440	964		8480000156617
+Mercadona Yogur líquido magro con frutos silvestres	33	3.3	4.4	0.3	4.1		0.2	43	4	418 440	964		8480000156617	glasse:192.8
 Coop Frollini ai cereali con frutta	487	7.1	64	21	23	6.2	2.4	260	3	500 503	100		8001120788061
 Mercadona Yogures 0% con fruta	45	4.5	6.5	0.1	5.9		0	64	4	160a 428 950 955	125		8480000860873
 Mercadona Frutos Silvestres	40	10	0	0				39	4	120 150a 330 331 428 955	100		8402001012150
@@ -56,7 +56,7 @@ Fresh & Easy Yogurt intero bio ai frutti di bosco	251	11.1	46.3	1.1	2.6	6	0.3	1	
 Gamesa Fruts Marshmallow Cookie with Straberry Flavored Filling 13.4	346	3.9	73.1	5.8	38.5	0	1.9	308	4	102 110 129 132 150c 202 223 304 322 330 422 428 440 452 471 481 500	26		0686700032543
 Cormillot Frutos Rojos	130	0	32	0	0	0	0	0	-				7793046007333
 K-Classic Frutti di Mare	57	12	0	0.9				500	-				3261088483124
-Fruit-tella Frutella	384	0	86	3.9	55		3.6	16			4		87354126
+Fruit-tella Frutella	384	0	86	3.9	55		3.6	16			4		87354126	piece:4.1
 Gastone Lago Crostatine frutti di bosco	398	5.3	64	12.7	31.7		6.2	316					8004800034236
 Aldi Frutos secos	630	19	7.2	56	4.6	10	7.8		-		25		2034060112197
 McKay Alteza Frutilla	510	3.5	72.1	23	36.7		12	160	4	120 160c 304 310 322 330 500 503	20		7802230082527
@@ -71,7 +71,7 @@ Lider compota 100% Fruta mix plátano	65	0.5	14.2	0.2	12.8	0	0.1	1	1		90		780465
 Regimel Mermelada | 0% Azúcar Frutilla	42	0.3	6.1	0.2	6.1			15	4	129 202 211 330 440 900 900a 955	15		7801305003368
 Frutos & Snacks Maní con pasas	338	11.2	16.9	23.9	9.6	4.2	3.5	351	1				7752992002007
 Kit Kat Kit-Kat Frutiy Cereal	524	4.8	64.3	28.6	47.6	0	16.7	83	4	110 500			0034000318759
-Outshine Strawberry 6-Fruit Ice Bars / Paletas de Fruta	98	0	23.9	0	4.3	2.2			4	1200 330 410 412 420 422 950 955	46		0041548312606
+Outshine Strawberry 6-Fruit Ice Bars / Paletas de Fruta	98	0	23.9	0	4.3	2.2			4	1200 330 410 412 420 422 950 955	46		0041548312606	bar:46
 Zuegg Frutti di Bosco	159	0.6	36.7	0	34.7	3	0	24	1				42855293
 Wasil Frutillas Enteras	90	0.3	22	0.1	21.6	0	0	7	4	327 330	140		7801305005560
 Del Frutal Orange drink	58	0	14.2	0	14.2	0	0		4	102 110 300 330 415	240	1	0081537200422
@@ -79,13 +79,13 @@ Frutos De Vida Mango Orange	38	0.4	9.2	0	7.5	2.1	0	10	1		237	1	7503012383077
 Goya Fruta Whole Blackberry	360	6.2	80.4	0	26.8	26.8	0	14	1		97		0041331090766
 Goya Fruta Whole Yellow Cherries Nance	125	1.8	30.7	0.2	6.5	4.8	0	5			397		0041331090780
 Surlat Frutilla Sabor Natural	45	3.1	5.1	1.3	5			44	4	407 452 955	200	1	7808709504149
-Three Rivers Tuttii Frutti	400	0	96.7	0	86.7	0	0	33	4	102 110 129 133 202 330	30		0793283753731
+Three Rivers Tuttii Frutti	400	0	96.7	0	86.7	0	0	33	4	102 110 129 133 202 330	30		0793283753731	tbsp:15
 Frutee Fruit shaped frozen dessert bar variety pack	233	1.7	26.7	13.9	22.2	0	8.9	17	4	129 160a 322 410 412 415 460 466 471 476	90	1	0777304800116
 Lameri Granola frutti di bosco	428	10	58	15	18		3	0	-				8002816806519
 Pascual Zumo de fruta melocoton y uva	47	0.5	11	0	10	0.8	0	4	-				8410128780951
 E. Frutti Gummi Pizza	323	6.5	77.4	0	58.1	0	0	65	4	102 110 129 133 150c 171 330 428 440 903	16		0813805005060
 Frutos De Vida Naranja apio nopal	38	0.4	9.2	0	7.9	0.8	0	10	1		240	1	7503012383091
-Menz & Gasser Prima Frutta Strawberry Preserve	250	5	65	0	60		0	40	4	330 331 440	20		0611340100048
+Menz & Gasser Prima Frutta Strawberry Preserve	250	5	65	0	60		0	40	4	330 331 440	20		0611340100048	tbsp:20
 Brittany Records American Gra-Frutti, Gluten Free Gourmet Cupcakes	286	2.9	54.3	7.1	27.1	1.4	1.4	571	4	270 322 415 471 500	70		0705105613864
 Chunks O' Fruti Caribbean Mix Frozen Fruit Bars	101	0	25.8	0	24.7	1.1	0	11	4	330 407 410 412	89	1	0043638666224
 E.Frutti Sour neon worms	361	5.6	80.6	0	61.1	0	0	56	4	102 110 129 171 330 428 440	36		0813805003028
@@ -93,32 +93,32 @@ Fruta Del Sol Horchata	56	0.4	14.1	0.2	12.5	0	0	6	4	160b 202 435	237		0078728823
 Bio+ Obstriegel Barre fruitée Barrette alla frutta	413	9	76	16	40	19.3	1.3		-				4061461252953
 Central Beer Import/Export Del Frutal	165	0	41	0	35	0.3	0	0	4	330 415 900 900a	330	1	0081537200002
 Familia Beaudroit Yogur entero con porción de frutos rojos	99	4.5	13.6	4.5	0	0	1.4	64	-		160		7798327950056
-Frutia Jellys Gummy Candy	333	0	85.2	0	70.4	0	0	185	-		27		4901326042438
-Frutti Mini Burger	333	3.7	77.8	0	59.3	0	0	56	-		27		0813805005008
+Frutia Jellys Gummy Candy	333	0	85.2	0	70.4	0	0	185	-		27		4901326042438	pack:81.1
+Frutti Mini Burger	333	3.7	77.8	0	59.3	0	0	56	-		27		0813805005008	piece:9
 Nutribits Vinagreta Frutal	57	0	12	1	9	0	0	347					0670488000290
-Triton Galleta Rellena Sabor Frutilla	478	5.1	74.1	18	31.6		4.7	237	-		32		8445291796539
+Triton Galleta Rellena Sabor Frutilla	478	5.1	74.1	18	31.6		4.7	237	-		32		8445291796539	cookie:10.5
 Trü Früt Nature's Raspberries Hyper-dried Fresh In Creme	536	3.6	64.3	28.6	57.1	7.1	16.1	54	4	1400 322	28		0850048358164
 Goya Fruta, Chirimoya Pulp	91	1.1	25	0	0	1.1	0	0			88		0041331091237
-Triunfo Bolachas fruit fit frutos vermelhos	382	5.1	64	11	31	4.6	1.1	114	-		33		7622202217319
+Triunfo Bolachas fruit fit frutos vermelhos	382	5.1	64	11	31	4.6	1.1	114	-		33		7622202217319	bar:33
 Bimbo Vital Pan Integral con Frutos Rojos	267	11.2	54.4	2.7	10.1	4.8	1.1	403	-				7441029520057
 Chunks O’ Fruti ChunksO’ Fruti popsicles	10	0	2.5	0	2.3	0.1	0	0	-		118		0043638000745
 Del Frutal Banana Strawberry Néctar de Bannano Fresa	58	0	15	0	15		0		-				0081537200378
 Frumesa Mistura de Arandos e frutos secos sem sal	558	15	36.7	38	21	6.7	4.3		-				8412669330657
 Frutiño Gelatina	10	1.6	0.9	0	0.2		0		-				7702354957018
 Frutly Strawberry Kiwi Juice Drink	17	0	4.2	0	4.2		0	0	-				0048500203910
-Hit Jugo Frutas Tropicales	21	0	5.3	0	3.9			5	-		200	1	7707133025919
+Hit Jugo Frutas Tropicales	21	0	5.3	0	3.9			5	-		200	1	7707133025919	box:200
 Latte Tigullio Kefir Mix con Granola e Frutti di Bosco	105	2.6	15.2	1.8		1.2	1.2		-				8007439093858
 Member's Mark MIX NUECES semillas y frutos secos	520	21.8	10.8	43.3	10.8	16.1	5.1	78	-		100		7500533004894
 Ocean Spray Frutas Frescas	19	0	5	0	4.6				-				0031200017093
 Próvida puré de fruta Tropical	62	0.5	14	0.5	12	1.6	0		-				5602353908948
-Solvista Smoothie High Protein Frutos Rojos Vermelhos	71	4.8	9.6	1.1	9	1.5	0.9	16	-		330	1	4335619208926
+Solvista Smoothie High Protein Frutos Rojos Vermelhos	71	4.8	9.6	1.1	9	1.5	0.9	16	-		330	1	4335619208926	bottle:330
 Beppino Occelli Occelli con frutta e grappa moscato	374	19	13	25	13				-		30		00002547
 Eliges Mix frutos rojos	63	0.8	12	0.5	8.4	4.2		4	-				8480012047521
-Frutero Banana Ice Cream	312	3.1	28.1	20.3	25	2.2	15.6	22	-		32		0850017270411
+Frutero Banana Ice Cream	312	3.1	28.1	20.3	25	2.2	15.6	22	-		32		0850017270411	piece:32
 Latti Yogurt griego con fruta	125	4.4	11.9	6.2			3.8		-		160		1014015032849
 Nutty & Frutty Dried Hibiscus	321	0	85.7	0	57.1	7.1	0	18	-		28		0819496024090
 Pingo Doce Geláticos Gelados De Fruta	76	0.1	19	0	19	0.2	0	12	-				5607047022993
-So Natural Fruti Smoothie With Plant Protein	56	1.4	12.7	0	8.5	0	0	0	-		71		0810036563437
+So Natural Fruti Smoothie With Plant Protein	56	1.4	12.7	0	8.5	0	0	0	-		71		0810036563437	pouch:71
 Chile frutas	0	0	0	0	0	0	0	1500	-				0889592722312
 Del frutal	65	0	16.5	0	12	0.5	0		-				0081537200101
 Frutela	405	4.1	73	9.5	35.1		5.4	149	-				7501008005019
@@ -127,21 +127,21 @@ Barrette frutta secca Piccolo	409	8.4	69	19	38	4.7	2	0	-				8057971545469
 Frutas vermelhas quinoa linhaça e chia	48	2.1	5	2	5	2.1	1.2	68	-		100		08280190
 Asda Frut&nut sekection	470	12	42	28	37	3.7	4.7	40	3	220	30		5054781718260
 S-Budget Obstriegel Barrette alla frutta - gusto mela	309	2.8	64	2.4	48	8.1	0.3	100	4	330	30		9100000898346
-Red Band Tutti Frutti Original Fruit Flavour	359	5.8	82	0.7	67		0.7	2320	4	120 141 160a 270 428 471 901	15		8713800134586
+Red Band Tutti Frutti Original Fruit Flavour	359	5.8	82	0.7	67		0.7	2320	4	120 141 160a 270 428 471 901	15		8713800134586	package:15
 Rigoni di Asiago Fior di frutta Bitterorange	195	0	48	0	45	2.2	0	48	-				8001505007039
-Fanta Tutti Frutti: Zero Sugar	1	0	0	0				12	4	161b 202 300 330 950 955	250		5449000335319
+Fanta Tutti Frutti: Zero Sugar	1	0	0	0				12	4	161b 202 300 330 950 955	250		5449000335319	can:250
 Choonies Cheery Frutty	412	1.3	87	6.5	67.4		6	12	-		100		5060057800799
 Milbona Fruti tubes	84	5.5	11	1.9	10		1.3	32	4	327	37		4056489308577
 Doves Farm Galletas de Avena con Fruta	460	7.7	65	18	21	5.1	7.4	0	3	500 503	100		5011766999915
 Dweebs Tutti Frutti Flavour Crunchy Sweets	390	0	92.6	0	78.6	0	0	4	4	100 141 162 330 414			5056192410672
 Esselunga Misto di Frutta Essiccata con Cocco	371	4.2	56	12	42.3		9.2						8002330011451
-Bubsy Bubs Tutti Frutti	370	0	88.9	0	66.7	0		74	4	133 296 331	27		0076500080200
+Bubsy Bubs Tutti Frutti	370	0	88.9	0	66.7	0		74	4	133 296 331	27		0076500080200	piece:6.8
 Chiostro di Saronno Panettone Crema al Mascarpone e Frutti di Bosco	373	7.2	50.6	15.7	27.7	1.2	9.6	217	-				8002873023706
 Gelima Frutti di mare	70	13.3	0.5	1.6	0.1		0.5	428	-				20998165
 Penny Yogurt alla frutta	89	4.1	17	0.1	17		0.1	68					8024370078683
 Prima Frutta Compote framboises	218	0.6	51.3	0	51.3		0		-				0621300002459
 San Giuliano Fruttato Extra Virgin Olive Oil	867	0	0	93.3	0		13.3	0	2				09045286
-Frutee Strawberry	122	1.1	18.9	3.9	14.4	2.2	0.6	28	-		90	1	0777304800017
+Frutee Strawberry	122	1.1	18.9	3.9	14.4	2.2	0.6	28	-		90	1	0777304800017	piece:90
 Frutips Sugar Free Burst Gummy	250	5	60	0	0	10.8			-		40		6914782224032
 Frutti di mare	81	2.6	0	7.8	0		1.9	404	-				0825882052943
 Handi Tutti frutti	290	2	72.3	1	0	4			-		30		0667064005947
@@ -149,14 +149,14 @@ La Frutticola Soft Italian Chestnuts	59	2	12.1	0	2	2		4	-		99		4029445197010
 Lemon Jam / Fior di frutta	267	0	66.7	0	60	0	0		-				0652642000100
 Maracuya pulpa de fruta congelada	60	1.1	14.4	0	14.4		0	0	-				0819341001054
 SS Frutas Croustilles patates douces	520	1.3	66.7	26.7	9.3		8	293	-		100		0851346001929
-Desilicious Tutti Frutti Twist	300	1.7	31.7	18.3	30	1.7	13.3	58	-		60	1	0062781379317
-Frutas Brazilian Cheese Bread	333	7.4	33.3	20.4	0	0	6.5	611	-		54		0628430480003
-Frutee Exotic Passion fruit	111	0	27.8	0	24.4	1.1		28	-		90	1	0777304800048
+Desilicious Tutti Frutti Twist	300	1.7	31.7	18.3	30	1.7	13.3	58	-		60	1	0062781379317	stick:60
+Frutas Brazilian Cheese Bread	333	7.4	33.3	20.4	0	0	6.5	611	-		54		0628430480003	piece:18
+Frutee Exotic Passion fruit	111	0	27.8	0	24.4	1.1		28	-		90	1	0777304800048	piece:90
 Frutee Heavenly Mango Ice cream Bar	122	1.1	18.9	3.9	14.4	2.2	0.6	28	-		90	1	0777304800024
-Frutée Fruit Shaped Frozen Dessert Bar Hami Melon	178	1.1	21.1	10	15.6	2.2	0.9	28	-		90	1	0777304800055
-Frutée Fruit Shaped Frozen Dessert Bar Lychee	122	1.1	18.9	3.9	15.6	2.2	0.9	28	-		90	1	0777304800062
+Frutée Fruit Shaped Frozen Dessert Bar Hami Melon	178	1.1	21.1	10	15.6	2.2	0.9	28	-		90	1	0777304800055	piece:90
+Frutée Fruit Shaped Frozen Dessert Bar Lychee	122	1.1	18.9	3.9	15.6	2.2	0.9	28	-		90	1	0777304800062	piece:90
 Juan Valdez Néctar De Frutos Verdes	31	0.1	7.4	0	7.4	0.5	0	0	-		300	1	7709673445417
-Mother's Magic Tutti Frutti	122	2.7	15.4	5.3	14.4	0	3.2	45	-		188	1	0628176728421
+Mother's Magic Tutti Frutti	122	2.7	15.4	5.3	14.4	0	3.2	45	-		188	1	0628176728421	cup:250.7
 Fior di frutta	300	0.7	73.3	0	66.7	6.7	0		-				0652642009301
 Frutos secos	682	22.7	13.6	59.1	1.8	9.1	4.5		-				0842494300378
 Frutty duo	425	2.5	87.5	7.5	67.5		5		-				0667888473144

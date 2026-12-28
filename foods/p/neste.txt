@@ -2,7 +2,7 @@ Nestea Iced Tea Chá Verde Frutos Vermelhos com Açaí	19	0	4.5	0	4.5		0	12	-		2
 Coca-cola Nestea Thé Glacé Citron Naturel	32	0	8.6	0	8.6			10	4		500	1	0083900006266
 Nestlé Nestea	389	0	100	0	94.4		0	0	4	330	18		0055000025416
 Nestlé Nestea Lemon	32	0	8.5	0	8.5	0	0	10	4	330	341	1	08390937
-Nestea Zero Sugar Lemon Iced Tea	1	0	0	0	0			3	-		341	1	0990484000088
+Nestea Zero Sugar Lemon Iced Tea	1	0	0	0	0			3	-		341	1	0990484000088	can:341
 Nestea thé glacé au citron zero sucre	0	0	0	0	0		0		-				0055000174022
 Nestlé Nestea Lemon Iced Tea	32	0	8.5	0	8.5			10	-		341	1	08396949
 Nestea Lemon	18	0.5	4.5	0.5	4.5	0	0		-			1	5942289012464
@@ -10,7 +10,7 @@ Nestea forest	19	0.5	4.5	0.5	4.5		0	12	4	330 960a		1	5942289012662
 Nestea Lemon Iced Tea	32	0	8.5	0	8.5	0	0	8	4	330	375	1	0083900006365
 Nestea Zéro sucre	0	0	0	0	0		0	16	4	296 950 955		1	0083900003760
 Nestea The glace au citron	28	0	7.3	0	7.3		0	0	-				0059600061799
-Nestea Sweet iced tea mix, lemon	375	0	93.8	0	93.8			0	4	296 330 955	16		0028000339807
+Nestea Sweet iced tea mix, lemon	375	0	93.8	0	93.8			0	4	296 330 955	16		0028000339807	tbsp:12
 Nestea, liquid water inhancer, iced tea with peach	0	0	0	0	0			0	4	150c 1520 202 330 950 955	2	1	08813145
 Nestea Lemon Iced Tea x10 200ml	30	0	8.5	0	8.5		0		4	330		1	0083900004637
 Nestea	19	0.5	4.5	0.5	4.5	0	0		-			1	5900334017949
@@ -21,21 +21,21 @@ Nestea Cool iced tea	34	0.2	9.4	0	9.4				-				0055000173834
 Nestea Iced tea	32	0	8.5	0	8.5		0		-				09424732
 Nestea Thé glacé	34	0	9.3	0	9.3		0	0	-				08393138
 Nestea, green tea lemon	26	0	7	0	7		0	10	-				0083900006280
-Nestea Zero Sugar Naturally Flavored Lemon Iced Tea	1	0	0	0	0			3	-		341	1	0990484000231
+Nestea Zero Sugar Naturally Flavored Lemon Iced Tea	1	0	0	0	0			3	-		341	1	0990484000231	canette:341
 Chasers Fresh Nesters Market Beet Rejuvenation Pressed Juice	48	0	12	0	6	0.8		6	-		250	1	0628242710084
 Nesters Cheddar Cheese Jalapeno Buns	225	10	40	3.1	1.2	2.5	1.2	488	-		80		0065078000000
-Nesters Market Brown And Serve Scissor Rolls	244	7.3	48.8	2.4	2.4	2.4	0.2	488	-		41		0062639424565
-Nesters Market Butter tart Bars 8pk	441	5.1	47.5	25.4	32.2	1.7	10.2	220	-		59		0062639456115
-Nesters Market Chicken Breast	104	23.2	0.8	0.8	0	0	0.2	36	-		125		0292521711507
-Nesters Market Croissant	383	8.3	46.7	16.7	8.3	1.7	10	500	-		60		0076927000003
-Nesters Market Ground Turkey	110	23	1	1	0	0	0.4	45	-		100		0292281709288
-Nesters Market Italian Multigrain Bread	232	8.9	39.3	3.6	1.8	3.6	0	411	-		56		0003411000003
+Nesters Market Brown And Serve Scissor Rolls	244	7.3	48.8	2.4	2.4	2.4	0.2	488	-		41		0062639424565	bun:41
+Nesters Market Butter tart Bars 8pk	441	5.1	47.5	25.4	32.2	1.7	10.2	220	-		59		0062639456115	piece:59
+Nesters Market Chicken Breast	104	23.2	0.8	0.8	0	0	0.2	36	-		125		0292521711507	breast:125
+Nesters Market Croissant	383	8.3	46.7	16.7	8.3	1.7	10	500	-		60		0076927000003	croissant:60
+Nesters Market Ground Turkey	110	23	1	1	0	0	0.4	45	-		100		0292281709288	breast:200
+Nesters Market Italian Multigrain Bread	232	8.9	39.3	3.6	1.8	3.6	0	411	-		56		0003411000003	slice:28
 Nesters Market Lean Ground Beef	230	20	0	16			6	60	-		100		0270483113188
-Nesters Market Ww Dinner Bun	268	12.2	51.2	3.7	2.4	9.8	0	537	-		41		0046063000007
-Nesters Whole Grain Bread	196	10.7	37.5	2.7	1.8	7.1	0	393	-		56		0033840000008
-Nester’s Ground Turkey	136	20	2.4	5.6	0	0	2	64	-		125		0292286808702
+Nesters Market Ww Dinner Bun	268	12.2	51.2	3.7	2.4	9.8	0	537	-		41		0046063000007	bun:41
+Nesters Whole Grain Bread	196	10.7	37.5	2.7	1.8	7.1	0	393	-		56		0033840000008	slice:28
+Nester’s Ground Turkey	136	20	2.4	5.6	0	0	2	64	-		125		0292286808702	morceau:250
 Nester’s Market Boneless Skinless Chicken Thigh	160	18	0	9	0	0	2.5	55	-		100		0292624213922
-Nester’s Market French Bread	232	8.9	41.1	2.7	1.8	1.8		446	-		56		0003386000008
+Nester’s Market French Bread	232	8.9	41.1	2.7	1.8	1.8		446	-		56		0003386000008	slice:28
 Nester’s Market Roast Beef & Cheddar Sandwich	220	13.5	23	9	3	0	3	720	-		200		0215597206494
 Nester’s Market Skinless Chicken Breast	100	23	1	1	1	0	0.2	35	-		100		0292521914618
 Nestea Rasberry	32	0	8.6	0	8.6		0		-				33341354

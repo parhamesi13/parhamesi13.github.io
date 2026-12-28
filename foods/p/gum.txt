@@ -1,20 +1,20 @@
-Black Forest Organic Gummy Bears	318	4.5	77.3	0	50	0	0	0	4	330 406 428 903	22		0041420081309
-Nerds Gummy Clusters	333	3.3	80	0	70	0	0	150	4	102 129 133 296 330 331 414 903	30		0079200049065
-Nerds Gummy Clusters 226g	333	3.3	80	0	70	0	0	150	4	102 110 120 129 132 133 296 330 331 414 428 903	30		0041420048548
-Mott's Gummies	348	0	82.6	0	39.1		0	152	4	100 296 330 331 440	23		0016000477278
+Black Forest Organic Gummy Bears	318	4.5	77.3	0	50	0	0	0	4	330 406 428 903	22		0041420081309	pouch:22
+Nerds Gummy Clusters	333	3.3	80	0	70	0	0	150	4	102 129 133 296 330 331 414 903	30		0079200049065	piece:1.9
+Nerds Gummy Clusters 226g	333	3.3	80	0	70	0	0	150	4	102 110 120 129 132 133 296 330 331 414 428 903	30		0041420048548	piece:1.9
+Mott's Gummies	348	0	82.6	0	39.1		0	152	4	100 296 330 331 440	23		0016000477278	pouch:23
 Sportness Protein Fruit Gums	252	31	53	0.5	0.5	0.5	0.1	96	4	330 428 903 955 965			4066447893229
-Katjes Cosmic Visions sweet and sour vegan gummy candy	343	0	82.9	0	60			14	4	330 415	35		0850074597032
-Pur bubble gum	5	0	2	0				0	4	296 306 330 414 422 903 967	3		0830028001501
-ICE BREAKERS ICE CUBES Spearmint Sugar Free Gum	250	0	87	0	0		0	0	4	102 133 321 322 414 421 428 950 951 955 961 965 967	2		03484706
-Tropical Fields Mochi Gummies Fruity Flavours	340	2	84	1	40	0	0	250	4	102 110 330 471	50		0810019603594
+Katjes Cosmic Visions sweet and sour vegan gummy candy	343	0	82.9	0	60			14	4	330 415	35		0850074597032	bag:140
+Pur bubble gum	5	0	2	0				0	4	296 306 330 414 422 903 967	3		0830028001501	piece:1.4
+ICE BREAKERS ICE CUBES Spearmint Sugar Free Gum	250	0	87	0	0		0	0	4	102 133 321 322 414 421 428 950 951 955 961 965 967	2		03484706	piece:2.3
+Tropical Fields Mochi Gummies Fruity Flavours	340	2	84	1	40	0	0	250	4	102 110 330 471	50		0810019603594	pack:50
 Fruitee Gummee Sour Mini Peach Rings	333	3.3	83.3	0	73.3	0	0	33	4	102 110 129 296 330 334 420 428 440	30		0667888021543
 Dare Medley Gummies	350	0	85	0	47.5	0	0	100	4	330 331 903	40		0055653218302
-Dare Tropical Gummies	350	0	97	0	47.5	0	0	100	4	330 331 903	40		0055653218609
+Dare Tropical Gummies	350	0	97	0	47.5	0	0	100	4	330 331 903	40		0055653218609	piece:4.4
 Conaxess Trade Norge As Tubble Gum Color 35g	49	0.8	2.8	1.9	1.3		1.5		4	133 1518 320 322 330 412 420 422			3116740030928
-Grüns Kids Superfoods Greens Gummies Strawberry Burst	267	0	80	0	46.7	26.7		9	4	330 331 440	15		0850064220636
+Grüns Kids Superfoods Greens Gummies Strawberry Burst	267	0	80	0	46.7	26.7		9	4	330 331 440	15		0850064220636	pack:15
 Flash Wondermint Gum	300	0	74	0.2	66	0	0	0	4	322 422 955			6111199000017
-Pur Jumbo gum assorted flavors	174	0.5	68	0.5	0.2	3.1	0.1		4	296 306 330 414 422 903 967	4		0830028002348
-Annie’s Summer strawberry gummies	316	0	84.2	0	52.6	0	0	211	4	330 331 440 903	19		0013562127665
+Pur Jumbo gum assorted flavors	174	0.5	68	0.5	0.2	3.1	0.1		4	296 306 330 414 422 903 967	4		0830028002348	piece:4.1
+Annie’s Summer strawberry gummies	316	0	84.2	0	52.6	0	0	211	4	330 331 440 903	19		0013562127665	pouch:19
 Nerds Juicy Gummy Clusters Strawberry Punch	321	0	78.6	0	64.3	0	0	89	4	102 129 133 296 330 331 414 428 440 903	28		0079200085292
 Lach Gummi Shakies	321	5.5	74.9	0.2	49.8			98	-				4014400936506
 Mentos Chewing gum pure fresh	183	0	73	0.2	0		0.2	12	4	133 321 322 415 420 421 422 466 473 903 950 951 965 967			80935490
@@ -22,54 +22,54 @@ Milliways Super Natural Gum Chlorophylle	178	0	74	0	0		0	0	4	414 422 903 960a 96
 Compliments Sour Watermelon Gummies	357	4.8	83.3	0	54.8	0	0	24	4	102 129 133 270 297 330 428 440	42		0055742555691
 Maynards Original Gummies	325	5	75	0	52.5	0	0	50	4	102 330 428 903 905 905a	40		0057700215029
 Campbells Soupe poulet & gumbos	50	1	7	1.5	2		0.5	640	4	330		1	0063211010817
-Huer Hero Probiotic Gummy Bears	320	6.7	72	0	50.7	0	0	33	4	296 330 331 406 422 428 440 903	75		0771047943819
+Huer Hero Probiotic Gummy Bears	320	6.7	72	0	50.7	0	0	33	4	296 330 331 406 422 428 440 903	75		0771047943819	bag:75
 Great Value Sour Gummy Worms	325	5	80	0	60	0	0	88	4	102 110 129 133 171 270 297 330 420 422 428	40		0627735262499
-Garden of Life MyKind Organics Gummies Woman's Multi	350	0	80	0	50	20			4		10		0658010120326
-500g Juicee Gumm-ehs	333	2.6	76.9	0	46.2	0	0	38	4	110 270 325 330 428 903	39		0055653242406
-Nerds Sweet Berry Gummy Clusters	341	2.4	81.2	0	69.4	0	0	141	-		85		0079200086640
-Waterbridge Wine Gums	359	2.6	84.6	0	51.3	2.6	0	38	-		39		0777034025711
+Garden of Life MyKind Organics Gummies Woman's Multi	350	0	80	0	50	20			4		10		0658010120326	gummy:2.5
+500g Juicee Gumm-ehs	333	2.6	76.9	0	46.2	0	0	38	4	110 270 325 330 428 903	39		0055653242406	candy:5.6
+Nerds Sweet Berry Gummy Clusters	341	2.4	81.2	0	69.4	0	0	141	-		85		0079200086640	sachet:85
+Waterbridge Wine Gums	359	2.6	84.6	0	51.3	2.6	0	38	-		39		0777034025711	assorted piece:5.6
 Mastic Chewing Gum	6	0	2	0	2		0	0	-				6253000361402
 Real Fruit Gummies	342	5.3	81.6	0	55.3		0	0	-				0055653231707
-Life savers Lifesaver gummies	321	3.6	78.6	0	64.3			18	4	102 428 903	28		0064900070280
+Life savers Lifesaver gummies	321	3.6	78.6	0	64.3			18	4	102 428 903	28		0064900070280	piece:4
 Trident Bubblegum Sugar Free Gum	2	0	1	0	0	0	0	0	4	420 422 967	2		0012546011440
-Albanese Mini Gummi Worms	290	3.2	71	0	41.9			48	4	102 110 129 133 330 428 440	31		0634418523501
-Life Savers Gummies Wild Berries	321	3.6	75	0	64.3			12	4	102 129 133 330 428 903 905 905a	28		0019000083449
+Albanese Mini Gummi Worms	290	3.2	71	0	41.9			48	4	102 110 129 133 330 428 440	31		0634418523501	piece:4.4
+Life Savers Gummies Wild Berries	321	3.6	75	0	64.3			12	4	102 129 133 330 428 903 905 905a	28		0019000083449	piece:4
 Nerds Gummy Clusters Very Berry	333	3.3	80	0	70			150	4	102 110 129 133 296 330 331 414 428 903	30		0079200060671
-Icebreakers Ice Breakers Ice Cubes Arctic Grape Sugar Free Gum	217	0	87	0	0	0	0	0	4	129 133 296 321 322 330 414 420 421 428 950 951 961 965 967	2		03454501
-Peelerz Gummy mango	357	3.6	85.7	0	53.6	0	0	143	4	102 110 171 296 330 331 407 420 422 428 440 903	28		0810051807974
+Icebreakers Ice Breakers Ice Cubes Arctic Grape Sugar Free Gum	217	0	87	0	0	0	0	0	4	129 133 296 321 322 330 414 420 421 428 950 951 961 965 967	2		03454501	piece:2.3
+Peelerz Gummy mango	357	3.6	85.7	0	53.6	0	0	143	4	102 110 171 296 330 331 407 420 422 428 440 903	28		0810051807974	piece:7
 Albanese Gummi Bear Cubs	321	7.1	71.4	0	42.9				4	102 110 129 133 330 428 440	14		0634418523341
 Qunol Turmeric and ginger gummies	417	0	100	0	66.7	0	0	167	4	330 331 440	2		0850184008596
-Trader Joe's Gum Naturally Mint Flavored Chewing Gum	333	0	66.7	0	66.7	0	0	0	4	330 422 902	3		00673587
+Trader Joe's Gum Naturally Mint Flavored Chewing Gum	333	0	66.7	0	66.7	0	0	0	4	330 422 902	3		00673587	piece:1.5
 Trident gum mint bliss sugar free1x14 pc	263	0	52.6	0	0		0	0	4	132 321 420 421 422 950 951 967	2		0012546011495
-Sunkist Lemonade Fruit Gummies	345	3.5	82.8	0	51.7				-		29		0818480015854
+Sunkist Lemonade Fruit Gummies	345	3.5	82.8	0	51.7				-		29		0818480015854	piece:2.1
 M&S Food Percy Pig soft fruit flavour gums made with fruit juice	345	0.8	84.9	0.2	59.5	0.5	0.1	8	4	270 296 330 440 903	100		00132589
-Albanese Gummy Bears	312	3.1	68.8	0	43.8	0	0	62	4	102 110 129 133 330 428 440	32		0634418523600
-Voss Vicks Pure ZZZs Melatonin Gummies	0	0	0	0	0		0	8	4		375	1	0682430179206
+Albanese Gummy Bears	312	3.1	68.8	0	43.8	0	0	62	4	102 110 129 133 330 428 440	32		0634418523600	piece:3.6
+Voss Vicks Pure ZZZs Melatonin Gummies	0	0	0	0	0		0	8	4		375	1	0682430179206	bottle:375
 Albanese Flavor Gummi Bears	312	3.1	68.8	0	43.8	0	0	62	4	102 110 129 133 330 428 440	30		0634418523808
-Amos Peelerz Gummy banana	367	3.3	80	3.3	60	0	0	67	4	102 171 270 296 330 331 407 420 422 428 440 903	30		0810051807981
-Bob's Red Mill Xanthan Gum	333	0	77.8	0	0	0	0	2556	4	415	9		0039978035554
-Skittles Gummies	321	0	82.1	0	64.3			0	4	102 110 129 133 296 330 428 903	28		0022000285942
+Amos Peelerz Gummy banana	367	3.3	80	3.3	60	0	0	67	4	102 171 270 296 330 331 407 420 422 428 440 903	30		0810051807981	piece:6
+Bob's Red Mill Xanthan Gum	333	0	77.8	0	0	0	0	2556	4	415	9		0039978035554	tbsp:9
+Skittles Gummies	321	0	82.1	0	64.3			0	4	102 110 129 133 296 330 428 903	28		0022000285942	piece:2
 Skittles Wild Berry Gummies	321	1.8	82.1	0	64.3	0.1	0	0	4	428	28		0022000285966
 Solely Fruit Gummies	300	0	70	0	35	0	0	0	1		20		0850052997595
-Trader Joe's Fruity Jellies Kettle Cooked Soft Gummy Candy	324	0	82.4	0	64.7			0	4	300 330 331 440	34		00908016
-Albanese Gummi Bears	312	3.1	71.9	0	43.8	0	0	62	4	102 110 129 133 330 428 440	32		0634418523488
+Trader Joe's Fruity Jellies Kettle Cooked Soft Gummy Candy	324	0	82.4	0	64.7			0	4	300 330 331 440	34		00908016	piece:8.5
+Albanese Gummi Bears	312	3.1	71.9	0	43.8	0	0	62	4	102 110 129 133 330 428 440	32		0634418523488	bear:3.6
 Better Sour Tropical Sour Gummy	143	0	32.1	0	10.7	21.4	0	143	4	296 330 331 440	28		0850064944280
-Life Savers Gummies	321	3.6	75	0	75	0	0	0	4	102 129 133 330 428 903 905 905a	28		0019000083425
-Haribo Twin Snakes Gummies	379	6.9	82.8	0	44.8			17	4	102 129 133 296 330 334 428 901 903	29		0042238377554
-Albanese Ultimate 8 flavor gummi bears	312	3.1	68.8	0	40.6			47	4	100 270 330 428 440	32		0634418524805
+Life Savers Gummies	321	3.6	75	0	75	0	0	0	4	102 129 133 330 428 903 905 905a	28		0019000083425	piece:4
+Haribo Twin Snakes Gummies	379	6.9	82.8	0	44.8			17	4	102 129 133 296 330 334 428 901 903	29		0042238377554	piece:9.7
+Albanese Ultimate 8 flavor gummi bears	312	3.1	68.8	0	40.6			47	4	100 270 330 428 440	32		0634418524805	piece:3.6
 Nerds Gummy Clusters Fruits	343	2.3	82	0.5	70		0.1		4	296 330 331 428 434	100		1230000131056
 Solely Mango & Orange Fruit Gummies	300	0	70	0	35	0	0	0	4		20		0850023073013
-Black Forest Gummy Bears	323	3.2	74.2	0	48.4			113	4	330 331 428 440	31		0041420080944
+Black Forest Gummy Bears	323	3.2	74.2	0	48.4			113	4	330 331 428 440	31		0041420080944	piece:3.1
 Trident Pineapple twist sugar free chewing gum	263	0	52.6	0	52.6		0	0	4	321 322 420 421 422 950 951 967	2		0012546011587
 Vegobears Santa Monica Fruity Gummy Bears	318	0	81.8	0	63.6	0	0	250	4	330 440 903			0810475030415
-Mentos Fresh Mint Gum	250	0	75	0	0			0	4	133 322 414 415 420 421 422 466 903 950 951 955 965 967	2		0073390026615
+Mentos Fresh Mint Gum	250	0	75	0	0			0	4	133 322 414 415 420 421 422 466 903 950 951 955 965 967	2		0073390026615	piece:2
 Trident gum mint bliss 1x18 pc	294	0	58.8	0	0			0	4	132 321 322 420 421 422 950 951 967	2		0012546001939
 Trident gum, watermelon twist, sugar free	294	0	58.8	0	0		0	0	4	129 321 322 420 421 422 950 951 967	2		0012546615952
-Wrigley Sugarfree bubblemint gum, bubblemint	167	0	66.7	0	0			0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014757
+Wrigley Sugarfree bubblemint gum, bubblemint	167	0	66.7	0	0			0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014757	piece:1.5
 Amos Peeleerz Gummy lychee	320	2.8	98.4	0.4	54.4		0.4		-				6936756294797
-White peppermint gum	250	0	100	0	0		0	0	4	133 321 322 420 500 903 950 951 967	2		0022000019448
-Honest Organic Gummies	333	0	80	0	56.7	3.3		83	4	160b 330 440 903	30		0010700859181
-Skittles Gummies Fuegos	323	3.2	77.4	0	67.7			48	-		31		0022000331656
+White peppermint gum	250	0	100	0	0		0	0	4	133 321 322 420 500 903 950 951 967	2		0022000019448	piece:2
+Honest Organic Gummies	333	0	80	0	56.7	3.3		83	4	160b 330 440 903	30		0010700859181	piece:2
+Skittles Gummies Fuegos	323	3.2	77.4	0	67.7			48	-		31		0022000331656	piece:2.6
 Airwaves 46 Piece Chewing Gum Pot	142	0	59.3	0	0		0	0	4	133 160a 170 171 320 322 420 422 903 950 951 953 962 965			4009900426039
 Rowntree's Fruit Gums	343	0.1	83.1	0.2	46.7	1.5	0.2	94	4	100 141 160a 163 270 296 330 331 414 903	100		8445290019530
 Campbell's Chunky Spicy Chicken And Sausage Gumbo	60	2.4	8	2	2	0.8	0.6	268	4	160c 250 330	250	1	0063211283822
@@ -78,12 +78,12 @@ Western Family Gummy mix	350	5	77.5	0	55		0	50	4	102 110 129 133 171 270 296 297
 Skittles Sours gummy candy imported from canada	399	0	92.5	3.8	70	0	3.8	0	4	1400 330 331 903	40		0058496896584
 Carnaby Sweet Gummy Rings	350	7.5	77.5	0	60	0	0	12	4	110 129 133 330 428 903	40		0057800869139
 Carnaby Sweet Gummy Worms	325	2.5	77.5	0	50	0	0	25	4	110 129 330 428 903	40		0057800848004
-Compliments Gummy Bears	333	7.1	78.6	0	50			12	4	100 140 160c 163 330 428 903	42		0055742555639
+Compliments Gummy Bears	333	7.1	78.6	0	50			12	4	100 140 160c 163 330 428 903	42		0055742555639	morceaux:3.2
 Compliments Gummy Treats	333	7.1	78.6	0	50	0	0	12	4	100 133 141 150c 163 330 428 440 903	42		0055742555578
 Compliments Sour Gummy Worms	350	2.5	82.5	0	50	0	0	25	4	100 133 160c 163 296 330 428 903	40		0055742555592
-Frank Gummy Bears	325	2.5	80	0	45			38	4	102 129 133 270 325 330 428 903	40		0778367600446
-Fruitee Gummee Sour Gummy Suckers	325	5	77.5	0	57.5			12	4	102 110 129 133 296 330 334 422 428	40		0667888033447
-Fruitee Gummee Sour Peach Slices	375	7.5	87.5	0	55			25	4	102 129 296 330 334 420 428 440	40		0667888033829
+Frank Gummy Bears	325	2.5	80	0	45			38	4	102 129 133 270 325 330 428 903	40		0778367600446	piece:2.9
+Fruitee Gummee Sour Gummy Suckers	325	5	77.5	0	57.5			12	4	102 110 129 133 296 330 334 422 428	40		0667888033447	piece:5
+Fruitee Gummee Sour Peach Slices	375	7.5	87.5	0	55			25	4	102 129 296 330 334 420 428 440	40		0667888033829	pc:5
 Go Bio! Organic Sour Fruit Gummies	350	0	80	0	65	5	0	82	4	100 296 330 331 440	40		0687789217012
 Jolly Rancher Gummies	333	0	83.3	0	60	0	0	108	4	102 110 129 133 296 331 903 905 905a	60		0066259043861
 Jolly Rancher Tropical Sours Gummies	333	0	82.1	0	61.5	0	0	103	4	102 110 129 296 331 334	39		0066259044059
@@ -98,10 +98,10 @@ Realjuicee Assorted Jumbo Gums	333	0	83.3	0	50	0	0	24	4	102	42		0055653381396
 Reign Energy White Gummy Bear Energy Drink	2	0	0.6	0	0	0	0	40	4	202 211 330 331 641 950 955	473	1	0815154021746
 Sweet Shoppe Gummy Bears	300	5	72.5	0	50				4	102 110 129 133 296 330 422 428 903	40		0667888021529
 Sweet Shoppe Gummy Worms	300	5	72.5	0	50	0	0	0	4	102 110 129 133 296 330 422 428 903	40		0667888021536
-Sweet Shoppe Sour Gummy Cherries	325	5	77.5	0	57.5	0	0	25	4	102 129 133 296 330 334 422 428	40		0667888291342
+Sweet Shoppe Sour Gummy Cherries	325	5	77.5	0	57.5	0	0	25	4	102 129 133 296 330 334 422 428	40		0667888291342	piece:8
 Tiniz Gummy Rope	362	3.5	88.5	0	80.8	0	0	0	4	296 422 428	26		0060631921655
-Circle K Gummy Bears	350	7.5	80	0	47.5		0	0	4	102 129 133 330 428 901 903	40		0194283550571
-Compliments Gummie worms	275	5	65	0	50			12	4		40		0055742562149
+Circle K Gummy Bears	350	7.5	80	0	47.5		0	0	4	102 129 133 330 428 901 903	40		0194283550571	piece:2.5
+Compliments Gummie worms	275	5	65	0	50			12	4		40		0055742562149	piece:10
 Cottage Country English Wine Gums	333	4	77	0	47	0.2	0	1	4	100 153 160c 270 296 330 428	100		0679079497501
 Cottage Country Gummy Worms	325	2.5	80	0	40	0	0	38	4	102 110 129 133 270 325 330 428 903	40		0679079492438
 Cottage Country Sour Gummy Bears	300	3.3	70	0	46.7	0	0	33	4	270 297 330 428 440	30		0679079490434
@@ -121,23 +121,23 @@ Lady Sarah Sour Gummy Wigglers	357	4.8	85.7	0	52.4	0	0	12	4	102 129 133 171 270 
 Lady Sarah Wine Gums	357	4.8	83.3	0	52.4	0	0	12	4	141 152 260 296 330 428 903	42		0063517231534
 Real Fruit Mini Medley Gummies	350	0	82.5	0	47.5	0	0	112	4	330 331 903	40		0055653220039
 Realfruit Citrus Burst Sour Gummies	310	0	81	0	50	0	0	83	4	160b 297 330 331	42		0055653239109
-Skittles Sour Gummies	350	2.5	82.5	0	65		0	10	4	102 110 129 133 270 296 297 327 330 428	40		0058496463458
+Skittles Sour Gummies	350	2.5	82.5	0	65		0	10	4	102 110 129 133 270 296 297 327 330 428	40		0058496463458	piece:2
 Sélection Intermarché Gummy Worms Selection	350	2.5	87.5	0	50		0		4	102 110 129 133 296 330 422 428 903			0059749970426
-Wrigley's Hubba Bubba Max Outrageous Original Bubble Gum	312	0	75	0	62.5				4	129 322 422 950 951	8		0064900000881
+Wrigley's Hubba Bubba Max Outrageous Original Bubble Gum	312	0	75	0	62.5				4	129 322 422 950 951	8		0064900000881	morceau:8
 Jolly rancher gummies 2in1	333	0	82.1	0	59		0	115	4	296 903			0066259043762
 Kunna Young coconut gummies	385	0	93.3	0	40	3.3	0	40			30		8858956503784
 Warheads Lil' Worms Gummy Candy Chews 99g	367	3.3	83.3	0	53.3		0	0	4	102 110 129 133 171 270 330 428			0032134210420
-Cheery Chews Gummy Rush Atomic Peaches	323	6.2	76	0	53	0	0	20	4	100 160a 163 330 428	10		0628235190008
-Shaq a vicious xl gummies	344	0	84.4	0	62.5			94	4	102 129 133 296 330 331	32		0010700530066
-Bucked Up White Gummy Energy Drink	1	0	0.3	0	0	0	0	14	4	211 330 331 334	355	1	0810131952143
+Cheery Chews Gummy Rush Atomic Peaches	323	6.2	76	0	53	0	0	20	4	100 160a 163 330 428	10		0628235190008	pieces:10
+Shaq a vicious xl gummies	344	0	84.4	0	62.5			94	4	102 129 133 296 330 331	32		0010700530066	piece:10.7
+Bucked Up White Gummy Energy Drink	1	0	0.3	0	0	0	0	14	4	211 330 331 334	355	1	0810131952143	can:355
 Free Soul Apple Cider Vinegar Gummies With Added B12 And Folic Acid	0	0	0	0				167	4	260 330 440	6		0793869166511
-Marcus World Of Snacks Sour Gummy Mix	325	5	77.5	0	55	0	0	38	4	102 110 129 133 171 296 330 428	40		0064777413845
+Marcus World Of Snacks Sour Gummy Mix	325	5	77.5	0	55	0	0	38	4	102 110 129 133 171 296 330 428	40		0064777413845	cup:160
 Peelerz Mango Gummy Candy	333	2.4	78.6	0	54.8	0	0	71	4	102 110 171 296 330 331 407 420 422 428 440 903	42		02641113
 Jolly Ranchers Gummies	333	0	82.1	0	61.5	0	0	103	4	102 129 133 270 296 327 331 334			0066259044035
-Simply Gummies - Peach and Raspberry	320	0	84	0	48	28	0	0	4		25		0852466006665
-Sweet Shoppe Gummy soft drinks	333	8.3	75	0	52.8	0	0	0	4	102 110 129 133 171 296 330 331 422 428 440 903	36		0667888409075
-Very Beeey Jolly rancher, gummy’s	333	0	83.3	0	60			117	4	129 133 296 331 903 905 905a	30		0010700859051
-Amos Peelable Mango Gummies	333	2.4	78.6	0	54.8		0	71	4	102 110 171 296 330 331 407 420 422 428 440 903	42		0667888590582
+Simply Gummies - Peach and Raspberry	320	0	84	0	48	28	0	0	4		25		0852466006665	plece:2.3
+Sweet Shoppe Gummy soft drinks	333	8.3	75	0	52.8	0	0	0	4	102 110 129 133 171 296 330 331 422 428 440 903	36		0667888409075	piece:6
+Very Beeey Jolly rancher, gummy’s	333	0	83.3	0	60			117	4	129 133 296 331 903 905 905a	30		0010700859051	piece:4.3
+Amos Peelable Mango Gummies	333	2.4	78.6	0	54.8		0	71	4	102 110 171 296 330 331 407 420 422 428 440 903	42		0667888590582	piece:7
 Apple cider vinegar gummies	325	0	75	0	45	0	0	212	4	296 330 331 440	40		0627987249637
 Carnaby Sweet Mixed Gummies	350	7.5	80	0	55		0	0	4	129 133 150c 330 428 903			0057800107477
 Jolly Rancher Misfits Gummies Lemonade	333	0	83.3	0	61.9		0	95	4	102 129 296 330			0066259043960
@@ -146,39 +146,39 @@ Misfits gummies	333	0	82.1	0	59	0	0	103	4	296 331 903 905 905a			0066259043847
 Probiotic Gummies	0	0	0	0	0	0	0	0	4	160b 175 330 331 440			0027917000947
 Albanese Gummi Worms	290	3.2	71	0	41.9		0	48	-				0634418515537
 Bonbons gummies sour mix	308	2.5	75	0	52.5		0		-				0628250516104
-Carnaby Sweet Carnaby Gummy Fish	300	5	72.5	0	50	0	0	0	-		40		0057800869153
+Carnaby Sweet Carnaby Gummy Fish	300	5	72.5	0	50	0	0	0	-		40		0057800869153	piece:5.7
 Chewing gum Excel menthe	5	0	2	0	0		0	0	4	420 421 950 967			0064900431562
 Mentos Pure Fresh Gum	200	0	50	0	50	0	0	0	-				0073390011277
-Selection Gummy Worms	300	5	70	0	47.5			0	-		40		0059749995214
-Jolly Rancher’s Gummies Original	333	0	82.1	0	59	0	0	103	4	102 110 129 133 296 903 905 905a	39		0066259044196
-Nerds Gummy Cluster	341	2.4	82.4	0	70.6	0	0	141	4	102 110 129 132 133 171 296 330 331 428 903	85		0079200066529
+Selection Gummy Worms	300	5	70	0	47.5			0	-		40		0059749995214	piece:10
+Jolly Rancher’s Gummies Original	333	0	82.1	0	59	0	0	103	4	102 110 129 133 296 903 905 905a	39		0066259044196	piece:4.3
+Nerds Gummy Cluster	341	2.4	82.4	0	70.6	0	0	141	4	102 110 129 132 133 171 296 330 331 428 903	85		0079200066529	pouch:85
 Twizzler Gummies	308	5.1	74.4	0	61.5		0	77	4	102 110 129 133 330 331 428 903			0056600809550
-Haribo Goldbears Gummy Bears	350	7.5	77.5	0	45	0	0	0	-		40		4001686344965
-Haribo Sweet & Sour Reindeer Gummy Candies	325	7.5	77.5	0	45	0	0	0	-		40		4001686005019
-Trader Joe's Peas and Carrots Sour Gummy Candy	357	0	89.3	0	64.3	0	0	89	4	270 330 331 414 440	28		00769501
+Haribo Goldbears Gummy Bears	350	7.5	77.5	0	45	0	0	0	-		40		4001686344965	piece:2.4
+Haribo Sweet & Sour Reindeer Gummy Candies	325	7.5	77.5	0	45	0	0	0	-		40		4001686005019	piece:4.4
+Trader Joe's Peas and Carrots Sour Gummy Candy	357	0	89.3	0	64.3	0	0	89	4	270 330 331 414 440	28		00769501	package:84.8
 Campbells Chunky Chicken and sausage gumbo	60	2.4	8	2	2	0.8	0.8	260	-				0063211162332
 Dubble Bubble Bubble Gum	333	0	88.9	0	66.7		0	0	-				0059642003511
 Gummy	350	5	80	0	2.5	0	0		-				0771047597081
 Gummy bears oursons gélatine	385	5.1	69.2	10.3	43.6	0	6.4	77	-				0057800846871
-Huer Hero Probiotic Gummies	320	6.7	72	0	50.7	0	0	33	-		75		0771047599931
-Huer Super Mix Gummies	350	7.5	77.5	0	52.5	0	0	25	-		40		0771047004909
-Huer Super Mix Sour Gummies	350	7.5	82.5	0	67.5	0	0	100	-		40		0771047004916
-Katie’s Sparkly Sour Gummies	343	0	82.9	0	60			14	-		35		0850074597018
+Huer Hero Probiotic Gummies	320	6.7	72	0	50.7	0	0	33	-		75		0771047599931	bag:75
+Huer Super Mix Gummies	350	7.5	77.5	0	52.5	0	0	25	-		40		0771047004909	piece:4.4
+Huer Super Mix Sour Gummies	350	7.5	82.5	0	67.5	0	0	100	-		40		0771047004916	piece:5.7
+Katie’s Sparkly Sour Gummies	343	0	82.9	0	60			14	-		35		0850074597018	bag:140
 Mixed gummies	300	5	72.5	0	50	0	0		-				0057800846864
-NutriFit Symbiotic - Dragon Gummy, High Stim Pre Workout	0	0	0	0					-		19		0850024742338
+NutriFit Symbiotic - Dragon Gummy, High Stim Pre Workout	0	0	0	0					-		19		0850024742338	scoop:19
 QQ Gummy Candy Cola flavor	300	5	75	0	50	0	0	0	-				6920952712254
 Skittles Gummies Berry	325	0	80	0	65		0		-				0058496460884
 Sour Gummy	350	7.5	82.5	0	67.5	0	0	12	-				0771047943963
 Western Family Sour gummy mix	350	5	82.5	0	2.5	0	0		-				0062639368005
-Hershey's Jolly rancher gummies sours	333	0	84.6	0	61.5	0	0	103	-		39		0066259044042
-Starburst Starbust Gummies	325	2.5	77.5	0	65	0	0	12	-		40		0058496469436
-Twizzlers Orange Cream Pop Gummies	333	0	82.1	0	59	0	0	103	-		39		0056600793903
-Cherry Chews Gummy Rush Sour Green Apple Crunchers	340	4	80	0	70	0	0	0	-		50		0628235199193
-Gumperts Corn Starch	350	0	90	0					-		10		0021817048962
-Haribo Happy Cola Gummy’s	362	7.2	79.7	0	43.5	0	0	0	-		14		4001686257142
-Sweet Shape Sour Gummy	325	5	77.5	0	57.5	0	0	12	-		40		0667222033447
+Hershey's Jolly rancher gummies sours	333	0	84.6	0	61.5	0	0	103	-		39		0066259044042	piece:3.5
+Starburst Starbust Gummies	325	2.5	77.5	0	65	0	0	12	-		40		0058496469436	morceaux:4
+Twizzlers Orange Cream Pop Gummies	333	0	82.1	0	59	0	0	103	-		39		0056600793903	piece:4.3
+Cherry Chews Gummy Rush Sour Green Apple Crunchers	340	4	80	0	70	0	0	0	-		50		0628235199193	morceaux:2
+Gumperts Corn Starch	350	0	90	0					-		10		0021817048962	tsp:3.3
+Haribo Happy Cola Gummy’s	362	7.2	79.7	0	43.5	0	0	0	-		14		4001686257142	mini pack:13.8
+Sweet Shape Sour Gummy	325	5	77.5	0	57.5	0	0	12	-		40		0667222033447	piece:5
 Una Cororo Gummy Strawberry Flavor	275	0	70	0		0	0	10	-		40		4902750782419
-Zehrs Wine Gums	286	4.8	66.7	0	45.2	0	0	10	-		42		0064777129234
+Zehrs Wine Gums	286	4.8	66.7	0	45.2	0	0	10	-		42		0064777129234	piece:4.7
 Bubble gum pop shop	51	0	12.7	0	12.7	0	0	0	-				0180009003766
 Gummy bears	350	7.5	82.5	0	67.5	0	0		-				0771047943925
 Hair, Nails & Skin gummies	0	0	0	0	0	0	0	0	-				0661600005590
@@ -191,62 +191,62 @@ Campbell's Chicken and Sausage Gumbo	125	5.8	18.3	2.9	2.9	1.2	0.8	371	4	250 270 
 Maynards Bassets Wine gums	329	4.8	76	0.2	57		0.2	12	4	100 153 160c 161b 163 260 296 428 903			7622210654175
 4d Peach burst fruit gummy	312	6.2	68.8	0	50	0	0	31	4	102 110 171 296 330 331 422 428 440 903	32		0810051808278
 Albanese 12 Flavor Gummi Bears	312	3.1	68.8	0	43.8	0	0	62	4	102 110 129 133 330 428	32		0634418524508
-Amos Peelers Gummy Peach	400	3.3	86.7	3.3	60	0	0	33	4	129 296 330 331 407 422 428 440 903	30		0810051807530
-Amos Pineapple Fruit Gummy 4D	312	6.2	68.8	0	50			31	4	102 133 171 296 330 331 406 422 428 440 903	32		0810051809633
-Bettergoods Sour Gummy Cockato	267	0	70	0	56.7			33	4	160c 296 325 330 350	30		0194346263530
-Blue Stripes Superfruit Gummies	310	3.4	75.9	0	65.5	3.4		0	1		29		0850021228941
+Amos Peelers Gummy Peach	400	3.3	86.7	3.3	60	0	0	33	4	129 296 330 331 407 422 428 440 903	30		0810051807530	piece:5
+Amos Pineapple Fruit Gummy 4D	312	6.2	68.8	0	50			31	4	102 133 171 296 330 331 406 422 428 440 903	32		0810051809633	piece:4
+Bettergoods Sour Gummy Cockato	267	0	70	0	56.7			33	4	160c 296 325 330 350	30		0194346263530	piece:10
+Blue Stripes Superfruit Gummies	310	3.4	75.9	0	65.5	3.4		0	1		29		0850021228941	piece:1.4
 Gruns Kids Super Food Green Gummies	267	0	80	0	46.7	26.7	0	0			15		0850064220216
 Haribo Goldbears Gummi Candy	368	7	77.2	0	47.4			26	4	102 129 133 330 428 901 903	57		0042238301832
 Haribo Twin snakes sweet sour gummy candy	343	6.9	77	0	46		0	28	4	102 129 133 296 330 334 428 901 903	100		0042238340930
-Hello Kitty Sour Gummy Treats	333	3.3	83.3	0	60	0	0	67	4	110 129 133 297 330 334 420 428 440	30		0655956024879
-Skittles gummys	321	0	82.1	0	64.3				4	133 903	28		0022000287311
+Hello Kitty Sour Gummy Treats	333	3.3	83.3	0	60	0	0	67	4	110 129 133 297 330 334 420 428 440	30		0655956024879	plece:5
+Skittles gummys	321	0	82.1	0	64.3				4	133 903	28		0022000287311	piece:2
 Swizzels Squashies Drumstick Raspberry & Milk Flavour Gums	356	3.4	84	0.2	63				4	330 331 428	14		5010478368149
 Trader Joes Strawberry Fields Gummy Candy	303	0	78.8	0	63.6	0	0	0	4	270 330 331 903	33		00798778
-Canel’s Jarritos Gummies	364	6.1	81.8	0	57.6		0	45	4	296 330 331 428 440 903 905 905a	33		0018804059315
-Raindrops Mini Gummy Pizza, Gummy	325	5	77.5	0	52.5		0		4	133 270 330 420 428 440 901 903	40		0630855122000
-Trader Joe's Beary Tiny Gummies	333	3.3	76.7	0	63.3			0	4	330 428 903	30		00636681
-Trader Joe's Spring Gummies	367	0	93.3	0	70			67	4	330 331 903	30		00713429
-Haribo Starmix Gummi Candy	333	6.7	76.7	0	40	3.3		0	4	102 129 133 150c 296 330 334 428 901 903	30		0042238722149
+Canel’s Jarritos Gummies	364	6.1	81.8	0	57.6		0	45	4	296 330 331 428 440 903 905 905a	33		0018804059315	piece:4.7
+Raindrops Mini Gummy Pizza, Gummy	325	5	77.5	0	52.5		0		4	133 270 330 420 428 440 901 903	40		0630855122000	mini pizza:40
+Trader Joe's Beary Tiny Gummies	333	3.3	76.7	0	63.3			0	4	330 428 903	30		00636681	piece:1
+Trader Joe's Spring Gummies	367	0	93.3	0	70			67	4	330 331 903	30		00713429	piece:5
+Haribo Starmix Gummi Candy	333	6.7	76.7	0	40	3.3		0	4	102 129 133 150c 296 330 334 428 901 903	30		0042238722149	tbsp:15
 Mentos Fresh Mint Chewing Gum	250	0	75	0	0			0	4	133 322 414 415 420 421 422 466 903 950 951 955 965 967	1		0073390013936
-Zatarain's Gumbo Mix	320	8	72	0	0	4	0	3000	3		25		0071429091016
+Zatarain's Gumbo Mix	320	8	72	0	0	4	0	3000	3		25		0071429091016	tbsp:12.5
 Trident Gum, Dragonfruit, Sugar Free	263	0	52.6	0	0		0	0	4	129 321 322 420 421 422 950 951 955 967	2		0012546012560
 Dominion Gourmet Gummy Candy	344	0.7	83	0.5	59	0.5	0.1	100	4	296 330			4088600226927
-Haribo Gummi Candy, Raspbeeries	379	3.4	89.7	0	75.9	3.4		0	4	129 150c 330 406 903	29		0042238705135
-Nerds Needs Gummy Clusters	333	3.3	83.3	0	70	0	0	133	4	120 129 132 133 296 330 331 414 428 903	30		0079200084141
+Haribo Gummi Candy, Raspbeeries	379	3.4	89.7	0	75.9	3.4		0	4	129 150c 330 406 903	29		0042238705135	piece:4.1
+Nerds Needs Gummy Clusters	333	3.3	83.3	0	70	0	0	133	4	120 129 132 133 296 330 331 414 428 903	30		0079200084141	piece:1.9
 Peelerz Blue Raspberry Gummies	333	0	76.7	0	60	0	0	83	4	296 330 331 406 422 428 440 452 903	30		0810179086053
 Albanese Zero Sugar Gummy Bears	187	6.2	62.4	0	0	0	0	47	4	102 110 129 133 270 330 428 440 951 965	20		0634418523549
 Mary Ruth's Organic Women's Multivitamin Gummies	286	0	71.4	0	71.4			143	4	330 331 440 903	14		0810104620307
-Mentos Spearmint Sugarfree Gum	250	0	75	0	0			0	4	133 321 322 414 415 420 421 422 466 903 950 951 965 967	2		0073390026622
-Nerds Cherry lemonade, gummy clusters	333	0	83.3	0	70			67	-		30		0079200088125
-Wrigley's Juicy Fruit Original Chewing Gum	250	0	100	0	0			0	4	102 171 321 322 420 421 903 950 951 965 967	2		0022000111128
+Mentos Spearmint Sugarfree Gum	250	0	75	0	0			0	4	133 321 322 414 415 420 421 422 466 903 950 951 965 967	2		0073390026622	piece:2
+Nerds Cherry lemonade, gummy clusters	333	0	83.3	0	70			67	-		30		0079200088125	piece:1.8
+Wrigley's Juicy Fruit Original Chewing Gum	250	0	100	0	0			0	4	102 171 321 322 420 421 903 950 951 965 967	2		0022000111128	piece:2
 YumEarth Gummy Bears	303	5.1	75.8	0	60.6	0	0	0	4	330 428 903	20		0810165015012
-Albanese Gummi Candy	312	6.2	68.8	0	43.8			47	4	270 428 440	32		0634418525734
-Black Forest Organic Gummy Forest Friends	333	3.3	76.7	0	50			17	-		30		0041420090738
-Haribo Sour gold-bears gummi candy	348	6.5	77.4	0	51.6			48	4	102 129 133 296 330 350 428 903	31		0042238312371
-REIGN Total Body Fuel Sour Gummy Worm	2	0	3	0				200	4	202 211 329 330 334 641 950 955	100		0815154025973
-Simply Gum Ginger Natural Gum	400	0	100	0	100	0.1	0	0	3		1		0852466006146
-Spring Valley Magnesium Gummy	286	0	57.1	0	42.9				4		7		0194346188475
-Tony Chachere's Creole Of Opelousas Tony Chachere's Creole Gumbo dinner mix	350	10	75	0	5	5	0	1950	4	150a 627 631	245		0071998003502
-Trolli Gummi candy	310	3.4	75.9	0	44.8	0	0	138	4	129 133 171 270 297 325 327 330 331 428	29		0041420016257
-Trolli Sour Gummi Candy Trees	323	3.2	77.4	0	45.2		0	98	4	102 110 129 133 171 270 297 325 327 330 331 428	31		0041420020810
-Wrigley's Orbit Bubblemint sugarfree gum, bubblemint	167	0	66.7	0	0		0	0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014252
-Aldi Sour Gummy Worms	367	3.3	76.7	3.3	50	0		200	-		30		4069365522264
-Nerds Juicy Gummy Clusters 202g	321	0	78.6	0	64.3			89	4	102 129 133 296 330 331 414 428 440 903	28		0079200085391
-Spearmint gum	370	0	74.1	0	2	0		0	4	321 322 420 422 950 951	3		0022000168801
-Trader Joe's Strawberry Mini Mochi Gummie	333	0	70	6.7	40	0	3.3	50	-		30		00788823
-Life Savers Gummies Fruit Rings	312	3.1	78.1	0	65.6			0	-		32		0022000302991
+Albanese Gummi Candy	312	6.2	68.8	0	43.8			47	4	270 428 440	32		0634418525734	piece:3.6
+Black Forest Organic Gummy Forest Friends	333	3.3	76.7	0	50			17	-		30		0041420090738	piece:3.3
+Haribo Sour gold-bears gummi candy	348	6.5	77.4	0	51.6			48	4	102 129 133 296 330 350 428 903	31		0042238312371	piece:2.6
+REIGN Total Body Fuel Sour Gummy Worm	2	0	3	0				200	4	202 211 329 330 334 641 950 955	100		0815154025973	can:100
+Simply Gum Ginger Natural Gum	400	0	100	0	100	0.1	0	0	3		1		0852466006146	mint:1
+Spring Valley Magnesium Gummy	286	0	57.1	0	42.9				4		7		0194346188475	gummy:3.5
+Tony Chachere's Creole Of Opelousas Tony Chachere's Creole Gumbo dinner mix	350	10	75	0	5	5	0	1950	4	150a 627 631	245		0071998003502	cup:245
+Trolli Gummi candy	310	3.4	75.9	0	44.8	0	0	138	4	129 133 171 270 297 325 327 330 331 428	29		0041420016257	piece:4.1
+Trolli Sour Gummi Candy Trees	323	3.2	77.4	0	45.2		0	98	4	102 110 129 133 171 270 297 325 327 330 331 428	31		0041420020810	piece:2.8
+Wrigley's Orbit Bubblemint sugarfree gum, bubblemint	167	0	66.7	0	0		0	0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014252	piece:1.5
+Aldi Sour Gummy Worms	367	3.3	76.7	3.3	50	0		200	-		30		4069365522264	piece:5
+Nerds Juicy Gummy Clusters 202g	321	0	78.6	0	64.3			89	4	102 129 133 296 330 331 414 428 440 903	28		0079200085391	piece:4.7
+Spearmint gum	370	0	74.1	0	2	0		0	4	321 322 420 422 950 951	3		0022000168801	stick:2.7
+Trader Joe's Strawberry Mini Mochi Gummie	333	0	70	6.7	40	0	3.3	50	-		30		00788823	plece:2
+Life Savers Gummies Fruit Rings	312	3.1	78.1	0	65.6			0	-		32		0022000302991	piece:4.6
 Turmeric gummies	50	0	12	0	10		0	0	4	330 331 440			0850184008404
-Starburst, gummi bursts	325	5	77.5	0	55	0	0	62	4	102 129 330 331 428 440	40		0040000162643
-Digestive Advantage Daily Probiotics Gummies	333	0	83.3	0	50				4	270 330 428 440	6		0020525996237
-Yum Earth Organic Gummy Fruits	353	0	84.7	0	63.5	0	0	212	4	330 440 903	14		0810165016996
+Starburst, gummi bursts	325	5	77.5	0	55	0	0	62	4	102 129 330 331 428 440	40		0040000162643	piece:4.4
+Digestive Advantage Daily Probiotics Gummies	333	0	83.3	0	50				4	270 330 428 440	6		0020525996237	gummy:3
+Yum Earth Organic Gummy Fruits	353	0	84.7	0	63.5	0	0	212	4	330 440 903	14		0810165016996	snack pack:14.2
 Amos Peelerz Gummy Raspberry	320	2.8	76.8	0.4	54.4		0.4		-				6936756281049
-DrYou Gummy	480	20	55	20	8.3		11.7	717	-		60		00720298
+DrYou Gummy	480	20	55	20	8.3		11.7	717	-		60		00720298	pack:60
 Focus gummies	100	0	25	0	15		0	50	4	330 331 440 903			0850037549009
 Gummi Peach Rings	300	3.3	73.3	0	50		0	50	-				0634418523839
-Joyride Frosted Gummy Bears	276	3.4	75.9	0	24.1	17.2		69	-		29		0844911009604
+Joyride Frosted Gummy Bears	276	3.4	75.9	0	24.1	17.2		69	-		29		0844911009604	piece:2.2
 Mentos Sour Gum	250	0	50	0	50		0	0	-				0073390015121
-Snak Club Tajin chili & lime gummy bears	357	0	85.7	0	50			1000	-		28		0087076359065
-Jolly Rancher Gummies Sour	344	0	84.4	0	62.5			109	-		32		0010700557100
+Snak Club Tajin chili & lime gummy bears	357	0	85.7	0	50			1000	-		28		0087076359065	pack:28
+Jolly Rancher Gummies Sour	344	0	84.4	0	62.5			109	-		32		0010700557100	piece:3.6
 Nutty & Fruity Fizzy Soda Gummy Rings	353	7	81.1	0	45.9	0	0	0	-		28		0810155480394
 qq Gummibonbon	321	5.3	75	0	52		0	0	-				6931958021714
 Brynild Gummies 57g Bazooka roja	358	3.6	84	0.8	54		0.3	12	4	133 171 202 428			5011053022272
@@ -256,13 +256,13 @@ Milliways Mighty mint natural gum	175	0	72	0	0		0	0	4	414 422 572 903 967			9618
 Aldi Wine Gums	335	0	83.2	0.2	55.3	0	0.2	280		270			4088600540399
 Gravity Chewing Gum	148	0	62	0	0		0	72	4	414 420 500 903 950 953			5060057801192
 Roshen Yummi Gummi	326	6.6	75	0.1	60			20	-				4823077636394
-Kasugai Muscat Gummy Candy	300	3.3	73.3	0	53.3	0	0	17	4	296 322 330 420 428 440 475	40		4901326040137
-Maynards Bassetts Wine Gums Sweets Bag	325	4.6	75	0.4	58.3		0.4		4	100 153 160c 161b 163 260 296 330 428 903	24		7622300700218
-7 Select 7S Gummi blue sharks 7 oz	100	2	22	0	12	0	0	0	4	133 171 330 420	100		0052548730888
+Kasugai Muscat Gummy Candy	300	3.3	73.3	0	53.3	0	0	17	4	296 322 330 420 428 440 475	40		4901326040137	piece:5
+Maynards Bassetts Wine Gums Sweets Bag	325	4.6	75	0.4	58.3		0.4		4	100 153 160c 161b 163 260 296 330 428 903	24		7622300700218	sweet:6
+7 Select 7S Gummi blue sharks 7 oz	100	2	22	0	12	0	0	0	4	133 171 330 420	100		0052548730888	piece:14.3
 Haribo Fizzy strawberry flavour gums	344	0.6	86	0.5	56		0.1	76	4	296 330 350 420			5012035970444
 Kabaya Tough Gummies	320	8.4	73.8	0	53.7			49	4	150a 420 428 950 955	100		4901550271000
 Equate Multivitamins gummies	10	0	2	0	1.3	0	0	0	4	330 331 440 903			0681131284936
-Haribo Gummi candy	344	6.2	75	0	43.8			0	4	102 129 133 330 428 901 903	32		0042238300033
+Haribo Gummi candy	344	6.2	75	0	43.8			0	4	102 129 133 330 428 901 903	32		0042238300033	piece:6.4
 Nordstrom Rack Big Bag O’Happy Jumbo Gum & mini gumballs	300	0	85	0	85	0	0	0	4	129 133 1400 171 321 422 903	40		0811691037912
 Yumy Yumy Movie Mix gummy candy assorted flavors	344	3.1	81.2	0	46.9			16	4	102 110 127 129 171 296 330 334 420 428 471 901 903	32		0818480010606
 Campbell's Chicken Gumbo Condensed soup	70	2	12	2	2	0.8	0.5	671	4	621	120	1	0051000010810
@@ -270,7 +270,7 @@ Morinaga Hi-Chew Gum Grape	420	2	82	9	62	0	9	0	4	296 330 428 491	50		08739830000
 Push pop gummy roll	375	2.5	87.5	0	60	2.4	0	112	4	129 270 296 325 330 331 422	40		0041116255007
 Progresso Chicken & Sausage Gumbo	46	2.4	6.8	1	0.8	0.4	0.4	273	4	330	249		0041196914184
 Life Savers Gummies Sours	321	3.6	82.1	0	67.9		0	0	4	102 129 133 270 297 330 428	28		0019000170491
-Albanese Milk Chocolate Covered Gummi Bears	375	6.2	68.8	9.4	46.9		6.2	47	4	102 110 129 171 270 322 330 428	32		0634418527141
+Albanese Milk Chocolate Covered Gummi Bears	375	6.2	68.8	9.4	46.9		6.2	47	4	102 110 129 171 270 322 330 428	32		0634418527141	piece:6.4
 Albanese World's Best Gummies	312	3.1	68.8	0	43.8	0	0	62	4	129 133 330 428 440 903	32		0634418525932
 Amy's Gumbo	78	2.8	9.8	3	1	1.5	0.3	312	3		398		0042272030057
 Black Forest Juicy Burst Gummies	70	1	17	0	12	0	0	10	4	160a 296 330 331 428 440 903			0041420027765
@@ -279,63 +279,63 @@ Favorite Day Gummi Sharks	312	6.2	75	0	53.1	0	0	16	4	132 133 330 420 428 903	32	
 Glee Gum Bubblegum Natural Chewing Gum	5	0	1	0	1		0	0	4	330 414 902 903	1		0649815000104
 Great value Gummy worms	83	1.5	20.5	0	12.1	0	0	0	4	102 110 129 133 330 428 901 903	132		0194346374656
 Gurley’s Gummy bears	333	6.7	73.3	0	50	0	0	100	4	102 110 129 132 133 296 330 331 420 428 440 903	30		0077449506035
-Haribo Candy Cane Gummies	333	6.7	76.7	0					4	330 428 901	30		0042238780323
-Haribo Gummy Bears	333	6.7	76.7	0	46.7			17	4	102 129 133 330 428 901	30		0042238781467
-Jelly belly Lemon, Berry Blue, Very Cherry, Orange, Green Apple Flavored Gummies,	333	0	83.3	0	60		0	83	4	325 330 903	30		0071570012526
+Haribo Candy Cane Gummies	333	6.7	76.7	0					4	330 428 901	30		0042238780323	piece:6
+Haribo Gummy Bears	333	6.7	76.7	0	46.7			17	4	102 129 133 330 428 901	30		0042238781467	piece:2.3
+Jelly belly Lemon, Berry Blue, Very Cherry, Orange, Green Apple Flavored Gummies,	333	0	83.3	0	60		0	83	4	325 330 903	30		0071570012526	piece:5
 Joy burst Protein Soda Gummy Bear Sparkle	6	1.1	0.3	0	0	0	0	3	4	202 330 955	355	1	0687910008052
 Just Sweet Gummy Bacon And Eggs	333	6.7	76.7	0	56.7	0	0	33	4	160a 330 428 901 903	30		0855858512539
 Kasugai Peach Gummy Candy	333	3.3	73.3	0	53.3	0		0	4	296 322 330 331 420 428 440 475 903	30		0011152259895
 Lifesavers Gummies Collision S.S	321	3.6	75	0	64.3		0	0	4	102 133 330 428 903 905 905a			0022000014634
-Lifesavers Gummies Collisions	321	3.6	75	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000120304
+Lifesavers Gummies Collisions	321	3.6	75	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000120304	piece:4
 Nerds Gummy clustereds	333	0	83.3	0	70	0	0	150	4	129 133 296 330 331 414 428 903	30		0079200083731
 Nutty & Fruity Thai Mango Gummies	357	0	92.9	0	50	3.6	0	161	4	102 330 407 440	28		0819496028593
-Solely Mango Fruit Gummies	300	1.8	70	0	35	4.6	0	0	1		20		0850023073006
-Target Ice Cream Flavored Bubble Gum	357	0	85.7	0	71.4	0	0	0	4	102 129 133 171 321 422 903	7		0819893018234
+Solely Mango Fruit Gummies	300	1.8	70	0	35	4.6	0	0	1		20		0850023073006	pouch:20
+Target Ice Cream Flavored Bubble Gum	357	0	85.7	0	71.4	0	0	0	4	102 129 133 171 321 422 903	7		0819893018234	piece:7
 Trolli Sour Brite gummi bears	323	3.2	77.4	0	48.4		0	113	4	102 110 129 133 171 270 297 325 327 330 331 428			0041420042850
 Vena - No Worries Gummies	250	0	50	0	25	0	0	0	4	330 331 440	4		0810010832818
-Albanese Gummy Worms	290	3.2	71	0	41.9	0	0	48	4	102 110 129 133 330 428 440	31		0634418523617
-Amos Peelerz Gummy Orange	367	3.3	86.7	0	50			100	4	102 110 296 330 331 407 420 422 428 440 903	30		0810051805352
+Albanese Gummy Worms	290	3.2	71	0	41.9	0	0	48	4	102 110 129 133 330 428 440	31		0634418523617	pc:4.4
+Amos Peelerz Gummy Orange	367	3.3	86.7	0	50			100	4	102 110 296 330 331 407 420 422 428 440 903	30		0810051805352	piece:5
 Black Forest Gummy Warms	312	3.1	75	0	40.6	0	0	109	4	160a 330 331 428 903	43		0041420020018
-Black forest Strawberry, Apple, Orange, Lemon, Pineapple, Cherry Flavored Gummy	333	3.3	76.7	0	50		0	33	4	100 330 406 428 903	30		0041420053177
+Black forest Strawberry, Apple, Orange, Lemon, Pineapple, Cherry Flavored Gummy	333	3.3	76.7	0	50		0	33	4	100 330 406 428 903	30		0041420053177	piece:3.3
 Bob's Red Mill Premium Xanthan Gum	333	0	77.8	0	0	0	0	2556	4	415	9		0039978025555
-Eclipse Spearmint Sugarfree Gum	167	0	66.7	0	0	0	0	0	4	171 321 322 420 422 903 950 951 965	3		0022000013316
+Eclipse Spearmint Sugarfree Gum	167	0	66.7	0	0	0	0	0	4	171 321 322 420 422 903 950 951 965	3		0022000013316	piece:1.5
 Ferrara Candy Sour Brite Crawlers Minis Gummi Candy	316	3.5	75.4	0	47.4			0	4	102 110 129 133 171 270 297 325 327 330 331 428	57		0041420110993
-Haribo Hairbo gummy peaches--individually wrapped gummy candy	367	6.7	83.3	0	63.3		0	83	4	102 129 297 330 428	30		0042238380868
-Haribo Happy Cola Gummies	344	6.2	75	0	46.9	0	0	0	4	150c 330 428 901 903	32		0042238323643
-Haribo Of America Frogs Gummi Candy	333	6.7	80	0	56.7	3.3		0	4	102 133 330 428 901	30		0042238472556
-Haribo Twin Snakes, Gummi Candy	346	7.7	76.9	0	42.3		0	19	4	102 129 133 296 330 334 428 901	43		0042238340954
+Haribo Hairbo gummy peaches--individually wrapped gummy candy	367	6.7	83.3	0	63.3		0	83	4	102 129 297 330 428	30		0042238380868	piece:7.5
+Haribo Happy Cola Gummies	344	6.2	75	0	46.9	0	0	0	4	150c 330 428 901 903	32		0042238323643	piece:4
+Haribo Of America Frogs Gummi Candy	333	6.7	80	0	56.7	3.3		0	4	102 133 330 428 901	30		0042238472556	piece:5
+Haribo Twin Snakes, Gummi Candy	346	7.7	76.9	0	42.3		0	19	4	102 129 133 296 330 334 428 901	43		0042238340954	piece:8.6
 Island Snacks Gummy Bears Candy	296	3.7	74.1	0	44.4	0	0	0	4	102 110 129 133 330 420 428 440 903	28		0040129400084
-Juicy Drop Gummies Chewy Gummies and Sour Gel	345	3.4	79.3	0	51.7		0	17	4	129 1400 171 202 296 330 331 334 414 420 428 440	28		0041116011184
-Kasugai Kiwi Fruit Gummy Candy	325	5	75	0	52.5	0	0	25	4	102 133 296 322 330 420 428 440 475 903	40		4901326040359
-Lifesavers Gummies Candy	321	3.6	78.6	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000019233
-Pur Peppermint gum	357	0	71.4	0	0.1		0	0	4	306 414 422 903 967	3		0830028000931
-Pur Xylitol chewing gum	10	0	2	0	0	0	0	0	4	306 422 903 967	3		0830028000801
-Solely organic MANGO & GUAVA FRUIT GUMMIES	300	5	65	0	30	5	0	0	1		20		0856261006974
-Trader Joe's Beach Day! Gummy Candy	357	0	85.7	0	53.6	0	0	0	4	330 903	28		00742498
-Trader Joe's Fruity Gummy Candy	367	0	90	0	53.3	0	0	0	4	330 901	30		00701860
-Trolli, sour brite crawlers minis gummi candy	325	5	77.5	0	45			62	4	102 110 129 133 171 270 297 325 327 330 331 428	40		0041420110252
-Vegobears Venice Beach Sour Gummy Bears	321	0	82.1	0	67.9	0	0	232	4	270 330 440	28		0810475030545
-Albanese Sour 12 Flavor Gummi Bears	333	3.3	73.3	0	46.7			33	4	102 110 129 133 270 297 330 428 440	30		0634418523914
+Juicy Drop Gummies Chewy Gummies and Sour Gel	345	3.4	79.3	0	51.7		0	17	4	129 1400 171 202 296 330 331 334 414 420 428 440	28		0041116011184	gummies with gel:4.8
+Kasugai Kiwi Fruit Gummy Candy	325	5	75	0	52.5	0	0	25	4	102 133 296 322 330 420 428 440 475 903	40		4901326040359	piece:5
+Lifesavers Gummies Candy	321	3.6	78.6	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000019233	piece:4
+Pur Peppermint gum	357	0	71.4	0	0.1		0	0	4	306 414 422 903 967	3		0830028000931	piece:1.4
+Pur Xylitol chewing gum	10	0	2	0	0	0	0	0	4	306 422 903 967	3		0830028000801	piece:1.4
+Solely organic MANGO & GUAVA FRUIT GUMMIES	300	5	65	0	30	5	0	0	1		20		0856261006974	pouch:20
+Trader Joe's Beach Day! Gummy Candy	357	0	85.7	0	53.6	0	0	0	4	330 903	28		00742498	piece:4
+Trader Joe's Fruity Gummy Candy	367	0	90	0	53.3	0	0	0	4	330 901	30		00701860	piece:5
+Trolli, sour brite crawlers minis gummi candy	325	5	77.5	0	45			62	4	102 110 129 133 171 270 297 325 327 330 331 428	40		0041420110252	piece:2
+Vegobears Venice Beach Sour Gummy Bears	321	0	82.1	0	67.9	0	0	232	4	270 330 440	28		0810475030545	piece:2.3
+Albanese Sour 12 Flavor Gummi Bears	333	3.3	73.3	0	46.7			33	4	102 110 129 133 270 297 330 428 440	30		0634418523914	piece:3.8
 Cheery Chews Gummy Rush	302	7	73	0	48	0	0	20	4	330 428			0628235190039
 Cherry Chews Gummy Rush requins bleus	302	7	73	0	48	0	0	20	4	330 428			0628235190022
 Gummy Boo Bands Gummy Band Candy	333	6.7	73.3	0	46.7	0	0	67	4	102 133 171 202 296 330 331 420 428	15		0038252370794
-Haribo Gold Bears Gummi Candy	343	8.6	77.1	0	48.6			0	4	129 133 330 428 903	35		0042238301313
-Haribo Happy Cola Gummy Candy	344	6.2	75	0	46.9	0	0	0	4	330 428 903	32		0042238323100
-Lifesavers Life Savers Gummies 5 Flavor S.S	321	3.6	75	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000014641
-Mentos Sugarfree gum	157	0	62.9	0	0			314	4	322 420 421 422 452 466 903 950 951 955 965 967	3		0073390014650
-Palmer Candy Gummi Berries	100	1	24	0	24	0	0		4	129 132 133 330 331 428 553 903	30		0077232048988
-Wrigley's Bubblemint sugarfree gum, bubblemint	167	0	66.7	0	0			0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014795
+Haribo Gold Bears Gummi Candy	343	8.6	77.1	0	48.6			0	4	129 133 330 428 903	35		0042238301313	mini bag:11.7
+Haribo Happy Cola Gummy Candy	344	6.2	75	0	46.9	0	0	0	4	330 428 903	32		0042238323100	piece:4
+Lifesavers Life Savers Gummies 5 Flavor S.S	321	3.6	75	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000014641	piece:4
+Mentos Sugarfree gum	157	0	62.9	0	0			314	4	322 420 421 422 452 466 903 950 951 955 965 967	3		0073390014650	piece:1.1
+Palmer Candy Gummi Berries	100	1	24	0	24	0	0		4	129 132 133 330 331 428 553 903	30		0077232048988	piece:5
+Wrigley's Bubblemint sugarfree gum, bubblemint	167	0	66.7	0	0			0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014795	piece:1.5
 7 Select 7s Gummi sea creatures 7 oz	303	3	75.8	0	42.4	0	0	45	4	102 129 133 330 420 428 901 903			0052548722906
-7-Eleven 7s Sour neon gummy worms 7 oz	317	3.3	76.7	0	50	0	0	153	-		30		0052548730918
+7-Eleven 7s Sour neon gummy worms 7 oz	317	3.3	76.7	0	50	0	0	153	-		30		0052548730918	piece:5
 Clorets Gum	333	0	66.7	0	66.7			0	4	102 133 140 321 902 951	3		0012546030205
-Essential Everyday Gummi Worms Candy	290	3.2	71	0	41.9	0	0	48	4	102 129 133 330 331 428 903	31		0041303064535
+Essential Everyday Gummi Worms Candy	290	3.2	71	0	41.9	0	0	48	4	102 129 133 330 331 428 903	31		0041303064535	piece:4.4
 Frankford Candy Gummy Turtle Power Candy Pizza	361	5.6	83.3	0	55.6			42	4	102 110 129 296 330 331 406 420 428 903	36		0041376210310
 Haribo Of America Gold Bears Gummi Candy	333	7.7	76.9	0	48.7			26	4	102 129 133 330 428 903	39		0042238848283
-Kasugai Lychee Gummy Candy	300	3.3	73.3	0	53.3	0	0	17	4	322 330 420 428 440 475 903	30		0011152259871
-Perfetti Van Melle Wintergreen Sugarfree Gum with Green Tea Extract	250	0	75	0	0			0	4	133 322 414 415 420 421 422 466 903 950 951 965 967	2		0073390014636
+Kasugai Lychee Gummy Candy	300	3.3	73.3	0	53.3	0	0	17	4	322 330 420 428 440 475 903	30		0011152259871	piece:5
+Perfetti Van Melle Wintergreen Sugarfree Gum with Green Tea Extract	250	0	75	0	0			0	4	133 322 414 415 420 421 422 466 903 950 951 965 967	2		0073390014636	piece:2
 Teenage Mutant Ninja Turtles Gummy Turtle Power Candy Pizza	361	8.3	83.3	0	50			56	4	102 110 129 171 296 330 331 428 440	36		0041376210037
-7 Select 7s Gummi Peach Rings 7 oz	333	3.3	83.3	0	46.7	0	0	0	-		28		0052548730840
-7 Select 7s Gummi Watermelon Rings 7 Oz	321	3.6	78.6	0	50			0	4	129 171 330 420 428	28		0052548730833
+7 Select 7s Gummi Peach Rings 7 oz	333	3.3	83.3	0	46.7	0	0	0	-		28		0052548730840	piece:7
+7 Select 7s Gummi Watermelon Rings 7 Oz	321	3.6	78.6	0	50			0	4	129 171 330 420 428	28		0052548730833	piece:7
 Albanese 12 Flavor Mini Gummi Worms	290	3.3	70	0	43.3	0	0	33	4	102 110 129 133 330 428 440	30		0634418524515
 Albanese Gummie bear	290	3.2	71	0	41.9	0	0	48	4	102 110 129 133 330 428 440			0634418524669
 Ben's Original Steet Food, Gumbo With Andouille Sausage	94	2.7	12.5	3.5	0.8	0.8	0.6	227	4	160c 250 330	255		0054800425846
@@ -345,128 +345,128 @@ Great Value Xanthan Gum	0	0	0	0	0	0	0	0					0078742369488
 Gumeracha Pure Raw Honey	322	0.4	82	0	81		0	10			10		9348170004819
 Happy gummy bears	344	6.2	84.4	0	50		0	0	4	428			0858493005442
 Haribo Roulette Gummi Candy	360	8	80	0	40	0	0	0	-				0042238372238
-Hershey’s Jolly Rancher Gummy Sours	344	0	84.4	0	62.5			109	4	102 110 129 133 296 330 331	100		0010700858788
+Hershey’s Jolly Rancher Gummy Sours	344	0	84.4	0	62.5			109	4	102 110 129 133 296 330 331	100		0010700858788	piece:11.1
 Lifesavers Gummies flavors candy	321	3.6	75	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000280282
 Market Pantry Strawberry Gummies	333	3.3	76.7	0	60		0	83	4	330 331 428 903			0085239078839
 Member's Mark Adult Multivitamin Gummies	250	0	50	0	33.3				4	330 428 440	6		0193968346393
 Nature's Bounty C Gummies	38	0	10	0	7.5		0	50	4	160b 330 331 440			0074312764868
-Refresh Rasberry Sugar Free gum	3	0	1	0	0		0	0	4	330 414 422 903 960 967	2		0860006808211
-Starbucks Gum Peppermint	167	0	66.7	0	0		0	0	4	171 322 421 903 950 951 967	3		0762111126832
+Refresh Rasberry Sugar Free gum	3	0	1	0	0		0	0	4	330 414 422 903 960 967	2		0860006808211	piece:1.8
+Starbucks Gum Peppermint	167	0	66.7	0	0		0	0	4	171 322 421 903 950 951 967	3		0762111126832	piece:1.5
 Trident Gum Island Berry Lime Sugar Free1X14 Pc	263	0	52.6	0	52.6		0	0	4	129 171 321 322 420 421 422 950 951 955 967	2		0012546011600
 Trident Strawberry Gum	182	0.4	69	0.9	0.1	0.9	0.7	8	4	163 171 296 321 322 330 334 414 420 422 903 950 951 953 965	100		7622210059451
 Trident Sugarfree gum	294	0	58.8	0	0	0	0		4	129 321 322 420 421 422 950 955 967	2		0012546612678
-Trident gum spearmint sugar free1x3 pk	263	0	52.6	0	0			0	4	133 321 322 420 421 422 950 951 955 967	2		0012546011365
+Trident gum spearmint sugar free1x3 pk	263	0	52.6	0	0			0	4	133 321 322 420 421 422 950 951 955 967	2		0012546011365	piece:1.9
 Trolli Sour Gummi Creations Martian Mix	333	3.3	76.7	0	46.7		0	117					0041420052187
-Wrigley's 5 gum Cobalt Mega Pack 35 ct	5	0	2	0	2		0	0	4	133 321 322 420 421 422 950 951	3		0022000017895
+Wrigley's 5 gum Cobalt Mega Pack 35 ct	5	0	2	0	2		0	0	4	133 321 322 420 421 422 950 951	3		0022000017895	stick:2.7
 Albanese Mini Gummi Butterflies	300	3.3	70	0	43.3	0	0	50	4	102 110 129 133 330 428 440	40		0634418523525
-Albanese Sour gummi worms	312	6.2	71.9	0	43.8	0	0	31	4	102 110 129 133 171 270 297 330 428 440	32		0634418524621
+Albanese Sour gummi worms	312	6.2	71.9	0	43.8	0	0	31	4	102 110 129 133 171 270 297 330 428 440	32		0634418524621	pc:4.6
 Aldi Dominion Wine Gums	338	0	83.8	0.4	56.9	0	0	15	4	270 296 330	26		4061461962203
-Artiach Ice cubes gum, tropical freeze	217	0	87	0	0		0	0	4	102 296 321 322 330 414 420 421 428 950 951 961 965 967	2		03481204
-Bettergoods Gummy Kangaroos	333	6.7	76.7	0	53.3	0	0	40	4	270 325 330 428 901 903	30		0194346263523
-Black Forest Gummy bears candy	333	6.7	76.7	0	50	0	0	67	4	160a 330 331 428 903	39		0041420013928
+Artiach Ice cubes gum, tropical freeze	217	0	87	0	0		0	0	4	102 296 321 322 330 414 420 421 428 950 951 961 965 967	2		03481204	piece:2.3
+Bettergoods Gummy Kangaroos	333	6.7	76.7	0	53.3	0	0	40	4	270 325 330 428 901 903	30		0194346263523	piece:7.5
+Black Forest Gummy bears candy	333	6.7	76.7	0	50	0	0	67	4	160a 330 331 428 903	39		0041420013928	piece:2.6
 Charms Blow Pop Bubble Gum Filled Lollipop	389	0	94.4	0	72.2		0	0	4	100 129 133 330 422	18		0014200338634
 Favorite Day Sour gummi worms	323	6.5	77.4	0	54.8	0	0	113	-		31		0085239166611
-Gorilla mind White gummy bear energy Drink	2	0	0	0	0	0	0	5	4	202 330 950 955	473	1	0810113511474
+Gorilla mind White gummy bear energy Drink	2	0	0	0	0	0	0	5	4	202 330 950 955	473	1	0810113511474	can:473
 Grüns Superfoods Greens Gummies	267	0	80	0	46.7	26.7	0	0	4	330 440	15		0850064220124
 Haribo Gummi Bears	333	6.7	76.7	0	46.7		0		-				0042238724778
 Haribo Of america goldbears gummi candy in a standup	333	6.7	76.7	0	46.7		0		-				0042238302532
-Honest Organic Gummies Mixed Fruit	333	0	86.7	0	56.7	3.3		67	4	331 440 903	30		0010700858979
-Ice Breakers Ice Cubes Sugar Free Gum	217	0	87	0	0		0	0	4	102 296 321 322 330 414 420 421 428 951 955 961 965 967	2		03462005
+Honest Organic Gummies Mixed Fruit	333	0	86.7	0	56.7	3.3		67	4	331 440 903	30		0010700858979	piece:2
+Ice Breakers Ice Cubes Sugar Free Gum	217	0	87	0	0		0	0	4	102 296 321 322 330 414 420 421 428 951 955 961 965 967	2		03462005	piece:2.3
 Joyride Sour Gummy Worms	296	0	74	0	6	36	0	180	4	270 297 330 331 440			0844911007723
-Joyride Sour Strawberry Gummies	300	0	83.3	0	30	13.3		0	4	270 297 330	30		0844911009222
-Kasugai Mango Gummy Candy, Mango	333	6.7	73.3	0	53.3	0	0	17	4	160a 296 322 330 420 428 440 475 903	40		4901326040229
+Joyride Sour Strawberry Gummies	300	0	83.3	0	30	13.3		0	4	270 297 330	30		0844911009222	piece:3
+Kasugai Mango Gummy Candy, Mango	333	6.7	73.3	0	53.3	0	0	17	4	160a 296 322 330 420 428 440 475 903	40		4901326040229	piece:5
 LIFE SAVERS GUMMIES X's & O's	321	3.6	71.4	0	60.7		0	0	4	102 129 133 330 428 903 905 905a	28		0022000302489
-Marukawa Conf Marukawa, bubble gum	296	0	74.1	0	55.6	18.5	0	0	4	334 414 903	5		0046572808002
-Mentos Gum collection	5	0	1.5	0	1.5		0	0	4	322 414 420 421 422 951 965 967	2		0073390013844
+Marukawa Conf Marukawa, bubble gum	296	0	74.1	0	55.6	18.5	0	0	4	334 414 903	5		0046572808002	box:5.4
+Mentos Gum collection	5	0	1.5	0	1.5		0	0	4	322 414 420 421 422 951 965 967	2		0073390013844	piece:2
 Natural Vitality Calm Gummies	175	0	50	0	25	0	0	0	4	330 406 410 422			0875534002741
 Nature Made Magnesium Citrate Gummies	175	0	45	0	30	0	0	75	4	330 428 440			0031604032265
-Nerds Gummy Clusters Very Berry Family Sized	333	3.3	83.3	0	70			133	4	102 120 129 132 133 296 330 331 414 428 903	30		0079200082277
+Nerds Gummy Clusters Very Berry Family Sized	333	3.3	83.3	0	70			133	4	102 120 129 132 133 296 330 331 414 428 903	30		0079200082277	piece:1.9
 Paw Patrol Gummy Multivitamin	25	0	5	0	1.7		0		3				0027917271927
 Simply Gum Sugar Free Peppermint Gum	286	0	71.4	0	0		0	0	4	330 422 902			0852466006672
-Solely Organic Mango & Orange Whole Fruit Gummies	300	5	70	0	35	5	0	0	4		20		0856261006967
-Solely organic MANGO FRUIT GUMMIES	300	0	70	0	35	25			1		20		0856261006950
+Solely Organic Mango & Orange Whole Fruit Gummies	300	5	70	0	35	5	0	0	4		20		0856261006967	pouch:20
+Solely organic MANGO FRUIT GUMMIES	300	0	70	0	35	25			1		20		0856261006950	pouch:20
 Sprouts Farmers Market Gummi Worms	321	0	82.1	0	71.4	0	0	268	4	160c 330 440 903			0646670463099
-Strauss Group Must Sugar Free Chewing Gum, Spearmint	179	0	71.4	0	0	0	0	0	4	171 321 414 420 421 422 903 950 951 953 965 967	3		0815871010122
+Strauss Group Must Sugar Free Chewing Gum, Spearmint	179	0	71.4	0	0	0	0	0	4	171 321 414 420 421 422 903 950 951 953 965 967	3		0815871010122	piece:1.4
 Sweet Tarts Gummies	323	3.2	74.2	0	48.4			129	-		31		0079200074593
-Sweet Tarts Gummy Halos	333	6.1	75.8	0	48.5			136	4	102 110 129 133 270 297 325 330 331 334 428	33		0079200085346
-The PUR Company, Spearmint Three, Sugar Free Gum	148	0	74.1	0	0		0	0	4	967	3		0830028004496
-Tootsie Christmas Dots Gumdrops, Cherry, Lime & Vanilla	325	0	82.5	0	52.5		0	38	4	102 129 133 171 296 331	40		0071720085042
-Trader Joe's Gummy x and o	393	0	92.9	0	67.9	0	0	71	4	330 331 903	28		00624831
+Sweet Tarts Gummy Halos	333	6.1	75.8	0	48.5			136	4	102 110 129 133 270 297 325 330 331 334 428	33		0079200085346	piece:8.2
+The PUR Company, Spearmint Three, Sugar Free Gum	148	0	74.1	0	0		0	0	4	967	3		0830028004496	stick:2.7
+Tootsie Christmas Dots Gumdrops, Cherry, Lime & Vanilla	325	0	82.5	0	52.5		0	38	4	102 129 133 171 296 331	40		0071720085042	dot:3.6
+Trader Joe's Gummy x and o	393	0	92.9	0	67.9	0	0	71	4	330 331 903	28		00624831	piece:3.5
 Trident Bubble gum stick count	263	0	52.6	0	52.6		0	0	4	129 321 322 420 421 422 950 951 967	2		0012546011877
 Trident Gum Mint Sweet Twist Sugar Free1X14 Pc	263	0	52.6	0	0		0	0	4	133 321 322 420 421 422 950 951 955 967	2		0012546011563
 Trident Peppermint Infusion Gum	150	0	50	0	0	0	0	0	-				0012546013819
-Trident Sugar free gum	0	0	1	0	0	0	0	0	4	129 321 322 420 421 422 950 951 967	2		0012546011396
+Trident Sugar free gum	0	0	1	0	0	0	0	0	4	129 321 322 420 421 422 950 951 967	2		0012546011396	piece:1.9
 Trident Watermelon tw bubble gum	263	0	52.6	0	52.6		0	0	4	129 321 322 420 421 422 950 951 967	2		0012546011860
 Trident gum spearmint 1x15 pk	263	0	52.6	0	0		0	0	4	133 321 322 420 421 422 950 951 955 967	2		0012546011839
 Trident gum spearmint 1x50 pc	278	0	55.6	0	0		0	0	4	133 321 322 420 421 950 951 955 965 967	2		0012546006088
-Trolli, gummi candy, very berry	325	5	77.5	0	45			100	4	129 133 171 270 297 325 327 330 331 428	40		0041420115851
-Whole Foods Gummy Bears	367	0	90	0	56.7	0	0	133	4	296 330 331 903	30		0099482475376
-Wrigley's Extra Classic Bubble Sugarfree Gum	250	0	80	0	0	0	0	0	4	110 129 321 322 420 421 422 950 955	3		02284509
-Wrigley's Winterfresh sugarfree gum	185	0	74.1	0	74.1	0	0	0	4	133 171 321 322 420 421 422 950 951 962	3		0022000112460
-YumEarth Organic Gummy Fruits	357	0	85.7	0	64.3	0		214	4	330 440 903	14		0810165018747
-YumEarth Organic Gummy Hearts	357	0	85.7	0	71.4	7.1		214	4	330 440	14		0810165018365
-Black Forest Organic gummy worms resealable stand up bag	333	3.3	76.7	0	46.7	0	0	0	4	330 406 428 903	30		0041420031984
-Charms Assorted Bubble Gum Filled Pops	389	0	94.4	0	72.2		0	0	4	100 129 133 330 422	18		0014200824533
-Dubble Bubble Original Sugar-Free Bubble Gum	333	0	83.3	0	83.3			0	4	129 321 322 420 421 422 903 950 951	6		0059642923277
+Trolli, gummi candy, very berry	325	5	77.5	0	45			100	4	129 133 171 270 297 325 327 330 331 428	40		0041420115851	piece:4
+Whole Foods Gummy Bears	367	0	90	0	56.7	0	0	133	4	296 330 331 903	30		0099482475376	piece:4.3
+Wrigley's Extra Classic Bubble Sugarfree Gum	250	0	80	0	0	0	0	0	4	110 129 321 322 420 421 422 950 955	3		02284509	stick:2.7
+Wrigley's Winterfresh sugarfree gum	185	0	74.1	0	74.1	0	0	0	4	133 171 321 322 420 421 422 950 951 962	3		0022000112460	stick:2.7
+YumEarth Organic Gummy Fruits	357	0	85.7	0	64.3	0		214	4	330 440 903	14		0810165018747	snack pack:14
+YumEarth Organic Gummy Hearts	357	0	85.7	0	71.4	7.1		214	4	330 440	14		0810165018365	pack:14
+Black Forest Organic gummy worms resealable stand up bag	333	3.3	76.7	0	46.7	0	0	0	4	330 406 428 903	30		0041420031984	piece:3.8
+Charms Assorted Bubble Gum Filled Pops	389	0	94.4	0	72.2		0	0	4	100 129 133 330 422	18		0014200824533	pop:18
+Dubble Bubble Original Sugar-Free Bubble Gum	333	0	83.3	0	83.3			0	4	129 321 322 420 421 422 903 950 951	6		0059642923277	piece:6
 E. Frutti Gummi Pizza	323	6.5	77.4	0	58.1	0	0	65	4	102 110 129 133 150c 171 330 428 440 903	16		0813805005060
-Eclipse Winterfrost sugar free gum, 60 peices	167	0	66.7	0	0		0	0	4	321 322 420 422 903 950 951 965	3		02231701
-Extra Gum	167	0	66.7	0	0		0	0	4	321 322 420 422 903 950 951 965	3		02231905
-Extra Peppermint Sugar Free Gum	185	0	74.1	0	0			0	4	133 321 322 420 421 422 950 951 962	3		0022000116925
-Garden of Life Dr. Formulated Triple Action Fiber Plus Magnesium & Probiotics Gummies	30	0	8	0	2	5			4	160c 330 331 903	100		0658010132862
-Great Value Gummy Bears	308	7.7	71.8	0	43.6	0	0	39	4	102 129 133 330 331 428 903	39		0078742044361
+Eclipse Winterfrost sugar free gum, 60 peices	167	0	66.7	0	0		0	0	4	321 322 420 422 903 950 951 965	3		02231701	piece:1.5
+Extra Gum	167	0	66.7	0	0		0	0	4	321 322 420 422 903 950 951 965	3		02231905	piece:1.5
+Extra Peppermint Sugar Free Gum	185	0	74.1	0	0			0	4	133 321 322 420 421 422 950 951 962	3		0022000116925	stick:2.7
+Garden of Life Dr. Formulated Triple Action Fiber Plus Magnesium & Probiotics Gummies	30	0	8	0	2	5			4	160c 330 331 903	100		0658010132862	gummy:33.3
+Great Value Gummy Bears	308	7.7	71.8	0	43.6	0	0	39	4	102 129 133 330 331 428 903	39		0078742044361	piece:2.6
 Gummies Bears	300	5	65	0	40	0	0	13	4	102 110 129 133 270 297 330 428 440	40		0634418523778
 Lifesavers Exotic gummies	325	2.5	77.5	0	62.5		0	12	4	102 129 133 330 428 903 905 905a	28		0022000073815
-Mars Wrigley Starburst Gummies	321	3.6	78.6	0	64.3	0	0.2	0	4	428	28		0022000298393
+Mars Wrigley Starburst Gummies	321	3.6	78.6	0	64.3	0	0.2	0	4	428	28		0022000298393	piece:4
 Mentos Sugarfree gum American	250	0	75	0	0			0	4	120 133 296 322 330 334 414 420 422 903 950 951 953 955 965	1		0073390003937
 Muddy Bears Milk Chocolate Covered Gummi Bears	429	2.5	65	20	50	0	5	38	4	102 110 129 133 322 330 428 901 903	40		0655956020017
 Nutty & Fruity Mango Slices Gummy	321	3.6	85.7	0	57.1	3.6		107	4	102 220 330	28		0609207618379
-Original Starburst Gummies	321	3.6	78.6	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000298416
-The Promotion In Motion Companies Original Gummi Factory Sour Gummi Worms	333	3.3	80	0	63.3	0	0	83	4	102 129 133 171 270 296 297 325 331 334 355 428	30		0034856027331
-Tootsie Assorted Gummy Candy Pieces	345	0	82.8	0	51.7		0	35	4	102 129 133 296 331	29		0071720870006
-Tootsie Dots, Assorted Fruit Gumdrops	325	0	82.5	0	52.5		0	38	4	102 129 133 296 331	40		0071720870204
-Trident gum cinnamon sugar free1x3 pk	263	0	52.6	0	0			0	4	129 321 322 420 421 422 950 955 967	2		0012546011525
+Original Starburst Gummies	321	3.6	78.6	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000298416	piece:4
+The Promotion In Motion Companies Original Gummi Factory Sour Gummi Worms	333	3.3	80	0	63.3	0	0	83	4	102 129 133 171 270 296 297 325 331 334 355 428	30		0034856027331	pleve:4.3
+Tootsie Assorted Gummy Candy Pieces	345	0	82.8	0	51.7		0	35	4	102 129 133 296 331	29		0071720870006	dot:3.6
+Tootsie Dots, Assorted Fruit Gumdrops	325	0	82.5	0	52.5		0	38	4	102 129 133 296 331	40		0071720870204	dot:3.6
+Trident gum cinnamon sugar free1x3 pk	263	0	52.6	0	0			0	4	129 321 322 420 421 422 950 955 967	2		0012546011525	piece:1.9
 Trident gum island berry lime sugar free1x18 pc	294	0	58.8	0	0		0	0	4	129 171 321 322 420 421 422 950 951 955 967	2		0012546001915
-Trolli Sour brite all star mix gummi candy	333	3.3	76.7	0	46.7	0	0		4	102 110 127 129 133 171 270 297 325 327 330 331 428	30		0041420027161
-Trolli, sour brite crawlers minis gummi candy, very berry	325	5	77.5	0	45			100	4	129 133 171 270 297 325 327 330 331 428	40		0041420077012
+Trolli Sour brite all star mix gummi candy	333	3.3	76.7	0	46.7	0	0		4	102 110 127 129 133 171 270 297 325 327 330 331 428	30		0041420027161	cup:180
+Trolli, sour brite crawlers minis gummi candy, very berry	325	5	77.5	0	45			100	4	129 133 171 270 297 325 327 330 331 428	40		0041420077012	piece:2
 Mondelez Maynards bassetts wine gums candy	329	4.8	76	0.2	57		0.2	12	4	100 153 160c 161b 163 260 296 428 903	100		7622210626271
 Shneider's Funny cola bottles gummy candy	353	3.3	86.7	0	80	0	0	0	4	150c 330 428	30		0838948000154
-Albanese Mini Gummi Butterliens	300	3.3	70	0	43.3			50	4	102 110 129 133 330 428 440	30		0634418523822
-Albanese Sour 12 Flavor Gummy	321	7.1	71.4	0	71.4		0	0	-		14		0634418505521
-Albanese flavor wild fruit gummy bears	300	5	75	0	47.5		0	25	4	102 110 129 133 330 420 428 440 903	40		0634418501004
-Allan, gummy candy	333	0	84.6	0	59		0	90	4	129 330 331 903 905 905a	39		0058400300008
-Charms, blow pop, bubble gum filled pops, assorted bubble gum	389	0	94.4	0	72.2			0	4	100 129 133 330 422	18		0014200084531
-Dsd merchandisers, gummy sour warms	316	5.3	73.7	0	44.7	0	0	53	4	102 110 129 171 270 297 330 428	38		0651433664231
-Egg shaped bubble gum	375	0	100	0	100			0	4	102 127 133 1400 171 321 414 903	4		0059642132921
-Flix candy, bag of boogers gummies, watermelon/green apple/ lemon lime	351	5.4	81.1	0	54	0	0	14	4	102 110 133 171 202 296 330 428 903	37		0038252370435
-Frankford Candy Hello Kitty, Dear Daniel Gummy Candy	361	5.6	83.3	0	55.6			42	4	102 110 129 133 171 296 330 331 406 420 428 903	36		0041376954474
-Gerrit J Verburg Gustaf's, Freeway, Pink Cadillacs Soft Fruit Mix, Fruit Gummies	345	2.5	82.5	0.2	57.5	0	0.2	28	4	260 296 428 903	40		0086232319035
+Albanese Mini Gummi Butterliens	300	3.3	70	0	43.3			50	4	102 110 129 133 330 428 440	30		0634418523822	piece:3
+Albanese Sour 12 Flavor Gummy	321	7.1	71.4	0	71.4		0	0	-		14		0634418505521	bag:14
+Albanese flavor wild fruit gummy bears	300	5	75	0	47.5		0	25	4	102 110 129 133 330 420 428 440 903	40		0634418501004	piece:3.3
+Allan, gummy candy	333	0	84.6	0	59		0	90	4	129 330 331 903 905 905a	39		0058400300008	piece:5.6
+Charms, blow pop, bubble gum filled pops, assorted bubble gum	389	0	94.4	0	72.2			0	4	100 129 133 330 422	18		0014200084531	pop:18
+Dsd merchandisers, gummy sour warms	316	5.3	73.7	0	44.7	0	0	53	4	102 110 129 171 270 297 330 428	38		0651433664231	pc:9.5
+Egg shaped bubble gum	375	0	100	0	100			0	4	102 127 133 1400 171 321 414 903	4		0059642132921	piece:4
+Flix candy, bag of boogers gummies, watermelon/green apple/ lemon lime	351	5.4	81.1	0	54	0	0	14	4	102 110 133 171 202 296 330 428 903	37		0038252370435	pouche:4.1
+Frankford Candy Hello Kitty, Dear Daniel Gummy Candy	361	5.6	83.3	0	55.6			42	4	102 110 129 133 171 296 330 331 406 420 428 903	36		0041376954474	piece:9
+Gerrit J Verburg Gustaf's, Freeway, Pink Cadillacs Soft Fruit Mix, Fruit Gummies	345	2.5	82.5	0.2	57.5	0	0.2	28	4	260 296 428 903	40		0086232319035	piece:4
 Gold Emblem Alphabet Gummy	366	7.3	82.9	0	51.2	0	0	0	4	102 110 129 133 330 428 901 903	41		0050428490037
-Haribo, fizzy cola gummi candy, sour sweet & tangy!	317	4.9	73.2	0	39			0	4	296 330 350 428 903	32		0042238323971
+Haribo, fizzy cola gummi candy, sour sweet & tangy!	317	4.9	73.2	0	39			0	4	296 330 350 428 903	32		0042238323971	piece:4.6
 Healthy Brands Emojeez, Gummies, Assorted Fruits	275	5	67.5	0	40	0	0	12	4	102 110 129 133 330 428 903 905 905a	40		0000790110002
 Jerry's Nut House, Haribo, Gold Bears Gummies	341	7.3	75.6	0	51.2	0	0	0	4	102 129 133 330 428 903	41		0072989744220
-Maud Borup Beary Cool Gummy Bear Candy	300	4	72	0	48	0	0	24	4	129 322 330 392 428 440	50		0819893025515
+Maud Borup Beary Cool Gummy Bear Candy	300	4	72	0	48	0	0	24	4	129 322 330 392 428 440	50		0819893025515	bear:50
 Maynards wine gums candy	329	4.8	76	0.2	57		0.2	12	4	100 153 160c 161b 163 260 296 428 903	100		5023274049822
-Midwood brands, bubble gum-filled candy canes, strawberry, watermelon	400	0	93.3	0	80	0	0	0	4	102 129 133 1518 171 321 322 330 422	15		0032251172366
+Midwood brands, bubble gum-filled candy canes, strawberry, watermelon	400	0	93.3	0	80	0	0	0	4	102 129 133 1518 171 321 322 330 422	15		0032251172366	piece:15
 Mountain Country Gummy Neon Worms	57	1.3	13.7	0	10.1			15	4	102 110 129 171 270 297 330 428	227		08117489
-Perfetti Van Melle Mentos, Sugarfree Gum, Spearmint	250	0	75	0	0			0	4	133 322 414 415 420 421 422 466 473 950 951 955 965 967	2		0073390012250
-Perfetti Van Melle Sugarfree Gum	250	0	75	0	0			0	4	133 322 414 415 420 421 422 466 903 950 951 955 965 967	2		0073390013943
-Project 7, sugar free gourmet gum, wedding cake	200	0	80	0				0	4	171 321 322 414 420 422 903 950 951 961 965 967	2		0844911003268
-Rapid acting protein energy gummies	250	27.8	50	0	13.9	0	0	97	4	129 296 330 338 420 422 428 903 968	36		0041420056659
-Safeway Sour Gummi Worms Candy	333	3.3	76.7	0	53.3	0	0	102	4	102 129 133 171 270 296 297 325 331 334 355 428	30		0021130558018
-Snak Club Gummy Bears	375	7.5	85	0	50	0	0	12	4	102 110 129 133 330 428 903	40		0087076805395
-Snak club, gummy worms	375	7.5	82.5	0	50	0	0	12	4	102 110 129 330 428 903	40		0087076215460
+Perfetti Van Melle Mentos, Sugarfree Gum, Spearmint	250	0	75	0	0			0	4	133 322 414 415 420 421 422 466 473 950 951 955 965 967	2		0073390012250	piece:2
+Perfetti Van Melle Sugarfree Gum	250	0	75	0	0			0	4	133 322 414 415 420 421 422 466 903 950 951 955 965 967	2		0073390013943	piece:2
+Project 7, sugar free gourmet gum, wedding cake	200	0	80	0				0	4	171 321 322 414 420 422 903 950 951 961 965 967	2		0844911003268	piece:1.2
+Rapid acting protein energy gummies	250	27.8	50	0	13.9	0	0	97	4	129 296 330 338 420 422 428 903 968	36		0041420056659	pouch:36
+Safeway Sour Gummi Worms Candy	333	3.3	76.7	0	53.3	0	0	102	4	102 129 133 171 270 296 297 325 331 334 355 428	30		0021130558018	piece:4.3
+Snak Club Gummy Bears	375	7.5	85	0	50	0	0	12	4	102 110 129 133 330 428 903	40		0087076805395	piece:2.7
+Snak club, gummy worms	375	7.5	82.5	0	50	0	0	12	4	102 110 129 330 428 903	40		0087076215460	piece:3.3
 Supervalu, gummies, orange	357	0	88.1	0	66.7	0	0	71	4	110 330 331	42		0041130599231
-The Fresh Market Gummi Swirly Fish	333	4.8	78.6	0	54.8	0	0	60	4	102 129 133 171 270 330 428 440 901 903	42		0618650277323
-Tony Chachere's Creole Gumbo File	0	0	0	0	0	0	0	0					0071998000181
-Tootsie Roll Industries Crows, Licorice Gumdrops	325	0	82.5	0	52.5			38	4	102 129 133	40		0071720870037
-Trappey's, creole okra gumbo	21	0.8	4.1	0	1.6	3.3	0	372	3	330	121		0070320601348
+The Fresh Market Gummi Swirly Fish	333	4.8	78.6	0	54.8	0	0	60	4	102 129 133 171 270 330 428 440 901 903	42		0618650277323	piece:6
+Tony Chachere's Creole Gumbo File	0	0	0	0	0	0	0	0					0071998000181	tsp:2
+Tootsie Roll Industries Crows, Licorice Gumdrops	325	0	82.5	0	52.5			38	4	102 129 133	40		0071720870037	dot:3.6
+Trappey's, creole okra gumbo	21	0.8	4.1	0	1.6	3.3	0	372	3	330	121		0070320601348	cup:242
 5 Prism Slim Pack Gum	5	0	2	0	2		0	0	4	129 296 297 321 322 330 420 421 422 950 951			0022000116024
 7 Select 7S Gummi bears 7 oz	333	6.7	76.7	0	40	0	0		-				0052548730857
 7 Select 7S Gummi green apple rings 7 oz	333	3.3	80	0	50	0	0	50	-		28		0052548730864
-7 Select 7s Gummi Worms 7 oz	333	6.7	73.3	0	40	0	0	17	-		30		0052548730895
+7 Select 7s Gummi Worms 7 oz	333	6.7	73.3	0	40	0	0	17	-		30		0052548730895	piece:10
 7 Select 7s Gummi orange slices 7 oz	333	0	81.8	0	54.5	0	0	42	-				0052548730932
-Amos 4F Gummy Dinosaur	333	6.7	73.3	0	50			33	4	102 110 129 133 296 330 422 440	30		0810051809398
-Atrion Yoglet Fruite Gummy: Pear Yogurt	328	6.8	74.3	0					-		47		4902797460073
+Amos 4F Gummy Dinosaur	333	6.7	73.3	0	50			33	4	102 110 129 133 296 330 422 440	30		0810051809398	piece:6
+Atrion Yoglet Fruite Gummy: Pear Yogurt	328	6.8	74.3	0					-		47		4902797460073	pouch:47
 Bubble Gum	333	0	83.3	0	83.3		0	0	4	102 129 133 330 422			0059642144016
 Garden of Life MyKind Organics Gummies Women's 40+ Multi	350	0	80	0	50	20			-		10		0658010120319
 Garden of Life MyKind Organics Kids Multi Gummies Cherry	0	0	0	0	0	0	0	2	4	422	100		0658010117791
@@ -475,106 +475,106 @@ Gummy peach rings	300	3.3	73.3	0	50	0	0	50	4	102 129 171 270 330 428 440			06344
 Gummys	318	4.5	72.7	0	54.5		0	114	4	129 133 171 330 331 428 903			0041420055324
 Ice Breakers Ice Cubes Strawberry Lemonade Sugar Free Gum	217	0	87	0	0	0	0	0	4	102 129 133 296 321 322 330 414 421 428 950 951 955 961 965 967			0034000402618
 Jolly Rancher Gummies Sours	344	0	84.4	0	62.5		0	109	4	102 110 129 133 296 330 331			0010700858412
-Jolly Rancher Gummies VERY BERRY	333	0	83.3	0	60			117	4	129 133 296 331 903 905 905a	30		0010700557094
-Juicy Drop Wild Berry Gummy Mystery Cube	321	3.6	71.4	0	57.1			36	-		28		0041116132476
-Life Savers Life Saver Gummies	321	3.6	78.6	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000301079
-Sugarfree gum	157	0	62.9	0	0			314	4	322 420 421 422 452 466 903 950 951 955 965 967	3		0073390014674
+Jolly Rancher Gummies VERY BERRY	333	0	83.3	0	60			117	4	129 133 296 331 903 905 905a	30		0010700557094	piece:4.3
+Juicy Drop Wild Berry Gummy Mystery Cube	321	3.6	71.4	0	57.1			36	-		28		0041116132476	piece:7
+Life Savers Life Saver Gummies	321	3.6	78.6	0	64.3			0	4	102 129 133 330 428 903 905 905a	28		0022000301079	plece:4
+Sugarfree gum	157	0	62.9	0	0			314	4	322 420 421 422 452 466 903 950 951 955 965 967	3		0073390014674	piece:1.1
 Super Sour Gumballs	250	0	66.7	0	66.7		0	0	4	102 110 129 133 171 322 330 422 901 903			0042897655765
-Yumtein Gummy Bears	327	28.8	53.8	0	0	0		58	-		52		0197644614257
-Albanese TRUE to FRUIT AMERICAN FAVORITE FRUITS GUMMI CANDY	312	6.2	68.8	0	43.8	0	0	47	4	270 296 330 428 440	32		0634418525710
+Yumtein Gummy Bears	327	28.8	53.8	0	0	0		58	-		52		0197644614257	gummy:2.6
+Albanese TRUE to FRUIT AMERICAN FAVORITE FRUITS GUMMI CANDY	312	6.2	68.8	0	43.8	0	0	47	4	270 296 330 428 440	32		0634418525710	piece:3.6
 Albanese U.S. Army Gummies	300	3.3	70	0	43.3			67	-		30		0634418526854
-Amos Peelerz Gummy Peach	333	3.3	76.7	0	56.7			33	4	129 296 330 331 406 422 428 440 452 903 965	30		0810051813067
-Black Forest Gummy worms	310	3.5	72.4	0	48.3	0	0	121	4	100 160a 330 331 428 440 903	29		0041420080920
+Amos Peelerz Gummy Peach	333	3.3	76.7	0	56.7			33	4	129 296 330 331 406 422 428 440 452 903 965	30		0810051813067	piece:5
+Black Forest Gummy worms	310	3.5	72.4	0	48.3	0	0	121	4	100 160a 330 331 428 440 903	29		0041420080920	piece:9.7
 Carnaby Sweet Rainbow sour gummies	325	0	82.5	0	55	0	0		-		40		0057800994466
-Charlotte’s Web Lion’s Mane Mushroom Gummies	325	0	87.5	0	50	12.5		212	-		8		0843119100762
-Cheery Chews Gummy Rush gummy worms	337	6.7	76.7	0	53.3	0	0	30	-		30		0628235190084
+Charlotte’s Web Lion’s Mane Mushroom Gummies	325	0	87.5	0	50	12.5		212	-		8		0843119100762	gummy:4
+Cheery Chews Gummy Rush gummy worms	337	6.7	76.7	0	53.3	0	0	30	-		30		0628235190084	piece:6
 Clove chewing gum	280	0	80	0	80	0	0		4	170 322 414 420 422 903 950 955 965			0086232910140
 Cotton candy bubble gum	312	0	75	0	62.5	0	0	0	4	129 321 322			0034000711543
-Create Creatine Gummies	194	0	47.1	0	29.4				-		17		0198168099438
+Create Creatine Gummies	194	0	47.1	0	29.4				-		17		0198168099438	gummy:5.7
 Dubble Bubble Hometun baseball bubbke gum	333	0	88.9	0	88.9			0	-				0059642005805
-Eclipse sugar free gum spearmint	167	0	66.7	0	66.7		0	0	4	321 322 420 422 903 950 951 965	3		0022000014764
-Frutia Jellys Gummy Candy	333	0	85.2	0	70.4	0	0	185	-		27		4901326042438
-Fun Club Snack Shop Peelable Mango Gummy	367	3.3	86.7	0	60	0	0	167	-		30		0850060598968
+Eclipse sugar free gum spearmint	167	0	66.7	0	66.7		0	0	4	321 322 420 422 903 950 951 965	3		0022000014764	piece:1.5
+Frutia Jellys Gummy Candy	333	0	85.2	0	70.4	0	0	185	-		27		4901326042438	pack:81.1
+Fun Club Snack Shop Peelable Mango Gummy	367	3.3	86.7	0	60	0	0	167	-		30		0850060598968	piece:7.5
 Gardein Plant-Based Saus'ge Gumbo Soup	47	2.4	6.6	1.2	0.9		0.4	259	-				0842234001312
-Haribo Goldbears Red White And Blue Gummy Bears	333	6.7	76.7	0	46.7			0	4	102 129 133 330 428 901 903	30		0042238725294
-Haribo Harry Potter Gummies	333	6.1	75.8	0	45.5			30	-		33		0042238727939
-Huer Gummies	333	6.7	73.3	0	53.3	0		30	-		30		0771047077156
+Haribo Goldbears Red White And Blue Gummy Bears	333	6.7	76.7	0	46.7			0	4	102 129 133 330 428 901 903	30		0042238725294	piece:2.3
+Haribo Harry Potter Gummies	333	6.1	75.8	0	45.5			30	-		33		0042238727939	piece:5.5
+Huer Gummies	333	6.7	73.3	0	53.3	0		30	-		30		0771047077156	piece:5
 Ice Gum Winter Chill 1X16 Pc	8	2	0	0	0		0	800	4	171 321 322 420 421 422 902 950 951 955 965	3		0012546005463
 Ice sugarless gum	8	0	2	0	2		0	0	4	171 321 322 420 421 422 902 950 951 955 965	3		0012546310512
 Jolly Ranchers Jolly Rancher Gummy Sours	344	0	84.4	0	62.5	0	0	109	-		32		0010700858795
-Joyride Gummy Clusters	300	0	86.7	0	36.7	30		0	4	1400 270 327 330	30		0844911009215
+Joyride Gummy Clusters	300	0	86.7	0	36.7	30		0	4	1400 270 327 330	30		0844911009215	piece:3
 Mentos Spearmint Gum	250	0	50	0	50		0	0	-				07339442
 Mini Gummy Sushi	333	3.3	80	0	60		0		-				0630855114104
 NOW® Real Food Guar Gum	357	0	71.4	0	0	71.4	0	0	-				0733739050403
-Only goodness Gummy fish	300	6	80	0	6	24	0	30	-		50		0062639371326
-Orbit White Spearmint Gum 15 pieces	250	0	100	0	0		0	0	4	133 321 322 420 421 500 903 950 951 967	2		02209401
+Only goodness Gummy fish	300	6	80	0	6	24	0	30	-		50		0062639371326	sac:50
+Orbit White Spearmint Gum 15 pieces	250	0	100	0	0		0	0	4	133 321 322 420 421 500 903 950 951 967	2		02209401	piece:2
 Peach gummies	340	6	80	0	58		0		-				8801111936934
-Peelerz Gummy Grape	400	2.5	87.5	3.8	60	0	0	38	-		40		0810051807257
-Shaq A Licious XL Gummies	344	0	84.4	0	59.4			109	4	102 110 129 133 330 331 903 905 905a	32		0010700703651
+Peelerz Gummy Grape	400	2.5	87.5	3.8	60	0	0	38	-		40		0810051807257	morceaux:5
+Shaq A Licious XL Gummies	344	0	84.4	0	59.4			109	4	102 110 129 133 330 331 903 905 905a	32		0010700703651	piece:10.7
 Simply Gum Sugar Free Spearmint Bulk	357	0	71.4	0	71.4	0	0	0	4	330 422 902			0852466006764
-Skittles Gummies Fuego	323	3.2	77.4	0	67.7	0	0	371	4	428	31		0022000330499
+Skittles Gummies Fuego	323	3.2	77.4	0	67.7	0	0	371	4	428	31		0022000330499	piece:2.6
 Snacks li hing gummy bears	100	2	23	0	16	0	0	160	-				0679757188011
-Snak Ckub Takin Gummy Bears	333	0	86.7	0	50	0	0	1000	4	330	30		0087076519063
-Socker Bit Sweet Gummy Mix	334	3.1	78.1	0.6	56.2	0	0.6	94	-		32		0860012388813
+Snak Ckub Takin Gummy Bears	333	0	86.7	0	50	0	0	1000	4	330	30		0087076519063	piece:2
+Socker Bit Sweet Gummy Mix	334	3.1	78.1	0.6	56.2	0	0.6	94	-		32		0860012388813	pc:8
 Solely Organic Mango & Passionfruit Gummies	300	1	73.3	0	56.7	6.7	0	0			30		0850023073570
-Soley Organic Fruit Gummies Snack Pack Mango And Strawberry	300	0	70	0	35	5		0	-		20		0850052997700
+Soley Organic Fruit Gummies Snack Pack Mango And Strawberry	300	0	70	0	35	5		0	-		20		0850052997700	pouch:20
 Sweet-Land Gummibärli	331	0.1	81	0.5	56		0.1		-				4061458042710
 Up&Up Apple Cider Vinegar Gummies	2	0	0.6	0	0.2		0	0	-				0672975244187
 Vegan Gummies	333	0	83.3	0	50		0	83	4	160c 330 440 903			0856091007158
-3d Gummy Candy	333	0	86.7	0	63.3				4	129 133 296 331 334	30		0810051808018
-Albanese Gummi Watermelon Slices	290	3.2	71	0	45.2	0	0	48	-		31		0634418525468
-Amos Gummy Blocks	300	6.7	70	0	50			33	-		30		0810051804591
-Favorite Day Gummy block house	333	6.7	76.7	0	53.3	0	0	33	4	102 129 133 171 296 330 422 428 903	30		0085239537503
+3d Gummy Candy	333	0	86.7	0	63.3				4	129 133 296 331 334	30		0810051808018	piece:2.3
+Albanese Gummi Watermelon Slices	290	3.2	71	0	45.2	0	0	48	-		31		0634418525468	piece:3.9
+Amos Gummy Blocks	300	6.7	70	0	50			33	-		30		0810051804591	piece:6
+Favorite Day Gummy block house	333	6.7	76.7	0	53.3	0	0	33	4	102 129 133 171 296 330 422 428 903	30		0085239537503	piece:6
 Gummy candy swedish berries	358	0	87	0	71		0	60	4	330 903 905 905a			0057700215470
 Infin Brands Cheery Chews Gummy Rush	344	0	78.1	0	56.2	0	0	0	4	102 110 129 133 171 296 330 428	32		0628235190107
 Nature Made D3 + K2 Gummies	60	0	12	0	8	0	0	0	4	322 330 331 440	25		0031604002510
-Nature’s Bounty Ashwagandga Gummies	25	0	5	0	4				-		100		0074312012242
-Peelerz Gummy Banana	367	3.3	80	3.3	60			67	4	102 171 270 296 330 331 407 420 422 428 440 903	30		0810051812411
-Sour Punch Gummies	367	0	86.7	0	53.3	0	0	0	4	296 330 334	30		0041364881287
-Spearmint sugarfree gum, spearmint	167	0	66.7	0	0			0	4	321 322 420 422 903 950 951 965	3		0022000014245
-Starburst Gummied	321	3.6	78.6	0	64.3			0	-		28		0022000298577
+Nature’s Bounty Ashwagandga Gummies	25	0	5	0	4				-		100		0074312012242	gummy:50
+Peelerz Gummy Banana	367	3.3	80	3.3	60			67	4	102 171 270 296 330 331 407 420 422 428 440 903	30		0810051812411	piece:6
+Sour Punch Gummies	367	0	86.7	0	53.3	0	0	0	4	296 330 334	30		0041364881287	gummy:3
+Spearmint sugarfree gum, spearmint	167	0	66.7	0	0			0	4	321 322 420 422 903 950 951 965	3		0022000014245	piece:1.5
+Starburst Gummied	321	3.6	78.6	0	64.3			0	-		28		0022000298577	piece:4
 Tajin gummy bears	333	0	86.7	0	50	0	0	0	-		30		0087076809065
 Trident gum spearmint sugar free1x18 pc	278	0	55.6	0	0			0	4	133 321 322 420 421 422 950 951 955 967	2		0012546615310
-White spearmint sugarfree gum, spearmint	250	0	100	0	0			0	4	133 321 322 420 500 903 950 951 967	2		0022000019172
-Chewing gum	273	0	72.7	0	54.5	0	0	0	4	102 322 330 331 415 422	6		7622210416780
-Chewy gummies and sour gel	346	3.1	78.6	0	53.5		0	16	4	102 129 133 1400 171 202 296 330 331 414 420 428 440	32		0041116232008
-Albanese Sour Gummy Worms	312	6.2	71.9	0	43.8	0	0	31	4	102 110 129 133 171 270 297 330 428 440	32		0634418523563
-Albanese Spooktacular Gummies	312	3.1	68.8	0	43.8	0	0	47	-		32		0634418525147
-Albanese True To Fruit Gummy Bears	312	6.2	68.8	0	43.8	0	0	47	4	270 296 330 428 440	32		0634418525758
-Bubble gumballs	333	0	83.3	0	66.7			0	4	129 321 322 422 951 962	6		0042897660561
-Doublemint gum	370	0	74.1	0	74.1			0	4	171 321 322 414 422 950 951	3		0022000109965
-Gourmet gummies, brut & rose	325	7.5	72.5	0	45	0	0	50	4	270 330 428 903	40		0844911004234
-Gum	370	0	74.1	0	74.1			0	4	129 133 321 322 422 962	3		0022000109972
-Gummy Stars	367	0	90	0	56.7	0	0	135	4	160c 296 331 903	30		0099482475390
-Life savers, gummies candy	325	2.5	77.5	0	65			0	4	102 129 133 330 428 903 905 905a	40		0022000011565
+White spearmint sugarfree gum, spearmint	250	0	100	0	0			0	4	133 321 322 420 500 903 950 951 967	2		0022000019172	piece:2
+Chewing gum	273	0	72.7	0	54.5	0	0	0	4	102 322 330 331 415 422	6		7622210416780	piece:5.5
+Chewy gummies and sour gel	346	3.1	78.6	0	53.5		0	16	4	102 129 133 1400 171 202 296 330 331 414 420 428 440	32		0041116232008	gummies with gel:4.5
+Albanese Sour Gummy Worms	312	6.2	71.9	0	43.8	0	0	31	4	102 110 129 133 171 270 297 330 428 440	32		0634418523563	pc:4.6
+Albanese Spooktacular Gummies	312	3.1	68.8	0	43.8	0	0	47	-		32		0634418525147	piece:4.6
+Albanese True To Fruit Gummy Bears	312	6.2	68.8	0	43.8	0	0	47	4	270 296 330 428 440	32		0634418525758	piece:3.6
+Bubble gumballs	333	0	83.3	0	66.7			0	4	129 321 322 422 951 962	6		0042897660561	piece:6
+Doublemint gum	370	0	74.1	0	74.1			0	4	171 321 322 414 422 950 951	3		0022000109965	stick:2.7
+Gourmet gummies, brut & rose	325	7.5	72.5	0	45	0	0	50	4	270 330 428 903	40		0844911004234	piece:2.5
+Gum	370	0	74.1	0	74.1			0	4	129 133 321 322 422 962	3		0022000109972	stick:2.7
+Gummy Stars	367	0	90	0	56.7	0	0	135	4	160c 296 331 903	30		0099482475390	piece:5
+Life savers, gummies candy	325	2.5	77.5	0	65			0	4	102 129 133 330 428 903 905 905a	40		0022000011565	piece:4
 Milk chocolate covered gummi bears	350	2.5	65	20	50	0	6.2	38	4	102 110 129 133 322 330 428 901 903	40		0655956002778
-Octopus gummi candy	321	3.6	75	0	42.9	0	0	36	4	102 110 129 133 171 270 297 325 327 330 420 428	28		0041420016288
-Original sugarfree fruity chews gum, original	250	0	100	0	0			0	4	102 321 322 420 421 903 950 951 967	2		0022000012852
-Sour gummi candy	323	3.2	77.4	0	45.2			65	4	102 110 129 133 171 270 297 325 327 330 331 428	31		0041420020650
-Trident gum original sugar free1x3 pk	263	0	52.6	0	0			0	4	321 322 420 421 422 950 951 967	2		0012546011372
-Wild berries gummies candy, wild berries	317	3.5	77.6	0	63.5			18	4	102 129 133 330 428 903 905 905a	57		0022000020994
-Winterfrost sugarfree gum	167	0	66.7	0	0			0	4	321 322 420 422 903 950 951 965	3		0022000014269
-Aldi Gummy Sharks Blue Raspberry	387	6.5	80.6	3.2	48.4		3.2	81	-		32		4069365522301
+Octopus gummi candy	321	3.6	75	0	42.9	0	0	36	4	102 110 129 133 171 270 297 325 327 330 420 428	28		0041420016288	piece:14
+Original sugarfree fruity chews gum, original	250	0	100	0	0			0	4	102 321 322 420 421 903 950 951 967	2		0022000012852	piece:2
+Sour gummi candy	323	3.2	77.4	0	45.2			65	4	102 110 129 133 171 270 297 325 327 330 331 428	31		0041420020650	piece:2.8
+Trident gum original sugar free1x3 pk	263	0	52.6	0	0			0	4	321 322 420 421 422 950 951 967	2		0012546011372	piece:1.9
+Wild berries gummies candy, wild berries	317	3.5	77.6	0	63.5			18	4	102 129 133 330 428 903 905 905a	57		0022000020994	pack:56.7
+Winterfrost sugarfree gum	167	0	66.7	0	0			0	4	321 322 420 422 903 950 951 965	3		0022000014269	piece:1.5
+Aldi Gummy Sharks Blue Raspberry	387	6.5	80.6	3.2	48.4		3.2	81	-		32		4069365522301	piece:4.5
 Peeps gummies	333	3.3	76.7	0	76.7	0	0	100	4	171 330 331 428			0038252870133
 Reset Lemon Gummy	312	8.2	75	0	75	0	0	30	4	327 330 420 440 452	40		4902750709799
 Sundown multivitamin gummies	15	0	3	0	2		0		-				0030768304171
 Xylitol gum	2	0	0.9	0	0		0	0	4	170 322 414 422 967			0700596000810
-Amos Peelerz Gummy Eggs	333	3.3	76.7	0	53.3			83	-		30		0810179084257
+Amos Peelerz Gummy Eggs	333	3.3	76.7	0	53.3			83	-		30		0810179084257	piece:5
 Amos Peelerz Gummy grape	319	2.9	76.4	0.2	55.8			88	-				6936756278346
 Assorted gummy bears	333	10	70	3.3	53.3	0	1.7		-				0850009366375
-Beast Bites Creatine Infused Gummies - Sour Watermelon Splash	220	0	56	0	32	0	0	80	-		25		0659657931122
+Beast Bites Creatine Infused Gummies - Sour Watermelon Splash	220	0	56	0	32	0	0	80	-		25		0659657931122	gummy:5
 Better Sour Gummy Stars	40	0	19	0	3	6		40	-		28		0850064944341
-Bourbon Kashiwazaki Fettuccine Gummi Italian Grape Aji Ep	344	6	80	0	64	0	0	50	-		50		4901360803460
-Bowl & Basket Limited Edition Gummy Eyeballs	333	0	80	0	60	0	0	0	-		30		0041190093861
-Buck Naked Bears Pure Honest Bare Better Gummies	333	0	83.3	0	66.7			0	-		30		0850019070026
+Bourbon Kashiwazaki Fettuccine Gummi Italian Grape Aji Ep	344	6	80	0	64	0	0	50	-		50		4901360803460	package:50
+Bowl & Basket Limited Edition Gummy Eyeballs	333	0	80	0	60	0	0	0	-		30		0041190093861	piece:7.5
+Buck Naked Bears Pure Honest Bare Better Gummies	333	0	83.3	0	66.7			0	-		30		0850019070026	gummy:1.8
 Chewing Gum - Spearmint Gum	2	0	1	0	1		0	0	-				0892327002009
-Clam Shack Gumbo	73	3.7	6.9	3.3	1.2	0.8	0.8	343	-		245		0077958530040
+Clam Shack Gumbo	73	3.7	6.9	3.3	1.2	0.8	0.8	343	-		245		0077958530040	cup:245
 Creamy Chicken Gumbo Instant Ramen	453	7.8	56.2	20.3	1.6		9.4	1703	-				0781231000297
-Cunnies Gummies Creatine Infused Gummies Sour Watermelon Flavoured Gummies	250	0	50	0	0	0	0	250	-		16		9362296000036
+Cunnies Gummies Creatine Infused Gummies Sour Watermelon Flavoured Gummies	250	0	50	0	0	0	0	250	-		16		9362296000036	piece:4
 Equate Glucose Gummies	356	0	88.7	0	88.7	0.2	0	2	4	330 331 440			0194346264063
-Favorite Day Eerie Witch Gummy Noodles	333	3.3	80	0	60	0	0	33	-		30		0198420641801
-Favorite Day Peekaboo Sweet Mango Gummy Candy	321	3.6	75	0	53.6	0	0	36	-		28		0196761470180
-Fleet Farm Mini Sour Gummi Worms	312	6.2	71.9	0	46.9	0	0	47	-		32		0034952369984
+Favorite Day Eerie Witch Gummy Noodles	333	3.3	80	0	60	0	0	33	-		30		0198420641801	container:90.1
+Favorite Day Peekaboo Sweet Mango Gummy Candy	321	3.6	75	0	53.6	0	0	36	-		28		0196761470180	piece:7
+Fleet Farm Mini Sour Gummi Worms	312	6.2	71.9	0	46.9	0	0	47	-		32		0034952369984	piece:4.6
 Frankford Gummy lunchables	333	6.7	73.3	0	50		0	0	-				0041376110573
 Goli Nutrition Apple Cider Vinegar Gummies	250	0	66.7	0	16.7	0	0	0	-				0628176357812
 Gorilla Mind Red Gummy Fish	3	0	0.4	0	0			17	-		473	1	0810113512884
@@ -583,30 +583,30 @@ Greenwise Adhwagandha gummies	286	0	71.4	0	57.1			71	-		7		0041415654778
 Gumbo with uncured sausage white meat chicken & shrimp	65	4.1	6.9	2.4	1.2	0.8	1	359	-				0077958848046
 Gummy Blocks	300	6.7	70	0	50	0	0		-				0195602069415
 Gummy candy	333	7.4	70.4	0	48.1	0	0	130	-				0041420067037
-Happy Candy Gummy Hearts	300	0	65	0	15	15		75	-		20		0860012360574
+Happy Candy Gummy Hearts	300	0	65	0	15	15		75	-		20		0860012360574	bag:20
 Haribo Goldbeats Pineapple Gummy Bears	333	6.7	76.7	0	46.7		0		-				0042238724730
-Haribo Gummy Bears; Red, White, and Blue	333	6.7	76.7	0	46.7			0	-		30		0042238726086
+Haribo Gummy Bears; Red, White, and Blue	333	6.7	76.7	0	46.7			0	-		30		0042238726086	piece:2.3
 Hating Harry Potter Gummies	338	5.7	77	0.5	46		0.1	12	-		100		3103224009259
-Jolly Rancher 2 in 1 Gummies	321	0	82.1	0	60.7			107	-		28		0010700530134
-Jolly Rancher Sour lemonade Stand Gummies	333	0	83.3	0	63.3			100	-		30		0010700859143
-Jolly Rancher Tropical Gummies	333	0	80	0	60			100	-		30		0010700858832
+Jolly Rancher 2 in 1 Gummies	321	0	82.1	0	60.7			107	-		28		0010700530134	piece:5.6
+Jolly Rancher Sour lemonade Stand Gummies	333	0	83.3	0	63.3			100	-		30		0010700859143	piece:6
+Jolly Rancher Tropical Gummies	333	0	80	0	60			100	-		30		0010700858832	piece:4.3
 Kuli Kuli Super Gummies Moringa & Turmeric	200	50	0	0	0		0	0	-				0850030552143
-Lady May Gummi Bees	321	0	82.1	0	50	0			-		28		0856091007899
+Lady May Gummi Bees	321	0	82.1	0	50	0			-		28		0856091007899	piece:3.1
 MaryRuth's Mary Ruth's Organic Kids Probiotic Gummies	100	0	30	0	20	0	0	500	-				0850029392279
 MegaFood Prenatal Multi Gummies	83	3.3	16.7	3.3	6.7	0	0	50	-				0051494104378
 Mentos Vitamins Gum	250	0	75	0	0		0	250	-				0073390011086
-Nature Made C Gummies	321	0	78.6	0	50	0	0	500	-		14		0031604000028
+Nature Made C Gummies	321	0	78.6	0	50	0	0	500	-		14		0031604000028	gummy:3.5
 Nature To Go Peel’d Peelable Tangerine Gummies	321	3.6	75	0	50	0	0	107	-		28		0810155480059
 Nature's Truth Apple Cider Vinegar Gummies	400	0	100	0	80		0	300	-				0840093114235
 Nature's Truth Sambucus Black Elderberry Gummies	203	0	48.8	0	40.7		0	163	-				0840093113733
-Nerds Cherry Lemonade Blitz Gummy Clusters	333	3.3	83.3	0	70	0	0	150	-		30		0079200087975
-Nice! Gummy Burst Cotton Candy Grape	344	6.2	81.2	0	65.6			31	-		32		0195602302604
+Nerds Cherry Lemonade Blitz Gummy Clusters	333	3.3	83.3	0	70	0	0	150	-		30		0079200087975	piece:1.9
+Nice! Gummy Burst Cotton Candy Grape	344	6.2	81.2	0	65.6			31	-		32		0195602302604	piece:4
 Orbitel Gummy Boba Latte	55	0.9	10.2	1.3	8.1	0	1	36	-		470	1	0850021166656
 Oscar Meyer Gummy Bologna	346	5.8	78.8	0	71.2			58	-		52		0041376114229
-Peelerz Gummy Pumpkins	367	0	86.7	0	53.3				-		30		0195602308361
+Peelerz Gummy Pumpkins	367	0	86.7	0	53.3				-		30		0195602308361	piece:5
 Skittles Original Skittle Gummies	333	3.3	80	0	63.3			0	-		30		0022000301154
-Smart Sweets Gummy Worms	300	6	72	0	6	4	0	140	-		50		0669809203922
-Smart Sweets Tropical Sours Gummy Candy	267	0	80	0	6.7	13.3	0	200	-		30		0669809202628
+Smart Sweets Gummy Worms	300	6	72	0	6	4	0	140	-		50		0669809203922	bag:50
+Smart Sweets Tropical Sours Gummy Candy	267	0	80	0	6.7	13.3	0	200	-		30		0669809202628	piece:2.5
 Solely Organic Mango & Guava Whole Fruit Gummies	267	3.3	66.7	0	33.3	3.3	0	0	-				0850023073686
 Spring Valley Adult Prenatal Gummy	21	0	4.2	0	3.2		0	0	-		2		0681131281331
 Strawberry Sensation Gummy Bears	360	8	72	0	48	0	0	0	-				0034017441679
@@ -614,42 +614,42 @@ Super Gummy Mix	357	3.6	85.7	0	57.1	0	0		-				0858493005435
 Sweet Lounge Cola Gummies	331	0.2	82.4	0	52.2		0	275	-		100		5060754920714
 Sweet cola artificially flavored gummy candy bottles	344	6.2	78.1	0	46.9		0	0	-				20866419
 Sweet smiles Blue Gummi Sharks	333	6.7	76.7	0	36.7	0	0	0	-				8690840221257
-Trader Joe's Juicy Apple Gummy Candy	300	3.3	66.7	0	53.3			0	-		30		00817790
+Trader Joe's Juicy Apple Gummy Candy	300	3.3	66.7	0	53.3			0	-		30		00817790	piece:6
 UltraLife Women's Multi-Vitamin Gummies	0	0	0	0	0	0	0	0	-				9310645469799
 Worlds Best Tasting Gummies Super Mix	357	0	82.1	0	71.4	0	0		-				0858493005312
-jolly rancher Gummies, Sour Awesome Reds	344	0	84.4	0	62.5			94	4	110 129 133 296 330 331	32		0010700859167
-Albanese Cottontail Gummies	290	3.2	71	0	45.2	0	0	65	-		31		0634418525475
+jolly rancher Gummies, Sour Awesome Reds	344	0	84.4	0	62.5			94	4	110 129 133 296 330 331	32		0010700859167	piece:3.6
+Albanese Cottontail Gummies	290	3.2	71	0	45.2	0	0	65	-		31		0634418525475	piece:3.1
 Bettycroker SpongeBob gummies	80	0	19	0	11		0	400	-		1		0016000223257
-Campbell’s Chunky Bowls Spicy Chicken and Sausage Gumbo	46	2.8	6	1.2	1.2	0.5	0.3	255	-		432		0051000289711
-Fajita Nectar Mixed Gummy	358	6.2	66.7	6.2	60.4	2.1			-		48		4902555126760
+Campbell’s Chunky Bowls Spicy Chicken and Sausage Gumbo	46	2.8	6	1.2	1.2	0.5	0.3	255	-		432		0051000289711	container:432
+Fajita Nectar Mixed Gummy	358	6.2	66.7	6.2	60.4	2.1			-		48		4902555126760	pack:48
 Home Town Candies Gummy lightsabers	100	2	24	0	15	0	0		-				0024354580056
-Jarritos Sour Gummies	364	3	81.8	0	60.6		0	91	-		33		0018804059322
-Qt Chamoy Gummy Bears	333	6.7	83.3	0	53.3	3.3	0	333	-		30		0034952159141
-Sour Gummy Skittles	333	3.3	83.3	0	66.7			0	-		30		0022000298706
+Jarritos Sour Gummies	364	3	81.8	0	60.6		0	91	-		33		0018804059322	plece:4.7
+Qt Chamoy Gummy Bears	333	6.7	83.3	0	53.3	3.3	0	333	-		30		0034952159141	piece:3.8
+Sour Gummy Skittles	333	3.3	83.3	0	66.7			0	-		30		0022000298706	piece:2
 Sprouts 5 Flavor Natural Gummies	312	3.1	68.8	0	43.8			47	-		32		0810057557699
-Trolli gummi pop cherry lemon	145	1.3	35.5	0	29.6	0	0	10	-		152		0070640025466
-Zombie Fruit Gummies	340	0	86.7	0	73.3	3.3		207	-		15		5060319171742
-Albanese 12 Flavor Gummy Bears	312	3.1	68.8	0	43.8	0	0	62	-		32		0744193523808
-Albanese Jolly Gingerbread Gummies	281	3.1	68.8	0	43.8			62	-		32		0634418526502
-Albanese True To Fruit Exotic Fruit Gummy Bears	312	3.1	68.8	0	40.6	0	0	47	-		32		0874418524805
-Beast Bites Creatine Gummies	220	0	56	0	32	0	0	80	-		25		0659657151728
-Bourbon Fettuccine Gummy Grape	330	6.4	79.8	0	76.6	3.2		40	-		50		4901360352142
-Buc-ee’s Blue Gummi Sharks	344	6.2	78.1	0	43.8	0	0	0	-		32		0192484105361
+Trolli gummi pop cherry lemon	145	1.3	35.5	0	29.6	0	0	10	-		152		0070640025466	pop:50.7
+Zombie Fruit Gummies	340	0	86.7	0	73.3	3.3		207	-		15		5060319171742	bag:15
+Albanese 12 Flavor Gummy Bears	312	3.1	68.8	0	43.8	0	0	62	-		32		0744193523808	pc:3.6
+Albanese Jolly Gingerbread Gummies	281	3.1	68.8	0	43.8			62	-		32		0634418526502	piece:3.6
+Albanese True To Fruit Exotic Fruit Gummy Bears	312	3.1	68.8	0	40.6	0	0	47	-		32		0874418524805	piece:3.6
+Beast Bites Creatine Gummies	220	0	56	0	32	0	0	80	-		25		0659657151728	gummy:5
+Bourbon Fettuccine Gummy Grape	330	6.4	79.8	0	76.6	3.2		40	-		50		4901360352142	bag:50
+Buc-ee’s Blue Gummi Sharks	344	6.2	78.1	0	43.8	0	0	0	-		32		0192484105361	piece:8
 Bum Green Gummy That age Pre Workout	1	0	0.3	0				65	-		355	1	0850039445866
-Cororo Grape Gummies	312	2.1	75	0	12.5	54.2	0		-		48		0011152867748
-Double Bubble Very Cherry Gumballs	375	0	87.5	0	75			0	-		8		0059642135571
-Giant Gumdrops	333	0	80	0	46.7			83	-		30		0688267586385
-Happy Yummies Gourmet Gummies	357	3.6	82.1	0	67.9	0	0	61	-		28		0753182185132
-Hi-Chew Gummies Sour	333	3.3	76.7	0	53.3			17	-		30		0850017589483
-Marino Harry Potter Gummies	333	6.1	75.8	0	45.5			30	-		33		0042238726666
-Nerds Gummy Clusters (Individually Wrapped)	357	3.6	82.1	0	71.4	0	0	143	-		28		0079200089368
-Nerds Gummy Clusters, Frosty	333	2	83.3	0	70	0	0	133	-		30		0079200083151
-Original Gummy Factory Sour Gummy Fruits	300	3.3	73.3	0	43.3			83	-		30		0857616004119
-Peelerz Gummy Mummy	367	3.3	86.7	0	60	0	0	33	-		30		0810179081027
-Peeps Marshmallow Flavored Gummies	333	6.7	76.7	0	60		0	50	-		30		0038252870324
-Qt Cosmic Gummy Rings	367	3.3	86.7	0	73.3	0	0	50	-		30		0034952159110
-The Hershey Jolly Rancher Gummies	367	0	93.3	0	66.7			67	-		30		0010700606389
-Tropical Fields Mochi Gummies	340	2	84	1	40	0	0	250	-		50		0810019603587
+Cororo Grape Gummies	312	2.1	75	0	12.5	54.2	0		-		48		0011152867748	pack:48
+Double Bubble Very Cherry Gumballs	375	0	87.5	0	75			0	-		8		0059642135571	piece:8
+Giant Gumdrops	333	0	80	0	46.7			83	-		30		0688267586385	piece:4.3
+Happy Yummies Gourmet Gummies	357	3.6	82.1	0	67.9	0	0	61	-		28		0753182185132	piece:4.7
+Hi-Chew Gummies Sour	333	3.3	76.7	0	53.3			17	-		30		0850017589483	piece:6
+Marino Harry Potter Gummies	333	6.1	75.8	0	45.5			30	-		33		0042238726666	piece:5.5
+Nerds Gummy Clusters (Individually Wrapped)	357	3.6	82.1	0	71.4	0	0	143	-		28		0079200089368	pack:14
+Nerds Gummy Clusters, Frosty	333	2	83.3	0	70	0	0	133	-		30		0079200083151	piece:1.9
+Original Gummy Factory Sour Gummy Fruits	300	3.3	73.3	0	43.3			83	-		30		0857616004119	piece:2
+Peelerz Gummy Mummy	367	3.3	86.7	0	60	0	0	33	-		30		0810179081027	piece:5
+Peeps Marshmallow Flavored Gummies	333	6.7	76.7	0	60		0	50	-		30		0038252870324	piece:4.3
+Qt Cosmic Gummy Rings	367	3.3	86.7	0	73.3	0	0	50	-		30		0034952159110	piece:3
+The Hershey Jolly Rancher Gummies	367	0	93.3	0	66.7			67	-		30		0010700606389	piece:4.3
+Tropical Fields Mochi Gummies	340	2	84	1	40	0	0	250	-		50		0810019603587	pack:50
 Twizders GUMMIES ORIGINAL FLAVORS	321	3.6	71.4	0	60.7		0	71	4	102 133 296 330 331 903 905 905a			0034000943500
 Black Elderberry Gummies	20	0	4	0	2	0	0	0	-				0681131428088
 Childrens Gummy Dinos	250	0	50	0	50		0	0	-				0050428349373
@@ -691,35 +691,35 @@ Ultimate Gourmet Select Gummi Worms	300	5	65	0	47.5	0	0	0	4	102 110 129 133 270 
 Ultimate Gourmet Select Sour Neon Gummi Worms	325	5	75	0	52.5	0	0	12	4	102 110 129 133 171 296 297 330 420 428	40		0627976300868
 Cottage Country Gummy Bears	325	2.5	80	0	45	0	0	38	4	102 270 325 330 428	40		0679079492476
 Cottage Country Gummy Blue Sharks	325	5	77.5	0	50	0	0	12	4	330 428 440 903	40		0679079490120
-Marks & Spencers Percy Pig soft fruit flavour gums	346	0.8	85.4	0.2	59.7	0.5	0.1	12	4	296 330 901	170		00958349
+Marks & Spencers Percy Pig soft fruit flavour gums	346	0.8	85.4	0.2	59.7	0.5	0.1	12	4	296 330 901	170		00958349	bag:170
 Mentos Chewing gum pure fresh cherry flavour	196	0	71	1	0.5		0.9	52	4	120 133 296 321 322 330 334 420 421 422 466 473 903 950 951 955 965 967			80879299
 Mentos Gum Tropical Flavour	198	0	70	1.8	0		1.8	16	4	160c 296 321 322 330 334 415 420 421 422 466 473 903 950 951 955 965 967			80835479
-Uha Premium Gummy	321	7.1	71.4	0.4	71.4		0.4		-		28		0011152782201
+Uha Premium Gummy	321	7.1	71.4	0.4	71.4		0.4		-		28		0011152782201	pouch:28
 Bubble Gum Juicy fruit	312	0	75	0	62.5	0	0	0	-				0064900429675
-Ovrload Crealyte Gummies	300	0	75	0	66.7	0			4	132 296 331 406 407 414 440 955 965	6		0604565876201
+Ovrload Crealyte Gummies	300	0	75	0	66.7	0			4	132 296 331 406 407 414 440 955 965	6		0604565876201	gummy:2
 Yupi Lunch Gummy Candy	342	5	80	0	62	0	0						8992741945462
 Haribo Fruit Flavour Gums With Sweet Foam Gum	345	5.8	79	0.5	53		0.1	8	4	330 428 901			5012035964764
 Wonka Magic Hat Gummies	320	3.3	76.7	0	46.7			79	-				0041420078477
 Compliments Gummi Worms	325	5	75	0	52.5		0		4	102			0068820134152
 Dare Real fruit gummies	333	0	83.3	0	50		0	83	-				0055653494706
-Sweet Shoppe Fruit Shaped Gummies	325	5	75	0	45	0	0	0			40		0667888339105
+Sweet Shoppe Fruit Shaped Gummies	325	5	75	0	45	0	0	0			40		0667888339105	piece:6.7
 Swizzels Squashies Bubble Gum Flavour	350	2.5	82.5	0	62.5		0		4	330 331 428 903			0662572451163
-Allan Candy Twizzlers Gummies - Strawberry	333	0	82.1	0	59	0	0	103	4	133 330 331 903 905 905a	39		0056600793927
-CheeryChews Gummy Rush Crunchers - Party Mix	340	4	80	0	70	0	0	0	4	160a 162 296 330 428 901 903	50		0628235199179
-CheeryChews Gummy Rush Neon Worms	360	6.7	86.7	0	53.3	0	0	30	-		30		0628235196734
-Founders & Farmers Gummy Glo Worms	333	5.1	79.5	0	48.7	0	0	218	-		39		0685666006155
+Allan Candy Twizzlers Gummies - Strawberry	333	0	82.1	0	59	0	0	103	4	133 330 331 903 905 905a	39		0056600793927	piece:4.3
+CheeryChews Gummy Rush Crunchers - Party Mix	340	4	80	0	70	0	0	0	4	160a 162 296 330 428 901 903	50		0628235199179	morceaux:2
+CheeryChews Gummy Rush Neon Worms	360	6.7	86.7	0	53.3	0	0	30	-		30		0628235196734	piece:6
+Founders & Farmers Gummy Glo Worms	333	5.1	79.5	0	48.7	0	0	218	-		39		0685666006155	piece:7.8
 Gourmet candy kittens gums	349	0.1	85	0.2	62		0.2	52	-				5060384262703
 Great Value Gummy bear	350	5	82.5	0	42.5	0	0	38	4	102 129 133 330 331 428 903			0628915561081
-Just Sour Bottle Gummies	350	7.5	80	0	55	0	0	25	-		40		0771047130011
+Just Sour Bottle Gummies	350	7.5	80	0	55	0	0	25	-		40		0771047130011	piece:4
 Nectar Peach Gummy	354	7.1	66.2	6.7	65.2			10	-		48		4902555126555
 President's Choice Wine gums candy	378	5.4	86.5	5.4	51.4	0	0.5	41	4	100 160c 163 260 270 428 901 903			0060383157456
-Uncle T Food Yuja Flavour Sugar Free Jelly Gummies	321	7.1	71.4	0	0	0	0	71	-		14		8802259022664
+Uncle T Food Yuja Flavour Sugar Free Jelly Gummies	321	7.1	71.4	0	0	0	0	71	-		14		8802259022664	bag:14
 Candy Kingdom Assorted Gummi Bears	325	5	75	0	55	0	0	0	4	102 129 133 330 428 903 905 905a	40		0064777103982
-Great Value Gummys	320	0	84	0	44			80	4	440	25		0627735263878
+Great Value Gummys	320	0	84	0	44			80	4	440	25		0627735263878	pouch:25
 Raindrops Gummy Pizza	350	7.5	77.5	0	52.5	0	0	12	4	133 150c 160c 270 330 420 428 440 471 901 903	40		92060506000699
-Sourgummes Skittles Gummies	333	2.1	83.3	0	66.7		0	10	-		48		0058496465001
-Sweet Shoppe Ice Cream Flavoured Gummies	325	7.5	72.5	0	52.5	0	0		4	102 129 133 171 296 330 422 428 903	40		0667888295470
-Cola Bottles Cheery Chews Gummy Rush	337	6.7	76.7	0	53.3		0	33	4	150 330	30		0628235190046
+Sourgummes Skittles Gummies	333	2.1	83.3	0	66.7		0	10	-		48		0058496465001	pack:48
+Sweet Shoppe Ice Cream Flavoured Gummies	325	7.5	72.5	0	52.5	0	0		4	102 129 133 171 296 330 422 428 903	40		0667888295470	piece:4
+Cola Bottles Cheery Chews Gummy Rush	337	6.7	76.7	0	53.3		0	33	4	150 330	30		0628235190046	piece:2
 Great Value Gummy sharks	333	4.4	77.8	0	53.3		0	44	-				0627735012216
 Gummies Sours	350	2.5	82.5	0	67.5		0		4	102 270 327 330 428			0064900431388
 Gummy sharks	325	5	72.5	0	50		0		4	330 428 903			0057800994411
@@ -727,110 +727,110 @@ Haribo Harry Potter Gummy Candies	350	5	77.5	0.2	52.5	0	0	5	4	901	40		4001686015
 Licorice gums	351	8.5	77.7	0.6	51.6	0.7	0.5	80	4	153 428 903			5010511473038
 Sainsbury's Wine Gums	344	3.6	81	0.5	42.9	0.1	0.1	4	4	100 163 296 428			5063334017668
 Sainsburys Kids Multivitamin Gummies	0	0	0	0	0	0	0	0	4	330 331 420 428			00430449
-Sup Creatine High Performance Gummies	341	17	65.9	0.7	49.6			37	4	120 330 406 422 428	14		9351594002958
+Sup Creatine High Performance Gummies	341	17	65.9	0.7	49.6			37	4	120 330 406 422 428	14		9351594002958	gummy:4.5
 Trident Spearmint gum	133	0	33.3	0	33.3		0	0	4	102 322 420 421 950 951 955 965 967			0057700011355
 Wild Things Gummy Grubs	308	0	76	0.4	27.2	2	0.4	140	4	330 335 336 440 903	25		5022775000202
-ANS Performance Creatine Gummies Orange Vibe	167	0	33.3	4.2	25	8.3	4.2	500	-		12		0628081006133
-Believe Supplements Apple Cider Vinegar Gummies	250	0	60	0	40	0	0	100	-		10		0628693732598
-Bon Bon Gummy Polar Bears	320	8	72	0	56	0	0	4	-		25		0628250516722
+ANS Performance Creatine Gummies Orange Vibe	167	0	33.3	4.2	25	8.3	4.2	500	-		12		0628081006133	gummy:3
+Believe Supplements Apple Cider Vinegar Gummies	250	0	60	0	40	0	0	100	-		10		0628693732598	jujube:5
+Bon Bon Gummy Polar Bears	320	8	72	0	56	0	0	4	-		25		0628250516722	package:50
 Bonbons gummies fresh (Framboise)	120	2	29	0	19		0		-				0628250516876
 Carnaby Sweet Gummy Sour Worms	350	5	82.5	0	62.5		0	0	-				0057800107668
 Chapman's Bubble Gum Ice Cream	118	0.6	16.3	5.6	12.4	0	3.9	19	-		180		0062942010684
 Cheery Chews Gummy Rush Sour Belt Bites Tangerene Dream	375	2.5	87.5	3.1	59.4	0	0.9	0	-		32		0628235199544
-Cheery Chews Gummy Rush Sour Bite Belts - Cotton Candy	375	2.5	87.5	3.1	59.4	0	0.9	0	-		32		0628235111034
+Cheery Chews Gummy Rush Sour Bite Belts - Cotton Candy	375	2.5	87.5	3.1	59.4	0	0.9	0	-		32		0628235111034	pc:4
 Compliments Gummi Bears	325	5	75	0	52.5	0	0		-				0055742562163
-Compliments Sour Wine Gums	359	5.1	82.1	0	46.2	0		13	-		39		0055742577853
-Dollarama Ice Pops Gummies	100	2	24	0	18	0	0	0	-		38		0667888304868
+Compliments Sour Wine Gums	359	5.1	82.1	0	46.2	0		13	-		39		0055742577853	piece:5.6
+Dollarama Ice Pops Gummies	100	2	24	0	18	0	0	0	-		38		0667888304868	piece:7.5
 Dubble Bubble Fizz'n Fizzing Bubble Gum	357	0	85.7	0	85.7		0	429	-				0062851370022
-Flav Apple Cider Vinegar Gummies	250	0	60	0	40	0	0	100	-		10		0628678525382
-FreezYums Freeze dried gummy worms	360	8	72	0	72	0	0	0	-		12		0802962393349
-Gobio Wine Gums	325	7.5	75	0	57.5				-		40		0687789220012
-Great Value Gummy Bunnies and Flowers	342	5.3	81.6	0	52.6	0	0	53	-		38		0627735275635
+Flav Apple Cider Vinegar Gummies	250	0	60	0	40	0	0	100	-		10		0628678525382	gummy:5
+FreezYums Freeze dried gummy worms	360	8	72	0	72	0	0	0	-		12		0802962393349	piece:3.1
+Gobio Wine Gums	325	7.5	75	0	57.5				-		40		0687789220012	bag:80
+Great Value Gummy Bunnies and Flowers	342	5.3	81.6	0	52.6	0	0	53	-		38		0627735275635	piece:7.6
 Great Value Sour Gummy Treats	350	2.5	82.5	0	55		0	50	-				0627735263052
 Gummies gélifiés	350	5	77.5	0	57.5		0	50	-				0771047025539
 Gummy Fruits	354	0	80.8	0	65.7		0	0	-				0810165013766
-Gummy Rush Sour Belt Bites, Blue Raspberry	375	2.5	87.5	3.1	59.4	0	0.9	0	-		32		0628235199483
+Gummy Rush Sour Belt Bites, Blue Raspberry	375	2.5	87.5	3.1	59.4	0	0.9	0	-		32		0628235199483	pc:4
 Gummy Worms	333	5.1	79.5	0	48.7	0	0	218	4	102 129 133 171 270 296 297 325 331 334 428			0774223423952
 Gummy candy cocktails	350	5	80	0	60		0	0	-		40		63068008000999
 Gummy easter bunnies	300	2.5	70	0	42.5	0	0	50	-				0813527006826
 Gummy tongues	336	4.5	77.3	0	54.5	0	0		-				0794711002827
-Haribo Pico-Balla Gummy Candies	400	1.2	90	5	60		2.5	62	-		40		8426617003449
-Herbaland Gummies Oh My Bears Gingerbread Chai Flavor, Gummy Bears	300	0	84	0	8	28	0	0	-		50		0813523007964
+Haribo Pico-Balla Gummy Candies	400	1.2	90	5	60		2.5	62	-		40		8426617003449	piece:1
+Herbaland Gummies Oh My Bears Gingerbread Chai Flavor, Gummy Bears	300	0	84	0	8	28	0	0	-		50		0813523007964	pouch:50
 House of Snacks Gummy Bears	308	2.6	76.9	0	43.6	0	0	64	-		39		0810085452706
 Huba Bubba Bubble gum	300	0	80	0	80		0	0	-				0064900431272
 Huer Milkshake Gummies	350	5	80	0	67.5	0	0	50	4	129 270 296 330 420 428 903			0771047004930
 Huer Pickleball Club Gummies	325	5	72.5	0	52.5	0			-		40		0771047596060
-Huer Tropical Avocado Gummies	325	5	72.5	0	52.5	0	0	25	-		40		0771047026086
-Huer Wine Gums	350	7.5	80	0					-		40		0771047301015
+Huer Tropical Avocado Gummies	325	5	72.5	0	52.5	0	0	25	-		40		0771047026086	piece:6.7
+Huer Wine Gums	350	7.5	80	0					-		40		0771047301015	piece:5.7
 Irresistibles Wine Gums	350	5	82.5	0	52.5	0	0	50	-				0059749988032
 Jelly Belly Gummies	325	0	82.5	0	60		0	75	-				16573796
 Jelly Belly Gummies Sours	325	0	82.5	0.5	62.5	0	0.5	75	-				0071570013202
 Jelly Belly Sour Gummies	325	0	82.5	0.5	62.5	0	0.5	75	-				0071570013233
-Ma Zone Bonbons Gummi Mix	325	5	77.5	0.5	60	0	0.2	38	-		40		0055144558399
-Maxi Sour Gummy Mix	326	4.7	74.4	0	53.5	0	0	12	-		43		0064777130032
+Ma Zone Bonbons Gummi Mix	325	5	77.5	0.5	60	0	0.2	38	-		40		0055144558399	morceaux:5
+Maxi Sour Gummy Mix	326	4.7	74.4	0	53.5	0	0	12	-		43		0064777130032	piece:5.4
 McCormicks Twists Torsades Cherry Gummy Candy	357	0	88.1	0	50			48	-		42		0067535496838
-Mott’s Fruitsations Assorted Fruit Gummies	348	0	82.6	0	43.5			152	-		23		0065633230965
+Mott’s Fruitsations Assorted Fruit Gummies	348	0	82.6	0	43.5			152	-		23		0065633230965	pouch:23
 Nature Valley Trail mixte chewing-gum granola bars	400	5.7	71.4	11.4	22.9	2.9	2.9	186	-				0065633278264
 Nerds Gummy Clusters (Rainbow)	350	2.5	82.5	0	70	0	0	138	-		40		0079200086756
 Nerds Gummy Clusters Cherry Raspberry	350	2.5	82.5	0	70	0	0	75	-		40		0079200089429
 Nobel Petagu Gummies	340	12	72	2	72			120	-		50		4902124072306
 On Dea Chocolate Chocolate Covered Gummy Bears	380	6	68	10	49	0	6	40	-				0627176231498
-On the Run Marché Express Sour Pop Bottle Gummies	350	7.5	80	0	55	0	0	25	-		40		0827064092662
+On the Run Marché Express Sour Pop Bottle Gummies	350	7.5	80	0	55	0	0	25	-		40		0827064092662	piece:4
 Pc Wine Gums	350	5	82.5	0	40			25	-		40		0060383087319
-Real Fruit Hot Wheels Gummies	333	0	82.1	0	48.7	0	0	103	4	330 331 903	39		0055653231950
+Real Fruit Hot Wheels Gummies	333	0	82.1	0	48.7	0	0	103	4	330 331 903	39		0055653231950	candy:5.6
 Selection Gummi Bears	300	5	70	0	47.5	0	0	0	-				0059749967426
 Selection Sour Gummies	350	2.5	85	0	55		0		-				0059749968614
-Sour Patch Kids Tropical fruit flavour gums	326	2.8	77	0.2	0.7		0.1	0	-		24		7622202353901
-Sweet Shoppe Freeze-Dried Gummy Peach Rings	400	5.7	94.3	0	57.1	0	0	0	-		35		0667888633548
-Sweet Sixteen Gummies	350	2.5	82.5	0	62.5	0	0	50	-		40		0771665164733
+Sour Patch Kids Tropical fruit flavour gums	326	2.8	77	0.2	0.7		0.1	0	-		24		7622202353901	sweet:3.5
+Sweet Shoppe Freeze-Dried Gummy Peach Rings	400	5.7	94.3	0	57.1	0	0	0	-		35		0667888633548	bag:35
+Sweet Sixteen Gummies	350	2.5	82.5	0	62.5	0	0	50	-		40		0771665164733	piece:5
 Sweet Sixteen Jujube And Gummy	350	2.5	80	0.2	52.5	0	0	50	-		40		0771665164689
-Tajubo Sour String Gummies	377	3.3	86.7	3.3	63.3	0	3.3	0	-		30		0060631928395
-Target Wicked Gummy Candies	333	3.3	83.3	0	56.7	0	0	67	-		30		0038252985028
+Tajubo Sour String Gummies	377	3.3	86.7	3.3	63.3	0	3.3	0	-		30		0060631928395	piece:1
+Target Wicked Gummy Candies	333	3.3	83.3	0	56.7	0	0	67	-		30		0038252985028	piece:5
 The PUR Company, Peppermint Three, Sugar Free Gum	5	0	2	0	0		0	0	-				0830028004489
 The rotten fruit box Blueberry gummy	225	1.2	55	0.5	47.5		0	0	-				5600811501038
 Tic tac bubble gum	333	0	66.7	0	66.7		0	0	-				0062020220981
 Tic tac gum	5	0	2	0	0		0	0	-				0062020055248
 Trident gum original flavour	211	0	52.6	0	0		0	0	-				0057700012727
-Waterbridge Sour Win Gums	350	5	82.5	0	40	0	0	25	-		40		0777034026206
+Waterbridge Sour Win Gums	350	5	82.5	0	40	0	0	25	-		40		0777034026206	piece:5.7
 Western Family Wine Gums Candy	359	2.6	84.6	0	51.3	2.6	0		-				0062639352417
-Yu pik Gummy Bears	316	2.6	76.3	0.3	50	0		39	-		38		0805509021842
+Yu pik Gummy Bears	316	2.6	76.3	0.3	50	0		39	-		38		0805509021842	candy:3.2
 Yumearth Gummy fruit	354	0	80.8	0	65.7	0	0	278	-				0810165018518
 Yummy yummy gummy candy Cola bottles	367	6.7	83.3	0	50	0	0	0	-		10		0818480010064
 Zen-noh Tochigi Skyberry Strawberry gummy	315	4.8	77.5	0.2	72.5	4		40	-		40		4908012001434
-joe's Tasty Travels Berries and Bears Gummies	325	2.5	77.5	0.2	52.5	0	0	10	-		40		0664989635440
-7-Select Sour Jelly Gummies	330	4.3	77.4	0.2	57	0	0	0	-		230		0421401023861
-Allan Candy Jolly Rancher Gummies	333	0	83.3	0	59.5	0	0	107	-		42		0066259769150
+joe's Tasty Travels Berries and Bears Gummies	325	2.5	77.5	0.2	52.5	0	0	10	-		40		0664989635440	assorted piece:5
+7-Select Sour Jelly Gummies	330	4.3	77.4	0.2	57	0	0	0	-		230		0421401023861	package:230
+Allan Candy Jolly Rancher Gummies	333	0	83.3	0	59.5	0	0	107	-		42		0066259769150	piece:10.5
 Eiwa Marshmallow Gummy	325	5	77.5	0	57.5	0	0	5	-		40		0894437001224
-Jus' Better Gummy Bears	325	2.5	80	0	45	0	0	38	-		40		0778367521284
-Koala Sour Cherry Cola Flavour Gummy Candy	350	5	77.5	0	67.5	0	0	125	-		40		0055656101434
-Nosh Gummy Bears	357	4.8	81	0		0	0		-		42		0771058800552
-On The Run Gummies Gommeux	350	7.5	75	0	67.5	0		25	-		40		0827064092686
+Jus' Better Gummy Bears	325	2.5	80	0	45	0	0	38	-		40		0778367521284	piece:2.9
+Koala Sour Cherry Cola Flavour Gummy Candy	350	5	77.5	0	67.5	0	0	125	-		40		0055656101434	piece:4
+Nosh Gummy Bears	357	4.8	81	0		0	0		-		42		0771058800552	morceaux:2.6
+On The Run Gummies Gommeux	350	7.5	75	0	67.5	0		25	-		40		0827064092686	piece:5
 On The Run Sour Ocean Gummies	350	5	82.5	0	60	0	0	12	-		40		0827064092655
 Original flavour bubble gum	333	0	83.3	0	66.7		0	0	4	127 129 321			0059642927312
-Peelerz (Grape) Gummy Candy	350	2.5	85	0	50			88	-		40		0826940170814
+Peelerz (Grape) Gummy Candy	350	2.5	85	0	50			88	-		40		0826940170814	morceaux:5
 Qq Gummy Candy with Blueberry	318	6	73	0.2	51		0.2		-		100		6920548867146
-Starburst Sour Gummies	350	2.5	82.5	0	67.5	0	0	12	-		40		0058496469634
+Starburst Sour Gummies	350	2.5	82.5	0	67.5	0	0	12	-		40		0058496469634	piece:4
 Swizzels Squashies Drumstick Strawberry & Cream Flavour Gums	356	3.4	84	0.2	63		0	28	4	330 331 428 440	20		5010478261471
-Twizzlers Gummies	308	5.1	74.4	0	61.5	0		77	4	102 133 296 330 428 903 905 905a	39		0056600809567
+Twizzlers Gummies	308	5.1	74.4	0	61.5	0		77	4	102 133 296 330 428 903 905 905a	39		0056600809567	piece:5.6
 Everland Organic Coconut Cream Guar Gum Free	193	1.2	1.2	20.5	1.2	0	18.1		-				0059443200263
 7-Eleven 7-Select Jelly Gummies Candy	335	4	79.5	0	60.5	0	0	75	-		200		0421401023854
-Compliments Wine Gums	351	2.7	83.8	0.3	51.4	0	0	41	-		37		0055742577877
-Founders & Farmers Gum Drops	325	0	85	0	52.5	0	0	12	-		40		0685666010855
+Compliments Wine Gums	351	2.7	83.8	0.3	51.4	0	0	41	-		37		0055742577877	morceaux:6.2
+Founders & Farmers Gum Drops	325	0	85	0	52.5	0	0	12	-		40		0685666010855	candy:6.7
 Frank Wine Gums Candy	350	5	82.5	0	52.5	0	0	50	-		40		0777034010489
-Frank Worms And Gummies	325	7.5	72.5	0	60	0	0	50	-		40		0771047110013
-Hersheys Canada Jolly Rancher Gummies	333	0	83.3	0	59.5	0	0	107	-		42		0056600393462
-Johnvince Foods Gummi Peach Slices	286	0	73.8	0	50		0	48	-		42		0064777405918
-Johnvince Foods Sour Neon Gummi Worms	325	5	75	0	0	0	0	12	-		40		0064111130100
-Jolly Rancher Gummy Sours	333	0	84.6	0	61.5	0	0	103	-		39		0066259044226
+Frank Worms And Gummies	325	7.5	72.5	0	60	0	0	50	-		40		0771047110013	morceaux:4
+Hersheys Canada Jolly Rancher Gummies	333	0	83.3	0	59.5	0	0	107	-		42		0056600393462	morceaux:10.5
+Johnvince Foods Gummi Peach Slices	286	0	73.8	0	50		0	48	-		42		0064777405918	piece:6
+Johnvince Foods Sour Neon Gummi Worms	325	5	75	0	0	0	0	12	-		40		0064111130100	peice:5
+Jolly Rancher Gummy Sours	333	0	84.6	0	61.5	0	0	103	-		39		0066259044226	piece:3.5
 Pik Gummy Sharks	350	5	80	0.2					-		40		0805509800249
-Real Canadian Superstore Gummi Worms	275	5	65	0	50	0	0	12	-		40		0064777435137
-Soofee's Wiggly Worms Assorted Gummy Candies	300	5	70	0	47.5	0	0	0	-		40		0667064700002
-Superstore Gummi Worms	300	5	70	0	47.5	0	0	0	-		40		0064777129258
-Superstore Holiday Jumbo Gummies	324	0	78.4	0	54.1	0	0	14	-		37		0064777126004
-Sweet Shoppe Sour Neon Gummi Worms	300	3.3	73.3	0	46.7			0	-		30		0052548514068
-Toxic Waste Gummy Bears	367	0	90	0	53.3			0	-		30		0850034597102
-Vesper Bites Lemon Drop Gummies	313	6.5	71	0	58.1	0		48	-		31		0682263001408
-Vidal Candy Corn Gummies	344	6.2	81.2	0	62.5	0	0	47	-		32		0840017601735
+Real Canadian Superstore Gummi Worms	275	5	65	0	50	0	0	12	-		40		0064777435137	piece:10
+Soofee's Wiggly Worms Assorted Gummy Candies	300	5	70	0	47.5	0	0	0	-		40		0667064700002	morceaux:10
+Superstore Gummi Worms	300	5	70	0	47.5	0	0	0	-		40		0064777129258	piece:10
+Superstore Holiday Jumbo Gummies	324	0	78.4	0	54.1	0	0	14	-		37		0064777126004	piece:12.3
+Sweet Shoppe Sour Neon Gummi Worms	300	3.3	73.3	0	46.7			0	-		30		0052548514068	cup:120
+Toxic Waste Gummy Bears	367	0	90	0	53.3			0	-		30		0850034597102	piece:5
+Vesper Bites Lemon Drop Gummies	313	6.5	71	0	58.1	0		48	-		31		0682263001408	pc:3.1
+Vidal Candy Corn Gummies	344	6.2	81.2	0	62.5	0	0	47	-		32		0840017601735	piece:8
 Bm Gummy Pizza	350	4	81.3	0.8					-		84		1000040482001
 Daily Gummies Restora Fibre	0	0	0	0	0	0	0	0	4	270 428 901 903			0056500371485
 Misfits gummy	333	0	83.3	0	61.9		0	95	-				0066259043908
@@ -838,21 +838,21 @@ Misfits gummy	333	0	83.3	0	61.9		0	95	-				0066259043908
 A.B Gums	381	0	97.6	0	85.7	0	0	0	-				0066600007252
 Albanese Sour gummy bears	308	5.1	74.4	0	46.2	0	0		-				0634418515933
 Alligator Gummies	338	7.5	77.5	0	55	0	0		-				0794711006610
-Amos Peelerz Peach Gummy Candy	300	2.5	75	0	55	0	0	25	-		40		0667888596874
-Ans Creatine Gummies	167	0	33.3	4.2	25	8.3	4.2	500	-		12		0628081006409
-Ans Performance Creatine Gummies	167	0	33.3	4.2	25	8.3		500	-		12		0628081006140
+Amos Peelerz Peach Gummy Candy	300	2.5	75	0	55	0	0	25	-		40		0667888596874	morceaux:5
+Ans Creatine Gummies	167	0	33.3	4.2	25	8.3	4.2	500	-		12		0628081006409	gummy:3
+Ans Performance Creatine Gummies	167	0	33.3	4.2	25	8.3		500	-		12		0628081006140	gummy:3
 CO-OP Mixed Gummy Treats	324	5.4	73	0	48.6		0	54	-				0057316176523
 Candylious gummy (strawberry)	338	10	70	2.5	30	0	1.5		-				0825685000899
 Carnaby Gummy Fish	350	7.5	77.5	0	50		0	0	-				0057800107491
-CheeryChews Gummy Rush Baby Bottles	365	6	90	0	55	0	0	30	-		20		0628235198318
-CheeryChews Gummy Rush Fizzy Lime	345	5.7	85	0	50	0	0	0	-		40		0628235196970
-C’est Bon Bon Gummies	325	0	80	0	70	2.5	0	50	-		40		0628250516456
-Dare Plant-based Sour Gummies	310	0	81	0	50	0	0	83	-		42		0055653231806
+CheeryChews Gummy Rush Baby Bottles	365	6	90	0	55	0	0	30	-		20		0628235198318	piece:2
+CheeryChews Gummy Rush Fizzy Lime	345	5.7	85	0	50	0	0	0	-		40		0628235196970	piece:4
+C’est Bon Bon Gummies	325	0	80	0	70	2.5	0	50	-		40		0628250516456	piece:3.3
+Dare Plant-based Sour Gummies	310	0	81	0	50	0	0	83	-		42		0055653231806	candy:5.2
 Easter bubble gum eggs / oeufs de pâques	300	0	90	0	70	0	0	0	-				0667888123186
 Flamingo Gummies	320	5.3	72	0	53.3	0	0		4	129 296 440			0667888304851
 Fruit splash gummy candies	333	4.8	78.6	0	2.4	0	0		-				0067535851965
 Frutips Sugar Free Burst Gummy	250	5	60	0	0	10.8			-		40		6914782224032
-Go Bio! Organic Wine Gums Moxed	325	7.5	75	0	57.5	0		0	-		40		0687789220111
+Go Bio! Organic Wine Gums Moxed	325	7.5	75	0	57.5	0		0	-		40		0687789220111	piece:4
 Goody Gumdrops	349	0	90.7	0	58.1	0	0	0	-				0778367600101
 Gourmet Gummi Teddies	317	0	80.5	0	43.9	0	0		-				76128236000499
 Gummi Peach Slices	318	0	79.5	0	56.8	0	0	0	-				0064777117811
@@ -863,7 +863,7 @@ Gummy Mix	325	5	77.5	0	2.5	0	0	50	-				0771665871655
 Gummy Roll	375	2.5	87.5	0	60	0	0	112	-				0041116255014
 Gummy Rush Berry Bliss	337	6.7	76.7	0	53.3	0	0		4	100 330			0628235190015
 Gummy Unicorns	350	0	70	2.5	55	0	1.2		-				76156692000799
-Gummy Zone Sour Cherry Cola	325	7.5	75	0	60	0	0	50	-		40		0055415895819
+Gummy Zone Sour Cherry Cola	325	7.5	75	0	60	0	0	50	-		40		0055415895819	morceaux:5
 Gummy Zone Sour Wacky Worms	350	2.5	82.5	0	52.5	0	0	50	-		40		0055415895758
 Gummy block	314	8.6	71.4	0.3	51.4	0	0.3	0	-				0667888487936
 Gummy candy rings	325	7.5	75	0	52.5		0	0	-				76122019000999
@@ -879,26 +879,26 @@ Halloween Gummy Bats	306	5.6	72.2	0	52.8	0	0		-				0667888485512
 Herbaland Vegan protein gummies	320	20	70	2	2		0		-				0813523000682
 Honney gummy bears	333	0	83.3	0	63.3	0	0	0	-				0851600009319
 Hot dog gummy candy	361	5.6	80.6	0	58.3	0	0	56	-				0813805990113
-Huer Frosty Gummies (Mango, Strawberry and Banana	350	7.5	82.5	0	67.5	0	0	75	-		40		0771047400343
+Huer Frosty Gummies (Mango, Strawberry and Banana	350	7.5	82.5	0	67.5	0	0	75	-		40		0771047400343	piece:5
 Huer Frosty Strawberry Gummie	350	2.5	82.5	0	60	0	0	38	-		40		0771047597616
-Huer Gummy Sharks	350	5	80	0	2.5		0	0	-		40		0771047597982
+Huer Gummy Sharks	350	5	80	0	2.5		0	0	-		40		0771047597982	piece:5.7
 Huer Hero Probiotic Gummies - Blueberry Yogurt	320	6.7	72	0	50.7	0	0	33	-		75		0771047599948
-Jolly Rancher Gummies Sweet And Sour Mix	333	0	82.1	0	61.5	0	0	115	-		39		0066259044417
+Jolly Rancher Gummies Sweet And Sour Mix	333	0	82.1	0	61.5	0	0	115	-		39		0066259044417	piece:3.9
 Jolly Rancher Misfits Gummies	333	0	83.3	0	59.5	0	0	107	-				0066259769136
 Jolly rancher gummys	340	0	85	0	62.5	0	0	112	-				13752255
 Limitless Pharma Creatine Gummies	150	0	37.5	0	37.5	0	0	0	-		8		0628504712962
 Mini Gummi Butterflies	308	5.1	69.2	0	43.6		0	51	-				0634418515957
 Moose Gummies	350	7.8	80	0	45				-		40		0772025622023
-Nerds Gummy Clusters Spooky	350	2.5	82.5	0	70	0		75	-		40		0079200088248
-Nersa Gummy Cluster	339	2.5	79.2	0	58.3	0	0	46	-		24		1230000131353
+Nerds Gummy Clusters Spooky	350	2.5	82.5	0	70	0		75	-		40		0079200088248	piece:1.9
+Nersa Gummy Cluster	339	2.5	79.2	0	58.3	0	0	46	-		24		1230000131353	piece:1.8
 Organic Gummi Bears	325	0	80	0	62.5		0	88	-				0687789215018
-Pina Coloada Gummies	308	7.5	70	0	50	0		40	-		40		0682263001606
+Pina Coloada Gummies	308	7.5	70	0	50	0		40	-		40		0682263001606	pc:5.7
 Pineaple starfruit gummies	300	0	80	0	60	0	0	150	-				0841432014049
 Pur gum	5	0	2.8	0	0	0	0	0	-				92350621000399
 Raw Gummy Thark Energy	3	0	0.6	0	0	0	0	6	-		355	1	0810193920937
 Real Joy Yuletide Gums	357	0	85.7	0	50	0	0	0	-				0055653478805
 Santa gummies	333	2.8	77.8	0	55.6	0	0	42	-				92306486000799
-Senjakume Honpo Nagano Shine Muscat Gummies	344	5	82.2	0				38	-		32		4901650228683
+Senjakume Honpo Nagano Shine Muscat Gummies	344	5	82.2	0				38	-		32		4901650228683	packet:32
 Soho Sweets gummy unicorns	350	10	70	2.5	55		1.2		-				0794711008102
 Sour Gummy Mix	350	2.5	85	0	55	0	0		-				0057316176547
 Sour Wine Gummies	325	5	77.5	0	47.5	0	0		-				0777034013619
@@ -907,94 +907,94 @@ Sour gummy treats	325	0	77.5	0	57.5	0	0	75	-				0771058801238
 Sour gummy worms	333	5.1	79.5	0	48.7	0	0	218	-				0771058800606
 Sour neon gummy worms	333	5.1	79.5	0	56.4		0	128	-				0778367514002
 Sweet Shoppe Gummy Dress Up	300	7.5	70	0	52.5	0	0		-				0667888487653
-Sweet Shoppe Gummy Summer Drinks Candy	333	6.7	73.3	0	53.3	0	0	0	-		42		0667888428243
-Sweet Sixteen Gummy And Soit Mix	340	4	80	0	60			40	-		50		0771665590006
+Sweet Shoppe Gummy Summer Drinks Candy	333	6.7	73.3	0	53.3	0	0	0	-		42		0667888428243	piece:6
+Sweet Sixteen Gummy And Soit Mix	340	4	80	0	60			40	-		50		0771665590006	paquet:50
 Swole Bears Muscle Mango Gummy Bears	214	31.4	32.9	0	11.4	10	0		-		70		0990312194576
 Want-Want Pineapple & Lychee Gummies	338	4.2	79.1	0				12	-		65		4560160773641
 gummy Unicorn	338	6.2	78.1	0	56.2	0	0		-				0628235190077
 Atomic peach gummies	359	6.2	87.5	0			0	47	-		32		0628235111317
-Founders & Farmers Gummy Treats	350	5	82.5	0	52.5	0	0	50	-		40		0685666005295
+Founders & Farmers Gummy Treats	350	5	82.5	0	52.5	0	0	50	-		40		0685666005295	candy:5
 Gummies Sour Worms	360	0.2	89	0.5	53		0.1	28	-		20		8710998521013
-Gummy Rush Strawberry Lemonade	375	2.5	87.5	3.1	59.4	0	0.9	0	-		32		0628235199537
-Huer Sour Plus Gummies	350	0	90	0	52.5	0	0	175	-		40		0771047596022
-TC Nutrition Batch 27 Sour Gummy Bears	0	0	0	0				0	-		9		0627843856856
-Waterbridge Wine Gums Red And Black Berries	341	0	85.4	0	51.2	0	0	85	-		41		0777034026473
+Gummy Rush Strawberry Lemonade	375	2.5	87.5	3.1	59.4	0	0.9	0	-		32		0628235199537	pc:4
+Huer Sour Plus Gummies	350	0	90	0	52.5	0	0	175	-		40		0771047596022	piece:6.7
+TC Nutrition Batch 27 Sour Gummy Bears	0	0	0	0				0	-		9		0627843856856	scoop:17.5
+Waterbridge Wine Gums Red And Black Berries	341	0	85.4	0	51.2	0	0	85	-		41		0777034026473	morceaux:4.6
 711 Gummy Chocolate Shine Muscat Grape	463	8.7	61	21	59	2		40	-		30		4573356891654
 Herbaland Vegan Protein Gummies: Papaya Paradise	320	20	56	2	2		0		-				0813523000613
-1968 Osmanthus and Peach Gum Sweet Soup	36	0	8.9	0	7.1	0	0	15	-		168		6975078413325
+1968 Osmanthus and Peach Gum Sweet Soup	36	0	8.9	0	7.1	0	0	15	-		168		6975078413325	package:168
 4d Fruit Gummy	308	6.4	70	0.2	52		0.2		-		100		6936756254463
-4d Lucky Fish Gummy	325	7.5	72.5	0	50	0	0	25	-		40		0810179080082
-7-Eleven Slurpee Gummies	325	7.5	72.5	0	52.5	0		25	-		40		0052548542498
-8 Flavor Gummi Bears Albanede	308	5.1	69.2	0	43.6			51	-		39		0634418515858
-ANS Performance Dilate Liquid Pump Sour Gummy Blast	267	0	66.7	0	0	0	0	1333	-		15	1	0628081006065
-Albanese Gummi Peach Rings	300	3.3	73.3	0	50			50	-		30		0034415423839
-Amos Peela Gummy Passion Fruit	333	3.3	80	0	53.3			100	-		30		0810179030000
-Amos Peelable Gummy	367	6.7	86.7	0	70			50	-		30		0810179087221
-Amos Peeler Gummy Mummies	310	2.4	76.2	0	54.8			95	-		42		0810179089023
-Amos Peelerz Gummy Melon	367	3.3	86.7	0	50			100	-		30		0810179087319
-Amos Peelerz Gummy caramel apple	333	0	76.7	0	53.3			83	-		30		0810779087562
+4d Lucky Fish Gummy	325	7.5	72.5	0	50	0	0	25	-		40		0810179080082	piece:10
+7-Eleven Slurpee Gummies	325	7.5	72.5	0	52.5	0		25	-		40		0052548542498	piece:4
+8 Flavor Gummi Bears Albanede	308	5.1	69.2	0	43.6			51	-		39		0634418515858	piece:3.5
+ANS Performance Dilate Liquid Pump Sour Gummy Blast	267	0	66.7	0	0	0	0	1333	-		15	1	0628081006065	cap:60
+Albanese Gummi Peach Rings	300	3.3	73.3	0	50			50	-		30		0034415423839	pc:7.5
+Amos Peela Gummy Passion Fruit	333	3.3	80	0	53.3			100	-		30		0810179030000	piece:5
+Amos Peelable Gummy	367	6.7	86.7	0	70			50	-		30		0810179087221	piece:5
+Amos Peeler Gummy Mummies	310	2.4	76.2	0	54.8			95	-		42		0810179089023	piece:6
+Amos Peelerz Gummy Melon	367	3.3	86.7	0	50			100	-		30		0810179087319	piece:5
+Amos Peelerz Gummy caramel apple	333	0	76.7	0	53.3			83	-		30		0810779087562	piece:5
 Amos Pineapple 4D Gummy	323	7.7	72.3	0	38.5	0	0	31	-		65		6941308821321
-B Unlimited Giant Gummy Snake	320	0	80	0	60				-		100		0621777220547
-Bandai Twice Gummy Candy	315	7.4	74.1	0					-		27		4570117919510
-Bauer Super Mix Gummies	350	7.5	82.5	0	67.5			8	-		40		0771047596138
-Ben's Original Street Food Gumbo With Chicken Sausage	94	2.7	12.5	3.5	0.8	0.8	0.6	227	-		255		0058496468200
-Benefits By Nature Organic Fruit Gummy Bears	325	0.2	77.5	0	57.5	2.5	0	0	-		40		0649275665066
-Bourbon Fettuccine Italian Lemon Gummi	344	6	78	0	52	4		40	-		50		0074410776848
-Britain Gummy Sour Keys	343	6.7	80	0	53.3	0	0	30	-		30		0628235196246
-Candy Bazaar Gummi Worms	300	5	70	0					-		40		0664989617200
-Candy Kingdom Gummy Candy	300	5	70	0	47.5			0	-		40		0008477376942
-Candy Kingdom Sweet & Sour Gummi Mix	300	2.5	72.5	0.2	50	0	0	8	-		40		0064777103968
-Care Bears Sugar Coated gummy Candies	357	2.4	83.3	0	57.1				-		42		0810133387486
-Carnaby Gummy Candy	325	5	75	0	55	0	0	0	-		40		0057800002956
-Carnaby Gummy Rings	378	8.1	83.8	0	64.9			68	-		37		0057800847281
-Carnaby Sweet Dino Gummies	350	7.5	77.5	0	52.5				-		40		0057800001720
-Casey’s Gummi Pizza	333	3	75.8	0	54.5	0	0	45	-		33		0098437244913
-Cest Bonbon Sweet gummy Mix	300	7.5	70	0	47.5	0	0	40	-		40		0628250516951
-Cheery Chews Britain Gummy	337	6.7	76.7	0	53.3	0	0	30	-		30		0628235196277
-Cheery Chews Gummy Rush Fizzy Cola	359	5.9	88.2	0	55.9	0	0	18	-		34		0628235111294
-Cheery Chews Gummy Rush Raspberry-Blackberry	340	4	80	0	70	0		0	-		50		0628235199186
-CheeryChew Gummy Rush Atomic Peach	359	5.9	88.2	0	55.9	0		18	-		34		0990493501514
-CheeryChewz Gummy Rush ( Fizzy Cherries)	359	6.2	87.5	0	56.2	0	0	19	-		32		0628235197526
-Cherry Chews Gummy Rush Cola Bottles	345	5.7	85	0	50	0	0	0	-		40		0628235196956
-Circle K Gummy Worms Candy	333	5.6	77.8	0.3	58.3	0	0.3	42	-		36		0194283553237
-Co-op Gold Gummy Bears	310	2.4	76.2	0	42.9	0	0	36	-		42		0057316169501
-Compliments Sour Gummy Candies	359	5.1	82.1	0.3	64.1	0		51	-		39		0055742580106
-Compliments Sour Gummy Keys	350	7.5	80	0	62.5	0		38	-		40		0055742581836
-Compliments Sour Gummy Treats	350	7.5	80	0	62.5	0		38	-		40		0055742581737
-Confiserie ABC Gummy Frogs	300	2.5	65	1.2	45			12	-		40		0099854460436
-Coop Gold Gummy Worms	300	7.5	67.5	0	67.5	0	0	50	-		40		0057316184375
-Crafted Candy Gummy Bears	350	0	90	0	55				-		40		0851335000520
-Crafted Candy Gummy Rings	350	0	90	0	55	0	0	125	-		40		0851335000568
-Cumpliments Gummy Hearts	341	4.9	80.5	0	53.7			24	-		41		0055742557046
-Dare Candy Juicee Gum Drops	325	0	82.5	0	50	0	0	0	-		40		0055653242307
-Dare Gummi Worms	325	0	80	0	47.5	0		38	-		40		0055653224105
-Dare Real Fruit Gummies Sours	310	0	81	0	50	0	0	83	-		42		0055653240907
-Dobby Fruit C Pop Skin Fully Ripe Mango Juice Gummy Candies	335	3	80	0	75	0		100	-		20		6974590360919
-Dobby Fruit C Popped-up ripe peach Juice Gummy candy	340	3.5	80	0	75	0		130	-		20		6974590360933
+B Unlimited Giant Gummy Snake	320	0	80	0	60				-		100		0621777220547	package:100
+Bandai Twice Gummy Candy	315	7.4	74.1	0					-		27		4570117919510	pouch:27
+Bauer Super Mix Gummies	350	7.5	82.5	0	67.5			8	-		40		0771047596138	piece:4.4
+Ben's Original Street Food Gumbo With Chicken Sausage	94	2.7	12.5	3.5	0.8	0.8	0.6	227	-		255		0058496468200	container:255
+Benefits By Nature Organic Fruit Gummy Bears	325	0.2	77.5	0	57.5	2.5	0	0	-		40		0649275665066	cup:160
+Bourbon Fettuccine Italian Lemon Gummi	344	6	78	0	52	4		40	-		50		0074410776848	package:50
+Britain Gummy Sour Keys	343	6.7	80	0	53.3	0	0	30	-		30		0628235196246	piece:5
+Candy Bazaar Gummi Worms	300	5	70	0					-		40		0664989617200	piece:8
+Candy Kingdom Gummy Candy	300	5	70	0	47.5			0	-		40		0008477376942	piece:10
+Candy Kingdom Sweet & Sour Gummi Mix	300	2.5	72.5	0.2	50	0	0	8	-		40		0064777103968	piece:4.4
+Care Bears Sugar Coated gummy Candies	357	2.4	83.3	0	57.1				-		42		0810133387486	piece:6
+Carnaby Gummy Candy	325	5	75	0	55	0	0	0	-		40		0057800002956	piece:5.7
+Carnaby Gummy Rings	378	8.1	83.8	0	64.9			68	-		37		0057800847281	piece:7.4
+Carnaby Sweet Dino Gummies	350	7.5	77.5	0	52.5				-		40		0057800001720	peice:3.6
+Casey’s Gummi Pizza	333	3	75.8	0	54.5	0	0	45	-		33		0098437244913	piece:6.6
+Cest Bonbon Sweet gummy Mix	300	7.5	70	0	47.5	0	0	40	-		40		0628250516951	piece:5.7
+Cheery Chews Britain Gummy	337	6.7	76.7	0	53.3	0	0	30	-		30		0628235196277	piece:2
+Cheery Chews Gummy Rush Fizzy Cola	359	5.9	88.2	0	55.9	0	0	18	-		34		0628235111294	pc:4.2
+Cheery Chews Gummy Rush Raspberry-Blackberry	340	4	80	0	70	0		0	-		50		0628235199186	piece:2
+CheeryChew Gummy Rush Atomic Peach	359	5.9	88.2	0	55.9	0		18	-		34		0990493501514	pc:8.5
+CheeryChewz Gummy Rush ( Fizzy Cherries)	359	6.2	87.5	0	56.2	0	0	19	-		32		0628235197526	piece:8
+Cherry Chews Gummy Rush Cola Bottles	345	5.7	85	0	50	0	0	0	-		40		0628235196956	piece:4.4
+Circle K Gummy Worms Candy	333	5.6	77.8	0.3	58.3	0	0.3	42	-		36		0194283553237	piece:12
+Co-op Gold Gummy Bears	310	2.4	76.2	0	42.9	0	0	36	-		42		0057316169501	piece:3
+Compliments Sour Gummy Candies	359	5.1	82.1	0.3	64.1	0		51	-		39		0055742580106	assorted piece:4.3
+Compliments Sour Gummy Keys	350	7.5	80	0	62.5	0		38	-		40		0055742581836	piece:5.7
+Compliments Sour Gummy Treats	350	7.5	80	0	62.5	0		38	-		40		0055742581737	piece:4
+Confiserie ABC Gummy Frogs	300	2.5	65	1.2	45			12	-		40		0099854460436	piece:6.7
+Coop Gold Gummy Worms	300	7.5	67.5	0	67.5	0	0	50	-		40		0057316184375	piece:6.7
+Crafted Candy Gummy Bears	350	0	90	0	55				-		40		0851335000520	piece:3.3
+Crafted Candy Gummy Rings	350	0	90	0	55	0	0	125	-		40		0851335000568	piece:3.6
+Cumpliments Gummy Hearts	341	4.9	80.5	0	53.7			24	-		41		0055742557046	morceaux:4.6
+Dare Candy Juicee Gum Drops	325	0	82.5	0	50	0	0	0	-		40		0055653242307	bonbon:6.7
+Dare Gummi Worms	325	0	80	0	47.5	0		38	-		40		0055653224105	candy:10
+Dare Real Fruit Gummies Sours	310	0	81	0	50	0	0	83	-		42		0055653240907	bonbon:5.2
+Dobby Fruit C Pop Skin Fully Ripe Mango Juice Gummy Candies	335	3	80	0	75	0		100	-		20		6974590360919	bag:20
+Dobby Fruit C Popped-up ripe peach Juice Gummy candy	340	3.5	80	0	75	0		130	-		20		6974590360933	bag:20
 Dobby Fruit Juice Gummy Candy (Mango Flavour)	367	0	86.7	0				137	-		30		4897093734570
 Dominion Gummy Mix	342	7.8	76.4	0.1	43.1	0	0.1		-		30		4088600575254
-Délices du Lac-Saint-Jean Wild Blueberry Gummies	300	0	70	0	60	0		100	-		10		0836283004033
-Farm Boy Gummy Fruit Peels	325	2.5	80	0	52.5	0	0	112	-		40		0808912038148
-Farm Boy Mango Thai Gummies	375	0	95	0	50	0		238	-		40		0808912039909
-Farm Boy Sweet & Sour Gummy Mix	350	0	82.5	0	50			38	-		40		0779245982371
-Farm Boy Wine Gums	350	5	82.5	0	52.5	0	0	50	-		40		0808912019383
-Founders & Farmers Gummy Bears	325	2.5	80	0	45	0	0	38	-		40		0685666006148
-Founders & Farmers Gummy Fish	310	2.4	76.2	0	61.9	0	0	0	-		42		0685666007633
-Founders Farmers Gummy Sharks	333	4.4	77.8	0	53.3	0	0	44	-		45		0685666006162
-Frank Sour Mega Gummy Mix	350	2.5	82.5	0	60	0	0	62	-		40		0777034026749
-Frank's RedHot Spicy Gummy Bears	375	7.5	90	0	72.5	0	0	200	-		40		0771047596084
-FreshCo Wine Gums	286	4.8	66.7	0	45.2	0	0	12	-		42		0064777115824
-Fujiya Nectar Gummy Mix	333	7.4	68.5	4.6	53.7	0	3.7	0	-		54		4902555126906
-Giant Value Assorted Gummies	350	5	82.5	0	52.5	0	0	50	-		40		0774223502732
-Grab N Go Gummy Bears	282	5.1	66.7	0	48.7	0	0	13	-		39		0064777380208
-Great Value Gummy Peach Rings	350	7.5	80	0	65			25	-		40		0627735267876
-Guandy Christmas Gummies	347	3.3	80	0	66.7	0	0	37	-		30		0760203015088
-Gummi Zone Peach rings	350	5	82.5	0	67.5	0	0	125	-		40		0055656101144
+Délices du Lac-Saint-Jean Wild Blueberry Gummies	300	0	70	0	60	0		100	-		10		0836283004033	piece:10
+Farm Boy Gummy Fruit Peels	325	2.5	80	0	52.5	0	0	112	-		40		0808912038148	piece:4
+Farm Boy Mango Thai Gummies	375	0	95	0	50	0		238	-		40		0808912039909	piece:13.3
+Farm Boy Sweet & Sour Gummy Mix	350	0	82.5	0	50			38	-		40		0779245982371	bonbon:3.6
+Farm Boy Wine Gums	350	5	82.5	0	52.5	0	0	50	-		40		0808912019383	morceaux:4.4
+Founders & Farmers Gummy Bears	325	2.5	80	0	45	0	0	38	-		40		0685666006148	piece:2.9
+Founders & Farmers Gummy Fish	310	2.4	76.2	0	61.9	0	0	0	-		42		0685666007633	piece:7
+Founders Farmers Gummy Sharks	333	4.4	77.8	0	53.3	0	0	44	-		45		0685666006162	piece:6.4
+Frank Sour Mega Gummy Mix	350	2.5	82.5	0	60	0	0	62	-		40		0777034026749	assorted piece:5
+Frank's RedHot Spicy Gummy Bears	375	7.5	90	0	72.5	0	0	200	-		40		0771047596084	piece:2.9
+FreshCo Wine Gums	286	4.8	66.7	0	45.2	0	0	12	-		42		0064777115824	plece:4.7
+Fujiya Nectar Gummy Mix	333	7.4	68.5	4.6	53.7	0	3.7	0	-		54		4902555126906	pack:54
+Giant Value Assorted Gummies	350	5	82.5	0	52.5	0	0	50	-		40		0774223502732	piece:5
+Grab N Go Gummy Bears	282	5.1	66.7	0	48.7	0	0	13	-		39		0064777380208	piece:3.2
+Great Value Gummy Peach Rings	350	7.5	80	0	65			25	-		40		0627735267876	piece:6.7
+Guandy Christmas Gummies	347	3.3	80	0	66.7	0	0	37	-		30		0760203015088	unit:6
+Gummi Zone Peach rings	350	5	82.5	0	67.5	0	0	125	-		40		0055656101144	piece:4.4
 Gummiland Scotch Mints	400	0	93.3	0	93.3	0	0	0	-		15		0775026431236
 Gummy Gainz Blue Raspberry	306	22.4	57.1	0	38.8	0	0	6	-		49		0628942773419
-Gummy Gainz Lychee Mango	306	22.4	57.1	0	38.8	0		6	-		49		0990312150985
-Gummy Rusg Sour Belts BLUE RASPBERRY	375	2.5	87.5	3.1	59.4	0	0.9	0	-		32		0628235111010
-Gummy Rush Atomic Peaches	359	6.2	87.5	0	56.2	0	0	31	-		32		0628235196659
-Gummy Rush Baby Bottles	359	6.2	87.5	0	56.2	0	0	28	-		32		0628235197496
+Gummy Gainz Lychee Mango	306	22.4	57.1	0	38.8	0		6	-		49		0990312150985	bag:49
+Gummy Rusg Sour Belts BLUE RASPBERRY	375	2.5	87.5	3.1	59.4	0	0.9	0	-		32		0628235111010	pc:4
+Gummy Rush Atomic Peaches	359	6.2	87.5	0	56.2	0	0	31	-		32		0628235196659	piece:8
+Gummy Rush Baby Bottles	359	6.2	87.5	0	56.2	0	0	28	-		32		0628235197496	piece:4
 Gummy Rush Sour Party Mix	359	6.2	87.5	0	56.2	0	0	47	-		32		0628235111362
-Gummy Zone Sour Keys	350	2.5	82.5	0	52.5	0		50	-		40		0055415899268
+Gummy Zone Sour Keys	350	2.5	82.5	0	52.5	0		50	-		40		0055415899268	piece:4

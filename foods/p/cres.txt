@@ -4,16 +4,16 @@ Old Fashioned Maple Crest Maple Syrup	350	0	88.3	0	85				2		30		0062558030007
 Crespo Câpres	36	3	4	0.6	0	4	0	2800	3				3076820010373
 Maple Crest 100% Pure Maple Syrup	271	0.5	65	0.5	61	0.5	0.1	8	2				5011273015108
 Tesco Egg And Cress Sandwich	196	9.4	25.8	5.8	1.2	1.7	1.4	332	4	300 471 472e	180		50436705
-Pillsbury Crescents	357	3.6	46.4	16.1	10.7	0	7.1	786	4	160a 319 330 415 450 471 500 541	28		01840100
-Wal-Mart Stores Big & Buttery Crescent Rolls	349	4.7	41.9	16.3		0	4.7	744	4	102 110 150c 202 415 450 481 500 520 541	43		0078742011271
+Pillsbury Crescents	357	3.6	46.4	16.1	10.7	0	7.1	786	4	160a 319 330 415 450 471 500 541	28		01840100	roll:28
+Wal-Mart Stores Big & Buttery Crescent Rolls	349	4.7	41.9	16.3		0	4.7	744	4	102 110 150c 202 415 450 481 500 520 541	43		0078742011271	crescent roll:43
 Mrs Dunster's Pumpkin Spice Crescent Donuts	455	5.5	49.1	27.3	25.5	1.8	10.9	309	4	1100 466	55		0059548252013
-Mrs. Dunster’s Homestyle Apple Cider Crescent Donuts	463	5.6	48.1	29.6	24.1	1.9	11.1	333	4	1100 466	54		0059548240126
+Mrs. Dunster’s Homestyle Apple Cider Crescent Donuts	463	5.6	48.1	29.6	24.1	1.9	11.1	333	4	1100 466	54		0059548240126	donut:27
 Mrs. Dunster's Sugar Crescents	481	5.6	55.6	27.8	29.6	1.9	11.1	407	4	171 341 466 500			0059548000010
-Pillsbury Crescents Croissants	298	5.3	49.1	8.8	8.8	1.8	3.5	825	4	202 450 471 500 541	57		0069700000673
-Pillsbury Crescents Original	351	5.3	43.9	15.8	8.8	1.8	7	754	4	202 450 500	57		0069700132848
-Mrs Dunster's Crescent Shaped Sugar Donuts	481	5.6	55.6	27.8	29.6	1.9	11.1	407	-		54		0059548252242
+Pillsbury Crescents Croissants	298	5.3	49.1	8.8	8.8	1.8	3.5	825	4	202 450 471 500 541	57		0069700000673	roll:28.5
+Pillsbury Crescents Original	351	5.3	43.9	15.8	8.8	1.8	7	754	4	202 450 500	57		0069700132848	roll:28.5
+Mrs Dunster's Crescent Shaped Sugar Donuts	481	5.6	55.6	27.8	29.6	1.9	11.1	407	-		54		0059548252242	donut:27
 Country Crest Baby Potatoes	76	0.7	16.1	0.3	1.3	1	0.1	4			250		5390208002896
-Pillsbury Crescent Rolls	321	7.1	46.4	10.7	10.7	0	3.6	786	4	160a 319 330 415 450 471 500 541	28		01842001
+Pillsbury Crescent Rolls	321	7.1	46.4	10.7	10.7	0	3.6	786	4	160a 319 330 415 450 471 500 541	28		01842001	roll:28
 Crescent Foods Chicken Breast Tenders	185	14.1	22	5.3	4.4	0.9	0.9	591	4	160b 415	113		0882391130500
 Maple Crest Pancake Syrup	274	0.5	69	0.5	44	0.5	0.1	12	4				5011273015115
 Crestwood 4 -Est Ready To Eat Classic Made Ade Wit	432	10	30	30	2		12	296	4	428	65		4088600059662
@@ -21,9 +21,9 @@ Maple Crest Maple Syrup	271	0	65	0.5	0.5	0.5	0.1	8	2		100		5011273014989
 Coop Egg and Cress Sandwich	236	9	21	12	1.7	2.2	2	256	4	300	100		5000128590891
 Crestwood 12 Mozzarella Sticks	314	13.6	28.6	15.7	1.4	2.9	6.4	371	4	100 160c 461	14		4088600439334
 Crespo Capers in salted water	29	2.2	3.3	0.3	0.4	4	0.1	920	3				3076820010472
-Pillsberry Butter Flake Grands Crescents	349	4.7	44.2	18.6	9.3	0	7	744	4	160a 415 450 471 500 541	43		01823608
-Immaculate Crescent Rolls	357	7.1	42.9	17.9	7.1	0	7.1	964	4	415 450 500	28		0665596013027
-Crestwood Vegetable Frittata	150	8	9.3	8.7	2.3	1.2	3.3	252	3		130		4088600375724
+Pillsberry Butter Flake Grands Crescents	349	4.7	44.2	18.6	9.3	0	7	744	4	160a 415 450 471 500 541	43		01823608	roll:43
+Immaculate Crescent Rolls	357	7.1	42.9	17.9	7.1	0	7.1	964	4	415 450 500	28		0665596013027	roll:28
+Crestwood Vegetable Frittata	150	8	9.3	8.7	2.3	1.2	3.3	252	3		130		4088600375724	frittata:130
 Crestwood Sausage rolls	360	9.5	28.3	22.5	1.7	3.3	10.2	387	3		60		4088600061733
 Trader Joe's Organic CRESCENT ROLLS	357	3.6	42.9	16.1	7.1	0	7.1	964	4	415 450 500	28		00737739
 Crespo Pitted Green Olives with Herbs and Garlic	177	1.3	1.7	17.3	0	4.7	2.5	920	3	202 270 330			3076820006017
@@ -32,28 +32,28 @@ Pillsbury Crescent Dough Sheet	289	5.3	47.4	9.2	7.9	0	3.9	789	4	160a 319 330 415
 Crescent Dinner Rolls Butter	357	7.1	42.9	17.9	7.1	0	8.9	750	4	102 110 150a 401 405 415 450 500 520 541	28		0011110826794
 Aldi Eat&Go Egg & Cress with Mayonnaise	361	18.4	36	15	2.1	4	3.1	1	4	300 471 472e			4088600029269
 Aldi Crescent Rolls	357	7.1	42.9	17.9	7.1	0	7.1	750	4	450 471 500	28		4099100059120
-Crescent Boneless Ribeye Steak	116	22.3	3.6	1.8	0	0	0.9	54	-		112		0882391150027
+Crescent Boneless Ribeye Steak	116	22.3	3.6	1.8	0	0	0.9	54	-		112		0882391150027	z:2.8
 B&W Salad Cress	32	2.6	5.5	0.7	4.4	1.1	0	14	1		85		0611123120003
 BelGioioso Crescenza-Stracchino Cheese	282	17.6	0	24.7	0	0	15.9	353	-		28		0031142785067
-Crescent Halal Chicken breast nuggets	200	11.6	16.8	10.5	0	1.1	2.1	547	-		95		0882391130302
+Crescent Halal Chicken breast nuggets	200	11.6	16.8	10.5	0	1.1	2.1	547	-		95		0882391130302	piece:19
 Crestwood Shepherd's Pie	68	4.7	7.8	1.6	1.3	1.5	0.8	183	-		400		4088600075013
-Pillsbury Sweet Hawaiian Crescent Roll Dough	357	7.1	42.9	16.1	10.7	0	7.1	750	4	160a 319 330 415 450 471 500 541 955	28		01801305
-Signature Select Crescent Rolls	357	7.1	42.9	17.9	7.1	0	7.1	750	4	160b 202 415 450 471 500 541	28		0021130116638
+Pillsbury Sweet Hawaiian Crescent Roll Dough	357	7.1	42.9	16.1	10.7	0	7.1	750	4	160a 319 330 415 450 471 500 541 955	28		01801305	roll:28
+Signature Select Crescent Rolls	357	7.1	42.9	17.9	7.1	0	7.1	750	4	160b 202 415 450 471 500 541	28		0021130116638	roll:28
 Arte & Pasta Creste di gallo	356	12	73	1.3	3.3	2.7	0.2	4	-				8022903000958
 Corporacion Cressida Zambos, Plantain Chips	500	3.6	67.9	21.4	3.6	3.6	10.7	1107	4	102 110 129 150a 306 319 330 621	28		0750894610259
-Crescent Rolls	357	7.1	42.9	17.9	7.1	0	7.1	750	4	102 110 150c 202 319 401 415 450 481 500 520 541	28		0605388188397
-Food Club Butter flavored flaky crescent rolls, butter	357	7.1	42.9	17.9	7.1	0	7.1	750	4	160b 202 415 450 471 500 541	28		0036800102279
+Crescent Rolls	357	7.1	42.9	17.9	7.1	0	7.1	750	4	102 110 150c 202 319 401 415 450 481 500 520 541	28		0605388188397	roll:28
+Food Club Butter flavored flaky crescent rolls, butter	357	7.1	42.9	17.9	7.1	0	7.1	750	4	160b 202 415 450 471 500 541	28		0036800102279	roll:28
 Crespo Pitted Dry Black Olives (with herbs)	330	1.7	3.7	33.8	0.8	4.7	3.9	2557	-		3		3076820006604
 Isola Olive Oil & Sea Salt Crespini Artisan Ribbed Breadstick	440	12	68	14	0	4	2	813			25		0780961001413
 Cedar Crest Caramel Collision	240	3.1	30.2	12.5	24	0	8.3	109	-				0020652007141
 Crestwood Chilli Con Carne & Rice	140	5.6	24.6	2.6	2.2	2.7	1.1		-				4069365587232
 Crestwood Crackin' Cow Pie	266	7.4	13.1	14.8	2.2	1.5	7		-				4061461634674
 Pillsbury Filled crescent	338	7.7	53.8	9.2	13.8	3.1	1.5	400	-				0018000499786
-Bake House Crescent Roll	367	6.7	43.3	16.7	6.7	0	8.3	800	-		30		4061461642174
-Jus-Rol Crescent Rolls	371	5.7	42.9	17.1	8.6	0	8.6	800	-		35		0062110956219
-Sainsbury's Free Range Egg & Cress on Malted Bread	184	10.4	16.2	8	1.4	3.1	1.7	268	4	300 471 472e	200		00235914
+Bake House Crescent Roll	367	6.7	43.3	16.7	6.7	0	8.3	800	-		30		4061461642174	roll:30
+Jus-Rol Crescent Rolls	371	5.7	42.9	17.1	8.6	0	8.6	800	-		35		0062110956219	crescent:35
+Sainsbury's Free Range Egg & Cress on Malted Bread	184	10.4	16.2	8	1.4	3.1	1.7	268	4	300 471 472e	200		00235914	container:200
 Crestwood Garlic & Herb Cheese Bites	306	5.3	24.7	19.4	2.4	2.9	8.8	300	4		17		4061461646530
-Crestwood 2 Chicken And Bacon Pies	271	9.8	21.9	15.8	1.2	1.1	6.6	205	-		190		4061464765184
+Crestwood 2 Chicken And Bacon Pies	271	9.8	21.9	15.8	1.2	1.1	6.6	205	-		190		4061464765184	pie:190
 Lidl Crescenza	258	15	2.3	21	1.8		15		-		30		20969431
 Crestwood Chipotle Chicken And Rice	111	6.9	16.1	1.5	2.6	2.7	0.2	0	-		100		4069365587225
 Crestwood Chicken Tikka Slices	273	7.6	28.2	14	2.9	1.7	6.6	260	4	150a	150		4088600323961
@@ -62,24 +62,24 @@ Old Fashioned Maple Crest Organic Maple Syrup	210	1	55	0	55	0	0	0	2		60	1	006255
 Crespo Olives noires à la Grecque	326	1.7	3.7	33.8	0.8	4.7	3.9	2600	3	202 579			3076820006123
 Crespo Olives vertes a la farce de piment jalapino	214	0.7	7.1	21.4	0		3.6	1071	-				3076820042176
 Crestwood Mac N' Cheese Bites	239	9.4	22.2	12.2	1.1	1.7	5	1056	4	160a 160c 331 392 461	18		4088600439341
-Crestwood Beef Stew & Dumplings	100	6.6	8.9	4	1.5	0.8	2	288	-		400		4061463174871
+Crestwood Beef Stew & Dumplings	100	6.6	8.9	4	1.5	0.8	2	288	-		400		4061463174871	pack:400
 Crestsood Chicken Casserole	106	7.5	10.2	3.8	1.5	0.7	1.7		4	150a 428 450 500	400		4061463174895
 Crestwood Quiche Lorraine	301	11.1	19.7	19.6	1.9	0.8	9.8	344	3				4088600455259
 Crespo Pitted black olives in brine	133	0.5	0	13.6	0		2.2	1000	-				3076820005133
-Pillsbury Crescent Roll	362	5	41.2	20	8.8	1.2	8.8	725	-		80		0069700001229
+Pillsbury Crescent Roll	362	5	41.2	20	8.8	1.2	8.8	725	-		80		0069700001229	roll:80
 Waitrose Egg&cress sandwich	179	10.1	20.1	6.1	1.5		1.6	284	-				5000169251584
-Beef Burgers By Crescent	274	15	4.4	22.1	0.9	0	9.7	372	-		113		0778086017013
-Crescent Beef Strips	160	18	2	9	2	0	4	1020	-		50		0778086205205
+Beef Burgers By Crescent	274	15	4.4	22.1	0.9	0	9.7	372	-		113		0778086017013	burger:113
+Crescent Beef Strips	160	18	2	9	2	0	4	1020	-		50		0778086205205	slice:25
 Crestwood Kale, Spinach, And Pea Frittata	161	9.5	8.5	9.5	2.5	1.5	3.8	200	-		130		4061463480262
-Crescent Beef Dumplings	233	8.6	24.1	11.2	1.7	0.9	3.4	284	-		116		0778086900056
-Crescent Chicken dumplings	179	8.9	22.3	5.4	0.9	0.9	1.3	277	-		112		0778086900063
-Crescent Crispy Rice Treats	409	4.5	77.3	6.8	45.5	0	2.3	227	-		22		0778086020075
+Crescent Beef Dumplings	233	8.6	24.1	11.2	1.7	0.9	3.4	284	-		116		0778086900056	piece:29
+Crescent Chicken dumplings	179	8.9	22.3	5.4	0.9	0.9	1.3	277	-		112		0778086900063	piece:28
+Crescent Crispy Rice Treats	409	4.5	77.3	6.8	45.5	0	2.3	227	-		22		0778086020075	square:22
 Crescent Foods Boneless Skinless Chicken Thighs	150	16.8	0	9.7	0	0	3.1	75	-		113		0221969209130
-Crescent Pastrami	103	13.2	2.9	3.7	0	0	1.5	1000	-		68		0778086002552
-Crespo Olives Noires Tranchées	133	0.7	0	13.3	0		2	1000	-		15		3076820005140
+Crescent Pastrami	103	13.2	2.9	3.7	0	0	1.5	1000	-		68		0778086002552	slice:27.2
+Crespo Olives Noires Tranchées	133	0.7	0	13.3	0		2	1000	-		15		3076820005140	tbsp:7.5
 Crestwood Fish Pie	104	6	10.4	4.1	0.8	1.1	2.1		-		400		4088600540894
-Mark-Crest Ready To Bake Non Sweet Tart Shell (3 Inch)	444	5.6	44.4	27.8	5.6		8.3	333	-		18		0056623100320
+Mark-Crest Ready To Bake Non Sweet Tart Shell (3 Inch)	444	5.6	44.4	27.8	5.6		8.3	333	-		18		0056623100320	unbaked shell:18
 Puccino Egg & cress sandwich	246	9.2	26.2	12.1	1.1	2.2	1.6		-		170		5060411299092
-Ritter Sport Milk Chocolate With Vanilla Crescent Cookies	553	5.3	57.9	34.2	50	2.6	18.4	79	-		38		0050255629112
+Ritter Sport Milk Chocolate With Vanilla Crescent Cookies	553	5.3	57.9	34.2	50	2.6	18.4	79	-		38		0050255629112	piece:6.3
 Tuscan Kitchen Cresto Di Gallo	353	12.9	72.9	1.2		2.4	0	0	-		85		0850013923137
 Pillsbury crescent original	345	3.4	41.4	17.2	10.3	0	6.9	724	-				04327882

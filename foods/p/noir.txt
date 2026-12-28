@@ -9,7 +9,7 @@ Lindt Le 70% Cacao Noir Intense	567	9.6	35	38	30	12	22	12	4	322	100		30469200210
 J.D: Gross Noir Degustation 70% Caramel	526	7.1	40.3	35.2	4.4	1.2	2.8	10	4	322	125		20177218
 Vahiné Pépites chunk chocolat noir	496	6.1	53	27	20.1	8	17	2	4	322	100		3179142787203
 Quaker Cruesli Chocolat noir	455	8.1	57	19	16	10	4.9	192	4	306 322 476	45		3168930010906
-Bio Chocolat Noir	572	8.5	35.3	41.6	28	11.1	25	0	4	322	30		40896243
+Bio Chocolat Noir	572	8.5	35.3	41.6	28	11.1	25	0	4	322	30		40896243	piece:10
 Eat Natural Barres Chocolat Noir Amandes Cranberries & Noix De Coco	193	2.4	21.4	10.2	3.2	3.2	6.5	16	3		40		8000500435557
 Nature Valley Crunchy Avoine & Chocolat Noir x 5 x 2 barres de 21 g	473	8.7	61.5	19.8	26.8	7	3.4	260	4	322 500	42		8410076601148
 Jordans Country Crisp - Chocolat Noir 70% Cacao	446	8.8	66	15	23	5.6	8.3	8	4	322	550		5010477348395
@@ -23,8 +23,8 @@ Cote D\'or Chocolat noir extra-supérieur aux noisettes entières	570	7.3	43	39	
 Côte d'Or Noir 86% Extra intense	645	8.5	18	56	13	13	35	8	4	322	20		7622400013935
 Côte d'Or Chocolat noir Bio 70%	580	9.1	36	42	29	10	25	32	3		9		7622210724519
 Bjorg Biscuits nappés de chocolat noir	471	9.6	57	21	21	7.8	7.3	104	4	322 392 503	10		3229820789149
-Lindt EXCELLENCE 70% CACAO DARK-NOIR Dark chocolate	575	10	47.5	40	30	12.5	25	8	4		40		0037466018898
-Olymel Jambon forêt noire Costco	100	20	0	1.7	0	0	0.8	850			60		0059749572477
+Lindt EXCELLENCE 70% CACAO DARK-NOIR Dark chocolate	575	10	47.5	40	30	12.5	25	8	4		40		0037466018898	square:10
+Olymel Jambon forêt noire Costco	100	20	0	1.7	0	0	0.8	850			60		0059749572477	slice:15
 Swiss DELICE Petits Suisses Dark Noir 72%	590	7.7	43.6	43.6	28.2	10.3	25.6	10	4		39		7616500943476
 Special K Chocolat Noir Pure Chocolade	424	8.2	81	6.1	17	6	3.2	256	4	322			5059319025711
 Gerblé Biscuit fondant choco noir sans sucres ajoutés	427	6.9	60	20	0.5	8.8	8.8	104	4	322 502 965	10		3175681039599
@@ -60,7 +60,7 @@ Dark Excellente Chocolat Noir 92% cacao	581	15	14	49	10	12.4	33	8	4	322	10		8410
 Côte D'or L'original Noir Puur	528	5.1	56	30	53	7.5	18	4	4	322	25		5410081201039
 Tramier Olives noires confites dénoyautées bocal 150g	146	1.3	0	14	0	6.8	2.4	880	3	579			3017230000059
 Ethiquable Chocolat noir 74% Côte d'Ivoire	592	8.2	29	46	24	15	28	56	3				3760091727824
-Carrefour BIO Galettes de riz Chocolat Noir	492	7.3	60	23	22	6.4	14	4	3		14		3560071469771
+Carrefour BIO Galettes de riz Chocolat Noir	492	7.3	60	23	22	6.4	14	4	3		14		3560071469771	cookie:14
 Carrefour Sélection 90% Cacao Noir	622	12	16	54	9.7	13	34	12	4		16		3560071005214
 Marque Repère Tablette d'Or Dessert Noir	513	5	51	30	48	8	18	0	4	322	21		3564700010846
 Côte d'Or L'original noir	528	5.1	56	30	53	7.5	18	4	4	322	25		5410081200445
@@ -74,7 +74,7 @@ J.D: Gross Bio Chocolat noir	639	9	20.6	55.3	14	11.5	34		-		100		07727221
 Fairglobe Chocolat noir, Éclats d\&#039;amandes grillées & po	551	7.5	46.9	35.2	42.1	8.4	18.4	284	4	322	30		4056489719618
 Ivoria Tablette BIO dégustation Chocolat noir - 100g	581	8.1	38	42	31	9.3	26	4	3		100		3250391737284
 Lindt EXCELLENCE Madagascar 70% Cacao Dark Noir	625	5	40	52.5	27.5	7.5	32.5	38	3		40		0037466083056
-Liberté Yogourt Grec Cerise Noire Et Chocolat	103	7.4	13.1	2.6	12.6	0	1.7	31	4	325 327 410 440	175		0065684138784
+Liberté Yogourt Grec Cerise Noire Et Chocolat	103	7.4	13.1	2.6	12.6	0	1.7	31	4	325 327 410 440	175		0065684138784	cup:233.3
 Chocolat noir dégustation 85% de cacao Tablette de 100g	585	11	22	47	15	15	29	12	4	322	10		3256220259576
 Alter Eco Noir Pérou éclats D'amandes	554	7.9	45	36	38	9.1	18	4	4	322	10		3700214610046
 Nestlé Chocolat Noir Corsé	554	8.3	40.6	37.3	34.5	10.6	22.4	8	4	322	25		7613035898646
@@ -105,15 +105,15 @@ Carrefour France Biscuits fourrés au Chocolat noir	452	7.2	68	16	28	4.8	6.5	176
 Bjorg Biscuits aux pépites de chocolat🍫noir et au lin	466	8.3	65	18	22	5.3	3.8	264	4	330 392 500 503	46		3229820790800
 Ivoria Dessert noir	519	7.2	51	30	48	7.9	19	4	4	322			3250390009153
 J.D: Gross Chocolat Noir	571	4.9	46.5	39.2	42.5	6.5	23.6	200	4	322	12		20691998
-Lindt Excellence Caramel & Sea Salt Dark Noir	525	5	62.5	30	50	7.5	17.5	125	4	322	40		0037466064376
+Lindt Excellence Caramel & Sea Salt Dark Noir	525	5	62.5	30	50	7.5	17.5	125	4	322	40		0037466064376	square:10
 Cémoi Chocolat extra noir 82 % cacao	625	12.5	14	47.5	6		12	400	4	322			0052302508500
 La Laitière Secret de Mousse Chocolat Noir	153	5	20.5	5.1	19.3	2.5	3.3	52	4	322 428 472b	59		3023290009086
 Brossard Savane familial chocolat noir	412	5.9	42	23	24	6.6	3.2	220	4	322 331 414 422 500	28		3660140948159
-Itineraire de nos regions Galettes de ble noir x6	164	5.9	30	1.6	0.3	3	0.3	600	3		50		3250391215799
+Itineraire de nos regions Galettes de ble noir x6	164	5.9	30	1.6	0.3	3	0.3	600	3		50		3250391215799	galette:50
 Éthiquable Chocolat noir 98 % Équateur	620	14	13	54	1	14	32	0	3		10		3760091725301
 Allo Simine Noisettes, chocolat noir & Sarrasin	600	13.3	46.7	40	40		6.7	67	-				0628347310028
 U Chocolat noir à pâtisser Tablette de 200g	521	7.7	51	30	48	8.3	18	8	4	322			3256220610452
-Hershey Dark Noir Classic Dark Chocolate	480	0	62	30	52	6	18		-		50		0056600611061
+Hershey Dark Noir Classic Dark Chocolate	480	0	62	30	52	6	18		-		50		0056600611061	o:1
 U Chocolat Noir 85%	638	9	21	55	16	12	34	4	3				3256227824289
 Jambon fumé Forêt-Noire	127	21.8	1.8	2.7	1.8		0.9	800	-				0775225046040
 Biocoop Galettes aux flocons d’avoine fourrées chocolat noir	503	6.3	63	24	37	4.9	14	312	3	500 503	19		3760121213099
@@ -175,17 +175,17 @@ Co Op Chocolat Noir IRRESISTIBLE 70%	577	8.4	36	42	29	9.9	26	4	4	322	20		5000128
 Kirkland Black Cherry / Cerise Noire	100	8	11	2.5	10		1.5		4	330 440	100		0096619222155
 Laura Secord Tartinade Chocolat Noir	550	5	50	35	50	5	7.5	5	4	322	19		0063675007392
 Fourmi Bionique Gourmet granola chocolat noir amandes	450	12	69	16	16	10	3	240	3				0883366000538
-NuTerra Granola Chocolat noir et noisettes	479	8.3	68.8	18.8	29.2	6.2	7.3	0	4	306 322	48		4008713707373
+NuTerra Granola Chocolat noir et noisettes	479	8.3	68.8	18.8	29.2	6.2	7.3	0	4	306 322	48		4008713707373	cup:96
 Camino Chocolat Noir 80% Cacao	600	10	37.5	47.5	20		30	0	-				0752612100349
 Chocolats Favoris Fondue au chocolat noir	507	5.6	54.9	36.6	53.6		31.7		4	322	71		0765528100150
 Europraline S.l Chocolate Extrafino 80% NOIR 0% azúcares añadidos	514	10	26	43	1.1		27	24	4	322 965			8410679234514
 Nestlé Creme glacee cerise noire	112	1.6	13.6	5.6	11.2	0	3.2	36	4	407 410 412 466	125	1	0055000697897
-Irresistibles Le biscuit signature chocolat noir	500	6.7	66.7	23.3	23.3	6.7	15	200	4		30		0059749947428
+Irresistibles Le biscuit signature chocolat noir	500	6.7	66.7	23.3	23.3	6.7	15	200	4		30		0059749947428	cookie:15
 Ethiquable Chocolat noir extra	563	8	42.2	38.8	35.4	8.2	23.1	0	4	322	10		3760091722997
 Pépite de chocolat noir	533	6.7	60	30	46.7		16.7	0	4	322			0628915831269
 Carrefour DESSERT Noir Corsé	545	9.1	41	36	36	10	22	12	4	322	29		3245412418136
 KIND minis Noix, sel de mer et chocolat noir	500	15	40	35	15		7.5	300	-				0602652268984
-T Queen Noir	541	4.7	63.5	28.2	51.2	0	0	0	-		43		0663936773907
+T Queen Noir	541	4.7	63.5	28.2	51.2	0	0	0	-		43		0663936773907	bar:43
 Bleuets séchés enrobés chocolat noir	425	5	65	25	57.5	7.5	15	0	-				0628006010290
 Chocolat noir	500	10	30	35	22.5		20		-				5900915002333
 Hummus au chocolat noir	267	3.3	30	16.7	16.7		1.7	50	2				0770333028124
@@ -235,7 +235,7 @@ Chocolat Villars Noir 85% 100g	590	7.9	19	50	13	14	31	8	4	322	10		7610036010503
 Equador Noir extra 99%	598	15	13	50	1.1	18	31	4	3				3564706606043
 Auchan Noir Corsé Dessert 64%	571	7.1	41	40	37	9.2	25	8	4		2		3245678046432
 Lindt EXCELLENCE FUSION NOIR & LAIT Aux cristaux de Fleur de Sel	560	9.7	39	38	34		23	132	4		10		3046920014472
-Lindt Chocolat Noir Menthe Intense	535	6	52	32	47		19	39	4	322	10		3046920027861
+Lindt Chocolat Noir Menthe Intense	535	6	52	32	47		19	39	4	322	10		3046920027861	square:10
 Ethiquable Gianduja Noir éclats De Noisettes	586	9.2	37	44	32	4	14	12	4	322			3760278863857
 Vahiné Chocolat noir INTENSE 70% de cacao Pépites	543	8.9	30	40	25	12	25	4	4	322	100		3179142000401
 Ethiquable Chocolat noir Quinoa	558	8.6	43	37	32	8.3	22	0	3		10		3760091720627
@@ -295,8 +295,8 @@ Coaticook Crème glacée à l'ancienne : Cerise noire	104	1.6	12	5.6	10.4		3.2		
 Dunya Harvest Haricots Noirs Biologique	96	6.4	17.6	0.3		7.2	0.1	100	3		125		0066844508157
 Kind Amandes caramel sale et chocolat noir	500	12.5	42.5	37.5	12.5		8.8	262	4	322	40		0602652252884
 Lindt Chocolat Noir 100% Cacao	620	14	28	54	0	16	34	8	3		50		74340125
-Lindt EXCELLENCE Chili Piment Rouge Dark Noir	525	5	55	30	47.5	7.5	17.5	5	4	322	40		0037466083377
-Lindt Excellence Dark Noir	571	8.6	45.7	40	31.4	11.4	22.9	43	3		35		0743434007213
+Lindt EXCELLENCE Chili Piment Rouge Dark Noir	525	5	55	30	47.5	7.5	17.5	5	4	322	40		0037466083377	square:10
+Lindt Excellence Dark Noir	571	8.6	45.7	40	31.4	11.4	22.9	43	3		35		0743434007213	bar:35
 Piller's Jambon foret noire	111	20	0	3.3	0	0	1.1	889	3		45		0694013446520
 President's choice Petits fruits et chocolat noir Granola avec framboises lyophilisées	418	9.1	75.5	10.9	22.7	8.2	5.5	77					0060383037925
 Jean d'Audignac Mini Twist Olives vertes et noires	490	11	51	26	2		14.1	1520	4	160c 330 450 500 503			3700238328613
@@ -311,7 +311,7 @@ Souris en chocolat - noir à 64% de cacao	575	5	50	42.5	32.5	10	25		4	322			0629
 Van Houtte Café moulu colombien noir	1	0.1	0	0	0.3	0	0	0	-				0062151515925
 Jambon fumé forêt noire tranché (Vurginia)	80	13	4	1	1	0	0.5	660					0275366004997
 Lindt Chocolat noir Excellence poivre rose	170	2	18	10	14	3	6	40	-		30		0743434007930
-Null Une selection de chocolats noir	516	3.2	54.8	29	48.4	3.2	16.1	0			31		0074540891435
+Null Une selection de chocolats noir	516	3.2	54.8	29	48.4	3.2	16.1	0			31		0074540891435	piece:15.5
 Flagrants Désirs Chocolat Sel de mer noir	550	7.5	47.5	35	45	7.5	20	400	-		40		0855827001279
 Flagrants Désirs Chocolat noir Éclats de cacao	545	12.1	39.4	42.4	24.2		27.3	30	-				0855827001989
 Gavottes Crepe dentelle chocolat noir	500	6.7	70	20	46.7		13.3	233	-				0816475020135
@@ -343,7 +343,7 @@ Chocolat noir aux amandes	500	8	50	40	40	0.6	20	0	3				0752612100165
 Illios Haricots Noirs	72	4	12	0.8	0	5.6	0	20	-		125	1	0751488671984
 Twinings Thé noir Goût anglais	1	0.1	0.2	0	0	0	0	0	-				0070177152673
 Gâteau Forêt noire	333	4	44	16	26.7	1.3	6.7	427	4	129 133 160a 175 200 211 322 330 331 407 410 412 414 415 435 440 466 491 500			0061483004534
-Selection Jambon fumé forêt noire	109	16.4	5.5	1.8	1.8	0	0.7	873	-		55		0059749984126
+Selection Jambon fumé forêt noire	109	16.4	5.5	1.8	1.8	0	0.7	873	-		55		0059749984126	slice:13.8
 72% Cacao Chocolat Noir	553	7.9	42.1	42.1	26.3		26.3	0	-				0059749971164
 Amandes Chocolat Noir	540	5	56	34	44		15	0	-				0627022777019
 Benjamissimo noir 75% fèves de cacao crues	589	6.7	44.4	43.3	42.2		28.9		-				3800500043760
@@ -356,7 +356,7 @@ Chocolat noir Belge 72%	556	8.3	27.8	41.7	25		25	0	-				0059749972406
 Graines de sésame noir	556	18.5	25.9	48.1	0		7.4	0	-				0627733002301
 Graines de sésame noires	566	17	26	48	0.5		6.6		-				0001630000538
 Liberté Méditerranée cerise noire	134	2.8	13.4	7.7	12.7		4.2		-				0065684016433
-Loacker Patisserie Noir Orange	545	9.1	54.5	33.3	30.3	6.1	24.2	91	-		33		0076580003779
+Loacker Patisserie Noir Orange	545	9.1	54.5	33.3	30.3	6.1	24.2	91	-		33		0076580003779	piece:8.2
 Naturalia Mélange du randonneur et chocolat noir	400	6.7	70	13.3	36.7		1.7	83	-				0059749979658
 Nestlé Les recettes de l'atelier écorce d'orange chocolat noir	543	6.5	56.5	32.6	43.5		17.4		-				0059800509299
 President's Choice Icelandic Skyr cerise noire	190	16	18	6	11		4	240	-				0060383196417
@@ -387,12 +387,12 @@ Pain noir rond	273	10.9	56.4	1.8	0		0	618	-				0774304001604
 Praeventia Brisures de chocolat noir et bananes	467	6.7	70	20	26.7		3.3	300	-				0064042005744
 Equador Mousse au chocolat noir sur croustillant au praliné	386	7.5	33	24	29	4.2	10	120	4	322 500	90		3564706640788
 Alter Eco Chocolat Noir éclats De Coco	597	5.6	40	44	34	9.3	29	4	4				3700214616468
-Chocolates Valor 70% Cacao Intense Dark/Noir Intense Chocolate	545	12.1	42.4	36.4	30.3	15.2	24.2	45	4	322	33		0072247434351
-Michel Cluizel Grand noir 85% dark chocolate	600	9	33	50	14	12.5	31	8	3		40		0659253120258
+Chocolates Valor 70% Cacao Intense Dark/Noir Intense Chocolate	545	12.1	42.4	36.4	30.3	15.2	24.2	45	4	322	33		0072247434351	bar:99.1
+Michel Cluizel Grand noir 85% dark chocolate	600	9	33	50	14	12.5	31	8	3		40		0659253120258	pieces:70.2
 Montagne Noire Viande des grisons	211	40	0.5	5.4	0.5		2	1840	-				3339720416301
-Nature Valley Barre tendre aux chocolate noir et cerise	429	5.7	71.4	11.4	22.9	5.7	2.9	200	4	306 322 392 422 500	35		0065633218499
+Nature Valley Barre tendre aux chocolate noir et cerise	429	5.7	71.4	11.4	22.9	5.7	2.9	200	4	306 322 392 422 500	35		0065633218499	barre:35
 Lidl Mousse chocolat noir	136	4.8	20.4	3.4	19.2		2.2		-		59		01644722
-Lindt Excellence Pistachio Dark Noir	550	7.5	60	32.5					-		40		0743434017694
+Lindt Excellence Pistachio Dark Noir	550	7.5	60	32.5					-		40		0743434017694	square:10
 La Fourche Pépites de chocolat noir 50%	547	5.7	62	30	50		18		-		15		1000000000211
 Lindt Chocolat noir 78%	576	10	24	46	17		29		-		11		0049900010047
 Regain Toasts riz chocolat noir coco	113	1.7	12.8	5.7	5.1	1.7	3.7		-		22		08279088
@@ -403,22 +403,22 @@ Mars M &M'S Mint - M &M'S à La Menthe Et Chocolat Noir	210	0	26	9	26	0	5	15	4	1
 Ombar Chocolat Noir 72% Cacao	583	9.3	43	44	25	0	27	39	3		100		5060102661078
 Lipton Bio Thé Noir Russian Earl Grey 20 sachets	4	0.5	0.5	0	0.5		0		4				8712423035058
 Elle & vire creme dessert chocolat noir intense	112	3.7	15.9	3.3	13.3	2	2.2	64	4	407	100		3451790019166
-Michel Cluizel Chocolate bar noir	575	7.5	27.5	42.5	27.5	10	27.5	8	3		40		0659253120159
+Michel Cluizel Chocolate bar noir	575	7.5	27.5	42.5	27.5	10	27.5	8	3		40		0659253120159	pieces:70.2
 Grec Cerises Noires	78	9.1	10.9	0	9.1	0	0	13	4	330 440	175		0060383056490
 Folgers NOIR Golden Dusk Instant Coffee	0	0	0	0	0	0	0	0	-				0025500005522
 Galettes de blé noir	156	5.6	30.4	1.9	0.5		0.4	440	-				3346041499715
-Loacker dark noir wafer	150	2	18	7	7	2	6	40	4	322 450 500	29		0076580141549
+Loacker dark noir wafer	150	2	18	7	7	2	6	40	4	322 450 500	29		0076580141549	cookie:3.6
 L'or Carte Noire Classic Instant Coffee	0	0	0	0	0		0	0	-				8711000363799
 Bovetti Friture chocolat noir bio	564	8	30	43	26		27	80	-				3501940716008
 L’Amourette Chocolate noir	650	10	25	65	12.5	7.5	52.5	0	-		40		0854644003121
 Maison Colibri Madeleine moulée coque chocolat noir	450	5.2	50	26	32	0.8	16	128	-				3700157500343
-Prana Proactiv Chia Black Noir Ground Moulu	70	2	6	4.5	0	5	0.5	0			15		0877693003096
+Prana Proactiv Chia Black Noir Ground Moulu	70	2	6	4.5	0	5	0.5	0			15		0877693003096	tbsp:10
 Lindt Noir intense	566	9.5	34	41	30		24		-		15		00258927
 Cote d'or noir de noir chocolate tablet dark	555	5.9	47	36	43.5	8.9	22	4	4	322	100		7622400008955
 Black cherry noire	4	0	0.6	0	0.3	0	0		-				0071698013337
 Coop Reiswaffeln Galette de riz Chocolat noir	489	6.7	64	22	27	4	14	0	-				7627538240734
 Tony's Chocolonely Chocolat noir belge	564	8	31	43	27		26		-				8717677335541
-Coppeneur Sélection Noir Pralinés	507	5.8	39	36	35		22	55	-		36		4262453820680
+Coppeneur Sélection Noir Pralinés	507	5.8	39	36	35		22	55	-		36		4262453820680	piece:12
 Del acre Cookie noir	496	5.2	62	24	38		16		-		150		12177653
 Ethicable Gianduja noir onctueux	575	8	42	41	37	4.7	17		-		100		00011715
 Gaston Jambon fumé forêt noir	86	15.7	1.4	2.1			0.7		-		70		0068553134375
@@ -464,7 +464,7 @@ Côte d'Or Noir Amandes entières	545	9.1	48.5	36.4	39.4		15.2		-				00702215685
 Foret Noire	325	2.5	35	18.8	27.5		8.8	112	-				0882875584461
 Godiva Cœur à la ganache au chocolat noir	604	7	56	39	44	2	23		-				0031290113538
 Irresistible Saucisson sec poivre noir	350	29	5	24	2	1	8	1700	-				0059749980111
-Irrésistibles 45% Cacao Noir	500	4.5	59.1	31.8	45.5	4.5	31.8	9	-		22		0059749884945
+Irrésistibles 45% Cacao Noir	500	4.5	59.1	31.8	45.5	4.5	31.8	9	-		22		0059749884945	poule:22
 Kinder Bueno Noisette Et Chocolat Noir	558	9.3	48.8	37.2	41.9	2.3	16.3	105	-				0062020031686
 Le pain des fleurs au riz noir	367	10	73.3	3.3	0		0	233	-				0848206080491
 Lindt Chocolat noir pamplemousse rose	160	2	18	9	15		5		-				0743434009767
@@ -481,19 +481,19 @@ Sardo Olive noire	167	0.7	6.7	13.3	0		2.7	1000	-		15		0055823025167
 Tablette chocolat noir aux noisettes	560	8	52	40	44	4	20	0	-				0710069661035
 Tostitos Multigrain Haricots noirs et ail	480	8	66	22	2		2	320	-				0060410040232
 Ma vitie’s Digestive chocolat noir	496	6	60.8	24.3	27.6	4.2	12.9	332	-		34		5000396042092
-ZoRaw Dark Noir 72% Cacao No Added Sugar Dark Chocolate	538	23.1	26.9	44.2	0	9.6	26.9	96	4	322 960 968	52		0628678987036
+ZoRaw Dark Noir 72% Cacao No Added Sugar Dark Chocolate	538	23.1	26.9	44.2	0	9.6	26.9	96	4	322 960 968	52		0628678987036	bar:52
 Ail noir	300	20	60	0	20	0	0		-				0627987123692
 Amande rotie enrobées de chocolat noir	525	12.5	40	42.5	22.5	12.5	17.5	0	-				0628006005289
 Amandes noix de coco Chocolat noir	550	7.5	55	35	45		17.5		-				0663936773150
 Arachide au chocolat noir	582	16	30	44	24	8	16	80	-				0083747003411
 Arachides cuites en marmite - Sel de mer et poivre noir	620	22	22	50	4	8	8	540	-				0055742551976
 Aurora Taralli olive noire et romarin	476	9.5	61.9	19	0	0	1.4	500	-				0061659022164
-Avril Gourmet Perles Chocolat Noir Valrhona	550	7.5	47.5	35	37.5	7.5	20	0	-		40		0990310400204
+Avril Gourmet Perles Chocolat Noir Valrhona	550	7.5	47.5	35	37.5	7.5	20	0	-		40		0990310400204	cup:160
 Barre de creme glacée vanille chocolat noir	273	2.3	23.9	19.3	19.3	1.1	12.5		-			1	0623682122596
 Barres chocolat noir et riz soufflé	500	10	70	20	30	0	10		-				0067300869874
 Barres keto chocolat noir vanille amande	247	3.7	12.3	22.2	7.4	3.7	14.8	56	-				0810036943024
 Barres tendres cerises et chocolat noir	425	10	55	20	35		3.8	0	-				0059749976848
-Bassé Mélange chocolat noir et canneberges Dark Chocolate Cranberry Mix	520	16	46	32	34	8	7	30	-		50		0626394403205
+Bassé Mélange chocolat noir et canneberges Dark Chocolate Cranberry Mix	520	16	46	32	34	8	7	30	-		50		0626394403205	cup:150.2
 Breyers Truffe au chocolat noir	128	1.6	16	7.2	12.8		4.8	40	-				0058779670924
 Cacao Barry Chocolat de couverture noir	533	6.7	50	43.3	33.3		26.7	0	-				3073416101675
 Canneberge enrobées de chocolat noir	460	2	74	18	60		12	0	-				0059749970099
@@ -523,7 +523,7 @@ Graine de chia noires	500	15	45	37.5	0	37.5	37.5		-				0772065340284
 Graines de chia noires	467	13.3	40	30	0	33.3	3.3	0	-				0667390500451
 Graines de chia noires biologiques	467	13.3	40	30	0		3.3		-				0758763830562
 Grains de sésame noir	180	6	5	16	0	4	2.5		-				0841785005435
-Great Value Cerises noires	79	0.7	18.6	0	12.1	0.7	0	0	-		140		0628915168945
+Great Value Cerises noires	79	0.7	18.6	0	12.1	0.7	0	0	-		140		0628915168945	cup:140
 Great Value Chocolat noir	548	2.4	64.3	31	52.4	4.8	19		-				30020831
 Guimauves enrobées de chocolat noir	444	5.6	72.2	13.9	55.6		8.3	111	-				0067456409276
 Haricots Noirs	96	6.4	17.6	0	0		0	100	-				0059749928151
@@ -538,7 +538,7 @@ Jambon fumé extra maigre forêt noire	120	15	6	4	3		1	850	-				0059749947176
 Jambon fumé forêt-noir	100	14	4	3	2		1	1000	-				0061483033220
 Jambon goret noir fume	100	17.1	2.9	1.4	0	0	0.9	829	-				0063100201043
 Kellogg's Barre nourish morceaux de chocolat noir et amandes	515	12.1	51.5	30.3	27.3		9.1	182	-				0022100113329
-Laura Secord Chocolat noir	550	7.5	47.5	40	30	10	25	188	-		40		0067300870566
+Laura Secord Chocolat noir	550	7.5	47.5	40	30	10	25	188	-		40		0067300870566	piece:10
 Leclerc Biscuit avoine et chocolat noir	500	7.7	61.5	26.9	26.9		3.8	212	-				0064042005331
 Lindt & Sprüngli Chocolat noir	571	8.6	45.7	40	28.6	11.4	22.9	43	-				98436453
 Lindt Chocolats noirs assortis	615	7.7	38.5	53.8	30.8	7.7	38.5		-				0743434015003
@@ -567,59 +567,59 @@ Sardo Olives noires Kalamata biologiques	167	0	0	16.7	0		1.3	1200	-				005582301
 Sauce soya noire	33	6.7	6.7	0	0	0	0	13867	-		15	1	0078024003116
 Saucisson sec Poivre noir	267	43.3	0	6.7	0		1.7	1267	-				0627843706335
 Sensations Chocolat noir suisse menthe	550	5	60	32.5	45		20	0	-				0623682121179
-Shop Sante ´ Isolate Chocolat Noir	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046112006
+Shop Sante ´ Isolate Chocolat Noir	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046112006	scoop:37
 Shop Santé Isolate, Chocolat Noir Stevia	324	71.1	7.4	2.9	1.9	5.4	1.4		-		37		0200046042037
 Siggi's black cherry /cerises noires	86	9.7	9.1	1.7	6.9		1.1		-				0068200325545
 Truffes Noires Classiques	639	2.8	41.7	52.8	33.3	5.6	36.1		-				0817670010396
-Valens Jambon Forêt noire	127	20	1.8	3.6	1.8	0	0.9	800	-		55		13750299
+Valens Jambon Forêt noire	127	20	1.8	3.6	1.8	0	0.9	800	-		55		13750299	slice:18.3
 Valor Chocolat noir aux noisettes	571	7.1	50	40.5	38.1	9.5	16.7		-				76113829000799
 Vinaigre noir	0	0	0	0	0	0	0		2				4891434802010
 Vinaigrette curcuma et poivre noir	367	0.3	6.7	36.7	3.3	0	3.3	667	-				0623682122275
 Glacage dėcoratif noire	150	0	25	6	24		2		4	152 202 211 330 422 435 471 575			0020591005376
 Jambon foret noire	140	20	2	3	2		2	820	-				0029145126062
 Pain D’antan Pain noir	233	8.3	48.3	1		3.3	0.3		-		60		0028751010215
-Protein Powder Shop Santé Chocolat Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046096542
+Protein Powder Shop Santé Chocolat Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046096542	mesure:37
 Réglisse noire biologique	350	3.8	75	3.8	40	0.7	1.2	552	4	903			0810165018617
 Shop Santé Isolat De Protéine Chocolat Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046088257
 Shop Santé Prit Choco Noir Vrac	324	71.1	7.4	2.9	1.9	5.4	1.4	0	-		37		0200046034438
 Shop Santé Protein Shake Chocolat Noir	392	73	13.5	5.4		5.4	2.7	14	-		37		0200046057703
-Shop Santé Vrac isolate Chocolat Noir	392	73	13.5	2.7	0	5.4	0	14	-		37		0200046056164
-Agrobio Haricots Noirs	343	20	62.9	0	2.9	14.3	0	0	-		35		0628011458407
+Shop Santé Vrac isolate Chocolat Noir	392	73	13.5	2.7	0	5.4	0	14	-		37		0200046056164	scoop:37
+Agrobio Haricots Noirs	343	20	62.9	0	2.9	14.3	0	0	-		35		0628011458407	cup:140
 Aliments Papa Ours Sauce Piquante Ail Noir Papa Ours	200	0	40	0	40	0	0	1400	-		5	1	0628250653434
-Allô Simone Chocolat Noir 65%	571	7.1	50	39.3	35.7	7.1	25	4	-		28		0628347310288
+Allô Simone Chocolat Noir 65%	571	7.1	50	39.3	35.7	7.1	25	4	-		28		0628347310288	bar:56
 Alpenrose Petite Poule Chocolat Noir	500	4.5	59.1	31.8	45.5	4.5	20.5	9	-		22		0070924001629
-Crespo Olives Noires Tranchées	133	0.7	0	13.3	0		2	1000	-		15		3076820005140
+Crespo Olives Noires Tranchées	133	0.7	0	13.3	0		2	1000	-		15		3076820005140	tbsp:7.5
 Cultured Kombucha Earl Noir Kombucha	14	0	3.6	0	3.2				-		250	1	6289427631132
 Ecuador Chocolat noir	592	9.2	35	43.3	28.3		25.8		-		12		19252667
 Fantino & Mondello Pancetta Poivre Noir	327	18.2	1.8	27.3	1.8		9.1	964	-		55		0629002072404
 Favuzzi Riz Noir Italien	333	8.9	64.4	3.3	2.2	8.9	0.9	0	-		45		0832661000354
 Ferme Des Bois Noirs Saucisse Au Wapiti Et 2 Fromages	110	17	4	2.5	1	0	1	460	-				0262743713146
 IGA extra Jambon Forêt Noire	120	17	6	3	3	0	1	850	-				2080640013026
-Inspiration Gourmande Ourson Gourmand Chocolat Noir	406	3.1	62.5	15.6	62.5	3.1	9.4	0	-		32		0990312525691
+Inspiration Gourmande Ourson Gourmand Chocolat Noir	406	3.1	62.5	15.6	62.5	3.1	9.4	0	-		32		0990312525691	pouch:32
 J.D: Gross Chocolat noir aux éclats croustillants de caramel	567	7.5	43.3	38.3	36.7		23.3		-		12		20117818
-Les Fermes Valens Jambon Forêt Noire Tranché	127	20	1.8	3.6	1.8	0	0.9	800	-		55		13750213
+Les Fermes Valens Jambon Forêt Noire Tranché	127	20	1.8	3.6	1.8	0	0.9	800	-		55		13750213	slice:18.3
 Maina Panettone Fondente Noir	396	6.9	49	18	26		10	161	-		100		8005190409277
 Mère Nature Chocolat Noir 55%	570	6	55	36		8	22	3	-		100		0621898080099
-Plaisirs Gastronomiques Pâté de viande de campagne aux grains de poivre noir	236	14.5	5.5	18.2	0	1.8	6.4	593	-		55		0062379800701
-Qantu Chocolat Noir Et Café Geisha	552	8	48	40	32	16	24	48	-		12		0628011743022
-Shop Sante Shop Sabte Whey Isolate Chocolat Noir	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046033325
-Shop Santé Chocolat Noir Stévia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046050513
-Shop Santé Iso Choco Noir Stevia	324	70.3	8.1	2.7		5.4			-		37		0200046059998
-Shop Santé Iso Chocolat Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046166313
-Shop Santé Isogen Chocolat Noir Stevia	375	65	20	5		5		175	-		40		0200092055975
-Shop Santé Isolate Choco Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	135	-		37		0200046075660
-Shop Santé Isolate Protéine - Chocolat Noir Stévia	392	73	13.5	5.4	0	5.4	2.7	135	-		37		0200046039006
-Shop Santé Mélange Tout-en-Un Chocolat Noir Stévia	365	38.9	46	4.8	2.4	7.9	2.4	397	-		63		0200057076687
+Plaisirs Gastronomiques Pâté de viande de campagne aux grains de poivre noir	236	14.5	5.5	18.2	0	1.8	6.4	593	-		55		0062379800701	tbsp:18.3
+Qantu Chocolat Noir Et Café Geisha	552	8	48	40	32	16	24	48	-		12		0628011743022	bar:50
+Shop Sante Shop Sabte Whey Isolate Chocolat Noir	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046033325	scoop:37
+Shop Santé Chocolat Noir Stévia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046050513	mesure:37
+Shop Santé Iso Choco Noir Stevia	324	70.3	8.1	2.7		5.4			-		37		0200046059998	scoop:37
+Shop Santé Iso Chocolat Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046166313	mesure:37
+Shop Santé Isogen Chocolat Noir Stevia	375	65	20	5		5		175	-		40		0200092055975	scoop:40
+Shop Santé Isolate Choco Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	135	-		37		0200046075660	scoop:37
+Shop Santé Isolate Protéine - Chocolat Noir Stévia	392	73	13.5	5.4	0	5.4	2.7	135	-		37		0200046039006	scoop:37
+Shop Santé Mélange Tout-en-Un Chocolat Noir Stévia	365	38.9	46	4.8	2.4	7.9	2.4	397	-		63		0200057076687	scoop:31.5
 Shop Santé Remplacement Repas Chocolat Noir	365	38.9	46	4.8	2.4	7.9	2.4	397	-		63		0200057046536
-Shop Santé VRAC - Protéine Whey - Chocolat Noir Stévia	384	55.8	25.6	4.7	4.7	4.7		128	-		43		30884403
-Shop Santé Whey Iso Chocolat Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046048664
-Shop Santé Whey Isolate Chocolat Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046087274
+Shop Santé VRAC - Protéine Whey - Chocolat Noir Stévia	384	55.8	25.6	4.7	4.7	4.7		128	-		43		30884403	mesure:43
+Shop Santé Whey Iso Chocolat Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046048664	nesure:37
+Shop Santé Whey Isolate Chocolat Noir Stevia	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046087274	mesure:37
 Shop Santé Whey chocolat Noir Stevia	351	55.8	27.9	4.7	4.7	4.7	4.7	12	-		43		0200030080908
-Shop santé Protein Isolate chocolat noir stevia	392	73	13.5	5.4		5.4	2.7	14	-		37		0200046032731
-ShopSanté Isolate Chocolat Noir	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046049371
-Shopsanté Isolate Choco Noir Stévia	392	73	13.5	5.4	0	5.4	2.7	135	-		37		0200046102960
-Silk Chcolat noir drink	38	0.4	6.4	1.1	5.5	0.4	0.1	93	-		236	1	0025293005792
-Sélection Barres Sucrées Salées Arachide, Chocolat Noir Et Amandes	457	8.6	62.9	22.9	20	5.7	8.6	357	-		35		0059749998178
+Shop santé Protein Isolate chocolat noir stevia	392	73	13.5	5.4		5.4	2.7	14	-		37		0200046032731	mesure:37
+ShopSanté Isolate Chocolat Noir	392	73	13.5	5.4	0	5.4	2.7	14	-		37		0200046049371	scoop:37
+Shopsanté Isolate Choco Noir Stévia	392	73	13.5	5.4	0	5.4	2.7	135	-		37		0200046102960	scoop:37
+Silk Chcolat noir drink	38	0.4	6.4	1.1	5.5	0.4	0.1	93	-		236	1	0025293005792	container:236
+Sélection Barres Sucrées Salées Arachide, Chocolat Noir Et Amandes	457	8.6	62.9	22.9	20	5.7	8.6	357	-		35		0059749998178	bar:35
 Tablier Noir Bifteck herbes providence	180	21	1	10	0	0	1.5	300	-		100		0833307003937
 Black sésame noir	584	19.8	23.1	49	0.3		7.6	0	-				4712067898921
 72% Chocolat Chia Noir	210	3	16	16	11		10	0	-				0855827001262

@@ -1,14 +1,14 @@
-Dr. Oetker Ristorante Thin Crust Pizza spinach	223	7.2	24.1	10.8	2.3	2.3	2.8	367	4	330 471	390		0058336170003
+Dr. Oetker Ristorante Thin Crust Pizza spinach	223	7.2	24.1	10.8	2.3	2.3	2.8	367	4	330 471	390		0058336170003	pizza:390
 Dr. Oetker Sticks et bretzels d'Alsace	391	10	73	4.8	3.2	6.2	0.4	1120	3	524	25		3027030011810
 Naturalia Oeufs calibre gros	152	12.4	1	10.5			3.4		-		105		0059749992206
-Dr. Oetker Pizza Quattro Formaggi	279	10.3	27.9	14.1	2.6	2.1	6.2	397	4	330	340		0058336170065
+Dr. Oetker Pizza Quattro Formaggi	279	10.3	27.9	14.1	2.6	2.1	6.2	397	4	330	340		0058336170065	pizza:340
 Dr. Oetker Casa di Mama Deluxe	460	18	63	14	6	4	7	960	-		310		0058336173028
 Sodebo salade&cie 320g stockholm oeuf saumon	194	7.6	19	9.1	4	2.7	2.3	280	4	267 322 500	320		3242274007058
 Suzy Wan Nouilles aux oeufs	162	5.7	31	1.4	1	1.6	0.3	136	3	500 501			4002359012839
 Sodebo sandwich mega baguette 270g poulet oeuf	291	9.8	30	14	3.3	2.8	1.4	520	4	471	270		3242272921059
-Dr. Oetker Ristorante Pizza Mozzarella	271	10.5	28.3	12.9	2.5	2.2	4.6	345	4	200 330 460	325		0058336170010
-Dr. Oetker Casa di Mama 3 Meat Pizza	238	10.1	31.6	7.6	2.8	1.8	3.5	539	-		395		0058336173035
-Dr. Oetker Casa di Mama Cheese Pizza	234	9.3	30.7	8.3	3.4	2	4.9	429	-		205		0058336745805
+Dr. Oetker Ristorante Pizza Mozzarella	271	10.5	28.3	12.9	2.5	2.2	4.6	345	4	200 330 460	325		0058336170010	pizza:325
+Dr. Oetker Casa di Mama 3 Meat Pizza	238	10.1	31.6	7.6	2.8	1.8	3.5	539	-		395		0058336173035	pizza:395
+Dr. Oetker Casa di Mama Cheese Pizza	234	9.3	30.7	8.3	3.4	2	4.9	429	-		205		0058336745805	pizza:410
 Dr. Oetker Sticks & bretzels	394	11	74	5	1.7	5.4	2.5	1160	3	524	27		3027030007622
 Dr. August Oetker Nahrungsmittel KG Bereich Tiefkühlkost Ristorante Pizza Vegetale	193	6.7	22	7.9	3.5	2	2.6	388	3	260 300 330	100		4001724039143
 Dr. Oetker Pizza Mozzarella	202	10	22.9	7.2	2.8	2.6	3.9	400	3		355		4001724039112
@@ -21,9 +21,9 @@ Dr. Oetker Ristorante Pizza Tonno	232	9.9	23.4	10.4	3.1	1.7	2.7	372	3		355		4001
 Lesieur Mayonnaise aux oeufs frais	653	0.7	1.8	71.4	1.2		5.4	1550	4	160c 161b 330 385 415			3265475076005
 Huy Fong Sambal Oelek	0	0.1	0	0	0	0	0	75	-				0024463063082
 Dr. Oetker Ristorante Pizza Vegetale	208	6.8	25.7	8.3	3.6	2.3	3.1	356	-				0058336170058
-Dr. Oetker Casa di Mama Pepperoni Pizza	238	9.9	31.9	7.6	3	1.8	3.8	509	-		395		0058336173066
+Dr. Oetker Casa di Mama Pepperoni Pizza	238	9.9	31.9	7.6	3	1.8	3.8	509	-		395		0058336173066	pizza:395
 Carrefour Oeufs frais BIO	140	13	0.5	9.8	0.5	0	2.6	124	1		50		3270190021179
-Mint Oero	483	0	72.4	24.1	44.8		8.6	310	4	133 322	29		0044000060268
+Mint Oero	483	0	72.4	24.1	44.8		8.6	310	4	133 322	29		0044000060268	cookie:14.5
 Daunat Thon oeuf crudités	217	8.9	30	6.4	4.4	1.6	0.8	332	4	260 330 415	230		3367651002812
 Marque Repère Oeufs frais plein air Oméga3 x 12	140	13	0.5	9.8	0.5	0	2.6	120	1		100		3564700814628
 Ristorante Mozzarella (dr. Oetker)	240	10	23	11	3.1	2	3.6	629	4		335		4001724042105
@@ -32,17 +32,17 @@ Pâtisserie tradition Petite madeleine aux oeufs	426	5.3	51	21	28	2.1	1.9	440	4	
 L'oeuf de nos villages Oeuf Village Engage P.air X12	140	12.7	0.3	9.8	0.3	0	2.6	124	1				3414280340126
 Bonne Maman Mousse aux oeufs frais chocolat au lait	303	7.9	20	21	19	1.3	12	100	4	322 440	50		3608580765684
 Dr. Oetker Bretzels d’Alsace	397	10	74	5.5	2.7	5.9	0.4	1200	3	524	25		3018930004934
-Dr. Oetker Ristorante Pizza Funghi	236	7.7	25.5	11.2	2.5	2.2	3.3	356	4	330 471	365		0058336170034
+Dr. Oetker Ristorante Pizza Funghi	236	7.7	25.5	11.2	2.5	2.2	3.3	356	4	330 471	365		0058336170034	pizza:365
 Tables du Monde Nouilles aux oeufs	353	12	67	3	2.3	3.8	0.7	400	3	501	250		3564700158388
 Netto Créme brûlée aux oeufs	164	4.3	14.3	10	8.6	0	10	73	4	949	70		3250390729082
-Dr. Oetker Giuseppe 3 Cheese Pizza	230	9.6	32.6	7	5.3	1.6	3.2	460	4	160b	187		0058336851223
+Dr. Oetker Giuseppe 3 Cheese Pizza	230	9.6	32.6	7	5.3	1.6	3.2	460	4	160b	187		0058336851223	pizza:187
 SUPER Bon-oe Large eggs	121	12.1	0.8	9.8			3		-		132		0065651000083
-Dr. Oetker Giuseppe Rising Crust Hawaiian Pizza	213	8.7	32.8	4.4	3.3	1.6	2.7	388	-		183		0058336250118
+Dr. Oetker Giuseppe Rising Crust Hawaiian Pizza	213	8.7	32.8	4.4	3.3	1.6	2.7	388	-		183		0058336250118	pizza:732
 Dr. Oetker Mélange à pouding et à Garniture à tarte - Noix de Coco	421	0.5	89.5	5.3	68.4	0	2.6	447	-				0058336013386
 Oeuf	132	11.3	1.9	9.4	0	0	2.8	123	-				0061719011695
 Nouilles aux oeufs et crevettes	356	13.3	75.6	1.1	1.1	4.4	0.4	533	-				0061483000437
 Dr. Oetker Cocoa	366	20	8.9	21	0.6		13	32	1	501 525	100		5941132008739
-Carrefour BIO Oeufs de poules élevées en plein air* *Conformément au mode de	140	13	0.5	9.8	0.5	0	2.6	124	1		60		3245412846991
+Carrefour BIO Oeufs de poules élevées en plein air* *Conformément au mode de	140	13	0.5	9.8	0.5	0	2.6	124	1		60		3245412846991	egg:60
 Dr. Oetker High protein pudding Schoko	82	10	6.1	1.6	4.3	0.2	1		-		100		0003644013474
 Dr.Oetker Chocolate Chunks	546	5.5	61	31	60		20	79	-		100		5000254018689
 docteur Oetker Ristorante pizza Royale	223	11	23	9.4	2.4	2.2	3.6	440	4	250 301 450 451			4001724036616
@@ -67,41 +67,41 @@ Dr. Oetker Vanilla Pudding	103	2.9	16	3.1	14	0.1	1.9	52	4		114		7610089352292
 Dr Oetker Dr instant dessert mix creme caramel with caramel sauce	385	0	88.5	0	69.2	0	0	77	4	102 150c 220 407			0058336141102
 Dr. Oetker Dr Oetker Chocolate chunks extra dark	515	8.5	30	39	26	0	23	0	4	322			5000254019310
 Dr. Oetker Baking Powder	78	0.1	19	0				18000	4	450 500	7		5000254019051
-Dr Oeker Pizza Lève-Au-Four Canadienne	227	9.2	31.9	7.6	2.7	1.6	3.8	427	4	1100 160b 412 472d 500	185		0058336250613
+Dr Oeker Pizza Lève-Au-Four Canadienne	227	9.2	31.9	7.6	2.7	1.6	3.8	427	4	1100 160b 412 472d 500	185		0058336250613	de pizza:740
 Dr. Oetker Bacon, Casa Di Mama Pizza	222	8.4	31	6.9	3.4	2	3.4	468	4	1100 1104 330 341 412 472e 500	203		0058336745508
 Crepini Wrap à ´oeuf avec choufleur	150	15	0	7.5	0	0	2	450	4	330 415	20		0893190002578
 Dr. Oetker Giuseppe Garlic Fingers Cheese & Garlic	353	9.1	39.1	17.4	1.9	1.9	3.8	334	4	1104 200 460 471	317		0058336860003
 Dr. Oetker Giuseppe Pizzeria Panini	228	5.8	36.4	4.5	1.3	3.8	0.8	94	4	1100 330 471	250		0058336253409
 Dr. Oetker Momenti Pepperoni Pizza	142	5.9	18.7	5.5	2.1	1.4	2.4	291	4	1100 341 412 472e 500	170		0058336439001
 Dr. Oetker Pepperoni Easy Pizzi Pizza	241	9.9	31.9	7.9	5.2	1.6	3.7	508	4		191		0058336851124
-Dr. Oetker Pizza Margherita Pomodori	221	4.1	27.1	10	3.5	2.4	3.2	412	4	160a 300 330	340		0058336816000
-Dr. Oetker Ristorante Thin Crust Pizza pepperoni, ham and mushrooms	255	10	27	10.9	2.7	2.1	3.9	473	4	250 330	330		0058336170072
+Dr. Oetker Pizza Margherita Pomodori	221	4.1	27.1	10	3.5	2.4	3.2	412	4	160a 300 330	340		0058336816000	pizza:340
+Dr. Oetker Ristorante Thin Crust Pizza pepperoni, ham and mushrooms	255	10	27	10.9	2.7	2.1	3.9	473	4	250 330	330		0058336170072	pizza:330
 Dr. Oetker Supremo Panini	240	8.4	28.4	10	3.2	2	3.2	512	4	1100 330 471	250		0058336253416
 Dr. Oetker Extra dark chocolate created for bakers	534	8.8	34	37	27		24	20	4	322			5000254021542
 Dr. Oetker Banana Pie Filling	385	0	92.3	0	61.5	0	0	692	4	160c	13		0058336025068
-Dr. Oetker Coconut Pudding Mix	429	0.7	85.7	7.1	57.1	0	3.6	571	4		14		0058336025075
-Dr. Oetker Pizza 4 Meat Rising Crust	238	9.7	31.9	7.6	2.2	1.6	3.8	454	4	1100 250 316 330 341 412 472e 500	185		0058336250514
-Dr. Oetker Ristorante Pizza Margherita	245	9.7	28.8	9.7	3	2.1	3.9	385	4	270 330	330		0058336690006
+Dr. Oetker Coconut Pudding Mix	429	0.7	85.7	7.1	57.1	0	3.6	571	4		14		0058336025075	tbsp:9.3
+Dr. Oetker Pizza 4 Meat Rising Crust	238	9.7	31.9	7.6	2.2	1.6	3.8	454	4	1100 250 316 330 341 412 472e 500	185		0058336250514	slice pizza:185
+Dr. Oetker Ristorante Pizza Margherita	245	9.7	28.8	9.7	3	2.1	3.9	385	4	270 330	330		0058336690006	pizza:330
 Huy Fong Sambal Oelek pâte de chili fraîche broyé	0	2	0	0	0		0	1700	-				0024463063075
 Nouilles aux oeufs lancia	310	13	57	4.5	2	4	1	40	-		85		0059100005804
 Burnbrae Farms Oeufs Calibre Extra Gros	147	12.1	0.9	10.3	0	0	3.4	121	1		116		0065651000144
 Dr. Oetker Daiya Pizza	248	8.5	27.3	11.3	3.1	2.3	3.7	439	4	270 330 471	355		0058336690044
-Dr. Oetker Suprema La Margherita Pizza	236	11	29	8.1	3.9	2	3.9	472	3		207		4001724053033
-Dr. Oetker Ristorante Pizza Pepperoni Pesto	264	8.9	26.1	12.8	2.8	2.2	4.2	422	-		360		0058336170126
+Dr. Oetker Suprema La Margherita Pizza	236	11	29	8.1	3.9	2	3.9	472	3		207		4001724053033	pizza:414
+Dr. Oetker Ristorante Pizza Pepperoni Pesto	264	8.9	26.1	12.8	2.8	2.2	4.2	422	-		360		0058336170126	pizza:360
 Dr. Oetker Sutlaç	133	3.4	22	3.3	16		2.2	52			100		8690629229641
 Cadbury Oeufs de Pâques Mini	538	7.7	56.4	30.8	53.8	2.6	17.9	90					0061200231366
-Catelli Nouilles aux oeufs	365	15.3	70.6	3.5	1.2	4.7	1.2	12	-		85		0064200123013
+Catelli Nouilles aux oeufs	365	15.3	70.6	3.5	1.2	4.7	1.2	12	-		85		0064200123013	cup:42.5
 Compliments Oeufs de Poules éleveés en liberté	152	12.4	1	10.5	0	0	3.3	124	-		105		0055742561975
-Dr. Oetker Casa di Mama Pizza Pepperoni, Bacon and Mushrooms	234	9.7	29.1	7.8	2.9	2	4.4	583	-		205		0058336745706
-Dr. Oetker Frozen Pizza - Canadian Thin Crust	263	10.8	26.9	12.6	2.4	1.8	6	527	-		167		0058336350108
-Dr. Oetker Giuseppe Pizzeria Thin Crust 5 Cheese	264	10.9	30.5	10.9	2.7	1.8	5.9	468	-		220		0058336350702
-Dr. Oetker Ristorante Pizza Mozarells	230	10.5	22.4	10.5	2.2	1.4	4.9	392	-		370		0058336836503
+Dr. Oetker Casa di Mama Pizza Pepperoni, Bacon and Mushrooms	234	9.7	29.1	7.8	2.9	2	4.4	583	-		205		0058336745706	pizza:410
+Dr. Oetker Frozen Pizza - Canadian Thin Crust	263	10.8	26.9	12.6	2.4	1.8	6	527	-		167		0058336350108	de pizza:501.5
+Dr. Oetker Giuseppe Pizzeria Thin Crust 5 Cheese	264	10.9	30.5	10.9	2.7	1.8	5.9	468	-		220		0058336350702	pizza:440
+Dr. Oetker Ristorante Pizza Mozarells	230	10.5	22.4	10.5	2.2	1.4	4.9	392	-		370		0058336836503	pizza:370
 Kinder Mini oeufs	567	6.7	53.3	43.3	53.3		23.3	133	-				0062020025760
 Oeufs	148	12.2	0.9	10.4	0	0	3.5	122	-				0061719011046
 Dr. Oetker Vanilla Sugar	398	0	99	0	97				4				0058336111020
-Nutri Oeufs Blancs Larges	152	12.4	1	10.5	0	0	3.3	124	-		105		0061719011596
+Nutri Oeufs Blancs Larges	152	12.4	1	10.5	0	0	3.3	124	-		105		0061719011596	gros ceuf:52.5
 Création Oeufs	48	9.5	1.6	0.5	0	1.6	0	413	-				0065651003602
-Dr. Oetker Key Lime Pie Filling	400	0	95	0	65	0	0	350	-		20		0058336025044
+Dr. Oetker Key Lime Pie Filling	400	0	95	0	65	0	0	350	-		20		0058336025044	scoop:20
 Dr. Oetker Shirriff Chocolate Pie Filling & Dessert Mix	357	7.1	85.7	2.1	57.1	7.1	1.4	464	-		14		0058336025082
 Dr. Oetker The good baker margherita	230	10.3	27.7	8	3.3	3	3.7	353	-				0058336911002
 Jimmy Dean Sandwich Muffin oeuf, formage & bacon	250	11.5	26.9	10.6	1.9	1	4.3	625	-				0077900237126
@@ -114,7 +114,7 @@ Dr. Oetker Pizza Bolognese e Formaggi	227	8.8	26.4	9.6	2.9	2.4	3.5	389	-		375		0
 Nouilles aux oeufs	365	15.3	67.1	5.3	2.4		1.2		-				0059100005743
 Oeuf de Pâques	421	1.1	84.2	10.5	81.6	0	6.6	276	-				0067300873086
 Dr. Oetker Ristorante Ristorante Pizza Pasta	228	8	28	8.8	3	1.8	2.7	396	4	330	410		4001724039389
-Conimex Sambal Oelek	54	1.7	8.4	0.9	2.9	2.8	0.9	11000	3	202 270	5		8711200456413
+Conimex Sambal Oelek	54	1.7	8.4	0.9	2.9	2.8	0.9	11000	3	202 270	5		8711200456413	tsp:5
 Dr. Oetker Griesmeelpudding vanille	114	4.6	20	1.7	13		1.1	84	4	160a 160b			8710466242624
 Dr. Oetker Margherita Pomodori	221	3.8	27	10	3.3	2	3	400	4	160a 300	170		4001724053637
 Dr. Oetker Schoko Müsli	417	11	61	12	21	8	4.8	52					4000521034078
@@ -124,37 +124,37 @@ Dr. Oetker High Protein Pudding	79	7.5	8.7	1.5	4.4		0.9		-		100		0003644013511
 Dr. Oetker Dark chocolate created for bakers 54%	506	6.5	50	29	45		18	32	4	322			5000254021535
 Dr. Oetker Ristorante Pizza Spinaci 390g	220	7.2	21	11.3	2.4	1.9	2.8	379	4	471	390		4001724819400
 Dr. Oetker Dr.Oetker CHOCOLATE CHUNKS CREATED FOR BAKERS DARK	537	6.4	61	30	53		18	16	3		65		5000254022020
-Dr. Oetker Suprema La Funghi-Ricotta	210	8.4	26.9	7	4	2	3.4	433	3		227		4001724051312
+Dr. Oetker Suprema La Funghi-Ricotta	210	8.4	26.9	7	4	2	3.4	433	3		227		4001724051312	pizza:454
 Dr. Oetker Dark Chocolate Chips	537	6.4	61	30	53		18	0	-		100		5000254021986
 Dr. Oetker Glamour & sparkle	388	0.2	94	1.2	84		0.7		-				96176818
 Dr. Oetker Ristorante Pizza Quattro Formaggi	257	11	24	13	2.8	1.6	5.6	385	4		340		4001724818908
 Sambal oelek Chili pasta	0	0	0	0	0	0	0	40	4	415	5		0024463061088
 Dr. Oetker Pfannkuchen	169	6.1	25	4.7	5.3	6.4	1.7	116	4		313		4000521774400
 Dr. Oetker Proszek do pieczenia	62	1.9	13	0.3	0.2		0.1	19400	4	450 500	100		5900437010373
-Dr. Oetker Virtuoso Thin + Crispy Crust Pizza Mozzarella & Pesto	273	10.7	28.2	12.9	2.8	2.1	4.9	347	4	1104 200 330 460	326		0058336180002
-Dr. Oetker Virtuoso Thin + Crispy Crust Pizza Mushroom	238	7.4	26.2	11.5	2.5	2.5	3.3	336	4	330 471	122		0058336180040
-Dr.Oetker Dr. Oetker Virtuoso Thin + Crispy Crust Pizza Signature Spinach	231	7.2	24.9	10.8	2.6	2.3	2.8	351	4	330 471	390		0058336180026
+Dr. Oetker Virtuoso Thin + Crispy Crust Pizza Mozzarella & Pesto	273	10.7	28.2	12.9	2.8	2.1	4.9	347	4	1104 200 330 460	326		0058336180002	pizza:326
+Dr. Oetker Virtuoso Thin + Crispy Crust Pizza Mushroom	238	7.4	26.2	11.5	2.5	2.5	3.3	336	4	330 471	122		0058336180040	pizza:366
+Dr.Oetker Dr. Oetker Virtuoso Thin + Crispy Crust Pizza Signature Spinach	231	7.2	24.9	10.8	2.6	2.3	2.8	351	4	330 471	390		0058336180026	pizza:390
 Dr. Oetker Dry Pancake Mix	228	7.7	27	9.8	5.1		2.1	124					3800218835329
 Dr. Oetker HIGH PROTEIN PUDDING Grieß Erdbeer-Himbeer	74	6.7	11	1.3	4.1		0.8	68	4	954	180		40236674
-Dr. Oetker Fondant Icing	394	0	88	4.9	82		2.3	16	4	133 153 161b 163 202 330 413 422 466 472c	100		5000254019631
+Dr. Oetker Fondant Icing	394	0	88	4.9	82		2.3	16	4	133 153 161b 163 202 330 413 422 466 472c	100		5000254019631	roll:100
 Dr. Oetker Instant mousse mix milk chocolate	409	9.1	72.7	9.1	59.1	4.5	9.1	228	4	306 340 407 428 450 471 472e 570	22		0058336022203
-Dr. Oetker Ristorante, Thin Crust Pizza With Pepperoni, Mozzarella, Pesto	250	8.3	25	13.3	2.5	1.7	4.2	492	4	150c 250 471	120		0058336180095
+Dr. Oetker Ristorante, Thin Crust Pizza With Pepperoni, Mozzarella, Pesto	250	8.3	25	13.3	2.5	1.7	4.2	492	4	150c 250 471	120		0058336180095	pizza:360.4
 Dr. Oetker Vaniljsocker	391	0.1	97	0.2	96		0	0	2				5701073066492
-Dr. Oetker Whip It, Stabilizer For Whipping Cream	333	0	83.3	0	83.3			0	4		1		0058336011146
-Dr. Oetker Instant Mousse	433	10	73.3	11.7	56.7	3.3	8.3	117	4	306 340 428 471 472e 570	30		0058336141409
-Dr. oetker, ristorante, thin crust pizza vegetable	219	6.2	25	9.4	3.9	1.6	3.9	422	4	150c 270 330	128		0058336180033
+Dr. Oetker Whip It, Stabilizer For Whipping Cream	333	0	83.3	0	83.3			0	4		1		0058336011146	tsp:2.4
+Dr. Oetker Instant Mousse	433	10	73.3	11.7	56.7	3.3	8.3	117	4	306 340 428 471 472e 570	30		0058336141409	package:120
+Dr. oetker, ristorante, thin crust pizza vegetable	219	6.2	25	9.4	3.9	1.6	3.9	422	4	150c 270 330	128		0058336180033	pizza:384.4
 Fresh & Easy Creme aux oeufs	144	3.8	17.5	6.5	16		3.9	52	3				20003753
 Dr. Oetker Cheese Pizza	226	8.7	33	5.2	6.1		2.6	530	-				0041118009608
 Dr. Oetker Mohn	446	6.1	55	22	31		9.7	140	-				4000521007898
-Old El Paso OEP Microwaveable Mexican Rice	192	4	38	2.4	1.2	3.2	0.6	284	4	627 631	250		0046000137582
+Old El Paso OEP Microwaveable Mexican Rice	192	4	38	2.4	1.2	3.2	0.6	284	4	627 631	250		0046000137582	pouch:250
 Dr Oekter Pizza végétale	190	6.9	22	7.7		2.3			-		100		10008065
 Dr. Oetker Ristorante Pizza Pepperoni- Salami	315	14	28	18	7	3.4	7		-		120		00033404
-Life Smart Oeuf poulet en liberté	143	12.1	1.1	9.9	0	0	1.6	126	-		91		0059749992213
+Life Smart Oeuf poulet en liberté	143	12.1	1.1	9.9	0	0	1.6	126	-		91		0059749992213	medium egg:45.5
 Migros Oeuf bio	141	13	0.3	9.8	0.3	0	2.6	157	-		53		7623186003936
 Dr. Oetker HIGH PROTEIN PUDDING Milchcreme & Schoko-Nuss Geschmack	80	10	6.5	1.5	4.4		0.9	75	-		100		4023600019230
 Dr. Oetker PAULA pudding	98	3.2	13.8	3.2	11.2		2	30	-		80		4023600018585
 Dr. Oetker Pizza Ristorante Hawaii	208	8.7	25	7.6	5	2.2	2.7		-		355		0041700039082
-Dr. Oetker Ovsena kaša Malina & Kupina	349	24	54	4.7	4.5	6.8	1	189	-		63		8606015718477
+Dr. Oetker Ovsena kaša Malina & Kupina	349	24	54	4.7	4.5	6.8	1	189	-		63		8606015718477	bag:63
 Dr. Oetker Suprema margherita	231	10	28	8.2	4	2	4.1	472	-		475		0041700047261
 Dr. Oetker Suprema, Calabrese & 'nduja Tipo	231	9.2	27	9.1	4.9	2	4	511	-		520		0041700047384
 Diavola - Dr Oetker	236	9.1	23.4	11.1	3.1	2.3	1.1		-		350		0001054439594
@@ -169,10 +169,10 @@ Dr. Oetker Chocolate Chips	548	5.5	61	31	56		19	39	-		100		5000254021993
 Dr. Oetker Galaretka Owocow Lesnych	49	1.7	10.5	0	10.5		0	0	-		143		5900437027944
 Dr. Oetker Galaretka pomaranczowym	49	1.7	10.5	0	10.5			6	-		143		5900437027906
 Dr. Oetker Chocolate SOS	340	1.3	71.1	4.9	60.8		2.6	59	-				5900437002415
-Dr. Oetker Panini crust tomato&cheese	228	7.7	28.8	8.6	3.3	2.4	2.5	473	4	160a 300 471 509	125		9344988000319
+Dr. Oetker Panini crust tomato&cheese	228	7.7	28.8	8.6	3.3	2.4	2.5	473	4	160a 300 471 509	125		9344988000319	panini:125
 Dr. Oetker The Good Baker feel-good pizza Spinach & Pumpkin Seeds multigrain	206	5.4	26	8	3.7	3.7	3.1	383	4	330	350		0058336911200
 Dr. Oetker Ristorante Vegan Pepperoni-Salame	255	4.9	31.2	11.5	3.3	2.6	4	461	4	407 425 461	148		4001724045854
-Dr. Oetker Pizza Hawaii	228	8.8	28.9	8	4.8	2.3	2.8	392	4	250 301 330 339 509	355		9344988000043
+Dr. Oetker Pizza Hawaii	228	8.8	28.9	8	4.8	2.3	2.8	392	4	250 301 330 339 509	355		9344988000043	pizza:355
 Hema Gateau aux oeufs	300	8.8	59.8	2.4	33.7	1.8	0.7	280	4	330 450 500			2026626199995
 Dr. Oetker Vollmilch Kuvertüre	558	7.1	53	35	51	0	21	80	4	442			4000521007003
 Dr. Oetker Ovesná kaše Natural	386	12	58	9	9.9	11	1.5	8	3				8595072631921
@@ -180,7 +180,7 @@ Angel Sambal Oelek	210	0.7	34.9	7.5	26.2	0.6	1.5	1120	4	1422 330	15		95565380047
 Dr. Oetker Dr Oetker Cooking chocolate Milk 150g	558	7	51	36	50	0	23	80	4	322			5000254021245
 Dr. Oetker Momenti pepperoni	233	9	27	8.2	3.8	2.2	3.3	3280	4	250 392 471	190		4001724032687
 Dr. Oetker Słodka chwila - kisiel malinowy	58	0.1	14	0	8.9		0	12	4	162 330	206		5900437037226
-Dr. oetker norge as Ristorante Pizza Pollo 355g Dr.Oetker	217	8.8	26	8.1	3.1	2.4	2.9	393	4		178		4001724820000
+Dr. oetker norge as Ristorante Pizza Pollo 355g Dr.Oetker	217	8.8	26	8.1	3.1	2.4	2.9	393	4		178		4001724820000	pizza:355
 Oeufs a cacher smarties	512	7	62.8	27.9	55.8	2.3	16.3	58	-				0059800505390
 Wicked kitchen Black olive oesto	331	2.6	9	31.3	2.9		3.4	880	4	270 579			5057753906245
 Dittmann Sambal Oelek	49	1.5	4	1.5	2.2		0.2	1600	-			1	4002239545006
@@ -188,12 +188,12 @@ Dr. Oetker Classique Baguette 4 Formages	287	10	28	14	2.7		5.9	560	-				40017240
 Dr.Oetker Intermezzo Drei Käse	263	9.4	28	12	3.1	2	6.2	440	-		175		4001724034063
 Flying Goose Brand Sambal Oelek	73	0.8	15	0.3	5.9	2.3	0	2240	4	202 260			0087666033573
 Maritime Pride Oeuf	152	12.4	1	10.5	0	0	3.3	124	1				0770004144030
-Dr. Oetker Ristorante Pepperoni Mozzarella Pesto	243	9.9	23	12	3.2	2.1	3.4		4	250 301 392	180		5019312089615
+Dr. Oetker Ristorante Pepperoni Mozzarella Pesto	243	9.9	23	12	3.2	2.1	3.4		4	250 301 392	180		5019312089615	pizza:360
 Compliments Oeufs brun calibre gros	152	12.4	1	10.5	0	0	3.3	124	-				0055742569865
-Dr. Oetker Giuseppe Pizzeria Rising Crust 4 Cheese Pizza	232	9.5	35	5.9	2.7	1.8	3.6	395	4	1100 1104 200 341 412 460 500	220		0058336250415
+Dr. Oetker Giuseppe Pizzeria Rising Crust 4 Cheese Pizza	232	9.5	35	5.9	2.7	1.8	3.6	395	4	1100 1104 200 341 412 460 500	220		0058336250415	pizza:666.7
 Lotus rouge Nouilles instantanées aux oeufs	362	12	75	1	2		0.5	480	-		400		6974835980209
 Oettinger Fass Brause Himbeer Minze	29	0.5	7.1	0.5	6		0.1		-			1	4014086011580
-Dr. Oetker Galaretka Malinowa	49	1.7	10	0	10		0	4	-		143		5900437027821
+Dr. Oetker Galaretka Malinowa	49	1.7	10	0	10		0	4	-		143		5900437027821	torebka:143
 Dr. Oetker Cooking Chocolate Milk 100g	558	7	51	36	50	0.5	23	79	4	322	100		5000254021528
 Dr. Oetker Mélange à dessert pouding instantané suprême Caramel anglais	435	0	95.7	0	69.6	0	0	1435	4				0058336137020
 Dr. Oetker Śnieżna Chmurka	100	1.9	14	4	10			28					5900437015507
@@ -201,20 +201,20 @@ Sambal Oelek	34	2	4	1	3		0	4520	3	211 260			8710853001162
 12 Oeuf calibre gros	138	12.1	1.7	10.3	0	0	0	129	-				0663736000647
 6 Oeufs	70	5	1	4.5	0		1.5	0	-				0065651002698
 Bononi Pappardelle aux oeufs	388	16.5	69.4	4.7	2.4	2.4	1.2	59	-				8030583011355
-Burnbrae Farms Oeuf	143	12.1	1.1	9.9	0	0	3.3	126	-		91		0065651010853
+Burnbrae Farms Oeuf	143	12.1	1.1	9.9	0	0	3.3	126	-		91		0065651010853	medium egg:45.5
 Dr. Oetker Chocolatey caramel crunch	406	2.4	85	5.6	74	2.3	3.5	98	-				96196601
-Dr. Oetker GF Mozzarella Pizza	218	9.2	22.7	9.7	2.1	1.7	1.1	104	4	415 464 471 472a 472b	370		4001724052876
-Dr. Oetker Giuseppe 4 Meat Thin Crust Pizza	248	11.5	27.3	10.9	2.4	1.8	5.5	533	-		165		0058336350603
-Dr. Oetker Giuseppe Pizzeria Thin Crust Hawaiian Pizza	219	9.6	25.3	8.4	3.9	1.1	4.5	427	-		178		0058336350801
+Dr. Oetker GF Mozzarella Pizza	218	9.2	22.7	9.7	2.1	1.7	1.1	104	4	415 464 471 472a 472b	370		4001724052876	pizza:370
+Dr. Oetker Giuseppe 4 Meat Thin Crust Pizza	248	11.5	27.3	10.9	2.4	1.8	5.5	533	-		165		0058336350603	pizza:500
+Dr. Oetker Giuseppe Pizzeria Thin Crust Hawaiian Pizza	219	9.6	25.3	8.4	3.9	1.1	4.5	427	-		178		0058336350801	pizza:534.5
 Dr. Oetker Giuseppe deepdish	258	10.3	29.7	11	1.3		4.5	458	-				0058336815201
 Dr. Oetker Guuseppe pizzeria	230	10.3	31	8	4.6		3.4	540	-				0058336851100
 Dr. Oetker Margherita Mozzarella & Grana Padano PDO / AOP	231	10.1	28.2	8				475	-		238		0058336618000
 Dr. Oetker Mozzarella E Pesto pizza	236	8.8	29.6	9.1	3.4	2.1	3.1	377	-		385		0058336635403
 Dr. Oetker Pancake Mix	191	6.7	33	3.7	5.1	0.6	1.3	275	-		100		5000254021702
-Dr. Oetker Pizza Guseppe- Ham	234	9	31	7.9	3.5	1.7	2.8	433	-		410		0058336851322
+Dr. Oetker Pizza Guseppe- Ham	234	9	31	7.9	3.5	1.7	2.8	433	-		410		0058336851322	pizza:410
 Dr. Oetker Pizza Pepperoni GF	253	11.4	25.3	11.4	2.5	1.3	5.1	582	-				0058336836602
-Dr. Oetker Platinum Grade Leaf Gelatine	347	86	0	0.6			0.3	386	4	428	2		5000254020736
-Dr. Oetker Ristorante Mini pizzas Three Cheese	245	13	25.5	9.9	6.2	1.6	5.7	39339	-		192		0058336880704
+Dr. Oetker Platinum Grade Leaf Gelatine	347	86	0	0.6			0.3	386	4	428	2		5000254020736	leaf:1.6
+Dr. Oetker Ristorante Mini pizzas Three Cheese	245	13	25.5	9.9	6.2	1.6	5.7	39339	-		192		0058336880704	mini pizza:24
 Hershey's Oeufs	487	10.3	59	28.2	56.4	2.6	17.9	115	-				0056600011151
 Irrésistibles Oeufs élevage en liberté	132	11.3	1.9	9.4	0		2.8	123	-				0059749901642
 La cuisine des saveurs Aspic Oeuf macédoine	110	8.5	2.7	7	0.5	1.2	0.8	600	-		90		2006050058563
@@ -222,22 +222,22 @@ Les Oeufs Richard Eggs Brown Eggs	142	12.3	0	10.4	0	0	3.3	123	-				0057711080562
 Les oeufs francaye	167	11.1	0	11.1	0		3.3	222	-				0816046000016
 Lindt Oeufs au chocolat au lait	540	6	48	36	42		21	240	-				0037466032337
 Lindt Oeufs et noisettes	600	8.6	51.4	40	42.9	2.9	14.3	43	-				0743434015997
-Mini Cadbury Dairy Milk Eggs Oeufs	538	7.7	56.4	30.8	53.8	2.6	17.9	90	-		39		0061200015317
-Compliments Oeufs Extra Gros	147	12.1	0.9	10.3	0		3.4	121	-		116		0055742561968
+Mini Cadbury Dairy Milk Eggs Oeufs	538	7.7	56.4	30.8	53.8	2.6	17.9	90	-		39		0061200015317	piece:6.5
+Compliments Oeufs Extra Gros	147	12.1	0.9	10.3	0		3.4	121	-		116		0055742561968	extra large egg:58
 Dr. Oetker Dessert pour tarte aux citron	385	0	92.3	0	46.2	0	0	462	4	102 330 951			0058336003332
 Dr. Oetker Shirtiff instant Pudding	435	0	95.7	0	69.6	0	0	1261	4				0058336137013
-Dr. Oetker Ristorante spinach pizza 390g pack	231	7.2	24.9	10.8	2.6	2.3	2.8	351	-		390		0005833617000
+Dr. Oetker Ristorante spinach pizza 390g pack	231	7.2	24.9	10.8	2.6	2.3	2.8	351	-		390		0005833617000	pizza:390
 Conimex Oelek	0	0	0	0	0		0	720	-				0080614000337
-Dr Oetker Pizza Tradizionale Pepperoni Ham And Mushroom	225	9.5	28.5	8	3	2	3	460	-		200		0058336635700
-Dr Oetker Suprema - mozzarella cheddar, provolone, ricotta, and blue cheese	232	9.8	27.4	9.1	4.3	1.8	4.9	494	-		164		0058336618208
+Dr Oetker Pizza Tradizionale Pepperoni Ham And Mushroom	225	9.5	28.5	8	3	2	3	460	-		200		0058336635700	pizza:400
+Dr Oetker Suprema - mozzarella cheddar, provolone, ricotta, and blue cheese	232	9.8	27.4	9.1	4.3	1.8	4.9	494	-		164		0058336618208	pizza:492.5
 Dr. Oetker Bright & Bold Mix	393	0.1	97	0.4	88	0	0.2	12	-				96148259
 Dr. Oetker Giuseppe Pizzeria Mini Pizzas	200	9	27	6	4		3	4000	-				0058336851209
 Dr. Oetker Pizza croute à la betterave	60	1.9	6.3	2.9	1.3		1.3	92	-				0058336909009
 Dr. Oetker Pizzaiolo kit	276	6.9	46.6	5.2	3.4		1.7	552	-				0058336050107
-Dr. Oetker Suprema 'Nduja Tipo & Miele Piccante Pizza	231	9.2	27.7	9.2	4.6	2.3	4	526	-		173		0058336618406
-Dr. Oetker Vegetale Pizza	194	6.7	22	8.2	3.5	2	2.8	970	-		385		4001724050353
+Dr. Oetker Suprema 'Nduja Tipo & Miele Piccante Pizza	231	9.2	27.7	9.2	4.6	2.3	4	526	-		173		0058336618406	pizza:519.5
+Dr. Oetker Vegetale Pizza	194	6.7	22	8.2	3.5	2	2.8	970	-		385		4001724050353	pizza:385
 Easter bubble gum eggs / oeufs de pâques	300	0	90	0	70	0	0	0	-				0667888123186
-Giuseppe by Dr. Oetker 4 Cheese Pull-Apart Pizza Buns	240	9	34	7.5	2.5	2	3.5	405	-		200		0058336560101
+Giuseppe by Dr. Oetker 4 Cheese Pull-Apart Pizza Buns	240	9	34	7.5	2.5	2	3.5	405	-		200		0058336560101	pizza bun:25
 Hershey's Oeuf guimauve	375	4.2	75	12.5	54.2		6.2	42	-				0056600400801
 Irrésistibles Oeufs en chocolat au lait	475	5	75	17.5	72.5	0	11.2	50	-				0059749988001
 Lindor Oeufs mini assorti	643	7.1	50	42.9	42.9		32.1		-				0037466022413
@@ -254,20 +254,20 @@ Oeufs de cailles	14	1	0	1	0		0.3		-				0652043935384
 Oeufs marinés	117	11.7	1.1	7.4	0	0	2.7	59	-				0067123152573
 Oeufs marinés vinaigre	117	11.7	0	7.4	0	0	2.7	59	-				0067773060044
 Pain aux oeuf Challah	340	10	54	8	8	2	1	480	-				0255200303899
-Polobic Sandwich Oeuf	193	10.7	22	6.7	2.7	2.7	1.7	447	-		150		0772625240177
+Polobic Sandwich Oeuf	193	10.7	22	6.7	2.7	2.7	1.7	447	-		150		0772625240177	sandwich:150
 Primo Pappardelles Pâtes aux oeufs	376	16.5	64.7	5.9	2.4	3.5	1.8		-				0055900002319
 Salade de pommes de terre aux oeufs	136	1.4	16.4	7.9	6.4	2.1	1.4	243	4	202 211 331 338 385 415			0059849010602
 Couche Tard Muffin Anglais Oeuf Saucisse Fromage	202	10.9	21.8	7.6	1.7	0.8	3.4	555	-		119		0999999901279
-Dollee Sambal Oelek Paste of Chili	308	7.7	30.8	17.3	19.2	3.8	5.8	769	-		26		9556664800032
+Dollee Sambal Oelek Paste of Chili	308	7.7	30.8	17.3	19.2	3.8	5.8	769	-		26		9556664800032	tbsp:26
 Dr Oetker Butterscotch pie filling Mix	357	0	92.9	0	64.3	0	0	607	-		14		0058336025051
-Dr. Oetker 4 Meat Pizza Giuseppe	232	9.2	31.4	7.6	2.2	1.6	3.8	411	-		185		0058336250507
-Dr. Oetker Funghi Ricotta Pizza	206	8	26.9	6.9	4	2.3	3.4	434	-		175		0058336618505
-Dr. Oetker Light Lemon Pie	385	0.8	92.3	0	46.2	0		423	-		13		0058336025020
+Dr. Oetker 4 Meat Pizza Giuseppe	232	9.2	31.4	7.6	2.2	1.6	3.8	411	-		185		0058336250507	pizza:740
+Dr. Oetker Funghi Ricotta Pizza	206	8	26.9	6.9	4	2.3	3.4	434	-		175		0058336618505	pizza:525.5
+Dr. Oetker Light Lemon Pie	385	0.8	92.3	0	46.2	0		423	-		13		0058336025020	tbsp:8.7
 Dr. Oetker Shirriff Vanilla Pie Filling & Dessert Mix	375	0	91.7	0			0	583	-		12		0058336025099
 Dr. Oetker Soft Fondant Icing Sugar	390	0	88	3.8	86		1.8	0	-		100		5000254019655
-Les Fermes Valens Oeufs/Eggs	152	12.4	1	10.5	0	0	3.3	124	-		105		84653413
-Oero Muffin	404	3.5	49.1	22.8	28.1	1.8	6.1	368	-		57		0770981207902
-Save On Foods Mixed Berry Oemoj Muffin	350	5	47	16	28	1	3	300	-		100		0082731000009
+Les Fermes Valens Oeufs/Eggs	152	12.4	1	10.5	0	0	3.3	124	-		105		84653413	egg:52.5
+Oero Muffin	404	3.5	49.1	22.8	28.1	1.8	6.1	368	-		57		0770981207902	muffin:57
+Save On Foods Mixed Berry Oemoj Muffin	350	5	47	16	28	1	3	300	-		100		0082731000009	muffin:100
 Boulettes de boeuf et niuilles aux oeufs	241	12.1	35.9	5.4	1.5		1.8	446	-				0216951405812
 Burger Sésame 0 oeuf	242	2.4	52	7.2	3	4	3.6	274	-				0811136000365
 Chocolat au lait - oeufs	500	5.6	69.4	25	63.9	2.8	13.9	42	-				0057835037800

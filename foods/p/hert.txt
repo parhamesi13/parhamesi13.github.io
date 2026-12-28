@@ -17,7 +17,7 @@ Herta Jambon sel réduit sans nitrite	102	21	0	2	0	0	0	550	4	300	35		31542308101
 HERTA Allumettes Fumées conservation sans nitrite - 2x75g	239	17	0	19	0	0	7	880	4	261 300 326	50		3154230802310
 Herta le bon poulet sans nitrite -25% de sel	101	21	0.9	1.5	0.5	0	0.7	520	4	150a 261	100		3154230817468
 HERTA LE BON PARIS Jambon conservation sans nitrite x2 - 70g	102	21	0	2	0	0	0	680	4	300	35		3154230809838
-Herta Tarte en or Feuilletée rectangulaire	377	6.5	42	20	1.9	1.4	9.2	480	3		230		3154230817215
+Herta Tarte en or Feuilletée rectangulaire	377	6.5	42	20	1.9	1.4	9.2	480	3		230		3154230817215	tarte:230
 Herta Trésor de Grand Mère	360	5.9	43	18	2	1.4	12	440	1				3154230817338
 Herta Original Knacki 100% Pur Porc -25% de sel	264	13	1.3	23	0.7	0	9	580	4	300	70		3154230815945
 Herta LE BON PARIS Jambon Fumé sans nitrite x4 - 140g	109	21	0.9	2.4	0	0	1	720	4	300	35		3154230810049
@@ -55,11 +55,11 @@ HERTA TARTE EN OR Pâte Brisée 230g	388	5.8	45	20	2	2.3	9.2	400	3		38		31542306
 Herta Cervelas	282	11	1	26	1	0	10	700	4	300 331	40		3154230807322
 Herta Le bon Paris	107	21	0.5	2.3	0.5	0.5	1.3	720	4	250 316	170		3154230816997
 HERTA KNACKI saucisses sel réduit CSN x6 - 210g	264	13	1.3	23	0.7	0	9	580	4	300	70		3154230815976
-Herta Knacki Fumée	260	12	1.2	23	1	0.5	8.7	708	4		70		3154230817024
-Herta Smoked Pork Frankfurters	261	11.9	1.1	23.6	1	0.6	9.1	636	4	120 160c 250	70		3154230045984
+Herta Knacki Fumée	260	12	1.2	23	1	0.5	8.7	708	4		70		3154230817024	saucisse:35
+Herta Smoked Pork Frankfurters	261	11.9	1.1	23.6	1	0.6	9.1	636	4	120 160c 250	70		3154230045984	frankfurter:35
 Herta Grillhähnchen	93	18	1.2	1.8	1		0.5	787	-		100		4000582310692
 Herta Steak soja, poivre et persil	1	0.1	0.1	0	0	0	0		-				05101807
-Herta Frankfurter	207	15.4	2.1	15	1.2	0.2	4.5	708	4	250 316	70		5011546491332
+Herta Frankfurter	207	15.4	2.1	15	1.2	0.2	4.5	708	4	250 316	70		5011546491332	frankfurter:35
 Premier Foods PLC Hertfordshire Iodised Table Salt	0	0	0	0	0		0	39960	2				5000354200281
 Hertog Cookie Crumble	207	3.1	29	8.1	25		7	56	-		110		8711327498860
 Herta saftige Fleischwurst	320	11.3	1	30	1	0.4		340	-				4000582244799
@@ -70,5 +70,5 @@ Herta Knacki végétale	264	16	4	20	2.2	2.1	1.4		-		70		0653431037420
 Hertels Boneless Ham	100	15	1	4	0		1.5	760	-				0069443154251
 Herta Chicken Frankfurter	202	4.9	2.2	15	1.8		4.5	720	-				7613037134063
 Hertels Boneless Pork Shoulder Ham	140	13	1	9	0	0	3	770	-				0069443155159
-Hertels Nitrite Free Bacon	380	6	0	40	0	0	14	0	-		50		0069443144009
+Hertels Nitrite Free Bacon	380	6	0	40	0	0	14	0	-		50		0069443144009	sica:25
 Hertel’s Smoked Pork Picnic Ham	188	17.5	0	12.5	0	0	5.6	638	-		80		0206014718560

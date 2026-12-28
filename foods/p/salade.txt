@@ -24,9 +24,9 @@ Salade de pommes de terre	150	2.1	14.3	9.3	2.1		0.7	214	-				0058814009481
 Bel Boursin® Salade Ail & Fines Herbes	404	8	4	39.5	2.5	1.5	26.5	560	4				3073781034769
 Mix buffet Salade Snacking Bol Chèvre 250g MIX	191	5.5	16	11	1.9	2	2.7	200	4		250		3700009252758
 Daunat Pâtes & Salade Poulet Caesar	155	5.5	15	7	1.8	1.1	1	280	4	260 262 267 326 330 407a 451	250		3367651009958
-Petit Navire Super Salade Boulgour, Tuna, Gentiles And Basil	194	10	12	11	1.2	3.7	1.3	400	4	412	100		3019089045151
+Petit Navire Super Salade Boulgour, Tuna, Gentiles And Basil	194	10	12	11	1.2	3.7	1.3	400	4	412	100		3019089045151	g pour:1
 Daylicious Salade Jambon	88	5.2	4	6		1.3	1.2	600	4				4068262058241
-Sodebo Salade - New Delhi	207	4.1	21	11	3.2	3.7	2.4	284	4	267 322 500	320		3242271001622
+Sodebo Salade - New Delhi	207	4.1	21	11	3.2	3.7	2.4	284	4	267 322 500	320		3242271001622	boite:320
 Petit Navire Salade de thon, boulgour, pois chiches, poivrons, herbes de Provence	154	10	11	7.1	1.2	2.8	0.8	393			220		3019089045168
 Salade Snacking Bol Italienne 250g MIX	188	6.7	17	10	2	1.7	2.1	220	3	330	250		3700009252574
 Sodebo salade&cie 320g venezia mozzarella coppa	215	7.5	20	11	3.8	3	4	220	4	250 252 301 322 500	320		3242274000554
@@ -65,7 +65,7 @@ Salade césar	177	5.1	7.4	14.9	1.7	1.7	2.6	331	-				0888048000738
 Salade de jambon à l'ancienne	236	10.9	1.8	20	0		1.8	673	-				0623798083200
 Club house Salade & trempettes italian	286	2.9	57.1	0	28.6	0	0	4571	4	322 415			0066200007010
 Pg Salade 3 Fèves	120	5	19	3.5	3	7	0.3	105	-		100		0623798222401
-Fresh express chopper salad kit Salade tournesol croquant	180	6	15	11	9	2	1.5	230	-		100		0071279309330
+Fresh express chopper salad kit Salade tournesol croquant	180	6	15	11	9	2	1.5	230	-		100		0071279309330	cup:100
 Del Monte Salade de fruits	72	0.3	17.6	0	14.4		0		-				0060000111106
 Massibec Salade de choux	110	1	9	8	7	1	0.5	440	-		100		0620853204549
 Massibec Salade jardinière	229	2.9	20.7	15	5	1.4	1.1	550	-		140		0620853804541
@@ -129,7 +129,7 @@ Club Salade Aux Œufs	216	9	24.3	9	2.7	0.8	1.8	435			254		0639725401580
 Massibec Salade de choux crémeuse	120	1	10	9	0	1	0.5	410	4	202 330			0620853104542
 Salade sud ouest	120	2	8	9	3	2	1.5	173	4	100 160b 338 415 627 631			0888048000578
 Summer Fresh Salade de pois chiches aux agrumes	140	5	22	4	9	5	0.3	470		330			0773200719347
-Aux vivres Bol De Salade Dragon	146	6.1	13.4	7.8	2.6	3.1	0.9	256	-		425		0627932230055
+Aux vivres Bol De Salade Dragon	146	6.1	13.4	7.8	2.6	3.1	0.9	256	-		425		0627932230055	package:425
 Del Monte Salade de fruits dans de l’eau	14	0.2	2.8	0	1.9		0	0	-			1	0060000028732
 Earthbound Farm Salade hache miel et agrumes	150	2	15	10	10	2	2	0	-				0032601952891
 Florette Salade	130	1	9	10	6	2	1	310	-				0067499192708
@@ -159,7 +159,7 @@ Lacroix Pain Salade	250	5.6	44.4	4.2	2.8	2.8	1.4	361	-		36		0056525001060
 Mélange garniture à salade	580	22	26	44	10	8	6	0	-				0055144440021
 No Name Olives espagnoles à salade	100	1.3	6.7	6.7	0	0	1.3	1267	-				0060383012199
 Pg Salade carottes et céleri-rave	140	1	11	10	7	3	1	240	-				0623798083064
-Plaisirs Gastronomique Salade trois fèves	130	5	17	5	2	7	0.4	240	-		100		0623798083033
+Plaisirs Gastronomique Salade trois fèves	130	5	17	5	2	7	0.4	240	-		100		0623798083033	cup:200
 Poulet grillé pour salade gourmet	188	29.4	1.2	7.1	1.2		1.2	259	-				00400013
 President's Choice Salade Ranch	160	2	11	12	4		1	290	-				0060383004934
 Salade d'algues congelées	90	2	15	2.5	6	4	0	1030	-				6946250008608
@@ -185,18 +185,18 @@ Vinaigrette Salade de chou	400	0.7	20	40	20	0	3.3	933	-				0060903440747
 Vinaigrette salade	400	0	33.3	30	26.7	0	2	133	-				0839038000450
 Vinaigrette salade de choux	333	0.7	13.3	33.3	13.3	0	2.7	1000	-				0620066509035
 Vinaigrette à salade Grecque	600	2	0	66.7	0	0	3.3	2067	-				0058338020313
-Compliments Salade de poulet - Compliment	345	18.2	3.6	29.1	0	1.8	2.7	545	-		55		0055742577471
+Compliments Salade de poulet - Compliment	345	18.2	3.6	29.1	0	1.8	2.7	545	-		55		0055742577471	cup:220
 Kirkland Salade de chou frisé et de grains anciens	14	1.1	1	0.5	0.6	1.8	0	23	-				0229087917487
 Salade de pommes de terre aux oeufs	136	1.4	16.4	7.9	6.4	2.1	1.4	243	4	202 211 331 338 385 415			0059849010602
-Whole Foods Market Salade De Chou	130	1	7	11	4	2	1	340	-		100		0207094005731
+Whole Foods Market Salade De Chou	130	1	7	11	4	2	1	340	-		100		0207094005731	cup:100
 Avril Salade croquante au tempeh et aux arachides	140	8	11	8.2	4	2.5	1.5	118	-		400		0083747003749
 Carna Chicken Salade	138	14	10.6	4.4	0.8	1	1.4	90	-		500		0827146268035
 Dunya Mélange de fèves pour salade	80	5.6	15.2	0.8	0.8	4.8	0	176	-		125	1	0066844617767
 Les Filles Fattoush Salade Itch	120	1	6	11	3	2	1.5	450	-				0628430380129
 Marks & Spencer Salade aux fèves de soja edamame	73	5.2	3.7	3.6	2.2	2.7	0.5		-		170		29189724
 Palmyra Salade Trois Fèves	100	3	10	6	2	2	0.5	90	-				0778606505006
-Taylor’s Farm Salade Crémeuse Cornichons	150	3	11	11	3	2	2.5	290	-		100		0302236460567
-Walmart Potato Salade	193	0.7	13.6	15	3.6	1.4	2.5	307	-		140		0627735284118
+Taylor’s Farm Salade Crémeuse Cornichons	150	3	11	11	3	2	2.5	290	-		100		0302236460567	cup:100
+Walmart Potato Salade	193	0.7	13.6	15	3.6	1.4	2.5	307	-		140		0627735284118	cup:280
 Assaisonnement salade	0	0	0	0	0	0	0	10000	-				0061979831798
 Ceasar Salade eith chicken and bacon	310	18	10	22	2		6	408	-				0077745271118
 Club Salade de Jambon	287	8.3	24.2	17	3	0.8	2.6	766	-				0874111009708

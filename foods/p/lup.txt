@@ -4,17 +4,17 @@ Bella Lupini Beans	104	10	10	2	0	4	0	1696	3	270 330	50		0628110686602
 Lurpak Lupark Spreadable Lighter	516	0.3	0.4	57	0.4	0	22	364	2		100		5740900402768
 Brami Lupini Beans	117	13.3	10	3.3	0	10	0	800	3	270	30		0853479006017
 Lupark Spreadable	679	0.5	0.6	75	0.6	0	35	354	2		100		5740900805002
-Luppo Barre Dream Bar	460	6	56	24	44	4	16	280	4	202 322 420 422 471 475 500	50		0190104059728
+Luppo Barre Dream Bar	460	6	56	24	44	4	16	280	4	202 322 420 422 471 475 500	50		0190104059728	bar:50
 Aurora Lupins en saumure	112	16	7.2	2.4	0.8	3.2	0.2		-				0061659020894
 Lupini Beans	196	19.4	22	4	1		0.4	0	-			1	0609207830733
 Ilios Lupins beans	79	10	6	4	0		1	1000	-				0751488669370
 Lupini	116	16	9	3	0		0	240	-				0627652001041
-Mama Lupe's Authentic Triangle Shape Tortilla Chips	150	2.5	20	7	0	1	1	567	3		30		0036035829965
+Mama Lupe's Authentic Triangle Shape Tortilla Chips	150	2.5	20	7	0	1	1	567	3		30		0036035829965	chip:3
 Naturata Lupinenkaffee Kakao instant	370	6.1	76	2.2	39		1.4	80	-				4024297018612
-Brami Italian Snacking Lupini Beans, Sea Salt & Vinegar	117	13.3	10	3.3		10		800	3	270	30		0853479006000
-Brami Italian Snacking Lupini Beans, Mediterranean Medley	117	13.3	10	3.3	0	10	0	800	-		30		0853479006697
+Brami Italian Snacking Lupini Beans, Sea Salt & Vinegar	117	13.3	10	3.3		10		800	3	270	30		0853479006000	packet:150
+Brami Italian Snacking Lupini Beans, Mediterranean Medley	117	13.3	10	3.3	0	10	0	800	-		30		0853479006697	bean:2
 Lupilu Veggie straws	515	6.1	57.1	28.5	0.6	2.9	2.2	192	4	509	12		4056489896616
-Lupilu Apple And Strawberry Organic Puree	51	0.4	11	0.4	9.1	0.5	0.1	13	-		120		4056489518044
+Lupilu Apple And Strawberry Organic Puree	51	0.4	11	0.4	9.1	0.5	0.1	13	-		120		4056489518044	pouch:120
 Brami Italian Snacking Lupini Beans, Garlic & Rosemary	80	9	7	2	0	7	0	520	3	270	65		0853479006352
 Carrington Farms Lupin floor	110	13	21.5	2	1	12	0	15	1		33		0742392000557
 Lupilu Organic Soft Biscotti	385	5.5	67	10	20	3	2	805	3	500	20		4056489742470
@@ -23,17 +23,17 @@ Girl Scouts Lemon-Lups	483	3.4	69	20.7	24.1		6.9	345	4	296 322 330 405 450			008
 Brain Lupine	117	13.3	10	3.3	0	10	0	800	3	270			0853479006321
 Tia Lupita Chipotle	0	0	0	0	0	0	0	700	3		5		0861705000333
 Tia Lupita Salsa verde	100	0	0	10	0		0	500	3				0861705000302
-Tia Lupita Hot sauce	0	0	0	0				400	3		5		0861705000326
+Tia Lupita Hot sauce	0	0	0	0				400	3		5		0861705000326	tsp:5
 Lupa Foods Chickpeas in Salted Water	123	6.3	15.8	2.5	0.6	7.3	0.3	280	3	300			5000372030778
 Brami Lupini Hummus, Garlic & Rosemary	179	7.1	7.1	14.3	0		1.8	464	-				0853479006512
-Cento Lupini Beans	75	7.5	7.5	0	0	7.5	0	488	3	330	40		0070796800054
+Cento Lupini Beans	75	7.5	7.5	0	0	7.5	0	488	3	330	40		0070796800054	cup:160
 Antonio’s Lupini Beans	133	16.7	10	0	0	3.3	0	633	-		30		0036761080166
 Brami Italian Snacking Lupini Beans, Chili & Lime	117	13.3	10	3.3	0	10	0	800	-				0853479006680
 Tia Lupita Foods Grain Free Tortilla Chips Creamy Salsa Verde	140	1	18	8	1	4	1	140	-		28		0850015865008
 Bio Organica Italia Lupin au naturel	90	12.9	4.8	0.8		5.9	0.1				60		0079019020774
 Lupilu Banana Apple	78	0.7	17	0.5	14	1.1	0.1		-				4056489439158
 Ziyad Lupini beans	100	12.5	7.5	2.5	0	2.5	0	450	-				0074265002086
-Lupilu Banana & Peach	74	0.8	16	0.1	14				-		120		4056489518068
+Lupilu Banana & Peach	74	0.8	16	0.1	14				-		120		4056489518068	pouch:120
 Lupilu Banana Puff	442	5.8	65	16.7	9.2		1.7	33	-		12		4335619162785
 Cosmos lupini beans	133	16.7	10	0	0	3.3	0	633	-				0075072001163
 Lupilu Carrot Crispy Sticks	433	6.7	62	16.7	4	5.3	1.3	53	3		15		4335619162808
@@ -48,10 +48,10 @@ Lupilu Pear Squishy	69	0	15	0	10	3.1	0		-		70		4056489897279
 DiManno Lupine Beans	117	16.7	0	3.3	0	3.3	0	1133	-		30		0847018004961
 Fève lupini	123	20	7.7	5.4	0		0.8	985	-				0069467105604
 Lidl Organic lupilu	50	0.5	10.2	0.5	9.8		0.1		-				4056489198758
-Croque Lupin Lupins Rôtis Praline À L'érable	380	24	58	6	30	14	0.6	10	-		50		0628942358210
+Croque Lupin Lupins Rôtis Praline À L'érable	380	24	58	6	30	14	0.6	10	-		50		0628942358210	cup:100
 Farmboy Lupine Beans	112	16	7.2	2.4	0.8	3.2	0.2	872	-		125	1	0808912029788
 Lupin Pantry Bourbon Apple Butter	200	0	46.7	0	46.7	0	0	13	-		15	1	0602835844165
-Zein Lupini In Brine	131	15.4	10	3.1	0		0.4	2308	-		130		0628693657105
+Zein Lupini In Brine	131	15.4	10	3.1	0		0.4	2308	-		130		0628693657105	cup:130
 Lupa pecorino romano cheese	400	6.7	0	33.3	0		6.7	1867	-				0059441180666
 Lupin Flour	400	40	40	6.7	0	33.3	0	0	-				0875405006052
 Lupine seed protein	367	60	23.3	10	6.7	13.3	1.7	0	-				85749931

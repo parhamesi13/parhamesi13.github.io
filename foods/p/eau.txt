@@ -5,7 +5,7 @@ Aïn lfrane Eau	0	0	0	0	0	0	0	0	1		1000	1	6111251420166
 Ciel Eau de table	0	0	0	0	0	0	0	2			1000	1	5449000206770
 Ufc Refresh Eau de Noix de Coco	23	0	5.5	0	4.5	0.5	0	23	1		200	1	8850025000026
 Eau Evian - 1L	0	0	0	0	0	0	0	1	1		1		3068320080000
-President Choice Eau petillante calamondin et fraise - Menu Bleu	0	0	0	0	0	0	0	0	4		355	1	0060383059095
+President Choice Eau petillante calamondin et fraise - Menu Bleu	0	0	0	0	0	0	0	0	4		355	1	0060383059095	can:355
 MONT BLANC Eau Minérale Naturelle 1.50 L	0	0	0	0	0	0	0	0	1		1000	1	8024884600301
 Eau minérale naturelle De Montagne (The Mountain)	0	0	0	0	0		0	0				1	3476220000316
 HEPAR eau minérale naturelle 75cl	0	0	0	0	0	0	0	1	1		1000	1	8445291061132
@@ -78,7 +78,7 @@ Nestlé S.PELLEGRINO eau minéral naturelle gazeuse 1L verre consigné	0	0	0	0	0
 Fou D'o Eau minérale pétillante Citron	0	0	0	0	0	0	0	4	4			1	2006050061273
 Eau minérale naturelle	0	0	0	0	0	0	0	2	1				26075518
 Eau Gazeuse Perrier	0	0	0	0	0	0	0	1	4	290		1	0074780355612
-President’s Choice Blue Menu Eau Pétillante Melon d'Eau	0	0	0	0	0		0	0	4		355	1	0060383209797
+President’s Choice Blue Menu Eau Pétillante Melon d'Eau	0	0	0	0	0		0	0	4		355	1	0060383209797	can:355
 Maple 3 Eau d’érable petillante	10	0	2.5	0	2.3		0		-			1	0627843602767
 Amaro Eau de source	0	0	0	0	0		0		1			1	0060404005001
 Flow Eau saveur de pamplemousse	0	0	0	0	0		0	0	-				0628055429890
@@ -103,7 +103,7 @@ Eau de Noix de Coco	18	0	4.5	0	4		0		-				0898999000046
 Danone Eau Volvic	0	0	0	0	0	0	0	1	1			1	3057640229138
 Evian Eau minérale naturelle	0	0	0	0	0	0	0	1	1		1000	1	3068320111919
 Cortas Eau De Rose	0	0	0	0	0	0	0	0	1				0735143004300
-Eau de perrier a la peche	0	0	0	0	0	0	0	0	4		500	1	0074780777339
+Eau de perrier a la peche	0	0	0	0	0	0	0	0	4		500	1	0074780777339	bottle:500
 Lauretana Eau pétillante	0	0	0	0	0		0	400	1				8004192201001
 Marks & Spencer Eau gazeuse concombre menthe	1	0.1	0.1	0.1	0.1	0.1	0.1	40	4	202 290 330		1	00751971
 Circle K Eau de source	0	0	0	0	0	0	0	0	1				0194283300176
@@ -124,7 +124,7 @@ Compliments Ananas avec eau de coco	28	0	6.8	0	6		0		-				0055742556995
 Compliments Boisson à saveur de fruits - Ananas avec eau de coco	28	0	6.8	0	6	0	0		-				0055742566673
 Eau	0	0	0	0	0	0	0	0	1				0627843463764
 Eau De Source Naturelle	0	0	0	0	0	0	0	0	1				0067311025030
-Eau Tronc Sucré Cornet Au Sirop D’érable	429	3.6	60.7	17.9	53.6	0	12.5	196	-		28		0628942659010
+Eau Tronc Sucré Cornet Au Sirop D’érable	429	3.6	60.7	17.9	53.6	0	12.5	196	-		28		0628942659010	cone:28
 Eau de source gazéifié	0	0	0	0	0		0		1				0671785355045
 Eau de source gazéifiée	0	0	0	0	0		0	0	1				0627987300581
 Eau de source naturelle gazéifiés	0	0	0	0			0		1				0056918000410
@@ -140,9 +140,9 @@ Onibi ( eau )	0	0	0	0	0	0	0	0	1				0623951461890
 Selection Eau gazifiée	0	0	0	0	0		0	0	-				0059749946971
 Squamish Water Kefir Soda probiotique traditionnellement fermenté Orange sanguine Eau de	16	0	4	0	3.2	0	0		-				0628451426028
 Eau De Source Naturelle Gazéifiée Pamplemousse Rose, 10 X	0	0	0	0			0	0	1				0074780911542
-Eau Vitamine Ö Hydration	3	0	0.3	0	0			26761	-		355	1	0628678848313
+Eau Vitamine Ö Hydration	3	0	0.3	0	0			26761	-		355	1	0628678848313	can:355
 Kirkland Signature Eau de Source Naturelle	120	22.4	0	2.8			0.4	44	-		125		0255503834915
-Nova Pharm Collagène Eau	13	2.5	0.3	0	0	0	0	3	-		355	1	0628288630216
+Nova Pharm Collagène Eau	13	2.5	0.3	0	0	0	0	3	-		355	1	0628288630216	canette:355
 BiPro eau proteinée	18	4	0	0	0		0		-				0055872008548
 Coc,eau	26	0	6.5	0	4.8		0		-				8859155200016
 Eau D'érable + Fruit	12	0	2.7	0	2		0		-				0835066000912

@@ -11,13 +11,13 @@ Jardin Bio Tartines craquantes quinoa - pois chiche sans gluten	378	9.6	79	1.6	0
 Lucien Georgelin Pâte à tartiner aux noisettes francaises et cacao	552	8.6	56	33	55	0	3	52	4	322	15		3330720237361
 Andros Be Nuts! Pâte à tartiner Cacahuète Croquant	612	22	18	49	12	5.4	8.7	212	4	322			3608580124108
 Céréal Bio Tartines craquantes sarrasin	370	12	75	1.7	1.5	3.5	0.4	192	3				3175681037854
-La Boulangère Tartines Quinoa & Graines	314	9.1	42	11	5	5.3	0.9	400	4	300 412	38		3760049798029
+La Boulangère Tartines Quinoa & Graines	314	9.1	42	11	5	5.3	0.9	400	4	300 412	38		3760049798029	tranche:37.5
 Rigoni di Asiago Nocciolata - Pâte à tartiner au cacao et noisettes	545	5.4	55	33	53	4.8	5.5	0	4	322	2		8052575090292
 Jacquet Fines Tartines farine de Seigle	224	7.1	41	1.6	3.8	8.7	0.3	480	4	262 300	56		3029330004240
 Le Fromage Fouetté Madame Loïk Fromage à tartiner Nature sel réduit -25% MADAME LOIK - 150	252	5.9	3	24	3	0	17	240	3				3412290070385
 Bonne Maman Pâte à Tartiner Cacahuètes Et Cacao	575	12	42	39	39	4	6	40	4	322			3608580142966
 Funkie La pâte à tartiner cacao noisette	263	4.8	35	14	30	4.8	1.4	88	3		15		3770008009653
-Schär Tartine croustillante	380	6	84	1.7	6	2.3	0.3	560	3		7		8008698007303
+Schär Tartine croustillante	380	6	84	1.7	6	2.3	0.3	560	3		7		8008698007303	crispbread:7
 ProActiv Tartine sans huile de palme	314	0.5	0.5	35	0.5		7.6	80	4	322			8719200012608
 Ekibio Tartines craquantes au sarrasin	386	12.9	75.7	2.9	2.9	4.3	0	269	3		7		3380380047749
 Jacquet Tartines p’tit dej	270	10	44	4.3	5.3	6.2	0.5	400	4		30		3029330069898
@@ -298,7 +298,7 @@ La tartiflette	452	21	48.4	17.7	1.6		9.7	931	-				3421330005546
 Malimousse Tartinade saumon fumé	467	6.7	0	46.7	0	0	3.3	433	-				0072643003007
 Première moisson Tartinade de fraises	267	0	66.7	0	60		0	0	-				0029145100185
 Tartinade au tofu végane	300	6.7	3.3	30	0	0	3.3	467	-				0833280000688
-AB Gourmet Pita Roulé Tartinade Au Jambon	129	4.9	16.7	4.9	1.1	0.8	1.5	447	-		264		0628693784115
+AB Gourmet Pita Roulé Tartinade Au Jambon	129	4.9	16.7	4.9	1.1	0.8	1.5	447	-		264		0628693784115	sandwich:264
 Bonne Maman Tartinade cerise intense	213	0.7	53.3	0	53.3		0	0	-				0088702046557
 Brinkers Tartinade à la noix de coco	550	20	20	40	15		10		-				8710573726536
 Castello Fromage à la crème à tartiner à la ciboulette	320	8	4	28	4	0	18	280	-				0060466044888
@@ -306,7 +306,7 @@ Chuck Huges Tartinade Tomates séchées douces	333	3.3	16.7	30	10	3.3	1.7	933	-	
 Duo tartinade noisette et vanille	578	5.3	57.9	36.8	57.9		10.5	4	-				0066592001450
 Framboises à tartiner	133	0.7	33.3	0	33.3	0	0		-				0827913770024
 Fromage de chèvre à tartiner - Ail et herbes	150	16.7	3.3	8.3	3.3	0	5	267	-				0062482014067
-Fromagerie Du Littoral Fromage À Pâte Fraîche À Tartiner	200	13.3	6.7	13.3	3.3	0	8.3	450	-		30		0200195305403
+Fromagerie Du Littoral Fromage À Pâte Fraîche À Tartiner	200	13.3	6.7	13.3	3.3	0	8.3	450	-		30		0200195305403	tbsp:15
 Intermiel Tartinade ganache au miel	455	4.5	59.1	22.7	50	4.5	15.9	0	-		22		0063829190086
 Kirkland Tartiner de noisette	550	5	55	30	55	5	5	50	-				75199951
 La pâte à tartiner!	550	10	45	45	40		7.5	100	-				0628504727942
@@ -350,11 +350,11 @@ Tartistry Butter Tart	400	3.3	44.4	22.2	24.4	1.1	13.3	389	-		90		0628250356427
 The Laughing Cow Tartinadr aux pois chiches et fromage	200	11.4	5.7	14.3	0		2.3	714	-				3073781153910
 Nurishh Plant-Based Spread/Tartinade Végétale - Garlic & Herbs	233	6.7	6.7	16.7	0	6.7	3.3	367	-				3073781180879
 De Tartine chèvre au chorizo	213	12	4.3	17.6	1.2		11.5		-		100		3700238339657
-La Savoureuse Tartinade Royale	500	15	50	25	15	10	2.5	25	-		20		0990312898573
+La Savoureuse Tartinade Royale	500	15	50	25	15	10	2.5	25	-		20		0990312898573	tbsp:20
 Sano Koji Tartinade Cocoa	225	5	20	15	15	5	1.5	75	-		20		0990312905370
 Simon Turcotte Tartinade Rhubarbe Et Fleurs	167	0	40	0	33.3				-		15	1	0184867000066
 Super U Pâte a tartiner noisette sans huile de palme	523	6.7	56.7	28.7	56.7	3.7	4.7		-		30		25629156
-Tartistry Pecan Butter Tart	400	3.3	43.3	23.3	24.4	1.1		389	-		90		0628250356441
+Tartistry Pecan Butter Tart	400	3.3	43.3	23.3	24.4	1.1		389	-		90		0628250356441	tart:90
 Tartinade de tofu lime et coriandre	233	10	3.3	23.3	0	3.3	3.3	283	-				0628068420167
 Bleuets à tartiner	133	0	40	0	33.3		0		-				0827913770031
 Canneberge pure tartinade	200	0	53.3	0	53.3		0		-				0628920303041

@@ -20,7 +20,7 @@ Barilla Rigatoni n.89	359	13	71	2	3.5	3	0.5	4	1		80		8076802085899
 Barilla Pipe Rigate N°91	359	13	71	2	3.5	3	0.5	4			80		8076802085912
 Barilla Durum Wheat Semolina Pasta	359	13	71	2	3.5	3	0.5	4	1		80		8076808150072
 Alpro Kokosnussdrink mit Soja, Barista	33	1.5	3.3	1.4	3.3	0.2	0.7	40	4	170 340 418	200	1	5411188119753
-Barilla Lasagne	359	13	71	2	3.5	3	0.5	4	1		15		8076809523738
+Barilla Lasagne	359	13	71	2	3.5	3	0.5	4	1		15		8076809523738	plate:15
 Barilla Pesto con Peperoncino	441	3	13	41	4	4	3.5	760	4	270	100		8076809578264
 Lidl Barista Avoine	53	0.8	5.4	3	2.6	0.5	0.4	52	4	101 340	100		4056489695318
 Barilla Pesto Genovese 190g	492	4.7	11	47	5	3	5.3	1259	4	270	100		8076809513746
@@ -44,7 +44,7 @@ Barilla Risoni N‘26	359	12	72	2	3.5	3	0.5	4	1		500		8076809579100
 Barilla Protein+ Rotini	340	17	68	2	3	10	0.5	0	1		100		0076808533583
 Earth’s Own 🇨🇦 Barista Soy, SoNice	36	2	3.6	1.6	2.8	0.4	0.4	76	4	331 340 410 418 500	250	1	0626027087703
 Barilla Penne Rigate	353	12.5	71.2	2	3.5	3	0.4	3	1		85		0076808011159
-Natura Barista Avoine	64	0.8	7.6	3.2	3.2	0.4	0.4	44	4	1100 170 340 341 418	250	1	0063667201197
+Natura Barista Avoine	64	0.8	7.6	3.2	3.2	0.4	0.4	44	4	1100 170 340 341 418	250	1	0063667201197	cup:250
 Oatly Barista Edition Oatmilk	58	1.2	6.7	2.9	2.9	0.8	0.2	42	4	101 170 340 341	240	1	0190646640019
 Barilla Pesto with Pistachios	476	2.9	13	44	5	8.1	4.2	1160	4	270	48		8076809581868
 Oat-Ly! BIO BARISTA Hafer Oat	59	1	6.3	3.2	2.2	0.7	0.3	39		501	100	1	7394376621680
@@ -62,14 +62,14 @@ Planet Oat Oatmilk, Barista Lovers	62	0.8	7.9	3.3	1.2	0.8	0.4	42	4	322 340 418	2
 Barilla Protein+ Angel Hair	339	17.9	67.9	1.8	3.6	8.9	0	0	4		56		0076808533552
 Alpro Sojadrink, Barista 1L	42	3.3	2.6	1.9	2.5	0.6	0.3	40	4	170 340 418	200		5411188115434
 Elmhurst Pistachio Barista Edition - Blended with Rice	40	1.2	5.2	1.8	2.8	0	0	38	3	340	250	1	0018944001328
-Earth's Own Barista Oat	60	1.2	7.2	2.8	2.8	0.8	1.8	40	4	1100 170 340	250	1	0626027814071
+Earth's Own Barista Oat	60	1.2	7.2	2.8	2.8	0.8	1.8	40	4	1100 170 340	250	1	0626027814071	cup:250
 Barilla Medium Shells	357	12.5	75	1.8	1.8	5.4	0	0	1		56		0076808517989
-Oatly Oat Drink Barista	60	1.2	7.2	2.8	2.8	0.8	0.4	36	4	170 340	250	1	0190646631390
-Oatbox Avoine Barista	64	0.8	8.4	2.8	2.8	0.4	0.2	44	3	1100 340	250	1	0836665000716
+Oatly Oat Drink Barista	60	1.2	7.2	2.8	2.8	0.8	0.4	36	4	170 340	250	1	0190646631390	cup:250
+Oatbox Avoine Barista	64	0.8	8.4	2.8	2.8	0.4	0.2	44	3	1100 340	250	1	0836665000716	cup:250
 Barilla Orzo	357	12.9	74.1	1.8	2.4	5.9	0.5		-				0076808009385
 Barilla Protein+ Penne Rigate	354	20	63	1.7	1.7	3.1	0.4	0	1		150		8076809585873
 Barilla Tomates Cuisinées	68	1.3	6	4	5	1.5	0.4	400	4				8076809570596
-Aldi Oat Milk (Barista Style)	49	0.6	6.2	2.4	2.6	0.2	0.2	59	4	170 340 418	250	1	4061459329834
+Aldi Oat Milk (Barista Style)	49	0.6	6.2	2.4	2.6	0.2	0.2	59	4	170 340 418	250	1	4061459329834	pack:1000
 Barilla Tomatensoße basilico	64	1.6	7.6	2.6	5.9	1.9	0.3	360	4				8076809535755
 Barilla Protein+ Fusilli	354	20	63	1.7	1.7	3.1	0.4	0	1				8076809585866
 Barilla Base per Bolognese	68	1.3	6	4	5	1.5	0.4	400	4		400		8076809513654
@@ -104,11 +104,11 @@ Barilla Tagliatelle n.16	359	13	71	2	3.5	3	0.5	4	1		80		8076809523714
 Barilla Capellini	353	12.9	74.1	1.8	2.4	3.4	0.5	1					0076808011029
 Barilla Fettuccine	353	12.9	71.8	1.8	3.5		0.4	2	-		85		0076808011869
 Oatly! Haver barista edition	61	1.1	7.1	3	3.4	0.8	0.3	40	3	340	50	1	7394376616501
-Barilla Roasted Garlic	36	1.6	8.8	0.4	4	2.4	0	328	3	330	125		0706010112978
+Barilla Roasted Garlic	36	1.6	8.8	0.4	4	2.4	0	328	3	330	125		0706010112978	cup:250
 Barilla Basilico	64	1.6	7.6	2.6	5.9	1.9	0.3	360	4				8076809569101
 Barilla Gluten Free Rotini	339	7.1	80.4	1.8	0	3.6	0	0	4	471	56		0076808003901
 Barilla Integrale coquillettes	347	13	64	2.5	3.5	8	0.5	4	1		80		8076809532709
-Barilla Oven-Ready Lasagne	353	13.7	74.5	2.9	2	5.9	0	0	1		51		0076808515589
+Barilla Oven-Ready Lasagne	353	13.7	74.5	2.9	2	5.9	0	0	1		51		0076808515589	sheet:17
 Barilla Lasagne Rapide	359	13	71	2	3.5	3	0.5	4	1				8076809587310
 Barilla Sauce tomate basilico	64	1.6	7.6	2.6	5.9	1.9	0.3		-		100		0056069513722
 Barilla Coquillettes sans gluten	392	6.9	79.6	1.5	0.6	1.7	0.7	1	4	471	85		8076809545488
@@ -116,7 +116,7 @@ Alpro Barista Haver (new)	59	0.8	6.7	3	3.3	1	0.3	130	4	340	100	1	5411188139348
 Bjorg Barista Avoine	56	1	9.7	1.2	4	1.3	0.2	80	4	500		1	3229820805900
 Barilla Tortellini Prosciutto & Formaggio	405	16	56	13	2	3.3	2.5	400	4	1105 392	83		8076808890015
 Vemondo Barista Hafer	60	0.9	6.3	3.2	2	1	0.2	47	4	341	100		4056489989363
-Moma Barista Oat	58	0.8	8.4	2.3	3.6	1	0.2	0	4	170 340	130	1	5060146372756
+Moma Barista Oat	58	0.8	8.4	2.3	3.6	1	0.2	0	4	170 340	130	1	5060146372756	flat white:130
 Oatly Lait d'avoine Barista Edition	61	1.1	7.1	3	3.4	0.8	0.3	40	3	340		1	7394376620546
 Oatly Barista Edition Hafer Oat	61	1.1	7.1	3	3.4	0.8	0.3	40	4	170 340	250	1	7394376617904
 Barilla Pâtes coquillettes 500g	359	13	71	2	3.5	3	0.5	4	1		80		8076808140325
@@ -160,7 +160,7 @@ Barilla Pâtes tagliatelle aux œufs collezione 450g	368	14	68	4	3	3	1	32	1		80	
 Ajinomoto Birdy Barista Creamy Latte	40	0.7	6	1				77	-		150	1	8850250016878
 Barilla Capellini n.1	359	12.8	70.9	2	3.5	3	0.5		-		500		0056060195019
 Barilla Abbracci	480	7	64	21	24	3.5	9	252	4	500 503	11		8076809579568
-Barilla Al Bronzo Organic Mezzi Rigatoni	353	14.1	72.3	1.8	1.8	5.3	0	0	-		57		0076808013313
+Barilla Al Bronzo Organic Mezzi Rigatoni	353	14.1	72.3	1.8	1.8	5.3	0	0	-		57		0076808013313	unit:56.7
 Barilla Girandole 34	359	13	71	2	3.5	3	0.5	4	1		80		8076809541305
 Barilla G. e R. Fratelli SpA Pesto alla genovese	492	4.7	11	47	5	3	5.3	1259	4	270	100		8076809579346
 Plenish barista oat	46	0.3	9.1	0.9	2.6	1.2	0.3	40	3				5060362072072
@@ -180,17 +180,17 @@ Barilla sauce pesto rustico basilic & olives 200g	212	2.1	6.1	19	4.9	3.9	1.8	747
 Barilla Amatriciana	90	3.8	6.5	5	5	2	1.8	400	4		150		8076809584531
 Barilla sauce pesto genovese monoportion 90g	517	4.7	6	52	4.2	2.9	7.4	1400	4	270			8076809580427
 Alpro Barista Coconut Milk	33	1.5	3.3	1.4	3.3	0.2	0.7	40	4	340 418	100	1	5411188132998
-Barilla Marinara	40	1.6	5	0.8	4	2.4	0	352	4	330	125		0706010112923
+Barilla Marinara	40	1.6	5	0.8	4	2.4	0	352	4	330	125		0706010112923	cup:250
 Barilla Whole Grain Elbows	321	12	62	2.5	1.6	6.5	0.4	2	1		56		0076808006520
 Barissimo Vanilla Sweet Cream Cold Brew Coffee	37	1.2	6.2	0.8	5.2	0	0.5	20	4		325	1	4069365581124
 Barilla Al Bronzo Bucatini	357	14.3	73.2	1.8	1.8	6.8	0	0	1		56		0076808011579
 Barilla Chickpea Orzo	339	21.4	60.7	6.2	3.6	14.3	0.9	0	1		56		0076808010794
-Barilla ROTINI Fully Cooked	158	6.1	34.3	1.3	0.5	4	0.5	182	3		198		0076808011784
+Barilla ROTINI Fully Cooked	158	6.1	34.3	1.3	0.5	4	0.5	182	3		198		0076808011784	package:198
 Barilla Red Lentil Spaghetti	180	13	34	1.5	1	6	0	0	1		56		0076808009460
 Barissimo Coffee French Vanilla Iced Latte	69	2.3	13.1	1.2	11.1		0.6	49	4	440 501		1	4099100178883
 Mølk Kokos Barista	17	0.9	0	1.4	0		1.3	60	4	340 418		1	4260701411208
 Barilla Gnocchetti N°85	359	12.5	74.2	2	3.5	3	0.5	1	1		100		8690579140584
-Di Bari Organic lemon torchietti pasta	357	12.5	71.4	1.8	0	1.8	0	0	1		56		0659920002818
+Di Bari Organic lemon torchietti pasta	357	12.5	71.4	1.8	0	1.8	0	0	1		56		0659920002818	cup dry:74.7
 Barissimo Coffee Creamer	233	0	33.3	10	33.3		6.7	33	1		15	1	4099100301700
 Barissimo Delightfully pure coffee creamer	233	0	33.3	10	33.3		6.7	100	4		15	1	4099100301694
 Barissimo French vanilla coffee creamer	233	0	33.3	10	33.3		0	100	4	340 407 435 466 472e 481	15	1	4099100238327
@@ -220,14 +220,14 @@ Barilla Heart Shaped Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012286
 Carapelli Le Origini Terra Di Bari Extra Virgin Olive Oil	800	0	0	90			15				10	1	0019521550666
 Do Bari Orecchiette	370	14	74	2	2	2	0	4	-		50		0659920005482
 Barilla Snowfall Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012866
-Barilla Cellentani Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012231
+Barilla Cellentani Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012231	pack:340
 Califia Farms Barista Blend Almond Milk	28	0.8	2.8	1.8	2		0.1	72	-				0813636021130
 Pacific Foods Barista Series Oat Beverage	75	1.7	9.6	3.3	1.2	0.4	0.4	67	-		240	1	0052603290890
 Silk Barista Coconut Milk	40	0.4	3.6	2.8	2.8	0	1	44	-		250	1	0053700944792
 Barista blend	26	0.1	0.8	1.4	0.5		0		-				5449000307026
 Boring Oat Milk Barista Grade	55	0.6	8	2.7	4	1.4	0.3	40	3	340	200	1	9421903594198
-Barilla Three Cheese Tortellini	375	14.3	58.9	12.5	3.6	7.1	3.6	643	4		56		0076808000221
-Barilla Traditional	36	1.6	8	0.4	4	1.6	0	344	3	330	125		0076808003031
+Barilla Three Cheese Tortellini	375	14.3	58.9	12.5	3.6	7.1	3.6	643	4		56		0076808000221	cup dry pasta:84.8
+Barilla Traditional	36	1.6	8	0.4	4	1.6	0	344	3	330	125		0076808003031	cup:250
 Barilla Red Lentil Penne	339	25	60.7	2.7	1.8	10.7		5	1		56		0076808008463
 Barissimo Coffee Cold brew coffee concentrate original	8	0	1.7	0	0		0	0	1				4099100075687
 Halsall Estate Unsweetened Oat Barista	61	1.5	7.6	2.6	3.7	1.6	0.3	32	3				10763278
@@ -238,23 +238,23 @@ M&S Plant Kitchen Oat Barista	65	1	7.7	3.3	3.8	1.2	0.9	52	4	340 418 471			291220
 Rude Health Barista Almond imp	63	1.1	8.8	2.4	4.5	0.7	0.3	40	4	418	100	1	5060120285843
 So Good Barista Oat	57	1	6	3.1	2	0.6	0.4	41	3	300 340	250	1	9300652809770
 Barilla Chickpea penne	339	21.4	60.7	6.2	3.6	14.3	0.9	0	1		56		0076808011272
-Mooala Organic Organic barista Oat	38	0.8	5.5	1.5	2.1	0.4	0	55	4	170 332 418	237	1	0850038717230
+Mooala Organic Organic barista Oat	38	0.8	5.5	1.5	2.1	0.4	0	55	4	170 332 418	237	1	0850038717230	cup:237
 Valio Barista Oat Drink	58	1.2	6.6	3	3.5	0	0.3	40	3	340		1	6408432000157
-Barilla Collezione Cheese & Spinach Tortellini	375	14.3	55.4	12.5	3.6	5.4	3.6	643	4		56		0076808000238
-Barilla Pesto Creamy Genovese Sauce	500	5	20	43.3	6.7	6.7	5	1267	4		60		0076808008906
-Mulino bianco, barilla, pan di stelle cacao biscuit	500	6.7	70	20	26.7	3.3	11.7	150	4	322 336 500 503	30		0076808002461
+Barilla Collezione Cheese & Spinach Tortellini	375	14.3	55.4	12.5	3.6	5.4	3.6	643	4		56		0076808000238	cup:83.6
+Barilla Pesto Creamy Genovese Sauce	500	5	20	43.3	6.7	6.7	5	1267	4		60		0076808008906	cup:240
+Mulino bianco, barilla, pan di stelle cacao biscuit	500	6.7	70	20	26.7	3.3	11.7	150	4	322 336 500 503	30		0076808002461	biscuit:7.5
 Oddlygood Haverdrank barista vanille	62	1.1	7.6	3	4.5		0.3	32	4	340		1	6430081490737
-Trader Joe's Organic Black Pepper Barilotti Pasta Bronze Cut	350	13.3	68.3	1.7	3.3	5	0	233	1		60		00804363
+Trader Joe's Organic Black Pepper Barilotti Pasta Bronze Cut	350	13.3	68.3	1.7	3.3	5	0	233	1		60		00804363	cup:80
 Barilla Mini Wheels	353	12.3	74.1	1.8	1.8	5.3	0	0	1		57		0076808535594
 Barissimo Almondmilk Creamer Non-Dairy Creamer	233	0	40	6.7	33.3		3.3	100	4	418 500	15	1	4099100301717
 Minor Figures Barista Oat Light	34	0	5.9	1.1	2.5			44	3		237	1	0850032825047
 Alpro Barista Oat	58	0.7	6.6	3.1	3.1	1	0.3	55	4	340 418	50	1	5411188133094
 Barissimo Caramel Macchiato Coffee Creamer	233	0	33.3	10	33.3		0	100	4	340 407 435 466 472e 481	15	1	4099100238471
 Barissimo Latte Macchiato	57	3.1	8	1.3	8		0.8	60	-		250	1	4061461242084
-Open Nature Lactose free barista oatmilk non dairy beverage	58	0.8	9.6	2.1	2.1	1.2	0.2	40	4	340 412 414 418	240	1	0079893402000
+Open Nature Lactose free barista oatmilk non dairy beverage	58	0.8	9.6	2.1	2.1	1.2	0.2	40	4	340 412 414 418	240	1	0079893402000	cup:240
 Táché Barista Pistachio Milk	34	0.8	3.8	1.5	3	0.4	0	46	4	340 414 418	237	1	0860003883907
-Bariani Extra Virgin Olive Oil	840	0	0	93.3	0	0	13.3	0	2		15	1	0678583005004
-Barilla Al Bronzo Bucatini N.310	357	14.3	73.2	1.8	1.8	1.8	0	0	1		56		0076808012682
+Bariani Extra Virgin Olive Oil	840	0	0	93.3	0	0	13.3	0	2		15	1	0678583005004	tbsp:15
+Barilla Al Bronzo Bucatini N.310	357	14.3	73.2	1.8	1.8	1.8	0	0	1		56		0076808012682	az:28
 Barilla Veggie Thin Spaghetti	357	14.3	73.2	1.8	3.6	3.6	0	0	1		57		08102627
 Barilla Collezione Casarecce	352	12.5	71.4	1.8	3.6	3.6	0	0	1		56		0076808004601
 Barissimo Cappuccino Drink Mix French Vanilla	467	0	66.7	16.7	40		16.7	1600	-		15		4099100150438
@@ -270,9 +270,9 @@ Oatly Barista Edition Vanilla Flavour	70	1.1	8.8	3.2	5.1	0.8	0.3	39	-				7394376
 Vita Coco Barista Non-Dairy Beverage	75	0.4	3.8	6.7	3.8	0	5.8		-				0898999012896
 Barissimo coffee Iced latte	72	2.2	12.6	1.2	11.9	0.2	0.9	52	-		405	1	4099100250220
 Barilla Pesto alla calabrese	337	3.3	8.3	32	5	1.2	4	1063	-		100		0016049517751
-Barilla Tagliatelles	353	12.9	71.8	1.8	3.5	3.5	0.5	5	-		85		0076808011852
+Barilla Tagliatelles	353	12.9	71.8	1.8	3.5	3.5	0.5	5	-		85		0076808011852	pack:425
 Barissimo Iced Sugar Cookie Coffee Creamer	233	0	33.3	10	33.3		0	100	-		15	1	4061461319816
-Barissumo Mocha Energy Coffee Drink	43	2.3	7.2	0.6	5.9	0.5	0.3	38	-		443	1	4061462556937
+Barissumo Mocha Energy Coffee Drink	43	2.3	7.2	0.6	5.9	0.5	0.3	38	-		443	1	4061462556937	can:443
 Oat Barista Blend Plant Based Milk	71	1.2	9.6	3.3	1.7	0.8	0.2		-				0085239296240
 MOMA Organic Barista Oat Drink	57	0.8	8.4	2.2	3.9	0.5	0.2	44	3	501			5060146373500
 Alpro Barista Almond Milk	25	0.5	2.5	1.2	2.5	0.2	0.1	31	-				5411188139263
@@ -292,7 +292,7 @@ Otis Oat Milk The Barista One	59	1.2	6.5	3	3.9	1	0.3		4	170 340	250		94219060890
 Sanitarium Barista Almond	98	2.1	7.1	6.6	4	1.2	0.6	97	4	300 322 410 418	250	1	9300652808834
 Barilla Pappardelle Egg Pasta 250 g	367	15	66	4	3	3.5	1.2	0	1		100		8076809514774
 The Skinny Barista shots	11	0.6	2.1	0	0	0	0	287	4	202 211 270 955	100	1	5060614805878
-Barilla Tomato & Basil	36	1.6	7.2	0.8	4	2.4	0	336	4	330	125		0706010112961
+Barilla Tomato & Basil	36	1.6	7.2	0.8	4	2.4	0	336	4	330	125		0706010112961	cup:250
 Barissimo Coffee Cold brew Cocoa & Honey	46	1.5	7.4	1.4	6.5	0.3	0.8	49	3	501	325	1	4099100193527
 Barilla Casarecce	359	12.5	71.2	2	3.5	3	0.5	1	1		80		8076809519960
 Barissimo Sparkling cold brew	28	0.1	5.4	0	5.2	0	0	1	4	290	330	1	4099100253245
@@ -317,16 +317,16 @@ Barissimo Zero Sugar French Vanilla Creamer	100	0	13.3	6.7	0	0	0	0	4	340 407 472
 Bio Sonne Bio-Drink Hafer Barista	57	1.2	8.7	1.8	5.2	0.1	0.2	48	4	418		1	20341954
 Dream Oatmilk Barista	71	1.2	9.2	3.3	1.7	0.8	0.2	35	3	340	240	1	0850032033091
 Barilla Filiz	358	11.5	71.7	2	3	3.5	0.5	5					8690579048934
-Barilla Gluten Free Oven-Ready Lasagne	358	7.5	81.1	1.9	0.9	3.8	0.4	0	4	471	53		0076808007930
-Barilla Ready Pasta Penne	157	6.1	34.3	1.3	0.5	4	0.5	182	3		198		0076808011777
+Barilla Gluten Free Oven-Ready Lasagne	358	7.5	81.1	1.9	0.9	3.8	0.4	0	4	471	53		0076808007930	sheet:17.7
+Barilla Ready Pasta Penne	157	6.1	34.3	1.3	0.5	4	0.5	182	3		198		0076808011777	package:198
 Barissimo Creme Brulee	389	14.1	39.4	15.1		19.4		73	4				4099100146608
 Barissimo Dubai Chocolate	389	14.1	39.4	15.1		19.4		73	4				4069365860519
 Barissimo Pistachio Coffee	389	14.1	39.4	15.1		19.4		73	4				4069365860632
 Califia Organic Oat Barista Blend	52	0.9	5.9	2.6	3.4	0.5	0.3	0	3	501		1	1220000500051
 Chobani Plain Barista Edition Creamer	62	0.8	6.7	3.8	4.2	0.4	0.4	44	4	340 418	240	1	0818290016911
-Barilla Sfilati oven baked breadsticks with green and black olives	438	12.5	68.8	15.6	0	0	0	750	4	471	16		0076808007350
+Barilla Sfilati oven baked breadsticks with green and black olives	438	12.5	68.8	15.6	0	0	0	750	4	471	16		0076808007350	piece:8
 UR-kraft HAVRE-DRIKK Barista	65	0.8	8.4	3	4.3	0.5	0.3	0	3		100		7020656451141
-Barissimo Cold Foam	225	5	35	7.5	35	0	5	75	4	322	20		4099100339178
+Barissimo Cold Foam	225	5	35	7.5	35	0	5	75	4	322	20		4099100339178	cup:60.1
 Barissimo Hazelnut Coffee Creamer	233	0	40	10	33.3	0	0	0	4	306 340 407 435 472e	15	1	4099100237931
 Barissimo Iced Coffee Blonde Roast	3	0	0.6	0				0	1		360	1	4061464971660
 Barista Coffee Caffe Latte	52	2.6	7.7	1.1	7.3	0	0.8	40	1	501			5414150411152
@@ -345,22 +345,22 @@ Nutpods Cinnamon Dolce Barista Oatmilk	29	0.4	4.2	2.1	2.5	0.4	0.2		4	340 418 960
 Barissimo Caramel Almondmilk Non-Dairy Creamer	200	0	26.7	6.7	26.7	0	0	167	4	322 418 500	15	1	4099100344905
 Barissimo Cinnamon Coffee Cake Creamer	233	0	33.3	10	33.3	0	6.7	0	4		15	1	4069365748343
 Academia barilla, rigatoni, enriched macaroni product	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0076808004298
-Barilla G & R F.Lli S.P.A Collezione Tortellini	393	14.3	60.7	12.5	3.6	5.4	2.7	643	4		56		0076808007381
+Barilla G & R F.Lli S.P.A Collezione Tortellini	393	14.3	60.7	12.5	3.6	5.4	2.7	643	4		56		0076808007381	cup:84.8
 Barilla G & R F.Lli S.P.A Gluten Free Spaghetti	357	7.1	78.6	1.8	0	1.8	0	0	4	471	56		0076808005950
 Barista's Choice Coconut Ring Cake	429	8.9	46.4	23.2	26.8	0	5.4	464	4	202 322 330 471	56		0856244005017
-Mulino bianco, barilla, girotondi short bread biscuit and cane sugar	467	6.7	73.3	16.7	23.3	3.3	8.3	300	4	450 500 503	30		0076808002430
+Mulino bianco, barilla, girotondi short bread biscuit and cane sugar	467	6.7	73.3	16.7	23.3	3.3	8.3	300	4	450 500 503	30		0076808002430	biscuit:6
 Peet's Coffee And Tea Baridi black cold brew coffee	1	0	0	0				1			355	1	0785357016651
-Barissimo Vanilla Oat Milk Latte	55	2.1	8.4	1.5	4.6	0.4	1.1	68	4	340 392 414	237	1	4069366235873
+Barissimo Vanilla Oat Milk Latte	55	2.1	8.4	1.5	4.6	0.4	1.1	68	4	340 392 414	237	1	4069366235873	can:237
 Califia Farms Oat Pumpkin Spice Barista Blend	48	0.8	6.1	2.1	3.8	0.6	0.3	43	4	170 340 341 418	100	1	1220000500013
 Oatsome Barista	75	0.8	8.8	4.2	5.4	0	0.6	25			240	1	0857882008491
-Aldi - Barissimo Caramel Cappaccino Drink mix	467	6.7	66.7	16.7	40		16.7	1600	4	322 340 471 955	15		4099100150452
+Aldi - Barissimo Caramel Cappaccino Drink mix	467	6.7	66.7	16.7	40		16.7	1600	4	322 340 471 955	15		4099100150452	single serve cup:15
 Barilla Duram Wheat Spaghetti	357	14.3	73.2	1.8	1.8	5.4	0	0			56		0076808012675
 Barissimo Coffee Mocha Iced Coffee	58	1.7	11.2	1	10.8		0.6	38	4	331 407 418	240	1	4099100204872
 Barissimo Flavors Of Fall	389	14.1	39.4	15.1		19.4		73	4				4099100346541
 Barissimo Iced Coffee Medium Roast Balanced & Mild Unsweetened Black Coffee	4	0.3	0.4	0.1				2			360	1	4061464971677
-Barissimo S'mores Drizzle	256	0	61.5	0	56.4	2.6		0	-		39		4069365861202
+Barissimo S'mores Drizzle	256	0	61.5	0	56.4	2.6		0	-		39		4069365861202	tbsp:19.5
 Barissimo by Aldi Apple Crisp Flavored Coffee	0	0	0	0					-		30	1	4099100076080
-Barista	38	2.1	3.8	1.5	2.9	0.4	0	100	4	331 340 407	240	1	0052603042925
+Barista	38	2.1	3.8	1.5	2.9	0.4	0	100	4	331 340 407	240	1	0052603042925	cup:240
 Blue Diamond Growers Unsweetened Almondmilk Barista Blend	17	0.4	0.8	1.5	0	0.4	0	42	-				0041570110034
 Califia Farms Unsweetened Barista Almond Milk	17	0.8	0.4	1.2	0	0	0	58	4	322 412 418	240	1	0813636020904
 Edenesque Oat Milk Barista Blend	58	1.2	8.8	2.5	2.1	0.8	0.4	6	-		240	1	0860221001473
@@ -368,10 +368,10 @@ Planet Oat Oatmilk Barista	67	0.8	10	2.9	2.1	0.8	0.4	50	-		240	1	0044100190735
 Vemondo Almond Barista	23	0.5	2.5	0.3	2.5	1.3	0.1	31	4	340 412 418	100	1	4335619209190
 Barilla Al Bronzo Fusilloni	357	14.3	73.2	1.8	1.8	5.4	0	0	-		56		0076808013337
 Barissimo French Vanilla	0	0	0	0	0	0		0	-		30		4099100149487
-Barista Series Soy Non-Dairy Beverage	38	2.1	4.2	1.2	3.3	0.4	0.2	96	4	331 340 407	240	1	0052603042949
+Barista Series Soy Non-Dairy Beverage	38	2.1	4.2	1.2	3.3	0.4	0.2	96	4	331 340 407	240	1	0052603042949	cup:240
 Barilla Fette Biscottate	389	11.1	72.2	5.6	5.6	5.6	0	556	-				0076808009934
 Barilla Al Bronzo Penne	357	14.3	73.2	0	1.8	1.8	0	0	-		56		0076808012712
-Barista style iced coffee	58	2.1	10.4	1	9.2	0	0.6	67	4	331 340 407 412	240	1	0072730292871
+Barista style iced coffee	58	2.1	10.4	1	9.2	0	0.6	67	4	331 340 407 412	240	1	0072730292871	cup:240
 Barilla Al bronzo spaghetti noodles	357	14.3	73.2	1.8	1.8	5.4	0	0	-		56		0076808011586
 Barilla Al Bronzo Linguine	357	14.3	73.2	1.8	1.8	5.4	0	0	-		56		0076808011760
 Barilla Batticuoro	448	6.9	65.5	17.2	24.1	3.4	5.2	259	-				0076808009675
@@ -389,15 +389,15 @@ Di Bari Farfalle	358	12	76	1.2	1.8	2.4	0.5		-				8003007826415
 Matteo’s Barista Style Coffee Syrups Matteo's coffee syrup sugar free English toffee - Met	0	0	0	0	0	0	0	83	-		30	1	0055848500632
 WhatIF Foods BamNut Milk - BARISTA	58	2.1	5.8	2.9	2.9	1.2	2.3		-				0793591511702
 matcha LOVE Barista Craft Blend Japanese Matcha Green Tea Powder Mix	400	6.7	93.3	0	86.7	6.7	0	0	-				0835143012173
-Barilla Creamy Tomato Pesto	333	3.3	15	28.3	8.3	1.7	3.3	1117	-		60		0076808012453
+Barilla Creamy Tomato Pesto	333	3.3	15	28.3	8.3	1.7	3.3	1117	-		60		0076808012453	cup:240
 Barils Integrale penne rigate	347	13	64	2.5	3.5	8	0.5		-		80		0026529529433
 Barissimo Coffee Concentrate Original Coffee Flavor	15	0.3	1.7	0					-		177	1	4069365780015
-Barissimo Double Choc Mocha	426	10.4	67	12.2	56.1	4.3	10	343	-		23		4061463580610
+Barissimo Double Choc Mocha	426	10.4	67	12.2	56.1	4.3	10	343	-		23		4061463580610	sachet:23
 Barissimo Latte Macchiato Double Zero	57	3.6	4	2.9	4		2.2	71	-		250	1	4069365669914
 BARISTA Rules Mocha Presso	68	2	9.6	2.4	8		1.3	44	-		250	1	8801121107942
 Barilla Penne rigate blé complet	347	13	64	2.5	3.5	8	0.5		-		100		0065604613933
 Barissimo Peppermint Mocha	58	1.7	11.2	1	10.8	0	0.6	38	-		240	1	4061462820281
-Barissimo Peppermint Mocha Oat Milk Latte Cold Brew	63	0.8	13.5	0.8	5.5	0.8		76	-		237	1	4069366236283
+Barissimo Peppermint Mocha Oat Milk Latte Cold Brew	63	0.8	13.5	0.8	5.5	0.8		76	-		237	1	4069366236283	can:237
 Elmhurst Coconut Barista Unsweetened	50	1.2	5	2.9	0.4	0	1.5	42	-		240	1	0018944002189
 Melkan BARISTA haver	60	0.8	8.3	2.5	3.4	0.3	0.2	51	-				8718989064587
 Noomoo Barista Coconut Milk	64	0.8	4.7	4.7	4.4		4.4	66	-		100	1	8881300429034
@@ -410,7 +410,7 @@ Barilla Al Bronzo Fusilli	364	14	69.7	2	3.5	3	0.4	5	1		80		8076809585248
 Infores The Coffee Experts Barissimo Caramel Flavo	435	8.2	72.4	12.4	59.4	1.8	10.6				17		4061463572318
 Madame Tiger Barista Tiger Nut Milk	49	0.9	1.6	3.5					3		100	1	9358871000034
 Batista Coffee Barista Caffè Latte	52	2.6	7.7	1.1	7.3	0	0.8	40	3	501	100	1	5414150410544
-Aldi FOREST ALLIAN Coffee THE COFFEE EXPERTS BARISSIMO	444	10	63.9	16.1	43.9	1.7	13.9				18		4061463720030
+Aldi FOREST ALLIAN Coffee THE COFFEE EXPERTS BARISSIMO	444	10	63.9	16.1	43.9	1.7	13.9				18		4061463720030	sachet:18
 Barissimo Vanilla Latte	438	8.6	73	11.9	61.1				4	340	18		4061463580580
 Califia Farms Oat Vanilla Barista Blend	41	0.8	5.1	1.8	2	0.5	0.2		4	170 340			1220000500037
 Vitasoy Barista Almond Milk	39	0.7	2.1	2.9	1.7	1	0.3	65	-		240	1	9341650001537
@@ -434,7 +434,7 @@ Oatbedient Oat M!lk Barista	53	1	7.6	2.1	2.3	0.2	0.3	17	-		100	1	9551014092013
 Tate & Lyle Barista Collection Salted Caramel	236	0	59	0	59			600	4	150a 202 330			5010115900442
 Barilla Penne Reigate Al Bronzo	291	11.2	55.8	1.6	2.8	2.4		5	-		100		8076809581073
 Barista Coffee Caramel latte	50	2.6	7.2	1.1	6.8	0.1	0.8	40	4	501	250	1	5414150410551
-Minor Figures Barista Oat Beverage - CAN	48	0.4	7.2	2	3.6		0.2	50	-		250	1	0850032825320
+Minor Figures Barista Oat Beverage - CAN	48	0.4	7.2	2	3.6		0.2	50	-		250	1	0850032825320	glass:250
 Nutrinor Lait barista	70	3	5	4	5	0	2.5	50	-		100	1	0065244181137
 Vege All Barista Soja Soya	36	3.2	1.2	1.8	0.4		0.4	40					8436586781118
 BARIL (1 brioche=62g) Brioches Fraises	274	6.5	58.1	6.5	24.2	1.6	0.3	0	-		62		0069288001482
@@ -451,11 +451,11 @@ Barissimo Salted Caramel Flavour Iced Latte	379	8.3	79.3	2.8	60	1.4	2.8	924	-		1
 Barista Oatmilk	41	0.4	4.2	2.1	2.5	0.4	0.2		-				0850026212372
 Barista style coffee syrups	0	0	0	0				83	-				0055848500007
 Cornichons Cachers fermenté en Baril	7	0.3	0	0	0	0	0	1100	-				0067123149481
-Dam Oat Milk Base Barista	571	10.7	50	35.7	17.9	3.6	3.6	500	-		28		0628942635762
+Dam Oat Milk Base Barista	571	10.7	50	35.7	17.9	3.6	3.6	500	-		28		0628942635762	tbsp:18.7
 Matteo’s Barista Style Sugar Free Coffee Syrup	0	0	0	0				67	-		30	1	0055848500274
-Nespresso Barista Creations French Lavender And Vanilla	2	0.1	0.4	0					-		230	1	7630099291602
+Nespresso Barista Creations French Lavender And Vanilla	2	0.1	0.4	0					-		230	1	7630099291602	capsule:230
 Nespresso Barista creations rick chocolate flavoured	0	0	0	0	0	0	0	0	-				7630428735166
-Nespresso The Original Oatly Barista Edition	12	1.2	1.2	0				0	-		80	1	7630428792770
+Nespresso The Original Oatly Barista Edition	12	1.2	1.2	0				0	-		80	1	7630428792770	capsule:80
 OraSi Barista Hazelnut Beverage	33	0.4	4.2	1.7	3.8	0.4	0.1	21	-		240		8003180047867
 Pacific Foods Pistachio Beverage Barista Series	32	0.8	4	1.4					-		250	1	0052603295017
 Espresso Barista San Matéo	1	0.2	0.3	0	0		0	0	-				0622594650098
@@ -463,19 +463,19 @@ Barilla Ready Pasta Rotini	167	5.8	34.2	1.2	0	4.2	0.4	183	-				0076808007572
 Alpro Barista Cinnamon Roll Flavour	50	0.8	5.3	2.8	4.5	0.2	0.3	47	-				5411188142676
 Avril Barista Boisson Végétale Soya	42	3.3	3.8	1.5	2.5	0.4	0.2	12	-		240		0990310405070
 Bari Barbara Bread	150	5.7	31.1	0.4	0	0.4	0.4	164	-		140		0725272298596
-Barilos Double Smoked Bacon	480	8	0	50	0		18	700	-		50		0200002011947
+Barilos Double Smoked Bacon	480	8	0	50	0		18	700	-		50		0200002011947	slice:16.7
 Barissimo Iced Coffee Espresso	56	3	8.2	1.2	8.2	0.3	0.8	69	-		250	1	4061461072513
-Barista Creations Maple Pecan Flavoured Coffee	2	0.1	0.4	0					-		230		7630099231905
-Barivital Nutrition Whey Protein and Amino Acid Containing Chicken Flavoured Meal	303	60	16	0				210	-		30		0086977910113
-Bassé Trail Mix Barista Blend	540	18	38	38	28	6	10	190	-		50		0626394399102
-Miller's Baker & Barista Short Bread	500	3.3	70	23.3	26.7	3.3	15	267	-		30		5014908011872
-Nespresso Barista Creations Gingerbread Flavoured Coffee Pods	2	0.1	0.4	0					-		230	1	8445290517470
-Nespresso Golden Caramel Barista Creations Flavoured Coffee	2	0.1	0.4	0					-		230	1	7630751792065
+Barista Creations Maple Pecan Flavoured Coffee	2	0.1	0.4	0					-		230		7630099231905	capsule:230
+Barivital Nutrition Whey Protein and Amino Acid Containing Chicken Flavoured Meal	303	60	16	0				210	-		30		0086977910113	sachet:30
+Bassé Trail Mix Barista Blend	540	18	38	38	28	6	10	190	-		50		0626394399102	package:100
+Miller's Baker & Barista Short Bread	500	3.3	70	23.3	26.7	3.3	15	267	-		30		5014908011872	biscut:15
+Nespresso Barista Creations Gingerbread Flavoured Coffee Pods	2	0.1	0.4	0					-		230	1	8445290517470	capsule:230
+Nespresso Golden Caramel Barista Creations Flavoured Coffee	2	0.1	0.4	0					-		230	1	7630751792065	capsule:230
 Oatley Churro Barista	75	1.2	10	3.3	5.4	0.4	0.4	46	-		240		0190646632724
 Oatly Coconut Barista Edition	38	0.5	5.2	1.6	3.3	0.4		39	-				7394376624193
 Oatly Original Fibre Barista Edition	63	1	6.8	3	0.6	2	0.3	43	-				7394376624834
 Oatly Popcorn Barista Oat Drink	72	1.2	9.6	3.2	5.2	0.4	0.4	44	-		250	1	0190646632748
-Only Goodness Plant Based Oat Barista	64	0.8	8.4	2.8	2.8	0.4	0.2	44	-		250	1	0062639378837
+Only Goodness Plant Based Oat Barista	64	0.8	8.4	2.8	2.8	0.4	0.2	44	-		250	1	0062639378837	cup:250
 Plant Barista Cashew Oat	110	2	11	6	3	1	1		-		250	1	0856730006436
 Rude Health Barista Pistachio	66	1.3	8.7	2.7	4.5	1	0.3	39	-				5060120286482
 Vege All Fortified Barista Oat	54	1.7	7.9	1.7	2.5	0.4	0.2	50	-		240		9439586781781

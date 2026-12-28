@@ -4,19 +4,19 @@ Marie Petites Gambas	133	6.8	15	4.9	1.9	1	0.8	296	3		280		3166352967211
 Marie Poisson à l'andalouse riz safrané aux petits légumes	102	7.4	9.3	3.7	1.1	1	0.6	240	3		300		3166352967037
 Britannia Industries Vita Marie Gold	449	7.3	79.3	11.4	25.5		5.5	255	4	223 500 503	18		8901063014145
 Marie St Jacques fondue leeks Basmati rice	144	5.8	16	6.2	1.2	0.6	3	236	3		280		3248832967611
-Cuetara Digesta Light 200G Marie Cookies	447	6.1	69	17	0.7	3.9	1.8	340	4	223 500 503	6		8434165437418
+Cuetara Digesta Light 200G Marie Cookies	447	6.1	69	17	0.7	3.9	1.8	340	4	223 500 503	6		8434165437418	biscuit:6.1
 Marie Paupiette de Veau Jardinière de Légumes	121	8.2	8.6	5.5	1.9	2.3	1.6	232	3		300		3166359678103
 Marie Penne au saumon et crème d'épinards	135	6.6	16	4.7	1.4	0.9	1.4	240	3		280		3248832960025
 Marie Macaroni sauce tomate et boulettes au bœuf	154	7	18	5.7	2.8	1.3	1.2	268	3		280		3248832967284
 Marie Gold Biscuits	438	9.4	78.1	9.4	21.9	0	6.2	312	4	150c 223			8901063136670
 Marie Paëlla royale aux petites gambas et au safran	98	5.4	13	2.5	1.2	0.8	0.6	316	3		225		3248830724971
-Marie Callender's Chicken Pot Pie	216	6	19.4	12.7	1.1	0.7	5.3	336	4	150c 322 407 412 415 461	283		0021131301538
+Marie Callender's Chicken Pot Pie	216	6	19.4	12.7	1.1	0.7	5.3	336	4	150c 322 407 412 415 461	283		0021131301538	pie:283
 Marie Penne au Poulet et au Pesto	186	8	20	7.9	1.6	1.2	1.5	260	3		280		3248832960209
 Marie Coquillettes au Jambon et au Fromage	164	7.3	16	7.7	1	0.7	3	244	3	300	280		3248832967277
 Britannia Marie gold	445	7.9	79.5	10.6	21.2	0	5.1	0	4	1101 150d 223 472e 500 503			8901063162532
 Marie Lasagne bolognese	136	7.5	14	5.3	3.3	1	2.6	268	3		300		3166352968591
 Sunder Marie go round	440	8.5	77	10.9	27	2.2	5.2	365	4	102 150d 223 322 365 472e 500 503	39		8906152260885
-Marie Callender's Vermont Cheddar Mac & Cheese Bowl	127	5.4	16.3	4.3	1.1	0.8	2.2	314	4	235 412 415 460	369		0021131905545
+Marie Callender's Vermont Cheddar Mac & Cheese Bowl	127	5.4	16.3	4.3	1.1	0.8	2.2	314	4	235 412 415 460	369		0021131905545	meal:369
 Tre Marie Ancora Uno	485	6.2	67.3	20.5	30	3	7	200	4	336 500	33		8002190006765
 Marie Pâte Feuilletée Gourmande Pur Beurre	380	5.4	37	23	1.4	1.5	15	480	3				3248830971443
 Marie Nouilles à la Chinoise au Poulet, légumes croquants	107	5.3	15	2.4	2.6	1.9	0.4	252	3		225		3248830770718
@@ -25,7 +25,7 @@ Marie Risotto au Poulet et Champignons à la crème	129	5.3	17	4.1	0.6	0.6	2	236
 Marie Riz à la cantonaise	130	4.2	21	3.1	0.5	0.8	0.5	264	3	300	100		3248833087967
 Marie Tomates farcies & riz à la tomate	130	3.8	10	8	2	1.2	2.3	268	3		360		3248830000914
 Marie Morin Mousse au Chocolat Noir Intense	320	9.9	14	24	12	0	13	120	4	322	100		3372900901570
-Marie Callender's Sweet & Sour Chicken	144	4	22.4	4	7.1	1	0.6	270	4	270 412 415 500 541	397		0021131506452
+Marie Callender's Sweet & Sour Chicken	144	4	22.4	4	7.1	1	0.6	270	4	270 412 415 500 541	397		0021131506452	meal:397
 Marie Curry de légumes lait de coco	119	2.5	13	5.7	3.4	3	2	240	3		300		3248830002994
 Marie Boulettes aux Lentilles Corail Sauce Yakitori Aubergines et Riz	203	3.7	24	9.8	3.8	2	0.9	312	3		300		3248830003014
 Marie Tarte aux Poireaux Emmental et Crème Fraîche Pur Beurre	209	5.3	19	12	2.3	1.7	7.2	344	3				3248830000600
@@ -40,101 +40,101 @@ Marie Caramel Pork Fragrant Rice	151	6.4	22	4.1	7	0	0.8	212	3		300		335653116000
 Marie Quiche Lorraine pur beurre	241	8.1	18	15	1.7	0.6	8.6	328	3	300	200		3248830000587
 Marie Lasagnes à la bolognaise	129	5.9	14	5.2	3	1.4	2.2	268	3		250		3248830723486
 Marie Morin Mousse au chocolat au lait	372	8.4	26	26	22	1.4	17	152	4	322	100		3372900901075
-Tre Marie Il Panettone Milanese	377	6.3	53.2	15	28	2.4	9.1	120	4	330 471	83		8004205030024
-Marie Callender's Roasted Turkey Breast & Stuffing	71	5.4	9.5	1.5	1.5	1.2	0.6	351	4	160c 222 270 321 322 330 407 412 415 450 471	336		0021131905316
-Marie callenders Frozen dinner	70	4.9	8.9	1.6					4	222 321 322 330 407 410 450 471	369		0021131508029
-Marie Callender's Sweet Pineapple Chicken Teriyaki Bowl	103	5.2	16.3	1.7	5.4	1.1	0.3	246	4	270 322 407 415	349		0021131905538
-Marie's Thousand Island Dressing	533	0	10.7	53.6	10.7	0	8.9	726	4	160c 270 415	28		0071840041393
-Marie Callender's Marie Callenders Beef Pot Pie	230	6	22.5	13	2	2	5.5	320	4	150a 270 461	200		0021131506933
-Ann Marie’s Bakery Sugar free chocolate mini muffins	340	6.4	46.8	19.1	17	2.1	3.2	660	4	150a 1520 202 262 471 481 955 965	23		0079879404301
+Tre Marie Il Panettone Milanese	377	6.3	53.2	15	28	2.4	9.1	120	4	330 471	83		8004205030024	cake:747.7
+Marie Callender's Roasted Turkey Breast & Stuffing	71	5.4	9.5	1.5	1.5	1.2	0.6	351	4	160c 222 270 321 322 330 407 412 415 450 471	336		0021131905316	meal:336
+Marie callenders Frozen dinner	70	4.9	8.9	1.6					4	222 321 322 330 407 410 450 471	369		0021131508029	meal:369
+Marie Callender's Sweet Pineapple Chicken Teriyaki Bowl	103	5.2	16.3	1.7	5.4	1.1	0.3	246	4	270 322 407 415	349		0021131905538	meal:349
+Marie's Thousand Island Dressing	533	0	10.7	53.6	10.7	0	8.9	726	4	160c 270 415	28		0071840041393	tbsp:14
+Marie Callender's Marie Callenders Beef Pot Pie	230	6	22.5	13	2	2	5.5	320	4	150a 270 461	200		0021131506933	cup:200
+Ann Marie’s Bakery Sugar free chocolate mini muffins	340	6.4	46.8	19.1	17	2.1	3.2	660	4	150a 1520 202 262 471 481 955 965	23		0079879404301	muffin:23
 Marie Callender's Hearty Meat Marinara	106	6	10.9	4.2	1.9	0.8	1.9	355	4	392 627 631	265		0031000003999
-Marie Callender's Lasagna with Meat Sauce	120	6.6	15.3	3.9	2.4	0.9	1.8	378	4	270	333		0031000502348
+Marie Callender's Lasagna with Meat Sauce	120	6.6	15.3	3.9	2.4	0.9	1.8	378	4	270	333		0031000502348	bowl:333
 Marie Callender's Meat Lasagna	106	5.8	10.6	4.4	2	0.7	2	382	4	310 320 330 627 631	293		0031000333331
 Marie Morin Crème brûlée	248	3.8	17.1	18.1	15.2		9.5	62	4	331 407 460 466 471			0882990151678
 Parle Marie	467	6.7	80	11.7	20	1.7	5	233	4	223 471 500 503	30		8901719105067
 Marie Callender's Bol Boeuf et Brocoli au Gingembre	107	5.7	17	1.8	3		0.4	212	4	270			0031000003715
-Marie Callender’s Cheesy Ravioli Bowl	96	3.2	11.9	4.2	1.6	1	2.2	228	-		312		0031000346546
+Marie Callender’s Cheesy Ravioli Bowl	96	3.2	11.9	4.2	1.6	1	2.2	228	-		312		0031000346546	bowl:312
 Jenny Marie’s Cracker Pepper & Sea Salt Crackers	440	12	80	8	0	4	1.2	360	-				0045635975354
 Marie Callender's Garden Tomato Four Cheese Ravioli Bowl	106	3.8	13.1	4.5	2.6	1	1.9	234	4	160a 407 410 412 415 460	312		0021131000530
-Marie's Sesame Ginger Dressing	312	8	12	25	12	0	6	794	4	160c 330 412 415	32		0071840200202
+Marie's Sesame Ginger Dressing	312	8	12	25	12	0	6	794	4	160c 330 412 415	32		0071840200202	tbsp:16
 Marie Callender's Traditional Lasagna with Meat & Sauce Bowl	135	7.5	16.8	3.9	3.6	1.2	1.8	378	4	270	333		0021131001148
 Marie Callender's Cheesy Bacon Chicken	118	5.3	10.6	5.9	1.5	1.5	1.8	371	4	412 415	340		0021131009991
-Marie Callender's Chicken pot pies tender white meat chicken	212	6	21.6	11.3	2.1	1.4	5	339	4	150a 322 407 412 415 435 461 627 631	283		0021131301521
-Marie Callender's Sweet and citrusy orange chicken bowl	180	4.5	31.8	3.9	14.5	1	0.6	183	4	160c 270 500 541	311		0021131000981
+Marie Callender's Chicken pot pies tender white meat chicken	212	6	21.6	11.3	2.1	1.4	5	339	4	150a 322 407 412 415 435 461 627 631	283		0021131301521	pie:283
+Marie Callender's Sweet and citrusy orange chicken bowl	180	4.5	31.8	3.9	14.5	1	0.6	183	4	160c 270 500 541	311		0021131000981	meal:311
 Marie Callender's Turkey Pot Pie	205	6	20.1	11	2.1	1.8	4.6	350	4	150c 322 407 412 415 461	283		0021131501143
-Marie Callender's Beef Shepherd's Pie	95	5.2	8.3	4.6	0.9	0.9	1.8	291	4	150c 222 270 321 330 412 415 450 461 471	326		0021131000325
-Marie Callender's Fettuccini with Chicken & Broccoli	119	6.8	11.7	4.9	1.6	1.1	1.6	290	4	322 407 412 415 428	369		0021131504755
-Marie Callender's Pumpkin Pie	281	4.7	42.2	10.2	24.2	0.8	3.9	183	4	223	128		0612781101410
-Marie's Balsamic Vinaigrette	167	0	6.7	13.3	6.7	0	1.7	745	4	415	30		0071840091121
-Marie Callender's Chicken Pot Pie Style Soup	84	3.1	11.2	3.6	1.4	1.4	1.4	411	4	1400 171 412 414 415 450 471 472e	418		0050100407926
+Marie Callender's Beef Shepherd's Pie	95	5.2	8.3	4.6	0.9	0.9	1.8	291	4	150c 222 270 321 330 412 415 450 461 471	326		0021131000325	meal:326
+Marie Callender's Fettuccini with Chicken & Broccoli	119	6.8	11.7	4.9	1.6	1.1	1.6	290	4	322 407 412 415 428	369		0021131504755	meal:369
+Marie Callender's Pumpkin Pie	281	4.7	42.2	10.2	24.2	0.8	3.9	183	4	223	128		0612781101410	pie slice:128
+Marie's Balsamic Vinaigrette	167	0	6.7	13.3	6.7	0	1.7	745	4	415	30		0071840091121	tbsp:15
+Marie Callender's Chicken Pot Pie Style Soup	84	3.1	11.2	3.6	1.4	1.4	1.4	411	4	1400 171 412 414 415 450 471 472e	418		0050100407926	can:418
 Marie Callender's Creamy Parmesan Chicken Pot Pie	225	6.4	19.3	13.4	1.4	1.6	5.4	332	4	150c 322 407 412 415 461	425		0021131506964
-Marie Callender's Salisbury Steak	128	5.3	12.1	6.3	1.5	1.5	2.3	353	4	150c 160b 270 322 330 412 415	397		0021131506759
+Marie Callender's Salisbury Steak	128	5.3	12.1	6.3	1.5	1.5	2.3	353	4	150c 160b 270 322 330 412 415	397		0021131506759	meal:397
 Marie Callender's Turkey Pot Pie Premium Turkey Breast	445	12.5	45	23.5	4	3.5	10	795	4	150a 322 407 412 415 461	200		0021131506926
-Marie's Raspberry Vinaigrette	156	0	18.8	9.4	18.8	0	0	312	4	330 415	32		0071840105989
-Marie Callender's Meal for two multiserve frozen dinner	94	6.7	11.5	2.4	1.5	1.2	0.8	424	4	160c 222 270 321 322 330 407 412 415 450 471	254		0021131301590
-Marie's Chunky Blue Cheese Dressing	600	3.6	3.6	64.3	0	0	12.5	607	4	235 415	28		0071840050807
-Marie's Original Coleslaw Dressing	467	0	23.3	43.3	23.3	0	6.7	567	4	415	30		0071840205009
-Marie Callender's Aged Cheddar Cheesy Chicken & Rice Bowl	106	5.3	13.5	3.2	1.8	0.9	0.9	271	4	160b 270 322 330 331 407 412 415	340		0021131506629
+Marie's Raspberry Vinaigrette	156	0	18.8	9.4	18.8	0	0	312	4	330 415	32		0071840105989	tbsp:16
+Marie Callender's Meal for two multiserve frozen dinner	94	6.7	11.5	2.4	1.5	1.2	0.8	424	4	160c 222 270 321 322 330 407 412 415 450 471	254		0021131301590	cup:254
+Marie's Chunky Blue Cheese Dressing	600	3.6	3.6	64.3	0	0	12.5	607	4	235 415	28		0071840050807	tbsp:14
+Marie's Original Coleslaw Dressing	467	0	23.3	43.3	23.3	0	6.7	567	4	415	30		0071840205009	tbsp:15
+Marie Callender's Aged Cheddar Cheesy Chicken & Rice Bowl	106	5.3	13.5	3.2	1.8	0.9	0.9	271	4	160b 270 322 330 331 407 412 415	340		0021131506629	meal:340
 Teta Maria Marie Biscuits	379	6.9	65.5	8.6	17.2		5.2	224	-				0810153910305
-Marie Callenders Southern Style Corn Bread	405	10.8	64.9	12.2	18.9	2.7	5.4	946	-		37		0075968110108
+Marie Callenders Southern Style Corn Bread	405	10.8	64.9	12.2	18.9	2.7	5.4	946	-		37		0075968110108	package:221.6
 Tre Marie Panettone Raisins Secs	373	6.6	52	15	29		9.2	120	4	471	100		8004205030031
 Marie Sharp's Fiery habanero sauce	0	0	0	0	0	0	0	1600	3		5	1	0025315248756
 Marie Morin Crumble aux pommes caramélisées	206	1.7	35	6	20		3.6	92	4	270	130		3372900009177
-Marie Callender's Meat Loaf & Gravy	105	5.1	10.8	4.3	2.8	1.1	1.7	359	4	222 270 321 330 450 471	351		0021131905323
-Marie Callender's Rigatoni Bolognese Bowl	132	5.3	19.1	3.5	2.6	1.2	1.2	329	4		340		0021131000271
-Marie's Creamy Caesar Dressing, Creamy Caesar	414	3.4	3.4	44.8	3.4	0	8.6	586	4	415	29		0071840090087
+Marie Callender's Meat Loaf & Gravy	105	5.1	10.8	4.3	2.8	1.1	1.7	359	4	222 270 321 330 450 471	351		0021131905323	meal:351
+Marie Callender's Rigatoni Bolognese Bowl	132	5.3	19.1	3.5	2.6	1.2	1.2	329	4		340		0021131000271	meal:340
+Marie's Creamy Caesar Dressing, Creamy Caesar	414	3.4	3.4	44.8	3.4	0	8.6	586	4	415	29		0071840090087	tbsp:14.5
 Tesco Finest Prawn Marie Rose Hand Cooked Crisps	477	7.8	52	24.7	2.3	7.6	2.6	393	4	100 160c 330	25		5057545929629
 Marie Calendar's Spaghetti Bowl Marie Calendars Spaghetti Bowl	131	5.7	14.8	4.8	2.3	1.4	1.4	347	4	150c 270 322	352		0021131000394
 Marie Callender's Cheesy Chicken & Bacon Pot Pie	260	7.5	22.5	15.5	2	0.5	6.5	395	4	461	200		0021131506957
-Marie Callender's Chicken Parmigiana Bowl	150	8.5	15.8	5.9	1.7	0.8	1.7	379	4	270 322 452 621	354		0021131000417
-Marie Callender's Roasted Garlic Chicken Bowl	129	7.7	17.2	3.1	1.5	1.2	0.9	239	4	322 407 412 415	326		0021131506643
+Marie Callender's Chicken Parmigiana Bowl	150	8.5	15.8	5.9	1.7	0.8	1.7	379	4	270 322 452 621	354		0021131000417	meal:354
+Marie Callender's Roasted Garlic Chicken Bowl	129	7.7	17.2	3.1	1.5	1.2	0.9	239	4	322 407 412 415	326		0021131506643	meal:326
 Marie Callender's Swedish meatballs and pasta	139	6.4	14.5	6.4	1.2	1.2	2.3	312	4	150c 235 270 322 407 410 412 415	173		0021131000899
 Marie Sharp's Green habanero pepper sauce	1	0	0	0	0		0	60	3		5	1	0025315368850
 Marie Callender's Chicken Pot Pie - Cauliflower Crust	204	6.5	21.7	10.1	1.3	1	4	290	4	150c 322 407 412 415 461	397		0021131000424
-Marie Callender's Chocolate Satin Pie	438	4.1	38.8	28.9	27.3	2.5	17.4	174	4	1400 322 401 412 415 435 471 491 500	121		0612781101199
-Marie's Coleslaw Dressing	500	0	23.3	43.3	23.3	0	6.7	567	4	415	30		0071840043304
-Marie callender’s Turkey pot pies	205	6	20.1	10.9	2.1	1.8	4.6	350	4	150c 322 407 412 415 461	283		0021131301347
+Marie Callender's Chocolate Satin Pie	438	4.1	38.8	28.9	27.3	2.5	17.4	174	4	1400 322 401 412 415 435 471 491 500	121		0612781101199	pie:724.6
+Marie's Coleslaw Dressing	500	0	23.3	43.3	23.3	0	6.7	567	4	415	30		0071840043304	tbsp:15
+Marie callender’s Turkey pot pies	205	6	20.1	10.9	2.1	1.8	4.6	350	4	150c 322 407 412 415 461	283		0021131301347	pie:283
 Parle The English marie	467	6.7	80	11.7	23.3		5	233	-				0723246141275
 Marie Callender's Banana Cream Pie	274	2.4	30.6	15.3	16.1	0	9.7	161	4	223 412 415 435 491	124		0612781101090
 Marie Callender's Cherry Crunch Pie	289	2.3	43.8	11.7	25	0.8	5.5	195	4	223	128		0612781101243
-Marie Callender's Country Fried Chicken & Gravy	121	4	12.9	5.7	2.2	1.1	1.6	305	4	222 321 330 341 412 415 450 471 500 541	371		0021131905330
-Marie Callender's Creamy Chicken & Dumplings Bowl	106	5.6	11.2	4.1	2.4	0.9	1.8	379	4	322 412 415	340		0021131500856
-Marie Callender's Garlic Butter Steak Bites	84	3.9	7.8	4.2	1.5	1.2	1.8	222	4	150c 412 415	333		0021131002732
-Marie Callender's Grilled Chicken Pesto Pasta Bowl	109	8	12.5	2.6	1	1	1.1	282	4	322 407 410	312		0021131301354
-Marie Callender's Savory Chicken Fried Rice Bowl	132	6.1	18.6	3.5	1.9	1	0.6	331	4	270 322 330 407 415	311		0021131000936
-Marie Callender's Swedish Meatballs Bowl	135	6.1	14.4	5.8	1.5	0.9	2.1	310	4	150c 235 270 322 407 410 412 415	326		0021131000288
-Marie Callender's ready to bake	277	1.7	38.7	12.6	21	0.8	5.9	168	4	223 330 375	119		0612781101045
-Ann Marie's Sliced Chocolate Marble Loaf	282	5.1	35.9	15.4	0	0	3.9	410	4	150c 1520 202 281 471 481 500 520 541 950 955 965	39		0079879400693
+Marie Callender's Country Fried Chicken & Gravy	121	4	12.9	5.7	2.2	1.1	1.6	305	4	222 321 330 341 412 415 450 471 500 541	371		0021131905330	meal:371
+Marie Callender's Creamy Chicken & Dumplings Bowl	106	5.6	11.2	4.1	2.4	0.9	1.8	379	4	322 412 415	340		0021131500856	meal:340
+Marie Callender's Garlic Butter Steak Bites	84	3.9	7.8	4.2	1.5	1.2	1.8	222	4	150c 412 415	333		0021131002732	meal:333
+Marie Callender's Grilled Chicken Pesto Pasta Bowl	109	8	12.5	2.6	1	1	1.1	282	4	322 407 410	312		0021131301354	meal:312
+Marie Callender's Savory Chicken Fried Rice Bowl	132	6.1	18.6	3.5	1.9	1	0.6	331	4	270 322 330 407 415	311		0021131000936	meal:311
+Marie Callender's Swedish Meatballs Bowl	135	6.1	14.4	5.8	1.5	0.9	2.1	310	4	150c 235 270 322 407 410 412 415	326		0021131000288	meal:326
+Marie Callender's ready to bake	277	1.7	38.7	12.6	21	0.8	5.9	168	4	223 330 375	119		0612781101045	piece:119
+Ann Marie's Sliced Chocolate Marble Loaf	282	5.1	35.9	15.4	0	0	3.9	410	4	150c 1520 202 281 471 481 500 520 541 950 955 965	39		0079879400693	slice:39
 Marie Callender's Cheesy Chicken & Rice	106	6.4	11.5	3.8	2.1	0.9	1.1	311	4	160b 270 322 330 407 412 415	235		0021131905651
-Marie Callender's Chicken Alfredo Bowl	138	8.3	14.1	5.1	1.9	1	1.9	324	4	322 407 412 415 428	312		0021131000226
-Marie Callender's Coconut Cream Pie	308	2.8	33.6	18.7	16.8	0.9	12.1	168	1		107		0612781101083
-Marie Callender's Four Cheese Fettuccini Alfredo Bowl	144	7.2	14.7	8.8	1.9	0.9	4.1	294	4	235 412 415 428 460	320		0021131000264
-Marie Callender's Pulled Pork Mac & Cheese Bowl	131	6.1	16.7	4.2	4.5	0.6	1.4	353	4	160b 270 330 334 412 415 440	312		0021131000219
-Marie Callender's Red Chili Grilled Chicken Burrito Bowl	110	6.7	12.3	3.7	1.2	1.2	0.9	261	4	322 407	326		0021131905576
-Marie Callender's Steak & Roasted Potatoes	65	4.5	8	1.3	1.5	1.5	0.4	178	4	150c 270	337		0021131905347
-Marie Callender’s Creamy mushroom chicken pot pie tender white meat chicken, creamy	223	5.9	20.5	13.2	1.6	1.9	4.9	313	4	150c 322 407 412 415 461	425		0021131506940
+Marie Callender's Chicken Alfredo Bowl	138	8.3	14.1	5.1	1.9	1	1.9	324	4	322 407 412 415 428	312		0021131000226	meal:312
+Marie Callender's Coconut Cream Pie	308	2.8	33.6	18.7	16.8	0.9	12.1	168	1		107		0612781101083	pie:856
+Marie Callender's Four Cheese Fettuccini Alfredo Bowl	144	7.2	14.7	8.8	1.9	0.9	4.1	294	4	235 412 415 428 460	320		0021131000264	meal:320
+Marie Callender's Pulled Pork Mac & Cheese Bowl	131	6.1	16.7	4.2	4.5	0.6	1.4	353	4	160b 270 330 334 412 415 440	312		0021131000219	meal:312
+Marie Callender's Red Chili Grilled Chicken Burrito Bowl	110	6.7	12.3	3.7	1.2	1.2	0.9	261	4	322 407	326		0021131905576	meal:326
+Marie Callender's Steak & Roasted Potatoes	65	4.5	8	1.3	1.5	1.5	0.4	178	4	150c 270	337		0021131905347	meal:337
+Marie Callender’s Creamy mushroom chicken pot pie tender white meat chicken, creamy	223	5.9	20.5	13.2	1.6	1.9	4.9	313	4	150c 322 407 412 415 461	425		0021131506940	pot pie:425.2
 Marie Sharp's Belizean Heat	0	0	0	0	0	0	0	1600	3		5	1	0025315283740
 Marie calenders Corn Bread	368	7.9	73.7	6.6	23.7	2.6	4	1000	4	322 341 466 500	38		0075968105043
-Marie's Caesar Dressing	607	3.6	3.6	67.9	0	0	12.5	581	4	415	28		0071840092043
-Marie's Dressing dip	464	3.6	3.6	50	3.6	0.5	8.9	411	4	415	28		0071840042819
-Marie's Market Reserve Smoked black pepper caesar dressing, smoked black pepper caesar	172	3.5	3.5	17.2	3.5	0	3.5	1034	4	330 334 407 415 440	29		0071840204026
-Marie's Market reserve meyer lemon basil dressing	167	3.3	13.3	11.7	10	0	1.7	500	4	415	30		0071840204002
-Marie's Ranch dressing + dip	607	0	3.6	67.9	3.6	0	10.7	500	4	160c 415	28		0071840200349
-Marie's White Balsamic Shallot Vinaigrette	367	0	10	36.7	10	0	6.7	567	4	330 334 415	30		0071840202121
-Marie’s Creamy Ranch Dressing	464	3.6	3.6	50	3.6	0	8.9	411	4	415	28		0071840092029
-Marie's Blue cheese yogurt dressing	250	3.6	3.6	25	3.6	0	5.4	679	4	235 270 407 415 440	28		0071840202015
-Marie's Garlic parmesan italian vinaigrette dressing	367	3.3	6.7	36.7	3.3	0	6.7	610	4	330 334 415	30		0071840202176
-Marie's Greek vinaigrette dressing	379	3.5	3.5	41.4	0	0	6.9	666	4	235 415	29		0071840200325
-Marie's Italian Vinaigrette	258	0	9.7	25.8	6.5	0	3.2	787	4	415	31		0071840046961
-Marie's Super Blue Cheese Dressing	467	3.6	3.6	60.7	0	0	12.5	798	4	235 270 415	28		0071840090124
-Marie Callender's Tender white meat chicken pot pie with made from scratch crust,	179	5.6	16.6	10	1.6	0.9	4.1	332	4	150c 322 407 412 415 435 461 627 631	319		0021131800277
-Marie Morin Caramel Flan	190	4	26	8	25	0	4	65	4	331 407 471	100		0882990140788
-Marie's Mango Chardonnay Vinaigrette	387	0	19.4	35.5	16.1	0	6.5	581	4	330 415	31		0071840202138
-Marie's Poppy Seed Dressing	500	0	26.7	43.3	23.3	0	6.7	567	4	330 415	30		0071840036146
-Marie Callender's Plant-Based Chick'n Pot Pie	455	11	43	26	2.5	2	11	800	4	150c 412 415 461	200		0021131507022
-Marie’s Creamy Homestyle Ranch	464	0	7.1	46.4	3.6	0	7.1	786	4	270 412 415	28		0071840203005
+Marie's Caesar Dressing	607	3.6	3.6	67.9	0	0	12.5	581	4	415	28		0071840092043	tbsp:14
+Marie's Dressing dip	464	3.6	3.6	50	3.6	0.5	8.9	411	4	415	28		0071840042819	tbsp:14
+Marie's Market Reserve Smoked black pepper caesar dressing, smoked black pepper caesar	172	3.5	3.5	17.2	3.5	0	3.5	1034	4	330 334 407 415 440	29		0071840204026	tbsp:14.5
+Marie's Market reserve meyer lemon basil dressing	167	3.3	13.3	11.7	10	0	1.7	500	4	415	30		0071840204002	tbsp:15
+Marie's Ranch dressing + dip	607	0	3.6	67.9	3.6	0	10.7	500	4	160c 415	28		0071840200349	tbsp:14
+Marie's White Balsamic Shallot Vinaigrette	367	0	10	36.7	10	0	6.7	567	4	330 334 415	30		0071840202121	tbsp:15
+Marie’s Creamy Ranch Dressing	464	3.6	3.6	50	3.6	0	8.9	411	4	415	28		0071840092029	tbsp:14
+Marie's Blue cheese yogurt dressing	250	3.6	3.6	25	3.6	0	5.4	679	4	235 270 407 415 440	28		0071840202015	tbsp:14
+Marie's Garlic parmesan italian vinaigrette dressing	367	3.3	6.7	36.7	3.3	0	6.7	610	4	330 334 415	30		0071840202176	tbsp:15
+Marie's Greek vinaigrette dressing	379	3.5	3.5	41.4	0	0	6.9	666	4	235 415	29		0071840200325	tbsp:14.5
+Marie's Italian Vinaigrette	258	0	9.7	25.8	6.5	0	3.2	787	4	415	31		0071840046961	tbsp:15.5
+Marie's Super Blue Cheese Dressing	467	3.6	3.6	60.7	0	0	12.5	798	4	235 270 415	28		0071840090124	tbsp:14
+Marie Callender's Tender white meat chicken pot pie with made from scratch crust,	179	5.6	16.6	10	1.6	0.9	4.1	332	4	150c 322 407 412 415 435 461 627 631	319		0021131800277	pie:1276
+Marie Morin Caramel Flan	190	4	26	8	25	0	4	65	4	331 407 471	100		0882990140788	container:100
+Marie's Mango Chardonnay Vinaigrette	387	0	19.4	35.5	16.1	0	6.5	581	4	330 415	31		0071840202138	tbsp:15.5
+Marie's Poppy Seed Dressing	500	0	26.7	43.3	23.3	0	6.7	567	4	330 415	30		0071840036146	tbsp:15
+Marie Callender's Plant-Based Chick'n Pot Pie	455	11	43	26	2.5	2	11	800	4	150c 412 415 461	200		0021131507022	cup:200
+Marie’s Creamy Homestyle Ranch	464	0	7.1	46.4	3.6	0	7.1	786	4	270 412 415	28		0071840203005	tbsp:14
 Ann Marie's Blueberry Mini Muffins	319	6.4	44.7	17	14.9	0	3.2	660	-				0079879404257
-Marie Callender’s Chicken & Rice Bowl	96	4.5	13.8	2.2	1.6	1	0.5	350	-		311		0021131004682
+Marie Callender’s Chicken & Rice Bowl	96	4.5	13.8	2.2	1.6	1	0.5	350	-		311		0021131004682	meal:311
 Marie’s Onion, Chive And Herb Dip	200	3.3	10	15					-		30		0071840208086
 MARIE CALLENDERS Peach Cobbler, 24.9 OZ	203	1.7	36.4	5.1	22.9	1.7	2.1	161	4	1510 160a 211 296 315 322 330 341 461 471 500	118		0612781509056
 Marie Callender's Frozen Pie Dessert, Blueberry, 39 Ounce	301	2.4	39.8	14.6	16.3	4.1	6.5	130	4		123		0612781102417
@@ -145,37 +145,37 @@ Marie Morin Chocolate mousse DARK CHOCOLATE	365	8.3	25	25	20	3.3	15	122	-				337
 Peek Freans Marie Biscuits	452	6	80	12	20	1.8	5.8	369	-				8964002526666
 Marie Calendars Chicken Pot Pie	216	6	19.4	12.7	1.1	0.7	5.3	336	-		283		0211310301538
 Marie Petites gambas & tagliatelles pesto	367	19	42	13	4.8	3.1	2.5		-		280		00770503
-Marie Callenders Savory Chicken Lo Mein Bowl	126	6.1	16.6	4	3.4	1.2	0.6	347	-		326		0021131562311
-Marietta Animal Crackers	367	6.7	73.3	3.3	20	0	1.7	567	-		30		0860005554461
+Marie Callenders Savory Chicken Lo Mein Bowl	126	6.1	16.6	4	3.4	1.2	0.6	347	-		326		0021131562311	meal:326
+Marietta Animal Crackers	367	6.7	73.3	3.3	20	0	1.7	567	-		30		0860005554461	piece:2.5
 Tre marie Ancora uno frolla con cioccolato in pezzi	55	0.7	7.7	2.3	3.4	0.3	0.8	60	-		11		0042415006765
 Britannia Marie Gold Biscuit	445	7.9	79.5	10.6	21.2	0	5.1	316	4	150d 472e 500 503	15		8901063162914
 Rebisco Marie Gold	400	7.5	77.5	7.5	27.5	0	5	375	4	322 500 503	40		4800092115073
 Marie Callender's Bol Poulet Teriyaki et Ananas Sucré	100	5.7	16.6	1.1	5.2	1.1	0.3	218	-				0031000003722
-Fromagerie Marie Kade Armenian String Cheese	333	23.3	3.3	23.3	0	0	16.7	1333	-		30		0778546050000
+Fromagerie Marie Kade Armenian String Cheese	333	23.3	3.3	23.3	0	0	16.7	1333	-		30		0778546050000	am cube:10
 Les Délices de Marie Confiture de frambouse	300	0.7	73.3	0	73.3	0	0	0	-				19064550
 Marie Morin Parfait à la lime	292	1.7	23.3	20.8	22.5	0	13.3	92	-				0882990152446
-Mrs. Bectors Cremica Marie Cookies	467	6.7	73.3	13.3	73.3	3.3	6.7	317	-		30		8906078263526
+Mrs. Bectors Cremica Marie Cookies	467	6.7	73.3	13.3	73.3	3.3	6.7	317	-		30		8906078263526	biscuits environ:6
 Les délices de Marie-Christine Confiture de cerise de terre	300	1.3	80	0	73.3		0	0	-		15	1	0877391000120
-Marie Callender's Creamy Chicken Alfredo	129	8.5	11.2	5	0.9	1.8	2.1	294	-		340		0031000800307
+Marie Callender's Creamy Chicken Alfredo	129	8.5	11.2	5	0.9	1.8	2.1	294	-		340		0031000800307	tray:680
 Marie Callender's Creamy White Mac Macaroni au fromage blanc crémeux	121	5.9	16.8	4.7	1.2	0.9	2.1	456	-				0031000800390
 Marie Callender’s Blackened Chicken Alfredo Bowl	131	7.7	14.1	5.1	1.9	1	1.9		-		312		0031000509996
 Marie Morin Crème brûlée à la vanille	218	3.6	15.5	18.2	14.5		10	64	-				0882990151111
 Marie Morin Flan au caramel	192	3.8	25.4	7.7	25.4	0	3.8	65	-				0882990151043
 Marie biscuits	448	6.9	72.4	13.8	13.8	0	8.6	397	-				0084501403317
-Marie's Homestyle 100% Whole Wheat Bread	262	9.5	47.6	4.8	2.4	7.1	0	298	-		42		0410406010266
+Marie's Homestyle 100% Whole Wheat Bread	262	9.5	47.6	4.8	2.4	7.1	0	298	-		42		0410406010266	slice:42
 Marie’s Bakery Molasses Raisin Bread	356	6.7	64.4	6.7	11.1	2.2	1.1	289	-		45		0410406010297
 Marie Brizard Banana syrup	340	0.4	83	0	83				-		100	1	3041311030826
-Marie Callender's Pulled Pork Mac & Cheese	125	5.4	16.7	4.2	4.5	0.6	1.4	353	-		312		0031000407148
+Marie Callender's Pulled Pork Mac & Cheese	125	5.4	16.7	4.2	4.5	0.6	1.4	353	-		312		0031000407148	bowl:312
 Marie Marin Canada Vanilla Bean Cheesecake	250	5	32	12	20	1	7	220	-		100		0882990152453
 Marie Morin Chocolate Pot De Creme	270	5	28	16	24	2	10	15	-		100		0882990152507
 Marie Morin Key Lime Cheesecake	250	4	36	10	24	1	6	260	-		100		0882990152477
 Marie Morin Salted Caramel Cheesecake	300	7	40	13	29	1	8	200	-		100		0882990151326
-Marie Pain Pain Ménage Blanc	217	6.5	45.7	2.2	4.3	2.2	0.2	457	-		46		0200306405251
-Marie Sharp's Spicy Mango Hot Sauce	60	0	13.3	0	13.3	0		1027	-		15	1	0025315451248
+Marie Pain Pain Ménage Blanc	217	6.5	45.7	2.2	4.3	2.2	0.2	457	-		46		0200306405251	tranche:46
+Marie Sharp's Spicy Mango Hot Sauce	60	0	13.3	0	13.3	0		1027	-		15	1	0025315451248	per tbsp:15
 Marie sharps Smoky Sweet Wing Sauce	207	0	53.3	0	53.3	0	0	907	-		15	1	0025315451187
 Marie's White Bread	289	6.7	51.1	5.6	2.2	2.2		300	-		45		0410406010310
 Mariebell Dark Chocolate Pearls	510	6	61	28		7			-		10		0877708002502
-Mariebelle Cluster Box	500	7.1	64.3	25	21.4	21.4	16.1	36	-		28		0877708002908
-Marie’s Bakery Snowballs	389	5.6	44.4	22.2	22.2	8.3	13.9	83	-		36		0410406020418
+Mariebelle Cluster Box	500	7.1	64.3	25	21.4	21.4	16.1	36	-		28		0877708002908	piece:14
+Marie’s Bakery Snowballs	389	5.6	44.4	22.2	22.2	8.3	13.9	83	-		36		0410406020418	piece:36
 Cookie Marie Buscuits	438	9.4	78.1	12.5	21.9	3.1	4.7	281	-				0063517108188
 Marie & Frankie	325	5	77.5	0	0		0		-				0809981005567

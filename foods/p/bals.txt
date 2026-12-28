@@ -1,13 +1,13 @@
 Sodebo Salade & Compagnie Manhattan Œuf Poulet Rôti Fromage Sauce Balsamique	186	8.3	17	8.8	4.1	2.8	2.5	212	4	322 500	320		3242274030056
 Kania Vinaigre balsamique de Modène	113	1	23	0	22	0.5	0	16	2			1	4056489238072
 Kirkland Signature Organic Balsamic Vinegar of Modena	45	0	10	0	9	0	0	5	2		15	1	0096619170500
-Kallo Lentil and Pea Cakes with Beetroot and Balsamic Flavour Seasoning	400	25	51	12	3.6	6	1.1	433	4		9		5013665115373
+Kallo Lentil and Pea Cakes with Beetroot and Balsamic Flavour Seasoning	400	25	51	12	3.6	6	1.1	433	4		9		5013665115373	cake:9.4
 NONNA PIA's Balsamic Glaze	400	0	100	0	80	0	0	0	2			1	0710996000594
 Cucina Aceto Balsamico di Modena I.G.P	102	1	20	0	18		0	0	2			1	4061462373978
 Maille ving bals 500ml hd	171	1.3	34	0.5	32	0.5	0.1	12	4	150d		1	8712100441639
 Maille Velours au Vinaigre Balsamique de Modène 250ml	114	0.5	28	0.5	28	0.5	0.1	4	4	150d 415	100	1	8722700197508
 Puget Vinaigrette Balsamique Ciboulette - Echalotes	304	0.3	2.4	32	1.4	0.2	3.8	880	4	150d 330		1	3265479724001
-Christie Balsamic & Basil	414	10.3	69	12.1	3.4	10.3	1	414	4	160c	29		0066721007506
+Christie Balsamic & Basil	414	10.3	69	12.1	3.4	10.3	1	414	4	160c	29		0066721007506	cracker:4.8
 Kraft Balsamic Vinaigrette	300	0.3	10	26.7	10	0	3.3	733	4	160c 385	30	1	0068100903775
 Puget Vinaigrette légère vinaigre balsamique tomates et tomates séchée	318	0.6	5.5	32	4.5		3.6	905				1	3265478858004
 Primal Kitchen Balsamic Vinaigrette & Marinade	333	0	6.7	33.3	6.7	0	3.3	417	3		30	1	0856769006452
@@ -15,7 +15,7 @@ Carapelli Vinaigre balsamique	197	1	42	0	42		0	40	2		100	1	8002470029217
 Nonna Pia's Balsamic Glaze Classic	400	0	100	0	80	0	0	0				1	0710996000433
 Bertolli Balsamic Vinegar	67	0	13.3	0	13.3				2		15	1	0041790000115
 Compliments Vinaigre balsamique de modène	100	0.7	26.7	0	26.7	0.5	0	0	2				0055742373462
-Wish-Bone Balsamic Vinaigrette Dressing	200	0	9.2	16.7	13.3	0	3.3	967	4	150c 200 211 385 415	30	1	0041321009754
+Wish-Bone Balsamic Vinaigrette Dressing	200	0	9.2	16.7	13.3	0	3.3	967	4	150c 200 211 385 415	30	1	0041321009754	tbsp:15
 Ponti Glassa all'aceto balsamico di Modena I.G.P	195	0.9	44	0	41	1.1	0	20	4	150d 415			8001010076568
 Briannas New American Creamy Balsamic Dressing	533	0	20	56.7	16.7	0.8	3.3	982	4	306 330 334 415	31		0027271121326
 Maille Vinaigre Balsamique de Modène 25 cl	171	1.3	34	0.5	32	0.5	0.1	12	4	150d		1	8712100441660
@@ -26,9 +26,9 @@ Bio Village Vinaigre balsamique de Modène bio	118	0.5	29	0	25	0	0	40	2			1	3564
 Carrefour BIO Aceto Balsamico di Modena IGP	122	0.7	25	0.5	25	0	0	32	2			1	3560070417148
 Bertolli Balsamic Glaze	200	0	46.7	0	46.7	0.3	0	33	4	150a 415	15	1	0604226533627
 Filippo Berio GLAZE with Balsamic Vinegar of Modena	189	0.1	45	0	45	0	0	39			5	1	8002210128439
-Organic ville, olive oil & balsamic organic vinaigrette	267	0	3.3	30	3.3	0	3.3	867	4	392 415	30	1	0896859000007
+Organic ville, olive oil & balsamic organic vinaigrette	267	0	3.3	30	3.3	0	3.3	867	4	392 415	30	1	0896859000007	tbsp:15
 Les Créations Balsamico Crema	204	1.3	48.8	0.5	43.9		0.1	20	4	150a		1	3250392135256
-Filippo Berio Balsamic vinegar of Modena	95	0.1	19	0	19		0	20	4	150d	15		8002210125070
+Filippo Berio Balsamic vinegar of Modena	95	0.1	19	0	19		0	20	4	150d	15		8002210125070	tbsp:15
 Toscoro Crème de vinaigre balsamique 250ml	191	0	45	0	41	0.5	0	40	4		100	1	3760077531506
 Tesco Balsamic Vinegar of Modena	100	1	24	0	24	0.1	0	40	2		15		5000358462043
 Selection DOLCE À base d'Aceto balsamico di Modena	210	1.2	49	0	45	0.4	0	68	4		100	1	3560070429080
@@ -38,7 +38,7 @@ Carrefour Aceto Balsamico di Modena IGP	138	1.1	29	0	27	0	0	0	2			1	327019018976
 Auchan Vinaigre Balsamique de Modène 6% d'acidité	138	0.8	33	0.1	29	0.8	0.1	0	2			1	3596710324453
 Olive Garden Balsamic Vinaigrette	258	0	9.7	25.8	9.7	0	3.2	935	4	202 211 385 415	31		0070200851917
 Colavita Balsamic Vinegar	100	0	20	0	20			33	4	150c	15	1	0039153413009
-Skinnygirl Balsamic Vinaigrette	17	0	3.3	0	0	0	0	300	4	150a 202 223 385 412 415 955	30	1	0074683005911
+Skinnygirl Balsamic Vinaigrette	17	0	3.3	0	0	0	0	300	4	150a 202 223 385 412 415 955	30	1	0074683005911	bottle:30
 Lidl Pea snacks Soy&Balsamic	416	18.6	47.9	13.7	2.5	13.5	0.8	560	4	170 330 334 392			4056489240327
 Irresistibles Glaze with Balsamic Vinegar of Modena	267	1.3	60	0	53.3		0	0	3			1	0059749962346
 Unico Balsamic Vinegar of Modena	10	0.1	2	0					2		15		0067800000678
@@ -48,14 +48,14 @@ J. L. Kraft Pure J. L Kraft Fig Balsamic Dressing And Marinade	433	0.7	16.7	40	1
 Ponti Balsamic Vinegar of Modena	100	0	20	0	20	0	0	0	-		15	1	8001010106395
 Splendido white condiment with balsamic vinegar of modena	133	0	26.7	0	20		0		-				0060383780791
 Tramier Vinaigre balsamique	148	0.7	31.7	0	25.9	0	0	40	2			1	3017239004898
-Trader Joe's Dressing With Balsamic Vinegar	112	5	12.9	4	2.5	1.7	1.3	218	4	415	400		00280723
+Trader Joe's Dressing With Balsamic Vinegar	112	5	12.9	4	2.5	1.7	1.3	218	4	415	400		00280723	pack:400
 Monari Federzoni Balsamic Vinegar Of Modena	100	0	20	0	20			33	4	150c	15	1	0013628608879
 Marque Repère Douceur à base de vinaigre balsamique	233	0.7	55	0	44	0	0	52	4	415		1	3564700731857
 Simple Truth Balsamic Vinegar	333	0	80	0	60	0	0	33	2		15	1	0011110081629
 Trader Giotto's Glaze with Aceto Balsamico di Modena IGP	233	0	46.7	0	40	0	0	100	4		15	1	00978927
-Alessi Balsamic vinegar	107	0	26.7	0	26.7		0	0	2		15	1	0071072011294
-Balsamic vinegar of modena	100	0	20	0	20	0	0	0	4	150c	15	1	0078742155265
-Wal-Mart Balsamic Vinegar Of Modena	100	0	20	0	20	0	0	0	4	150c	15	1	0078742155272
+Alessi Balsamic vinegar	107	0	26.7	0	26.7		0	0	2		15	1	0071072011294	tbsp:15
+Balsamic vinegar of modena	100	0	20	0	20	0	0	0	4	150c	15	1	0078742155265	tbsp:15
+Wal-Mart Balsamic Vinegar Of Modena	100	0	20	0	20	0	0	0	4	150c	15	1	0078742155272	tbsp:15
 Nature's Promise Organic Fig Balsamic Vinaigrette	200	0	16.7	16.7	13.3		1.7	633	-				0688267181092
 TESCO finest Balsamic Dressing	260	0.7	33.3	14	33.3	0.7	2	500	-		15	1	5063446477336
 Bouton d'Or Vinaigre balsamique de Modène	147	0.7	31.8	0.6	19.1	0.5	0	0	4	150d		1	3250390663270
@@ -65,22 +65,22 @@ Kettle sea salt & BALSAMIC vinegar of modena	513	6.2	54.1	29.3	1.8	4.2	2	920	4	3
 Italiamo Crema con « aceto balsamico di modena I.G.P » all’ arancia	268	1.1	62.5	0	43	0.7	0	40	4			1	4056489441007
 Walkers Sensations Balsamic Vinegar & Caramelised Onion Flavour Potato Crisps	477	6.6	54	25	2.4	6.2	2	295	4	160c 307 330 509	30		5000328787251
 Ponti Vinaigre Balsamique	96	0.2	19	0	19		0	20	4	150d		1	8001010006978
-Acentino Balsamic vinegar of modena	107	0.3	21.8	0	19.4	0	0	16	2		15		20008895
+Acentino Balsamic vinegar of modena	107	0.3	21.8	0	19.4	0	0	16	2		15		20008895	tbsp:15
 M&S Food HAND COOKED sea salt & Balsamic vinegar crisps	492	6.1	56.5	26	2.4	4	3.2	2	3	330	30		00722810
-Italiamo Aceto Balsamico di Modena I.G.P	96	1.1	18.3	0	17.6	0	0	20	4	150c	15	1	20225001
+Italiamo Aceto Balsamico di Modena I.G.P	96	1.1	18.3	0	17.6	0	0	20	4	150c	15	1	20225001	tbsp:15
 Brianna’s Avocado Oil Balsamic Vinaigrette	655	0	3.4	69	3.4	0	8.6	224	4	415	29		0027271121418
 Tesco Balsamic Vinegar drizzle	180	0.7	44.7	0	44.7	1.3			4	415	15	1	03284193
 The deli Balsamic Vinegar of Modena	106	1.1	21	0.5	18	0.5	0.1	36	2			1	4088600157887
-365 Whole Foods Market Organic Balsamic Vinaigrette	333	0	3.3	33.3	3.3	0	5	700	4	415	30	1	0099482469504
-Alessi Traditional balsamic vinegar reduction	333	0	93.3	0	93.3	0	0	0	2		15	1	0071072021804
-Bolthouse Farms Vinaigrette Dressing - Classic Balsamic	100	0	16.7	1.7	16.7	0.7	0	500	4	150a 415	30		0071464022952
-Trader Joe's Organic Balsamic Vinegar of Modena	300	0	66.7	0	60	0	0	67	2		15	1	00712538
+365 Whole Foods Market Organic Balsamic Vinaigrette	333	0	3.3	33.3	3.3	0	5	700	4	415	30	1	0099482469504	tbsp:15
+Alessi Traditional balsamic vinegar reduction	333	0	93.3	0	93.3	0	0	0	2		15	1	0071072021804	tbsp:15
+Bolthouse Farms Vinaigrette Dressing - Classic Balsamic	100	0	16.7	1.7	16.7	0.7	0	500	4	150a 415	30		0071464022952	tbsp:15
+Trader Joe's Organic Balsamic Vinegar of Modena	300	0	66.7	0	60	0	0	67	2		15	1	00712538	tbsp:15
 Castello Aceto Balsamico	102	1.1	20	0	19				2			1	4061461787738
-Modena Fine Balsamic vinegar of modena	133	0	26.7	0	20			0	4		15	1	0685864020021
+Modena Fine Balsamic vinegar of modena	133	0	26.7	0	20			0	4		15	1	0685864020021	tbsp:15
 Kraft Dressing Sweet Balsamic	273	0	33.3	15.2	30.3	0	1.5	576	-				0021000032037
-Trader Joe's Balsamic Vinegar of Modena	267	0	60	0	60	0	0	33			15	1	00537438
-Organic balsamic vinegar of modena	133	0	33.3	0	33.3		0	0	2		15	1	0099482482404
-Chef's Cupboard Balsamic & Sundried Tomato Pearled Couscous	345	12.1	70.7	1.7	6.9	3.4	0	793	-		58		4069365849774
+Trader Joe's Balsamic Vinegar of Modena	267	0	60	0	60	0	0	33			15	1	00537438	tbsp:15
+Organic balsamic vinegar of modena	133	0	33.3	0	33.3		0	0	2		15	1	0099482482404	tbsp:15
+Chef's Cupboard Balsamic & Sundried Tomato Pearled Couscous	345	12.1	70.7	1.7	6.9	3.4	0	793	-		58		4069365849774	cup dry:116
 Sainsbury's glaze with balsamic vinegar of Modena	278	0.5	69	0.5	63		0.1	72	4	150d 220 415			01893953
 Deluxe Sea Salt & Balsamic Vinegar Crisps	514	6.9	56	28.5	1.9	2.9	3.4	464	4	330			4056489559511
 Kettle Sea Salt And Balsamic Vinegar Of Modena Potato Chips	511	6.9	52.5	29.4	2.5	4.5	2.5	228	4	330	25		5017764004729
@@ -98,14 +98,14 @@ President's Choice Splendido balsamic vinegar of modena leaf	67	0	13.3	0	13.3		0
 Selection Balsamic Vinegar Of Modena	75	0.5	15	0	0		0	0					0059749888417
 Maison Orphée Olive & Balsamic Dressing	400	1	6.7	40	6.7	0	5	533	-		30	1	0069593120854
 Pastene Balsamic Vinegar of Modena	67	0	13.3	0	13.3		0	0	4	150			0066086140160
-President's Choice Glaze with Balsamic Vinegar of Modena	133	0	33.3	0	26.7				4	150 150c 415	15	1	0060383945893
-Boursin Fig And Balsamic Cheese	433	6.7	13.3	36.7	6.7	10	20	233	-		30		0041757022099
+President's Choice Glaze with Balsamic Vinegar of Modena	133	0	33.3	0	26.7				4	150 150c 415	15	1	0060383945893	tblsp:15
+Boursin Fig And Balsamic Cheese	433	6.7	13.3	36.7	6.7	10	20	233	-		30		0041757022099	tbsp:15
 De Nigris Condiment with Balsamic Vinegar of Modena and Fig	233	0	53.3	0	53.3	0.5	0	0	2				0008295666567
 Ilios VinAigre balsamique	100	0	20	0	20	0	0	0	2				0751488671908
 Ilios balsamic vinegar	67	0	13.3	0	13.3	0	0	0	2				0751488671892
 Monari Federzoni Vinaigre Balsamic De Modène	167	1.3	40	0					-		15		0672642000597
 STEFANO Faita Balsamic Vinegar of Modena	320	0.7	73.3	0	73.3	0.5	0	0	2				0628176273198
-Skinnygirl Balsamic	17	0.3	3.3	0				300	2		30		0072400517891
+Skinnygirl Balsamic	17	0.3	3.3	0				300	2		30		0072400517891	tbsp:15
 Western Family Balsamic Vinegar of Moderna	100	0	20	0	20		0	0	2				0062639313449
 Fiorfiore Balsamic Vinegar	133	0.7	26.7	0	26.7	0	0	33	2		15	1	0810097442207
 Cedar Vinargre balsamiuqe	80	0	20	0	13.3	0	0	0	-				0062356540500
@@ -136,39 +136,39 @@ Le grec Balsamique	400	0.7	13.3	33.3	6.7		2.7	733	-				0810135009935
 Aged balsamic	30	0	7	0	7		0	0	-				0059749888431
 Sainsbury's Balsamic dressing	125	0.7	25.8	0.6	19.1	0.5	0	68	-				00392860
 Acecrem Vinaigre Balsamique De Modène	190	1	43	1	43	1	1	0	2		10	1	20148508
-Newman's Own Balsamic Vinaigrette	367	0	6.7	36.7	3.3	0	3.3	933	4	415	30		0020662000064
+Newman's Own Balsamic Vinaigrette	367	0	6.7	36.7	3.3	0	3.3	933	4	415	30		0020662000064	tbsp:15
 Belgioioso Artigiano Aged Balsamic & Cipolline Onion Cheese	78	5.7	0.7	6.4	0.7	0	5	121	3				0031142601350
-Glencourt Balsamic vinegar	133	0	33.3	0	33.3		0	0	2		15	1	0079893404509
+Glencourt Balsamic vinegar	133	0	33.3	0	33.3		0	0	2		15	1	0079893404509	tbsp:15
 Prano Balsamic vinegar	67	0	13.3	0	13.3	0	0	0	4	150c	15		4099100138191
 Specially selected Glaze with Balsamic Vinegar	300	0	66.7	0	60	0	0	0	4		15	1	4061462740404
-Trader Giotto's Balsamic Vinegar Of Modena	100	0	20	0	20	0	0	33	4		15	1	00580366
+Trader Giotto's Balsamic Vinegar Of Modena	100	0	20	0	20	0	0	33	4		15	1	00580366	tbsp:15
 American Roland Balsamic Vinegar Of Modena	133	0	33.3	0	26.7	0	0	0	1		15		0041224705401
 Cedar's Balsamic Caramelized Onion Hommus	250	3.6	14.3	16.1	3.6	3.6	1.8	375	4	412	28		0044115008148
-KEN'S Steak House Balsamic Vinaigrette Dressing	367	0	10	36.7	6.7	0	3.3	800	4	415	30		0041335001294
-Ken's Steak House Honey Balsamic Dressing	281	0	25	21.9	21.9	25	3.1	531	4	330 334 415	32		0041335000211
+KEN'S Steak House Balsamic Vinaigrette Dressing	367	0	10	36.7	6.7	0	3.3	800	4	415	30		0041335001294	tbsp:15
+Ken's Steak House Honey Balsamic Dressing	281	0	25	21.9	21.9	25	3.1	531	4	330 334 415	32		0041335000211	tbsp:16
 Napoleon Balsamic Vinegar Of Modena	100	0	20	0	20	0	0		4	150c	15	1	0041253001802
-Panera Bread Low Sodium Balsamic Vinaigrette Dressing	267	0	23.3	20	20		3.3	167	4	392 415	30		0018959140036
-Pinnacle Group Balsamic Vinaigrette Dressing	188	0	12.5	15.6	9.4	0	1.6	969	4	150c 385 415	32		0041321009785
-Alessi Organic Balsamic Vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011720
+Panera Bread Low Sodium Balsamic Vinaigrette Dressing	267	0	23.3	20	20		3.3	167	4	392 415	30		0018959140036	tbsp:15
+Pinnacle Group Balsamic Vinaigrette Dressing	188	0	12.5	15.6	9.4	0	1.6	969	4	150c 385 415	32		0041321009785	tbsp:16
+Alessi Organic Balsamic Vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011720	tbsp:15
 Chosen Foods Homestyle Balsamic Dressing & Marinade	400	0	10	40	6.7	0	5	533	3		30	1	0815074023837
 Fresh Gourmet CRISPY BEETS Balsamic	571	0	57.1	35.7	14.3	0	0	500	4	296 330	7		0787359179761
 H-E-B Heb balsamic vinaigrette dressing	333	0	10	30	6.7	0	5	1133	4	150c 160c 330 334 415			0041220845538
-Healthy Choice Balsamic Garlic Steak	80	4.8	9.3	1.9	1.9	1.6	0.8	145	4	150c 222 270 321 330 410 412 415 450 471	311		0072655004900
-Marie's Balsamic Vinaigrette	167	0	6.7	13.3	6.7	0	1.7	745	4	415	30		0071840091121
+Healthy Choice Balsamic Garlic Steak	80	4.8	9.3	1.9	1.9	1.6	0.8	145	4	150c 222 270 321 330 410 412 415 450 471	311		0072655004900	meal:311
+Marie's Balsamic Vinaigrette	167	0	6.7	13.3	6.7	0	1.7	745	4	415	30		0071840091121	tbsp:15
 Simply Nature Aged Balsamic Vinaigrette Dressing	233	0	3.3	30	3.3	0	5	350	4	392 415	30	1	4061464096844
 Trader Joe's Balsamic Vinaigrette	300	0	20	23.3	20	0	0	183	4	415	30	1	00724999
 Annie's Balsamic vinaigrette	323	0	6.5	32.3	3.2	0	3.2	194	4	415	13		0092325333321
 California Olive Ranch Balsamic vinaigrette	167	0	16.7	10	16.7			733	4	415	30	1	0850687300104
-Fini Modena Organic Balsamic Vinegar of Modena	300	0	66.7	0	60	0.5	0	33	2		15	1	0808245000133
-Great Value Light Balsamic Vinaigrette & Marinade	150	0	10	13.3	10	0	1.7	1300	4	202 415	30	1	0078742048376
+Fini Modena Organic Balsamic Vinegar of Modena	300	0	66.7	0	60	0.5	0	33	2		15	1	0808245000133	tbsp:15
+Great Value Light Balsamic Vinaigrette & Marinade	150	0	10	13.3	10	0	1.7	1300	4	202 415	30	1	0078742048376	tbsp:15
 Madhava Organic Balsamic Vinegar	15	0	3	0	3	0	0	0	2		15	1	0078314401028
 Monari Federzoni Glaze with Balsamic Vinegar of Modena Classic Taste	222	0	50	0	44.4	0.3	0	83	4	150a	15	1	0672642000429
 Trader Joe's Grilled Balsamic Vinegar & Rosemary Chicken	118	20	3.5	7.1	2.4	0	1.2	176			85		00649148
-Annie's Homegrown Organic Balsamic Vinaigrette	345	0	6.9	34.5	3.5	0	3.5	207	4	415	29		0092325333505
-Marzetti Simply Creamy Balsamic	161	0	6.5	14.5	6.5		1.6	613	4	100 415	31		0070200534308
+Annie's Homegrown Organic Balsamic Vinaigrette	345	0	6.9	34.5	3.5	0	3.5	207	4	415	29		0092325333505	tbsp:14.5
+Marzetti Simply Creamy Balsamic	161	0	6.5	14.5	6.5		1.6	613	4	100 415	31		0070200534308	tbsp:15.5
 Monari Federzoni S.P.A Organic balsamic vinegar of modena	15	0	4	0	4		0	5	2		15	1	0067264200003
 Alessi Organic White Balsamic Vinegar	15	0	4	0	4			0	1		15	1	0071072011737
-Colavita Balsamic vinegar of modena	167	0	33.3	0	33.3	0	0	0	4	150a	15	1	0039153413375
+Colavita Balsamic vinegar of modena	167	0	33.3	0	33.3	0	0	0	4	150a	15	1	0039153413375	tbsp:15
 Cedar's Organic Balsamic Caramelized Onion Hommus With Toppings	286	25.5	10.7	21.4	3.6	3.6	3.6	393	-		28		0044115403141
 Sainsbury's Fig and balsamic beetroot	65	1.2	13.9	0.5			0.1				100		00522595
 Balsamic Vinaigrette	367	0	10	36.7	6.7		1.7	467	-			1	0850003695808
@@ -179,10 +179,10 @@ Litehouse Organic Balsamic Vinaigrette (57141)	233	0	6.7	23.3	3.3	0	3.3	450	-			
 Members Mark Organic white balsamic citrus, basil dressing	200	0	20	13.3	16.7	0	1.7	1500	-		30	1	0193968507022
 Cento Organic balsamic vinegar of Modena	67	0	13.3	0	13.3	0.5	0	0	-				0070796900761
 Maple Balsamic Dressing	143	0	14.3	14.3	10.7		1.8	79	-				0609231001024
-Marzetti Simply Dressed Balsamic Vinaigrette	258	0	12.9	22.6	9.7	12.9	22.6	0	-		31		0070200551626
-Mother Raw Balsamic Vinaigrette & Marinade	150	0	16.7	10	10	3.3		350	-		30	1	0628110716729
-Roland Balsamic vinegar of modena	133	0	33.3	0	26.7	0	0	0	-		15	1	0041224705425
-Organic Great Value Balsamic Vinegar	200	0	46.7	0	40	0	0	0	-		15	1	0194346188253
+Marzetti Simply Dressed Balsamic Vinaigrette	258	0	12.9	22.6	9.7	12.9	22.6	0	-		31		0070200551626	tbsp:15.5
+Mother Raw Balsamic Vinaigrette & Marinade	150	0	16.7	10	10	3.3		350	-		30	1	0628110716729	portio:30
+Roland Balsamic vinegar of modena	133	0	33.3	0	26.7	0	0	0	-		15	1	0041224705425	tbsp:15
+Organic Great Value Balsamic Vinegar	200	0	46.7	0	40	0	0	0	-		15	1	0194346188253	tbsp:15
 Coop The co-operative Balsamic Vinegar of Modena	100	1	20	0	19	0	0	4	2	224			5000128628303
 Italiamo Balsamic Vinegar	227	0.5	54	0	47		0	40	4	415			20158439
 M&S Food Glaze With Balsamic Vinegar Of Modena	47	4.7	2.4	2.4	1.2	0	0	6	4	415	85		00805902
@@ -190,59 +190,59 @@ Kettle chips sea salt & balsamic vinegar Sea salt and balsamic vinegar chips	509
 Waitrose Glaze with Balsamic Vinegar of Modena	239	1.4	58	0	42	0.5	0	32	4	220		1	5000169037393
 Belazu Balsamic vinegar	355	1.3	82.5	0	82.5		0	40				1	0634962410135
 Sainsbury's Balsamic Vinegar Of Modena	112	0.5	27.3	0.5	27.2		0.1	43	2		15	1	5063334020842
-Deluxe Balsamic Onion & Mature cheddar quiche	340	9.6	26	21.7	5.1	1.1	10.7	161	4		105		20844257
+Deluxe Balsamic Onion & Mature cheddar quiche	340	9.6	26	21.7	5.1	1.1	10.7	161	4		105		20844257	quarter:105
 Lidl Pea Snacks Soy and Balsamic Vinegar	79	18	0	0.8	0	0	0.3	100	4	170 330 334	450		20072742
 Odysea Balsamic Glaze	171	0.5	42	0	40	0	0	40	4	150d 415		1	5029223008889
 Sunrice Thin Salt & Balsamic Vinegar Flavoured Rice Cakes	400	7.1	71.3	7.9	2.1	3.8	1.2	1250	4	262 330	24		9310140016665
 Aldi Specially Selected Balsamic Salad Dressing	314	0.2	9.7	30.5	6.7	0.1	2.8	220	3				4061464560529
-Kettle Sea Salt & Balsamic Vinegar of Modena Potato Chips	513	6.2	54.1	29.3	1.8	4.2	2	905	4	330	25		5017764003128
+Kettle Sea Salt & Balsamic Vinegar of Modena Potato Chips	513	6.2	54.1	29.3	1.8	4.2	2	905	4	330	25		5017764003128	bag:25
 Asda Glaze with balsmaic vinagre	204	1	50	0.5	44	1	0	79	4	220		1	5050854946264
 Macro Organic balsamic vinegar	125	0.7	25.8	0.6	19.1	0.5	0	68	2			1	93539258
 Waitrose Sea salt & balsamic vinegar crisps	503	5.8	55.4	27.7	2	4.6	3	532	4	330			5000169174975
 Sunbites Caramelized onion & balsamic	481	6.8	62.9	22.1	6.4	6.4	1.8	504	4	160c 262 300 306 330 392			9310015250927
 De Nigris Balsamic Vinegar of Modena	266	2.1	60	0	58	0	0		2			1	8032754432358
 Kettle Balsamic Vinegar	494	6.1	55.1	26.7	1.8	4.4	3.1	775	2		100		5017764004989
-Deluxe Balsamic vinegar of modena	288	1.3	66	0	66	0	0	40	2		15	1	20568009
+Deluxe Balsamic vinegar of modena	288	1.3	66	0	66	0	0	40	2		15	1	20568009	tbsp:15
 The Happy Snack Crunchy Fava Beans Sea Salt & Balsamic Vinegar	460	25.6	44.8	17.2	2.8	6	1.6	312	4	262	25		9318471000841
 Kalamata Papadimitriou Balsamic Vinegar	81	0.3	20	0	20	0	0	0	2		15	1	5201031500346
 Peckish Air Baked Layers Fancies Caramelised Onion & Balsamic Vinegar	418	7.1	81.8	6.2	4.4			702	4	262 307b 322 460	22		9310288715369
 Red Rock Deli Sea Salt & Balsamic Vinegar Flavoured Potato Chips	489	7.6	58.4	23.8	2.7		1.6	731	4	160c 300 306 330	28		9310015240638
-Wish-bone, salad dressing, balsamic vinaigrette	200	0	10	16.7	10	0	1.7	933	4	150c 220 330 385 415	30	1	0041000009792
-Field Roast Mushroom & Balsamic Plant-Based Deli Slices	218	30.9	10.9	6.4	1.8	9.1	0.9	782	4		55		0638031605026
+Wish-bone, salad dressing, balsamic vinaigrette	200	0	10	16.7	10	0	1.7	933	4	150c 220 330 385 415	30	1	0041000009792	tbsp:15
+Field Roast Mushroom & Balsamic Plant-Based Deli Slices	218	30.9	10.9	6.4	1.8	9.1	0.9	782	4		55		0638031605026	slice:18.3
 Organti Balsamic Vinegar of Modena	65	0.5	13	0	13	0	0	20	2				8003407201065
 Bear State Farms Onion Balsamico California Artisanal Cheddar	393	25	0	32.1	0		32.1	714	3		28		0828280002350
-Cindy's Kitchen Organic Fig Balsamic Dressing Marinade	123	0	28.2	0	21.2	0	0	141	4	417	28		0814453021549
-Healthy Choice CAFÉ STEAMERS Chicken Margherita with Balsamic	100	6.3	13.4	2.2	2.6	1.9	0.4	134	4	322 407	269		0072655001053
-Heinz Tomato ketchup blended with balsamic vinegar, balsamic vinegar	147	0	35.3	0	29.4	0	0	941	4		17		01389609
+Cindy's Kitchen Organic Fig Balsamic Dressing Marinade	123	0	28.2	0	21.2	0	0	141	4	417	28		0814453021549	tbsp:14.2
+Healthy Choice CAFÉ STEAMERS Chicken Margherita with Balsamic	100	6.3	13.4	2.2	2.6	1.9	0.4	134	4	322 407	269		0072655001053	meal:269
+Heinz Tomato ketchup blended with balsamic vinegar, balsamic vinegar	147	0	35.3	0	29.4	0	0	941	4		17		01389609	tbsp:17
 Marks & Spencers Balsamic Beetroot	71	1.6	12.4	1.2	12.4	2.7	0.2	60	3				00249270
 Mazzetti Balsamic Vinegar of Modena	207	1.3	46	0	40		0	32	2			1	8002461910609
-Newman's Own Balsamic Vinegar of Modena	100	0	20	0	20		0	0	2		15	1	0757645031103
+Newman's Own Balsamic Vinegar of Modena	100	0	20	0	20		0	0	2		15	1	0757645031103	tbsp:15
 Off The Eaten Path Caramelised Onion & Balsamic Vinegar Pea & Bean Sticks	448	9.6	59.1	17.2	4.2	9.1	1.8	796	4	160c 330			5000328020792
 Primal Kitchen Organic Balsamic Vinegar	30	0	8	0	6	0	0	10	2		15	1	0856769006537
 Private Selection Creamy Balsamic Vinaigrette	467	0	16.7	40	16.7	0	3.3	967	4	330 415	30		0011110120465
 Skinny Girl Zesty Balsamic made with Avocado Oil	83	0	6.7	6.7	0	0	0	350	4	150c 202 385 415 420	30	1	0074683882789
 The Happy Snack Crunchy Chickpeas - Sea Salt & Balsamic Vinegar	429	17.9	51.8	17.9	7.1	10.7	0	393	4	330	28		0850002418101
 Trader Joe's MOZZARELLA AND TOMATO SALAD with Balsamic Vinaigrette	180	4	5	16	3	1	4	230	4	330 415	100		00367325
-Cadia Organic Balsamic Vinegar Of Modena	133	0	33.3	0	33.3	0.5	0	0	2		15	1	0815369010436
-Eat Fresco Balsamic glazed grilled salmon with orzo verde pesto & sundried	170	10.6	19.8	4.6	2.8	2.5	0.7	152	3		283		0858988005056
+Cadia Organic Balsamic Vinegar Of Modena	133	0	33.3	0	33.3	0.5	0	0	2		15	1	0815369010436	tbsp:15
+Eat Fresco Balsamic glazed grilled salmon with orzo verde pesto & sundried	170	10.6	19.8	4.6	2.8	2.5	0.7	152	3		283		0858988005056	package:283
 Federzoni Elio & C Balsamic Vinegar Of Modena	167	0	33.3	0	33.3			0	4	150c	15	1	0013628608701
 Full Circle Organic Balsamic Vinegar	67	0	13.3	0	13.3	0	0	0	2		15		0036800120457
-Ken's Steak House Lite Balsamic Vinaigrette	194	0	9.7	16.1	9.7	0	1.6	1032	4	415	31		0041335329558
+Ken's Steak House Lite Balsamic Vinaigrette	194	0	9.7	16.1	9.7	0	1.6	1032	4	415	31		0041335329558	tbsp:15.5
 Kroger Balsamic Vinegar	267	0	60	0	60			0	4	150c 220	15	1	0011110005229
 Nairn's Crispy Oat Snacks Sea Salt and Balsamic Vinegar	454	11.4	58.1	17.8	3.8		1.9	656	4	330 503			0612322000448
 Private Selection Balsamic Vinegar Of Modena	300	0	73.3	0	66.7				3	220	15	1	0011110796110
-Private Selection Glaze With Balsamic Vinegar	267	0	66.7	0	66.7				4	150a	15		0011110869081
+Private Selection Glaze With Balsamic Vinegar	267	0	66.7	0	66.7				4	150a	15		0011110869081	tbsp:15
 Sainsbury's Taste the Difference Balsamic Dressing	318	0.5	17	27.7	15.9	0.6	2.1	496	3	220		1	00103190
 Signature Select Glaze With Balsamic Vinegar Of Modena	233	0	53.3	0	53.3			100	4	224 415	15	1	0021130513376
-Simply Marzetti Balsamic Vinaigrette	161	0	9.7	14.5	6.5	0	1.6	710	4	415	31		0070200534162
+Simply Marzetti Balsamic Vinaigrette	161	0	9.7	14.5	6.5	0	1.6	710	4	415	31		0070200534162	tbsp:15.5
 Trader Giotto's Balsamic Vinaigrette	267	0	16.7	20	16.7	0	0	200	4	150a 415	30		00310697
-Whole Foods Market Aged balsamic vinegar of modena	133	0	33.3	0	33.3	0.5	0	0	2		15	1	0099482482954
+Whole Foods Market Aged balsamic vinegar of modena	133	0	33.3	0	33.3	0.5	0	0	2		15	1	0099482482954	tbsp:15
 Acetaia San Giacomo Balsamic	125	0.7	25.8	0.6	19.1	0.5	0	68	1			1	8033286083032
 Acetificio Marcello Denigris Glaze Organic Sweeter & Thicker Balsamic Reduction	35	0	8	0	8			0	1		15	1	0008295660107
 Colavita White Balsamic Vinegar	100	0	20	0	20			0			15	1	0039153413177
 Private Selection White Balsamic Vinegar	267	0	53.3	0	53.3		0	0	3	220 223	15		0011110796127
 Sartori Balsamic Bellavitano Cheese	393	25	0	32.1			17.9	607	3		28		0011863118740
-Seggiano Classic Dense Balsamic	333	0	80	0	80	0	0	271	1		15	1	0812603020343
+Seggiano Classic Dense Balsamic	333	0	80	0	80	0	0	271	1		15	1	0812603020343	tbsp:15
 Spectrum Balsamic Vinegar	100	0	20	0	20			0	1		15		0022506002050
 Weis Balsamic Vinegar Of Modena	67	0	20	0	20	0	0	0	4	150a	15		0041497151424
 Wish-Bone Bacon Balsamic Vinaigrette Dressing	200	0	10	16.7	10	0	3.3	1067	4	150a 330	30		0041321080159
@@ -251,7 +251,7 @@ Balsamic Vinegar of Moderna	400	0	93.3	0	86.7	0	0	0	2		15	1	0714225111709
 Bertolli Balsamic Vinegar of Modena	67	0	13.3	0	13.3			0	4	150c	15	1	0041790602784
 Drench Balsamic fig vinaigrette	333	0	13.3	30	13.3	0	3.3	183	3		30	1	0850012465287
 Ken's Balsamic Vinaigrette	395	0	7	39.5	7	0	5.8	767	4	150c 160c 415			0041335105794
-Love Beets Marinated Baby Beets White Wine Balsamic	71	1.2	20	0	9.4	2.4	0	119	3		85		0850996004311
+Love Beets Marinated Baby Beets White Wine Balsamic	71	1.2	20	0	9.4	2.4	0	119	3		85		0850996004311	cup:170
 Publix Balsamic Vinegar	100	0	20	0	20	0.5	0	0					0041415026322
 Simple Truth Organic Rosemary balsamic	433	0	3.3	46.7	0	0	5	500					0011110095121
 Tessemae's Pantry Classic balsamic dressing	400	0	26.7	33.3	20	0	0	367	3				0818148020671
@@ -259,61 +259,61 @@ The Happy Snack Crunchy Roasted Fava Beans Sea Salt & Balsamic Vinegar	460	25.6	
 Wish-Bone Honey Balsamic Vinaigrette Dressing	200	0	13.3	15	10	0	1.7	933	4	200 211 330 392 415			0041321007217
 365 Organic glaze with balsamic vinegar of modena	200	0	46.7	0	46.7	0	0	33	4	415	15	1	0099482482374
 365 Organic oilfree fig balsamic	77	0	18.4	0	15.3			706	4	415	33		0099482480479
-Alessi White Balsamic Vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011324
-Alessi White balsamic raspberry vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011362
-Am Sri Via Pertini 440 Vineyards balsamic vinegar of modena bottle	15	0	3	0	3	0	0	0	4	150c	15	1	0072412822006
-Bettergoods Balsamic Vinegar Crackers	433	6.7	80	10	3.3	3.3	0	567	4		30		0194346174904
-De Nigris Aged Balsamic Vinegar Of Modena	200	0	40	0	40	0	0	0	1		15	1	0008295661098
+Alessi White Balsamic Vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011324	tbsp:15
+Alessi White balsamic raspberry vinegar	100	0	26.7	0	26.7		0	0	1		15	1	0071072011362	tbsp:15
+Am Sri Via Pertini 440 Vineyards balsamic vinegar of modena bottle	15	0	3	0	3	0	0	0	4	150c	15	1	0072412822006	tbsp:15
+Bettergoods Balsamic Vinegar Crackers	433	6.7	80	10	3.3	3.3	0	567	4		30		0194346174904	cracker:2.1
+De Nigris Aged Balsamic Vinegar Of Modena	200	0	40	0	40	0	0	0	1		15	1	0008295661098	tbsp:15
 DeLallo Classic Balsamic Vinaigrette Dressing	367	0	13.3	33.3	10	0	3.3	500	4	150c 415			0072368431253
 Delicacies Balsamic Vinegar Of Modena, High Density	333	0	80	0	80	0	0	67	2		15	1	0728119099462
-Euro- Trading Vinegar, Balsamic Organic	15	0	2	0	2		0	0	2		15	1	0799210112503
-Ken's Simply Vinaigrette Balsamic	323	0	10	33.3	6.7	0	3.3	1084	4	415	31		0041335363811
-Ken's Steak House Balsamic with honey dressing, balsamic with honey	281	0	21.9	21.9	21.9	0	3.1	531	4	150c 330 334 385 415	32		0041335342908
-Lucini Italia Everyday Balsamic Vinegar Of Modena	100	0	20	0	20			0	4	150c	15	1	0648505302559
-Marie's White Balsamic Shallot Vinaigrette	367	0	10	36.7	10	0	6.7	567	4	330 334 415	30		0071840202121
-Meijer Balsamic Vinaigrette Dressing	300	0	10	30	6.7	0	3.3	933	4	415	30	1	0713733440141
-Modena Fine Blaze the first balsamic glaze	233	0	60	0	33.3	0	0	0	4	150c	15	1	0685864002928
-Newman's Own White Balsamic Vinaigrette	333	0	6.7	36.7	6.7	0	3.3	1133	4	415	30		0020662002051
-Nonna Pia's Cabernet Merlot Balsamic Glaze	400	1	100	0	90	0	0	0	3		10	1	0710996000464
-Nonna Pia's Strawberry fig balsamic glaze	400	1	100	0	60	0	0	0	3		10	1	0710996000440
-Pompeian Organic Balsamic Vinegar	100	0	20	0	13.3		0	0	1		15	1	0070404004348
+Euro- Trading Vinegar, Balsamic Organic	15	0	2	0	2		0	0	2		15	1	0799210112503	tbsp:15
+Ken's Simply Vinaigrette Balsamic	323	0	10	33.3	6.7	0	3.3	1084	4	415	31		0041335363811	tbsp:15.5
+Ken's Steak House Balsamic with honey dressing, balsamic with honey	281	0	21.9	21.9	21.9	0	3.1	531	4	150c 330 334 385 415	32		0041335342908	tbsp:16
+Lucini Italia Everyday Balsamic Vinegar Of Modena	100	0	20	0	20			0	4	150c	15	1	0648505302559	tbsp:15
+Marie's White Balsamic Shallot Vinaigrette	367	0	10	36.7	10	0	6.7	567	4	330 334 415	30		0071840202121	tbsp:15
+Meijer Balsamic Vinaigrette Dressing	300	0	10	30	6.7	0	3.3	933	4	415	30	1	0713733440141	tbsp:15
+Modena Fine Blaze the first balsamic glaze	233	0	60	0	33.3	0	0	0	4	150c	15	1	0685864002928	tbsp:15
+Newman's Own White Balsamic Vinaigrette	333	0	6.7	36.7	6.7	0	3.3	1133	4	415	30		0020662002051	tbsp:15
+Nonna Pia's Cabernet Merlot Balsamic Glaze	400	1	100	0	90	0	0	0	3		10	1	0710996000464	tsp:5
+Nonna Pia's Strawberry fig balsamic glaze	400	1	100	0	60	0	0	0	3		10	1	0710996000440	tsp:5
+Pompeian Organic Balsamic Vinegar	100	0	20	0	13.3		0	0	1		15	1	0070404004348	thsp:15
 Signature Select Balsamic Vinegar Of Modena	167	0	40	0	40			0	1		15	1	0021130511358
-Simply Nature Aged Balsamic Dressing	333	0	6.7	33.3	6.7	0	5	417	4	415	30	1	4099100023176
-Sprouts Farmers Market Balsamic Vinegar of Modena	133	0	26.7	0	26.7				2		15		0646670316708
+Simply Nature Aged Balsamic Dressing	333	0	6.7	33.3	6.7	0	5	417	4	415	30	1	4099100023176	tbsp:15
+Sprouts Farmers Market Balsamic Vinegar of Modena	133	0	26.7	0	26.7				2		15		0646670316708	tbsp:15
 USDA Organic Organic White Balsamic Vinaigrette	333	0	10	33.3	10	0	3.3	867	4	392			0077890511350
 Wegmans Glaze with Balsamic Vinegar of Modena	233	0	53.3	0	46.7	0.5	0		4				0077890500521
-Whole Foods Market Black garlic balsamic vinaigrette	133	0	10	10	6.7	0	0	967	4	415	30	1	0099482477417
-Alanric Distributors Balsamic Vinegar	67	0	13.3	0	13.3	0	0	0	4	150c	15	1	0070796212055
-Balsamic vinegar glaze by flora foods	125	0.7	25.8	0.6	19.1	0.5	0	68	4	150	15	1	0020038710849
-Best Dressed Associates Salad dressing and marinade balsamic vinaigrette	643	0	7.1	71.4	0	0	10.7	143	4	621	14		0008155902910
-Bolthouse Farms Classic balsamic extra virgin olive oil vinaigrette	100	0	20	0	16.7	0	0	500	4	415	30		0071464412500
-De Nigris Glaze With Balsamic Vinegar Of Modena	267	0	66.7	0	66.7			8	1		15		0008295664754
+Whole Foods Market Black garlic balsamic vinaigrette	133	0	10	10	6.7	0	0	967	4	415	30	1	0099482477417	tbsp:15
+Alanric Distributors Balsamic Vinegar	67	0	13.3	0	13.3	0	0	0	4	150c	15	1	0070796212055	tbsp:15
+Balsamic vinegar glaze by flora foods	125	0.7	25.8	0.6	19.1	0.5	0	68	4	150	15	1	0020038710849	tbsp:15
+Best Dressed Associates Salad dressing and marinade balsamic vinaigrette	643	0	7.1	71.4	0	0	10.7	143	4	621	14		0008155902910	tbsp:14
+Bolthouse Farms Classic balsamic extra virgin olive oil vinaigrette	100	0	20	0	16.7	0	0	500	4	415	30		0071464412500	tbsp:15
+De Nigris Glaze With Balsamic Vinegar Of Modena	267	0	66.7	0	66.7			8	1		15		0008295664754	tbsp:15
 Filippo Berio Balsamic vinegar	65	0	17.6	0	17.6	0	0	18	4	150	17		0041736006300
-Maple Grove Farms Of Vermont Balsamic vinaigrette	50	0	10	0	6.7		0	406	4	412 415	30	1	0074683004266
-Marzetti Simply balsamic vinaigrette salad dressing	188	3.1	18.8	9.4	15.6	0	0	635	4	415	32		0070200554696
-Modenaceti Balsamic vinegar of modena	29	0	5.9	0	5.9		0	0	2		15	1	0734492701304
-Star Creamy Balsamic Glaze Modena	214	0	50	0	42.9	0.5	0	50	4	150c 224	14		0073210002928
-Stonewall Kitchen Olive oil balsamic dressing	533	0	6.7	60	6.7	0	10	0	3		30	1	0711381022337
-Urban Accents Veggie roaster balsamic and roasted onion	0	0	0	0	0		0	11250	4	296			0635519140802
+Maple Grove Farms Of Vermont Balsamic vinaigrette	50	0	10	0	6.7		0	406	4	412 415	30	1	0074683004266	tbsp:15
+Marzetti Simply balsamic vinaigrette salad dressing	188	3.1	18.8	9.4	15.6	0	0	635	4	415	32		0070200554696	tbsp:16
+Modenaceti Balsamic vinegar of modena	29	0	5.9	0	5.9		0	0	2		15	1	0734492701304	tbsp:15
+Star Creamy Balsamic Glaze Modena	214	0	50	0	42.9	0.5	0	50	4	150c 224	14		0073210002928	tbsp:14
+Stonewall Kitchen Olive oil balsamic dressing	533	0	6.7	60	6.7	0	10	0	3		30	1	0711381022337	tbsp:15
+Urban Accents Veggie roaster balsamic and roasted onion	0	0	0	0	0		0	11250	4	296			0635519140802	tsp:3.2
 Vigo Importing 20 Years Old Balsamic Vinegar	200	0	46.7	0	46.7				2		15	1	0071072011409
-Walden Farms Calorie free honey balsamic vinaigrette	0	0	0	0	0	0	0	867	4	102 110 150c 202 211 330 415 955	30	1	0072457331228
+Walden Farms Calorie free honey balsamic vinaigrette	0	0	0	0	0	0	0	867	4	102 110 150c 202 211 330 415 955	30	1	0072457331228	tbsp:15
 Priano Balsamic Vinegar of Modena	100	0	20	0				0	4	150c	15	1	4061462748714
-Acetificio Marcello Denigris Di Nigris, Sweet & Thicker Balsamic Glaze, Original	300	0	73.3	0	66.7	0	0	67	4	150d 224 412 415	15	1	0008295615268
-Alessi, premium white balsamic reduction	400	0	93.3	0	86.7	0	0	0	3		15	1	0071072021811
-Alessi, premium white balsamic reduction, raspberry	333	0	93.3	0	86.7	0	0	0	3		15	1	0071072021828
-Cardini's Balsamic Vinaigrette Dressing	323	0	16.1	25.8	12.9	0	4.8	806	4	392 415	31		0071475010849
-Chef Tim Foods Sweet Balsamic Vinaigrette	571	0	28.6	53.6	21.4	0.9	8.9	411	3		28		0837654659601
-Delallo Balsamic glaze of modena	267	0	66.7	0	66.7	0	0	0	4	150c 415	15	1	0072368320359
-Fratelli Mantova Fu Vincenzo Raspberry organic balsamic condiment	100	0	20	0	20			13	1		15	1	0048176660314
+Acetificio Marcello Denigris Di Nigris, Sweet & Thicker Balsamic Glaze, Original	300	0	73.3	0	66.7	0	0	67	4	150d 224 412 415	15	1	0008295615268	tbsp:15
+Alessi, premium white balsamic reduction	400	0	93.3	0	86.7	0	0	0	3		15	1	0071072021811	tbsp:15
+Alessi, premium white balsamic reduction, raspberry	333	0	93.3	0	86.7	0	0	0	3		15	1	0071072021828	tbsp:15
+Cardini's Balsamic Vinaigrette Dressing	323	0	16.1	25.8	12.9	0	4.8	806	4	392 415	31		0071475010849	tbsp:15.5
+Chef Tim Foods Sweet Balsamic Vinaigrette	571	0	28.6	53.6	21.4	0.9	8.9	411	3		28		0837654659601	tbsp:14
+Delallo Balsamic glaze of modena	267	0	66.7	0	66.7	0	0	0	4	150c 415	15	1	0072368320359	tbsp:15
+Fratelli Mantova Fu Vincenzo Raspberry organic balsamic condiment	100	0	20	0	20			13	1		15	1	0048176660314	tbsp:15
 Fresh & Easy Organic Balsamic Vinaigrette	333	0	6.7	36.7	3.3	0	5	356	4	460	30		20031336
 Giant Balsamic Vinegar Of Modena	100	0	26.7	0	13.3			0	2		15	1	0068826715772
-Marzetti Light Balsamic Vinaigrette Dressing	156	0	15.6	9.4	15.6	0	0	688	4	415	32		0070200540101
-Napa Valley Naturals Grand reserve balsamic vinegar	143	0	28.6	0	28.6			0	2		14		0786969030080
-Napa Valley Naturals Organic Balsamic Vinegar	71	0	14.3	0	14.3		0	0	1		14		0786969030028
-Reese Non Pareil Capers In Balsamic Vinegar	0	0	0	0				2800	3		5		0070670000020
-Sadaf Balsamic Vinegar Of Modena	53	0	13.3	0	13.3			33	4	150d	15	1	0052851662265
-Seggiano Organic Aged Balsamic Vinegar Of Modena	200	0	40	0	40			0	2		15	1	0812603020329
-Stonewall Kitchen Balsamic fig dressing	300	0	36.7	16.7	33.3	0	0	400	4	415	30	1	0711381033135
+Marzetti Light Balsamic Vinaigrette Dressing	156	0	15.6	9.4	15.6	0	0	688	4	415	32		0070200540101	tbsp:16
+Napa Valley Naturals Grand reserve balsamic vinegar	143	0	28.6	0	28.6			0	2		14		0786969030080	tbsp:14
+Napa Valley Naturals Organic Balsamic Vinegar	71	0	14.3	0	14.3		0	0	1		14		0786969030028	tbsp:14
+Reese Non Pareil Capers In Balsamic Vinegar	0	0	0	0				2800	3		5		0070670000020	tsp:5
+Sadaf Balsamic Vinegar Of Modena	53	0	13.3	0	13.3			33	4	150d	15	1	0052851662265	tbsp:15
+Seggiano Organic Aged Balsamic Vinegar Of Modena	200	0	40	0	40			0	2		15	1	0812603020329	tbsp:15
+Stonewall Kitchen Balsamic fig dressing	300	0	36.7	16.7	33.3	0	0	400	4	415	30	1	0711381033135	tbsp:15
 Good and gather balsamic vinegar	100	0	20	0	20	0.5	0	0	2		2		0085239266915
 Ken's Balsamic Vinaigrette Dressing	395	0	9.3	39.5	7	0	39.5	0	4	150c 160c 385	43		0041335374206
 Kraft Balsamic Vinaigrette Dressing	282	0	11.8	25.9	9.4		3.5	1010	4	202 330 334 385 415 440	43		0021000011483
@@ -325,7 +325,7 @@ Aceto balsamico artigianale	333	0	80	0	80	0	0	0	1				8033488570026
 Aldi White Balsamic Citrus Basil Vinegarette Dressing	200	0	20	13.3	16.7		1.7	1500	-				4099100025439
 Balsamic vinaigrette dressing	300	0	10	30	6.7	0	3.3	933	4	150c 385 415			0688267573637
 Best Choice Classic Balsamic Vinaigrette	300	0	10	30	6.7		3.3	933	-				0070038596530
-Classic balsamic vinaigrette	226	0	19.4	14.5	16.1	0	1.6	1258	4	202 330 334 415	31		0041318200980
+Classic balsamic vinaigrette	226	0	19.4	14.5	16.1	0	1.6	1258	4	202 330 334 415	31		0041318200980	tbsp:15.5
 De Nigris Fig Glaze With Balsamic Vinegar Of Modena	400	0	86.7	0	86.7	0.5	0	0	4				0008295665171
 Fody Balsamic vinaigrette	300	0	10	26.7	3.3	0	3.3	383	-				0628055758440
 Frederik's Fig balsamic dressing	333	0	10	30	10	0	1.7	500	-				0713733050524
@@ -336,28 +336,28 @@ Kroger Balsamic vinaigrette salad dressing	300	0	10	30	6.7	0	5	1422	4	415			0011
 Lite Balsamic Vinaigrette	150	0	6.7	13.3	3.3	0	0	1100	-				0071962179028
 Lucini Italia Savory fig balsmic vinegar	233	0	53.3	0	53.3	0.5	0	0			15	1	0648505312503
 Market Basket Balsamic vinegar	100	0	20	0	20			33	2		15	1	0049705022320
-Organics balsamic vinaigrette salad dressing	300	0	10	33.3	6.7	0	3.3	933	4	414 415	30		0020662003713
-Panera Bread Vinaigrette & Marinade Balsamic	267	0	23.3	20	16.7	0	3.3	283	-		30		0018959755544
+Organics balsamic vinaigrette salad dressing	300	0	10	33.3	6.7	0	3.3	933	4	414 415	30		0020662003713	tbsp:15
+Panera Bread Vinaigrette & Marinade Balsamic	267	0	23.3	20	16.7	0	3.3	283	-		30		0018959755544	tbsp:15
 Sainsbury's SO Organic Organic Balsamic Vinegar of Modena	141	0	34.4	0	28	0	0	43	2		15	1	5063334020859
 Simple Truth Balsamic Vinaigrette Dressing	167	0	3.3	16.7	0	0	1.7	0	4	150c 392 415	30	1	0011110137326
 Smash Kitchen Balsamic Vinaigrette	300	0	3.3	33.3	3.3	0	3.3	700	-		30	1	0850068174942
 Specially Selected Strawberry Flavored Glaze with Balsamic Vinegar of Modena	300	0	66.7	0	60		0	33	4	150c	15	1	4061462740459
 Sprouts "Organic Glaze With Balsamic Vinegar Of Modena ""Aceto Balsamico Di	200	0	46.7	0	46.7	0.3	0	33	4	415	15	1	0646670316661
-Strawberry Balsmaic Vinaigrette	167	0	10	15	10	0	1.7	933	4	200 211 330 392 415	30	1	0041321007224
+Strawberry Balsmaic Vinaigrette	167	0	10	15	10	0	1.7	933	4	200 211 330 392 415	30	1	0041321007224	tbsp:15
 Whole Foods Market Organic balsamic vinaigrette	367	0	10	36.7	6.7	0	3.3	800	-				0099482490355
 Lágrima de Malvasía Volcánica Vinagre balsámico	179	0.2	39.4	0	28		0	20					8437022179032
 Ortalli Spa Ortalli, Balsamic Vinegar Of Moderna	233	0	60	0	60			0			15	1	0657579020092
-Balsamic Vinaigrette Dressing & Marinade	300	0	10	30	6.7	0	3.3	967	4	415	30	1	0042187510262
-Classic balsamic organic vinaigrette	367	0	10	36.7	6.7	0	1.7	467	4	415	30	1	0857190000835
-Fat free balsamic vinaigrette, balsamic	50	0	10	0	6.7	0	0	633	4	415	30	1	0036800254329
-Glaze balsamic vinegar of modena	187	0	46.7	0	33.3			0	4	150d	15	1	0048176663322
+Balsamic Vinaigrette Dressing & Marinade	300	0	10	30	6.7	0	3.3	967	4	415	30	1	0042187510262	tbsp:15
+Classic balsamic organic vinaigrette	367	0	10	36.7	6.7	0	1.7	467	4	415	30	1	0857190000835	tbsp:15
+Fat free balsamic vinaigrette, balsamic	50	0	10	0	6.7	0	0	633	4	415	30	1	0036800254329	tbsp:15
+Glaze balsamic vinegar of modena	187	0	46.7	0	33.3			0	4	150d	15	1	0048176663322	tbsp:15
 Healthy Choice Simply Steamers Frozen Dinner, Honey Balsamic Chicken,	75	6.8	10	0.9	3.2	2.1	0.2	175	4	410	280		0072655001190
 I Solai Bio Balsamico Creme	183	0.8	48	0	45				-				8053259246547
 O Olive Oil O, Oakaged California Balsamic	67	0	13.3	0	0						15	1	0634039000139
 Open Nature Balsamic Vinaigrette Dressing	200	0	10	16.7	6.7	0	0	1230	4	330 392 415	30	1	0079893163062
-Organic Balsamic Dressing	150	0	10	13.3	6.7	0	1.7	1151	4	415	30	1	0711535511885
+Organic Balsamic Dressing	150	0	10	13.3	6.7	0	1.7	1151	4	415	30	1	0711535511885	tbsp:15
 Puget Vinaigrette olive, balsamique, ciboulette, échalote	304	0.3	2.4	32	1.4		3.6		-		15		09485884
-White balsamic vinaigrette, white balsamic	400	0	10	40	6.7	0	5	767	4	415	30		0070200630451
+White balsamic vinaigrette, white balsamic	400	0	10	40	6.7	0	5	767	4	415	30		0070200630451	tbsp:15
 Aldi Caramelized onion and balsamic vinegar flavored pita chips	467	10	63.3	20	6.7	3.3	1.7	567	-				4099100163681
 Marzetti Balsamic Vinaigrette	290	0	12.9	25.8					-		31		0070200504387
 Ariston Fig Infused Balsamic Vinegar	300	0	73.3	0	73.3	0	0	0	-		15	1	0839632005998
@@ -370,18 +370,18 @@ Malka GLAZE with BALSAMIC VINEGAR OF MODENA	206	0	47.1	0	47.1	0.5	0	59	-				0618
 Organic balsamic vinaigtette	200	0	10	20	6.7		3.3	833	4	415			0850012652038
 Sprouts Aged balsamic vinegar of Modena	200	0	40	0	40	0	0	0	-				0646670516061
 Sprouts Organic Fat Free Balsamic Dressing & Marinade	50	0	10	0	6.7	0	0	633	-		30	1	0646670318276
-Taylor Farms Honey Balsamic Salad Kit	190	2	13	14	8	2	3	280	-		100		0030223062486
+Taylor Farms Honey Balsamic Salad Kit	190	2	13	14	8	2	3	280	-		100		0030223062486	cup:100
 Trader Joe's Aceto Balsamico di Modena	333	0	73.3	0	73.3		0	0	-				00537414
 Tuscan Garden Balsamic Vinaigrette	200	0	10	13.3	10	0	1.7	900	-				4099100132380
 Winco Foods Balsalmic vinaigrette	167	0	10	13.3	10	0	1.7	1500	-				0070552701380
 Auchan Douceur balsamique	210	1.2	49	0.5	45	0.1	0.1		-		10		10003466
 Whole Foods Wild Blueberrie Balsamic Vinaigrette	150	0	16.7	8.3	16.7	0	0	700	-		30	1	0099482528089
-De Nigeria Balsamic Vinegar Of Modena	167	0	33.3	0	33.3			0	-		15	1	0008295667915
+De Nigeria Balsamic Vinegar Of Modena	167	0	33.3	0	33.3			0	-		15	1	0008295667915	bottle:15
 Grazes Balsamic Glaze	267	0	60	0	53.3	0	0	0	-		15	1	8053259248756
 H-E-B Steakhouse Balsamic Salad Kit	180	3	8	16	1	2	3	390	-		100		0197870009117
-Olive N Grape Black Walnut Balsamic	225	0	50	0	43.8	0	0	12	-		16		22345721
-Peninsola Balsamic Vinegar Of Modena	300	0	73.3	0	73.3	0	0	40	-		15	1	0811614030365
-Rao’s Homemade Balsamic Marinara	88	1.6	6.4	6.4	4.8	0.8	0.8	360	-		125		0747479500432
+Olive N Grape Black Walnut Balsamic	225	0	50	0	43.8	0	0	12	-		16		22345721	tbsp:16
+Peninsola Balsamic Vinegar Of Modena	300	0	73.3	0	73.3	0	0	40	-		15	1	0811614030365	tbps:15
+Rao’s Homemade Balsamic Marinara	88	1.6	6.4	6.4	4.8	0.8	0.8	360	-		125		0747479500432	cup:250
 Zweifel Vaya Roots salt & balsamico snack	119	2.4	19	3.3	1.6	2	0.3		-		30		13006143
 Aged balsamic vinegar of modena	200	0	46.7	0	46.7	0.5	0		-				0691430005156
 Balsalmic vinegar of modena	100	0	20	0	20	0.5	0	0	-				0850005919193
@@ -392,14 +392,14 @@ Rosemary Balsamic vinaigrette	533	0	3.3	56.7	0		8.3	533	-				20748784
 Dressing dijon balsamic vinaigrette	467	0	6.7	50	6.7		5	339	-				0048001009646
 Real Chili Balsamic Cream	125	0.7	25.8	0.6	19.1	0.5	0	68	-				5201903002015
 Marks & Spencer Balsamic Vinegar of Modena	110	0.2	27	0.1	27	0.1	0.1	102	2			1	00805889
-Mazzetti L'Originale Mazetti Balsamico creme	221	0.7	50	0	35.3	1.8		28	4	1422 415	113		8006050099294
+Mazzetti L'Originale Mazetti Balsamico creme	221	0.7	50	0	35.3	1.8		28	4	1422 415	113		8006050099294	can:113
 Shore Salt & balsamic seaweed chips	452	5	60.2	23.4	3.5	4.5	1.9	440	3	330	25		5060567680294
 Aldi Balsamic vinegar of modena	199	0.8	44.4	0	41.2	0	0	24	2		15	1	4088600494869
 Omv! Tomato, Roasted Garlic & Balsamic Sauce	56	0.7	8	2.2	6.1	0.8	0.2	220	4	330			5063089098431
 Asda Raspberry Glaze - Balsamic	271	2	66	0.5	62	0.5	0.1	39	4		100		5063089281598
 Italien Aceto balsamico di modena	207	1.3	46	0	40		0						8002461910500
 Keogh's Crinkle Cut: Atlantic sea salt and balsamic vinegar	520	5.8	56	29.5	3.2	3.6	2.6	852	3	330	45		5391527732211
-Marks & Spencers Balsamic Pickled Onions	80	1.1	16.6	0.8	14	2.2	0.1	189		222	100		29370368
+Marks & Spencers Balsamic Pickled Onions	80	1.1	16.6	0.8	14	2.2	0.1	189		222	100		29370368	g drained energy:1
 Mazetti l'Originale Balsamic Vinegar of Modena Etichetta Oro	245	1.1	55	0	51	0.5	0	48	2				8002461910517
 Morrisons Balsamic vinegar of modena	267	0	66.7	0	60	5.3	0		4	150a 220	15	1	5010251507819
 Waitrose & Partners Balsamic Onion & Vintage Tart	274	8.6	21.9	16.7	4	1.2	8.1	228					5000169079690
@@ -423,7 +423,7 @@ Sonoma Harvest Balsamic Vinegar	300	0	73.3	0	53.3	0	0	34			15	1	0812579010775
 Asda Light balsamic dressing	119	0.5	23	2.7	20	0.9	0.4	440	3	202	100	1	5052449515619
 Delisio Caramelised Onion & Balsamic Vinegar Flavoured Potato Chips	537	6.7	51.9	32.9	2.9		2.3	582	4	160c 262 300 306 330 392 621 635	27		9400566010160
 Aldi Specially Selected Balsamic Vinegar Of Moderna Pearl Onions	28	0.4	5.3	0.1	4.7	1.8	0.2	30	2	202 223 224	50		4088600571850
-Balsamic vibegar	137	0.5	29	0.5	28	0.5	0.1	32	2		15	1	25441185
+Balsamic vibegar	137	0.5	29	0.5	28	0.5	0.1	32	2		15	1	25441185	tbsp:15
 Moro Balsamic Vinegar of Modena	16	0.2	3	0.1	2.8	0.5	0.1	1	4	150d 220	100		9310175700553
 Tesco Aged Balsamic Vinegar of Modena	227	0.5	51.4	0	51.4		0	40	2				03235997
 Waitrose Aceto balsamico di Modena IGP Invecchiato	313	1.9	76	0	72	0.7	0	40	2	220			5000169008973
@@ -465,14 +465,14 @@ Gocce Crème balsamique au citron	200	0	53.3	0	46.7	0	0	0	-				8033378347950
 Great Value Vinaigrette Balsamique	167	0.7	13.3	13.3	6.7	0	2	900	-				0628915365900
 Healthy Choice Honey Balsamic Chicken	75	6.8	10	0.9	3.2	2.1	0.2	175	-				0072655001923
 Irrésistibles Vinaigre balsamique de Modème	200	0.7	46.7	0	46.7		0		2				0059749961592
-J&W Farms Beet Balsamic Dip	233	3.3	6.7	23.3	3.3	3.3	0	217	-		30		0990312285663
+J&W Farms Beet Balsamic Dip	233	3.3	6.7	23.3	3.3	3.3	0	217	-		30		0990312285663	tbsp:15
 Krinos Balsamic vinegar	100	0	26.7	0	26.7	0.5	0	0	2				0055498647909
 La Belle Excuse White Balsamic Vinegar	200	0	46.7	0	46.7		0	0	2				0888070000409
 Monari Federzoni Vinaigre balsamique	15	0.1	4	0	4		0	0	2				0672642000511
 Oleificio Toscano Morettini Aceto Balsamico di Modena I.G.T	95	0.1	19	0	19	0.5	0	296	-				8002658000779
 Pastene Vinaigre balsamique	67	0	13.3	0	13.3	0	0	0	2				0066086140108
 Pepper Mill Modena-style Balsamic Vinaigrette	400	0.4	20	35.6	17.8		5.6	444	-				0620868179672
-Pilaros Sundries Tomatoes In Balsamic Vinegar Brine	75	5	15	0	10	5	0	1200	-		20		0061308310024
+Pilaros Sundries Tomatoes In Balsamic Vinegar Brine	75	5	15	0	10	5	0	1200	-		20		0061308310024	piece:10
 Rasberry white balsamic vinegar	200	0	46.7	0	46.7		0	0	2				0803143000346
 Vinaigre balsamique de Modène	80	0.8	21.6	0	12	0	0	16	2		125	1	0069413188071
 White balsamico	200	0	46.7	0	46.7		0	0	2			1	8033378349954
@@ -484,15 +484,15 @@ Maison Orphée White Balsamic Vinegar	100	0.7	20	0	0		0	0	2				0069593120779
 Balsamic vinegar of Morena	155	1	33	0	32	0	0		2				0057316145338
 Balsamique blanc	200	1.3	46.7	0	46.7	0.5	0		2				0890304020534
 Balsamique vinaigrette	267	0.7	13.3	26.7	6.7		3.3	833	-				0059749924429
-Bangkok Meat Balls Beef Bals	125	12.5	6.2	3.1	0	0	1.2	938	-		16		0834970008304
+Bangkok Meat Balls Beef Bals	125	12.5	6.2	3.1	0	0	1.2	938	-		16		0834970008304	ball:16
 Binaigre balsamique vieilli de californie	133	0	26.7	0	26.7	0	0	0	2				0634039350135
 Bio Balsamique Blanc	133	0	33.3	0	33.3	0	0	20	2				0758763832511
 Chips - Balsamic vinegar & sweet onion	520	6	58	30	2		3	680	-				0060410046777
 Crème avec vinaigre balsamique de Modème	233	0.7	60	0	53.3	0.5	0	0	-				0064445010093
 Crème de vinaigre balsamique	267	0	66.7	0	46.7	0.5	0	67	-				0069413440384
 Deluxe By Lidl Balsamic & Roasted Garlic Salad Dressing	320	0.7	18.7	27.3	16.7	0.7	2		-		15	1	4335619404922
-Dutch Crunch Kettle Cooked Cracked Black Pepper & Balsamic Vinegar	500	8	60	26	2	4	2	600	-		50		0066343165868
-Factor Balsamic Glazed Chicken	146	11.6	15.1	4.3	5.4	1.4	1.2	162	-		370		0628538070038
+Dutch Crunch Kettle Cooked Cracked Black Pepper & Balsamic Vinegar	500	8	60	26	2	4	2	600	-		50		0066343165868	chip:2
+Factor Balsamic Glazed Chicken	146	11.6	15.1	4.3	5.4	1.4	1.2	162	-		370		0628538070038	package:370
 Farm Boy Balsamic Vinaigrette	467	0.7	16.7	43.3	13.3		3.3		-				0808912014159
 Fresh Express Salade balsamique	160	4	13	11	7		1.5	120	-				0071279787091
 Glaze with balsamic vinegar	267	0	66.7	0	53.3	0	0	0	-				0879720000979
@@ -537,19 +537,19 @@ Vogel"s Balsamic & caramelized Onion crackers	514	19	23	36	2.4	18	9	160	-				942
 De Nigris Balsamic Vinegar Of Modena Silver Eagle	100	0	20	0	20	0	0	0	-				0008295618306
 Acetaia Del Casato Bertoni Balsamic White Vinegar	100	0.3	22.3	0	0	0	0	13	-		30	1	8033717841255
 Allessia Balsamic Vinegar Of Modena	100	0	20	0					-		15	1	0061659023314
-Antica Aceta Dodi White balsamic	233	0	53.3	0	53.3	0	0	0	-		15	1	8056040764282
-Antico Ducato Gourmet Balsamic Glaze	194	0	44.4	0	38.9	0	0	111	-		18		8053259240088
+Antica Aceta Dodi White balsamic	233	0	53.3	0	53.3	0	0	0	-		15	1	8056040764282	tbps:15
+Antico Ducato Gourmet Balsamic Glaze	194	0	44.4	0	38.9	0	0	111	-		18		8053259240088	tbps:18
 Avril Gourmet Balsamic Vinegar Of Modena	333	0	80	0					-		15	1	0990310400334
 Belazu Balsamic Sun Dried Tomato	153	3.5	11.2	9.8	9.8	3	0.9		-				5030343838850
 Biora Balsamic Dressing Organic	100	0	8	8	8	0	1.2	16	-		25	1	0628719221105
-Cal&Gary Balsamic Glaze	238	0	56.2	0	56.2	0	0	0	-		16	1	0685666007404
+Cal&Gary Balsamic Glaze	238	0	56.2	0	56.2	0	0	0	-		16	1	0685666007404	squirt:16
 Cal&Gary’s Curated Balsamic Vinegar Of Modena	187	0	40	0	40	0	0	0	-		15	1	0685666007367
 Cheese Boutique Balsamic Vinegar	200	0	40	0	40	0	0	0	-		15	1	0000659000406
 Château Scoudouc Maple Balsamic Glaze	200	0	40	0	40	0	0	500	-		5	1	0011015260617
 Coleman Oil Prickly pear White Balsamic Vinegar	219	0	56.2	0	56.2			12	-		16		0783385771399
-Coleman Olive Oil Bourbon Balsamic Vinegar	281	0	68.8	0	62.5	0	0	12	-		16		0726667024325
-Dodi Balsamic Vinegar	300	0	73.3	0	53.3	0	0	0	-		15	1	8056040764268
-Famiglia Fiorini Balsamic Vinegar Of Modena	200	0	46.7	0	46.7			13	-		15	1	8053259249364
+Coleman Olive Oil Bourbon Balsamic Vinegar	281	0	68.8	0	62.5	0	0	12	-		16		0726667024325	tbsp:16
+Dodi Balsamic Vinegar	300	0	73.3	0	53.3	0	0	0	-		15	1	8056040764268	tbps:15
+Famiglia Fiorini Balsamic Vinegar Of Modena	200	0	46.7	0	46.7			13	-		15	1	8053259249364	tbps:15
 Farm Boy Caramelized Onion and Balsamic Compote	200	0.7	33.3	6.7	26.7	0	0	433	-		15	1	0808912008905
 Farm Boy Glaze With Balsamic Vinegar Of Modena 70%	200	1.3	40	0	33.3	0	0	0	-		15	1	0808912035109
 Farm Boy Rosé With Balsamic Vinegar	67	0	13.3	0	13.3	0	0	33	-		15	1	0808912030944
@@ -558,11 +558,11 @@ Favuzzi Balsamic Vinegar Of Modena	167	1.3	33.3	0	33.3	0	0	13	-		15	1	0832661000
 Favuzzi Vinaigre Balsamic	400	0	86.7	0	80	0	0	47	-		15	1	0832661000606
 Filippo Berio Fig Glaze with Balsamic Vinegar of Modena	190	0.6	45	0	40		0	20	-		5	1	8002210134515
 Fiorfiore Glaze With Balsamic Vinegar Of Modena	233	0.7	53.3	0	46.7	0	0	67	-		15	1	0810097442214
-Folia Balsamique Fraise	177	4	12	13.7	7.4	1.7	1.4	166	-		175		0888048200411
+Folia Balsamique Fraise	177	4	12	13.7	7.4	1.7	1.4	166	-		175		0888048200411	container:175
 Freshprep Balsamic Beet & Pear Salad	217	5.2	11.3	18.6	4.9	3.2	3.5	148	-		345		0090485804708
 Freshprep Balsamic Cream Steelhead	147	7.5	13.6	6.7	4.3	2.1	2.9	136	-		375		0990485803305
 Great Value Balsamic Vinegar	10	0.1	2	0	2				-		15	1	0622235285764
-Hope Blooms Maple Sage Balsamic	300	2.7	6.7	26.7	0	0	3.3	933	-		15	1	0628250346015
+Hope Blooms Maple Sage Balsamic	300	2.7	6.7	26.7	0	0	3.3	933	-		15	1	0628250346015	bottle:15
 Irresistibles Balsamic Vinegar Of Modena	133	0	33.3	0	33.3			13	-		15	1	0059749776424
 Italian Meat Master Balsamic And Fennel Italian Sausage	270	16	1	22	0	0	7	650	-				0627843918752
 Jonathan Garnier Vinaigrette Balsamique & Citron	467	0.3	10	46.7	10	0	3.3	567	-		30		0772643610013
@@ -575,19 +575,19 @@ Longos Balsamic Dressing	367	0.3	13.3	36.7	13.3	0	5	450	-		30	1	0772468028970
 Longo’s Curato Balsamic Glaze	400	0	86.7	0	86.7				-		15	1	0772468026976
 Matheson Balsamic Vinaigrette	233	0.7	13.3	20	10	0	1.7	300	-		30	1	0628176273860
 Oliv Balsamic Vinegar	200	1.3	46.7	0	46.7			13	-		15	1	0089030400186
-Pan Pomegranate Balsamic Vinegar	233	0	53.3	0	53.3	0	0	0	-		15		5201494920156
-Parthena Balsamic Glaze	225	0	50	0	43.8	0		12	-		16		0627843146551
-Parthena Traditional Balsamic	225	0	50	0	43.8	0		12	-		16		0027843146551
-Pepper Mill White Balsamic Dressing	200	0.2	15.6	15.6	13.3	0	2.2	711	-		45	1	0620868179726
-Pepper Mill White Balsamic Lemon	200	0.2	15.6	15.6	13.3	0	2.2	711	-		45	1	0620868179733
-Sartori Balsamic Bellavitano	400	26.7	0	33.3	0		20	633	-		30		0011863126110
+Pan Pomegranate Balsamic Vinegar	233	0	53.3	0	53.3	0	0	0	-		15		5201494920156	m:1
+Parthena Balsamic Glaze	225	0	50	0	43.8	0		12	-		16		0627843146551	tbsp:16
+Parthena Traditional Balsamic	225	0	50	0	43.8	0		12	-		16		0027843146551	tbsp:16
+Pepper Mill White Balsamic Dressing	200	0.2	15.6	15.6	13.3	0	2.2	711	-		45	1	0620868179726	sachet:45
+Pepper Mill White Balsamic Lemon	200	0.2	15.6	15.6	13.3	0	2.2	711	-		45	1	0620868179733	sachet:45
+Sartori Balsamic Bellavitano	400	26.7	0	33.3	0		20	633	-		30		0011863126110	cm cube:10
 Silver Leaf Balsamic Vinaigrette	107	0.7	26.7	0	12.7	0	0	33	-		15		0689698000495
-Simply to go Grilled Balsamic Chicken Garden Salad	78	8.6	3.3	3.7	1.5	1.5	1.5	175	-		269		0402000880208
-Soc. Agr. Acetomodena Balsamic Dressing - Sincero	373	1.3	86.7	0	86.7	0	0		-		15	1	8032781445543
+Simply to go Grilled Balsamic Chicken Garden Salad	78	8.6	3.3	3.7	1.5	1.5	1.5	175	-		269		0402000880208	salad:269
+Soc. Agr. Acetomodena Balsamic Dressing - Sincero	373	1.3	86.7	0	86.7	0	0		-		15	1	8032781445543	spoon:15
 Splendido Balsamic Vinegar	133	0.7	33.3	0	26.7			67	-		15	1	0060123010591
-Tradition Praline Praline Raspberry Balsamic	500	15	45	30	40	5	2.5	0	-		20		0628942225741
-Western family Balsamic Vinegar Of Modena	167	0	40	0	40				-		15	1	0062639343064
-Whole Foods Market Vinaigrette Balsamique au Miel Et A La Moutarde	53	1.2	10.6	1.2	8.2	2.4	1.2	106	-		85		0268986003068
+Tradition Praline Praline Raspberry Balsamic	500	15	45	30	40	5	2.5	0	-		20		0628942225741	praline:2
+Western family Balsamic Vinegar Of Modena	167	0	40	0	40				-		15	1	0062639343064	tbsp:15
+Whole Foods Market Vinaigrette Balsamique au Miel Et A La Moutarde	53	1.2	10.6	1.2	8.2	2.4	1.2	106	-		85		0268986003068	cup:127.4
 Wildly Delicious Black Mission Fig Balsamic Vinegar	133	1.3	33.3	0	26.7	0	0	0	-		15	1	0621787052367
 Zoë Balsamic Glaze	153	1.1	36	0	33.3	2.7	0	107	-		15	1	5213013560217
 Aceto Balsamico	340	0	78.7	0	78.7		0	280	-				8033055601115

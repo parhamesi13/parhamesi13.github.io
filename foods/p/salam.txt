@@ -1,13 +1,13 @@
 Dulano Delikatesní salám	377	21.5	0.5	32	0.5	0	14.1	1600	4	250 300 301			20437022
 Dulano Salami Milano	352	25	0	28	0	0	12	1574	4	250 252 300	100		20096809
-Bellitalia Salami snacksticks	333	26.7	3.3	23.3	3.3	0	8.3	1900	-		30		0180509530236
+Bellitalia Salami snacksticks	333	26.7	3.3	23.3	3.3	0	8.3	1900	-		30		0180509530236	stick:10
 Drake Meats Original Salami	240	16	2	18	0	0	6	1000	-				0771327122446
 Freybe Salami Cervelat Cervelas	333	23.3	0	26.7	0	0	10	1500	-				0064359101573
 Salami poulet	180	12	6	12	2	0	4	800	-				0685958000076
-Schneiders Red Wine Salami	387	22.7	20	24	1.3	2.7	10.7	1120	-		75		0063100285715
+Schneiders Red Wine Salami	387	22.7	20	24	1.3	2.7	10.7	1120	-		75		0063100285715	kit:75
 Greenfield Natural Meat Dry Cured Salami with White Cheddar Cheese, Dry Sweetened Cranberr	297	9.5	24.3	17.6	20.3	1.4	10.8	257	-		74		0063100444051
 Maple Leaf Mild genoa salami	367	26.7	3.3	26.7	0	0	8.3	2033	-				0063100134969
-Hillshire Farm Hard Salami	429	21.4	3.6	35.7	0	0	12.5	1643	4	251 320 321 330	28		0044500201703
+Hillshire Farm Hard Salami	429	21.4	3.6	35.7	0	0	12.5	1643	4	251 320 321 330	28		0044500201703	slice:5.6
 THE deli Spanish Dry Cured Spicy Pork (Chorizo Salami)	366	21	4.7	29	2.4		9.8	1440	4	1400 250 252 301			4088600046518
 El Pozo Spanische Fuetec Iberico Salami	430	25.5	4	35.5	3		12.4	1600	4				8410843105152
 Crosta Mollica Salami Napoli	274	10	35	9.7	1.6	3.3	3.5	708	4	250 301	206		5061064100148
@@ -20,7 +20,7 @@ Aldi Deli slized Genoa salami	317	19.4	1.8	24.7	1.8	0	8.8	1305	4	250 392	57		409
 Columbus Craft Meats Calabrese Salame	321	21.4	3.6	28.6	3.6	0.3	10.7	1643	4	250	28		0073007106037
 Columbus Craft Meats Italian Dry Salame	357	25	7.1	25	3.6	0	8.9	1214	3	250 251	28		0073007101162
 Olli Salumeria Classic american salame	357	28.6	0	25	0	0	8.9	1536	4		28		0813039020143
-Jack Link's Uncured Hard Salami & Pepper Jack	349	20.9	2.3	30.2	0	0	14	1023	-		43		0017082888594
+Jack Link's Uncured Hard Salami & Pepper Jack	349	20.9	2.3	30.2	0	0	14	1023	-		43		0017082888594	package:43
 Saletti Mini-Salami	471	24	1	41	1		17		-				4061464930643
 Italia Salami Cacciatorini sticks	367	23.3	6.7	23.3	3.3		10	1233		250 251			0697492100518
 Heidelberg foods Hungarian Salami	390	20	2	33	1	0	12	1420	4	250	55		0840545011150
@@ -28,21 +28,21 @@ Armstrong Combo - Mozzarella and Salami	381	19	0	33.3	0	0	11.9	1476	4		45		00611
 Cappola Salametti trio	370	27	6	27	3	2		1900	4	1104 250 316 428 460			0063100435936
 Compliments Peppercorn salami	389	24.1	1.9	31.5	0	0	11.1	1222	4	250	54		0068820136231
 Fantino et Mondello Salami sec Marc de Champagne	350	28	4	25					3	250 316			0629002072275
-Mastro Salami genoa	333	26.7	0	26.7			8.3	1900	-		30		0060085051908
+Mastro Salami genoa	333	26.7	0	26.7			8.3	1900	-		30		0060085051908	slice:7.5
 Fantino & Mondello Vino Rosso Salametti	350	28	4	25	4	1	8	1800	-		100		0629002072268
 Mastro Genoa Salami Hot	333	26.7	0	26.7	0		10	1900	-				0060085052073
-Faction & Mondello Pink Pepper Dry Salami Pepe Rosa	400	26.7	3.3	30	3.3	0	10	1467	-		30		0629002072305
-Freybe Hungarian Salami	100	7	1	8	0	0	3	480	-		30		0064359106868
-Gusta Salami Flavoured Veggie Slices	226	29	12.9	4.8	0	3.2	0.6	677	-		31		0627552109106
+Faction & Mondello Pink Pepper Dry Salami Pepe Rosa	400	26.7	3.3	30	3.3	0	10	1467	-		30		0629002072305	tranche:2.5
+Freybe Hungarian Salami	100	7	1	8	0	0	3	480	-		30		0064359106868	slice:6
+Gusta Salami Flavoured Veggie Slices	226	29	12.9	4.8	0	3.2	0.6	677	-		31		0627552109106	slice:10.3
 Mastro Calabrese Salami	110	8	0	8	0		3	570	-				0060085052080
 Mastro Salami With Prosciutto	300	30	0	16.7	0		6.7	2000	-				0060085052134
 Noah Martin's German salami allemand	390	21	2	33	1	0	12	1480	-		55		0840545011013
 President's Choice Salami vieille forêt	382	25.5	0	30.9	0		10.9	1309	-				0060383156305
 Salami	250	13	4	20	0	0	7	880	4	250 262 316 326			0060383038113
-Selection Sliced Meat Trio, Salami, Pepperoni, Smoked Ham	200	14.5	3.6	14.5	1.8		5.5	782	-		55		0059749968867
-Piller's Hungarian Salami	297	24.1	1.9	29.6			13	1630	-		54		0069401003669
+Selection Sliced Meat Trio, Salami, Pepperoni, Smoked Ham	200	14.5	3.6	14.5	1.8		5.5	782	-		55		0059749968867	assorted slice:9.2
+Piller's Hungarian Salami	297	24.1	1.9	29.6			13	1630	-		54		0069401003669	slice:9
 Compliments Cervelat Salami	407	22.2	1.9	35.2			13	1222	-		54		0068820136217
-Fantino & Mondello Genoa Salami de Gênes	403	22.4	22.4	26.9	1.5	1.5	11.9	1194	-		67		0629002195196
+Fantino & Mondello Genoa Salami de Gênes	403	22.4	22.4	26.9	1.5	1.5	11.9	1194	-		67		0629002195196	container:67
 German Salami	340	26	2	25	1		9	1900	-				0060085208180
 Hot Genoa Salami	367	26.7	0	26.7	0	0	11.7	1433	-				0627907061554
 Salametti Salami	350	27	2	26	1	0	10	1900	-				0060085208081
@@ -50,80 +50,80 @@ Signatures Salami trio	367	23.3	3.3	30	0	0	10	1600	-				0064359106325
 Salametti calabrese	333	30	6.7	23.3	3.3	3.3	8.3	1667	-				0629002070417
 Salami Genoa	200	30	3.3	5	0	0	1.7	1567	-				13749996
 Dulano Smoked Salami	356	20.2	1	30	0.9		12	1500	4	250 301			4056489115151
-Sainsbury's taste THE DIFFERENCE Prosciutto Cotto Ham, Napoli Salami & Chorizo Wood-Fired 	249	12.5	30.7	8.1	3	1.7	3.2	563	4	160c 250 252 300 301 316 392 414 570	226		00256513
+Sainsbury's taste THE DIFFERENCE Prosciutto Cotto Ham, Napoli Salami & Chorizo Wood-Fired 	249	12.5	30.7	8.1	3	1.7	3.2	563	4	160c 250 252 300 301 316 392 414 570	226		00256513	half pizza:226
 Tesco German Salami	287	22.3	2.3	21.1	0.6	0.4		1420	4	250 300 316	31		5000358553765
 M&S Collection Wood Fired Pizza Ultra Thin Italian Fennel Salami & Red Onion	241	11.2	25.6	10.2	2.8	0.9	3.9	572	4	250 252 301	170		29408405
 Appleton farms Spicy Italian Dry Salami	357	28.6	3.6	25	0		10.7	1286	4	250 316			4099100130720
 Columbus Italian Dry Salame	357	25	7.1	25	3.6	0	8.9	1214	3	250 251	28		0073007101957
 Dulano Delikatess Paprika-Salami	306	19	1	25	0.9		10	1300	4	250 301			20339562
-GO Snax Hard salami, mild cheddar cheese, chocolatey caramels, almonds	443	18	14.8	34.4	11.5	0	16.4	918	4	160b 202 235 250 320 321 322 330 460	61		0649632002114
-Gallo Salame Pepperoni	423	21.4	0	35.7	0	0	12.5	1750	4	160c 250 251 392	28		0044500073195
+GO Snax Hard salami, mild cheddar cheese, chocolatey caramels, almonds	443	18	14.8	34.4	11.5	0	16.4	918	4	160b 202 235 250 320 321 322 330 460	61		0649632002114	pack:61
+Gallo Salame Pepperoni	423	21.4	0	35.7	0	0	12.5	1750	4	160c 250 251 392	28		0044500073195	slice:3.1
 Olli Salumeria Sopressata Garlic & Pepper Salami with Cheddar and Artisanal Crackers	370	22.8	15.8	22.8	0	0	10.5	965	4	160b	57		0813039022062
 Oscar Mayer Cotto Salami	179	14.3	3.6	14.3	3.6		5.4	929	4	250 262 281	28		0044700009895
 Boar's Head Genoa Salame	388	28.2	3.5	28.2			10.6	1693	4	251	28		0042421160574
-Columbus Craft Meats Charcuterie Snack Tray Genoa Salame, Fontina Cheese & Rosemary	412	21.2	34.1	18.8	2.4	1.2	8.2	988	4	250 251	85		0073007864760
-Sara Lee Foods Italian Dry Salame - Light	250	25	3.6	14.3	3.6	0	5.4	1786	4	250 251	28		0044500003864
+Columbus Craft Meats Charcuterie Snack Tray Genoa Salame, Fontina Cheese & Rosemary	412	21.2	34.1	18.8	2.4	1.2	8.2	988	4	250 251	85		0073007864760	package:85
+Sara Lee Foods Italian Dry Salame - Light	250	25	3.6	14.3	3.6	0	5.4	1786	4	250 251	28		0044500003864	slice:4.7
 Trader Joe's Sliced Calabrese Uncured Salami	321	25	0	25	0	0	8.9	1643			28		00818643
 Veroni Pepper Salame	357	28.6	3.6	25	0	0	8.9	1750	-				0850033619058
 Brooklyn Cured Smoked Beef Salami	143	21.4	0	5.4	0	0	0	1140	4	392	28		0095225849404
-Simms Hard Salami	393	21.4	3.6	32.1	3.6	0	12.5	1786		250 320 321	28		4099100083743
-Bell Salami Naturalne	442	17	3.1	40	1		17	1456	-		3		5901752579279
+Simms Hard Salami	393	21.4	3.6	32.1	3.6	0	12.5	1786		250 320 321	28		4099100083743	slice:4.7
+Bell Salami Naturalne	442	17	3.1	40	1		17	1456	-		3		5901752579279	slice:2.7
 Busseto Foods Italian Dry Salami	100	8	1	7	0		2.5	200	4	250 251	28		0038101009639
 Creminelli Salami Minis	258	25.8	3.2	14.5	0	0	4.8	1161	4		31		0810014150017
-Fiorucci Hard Salami Panino	353	21.2	2.4	30.6	0	0	14.1	1106	4	250	42		0017869807015
-Hillshire Genoa Salame	397	20.5	15.4	28.2	0	1.3	11.5	1192	4	392	78		0044500201819
-Trader Joe's Uncured Applewood Smoked Salami	500	35.7	3.6	39.3			14.3	1929	4	270	28		00591522
+Fiorucci Hard Salami Panino	353	21.2	2.4	30.6	0	0	14.1	1106	4	250	42		0017869807015	piece:21.2
+Hillshire Genoa Salame	397	20.5	15.4	28.2	0	1.3	11.5	1192	4	392	78		0044500201819	package:78
+Trader Joe's Uncured Applewood Smoked Salami	500	35.7	3.6	39.3			14.3	1929	4	270	28		00591522	slice:4.7
 Applegate Naturals Applegate natural uncured genoa salami trio	357	25	3.6	28.6	0	0	10.7	1524	4	428	28		0025317668569
-Gallo Italian Dry Salame	357	25	3.6	28.6	0	0	10.7	1786	4	250 251	28		0044500001259
+Gallo Italian Dry Salame	357	25	3.6	28.6	0	0	10.7	1786	4	250 251	28		0044500001259	slice:5.6
 Pizza 'Ah (Aldi) Pizza’ah Salami	250	11	28	10	3.8		4.2	511	-		350		4061463586452
-Publix Deli Herbs-Coated Salami	321	28.6	0	21.4			7.1	1857	4		28		0041415171800
+Publix Deli Herbs-Coated Salami	321	28.6	0	21.4			7.1	1857	4		28		0041415171800	slice:9.3
 Trader Joe's IPA Beer Uncured Salami Bites	393	25	3.6	28.6	0	0	10.7	1679	-		28		00856294
 Columbus Sopressata Salame	321	21.4	3.6	25	0	0	8.9	1571	-				0073007001196
 Gusto Sopressata Black Peppercorn Salami	393	28.6	0	28.6			10.7	1643	-		28		0813039020419
 Molinari San francisco italian dry salamistick molded paper wrapped	393	21.4	3.6	28.6	3.6	0	10.7	1500	-				0762815001671
 Uncured hard salami	357	21.4	3.6	32.1	0		10.7	1607	-				0017869777424
-Sainsbury's Milano Salami	386	24.5	5.5	29.5			10.7	3510	-		5		00497145
-Smoked Ham & Cotto Salami Sub Kit	140	14	3.5	7	1.8		1.8	1319	4	211 250 262 281 322	57		0044700031728
+Sainsbury's Milano Salami	386	24.5	5.5	29.5			10.7	3510	-		5		00497145	slice:5.3
+Smoked Ham & Cotto Salami Sub Kit	140	14	3.5	7	1.8		1.8	1319	4	211 250 262 281 322	57		0044700031728	slice:14.2
 Uncured Salame Milano	357	21.4	0	32.1	0	0	10.7	1633	4		28		0017869782275
 Brooklyn Cured Uncured Pork Salami with Belgian Ale & Lemon Zest	286	25	0	17.9	0	0	7.1	1321	-				0748528767486
 Busseto Spicy Dry Salami	353	28.2	3.5	24.7	0	0	8.8	1270	-		28		0038101010093
 Clever Puten Salami	368	28	1	28	0.5		15	16916	-		20		9010437054669
 Freybe Salami	370	24	3	28		1			-		100		0064359108596
 Jack Link's Uncured Hard Salami & Colby Jack	372	20.9	1.2	32.6			14	1047	-		43		0017082888617
-Well done Salamini Classic	480	30	1.8	39	0.7		16	1120	-		80		2098766024352
+Well done Salamini Classic	480	30	1.8	39	0.7		16	1120	-		80		2098766024352	pack:80
 Grand Brianza Salami di prosciutto	268	32	0.5	16	0.5		5.7		-		100		06299836
 Qualitäts Metzgerei Wilhelm Brandenburg Delikatess Fuet Salami luftgetrocknet	454	30	2.5	36	2.1	0	13	3	-		30		4070308027227
 Volpi Fontina Cheese and Genoa Salami	423	21.2	1.8	35.3				1393	-		57		0765171235926
 Salami à l'ail	343	18.6	0.3	29.5	0.2	0.9	12.1	2800	-		100		00100148
-Crosta & Mollica Pizzeria Stromboli Spicy Salami Calabrese & Ventricina	263	11.9	29.4	10.5	2.3	1.5	4.2	599	4	250 252 300	224		5060198643866
+Crosta & Mollica Pizzeria Stromboli Spicy Salami Calabrese & Ventricina	263	11.9	29.4	10.5	2.3	1.5	4.2	599	4	250 252 300	224		5060198643866	pizza:447
 Pizz‘Ah Pizza salami	243	9.7	31	8.3	3.7	3.1	3.2	440	4	250 316 392	350		4061458048125
-Deluxe Spicy Schiacciata Salami & Buffalo Mozzarella Woodfired Soughdough	245	12.6	27.1	9	2.9	2.7	4.7	421	4	170 250 252 300 301 330	155		4335619071452
+Deluxe Spicy Schiacciata Salami & Buffalo Mozzarella Woodfired Soughdough	245	12.6	27.1	9	2.9	2.7	4.7	421	4	170 250 252 300 301 330	155		4335619071452	pizza:465
 Co Op Salami Milano	385	27	0	31	0	0	12	1748	3	250 252 301			5000128892940
 Italian Milano Salami	360	23	1.2	29	0.5		11	1600	4	252 301			4088600045689
 Waitrose Wood-fired Spicy Calabrian Salami Pizza	244	12	27.6	9.1	2.5	1.8	4	418	-		245		5000169657232
-Specially Selected Spicy Salami And Chilli Jam Pizza	261	10.7	33.5	8.6	5.9	3.4	2.8	472	4	160c 250 252 301 330	190		4061462524264
+Specially Selected Spicy Salami And Chilli Jam Pizza	261	10.7	33.5	8.6	5.9	3.4	2.8	472	4	160c 250 252 301 330	190		4061462524264	pizza:190
 Dulano Edel Salami Rind	316	21.5	1	25	0.5		11	1440	4	250 301			4056489182627
 By sainsbury's German Salami Slices	310	20	1	25	1	0.5	10	1520					01227901
-Tesco Italian Salami	370	24.5	0.5	30	0.5		10.6	1652	4	250 252 301	100		5051277822609
-Primo Taglio Genoa salame	353	21.2	3.5	28.2	0	0	10.6	1517	4	250 251 392	28		0021130153138
+Tesco Italian Salami	370	24.5	0.5	30	0.5		10.6	1652	4	250 252 301	100		5051277822609	slice:8
+Primo Taglio Genoa salame	353	21.2	3.5	28.2	0	0	10.6	1517	4	250 251 392	28		0021130153138	slice:7.1
 Mama Cozzi's Artisan Style Crust Pizza - Salami & Basil Pesto	244	9.8	24.4	11.4	1.6	0.8	4.1	650	4	160a 160b 202 250 251 301 320 321 330 415 460	123		4099100210460
 Wiltmann Salami Classic Light	266	21.2	1	19.5	1	0	8	1400	4	250 301			4001956218316
 Primo Pepperoni Hot Salami	390	21.7	1	34	1		15.3	1390	4	250 316 451			9311594018632
 Creminelli Fine Meats Uncured Italian Salami with Manchego Cheese	387	25.8	0	32.3	0	0	17.7	1100	4		62		0850732006340
 Applegate Organics Uncured Genoa Salami	357	25	3.6	25	0	0	10.7	1500	4		28		0025317656009
-Cheese Heads Low Moisture Part Skim Mozzarella Cheese & Beef Salami Sticks	178	8.9	0	15.6			6.7	644	4	250	45		0041716910085
+Cheese Heads Low Moisture Part Skim Mozzarella Cheese & Beef Salami Sticks	178	8.9	0	15.6			6.7	644	4	250	45		0041716910085	piece:22.5
 Gusto Mild Genoa Salami	393	28.6	0	28.6			10.7	1640	4		28		0813039020426
-Hillshire Snacking Wine-Infused Salame	397	20.5	16.7	28.2	1.3	1.3	11.5	1167	4	392	78		0044500064803
-Private Selection (Kroger) Calabrese salami & marinated peppers thin crust pizza	285	12.3	27.7	13.8	3.1	1.5	5.4	646	4	1105 160c 250 260 330	130		0011110036704
-Publix Deli Hard Salami Panino Fingers	353	20	1.8	28.8	0	0	14.1	1118	4		170		0041415172807
+Hillshire Snacking Wine-Infused Salame	397	20.5	16.7	28.2	1.3	1.3	11.5	1167	4	392	78		0044500064803	package:78
+Private Selection (Kroger) Calabrese salami & marinated peppers thin crust pizza	285	12.3	27.7	13.8	3.1	1.5	5.4	646	4	1105 160c 250 260 330	130		0011110036704	pizza:520
+Publix Deli Hard Salami Panino Fingers	353	20	1.8	28.8	0	0	14.1	1118	4		170		0041415172807	package:170
 Appleton Farms Bite Size Dry Salami	357	28.6	0	28.6	0	0	8.9	1571	4	250 316	28		4099100130690
 Renegade Foods Artisan Vegan Salami Smoky Soppressata	211	29.8	10.5	6.1	1.8	1.8	0	789	4	160d 270 422	57		0860004822615
-Tesco Reduced fat salami	285	27.1	0.5	19.4	0.5	0	6.7	1720	4	250 252 301	16		5057545809532
+Tesco Reduced fat salami	285	27.1	0.5	19.4	0.5	0	6.7	1720	4	250 252 301	16		5057545809532	slice:8
 APPLETON farms Gourmet Deli Selection Prosciutto • Pepper Salami • Hot Calabrese	286	28.6	0	25	0	0	10.7	1714	4	250 251 316			4099100038149
 Applegate Genoa Salami	357	25	3.6	28.6	0		10.7	1500	4				0025317160766
-Boar's Head Uncured hard salami	393	21.4	3.6	32.1	3.6		12.5	1679	4		28		0042421162356
+Boar's Head Uncured hard salami	393	21.4	3.6	32.1	3.6		12.5	1679	4		28		0042421162356	slice:2.3
 Busseto Foods Dry Salami Nuggets	357	28.6	0	25			8.9	1393	4	250 316	28		0038101001534
-Colameco's Salami Classico Sliced Uncured Salami Trio	318	27.1	2.4	22.4	0	0	9.4	1588	4	428	85		0051900400957
+Colameco's Salami Classico Sliced Uncured Salami Trio	318	27.1	2.4	22.4	0	0	9.4	1588	4	428	85		0051900400957	slice:5.7
 Daniele Paper wrapped salame portofino chub	357	21.4	0	28.6			10.7	2110	4	250 251 316	28		0736436303483
 Good & Gather Uncured Sliced Genoa Salami	357	21.4	3.6	28.6	0	0	10.7	1536	4		28		0085239552353
 Oscar Mayer Hard Salami	370	25.9	3.7	29.6	0		11.1	1889	4	251 392			0044700010907
@@ -134,39 +134,39 @@ Renegade Foods Artisan Vegan Salami Sweet Toscana	211	28.1	21.1	6.1	3.5	1.8		100
 Signature Select Genoa Salami	357	28.6	3.6	25	0	0	8.9	1357	4	250			0021130144815
 Specially Selected Cocktail Salami Honey & Bourbon	400	26.7	6.7	30	3.3	0	11.7	1400	4	250	30		4061463818355
 Trader Joe's Sliced peppered uncured salami	357	28.6	0	25	0	0	8.9	1714	3		28		00818636
-Trader Joe's Uncured salami snacker	353	24.7	1.2	29.4	0	0	10.6	1153	4		85		00808651
+Trader Joe's Uncured salami snacker	353	24.7	1.2	29.4	0	0	10.6	1153	4		85		00808651	container:85
 Appleton Farms Original Italian Dry Salami	357	24.7	3.5	28.2			14.1	1693	4	250 251	28		4099100130713
 Appleton Farms Spicy Bite Size Dry Salami	393	24.7	3.5	28.2	0	0	10.6	1411	4	202 211 330 331 950 955	28		4099100130706
-Boar's Head Genoa Salami	339	21.4	1.8	26.8	0	0	8.9	1554	4	251 320 321 330	56		0042421500158
+Boar's Head Genoa Salami	339	21.4	1.8	26.8	0	0	8.9	1554	4	251 320 321 330	56		0042421500158	slice:5.6
 Boar's Head Salame With White Wine	357	21.4	0	28.6			8.9		4		28		0042421160734
-Bridgford Italian Salami	429	21.4	0	39.3	0		14.3	1786	4	250 316 320 321 330	28		0047500006446
-Busseto Bite Size Salami & Provolone Cheese	365	25.9	3.5	27.1	0	1.2	14.1	1059	4	250 316	85		0038101088207
+Bridgford Italian Salami	429	21.4	0	39.3	0		14.3	1786	4	250 316 320 321 330	28		0047500006446	slice:4
+Busseto Bite Size Salami & Provolone Cheese	365	25.9	3.5	27.1	0	1.2	14.1	1059	4	250 316	85		0038101088207	container:85
 Busseto foods Dry salami	357	28.6	3.6	25	0		8.9	1429	4	250 251	28		0038101009660
 Citterio Genoa Salame Provolone Cheese	389	27.8	1.9	29.6			15.7	1110	4		54		0035032756038
-Citterio Premium Italian-Style Salame Sticks	250	28.6	1.8	14.3			4.5	1520	4		56		0035032675025
+Citterio Premium Italian-Style Salame Sticks	250	28.6	1.8	14.3			4.5	1520	4		56		0035032675025	package:56
 Columbus Peppered Salame	321	21.4	7.1	25	3.6	0	8.9	1607	3	250 251	28		0073007107171
-Fiorucci Panino antipasti hard salami	353	20	2.4	29.4	0	0	14.1	424	4	250	85		0017869804465
+Fiorucci Panino antipasti hard salami	353	20	2.4	29.4	0	0	14.1	424	4	250	85		0017869804465	piece:21.2
 Fiorucci Uncured hard salami	357	21.4	0	28.6	0		10.7	1714	-				0017869782268
-Gallo Salame Italian Dry Salame Deli Thin Sliced	357	25	3.6	28.6	1.8	0	10.7	1786	3	250 251	28		0044500073171
-Great Value Hard Salami	393	21.4	3.6	35.7	3.6	0	10.7	1607	4	250 320 321 330	28		0078742126982
+Gallo Salame Italian Dry Salame Deli Thin Sliced	357	25	3.6	28.6	1.8	0	10.7	1786	3	250 251	28		0044500073171	slice:5.6
+Great Value Hard Salami	393	21.4	3.6	35.7	3.6	0	10.7	1607	4	250 320 321 330	28		0078742126982	slice:7
 Gusto Calabrese Spicy Salami	393	28.6	0	28.6	0	0	10.7	1643	4		28		0813039020396
 Italiamo Salami selection	366	24	0	30	0	0	12	1600	-				4056489204251
 Lackmann Salami Braunschwejgskaja	386	26	1	31			13	1338	-		100		4250370504585
-Margherita Hard Salami	393	21.4	3.6	32.1	3.6	0	12.5	1786	4	250 320 321 330	28		0038616900018
-Private Selection Hard Salami	429	17.9	2.5	35.7			14.3	1750	4	250 320 321 330	28		0011110602770
+Margherita Hard Salami	393	21.4	3.6	32.1	3.6	0	12.5	1786	4	250 320 321 330	28		0038616900018	slice:4.7
+Private Selection Hard Salami	429	17.9	2.5	35.7			14.3	1750	4	250 320 321 330	28		0011110602770	slice:7
 Trader Joe's Protein Palette with Italian Dry Pepper Coated Uncured Salami,	470	31	18	31	1	10	5	910	4		100		00682251
 Boar's Head Hard Salami	393	21.4	3.6	32.1	0	0	12.5	1536	4	250 320 321 330	28		0042421500028
 Columbus Genoa Salame	321	21.4	3.6	25	0	0	8.9	1607	4	250 251	28		0073007107836
-Colun Queso Crema Salame Y Morrón Untable Tradicional	238	16	4.2	17.5	0.5		11.2		4	160b 202 234 251 330	15		7802920465104
-Gallo salame Gallo all natural italian dry uncured salame	161	10	10	9	3.6		3	500	4	392	28		0044500077148
-Hormel Natural choice, uncured hard salami	393	21.4	0	35.7	0	0	14.3	1607	4		28		0037600735803
+Colun Queso Crema Salame Y Morrón Untable Tradicional	238	16	4.2	17.5	0.5		11.2		4	160b 202 234 251 330	15		7802920465104	tsp:15
+Gallo salame Gallo all natural italian dry uncured salame	161	10	10	9	3.6		3	500	4	392	28		0044500077148	slice:5.6
+Hormel Natural choice, uncured hard salami	393	21.4	0	35.7	0	0	14.3	1607	4		28		0037600735803	slice:7
 Private Selection Spicy Salami, ‘Nduja Sausage & Burrata Pizza	270	12.6	25.2	13.2	0.6	2.5	6.3	547	4	250 330 392	159		0011110136879
 Busseto Foods Sopressata Dry Salami	393	28.6	0	28.6	0	0	10.7	1714	4	250 316	28		0038101001893
 Margherita Hard Salami Slices	393	21.4	3.6	32.1	3.6		12.5	1790	4	250 320 321	28		0027815411005
 Private Selection Deli Sliced Genoa Salami	375	17.9	3.6	32.1	3.6	0	12.5	1554	4	250 320 321 330	56		0011110071743
-Tesco Italian Milano Salami	367	27	0.5	28.5	0.5		10	1600	4	250 252 301	15		5052909459248
-Armour Hard Salami Thick Cut	429	21.4	3.6	39.3	3.6	0	12.5	1714	4	250 320 321 330	28		0027815020719
-Columbus Fiore Secchi Salame	393	25	7.1	28.6	0	0	10.7	1610		250 251	28		0073007378885
+Tesco Italian Milano Salami	367	27	0.5	28.5	0.5		10	1600	4	250 252 301	15		5052909459248	slice:5
+Armour Hard Salami Thick Cut	429	21.4	3.6	39.3	3.6	0	12.5	1714	4	250 320 321 330	28		0027815020719	piece:4.7
+Columbus Fiore Secchi Salame	393	25	7.1	28.6	0	0	10.7	1610		250 251	28		0073007378885	piece:28
 Deluxe By Lidl Salami, ‘Nduja & Red Pepper With Hot Honey Drizzle Wood Fired Pizza	260	8.5	33.2	10.1	3.5	1.3	3.7	441	4	250 252 300 301 330 392	137		4335619027367
 Dulano Salami	306	19	1	25	0.9		10	1300	4	250 301			20097271
 Fiorucci Mild Salami & Aged Cheddar	357	21.4	0	32.1	0	0	10.7	1607		270			0017869883316
@@ -174,7 +174,7 @@ Good & Gather Uncured Hard Salami	433	23.3	3.3	33.3	0	0	11.7	1867	4	414	30		0085
 Harry & David Dry Salami	100	8	1	7	0	0	2.5	400	-				0780994831513
 Oscar Mayer Turkey cotto salami	50	4	1	3.5	0		1	240	-				0071871546676
 Priano Salame Italiano	329	30.4	0	23.2	0		8.9	1732	4	250			4099100124781
-Private Selection Old World Hard Salami Cracker Cut	429	21.4	3.6	35.7	3.6	0	12.5	1714	-		28		0011110626875
+Private Selection Old World Hard Salami Cracker Cut	429	21.4	3.6	35.7	3.6	0	12.5	1714	-		28		0011110626875	slice:4.7
 Tesco Prosciutto Crudo & Salami Platter	217	27.5	0.3	11.7	0.3	0	4.1	4040					5057545827826
 Applegate Uncured Genoa Salami	357	25	3.6	28.6	0	0	10.7	1500	4		28		0025317856003
 Applegate Uncured Peppered Genoa Salami	357	28.6	0	25	0	0	10.7	1714	4	428	28		0025317128452
@@ -185,37 +185,37 @@ Columbus Calabrese Salame	321	21.4	7.1	21.4	3.6	0	7.1	1640	-		28		0073007101940
 Dietz & Watson Genoa Salami	321	21.4	3.6	25	3.6	0	8.9	1321	4	250 316 392			0031506339097
 Dietz & Watson Vino Rosso Italian Dry Salami	286	25	0	21.4	0	0	7.1	1143	-		28		0031506950148
 Eckrich Sliced hard salami	393	21.4	3.6	35.7	0	0	14.3	1714	-				0027815179875
-Fiorucci Hard Salami & Pepper Jack Panino	353	21.2	2.4	30.6	0	0	14.1	424	4	250	42		0017869807039
+Fiorucci Hard Salami & Pepper Jack Panino	353	21.2	2.4	30.6	0	0	14.1	424	4	250	42		0017869807039	piece:21.2
 Good & Gather Signature Italian Uncured Soppressata Salami	357	28.6	3.6	25	0		8.9	1750	-				0085239294062
 Highland beef Beef salami Slices	353	17.6	0	29.4	0	0	11.8	1293	4	250	34		0031935001855
-Hillshire Snacking Hot Calabrese Salame	397	20.5	16.7	26.9	2.6	0	12.8	1256	4	392	78		0044500064797
-Kramer Farms HARD-BOILED PEELED EGG, GENOA SALAMI and PEPPER JACK CHEESE	292	18	2	20	0	0	8	930	4	211 330	89		0754102000733
+Hillshire Snacking Hot Calabrese Salame	397	20.5	16.7	26.9	2.6	0	12.8	1256	4	392	78		0044500064797	package:78
+Kramer Farms HARD-BOILED PEELED EGG, GENOA SALAMI and PEPPER JACK CHEESE	292	18	2	20	0	0	8	930	4	211 330	89		0754102000733	package:89
 Margherita Genoa Salami	393	21.4	3.6	32.1	1.8	0	10.7	1607	-				0038616300382
 Marketside Peppered Salami Cracker Cut	321	25	0	25	0	0	10.7	1714	4	250 316 428	28		0194346373802
 Murray's Sopressata salami	393	28.6	0	28.6			10.7	5480	-		28		0817944010749
 Negroni Salami milano	357	24	0	29	0		11	1520	-				8028257005199
-Private Selection Genoa Salami & Provolone	321	26.8	0	25			12.5	893	-		56		0011110201164
+Private Selection Genoa Salami & Provolone	321	26.8	0	25			12.5	893	-		56		0011110201164	roll:28
 Rob Salamida Original state fair spiedie sauce and marinade	167	0	3.3	16.7			3.3	1270	4	621	15	1	0033481000061
-Taste Of Inspirations Cracker Cuts Genoa Salami	393	19.6	3.6	33.9	1.8	0	12.5	1700	4	250 320 321 330	56		0725439803571
+Taste Of Inspirations Cracker Cuts Genoa Salami	393	19.6	3.6	33.9	1.8	0	12.5	1700	4	250 320 321 330	56		0725439803571	slice:4.7
 Colameco's Uncured Salami	321	21.4	0	25	0		7.1	1560	4		28		0616973007078
 Columbus Finocchiona fennel salame	357	25	0	25	0	0	8.9	1464	3	250 251 392	28		0073007108123
 Genoa salame nuggets	393	28.6	3.6	32.1	0	0	10.7	1661	4		28		0765171305926
 Salami Super Especial Induveca 2Lib	214	14.3	3.6	16.1	0	0	5.4	889	4	250 316	56		0786119000093
-Sara Lee Foods Italian Dry Uncured Salame	393	25	7.1	28.6	3.6	0	10.7	1597	4	392	28		0044500073492
-The Hain Celestial Group Veggie Salami	154	23.1	9.6	1.9	1.9	1.9	0	692	4	407	52		0060822001111
+Sara Lee Foods Italian Dry Uncured Salame	393	25	7.1	28.6	3.6	0	10.7	1597	4	392	28		0044500073492	slice:5.6
+The Hain Celestial Group Veggie Salami	154	23.1	9.6	1.9	1.9	1.9	0	692	4	407	52		0060822001111	slice:10.4
 Tropical Cheese Industries Cooked Salami Popular	196	14.3	3.6	12.5	0	0	4.5	929	4	129 251 316 621	56		0027568060345
-Artisan Wraps Genoa Salami Around Soft & Silky Fresh Mozzarella	281	18.8	3.1	21.9			10.9	750	4	250 251 316	64		0708531294805
+Artisan Wraps Genoa Salami Around Soft & Silky Fresh Mozzarella	281	18.8	3.1	21.9			10.9	750	4	250 251 316	64		0708531294805	piece:21.3
 Busseto Foods Dry salami gentile	393	28.6	0	28.6			12.5	1786	4	250 316	28		0038101003118
 Busseto Italian dry salami	357	28.6	3.6	25	0	0	8.9	1429	4	250 251	28		0038101008724
 Campofrio Group - America Uncured Hard Salami	357	21.4	0	32.1	0	0	10.7	1633	4		28		0017869777226
-Campofrio Natural Issima, Uncured Hard Salami Panino, Smoke	353	20	2.4	29.4	0	0	14.1	424	4	270	85		0017869874468
+Campofrio Natural Issima, Uncured Hard Salami Panino, Smoke	353	20	2.4	29.4	0	0	14.1	424	4	270	85		0017869874468	piece:21.2
 Cibao Meat Products Jamoneta, Cooked Salami	214	14.3	1.8	16.1	0	0	6.2	804	4	251 316	56		0786119001168
 Cibao Meat Products, Induveca, Smoked Cooked Salami Super Especial	179	16.1	3.6	10.7	0	0	4.5	875	4	250 316	56		0786119000185
 Citterio Genoa salame	357	28.6	0	25	0	0	8.9	1500	4	250 316	28		0035032748040
 Induveca Salami Super Especial	214	16.1	3.6	10.7	0	0	4.5	875	4	251 316	56		0786119000130
-Lunch Mate Hard salami	429	17.9	3.6	35.7	3.6	0	14.3	1714	4	250 320 321 330	28		0041498178109
+Lunch Mate Hard salami	429	17.9	3.6	35.7	3.6	0	14.3	1714	4	250 320 321 330	28		0041498178109	slice:9.3
 Olli salumeria, applewood-smoked salame	357	28.6	0	25	0	0	8.9	1536	4		28		0813039020082
-Publix Deli Pepper-Coated Salami	357	21.4	0	28.6			10.7	1714	4		28		0041415170803
+Publix Deli Pepper-Coated Salami	357	21.4	0	28.6			10.7	1714	4		28		0041415170803	slice:4.7
 Sara Lee Foods Gallo Salame, Italian Dry Salame	464	25	3.6	39.3	3.6	0	14.3	2393	4	250 251	28		0044500002034
 BelGioioso Provolone Cheese & Genoa Salame Snacking Rolls	357	23.8	0	26.2	0	0	14.3	1048					0031142008500
 Columbus Italian Dry Salame Reduced Sodium	357	25	3.6	25	3.6	0	8.9	1214	-		28		0073007395271
@@ -231,12 +231,12 @@ Columbus Italian dry salami	321	21.4	7.1	25	3.6	0	8.9	1643	-				0073007000236
 Cotto Salami	179	14.3	3.6	14.3	3.6		5.4	929	-				0044700009864
 Fiorucci Spicy salami and aged cheddar	393	21.4	0	35.7	0	0	14.3	1571	-				0017869883309
 Fiorucci Uncured Ham Salami	357	21.4	0	32.1	0	0	10.7	1607	-				0017869708411
-Fratelli Beretta Beretta Power Pack Salami Almonds Cheese Crisps	512	32.6	7	39.5	2.3	4.7	11.6	744	4	250	43		0073541749806
+Fratelli Beretta Beretta Power Pack Salami Almonds Cheese Crisps	512	32.6	7	39.5	2.3	4.7	11.6	744	4	250	43		0073541749806	package:43
 Galileo Italian Dry Salame	357	21.4	3.6	28.6	3.6	0	8.9	1750	-				0044500331479
 Genoa Salami, Provolone Cheese & Breadsticks	376	20	24.7	20	1.2		9.4	1106	4	250 251 316			4099100006179
 Hard salami	433	20	0	36.7	0		15	1367	-				4099100083736
 Herbrew National Beef Salami	273	14.3	1.8	23.2	0	0	8.9	1036	4	250 262 316 325	56		0074956182431
-Hillshire Genoa Salami Gouda Cheese Salted Almonds	418	22.8	5.1	32.9	1.3	2.5	11.4	1329	4	250 392 460	79		0044500000160
+Hillshire Genoa Salami Gouda Cheese Salted Almonds	418	22.8	5.1	32.9	1.3	2.5	11.4	1329	4	250 392 460	79		0044500000160	package:79
 Murray's Genoa salami	393	28.6	0	28.6	0	0	10.7	1640	-		28		0817944010695
 Oscar Mayer Beef Cotto Salami	214	14.3	3.6	16.1	0		7.1	821	-				0044700011201
 Publix Peper costed salami	321	28.6	0	25	0	0	10.7	1714	-				0041415168800
@@ -249,9 +249,9 @@ Salutaris Salam de vară	336	18	0.6	29	0.3	8	13		-		50		0000123456784
 Barrel aged high west whiskey uncured italian salami, whiskey	357	28.6	0	25	0	0	8.9	1643	4		28		0853544005235
 Dr. Oetker Ristorante Pizza Pepperoni- Salami	315	14	28	18	7	3.4	7		-		120		00033404
 Genoa salame	321	25	3.6	21.4	3.6	0	7.1	1643	3	250 251	28		0073007002032
-Oktoberfest salami	350	20	0	30	0	0	10	1650	4	250 301 392	20		0041498252618
-Uncured sopressata salami	312	28.1	0	21.9	0	0	7.8	1625	4		32		0037600790376
-7-Eleven Mozzarella Cheese with Hard Salami	326	25.6	2.3	23.3			11.6	1210	-		43		0052548705282
+Oktoberfest salami	350	20	0	30	0	0	10	1650	4	250 301 392	20		0041498252618	slice:4
+Uncured sopressata salami	312	28.1	0	21.9	0	0	7.8	1625	4		32		0037600790376	slice:8
+7-Eleven Mozzarella Cheese with Hard Salami	326	25.6	2.3	23.3			11.6	1210	-		43		0052548705282	stick:43
 Fiorucci Hard Salami, Peach & Mozzarella	282	19	7	19	7	0	9.2	965	-		142		0017869807213
 Ghiotti Salame Milano	389	23.1	0.6	33.1			12	1110	-		35		9421007147030
 Good & Gather Uncured Sliced Italian Dry Salami	429	32.1	3.6	32.1	0	0	10.7	2000	-		28		0085239557631
@@ -259,28 +259,28 @@ Lidl Salami Pork & Venison	506	24.2	0.8	45.1	0.7	0	16.4	1129	-				20535636
 Maestri SPIANATA PICCANTE Dry-Cured Calabrese Salami	357	25	0	28.6	0		10.7	1607	-				0856726007461
 Peperami Smoked pork salami sausage	497	23	2.2	44	2		18	4	-		28		4251097422855
 Roll & Go salami, and provolone	304	26.8	1.8	21.4	0	0	8.9	1250	4	250 316			0073541363224
-Sam's West Uncured Rustico Salami and Cheese	338	22.5	18.3	21.1	2.8	0	8.5	1183	-		71		0193968618476
-Sargento Mighty Bites Uncured Salami & Natural Pepper Jack Cheese	392	16.5	26.6	25.3	7.6	2.5	11.4	797	-		79		0046100358634
+Sam's West Uncured Rustico Salami and Cheese	338	22.5	18.3	21.1	2.8	0	8.5	1183	-		71		0193968618476	package:71
+Sargento Mighty Bites Uncured Salami & Natural Pepper Jack Cheese	392	16.5	26.6	25.3	7.6	2.5	11.4	797	-		79		0046100358634	tray:79
 The Real Cure Black Truffle Salami Sticks	432	24.4	3.2	35.6					-				5060516011636
 True Story Uncured Hard Salame	357	28.6	0	28.6					-		28		0850388002352
-Volpi Genoa Salame	464	21.4	3.6	39.3			14.3	1680	-		28		0765171305551
-Whole Foods Market Organic Black Pepper Salami	433	26.7	0	33.3	0	0	11.7	1900	-		30		0099482547882
+Volpi Genoa Salame	464	21.4	3.6	39.3			14.3	1680	-		28		0765171305551	slice:5.6
+Whole Foods Market Organic Black Pepper Salami	433	26.7	0	33.3	0	0	11.7	1900	-		30		0099482547882	slice:3.8
 Wiesentaler Salami im Pfeffermantel	465	28	0.5	39		0.5	15		-		100		20230234
-Prima Della Hard Salami	393	21.4	3.6	32.1	0	0	12.5	1750	-		28		0262323004565
+Prima Della Hard Salami	393	21.4	3.6	32.1	0	0	12.5	1750	-		28		0262323004565	slice:9.3
 Biovela Stix Vytintos Dešrelės Salamini Original	455	29.9	2.7	35.1	2.7		13.5	1692	-		80		4770081172618
 Boar’s Head Bourbon Salame	388	28.2	3.5	31.7			12.3		-		28		0042421162974
-Bridgford Salami Stick	429	21.4	0	39.3	0	0	14.3	1786	-		28		0047500021739
+Bridgford Salami Stick	429	21.4	0	39.3	0	0	14.3	1786	-		28		0047500021739	stick:28
 Di Bruno Bros Milano Style Salami	388	28.2	0	31.7			12.3	1058	-		28		0810048160297
 Délifin SALAMI met peper / au poivre	388	19	1.5	34			13		-		30		4068261077052
 Foustman’s San Francisco Style Turkey Salami	250	25	3.6	12.5	3.6	0	3.6	1890	-		28		0865945000436
 Gøl Classic Salami Sticks	557	26	3	49	1		20	1967	-		80		5707196175974
 Mama Mancini Baguettes salami	221	8.6	28	7.8	3	2.4	2.8	433	-		120		2006050182848
-Morrisons Smoky Salami	448	26.5	2.4	36.5	0.1	1.2	14.6	1942	-		80		5010525382906
+Morrisons Smoky Salami	448	26.5	2.4	36.5	0.1	1.2	14.6	1942	-		80		5010525382906	pack:320
 Mr Filbert's Snack Salami Chorizo	497	27.2	5.3	40.8	0.5	1	16.4	1495	-		38		5060145051683
 Murray's Cheese Sopressata Salami	321	21.4	0	25	0	0	8.9	71	-		28		0817944013597
-North Country Smokehouse Organic Uncured Genoa Salami	321	21.4	0	25	0	0	8.9	1643	-		28		0791545101085
+North Country Smokehouse Organic Uncured Genoa Salami	321	21.4	0	25	0	0	8.9	1643	-		28		0791545101085	slice:3.5
 Olli Toscano Fennel Pollen Salami	393	28.6	0	28.6	0	0	10.7	1640	-		28		0850801003058
-Perutnine Ptuj Salama Slim & Fit Piščančje prsi	98	18	2	2	2		0.8	709	-		400		3838977036572
+Perutnine Ptuj Salama Slim & Fit Piščančje prsi	98	18	2	2	2		0.8	709	-		400		3838977036572	container:400
 Rimi Salame Milano	328	25	0.1	25.5	0.1		10.5	1770	-				4752050119046
 Salling Salami	468	13	0.5	46					-				5712875425820
 Salt & Twine Slow Aged Salami	464	32.1	3.6	35.7	0	0	12.5	2110	-		28		0816746020079
@@ -293,7 +293,7 @@ Newman’s Own Salami pizza	234	12.4	24.1	9.5	1.5	1.5	5.1		-		137		0020662006431
 Dulano Peppered German Salami	382	20	1	33	0.5	0.5	14.2	1298	4	250 301	5		4335619254121
 Aubel Smoked Ardennes Salami	429	21	2	37	0.5		14	1400	4	250 252 301	100		5052514021809
 Costco Salame milano	357	24	0	29	0	0	11	1495	4	250 252 301			8028257003935
-Deluxe Woodfired Sourdough Piccante Salami & Hot Honey Pizza	228	10.5	29.4	7	3	1.6	2.2	350	4	170 250 252 300 301 330	155		4335619122185
+Deluxe Woodfired Sourdough Piccante Salami & Hot Honey Pizza	228	10.5	29.4	7	3	1.6	2.2	350	4	170 250 252 300 301 330	155		4335619122185	pizza:469.7
 Lidl Deluxe Spicy Italian Schiacciata Salami and Buffalo Mozzarella	264	10.7	34.5	8.9	0	1.6	4.6	460	4	170 250 252 301 330	14		4056489462170
 Waitrose wood fired spicy Calabrian salami sourdough pizza	254	13.2	29.2	8.9	2.6	2.1	3.8	472	4	251 252 300 301 330			5000169565827
 Aldi Salami	445	17.6	1.9	40.5	0.1	1	15.3		4	250 301	23		4088600562506
@@ -302,10 +302,10 @@ Sainsbury's Black Peppered Salami Slices	329	22.8	1.8	25.5	0	0	10.1	1353	-		100	
 Dulano Peppered Salami	367	19	2.8	31	0.5		12.4	1320	4	250 260 262 301 428			4056489189404
 Peperami Salami Snacks	450	24	0.5	39	0.5	0.5	15.6	1377	4	160c 250 300 401	40		4061463844491
 Tesco Spicy Salami and Red Chilli Wood Fired Pizza	269	12.4	31.7	9.9	3.2		3.7	520	4	250 252 300 301 330			5057967576302
-Aldi German Peppered Salami	400	20	2	34			14	3	4	250 301	20		4088600562537
+Aldi German Peppered Salami	400	20	2	34			14	3	4	250 301	20		4088600562537	slice:5
 Plant Menu Peppered No Salami	258	28.3	12.6	9.7					4	417 425			4061463021281
 The Deli German Salami&Smoked Cheese Selection 08 Feb	349	23	1.5	28	0.5		10	1680	4	428			4088600044668
-La Vie Salami Sticks	367	36	9.2	20	3.9	3	14.5	1062	-		13		3770018078809
+La Vie Salami Sticks	367	36	9.2	20	3.9	3	14.5	1062	-		13		3770018078809	stick:13
 Morrisons Pizza salami & Fior Di Latte	262	10.8	33.5	8.8	4.8	3	3.2	360	-				5010525017389
 Coco Di Mama Salami Milano & Cheese on Sourdough	302	6.9	31.7	17.2	1.6		6.8	568	-		250		5032490051090
 Italian Salame Ventricina	308	23	0.5	24			11	1141	-		100		5010251557340
@@ -325,7 +325,7 @@ Dulano Salami Tiroler Art	370	19	1.5	32	1.5		14	1360	4	250 300 301 331			4056489
 Dulano Smoked pork salami	346	19	1.9	29	0.5		11.6	1320	4	250 301			4056489189411
 Main Street Deli Salami	280	12	6	22	0	0	8	760	4	250 262 316 326	50		0063100198985
 Wiltmann Peperoni-Salami	387	22.1	1	32.5	1		13.2	1840	4	250 301	4		4001956213663
-Dulano German Salami	378	20	1	33	0.5	0.5	14.2	393	-		5		4335619254114
+Dulano German Salami	378	20	1	33	0.5	0.5	14.2	393	-		5		4335619254114	slice:5.2
 Sainsbury's Spicy Salami, ‘Nduja & Hot Honey Wood-Fired Pizza	261	11.3	33	8.9	3.7	1.4	4.1	480	4	250 252 300	182		5063334013929
 Harley Salam De Biscuiți Feliat	427	7.1	60.7	17.5	36.4	2.4	9.6	240					5941712889901
 Pickstick Salami Pick	524	25	0	47	0				-				5998003156037
@@ -338,20 +338,20 @@ Dal Salumiere Salame ungherese a fette	346	23	0.5	28	0.5	0	12	1240	4	250 252 301
 Dulano Paprika-Salami	305	19	1	25	0.9		10.8	1400	-				4056489115120
 Fantino Mondelli Original Salametti	390	26	4	30	2	1	10	1500	3	250 316	390		0629002072237
 Fratelli Beretta Salami Milano	398	27	0.5	32	0.3		11	2000	-				8007660785553
-Mehadrin Sliced american style beef salami	236	16.4	3.6	16.4			6.4	618	-		55		0675490000726
-Piller's German salami	352	24.1	1.9	27.8			13	1630	-		54		0069401004536
+Mehadrin Sliced american style beef salami	236	16.4	3.6	16.4			6.4	618	-		55		0675490000726	slice:11
+Piller's German salami	352	24.1	1.9	27.8			13	1630	-		54		0069401004536	slice:9
 Roncadin Salami, Bacon & Mushroom Pizza	233	10.4	27.9	9.2	2.5	2.1	2.9	638	-				8014294302940
-Santa ROSA Salami	333	26.7	0	26.7	0	0	8.3	1900	-		30		0060085059935
-Santa Rosa Genoa Salami	333	26.7	0	26.7			8.3	1900	-		30		0060085059930
-Venetian Meats Cacciatore Dry Cured Salami HOT	400	33.3	0	26.7	0	0	10	1867	-		30		0067232010382
+Santa ROSA Salami	333	26.7	0	26.7	0	0	8.3	1900	-		30		0060085059935	slice:7.5
+Santa Rosa Genoa Salami	333	26.7	0	26.7			8.3	1900	-		30		0060085059930	slice:7.5
+Venetian Meats Cacciatore Dry Cured Salami HOT	400	33.3	0	26.7	0	0	10	1867	-		30		0067232010382	packages:150
 Milano inspired no salami slices	203	5.7	4.2	17	1.9	6.1	1.8	640	4	401 407 425 516			5063089105344
 Aaron’s Best Beef Salami	268	14.3	1.8	21.4	0	0	8.9	63	-		56		0783919089945
-Aldi Italian salami & cheese selection	352	21.2	1.1	29			12.5	78	-		120		4088600283227
+Aldi Italian salami & cheese selection	352	21.2	1.1	29			12.5	78	-		120		4088600283227	pack:120
 Brandt German Salami	400	20	1.8	34.5	0		12.7	1564	-				0773321159503
 Brandt Hungarian salami	400	20	1.8	34.5	0		12.7	1564	-				0773321157400
 Capital Fine Meats Salami	220	14	5	17	0	1	6	1090	-				0064946522156
 Compliments Salami de gênes	0	0	0	0	0	0	0	1700	-				0055742559767
-Compliments Summer Salami	315	22.2	1.9	24.1	0	0	8.3	1111	-		54		0068820136248
+Compliments Summer Salami	315	22.2	1.9	24.1	0	0	8.3	1111	-		54		0068820136248	slice:9
 Crosta Mollica Salami Napoli Pizza	274	10	35	9.7	1.6	3.3	3.5	720	-		100		5061064100162
 Deluxe Spicy Salami And Pepper With A Honey Drizzle Pizza	233	10	29	8.3	2.5	1.1	3.7	433	-		221		4335619069893
 Fantino & Mondello Black Pepper Glazed Dry Salami	350	29	5	24	2	1	8	1700	-		100		0629002072282
@@ -359,20 +359,20 @@ Fantino & Mondello Cranberry And Spice Salami	380	27	10	26	7	2	10	1620	-		100		0
 Freybe Pepper Salami	333	23.3	3.3	26.7	0	0	10	1700	-				0064359111862
 Hungarian salami	352	24.1	1.9	29.6	0		13	1630	-				0069401076311
 Imane Salami au olive	203	15.3	1.7	15.3	0	0	5.1	898	-				0681408000108
-Irresistible Spicy calabrese salami	333	26.7	0	23.3	0	0	8.3	1433	-		30		0059749989404
+Irresistible Spicy calabrese salami	333	26.7	0	23.3	0	0	8.3	1433	-		30		0059749989404	slice:7.5
 Irresistibles Salami De Gêne épicé	367	26.7	6.7	26.7	3.3		8.3	1767	-				0059749931946
 Le petit Salami	273	14.5	3.6	21.8	0	0	8.2	855	-				0059749945820
-Longos Curato Salami Trio	0	0	0	0			0		-		30		0772468042945
+Longos Curato Salami Trio	0	0	0	0			0		-		30		0772468042945	slice:7.5
 Maple Leaf Salami de gênes piquant	400	23.3	6.7	30	0	0	10	2000	-				0063100134976
-Marc Angelo Salami De Gênes	333	23.3	0	26.7	0	0	11.7	1433	-		30		0627907119064
+Marc Angelo Salami De Gênes	333	23.3	0	26.7	0	0	11.7	1433	-		30		0627907119064	tranche:7.5
 Mastro Chorizo Salami	310	26	2	22	1	1	8	1700	-		100		0060085209965
 Mastro Salami	333	26.7	0	26.7	0		8.3	1900	-				0060085051502
 Mastro Salami Cacciatore	420	27	2	34	1	0	12	1900	-		100		0060085208456
 Mastro Salami de gênes	333	26.7	0	26.7	0	0	8.3	1900	-				0060085059744
 Piller's Bavarian Salami	400	24	0	32	0	0	10	1840	-				0069401004888
-President's Choice Hot salami	367	26.7	0	30	0	0	10	1633	-		30		0060383837457
-President's Choice Naturally Smoked Salami Trio	120	8	1	9			3	360	-		30		0060383212964
-President's Choice Salami With Cracked Black Peppercorns	367	26.7	0	30	0	0	11.7	0	-		30		0060383156329
+President's Choice Hot salami	367	26.7	0	30	0	0	10	1633	-		30		0060383837457	slice:6
+President's Choice Naturally Smoked Salami Trio	120	8	1	9			3	360	-		30		0060383212964	slice:4.3
+President's Choice Salami With Cracked Black Peppercorns	367	26.7	0	30	0	0	11.7	0	-		30		0060383156329	slice:5
 President's Choice Salami trio	367	26.7	0	30	0		11.7	1300	-				0060383210250
 President's Choice Spicy Hungarian-Style Salami	400	26.7	3.3	30	0	0	10	1200	-				0060383156312
 Salami de boef séché	110	7	1	9	0		4	380	-				0628055389958
@@ -381,7 +381,7 @@ Salami de bœuf seché Chorizo	400	23.3	3.3	33.3	0	0	13.3	1433	-				062805538996
 Salami sec de style allemand	400	20	1.8	34.5	0	0	12.7	1564	-		55		09001278
 Schneiders Dry cured salami	436	23.6	5.5	36.4	1.8	3.6	12.7	927	-				0063100132927
 Schneiders German Salami	464	28.6	7.1	35.7	0	0	12.5	1786	-				0063100132521
-Schneiders Italian Dry Salami Mini Charcuterie	413	21.3	22.7	28	1.3	2.7	13.3	1120	-		75		0063100285692
+Schneiders Italian Dry Salami Mini Charcuterie	413	21.3	22.7	28	1.3	2.7	13.3	1120	-		75		0063100285692	kit:75
 Schneiders Italian dry salami	429	25	3.6	35.7	0	0	12.5	1857	-				0063100132606
 Schneiders Salami	274	11.3	6.5	22.6	0		8.1	758	-				0063100450175
 Splendido Salami Cacciatore	310	31	0	21	0	0	8	1400	-		100		0060383050702
@@ -389,9 +389,9 @@ Waitrose German smoked salami	302	21.7	0.5	23.5	0.5		8.7	1600	-				5000169582220
 Western Family Salami sausage	230	15	6	16	0	1	6	980	-				0062639329341
 Excellent everyday special Salami	480	15	5.5	44					-				8590421071274
 Founders & Farners Salami	220	14	5	17	0	1	6	1090	-		100		0685666004380
-Franco manca Salami and nduja pizza	254	9.5	32.6	8.9	3.8	2.7	3.9		-		452		5060005422424
+Franco manca Salami and nduja pizza	254	9.5	32.6	8.9	3.8	2.7	3.9		-		452		5060005422424	pizza:452
 Shefa Beef salami	200	16	0	14	0	0	6	420	-				0813217001797
-Coop Salami Calabrese - Co-op	241	11.3	28.9	8.4	3.2	2.1	3.8	403	-		239		5000129347722
+Coop Salami Calabrese - Co-op	241	11.3	28.9	8.4	3.2	2.1	3.8	403	-		239		5000129347722	pizza:478
 Dry cured cervelat salami	433	26.7	0	33.3	0	0	15	2033	4	250 251 270 316			0069401008954
 All beef salami	260	13	4	22	2	1	10	1030	-				0778086000213
 Asda Salami and cheese	350	21	1.5	31	0.5	2.2	10	7200	-				5054070209455
@@ -401,7 +401,7 @@ Cacciatore Salami	333	23.3	0	26.7	0	0	8.3	1433	-				0841571082237
 Compliments Classic Sub Trio Salami, Smoked Ham 15% Meat Protein, Bologna	175	14	3.5	12.3	0	0	4.4	825	-				0068820136347
 Dry cured salami cacciatore	360	27	1	28	1	0	9	1330	-				0627907073854
 Fantino & Mondello Calabrese and Spicy Dry Salami	433	26.7	0	36.7	0	0	13.3	1800	-		30		0629002089983
-Fantino & Mondello Salami	367	30	3.3	23.3	3.3	0	8.3	1800	-		30		0629002071513
+Fantino & Mondello Salami	367	30	3.3	23.3	3.3	0	8.3	1800	-		30		0629002071513	tranche:5
 Freybe Traditionally Air Dried Salami	350	24	2	28	0	1	10	1500	-		100		0064359101252
 Fully cooked hallal salami	203	15.3	1.7	15.3	0	0	5.1	898	-				0681408000092
 Hans Mild Salami	507	23.3	6.7	44	6.7		17.3	1593	-				93481793
@@ -409,7 +409,7 @@ Hot salami	350	27	2	26	1		10	1900	-				0060085208128
 Italian dry salami	450	27	4	37	1		14	860	-				0063100240196
 Italian smoked salami sticks	400	24	4	32	0	0	14	1840	-				0064359103270
 Maple Leaf Salami Fumé aux Bois Durs	271	17.1	1.4	21.4	0		7.1	1029	-				0063100109387
-Marc Angelo Genoa Salami	333	23.3	0	26.7	0	0	11.7	1433	-		30		0627907057359
+Marc Angelo Genoa Salami	333	23.3	0	26.7	0	0	11.7	1433	-		30		0627907057359	slice:6
 Niagara Food Salami Al Prosciutto	300	30	0	20	0	0	8.3	1733	-		30		0200499213206
 Peppered German Salami	95	6	0.6	7.6	0	0.1	2.4	436	-				5052514015716
 Peppered Salami	343	25.7	2.9	28.6	0		10	1514	-				0623682116045
@@ -440,7 +440,7 @@ Salami tout Boeuf	240	12	4	20	0		8	960	-				0057730028187
 Salami tout bœuf	311	15.6	4.4	26.7	2.2		10	1378	-				0778086011226
 Salami with prosciutto	300	30	0	16.7	0	0	6.7	2000	-				0060085051663
 Salamini	240	28	4	14	0	0	2	1320	-				0060085901845
-Schneiders Spicy Calabrese Salami Mini Charcuterie	413	22.7	22.7	28	1.3	2.7	13.3	1107	-		75		0063100132736
+Schneiders Spicy Calabrese Salami Mini Charcuterie	413	22.7	22.7	28	1.3	2.7	13.3	1107	-		75		0063100132736	kit:75
 Summer salami	300	30	0	23.3	0	0	8.3	1967	-				0059979849776
 Tesco Finest Spicy ‘Ndyja and Salami Pizza	272	13	33.7	9.1	2.6	1.8	2.7	374	-		185		5063445797862
 Vegan salami	340	32	16	16	0	2	1	740	-				0416905647019
@@ -448,87 +448,87 @@ Asda Salami sticks	509	25	2.2	44	0.6	0	20		-		25		5063089125243
 Cucumber in brine-Cetrioli in salamoia Castraveti in saramura	16	1	1	0.5	0.5	1.5	0.1	800	-				5941028005002
 Milanese Salametto tipo milano	435	27	0.7	36			14		-		50		20361303
 Splendido calabrese salami	345	27.6	0	24.1	0	0	8.6	1436	-				0060383196899
-Freybe German-Style Charcuterie Salami	100	7	0	8	0	0	3	450	-		100		0064359106516
+Freybe German-Style Charcuterie Salami	100	7	0	8	0	0	3	450	-		100		0064359106516	piece:16.7
 Atwood Heritage Wood Smoked Wild Boar Salami	233	26.7	3.3	11.7	3.3	0	5		-		30		0691392231051
 Baldwin St All Beef Salami	220	17	0	17	0	0	7	65	-				0832202000055
 Black Forest Meats Orange Sliced Salami	213	30	4.3	7.3	2.3	0.3	2.7	1797	-		30		0990482800024
 Black Forest Meats Truffle Salami	217	30	2.3	7.7	0.3	0.3	2.7	1733	-		30		0090482800017
 Cal & Gary's Truffle Tartufo Salami	393	25	0	32.1	0	0	12.5	1607	-		28		0685666012729
 Casa Italia Genoa Salami	367	26.7	0	26.7	0	0		1500	-		30		0679648040121
-Chris Brothers Deli Style Salami	190	15.5	5.2	10.3		1.7	3.4	1345	-		58		0060229162538
-Citterio Salame Al Finocchio	383	26.7	0	30	0	0	13.3		-		30		8008410735224
-Citterio Salame Di Milano	383	26.3	0	32.5	0	0	12	1640	-		80		8008410518124
+Chris Brothers Deli Style Salami	190	15.5	5.2	10.3		1.7	3.4	1345	-		58		0060229162538	slice:9.7
+Citterio Salame Al Finocchio	383	26.7	0	30	0	0	13.3		-		30		8008410735224	slice:10
+Citterio Salame Di Milano	383	26.3	0	32.5	0	0	12	1640	-		80		8008410518124	slice:6.7
 Co-op Irresistible Salami Calabrese	258	11	30	10	3	2.1	3.7	1120	-				5000129347432
-Compliments Dry-Cured, Naturally Smoked German Salami	352	24.1	1.9	27.8	0	0	11.1	1333	-		54		0055742581270
+Compliments Dry-Cured, Naturally Smoked German Salami	352	24.1	1.9	27.8	0	0	11.1	1333	-		54		0055742581270	slice:9
 Compliments Hungarian Style Salami	360	23	0	30	0	0	11	1290	-				0271344208463
-Compliments Spicy Genoa Salami	233	30	0	13.3			5	1867	-		30		0068820136439
-Coop Salami Trio	393	25	3.6	32.1			12.5	1571	-		28		0057316215680
-Creel & Gambrel Calabrese Salami	400	33.3	0	26.7	0	0	10	1867	-		30		0764460905564
-Deluxe Salami, ‘Nduja And Dried Tomato Wood Ford Pizza	295	9.1	34.6	13	1.8	1.4	5	574	-		427		4335619027411
-Fantino And Mondello Parmigiano Salami	400	30	3.3	30	0	0	11.7	1867	-		30		0629002071520
+Compliments Spicy Genoa Salami	233	30	0	13.3			5	1867	-		30		0068820136439	slice:15
+Coop Salami Trio	393	25	3.6	32.1			12.5	1571	-		28		0057316215680	slice:5.6
+Creel & Gambrel Calabrese Salami	400	33.3	0	26.7	0	0	10	1867	-		30		0764460905564	slice:6
+Deluxe Salami, ‘Nduja And Dried Tomato Wood Ford Pizza	295	9.1	34.6	13	1.8	1.4	5	574	-		427		4335619027411	pizza:427
+Fantino And Mondello Parmigiano Salami	400	30	3.3	30	0	0	11.7	1867	-		30		0629002071520	slice:5
 Farm Boy Beef Salami - Brandt	236	14.5	3.6	18.2			8.2	509	-		55		0253048108799
-Farm Boy Black Pepper French Style Salami	367	23.3	3.3	30	3.3	0	10	1833	-		30		0808912011998
-Farm Boy Hot Hungarian Salami	400	20	1.8	34.5	0	0	12.7	1564	-		55		0808912029344
-Farm Boy Hungarian Salami	400	20	1.8	34.5	0	0	12.7	1564	-		55		0808912029337
-Farm Boy Pepperseed Salami	400	20	1.8	34.5	0	0	12.7	1564	-		55		0808912029351
-Foodland German Style Salami, Cooked	600	40	0	46.7			16.7	2267	-		15		0273148008386
+Farm Boy Black Pepper French Style Salami	367	23.3	3.3	30	3.3	0	10	1833	-		30		0808912011998	slice:5
+Farm Boy Hot Hungarian Salami	400	20	1.8	34.5	0	0	12.7	1564	-		55		0808912029344	slice:7.9
+Farm Boy Hungarian Salami	400	20	1.8	34.5	0	0	12.7	1564	-		55		0808912029337	tranche:7.9
+Farm Boy Pepperseed Salami	400	20	1.8	34.5	0	0	12.7	1564	-		55		0808912029351	tranche:7.9
+Foodland German Style Salami, Cooked	600	40	0	46.7			16.7	2267	-		15		0273148008386	slice:3
 Franchi Ventricina Salami	330	23	0.7	26	0.7	0	13	1520	-		100		2232820031058
-Free Salami Black Olives, Orange Zest & Chilies	400	26.7	3.3	30	0	0	11.7	3333	-		30		0064359184408
+Free Salami Black Olives, Orange Zest & Chilies	400	26.7	3.3	30	0	0	11.7	3333	-		30		0064359184408	slice:2.5
 Freybe Brie And pear Salami	400	28	1	32	1	0	13	1540	-		100		0064359184484
-Freybe Power Stick Mini Salami	393	28.6	3.6	28.6	0	0	10.7	1393	-		28		0064359101528
-Freybe Tequila & Ghost Pepper Salami Dry Cured	400	26.7	3.3	30	0	0	11.7	1600	-		30		0064359184422
-Genoa Salami irresistible	367	26.7	0	26.7	0	0	10	1500	-		30		0059749988803
+Freybe Power Stick Mini Salami	393	28.6	3.6	28.6	0	0	10.7	1393	-		28		0064359101528	piece:14
+Freybe Tequila & Ghost Pepper Salami Dry Cured	400	26.7	3.3	30	0	0	11.7	1600	-		30		0064359184422	slice:2.5
+Genoa Salami irresistible	367	26.7	0	26.7	0	0	10	1500	-		30		0059749988803	tranche:5
 Iga Comp Salami German	360	23	1	29	0	1	10	1340	-				2073148008847
 Iga Salami	450	27	7	35	1	0	12	1800	-				0265789507120
 Imane Chicken Salami With Fine Herbs	211	14	0	17.5	0	0	4.4	35	-		57		5060662170010
-Italia Salami Mini Sticks Salami	389	30.6	0	30.6	0	0	11.1	1611	-		36		0062790712246
-Italia Salami Mini Sticks Salami Hot	417	30.6	2.8	30.6	0	0	11.1	1583	-		36		0627907122477
-Les viandes de Charlevoix Ventricina salami	267	26.7	3.3	16.7	0	0	6.7	1367	-		30		0880446001157
+Italia Salami Mini Sticks Salami	389	30.6	0	30.6	0	0	11.1	1611	-		36		0062790712246	stick:18
+Italia Salami Mini Sticks Salami Hot	417	30.6	2.8	30.6	0	0	11.1	1583	-		36		0627907122477	stick:18
+Les viandes de Charlevoix Ventricina salami	267	26.7	3.3	16.7	0	0	6.7	1367	-		30		0880446001157	tranche:3
 Lesters Salami	255	14.5	5.5	18.2	0	0	6.4	1109	-		55		0057730028170
 Lidl Deluxe Cheese Salami Minis	517	34	4.3	41	1		16	1692	-		60		4056489726012
-Lidl Italiamo Salame Al Vino	348	23.8	0.5	27.9	0.5	0	9.2	2046	-		6		4056489633655
-Longos Curato Salami Milano	333	26.7	0	23.3	0	0	10	1467	-		30		0772468004974
+Lidl Italiamo Salame Al Vino	348	23.8	0.5	27.9	0.5	0	9.2	2046	-		6		4056489633655	slice:6
+Longos Curato Salami Milano	333	26.7	0	23.3	0	0	10	1467	-		30		0772468004974	slice:5
 Longos Spicy Salami	360	26	2	28	1	0	10	1800	-		100		0229625005546
 M&S Italian Fennel Salami & Potato With Pickled Red Onion & Creamy	244	10.2	28.3	9.7	3.3	1.5	4.1	510	-		230		29408375
 Marc Angelo Hot Dry Cured Salami	360	27	1	28	1	0	9	1330	-		100		0627907073885
-Marc Angelo Salami Calabrese	333	23.3	0	26.7			11.7	1433	-		30		0627907076565
-Marc Angelo Salami Selezione	333	26.7	0	26.7	0	0	10	1500	-		30		0627907104268
-MarcAngelo Dry Cured Salami With Prosciutto	267	33.3	0	15	0	0	5	1500	-		30		0627907118982
-Marcangelo Soppressata Salami	333	23.3	0	26.7			11.7	1433	-		30		0627907119071
+Marc Angelo Salami Calabrese	333	23.3	0	26.7			11.7	1433	-		30		0627907076565	slice:6
+Marc Angelo Salami Selezione	333	26.7	0	26.7	0	0	10	1500	-		30		0627907104268	slice:3
+MarcAngelo Dry Cured Salami With Prosciutto	267	33.3	0	15	0	0	5	1500	-		30		0627907118982	slice:6
+Marcangelo Soppressata Salami	333	23.3	0	26.7			11.7	1433	-		30		0627907119071	slice:6
 Mashadi Barbary - Salamat Bakery Toronto	213	8	44	1.3	0	4	0.3	0	-		75		0799599515902
-Mastro Applewood Smoked Salamini	407	25.9	7.4	29.6	3.7	0	11.1	1630	-		27		0060085901975
+Mastro Applewood Smoked Salamini	407	25.9	7.4	29.6	3.7	0	11.1	1630	-		27		0060085901975	stick:27
 Mastro Hot Salami	350	27	2	26	1	0	10	1900	-				00060085
-Mastro Red Wine Genoa Salami	367	30	3.3	26.7	0	0	8.3	1733	-		30		0060085052200
+Mastro Red Wine Genoa Salami	367	30	3.3	26.7	0	0	8.3	1733	-		30		0060085052200	slice:7.5
 Noah Martin's Peppercorn Salami	400	21	2	33	1	0	12	1500	-		100		0840545011020
-Our Fin est Hot Genoa Salami	300	26.7	0	20	0	0	8.3	1467	-		30		0627735266497
+Our Fin est Hot Genoa Salami	300	26.7	0	20	0	0	8.3	1467	-		30		0627735266497	tranche:6
 PA Supermarket Salami de Genes Piquant	367	26.7	0	26.7	0	0	10	1500	-		30		0270160605616
-Pc Salami and Pizza Mozzarella Cheese Rolls	314	22.9	2.9	22.9			11.4	1371	-		35		0060383110505
-Pioneer Butchery And Charcuterie Petite tuscan salami	275	18.8	1.2	21.2	0	0	21.2	75	-		80		0628011478153
-Pioneer Petite Mediterranean Salami	275	18.8	2.5	21.2	1.2	0	8.8	788	-		80		0628011478160
-Pizza Roncadin Salami, Sausage, Arugula & Grilled Peppers Pizza	237	10	29.5	9.1	4.1	2.1	3.3	494	-		241		8014294304364
+Pc Salami and Pizza Mozzarella Cheese Rolls	314	22.9	2.9	22.9			11.4	1371	-		35		0060383110505	roll:17.5
+Pioneer Butchery And Charcuterie Petite tuscan salami	275	18.8	1.2	21.2	0	0	21.2	75	-		80		0628011478153	package:80
+Pioneer Petite Mediterranean Salami	275	18.8	2.5	21.2	1.2	0	8.8	788	-		80		0628011478160	package:80
+Pizza Roncadin Salami, Sausage, Arugula & Grilled Peppers Pizza	237	10	29.5	9.1	4.1	2.1	3.3	494	-		241		8014294304364	pizza:482
 Preferisco Genoa Salami	350	23.8	0	28.8	0	0	11.2	1800	-		80		0889398050336
-President's Choice Salami and Provolone Rolls	314	25.7	2.9	22.9	0	0	11.4	1486	-		35		0060383110512
-Puller's Pepper Coated Salami	400	26.7	3.3	30	0	0	11.7	1733	-		30		0069401001429
+President's Choice Salami and Provolone Rolls	314	25.7	2.9	22.9	0	0	11.4	1486	-		35		0060383110512	roll:17.5
+Puller's Pepper Coated Salami	400	26.7	3.3	30	0	0	11.7	1733	-		30		0069401001429	slice:2.5
 Random Salami	200	18	2	14	0	0	5	1080	-		50		0628176734378
 Roma Parmigiano Dry-Cured Salami	396	32	0	30	0	0	13	1764	-		100		0774980777107
-Salami Sanmarco Genoa Salami	333	26.7	0	23.3	0	0	10	1467	-		30		0056119001780
-Salt Craft Meat Chilies & Garlic Salami	367	30	3.3	23.3	0	0	8.3	1967	-		30		0627987053401
+Salami Sanmarco Genoa Salami	333	26.7	0	23.3	0	0	10	1467	-		30		0056119001780	slice:7.5
+Salt Craft Meat Chilies & Garlic Salami	367	30	3.3	23.3	0	0	8.3	1967	-		30		0627987053401	slice:3.8
 Salumeria Il Tagliere Artisan Feline Salame	340	32	6	22	0	0	6	1900	-		50		0205526022332
 Schneider Salami salsa	450	27	7	35	1	0	12	1800	-				2065789004555
 Sila Hot Genoa Salamette	420	22	2	36	2	0	11	1550	-		100		06309015
 Sobeys Old Forest Salami	360	25	2	29	0	0	11	1630	-		100		0215650304983
-Soleterra d'Italia Finocchio - Salami	419	25.8	3.2	32.3	0	0	12.9	1839	-		31		0685799920410
-Soleterra d'Italia Salami Pepperoni	421	26.3	2.6	34.2			13.2	1711	-		38		0685799920557
-Solmaz Salami All Beef Fully Cooked	222	18.5	3.7	14.8	0	0	5.6	981	-		54		0628451533788
-Solterra D’Italia Ungherese Salami Sticks	421	26.3	2.6	34.2	2.6	0	13.2	1711	-		38		0685799920748
+Soleterra d'Italia Finocchio - Salami	419	25.8	3.2	32.3	0	0	12.9	1839	-		31		0685799920410	piece:248
+Soleterra d'Italia Salami Pepperoni	421	26.3	2.6	34.2			13.2	1711	-		38		0685799920557	stick:38
+Solmaz Salami All Beef Fully Cooked	222	18.5	3.7	14.8	0	0	5.6	981	-		54		0628451533788	o:1
+Solterra D’Italia Ungherese Salami Sticks	421	26.3	2.6	34.2	2.6	0	13.2	1711	-		38		0685799920748	stick:38
 Solterra d'Italia Fonocchio Salami	421	26.3	2.6	34.2	2.6	2.6	13.2	1947	-		38		0685799920441
-Solterra d'Italia Milano Salami	393	25	0	32.1			12.5	1571	-		28		0685799821212
+Solterra d'Italia Milano Salami	393	25	0	32.1			12.5	1571	-		28		0685799821212	slice:5.6
 Starsky Lwowska Pork Salami	290	16	0	24	0		9	730	-		100		0200015006534
 Summerhill Sopresata Salami	320	26	5	22	0	2	8	1520	-				0213901007706
-Tulip Smoked and Dried Salami	491	18.2	0	45.5	0	0	16.4	2327	-		55		0062385341741
-Venetian Calabrese Salami	400	33.3	0	26.7	0	0	10	1867	-		30		0201000708686
-Vitale Milano Salami	333	26.7	0	23.3	0	0	8.3	1500	-		30		0068062005739
-Your Fresh Market Hot Genoa Salami	323	22.6	0	25.8			9.7	1548	-		31		0027739269702
+Tulip Smoked and Dried Salami	491	18.2	0	45.5	0	0	16.4	2327	-		55		0062385341741	salami:165.2
+Venetian Calabrese Salami	400	33.3	0	26.7	0	0	10	1867	-		30		0201000708686	slice:6
+Vitale Milano Salami	333	26.7	0	23.3	0	0	8.3	1500	-		30		0068062005739	tranche:7.5
+Your Fresh Market Hot Genoa Salami	323	22.6	0	25.8			9.7	1548	-		31		0027739269702	slice:7.8
 Bleu D’elizabeth cheese jalapeno salami	336	22	3	26	3	0	9	1740	-				0200005404234
 Pepper salami	410	24	2	34	0		14	90	-				0213400004053
 Prosciutto & Genoa Salami	222	11.1	29.6	7.4	2.5	1.2	3.1	469	-				0623682108934

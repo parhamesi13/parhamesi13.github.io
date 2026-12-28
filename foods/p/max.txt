@@ -1,10 +1,10 @@
 Jacquet 14 Maxi Tranches Complet	264	8.5	42	5.2	2.9	7.5	0.4	440	4		39		3029330022428
 Pepsi Max	0	0	0	0	0	0	0	4	4	150d 330 331 338 950 951	250	1	3502110009357
 Egidio Galbani Mozzarella MAXI	220	17	2	16	1	0	11	275	3	330	30		8000430135268
-Jacquet Maxi Tranches Sans sucre ajouté Nature	261	8	43	5	3.4	5	0.4	440	4		39		3029330022411
+Jacquet Maxi Tranches Sans sucre ajouté Nature	261	8	43	5	3.4	5	0.4	440	4		39		3029330022411	tranche:39.3
 Quaker Cruesli Chocolat noir maxi format	455	8.1	57	19	16	10	4.9	192	4	306 322 476	45		3168930010869
 Maxwell House Instant Coffee,Original Roast	397	14.4	40.2	15.4		19.8		74					0066188004698
-Shamrock Farms Rockin' Protein Max Strawberry	53	8.6	3.3	1	2.2	0.9	0.5	82	4	340 407 955	582	1	0028300885998
+Shamrock Farms Rockin' Protein Max Strawberry	53	8.6	3.3	1	2.2	0.9	0.5	82	4	340 407 955	582	1	0028300885998	bottle:582
 Kinder Maxi Barra de chocolate con leche rellena a base de leche	566	8.7	53.5	35	53.3		22.6	125			21		80050094
 Carrefour Classic Classic maxi tranches complet	267	9.2	44	4.7	4.8	5.8	0.5	440	4	282	39		3560071472719
 Ferrero Kinder Maxi	566	8.7	53.5	35	53.3	2	22.6	125	4	322	21		4008400828121
@@ -15,7 +15,7 @@ Vico L'Extra Craquante nature Maxi	520	5.7	45	34	0.6	5	2.7	0	3		30		333697111017
 Bio Village Poudre cacaotée bio 32% de cacao Max Havelaar	379	8.2	73	3.6	67	11	2.2	40	4		20		3564707128032
 Kinder Maxi	563	8.6	53.3	35.2	53.3	0	22.4	124	4	322	21		80310167
 Pepsi Max 500ml	0	0	0	0	0		0	0	4	150d 202 330 338 950 951	500	1	87170788
-Ensure Max Protein Shake, Milk Chocolate	45	9.1	2.1	0.5	0.3	1.2	0.2	76	4	407 460 466 950 955	330	1	0070074668987
+Ensure Max Protein Shake, Milk Chocolate	45	9.1	2.1	0.5	0.3	1.2	0.2	76	4	407 460 466 950 955	330	1	0070074668987	carton:330
 Quaker Cruesli Chocolat au lait maxi format	457	7.7	59	19	20	8.7	4.8	204	4	306 322	45		3168930010838
 Kind Protein Max High Protein Bar	403	32.3	38.7	21	1.6	16.1	7.3	306	4	306 322 422	62		0602652434778
 Kind Protein Max High Protein Bar Crispy Chocolate Peanut Butter	403	32.3	37.1	22.6	1.6	14.5	8.1	323	4	322 422	62		0602652669125
@@ -26,9 +26,9 @@ Maxim’s HK Strawberry Crunch Snowy	287	4	48.7	8.7	26		4	40	-		15		489203004895
 Lustucru gnocchi a poeler extra fromage maxi 500g	226	8.3	29	8.1	1.9	1.8	3.1	520	4		125		3240931540177
 Kind Protein Max Crispy Chocolate Peanut Butter	403	32.3	37.1	22.6	1.6	14.5	8.1	323	4	322 422	62		0602652434723
 Jacquet Maxi Jac' Nature	272	8.7	48	4.5	8.7	2.5	0.4	440	4		39		3029330065883
-Ensure Max Protein nutrition shake	45	9.1	1.8	0.6	0.3	1.2	0.2	70	1		330	1	0070074671673
+Ensure Max Protein nutrition shake	45	9.1	1.8	0.6	0.3	1.2	0.2	70	1		330	1	0070074671673	carton:330
 Kind Protein Max Dark chocolate crisp	387	32.3	37.1	21	1.6	14.5	8.1	323	4	306 322 422	62		0602652674570
-Maxx Bar Chocolate Sea Salt	404	23.1	42.3	19.2	26.9	7.7	3.8	519	4		52		4099100153620
+Maxx Bar Chocolate Sea Salt	404	23.1	42.3	19.2	26.9	7.7	3.8	519	4		52		4099100153620	bar:52
 Hacendado Maxi Tortillas Trigo	293	8.3	50	5.8	1.7	4.2	2	655	4	202 282 296 415 422 471 500 920	60		8480000808707
 Danone max	51	1.3	9.2	1	7		0.7	0					6111032009429
 Saint Agur crème format maxi	286	13	2.3	25	0.8		18	600	4	270 450 452	30		3222110024029
@@ -51,7 +51,7 @@ Kind Protein Max Sweet & Salty Caramel Peanut Crisp	387	32.3	38.7	21	1.6	16.1	7.
 Daunat Les minis maxi moelleux poulet emmental	257	12	29	10	5.8	3.8	2.4	480	4	250 301 407 412 450	130		3367651001891
 Pain de mie aux céréales et graines Maxi Tranches • Sneden	285	9	45	6.8	6.4	4.9	0.8	392	4	282 300 471	39		3245412567223
 Cookies bio maxi pépites de chocolat paquet de 184g	517	6.4	61	26	34	4.6	11	296	3	500 503	23		3256226325190
-Max Protein Nutrition Shake	48	9.1	2.1	0.5	0.3	1.2	0.2	73	-		330	1	0070074695952
+Max Protein Nutrition Shake	48	9.1	2.1	0.5	0.3	1.2	0.2	73	-		330	1	0070074695952	carton:330
 Leerdammer maxi portion	356	27	0.1	27.5	0.1	0	18.5	600	3	235	30		8721800082318
 Hacendado MAXI YORK FIAMBRE Kochschinken	102	11.3	7	3.2	1		1.1	826	4	120 250 316 407 451	13		8480000561152
 Marrakech Frut Max	38	0	9.5	0	7.9		0	100	4	160e 202 211 300 330 466 950 955			6111242926806
@@ -59,30 +59,30 @@ Marque Repère Chips nature Maxi Format	541	6.5	56	31	0.5	4.8	2.7	240	3		25		356
 Carrefour France Cookies Maxi pépites chocolat	511	6.6	58	27	32	5.1	11	300	3	500 503			3560071231095
 Kellogg Europe Trading Special Classic Maxi	392	8	84	1.3	15	6	0.3	336	3				5059319025681
 Lu Prince Maxi Gourmand	495	5.5	66	22	36	3.4	9.6	152	4	322 502	22		7622210987464
-Activ Max Protein Bars	369	36	23.1	15.1	3.8	13.6	5.1	78	4	1200 322 422 955 965	45		4061463783998
+Activ Max Protein Bars	369	36	23.1	15.1	3.8	13.6	5.1	78	4	1200 322 422 955 965	45		4061463783998	bar:45
 Walkers Max Punchy Paprika	508	6.2	54	29	3.1	4.7	2.2	256	4	160c 296 300 306 330 392 621	100		5000328041612
 Chergui maxi brassé	107	3.5	18	2.8	16		1.6	48			180		6111126005474
 Harrys Le Maxi Burger	283	10.4	48.3	4.3	4.3	4.6	0.5	430	4	282 300 471	85		3228857000357
 Pepsi Max Lemon	0	0	0	0	0	0	0	14	4	150d 211 330 331 338 950 951	250	1	7310070006332
-Ensure Max Protein nutrition shake Creamy Strawberry	45	9.1	1.8	0.6	0.3	1.2	0.2	70	4	127 466 950 955	330	1	0070074681719
+Ensure Max Protein nutrition shake Creamy Strawberry	45	9.1	1.8	0.6	0.3	1.2	0.2	70	4	127 466 950 955	330	1	0070074681719	carton:330
 Iswari Eveil du Bouddha Maxi Protéines	377	33	32.5	9.5	11	15.3	2.2	80	1				5600317479626
-Shamrock Farms Rockin' Protein Builder Max Vanilla Protein Shake	130	20	8	2.5	5	2	1	200	4	340 407 452 955	240	1	0197854378192
-Max Balance Proteinriegel mit Milchschokoladen Keks Geschmack	413	31	35	21	3.4		10	204	4	322 422 500 503 955 965	45		4311596031528
-Healthy Choice MAX Lemon Herb Chicken	118	8.5	12.8	3.6	1.3	1.5	0.9	149	4	322 330 407 414	390		0072655002104
+Shamrock Farms Rockin' Protein Builder Max Vanilla Protein Shake	130	20	8	2.5	5	2	1	200	4	340 407 452 955	240	1	0197854378192	bottles:240
+Max Balance Proteinriegel mit Milchschokoladen Keks Geschmack	413	31	35	21	3.4		10	204	4	322 422 500 503 955 965	45		4311596031528	riegel:45
+Healthy Choice MAX Lemon Herb Chicken	118	8.5	12.8	3.6	1.3	1.5	0.9	149	4	322 330 407 414	390		0072655002104	meal:390
 Maxwell House Original Roast	397	14.4	40.2	15.4		19.8		74	1		180	1	0043000094228
-Maxine's Heavenly Oatmeal Creme Sandwich	455	4.5	54.5	25	29.5	6.8	11.4	261	4	322 500	44		0853026005739
-Manitoba Harvest Max Protein Unsweetened	438	62.5	6.2	18.8	6.2	9.4	1.6	47	1		32		0697658690044
+Maxine's Heavenly Oatmeal Creme Sandwich	455	4.5	54.5	25	29.5	6.8	11.4	261	4	322 500	44		0853026005739	sandwich cookie:44
+Manitoba Harvest Max Protein Unsweetened	438	62.5	6.2	18.8	6.2	9.4	1.6	47	1		32		0697658690044	tbsp:8
 Leclerc Choco max dark chocolate noir et caramel	469	3.1	75	15.6	65.6	1	7.8	141	4	322 407	32		0064042492360
-Wrigley's Hubba Bubba Max Outrageous Original Bubble Gum	312	0	75	0	62.5				4	129 322 422 950 951	8		0064900000881
+Wrigley's Hubba Bubba Max Outrageous Original Bubble Gum	312	0	75	0	62.5				4	129 322 422 950 951	8		0064900000881	morceau:8
 Abbott Ensure Protéine Max	45	9.1	1.8	0.5	0.3	0.6	0.2	42	4	1400 460 466 950	330	1	0055325002314
 Abbott Protéine MAX	149	8.5	18.8	4.7	0	1.3	0.6	110	-			1	0055325000891
-Maxi Tarte aux pommes	271	1.9	33.6	14	15.9	0.9	5.6	131	-		107		0061483003216
+Maxi Tarte aux pommes	271	1.9	33.6	14	15.9	0.9	5.6	131	-		107		0061483003216	of pie:748.3
 Maxwell House Torréfaction originale	4	0.4	1.2	0	0	0	0	0	-				0066188005497
 Leclerc Choco max granola	457	5.7	68.6	17.1	40		8.6	143	-				0064042493220
 Ensure Proteine MAX	149	8.5	19.4	4.7	0		0.7	110	-				0055325001171
 Leclerc Choco Max	469	6.2	65.6	18.8	34.4		6.2	375	-				0064042609737
 Leclerc Choco max carré gourmand	469	6.2	65.6	18.8	34.4	1	6.2	375	-		32		0064042559735
-Maxim Master Latte	120	2	21	3	16		2	41	-		193		8801037064346
+Maxim Master Latte	120	2	21	3	16		2	41	-		193		8801037064346	container:192.8
 Muffin Max Date Dattes	378	8.1	64.9	8.1	0	0	0	230	-				0064042553672
 Muttin Max Brownies	378	5.4	56.8	18.9	29.7	5.4	4.1	365	-		37		0064042553269
 Believe Supplements Pump Addict MAX Tropical Orange	0	0	0	0				1481	-		11		0628693732703
@@ -90,24 +90,24 @@ Maxi Seasoned Boneless Pork Loin Chops Garlic And Herbs	120	20.8	4	2	0.8		0.8		-
 Maxon biscuit cacaoté	466	6.2	62.4	21.2	28.2		8	130	-				6133414003092
 Muffin max	432	5.4	62.2	21.6	29.7		2.7	486	-				0064042553313
 Lemsip Max Cold & Flu Lemon	1	0.1	0	0	0.2	0	0	0	4	951			5000158063938
-ELEVATION Maxx Bar Peanut Butter Chocolate	404	23.1	42.3	19.2	28.8	7.7	4.8	481	4		52		4099100153637
+ELEVATION Maxx Bar Peanut Butter Chocolate	404	23.1	42.3	19.2	28.8	7.7	4.8	481	4		52		4099100153637	bar:52
 Pepsi Max Cherry 330ml	1	0	0	0	0				4	150d 330 338 950 951	330	1	87171259
 Maxwell House Wake Up Roast	397	14.4	40.2	15.4		19.8		74	1				0043000094204
-Dongsuh Maxim Mocha gold	417	0	75	13.3	50		13.3	83	4	340	12		8801037006391
-Ensure Max Protein	53	10.1	1.9	0.7	0.5	1	0.1	72	4	407 466 950 955	414	1	0070074692654
+Dongsuh Maxim Mocha gold	417	0	75	13.3	50		13.3	83	4	340	12		8801037006391	pouch:12
+Ensure Max Protein	53	10.1	1.9	0.7	0.5	1	0.1	72	4	407 466 950 955	414	1	0070074692654	bottle:414
 Kind Protein Max Raspberry Cocoa Crisp	462	32.3	38.7	21	1.6	16.1	7.3	290	4	306 322 422	62		0602652674501
 Zero Sugar Max Mallow	93	6.2	31.2	0	0	12.5	0	219	4	428 967	16		0850361007206
 Maxwell House Cafe Vienna	448	3.4	79.3	12.1	58.6		12.1	690	4	331 340 471	16		04348803
-Screamin' Sicilian Pizza Supremus Maximus Supreme Pizza	232	9.9	19	13.4	2.1	1.4	5.6	493	4	160c 250 260 270 297 300 310 320 322 330 500	142		0075706151035
+Screamin' Sicilian Pizza Supremus Maximus Supreme Pizza	232	9.9	19	13.4	2.1	1.4	5.6	493	4	160c 250 260 270 297 300 310 320 322 330 500	142		0075706151035	pizza:710
 Maxine's Heavenly Chocolate Creme Sandwich cookie	210	2	24	12	13	3	6	267	4	322 500	43		0853026005753
-Elevation Blueberry Maxx Bar	385	23.1	46.2	15.4	32.7	7.7	1.9	269	4		52		4099100153644
+Elevation Blueberry Maxx Bar	385	23.1	46.2	15.4	32.7	7.7	1.9	269	4		52		4099100153644	bar:52
 Rsp Aminolean Max	0	0	0	0	0	0	0	0	4	296 330 415 576			0850019469394
 Bolthouse Farms MAX Protein Chocolate	62	10.7	3.1	1	1.4	1.4	1	35	4	300 340	355	1	0071464026653
-Joyburst Protein Soda Max	34	8.5	0.3	0				45	4	202 296 330 338 955	355	1	0687910009141
+Joyburst Protein Soda Max	34	8.5	0.3	0				45	4	202 296 330 338 955	355	1	0687910009141	can:355
 Corn Flips Gold flips MAXI	512	14.5	52	26.3		4.6			-		100		3871044000540
-maxine's Heavenly Oatmeal Cookie Sandwich	455	4.5	54.5	25	29.5	6.8	11.4	261	-		44		0853026005890
+maxine's Heavenly Oatmeal Cookie Sandwich	455	4.5	54.5	25	29.5	6.8	11.4	261	-		44		0853026005890	cookie:44
 Zott Monte Maxi	194	2.8	15.9	13.3	13.7	0.9	8.8	52	4	407 410			4014500041445
-Active Max Strawberry Flavour Protein Bars	384	38	29.6	16	3.1	6.7	7.1	140	4	1200 170 322 422 955 965	45		4061463784018
+Active Max Strawberry Flavour Protein Bars	384	38	29.6	16	3.1	6.7	7.1	140	4	1200 170 322 422 955 965	45		4061463784018	bar:45
 Pepsi max 0 caffeine	2	0.1	0.1	0	0		0	40	4	150d 331 950 951		1	4060800304803
 Aldi SUPER SMOOTHIE THE Juice COMPANY MAXIMISE A DAILY	64	0.5	14.1	0.5	11.8	0.5	0.2	0	1	270	150	1	4061459979183
 Loacker Maxi Napolitaner	522	8.5	57	28	26		20	138	-		100		8000380216819
@@ -122,10 +122,10 @@ maxi NUTRITION Dark Chocolate Coconut	183	14.4	14.7	9.2	0.4	1.7	4.9	31	4	322 422
 Pepsi MAX CHERRY	1	0	0	0	0	0	0	0	4	150d 202 330 338 950 951	330	1	4060800303356
 Boost Max (Gluco control)	49	9.2	1.2	0.9	0.3	0	0.3	92	4	407 452 471 955		1	0041679677681
 Boost Max 30g protien	49	9.2	1.8	0.6	0.3	0	0.3	92	4	407 450 452 471 955		1	0041679663806
-Ensure Max Protien	220	42	8	3	2	4	1	350	4	466 950 955	414	1	0070074692708
+Ensure Max Protien	220	42	8	3	2	4	1	350	4	466 950 955	414	1	0070074692708	bottle:414
 Kind Protein MAX Bar	387	32.3	37.1	21	1.6	14.5	8.1	323	4	306 322 422	62		0602652674549
 Mary Ruth Hair Growth Max	467	6.7	40	33.3	0	0	6.7	0	4	422	15	1	0810104622363
-Maxim Mocha Gold Mild Coffee Mix	417	0	75	12.5	50	8.3	12.5	83	4	340	12		8801037019667
+Maxim Mocha Gold Mild Coffee Mix	417	0	75	12.5	50	8.3	12.5	83	4	340	12		8801037019667	pouch:12
 Walkers MAX Flame grilled steak	506	6.2	53	29	1.2	4.6	2.2	264	4	160c 300 306 330 392	50		5000328041834
 Walkers Max Flamin' Hot Crisps	528	6.5	50.8	32.8	2.4		2.9	580	4	160c 330			5000328397160
 7days Double Max Cocoa & Coconut Croissant	449	6.7	46	29	19		13		4	1510 330 338 401 450 466 471 475	110		5201360502837
@@ -133,53 +133,53 @@ Maxine's Heavenly Vegan Cookies Chocolate Chip Crispy Cookies	500	6.7	60	26.7	33
 Maxi Sweet Potatoes Purple Chips Sea Salt	179	0	25	8.9	3.6	3.6	0	464	4				0745781611433
 Maxim Supreme Gold Coffee Mix	429	6.1	71.4	14.3	50		14.3	250	4	322	14		8801037003048
 Granarolo Mozzarella maxi 250g	216	17	1	16	1	0	11	275	3	330	100		8002670006612
-Manitoba Organic Hemp Yeah! Max Protein Unsweetened	438	62.5	15.6	15.6	6.2	9.4	1.6	0	1		32		0697658690037
-Maxine's Heavenly Vegan Cookies Chocolate Chocolate Chip Vegan Cookies	423	7.7	57.7	23.1	23.1	7.7	9.6	135	4	322 414 500	23		0853026005036
+Manitoba Organic Hemp Yeah! Max Protein Unsweetened	438	62.5	15.6	15.6	6.2	9.4	1.6	0	1		32		0697658690037	tbsp:8
+Maxine's Heavenly Vegan Cookies Chocolate Chocolate Chip Vegan Cookies	423	7.7	57.7	23.1	23.1	7.7	9.6	135	4	322 414 500	23		0853026005036	cookie:23
 Abbott MAX PROTIEN nutrition shake	45	9.1	1.8	0.5	0.3	0.6	0.2	45	4	322 407 466 950 955			0070074681702
 Boobie Milk to the max Superfood Lactation Bar Blueberry Muffin	420	6	66	16	30	8	12	0					0850975006565
-Boost MAX 30g PROTEIN NUTRITIONAL SHAKE Rich Chocolate	49	9.2	1.9	0.6	0.3	0	0.3	92	4	407 452 471 950 955	325	1	0041679725993
-Equate Protein Shakes Max Protein	49	9.2	1.5	0.9	0.3	0.9	0.3	86	4	340 341 343 418 452 950 955	325	1	0681131077507
+Boost MAX 30g PROTEIN NUTRITIONAL SHAKE Rich Chocolate	49	9.2	1.9	0.6	0.3	0	0.3	92	4	407 452 471 950 955	325	1	0041679725993	carton:325
+Equate Protein Shakes Max Protein	49	9.2	1.5	0.9	0.3	0.9	0.3	86	4	340 341 343 418 452 950 955	325	1	0681131077507	bottle:325
 Manitoba Harvest Organic Hemp Yeah! Max Fiber Unsweetened	130	13	14	3	1		0						0697658202018
 Manitoba Harvest Organic Hemp Yeah! Max Fiber Vanilla	367	30	50	6.7	16.7	33.3	0	0	-				0697658202049
 Max Protein Crema de cacauete	629	27	13	50	0.1		10	400	-				8425252157135
-Maxi Chicken breast nuggets	224	10.5	18.4	11.8	0	1.3	2	474	4	300 412 450 500	76		0064563226642
+Maxi Chicken breast nuggets	224	10.5	18.4	11.8	0	1.3	2	474	4	300 412 450 500	76		0064563226642	piece:19
 Maxi Tunjevina	111	24.8	1.8	0.5									8600197254723
-Maxwell House Original Cappuccino	467	3.3	76.7	16.7	46.7	0	16.7	533	4	331 340 466 471	16		04388102
+Maxwell House Original Cappuccino	467	3.3	76.7	16.7	46.7	0	16.7	533	4	331 340 466 471	16		04388102	tbsp:12
 Maxwell House Suisse Mocha Café	417	4.2	79.2	14.6	58.3	4.2	14.6	292	4	331 340 415 471	13		04345806
 Maxwell house	545	9.1	45.5	36.4	0	0	36.4	818	4	331 340 471 481 950 951	6		04333005
-Maxim's Nutricare Papa Pita, 100% Whole Wheat Greek Pita Flat Bread	212	8.8	43.8	2.5	5	10	0	425	4	322	80		0039217051352
-Maxim's Nutricare Mega Seeds Bread	275	10	45	8.8	5	12.5	0	375	4	300 322 330 903	40		0039217023045
-Maxwell House Cafe-style beverage mix	400	0	80	10	60		10	333	4	331 340 415 471	15		04345602
-The Dannon Danimals smoothie max	58	2.4	11.1	0.7	10.6	0	0.5	41	4	160a 202 296 331 406 440	207	1	0036632010001
-Boobie milk to the max SUPERFOOD LACTATION BAR	440	6	62	20	28	12	14		4	322 415 422 500	50		0850975006541
+Maxim's Nutricare Papa Pita, 100% Whole Wheat Greek Pita Flat Bread	212	8.8	43.8	2.5	5	10	0	425	4	322	80		0039217051352	pita:80
+Maxim's Nutricare Mega Seeds Bread	275	10	45	8.8	5	12.5	0	375	4	300 322 330 903	40		0039217023045	slice:40
+Maxwell House Cafe-style beverage mix	400	0	80	10	60		10	333	4	331 340 415 471	15		04345602	tbsp:11.3
+The Dannon Danimals smoothie max	58	2.4	11.1	0.7	10.6	0	0.5	41	4	160a 202 296 331 406 440	207	1	0036632010001	bottle:207
+Boobie milk to the max SUPERFOOD LACTATION BAR	440	6	62	20	28	12	14		4	322 415 422 500	50		0850975006541	bar:50
 Lay&#039;s Lay\&#039;s MAX PRIKA FLAVOUR NUTRI-SCORE ABCDE 27.5 g	516	6.5	50.9	31.3	2.2	4.7	2.2	1	-		28		8710398530837
 WALKERS max paprika	508	6.7	53	29	3.3	4.5	24	4721					5000328036908
-Abbott Ensure max protein nutrition shake	46	9.1	1.8	0.6	0.3	1.2	0.2	70	4	343 407 466 524 950 955	330	1	0070074684628
-Kind Protein Max	403	32.3	37.1	22.6	1.6	14.5	8.1	323	4	322 422	62		0602652434716
+Abbott Ensure max protein nutrition shake	46	9.1	1.8	0.6	0.3	1.2	0.2	70	4	343 407 466 524 950 955	330	1	0070074684628	carton:330
+Kind Protein Max	403	32.3	37.1	22.6	1.6	14.5	8.1	323	4	322 422	62		0602652434716	bar:62
 Marzetti Max Protein Vanilla	62	10.7	3.1	1	1.4	1.4	0.8	35	-		355		0071464026646
 Max Mallow	15	1	5	0	3		0		4	428 967 968			0850361007480
 Maxsnax Chichurritos	571	7.1	50	42.9	0		7.1	1143	-				0039466000040
 Polmlek Poesia Max Deser Czekoladowy z Bita Smietana	126	3.4	17	4.9	14		3.4	64	-				5903240584277
-maxine's Heavenly Cookies & Creme Sandwich	488	4.7	60.5	25.6	30.2	7	11.6	267	-		43		0853026005920
+maxine's Heavenly Cookies & Creme Sandwich	488	4.7	60.5	25.6	30.2	7	11.6	267	-		43		0853026005920	cookie:43
 Ensure Max Protein Vanilla	48	9.1	2.1	0.6	0.3	1.2	0.2	73	4	340 343 407 452 466 950 955	330	1	0070074692555
-Maxi Fruit congeler fraise banane bleut	50	0.7	12.9	0	7.1	2.1	0	0	-		140		0060383062897
-Maxwell House Beverage Mix Cafe-style, Cinnamon Spice 9	412	0	82.4	11.8	64.7		11.8	382	4	331 340 466 471	17		04362609
+Maxi Fruit congeler fraise banane bleut	50	0.7	12.9	0	7.1	2.1	0	0	-		140		0060383062897	cup:140
+Maxwell House Beverage Mix Cafe-style, Cinnamon Spice 9	412	0	82.4	11.8	64.7		11.8	382	4	331 340 466 471	17		04362609	tbsp:12.8
 Elka Replay croissant maxi hazelnut	426	10.4	39.9	25	15.2	2.6	11.2	315	-		70		5301000230349
-Green max Thai Milk Tea	450	5	80	10	65	0	10	150	-		20		4713398070321
+Green max Thai Milk Tea	450	5	80	10	65	0	10	150	-		20		4713398070321	sachet:20
 Maxi Seoski Vrat	215	21.6	1.7	13.6	1.4		5.6	1304	-		11		8600197486889
 Abbott Ensure max protein	150	30	6	1.5	1		0.5	240	-				0070074681672
 Abbott Max Protein French Vanilla	45	9.1	1.8	0.5	0.3	0.6	0.2	42	-				0070074677248
-Abbott Max Protein Nutrition Shake	48	9.1	2.1	0.5	0.3	1.2	0.2	73	-		330	1	0070074695969
+Abbott Max Protein Nutrition Shake	48	9.1	2.1	0.5	0.3	1.2	0.2	73	-		330	1	0070074695969	carton:330
 Colombina Maxcoco	478	4.3	69.6	21.7	30.4	4.3	13	87	-				7702011046932
 Eaa max	85	0	25.4	0	0	0	0	331	-				0680270727533
 Jack 'n Jill Maxx Maxx (Y) 4gx50	406	0	100	0	68.8		0	0	-		16		4800016306013
 Joyburst Protein Soda Max (Icy Pop)	34	8.5	0.3	0	0	0	0	45	-		355	1	0687910008519
 Manitoba Harvest Organic Hemp Yeah! Max Protein Unsweetened	438	62.5	6.2	18.8	6.2	9.4	1.6	47	-				0697658691034
-Max Orange Creamsicle	3	0	0.3	0				104	-		355	1	0627146152501
+Max Orange Creamsicle	3	0	0.3	0				104	-		355	1	0627146152501	can:355
 MaxiGourmet Cremosa ai 5 legumi e profumi di bosco	60	5.6	7.8	1.6	1.8	3.8	0.2		-				8057968343214
 Maxwell House French Vanilla Iced Latte	366	0	97.6	0	85.4	0	0	0	-				04339300
 Nrg Maxx Energy Food Drink	432	6	68.5	13	45		7	155	-		20		4088700132692
-Pepsi Max Lime	2	0	0	0				39	-		330	1	5690542005479
+Pepsi Max Lime	2	0	0	0				39	-		330	1	5690542005479	can:330
 Rummo Maxima Elbows No128 Pasta	347	21	56	2	1.3	8	0.4	40	-				8008343381284
 Heinz MAXWELL HOUSE ORIGINAL ROAST imp	397	14.4	40.2	15.4		19.8		74					0043000046487
 MaxBalance Crunchy Protein Bar	413	31.1	35.6	21.3	4		11.1	204	-		45		4311596031559
@@ -191,7 +191,7 @@ Maxwell House Cappuccino	62	0.7	11	1.7	6.4		1.6		-		15		01472288
 Nestlé Maxibon Pistacchio	300	4	39	14	26	0.9	11	190	-		92		8051369005894
 Nestlé Stranger Things Maxibon	297	3.6	37.7	14.3	26.2	1.5	12.3	141	-		61		8051369005887
 Sondey Maxi Vanillewafels Gaufres Vanille Maxi	478	5.5	55.5	25.5	32.9	2.3	15.1	295	-				4056489987208
-Tropic Max Plantain Chips	500	0	60.7	28.6	0	7.1	7.1	54	-		28		7862112311435
+Tropic Max Plantain Chips	500	0	60.7	28.6	0	7.1	7.1	54	-		28		7862112311435	chip:1.9
 Screaming Energy Max Hit	222	5.6	50	0	50		0	0	-				0090097888889
 Electrolye Max	7	0	1.7	0	1.7		0	136	-				0050428633298
 Max 30g protein	49	9.2	1.8	0.6	0.3	0	0.3	92	-				0041679374245
@@ -202,7 +202,7 @@ Maxwell house vanilla cafe	50	0.5	5	3.5					-		10		04392202
 PEPSI Tropical Max	1	0	0	0	0		0	4	4	150d 330 331 338 950 951		1	4062139023714
 Maxi Kisela Pavlaka	205	2.9	3.3	20	3.3		13	20			20		8600197452679
 Pepsi max lime500ml	1	0	0	0	0	0	0	12	4	150d 330 331 338 950 951	250	1	4060800306982
-Walkers MAX Jalapeño & Cheese	508	6.8	52	30	2.2	4.4	2.4	480	4	300 306 330 392	50		5000328039718
+Walkers MAX Jalapeño & Cheese	508	6.8	52	30	2.2	4.4	2.4	480	4	300 306 330 392	50		5000328039718	pack:50
 Pepsi Max 2 Lit	0	0	0	0	0		0		4	150 330 338 950 951	100	1	4062139024759
 7 Days Double super max croissant with cocoa & vanilla flavour fillings	449	6	43	28	16		15	200	4	1510 202 282 300 338 401 450 466 471 475 920			5201360531141
 Pepsi Max 1.5ltr	0	0	0	0	0		0	0	-		250	1	4060800103314
@@ -216,7 +216,7 @@ Pop n Good Butter Max	545	6.8	55.1	33.2	1	16.8	15.1	541	4	160a 319	25		941535912
 7 Days Double Max Croissant kokosowy	452	6	43	28	17		15	200	4	1510 330 338 401 450 466 471 475			5201360535903
 Walkers Max KFC original chicken flavour crisp	507	7.3	50	30	2	5.3	2.3	500	4	100 160c 300 306 330 392	30		5000328080222
 Walkers Max Zingy Salt & Malt Vinegar	510	6.6	54	28	2.3		2.4	644	4	296 300 306 330 392	50		5000328636702
-Pepsi Max 2L	0	0	0	0	0	0	0	8	4	150d 211 330 338 950 951	245	1	9313820016603
+Pepsi Max 2L	0	0	0	0	0	0	0	8	4	150d 211 330 338 950 951	245	1	9313820016603	can:245
 Sodastream Pepsi Max Mango	0	0	0	0	0	0	0	8	4	150d 211 330 331 332 338 900 900a 950 951 955	12	1	7290113762664
 Walkers Max double crunch	486	7.7	55	24.9	2.7	5.1	2.1	464	4	160b 160c 296 330			5000328197364
 Walkers Max strong chilli &lime	533	14.7	43.3	33	6.7	3	5	500	4	162 330	30		5000328316666
@@ -231,14 +231,14 @@ Maxsport Organic Protein Pasta	329	44	17	5	9	20	1	4	-		50		8588007030098
 Walkers Max Extra Flaming Hot imp	508	7	53.3	29.3	2	4.3	2.3	264	4	160c 296 300 306 330 392 621	30		5000328026138
 Walkers Max Strong Fiery Prawn Cocktail	505	6.7	52	29	2.8	4.2	2.6	256	4	330 332			5000328015286
 Abbott Ensure Max Protein Chocolat	45	9.1	1.8	0.5	0.3	0.6	0.2	73	-		330	1	0055325002307
-All Max ISO Flex Caramel Macchiato Protein Powder	400	90	3.3	0				333	-		30		0665553216188
+All Max ISO Flex Caramel Macchiato Protein Powder	400	90	3.3	0				333	-		30		0665553216188	scoop:30
 Jacobs Douwe Egberts Maxwell House Rich Blend	299	19.6	43.1	1.1	0	19.3	0.2	39	1				8711000516911
 Walkers Max Flame Grilled Steak Crisps	508	6.9	52	29	1.2	4.4	2.3	480	4	160c	100		5000328532905
-Hydromax MAXIMUS Grape	30	0.4	7.3	0.4	5.9		0.4	25	-		250	1	9415767026414
+Hydromax MAXIMUS Grape	30	0.4	7.3	0.4	5.9		0.4	25	-		250	1	9415767026414	bottle:1000
 Kinder Surprise Maxi	553	7.9	52.6	34.2	52.6		23.7	132	-				0062020016744
 Lay's Lays Maxx	539	6.4	53	32	0		0	680	-				5900259096869
-Maxi Sour Gummy Mix	326	4.7	74.4	0	53.5	0	0	12	-		43		0064777130032
-Maxim's Weiner Bun	265	9.2	36.7	9.2	9.2	2	2.6	398	-		98		0078457070099
+Maxi Sour Gummy Mix	326	4.7	74.4	0	53.5	0	0	12	-		43		0064777130032	piece:5.4
+Maxim's Weiner Bun	265	9.2	36.7	9.2	9.2	2	2.6	398	-		98		0078457070099	gypar:1
 Maximeng Soya Beancurd Sheet	240	26.7	1.3	14.7	0	1.3	2	0	-				0859855001027
 Maxx Extra Strength Menthol Candy imp	375	0	93.8	0	75		0	0	-				4800016303159
 Walkers Max crispy chicken	510	6.7	52.7	29.3	3.7	4.3	2.7	480	4	330			5000328014128
@@ -248,46 +248,46 @@ MAXI (103g=370cal Brioches/Buns	359	7.8	55.3	12.6	18.4	1.9	3.9	375	-		103		06724
 Maxi Long John Donut	460	7	58	21	20	2	11		-		130		0237039000002
 Pijaca maxi Kupina	43	1.4	9.6	0.5					-				8607000198038
 MaxiDì Delidor	528	6.1	58.4	29	57.3		10	56	-				8033520511420
-All max Grass Fed Collagen (chocolate Flavor)	346	69.2	15.4	0		7.7			-		13		0665553210377
+All max Grass Fed Collagen (chocolate Flavor)	346	69.2	15.4	0		7.7			-		13		0665553210377	scoop:13
 Dare Maxi fruit	419	3.2	67.7	14.5	35.5	0	4.8	355	-				76434495
 Leclerc Choco max Carres gourmand	438	3.1	65.6	18.8	31.2		7.8	328	-				0064042609713
 Leclerc Choco max nougat	438	3.1	75	15.6	62.5	0	6.2	219	-				0064042550121
-Lecrec Carrot Muffin Max	405	5.4	62.2	16.2	24.3	8.1	2.7	378	-		37		0064042553641
+Lecrec Carrot Muffin Max	405	5.4	62.2	16.2	24.3	8.1	2.7	378	-		37		0064042553641	bar:37
 Max Iso Meal Dark Chocolate Protein Bar	376	31.4	40	10	7.1	17.1	2.9	226	-		70		6224009096954
-Max Source Sliced Peaches (Frozen)	36	0.7	9.3	0.3	7.9	1.4	0	0	-		140		0061749300189
-Maxi - Loblaws Extra Lean Ground Beef	170	21	0	9	0	0	3.5	55	-		100		0212659519929
+Max Source Sliced Peaches (Frozen)	36	0.7	9.3	0.3	7.9	1.4	0	0	-		140		0061749300189	cup:140
+Maxi - Loblaws Extra Lean Ground Beef	170	21	0	9	0	0	3.5	55	-		100		0212659519929	cup:200
 Maxi Basa Fillets	45	10.6	0	0.5	0	0.5	0.2	616	-		198		0230230705004
-Maxi Snack Mini Donuts	447	3.5	58.8	22.4	31.8	1.2	10.6	471	-		85		0853350500061
+Maxi Snack Mini Donuts	447	3.5	58.8	22.4	31.8	1.2	10.6	471	-		85		0853350500061	donut:14.2
 Maxi mass	380	17	74	2.5	45	1	1.5	270	-				0623146102553
-Maxim’s Bakery Almond Cream Roll w/ Lemon Filling	300	7.1	31.4	15.7	25.7		3.6	193	-		70		0078457021091
-Maxwell House Iced Latte With Foam	436	7.3	76.4	10.9	36.4	0	10.9	91	-		28		0066188006074
-Pepsi max cherry 500ml pm139	0	0	0	0	0		0	0	-		500	1	4062139024247
-Pump Addicy Max Pre Workout	0	0	0	0				1495	-		10		0628693732697
+Maxim’s Bakery Almond Cream Roll w/ Lemon Filling	300	7.1	31.4	15.7	25.7		3.6	193	-		70		0078457021091	slice:70
+Maxwell House Iced Latte With Foam	436	7.3	76.4	10.9	36.4	0	10.9	91	-		28		0066188006074	packet:27.5
+Pepsi max cherry 500ml pm139	0	0	0	0	0		0	0	-		500	1	4062139024247	bottle:500
+Pump Addicy Max Pre Workout	0	0	0	0				1495	-		10		0628693732697	mesure:21
 Freshprep Maxi Spiced Chicken Hash	134	10.6	12.9	5.1	3.5	1.8	1.5	177	-		395		0990485801486
-Pepsi Max Vanilla Sodastream Soda Mix	11	0.2	1.6	0	0	0	0	120	-		12		7290113762657
-All Max Nutrition Finerbiotix	0	0	0	0		50			-		10		0665553210858
-Believe Supplements Pump Addict Max	0	0	0	0					-		11		0628693732727
-Biscuits Leclerc Muffin Max Bar	378	2.7	64.9	12.2	29.7	5.4	2.7	432	-		37		06404255
+Pepsi Max Vanilla Sodastream Soda Mix	11	0.2	1.6	0	0	0	0	120	-		12		7290113762657	pour:12.5
+All Max Nutrition Finerbiotix	0	0	0	0		50			-		10		0665553210858	scoop:10
+Believe Supplements Pump Addict Max	0	0	0	0					-		11		0628693732727	mesure:21.2
+Biscuits Leclerc Muffin Max Bar	378	2.7	64.9	12.2	29.7	5.4	2.7	432	-		37		06404255	bar:37
 Coco Max Coconut Water	21	0	5.6	0	5.1	0	0	28	-		375	1	4850738161247
-Georgia Max Coffee	48	0.9	9	0.9	9				-		180	1	8935049500957
-Green max Thai Milk Tea Packets	450	5	80	10	65	0	10	150	-		20		4713398260630
+Georgia Max Coffee	48	0.9	9	0.9	9				-		180	1	8935049500957	can:180
+Green max Thai Milk Tea Packets	450	5	80	10	65	0	10	150	-		20		4713398260630	sachet:20
 Max Meats Mild pepperettes	109	18.2	0	3.6	0	0	0.9	945	-		55		0818642001565
-Maxi Boeuf Haché Extra Maigre	170	21	0	9	0	0	3.5	55	-		100		0212659320907
-Maxi Boeuf Haché Mi-maigre	270	18	0	22	0	0	9	55	-		100		0213515110731
+Maxi Boeuf Haché Extra Maigre	170	21	0	9	0	0	3.5	55	-		100		0212659320907	cup:200
+Maxi Boeuf Haché Mi-maigre	270	18	0	22	0	0	9	55	-		100		0213515110731	cup:200
 Maxi Corn Dogs	240	9.3	25.3	10.7	1.3	1.3	2.7	880	-		75		0060249006874
-Maxi Corned Beef	218	25.5	0	12.7	0	0	5.5	836	-		55		0623190811562
-Maxi Extra Lean Ground Beef	170	21	0	9	0	0	3.5	55	-		100		0212659617908
-Maxi Lean Ground Beef	230	20	0	16	0	0	6	60	-		100		0060249011410
-Maxi Lean Ground Beef And Pork	230	20	0	16	0	0	6	60	-		100		0212094914495
-Maxi Lean Ground Beef And Pork Club Pack	230	20	0	16	0	0	6	60	-		100		0212094516842
-Maxi Medium Ground Beef	270	18	0	22			9	55	-		100		0213515711013
+Maxi Corned Beef	218	25.5	0	12.7	0	0	5.5	836	-		55		0623190811562	can:329.3
+Maxi Extra Lean Ground Beef	170	21	0	9	0	0	3.5	55	-		100		0212659617908	cup:200
+Maxi Lean Ground Beef	230	20	0	16	0	0	6	60	-		100		0060249011410	cup:200
+Maxi Lean Ground Beef And Pork	230	20	0	16	0	0	6	60	-		100		0212094914495	cup:200
+Maxi Lean Ground Beef And Pork Club Pack	230	20	0	16	0	0	6	60	-		100		0212094516842	cup:200
+Maxi Medium Ground Beef	270	18	0	22			9	55	-		100		0213515711013	cup:200
 Maxi Tomato Pizza Bites	175	5	30	3.1	2.5	1.2	0.2	462	-		80		0675451555555
 Maxi Viande Hâché Extra Maigre	170	21	0	9	0	0	3.5	55	-				0212659316764
-Maxi or nofrills Lean ground beef	233	18.9	0	16.7			6.7	61	-		90		0211146209060
+Maxi or nofrills Lean ground beef	233	18.9	0	16.7			6.7	61	-		90		0211146209060	cup:180
 Maximum Food Pacific White Shrimp	80	18	1	0.5	0	0	0.2	2000	-		100		0254095010998
 Maximum Seafood Pacific White Shrimp	64	14.4	0	0.4				544	-		125		0686288151711
-Maxwell House Sugar Free French Vanilla	562	5	50	37.5	0	0	37.5	750	-		8		06838410
-Nutini Chocolimo MAX Biscuits	443	7	65.2	19.1				222	-		23		5060868952823
+Maxwell House Sugar Free French Vanilla	562	5	50	37.5	0	0	37.5	750	-		8		06838410	tbsp:4
+Nutini Chocolimo MAX Biscuits	443	7	65.2	19.1				222	-		23		5060868952823	biscuit:23
 Choco max nougat biscuits et crème	469	3.1	75	15.6	62.5	0	6.2	203	-				0064042552354
 Choco max sundae aux fraises	469	3.1	75	15.6	65.6		6.2	172	-				0064042492346
 Green max	367	0	90	0	90	0	0	0	-				4713398550144

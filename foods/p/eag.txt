@@ -1,8 +1,8 @@
-Eagle Brand Sweetened Condensed Milk	333	7.7	56.4	7.7	56.4	0	5.1	91	3		39		0652729101133
+Eagle Brand Sweetened Condensed Milk	333	7.7	56.4	7.7	56.4	0	5.1	91	3		39		0652729101133	tbsp:19.5
 Eagle brand Regular Sweetened Condensed Milk	467	6.7	73.3	10	73.3	0	6.7	133	4		15	1	0059000000015
 Uni-Eagle Sriracha Hot Chill Sauce	95	1.3	18	1.7	18	1.4	0.4	2006	4	202 415	10		0016229912437
 De Nigris Balsamic Vinegar of Modena Bronze Eagle	100	0	20	0	20		0	0	-				0008295661043
-Eagle Foods Tuna Helper Au Gratin	362	10.1	72.5	2.9	5.8	2.9	0.7	1072	-		69		0652729710564
+Eagle Foods Tuna Helper Au Gratin	362	10.1	72.5	2.9	5.8	2.9	0.7	1072	-		69		0652729710564	package:207.2
 Giant Eagle Worcestershire sauce	100	0	20	0	20	0	0	1200	-				0030034094577
 Giant Eagle Chicken Broth	2	0	0.4	0	0.4	0	0	371	-		240	1	0030034950019
 Giant Eagle Whole Milk	62	3.3	5	3.3	4.6	0	2.1	50	1			1	0030034000905
@@ -13,12 +13,12 @@ Giant Eagle Greek nonfat yogurt	100	17	8	0	6	0	0	55	1		170		0030034954444
 Giant Eagle Purified Water	0	0	0	0	0	0	0	0	1		503	1	0030034956493
 Giant Eagle Sea salt roasted whole cashews	571	17.9	28.6	46.4	3.6	3.6	8.9	411	3		28		0030034932725
 Giant Eagle Mexican style salsa	36	0	7.1	0	7.1	0	0	429	4	202 415			0030034066697
-Giant Eagle Pepper Jack Cheese	393	25	3.6	32.1			14.3	536	3		28		0030034007546
-Giant Eagle Sauerkraut	17	0	3.3	0	3.3	0	0	667	3	222	30		0030034027414
-Giant Eagle Seasoned Croutons	429	14.3	71.4	14.3	14.3	0	0	1071	4		7		0030034106096
-Giant Eagle Shredded Sharp Cheddar Cheese	393	21.4	7.1	32.1	0	0	17.9	643	4	160b 235	28		0030034004392
-Giant Eagle Sliced Beets	17	0.8	4.2	0	0	0.8	0	208	3		120		0030034027384
-Giant Eagle Small peas	48	2.4	8.8	0	4	2.4	0	240	3		125		0030034027100
+Giant Eagle Pepper Jack Cheese	393	25	3.6	32.1			14.3	536	3		28		0030034007546	slice:28
+Giant Eagle Sauerkraut	17	0	3.3	0	3.3	0	0	667	3	222	30		0030034027414	tbsp:15
+Giant Eagle Seasoned Croutons	429	14.3	71.4	14.3	14.3	0	0	1071	4		7		0030034106096	tbsp:3.5
+Giant Eagle Shredded Sharp Cheddar Cheese	393	21.4	7.1	32.1	0	0	17.9	643	4	160b 235	28		0030034004392	cup:112
+Giant Eagle Sliced Beets	17	0.8	4.2	0	0	0.8	0	208	3		120		0030034027384	cup:240
+Giant Eagle Small peas	48	2.4	8.8	0	4	2.4	0	240	3		125		0030034027100	cup:250
 Giant Eagle Corn On The Cob Ears	108	3.2	22.9	1	7.6	1.3	0	0	1		157		0030034009632
 Giant Eagle Dry Roasted Sunflower Kernels With Sea Salt	571	17.9	25	46.4	3.6	10.7	5.4	750	4	621	28		0030034090777
 Giant Eagle Green Peas	79	5.6	13.5	0	4.5	4.5	0	0	1		89		0030034009946
@@ -30,7 +30,7 @@ Giant Eagle Mozzarella Cheese	286	28.6	3.6	21.4	0	0	12.5	607	3		28		003003400727
 Giant Eagle Organic Microwave Popcorn	455	9.1	57.6	21.2	0	9.1	9.1	909	4		33		0030034013387
 Giant Eagle Original Popcorn	394	9.1	66.7	9.1	0	12.1	3	939	3		33		0030034013370
 Giant Eagle Petite Green Peas	79	5.6	13.5	0	4.5	4.5	0	0	1		89		0030034009793
-Giant Eagle Sharp Cheddar Cheese	393	21.4	7.1	32.1	0	0	17.9	643	4	160b 235	28		0030034007621
+Giant Eagle Sharp Cheddar Cheese	393	21.4	7.1	32.1	0	0	17.9	643	4	160b 235	28		0030034007621	cup:112
 Giant Eagle Sliced Carrots	17	0	3.3	0	1.7	0.8	0	208	3		120		0030034027285
 Giant Eagle Spaghetti Pesto	388	15	65	7.5	12.5	2.5	1.9	800	4	331	80		0030034084592
 Giant Eagle Whole Natural Almonds	571	21.4	21.4	50	3.6	14.3	3.6	0	1		28		0030034091781
@@ -38,30 +38,30 @@ Acetificio Marcello Denigris Balsamic Vinegar of Modena Bronze Eagle	100	0	20	0	
 Giant Eagle King size white bread	271	8.3	52.1	3.1	6.2	2.1	0	479	4	282 322 517			0030034400354
 Giant Eagle Maple pork breakfast sausage links	353	19.6	7.8	27.5	5.9	0	8.8	804	4	150c 326			0030034030599
 Giant Eagle Vegetable Oil	857	0	0	100	0		14.3	0	2			1	0030034915445
-Giant Eagle Whey Protein	375	62.5	16.7	6.2	6.2		4.2		-		48		0030034915346
+Giant Eagle Whey Protein	375	62.5	16.7	6.2	6.2		4.2		-		48		0030034915346	scoop:24
 Giant Eagle Whole Milk Vitamin D	62	3.3	5	3.3	4.6	0	2.1	50	1				0030034000806
 Giant Eagle Baby-cut carrots	41	1.2	9.4	0	5.9	2.4	0	76	1		85		0030034300555
-Giant Eagle Golden cream style sweet corn	56	0.8	12.8	0	6.4	0.8	0	240	4		125		0030034027155
+Giant Eagle Golden cream style sweet corn	56	0.8	12.8	0	6.4	0.8	0	240	4		125		0030034027155	cup:250
 Giant Eagle Jasmine rice	340	6	80	0	0	2	0	0	-				0030034946746
 Giant Eagle Marshmallows	391	4.3	100	0	73.9	0	0	65	-				0030034004255
-Giant Eagle Mixed vegetables carrots	36	0.8	5.6	0	1.6	1.6	0	224	3		125		0030034027049
+Giant Eagle Mixed vegetables carrots	36	0.8	5.6	0	1.6	1.6	0	224	3		125		0030034027049	cup:250
 Giant Eagle Raw & Unfiltered Honey	286	0	81	0	81	0	0	0	2				0030034937935
-Giant Eagle Rich & creamy half and half	117	3.3	3.3	10	3.3	0	6.7	33	1		30	1	0030034930417
+Giant Eagle Rich & creamy half and half	117	3.3	3.3	10	3.3	0	6.7	33	1		30	1	0030034930417	tbsp:15
 Giant Eagle Salted butter	714	0	0	78.6	0	0	50	643	2				0030034937652
 Giant Eagle Liquid Water Enhancer Sweet Tea	0	0	0	0	0			0	4	102 129 133 1520 202 211 296 330 950 955	2		0030034092825
-Giant Eagle Corn On The Cob Mini-Ears	106	3.5	22.4	1.2	8.2	1.2	0	0	1		85		0030034009625
-Giant Eagle Pizza, cheese	207	9.7	30.3	5.5	0.7	2.1	3.1	338	4	202 282 297 322 330 415	145		0003003410631
-Giant Eagle Sliced And Enriched Sausage Rolls	246	8.8	47.4	1.8	1.8	1.8	0	509	4	282 300 341 516	57		0003003403591
-Giant Eagle Southwest-Style Black Bean Soup	49	2.5	9.8	0.2	1.6	2.4	0	306	3		245		0030034081935
-Giant Eagle Sparkling seltzer water	0	0	0	0	0			1	4		355	1	0030034095666
+Giant Eagle Corn On The Cob Mini-Ears	106	3.5	22.4	1.2	8.2	1.2	0	0	1		85		0030034009625	ear:85
+Giant Eagle Pizza, cheese	207	9.7	30.3	5.5	0.7	2.1	3.1	338	4	202 282 297 322 330 415	145		0003003410631	pizza:580
+Giant Eagle Sliced And Enriched Sausage Rolls	246	8.8	47.4	1.8	1.8	1.8	0	509	4	282 300 341 516	57		0003003403591	roll:57
+Giant Eagle Southwest-Style Black Bean Soup	49	2.5	9.8	0.2	1.6	2.4	0	306	3		245		0030034081935	cup:245
+Giant Eagle Sparkling seltzer water	0	0	0	0	0			1	4		355	1	0030034095666	can:355
 Giant Eagle Sparkling water	0	0	0	0	0			0	4	212 296 330 950 951	360	1	0030034021900
-Eagle Brand Condensed Milk	333	7.7	56.4	7.7	53.8	0	3.8	90			39		0652729103205
+Eagle Brand Condensed Milk	333	7.7	56.4	7.7	53.8	0	3.8	90			39		0652729103205	tbsp:19.5
 Giant Eagle ButterMilk pancake mix	361	9.8	70.5	3.3	13.1	1.6	0	1000	4	341 500 541			0030034004644
 Giant Eagle Cannellini Beans	77	5.4	13.8	0	0	3.1	0	269					0030034074371
 Giant Eagle Original breakfast sausage	339	19.6	1.8	28.6	0	0	8.9	857					0030034030612
 Giant Eagle Vanilla Bean Ice Cream	205	3.4	25	10.2	19.3	1.1	6.8	68	-				0030034940263
-Giant Eagle Cream Cheese	194	6.5	6.5	16.1	6.5			516	-		31		0030034966362
-Giant Eagle Fat Free Cottage Cheese	71	10.6	5.3	0	4.4	0	0	425	-		113		0030034964276
+Giant Eagle Cream Cheese	194	6.5	6.5	16.1	6.5			516	-		31		0030034966362	tbsp:15.5
+Giant Eagle Fat Free Cottage Cheese	71	10.6	5.3	0	4.4	0	0	425	-		113		0030034964276	cup:226
 Giant Eagle French fried potatoes zesty seasoned	153	2.4	24.7	5.3	1.2	1.2	0	388	-				0030034932909
 Giant Eagle Graham crackers	419	6.5	77.4	9.7	22.6	3.2	1.6	435	-				0030034911102
 Giant Eagle Guacamole minis Mild	158	1.8	8.8	14	1.8	7	1.8	368	-				0030034911676
@@ -70,18 +70,18 @@ Giant Eagle Heavy whipping cream	333	0	0	33.3			23.3	133	-				0030034945626
 Giant Eagle Lowfat 1% Milk	46	3.3	5.4	1	5		0.6	54	-				0030034000646
 Giant Eagle Old Fashioned Oats	375	10	54	5	0.9	8	1.3		-		50		0030034050504
 Giant Eagle Original Chocolate Chip cookies	500	2.9	67.6	23.5	32.4	2.9	10.3	294	-				0030034915148
-Giant Eagle Oven Ready Lasagna	360	12	74	2	4	4	0	0	-		50		0030034957568
+Giant Eagle Oven Ready Lasagna	360	12	74	2	4	4	0	0	-		50		0030034957568	piece:25
 Giant Eagle Plant protein powder blend	400	66.7	13.3	8.3	0		1.7	1033	-				0030034939427
 Giant Eagle Reduced Fat 2% Milk	54	3.3	5	2.1	5	0	1.2	54	-		240		0030034000622
-Giant Eagle Small Curd Cottage Cheese	97	10.6	4.4	4	3.5	0	2.7	425	-		113		0030034964245
+Giant Eagle Small Curd Cottage Cheese	97	10.6	4.4	4	3.5	0	2.7	425	-		113		0030034964245	cup:226
 Giant Eagle Small Curd Low Fat Cottage Cheese	80	10.6	5.3	1.3	4.4	0	0.9	425	4	202 270 322 330 338 407 410 412	113		0030034964269
 Giant Eagle Tomato ketchup	118	0	29.4	0	23.5	0	0	882	-				0030034095673
 Giant Eagle Whey protein blend supplement	396	62.5	20.8	6.2	6.2	0	4.2	396	-				0030034944377
 Giant Eagle Whole chocolate milk	88	3.3	10.4	3.3	9.6	0	2.1	96	-		240	1	0030034000851
 Giant Eagle Yellow mustard	0	0	0	0	0		0	1200	-				0030034939533
-Giant Eagle Greek Blended Nonfat Yogurt Vanilla	76	8.8	10.6	0	8.8		0	3	-		170		0030034954437
+Giant Eagle Greek Blended Nonfat Yogurt Vanilla	76	8.8	10.6	0	8.8		0	3	-		170		0030034954437	cup:226.7
 Giant Eagle The Farmers, Coconut Flavoted Cashews	567	16.7	33.3	46.7	10	3.3	8.3	119	4	296 322 330	30		0030034083441
-giant Eagle 4 Cheese pizza	222	10.4	29.9	6.9	2.1	1.4	4.2	507	-		144		0030034958510
+giant Eagle 4 Cheese pizza	222	10.4	29.9	6.9	2.1	1.4	4.2	507	-		144		0030034958510	pizza:862.3
 Eagle Coin Tinned Fried Dace With Black Bean	429	19.6	7.1	35.7	0	3.6	8.9	768	-		56		6901012061956
 Giant Eagle Homestyle waffles (gluten free)	325	2.5	53.8	11.2	6.2	2.5	1.2	462	-				0030034944933
 Borden Eagle brand	133	6.7	10	6.7	10		3.3	83	-				0652729200010
@@ -97,7 +97,7 @@ Giant Eagle Finely shredded cheese	357	25	3.6	32.1	3.6	0	0.9	786	-				0030034092
 Giant Eagle Instant Oatmeal Maple and Brown Sugar	395	9.3	76.7	4.7	27.9	7	0	605	-				0030034944636
 Giant Eagle Lightly Salted Rice Cakes	400	10	80	0	0		0	100	-				0030034094799
 Giant Eagle Liquid Egg Substitute	54	10.9	2.2	0	0	0	0	196	-				0030034008796
-Giant Eagle Mini Pizza Crusts	298	8.8	54.4	5.3					-		57		0030034950514
+Giant Eagle Mini Pizza Crusts	298	8.8	54.4	5.3					-		57		0030034950514	crust:114
 Giant Eagle Original Syrup	333	0	86.7	0	56.7	0	0	133	-				0030034014131
 Giant Eagle Orzo	357	12.5	75	1.8	3.6	3.6	0	0	-				0030034091422
 Giant Eagle Ravioli	189	7.2	27.9	5.4	0.9	0.9	1.8	252	-				0030034938017
@@ -106,13 +106,13 @@ Giant Eagle Speghetti	357	12.5	75	1.8	3.6		0	0	-				0030034045890
 Giant Eagle Spinich	36	2.4	3.6	0	1.2	1.2	0	151	-				0030034932480
 Giant Eagle Sweetened condensed milk	448	10.3	75.9	10.3	72.4	0	5.2	121	-				0030034945152
 Giant Eagle butter popcorn	567	6.7	36.7	46.7	0	6.7	3.3	733	-				0030034105549
-Eagle Premium Chocolate Covered Peanuts	500	13.3	50	33.3	43.3	3.3	13.3	100	-		30		0042625012501
-Giant Eagle Blueberry Bagels	235	7.8	44.1	2.9	6.9	2		343	-		102		2355676006992
-Giant Eagle Large Curd Cottage Cheese	106	11.5	4.4	4.4	3.5	0	2.6	381	-		113		0030034954291
-Giant Eagle Seeded Rye Beefsteak	263	10.5	50.9	2.6	1.8	3.5	0	737	-		57		2297614005493
+Eagle Premium Chocolate Covered Peanuts	500	13.3	50	33.3	43.3	3.3	13.3	100	-		30		0042625012501	cup:120
+Giant Eagle Blueberry Bagels	235	7.8	44.1	2.9	6.9	2		343	-		102		2355676006992	bagel:102
+Giant Eagle Large Curd Cottage Cheese	106	11.5	4.4	4.4	3.5	0	2.6	381	-		113		0030034954291	cup:226
+Giant Eagle Seeded Rye Beefsteak	263	10.5	50.9	2.6	1.8	3.5	0	737	-		57		2297614005493	loaf:456
 Eagle Coin Fried dace	415	20	2	36.3	1.5		9.3	774	4	621	46		6901012021158
-Uni-Eagle Sirarcha mayo sauce	195	0.8	21	12	17	0.5	0.4	1120	4	1450 160a 160c 202 306 330 415 621	30	1	0016229926052
-Eagle Coin Diced Pork With Five-Spiced	110	8	3	7					-		47		6901012063622
+Uni-Eagle Sirarcha mayo sauce	195	0.8	21	12	17	0.5	0.4	1120	4	1450 160a 160c 202 306 330 415 621	30	1	0016229926052	package:2.1
+Eagle Coin Diced Pork With Five-Spiced	110	8	3	7					-		47		6901012063622	can:142.4
 Eagle mountain mix	567	16.7	40	36.7	20	6.7	5	0	-				0770795700354
 De Nigris Balsamic Vinegar Of Modena Silver Eagle	100	0	20	0	20	0	0	0	-				0008295618306
 Giant Eagle Pretzel Rods	393	10.7	82.1	0	3.6	7.1	0	1679	-		28		0030034962487

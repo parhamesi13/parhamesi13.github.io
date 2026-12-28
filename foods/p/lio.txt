@@ -10,7 +10,7 @@ Laird Superfood Creamer With Lion's Mane	133	0	20	6.7	20	0	6.7	100	4		15	1	08100
 Marks & Spencers Lion's Mane	40	0	10	0	10	0.5		4	1		100	1	5059572003341
 Nestlé Lion Breakfast Cereal	402	7.3	62.4	12.9	22.4	6.4	5.7	180	4	160a 306 322 422 476	25		5900020036728
 Food Lion 18 Eggs Large White	124	10.6	0	8.8			2.6	124	1		340		0035826089601
-Food Lion Granny Smith Apples	49	0	13.7	0	10.4	2.2	0	0	1		182		0035826086433
+Food Lion Granny Smith Apples	49	0	13.7	0	10.4	2.2	0	0	1		182		0035826086433	medium apple:182
 Food Lion Strawberry Whole Milk	88	3.3	12.1	3.3	11.7	0	1.9	46	-		240	1	0035826205476
 Nestlé Lion Caramel & Chocolate	407	8.1	73.1	7.4	24.5	7	1.1	192	4	322	30		7613031370641
 Nestlé Céréales Lion Caramel & Chocolat	412	7.3	76	7.6	28.8	5	3	203	4	150c 202 322 440	30		7613033309106
@@ -20,86 +20,86 @@ Food Lion Potato Chips Kettle BBQ	529	7.1	60	28.2	7.1	3.5		494	-		28		0035826201
 Cœur de Lion Le Coutances Du Cotentin	100	5	0	9	0	0	6	0			30		3161914493047
 Big Mountain Foods Lion's Mane Mushroom Crumble	130	9	8	9	2	2	5	260	4				0777744000008
 Food Lion Chicken broth	2	0	0.4	0	0.4	0	0	346	4				0035826095428
-Food Lion Eggs	140	12	0	10	0	0	3	140	1		50		0035826089588
-Food Lion Black Beans	85	5.4	15.4	0	0.8	3.8	0	308	3		130		0035826040534
-Food Lion Rigatoni Enriched Macaroni Product	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826041098
+Food Lion Eggs	140	12	0	10	0	0	3	140	1		50		0035826089588	egg:50
+Food Lion Black Beans	85	5.4	15.4	0	0.8	3.8	0	308	3		130		0035826040534	cup:260
+Food Lion Rigatoni Enriched Macaroni Product	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826041098	cup:74.7
 Food Lion bakery Italian loaf thinly sliced	278	8.5	35.3	10.3	9.5	5.2	1.5	4321	4	282 300 905 905a			0212588302296
-Food Lion Classic orzo enriched macaroni product	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826108937
+Food Lion Classic orzo enriched macaroni product	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826108937	cup:168
 Food Lion Fat Free Milk	33	3.3	5	0	5		0	0	1		240	1	0035826089755
-Food Lion Greek Nonfat Yogurt Plain	59	10	4.7	0	3.5	0.6	0	32	1		170		0035826106254
+Food Lion Greek Nonfat Yogurt Plain	59	10	4.7	0	3.5	0.6	0	32	1		170		0035826106254	cup:226.7
 Food Lion Large Pitted Ripe Olives	100	0	6.7	10	0	0	0	800	3	579	15		0035826022615
 Food Lion Medium Cheddar Cheese	393	21.4	3.6	32.1	0	0	17.9	643	4	160b	28		0035826078216
-Food Lion Natural Creamy Peanut Butter Spread	594	21.9	18.8	50	9.4	6.2	9.4	438	3		32		0035826085368
+Food Lion Natural Creamy Peanut Butter Spread	594	21.9	18.8	50	9.4	6.2	9.4	438	3		32		0035826085368	tbsp:16
 Food Lion Sharp Cheddar Cheese	393	21.4	0.4	32.1			17.9	643	4	160b	28		0035826024800
 Food Lion Spanish Olives	179	0	3.6	18.6	0	0	4.3	1429	4	202 270 401 412	15		0035826022592
 Food Lion Whole Milk	62	3.3	5	3.3	5	0	2.1	52	1		240		0035826089748
 Food Lion Flour Tortillas	298	8.8	49.1	7.9	1.8	3.5	3.5	579	4	500 521	57		0035826098559
 Food Lion White Corn	64	1.6	13.6	0.8	3.2	1.6	0	240	3		125		0035826069023
 Food Lion Corn Chips	571	7.1	57.1	35.7	0		5.4	500	3				0035826111951
-Food Lion Cut green beans	12	0.8	2.5	0	0	0.8	0	12			120		0035826098948
-Food Lion 1% Low Fat Milk	46	3.3	5.4	1	5	0	0.6	52	1		240	1	0035826089663
-Food Lion Bouillon Cubes, Chicken	125	0	25	0	25		0	23000	4	330 621	4		0035826046277
-Food Lion Peach mango salsa	67	0	13.3	0	13.3	0	0	400	4		30		0035826075628
-Food lion, baked whole wheat crackers, original	429	10.7	71.4	14.3	0	10.7	1.8	571	3		28		0035826096951
+Food Lion Cut green beans	12	0.8	2.5	0	0	0.8	0	12			120		0035826098948	cup:240
+Food Lion 1% Low Fat Milk	46	3.3	5.4	1	5	0	0.6	52	1		240	1	0035826089663	cup:240
+Food Lion Bouillon Cubes, Chicken	125	0	25	0	25		0	23000	4	330 621	4		0035826046277	cube:4
+Food Lion Peach mango salsa	67	0	13.3	0	13.3	0	0	400	4		30		0035826075628	tbsp:15
+Food lion, baked whole wheat crackers, original	429	10.7	71.4	14.3	0	10.7	1.8	571	3		28		0035826096951	cracker:4.7
 Food Lion FL Candy Cookies 16CT	500	7.1	67.9	21.4	39.3		8.9	375	-				0221355804994
 Food Lion Peanut Butter Trail Mix	531	18.8	46.9	31.2	15.6	6.2	10.9	391	-				0035826114365
-Food Lion Saltines	467	6.7	80	10	0	6.7	0	400		221 500	15		0035826097125
+Food Lion Saltines	467	6.7	80	10	0	6.7	0	400		221 500	15		0035826097125	cracker:3
 Food Lion Tomato Ketchup	118	0	29.4	0	23.5	0	0	941	-				19335633
 Food Lion Fat Free Half And Half	67	3.3	10	0	6.7	0	0	83	4	331 340 407 471	30	1	0035826202772
-Alpha Lion Creatine	0	0	0	0					-		5		0810037996487
-Food Lion brand extra crunchy peanut butter	562	21.9	25	46.9	9.4	6.2	7.8	297	-		32		0035826205445
-Nestlé Cereal Lion	405	8.1	73.1	7.4	24.5	7	1.1	189	4	322	100		7613033307201
+Alpha Lion Creatine	0	0	0	0					-		5		0810037996487	scoop:5
+Food Lion brand extra crunchy peanut butter	562	21.9	25	46.9	9.4	6.2	7.8	297	-		32		0035826205445	tbsp:16
+Nestlé Cereal Lion	405	8.1	73.1	7.4	24.5	7	1.1	189	4	322	100		7613033307201	tsp:100
 Cœur de Lion Le Bon Brie	351	17	1	31	0.5	0	22	560	3				3161910110801
 The Lions Kingdom Ostrich Fillet Steak	130	26.2	1	1.8	0.4	0.5	0.7	1224	-		125		5060743741139
-Food Lion Alaskan Pink Salmon	129	20	0	4.7	0	0	0.6	400	3		85		0035826203298
-Food Lion Texas Toast Garlic	385	5.8	34.6	25	1.9	1.9	4.8	673	4	282 471	52		0035826042194
+Food Lion Alaskan Pink Salmon	129	20	0	4.7	0	0	0.6	400	3		85		0035826203298	cup:170
+Food Lion Texas Toast Garlic	385	5.8	34.6	25	1.9	1.9	4.8	673	4	282 471	52		0035826042194	slice:52
 Food Lion Thin Spaghetti	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0035826086778
-Golden Lion Aromatic Shredded Duck And Pancakes	223	16	25	6.1	11	1	1.4	511	3		210		5016157079184
+Golden Lion Aromatic Shredded Duck And Pancakes	223	16	25	6.1	11	1	1.4	511	3		210		5016157079184	pack:210
 Food Lion Baby Cut Carrots	35	1.2	9.4	0	4.7	2.4	0	76	1				0035826086402
-Food Lion Hot Dog Chili Sauce	62	6.2	12.5	0	0	0	0	500	4	150c 621	16		0035826076779
-Food Lion Yellow mustard	0	0	0	0				1200	3		5		0035826088017
+Food Lion Hot Dog Chili Sauce	62	6.2	12.5	0	0	0	0	500	4	150c 621	16		0035826076779	tbsp:16
+Food Lion Yellow mustard	0	0	0	0				1200	3		5		0035826088017	tsp:5
 Buy Pinoy Ec Lion	483	6.7	70	18.3	6.7		16.6	1120	-				4806521794246
 Food Lion Dark Chocolate Chips	467	0	53.3	33.3	33.3	6.7	23.3	0	4	322	15		0035826200372
 Food Lion Dry Roasted Peanuts	571	21.4	21.4	46.4	3.6	7.1	7.1	607	4	621	28		0035826095787
 Food Lion Heavy Whipping Cream	333	0	6.7	33.3	0	0	23.3	33	4	407 433	15	1	0035826104908
-Food Lion Meat Flavored Pasta Sauce	55	1.6	8.6	1.9	5.5	1.6	0	321	3	330	128		0035826078278
+Food Lion Meat Flavored Pasta Sauce	55	1.6	8.6	1.9	5.5	1.6	0	321	3	330	128		0035826078278	cup:256
 Food Lion Muenster Cheese	357	25	0	28.6	0	0	17.9	643	3		28		0035826201386
-Food Lion Natural String Cheese, Mozzarella	286	25	3.6	21.4	0	0	12.5	536	3		28		0035826091185
-Food Lion Penne Rigate	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826042903
-Food Lion Raisin Bran	322	8.5	78	1.7	27.1	13.6	0	339	3		59		0035826205193
+Food Lion Natural String Cheese, Mozzarella	286	25	3.6	21.4	0	0	12.5	536	3		28		0035826091185	piece:28
+Food Lion Penne Rigate	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826042903	cup:74.7
+Food Lion Raisin Bran	322	8.5	78	1.7	27.1	13.6	0	339	3		59		0035826205193	cup:59
 Food Lion Spicy Mexican Style Cheese Blend	393	21.4	0	32.1	0	0	17.9	643	3	235	28		0035826204837
-Food Lion Traditional Pasta sauce	47	1.6	8.6	1.2	5.5	1.6	0	375	3	330	128		0035826078261
+Food Lion Traditional Pasta sauce	47	1.6	8.6	1.2	5.5	1.6	0	375	3	330	128		0035826078261	cup:256
 Food Lion Traditional Refried Beans	100	5.8	16.7	0.8	0.8	4.2	0	300	3		120		0035826010339
-Food Lion Unsalted Sweet Cream Butter	714	0	0	78.6	0	0	50	0	4		14		0035826090607
+Food Lion Unsalted Sweet Cream Butter	714	0	0	78.6	0	0	50	0	4		14		0035826090607	tbsp:14
 Food Lion Bartlett pear halves	48	0	12.1	0	8.9	1.6	0	0	1				0035826111364
-Food Lion Beef Flavor Bouillon Cubes	125	0	25	0	25		0	23000	4	150c 330 621	4		0035826046260
-Food Lion Colby Jack Cheese Slices	391	26.1	0	30.4	0	0	19.6	609	4	160b	23		0035826059673
+Food Lion Beef Flavor Bouillon Cubes	125	0	25	0	25		0	23000	4	150c 330 621	4		0035826046260	cube:4
+Food Lion Colby Jack Cheese Slices	391	26.1	0	30.4	0	0	19.6	609	4	160b	23		0035826059673	slice:23
 Food Lion Cracker Cuts Colby Jack Cheese	394	24.2	0	30.3	0	0	18.2	606	4		33		0035826205346
-Food Lion Easy Living Cereal, Crispy Oat Squares, Cinnamon	381	9.5	81	3.6	23.8	4.8	0	500	4	150c 306 339	42		0035826105974
-Food Lion Enriched Long Grain White Rice	355	6.7	82.2	0	0	2.2	0	0	1		45		0035826095572
+Food Lion Easy Living Cereal, Crispy Oat Squares, Cinnamon	381	9.5	81	3.6	23.8	4.8	0	500	4	150c 306 339	42		0035826105974	cup:42
+Food Lion Enriched Long Grain White Rice	355	6.7	82.2	0	0	2.2	0	0	1		45		0035826095572	cup dry:90
 Food Lion Instant Oatmeal Maple Brown Sugar	370	9.3	75.9	5.6	33.3	7.4	0.9	630	4	150c 412	54		0035826115324
 Food Lion Mayonnaise	714	0	0	78.6	0	0	14.3	4340	4	385	14		0035826102492
 Food Lion Oyster crackers	467	6.7	73.3	10	0	0	0	1130	3	319 330 500	15		0035826081803
-Food Lion Raisin Bran Cereal	390	15.3	78	0	27.1	10.2	0	339	3		59		0035826206961
+Food Lion Raisin Bran Cereal	390	15.3	78	0	27.1	10.2	0	339	3		59		0035826206961	cup:59
 Food Lion Shredded Wheat	365	9.5	84.1	1.6	20.6	7.9	0	0	4	321 428			0035826071583
 Food Lion Spaghetti	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826086785
 Food Lion Strawberry Yogurt	47	2.9	8.2	0	4.7	0	0	50	4	202 330 440 950 955	170		0035826115232
 Food lion Golden crackers original	500	6.2	62.5	25	6.2	0	6.2	656	4	221 319 322 330 341 500	16		0035826101594
 Laird Caramel superfood creamer w lions mane	133	0	26.7	6.7	26.7	0	6.7	133	4	500	15	1	0810005134613
 Lion Raisins	300	2.5	80	0	60	5	0	0	1		40		0076161015016
-Food Lion Baked Mini Pretzels	400	10	80	3.3	0	3.3	0	1067	3	500	30		0035826087799
+Food Lion Baked Mini Pretzels	400	10	80	3.3	0	3.3	0	1067	3	500	30		0035826087799	piece:1.4
 Food Lion Brown Gravy Mix	333	0	66.7	0	0	0	0	5667	4	150a 330 471 627 631	6		0035826078490
-Food Lion Cheese Crackers	500	6.7	60	23.3	0	3.3	5	667	4	100 270 330 500 621	30		0035826085375
-Food Lion Classic Alfredo Pasta Sauce	81	1.6	6.5	5.6	1.6	0	1.6	532	4	270 415	62		0035826083005
+Food Lion Cheese Crackers	500	6.7	60	23.3	0	3.3	5	667	4	100 270 330 500 621	30		0035826085375	cracker:1.2
+Food Lion Classic Alfredo Pasta Sauce	81	1.6	6.5	5.6	1.6	0	1.6	532	4	270 415	62		0035826083005	cup:248
 Food Lion Corn	45	1.3	7.7	0.6	3.2	1.3	0	6	1		125		0035826098962
-Food Lion Creamy Peanut Butter	562	21.9	25	46.9	12.5	6.2	9.4	391	4		32		0035826094483
-Food Lion Egg Whites	54	10.9	0	0	0	0	0	163	1		46		0035826093271
-Food Lion Enriched Homestyle White Sliced Bread	269	7.7	50	1.9	3.8	0	0	462	4	282	26		0035826091239
+Food Lion Creamy Peanut Butter	562	21.9	25	46.9	12.5	6.2	9.4	391	4		32		0035826094483	tbsp:16
+Food Lion Egg Whites	54	10.9	0	0	0	0	0	163	1		46		0035826093271	tbsp:15.3
+Food Lion Enriched Homestyle White Sliced Bread	269	7.7	50	1.9	3.8	0	0	462	4	282	26		0035826091239	slice:26
 Food Lion Fresh Broccoli Cuts	34	1.1	4.6	0	2.3	2.3	0	23	1		87		0035826034892
-Food Lion Ground Beef	301	16.8	0	24.8			8.8	53	1		113		0035826094025
+Food Lion Ground Beef	301	16.8	0	24.8			8.8	53	1		113		0035826094025	patty:113
 Food Lion Half and Half	133	3.3	3.3	11.7	3.3		6.7	83	1		30	1	0035826089922
-Food Lion Halved Pecans	700	10	13.3	73.3	3.3	10	6.7	0	1		30		0035826070487
-Food Lion Homestyle Pizza Sauce	48	1.6	7.9	1.6	4.8	1.6	0	397	4	330	63		0035826097446
+Food Lion Halved Pecans	700	10	13.3	73.3	3.3	10	6.7	0	1		30		0035826070487	cup:90.9
+Food Lion Homestyle Pizza Sauce	48	1.6	7.9	1.6	4.8	1.6	0	397	4	330	63		0035826097446	cup:252
 Food Lion Kosher Dill Pickle Slices	50	0	12.6	0	0		0	3	4	102 211 433	28		0035826029836
 Food Lion Kosher Dill Pickle Spears	18	0	3.6	0	0		0	929	4	102 211 433	28		0035826029850
 Food Lion Light Red Kidney Beans	77	5.4	16.1	0.4	1.5	5.4	0	200	4		130		0035826010452
@@ -107,36 +107,36 @@ Food Lion Lowfat Cottage Cheese	80	11.5	5.3	0.9	4.4		0.4	407	4	202 290 407 410 4
 Food Lion Milk	54	3.3	5.4	2.1	5	0	1.2	52	1			1	0035826089670
 Food Lion Original Sour Cream	200	3.3	3.3	16.7	3.3		11.7	50	1		30		0035826090485
 Food Lion Original Syrup	333	0	86.7	0	60	0	0	33	4	200 211 296 452 466	60		0035826094575
-Food Lion Pepper Jack Cheese Slices	391	26.1	4.3	30.4	0	0	17.4	652	3		23		0035826068798
-Food Lion Pitted Prunes	225	2.5	52.5	0	32.5	5	0	0	1		40		0035826103574
-Food Lion Pretzel Sticks	400	10	80	3.3	3.3	3.3	0.3	1067	3	500	30		0035826087812
-Food Lion Sliced cooked ham	89	16.1	1.8	2.7	1.8	0	0.9	714	4	250 316	56		0035826107183
+Food Lion Pepper Jack Cheese Slices	391	26.1	4.3	30.4	0	0	17.4	652	3		23		0035826068798	slice:23
+Food Lion Pitted Prunes	225	2.5	52.5	0	32.5	5	0	0	1		40		0035826103574	cup:160
+Food Lion Pretzel Sticks	400	10	80	3.3	3.3	3.3	0.3	1067	3	500	30		0035826087812	pretzel:1.2
+Food Lion Sliced cooked ham	89	16.1	1.8	2.7	1.8	0	0.9	714	4	250 316	56		0035826107183	slice:28
 Food Lion Solid White Albacore Tuna In Water	214	41.1	0	5.4	0	0	1.8	482	4	450	56		0035826096746
 Food Lion Thick & Chunky Salsa Mild	33	0	6.5	0	3.2	2.2	0	742	3	330	31		0035826098511
-Food Lion Thin Wheat Crackers	452	6.5	71	16.1	12.9	9.7	1.6	645	4	500	31		0035826096937
+Food Lion Thin Wheat Crackers	452	6.5	71	16.1	12.9	9.7	1.6	645	4	500	31		0035826096937	cracker:1.9
 Food Lion Waffles Homestyle	429	12.2	57.1	14.3	4.1	2	2	1020	4	450	70		0035826091451
-Food Lion Walnuts	667	16.7	13.3	66.7	3.3	6.7	6.7	0	1		30		0035826070494
+Food Lion Walnuts	667	16.7	13.3	66.7	3.3	6.7	6.7	0	1		30		0035826070494	cup:90.1
 Food Lion Whole Milk Cottage Cheese	106	11.5	4.4	4.4	3.5	0	2.7	381	4	202 290 407 410 412	113		0035826000873
 Food Lion Whole Milk Mozzarella Cheese	300	20	3.3	23.3	0	0	15	633	3		30		0035826084064
-Food Lion Whole greek yogurt	94	9.4	4.7	4.7	3.5	0.6	2.9	32	1		170		0035826106247
-Food Lion Diet Cola	0	0	0	0	0			10	4	150c 212 338 951	355	1	0035826086945
+Food Lion Whole greek yogurt	94	9.4	4.7	4.7	3.5	0.6	2.9	32	1		170		0035826106247	cup:226.7
+Food Lion Diet Cola	0	0	0	0	0			10	4	150c 212 338 951	355	1	0035826086945	can:355
 Food Lion Distilled Water	0	0	0	0	0	0	0	0	1			1	0035826087720
 Food Lion Extra Thin Swiss Cheese Slices	406	28.1	0	31.2			18.8	188	3		32		0035826094803
 Food Lion Golden Raisins	325	2.5	77.5	0	65	2.5		0	1		40		0035826075802
 Food Lion Half & Half	133	3.3	3.3	10	3.3		6.7	83	1		30	1	0035826089908
-Food Lion Pumpkin	33	0.8	8.3	0	3.3	2.5	0	4	1		120		0035826031549
-Food Lion Seasoning Mix Taco	333	16.7	66.7	0	16.7	16.7	0	7000	4	330	6		0035826006523
+Food Lion Pumpkin	33	0.8	8.3	0	3.3	2.5	0	4	1		120		0035826031549	cup:240
+Food Lion Seasoning Mix Taco	333	16.7	66.7	0	16.7	16.7	0	7000	4	330	6		0035826006523	tsp. mix:3
 Food Lion Spreadable Butter With Canola Oil	571	0	0	64.3	0	0	21.4	643	2		14		0035826095657
 Food Lion Tartar Sauce	233	0	13.3	20	10	0	3.3	533	4	338 415	30		0035826085214
 Food Lion All Purpose Flour	333	10	76.7	0	3.3	3.3	0	0	1		30		0035826092885
 Food Lion Apple Juice	46	0	11.7	0	11.7	0	0	12	1		237		0035826020581
 Food Lion Apple Juice From Concentrate	46	0	11.7	0	11.7	0	0	12	1		237		0035826082992
-Food Lion Bacon Pieces	429	42.9	0	28.6	0	0	14.3	2286	4	250 316	7		0035826070401
+Food Lion Bacon Pieces	429	42.9	0	28.6	0	0	14.3	2286	4	250 316	7		0035826070401	tbsp:7
 Food Lion Baked Beans With Brown Sugar & Bacon	123	5.4	23.1	0.8	9.2	3.8	0	400	4	150a 160c 250 316	130		0035826020673
 Food Lion Blackeyed Peas	69	4.6	12.3	0.4	0.8	2.3	0	238	4		130		0035826028716
 Food Lion Bread Crumbs Italian-Style	357	14.3	67.9	5.4	7.1	7.1		1393	4	170 202 270 282 322 341 516 517	28		0035826033062
 Food Lion Breakfast Sausage Links	327	14.5	3.6	29.1	3.6		9.1	764	4	310 320 330	55		0035826061638
-Food Lion Chewy Protein Bars	475	25	40	27.5	15	15	7.5	300	4	322	40		0035826087744
+Food Lion Chewy Protein Bars	475	25	40	27.5	15	15	7.5	300	4	322	40		0035826087744	bar:40
 Food Lion Chicken Breast With Rib Meat In Water	123	17.6	1.8	5.3	0	0	1.8	423	4		57		0035826045713
 Food Lion Chips Delight Chocolate Chips Cookies	485	3	69.7	21.2	36.4	3	7.6	333	4	322	33		0035826088338
 Food Lion Chopped Collard Greens	34	2.3	3.5	0	0	2.3	0	34	1		87		0035826042439
@@ -145,7 +145,7 @@ Food Lion Classic Condensed Tomato Soup	73	1.6	16.3	0	13	1.6	0	390	4	330	123		00
 Food Lion Club Soda	0	0	0	0	0			1	1	501	237		0035826021786
 Food Lion Coconut Oil Cooking Spray	0	0	0	0	0	0	0	0	4	322			0035826097316
 Food Lion Complete Pancake & Waffle Mix	354	7.7	70.8	3.9	16.9	1.5	1.5	892	4	500 541	65		0035826104045
-Food Lion Cream Cheese Spread	185	4.8	9.5	21.4	4.8	0	14.3	429	4	235 412	21		0035826050687
+Food Lion Cream Cheese Spread	185	4.8	9.5	21.4	4.8	0	14.3	429	4	235 412	21		0035826050687	thsp:10.5
 Food Lion Crispy Rice & Wheat Flakes With Oat	375	6.2	84.4	3.1	31.2	9.4	0	406	3		32		0035826084385
 Food Lion Crispy Rice & Wheat Flakes With Real Almonds & Vanilla Flavor	367	6.7	83.3	3.3	30	10	0	508	4	321	30		0035826081759
 Food Lion Diced Pimientos	19	0.8	3.9	0	2.3	0.8	0	231	3	330	130		0035826058218
@@ -159,18 +159,18 @@ Food Lion Iodized Salt	0	0	0	0	0	0	0	39333	4	500 554	2		0035826095145
 Food Lion Italian Cheese Blend	321	25	3.6	25	0	0	14.3	750	3		28		0035826090119
 Food Lion Jasmine Rice	356	6.7	80	0	0	0	0	0	1		45		0035826082947
 Food Lion Juice Drink	42	0	11.2	0	10.8	0	0	12	4	330 331	237		0035826031709
-Food Lion Light Sour Cream	133	3.3	10	8.3	6.7	0	5	133	4	202	30		0035826102041
+Food Lion Light Sour Cream	133	3.3	10	8.3	6.7	0	5	133	4	202	30		0035826102041	tbsp:15
 Food Lion Lima Beans	85	5.4	16.1	0	2.3	5.4	0	92	3	223 385	130		0035826010445
 Food Lion Mini Crispy Candy Cookies	429	7.1	64.3	17.9	35.7	0	10.7	304	4		28		0035826089458
 Food Lion Mixed Fruit	62	0	14.2	0	13.3	0	0	4	4	330	113		0035826051202
 Food Lion Monterey Jack Cheese	357	25	0	28.6	0	0	17.9	607	3		28		0035826060686
 Food Lion Mozzarella Cheese	286	25	7.1	21.4	3.6	0	10.7	689	3		28		0035826053138
-Food Lion Mozzarella Cheese Slices	304	21.7	4.3	19.6	0	0	10.9	652	3		23		0035826068804
+Food Lion Mozzarella Cheese Slices	304	21.7	4.3	19.6	0	0	10.9	652	3		23		0035826068804	slice:23
 Food Lion Mushroom Stems & Pieces	15	1.5	1.5	0	0	1.5	0	269	3	330	130		0035826098825
 Food Lion Natural Almonds	571	21.4	21.4	50	3.6	10.7	3.6	0	1		28		0035826095930
 Food Lion Nondairy Coffee Creamer	500	0	50	25	0	0	0	0	4	340 471	2		0035826096548
 Food Lion Nonfat Yogurt	59	3.5	11.2	0	7.1	0	0	56	4	202 330 407 440 951	170		0035826094353
-Food Lion Oats & More With Honey Cereal	385	7.7	84.6	3.9	17.9	5.1	0	359	4	321	39		0035826074980
+Food Lion Oats & More With Honey Cereal	385	7.7	84.6	3.9	17.9	5.1	0	359	4	321	39		0035826074980	cup:39
 Food Lion Old Fashioned Sugar Cones	385	7.7	92.3	0	23.1	0	0	154	4	150a 322	13		0035826071774
 Food Lion Original Seltzer Water	0	0	0	0	0	0	0	1	1		355		0035826074829
 Food Lion Parmesan Cheese	400	40	0	30	0	0	20	2400	3		5		0035826088048
@@ -180,7 +180,7 @@ Food Lion Pinto Beans	85	5.4	15.4	0	0.8	3.8	0	315	4	385	130		0035826025760
 Food Lion Pizza Bites	259	8.2	34.1	10.6	3.5	2.4	3.5	612	4		85		0035826075581
 Food Lion Restaurant Style Salsa	17	0	3.3	0	3.3	0	0	933	4		30		0035826046635
 Food Lion Rice Pilaf Mix	339	8.9	75	0	0	1.8	0	1375	4		57		0035826081124
-Food Lion Roasted & Salted Sunflower Seeds	600	20	16.7	53.3	3.3	6.7	5	733	3		30		0035826101358
+Food Lion Roasted & Salted Sunflower Seeds	600	20	16.7	53.3	3.3	6.7	5	733	3		30		0035826101358	cup:120
 Food Lion Salt	0	0	0	0	0	0	0	39333	3	554	2		0035826095152
 Food Lion Seedless Raisins	300	2.5	80	0	60	5	0	0	1		40		0035826093295
 Food Lion Sliced Beets	33	0.8	6.7	0	5	0.8	0	208	3		120		0035826029348
@@ -200,71 +200,71 @@ Food Lion Yellow Cornbread Mix	417	4.2	70.8	10.4	20.8	4.2	6.2	708	4	321 330 341 
 Food Lion Yellow Popcorn	325	10	72.5	3.8	0	12.5	0	0	1		40		0035826097682
 Lion Crunchy Peanut Butter	625	21.9	21.9	50	9.4	6.2	10.9	469	4		32		0035826091253
 Lion Honey Mustard	200	0	40	0	20	0.1	0.1	500	3	330	5		0035826053602
-Big Mountain Lion's Mane Mushroom Burger	108	10.8	5.8	5	0.8	0.8	0.4	317	4	401	120		0777744000138
+Big Mountain Lion's Mane Mushroom Burger	108	10.8	5.8	5	0.8	0.8	0.4	317	4	401	120		0777744000138	patty:120
 Food Lion Crispy Rice	390	7.3	87.8	1.2	9.8			585	3	306	41		0035826072344
 Food Lion Dry Roasted Peanuts, Lightly Roasted	571	21.4	21.4	50	3.6	7.1	7.1	304	4	621	28		0035826095794
 Food Lion Raw shrimp	71	13.4	0	0	0	0	0	339	4	452			0035826057013
 Lioni Fresh mozzarella	286	17.9	3.6	21.4	0	0	21.4	357	3		28		0614991300027
 Food Lion 100% Pure Avocado oil	800	0	0	93.3	0	0	13.3	0	2				0035826111623
-Food Lion 2% Reduced Fat Milk	54	3.3	5	2.1	5	0	1.2	52	1		240	1	0035826089731
-Food Lion Berry Medley	48	0.7	11.7	0	6.9	4.1	0	0	1		145		0035826038951
-Food Lion Brussels sprouts	47	3.5	8.2	0	0	3.5	0	12	1		85		0035826104991
+Food Lion 2% Reduced Fat Milk	54	3.3	5	2.1	5	0	1.2	52	1		240	1	0035826089731	cup:240
+Food Lion Berry Medley	48	0.7	11.7	0	6.9	4.1	0	0	1		145		0035826038951	cup:145
+Food Lion Brussels sprouts	47	3.5	8.2	0	0	3.5	0	12	1		85		0035826104991	brussels sprout:14.2
 Food Lion Cole Slaw	190	1	15	14	13	2	2.5	280	4	202 211 316 330 415			0035826108234
-Food Lion Deluxe Shells & Cheese Macaroni & Cheese Dinner	338	10.3	47.1	11.8	5.9	1.5	2.9	941	4	160a 160c 170 270 401 412 415 471	68		0035826105455
-Food Lion Fruit & Grain Cereal Bars Apple Cinnamon	351	2.7	67.6	8.1	29.7	8.1	0	311	4	1200 150 160b 202 281 296 330 331 341 401 412 415 422 440 450 466 471	37		0035826038470
+Food Lion Deluxe Shells & Cheese Macaroni & Cheese Dinner	338	10.3	47.1	11.8	5.9	1.5	2.9	941	4	160a 160c 170 270 401 412 415 471	68		0035826105455	container:68
+Food Lion Fruit & Grain Cereal Bars Apple Cinnamon	351	2.7	67.6	8.1	29.7	8.1	0	311	4	1200 150 160b 202 281 296 330 331 341 401 412 415 422 440 450 466 471	37		0035826038470	bar:37
 Food Lion Jumbo White Eggs	143	12.7	0	9.5	0	0	3.2	143	-				0035826089618
 Food Lion Kosher Baby Dill Pickles	18	0	3.6	0	0		0	929	4	102 211 433	28		0035826077707
 Food Lion Large White Grade A Eggs	140	12	0	10			3		-		50		0035826205452
-Food Lion Mandarin Orange Seltzer Water	0	0	0	0	0	0	0	0	4		355	1	0035826084668
-Food Lion Original Lowfat Yogurt Vanilla	76	4.8	15.4	1.1	14.5	0	0.7	79	4		227		0035826094254
+Food Lion Mandarin Orange Seltzer Water	0	0	0	0	0	0	0	0	4		355	1	0035826084668	can:355
+Food Lion Original Lowfat Yogurt Vanilla	76	4.8	15.4	1.1	14.5	0	0.7	79	4		227		0035826094254	cup:227
 Food Lion Ranch Dressing	433	0	3.3	46.7	3.3	0	6.7	867	4	202 338 385 415 627 631	30	1	0035826114020
-Food Lion Stuffed Manzanilla Spanish Olives With Minced Pimientos	179	0	3.6	17.9	0	0	3.6	2071	4	270 330 401 412	14		0035826043702
-Food Lion Syrup	333	0	86.7	0	56.7		0	217	4	150c 200 211 296 452 466	60	1	0035826094551
+Food Lion Stuffed Manzanilla Spanish Olives With Minced Pimientos	179	0	3.6	17.9	0	0	3.6	2071	4	270 330 401 412	14		0035826043702	olive:3.5
+Food Lion Syrup	333	0	86.7	0	56.7		0	217	4	150c 200 211 296 452 466	60	1	0035826094551	cup:240
 Food Lion Vanilla Wafers	484	3.2	71	19.4	25.8	0	3.2	290	4	500 503	31		0035826202093
-Food Lion Wild strawberry drink mix	312	0	93.8	0	0		0	0	4	102 129 133 306 322 330 552 950 951	2		0035826089069
+Food Lion Wild strawberry drink mix	312	0	93.8	0	0		0	0	4	102 129 133 306 322 330 552 950 951	2		0035826089069	packet:3.2
 Food lion coconut milk	177	0	2.5	17.7	1.3	0	15.2	31	-		80	1	0035826109026
-Lion and Globe	800	0	0	90	0	0	20	0	2		15	1	4898833500158
+Lion and Globe	800	0	0	90	0	0	20	0	2		15	1	4898833500158	tbsp:15
 Food Lion Boneless & Skinless Chicken Breasts Portions With Rib Meat	98	20.5	0	2.2	0	0	0.5	196	-		112		0035826085726
 Food Lion Buttermilk Waffles	286	7.1	41.4	11.4	4.3	1.4	1.4	714	4	450	70		0035826091468
-Food Lion Farfalle	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826042897
-Food Lion Homemade Vanilla Style Ice Cream	200	2.9	25.7	10	20	0	5.7	65	4	160b 407 412 415 433 466 471	70		0035826089212
+Food Lion Farfalle	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826042897	cup:74.7
+Food Lion Homemade Vanilla Style Ice Cream	200	2.9	25.7	10	20	0	5.7	65	4	160b 407 412 415 433 466 471	70		0035826089212	cup:140
 Food Lion Maple Syrup	367	0	90	0	0	0	0	17	2		30	1	0035826115300
-Food Lion 1% Lowfat Milk	46	3.3	5.4	1	5	0	0.6	54	1		240	1	0035826089724
+Food Lion 1% Lowfat Milk	46	3.3	5.4	1	5	0	0.6	54	1		240	1	0035826089724	cup:240
 Food Lion 100% Cranberry Juice Blend From Concentrate	46	0	11.7	0	11.7	0	0	13	4	440	240	1	0035826044259
 Food Lion 100% Juice	21	0.8	4.2	0	2.5	0.4	0	250	3	330	240	1	0035826076793
 Food Lion 100% Juice From Concentrate	50	0	12.1	0	12.1		0	12	1		240	1	0035826075369
-Food Lion 100% Pure Honey	286	0	81	0	76.2			0	2		21		0035826036995
+Food Lion 100% Pure Honey	286	0	81	0	76.2			0	2		21		0035826036995	tbsp:21
 Food Lion 100% White Grape Juice From Concentrate	58	0	15.8	0	15	0	0	12	3	224 300 330	240	1	0035826036155
-Food Lion Croutons Caesar Seasoned with Garlic & Parmesan Cheese	429	14.3	71.4	14.3	0	0	0	1161	4	160b 330	7		0035826077288
+Food Lion Croutons Caesar Seasoned with Garlic & Parmesan Cheese	429	14.3	71.4	14.3	0	0	0	1161	4	160b 330	7		0035826077288	tbsp:3.5
 Food Lion Dr. Perky Soda	42	0	11.6	0	11.6			10	4	150c 212 270 338 340	355	1	0035826087034
-Food Lion Elbow Macaroni	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826086761
+Food Lion Elbow Macaroni	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0035826086761	cup:112
 Food Lion Juice, Orange	200	1.7	45	0	40		0	0	1	330	60	1	0035826095046
 Food Lion Lasagna	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0035826008084
-Food Lion Mild taco sauce	62	0	12.5	0	6.2	0	0	656	4		16		0035826061942
+Food Lion Mild taco sauce	62	0	12.5	0	6.2	0	0	656	4		16		0035826061942	tbsp:16
 Food Lion Muffins	404	3.5	56.1	21.1	28.1	1.8	3.5	351	4	129 133 1510 1519 1520 202 211 263 281 412 415 460 471 481 491 500 541	57		0760366000242
-Food Lion Sandwich Steak	306	15.6	0	28.1	0	0	10.9	62	1		32		0035826083838
+Food Lion Sandwich Steak	306	15.6	0	28.1	0	0	10.9	62	1		32		0035826083838	cooked portion:32
 Food Lion Seltzer water	0	0	0	0	0			1	1		355	1	0035826074607
-Food Lion Sharp cheddar cheese snack slices	393	21.4	3.6	32.1	0	0	17.9	643	4	160b	28		0035826078230
-Food Lion Sweet peas	48	2.4	8.8	0	4	2.4	0	240	3		125		0035826098986
-Food Lion Syrup, Chocolate	263	2.6	63.2	0	42.1	2.6	0	66	4	202 415 435 471	38		0035826004512
-Food Lion Toasty peanut butter crackers	514	11.4	60	25.7	8.6	2.9	5.7	629	4	322 341 500 503	35		0035826031914
+Food Lion Sharp cheddar cheese snack slices	393	21.4	3.6	32.1	0	0	17.9	643	4	160b	28		0035826078230	slice:9.3
+Food Lion Sweet peas	48	2.4	8.8	0	4	2.4	0	240	3		125		0035826098986	cup:250
+Food Lion Syrup, Chocolate	263	2.6	63.2	0	42.1	2.6	0	66	4	202 415 435 471	38		0035826004512	tbsp:19
+Food Lion Toasty peanut butter crackers	514	11.4	60	25.7	8.6	2.9	5.7	629	4	322 341 500 503	35		0035826031914	package:35
 Food lion Pork rinds	500	57.1	7.1	28.6			14.3	2710	4	150c 262 330 627 631	14		0035826080837
-Food lion, lower sugar instant oatmeal, apple & cinnamon	355	9.7	74.2	4.8	19.4	9.7	0	403	4	330 412 955	31		0035826070074
-Food lion, peppermint starlites candy, peppermint	333	0	100	0	73.3		0	0	4	129 171	15		0035826096364
-Food lion, preserves, apricot	250	0	65	0	50			50	4	330	20		0035826029225
-Food lion, preserves, cherry	250	0	65	0	50			50	4	330 331 440	20		0035826037671
-Food lion, preserves, red raspberry	250	0	65	0	50			25	4	330 331 440	20		0035826029294
+Food lion, lower sugar instant oatmeal, apple & cinnamon	355	9.7	74.2	4.8	19.4	9.7	0	403	4	330 412 955	31		0035826070074	packet:31
+Food lion, peppermint starlites candy, peppermint	333	0	100	0	73.3		0	0	4	129 171	15		0035826096364	piece:5
+Food lion, preserves, apricot	250	0	65	0	50			50	4	330	20		0035826029225	tbsp:20
+Food lion, preserves, cherry	250	0	65	0	50			50	4	330 331 440	20		0035826037671	tbsp:20
+Food lion, preserves, red raspberry	250	0	65	0	50			25	4	330 331 440	20		0035826029294	tbsp:20
 Food lion, ragin' grape, grape soda	49	0	13.1	0	13.1			10	4	129 133 212 330	350	1	0035826087355
 Hannaford, diet soda, mountain lion	0	0	0	0	0			0	4	102 212 330 385 414 440 443 950 951 955	355	1	0041268191918
 Lioni Latticini Burrata Cheese	214	14.3	3.6	17.9	3.6	3.6	10.7	286	3		28		0614991900081
-Food Lion Trail mix	438	6.2	68.8	15.6	46.9	3.1	6.2	156			32		0035826114327
-Charlotte’s Web Lion’s Mane Mushroom Gummies	325	0	87.5	0	50	12.5		212	-		8		0843119100762
+Food Lion Trail mix	438	6.2	68.8	15.6	46.9	3.1	6.2	156			32		0035826114327	cup:128
+Charlotte’s Web Lion’s Mane Mushroom Gummies	325	0	87.5	0	50	12.5		212	-		8		0843119100762	gummy:4
 Food Lion Chocolate Chip Granola Bars	417	4.2	75	10.4	29.2	4.2	2.1	167	-		24		0035826108814
 Food Lion Cripsy Thin CrustThree Cheese Pizza	252	9.5	29.9	10.2	2	1.4	4.1	340	-				0035826102300
 Food Lion Diced Green Chiles	11	0	3.3	0	1.1	1.1	0	556	-				0035826112521
 Food Lion Diced tomatoes with green chiles mild	17	0.8	3.3	0	2.5	0.8	0	248	-				0035826102096
 Food Lion Five Cheese Thin Crust Pizza	236	11.8	22.2	11.1	2.1	1.4	6.2	458	-				0035826112125
-Food Lion Fl Everything Bagels 4pk	265	8.8	54	1.3	6.2	3.5	0	59	-		113		0222604304494
+Food Lion Fl Everything Bagels 4pk	265	8.8	54	1.3	6.2	3.5	0	59	-		113		0222604304494	bagel:113
 Food Lion Frozen Dark Sweet Cherries	64	1.4	15.7	0	12.9	2.1	0	0			140		0035826200860
 Food Lion Grilled Cheese Pasteurized Prepared Cheese Product	238	19	4.8	19	0	0	11.9	1476	4	200 270 280 428			0035826109866
 Food Lion Honey roasted peanuts	620	26.7	23.3	46.7	13.3	10	8.3	100	4	414 415			0035826110909
@@ -274,7 +274,7 @@ Food Lion Light Ranch Dressing	267	0	10	23.3	3.3	0	3.3	867	-				0035826114037
 Food Lion Linguine	357	12.5	75	1.8	3.6		0	0	-				0035826028686
 Food Lion Mayonaise	667	0	0	73.3	0	0	13.3	567	-				0035826102478
 Food Lion Original Canola Cooking Spray	0	0	0	0	0	0	0	0	4	322			0035826046659
-Food Lion Potato Chips Kettle Jalapeño	536	7.1	60.7	28.6	7.1	3.6	3.6	464	-		28		0035826201010
+Food Lion Potato Chips Kettle Jalapeño	536	7.1	60.7	28.6	7.1	3.6	3.6	464	-		28		0035826201010	chip:1.6
 Food Lion Reduced Fat Mozzarella Cheese	117	0	5	10	0	0	4.2	300	-		60		0035826208347
 Food Lion Roasted Sunflower Kernels	618	23.5	17.6	50	2.9		5.9	529	-				0035826110947
 Food Lion Sliced Yellow Cling Peaches	48	0.8	11.3	0	8.9	0.8	0	0					0035826111340
@@ -285,30 +285,30 @@ Food Lion Vegetable juice from concentrate	19	0.8	4.2	0	2.1	0.8	0	288	-				00358
 Food Lion Vegetable juice low sodium	21	0.4	4.6	0	3.3	0.8	0	58	4	330 627 631			0035826114518
 Food Lion Whole Chipotle Peppers in adobo sauce	50	1.7	10	0	3.3	3.3	0	867	-				0035826112514
 Food Lion Whole kernel corn	64	0.8	11.2	0.8	5.6		0	240					0035826099013
-Four Dogmatic Matcha latte mix with lion’s mane	500	16.7	33.3	33.3	16.7			0			6		0816897021048
+Four Dogmatic Matcha latte mix with lion’s mane	500	16.7	33.3	33.3	16.7			0			6		0816897021048	packet:6
 Godiva masterpieces milk chocolate caramel lion	423	3.8	57.7	23.1	46.2		13.5	115	-				0031290119486
-Liokareas Aceite de Oliva	867	0	0	100			13.3	0	2		15		0857874008508
+Liokareas Aceite de Oliva	867	0	0	100			13.3	0	2		15		0857874008508	tbsp:15
 Lion &Globe Pure peanut oil	800	0	0	91	0	0	16	0			15	1	4898833500400
-Lion hearts cereal	300	10	65	2.5	22.5	10	0	312	4	322	30		0850563002849
-Mushroom Elixir Mix with Lion’s Mane	333	0	66.7	0	0		0	500			3		4897039310394
+Lion hearts cereal	300	10	65	2.5	22.5	10	0	312	4	322	30		0850563002849	cup:30
+Mushroom Elixir Mix with Lion’s Mane	333	0	66.7	0	0		0	500			3		4897039310394	packet:3
 Food Lion Blueberry Bagels	265	8.8	54.9	0.9	5.3	3.5	0	531	4	129 133 143	113		0222603304495
 Food Lion Hearty Steak & Potato Soup	53	3.3	8.2	0.8	0.4	0.8	0.4	347	4	150c 270 621	245		0035826114976
-Food Lion Roteseria Chicken Leg Quarters	232	12.5	0	19.6	0	0		0	4		112		0222639304490
+Food Lion Roteseria Chicken Leg Quarters	232	12.5	0	19.6	0	0		0	4		112		0222639304490	o:28
 Food Lion Gelatin dessert	381	4.8	90.5	0	90.5			381	4	102 110 297 320 331 355 428 900 900a	21		0035826023193
-Food Lion Cheese Cubes	400	23.3	0	33.3			20	633	-		30		0035826201379
-Food Lion Fire Roasted Tomatoes	21	0.8	5	0	2.5	0.8	0	190	-		121		0035826200747
-Food Lion Orzo	357	12.5	73.2	0.9	3.6	3.6	0	0	-		56		0035826115713
-Food lion, corned beef	214	23.2	1.8	14.3	1.8	0	7.1	982	3	251	56		0035826004543
-Food lion, waffles, blueberry	314	5.7	47.1	10	10	1.4	1.4	643	4	129 132 322 330 450 466 500	70		0035826091444
-Laird Superfood Sweet and Creamy Superfood Creamer with Lion's Mane and Reishi	120	1	10	9	7		8	15			21		0810005133272
+Food Lion Cheese Cubes	400	23.3	0	33.3			20	633	-		30		0035826201379	cube:7.5
+Food Lion Fire Roasted Tomatoes	21	0.8	5	0	2.5	0.8	0	190	-		121		0035826200747	cup:242
+Food Lion Orzo	357	12.5	73.2	0.9	3.6	3.6	0	0	-		56		0035826115713	cup:224
+Food lion, corned beef	214	23.2	1.8	14.3	1.8	0	7.1	982	3	251	56		0035826004543	cup:224
+Food lion, waffles, blueberry	314	5.7	47.1	10	10	1.4	1.4	643	4	129 132 322 330 450 466 500	70		0035826091444	waffle:35
+Laird Superfood Sweet and Creamy Superfood Creamer with Lion's Mane and Reishi	120	1	10	9	7		8	15			21		0810005133272	pack:21
 Flying lion vietnamese style fish sauce ounce bottle	100	13.3	13.3	0	6.7		0	9933					0050561826298
 Food Lion Pink Lady Apples	52	0	14.3	0	10.4	1.9	0	0	-		154		0035826200433
 Alpha Lion Burn2O	0	0	0	0					-		15	1	0810037996807
-Alpha Lion Super Human 100% Whey Protein Isolate Anabolic Cereal	370	77.2	9.3	0	3.1	3.1		525	-		32		0810037994933
-Food Lion 90 Second Spanish Rice	184	3.2	37.6	2.4	0.8	2.4	0.4	368	-		125		0035826202598
+Alpha Lion Super Human 100% Whey Protein Isolate Anabolic Cereal	370	77.2	9.3	0	3.1	3.1		525	-		32		0810037994933	scoop:32.4
+Food Lion 90 Second Spanish Rice	184	3.2	37.6	2.4	0.8	2.4	0.4	368	-		125		0035826202598	package:250
 Food Lion Blue Rasberry soda	36	0	12.8	0	12.5	0	0		-				0035826114600
 Food Lion Blueberries & Cream Instant Oatmeal 30g Packet	367	10	73.3	5	26.7	6.7	0	467	-		30		0035826115218
-Food Lion Bulkie Rolls	300	10	57.5	3.8	8.8	1.2	0	537	-		80		0035826113399
+Food Lion Bulkie Rolls	300	10	57.5	3.8	8.8	1.2	0	537	-		80		0035826113399	roll:80
 Food Lion Chicken stock	8	1.7	0.4	0	0.4	0	0	212	-				0035826095411
 Food Lion Fl Evrythg Mini Bgl 10ct	279	11.6	48.8	3.5	4.7	2.3	0	419	-				0226587203997
 Food Lion Greek Nonfat Yogurt Vanilla	76	8.8	10	0	8.8		0		-				0035826106261
@@ -324,26 +324,26 @@ Food Lion Shredded Chicken Breast	107	19.6	1.8	2.7	0	0	0	571	-		56		003582620291
 Food Lion Slightly Sweet Tea	25	0	6.5	0					-		355	1	0035826202376
 Food Lion Strawberry preserves	250	0	65	0	45		0	0	-				0035826041647
 Food Lion Yellow Tortilla Chips	188	3.1	40.6	1.6	0	0	0		-		32		0225245203997
-Food lion Sourdough Bagels 4PK	244	8.4	49.6	0.8	3.4	3.4	0	681	-		119		0235737304491
-Lion Proteína	369	82	4.1	0		4.1		779	-		24		0850002207521
-Alpha Lion Super Human Extreme- Slaughtermelon	0	0	0	0					-		16		0810037995039
-Frosted Flakes Food Lion	390	4.9	90.2	0	36.6	0	0	463	-		41		0035826200891
+Food lion Sourdough Bagels 4PK	244	8.4	49.6	0.8	3.4	3.4	0	681	-		119		0235737304491	bagel:119
+Lion Proteína	369	82	4.1	0		4.1		779	-		24		0850002207521	scoop:24.4
+Alpha Lion Super Human Extreme- Slaughtermelon	0	0	0	0					-		16		0810037995039	scoop:16
+Frosted Flakes Food Lion	390	4.9	90.2	0	36.6	0	0	463	-		41		0035826200891	cup:32.8
 Nestle Lion Triple Crunchy	406	7.4	72.3	8.3	23.8	6.4	1.4	263	-		30		5900020050502
-Food Lion Apple Crumb Pie	272	1.8	38.6	12.3	15.8	0.9	6.1	272	-		114		0011233491299
-Food Lion Basmati Rice	200	3.2	43.2	1.6	0	2.4	0	0	-		125		0035826202567
+Food Lion Apple Crumb Pie	272	1.8	38.6	12.3	15.8	0.9	6.1	272	-		114		0011233491299	pie:682.6
+Food Lion Basmati Rice	200	3.2	43.2	1.6	0	2.4	0	0	-		125		0035826202567	packa:250
 Food Lion Beef And Beans Burrito	211	8.4	24.2	7.9	1.8	2.2	2.6	383	-		227		0850061353467
 Food Lion Breaded Chicken	210	17	13	10	0	0.5	1.5	1000	-		113		0233452307995
-Food Lion Coconut Pecan Cookie	470	4	53	26	29	4	13	430	-		100		0214961804991
-Food Lion Energy Trail Mix	500	16.7	43.3	33.3	30	6.7	6.7	217	-		30		0722648712762
-Food Lion Ham And Cheese Bistro Slider	174	14.7	13.8	6.7	2.7	0.9	3.1	683	-		224		0242578703499
-Food Lion Marshmallow Creme	333	0	83.3	0	75			83	-		12		0035826210784
-Food Lion Pistachios Kernels Roasted & Salted	533	20	26.7	43.3	6.7	10	5	433	-		30		0035826206732
+Food Lion Coconut Pecan Cookie	470	4	53	26	29	4	13	430	-		100		0214961804991	cookie:100
+Food Lion Energy Trail Mix	500	16.7	43.3	33.3	30	6.7	6.7	217	-		30		0722648712762	tbsp:10
+Food Lion Ham And Cheese Bistro Slider	174	14.7	13.8	6.7	2.7	0.9	3.1	683	-		224		0242578703499	slider:224
+Food Lion Marshmallow Creme	333	0	83.3	0	75			83	-		12		0035826210784	tbsp:6
+Food Lion Pistachios Kernels Roasted & Salted	533	20	26.7	43.3	6.7	10	5	433	-		30		0035826206732	cup:120
 Food Lion Plain Bagel	265	8.8	54.9	0.9	6.2	3.5	0	531	-		113		0222606304492
-Food Lion Refried Beans	100	5.4	16.2	1.9	0.8	3.8	0.8	454	-		130		0035826116369
-Food Lion Rising Crust Four Cheese Pizza	230	10.1	30.9	7.2	2.9	1.4	2.9	396	-		139		0035826205940
-Food Lion Thin And Crispy White Pizza	218	8.4	24.4	9.2	0.8	1.7	4.2	328	-		119		0035826205926
-Food lion Stir Fry Vegetables	35	2.4	7.1	0	2.4	2.4	0	24	-		85		0035826205674
-Freshcap Lion’s Mane	0	0	0	0					-		100		0627843795469
+Food Lion Refried Beans	100	5.4	16.2	1.9	0.8	3.8	0.8	454	-		130		0035826116369	cup:260
+Food Lion Rising Crust Four Cheese Pizza	230	10.1	30.9	7.2	2.9	1.4	2.9	396	-		139		0035826205940	pizza:695
+Food Lion Thin And Crispy White Pizza	218	8.4	24.4	9.2	0.8	1.7	4.2	328	-		119		0035826205926	pizza:357.4
+Food lion Stir Fry Vegetables	35	2.4	7.1	0	2.4	2.4	0	24	-		85		0035826205674	cup:113.3
+Freshcap Lion’s Mane	0	0	0	0					-		100		0627843795469	capsule:50
 Mayo will - Food lion - Maison - Maison	454	7.1	0.8	46.7	0.8	0.8	2		-		240		0035826201874
 Neslet Lion	493	5.2	65.6	23	51.2	1.4	12.4		-		42		01446159
 Vienna Sausages By Food Lion	161	9.2	1.5	13			3.8		-		130		0035826203854
@@ -352,20 +352,20 @@ Lion chips	555	7	43	39	4	11	12	500	-				6223000417560
 Happiee Plant Based lions mane mushroom chunks	120	4.2	17.2	3.8	3.2	3.1	2.9	315	4	330	180		5061021900194
 Nestlé Lion Bar Original	484	5.5	64.7	22.1	43.8		11.8	200	-		30		7613036141956
 Marks & Spencers Thick Cut Pork Lion Steak	172	20.8	1	9.9	1	0.5	3.7	40	1		175		29097821
-The lions Kingdom Antelope sous Vide steaks	115	22.5	4.2	0.7	2.9	0.5	0.3	511	4	150 160c 262 330 331 415 500	125		5060743745816
+The lions Kingdom Antelope sous Vide steaks	115	22.5	4.2	0.7	2.9	0.5	0.3	511	4	150 160c 262 330 331 415 500	125		5060743745816	steak:125
 Food Lion Instant grits	321	7.1	71.4	3.6	3.6	3.6	0	1571	4	102 110 270 320 322 330 340	28		0035826102508
 Lion Energy Mints	400	4	96	1.6	0	0	0	8	4	296 420 572 950 955	25		0667888438235
-Nestlé Lion	483	5.4	64.6	22.2	44.8	1.5	11.9	180	4	322 407 500	42		7613035318823
+Nestlé Lion	483	5.4	64.6	22.2	44.8	1.5	11.9	180	4	322 407 500	42		7613035318823	bar:42
 Happiee! Lion's Mane	113	4.1	16.4	3.4	0.9	2.8	2.6	275	4	270 327	95		5061021900217
 Nestlé Lion Bar White	500	5	64.7	24.3		0.3			-		30		8445291072305
 Food Lion 5ct Spicy Chicken Tender	195	16.8	9.7	9.7	0	0	1.3	584	-		113		0221137307996
 Food Lion Chewy Granola Bars	417	8.3	75	10.4	29.2	4.2	2.1	375	-				0035826108821
-Food Lion Gold Potatoes	74	2	17.6	0	0.7	1.4	0	0			148		0035826086327
+Food Lion Gold Potatoes	74	2	17.6	0	0.7	1.4	0	0			148		0035826086327	potato:148
 Godiva Lion de Belgique au chocolat au lait au caramel	455	4.5	61.4	22.7	2.3		13.6	114	-				0031290119547
-Chez Lionel Macaroni Fromage, Bacon Oignon Vert	162	6.9	19.5	6.3	2.4	0.9	1.5	417	-		333		0629016203726
+Chez Lionel Macaroni Fromage, Bacon Oignon Vert	162	6.9	19.5	6.3	2.4	0.9	1.5	417	-		333		0629016203726	du plat:1000
 Fieldless Lion’s Mane Mushrooms	35	2	7	0	2	2	0	10	-		100		0627987280494
 Lion's Prep Chicken Tikka Masala	156	13.2	16.1	4.3	4.6	1.3	2.3	240	-		389		0722837591468
-Shyne Lion's Mane Coffee	25	0.5	4	0	2	0		0	-		6		0628942373879
+Shyne Lion's Mane Coffee	25	0.5	4	0	2	0		0	-		6		0628942373879	tbsp:6
 Trempette du lion	300	0	6.7	26.7	6.7		0.7	800	-				0186994000773
 Ru-Yi Food Technology Lion's Mane Mushroom Soy Floss	450	25	40	20	15		7.5	720	-		20		4711246840836
 Food Lion Nashville Hot Chicken Tenders	257	12.4	15	16.8	0	0.8	2.7	531	-		113		0224943705000

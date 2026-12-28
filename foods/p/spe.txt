@@ -1,11 +1,11 @@
 Carrefour Palets Bretons Spécialité de Pont-Aven au beurre	529	6.2	60	29	20	1.5	19	440	3	500	17		3245390084422
 Crownfield Special Flakes Bran Flakes	362	10.3	65.7	2.6	13.6	17.5	0.6	252	3		50		20621483
-Aldi Specially Selected Protein Sourdough Toasting Loaf	234	19.3	32.3	2.1	2.1	4.4	0.2	370	4	300	56		4069365229156
+Aldi Specially Selected Protein Sourdough Toasting Loaf	234	19.3	32.3	2.1	2.1	4.4	0.2	370	4	300	56		4069365229156	slice:56
 Maître Jean Pierre Pain de mie Grandes Tranches Spécial Sandwich 7 Céréales	291	10.4	38.5	9.4	3.4	5	1	400	4	262	38		4056489235798
 Specially Selected Seeded Sourdough Bread	245	8.6	42.9	3.8	0.5	5.5	0.5	1	3		58		4088600246291
 Specially Selected Sourdough Loaf	214	7.1	44.6	0	0	1.8	0	0	3		56		4099100080414
-Specially Selected White Sourdough Toasting Loaf	241	8.5	47.6	0.9	2.2	3	0.2	300	3	300	46		4069365234716
-Specially Selected Small Batch Sourdough Round	209	9.3	44.2	0	0	0	0	419	4		43		4099100014020
+Specially Selected White Sourdough Toasting Loaf	241	8.5	47.6	0.9	2.2	3	0.2	300	3	300	46		4069365234716	slice:46
+Specially Selected Small Batch Sourdough Round	209	9.3	44.2	0	0	0	0	419	4		43		4099100014020	slice:43
 Baccara Desserts et Spécialité de Fruits	56	0.5	12	0.5	11		0.1	4	1	300			26043814
 The Jordans & Ryvita - A Division of ABF Grain Products Special Muesli	360	10	60	7.2	17	8.8	2	12	1		45		5010477348678
 Lotus Biscoff The Original Speculoos	484	4.9	72.6	19	38.1	1.3	8	368	3	500	8		5410126836066
@@ -16,7 +16,7 @@ Kellogg's Special K Extra Red Berries	359	7.7	84.6	1.3	30.8	7.7	0	615	4		39		004
 Kellogg's Cereales special K original	392	8	84	1.3	15	6	0.3	336	3		30		5050083296079
 Special Flakes Original	386	8.9	79.5	1.8	8.8	8.1	0.3	205	3		50		20621469
 Marks & Spencers Seeded Sliced Sourdough	251	9.9	40.1	4.9	2.4	3.6	0.7	850	1		90		29508273
-Specially Selected Dark Rye Sourdough	234	7.9	45.1	1.3	1.5	5.2	0.1	319	4		58		4088600327587
+Specially Selected Dark Rye Sourdough	234	7.9	45.1	1.3	1.5	5.2	0.1	319	4		58		4088600327587	slice:58
 Special K Chocolat Noir Pure Chocolade	424	8.2	81	6.1	17	6	3.2	256	4	322			5059319025711
 REWE Bio Speisequark Magerstufe	66	12	4.1	0.2	4.1	0	0.1	52	3		100		4337256080347
 Specially Selected Sicilian Extra Virgin Olive Oil	800	0	0	93.3	0	0	13.3	2	2		15	1	4099100069532
@@ -33,37 +33,37 @@ Specially Selected Manuka Multifloral Honey	340	0	80	0	70	0	0	0			10		4061462597
 Belin Potato puffed specialty	472	4.3	66	20	0.7	4	9.2	1200	3	392			7622202027154
 Kelloggs Special K Chocolate Almond	375	8.3	81.2	5.2	25	8.3	1	542	4	321 960			0064100142060
 Kellogg's Céréales Special k Protéines	360	20	68	7	18	7.4	1	0	4	306 500			0064100914520
-Specially Selected Mediterranean Style Pitta Breads	271	9.5	51	2.4	6.1	2.8	0.5	366	3	200 282	105		4061461268947
+Specially Selected Mediterranean Style Pitta Breads	271	9.5	51	2.4	6.1	2.8	0.5	366	3	200 282	105		4061461268947	pitta bread:105
 Classic Spécial Mie / Speciaal Kruim	220	8.4	36	3.1	3.3	7.1	0.3	400	4	282 300	48		3560070449675
 Specially Selected Canadian Maple Syrup	348	0	87	0	82	0	0	787	2		15	1	4088600225425
 Asda Extra Special Extra Special Mixed Seed Sourdough	270	12	37	6.5	2.1	8.5	0.7	332	3	300			5057172737154
 Crownfield Special flakes nature	373	8.7	76	2.1	11.6	7.5	0.5	200	4	471			4056489671435
 Claussen Kosher Dill Spears	18	0	3.6	0	0	0	0	1000	4	211 433	28		0044700092408
 Specially Selected Pesto Alla Genovese	263	3.6	2.9	26	2.1	3.3	4.9	86	4	270 300	48		4088600054513
-Perfetti Van Melle Gomme spearmint	4	0	1.5	0	0		0	0	4	420 421 460 950 955 965	2		0073390026660
-special K originales	375	18.8	75	1.6	12.5	0	0	625	-		32		0059724101388
+Perfetti Van Melle Gomme spearmint	4	0	1.5	0	0		0	0	4	420 421 460 950 955 965	2		0073390026660	piece:2
+special K originales	375	18.8	75	1.6	12.5	0	0	625	-		32		0059724101388	cup:32
 Crownfield Special Flakes Red Berries	382	8.9	77.5	2.6	11.5	6.5	0.7	148	3		100		20621452
-Marks & Spencers Lightly Salted Corn Tortillas Chips	481	5.5	62.7	21.9	1.4	5.7	2	300	3		25		00414234
+Marks & Spencers Lightly Salted Corn Tortillas Chips	481	5.5	62.7	21.9	1.4	5.7	2	300	3		25		00414234	pack:200
 SPECIAL K FIBRE Croccanti agglomerati dorati	393	8.1	57	12	18	13	1	256	4	322 500 503			5059319031200
 Spectrum Organic Virgin Coconut Oil	800	0	0	93.3			86.7				15		0022506934511
-Marks & Spencers Pork Cocktail Sausages	378	20.3	0.4	32.5	0	1.1	12.7	445	3		15		29512355
+Marks & Spencers Pork Cocktail Sausages	378	20.3	0.4	32.5	0	1.1	12.7	445	3		15		29512355	sausage:15
 Kellogg's Special Red Berries	359	5.1	87.2	1.3	28.2		0	641	4		39		0038000124891
-Specially Selected Sesame Seed Brioche Buns	281	10	52	9	10	4	2	540	4	471	50		4099100235241
+Specially Selected Sesame Seed Brioche Buns	281	10	52	9	10	4	2	540	4	471	50		4099100235241	bun:50
 Kellogg's Special K The Original	392	8	84	1.3	15	6	0.3	360	3		30		5000127163096
-Marks & Spencer All Butter Scottish Shortbread Fingers	517	5.5	59.3	28	17	2.8	17.5	280	3	500	18		00672566
+Marks & Spencer All Butter Scottish Shortbread Fingers	517	5.5	59.3	28	17	2.8	17.5	280	3	500	18		00672566	biscuit:17.5
 Marks & Spencer Multigrain Hoops	407	8.7	83.7	3.3	3.7	4.3	0.7	0	1		30		29455614
 Special Flakes Chocolat Noir	401	8.5	74.3	5.9	13.7	8.4	2.9	180	4	322	50		20621445
-Hershey's SPECIAL DARK chocolate chips	467	6.5	52	29.2	52	6.7	19.5	400	4	322	15		0034000146802
+Hershey's SPECIAL DARK chocolate chips	467	6.5	52	29.2	52	6.7	19.5	400	4	322	15		0034000146802	tbsp:15
 Specially Selected Sourdough Round	212	7.1	44.6	0	0	1.8	0	429	4	282 471 472e 510	56		4099100212358
 Grillo's Pickles Spear Classic Dill	18	0	3.6	0	0	0	0	714	3		28		0858996005048
 Kellogg's Special A Original	393	9	79	1.5	15	4.5	0.3	400	3		30		5050083739811
 Pain spécial Vollkornbrot au seigle 500g	218	5.5	41	1.5	3.5	9.1	0.2	480	3		71		3256225436095
 Endangered Species Chocolate 88% Cocoa Extreme Dark Chocolate	643	10.7	39.3	46.4	10.7	14.3	28.6		4	322	28		0037014242478
 Kellogg's Kelloggs Special K DRK Choc Almnd Bar	515	12.1	48.5	30.3	21.2	9.1	10.6	136	4	322 420 422			0064100113312
-Special K Vanilla Almond	386	6.8	82.7	3.4	27.5	9.1	0	120	4	321	44		0064100589919
-special K fruit & yogurt flavour with berry flavoured apples	364	6.8	86.4	3.4	31.8	9.1	1.1	477	4	270 296 321 322 330 470a	44		0064100351349
+Special K Vanilla Almond	386	6.8	82.7	3.4	27.5	9.1	0	120	4	321	44		0064100589919	cup:44
+special K fruit & yogurt flavour with berry flavoured apples	364	6.8	86.4	3.4	31.8	9.1	1.1	477	4	270 296 321 322 330 470a	44		0064100351349	cup:44
 Kellogg's Special K High Protein	421	22.9	42.9	16.1	4.5	1.6	1.4	68	4	322 392 422	28		5053827189927
-Special K Vanilla almond cereal	386	9.1	81.8	4.5	25	9.1	0.5	568	-		44		0059724101708
+Special K Vanilla almond cereal	386	9.1	81.8	4.5	25	9.1	0.5	568	-		44		0059724101708	cup:44
 Accro Haché vegetal special burger	240	18	3.8	16	0.5	4.2	1.9	440	4	461	100		3770018934204
 Marks & Spencers 4 White Rolls	240	8.9	48.4	0.6	4.1	2.6	0.6	780	3		75		29440689
 Special K Chocolat Noir Pure Chocolate	397	6.8	67	9.2	28	9.6	4.7	240	4	306 322 420 422 476	22		3159470204412
@@ -71,34 +71,34 @@ Special K Cereali Cocoa Hazelnut Flavour	379	21	64	2.6	13	7.6	0.9	90	4		100		505
 Specialty selected Jalapeño cheddar sourdough	246	12.3	42.3	2.6	0	0	1.8	776					4061459016925
 Kellogg's Special K Original	385	17.9	74.4	1.3	32.9	6.6		1775	4	321	39		0038000269851
 Hershey's Special dark mildly sweet chocolate	462	3.8	61.5	30.8	53.8	7.7	19.2	0	4	322 476	26		0034000195411
-ICE BREAKERS ICE CUBES Spearmint Sugar Free Gum	250	0	87	0	0		0	0	4	102 133 321 322 414 421 428 950 951 955 961 965 967	2		03484706
+ICE BREAKERS ICE CUBES Spearmint Sugar Free Gum	250	0	87	0	0		0	0	4	102 133 321 322 414 421 428 950 951 955 961 965 967	2		03484706	piece:2.3
 Kellogg's Special K Chocolat au Lait	390	7	62	9.6	25	14	5.1	240	4	170 306 322 420 422 476	20		5050083425691
-Extra Special 6 Sourdough Crumpets	180	5.2	37.6	0.5	0.8	2.3	0.1	404	4	202 450 501	55		4088600456461
+Extra Special 6 Sourdough Crumpets	180	5.2	37.6	0.5	0.8	2.3	0.1	404	4	202 450 501	55		4088600456461	crumpet:55
 Kellogg Europe Trading Special K Classic	392	8	84	1.3	15	6	0.3	336	3				5059319025841
-Marks & Spencer Low fat Greek style yogurt	71	5.2	6.6	2.6	5.8	1.4	1.7	0	1		18		00854252
-Marks & Spencers Chicken Tagine	109	9.8	8.8	3.4	2.8	1.8	0.8	112	3		390		29494507
-Specially Selected Bistro Bread	260	8	52	2	0	2	0	520	4	270	50		4061463468727
-Specially Selected Ciabatta Asiago Cheese Sandwich Rolls	259	9.4	49.4	2.4	1	4.4	2.4	506	3		85		4061462786242
-Special K Chocolatey Delight	381	7.1	81	7.1	28.6	7.1	4.8	595	4	322	42		0041192102455
+Marks & Spencer Low fat Greek style yogurt	71	5.2	6.6	2.6	5.8	1.4	1.7	0	1		18		00854252	tbsp:18
+Marks & Spencers Chicken Tagine	109	9.8	8.8	3.4	2.8	1.8	0.8	112	3		390		29494507	pack:390
+Specially Selected Bistro Bread	260	8	52	2	0	2	0	520	4	270	50		4061463468727	slice:50
+Specially Selected Ciabatta Asiago Cheese Sandwich Rolls	259	9.4	49.4	2.4	1	4.4	2.4	506	3		85		4061462786242	roll:85
+Special K Chocolatey Delight	381	7.1	81	7.1	28.6	7.1	4.8	595	4	322	42		0041192102455	cup:42
 Specially Selected Acacia Honey	329	0	81.9	0.2	81.2	0	0.1	0	2		15		4061463839473
-Marks & Spencers 4 Large White Baps	261	8.4	45	4.1	5	5.4	0.9	326	-		70		00672214
+Marks & Spencers 4 Large White Baps	261	8.4	45	4.1	5	5.4	0.9	326	-		70		00672214	bap:70
 Pain de mie spécial sandwich nature grandes tranches	284	7.2	49	5.8	4.7	3.6	0.5	440	4		36		3256220870511
-Marks & Spencer Intense Dark Chocolate 85% Cocoa Solids	612	10.1	24.6	49.9	15.9	12	30.5	4	3		10		00938112
+Marks & Spencer Intense Dark Chocolate 85% Cocoa Solids	612	10.1	24.6	49.9	15.9	12	30.5	4	3		10		00938112	square:10
 Kellogg Europe Trading SPECIAL K HIGH PROTEIN Cocoa & Nut	421	23	44	16	16	0	5.1	244	4	322 392 422	28		5053827190046
 Maille Spécialité Moutarde Fine Mi-Forte	290	3.9	9.3	27	4.5	0.3	2.7	1720	4	224 330 415			8722700035022
 Marks & Spencer Organic Houmous ~ With added extra virgin olive oil	298	6.4	9.5	25.1	0.7	4	3.4	287	3		100		00302661
 Marks & Spencer Single Origin Milk Chocolate	618	8.4	37.9	47.4	37.2	0	29.1	100	3				00938150
-Worldwide Foods Special Wholegrain, Wild & Red Rice	174	4.5	30.8	2.7	0.4	4.4	0.7	176	4	100	125		4088600043357
+Worldwide Foods Special Wholegrain, Wild & Red Rice	174	4.5	30.8	2.7	0.4	4.4	0.7	176	4	100	125		4088600043357	pack:250
 Extra Special Madagascan Dark Chocolate	590	8.5	34.5	44	28.5	9.5	26.5	20	3		20		5054781841210
 Specially Selected Really Nutty Granola	451	11.9	58.5	17.4	14.6	6.4	2	12	4		100		4088600169859
 Kellogg's Special k blueberry	400	4	80	8	28	4	4	320	4	296 321 322 330 415 422 460	25		0064100498150
 Special K Granola Bars - Dark Chocolate	370	14.8	63	11.1	25.9	14.8	5.6	320	4	1400 321 322 420 422 435 491	27		0064100782440
-M&S Food Sunflower and Spelt Toasting Loaf	263	8.5	42.6	5.9	1.5	2.8	0.8	256			79		29440672
-Special K Original	375	18.8	75	1.6	12.5	0	0	625	-		32		0064100143180
+M&S Food Sunflower and Spelt Toasting Loaf	263	8.5	42.6	5.9	1.5	2.8	0.8	256			79		29440672	slice:39.5
+Special K Original	375	18.8	75	1.6	12.5	0	0	625	-		32		0064100143180	cup:32
 Marks & Spencers Peanut Butter	591	26.4	11.9	48.3	5.7	8.8	7.7	1	1		100		29032617
 Marks & Spencers M&S Wildfarmed White Bread	251	9.2	48.4	1.4	2.8	3.9	0.2	312	4	300			29296071
 Special K Red Berries	390	8	83	1.4	16	6.6	0.3	292	3		100		5059319003931
-Worldwide Foods Special Mexican Style Rice	139	3.4	25.7	2	1.5	2.2	0.3	149	4	100 160c	100		4088600043340
+Worldwide Foods Special Mexican Style Rice	139	3.4	25.7	2	1.5	2.2	0.3	149	4	100 160c	100		4088600043340	pack:100
 Schär Speculoos	463	5	73	16	25		7.9	172	4	500 503	6		8008698032114
 Marks & Spencer Gut Ball	388	11.9	34	17.9	2.9	21.4	1.5	20					29428878
 Marks & Spencers Lightly salted pitta chips	472	10.7	69.4	16.4	2.3	2.6	1.3	220	3				00940863
@@ -111,12 +111,12 @@ Kellogg's Special K Fruit & Yogurt	381	7.1	85.7	2.4	31	7.1	0	452	4	270 306 321 3
 Specially Selected French baguette take & bake	241	7.4	46.3	1.9	0	1.9	0	593	3		54		4099100084153
 ALDI Central de Compras S. L. U Speculoos - Biscotto	449	5.1	71.8	16.7	29.5			359	-		8		4068263046261
 Hershey's Giant Hershey special dark mildly sweet chocolate with almonds	485	9.1	57.6	33.3	45.5	6.1	18.2	0	4	322 476			0034000195428
-Kellogg's Special K Strawberry Protein Meal Bars	400	26.7	46.7	13.3	20	20	8.9	378	4	322 330 415 420 422	45		0038000791314
+Kellogg's Special K Strawberry Protein Meal Bars	400	26.7	46.7	13.3	20	20	8.9	378	4	322 330 415 420 422	45		0038000791314	bar:45
 Prozis Superb Granola speculoos flavor	413	8.9	57	13	3.6	16	2	48	4	1200 306	25		5607780059270
 Vlasic Kosher Dill Spears	12	0	2.5	0	1.2	1.2		901	4	102 433	81		0054100000606
 Marks & Spencer Seeded Oatcakes	466	12.4	54.9	20.5	3.8	6.2	2	480	3	500 503			00964371
 Asia Specialities Dark Soy Sauce	111	2.2	25	0.5	25	0.6	0.1	5780	4	150c 202 270	100	1	4088600216638
-Specially Selected Sea Salt Crackers	478	7.7	67	19.6	5.1	1.7	1.6	900	4		23		4088600058306
+Specially Selected Sea Salt Crackers	478	7.7	67	19.6	5.1	1.7	1.6	900	4		23		4088600058306	cracker:5.8
 Paulaner Spezi	37	0	9.2	0	9.2		0	16	4	150d 300 330 338	500	1	4066600603405
 Specially Selected Organic Acacia Honey	307	0.4	76.4	0	76.4	0	0	0					4088600490243
 Karéléa Spéculoos	419	7.8	68	15	0	7.2	4	184	4	500 503 953 965	25		3760020503628
@@ -131,45 +131,45 @@ Neuhauser Pain Spécial Aux 5 Céréales Et Graines 500g	241	7.7	38	4.9	2.3	6.9	
 Marks & Spencer Tomato Ketchup	157	2	36.1	0.1	35.6	2	0.1	504	4	202			00819589
 Marks & Spencers Plant Kitchen No Chicken Kiev	242	14.4	10.7	14.9	0.7	3.5	3.5	712	4	270 407 461			29027200
 Reflets de France Galettes Bretonnes Spécialité de Pont-Aven au beurre	512	6	65	25	30	1.6	17	352	3		100		3245390084453
-Aldi Specially Selected Gourmet Rosemary Savoury Crackers	474	8.2	64.9	19.8	5.9	2.1	1.7	279	4		23		4088600058320
+Aldi Specially Selected Gourmet Rosemary Savoury Crackers	474	8.2	64.9	19.8	5.9	2.1	1.7	279	4		23		4088600058320	cracker:5.8
 Maître jean-Pierre Spécial mie Nature	335	6.7	75	0.2	45	4.1	0.2	8	4	200 202 282 412 471 481	100		20331245
-Specially Selected Pistachio Crème	536	5.2	62.9	29.1	62.3	0.6	10.4	100	4	100 140 322	15		4061462733130
+Specially Selected Pistachio Crème	536	5.2	62.9	29.1	62.3	0.6	10.4	100	4	100 140 322	15		4061462733130	tbsp:15
 Kellogg’s Special K High Protein Coffee & Cacao Bar	429	27	39	17	12	5.8	3.7		-		28		5059321006654
 Accro Spécial Kebab 100% Végétal	256	19	4.7	17	0.5	4	2	396	4	267			3760367390127
 Aldi Specially Selected Spanish Forest Clear Honey	329	0	81.9	0.2	81.2	0	0.1	0	2		100		4061463839299
 Special K Classic	393	8	84	1.3	15	6	0.3	336	3		30		5059319021157
 Marks & Spencers Wholegrain Sliced Rye Bread	190	5	34.8	1.1	2.4	10.2	0.3	480	1		71		29492398
 Marks & Spencers Reduced Fat Crinkle Cut Crisps Ready Salted	469	7.3	65.8	18.8	0.6	3.5	1.6	380	3		100		00767743
-Special K Original multi-grain touch of cinnamon lightly sweetened wheat, rice	356	25.4	66.1	2.5	13.6	8.5		441	4		59		0038000200663
+Special K Original multi-grain touch of cinnamon lightly sweetened wheat, rice	356	25.4	66.1	2.5	13.6	8.5		441	4		59		0038000200663	cup:44.4
 Marks & Spencer Italian Style Sausages	224	11.1	1.4	18	0.9	1	5.3	439	4	341	66		00923774
 Specially Selected Dried Mission Figs	275	2.5	62.5	0	45	10	0	0	3	202	40		4099100262162
-Kellogg's Special K Protein Original Multi-Grain Touch of Cinnamon	339	16.9	74.6	1.7	30.5	10.2	0	525	4	321	59		0041192102516
+Kellogg's Special K Protein Original Multi-Grain Touch of Cinnamon	339	16.9	74.6	1.7	30.5	10.2	0	525	4	321	59		0041192102516	cup:44.3
 Marks & Spencer 100% Extra Virgin Olive Oil Crisps with Mediterranean Sea Salt	523	5.9	52.1	31.4		4	4.6	0	3		31		29436637
 Marks & Spencers Corn Flakes	392	7.4	88.1	0.7	0.8	1.8	0.2	12	1		100		29455621
 Special K Protein Granola	403	21.1	61.4	10.5	17.5	10.5	1.8	0	4	392	57		0041192108228
-Specially Selected Sliced Brioche Loaf with Chocolate Chips	361	8.3	55.6	11.1	19.4	2.8	5.6	375	4	160a 322 471 481	36		4099100049787
+Specially Selected Sliced Brioche Loaf with Chocolate Chips	361	8.3	55.6	11.1	19.4	2.8	5.6	375	4	160a 322 471 481	36		4099100049787	slice:36
 Strawberry Crème Special K Cereal	405	42.9	30.9	19.1	0	11.9	1.2	619	4	955	42		0041192109157
-Member's Mark Pineapple Spears	57	0	17.1	0	15.7	0.7		0	4	330	140		0193968155216
-Specially Selected Greek Honey Vanilla Yogurt	118	4.1	14.7	4.7	13.5	0	2.9	62	4	440	170		4099100019803
-Utz Sourdough Specials Original Pretzels	357	7.1	75	5.4	0	3.6	0	1500	4	270 330	28		0041780002815
+Member's Mark Pineapple Spears	57	0	17.1	0	15.7	0.7		0	4	330	140		0193968155216	cup:280
+Specially Selected Greek Honey Vanilla Yogurt	118	4.1	14.7	4.7	13.5	0	2.9	62	4	440	170		4099100019803	cup:254.9
+Utz Sourdough Specials Original Pretzels	357	7.1	75	5.4	0	3.6	0	1500	4	270 330	28		0041780002815	pretzel:5.6
 Marks & Spencers Blueberries	45	0.9	9.1	0.2	9.1	1.5	0.1	0	1		550		00136181
 Marks & Spencers Pineapple & Grapefruit Sparkling Drink	20	0.1	3	0.1	2.5	0.5	0.1	100	4	160a 202 242 300 330 331 955	500		5059572001088
 Heinz Do NOT add English! This Barcode is not sold in English-speaking	40	1.6	5.9	0.1	5	0	0	24	4	296 955	50		8715700117140
 Marks & Spencers Lion's Mane	40	0	10	0	10	0.5		4	1		100	1	5059572003341
-Kettle Brand Special Sauce	500	7.1	57.1	28.6	3.6	3.6	3.6	607	4	270 330	28		0084114903860
-Specially Selected Brioche Hot Dog Buns	250	8.9	55.6	8.9	11.1	2.2	2.2	533	4	471	45		4099100000344
+Kettle Brand Special Sauce	500	7.1	57.1	28.6	3.6	3.6	3.6	607	4	270 330	28		0084114903860	chip:2.2
+Specially Selected Brioche Hot Dog Buns	250	8.9	55.6	8.9	11.1	2.2	2.2	533	4	471	45		4099100000344	bun:45
 Marks & Spencers All Butter Scottish Shortbread Petticoat Tails	512	5.5	59.1	27.8	15.6	1.8	16.4	680	3		15		29336654
 Marks & Spencers Cheddar Cheese Flatbread	463	20.5	46.9	20.1	1	6.3	8.7	740	-				29379491
 Privatmolkerei Bechtel Spécialité fromagère, pasteurisée	238	7.2	2.8	21.7	2.8	0	14.7	312	4	330			4056489526384
-Marks & Spencers Water Kefir Strawberry & Rhubarb	4	0	1.1	0	1	0.2		8	-		250	1	5059572107070
+Marks & Spencers Water Kefir Strawberry & Rhubarb	4	0	1.1	0	1	0.2		8	-		250	1	5059572107070	can:250
 Marks & Spencer Mackerel Fillets In Spring Water	201	19.6	0.6	13.4	0.1		5.5	0	-				2906140202030000
 Lotus Biscoff Speculoos pasta creamy	584	2.9	57	38.1	36.8	0.8	7.6	212	4	322 330 500	30		5410126026924
-Marks & Spencer Crafted Signature Sourdough Bread	226	9.4	43.7	0.8	1.7	3.1	0.2	472	1		800		29210053
+Marks & Spencer Crafted Signature Sourdough Bread	226	9.4	43.7	0.8	1.7	3.1	0.2	472	1		800		29210053	container:800
 Marks & Spencer Seeded Sourdough Loaf	241	9	41	4.5		6			3		100		29210039
 Marks & Spencers Peanut & Oat Granola	443	24	46.2	16.7	2.2	5.7	2.5	236	4		45		29306480
 Specially Selected Parmigiano Reggiano	402	32.4	0	29.7	0	0	19.9	1630	3		100		4088600557717
 Marks & Spencer Harissa chicken couscous salad	121	9.5	13.3	2.2	2.1	5.2	0.4	172		223			00850995
-Worldwide Foods Special Lime & Coriander Rice	154	3.8	26.7	2.6	0.7	2.5	0.9	129	4		125		4088600387031
+Worldwide Foods Special Lime & Coriander Rice	154	3.8	26.7	2.6	0.7	2.5	0.9	129	4		125		4088600387031	pouch:125
 Marks & Spencers Granola Almond and Honey	406	11.2	67.5	8.7	17.3	6.2	0.9	0	3		45		29308859
 Lidl Spécialité Laitière Framboise, Grenade, Baies de Goji	79	8.8	11	0	10			52	4	440	170		4056489055891
 Marque Repère Spécialité de fruits pomme poire sans sucres ajoutés	58	0.5	12	0.5	11	1.8	0.1	0	4	300 330	150		3564700855256
@@ -189,18 +189,18 @@ Kellogg's Special K	392	25	64	6.2	16		0.7	1784	4	321	56		0064100128064
 Kellogg's Special K Nourish Apple, Raspberries & Almonds	389	9.3	81.5	4.6	18.5		0.6	315	4	306 414	54		0064100113633
 Kellogg's Special K Nuts & Grain Cranberries & Almonds	424	9.1	57.6	18.2	0	9.1	4.5	136	4	414 420			0064100113343
 Marks & Spencer Peanut & Choc Chip	402	11.4	46.6	16.4	43.5	11.1	5	92	4	322			29217120
-Specially Selected Stone Oven Baked Artisan Flatbread	320	8	52	8	16	8	4	2320	4	471	50		4099100026078
-Kellogg's Special k Strawberry Flavour crisps	400	4	80	8	28	4	4	320	4	296 322 330 331 341 401 422 450 466 471 500	25		0064100128347
+Specially Selected Stone Oven Baked Artisan Flatbread	320	8	52	8	16	8	4	2320	4	471	50		4099100026078	flatbread:200
+Kellogg's Special k Strawberry Flavour crisps	400	4	80	8	28	4	4	320	4	296 322 330 331 341 401 422 450 466 471 500	25		0064100128347	crisp:12.5
 Sigdal Rye & Spelt Wholegrain Crispbread	458	20.8	50	25	0	16.7	2.1	417	-				7071848022380
 Envia Spécialité Laitière Myrtille, Mûre, Cassis & Cranberry	79	8.8	11	0	9.8	0	0	56	4	440	170		4056489055884
 Special K CRISPS Blueberry flavour	400	4	80	8	28	3.8	4	320	4	296 322 330 341 401 422 428 450 466 471 500			0064100498167
 Tetley Camomile Spearmint Orange Herbal Tea	0	0	0	0					-				0057174000848
 Hardcore Speak Greek To Me	240	3	32	13	5	4	2	200	-		50		0673513701506
-Point Heron Seafood Special Crab Meat	105	21.1	1.8	1.8				561	-		57		0850044451210
+Point Heron Seafood Special Crab Meat	105	21.1	1.8	1.8				561	-		57		0850044451210	can:171.2
 Seeberger Feine Spezialitäten Seed Mixture	603	30	6	49	2.6	8.3	6.4	16	1				4008258052006
 Nestlé NESCAFÉ SPECIAL FILTRE L'Original, Café Soluble, Boite de 25 Sticks	296	19.4	42.6	1.1	0	19.1	0.2	39	1		2		3033710076017
 Jordans Special Muesli	362	9	63	6.6	19	8.5	1.8	0	1		45		5010477370396
-Marks & Spencers Oat Crunch	458	8	59.3	19.3	20.6	7.6	8.3	1	3	500 503	14		29436156
+Marks & Spencers Oat Crunch	458	8	59.3	19.3	20.6	7.6	8.3	1	3	500 503	14		29436156	biscuit:14
 Carrefour Speculoos	484	5.7	74	18	34	1.4	8.6	332	3	500	17		3245413812216
 Marks and Spencer’s Popped red lentil tortillas	433	23.3	50.3	13.8	4.8	7.3	1.4	268			30		29489572
 Marks & Spencer Belgian dark chocolate	529	6	45.6	33.7	42.5	9.5	20.2	4	-				29087570
@@ -214,27 +214,27 @@ Marks & Spencer Red Pepper Pitta Chips	464	11	64.1	17.3	3.5	3.8	1.3	320	4	160c 3
 Marks & Spencers Authentic Greek Yoghurt with Vanilla	139	5	9.2	8.4	8.6	3.5	6	59	1		125		29308750
 Marks & Spencers Diet Pink Lemonade	4	0.1	0.6	0.1	0.2	0.5	0.1	8	4	202 242 296 330 331 955		1	29266654
 365 Whole Foods Market Spelt, Lentils & Brown Rice	147	9.2	22.5	8.9	0.4	4	0.4	325	3		249		0099482455118
-Aldi Specially Selected All Butter Croissants	368	7	49.1	15.8	7	1.8	8.8	333	4	160b 300 412 415 471	57		4061463659019
+Aldi Specially Selected All Butter Croissants	368	7	49.1	15.8	7	1.8	8.8	333	4	160b 300 412 415 471	57		4061463659019	croissant:57
 Special K Fruit & Yogurt	381	7.1	85.7	2.4	31	7.1	0	452	4	270 306 321 322 330	42		0041192103636
-Specially Selected Naan Flatbread	310	9.5	50.8	7.1	4.8	1.6	1.6	802	4	1400 450	126		4099100072532
+Specially Selected Naan Flatbread	310	9.5	50.8	7.1	4.8	1.6	1.6	802	4	1400 450	126		4099100072532	naan:126
 Specially Selected Raw Honey	286	0	81	0	81	0	0	0	2		21		4099100135763
 Specially Selected Sea salt & lime	469	6.9	62.8	19.7	1.7	6.4	1.9	348	3	330			4088600473314
 Specially Selected Seeded Crackers	467	13.3	66.7	16.7	0	10	1.7	600	3		30		4061461753764
 Waitrose Spelt Sourdough Bread	241	9.4	46	1.2	1	4.3	0.2	110	1		100		5000169410738
-Kellogg's Special K Chocolate Peanut Butter Protein Meal Bars	400	26.7	48.9	13.3	28.9	11.1	7.8	467	4	322 420 422 492	45		0038000791222
+Kellogg's Special K Chocolate Peanut Butter Protein Meal Bars	400	26.7	48.9	13.3	28.9	11.1	7.8	467	4	322 420 422 492	45		0038000791222	bar:45
 Mt. Olive Kosher Dill Spears	0	0	0	0	0.5	0.2	0	929	4	102 211 433	28		0009300006507
 Specially Selected Blackberry Fruit Spread	200	0	40	0	40			0	4	330 415 440	20		4099100112887
-Kelloggs Special Kelloggs breakfast cereal	405	7.1	81	7.1	31	7.1	6	595	4	322	42		0038000143632
+Kelloggs Special Kelloggs breakfast cereal	405	7.1	81	7.1	31	7.1	6	595	4	322	42		0038000143632	cup:42
 Spectrum Avocado Oil	857	0	0	100			14.3				14		0022506133051
 Gutes Land Speisequark	99	10.6	3.9	4.3	3.9		3.1	36	-		250		4316268741163
 Intermarché Spécialité Protéines de Pois x6 210G MONIQUE RANOU VEGETAL	232	14	4.7	17	1.4	2.3	1.9	600	4	415	35		3250392549480
 Marks & Spencer Mixed Greek Olives	180	1.7	1.4	18	0.3	2.6	2.3	3	3	224 270	35		29338702
 Marks & Spencers Nutrient Dense M&S Watsui Chicken	103	11.2	3.3	4	1.6	2.1	1.3	0			400		29493425
 San Francisco Pretzel Sourdough specials	382	8.2	73.3	4.5	0.3		1.5	1600	3	270 330 500	100		0041780202680
-Specially Selected Brioche Rolls	300	10	52.5	6.2	10	2.5	1.2	425			40		4099100059274
-Specially Selected Margherita Pinsa Flatbread	207	8.6	25.9	7.8	1.7	1.7	3.9	534	4	330 415	116		4061463444554
-Specially Selected Mozzarella cherry tomato and arugula	212	8.3	32.6	5.3	2.3	1.5	2.3	576	4	300 330	132		4099100013276
-Specially Selected Naan Garlic Flatbread	310	10.4	51.2	7.2	4	2.4	2	776	4	101 1400 341 450 500	125		4099100072525
+Specially Selected Brioche Rolls	300	10	52.5	6.2	10	2.5	1.2	425			40		4099100059274	roll:40
+Specially Selected Margherita Pinsa Flatbread	207	8.6	25.9	7.8	1.7	1.7	3.9	534	4	330 415	116		4061463444554	flatbread:348.3
+Specially Selected Mozzarella cherry tomato and arugula	212	8.3	32.6	5.3	2.3	1.5	2.3	576	4	300 330	132		4099100013276	pizza:400
+Specially Selected Naan Garlic Flatbread	310	10.4	51.2	7.2	4	2.4	2	776	4	101 1400 341 450 500	125		4099100072525	naan:125
 Lidl Sondey Gewürz-Spekulatius	447	5.8	70.2	18.7	27.2	2.5	9.4						4335619425163
 Specially Selected Maple Syrup	267	0	66.7	0	60	0	0	7	2		15	1	4099100262070
 Specially Selected Vanilla Super Premium Ice Cream	250	4.4	22.8	16.2	22.8	0.8	11	55	3		136		4099100045161
@@ -242,17 +242,17 @@ Marks & Spencers The Good Rasher Dry Cured Unsoked Bacon Rashers	170	19.3	1.8	9.
 Specially Selected Sea Salt Root Vegetable Crisps	536	4.4	48.8	37.2	23.6	8.4	2.8		-		100		4069366127048
 Carrefour Classic Spécial Miél Speciaal Kruim Nature / Natuur	247	7.1	48	2.1	7.5	3.9	0.2	393	4	282	48		3560070433063
 Marks & Spencers Greek style yogurt with live cultures and a layer of mango and	138	2.9	12.9	8.3	12.1	0.5	5.4	31	-				29481484
-Specially Selected Hawaiian Brioche Buns	320	8	56	7	12	2	3	400	-		50		4069365162620
+Specially Selected Hawaiian Brioche Buns	320	8	56	7	12	2	3	400	-		50		4069365162620	bun:50
 Specially Selected Passata Rustica	26	1.6	4.4	0	4.4	1		118	-		100		4069365252093
 Aldi Special Mushroom Rice	150	2.6	29.6	1.8	0.6	1.8	0.2	107	-		125		4061463864512
-Specially Selected Pesto Rosso	319	3.2	7.3	30.2	6.5	2.7	4.8	256	3	270 300	47		4088600054520
+Specially Selected Pesto Rosso	319	3.2	7.3	30.2	6.5	2.7	4.8	256	3	270 300	47		4088600054520	jar:188
 Marks & Spencer Soft White Farmhouse Sliced Loaf	248	8.2	46.7	2.4	3.2	3.4	0.5	354	4	471 472e	57		00263290
 Marks & Spencers Medium White Super Soft Loaf	239	8.7	43.9	2.1	5.7	3.6	0.6	410	4	300	80		00580304
 Marks & Spencers Soft Wholemeal Rolls	234	10.8	35.7	4.1	4.4	5.6	0.7	0	4	300 471	60		00518949
 Marks & Spencers Wholemeal seeded farmhouse	263	11.4	35	6.7	2.5	8.4	0.9	340	4		100		00496223
-Marks & Spencer Granary Farmhouse Bread	256	9.9	46.1	2.6	4.7	4.2	0.8	340	4	300	100		00580311
+Marks & Spencer Granary Farmhouse Bread	256	9.9	46.1	2.6	4.7	4.2	0.8	340	4	300	100		00580311	slice:50
 Marks & Spencers Robust Rye Bread	230	10.4	45.8	1.3	1.5	5.6	0.2	480	1		80		29360932
-Marks & Spencers The 30 70 medium sliced loaf	232	10	40.7	2.4	2.8	4	0.6	327	4	300	80		29420216
+Marks & Spencers The 30 70 medium sliced loaf	232	10	40.7	2.4	2.8	4	0.6	327	4	300	80		29420216	slice:40
 Marque Repère Pain spécial de Campagne	237	8.1	44.6	2.7	2.6	4.3	0.3	400	4	262 300 412 471	56		3564700756218
 Tesco Low Fat Special Flakes Rice & Wholewheat	373	8	80	1.3	13.7	4.7	0.3	130	3		30		5051140851385
 Marks & Spencer Sweet Potato, Parsnip And Beetroot Vegetable Crisps	534	5.6	36.3	38.1	21.1	11.5	3	392	3		25		29412082
@@ -283,36 +283,36 @@ Sojade Spécialité Biologique Fermentée Au Soja, Nature	52	4.8	1.6	2.9	0		0.4	
 Sojade Spécialité au soja, Pêche Fleur de Sureau	76	3.8	10.3	2.1	9.7		0.3	32	4				3273220183281
 Marks & Spencer Bang Bang Poke Bowl	125	5	14.1	5	6.1		1	252	3				29075782
 Marks & Spencer M&S Muesli Totally Nuts	413	13.8	49.3	14.9	3.5	13.3	2	12	4		45		29306497
-Marks & Spencers Dark chocolate with mint	610	9.5	24.9	49.9	15.6	11.4	6.1	4	3		20		29512089
+Marks & Spencers Dark chocolate with mint	610	9.5	24.9	49.9	15.6	11.4	6.1	4	3		20		29512089	bar:100
 Marks & Spencer Apple & Cinnamon Crunch	435	9.7	66.9	12.8	18.5	6.6	2.3	132	4	306 322 414	45		29313013
 Chabrior Barres de céréales chocolat noir (CT Spécial K) x6	406	7.7	72.7	8.6	27	3.7	4.1	246	4	150a 306 322 420	23		3250391495429
-Marks & Spencers Microwave Wholegrain Rice	167	3.4	32.1	1.9	0.1	3.9	0.3	12	3		125		29398119
+Marks & Spencers Microwave Wholegrain Rice	167	3.4	32.1	1.9	0.1	3.9	0.3	12	3		125		29398119	pack:250
 Specially Selected Barrel Aged Feta	290	16	0.5	25	0	0	18	1			30		4061462525261
 Specially Selected Very berry granola	438	11.5	63	13.6	16.2	8.8	1.7	8	4		45		4088600518299
 Marks & Spencers Organic Baked Beans in rich tomato sauce	81	4.6	12.4	0.4	4		0.1	196	4				29062140
-Specially Selected Bolognese Pasta Sauce	43	1.3	5.9	2.1	5.2	1.2	0.4	216	3	270	85		4088600054469
+Specially Selected Bolognese Pasta Sauce	43	1.3	5.9	2.1	5.2	1.2	0.4	216	3	270	85		4088600054469	jar:340
 Asda Classic pork chipolata sausages gluten free extra special	262	13	2.2	22	0.7		7.7	560	4	223 300 450			5054070135822
 Marks & Spencer Hazelnut & Sea Salt Vegan Chocolate	601	8.6	35.8	45.4	33.5	7.2	15.9	112	4	322			29211913
 Marks & Spencer Scottish Oatcakes (new recipe)	440	10.4	60	16	3.2	9.6	5.6	536	3	500	12		29405992
 Special K Crunchy Golden Clusters	393	8.1	57	12	18	13	1	256	4	322 500 503	45		5059319031170
 Wrigley's Extra Spearmint (46 Pieces)	150	0	62	0	0		0	0	4	320 322 414 420 421 422 903 950 951 955 967	100		4009900547680
 Marks & Spencer Chocolate Cookies M&S Milk Chocolate Cookies	487	6.7	59.6	24.5	42	0.8	13	160	4	322 500	70		29395439
-Specially Selected Wagyu Burgers	335	22.9	1.1	26.6	0.1	0	10.2	113			108		4061459888935
+Specially Selected Wagyu Burgers	335	22.9	1.1	26.6	0.1	0	10.2	113			108		4061459888935	burger:108
 Andechser Natur Do NOT add English if Barcode is sold only in German-speaking	42	3.4	3.8	1.5	3.8	0	1	52	1		250		4104060031960
 Ivoria Pâte à tartiner spéculos CREMEUX	583	3.4	53	39	31	3.2	6.9	176	4	322 330 500			3250393464645
 Les Belges Speculoos Pâte à Tartiner Creamy	579	3.4	58	37	34	0.8	7.5	200	4	322 330 500			5400101074422
 Charal Le spécial à l'oignon	192	13.8	5	12.7	0.4	1	5.7	360	4	503	100		3181231001732
 Marks & Spencer Unsalted Butter	745	0.7	0.7	82.2	0.7	0.1	49.5	39	2		100		00498593
 Spécialité Laitière Sucrée à La Vanille	77	7.6	11	0.5	11	0.5	0.1	36	4				3256229477155
-Marks & Spencers 6 Ultimate Crumpets	168	5.5	33.4	0.7	2.5	3	0.1	540	4	450 500	55		00018166
+Marks & Spencers 6 Ultimate Crumpets	168	5.5	33.4	0.7	2.5	3	0.1	540	4	450 500	55		00018166	crumpet:55
 Specially-Selected Caramelised Red Onion Chutney	208	1.1	50.2	0.1	49.7	1	0.1	576	3		15		4088600041582
 NESCAFÉ SPECIAL FILTRE Décaféiné, Café Soluble, Flacon de 100g	2	0	0	0	0	0	0	0	1				3033710074617
 Marks & Spencer Tarka Dal	166	5.4	10.5	10.2	2	3.7	0.8	220	3				00369848
 Marks & Spencers Very Berry & Orange Granola	418	8.2	65.5	11.8	22.5	8.3	1.7	12	4	1400			29308866
-Morrisons Wholemeal Sunflower & Spelt Loaf	243	10.7	34.3	5.2	2.5	7	0.9	259	4	260 282 300 471 472e	44		5010251737032
-Spectrum Organic Mayonnaise	707	0	0	78.6			10.7	643	3		14		0022506002357
+Morrisons Wholemeal Sunflower & Spelt Loaf	243	10.7	34.3	5.2	2.5	7	0.9	259	4	260 282 300 471 472e	44		5010251737032	slice:44
+Spectrum Organic Mayonnaise	707	0	0	78.6			10.7	643	3		14		0022506002357	tbsp:14
 Trader Joe's Speculoos Cookies	500	6.7	73.3	16.7	33.3	3.3	8.3	333	3	500	30		00502368
-Spectrum Organic Coconut Oil	800	0	0	93.3			86.7	0			15		0022506002005
+Spectrum Organic Coconut Oil	800	0	0	93.3			86.7	0			15		0022506002005	thsp:15
 Tesco Low Fat Red Fruit Special Flakes Rice & Wholewheat	370	7.4	79.9	1.5	15.6	3.5	0.4	240	3		30		5051140851460
 Aldi Specially Selected Extra Smooth Classic Houmous	302	6.2	6.7	26.3	0	6.7	3.1		3	202	100		4061462876080
 Marks & Spencer Dark milk chocolate with blood orange	573	9	42.4	39.5	37.3	6.1	24.3	40	3		100		29398003
@@ -324,21 +324,21 @@ Benton’s Speculoos Cookies	524	0	81	19	38.1	0	7.1	381	4	322 500	21		4061462736
 Marks & Spencer Double Chocolate Mini Bites	469	5.8	59.1	24	46	2.1	15	92	4	322 450 471 500	20		00332408
 Marks & Spencers Beef lasagna	166	9.7	10.3	9.1	2.6	1.8	4.7	320	3	1105 250 252 301			29149339
 Marks & Spencers British beef mince 5% fat	132	21.9	0.1	4.9	0.1	0.5	2	98	-		100		00489126
-Marks & Spencers Free Range Egg & Watercress Sandwich	233	8.8	21.4	11.9	1.5	2.3	3.3	432	4	471 472e	180		00485289
-Marks & Spencers Plain Kefir Drink	61	3.7	4.4	2.6	4	2.5	1.7	39			250		29493890
-Marks & Spencers SUPER SEEDED Bread	297	12	38.6	9.5	4	4.6	1.4	292	4	300	34		00724159
-Silver Swan Manufacturing Special soy sauce	55	4	8	0.5	0		0	7	4	150c 202	15	1	0079809001624
+Marks & Spencers Free Range Egg & Watercress Sandwich	233	8.8	21.4	11.9	1.5	2.3	3.3	432	4	471 472e	180		00485289	pack:180
+Marks & Spencers Plain Kefir Drink	61	3.7	4.4	2.6	4	2.5	1.7	39			250		29493890	botyle:250
+Marks & Spencers SUPER SEEDED Bread	297	12	38.6	9.5	4	4.6	1.4	292	4	300	34		00724159	slice:34
+Silver Swan Manufacturing Special soy sauce	55	4	8	0.5	0		0	7	4	150c 202	15	1	0079809001624	tbsp:15
 Specially Selected Italian Five Cheese Macaroni & Cheese	310	13.1	49.5	12.1	6.1	2	3.5	1091	4	160a 200 270 401 471	99		4061462590238
 Specially Selected Marinara Sauce	80	0.8	6.4	5.6	4	1.6	1.2	304	3		125		4061464272415
 Specially Selected Mild Spanish Chorizo Ring	418	21.3	4	34.9	4	0	12.2	1802	4	250 316 392	33		4088600398358
-Specially Selected Red Onion & Sweet Chili Jam Flatbread	254	9.2	41.5	6.3	2.8	1.4	1.4	423	4	330	142		4061461868550
-Specially Selected Vodka Sauce	104	1.6	6.4	8	4	1.6	2.8	304	4		125		4061464272514
-Spectrum Organic Ground Premium Flaxseed Dietary Supplement	500	21.4	28.6	42.9		28.6	3.6				14		0022506677890
-Worldwide Foods Special Savoury Chicken Flavour Rice	146	3.3	28.6	1.5	0.4	2.6	0.3	170	4	412	125		4088600341613
-Arrowhead Mills Organic spelt flakes	400	13.3	80	3.3	10	10	0	333	4		30		0074333374992
-Bunny Made with Whole Grain White Special Recipe Bread	248	7.4	49.7	1.1	5.2	5.1	0.2	134	4	200 282 300 322 341 471 481 516 517	57		0024126014499
-Endangered Species Chocolate Dark Chocolate (Chimpanzee)	607	7.1	50	39.3	28.6	10.7	25	0	4	322	28		0037014242379
-Marks & Spencers Roast Chicken & Avocado	190	11.7	20	6.4	1.6	2.8	1.4	354	4	300 471 472e	239		00062862
+Specially Selected Red Onion & Sweet Chili Jam Flatbread	254	9.2	41.5	6.3	2.8	1.4	1.4	423	4	330	142		4061461868550	flatbread:284
+Specially Selected Vodka Sauce	104	1.6	6.4	8	4	1.6	2.8	304	4		125		4061464272514	cup:250
+Spectrum Organic Ground Premium Flaxseed Dietary Supplement	500	21.4	28.6	42.9		28.6	3.6				14		0022506677890	tbsp:7
+Worldwide Foods Special Savoury Chicken Flavour Rice	146	3.3	28.6	1.5	0.4	2.6	0.3	170	4	412	125		4088600341613	pack:250
+Arrowhead Mills Organic spelt flakes	400	13.3	80	3.3	10	10	0	333	4		30		0074333374992	cup:30
+Bunny Made with Whole Grain White Special Recipe Bread	248	7.4	49.7	1.1	5.2	5.1	0.2	134	4	200 282 300 322 341 471 481 516 517	57		0024126014499	slice:28.5
+Endangered Species Chocolate Dark Chocolate (Chimpanzee)	607	7.1	50	39.3	28.6	10.7	25	0	4	322	28		0037014242379	bar:84.8
+Marks & Spencers Roast Chicken & Avocado	190	11.7	20	6.4	1.6	2.8	1.4	354	4	300 471 472e	239		00062862	sandwich:239
 Special K Milk Chocolate	123	2.3	24	1.5	6.3	1.6	0.8		4	322	30		5053827142281
 Spectrum Toasted Sesame Oil	800	0	0	93.3			10	0			15		0022506125100
 Wrigley's Orbit Spearmint	149	0	62	0	0		0	0	4	414 422 903 950 951 955 967			4009900412117
@@ -346,9 +346,9 @@ Better made special Potato sticks original	571	7.1	50	39.3	0	3.6	10.7	607			28		
 Kellogg's Special K Milk Chocolate	390	7	62	9.6	25	14	5.1	240	4	170 306 322 420 422 476	20		5059321004698
 Marks & Spencers Greek style yogurt with mango & passion fruit	107	5	16.7	5.5	14.6	0.5	3.6	48	-				29481477
 Marks & Spencers HYDRATING VITAMIN WATER with ELECTROLYTES Pineapple & Passion Fruit	20	0	4.9	0				0			500		5059572001439
-Spectrum Sesame Oil Expeller Pressed Refined	800	0	0	93.3			13.3	0	2		15	1	0022506115101
+Spectrum Sesame Oil Expeller Pressed Refined	800	0	0	93.3			13.3	0	2		15	1	0022506115101	tbsp:15
 Kellogg's Special K Oats & Honey Cereal	357	7.1	85.7	2.4	26.2	9.5	0	500	4	306			0038000200823
-Marks & Spencer 5 Multigrain Bagels	268	11.3	45.5	3.3	3.9	5.4	0.5	275	4	300	80		29296057
+Marks & Spencer 5 Multigrain Bagels	268	11.3	45.5	3.3	3.9	5.4	0.5	275	4	300	80		29296057	bagel:80
 Marks & Spencer British Chargrilled Chicken Slices	136	28.9	0.1	2.1	0.1	0.5	0.6	1	-		120		00355766
 Marks & Spencer Porridge Traditional Rolled Oats	352	14.7	64.1	2.4	12	7.5	0.5	80					29310753
 Marks & Spencers SAISS SWISS SWI DARK CHOCOLATE MARKS -FOOD- CHOC p	548	5.8	47.5	35.4	44.2	8.3	21.1	8	4	322			29402380
@@ -358,31 +358,31 @@ Specially Selected Spaghetti alla Puttanesca	145	4.5	23.6	3.2	1.8	1.8	0.5	473	3	
 Aldi Specially Selected Deli Style Ham	148	25.2	0.4	5	0.4	0	1.7	50000	-		100		4061459618969
 Bunny Honey Wheat Special Recipe Bread	250	10.7	50	3.6	7.1	3.6	0	66	4	200 282 300 322 341 471 481 516 517	28		0024126014352
 Grillo's Pickles Hot Spears	18	0	3.6	0	0	0	0	750	3		28		0858996005055
-Kellogg's Special K Milk Chocolate Flavour	390	7	62	9.6	26	14	5.1	1	-		20		5059321006715
-Special K Chocolate Peanut Butter Protein Meal Bars	400	26.7	42.2	17.8	13.3	13.3	8.9	467	4	322 420 422 492	45		0038000291722
+Kellogg's Special K Milk Chocolate Flavour	390	7	62	9.6	26	14	5.1	1	-		20		5059321006715	bar:20
+Special K Chocolate Peanut Butter Protein Meal Bars	400	26.7	42.2	17.8	13.3	13.3	8.9	467	4	322 420 422 492	45		0038000291722	bar:45
 Specially Selected Ciabatta Sandwich Rolls	247	9.4	50.6	1.2	1.2	3.5	0	482	4	282 300 472e 516	85		4099100218985
 Specially Selected Feta, Garlic & Herb Hummus Crisps	393	7.1	60.7	14.3	3.6	3.6	0	1143	4	270 330			4099100051421
 Specially Selected Spring Assortment Macarons	455	9.1	57.6	21.2	54.5		7.6	61	4	120 160a 322 330 331 440 471 475			4099100229424
-Trader Joe's Speculoos Cookie Butter Spread	567	3.3	53.3	36.7	36.7	0	8.3	183	4	322 330 500	30		00967617
-Marks & Spencers Mexican Style Chicken	124	9.8	8.9	4.7	3.4	3.2	0.7	80			400		29504343
-Musco Family Pearls Specialties Sliced Kalamata Greek Olives	281	0	6.2	28.1	0		3.1	1312	3		16		0072999195036
-Spectrum Culinary Organic Coconut Oil Refined	800	0	0	93.3	0	0	80	0	2		15	1	0022506135604
+Trader Joe's Speculoos Cookie Butter Spread	567	3.3	53.3	36.7	36.7	0	8.3	183	4	322 330 500	30		00967617	tbsp:15
+Marks & Spencers Mexican Style Chicken	124	9.8	8.9	4.7	3.4	3.2	0.7	80			400		29504343	pack:400
+Musco Family Pearls Specialties Sliced Kalamata Greek Olives	281	0	6.2	28.1	0		3.1	1312	3		16		0072999195036	olive slice:1.6
+Spectrum Culinary Organic Coconut Oil Refined	800	0	0	93.3	0	0	80	0	2		15	1	0022506135604	tbsp:15
 Marks & Spencer Mixed vegetable masala	85	2.3	7.4	4.5	5.4	2.9	0.4	232	4	440			00647458
 Marks & Spencer Pasteurised Skimmed Milk	37	3.6	5	0.3	5		0.1	0	-				00187190
 Marks & Spencer Pitted Olives Stuffed with Garlic, Red Peppers and Jalapeño	158	1.2	1.8	15.8	0.2	2	2.2	1	-				71270509080001
-Specially Selected 4 Seeded Protein Rolls	277	17.5	30.3	8.2	3.4	5.7	1.1	362	-		81		4069366298366
-Specially Selected Premium Chocolate Chunks Semi-Sweet 60% Cacao	500	7.1	57.1	32.1	35.7	14.3	17.9	36	4	322	14		4061462960178
+Specially Selected 4 Seeded Protein Rolls	277	17.5	30.3	8.2	3.4	5.7	1.1	362	-		81		4069366298366	roll:81
+Specially Selected Premium Chocolate Chunks Semi-Sweet 60% Cacao	500	7.1	57.1	32.1	35.7	14.3	17.9	36	4	322	14		4061462960178	tbsp:14
 Specially Selected Tomato & Basil Risotto	438	7.2	74.1	12.1	2.5	1.5	2	10	4		80		4061462460630
 Marks & Spencer Raviolis gorgonzola et noix	214	8.5	22	9.7	3.2	2.4	3.5		-		160		00232579
 Marks & Spencers Teriyaki Chicken Noodles	124	8.3	13.5	3.9	3		0.6		-		175		29516681
-Marks & Spencers Juicy Raspberry & Blackcurrant	30	0.2	7	0.1	7	0.2	0.1	36	-		330	1	5059572002016
+Marks & Spencers Juicy Raspberry & Blackcurrant	30	0.2	7	0.1	7	0.2	0.1	36	-		330	1	5059572002016	can:330
 Président Spécial Gratin Mozzarella & Emmental	313	20	2	25					-				6191513501376
-Specially selected Fig & black sesame	400	13.3	73.3	10	33.3	6.7		1200	-		15		4099100121063
+Specially selected Fig & black sesame	400	13.3	73.3	10	33.3	6.7		1200	-		15		4099100121063	crisp:5
 Specially Selected British Wagyu Smash Burgers	258	17	3.3	19.7	0.3	0	7.7	2	-				4069365710234
 Marks & Spencers Beef and Mushroom Stroganoff	118	6.9	15.8	2.7	1.6	1.4	1.1	172	3		380		00466691
 Marks & Spencers Smooth Hazelnut Chocolate Spread	595	6.2	47.1	41.4	44.6	3.3	7.1	31	4	322			00218573
 Marks & Spencers Chunky Country Vegetable Soup	40	0.9	5.3	1.4	2.2	1.1	0.6	232					00107952
-Marks & Spencers Poke Bowl Sriracha Prawn	172	5.1	19.4	7.9	4.8	1.2	0.9	360			328		29428984
+Marks & Spencers Poke Bowl Sriracha Prawn	172	5.1	19.4	7.9	4.8	1.2	0.9	360			328		29428984	bowl:328
 Marks & Spencer SINGLE ORIGIN Dark Chocolate with mint	610	9.5	24.9	49.9	15.6	11.4	30.3	4	3		20		2951208909170012
 Specially Selected Hand Cooked Lightly Salted Potato Crisps	504	7.9	53	28	0.5	4.2	2.6	148	3				4088600206400
 Marks & Spencer M&S Spreadable	725	0.6	0.6	80	0.6	0.3	35.9	380		270			00294898
@@ -390,17 +390,17 @@ Marks & Spencers Beef Lasagne	161	7.6	11.6	9.2	2.3	0.9	3.7	256			400		00206310
 Marks & Spencers Cream Of Tomato Soup	55	1	5.9	2.8	5	1.3	1.1	191	3		300		00772303
 Marks & Spencers Roasted Vegetable Couscous	149	4.8	21.9	4.3	5.1	1.9	0.4	280	3		100		00185677
 Marks & Spencers Rye Sourdough Crackers	372	10.2	65.5	5.4	7.7	10.2	0.6	552	3				29098330
-Marks & Spencers Greek style flatbread	316	8.8	48.9	9	3.1	2.2	1	378	4	450 466 500	90		29347193
-Specially Selected Tomato & Grilled Peppers Stir Through Sauce	159	1.3	10	12.3	5.6	1.5	1.4	346	4		95		4061459285291
-Specially Selectes Sourdough Breaded Wild Garlic Butter Kiev	221	18.9	9.3	11.9	0.4	0.5	3.4	600	4	160c 415 503	175		4088600333915
+Marks & Spencers Greek style flatbread	316	8.8	48.9	9	3.1	2.2	1	378	4	450 466 500	90		29347193	flatbread:90
+Specially Selected Tomato & Grilled Peppers Stir Through Sauce	159	1.3	10	12.3	5.6	1.5	1.4	346	4		95		4061459285291	half jar:95
+Specially Selectes Sourdough Breaded Wild Garlic Butter Kiev	221	18.9	9.3	11.9	0.4	0.5	3.4	600	4	160c 415 503	175		4088600333915	kiev:175
 Marks & Spencer House BBQ sauce	163	2.4	36.2	0.6	32	1.5	0.4	540	3				00427913
-Marks & Spencer Extreme Ridge Smoky Paprika Crisps	530	5.9	55.2	30.9	2.4	3.5	2.5	1100	4	160c	30		29446087
+Marks & Spencer Extreme Ridge Smoky Paprika Crisps	530	5.9	55.2	30.9	2.4	3.5	2.5	1100	4	160c	30		29446087	bag:150
 Specially Selected Basil and Oregano Passata Rustica	34	1.5	6.6	0	4.6	0.8	0	204	3	330			4088600551739
 Marks & Spencer Serrano Chilli, Garlic & Lime Nut Selection	629	21.5	10.6	53.7	4.1	8.7	6	280	3	307			29283170
 Marks & Spencer Special Flakes	373	8.6	81.4	0.7	8	3.3	0.2	192	4				29310586
-Marks & Spencer Wafer Thin Turkey Breast	111	24.3	0.1	1.4	0.1	0.5	0.4	472	4	250 451	47		00616706
-Marks & Spencer Roast Chicken Breast Fillets	156	26	0.5	5.9	0.1	0.1	1.8	210	-		100		00253734
-Specially Selected Aldi Cumberland Sausages	170	8.4	1.4	14.5	0.3	0.5	5.1	281	-		112		4088600054568
+Marks & Spencer Wafer Thin Turkey Breast	111	24.3	0.1	1.4	0.1	0.5	0.4	472	4	250 451	47		00616706	pack:142.4
+Marks & Spencer Roast Chicken Breast Fillets	156	26	0.5	5.9	0.1	0.1	1.8	210	-		100		00253734	fillet:100
+Specially Selected Aldi Cumberland Sausages	170	8.4	1.4	14.5	0.3	0.5	5.1	281	-		112		4088600054568	sausage:112
 Marks & Spencers Egg Mayonnaise	241	8.9	19.7	13.6	1.6	2.2	4.2	400	-		250		29445240
 Mark And Spencer Sweet Potato And Tenderstem Broccoli	104	2.8	14.4	3.5	4.8	2.1	0.4	1	3		280		29320547
 Marks & Spencers Reduced fat Olive Oil Spread	410	0.2	0.8	45	0.6	0.5	11	440	4	160a 202 270 322 401 471	10		00546447
@@ -415,7 +415,7 @@ Marks & Spencers Buttermilk Chicken Tenders	206	18.6	8.9	10.4	0.8		0.9	252	1	270
 Marks & Spencer Single Origin - Intense Dark Cacao	620	12.5	13.2	54	0.4	15.6	32.8	4	3		20		00104975
 Marks & Spencers Dark Chocolate Mountain Bar	556	7.7	36.6	39.8	32.3	10.4	23.7	8	4		25		00434102
 Marks & Spencers Eat Well	134	10.3	15.2	0.7	0.5	12.9	0.1	12					00342803
-Cardinal Meat Specialists Betterplant Burger	221	18.6	7.1	14.2	0.9	3.5	6.2	549	4	150c 461	113		0063351010890
+Cardinal Meat Specialists Betterplant Burger	221	18.6	7.1	14.2	0.9	3.5	6.2	549	4	150c 461	113		0063351010890	burger:113
 Endangered Species Chocolate Dark Chocolate With Sea Salt And Almonds (Owl)	581	9.3	48.8	39.5	25.6	11.6	20.9	291	4	322	43		0037014000139
 Homestead Bread Spelt Bread, Sourdough Whole Grain	255	8.5	48.9	2.1	0	6.4	0	88	3		700		0087782000015
 Marks & Spencers Classic Mayo	682	1	4	73.6	1.3	0.5	5.1	512	4	392 415	100		29411894
@@ -437,26 +437,26 @@ Rude Health Spelt Flakes	342	12	68.5	2.2	0.5	8.9	0.5	8	1				5060120281890
 Special K protein	400	22	53	13	31	5	9	0	4	1400 321 322 420 422 435	45		0064100107922
 Specially Selected 4 Scottish Raspberry Lollies	87	0.4	20.4	0.2	20.3	0.8	0.1	20	3			1	4088600109589
 Specially Selected Tomato and pancetta pasta sauce	77	4	6.2	3.7	5.6	1.4	1.2		3	250 252 270 301	100		4088600054452
-Five Roses Specialty Flour Whole Wheat	110	4	21	0.5	1	3	0.1	0	1	1100 927 927a	30		0051500420560
+Five Roses Specialty Flour Whole Wheat	110	4	21	0.5	1	3	0.1	0	1	1100 927 927a	30		0051500420560	tbsp:10
 Marks and Spencers M&S chocolate chip cookies	406	5.4	74	13.1	58.5	1.6	5	43	4	322 500			00299985
 Specially Selected Orange Blossom Honey	307	0.4	76.4	0	76.4	0	0	12	2				4088600490250
 Marks & Spencer Soft Eating Prunes	217	1.7	49.1	0.7	31.3		0.4	40					00267564
 Aldi SPECIALLY SELECTED HAND STRETCHED 2 Smoked Garlic	311	7.8	48.6	8.9	1	4.6	1	8	4	202 282 330 341 450 466 471 500			4061461510527
 Marks & Spencers Apple & Cinnamon Crunch	433	9.8	65.3	13.1	20.2	8	2.2	244	4	306	45		29435982
-La molisana Capellini spezzati n 58	365	14.1	72.9	1.2	3.5	2.4	0	0	1		90		0779921001587
+La molisana Capellini spezzati n 58	365	14.1	72.9	1.2	3.5	2.4	0	0	1		90		0779921001587	package:450
 Special K Oat Crunch Honey	357	7.1	85.7	1.8	26.8	8.9	0.4	446	4	306 321 960	78		0064100147638
 Specially Selected Chocolate Coated Strawberries	320	3.2	32.4	19.5	29	1	12.3	39	4	322	28		4069365308141
 Specially Selected Egg Tagliatelle	161	5.9	30.7	1.3	1.8	1.3	0.3	0	3		224		4061464571808
-Specially Selected Sultana scones	356	8.3	50.3	12.9	19.1	3	7.7	427	4	450 500	70		4088600140629
+Specially Selected Sultana scones	356	8.3	50.3	12.9	19.1	3	7.7	427	4	450 500	70		4088600140629	scone:70
 Specially Selected Tomato & Mascarpone Stir Through Sauce	221	2.3	8.7	19.2	6	2.2	5.8	552	4	330			4061462528897
-Marks & Spencer Fat free Natural cottage cheese	79	13.1	5.2	0.5	2.7	0.5	0.4	149	-		150		29053261
+Marks & Spencer Fat free Natural cottage cheese	79	13.1	5.2	0.5	2.7	0.5	0.4	149	-		150		29053261	pot:300
 Marks & Spencers Golden Chicken And Grain Salas	96	7.6	8.4	3.2	3.5	1.5	1	479			280		29431144
 Starbucks Pumpkin Spice Latte Specialty Coffee Beverage	65	2.7	10.9	1.1	10.1		0.7	46	-			1	0069000149423
 Marks & Spencer Oat & 3 Seed Crispbread	439	15.6	53	16	1.6	11.3	1.7	560	-		20		29379484
-Compliments ASIAN-STYLE STIR-FRY Special Blend of Vegetables	41	2	8	1.2	3	2	0	15	-		85		0055742510362
+Compliments ASIAN-STYLE STIR-FRY Special Blend of Vegetables	41	2	8	1.2	3	2	0	15	-		85		0055742510362	cup:113.3
 Kellogg's Special k cracker chips bbq gram imported from canada	400	5	75	12.5	10	2	1	750	4	260 262 330 627 631	20		0064100767959
-Marc Angelo Smoked Prosciutto Speck	267	30	0	16.7	0	0	5	1600	-		30		0627907057403
-Marc Angelo Speck	267	30	0	16.7	0	0	5	1600	-		30		0627907119026
+Marc Angelo Smoked Prosciutto Speck	267	30	0	16.7	0	0	5	1600	-		30		0627907057403	tranche:7.5
+Marc Angelo Speck	267	30	0	16.7	0	0	5	1600	-		30		0627907119026	slice:7.5
 Marks & Spencer Best ever steak pie	269	12.5	17.3	16.4	2.1	1.2	10.6	352	-				00354622
 Pantanella Spelt pasta	348	11	66	3	3	8	0.5		-				8010570022915
 Special k the original	392	8	84	1.3	14	6	0.3		3		30		5059319024394
@@ -465,26 +465,26 @@ Première Moisson Organic Spelt Bread	240	8	50	1	0		0	420	-		50		0629145082308
 Great Value Baby Blend Special Blend Of Vegetables	41	2.4	7.1	0	1.2	7.1		29	-		85		0628915751741
 Hershey's special dark	489	6.7	57.8	33.3	46.7		20	7	-				0056600610729
 Kellogg's Special proteines	400	22.2	53.3	13.3	31.1		8.9	333	-				0064100107939
-Kellogs Special K Originales	400	20	75	2	10	0	0	625	-		20		0064100218864
+Kellogs Special K Originales	400	20	75	2	10	0	0	625	-		20		0064100218864	box:20
 Matt & Steve's The Extreme Pickle Spear	20	0.5	5	0	0	0	0	900	-				0833968000740
 No Name Mirepoix melange spéciale de legume	24	1.2	5.9	0	3.5		0	53	-				0060383187279
 Special italian style bread	289	11.1	48.9	3.3	4.4		0.9	578	-				0056598001011
 Sucre granulé spécial fin	375	0	100	0	100	0	0	0	2				0060815007052
 Chinese Specialty Peanut Bar	538	15.4	46.2	30.8	30.8	7.7	7.7	185	-		13		4806505760014
-Spenst Bros The Canadian Pizza	251	10.6	22.9	12.8	1.8	1.3	5.3	537	-		227		0686492000393
+Spenst Bros The Canadian Pizza	251	10.6	22.9	12.8	1.8	1.3	5.3	537	-		227		0686492000393	pizza:681.7
 Biskwit Dollorama Speculoos	485	6.1	69.7	21.2					-				0667888656547
 Endangered Species Chocolate Caramel & Sea Salt Dark Chocolate	465	4.7	55.8	32.6	41.9	7	18.6	221	-				0037014000528
-Foster's Pickled Asparagus Spears	33	3.3	3.3	0	3.3	0	0	630	-		30		0088566555127
-Our Specialty “Treat Shop” GF DF Fudge Brownie	488	3.8	67.5	22.5	47.5	2.5	2.5	238	-		80		0057592236584
+Foster's Pickled Asparagus Spears	33	3.3	3.3	0	3.3	0	0	630	-		30		0088566555127	spear:10
+Our Specialty “Treat Shop” GF DF Fudge Brownie	488	3.8	67.5	22.5	47.5	2.5	2.5	238	-		80		0057592236584	brownie:80
 Redpath Special Fine Granulated Sugar/ Sucre Granulé Spécial Fin	375	0	100	0	100		0	0	-				0062847210127
 Spectrum Coconut Oil Non-Stick Cooking Spray	0	0	0	0	0		0	0	-				0022506065604
-Sperri Complete plant-based meal replacement Chocolate	100	4.8	11.8	3.3	4.2	0.9	0.2	76	-		330	1	0627987473711
-Chongqing Specialty Strange Flavour Broad Beans	440	12	70	12	2	2	8	640	-		50		6972167990422
+Sperri Complete plant-based meal replacement Chocolate	100	4.8	11.8	3.3	4.2	0.9	0.2	76	-		330	1	0627987473711	bottle:330
+Chongqing Specialty Strange Flavour Broad Beans	440	12	70	12	2	2	8	640	-		50		6972167990422	paquet:200
 Spearmint Scotch Mints	375	0	100	0	83.3	0	0	0	-				0061901525566
 The Extreme Pickle Spear	20	0.5	5	0	0		0	900	-				0833968000757
 Marks & Spencers Fine Egg Noodles	169	5.4	31.1	2.1	0	1.8	0.6	153	3		100		00383080
 Marks & Spencer All Butter cinnamon sugar palmiers	477	7.5	64.7	20.2	24.2	3.7	13.1	440	3		15		00754545
-Marks & Spencers Banana And Chocolate Pressed Fruit Bar	392	9.3	44.8	16.8	40.8	12.2	2.8	12	4	322	35		29428533
+Marks & Spencers Banana And Chocolate Pressed Fruit Bar	392	9.3	44.8	16.8	40.8	12.2	2.8	12	4	322	35		29428533	bar:35
 Marks & Spencers Sour Cream & Chive Flavoured Houmous Chips	473	13.5	56.7	20.4	4.2	4.4	2	440		330			29378814
 Marks & Spencers Wood Fired Pizza Mizzarella Di Bufala Margherita	238	11	26	9.7	3.3	1.8	3.7	460	3				00219440
 Doves Farm Wholemeal Spelt Flour	339	11	62	2.9	0.5	11	0.5	12	1				5011766010078
@@ -492,14 +492,14 @@ Marks & Spencer Chorizo &réf promet tortillas	453	5.9	62	20.2	1.9	4.3	1.9	400	4
 Marks & Spencer Mature Cheddar & Red Onion Hand Cooked Crisps	498	6.8	51.5	28.5	1.3	4	2.5	380	4	160c 330	30		00722841
 Marks & Spencers All butter puff pastry	412	5.7	29.8	28.9	1.4	4.8	19.4	280			100		00112321
 Marks & Spencers Green Basil Pesto	323	5.7	5	30.3	2.6	3.8	5.6	720	4	270			00744607
-Marks & Spencer Chicken carrot and houmous wholemeal wrap	443	23.7	59.1	13.6	11.6	14.5	3.1	165	4	296 422 450 466 471 500 509	100		29320646
+Marks & Spencer Chicken carrot and houmous wholemeal wrap	443	23.7	59.1	13.6	11.6	14.5	3.1	165	4	296 422 450 466 471 500 509	100		29320646	wrap:100
 Marks & Spencer Organic honey	328	0.1	81.5	0.2	80.8	0.5	0.2	4	2				29161171
 Marks & Spencer Unsweetened Soya	30	2.8	1.5	1.4	0.4	0.5	0.2	32	4	418		1	00763103
-Marks & Spencer Welsh Cakes	404	6.5	56	16.7	29.1	1.8	11.2	160	-		33		00874946
+Marks & Spencer Welsh Cakes	404	6.5	56	16.7	29.1	1.8	11.2	160	-		33		00874946	cake:33
 Marks & Spencers Aromatic Coconut Chicken Curry	116	6.8	11.1	4.4	2.5	2.5	1.1		3		400		29137596
-Marks & Spencers Cool Sweet Potato Tortilla Chips	485	7.5	63.3	21.3	1.9	4.8	2	248	4	160c 330	100		29122707
+Marks & Spencers Cool Sweet Potato Tortilla Chips	485	7.5	63.3	21.3	1.9	4.8	2	248	4	160c 330	100		29122707	tsp:100
 Marks & Spencers Vegetable Samosa	245	6.4	31.9	9.6	2.8	2.8	0.8	346	4		100		00545037
-Marks & Spencer Date paste bars	379	9.1	48.8	14	42.5	10.6	1.2	12	4		35		29428526
+Marks & Spencer Date paste bars	379	9.1	48.8	14	42.5	10.6	1.2	12	4		35		29428526	bar:35
 Specially Selected Pomodorini Cherry Tomatoes	23	1.2	3.4	0.1	3.4	1.9	0	16	1				4061463958617
 Extra Special Marabel Creamy Mash	83	1.6	11	3.2	2.5	1.3	2.3	184	4		100		27697702
 Marks & Spencer Corn Flakes	387	7.7	85.2	1.2	6.1	2.5	0.3	240	3				29310760
@@ -513,33 +513,33 @@ Marks & Spencers Coconut water	14	0.1	3.4	0	3.4	0.1	0	32	1	300			00763615
 Marks & Spencers Cooked Basmati Rice	150	3.6	29.3	1.7	0.2	1.3	0.2	20	3		125		29398102
 Marks & Spencers High Protein Green Goddess Chicken	153	14.6	4.3	8.3	2.1	1.2	2.1	452	4	160c	100		29499649
 Marks & Spencers Reduced Fat Houmous	219	7.3	10.7	15.3	0.6	4.4	1.6	327	1				29511815
-Marks & Spencers Vanilla High Protein Yogurt & Granola	105	11.6	9.4	2.2	4.4	0.8	0.4	31			185		29386079
+Marks & Spencers Vanilla High Protein Yogurt & Granola	105	11.6	9.4	2.2	4.4	0.8	0.4	31			185		29386079	pot:185
 Specially Selected Beef Gravy	33	0.3	3	2.2	0.2	0	1.3	296					4088600527147
-Aldi SMOK I'm New WORLDWIDE FOODS SPECIAL BBQ RICE SWEE	152	2.9	31.1	1.3	2.6	2.1	0.2	146	4	160c 260 296	125		4061463864345
+Aldi SMOK I'm New WORLDWIDE FOODS SPECIAL BBQ RICE SWEE	152	2.9	31.1	1.3	2.6	2.1	0.2	146	4	160c 260 296	125		4061463864345	pack:250
 Marks & Spencers Chicken Kyiv And Garlic Butter Pizza	258	11.2	28.5	10.8	2.6	1.1			-		225		29408429
 Marks & Spencers Reduced Fat Mayo	309	0.8	10.1	29.4	4.8	0.5	2.1	354	4	160c 200 270 415	100		29411900
 Marks & Spencer Belgian Milk Chocolate	536	6.6	56	31.3	55	2	18.8	100	-				29087341
 Asda Extra Special Ecuadorian Dark Chocolate With Sea Salt	554	7.2	45	37	40	8.4	23	118	-				5063089519318
 Specially Selected Sun-Dried Tomato, Basil & Garlic Pasta Sauce	106	2.3	12.1	4.9	8.1	1.9	0.7		-		100		4088600573823
 Marks & Spencers Pork, fennel and chilli sausages	254	13.7	1.9	20.9	0.9	1.6	7.4	580	4	223 450			29253586
-Marks & Spencer Count un Us Roast Pork Loin in Gravy	76	7.6	6.7	1.8	1.4	1.3	0.6	98			360		00702362
+Marks & Spencer Count un Us Roast Pork Loin in Gravy	76	7.6	6.7	1.8	1.4	1.3	0.6	98			360		00702362	pack:360
 Specially Selected Sweet mustard kale bacon pizza	238	7.4	28.7	10.7	4.1	0	4.9	451	4	250 330 440	122		4099100197730
 Marks & Spencer 12 Pork Chipolatas	287	12.7	3.2	24.6	1.1	0.9	8.8	504	4	223 300 450	125		29033904
 Marks & Spencer Mango and Passion Fruit Granola	131	5.7	18.6	3.3	10.2	0.5	0.9	40	3		205		00975957
 Specially selected - Aldi Raspberry fruit spread	175	0	40	0	40		0	0	4	330 415 440	20		4099100112894
-Birds Eye Asparagus Spears	25	2.5	3.8	0	2.5	1.3	0	0	1		79		0014500013514
+Birds Eye Asparagus Spears	25	2.5	3.8	0	2.5	1.3	0	0	1		79		0014500013514	spear:13.2
 Marks & Spencers Stir Fry Lentil Noodles	179	9.4	26.6	3.4	1.9	2.1	0.5	220	3		138		00769730
-Marks & Spencer Roasted Vegetable Lasagne	100	3.5	11.2	4.3	3.7	1.4	1	180			400		00091244
+Marks & Spencer Roasted Vegetable Lasagne	100	3.5	11.2	4.3	3.7	1.4	1	180			400		00091244	container:400
 Marks & Spencers Arrabbiata pasta sauce	56	1.2	7	2.5	3.7	0.5	0.4	260	3	330	170		00670319
 Marks & Spencers Chicken pasta salad	173	7	18.6	7.5	2.7	1.4	0.7	228	3		380		00187084
 Marks & Spencers Chunky Guacamole	159	0.9	4.1	14.5	3.2	4.2	3	240	2	300 330	170		00835848
 Marks & Spencers Honduran Peeled Large King Prawns	81	18.6	0.5	0.5	0.2	0.5	0.1	393	3		140		00810807
 Specially Selected Beef Meatballs With Prime Rib Seasoning	341	16.5	4.7	28.2	1.2	1.2	10.6	287	4	414	85		4099100131666
-Spectrum Culinary Organic Virgin Coconut Oil Unrefined	857	0	0	100	0	0	85.7	0			14		0022506135635
+Spectrum Culinary Organic Virgin Coconut Oil Unrefined	857	0	0	100	0	0	85.7	0			14		0022506135635	tbsp:14
 Butcher’s Specialty By LIDL Lidl Butcher's Specialty Grass-Fed Ground Beef	214	18.8	0	15.2	0	0	5.4	67	1		112		4056489981855
 Marque Repère Pain d'Épices aux Figues spécial foie gras 14 tranches fines	326	3.4	73	1.1	40	4.3	0.1	216	4	150c 450 500			3564700747551
 Special K Brown Sugar Cinnamon Pastry Crisps	400	3.2	80	8	28	0	4	320	4	296 322 330 331 341 401 422 450 466 471 472e 500	25		0038000167713
-Kellogg's Special K Red Berries Cereal	359	7.7	87.2	1.3	28.2	7.7		641	4		39		0038000143717
+Kellogg's Special K Red Berries Cereal	359	7.7	87.2	1.3	28.2	7.7		641	4		39		0038000143717	cup:39
 Marks & Spencer Large Organic Valencia Oranges	105	3.8	12.4	4.3	11.8	0	2.8	43	4	1442 331 412 460 466	300		00943888
 Marks & Spencer Mature Cheddar	416	25.4	0.1	34.9	0.1	0.1	21.7	720			30		29056415
 Marks & Spencer Red Thai Chicken Curry	113	6.7	15.5	2.4	1	1.3	1.2	160	-				00466820
@@ -547,7 +547,7 @@ Marks & Spencers Roasted Mushroom Risotto	121	3.1	16.6	4.5	1.2	1	0.5	82	3		400		
 Rewe Bio Speisequark	66	12	4.1	0.2	4.1	0	0.1	52	3				4388860444070
 Asia Specialities Ready To Wok medium noodles	152	5.8	28.8	0.9	0.7	2.6	0.1	157	4	412 575	150		4088600163154
 Marks & Spencers M&S Food Spaghetti Carbonara	139	7	16.1	5.1	1.6	0.5	2.4	52	3	301	400		00188425
-Specially Selected Cold Smoked Atlantic Salmon	165	21.2	0	8.2	0	0	1.2	1565	4	325	85		4099100032741
+Specially Selected Cold Smoked Atlantic Salmon	165	21.2	0	8.2	0	0	1.2	1565	4	325	85		4099100032741	slice:28.3
 Marks & Spencer Pressed Pink Lady Apple Juice	44	0.1	11	0.1	11	0.5	0.1	4	1				00677806
 Lidl Wholegrain Spelt Wheat Crispy Sticks with sea salt and rosemary	423	14.7	51.7	15	2.4	11.2	2	992	3		100		4335619382718
 Marks & Spencer 70% Dark Chocolate Dusted Almonds	586	18	25.2	44.1	20.2	8.1	15.8	169			100		29397839
@@ -555,7 +555,7 @@ Marks & Spencer All butter scottish shortbread assortment	516	5.7	58.5	28.2	14.7
 Marks & Spencer High Fibre Bran Cereal	338	13.6	51.2	3.1	12.3	25.4	0.6	212	3		40		29308842
 Marks & Spencer Tortilla wrap	296	8.9	44.7	7.5	3.1		2.8	400	4	330 422 450 471 500			00372794
 Marks & Spencers Reduced Fat Salad Cream	214	0.8	16.5	16.1	9.4	0.5	1.4	590	3		100	1	29494026
-Specially Selected Garlic Provola Wood-Fired Flatbread	285	7.7	35.6	13.7	0.7	6	5.6	577	3	330	284		4061459808223
+Specially Selected Garlic Provola Wood-Fired Flatbread	285	7.7	35.6	13.7	0.7	6	5.6	577	3	330	284		4061459808223	pizza:284
 Aldi specially selected Organic beef broth	19	4.6	0.2	0	0	0	0	127	4		482		4061464544277
 Granducale Classico Italian Specialty Cake	356	5.8	53	13	28	2	6.2	180	4	471	50		0872447000178
 Kellogg's Special K protein banana nut bread	356	16.9	71.2	3.4	15.3	10.2	1.7	508	4		59		0041192116674
@@ -567,8 +567,8 @@ Pepperidge Farm Goldfish Special Edition Cheddar, Disney Pricess	467	10	66.7	16.
 Primal Kitchen Special Sauce	393	0	7.1	39.3	3.6	0	5.4	929	3	330	28		0840224600750
 Special K Plus Strawberry Crème	405	42.9	31	19	0	11.9	1.2	619	4	955	42		0041192104046
 Specially Select - Aldi Giardiniera Sauce	40	1.6	7.2	0.4	3.2	1.6	0	416	3	202 211			4099100265583
-Specially Selected Ham, Portobello Mushroom & Mascarpone Pizza	226	10.1	27.1	8.1	1.4	0.8	1.9	125	4	250 301 330	531		4088600035826
-Specially Selected House Italian Vinaigrette	367	0	20	26.7	20	0	1.7	467	4	392 415	30	1	4061464078857
+Specially Selected Ham, Portobello Mushroom & Mascarpone Pizza	226	10.1	27.1	8.1	1.4	0.8	1.9	125	4	250 301 330	531		4088600035826	pizza:531
+Specially Selected House Italian Vinaigrette	367	0	20	26.7	20	0	1.7	467	4	392 415	30	1	4061464078857	tbsp:15
 Specially Selected Macaroni And Cheese Smoked Gouda	323	12.1	42.4	11.1	6.1	2	3.5	859	4	200 270 401 415 471	99		4061462590351
 Specially Selected Seeded Crackers Organic	467	13.3	66.7	16.7	0	10	1.7	600	3		30		4061459059557
 Specially selected Glaze with Balsamic Vinegar	300	0	66.7	0	60	0	0	0	4		15	1	4061462740404
@@ -577,16 +577,16 @@ Endangered Species Chocolate Almonds & Sea Salt 72% Cocoa Dark Chocolate	607	10.
 Garden Fresh Gourmet Jack's Special Salsa	42	0	8.3	0	6.7	1.7	0.2	500	3	330	60		0647671000153
 Gardetto's Special request roasted garlic rye chips	533	10	56.7	30	3.3	3.3	10	1167	4	150c 262 297 321 621 627 631	30		0016000468139
 Spectrum Organic Sunflower Oil	800	0	0	93.3			6.7	0			15	1	0022506117105
-BERLIN natural BAKERY Sourdough Spelt Bread	222	8.9	48.9	0	0	4.4	0	356	3		45		0749601012066
+BERLIN natural BAKERY Sourdough Spelt Bread	222	8.9	48.9	0	0	4.4	0	356	3		45		0749601012066	slice:45
 Marks & Spencers Tortilla Stars	504	6	59.2	26	4.4	5.2	2.4	368	3		25		00221740
 Spectrum Naturals Organic Mayonnaise	714	0	0	78.6			10.7	607	3		14		0022506002913
-Utz Sourdough Specials Unsalted Pretzels	393	7.1	75	5.4	0	3.6	1.8	286	4	270 330	28		0041780002662
+Utz Sourdough Specials Unsalted Pretzels	393	7.1	75	5.4	0	3.6	1.8	286	4	270 330	28		0041780002662	pretzel:5.6
 dmBio Spelt Flakes, Fine	344	14	63	2.5	1.7	8.2	0.2	4	1		100		4070765055832
 dmBio Spelt crispbread	364	13	76.6	2.6	1.3	8.6	0.4	200	3				4070765021509
-Endangered Species Chocolate Vibrant Cherries With Dark Chocolate (Puffin)	581	7	51.2	37.2	25.6	11.6	23.3	0	4	322 460	43		0037014200003
+Endangered Species Chocolate Vibrant Cherries With Dark Chocolate (Puffin)	581	7	51.2	37.2	25.6	11.6	23.3	0	4	322 460	43		0037014200003	bar:86
 Maestro Club Speculoos Flavoured Crispy Filling	135	1.5	15	7.5	15	0.3	2.2	30	-		40		6194005461035
 Marks & Spencers Extra Virgin Olive Oil Crisps (Black Truffle)	530	6.3	48.1	33.5	0.1	5.2	7	610	4		31		29445189
-Specialty Select Brioche Stuffing Mix	393	10.7	71.4	5.4	14.3	3.6		1786	4	322 955	28		4061462679766
+Specialty Select Brioche Stuffing Mix	393	10.7	71.4	5.4	14.3	3.6		1786	4	322 955	28		4061462679766	carton:167.7
 Spectrum Peanut Oil	857	0	0	100			14.3	0			14		0022506104105
 Aldi Specially Selected Jersey Whole Milk	80	3.9	4.2	5.2	4.2	0	3.4	38			200	1	4069365576106
 Aldi Specially selected Rich & Aromatic korma	156	1.9	14	9.8	9.6	2.1	5.6	240	4	100 160c 270			4088600054339
@@ -596,93 +596,93 @@ Marks & Spencers Family Bolognese Sauce	113	1.4	6.3	8.5	3.5	2.9	0.9	334			100		2
 Specially Selected Caramel stroopwafels	436	2.6	66.7	15.4	38.5		9	231	4	1400 322 330 471 500	39		4099100129632
 Specially Selected Caramelised Onion Pork sausages	332	15	9.8	25.6	8.8	0.8	9.2	392	4	160c 220 223 300 450			4088600547329
 Specially Selected Garlic Vinaigrette	400	0	23.3	36.7	20	0	3.3	200	4	401			4099100141580
-Specially Selected Indulgent Greek Lemon Flavored Yogurt with Honey with Other Natural	124	4.1	14.7	4.7	13.5		2.9	62	4	440	170		4099100247848
+Specially Selected Indulgent Greek Lemon Flavored Yogurt with Honey with Other Natural	124	4.1	14.7	4.7	13.5		2.9	62	4	440	170		4099100247848	cup:253.7
 Specially Selected Mini Naan Flatbread	311	8.9	51.1	7.8	4.4	2.2	1.1	733	4	101 1400 341 500	45		4099100072518
-Specially Selected Rigatoni Pasta di Gragnano P.G.I	187	7.2	36.9	0.7	1.7	1.8	0.1	0	1		150		4061464626164
-Specially selected Galletti bronze cut	364	12.7	76.4	1.8	3.6	3.6		0			55		4069366108962
+Specially Selected Rigatoni Pasta di Gragnano P.G.I	187	7.2	36.9	0.7	1.7	1.8	0.1	0	1		150		4061464626164	cooked:150
+Specially selected Galletti bronze cut	364	12.7	76.4	1.8	3.6	3.6		0			55		4069366108962	cup:110
 Bowl & Basket Specialty Avocado Oil	857	0	0	100	0	0	10.7	0	2				0041190065424
 Endangered Species Chocolate Oat Milk + Salted Almond 55% Dark Chocolate (Bumble Bee)	535	7	46.5	39.5	27.9	7	20.9	198	4	322	28		0037014321029
 Endangered Species Chocolate Salted Peanuts + Dark Chocolate 60% Cocoa	607	7.1	53.6	39.3	35.7	7.1	21.4	196	4	322	28		0037014000566
-Great Value Creamy Speculoos Cookie Butter Spread	568	2.7	56.8	37.8	0	0	0	135	4	322 500	37		0078742232553
-Kellogg's Special K Brownie Batter Protein Meal Bars	400	26.7	46.7	15.6	17.8	15.6	11.1	556	4	322 415 420 422 492	45		0038000291791
-Kellogg's Special K Chocolatey Chip Cookie Dough Protein Meal Bars	400	26.7	48.9	11.1	28.9	13.3	7.8	422	4	322 415 420 422 492	45		0038000343902
+Great Value Creamy Speculoos Cookie Butter Spread	568	2.7	56.8	37.8	0	0	0	135	4	322 500	37		0078742232553	tbsp:18.5
+Kellogg's Special K Brownie Batter Protein Meal Bars	400	26.7	46.7	15.6	17.8	15.6	11.1	556	4	322 415 420 422 492	45		0038000291791	bar:45
+Kellogg's Special K Chocolatey Chip Cookie Dough Protein Meal Bars	400	26.7	48.9	11.1	28.9	13.3	7.8	422	4	322 415 420 422 492	45		0038000343902	bar:45
 Marks & Spencer Sage and onion stuffing mix	241	3.9	27	12.4	2.8	2.5	8.3	444	1		79		00948104
 Marks & Spencers Bread	249	10.4	43.2	3.2		3.4			1	300	74		00982214
-Mentos Spearmint Sugarfree Gum	250	0	75	0	0			0	4	133 321 322 414 415 420 421 422 466 903 950 951 965 967	2		0073390026622
-Musco Family Olive Specialties martini with vermouth pimento-stuffed	133	0	6.7	13.3	0		0	1400	3	330	15		0072999199034
-Pawleys Island Specialty Foods Palmetto Cheese Spread Original Homestyle Pimento Cheese	467	13.3	3.3	43.3			16.7	567	4	1105 202 235 262 385 412 415 460	30		0896040001004
-Special K protien shake	64	5.1	8.1	1.7	6.1	1.7	0.2	81	4	110 1200 127 133 340 418 466 950 955	296	1	03804106
+Mentos Spearmint Sugarfree Gum	250	0	75	0	0			0	4	133 321 322 414 415 420 421 422 466 903 950 951 965 967	2		0073390026622	piece:2
+Musco Family Olive Specialties martini with vermouth pimento-stuffed	133	0	6.7	13.3	0		0	1400	3	330	15		0072999199034	olive:7.5
+Pawleys Island Specialty Foods Palmetto Cheese Spread Original Homestyle Pimento Cheese	467	13.3	3.3	43.3			16.7	567	4	1105 202 235 262 385 412 415 460	30		0896040001004	tbsp:15
+Special K protien shake	64	5.1	8.1	1.7	6.1	1.7	0.2	81	4	110 1200 127 133 340 418 466 950 955	296	1	03804106	bottle:296
 Specialités Françaises Jambon d'Auvergne g.g.A. Luftgetrockneter Rohschinken	228	29	1	12	0.7	0	4.5	1967	-		100		4056489168058
 Specially Selected Ahi Tuna Steaks	115	25.6	0	0.9			0			330	113		4099100095012
-Specially Selected Brioche Bagels	283	9.1	49.5	6.1	5.1	2	3	606	4	202 282	99		4099100174946
+Specially Selected Brioche Bagels	283	9.1	49.5	6.1	5.1	2	3	606	4	202 282	99		4099100174946	bagel:99
 Specially Selected Caramel Desserts	367	3.3	38.3	21.7	28.3	1.7	13.3	250	-		60		4099100261301
 Specially Selected Mini Naan Garlic Flatbread	311	11.1	51.1	7.8	4.4	2.2	2.2	778	4	1400 341 500	45		4099100317701
 Spence Traditional Scottish-Style Smoked Salmon	150	21.2	0	7	0	0	1.8	1060	-		113		0763336203537
-Del Monte Extra long asparagus spears	16	1.6	3.2	0	0.8	2.4	0	290	3		124		0024000031116
-Lewis Special Recipe Bread	267	10	50	3.3	6.7	0	0	474	4	170 200 282 300 322 341 471 481 516 517	30		0024126017766
+Del Monte Extra long asparagus spears	16	1.6	3.2	0	0.8	2.4	0	290	3		124		0024000031116	cup:248
+Lewis Special Recipe Bread	267	10	50	3.3	6.7	0	0	474	4	170 200 282 300 322 341 471 481 516 517	30		0024126017766	slice:30
 Marks & Spencer Chicken pakoras	192	24.5	6.7	7	0.5	1.9	0.7	366	4	160c			00685184
-Pawleys Island Specialty Foods Palmetto Cheese Spread	433	13.3	0	40	0	0	16.7	576	4	1105 202 235 262 385 412 415 460	30		0896040001011
-Red Baron Special Deluxe Pizza	231	8.5	24.6	10.8	5.4	1.5	5.4	508	4	160b 160c 250 320 321 322 330 517	130		0072180634696
+Pawleys Island Specialty Foods Palmetto Cheese Spread	433	13.3	0	40	0	0	16.7	576	4	1105 202 235 262 385 412 415 460	30		0896040001011	tbsp:15
+Red Baron Special Deluxe Pizza	231	8.5	24.6	10.8	5.4	1.5	5.4	508	4	160b 160c 250 320 321 322 330 517	130		0072180634696	pizza:650
 Marks & Spencers Milk Chocolate Oat Crunch	481	7.4	62.6	21.5	30.8	3.9	10.4	248	4	322 500	20		29436095
-Great Value Asparagus cut spears	28	2.4	4.8	0	1.6	2.4	0	216	3		125		0078742114279
+Great Value Asparagus cut spears	28	2.4	4.8	0	1.6	2.4	0	216	3		125		0078742114279	cup:250
 Marks & Spencers Nut & Raisin Granola	481	10.7	64.3	12.3	19.2	6.2	1.6	0	-		100		29493647
-Specially Selected Mediterranean Flatbread	242	9.4	36.2	7.4	1.3	1.3	2	517	4	270 330	149		4061461868574
-Specially Selected Organic Spaghetti	357	12.5	71.4	1.8	1.8	3.6	0	0	-		56		4061459097689
-Speedway Speedy Good To Go, Cookies, Chocolate Chip	465	4.7	67.4	18.6	39.5	2.3	10.5	465	4	150c 160b 322 385 471 500	43		0841112100628
-Hershey's Special Dark Chocolate Bar	488	4.9	63.4	29.3	53.7	7.3	19.5	0	4	322 476	41		0034000245024
+Specially Selected Mediterranean Flatbread	242	9.4	36.2	7.4	1.3	1.3	2	517	4	270 330	149		4061461868574	flatbread:298
+Specially Selected Organic Spaghetti	357	12.5	71.4	1.8	1.8	3.6	0	0	-		56		4061459097689	once:28
+Speedway Speedy Good To Go, Cookies, Chocolate Chip	465	4.7	67.4	18.6	39.5	2.3	10.5	465	4	150c 160b 322 385 471 500	43		0841112100628	cookie:43
+Hershey's Special Dark Chocolate Bar	488	4.9	63.4	29.3	53.7	7.3	19.5	0	4	322 476	41		0034000245024	bar:41
 Marks & Spencer Milk chocolate tea cakes	432	4.6	65.1	16.6	48.2	2.1	8.9	160	-				29237166
 Marks & Spencers Honey Crunch	476	10.8	66.9	17	14.5	6.1	1.9	138	-		45		29495474
 Marks & Spencers Mango & Passion Fruit Kefir Yogurt	88	4.3	11.6	2.7	9.6	0.3	1.7		4		150		29492794
-Spearmint gum	370	0	74.1	0	2	0		0	4	321 322 420 422 950 951	3		0022000168801
+Spearmint gum	370	0	74.1	0	2	0		0	4	321 322 420 422 950 951	3		0022000168801	stick:2.7
 Specially Selected (Aldi) Garlic stuffed olives	143	0	3.6	14.3	0	0	3.6	1714	-				4099100254471
 Specially Selected Vanilla Crème Brûlée	223	4.9	20.4	14.6	18.4	0	7.8		4	407			4099100342826
-Bake shop raisin cinnamon swirl special recipe bread	80	4	15	1	6	3.6	0	80	4	200 282 300 322 471 516	28		0024126017988
+Bake shop raisin cinnamon swirl special recipe bread	80	4	15	1	6	3.6	0	80	4	200 282 300 322 471 516	28		0024126017988	slice:28
 DOW Specialty Smoked Steelhead Salmon	220	20	2	12	0	0	2	1000	-		50		0772945910514
 De Molen's Banket Speculaas Pop Spiced Biscuit	490	5.5	67	22	31	1.5			-		1		8710654004010
 Endangered Species Chocolate 48% Milk Chocolate + Rich Caramel (Sloth)	571	10.7	50	35.7	39.3	3.6	17.9	107	-		28		0037014000627
 Great Gherkins Kosher Dill Spears	0	0.8	0	0	0		0	1290	-		28		4099100184402
 Marks & Spencer M & S Est, 1884 Gold	1	0.2	0.3	0	0		0	0	-				00741361
-Marks & Spencer M&S Bakery Classic Jam Doughnut	355	5	50	14.3	22.6	0.4	7.1		4	163 330 331 440 471 472e 501	68		29492299
+Marks & Spencer M&S Bakery Classic Jam Doughnut	355	5	50	14.3	22.6	0.4	7.1		4	163 330 331 440 471 472e 501	68		29492299	donut:68
 Marks & Spencer Veggie protein powder mix	440	25.9	37.1	17.4	4.4		1.8	452	-				29122424
 Marks & Spencers organic 12 mixed size British eggs	137	11.7	0.6	8.7					-				29089635
-Soft White Special Recipe Bread	250	7.1	46.4	3.6	3.6	0	0	500	4	170 200 282 300 322 341 471 481 516 517	28		0024126017827
-Specially Selected All Butter Croissants	351	7	47.4	15.8	7	1.8	8.8	333	-		57		4069365174241
+Soft White Special Recipe Bread	250	7.1	46.4	3.6	3.6	0	0	500	4	170 200 282 300 322 341 471 481 516 517	28		0024126017827	slice:28
+Specially Selected All Butter Croissants	351	7	47.4	15.8	7	1.8	8.8	333	-		57		4069365174241	croissant:57
 Specially Selected Paccheri Rigati	375	14.3	73.2	1.8	3.6	3.6	0	0	-		56		4061463081384
-Specially Selected Romana Cheese Crisps	500	17.9	53.6	25	3.6	3.6	22.7	607	4	392	28		4069366215752
+Specially Selected Romana Cheese Crisps	500	17.9	53.6	25	3.6	3.6	22.7	607	4	392	28		4069366215752	crisp:2.8
 Utz Specials original pretzels	393	7.1	75	5.4	0	3.6	0	1607	-		28		0041780351289
 Edeka To Go Speisequarkzubereitung Magerstufe mit Fruchtzubereitung	72	12.5	3.8	0.3	3.1		0.2	51	-		200		4311501177532
-Honey wheat special recipe bread	269	7.7	46.1	3.9	7.7	3.8	0	481	4	200 282 300 322 341 471 481 516 517	26		0024126015021
+Honey wheat special recipe bread	269	7.7	46.1	3.9	7.7	3.8	0	481	4	200 282 300 322 341 471 481 516 517	26		0024126015021	slice:26
 Simple Truth Kosher Dill Pickle Spears	0	0	0	0				857	4	102 433	28		0011110153500
 Softmints Spearmint Mints	374	0.1	93	0.1	73	0	0		4	903	100		5034660521518
-Specially Selected Macaroni & Cheese Fall Harvest	370	14.1	66.3	4.9	1.1	1.1	2.2	1043	4	270 330	92		4061462901072
+Specially Selected Macaroni & Cheese Fall Harvest	370	14.1	66.3	4.9	1.1	1.1	2.2	1043	4	270 330	92		4061462901072	cup:122.7
 Spectrum Organic Ground Chia Seed	500	16.7	41.7	29.2	4.3	33.3	3.4	16			12		0022506521070
 Albert Heijn Heel bruin spelttarweboekweit desem brood	257	9.8	46	2.7	0.8	4.9	0.4	90	-		45		2220981002994
 Marks & Spencers Tuna	105	25.3	0	0.4	0	0.1	0.1	83			60		00982979
-Organic rye & spelt bread	181	5.6	34.7	1.4	2.8	8.3	0	514	3		72		0084213000538
+Organic rye & spelt bread	181	5.6	34.7	1.4	2.8	8.3	0	514	3		72		0084213000538	piece:72
 Specially Selected Lavender Honey Sheep's Milk Cheese	282	14.1	10.6	21.2	10.6		12.3	353	-				4061462619625
 Specially Selected Pumpkin Scones	354	4.2	60.4	12.5					-		48		4069365081754
 El Corte Inglés SPECIAL LINE Original veggie burgers	188	19	12.8	7.4	2.7	2.9	1.3	590	-		100		8433329149044
-Green Giant Asparagus Spears	15	1.5	2.3	0	0	0.8	0	300	-		130		0810153930327
+Green Giant Asparagus Spears	15	1.5	2.3	0	0	0.8	0	300	-		130		0810153930327	cup:260
 Hershey's Hersheys special chocolate midly sweet chocolate with almonds	500	6.7	56.7	33.3	46.7	6.7	16.7	0	-				0034000175215
 Marks & Spencer Kerala coconut curry sauce	78	1.1	6.7	4.7	2.6	2	1.4	220	-				29308781
 Marks & Spencer Pea And Smoked Ham Soup	57	3.5	4	2.5	2	2.4	0.6	0	-				29315007330000
-Marks & Spencers BBQ Pulled British Pork	219	19.7	8.9	11.7	8.6	0.2	2.1	512	-		215		29520619
+Marks & Spencers BBQ Pulled British Pork	219	19.7	8.9	11.7	8.6	0.2	2.1	512	-		215		29520619	pack:430
 Marks & Spencers Dinky Rainbow Bhajis	197	4.9	23.7	8	5	5.3	0.8		-		100		29512492
-Marks & Spencers Smoky Style Pork Sausages	264	17.9	0.2	21.1	0.2	0.9	7.6	629	-		100		29506255
+Marks & Spencers Smoky Style Pork Sausages	264	17.9	0.2	21.1	0.2	0.9	7.6	629	-		100		29506255	sausage:100
 Marks & Spencers Strawberry Compote Trifle	141	2.5	18	6.8	14.4	1	4.6		-				00160117
 Special K Special Cereal Bar	381	4.8	81	7.1	28.6	4.8	2.4	190	-				7501008041406
 Specially Selected 2 Slow Roasted Tomato & Halloumi Burgers	175	5.5	23.6	7.7	6.1	5.7	1.9		-				4061459010190
 Specially Selected Double Egg Mayonnaise Bloomer	220	9.7	18.7	11.4	1.6		2.1		-				4061462983856
-Specially Selected Marcona almonds	564	21.2	17.6	52.9	3.5	10.6	3.5	406	-		28		4061461994860
+Specially Selected Marcona almonds	564	21.2	17.6	52.9	3.5	10.6	3.5	406	-		28		4061461994860	piece:3.5
 Specially Selected Mini Éclairs Dessert Pastry	259	3.7	24.7	17.3	16	3.7	9.9	43	-				4099100115437
 Spectrum Ground Flaxseed With Mixed Berries	500	21.4	35.7	35.7	14.3		0	0	-				0022506125070
-Kellogg’s Special K Pumpkin Spice	366	7.3	82.9	3.7	26.8	7.3	2.4	634	-		41		0041192102219
+Kellogg’s Special K Pumpkin Spice	366	7.3	82.9	3.7	26.8	7.3	2.4	634	-		41		0041192102219	cup:41
 M&S Fruit&Nut Special Flakes	378	7.6	73.2	5.3	22.7	3.4	2.9	138	-		100		29310500
-Marks & Spencers Pork Chipolatas	266	14.1	0.5	22.9	0.5	0.9	8.5	504	-		31		29498192
+Marks & Spencers Pork Chipolatas	266	14.1	0.5	22.9	0.5	0.9	8.5	504	-		31		29498192	sausage:31.2
 Marks & Spencers Tomato + Hidden Veg	66	1.2	4.9	3.9	4.2		0.4		-		125		29463800
 dmBio Spekulatius Crunchy dm	461	10	58	19	19	9	3.5	30	-		60		4066447864878
-Marks & Spencers Orange juice	38	0.6	8.2	0.2	7.6	0	0.1	4	-		350	1	5059572001392
-Special K Strawberry Pastry Crisps	400	0	80	8	28		4	0	-		25		0070000490668
+Marks & Spencers Orange juice	38	0.6	8.2	0.2	7.6	0	0.1	4	-		350	1	5059572001392	bottle:350
+Special K Strawberry Pastry Crisps	400	0	80	8	28		4	0	-		25		0070000490668	pouch:25
 Specially Selected Sea Salt, Black Pepper And Sicilian Lemon Tortillas	484	6.8	59.6	22.8	2.4	6.8	2	392	-		25		4069365725801
 Marks & Spencers British Soured Cream	175	2.3	2.9	17.1	2.9	0.5	11.1	20			30	1	00329491
 Spesialgrossisten As Jack Link's Jerky Original 70g	255	39	16	3.9	16	0.5	1.4	1960	4		35		4251097407999
@@ -695,12 +695,12 @@ Asda Extra Special Madagascan Dark Chocolate	589	8.6	35	44	28	9.5	26	4	3				4050
 Marks & Spencer King Prawn Pad Thai	158	6.1	21.2	5.1	2.7	1.2	0.6	1	3		400		29400065
 Marks & Spencers Extremely Cheesy combo mix	470	6.4	60.6	21.8	6.1	2.8	2.6	1180	4	100 160c	30		29362936
 Specially Selected Buffalo Milk Ricotta & Spinach Ravioli	258	8.9	32.9	9.8	2.6	1.5	6.4	447	4	1105 330	125		4088600321233
-Marks & Spencer Bbq Sauce	144	0.8	33.7	0.1	29.5	2.7	0.1	366	4	150a 202	15		00907897
+Marks & Spencer Bbq Sauce	144	0.8	33.7	0.1	29.5	2.7	0.1	366	4	150a 202	15		00907897	tbsp:15
 Marks & Spencer Slow Cooked Tender British Lamb Sholder	227	18.1	2.4	16	2.4	0.5	7.1	172	4				29120598
 Marks & Spencers 100% Peanut Butter Smooth	588	26.5	16.7	43.9	6.2	10.1	5.6	4	1				29173204
-Marks & Spencers Classic Margherita Pizza	253	11.2	30.2	9.3	2.9	1.7	3.8	355	3		243		29183906
+Marks & Spencers Classic Margherita Pizza	253	11.2	30.2	9.3	2.9	1.7	3.8	355	3		243		29183906	pizza:243
 Marks & Spencers Mint Sauce	74	0.3	16.9	0.5	12.8	0.9	0.1	160	4	140 300			00738125
-Marks & Spencers All Butter Double Belgian Chocolate Chunk Cookies	504	5.8	62.5	25.2	32.9	2	15.2	220	4	322 450 500	25		00393812
+Marks & Spencers All Butter Double Belgian Chocolate Chunk Cookies	504	5.8	62.5	25.2	32.9	2	15.2	220	4	322 450 500	25		00393812	cookie:25
 Marks & Spencer No added sugar baked beans in tomato sauce	75	4.5	11.3	0.6	1.2	3.4	0.1	172	4	160c 960	100		29245994
 Marks & Spencer Roast potato seasoning	290	12.3	54.9	1.5	2.5	3.8	0.4	4612	3				29333813
 Marks & Spencers Almond Milk	11	0.5	0.8	0.9	0.2	0.5	0.1	40	4	418	100	1	00148214
@@ -710,26 +710,26 @@ Specially Selected Emmental & Asparagus Parcels	271	7.2	22.7	16.2	1.9	2.8	8.5	36
 Specially Selected Golden apricot conserve	246	0.5	60.5	0.1	59.7	0.9	0	0	4	300 440	15		4088600098760
 Aldi Specially Selected Aubergine Parmigiana Ravioli	212	7.1	21.9	10.1	4.1	2.6	2.7	370	4	330 500	153		4061463396648
 Asda Extra Special Orange Dark Chocolate	530	5.3	52	32	49	7.3	19	16	4	322			5063089519325
-Marks & Spencer Authentic Greek Yogurt	134	6.4	4.2	10.1	3.9	0.5	7	47			200		00057905
+Marks & Spencer Authentic Greek Yogurt	134	6.4	4.2	10.1	3.9	0.5	7	47			200		00057905	pot:200
 Marks & Spencer Beef stock	9	1.6	0.2	0.2	0.2	0.5	0.1	236	3				00568272
 Marks & Spencer Cauli-panang curry	99	3.2	10.9	4.3	3.1	2.1	1.2	110	4	440	340		29215379
 Marks & Spencer Chickpeas	126	6.4	17.7	1.9	0.5	6.2	0.2	0	1				00809368
 Marks & Spencer Extra smooth houmous	265	6.9	12.7	19.7	0.4	4.4	2.7	420	3	330	40		29167753
 Marks & Spencer Oats and Honey Cereal Bars	367	7.3	63.5	6.3	20.6		0.9	116	4	322 500			29079278
-Marks & Spencers 6 Super Soft White Baps	266	8.3	46.2	4.7	2.9	2.9	0.9	291	4	471 472e	58		00519083
+Marks & Spencers 6 Super Soft White Baps	266	8.3	46.2	4.7	2.9	2.9	0.9	291	4	471 472e	58		00519083	bap:58
 Marks & Spencers Kombucha -fiery ginger	18	0.9	2.9	0.1	2.9	0.5	0.1				250		29381043
 Marks & Spencers Lighter Butter	370	1.5	1.5	40	1.5	0.5	24	590	4	160a 202 401 471 476	100		00263573
 Sainsbury's Red Fruit Special Flakes Tasty Fortified Flakes	366	7.5	78.4	1	14.8	6.9	0.3	114	3		100		01827262
 Specially Selected Aldi Lemon Curd	333	2.7	56	10.7	41.9	0	11.6	98	4	331	15		4061459883770
-Specially Selected Aldi Mushroom & Truffle Pinsa	213	8.1	30.5	6.2	1	1.4	2.8	421	4	330	202		4061461135546
+Specially Selected Aldi Mushroom & Truffle Pinsa	213	8.1	30.5	6.2	1	1.4	2.8	421	4	330	202		4061461135546	half pizza:202
 Specially Selected Authentic Spanish Chorizo Ring	461	22	1.1	40	1.1	1.8	15	1640	4	250 252 301	30		4088600031071
-Specially Selected British Wagyu Burgers	195	16.4	1.9	13.2	0.3	0.7	5.1	282	4	221 301	170		4088600562445
-Specially Selected Mild & Delicate Smoked Salmon	205	23.8	1.1	11.5	0.1	0.5	3	1251	3		50		4088600553351
+Specially Selected British Wagyu Burgers	195	16.4	1.9	13.2	0.3	0.7	5.1	282	4	221 301	170		4088600562445	burger:170
+Specially Selected Mild & Delicate Smoked Salmon	205	23.8	1.1	11.5	0.1	0.5	3	1251	3		50		4088600553351	pack:100
 Specially Selected Tomato & Lentil	81	3	8.1	3.5	3.8	2.9	0.9	0	3		300		4061462616754
 ASDA extra special Sun-dried tomato pesto	306	4.5	6.7	28	5.5	3.4	5.1	480	3	270 300 330	25		5063089173190
 Asda Extra Special 6 Classic Pork Sausages	262	13	2.2	22	0.7	0	7.7	560	4	223 300 404 450			5054070135815
 Marks & Spencers Preztel	417	10	73.7	8.7	6	2	1.3	433	4	524	30		00608343
-Marks & Spencers sweet Chilli crisps	496	6.8	56.5	26.2	2.9	3.3	3.2	433	4	160c 330	150		00028325
+Marks & Spencers sweet Chilli crisps	496	6.8	56.5	26.2	2.9	3.3	3.2	433	4	160c 330	150		00028325	pack:150
 Aldi Specially Selected Specially Selected Paprika Hand Cooked Crisps	500	7.7	51.3	28	1.7		2	267	4	330	30		4088600569390
 Marks & Spencer M&S Thai Green Salmon	76	7.6	1.5	4	0.1	1.7	0.8	160	4	170 330 440 511	400		29388622
 Marks & Spencer Milk chocolate	566	7.1	51.5	36.4	50.6	2	22.1	122	4	322			29402397
@@ -747,7 +747,7 @@ Specially Selected West Country Vintage Chedder	417	25.3	0	35	0		21.7	707	-		30	
 Marks & Spencers Red Diamond, Strawberries And Cream West Country Yoghurt	114	2.8	12.3	6					4	163	100		29482955
 Specialy Selected 2 Beer Battered Cod Fillets	197	11	16.6	9.5	0.8	0.6	0.8	271	-		168		4061464874398
 Marks & Spencers Dried Mango	328	3.1	76.8	0.6	76.3	1.7	0.2	1220	-		100		29460571
-Marks & Spencer Mango & Passion Fruit Yogurt Bowl	156	5.6	18.9	5.6	11.6	4	2	0	-		200		29426003
+Marks & Spencer Mango & Passion Fruit Yogurt Bowl	156	5.6	18.9	5.6	11.6	4	2	0	-		200		29426003	pot:200
 Marks & Spencers Gut Shot Berry Kefir	53	2.4	5.9	1.8	5.9	1.8	1.2	20	-		100	1	29493579
 Marks & Spencers good gut Strawberry Kefir Yoghurt	88	4.4	11.4	2.5	9	0.9	1.6	41	-		125		29493517
 Marks & Spencer Korean style spicy chicken thighs	178	15.6	4.1	10.9	3.7	0.5	2.9	346	4		269		29013876
@@ -756,16 +756,16 @@ Marks & Spencer Chicken Saag Masala	114	12.3	3.2	5.2	2.6	2.6	1	260					00647434
 Marks & Spencer Mature British Cheddar	417	25.4	1.7	35	1.7	0	21.7		3		30		00362016
 Marks & Spencer 4 Devon Scones	368	7.4	49.1	15.4	9.9	1.9	10.1	472	4	450 500	70		00299138
 Marks & Spencer Ready Salted Potato Sticks	526	5.6	49.4	33.2	0.3	3.7	2.9	312	3		25		00762403
-Marks & Spencer Cheesy Chilli Beef Nachos	270	8.5	22.5	15.7	1.6	2.3	5.1	433	4	260	150		00336765
+Marks & Spencer Cheesy Chilli Beef Nachos	270	8.5	22.5	15.7	1.6	2.3	5.1	433	4	260	150		00336765	pack:300
 Marks & Spencer West country Luxury yogurt	148	3.6	15.2	8.1	15.2	0.5	5.5	40	3		150		00518994
 Marks & Spencers Sweetcorn, Carrots, Peas & Broccoli With Seasoned Butter	72	2.8	5.4	4.2	0.7	3.9	2.3	132	3		176		00059718
 Vitabio Spécialité de myrtilles bio	162	0.5	38.5	0.2	36.1	2.2	0	24	4	440			3288131114200
 Marks & Spencer 2 Large Garlic And Coriander Naans	330	8.1	43.9	13	2.9	2.6	1.7	700	4	450	130		00485418
 Marks & Spencer Calabrian chilli & wild fennel ragu stir-in pasta sauce	77	1.7	6.5	4.4	6	2.4	0.8	500	2	330			29129553
-Specially Selected Onion & Sweet Potato Bhaji	132	3.2	23.5	2.4	3.8	2.3	0.2	126	3		264		4088600293417
+Specially Selected Onion & Sweet Potato Bhaji	132	3.2	23.5	2.4	3.8	2.3	0.2	126	3		264		4088600293417	pack:264
 Wrigley's Extra Spearmint Flavour	153	0	62	0	0		0	0	4	320 322 414 420 421 422 903 950 951 955 967	1		4009900482776
 Marks & Spencer 100% Freshly Squeezed Orange Juice	47	0.9	10.4	0.1	8.4	0.5	0.1	12	1		150	1	00945257
-Marks & Spencer Chocolate Eclairs	391	5.1	28.9	28	21.3	1.7	14.7	107	4	322 401 450	75		00395380
+Marks & Spencer Chocolate Eclairs	391	5.1	28.9	28	21.3	1.7	14.7	107	4	322 401 450	75		00395380	eclair:75
 Marks & Spencer Pâtes épinards et pignons de pin	220	7.6	28.9	8	0.8	3	2.1	260	3		190		00896023
 Marks & Spencer Roasted Garlic Mayo	616	1.2	5.2	65.6	2.8	0.5	4.8	405	3	202	100	1	00819596
 Marks & Spencer Rocky Road	425	5.4	66	14.9	58.6	2.6	9	52	4	163 322 330 334 428 471 500			00481663
@@ -783,13 +783,13 @@ Marks & Spencer Honey Roasted Peanuts	598	20.3	23.2	45.7	15.8	6.4	8	220	4	415	30
 Marks & Spencer Rye sourdough flatbread - M&S Food	365	12.9	71.7	1	4.5	8.7	0.2	492	1		9		29379521
 Marks And Spencer’s Short crust Pastry	409	5.5	43.3	23.5	2.3	1.1	8.3	149	4	160a 202 330 471	100		29333851
 Marks and Spencer Black Tiger prawn and cod coconut curry	97	7.5	3.7	5.7	1.1	0.5	3.7	192		330			29235063
-Specially Selected Spicy Salami And Chilli Jam Pizza	261	10.7	33.5	8.6	5.9	3.4	2.8	472	4	160c 250 252 301 330	190		4061462524264
+Specially Selected Spicy Salami And Chilli Jam Pizza	261	10.7	33.5	8.6	5.9	3.4	2.8	472	4	160c 250 252 301 330	190		4061462524264	pizza:190
 Marks & Spencer Black Olive crackers	502	8	59.5	25.2	6.9	2	16.9	672	4	450 500 503	4		00403139
 Marks & Spencer Creamy Burger Mayo	463	1.1	14.5	44.4	9	0.6	3.5	1180	4	202	100		00819701
 Marks & Spencer Granola Four Nut & Flame Raisin	431	11	60.3	14.5	20.8	7.7	1.7	12	4		45		29310494
 Marks & Spencer Prawn Layered Salad	91	4.2	9.9	3.6	1.3	1.1	0.4	212	3				00107310
 Marks & Spencers 4 High Protein Maple Pancakes	210	11.9	26.9	5.3	6.1	3.6	1	320	4	422 450 500	70		29326174
-Marks & Spencers All butter triple chocolate chunk cookies	509	5.9	60.8	26.4	36	2.3	15.8	312	4	322 450 500 503	25		00395281
+Marks & Spencers All butter triple chocolate chunk cookies	509	5.9	60.8	26.4	36	2.3	15.8	312	4	322 450 500 503	25		00395281	cookie:25
 Marks & Spencers Chargrilled Chicken 17g Protein	142	14.2	3.1	7.2	1.3	3.3	1.3	200	3		130		00078696
 Marks & Spencers Chocolate Flavoured Milk	72	3.3	10.2	1.8	10	0.9	1.2	39	4	407 415	250	1	00366861
 Marks & Spencers Mozzarella & Pesto Wrap	216	7.8	22.8	10	2.7	2.1	3.4	312	4	160c 296 422 450 500	237		29059454
@@ -801,18 +801,18 @@ Marks & Spencer Italian torinesi breadsticks	413	14	69.5	8	3.1	3.4	1	710	3				00
 Marks & Spencers Just Add british tikka chicken fillets	137	27	2.6	1.8	2.6	1.1	0.5	300	3	330	165		29181278
 Asda Extra Special Parmigiano Reggiano	402	32	0	30	0	0	20	629			100		5054070627327
 Aldi Specially Selected 4 Luxury Fruited Hot Cross Bun	257	6.4	52.2	1.9	32.6	4.5	0.7	226	4	1400 300 470a 471 472e	69		4061459984118
-Marks & Spencer Malted milk biscuits	483	6.6	66.6	20.5	17.8	3	10	287	3	503	9		00706858
+Marks & Spencer Malted milk biscuits	483	6.6	66.6	20.5	17.8	3	10	287	3	503	9		00706858	biscuit:8.7
 Marks & Spencers Greek Style Yoghurt with Honey	138	3.1	12.2	8.5	10.9	0.5	5.5	31	3		140		29482856
 Marks & Spencers Moroccan lentils	100	7.3	17.5	1.3	2.6	7.1	0.1	16	3		125		29388004
-Marks & Spencer Egg Custard Tarts	288	5.1	33.5	14.8	14.7	0.6	7.9	111	4	160a 471	85		00951975
+Marks & Spencer Egg Custard Tarts	288	5.1	33.5	14.8	14.7	0.6	7.9	111	4	160a 471	85		00951975	tart:85
 Marks & Spencer Juicy Raspberry & Blackcurrant with sparkling spring water	30	0.1	7	0.1	7	0.5	0.1	4	4		330	1	29298747
-Marks & Spencer Naked Chicken Katsu Curry	101	10.9	2.7	4.7	0.3	1.8	1.4	474	4	440	380		00324625
+Marks & Spencer Naked Chicken Katsu Curry	101	10.9	2.7	4.7	0.3	1.8	1.4	474	4	440	380		00324625	pack:380
 Marks & Spencer Piri piri crisps	509	7.4	55.2	27.8	1.6	4.1	0.7	400	4	160c			29307760
-Marks & Spencer Ready to eat crunchy carrot with houmous	132	3	7.1	9.3	4.2	4.1	1.1	152	3		130		00619400
+Marks & Spencer Ready to eat crunchy carrot with houmous	132	3	7.1	9.3	4.2	4.1	1.1	152	3		130		00619400	pack:130
 Marks & Spencer Vegetable soup	45	2	7.8	0.3	2.4		0.1	172	4		100		00816298
 Marks & Spencers Chicken Korma with Basmati Rice	164	8.7	17.7	6.3	1	0.9	2.5	200	3		400		00457521
 Marks & Spencers Phizzy Tails	341	0.3	84.7	0.1	58.1			20	4	296 330 903	100		00390187
-Marks & Spencers Pizza	251	11.5	29.6	9.2	3.3	1.8	3.7	355	3		214		29298808
+Marks & Spencers Pizza	251	11.5	29.6	9.2	3.3	1.8	3.7	355	3		214		29298808	pizza:428
 Marks & Spencers Tahini	672	25	4.5	59.9	1.7	7.5	9.6	12	1				29059324
 Aldi Specially Selected Buffalo Mozzarella	270	13	0.7	24	0.3	0	14.7	0	-		30		4061461313517
 Gut&Günstig Speise-Quark 40% Fett i.Tr	141	8.9	3.7	9.8	3.7		7.1		-				4311501798119
@@ -821,49 +821,49 @@ Marks & Spencers Beef & chianti ragu	125	10.3	12.3	3.6	2.6	1.2	1.4	152	3	1105 25
 Marks & Spencers Custard	116	3	15.4	4.7	15	0.5	1.8	70	4	410	100		00162005
 Marks & Spencers Extra fine dark chocolate	572	8	31.8	43.4	27	11.2	26.4	12					00434164
 Marks & Spencer Salted Chocolate Trail Mix	544	19.2	28.4	38	21.6	6.4	4.4	188	-		25		29386505
-Specially Selected Lean Pork Sausages	134	19.5	7.6	2.5	1.5	1.3	0.9	665	4	223 300 404 450	53		4061461952914
+Specially Selected Lean Pork Sausages	134	19.5	7.6	2.5	1.5	1.3	0.9	665	4	223 300 404 450	53		4061461952914	sausage:53
 Specially Selected Spicy Spanish Chorizo Ring	408	20.9	3.5	34.5	3.5		12	1672	4	235	100		4088600398365
 Asda Extra special Roast chicken stock	11	0.8	0.5	0.5	0.5	0.5	0.2	291	3				5054781701736
 Asia Specialities Sweet Chilli & Garlic Stir Fry Sauce	155	0.3	37	0.5	31.8	0.8	0.2	342	4	160c 260	60		4088600302553
 Holle Spelt biscuits	443	8.4	71	13	14	3	8.8	72	4	500			7640104959595
-IMA I'm New Serving suggestion WORLDWIDE FOODS SPE	150	2.6	30.1	1.4	2.3	3	0.2	122	4	100 160c 412	125		4061463864307
+IMA I'm New Serving suggestion WORLDWIDE FOODS SPE	150	2.6	30.1	1.4	2.3	3	0.2	122	4	100 160c 412	125		4061463864307	half pack:125
 Marks & Spencer Breaded chuncky cod fillet	188	14	14	8.3	1.1	0.8	0.8		4	160c	165		29101405
 Marks & Spencer Classic Tomato EVERYTHING sauce	77	1.3	7.4	4.3	4	1.8	0.5	334	3	330			29129539
 Marks & Spencer Essex Borage Honey	307	0.4	76.4	0.1	76.4	0.5	0.1	12	3				29255559
 Marks & Spencer Full on Flavour Lightly Sea Salted 6 pack	537	6.2	51.3	33.2	0.3	4.3	0	352	3				00496278
 Marks & Spencer Honey Nuts Corn Flakes	404	7.6	82	4.5	27.8	2.4	1	240					29310623
-Marks & Spencer Reduced Sugar Milk Chocolate	544	9.4	36.1	37.2	31.1	13.9	23.3	89	3		18		29383405
+Marks & Spencer Reduced Sugar Milk Chocolate	544	9.4	36.1	37.2	31.1	13.9	23.3	89	3		18		29383405	bar:90
 Marks & Spencer Thai sweet chili (reduced fat)	465	8.2	63.5	18.9	4.5	3.8	1.6	432					00173193
 Marks & Spencers M&S -Food- Ready Salted Potato Sticks Ready To Cru	519	6	54.8	29.9	0.5	3.5		295			100		29453856
 Marks & Spencers Smoothie	58	0.6	13.5	0.1	12.9	0.7	0.1	0	-		150	1	5059572000470
 Marks and Spencer Wild garlic and Rosemary nuts with seeds	620	26	8.8	51.6	4	8.8	6.8	1	1		25		29326303
 Sharwoods O Sharwood's CHEF'S SPECIAL TIKKA MASALA CURRY KIT	109	2.6	6.3	7.3	2.4	3.8	5.1	429			100		5000354926754
-Specially Selected Lightly Sea Salted Crinkle Cut Crisps	537	5.7	50	33.3	1.7	4.3	3	293	3		30		4088600016405
+Specially Selected Lightly Sea Salted Crinkle Cut Crisps	537	5.7	50	33.3	1.7	4.3	3	293	3		30		4088600016405	bag:150
 Aldi SPECIALLY SELECTED 4 ULTIMATE PORK SAUSAGES Delica	310	15.1	3.4	26	1	0.8	9.5	553	4	223 450	99		4061461424060
 Gallaghers Bakehouse Sourdough Spelt & Oats	288	10.6	44.7	6	3.2	6.2	0.7	300	-		67		5391526416136
 Marks & Spencer Aromatic Green Thai Chicken Curry	105	6.8	12.3	2.8	0.2	1.5	0.3	42	-		380		00709583
-Marks & Spencer M&S -Food 8 Sweet Potato Spiced Falafels With: Chi	160	6.6	24.3	6.7	7	5.8	0.7	393			160		29465071
+Marks & Spencer M&S -Food 8 Sweet Potato Spiced Falafels With: Chi	160	6.6	24.3	6.7	7	5.8	0.7	393			160		29465071	falafel:160
 Marks & Spencer Oakham™ Turkey Breast with Butter & Black Pepper	127	20.8	0.3	4.6	0.2		1.8	160	-				00319249
 Marks & Spencer White Chocolate with Vanilla	587	7.5	51.3	38.1	49.9		23.3	100					00678643
 Marks & Spencer Woodfired Pizza Base	316	10.8	46.5	9.1	20		1.1	3640	-				00201377
 Marks & Spencers 35+ Gut Booster Salad	122	4.6	10.7	6.1	4.5	2.7	1.2	268	-		160		29457106
-Marks & Spencers Chicken And Garlic Butter Crisps	497	7.1	54	27.1	3.9	4.1	3.1	492	4	270 327	30		29454617
-Marks And Spencer M&S -FOOD- MAIN CURATED INGREDIENTS CARDER 434 Ita	310	6.9	34.1	15.6	2.6	3.3	2.3	829			70		29369775
+Marks & Spencers Chicken And Garlic Butter Crisps	497	7.1	54	27.1	3.9	4.1	3.1	492	4	270 327	30		29454617	pack:150
+Marks And Spencer M&S -FOOD- MAIN CURATED INGREDIENTS CARDER 434 Ita	310	6.9	34.1	15.6	2.6	3.3	2.3	829			70		29369775	focaccia:280
 Specially Selected Sweet Potato & Butternut Squash Soup	97	2.8	6.2	6.2	2.5	2.3	5	0	3		150		4061462739538
 Asia Specialities Salt & Vinegar Rice Crackers	420	7.2	82.4	6.8	0.8	0.8	1.6	488	4	262 306 330	25		4061459957754
 Marks & Spencer Madagascan vanilla yoghurt	132	3.1	14.1	7	13.2	0.5	4.6	31	-		150		29482931
-Aldi Special peri peri rice	157	3.3	29.5	2.4	1.9	2.3	0.5	196	4	100 412	125		4088600387024
+Aldi Special peri peri rice	157	3.3	29.5	2.4	1.9	2.3	0.5	196	4	100 412	125		4088600387024	pack:250
 Marks & Spencer Cottage cheese with pineapple	90	10.1	8.4	1.7	7.5	0.5	1.1	180	-				00342834
-Marks & Spencers 2 British Beef Burgers	265	16.4	0.3	22	0.1	0.5	9.7	444	-		170		29506453
+Marks & Spencers 2 British Beef Burgers	265	16.4	0.3	22	0.1	0.5	9.7	444	-		170		29506453	burger:170
 Marks & Spencers Strawberry Matcha Overnight Oats	133	10.2	13.8	3.1	6.4	4.4	1.5	130			100		29493920
 Marks And Spencer Pineapple, Banana & Coconut Smoothie	64	0.6	13	0.9	12.7	0.8	0.8	4	-		100	1	29365500
 Holle Spelt baby rusk	396	13	70	6.3	1.8	4	0.7	4	-				7640104959533
-Marks & Spencers Brioche Burger Buns	296	7.9	50	7.1					-		70		29516438
+Marks & Spencers Brioche Burger Buns	296	7.9	50	7.1					-		70		29516438	bun:70
 Marks & Spencers Pistachio Crunchy Clouds	554	7.4	52.5	34.6	38.4	1.4	19.9	110	-		25		29463091
 Special K Dark Chocolate Cereal Bar	395	6.8	67	9.2	28	9.6	4.7	240	-				5059321004728
-Marks & Spencer Bolognese Arancini Balls	261	6.7	27.1	13.6	3	1.8			-		100		29397600
+Marks & Spencer Bolognese Arancini Balls	261	6.7	27.1	13.6	3	1.8			-		100		29397600	ball:25
 Marks & Spencers Jam Sandwich Creams	494	4.6	68	23	32.7	1.6	12.3	130	4	331 440 503	100		29377107
-Specially Selected 2 Hot Honey Flatbreads	326	7.4	49.2	9.8	7.7	5.2	1.6	630	4	202 282 330 341 450 466 471 500	100		4061463826824
+Specially Selected 2 Hot Honey Flatbreads	326	7.4	49.2	9.8	7.7	5.2	1.6	630	4	202 282 330 341 450 466 471 500	100		4061463826824	flatbread:100
 Specially Selected Beef Burgers	226	21.2	3.4	14.1	1.5	0.5	5.8	367	4	223 301	91		4088600562094
 Marks & Spencers Greek Style Yogurt with Strawberries	103	3.1	10.6	5.4	8.9	0.5	3.5	31	-		140		29491537
 Marks And Spencer Peach Iced Tea	29	0	7.3	0	7.3	0	0	3	-		250	1	29368808
@@ -872,12 +872,12 @@ Marks & Spencers King Prawn Linguine	142	5.9	19.1	4.4	0.9	1.1	0.4	236	-		400		29
 Marks & Spencers Kombucha Raspberry	14	0.5	2.6	0.1					-				5059572001804
 Marks & Spencers Macadamia And Sour Cherry Granola	428	11.7	56.4	15.4	20	8.4	2.6	12	-		100		29495207
 Specially selected Sweet n smokin bbq chicken	313	27.8	22.4	11.8	7.9	2.6	0.9		-		100		4088600541082
-Marks & Spencer Cumberland Pork Sausages	248	13.9	2.4	20.2	1.2	0.7	7.4	445	4	223 300	67		00481724
+Marks & Spencer Cumberland Pork Sausages	248	13.9	2.4	20.2	1.2	0.7	7.4	445	4	223 300	67		00481724	sausage:67
 Marks & Spencers Piri Piri Mayo	522	0.9	6.3	54.6	4.7	0.5	4.2	450	3	202	100		00722070
 Aldi Specially Selected Black Cherry Luxury Yogurt	111	2.3	13.4	5.2	11.3	0.5	3.3	40	4	330 331			4088600027425
 Marks & Spencer Food utternut, Almond & Pecan Nut Roast	153	4	18.8	5.9	7.1	4.5	0.6	260	4	450			00660532
-Marks & Spencer M&S Food Smoky BBQ Pulled Chicken Pizza	234	10.5	28.6	8.3	5.1	1.5	2.5	385	4	150a 440	236		00185394
-Marks & Spencer Spicy Veg Sticky Rice Bowl	117	2.1	18.7	3.4	4.2	1.6	0.3	169	3		400		29400188
+Marks & Spencer M&S Food Smoky BBQ Pulled Chicken Pizza	234	10.5	28.6	8.3	5.1	1.5	2.5	385	4	150a 440	236		00185394	pizza:472
+Marks & Spencer Spicy Veg Sticky Rice Bowl	117	2.1	18.7	3.4	4.2	1.6	0.3	169	3		400		29400188	pack:400
 Marks & Spencer Wholewheat Couscous	142	5.4	25.9	1.2	1	3.2	0.6	4	1		50		29074730
 Marks & Spencers Fish And Chips	168	6.1	23	5.5	2.2	1.1	0.5	192	4	160c			00461955
 Marks & Spencers Milk & Cooked Chocolate Spread	571	2.9	57	36.6	53.2	1	7.2	92	4	306 322 500 503	100		00914475
@@ -887,9 +887,9 @@ Marks & Spencer Bourbon Biscuits	483	5.5	66.8	21	28	2.6	12	80	4	500 503	14		0070
 Marks & Spencer M&S Ginger Snaps The Right One	446	5.4	67.7	19.2	28.5	2.3	9.2	268	4	322 450 500 503	13		00741538
 Marks & Spencers Crispy Chicken Munchies	202	14.5	13.2	9.8	0.6	1.6	1	248	4		100		00787734
 Marks & Spencers Reduced far all butter croissants	389	8.9	46.6	18.1	6.1	2.1	12.3	334	4	300	40		00502597
-Marks & Spencers Rich & Creamy Fish Pie	104	7.9	8.3	4.2	1	0.8	1.9	228	3	500	400		00485326
+Marks & Spencers Rich & Creamy Fish Pie	104	7.9	8.3	4.2	1	0.8	1.9	228	3	500	400		00485326	pack:400
 Marks & Spencers Spirit of Summer Iced Tea - Spanish Peach	29	0.1	7.3	0.1	2.7	0.1	0.1	40	4	300 330 415 955	100	1	00377331
-Marks &Spencer Pancake	257	7.2	40	7.2	9.4	1.8	1	950	4	422 450 500 502	75		00065252
+Marks &Spencer Pancake	257	7.2	40	7.2	9.4	1.8	1	950	4	422 450 500 502	75		00065252	pancake:75
 Marks & Spencer Chicken korma	153	14.1	4.6	8.5	2.7	0.6	3.7	248	3		400		00670890
 Marks & Spencer Roasted & Salted Peanuts	631	26.2	4.6	54.6	3	8.3	8	368	3				00680226
 Specially Selected Coleslaw	238	0.9	6.9	22.9	5.1	0.6	1.7	291	4	202 412 415 440	50		4088600075266
@@ -900,25 +900,25 @@ Marks & Spencers Cauli-Rice Prawn Paella	76	5.5	4	3.7	1.2	2.1	0.6	177			100		294
 Marks & Spencers Salt And Pepper Seasoned Shaped Potato Snacks	468	5.1	62	21.1	2.2	4.3	1.9	1080	4	330 392	25		29434411
 Specially Selected Greek Yogurt	62	10	4.9	0.2	3.2	0.1	0.1	40			100		00843423
 Specially Selected White Bloomer	266	8.3	54.2	0.9	5.5	3.6	0.2	340	4		63		4061462313028
-Marks & Spencer Belgian chocolate flapjack	446	6.6	57	20.6	28.4	3.2	12.4	216	4		60		00421522
-Marks & Spencer Chocolate Fudge Cake	404	6.1	50.9	19.3	33.3	2.2	8.3	228	4	450 471 475 481 500	71		00286503
+Marks & Spencer Belgian chocolate flapjack	446	6.6	57	20.6	28.4	3.2	12.4	216	4		60		00421522	flapjack:60
+Marks & Spencer Chocolate Fudge Cake	404	6.1	50.9	19.3	33.3	2.2	8.3	228	4	450 471 475 481 500	71		00286503	slice:71
 Marks & Spencer Fresh Porridge	122	3.9	10.8	6.8	4.4	1.2	4.3	28			100		00259484
 Marks & Spencer Gigantic Milk Chocolate Buttons	545	8.3	56	31.6	54	1.5	19.4	100	4	322			00808446
 Marks & Spencer Greek Salad	133	3.6	3.3	11.5	2.2	1.1	4.5	252	3		200		00199148
 Marks & Spencer Taste Buds cheese & tomato pasta	111	5.3	14.5	3.3	1.6	1.2	1.3	160	3				00685351
 Marks & Spencer Wild Flowers Honey	328	0.1	81.5	0.2	80.8	0.5	0.2	4	2				00819671
-Marks & Spencer Yaourt Apple Crumble	132	2.6	16.8	6	14.3	0.5	4	40	-		150		00996457
+Marks & Spencer Yaourt Apple Crumble	132	2.6	16.8	6	14.3	0.5	4	40	-		150		00996457	pot:150
 Marks & Spencers Classic chickenSteaks	181	14.7	10.8	8.4	1.8	1.6	0.9	255	4		125		00239592
-Marks & Spencers Collagen cold press shot	41	5.3	4.9	0.1	4.9	0.5	0.1	20			100	1	29492176
+Marks & Spencers Collagen cold press shot	41	5.3	4.9	0.1	4.9	0.5	0.1	20			100	1	29492176	bottle:100
 Marks & Spencers Dark Chocolate	593	7.5	35.3	44.7	29.6	9.6	27.7	40	4	322	100		00568357
-Marks & Spencers Eat Well Orange, Lemon, Ginger, Turmeric and Cayenne Shot	75	0.7	8	3.6	8	3.9	3.3	0	1		100	1	29039494
-Marks & Spencers Flame Baked Roti	266	8	49.1	3.1	2.4	4.6	0.2	300	4	341 422 450 500	80		29135455
+Marks & Spencers Eat Well Orange, Lemon, Ginger, Turmeric and Cayenne Shot	75	0.7	8	3.6	8	3.9	3.3	0	1		100	1	29039494	shot:100
+Marks & Spencers Flame Baked Roti	266	8	49.1	3.1	2.4	4.6	0.2	300	4	341 422 450 500	80		29135455	roti:80
 Marks & Spencers Fruity flapjack cookies	460	5.4	58.6	21.8	32	3.7	14.5	272	4	220 450 500 503			00394963
 Marks & Spencers Green Pesto	420	6.1	1.4	43.1	1	0.8	8.4	540	3				00448710
 Marks & Spencers King prawn bhuna	92	7	3.5	5.2	2.8	1.4	0.5	275	3		400		00481496
-Marks & Spencers M&S high protein white rolls	279	17.1	38.4	5	2.1	5.7	1	270	4	300 471 472e 516	70		29387960
+Marks & Spencers M&S high protein white rolls	279	17.1	38.4	5	2.1	5.7	1	270	4	300 471 472e 516	70		29387960	roll:70
 Marks & Spencers Melton Mowbray Pork Pies	362	9.9	25.1	24.2	1.8	2	8.3	372	4	428	75		00800563
-Marks & Spencers Millionaire's Mini Bites	472	3.9	68.3	20.1	43.9	1	11.4	192	4	322 334 422 471 491 500 503	17		00082372
+Marks & Spencers Millionaire's Mini Bites	472	3.9	68.3	20.1	43.9	1	11.4	192	4	322 334 422 471 491 500 503	17		00082372	mini bite:17
 Marks & Spencers Pasteurised Homogenised Standardised Whole Milk	65	3.5	4.7	3.7	4.7	0	2.4	44	1				00348188
 Marks & Spencers Sweet potato fries	163	1.2	23.1	6.4	13.3	3.9	0.5	228	4	160c	100		00841955
 Marks & Spencers Unsalted Corn Cakes	386	6.5	87	0.3	0.1	1.9	0.1	20	1		8		00388375
@@ -928,14 +928,14 @@ Marks & Spencer Reduced fat roasted red pepper houmous	146	4.9	12.7	7.6	3.5	3.8	
 Marks And Spencer Viande de poulet et légumes dans une sauce au bouillon	136	10.2	9	6.3	1.4		2.5	312	-				00399807
 Marks And Spencers Naked Chicken Burrito Bowl	98	7.9	6.1	4.2	3.5	2.2	0.9	178	3		265		29426096
 Marks & Spencer Marcona almonds	628	25.8	7.2	53.5	2.8		4.8	40					00146838
-Marks & Spencer Beef StockPot	147	14.9	14.1	2.9	4.8	2.5	1.2	5854	4	417	6		29156269
+Marks & Spencer Beef StockPot	147	14.9	14.1	2.9	4.8	2.5	1.2	5854	4	417	6		29156269	pot:24
 Marks & Spencer British Honey Collection	337	0.3	84	0.1	73.4	0.5	0.1	4					29184064
-Marks & Spencer Cheese & Pumpkin Seed Crispbread	480	17.1	50.9	21.7	1.1		8.2	520	4	160a 160b	25		29124244
+Marks & Spencer Cheese & Pumpkin Seed Crispbread	480	17.1	50.9	21.7	1.1		8.2	520	4	160a 160b	25		29124244	crispbread:25
 Marks & Spencer Diet Indian Tonic Water with Lemon	2	0	0	0	0	0.2	0	2	4	202 242 955	250	1	29258888
 Marks & Spencer M&S -Food- -Im- Gluten Free Tender Tempura Chicken	296	20.7	24.2	12.6	0.8	1.2	0.9	540	4	130 450 471 500			78713004050007
-Marks & Spencer Roast chicken and sweetcorn	210	11.5	21.6	8	1.9	2.7	2.2	366	4	471 472e	204		00170758
-Marks & Spencer Vegan Mixed Bean Chilli	94	3.1	15.9	1.1	3.5	4.1	0.2	189	1		300		29352449
-Marks & Spencers Hash browns	156	1.7	19	7.9	0.1	2.2	0.7	204	3		96		29435357
+Marks & Spencer Roast chicken and sweetcorn	210	11.5	21.6	8	1.9	2.7	2.2	366	4	471 472e	204		00170758	sandwich:204
+Marks & Spencer Vegan Mixed Bean Chilli	94	3.1	15.9	1.1	3.5	4.1	0.2	189	1		300		29352449	pot:300
+Marks & Spencers Hash browns	156	1.7	19	7.9	0.1	2.2	0.7	204	3		96		29435357	hash:48
 Marks & Spencers High Protein Spaghetti	340	22	55.3	1.9	2.9	6.8	0.4	20	1		100		29379514
 Marks & Spencers Marks-Spencers	93	4.1	9.2	4.4	8.2	0.5	2.8	40	4				29482993
 Specially Selected Madagascan Vanilla Ice Cream	208	4.3	20.6	12	19	0	8.1	90	4	407 410 412 471		1	4088600265148
@@ -951,7 +951,7 @@ Marks & Spencer Fajita Seasoning	319	10.2	44.7	6.2	32.3	21.9	0.8	2832			30		2933
 Marks & Spencer Garlic bread	311	10.4	40	11.7	1.8		3.8	352		300			29086948
 Marks & Spencer Medium chedder	416	25.4	0.1	34.9	0.1	0.1	21						29056446
 Marks & Spencer Mixed Nuts	693	19	6.6	64	1.2	7.5	6.2	287	3		100		00621847
-Marks & Spencer Paprika king prawns	159	11.4	3	11	2.5	1.3	1	433			140		00385541
+Marks & Spencer Paprika king prawns	159	11.4	3	11	2.5	1.3	1	433			140		00385541	pot:140
 Marks & Spencer Slow cooked duck legs with port & orange sauce	169	15.7	2.9	10.5	2	0.2	2.8	220			170		00943628
 Marks & Spencer Sourdough	225	9.4	43.7	0.8	1.7	3.1	0.2	0	3		100		29308385
 Marks & Spencer Spinach and ricotta tortelloni	173	7.2	25.6	4.1	2.1		1.5		4		100		29281602
@@ -959,13 +959,13 @@ Marks & Spencer Spinach et ricotta ravioli	130	5.4	15.1	5	3.3	1.4	1.6	252	3				0
 Marks & Spencer Still Lemonade	43	0.1	10.1	0.1	9.5	0.5	0.1	4	3		350		29356232
 Marks & Spencer Sweet Red Chilli Houmous	274	6.1	12.9	21.1	4.7	0	2	320	-				00348430
 Marks & Spencers Brown Seeded Loaf	297	5.6	40.4	10.3	2.8	10.3	1.4	340	4	150a 170 415 464 466	77		00731492
-Marks & Spencers Chargrilled British Chicken Slices	140	30.3	0.1	2.1							160		29450633
-Marks & Spencers Corn & Wheat Taco Tortilla	294	7.6	54	4.6	6	2.9	2.1	354	4	330 450 471	75		29455102
+Marks & Spencers Chargrilled British Chicken Slices	140	30.3	0.1	2.1							160		29450633	pack:160
+Marks & Spencers Corn & Wheat Taco Tortilla	294	7.6	54	4.6	6	2.9	2.1	354	4	330 450 471	75		29455102	taco:25
 Marks & Spencers Greek Style Yogurt	113	3.6	4.9	8.8	4	0.5	5.8	8			150		00852159
 Marks & Spencers Madagascan Vanilla Custard	197	3.4	14.9	13.6	12.1	0.5	8.2	30	3		125		00151917
 Marks & Spencers Marinated Chilli & Coriander King Prawns	89	17.6	0.3	1.9	0.1	0.5	0.3	413			140		00236089
-Marks & Spencers Pesto British Chicken Mini Fillets	149	27.2	0.3	4.3	0.3	0.5	0.9	354	3		82		29450657
-Marks & Spencers Poke Bowl Naked Katsu Chicken	146	6	19.7	4.6	5.1	1	1.1	366			323		29075713
+Marks & Spencers Pesto British Chicken Mini Fillets	149	27.2	0.3	4.3	0.3	0.5	0.9	354	3		82		29450657	pack:165
+Marks & Spencers Poke Bowl Naked Katsu Chicken	146	6	19.7	4.6	5.1	1	1.1	366			323		29075713	container:323
 Marks & Spencers Rich Italian Tomato and Basil Soup	91	1.5	6.8	6.3	4.1	0.5	3.1	280	3	330			29285976
 Marks & Spencers Tuna & sweetcorn	273	9.2	5.9	23.3	2.8	1.2	1.9	272	4	415			00188968
 Morrisons Special flakes	374	7.3	83.1	0.9	12.3	0.8	0.3	216	3		30		5010251541110
@@ -975,22 +975,22 @@ Marks & Spencer Golden syrup	343	0.1	85.3	0.1	84.4	0.5	0.1	150	4				00570831
 Marks & Spencer Mark & Spencer Salt & Black Pepper Combo Mix	467	5.1	62	21.1	2.2	4.3	1.9	4800					00213431
 Marks & Spencers Stir Fry Pad Thai Style	159	1.6	26.9	4.7	22.3	1.4	0.4	1792	3		75		00352956
 Specially Selected Orange juice with bits	44	0.6	9.9	0.5	8.4	0.4	0.1	4	1			1	4088600216560
-Marks & Spencer Chargrilled Chicken Courgetti	64	7	2.5	2.6	0.8	1.3	0.8	177		300	370		00073592
+Marks & Spencer Chargrilled Chicken Courgetti	64	7	2.5	2.6	0.8	1.3	0.8	177		300	370		00073592	pack:370
 Marks & Spencer Hand cooked crisps	492	6	56.5	26	2.5	4	3.2	600		330	40		00651851
-Marks & Spencer Mini White Tortilla Wraps	294	8.1	54.2	4.2	8.7	10.3	1.9	1161	4	330 422 450 471 500	31		00372701
+Marks & Spencer Mini White Tortilla Wraps	294	8.1	54.2	4.2	8.7	10.3	1.9	1161	4	330 422 450 471 500	31		00372701	wrap:31
 Marks & Spencers Prawn Cocktail Shells	529	4.3	57.6	30.9	4	1.6	2.3	799					29407170
 Marks & Spencers Reduced Fat Coleslaw	162	0.8	5	15	5	1.9	1.1	236	4		100		00319065
 Marks & Spencer Chicken & kimchi wrap	148	9.1	17.2	3.6	1.9	5.3	1	240	4	160c 296 450 466 471			29320486
-Marks & Spencer Cocoa Dusted Almonds	565	24.3	13	43.7	11.7	11.3	4.2	110	4	150a	25		29386635
+Marks & Spencer Cocoa Dusted Almonds	565	24.3	13	43.7	11.7	11.3	4.2	110	4	150a	25		29386635	pack:25
 Marks & Spencer Irish Brown Soda Bread	267	9	47	5	5	5	0.7		3	500	100		00906449
-Marks & Spencer M&S chicken Gravy	163	2.5	15	10.5	15	1.2	10.5	1475	4	150a 160c 322	20		29420797
-Marks & Spencer Orange Crush	4	0	0.6	0	0.2	0.2	0	1	4	160a 202 242 300 330 960a	500		29266678
-Marks & Spencers Protein Packed Nut & Seed Mix	585	34.4	7.5	44.5	2.9	8.4	4.7	248	3		30		29407958
+Marks & Spencer M&S chicken Gravy	163	2.5	15	10.5	15	1.2	10.5	1475	4	150a 160c 322	20		29420797	mt energy:0.2
+Marks & Spencer Orange Crush	4	0	0.6	0	0.2	0.2	0	1	4	160a 202 242 300 330 960a	500		29266678	bottle:500
+Marks & Spencers Protein Packed Nut & Seed Mix	585	34.4	7.5	44.5	2.9	8.4	4.7	248	3		30		29407958	packet:30
 Trebor softmints SPEARMINT	373	0.1	93	0.1	73		0	4	4	903			7622202019708
 Aldi Specially Selected D SPECIALLY SELECTED Thai Sweet Chilli HAND COOKED	513	7.3	47.7	31	2.7	6	2.3	1200	4	330	30		4069365189924
 Marks & Spencer 4 Aberdeen Angus Beef Burgers	251	18	1.1	19.4	0.3	0.2	8.5	197		223			00225380
 Marks & Spencer Black Pepper Twists	491	10.2	56.3	24.2	4.5	3.4	16.2	760	3				29294350
-Marks & Spencer Brioche buns made with sourdough	366	9.9	39.3	17.8	6.1	4.4	10.8	405	3		82		29249510
+Marks & Spencer Brioche buns made with sourdough	366	9.9	39.3	17.8	6.1	4.4	10.8	405	3		82		29249510	bun:82
 Marks & Spencer British Chicken Slices	140	26.6	1.8	2.8	1.7	0.5	0.6	330			60		29450671
 Marks & Spencer Dark Soy Sauce	106	2.7	23.7	0.5	15.3	0.5	0.1	18	1	270	10	1	29214372
 Marks & Spencer Mexican style burrito bowl	126	2.9	21	2.3	5.1	4.7	0.6	132	-				29339259

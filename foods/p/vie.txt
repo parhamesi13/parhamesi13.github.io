@@ -5,7 +5,7 @@ Pierre Martinet Mon Taboulé Oriental à l'huile d'olive vierge extra	183	4.5	25
 La Vie Jambon Nature	115	19	3.7	2.1	0.7	2.8	0.8	669	4	261 270	30		3770018078144
 Carapelli Huile d'olive vierge extra Bio Classico	821	0	0	91	0	0	14	0	2			1	8002470023727
 Pierre Martinet Taboulé oriental à l'huile d'olive vierge extra 3%	183	4.5	25	6.7	5.4	2.1	0.8	360	3	202			3281780893892
-Libby's Vienna Sausage	123	7.7	0.8	10	0.4	0	3.1	608	4	250 316	130		0039000086639
+Libby's Vienna Sausage	123	7.7	0.8	10	0.4	0	3.1	608	4	250 316	130		0039000086639	can:130
 La Vie Lardons Fumés	218	15	4.3	15	1.2	3.2	1.1	865	4	160d 163 261	75		3770018078038
 Carrefour BIO Huile d\'olive vierge extra	823	0	0	91	0	0	13	0	2			1	3560070910366
 Cassegrain Courgettes cuisinées avec tomates et oignons à l'huile d'olive vierge	63	1.7	7.3	2.5	6	2.1	0.4	300	3		180		3083681094459
@@ -16,7 +16,7 @@ Heudebert Biscottes Pleine vie Sans sel ajouté	407	12	74	6.1	4.8	3.7	2.7	4	4	30
 Puget Huile d’olive vierge extra	900	0	0	100	0	0	15	0	2		10		3178050000749
 La Vie Mini Saucissons	367	36	9.2	20	4.1	3	14.5	1080	4	400 401 509	75		3770018078649
 La Boulangère 4 Baguettes viennoises	327	9.7	50	9.1	7.8	3.1	1.3	364	4	282 300	85		3760049790818
-Snapdragon Vietnamese Beef Pho	333	4.6	66.7	4.6	3.4	3.4	0.6	1828	4	150c 160c 202 211 260 330 415 466 621 627 631	87		0815055010849
+Snapdragon Vietnamese Beef Pho	333	4.6	66.7	4.6	3.4	3.4	0.6	1828	4	150c 160c 202 211 260 330 415 466 621 627 631	87		0815055010849	bowl:87
 Tramier Huile d\'olive vierge extra bio	900	0	0	100	0	0	16	0	2			1	8410179012230
 Huile d'olive extra vierge	800	0	0	90	0		15	0	2				0061308200035
 Carrefour Sardines à l'huile d'olive vierge extra	234	24	0	15	0	0.5	3.7	340	3		95		3245412542831
@@ -24,8 +24,8 @@ Viennetta Vanille	239	2.1	26	14	20		12	32	4	407 412 417 442 471	100		80009202000
 Bio Village Huile d'Olive Vierge Extra	819	0	0	91	0	0	14	0	2			1	3564707000031
 Lidl Huile d'olive Bio extra vierge	822	0	0	91.3	0	0	13.8	0	2			1	4056489322764
 Boulangerie Au Vieux Four Stéé Pain ménage	260	10	48	2	2		0.2	580	-				0854410000002
-Vie L'Italien Multigrain	266	10.1	49.4	3.8	3.8	5.1	0.6	342	-		79		0056573000404
-Snapdragon Vietnamese Pho	368	5.3	72.4	5.3	3.9	2.6	1.3	2355	4	150c 160c 330 466 627 631	76		0815055010986
+Vie L'Italien Multigrain	266	10.1	49.4	3.8	3.8	5.1	0.6	342	-		79		0056573000404	slice:39.5
+Snapdragon Vietnamese Pho	368	5.3	72.4	5.3	3.9	2.6	1.3	2355	4	150c 160c 330 466 627 631	76		0815055010986	bowl:76
 Tramier Huile d'olive vierge extra	900	0	0	100	0	0	16	0	2			1	8410179009391
 Puget Huile d'olive vierge extra - Bio	900	0	0	100	0	0	14	0	2		10		3265479432005
 Lidl Huile d'Olive Vierge Extra d'Espagne	822	0	0	91.3	0	0	13.3	0	2		6	1	20047290
@@ -36,7 +36,7 @@ Primadonna Huile d'olive vierge extra d'Espagne	820	0	0	91.1	0	0	12.7	0	2		10		4
 La Vie Claire Fondant Erable	325	0	81	0	72	0	0	0	2		100		3260191011439
 Petit Navire Filets de maquereaux Huile d'Olive Vierge Extra	233	20	0	17	0	0	3.7	360	3				3019081241599
 Carrefour BIO Huile d'olive vierge extra	822	0	0	91	0	0	15	0	2		45		3560070973743
-La Vie Tofu Nuggets	264	13	20	14	0.5	3.1	1.7	393	4		180		3770018078878
+La Vie Tofu Nuggets	264	13	20	14	0.5	3.1	1.7	393	4		180		3770018078878	nugget:20
 le Trésor des Dieux Sardines à l'huile d'Olive Vierge Extra	236	23.3	0	15.5	0	0	3.9	120	3		86		3188720001525
 Primadonna Huile d'Olive Vierge Extra	824	0	0	91.6	0	0	13.7	0	2			1	4335619019287
 Connétable Sardines sans arêtes au citron et à l'huile d'olive vierge extra	204	24	0	12	0	0	3.1	400	3				3263670126211
@@ -51,7 +51,7 @@ Carrefour Huile d'olive vierge extra	822	0	0	91	0	0	15	0	2			1	3270190008279
 Carapelli Huile d'olive vierge extra Bio Delicato	823	0	0	91	0	0	14	0	2			1	8002470023154
 Cauvin Huile vierge extra biologique	900	0	0	100	0	0	17	0	2			1	3336590083787
 La Vie Mini Chorizos	367	36	12.2	20	3.9	3	14.5	1062			75		3770018078656
-Libby's Vienna sausage made with chicken	123	7.7	0.8	10	0	0	3.1	608	4	250 316	130		0039000086646
+Libby's Vienna sausage made with chicken	123	7.7	0.8	10	0	0	3.1	608	4	250 316	130		0039000086646	can:130
 Minerva Sardines A L\'huile D\'olive Vierge Extra	204	24	0	12	0	0	2.1	256	-				5606677004041
 Jardin bio Huile vierge de coco	900	0	0	100	0	0	90	4					3760020508425
 Bouton D\'or Huile d\'olive vierge extra - origine Espagne	900	0.5	0.5	100	0.5	0.5	15.1	4	2			1	3250390002659
@@ -69,9 +69,9 @@ Carrefour Sauce vinaigrette Vinaigre balsamique Huile d'olive vierge extra 5%	47
 Soléou Huile d'olives vierge extra bio	900	0	0	100	0	0	11.9	0	2			1	3259810006437
 Carapelli Huile d'Olive Vierge Extra	821	0	0	91	0	0	13	0	2			1	8002470030879
 Marque Repère Nat&vie	15	0.5	0.5	1.2	0.5	0.5	0.1	48	4	418	100	1	3564706580732
-Armour Vienna Sausage	200	11.7	1.7	16.7	1.7	0	5	1067	4	250	130		0054100925022
+Armour Vienna Sausage	200	11.7	1.7	16.7	1.7	0	5	1067	4	250	130		0054100925022	can:130
 Snapdragon Vietnamese Beef Flavor Noodle Soup Pho	333	4.6	66.7	4.6	3.5	3.5	0.6	1828	4	150a 160c 202 211 260 330 415 466 621 627 631	87		0815055010856
-Viet Huong Fish sauce 3 crabes	107	13.3	13.3	0	13.3	0	0	12000	4		15	1	0050561846326
+Viet Huong Fish sauce 3 crabes	107	13.3	13.3	0	13.3	0	0	12000	4		15	1	0050561846326	tbsp:15
 La Vie Tofu à Pôeler	155	15	7.5	7	5.8	1.1	1.1	560	4	150a 325 330	100		3770018078762
 Nestlé Le viennois	144	2.8	18.2	6.5	16.3	0.1	4.3	72	4	150a 407 428 524	100		3023290050347
 Elisa Huile d'olive vierge extra	828	0	0	92	0	0	18	0	2				8002802103011
@@ -128,10 +128,10 @@ Sardines millésimées à l'huile d'olive vierge extra , 115g	204	24	0.5	12	0.5	
 Jardin Bio étic Huile de coco vierge	828	0	0	92	0	0	83	4			100	1	3456300004625
 Les Doris Sardines St Gilles Croix de Vie	228	23	0.5	15	0.5	0.5	3.3	364	3				26016627
 Aldi Huile d'olive vierge extra fruitée	822	0	0	91	0	0	15	0	2			1	4068262068776
-La Vie Tofu à Cuisiner	144	17	0	8.1	0	1.2	1.3	320	3		100		3770018078892
+La Vie Tofu à Cuisiner	144	17	0	8.1	0	1.2	1.3	320	3		100		3770018078892	bloc:100
 Lesieur Huile d’olive vierge	900	0	0	100	0	0	15	0	2			1	3265470162161
-Carmela Salchicha De Pollo Vienna	162	12	1.4	12	0.7	0	3.5	923	4	250 316 627 631	142		0050313151357
-Annie Chun's Vietnamese style pho soup bowl	179	6	38.1	0.6	3	3.6	0	536	4	270 415 501	168		0765667100110
+Carmela Salchicha De Pollo Vienna	162	12	1.4	12	0.7	0	3.5	923	4	250 316 627 631	142		0050313151357	can:142
+Annie Chun's Vietnamese style pho soup bowl	179	6	38.1	0.6	3	3.6	0	536	4	270 415 501	168		0765667100110	bowl:168
 Viera Digestive Aveia Pepitas Chocolate	456	8.3	70.3	17	20	6.3	8.4	0	-				5601008417330
 Border 2 Viennese Whirls	481	3.9	55	28	22	3.5	8.7	165	4	450 500	100		0652655300013
 Il Grezzo Huile d’olive extra vierge non filtrée	800	0	0	90	0	0	15	0	2		10	1	0023457020377
@@ -170,120 +170,120 @@ Saucisson au cheddar vieilli	236	29.1	1.8	14.5	0		5.5	891	-				0628504727843
 Huile d’olive vierge	800	0	0	93.3	0	0	86.7	0	-				8690819259427
 La Vieja Fábrica Seville orange marmalade	263	0.4	65	0	65		0	0	4	365 440			8410134024957
 Pure Aua Bell Vie Sparkling Water	0	0	0	0	0	0	0	0	1		355	1	4099100124347
-Keebler Vienna Fingers	484	3.2	74.2	19.4	35.5	0	8.1	306	4	322 500	31		0027800065558
+Keebler Vienna Fingers	484	3.2	74.2	19.4	35.5	0	8.1	306	4	322 500	31		0027800065558	cookie:15.5
 Belle Vie Blackberry flavored Sparkling Water	0	0	0	0					4		100		4099100316995
 Carmela Chicken Vienna Sausage in Chicken Broth	99	10.8	0	9.2	0	0	3.1	455	4	150c 621 627 631	65		0050313000051
 Maxwell House Cafe Vienna	448	3.4	79.3	12.1	58.6		12.1	690	4	331 340 471	16		04348803
 Wellesley Huile d'olive extra vièrge	800	0	0	93.3			13.3	0	2		15		0888670073223
-Armour Star vienna sausage	183	10	3.3	15	1.7	0	5	948	4	250 316	60		0054100952011
-Armour Vienna Sausage Hot & Spicy	146	7	2	10	1	0	3	304	4	160c 250	130		0054100937025
+Armour Star vienna sausage	183	10	3.3	15	1.7	0	5	948	4	250 316	60		0054100952011	sausage:15
+Armour Vienna Sausage Hot & Spicy	146	7	2	10	1	0	3	304	4	160c 250	130		0054100937025	can:130
 Pur Aqua Belle Vie Sparkling Water	3	0	0	0	0		0	0					4099100072167
 La Bonne Vie Honey Goat Cheese	286	14.3	14.3	17.9	10.7		12.5	268	-				0820581678630
 Pur Aqua Belle Vie Original	0	0	0	0	0	0	0	0	1				4099100310948
-Vietti hot dog chili sauce	62	0	12.5	0	0	0	0	469	4		18		0071846512415
-Armour, chicken vienna sausage in chicken broth	200	11.7	1.7	16.7	0	0	5	883	4	250 316	60		0054100831422
+Vietti hot dog chili sauce	62	0	12.5	0	0	0	0	469	4		18		0071846512415	tbsp:18
+Armour, chicken vienna sausage in chicken broth	200	11.7	1.7	16.7	0	0	5	883	4	250 316	60		0054100831422	sausage:15
 Assi Instant vietnamese rice noodles bowl	185	5	30	5	4	4	2	610	4	1400 330 412 621	100		0081652081012
-Armour Chicken Vienna Sausage	218	11.7	1.7	16.7	0	0	5	883	4	250 316	60		0054100179906
+Armour Chicken Vienna Sausage	218	11.7	1.7	16.7	0	0	5	883	4	250 316	60		0054100179906	sausage:15
 Sierra View Farms Nichols Farms, California Pistachios, Roasted Salted Kernels	607	21.4	32.1	50	7.1	10.7	5.4	571	3		28		0095705134228
 PurAqua Belle Vie Sparkling Water Strawberry	0	0	0	0	0		0	0	1				4099100310993
 Artiq Salteado de Gambas, Vieletes y Espárragos	50	7.7	2.6	0.6					-				8480024642288
 Belle Vie	3	0	0	0	0		0	0	4				4099100072174
-Brookdale Vienna Sausages	127	11.3	0.7	9.2	0		2.8	655	-		142		4061463943767
-Fox's Viennese Milk Chocolate Dipped Fingers	531	5.4	59.2	30	25.4	3.8	18.5	769	4	322	13		5010035067133
+Brookdale Vienna Sausages	127	11.3	0.7	9.2	0		2.8	655	-		142		4061463943767	can:142
+Fox's Viennese Milk Chocolate Dipped Fingers	531	5.4	59.2	30	25.4	3.8	18.5	769	4	322	13		5010035067133	biscuit:13
 M&S Naked Vietnamese Prawn	116	8.6	6.1	5.9	1.8	1.8	0.8	1	-		100		29386727
 Vietnames spring roll kit	235	3.1	54.9	0.4	13.4		0	1560		300			5055036901659
 Braemoor Viennese pork escalopes	233	15	16	12	1.9	0.5	2.1	360	4		250		4056489436454
 La Vie Plant-based Ham	110	19.5	3.2	1.6		2.5		787	4	261 270	17		3770018078229
-Marou Tien Giange 80% Single Origin Vietnam Dark Chocolate	605	9	43	44	23	9.5	28	2	3		32		8938505214740
+Marou Tien Giange 80% Single Origin Vietnam Dark Chocolate	605	9	43	44	23	9.5	28	2	3		32		8938505214740	piece:32
 Viet Way Spaghetti	260	6	51	3.5	3	1	0		4	120 202 260 306 330 621 627 631	74		0081652083818
-Marks & Spencer Viennese All Butter Chocolate Dipped Fingers	526	5.9	59.3	29.6	29.6	3.7	19.3	207	4	322	14		00028097
+Marks & Spencer Viennese All Butter Chocolate Dipped Fingers	526	5.9	59.3	29.6	29.6	3.7	19.3	207	4	322	14		00028097	biscuit:13.5
 Rhodian Huile d'Olive Vierge Extra	900	0	0	100	0	0	14.9	0	2			1	5202438598097
 Belle Vie Sparkling Natural Soda Elderflower Lemon	23	0	5.6	0	5.6	0	0	3	4	330	355	1	4099100240757
 Brookdale Vienna Sausage	162	9.2	1.5	13.1	0.8		3.8	846	4	150c 250			4099100075908
 Intermarché Mimolette extra vieille	422	34	1.7	31	1.7		22	1120					0210864032011
 Vietti Beef Stew	64	3.8	8.5	1.7	1.3	0.8	0.6	288	4	150c 270 631			0071846888244
 Borders Viennese whirls	501	4.5	54.9	29	28.8		10.1	200	4	322 450 500	100		0652655001132
-La Vie Chocolate dream	350	3.3	35	21.7	25	1.7	16.7	75	4	202 322 471 500 503	60		0810732021286
+La Vie Chocolate dream	350	3.3	35	21.7	25	1.7	16.7	75	4	202 322 471 500 503	60		0810732021286	glass:60
 Quoc Viet Foods Beef flavored "pho" soup base cot pho bo brand	333	11.1	33.3	22.2	33.3	0	5.6	10000	4	631	9		0852403000039
 coles Finest by LAURENT Finest Sourdough Rye Vienna	236	9.3	44.5	1.8	1.8	4.4	1.8	422	4		55		9310645241531
-Copper Cow Coffee Pour Over Latte PREMIUM VIETNAMESE COFFEE CLASSIC	333	6.7	56.7	6.7	56.7	0	5	103	3		30		0817841020124
-La Vieja Fabrica Sweet orange premium fruit spread	225	0	55	0	55		0	0	4	330 440	20		0073651128652
+Copper Cow Coffee Pour Over Latte PREMIUM VIETNAMESE COFFEE CLASSIC	333	6.7	56.7	6.7	56.7	0	5	103	3		30		0817841020124	packet:30
+La Vieja Fabrica Sweet orange premium fruit spread	225	0	55	0	55		0	0	4	330 440	20		0073651128652	tbsp:20
 Sainsbury's 4 white Vienna style crusty rolls	316	13.8	45.5	6.8	1.5	8.6	2.8	3940	3	300			01069457
-Armour, smoked vienna sausage	200	11.7	1.7	16.7	1.7	0	5	1050	4	250	60		0054100939029
-Armour, vienna sausage, barbecue	173	9.3	5.3	13.3	4	0	4	853	4	150c 250 330	75		0054100936028
+Armour, smoked vienna sausage	200	11.7	1.7	16.7	1.7	0	5	1050	4	250	60		0054100939029	sausage:15
+Armour, vienna sausage, barbecue	173	9.3	5.3	13.3	4	0	4	853	4	150c 250 330	75		0054100936028	sausages sauce:18.8
 Auchan Huile d'olive vierge extra PuissanteOrigine Espagne	900	0.5	0.5	100	0.5	0.5	15	4	2			1	3596710510528
-Bavarian Bakery Vienna Sourdough Kaiser Rolls	104	3.5	14	1.8	0	3.5	0	298	3		57		0032372125005
+Bavarian Bakery Vienna Sourdough Kaiser Rolls	104	3.5	14	1.8	0	3.5	0	298	3		57		0032372125005	roll:57
 Country barn Chicken Vienna Sausage, Chicken	138	7.7	1.5	11.5	0.8	0	3.5	0	4	250	130		0035406030757
 Goya Chicken Vienna Sausages In Chicken Broth	434	26	4.3	34.7	0	0	10.9	2	4	250 316	48		0041331033275
 Trader Joe's Empanadas de Ropa Vieja	186	7.4	26.5	11.8	2.9	1.5	2.2	441	3		68		00766470
-Vienna Beef Vienna Franks	244	13.3	2.2	22.2	2.2	0	8.9	844	4	250 316	45		0070723013755
+Vienna Beef Vienna Franks	244	13.3	2.2	22.2	2.2	0	8.9	844	4	250 316	45		0070723013755	frank:45
 Knorr Fix wiener schnitzel (viennese cutlet)	225	23	13	8.7	1.4	0.8	1.3	440	4				8718114823577
-Libby's, chicken vienna sausage in chicken broth	237	11.9	1.7	20.3	0	0	5.9	763	4	250	59		0039000086714
+Libby's, chicken vienna sausage in chicken broth	237	11.9	1.7	20.3	0	0	5.9	763	4	250	59		0039000086714	link:14.8
 Aldi-Benner Viennese Sandwich Cookies	533	6.7	63.3	26.7	36.7	3.3	16.7	150	4	322	30		0041498293062
 Branon’s West View Maples Vermont Pure Maple Syrup	200	0	53	0	53				2				0094922433923
 Topco Vienna Sausage	200	11.7	1.7	16.7	1.7	0	5	1050	4	250	60		0011225127397
 Bombbar Biscuit Cake Viennese Dessert	219	20	4	10		17			-		45		4670510580154
 La Bonne Vie Double creme brie	393	25	0	32.1			16.1		-		28		0820581678531
 La Bonne Vie Goat Cheese Crumbles	286	17.9	3.6	21.4	0		14.3	321	4	460			0820581904227
-Richin Vietnamese Rice Vermacelli	304	3.6	71.4	0	0.4	1.6	0.2	286			56		0715685182803
-Simply Asia Broth vietnamese pho beef	278	7.8	48.9	5.6	22.2			8111	4	150c	9		0854285000121
+Richin Vietnamese Rice Vermacelli	304	3.6	71.4	0	0.4	1.6	0.2	286			56		0715685182803	cup:56
+Simply Asia Broth vietnamese pho beef	278	7.8	48.9	5.6	22.2			8111	4	150c	9		0854285000121	cube:18
 Star Anise food Vietnamese simmer sauce	66	0	8	2	2		2	446	-				0854775002154
-Amy's Vietnamese Inspired Banh Mi Veggie Wrap	205	7.7	23.7	9	2.6	2.6	1	429	1		156		0042272012381
-Bell-View Fancy cauliflower	0	0	0	0				1500	4	211 222	28		0073405101467
+Amy's Vietnamese Inspired Banh Mi Veggie Wrap	205	7.7	23.7	9	2.6	2.6	1	429	1		156		0042272012381	package:156
+Bell-View Fancy cauliflower	0	0	0	0				1500	4	211 222	28		0073405101467	piece:26.7
 La Bonne Vie Creme fraiche	393	0	3.6	39.3	3.6	0	25	18	1		28		0820581499594
 Pur Aqua Belle Vie Sparkling Water Original	3	0	0	0	0	0	0	0	1				4099100072181
 Rock View 1% Lowfat Chocolate Milk	71	3.3	11.7	1	11.7	0.4	0.6	79	-				0092202007741
 Rotella's Italian Bakery Vienna	267	11.1	46.7	3.3	2.2	2.2	0	467	4	282	45		0075192001036
 Snapdradon Vegetable Vietnamese Pho	356	6.7	71.1	4.4	4.4	2.2	2.2	1733	4	150c 270 627 631	45		0815055011129
-Star Vietnamese brown rice spring roll wrapper	333	0	83.3	0	0	0	0	167	3		18		0854775002079
-Armour Vienna bites	200	12	2	16	2	0	5	1080	4	250 316	50		0054100931108
+Star Vietnamese brown rice spring roll wrapper	333	0	83.3	0	0	0	0	167	3		18		0854775002079	wrapper:9
+Armour Vienna bites	200	12	2	16	2	0	5	1080	4	250 316	50		0054100931108	cup:100
 Excelsior Chicken vienna sausages	154	10.8	0	12.3	0	0	3.9	723	4	250 316	65		0075669325764
-Great Value Vienna Sausage	200	11.7	1.7	16.7	1.7	0	5	983	4	250	60		0078742067353
+Great Value Vienna Sausage	200	11.7	1.7	16.7	1.7	0	5	983	4	250	60		0078742067353	sausage:15
 La Bonne Vie Original All Natural Goat Cheese	161	10.7	1.8	16.1	0.7	0	10.7	357	3		28		0820581281151
 Armour Vienna Sausage BOURBON BBQ Flavored Sauce	187	9.3	8	13.3	6.7	0	4	1027	4	150c 1520 250 415 955	75		0054100938268
-Bell-View Elderberry Jelly	250	0	65	0	60	0	0	0	4	440	20		0073405000074
+Bell-View Elderberry Jelly	250	0	65	0	60	0	0	0	4	440	20		0073405000074	tbsp:20
 Corridor Sausage Vietnamese Recipe Chicken Sausage	196	29.5	1.8	7.1	0	0	1.8	179	4		112		0804879464471
-Popsalot, Kettle Corn With Vietnamese Cinnamon, Saigon Sunrise	464	3.6	75	17.9	21.4	7.1	0	464	3		28		0804878171189
+Popsalot, Kettle Corn With Vietnamese Cinnamon, Saigon Sunrise	464	3.6	75	17.9	21.4	7.1	0	464	3		28		0804878171189	cup:14
 Snapdragon, mushroom vietnamese pho rice noodle soup with seasoning	356	6.7	71.1	4.4	4.4	2.2	2.2	1622	4	270 627 631	45		0815055011112
 Star Vietnamese brown rice noodles with green tea	354	6.6	80.3	0	1.6	4.9	0	189	3		61		0854775002031
-Urban accents, ropa vieja seasoning blend	0	0	0	0				2500	3		2		0635519181423
-Vienna Beef Corn Dogs Franks On A Stick	315	11	45.2	11	12.3	1.4	4.1	795	4	250 316 450 500	73		0070723160589
-Vietti Pork in bbq sauce, pork	273	12.7	9.1	20	5.5	0	6.4	709	4	150c	55		0071846312411
+Urban accents, ropa vieja seasoning blend	0	0	0	0				2500	3		2		0635519181423	tsp:2
+Vienna Beef Corn Dogs Franks On A Stick	315	11	45.2	11	12.3	1.4	4.1	795	4	250 316 450 500	73		0070723160589	corn dog:73
+Vietti Pork in bbq sauce, pork	273	12.7	9.1	20	5.5	0	6.4	709	4	150c	55		0071846312411	cup:220
 La Vie Honey Roast Plant Based Ham	115	19	3.7	2.1	0.3	2.5	0.7	787	4	261 270	100		3770018078564
-La Vieja Fabrica Vieja fabrica raspberry premium fruit spread	200	0	50	0	50		0	0	4	330 440	20		0073651128645
-Phonomenal Authentic vietnamese style noodle soup with pho ingredients	400	7.1	71.4	8.6	8.6		3.6	1030	4		70		0861525000360
+La Vieja Fabrica Vieja fabrica raspberry premium fruit spread	200	0	50	0	50		0	0	4	330 440	20		0073651128645	tbsp:20
+Phonomenal Authentic vietnamese style noodle soup with pho ingredients	400	7.1	71.4	8.6	8.6		3.6	1030	4		70		0861525000360	bowl:70
 Vienna Cream	352	5.6	38	19.7	11.3		9.9	197	4	150c 171 200 211 281 282 338 435 471 481			0035751111125
 Belle Vie Sparkling Water	3	0	0	0	0	0	0	0	4				4099100072198
-Chin-Su Pho Story Vietnamese Instant Pho Beef Flavored	369	6.2	69.2	7.7	7.7	1.5	3.1	2408	4	150c 260 320 321 330 415 466 621 627 631 950	65		8936221046577
+Chin-Su Pho Story Vietnamese Instant Pho Beef Flavored	369	6.2	69.2	7.7	7.7	1.5	3.1	2408	4	150c 260 320 321 330 415 466 621 627 631 950	65		8936221046577	package:65
 Filipinos Berio Huile d’olive extra vierge	820	0	0	91	0		14	0	2		10		0041736060135
-Grilled chicken vietnamese style pho	290	15	36	10	5	1	1	1210	4	270 405 415 428	227		0010878940100
-Mavens Vietnamese Coffee Ice Cream	228	5.5	22.8	13.4	21.3	0	8.7	91	-		127		0854611008708
+Grilled chicken vietnamese style pho	290	15	36	10	5	1	1	1210	4	270 405 415 428	227		0010878940100	bowl:227
+Mavens Vietnamese Coffee Ice Cream	228	5.5	22.8	13.4	21.3	0	8.7	91	-		127		0854611008708	cup:190.4
 Quoc Viet Pho Ga (Chicken) Soup Base	333	0	33.3	16.7				15200	-		9		0852403000145
 Rock View Fat free milk	38	3.8	5	0	5	0	0	54	-		237	1	0092202009400
 TUFOCO Bamboo Tree Vietnamese rice paper	351	2.9	86.8	0	0	0	0	154	-		68		8936007820070
 Vietnamese Rice Paper	338	1.5	83.8	0	0	0	0	426	-				8936007820124
-La Bonnie Vie Double Crème Brie	393	25	0	32.1	0	0	16.1	607	-		28		0820581112387
-Chicken vienna sausage in chicken stock	200	11.7	1.7	16.7	0	0	5	850	3	250 316	60		0041358321928
-La Vie Gourmand Custard Tart	100	1.7	11.7	5.6	5.6	0	2.8	31	4	160a 330 407 461 471	180		0810732022603
-Vienna sausage made with chicken, beef and pork added, in barbecue	177	9.2	4.6	13.1	2.3	0.8	3.9	646	4	150c 250 316 330	130		0039000086677
+La Bonnie Vie Double Crème Brie	393	25	0	32.1	0	0	16.1	607	-		28		0820581112387	z:2.8
+Chicken vienna sausage in chicken stock	200	11.7	1.7	16.7	0	0	5	850	3	250 316	60		0041358321928	sausage:15
+La Vie Gourmand Custard Tart	100	1.7	11.7	5.6	5.6	0	2.8	31	4	160a 330 407 461 471	180		0810732022603	tart:180
+Vienna sausage made with chicken, beef and pork added, in barbecue	177	9.2	4.6	13.1	2.3	0.8	3.9	646	4	150c 250 316 330	130		0039000086677	can:130
 Vietnamese pho beef bone broth with layered notes of star anise,	12	1.7	1	0.3	0.7	0	0	180	3		296	1	0859792002019
 Flying lion vietnamese style fish sauce ounce bottle	100	13.3	13.3	0	6.7		0	9933					0050561826298
 Aceite de oliva Extra Vierge	823	0	0	91.5	0	0	15.4	0	2		13	1	7730951080037
 Belle Vie Bold Water	0	0	0	0	0		0	0	1				4061463994363
 Belle vie lemon	0	0	0	0	0		0	0	4				4099100000306
-Bánh Canh Vietnamese Udon	193	0.7	47.1	0	0	10	0	0	-		140		0602569000035
+Bánh Canh Vietnamese Udon	193	0.7	47.1	0	0	10	0	0	-		140		0602569000035	cup:140
 Cafe Vietnamien Vietnamese Coffee	54	1.2	7.6	2.1	7.6	0	0.5	94	-		490	1	0850051517237
 Crous Escalope viennoise courgettes ble pilaf	130	6	14	5.4	1.2	1.7	1.3	224	-		450		00087124
 Hacendado Viejo Vellho Tostado Cortado	474	27	1.5	40	0.5		26		-				2307966005581
-Old Vienna Red hot riplets hot barbecue flavored potato chips	500	7.1	60.7	25	7.1	3.6	3.6	1214	-		28		0036300063032
+Old Vienna Red hot riplets hot barbecue flavored potato chips	500	7.1	60.7	25	7.1	3.6	3.6	1214	-		28		0036300063032	chip:2.3
 Pur Aqua Belle Vie Lemon	0	0	0	0	0	0	0	0	-				4099100310962
 Star Anise Foods Vietnamese Pho Noodle Soup Bowl Toasted Garlic	418	5.5	60	18.2	7.3	1.8	5.5	1600	-				0854775002208
 Tân Huê Viên Banh Pia Chay	350	6	55	12	30	3	5	10	-		100		8936014316610
-Vinut Coffee Drinks, Vietnamese Arabica & Robusta Bran, Iced Coffee	48	0.4	9.6	0.8	9.2	0	0.4	36	-		250	1	8935330211579
+Vinut Coffee Drinks, Vietnamese Arabica & Robusta Bran, Iced Coffee	48	0.4	9.6	0.8	9.2	0	0.4	36	-		250	1	8935330211579	can:250
 La vie claire Croquants emmental & graines de courge	449	20	46	18	1.2	11	5.5		-		100		04104124
 Lecler Mini viennoiseries	400	6	45	21	13		14		-		15		0203060011744
 Yakult HAC Email: customerst uất xử: Việt N	80	1.3	18.5	0.1	18			18	-				8938501434081
-Armour Vienna Sausages Hot & Spicy	162	9.2	3.1	12.3	1.5	0	3.8	1000	-		130		0054100541000
+Armour Vienna Sausages Hot & Spicy	162	9.2	3.1	12.3	1.5	0	3.8	1000	-		130		0054100541000	can:130
 Bay View Red Hot Polish Sausage	179	16.1	3.6	10.7			3.6		-		56		0024717003307
 Tan Hue Vien Banh Pia Dau Sau Rieng	360	7	51	14	29	3	6	80	-		100		8936014317754
 Tan Hue Vien Banh Pie Hopia	350	2.5	60	10	25	2.5	3.8	25	-		40		8936014316115
@@ -295,17 +295,17 @@ Belle vie bold cherry lime	0	0	0	0	0		0	0	-				4061463994387
 Saigon Pho Vietnamese Rice Noodle	414	5.7	67.1	12.9	5.7	1.4	5.7	2243	-				8934563288143
 Vienna Sausage	123	7.7	0.8	10	0	0	3.1	608	-				0014900005560
 Meica Curry King XXL Extra viel	210	8	13	14	13		5.2	640	4	250 300 412	400		4000503282008
-Fox’s Milk Chocolate Viennese	521	5.6	61.4	27.8	29.2	1.5	14.6	173	4	322 450 500 503	12		5010035064859
+Fox’s Milk Chocolate Viennese	521	5.6	61.4	27.8	29.2	1.5	14.6	173	4	322 450 500 503	12		5010035064859	biscuit:12
 La Vie Bacon croquettes	316	6.5	28	19	2.3	2.3	1.6	760	4	163 261 267			3770018078700
 Tesco Vietnamese inspired stir fry sauce	112	0.5	26.2	0.4	21	0.7	0.1	492	4	440			03327456
-Belmont Biscuits Milk Chocolate Viennese Fingers	533	5.8	63.3	27.5	27.5	2.5	15	200	4	322 450 500 503	12		4088600108629
-Marks & Spencers All butter viennese swirls	543	5	61.4	31.4	18.6	1.4	19.3	357	4		14		00028059
-La Vie Ham & Cheese Croquetas	282	6.4	28	16	2.2	2	1.3				70		3770018078694
+Belmont Biscuits Milk Chocolate Viennese Fingers	533	5.8	63.3	27.5	27.5	2.5	15	200	4	322 450 500 503	12		4088600108629	biscuit:12
+Marks & Spencers All butter viennese swirls	543	5	61.4	31.4	18.6	1.4	19.3	357	4		14		00028059	biscuit:14
+La Vie Ham & Cheese Croquetas	282	6.4	28	16	2.2	2	1.3				70		3770018078694	pack:140
 Pandaroo Vietnamese style rice paper springroll wrapper	342	1.7	83.3	0	3.3	2.5	0	947	3		30		9319224990303
 STONE BAKED by LAURENT Mini White Sourdough Vienna	237	8.7	46.2	1.7	2.7	2.3	1.7	427	-		60		9310645290010
 Sweet Valley Kernige vielfalt	642	25	2.2	58	1.9		6.4		-				4061458032278
 Mercadona Queso viejo	461	26	1.4	39	0.6		27	669	-		18		2350971005435
-La Vie Salami Sticks	367	36	9.2	20	3.9	3	14.5	1062	-		13		3770018078809
+La Vie Salami Sticks	367	36	9.2	20	3.9	3	14.5	1062	-		13		3770018078809	stick:13
 The Spice Tailor Vietnamese Curry	107	1.2	10.6	6.5	6.1	0.4	2.4		-		123		5000354927225
 Mr Chen's Vietnamese Pho	211	3	47.6	1	4.9		1	1700	-		100		9349673005662
 Blooms viennas	253	13.9	0.8	21.6	0.1		8.6	720	-				5010114001706
@@ -335,13 +335,13 @@ Coles finest Finest wholemeal sourdough vienna	227	9.2	41.1	1.2	1.3	6.1	0.3	350	
 Vanilla Vienese Thins	420	5.5	53.3	19.7	12.8	3.6	12.7	1051	4				0032001063005
 Artisana Huile de coco vierge	800	0	0	93.3	0	0	80	0	2				0870001002910
 Bio Huild D’olive Extra Viergr	800	0	0	93.3	0	0	14	0	2			1	0758763832177
-Boba Tea Protein Vietnamese Coffee	401	66.8	16	8	2.7	0	8	334	-		37		0850037172038
+Boba Tea Protein Vietnamese Coffee	401	66.8	16	8	2.7	0	8	334	-		37		0850037172038	scoop:37.4
 Kirkland Huile de coco vierges biologique	900	0	0	100	0	0	90	0	2				9782266323512
 Mam Viet Fish Sauce	67	6.7	6.7	0	6.7	0	0	9000	-		15	1	8938504526189
 Mussini Huile d'olive vierge extra aromatisée truffe noire	800	0	0	93.3	0		13.3	0	2				8032181002704
 Redoro Huile extra vierge	867	0	0	93.3	0		13.3	0	2				8001302005634
 Hacendado Queso Viejo Tostado Cabra	474	27	1.5	40	0.4		26		-		100		2350971005329
-Grace Hot & Spicy Chicken Vienna Sausages	194	9.7	3.2	16.1	0	0	4.8	1016	4	250 316	62		05527746
+Grace Hot & Spicy Chicken Vienna Sausages	194	9.7	3.2	16.1	0	0	4.8	1016	4	250 316	62		05527746	sausage:15.5
 Amy's Vietnamese Banh Mi Wrap	205	7.7	23.7	9	3.2	2.6	1	436	-				0042272912384
 Binaigre balsamique vieilli de californie	133	0	26.7	0	26.7	0	0	0	2				0634039350135
 Boulangerie Au Vieux Four Ltée Pain	266	9.4	48.4	1.6	1.6	1.6	0.2	594	-				0854410000019
@@ -373,37 +373,37 @@ Redoro Vinaigre balsamique de modène vieilli	307	0	66.7	0	60		0		-				800130200
 Sirop d'érable vieilli en fût de bourbon	367	0	91.7	0.3	81.7	0	0		2				0877434006645
 Spice Tailor Vietnamese-Style Curry	104	1.6	11.2	6.4	6.4	0.8	2.4	520	-		125	1	0756781003661
 Thon pâle entier à l'huile d'olive vierge	327	23.6	0	27.3	0		3.6	436	-				0856745005615
-VieChi Soy Cured Salmon	167	10.9	22.5	3.3	2.2	1.1	0.7	356	-		275		0628942028960
-Wild Vine Vietnamese Style Pickled Veg	50	0.7	10	0.3	6.7	3.3	0	633	-		30		0857859007540
-WildVine Vietnamese Style Spiced Pickled Vegetables	33	0	6.7	0	3.3	0	0	417	-		30		0857859007625
+VieChi Soy Cured Salmon	167	10.9	22.5	3.3	2.2	1.1	0.7	356	-		275		0628942028960	tray:275
+Wild Vine Vietnamese Style Pickled Veg	50	0.7	10	0.3	6.7	3.3	0	633	-		30		0857859007540	cup:120
+WildVine Vietnamese Style Spiced Pickled Vegetables	33	0	6.7	0	3.3	0	0	417	-		30		0857859007625	cup:120
 Alberto's European Bakery Vienna Bread	240	8	52	1		2		240	-		50		0665984000110
-Blaks Bakery Union Bakery Vienna Bread	226	6.5	45.2	1				17765	-		31		7918244801013
-Anma's Viennese Wafers	469	6.2	75	15.6	50	3.1	7.8	78	-		32		0063221101958
-Anna’s Country Kitchen Viennese Wafers	469	6.2	75	15.6	50	3.1	7.8	78	-		32		0663221101958
+Blaks Bakery Union Bakery Vienna Bread	226	6.5	45.2	1				17765	-		31		7918244801013	slice:31
+Anma's Viennese Wafers	469	6.2	75	15.6	50	3.1	7.8	78	-		32		0063221101958	wafer:8
+Anna’s Country Kitchen Viennese Wafers	469	6.2	75	15.6	50	3.1	7.8	78	-		32		0663221101958	wafer:8
 Asian Inspirations Vietnamese Style Chicken	208	10.8	30.8	4.6	11.5	0.8	0.4	431	-		130		0881621003874
-Chat Vietnamese Instant Coffee	345	6.9	51.7	10.3	37.9	0	10.3	52	-		29		8934683007761
-De Mello Nomnom Vietnamese Style Coffee	450	3.3	80.8	12.5	46.7	0	10	21	-		12		0783611813848
-Drunken Pho Vietnamese Chili Oil	500	1.5	10	50	0	0	2.5	525	-		20		0990312664635
+Chat Vietnamese Instant Coffee	345	6.9	51.7	10.3	37.9	0	10.3	52	-		29		8934683007761	paquet:29
+De Mello Nomnom Vietnamese Style Coffee	450	3.3	80.8	12.5	46.7	0	10	21	-		12		0783611813848	sachet:12
+Drunken Pho Vietnamese Chili Oil	500	1.5	10	50	0	0	2.5	525	-		20		0990312664635	toblespoon:20
 El MANAR Thon Pale Entier A L'huile D'olive Vierge	345	23.6	0	27.3	0	0	3.6	436	-		55		6194029102587
-Hereford Vienna Sausage Saucisse Viennoise	77	3.8	0.8	6.2	0	0	1.9	354	-		130		0085512901472
+Hereford Vienna Sausage Saucisse Viennoise	77	3.8	0.8	6.2	0	0	1.9	354	-		130		0085512901472	piece:18.6
 Iga Pain viennois fromage	275	10	45	5	2.5	2.5	2.5	525	-		40		2089077007493
 Island View Farms Lean Ground Beef	210	20	0	14	0	0	5	65	-		100		0211665908833
-Island View Farms Medium Ground Chuck Burgers	270	17.7	0	22	0	0	9.2	57	-		141		0231619806381
+Island View Farms Medium Ground Chuck Burgers	270	17.7	0	22	0	0	9.2	57	-		141		0231619806381	unit:141
 Longphung Vietamese Sausage	230	12	4	18	1	0	5	450	-				0622444000080
-Molisana Bakery Vienna Bread	263	8.8	54.4	1.8	1.8	1.8	0	579	-		57		0776699000026
+Molisana Bakery Vienna Bread	263	8.8	54.4	1.8	1.8	1.8	0	579	-		57		0776699000026	of a loaf:341.3
 NAT&vie Damages	225	6.8	15	14	1.8	5.7	1.7		-		200		6590720841150
 New viet Vietnamese summer roll kit	259	2.7	61	0.5	5.1		0.2		-		100		5055036902076
-Nha Trang Deli Viet Beef Balls	305	10.5	13.7	23.2	4.2	0	8.4	863	-		95		0620937000012
-Panache Vietnamese Style Shrimp Spring Rolls	211	8.9	25.6	7.8					-		90		0623682124897
-Safeway Vienna Style Bun	220	7.3	43.9	2.4	0	2.4	0.2	463	-		41		0277778004794
-Street Kitchen Vietnamese Spring Roll	250	4.2	50	4.2	16.7	0	0	542	-		24		0879924008825
+Nha Trang Deli Viet Beef Balls	305	10.5	13.7	23.2	4.2	0	8.4	863	-		95		0620937000012	boulette:23.8
+Panache Vietnamese Style Shrimp Spring Rolls	211	8.9	25.6	7.8					-		90		0623682124897	piece:15
+Safeway Vienna Style Bun	220	7.3	43.9	2.4	0	2.4	0.2	463	-		41		0277778004794	petit pain:41
+Street Kitchen Vietnamese Spring Roll	250	4.2	50	4.2	16.7	0	0	542	-		24		0879924008825	paquet:143.7
 Summerhill Market Vietnamese Pho with Chicken	31	2.7	4.7	0.4	1.5	0.4	0.2	170	-		810		0209536011997
-Sweet Stix Vietnamese Coffee Ice Pops	133	2.2	14.4	6.7	13.3	0	4.4	39	-		90	1	0703355179895
+Sweet Stix Vietnamese Coffee Ice Pops	133	2.2	14.4	6.7	13.3	0	4.4	39	-		90	1	0703355179895	pop:90
 T&T Vietnamese Style Pork Hock	280	20	2	20	0	0	5	660	-		50		0602772289456
-Thorowest Bakery Vienna Style Bread Loaf	236	7.3	43.6	2.7	0	1.8	0.5	345	-		55		0319216800138
+Thorowest Bakery Vienna Style Bread Loaf	236	7.3	43.6	2.7	0	1.8	0.5	345	-		55		0319216800138	pizza:662.7
 Tân Huê Viên Bánh In — Nhân Đậu Xanh - Sầu Riêng	375	5	70	7.5	70	2.5	3.8	25	-		40		8936014312209
 Vienna Bakery Olive cheddar Sourdough	243	8.1	43.2	4.1	0	2.7	1.4	459	-		37		0279107010995
-Viet Huong Beef Meatballs	140	17	4	6	2		2	660	-		100		0067102132572
+Viet Huong Beef Meatballs	140	17	4	6	2		2	660	-		100		0067102132572	piece:25
 Vietcoco Coconut Milk	40	0.3	6.4	1.3	6.1	0	1.2	15	-		375	1	8936079562045
 Việt Đài Ngũ Cốc Dinh Dưỡng	435	4.8	80	10.5		4			-		100		8935011801433
 Boeuf a la vietnamienne	254	10.8	30.8	10.8	9.2		1.2	500	-				0881621001481

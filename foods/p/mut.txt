@@ -12,7 +12,7 @@ MUTTI Peeled Pomodori	22	1.1	3.6	0.5	2.9	0.8	0.1	4	1		400		8005110060007
 Mutti Fijne tomatenpulp	26	1.2	3.9	0.2	2.8	1.2	0.1	120	3				8005110170300
 Mutti Double concentré de tomates	96	4.2	17	0.2	14	4.6	0.1	200	3		100		8005110005404
 Mutti Passata	36	1.6	5.1	0.5	4.5		0.1	197			500		8005110004766
-Mutti Knuste Tomater Datterini 300g	30	0.9	5.4	0.4	4.9	1.5	0.1	80	3		300		8005110000454
+Mutti Knuste Tomater Datterini 300g	30	0.9	5.4	0.4	4.9	1.5	0.1	80	3		300		8005110000454	can:300
 Mutti Tomatenmark dreifach konzentriert	127	5.7	23	0.2	16	0	0.1	200	3		10		8005110140013
 Mutti Whole Peeled Tomatoes	20	0.8	4	0	3.2	1.6	0	4	1	330	125	1	0854693000423
 Mutti Sauce tomate provençale	47	1.2	4.8	2.1	4.4		0.4	280	4				8005110005572
@@ -25,13 +25,13 @@ Mutti POLPA Finely Chopped Tomatoes	26	1.2	3.9	0.2	2.8	1.2	0.1	120	3				80051101
 Mutti Pasta Sauce Bolognese	57	1.2	5.6	3	4.5	1.4	0.5	311	3		100		8005110004704
 Mutti Tomatenmark	96	4.2	17	0.2	14	1.2	0.1	200	3				8005110005381
 Mutti Tomato Paste	100	3.3	23.3	0	16.7	6.7	0.1	233			30	1	0854693000904
-Mutti Rosso Tomatoes and Basil Pasta Sauce	79	1.6	5.6	5.6	4	1.6	0.8	421	3		126		0854693000843
+Mutti Rosso Tomatoes and Basil Pasta Sauce	79	1.6	5.6	5.6	4	1.6	0.8	421	3		126		0854693000843	cup:252
 Mutti Marinara Pasta Sauce	86	1.6	6.3	6.3	4.8	1.6	0.8	444	3		126		0854693000850
 Mutti Baby Roma Tomatoes	20	0.8	3.2	0	2.4	1.6		4	1		125	1	0854693000645
 Mutti Organic Whole Peeled Tomatoes	24	0.8	4.8	0	3.2	1.6	0		-				0854693000270
 Mutti Tomate pelées	22	1.1	3.6	0.5	2.9	1.3	0.1	4	1				8005110002960
 Mutti	36	1.6	5.1	0.5	4.5	0	0.1	8	1				8005110004742
-Mutti Passata Fine Tomato Puree With Basil Leaf	25	1.7	5	0	5	1.7	0	250	3		60	1	0854693000034
+Mutti Passata Fine Tomato Puree With Basil Leaf	25	1.7	5	0	5	1.7	0	250	3		60	1	0854693000034	cup:240
 Mutti Passata von Tomaten aus Emilia	44	1.8	8	0.5	7		0.1	92	3				8005110001895
 Mutant Mass Muscle Mass Gainer Cookies & Cream Flavour	393	20	72.9	2.1	6.4	2.9	0.7	143	4	1101 322 412 955	280		0627933026800
 Mutant Muscle Mass Gainer	393	20	68.6	4.3	6.4	2.9	2.1	207	4	322 412 415 955			0627933026626
@@ -39,10 +39,10 @@ Mutti Organic Diced Tomatoes	25	0.8	4.1	0	2.5	1.6	0.1	8	1		122		0854693000263
 Mutant Mass Extreme 2500	375	10.5	80.7	1.1	1.4	2.1	0.7	154	-		285		0811662029496
 Mutti Sauce pour pâres	48	0.8	8	0.8	6.4	1.6	0	184	-				0854693000300
 Mutti Pizza Sauce Classica	33	1.7	6.7	0	5	1.7	0	217	-				0854693000768
-Mutant Cookies & Cream	378	59.5	21.6	5.9	10.8	1.4	4.1	324	-		37		0627933027234
+Mutant Cookies & Cream	378	59.5	21.6	5.9	10.8	1.4	4.1	324	-		37		0627933027234	scoop:37
 Muttin Max Brownies	378	5.4	56.8	18.9	29.7	5.4	4.1	365	-		37		0064042553269
-Mutant Vanilla Ice Cream Whey Powder	405	59.5	24.3	6.8	10.8	1.4	4.1	378	-		37		0627933027357
-Mutti Pasta Sauce with Garlic	52	1.8	7.6	1.8	4.7	1.3	1	271	4		100		8005110005695
+Mutant Vanilla Ice Cream Whey Powder	405	59.5	24.3	6.8	10.8	1.4	4.1	378	-		37		0627933027357	scoop:37
+Mutti Pasta Sauce with Garlic	52	1.8	7.6	1.8	4.7	1.3	1	271	4		100		8005110005695	serve:100
 Mutti Organic Tomato Paste	94	3.1	18.8	0	12.5	6.2	0	281	1				0854693000805
 Mutti Sauce à Pizza Aromatica Basilic ET ORIGAN	42	1.7	8.3	0	5	3.3	0	317	4		60		0854693000522
 Mutti Tomato Sauce	32	1.6	6.3	0	4.8	1.6	0	175	-				0854693000065
@@ -54,21 +54,21 @@ Deep Muthia	290	5	45	10	6		4	332	4	330 500			0011433150750
 Mutters Beste Hähnchengeschnetzeltes	111	7.5	11.6	3.6	0.7	1.2	1.8	528	4	415	400		20144371
 Teenage Mutant Ninja Turtles Gummy Turtle Power Candy Pizza	361	8.3	83.3	0	50			56	4	102 110 129 171 296 330 331 428 440	36		0041376210037
 Freshway Jain Mutter Paneer	622	20.3	23.9	49.4	0.6	0	20.6	550	3		100		8908009535917
-Mutant Muscle Mass Gainer Protein Mix	393	20	72.9	2.1	6.4	2.9	0.7	143	-		140		0811662020066
+Mutant Muscle Mass Gainer Protein Mix	393	20	72.9	2.1	6.4	2.9	0.7	143	-		140		0811662020066	scoop:70
 Mutti Sauce for pizza parma	56	1.6	6.3	2.4	4.8	1.6	0.8	302	-				0854693000393
-Mutti Organic Tomato Puree	20	1	5	0	3	2	0.1	120			60		0854693000812
-Mutti Tomato Paste 4.9oz	97	3.1	15.6	0	12.5	6.2	0	344	3		32		0854693000553
+Mutti Organic Tomato Puree	20	1	5	0	3	2	0.1	120			60		0854693000812	cup:240
+Mutti Tomato Paste 4.9oz	97	3.1	15.6	0	12.5	6.2	0	344	3		32		0854693000553	tbsp:16
 Kohinoor Speciality India Pvt Splendid peas potato aloo mutter	138	2	19	6	0	1	3	520	3		100		06618421
-Vanilla Quick Treat Methi Mutter Malai	275	5.6	8.5	23.9	4.2	2.8	11.3	239	-		142		8901777317082
-Teenage Mutant Ninja Turtles Leonardo Tropical Punch	101	0	27.8	0	11.4	3.8	0	6	4	102 1200 129 133 330 410 412 414 415 428 460 903 955	79		0070640024384
-Mutalo Group Kabisa Pure	3	0.3	0	0	0				-		250	1	5906874145265
+Vanilla Quick Treat Methi Mutter Malai	275	5.6	8.5	23.9	4.2	2.8	11.3	239	-		142		8901777317082	cup:236.7
+Teenage Mutant Ninja Turtles Leonardo Tropical Punch	101	0	27.8	0	11.4	3.8	0	6	4	102 1200 129 133 330 410 412 414 415 428 460 903 955	79		0070640024384	bar:79
+Mutalo Group Kabisa Pure	3	0.3	0	0	0				-		250	1	5906874145265	can:250
 Mutant	393	20	68.6	4.3	6.4	2.1	2.1	136	4	1101 1104 322 955			0811662020073
-Mutant Mass MEal replacement	393	20	72.9	2.1	6.4	4.3	0.7	257	-		140		0811662020059
+Mutant Mass MEal replacement	393	20	72.9	2.1	6.4	4.3	0.7	257	-		140		0811662020059	scoop:70
 Muti vits	0	0	0	0	0	0	0	0	-				5021265246441
 Solo pomodoro. Mutti	33	1.7	6.7	0	5	1.7	0	192	-				8005110000461
 Mutant Peanut butter chocolate protein powder	375	78.1	6.2	4.7	3.1		3.1	312	-		32		0811662021667
-Mad Mutz The Hottie Mozzarella Sticks	281	15.8	17.5	17.5	1.8	1.8	8.8	579	-		57		0850069579005
-TMNT Mutant Mayhem Pepperoni Pizza	242	10.2	30.5	8.6	3.1	1.6	3.5	367	-		128		0860009319615
+Mad Mutz The Hottie Mozzarella Sticks	281	15.8	17.5	17.5	1.8	1.8	8.8	579	-		57		0850069579005	stick:57
+TMNT Mutant Mayhem Pepperoni Pizza	242	10.2	30.5	8.6	3.1	1.6	3.5	367	-		128		0860009319615	pizza:512
 Atta Mutigrain	367	13.3	73.3	1.7	6.7	13.3	0		-				0841905080076
 Muti-Grain Bread	286	10.7	50	5.4	7.1		0	643	-				0039779040061
 Mutti Pesto Style Sauce	267	3.7	5.2	25	3.7	3.1	4.2	826	-		60		8005110001635
@@ -85,12 +85,12 @@ Mutti Parma Tomates Pelées	20	0.8	4	0	3.2	1.6	0		-				18829662
 Mutti Passata di Sicilia	34	1.3	6.5	0.4	5.1		0.4	92	-				8005110001864
 Mutant Mass Gainer Mass Gainer Protein Shake	393	20	72.9	2.1	6.4	4.3	0.7	257	4		140		0811662020011
 Mutti Passata Coulis De Tomates	33	1.7	6.7	0	5	1.7	0	192			60	1	8734963003649
-Mutant Chcolate Fudge Brownie Whey	395	57.9	23.7	6.6	10.5	1.3	3.9	329	-		38		0695033811558
+Mutant Chcolate Fudge Brownie Whey	395	57.9	23.7	6.6	10.5	1.3	3.9	329	-		38		0695033811558	scoop:38
 Fully Cooked Mutton Puffs	300	13.2	24.7	15.9	0		4.4	493	-				0664648512235
-Mutant Big Greens	255	20.4	40.8	0	20.4	10.2	0	816	-		10		0810154771875
-Mutant Hardcore Iso Whey Protein Strawberry Milkshake	375	78.1	6.2	3.1	3.1	0	1.6	375	-		32		0627933024226
-Mutant Madness Pineapple preworkout	0	0	0	0					-		9		0627933235578
-Mutant Madness Pre Workout	0	0	0	0				1311	-		9		0627933235516
+Mutant Big Greens	255	20.4	40.8	0	20.4	10.2	0	816	-		10		0810154771875	packet:9.8
+Mutant Hardcore Iso Whey Protein Strawberry Milkshake	375	78.1	6.2	3.1	3.1	0	1.6	375	-		32		0627933024226	scope:32
+Mutant Madness Pineapple preworkout	0	0	0	0					-		9		0627933235578	mesure:9
+Mutant Madness Pre Workout	0	0	0	0				1311	-		9		0627933235516	mesure:9
 Mutant Madness Preworkout	0	0	0	0					-		9		0627933235523
 Mutant Whey Protein Banana Cream Pie	389	69.4	13.9	6.9	8.3	1.4	4.2	500	-		36		0627933026510
 Mutti Passata gastronomica	48	0.8	8	0.8	6.4	1.6	0	184	-				0854693000256
@@ -99,22 +99,22 @@ Sauce tomate Mutti aux légumes grillés	56	1.6	8	2	5.6		0.3	224	-				0854693000
 Mutant Protein Mutant Whey Protein - Cookies & Cream	140	22	8	2.2	4	0.3	1.5	110	-		100		0625663027234
 Mutant Triple Chocolate Whey Protein	395	57.9	23.7	6.6	10.5	1.3	3.9	368	-		38		0627933027210
 King's Vegan Mutton Bites	283	11.7	15	20	1.7	10		667	-		60		0628233670137
-Mutant All In Pre Workout Fruit Punch	0	0	0	0					-		25		0810154772964
-Mutant Big Greens - Berry Good	305	24.4	48.8	0	24.4	12.2	0	122	-		8		0810154771899
-Mutant Big Greens Epic Superfood Drink Mix - Just Chocolate	255	20.4	40.8	0	20.4	10.2	0	816	-		10		0627933251516
-Mutant Chocolate Fudge Brownie Whey Protein	378	59.5	21.6	5.9	8.1	2.7		351	-		37		0838793321155
-Mutant Chocolate Greens	255	20.4	40.8	0	20.4	10.2	0	816	-		10		0627933251011
-Mutant GEEAR - Sweet Iced Tea	286	71.4	0	0					-		14		0627933322049
-Mutant Mass	393	20	68.6	4.3	6.4	2.1	2.1	157	-		280		0627933026947
-Mutant Vanilla 100% Gourmet Whey Protein	405	59.5	24.3	6.8	10.8	1.4	4.1	378	-		37		0625533027357
-Mutant Whey 100% gourmet whey protein mix	395	57.9	23.7	6.6	10.5	1.3	3.9	329	-		38		0627933211558
-Mutant Whey Cookies And Cream	395	57.9	23.7	6.6	10.5	1.3	3.9	303	-		38		0627933027388
+Mutant All In Pre Workout Fruit Punch	0	0	0	0					-		25		0810154772964	packet:25
+Mutant Big Greens - Berry Good	305	24.4	48.8	0	24.4	12.2	0	122	-		8		0810154771899	packet:8.2
+Mutant Big Greens Epic Superfood Drink Mix - Just Chocolate	255	20.4	40.8	0	20.4	10.2	0	816	-		10		0627933251516	packet:9.8
+Mutant Chocolate Fudge Brownie Whey Protein	378	59.5	21.6	5.9	8.1	2.7		351	-		37		0838793321155	scoop:37
+Mutant Chocolate Greens	255	20.4	40.8	0	20.4	10.2	0	816	-		10		0627933251011	mesure:9.8
+Mutant GEEAR - Sweet Iced Tea	286	71.4	0	0					-		14		0627933322049	mesure:14
+Mutant Mass	393	20	68.6	4.3	6.4	2.1	2.1	157	-		280		0627933026947	scoop:70
+Mutant Vanilla 100% Gourmet Whey Protein	405	59.5	24.3	6.8	10.8	1.4	4.1	378	-		37		0625533027357	scoop:37
+Mutant Whey 100% gourmet whey protein mix	395	57.9	23.7	6.6	10.5	1.3	3.9	329	-		38		0627933211558	scoop:38
+Mutant Whey Cookies And Cream	395	57.9	23.7	6.6	10.5	1.3	3.9	303	-		38		0627933027388	scoop:38
 Mutti Double Concentrate Tomato Paste With Basil	84	3.8	15	0.5	14		0.1	315	-				8005110007149
-Mutti Passata Strained Tomatoes	33	1.7	6.7	0	5	1.7	0	192	-		60	1	0844696444249
+Mutti Passata Strained Tomatoes	33	1.7	6.7	0	5	1.7	0	192	-		60	1	0844696444249	cup:240
 Seow Foods Vegan Mutton	200	16.7	13.3	10	3.3	3.3	6.7	533	-		30		6597254596716
 Solo Pomodoro Mutti Finely Chopped Tomatoes	32	1.6	6.4	0	3.2	2.4	0	120	-		125	1	0800511000014
-Tc Food Mutton Dumplings	200	9	24	8	1	1	3	320	-		100		0628719295519
-Teenage Mutant Ninja Turtles Pizza Party Freeze Dried Candy	400	6.7	90	0	76.7	0	0	33	-		30		0628719838563
+Tc Food Mutton Dumplings	200	9	24	8	1	1	3	320	-		100		0628719295519	piece:25
+Teenage Mutant Ninja Turtles Pizza Party Freeze Dried Candy	400	6.7	90	0	76.7	0	0	33	-		30		0628719838563	packet:30
 Mutant Creatine	0	0	0	0	0	0	0	0	-				0883519004109
 Mutligrain Floor	377	13.3	73.3	3.3	0	10	0		-				0884282002057
 Mutter Paneer	74	3.2	11.6	2.1	2.1		0.5	284	-				0062781657507

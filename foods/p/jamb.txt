@@ -5,7 +5,7 @@ HappyVore Jambon Vegetal	120	20	3.6	2.2	0.5	3.5	0.4	640	4	262 300 326	30		376032
 Fleury Michon Jambon Simplement Bio - Conservation sans nitrite	118	21	0.7	3.5	0.7		1.3	720	4	300	30		3302740050268
 La Vie Jambon Végétal Fumé	116	19	4.8	2	0.4	1.9	0.7	720	4	261 270	120		3770018078212
 Herta Jambon	102	21	0	2	0	0	0	680	4	300	35		3154230809890
-Olymel Jambon forêt noire Costco	100	20	0	1.7	0	0	0.8	850			60		0059749572477
+Olymel Jambon forêt noire Costco	100	20	0	1.7	0	0	0.8	850			60		0059749572477	slice:15
 Herta LE BON PARIS Jambon sel réduit sans nitrite	102	21	0	2	0	0	0	550	4	300	35		3154230810162
 Herta Jambon à l'Étouffée LE BON PARIS	105	21	0	2.3	0	0	1.3	720	4	250 316	42		3154230809302
 Fleury Michon Jambon de porc Label Rouge Sans Nitrite	113	22	0.5	2.8	0.5	0	1	600	4	300	40		3302740059100
@@ -53,8 +53,8 @@ HERTA LE BON PARIS Jambon à la Broche sans nitrite x4 - 140g	116	21	1	3.1	0.7	0
 Daunat XXL jambon emmental	264	9.7	26	13	2.6	3.3	2.8	520	4	250 316 450 451	230		3367651000825
 Picard Pizza N°6 - Jambon, Speck, Roquette, Mozzarella	212	12	24	7.2	2.4	2.3	3.5	440	4	250 301			3270160717323
 Daylicious Salade Jambon	88	5.2	4	6		1.3	1.2	600	4				4068262058241
-Zatarain's Jambalaya reduced sodium rice dinner mix	356	8.9	73.3	1.1	0	2.2	0	667	3		45		0071429099807
-Amy's Vegetable Jambalaya with Red Beans	55	2.2	9.2	1.2	2	2.5	0.1	320	3		403		0042272030040
+Zatarain's Jambalaya reduced sodium rice dinner mix	356	8.9	73.3	1.1	0	2.2	0	667	3		45		0071429099807	cup:180
+Amy's Vegetable Jambalaya with Red Beans	55	2.2	9.2	1.2	2	2.5	0.1	320	3		403		0042272030040	can:403
 Herta Jambon Cuit Supérieur, Fumé	113	21	0	3.2	0	0	1.3	732	4	250 316	35		3154230809685
 Fleury Michon Allumettes de Jambon	113	18	1.8	3.7	1.8		1.4	720	4	326 428 450	75		3302740104176
 Carrefour Extra Jambon Serrano	216	30	1	10	1	0	3.9	2046	4	250 252 301	16		3560070912209
@@ -80,7 +80,7 @@ Marque Repère Jambon supérieur -25% de sel	117	22	0.5	3	0.5	0	1	551	4	250 316	
 Daunat Parisienne Jambon Emmental	108	6	4.4	7.2	2.2		2.3	600	4	250 260 316 326 330 415 450	250		3367651004885
 Montorsi Jambon aux herbes	119	22	0	3.4	0	0	1	720	4	250 301	120		0045553005355
 Monique ranou Jambon bio sans nitrite	118	20	0.7	3.9	0.7	0	1.4	760	4	300			3250392881702
-Zatarain's Jambalaya	372	9.3	76.7	1.2		2.3		1160	4	150c	43		0071429089136
+Zatarain's Jambalaya	372	9.3	76.7	1.2		2.3		1160	4	150c	43		0071429089136	cup:43
 StarKist Smart Bowls Rice & Beans with Tuna Jambalaya	125	7.8	18	1.6	0.8	2.3	0	508	4	330 415	128		0080000519788
 Leader Price Jambon cuisiné à l'os / Cooked ham on the bone	138	20	1.8	6	0.9	0.9	2.4		-				3263859091224
 Le Porc Français Jambon de Vendée	215	25	0.6	12	0.5		4.4		-		25		07111686
@@ -91,22 +91,22 @@ duBreton Jambon blanc cuit classique	127	20	1.8	2.7	1.8		1.8	745	3				0775225035
 duBreton Jambon fumé / Smoked Ham	109	21.8	0	2.7	0		0.9	745					0775225035365
 Olymel Jambon fume Forêt noire	100	18.3	0	3.3	0	0	0.8	850	4				0059749572354
 Uncle Ben’s Bistro Express Jambalaya Style	133	2.2	27.8	1.7	1.1		0	511	4	175			0058496436261
-Irresistibles La Pizza bacon, jambon, mozzarella et cheddar	247	12.2	35.8	6.7	3.9	1.9	2.5	497	4	1100 160b	360		0059749944663
+Irresistibles La Pizza bacon, jambon, mozzarella et cheddar	247	12.2	35.8	6.7	3.9	1.9	2.5	497	4	1100 160b	360		0059749944663	pizza:360
 Jambon fumé forêt noire tranché (Vurginia)	80	13	4	1	1	0	0.5	660					0275366004997
-Selection Jambon Cuit	109	16.4	5.5	1.8	0	0	0.7	655	4	250 262 326	55		0059749968928
+Selection Jambon Cuit	109	16.4	5.5	1.8	0	0	0.7	655	4	250 262 326	55		0059749968928	slice:13.8
 Compliments Salade de jambon a l’ancienne	236	10.9	3.6	20	1.8		1.8	636	-				0068820129493
 Paysan Jambon fumé foret noire	91	16.4	1.8	1.8	0	0	0.7	964	-				0775225035150
 Premiere Moisson Jambon blanc cuit	140	20	0	3	0		2	840	-				0029145126048
 San Daniele Jambon cru Prosciutto	257	28.6	0	14.3	0		5.7	2000	-				0060085050024
-Gaston Jambon Fumé A L'ancienne	86	15.7	1.4	2.1	0	0	0.7	2143	-		70		0068553134405
+Gaston Jambon Fumé A L'ancienne	86	15.7	1.4	2.1	0	0	0.7	2143	-		70		0068553134405	tranche:35
 Lafleur Jambon à l'ancienne	109	16.4	7.3	1.8	1.8	0	0.5	855	-		100		0065305720763
-Charcuterie Fortin Jambon cuit a l ancienne	145	16.4	0	9.1	0	0	2.7	782	-		55		0628555001107
-Les Viandes du Breton Jambon	127	21.8	1.8	2.7	1.8	0	0.9	745	-		55		0775225035372
+Charcuterie Fortin Jambon cuit a l ancienne	145	16.4	0	9.1	0	0	2.7	782	-		55		0628555001107	slice:27.5
+Les Viandes du Breton Jambon	127	21.8	1.8	2.7	1.8	0	0.9	745	-		55		0775225035372	tranche:13.8
 Olymel Jambon fumé à l’ancienne	100	16.7	1.7	2.5	1.7		0.8	783	-				0057459480532
 Salade de jambon à l'ancienne	236	10.9	1.8	20	0		1.8	673	-				0623798083200
-Selection Jambon fumé à l'ancienne	109	16.4	5.5	1.8	1.8		0.7	855	-		55		0059749984133
-San Daniele Prosciutto Ham Jambon Prosciutto	267	26.7	0	15	0	0	5	2000	-		30		0060085050291
-Selection Jambon fumé forêt noire	109	16.4	5.5	1.8	1.8	0	0.7	873	-		55		0059749984126
+Selection Jambon fumé à l'ancienne	109	16.4	5.5	1.8	1.8		0.7	855	-		55		0059749984133	slice:13.8
+San Daniele Prosciutto Ham Jambon Prosciutto	267	26.7	0	15	0	0	5	2000	-		30		0060085050291	tranche:10
+Selection Jambon fumé forêt noire	109	16.4	5.5	1.8	1.8	0	0.7	873	-		55		0059749984126	slice:13.8
 Eminces de jambon cuit orignal	91	14.5	0	2.7	0		0.9	855	-				0065305521018
 Jambon	109	20	1.8	2.7	0	0	0.9	655	-				09546936
 Jambon Blanc	109	21.8	0	2.7	0		0.9	691	-				0883125110256
@@ -117,31 +117,31 @@ Jambon à déjeuner	75	15	2.5	2.5	0		1	1000	-				0068553100165
 Olymel Country Style D'Antan Jambon Fumé	120	20	2	3	0		0.8	800	-				0057459570585
 Compliments Salade de jambon	130	6	2	11	1		1.5		-		55		0055742577464
 From our chefs Jambalaya	48	2.8	5.6	1.2	0.8	0.8	0.4	344	-		250		0060249008328
-Royal Jambon Cuit Haché	133	11.7	5	7.5	3.3	0	2.5	850	-		60		0061483011563
+Royal Jambon Cuit Haché	133	11.7	5	7.5	3.3	0	2.5	850	-		60		0061483011563	slice:30
 Jambalaya mix	342	7.9	76.3	0	0		0	1421	-				0066200092207
 earthly GRAINS New Orleans Style Jambalaya Mix	368	7.9	76.3	1.3	2.6	2.6		1132	4	150	38		4099100083385
 Campbell's Chunky Jazzy Jambalaya with Chicken, Sausage & Ham	62	3.3	8.3	1.7	0.8	0.4	0.4	329	4	164 250	240		0051000211644
-Jambar Jammin’ Jazzleberry	392	16.7	56.7	10	23.3	6.7	1.7	67	4		60		0850013830060
+Jambar Jammin’ Jazzleberry	392	16.7	56.7	10	23.3	6.7	1.7	67	4		60		0850013830060	bar:60
 Specialités Françaises Jambon d'Auvergne g.g.A. Luftgetrockneter Rohschinken	228	29	1	12	0.7	0	4.5	1967	-		100		4056489168058
 Jamba Fruit Flavored Snacks	324	0.3	85.3	0.5	50	2.2	0	459	4	100 296 330 331 440 903	34		0016000222267
 Jambon à l'ancienne	161	22	1	7	0.5		2.9	760	-				2232410026112
 Franprix Jambon cuit supérieur	114	21.2	0.5	2.8	0	0	1	736	4	250 316			3263859541613
-Progresso Spicy Jambalaya stew with Sausage and Ham	53	2.4	7.7	1.4	1.2	0.8	0.4	268	4	250 316 330	246		0041196123289
-Domaine Picard Jambon à l'ancienne	122	23	0.5	3.1	0.5	0	1.4	800	4	160c 250 261 262 316 326	32		01595234
+Progresso Spicy Jambalaya stew with Sausage and Ham	53	2.4	7.7	1.4	1.2	0.8	0.4	268	4	250 316 330	246		0041196123289	can:246
+Domaine Picard Jambon à l'ancienne	122	23	0.5	3.1	0.5	0	1.4	800	4	160c 250 261 262 316 326	32		01595234	slice:32
 Zatarain's Jambalaya Long Grain Rice Mix with Vegetables & Spices	356	8.9	73.3	1.1		2.2		1111	4	330	45		0071429095236
 Louisiana Fish Fry Cajun Jambalaya Entree Mix	343	8.6	77.1	0	2.9	2.9		1457	4	150c	35		0039156006017
 Jamba Non-fat yogurt smoothies	80	3.5	13.3	1.3	11.5	0.9	0.9	44	4	415 428 960	113		0884038851687
 Delpeyrat Jambon serrano grandes tranches	265	29	0.7	16	0		6.3	1680	-				3067163639574
-Jam at Musical Mango JAMBAR	383	16.7	56.7	8.3	23.3	6.7	1.7	62	4		60		0850013830053
+Jam at Musical Mango JAMBAR	383	16.7	56.7	8.3	23.3	6.7	1.7	62	4		60		0850013830053	bar:60
 Jambar Chocolate Cha Cha	400	16.7	56.7	11.7	23.3	11.1	5	103	4	322	60		0850013830008
 Jamba Juice Jamba, Energy Drink Naturally Boosted, Strawberry Banana Flavor With	36	0	8.9	0	8.1			2	4		248	1	0609263620125
-Redhawk Group Jamba, Organic Fruit Shreds, Raspberry Blueberry	321	0	82.1	0	64.3	3.6	0	0	4	440 904	28		0856155005014
-Tony Chachere's Jambalaya creole dinner mix, jambalaya	359	7.7	74.4	1.7	2.6	2.6	0.5	1462	4	627 631	39		0071998083405
-Zatarain's, jambalaya chicken & sausage	106	4.4	13.8	3.5	0.6	0.9	1	303	4	150c 250 316 322 412 414 415 471	340		0071429011526
+Redhawk Group Jamba, Organic Fruit Shreds, Raspberry Blueberry	321	0	82.1	0	64.3	3.6	0	0	4	440 904	28		0856155005014	bag:56
+Tony Chachere's Jambalaya creole dinner mix, jambalaya	359	7.7	74.4	1.7	2.6	2.6	0.5	1462	4	627 631	39		0071998083405	cup:156
+Zatarain's, jambalaya chicken & sausage	106	4.4	13.8	3.5	0.6	0.9	1	303	4	150c 250 316 322 412 414 415 471	340		0071429011526	package:680
 Coop Croissants jambon / fromage	344	13	25	21	0.6	15	12		-		100		0580043002952
 Plantstrong Spicy Cajun Jambalaya	71	5.4	10.6	0.7	1.4	1.9		243	-		369		0850020041442
 Inventure Jamba, Protein Smoothies, Pomegranate	88	7.1	14.2	0.9	8.8	0.9	0	72	4		113		0884038851625
-Jambalaya cajun rice mix	357	8.9	73.2	2.7	1.8	3.6	0	1179	4	150c 554 621 627 631	56		0071072012932
+Jambalaya cajun rice mix	357	8.9	73.2	2.7	1.8	3.6	0	1179	4	150c 554 621 627 631	56		0071072012932	cup:168
 Maison Fâtur Jambon Cuit à l'Ancienne Découenne Dégraissée à la Truffe d'Eté 3%	183	21	0.6	10	0.6	0.4	3.9	680	-				3268680026131
 Crous Sandwich complet jambon végétal	243	11.7	28.2	8.9	0.4	0	5.1	480	-		240		00023443
 Dulano sélection Jambon cuit doré	115	20	2	3	1		2		-		100		13839428
@@ -176,7 +176,7 @@ Paysan Jambon cuit a l’ancienne	91	16.4	1.8	1.8	1.8	0	0.7	1182	-				0068104354
 Salade de jambon	240	11.2	3.8	20	1.2		1.9	625	-				0623798083330
 Jambon au romarin	103	20.7	1.7	2.6	1.7	0	0.9	862	4	250 262 326			0063100436087
 Jambon dégraissé Delhaize	110	22	0.5	2.2	0.5	0.5	0.8		-		30		2208132003878
-AB Gourmet Pita Roulé Tartinade Au Jambon	129	4.9	16.7	4.9	1.1	0.8	1.5	447	-		264		0628693784115
+AB Gourmet Pita Roulé Tartinade Au Jambon	129	4.9	16.7	4.9	1.1	0.8	1.5	447	-		264		0628693784115	sandwich:264
 Cari Gigembre Pâte Jambon Fromage	116	3.6	9.2	7.2	0.8	0.4	1.6	304	-		250		0870428000261
 Chopped cooked ham jambon cuit haché	141	12.5	3.1	7.8	3.1		3.1	844	-				0057459776819
 Demi jambon	86	18.6	0	1.4	0	0	0.6	814	-				0628055101260
@@ -216,15 +216,15 @@ Jambonneau fumé tranché	175	25	0	7.5	0		2	650	-				0215187106715
 Kirkland Jambom a decouper du chef	150	21	3	6	3		2	680	-				0216020314373
 Kirkland Jambon a decouper du chef	150	21	3	6	3		2	680	-				0216020710908
 Le p’tit classique jambon fumé	82	16.4	1.8	1.8	0		0.9	1000	-				0068553100424
-M&M Jambalaya Kit	93	6	11.6	2.6	1.3	0.7	0.7	235	-		302		0661815016473
+M&M Jambalaya Kit	93	6	11.6	2.6	1.3	0.7	0.7	235	-		302		0661815016473	bag:915.2
 Maple Leaf Jambon coupé en dé	100	18.3	0	3.3	0		0.8	967	-				0063100499297
 Paysan Jambon fumé	91	16.4	1.8	1.8	1.8		0.7	1127	-				0068104030507
-Pol-o-bic Sandwitch Jambon Fromage	220	11.3	26.7	7.3	2.7	0.7	3	147	-		150		0772625250053
+Pol-o-bic Sandwitch Jambon Fromage	220	11.3	26.7	7.3	2.7	0.7	3	147	-		150		0772625250053	sarndwich:150
 Poulet au jambon et à la Suisse	204	16.9	14.8	8.5	0.7		2.1	359	-				0732352780674
 Prosciutto Jambon	80	8	0	4.5	0		1.5	240	-				0060085050307
 Quiche Lorraine - Jambon et Fromage	221	10.1	15.4	13.5	2.4	1.4	5.8	385	-				0063100294519
 Quiche au jambon	294	12.6	11.8	21.8	0.8	0	8.4	387	-				0794811269861
-Roch Jambon Cuit	109	14.5	7.3	2.7	0	0	0.9	927	-		55		0773640190102
+Roch Jambon Cuit	109	14.5	7.3	2.7	0	0	0.9	927	-		55		0773640190102	slice:27.5
 Sandwich Jambon	225	10.6	25.6	7.5	2.5		1.6	250	-				0629172050080
 Sandwich Jambon Haché	193	9.3	27.3	5.3	2.7	0.7	1	400	-				0772625240511
 Schneiders Saucisson au jambon	260	20	6	16	2	0	3	840	-				0062000251875
@@ -233,37 +233,37 @@ Selection Flocons de jambon	145	16.4	0	9.1	0	0	4.5	909	-				0059749880831
 Stromboli pizza Jambon et grand duc	200	10	24	7	1		3	160	-				0623798044218
 Terrine de campagne au jambon sec	393	14.9	0.7	36.3	0.3		12.9	480	-				3470120008939
 Tranches jambon sandwich porc nourri aux omega 3	320	16	0	28.4	0		11.2	988	-				0227268606090
-Valens Jambon Forêt noire	127	20	1.8	3.6	1.8	0	0.9	800	-		55		13750299
+Valens Jambon Forêt noire	127	20	1.8	3.6	1.8	0	0.9	800	-		55		13750299	slice:18.3
 Wrap jambon	540	20	40	27	1	2	6	1550	-				0629172053302
 Zatarain's Jambalaya Mix	342	7.9	76.3	0	0	2.6	0	1421	-				34805763
 Jambon foret noire	140	20	2	3	2		2	820	-				0029145126062
 Kerets Jambon de volaille	110	20	1.9	2.5	0.5		0.4		-		200		17121125
 Western Family Jambalaya Rice	121	2.9	22.1	2.5	0.7	1.4	0.2	514	-		140		0062639376130
 Charlevoisienne Jambois à L'érable	90	18	2	1	0	0	0.4	880	-		50		0628114260075
-Chefspoon Chicken Sausage Jambalaya	84	4	5.2	5.6	2	0.8	1.2	108	-		250		0627987591798
+Chefspoon Chicken Sausage Jambalaya	84	4	5.2	5.6	2	0.8	1.2	108	-		250		0627987591798	cup:250
 Cuisine Fraîcheur Urbaine Baguette Niçoise Au Jambon	204	7.5	24.9	8.3	0.4	1.5	2.6	430	-		265		0639725401450
 Délecta Jambon Fumé Toupie	110	16	1	4	1	0	1.5	870	-				0628711510634
 Fantino & Mondello Jambon Cuit	109	20	0	3.6	0	0	0.9	891	-		55		0629002072381
 Foodland Cajun jambalaya	90	7	13	2	2	2		40	-		100		0841547010738
-Foodland Hot Jambalaya Sausage	175	16.2	2.5	11.2	1.2			781	-		160		0213459704423
+Foodland Hot Jambalaya Sausage	175	16.2	2.5	11.2	1.2			781	-		160		0213459704423	sausage:160
 IGA extra Jambon Forêt Noire	120	17	6	3	3	0	1	850	-				2080640013026
 Iga Jambon fumé	110	18	2	3	0	0	1	1130	-				2061935010128
 Kirkland Jambon Du Chef	150	21	3	6	3	0	2	680	-		100		0246655818465
-La Jambonniere Saucisse moutarde	240	13.6	8.8	16	4	0	6.4	344	-		125		0261222710294
+La Jambonniere Saucisse moutarde	240	13.6	8.8	16	4	0	6.4	344	-		125		0261222710294	saucisse:125
 Lafleur Jambon	80	13	3	2	2	1	1	850	-		100		0213582711220
 Les Aliments Martel Sandwich au jambon	204	9.3	29.3	5.3	4.9	0.9	1.3	929	-		225		0629172345056
-Les Fermes Valens Jambon Forêt Noire Tranché	127	20	1.8	3.6	1.8	0	0.9	800	-		55		13750213
-Les Spécialités Prodal Jambon cuit à l'ancienne	91	16.4	1.8	1.8				1200	-		55		0068104035243
-Les viandes charlevoix Jambonneau fumé	145	27.3	1.8	2.7	1.8	0	0.9	1436	-		55		0240422006314
+Les Fermes Valens Jambon Forêt Noire Tranché	127	20	1.8	3.6	1.8	0	0.9	800	-		55		13750213	slice:18.3
+Les Spécialités Prodal Jambon cuit à l'ancienne	91	16.4	1.8	1.8				1200	-		55		0068104035243	tranche:11
+Les viandes charlevoix Jambonneau fumé	145	27.3	1.8	2.7	1.8	0	0.9	1436	-		55		0240422006314	slice:13.8
 Marché Laurier Jambon À L'ancienne	90	16	1	3	0	0	1	740	-		100		0260791603365
 Notre Excellence Jambon Cuit	120	18	4	3	4	0	1	860	-		100		0627735287652
 Oly Jambon Ancienne Distinction	120	17	6	3	3	0	1	850	-		100		0235888610236
 O’Frais Pains farcis au jambon / Ham stuffed bread	257	9.3	26.4	12.1	3.6	1.4	2.1	629	-		140		0692000001301
 PA Supermarket Jambon Blanc Cuit Parusien	110	14	6	3	1	0	1	1050	-				0271058505599
 Panache Jambon Cuit Blanc	110	20	2	2.5	1	0	1	810	-				2072620010194
-Panache Jambon au sucre d'érable	129	18.6	5.7	2.9	4.3	0	0.7	871	-		70		2068154017556
-Royal Jambon Kolbassa Fume	125	16.7	4.2	4.2	0	0	1	771	-		48		0061483011471
-Shawbridge Pizza Artisanale - 3 viandes (jambon, saucisse et	231	12.1	26	8.7	1.2	1.2	3.5	410	-		173		0834131001564
+Panache Jambon au sucre d'érable	129	18.6	5.7	2.9	4.3	0	0.7	871	-		70		2068154017556	thick slice:35
+Royal Jambon Kolbassa Fume	125	16.7	4.2	4.2	0	0	1	771	-		48		0061483011471	tranche:16
+Shawbridge Pizza Artisanale - 3 viandes (jambon, saucisse et	231	12.1	26	8.7	1.2	1.2	3.5	410	-		173		0834131001564	pizza:346
 Tallec de grand frais Jambon à l’ancienne	161	22	0.5	7.9	0.5	0.5	2.9		-		1		0269000020245
 Valmont Jambon Fumé À L'ancienne	141	13	2	9	0	0	3	800	-		100		0295542018211
 Club Salade de Jambon	287	8.3	24.2	17	3	0.8	2.6	766	-				0874111009708

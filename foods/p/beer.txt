@@ -3,10 +3,10 @@ Fever-Tree Premium Ginger Beer	40	0	10.1	0	10.1	0	0	8	4	300 334	200	1	5060108450
 A&W Root Beer	45	0	13.2	0	12.1			24	4	150a 211 999	355		07818707
 Biogroupe Ginger beer	15	0	3.7	0	3.5	0.1	0	0	3			1	3760192492614
 Deviant Creamy Root Beer	0	0	0	0	0	0	0	0	4	330 960	355	1	0849429003274
-Ginger Beer	56	0	14	0	14			4	4	202 211 330	250	1	0055789009652
-Birra Peroni Non-Alcoholic Beer	23	0.2	5.6	0	0.8			0	4		330	1	8008440214065
+Ginger Beer	56	0	14	0	14			4	4	202 211 330	250	1	0055789009652	bouteille:250
+Birra Peroni Non-Alcoholic Beer	23	0.2	5.6	0	0.8			0	4		330	1	8008440214065	bottle:330
 Zevia Creamy Root Beer	0	0	0	0					4	330 960	355		0849429000006
-Poppi Root Beer Prebiotic Soda	8	0	2.5	0	1.4	0.8		1	4	334 960	355	1	0810063710323
+Poppi Root Beer Prebiotic Soda	8	0	2.5	0	1.4	0.8		1	4	334 960	355	1	0810063710323	can:355
 Schweppes Ginger Beer	18	0	4.3	0	4.3	0	0	12	4	202 300 331 334 414 950 955	200	1	3124480193698
 Mug Root Beer	45	0	12.1	0	12.1	0	0	65	4	150c 211 330 385 999	340		01289903
 Rewe Beeren Mix	343	3.9	71.1	2.3	64.5		0.5	64	-				4388844044913
@@ -15,21 +15,21 @@ President's Choice Sparkling Water: Root Beer Flavour	0	0	0	0	0	0	0	0	4		355	1	0
 Bloom pop Prebiotic soda root beer float	6	0	1.4	0	0.8	0	0	0	4	960	355	1	0842595139815
 Dad's Old Fasioned Root Beer	48	0	12.4	0	12.1	0	0	13	4	150a 211 330	355	1	0833627003501
 Grace Ginger Beer Drink	62	0	13.2	0	13.2	0	0	7	4	211 330	355	1	0055270842355
-Fever Tree Ginger Beer (canned)	40	0	10	0	9.2			6	4	334	250	1	0812136033063
+Fever Tree Ginger Beer (canned)	40	0	10	0	9.2			6	4	334	250	1	0812136033063	can:250
 Bavaria Non-alcool beer	242	1.8	57.6	0	30.3		0		-				8714800035347
-Poppi Root Beer Soda	8	0	2.5	0	1.4	0.8	0	1	4	334 960	355	1	0810063712112
+Poppi Root Beer Soda	8	0	2.5	0	1.4	0.8	0	1	4	334 960	355	1	0810063712112	can:355
 Jamaican-style ginger beer	48	0	11.7	0	11.7		0	3720	-				0060383096144
-Mccain Craft Beer Battered Fries	212	2.4	23.5	11.8	0	2.4	1.8	365	4	1400 412 415 450 500	85		0072714002403
+Mccain Craft Beer Battered Fries	212	2.4	23.5	11.8	0	2.4	1.8	365	4	1400 412 415 450 500	85		0072714002403	fry:4
 Mug Root Beer zero	0	0	0	0	0	0	0	18	4	150c 211 330 385 951 999	355	1	01293809
 HiPP Bio Müsli Beeren 12. Monat	357	10.9	65.1	3.6	11.1	10.5	0.7	20	1				4062300378391
-Bum Root Beer Energy	1	0	0.3	0	0	0	0	8	4	202 211 338 955	355	1	0850057175295
+Bum Root Beer Energy	1	0	0.3	0	0	0	0	8	4	202 211 338 955	355	1	0850057175295	can:355
 Bundaberg Ginger Beer	45	0.5	10.8	0.5	10.8		0.1	0	4	202 211 330		1	9311493002220
 Fentimans Ginger beer	19	0	3.8	0	3.6	0	0	0	4	330 336 960a			5029396003360
 Mrs. Paul's Beer Battered Fillets	185	9.3	11.1	11.1	0.8	0.9	1.9	491	4	341 450 452 500	108		0011162102501
 Campbell's Pabst Beer Cheese With Potatoes And Chorizo	92	2.5	8.8	5	2.1	0.8	1.2	329	4	270 322	240		0051000294708
-Jewel Osco Beer Battered Alaska Cod	200	11.8	18.8	8.2	0	0	0.6	435	4	1400 341 412 415 450 500	85		0028029194456
+Jewel Osco Beer Battered Alaska Cod	200	11.8	18.8	8.2	0	0	0.6	435	4	1400 341 412 415 450 500	85		0028029194456	piece:85
 Barq's Zero Sugar Root Beer	0	0	0	0	0			13	4	150c 202 211 330 950 951	355	1	0049000023985
-Fever-tree Ginger Beer	40	0	10.2	0	9.1		0	7	4	334	275	1	0898195001748
+Fever-tree Ginger Beer	40	0	10.2	0	9.1		0	7	4	334	275	1	0898195001748	bottle:275
 Heineken 0.0 Beer	21	0	4.8	0	1.3		0		-		250	1	8712000756918
 A&W Diet Root Beer	0	0	0	0	0	0	0	18	4	211 296 331 951	355	1	0059531001604
 Great Value Root Beer	53	0	13.3	0	12.3	0	0	4	4	150a 212 330	375	1	0605388872494
@@ -37,31 +37,31 @@ A&W Caffeine-Free Root Beer	44	0	10.9	0	10.9		0	21	4	211 999		1	0059531000157
 Compliments Root Beer	56	0	14.4	0	13.8	0	0	6	4	150a 212 330	355	1	0055742335859
 A&W Root Beer Zero Sugar	0	0	0	0	0	0	0	18	4	211 296 331 951	355	1	0059531003202
 Farm Boy Beer Hummus	200	6.7	10	15	3.3	3.3	1.7	233	3	330	30		0808912014036
-Heineken 0.0 Alcohol-Free Beer	21	0.6	4.8	0	1.2	0	0	3	4		330	1	0072890005892
-President's Choice Jamaican-Style Ginger Beer	45	0	11.7	0	11.7	0	0	5	4	150c 211 330 414	222	1	0060383063283
-President's Choice Mini Jamaican-Style Ginger Beer	45	0	11.7	0	11.7	0	0	5	4	150c 211 330 414	222	1	0060383034252
-Tofurky Plant-Based Sausage Beer Brat	260	21	9	16	2	2	1.5	510	4	407 425	99		0025583006119
+Heineken 0.0 Alcohol-Free Beer	21	0.6	4.8	0	1.2	0	0	3	4		330	1	0072890005892	can:330
+President's Choice Jamaican-Style Ginger Beer	45	0	11.7	0	11.7	0	0	5	4	150c 211 330 414	222	1	0060383063283	can:222
+President's Choice Mini Jamaican-Style Ginger Beer	45	0	11.7	0	11.7	0	0	5	4	150c 211 330 414	222	1	0060383034252	can:222
+Tofurky Plant-Based Sausage Beer Brat	260	21	9	16	2	2	1.5	510	4	407 425	99		0025583006119	sausage:99
 Stewart’s Root Beer	42	0	10.7	0	10.7	0	0	20	4	150a 211 330 414 999	355	1	0098794000504
 Barq's Root Beer	46	0	12.6	0	12.6			16	4	150 211 330	500	1	0067000111648
-Sober Carpenter Blonde Ale Non-alcoholic Craft Beer	13	0	2.7	0	2.3	0	0	4	4		473	1	0854531000417
-The Pie Comission Beef’n Beer Pot Pie	303	8.6	21.7	20	2.1	1	11	286	4		290		0628678562080
+Sober Carpenter Blonde Ale Non-alcoholic Craft Beer	13	0	2.7	0	2.3	0	0	4	4		473	1	0854531000417	can:473
+The Pie Comission Beef’n Beer Pot Pie	303	8.6	21.7	20	2.1	1	11	286	4		290		0628678562080	pie:290
 So Beer Lager sans alcool	12	0.6	2.3	0	2		0	0	4			1	5391536950095
 Smokin' Stampede Beer & Chipotle BBQ Sauce	200	3.3	50	0	43.3	3.3	0	1667	4	150c 415	30	1	0060383985066
 Goslings Ginger Beer	51	0	13.5	0	13.5		0		-				0721094199745
-Corona Cero, Alcohol-Free Beer	17	0.3	3.9	0	0.8			4	4		355	1	0062067424991
-Heineken Alcohol free beer	21	0.3	4.8	0	1.2	0	0	3	-		330	1	0072890005830
+Corona Cero, Alcohol-Free Beer	17	0.3	3.9	0	0.8			4	4		355	1	0062067424991	can:355
+Heineken Alcohol free beer	21	0.3	4.8	0	1.2	0	0	3	-		330	1	0072890005830	bouteille:330
 President's Choice Brand Root Beer	45	0	12.1	0	12.1		0		-				0060383642211
 Smokin' Stampede Beer & Chipotle Barbecue Sauce	200	3.3	46.7	0	40	0.5	0	1767	4	150c 415			0060383985707
 Remedy Organic Kombucha Ginger Beer	2	0	1.5	0	0		0	0	-				9350271002960
 Knorr Beer oxo	125	2.5	25	0	0		0	10000	-				0068400012610
-Janes Beer Battered Haddock	240	11.2	14.4	15.2	0.8	0.8	1.6	264	-		125		0069299221992
+Janes Beer Battered Haddock	240	11.2	14.4	15.2	0.8	0.8	1.6	264	-		125		0069299221992	filet:62.5
 Selection Root beer	51	0	13.1	0	13.1		0		-				0059749882620
 President's Choice Naturally flavoured spruce beer soda	52	0	14.4	0	14.4		0		-				0060383674243
 Zevia Ginger Root Beer	0	0	0	0	0		0	0	-				0894773001438
-Bsa Orange White Craft Beer	18	0.4	4	0	1.5	0.6	0	1	-		473	1	00814708
+Bsa Orange White Craft Beer	18	0.4	4	0	1.5	0.6	0	1	-		473	1	00814708	can:473
 Fentinans Ginger Beer	17	0	4	0	3.3				-		150	1	5029396002998
-McCain Beer Battered Fries	176	2.4	23.5	9.4	1.2	1.2	1.2	341	-		85		0055773005202
-Sapporo Alcohol Free Beer	17	0.6	3.7	0	0	0	0	4	-		355	1	0056910035502
+McCain Beer Battered Fries	176	2.4	23.5	9.4	1.2	1.2	1.2	341	-		85		0055773005202	morceaux:4
+Sapporo Alcohol Free Beer	17	0.6	3.7	0	0	0	0	4	-		355	1	0056910035502	can:355
 Caffeine Free Root Beer	45	0	11.7	0	11.7	0	0		-				0059531002823
 Mug diet root beer	0	0.1	0	0	0	0	0		-				0069000040768
 Root Beer	48	0	11.8	0	9.3		0	0	-				0818278008990
@@ -69,117 +69,117 @@ Root beer gummies	350	7.5	75	0	50	0	0		-				0771047597128
 Seasoned coating mix - Beer batter	321	3.6	75	0	7.1	3.6	0	3429	-				0062996010012
 Belvoir Fruit Farms Boisson Petillante Ginger Beer	17	0	4.4	0	4.4	0	0	0	3		250	1	5022019090112
 Schöfferhofer Grapefruit Beer	45	0.8	10	0.5	9.4		0.1	4	-				4088600041933
-Nutmeg Extra Large Beer Batter Fish Fillets	240	10.8	18	13.8	0.8	0.7	2.2	441	4	450 500	125		5000205048291
+Nutmeg Extra Large Beer Batter Fish Fillets	240	10.8	18	13.8	0.8	0.7	2.2	441	4	450 500	125		5000205048291	fillet:125
 Burrandy Diet Ginger Beer	1	0.1	0.1	0.1	0.1		0.1	4000	4	202 211 223 330 950 951	375	1	4088700096505
-Claeys Root Beer Old Fashioned Hard Candies	400	0	100	0	86.7	0	0	0	4	102 127 129 133 330	15		0076067006859
+Claeys Root Beer Old Fashioned Hard Candies	400	0	100	0	86.7	0	0	0	4	102 127 129 133 330	15		0076067006859	piece:5
 Cott Beverage Root Beer	25	0	6.4	0	6.4		0	10	4	150c 212 330 950 951	240	1	0061500015659
 Member's Mark Beer Battered Cod Fillets	197	10.6	15.5	9.9	0.7		1.1	479	4	1400 414 450 500			0193968023195
-Faygo Root beer	37	0	9.3	0	9.3	0	0	10	4	150c 202 212 330 955	355	1	07388038
+Faygo Root beer	37	0	9.3	0	9.3	0	0	10	4	150c 202 212 330 955	355	1	07388038	can:355
 Maine Root Root Beer	41	0	9.9	0	9.9			10	3		355		0862284000011
 Meßmer Bio Rote Beeren	2	0	0.6	0	0.2		0	0	-				4002221035102
 Pringles Grilled Beer Brat	536	3.6	60.7	32.1			8.9	607	4	150c 160c 471 621 627 631	28		0038000301810
-Van de Kamp's Beer Battered Fillets	194	6.5	18.5	11.1	0.9	0.9	1.9	491	4	341 450 500	108		0019600923015
-Reed's Original Ginger Beer	39	0	10.1	0	9.9			1	3		355	1	0008274000061
+Van de Kamp's Beer Battered Fillets	194	6.5	18.5	11.1	0.9	0.9	1.9	491	4	341 450 500	108		0019600923015	fillet:54
+Reed's Original Ginger Beer	39	0	10.1	0	9.9			1	3		355	1	0008274000061	bottle:355
 Trader Joe's IPA Beer Uncured Salami Bites	393	25	3.6	28.6	0	0	10.7	1679	-		28		00856294
 Pop Daddy Pretzels Beer Cheese Pretzel Sticks	130	2	18	6	2	1	1	2	4	270 330	28		0850023381323
-Sodastream Classics Root Beer	346	0	84.6	0	84.6		0	231	4	150c 211 330 950 955	12	1	0811572023836
-Sprouts Beer Batter Cod	159	12.4	17.7	3.5	0.9	0	0.4	389	-		113		0646670536823
+Sodastream Classics Root Beer	346	0	84.6	0	84.6		0	231	4	150c 211 330 950 955	12	1	0811572023836	tsp:5
+Sprouts Beer Batter Cod	159	12.4	17.7	3.5	0.9	0	0.4	389	-		113		0646670536823	filet:56.5
 365 Whole Foods Market Beer Battered Pollock Fillets	141	8.5	19	3.5	0.7		0.7	563	-				0099482498030
 Pringles Beer-battered Onion Ring	536	3.6	60.7	32.1	3.6	3.6	8.9	821	-		28		0038000332678
-Sparkling Ice Caffine Root Beer	1	0	0	0				5	-		473	1	0016571962401
+Sparkling Ice Caffine Root Beer	1	0	0	0				5	-		473	1	0016571962401	can:473
 Virgil's Zero Sugar Root Beer (Slim Can)	0	0	2	0	0		0	0	-				0090341006205
-Zero Sugar MUG root beer	0	0	0	0				70	-		355	1	01293045
-Fremont Fish Market Beer Battered Fish Fillets	229	9.7	17.5	13.6	0	1	1	447	-		103		4099100025408
+Zero Sugar MUG root beer	0	0	0	0				70	-		355	1	01293045	can:355
+Fremont Fish Market Beer Battered Fish Fillets	229	9.7	17.5	13.6	0	1	1	447	-		103		4099100025408	fillet:51.5
 Estrella Damm Alcohol Free Beer 0.0	20	0.2	4.7	0	1.7		0		4		440	1	8410793246196
 Specialy Selected 2 Beer Battered Cod Fillets	197	11	16.6	9.5	0.8	0.6	0.8	271	-		168		4061464874398
 Old Jamaica Original ginger beer	61	0.5	15	0.5	15		0.1		-		330		5000177498407
 Old Jamaica Ginger Beer with Fiery Jamaican Root Ginger	18	0	4.4	0	4.4			8	4	211 330 331 414 955	330		5029578000200
 Fever-Tree Sparkling Ginger Beer 4 X 250ml	19	0	4.6	0	4.4		0	8	-		100	1	5060108455244
-Deluxe Extra Large Beer Battered Haddock Fillets By LIDL	440	28.5	30.9	22.2	1.1	1.5	1.7	580	4	450 500	213		4335619005860
+Deluxe Extra Large Beer Battered Haddock Fillets By LIDL	440	28.5	30.9	22.2	1.1	1.5	1.7	580	4	450 500	213		4335619005860	fillet:213
 Pret: Ginger Beer	36	0	9	0	8.9	0	0	0	4	300 330		1	5065002532213
 Beerenberg Australian Strawberry Jam	287	0	70	0	10.1	3.3	0	0	4	330 440	15		9311485600137
 Fever-tree Naturally Light Ginger Beer	19	0	4.9	0	4		0	0		300 334		1	5060108450447
-Bundaberg Ginger Beer Glass Bottle	19	0	4.7	0	4.5	0	0	12	4	202 296 300 330 415 955	375	1	9311493003234
-Jelly Belly Beer flavor jelly beans	367	0	91.8	0	71.4		0	0	4	102 129 414 901 903	49		0071567997706
+Bundaberg Ginger Beer Glass Bottle	19	0	4.7	0	4.5	0	0	12	4	202 296 300 330 415 955	375	1	9311493003234	bottle:375
+Jelly Belly Beer flavor jelly beans	367	0	91.8	0	71.4		0	0	4	102 129 414 901 903	49		0071567997706	bag:9.8
 Reed's Flying cauldron butterscotch beer	42	0	10.1	0	9.3			4	4	960	355	1	0033919000458
 Zero Sugar Shasta Root Beer Shasta Root Beer Diet Zero Sugar	0	0	0	0	0	0	0	35	4	955		1	04246224
 Bundaberg Diet Ginger Beer	8	0	1.7	0	1.2			11	4	202 296 330 412 950 951 955	375	1	0079373000283
 Cock ‘n Bull Ginger Beer	45	0	11.3	0	11.3	0	0		4	150c 211 330	340		0072924012131
 Beerenberg Australian Tomato Chutney	125	0	29	1	25	0	1	190	3		15		9311485501700
-Betty Buzz Ginger Beer	27	0	7	0	5.9			16	3	330	255		0850029394044
+Betty Buzz Ginger Beer	27	0	7	0	5.9			16	3	330	255		0850029394044	bottle:255.1
 Clausthaler Original Non-Alcoholic Beer	26	0.3	5.6	0					1		355	1	0042572050007
 Aldi Beer Bratwurst	341	19.5	2.4	26.8	1.2	0	9.8	866	4	320	82		4099100289497
-Flying Cauldron Butterscotch Beer	42	0	10.2	0	9.2	0	0	4	4	150c 960	500	1	0090341002009
+Flying Cauldron Butterscotch Beer	42	0	10.2	0	9.2	0	0	4	4	150c 960	500	1	0090341002009	bottle:500
 Fremont Wild Caught Beer Battered Cod Fillets	163	12	19.2	3.6	0.8	0	0.4	456	4	1400 412 450 452 500	125		4099100291261
-Johnsonville BRATS BEER Bratwurst	317	17.1	2.4	25.6	1.2	0	9.8	805	4	310 320 330	82		0077782007978
-Live Root Beer	10	0	2.3	0	2.3	0.8	0	0	4		355	1	0850029903826
+Johnsonville BRATS BEER Bratwurst	317	17.1	2.4	25.6	1.2	0	9.8	805	4	310 320 330	82		0077782007978	grilled link:82
+Live Root Beer	10	0	2.3	0	2.3	0.8	0	0	4		355	1	0850029903826	can:355
 Reed’s Strongest Ginger Beer	41	0	9.9	0.6	9.9	0.3	0.6	1	3		355	1	0008274004687
 Tesco finest 2 Beer Battered Cod Fillets	197	13.6	14	9.4	1.3	1.1	1.4	212	4	160c			5059697679841
 The Campbell's Campbell's Chunky Pabst Beef, Bacon, & Beer Chili With Beans	58	3	6.8	2.1	1.5	1.5	0.7	160	4			1	0051000294425
 Tofurky Beer Brats	261	21.7	8.7	16.3	2.2	2.2	1.1	533	4	407 425	92		0025583006010
 A&W Mini Root Beer	45	0	12.2	0	12.2	0	0	23	4	150c 211 999	7		07819706
-Aldi 2 Extra Large Beer Battered Haddock Fillets	242	13.1	17.9	12.9	0.9	0.9	0.8	350	4	330 450 500	218		4088600220529
+Aldi 2 Extra Large Beer Battered Haddock Fillets	242	13.1	17.9	12.9	0.9	0.9	0.8	350	4	330 450 500	218		4088600220529	fillet:218
 Beer Nuts Peanuts	571	25	32.1	35.7	3.6	7.1	8.9	392	4		28		0070842000087
-Boston Beer Strawberry cream	51	9.6	1.3	1	0.3	0.3	0.2	74	4	340 343 407 452 466 472e 950 955	330	1	0643843714668
+Boston Beer Strawberry cream	51	9.6	1.3	1	0.3	0.3	0.2	74	4	340 343 407 452 466 472e 950 955	330	1	0643843714668	shake:330
 McEnnedy Dark Beer Senf	124	5.7	8.8	5.9	4.6		0.3	1040	-			1	4056489345800
-Mccormick Beer batter seafood mix	321	7.1	75	0				3036	4	341 412 500 541	28		0041234715117
+Mccormick Beer batter seafood mix	321	7.1	75	0				3036	4	341 412 500 541	28		0041234715117	cup:112
 Pennsylvania Dutch Diet Birch Beer	0	0	0	0	0		0	17637	4	129 150c 211 330 414 951	340		0071573422834
-Q Light ginger beer	36	0	9.5	0	9			9	3	330	222	1	0851694003804
+Q Light ginger beer	36	0	9.5	0	9			9	3	330	222	1	0851694003804	can:222
 Shasta Root Beer	37	0	9.3	0	9.3		0	10	4	150c 212	355	1	04241520
 Sodastream Zero Sugar Mug Root Beer	0	0	0	0	0			194	4	211 330 331 385 436 950 955 999	18		0810055455249
-Sprecher Brewing Maple Root Beer	57	0	14	0	14			8	4	150c 211 330	500	1	0045243093570
+Sprecher Brewing Maple Root Beer	57	0	14	0	14			8	4	150c 211 330	500	1	0045243093570	bottle:500
 Trader Joe's Root Beer Float Bars	164	2.1	22.9	7.1	20.7	0	5	29	4	150a 330 407 410 412 415	140		00752312
 Boylan Bottling Cane sugar soda, root beer	48	0	11.8	0	11.8	0	0	10	4	150c 211 330	355	1	0760712090019
-Dr Pepper Root beer	47	0	13.1	0	12.5			22	4	150a 211 999	360	1	0078000052169
+Dr Pepper Root beer	47	0	13.1	0	12.5			22	4	150a 211 999	360	1	0078000052169	can:360
 Sainsbury's Beer Sourdough	253	6.2	45	1.3	1	4.6	0.2	139	3				01146080
 Cawston Press Ginger Beer	20	0.1	4.1	0.1	3.9		0	0		300			5060054134125
-General Mills Cinnamon Toast Crunch Root Beer Float Cereal	415	4.9	80.5	9.8	29.3	4.9	0	610	4	150c 321 322 339 392	41		0016000237353
+General Mills Cinnamon Toast Crunch Root Beer Float Cereal	415	4.9	80.5	9.8	29.3	4.9	0	610	4	150c 321 322 339 392	41		0016000237353	cup:41
 Refreshe Diet Root Beer	0	0	0	0	0	0	0	10	4	150a 212 330 950 951	355		0021130252572
-Summit Root Beer Soda	140	12	0	10			3	140	4	211 330	50		4099100270761
-Andy Capp's Beer battered onion rings	511	5.3	58.2	26.5	3.5	3.5	12.3	899	4	160c 262 319 621	57		0026200471907
-Craft beer nuts	567	16.7	40	40	13.3	6.7	6.7	500	4		30		0788709942721
+Summit Root Beer Soda	140	12	0	10			3	140	4	211 330	50		4099100270761	egg:50
+Andy Capp's Beer battered onion rings	511	5.3	58.2	26.5	3.5	3.5	12.3	899	4	160c 262 319 621	57		0026200471907	bag:56.7
+Craft beer nuts	567	16.7	40	40	13.3	6.7	6.7	500	4		30		0788709942721	cup:120
 Fever-tree Light Ginger Beer	35	0	9	0	4				4	334	100		0898195001687
-Looner 10 mg THC Cannabis Infused Soda, Classic Root Beer	25	0	6.2	0	6.2	0	0	5	4	150c 211 330	340		0197644704392
+Looner 10 mg THC Cannabis Infused Soda, Classic Root Beer	25	0	6.2	0	6.2	0	0	5	4	150c 211 330	340		0197644704392	can:680
 Maggie Beer Rich & Thick Gravy Finishing Sauce	56	1	11.2	1			1	217	4		56		9321325001109
 Orca Beverage Hippo Size, Jumbo Root Beer	45	0	12.1	0	12.1			18	4	150c 211	355	1	0039771140882
-Trader Joe's Brewed Ginger Beer	39	0	10.1	0	9.9			3	-		355	1	00743457
+Trader Joe's Brewed Ginger Beer	39	0	10.1	0	9.9			3	-		355	1	00743457	can:355
 Bell’s Craft Beer Bratwurst	333	18.5	4.9	25.9	1.2	0	8.6	1086	-				0708820713888
 Dads Root Beer Company Div Old Fashioned Blue Cream Soda	56	0	13.8	0	13.8		0	8	4	133 211 330	355	1	0072410050302
 Diet ginger beer bermuda stone cans	0	0	0	0	0			7	4	150c 211 330 950 955	340	1	0074993024893
 Fever-Tree Blood Orange Ginger Beer	18	0	4.5	0	4.5				4	330 334	200	1	0812136031809
-Fremont Fish Market Beer Battered Cod Fillets	223	9.8	17	12.5	0.9	0.9	1.8	518	4	1400 322 415 500 541	112		4099100035001
+Fremont Fish Market Beer Battered Cod Fillets	223	9.8	17	12.5	0.9	0.9	1.8	518	4	1400 322 415 500 541	112		4099100035001	fillet:74.7
 Hank's Beverage Root Beer, Philadelphia Recipe	45	0	11.5	0	11.5			8	4	150c 211	355	1	0710760100017
 Hannaford Root beer	44	0	11.7	0	11.7	0	0	7	4	150c 212 330	355	1	0041268192458
 Henry Weinhard's Root Beer	51	0	11.8	0	11.5			14	4	150c 211 338	355	1	03425916
-Johnsonville BRATS TAILGATE CHEDDAR & BEER Bratwurst	305	14.6	3.7	25.6	1.2	0	9.8	707	4	160b 200 235 310 320 330 415 460 621	82		0077782029895
-Johnsonville Beer Brats Cooked Bratwurst	348	13.6	3	30.3	1.5	0	10.6	833	4	262 326	66		0077782023978
-Meijer Beer Battered Fish Fillets	215	10.3	24.3	8.4	0	0.9	0.9	467	-		107		0713733427005
+Johnsonville BRATS TAILGATE CHEDDAR & BEER Bratwurst	305	14.6	3.7	25.6	1.2	0	9.8	707	4	160b 200 235 310 320 330 415 460 621	82		0077782029895	gilled link:82
+Johnsonville Beer Brats Cooked Bratwurst	348	13.6	3	30.3	1.5	0	10.6	833	4	262 326	66		0077782023978	link:66
+Meijer Beer Battered Fish Fillets	215	10.3	24.3	8.4	0	0.9	0.9	467	-		107		0713733427005	piece:53.5
 Nixie Root Beer	0	0	0.3	0	0		0	1	4	150c 330 960	355	1	0810013080346
 Stonewall Kitchen Aged cheddar beer crackers	400	10	60	13.3	0	3.3	6.7	1067	-				0711381031001
 Stubborn Soda Classic Root Beer	42	0	11	0	11	0	0		4	150c 211 330 338 385			0012000184345
 The Fitz's Root Beer Premium diet root beer	0	0.3	0	0	0			6	4	150c 202 211 330 951	355	1	0052591001041
 Trader Joe's Beer Bread	367	6.7	76.7	1.7	16.7			800	4	341 450 500	30		00930949
-Trader Joe's Root Beer Float Pieces	500	3.6	71.4	21.4	46.4	0	12.5	196	4	290 322 500	28		00814294
+Trader Joe's Root Beer Float Pieces	500	3.6	71.4	21.4	46.4	0	12.5	196	4	290 322 500	28		00814294	piece:7
 A&W Soda, root beer	71	0	19.6	0	18.8			33	4	150c 211 999	240	1	0078000052466
 Central Beer Import/Export Pear nectar	48	0	13	0	12.1	0.3		1	4	330 412	330	1	0081537200026
 Dads Root Beer Company Div Old Fashioned America'S Premium Root Beer	48	0	12.1	0	12.1			12	4	150c 211	355	1	0072410042109
-John Barritt & Son Ginger Beer	56	0	13.8	0	13.8		0	11	4	150c 211 330	355	1	0074993024770
+John Barritt & Son Ginger Beer	56	0	13.8	0	13.8		0	11	4	150c 211 330	355	1	0074993024770	can:355
 Keurig Dr Pepper Ibc Root Beer	44	0	11.1	0	11.1		0	17	4	150c 211 330 999	360	1	0072796000038
 Reed's Extra Ginger Beer, Can	41	0	9.9	0.6	0	0.3	0		3		355	1	0090341006502
-Sea Pak Beer battered cod	232	10.9	23.2	10.9	1.4	0.7	1.8	514	4	415 500 541	138		0041322126443
-Zevia Zero Calorie Soda - Ginger Root Beer Naturally Flavored	0	0	0	0	0		0	0	4	330 960	355	1	0894773001049
+Sea Pak Beer battered cod	232	10.9	23.2	10.9	1.4	0.7	1.8	514	4	415 500 541	138		0041322126443	piece:69
+Zevia Zero Calorie Soda - Ginger Root Beer Naturally Flavored	0	0	0	0	0		0	0	4	330 960	355	1	0894773001049	can:355
 Boylan’s Original birch beer	37	0	9	0	9			21	4	150c 211 330	355	1	0760712010017
 Cawston press, sparkling apple & ginger beverage ginger beer	33	0	7.6	0	7.6			0	3		330	1	0815796020077
 Cock N Bull Diet Ginger Beer, Real Ginger	0	0	0	0	0		0	1	4	150c 330 950 955	360	1	0072924112138
-Fish Market Beer Battered Fish Fillets	212	9.8	14.7	13.7	0	0	2	343	4	1400 322 415 500 541	102		0075450085860
+Fish Market Beer Battered Fish Fillets	212	9.8	14.7	13.7	0	0	2	343	4	1400 322 415 500 541	102		0075450085860	fillet:51
 Ginseng Up Root beer	45	0	11.8	0	11.8			3	4	150c 414	355	1	0033629125502
 Gosling Brothers Goslings, Diet Ginger Beer	0	0	0	0	0			4	4	212 330 414 445 950 955	240	1	0721094199769
 Hannaford, soda, root beer	45	0	12.1	0	12.1			0	4	150c 212 330	355	1	0041268192083
-Louisiana Fish Fry Products Beer batter	350	5	75	0	0	5	0	110	4	330 521 621	20		0039156001630
+Louisiana Fish Fry Products Beer batter	350	5	75	0	0	5	0	110	4	330 521 621	20		0039156001630	mg:20
 Orca Beverage O-oso, root beer, butterscotch, butterscotch	48	0	12.1	0	12.1			11	4	150c 211 330	355	1	0039771141032
 Summit Ginger Beer	56	0	13.8	0	13.5		0		-				4099100270754
 Beer nuts original bar mix snacks	500	14.3	53.6	28.6	3.6	3.6	5	750	-		28		0070842063020
-Gorton's Beer Battered Fish Fillets	213	8.3	25	9.3	1.9	1.9	0.9	426	-		108		0044400156301
+Gorton's Beer Battered Fish Fillets	213	8.3	25	9.3	1.9	1.9	0.9	426	-		108		0044400156301	fillet:54
 Ibc Root Beer	45	0	11.3	0	11.3		0		4	150c 211 330 999			0072796000168
 Zero Sugar 1919 Root Beer	2	0	0.2	0	0			11	-		473	1	0850045698256
 Barq's Root beer soda	45	0	12.4	0	12.4		0		-				0049000030129
@@ -187,17 +187,17 @@ Beer Battered Cod Fillets	220	15	27	5	1		1	308	-				0099482480516
 Central Beer Import/Export Del Frutal	165	0	41	0	35	0.3	0	0	4	330 415 900 900a	330	1	0081537200002
 Diet root beer	0	0	0	0	0		0		4	150a 211 296 950 951 999			0078000053166
 Frostie Vanilla Root Beer	388	0	100	0	100	0	0	88	-				0793674840576
-Gutsy Ginger Beer	11	0	2.8	0	2.8	0	0	0	-		355	1	0892701001369
+Gutsy Ginger Beer	11	0	2.8	0	2.8	0	0	0	-		355	1	0892701001369	can:355
 H-E-B Heb root beer	45	0	12.7	0	12.4		0		4	150c 212 330			0041220866861
 Kutztown Diet Birch Beer	0	0	0	0	0		0		-				0810000000715
 Marks & Spencers Fiery Ginger Beer	14	0.1	3.6	0.1	3.4	0.5	0.1		-				29234332
 Reed's Premium Ginger Beer	39	0	9.9	0	9		0	8			355	1	0008274000092
 Spectacular Ginger Beer	36	0	9.5	0	9	0	0	9	3	330	222	1	0851694003750
 Tesco Finest Beer Battered Cod Fillets	224	12.8	15	12.4	0.5	0.7	1	378	-		141		5063250535109
-Virgil’s Root Beer	48	0	11.8	0	11.8			0	4	150c 330	355	1	0090341690008
+Virgil’s Root Beer	48	0	11.8	0	11.8			0	4	150c 330	355	1	0090341690008	can:355
 Jelly Belly Butter Beer Jelly Beans	368	0	92	0	68	0		24	4	150a 901 903 904	28		0071570018306
-Non Alcoholic Diet Ginger Beer	0	0	0	0	0		0	3	4	212 330 414 445 950 955	355	1	0721094199752
-Old Keg Butterscotch Beer	53	0	13.5	0	13.5			12	4	150c 211 338	340		0039771210899
+Non Alcoholic Diet Ginger Beer	0	0	0	0	0		0	3	4	212 330 414 445 950 955	355	1	0721094199752	can:355
+Old Keg Butterscotch Beer	53	0	13.5	0	13.5			12	4	150c 211 338	340		0039771210899	bottle:340.2
 Stewart's, fountain classics, soda, birch beer	45	0	11.3	0	11.3			20	4	150c 211 330 414	355	1	0098794000337
 1888 Ginger Beer	45	0	11.8	0	11.8			15	4	150c 211 330	355	1	0009450040253
 Beer	40	0	9.6	0	9.1			8	3	330	198	1	0851694003682
@@ -206,51 +206,51 @@ Medium all-natural craft ginger beer, medium ginger	41	0	9.9	0.6	9.9	0.3	0.6		3	
 Non-alcoholic premium mixer ginger beer	39	0	10.1	0	10.1	0	0	11	4	202 211 330	178	1	0811751022100
 Premium beer pork sausage	175	17.5	1.8	12.3	0	0	3.5	842	4	250 262 316	57		11797173
 Root beer soda, root beer	44	0	11.9	0	11.9			18	4	150c 211 330 385 999	360	1	01291306
-Sodastream Diet root beer drink mix, diet root beer	0	0	0	0	0			0	4	150a 211 330 414 950 955	12	1	0811572023843
-Untitled Art Italian Style Pils Non Alcoholic Beer	11	0.6	2.2	0	0			0	-		355	1	0850011756881
+Sodastream Diet root beer drink mix, diet root beer	0	0	0	0	0			0	4	150a 211 330 414 950 955	12	1	0811572023843	tsp:5
+Untitled Art Italian Style Pils Non Alcoholic Beer	11	0.6	2.2	0	0			0	-		355	1	0850011756881	can:355
 Wal-Mart Stores Root Beer	51	0	13.8	0	13.8			13	4	150c 212	355	1	0078742018300
 Bundaberg Root Beer	51	0	12.5	0	12.5		0		4	150c 202 211 330			0079373000214
-Root Beer Sky Pop	13	2.8	0.3	0	0			1	-		355	1	0850070716260
-A&W Zero Sugar Root Beer Float	0	0	0	0	0			30	-		355	1	0078000501179
+Root Beer Sky Pop	13	2.8	0.3	0	0			1	-		355	1	0850070716260	can:355
+A&W Zero Sugar Root Beer Float	0	0	0	0	0			30	-		355	1	0078000501179	can:355
 Barq's Diet root beer	0	0	0	0	0		0		-				0049000031089
 Beer cheese spread	300	16.7	10	23.3	10	0	13.3	667	-				0076306180807
 Cerveza Victoria Victoria beer	0	0	0	0					-		340		0033544950050
 Clausthaler Non-Alcoholic Beer	25	0.3	5.6	0	0	0	0	0	-				0042572051004
 Dg spicy jamaican ginger beer	62	0	15.8	0	15.8		0		-				0089087120139
-Doctor D’s Root Beer Probiotic Sparkling Drink	19	0	4.8	0	4.8			1	-		355	1	0853125005364
-Don’t Quit Protein Soda Root Beer	17	4.2	0.1	0	0			3	-		355	1	0850070716048
-Field Roast Caramelized Onions & Beer Plant-Based Bratwursts	261	27.2	10.9	12	2.2	4.3	2.7	685	-		92		0638031612192
+Doctor D’s Root Beer Probiotic Sparkling Drink	19	0	4.8	0	4.8			1	-		355	1	0853125005364	can:355
+Don’t Quit Protein Soda Root Beer	17	4.2	0.1	0	0			3	-		355	1	0850070716048	can:355
+Field Roast Caramelized Onions & Beer Plant-Based Bratwursts	261	27.2	10.9	12	2.2	4.3	2.7	685	-		92		0638031612192	sausage:92
 Fischer & Wieser Fredericksburg brat haus beer mustard dip	50	0	10	0	5	0	0	175	-				0020138330176
 Freddies root beer	53	0	12.9	0	12.9		0		-				0088004034375
 Gluten Free Beer Battered Cod	200	10	21	11	0		1.5	580	-				0659204596590
 H-E-B Diet Root Beer	0	0	0	0	0		0		-				0041220657735
-Jocko Fuel Root Beer Protein Powder	381	69.8	12.7	6.3	3.2	0	3.2	444	-		32		0810076292076
+Jocko Fuel Root Beer Protein Powder	381	69.8	12.7	6.3	3.2	0	3.2	444	-		32		0810076292076	scoop:31.5
 Pennsylvania Dutch Birch Beer	48	0	11.8	0	11.6			8	-		355	1	0071573000056
 Portland Syrups Root Beer	217	0	53.3	0	53.3			0	-		30	1	0864883000133
-Premier Protein Root Beer Float	49	9.2	1.2	0.9	0.3	0.3	0.3	71	-		325	1	0643843800903
+Premier Protein Root Beer Float	49	9.2	1.2	0.9	0.3	0.3	0.3	71	-		325	1	0643843800903	shake:325
 Rocky Mountain Root Beer	38	0	10.6	0	10.6	0	0	0	-				0855842004316
 Spicy Beer cold pack cheese spread	357	14.3	10.7	25	7.1	0	16.1	750	-				0025231032576
 Tropical beer flavour 0.0%	37	0	9.1	0	8.9		0	0	-				8718858615636
 Royal Bliss Ginger Beer	32	0	7.8	0	7.8				-		230	1	54022416
 Samuel Adams American Light Beer	0	0	0	0					-		340		0087692019305
-Sundae Shoppe Root Beer Float Creamy Freeze Pops	162	0	30.9	4.4	29.4	0		37	-		68		4069365805268
+Sundae Shoppe Root Beer Float Creamy Freeze Pops	162	0	30.9	4.4	29.4	0		37	-		68		4069365805268	tube:68
 All Seasons Beerenmischung mit Sauerkirschen	51	3.5	7.4	0.5	7.4	3.5	0.1	0	-		100		4061459976205
 DailyDish Drink Your Snack Beerengeschmack	100	7	6.8	4.6	4.6				-		250	1	4000980192722
 Kroger Ginger Beer	48	0	11.8	0					-		355	1	0011110141903
-Marketside Beer Brat	296	22.2	2.5	23.5	1.2	0	7.4	1040	-		81		0194346135288
+Marketside Beer Brat	296	22.2	2.5	23.5	1.2	0	7.4	1040	-		81		0194346135288	grilled link:81
 Owen's Ginger Beer	38	0	10	0	10				-		240	1	0860006644673
 Premier Protein Root Beer Float Protein Shake	49	9.2	0.9	0.9	0.3	0.3	0.2	71	-		325	1	0643843800958
 Premier Protien Root Beer Float Protien Shake	47	8.8	1.2	0.9	0.3	0.3	0.3	68	-		340	1	0643843801504
-Proda Root Beer	13	2.8	0.8	0	0	0.8		6	-		355	1	0850081867050
-Sierra Nevada Trail Pass Golden (non-alcoholic beer)	28	0.3	5.6	0.3					-		340		0083783228663
-Summit Root Beer	45	0	11.5	0	11.5			7	-		355	1	4061464741560
+Proda Root Beer	13	2.8	0.8	0	0	0.8		6	-		355	1	0850081867050	can:355
+Sierra Nevada Trail Pass Golden (non-alcoholic beer)	28	0.3	5.6	0.3					-		340		0083783228663	fl:28.3
+Summit Root Beer	45	0	11.5	0	11.5			7	-		355	1	4061464741560	bottle:355
 Suntory All Free Non-Alcoholic Beer	0	0	0	0	0				-		100	1	4901777211926
-Whole Foods Market Beer Battered Pollock Fillets	197	12	16.2	8.5	0	0.7	0.7	444	-		142		0099482541521
+Whole Foods Market Beer Battered Pollock Fillets	197	12	16.2	8.5	0	0.7	0.7	444	-		142		0099482541521	fillet:71
 Birch beer	406	0	100	0	98.6		0	72	-				0071573002227
 Lo-Cal Root beer	9	0	2.1	0	1.3		0		-				0045243000448
 Maple root beer	56	0	13.8	0	12.4		0		-				0045243012571
 Beerenberg Australian Raspberry Jam	287	0	70	0	68	1.9	0	40	4	330 440	15		9311485600205
-Lidl Deluxe 2 Beer Battered Haddock Fillets	224	12.4	15.7	12.3	0.7	0.8	1	338	4	330 339 500 503	2		4335619180093
+Lidl Deluxe 2 Beer Battered Haddock Fillets	224	12.4	15.7	12.3	0.7	0.8	1	338	4	330 339 500 503	2		4335619180093	fillet:1.7
 Greenland Beeren Mischung	53	1.1	6.4	0.7	6.4	4.2	0.1	12			100		20550127
 Bristol Beer Factory Clear Head Alcohol Free Ipa	18	0.3	3.7	0.2	2.1		0.1	40	4			1	5060148131597
 Lidl Beer Battered Haddock Filllets	249	13.1	17.3	13.8	0.7	1.5	1.2	264	4	450 500	152		4335619405967
@@ -262,9 +262,9 @@ Old Jamaica Ginger Beer Light	0	0.1	0.1	0.1	0.1		0.1	4	4	211 330 414 955 999			5
 Old Jamaica Ginger Beer Regular	18	0	4.4	0	4.4		0	8	-				5000177499053
 Marks & Spencers Diet Ginger Beer	1	0	0	0	0	0	0	8	-		250	1	5059572000265
 Old Jamaica Winer beer	18	0	4.4	0			0	8	4	211 330 331 955	330	1	5000177499015
-Luscombe Hot Ginger Beer	21	0.1	4.7	0.2	4.7		0.2	0	-		320	1	5029212500530
-M&S Beer butter cod bit	229	10.5	16.6	13.2	0.8	1.1	1.3	356	-		95		29145232
-Bavaria 0.0% Alcohol Free Beer	24	0.3	5.8	0	3.1				4		300	1	8714800003124
+Luscombe Hot Ginger Beer	21	0.1	4.7	0.2	4.7		0.2	0	-		320	1	5029212500530	can:320
+M&S Beer butter cod bit	229	10.5	16.6	13.2	0.8	1.1	1.3	356	-		95		29145232	pack:380
+Bavaria 0.0% Alcohol Free Beer	24	0.3	5.8	0	3.1				4		300	1	8714800003124	bottle:300
 Annex Soda MFG Ginger Beer	34	0.1	8.7	0	7.6	0	0	15	3	211 330	355	1	0628504323052
 Bear 'n Beaver Root Beer	45	0	11.2	0	11.2	0	0	6	4	150a 211 338 414	473	1	0885229001997
 Beaver Buzz Root Beer Energy Drink	47	0	11.6	0	11.6	0	0	0	4	150a 211 338 414	473	1	0885229001058
@@ -276,13 +276,13 @@ McCain Beer Batter Steak Cut	152	2.6	20.6	6	0.1	2.7	0.1	144	4	450 500	100		93101
 Spar Beeren Mix	28	0	6.9	0	6.8	0	0	0	4	330	250	1	9100000115122
 Deluxe Lidl Beer Battered Cod Fillets	274	14.2	17.9	15.9	2.3	1.3	1.1	372	4	415	127		4056489934561
 Jolly's Ginger Beer	29	0	8	0	8	0	0	7	4	150 317 334		1	5060758600087
-Mash direct Beer battered chips	148	2.2	21	5.8	0.5	1.5	0.4	48	4	160c 450 500	200		5060072991342
+Mash direct Beer battered chips	148	2.2	21	5.8	0.5	1.5	0.4	48	4	160c 450 500	200		5060072991342	pack:400
 Refresco Ginger beer	61	0.1	15.2	0.1	15.2		0.1	4	4	211 330 999		1	5029578001085
 Beerenberg Chilli Jam	272	0	66	0	64		0	133	4	330 440	15		9311485004249
 Strangelove Double Ginger Beer	18	0	4.5	0.1	4.5		0		4	331	300	1	9349249001371
 Wizard HQ Butterscotch Beer	20	0	5	0	4.9	0	0	0	4	150d 172 211 270 331 555 955	100	1	5060238956550
 Maggie Beer Classic Basil Pesto	384	3.7	9.9	36.5	6.9		4	789	4	200 235 300 330 509	38		9321325002700
-M&S Beer Battered Cod Fillets	176	13.9	9.4	9	0.7	0.9	0.7	228	-		190		29119035
+M&S Beer Battered Cod Fillets	176	13.9	9.4	9	0.7	0.9	0.7	228	-		190		29119035	piece:190
 Nobby's Salted beer nuts	573	23.3	6.3	50	2	13.3	7.7	483			30		9310015330247
 Tesco Diet Fiery Ginger Beer	1	0.1	0.1	0.1	0.1		0.1	40	4	202 330 331 445 955			5050179539639
 Beerenberg Australian Blackberry Jam	282	1	66	1	65		1	5	-				9311485600212
@@ -291,22 +291,22 @@ Sainsbury’s Taste The Difference Beer Battered Cod Fillets	239	12	17	13.4	0.5	
 estrella Damm Beer 660ml	20	0.4	4.7	0	1.7				-		100	1	8410793282965
 Zevia Ginger Beer Mixer	0	0	0	0	0	0	0	0	-		222	1	0849429000785
 Bear ‘n Beaver Ginger Beer	41	0	10.1	0	10.1			6	-		473	1	0885229001973
-Bum Energy Root Beer Energy Drink	1	0	0.3	0	0	0	0	8	4	150a 202 211 338 955	355	1	0850063790208
+Bum Energy Root Beer Energy Drink	1	0	0.3	0	0	0	0	8	4	150a 202 211 338 955	355	1	0850063790208	canette:355
 Canada Dry Ginger Beer	42	0	10.1	0	10.1		0		-				06214719
 Compliments Root Beer Flavoured Sparkling Water	0	0	0	0	0	0	0	0	4		355	1	0055742576320
-GT’s Alive Ancient Mushroom Tonic Root Beer	5	0	1.5	0	1	0.4	0	0			480	1	0722430231174
-Hungry-Man Beer Battered Chicken Dinner	131	7.3	11.9	6.1	2.9	1.7	1.2	263	-		411		0691479119890
+GT’s Alive Ancient Mushroom Tonic Root Beer	5	0	1.5	0	1	0.4	0	0			480	1	0722430231174	bottle:480
+Hungry-Man Beer Battered Chicken Dinner	131	7.3	11.9	6.1	2.9	1.7	1.2	263	-		411		0691479119890	package:411
 Peroni Alcohol Free Beer With Lemon	27	0	5.4	0	4.2	0.1	0		-				8008440412294
 Picards Extreme kettle style chips - Beer bathed taters	520	6	50	32			3	560	-		50		0062645152759
 Sodastream MUG Root beer Syrup	263	0	68.4	0	68.4			184	4	150a 211 330 331 338 385 950 955 999	19	1	0810055455256
 Tesco finest* Beer Battered Cod Fillets with a Minted Pea Purée	211	12.9	17.8	9.5	0.4	1.1	0.8	307	-		215		5063250537073
-The Great Gentleman Ginger Beer	28	0	7.2	0	6.8			4	-		250	1	0055789106092
+The Great Gentleman Ginger Beer	28	0	7.2	0	6.8			4	-		250	1	0055789106092	bottle:250
 Waitrose Bubbly beer battered Scottish haddock fillet	220	14.7	13.5	11.6	0.5	1.2	1.2	216	-				5000169497012
 Waitrose Ginger beer	52	0	12.8	0	12.8		0	0	-				5000169037140
 Beerenberg Honey Mustard Dressing	213	1	23.7	12.2	3.3		1	36	-		15		9311485001873
-Corona Sunbrew non alc Beer	17	0.3	3.9	0	0.8			4	-		355	1	0062067423185
+Corona Sunbrew non alc Beer	17	0.3	3.9	0	0.8			4	-		355	1	0062067423185	m:1
 Old Jamaica Ginger Beer	18	0	4.4	0	4.4		0	8	-				5000177498612
-Foothills Creamery Root Beer Float Ice Cream	101	2.1	11.2	5.9	10.1	0	3.7	59	-		188	1	0067408200098
+Foothills Creamery Root Beer Float Ice Cream	101	2.1	11.2	5.9	10.1	0	3.7	59	-		188	1	0067408200098	cup:250.7
 La voie lactee Wheat beer no alcoholic	15	0.6	2.7	0	2.7		0		-		60		0738118002608
 Red Thread Brewing Beer Mustard	0	0	0	0	0	0	0	1900	-		5	1	0051497277390
 Beer Nuts	622	25	5	49	4	0	10.2	560					5701397336097
@@ -316,85 +316,85 @@ Becks non-alcoholic beer	14	0.3	3	0	0.3	0	0	0	-			1	0082488145022
 Beer Chipotle Mustard	200	8	20	10	0	0	0	700	-				0628176579009
 Beerenberg Australian Blood Orange Marmalade	206	5	50.5	5	41.5		5	25	-		15		9311485600311
 Club house Beer batter Pâte à la bière	333	4.2	75	0	0	0	0	2375	-				0066200011987
-Dentville Drinks Ginger Beer	23	0.1	5.6	0	4.2	0.6	0	4	-		355	1	0990312645344
-Eichbaum Lager Beer Alcohol Free	22	0	5.4	0	3.2	0	0	4	-		100	1	4054500011390
-Everwell Water Kefir Root Beer Probiotic Pops	62	0	15	0	15	0	0	4	-		80	1	0628451426226
+Dentville Drinks Ginger Beer	23	0.1	5.6	0	4.2	0.6	0	4	-		355	1	0990312645344	canette:355
+Eichbaum Lager Beer Alcohol Free	22	0	5.4	0	3.2	0	0	4	-		100	1	4054500011390	can:500
+Everwell Water Kefir Root Beer Probiotic Pops	62	0	15	0	15	0	0	4	-		80	1	0628451426226	pop:80
 Farm Boy Maple Peanut Beer Nuts	500	15.9	50	29.5	43.2	6.8	4.5	0	-				0808912020860
-Folks & Forks Texas-Style Chili - Beef and Beer	100	6.8	9.8	3.5	2	2.2	1.2	308	-		400		0629016102302
-Four Seasons Beer Battered Onion Rings	285	4.3	34.3	13.8	4	2.8	0.9	168	-		47		4061461827212
+Folks & Forks Texas-Style Chili - Beef and Beer	100	6.8	9.8	3.5	2	2.2	1.2	308	-		400		0629016102302	bowl:400
+Four Seasons Beer Battered Onion Rings	285	4.3	34.3	13.8	4	2.8	0.9	168	-		47		4061461827212	onion ring:11.8
 Freybe Smoked Beer Sticks	475	27.5	7.5	37.5	2.5		12.5	1400	-				0064359704453
 Ginger Beer Soda Piquant au Gingembre	70	0	17.5	0	17.5		0		-			1	0055789009669
 Ginger beer light	0	0	0	0	0		0		-				0853225007121
-Going Nuts Beer Nuts Peanuts	452	11.9	57.1	23.8	50	4.8	3.6	190	-		36		0628110712202
-High Liner Beer Battered Fillets	216	7.8	16.4	13.8	0.9	0.9	0.9	466	-		116		0061763041389
-Instead Blonde Ale Non-Alcoholic Beer	11	0.3	2.5	0				1	-		355	1	0771815080043
+Going Nuts Beer Nuts Peanuts	452	11.9	57.1	23.8	50	4.8	3.6	190	-		36		0628110712202	cup:109.1
+High Liner Beer Battered Fillets	216	7.8	16.4	13.8	0.9	0.9	0.9	466	-		116		0061763041389	fillet:58
+Instead Blonde Ale Non-Alcoholic Beer	11	0.3	2.5	0				1	-		355	1	0771815080043	can:355
 Lively Rockin’ Root Beer	9	0	2.4	0	1.5	0.9	0	0	-		335	1	0628942435348
 M.Schneider & Son Root Beer	25	0	6.5	0	6.5	0		0	-		473	1	0654690202758
-McSweeney's Beer Stick'n Ched	344	21.1	1.1	27.8			14.4	867	-		90		0778918011363
-Rheintal Forest Mushrooms And Black Beer Dry Sausages	169	24.6	1.5	6.2	1.5	0	2.3	1262	-		65		0629223000231
-Ryse Root Beer Float	1	0	0.2	0	0	0	0	4	-		473	1	0810137322452
+McSweeney's Beer Stick'n Ched	344	21.1	1.1	27.8			14.4	867	-		90		0778918011363	package:90
+Rheintal Forest Mushrooms And Black Beer Dry Sausages	169	24.6	1.5	6.2	1.5	0	2.3	1262	-		65		0629223000231	sausage:65
+Ryse Root Beer Float	1	0	0.2	0	0	0	0	4	-		473	1	0810137322452	can:473
 Sparkling water root beer flavour	0	0	0	0	0		0	0	-			1	0060383016746
 Sweets From The Earth Chocolate Beer Muffin	279	5	41.4	10.7	19.3	2.1	0.7	336	-		140		0834633000331
-The Pie Commission Beef N Beer Pie	303	8.6	21.7	20	2.1	1	11	286	-		290		0627987495546
+The Pie Commission Beef N Beer Pie	303	8.6	21.7	20	2.1	1	11	286	-		290		0627987495546	pie:290
 Western Family Road Trip Root Beer	48	0	13.2	0	13		0		-				0062639343347
 Annex Pineapple Ginger Beer	34	0.1	8.7	0	7.6			15	-		355		0628504323748
-Beerain Buttermilk Bread	170	5	37	2	5	6	0.3	160	-		74		0627843549741
+Beerain Buttermilk Bread	170	5	37	2	5	6	0.3	160	-		74		0627843549741	slice:74
 La Voie Maltée La Raisonnable - Alcool Free Beer	13	0.6	2.3	0.1	2.3		0	0	-		473	1	0738118002615
 Non-alcoholic Beer Sour	17	0.4	4	0	1.5	0.4	0	1	-		473	1	0627987335385
 Sober Carpenter Irish Red Non-Alcoholic Craft Beer	13	0	2	0	0.8		0	2	-		355	1	0854531000899
-Gutsy Ginger Beer Mojito	11	0	2.8	0	2.8	0	0	0	-		355	1	0892701001376
-3 Brasseurs Aura No Alcohol Beer	25	0.6	5.5	0.1	0	0.4	0	1	-		473	1	0628678932180
-Alchimiste Microbrasserie Blonde Beer Gluten Free Alcohol Free	21	0	5.3	0					-		473	1	0055660901976
-Annex Ginger Beer	34	0.1	8.7	0	7.6	0	0	15	-		355	1	0879914000532
-Annex Root beer	42	0	11	0	11	0	0	15	-		355	1	0879914000518
-Arva Garlic Parm Beer Bread	360	10	76	1	10	2	0	840	-		50		0624307600000
+Gutsy Ginger Beer Mojito	11	0	2.8	0	2.8	0	0	0	-		355	1	0892701001376	canete:355
+3 Brasseurs Aura No Alcohol Beer	25	0.6	5.5	0.1	0	0.4	0	1	-		473	1	0628678932180	can:473
+Alchimiste Microbrasserie Blonde Beer Gluten Free Alcohol Free	21	0	5.3	0					-		473	1	0055660901976	can:473
+Annex Ginger Beer	34	0.1	8.7	0	7.6	0	0	15	-		355	1	0879914000532	canette:355
+Annex Root beer	42	0	11	0	11	0	0	15	-		355	1	0879914000518	can:355
+Arva Garlic Parm Beer Bread	360	10	76	1	10	2	0	840	-		50		0624307600000	cup:150.2
 Asahi Super Dry 0.0% Beer	26	0.2	6.1	0	0.9		0	3	-		330	1	8008440544025
-Athletic Brewing Ripe Pursuit Lemon Radler Non-Alcoholic Beer	25	0.3	5.9	0	2	0	0	3	-		355	1	0810061575429
-BeeRain Premium Buttermilk Bread	230	6.8	50	2.7	6.8	8.1	0.4	216	-		74		0627843549734
-Belevini Beer Sauerkraut	50	1	11	0	9	2	0	460	-		100		0797059655519
-Brittles 'n More Maple Bavarian Beernuts	500	14	50	30	44	6	4	10	-		50		0874789003053
-Bsa Non-alcoholic beer (IPA)	17	0.6	3.9	0	1.7	0.6		1	-		355	1	0090312234777
-Bull’s Head Ginger Beer	42	0	10.4	0	10.4	0		0	-		355	1	0812468000825
-Burdock Brewery Swishh 0% beer	13	0.3	2.5	0	0.8			8	-		355	1	0628341741941
-Callister Craft Soda Ginger Beer	16	0	3.9	0	3.9	0		10	-		355	1	0990312533535
-Canada Dry Ginger Beer Mini Can	41	0	10.4	0	10.4				-		222	1	0062100011508
-Collective Arts Guava Gose Non Alcoholic Beer	31	0.6	6.8	0	3.4			1	-		355	1	0990016500130
-Coop Root Beer Ginger Kombucha	17	0	3.9	0	2.3	0	0	0	-		355	1	0057316212955
-Crush Birch Beer	51	0	12.4	0	12.4			18	-		355	1	00566110
-FLY Craft Beer Stout (Non-Alcoholic)	25	0.4	5.7	0				3	-		473	1	0628678675360
-Farm Boy Root Beer	51	0	12.7	0	12.7	0		15	-		355	1	0006891205060
-Ginger beer Great gentleman	55	0	13.9	0	13.9			4	-		237	1	0055789137645
-Grimm's Beer Bratwurst	256	18.9	1.1	18.9	0	0	6.7	733	-		90		0006981150406
-Gutsy Guava Ginger Beer	14	0	3.1	0	3.1	0	0		-		355	1	0892701001383
+Athletic Brewing Ripe Pursuit Lemon Radler Non-Alcoholic Beer	25	0.3	5.9	0	2	0	0	3	-		355	1	0810061575429	can:355
+BeeRain Premium Buttermilk Bread	230	6.8	50	2.7	6.8	8.1	0.4	216	-		74		0627843549734	slice:74
+Belevini Beer Sauerkraut	50	1	11	0	9	2	0	460	-		100		0797059655519	cup:200
+Brittles 'n More Maple Bavarian Beernuts	500	14	50	30	44	6	4	10	-		50		0874789003053	package:150.2
+Bsa Non-alcoholic beer (IPA)	17	0.6	3.9	0	1.7	0.6		1	-		355	1	0090312234777	can:355
+Bull’s Head Ginger Beer	42	0	10.4	0	10.4	0		0	-		355	1	0812468000825	can:355
+Burdock Brewery Swishh 0% beer	13	0.3	2.5	0	0.8			8	-		355	1	0628341741941	can:355
+Callister Craft Soda Ginger Beer	16	0	3.9	0	3.9	0		10	-		355	1	0990312533535	can:355
+Canada Dry Ginger Beer Mini Can	41	0	10.4	0	10.4				-		222	1	0062100011508	can:222
+Collective Arts Guava Gose Non Alcoholic Beer	31	0.6	6.8	0	3.4			1	-		355	1	0990016500130	can:355
+Coop Root Beer Ginger Kombucha	17	0	3.9	0	2.3	0	0	0	-		355	1	0057316212955	can:355
+Crush Birch Beer	51	0	12.4	0	12.4			18	-		355	1	00566110	can:355
+FLY Craft Beer Stout (Non-Alcoholic)	25	0.4	5.7	0				3	-		473	1	0628678675360	can:473
+Farm Boy Root Beer	51	0	12.7	0	12.7	0		15	-		355	1	0006891205060	bottle:355
+Ginger beer Great gentleman	55	0	13.9	0	13.9			4	-		237	1	0055789137645	canette:237
+Grimm's Beer Bratwurst	256	18.9	1.1	18.9	0	0	6.7	733	-		90		0006981150406	sausage:90
+Gutsy Guava Ginger Beer	14	0	3.1	0	3.1	0	0		-		355	1	0892701001383	can:355
 Harry Potter Butter Beer Goldfish	467	3.3	73.3	16.7	23.3	3.3	5	500	-		30		0014100293385
-Harvest Beer Sausage Sticks	278	16.7	5.6	22.2	3.7	0	7.4	1148	-		54		0057393725409
-Hershey's Butter Beer Kisses	537	4.9	63.4	29.3	58.5	0	19.5	146	-		41		0056600206472
-High Liner Haddock Beer Battered Fillets	172	10.3	16.1	6.9	1.1	0	1.7	506	-		87		0061763001567
-Iceberg Non Alcoholic Beer	14	0.6	2.8	0	0	0		8	-		355	1	0005130002405
-Lazy Bake Dillapeno Beer Bread	219	5.5	46.6	0.5	6.8	1.4	0.1	616	-		73		0628693893008
+Harvest Beer Sausage Sticks	278	16.7	5.6	22.2	3.7	0	7.4	1148	-		54		0057393725409	stick:54
+Hershey's Butter Beer Kisses	537	4.9	63.4	29.3	58.5	0	19.5	146	-		41		0056600206472	morceaux:4.6
+High Liner Haddock Beer Battered Fillets	172	10.3	16.1	6.9	1.1	0	1.7	506	-		87		0061763001567	fillet:87
+Iceberg Non Alcoholic Beer	14	0.6	2.8	0	0	0		8	-		355	1	0005130002405	can:355
+Lazy Bake Dillapeno Beer Bread	219	5.5	46.6	0.5	6.8	1.4	0.1	616	-		73		0628693893008	tranche:36.5
 Metro Lean Ground Beer	210	20	0	14	0	0	5	65	-		100		0201020611997
-Nonny Pilsner Craft Non-alcoholic Beer	12	0.3	2.5	0	0			3	-		355	1	0627987709155
-Not So Sweet Ginger Beer	28	0	7	0	7	0	0	0	-		355	1	0627987822977
-Picards Beer Nuts	460	14	44	28	38	4	4	80	-		50		0672984128782
+Nonny Pilsner Craft Non-alcoholic Beer	12	0.3	2.5	0	0			3	-		355	1	0627987709155	can:355
+Not So Sweet Ginger Beer	28	0	7	0	7	0	0	0	-		355	1	0627987822977	can:355
+Picards Beer Nuts	460	14	44	28	38	4	4	80	-		50		0672984128782	cup:100
 Picard’s Beernuts	467	13.3	43.3	26.7	36.7	3.3	3.3	400	-		30		0062645031252
 Pieminister Beer & Deer	197	6.7	24	8.2	1.6		3.6	710	-				5060095863732
-Pinty's Stout Beer Chicken Wings	270	17	13	18	0	1	4	260	-		100		0069094635703
+Pinty's Stout Beer Chicken Wings	270	17	13	18	0	1	4	260	-		100		0069094635703	wing:50
 Pioneer Ginger Beer Jerky	150	23	3	4.5					-		100		0628011478542
-Pit Caribou IPA Beer	16	0.2	3.8	0	1.1	0		3	-		473	1	0990002600394
-Pumphouse Blueberry 0% Beer	17	0.6	3.6	0	0	0	0	1	-		473	1	0870098002145
-Roses Brand Goslings Stormy Ginger Beer FlavorBarrels	429	0	100	0	100	0	0	0	-		14		0011212064094
-Sainsbury’s Beer Batterer Cod Fillets	242	9.5	16.6	15.2	2.1	0.6	1.3	315	-		192		00512527
-Sea Change Brewing Straight Edge Pale Ale Non-Alcoholic Beer	17	0.2	3.8	0	0	0	0	5	-		473	1	6280111434879
+Pit Caribou IPA Beer	16	0.2	3.8	0	1.1	0		3	-		473	1	0990002600394	can:473
+Pumphouse Blueberry 0% Beer	17	0.6	3.6	0	0	0	0	1	-		473	1	0870098002145	can:473
+Roses Brand Goslings Stormy Ginger Beer FlavorBarrels	429	0	100	0	100	0	0	0	-		14		0011212064094	piece:7
+Sainsbury’s Beer Batterer Cod Fillets	242	9.5	16.6	15.2	2.1	0.6	1.3	315	-		192		00512527	g per fillet:1
+Sea Change Brewing Straight Edge Pale Ale Non-Alcoholic Beer	17	0.2	3.8	0	0	0	0	5	-		473	1	6280111434879	can:473
 Strange Fellows Nevertheless Non-Alcoholic Beer	20	0.3	4.2	0	2.5	0		7	-		355	1	0628451207504
-Sweet Stix Root Beer Float	156	2.2	21.1	6.7	11.1	0	4.4	33	-		90	1	0703355180020
-The Great Gentleman Ginger Beer 50% Less Sugar	30	0	7.2	0	6.8			4	-		237	1	0055789137676
-Tuesday Brewing De-alcoholized Beer	14	0.3	2.8	0				1	-		355	1	0628942334283
-Tuesday Brewing Dealcholized Beer	14	0.3	2.8	0				1	-		355	1	0628942334313
-Virgil’s Zero Sugar Root Beer	0	0	0	0	0	0	0	0	-		355	1	0090341003778
+Sweet Stix Root Beer Float	156	2.2	21.1	6.7	11.1	0	4.4	33	-		90	1	0703355180020	batonnet:90
+The Great Gentleman Ginger Beer 50% Less Sugar	30	0	7.2	0	6.8			4	-		237	1	0055789137676	can:237
+Tuesday Brewing De-alcoholized Beer	14	0.3	2.8	0				1	-		355	1	0628942334283	can:355
+Tuesday Brewing Dealcholized Beer	14	0.3	2.8	0				1	-		355	1	0628942334313	can:355
+Virgil’s Zero Sugar Root Beer	0	0	0	0	0	0	0	0	-		355	1	0090341003778	bottle:355
 Warsteiner Alcohol-free beer	23	0.5	5.1	0	1.6				-		100	1	0400856006801
-Water Kefir Probiotic Root Beer	10	0	2.5	0	2.5	0	0	0	-		355	1	0628451426233
-Whitewater Brewing Farmer's Daughter NA Beer	17	0.3	3.7	0	1.4	0	0	1	-		355	1	0051497298821
-Yukon Brewing Daylight non-alcoholic Beer	15	0.2	3.6	0				11	-		473	1	0627619712348
+Water Kefir Probiotic Root Beer	10	0	2.5	0	2.5	0	0	0	-		355	1	0628451426233	can:355
+Whitewater Brewing Farmer's Daughter NA Beer	17	0.3	3.7	0	1.4	0	0	1	-		355	1	0051497298821	can:355
+Yukon Brewing Daylight non-alcoholic Beer	15	0.2	3.6	0				11	-		473	1	0627619712348	can:473
 Apple n beer	67	0	20	0	13.3	0	0	467	-				0836900003618
 Beer battered fish burgers	205	8.9	25	8	0.9		0.9	330	-				0069299242133
 Dry beer sausage	367	23.3	3.3	30	3.3	0	10	1833	-				0661815019153

@@ -1,10 +1,10 @@
-House Sweet Potato Fries	129	1.2	20	5.9	9.4	2.4	0	65	4	1400 415 450 500	85		0628514001520
+House Sweet Potato Fries	129	1.2	20	5.9	9.4	2.4	0	65	4	1400 415 450 500	85		0628514001520	piece:5.7
 Alexia Sweet Potato Fries	165	1.2	28.2	5.9	7.1	3.5	0	165	4	1400 415	85		0834183007125
-Trader Joe's Handsome Cut Potato Fries	167	2.4	23.8	6	0	1.2	1.2	333	4		84		00961431
+Trader Joe's Handsome Cut Potato Fries	167	2.4	23.8	6	0	1.2	1.2	333	4		84		00961431	piece:3.4
 Chester's Fries	536	7.1	64.3	28.6	0	12.8	3.6	1000	4	102 110 129 270 330 627 631	28		0028400705691
 Strong Roots Oven Baked Sweet Potato Fries	192	2.1	21	6.2	13	4.1	0.6	74	2		80		5391528180073
-Alexia House Cut Fries	155	2.4	25	4.2	1.2	2.4	0	238	3	330	84		0834183000997
-Andy Capp's Hot Fries	500	7.1	67.9	21.4	3.6	3.6	8.9	1036	4	319 471 621	85		0026200471594
+Alexia House Cut Fries	155	2.4	25	4.2	1.2	2.4	0	238	3	330	84		0834183000997	fry:2.9
+Andy Capp's Hot Fries	500	7.1	67.9	21.4	3.6	3.6	8.9	1036	4	319 471 621	85		0026200471594	container:85
 Chester’s Hot fries	529	7.1	63.5	28.2	0	3.5	3.5	0	4	110 129 270 330 621 627 631	28		0028400069151
 Trader Joe's Seasoned Waffle Cut Fries	167	2.4	19	8.3	1.2	2.4	1.2	155	-		84		00735940
 Les Fermes Cavendish Flavour Crisp Classic Straight Cut Fries	165	2.4	24.7	7.1	0	2.4	0.6	506	4	412 450	85		0056210259981
@@ -13,92 +13,92 @@ Trader Joe's Sweet Potato Fries	131	1.2	22.6	7.1	8.3	3.6	1.2	83	4	1400 160c 450 
 Chester's FRIES Flamin' Hot Flavor	536	7.1	64.3	28.6	0	3.6	3.6	1000	4	110 129 270 330 621 627 631	28		0028400769297
 Kirkland Signature Extra-Crispy French Fries	179	2.4	25	7.1	1.2	2.4	1.8	393	4	1400 160b 415 450 500	84		0096619999699
 Cavendish Farms Flavour CRISP Classic Straight Cut Fries	165	2.4	27.1	7.1	0	2.4	0.6	506	4	412 450	85		0056210254207
-Cavendish Flavour Crisp Sweet Potato Straight Cut Fries - Crispy	153	1.2	21.2	7.1	10.6	1.2	1.2	412	4	1400 415	85		0056210254405
-Cavendish Farms Restaurant Style Drive-Thru Fries Thin Cut	188	2.4	25.9	9.4	0	2.4	0.6	518	4	412 450	85		0056210255501
-Saint-Arneault Potato Fries	118	2.4	22.4	2.9	0	2.4	0.5	18	-		85		0058508372501
-Alexia Sweet Potato Waffle Cut Fries	176	2	19	9	6	2	1	260	4	1400 415	84		0834183007149
-Jesse & Ben’s Beef tallow sea salt fries	165	2.5	22.8	7.6	1.3	2.5	3.8	266	3		79		0860011417682
+Cavendish Flavour Crisp Sweet Potato Straight Cut Fries - Crispy	153	1.2	21.2	7.1	10.6	1.2	1.2	412	4	1400 415	85		0056210254405	piece:4.7
+Cavendish Farms Restaurant Style Drive-Thru Fries Thin Cut	188	2.4	25.9	9.4	0	2.4	0.6	518	4	412 450	85		0056210255501	morceaux:2
+Saint-Arneault Potato Fries	118	2.4	22.4	2.9	0	2.4	0.5	18	-		85		0058508372501	fry:5
+Alexia Sweet Potato Waffle Cut Fries	176	2	19	9	6	2	1	260	4	1400 415	84		0834183007149	pc:9.3
+Jesse & Ben’s Beef tallow sea salt fries	165	2.5	22.8	7.6	1.3	2.5	3.8	266	3		79		0860011417682	z:26.3
 Jesse & Ben's Classic Sea Salt House-Cut Fries	152	1.3	19	7.6		1.3	0.6	241			79		0860011417606
 Harvest basket Skin on crispy fries	241	3.3	42.1	7.3	0.2	3.4	0.8	271	4	100 1400 160c 415 450 500	100		4056489183686
-McCain French Fries	179	2.8	28	5.4	0.8	2.9	0.7	0	3		100		5010228006970
+McCain French Fries	179	2.8	28	5.4	0.8	2.9	0.7	0	3		100		5010228006970	cooked:100
 Great Value Crinkle Cut Pre-fried & Deep Frozen French Fries	131	2.4	18.8	3.5	1.2	2.4	1.2	329	4	150a 450	85		0078742430263
-Janes chicken Fries	235	11.8	22.1	13.2	0	1.5	1.5	441	4		68		0069299126877
-Null Restaurant Style Drive-Thru Fries Thin Cut	188	2.4	25.9	9.4		2.4	0.6	518	4	175 450	85		0056210255525
-Cavendish Restaurant Style Drive-Thru Fries	188	2.4	25.9	9.4	0	2.4	0.6	518	-		85		0056210255549
+Janes chicken Fries	235	11.8	22.1	13.2	0	1.5	1.5	441	4		68		0069299126877	fry:17
+Null Restaurant Style Drive-Thru Fries Thin Cut	188	2.4	25.9	9.4		2.4	0.6	518	4	175 450	85		0056210255525	piece:2
+Cavendish Restaurant Style Drive-Thru Fries	188	2.4	25.9	9.4	0	2.4	0.6	518	-		85		0056210255549	piece:2
 Erie Meats Chicken Fries	233	11.7	16.7	13.3			1.7	70	-		60		0060249006201
 Four Seasons Crispy Skin On Fries	198	2.7	31.4	6.3	0.5	2.2	0.7	311	4	1400 415 450 500	100		4088600419947
 FrieslandCampina Purisima	142	6.6	9.6	8.5	9.6		5.8	80	1	339	160		8716200334808
-Mccain Craft Beer Battered Fries	212	2.4	23.5	11.8	0	2.4	1.8	365	4	1400 412 415 450 500	85		0072714002403
+Mccain Craft Beer Battered Fries	212	2.4	23.5	11.8	0	2.4	1.8	365	4	1400 412 415 450 500	85		0072714002403	fry:4
 Ore-Ida Extra Crispy Fast Food Fries	190	2.4	26.2	8.3	1.2	1.2	1.2	512	4	1400 160b 415 450 500	84		0013120014178
-Jesse & Ben's Sweet Potato Tallow House-Cut Fries	152	1.3	20.3	8.9	1.3	2.5	4.4	266	3		79		0860011417644
+Jesse & Ben's Sweet Potato Tallow House-Cut Fries	152	1.3	20.3	8.9	1.3	2.5	4.4	266	3		79		0860011417644	pc:6.6
 Kirkwood Chicken Fries	273	11.4	14.8	17	1.1		4	659	4	160b 450 500	100		4099100007886
 Andy Capp's Big hot fries	500	3.6	64.3	25	3.6	3.6	10.7	929	4	319 471 621	28		0026200471808
 Strong Roots Crispy Skinny Fries	202	2.4	34.5	4.8	0.7	3.6	0.4	125	2		84		0810012620840
 Harvest Basket Curly Fries	165	3	23.5	5.9	0.5	2.9	0.7	448	4	160c 450 551	100		20724733
 365 Everyday Value Steak cut french fries	143	2.4	26.2	3	1.2	3.6	0	30	1	330	84		0099482418847
-365 Whole Foods Market Organic Shoestring Cut Fries	153	2.4	26.2	5.4		7.1		54	1	330	84		0099482404970
+365 Whole Foods Market Organic Shoestring Cut Fries	153	2.4	26.2	5.4		7.1		54	1	330	84		0099482404970	piece:3
 Actual Veggies Sweet Potato Super Fries	192	4	17.2	17.2	2	2	2.5	263	3		99		0850020260775
 Alexia Waffle Cut Seasoned Fries	173	31	0	11.9			4.8	65	4	1400 330 415 500	84		0834183007033
 Chester's FRIES Flamin' Hot	536	7.1	64.3	28.6	0	3.6	3.6	1000	4	110 129 270 330 621 627 631	28		0028400710176
 Members mark Seasoned fries	179	2.4	25	7.1	0	1.2	1.8	476	4	1400 415 450 500	84		0193968509101
-Ore-Ida Classic Steak Fries	131	2.4	21.4	4.2	1.2	1.2	0.6	369	4	160b 450	84		0013120008009
-Arby's Seasoned Curly Fries	214	2.4	25	11.9	0.6	2.4	3	464	4	450	84		0043301370007
+Ore-Ida Classic Steak Fries	131	2.4	21.4	4.2	1.2	1.2	0.6	369	4	160b 450	84		0013120008009	piece:12
+Arby's Seasoned Curly Fries	214	2.4	25	11.9	0.6	2.4	3	464	4	450	84		0043301370007	cup:63
 Strong Roots Crispy Crinkle Fries	148	2.2	25.6	3.8	0.6	1.7	0.6	0	3		80		5391528181599
 Emporium Selection Cheese Fries Halloumi-Style Cheese Sticks	321	25	7.1	25	3.6	0	12.5	446	3				4099100225648
-Field Day Organic Crinkle Cut Fries	141	2.4	21.2	5.3	0	3.5	0.6	59			85		0042563606244
+Field Day Organic Crinkle Cut Fries	141	2.4	21.2	5.3	0	3.5	0.6	59			85		0042563606244	cup:85
 Grown In Idaho Super Crispy Hand Cut Style Fries	165	2.4	25	7.1	1.2	2.4	1.2	417	4	1400 160b 415 450 500	84		0043301611643
-Season's Choice Extra Crispy Restaurant Fries	188	3.5	30.6	7.1	0	2.4	0	447	4	1400 341 415 450 500	85		4061461174378
-Alexia Yukon Select Fries	141	2.4	24.7	3.5	1.2	2.4	0	235	3	330	85		0834183001024
+Season's Choice Extra Crispy Restaurant Fries	188	3.5	30.6	7.1	0	2.4	0	447	4	1400 341 415 450 500	85		4061461174378	fry:3
+Alexia Yukon Select Fries	141	2.4	24.7	3.5	1.2	2.4	0	235	3	330	85		0834183001024	fry:3.5
 Alexia Organic Yukon Select Fries With A Touch Of Sea Salt	143	2.4	21.4	4.8	0	3.6	0	242	3	330	84		0834183007026
 LambWeston Super crispy crinkle cut fries	179	2.4	25	8.3	1.2	2.4	2.4	393	4	1400 160b 415 450 500	84		0043301611674
-Great Value Sweet Potato Fries	154	2.4	28.6	6	7.1	3.6	0.6	190	4	1400 160b 415 450 500	84		0078742344430
-McCain Quick Cook Straight Cut Fries	224	2.4	31.8	9.4	0	2.4	0.6	459	4	160c 450 500	85		0072714009754
-Seasons Choice Crunchy Black bean Veggie Fries	179	4.8	23.8	7.1	2.4	6	0.6	393	-		84		4061463746597
-Walkers French Fries - Ready Salted	434	5	65	16	1.1	5	1.4	1000	4	160b 621	18		51000640
-Baton Rouge Sweet Fries	165	1.2	24.7	7.1	9.4	3.5	1.2	124	4	1400 415 450	85		0628456810037
-Co-Op Gold Straight Cut Fries	141	2.4	21.2	5.3	0	1.2	2.4	65	4	450	85		0057316214683
-Symphony Straight Cut French Fries	118	1.2	21.2	3.5	1.2	1.2	0.2	24	4	450	85		0055773531756
-Bâton Rouge Seasoned French Fries	249	2.8	31.8	12.5	0	2.8	2.1	720	-		85		0628456810020
+Great Value Sweet Potato Fries	154	2.4	28.6	6	7.1	3.6	0.6	190	4	1400 160b 415 450 500	84		0078742344430	piece:8.4
+McCain Quick Cook Straight Cut Fries	224	2.4	31.8	9.4	0	2.4	0.6	459	4	160c 450 500	85		0072714009754	plece:2.7
+Seasons Choice Crunchy Black bean Veggie Fries	179	4.8	23.8	7.1	2.4	6	0.6	393	-		84		4061463746597	fry:16.8
+Walkers French Fries - Ready Salted	434	5	65	16	1.1	5	1.4	1000	4	160b 621	18		51000640	bag:18
+Baton Rouge Sweet Fries	165	1.2	24.7	7.1	9.4	3.5	1.2	124	4	1400 415 450	85		0628456810037	piece:5.7
+Co-Op Gold Straight Cut Fries	141	2.4	21.2	5.3	0	1.2	2.4	65	4	450	85		0057316214683	piece:7.7
+Symphony Straight Cut French Fries	118	1.2	21.2	3.5	1.2	1.2	0.2	24	4	450	85		0055773531756	piece:4.5
+Bâton Rouge Seasoned French Fries	249	2.8	31.8	12.5	0	2.8	2.1	720	-		85		0628456810020	mg:85
 Oishi Potato Fries	500	7	63	23	0	2.2	0	700	4	170 319 471 621 627 631			4800194106016
 Frozen French Fries	141	3.5	23.5	3.5	1.2	2.4	0.6		-			1	00040037
-Great Value Seasoned lattice cut fries	141	2.4	24.7	4.1	0	2.4	0.5	188	-		85		0628915830743
-Cavendish Farms Crispy Skin-On Straight Cut Fries	165	2.4	25.9	5.9	0	2.4	0.6	306	-		85		0056210041340
+Great Value Seasoned lattice cut fries	141	2.4	24.7	4.1	0	2.4	0.5	188	-		85		0628915830743	piece:14.2
+Cavendish Farms Crispy Skin-On Straight Cut Fries	165	2.4	25.9	5.9	0	2.4	0.6	306	-		85		0056210041340	piece:3.9
 Cavendish Farms Flavour Crisp Spicy Cracked Pepper Straight Cut Fries	188	2.4	24.7	9.4	0	2.4	0.6	459	-		85		0056210254306
 McCain Bistro Style Savoury Fries	212	2	21	10	1	1.2	1.5	540	-		85		0055773004182
-President's Choice Polenta Fries	202	6	23.8	9.5	0	2.4	2.4	405	-		84		0060383061241
-Brets French Fries Sauce	520	6	56	32	2	4	3	480	-		50		3497917003953
+President's Choice Polenta Fries	202	6	23.8	9.5	0	2.4	2.4	405	-		84		0060383061241	piece:28
+Brets French Fries Sauce	520	6	56	32	2	4	3	480	-		50		3497917003953	chip:1.2
 Calbee Potato Fries Snack	583	4.4	51.7	40				217	-		18		4901330805708
-Cavendish Quick Crisp Slim Steak Cut Fries	188	2.4	27.1	8.2	0	2.4	0.6	353	-		85		0056210972101
-Compliments Crinkle Cut Fries	118	2.4	22.4	2.9	0	2.4	0.4	271	-		85		0055742575903
-Farm Boy Crinkle Cut French Fries	167	2.4	26.2	6	1.2	2.4	1.8	333	-		84		0808912023434
-McCain Beer Battered Fries	176	2.4	23.5	9.4	1.2	1.2	1.2	341	-		85		0055773005202
-McCain Masala Frites - Masala Fries	165	2.4	24.7	8.2	1.2	2.4	2.9	376	-		85		0055773005882
-Pringles Chili Cheese Fries Chips	520	4	60	30	2	2	9	840	-		50		0064100148246
-Tallow & Fries Beef Tallow Fries	153	2.4	18.8	7.1	1.2	1.2	3.5	294	-		85		0990312673057
+Cavendish Quick Crisp Slim Steak Cut Fries	188	2.4	27.1	8.2	0	2.4	0.6	353	-		85		0056210972101	piece:5.7
+Compliments Crinkle Cut Fries	118	2.4	22.4	2.9	0	2.4	0.4	271	-		85		0055742575903	piece:8.5
+Farm Boy Crinkle Cut French Fries	167	2.4	26.2	6	1.2	2.4	1.8	333	-		84		0808912023434	piece:6
+McCain Beer Battered Fries	176	2.4	23.5	9.4	1.2	1.2	1.2	341	-		85		0055773005202	morceaux:4
+McCain Masala Frites - Masala Fries	165	2.4	24.7	8.2	1.2	2.4	2.9	376	-		85		0055773005882	morceaux:4
+Pringles Chili Cheese Fries Chips	520	4	60	30	2	2	9	840	-		50		0064100148246	chip:2
+Tallow & Fries Beef Tallow Fries	153	2.4	18.8	7.1	1.2	1.2	3.5	294	-		85		0990312673057	morceaux:5
 Chicken fries	235	10.3	20.6	13.2	1.5	1.5	1.5	471	-				0069299126853
 Lidl Halloumi fries	311	14.9	18.5	19.5	2.2	1	8.7	824	4	202 339 461			4056489383550
 Walkers French fries	434	5	65	16	1		1	800	4	160b 621			5012005290107
 Burger King French Fries (Large)	228	3.2	31.6	10	0		1.7	339	4	1400 415 450 500	190		2000000129217
-Actual Veggies Sweet Potato Fries	245	4.3	17	17	2.1	2.1	2.7	266	4		94		0850020260652
-365 Whole Foods Market Crinkle Cut Sweet Potato Fries	143	1.2	23.8	5.4	10.7	3.6	0	131	4	1400 415	84		0099482442941
+Actual Veggies Sweet Potato Fries	245	4.3	17	17	2.1	2.1	2.7	266	4		94		0850020260652	fry:11.8
+365 Whole Foods Market Crinkle Cut Sweet Potato Fries	143	1.2	23.8	5.4	10.7	3.6	0	131	4	1400 415	84		0099482442941	piece:7
 Gourmet Basics Honey BBQ Smart Fries	393	3.6	71.4	10.7	7.1	3.6	0	1107	4	330			0853762002047
-Lamb Weston Super Crispy Shoestring Fries	176	3.6	27.4	7.1	1.2	2.4	1.8	357	4	1400 160b 415 450 500	84		0043301611711
-Publix Sweet potato fries	165	1.2	27.1	5.9	8.2	1.2	0.6	200	-		85		0041415073531
+Lamb Weston Super Crispy Shoestring Fries	176	3.6	27.4	7.1	1.2	2.4	1.8	357	4	1400 160b 415 450 500	84		0043301611711	piece:2.8
+Publix Sweet potato fries	165	1.2	27.1	5.9	8.2	1.2	0.6	200	-		85		0041415073531	piece:7.1
 Season’s Choice Extra Crispy Straight Cut Fries	165	2.4	24.7	7.1	0	2.4	0.6	506	4	341 412 450 500	85		4061462931222
 Tropicland Sweet Potato Extra Crispy Fries	160	1	25	5	9	2	0.7	270	4	1400 160c 415 450 500	100		0740881212191
 Green Giant Veggie Fries	212	5.5	31.8	11.1	1.4	2.8	2.1	498	4	1400 401 412 415 450 461 500	85		0190569304517
 H-E-B Battered French Fries Sweet Potato	141	1.2	24.7	3.5	8.2	3.5	0	200	-		85		0041220892167
 Kinder Crispy fries	179	2.4	25	7.1	0	2.4	1.8	429			84		0755795740012
-Organic Roots Sweet Potato Fries	153	2.4	22.4	5.3	9.4	3.5	0.6	53	3	500	85		0840055101020
-Roots Crinkle Cut Fries	141	2.4	22.4	5.3	0	2.4	0.6	12			85		0840055101600
+Organic Roots Sweet Potato Fries	153	2.4	22.4	5.3	9.4	3.5	0.6	53	3	500	85		0840055101020	fry:5.7
+Roots Crinkle Cut Fries	141	2.4	22.4	5.3	0	2.4	0.6	12			85		0840055101600	piece:5.7
 Alexia Rosemary Fries	143	2.4	25.9	3.5	1.2	2.4	0.6	423	4	1400 330 415	85		0834183100246
-Checkers Rally's Famous Seasoned Fries	167	2.4	25	6	1.2	2.4	1.2	464	4	160b 450 500 621	84		0043301611315
-McCain Waffle Fries	212	2.4	27.1	10.6	0	2.4	1.2	447	4	160c 450 500	85		0072714009723
+Checkers Rally's Famous Seasoned Fries	167	2.4	25	6	1.2	2.4	1.2	464	4	160b 450 500 621	84		0043301611315	pc:4.9
+McCain Waffle Fries	212	2.4	27.1	10.6	0	2.4	1.2	447	4	160c 450 500	85		0072714009723	piece:8.5
 Alexia Organic Sweet Potato Fries	131	1.2	21.4	4.8	9.5	3.6	0.6	131	4	415 575	84		0834183100086
 Andy Capp's Fire Fries	500	3.6	64.3	25			10.7		4	110 129 262 319 330 621 627 631	28		0026200471389
-Frito Lay Ranch Chester's Fries	536	7.1	60.7	28.6	3.6		3.6	500	4	262 621 627 631	28		0028400734516
+Frito Lay Ranch Chester's Fries	536	7.1	60.7	28.6	3.6		3.6	500	4	262 621 627 631	28		0028400734516	piece:1.1
 Brim's Hot Fries	571	42.9	7.1	42.9	0	0	17.9	3000	-		14		0028293000828
-McCain GARLIC & HERB Crinkle Fries	165	2.4	24.7	7.1	1.2	2.4	1.2	341	-		85		0072714009709
+McCain GARLIC & HERB Crinkle Fries	165	2.4	24.7	7.1	1.2	2.4	1.2	341	-		85		0072714009709	fry:4.7
 Four Seasons Curly Fries	254	3.8	39.4	8.5	0.4	2.2	1.5	264	-				4061464514065
 Heirloom Pipcorn Snacks Fries—Fiery Cheddar	494	7	52.9	28.2	3.5		3.5	988	-		28		0850059885147
 Tesco French Fries	249	4.2	41.2	6.7	0.3	3.8	0.7	197	4	1400	100		5057545715963
@@ -109,12 +109,12 @@ Harvest Basket SALT & PEPPER FRIES CRISPY & SEASON	229	3.4	35.6	7.3	0.6	4.1	0.9	
 Asda Sweet potato fries	175	3	30.5	5.5	16	4.5	0.6	176	4	160c	175		5054781734895
 Sainsbury's Sweet Potato Fries	220	1.7	28.7	9.7	14	2.6	1	312	4	160c	170		00523547
 Strong Foods Oven Baked Sweet Potato Fries	192	2.8	27.5	6.9	16.2	5.4	0.6	112	4	160c	80		5391528181124
-Walkers Salt & Vinegar French Fries	439	5	66.1	16.1	1.1	5	1.7	911	4	160b 296 330 621 635	18		51000636
+Walkers Salt & Vinegar French Fries	439	5	66.1	16.1	1.1	5	1.7	911	4	160b 296 330 621 635	18		51000636	pack:18
 Tesco Skin-On Fries	174	2.9	27.9	4.8	0.7	3.5	0.4	160	4		100		5059512742965
 FrieslandCampina Chocomel	87	3.3	12	2.7	12		1.8	52	4	407	100		8712800143772
-the Birds Eye Waffle Fries waffiy versatile golden	175	2.8	27	6.2	1.7	1.8	0.9	1	4	1400 500	125		5000116128976
+the Birds Eye Waffle Fries waffiy versatile golden	175	2.8	27	6.2	1.7	1.8	0.9	1	4	1400 500	125		5000116128976	pack:500
 Four Seasons Super Crispy French Fries	245	3.5	39	7.5	0.2	3.9	0.9	342	4	1400 500	100		4069365111598
-Walkers french fries Cheese & Onion	444	5.6	66.7	16.7	2.2	3.3	1.1	544	4	160b 160c 621	18		51000638
+Walkers french fries Cheese & Onion	444	5.6	66.7	16.7	2.2	3.3	1.1	544	4	160b 160c 621	18		51000638	pack:18
 Marks & Spencers Sweet potato fries	163	1.2	23.1	6.4	13.3	3.9	0.5	228	4	160c	100		00841955
 Leon Waffle Fries	242	3.6	38.4	7.5	0.7	3.4	0.9	395	3		140		5060699971062
 Asda Crispy Skin-On Fries	173	2.9	28	4.8	0.7	3.5	0.4	157	4		125		5057172606085
@@ -126,84 +126,84 @@ McCain Crispy Sweet Potato Fries	117	1.3	17	4.4	7.9	2.7	0.7	149	4	100 1400 160 4
 Bokados Prispas Marinated french fries	460	3	55	25	0	2	10	1790	4	110 129 132 330 552 621			0730399022955
 Aldi Steak Fries Thick Cut French Fried Potatoes	143	2.4	22.6	4.2	0		0	310	3				4099100055900
 Four Seasons Salt & Pepper Fries	171	3.1	29.3	3.9	0	3.2	0.4	338	4	100 1400 160c 415 450 500	100		4088600396682
-Great Value Fully Cooked Homestyle Chicken Fries	233	14.4	16.7	12.2	1.1	1.1	2.8	822	4	336 500	90		0078742021317
-Jesse & Ben's Rosemary Garlic House-Cut Fries	152	1.3	19	7.6	1.3	1.3	0.6	241	3		79		0860011417613
-Lamb weston Super crispy steak cut fries	131	2.4	21.4	4.2	1.2	2.4	1.2	393	4	1400 160b 415 450 500	84		0043301611698
-Lian Hwa Foods Cadina Crispy Fries Salted Flavor	567	6.7	53.3	36.7	1.7	5	16.7	225	4	621	60		4710022047131
+Great Value Fully Cooked Homestyle Chicken Fries	233	14.4	16.7	12.2	1.1	1.1	2.8	822	4	336 500	90		0078742021317	piece:11.2
+Jesse & Ben's Rosemary Garlic House-Cut Fries	152	1.3	19	7.6	1.3	1.3	0.6	241	3		79		0860011417613	pc:3.3
+Lamb weston Super crispy steak cut fries	131	2.4	21.4	4.2	1.2	2.4	1.2	393	4	1400 160b 415 450 500	84		0043301611698	pc:8.4
+Lian Hwa Foods Cadina Crispy Fries Salted Flavor	567	6.7	53.3	36.7	1.7	5	16.7	225	4	621	60		4710022047131	package:60
 McCain Quick cook french fries	224	2.4	31.8	9.4	0		0.6	459	4	160c 450 500			0072714006630
 Morrisons Skin on fries	166	3	28	3.9	0.4	3.3	0.3	120	4	100 415 450 500	100		5010251920946
 Season's Choice Veggie eggplant fries	200	2.4	24.7	10.6	2.4	2.4	4.7	329	4	160b	85		4099100059434
-Seasoned Choice Extra Crispy Waffle Fries	200	3.5	28.2	8.2	0	2.4	0.6	400	4	341 412 450 500	85		4061461121556
+Seasoned Choice Extra Crispy Waffle Fries	200	3.5	28.2	8.2	0	2.4	0.6	400	4	341 412 450 500	85		4061461121556	piece:8.5
 Season’s choice Seasoned fries	155	2.4	23.8	6	0	2.4	1.8	393	4	160c 450 500	84		4061462224379
 Tyson Crispy Chicken Fries	303	13.5	18	18	0	1.1	3.9	674	4	160c 341 401 450 500 541 627 631	89		0023700060211
 Walkers Worcester Sauce French Fries	442	5.6	66.7	16.7			1.1	522	4	160b 160c 330 621	18		51000642
-Actual Veggies Fries	222	4	29.3	9.1	2	3	1.5	354	3		99		0850020260751
+Actual Veggies Fries	222	4	29.3	9.1	2	3	1.5	354	3		99		0850020260751	fry:11
 Alexia Sweet Potato Crinkle Cut Fries	190	2.4	26.2	6	9.5	2.4	0	310	4	1400 415	84		0834183007156
 Andy Capp's BBQ Fries	500	3.6	67.9	25	7.1	3.6	10.7	607	4	160c 319 330	28		0026200471358
 Great Value Shoestring Fries	143	2.4	22.6	11.9	1.2	2.4	3	333	4	450	84		0078742073781
-Kroger Crinkle Cut Sweet Potato Fries	176	1.2	28.2	7.1	8.2	1.2	1.2	188	4	1400 415 450 500	85		0011110885708
-Nathan's Jumbo Crinkle Cut French Fries	119	2.4	20.2	3.6	1.2	2.4	1.2	24	4	450	84		0043301305191
-Pringles Chili Cheese Fries	536	3.6	60.7	32.1	3.6	3.6	8.9	857			28		0038000279201
+Kroger Crinkle Cut Sweet Potato Fries	176	1.2	28.2	7.1	8.2	1.2	1.2	188	4	1400 415 450 500	85		0011110885708	plece:7.1
+Nathan's Jumbo Crinkle Cut French Fries	119	2.4	20.2	3.6	1.2	2.4	1.2	24	4	450	84		0043301305191	piece:6
+Pringles Chili Cheese Fries	536	3.6	60.7	32.1	3.6	3.6	8.9	857			28		0038000279201	chip:2
 Snyder's-Lance Hot Fries Corn And Potato Snack	500	7.1	67.9	21.4	0	3.6	0	821	4	621	28		0021900982166
 Spudsy Hot Fries	500	3.6	67.9	25	0	3.6	6.4	2806	4	160b 160c 270 327 330 414	28		0850005256489
-Trader Joe's Carnival Fun Cake Fries	327	1.8	47.3	14.5	23.6		3.6	236	4	330 412 450 471 500	55		00808934
-Trader Joe's Root Vegetable fries	59	1.2	15.3	0	9.4	3.5	0	82	1		85		00663236
-Aldi Steak Fries	129	2.4	24.7	2.4	0	2.4	0	129	4	450	85		4061462456237
-Aldi Sweet Potato Fries	176	2.4	27.1	7.1	12.9	3.5	0.6	47	4	1400 160c 415 500	85		4069365422267
+Trader Joe's Carnival Fun Cake Fries	327	1.8	47.3	14.5	23.6		3.6	236	4	330 412 450 471 500	55		00808934	piece:5
+Trader Joe's Root Vegetable fries	59	1.2	15.3	0	9.4	3.5	0	82	1		85		00663236	cup frozen:113.3
+Aldi Steak Fries	129	2.4	24.7	2.4	0	2.4	0	129	4	450	85		4061462456237	piece:8.5
+Aldi Sweet Potato Fries	176	2.4	27.1	7.1	12.9	3.5	0.6	47	4	1400 160c 415 500	85		4069365422267	piece:5.7
 M&S Food Hash Brown Fries	192	1.4	19.7	11.3	0.6	2.8	1.5	1	3		175		29488698
-365 Whole Foods Market Straight Cut Fries No Salt Added	122	2.4	23.2	2.4	0	2.4	0	12	4	450	82		0099482511593
+365 Whole Foods Market Straight Cut Fries No Salt Added	122	2.4	23.2	2.4	0	2.4	0	12	4	450	82		0099482511593	piece:6.3
 Field Day Organic Shoe String Fries	153	2.4	24.7	4.7	0	2.4		29	-		85		0042563606251
 Gourmet Basics Smart Fries - Classic Sea Salt	110	1	20	2.5	0	1	0	210	3		28		0853762002498
-Hill Country Fare Crinkle cut fries	119	2.4	19	3.6	1.2	2.4	1.2	333	4	150 160b 450	84		0041220050345
+Hill Country Fare Crinkle cut fries	119	2.4	19	3.6	1.2	2.4	1.2	333	4	150 160b 450	84		0041220050345	piece:9.3
 Jesse & Ben's Tallow & Sea Salt House-Cut Fries	165	1.3	20.3	8.9	1.3	1.3	4.4	266	3		79		0860011417620
 Kroger Seasoned Spiral Fries French Fried Potatoes	176	2.4	23.5	9.4	1.2	2.4	1.2	306	4	160c	85		0011110055804
 McCain Crinkle Fries	259	2.4	32.9	12.9	0	2.4	1.2	541	4	160c 450 500			0072714006623
-McCain Seasoned crinkle potato fries	131	2.4	16.7	5.4	1.2	1.2	1.2	345	4	160b 450 500	84		0072714016356
+McCain Seasoned crinkle potato fries	131	2.4	16.7	5.4	1.2	1.2	1.2	345	4	160b 450 500	84		0072714016356	piece:7
 McCain Sweet potato fries	176	1.2	28.2	7.1	8.2	1.2	1.2	188	4	450 500			0072714051333
 Member's Mark Southern Style Waffle Fries	167	2.4	25	6	1.2	2.4	1.8	333	4	450	84		0193968009649
 Ore-Ida Crispy Straight-Cut Fries	141	2.4	22.6	4.8	1.2	1.2	0.6	369	4	160b 450	84		0013120002588
-Roots Sweet Potato Fries	153	1.2	23.5	5.9	8.2	4.7	1.2	118	4	1400 450 500	85		0840055101044
+Roots Sweet Potato Fries	153	1.2	23.5	5.9	8.2	4.7	1.2	118	4	1400 450 500	85		0840055101044	piece:6.1
 Stop & Shop Seasoned Fries French Fried Potatoes	165	2.4	23.5	8.2	1.1		1.2	282	4	160c 450 500			0688267006623
 Dr. Praeger's Sensible Foods Cauliflower Veggie Fries	179	3.6	19	9.5	2.8	6	0.6	393	4		84		0080868193151
 McCain Seasoned Waffle Fries	188	2.4	22.4	11.8	1.2	2.4	1.8	247	4	160b 450 500	85		0072714006333
 Mccain Classic Fries	141	1.2	23.5	5.3	1.2	1.2	0.6	553	4	160c 450 500	85		0072714036507
-Meijer Steak fries french fried potatoes	131	2.4	21.4	3.6	1.2	2.4	1.2	333	4	150 160b 450	84		0708820306974
+Meijer Steak fries french fried potatoes	131	2.4	21.4	3.6	1.2	2.4	1.2	333	4	150 160b 450	84		0708820306974	piece:12
 Ore-Ida Crispy Waffle Fries	179	2.4	26.2	8.3	0	1.2	1.2	393	4	1400 160b 415 450 500	84		0013120011764
-Red Robin Seasoned Steak Fries	129	2.4	21.4	3	1.2	2.4	0.6	464	4	1400 160b 160c 415 450 500	84		0043301611117
+Red Robin Seasoned Steak Fries	129	2.4	21.4	3	1.2	2.4	0.6	464	4	1400 160b 160c 415 450 500	84		0043301611117	piece:8.4
 Tom’s Bacon Cheddar Fries	536	7.1	57.1	32.1	3.6	3.6	1.8	786	4	621 627 631	28		0021900982173
-Whole Foods Market Steak Cut Fries	129	2.4	23.5	3.5	0	7	0	47			85		0099482508685
+Whole Foods Market Steak Cut Fries	129	2.4	23.5	3.5	0	7	0	47			85		0099482508685	piece:9.4
 Yummy Chicken breast fries	223	12.8	19.1	10.6	0		1.6	351	4	412			0064563223382
 Banquet Chicken Nuggets & Fries	190	8	23.4	7.3	0.7	2.9	1.1	336	4	341 412 450 452 500	137		0031000007089
-Heirloom Snacks Pipcorn Fries Real Cheddar	500	10.7	53.6	28.6	7.1	3.6	5.4	1000	4	160c 270 330	28		0850012337980
+Heirloom Snacks Pipcorn Fries Real Cheddar	500	10.7	53.6	28.6	7.1	3.6	5.4	1000	4	160c 270 330	28		0850012337980	piece:1
 Pipcorn Fries Fiery Cheddar	500	7.1	53.6	28.6	3.6	3.6	3.6	1000	4	270 330	28		0850059885000
 Roots Classic Cut Fries	141	2.4	22.4	5.3			0.6	12	3		85		0840055101624
-Tyson Any'tizers homestyle chicken fries	256	15.6	15.6	14.4	0	0	3.3	600	4	160c 341 401 450 500 541 627 631	90		0023700028846
+Tyson Any'tizers homestyle chicken fries	256	15.6	15.6	14.4	0	0	3.3	600	4	160c 341 401 450 500 541 627 631	90		0023700028846	piece:12.9
 Cascadian Farm French Fries	129	2.4	20	5.3	1.2	2.4	0	12		330	85		0021908500263
-Fresh Produce Raw Sweet Potato Fries	82	1.2	20	0	4.7	3.5	0	59	1		85		0087738172100
+Fresh Produce Raw Sweet Potato Fries	82	1.2	20	0	4.7	3.5	0	59	1		85		0087738172100	piece:9.4
 Psst Shoestring french fries	179	2.4	22.6	8.3	1.2	2.4	2.4	48	4	450	84		0011110819079
-The Gourmet Collection Roast Vegetables & Fries Spice Blend	0	0	0	0	0		0	12500	3		1		0092719363712
+The Gourmet Collection Roast Vegetables & Fries Spice Blend	0	0	0	0	0		0	12500	3		1		0092719363712	tbsp:4
 The Smart Gourmet Snack Sweet Jalapeno Smart Fries	393	3.6	71.4	10.7	7.1	3.6	0	929	4		28		0853762002115
-Alexia Sweet Potato Fries With Sea Salt	179	2.4	27.4	6	8.3	2.4	0.6	393	4	1400 415	84		0834183001215
-Checkers Rally's Sweet Potato Seasoned Fries	167	1.2	26.2	6	10.7	3.6	0.6	274	4	1400 415 450 621	84		0043301612022
+Alexia Sweet Potato Fries With Sea Salt	179	2.4	27.4	6	8.3	2.4	0.6	393	4	1400 415	84		0834183001215	piece:6
+Checkers Rally's Sweet Potato Seasoned Fries	167	1.2	26.2	6	10.7	3.6	0.6	274	4	1400 415 450 621	84		0043301612022	piece:3.4
 Chester's fries Flamin'hot	150	2	17	8	1	3.6	1	1120	4	110 129 270 330 621 627 631	28		0028400437745
-Kroger French Fries	118	1.2	20	4.1	1.2	1.2	0	412	4	150c 160b 450	85		0011110875280
-Kroger chicken fries	247	13.5	16.9	14.6	1.1	1.1	2.8	427	4	160b 450 500	89		0011110136213
+Kroger French Fries	118	1.2	20	4.1	1.2	1.2	0	412	4	150c 160b 450	85		0011110875280	piece:5.7
+Kroger chicken fries	247	13.5	16.9	14.6	1.1	1.1	2.8	427	4	160b 450 500	89		0011110136213	fry:11.1
 Lemweston Super Crispy Waffle Fries	143	1.2	19	7.1	1.2	1	1.8	357	4	160b 450	84		0043301611872
 McCain Quick Cook Waffle Fries	212	2.4	27.1	10.6	0		1.2	447	4	450			0072714006791
 Sonic Frozen French fries	179	2.4	27.4	7.1	0.6	2.4			4	1400 160b 415 450 500	84		0043301612046
-365 Whole Foods Market Organic Straight Cut Fries	143	2.4	25	3.6	1.2	2.4	0	48	-		84		0099482508678
+365 Whole Foods Market Organic Straight Cut Fries	143	2.4	25	3.6	1.2	2.4	0	48	-		84		0099482508678	piece:5.2
 Chester's Ranch Fries	150	2	17	8	1		1		4	102 129 133 262 621 627 631	28		0028400734578
 French fries	129	2.4	21.2	3.5	0.5	2.4	1.8	41	-		85		8710449916566
 Haldiram's Nut Cracker Spicy Coated Fries Peanuts	629	22.9	20	51.4	2.9	8.6	11.4	857	-				8904063253255
 Market Pantry Sweet potato fries	165	1.2	27.1	5.9	8.2	1.2	0.6	200	-				0085239121894
-McCain Fries	141	2.4	22.4	5.9	0	1.2	0	306	-		85		0055773077315
+McCain Fries	141	2.4	22.4	5.9	0	1.2	0	306	-		85		0055773077315	piece:5
 McCain Shoestring Fries	141	1.2	20	5.9	1.2	3.5	0.6	412	4	150c 160b	85		0072714005503
 Ore-Ida Golden fries french fried potatoes	143	2.4	22.6	4.8		1.2	0.6	369	4	450	84		0013120002786
 Signature Select Classic julienne fries sweet potato, classic	143	1.2	25	3.6	8.3	3.6	0	202	4	1400 160b 415 450 500	84		0021130092291
-Sprouts Shoe string fries	155	2.4	25	4.2	1.2	2.4	0.7	12	-		84		0646670511134
+Sprouts Shoe string fries	155	2.4	25	4.2	1.2	2.4	0.7	12	-		84		0646670511134	piece:2.3
 Spudz seasoned fries	120	1	14	7					-				0860003779309
 Strong Roots Proper Fries	167	2.4	33.3	3.6		3.6	0.4	42	-		84		0810012620826
-Winco Organic Steak Fries	143	2.4	26.2	3	1.2	2.4	0	30	-		84		0646670511127
+Winco Organic Steak Fries	143	2.4	26.2	3	1.2	2.4	0	30	-		84		0646670511127	piece:8.4
 Cascadian Farm Organic Crinkle Cut French Fries	118	2.4	21.2	2.9	1.2	1.2	0	0			85		0021908501970
 Coop Fries Noodles	181	2.8	26	6.8	2.4	1.9	0.6	279	-				7627535911811
 Lidl Crispy Skin On Fries	232	3.3	35.9	7.4	0.5	4.1	0.9	307	-				4335619009677
@@ -212,41 +212,41 @@ dr. Praeger's Cauliflower Broccoli Veggie Fries	179	3.6	19	9.5	2.4	6	0.6	393			8
 Essential Everyday Classic fries french fried potatoes	129	2.4	23.5	2.4		2.4		141	4		85		0041303002339
 McCain Crinkle Cut Potatoes Fries	141	2.4	23.5	4.1	0	2.4	0.6	306	4	150 160b	85		0072714070471
 Meijer Potato Fries	200	2.4	26.2	6	1.2	2.4	1.8	333	4	150 160b 450	84		0708820305946
-Ore-ida Country style french fries seasoned potatoes with skins	141	2.4	22.3	5.3	1.2	1.2	0.6	400	4	450	85		0013120014611
+Ore-ida Country style french fries seasoned potatoes with skins	141	2.4	22.3	5.3	1.2	1.2	0.6	400	4	450	85		0013120014611	huh:28.3
 Peas Of Mind Veggie wedgies baked cauliflower fries	123	3.5	26.3	0	1.8	3.5	0	123	4	341 450 500	57		0850242001118
-Sprouts Farmers Market Straight Cut Sweet Potato Fries	153	2	19	5	7	4	1	100	4	1400 450 500	85		0646670524929
-Yummy Gluten Free Chicken Fries	258	11.2	21.3	14.6	0	0	2.8	371			89		0064563683490
+Sprouts Farmers Market Straight Cut Sweet Potato Fries	153	2	19	5	7	4	1	100	4	1400 450 500	85		0646670524929	piece:6.1
+Yummy Gluten Free Chicken Fries	258	11.2	21.3	14.6	0	0	2.8	371			89		0064563683490	piece:17.8
 Crinkle fries	167	1.2	25	7.1	0	1.2	1.2	488	4	1400 150c 160a 415 450			0071179044195
 Good Health Organic Baked Cheese Fries	500	7.1	53.6	28.6	3.6		3.6	857	-				0755355054047
 Sweet potato fries	165	2.4	22.4	7.1	8.2	3.5	1.2	88	4	1400 415 450 500			0740881212030
-Tropic Land Organic Sweet Potato Fries	165	1.2	24.7	7.1	9.4	2.4	1.2	271	-		85		0740881212016
+Tropic Land Organic Sweet Potato Fries	165	1.2	24.7	7.1	9.4	2.4	1.2	271	-		85		0740881212016	piece:5.7
 Wellsley Farms Straight Cut Fries	129	2.4	23.5	2.4	0	2.4	0	176	-				0888670081105
 Birds Eye Crinkle Cut Zucchini Fries	165	2.4	21.2	8.2	1.2		1.2	482	-				0014500019806
-Checkers Seasoned fries	167	2.4	25	6	1.2	2.4	1.2	464	-		84		0043301611858
-Coop Halloumi Fries	283	11	25	15	2.5	2	6.3	504	-		28		5000129391909
+Checkers Seasoned fries	167	2.4	25	6	1.2	2.4	1.2	464	-		84		0043301611858	piece:4.9
+Coop Halloumi Fries	283	11	25	15	2.5	2	6.3	504	-		28		5000129391909	halloumi fry:28.5
 Crinkle cut potato fries	141	2.4	20	5.3	2.4	2.4	2.9	135	-				0755440010781
 El Sabroso Hot fries	500	7.1	57.1	25	1.8	1.8	1.8	1070	-		28		0078907401466
 Great Value Regular Cut Fries	392	0	94.9	1.3	69.6		1.3	0	-		16		75068318
 Les Fermes Cavendish Farms Waffle Fries	200	3.5	28.2	8.2	0	2.4	0.6	400	-		85		0056210417602
 Lidl Crinkle cut french fries	131	2.4	22.6	4.2	0	2.4	0.6	214	-				4056489157038
-Market Pantry Crispy Crinkle Cut Fries French Fried Potatoes	131	2.4	21.4	3.6	0	2.4	1.2	333	-		84		0085239518069
+Market Pantry Crispy Crinkle Cut Fries French Fried Potatoes	131	2.4	21.4	3.6	0	2.4	1.2	333	-		84		0085239518069	piece:7.6
 McCain Illusion Thin Coated Skin On Fries	129	1.7	23	4.3	0.8	1.7	0.3	373	-				0055773003253
 Mcennedy Sweet Potato Fries	156	1	20.4	7	9.1	3.5	0.5	197	-		200		4335619382022
-Mixed root vegetable fries	162	2.5	17.5	8.8	8.8	5	6.2	162	4	1400 415 461 500	80		0810012620086
-R House Sweet Potato Fries	153	2.4	20	7.1	10.6	3.5	1.2	65	-		85		0628514003180
-Seasons Choice Seasoned Fries Restyled Fried by Potatoes	153	2.4	24.7	5.3	0	1.2	0	388	-		85		4061462222931
-Tgi fridays Clrinkle Chili Cheese Fries	500	7.1	57.1	25	3.6	3.6	3.6	893	-		28		0720495260542
-Yummy Hot Chicken Breast Fries	237	11.8	17.2	12.9	1.1	1.1	2.1	527	-		93		0064563223368
+Mixed root vegetable fries	162	2.5	17.5	8.8	8.8	5	6.2	162	4	1400 415 461 500	80		0810012620086	cup:80
+R House Sweet Potato Fries	153	2.4	20	7.1	10.6	3.5	1.2	65	-		85		0628514003180	plece:5.7
+Seasons Choice Seasoned Fries Restyled Fried by Potatoes	153	2.4	24.7	5.3	0	1.2	0	388	-		85		4061462222931	piece:6.1
+Tgi fridays Clrinkle Chili Cheese Fries	500	7.1	57.1	25	3.6	3.6	3.6	893	-		28		0720495260542	fry:1.4
+Yummy Hot Chicken Breast Fries	237	11.8	17.2	12.9	1.1	1.1	2.1	527	-		93		0064563223368	piece:18.6
 Zabiha halal Chicken fries	242	12.9	21	11.3	0	1.6	2.4	435	-		62		0067714007930
 Cadina Crispy Fries Snacks	575	5	52.5	37.5	2.5	2.5	17.5	163	-		40		4710022067597
-Cavendish fries	165	2.4	25.9	5.9	0	2.4	0.6	306	-		85		0056210372543
-Crav’n Seasoned Waffle Cut Fries	165	2.4	23.5	7.1	1.2	2.4	1.2	447	-		85		0036800006058
-Hill Country Fare Steak Fries	107	2.4	19	2.4	1.2	2.4	0.6	333	-		84		0041220797592
-Kroger Crinkle cut potato fries	143	2.4	23.8	3.6	1.2	2.4		48	-		84		0011110852687
+Cavendish fries	165	2.4	25.9	5.9	0	2.4	0.6	306	-		85		0056210372543	morceaux:3.9
+Crav’n Seasoned Waffle Cut Fries	165	2.4	23.5	7.1	1.2	2.4	1.2	447	-		85		0036800006058	plece:8.5
+Hill Country Fare Steak Fries	107	2.4	19	2.4	1.2	2.4	0.6	333	-		84		0041220797592	piece:12
+Kroger Crinkle cut potato fries	143	2.4	23.8	3.6	1.2	2.4		48	-		84		0011110852687	piece:8.4
 McCain SPICY Straight Cut Fries	141	2.4	23.5	5.3	1.2	2.4	0.6	353	-		85		0072714009693
 Seven Select Fiery Hot Puff Fries	536	3.6	60.7	28.6	3.6		3.6	893	-		28		0052548603205
 Spudsy Cheese Fries	500	3.6	67.9	25	0	3.6	3.6	821	-		28		0850005256977
-Tyson Chicken Fries	301	13.3	16.9	20.5	1.2	0	4.2	566	-		83		0023700061621
+Tyson Chicken Fries	301	13.3	16.9	20.5	1.2	0	4.2	566	-		83		0023700061621	piece:13.8
 Wegmans Tuscan Herb Fries	188	2.4	31.8	5.3	2.4	2.4		200	-		85		0077890564363
 You Need This Fries Hot Cheddar	524	4.8	66.7	23.8	0		0	762	-		21		0810571032245
 Breaded Chicken Fries	230	14.8	14.8	12.5	1.1	0	2.3	773	-				0810038683058
@@ -254,7 +254,7 @@ Crinkle Cut Fries	129	2.4	23.5	4.1	0	2.4	0	141	-				0051933203402
 Rosemary garlic fries	141	1.2	16.5	8.2	1.2	1.2	1.2	247	-				0860003779316
 Steak Fries	88	2.2	19.8	0	1.1	2.2	0	0	-				0629066036688
 Sweet Potato Fries - Albert Bartlett	180	1.4	25.3	7.3	12	4.5	0.7		-		150		5060110485536
-Tesco Crispy Sweet Potato Fries	239	2.9	24.2	13.6	11.2	4.3	1	510	4	100 160c 450 500	100		03280607
+Tesco Crispy Sweet Potato Fries	239	2.9	24.2	13.6	11.2	4.3	1	510	4	100 160c 450 500	100		03280607	pack:303
 Four Seasons Aldi Salt & Pepper Grill Fries	285	4.6	33.7	13.7	0.7	4.6	0.8	604	4	450	100		4061463008817
 McCain Flavour Maker Fries Smokey BBQ	300	4.6	42	12	0.5	3.9	1.3	480	4	100 160c 330			5010228005836
 Sainsbury's French Fries	215	3.1	36	5.8	0.4	3.3	1.8	51	4				01802016
@@ -266,40 +266,40 @@ Sainsbury's Extra Crispy French Fries	260	3.2	43	7.6	0.5	3.2	1	436	-		140		00455
 Chef Select Halloumi Style Fries	358	9.7	24.8	24.2	3	3	10.9	455	-		16		4056489901167
 Itsu Vegetable Tempura Fries	181	1.7	17.1	11.2	6.7	3.3	2.2		-		88		5060960662064
 McCain S+P fries	191	2.3	26	7.8	0.5	0.5	0.9	1	-		100		5010228006895
-Snackrite Crispy Fries 4x Salt & Vinegar 4x Ready Salted 4x Cheese & Onion	467	4.1	63.3	20.9	1.1	3	1.8	669	-		15		4061462045233
+Snackrite Crispy Fries 4x Salt & Vinegar 4x Ready Salted 4x Cheese & Onion	467	4.1	63.3	20.9	1.1	3	1.8	669	-		15		4061462045233	bag:15
 Waitrose Sweet Potato Fries	246	2.5	30.9	11.8	11.2	3.1	0.9	0	-		100		5063210010103
 Lamb Weston Private Reserve Fries 3/8"	141	3.4	20	4.8	0.5	1.9	0.6	220	3				8711571049146
 Lamb Weston Connoisseur Fries	138	2.6	20	4.7	0.2	1.7	0.6	276	3				8711571051491
 Asda Seasoned Curly Fries	183	3.2	34	8.6	0.5	3.1	1	225	4	160c 450	125		5050854989889
 French fries 6 pack	523	1.2	54.1	30	0.6	3.1	12.6	478			18		9310988009140
-M&S Food Bhaji Battered Fries	155	3.9	20	6	1.6	2.9	0.6	326	3		200		29422388
+M&S Food Bhaji Battered Fries	155	3.9	20	6	1.6	2.9	0.6	326	3		200		29422388	pack:400
 Four seasons Waffle fries	266	3.8	38.3	9.9	0.3	4.4	1.1	204	4	160c 450			4088600499178
 McCain Crispy French Fries	231	3.1	35.5	7.7	0.4	3.3	0.9	240	4	100 160c			5010228078014
 McCain PUB STYLE CRISPY Sweet Potato FRIES	135	0.5	19	5.5	9.1	3.4	1	210	4	100 1400 160c 415 450	100		9310174154128
 McCain Southern Fries	282	3.7	39	12	0.7	2.8	1.4	323	4	160c			5010228084411
 Morrisons Seasoned fries	218	3.5	32.9	7.2	0.4	3.8	0.8	104	4	1400			5010525050140
 Morrisons Thin Cut French Fries	178	3	31.4	3.7	0.4	3.8	0.4	20	4		100		5010251716600
-The Pizza Waffle Fries	227	3.4	30.3	9.3	0.3	3.6	0.7	400	4	160c 450 500	59		5051873004843
-Aldi Carlos Takeaway Sides Fries	252	3.5	34.9	9.8	0.5	5.7	0.7	52	4		124		4088600299044
+The Pizza Waffle Fries	227	3.4	30.3	9.3	0.3	3.6	0.7	400	4	160c 450 500	59		5051873004843	pack:236
+Aldi Carlos Takeaway Sides Fries	252	3.5	34.9	9.8	0.5	5.7	0.7	52	4		124		4088600299044	pack:248
 SuperFresh French Fries	156	2	28	3.5	0	2.7	1.5	236	3		100		8690612417901
-M&S Food Halloumi Fries	319	13.1	22.6	19.4	9.1	0.8	8.4	846	4	160c 461	24		29193585
+M&S Food Halloumi Fries	319	13.1	22.6	19.4	9.1	0.8	8.4	846	4	160c 461	24		29193585	fries:24
 Fries to go	281	3.3	46.1	8.2	1.4	4.2	0.9	160	4	471	90		5010228012933
 Tesco Seasoned Zigzag Fries	289	3.7	41.2	11.2	0.5	4.1	0.8	236	4	160c 412	75		5059697724602
-Coop French Fries Thin and Crispy	195	3.1	26.4	8	1.1	3	0.7	48	-		125		5000129328653
+Coop French Fries Thin and Crispy	195	3.1	26.4	8	1.1	3	0.7	48	-		125		5000129328653	pack:250
 FitFoods Cheeseburger Fries	124	10.5	11	4	4	1.4	1.7	266	4	150a 392 415 450 500	400		5060248209455
 Great Value Crispy chicken fries and popcorn chicken	246	10.5	28.1	10.5	0	1.8	1.8	333	4	412			0627735019109
-Infuzions Air Fries	478	14.7	54	21.3	6	6	12.7	520	4	160c 306 330 392	15		9316401203126
+Infuzions Air Fries	478	14.7	54	21.3	6	6	12.7	520	4	160c 306 330 392	15		9316401203126	serving size:15
 Sans nom Fries	141	2.4	24.7	4.1	0		0.4	153	4	150 150c 160c 175			0060383686376
-Snackrite Crispy fries	467	4	63.3	20.7	4	3.3	2	733	4	160c 262	15		4088600272481
+Snackrite Crispy fries	467	4	63.3	20.7	4	3.3	2	733	4	160c 262	15		4088600272481	bag:15
 Tesco Super Crunchy French Fries	193	2.9	30.4	6.1	0.3	3	0.6	216	4	100 1400 160c 500 551	91		5059697705311
 Tayto Bacon Fries	492	7.8	58.6	24.7	2.2	2.1	2.1	1456	-		20		5011096011684
-Marks & Spencers WWAFFLE In a light seasoned batter FRIES OVEN COOK	175	2.3	27.1	5.9	0.7	2.1	0.7	92			150		29481095
+Marks & Spencers WWAFFLE In a light seasoned batter FRIES OVEN COOK	175	2.3	27.1	5.9	0.7	2.1	0.7	92			150		29481095	pack:750
 Woolworths Crispy Crinkle Fries	148	2.2	25.6	3.8	0.8	1.7	0.4	60			100		5391528182572
 Brewdog Cajun Fries Seasoning	124	5.6	17.6	2	7.6	7.2	0.4	5980	4	160c 551	25		5039303007824
 Cavendish Straight Cut Fries	129	2.4	23.5	2.4	0	1.7	0.4	176	4	450			0056210404206
 Cavendish drive through fries	188	2.4	25.9	9.4		2.4	0.6	518	4		85		0056210255600
 Lamb Weston Stealth Fries	168	2.2	24	6.5		3.1			4	200	100		8711571019026
-McCain Crinkle Cut Fries	118	1.2	21.2	3.5	1.2	1.2	0.2	124	4		85		0055773000917
+McCain Crinkle Cut Fries	118	1.2	21.2	3.5	1.2	1.2	0.2	124	4		85		0055773000917	piece:5.3
 Seabrook Loaded Fries Seaside Salt and Vinegar	466	5	58.9	23.5	1.9	1.6	1.8	940	4	262			5016451322566
 Compliments Crispy Coated Shoestring Fries	141	2.4	25.9	3.5	0	2.4	0.5	200	-		85		0055742576351
 Crispy Halloumi Fries	298	11	25	17	3.3	1.4	5.7	528	-				5000129308747
@@ -318,80 +318,80 @@ Fries	153	3.5	23.5	4.7	0		0.4	341	4				0060383011994
 Alderwood Farms Sweet Potato French Fries	155	0	25	5.4	9.5	3.6	0.6	274	-		84		0871261001385
 Ample Frozen Sweet Potato Fries	188	2.4	31.8	5.9	11.8	5.9	0	200	-		85		0062851400385
 Cedar Steak Cut Fries	106	2.4	18.8	2.9	0	2.4	1.8		-				0062356542924
-Co-op Gold Crinkle Cut Fries	141	2.4	21.2	5.3	0	1.2	2.4	65	-		85		0057316214652
+Co-op Gold Crinkle Cut Fries	141	2.4	21.2	5.3	0	1.2	2.4	65	-		85		0057316214652	piece:6.1
 Compliments stright cut fries	129	2.4	22.4	3.5	0	1.2	0.2		-				0055742552218
 Cookin' Greens Tri-colour Veggie Fries	126	1.1	13.8	5.7	6.9		0.6	144	-				0800463405097
-Coop Gold Vegetable Fries	129	2.4	18.8	5.9	8.2	5.9	0.5	153	-		85		0057316215802
+Coop Gold Vegetable Fries	129	2.4	18.8	5.9	8.2	5.9	0.5	153	-		85		0057316215802	piece:8.5
 Crispy fries	176	2.4	24.7	7.1	0	2.4	0.6	353	-				0661815010488
-Farm Boy Sweet Potato Fries	155	0	25	5.4	9.5	3.6	0.6	274	-		84		0808912023465
-Farm Boy Waffle Fries	167	2.4	23.8	7.1	1.2	2.4	1.8	24	-		84		0808912023441
-Farm Boy Wedge Fries FB	141	1.2	25.9	3.5	0	2.4	0.6	188	-		85		0808912036779
-Foodland Large Fries	171	2.9	24.3	7.1	0	2.9		500	-		70		0280975406292
-Great Value Crinkle cut fries	129	2.4	23.5	2.9	0	2.4	0.4	153	-		85		0628915787528
-Home Fries By Compliments	153	2.4	25.9	4.7	1.2	2.4	0.6	41	-		85		0055742577525
+Farm Boy Sweet Potato Fries	155	0	25	5.4	9.5	3.6	0.6	274	-		84		0808912023465	piece:4.2
+Farm Boy Waffle Fries	167	2.4	23.8	7.1	1.2	2.4	1.8	24	-		84		0808912023441	cup:84
+Farm Boy Wedge Fries FB	141	1.2	25.9	3.5	0	2.4	0.6	188	-		85		0808912036779	piece:10.6
+Foodland Large Fries	171	2.9	24.3	7.1	0	2.9		500	-		70		0280975406292	piece:5.8
+Great Value Crinkle cut fries	129	2.4	23.5	2.9	0	2.4	0.4	153	-		85		0628915787528	fry:7.1
+Home Fries By Compliments	153	2.4	25.9	4.7	1.2	2.4	0.6	41	-		85		0055742577525	cup:127.4
 Ilios Sweet Potato Fries	176	1.4	25.9	7.1	9.4	1.5	1.1	282	-		85		0751488673278
 Irresistibles Sweet Potato Fries	140	1	23	6	9	2	1	130	-		85		0059749980746
 Lay's Fries and gravy	540	6	56	34	4	4	4	520	-				0060410065464
 Lays Fries’n Gravy Chips	550	5	55	35	5	5	3.8	525	-		40		0060410084755
-M&M Crinkle Cut Fries	141	2.4	25.9	2.9	1.2	2.4	1.2	35	-		85		0661815022528
-Macro Foods Mediterranean Chicken with Greek Fries	130	12	6.5	6.2	1	1	1.3	81	-		384		0799555417226
-MacroFoods Loaded Beef Mexi Fries	122	10.4	10.9	4.3	1.6	1.1	1.6	144	-		376		0722241755685
-McCain Thin Crisp Fries	153	1.2	23.5	5.9	1.2	1.2	1.2	365	-		85		0055773006131
-Mccain Extra Crispy Spicy Super fries	141	2.4	23.5	5.3	1.2	2.4	0.5	353	-		85		0055773000856
+M&M Crinkle Cut Fries	141	2.4	25.9	2.9	1.2	2.4	1.2	35	-		85		0661815022528	morceaux:5.3
+Macro Foods Mediterranean Chicken with Greek Fries	130	12	6.5	6.2	1	1	1.3	81	-		384		0799555417226	meal:384
+MacroFoods Loaded Beef Mexi Fries	122	10.4	10.9	4.3	1.6	1.1	1.6	144	-		376		0722241755685	container:376
+McCain Thin Crisp Fries	153	1.2	23.5	5.9	1.2	1.2	1.2	365	-		85		0055773006131	piece:2.6
+Mccain Extra Crispy Spicy Super fries	141	2.4	23.5	5.3	1.2	2.4	0.5	353	-		85		0055773000856	piece:5
 President's Choice Sweet Potato Fries	118	1.2	20	4.7	8.2	2.4	0.6	224	-				0060383012021
 Quick cook fries	224	3.5	35.3	8.2	0	2.4	0.6	212	-				0062639364311
 Restaurant Style Fries	486	5.7	68.6	22.9	0		1.4	828	-				0056210255709
 Shoestring French Fries	155	2.2	24	5.1	0.2	2.4	0.6		-				0046676620074
-Tcf Waffle Cut Fries	167	2.4	23.8	7.1	1.2	2.4	1.8	24	-		84		0627877202322
+Tcf Waffle Cut Fries	167	2.4	23.8	7.1	1.2	2.4	1.8	24	-		84		0627877202322	cup:84
 Western Family CRINKLE CUT sweet potato fries	176	1.2	27.1	7.1	10.6	2.4	1.2	153	-				0062639336400
-Western Family Sweet Potato Fries	165	1.2	24.7	7.1	9.4	3.5	1.2	124	-		85		0062639324759
+Western Family Sweet Potato Fries	165	1.2	24.7	7.1	9.4	3.5	1.2	124	-		85		0062639324759	piece:5.7
 Veggie fries	212	4.7	27.1	9.4	1.2	2.3	1.8	424	4	1400 401 412 415 450 461 500			0190569496656
-Western Family Skin On Crispy Fries	141	2.4	23.5	4.7	0	1.2	0.6	41	-		85		0062639377793
-Alder wood Farms Waffle Cut French Fries	167	2.4	23.8	7.1	1.2	2.4	1.8	24	-		84		0871261001378
-Alderwood Crinkle Cut French Fries	167	2.4	26.2	6	1.2	2.4	1.8	333	-		84		0871261001354
-Alderwood Farms Straight Cut French Fries	143	2.4	23.8	3.6	1.2	2.4	1.2	333	-		84		0871261001361
+Western Family Skin On Crispy Fries	141	2.4	23.5	4.7	0	1.2	0.6	41	-		85		0062639377793	piece:5.3
+Alder wood Farms Waffle Cut French Fries	167	2.4	23.8	7.1	1.2	2.4	1.8	24	-		84		0871261001378	cup:84
+Alderwood Crinkle Cut French Fries	167	2.4	26.2	6	1.2	2.4	1.8	333	-		84		0871261001354	morceaux:6
+Alderwood Farms Straight Cut French Fries	143	2.4	23.8	3.6	1.2	2.4	1.2	333	-		84		0871261001361	piece:4.9
 Batata Sweet Potato French Fries	153	1.2	24.7	4.7	7.1	3.5	0.6	112	-		85		0807655131307
 Cabera Foods Belgian Golden Fries	145	2.8	22	4.5	0.5	2.4	0.5	24	-		100		3875002441215
-Carnaby Sweet Sour Soda Fries	350	5	80	0	57.5			12	-		40		0057800001706
-Cavendish Restaraunt Style Drive-Thru Fries	188	2.4	25.9	9.4	0	2.4	0.6	518	-		85		0013220255501
-Cavendish Waffle Fries	200	3.5	28.2	8.2	0	2.4	0.6	400	-		85		0056210417701
-Co-op Gold Shoestring Cut Fries	165	3.5	25.9	5.9	0	2.4	2.9	65	-		85		0057316214669
-Coleman’s Clear cut French Fries	165	2.4	24.7	7.1	0	2.4	0.6	506	-		85		0203918010493
+Carnaby Sweet Sour Soda Fries	350	5	80	0	57.5			12	-		40		0057800001706	piece:3.1
+Cavendish Restaraunt Style Drive-Thru Fries	188	2.4	25.9	9.4	0	2.4	0.6	518	-		85		0013220255501	piece:2
+Cavendish Waffle Fries	200	3.5	28.2	8.2	0	2.4	0.6	400	-		85		0056210417701	piece:8.5
+Co-op Gold Shoestring Cut Fries	165	3.5	25.9	5.9	0	2.4	2.9	65	-		85		0057316214669	piece:3.7
+Coleman’s Clear cut French Fries	165	2.4	24.7	7.1	0	2.4	0.6	506	-		85		0203918010493	piece:5.3
 Colona French Fries sauce	400	1.3	13.3	40	6.7	0	2.7	800	-		15	1	5410803006508
-Compliments Balance Straight Cut Fries	118	2.4	22.4	2.4		2.4	0.2	24	-		85		0055742510683
-Compliments French Fries - Thick Cut	118	2.4	22.4	2.4		2.4	0.4	159	-		85		0055742575910
+Compliments Balance Straight Cut Fries	118	2.4	22.4	2.4		2.4	0.2	24	-		85		0055742510683	fry:5.3
+Compliments French Fries - Thick Cut	118	2.4	22.4	2.4		2.4	0.4	159	-		85		0055742575910	fry:8.5
 Compliments Fries - Steak Cut	118	2.4	21.2	2.9		2.4		176	-		85		0055742576382
 Coop Fries	141	2.4	21.2	5.3					-		85		0057316214676
-Denninger Home Fries	153	2.4	27.1	4.1	0	2.4	0.6	576	-		85		0202833006765
-Frankie’s Organic Sweet Potato Baked Fries	500	7.1	50	28.6	14.3	0	2.9	321	-		14		0816929000652
+Denninger Home Fries	153	2.4	27.1	4.1	0	2.4	0.6	576	-		85		0202833006765	piece:5.7
+Frankie’s Organic Sweet Potato Baked Fries	500	7.1	50	28.6	14.3	0	2.9	321	-		14		0816929000652	paquet:14
 Great Value Straight Cut French Fries	129	2.4	24.7	2.9	0		0.4	100	-		85		0698120887535
-Heal Foods Cauliflower Fries	64	1.4	10	1.4	1.4	2.9	1.4	257	-		70		0628678678057
-Impossible Spicy "Chicken" Fries Made From Plants	272	13.3	20	14.4	2.1	4.3	1.6	437	-		90		1220000340671
-Irresistible Black Pepper Fries	176	2.4	25.9	7.1	0	1.2	0.6	482	-		85		0059072052943
-Layers Fries And Gravy Chips	540	6	56	34	4	4	4	500	-		50		0060410088418
-M&M Food Market Shoestring Fries	153	2.4	27.1	4.1	0	2.4	2.4	188	-		85		0661815022535
-M&M Root Vegetable Fries	118	1.2	18.8	5.9		5.9	4.7	153	-		85		0661815020760
-Macro Foods Keto Loaded Carne ASADA Fries	148	13.1	5.5	8.2	2.1	1.4	3.1	210	-		291		0849377954840
-McCain Bistro Super Crisps French Fries	176	2.4	25.9	8.2	1.2	1.2	2.4		-		85		0055773005455
-McCain Sweet Potato Super Fries	188	1.2	27.1	8.2	8.2	8.2	3.5	259	-		85		0055773001105
+Heal Foods Cauliflower Fries	64	1.4	10	1.4	1.4	2.9	1.4	257	-		70		0628678678057	piece:5.8
+Impossible Spicy "Chicken" Fries Made From Plants	272	13.3	20	14.4	2.1	4.3	1.6	437	-		90		1220000340671	fry:15
+Irresistible Black Pepper Fries	176	2.4	25.9	7.1	0	1.2	0.6	482	-		85		0059072052943	piece:7.1
+Layers Fries And Gravy Chips	540	6	56	34	4	4	4	500	-		50		0060410088418	chip:1.1
+M&M Food Market Shoestring Fries	153	2.4	27.1	4.1	0	2.4	2.4	188	-		85		0661815022535	piece:5.3
+M&M Root Vegetable Fries	118	1.2	18.8	5.9		5.9	4.7	153	-		85		0661815020760	piece:8.5
+Macro Foods Keto Loaded Carne ASADA Fries	148	13.1	5.5	8.2	2.1	1.4	3.1	210	-		291		0849377954840	meal:291
+McCain Bistro Super Crisps French Fries	176	2.4	25.9	8.2	1.2	1.2	2.4		-		85		0055773005455	piece:6.1
+McCain Sweet Potato Super Fries	188	1.2	27.1	8.2	8.2	8.2	3.5	259	-		85		0055773001105	piece:4.2
 Mccain Super fries low fat	118	1.2	20	4.7		2.4	0.2	118	-		85		0055773000672
 Meridian Meats & Seafood Crispy Sweet Potato Fries	165	1.2	20	9.4	9.4	2.4	1.2	94	-		85		0999991111163
-Metro Garlic Rosemary wedge fries	120	0	22	4	0	2	0.5	330	-		85		0224507906409
-Oh Me! Apple Fries Freeze Dried	400	2.8	92	0	64	20			-		25		0628774086107
-Sapato Cheese Fries	350	20	5	25	0	0	17.5	550	-		20		0063549109252
-Saputo Cheese Fries - Plain	350	20	5	25	0	0	17.5	550	-		20		0063549100235
+Metro Garlic Rosemary wedge fries	120	0	22	4	0	2	0.5	330	-		85		0224507906409	piece:42.5
+Oh Me! Apple Fries Freeze Dried	400	2.8	92	0	64	20			-		25		0628774086107	bag:25
+Sapato Cheese Fries	350	20	5	25	0	0	17.5	550	-		20		0063549109252	cheese fry:20
+Saputo Cheese Fries - Plain	350	20	5	25	0	0	17.5	550	-		20		0063549100235	cheese fry:20
 Seabrook Sour Cream,bacon & Chive Curly Fries	483	3.7	64.6	23	0.9	0.4	9.6	193	-				5016451213758
-Selection Shoe String Potatoes Fries	141	2.4	24.7	4.7	0	2.4	0.6	65	-		85		0059749997294
-Strong Roots Crispy Skinny Cut Fries	141	2.4	27.1	2.9	1.2	3.5	0.4	88	-		85		0055773006148
-Strong Roots Sweet Potato Fries	141	1.2	23.5	5.3	9.4	3.5	0.6	159	-		85		0055773006186
-Tallow & Fries Thin Cut Fries	153	2.4	18.8	7.1	1.2	1.2	3.5	306	-		85		0990312673910
-Tallow And Fries Straight Cut Fries Beef Tallow	153	2.4	18.8	7.1	1.2	1.2	3.5	306	-		85		0767461955491
-Tallow And Fries Sweet potato fries	200	2.5	31.2	7.5	6.2	5	3.8	312	-		80		0990312673170
-Tcf Straight Cut Fries	143	2.4	23.8	3.6	1.2	2.4	1.2	333	-		84		0627877202308
-Tesco Finest Roast Beef And Rosemary Fries Sandwich	226	10.3	31.2	6.3	5.5	1.5	6.3	590	-		196		5059697714092
+Selection Shoe String Potatoes Fries	141	2.4	24.7	4.7	0	2.4	0.6	65	-		85		0059749997294	fry:2.4
+Strong Roots Crispy Skinny Cut Fries	141	2.4	27.1	2.9	1.2	3.5	0.4	88	-		85		0055773006148	piece:7.7
+Strong Roots Sweet Potato Fries	141	1.2	23.5	5.3	9.4	3.5	0.6	159	-		85		0055773006186	piece:7.1
+Tallow & Fries Thin Cut Fries	153	2.4	18.8	7.1	1.2	1.2	3.5	306	-		85		0990312673910	piece:3.7
+Tallow And Fries Straight Cut Fries Beef Tallow	153	2.4	18.8	7.1	1.2	1.2	3.5	306	-		85		0767461955491	piece:4.7
+Tallow And Fries Sweet potato fries	200	2.5	31.2	7.5	6.2	5	3.8	312	-		80		0990312673170	piece:6.2
+Tcf Straight Cut Fries	143	2.4	23.8	3.6	1.2	2.4	1.2	333	-		84		0627877202308	piece:4.9
+Tesco Finest Roast Beef And Rosemary Fries Sandwich	226	10.3	31.2	6.3	5.5	1.5	6.3	590	-		196		5059697714092	pack:196
 Tesco Real Greek Seasoned Fries	139	2.7	21.5	4.7	2.2	2.7	0.4	283	-				5060005421984
-Western Family Crinkle Cut French Fries Potatoes	141	2.4	21.2	4.7	0	1.2	0.6	41	-		85		0062639377762
-Wholly Veggie Organic Straight Cut Fries	129	2.4	16.5	5.9	1.2	1.2	1.1	24	-		85		0628250511123
+Western Family Crinkle Cut French Fries Potatoes	141	2.4	21.2	4.7	0	1.2	0.6	41	-		85		0062639377762	piece:8.5
+Wholly Veggie Organic Straight Cut Fries	129	2.4	16.5	5.9	1.2	1.2	1.1	24	-		85		0628250511123	piece:5
 Flavour Crisp Fries	176	2.4	25.9	7.1	0	2.4	1.2	471	-				0056210259998
 Fries and fish sticks	164	6.4	20.4	6.8	0.4		0.6	208	-				0061763025235
 Funnel cake fries	317	3.3	50	10	16.7	0	1.7	383	-				0765528190748

@@ -48,13 +48,13 @@ Monoprix Flocons d'avoine complets	375	13	59	7.6	1.1	9.3	1.6	4	1		40		3350033310
 Continente Flocos de Aveia Integral Finos	367	13	56	7.8	1.3	11	1.4	12	1				5601312079293
 Biocoop Flocons d'avoine gros	376	12	61	7.1	0.9	10	1.3	4	1				3421557701023
 Aldi Flocons d'avoine	375	14	59	7	0.7	10	1.3	8	1				2006050133741
-Goldy's FLOCONS D'AVOINE Instantanés aux Supergrains	130	4	23	3	5	4	0.5	15	3		35		0990312060635
+Goldy's FLOCONS D'AVOINE Instantanés aux Supergrains	130	4	23	3	5	4	0.5	15	3		35		0990312060635	packet:35
 Avril Flocons de quinoa royal biologiques	375	5	72.5	2.5	0		0		-				0083747001141
 Bob's Red Mill Flocons d'avoine	393	12.5	71.4	6.2	1.8	10.7	0.9	0	-				0039978333742
 President's Choice Flocons givres	382	2.9	91.2	0	35.3	2.9	0	471	4				0060383221966
-Avril Flocons d’avoine Pure et rapide	375	12.5	67.5	6.2	0	10	1	5	-		40		0990310401560
+Avril Flocons d’avoine Pure et rapide	375	12.5	67.5	6.2	0	10	1	5	-		40		0990310401560	cup:160
 Selection Flocons de maïs	400	6.6	86.6	0	6.6		0	200	-				0059749874212
-Moulin Abenakis Flocon d’avoine biologique	400	12.5	67.5	7.5	2.5	10	1.2	0	-		40		0067486203066
+Moulin Abenakis Flocon d’avoine biologique	400	12.5	67.5	7.5	2.5	10	1.2	0	-		40		0067486203066	cup:80
 Flocon d’avoine à cuisson	390	12	69	7	1	10	1.5	0	-				0772065340376
 Flocao de milho	360	2	80	0.1	0	0	0	0	-				7896035900162
 Flocons givrés	375	5	90	0	30	2.5	0	325	-				0059749982696
@@ -71,14 +71,14 @@ Tesco Flocons d'avoine sans lait, sans farine, sans gluten	357	11.5	63.6	4.6	0.8
 Zetti Knusper Flocken	490	6.9	62.5	22.3	40.4	5.9	14.3	200	4	322 471 500	25		4012362080008
 Flock Chicken Skin Crisps Original	643	46.4	0	50	0	0	12.5	750	3		28		0850047701299
 Fuchs Chili Flocken	379	12	32	17	30.4				-				4027900251536
-Da Terrinha Flocão de Milho	335	6.9	74	0	0	6.3	0	0	-		50		7896046583330
+Da Terrinha Flocão de Milho	335	6.9	74	0	0	6.3	0	0	-		50		7896046583330	cup:100
 Flock Chicken Skin Crisps Barbecue Seasoned	679	46.4	3.6	50	0	0	12.5	1321	4	330			0850010149738
 Flock chicken skin crisps	679	46.4	3.6	50	0	0	12.5	964	4	296 330			0850010149752
 Carrefour Flocons d’avoine	363	12	59	6.6	1.1	11	1.2		-		100		0040050470095
 Crownfield Flocons d’avoine complète	371	13.2	59.5	6.7	0.8	9.7	1.1		-		100		77672940
 Flock Chicken Breast Sticks	357	53.6	7.1	10.7	7.1	0	0	464	-		28		0850047701688
-Flock Chicken Breast Sticks Hot Nashville Seasoned	304	57.1	1.8	7.1	0		0	750	-		56		0850047701671
-Flock Uncured Turkey Bacon Jerky Applewood Smoked	179	17.9	10.7	7.1	10.7	0	0	571	-		28		0850068940301
+Flock Chicken Breast Sticks Hot Nashville Seasoned	304	57.1	1.8	7.1	0		0	750	-		56		0850047701671	container:56
+Flock Uncured Turkey Bacon Jerky Applewood Smoked	179	17.9	10.7	7.1	10.7	0	0	571	-		28		0850068940301	bag:56
 Avril Flocon protéine soya	70	10	3	1.5		3	0.2		-		20		0083747005088
 Bio K 5 Korn Flocken	332	11	60	2.7	1	12	0.5		-		45		12121324
 Ki Sabor (flocão) Cuscuz	376	4	86	0	0	4	0	0	-				7898416521270
@@ -110,8 +110,8 @@ Gros flocons D'avoine	379	13.6	69.1	6.2	1.2	9.9	1.2		-				0872632367055
 Naturalia Flocons de noix de coco et graines de chanvre	418	10.9	69.1	12.7	21.8		5.5	109	-				0059749962445
 Selection Flocons de jambon	145	16.4	0	9.1	0	0	4.5	909	-				0059749880831
 Selection Raisins et flocons de son	364	7.3	80	0.9	36.4		0	491	-				0059749968591
-Dan-D-Pak Rolled Oats / Flocons d'Avoine	400	12.5	67.5	7.5	0	10	1.2	0	-		40		0070795131257
-Métro Tracy Flocons Goberge	110	7	19	1	3	0		330	-		100		0208052405020
+Dan-D-Pak Rolled Oats / Flocons d'Avoine	400	12.5	67.5	7.5	0	10	1.2	0	-		40		0070795131257	cup:80
+Métro Tracy Flocons Goberge	110	7	19	1	3	0		330	-		100		0208052405020	morceaux:7.7
 Flocon Crabe Imitation	110	7	15	3	4	1	0.5	400	-				0229556702941
 Flocon bio	380	0	76.7	3	3.3	3.3	0.3	400	-				0083747004180
 Flocon d'orge	356	11.1	73.3	2.2	0	17.8	0.4		-				0627062203554

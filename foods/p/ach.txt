@@ -4,7 +4,7 @@ Achtaroute Whole Wheat Pita Bread	240	9	51	1.5	0		0	54	-				0775750220069
 LOOP Mission High Achiever	34	0.6	7.3	0	6.8		0		-				0056719900032
 Loop Beet, Carrot, Apple High Achiever	27	0.7	6.7	0.1	4.3	1.3	0	42	-		300	1	0628110143334
 Achva Vanilla Sesame Halva	552	13.1	47.3	34.2	11	31.5	7.9	0	4				0857531000050
-Laziza Achar Gosht Spice Mix	375	12.5	62.5	6.2	0	25	0	7500	3		8		5028217001523
+Laziza Achar Gosht Spice Mix	375	12.5	62.5	6.2	0	25	0	7500	3		8		5028217001523	tsp:5.3
 Achva Sesame tahini	190	6	4	14		3	2.8		-		28		8149680212180
 Ach Companies Golden Griddle, Original Syrup	400	0	100	0	50			76	4	150c 202	60	1	0761720055151
 Achva	679	25	14.3	60.7	0	10.7	8.9	0	-				0814968021157
@@ -17,7 +17,7 @@ Ach Companies Rosemary Garlic Seasoning Blend	0	0	0	0	0	9.5	0	8125	4				00413519
 Goya Pasta de Achiote	167	0	41.7	0	0	8.3	0	1417	4	160b 260			0041331038508
 Ach Companies Gourmet Burger Seasoning	0	0	0	0	0	3.3	0	0	4	150a	1		0047600087512
 Ach Companies Ground Cumin Seed	0	0	0	0				0	1				04019110
-Achdut St Achva, Sesame Halva	543	11.4	48.6	34.3	31.4	5.7	7.1	29	4	330	35		0857531000012
+Achdut St Achva, Sesame Halva	543	11.4	48.6	34.3	31.4	5.7	7.1	29	4	330	35		0857531000012	snack:70
 Achva Marble Sesame Halva	491	10.6	56.5	24.7	38.9	3.5	5.3	50	4		28		0857531000067
 Strauss Fresh Achla Hummus	214	7.1	10.7	16.1	3.6	3.6	0	429	3	202 330	28		0746132000937
 Ach Companies Famous sauce	429	7.1	14.3	42.9	14.3		7.1	2500	4	415	14		0047600050042
@@ -33,7 +33,7 @@ Brownie Cake Achva	353	5.3	55.4	11.7	53.5	2.6	6.4	41	4	1520 160b 200 322 330 471
 Coaticook Old Fashionned Ice Cream Double achocolate Brownies	106	2.1	14.9	4.8	12.2	0.5	2.7	40	-		188	1	0059263015467
 Heinz Zesty Achiote Cooking Paste	87	2.8	14.8	1.2	9.5	2.8			-		100		5000157154132
 Luchito Acho Bbq	260	8.3	45.1	5.1	18.2		0.8	7671	-				5060321390872
-Perrier Margarita non-ach	12	0.1	2.8	0	2	0		6	-		250	1	0055000216296
-Save On Fkods Achari Yogurt Skinless Chicken Thigh	157	16.4	0.7	10	0		2.5	121	-		140		0228829124664
-Sunfeast Mad Angles Achaari Masti	540	6	62	30	6	2	14	760	-		50		0841905091331
+Perrier Margarita non-ach	12	0.1	2.8	0	2	0		6	-		250	1	0055000216296	can:250
+Save On Fkods Achari Yogurt Skinless Chicken Thigh	157	16.4	0.7	10	0		2.5	121	-		140		0228829124664	piece:140
+Sunfeast Mad Angles Achaari Masti	540	6	62	30	6	2	14	760	-		50		0841905091331	chip:2
 Achtaroute pain	256	7.7	53.8	0.9	1.7	1.7	0	188	-				0775750191901

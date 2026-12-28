@@ -16,10 +16,10 @@ Freshona Mandarin oranges	60	0	15	0	15	0		0	1	330			20865856
 Freshona Coconut Milk Light	58	0	1.2	5.8	0.8	0	4.7	24	4	412 415 435 466	100	1	4056489528012
 Freshona Sweetcorn natural sweet	77	2.4	12.6	1.2	6.2	3	0.2	110	3		100		20187897
 Freshona Rode kidneybonen	101	6.9	15	0.6	1	6.2	0.1	4	3		100		20243456
-Freshona Taco Mixed Beans	77	4.6	11.5	0.5	3.5	4.1	0.1	192	4		395		4056489594277
+Freshona Taco Mixed Beans	77	4.6	11.5	0.5	3.5	4.1	0.1	192	4		395		4056489594277	can:395
 Freshona Green lentils in water	72	4.9	11	0.5	0.5	1.7	0.1	12	1	300 509	100		4056489844693
 Freshona Mushrooms in slices	20	1.8	1.4	0.3	0.1	2.2	0.1	177	3	300 330	230		20143855
-Freshona Fruit purée to go	79	2.1	14	1.2	10	1.2	0.6	12			120		4335619087019
+Freshona Fruit purée to go	79	2.1	14	1.2	10	1.2	0.6	12			120		4335619087019	pouch:120
 Freshona Ratatouille	46	1	4.9	2.1	4.1	1.8	0.3	340	4	330			4056489565314
 Freshona Mixed Beans In Water	101	6.9	13.7	0.5	0.4	6.6	0.1		-				4335619266841
 Freshona Haricots blancs	104	6.6	15	0.8	0.2	5.4	0.3	160	3	223 300 385			20468590
@@ -36,7 +36,7 @@ Freshona mixed Beans organic	102	7.3	12.2	1.1	0.5		0.1	12	1	300			4056489467618
 Freshona Baby corn	64	1.5	13	0.1	10.5	0	0.1	252	4	322 341 410 412 500	100		20004262
 Freshona Burger Gurken	39	0.4	7.8	0.4	7.7	1.2	0.1	280	3		100		20622411
 Freshona Poêlée Champêtre	57	2.7	4.5	2.3	2.9	3.8	0.3	224	4		250		4056489762836
-Petits Pois Carottes Extra-fins, Boîte De 800 Grammes, Marque Freshona	52	2.8	7	0.5	3	4.1	0.1	200	4		530		20040482
+Petits Pois Carottes Extra-fins, Boîte De 800 Grammes, Marque Freshona	52	2.8	7	0.5	3	4.1	0.1	200	4		530		20040482	can:530
 Freshona Épinards crème	53	1.9	3.5	2.9	1.4	2.5	1.9	268	4	412 415	200		20696467
 Freshona Haricots verts	26	1.2	4.3	0.1	1.6	1.5	0.1	140	3		140		20620608
 Freshona Coeurs d'artichauts	27	1.4	4	0	1.3	3.5	0	320	3	330			20543167
@@ -47,10 +47,10 @@ Freshona Betteraves rouges, entières, cuites à la vapeur	44	2.3	7.2	0.5	6.7	0	
 Freshona Chickpeas in brine	125	6.7	15.8	2.7	0.5	5.1	0.4	200	3				4335619378452
 Freshona Guisantes con zanahorias	44	2.8	7	0.5	3	4.1	0.1	197	4				20009892
 Freshona Champignons, I. Wahl ganz	18	1.7	0.9	0.4	0.4	2.1	0.1	96	3	330	100		20004088
-Freshona Pitted kalamon olives	233	0	0	23.3				1200	3	270	15		20483210
+Freshona Pitted kalamon olives	233	0	0	23.3				1200	3	270	15		20483210	olive:3
 Freshona Haricot Beans	106	5.9	20.8	1	0.7	5.6	0.3	12	1	509	100		4056489844709
 Freshona Red Kidney Beans in Brine	97	7.1	12	0.8	2.4	6.6	0	370	4				4335619461659
-Freshona Chopped Tomatoes With Herbs	36	1.6	5.7	0.3	3.6	1.2	0.1	1	3	330	200		20525798
+Freshona Chopped Tomatoes With Herbs	36	1.6	5.7	0.3	3.6	1.2	0.1	1	3	330	200		20525798	can:400
 Freshona Frozen Mixed Berries	49	1.1	6.1	1	6.1	3.6	0.1	8	1		1000		4056489488118
 Freshona Mildly spiced red kidney beans in chilli sauce	77	4.5	10.8	0.7	3.7	4.9	0.1	164	4				4056489594260
 Freshona Sliced Gherkins	41	0.3	8	0.1	8	0.5	0.1	157	4	101	100		40891729
@@ -115,7 +115,7 @@ Freshona Naturally sweet sweetcorn	73	2.7	11	1.4	5.1		0.2	8	-				3780200602606
 Freshona Épinards hachés à la crème fraîche	40	0.9	1.9	2.3	0.5		1.6		-		250		20693077
 Freshona Frozen Summer Fruits	35	1	5.5	0.1	5.5	3.9	0	0	-		100		4335619369641
 Freshona Green Peas	74	5.9	8.8	0.1	2		0.1	8	-				4335619088986
-Freshouse Foods Gold Label Spudlers - Breakfast Hash	160	4	14	6	1.3	2	1.7	293	-		300		0180509333233
+Freshouse Foods Gold Label Spudlers - Breakfast Hash	160	4	14	6	1.3	2	1.7	293	-		300		0180509333233	cup:133.3
 Freshona High Protein Exotic Smoothie Mix	69	3.8	11.8	0.5	10.7	0.8	0.1	5901	-		100		4335619191839
 Freshona Mango Chunks	52	0.8	10.4	0.1					-		80		4335619369689
 Freshona Mistura de legumes para sopa	39	1.9	5.1	0.6	4.1				-		100		20603168

@@ -94,7 +94,7 @@ Fleury Michon Le Supérieur à l’Étouffée Sans Couenne	115	22	0.5	2.8	0.5		1
 Fleury Michon Le Parmentier de Boeuf Charolais purée à la crème fraîche	137	9.2	9.7	6.5	2.6	1.2	3.4	284	2	392	300		3302740030925
 Cfr fleurette Crème légère fluide à 15% de matières grasses	175	2.9	4.2	16.3	4.2		11.3	56	4	407 415 472b		1	3329770062764
 Fleury Michon Duo de poissons riz cuisiné sauce beurre citron	130	5	16	4.9	1.3	1.1	2	236	3		280		3302740084690
-Northport Foodworks Fleur de Sel	0	0	0	0	0	0	0	37700	2		1		0850063832014
+Northport Foodworks Fleur de Sel	0	0	0	0	0	0	0	37700	2		1		0850063832014	tsp:5.2
 Fleury Michon Rôti de Porc à la Broche	122	23	0.8	3	0.8		1	600	4	300			3302740035067
 Fleury Michon Jambon Lentilles Corail	143	8.1	11	6.5	0.5	3.8	0.6	720					3302740102868
 Carrefour Chocolate con sal FLEUR DE SEL NOIR	524	7.6	52	30	49	8	19	204	4	322	20		3560070701407
@@ -147,7 +147,7 @@ Fleury Michon Rôti de Porc - Label Rouge	124	23	0.5	3.3	0.5	0	1.2	720	4	150a 25
 Bio Village Miel crémeux de fleurs bio	326	0.6	81.7	0	79.8	0	0	4	2				3564707120838
 Les Compagnons du Miel Miel de Fleurs Crémeux de France	326	0.6	81.7	0	79.8	0	0	4	2				3445731105919
 Fleury Michon Le Kebab de Poulet et sa Semoule à l'Orientale	173	7.3	17	8.2	3.4	0.9	1.8	292	4		280		3302748083022
-Le Pain Des Fleurs Green lentil crackers	370	18	70	1.2	1.1	4.2	0.4	240	3		150		3380380079504
+Le Pain Des Fleurs Green lentil crackers	370	18	70	1.2	1.1	4.2	0.4	240	3		150		3380380079504	cracker:5.8
 Fleury Michon Gratin d'Endives	107	6.9	3.3	7.1	2	0.8	4.2	240	4	267 300	280		3302740059995
 Famille Michaud Miel bio de fleurs	326	0.6	81.7	0	79.8	0	0	4	2				3088541003091
 Fleury Michon Poulet Rôti Frites	139	8.1	14	5.3	0.5	1.4	1	290	2		280		3302740058776
@@ -160,14 +160,14 @@ Fleury Michon Poulet rôti	167	22.7	0.8	8.4	0.8		2		-		75		6065758913013
 Fleur Des Champs Petits Pois à l'étuvé extra fins	88	5.4	12.7	0.4	4.6	5	0.1	260	4		140		26043395
 Miels d'Anicet Fleurs Sauvages	60	0	17	0	16	0	0	0	2		20		0676299091502
 BCfresh Pacific Sunrise Yellow Fleshed Potatoes	75	1.9	17.4	0.1	0.9	1.4	0	7			213		0775058107147
-1642 Tonic fleur de sureau	33	0	8.4	0	8			4	4	330	275	1	0628055809340
+1642 Tonic fleur de sureau	33	0	8.4	0	8			4	4	330	275	1	0628055809340	bouteille:275
 Chocolats Favoris Fondue Caramel Fleur De Sel	549	8.5	50.7	36.6	49.3		22.5	366	-				0765528100068
-Fleury Michon General Tao Chicken With Vegetable Rice	167	8.7	22	4	6	1	0.5	240	-		300		0774756203229
+Fleury Michon General Tao Chicken With Vegetable Rice	167	8.7	22	4	6	1	0.5	240	-		300		0774756203229	tray:300
 Les herbes salées du Bas-du-Fleuve	67	2.7	13.3	0.7	0		0	5867	-			1	0055805000014
 Campbells Soupe chou-fleur et lantille	56	2.4	8	1.6	1.6		1	192	-				0063211225921
 Chou-fleur en riz	24	1.2	3.5	0.2	1.2		0		-				0850005965251
 Green Giant Bouché de légumes chou-fleur	153	2.4	17.6	8.2	2.4		1.2	365	-				0190569123439
-Hummingbird Fleur de Sel	429	10.7	53.6	32.1	32.1	20	17.9	107	-		30		0628451966029
+Hummingbird Fleur de Sel	429	10.7	53.6	32.1	32.1	20	17.9	107	-		30		0628451966029	bar:30
 Hummus chou-fleur	200	6.7	16.7	13.3	0		1	417	-				0896863001007
 Le pain des fleurs Tartines Bio craquantes aux lentilles vertes	367	16.7	70	0	0		0	233	-				0848206080507
 Le pain des fleurs Tartines bio craquantes	400	6.7	86.7	1.7	6.7	6.7	0.3	233	-				0848206059596
@@ -175,43 +175,43 @@ Miel de fleur sauvage	300	0	85	0	80	0	0	0	2				0778143003010
 NectArt de Fleurs Caramel à l'érable	350	2	70	7.5	50	0	5	125	-				0890608000430
 Popcorn caramel, erable et fleur de sel	343	2.9	65.7	8.6	34.3		1.1	57	-				0629098501406
 Valupierre Yellow Flesh Potato	73	2	16.7	0	0	1.3	0	7	-		150		0033383462905
-Yukon gold Yellow fleshed potatoes	73	2.7	16	0		1.3			-		150		0033383458533
+Yukon gold Yellow fleshed potatoes	73	2.7	16	0		1.3			-		150		0033383458533	potato:150
 Caramel à fleur de sel	381	1.4	57.1	16.7	42.9	0	9.5	310	-				0692136300200
 Pâtes au chou-fleur	435	15.3	87.1	2.4	1.2	4.7	0.4		-				0628176962092
 Saupe choux fleur cremeux	76	3.2	6	3.6	0.8		1.4	180	-				0061148179041
 Eau De Fleur D'oranger	0	0	0	0	0		0	0	-				5281003557714
 Belvoir Fruit Farms Boisson petillante Belvoir Fleur de Surea	32	0	7.9	0	7.8		0	0	3	330		1	5022019010110
-Jenis Jeni's Salted Peanut Butter with Chocolate Flecks Ice Cream	299	5.5	26.8	19.7	22	1.6	10.2	213	4	322	127		0855802003748
-Le Pain Des Fleur Le pain crispbread quinoa	375	12.5	75	3.1	6.2	6.2	0	312	3		16		0848206064446
-Fleishmann’s Fleischmans with olive oil	545	0	0	54.5			13.6	773	-		11		0070272235684
+Jenis Jeni's Salted Peanut Butter with Chocolate Flecks Ice Cream	299	5.5	26.8	19.7	22	1.6	10.2	213	4	322	127		0855802003748	cup:190.4
+Le Pain Des Fleur Le pain crispbread quinoa	375	12.5	75	3.1	6.2	6.2	0	312	3		16		0848206064446	crispbread:4
+Fleishmann’s Fleischmans with olive oil	545	0	0	54.5			13.6	773	-		11		0070272235684	tbsp:11
 Fleurieu Milk Jersey Premium Full Cream	78	3.7	5	4.8	4.2	0	3.1	35	1			1	9337536000107
 Abeille 35 Miel de Fleurs	326	0.6	81.7	0	79.8	0	0	4	2				3412020001122
 Castello bold & creamy with spicy flecks of havarti jalapeno	393	21.4	0	32.1	0	0	21.4	679	3		28		0093936680033
-Fleischmann's Instant Dry Yeast	321	38.8	20.9	4.3	2.4	21.6	0.7	135	4	491			04072915
-Fleet Farm Premium Popcorn	333	12.1	78.8	3	3	18.2	0	0			33		0034952352658
+Fleischmann's Instant Dry Yeast	321	38.8	20.9	4.3	2.4	21.6	0.7	135	4	491			04072915	tsp:3.6
+Fleet Farm Premium Popcorn	333	12.1	78.8	3	3	18.2	0	0			33		0034952352658	tbsp:16.5
 Le pain des fleurs 100% Organic Buckwheat Crispbread, Buck Wheat	385	7.7	76.9	0	0	7.7	0	0	3		13		0848206064439
 Trader Jacques Fleur de Sel Caramel Sauce	316	0	57.9	7.9	47.4	0	5.3	289	4	407 473 500	19		00952149
 Fleury Michon Southern Fried Chicken with creamy coleslaw	248	7.3	30.5	10.3		2	1.4		-		231		00004121
-Le Pain Des Fleurs 100% Organic Ancient Grains Crispbread	389	11.1	72.2	2.8	0	5.6	0	222	3		18		0848206069717
-Fletcher's Dry Cured Bacon	400	37.1	5.7	25.7			10	2229	3	250 316	35		0191619571774
+Le Pain Des Fleurs 100% Organic Ancient Grains Crispbread	389	11.1	72.2	2.8	0	5.6	0	222	3		18		0848206069717	crispbread:4.5
+Fletcher's Dry Cured Bacon	400	37.1	5.7	25.7			10	2229	3	250 316	35		0191619571774	strip:17.5
 Johnny Fleeman's Honey French salad dressing	433	0	30	36.7	26.7	0	5	667	-			1	0739555010256
 La Grande Épicerie Paris Sablés Chocolat Fleur De Sel	482	5.5	50	27	30		16	197	-		100		3346040145330
 Herta saftige Fleischwurst	320	11.3	1	30	1	0.4		340	-				4000582244799
-Le pain des fleurs, 100% organic chestnut crisp bread, chestnut	311	6.4	64.2	2.3	1.2	4.1	0.4	4724	3		13		0848206064453
+Le pain des fleurs, 100% organic chestnut crisp bread, chestnut	311	6.4	64.2	2.3	1.2	4.1	0.4	4724	3		13		0848206064453	crispbread:6.5
 Bona Mel Miel De Fleurs Sauvages	333	0.5	83	0.5	75		0.1	1	2				8437014473285
 Cortas Préparation aromatisante à la fleur d'oranger	4	0	0	0	0		0	0	-				0735143004355
 Simply Nature Whole Flex seeds	533	16.7	30	43.3	0		3.3		-				4099100152098
-S‘budge Fleish Frühstucks	232	13	2.3	19			6.9		-		150		9100000057699
-Allmax Pure Whey Protein Isolate ISO FLEX	400	90	6.7	1.7	0	3.3	0	200	-		30		0665553121154
+S‘budge Fleish Frühstucks	232	13	2.3	19			6.9		-		150		9100000057699	can:150
+Allmax Pure Whey Protein Isolate ISO FLEX	400	90	6.7	1.7	0	3.3	0	200	-		30		0665553121154	scoop:30
 Esn Flexpresso Whey Protein Coffee	368	70	9.8	4.6	3.4	4.2			-				4250519669113
 Fleury Michon Le torchon	115	22	0.5	2.8	0.5		1		-		180		6065758050015
-Fleur del sel with espelette pepper	0	0	0	0	0			37700			1		3558180031453
+Fleur del sel with espelette pepper	0	0	0	0	0			37700			1		3558180031453	tsp:4
 Barz Fleisch	240	13	2	20					-		100		0048452033115
 Fletchers Kara White Loaf *	242	8.2	48.1	1.3	3.2	2.7	0.4	216	-				5010066100045
 Esn Flexible Whey Protein Coffee	390	71	10	4	4.6	1.8	1.6	268	-		30		4250519680071
-Fleet Farm Mini Sour Gummi Worms	312	6.2	71.9	0	46.9	0	0	47	-		32		0034952369984
+Fleet Farm Mini Sour Gummi Worms	312	6.2	71.9	0	46.9	0	0	47	-		32		0034952369984	piece:4.6
 Flexwater	1	0	0	0	0		0	14000	-				5304000311193
-Metzgerei Fisch TRADITIONS-FLEISCHPLÄNZERL MIT BACON UND SCHNITTLauch	257	14.7	8	18.4	0.6	0.5	7	590	-		240		4335619459458
+Metzgerei Fisch TRADITIONS-FLEISCHPLÄNZERL MIT BACON UND SCHNITTLauch	257	14.7	8	18.4	0.6	0.5	7	590	-		240		4335619459458	piece:40
 Ritual Bar chocolate fleur de sel	550	10	45	40	25	10	25	575	-		20		0858739005137
 Trader Joe's Cold Smoked salmon fleurettes	184	21.1	3.9	9.2	2.6		2.6	447	-				00552424
 FIT & Flex Crunchy Granola Happy Berries	453	5.3	75.6	14.5	19	7.6	8.4	100	-		35		8908013252039
@@ -228,7 +228,7 @@ By Sainsbury's Yellow Flesh Nectarines	45	1.4	9	0.5	9		0.1	4	-				01585049
 Le Pain des Fleurs Organic crispbread Buckwheat	385	13	74.8	2.8	2.6	4.4	0.6	272	-				3380380092992
 Fleurieu Milk Full Cream	69	3.2	5	3.8	4.5		2.7	38	-		250		9337536000091
 Waitrose Milk Chocolate Filled With Fleur De Sel Caramel	527	6.7	50.3	32.4	47.4	3.7	20.2	197	-				5000169670170
-Waitrose Eat flexi meatballs	173	12.6	9.9	8.8	2.2	1.8			-		89		5000169624227
+Waitrose Eat flexi meatballs	173	12.6	9.9	8.8	2.2	1.8			-		89		5000169624227	piece:29.7
 M&M Meat Shop Fine fleur aux quatre fruits	322	4.3	42.6	14.8	19.1	1.7	6.1	212	4	406	115		0661815001882
 Flete Filetes De Merluza Empanados	209	11.5	17.3	10.2	0.3	0.9	1.8	244	3	330	100		2004060084176
 BUSS Fertiggerichte Tomaten Nudeltopf mit Fleischbällchen	89	4	6.5	4.9	3	1.5	2	320	4	412			5712871906828
@@ -236,14 +236,14 @@ Asda Extra Sweet Ready to Eat White Flesh Nectarines	42	1.4	9	0.3	9	1.2	0.3	120	
 M&S Food Purple Flesh Sweet Potatoes	98	1.2	21.3	0.3	5.7	2.4	0.1	39	1		80		29448050
 Fleury Michon Poulet au beurre	344	19	49	8	5		3.2	200	4	415			0774756207098
 Dinette Nationale Caramel à tartiner fleur de sel	316	1.8	21.8	23.9	21.7	0.8	16.2	1907				1	0709388290835
-All Max ISO Flex Caramel Macchiato Protein Powder	400	90	3.3	0				333	-		30		0665553216188
-Fleet Farm Marshmallow Bits	400	0	96.7	0	80	0	0	0	-		30		0034952372885
+All Max ISO Flex Caramel Macchiato Protein Powder	400	90	3.3	0				333	-		30		0665553216188	scoop:30
+Fleet Farm Marshmallow Bits	400	0	96.7	0	80	0	0	0	-		30		0034952372885	cup:40
 Lindt noir fleur de sel	567	6.7	60	33.3	46.7	6.7	20	133	-				0743434012156
 Fletcher's BACON Natural Maple Flavour & Alderwood Smoked	439	7.6	1.5	45.5	1.5		16.7	606	4	250 316	66		0063730521979
 Cedar Eau de fleur d'oranger	0	0	0	0	0		0	0					0062356501914
 Optimum Nutrition Barre Chocolat fleur de sel croustillant	402	32.7	36.4	18.2	3.5		9.8		-		55		5060751994671
 Cedar Eau de fleur d’orange	0	0	0	0	0		0	0	-				0062356501907
-Dujardin Cauliflower Rice Chou-fleur en riz	24	2.4	4.7	0.2	2.4	2.4	0	24	-		85		0850006067527
+Dujardin Cauliflower Rice Chou-fleur en riz	24	2.4	4.7	0.2	2.4	2.4	0	24	-		85		0850006067527	cup:2.5
 Flemings Chewy Muesli	409	6.3	61.7	13.7	24.3	7	7.3	80	-				9416050562510
 Flemings Chewy Muesli Choc Chip	411	6.3	66	13.7	22.3	8	8	90	-				9416050562312
 Fleur D'Olive Pink Balsamic Vinegar	133	0.7	26.7	0	26.7				2		15	1	8031430009990
@@ -251,8 +251,8 @@ Le pain des fleurs au riz noir	367	10	73.3	3.3	0		0	233	-				0848206080491
 President's Choice Trempette de chou-fleur epinards et artichauts	80	1	3	7	1	1	0.5	140	-				0060383026950
 The Farmers Table Yellow Flesh Potatoes	73	2	16.7	0	0.9	1.3	0	7			150		0803031100059
 Bauer Funken Laugenbrötchen Mit Fleischkäse	244	11	19	14	6.6		4.4	590	-		250		4001590505841
-Fleischmann's Bakery format quick-rise instant yeast	36	5.5	0	0					4	491	6		0064217007023
-Bas Du Fleuve Large White Eggs	152	12.4	1	10.5	0	0	3.3	124	-		105		0062209002223
+Fleischmann's Bakery format quick-rise instant yeast	36	5.5	0	0					4	491	6		0064217007023	tsp:5.5
+Bas Du Fleuve Large White Eggs	152	12.4	1	10.5	0	0	3.3	124	-		105		0062209002223	large egg:52.5
 Le pain des fleurs Organic Buckwheat Crispread	388	13.4	75.2	2.7	1.7		0.6		-				3380380092985
 Beurre de culture à la fleur de sel	70	0.1	0	8	0	0	5	65	2				0063602005217
 Bonduelle Chou fleur en riz	29	2.4	5.9	0	2.4	0	0		-				0055686210441
@@ -262,14 +262,14 @@ Chocolat lait fleur de sel	525	7.5	55	32.5	52.5	2.5	20	475	-				0753182153520
 Chocolat noir caramel fleur de sel	475	5	62.5	27.5	50	5	17.5	125	-				0663936775420
 Chocolat noir à la fleur de sel	525	5	60	30	50		17.5	200	-				0052302147334
 Chou-Fleur Fusilli	365	9.4	75.3	2.9	3.5		0.6	59	-				0885320010294
-Farmer's Market Yellow Fleshed Potatoes	80	2	17.3	0	0.7	2		7	-		150		0061483014731
+Farmer's Market Yellow Fleshed Potatoes	80	2	17.3	0	0.7	2		7	-		150		0061483014731	potato:150
 Fleischbällchen Kortoffeleintopf	92	3.6	5	6.2	0.5		2.7	340	-				24853446
 Flema Farine jaune de maïs	350	8	77	3	1	6	1		-				0062273451439
 Fleurs Sauvages brut	300	0	85	0	80		0	0	2				0676299093506
 Fleurs de forêt	300	0	85	0	80		0	0	2				0852139004349
 Fleurs d’ail	500	2	0	60	0		4		-				0625865004002
 Hankow er chang soda a la fleur de pêche	20	0	6	0	0		0		-			1	6971501250413
-Island Acres Yellow Fleshed Potatoes	73	2	16.7	0	0	1.3	0	7	-		150		0033383453460
+Island Acres Yellow Fleshed Potatoes	73	2	16.7	0	0	1.3	0	7	-		150		0033383453460	medium potato:150
 Le pain des fleurs Tartines craquantes figue	364	6.1	81.8	0	9.1		0	45	-				0848206074148
 Maïs soufflé à l’érable & fleur de sel	520	4	84	14	52		2	560	-				0814978005048
 Miel Fleurs Sauvages	60	0	17	0	16		0	0	2				0627843469612
@@ -282,30 +282,30 @@ Tête en fleurs miel crémeux	300	0	85	0	80	0	0		2				0061013000401
 Vega Fleur de Sel Caramel Protéines & Greens	367	66.7	16.7	6.7	3.3		1	1300	-				57634609
 Wholly Pizza croute au chou-fleur	201	3	31.3	7.5	2.2		2.2	522	-				0628250511093
 Alnatura Fine Fleur	300	0.5	75	0.5	75	0.5	0.1		-		300		9101424024441
-C Isabelle & Fils Yellow fleshed potatoes	110	4	24	0	0	1.3	0	0	-		150		0772123001171
+C Isabelle & Fils Yellow fleshed potatoes	110	4	24	0	0	1.3	0	0	-		150		0772123001171	average potato:150
 Vinaigre à la fleur de ciboulettte	125	0.7	25.8	0.6	19.1	0.5	0	68	2				0628634468036
 Stahlbush Island Farms Multi-Coloured Cauliflower Florets / Choux-fleurs Multicolores	18	1.2	3.5	0.2	1.2	2.4	0		-				0638882000957
-Bc Fresh Yellow Fleshed Potatoes	80	1.9	17.8	0	0.9	1.4		6	-		213		0033383457789
-Cassandra Bûche Chocolat Et Fleur De Sel	370	4.1	31.5	26	23.3	1.4	12.3	274	-		73		0775054100999
-Chocolat Boreal Chocolat Fleur De Sel	600	8.6	45.7	42.9	22.9	11.4	25.7	214	-		35		0872202000092
-Chocolat Favoris Mi Cuit Fleur De Sel	471	5.9	55.3	25.9	37.6	2.4	14.1	165	-		85		0765528804737
+Bc Fresh Yellow Fleshed Potatoes	80	1.9	17.8	0	0.9	1.4		6	-		213		0033383457789	potato:213
+Cassandra Bûche Chocolat Et Fleur De Sel	370	4.1	31.5	26	23.3	1.4	12.3	274	-		73		0775054100999	log:584
+Chocolat Boreal Chocolat Fleur De Sel	600	8.6	45.7	42.9	22.9	11.4	25.7	214	-		35		0872202000092	bar:70
+Chocolat Favoris Mi Cuit Fleur De Sel	471	5.9	55.3	25.9	37.6	2.4	14.1	165	-		85		0765528804737	unit:85
 Chocolaterie Fleur de Sel Chocolat au lait	525	7.5	60	30	55	2.5		112	-		40		0628719867020
-Chou-fleur Lyophilisé	400	20	44	24	20	20	4	1240	-		25		0628719276112
+Chou-fleur Lyophilisé	400	20	44	24	20	20	4	1240	-		25		0628719276112	sachet:25
 Flaveur Chocolat au lait Fleur de sel	550	7.5	52.5	37.5	47.5	2.5	22.5	188	-		40		0832659000700
-Fleetwood Acres Homestyle Bakery Banana Cookies	483	6.7	55	26.7	26.7	5	2.5	150	-		60		0060684000017
+Fleetwood Acres Homestyle Bakery Banana Cookies	483	6.7	55	26.7	26.7	5	2.5	150	-		60		0060684000017	cookie:60
 Fletchers Sweet Picked Cottage Pork Rolls	190	14	0	15	0	0	5	990	-		100		0216065011640
 Fletcher’s Pork Cottage Roll	190	14	0	15	0	0	5	990	-		100		0216065214522
-Fleur D’olive Moutarde Jalapeño	100	4	20	0				800	-		5		0031430011047
-Fleurons de brocoli - Compliments	35	3.5	5.9	0	1.2	2.4	0	24	-		85		0055742571011
+Fleur D’olive Moutarde Jalapeño	100	4	20	0				800	-		5		0031430011047	tsp:5
+Fleurons de brocoli - Compliments	35	3.5	5.9	0	1.2	2.4	0	24	-		85		0055742571011	cup:85
 Garden Isle Farms Yellow Fleshed Potatoes	68	2.7	17.6	0	1.4	2.7	0	0	-		148		0033383453491
 Le Petit Maraîcher Caramel Double Fraises Et Fleur De Sel	333	0.5	53.3	13.3	46.7		6.7	200	-		15	1	0628942651533
-Les Chants du Fleuve Kombucha Bleuet & Camerise	16	0	3.4	0	3.4				-		355	1	0628504710074
-Les Chants du Fleuve Kombucha Poire & Fleur D’oranger	21	0	5.1	0	5.1				-		355	1	0628504710142
-Les Fleurs du Malt Brownies Malted Flower	379	10.3	79.3	5.2	34.5	6.9	1.7	190	-		29		0628942295027
+Les Chants du Fleuve Kombucha Bleuet & Camerise	16	0	3.4	0	3.4				-		355	1	0628504710074	can:355
+Les Chants du Fleuve Kombucha Poire & Fleur D’oranger	21	0	5.1	0	5.1				-		355	1	0628504710142	can:355
+Les Fleurs du Malt Brownies Malted Flower	379	10.3	79.3	5.2	34.5	6.9	1.7	190	-		29		0628942295027	of mox:376.6
 Metro Yellow Flesh Potatoes	75	1.9	17.4	0	0.9	1.4	0	5	-		213		0059749967709
 NectArt des fleurs Chocomielleux	70	0.5	14	2	11		0.1		-		20		0890608000942
-Premiere Moisson Poppy Seed Boule with Fleur de Sel	271	8.6	54.3	2.1	1.4	2.9	0.3	700	-		70		0029145686010
-President's Choice Yellow Fleshed Potatoes	80	2	18	0	1	2		5	-		100		0060383708344
+Premiere Moisson Poppy Seed Boule with Fleur de Sel	271	8.6	54.3	2.1	1.4	2.9	0.3	700	-		70		0029145686010	slice:35
+President's Choice Yellow Fleshed Potatoes	80	2	18	0	1	2		5	-		100		0060383708344	potato:100
 Pêcherie Manicouagan Flétan De L’atlantique	110	21	0	2.5	0	0	0.7	55	-				0623995500265
 REWE Bio Fleischsalat mit Gurke	304	5.7	5.7	29	3.8	0.5		552	-		100		4337256588249
 Simon Turcotte Tartinade Rhubarbe Et Fleurs	167	0	40	0	33.3				-		15	1	0184867000066

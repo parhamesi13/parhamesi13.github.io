@@ -1,16 +1,16 @@
 Classic\' Eau De Source	0	0	0	0	0	0	0	0	1			1	3270190113508
 CRISTALINE Eau de Source au jus de fruits CITRONNADE 50cl	13	0	2.9	0	2.9	0	0	0	4	300 330 960a	100	1	3254381058694
 Marque Repère Eau de source de montagne Laqueuille	0	0	0	0	0	0	0	1	1		1500		3564700371107
-Yoplait Source Vanilla Yogurt	39	3.5	6.1	0	4.3	0	0	57	4	202 270 406 428 440 955	115		0056920124043
+Yoplait Source Vanilla Yogurt	39	3.5	6.1	0	4.3	0	0	57	4	202 270 406 428 440 955	115		0056920124043	cup:230
 Eau De Source	0	0	0	0	0		0		1				0671785501800
 Nature Source Organic gmofree vegan gluten free no artificial	536	17.9	35.7	39.3	21.4	7.1	3.6	268	3		28		0068110940111
 CRISTALINE Eau De Source 1L	0	0	0	0	0	0	0	2	1			1	3254381025887
 Yoplait Source Peach Yogurt	39	4	7	0	3	0.2	0	55	4	428			0056920124869
 CRISTALINE Eau de Source Pétillante 0,5L	0	0	0	0	0	0	0	8	1			1	3254381016922
-Yoplait Source 0% Raspberry Yogurt	39	3.5	6.1	0	4.3	0	0	57	4	129 202 330 331 406 428 955	115		0056920124852
+Yoplait Source 0% Raspberry Yogurt	39	3.5	6.1	0	4.3	0	0	57	4	129 202 330 331 406 428 955	115		0056920124852	cup:230
 Montellier - Eau de source naturelle gazéifiée, Lime	0	0	0	0	0	0	0	1	4	290	355		0056918000533
-Yoplait Source Plain Yogourt / Yogourt Nature	46	6.3	4.6	0	3.4	0	0	43	-		175		0056920143983
-Natur Source OLIO D'OLIVA Premium Almonds	607	21.4	21.4	50	3.6	10.7	3.6	893	-		28		0068110330820
+Yoplait Source Plain Yogourt / Yogourt Nature	46	6.3	4.6	0	3.4	0	0	43	-		175		0056920143983	cup:233.3
+Natur Source OLIO D'OLIVA Premium Almonds	607	21.4	21.4	50	3.6	10.7	3.6	893	-		28		0068110330820	cup:112
 Ondine Eau De Source	0	0	0	0	0	0	0	6	1		1000	1	3250390145769
 CRISTALINE Eau De Source 6x1.5L	0	0	0	0	0	0	0	12	1		1000	1	3274080001005
 Eco+ Leclerc eco Eau De Source De Montagne	0	0	0	0	0	0	0	1	1		1000	1	3450970070782
@@ -23,10 +23,10 @@ Selection Eau de source gazeifiee	0	0	0	0	0	0	0		4	290	1000	1	0059749899277
 Président Sustainably Sourced Wild Albacore Flaked White Tuna in Water	91	23.6	0	0			0	273	-		55		0060383019730
 Aldi The Foodie Market Source Of Fibre Fruit & Nut Mix	436	9.6	47.2	22.3	42	4.3	1.9	1	3	220	25		4088600564333
 Kirkland Natural Spring Water (Eau De Source Naturelle)	0	0	0	0	0	0	0	0	1				0096619500666
-Yoplait Source Cherry Yogurt 0%	39	3.5	6.1	0	4.3	0	0	57	-		115		0056920124883
+Yoplait Source Cherry Yogurt 0%	39	3.5	6.1	0	4.3	0	0	57	-		115		0056920124883	cup:230
 Nature Source Organic Salad Topper	536	17.9	35.7	39.3	21.4		3.6	268	-				0068110940128
 SunRype Fruit Source	324	1.1	86.5	0	78.4		0		-				0057961018629
-Nature Source Pumpkin Seeds BBQ	536	28.6	14.3	46.4		7.1			-		28		0068110760146
+Nature Source Pumpkin Seeds BBQ	536	28.6	14.3	46.4		7.1			-		28		0068110760146	sac:28
 President's Choice Stevia natural source calorie-free sweetener	0	0	0	0	0	0	0	0	-				0060383183615
 CRISTALINE Eau de Source au jus de fruits PECHE 1.5L	13	0	3.1	0	2.9	0	0	0	4	160 160d 300 330 960a		1	3254381047995
 CRISTALINE Eau de Source au jus de fruits PECHE 50cl	13	0	3.1	0	2.9	0	0	0	4	160 160d 300 330 960a		1	3254381048350
@@ -44,7 +44,7 @@ Amaro Eau de source	0	0	0	0	0		0		1			1	0060404005001
 Bebida Perrier Source	0	0	0	0					4	290	330	1	0055000204033
 Yoplait Source	40	4	5	0	3		0	22	4	327 330 331 410 428 440 955			0056920060204
 Irrésistibles Eau de source	0	0	0	0	0		0		1				0059749970549
-Natu Source Dry Roasted Pumpkin Seeds Sea Salt	571	28.6	10.7	50	0	7.1	8.9	500	-		28		0068110760184
+Natu Source Dry Roasted Pumpkin Seeds Sea Salt	571	28.6	10.7	50	0	7.1	8.9	500	-		28		0068110760184	bag:28
 Nature Source Gourmet Selection	571	17.9	35.7	42.9	17.9	10.7	7.1	375	-				0068110032021
 Nature Source Salad Topper Sriracha	536	14.3	42.9	35.7	21.4		3.6	286	-				0068110140627
 Nature Source Salted Hot Cocoa	536	17.9	42.9	39.3	17.9	7.1	5.4	339	-				0068110530046
@@ -52,38 +52,38 @@ Retour Aux Sources Ketchup Aux Fruits	133	2	33.3	0.7	26.7	2.7		633	-		15	1	08127
 Yoplait Source 0%	44	3.3	6.7	0	5.6		0	56	-				0056920447531
 Yoplait Source Yogurt	40	4	5	0	3		0	50	-				0056920060211
 Yoplait Source Yogurt Strawberry Peach Fieldberry Raspberry	40	4	6	0	4			55	-		100		0056920060716
-Superior Tofu Organic Tofu High in Calcium Source of Iron	118	14.1	1.2	7.1	0	4.7	1.2	0	-		85		0777433001064
+Superior Tofu Organic Tofu High in Calcium Source of Iron	118	14.1	1.2	7.1	0	4.7	1.2	0	-		85		0777433001064	package:425
 Nestlé Eau de source naturelle	0	0	0	0	0	0	0		1				0068274000171
 Eau de source ozonné	0	0	0	0	0		0	0	1				0059749876971
 Premier Protein Boisson fouetter source de protein	49	9.2	1.2	0.9	0.3		0.2	83	-				0643843714163
-Nature Source Smokey Praline	571	17.9	35.7	39.3	14.3	7.1	3.6	500	-		28		0068110530138
+Nature Source Smokey Praline	571	17.9	35.7	39.3	14.3	7.1	3.6	500	-		28		0068110530138	cup:112
 Crownfield B2d With Vitamin B12, B6 And D B6 -Source Of Iron	378	7.4	81.8	1.8	17	2.3	1.1	236	4		30		4335619092853
 Manila’s MANO MASA FSS WHERE Source of BRE A SALT PEPPER SE	515	8	55	28.5	1	4.5	3	255		330	20		5060314480146
 Cheez It Snap'd Cheddar Sourcream & Onion	536	6.7	63.3	26.7	3.3	3.3	5	733	4	270 296 322 330 621 627 631	30		0024100114870
 Co op Responsibly sourced 2 smoked mackerel fillets	255	21	0	22	0		4.9	712	-				5000128722858
 Peanut flour great for baking good source of plant protein	110	10	6	6	1	4	0	0					0856576005105
 Powdered peanut butter good source of plant protein	375	33.3	50	12.5	25		0	542	-				0856576005051
-Yoplait Source Proteine Cups	45	6	5	0	3			40	-		100		0056920136275
-Yoplait Source Yogourt Strawberry	46	6.1	5.2	0	3.5	0	0	39	-		115		0056920136282
+Yoplait Source Proteine Cups	45	6	5	0	3			40	-		100		0056920136275	container:100
+Yoplait Source Yogourt Strawberry	46	6.1	5.2	0	3.5	0	0	39	-		115		0056920136282	cup:230
 Death Wish Coffee Light Roast Premium Ground Coffee Sustainably Sourced Fair Trade &	397	14.4	40.2	15.4		19.8		74					0810063344375
 Natur Sources Amandes tamari	571	21.4	21.4	50	3.6	10.7	3.6		-		28		0068110030737
-NEWGATE CHICKEN NOODLE SOUP Source of Protein 43	45	1.6	7.7	0.7	1.1	0.5	0.2	177			400		4056489903604
-Mills 100% ALPINE MILK CHOCOLATE Milka SUSTAINABLY SOURC	560	7.9	48	36	47	3.5	16	86	4	322	28		7622202257780
+NEWGATE CHICKEN NOODLE SOUP Source of Protein 43	45	1.6	7.7	0.7	1.1	0.5	0.2	177			400		4056489903604	can:400
+Mills 100% ALPINE MILK CHOCOLATE Milka SUSTAINABLY SOURC	560	7.9	48	36	47	3.5	16	86	4	322	28		7622202257780	piece:7
 NaturesPlus Source of Life Multi-Vitamin & Mineral Supplements With Whole Food	10	1	2	0	0	1	0	0	4	341 460 463 572			0097467030589
 Mariani Pitted dried prunes good source of vitamin a	250	2.5	65	0	37.5	7.5	0	0	3		40		0071022533227
 Lidl Salmon Responsibly Sources Boneless	199	21.8	0.5	12.1	0.1	0.5	2.6	0	-		100		4056489895435
-Biolife Sourcream	200	3.3	6.7	16.7	3.3	0.9	11.7	50	2		30		0852440002508
-Source Atlantique Extra Virgin Olive Oil Cold Pressed	800	0	0	93.3	0		13.3	0	2		15	1	0734492264984
-Nature Source Plant-Based Salad Topper Wildberry	536	21.4	35.7	39.3	17.9	3.6	5.4	304	4		28		0068110760108
+Biolife Sourcream	200	3.3	6.7	16.7	3.3	0.9	11.7	50	2		30		0852440002508	tbsp:15
+Source Atlantique Extra Virgin Olive Oil Cold Pressed	800	0	0	93.3	0		13.3	0	2		15	1	0734492264984	tbsp:15
+Nature Source Plant-Based Salad Topper Wildberry	536	21.4	35.7	39.3	17.9	3.6	5.4	304	4		28		0068110760108	cup:112
 Source naturals® Magnesium Malate 1250 mg 180 Tab	100	0	30	0	0		0	50	-				0021078002611
 Premium deli cheese american excellent source of calcium	357	17.9	7.1	28.6	7.1	0	17.9	1250	4	270 340	28		0034500481083
 Source Atlantique Classico Sherry Vinegar	0	0	0	0				0			15	1	0734492397194
 Baker's Source Sourdough Deli Bread	267	10	50	3.3	1.7	1.7	0	367	-				0078982017422
 Bertolli sustainably sourced extra virgin olive oil	120	0	0	14			2		-		15	1	0041790603033
-Natur Source Roasted Garlic Salad Topper	571	25	21.4	46.4	7.1	7.1	5.4	643	-		28		0068110760153
+Natur Source Roasted Garlic Salad Topper	571	25	21.4	46.4	7.1	7.1	5.4	643	-		28		0068110760153	cup:112
 Source of Life Multi-Vitamin & Mineral Supplement Liquid	51	0	13.5	0	13.5	0	0	0	-				0097467306011
-Cadbury double DECKER 4BAR BARS SUSTAINABLY SOURCE	458	3.8	72.4	17.2	56.3	1.6	9.1	75	4	170 322 442 471 503	37		7622201438630
-Dairyleq 34 KCAL PER SLICE good source of LIGHT Tetum dairy	181	16	8.5	7.5	6.9	1.6	5.9	651			19		7622202268625
+Cadbury double DECKER 4BAR BARS SUSTAINABLY SOURCE	458	3.8	72.4	17.2	56.3	1.6	9.1	75	4	170 322 442 471 503	37		7622201438630	bar:37.3
+Dairyleq 34 KCAL PER SLICE good source of LIGHT Tetum dairy	181	16	8.5	7.5	6.9	1.6	5.9	651			19		7622202268625	slice:18.8
 Edmal Sourcrout	28	1.7	3.6	0.2	3.5		0.1	160	-				5903292000404
 Sourcherry juice drink	50	0.2	12	0.1	12	0.3	0	0	-				5202908000051
 Yoplait Source 0% M.F. Pineapple-Coconut-Banana flavour yogurt	35	4	5	0	3	0	0	51	4	202 327 410 428 440 955	100		0056920060761
@@ -97,7 +97,7 @@ Circle K Eau de source	0	0	0	0	0	0	0	0	1				0194283300176
 SUPPORTING SUSTAINABLY SOURCED COCOA Cadbury DAIRY	447	1.7	75	15	65	0.6	8	132					7622201412333
 Natur Source Pecan Pie Nut Mix	536	14.3	42.9	35.7	28.6		3.6	643	-				0068110330615
 Perrier Eau de source naturelle gazéifiée	0	0	0	0	0		0	0	-			1	0055000203968
-Protein Source Isowhey Protein Powder	375	78.1	3.1	3.1	3.1	0	1.6	422	-		32		0628823000108
+Protein Source Isowhey Protein Powder	375	78.1	3.1	3.1	3.1	0	1.6	422	-		32		0628823000108	scoop:32
 Selection Eau de source gazéifiée Mûre	0	0	0	0	0	0	0						0059749984515
 Real Food Source Organic Whey Protein	398	78.6	8.6	5.3	8.6	0	3.2	480	-		25		5060351973861
 Eau de source infusée de collagène	8	2	0	0	0	0	0						0840277000804
@@ -107,34 +107,34 @@ Eau de source gazéifié	0	0	0	0	0		0		1				0671785355045
 Eau de source gazéifiée	0	0	0	0	0		0	0	1				0627987300581
 Eau de source naturelle gazéifiés	0	0	0	0			0		1				0056918000410
 Esu dr source Perrier	0	0	0	0	0		0	0	-				0074780336628
-Max Source Sliced Peaches (Frozen)	36	0.7	9.3	0.3	7.9	1.4	0	0	-		140		0061749300189
-Natur Source Apple Pie Fruit & Nut Mix	536	14.3	46.4	35.7	25	7.1	5.4	250	-		28		0068110730057
-Nature Source Masala Premium Snack Mix	571	17.9	42.9	35.7	10.7	7.1	3.6	679	-		28		0068110730064
+Max Source Sliced Peaches (Frozen)	36	0.7	9.3	0.3	7.9	1.4	0	0	-		140		0061749300189	cup:140
+Natur Source Apple Pie Fruit & Nut Mix	536	14.3	46.4	35.7	25	7.1	5.4	250	-		28		0068110730057	cup:112
+Nature Source Masala Premium Snack Mix	571	17.9	42.9	35.7	10.7	7.1	3.6	679	-		28		0068110730064	cup:112
 Nature Source Olio d'Olio Premium Almonds	578	20	20	51.1	4.4	11.1	4.4	911	-				0068110700043
-Nature Source Salad Topper seeds	536	17.9	35.7	39.3	21.4	7.1	3.6	268	-		28		6009810950110
-Nature Source Tamari Dry Roasted Pumpkin Seeds	607	28.6	10.7	53.6	0	7.1	8.9	464	-		28		0068110760177
+Nature Source Salad Topper seeds	536	17.9	35.7	39.3	21.4	7.1	3.6	268	-		28		6009810950110	o:1
+Nature Source Tamari Dry Roasted Pumpkin Seeds	607	28.6	10.7	53.6	0	7.1	8.9	464	-		28		0068110760177	sac:28
 Protein Source Plant Protein	316	55.3	18.4	9.2	0	18.4	2.6	789	-		38		0628823000436
 Protein Source Whey Chocolate Protein	368	60.5	21.1	5.3	2.6		2.6	316	-		38		0628823000214
 Source	35	4	4	0	3		0	55	-				0056920060259
 Eau De Source Naturelle Gazéifiée Pamplemousse Rose, 10 X	0	0	0	0			0	0	1				0074780911542
 President's Choice Natural Source Whey Protein Chocolate	355	80.6	6.5	1.6	3.2	3.2	1	226	-		31		0060383095406
-Supplement Source Whey Isolate Chocolate	375	78.1	3.1	3.1	3.1	0	1.6	422	-		32		0832728000068
+Supplement Source Whey Isolate Chocolate	375	78.1	3.1	3.1	3.1	0	1.6	422	-		32		0832728000068	scoop:32
 IGA des Sources Crevette Au Cari & Lait De Coco	120	5	12	5		1		420	-		450		0851730001313
-Isowhey Vanilla Protein Powder By Protein Source	375	78.1	3.1	3.1	3.1	0	1.6	422	-		32		0628823000115
-Isoxp Dual Source Isolate Chocolate	411	55.6	22.2	11.1	0	17.8	4.4	733	-		45		0628823202113
-Jiayou Potato biscuit soy Source Flavor	533	6.7	60	30	8.3	0	0	567	-		60		6926145721690
+Isowhey Vanilla Protein Powder By Protein Source	375	78.1	3.1	3.1	3.1	0	1.6	422	-		32		0628823000115	scoop:32
+Isoxp Dual Source Isolate Chocolate	411	55.6	22.2	11.1	0	17.8	4.4	733	-		45		0628823202113	scoop:45
+Jiayou Potato biscuit soy Source Flavor	533	6.7	60	30	8.3	0	0	567	-		60		6926145721690	sac:10
 Kirkland Signature Eau de Source Naturelle	120	22.4	0	2.8			0.4	44	-		125		0255503834915
 Medtrition Pro source no carb	200	50	0	0	0	0	0	50	-		30	1	0794688115223
-Nature Source Cinnamon Crunch Sweet And Salty Mix	571	21.4	35.7	39.3	17.9		5.4	214	-		28		0068110530121
-Nature Source Fruit And Nut Mix Apple Pie	536	14.3	46.4	35.7	25	7.1	5.4	250	-		28		0068110530183
-Nature Source Gourmet Selection Nut Snack Mix	571	17.9	35.7	42.9	17.9	10.7	7.1	375	-		28		0068110530329
-Nature Source Pumpkin Seeds Apple Cider Roasted	571	28.6	21.4	46.4	10.7	7.1	8.9	786	-		28		0068110560265
-Nature Source Salad Topper Crunchy	536	14.3	39.3	35.7	17.9	7.1	3.6	464	-		28		5001004640624
+Nature Source Cinnamon Crunch Sweet And Salty Mix	571	21.4	35.7	39.3	17.9		5.4	214	-		28		0068110530121	cup:112
+Nature Source Fruit And Nut Mix Apple Pie	536	14.3	46.4	35.7	25	7.1	5.4	250	-		28		0068110530183	cup:112
+Nature Source Gourmet Selection Nut Snack Mix	571	17.9	35.7	42.9	17.9	10.7	7.1	375	-		28		0068110530329	cup:112
+Nature Source Pumpkin Seeds Apple Cider Roasted	571	28.6	21.4	46.4	10.7	7.1	8.9	786	-		28		0068110560265	cup:112
+Nature Source Salad Topper Crunchy	536	14.3	39.3	35.7	17.9	7.1	3.6	464	-		28		5001004640624	cup:84
 Saucisse des Sources Saucisse Bacon Fromage	200	15	7	12			4.5		-		100		0628114267012
 Saucisses Des Sources Saucisse Côté Levée BBQ	200	15	7	12	0	0	4.5	500	-		100		0628114267555
-Sunrype Fruit source blueberry pomegranatee bar	324	1.1	78.4	0	78.4	5.4		27	-		37		1055908079527
-Supplement Source Whey Isolate Vanilla Flavored	375	78.1	3.1	3.1	3.1	0	1.6	422	-		32		0832728000075
-Yoplait Source Vanilla Yogurt, No Sugar Added	39	3.5	6.1	0	4.3	0	0	57	-		115		0046020124043
+Sunrype Fruit source blueberry pomegranatee bar	324	1.1	78.4	0	78.4	5.4		27	-		37		1055908079527	bar:37
+Supplement Source Whey Isolate Vanilla Flavored	375	78.1	3.1	3.1	3.1	0	1.6	422	-		32		0832728000075	scoop:32
+Yoplait Source Vanilla Yogurt, No Sugar Added	39	3.5	6.1	0	4.3	0	0	57	-		115		0046020124043	cup:230
 Érablière Des Sources Chocolat Au Lait À L'érable	540	6	62	30	58	2	18	80	-		50		0063805779359
 Eau de source gazéfiée	0	0.2	0	0	0	0	0		-				0621489600064
 Nature Source	607	21.4	28.6	50	10.7	10.7	3.6	750	-				0068110034629

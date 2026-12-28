@@ -1,5 +1,5 @@
 Prego Traditional	58	1.7	10	0.8	7.5	2.5	0.2	392	3	330	120	1	0051000269775
-Prego Italian Sauce Traditional	56	1.7	10	0.8	7.5	2.5	0	392	3	330	120		0051000025494
+Prego Italian Sauce Traditional	56	1.7	10	0.8	7.5	2.5	0	392	3	330	120		0051000025494	cup:240
 Prego Homestyle Alfredo	133	1.7	5	11.7	1.7	0	5.8	650	4	415	60		0051000197597
 Prego Italian Sausage & Garlic	67	2.5	9.2	2.1	6.7	1.7	0.8	392	3	330	120		0051000129116
 Prego Roasted Garlic & Herb	56	1.7	10	0.8	7.5	2.5	0	392	4	330	120	1	0051000129109
@@ -16,9 +16,9 @@ Prego Mushroom Italian Sauce	60	2	12	1	9	3	0	470	3	330	120	1	0051000027962
 Prego Basil Pesto	562	6.2	12.5	56.2	0	0	0	812	3	270 330 392	100		0051000228161
 Prego sauces tomato & mushroom	58	1.7	10	1.2	7.5	1.7	0	400	3	330	120	1	0051000027955
 Prego Roasted Garlic Alfredo Sauce	133	1.7	6.7	10	1.7	0	2.5	500	-		60	1	0051000286413
-Prego Original Recipe	48	1.6	9.6	0.8	8	2.4	0	256			125	1	0063211026542
-Prego Spicy Marinara	64	0	10.4	2.4	5.6	2.4	0	344	-		125	1	0063211289428
-Prego sauces meat	54	1.5	9.2	1.2	7.7	1.5	0.4	362	4	330	130		0051000195302
+Prego Original Recipe	48	1.6	9.6	0.8	8	2.4	0	256			125	1	0063211026542	cup:250
+Prego Spicy Marinara	64	0	10.4	2.4	5.6	2.4	0	344	-		125	1	0063211289428	cup:250
+Prego sauces meat	54	1.5	9.2	1.2	7.7	1.5	0.4	362	4	330	130		0051000195302	cup:260
 Cole white Prego	133	1.7	5	11.7	0.8	0	5.8	650	4	150c 270 415	60	1	0051000222121
 Prego Creamy Tomato garlic	104	1.8	8.9	6	5.7	2.1	3.9	367		330			0051000292810
 Arroz Tucapel pregranado	289	7	63.4	0.8	1.2			13	-				7801420140139
@@ -55,5 +55,5 @@ Prego Bolognese	75	4.2	9.2	2.5	6.7	2.5	0.8	383	-		120	1	0051000286550
 Prego Parmesan Basil Sauce	58	1.7	10	1.2	6.7	1.7		383	-		120	1	0051000286901
 Prego Original	48	1.6	9.6	0.8	8	2.4		256	4	330	125	1	0063211041194
 Prego Three Cheese Pasta Sauce	48	1.6	8.8	1.2	6.4	1.6	0	376	-		125	1	0063211289411
-Prego Vegetable Stew	80	1.5	8	4.5	1.5	0	1.7	800	-		200		8600763026846
+Prego Vegetable Stew	80	1.5	8	4.5	1.5	0	1.7	800	-		200		8600763026846	container:400
 Noix prégermées et déshydratées	733	10	3.3	80	0		30	800	-				0627987181227

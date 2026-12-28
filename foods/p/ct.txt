@@ -3,14 +3,14 @@ Chabrior Barres de céréales chocolat noir (CT Spécial K) x6	406	7.7	72.7	8.6	
 The Fresh Market French Butter Croissants 4 ct	376	5.9	39.7	20.7	4.3	3.7	13.4	158	3				0233009005992
 Ct Bakery Mini beignes remplis (variés)	425	5	47.5	17.5	20	0	10	305	4	102 1100 150 1520 171 202 211 282 322 415 418 422 433 435 440 461 514 575	40		0813224005313
 Millsie Jalapeno & Lemon Cteamy Cashew Dip	233	6.7	6.7	20	0	3.3	3.3	567	-		30		0627843428251
-CT Bakery Cookies & Cream Doughnuts	400	4.6	50	20	22.3	1.5	8.5	338	-		130		0990007201039
+CT Bakery Cookies & Cream Doughnuts	400	4.6	50	20	22.3	1.5	8.5	338	-		130		0990007201039	donut:130
 CT Bakery Apple Fritter Donut	316	5.3	43.2	13.7	13.7	2.1	5.3	358	-		95		0813224007027
 Boca Original Vegan Veggie Burgers - 12 ct	113	19.7	9.9	1.4	0	5.6	0	620	4	150c 461 627 631	71		0759283001494
 Members Mark Brioche Slider Buns 34 CT	294	8.8	55.9	4.4	11.8	2.9	0	471	4		34		0255279206985
-Cambell's Campbell's Chunky Soup Beef/Ctry Veg	44	2.8	6.7	0.7	1.4	1.2	0.7	352	4	150a 322 415 620	432		0051000148780
-BoBo’s 20 ct PB&Js Multipack - 10 PB&Js Strawberry & 10 PB&Js Grape	383	6.7	65	13.3	26.7	3.3	6.7	117	4	330 415 422 440	60		0829262004782
-CTC FOOD Hello Kitty Rice Cracker Strawberry Senbei	514	2.9	71.4	22.9	17.1	0	10	400	4	428 621	30		0074601162368
-Wrigley's 5 gum Cobalt Mega Pack 35 ct	5	0	2	0	2		0	0	4	133 321 322 420 421 422 950 951	3		0022000017895
+Cambell's Campbell's Chunky Soup Beef/Ctry Veg	44	2.8	6.7	0.7	1.4	1.2	0.7	352	4	150a 322 415 620	432		0051000148780	container:432
+BoBo’s 20 ct PB&Js Multipack - 10 PB&Js Strawberry & 10 PB&Js Grape	383	6.7	65	13.3	26.7	3.3	6.7	117	4	330 415 422 440	60		0829262004782	bar:60
+CTC FOOD Hello Kitty Rice Cracker Strawberry Senbei	514	2.9	71.4	22.9	17.1	0	10	400	4	428 621	30		0074601162368	pc:4.3
+Wrigley's 5 gum Cobalt Mega Pack 35 ct	5	0	2	0	2		0	0	4	133 321 322 420 421 422 950 951	3		0022000017895	stick:2.7
 Ctc Japanese soft drink blueberry flavor	35	0	9.5	0	9.5	0	0	0	4	330	200	1	0074601176303
 Ctc Japanese marble soft drink mix variety flavors	35	0	9.5	0	9.5	0	0	0	4	330	200	1	0074601170974
 Member’s Mark Iced Cinnamon Rolls, 10 ct	385	6.6	67	9.9	35.2	2.2	4.4	374	4	202 270 306 322 330 392 410 412 415 435 440 471 472e	91		0255306408986
@@ -18,25 +18,25 @@ Totino's Pepperoni Pizza Rolls, 90 ct	247	7.1	35.3	9.4	2.4	1.2	2.4	435	4	160c 17
 Farmsdale Free Range, Organic, Grade A, Large Brown, Cage Free Eggs, 12 ct	140	12.7	0.3	9.8	0.3	0	2.6	124					0029922400033
 Harris Teeter Chicago Rolls 4 Ct	250	10	48.3	1.7	1.7	1.7	0	500	-				0072036959171
 7 Up Lemon Lime Soda Diet - 6 CT	1	0	0	0	0		0	80	4	212 330 385 950 951			0078000001624
-CTRL Meal Replacement	383	38.3	28.3	18.3	1.7	13.3	11.7	100	-		60		0850024421141
-Member's Mark All Natural Ciabatta Rolls 8 Ct	257	8.6	51.4	2.1	0	2.9	0	686	-		78		0228616304545
+CTRL Meal Replacement	383	38.3	28.3	18.3	1.7	13.3	11.7	100	-		60		0850024421141	scoop:30
+Member's Mark All Natural Ciabatta Rolls 8 Ct	257	8.6	51.4	2.1	0	2.9	0	686	-		78		0228616304545	roll:78
 Taqueria Style White Corn Tortillas 36 CT	212	3.8	42.3	2.9	3.8	5.8		38	-		52		0075202303075
 All-natural Eggs Extra Large Grade a Brown - 12 CT	143	12.5	0	8.9	0		3.6	143	-				0852810487126
-Welch's 22 ct Mango Peach Fruit snacks	308	4.4	74.9	0	44.1			0	-		23		0034856822608
+Welch's 22 ct Mango Peach Fruit snacks	308	4.4	74.9	0	44.1			0	-		23		0034856822608	pouch:22.7
 Raley's Dinner Rolls 12 Ct	255	7.3	45.5	4.5	5.5	1.8	1.8	418	-		55		0046567704395
-Stop & Shop Apple Cider Cake Donuts - 6 ct	452	5.6	42.3	28.2	15.5	0	12.7	480	-		71		0279348005002
+Stop & Shop Apple Cider Cake Donuts - 6 ct	452	5.6	42.3	28.2	15.5	0	12.7	480	-		71		0279348005002	donut:70.9
 Sainsbury's Pink&white mini marshmallows Sainsburs CTFORA SWEE	322	4.6	76	0.5	62.5		0.1	4	4	162 428			5063334000110
-CT Bakery Lemon Flavoured Paczki Donut	314	4.8	41.9	14.3	10.5	1	5.7	371	-		105		0813224007409
-CT Bakery Cinnamon Sugar Croissant Donuts	400	5.7	40	24.3	10	1.4	10	286	-		70		0990007201176
-CT Bakery Paczki Boston Cream Donuts	314	4.8	42.9	13.3	14.3	1	5.7	333	-		105		0813224007386
+CT Bakery Lemon Flavoured Paczki Donut	314	4.8	41.9	14.3	10.5	1	5.7	371	-		105		0813224007409	beigne:105
+CT Bakery Cinnamon Sugar Croissant Donuts	400	5.7	40	24.3	10	1.4	10	286	-		70		0990007201176	donut:70
+CT Bakery Paczki Boston Cream Donuts	314	4.8	42.9	13.3	14.3	1	5.7	333	-		105		0813224007386	donut:105
 CT Bakery Raspberry Flavoured Donuts	318	5.9	43.5	14.1	11.8	1.2	5.3	376	-		85		0813224007478
-CT Bakery Boston Cream Fall Donut	340	5.2	45.4	15.5	16.5	1	7.2	351	-		97		0990007201114
-CT Bakery Cookies And Cream Donut	400	4.6	50	20	22.3	1.5	8.5	338	-		130		0990007201435
-CT Bakery Donut	389	5.6	50	19.4	19.4	2.8	8.3	333	-		36		0090007201060
+CT Bakery Boston Cream Fall Donut	340	5.2	45.4	15.5	16.5	1	7.2	351	-		97		0990007201114	donut:97
+CT Bakery Cookies And Cream Donut	400	4.6	50	20	22.3	1.5	8.5	338	-		130		0990007201435	donut:130
+CT Bakery Donut	389	5.6	50	19.4	19.4	2.8	8.3	333	-		36		0090007201060	donut:36
 CT Bakery Mini Apple Caramel Flavoured Biscrunch Donutz	345	5.2	48.3	15.5	20.7	1.7	6	310	-		58		0990007200193
-CT Bakery Mini Strawberry Flavoured Donuts	345	5.2	48.3	15.5	22.4	1.7	6.9	310	-		58		0990007200063
-CT Bakery Mini Strawberry Raspberry Donuts	391	4.7	46.9	20.3	17.2	1.6	7.8	359	-		64		0990007200049
+CT Bakery Mini Strawberry Flavoured Donuts	345	5.2	48.3	15.5	22.4	1.7	6.9	310	-		58		0990007200063	unit:58
+CT Bakery Mini Strawberry Raspberry Donuts	391	4.7	46.9	20.3	17.2	1.6	7.8	359	-		64		0990007200049	beigne:32
 CT Bakery Raspberry Flavoured Paczki Donuts	314	4.8	43.8	13.3	12.4	1	5.7	371	-		105		0813224007423
-CT Bakery Raspberry Lime Donut	357	5.4	46.4	16.1	19.6	1.8	7.1	321	-		56		0090007202067
-CT bakery Boston Cream	333	4.8	43.7	15.1	14.3	1.6	6.3	373	-		126		0990007201022
+CT Bakery Raspberry Lime Donut	357	5.4	46.4	16.1	19.6	1.8	7.1	321	-		56		0090007202067	donut:56
+CT bakery Boston Cream	333	4.8	43.7	15.1	14.3	1.6	6.3	373	-		126		0990007201022	donut:126
 Ct Milk Protein Super Soft Sponge Bread Mango Cheese	343	10	46.7	13.3	10	0	3.3	343	-		30		6977149840214

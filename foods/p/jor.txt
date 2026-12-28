@@ -12,7 +12,7 @@ Jordans Crunchy Oat Granola Raisin & Almond	418	11	64	12	21	6.2	1.5	12	4				5010
 Jordans Muesli Bio Superfruits	360	11.2	61.8	5.5	10.2	9.4	1	12	3		45		5010477354051
 Jordans Frusli Juicy Blueberries Chewy Cereal Bars 6 x (180g)	385	5.7	72.9	6.9	28.6	4.9	1.5	12	4	440			5010477323194
 Jordans Pop & Crisp Miel	417	9	60	13	16	14	1.2	4	4	306	35		5010477367112
-Jordans Morning Crisp Wild About Berries	433	8.9	66.7	13.3	20	5.6	1.7	11	4		90		0737282363096
+Jordans Morning Crisp Wild About Berries	433	8.9	66.7	13.3	20	5.6	1.7	11	4		90		0737282363096	cup:180
 Jordans Granola chocolat noir	384	10.9	49.2	12.2	4.5	16.7	2.9	12	4	322			5010477370174
 Jordans Fruslí Blueberry Chewy Oat Bars	388	6	72	7.2	29.2	4	0.8	48	4	440	25		5010477368553
 Jordans Added Sugar Granola Triple Nut	440	9	47	20	9.5	18	3.7	12	4		45		5010477364654
@@ -62,11 +62,11 @@ Jordans Morning Crisp Marvellous Maple Pecan	430	7	53	19	19	6	2	35	4		90		073728
 Jordans Muesli Matin Biologique	382	7.3	61.8	9.1	10	5	3.6	10	3		55		0737282348154
 Jordans Organic Morning Crisp Outrageous Oats	480	8	78	14	22	6	2	0	4		55		0737282353615
 Jordans Morning Muesli Super Berry Medley	364	9.1	61.8	7.3	25.5	4	1.8	9			55		0737282348253
-Jordans Protein Granola Cluster	478	22.2	55.6	16.7	24.4	6.7	3.3	167	4		90		0737282367193
-Jordnö Sourdough Pan Loaf	245	10.9	44.5	2.7		2.7	0.5	209	-		110		0661172000092
+Jordans Protein Granola Cluster	478	22.2	55.6	16.7	24.4	6.7	3.3	167	4		90		0737282367193	cup:90
+Jordnö Sourdough Pan Loaf	245	10.9	44.5	2.7		2.7	0.5	209	-		110		0661172000092	slice:55
 Jordan s skinny syrups	3	0	0	0	0		0	0	4	150c			0653341400468
-Jordans Granola cluster Cocoa	478	22.2	56.7	16.7	24.4	6.7	3.9	167	-		90		0737282367216
-Jordans Simply Granola Crunchy Oat & Honey	418	10.9	66	10.9	17.3	6.2	1.6	11	3		45		5010477349651
+Jordans Granola cluster Cocoa	478	22.2	56.7	16.7	24.4	6.7	3.9	167	-		90		0737282367216	cup:90
+Jordans Simply Granola Crunchy Oat & Honey	418	10.9	66	10.9	17.3	6.2	1.6	11	3		45		5010477349651	serve:45
 San Jorge Original Crackers	446	7.1	75	10.7	10.7		7.1	625	4	322 500 503	28		7750106264617
 Jordan s skinny syrups salted caramel	0	0	0	0	0		0	267	4	150c 202 211 270 466 950 955			0696859178580
 San Jorge Soda crackers	425	7.5	75	11.2	2.5	0	5	775	-				7750106182607
@@ -78,7 +78,7 @@ Jensen Jordbær&Eple Økol 4mnd 120g Ellas	45	0.4	10.2	0.4	9.8		0.1	12					50601
 Jordan’s Frusli Hazelnut Raisin	401	7.1	66	10.7	27	4.3	1.2	12	-		25		5010477368614
 Jordans Country Crisp Flame Raisin	416	8	68	11	29	5.1	1.5	12	4				5010477303004
 Jordans Crispy oat clusters maple and pecan	473	7.6	59.1	21.3	21.1	7.2	2.3	40	4		45		5010477352859
-Jordans Crunchy Granola Thins Mixed Berry	450	8.1	62.5	16.2	15.6	7.5	1.9	25	4	322	16		5010477368935
+Jordans Crunchy Granola Thins Mixed Berry	450	8.1	62.5	16.2	15.6	7.5	1.9	25	4	322	16		5010477368935	biscuit:16
 Jordans County Crisp Crunchy Oat Clusters Chunky Nuts	462	10.9	60	19.1	17.8	6	2.4	0	-		45		5010477369734
 Jordans Crunchy Oat Granola Bursting with Berries	422	10.4	62.2	13.6	17.1	7.1	2.7	11	4		45		5010477346216
 Jordans Country crisp honey and nut	455	9.4	61	18	22	5.5	2	12			45		5010477342713
@@ -89,18 +89,18 @@ Jordans Organic Porridge Oats	379	12.5	70	7.2	1	8.1	1.3	12					5010477201102
 Jordans Crunchy Oat Clusters Wild About Berries	434	9.1	66.4	13.1	20.2	6	1.8	11	4		45		5010477349637
 Jordans Frusli 6 X Sticky Toffee & Apple Cereal Bars	375	6.4	70.8	6.3	29.9	4.9	0.8	20	4	330 332 440			5010477364593
 Rema 1000 Jordbærmarmelade	186	0	45	0	44	1.6	0	20	4	202 330 440	280		5705830012777
-Streit's, assorted jordan almonds	450	5	80	15	75	2.5	0	0	4	102 127 132 133 171 414 903	40		0070227502120
+Streit's, assorted jordan almonds	450	5	80	15	75	2.5	0	0	4	102 127 132 133 171 414 903	40		0070227502120	piece:3.1
 Jordan's Skinny Mixes Salted Caramel Sauce Topping	0	0	0	0				700	4	102 129 150a 171 200 211 270 466 950	15	1	0850033079388
 Jordan's Skinny Syrups Coconut	3	0	0	0	0		0	0	4	202 211 330 466 950 955			0748252499752
 Jordan's Skinny Syrups Mocha	0	0	0	0				33	4	150c 202 211 270 466 950 955	30		0794504908114
 Panaderia San Jorge Water Crackers	383	13.3	76.7	3.3	3.3		1.7	600	3	500	30		7750106000048
 Jordans Cashews Raspberry Granola	430	11.3	64.4	12.4	7.3	4.1	2.5	15	-		45		5010477368836
-Jordan's Skinny Mixes Double Fudge Sauce Topping	0	0	0	0	0	0	0	267	4	200 211 331 338 412 440 950 955	15		0197874001629
+Jordan's Skinny Mixes Double Fudge Sauce Topping	0	0	0	0	0	0	0	267	4	200 211 331 338 412 440 950 955	15		0197874001629	tbsp:15
 Jordan's Skinny Syrups - Pistachio Latte	0	0	0	0	0	0	0	0	-		30	1	0197874000837
-Jordan’s Skinny Mixes Raspberry Syrup	0	0	0	0	0			0	-		30	1	0197874000943
+Jordan’s Skinny Mixes Raspberry Syrup	0	0	0	0	0			0	-		30	1	0197874000943	tbsp:15
 Sugar free cinnamon vanilla jordans skinny syrups	0	0	0	0	0		0	52	4	150c 202 211 330 466 950 955			0748252501257
 Egelykke Jordbær Yoghurt	88	3.2	11	3.1	11		2	35	-				5712877904439
-Ekologisk (IKEA) Ekolgisk SYLT JORDGUBB	194	0	44.4	0	38.9	0	0	0	-		18		1104729330000
+Ekologisk (IKEA) Ekolgisk SYLT JORDGUBB	194	0	44.4	0	38.9	0	0	0	-		18		1104729330000	tbsp:18
 Gardėsis Jorė	253	8.4	46.6	5	6.2	5.3	0.6		-		32		4770068196804
 Jordan Almonds Extra Fine	433	6.7	76.7	13.3	70	3.3	0	0	-				0700029102142
 Jordan's Skinny Mixes Butter Toffee Syrup	0	0	0	0	0	0	0	17	-		30	1	0197874000134

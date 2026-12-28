@@ -25,7 +25,7 @@ Maître Prunille Abricots secs moelleux	193	2	42	0.3	32	4.6	0.1	28	3	220	30		350
 Muesli fruits secs amandes & noisettes	353	11	60	5.2	15	11	0.7	12	3		45		3256228686589
 Bio Village Muesli floconneux fruits secs Raisins figues abricots graines	382	10	61	9	11	7.7	1.4	4	3		40		3564707090773
 Marque Repère Pistaches grillées à sec	611	25	11	50	9	8.6	6.5	320	3		25		3564700397114
-Pop Secret Movie Theater Butter Premium Popcorn	520	8	48	32	0	8	16	1080	4	160c 392	25		0023896178547
+Pop Secret Movie Theater Butter Premium Popcorn	520	8	48	32	0	8	16	1080	4	160c 392	25		0023896178547	tbsps unpopped:12.5
 Tossolia Tofu grillé tomates séchées basilic	188	17	2.9	12	1	1.3	1.6	511	3		70		3483460820147
 SUN fruits secs Amandes décortiquées	593	24	5.6	53	4	11	4.3	4	1		30		3068230000563
 Fromage frais Nature Malo 20% *Matières grasses sur extrait sec soit	68	6.1	4.1	3	3.4	0	2.3	32	3	202	100		3278691190011
@@ -35,14 +35,14 @@ Laura Secord Tartinade Chocolat Noir	550	5	50	35	50	5	7.5	5	4	322	19		0063675007
 Biofruitsec Papaye Red Solo Du Cameron En Tranches Sechees	289	3.4	62.1	0.6	25.4	0	0.2	0	-				3760025650051
 Kirkland Amandes grillées a sec	600	20	20	54	4	10	3	400					0096619246762
 Sunny Fruit Organic Apricots // Organic Dried Apricots/Abricots Secs Organique	240	4	62	0	52	1.3	0	0	1				0842515006845
-Laura Secord Dark Chocolate 85% Cocoa De Cacao	575	10	37.5	47.5	15	10	30	0	4	322	40		0067300881029
+Laura Secord Dark Chocolate 85% Cocoa De Cacao	575	10	37.5	47.5	15	10	30	0	4	322	40		0067300881029	piece:10
 Jonhvince Bananes Séchées	540	2	60	32	16		28	0	-				0055144411656
 Saucisson sec de porc nature	340	22	2	28	2		10	2540	3				0880446000297
 Ilios Tomates séchées	267	6.7	30	13.3	23.3	6.7	1.7	867	-				0751488672356
 Laura Secord Dark Chocolate	550	10	47.5	40	5	10	25		-		40		0067300881005
-Laura Secord Dark Chocolate Spread	550	5	50	35	50	5	7.5	5	-		20		0063675012785
+Laura Secord Dark Chocolate Spread	550	5	50	35	50	5	7.5	5	-		20		0063675012785	tbsp:20
 Laura Secord Tartinade aux noisettes	550	2.5	60	35	60	0	7.5	15	-		20		0063675012792
-Le Grand Live Pesto Sun-Dried Tomato / Pesto Vivant Tomates Séchées	214	3.6	10.7	17.9	3.6	0	1.8	1607	-		60		0773798015036
+Le Grand Live Pesto Sun-Dried Tomato / Pesto Vivant Tomates Séchées	214	3.6	10.7	17.9	3.6	0	1.8	1607	-		60		0773798015036	tbsp:15
 Lidl Mélange de fruits secs	646	20.4	6.4	58	4.2	8.5	6.4	4	-		200		20046538
 Bleuets séchés enrobés chocolat noir	425	5	65	25	57.5	7.5	15	0	-				0628006010290
 Laura Secord Milk Chocolate Chips	533	6.7	60	30	60	0	20	67	-				0067300891264
@@ -50,12 +50,12 @@ Erdbeer-Maracuja Viande séchée aux herbes printanières	479	24	46	21	20	5	3	17
 Polli Pomodori Secchi A Filetti	210	3.4	9.9	15	7.7		1.6	1000	3	330	190		8001310346118
 Bénenuts Cacahuètes grillées à sec	615	27	7.2	51	4.9	8	8.7	560	4	100 160c 414	30		3168930003946
 Bouton d'Or Tomates séchées marinées à l'huile	147	2.3	4.3	12	4.3	6.3	1.3	1816	3	300 330	40		3250391531318
-Earthly Grains 90 Seconds Cilantro White Rice	152	2.8	30	2.4	0.8	1.2	0.8	212	4	412	250		4061463670083
+Earthly Grains 90 Seconds Cilantro White Rice	152	2.8	30	2.4	0.8	1.2	0.8	212	4	412	250		4061463670083	pouch:250
 Second Nature Dark Chocolate Medley	571	14.3	39.3	42.9	25	7.1	10.7	89	4	322	28		0077034011494
 Simply nature Ninety second quinoa and brown rice	169	3.6	32.1	2.8	0	2.4	0.6	157	3		249		4099100168785
 Nutiva Coconut Secret coconut aminos Soy-Free Soy Sauce Alternative	100	0	20	0	20			1800	3		5	1	0851492002108
 Nutiva Coconut Secret coconut aminos Original	100	0	26.7	0	20	0	0	1800	3		15	1	0851492002863
-Pop Secret Homestyle Butter Microwave Popcorn	520	8	48	32	0	8	16	1160	4	392	25		0023896178646
+Pop Secret Homestyle Butter Microwave Popcorn	520	8	48	32	0	8	16	1160	4	392	25		0023896178646	tbsp:12.5
 Brousse & Fils Mini Figues Séchées	291	2.8	66	0.5	36	8.6	0.1	8	1				3191220009533
 Cereal Bio Quinoa royal Tomates séchées & piment d'Espelette	39	1.4	5.5	0.9	1.1	1.7	0.1	107	3		220		3175681248540
 Boursin Fromage aux 3 noix et aux figues séchées	397	7.9	6.7	37	6.5		24	368	4	202			3073781075007
@@ -70,9 +70,9 @@ Carrefour Jambon sec a l italienne	245	28	0.5	15	0.5	0.5	5.7	1600	3		17		3270190
 L'atelier blini Houmous extra aux tomates sechees	243	6.4	9.7	18.4	2.1	7	1.6	228	4	202 300 330			3292070008841
 Carrefour Cacahuètes aromatisées grillées à sec	623	27	18	48	6.6	6.6	5.9	640	4	160c 414			3270190175216
 Saclà Tomates Séchées Au Soleil	208	3.9	8.2	16	7.5		1.8	1280	4	270 330 509			8001060023604
-Great Value Long Grain & Wild Rice Seasoned 90 Second Rice	152	3.6	30.8	1.8	0	1.6	0.2	372	3		250		0194346526413
-Trader Joe's Hot & Spicy Chicken Wings Sections	217	16.3	4.3	15.2	0	1.1	4.3	500	4	415	92		00525916
-Kroger 90 Second Jasmine Rice	185	3.2	39.2	1.2	0	0.8	0	0	3	330	250		0011110019509
+Great Value Long Grain & Wild Rice Seasoned 90 Second Rice	152	3.6	30.8	1.8	0	1.6	0.2	372	3		250		0194346526413	container:250
+Trader Joe's Hot & Spicy Chicken Wings Sections	217	16.3	4.3	15.2	0	1.1	4.3	500	4	415	92		00525916	wing section:30.7
+Kroger 90 Second Jasmine Rice	185	3.2	39.2	1.2	0	0.8	0	0	3	330	250		0011110019509	bag:250
 Compliments Canneberges séchées	325	0	82.5	1.2	65	2	0	0	3		40		0055742370348
 Laura Secord Café latté barre de chocolat	550	7.5	60	32.5	55	2.5	20	75	4	322	40		0067300862882
 Laura Secord Maple Crunch milk chocolate	526	5	65	27.5	60	1	17.5	0	4	322	40		0067300860758
@@ -89,9 +89,9 @@ Sipousse Saucisse séchée fromage bleu	400	36	2	26	0		10	936					0628843000027
 Laura Secord Hot Chocolate Mix	400	4	80	6	64	4	6	360	4	412	28		0621777215451
 Null Tomate séchées au soleil	64	1.6	7.2	3.2	4	1.6	0.4	384		330			0057000330118
 Irrésistibles Raisins secs Sultana	350	2.5	80	0	67.5	2	0	12	-		40		0059749885126
-Splendido Tomate séchée	300	3.3	20	23.3	10	6.7	1.7	1933	-		30		0060383010942
+Splendido Tomate séchée	300	3.3	20	23.3	10	6.7	1.7	1933	-		30		0060383010942	piece:2
 Laura Secord Premium milk chocolate	550	7.5	55	37.5	50	2.5	22.5	75	-				0067300892544
-Null Avoine et raisins secs	421	5.3	68.4	15.8	36.8	5.3	3.9	355	4	175 500	38		0061483010191
+Null Avoine et raisins secs	421	5.3	68.4	15.8	36.8	5.3	3.9	355	4	175 500	38		0061483010191	cookie:38
 Raisins secs sultana	300	2.5	80	0	60	2.5	0	0	3				0059749976572
 Abricots séchés	250	2.5	62.5	0	52.5		0	0	-				0626394837420
 Cedar Figues séchées	250	2.5	65	1	47.5	10	0.2	0	-		40		0062356547783
@@ -103,7 +103,7 @@ Laura Secord 70% Cocoa Dark Chocolate Orange	550	7.5	47.5	40	30	10	25		-				0067
 Laura Secord Maple crunch - croquant à l'erable	520	4	60	32	52		18	0	-				0065928151074
 Les Soeurs En Vrac Canneberges entieres séchées	340	0	85	0	72.5	5	0	5	-		40		0623157000657
 Raisins secs Thomson	300	2.5	77.5	0	65	4.2	0	5	3				0060383058074
-Saum-Mom Saumon fumé et séché	400	56	5.3	17.3	4		3.3	2333	-		75		0628451106203
+Saum-Mom Saumon fumé et séché	400	56	5.3	17.3	4		3.3	2333	-		75		0628451106203	filet:75
 Selection Bananes Séchées	500	2.5	67.5	25	17.5	12.5	22.5	0	-				0059749981811
 Selection Canneberges sucrées , séchées	325	0	82.5	0	67.5	5	0	0	-				0059749976893
 Abricot séchés	300	2.5	72.5	0	60		0		-				0068297802776
@@ -112,8 +112,8 @@ Baies de goji séchées	350	12.5	75	3.8	45		0.5	275	-				0776703595401
 Bananes séchées	540	2	60	30	16	4	28	0	-				0055144527630
 Chocolat Laura Secord 70% de cacao	550	10	47.5	40	30	10	25		4	322			0067300870702
 Irrésistibles Canneberges séchées	300	0	80	0	65		0	0	-				0059749962919
-Laura Secord Choc Hazelnut Chocolate Bar	556	8.3	50	38.9	44.4	2.8	19.4	69	-		36		0067300870733
-Laura Secord Shortbread Fingers	529	5.9	61.8	29.4	17.6	0	17.6	324	-		34		0621777219923
+Laura Secord Choc Hazelnut Chocolate Bar	556	8.3	50	38.9	44.4	2.8	19.4	69	-		36		0067300870733	piece:9
+Laura Secord Shortbread Fingers	529	5.9	61.8	29.4	17.6	0	17.6	324	-		34		0621777219923	cookie:17
 Laura secord Hot chocolate mix kcups for keurig brewers	400	6.7	73.3	10	60	6.7	10	1200	-		236		0663447217174
 Prana Amandes rôties à sec à la fumée d'hickory	560	20	28	46	12		3	700	-				0877693001993
 Raisins sec Sultana	350	2.5	80	0	67.5		0		-				0059749885133
@@ -123,8 +123,8 @@ Saucissons sec	333	33.3	3.3	20	0	0	6.7	2133	-				0628451725039
 Selection Mangues séchées	350	0.2	85	0	67.5	2.5	0	138	-				0059749982016
 Selection Raisins secs Thompson	300	2.5	80	0	60		0		-				0059749976541
 Tomates séchées	187	2.7	8	13.3	2.7		2.9	1213	-				8005391209768
-Laura Secord Fruity Jellies	333	0.6	83.3	0	83.3	0	0	97	-		36		0067300870986
-Laura Secord Shortbread Cookies	533	3.3	53.3	33.3	23.3	0	20	217	-		30		0067300872218
+Laura Secord Fruity Jellies	333	0.6	83.3	0	83.3	0	0	97	-		36		0067300870986	morceaux:12
+Laura Secord Shortbread Cookies	533	3.3	53.3	33.3	23.3	0	20	217	-		30		0067300872218	cookie:15
 Maille Tomates séchées	190	2.4	4	17	4	6.4	7.3		-		30		20164908
 President's Choice Tomates Séchées Au Soleil	188	6.2	18.8	9.4	12.5	6.2	1.2	1050	-		16		21925740
 Ananas séchés	340	2	86	0	80		0	270	-				0664989609854
@@ -136,98 +136,98 @@ Mangues séchées	333	2.4	83.3	0	64.3		0	155	-				0716221055803
 Section de mandarines	75	0	17.8	0	15		0	0	-				0059749896900
 Mars Secret centre biscuits	535	5.5	58	30	42		17	128	4	322 476 500 503	16		5056357909812
 Polli Tomates Cerises Séchées à l'huile	186	3.3	9.7	13.3	8	1.2	1.5	968	3	300 330			8001310004414
-Simply Nature 90 Second Barley & Lentils	185	8.8	31.3	2.8	0	7.2	0.4	281	3		249		4099100150254
+Simply Nature 90 Second Barley & Lentils	185	8.8	31.3	2.8	0	7.2	0.4	281	3		249		4099100150254	package:249
 Pop Secret Popcorn	520	8	48	32	0	8	16	1160	4		25		0023896800271
 Delhaize Dattes séchés deglet nour	289	2.3	64.5	0.5	59.1	7.2	0	0	4	202			5400111321721
 90 Second rice Quick Rice	150	2.9	30	2.5	0.8	1.2	0.8	212	4	412	240		0194346263738
-Aldis Grains 90 Second Basmati Rice	141	3.2	28.9	1.6	0	0.4	0.2	0	4	322	249		4061461141554
+Aldis Grains 90 Second Basmati Rice	141	3.2	28.9	1.6	0	0.4	0.2	0	4	322	249		4061461141554	pouch:249
 Guy Fieri Flavor Town Secret Sauce	379	0	13.8	34.5	13.8	0	5.2	759	4	202 211 270 385 414 415	29		0046015174374
-Second Nature Smart Mix - Keto Crunch	645	16.1	22.6	58.1	3.2	9.7	8.1	323			31		0077034013405
+Second Nature Smart Mix - Keto Crunch	645	16.1	22.6	58.1	3.2	9.7	8.1	323			31		0077034013405	tbsp:10.3
 Second Nature California Medley	464	10.7	57.1	25	35.7	7.1	1.8	0	3		28		0077034011487
 Second Nature Wholesome Medley	500	14.3	50	32.1	35.7	7.1	7.1	125	4	322	28		0077034081503
 Aldi Earthly grain90 second microwavable white rice jasmine	193	3.6	39.3	2.9		0.7	0.4		4	322 414 415	140		4099100136388
-Ching's Secret Hot Garlic	425	11	63.8	14	2.7	8.2	7.2	1583	4	319 330 452 500 501 508 551 635	60		8901595963362
-Great Value Jasmine Rice 90 Second Rice	184	2.8	35.2	3.2	0	0	0.4	0	4	322	250		0078742347028
-Lipton Recipe secrets	286	0	57.1	0	14.3		0	9857	4	150c 621 627 631	7		0041000005190
+Ching's Secret Hot Garlic	425	11	63.8	14	2.7	8.2	7.2	1583	4	319 330 452 500 501 508 551 635	60		8901595963362	pack:60
+Great Value Jasmine Rice 90 Second Rice	184	2.8	35.2	3.2	0	0	0.4	0	4	322	250		0078742347028	pouch:250
+Lipton Recipe secrets	286	0	57.1	0	14.3		0	9857	4	150c 621 627 631	7		0041000005190	tbsp:3.5
 Woolworths Secret Burger Sauce	410	5	12	40.5	10	5	5	670	4	1422 160c 202 330 415	20	1	9339687034963
 Earthly Grains 90 Second Microwavable White Rice Roasted Chicken Flavored with Herbs	156	3.6	32	1.8	0.4	2	0.2	368	4	412	250		4061463785206
 Little secrets, sea salted peanut candies, dark chocolate	494	9.4	56.5	30.6	44.7	7.1	11.8	165	4	322 414 903 905 905a	42		0859453005380
-Pop Secret Sweet 'n crunchy premium popcorn	486	2.9	51.4	34.3		2.9	17.1	229	4	102 110 132 319 322 953 955	35		0023896299402
+Pop Secret Sweet 'n crunchy premium popcorn	486	2.9	51.4	34.3		2.9	17.1	229	4	102 110 132 319 322 953 955	35		0023896299402	tbsp:17.5
 Vacadillos Carne seca	321	53.6	0	10.7	0	0		1540	-		28		0850032032339
-Aldi 90 Second Basmati Rice	183	4.2	35	2.9	0	0.8	0.4	0	4	414	120		4099100136371
-Great Value Roasted Chicken Flavored 90 Second Rice	148	2.8	29.6	2.4	0	1.2	0.4	420	-		250		0194346526390
+Aldi 90 Second Basmati Rice	183	4.2	35	2.9	0	0.8	0.4	0	4	414	120		4099100136371	bag:240
+Great Value Roasted Chicken Flavored 90 Second Rice	148	2.8	29.6	2.4	0	1.2	0.4	420	-		250		0194346526390	container:250
 Pop Secret Double Butter Popcorn	520	8	48	32	0	8	16	1080	-				0023896800172
 tomate seco Emperatriz	140	2.9	7.8	9.5	5.2	5.7	1.3	1	-				8410972240106
 SamaritHanna Jocoque seco	138	9	3	10	2	0	6	124	-				7503027191001
-Simply Nature Jasmine 90 Seconds	161	2.8	35.7	0.8		2		2	-		249		4061463399052
+Simply Nature Jasmine 90 Seconds	161	2.8	35.7	0.8		2		2	-		249		4061463399052	pouch:249
 Oulana Saucisson Sec	425	26	1.6	35	1.5	0.1	15	1692	4	252	100		4335619017368
 Tre Marie Panettone Raisins Secs	373	6.6	52	15	29		9.2	120	4	471	100		8004205030031
 Aldi Frutos secos	630	19	7.2	56	4.6	10	7.8		-		25		2034060112197
-Coconut Secret Coconut Nectar	367	0	86.7	0	86.7		0	0			15	1	0851492002016
-Fresh & Easy Saucisson sec pur porc	455	23	2.8	39	2.1	1.3	16	1800	4	252	156		20045456
+Coconut Secret Coconut Nectar	367	0	86.7	0	86.7		0	0			15	1	0851492002016	tbsp:15
+Fresh & Easy Saucisson sec pur porc	455	23	2.8	39	2.1	1.3	16	1800	4	252	156		20045456	pack:312
 Ecovida Quinola Berries Barra de Cereal con Frutos Secos y Cranberries	384	7.5	64	10.5	0.5	0	3.5	71	4	1200 150a 202 330 422 955 965	30		7803520002409
 Limited Edition Pringles Santa's Secret Flavour	519	6.1	54	30	2.1	4.2	2.9	256	4	160b 330 471 635			5053990188956
 Simply Nature 90 Second Farro	193	6.4	38.2	1.4	0.4	4.8	0.2	241	3		249		4099100150247
 Biome Secret Meal Replacement Superfood Shake Powder (chocolate)	404	42.6	31.9	14.9	1.1	12.8	6.4	204	4	1100 1101 1104 322 412 414 955	94		2314791426702
 Earthly Grains 90 Second Long Grain And Wild Rice	164	3.2	36	0.6	1.2	2	0	388	4	330	250		4061464165717
-Great Value Brown Rice 90 Second Rice	184	4	36.4	2.4	0.4	2	0.4	4	3		250		0078742347004
+Great Value Brown Rice 90 Second Rice	184	4	36.4	2.4	0.4	2	0.4	4	3		250		0078742347004	pouch:250
 Kroger 90 Second Basmati Rice	176	4	33.6	2.4	0	0	0	0	4	322	125		0011110138224
 Kroger 90 Second Long Grain & Wild Rice	157	3.6	32.1	1.4	0.7	0.7	0	379	4	322	140		0011110105882
 Palmers Arroz de secreto ibérico cn setas	206	4.6	26.9	9.3	1	2	2.5	640	4	905 905a 905c			01018158
-Pop Secret Jumbo Popping Corn	364	9.1	69.7	4.5	0	15.2	0	0			33		0023896177120
-Pop Secret Premium Popcorn	520	8	48	32	0	8	16	1080	4	319	25		0023896166704
-Simply Nature 90 Second Quinoa & Brown Rice	160	3.6	33.6	2.5	1.4	2.1	0	221	3		140		4061463740427
+Pop Secret Jumbo Popping Corn	364	9.1	69.7	4.5	0	15.2	0	0			33		0023896177120	tbsp:11
+Pop Secret Premium Popcorn	520	8	48	32	0	8	16	1080	4	319	25		0023896166704	tbsp:12.5
+Simply Nature 90 Second Quinoa & Brown Rice	160	3.6	33.6	2.5	1.4	2.1	0	221	3		140		4061463740427	cup:140
 Vacadillos Carne Seca Chipotle Honey	298	52.6	3.5	8.8	0	0	1.8	1510	4	330	57		0850032032230
 Vaquero Bandido Carne Seca	393	60.7	0	17.9	0	0	3.6	1071	3		28		0860012732210
-Vaquero Bandito Carne seca	100	16	0	5	0	0	1	300	3		56		0860012732227
+Vaquero Bandito Carne seca	100	16	0	5	0	0	1	300	3		56		0860012732227	container:56
 Vigo 90 Second Yellow	172	3.1	32	3.5	0.8	0.8	0.4	516	4	621	128		0071072019108
 Belgioioso Mozzerella Parmesan Secret Pizza Blend	321	25	3.6	25	0	0	12.5	571	3				0031142910452
 Lechef Coppa sel sec	249	31.7	0.1	13.5	0.1		5.3	840	-		100		3268680028074
-Little Secrets Peanut butter dark chocolate candies	500	6.7	63.3	26.7	56.7	5	20	200	4	322 414 903 905 905a	40		0859453005168
+Little Secrets Peanut butter dark chocolate candies	500	6.7	63.3	26.7	56.7	5	20	200	4	322 414 903 905 905a	40		0859453005168	piece:1.7
 Pop Secret Homestyle Butter Premium Popcorn	520	8	48	32		8	16	1160	4	319	25		0023896246901
 Pop Secret Microwave popcorn extra butter	520	8	48	32	0	8	16	1080	4	160c 392	25		0023896138947
-Pop-Secret Microwave popcorn	520	8	48	32	0	7.7	16	1080	4	319	26		0023896498508
+Pop-Secret Microwave popcorn	520	8	48	32	0	7.7	16	1080	4	319	26		0023896498508	tbsp:13
 Trader Joe's Organic Chicken Wing Sections	188	17.9	0	12.5	0	0	4	85			112		00552073
 Earthly Grains 90 Second Roasted Chicken	156	3.6	30.4	1.8		0.4			4	330 412 415	250		4061463785183
 Pop Secret Homestyle Premium Popcorn	500	7.7	50	30.8	0	7.7	15.4	1160	4	310	32		0023896178608
-Pop Secret Popping Corn	364	9.1	69.7	4.5	0	15.2	0	0	1		33		0023896177007
+Pop Secret Popping Corn	364	9.1	69.7	4.5	0	15.2	0	0	1		33		0023896177007	tbsp:11
 Coconut Secret Organic Coconut Aminos Teriyaki Sauce	106	0	24.7	0	21.2			988	3		28		0851492002368
-Columbus Fiore Secchi Salame	393	25	7.1	28.6	0	0	10.7	1610		250 251	28		0073007378885
+Columbus Fiore Secchi Salame	393	25	7.1	28.6	0	0	10.7	1610		250 251	28		0073007378885	piece:28
 Good and Gather 90 Second Basmati Rice	200	3.8	36.2	2.5	0	0.8	0.2	79	4	322	240		0085239053898
-Great Value Spanish Style 90 Second Rice	92	3.2	14.8	2	1.6	0.4	0.2	268	4	160c 330	250		0078742347042
+Great Value Spanish Style 90 Second Rice	92	3.2	14.8	2	1.6	0.4	0.2	268	4	160c 330	250		0078742347042	pouch:250
 Hidden Valley Burger Secret Sauce	400	0	10	40	6.7	0	6.7	967	4	150a 200 338 415 621	30	1	0071100213553
-Humphry Slocombe Secret Breakfast	256	2.3	33.8	13.5	23.3	0	10.5	226	3	500	133		0855544006243
+Humphry Slocombe Secret Breakfast	256	2.3	33.8	13.5	23.3	0	10.5	226	3	500	133		0855544006243	cup:199.4
 KIRKLAND signature Chicken Wings First & Second Sections	179	17	0	12.5	0		3.6	188	3				0096619222483
-Little Secrets Mini Crispy Waffers	500	6.7	50	33.3	40	6.7	16.7	133	4	322	30		0853753008300
-Coconut Secret Organic Alive Coconut Oil	800	0	0	93.3	0	0	86.7	0	2		15	1	0851492002375
-Lipton Soup secrets, extra noodle with chicken broth	304	8.7	52.2	4.3	0	0	0	2870	4	392 621 627 631	23		04130101
+Little Secrets Mini Crispy Waffers	500	6.7	50	33.3	40	6.7	16.7	133	4	322	30		0853753008300	wafer:10
+Coconut Secret Organic Alive Coconut Oil	800	0	0	93.3	0	0	86.7	0	2		15	1	0851492002375	tbsp:15
+Lipton Soup secrets, extra noodle with chicken broth	304	8.7	52.2	4.3	0	0	0	2870	4	392 621 627 631	23		04130101	tbsp:7.7
 Pop Secret Movie Theater Butter	607	7.1	42.9	46.4	3.6	7.1	5.4	1143	4	160b 330 331 401	28		0023896000008
-Pop•secret Pop corn	379	6.9	69	6.9	3.4	10.3	0	931	4	319	29		0023896451800
+Pop•secret Pop corn	379	6.9	69	6.9	3.4	10.3	0	931	4	319	29		0023896451800	tbsp:14.5
 Second Nature Snacks Dark Chocolate Medley	571	14.3	39.3	46.4	21.4	7.1	10.7	91	4	322	28		0077034011074
-Simply Nature 90 Second Quinoa And Brown Rice	169	3.6	32.1	2.8	0.4	2.4	0.6	157	3		140		0041498266486
-Bumble Bee Sandwich in seconds tuna salad, tuna	85	11.3	7	0.7	4.2	1.4	0	479	4	260 407 415 575	71		0086600240930
+Simply Nature 90 Second Quinoa And Brown Rice	169	3.6	32.1	2.8	0.4	2.4	0.6	157	3		140		0041498266486	cup:140
+Bumble Bee Sandwich in seconds tuna salad, tuna	85	11.3	7	0.7	4.2	1.4	0	479	4	260 407 415 575	71		0086600240930	pouch:71
 Guy Fieri's Flavortown Secret Sauce	379	0	13.8	34.5	13.8	0	5.2	759	4	202 211 270 414 415	29		0046015175005
-Sweet Baby Ray's Secret dipping sauce	333	0	10	33.3	6.7	0	3.3	745	4	202 415 435 627 631	30		0013409516263
+Sweet Baby Ray's Secret dipping sauce	333	0	10	33.3	6.7	0	3.3	745	4	202 415 435 627 631	30		0013409516263	tbsp:15
 earthly GRAINS 90 Second Garden Vegetable	152	3.6	30	1.8	0.8	1.2	0.2	352	4	412	250		4061463810915
-Coconut Secret Coconut Crystals	375	0	100	0	100	0	0	125			4		0851492002023
-Lipton, soup secrets, chicken noodles soup mix	300	15	50	5	0	0	0	3200	4	392 621 627 631	20		04133205
+Coconut Secret Coconut Crystals	375	0	100	0	100	0	0	125			4		0851492002023	tsp:4
+Lipton, soup secrets, chicken noodles soup mix	300	15	50	5	0	0	0	3200	4	392 621 627 631	20		04133205	tbsp:6.7
 Open Secret Unjunked Bhujia	603	12.1	38.5	44.5	1.6	0	28.4	887	-		100		8906166360298
 Ralph Sechler & Son Sechler's, Cucumber Slices, Sweet Bread & Butter	107	0	28.6	0	25			250	3		28		0071450160231
-Second Nature Premium duet	579	19.3	24.6	50.9	5.3	7	6.1	316	3		57		0077034011722
+Second Nature Premium duet	579	19.3	24.6	50.9	5.3	7	6.1	316	3		57		0077034011722	package:57
 Second Nature Simplicity Medley	500	14.3	46.4	32.1	32.1	7.1	3.6	0	3		28		0077034011319
-Tago, eve's secret, butter biscuits with apple	464	7.1	71.4	17.9	32.1	0	8.9	196	4	200 300 322 330 422 440 471 475 500	28		5908310288338
-Earthly Grains 90 Sec Rice	159	4.1	30.3	2.1	0.7	0.7	0	366	4	412 414 415	145		4061463784728
-Earthly Grains 90 Second Microwavable White Rice Jasmine	165	3.2	36.9	0.6	0	0	0	0	-		249		4061463399069
-Earthy Grains 90 Second Whole Grain Brown Rice	162	2.7	31.8	2.7		1.4	0.3	108	-		148		4061463784636
+Tago, eve's secret, butter biscuits with apple	464	7.1	71.4	17.9	32.1	0	8.9	196	4	200 300 322 330 422 440 471 475 500	28		5908310288338	biscuit:5.6
+Earthly Grains 90 Sec Rice	159	4.1	30.3	2.1	0.7	0.7	0	366	4	412 414 415	145		4061463784728	cup:145
+Earthly Grains 90 Second Microwavable White Rice Jasmine	165	3.2	36.9	0.6	0	0	0	0	-		249		4061463399069	pouch:249
+Earthy Grains 90 Second Whole Grain Brown Rice	162	2.7	31.8	2.7		1.4	0.3	108	-		148		4061463784636	cup:148
 Great Value Long Grain & Wild Rice 90 Second Rice	92	1.6	15.6	2.4	0.4	0.4	0.2	54	4	322 330 621	250		0078742347035
-Hidden Valley Secret sauce ranch spicy	400	0	10	40	10	0	6.7	900	4	160c 200 338 415 621	30	1	0071100213560
+Hidden Valley Secret sauce ranch spicy	400	0	10	40	10	0	6.7	900	4	160c 200 338 415 621	30	1	0071100213560	thsp:15
 Nonna's Secret Tomato Basil	56	1.6	4.8	3.2	4	0.8	0.4	344					0037363987815
 Boni Selection Tomates Demi-Séchées à l'Huile de Colza	165	1.3	5.3	15.3				20	-				5400141922431
-Pop Secret Mini Bags Butter Microwave Popcorn	387	7.7	65.4	11.5	0	7.7	5.8	846	-		26		0023896800189
+Pop Secret Mini Bags Butter Microwave Popcorn	387	7.7	65.4	11.5	0	7.7	5.8	846	-		26		0023896800189	popped bag:26
 Quesos La Ricura Queso seco frijolero	357	3.6	3.6	39.3	3.6	0	25	536	-				0769087003259
 Royal Rics Royal Chefs secret Basmati Rice	356	8.9	80	0	0	2.2	0	0			45		0745042000105
 Second Nature Dark Chocolate Cherry Trail Mix	548	10.7	46.4	35.7	32.1		7.1	179	-				0077034011340
-Second Nature Smart Mix - Antioxidant +	500	17.9	42.9	32.1	25	7.1	3.6	196			28		0077034013412
+Second Nature Smart Mix - Antioxidant +	500	17.9	42.9	32.1	25	7.1	3.6	196			28		0077034013412	cup:112
 Simply Nature Seven Grain 90 Second Pouch	177	4.8	32.5	3.2	0.4	4	0.6				249		4099100168778
 Six pouces Saucisson seche	467	33.3	0	36.7	0	0	11.7	1233	-		50		0628843000010
 Tyson All natural chicken wing sections	196	17	0	14.3	0	0	4	179	-				0023700162236
@@ -239,28 +239,28 @@ Chicken wings sections	161	16.1	0	10.7	0	0	3.1	330	-				0850532008001
 Ching's Secret Hakka Noodles Chowmein Masala	167	8.3	25	4.2	8.3	8.3	0	1333	-				8901595972258
 Ching's Secret Singapore Curry Instant Noodles	433	10	65	15	3.3	10	7.5	1718	-		60		8901595963416
 Ching’s Secret Dragon Fire Chutney	494	8	42.9	32.3	10.5	1.8	3.1	1220	-		100		8901595863938
-Food Lion 90 Second Spanish Rice	184	3.2	37.6	2.4	0.8	2.4	0.4	368	-		125		0035826202598
-Frank’s Secret Chicken Sauce	300	0	23.3	23.3	16.7	0	3.3	1200	-		30	1	0041500013480
+Food Lion 90 Second Spanish Rice	184	3.2	37.6	2.4	0.8	2.4	0.4	368	-		125		0035826202598	package:250
+Frank’s Secret Chicken Sauce	300	0	23.3	23.3	16.7	0	3.3	1200	-		30	1	0041500013480	tbsp:15
 Frumesa Mistura de Arandos e frutos secos sem sal	558	15	36.7	38	21	6.7	4.3		-				8412669330657
 Keogh's roast turkey and secret stuffing potato crisps	536	7.1	53.6	28.6	3.6	3.6	3.6	1339	-				0850804008067
 Kroger 90 Second Beans	100	5.4	16.9	1.5	2.3	3.9		369	-		130		0011110134622
 Lipton Soup secrets kosher noodle soup mix	353	11.8	64.7	2.9	11.8	0	0	4235	-				0041000006739
 Little Secrets Dark Chocolate Peanut Caramel Nougat	500	4.5	45.5	31.8	31.8	9.1	13.6	205	-				0810079450275
-Little Secrets Milk Chocolate Sea Salt Wafer	550	6.7	56.7	33.3	46.7	3.3	20	133	-		30		0853753008317
+Little Secrets Milk Chocolate Sea Salt Wafer	550	6.7	56.7	33.3	46.7	3.3	20	133	-		30		0853753008317	wafer:10
 Made In Nature Second chances tropical	429	3.6	71.4	12.5	39.3	10.7	8.9	0	-				0720379506568
 Member's Mark MIX NUECES semillas y frutos secos	520	21.8	10.8	43.3	10.8	16.1	5.1	78	-		100		7500533004894
 Otoki K-Pop Star’s Secret Noodle Soup	315	5.2	70.9	1.3	7.9	0	0	2336	-		38		0850033465471
-Pop Secret Double Cheddar Popcorn	571	10.7	46.4	39.3	0	7.1	8.9	1143	-		28		0023896000039
+Pop Secret Double Cheddar Popcorn	571	10.7	46.4	39.3	0	7.1	8.9	1143	-		28		0023896000039	cup:14
 Pop Secret Extra Butter Natural Flavor Popcorn	510	6.1	40.8	26.5	0	4.1	14.3	878	-				0023896800448
 Second Nature Smart Mix - Immunity Defense	500	14.3	39.3	39.3	17.9	10.7	5.4	232	-				0077034013436
 Simply Nature 90 Second Garlic And Herb Pilaf	173	4	33.2	3.1	0	1.8	0.7	217	-				4099100161977
-Simply Nature 90 Second Jasmine Rice	104	2	21.2	1	0	0.4	0	0	-		250		4061463740533
+Simply Nature 90 Second Jasmine Rice	104	2	21.2	1	0	0.4	0	0	-		250		4061463740533	pouch:250
 Simply Nature 90 Second Thai Jasmine Rice	192	3.3	38.3	2.9	0	0	0.4	0	-				4099100336351
 The Kroger Plant Based 60 sec Bowl	91	6.3	15.8	0.7	1.8		0.2	379	-				0011110091963
 Hidden Valley Ranch Secret Sauce - Cajun	400	0	6.7	40	3.3	0	6.7	833	-		30	1	0071100214017
 Chings Secret Chowmein	371	10.7	81.5	0	0	8.6	0	558	-		47		8901595934683
 Coconut Secret Organic Spicy Coconut Aminos	15	0	4	0	3	0	0	270	-		15	1	0851492002948
-Délices Du Marché Raisins secs	100	1	26	0	20	2	0	0	-		40		0061483007481
+Délices Du Marché Raisins secs	100	1	26	0	20	2	0	0	-		40		0061483007481	de tasse:160
 James Saucisson Sec	357	26.9	0.5	27.3	0.5	1.1	9.5	1762	-				5063445809428
 Sector D-3 Khmiadi Wholemeal	213	6.8	44	1.1	1.8			1	-		100		4862026487984
 Habanero Carne Seca air Dried Beef	321	53.6	0	10.7	0	0	0	1536	-				0850032032322
@@ -306,14 +306,14 @@ Irrésistibles Abricots secs	300	2.5	72.5	0	60		0		-				0059749886321
 Irrésistibles Raisins secs Thompson	300	2.5	80	0	60		0	0	-				0059749950763
 Irrésistibles Tomates séchées au soleil	200	6.7	23.3	13.3	0	6.7	1.7	267	-				0059749983334
 Kirkland Cerise sechée	325	2.5	80	0	62.5		0		-				0096619983056
-Laura Second Creamy Hot Chocolate Mix	393	7.1	85.7	1.4	78.6	3.6	0.7	304	-		28		0621777218858
+Laura Second Creamy Hot Chocolate Mix	393	7.1	85.7	1.4	78.6	3.6	0.7	304	-		28		0621777218858	sachet:28
 Laura Secord Chocolat chaud	393	10.7	78.6	8.9	60.7	3.6	3.6	125	-				0067300817332
 Laura Secord Chocolate Chips Semi-Sweet Mi-Sucre	467	6.7	66.7	26.7	53.3	6.7	16.7		4	322			0067300817349
 Laura Secord Chocolate Hearts	553	7.9	47.4	39.5	28.9	10.5	23.7	11	-		38		0067300865388
 Laura Secord Chocolate Spread	550	5	55	35	55	0	7.5	50	-		20		0063675012778
 Laura Secord Dark Chocolate Cherry & Liquor	417	2.8	58.3	16.7	55.6	2.8	9.7	0	-				0067300866729
 Laura Secord Egg Hunt	548	4.8	59.5	33.3	57.1	2.4	19	60	-				0067300702775
-Laura Secord Fudge ice cream cones	167	1.7	26.7	5.8	18.3	0.8	4.2	58	-		120	1	0628504247464
+Laura Secord Fudge ice cream cones	167	1.7	26.7	5.8	18.3	0.8	4.2	58	-		120	1	0628504247464	cornet:120
 Laura Secord Lapin chocolat au lait	550	7.5	55	37.5	50	2.5	22.5	75	-				0067300817233
 Montagne Noire Saucisson Sec	462	29	5.4	36				1810	-		25		3700133919374
 Naturalia Abricots séchés	300	2.5	77.5	0	60	5	0	0	-				0059749985871
@@ -336,8 +336,8 @@ Viandes De Charlevoix Saucisson sec de porc noisettes et muscade	500	43.3	3.3	33
 Abricots secs biologique	275	0	62.5	0	42.8		0	0	-				0059443106602
 Laura Secord Chocolate Fudge	425	2.5	77.5	11.2	62.5	0	7.5	50	4	202 322 407 410 412 466 471	40		92065761000599
 Sunny Fruit Dried Apricots // Abricots Séchés	300	5	70	0	60	7.5			-		40		0842515006593
-Laura Second Cream Fudge Cone	175	0.8	26.7	6.7	20	0	4.2	42	-		120	1	0628504247518
-Laura Second Sour Cherry Candies	400	0	93.3	0	73.3				-		15		0621777221124
+Laura Second Cream Fudge Cone	175	0.8	26.7	6.7	20	0	4.2	42	-		120	1	0628504247518	cone:120
+Laura Second Sour Cherry Candies	400	0	93.3	0	73.3				-		15		0621777221124	unit:2.5
 Laura second chocolate	575	7.5	55	37.5	50	2.5	22.5	75	4	322			0067300870191
 Abricot seche	240	2.5	62.5	0	0		0		-				0069467808086
 Abricots Secs	260	5	72.5	0.5	37.5		0		-				0061659007826
@@ -353,8 +353,8 @@ Bananes séchées tranchées	546	2	58	32	16		14		-				0001630005120
 Barre clif gruau raisins secs et noix	368	14.7	63.2	8.8	30.9		0.7	206	-				0722252302700
 Biscuits aux Raisins Sec	413	6.7	67.7	14.9	34.7	2.6	12.3	71	-				0627987125849
 Bleuets séchés	360	1	86	1.5	67		0	0	-				0836261004101
-Canne Berge Canneberge Séchée Entière	325	1	82.5	0.8	62.5	5	0	12	-		40		0628920101203
-China’s Secret Manchurian Stir Fry Cooking Sauce	125	0	10	7.5	5	0		1100	-		20		8901595873548
+Canne Berge Canneberge Séchée Entière	325	1	82.5	0.8	62.5	5	0	12	-		40		0628920101203	cup:120.1
+China’s Secret Manchurian Stir Fry Cooking Sauce	125	0	10	7.5	5	0		1100	-		20		8901595873548	tbsp:20
 Chorizo Saucisson séché	400	26.7	6.7	30	0	0	10	1500	-				0629002071414
 Chuck Huges Tartinade Tomates séchées douces	333	3.3	16.7	30	10	3.3	1.7	933	-		30		0628110819208
 Coco séchées	176	1	27	7	19	7	6		-				0889053018299
@@ -368,26 +368,26 @@ Hummus épinards et tomates séchées	167	6.7	16.7	11.7	3.3	3.3	1	233	-				06017
 Jambon Serrano saumuré à sec	233	33.3	0	11.7	0		3.3	1900	-				0057459778684
 La Courbe Saucisson Sec	420	26	3	33	2	0	11.5	1750	-				3375220202488
 La Saucissonnerie Saucisson Sec Fromage Suisse	150	20	0	5	0	0	1.7	1167	-		30		0676307334836
-Laura Second 70% Dark Chocolate	550	10	47.5	37.5	30	10	25	10	-		40		0067300870245
-Laura Second K-Pod Hot Chocolate	400	6.7	60	10	60		10	1267	-		15		0663447212174
-Laura Secord 85% Cocoa Chocolate	625	10	37.5	47.5	15	12.5	30		-		40		0067300870252
+Laura Second 70% Dark Chocolate	550	10	47.5	37.5	30	10	25	10	-		40		0067300870245	piece:10
+Laura Second K-Pod Hot Chocolate	400	6.7	60	10	60		10	1267	-		15		0663447212174	pod:15
+Laura Secord 85% Cocoa Chocolate	625	10	37.5	47.5	15	12.5	30		-		40		0067300870252	bar:40
 Laura Secord Bâtonnets à la menthe	168	0.8	19.2	9.6	19.2		5.6		-				0067300869164
 Laura Secord Chocolat	230	2	31	12	27		7	50	-				0067300411110
-Laura Secord Chocolat noir	550	7.5	47.5	40	30	10	25	188	-		40		0067300870566
-Laura Secord Chocolate Fudge Cake	398	5.5	38.3	26.6	25	3.1	9.4	188	-		128		0882875581200
+Laura Secord Chocolat noir	550	7.5	47.5	40	30	10	25	188	-		40		0067300870566	piece:10
+Laura Secord Chocolate Fudge Cake	398	5.5	38.3	26.6	25	3.1	9.4	188	-		128		0882875581200	cake:512
 Laura Secord Coeurs en chocolat	200	2	21	12	19	1	8	160	-				0067300923255
-Laura Secord Creamy Hot Chocolate Mix	429	3.6	78.6	12.5	60.7	3.6	10.7	571	-		28		0621777219053
-Laura Secord Crispy Rice Milk Chocolate	550	7.5	55	35	47.5	2.5	20	100	-		40		0067300870207
-Laura Secord Dulce de leche	346	4.9	40.7	18.5	25.9	1.2	5.6	222	-		81		0882875573205
+Laura Secord Creamy Hot Chocolate Mix	429	3.6	78.6	12.5	60.7	3.6	10.7	571	-		28		0621777219053	unit:28
+Laura Secord Crispy Rice Milk Chocolate	550	7.5	55	35	47.5	2.5	20	100	-		40		0067300870207	piece:10
+Laura Secord Dulce de leche	346	4.9	40.7	18.5	25.9	1.2	5.6	222	-		81		0882875573205	cake:485
 Laura Secord Frosted Mint	580	5	50	42.5	50		27.5	88	-				0067300890649
 Laura Secord Maple cream chocolates	556	5.6	61.1	33.3	58.3	2.8	19.4	83	-				0067300869010
 Laura Secord Menthe francaise chocolat au lait	575	7.5	55	37.5	50	2.5	22.5	75	-				0067300870238
 Laura Secord Milk Chocolat Roasted Almonds	556	8.3	50	38.9	44.4	2.8	19.4	69	-				0067300870726
-Laura Secord Milk Chocolate with Puffed Rice	550	7.5	55	35	47.5	2.5	20	100	-		40		0067300864091
+Laura Secord Milk Chocolate with Puffed Rice	550	7.5	55	35	47.5	2.5	20	100	-		40		0067300864091	piece:10
 Laura Secord Milk chocolate caramel bites	526	5.3	55.3	31.6	50	2.6	21.1	105	-				0067300932240
-Laura Secord Salted Caramel Chocolate Bites	526	5.3	55.3	31.6	50	2.6	21.1	105	-		38		0067300921701
+Laura Secord Salted Caramel Chocolate Bites	526	5.3	55.3	31.6	50	2.6	21.1	105	-		38		0067300921701	piece:9.5
 Laura Secord Second Egg	421	0.8	84.2	10.5			6.6		-		38		0067300846325
-Laura Secord Signature chocolate Mint	583	5.6	52.8	38.9	47.2		25	69	-		36		0067300870368
+Laura Secord Signature chocolate Mint	583	5.6	52.8	38.9	47.2		25	69	-		36		0067300870368	piece:12
 Laura Secord S’mores milk chocolate	78	1.1	10.5	4	5.5	0.5	1.1		-				0067300892537
 Laura secord calendrier de l’avant	500	5	62.5	27.5	57.5	2.5	17.5	125	-				0067300866255
 Mélange de légumes séchés	0	2	0	0	0	0	0		-				0620383012553
@@ -433,9 +433,9 @@ Saucisson sec de porc chorizo piquant	340	22	2	28	2		10	2540	-				0880446000334
 Saucisson sec de porc quatre poivres	340	22	2	28	2	0	10	2540	-				0880446000372
 Saucisson sec original	400	26	2	32	2		12	792	-				3375220201511
 Saucissons secs	433	30	3.3	30	0	0	11.7	2300	-				0628451008644
-Second Cup Café Latté Moka	33	1.2	6.4	0.3	5.2	0	0.2	45	-		330	1	0628190009261
+Second Cup Café Latté Moka	33	1.2	6.4	0.3	5.2	0	0.2	45	-		330	1	0628190009261	can:330
 Second Cup Latte Can	33	1.2	6.4	0.3	5.2		0.1	45	-		330	1	0628190009254
-Second Spring Sprouted Black Lentils	371	28.6	65.7	1.1	0	20	0	0	-		35		0697517001455
+Second Spring Sprouted Black Lentils	371	28.6	65.7	1.1	0	20	0	0	-		35		0697517001455	cup dry:140
 Secret Lands Farm Sheep Milk Kefir	74	5.1	5.1	4	4	0.6	2.3	46	-		175		0628347340049
 Selection Pomme séchée	250	2.5	65	2.5	52.5	7.5	0	88	-				0059749981910
 Stark Bez Šećera classic	453	6.9	65	22	0.5	2.9	11	160	-		10		8600939842218
@@ -452,75 +452,75 @@ Tomates séchées ou soleil biologique	267	13.3	53.3	3.3	6.7	10	0.3	3200	-				06
 Tomates séchés au soleil	340	6	24	26	0		2	1440	-				0061659002227
 Tratettes aux raisins secs	397	3.8	53.8	19.2	25.6	1.3	6.4	122	-				0734730152639
 Vers de farines séchés	490	67	10	24	1	4	5	150	-				0656114672536
-Bounty Secret Centre Biscuits	543	5.5	57	32.1	38.8		20	121	-		16		5056357910689
+Bounty Secret Centre Biscuits	543	5.5	57	32.1	38.8		20	121	-		16		5056357910689	biscuit:16.5
 Figues seches	100	1	26	0.4	19	4	0.1		-				0805509107461
-Laura Second Butter & Cream Fudge	425	1	77.5	12.5	62.5	0	8.8	38	-		40		0066525201216
-Laura Second Chocolate Fudge	375	2.5	60	15	50	0	7.5	50	-		40		0621231902637
+Laura Second Butter & Cream Fudge	425	1	77.5	12.5	62.5	0	8.8	38	-		40		0066525201216	morceaux:20
+Laura Second Chocolate Fudge	375	2.5	60	15	50	0	7.5	50	-		40		0621231902637	pc:20
 Stephanos secret stash Granola	240	5	32	11	7		2		-		55		0682435000512
 Levure sèche instantanée	2	0.3	0	0	0		0	0	-				0873128000029
 Secret Aardvark Serrabanero Green Hot Sauce	29	1.2	5.9	0.6	5.9		0	529	-				0853393000214
 Sunny Fruit Dried Mulberries // Mûres Blanche Séchées	333	3.3	73.3	3.3	73.3	13.3	0		-				0842515006647
-Advent Calendar Laura Secord	475	5	55	27.5	52.5	2.5	17.5	50	-		40		0067300866897
-Aveil Dates sèché	280	2.5	65	0	60	5	0	20	-		40		0083747003145
-Cochon Charcuteries Saucisson Sec Fromage Bleu	367	23.3	3.3	30	0	0	11.7	2100	-		30		0627987165227
-David’s Tea Santa’s Secret Tea	0	0	0	0				2	-		250	1	0803809090759
-Fou Du Cochon Saucisson sec aux avelines	600	30	3.3	50	0	0	16.7	1700	-		30		0628843001017
+Advent Calendar Laura Secord	475	5	55	27.5	52.5	2.5	17.5	50	-		40		0067300866897	piece:10
+Aveil Dates sèché	280	2.5	65	0	60	5	0	20	-		40		0083747003145	cup:160
+Cochon Charcuteries Saucisson Sec Fromage Bleu	367	23.3	3.3	30	0	0	11.7	2100	-		30		0627987165227	slice:5
+David’s Tea Santa’s Secret Tea	0	0	0	0				2	-		250	1	0803809090759	cup:250
+Fou Du Cochon Saucisson sec aux avelines	600	30	3.3	50	0	0	16.7	1700	-		30		0628843001017	piece:90.9
 Great Value Secret Recipe Birthday Cake Chocolate	525	2.5	65	30	60	0	17.5	62	-		40		0627735270029
-Great Value Secret Recipe Birthday Cake Sandwich Cookies	500	3.6	75	17.9	42.9	3.6	7.1	196	-		28		0627735270753
+Great Value Secret Recipe Birthday Cake Sandwich Cookies	500	3.6	75	17.9	42.9	3.6	7.1	196	-		28		0627735270753	biscuit:14
 Great Value Secret Recipe Masala Rippled Potato Chips	520	6	58	30	2		6	920	-		50		0627735276694
 Great Value Secret Recipe Poblano Queso	267	2.7	6.7	23.3	0	0	2	800	-		15	1	0627735275307
 Great Value Secret Recipe Salsa Con Queso	133	3.3	10	10	0	0	3.3	867	-		30	1	0627735269634
 Iga Dinde Tomate Séchée	110	20	3	2	0	0	0.3	610	-				0270080516849
-Laura Second (Canada) Butter & Cream Fudge	425	1	77.5	12.5	62.5	0	8.8	38	-		40		0066525180016
+Laura Second (Canada) Butter & Cream Fudge	425	1	77.5	12.5	62.5	0	8.8	38	-		40		0066525180016	piece:20
 Laura Second Dark Chocolate	550	5	60	32.5	47.5	7.5	20		-		40		0067300818285
-Laura Secord 50% Dark Chocolate Bar	525	5	60	32.5	47.5	5	20	8	-		40		0067300870184
-Laura Secord Butter And Cream Fudge	400	2.5	77.5	10	75	0	6.2	88	-		40		0066525001052
+Laura Secord 50% Dark Chocolate Bar	525	5	60	32.5	47.5	5	20	8	-		40		0067300870184	morceaux:10
+Laura Secord Butter And Cream Fudge	400	2.5	77.5	10	75	0	6.2	88	-		40		0066525001052	morceaux:20
 Laura Secord Caramel Brownie Cake	380	3.8	48.1	20.3	32.9	2.5	5.7	241	-		79		0882875573816
-Laura Secord Chocolat Au Lait Et Riz Croustillant	525	5	62.5	30	55	2.5	17.5	100	-		40		0067300868136
-Laura Secord Chocolat Oiseau	533	5.3	61.3	30.7	57.3	1.3	18.7	60	-		75		0057835030818
-Laura Secord Chocolate Collection	523	4.5	54.5	31.8	47.7	2.3	18.2	80	-		44		0067300872034
-Laura Secord Chocolate Potato Chip	524	7.1	54.8	31	45.2	2.4	19	107	-		42		0067300862134
-Laura Secord Cookie & Cream	550	2.5	62.5	32.5	55	0	20	138	-		40		0067300870443
-Laura Secord Dark Chocolate 70%	575	10	47.5	40	30	10	25	0	-		40		0067300287005
+Laura Secord Chocolat Au Lait Et Riz Croustillant	525	5	62.5	30	55	2.5	17.5	100	-		40		0067300868136	piece:10
+Laura Secord Chocolat Oiseau	533	5.3	61.3	30.7	57.3	1.3	18.7	60	-		75		0057835030818	package:75
+Laura Secord Chocolate Collection	523	4.5	54.5	31.8	47.7	2.3	18.2	80	-		44		0067300872034	assorted piece:8.8
+Laura Secord Chocolate Potato Chip	524	7.1	54.8	31	45.2	2.4	19	107	-		42		0067300862134	chip:3.5
+Laura Secord Cookie & Cream	550	2.5	62.5	32.5	55	0	20	138	-		40		0067300870443	piece:10
+Laura Secord Dark Chocolate 70%	575	10	47.5	40	30	10	25	0	-		40		0067300287005	piece:10
 Laura Secord Dulce De Leche Cake	338	5	37.5	20	27.5	1.2	1.2	156	-		80		0882875584263
 Laura Secord French Mint Milk Chocolate	550	7.5	55	37.5		2.5			-		40		92273882000599
-Laura Secord Hot Chocolate Bomb	353	5.9	88.2	1.2	64.7	5.9	0.6	88	-		17		0067300872201
-Laura Secord Juliette	535	7	53.5	32.6	46.5	4.7	14	81	-		43		0067300872171
-Laura Secord Laura second Mint Chocolates	558	4.7	58.1	34.9	53.5	2.3	25.6	93	-		43		0067300832847
-Laura Secord Marshmallow Heart	400	2.7	73.3	6.7	66.7	0	3.3	0	-		15		0621777221209
-Laura Secord Milk Chocolate & Crispy Rice bunny	550	7.5	55	35	47.5	2.5	22.5	62	-		40		0067300863193
+Laura Secord Hot Chocolate Bomb	353	5.9	88.2	1.2	64.7	5.9	0.6	88	-		17		0067300872201	piece:17
+Laura Secord Juliette	535	7	53.5	32.6	46.5	4.7	14	81	-		43		0067300872171	morceaux:14.3
+Laura Secord Laura second Mint Chocolates	558	4.7	58.1	34.9	53.5	2.3	25.6	93	-		43		0067300832847	piece:14.3
+Laura Secord Marshmallow Heart	400	2.7	73.3	6.7	66.7	0	3.3	0	-		15		0621777221209	piece:15
+Laura Secord Milk Chocolate & Crispy Rice bunny	550	7.5	55	35	47.5	2.5	22.5	62	-		40		0067300863193	package:200
 Laura Secord Milk Chocolate Crispy Wafers	550	7.5	57.5	32.5	45	2.5	20		-		40		0067300866798
-Laura Secord Milk Chocolate Mini Eggs	513	5.1	69.2	23.1	66.7		12.8	141	-		39		0621777216588
-Laura Secord Mini Eggs Candy	512	7.3	65.9	24.4	63.4	0	14.6	98	-		41		0621777222411
-Laura Secord Signature Chocolate - Milk	583	5.6	52.8	38.9	47.2	2.8	25	69	-		36		0067300921671
-Laura Secord Strawberry Vanilla Heart	293	2.7	38.7	14.7	26.7	0	5.3	187	-		75		0882875644707
-Laura Secord Sucre À La Crème / Butter & Cream Fudge	425	1	77.5	12.5	62.5	0	8.8	38	-		40		0066525006750
-Laura Secord [im]perfects	550	5	57.5	35	50	2.5	20		-		40		0067300862509
-Laura Secord 🇨🇦 Signature Milk Chocolate And Salted Caramel	500	4.2	58.3	29.2	50	0	20.8	125	-		24		0621777221926
+Laura Secord Milk Chocolate Mini Eggs	513	5.1	69.2	23.1	66.7		12.8	141	-		39		0621777216588	piece:3
+Laura Secord Mini Eggs Candy	512	7.3	65.9	24.4	63.4	0	14.6	98	-		41		0621777222411	unit:3.7
+Laura Secord Signature Chocolate - Milk	583	5.6	52.8	38.9	47.2	2.8	25	69	-		36		0067300921671	piece:12
+Laura Secord Strawberry Vanilla Heart	293	2.7	38.7	14.7	26.7	0	5.3	187	-		75		0882875644707	cake:449.1
+Laura Secord Sucre À La Crème / Butter & Cream Fudge	425	1	77.5	12.5	62.5	0	8.8	38	-		40		0066525006750	morceaux:20
+Laura Secord [im]perfects	550	5	57.5	35	50	2.5	20		-		40		0067300862509	piece:8
+Laura Secord 🇨🇦 Signature Milk Chocolate And Salted Caramel	500	4.2	58.3	29.2	50	0	20.8	125	-		24		0621777221926	morceaux:12
 Laura Secors Laura second French mint Chocolate bar	550	7.5	55	37.5	50	2.5	22.5	75	-		40		0067300870719
-Laura second Salted caramel signature chocolates	472	2.8	61.1	25	58.3	0	16.7	347	-		36		0067300870399
-Laura secord Milk Chocolate	553	7.9	52.6	36.8	50	2.6	21.1	79	-		38		0067300865326
-Les Dèlices De L'île D'Orléans Le Petit Sec Aux Noisettes	383	31.7	5	26.7	3.3	1.7	6.7		-		60		0848831006651
+Laura second Salted caramel signature chocolates	472	2.8	61.1	25	58.3	0	16.7	347	-		36		0067300870399	piece:12
+Laura secord Milk Chocolate	553	7.9	52.6	36.8	50	2.6	21.1	79	-		38		0067300865326	morceaux:7.6
+Les Dèlices De L'île D'Orléans Le Petit Sec Aux Noisettes	383	31.7	5	26.7	3.3	1.7	6.7		-		60		0848831006651	saucisson:60
 Les Viandes Biologiques De Charlevoix Saucisson Sec Champignons Sauvages	367	40	3.3	20	0	3.3	10	2067	-		30		0200516411035
 Maison Fayard Saucisson Sec Lyonnais Au Roquefort	380	28	0	28	0	0	10	2010	-		100		0628451758105
 Maison Fayard Saucisson Sec chorizo Spanish Style	490	28	1	41	1		15		-		100		0628451758075
 Monsieur S'éclate Popcorn - Chocolate Maple	400	4	64	14	34	4	5	50	-		50		0628634919033
-Mr. Biltong Beef Jerky / Bœuf Séché	267	46.7	3.3	6.7			3.3	833	-		30		0028504870051
+Mr. Biltong Beef Jerky / Bœuf Séché	267	46.7	3.3	6.7			3.3	833	-		30		0028504870051	piece:1.9
 Paparico Canneberges Séchées	325	1	82.5	0.8	62.5	5			-		40		0062467001846
 Second Cup Chicken Caesar Wrap with smoky bacon	254	10.6	31.2	9.5	0.5	0.5	1.9	651	-		189		0627795110013
-Second Cup Egg & Cheese English Muffin	211	10.5	26.3	7	0.9	0.9	2.6	491	-		114		0627795130011
-Second Cup Egg White, Pesto & Swiss Cheese Sandwich	201	10.4	25	7.6	3.5	3.5	2.8	625	-		144		0627795130035
-Second Cup Ham And Cheese Melt Sandwich	275	14.2	28.4	11.8	3.9	5.4	2.9	843	-		204		0627795111010
-Second Cup Salted Caramel Latte	36	1.2	7	0.3	5.8	0	0.2	76	-		330	1	0628190009278
+Second Cup Egg & Cheese English Muffin	211	10.5	26.3	7	0.9	0.9	2.6	491	-		114		0627795130011	sandwich:114
+Second Cup Egg White, Pesto & Swiss Cheese Sandwich	201	10.4	25	7.6	3.5	3.5	2.8	625	-		144		0627795130035	sandwich:144
+Second Cup Ham And Cheese Melt Sandwich	275	14.2	28.4	11.8	3.9	5.4	2.9	843	-		204		0627795111010	sandwich:204
+Second Cup Salted Caramel Latte	36	1.2	7	0.3	5.8	0	0.2	76	-		330	1	0628190009278	can:330
 Second Spring Sprouted Chickpea Flour	371	20	60	5.7	11.4	17.1	0.6		-		35		0697517001370
 Secret Gourmand Salted Pork Belly - Flanc De Porc	250	8	6	22	0	0	9	5550	-		100		0203301806948
-Secret Recipe Masal Chicken Strip	120	22	4	2	0	0	0.5	380	-		100		0627735275994
-Secret Recipe Masala Chicken Breast Skewers	106	20.6	3.1	1.2	1.2	0	0.3	344	-		160		0627735275284
+Secret Recipe Masal Chicken Strip	120	22	4	2	0	0	0.5	380	-		100		0627735275994	strip:25
+Secret Recipe Masala Chicken Breast Skewers	106	20.6	3.1	1.2	1.2	0	0.3	344	-		160		0627735275284	skewer:80
 Secret Recipe Series Queso	500	6.7	6.7	50	3.3	0	8.3	600	-		30		0627735269795
-Stefano Faita Panettone aux écorces d'oranges confites et raisins secs	362	5	57.5	12.5	27.5	2.5	7.5	169	-		80		0628110146458
-The Secret Nature Of Fruit Refreshing Peach Probiotic Soda	6	0.1	1.4	0	1.1	0	0	3	-		355	1	0065250009548
+Stefano Faita Panettone aux écorces d'oranges confites et raisins secs	362	5	57.5	12.5	27.5	2.5	7.5	169	-		80		0628110146458	cake:720.7
+The Secret Nature Of Fruit Refreshing Peach Probiotic Soda	6	0.1	1.4	0	1.1	0	0	3	-		355	1	0065250009548	can:355
 Tricana Raia Salgada e Seca	167	26	0.5	7			1.3	755	-				5600361748631
-Western Family Dried Apricots / Abricots séchés	250	2.5	62.5	0	52.5	7.5		0	-		40		0062639380168
+Western Family Dried Apricots / Abricots séchés	250	2.5	62.5	0	52.5	7.5		0	-		40		0062639380168	piece:5.7
 Abrocots séchés	300	2.5	72.5	0	60		0		-				0068297800055
 Algues séchées	150	15	20	0	0	20	0	550	-				0776703690526
 Amandes roties à sec	620	22	20	54	4		4	270	-				0060383146481

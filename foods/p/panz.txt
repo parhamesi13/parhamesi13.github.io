@@ -38,23 +38,23 @@ Panzani Bolognaise Extra Riche	93	5.5	6.3	4.7	5	1.6	1.8	360	4		100		303835901126
 Panzani Sauce tomate cuisinée aux petits légumes bio	139	2.9	14	7.5	9.1	1.7	0.6	1160	3		180		3038359008481
 Panzani Tomacouli basilic	27	1.2	4.5	0.1	3.9	1.6	0	0	4	330			3038352875400
 Panzani Pz sce tom cuis nat 400g f12	58	1.5	7.9	2	6.3	1.3	0.3	356	4				3038359011405
-La Panzanella Croccantini Roasted Garlic Artisan Crackers	412	11.8	76.5	2.9	0	0	0	559	3		17		0659000406055
-No Name Deluxe Panzerotti	240	8	35	8	7.5	1.5	1.5	290	4	1102 160b 200 270 322 340 415 460 541	200		0060383694937
-Pizza Busters Pepperoni & Bacon Panzerotti	255	8.5	35.5	9	6	1.5	1.8	310	4	1102 160b 200 270 322 340 415 460 541	200		0060383715892
-La Panzanella Croccantini Cracked Pepper Artisan Crackers	412	11.8	76.5	2.9				559	3		17		0659000406031
+La Panzanella Croccantini Roasted Garlic Artisan Crackers	412	11.8	76.5	2.9	0	0	0	559	3		17		0659000406055	cracker:4.2
+No Name Deluxe Panzerotti	240	8	35	8	7.5	1.5	1.5	290	4	1102 160b 200 270 322 340 415 460 541	200		0060383694937	panzerotti:100
+Pizza Busters Pepperoni & Bacon Panzerotti	255	8.5	35.5	9	6	1.5	1.8	310	4	1102 160b 200 270 322 340 415 460 541	200		0060383715892	panzerotti:100
+La Panzanella Croccantini Cracked Pepper Artisan Crackers	412	11.8	76.5	2.9				559	3		17		0659000406031	cracker:4.2
 La Panzanella Mini Croccantini Rosemary Crackers	400	12	76	4	0	4	0		3		25		0659000403009
 La Panzanella Mini Croccantini Whole Wheat Crackers	412	11.8	76.5	2.9	0	8	0	559	3		25		0659000406086
 La Panzanella Croccantini Sprouted Grain Crackers	70	3	13	1	0	1	0	95	4		17		0659000741064
-Artisanal Panzanel croccantini mini artisan crackers	412	11.8	76.5	2.9	0	0	0	559	3		17		0659000403047
+Artisanal Panzanel croccantini mini artisan crackers	412	11.8	76.5	2.9	0	0	0	559	3		17		0659000403047	cracker:4.2
 La Panzanella Croccantini Toasted Sesame Artisan Crackers	412	11.8	76.5	5.9	0	0	0	559					0659000406024
-La Panzanella Mini Croccantini Multigrain Crackers	438	12.5	81.2	3.1		6.2		594	3		16		0659000406093
-La Panzanella Croccantini Rosemary Crackers	400	12	76	4	0	4	0	560	3		25		0659000400008
-Panzerotti Pizza Bites	282	9.4	37.6	10.6	2.4	1.2	4.1	447	4	322 330 471 570	85		00755306
+La Panzanella Mini Croccantini Multigrain Crackers	438	12.5	81.2	3.1		6.2		594	3		16		0659000406093	cracker:4
+La Panzanella Croccantini Rosemary Crackers	400	12	76	4	0	4	0	560	3		25		0659000400008	cracker:25
+Panzerotti Pizza Bites	282	9.4	37.6	10.6	2.4	1.2	4.1	447	4	322 330 471 570	85		00755306	piece:28.3
 Lidl Mushroom & Truffle Panzerotti	280	9.6	36.8	10.4	2.4	2.4	5.6	448	-		125		4056489893363
-La Panzanella Bruschetta Garlic & Parmesan	467	13.3	66.7	13.3	6.7	0	0	900	-		15		0659000749107
+La Panzanella Bruschetta Garlic & Parmesan	467	13.3	66.7	13.3	6.7	0	0	900	-		15		0659000749107	piece:3
 Panzani Ravioli pur bœuf	91	3.8	13	2.3		1.6			-		100		0064552880305
 Panzani Spaghetti n*3	361	12	72	2	3.7	3.6	0.3		-		100		0032450015006
-La Panzanella Artisan Crackers Original Sea Salt	412	11.8	76.5	2.9	0	0	0	559	-		17		0659000740869
+La Panzanella Artisan Crackers Original Sea Salt	412	11.8	76.5	2.9	0	0	0	559	-		17		0659000740869	cracker:4.2
 Panzani Legumes du marchés	53	1.7	7.5	1.5	4.3	1.5	0.2		-		100		0032459012402
 Panzani Ravioli	91	3.8	13	2.3	1.4	1.6	0.8		-		100		0035552880305
 Panzani Torti tomates et épinards	355	13	71	1.5	4.8	2.5	0.2		-		100		0034430103604
@@ -62,6 +62,6 @@ Té Chupa panza	0	0	0	0	0		0	0	-				7502217904728
 Panzani Raviolis	77	3.3	13	1.2	2.1	1.1	0.5	300	-				3261055953209
 Mini Croccantini Crackers La Panzanella	90	3	17	0.5	1	1					5		0659000745901
 Panzudo Pizza Margherita Pizza Frozen	223	10.8	31.5	6.2	0.8	1.5	3.5	323	-		130		0628942347825
-Giant value Deluxe panzerotti	247	8.2	32.4	10					-		170		0774223285468
-Panzudo New York Style Pepperoni	254	13.8	20.3	13	0.7	0.7	6.5	572	-		138		0628942347788
-Panzudo Pizza Greek New York Style Pizza	217	9.4	27.5	7.2	0.7	1.4	3.6	370	-		138		0678942347257
+Giant value Deluxe panzerotti	247	8.2	32.4	10					-		170		0774223285468	panzerroti:85
+Panzudo New York Style Pepperoni	254	13.8	20.3	13	0.7	0.7	6.5	572	-		138		0628942347788	pizza:552
+Panzudo Pizza Greek New York Style Pizza	217	9.4	27.5	7.2	0.7	1.4	3.6	370	-		138		0678942347257	pizza:552

@@ -9,7 +9,7 @@ Sodebo sandwich suedois 135g saumon	298	8.1	33	14	6.5	3.6	2.2	400	4	267 471			32
 Fleury Michon Parmentier de saumon, sauce ricotta épinards	130	6.4	9.5	7.2	1.5	1	3.6	268	3		300		3302740030932
 Picard Lasagnes saumon, epinard	100	6.2	9.1	4	1.9	1.6	1.8	236	3				3270160696871
 Picard Saumon en croûte d'amande	135	8	13	5.6	1.4	1.3	2.7	192	3		350		3270160860234
-Sans nom Saumon rose	145	23.6	0	5.5	0	0	0	191	-		55		0060383014117
+Sans nom Saumon rose	145	23.6	0	5.5	0	0	0	191	-		55		0060383014117	can:220
 Picard Saumon aux épices tandoori, riz noir et petits légumes	99	6.4	12	2.6	1.7	2.1	0.5	184	4		350		3270160860685
 La Pointe De Penmarc'h Rilette de saumon Recette Bretonne	174	17	1.4	11	1.4	0.1	1.4	430	4	412 415			3660902522207
 Fleury Michon Tagliatelles au saumon à la crème ciboulette	149	6.5	16	6.3	2	1	1.8	264	4	415 428	280		3302743330022
@@ -35,10 +35,10 @@ PC Le choix du président Saumon Confit Saveur érable	460	22	10	38	10	0	6	420	3
 Irrésistibles Saumon Atlantique fumé	182	21.8	0	10.9	0	0.1	1.8	455	3				0059749882941
 Kirkland Signature Huile de poisson complète Saumon d'Alaska	0	0	0	0					4	420 422 428 440			0096619421244
 President's Choice Saumon conserve	109	23.6	0	1.8	0	0	0.4	309					0060383023614
-SeaQuest Filet de saumon	96	18.4	0	2.4	0	0	0.4	208	-		125		0061483002981
+SeaQuest Filet de saumon	96	18.4	0	2.4	0	0	0.4	208	-		125		0061483002981	piece:125
 Ilios Saumon fumé	400	16.4	0	36.4	0	0	1.8	345	-				0751488672271
-Saum-Mom Saumon fumé et séché	400	56	5.3	17.3	4		3.3	2333	-		75		0628451106203
-Vasco Saumon coho fumé	200	20	10.9	7.3	0	0	3.6	764	-		55		8436544903422
+Saum-Mom Saumon fumé et séché	400	56	5.3	17.3	4		3.3	2333	-		75		0628451106203	filet:75
+Vasco Saumon coho fumé	200	20	10.9	7.3	0	0	3.6	764	-		55		8436544903422	tranche:27.5
 Aurora Lupins en saumure	112	16	7.2	2.4	0.8	3.2	0.2		-				0061659020894
 Club house Épice saumon	0	0.1	0.7	0	0.7		0	0	-				0066200013875
 Compliments Filet de saumon rose sauvage du pacifique	145	20.9	0	6.4	0	0	1.8	68	-				0055742566451
@@ -58,7 +58,7 @@ Delhaize Gerookte Zalm - Saumon Fumé Räucherlachs (Salmo Salar)	170	24	0.5	8	0
 filets de saumon rose sauvage Seaquest	96	18.4	0	2.4	0		0.4	208			125		0061483002295
 Saumon Gourmet Selection	185	21	0.1	11	0.1		1.5	1360					4010871009527
 Vendsyssel Saumon fumé	228	22.4	0.6	15.1	0.5	0		1298	-				5400742904379
-Changing Seas Saumon fumé	175	21.1	0	10.5	0	0	1.8	877	-		57		0898024002014
+Changing Seas Saumon fumé	175	21.1	0	10.5	0	0	1.8	877	-		57		0898024002014	slice:28.5
 Picard Tagliatelles au saumon	110	5.7	12	4.2	1	0.9	1.5		-		300		07112227
 Vendsyssel Sélect Saumon fumé norvégien	188	21.2	0.4	11.3	0.1		2.2		-		40		00091710
 Bluetide Poké de saumon assaisonné	240	15	4	18	3		2.5		-		100		0055664232816
@@ -81,7 +81,7 @@ Saumon rouge sauvage fumé	160	28	0	5	0	0	1	1200					0060249014367
 Compliments Gravlax saumon	200	23.6	1.8	10.9	1.8	0	1.8	891	-				0055742560848
 Filets de saumon rose sauvage	106	18.6	0	3.1	0		0.9	230	-				0627770150102
 Gosselin Smokehouses Saumon Fumé À L'Érable	200	21.8	3.6	10.9	3.6	0	1.8	436	-				0882865042124
-Grizzly Saumon fumé	133	23.3	0	4.2	0	0	0.8	400	-		60		0775200057658
+Grizzly Saumon fumé	133	23.3	0	4.2	0	0	0.8	400	-		60		0775200057658	packaging:60
 Kirkland Atlantic Salmon Saumon de l'atlantique	173	18.9	0	10.2	0		3.6	163	-				0096619516278
 La Fumerie De l'Est Saumon fumé matiné	240	12.8	2.4	19.2	1.6	0	2	256	-		125		0628110478160
 La Fée des Grèves Saumon fumé	180	30	0	6	0		2	620	-				0625405103387
@@ -94,7 +94,7 @@ Saumon fumé atlantique	180	22	0	10	0	0	2	660	-				0062451002057
 Saumon fumé à chaud	236	23.6	0	16.4	0	0	2.7	618	-				8712224133236
 Selection Saumon société sauvage du Pacifique	164	21.8	0	8.2	0	0	1.8	291	-				0059749902168
 Sélection Saumon Kéta	127	25.5	0	3.6	0		0.7	273	-				0059749902540
-Avril Pâte Saumon Béchamel Et Poireau	275	10.5	24	15	1.5	2	8	330	-		200		0209169024999
+Avril Pâte Saumon Béchamel Et Poireau	275	10.5	24	15	1.5	2	8	330	-		200		0209169024999	pie:40
 Boucanerir D’Henri Saumon	218	21.8	3.6	12.7	1.8	1.8	2.7	964	-		55		0238808700024
 Burgers de saumon	246	18.3	12	14.8	0.7	0.7	2.1	542	-				0060719002498
 Burgeur au saumon	191	21.7	0.9	11.3	0	0	2.6	322	-				0625405103509
@@ -106,7 +106,7 @@ Jambon Serrano saumuré à sec	233	33.3	0	11.7	0		3.3	1900	-				0057459778684
 Pavés de saumon COHO	190	25	1	9	0	0	2	250	-				0775200023103
 Pavés de saumon Coho - BBQ Tennessee	158	20.8	0.8	7.5	0		1.7	325	-				0775200023158
 Portion de saumon rose sauvage du pacifique	123	21.1	0	3.5	0	0	0.4	61	-				0678044000937
-President's Choice Atlantic Salmon Burgers / Saumon de l'Atlantique	152	17.6	2.4	8	0.8	0	1.2	336	-		125		0060383083601
+President's Choice Atlantic Salmon Burgers / Saumon de l'Atlantique	152	17.6	2.4	8	0.8	0	1.2	336	-		125		0060383083601	burger:125
 Pâté saumon du pacifique	109	3.6	10.5	6.2	1.5		2.2	145	-				0623798030037
 Pépites de saumon fumé à l'érable	236	21.8	14.5	10.9	14.5	0	1.8	182	-				0882865111110
 Rio Mare Filet de saumon	176	20	0	11.2	0	0	2	400	-				8004030732315
@@ -127,7 +127,7 @@ Saumon rose	38	5.2	0	1.6	0		0.5	75	-				0681131340533
 Saumon rose sauvage du pacifique	128	20.8	0	6.4	0	0	1.6	68	-				0731149516182
 Saumon steelhead	350	32	2	24	0		6	440	-				0772945601009
 Shaker Alimentation Shaker tartare Saumon Aneth Citron	159	16.7	1.5	9.1	0	0	1.5	417	-		132		0628634555002
-Tartare Saumons Grizzly	186	17.9	2.9	11.4	2.1	0	1.8	200	-		140		0775200044351
+Tartare Saumons Grizzly	186	17.9	2.9	11.4	2.1	0	1.8	200	-		140		0775200044351	container:140
 Tartare de saumon tout inclus	256	17.6	5.6	17.6	1.6		3.6	376	-				0625405103431
 Odessa Saumon Fumée	170	22	0	9					-		115		0202860011992
 Pizza de provence saumon fumé	360	15	40	15	2		7	710	-				0841161090086
@@ -135,10 +135,10 @@ Saumon arc-en-ciel fumé tranché	160	21	2	7	1		2	389	-				0263933509990
 Saumon fumé citron et aneth	150	20	2	7	1.3		2	450	-				0263935908999
 Saumon steelhead fumé	220	22	2	14	2		3	1360	-				0772945914505
 Amq Feuilleté de saumon	329	12.5	20.8	21.7	1.2	1.2	5	212	-		240		0620723100285
-Avril Wrap saumon fumé	200	7.7	23.1	8.5	3.1	1.2		258	-		260		0209007012997
+Avril Wrap saumon fumé	200	7.7	23.1	8.5	3.1	1.2		258	-		260		0209007012997	wrap:260
 Boucanerie Saumon Fumé	218	21.8	3.6	12.7	1.8	1.8	2.7	964	-		55		0238802312452
 C'est prêt! Filet saumon érable chipot / Maple Chipotle Salmon Fam	240	21.2	5.8	14.4	5.3	0.5	3.4	385	-		104		2068490004357
-Compliments Saumon Sockeye Sans Peau Sans Arrêtes	145	25.5	0	5.5	0	0	0.9	245	-		55		0055742558791
+Compliments Saumon Sockeye Sans Peau Sans Arrêtes	145	25.5	0	5.5	0	0	0.9	245	-		55		0055742558791	can:165.2
 Gosselin Saumon Fumé Nature	200	21.8	1.8	10.9	1.8	0	1.8	27	-		55		0822865045817
 IGA extra Uzu Sushi Sandwich Saumon	275	7.5	32	12	2.5	1.5	1.2	195	-		200		2026998008994
 Iga Fumgoss Pepit Saum Era Dec Fumgoss Nggt Salm Mapl Twd	150	18	6	6	0	0	1	260	-		100		2048874009680

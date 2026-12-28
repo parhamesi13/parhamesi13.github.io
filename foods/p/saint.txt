@@ -23,7 +23,7 @@ Saint Agaûne Saucisson	313	38.9	2.2	16.5	2.2		5.2	1744	4	250 252 422	30		345016
 Saint Alby Blanc de poulet 100% filet	106	20	0.8	2.4	0.8	0.5	0.6	512	4	250 407	100		4056489513056
 Saint Michel Le Palmier	547	5.3	56	33	22	2.2	22	440	4	500	7		3178530412901
 Picard Crevettes,Saint-Jacques et petites pâtes, sauce au basilic	151	8.6	16	5.6	1.6	1.3	1.2	180	3		350		3270160694631
-Saint-Arneault Potato Fries	118	2.4	22.4	2.9	0	2.4	0.5	18	-		85		0058508372501
+Saint-Arneault Potato Fries	118	2.4	22.4	2.9	0	2.4	0.5	18	-		85		0058508372501	fry:5
 Saint Eloi Pois chiches - 1/2	127	7.2	15	2.8	0.3	6.6	0.3	160	3		132		3250390005155
 Saint Eloi Riz Long Basmati	350	8.4	78	0.6	0	0.8	0.2	0	1		62		3250391950805
 Saint Albray	365	17	0.5	33	0.5		24	480	3		30		3222110030884
@@ -87,7 +87,7 @@ Saint Moret Léger 8%mg	132	10	5	8	5		5.5		-		20		0121211112211
 Saint James Organic Brewed Tea Red Raspberry Classic Mango	0	0	0.2	0	0			3	4	960	473	1	0850032072694
 Saint Alby Mini Bockwurst	291	12	2	26	1	0.5	9.8	2	4	250 300 450	100		20149567
 Vignoble Saint Thomas Asperges du Québec	24	2.5	2	0.3	1.5	2.1	0.1	4	1				47472075
-Alexis de Portneuf Brie de Saint-Raymond Double Crème	357	16.7	3.3	30			20	367	-		30		0069143414006
+Alexis de Portneuf Brie de Saint-Raymond Double Crème	357	16.7	3.3	30			20	367	-		30		0069143414006	cm cube:10
 Saint-Henri St-Henri Cheddar frais	400	23.3	6.7	30	0		20	500	-				0890612000235
 Bagel Saint-Viateur	250	10	52.5	1.2	2.5	5.6	0.3	25					0627286000113
 Saint Honoré torta gelato	267	3.7	26	16	24		11	44	-				8000300254327
@@ -96,22 +96,22 @@ Abbaye De Saint-Benoit-du-Lac Le Moutier	367	20	6.7	26.7	0	0	16.7	383	-		30		006
 Fromage Saint-Laurent en crotte	367	23.3	6.7	26.7	0	0	20	600	-				0062260001807
 Saint-Paulin Monsieur Gustav	333	23.3	3.3	23.3	0	0	16.7	633	-				0067400823103
 Saint Agur Blue	360	16	0.1	33	0.1	0.5	23	880			100		3341502000110
-Saint Alby Millionaire's mini bites	471	4.9	68.6	19.3	38.2	0.8	10.7	157	4	322 334 422 491 500 503	14		00455145
+Saint Alby Millionaire's mini bites	471	4.9	68.6	19.3	38.2	0.8	10.7	157	4	322 334 422 491 500 503	14		00455145	mini bite:14.5
 Lidl Saint Alby Blanc de poulet	109	21	0.8	2.4	0.8		0.6		-		40		11223719
-Lucky Saint Unfiltered Lager	16	0.6	3.5	0	0.1		0	0	3		330	1	5060621160212
+Lucky Saint Unfiltered Lager	16	0.6	3.5	0	0.1		0	0	3		330	1	5060621160212	can:330
 Lidl Saint-Bertin French Lager	30	0	3.6	0					3		250	1	3162330080323
 Saint Agur Blue Crème	286	13	2.3	25	0.8		18	600	4	270 450 452			50513024
 Saintsbury's British Baking Potatoes	99	2.5	20.6	0.5	1.3	2.6	0.1	4	-		100		01308235
 Lucky Saint Alcohol Free Hazy IPA	18	0.3	3.7	0.1	0.1		0.1	4	-				5060621160168
 Isigny Sainte-Mère Beurre d'isigny	730	0.7	0.5	82	0.5		59	32	2		100		3254550020422
 Saint Alby Kiwis	53	1.1	10.1	0.5	9.8	1.9	0.1	4					01116748
-Saintsbury's : Taste the Difference Quarter Louder Beef Steak Burgers	150	15.2	1.3	9.1	0.4	0.4	7	337	3	223 392	114		00458153
+Saintsbury's : Taste the Difference Quarter Louder Beef Steak Burgers	150	15.2	1.3	9.1	0.4	0.4	7	337	3	223 392	114		00458153	burger:113.5
 Saint Benoit Creamery Yogurt French Vanilla	88	3.5	11.2	3.5	9.4		2.4	35	4	414	170		0649241929147
 Saint James The White Lotus Mango Flavored Black Tea	0	0	0.2	0	0			3	4	960	473	1	0850032072274
 Perrone & Sons Saint Randeaux, Soft Ripened Brie	357	17.9	3.6	28.6	0	0	16.1	607	3		28		0636625003418
-Saint James Organic Brewed Yes	4	0	0.8	0	0.8			0	-		473	1	0850032072489
-Saint James Organic Green Tea Original Green Tea	4	0	1.1	0	0.8			3	-		473	1	0850032072090
-Lucky Saint Lemon Lager	24	0.5	4.4	0.5	1.5		0.1	4	-		330	1	5060621160229
+Saint James Organic Brewed Yes	4	0	0.8	0	0.8			0	-		473	1	0850032072489	bottle:473
+Saint James Organic Green Tea Original Green Tea	4	0	1.1	0	0.8			3	-		473	1	0850032072090	bottle:473
+Lucky Saint Lemon Lager	24	0.5	4.4	0.5	1.5		0.1	4	-		330	1	5060621160229	can:330
 Saint Michel Galette au beurre	454	8.5	72	14	27	2.9	9.1		-		13		68531416
 Abbaye saint benoit du lac Frère jacques	120	7	2	8					-		30		0068089001202
 Little Saints Non-Alcoholic Paloma Sparkling Cocktail	2	0	0.4	0	0			13	-		237	1	0860010028612
@@ -122,7 +122,7 @@ Saint Hubert St Hubert Avoine Le chocolat	107	2.1	11	5.3	7.9	3.4	2.7		-		100		13
 Lucky Saint 0.5%	16	0.6	3.5	0					1		330	1	5060621160090
 Lucky Saint Beer	16	0.6	3.5	0.1	0.1		0.1	4	1		330	1	5060621160007
 Saint Agur Mini Bites with Blue Cheese	348	10	2.7	33	2.3	1.5	23	480	4				3480341003781
-Saintsbury's Taste the Difference Fine Green Beans	31	2.1	3	0.5	2.2	3.4	0.1	4	-		200		00312134
+Saintsbury's Taste the Difference Fine Green Beans	31	2.1	3	0.5	2.2	3.4	0.1	4	-		200		00312134	bag:200
 Tesco finest Camembert d'Isigny Sainte Mère	284	21	0.5	22	0.5	0	0.1	680	3		30		00007573
 Les Vergers de l'Abbaye de Saint Benoît du Lac Cerises à tartiner	167	1.3	40	0	33.3	0	0	7	4	330 440	15	1	0827913770017
 Agropur Monsieur Gustav Saint-Paulin Cheese	333	23.3	3.3	23.3	0	0	16.7	633	4	160b 235	30		0067400625189
@@ -131,33 +131,33 @@ Les jardins de Saint-Felicien snc Carotte et céleri lacto-fermenté	40	0.8	8	0	
 Saint Alby Pain De Viande De Poulet	164	16	6.5	8	2	1	2.7	669	-		100		20434595
 Saint Agur Blue Cheese, Rich & Creamy	361	16	0.5	33	0.5		23	865	-		30		3341504005748
 Saint-Viateur Bagels Bagels	300	10	52.5	5.6	2.5	5.4	0.6	13	3				0627286000038
-Lucky Saint Hazy IPA	18	0.3	3.7	0.1	0.1		0.1	4	-		330	1	5060621160205
-Saint-Henri Cheddar Cheese Curds	400	23.3	6.7	30	0	0	20	500	-		30		0890612000730
-Saint James Organic Black Tea (Mango)	1	0	0.2	0	0			3	4		500	1	0850032072441
+Lucky Saint Hazy IPA	18	0.3	3.7	0.1	0.1		0.1	4	-		330	1	5060621160205	bottle:330
+Saint-Henri Cheddar Cheese Curds	400	23.3	6.7	30	0	0	20	500	-		30		0890612000730	cup:120
+Saint James Organic Black Tea (Mango)	1	0	0.2	0	0			3	4		500	1	0850032072441	unit:500
 Saint Zacharie Sauce BBQ	267	1.3	66.7	0	60	0	0	767	-		30	1	0627987120004
 Saint Filet de dinde	109	24	0.5	1.2	0.5	0	0.3	79	-		100		2006050147281
 Délices Du Lac-Saint-Jean Wild Nordic Blueberries From Lac-Saint-Jean	50	0.7	12.1	0	5.7	2.9	0	0	-		140		0000901887106
-Délices Du Monastère Saint Jean De Matha Chocolates With Maple Filling	525	5	55	35	5	5	20	25	-		40		0629028900699
-Fromagerie Alexis De Portneuf Saint-Honoré	400	16.7	3.3	33.3	0	0	23.3	467	-		30		0069143011557
-Saint James Organic Black Tea Red Raspberry	1	0	0.2	0	0			3	-		500	1	0850032072373
-Saint James Passion Fruit And Peach Green Tea	4	0	1	0	0.8			3	-		500	1	0850032072359
+Délices Du Monastère Saint Jean De Matha Chocolates With Maple Filling	525	5	55	35	5	5	20	25	-		40		0629028900699	piece:10
+Fromagerie Alexis De Portneuf Saint-Honoré	400	16.7	3.3	33.3	0	0	23.3	467	-		30		0069143011557	o:1
+Saint James Organic Black Tea Red Raspberry	1	0	0.2	0	0			3	-		500	1	0850032072373	unit:500
+Saint James Passion Fruit And Peach Green Tea	4	0	1	0	0.8			3	-		500	1	0850032072359	unit:500
 Saint-paulin	333	23.3	3.3	23.3	0	0	16.7	633	-				0067400823202
 Wild Blueberries from Lac-Saint-Jean	50	0.7	12.1	0	5.7	2.9	0	0	-				0000901887007
-Saint James Pineapple & Mango Green Tea	5	0	1	0	0.8			3	-		500	1	0850032072366
-Abbaye De Saint Benoît Du Lac Fromage Le Moine	400	23.3	6.7	33.3	0	0	20	450	-		30		0068089001103
+Saint James Pineapple & Mango Green Tea	5	0	1	0	0.8			3	-		500	1	0850032072366	unit:500
+Abbaye De Saint Benoît Du Lac Fromage Le Moine	400	23.3	6.7	33.3	0	0	20	450	-		30		0068089001103	cube:30
 Abbaye Saint-Benoît-du-Lac Strawberry Spread	167	0	40	0	33.3	0	0	7	-		15	1	0827913770048
-Délices Du Monastère Saint Jean De Matha Chocolates With Caramel Filling	450	2.5	47.5	30	40	5	17.5	0	-		40		0629028006667
-Délices du Lac-Saint-Jean Bleuets Sauvages Nordiques	56	0	13.8	0	7.5	5		0	-		80		0836261806016
-Délices du Lac-Saint-Jean Wild Blueberry Gummies	300	0	70	0	60	0		100	-		10		0836283004033
-Erabliere Saint-henri Mapple Butter	350	0	85	0	80				-		20		0380750210011
+Délices Du Monastère Saint Jean De Matha Chocolates With Caramel Filling	450	2.5	47.5	30	40	5	17.5	0	-		40		0629028006667	piece:13.3
+Délices du Lac-Saint-Jean Bleuets Sauvages Nordiques	56	0	13.8	0	7.5	5		0	-		80		0836261806016	cup:160
+Délices du Lac-Saint-Jean Wild Blueberry Gummies	300	0	70	0	60	0		100	-		10		0836283004033	piece:10
+Erabliere Saint-henri Mapple Butter	350	0	85	0	80				-		20		0380750210011	tbsp:20
 Marché De Poisson Coquille Saint-Jacques	80	8	5	3	0	1	1	350	-		100		0628120640106
-Saint Germain Bakery Yolk Custard Mooncake	338	1.5	3.8	35.4			20	38	-		65		0827348011372
-Saint James Brands Passion Fruit & Peach Flavoured Green Tea Beverage	4	0	1.1	0	0.8			3	-		473	1	0850032072663
-Saint James Classic Ma go	1	0	0.2	0	0			3	-		473	1	0050032072656
-Saint James Organic Brewed Iced Tea - Pineapple and Mango	4	0	1.1	0	0.8			3	-		473	1	0850032072670
-Saint James Red Raspberry Black Tea	1	0	0.2	0	0			3	-		473	1	0850032072649
+Saint Germain Bakery Yolk Custard Mooncake	338	1.5	3.8	35.4			20	38	-		65		0827348011372	per piece:65
+Saint James Brands Passion Fruit & Peach Flavoured Green Tea Beverage	4	0	1.1	0	0.8			3	-		473	1	0850032072663	unit:473
+Saint James Classic Ma go	1	0	0.2	0	0			3	-		473	1	0050032072656	unit:473
+Saint James Organic Brewed Iced Tea - Pineapple and Mango	4	0	1.1	0	0.8			3	-		473	1	0850032072670	unit:473
+Saint James Red Raspberry Black Tea	1	0	0.2	0	0			3	-		473	1	0850032072649	unit:473
 Saint-Germain Spaghetti Sauce	92	7.5	7.5	3.3	3.3	2.5	1.7	350	-		120		0021688109897
-Saint-Henri Fromage Cheddar Doux	400	23.3	6.7	30	0	0	20	500	-		30		0890612000365
+Saint-Henri Fromage Cheddar Doux	400	23.3	6.7	30	0	0	20	500	-		30		0890612000365	cube:10
 Salt Spring Island Cheese Saint Jo Feta	353	17.6	0	31.7	0	0	17.6	494	-		28		0688425004010
 Cheddar Saint-Laurent	367	23.3	3.3	30	0	0	20	633	-				0261564011431
 Coquilles saint-jacques aux fruits de mer	100	8.2	4.5	5.5	0.9		3.6	418	-				0841161090833

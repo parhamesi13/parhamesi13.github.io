@@ -1,12 +1,12 @@
 Mercadona Bebida de avena UHT	35	0.7	4.7	1.4	0	0.5	0.2	40	4	418	250	1	8402001014581
-Mercadona Bebida de soja 0% azúcares	32	2.8	0.8	1.6	0	0.4	0	0	3		250	1	8480000293145
+Mercadona Bebida de soja 0% azúcares	32	2.8	0.8	1.6	0	0.4	0	0	3		250	1	8480000293145	vaso:250
 Liquats Vegetals Bebida de Avena	47	1.6	8.2	0.7	5.4	0.7	0.1	12	1			1	8423352861402
 Alitey Bebida de avena	46	1.4	8.1	0.8	5.4	0.4	0.2	16	-				14233528
 Mercadona Bebida de arroz y avellana	50	0.6	6.9	2.1	3.8	0.4	0.2	32	4	418		1	8480000138484
 Hacendado Bebida de soja con calcio & vitaminas sin azúcares añadidos	36	3.4	1.2	1.9	0.6	0.5	0.3	72	4	101 340 418 950	250	1	8402001039232
 Real Natural Organics bebida sabor Almendra	28	0.8	1	2.3	0.2			26	-		100	1	7503024877458
 Hacendado Bebida Energética	48	0	11.4	0				72	-		250	1	8402001042850
-Ecomil Bebida de almendras natural	35	1	3.2	1.9	0.3	0	0.3	56	4		200	1	8428532230061
+Ecomil Bebida de almendras natural	35	1	3.2	1.9	0.3	0	0.3	56	4		200	1	8428532230061	cup:200
 Oatly EMEA AB Bio bebida de avena	39	1.1	7.2	0.5	3.4	0.8	0.1	39	3			1	7394376615849
 Consum Bebida de soja chocolate	71	3.3	10.1	1.8	9.4	0.6	0.4	40	4	340 407 418			8414807523259
 Cacaolat Bebida Vegetal Avena & Cacao	95	1.7	16.8	2.6	12.1	1	0.5		-		100	1	8412700020929
@@ -14,7 +14,7 @@ Mercadona Bebida de coco & arroz, UHT	50	0.1	9	1.6	6.3	0.1	1.3	32	4	412 418	100	
 Aliment bio pour bébé	70	0.8	16.4	0.2	10.2		0		-				0628619000374
 Día Láctea Bebida de Yogur sabor Tropical	66	9.4	4.9	0.6	4.9	0	0.3	0					8480017313157
 Bebida de Almendras	25	0.4	3.1	1.1	3.1	0.4	0.1	140	4	338 472c 570	250	1	20659325
-J. Garcia Carrion Bebida de zumo de naranja sin gas sin gluten	20	0	4.8	0.1	4.8		0	12	4	1450 160a 330 331 415 466	220	1	8410261641416
+J. Garcia Carrion Bebida de zumo de naranja sin gas sin gluten	20	0	4.8	0.1	4.8		0	12	4	1450 160a 330 331 415 466	220	1	8410261641416	glass:220
 Mercadona Yogurt desnatado para beber de fresa	33	3.3	4.3	0.3	4.1	0	0.2	44	4	120 160a 202 440 950 955			8480000156594
 Lala Yoghurt Griego Bebible Deslactosado Con Fresa Bajo En Grasa Reducido	75	5.6	9.6	1.5	6.3	0.1	1	67	4	202 330 417 440	220		7501020572414
 Bebivita , Erdbeere In Apfel-birne	49	0.3	10.4	0.2	10.1		0						4018852017998
@@ -34,7 +34,7 @@ Continente Bebida Vegetal Chocolate Soja	55	5	2.4	2.8	0.9		0.5	0	-		250	1	560131
 Suerox Bebida Hidratante	0	0	0	0	0	0	0	35	-		250	1	0650240063244
 Clight Mezcla en polvo para preparar bebida de té frío con sabor artificial	0	0	0	0	0	0	0	214	-				7622300623944
 KoRo Cereali Proteici x Bebe Vio	362	58	28	1.9	9.1	1.8	0.4	1062	-		100		4255582817348
-Pure Plus Bebida de aloe vera, Sabor mango	36	0	9	0	9		0	20	4	327 330 331 418	240	1	8809125063059
+Pure Plus Bebida de aloe vera, Sabor mango	36	0	9	0	9		0	20	4	327 330 331 418	240	1	8809125063059	cup:240
 Bebivita Abendbrei Grieß-Vanille	47	2.3	5.8	1.5	2.4		1		-				4018852028024
 Lider bebida de almendras Original	25	0.4	3.8	1	2.9	0.4	0	62	-		240	1	7460193544805
 Cereales pour bébé	429	14.3	71.4	10.7	35.7		0						0065000138122
@@ -43,13 +43,13 @@ Bebida de jugo de guayaba	41	0	10	0	9.6	0	0		4	129 330			0850006748907
 Fladhlyte Bebida hidratante sabor uva	16	0	4	0	4		0	46	-		200	1	7702535034477
 Parmalat Bebida lactea con chocolate	150	5	24	4	24	0	2.5	176	-				7466774656264
 Schweppes Bebida gaseosa Club Soda	0	0	0	0	0	0	0	2000	-				7702535010280
-Dar Vida Bebida De Almendra Original	52	2.9	5.5	2	1.2		0.5	30	-		200	1	7702020043120
+Dar Vida Bebida De Almendra Original	52	2.9	5.5	2	1.2		0.5	30	-		200	1	7702020043120	vaso:200
 Bebe	488	5	70	20	32.5	0	12.5	400	-				8801117136703
 Bell's yogurt bebible	140	7	25	1	25		1	0	-				2200201699234
 Bebeto Big Fizzy Mix	377	3.2	91	0	46	0	0		4	140 150a 160c 161b 330 334 428			8690146154860
 Bebeto Freeze Crunchy Bubblegum Bottles	386	0	92	0	67		0	20	4	296 330 428	100		8690146183679
 Bebeto Hapello	376	3.1	90	0.4	55		0.3						8690146134664
-Bebeto Fruit twist	389	1.1	87.1	4	55	0.8	2.2	35	4	102 129 330 420 471	100		8690146128342
+Bebeto Fruit twist	389	1.1	87.1	4	55	0.8	2.2	35	4	102 129 330 420 471	100		8690146128342	tsp:100
 Bebeto Fizzy strawberry pencils	389	1.2	88	3.6	57		2.1		-				8690146128373
 Lidl Bébi spenót	34	2.9	3.6	0.4	0.4			79	-		40		20950231
 Hünnap keçi sütlü ve tam buğdaylı bebek bisküvisi	428	5.7	65.7	15	14.3	4.2	6.6		-		50		8681161100291
@@ -76,10 +76,10 @@ Puree Pour Bebe	78	0.8	19.5	0	14.8		0		-				0628916342726
 Puree bebe	55	0	13.3	0	9.4		0		-				0628915611014
 Purée pour bébé - poire	61	0	15.9	0	11.4				-				0628916342757
 Purée pour bébé poire mangue et épinard	62	0.8	15.6	0	11.7		0		-				0628916342740
-BeBe Blueberry Lime ACV	3	0	0.3	0				3	-		355	1	0990312422648
+BeBe Blueberry Lime ACV	3	0	0.3	0				3	-		355	1	0990312422648	can:355
 Bebeto Mini Mix	369	1.9	82	2.7	60		1.3	12	-		100		5901888028283
 Bebs Sesame &Poppy Seed Bagel	324	10.5	53.3	6.7	9.5	2.9	1	219	-		105		0628504993521
-Frusecha Bebida De Leche De Coco Con Nata Y Fresa	55	0.3	6.6	3.1	5.9	0.2	2.8	34	-		290	1	0825222564242
+Frusecha Bebida De Leche De Coco Con Nata Y Fresa	55	0.3	6.6	3.1	5.9	0.2	2.8	34	-		290	1	0825222564242	bottle:290
 Milsani Morango E Framboesa Logurte Para Beber	31	3.1	3.6	0.2			0.1		-		155		4068264013170
 Bébé carottes entières	16	0.8	4	0	1.6	0.8	0	136	-				0068133259122
 Bébés Roquettes	25	2.8	3.5	0.7	2.1		0.1		-				0060556010106

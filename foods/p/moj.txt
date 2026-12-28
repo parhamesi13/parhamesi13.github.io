@@ -1,16 +1,16 @@
 Oulmes virgin mojito	48	0	11.5	0	11.5		0	0	4	300			6111035002113
-Moju Ginger Shots	47	0.8	9.9	0.5	8.6	7.4	0.1	0	1	300	60	1	5060490010496
+Moju Ginger Shots	47	0.8	9.9	0.5	8.6	7.4	0.1	0	1	300	60	1	5060490010496	shot:60
 Schweppes Virgin Mojito	45	0	11.1	0	11.1	0	0	13	4	150d 211 330 331 950 951	250	1	5449000339546
 Mojo Coconut Water	21	0	5.5	0	4.9	0	0	24	1		328	1	0856949004216
 Belvoir Farm Lime And Yuzu Mojito	33	0	8.2	0	7.7	0	0	0	3		100		5022019930111
 Natures Nectar Strawberry Guava Mojito Mocktail	40	0	10.1	0	9.7	0.4	0	0	-		227		4061462531163
-Moju Hot Mango Immunity Shots	49	0.8	10.5	0.5	9.9	1.6	0.1	4		300	40	1	5060490010861
+Moju Hot Mango Immunity Shots	49	0.8	10.5	0.5	9.9	1.6	0.1	4		300	40	1	5060490010861	shot:40
 Edna’s Mojito	28	0.1	7.3	0	6.5			0	-		355	1	0627987819946
 Clever Mojito	28	0	6.8	0	6.8	0	0	0	-				0854531000264
 Mojito	28	0	7.2	0	6.8		0	0	-				5060727440027
 7up Lemon Mint Mojito	2	0	0	0				52			330	1	0012000066474
-Knjaz Miloš Mojito Guarana	47	0	11.6	0	10.4		0	4	4	445	500	1	8600037002828
-Moju Fresh Root Ginger Shots	47	0.8	10	0.5	8.6		0.1	4			60	1	5060490011141
+Knjaz Miloš Mojito Guarana	47	0	11.6	0	10.4		0	4	4	445	500	1	8600037002828	bottle:500
+Moju Fresh Root Ginger Shots	47	0.8	10	0.5	8.6		0.1	4			60	1	5060490011141	shot:60
 Late july snacks, multigrain tortilla chips, red hot mojo	429	7.1	57.1	21.4	0	7.1	1.8	429	3		28		0890444000892
 Badia Mojo Rub Citrus Blend	0	0	0	0	0		0	5714	-				0033844001469
 Waterloo Mojito Mocktail Sparkling Water	0	0	0	0	0			0	-		355	1	0819215022871
@@ -19,12 +19,12 @@ Pureplis Mojito	36	0	9.3	0	9		0	8	4	1400 300 330 440 955	500	1	8809125065305
 Pacha Mojito	20	0.5	4.9	0.5	4.9	0	0.1	8	-		330		5419980104335
 Badia Mojo Marinade	178	0	44.5	0	0	0	0	4	4	202 211 223 415	15		0033844004149
 Moju Extra Strength Ginger Shot	46	1	9.2	0.6	7	11.6	2	8	1	300	60		5060490010694
-Goya Foods mojo criollo	33	0	6.7	0				1467	1		15	1	0041331030601
+Goya Foods mojo criollo	33	0	6.7	0				1467	1		15	1	0041331030601	tbsp:15
 Kevita Organic Sparkling Probiotic Drink Mojita Lime Mint Coconut	10	0.2	2.4	0	2		0	18	4	270 960	240	1	0853311003297
-Mojo Coconut Water + Pineapple Juice	24	0	6.4	0	6.1	0	0	24	4		330	1	0856949004377
-Mccormick Grill mates mojito lime	379	0.1	94.6	0	94.4	0.1	0	193	4	330	4		0052100574103
+Mojo Coconut Water + Pineapple Juice	24	0	6.4	0	6.1	0	0	24	4		330	1	0856949004377	fl:29.7
+Mccormick Grill mates mojito lime	379	0.1	94.6	0	94.4	0.1	0	193	4	330	4		0052100574103	tbsp:3.5
 7up, Free, Soft Drink, Mojito	2	0	0	0	0	0	0	28	4	202 211 296 330 331 414 445 950 955	100	1	4060800171092
-Old Havana Mojo Citrus Garlic Marinade	107	7.1	28.6	0	14.3		0	1500	3		14		0854872001289
+Old Havana Mojo Citrus Garlic Marinade	107	7.1	28.6	0	14.3		0	1500	3		14		0854872001289	tbsp:14
 Late July Snacks Organic Mild Green Mojo Multigrain Tortilla Chips	429	7.1	60.7	21.4	0	7.1	1.8	750	-				0815099021733
 Mojito mixer	92	0	23.3	0	21.7	0.8	0	12	4	102 133 202 211 223 330 444 445	120	1	0070491225008
 Trivit Moj Hleb	294	10.2	62.6	1.9	4.8	9.8	0.4		-		100		8606107767741
@@ -36,30 +36,30 @@ True Büch Mojito Mint Kombucha	13	0	3.7	0	3.1	0	0	0	3		355	1	0628347700034
 Fever-Tree Mélange Mojito classique	83	0	20.8	0	20	0	0	2	4	330	120	1	0812136032387
 Mojo Passionfruiy activated kombucha	14	0	2.5	0	2.1	0	0	5	3			1	9345107000180
 Sol Mar Mojo Verde	127	1.1	5.1	11.4	1			348	4	140 141 415	100		20646134
-Moju Gut Health Shot	73	0	18	0	7.3	6.9		4	-		40	1	5060490010526
+Moju Gut Health Shot	73	0	18	0	7.3	6.9		4	-		40	1	5060490010526	shot:40
 Marks & Spencer Mojito	30	0.1	7.5	0.1	7.5	0.5	0.1		-			1	00983464
 MyVegan Clear vegan protein rasberry mojito	380	63	17	6.3	4.9	1.4	0	1480	4	162 330 551 900 900a 955	16		5060746510244
-Freshstone Power Bowl - Cuban Style Mojo Chicken	160	13	16.3	5	4	1.7	0.7	373	-		300		0059849011289
-Moxii Sour Citrus Mojito Mocktail Ice Pop	80	0	18.7	0	12				-		75	1	0055742581447
+Freshstone Power Bowl - Cuban Style Mojo Chicken	160	13	16.3	5	4	1.7	0.7	373	-		300		0059849011289	package:909.1
+Moxii Sour Citrus Mojito Mocktail Ice Pop	80	0	18.7	0	12				-		75	1	0055742581447	ice pop:75
 Cherry River Mocktail mojito	23	0	5.6	0	5.1			9859	-		355	1	0628011228888
 Lidl Mocktail Mojito	19	0	4.5	0	4.5	0		8	-				4335619257696
-Maison Perrier Chic Mojito	8	0	2	0	2	0	0	4	-		250	1	0055000210201
-Mocktail Premium Clever Mojito Framboise	3	0	0.6	0	0	0	0	0	-		355	1	0854531000059
+Maison Perrier Chic Mojito	8	0	2	0	2	0	0	4	-		250	1	0055000210201	can:250
+Mocktail Premium Clever Mojito Framboise	3	0	0.6	0	0	0	0	0	-		355	1	0854531000059	can:355
 Thé glacé mojito aux bleuets	18	0	4.8	0	4.8	0	0		-				0725765600431
-Moju Immunity Shots	48	0.7	10.1	0.5	9.6			4	-		420		5060490011301
-Gutsy Ginger Beer Mojito	11	0	2.8	0	2.8	0	0	0	-		355	1	0892701001376
-Antep Mojito Soda	18	0	4.5	0	3.9	0		21	-		330	1	8935374803532
-Belicious Mojito Lime	10	0	2.5	0	2.3	0	0	4	-		355	1	0627987279726
-Collective Arts Mellow Mojito Zero Proof Cocktail	6	0	1.4	0	1.1			3	-		355		0990016500000
-Cooler Strawberry Mojito Kombucha	10	0	2.5	0	1.7	0	0	0	-		355	1	0628176059259
-Cultured Kombucha Red Currant Mojito Kombucha	14	0	3.6	0	3.2				-		250	1	0628942763113
+Moju Immunity Shots	48	0.7	10.1	0.5	9.6			4	-		420		5060490011301	shot:60
+Gutsy Ginger Beer Mojito	11	0	2.8	0	2.8	0	0	0	-		355	1	0892701001376	canete:355
+Antep Mojito Soda	18	0	4.5	0	3.9	0		21	-		330	1	8935374803532	can:330
+Belicious Mojito Lime	10	0	2.5	0	2.3	0	0	4	-		355	1	0627987279726	can:355
+Collective Arts Mellow Mojito Zero Proof Cocktail	6	0	1.4	0	1.1			3	-		355		0990016500000	can:355
+Cooler Strawberry Mojito Kombucha	10	0	2.5	0	1.7	0	0	0	-		355	1	0628176059259	can:355
+Cultured Kombucha Red Currant Mojito Kombucha	14	0	3.6	0	3.2				-		250	1	0628942763113	can:250
 Even Keel Cocktails Mojito Flavour Cocktail 0%	11	0	2.8	0	2.8	0	0		-		355	1	0871368000519
-Farm Boy Mojito Zero Proof Cocktail	6	0	1.4	0	1.1	0	0	1	-		355	1	0808912034300
+Farm Boy Mojito Zero Proof Cocktail	6	0	1.4	0	1.1	0	0	1	-		355	1	0808912034300	can:355
 Imlek Moja Kravica Jogurt	53	2.9	4	2.8	4		2		-		100		14188512
-Jardin Verde Cocktail Mojito	23	0	5.1	0	4.5		0	0	-		355	1	0628250939200
+Jardin Verde Cocktail Mojito	23	0	5.1	0	4.5		0	0	-		355	1	0628250939200	can:355
 Molly’s Market Mojo Bar	565	10.9	39.1	45.7	28.3	8.7	23.9	163	-		46		0628942316517
-Noroi Mojito Aux Framboises	3	0	0.6	0	0			14	-		355	1	0628190007106
-President's Choice M'Aqua Mojito Flavoured Sparkling Water	0	0	0	0					-		355	1	0060383065867
+Noroi Mojito Aux Framboises	3	0	0.6	0	0			14	-		355	1	0628190007106	can:355
+President's Choice M'Aqua Mojito Flavoured Sparkling Water	0	0	0	0					-		355	1	0060383065867	can:355
 Grapefruit Mojito Kambucha	20	0	5	0	5			0	-				0627987247299
 Lao Kombucha Mojito inspired	2	0	0.6	0	0.2		0	286	-				0627843761051
 Mojito passion fruit	17	0	3.4	0	3.1	0	0		-				0771118451403

@@ -1,11 +1,11 @@
 Vinta Original Crackers	500	10	65	25	10	5	5	800	4	1101 306 319 322 330 341 500 503	20		0055653641001
 Ivy’s Reserve Vintage Cheddar	416	25.4	0.5	34.9	0.5	0	21.7	720	3				5021427912757
-Vinta EVERYTHING Crackers	450	5	60	20	5	5	5	950	4	322 500 503	20		0055653640806
+Vinta EVERYTHING Crackers	450	5	60	20	5	5	5	950	4	322 500 503	20		0055653640806	piece:3.3
 Mackays Vintage marmalade	269	0.4	66.9	0	66.7		0	0	4	330 440			0637793000919
 Deluxe Vintage Cheddar	418	25.4	0.1	34.9	0.1	0	21.4	708	3				4056489221678
-President's Choice Vintage Scottish Cheddar	400	23.3	0	33.3	0	0	20	667	-		30		0060383092122
+President's Choice Vintage Scottish Cheddar	400	23.3	0	33.3	0	0	20	667	-		30		0060383092122	cm cube:10
 Dare Vinta Crackers	474	5.3	68.4	21.1	10.5		5.3	1053	-				0055653632351
-Vinta Poivron Rouge Grillé	474	5.3	68.4	21.1	10.5	5.3	5.3	658	-		19		0055653632313
+Vinta Poivron Rouge Grillé	474	5.3	68.4	21.1	10.5	5.3	5.3	658	-		19		0055653632313	craquelin:6.3
 Dare Vinta	538	7.7	69.2	23.1	7.7	0	19.2	885	4	322 341 500	13		0055653600442
 Wyke Vintage Cheddar	423	24.7	0	35.3	0	0	21.2	741	3		28		0672583430118
 Vintage Irish Cheddar Cheese	429	25	0	35.7	0	0	21.4	714	3				4099100151824
@@ -25,7 +25,7 @@ Black Diamond Vintage reserve cheddar cheese	429	25	3.6	35.7	0	0	21.4	679	3		28	
 Cabot, newyork vintage premium aged cheddar cheese	393	25	3.6	32.1	0	0	21.4	643	3		28		0078354714478
 Concord Beverage Vintage, seltzer, lemon lime	0	0	0	0	0			0	4		240	1	0072521049653
 Jana Wyke Farms, Vintage Reserve Cheddar Cheese	407	25	0	34.3			21.4	700	3		28		0672583430095
-Vintage Flavored seltzer, lemon	0	0	0	0	0			0	4		355	1	0061500209966
+Vintage Flavored seltzer, lemon	0	0	0	0	0			0	4		355	1	0061500209966	can:355
 Vintage Lime flavored seltzer	0	0	0	0	0			0	4		360	1	0061500122739
 Vintage English Cheddar	429	25	0	35.7	0	0	21.4	714	-				4099100273403
 Vintage Seltzer	0	0	0	0	0	0	0	0	1				0072521049998
@@ -35,7 +35,7 @@ Coles Finest Vintage Red Leicester	412	25.6	5.9	34.8		0.3	21.6	724	-				93106453
 Higgidy Barber's Vintage Cheddar, Potato & Leek Pie with an Emmental & Crispy	234	10.4	21.4	12.4	1	2.2	5.5		-				5060136257827
 Ikea Vintersaga	79	0	19.2	0	19.2		0	8	-		240	1	7315120010994
 Pilgrims Choice Vintage Cheddar	416	25.4	0.1	34.9	0.1	0	21.7	708	-				5000165035591
-Asda 2 Vintage Cheddar Beef Steak Burgers	239	21	3.1	16	0.5	0.5	1.8	472	-		170		5063717197031
+Asda 2 Vintage Cheddar Beef Steak Burgers	239	21	3.1	16	0.5	0.5	1.8	472	-		170		5063717197031	burger:170
 Ivy’s Reserve Vintage Cheddar Cheese	429	25	0	35.7			21.4	750	-		28		0195893411771
 Olipopo FRUIT RIOT! crunchy candy cherries Vintage Cola	176	0	28.2	7.1	24.7	0	7.1	0	-		28		0850050515050
 Paris Vintage Chocolat Noir 72%	599	9.3	45	43	25		27	8	-				3760019420189
@@ -56,7 +56,7 @@ Deluxe Somerset Vintage Cheddar Cheese Bake	329	12.3	4.7	28.8	1	1.7	19.3	1	3		35
 Hatherwood Vintage redstone	405	25	0.1	33.6	0.1	0.5	21.1	680	4	160b			4056489519003
 Specially Selected Irish Hand Cut Vintage White Chedder	401	25	2.2	32.3	0.5	0.5	20	692	3				4088600044323
 Aldi Vintage Cheddar	405	23.6	3.6	33.6	0.4	0	22	820	3		25		4061462352775
-Deluxe Vintage Barber's Cheddar Confit Onion Pork Sausages	309	16.2	2.9	25.4	2.2	1.8	10.2	520	4	223 451	98		4335619315518
+Deluxe Vintage Barber's Cheddar Confit Onion Pork Sausages	309	16.2	2.9	25.4	2.2	1.8	10.2	520	4	223 451	98		4335619315518	sausage:98
 tescos finest vintage Irish white cheddar	416	25.4	0.1	34.9	0.1	0	21.7	720			100		5059697735707
 Cheshire Cheese Vintage Truckle	410	25	0.1	34.4	0.1		21.7	708			29		5060640700086
 Marks & Spencer 3 Year Old Cornish Cruncher Vintage Cheddar	416	25.4	0.1	34.9	0.1	0.5	21.7	720	-				29294527
@@ -66,17 +66,17 @@ Dare Vinta ail et fines herbes	500	10	70	22.5	10		5	500	4	1101 306 319 322 330 3
 Wexford Strong & Vintage White Irish Cheddar	390	26	0.1	32	0.1		21	680	-		20		5011056072786
 Aldi Specially Selected Red Fox Vintage Red Leicester	428	23.6	3.6	35.2	0.1	1	22.8	755	-		30		4061462186851
 Deluxe Vintage Redstone	403	25	0.1	33.6	0.1	0	21.1	2	-		30		4056489896531
-Ikea Vintersaga Chocolat Au Lait	575	7.5	52.5	35	47.5	2.5	22.5	75	-		40		7315122051704
-Tesco Vintage Cheddar & Red Onion Chutney Bloomer	236	8.2	41.6	3.2	4.2	4.2	1.8	236	4	160a 160b 260 300	80		0283508002350
+Ikea Vintersaga Chocolat Au Lait	575	7.5	52.5	35	47.5	2.5	22.5	75	-		40		7315122051704	piece:8
+Tesco Vintage Cheddar & Red Onion Chutney Bloomer	236	8.2	41.6	3.2	4.2	4.2	1.8	236	4	160a 160b 260 300	80		0283508002350	slice:40
 Tesco finest Vintage cheddar boule	256	11.2	37.6	5.7	1.7	4.9	3.4	295	-		100		0288508002355
 Lidl Deluxe Vintage Cheddar Bake	288	10	4.1	25.3	1.5	1.5	17.1	256	-		34		4335619072466
 Vintage	400	23.3	3.3	30	0	0	20	800	-				0627735221748
 Vintersaga boisson à saveur de fruits épicés	78	0	18.9	0	18.9	0	0		-				1605463850002
 Old School Labs Vintage Bounty - Oatmeal Cream Pie	110	20	3	3.5		1	1		-		29		00003401
 Bega Strong and Bitey Vintage Slices	412	24.1	0	35.3					-		17		14141171
-Cathedral City Vintage English Cheddar	400	26.7	0	33.3	0	0	23.3	733	-		30		5000295167933
-Ikea VINTERSAGA Ginger Thins / Minces Au Gingembre	467	6.7	73.3	16.7	33.3	0	8.3	500	-		30		7315122011920
-Ikea Vintersaga Gingerbread Tree	467	6.7	73.3	16.7	33.3	0	8.3	467	-		30		7315122011746
-Vintersaga IKEA Ginger Thins	467	6.7	73.3	16.7	33.3	0	8.3	500	-		30		7315120015715
+Cathedral City Vintage English Cheddar	400	26.7	0	33.3	0	0	23.3	733	-		30		5000295167933	cm cube:10
+Ikea VINTERSAGA Ginger Thins / Minces Au Gingembre	467	6.7	73.3	16.7	33.3	0	8.3	500	-		30		7315122011920	biscuit:5
+Ikea Vintersaga Gingerbread Tree	467	6.7	73.3	16.7	33.3	0	8.3	467	-		30		7315122011746	package:300
+Vintersaga IKEA Ginger Thins	467	6.7	73.3	16.7	33.3	0	8.3	500	-		30		7315120015715	biscuit:5
 Scottish Vintage Cheddar	417	25.4	0.1	34.9	0.1		21.7	720	-				20608958
 Vintage fromage cheddar	400	23.3	3.3	30	0	0	20	800	-				0627735221762

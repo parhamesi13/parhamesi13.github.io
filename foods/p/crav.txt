@@ -1,45 +1,45 @@
 Cravendale Filtered Whole Milk	65	3.4	4.7	3.6	4.7	0	2.3	40	1		100	1	5000181024050
 Arla Cravendale Semi-Skimmed Milk	49	3.6	4.8	1.7	4.8	0	1	39	1		100	1	5000181024043
 Crave Chicken Poblano Queso Burrito Bowl	132	8.8	16.8	3.5	1.2	2.1	1.8	300	4		340		0057000012854
-Crave Steak Carne Asada Burrito Bowl	124	6.5	18.5	2.6	1.5	1.5	1.3	174	4	330	340		0057000012991
-Crave Chili Sesame Noddles With Pork	197	10	20	8.8	4.4	1.8	2.1	512	-		340		0057000012939
-Taco Bell Cheesy Double Decker Taco Cravings Kit	277	7.2	36.1	12	3.6	2.4	3	1120	-		83		0068100907315
-Fresh Cravings Mediterranean Hummus	219	6.2	15.6	15.6	0.3	3.1	0	562	3	202 211 270 330	32		0854135008277
+Crave Steak Carne Asada Burrito Bowl	124	6.5	18.5	2.6	1.5	1.5	1.3	174	4	330	340		0057000012991	package:340
+Crave Chili Sesame Noddles With Pork	197	10	20	8.8	4.4	1.8	2.1	512	-		340		0057000012939	package:340
+Taco Bell Cheesy Double Decker Taco Cravings Kit	277	7.2	36.1	12	3.6	2.4	3	1120	-		83		0068100907315	package:1000
+Fresh Cravings Mediterranean Hummus	219	6.2	15.6	15.6	0.3	3.1	0	562	3	202 211 270 330	32		0854135008277	tbsp:16
 The Daily Crave Himalayan Pink Salt Lentil Chips	500	14.3	60.7	25	0	3.6	0	784	3		1		0858641003276
 Crisp Cravingz Tostones Plantain Crisps	500	0	64.3	25	0		14.3	429	3		28		0859764006946
-The Daily Crave Bourbon bbq flavored quinoa chips, bourbon bbq	520	14	58	24	4	6	2	1180	4	150c 160c 330	50		0858641003849
+The Daily Crave Bourbon bbq flavored quinoa chips, bourbon bbq	520	14	58	24	4	6	2	1180	4	150c 160c 330	50		0858641003849	chip:1.4
 Crave Pickled Onion Monster Feet	391	5.9	75.5	10	2.2	5.1	1.1	2440			100		5060844220038
-Crave Creamy Cajun Alfredo with Chicken & Sausage	143	8.7	13.7	7	1	1	3.3	373	4	160b 250 316 460	300		0057000011079
-Crave Pulled Chicken Burrito Bowl	128	9.1	13.1	4.7	1.9	0.6	2.5	372	4	160b 407 410 412 460	320		0057000010805
-Crave Steak 'n Eggs With Roasted Potatoes	149	8.2	11.4	7.8	2.7	0.8	3.9	392	4	250 316 330 410 415	255		0057000011635
-Crave White Cheddar Macaroni & Cheese With Bacon	177	8.3	18.3	7.7	2.3	0.7	3.3	267	4	1104 250 316 460	300		0057000000776
+Crave Creamy Cajun Alfredo with Chicken & Sausage	143	8.7	13.7	7	1	1	3.3	373	4	160b 250 316 460	300		0057000011079	package:300
+Crave Pulled Chicken Burrito Bowl	128	9.1	13.1	4.7	1.9	0.6	2.5	372	4	160b 407 410 412 460	320		0057000010805	package:320
+Crave Steak 'n Eggs With Roasted Potatoes	149	8.2	11.4	7.8	2.7	0.8	3.9	392	4	250 316 330 410 415	255		0057000011635	package:255
+Crave White Cheddar Macaroni & Cheese With Bacon	177	8.3	18.3	7.7	2.3	0.7	3.3	267	4	1104 250 316 460	300		0057000000776	package:300
 Crave Korean BBQ Inspired Beef Bolognese	167	5.8	21.8	6.7	9	1	2.2	596	4	270 322 407 460	312		0057000013073
 Crave Smokey BBQ Angus Beef	141	9.5	19.8	2.8	10.6	1.4	1.1	350	4	415	283		0057000000806
-Crave Frozen Teriyaki Beef Steak on Rice	150	6.7	23.7	2.7	5.7	1	0.8	400	4	270 322	300		0057000013059
-Crave Loaded Cheesy Potatoes with Bacon & Angus Beef	134	9.2	12.3	5.3	1.4	1.1	2.5	444	4	1104 160b 250 316	284		0057000011062
-Crave Soy Garlic Noodles with Beef Crumble Bowl	156	5.3	18.5	7.1	2.6	1.5	1.8	576	-		340		0057000012922
-Crave Spicy Thai Chicken Penang Curry	410	21	66	6	8	1	1	0	-		312		0057000013080
-Crave Creamy Butter Chicken Ravioli	147	7	18.3	5					-		300		0057000013011
+Crave Frozen Teriyaki Beef Steak on Rice	150	6.7	23.7	2.7	5.7	1	0.8	400	4	270 322	300		0057000013059	package:300
+Crave Loaded Cheesy Potatoes with Bacon & Angus Beef	134	9.2	12.3	5.3	1.4	1.1	2.5	444	4	1104 160b 250 316	284		0057000011062	package:284
+Crave Soy Garlic Noodles with Beef Crumble Bowl	156	5.3	18.5	7.1	2.6	1.5	1.8	576	-		340		0057000012922	package:340
+Crave Spicy Thai Chicken Penang Curry	410	21	66	6	8	1	1	0	-		312		0057000013080	package:312
+Crave Creamy Butter Chicken Ravioli	147	7	18.3	5					-		300		0057000013011	package:300
 Crave Smoky Jerk Chicken on Rice with Pineapple	123	7.7	18.7	1.7	2.7	1	0.3	253	-		300		0057000013035
-Crave Spicy Korean Style Macaroni Cheese	187	11.7	15	8.7	2.3	0.7	5	350	-		300		0057000013097
+Crave Spicy Korean Style Macaroni Cheese	187	11.7	15	8.7	2.3	0.7	5	350	-		300		0057000013097	package:300
 Crave Bacon & Egg Scramble with Cheddar Cheese	130	9	8.5	6.5	1	0.5	3	220	-		200		0057000000837
-Crave Oven Baked Chicken & Ham in Macaroni & Cheese	162	11.2	12.8	7.2	1.6	0	3.4	381	-		320		0057000011604
-Crave Protein Packed Scramble Kit	386	21.1	1.8	33.3	0	0	15.8	1070	-		57		0068100904581
-Crave Sweet and tangy pork with spicy sweet potatoes	138	8.8	19.4	2.8	13.1	0.7	1.2	283	-		283		00000390
+Crave Oven Baked Chicken & Ham in Macaroni & Cheese	162	11.2	12.8	7.2	1.6	0	3.4	381	-		320		0057000011604	package:320
+Crave Protein Packed Scramble Kit	386	21.1	1.8	33.3	0	0	15.8	1070	-		57		0068100904581	cup:57
+Crave Sweet and tangy pork with spicy sweet potatoes	138	8.8	19.4	2.8	13.1	0.7	1.2	283	-		283		00000390	package:283
 Crav’n vanilla wafers	467	3.3	73.3	16.7	33.3		6.7	367	4	322 500			0036800475793
 Crave Brothers Fresh Mozzarella Cheese	250	17.9	0	17.9			14.3	143	3	330	28		0835715001055
-Fresh Cravings Classic Hummus	219	6.2	15.6	15.6	3.1	3.1		469	4	202 330 491 500	32		0854135008611
+Fresh Cravings Classic Hummus	219	6.2	15.6	15.6	3.1	3.1		469	4	202 330 491 500	32		0854135008611	tbsp:16
 Crav'n ripple potato chips ORIGINAL	571	3.6	53.6	39.3	3.6	3.6	5.4	482	3				0036800487376
-Crav’n Corn Chips	500	7.1	67.9	21.4		7.1	3.6	393	-		28		0036800487581
-Crav’n Flavor Woven wheats crackers	429	7.1	71.4	14.3	0	10.7	1.8	571	-		28		0036800474239
-The Daily Crave Himalayan pink salt quinoa chips	536	14.3	57.1	25	0	7.1	1.8	929	4		28		0858641003825
+Crav’n Corn Chips	500	7.1	67.9	21.4		7.1	3.6	393	-		28		0036800487581	chip:2.5
+Crav’n Flavor Woven wheats crackers	429	7.1	71.4	14.3	0	10.7	1.8	571	-		28		0036800474239	cracker:4.7
+The Daily Crave Himalayan pink salt quinoa chips	536	14.3	57.1	25	0	7.1	1.8	929	4		28		0858641003825	chip:1.3
 The Daily Crave Veggie Sticks imp	464	3.6	71.4	17.9	0	0	3.6	1107	3		28		0858641003016
 Crav'n Flavor Saltine crackers	467	6.7	73.3	10	0	6.7	0	933		221 500			0036800492820
-Cravn Chocolate Sandwich Cookies Double Stuffed With Vanilla Crème	483	3.5	72.4	20.7	48.3	3.5	8.6	310	4	322 341 500	29		0036800475878
-Cravn Fudgy covered mint cookies	517	3.5	69	24.1	37.9	3.5	13.8	276	4	322 450 500	29		0036800476264
-Crave Spicy Szechuan Style Fried Chicken on Rice	147	5.3	21.7	4	1.7	1.3	0.7	377	-		300		0057000013042
+Cravn Chocolate Sandwich Cookies Double Stuffed With Vanilla Crème	483	3.5	72.4	20.7	48.3	3.5	8.6	310	4	322 341 500	29		0036800475878	cookie:14.5
+Cravn Fudgy covered mint cookies	517	3.5	69	24.1	37.9	3.5	13.8	276	4	322 450 500	29		0036800476264	cookie:7.2
+Crave Spicy Szechuan Style Fried Chicken on Rice	147	5.3	21.7	4	1.7	1.3	0.7	377	-		300		0057000013042	package:300
 Fresh cravings	188	6.2	18.8	10.9	6.2	3.1	0	438	-				0854135008253
-Great Value Craveable Combos, Yellow Cheddar, Cranberries, Cashews	429	16.7	23.8	28.6	16.7	2.4	11.9	452	-		42		0194346208050
+Great Value Craveable Combos, Yellow Cheddar, Cranberries, Cashews	429	16.7	23.8	28.6	16.7	2.4	11.9	452	-		42		0194346208050	tray:42
 Arla Cravendale Filtered Skimmed Milk	37	3.6	4.9	0.3	4.9		0.1	80	1		100	1	5000181024692
 The Daily Crave Breaking news bourbon bbq quinoa flavored chips	536	14.3	60.7	25	5	7.1	2.8	1197	4	150 160c	28		0858641003924
 The Daily Crave Tdc Veggie	464	3.6	64.3	21.4	3.6	3.6	1.8	643	3		28		0858641003030
@@ -47,104 +47,104 @@ Crav'n Flavor Rich & Crisp Crackers	500	7.1	64.3	21.4	7.1	0	3.6	893	4	221 319 32
 Crav'n Flavor Hash Brown Potatoes	69	1.1	16.1	0	0		0	0	1		87		0036800006379
 Crav's Crispy Golden Shredded Potatoes	190	2.4	20.2	10.7	1.2	2.4	2.4	440	4	450	84		0036800005983
 Crav’n Salsa con queso medium	150	3.3	10	10	3.3	0	3.3	600	4	401 452 472e	30		0036800006959
-Crav’n Thin Wheat Crackers	414	6.9	75.9	12.1	10.3	10.3	1.7	690	3	221 341 500	29		0036800010352
-Fresh Cravings Hummus Trio	250	6.2	15.6	15.6	0	3.1	1.6	531	3	202 211 330	32		0860005539383
+Crav’n Thin Wheat Crackers	414	6.9	75.9	12.1	10.3	10.3	1.7	690	3	221 341 500	29		0036800010352	cracker:1.8
+Fresh Cravings Hummus Trio	250	6.2	15.6	15.6	0	3.1	1.6	531	3	202 211 330	32		0860005539383	tbsp:16
 Fresh Cravings Lemon Garlic Hummus	219	6.2	15.6	15.6	3.1	3.1	1.6	531	3	202 211 330	32		0854135008260
-Kitchen cravings Croissant crust breakfast pizza	248	10.8	20.4	13.4	1.9	1.3	5.7	567	4	160a 223 250 262 282 316 320 321 322 326 330 401 412 415 460 472e 500 627 631	157		0039779180651
+Kitchen cravings Croissant crust breakfast pizza	248	10.8	20.4	13.4	1.9	1.3	5.7	567	4	160a 223 250 262 282 316 320 321 322 326 330 401 412 415 460 472e 500 627 631	157		0039779180651	slice:157
 The Daily Crave Beyond Churros Original Cinnamon Flavored	500	3.6	50	28.6	17.9	3.6	3.6	161	4	270	28		0850008225123
 Fresh Cravings Roasted Red Pepper Hummus	219	6.2	15.6	14.1	3.1	3.1	0	469	3	202 211 330	32		0854135008079
 Kitchen Cravings All natural ground beef	257	18.6	0	20.4	0	0	8	53	-				0039779499630
-Lean Cuisine Comfort Cravings Chicken Fried Rice	122	6.7	19.2	3.9	1.2	0.8	1	259	4	150a 330 415	255		0013800552396
-Natural Cravings Corn nuts	464	7.1	71.4	16.1	0	3.6	3.6	786	3		28		0727915196757
-Fresh Cravings Restaurant Style Salsa	34	0	6.9	0	3.4			552	4	211 415	29		0851146002638
-Crav'n Flavor Animal Cookies	429	3.6	75	12.5	21.4	0	5.4	482	4	322 341 500	28		0036800475700
+Lean Cuisine Comfort Cravings Chicken Fried Rice	122	6.7	19.2	3.9	1.2	0.8	1	259	4	150a 330 415	255		0013800552396	package:255
+Natural Cravings Corn nuts	464	7.1	71.4	16.1	0	3.6	3.6	786	3		28		0727915196757	cup:84.1
+Fresh Cravings Restaurant Style Salsa	34	0	6.9	0	3.4			552	4	211 415	29		0851146002638	tbsp:14.5
+Crav'n Flavor Animal Cookies	429	3.6	75	12.5	21.4	0	5.4	482	4	322 341 500	28		0036800475700	cookie:3.1
 Crav'n Fudgy Striped Cookies Caramel Coconut	481	3.7	66.7	22.2	40.7	3.7	18.5	185	4	322 420			0036800476271
 Cravin Ice cream sandwiches	268	3.6	42.9	8.9	23.2	1.8	5.4	214	4	150c 322 407 410 412 417 466 471 500			0036800493650
-Crav’n Classic Sweet & Salty Trail Mix	500	17.6	41.2	32.4	29.4	5.9	5.9	235	4	102 110 129 132 133 1400 322 414 903	34		0036800014800
-Fresh Cravings Sweet Street Corn Dip	267	6.7	10	23.3	3.3	0	23.3	500	-		30		0044276029136
-Fresh cravings Roasted garlic hummus	250	6.2	15.6	15.6	3.1	3.1	1.6	594	3	211	32		0854135008642
+Crav’n Classic Sweet & Salty Trail Mix	500	17.6	41.2	32.4	29.4	5.9	5.9	235	4	102 110 129 132 133 1400 322 414 903	34		0036800014800	cup:136
+Fresh Cravings Sweet Street Corn Dip	267	6.7	10	23.3	3.3	0	23.3	500	-		30		0044276029136	tbsp:15
+Fresh cravings Roasted garlic hummus	250	6.2	15.6	15.6	3.1	3.1	1.6	594	3	211	32		0854135008642	tbsp:16
 Kitchen Cravings Mixed berry parfait	109	4.5	19.5	1.4	11.4	0.9	0.5	77	4	202 211 306 330 500	220		0039779004025
-Taco Bell Creamy Crunch-Dip Supreme Cravings Dip	233	0	6.7	20	0	0	1.7	700	4	202 211 270 330 385 415 471 472e	30		0021000083862
+Taco Bell Creamy Crunch-Dip Supreme Cravings Dip	233	0	6.7	20	0	0	1.7	700	4	202 211 270 330 385 415 471 472e	30		0021000083862	tbsp:15
 The Daily Crave FLAVORE IMALAYAN PINK SAL LENTIL CHIPS per Ina Hol	500	14.3	60.7	25	0	3.6	0	1288	3		100		0850008225703
 Crav'n Crackers	467	6.7	70	16.7	10	3.3	0	867	4	223 330 341 392 414 500 503 620 621 627 631			0036800476134
-Crav'n French Fried Potatoes	119	3.6	19	3	1.2	2.4	0.6	321	4	150 160b 450	84		0036800005938
-Crav'n Peanut Butter Sandwich Cookies	440	4	68	18	32		6		4	150c 322 341 500	25		0036800475915
+Crav'n French Fried Potatoes	119	3.6	19	3	1.2	2.4	0.6	321	4	150 160b 450	84		0036800005938	plece:8.4
+Crav'n Peanut Butter Sandwich Cookies	440	4	68	18	32		6		4	150c 322 341 500	25		0036800475915	cookie:12.5
 Crav'n Restaurant Style Tortilla Chips	500	7.1	67.9	21.4		7.1	3.6	393	3		28		0036800487567
-Cravin Crispy Golden Hash Brown Potatoes	212	3	21.2	13.6	1.5	1.5	3	424	4	202 450	66		0036800019591
+Cravin Crispy Golden Hash Brown Potatoes	212	3	21.2	13.6	1.5	1.5	3	424	4	202 450	66		0036800019591	patty:66
 Crav’n Flavor Beef Jerky Beef jerky sweet and hot	286	46.4	17.9	0	17.9	0	0	1429	4	250 316 627 631	28		0036800499027
 Crav’n crispy round tortilla chips White corn	500	7.1	67.9	21.4	0	7.1	3.6	393	-				0036800487536
 Fresh Cravings Dill Dip And Spread	467	3.3	6.7	50	3.3	0	10	800	-		30		0044276031214
-Fresh Cravings Honey Jalapeño Hummus	219	6.2	18.8	10.9	6.2	3.1	0	469	3	202 211 330	32		0854135008215
+Fresh Cravings Honey Jalapeño Hummus	219	6.2	18.8	10.9	6.2	3.1	0	469	3	202 211 330	32		0854135008215	tbsp:16
 The Daily Crave Aged white cheddar lentil chips	429	14.3	57.1	16.1	3.6	3.6	0	714	4	330	1		0858641003245
 The Daily Crave BBQ Veggie Chips	130	1	20	5	2	1	0	290	4	330	28		0858641003672
 The Daily Crave Organic Veggie Straws Himalayan Pink Salt	500	3.6	60.7	25	3.6	0	1.8	857	3		28		0858641003535
 The Daily Crave Salt & Vinegar Veggie Straws	500	3.6	67.9	25	0	3.6	1.8	1143	4	296	28		0858641003702
 crav'n FLAVOR Beef Jerky	286	46.4	17.9	1.8	17.9		0	1750	4	160c 250 316 330	28		0036800498532
 crav'n Flavor Potato Chips	571	3.6	53.6	35.7	3.6	3.6	5.4	482	3				0036800487390
-Crav'n Dry Roasted Peanuts Salted	643	28.6	14.3	53.6	3.6	7.1	8.9	536	4		28		0036800015203
-Koch Foods Of Mississippi Oven Cravers, Breaded Chicken Stuffed With Broccoli & Cheese	155	14.8	14.8	3.5	2.1	0.7	1.4	430	4	200 270 415 450 471 500	142		0045421455121
-Mapco Express Crav'Em Snacks, Tortilla Chips, Nacho Flavored	500	6.7	61.7	30	3.3	5	4.2	700	4	102 110 129 1400 160b 270 330 621	60		0812707021192
+Crav'n Dry Roasted Peanuts Salted	643	28.6	14.3	53.6	3.6	7.1	8.9	536	4		28		0036800015203	z:2.8
+Koch Foods Of Mississippi Oven Cravers, Breaded Chicken Stuffed With Broccoli & Cheese	155	14.8	14.8	3.5	2.1	0.7	1.4	430	4	200 270 415 450 471 500	142		0045421455121	piece:142
+Mapco Express Crav'Em Snacks, Tortilla Chips, Nacho Flavored	500	6.7	61.7	30	3.3	5	4.2	700	4	102 110 129 1400 160b 270 330 621	60		0812707021192	package:60
 Crav'n Flavor Pretzel Nuggets	467	16.7	56.7	20	6.7	3.3	3.3	1100			30		0036800488267
-Crav'n Saltine crackers-unsalted tops	467	6.7	80	10	1.2	0	0.8	367		221 500	15		0036800492837
-Crav’n Flavor Chunky chocolate chip cookies	469	3.1	68.8	21.9	31.2	3.1	10.9	344	4	150c 322 500	32		0036800475755
+Crav'n Saltine crackers-unsalted tops	467	6.7	80	10	1.2	0	0.8	367		221 500	15		0036800492837	cracker:3
+Crav’n Flavor Chunky chocolate chip cookies	469	3.1	68.8	21.9	31.2	3.1	10.9	344	4	150c 322 500	32		0036800475755	cookie:16
 Crav'n Almond Butter Filled Pretzel Nuggets	429	14.3	64.3	17.9	10.7	7.1	0	750	-				0036800488250
 Crav'n Flavor Chocolate chip cookie dough	447	5.3	57.9	21.1	34.2	2.6	10.5	421	-				0036800477599
 Crav'n Flavor Crav’n	71	1.2	18.8	0	0	2.4	0	29	-		85		0036800006027
-Crav'n Original Crackers	467	6.7	66.7	20	6.7	0	0	900	-		15		0036800474307
-Crave Casserole farcie à la dinde	152	11	13.1	6.4	1.4	0.7	2.1	360	-		283		0057000000820
-Crave New World Turkey Lasagna	113	6.4	14.1	3.2	1.6	5.5	2.3	178	4	160c 270 415	311		0860013066048
+Crav'n Original Crackers	467	6.7	66.7	20	6.7	0	0	900	-		15		0036800474307	cracker:5
+Crave Casserole farcie à la dinde	152	11	13.1	6.4	1.4	0.7	2.1	360	-		283		0057000000820	package:283
+Crave New World Turkey Lasagna	113	6.4	14.1	3.2	1.6	5.5	2.3	178	4	160c 270 415	311		0860013066048	package:311
 Cravn Sausage, Egg, And Cheese Croissant	273	10.9	19.5	16.4	3.1	0.8	4.7	625	-		128		0036800022249
-Crav’n Dill Pickle Pretzel Braids	464	7.1	67.9	17.9	3.6	3.6	1.8	1143	4	100 296 330 334	28		0036800004320
-Crav’n Ice cream sandwiches	286	3.6	50	8.9	21.4	0	5.4	223	-		56		0036800493575
+Crav’n Dill Pickle Pretzel Braids	464	7.1	67.9	17.9	3.6	3.6	1.8	1143	4	100 296 330 334	28		0036800004320	pretzel:2
+Crav’n Ice cream sandwiches	286	3.6	50	8.9	21.4	0	5.4	223	-		56		0036800493575	sandwich:56
 Crav’n Tortilla Lime Chips	500	3.6	64.3	25	3.6	3.6	1.8	446	4	260 330 414			0036800487598
 Crav’n chocolate sandwich cookies	471	5.9	73.5	17.6	41.2		7.4	397	4	322 341 500			0036800475861
-Fresh Cravings Mexicali Dip And Spread	321	0	7.1	32.1	3.6	0	32.1	36	-		28		0044276029129
+Fresh Cravings Mexicali Dip And Spread	321	0	7.1	32.1	3.6	0	32.1	36	-		28		0044276029129	tbsp:14
 Koch Foods Oven cravers	197	14.1	14.8	8.4	2.1	0.7	2.1	345	-		142		0045421531405
 The Daily Crave Beyond Churros Salted Caramel Flavor	500	3.6	50	28.6	17.9	0	3.6	179	-				0850008225147
 fresh TAKE CRAVE AWAY Egg Salad on Wheat	232	8.5	22.5	10.6	2.8	1.4	2.5	380	-				0806795585766
 Crav'n Queso Blanco Dip	150	3.3	10	10	3.3	0	5	633	4	270 330 401 452 466 472e	30		0036800006966
 Natural Cravings Dark Premium Covered Acai & Blueberry Flavored	429	3.6	75	10.7	50	0	10.7	54	4	129 133 296 322 332 440 903 905 905a	28		0727915127638
 Crav'n Butter Toffee Peanuts	500	14.3	57.1	25	46.4	25	5.4	393	4	322	28		0036800014718
-Crav'n Flavor Salted Caramel Ice Cream	221	3.5	31.4	9.3	24.4	0		279	-		86		0036800005327
-Cravn Waffles Pretzels	400	10	80	3.3	0	3.3	0	1067	-		30		0036800012417
+Crav'n Flavor Salted Caramel Ice Cream	221	3.5	31.4	9.3	24.4	0		279	-		86		0036800005327	cup:128.9
+Cravn Waffles Pretzels	400	10	80	3.3	0	3.3	0	1067	-		30		0036800012417	pretzel:1.8
 Quest Cravings Protein Peanut Butter Cups	480	40	20	34	2	6	14	488	4	955 968	50		0793573169785
 Crav’n Flavors	500	6.7	63.3	26.7	3.3		3.3	767	4	100 160c 500			0036800475991
 Fresh Craving Organic Medium Salsa	36	0	7.1	0	3.6		0	571	-				0854135008109
-Crav'n Caramel Caribou	190	3	25	9	21	0	6	75	-		100		0036800005204
+Crav'n Caramel Caribou	190	3	25	9	21	0	6	75	-		100		0036800005204	cup:151.5
 Crav'n Dry Roasted Peanut	607	21.4	28.6	46.4	14.3	7.1		357	-		28		0036800014688
 Crav'n Flavor Crav'n pork rinds Salt And Vinegar	500	57.1	0	32.1			10.7	2500	-		14		0036800002739
 Crav'n Flavor Dry Roasted Peanuts Lightly Salted	466	17.4	11.3	37.5	4.5	6.6	6.4	8877					0036800014695
 Crav'n Flavor Peanut Butter Cups	371	8.6	34.3	25.7	20	2.9	14.3	214	-				0036800021068
-Crav'n Flavor Pretzels - Mini Twists	393	10.7	82.1	1.8	0	3.6	0	1000	-		28		0036800012394
-Crav'n Flavor Toasted Cracker Chips	467	6.7	70	16.7	10	3.3	1.7	933	-		30		0036800007048
-Crav'n Sausage, Egg, & Cheese Biscuit	272	11	23.5	15.4	1.5	0.7	6.6	640	-		136		0036800022263
-Crav'n Toasted Cracker Chips	452	6.5	74.2	14.5	9.7	3.2	0	839	-		31		0036800007031
+Crav'n Flavor Pretzels - Mini Twists	393	10.7	82.1	1.8	0	3.6	0	1000	-		28		0036800012394	pretzel:1.4
+Crav'n Flavor Toasted Cracker Chips	467	6.7	70	16.7	10	3.3	1.7	933	-		30		0036800007048	cracker:2.3
+Crav'n Sausage, Egg, & Cheese Biscuit	272	11	23.5	15.4	1.5	0.7	6.6	640	-		136		0036800022263	sandwich:136
+Crav'n Toasted Cracker Chips	452	6.5	74.2	14.5	9.7	3.2	0	839	-		31		0036800007031	cracker:2.1
 Craven cheddar snacls	467	6.7	66.7	16.7	6.7	3.3	1.7	833	-				0036800476196
-Crav’n Baked Pita Chips Sea Salt	464	14.3	71.4	10.7	3.6	3.6	0	536	-		28		0036800489509
+Crav’n Baked Pita Chips Sea Salt	464	14.3	71.4	10.7	3.6	3.6	0	536	-		28		0036800489509	chip:3.1
 Crav’n Pepitas	571	28.6	14.3	50	0	7.1	8.9	411	-		28		0036800014947
-Crav’n Sea Salt Veggie Straws	459	3.5	60	24.7	0	0	1.8	670	-		28		0036800002814
+Crav’n Sea Salt Veggie Straws	459	3.5	60	24.7	0	0	1.8	670	-		28		0036800002814	straw:0.7
 Crav’n baked pita chips	464	14.3	71.4	12.5	3.6	3.6		714	-		28		0036800489516
 Crav’n cheese crackers	500	6.7	60	26.7	0		3.3	700	-				0036800474079
-Fresh Cravings Tomato Basil Hummus	219	6.2	15.6	14.1	3.1	3.1	0	594	-		32		0044276071517
-Great Value Craveable Combos Cheese & Crackers Mild Cheddar & Colby Jack Cheeses	429	19	23.8	28.6	2.4	0	14.3	643	-		42		0194346417001
-Great Value Craveable Combos Cheese & Pretzels	381	19	28.6	21.4	2.4	0	11.9	857	-		42		0194346417018
-Crav'n Flavor Crispy Golden Shredded Potato Tater Rounds	214	2.4	26.2	11.9	1.2	2.4	2.4	524	-		84		0036800005976
-Crav’n Black Bean And Corn Salsa	44	2.9	8.8	0	5.9	2.9	0	471	-		34		0036800010314
-Crav'n Nut topping	600	20	20	53.3	6.7	6.7	6.7	467	-		15		0036800017733
-Crav'n Snack Crackers	500	6.2	62.5	25	6.2	0	3.1	656	-		16		0033700473935
+Fresh Cravings Tomato Basil Hummus	219	6.2	15.6	14.1	3.1	3.1	0	594	-		32		0044276071517	tbsp:16
+Great Value Craveable Combos Cheese & Crackers Mild Cheddar & Colby Jack Cheeses	429	19	23.8	28.6	2.4	0	14.3	643	-		42		0194346417001	tray:42
+Great Value Craveable Combos Cheese & Pretzels	381	19	28.6	21.4	2.4	0	11.9	857	-		42		0194346417018	tray:42
+Crav'n Flavor Crispy Golden Shredded Potato Tater Rounds	214	2.4	26.2	11.9	1.2	2.4	2.4	524	-		84		0036800005976	plece:7
+Crav’n Black Bean And Corn Salsa	44	2.9	8.8	0	5.9	2.9	0	471	-		34		0036800010314	tbsp:17
+Crav'n Nut topping	600	20	20	53.3	6.7	6.7	6.7	467	-		15		0036800017733	tbsp:7.5
+Crav'n Snack Crackers	500	6.2	62.5	25	6.2	0	3.1	656	-		16		0033700473935	cracker:3.2
 Crave S’mores Cookie(Gluten Free)	422	7.2	59	20.5	34.9	3.6	10.8	181	-		83		0197644858972
-Cravers Super Nutritious CACAO HAZELNUT SPREAD	589	14.3	25	57.1	17.9	14.3	10.7	0	-		28		0860007568572
+Cravers Super Nutritious CACAO HAZELNUT SPREAD	589	14.3	25	57.1	17.9	14.3	10.7	0	-		28		0860007568572	tbsp:14
 Cravi Blueberry Fruit Jelly Drink	46	0	11.4	0	10.9	0	0	14	-		350	1	0198168640838
 Crav’n Crispy Golden French Fried Potatoes	153	2.4	24.7	5.9	1.2	2.4	0.6	365	-		85		0036800006218
-Crav’n Roasted Almonds	600	21.2	17.6	52.9	3.5	10.6	3.5	476	-		28		0036800014428
-Crav’n Salsa Verde	33	0	6.7	0	3.3	0	0	667	-		30		0036800010321
-Crav’n Seasoned Waffle Cut Fries	165	2.4	23.5	7.1	1.2	2.4	1.2	447	-		85		0036800006058
-Crav’n Thick & Chunky Medium Salsa	32	0	6.5	0	3.2	3.2	0	742	-		31		0036800500822
-Crav’n Thick And Chunky Salsa	32	0	6.5	0	3.2	3.2	0	742	-		31		0036800500808
-Dave’s Killer Bread Cravin Chocolate Chip Organic Snack Bar	440	6	64	22	22	10	6	200	-		50		0013764002616
-Fresh Craving French Onion Hummus	188	6.2	15.6	12.5		3.1			-		32		0044276071524
-Great value Craveable Combos White Cheddar, Cranberries, Almonds	429	16.7	23.8	31	19	4.8	11.9	429	-		42		0194346208067
-Hot Take Crave Away Bacon Egg & Cheese Muffin	202	9.6	24.5	7.4	2.1	0	3.2	574	-		94		0806795612608
+Crav’n Roasted Almonds	600	21.2	17.6	52.9	3.5	10.6	3.5	476	-		28		0036800014428	piece:1
+Crav’n Salsa Verde	33	0	6.7	0	3.3	0	0	667	-		30		0036800010321	tbsp:15
+Crav’n Seasoned Waffle Cut Fries	165	2.4	23.5	7.1	1.2	2.4	1.2	447	-		85		0036800006058	plece:8.5
+Crav’n Thick & Chunky Medium Salsa	32	0	6.5	0	3.2	3.2	0	742	-		31		0036800500822	tbsp:15.5
+Crav’n Thick And Chunky Salsa	32	0	6.5	0	3.2	3.2	0	742	-		31		0036800500808	tbsp:15.5
+Dave’s Killer Bread Cravin Chocolate Chip Organic Snack Bar	440	6	64	22	22	10	6	200	-		50		0013764002616	bar:50
+Fresh Craving French Onion Hummus	188	6.2	15.6	12.5		3.1			-		32		0044276071524	tbsp:16
+Great value Craveable Combos White Cheddar, Cranberries, Almonds	429	16.7	23.8	31	19	4.8	11.9	429	-		42		0194346208067	tray:42
+Hot Take Crave Away Bacon Egg & Cheese Muffin	202	9.6	24.5	7.4	2.1	0	3.2	574	-		94		0806795612608	sandwich:94
 Natural Craving Yogurt Cover Pretzels	500	3.3	66.7	26.7	40	0	23.3	567	-		30		0727915173796
 Craven honey bbq corn chips	571	7.1	57.1	35.7	3.6	3.6	5.4	643	-				0036800487765
 Craveworthy Cookies	491	5.7	66	22.6	39.6	3.8	13.2	283	-				0400000330631
@@ -152,49 +152,49 @@ Crav’n Coconut Cream Pie	324	2.9	43.1	14.7	25.5	1	10.8	118	-				0036800489738
 Crav’n shortbread cookies	548	3.2	61.3	32.3	19.4	3.2	14.5	0	-				0036800475786
 Mini Craves Smoked Sausage	321	21.4	7.1	21.4	3.6	0	8.9	1607	-				0717835230020
 Much Moore Premium Awesome Foursome cravings ice cream	216	2.4	26.9	11	21.3		7.5	43	4	1412 150d 160a 160b 407a 412 471 477 500	51		9416312200495
-Crave Sugared Ring DoDougs	316	1.3	47.2	12.5	19.9	1.3	4.9	401	4	160b 415	36		5060844220199
+Crave Sugared Ring DoDougs	316	1.3	47.2	12.5	19.9	1.3	4.9	401	4	160b 415	36		5060844220199	doughnut:36
 Kellogs crave Choco roulette	447	7	69	15	26	3.8	4.5		-		100		5059319031255
 Crave Lasagne Alfredo	167	9	10.9	9.6	1	0.6	5.4	324					0057000000783
 The Daily Crave Lentil chips	500	14	60	24	0	0	2	780	3				0858641003870
 Arla Cravendale	65	3.4	4.7	3.6	4.7		2.3	40					5000181036138
 Sea Crave Wild Swordfish	160	18.4	0	8.8	0	0	2.4	96			125		0816045009317
-Crave Double Sausage and Bacon Loaded Tots	176	7.5	10.2	12.2	0.8	0.4	4.3	494	4	160b 250 316 330 410 415 433 450 514	255		0057000011659
-Cravingly Good Cranberry Orange Mini-Muffins	304	3.6	50.9	10.7	25.9	3.6	5.4	295			112		0628634781036
+Crave Double Sausage and Bacon Loaded Tots	176	7.5	10.2	12.2	0.8	0.4	4.3	494	4	160b 250 316 330 410 415 433 450 514	255		0057000011659	package:255
+Cravingly Good Cranberry Orange Mini-Muffins	304	3.6	50.9	10.7	25.9	3.6	5.4	295			112		0628634781036	muffin:28
 Wholesome Cravings Caesar Chicken Wrap	254	16.7	20.8	12.1	1.7	1.2			-		240		0628634860533
 Crava Crispy Protein Bar Chocolate Chip	397	29.4	51.5	11.8	14.7	17.6	5.9	412	-		68		0990312627678
-Crave Coast Peanut Butter Chocolate Protein Bar	491	34.5	32.7	23.6	21.8	7.3	14.5	91	-		55		0990312227823
-Crave Cookies & Cakes Oatmeal Chocolate Toffee Cookie Dough	433	6.7	60	20	33.3	3.3	11.7	350	-		30		0628341380324
-Crave Scramble Kit, Veggie	156	7.8	7.8	10.9	1.6	1.6	7	211	-		64		0068100904062
-Crave Vanilla Cake Mix	364	4.5	84.1	0.5	43.2	2.3	0	386	-		44		0628341380379
+Crave Coast Peanut Butter Chocolate Protein Bar	491	34.5	32.7	23.6	21.8	7.3	14.5	91	-		55		0990312227823	bar:55
+Crave Cookies & Cakes Oatmeal Chocolate Toffee Cookie Dough	433	6.7	60	20	33.3	3.3	11.7	350	-		30		0628341380324	cookie:30
+Crave Scramble Kit, Veggie	156	7.8	7.8	10.9	1.6	1.6	7	211	-		64		0068100904062	container:64
+Crave Vanilla Cake Mix	364	4.5	84.1	0.5	43.2	2.3	0	386	-		44		0628341380379	package:530.1
 Sea Crave Wild Black Cod	200	12.8	3.2	15.2	0	0	3.6	64	-		125		0816045009041
 Sugar Free Please Coconut Cravings	500	5	50	40	0	30	35	225	-		20		7426873804423
 Taco Bell Crunchy Taco - Taco Cravings Kit	326	4.7	39.5	16.3	2.3	4.7	2.3	953	-		43		0068100905304
 The Daily Crave Veggie Chips	500	4	72	22	4	4	2	640	-		50		0850008225727
 The Daily Crave Veggie Sticks Potato and Vegetable Snack	500	8	60	24	4	4	0	540	-		50		0850008225734
-Tacobell Crunchwrap Supreme Craving Kit	335	7.5	50.3	11.8	3.1	2.5	3.7	1019	-		161		0068100906196
-Baked Cravings Chocolate Chip Cookies Mini Crispy	464	3.6	60.7	21.4	39.3		10.7	464	-		28		0850024449169
+Tacobell Crunchwrap Supreme Craving Kit	335	7.5	50.3	11.8	3.1	2.5	3.7	1019	-		161		0068100906196	package:644
+Baked Cravings Chocolate Chip Cookies Mini Crispy	464	3.6	60.7	21.4	39.3		10.7	464	-		28		0850024449169	cookie:7
 Clean Cravings Chicken Parmesan with Cauliflower Pesto Risotto	210	15	4	15	1	1.7	3.7	390	-		300		02643523
 Clean Cravings Kitchen Flank Steak With Herbaceous Chimichui, asparagus, and creamy	156	10.1	2.9	12	0	1.3	3.9	321	-		308		36838209
-Crava Cookies And Cream	397	29.4	52.9	11.8	16.2	16.2	5.1	412	-		68		0990312627692
-Crava Peanut Butter Protein Bar	397	29.4	50	13.2	11.8	17.6	6.6	397	-		68		0990312627739
-Crave Birthday Cake Flavoured Popcorn	380	4	74	9	48	4		180	-		50		0813527006710
-Crave Chocolate Cupcakes With Vanilla Buttercream	349	2.4	57.8	13.3	43.4	1.2	5.4	265	-		83		0628341380553
-Crave Chocolate chip cookie dough	433	6.7	63.3	20	36.7	3.3	11.7	367	-		30		0628341380294
-Crave Coast Caramel Chocolate Protein Bar	491	34.5	32.7	23.6	21.8	7.3	14.5	91	-		55		0990312227830
-Crave Coast Espresso Chocolate Protein Bar	491	34.5	34.5	23.6	21.8	7.3	14.5	91	-		55		0990312227915
-Crave Coast Mint Chocolate Protein Bar	491	34.5	32.7	23.6	21.8	7.3	14.5	91	-		55		0990312227885
-Crave Coast Protein Bar	509	30.9	34.5	25.5	25.5	7.3	14.5	171	-		55		0990312227847
-Crave Cripsy Roll ups Cheese Spicy Pepperoni	300	10	27.8	15.6	2.2	0	5	533	-		90		0057000013608
-Crave Crispy Roll-Ups Sizzling Steak And Cheese	267	8.9	28.9	12.2	1.1	0	3.9	578	-		90		0057000013615
-Crave Frozen Cookies	433	3.3	60	20	60	3.3	11.7	350	-		30		0628341380157
-Crave Jar Nazkhatoon Pickle	33	1.3	6.7	0	0	0		333	-		15	1	0990312691976
-Crave Red Velvet Cake Mix	364	4.5	86.4	0.7	47.7	2.3	0.2	409	-		44		0628341380348
-Crave Spicy Szechuan Style	147	5.3	21.7	4	1.7	1.3	0.7	377	-		300		0005700001304
-Crave Spicy Thai Chicken Panang Curry	131	6.7	21.2	1.9	2.6	1	1	279	-		312		0243555566069
+Crava Cookies And Cream	397	29.4	52.9	11.8	16.2	16.2	5.1	412	-		68		0990312627692	bar:68
+Crava Peanut Butter Protein Bar	397	29.4	50	13.2	11.8	17.6	6.6	397	-		68		0990312627739	bar:68
+Crave Birthday Cake Flavoured Popcorn	380	4	74	9	48	4		180	-		50		0813527006710	cup:50
+Crave Chocolate Cupcakes With Vanilla Buttercream	349	2.4	57.8	13.3	43.4	1.2	5.4	265	-		83		0628341380553	cupcake:83
+Crave Chocolate chip cookie dough	433	6.7	63.3	20	36.7	3.3	11.7	367	-		30		0628341380294	cookie:30
+Crave Coast Caramel Chocolate Protein Bar	491	34.5	32.7	23.6	21.8	7.3	14.5	91	-		55		0990312227830	bar:55
+Crave Coast Espresso Chocolate Protein Bar	491	34.5	34.5	23.6	21.8	7.3	14.5	91	-		55		0990312227915	bar:55
+Crave Coast Mint Chocolate Protein Bar	491	34.5	32.7	23.6	21.8	7.3	14.5	91	-		55		0990312227885	bar:55
+Crave Coast Protein Bar	509	30.9	34.5	25.5	25.5	7.3	14.5	171	-		55		0990312227847	bar:55
+Crave Cripsy Roll ups Cheese Spicy Pepperoni	300	10	27.8	15.6	2.2	0	5	533	-		90		0057000013608	roll:45
+Crave Crispy Roll-Ups Sizzling Steak And Cheese	267	8.9	28.9	12.2	1.1	0	3.9	578	-		90		0057000013615	roll:45
+Crave Frozen Cookies	433	3.3	60	20	60	3.3	11.7	350	-		30		0628341380157	cookie:30
+Crave Jar Nazkhatoon Pickle	33	1.3	6.7	0	0	0		333	-		15	1	0990312691976	tbsp:15
+Crave Red Velvet Cake Mix	364	4.5	86.4	0.7	47.7	2.3	0.2	409	-		44		0628341380348	package:530.1
+Crave Spicy Szechuan Style	147	5.3	21.7	4	1.7	1.3	0.7	377	-		300		0005700001304	package:300
+Crave Spicy Thai Chicken Panang Curry	131	6.7	21.2	1.9	2.6	1	1	279	-		312		0243555566069	package:312
 Crave The Fifth Umami Curried Maple	467	6.7	13.3	46.7	6.7	6.7	2.7	0	-		15	1	0628250792133
 Sea Crave Arctic char	128	22.4	0	4				50	-		125		0816045001236
 Sea Crave Wild Pink Salmon	144	22.4	0	6.4	0	0.8	1.6	52	-		125		0816045009096
-Wholesome Cravings Grilled Chicken Sandwich	195	17.3	14.6	7.6	2.2			1459	-		185		0628634860052
+Wholesome Cravings Grilled Chicken Sandwich	195	17.3	14.6	7.6	2.2			1459	-		185		0628634860052	sandwiche:92.5
 Wholesome Cravings Honey mustard chicken sandwich	195	17	16	7	2	2	1	525	-		200		0628634860458
 Cravate au miel	320	8	48	6	14	0	2	320	-				0099101100023
 Crave	470	22	59	16	6		6	680	-				0057000011314

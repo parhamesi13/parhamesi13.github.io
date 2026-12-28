@@ -19,9 +19,9 @@ Saratoga Springs Mineral Water Saratoga, Natural Spring Water	0	0	0	0				0	1		23
 Vichy ST YORRE Eau Minérale Naturelle Naturellement Gazeuse 1.15 L	0	0	0	0	0	0	0	171	1			1	3100881040809
 Nestlé S.PELLEGRINO eau minérale naturelle gazeuse 50cl PET snacking	0	0	0	0	0	0	0	0			200	1	8002270116544
 Saint-Antonin SAINT ANTONIN Eau Minérale Naturelle Naturelle 1 L	0	0	0	0	0	0	0	0	1			1	3760021251184
-Kirkland Signature Italian Sparkling Mineral Water	0	0	0	0	0	0	0	2	4	290	500	1	0096619401970
+Kirkland Signature Italian Sparkling Mineral Water	0	0	0	0	0	0	0	2	4	290	500	1	0096619401970	bottle:500
 Apă Minerala Dorna Aprig	21	0	5.2	0	5.2		0	6	4	290	330	1	5942321000688
-Prague Cannery Tuscany-Style Minestrone	56	2.4	9.6	1	2.4	2	0.1	224	3		250		0061148179164
+Prague Cannery Tuscany-Style Minestrone	56	2.4	9.6	1	2.4	2	0.1	224	3		250		0061148179164	cup:250
 Ain ifrane Aïn Ifran Eau minérale naturelle	0	0	0	0	0	0	0	3	1		1000	1	6111251420272
 Salvetat Eau minérale salveta citron	1	0	0	0	0		0	4	1			1	3068320123424
 Acqua Sant'Anna SpA Acqua minerale naturale	0	0	0	0	0	0	0	0	1		1000	1	8020141800002
@@ -34,7 +34,7 @@ VITTEL eau minérale naturelle 50cl	0	0	0	0				1	1		500	1	3048431001958
 THONON Eau Minérale Naturelle 1.5L	0	0	0	0	0	0	0	1	1		1000	1	3468570726299
 Nestlé Eau minérale naturelle gazeuse 50cl PET	0	0	0	0	0	0	0	3	1		500	1	8002270015328
 Volvic Natural Mineral Water	0	0	0	0	0	0	0	0	1		250	1	3057640100178
-Progresso Minestrone	46	2.1	9	0.8	1.7	1.9	0.1	324	4	330	538		0041196010121
+Progresso Minestrone	46	2.1	9	0.8	1.7	1.9	0.1	324	4	330	538		0041196010121	can:538
 Cia. Topo Chico Mineral Water	0	0	0	0	0	0	0	4	4	290	237		0021136010480
 Walls minecraft Ice cream	159	5	22	5.3	19	3.2	4.3	0	-		46		8721274803136
 Volvic Mineralwasser ohne Kohlensäure	0	0	0	0	0	0	0	1	1		1500	1	3057640186158
@@ -57,8 +57,8 @@ Badoit Sparkling Mineral Water 6 x 1L	0	0	0	0	0	0	0	180	1		1000	1	3068320114460
 Eau Minérale Ain Saiss	20	0	4.9	0	4.9		0	0	4	211 242 330		1	6111128000217
 Saguaro Eau minérale naturelle	0	0	0	0	0	0	0	2	1		1000	1	4056489105565
 Acqua minerales naturale sant'anna sorgente Rebruant	0	0	0	0	0	0	0	1500	1			1	8020141640004
-Topo Chico Mineral Water Carbonated	0	0	0	0				4			355	1	0021136010374
-Organic Hearty Minestrone Soup	41	1.6	7	0.8	1.6	1.2	0	258	3	330	244		00583046
+Topo Chico Mineral Water Carbonated	0	0	0	0				4			355	1	0021136010374	bottle:355
+Organic Hearty Minestrone Soup	41	1.6	7	0.8	1.6	1.2	0	258	3	330	244		00583046	cup:244
 Saguaro Eau minerale	0	0	0	0	0	0	0	4	4			1	4335619018297
 Picard Potage Minestrone	62	2.3	7.2	2.1	1.3	2.7	0.5	128	3		250		3270160133789
 Volvic Eau minérale naturelle volcanique	0	0	0	0	0		0	12				1	3057640257858
@@ -77,7 +77,7 @@ Eau minérale	0	0	0	0	0		0	0					6111128000477
 AQUA CARPATICA- Apă minerală	0	0	0	0	0	0	0	1					59493518
 Les Eaux Minérale D'Oulmès Ain Atlas	0	0	0	0	0	0	0	48	1		1000	1	6111035001710
 Aldi Italian Mineral Water	0	0	0	0	0		0	10	4	290	500	1	4099100134360
-Perrier Carbonated mineral water	0	0	0	0	0	0	0	1	1		500	1	0074780000703
+Perrier Carbonated mineral water	0	0	0	0	0	0	0	1	1		500	1	0074780000703	bottle:500
 Carrick Glen Sparkling Flavoured Mineral Water Lemon & Lime	2	0	0	0	0	0	0	4	4	330 955	900	1	4056489787716
 Jarritos Mineral water	0	0	0	0	0	0	0	27	4	290 500	240	1	0090478410616
 Délice Eau minérale naturelle	0	0	0	0	0	0	0	7	1		1000	1	6191496000026
@@ -85,13 +85,13 @@ Eau de Beckerich Eau Minérale Naturelle	0	0	0	0	0	0	0	6	1		1000	1	26003146
 Saguaro Acqua minerale naturale	0	0	0	0				6			1000	1	20824662
 Saguaro Eau minerale naturelle, naturellement pétillante	0	0	0	0	0	0	0	16	1		1000	1	20940713
 Mondariz Agua Mineral Natural	0	0	0	0	0	0	0	48	1			1	8412042502312
-Carrick Glen Sparkling Natural Mineral Water	0	0	0	0	0	0	0	8	1		500	1	4335619173125
+Carrick Glen Sparkling Natural Mineral Water	0	0	0	0	0	0	0	8	1		500	1	4335619173125	bottle:500
 Lauretana Acqua minerale naturale	0	0	0	0	0	0	0	0	1		1000	1	8004192202008
 Cremisée natural Mineral Water	330	9.1	4.2	30.4	3.2	1.4	19.8	500	4	202 428	30		20126353
 Liebig Minestrone Façon Napolitaine	47	1.1	5.5	2	1.5	1.3	0.2	268	4			1	3036815425070
 Nestlé S.PELLEGRINO eau minéral naturelle gazeuse 1L verre consigné	0	0	0	0	0	0	0	31			1000	1	8002270015809
 Fou D'o Eau minérale pétillante Citron	0	0	0	0	0	0	0	4	4			1	2006050061273
-Rao's Vegetable Minestrone	37	1.5	7.5	0.2	1.8	1.3	0	269	3		454		0747479400046
+Rao's Vegetable Minestrone	37	1.5	7.5	0.2	1.8	1.3	0	269	3		454		0747479400046	jar:454
 San Benedetto Agua mineral con frutos rojos zero azúcares	12	0.1	3	0	3		0	8	4	300 330 331 952		1	8429359002817
 Baja Gold Mineral Sea Salt	0	0	0	0	0	0	0	37700			2		0850034199221
 Topo Chico Twist of Lime Mineral Water	0	0	0	0	0	0	0	2	4	330	240	1	0021136110180
@@ -102,19 +102,19 @@ M&S Food Minestrone Soup	51	2.1	7.5	1	2.2	1.6	0.1	180	3		200		00816403
 Perrier Mineral Water	0	0	0	0	0	0		0	4	290	330	1	07478341
 Saskia Sparkling natural mineral water	0	0	0	0	0	0	0	0	4	290		1	20080525
 Western Family Minestrone Soup	44	2	8.8	0.2	2.4	1.6	0	220	4	296 330	250	1	0062639361723
-Amy's Minestrone Soup	36	1.2	6.8	0.6	2	1.5	0	116	-		398	1	0042272905850
+Amy's Minestrone Soup	36	1.2	6.8	0.6	2	1.5	0	116	-		398	1	0042272905850	can:398
 Soupe Campbell's Minestrone	100	4	21	0	10	3	0	660	4	330	250	1	0063211104110
-Tim Hortons Minestrone	36	1.6	6.8	0.2	2	1.6	0	276	4	330	250	1	0063209191832
+Tim Hortons Minestrone	36	1.6	6.8	0.2	2	1.6	0	276	4	330	250	1	0063209191832	cup:250
 Knorr Minestrone Soup Mix / Mélange à Soupe	28	0.8	5.6	0.2	0.8		0	250	4	330 414 627 631			0055220060051
-Kellog's Minecraft Frosted Flakes	359	5.1	89.7	0	33.3	2.6	0	462	-		39		0059724102026
+Kellog's Minecraft Frosted Flakes	359	5.1	89.7	0	33.3	2.6	0	462	-		39		0059724102026	cup:39
 Compliments Sour Cream & Onion Mine Rice Crisps	440	8	72	14	4	4	2	720	-		50		0055742560671
 Irresistible Minestrone Soup	40	1.6	7.6	0.8	1.2	0.8	0.2	272	-		250	1	0059749998970
-Summerhill Vegetable Minestrone Soup	40	2	6.8	1	2.4	1.6	0.2	272	-		250	1	00080200
+Summerhill Vegetable Minestrone Soup	40	2	6.8	1	2.4	1.6	0.2	272	-		250	1	00080200	cup:250
 Minestrone	48	2	8.8	0.6	1.6		0	176	-				0776239011864
 Soupe Authentique Minestrone	17	0.6	3.4	0	0	0.3	0		-				0669694130211
 Sparkling Mineral Water	0	0	0	0	0	0	0	200	-				0840368082122
 Heinz Minestrone Soup	32	1	6.2	0.2	1.8	0.8	0	240	4		200		5000157062635
-Batchelors Minestrone with Croutons	35	0.6	6.3	0.7	1.6	0.5	0.3	200	4	392	254		5000175409122
+Batchelors Minestrone with Croutons	35	0.6	6.3	0.7	1.6	0.5	0.3	200	4	392	254		5000175409122	sachet:254
 Gerolsteiner Mineralwasser	0	0	0	0	0		0	0	1		200	1	4001513007650
 Newgate Minestrone Soup	40	1.5	6.9	0.4	2.1	1.3	0.1	212	-		100		4056489903512
 Aldi Minestrone soup	36	1.1	7	0.5	1.8	1	0.1	440	4		200		4088600068381
@@ -122,21 +122,21 @@ Kirkland Mature Multi Vitamins & Minerals	0	0	0	0					4	1521 161b 341 428 464 57
 Perrier Sparkling natural mineral water	0	0	0	0	0	0	0	1	1		240	1	07478545
 Member's Mark Natural Mineral Water	0	0	0	0				0	1		355	1	0193968297978
 Aqua Carpatica Flavoured sparkling beverage with natural mineral water and raspberry	21	0	4.9	0	0		0	0	4	290		1	5942326401947
-Amy's Organic Minestrone Soup (Light in Sodium)	48	2	7.5	1.2	1.8	1.5	0	110	3		400		0042272005857
+Amy's Organic Minestrone Soup (Light in Sodium)	48	2	7.5	1.2	1.8	1.5	0	110	3		400		0042272005857	can:400
 Topo Chico Mineral Water	0	0	0	0	0	0	0		4	290			0021136180626
 Minees Miness	457	5.7	74.3	17.1	37.1	0	7.1	186	4	322 422 500 503			0876274001421
-Dorothy’s Kitchen Soup: Minestrone: Hearty	48	2.2	7.9	1.3	1.8	1.3	0.4	300	-		227		0860011972914
+Dorothy’s Kitchen Soup: Minestrone: Hearty	48	2.2	7.9	1.3	1.8	1.3	0.4	300	-		227		0860011972914	cup:227
 Tesco Minestrone soup	48	1.9	8.7	0.3	2.8	1.2	0.1	172	3		300		5063445784237
 Trader Joe's Italian Sparkling Mineral Water	0	0	0	0	0	0	0	3	4	290	360	1	00747028
-Perrier Lime flavored carbonated mineral water, lime	0	0	0	0	0	0	0	0	4		500	1	0074780439961
+Perrier Lime flavored carbonated mineral water, lime	0	0	0	0	0	0	0	0	4		500	1	0074780439961	bottle:500
 Perrier, sparkling natural mineral water, pink grapefruit	0	0	0	0	0	0	0	0	4		250	1	0074780333467
 Mineral water	0	0	0	0				2	1		240	1	0099482409463
 Perrier Sparkling Natural Mineral Water Bottle - Orange	0	0	0	0	0		0	0	-		240	1	0074780446297
 Campbell's condensed soup minestrone	83	3.3	15	1.2	3.3	2.5	0.4	542	4	150c 340 621	120	1	0051000246516
-Essenza dark morello cherry & pomegranate flavored mineral water	0	0	0	0				3	4		330	1	0041508803113
+Essenza dark morello cherry & pomegranate flavored mineral water	0	0	0	0				3	4		330	1	0041508803113	can:330
 No pulp orange juice beverage with vitamins & minerals	21	0.4	5.4	0	3.8			2	4	160b 330 343	240	1	0021130095544
 Premium mineral water	2	0	0	0	0			177	1		100		8594730111317
-Quail Minerals Magnesium Glycinate	0	0	0	0					-		5		0850052593254
+Quail Minerals Magnesium Glycinate	0	0	0	0					-		5		0850052593254	tablet:2.5
 Akvilė natural mineral water	0	0	0	0	0	0	0	0				1	4770405226980
 Urstromtaler Mineralwasser	0	0	0	0	0		0	0	1			1	4316268504751
 K-Classic Stilles Mineralwasser	0	0	0	0	0	0	0	0	1			1	4337185369940
@@ -144,7 +144,7 @@ Minerva Sardines In Olive Oil	209	24	0	12	0		2.1	252	-		100		5606677004836
 Batchelors Slim a Soup Minestrone with Croutons 4 Sachets	26	0.6	4.3	0.6	1.4	0.5	0.3	192	4	162 392 415 621 635	205		5000175409344
 Buxton Still Mineral Water	0	0	0	0	0	0	0	2	1		1000	1	8445291218703
 Oluf lorentzen as Minestronesuppe 400g Baxters	40	1.5	8	0.5	2	1.2	0.2	240	4	330			5012427142602
-Lidl Newgate Express Minestrone Cup Soup	35	0.8	6.5	0.5	2.1	0.6	0.2	228	4	331 340 392	254	1	4056489353911
+Lidl Newgate Express Minestrone Cup Soup	35	0.8	6.5	0.5	2.1	0.6	0.2	228	4	331 340 392	254	1	4056489353911	sachet:254
 Buxton Natural mineral water	0	0	0	0	0		0	0	1			1	5015552555132
 Heinz Italian Minestrone Soup	39	2	6.5	0.2	2.4	1.7	0.1	255	3	330	265		9400544011073
 Bramwells Minestone soup	43	0.7	7.8	0.8	2.4	0.6	0.4	209	4	392	230	1	4088600063546
@@ -168,7 +168,7 @@ Baxters Food Group Minestrone With Wholewheat Pasta	41	1.2	8	0.2	2.6	1.3	0.1	1	3
 NaturesPlus Source of Life Multi-Vitamin & Mineral Supplements With Whole Food	10	1	2	0	0	1	0	0	4	341 460 463 572			0097467030589
 Amy's Organic Soups Tuscan-style White Bean Minestrone Soup	31	1.1	5.3	0.7	0.4	0.9	0	130	3	330	454		0052603289665
 Whole foods Lemon raspberry italian sparkling mineral water	0	0	0	0	0	0	0	10	1		360	1	0009948240886
-Crystal geyser Berry Sparkling Mineral Water	0	0	0	0	0		0	2	4	290	532	1	0654871180059
+Crystal geyser Berry Sparkling Mineral Water	0	0	0	0	0		0	2	4	290	532	1	0654871180059	bottle:532
 Gardein Plant-Based Minestrone & Saus'ge Soup	56	3.3	7.1	1.6	1.6	1.4	0.4	242	-				0842234001329
 H-E-B 1877 Mineral Water	0	0	0	0					1				0041220088218
 M&S Food Minestrone Soup with Bacon	46	2.4	6.7	0.8	3.6	1	0.2	220	3	250 301	300		00242905
@@ -176,25 +176,25 @@ Perrier Pineapple Mineral Water	0	0	0	0	0		0	0	-		500	1	0074780447959
 Shoprite Sparkling Mineral Water	0	0	0	0	0	0	0	167	4	290		1	0041190067541
 Trader joe's, sparkling mineral water, lemon	0	0	0	0	0		0	15	4		240	1	00345323
 Health Valley Organic No Salt Added Minestrone Soup	42	1.7	7.5	0.8	2.1	1.2	0	19	3		240		0035742221031
-Nestlé Dry whole milk with vitamins and minerals	533	23.3	36.7	30	36.7	0	16.7	350	4	322	30		0028000873813
-Old Town Baking Miner's Sourdough Bread	255	8.5	53.2	1.1	0	2.1	0	511	3		47		0798304147087
-Progresso Reduced Sodium Hearty Minestrone Soup	44	2	8.3	1	1.6	1.6	0	192	4	322 330	252		0041196805468
+Nestlé Dry whole milk with vitamins and minerals	533	23.3	36.7	30	36.7	0	16.7	350	4	322	30		0028000873813	cup:120
+Old Town Baking Miner's Sourdough Bread	255	8.5	53.2	1.1	0	2.1	0	511	3		47		0798304147087	slice:47
+Progresso Reduced Sodium Hearty Minestrone Soup	44	2	8.3	1	1.6	1.6	0	192	4	322 330	252		0041196805468	cup:252
 San Pellegrino Sparkling Natural Mineral Water	0	0	0	0	0	0	0	4	1		237		0041508634465
 Whole Market Italian sparkling mineral water	0	0	0	0	0	0	0	4	4	290	360	1	0099482402594
 Jarritos Mineragua	0	0	0	0	0		0		3	500			0090478216805
 Giant Eagle Minestrone Soup	61	2.5	11.4	0.6	1.6	1.6	0	282	4		245		0030034081966
-Homestyle minestrone soup, homestyle	41	1.6	9.4	0.2	1.6	1.2	0	282	4	322 330	245		0021130372348
+Homestyle minestrone soup, homestyle	41	1.6	9.4	0.2	1.6	1.2	0	282	4	322 330	245		0021130372348	cup:245
 Signature Select Italian Sparkling Mineral Water	0	0	0	0				1	4	290	237		0021130242788
 Bear Creek Country Kitchens Minestrone soup mix	333	13.3	66.7	1.7	10	10	0	2767	4	150c 330 627 631	30		0760263529389
 Carrick Glen Sparkling flavoured mineral water Peach & Passion fruit	2	0	0	0	0	0	0	12	4	330 331 955	1	1	4056489787730
 Crosse & Blackwell Minestrone Soup	46	2	7.4	0.5	2.6	1.7	0.1	197	4		400		5000232035721
-Schweppes Blood Orange & Mango Flavour Infused Natural Mineral Water	0	0	0	0				2		330	375	1	9315596007984
-Vitacup Mineral Coffee	91	0	18.2	0				45			11		0850036288855
+Schweppes Blood Orange & Mango Flavour Infused Natural Mineral Water	0	0	0	0				2		330	375	1	9315596007984	can:375
+Vitacup Mineral Coffee	91	0	18.2	0				45			11		0850036288855	tbsp:5.5
 ChildLife Multi Vitamin & Mineral	200	0	50	0	50	0	0	0	3				0608274103009
-Crystal Geyser Lime Sparkling Mineral Water	0	0	0	0	0		0	15	4	290	532	1	0654871180042
+Crystal Geyser Lime Sparkling Mineral Water	0	0	0	0	0		0	15	4	290	532	1	0654871180042	bottle:532
 Filippo Natürliches Mineralwasser	0	0	0	0	0		0	0	-			1	4005891001385
-Gold Mine Natural Organic nama shoyu	67	6.7	6.7	0	0		0	1920	3		15	1	0707881351015
-San Pellegrino Lemon & lemon zest flavored mineral water, lemon & lemon zest	0	0	0	0	0		0	3	4		330	1	0041508803151
+Gold Mine Natural Organic nama shoyu	67	6.7	6.7	0	0		0	1920	3		15	1	0707881351015	tbsp:15
+San Pellegrino Lemon & lemon zest flavored mineral water, lemon & lemon zest	0	0	0	0	0		0	3	4		330	1	0041508803151	can:330
 San Pellegrino Mineral Water	0	0	0	0	0		0		-				0041508303460
 Schweppes Lime & Lemon Flavour Infused Natural Mineral Water	0	0	0	0				2		330	250	1	9315596008936
 Sparkling mineral water Trader Joe’s	0	0	0	0	0	0	0	17			360	1	00345453
@@ -202,25 +202,25 @@ Whole Foods Market Minestrone Soup	57	2.4	6.5	2.4	1.6	0.8	0.8	298	4	330 415	245	
 Whole foods market, italian sparkling mineral water, lemon	0	0	0	0	0	0	0	2	4		500	1	0099482431259
 Hanesbrands Perrier, sparkling natural mineral water, lime	0	0	0	0	0	0	0	0	4		240	1	07478943
 Perrier Strawberry flavored carbonated mineral water, strawberry	0	0	0	0	0	0	0	0	4		240	1	0074780446464
-Trace Minerals ZERO Lyte	71	0	14.3	0				14300	4	330 960	7		0878941008870
+Trace Minerals ZERO Lyte	71	0	14.3	0				14300	4	330 960	7		0878941008870	packet:7
 Whole Market Italian Sparkling Citrus Blend Mineral Water	0	0	0	0	0	0	0	10	4		240	1	0099482405687
 Adria Imports Radenska, Classic Natural Mineral Water	0	0	0	0	0	0	0	60	1		237	1	0616618002215
-Nesquik Chocolate essential vitamins & minerals, chocolate	357	7.1	85.7	0	78.6	7.1	0	250	4	322 407	14		0028000651688
+Nesquik Chocolate essential vitamins & minerals, chocolate	357	7.1	85.7	0	78.6	7.1	0	250	4	322 407	14		0028000651688	tbsp:7
 Nestlé Perrier, sparkling natural mineral water, pink grapefruit	0	0	0	0	0		0	0	4		240	1	07478448
 Perrier (Nestlé) Sparkling natural mineral water	0	0	0	0	0	0	0	0	4		250	1	0074780447089
-Perrier Watermelon flavored carbonated mineral water, watermelon	0	0	0	0	0	0	0	0	4		500	1	0074780447133
-365 Everyday Value Minestrone With Farro Soup	61	2.9	12.2	0.4	1.6	2.4	0	233	3	330	245		0099482460181
+Perrier Watermelon flavored carbonated mineral water, watermelon	0	0	0	0	0	0	0	0	4		500	1	0074780447133	bottle:500
+365 Everyday Value Minestrone With Farro Soup	61	2.9	12.2	0.4	1.6	2.4	0	233	3	330	245		0099482460181	cup:245
 Cadia, sparkling italian mineral water	0	0	0	0	0	0	0	4	4	290	240	1	0815369010733
 Goldthread Green Minerals	3	0.3	0.3	0	0	0.3	0	4839	4	160a 330 406 960 968	310	1	0854004006397
-Harry's Fresh Foods Modern Bistro, Minestrone	41	1.6	7.8	0.8	2	1.6	0	294	4	330	245		0018053191910
+Harry's Fresh Foods Modern Bistro, Minestrone	41	1.6	7.8	0.8	2	1.6	0	294	4	330	245		0018053191910	cup:245
 Nateczowianka, carbonated mineral water	0	0	0	0			0	0	4	290	240	1	0657462000156
 Schnucks Minestrone With Garden Vegetables In A Zesty Broth	41	1.6	8.6	0.4	1.6	1.2	0	287	4	322 330	245		0041318030969
-Streit's, minestrone soups	71	2.9	10.8	1.7	1.7	2.1	0.2	412	4		240		0070227501680
+Streit's, minestrone soups	71	2.9	10.8	1.7	1.7	2.1	0.2	412	4		240		0070227501680	cup:240
 Whole Foods Market Lemon raspberry italian sparkling mineral water with organic flavors,	0	0	0	0				10	4		360	1	0099482408862
 Whole Market Strawberry italian sparkling mineral water with organic flavors,	0	0	0	0				10	4		360	1	0099482405663
-Sprague Tuscany Style Minestrone organic soup	57	2	9.8	1	2.4	2	0	216			425		0061148199360
+Sprague Tuscany Style Minestrone organic soup	57	2	9.8	1	2.4	2	0	216			425		0061148199360	can:425
 Brecon Mineral water	0	0	0	0	0	0	0	0	-			1	5030341501008
-H-E-B 1877 Lime Mineral Water	0	0	0	0				15	4	330	355		0041220331291
+H-E-B 1877 Lime Mineral Water	0	0	0	0				15	4	330	355		0041220331291	bottle:355
 Italian Sparkling Mineral Water	0	0	0	0	0	0	0	5	4	290			0041220102372
 Kellogg's Minecraft Frosted flakes	366	4.9	90.2	0	36.6	2.4	0	463	-				0038000283390
 Mineragua Sparkling Water	0	0	0	0	0	0	0	280		500	370	1	0090478002385
@@ -232,17 +232,17 @@ Whole Foods Market Sparkling mineral water	0	0	0	0	0	0	0		1				0099482515683
 Campbells Well yes minestrone	44	1.8	7	0.8	1.8	2	0.2	262	4	410 415	458		0051000276872
 Himalayan Minerals Water	0	0	0	0	0	0	0	2	1		240	1	0853158004020
 Maison Perrier Mineral Water Mineral Water	0	0	0	0	0	0	0	2			240	1	41508015
-Organic minestrone soup	59	1.4	10.1	1.4	1.4	1.6	0.4	205	3		425		0077890443880
+Organic minestrone soup	59	1.4	10.1	1.4	1.4	1.6	0.4	205	3		425		0077890443880	can:425
 "Mineral water ""narzan"" silver"	0	0	0	0	0	0	0	0			240	1	4600536004105
 Carbonated mineral water	0	0	0	0				0	1		360	1	0074780639910
-Flavored mineral water, tangerine & wild strawberry	0	0	0	0				3	4		330	1	0041508803014
+Flavored mineral water, tangerine & wild strawberry	0	0	0	0				3	4		330	1	0041508803014	can:330
 Hail Merry Mini Mineral Tarts, Strawberry Rhubarb Tarts	476	4.8	23.8	42.9	14.3	9.5	28.6	266	4	322 410 418	21		0816247011101
-L'orange flavored carbonated mineral water, l'orange	0	0	0	0				0	4		500	1	0074780446303
+L'orange flavored carbonated mineral water, l'orange	0	0	0	0				0	4		500	1	0074780446303	bottle:500
 Mineragua, Jarritos, Club Soda	0	0	0	0	0			27	4	290 500	240	1	0090478230634
 Organic sprouted raw mineral rich crusts	536	25	21.4	46.4	0	10.7	5.4	393	3		28		0853958003285
 Perrier, sparkling mineral water, lime	0	0	0	0	0			0	4		240	1	0074780916561
 Sparkling natural mineral water	0	0	0	0	0			0	4		240	1	07478749
-Strawberry flavored carbonated mineral water	0	0	0	0	0			0	4		250	1	0074780447058
+Strawberry flavored carbonated mineral water	0	0	0	0	0			0	4		250	1	0074780447058	can:250
 Lidl Sparkling Elderflower Flavored Mineral Water Drink	3	0	0	0.2	0		0.1	0	-				20926564
 Minees Rich & Creamy Banana Creme Sandwich	160	2	26	2.5	13	1	0	0	4	296 322 422			0876274001445
 Tehuacan Aqua Mineral Natural	0	0	0	0	0	0	0		-				7501480735572
@@ -255,9 +255,9 @@ Private Selection Sparkling Mineral Water	0	0	0	0	0		0		-		355	1	0011110061072
 Schweppes Passionfruit & Pineapple Flavour Infused Natural Mineral Water	1	0	0	0	0	0	0	2	-		250	1	9315596008943
 Topochico Mineral water	0	0	0	0	0	0	0		-				0021136180589
 Whole Foods Market Italian Mineral Water	0	0	0	0	0	0	0	5					0099482539122
-Gorilla Mine Gorilla Mode Nitric	25	0	5	0				1040	-		20		0810113512389
+Gorilla Mine Gorilla Mode Nitric	25	0	5	0				1040	-		20		0810113512389	scoop:20.2
 Sprouts Farmers Market Organic Lime Sparkling Mineral Water	0	0	0	0				3	-		355	1	0646670539367
-Maison Perrier France (label) Sparkling Mineral Water Lime & Ginger	0	0	0	0	0	0		0	-		330	1	04150855
+Maison Perrier France (label) Sparkling Mineral Water Lime & Ginger	0	0	0	0	0	0		0	-		330	1	04150855	bottle:330
 Simply Go Italian Sparkling Mineral Water	0	0	0	0				1	-		360	1	0810159830720
 Blood Orange & Black Rasberry Flavored mineral water	0	0	0	0	0		0		-				0041508302241
 Core hydration perfect ph water with electrolytes and minerals	0	0	0	0	0		0	0	-				0853004004563
@@ -295,9 +295,9 @@ Kellogg's Minecraft	367	6.7	86.7	3.3	30	10	0	333	-				0064100141735
 Tesco Elmhurst English natural mineral water	0	0	0	0	0	0	0		1				5059697760679
 Vichy Celestins Original Mineral Water	0	0	0	0				24	1		500	1	0079234259553
 Hungryroot Hearty Minestrone	37	1.2	6.5	0.6	2	0.8		273	-		245		0810062520602
-Lidl Mine Pie	395	3.8	63.6	13.4	35.4	2.2	8.7	28	-		18		4335619070721
+Lidl Mine Pie	395	3.8	63.6	13.4	35.4	2.2	8.7	28	-		18		4335619070721	pie:18
 Mine Cheddars Cheeselets	507	8	57.7	26.7	1.6	3.2	9.5	826	-		24		5000168012575
-ConcenTrace Trace Mineral Drops	0	0	0	0				11	-		50	1	0088770001731
+ConcenTrace Trace Mineral Drops	0	0	0	0				11	-		50	1	0088770001731	drop:10
 Dairy Farmers SKIM mine	34	3.5	4.6	0.1	4.6		0.1	45	-		250	1	9310199016579
 Eau minérale pétillante	15	0	3.8	0	3.8		0	0	1				0627987101409
 Fit Solution Cell Mineral	256	1.5	59.1	1.5	59.1				-		7		7629999014626
@@ -305,7 +305,7 @@ Fresh Market - Walmart Classic Minestrone Soup	36	1.2	6	1.4	2	1.6	0.4	288	-		250
 Le Choclatier Coal Mine 56% Belgian Dark Chocolate	570	6	56	36	44	8	20	6	-		50		0885345020025
 Primo Minestrone copieuse	44	2	8.8	0.2	2.4		0	220	-				0055900005501
 Red cycle Minestrone Soup	40	1.5	4.9	1	1.3	1.5	0.1	315	-		330		9352744000053
-Trace Minerals Complete Foods Multi	67	0	10	3.3		3.3			-		30		0878941000379
+Trace Minerals Complete Foods Multi	67	0	10	3.3		3.3			-		30		0878941000379	tablet:7.5
 Whole Foods Mineral water	0	0	0	0	0	0	0		-				0099482729462
 Schweppes Natural mineral water	0	0	0	0	0	0	0	0	-				9315596006376
 Avril Soupe Minestrone	29	1.2	5.4	0.2	2.1	1.7		88	-		240		0209185006597
@@ -313,7 +313,7 @@ Casalinga Sardinian Minestrone Chickpea	16	0.8	3.2	0.2	1.2	0.8	0	50	-		250	1	099
 Dimmidisi Soupe Minestrone	44	1.2	7.2	1.2	1.2	1.2	0.2	260	-		250	1	0850079129047
 JS Doces Caseiros Casquinha Mineira Abóbora	365	0.8	95	0	90	1.8		0	-		40		7899434896029
 Les Minettes Caramel Sel De Mer Et Melinot	400	1.3	33.3	26.7	33.3	0	16.7	167	-		15	1	0614814001506
-Les Minettes Fig Crackers	160	4	32	2	12	4	0	480	-		25		0614814001124
+Les Minettes Fig Crackers	160	4	32	2	12	4	0	480	-		25		0614814001124	cracker:5
 Mine De Ketchup Sauce À Spag	48	1.6	9.6	1.2	5.6	2.4	0.2	272	-		125	1	0815126007686
 St Hubert Inspirations Chicken Minestrone Soup	40	2	7.2	0.4	0.8	1.2	0.1	188	-		250	1	0066701006222
 St-Hubert Minestrone spup	60	3.2	11.6	0.2	2.8	2	0.1	276	-		250	1	0066701012537

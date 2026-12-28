@@ -54,7 +54,7 @@ Nestlé NESQUIK Gout EXTRA CHOCO Poudre Cacaotée boîte 600g	71	3.7	9.3	1.8	9	0
 Danone Skyr à boire goût fraise	61	6	8.7	0.2	8.6		0.2	68	4	440	270		3033491974182
 Pâturages Boisson amande bq 1l	26	0.6	3	1.2	2.9	0.5	0.1	52	4	418	200	1	3250392548094
 Lu Grany moelleux, fruit des bois	400	6	59	15	35	3.7	8.5	480	4	163 300 330 331 401 420 422 440 450 500	32		5410041161700
-Kirkland Organic Hard-Boiled Eggs	155	13.6	0	9.1	0	0	3.4	136	1		44		0196633927088
+Kirkland Organic Hard-Boiled Eggs	155	13.6	0	9.1	0	0	3.4	136	1		44		0196633927088	egg:44
 Michel et Augustin Vache à boire vanille de Madagascar	67	3	11	1.3	8.9	0.5	0.9	32	4			1	3760122960749
 Bio Village Boisson riz coco	56	0	11	1.3	4.7	0	1.2	32	3			1	3564707143011
 Biocoop Boisson amande intense sans sucre	45	1.7	0.7	3.9	0	0.7	0.3	0	1			1	3760121216588
@@ -67,9 +67,9 @@ Mont Blanc Crème dessert Boîte Saveur Vanille	123	2.9	20	3.5	12	0.5	2.3	60	4	1
 Nestlé TONIMALT Poudre Cacaotée boîte 455g	84	3.9	12.8	1.7	10.9	0.5	1	68	4	500	200		8445291122352
 Pâturages Boisson soja calcium	40	3.2	3.2	1.6	2.7	0.5	0.3	20	4	407 418			3250392548063
 U Biscottes germe de blé bio x36 tranches - boîte 300g	396	11	74	5.2	5	4.6	0.6	520	4	300	25		3256220280051
-Burnbrae Farms Hard Boiled Peeled Eggs	148	13.6	1.1	10.2	0.3	0	3.4	114	1		88		0065651024225
+Burnbrae Farms Hard Boiled Peeled Eggs	148	13.6	1.1	10.2	0.3	0	3.4	114	1		88		0065651024225	egg:44
 Chergui Yaourt a Boire Daya Fraise 900g	74	2.1	14	1.1	8.5	0		32	3		100		6111126002626
-Kirkland Hard-Boiled Eggs	162	13.6	1.1	9.1	0	0	3.4	108	1		88		0196633829870
+Kirkland Hard-Boiled Eggs	162	13.6	1.1	9.1	0	0	3.4	108	1		88		0196633829870	medium egg:44
 Natura Boisson aux amandes enrichie	12	0.4	0.8	0.8		0.4		40	4	412 415	250	1	0063667090265
 Natura Boisson De Riz Biologique Enrichie Vanille	52	0.8	10.4	1	4	0	0.1	26	4	1100			0063667006020
 Natura Boisson de soya enrichie	70	3	10	2.2	8	0.5	0.2	42	-				0163667747425
@@ -97,7 +97,7 @@ Regain Boisson soja vanille BIO 1l	55	3.4	5.5	1.9	4.4	1	0.3	60	4	407	200	1	32503
 NESQUIK Poudre Cacaotée boîte 1,1kg	72	3.6	9.8	1.8	9.5	0.5	1.1	56	4	322	14		7613035239562
 NESTLE DESSERT Cacao en Poudre boîte 250g	387	18.1	17.3	21	0.4	28	13	140			10		7613031514274
 The Bridge La Famiglia Organic Boisson amande gourmande	38	1.5	0.8	3.2	0	0	0.3	0	1			1	8019428007418
-Petits Pois Carottes Extra-fins, Boîte De 800 Grammes, Marque Freshona	52	2.8	7	0.5	3	4.1	0.1	200	4		530		20040482
+Petits Pois Carottes Extra-fins, Boîte De 800 Grammes, Marque Freshona	52	2.8	7	0.5	3	4.1	0.1	200	4		530		20040482	can:530
 Oeufs Plein air Bleu Blanc Coeur - Boîte de 6	140	13	0.5	9.8	0.5	0	2.6	124	1		57		3256224255055
 Balisto Fruits des bois x10	503	7	61	24.8	44.6		11.1	264	4	322 330 420 473	18		5000159419352
 Regain Boisson coco sans sucres BIO - 1L	21	0.2	1.9	1.3	0.3	0.6	1	20	4		200	1	3250393048906
@@ -130,19 +130,19 @@ Marque Repère Boisson Coco	21	0.5	2.4	0.9	1.5	0.5	0.8	44	4	412 415 418		1	35647
 Boisson épeautre sans sucres ajoutés brique 1 litre	59	0.5	11	1.3	7.7	0.5	0.2	32	3		200	1	3256229032880
 Michel et Augustin Vache à boire Mangue	70	2.9	12	1.2	9.8	0.5	0.9	32	4		250	1	3760122960848
 Saporito Boiled Chick Peas	114	7.1	15	2.2	0	6.3	0.3	110	3	300			9555218709074
-Trader Joe's Seafood Boil	121	8.8	10	5.4	1.3	2.5	2.5	218	4	322 330 415	239		00761871
+Trader Joe's Seafood Boil	121	8.8	10	5.4	1.3	2.5	2.5	218	4	322 330 415	239		00761871	package:478
 Alexandria Trading Boisson Cocktail	64	0	15.6	0.2	13.6	1.6	0	26	4	330	8		0718791821468
 Taste of Boil-in-Bag Basmati Rice	352	7	76.8	1					-		62		4335619040823
 Anis De L Abbaye De Flavigny Boite ovale anis bio	398	0	99	0	97	0	0	0	4				3360100270107
 Daddy Boîte Distributrice de 100 bûchettes	400	0	100	0	100	0	0	0			5		3165431690002
-Burnbrae 2 Hard Boiled Peeled Eggs	148	13.6	1.1	10.2	0	0	4.5	114			88		0065651003831
+Burnbrae 2 Hard Boiled Peeled Eggs	148	13.6	1.1	10.2	0	0	4.5	114			88		0065651003831	medium egg:44
 Kiago Repas complet à boire	420	31	43	15	12	8	2.5	310	4	412 960	100		0628719196069
 Natura Boisson aux Amandes	60	1	8	3	7		0	0	4	101 412 415 418		1	0063667090012
 G2 boisson désaltérant	8	0	2.3	0	2		0	46	4	331 950		1	0055577425114
 Loblaws Authentically Boiled Mini Bagels - Plain	140	5	29	0.4	4	2	0.2	280	4	1100 1101 1104	42		0262060705008
 Best Before Yogourt a boire	55	2.5	9.5	0.8	9		0.5						0055742556803
 La boîte à bonbon C'est BONBON mélange cocktail	350	5	77.5	0	57.5		0	50	4	102 110 129 133 330 428 440			0628250516166
-Liquid IV Mélange pour boisson aux électrolytes citron-lime	312	0	75	0	68.8			3562	4		16		0068259400248
+Liquid IV Mélange pour boisson aux électrolytes citron-lime	312	0	75	0	68.8			3562	4		16		0068259400248	sachet:16
 Boisson Gazeuse Coca-cola Classique (format Pratico)	39	0	11	0	11		0		4	150c 338		1	0067000104831
 Liberté Yogourt à boire	64	2.7	9.6	1.3	8	0	0.8		4	440			0065684127788
 Null BBQ fumé au bois de pommes	540	8	58	30	4		3	440	4				0060410053218
@@ -171,13 +171,13 @@ Margarine avec boisson d’avoine	700	0	0	80	0		10	700	2				0011115001790
 Ocean Spray Boisson pétillante Canneberge et mangue	21	0	5.9	0	5.3		0		-				0031200018922
 Premier Protein Boisson fouetter source de protein	49	9.2	1.2	0.9	0.3		0.2	83	-				0643843714163
 Preparation pour boisson liquide alohananas coco	0	0	0	0	0		0	0	4	102 129 202 211 330 414 950 955			06816117
-Pro H2o Elektrolyte Drink Mix / Mélange D'électrolytes à Boire	0	0	0	0				5059	-		8		0627933616025
+Pro H2o Elektrolyte Drink Mix / Mélange D'électrolytes à Boire	0	0	0	0				5059	-		8		0627933616025	mesure:8.5
 Rubicon Boisson au jus exotique	120	0	30	0	30		0	70	-				0064579007037
 Schweppes Boisson gazeuse orange sanguine	0	0	0	0	0		0		-				01661733
 Sunnyd Boisson au agrume orange velouté	24	0	5.2	0	4.8		0	56	-				0050200012235
-Thé à boire Yerba Maté Tropical	17	0	4.2	0	3.9	0	0	4	-		355	1	0627987384918
+Thé à boire Yerba Maté Tropical	17	0	4.2	0	3.9	0	0	4	-		355	1	0627987384918	can:355
 Tropicana Boisson aux fruits	40	0	10	0	9.6		0		-				0048500204177
-Jouvence Boisson Collagène	13	2.5	0.3	0	0	0	0	3	-		355	1	0628176607153
+Jouvence Boisson Collagène	13	2.5	0.3	0	0	0	0	3	-		355	1	0628176607153	can:355
 7 7 Boisson Pétillante	39	0	8.5	0	8.5	0	0		-				0667141000704
 Boisson D’eau Gazeuse	0	0	0	0	0	0	0	0	-				0012993103132
 Boisson gazeuse	33	0	8.8	0	8.8		0		-				0893560000814
@@ -188,10 +188,10 @@ Pizza à croûte mince au feu de bois quatre légumes dans fromage	185	5	31.5	5	
 Belvoir Fruit Farms Boisson Petillante Ginger Beer	17	0	4.4	0	4.4	0	0	0	3		250	1	5022019090112
 Elisha Boisson Gazeuse Pomme 33cl	15	0	3.7	0	3.7		0		4	202 296 330 331 950 951		1	6920702088028
 Belvoir Fruit Farms Boisson petillante Belvoir Fleur de Surea	32	0	7.9	0	7.8		0	0	3	330		1	5022019010110
-Great Value Brown Rice Boil in Bag Natural whole grain	360	6.7	80	2.2	0	4.4	0	0	1		45		0078742030456
-Great Day Farms Hard Boiled Eggs	136	13.6	0	9.1	0	0	3.4	136	3	211 330	44		0813905001153
-Mccall Farms Boiled Peanuts Original	278	13.9	8.3	22.2	0	8.3	4.2	1139	3	315	36		0075200007005
-Vital Farms Hard Boiled Eggs	136	13.6	0	9.1			3.4	240	1	330	44		0851387007645
+Great Value Brown Rice Boil in Bag Natural whole grain	360	6.7	80	2.2	0	4.4	0	0	1		45		0078742030456	cup dry:90
+Great Day Farms Hard Boiled Eggs	136	13.6	0	9.1	0	0	3.4	136	3	211 330	44		0813905001153	egg:44
+Mccall Farms Boiled Peanuts Original	278	13.9	8.3	22.2	0	8.3	4.2	1139	3	315	36		0075200007005	cup:144
+Vital Farms Hard Boiled Eggs	136	13.6	0	9.1			3.4	240	1	330	44		0851387007645	egg:44
 Ikea Boisson a l’airelle rouge	9	0	2.3	0	2.3	0	0	0	4	150d 290 296 330 900 950 955	500	1	1505480640009
 Boisson jus	46	0	12.9	0	12.5	0.4	0		-				0776476450068
 The Bridge Boisson De Riz Naturel	65	0.5	13	1.3	4.8		0.2		-		100		0040000000013
@@ -203,61 +203,61 @@ Oh! Boisson au jus mangue	50	0.2	14.8	0.1	11.7	0.3	0	120	4	330 412 466		1	619400
 Ben's Boil in Bag Wholegrain Rice	167	3.8	35	1	0.5	1.5	0.2	4	3				5410673003690
 Psp Boisson au lychee	48	0.1	12	0	11.8	0	0	15	3	330	250	1	3379140600775
 Yeo's Soy boisson auy soja	36	1.8	5	1	5	0.3	0.3		4		300	1	0077521321013
-Kirkland Signature Organic Hard-Boiled Eggs	155	13.6	0	9.1	0	0	3.4	136			44		0096619039265
+Kirkland Signature Organic Hard-Boiled Eggs	155	13.6	0	9.1	0	0	3.4	136			44		0096619039265	egg:44
 Les Anis De Flavigny Boite ovale café	398	0	99	0	97	0	0	0	4				3360102160109
 Yeosu Saegomak Frozen Seasoned Boiled Arkshell	167	11.1	23.3	3.9	12.2	4.4	1.1	1039	3		180		8809415150599
 Great Value Hard Boiled Eggs	136	13.6	0	9.1	0.3	0	3.4	136	1	330	44		0078742158808
 Les Anis de Flavigny Boite ovale violette usa	398	0	99	0	97	0	0	0	4				0764521030105
 Amato Boiled Lentils	59	4.3	7.7	0.3	0	4.2	0	260	3		100		8028696268278
 Bonds of London Rhubarb & Custard Flavour Boiled Sweets	363	0.5	97	1.2	64		0.9	4	4	100 162 330			5031396083204
-Co-op Free range hard boiled eggs	120	13	1.6	8.5	0.5	0.6	2.7	114	1		90		5000129351972
+Co-op Free range hard boiled eggs	120	13	1.6	8.5	0.5	0.6	2.7	114	1		90		5000129351972	pot:90
 Boing! Mango Pulp Beverage	40	0	10	0	10		0		4	160a 202 330		1	0019836400021
-Kramer Farms Hard-Boiled Peeled Egg, Uncured Pepperoni and String Cheese	292	18.8	1	21.9	0	0	9.4	1021	4	211 330 554	96		0754102000092
-Wilcox Family Farms Cage Free Hard-Boiled Eggs	136	13.6	0	9.1	0	0	3.4	136			44		0074483992442
-365 Hard boiled egg	140	12	0	10	0	0	3	140	1		50		0099482512378
+Kramer Farms Hard-Boiled Peeled Egg, Uncured Pepperoni and String Cheese	292	18.8	1	21.9	0	0	9.4	1021	4	211 330 554	96		0754102000092	package:96
+Wilcox Family Farms Cage Free Hard-Boiled Eggs	136	13.6	0	9.1	0	0	3.4	136			44		0074483992442	egg:44
+365 Hard boiled egg	140	12	0	10	0	0	3	140	1		50		0099482512378	egg:50
 Ezygo Boiled Rice with Mixed Pork	76	3.4	10.8	2.1	0.8		0.7	382	4	150c	380		8851351388574
-Great Value White Rice Boil in Bag Enriched precooked long grain	356	6.8	83.1	0	0	1.7	0	0	1		54		0605388187666
-Margaret Holmes Hot & Spicy Green Boiled Peanuts	316	13.2	13.2	21.1	0	13.2	3.9	1105	4	160c 315 621	38		0041443902643
-Uncle ben's, boil-in-bag brown rice	354	8.3	75	3.1	0	4.2	0	0	1		48		0054800339051
+Great Value White Rice Boil in Bag Enriched precooked long grain	356	6.8	83.1	0	0	1.7	0	0	1		54		0605388187666	cup:108
+Margaret Holmes Hot & Spicy Green Boiled Peanuts	316	13.2	13.2	21.1	0	13.2	3.9	1105	4	160c 315 621	38		0041443902643	cup:152
+Uncle ben's, boil-in-bag brown rice	354	8.3	75	3.1	0	4.2	0	0	1		48		0054800339051	cup:192
 Hickman's Family Farms Fresh Hard Boiled Peeled Eggs	159	11.4	2.3	9.1	0.1	0	3.4	125	1	211	44		0025444666049
 Asda Hard boiled eggs	130	13	0.9	8.1	0.5	0.9	2.7		-		100		5063089221198
 Fremont [Fish Market] Seafood Boil	121	11.4	14.4	1.9	3	1.5	0	712	4		132		4061461670467
 Peanut Patch Boiled Peanuts Cajun	353	14.7	14.7	23.5	0	14.7	4.4	1235	4	160c 306 315 392 621			0041443116828
 Ben's Original Whole Grain Boil-in-Bag Brown Rice	354	8.3	72.9	2.1	0	2.1	0	0	-				0054800423620
 Family Mart Kitchen Salted Soft-Boiled Egg	166	11.6	1.2	13.6	0	0	0	283	-				4934635062651
-Kramer Farms HARD-BOILED PEELED EGG, GENOA SALAMI and PEPPER JACK CHEESE	292	18	2	20	0	0	8	930	4	211 330	89		0754102000733
-Kramer Farms Hard-Boiled Eggs	159	13.6	0	10.2			3.4	125	1	211 330	44		0754102000702
+Kramer Farms HARD-BOILED PEELED EGG, GENOA SALAMI and PEPPER JACK CHEESE	292	18	2	20	0	0	8	930	4	211 330	89		0754102000733	package:89
+Kramer Farms Hard-Boiled Eggs	159	13.6	0	10.2			3.4	125	1	211 330	44		0754102000702	egg:44
 Sauder's Hard-Boiled Fresh Eggs Perfect Peeled	136	13.6	0	9.1	0	0	3.4	136	-				03360477
 Wegmans Instant long grain Boil in a bag brown rice	360	8	78	3	0	4	0	0	-				0077890340929
-Uncle Ben's Boil-in-Bag Enriched Long Grain Rice	354	8.3	79.2	1	0	2.1	0	0	1		48		0054800040230
+Uncle Ben's Boil-in-Bag Enriched Long Grain Rice	354	8.3	79.2	1	0	2.1	0	0	1		48		0054800040230	cup:192
 Wang Globalnet Boisson Au Ginseng	43	0	10.8	0	10		0	406	4	101 211 296 330	120	1	0087703007543
-Zatarain's Rawfish Crab Boil	0	0	0	0	0		0	40000	4	621	1		0071429015739
+Zatarain's Rawfish Crab Boil	0	0	0	0	0		0	40000	4	621	1		0071429015739	tsp:4.8
 365 Everyday Value No boil lasagne	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0099482417086
-Essential Everyday Boil-in-bag rice	356	6.7	82.2	0	0	2.2	0	0	1		45		0041303005262
-Peanut Patch Boiled Peanuts	278	11.8	11.8	20.6	0	11.8	4.4	941	3	315	34		0041443110949
-Wei-Chuan Boiled Salted Duck Eggs	212	14.2	2	16.4	0	0	5.3	1023	3		55		0072869351012
-Well Market Superfruit Protein Boisted Granola	467	26.7	46.7	20	30	6.7	6.7	350	-		30		0050428443323
-Zatarain's The ultimate crawfish, shrimp & crab boil	0	0	0	0				30000	4	322			0071429017481
+Essential Everyday Boil-in-bag rice	356	6.7	82.2	0	0	2.2	0	0	1		45		0041303005262	cup:90
+Peanut Patch Boiled Peanuts	278	11.8	11.8	20.6	0	11.8	4.4	941	3	315	34		0041443110949	cup:136
+Wei-Chuan Boiled Salted Duck Eggs	212	14.2	2	16.4	0	0	5.3	1023	3		55		0072869351012	egg:55
+Well Market Superfruit Protein Boisted Granola	467	26.7	46.7	20	30	6.7	6.7	350	-		30		0050428443323	cup:120
+Zatarain's The ultimate crawfish, shrimp & crab boil	0	0	0	0				30000	4	322			0071429017481	tsp:3.2
 Ben's Original Boil-in-Bag Enriched Long Grain Rice	354	8.3	79.2	0	0		0	0	-				0054800423583
 Bonduelle Mais mini boîtes	40	2	7	1	4	1.9	0	75	-		106		0055686777128
 Enriched Long Grain Boil-In-Bag Pre-cooked Rice	356	6.8	83.1	0	0	1.7	0	0	-				0041415044425
 Great Value Cage Free Hard Boiled Eggs	136	13.6	0	9.1	0	0	3.4	136	-				0078742330792
 H-E-B Steam In Bag Cajun Style Shrimp Boil	181	7	11.9	11.5	1.3	1.3	6.6	546	-		227		0041220130269
-Kramer FARMS 2 Hard-Boiled Peeled Eggs	152	12.7	1.3	10.1	1.3	0	3.2	354	-		79		0754102000009
+Kramer FARMS 2 Hard-Boiled Peeled Eggs	152	12.7	1.3	10.1	1.3	0	3.2	354	-		79		0754102000009	package:79
 Milsani Yaourt à boire	60	3.1	10	0.8	10	0	0.5	40	1		180		2006050098262
-Nest Fresh Hard Boiled Eggs	136	13.6	0	9.1	0	0	3.4	136	-		44		0736921300379
-Crawfish shrimp & crab boil	0	0	0	0	0			25000	4	330 621	1		0039156000145
-Hard boiled eggs	136	13.6	2.3	9.1	0	0	3.4	80	1	211 330	44		0041497097999
+Nest Fresh Hard Boiled Eggs	136	13.6	0	9.1	0	0	3.4	136	-		44		0736921300379	egg:44
+Crawfish shrimp & crab boil	0	0	0	0	0			25000	4	330 621	1		0039156000145	tsp:4.8
+Hard boiled eggs	136	13.6	2.3	9.1	0	0	3.4	80	1	211 330	44		0041497097999	egg:44
 Harris Teeter Instant Boil In Bag Brown Rice	360	8	78	3	0	4	0	0	-		50		0072036740526
 Kramer FARMS 2 HARD-BOILED PEELED EGGS and MILD CHEDDAR CHEESE - Salt and Pepper	210	16	1	16	1	0	7	530	-				0754102000375
 Arbonne® FeelFit Pea Protein Shake Coffee Flavor / Boisson fouettée à la	400	50	27.5	7.5	20	7.5	0		-				80002835
 Hot N Spicy Boiled Peanuts	344	15.6	21.9	21.9	0		3.1	781	-				0769394073143
 Purity Boiled Custard	150	4.2	19.2	6.7	17.5	0	4.2	83	-				0070778063002
-Success Jasmine Rice Boil In Bag	360	8	80	0	0	0	0	0	-		50		0017400224943
+Success Jasmine Rice Boil In Bag	360	8	80	0	0	0	0	0	-		50		0017400224943	bag:166.7
 Yoplait Yaourt à Boire, Sucré à La Pulpe De Fruit Aromatisé	34	1.4	4.8	0.8	4.8		0.5		-				3291330007839
 Milsa Yaourt maigre à boire	64	3	10.6	0.9	10.6		0.4		-		235		07559617
 Tim’s Boissons énergétique mûre yuzu - Tim Hortons	39	0	9.6	0	9.6			1	-		355	1	0063209201197
-Boil The Bag Peanuts Boiled Peanuts	235	10.6	15.3	16.5	2.4	7.1	2.4	553	-		85		0719710256750
+Boil The Bag Peanuts Boiled Peanuts	235	10.6	15.3	16.5	2.4	7.1	2.4	553	-		85		0719710256750	cup:85
 Bonne Maman Confiture Fruis des bois	247	0.6	59	0.3	58	1.4			-		100		0045460007190
 Lidl Boisson soja vanille	57	3.6	5.9	1.9	5.9		0.3		-		100		00747116
 All Natural Boiled Peanuts Cajun Recipe	133	6.2	6.2	6.2	0	2.7	0.9	212	-				0860002801322
@@ -283,17 +283,17 @@ Les Anis de Flavigny® Boite ovale mandarine bio	398	0	99	0	97	0	0	0	4				336010
 Boil in the Bag Brown Rice by Sainsbury's	119	3.4	22.8	1.1	0.5	5	0.2	4	1				00282925
 Morrisons Boil in Bag Rice Easy Cook Long Grain	113	2.5	24.6	0.3	0.1	1.3	0.1	0					5010251903031
 Co-operative Boil in the Bag Long Grain Rice	156	3	35	0.5	0.5	0.7	0.1	8	-				5000128990028
-Burnbrae EGGS2go! 2 Hard Boiled Peeled Eggs	146	13.6	1.1	9.1			3.4	108	-		88		0065651016404
-Vital Farms Organic Hard Boiled Eggs	136	13.6	0	9.1			3.4	136	1	330	44		0851387007072
+Burnbrae EGGS2go! 2 Hard Boiled Peeled Eggs	146	13.6	1.1	9.1			3.4	108	-		88		0065651016404	egg:44
+Vital Farms Organic Hard Boiled Eggs	136	13.6	0	9.1			3.4	136	1	330	44		0851387007072	egg:44
 Ben's Original Boil-in-bag long grain rice	159	3.3	34	0.5	0.5	0.8	0.1		-				5410673003591
-Blue Menu Hard-Boiled Omega-3 Free-Run Cooked Eggs	148	12.5	1.1	10.2			3.4	131	-		88		0060383200886
+Blue Menu Hard-Boiled Omega-3 Free-Run Cooked Eggs	148	12.5	1.1	10.2			3.4	131	-		88		0060383200886	medium egg:44
 Campbells Soupe a boire	170	3	34	2.5	17		1.5	590		330			0063211276565
 Irrésistibles Boisson de soya	56	2.4	9.2	1.6	8.8	0.4	0.4	52	-				0059749929875
-Kirkland Signature Hard Boiled Eggs	148	13.6	1.1	9.1	0	0	3.4	108	-		88		0196633861092
+Kirkland Signature Hard Boiled Eggs	148	13.6	1.1	9.1	0	0	3.4	108	-		88		0196633861092	egg:44
 La Boite A Bonbons Bon bon	325	5	80	0	57.5	0	0	38	-		40		0628250516890
 Maruoka Cooking Club Boiled Lotus Root	66	1.3	16.1	0.1	0	0	0	0	-		85		4978886523820
 Monster Energy Boisson rénergisante	2	0	0.6	0	0		0	68	-				0070847037507
-Mr. Goudas Par-boiled Long Grain Rice	378	6.7	82.2	1.1	0	2.2	0	0	-		45		0065349000036
+Mr. Goudas Par-boiled Long Grain Rice	378	6.7	82.2	1.1	0	2.2	0	0	-		45		0065349000036	cup:180
 Oatly Oat-Ly boisson d'avoine barista	58	1.2	6.7	2.9	2.9		0.2	42	-				0190646630874
 Sanpellegrino Boissons petillantes italienne	11	0.1	2.1	0	2.1			0	-				0041508302791
 Selection Concentré pour boisson	0	0	0.3	0	0		0	0	-				0059749939904
@@ -302,12 +302,12 @@ Les Grands Bois Petite Pause	20	0.6	4.2	0	1.1	0	0	1	-		355	1	0628055784487
 Sans nom Cerise pour préparation de boisson	80	0	20	0	20		0	0	4	330			0060383126421
 NorQuin Tri-Color Quinoa Boil In Bag	395	14	74.4	5.8	4.7		0.7		-				0628936558831
 Brother’s Choice Matta Boiled Rice	333	6.7	77.8	0	0		0	0	-		45		8901161107404
-Burnbrae Farms Hard Boiled Eggs	148	13.6	2.3	9.1			3.4	108	-		44		0065651007099
-Dixie Lily Enriched Par-Boiled Long Grain Rice	356	8.9	77.8	1.1		2.2			-		45		0605663766395
-Kirkland Signature Free Run Hard-Boiled Eggs	148	13.6	1.1	9.1	0	0	3.4	108	-		88		0196633861085
-PC Blue Menu Peeled Hard-Boiled Omega-3 Free-Run Eggs	148	12.5	1.1	10.2	0	0	3.4	131	-		88		0060383200893
+Burnbrae Farms Hard Boiled Eggs	148	13.6	2.3	9.1			3.4	108	-		44		0065651007099	egg:44
+Dixie Lily Enriched Par-Boiled Long Grain Rice	356	8.9	77.8	1.1		2.2			-		45		0605663766395	cup:180
+Kirkland Signature Free Run Hard-Boiled Eggs	148	13.6	1.1	9.1	0	0	3.4	108	-		88		0196633861085	medium egg:44
+PC Blue Menu Peeled Hard-Boiled Omega-3 Free-Run Eggs	148	12.5	1.1	10.2	0	0	3.4	131	-		88		0060383200893	medium egg:44
 Sainsbury's Boil In The Bag Brown Rice	142	3.6	29.2	0.9					-				5063334013073
-Whole Foods Market Hard Boiled Eggs	160	13	1	11	1	0	3	125	-		100		0208730004996
+Whole Foods Market Hard Boiled Eggs	160	13	1	11	1	0	3	125	-		100		0208730004996	egg:50
 Barebells Boisson Protéinée (Chocolat)	40	7.4	0.9	0.6	0.6	0.3	0.5	71	-		325	1	0850075778928
 Boisson	33	5	3.3	0	2		0		-				0834450004550
 Boisson au chocolat a la menthe poivrée	122	4.1	14.3	6.1	12.2	0	4.1		-				0626143252993
@@ -320,10 +320,10 @@ Boisson raisin	226	48.4	6.5	0	0	0	0		-			1	0621498550114
 Boisson à l'avoine	46	0.4	8	1.2	6	0.8	0.2	40	-				0083747003022
 Boisson énergissante	2	0	0.6	0	0		0	42	-				0815154022606
 Boite Santé Poutine Au Poulet	128	8.4	11.3	6	2.4	0.9	3	185	-		335		99031313570027
-Boîte Santé Chicken BBQ Sauce	95	10.5	10.5	1.4	4.9	1.1	0.2	44	-		285		0990313570126
-China Maid Soft-Boiled Preserved Duck Eggs	129	12.9	1.6	8.1	0	0	0.7	726	-		62		0625573081982
+Boîte Santé Chicken BBQ Sauce	95	10.5	10.5	1.4	4.9	1.1	0.2	44	-		285		0990313570126	container:285
+China Maid Soft-Boiled Preserved Duck Eggs	129	12.9	1.6	8.1	0	0	0.7	726	-		62		0625573081982	oeuf:62
 Chips BBQ fumé au bois de pommier	540	8	58	30	4		3	440	-				0060410033845
-Co-op Gold Bleuets sauvages du bois	79	0.7	17.9	0.4	5.7	5.7			-		140		0871454000010
+Co-op Gold Bleuets sauvages du bois	79	0.7	17.9	0.4	5.7	5.7			-		140		0871454000010	cup:186.7
 Compliments Boisson à saveur de fruits - Ananas avec eau de coco	28	0	6.8	0	6	0	0		-				0055742566673
 Compliments Yogourt à boire	110	5	19	1.5	18	0	1	75	-				0055742556810
 Fromagagerie Boivin Tortillons	280	28	4	20	0	0	12	1780	-				0621879006032
@@ -333,7 +333,7 @@ Fruit a boire	40	0.8	9.6	0.3	5.6	3.2	0	0	4	330			0835066000516
 Gatorade Boisson pour sportifs	24	0	6	0	5.8		0	46	-				0057271556033
 Kirkland Boisson pétillante	0	0	0	0	0		0	0	-				0096619228553
 Kombucha Thé des bois	5	0	1.2	0	1.2		0	0	-				0627987321531
-Kool-Aid Boisson sucrés	409	0	95.5	0	95.5			23	-		22		0066188049255
+Kool-Aid Boisson sucrés	409	0	95.5	0	95.5			23	-		22		0066188049255	tbsp:11
 Maple Leaf Salami Fumé aux Bois Durs	271	17.1	1.4	21.4	0		7.1	1029	-				0063100109387
 Melange des bois	475	12.5	50	27.5	35		2.5	50	-				0805509114070
 Mélange pour boisson	2	0	0.2	0	0	0	0	0	4	102 133 171 330 950 951			0628915164862
@@ -349,16 +349,16 @@ Boîte Santé Satay Poulet Chili Doux	118	8.9	12.9	3.6	1.8	1.4	0.5	89	-		280		09
 Arbonne Essentials® Strawberry Flavor Pea Protein Shake / Saveur de fraise Boisson à la	384	50	32	7	17		0	0	-				80003029
 Avril Barista Boisson Végétale Soya	42	3.3	3.8	1.5	2.5	0.4	0.2	12	-		240		0990310405070
 Best Quality Fu Yang Seafood Frozen Boiled Baby Clam Meat	100	17	5	1	0	0	0.2	110	-		100		0897345001980
-Boissons énergétiques mangue carambole - Tim Hortons	37	0	8.7	0	8.7			4	-		355	1	0063209201319
-Boite Sante Poisson Salsa Mangue	79	6.4	10.9	1.2	2.4	1.5	0.1	477	-		330		0990313570140
-Boîte Santé Mac N Chili	120	6.9	17.1	3.1	1.4	2	1.4	111	-		350		11199274
+Boissons énergétiques mangue carambole - Tim Hortons	37	0	8.7	0	8.7			4	-		355	1	0063209201319	can:355
+Boite Sante Poisson Salsa Mangue	79	6.4	10.9	1.2	2.4	1.5	0.1	477	-		330		0990313570140	container:330
+Boîte Santé Mac N Chili	120	6.9	17.1	3.1	1.4	2	1.4	111	-		350		11199274	container:350
 ChoripDong Boiled Fern Bracken	54	3.6	10.7	0	5.4	5.4	0	4	-		56		0761898611777
 Ferme Des Bois Noirs Saucisse Au Wapiti Et 2 Fromages	110	17	4	2.5	1	0	1	460	-				0262743713146
 Jean D’audignac Tomme Ail Des Bois	199	7.2	1.9	17.8	0.8		12	1100	-		100		3700238337455
-Les Aliments Johnuice Melange Des Bois	460	10	56	22	42			30	-		50		0055144523755
-Map Boisson Hydratante Fraise-Melon D’eau	7	0	1.7	0	1.7			22	-		355	1	0627949210019
-Maple3 Boisson D’hydratation Sportive À La Pêche	12	0	3	0	2.8	0	0	56	-		500	1	0990312047193
-Ocean Food Fish Balls Boiled	106	12.9	12.9	1.2	2.4	1.2	0	694	-		85		0056062000984
+Les Aliments Johnuice Melange Des Bois	460	10	56	22	42			30	-		50		0055144523755	de tasse:150.2
+Map Boisson Hydratante Fraise-Melon D’eau	7	0	1.7	0	1.7			22	-		355	1	0627949210019	can:355
+Maple3 Boisson D’hydratation Sportive À La Pêche	12	0	3	0	2.8	0	0	56	-		500	1	0990312047193	unit:500
+Ocean Food Fish Balls Boiled	106	12.9	12.9	1.2	2.4	1.2	0	694	-		85		0056062000984	piece:17
 T&T Edamame (Boiled & Frozen Unshelled)	150	12.5	11.2	6.2	1.2	6.2	0.6	200	-		80		0776703294519
 Yan Ju Wei Soft Boiled Egg	150	13	5.4	8.5				591	-				6971377242963
 Boison aux fruits peche	44	0.1	10.6	0	10.6		0		-				05960333

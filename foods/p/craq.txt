@@ -3,7 +3,7 @@ Jardin Bio Tartines craquantes quinoa - pois chiche sans gluten	378	9.6	79	1.6	0
 Céréal Bio Tartines craquantes sarrasin	370	12	75	1.7	1.5	3.5	0.4	192	3				3175681037854
 Ekibio Tartines craquantes au sarrasin	386	12.9	75.7	2.9	2.9	4.3	0	269	3		7		3380380047749
 Ekibio Tartines craquantes à la châtaigne	381	6.7	83	1.8	6.5	4.3	0.5	120					06175634
-Life Smart Craquelins de riz	433	10	80	8.3	0	0	1	500	-		30		0059749973366
+Life Smart Craquelins de riz	433	10	80	8.3	0	0	1	500	-		30		0059749973366	craquelin:2.1
 Terres et Céréales bio Tartines craquantes Sarrasin	373	12	73	2.8	3.6	3.8	0.6	200	3				06110273
 Jardin Bio étic Tartines craquantes Multicéréales	378	9.6	79	1.6	0.6	4.7	0.5	200	3		23		3760020508371
 Céréal BIO Les tartines Craquantes Multicéréales	370	9.9	78	2.3	2.8	2.5	0.3	128	3				3175681037885
@@ -46,7 +46,7 @@ Craquelins au chou-fleur- saveur fromagée	110	2	18	3	2		1.5	130	-				0810571030
 Assortiment de craquelins	429	9.5	66.7	16.7	4.8		1.4	714	-				0623682123531
 Craquelins de blé entier	444	5.6	55.6	22.2	0		8.3	556	-				0059290374537
 FreeYumm Craquelins fines herbes et graines	433	3.3	66.7	16.7	0		1.7	350	-				0816695004038
-Irresistible Crisps Craquelins Raisin & Rosemary	400	10	75	7.5	30	5	1	750	-		20		0059749950633
+Irresistible Crisps Craquelins Raisin & Rosemary	400	10	75	7.5	30	5	1	750	-		20		0059749950633	crisp:5
 Panache Mini Craquelins Artisanaux Dattes et Noix de Grenoble	433	13.3	66.7	15	23.3	3.3	1.7	800	-				0623682125115
 Craquelins aux légumes	450	5	70	20	10	5	1.5	650	-				0060383100056
 Ekibio Tartines craquantes bio cacao	393	7.7	83	2.3	15	3.9	1	24	3		57		3380380072437
@@ -76,7 +76,7 @@ Blue Diamond Almonds Craquelins	433	10	73.3	11.7	0		1.3	450	-				0041570109670
 Craquelins	250	5	45	5	20	8.3	0	275		500			0059749950619
 Craquelins au riz	450	5	80	10	0		2.5	200	-				0667888265190
 Dare Craquelins trois fromages	455	9.1	68.2	15.9	0		9.1	727	-				0055653635604
-Draw a Craquelins sel & poivre	333	13.3	66.7	6.7	6.7	16.7	1	700	-		30		0627987600704
+Draw a Craquelins sel & poivre	333	13.3	66.7	6.7	6.7	16.7	1	700	-		30		0627987600704	cracker:3.3
 Emile noel Craquelins au lin	70	2	14	0	1		0	90	-				0749544012093
 Ilios Craquelin de maïs	400	10	70	12.5	0		2	650	-				0751488671038
 Irrésistibles Assortiment de craquelins	450	10	75	12.5	5	5	1	500	-				0059749886352
@@ -128,11 +128,11 @@ Naturalia Craquelins au riz brun	400	10	80	8.3	0		1	267	-				0059749973403
 No Name Craquelins Sandwich Fromage	500	6.7	63.3	23.3	13.3		6.7	900	-				0060383003722
 President's Choice Craquelins de pita cuits au four	433	10	70	13.3	3.3		1.3	600	-				0060383020163
 President's Choice Mini craquelins de pita au cheddar	433	10	63.3	16.7	6.7	3.3	1.7	667	-				0060383028718
-ReBon Craquelin De Céréales Maltées Revalorisées BBQ	400	15.6	71.1	10	11.1	15.6	1.1	700	-		45		0628634896310
+ReBon Craquelin De Céréales Maltées Revalorisées BBQ	400	15.6	71.1	10	11.1	15.6	1.1	700	-		45		0628634896310	paquet:45
 Sensations Assortiement de craquelins	455	9.1	72.7	15.9	4.5		1.4	773	-				0623682109436
 Sensations Craquelins à l'eau classique	400	6.7	80	6.7	0		0	267	-				36825585
 Stonewall Kitchen Craquelins de l'est	333	10	56.7	8.3	6.7		0	733	-				0711381329016
-Great Value Craquelins Pita Multigrains	433	13.3	70	13.3	3.3	6.7	2	667	-		30		0627735275857
+Great Value Craquelins Pita Multigrains	433	13.3	70	13.3	3.3	6.7	2	667	-		30		0627735275857	cracker:2.7
 Ilios Craquelin au fromage	467	10	70	16.7	3.3	3.3	1.7	3333	-		30		0751488672462
 Les Soeurs En Vracs Craquelin Mais Et Lin	504	8	58	28	2	10	4	596	-		50		0623157011745
 Xpn Craquelins Collation Protéinée	455	45.5	36.4	15.2	6.1	3	1.5	1273	-		33		0872214008956

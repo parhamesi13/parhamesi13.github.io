@@ -8,7 +8,7 @@ Leroux Chicorée goût Noisette	6	0.2	1.2	0.2	0.4	0.6	0		1				3067140041628
 Turkey Hill Maple Fudge à l'érable	160	0.4	24	4	20	0	4	0	4	202 420	21		0065928000778
 Selection Biscuits cremeux a l'erable	481	3.7	77.8	18.5	40.7	0	9.3	259	4	322 500			0059749986694
 Laura Secord Maple crunch - croquant à l'erable	520	4	60	32	52		18	0	-				0065928151074
-Joy Cornets à l’érable	318	0	77.3	0	59.1			5	-		22		0777643235013
+Joy Cornets à l’érable	318	0	77.3	0	59.1			5	-		22		0777643235013	cone:22
 Amandes à l’érable	536	14.3	50	32.1	39.3	7.1	1.8	0	-				0068110500032
 Bonbons à l’érable	375	0	100	0	91.7	0	0		-				0629098560908
 L'érablerie	386	0	94.7	0	93		0	0	2				0849131000769
@@ -27,16 +27,16 @@ Dare croquants à l'érable	500	6.7	66.7	23.3	16.7	3.3	10	322	4	322 500	30		0055
 Laura Secord Bonbons durs a l'erable	120	0	32	0	0	0	0	0	-				0067300826082
 Bbq sauce whisky a l'erable	233	0	56.7	0	50		0	1333					0819153011111
 Bonbon a l’erable	375	0	100	0	100	0	0	0	-				0805509801710
-Earls Leroy's Dry Ribs	260	28	0	17	0	1	2	50	-		100		0881621003553
+Earls Leroy's Dry Ribs	260	28	0	17	0	1	2	50	-		100		0881621003553	g edible portion:1
 Gosselin Smokehouses Saumon Fumé À L'Érable	200	21.8	3.6	10.9	3.6	0	1.8	436	-				0882865042124
-Lacroix Beurre de pomme à l’érable	25	0	4	1	4	0	0.5	0	-		15		0827586001043
+Lacroix Beurre de pomme à l’érable	25	0	4	1	4	0	0.5	0	-		15		0827586001043	m:1
 Marks & Spencer Leralan Coconut Curry kit	230	6.3	12.9	15.3	4.6		7.9	280	-				00048668
 Baklavas à l'érable	440	8	72	12	40		4	140	-				00881820
 Barbe à papa à l’érable	400	0	100	0	96.4		0	0	-				0890608000058
 Beauceron À L'érable Gâteau Choco-erable	370	2.5	46.9	19.8	33.3	1.2	9.9	136	-		81		0628110423108
-Beauceron À L'érable Maple Cake	370	2.5	49.4	18.5	35.8	0	9.9	142	-		81		0628110423078
+Beauceron À L'érable Maple Cake	370	2.5	49.4	18.5	35.8	0	9.9	142	-		81		0628110423078	cake:648
 Beignes croquant à l’érable	210	2	24	12	19	1	9	55	-			1	0058779142278
-Chocolat Boreales Guimauves A L'erable	286	2.9	62.9	2.9	51.4	0	1.4	14	-		35		0872202002164
+Chocolat Boreales Guimauves A L'erable	286	2.9	62.9	2.9	51.4	0	1.4	14	-		35		0872202002164	marshmallow:11.7
 Chocolat Olivia bio à l’érable	403	12.1	24.2	33.3	24.2	12.1	18.2		-				0628137000351
 Chocolats avec centre à l’érable	525	5	55	35	5	5	20		-				0629028006841
 Chopchop pacanes a l’érable	100	2	13	7	8	1	1	230	-				0071430001868
@@ -69,12 +69,12 @@ Vinaigrette à l'érable et au poivre des Dunes	400	0	13.3	40	13.3	0	3.3	167	-		
 Vinaigrette à l’érable et moitarde de Dijon	533	0	26.7	46.7	20	0	3.3	300	-				0621299004977
 Vinaigrette épicée a l'érable	400	0.7	23.3	36.7	20	0	5	467	-				0871915000009
 Yogourt fermier à l'érable	103	4.6	11.4	4	9.1	0	2.9	54	-				0627987088861
-C'est Belge Gaufres De Liège À L'érable	418	7.3	54.5	18.2	18.2	1.8	10.9	164	-		55		0627987500745
+C'est Belge Gaufres De Liège À L'érable	418	7.3	54.5	18.2	18.2	1.8	10.9	164	-		55		0627987500745	un:55
 Charlevoisienne Jambois à L'érable	90	18	2	1	0	0	0.4	880	-		50		0628114260075
-Croque Lupin Lupins Rôtis Praline À L'érable	380	24	58	6	30	14	0.6	10	-		50		0628942358210
-L'érable Au Fils Du Temps Maple Butter Cones	429	2.4	69	19	52.4	4.8	10.7	214	-		42		0850912001561
-L’érablière Du Village Sparkling maple lemonade	42	0	10.7	0	10.7			0	-		355	1	0990312445555
-Sucre D’Or Cornet à L’érable	364	0.5	86.4	0	63.6	0	0	0	-		22		0887642008003
+Croque Lupin Lupins Rôtis Praline À L'érable	380	24	58	6	30	14	0.6	10	-		50		0628942358210	cup:100
+L'érable Au Fils Du Temps Maple Butter Cones	429	2.4	69	19	52.4	4.8	10.7	214	-		42		0850912001561	cornet:21
+L’érablière Du Village Sparkling maple lemonade	42	0	10.7	0	10.7			0	-		355	1	0990312445555	can:355
+Sucre D’Or Cornet à L’érable	364	0.5	86.4	0	63.6	0	0	0	-		22		0887642008003	cornet:22
 Érablière Des Sources Chocolat Au Lait À L'érable	540	6	62	30	58	2	18	80	-		50		0063805779359
 Amande a l'erable	490	11	53	30	39	19	2		-				0001630007865
 Barbe de dragon à l'érable	267	0	73.3	0	70	0	0	0	-				0627987180169

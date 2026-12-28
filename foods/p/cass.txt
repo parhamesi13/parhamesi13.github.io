@@ -1,4 +1,4 @@
-Cassegrain Ratatouille cuisinée à la provençale	72	1.3	5.7	4.1	5.5	3.4	0.6	319	3		380		3083681095296
+Cassegrain Ratatouille cuisinée à la provençale	72	1.3	5.7	4.1	5.5	3.4	0.6	319	3		380		3083681095296	can:380
 Bjorg Muesli Superfruits Raisins, Cassis, Cranberry, Myrtille	359	12	60	6	13	10	0.9	16	3		70		3229820782560
 Cassegrain Ratatouille	72	1.3	5.7	4.1	5.5	3.4	0.6	324	3		165		3083680973939
 Cassegrain Lentilles préparées	94	6.6	14	0.5	0.5	3.1	0.1	304	4	509	100		3083680613576
@@ -28,7 +28,7 @@ Saint louis Sucre cassonade	396	0	99	0	99	0	0	0	2		100		3220035217007
 Cassegrain Courgettes à la Provençale 1/4	62	1.8	5.5	3.4	5.2	1.3	0.5	284	3		185		3083681017809
 Créaline Purée de Pois Cassés	104	6.5	12	2.4	4	4.7	1.2	252	3		200		3422440006430
 Cassegrain Haricots Verts extra-fins 4/4	20	1.4	2.3	0.1	1.3	2.4	0.1	316	3		98		3083681027860
-Siete Cassava Flour	260	2	48	6	2	6	4	560	4	415	50		0865336000014
+Siete Cassava Flour	260	2	48	6	2	6	4	560	4	415	50		0865336000014	tortilla:25
 Cassegrain Poivrons cuisinés piment Espelette	70	1.5	8.2	3.2	6	1.4	0.6	396	3		122		3083681059793
 La Belle Chaurienne Cassoulet au canard	134	11	6.7	6	0.5	4.7	2.2	320	3		420		3245361001120
 Cassegrain Haricots Verts Plats à la provençale	53	1.5	5.9	1.7	5.4	3.8	0.2	252	3		188		3083681011791
@@ -36,7 +36,7 @@ Lidl Cassonade	400	0.5	100	0.5	98.9	0	0.5	4	2				20711115
 Cassegrain Petits Pois & Carottes	60	3.6	7.6	0.7	3.8	4.2	0	308	4		130		3083680482042
 Cassegrain Petits Pois 1/4	75	5	9.1	0.9	3.6	5.3	0.1	320	4		140		3083680482035
 Cassegrain Premium Auberginen	83	1.2	6.7	5.2	5.6	2.2	0.6	304	3		185		3083681017779
-Siete Burrito Size Cassava Tortilla	270	2.8	48.2	9.9	2.8	5.7	2.1	482	3		70		0865336000083
+Siete Burrito Size Cassava Tortilla	270	2.8	48.2	9.9	2.8	5.7	2.1	482	3		70		0865336000083	tortilla:70.5
 Cassegrain Lentilles cuisinées	105	6.4	8.2	3.9	0.5	5.8	1.2	308	4	300 415	205		3083681037746
 Cassegrain Petits Pois 1/2	75	5	9.1	0.9	3.6	5.3	0.1	320	4		140		3083681094282
 Marque Repère Cassonade pure canne	396	0	99	0	99	0	0	0	2				3564700659076
@@ -65,8 +65,8 @@ Maison Rivière Cassoulet de Castelnaudary au confit de canard	150	10.5	11.3	7.7
 Cassegrain Taboule csg legumes grilles 250g	175	5	21	7	5	4	0.6	292	3		250		3083681178609
 Ricola Bonbons aux plantes des Alpes suisses Cassis	237	0	97	0	0	0	0	0	4	330 953 957 960a			7610700015483
 William Saurin Cassoulet toulousain à la graisse de canard	151	8.3	8.9	8.2	0.8	4.2	3	320	4	415 450 451 452			3049580541258
-Amy's Bowls Casserole Chile Relleno	157	6.7	14.5	7.8	1.6	0.8	3.5	290	4	160b	255		0042272011285
-Amy's Mexican Casserole Bowl	141	4.5	17.1	5.9	1.5	2.2	1.9	290	3		269		0042272001637
+Amy's Bowls Casserole Chile Relleno	157	6.7	14.5	7.8	1.6	0.8	3.5	290	4	160b	255		0042272011285	bowl:255
+Amy's Mexican Casserole Bowl	141	4.5	17.1	5.9	1.5	2.2	1.9	290	3		269		0042272001637	bowi:269
 Cassegrain Gourmandise de Pois à la provençale	70	2.6	9.5	1.8	6.1	2.7	0.3	312	3		188		3083680703703
 La Belle Chaurienne Cassoulet de Castelnaudary	130	9	8	6	0.5	0	2.3	280	3		420		3245362072242
 Marque Repère Pois cassés	345	23	52	1.4	2.8	16	0.2	20	1		60		3564700001165
@@ -88,7 +88,7 @@ Grain free Cassava flour Tortilla Chips	494	3.5	67	24.7					-		28		0011110146083
 Maison Rivière Le Cassoulet	300	21	14	15	3	13	5	240			210		3375644007461
 Kraft Sauce BBQ - Cassonade	200	0.7	46.7	0	40	0	0	967	4	338			0068100078299
 Bangle Hand Cassava Chips	500	3.6	60.7	25	0	0	3.6	214	-		28		0920120014704
-Vapza Cassava	101	1.1	24	0	1.3	1.3	0	20	-		125		7897122604093
+Vapza Cassava	101	1.1	24	0	1.3	1.3	0	20	-		125		7897122604093	pack:500
 Boba de cassonade	200	1.4	32.9	7.1	21.4	0	6.4	64	-				4710122205059
 Greek style casserole	115	6.2	15.8	3.1	2.3	1.9	0.2	215	-				0776239005221
 Homestyle Tuna Casserole	154	8.8	12.3	7.9	0.9	0.9	3.5	317	-				0661815006511
@@ -96,11 +96,11 @@ Pois jaunes cassés	343	22.9	62.9	1.1	8.6		0.3		-				0066844000569
 Soupe campagnarde aux pois cassés et riz brun	40	2	7.2	0.2	0.8		0	72	-				0899835000046
 Bettergoods Finely Ground Cassava Flour Hatch Chile Tortilla Chips	500	3.6	60.7	25	3.6	3.6	3.6	821	4	296	28		0194346191598
 Jovial Fusilli, Cassava	351	1.8	86	0	3.5	7	0	0	1		57		0815421011913
-Amy's Tortilla Casserole & Black Beans	152	6.3	15.2	6.7	2.2	3.7	2.2	290	4	160b	269		0042272001682
-Reelie Sea Salt cassava chips	467	3.3	73.3	20	0	3.3	8.3	500	3		30		0868706000133
-Simply steam riced cauliflower casserole with green beans	98	2.7	8.9	6.2	2.7	1.8	3.1	250	4	150c 270	112		0190569124757
+Amy's Tortilla Casserole & Black Beans	152	6.3	15.2	6.7	2.2	3.7	2.2	290	4	160b	269		0042272001682	bowl:269
+Reelie Sea Salt cassava chips	467	3.3	73.3	20	0	3.3	8.3	500	3		30		0868706000133	piece:2.3
+Simply steam riced cauliflower casserole with green beans	98	2.7	8.9	6.2	2.7	1.8	3.1	250	4	150c 270	112		0190569124757	cup:112
 Wegmans Organic Cassava flour	357	0	96.4	0	0	7.1	0	0	-				0077890521779
-Yuca Cassava	129	0.5	33.3	0	0	1.1	0	3	-		189		0099336002994
+Yuca Cassava	129	0.5	33.3	0	0	1.1	0	3	-		189		0099336002994	piece:126
 Colman's Beef Casserole	336	8	69	1.4	9	4.9	0.6	3040	4		10		5000147026616
 Colmans Chicken casserole mix	331	5.6	71	2	8	3.5	0.7	4400	4		10		5000147026623
 Yorkshire Provender Creamy Chicken Casserole	65	4.8	4.2	2.9	2.5	1.5	1.6	236	3		200		5056053311070
@@ -123,45 +123,45 @@ Goya Cassava	175	2.9	40.8	0	1	2.9	0	0	1		103		0041331090513
 Otto's Naturals Cassava Flour	344	3.1	87.5	0	0	9.4	0	0	1				0860004946526
 Royal Club Original Cassis	47	0	11.4	0	11.4		0	0	-			1	8715600171921
 Sainsbury's Sausage Casserole	57	3.5	5.7	1.8	2	2.2	1	173	3	500	100		01538205
-Stouffer's Turkey Tetrazzini Casserole	150	6.5	13.2	7.9	2.4	0.6	2.1	274	4	407	340		0013800447906
+Stouffer's Turkey Tetrazzini Casserole	150	6.5	13.2	7.9	2.4	0.6	2.1	274	4	407	340		0013800447906	package:340
 Goya Yuca Cassava	153	1.2	37.6	0	0	2.4	0	14	1		85		0041331090483
 Kiosco Yuca Arepas Cassava Sandwich Thins	225	6.2	41.2	3.5	0.6	3.8	1.9	1250	3		80		0860003010709
-Stouffer's Chicken à La King Casserole	133	6.3	15.2	5.1	1.9	0	1.3	291	4	270 407	158		0013800120083
+Stouffer's Chicken à La King Casserole	133	6.3	15.2	5.1	1.9	0	1.3	291	4	270 407	158		0013800120083	cup:158
 Aldi Sweet potatoe casserole	250	2.1	35	11.4	18.6	2.1	2.9	293	4	296 322 331 341 412 415 440 450 466	170		4099100116977
 Betty Crocker Three cheese casserole potatoes	357	3.6	78.6	1.8	3.6	7.1	0	1750	4	222 270	28		0016000222861
-Earth's Best Chicken Casserole	53	3.5	8	1.3	2.7	1.8	0.1	31	1		113		0023923533141
+Earth's Best Chicken Casserole	53	3.5	8	1.3	2.7	1.8	0.1	31	1		113		0023923533141	pouch:113
 Gourmet Crunch Thai Sweet Chilli Cassava Crisps	75	0.5	15	1.4	3.2		0.1	120	4	160c 330			5060008860056
 Idahoan Scalloped homestyle casserole	150	3	24	5	4	1.4	3	440	4	100 160c 222 415 500	140		0029700012625
 Sainsbury's Beef Casserole with Dumplings	129	7.4	12.6	5	2.2		2.5	344	4	150a 450 500			01190649
-Bettergoods Mexican Style Casserole	138	4.1	13.8	7.8	1.1	1.9	1.7	364			269		0194346207848
-Coconut Cassava Wraps	455	0	54.5	18.2	18.2	9.1	18.2	91	1		11		0850306006639
-Idahoan Loaded baked homestyle casserole	107	2.9	16.4	3.2	2.1	1.4	1.8	479	4	150c 160c 222 330 415 471 500 627 631	28		0029700012700
-Sweet potato casserole	250	2.1	35	11.4	18.6	2.1	2.9	293	4	160a 211 322 330 471	140		0070560939010
+Bettergoods Mexican Style Casserole	138	4.1	13.8	7.8	1.1	1.9	1.7	364			269		0194346207848	bowl:269
+Coconut Cassava Wraps	455	0	54.5	18.2	18.2	9.1	18.2	91	1		11		0850306006639	piece:11
+Idahoan Loaded baked homestyle casserole	107	2.9	16.4	3.2	2.1	1.4	1.8	479	4	150c 160c 222 330 415 471 500 627 631	28		0029700012700	cup:42
+Sweet potato casserole	250	2.1	35	11.4	18.6	2.1	2.9	293	4	160a 211 322 330 471	140		0070560939010	cup:280
 Trader Joe's Vegan enchilada casserole	113	2.2	15.2	4.8	1.7	2.6	1.5	287	-				00710558
 Simply Nature Cassava Chips Sea Salt	500	0	67.9	25	0	0	3.6	321	3		28		4061459350869
 Betty Crocker Au Gratin Casserole Potatoes Family Size	100	1.9	15	3.7	1.9	1.2	2.2	344	-		160		0016000222984
-Glory Foods Sweet potato casserole	135	1.5	32.3	0	20.3	1.5	0	188	4	414	133		0736393203215
+Glory Foods Sweet potato casserole	135	1.5	32.3	0	20.3	1.5	0	188	4	414	133		0736393203215	cup:266
 Moon Rabbit Foods, Premium Cassava Flour	380	0	92.5	0	0	7.5	0	0	1		40		0858687003100
 Mandioca Cassava Congelada 1KG Top Brazil	157	1.3	36.3	0.3	1.7	1.8		14					7061258350838
-Cass clay Sour cream	200	3.3	6.7	16.7	6.7		11.7	67			30		0070422236004
+Cass clay Sour cream	200	3.3	6.7	16.7	6.7		11.7	67			30		0070422236004	tbsp:15
 Casserole Pinto Beans	343	17.1	65.7	1.4	2.9	20	0	0	-		35		0043592101014
-Crave Casserole farcie à la dinde	152	11	13.1	6.4	1.4	0.7	2.1	360	-		283		0057000000820
+Crave Casserole farcie à la dinde	152	11	13.1	6.4	1.4	0.7	2.1	360	-		283		0057000000820	package:283
 Jans jalapeno cassava chips	536	2	64	29	4	7.1	11	72	3		28		0838452005294
 Jovial Elbows, Cassava	351	1.8	86	0	3.5	7			-		57		0815421011944
 Ottos Cassava flour	344	3.1	87.5	0	0	9.4	0	0	-				0866453000062
 Pamela's Organic Cassava Flour	357	0	92.9	0	0	7.1	0	0	-				0093709355526
 Simple Truth Cassava chips sea salt	500	0	67.9	25	3.6		3.6	321	-				0011110088635
-Simple Truth Organic Cassava Flour	375	3.1	87.5	0	6.2	3.1	0	31	-		32		0011110083739
+Simple Truth Organic Cassava Flour	375	3.1	87.5	0	6.2	3.1	0	31	-		32		0011110083739	cup:97
 Blue MENU Bleu Chicken Parmesan Spaghetti Bake Casserole De Spaghettis Poulet Au	128	6.8	15.6	4.4	1.2	0.8	1.4	28	4	100 160c 330 412 415 471	250		0060383067670
 Cassava chips	464	0	75	17.9	3.6	7.1	3.6	321	3		28		0071123001830
-Homestyle hash brown casserole	133	3.7	14.1	7.4	2.2	1.5	3.7	341	4	150c 160a 160e 200 202 270 322 407 410 412 415 450 452 466 621	135		0013120000034
-Allergy Smart Snickerdoodle Cassonelle	500	3.6	64.3	25	32.1	7.1	10.7	214	-		28		0627843907404
+Homestyle hash brown casserole	133	3.7	14.1	7.4	2.2	1.5	3.7	341	4	150c 160a 160e 200 202 270 322 407 410 412 415 450 452 466 621	135		0013120000034	cup:270
+Allergy Smart Snickerdoodle Cassonelle	500	3.6	64.3	25	32.1	7.1	10.7	214	-		28		0627843907404	cookie:14
 Artisan Tropic Cassava Strips With Sea Salt	467	3.3	73.3	20	0	3.3	8.3	500	-				0858551007180
 Cardiom Cassava bread natural	281	1.8	70.2	0	0	2.9	0		-				0834164000022
 Casserole Black beans	343	17.1	62.9	0	2.9	6	0	0	-				0043592201028
 Chiquita Yuca cassava	155	2.7	40.9	0	0.9	3.6	0	0	-				0665072630069
 Goya Cassava bread	353	1.2	87.1	0	2.4		0		-				0041331049634
-Home Chef Cheesy Chicken Broccoli Rice Casserole	152	6.2	15.2	6.9	0.7	0.7	4.1	476	-		145		0840134309262
+Home Chef Cheesy Chicken Broccoli Rice Casserole	152	6.2	15.2	6.9	0.7	0.7	4.1	476	-		145		0840134309262	cup:145
 Idahoan Scalloped Homestyle Cassatile	357	7.1	78.6	3.6	0	7.1	3.6	1357	-				0029700131623
 J.J Cassone of New York	262	9.2	52.3	2.3	1.5	1.5	0	677	-				0072201103262
 Kettle cooked Cassava Chips	500	3.6	71.4	21.4	0	3.6	7.1	125	-				0681170235401
@@ -171,10 +171,10 @@ Marks & Spencer Chicken casserole	72	8.6	7	0.9	1.9	0.5	0.3	320	-				00809757
 Shegraa Cassava Chips Sea Salt	536	3.6	57.1	32.1	7.1	7.1	25	393	-				0850004058305
 TROHPI oh! CHIPS DE YUCA Cassava Chips	429	3.5	63.5	21.2	0	3.5	8.8	282	-		28		0873292002010
 Yucca Cassava	160	2.1	45	0	0		0	40					0085223150466
-Reelie Serrano Cassava Chips	467	3.3	73.3	20	3.3	6.7	8.3	283	-		30		0858551007616
+Reelie Serrano Cassava Chips	467	3.3	73.3	20	3.3	6.7	8.3	283	-		30		0858551007616	chip:2.3
 Cassegrain Légumes & Qinoa à la provençale	99	1.9	8.7	5.7	4.7	2.5	0.8		-		150		0084025148916
-San Cassiano Capuccino Spread	233	0	26.7	11.7	23.3		11.7	133	-		30		8015312774640
-Season’s Choice Green Bean Casserole	110	2	11	6	2	3	2	370	-		100		4061463963659
+San Cassiano Capuccino Spread	233	0	26.7	11.7	23.3		11.7	133	-		30		8015312774640	tbsp:30
+Season’s Choice Green Bean Casserole	110	2	11	6	2	3	2	370	-		100		4061463963659	cup:100
 Anthony's premium cassava flour	333	0	86	0	0		0	0	-				0851031007915
 Barbecue cassava chips	500	0	60.7	21.4	3.6	7.1	10.7	893	-				0660217817282
 Cassone’s 12 Sliced Hero Rolls	273	9.1	54.5	2.3	1.5	1.5	0	500	-				0072356001604
@@ -211,12 +211,12 @@ Pois vert cassés	39	2.2	6.7	0.1	0.1		0	222	-				0066844000576
 Bouchées à la cannelle et au cassis	400	13.3	50	16.7	40	3.3	1.7		-				0826966012709
 Bulacan Grated Cassava	133	0.9	32.7	0	24.8	1.8	0	0	-		113		0774310693084
 Cassava chips regular	500	2.5	67.5	25	2.5	2.5	2.5	800	-				0628011574299
-Casse Noisette Belgian Waffle	300	6	49	9	6	1	5	650	-		100		0778409910014
+Casse Noisette Belgian Waffle	300	6	49	9	6	1	5	650	-		100		0778409910014	gaufre:100
 Casserole de dinde	76	5.1	8.5	2.1	1.7	0.8	0		-			1	0623067161561
 Cassoulet au confit de canard	205	13.5	12	11.5	2.5		4.5	458	-				0877936000189
 Cedar Pois verts cassés	343	22.9	62.9	1.1	8.6	25.7	0.3		-				0062356506360
-Exotic Chili Cassava Chips	500	1.3	70	23.3	3.3	3.3	1.7	300	-		30		0827696610029
-Grace Exotic Cassava Chips	493	1.3	69.3	22.7	2.7	2.7	10.7	360	-		75		0055270973172
+Exotic Chili Cassava Chips	500	1.3	70	23.3	3.3	3.3	1.7	300	-		30		0827696610029	package:150
+Grace Exotic Cassava Chips	493	1.3	69.3	22.7	2.7	2.7	10.7	360	-		75		0055270973172	bag:75
 Kombucha cassis impultion blackcurrant	14	0	3.9	0	3.4		0	0	-				0628451526339
 Pois vert cassé bio	340	25	60	1	8		0		-				0837789231642
 Puzzle casse-tête bonbons en gelée	333	4.8	78.6	0	2.4	0	0		-				0067535451608
@@ -226,21 +226,21 @@ Soupe de pois cassés et fèves	72	3.2	6.4	4	3.2		2.4	260	-				0841161093247
 Compliments Pois jaunes casses	200	11.7	38.3	0.8	1.7		0.2		-		60	1	0055742524901
 M'lord Cassava-Manioc-Yucca	48	0.6	11.4	0	0	0.6		180	-				0055789011822
 3 Chefs Chicken & Vegetable Casserole	126	6.8	22.2	1.4	0.9	2.2	0.3	86	-		325		2100000003600
-Amy's Bowls Gluten Free Mexican Casserole	145	4.8	17.5	6.3	1.5	2.2	2.2	290	-		269		0042212907630
-Au Pied De Cochon Cassoulet	205	12.9	9.5	13.6	0	2.7	4.5	201	-		264		0628678625969
-Boulangerie Casse-Noisette Caramel and Vanilla Flaky Pastries	344	1.6	26.2	26.2	14.8	0	11.5	328	-		61		0778409410002
+Amy's Bowls Gluten Free Mexican Casserole	145	4.8	17.5	6.3	1.5	2.2	2.2	290	-		269		0042212907630	entree:269
+Au Pied De Cochon Cassoulet	205	12.9	9.5	13.6	0	2.7	4.5	201	-		264		0628678625969	cup:264
+Boulangerie Casse-Noisette Caramel and Vanilla Flaky Pastries	344	1.6	26.2	26.2	14.8	0	11.5	328	-		61		0778409410002	flaky:61
 Cascina San Cassiano Pasta Sauce	50	0.8	5.8	2.1	4.2	1.7	0	400	-		120		08015312
-Cass Gateau Carotte	393	3.6	40.5	23.8	27.4	1.2	9.5	381	-		84		0775054020501
-Cassandra Bûche Chocolat Et Fleur De Sel	370	4.1	31.5	26	23.3	1.4	12.3	274	-		73		0775054100999
-Cassandra Loignon Funfetti Cake	398	2.4	49.4	21.7	34.9	0	8.4	325	-		83		0775054020518
-Chef Select Beef Casserole & Dumplings	164	10	15.5	6.5	4.3		2.7	323	-		380		4056489903772
+Cass Gateau Carotte	393	3.6	40.5	23.8	27.4	1.2	9.5	381	-		84		0775054020501	piece:84
+Cassandra Bûche Chocolat Et Fleur De Sel	370	4.1	31.5	26	23.3	1.4	12.3	274	-		73		0775054100999	log:584
+Cassandra Loignon Funfetti Cake	398	2.4	49.4	21.7	34.9	0	8.4	325	-		83		0775054020518	cake:580.4
+Chef Select Beef Casserole & Dumplings	164	10	15.5	6.5	4.3		2.7	323	-		380		4056489903772	meal:380
 Coconut Tree Brand Cooked Cassava	129	2.4	30.6	0	4.7	1.2			-		85		0779139063452
 Don Maiz Cassava Arepa Stuffed With Cheese	325	10	36	16	4.9	1.7	8.5	553	-		100		0842255020101
 Ducs de Montrichard Cassoulet Au Confit De Canard	70	6	5	2.5	1	1	1	220	-				0628069080209
-Exotic Cassava Chips Lemon Chili	500	1.3	70	26.7	3.3	3.3	1.7	217	-		30		0827696610036
-Maison Fayard Cassoulet Au Jarret De Porc	148	10	10.5	7.4	0	4.3	2.6	269	-		420		0848378003762
+Exotic Cassava Chips Lemon Chili	500	1.3	70	26.7	3.3	3.3	1.7	217	-		30		0827696610036	package:150
+Maison Fayard Cassoulet Au Jarret De Porc	148	10	10.5	7.4	0	4.3	2.6	269	-		420		0848378003762	can:840
 Ravi Cassava	153	1.2	37.6	0	0	2.4	0	14	-		85		7441159300307
-Xact Blackcurrant Cassis Fruit Gel	293	0	73.2	0				244	-		41		0040853005104
+Xact Blackcurrant Cassis Fruit Gel	293	0	73.2	0				244	-		41		0040853005104	gel:41
 Gateau casse-Noisette	350	3.8	28.8	25	22.5	1.2	11.2	106	-				0298472620998
 Cassabe	625	31.7	35.8	31.2	20.8	47.5	0	0	-				7811590726354
 Cassava	175	2.9	40.8	0	0	2.9	0	0	-				7441159300314

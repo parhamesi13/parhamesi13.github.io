@@ -1,28 +1,28 @@
 Arz Baklavas Gourmet	404	3.8	55.8	19.2	30.8	1.9	4.8	135	4	330	52		0672373016522
 Baklava	450	5	60	20	30	0	7.5	275	-				0827896001306
 Les Filles Fatoush Baklava	472	5.7	45.3	30.2	24.5	3.8	26.4	75	-		53		0628451870708
-Cedar Pastries Baklava	476	7.1	59.5	23.8	31	2.4	7.1	262	3		42		0854282008373
-Trader Joes Baklava	400	6.7	45	21.7	21.7	5	3.8	267	-		120		00772495
-Waitrose Baklava Selection	484	5.6	53.1	27.4	26.5	1.7	3.9	122	-		17		5063210059348
-Mediterranean Baklava Baklava	526	7.9	55.3	28.9	18.4	2.6	14.9	105	-		38		0850040419832
+Cedar Pastries Baklava	476	7.1	59.5	23.8	31	2.4	7.1	262	3		42		0854282008373	piece:21
+Trader Joes Baklava	400	6.7	45	21.7	21.7	5	3.8	267	-		120		00772495	piece:15
+Waitrose Baklava Selection	484	5.6	53.1	27.4	26.5	1.7	3.9	122	-		17		5063210059348	piece:17
+Mediterranean Baklava Baklava	526	7.9	55.3	28.9	18.4	2.6	14.9	105	-		38		0850040419832	piece:19
 Byblos Bakery Mediterranean Style Baklava	467	6.7	40	30	20	3.3	10	267	4	202 281	30		0067603501136
-Trader Joe's Pistachio Baklava	158	1.8	15.8	9.6	12.3	0.9	5.3	26	3		114		00817653
-Athena Sweet Athena Baklava	350	5	75	5	40	7.5	0	100	4	330	20		5200368003520
+Trader Joe's Pistachio Baklava	158	1.8	15.8	9.6	12.3	0.9	5.3	26	3		114		00817653	slice:114
+Athena Sweet Athena Baklava	350	5	75	5	40	7.5	0	100	4	330	20		5200368003520	piece:20
 Marketside Baklava	500	7.9	55.3	26.3	21.1	2.6	13.2	79	4	322			0681131395830
-Sam's Club Baklava With Honey	472	8.3	61.1	22.2	30.6	2.8	11	83	4		36		0850028291504
+Sam's Club Baklava With Honey	472	8.3	61.1	22.2	30.6	2.8	11	83	4		36		0850028291504	pc:18
 Baklava Made Better America Mediterranean Baklava	533	6.7	56.7	30	20	3.3	15	100	4				0850028291405
-Unite Baklava Flavored Protein Bar	400	22.2	42.2	17.8	17.8	8.9	2.2	189	4		45		0858872007692
+Unite Baklava Flavored Protein Bar	400	22.2	42.2	17.8	17.8	8.9	2.2	189	4		45		0858872007692	bar:45
 Haig's Delicacies Walnut Baklava	294	4.7	30.6	17.6	14.1	2.4	5.9	168			85		0708756440230
-Aldi Assorted Baklava	425	5	62.5	20	25	2.5		175	-		40		4069366109037
-Cerez Pazari Traditional Mix Baklava	433	6.7	80	8.3	26.7	3.3	0	117	-		30		8699413721736
+Aldi Assorted Baklava	425	5	62.5	20	25	2.5		175	-		40		4069366109037	piece:20
+Cerez Pazari Traditional Mix Baklava	433	6.7	80	8.3	26.7	3.3	0	117	-		30		8699413721736	piece:10
 Classic baklawa selection	473	5.4	45.8	30.3	23	1.8	4.1	196	-				5022824044935
 Pistachio baklava	140	2	21	5	7	1	1.5	45	-				7239054692692
 Baklava gold	407	10	74	7	36	4	2	0	-				5200368003032
 The Greek Baklava	429	5.7	71.4	11.4	40	2.9	4.3	86	-				5200368006316
 Regal Baklava	470	6	51	30	24	0	13	300	4	160a 330			5027738020204
 1001 Delights Baklava With Sour Cherries And Walnuts	419	3.4	66	14.9	32	3.5	6.9	118	4	202 282 330 920	100		4056489611295
-Gelato Bros Pistachio Baklawa	267	4.3	26.7	15.7	21.7	5	7.7	0	4		60	1	5065014509111
-Taouk Baklavas érable	440	8	72	12	40	0	4	140	-		25		0851299002103
+Gelato Bros Pistachio Baklawa	267	4.3	26.7	15.7	21.7	5	7.7	0	4		60	1	5065014509111	choco:60
+Taouk Baklavas érable	440	8	72	12	40	0	4	140	-		25		0851299002103	piece:25
 Baklava Traditionnel	320	8	44	14	16		2	200	-				0827578001037
 Baklava pistachio sticks	330	14	55	11.3	55		11.3	0	-				5200131391472
 Baklavas à l'érable	440	8	72	12	40		4	140	-				00881820
@@ -32,16 +32,16 @@ Baklawa aux noix	450	5	60	20	30	0	7.5	275	-				0827896001207
 Dina Classic Baklawa Selection	444	6.1	39	30	17	0	3.6	146	-		100		5022824044096
 Lidl Deluxe Chocolate Baklava	520	7	51	31.5		2.5		80	-		20		4056489756064
 Traditional baklava	320	8	36	18	12	0	4	160	-				0827578001020
-Adonis Baklavas	521	8.3	45.8	33.3	27.1	2.1	14.6	125	-		48		0628069900965
-Byblos Baklava	424	6.1	45.5	24.2	24.2	3	7.6	61	-		33		0067603501143
-Costco Baklava Mediteranee	469	6.2	62.5	18.8	21.9	3.1	12.5	359	-		32		0850070120845
+Adonis Baklavas	521	8.3	45.8	33.3	27.1	2.1	14.6	125	-		48		0628069900965	piece:24
+Byblos Baklava	424	6.1	45.5	24.2	24.2	3	7.6	61	-		33		0067603501143	piece:33
+Costco Baklava Mediteranee	469	6.2	62.5	18.8	21.9	3.1	12.5	359	-		32		0850070120845	assorted piece:16
 Dina Baklava	500	6.4	52.5	29.5	26.8		10.7	300	-				5022824045086
 Eridanous (Greek Style) Mini Baklava	402	7.4	78.1	6.4	28.1	1.4	2.7	140	-		68		4335619097391
-Habibi Dubai Chocolate Baklava And Pistachio Chocolate Bar	550	10	55	32.5	32.5	5	17.5	138	-		40		0628774436056
-Jasmine Foods Assorted Baklava	472	10.3	58.6	24.1	27.6	3.4	6.9	148	-		29		0690813000498
-Noisettine Baklava	393	7.1	46.4	21.4	21.4	0	3.6	214	-		28		0774022172501
-Saadeddin Assorted Baklava	500	5.3	50	28.9	21.1	2.6	10.5	66	-		38		6285035006546
-Samaya Delights Cinnamon Baklava	517	6.7	43.3	35	18.3	1.7	2.5	142	-		60		0627843344858
+Habibi Dubai Chocolate Baklava And Pistachio Chocolate Bar	550	10	55	32.5	32.5	5	17.5	138	-		40		0628774436056	package:200
+Jasmine Foods Assorted Baklava	472	10.3	58.6	24.1	27.6	3.4	6.9	148	-		29		0690813000498	piece:29
+Noisettine Baklava	393	7.1	46.4	21.4	21.4	0	3.6	214	-		28		0774022172501	piece:28
+Saadeddin Assorted Baklava	500	5.3	50	28.9	21.1	2.6	10.5	66	-		38		6285035006546	morceaux:12.7
+Samaya Delights Cinnamon Baklava	517	6.7	43.3	35	18.3	1.7	2.5	142	-		60		0627843344858	piece:15
 Assorted Baklawa	500	5.3	50	28.9	21.1	2.6	10.5	66	-				6285035010840
 Baklavas	371	5.7	71.4	7.1	37.1	0	2.6	86	-				92250581000499
 Baklavas au caramel salé	440	8	72	12	40	0	4	140	-				0851299003605

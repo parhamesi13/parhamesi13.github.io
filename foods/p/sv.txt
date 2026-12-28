@@ -4,8 +4,8 @@ D'Aucy 2x130g Pois Chiches Sv	116	6.9	15	2.1	0.6	4.8	0.3	204	3				3017800501108
 President Svježi zrnati sir s vlascem	96	11	3	4.5	3		2.9	236	-		200		3850355005307
 I Love ECO Svensk Ekologisk Nöt	140	21	0	6.9	0		3.2	80					2319136812387
 Svennes Extra Mild Kaviar	435	6.9	16	38	13		2.7	2600	3	211			7350126084792
-svm Marketing Sweet Potatoes	86	1.5	20	0	3.8	3.1	0	55	-		130		0855801003015
-Svenhard's Muffins	380	5.6	47.9	19.7	25.4	1.4	4.2	352	4	1520 330 471 500 520 541 570	71		0071166777433
+svm Marketing Sweet Potatoes	86	1.5	20	0	3.8	3.1	0	55	-		130		0855801003015	med:130
+Svenhard's Muffins	380	5.6	47.9	19.7	25.4	1.4	4.2	352	4	1520 330 471 500 520 541 570	71		0071166777433	muffin:142
 SvalyA	320	28	0	24	0	0	16	640	-				4770337046441
 Svansø Cremet Bearnaise Sauce	345	1.6	5.3	36	3.1		2.6	629	-				5701116017948
 Kedainiu Konservai Konservuoti Svoguneliai	78	1	17	0.5	14				-		100		4770583215240
@@ -14,7 +14,7 @@ Svenhard's Raisin Snails	439	5.3	56.1	21.1	35.1	3.5	10.5	351	-				0072220150292
 Albert Tvarohová svačinka Slaný karamel	102	8	9	3.9	5.1		2.4	100	-		125		8590421082430
 Hamé Svačinka	167	8.1	1.3	14.3	0.5		4.7	630	-		100		8594001694051
 Matriket Svenskt Skivat Stekfläsk	354	11.9	0	34	0	0	14.5		-				4056489769958
-Svalya Lithuanian Cheese	360	24	0	28	0	0	20	640	-		25		4770337049053
+Svalya Lithuanian Cheese	360	24	0	28	0	0	20	640	-		25		4770337049053	sfice:25
 Zavisines Marinuoti Raudonieji Svogunai	44	0.5	9.7	0					-		100		4779044290369
 Svarte Bønner (Anglemark)	101	8	13	0.8	0.3	5	0.1	0	-				7340191181588
 Sveltesse Chinoise	24	1.1	4.2	0.2	0.7	0.8	0.1	300	-		60		3033710021291
@@ -22,13 +22,13 @@ Supervalu SV Special Flakes	377	7.3	83.3	1.7	12	2.3	0.3	210	-		30		5099839362088
 Supervalu SV Squeezy Light Mayonaise 425ml	288	0.8	7.4	28	3	0.5	2.4	752	4	202	15		5099839357787
 SuperValu SV NFC Orange juice Smooth	43	0.6	10	0.5	10		0.1	0	-				5099839257001
 Svalya Curd “Svalia”	160	16	3.5	9	2.9		6.2	40	-				4770275047746
-Svalya Cheese Slice	360	24	0	28	0	0	20	640	-		25		4770337049381
+Svalya Cheese Slice	360	24	0	28	0	0	20	640	-		25		4770337049381	tranche:25
 Nostrano Calabrese Sv	367	26.7	3.3	26.7	3.3	0	0	1800	-		30		0255402002286
 Svalya Cheese CLASSIC	320	28	0	24	0	0	18	640	-		25		4770337049428
-Svalya Condensed milk quark bar in belgian chocolate	350	12.5	25	21	25		12.5		-		40		4770265220791
-Svalya Quark BAR Strawberry	325	12.5	25	20	25		12.5		-		40		4770265220807
+Svalya Condensed milk quark bar in belgian chocolate	350	12.5	25	21	25		12.5		-		40		4770265220791	bar:40
+Svalya Quark BAR Strawberry	325	12.5	25	20	25		12.5		-		40		4770265220807	bar:40
 Svalya Quark Bar - Chocolate	375	12.5	32.5	22.5	30				-		40		4770265220814
-Svenska LantChips Rosemary Artisan Potato Chips	349	4.7	39.5	20.9	0	2.3	2.3	791	-		43		0850070777025
+Svenska LantChips Rosemary Artisan Potato Chips	349	4.7	39.5	20.9	0	2.3	2.3	791	-		43		0850070777025	package:43
 Filet de thon pale svec chili thaïlandais	145	29.1	0	2.7	0	0	1.8	358	-				0813958009557
 Nutri Svelte	400	21.5	50.8	12.3	27.7	3.1	6.2	400	-				0055989130583
 Proti Svelte	404	34	48.9	8.5	29.8	2.1	5.3	447	-				0055989024707

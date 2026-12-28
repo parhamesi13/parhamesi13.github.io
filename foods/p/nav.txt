@@ -3,7 +3,7 @@ Petit Navire Filets de maquereaux nature	206	20	0	14	0	0	3.6	360	3		95		30190890
 Petit Navire Filets de maquereaux vin blanc & aromates	155	13	0.8	11	0.6	0.3	3	400	3				3019081241216
 Petit Navire Filets maquereaux moutarde à l'ancienne	148	14	1.1	9.6	0.3	0.3	1.6	360	4	412 415	169		3019081241193
 Petit Navire Filets de maquereaux	154	13	0.8	11	0	0	3	320	4	412			3019081241230
-Navitas Organics Organic Cacao Powder	417	33.3	50	8.7	0	0	0	0	1		6		0858847000871
+Navitas Organics Organic Cacao Powder	417	33.3	50	8.7	0	0	0	0	1		6		0858847000871	tbsp:6
 Petit Navire Thon entier au nature	109	25	0	1	0	0	0.5	400	3				3019081239626
 Petit Navire Thon entier au naturel albacore	109	25	0	1	0	0	0.5	400	3				3019081239862
 Petit Navire Rilettes de thon	275	17	1.5	22	0.4	1.5	1.8	360	4				3019089042228
@@ -15,7 +15,7 @@ Petit navire Salade à la mexicaine	114	9.5	14.1	3.2	2.3	4.5	0.2	336	3		220		301
 Petit Navire Thon entier au naturel cuisson vapeur	114	26.4	0	0.9	0	0	0.3	400	3				3019080063505
 Navitas Power Snack	400	10	60	15							20		0811961021993
 Simple Navy Beans	72	5.6	14.4	0.4	0	4.8	0	104	-		125	1	0060383674106
-Navitas Organics Organic Power Snacks	400	10	60	15	35	15	2.5	150	4		20		0858847000239
+Navitas Organics Organic Power Snacks	400	10	60	15	35	15	2.5	150	4		20		0858847000239	piece:10
 Petit Navire Filets de maquereaux blancs moutarde à l'ancienne	149	14	1.1	9.7	0.3		1.6	360	4	412 415			3019081241209
 Petit Navire Rillettes de thon aux olives vertes	265	17	1.5	21	0.4	0.9	1.7	360	4				3019089042235
 Petit Navire Filets de maquereau sauce escabèche	197	11	2.1	16	1	2	2.9	1200			169		3019089044505
@@ -29,12 +29,12 @@ Petit Navire Thon Au Naturel	109	25	0	1	0	0	0.5	400	3				3019081240820
 Petit Navire Tartinades de thon, tomates séchées et thym	152	14	6	7.7	3.5	0.4	0.9	400	4	412 415			3019081238391
 Petit navire Emietté de Thon le mariné Citron & Thym	226	25	0	14	0	0	2.1	400	4	412			3019081235604
 Cedar Navy beans	100	7	19	0.5	0	6	0	90	-		125	1	0062356542528
-Petit Navire Au Coeur de la région Piémontaise	143	6.8	6.4	10	0.8	1	0.9	322	4	161b 224 412	220		3019080021536
+Petit Navire Au Coeur de la région Piémontaise	143	6.8	6.4	10	0.8	1	0.9	322	4	161b 224 412	220		3019080021536	unite:220
 Petit navire Thon entier à l'huile de tournesol	217	25	0	13	0	0	1.4	400	3				3019081236090
-Petit Navire Super Salade Boulgour, Tuna, Gentiles And Basil	194	10	12	11	1.2	3.7	1.3	400	4	412	100		3019089045151
-Navitas Cacao powder	453	26.7	53.3	10	0	33.3	6.7	0	1		15		0811961020910
+Petit Navire Super Salade Boulgour, Tuna, Gentiles And Basil	194	10	12	11	1.2	3.7	1.3	400	4	412	100		3019089045151	g pour:1
+Navitas Cacao powder	453	26.7	53.3	10	0	33.3	6.7	0	1		15		0811961020910	tbsp:6
 Navitas Organics Superfood+ Trail Mix	467	13.3	53.3	23.3	33.3	13.3	6.7	50	1		30		0811961023591
-Petit Navire Effilochés De Thon	207	27	0	11	0		1.7	393			130		3019089045632
+Petit Navire Effilochés De Thon	207	27	0	11	0		1.7	393			130		3019089045632	pack:130
 Petit Navire Thon entier à l'huile d'olive vierge extra	181	27	0	8.1	0	0	1.2	400	3		160		3019081240905
 Petit Navire Salade de thon, boulgour, pois chiches, poivrons, herbes de Provence	154	10	11	7.1	1.2	2.8	0.8	393			220		3019089045168
 Petit Navire Donini Collezione Le thon blanc au naturel germon	122	25	0	2.4	0	0	0.7	360	3		140		3019080057016
@@ -48,7 +48,7 @@ Petit Navire Thon entier filet d’huile d’olive	180	28	0	7.6	0	0	1.2	360	3			
 Petit Navire Foie de morue nature	433	6.7	3.3	43.3	0	0	5	300	3		60		5000171056115
 Great Value Navy Beans	72	4.8	14.4	0.4	0	4	0	88	3		125	1	0681131861526
 Sunkist Navel Oranges	46	0.8	8	0.2	7.6	2.7	0	2	1				0605049395478
-Compliments Navy beans dry	343	22.9	60	1.4	2.9	14.3	0	0	-		35		0055742502770
+Compliments Navy beans dry	343	22.9	60	1.4	2.9	14.3	0	0	-		35		0055742502770	cup:140
 Clic Small White Navy Beans	80	6.4	16	0.4	0.8	5.6	0.2	100	-		125	1	0058504779045
 Lifesmart Organic Navy Beans	104	8	21.6	0	0	5.6	0	100	-		125	1	0059749989640
 Navratan Kurma	80	2.7	4	6	3.3	2.7	1.3	393	-				8901042956206
@@ -57,47 +57,47 @@ Navitas Organics Organic Chia Seeds	533	16.7	36.7	33.3	0	30	3.3	0	1		30		0858847
 Carrefour Espárragos blancos de Navarra	14	1.3	1.8	0	1	1	0	360	3	330			8431876106459
 Bush's Best Navy Beans	77	4.6	13.1	0	0.6	4.2		0	4		130		0039400017745
 Navitas Organics Goji berries	357	14.3	75	0	46.4	10.7	0	268	1		28		0858847000710
-Navitas Organics Blueberry Hemp Bites	400	15	60	12.5	35	15	0	100	4		20		0858847000109
-Navy Exchange Service Command North Star, Trail Mix, Sweet & Salty Caramel	545	12.1	45.5	36.4	24.2	6.1	12.1	409	4	322	33		0080948630644
+Navitas Organics Blueberry Hemp Bites	400	15	60	12.5	35	15	0	100	4		20		0858847000109	piece:10
+Navy Exchange Service Command North Star, Trail Mix, Sweet & Salty Caramel	545	12.1	45.5	36.4	24.2	6.1	12.1	409	4	322	33		0080948630644	cup:132
 Navitas organics maca powder bag	400	20	80	0	40		0	0	-				0858847000512
-Navitas Superfood+ greens blend	167	16.7	33.3	0	0	16.7		83			6		0811961022501
-Kings River Navels Premium Oranges	49	1	13.6	0	8.7	1.9		10	-		206		0791928110000
+Navitas Superfood+ greens blend	167	16.7	33.3	0	0	16.7		83			6		0811961022501	tsp:3
+Kings River Navels Premium Oranges	49	1	13.6	0	8.7	1.9		10	-		206		0791928110000	fruit:206
 Lidl Navarre Sucralose tablets	349	2	85.1	0.5	85.1		0.1	44	4	466 955			4056489210160
-Navitas Organic goji powder	389	0	88.9	0	22.2	0	0	56	1		9		0858847000635
+Navitas Organic goji powder	389	0	88.9	0	22.2	0	0	56	1		9		0858847000635	tbsp:9
 Goya Premium Navy Beans	97	6.5	16.1	0.4	0.8	4	0	274	3				0041331124584
-Navitas Organics Cacao nibs	667	0	33.3	50							3		0858847000697
-Eden Organic Navy Beans	77	5.4	14.6	0	0.8	4.6		323	1		130		0024182002553
-Navitas Organic Cacao Wafers	615	7.7	46.2	38.5	38.5	7.7	26.9	77	3		13		0811961023362
-Navitas Organics Organic Hemp Seeds	600	33.3	6.7	53.3	0	6.7	3.3	0	1		30		0858847000147
+Navitas Organics Cacao nibs	667	0	33.3	50							3		0858847000697	tsp:3
+Eden Organic Navy Beans	77	5.4	14.6	0	0.8	4.6		323	1		130		0024182002553	cup:108.3
+Navitas Organic Cacao Wafers	615	7.7	46.2	38.5	38.5	7.7	26.9	77	3		13		0811961023362	wafer:1.6
+Navitas Organics Organic Hemp Seeds	600	33.3	6.7	53.3	0	6.7	3.3	0	1		30		0858847000147	tbsp:10
 Navitas Coffee cacao power snacks	450	10	50	25	30	5	5	0	3		20		0811961020057
-Navitas Organic Goji Berries	367	13.3	76.7	0	43.3	13.3	0	533	1		30		0811961023560
-Navitas Organic pomegranate powder	400	0	100	0	20	0	0	0	1		5		0858847000246
-365 Everyday Value Organic navy beans	77	5.4	13.8	0	0.8	3.8	0	85	3		130		0099482452773
-Faribault White navy beans	85	5.4	15.4	0	0.8	4.6	0	354	4	385	130		0072273388079
+Navitas Organic Goji Berries	367	13.3	76.7	0	43.3	13.3	0	533	1		30		0811961023560	tbsp:10
+Navitas Organic pomegranate powder	400	0	100	0	20	0	0	0	1		5		0858847000246	tsp:2.5
+365 Everyday Value Organic navy beans	77	5.4	13.8	0	0.8	3.8	0	85	3		130		0099482452773	cup:260
+Faribault White navy beans	85	5.4	15.4	0	0.8	4.6	0	354	4	385	130		0072273388079	cup:260
 Great Value Dry Navy Beans	286	22.9	60	1.4	2.9	14.3	0	0					0078742364797
-Harris teeter Navy beans	85	5.4	15.4	0	0.8	5.4		315	3		130		0072036411136
-Navitas Naturals Organic Cacao Sweet Nibs	625	0	50	37.5	25	17.9	25	0			4		0858847000321
-Navitas Organics Hemp Protein Powder	400	43.3	36.7	10	3.3	23.3	0	0			30		0858847000420
+Harris teeter Navy beans	85	5.4	15.4	0	0.8	5.4		315	3		130		0072036411136	cup:260
+Navitas Naturals Organic Cacao Sweet Nibs	625	0	50	37.5	25	17.9	25	0			4		0858847000321	tsp:4
+Navitas Organics Hemp Protein Powder	400	43.3	36.7	10	3.3	23.3	0	0			30		0858847000420	tbsp:7.5
 Navitas Organics Organic Mulberry Berries	367	3.3	83.3	3.3	70	6.7	0	0	1		30		0858847000888
 S&W Low sodium white navy beans	85	5.4	15.4	0		4.6		108	4	385	130		0072273453821
 Goikoa Chorizo de Navarra picante	499	25	1	44	0.7		17	1280	3	250 252 392			5010292922350
-Navitas Organics Organic Raw Maca Powder	400	20	80	0	40	20	0	0	1		5		0858847000505
-Bear creek country kitchens, navy bean soup mix	342	13.2	68.4	2.6	5.3	13.2	0	2474	4	160b 627	38		0760263000284
+Navitas Organics Organic Raw Maca Powder	400	20	80	0	40	20	0	0	1		5		0858847000505	tsp:5
+Bear creek country kitchens, navy bean soup mix	342	13.2	68.4	2.6	5.3	13.2	0	2474	4	160b 627	38		0760263000284	cup:152
 Navitas Naturals Golden berries andean superfruit	286	7.1	60.7	0	32.1	10.7	0	89	1		28		0858847000895
 Sunkist Growers California Navel Oranges	52	0.7	12.3	0	9.1	1.9	0	0			154		0041497071074
-Trappey's, navy beans, slab bacon, slab bacon	85	6.2	13.8	0.8	0	3.9		369	3	250	130		0070320801151
+Trappey's, navy beans, slab bacon, slab bacon	85	6.2	13.8	0.8	0	3.9		369	3	250	130		0070320801151	cup:260
 Haldiram's Navrattan	543	17.1	45.7	31.4	2.9	14.3	8.6	1171	-				8904063230126
 Navitas Organic Super food and adaptogen blend	333	0	83.3	0	16.7			167			100		0811961022389
 Navitas Organic matcha latte	444	0	66.7	22.2	33.3	22.2	22.2	722	-				0811961022945
 Navitas Organic power snacks	400	10	65	12.5	40		2.5	150	-				0811961021047
 Kroger Dry Navy Beans	343	22.9	60	1.4	2.9	14.3			-		35		0011110896681
-Navel oranges	52	0.7	12.3	0	9.1	1.9	0	0			154		0688267000881
+Navel oranges	52	0.7	12.3	0	9.1	1.9	0	0			154		0688267000881	medium orange:154
 El Navarrico Cooked Chickpeas	93	3.9	12	2.2			1.4		-				8413239156011
 Navitas Marine Minerals superfood sea veggie blend	250	0	50	0	0	0	0	3000	-				0811961023317
 Navitas Superfood+ Berry Blend	400	20	80	0	40	20	0	400	-				0811961022518
 Navy beans	1	0.1	0.3	0	0	0.2	0	110	-				0072579002150
-Happy Food Small naval orange	50	0.6	11.7	0	9.1	1.9		0	-		154		0033383119915
-Summer Citrus Navel Oranges	52	0.6	12.3	0	9.1	1.9			-		154		0033383146218
+Happy Food Small naval orange	50	0.6	11.7	0	9.1	1.9		0	-		154		0033383119915	medium:154
+Summer Citrus Navel Oranges	52	0.6	12.3	0	9.1	1.9			-		154		0033383146218	orange:154
 Sun Pacific Navel Oranges	50	0.7	12.9	0	8.6	2.1			-		140		0014668140022
 Goikoa Chorizo De Navarra	499	25	1	44	0.7	0.4	17		3	251 252 392	100		5010292966682
 Sun Pacific Oranges Fancy Navel	46	0.8	8	0.2	7.6	2.7	0	2					17124609
@@ -106,7 +106,7 @@ Bikaji Sub-Kuch Navratna Mix	515	17.9	39.3	28.6	0	7.1	7.1	982	-				8906005500892
 Everland Organic Navy Beans	120	8	21.6	0.4	0	5.6	0.1	100	-		125	1	0059443805055
 Sainsbury's Chorizo De Navarra	519	24.5	0.8	46	0.8	2	17.4	1212	-		100		5063334025151
 Chorizo a la navarre	400	24	4	32	0	0	10	1600	-				0069401004895
-Délices De Sabah’s Turnips / Navels	30	0.3	6.1	0	3	0	0	6788	-		33		0834125000078
+Délices De Sabah’s Turnips / Navels	30	0.3	6.1	0	3	0	0	6788	-		33		0834125000078	pc:11
 Farm Boy Navy Beans	340	22	61	1.5	4	15	0.2	5	-		100		0808912010021
 Irrésistibles Navy beans	120	8	21.6	0.4	0		0	100	-				0059749956536
 Morrisons Air dried insmoked navon	228	25	1	13.7	0.7	0.5	5.3	1116	-				5010525222691
@@ -116,11 +116,11 @@ Longos White Navy Beans	343	22.9	60	1.4	2.9	14.3	0	0	-		35		0772468044420
 Navino Organic Cranberries Sweetened	325	1.2	82.5	1.2		7.5			-		40		0814458001287
 Compliments White Navy Beans	343	22.9	60	1.4	2.9	17.1	0		-		35		0025742502763
 Daisy Farms Navy Beans	115	7.7	20.8	0.4	0	5.4	0	108	-		130		0057690000483
-Dan-D Pak Small White Navy Beans	340	22	60	2	4	14	0	0	-		50		0770795006081
+Dan-D Pak Small White Navy Beans	340	22	60	2	4	14	0	0	-		50		0770795006081	cup:200
 Dunya Harvest Navy Beans	120	8	21.6	0.4	0	5.6	0.1	100	-		125	1	0066844508201
-Navino Premium Pistachio Delight Bites	400	4.4	80	8	68.9	2.2	4.4	2	-		45		0814458002253
+Navino Premium Pistachio Delight Bites	400	4.4	80	8	68.9	2.2	4.4	2	-		45		0814458002253	piece:22.5
 Only Goodness Navy Beans	72	4.8	14.4	0.4	0	4.8	0	144	-		125	1	0062639369842
-Sunny Farm Navy Beans	115	6.9	20.8	0.4	0	5.4	0	100	-		130		0057690303065
+Sunny Farm Navy Beans	115	6.9	20.8	0.4	0	5.4	0	100	-		130		0057690303065	cup:260
 Fettuccines de carottes et de navet	73	0.9	8.2	4.5	4.5	1.8	1.8	282	-				0067499950704
 Fèves blanches Navy biologiques	343	22.9	61.4	1.4	4.3	24.3	0.1		-				0067486062007
 Navratan Korma	179	2.9	10.7	12.9	1.4	1.4	3.6	407	-				0839451000464

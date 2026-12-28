@@ -4,10 +4,10 @@ Lay's Chips de pomme de terre paysanne goût nature	516	6.2	54	30	0.5	3.9	2.2	52
 Lay's Recette paysanne nature	514	6.2	54	30	0.5	3.9	3.6	520	3		30		3168930009993
 Paysan Breton Madame Loïk Paysan Breton - Le Fromage Fouetté Madame Loïk - Echalote Ciboul	242	5.5	3.2	23	2.9	0	17	480	3				3236240070405
 Paysan breton Fromage fouetté Madame Loïk	252	5.9	3	24	3	0	17	440	3				3412290070088
-Kûhne Cornichons aigres-doux Recette Paysanne	30	0.9	4.9	0.2	4.7	0.5	0.1	640	4		30		40122274
+Kûhne Cornichons aigres-doux Recette Paysanne	30	0.9	4.9	0.2	4.7	0.5	0.1	640	4		30		40122274	pickle:30
 Lay's Chips de pommes de terre paysanne goût nature	514	6.2	54	30	0.5	3.9	3.2	520	3		30		3168930168195
 Paysan Breton Beurre Doux	744	0.8	0.6	82	0.6	0	60	20	2		100		3412290015980
-Paysan Cretons de de veau	145	14.5	3.6	8.2	0	0	2.7	582	-		55		0775225552305
+Paysan Cretons de de veau	145	14.5	3.6	8.2	0	0	2.7	582	-		55		0775225552305	tbsp:18.3
 Pois cassés à la paysanne Bio - 300 g - Jardin Bio	82	4.8	12	1	1	3	0.3	272	3		100		3760020508562
 Paysan Breton - Beurre moulé demi-sel	726	0.8	0.6	80	0.6	0	57	800	2				3412290015997
 Paysan Breton Lait Ribot	58	3.3	4	3.2	4	0	2.3	40	1			1	3218930156002
@@ -27,7 +27,7 @@ Paysan Breton - 12 Crêpes	356	8	60	9	29	1.6	5.5	720	4		31		3218930313023
 Marque Repère Chips paysannes nature	530	6.1	52	32	0.5	4.8	2.6	440	3		25		3564700527320
 Paysan Breton Beurre aux cristaux de sel de Guérande	726	0.8	0.6	80	0.6	0	57	1040	2				3412290016185
 Paysan Breton Cream Cheese	252	5.9	3	24	3	0	17	440	3				3236240070313
-Paysan Cooked Ham Old Fashioned	91	16.4	1.8	1.8	1.8	0	0.7	1182	-		55		0068104035199
+Paysan Cooked Ham Old Fashioned	91	16.4	1.8	1.8	1.8	0	0.7	1182	-		55		0068104035199	slice:11
 Paysan Homestyle Cretons	255	18.2	3.6	18.2	0	0	1.8	655	-		55		0064515910025
 Pain paysan blanc	245	7.5	47.2	2.8	3.8	1.9	0.4	415	-				0627771200608
 Cancoillotte IGP - Pays Gourmand	155	14	0.5	11	0.5	0	7.7	640	3	331	50		26065571
@@ -37,8 +37,8 @@ Bouton d'or Chips Paysanne Nature	532	6.3	55	31	0.4	3.8	2.6	440	3		100		32503928
 Paysan Breton L'Emmental Français	377	27	2	29	2	0	20	280	3				3412290023800
 Lay's Paysanne saveur fromage du Jura et poivre noir	507	6.5	55	28	2.2	4	3	480	4		30		3168930167891
 Paysan Breton Le fromage blanc Nature	113	7.1	4.1	7.5	4.1		5.3	40	1				3412290032482
-The Hershey PAYDAY Peanut Caramel Bar	481	11.5	55.8	25	42.3	3.8	4.8	221	4	407 471	52		0010700807229
-Chocolatey Payday King Size Salted Peanut Caramel Bar	483	6.9	58.6	27.6	51.7	1.7	10.3	155	4	322 407 471	29		0010700858559
+The Hershey PAYDAY Peanut Caramel Bar	481	11.5	55.8	25	42.3	3.8	4.8	221	4	407 471	52		0010700807229	bar:52
+Chocolatey Payday King Size Salted Peanut Caramel Bar	483	6.9	58.6	27.6	51.7	1.7	10.3	155	4	322 407 471	29		0010700858559	pack:87.1
 Pays Gourmand Ratatouille	33	1.1	6.4	0.6	3.6	1.8	0.1	320	-				4070757130073
 Pain Paysan Buurebrot	248	6.5	47.3	3.6	1.2	4.7	1.3		-				7627537726819
 Lay's Recette paysanne nature 6 x 27,5 g	514	6.2	54	30	0.5	3.9	3.6	520	3		28		3168930008002
@@ -46,14 +46,14 @@ Paysan Cretonnade de veau	171	11.4	2.9	10	0	0	4.3	600	-		35		0775225552039
 Paysan Old Fashioned Cretons	218	14.5	3.6	16.4	0	0	3.6	455					0775225552145
 Paysan Jambon fumé foret noire	91	16.4	1.8	1.8	0	0	0.7	964	-				0775225035150
 Paydan Smoked Ham	91	16.4	1.8	1.8	1.8	0	0.7	1127	-		55		0068104035175
-Paysan Original Cooked Turkey Breast	91	14.5	1.8	2.7	1.8	0	0.9	891	-		55		0068104035045
+Paysan Original Cooked Turkey Breast	91	14.5	1.8	2.7	1.8	0	0.9	891	-		55		0068104035045	slice:11
 Paysan Smoked Ham Black Forest	91	16	2	4	2		1	940	-				0068104030491
 Hershey Payday Snack Size	450	12.5	55	25	42.5	5	5	225	4	471			0010700859105
 Mini paleta payaso	360	4	68	10	56	0	0	40					0074323078879
-Payday Peanut Caramel Bar	475	12.5	52.5	27.5	40	5	5	212	-		40		0010700808769
-Hershey's Payday, 1.85 oz	481	11.5	55.8	25	42.3				4	407 471	52		0010700808806
-Ricolino Mini Paleta Payaso	360	4	68	10	56	0	10	40	4	129 133 202 322 330 331 420 428 440	25		0757528000325
-Ricolino Paleta Payaso	378	2.2	68.9	11.1	53.3	2.2	8.9	45	4	129 133 202 322 330 331 420 428 440	45		0074323097504
+Payday Peanut Caramel Bar	475	12.5	52.5	27.5	40	5	5	212	-		40		0010700808769	package:20
+Hershey's Payday, 1.85 oz	481	11.5	55.8	25	42.3				4	407 471	52		0010700808806	bar:52
+Ricolino Mini Paleta Payaso	360	4	68	10	56	0	10	40	4	129 133 202 322 330 331 420 428 440	25		0757528000325	piece:25
+Ricolino Paleta Payaso	378	2.2	68.9	11.1	53.3	2.2	8.9	45	4	129 133 202 322 330 331 420 428 440	45		0074323097504	pieces:45
 Ricolino Paleta payaso marshmallow and chocolate flavor	378	2.2	68.9	11.1	53.3		10	44	-				0074323008517
 Semia Payasam Mix	400	4	88	4	64	4	2	0	-				8906014085724
 Payday	462	13.5	51.9	25	38.5	3.8	4.8	221	-				04227786
@@ -67,7 +67,7 @@ Moissonerie Du Pays Huile de chanvre biologique	800	0	0	90	0		10	0	2			1	0056142
 White bread - Pick N Pay 600 gram	88	3	16.3	1.1	1.7	0.9	0.2			282 320	300		2205100012993
 Moissonnerie du pays Organic Darjee Buckwheat Flour	367	10	76.7	1.7	0	6.7	0	0	-		30		0056142006035
 Pays Gourmand Jambon sec supérieur Aveyron	222	30	0.5	11	0.5		4.4	2120	-		120		2006050041602
-Paysan Chopped Ham	91	14.5	1.8	1.8	1.8		0.5	982	-		55		0068104045006
+Paysan Chopped Ham	91	14.5	1.8	1.8	1.8		0.5	982	-		55		0068104045006	cup:110
 Paysan Jambon	91	16.4	1.8	1.8	1.8		0.7	1127	-				0068104035021
 Paysan Jambon cuit a l’ancienne	91	16.4	1.8	1.8	1.8	0	0.7	1182	-				0068104354030
 Paysan Poitrine dinde cuite	100	14	2	3	2		0.8	42	-				0068104035014
@@ -79,5 +79,5 @@ Paysan Smoked turkey breast	91	16.4	1.8	0.7	1.8	0	0.2	927	-				33565354
 Paysan Breton Les Crêpes Au Caramel Au Beurre Salé	400	6.7	60	13.3	36.7	0	8.3	250	-		30		0194787000183
 Moossonneries Du Pays Organic Long Brown Rice Flour	355	6.5	77.4	3.2	0	3.2		6	-		31		0056142003805
 Paysan Blood Pudding	182	12.7	12.7	8.2	3.6	0	2.7	600	-		55		0224871507844
-Paysan Breton Crepes Au Fondant Chocolat	433	6.7	60	16.7	40	0	6.7	500	-		30		0211205007996
-Paysan Dinde cuite	91	14.5	1.8	2.7	1.8	0	0.9	891	-		55		0068104035083
+Paysan Breton Crepes Au Fondant Chocolat	433	6.7	60	16.7	40	0	6.7	500	-		30		0211205007996	crepe:30
+Paysan Dinde cuite	91	14.5	1.8	2.7	1.8	0	0.9	891	-		55		0068104035083	slice:11

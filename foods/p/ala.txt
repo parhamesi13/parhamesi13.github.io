@@ -1,44 +1,44 @@
 Alani Cotton Candy Energy	10	0	3	0	0	0	0	51	4	202 211 330 331 950 955 968	355		0810030519171
 Alani Energy Pink Slush	1	0	0.8	0	0	0.3	0	51	4	202 211 330 331 950 955 968	355	1	0810030518501
-Trident Seafoods Alaska Salmon Burgers	150	17.7	1.8	8	0	0	1.3	0	4	160b 392	113		0028029088816
-Birds Eye Omega 3 Breaded Alaska Pollock Fish Fingers	208	12	19	9.1	1	0.8	0.8	268	3		28		5000116111978
-Alani NU Orange Kiss Energy Drink	3	0	0.8	0		0		56	1	330	355		0850645008363
-Alani Protein Shake Strawberry Shortcake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	4	340 452 460 466 501 950 955	355	1	0810030519782
+Trident Seafoods Alaska Salmon Burgers	150	17.7	1.8	8	0	0	1.3	0	4	160b 392	113		0028029088816	burger:113
+Birds Eye Omega 3 Breaded Alaska Pollock Fish Fingers	208	12	19	9.1	1	0.8	0.8	268	3		28		5000116111978	fish fingers:28
+Alani NU Orange Kiss Energy Drink	3	0	0.8	0		0		56	1	330	355		0850645008363	can:355
+Alani Protein Shake Strawberry Shortcake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	4	340 452 460 466 501 950 955	355	1	0810030519782	bottle:355
 Northern Catch wild alaska PINK SALMON	129	20	0	4.7	0	0	1.2	400	3		85		4099100102550
-Kirkland Wild Alaska Pink Salmon	94	20	0	1.8	0	0	0.6	282	3		170		0096619653133
-Chicken of the Sea Alaskan Pink Salmon	118	23.5	0	2.4	0	0	0	82	3		85		0048000014757
-Deep Sea Wild Alaska Pink Salmon	118	20	0	4.1	0	0	1.2	306	3		85		0073030156009
+Kirkland Wild Alaska Pink Salmon	94	20	0	1.8	0	0	0.6	282	3		170		0096619653133	can:170
+Chicken of the Sea Alaskan Pink Salmon	118	23.5	0	2.4	0	0	0	82	3		85		0048000014757	cup:255.3
+Deep Sea Wild Alaska Pink Salmon	118	20	0	4.1	0	0	1.2	306	3		85		0073030156009	cup:255.3
 Kirkland Signature Alaskan Smoked Sockeye Salmon Presliced	125	21.4	1.8	3.6	0	0	0	1125	3		56		0096619896639
 Alani Cherry Bomb Energy	3	0	0.3	0	0	0	0	56	4	150a 202 211 330 331 338 950 955	355	1	0810175041698
-Alani Munchie Protein Shake	39	5.6	2.8	1	1.7	0.8	0.7	65	4	340 418 501 950 955	355	1	0810030517542
+Alani Munchie Protein Shake	39	5.6	2.8	1	1.7	0.8	0.7	65	4	340 418 501 950 955	355	1	0810030517542	bottle:355
 Alani Nu Protein shake chocolat	39	5.6	2.8	1	1.7	0.8	0.6	68	4	340 418 452 950 955			0810030510086
-Alani Nu Energy Drink Mix	250	0	62.5	0	0			3000	-		8		0810175040257
-Alani Nu Pink Slush	3	0	0.6	0	0	0	0	51	-		355	1	0810030517191
+Alani Nu Energy Drink Mix	250	0	62.5	0	0			3000	-		8		0810175040257	stick:8
+Alani Nu Pink Slush	3	0	0.6	0	0	0	0	51	-		355	1	0810030517191	can:355
 Alani Energy Drink Witch's Brew	4	0	0.8	0	0	0	0	54	4	150a 202 211 330 331 950 955	355	1	0810030512332
-Alani Nu Strawberry Sunrise	4	0	0.8	0	0	0	0	56	4	202 211 330 331 414 445 955	355	1	0810030519133
+Alani Nu Strawberry Sunrise	4	0	0.8	0	0	0	0	56	4	202 211 330 331 414 445 955	355	1	0810030519133	can:355
 Aladdin's Kangoom Dip	161	3.2	12.9	11.3	6.5	0	6.5	548	4	150a 160b 211 262 270 330 331 428 621 627 631	31		4061462592690
-Alani Aqua Cherry Twist Energy Drink	4	0	1.4	0	0	0	0	56	4	202 211 296 330 331 414 445 950 955	355	1	0810030518082
+Alani Aqua Cherry Twist Energy Drink	4	0	1.4	0	0	0	0	56	4	202 211 296 330 331 414 445 950 955	355	1	0810030518082	can:355
 Alani Nu Sherbet Swirl Energy	4	0	0.6	0	0	0	0	56	4	202 211 330 331 414 955	355		0810030519157
-Member's Mark Marinated Alaskan Salmon Boneless Portions	240	30	1	13	0	0.6	2.1	0	4	160c 330 414	170		0193968049232
-Alani Nu Juicy Peach	3	0	0.8	0		0.3		0	4	202 211 330 331 950 955 968	355		0810030513827
-Kirkland Wild Caught Alaska Sockeye Salmon	128	22	0	4.5	0	0	1	50	1		168		0096619065899
-Nestlé Damak Ala Chocolate	544	10	52	32	35	1.3	15	102	4	322 476 500	30		8690632712123
-Alani Fruity Cereal Protein Shake	39	5.6	2.5	1	1.7	0.8	0.7	65	4	340 418 950 955	355	1	0810030518341
+Member's Mark Marinated Alaskan Salmon Boneless Portions	240	30	1	13	0	0.6	2.1	0	4	160c 330 414	170		0193968049232	fillet:170
+Alani Nu Juicy Peach	3	0	0.8	0		0.3		0	4	202 211 330 331 950 955 968	355		0810030513827	can:355
+Kirkland Wild Caught Alaska Sockeye Salmon	128	22	0	4.5	0	0	1	50	1		168		0096619065899	fillet:168
+Nestlé Damak Ala Chocolate	544	10	52	32	35	1.3	15	102	4	322 476 500	30		8690632712123	bar:30
+Alani Fruity Cereal Protein Shake	39	5.6	2.5	1	1.7	0.8	0.7	65	4	340 418 950 955	355	1	0810030518341	bottle:355
 Alani Watermelon Wave	3	0	1.7	0	0.3	0	0	56	-				0810030511243
 Alani Blue Slush	3	0	1.4	0	0	0	0	56	-				0810030515135
 Picard Colin d\'Alaska à la bordelaise et riz aux légumes	149	6	17	6.1	0.9	0.6	3.5	296	4		300		3270160636914
-Alani Fit Shake	45	8.5	2	0.8	0.8	0.8	0.4	68			355	1	0810030510925
+Alani Fit Shake	45	8.5	2	0.8	0.8	0.8	0.4	68			355	1	0810030510925	bottle:355
 StarKist Wild Alaskan Pink Salmon	141	23.5	0	5.9	0	0	1.2	376	3		56		0080000515520
-Alani Energy sticks	86	0	17.2	0	0			259	4	296 950 955 968	6		0810030515081
+Alani Energy sticks	86	0	17.2	0	0			259	4	296 950 955 968	6		0810030515081	stickpack:5.8
 Alatini Allatini crackers	495	8.9	62.1	23.2	6.8	1.3	11.4	1652	-		100		5203064001623
-Jewel Osco Beer Battered Alaska Cod	200	11.8	18.8	8.2	0	0	0.6	435	4	1400 341 412 415 450 500	85		0028029194456
+Jewel Osco Beer Battered Alaska Cod	200	11.8	18.8	8.2	0	0	0.6	435	4	1400 341 412 415 450 500	85		0028029194456	piece:85
 Kirkland Signature Alaskan Smoked Sockeye Salmon	223	38.3	3.2	6.4	0	0	0	2009	3		56		0096619896622
-Alaskan Leader Seafoods Miso Marinated Black Cod (Sablefish)	265	12.4	5.3	22.4	4.1	0	5.9	947	3		170		0850727004979
+Alaskan Leader Seafoods Miso Marinated Black Cod (Sablefish)	265	12.4	5.3	22.4	4.1	0	5.9	947	3		170		0850727004979	piece:170
 Fremont Fish Market Wild Caught Alaskan Cod	80	14.1	0	0.8	0	0.1	0.1	125	1		113		4099100001341
-Alani Nu Hawaiian Shaved Ice	3	0	1.1	0	0	0		51	4	202 211 330 331 414 445 950 955	355	1	0850645008387
-Alani Nu Winter Wonderland Energy	4	0	0.6	0	0	0	0	54	4	330 331 950 955	355	1	0810030519119
-Alani Munchies Protein Shake	39	5.6	2.8	1		0.8			4	340 418 950 955	355		0810030516910
-Alani Nu Watermelon Wave Energy	3	0	0.6	0	0			56	4	202 211 330 331 414 950 955 968	355	1	0810030510482
+Alani Nu Hawaiian Shaved Ice	3	0	1.1	0	0	0		51	4	202 211 330 331 414 445 950 955	355	1	0850645008387	can:355
+Alani Nu Winter Wonderland Energy	4	0	0.6	0	0	0	0	54	4	330 331 950 955	355	1	0810030519119	can:355
+Alani Munchies Protein Shake	39	5.6	2.8	1		0.8			4	340 418 950 955	355		0810030516910	bottle:355
+Alani Nu Watermelon Wave Energy	3	0	0.6	0	0			56	4	202 211 330 331 414 950 955 968	355	1	0810030510482	can:355
 Nuestra Alacena Pétalos Pechuga Pavo	96	22	0.5	0.7				629	-				8480017316875
 Belle France Colin Alaska à la provençale	65	8.7	2.6	1.8	2.1	2	0.2		-		200		11176282
 Alara Crispy Fruit Muesli	357	7.7	67	4.6	21	8.4	2.5	8	1				5016786002294
@@ -47,67 +47,67 @@ Aladdin Mini pitas	120	4	26	0.5	1	1	0	172	3	282	45		0061912000045
 Alani Breezeberry Framboise Bleue	4	0	1.4	0	0	0	0	56	4	202 211 330 331 414 950 955 968	355	1	0810030514237
 Alani Cherry Twist	15	1	3	0	0	0	0	180	4	202 211 296 330 331 414 445 950 955	355	1	0810030518273
 Alani Juicy Peach Energy Drink	3	0	0.8	0	0	0	0	51	4	202 211 330 331 950 955 968	355	1	0810030516248
-Alani Sherbet Swirl Sorbet	4	0	0.6	0	0			54	4	202 211 330 331 414 445 950 955	355	1	0810175040493
+Alani Sherbet Swirl Sorbet	4	0	0.6	0	0			54	4	202 211 330 331 414 445 950 955	355	1	0810175040493	can:355
 SeaQuest Crab Flavoured Wild Alaska Pollock & Wild Pacific Whiting	100	7.8	16.7	0	4.4		0	556	4	171 407 420			0061483011068
-SeaQuest Crab Flavoured Wild Alaska Pollock Chunks	100	8	16	0	4	0	0	550	-		100		0060383872670
-Alani Munchies Protein Bar	420	30	38	18	6	2	12	190	4	322 330 341 422 450 466 500 955 965	50		0810030518068
+SeaQuest Crab Flavoured Wild Alaska Pollock Chunks	100	8	16	0	4	0	0	550	-		100		0060383872670	piece:4.5
+Alani Munchies Protein Bar	420	30	38	18	6	2	12	190	4	322 330 341 422 450 466 500 955 965	50		0810030518068	bar:50
 AlArd Palestinian green olives	146	0	3.6	14.3	0	3.6	3.6	1557	-		28		6253802051556
 Alani Cookies And Cream Protein Shake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0810030519836
-Alani Vanilla Protein Shake	39	5.6	2.5	1	1.7	0.8	0.7	65	-		355	1	0810030518327
-Kirkland Signature Wild Alaska Sockeye Salmon	152	22.4	0	7.2	0	0	2	36	-		125		0196633806222
-Olivia Wild Caught Alaskan Sole	90	19	0	1	0	0	0.1	80	-		100		0628827002122
-Compliments Leg-Style Crab-Flavoured Alaskan Pollock	107	7	16	0	3	0	0	330	-		100		0055742382365
+Alani Vanilla Protein Shake	39	5.6	2.5	1	1.7	0.8	0.7	65	-		355	1	0810030518327	bottle:355
+Kirkland Signature Wild Alaska Sockeye Salmon	152	22.4	0	7.2	0	0	2	36	-		125		0196633806222	piece:125
+Olivia Wild Caught Alaskan Sole	90	19	0	1	0	0	0.1	80	-		100		0628827002122	fillet:100
+Compliments Leg-Style Crab-Flavoured Alaskan Pollock	107	7	16	0	3	0	0	330	-		100		0055742382365	piece:33.3
 Alambra Kefir Peach	48	3.1	6	1.3	6		0.9	43	-		330	1	5290093004466
 Bab Alagha Blackberry stuffed cake	185	2.5	21	10				1440			40		1948202308052
 Henry & Lisa’s Wild Alaskan Fish Nuggets	202	11.9	19	8.3	0	0	0.6	452	4	414	113		0812410000262
 Great Value Alaskan Pink Salmon	118	20	0	4.1	0	0	1.2	306	3		85		0078742433103
 Alain milliat Jus De Tomate	35	1	6	0	6	0.6	0	450	3		165	1	3556001010182
-Alani Juicy Peach Flavored Energy Drink	2	0	0.8	0	0			50	4	202 211 331 414 950 955 968	248	1	0810030517443
+Alani Juicy Peach Flavored Energy Drink	2	0	0.8	0	0			50	4	202 211 331 414 950 955 968	248	1	0810030517443	can:248
 Alani nu energy Purple cotton candy	3	0	0.3	0	0	0	0	56	4	202 211 330 331 414 950 955	355	1	0810175042244
 Freemont Alaska Pink Salmon	118	20	0	4.1	0	0	1.2	294	3		85		4069365708880
-Chicken of the Sea Alaskan Pink Salmon in Spring Water	106	21.8	0	1.8			0.7	317	3		142		0048000011978
+Chicken of the Sea Alaskan Pink Salmon in Spring Water	106	21.8	0	1.8			0.7	317	3		142		0048000011978	packet:142
 Golden food Filet de colin d alaska	161	13	12	6.5	0.6	1.1	0.6	284	-		100		2006050189946
-Waterfront Bistro Smoked wild alaskan sockeye salmon	140	26.3	0	3.5	0	0	1.8	982	3		57		0021130126439
+Waterfront Bistro Smoked wild alaskan sockeye salmon	140	26.3	0	3.5	0	0	1.8	982	3		57		0021130126439	z:2.9
 Echo Falls Smoked Wild Alaskan Sockeye Salmon	140	22.8	0	5.3	0	0	0.9	1298	3		57		0048313774041
 Trident Seafoods Pubhouse Battered Alaska Cod	164	10.9	15.4	6.4	0.9	0	0.5	427	4	102 110 341 412 450 452 500	110		0028029896848
-Alani Energy Winter Wonderland	3	0	0.3	0				28	4	211 330 331 414	355		0810030518617
+Alani Energy Winter Wonderland	3	0	0.3	0				28	4	211 330 331 414	355		0810030518617	can:355
 Bettergoods Breaded Alaska Pollock Nuggets	188	12.9	14.9	8.9	0	0	1.5	347	4	100 150a 160c 412 450 500	101		0194346616527
 Trident seafood Alaska pollock fish nuggets	204	14.2	17.7	8.8	0.8	1.8	0.9	319	4	160c	113		0028029171723
-Alani Protein Shake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	4	340 452 466 950 955	355	1	0810030518891
+Alani Protein Shake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	4	340 452 466 950 955	355	1	0810030518891	bottle:355
 Good & Gather Alaska Cod Fillets	70	17.6	0	0	0	0	0	70	1		142		0085239073513
 Good & Gather Wild caught alaskan keta salmon fillets	120	20.4	0	3.5	0	0	0.7	49			142		0085239073483
-Whitfield Alaga, The Original Cane Flavor Syrup, Cane	400	0	100	0	100	0	0	220	3	202	30	1	0011600000017
+Whitfield Alaga, The Original Cane Flavor Syrup, Cane	400	0	100	0	100	0	0	220	3	202	30	1	0011600000017	tbsp:15
 Alani Nu	110	20	6	1.5	2		1	270	4	1100 1101 1104 150c 322 412 414 415 500 955			0810030510819
 Alani Protein Shake Fit Shake	39	5.6	2.8	1	1.7	3	0.7	68	4	340 418 452 950 955	355		0810030511588
 Alaska Smokehouse Smoked Salmon	161	21.4	0	8.9	0	0	1.8	1018	-				0023882830800
-Nice Wild Alaskan Coho Salmon	161	22.1	0.1	8	0.1	0.6	1.8	192	-		78		4056489376095
+Nice Wild Alaskan Coho Salmon	161	22.1	0.1	8	0.1	0.6	1.8	192	-		78		4056489376095	can:155
 Boneless & skinless wild alaskan pink salmon	103	22.4	0	0.9	0	0	0	362	3		58		0888670032206
-Alani Lime Slush Energy Drink	3	0	0.6	0	0	0	0	51	-		355	1	0810175042176
+Alani Lime Slush Energy Drink	3	0	0.6	0	0	0	0	51	-		355	1	0810175042176	canette:355
 Bar Harbor Wild smoked Alaskan salmon fillets	154	25.4	0	6.1			0.9	502	-		114		0070718001163
 Alain Milliat Orange Juice	45	0.5	10	0	9.5	0.5	0	5	-		200	1	3556009994538
 Trident Seafood Alaska Salmon Fillet	124	20.4	0	4	0	0	0.9	49	-		113		0028029435481
 Alaska E-Omega	500	0	0	50	0	0	50	0	-				8809221165572
 John West Wild Alaskan Pink Salmon	114	23	1.3	5.7	1.3	0.1	1.6	365			79		9300462340272
-Alaska coconut cream	546	6.7	55	33.3	32.2		20	133	-		18		8588005524131
+Alaska coconut cream	546	6.7	55	33.3	32.2		20	133	-		18		8588005524131	pack:18
 Capri-Sun Monster Alarm	21	0	4.9	0					-		200	1	4000177029985
 Marketside Wild Caught Alaskan Sockeye Salmon Fillet	125	22.3	0	4.5	0	0	0.9	80	1		112		0260741008172
-Alaninu Munchies Whey Protein	371	65.7	20	4.3	5.7		2.9	857	4	1100 1101 1104 150c 322 412 414 415 500 955	35		0810030510000
+Alaninu Munchies Whey Protein	371	65.7	20	4.3	5.7		2.9	857	4	1100 1101 1104 150c 322 412 414 415 500 955	35		0810030510000	scoop:35
 Usda Food Alaska Pollock, Oven Ready (Breaded) Fish Nuggets	159	14.2	17.7	3.5	0	1.8	0	265	4	450 500 502	113		00111280
-Royal Pink Brand Wild alaska pink salmon	118	18.8	0	4.7	0	0	1.2	353	3		85		0071960005008
-Food Lion Alaskan Pink Salmon	129	20	0	4.7	0	0	0.6	400	3		85		0035826203298
+Royal Pink Brand Wild alaska pink salmon	118	18.8	0	4.7	0	0	1.2	353	3		85		0071960005008	cup:255
+Food Lion Alaskan Pink Salmon	129	20	0	4.7	0	0	0.6	400	3		85		0035826203298	cup:170
 Changing Seas Wild Alaskan Salmon Burgers	162	18.2	2	9.1	0	0	1	343	3	392	99		0850040727074
 Chicken of the Sea Wild Caught Alaskan Pink Salmon Lemon Pepper	100	18.6	1.4	2.1	1.4	0	0	443	4	330 415	70		0048000011725
 Royal Pink Wild Alaska Pink Salmon	118	18.8	0	4.7	0	0	1.2	353			85		0071960005114
 Trader Joe's Alaska Cod Fillets Wild Caught	71	17.7	0	0	0	0	0	112			113		6181459806888
 nectar peche blanche, Alain Milliat	42	0.6	12.7	0	10.3	1.2	0	15	3	300 330	165	1	3556001010274
-Henry & Lisa's Natural Seafood Wild Alaskan Pink Salmon Fillet	143	19.1	0	7.9	0	0	1.6	429	3		63		0812410000552
+Henry & Lisa's Natural Seafood Wild Alaskan Pink Salmon Fillet	143	19.1	0	7.9	0	0	1.6	429	3		63		0812410000552	cup:252
 Signature Kitchens Alaska Pink Salmon	118	18.8	0	4.7	0	0	1.2	353	3		85		0021130354030
 Alani Cherry Twist Energy	4	0	0.8	0	0	0	0	52	4	202 211 296 330 331 414 445 950 955	248	1	0810030518549
 Alani Protein Bar	350	0	37.5	14.6	16.7	2.1	10.4	208	4	322 422 965	48		0810030517276
-Alani coffee Cappuccino	25	2.8	2.5	0.7	1.7	0.3	0.4	38	4	340 466	355	1	0810030513452
+Alani coffee Cappuccino	25	2.8	2.5	0.7	1.7	0.3	0.4	38	4	340 466	355	1	0810030513452	bottle:355
 Kirkland Wild Caught Alaska Pacific Cod	71	17.6	0	0	0	0	0	112	1		170		0196633883797
-Restaurant Item Wild Alaskan Pink Salmon	129	20	0	4.7	0	0	1.2	376	3		85		00035927
-Rubinstein's Fancy Wild Alaska Pink Salmon	118	18.8	0	4.7	0	0	1.2	353	3		85		0072900002088
+Restaurant Item Wild Alaskan Pink Salmon	129	20	0	4.7	0	0	1.2	376	3		85		00035927	cup:255.3
+Rubinstein's Fancy Wild Alaska Pink Salmon	118	18.8	0	4.7	0	0	1.2	353	3		85		0072900002088	cup:255
 Waterfront bistro Wild alaskan pink salmon fillets, wild alaskan pink	106	18.6	0	3.1	0	0	0.9	230	4	452	113		0021130122806
 Alanric Distributors All natural extra virgin olive oil	800	0	0	93.3	0	0	13.3	0	2		15	1	0070796602047
 Alaska Smokehouse Salmon Spread	194	16.1	3.2	12.9	3.2		6.5	403	4	410	31		0023882830435
@@ -115,69 +115,69 @@ Alasko Whole Strawberries	32	0.7	7.9	0	5		0	0	1				0695058131082
 Arctic Star Wild Alaska Pink Salmon	118	20	0	4.1	0	0	1.2	306	3		56		0075671092241
 Chicken of the Sea Smoked Alaskan Pink Salmon	118	23.5	1.2	1.8	0	0	0.6	482	3		85		0048000011930
 Deming's Red Sockeye Wild Alaskan Salmon	153	21.2	0	7.1			1.2	435	3		85		0021100011017
-Kroger Alaskan Pink Salmon	118	20	0	4.1	0	0	1.2	306	3		85		0011110833013
+Kroger Alaskan Pink Salmon	118	20	0	4.1	0	0	1.2	306	3		85		0011110833013	cup:255.3
 Private Selection Cold Smoked Alaskan Wild Sockeye Salmon	123	22.8	0	3.5			0.9	1298	3	250	57		0011110964199
 Encore Seafoods Wild Alaskan Salmon Pinwheels Florentine	147	15.3	3.5	8.2	0.6	0.6	3.5	147	4	235 330 410 412 415	170		0854319005368
 M&S Food Wild Alaskan Sockeye Salmon Fillets	152	22.7	2.9	5.4	0.1	0.5	1	72	1		220		00434829
 Nature's Promise Wild caught alaska cod	70	15	0	0.9				80	1		113		0688267154614
 Nature's Promise Wild caught alaska sockeye salmon	133	22.1	0	4.4	0	0.1	0.9	49	1		113		0688267152610
-Waterfront Bistro Flake style imitation a blend of alaska pollock and/or pacific	94	7.1	15.3	0	3.5			518	4	160c 407 420 450 452	85		0021130123179
+Waterfront Bistro Flake style imitation a blend of alaska pollock and/or pacific	94	7.1	15.3	0	3.5			518	4	160c 407 420 450 452	85		0021130123179	cup:170
 Circle Seafoods Alaska Pink Salmon	124	20.4	0	4.4	0	0	0.8	75	1		113		0860012711413
 Blue Hill Bay Smoked Wild Alaskan Coho Salmon	118	23.5	0	2.9			0.6	1060			85		0023384143361
-Aladdin baker's Whole wheat wraps	316	8.8	50.9	8.8	1.8	5.3	2.6	509	-		57		0074203151029
+Aladdin baker's Whole wheat wraps	316	8.8	50.9	8.8	1.8	5.3	2.6	509	-		57		0074203151029	tortilla:57
 Alani Cosmic Stardust Energy	5	0	1.2	0	0.3				4	202 211 330 331 414 950 955 968	340		0810030510024
 Alani Nu Mimosa pre-workout	0	0	0	0	0		0	0	4	331 950 955			0850645008042
 Alaskan Snow Legs	95	9	8	3.2	4	0	1.1	705	4	322 420 450 452	95		0765352320038
 Deep sea Alaska sockeye red salmon	141	20	0	5.9	0	0	1.2	282	-		85		0073030155019
 Duke's Southern Sauces Alabama White Bbq	481	0	3.7	51.9	3.7	0	9.3	926	4	202 211 415			0052500083274
 Alani Cherry slush	3	0	0.8	0	0	0	0	48	-		355	1	0810030513391
-Alani NU Cotton Candy Energy	3	0	0.6	0	0	0	0	51	4	202 211 330 331 414 445 950 955 968	355	1	0810175040547
-Alanric Distributors Extra Virgin Olive Oil	800	0	0	93.3	0		13.3	0			15	1	0070796602030
-Alanric Distributors Pure olive oil	800	0	0	93.3	0		13.3	0	2		15	1	0070796502019
+Alani NU Cotton Candy Energy	3	0	0.6	0	0	0	0	51	4	202 211 330 331 414 445 950 955 968	355	1	0810175040547	can:355
+Alanric Distributors Extra Virgin Olive Oil	800	0	0	93.3	0		13.3	0			15	1	0070796602030	tbsp:15
+Alanric Distributors Pure olive oil	800	0	0	93.3	0		13.3	0	2		15	1	0070796502019	tbsp:15
 Safe catch Skinless & boneless wild alaska pink salmon	106	21.2	0	2.9	0	0	1.2	165	3		85		0859480006473
 Trader Joe's Wild Alaskan Black Cod Sablefish with a Miso Marinade	338	14.1	10.6	26.8	5.6	0	8.5	408	-		142		00820547
 Waterfront Bistro Hardwood Smoked Wild Alaskan Sockeye Salmon Peppered	158	28.1	0	3.5	0	0	1.8	947	3		57		0021130127559
 Waterfront Bistro Wild Alaskan Sockeye Salmon	158	28.1	0	3.5	0	0	1.8	789	3		57		0021130126903
-365 Whole Foods Market Wild Alaska Sockeye Salmon	136	20.7	0.5	6.1			1.4	287	3		212		0099482415990
-Alanric Distributors Balsamic Vinegar	67	0	13.3	0	13.3	0	0	0	4	150c	15	1	0070796212055
-H-E-B Wild Caught Alaska Sockeye Salmon Fillets	134	22.5	0	4.9			1.1	60			142		0041220434930
+365 Whole Foods Market Wild Alaska Sockeye Salmon	136	20.7	0.5	6.1			1.4	287	3		212		0099482415990	can:212.5
+Alanric Distributors Balsamic Vinegar	67	0	13.3	0	13.3	0	0	0	4	150c	15	1	0070796212055	tbsp:15
+H-E-B Wild Caught Alaska Sockeye Salmon Fillets	134	22.5	0	4.9			1.1	60			142		0041220434930	fillet:142
 Trident Alaskan salmon burgers, alaskan salmon	165	17.7	1.3	8.9	0	0	1.3	291	4	160b 392	79		0028029597103
-365 Everday Value Pink alaskan wild salmon	143	19.1	0	7.9	0	0	1.6	365	3		63		0099482416003
+365 Everday Value Pink alaskan wild salmon	143	19.1	0	7.9	0	0	1.6	365	3		63		0099482416003	cup:252
 Black Top Premium wild alaska pink salmon	143	23.2	0	5.4	0	0	0.9	357	3		56		0070490003362
 Bumble Bee Wild Alaska Red Salmon	159	20.6	0	7.9	0	0	1.6	349	3		63		0086600000626
 Henry & Lisa's Natural seafood wild alaskan pink salmon	118	23.5	0	2.4			0.8	286			85		0812410000217
-Wick Fowler's Famous 2 Alarm Chili Kit	375	12.5	62.5	8.3	8.3	25	0	83	1		24		0071092000209
-Aladdin Bakers Baked In Brooklyn Sesame Sticks	444	11.1	72.2	11.1		5.6	0	722			18		0074203679035
+Wick Fowler's Famous 2 Alarm Chili Kit	375	12.5	62.5	8.3	8.3	25	0	83	1		24		0071092000209	tbsp:8
+Aladdin Bakers Baked In Brooklyn Sesame Sticks	444	11.1	72.2	11.1		5.6	0	722			18		0074203679035	sticke:6
 Aladdinas pocket kit small wheat pocket pita	255	10.6	53.2	1.1	2.1	6.4	0	383	4	282	1		0073998106726
-Alani Cosmic Stardust Energy Sticks	88	0	17.5	0				263	4	296 950 955 968	6		0810030515067
+Alani Cosmic Stardust Energy Sticks	88	0	17.5	0				263	4	296 950 955 968	6		0810030515067	stick:5.7
 Alani Mocha Coffee	25	2.8	2.5	0.7	1.7	0.1	0.4	54			355	1	0810030513445
-Alani Nu Dream Float	3	0	0.8	0		0.3		48	4	202 211 330 331 955 968	355		0810030514077
+Alani Nu Dream Float	3	0	0.8	0		0.3		48	4	202 211 330 331 955 968	355		0810030514077	can:354.9
 Alani Nu Whey protein fruity cereal	356	74.4	6.5	3.2	3.2		3.2	485	-		31		0850645008011
-Alani Nu Whey protien	356	74.4	6.5	3.2	3.2		3.2	518			31		0810030511038
+Alani Nu Whey protien	356	74.4	6.5	3.2	3.2		3.2	518			31		0810030511038	scoop:30.9
 Alaska Chips (Original)	500	7.1	42.9	32.1	7.1	7.1	3.6	429	-				0859040000101
 Alaska Seafood Natural Black Cod (Sablefish)	212	15.9	0	16.5	0	0	2.9	50	-		170		0860011904991
-Alaska grains baking company 100% whole	250	10	47.5	2.5	7.5	7.5	0	500	3		40		0072220900675
-Alaskan Salmon Burgers	176	15.3	1.2	11.8	0	1.2	1.8	400	4	461	91		0041322118448
-Blue Circle Foods Wild Alaskan Salmon Burgers Lemon Herb	105	21.1	0	2.8				324	-		142		0898024002106
-Ducktrap Hot Honey Seasoned Cold Smoked Alaskan Salmon	193	21.1	7	7.9	1.8	0	1.8	1050	-		57		0082674080106
+Alaska grains baking company 100% whole	250	10	47.5	2.5	7.5	7.5	0	500	3		40		0072220900675	slice:40
+Alaskan Salmon Burgers	176	15.3	1.2	11.8	0	1.2	1.8	400	4	461	91		0041322118448	burger:91
+Blue Circle Foods Wild Alaskan Salmon Burgers Lemon Herb	105	21.1	0	2.8				324	-		142		0898024002106	burger:142
+Ducktrap Hot Honey Seasoned Cold Smoked Alaskan Salmon	193	21.1	7	7.9	1.8	0	1.8	1050	-		57		0082674080106	package:114
 Kirkland Signature Wild caught alaska sockeye salmon	131	22.6	0	4.8			0.5	30			168		0096619872800
 Marketside Wild Caught Alaska Sockeye Salmon Fillets	134	22.3	0	4.5	0	0	0.9	76			112		0194346122110
 New Alafia	62	0	12.5	0	0	12.5	0	1188	-		8		0074265005476
 Sugiyo Alaskan snow legs	97	8.6	8.6	2.9	4.8	0	0	474	-		105		0765352320021
-The Kroger Alaskan Sockeye Red Salmon	141	20	0	5.9	0	0	1.2	282			85		0011110042361
-Campbell's Chicken Ala King	87	4	5.4	5.4	0.3	0.7	1	443	4	322	298		0051000024022
-365 Everyday Value, Pink Alaskan Wild Salmon	107	23.2	0	0.9	0	0	0	393	3		56		0099482416010
+The Kroger Alaskan Sockeye Red Salmon	141	20	0	5.9	0	0	1.2	282			85		0011110042361	cup:255.3
+Campbell's Chicken Ala King	87	4	5.4	5.4	0.3	0.7	1	443	4	322	298		0051000024022	can:298
+365 Everyday Value, Pink Alaskan Wild Salmon	107	23.2	0	0.9	0	0	0	393	3		56		0099482416010	cup:224
 SeaPak Wild Alaskan Salmon Burger	177	15.9	1.8	12.4	0	0.9	1.8		4	461	113		0015292233364
 Wild alaska chum salmon	143	21.4	0	6.2	0	0	1.8	364	3		56		0070490005366
-Wild alaska pink salmon	151	20.8	0	7.5	0	0	1.9	434	3		106		0071960005206
+Wild alaska pink salmon	151	20.8	0	7.5	0	0	1.9	434	3		106		0071960005206	can:106
 Wild alaskan cod	84	15	0	0.4	0	0	0	90			113		0812410000538
-Wild caught alaska pollock loins	71	16.8	0	0	0	0	0	159	1		113		0085239025031
+Wild caught alaska pollock loins	71	16.8	0	0	0	0	0	159	1		113		0085239025031	piece:56.5
 Aladdin Bakers Pita Chips	476	9.5	71.4	14.3	0	4.8	0	667	-		21		0074206990755
 Aladdin Bakers Plain Wraps	316	8.8	50.9	8.8	0		2.6	509	-				0074203151012
 Alani Nu Cherry Limeade	3	0	1.5	0	0.6		0	59	-		355		0810030511571
 Alani Nu Kiwi Guava Energy Drink	3	0	1.1	0				56	-		355	1	0810030516842
-Alani Nu Pumpkin Creme Energy	3	0	0.6	0	0			51	-		355	1	0810175040882
-Alani Protein Shake Cookie And Cream	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0810030518969
+Alani Nu Pumpkin Creme Energy	3	0	0.6	0	0			51	-		355	1	0810175040882	can:355
+Alani Protein Shake Cookie And Cream	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0810030518969	bottle:355
 Alannah's Dips Authentic Mediterranean Classic with Pine Nut & Olive Oil Hommus	288	7	11	23	0.5		2	450	-		20		9309002996061
 Alaskan Cod Liver Oil with Organic Lemon	800	0	0	100	0	0	20	0					0865878000084
 Alaskan cod	80	15.9	0	0.9	0	0	0	142					4099100067293
@@ -190,21 +190,21 @@ Sprouts Farmers Market Wild Caught Alaskan Pink Salmon Boneless & Skinless in Wa
 Trident Alaska Salmon Burgers	154	17.6	1.1	7.7	0	0	1.1	286	-				0028029291261
 Wild Alaska	116	14.3	2.7	5.4	0.9	0.9	0.9	304	-				0029714845486
 Wiley’s Finest Wild Alaskan Fish Oil pills	15	0	0	1.5					-		100		0857188004449
-Alani Cookies & Cream Protein Shake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0810030519881
-Chicken Of The sea Alaskan pink salmon shot	100	18.6	2.9	1.4	1.4	1.4		400	-		70		0048000011831
+Alani Cookies & Cream Protein Shake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0810030519881	bottle:355
+Chicken Of The sea Alaskan pink salmon shot	100	18.6	2.9	1.4	1.4	1.4		400	-		70		0048000011831	packet:70
 Promina Ala Homemade ayam brokoli labu kuning	400	12	76	6	4	4			-		25		0089686530278
-365 Alaska Pink Salmon	82	17.6	0	1.8	0	0	0	294	-		85		0099482533236
+365 Alaska Pink Salmon	82	17.6	0	1.8	0	0	0	294	-		85		0099482533236	cup:255.3
 365 Whole Foods Alaska Red Soxkeye Salmon Canned	141	20	0	5.9			1.2	706	-		85		0099482533229
-Aladdin’s’ Powerhouse Wrap	227	14.8	38.6	2.8	3.4	6.8	0	352	-		88		0073998500036
-Alani Nu Mini Winter Wonderland	4	0	0.8	0	0			50	-		248	1	0810175040943
+Aladdin’s’ Powerhouse Wrap	227	14.8	38.6	2.8	3.4	6.8	0	352	-		88		0073998500036	wrap:88
+Alani Nu Mini Winter Wonderland	4	0	0.8	0	0			50	-		248	1	0810175040943	can:248
 Alarjawi Thyme - Blue Red Green Blends	410	17.5	56.2	11.6		8.7			-		100		6212055031173
 Auchan Salade alaska	148	4.1	9.2	10	2.5	1.2	0.8		-		100		12468043
-Chicken Of The Sea Chicken Of The Dead Alaskan Pink Salmon In Water	100	21	0	1.5	0	0	0	240	-		100		0048000700360
+Chicken Of The Sea Chicken Of The Dead Alaskan Pink Salmon In Water	100	21	0	1.5	0	0	0	240	-		100		0048000700360	can drained:100
 MarketSide Wild Caught Alaska Sockeye Salmon Fillet	125	22.3	0	4.5	0		0.9	80	-		112		0260741811284
 Trader Joes Alaskan Wild Sockeye Salmon Filet	132	22	0	4.4	0		0.9	44	-		113		0220948212994
 Trader Joe’s Wild Alaskan Sockeye Salmon Boneless Fillets	143	20.5	0	6.2	0	0	2.2	71	-		112		0268719014699
 Vita Smoked Wild Alaskan Sockeye	123	21.1	0	4.4	0	0	0	1596	-		57		0022635712035
-Wild Alaskan Wild-Caught Salmon Portions	97	19.5	0	2.2			0.4	102	-		113		0850082198009
+Wild Alaskan Wild-Caught Salmon Portions	97	19.5	0	2.2			0.4	102	-		113		0850082198009	piece:113
 Wild Caught Alaska Salmon Burger	150	17.7	1.8	8			0.9		-		113		0280298088816
 Aladdin Gourmet Samdwich Wraps	322	7.8	51.1	8.9	1.1	1.1	2.8	522	-				0074203150015
 Aladdins' Large Plain	233	8.3	46.7	0	1.7	1.7	0	350	-				0073998126700
@@ -223,7 +223,7 @@ M&S Food Wild Alaskan Red Salmon	131	20.7	0.2	5.3	0.2	0	1.5	320	-				00809207
 John West Wild Alaskan Red Salmon	169	23	1	8.1	1	0.1	2.1	470	3		79		9300462340036
 Woolworths Wild Alaskan Salmon in Springwater	88	17.9	0.5	1.5	0.1	0.1	0.4	252	3		57		9300633284923
 Original biscuit bakers Iced Gingerbread Alan the Avocado	427	3.1	78.2	10.9	55.9		4.2	84	4	150a 153 202 413 415 422 500			5034865401110
-The Fishmonger Alaska Pollock Thermidor	278	17.1	8	19.4	1.6	1.3	11.8	1	3		140		4069365155714
+The Fishmonger Alaska Pollock Thermidor	278	17.1	8	19.4	1.6	1.3	11.8	1	3		140		4069365155714	pack:280
 Young's Smoked Alaska Pollock Mozzarella & Cheddar Fish Cakes	208	10.1	17.9	10.3	1	1.3	3	440	4	100 160c 170 450 500			5000205050881
 Alaska Condensed (Y) 377g	334	6.8	59.9	7.4	57.4	1.9	3.7	82	4	322	162		4800575120303
 Alambra Halloumi cheese burger slices	300	20	1.4	24	1.4		16	3	-				5290093000598
@@ -231,72 +231,72 @@ Gustoria Alaska-Seelachs in Senf-Dill-Sauce	94	5.4	6.7	4.8	4.1		0.9	260	4		400		
 Aladin Pain pita blé entier	267	11.1	53.3	1.1	0		0	400	4	282			0061912307717
 Alambra Traditional Halloumi Cheese	299	20	1.4	24	1.4		16	1107	3		100		5290093000659
 Aladdin Roasted Jalapeño Hummus	433	0.7	10	43.3	0	0	6.7	533	-		30		0033255995289
-Alasko Teriyaki Blend	35	2.4	7.1	0.2	2.4	2.4	0	12	-		85		0695058260928
+Alasko Teriyaki Blend	35	2.4	7.1	0.2	2.4	2.4	0	12	-		85		0695058260928	cup:127.4
 Alani Energy	2	0	0.4	0	0			50	4	211 330 331 955	248	1	0810030517474
-Alani Nu Whey Protien Confetti Cake	392	75.2	6.5	4.9	3.3		3.3	588	-		31		0850645008752
-Aladdin Pita Bread - Regular Garlic	267	8.9	57.8	1.1	4.4	2.2	0.2	867	-		45		0061912500026
-Alani Nu Orange Kiss Energy Drink Mix	25	0	6.2	0	0		0	300	-		80		0810175041247
+Alani Nu Whey Protien Confetti Cake	392	75.2	6.5	4.9	3.3		3.3	588	-		31		0850645008752	scoop:30.6
+Aladdin Pita Bread - Regular Garlic	267	8.9	57.8	1.1	4.4	2.2	0.2	867	-		45		0061912500026	pita:45
+Alani Nu Orange Kiss Energy Drink Mix	25	0	6.2	0	0		0	300	-		80		0810175041247	stick:80
 Al’ard Palestinian Olive Oil	867	0	0	93.3	0	0	13.3	0	2		15	1	6253802050030
-Fishland Frozen Seasoned Wild Alaska Pollock Roe	112	17.5	2.5	2.5	0	0	0.5	1400	-		40		0889778010011
+Fishland Frozen Seasoned Wild Alaska Pollock Roe	112	17.5	2.5	2.5	0	0	0.5	1400	-		40		0889778010011	piece:40
 Waitrose Wild Alaskan keta Salmon fillet	164	25.4	1	6.3	0.5	0.5	1.3	96	-		100		5000169217429
 Alain Nu Sherbet Swirl	4	0	0.6	0	0			54	-		355	1	0810175053493
-Alani Cherry Bomb Energy Drink	3	0	0.3	0	0			51	-		355	1	0810175042145
-Alani My Winter Wonderland Energy Drink	4	0	0.8	0	0			54	-		355	1	0810030519676
-Alani Nu Hawaiian Shaved Ice Pre-workout	0	0	0	0					-		10		0810030518686
+Alani Cherry Bomb Energy Drink	3	0	0.3	0	0			51	-		355	1	0810175042145	can:355
+Alani My Winter Wonderland Energy Drink	4	0	0.8	0	0			54	-		355	1	0810030519676	canette:355
+Alani Nu Hawaiian Shaved Ice Pre-workout	0	0	0	0					-		10		0810030518686	mesure:10
 Alani Nu Winter Wonderland Energy Drink	4	0	0.8	0	0			51	-		355	1	0810175041162
 Alasko 3 Berry Mix	57	0.7	13.6	0.7	7.9	5	0	1	-		140		0695058007806
-Alasko Stir-Fry Blend	29	2.4	5.9	0.2	2.4	2.4	0	12	-		85		0695058010264
+Alasko Stir-Fry Blend	29	2.4	5.9	0.2	2.4	2.4	0	12	-		85		0695058010264	cup:113.3
 Bulk Beta Alanine	0	0	0	0					-		100		5060343740631
-Cal & Gary's Wild Caught Harvest Grain Alaskan Cod	157	11.4	22.9	2.1	1.4			500	-		70		0685666005578
+Cal & Gary's Wild Caught Harvest Grain Alaskan Cod	157	11.4	22.9	2.1	1.4			500	-		70		0685666005578	fillet:70
 Compliments Lobster Flavoured Alaskan Pollock	90	7	17	0	4		0	136	-				0055742500745
 Great Value Wild Caught Alaskan Pollock	60	15	0	0.5	0	0	0.2	180	-				0627735221939
-Great Value Wild Caught Alaskan Pollock Fillet	62	14.2	0	0.4			0.1	195	-		113		0627735264356
+Great Value Wild Caught Alaskan Pollock Fillet	62	14.2	0	0.4			0.1	195	-		113		0627735264356	fillet:113
 Alani Sherbet Swirl	4	0	0.6	0	0	0	0	54	-		355	1	0289001040493
-Marketside Alaska Sockeye Salmon	150	25	0	5	0	0	1	90	-		112		0261666813322
-Alacena Mayonesa	733	0	0	80	0	0	13.3	540	-		15		7750243083805
-Aladdin Hummus Roast garlic	179	7.1	17.9	8.9	0	0	0	214	-		28		0033255994756
+Marketside Alaska Sockeye Salmon	150	25	0	5	0	0	1	90	-		112		0261666813322	fillets:112
+Alacena Mayonesa	733	0	0	80	0	0	13.3	540	-		15		7750243083805	cucharada:15
+Aladdin Hummus Roast garlic	179	7.1	17.9	8.9	0	0	0	214	-		28		0033255994756	ozl:28
 Aladdin Roasted Red Pepper Hummus	191	7.4	17.6	8.8	0	1.5	1.5	206	-		68		0003325599478
 Alambra Cow Yogurt 3%	65	5.5	3.8	3	3.5		1.5	51	-		125		5290093000123
-Alamo Candy Spicy Sour Bears	357	3.6	89.3	0	60.7	0	0	929	-		28		0730742106714
-Alan Sour Water Melon Slices	333	0	84.6	0	64.1	0	0	90	-		39		0058400218402
-Alani Blue Slush Energy Drink	3	0	0.3	0	0			51	-		355	1	0111030515135
+Alamo Candy Spicy Sour Bears	357	3.6	89.3	0	60.7	0	0	929	-		28		0730742106714	z:2.8
+Alan Sour Water Melon Slices	333	0	84.6	0	64.1	0	0	90	-		39		0058400218402	piece:5.6
+Alani Blue Slush Energy Drink	3	0	0.3	0	0			51	-		355	1	0111030515135	can:355
 Alani Cookies N Cream Protien Shake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0810030509875
-Alani Cosmic Stardust Preworkout	0	0	0	0					-		10		0810030518693
-Alani Nu Cookies And Cream Shake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0724464621075
-Alani Nu Cosmic Stardust	4	0	0.6	0				51	-		355	1	0010030511258
-Alani Nu Munchies Fit Snacks Protein Bar	420	30	38	18	6	2	12	620	-		50		0810030519249
-Alani Nu Munchies Protein Shake	45	8.5	2	0.8	0.8	0.8	0.4	68	-		355	1	0810030519799
-Alani Nu Watermelon Wave Energy Drink	3	0	0.6	0	0			54	-		355	1	0080313012563
-Alani Nu Watermelon Wave Energy Water	3	0	0.6	0				48	-		355	1	0824464510482
-Alani Nutrition Strawberry Shortcake Protein Shake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0810030519362
-Alani Protein Shake Strawberry	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0010030519782
-Alaska Frontier Chocolates Toffee Crunch	520	6	58	30	56	2	18	60	-		50		0092163042553
-Alaskan Snow Legs Crab - Flavoured Seafood	94	9.4	10.6	1.8	3.5			506	-		85		0765352301501
-Alasko California Blend	29	2.4	5.9	0.4	2.4	2.4	0.1	41	-		85		0695058509119
-Alasko Cauliflower	24	2.4	4.7	0.2	2.4	2.4	0.1	29	-		85		0695058503018
-Alasko Cauliflower, Broccoli And Carrots Mix	29	2.4	5.9	0.4	2.4	2.4		41	-		85		0695058260850
-Alasko Dark Sweet Cherries	64	0.7	15.7	0	12.9	2.1	0	0	-		140		60581310
-Alasko Diced Carrots	35	1.2	8.2	0.5	4.7	3.5	0	71	-		85		0695058107001
-Alasko Diced White Onions	41	1.2	9.4	0.1	4.7	1.2	0	4	-		85		0695058006700
+Alani Cosmic Stardust Preworkout	0	0	0	0					-		10		0810030518693	scoop:10
+Alani Nu Cookies And Cream Shake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0724464621075	bottle:355
+Alani Nu Cosmic Stardust	4	0	0.6	0				51	-		355	1	0010030511258	can:355
+Alani Nu Munchies Fit Snacks Protein Bar	420	30	38	18	6	2	12	620	-		50		0810030519249	bar:50
+Alani Nu Munchies Protein Shake	45	8.5	2	0.8	0.8	0.8	0.4	68	-		355	1	0810030519799	bouteille:355
+Alani Nu Watermelon Wave Energy Drink	3	0	0.6	0	0			54	-		355	1	0080313012563	canette:355
+Alani Nu Watermelon Wave Energy Water	3	0	0.6	0				48	-		355	1	0824464510482	can:355
+Alani Nutrition Strawberry Shortcake Protein Shake	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0810030519362	bottle:355
+Alani Protein Shake Strawberry	45	8.5	1.7	0.8	0.8	0.8	0.4	68	-		355	1	0010030519782	bottle:355
+Alaska Frontier Chocolates Toffee Crunch	520	6	58	30	56	2	18	60	-		50		0092163042553	bar:50
+Alaskan Snow Legs Crab - Flavoured Seafood	94	9.4	10.6	1.8	3.5			506	-		85		0765352301501	piece:21.2
+Alasko California Blend	29	2.4	5.9	0.4	2.4	2.4	0.1	41	-		85		0695058509119	cup:113.3
+Alasko Cauliflower	24	2.4	4.7	0.2	2.4	2.4	0.1	29	-		85		0695058503018	cup:113.3
+Alasko Cauliflower, Broccoli And Carrots Mix	29	2.4	5.9	0.4	2.4	2.4		41	-		85		0695058260850	cup:113.3
+Alasko Dark Sweet Cherries	64	0.7	15.7	0	12.9	2.1	0	0	-		140		60581310	cup:140
+Alasko Diced Carrots	35	1.2	8.2	0.5	4.7	3.5	0	71	-		85		0695058107001	cup:127.4
+Alasko Diced White Onions	41	1.2	9.4	0.1	4.7	1.2	0	4	-		85		0695058006700	cup:127.4
 Alasko Fajita Mix	24	1.2	5.9	0.1	0	1.2	0	6	-		85		0695058260935
-Alasko Fiesta fFruit Blend	43	0.7	11.4	0.2	7.1	2.9	0	1	-		140		0695058261499
-Alasko Frozen Fruit Blend	64	0.7	15	0.3	8.6	2.1		1	-		140		0695058261383
-Alasko Frozen chopped kale	29	2.4	4.7	0.5	0	2.4	0.1	18	-		85		0695058024001
-Alasko Mirepoix	29	1.2	5.9	0.4	2.4	2.4	0	59	-		85		0695058001774
+Alasko Fiesta fFruit Blend	43	0.7	11.4	0.2	7.1	2.9	0	1	-		140		0695058261499	cup:140
+Alasko Frozen Fruit Blend	64	0.7	15	0.3	8.6	2.1		1	-		140		0695058261383	cup:140
+Alasko Frozen chopped kale	29	2.4	4.7	0.5	0	2.4	0.1	18	-		85		0695058024001	cup:85
+Alasko Mirepoix	29	1.2	5.9	0.4	2.4	2.4	0	59	-		85		0695058001774	cup:128.8
 Alasko Oignons Blanc en Dés	41	1.2	9.4	0.1	4.7	1.2	0	4	-		85		0695058260416
-Alasko Sitfry veggies	41	2.4	8.4	0	1.2	2.4	0	24	-		85		0695058260959
-Alasko Spaghetti Mix Vegetables	24	1.2	5.9	0.2	2.4	2.4	0	35	-		85		0695058010202
+Alasko Sitfry veggies	41	2.4	8.4	0	1.2	2.4	0	24	-		85		0695058260959	cup:113.3
+Alasko Spaghetti Mix Vegetables	24	1.2	5.9	0.2	2.4	2.4	0	35	-		85		0695058010202	cup:127.4
 Farm Boy Alabama Chicken Breast Cutlet	170	21	1	9	0	0	1.5	320	-		100		0271178008772
-Farm Boy Alabama Chicken Thighs	176	18.4	0.8	10.4	0.8	0	2	416	-		125		0271313810192
-Farm Boy Boneless Skinless Alabama Chicken Thighs	176	18.4	0.8	10.4	0.8	0	2	416	-		125		0271313107803
+Farm Boy Alabama Chicken Thighs	176	18.4	0.8	10.4	0.8	0	2	416	-		125		0271313810192	piece:166.7
+Farm Boy Boneless Skinless Alabama Chicken Thighs	176	18.4	0.8	10.4	0.8	0	2	416	-		125		0271313107803	piece:166.7
 Farm Boy Chicken Breast Cutlet Alabama Filet Removed	180	23	1	9	1	0	1	440	-		100		0271178008253
 Farm Boy Chicken Breast Cutlet Alabama Fillet Removed	170	21	1	9	0	0	1.5	320	-		100		0271178011000
-Farmboy Alabama Chicken Thighs	176	18.4	0.8	10.4	0.8	0	2	416	-		125		0271313012411
+Farmboy Alabama Chicken Thighs	176	18.4	0.8	10.4	0.8	0	2	416	-		125		0271313012411	piece:166.7
 Great Value Wild Caught Alaskan Pollock Fillets	56	12.8	0.8	0.4	0	0	0.1	144	-		125		0627735282329
-Let's Cook Greek - Artichokes Ala Polita Barba Stathis	79	3	17	1	2	4	0	60	-		100		5201262224080
-Morrisons Wild Alaskan Coho Salmon	148	20.8	0	7.3	0	0	1.6	800	-		107		5010251953470
+Let's Cook Greek - Artichokes Ala Polita Barba Stathis	79	3	17	1	2	4	0	60	-		100		5201262224080	cup:33.3
+Morrisons Wild Alaskan Coho Salmon	148	20.8	0	7.3	0	0	1.6	800	-		107		5010251953470	can:214
 Sea Joy Food Alaskan Salmon Wellington	268	11.3	14.8	18.3	1.4	1.4	7.7	296	-				0789091610816
-Sea quest Crab Flavoured Alaska pollock	100	8	16	0	4	0	0	550	-		100		0080383668356
+Sea quest Crab Flavoured Alaska pollock	100	8	16	0	4	0	0	550	-		100		0080383668356	piece:7.7
 Alad Pita Chip Sel De Mer	162	3.8	25	4.4	0	1.2	0	225	-				0280203703490
 Saumon rose sauvage Alaska	175	16.8	7.3	8.8	0	0	1.1	336	-				0061763100734
 Wild Alaskan Sole	91	18.8	0	1.2	0	0	0	81	-				0628827001484

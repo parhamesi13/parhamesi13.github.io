@@ -8,7 +8,7 @@ Carrefour Pomme Sans sucres ajoutés*	63	0	13	0.6	11	2	0.2	0	1	300			35600709696
 Albona Sucre en poudre-Fine granulation	400	0	100	0	100	0	0	0	2		100		26005010
 Pasquier Biscottes Sans sucres ajoutés Blé complet	384	14	62	6.2	3.4	12	0.7	440	4	300	33		3182180001996
 Bjorg Avoine sans sucres	29	0.8	4.5	0.9	0.5	1.1	0.2	35	3		100	1	3229820801087
-Gerblé Cookie Chocolat saveur noisette Sans sucres	445	8	64	20	0	6	3.6	71	4	322 330 500 503 965	11		3175681290297
+Gerblé Cookie Chocolat saveur noisette Sans sucres	445	8	64	20	0	6	3.6	71	4	322 330 500 503 965	11		3175681290297	cookie:10.8
 Brioche Pasquier Grilletine au froment sans sucres ajoutés	425	13	68	9.6	1.7	7.4	2	356	4	300 965	100		3182180001477
 Les Pâtissades (Aldi) Brioche Tressée aux perles de sucre	332	6.5	54	9.9	23		4.6	320	4	160a 471 481			26039886
 Gerblé Sablés sans sucres saveur citron yuzu	424	6	72	15	0	5.1	1.2	88	4	322 330 503 965	11		3175681134935
@@ -26,7 +26,7 @@ Nesquik Moins de sucres	65	3.6	7.1	1.8	6.3	2.3	1.1	56	4	322	210		8445291604117
 Bien PAIN MIE SANDWICH BIO* COMPLET Sans sucres ajoutés 500G	252	10	38	5.1	1.9	6.9	0.5	396	4	300	33		3760049794373
 Bjorg Muesli sans sucres ajoutés raisin figue datte abricot	352	11	59	5.8	14	10	0.9	12	3		60		3229820797946
 Vemondo Boisson à l'amande, sans sucres	14	0.5	0	1.2	0	0.2	0.1	52	4	322 418	250	1	4056489346357
-Jacquet Maxi Tranches Sans sucre ajouté Nature	261	8	43	5	3.4	5	0.4	440	4		39		3029330022411
+Jacquet Maxi Tranches Sans sucre ajouté Nature	261	8	43	5	3.4	5	0.4	440	4		39		3029330022411	tranche:39.3
 Pasquier Grilletine Sans sucres ajoutés Blé complet	411	13	61	10	2.1	12.7	2.4	360	4	300	100		3182180002542
 Harrys Pain 100% mie nature sans sucre ajouté	262	7.1	44.7	5	5.6	4.9	0.4	400	4		50		3228857001118
 Lucien Georgelin Abricot sans sucres ajoutés	105	0.8	25.6	0.5	25.6	11.2	0	10	4	440	17		3330720244000
@@ -49,7 +49,7 @@ Harrys Pain Extra Moelleux Nature Sans Sucres Ajoutés	281	8	49	5.2	7	3.5	0.5	44
 Andros Confiture fraise -30% de sucres	164	0.3	40	0.1	40	1.1	0	0	4	440			3045320008401
 Kirkland Sucre biologique	399	0	99.8	0	99.8	0	0	2	2		4		0096619605132
 100 % Cacao Non Sucré	392	21.7	15	21	0.9	27.9	13	100	1		100		3173286464341
-Natura Amande Non Sucrée	12	0.4	0.8	1	0	0.4	0.1	42	-		250	1	0063667091064
+Natura Amande Non Sucrée	12	0.4	0.8	1	0	0.4	0.1	42	-		250	1	0063667091064	cup:250
 Sojasun Soja Nature Sans Sucre	43	4.7	0.5	2.6	0.5		0.5	315	1		100	1	3273220080108
 Carrefour BIO Biscottes blé complet Sans sucres* et sans sel ajoutés	383	14	69	3.5	3	9.9	0.4	8	4	300			3560071433277
 Marque Repère Poudre pur cacao non sucré	396	21	16	22	0.9	25	14	4	1	501	100		3564700748435
@@ -68,7 +68,7 @@ Sojasun Nature Sans Sucres	41	4.6	0.5	2.4	0.5	0	0.4	0	4		100		3273220081068
 Bien Pain de mie grandes tranches nature sans sucres ajoutés 500G	286	7.6	48	6.3	2.4	3.5	0.6	440	4	300	33		3760049794380
 Harrys Brioche tressée nature allegée en sucres sans additifs 450g	351	8.7	44	14	10	7	1.2	328	4		45		3228857002313
 Les 2 Vaches Yaourt Bio, Sucré, Au Jus De Citron	87	3.6	11.9	3.1	11.9	0.1	2.2	56	4	406			3661344221819
-Red Band Sour Suckers	375	0	92.5	0	55	0	0	188	4	270 428	40		0055656206108
+Red Band Sour Suckers	375	0	92.5	0	55	0	0	188	4	270 428	40		0055656206108	piece:4
 Life Smart Pomme collation aux fruits non sucrée	53	0.3	12.4	0	9.7	0.9	0	0	-				0059749977609
 Sirop Aromatisé à La Fraise Nesquik (moins De Sucre)	400	0	93.3	0	73.3		0	0	4	202 296			0055000200240
 Jacquet 22 TRANCHES SANS CROUTE Nature Sans Sucres Ajoutés	273	8.7	48	4.2	5.5	4.3	0.5	440	4	200 282 300 322 415 471	22		3029330068549
@@ -125,7 +125,7 @@ Alter Eco Sucre Complet Muscovado	394	0.5	98	0	95	0	0	28	2				3700214610480
 Pasquier Biscottes sans sucres ajoutés	400	11	75	4.5	2.5	8.7	0.6	628	4	300	33		3182180002009
 Danone Yaourt brassé sans sucre	66	3	6.7	3	0		2	0					6111032009238
 Bio Village Purée de fruits pomme sans sucres ajoutés bio	51	0.5	12	0.5	11	1.4	0.1	0	1	300	100		3564707121118
-Success Quinoa Tri-Color	349	14	55.8	7	2.3	9.3	0.7	12	1		43		0017400140755
+Success Quinoa Tri-Color	349	14	55.8	7	2.3	9.3	0.7	12	1		43		0017400140755	cup:86
 Carrefour BIO Lait végétal Coco sans sucres ajoutés	26	0	1.8	1.8	0.8	0	1.6	20	4			1	3560071261030
 Biocoop Boisson amande intense sans sucre	45	1.7	0.7	3.9	0	0.7	0.3	0	1			1	3760121216588
 Coca-Cola Fuze Tea sans sucre	1	0	0	0	0	0	0	20	4	300 330 331 950 951 955	100	1	5449000335135
@@ -148,7 +148,7 @@ Yoplait Yaourt Nature sucré	88	3	11	3.2	11	0.1	2.1	48	3		125		3329770052031
 L'abricot sans sucres ajoutés	150	0.7	32	0.5	27	8	0.1	40	4	440			3256229963535
 Knorr Succulent Chicken	21	1.8	2.1	1.8	1.8	1.8	0.4	1571	4	160a 392 410 415	28		8712566479368
 Jacquet Crousti Moelleux Nature Sans Sucres Ajoutés 730g	255	8.7	46	3.2	3.9	3.5	0.3	440	4		61		3029330003526
-Life Smart Compote de pommes non sucrée	48	0.2	12.8	0	10.4	1.6	0	0	1		125	1	0059749978118
+Life Smart Compote de pommes non sucrée	48	0.2	12.8	0	10.4	1.6	0	0	1		125	1	0059749978118	cup:250
 La fournee doree La Gâche Tranchée au sucre x 14 tranches	338	8	53	10	16	0	4.7	440	4	160a			3587220221509
 Begin Say Sucre Cassonade	400	0	100	0	100	0	0	0	2		1000		3174660024991
 Daddy Sucre Cassonnade	400	0	100	0	100	0	0	0	2				3165430501002
@@ -173,7 +173,7 @@ Fanta Boisson rafraîchissante au jus d'orange avec sucre et édulcorants	27	0	6
 Croustade aux pommes et au sucre à la crème	318	2.8	42.1	15.9	25.2	0.9	6.5	107	-				0059749940610
 Jus de pomme (non sucré, fait de concentré)	45	0	11	0	10		0		-				0055742553680
 Harrys Goûter moelleux fourrés chocolat choco mousse moins de sucres 280g x8	356	7.8	44.8	15.2	17.4	4.2	6.5	125	4	412 471	35		3228857002290
-Vahine Sucre vanillé Madagascar à la vanille Bourbon (5 sachets)imp	391	0	97	0	96	0	5.1	12	2		8		3179142704705
+Vahine Sucre vanillé Madagascar à la vanille Bourbon (5 sachets)imp	391	0	97	0	96	0	5.1	12	2		8		3179142704705	sachet:7.5
 Coca-Cola Zéro sucres	0	0	0	0	0		0	4	4	150d 331 338 950 951 960c		1	5000112558265
 Oasis sans sucre	3	0	0.5	0	0.5	0	0	0	4	160c 296 300 330 950 955		1	3124480196774
 Yop p'tit yop Yaourt à boire sucré aromatisé	65	3	10.6	0.8	10.5	0.1	0.5	48	4		100		3329770048706
@@ -191,7 +191,7 @@ Enmer Pain de sucre	400	0	100	0	0		0	0					6111029000040
 Société des Produits Nestlé NESQUIK Moins de Sucres	68	3.8	7.6	1.9	6.3	1.9	1.1	48	4	322	210		7613035530799
 Biocoop Boisson noisette sans sucre	31	0.6	0.6	2.9	0	0.5	0.2	20	3			1	3760121216595
 Lait Concentré Demi-écrémé, Non Sucré, 410 Grammes, Marque Régilait	112	6.9	12	4	12	0	2.7	112	4	339 407			3043933593703
-Success Brown Rice	360	8	78	3	0	4	0	0	1		50		0017400100780
+Success Brown Rice	360	8	78	3	0	4	0	0	1		50		0017400100780	bag:100
 Jacquet Brasserie burger nature sans sucres ajoutes x4	288	8.6	49	5.4	5.8	4.3	0.5	520	4		82		3029330070023
 Béghin SayTereos Sucre en poudre	400	0	100	0	100	0	0	0	2				3174660000896
 Simply Compote de pommes allégée en sucres*	61	0	14	0	14	1.8	0	0	3				3560070343041
@@ -226,18 +226,18 @@ Bouton d'or Ketchup allégé en sucre	58	1.6	12	0	11	1.8	0	480	3		15		3250391282
 Rocher Suchard noir	570	5.2	50.5	37.5	47.5	5	16.5	112	4	322 476	35		3664346306652
 The Collective Suckies peach and apricot	73	3.9	8.9	2.5	7.5	0	1.7	40	4		90		5056138201821
 Carrefour Sucre en Poudre	400	0	100	0	100	0	0	0	2				3560071410964
-Success Jasmine Fragrant Thai Rice	360	8	80	0	0	0	0.2	0	1		50		0017400100766
+Success Jasmine Fragrant Thai Rice	360	8	80	0	0	0	0.2	0	1		50		0017400100766	bag:100
 Kroger Succo di frutta pera	56	0	13	0	13		0	0	-				11218777
 Gerblé Brownies sans sucres	373	6.4	51	22	0	2.4	4.1	144	4	1510 322 330 412 420 422 500 965	25		3175681302969
-Success White Rice	360	6	82	0	0	2	0	0			50		0017400102074
+Success White Rice	360	6	82	0	0	2	0	0			50		0017400102074	bag:150.2
 Lindt Chocolat au lait sans sucre ajouté	510	7	52	37	0.9		22		-		12		04314769
 The Collective Suckies mango & peach	67	4	6.7	2.6	6.1	0	1.6	50	4		90		5056138201760
 Daddy Sucre fleur de coco	408	1.8	96.6	1.5	95.8	0.8			2		100		0162347010101
 Artisan tradition Brisures de caroube non sucrées	600	2.7	53.3	44	0	6.7	40		4	322			0628739227576
 La Milanaise Sucre de canne blond biologique	400	0	100	0	100	0	0	0	2		5		0627062025514
-Fruitee Gummee Sour Gummy Suckers	325	5	77.5	0	57.5			12	4	102 110 129 133 296 330 334 422 428	40		0667888033447
+Fruitee Gummee Sour Gummy Suckers	325	5	77.5	0	57.5			12	4	102 110 129 133 296 330 334 422 428	40		0667888033447	piece:5
 No Name Gaufrettes sucrées avec garniture crémeuse noisette	514	5.7	65.7	25.7	22.9	1	14.3	157	4	322 500	35		0060383022716
-PC - Biologique Purée de pommes - Pomme et cannelle non sucré	45	0.4	11	0	9	1	0	3	1		100	1	0060383709013
+PC - Biologique Purée de pommes - Pomme et cannelle non sucré	45	0.4	11	0	9	1	0	3	1		100	1	0060383709013	contenant:100
 Quaker Gruau Instantané (pomme Cannelle Et Sucre)	379	10.3	72.4	5.2	13.8		1	483	-				0055577102572
 Succes Champignons	20	1.6	3.2	0.3	0	1.6	0.1	240			125	1	0066942570001
 The Collective Suckies	78	3.7	9.6	2.7	8		1.9	36	4				5056138201869
@@ -249,7 +249,7 @@ Organic traditions Sucre de noix de coco bio	250	0	75	0	75	0	0	0			4		0627733010
 President's Choice Cornets sucrés	414	7.7	92.3	1.5	15.4	0	0	1538	4	150 322	13		06033835
 Success Fruit Cocktail in Light Syrup	60	0.6	15	0	13.8	1.2	0	6	4	127 330	167	1	0066942300400
 la Perruche Morceaux De Sucre De Canne Pure	400	0	100	0	100	0	0	0	2		5		0062426070340
-Bassé Sweet & Spicy Pub Mix / Mélange Pub Sucré et Épicé	520	16	42	34	12	6	5	600	4	322 414 415	50		0626394377209
+Bassé Sweet & Spicy Pub Mix / Mélange Pub Sucré et Épicé	520	16	42	34	12	6	5	600	4	322 414 415	50		0626394377209	cup:100
 Gadoua sans sucre ajouté	262	10	47.5	3.8	1.2	2.5	1.2	525	4	200 282 481			0056573000046
 Nature Valley Barres Sucrées Salées (arachides)	170	0	20	8	7	1	2.5	56	4	306 322 392 422 500	35		0065633425149
 No Name Brisures de chocolat mi-sucré	533	6.7	66.7	26.7	60		16.7	0	4	322			0060383092856
@@ -257,7 +257,7 @@ Beghin Say Sucre blond pure canne	400	0	100	0	100		0	0	2				0062426226051
 Canada Dry Ginger Ale zéro sucre	0	0	0	0	0			34	4	150a 211 296 330 331 385 950 951	222	1	0062100011287
 Collation aux fruits pommes et bleuets non sucrée	53	0.3	12.4	0	9.7		0	0	4				0059749978064
 Putter's Cornichons sucrés	67	0.7	16.7	0	16.7		0	383	-				0066015003108
-Pillsbury Biscuit au sucre	423	3.8	61.5	17.3	34.6	0	5.8	327	4	102 500	26		0069700118651
+Pillsbury Biscuit au sucre	423	3.8	61.5	17.3	34.6	0	5.8	327	4	102 500	26		0069700118651	cookie:13
 Pépites de chocolat non sucré	667	13.3	0	60	0	7.4	33.3	11	3				0752612240106
 Zen sucre et sale	420	12	66	14	17	7.4	3	360	4				0883366000606
 Compass Canneberges séchées sucrées	350	1	85	0	72.5		0	0	-				0068297800260
@@ -285,8 +285,8 @@ President's Choice Bread & Butter Sucrés Sweet Pickles	107	0.4	25	0	21.4	0	0	57
 Selection Collation pomme sucrée	71	0	18.6	0	14.2		0	0	-				0059749898843
 Selection Noix de coco sucrée	467	6.7	53.3	30	33.3		26.7	133	-				0059749903493
 Selection Pomme fraise collation aux fruits sucrée	80	0.2	19.2	0	15.2		0	0	-				0059749948975
-St-Donat Bakery Tourbillons sucre a la crème	432	4.1	58.1	20.3	32.4	1	9.5	230	-		98		0058569150384
-St-Donat Tourbillons aux sucres et sirop d’érable	432	4.1	56.8	21.6	31.1	1	9.5	230	-		98		0058569170528
+St-Donat Bakery Tourbillons sucre a la crème	432	4.1	58.1	20.3	32.4	1	9.5	230	-		98		0058569150384	pie:586.8
+St-Donat Tourbillons aux sucres et sirop d’érable	432	4.1	56.8	21.6	31.1	1	9.5	230	-		98		0058569170528	pie:586.8
 Sucre brut	15	0	4	0	4		0	0	2				0624318115005
 Sucre de canne biologique	375	0	100	0	100	0	0	0	2				0805509310809
 Sucre granulé	375	0	100	0	100			0	2				0058891252312
@@ -321,44 +321,44 @@ The Collective Suckies Natural + Vit D	68	4.2	5.9	3.1	4.7		2.1	39	1		90		5056138
 Aldi Soft & succulent medjool dates	265	2.4	58.7	0.6	58	7.5	0.3	12	-				4088600428710
 Jimmy's Pop corn sucré classique	471	5.9	59.2	21.8	23.4	9.2	7.6		-		100		9780201372229
 Nestlé Lait concentré sucré	248	5.8	42.3	6.2	42.3	0	3.8	80			100		5410001015005
-TESCO CHICKEN CURRY MILDLY SPICED & AROMATIC Succu	102	11.2	3.7	4.2	2.6	1.9	0.6	265	4	160c	196		5057753905750
+TESCO CHICKEN CURRY MILDLY SPICED & AROMATIC Succu	102	11.2	3.7	4.2	2.6	1.9	0.6	265	4	160c	196		5057753905750	can:392
 Vitasoy Sweetened sucre	50	2.9	5.8	1.9	5.4	0	0.4	25	3		240	1	0061954000539
-Success Imports Ugly Cake	333	8.9	37.8	17.8	11.1	8.9	4.4	511	4	1442 202 420 422 471 473 475 481	45		0804467038343
+Success Imports Ugly Cake	333	8.9	37.8	17.8	11.1	8.9	4.4	511	4	1442 202 420 422 471 473 475 481	45		0804467038343	pack:45
 SuckerPunch Classic Kosher Dill Pickle Pack Chip Cut	15	0	2.9	0	1.5	0	0	485	3		68		0859994006686
 Dolait Yaourt nature sans sucre	14	0.9	0.9	0.7					4	1422 202 440	500		6500220585492
 Vita Suc juice	46	0.8	11.2	0	10.8	0	0	0					4840022005241
 Bensdorp Suchard express	380	4	81	3	78	5.7	1.4		-				3664346307680
-Bone Suckin' Sauce Hot sauce, hot	143	2.9	37.1	0	34.3	0	0	343	4	415	35		0754496111220
+Bone Suckin' Sauce Hot sauce, hot	143	2.9	37.1	0	34.3	0	0	343	4	415	35		0754496111220	tbsp:17.5
 SuckerPunch Gourmet Fiery Spice Garlic Dill Spears imp	36	0	7.1	0	3.6	0	0	821	-				0859994006518
-Suckerpunch Sweet Spiced Bread & Butter Pickle Chips	107	0	25	0	17.9		0	196	3		28		0859994006013
+Suckerpunch Sweet Spiced Bread & Butter Pickle Chips	107	0	25	0	17.9		0	196	3		28		0859994006013	chip:6.2
 Thai Agri Sauce sucrée et pimentée pour les rouleaux de printemps	286	0.6	71	0	65	0	0	1200		260			0016229911072
-Success Basmati Fragrant White Rice	360	10	78	0	0	1.1	0.2	14	1		50		0017400100391
-Success Import Matcha Red Bean Cake	345	7.3	43.6	16.4	23.6	1.8	3.6	273	4	202 235 281 422 450 500 575	55		0804467232758
+Success Basmati Fragrant White Rice	360	10	78	0	0	1.1	0.2	14	1		50		0017400100391	bag:100
+Success Import Matcha Red Bean Cake	345	7.3	43.6	16.4	23.6	1.8	3.6	273	4	202 235 281 422 450 500 575	55		0804467232758	piece:55
 Ker Cadelac Mini cake saveur citron sans sucres	102	1.4	17	4.8	0.5		0.4		-		30		03707221
-Bone Suckin' Sauce	149	2.9	37.1	0	37.1	0	0	343	4	415	35		0754496001224
-Jacobs Suchard Prince Polo Xxl Milk Chocolate Confection	540	6	64	28	42	2	16	190	4	322 476 500	50		0070221006532
+Bone Suckin' Sauce	149	2.9	37.1	0	37.1	0	0	343	4	415	35		0754496001224	tbsp:17.5
+Jacobs Suchard Prince Polo Xxl Milk Chocolate Confection	540	6	64	28	42	2	16	190	4	322 476 500	50		0070221006532	bar:50
 SuckerPunch Gourmet Spicy Ghost Pepper Bloody Mary Mix	21	0.8	4.2	0	2.5	0.8	0	292	3		120	1	0859994006037
 Sucrets cherry sore throat candies	0	0	0	0	0	0	0	0					0363736019198
 Canada Dry Soda gingembre ZERO SUCRE	0	0	0	0	0			35	-		375	1	06202617
-SuckerPunch Gourmet Bold Burger Kosher Dill Chips	18	0	3.6	0	3.6	0	0	1107			28		0859994006792
+SuckerPunch Gourmet Bold Burger Kosher Dill Chips	18	0	3.6	0	3.6	0	0	1107			28		0859994006792	chip:7
 Suzi Wan Sauce soja sucrée Ketjap saus	249	4.1	58	0.5	57	0.5	0.1		-		300		0042359654749
 Fresh Success Street Taco Seasoning Mix	303	0	60.6	0	30.3	0	0	3030	4				0041409016612
 Compote de pomme sans sucre	52	0.3	13.8	0.2	10.4		0	0	-				4250085788027
 DairyVale Greek style yoghurt Nature sucré	125	6.2	18.6	3.3	16.6		2.2	35	-		100		6091066158129
 Gustona Ton bucăți în suc propriu	102	24	0	0.7	0	0	0.2	433	-		100		5949065046835
-Irrésistible Cornet sucré	400	6.7	86.7	0	26.7	0	0	133	-		15		0059749997218
-Success Jasmine Rice Boil In Bag	360	8	80	0	0	0	0	0	-		50		0017400224943
+Irrésistible Cornet sucré	400	6.7	86.7	0	26.7	0	0	133	-		15		0059749997218	cone:15
+Success Jasmine Rice Boil In Bag	360	8	80	0	0	0	0	0	-		50		0017400224943	bag:166.7
 SuckerPunch Gourmet Kosher Dill Whole Pickles	36	0	7.1	0	0	0	0	1107	-				0859994006259
 Yoplait Yaourt à Boire, Sucré à La Pulpe De Fruit Aromatisé	34	1.4	4.8	0.8	4.8		0.5		-				3291330007839
-Success Import Cake Egg Tarts	400	8	38	24	14	12	4	460	-		50		0657467455340
+Success Import Cake Egg Tarts	400	8	38	24	14	12	4	460	-		50		0657467455340	pack:50
 Alnatura Porridge d’avoine et d’épeautre non sucré	380	13	50	8.5	1.3	9.9	1.5	16	-		100		12420423
 Conad Succo Pesca E Mela	38	0.7	7.9	0.2	7.9	0.7	0	0	-		200	1	8003170095229
 Cora Compote pomme sans sucres ajoutés	44	0.5	10	0.5	10	1.9			-		100		02119940
 Danone sans sucre	66	3	2	3					-		110		0052232002925
 Kasap sucuk	304	21.4	8	23.2	1.8	0	8	1036	-				0603608001228
 Le bio nature sucré	68	3.4	11.2	1	11.2		0.7		-		115		0034361897122
-Marks & Spencer Succulently Soft Apricots	217	2.2	48.6	0.4	28.7	5.1	0.1	12	1	220	30		29460175
-Biff's Plant Shack Succulent Jackfruit Burger	218	3.8	23.4	11.3	4.1	3.6	1.9	268	4	450 500	100		5060887590129
+Marks & Spencer Succulently Soft Apricots	217	2.2	48.6	0.4	28.7	5.1	0.1	12	1	220	30		29460175	handful:30
+Biff's Plant Shack Succulent Jackfruit Burger	218	3.8	23.4	11.3	4.1	3.6	1.9	268	4	450 500	100		5060887590129	burger:100
 Marks & Spencer Succulents Soft Raisin Medley	286	2.5	65.1	1.1	60.9	2.6	0.1	8	-				29460342
 Abénakis Sucanat	400	0	100	0	100	0	0	41	2		5		0006748630254
 Gaudet Tarte au Sucre	400	4	55	18	32	2.1	8	108	4	202 281 330 422			0056639200007
@@ -369,7 +369,7 @@ Jacquet Pain De Mie Nature Sans Sucres Ajoutés	271	8.9	50	3.2	4.5	3.4	0.3	440	4
 Viva panettone Le Bec Sucré Mapple panettone	386	6	50.6	16.9	24.1	1.2	9.6	241	4	418	83		0627987806403
 Mieux-Être Sucre de canne	399	0	99.8	0	99.8	0	0	2	2		4		0059749980777
 Sur Sweet Creamer Condensé Sucre	350	0	60	10	55	0	5	100	3		20		0628680000150
-2.79 Deluxe SCOTTISH 12 PORK & HONEY SUCCULENT SCO	296	16.7	7.1	22.1	5	1.2	7.3	613			52		4056489173342
+2.79 Deluxe SCOTTISH 12 PORK & HONEY SUCCULENT SCO	296	16.7	7.1	22.1	5	1.2	7.3	613			52		4056489173342	sausage:26
 Great Value Suçon en forme de coeur	400	0	93.3	0	66.7	0	0	0	4	322 422	15		0628915243178
 ste Julie Création Fudge Sucre à la Crème	140	0.4	31	2.5	27	0	1.5	20			40		0058023900258
 Sucrerie De La Montagne Sirop D'érable Pur	262	0	67.1	0.1	62.6	0	0	7	2			1	0621299005714
@@ -380,7 +380,7 @@ La Fraisonnée Tartinade (framboises-bleuets-sans Sucre)	15	0.1	3	0	3		0	0	-			1
 Marie Callender's Bol Poulet Teriyaki et Ananas Sucré	100	5.7	16.6	1.1	5.2	1.1	0.3	218	-				0031000003722
 No Name Cornichon sucrés	117	1	30	0	26.7	3.3	0	417	4	100 140 433			0060383735265
 Val Nature Barres Sucrées et Salées	486	11.4	57.1	22.9	20	5.7	7.1	400	-				00596398
-No Name Noix de coco rapée sucrée	533	3.3	53.3	33.3	33.3	13.3	30	100	3	1520	15		0060383657505
+No Name Noix de coco rapée sucrée	533	3.3	53.3	33.3	33.3	13.3	30	100	3	1520	15		0060383657505	tbsp:7.5
 Patea Succo di Melagrana & Bergamotto	48	0.3	11.6	0.3	9	0.2	0.1	0	-			1	8056515590415
 TESCO finest * Sausage & Mash *Succulent Cumberlan	155	6.3	11.3	9.1	3.4	1.3	3.5	228	4	160c 223 440 450	349		5059697257988
 Frank's Sauce red hot sucree	233	0.3	56.7	0	46.7		0	1533	4				0056200839230
@@ -389,10 +389,10 @@ Asda Sucralose Sweetner Tablets	325	3.6	83	0.5	73		0.1	168	-				5050854636578
 Choux a la creme succulents	386	5.3	33.3	28.1	19.3		17.5	132	-				0620255212043
 Compliments Sucettes glacées Double	80	0	18.7	0	14.7		0		-			1	0055742562927
 Compliments Sucettes glacées de rolly	90	0	22	0	18		0		-			1	0055742562941
-Cool & Simple Suck Confit Legs	420	11	1	42	0	0	14	370	-		100		0841161090239
+Cool & Simple Suck Confit Legs	420	11	1	42	0	0	14	370	-		100		0841161090239	morceau:133.3
 Great Value Relish verte sucrée	100	0	26.7	0	20		0	200					0628915827590
-Irrésistible (Metro) Tarte Croustade De Pommes et au Sucre à la Crème	296	3.2	36.8	15.2	20	0.8	6.4	120	-		125		0059749998253
-Lantic Sucre granulé	375	0	100	0	100	0	0	0	2		4		0058891251940
+Irrésistible (Metro) Tarte Croustade De Pommes et au Sucre à la Crème	296	3.2	36.8	15.2	20	0.8	6.4	120	-		125		0059749998253	pie:753
+Lantic Sucre granulé	375	0	100	0	100	0	0	0	2		4		0058891251940	tsp:4
 Laura Secord Chocolate Chips Semi-Sweet Mi-Sucre	467	6.7	66.7	26.7	53.3	6.7	16.7		4	322			0067300817349
 Mott's Collations aux fruits saveur fraises non sucrée	44	0.1	11.1	0	8.9		0		-				0065912000975
 No Name Purée de pomme sucré	96	0.8	23.2	0	20.8		0	0	-				0060383153854
@@ -404,8 +404,8 @@ Selection Chocolat pour la cuisson mi-sucré	476	4.8	61.9	31	47.6	9.5	19	0	-				
 Selection Green Verte Seeetened Relish Sucrée	100	0	20	0	20		0	633	-				0059749893527
 St-Hubert Tarte au sucre	400	3	57	18	36		6	340	-				0066701010311
 Yogourt Nature Sucré	80	8	8	2	7		1	0	-				0065684107186
-Aldi Specially Selecred Rich & Succulent Trout Fillets	226	26.4	0	13.3		0.2	2.4	83	-		100		4061461013578
-Ferme des Voltigeurs Tournedos de poitrine de poulet | BBQ sucré	190	18.5	2.5	11	2	0	2.2	225	-		200		0250166017880
+Aldi Specially Selecred Rich & Succulent Trout Fillets	226	26.4	0	13.3		0.2	2.4	83	-		100		4061461013578	fillet:100
+Ferme des Voltigeurs Tournedos de poitrine de poulet | BBQ sucré	190	18.5	2.5	11	2	0	2.2	225	-		200		0250166017880	tournedos:200
 Saveur Nature Charlevoix Sucre D’érable	367	0	90	0	88.3			0	2		60	1	0627987128628
 Kupiec Wafle Suche Podpłomyki Bez Cukru	384	12	72	4.7	0.5		0.5	92	-				5906747170189
 Mini Cakes Sucre Et Canelle	400	6.7	66.7	10	13.3		0	200					0816925021408
@@ -417,7 +417,7 @@ Bonbons gelefies sucres et acidule	300	5	75	0	72.5	0	0		-				0840258802281
 Breyers Croquants au sucre d'érable	96	0.8	17.6	2.8	13.6		2.4	40	-				0058779811105
 Cannes en sucre	385	0	100	0	69.2		0	0	4	129			0057800861331
 Chocolat noir 70% et sucre d’erable	480	8	48	36	28		24	0	-				0628006006361
-Co-op Gold Sour Suckers	350	0	85	0	85	0	0	100	-		40		0057316212085
+Co-op Gold Sour Suckers	350	0	85	0	85	0	0	100	-		40		0057316212085	morceaux:5.7
 Coca-Cola Coca cola zero sucre zero cafeine	0	0	0	0	0		0		-				0067000011177
 Compliments Jus d’orange (non sucré, fait de concentré)	35	0	9	0	7	0	0		-				0055742553697
 Compliments Muffin pomme et sucre a la creme	380	6	50	18	26	1	3.5	370	-				0068820136071
@@ -427,8 +427,8 @@ Cornichons sucres a l'érable	83	0.7	20	0	20	0	0	233	-				0067773010728
 Cornichons sucré « Encore un peu »	7	0	1.6	0	1.3		0	69	-				0818618000011
 Cornichons sucrés tranchés	36	0	7.1	0	7.1		0	714	-				0872425000848
 DanActive 40% moins de sucre	54	3.2	7.5	2.2	6.5		1.1		-			1	0056800323252
-Dulcinée's Tarte Au Sucre A L'ancienne	364	4.3	48.6	17.1	27.9		7.1	193	-		140		0628055753605
-Eau Tronc Sucré Cornet Au Sirop D’érable	429	3.6	60.7	17.9	53.6	0	12.5	196	-		28		0628942659010
+Dulcinée's Tarte Au Sucre A L'ancienne	364	4.3	48.6	17.1	27.9		7.1	193	-		140		0628055753605	slice:140
+Eau Tronc Sucré Cornet Au Sirop D’érable	429	3.6	60.7	17.9	53.6	0	12.5	196	-		28		0628942659010	cone:28
 Fruitsations non sucrée Bleuets	40	0.1	10	0	8		0		-				0065912000982
 Gatorade G2 1/2 sucre	8	0	2.2	0	2	0	0	44	-				0057271312295
 Granola sucré salé	378	11.1	57.8	13.3	17.8	8.9	2.2	300	-				0627987302608
@@ -437,14 +437,14 @@ Heinz Purée haricots verts et maïs sucré	47	1.6	7.8	0.8	3.9		0.8		-				057216
 Hershey's Kisses canne de sucre	524	7.1	64.3	26.2	54.8		16.7	95	-				0056600392533
 Irrésistibles Bleuets sauvages sans sucre ajouté	56	0	13.8	0	7.5		0	0	-				0059749966870
 Irrésistibles Compote de pommes non sucrée	60	0.1	15	0	12		0	0	-				0059749942140
-Kool-Aid Boisson sucrés	409	0	95.5	0	95.5			23	-		22		0066188049255
+Kool-Aid Boisson sucrés	409	0	95.5	0	95.5			23	-		22		0066188049255	tbsp:11
 Lait d’amande original non sucré	20	0.8	0.8	1.6	0		0.1	40	-				0059600048691
 Les Produits D’antan Concombres sucrés	114	0.3	31.4	0.3	2.9	0	0	943	-		28		0776697000059
 Mandarin orange dans l’eau sans sucre	14	0.2	3.7	0	3.7		0	0	-			1	0059749973090
-Michaud Buche sucre à la creme	375	2.5	42.5	21.2	31.2	0	6.2	212	-		80		0620737018354
+Michaud Buche sucre à la creme	375	2.5	42.5	21.2	31.2	0	6.2	212	-		80		0620737018354	log:720.7
 Oeufs au chocolat au lait enrobés de sucre	475	7.5	70	22.5	65		12.5	75	-				0664989631305
 Oignons marinés sucrés	117	0	30	0	26.7	0	0	450	-				0060903440419
-Pom Signature Petits Pains Sucrés De Style Hawaïen	257	8.6	48.6	4.3	5.7	2.9	0.6	386	-		35		0061077231223
+Pom Signature Petits Pains Sucrés De Style Hawaïen	257	8.6	48.6	4.3	5.7	2.9	0.6	386	-		35		0061077231223	petit pain:35
 Popcorn sucré salé	230	3	33	10	11	4	1	290	-				0830028003017
 Puree de pommes non sucre	47	0.3	12.7	0	10		0	0	-				0055369900188
 Quaker Oats Gruau instantané legerement sucre sucre	379	10.3	72.4	5.2	13.8	6.9	1	448	-				45199325
@@ -455,7 +455,7 @@ Sour suckers	375	2.5	90	0	52.5	0	0	200	-				0055656116100
 St-Hubert Sucre à La Crème	375	1	77.5	6.2	70	0	3.8	50	-				72517437
 SuChef Tequeños	427	14.6	20.8	32.3		1			-		96		0854510001022
 Suc de Mere și Afine	53	0.1	12.8	0.1	11.4	0	0		-				5941976902163
-Such Multigrain Puffs	431	9.2	60	16.9	4.6	3.1	3.1	754	-		65		0712179175648
+Such Multigrain Puffs	431	9.2	60	16.9	4.6	3.1	3.1	754	-		65		0712179175648	container:65
 Sucre De Canne Doré	375	0	100	0	100		0	0	2				0667390907014
 Sucre d'erable	375	0	100	0	100		0	0	2				0058891826117
 Sucre de canne bio	400	0	100	0	100	0	0	0	2				0816619000146
@@ -479,29 +479,29 @@ C’est Prêt! Tartelette Sucre et Pacane	350	2	36	22	25	1	7	135	-		100		0770974
 Florimeault Les Sucres Beurre érable	333	0	78.8	0	78.8	0	0	0	-		33		0812766002200
 Florimeault Les Sucres Cornets tire et sucre mou	338	0.4	82.7	0	69.2		0	12	-		26		0812766004297
 Ilios Maïs Sucré	72	1.6	13.6	1.2	7.2	1.6	0.2	192	-		125	1	0751488672837
-Krispy Kernels Snacks Sucré Salée	550	15	40	35	15	5	5	600	-		20		0064210006474
-L'atelier Sucré Caramel Pain d'épices	333	0.7	46.7	16.7	40	0	10	100	-		15		0628774393090
-Laura Secord Sucre À La Crème / Butter & Cream Fudge	425	1	77.5	12.5	62.5	0	8.8	38	-		40		0066525006750
+Krispy Kernels Snacks Sucré Salée	550	15	40	35	15	5	5	600	-		20		0064210006474	bag:20
+L'atelier Sucré Caramel Pain d'épices	333	0.7	46.7	16.7	40	0	10	100	-		15		0628774393090	tbsp:15
+Laura Secord Sucre À La Crème / Butter & Cream Fudge	425	1	77.5	12.5	62.5	0	8.8	38	-		40		0066525006750	morceaux:20
 Le Soleil de Sucre Northern Shrimps	90	16	1	2.5	1		0.5	620	-		100		0628011867223
 Materne Pom' potes sans sucres ajoutés	58	0.5	12.2	0.5	10.6	1.3	0.2		-		90		6071700403181
-Mega Snack Tartelette Au Sucre	420	4	61	18	40	1	8	135	-		100		0853350500177
-Panache Jambon au sucre d'érable	129	18.6	5.7	2.9	4.3	0	0.7	871	-		70		2068154017556
-Powerade Peach Sucker	23	0	5.8	0	5.8			68	-		710	1	0067000014017
-Red Band Jumbo Sour Suckers	375	0	90	0	55			150	-		40		0055656106156
-Selection Sucker Gummies	350	5	82.5	0	60	0	0	0	-		40		0059749970327
-Ste-Julie Sucre à la crème	350	1.2	75	6.2	67.5			50	-		40		0058023162359
-SuChef Beef & Cheese Taquitos	318	10.2	34.1	15.9	1.1	4.5	4	227	-		88		0854510001046
+Mega Snack Tartelette Au Sucre	420	4	61	18	40	1	8	135	-		100		0853350500177	pie:100
+Panache Jambon au sucre d'érable	129	18.6	5.7	2.9	4.3	0	0.7	871	-		70		2068154017556	thick slice:35
+Powerade Peach Sucker	23	0	5.8	0	5.8			68	-		710	1	0067000014017	bouteille:710
+Red Band Jumbo Sour Suckers	375	0	90	0	55			150	-		40		0055656106156	piece:20
+Selection Sucker Gummies	350	5	82.5	0	60	0	0	0	-		40		0059749970327	piece:5
+Ste-Julie Sucre à la crème	350	1.2	75	6.2	67.5			50	-		40		0058023162359	slab:160
+SuChef Beef & Cheese Taquitos	318	10.2	34.1	15.9	1.1	4.5	4	227	-		88		0854510001046	piece:22
 Success Mandatin orange segments in pear juice from concentrate	44	0.9	11.5	0					-				0066942371103
 Suci Bee Garden Acerola & Honey	318	0.1	79.3	0				2	-				4968027302865
-Sucre D’Or Cornet à L’érable	364	0.5	86.4	0	63.6	0	0	0	-		22		0887642008003
+Sucre D’Or Cornet à L’érable	364	0.5	86.4	0	63.6	0	0	0	-		22		0887642008003	cornet:22
 Sucre à la Crème pie St-Donat	237	1.9	34	11	15.7	1.6	3.8	201	-		125		0058569167115
 Sucrerie Des Aïeux Tire D’érable	350	0	85	0	80				-		20		0745125947716
-Sucreries Des Cantons Maple Butter	333	0	83.3	0	80				-		30		0629098305011
-Sélection Barres Sucrées Salées Arachide, Chocolat Noir Et Amandes	457	8.6	62.9	22.9	20	5.7	8.6	357	-		35		0059749998178
+Sucreries Des Cantons Maple Butter	333	0	83.3	0	80				-		30		0629098305011	tbsp:20
+Sélection Barres Sucrées Salées Arachide, Chocolat Noir Et Amandes	457	8.6	62.9	22.9	20	5.7	8.6	357	-		35		0059749998178	bar:35
 Terra Cacao Sucré	400	6.7	86.7	0	73.3	6.7	0	0	-		15		0066166102903
-Tesco Creamy & Succulent Chicken & Bacon Pie	244	8.8	23.9	12.4	1.9	1.1	5.9	320	-		167		5054402152411
-Vici Crêpes sweet / sucrées	208	5	28	8	12	0	1	40	-		50		4779059023860
-Western Family Sour Suckers	350	5	80	0	2.5	0	0	12	-		40		0062639376031
+Tesco Creamy & Succulent Chicken & Bacon Pie	244	8.8	23.9	12.4	1.9	1.1	5.9	320	-		167		5054402152411	pie:125.3
+Vici Crêpes sweet / sucrées	208	5	28	8	12	0	1	40	-		50		4779059023860	crepe:50
+Western Family Sour Suckers	350	5	80	0	2.5	0	0	12	-		40		0062639376031	piece:5
 Arachide sucrées	400	10	45	21.5	40		3.5		-				0772065380150
 Banane tranchées sucrées biologiques	525	2.5	57.5	32.5	35		30		-				0627793000989
 Beignets sucre & canelle	380	8	68	9	30	2	1	420	-				0767461575118

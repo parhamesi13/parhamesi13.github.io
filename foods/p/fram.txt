@@ -1,9 +1,9 @@
 Oasis Sorbet Pêche Pomme Framboise	110	0.5	27.2	0.5	21.9	0.2	0.1	20	4	415 461	40		3251510551002
 Charles & Alice Pommes Framboises x2	48	0.5	13.2	0.5	8.9	2.2	0.1	4	1	300	100		3297760097051
 Tic Tac Two Etui Framboise Citron	251	0.1	95.4	0.7	0		0.4	0	4	296 330 420 470b 955			80798026
-Cudey Bolachas Recheadas Framboesa	379	3.6	64.9	11.2	52.7	2	6.4	116	4	322 330 420 440 450 471 500	25		20005559
+Cudey Bolachas Recheadas Framboesa	379	3.6	64.9	11.2	52.7	2	6.4	116	4	322 330 420 440 450 471 500	25		20005559	cookie:12.5
 siggi's Skyr Framboise	88	8.9	8.9	1.9	8.4	0.3	1.4	40	3		140		3023290030547
-Oikos Yogourt grec fraises framboises	74	9.7	8.6	0	7.4	0	0	37	4	410	175		0056800561128
+Oikos Yogourt grec fraises framboises	74	9.7	8.6	0	7.4	0	0	37	4	410	175		0056800561128	cup:233.3
 Lu La Paille d'Or aux framboises	363	4.5	82	1.2	51	2.4	0.2	48	4	322 330 440 500	21		7622210422163
 Bjorg Biscuits fourrés aux framboises	432	5.5	67	15	38	3.3	3	192	4	322 330 500 503	100		3229820791074
 Les 2 Vaches Framboise délicate	90	3.8	12.1	2.8	12	0.3	1.9	56	4		115		3661344221796
@@ -25,7 +25,7 @@ Ferme Onésime Pouliot Framboise	49	1.2	5.8	0.8	5.4	4.3	0.1	2	1				0627843460480
 Kraft Vinaigrette aux framboises	200	0	13.3	13.3	13.3		1.3	833	4	202 385 415			0068100044133
 Mateina Framboise Yuzu	13	0	2.8	0	2.3		0	4	4	330	355	1	0628504157398
 Confiture de framboises	100	0.7	26.7	0.7	20	6.7	0	33	-				0069848049336
-Bonne Maman La madeleine cœur framboise	399	4.5	56.4	19	32	1.4	6.5	271	4	331 422 440 500	30		3178530421224
+Bonne Maman La madeleine cœur framboise	399	4.5	56.4	19	32	1.4	6.5	271	4	331 422 440 500	30		3178530421224	madeleine:30
 Danone Danoino aux fruits fraise framboise abricot 50 g x 6	102	6.4	12.7	2.9	12.1		2	32	4	1422 1442 330 412	50		3033491225253
 Ciao Energy Drink Framboise Abricot	17	0.3	4.2	0.4	4	0	0	0	4	960a		1	3770037280115
 Envia Dessert Végétal Framboise	101	0.5	16.7	3.8	11	0.7	3.4	0	4		100		4056489728283
@@ -95,7 +95,7 @@ Oatbox Barre d’avoine Cacao et framboise	333	8.3	70.8	8.3	16.7	20.8	1.2	62				
 Liberté Yogourt framboise rasberry	85	4.6	11.4	2.7	11.4		1.4	0	4	330 331 440			0065684009220
 Oh Bio Framboises biologiques	49	1.2	5.8	0.8	5.4	4.3	0.1	2	1				0627843460541
 Coaticook Crème Glacée Framboise	100	1.6	13.6	4.8	11.2		2.8		-			1	0059263020171
-Selection pommes et framboises	80	0.3	19.5	0	16.8	0.9	0	0	-		113		0059749898829
+Selection pommes et framboises	80	0.3	19.5	0	16.8	0.9	0	0	-		113		0059749898829	container:113
 Yoplait P'tit Yop framboise	70	2.5	9.5	2	9	0	1.2	38	4			1	0056920012029
 Irrésistibles Confiture de framboises	300	0	73.3	0	66.7		0	0	-		15	1	0059749962575
 Soygo - Framboise	82	4	9.6	3.2	4.8		0.4	12	-				0834914002351
@@ -147,19 +147,19 @@ Fraises et Framboises Guariguette	39	0.6	6	0.5	5.6	3.8	0	10	-				3760260720007
 Continente Seleção Sorvete Framboesa	126	0.4	30.5	0.4	27.2	0.6	0.3		-				5601312513001
 Kent Frambuazlı Topping Sos	250	0	63	0	55		0		-		25		8694587134696
 Mirinda framboise	145	0	36	0					-				6130743017479
-Sainsbury's Confiture de framboises (Seedless raspberry jam)	239	0.5	58.7	0.5	58	1.3	0.1	8	4	440	30		00176415
+Sainsbury's Confiture de framboises (Seedless raspberry jam)	239	0.5	58.7	0.5	58	1.3	0.1	8	4	440	30		00176415	piece:6
 Smucker's Mermelada De Frambuesa	238	0	62.9	0	44.3		0		4	330 440	21		0051500038048
 Astro Yougourt Balkan framboise chocolat blanc	147	4.5	18	6	17.8	0.4	4.1	60	4	406	175		0068200325767
 Maison Meneau Smoothie Banane Framboise Poire	63	0	16	0	16	0	0	0	4			1	0270090987264
-Fra’Mani Sweet Basil Smoked Sausage	259	17.6	3.5	18.8	3.5		5.9	671	3		85		0851568007976
+Fra’Mani Sweet Basil Smoked Sausage	259	17.6	3.5	18.8	3.5		5.9	671	3		85		0851568007976	sausage:85
 Colun Mi Yoghurt Batido Sabor Frambuesa	79	3.5	12.4	1.8	9.9		1.1	46	4	202 428 960	125		7802920242521
 P'tit Québec Framage marbré - Petit Québec	333	23.3	0	26.7	0	0	16.7	800	4		30		06887726
-Bonne Maman Le petit Cake framboise	444	6	50	25	26.9	2		1	-		25		3178530430066
+Bonne Maman Le petit Cake framboise	444	6	50	25	26.9	2		1	-		25		3178530430066	cake:25
 Pingo Doce Tortitas de grão-de-bico com chocolate e framboesa	451	11	61	17	17	4.8	10	120	-				5607047029381
-Fra'Mani Italian smoked sausage	235	18.8	0	17.6	0	0	5.9	718			85		0899075001254
-Häagen-Dazs Crème glacée Mangue et Framboise	319	4.2	29.2	20.8	27.8	1.4	12.5	42	-		72	1	0055000206471
-Silk Yogourt fraises framboises	87	1.7	11.3	3.5	7	1.7	2.2	30	-		115		0056800959789
-Jus orange framboise fruit de la passion - Oasis	48	0	11.6	0	10	0	0	6	-		250	1	0067311191483
+Fra'Mani Italian smoked sausage	235	18.8	0	17.6	0	0	5.9	718			85		0899075001254	link:85
+Häagen-Dazs Crème glacée Mangue et Framboise	319	4.2	29.2	20.8	27.8	1.4	12.5	42	-		72	1	0055000206471	barre:72
+Silk Yogourt fraises framboises	87	1.7	11.3	3.5	7	1.7	2.2	30	-		115		0056800959789	cup:57.5
+Jus orange framboise fruit de la passion - Oasis	48	0	11.6	0	10	0	0	6	-		250	1	0067311191483	cup:250
 Bolero frambuesa	2	0	0	0	0		0	0	-				3800048222092
 Royal Gelatina Sabor Frambuesa	375	12.5	75	0	75	0	0	750	-				7622300718985
 Sprouts framing market Organic cranberry sauce	157	0	38.6	0	35.7	1.4	0	0	-				0646670316555
@@ -170,7 +170,7 @@ Fra'mani Creamed Corn	131	3.1	16.2	6.2	2.3	1.5	3.9	377	-		130		0850038941529
 Golden Fruit Framboise surgelés	46	1.5	6.5	0.5	5.4		0.1		-		100		03611722
 Grido Crema helada sabor mascarpone con pulpa de arándanos, frambuesa y	208	3.7	28.3	8.8	20	0	7.2	67	-				7798183770072
 Maribel Confiture extra de framboises	239	0.4	57.1	0.2	57.1				-		100		07707551
-Fitbakes Whole frame Wrap	297	25	11.5	15	1	25		550	-		40		5060572340459
+Fitbakes Whole frame Wrap	297	25	11.5	15	1	25		550	-		40		5060572340459	wrap:40
 Nations Hydration Mountain Framboise Lightly Sparkling	1	0	0	0	0		0	0	-				9300624035114
 Quaker Barre tendre croustade aux framboise	385	3.8	76.9	7.7	19.2	7.7	1.9	173	4	1200 211 296 306 321 322 330 420 422 440 470a	26		0055577109632
 BerryFresh Framboise	47	1.2	10.7	0.4	5.3	5.4					68		0853085003332
@@ -192,7 +192,7 @@ Confiture de Framboise	250	0	60	0	60	0	0	0	-				0843602663736
 Dole Apples in Raspberry Gel / Pommes dans gelée aux framboises	73	0.1	18.7	0	17.1		0		-				0065250033352
 Dora Coulis Framboises Raspberry	267	0.3	66.7	0.2	61.7	3.3	0.2	17	-		60	1	0064819328670
 Hellmann's Vinaigrette framboises	200	0	13.3	15	13.3	0	1.7	767	-				0063350000298
-Island Frams Slim Milk	36	3.6	4.8	0.1	4.8	0	0	42	-		250	1	0057726002047
+Island Frams Slim Milk	36	3.6	4.8	0.1	4.8	0	0	42	-		250	1	0057726002047	cup:250
 Les Délices de Marie Confiture de frambouse	300	0.7	73.3	0	73.3	0	0	0	-				19064550
 Made Good Barres granola chocolat framboise	417	8.3	70.8	14.6	25		4.2		-				0687456216331
 Moss Berry Farm Raspberry Jam Confiture de Framboise	333	0.7	86.7	0.7	80	6.7	0	0	-		15	1	0779262222504
@@ -220,7 +220,7 @@ Coulis framboise et pommes	114	0.3	28.6	0.3	28.6		0.3		-				0628797200634
 Danone DanActive framboises-açaï	86	3.2	14	1.6	10.8		1.1	54	-				05682231
 Framboises à tartiner	133	0.7	33.3	0	33.3	0	0		-				0827913770024
 Häagen-Dazs Mangue et framboise	207	3.2	22.3	11.7	21.3	0.5	6.9		-				0055000202367
-Irrésistibles Double chocolat et Framboise	357	5.4	50	17	31.2	2.7	4.5	312	-		112		0059749986403
+Irrésistibles Double chocolat et Framboise	357	5.4	50	17	31.2	2.7	4.5	312	-		112		0059749986403	muffin:28
 Irrésistibles Explosion de framboise	390	4.9	40.2	24.4	28	2.4	9.8	207	-				0059749949903
 Irrésistibles Grenade mûre et framboise	40	0	10	0	9.2		0		-				0059749954723
 Irrésistibles Gâteau au fromage - Framboises	300	4	33	17	24		10	210	-				0059749912938
@@ -235,9 +235,9 @@ Les Givrés Sorbet framboise	96	0.8	24.8	0	21.6	2.4	0	0	-		125	1	0891840001315
 Liberté Dairy free framboise	91	0.6	10.3	5.1	5.7		4.6	6	-				0065684114610
 Limonade aux framboises	20	0.1	5.2	0	4.4	0.4	0		-				09000544
 Love Child yogourt millet poire banane framboises	90	2	18	1.5	11	2	0		-				0858860001152
-Metro Gateau Explosion de Framboise	383	3.7	38.3	24.7	27.2	2.5	9.9	185	-		81		0059749949897
+Metro Gateau Explosion de Framboise	383	3.7	38.3	24.7	27.2	2.5	9.9	185	-		81		0059749949897	cake:648
 Miel Pur Rucher des Framboisiers	300	0	85	0	80		0	0	2				0057327055008
-Mocktail Premium Clever Mojito Framboise	3	0	0.6	0	0	0	0	0	-		355	1	0854531000059
+Mocktail Premium Clever Mojito Framboise	3	0	0.6	0	0	0	0	0	-		355	1	0854531000059	can:355
 Nestea Canneberge blanche et framboise	167	0	33.3	0	33.3		0	3333	-				05500709
 Nestlé Splash framboises	0	0	0	0	0	0	0		-				0068274265549
 Nougattendre avec framboises et chocolat noir	444	4.4	68.9	15.6	57.8	2.2	3.3		-				92316477000499
@@ -259,26 +259,26 @@ Paquito Framboises surgelées	45	1.4	4.3	0.5	4.3	6.7	0.1		-		100		0254493114274
 Xpn Whey-X Vanille Framboise	349	65.7	11.4	4.3	0	0	3.4	309	-		35		0872214009144
 Aliments AGM Mousse Choco Framboise	286	2.9	41.4	11.4	31.4	0	5.7	157	-		70		0683979050032
 Avril Sorbet à la framboise	122	0.5	29.8	0.3	25	0	0.1	2	-		188	1	0083747001769
-Brix Jujube Énergétiques Érables Et Framboise	322	0	83.1	0	55.9	1.7	0	339	-		59		0628176736419
-Bulk IsoGen Juice Framboise Rouge	371	74.3	14.3	0.9	0	5.7		171	-		35		0200065031036
-Compliments Muffins chocolat & framboises	360	6	53	18	32	2	4	330	-		100		0068820136095
+Brix Jujube Énergétiques Érables Et Framboise	322	0	83.1	0	55.9	1.7	0	339	-		59		0628176736419	jujube:4.9
+Bulk IsoGen Juice Framboise Rouge	371	74.3	14.3	0.9	0	5.7		171	-		35		0200065031036	scoop:35
+Compliments Muffins chocolat & framboises	360	6	53	18	32	2	4	330	-		100		0068820136095	muffin:100
 Croque Framboise Raspberry Spread	100	0	26.7	0	6.7	6.7	0	0	-		15	1	0627843670148
-Farm Boy Raspberry Jam / Confiture aux framboises	367	0	86.7	0	86.7				-		15	1	0808912005867
-Flavora Yogourt Brebis Aux Framboises	105	6.3	11.4	4.6	9.7	0.6	2.9	30	-		175		0624212000025
-Journiee Limonade et framboises	13	2.5	0.3	0	0	0		3	-		355	1	0628288630186
+Farm Boy Raspberry Jam / Confiture aux framboises	367	0	86.7	0	86.7				-		15	1	0808912005867	table:15
+Flavora Yogourt Brebis Aux Framboises	105	6.3	11.4	4.6	9.7	0.6	2.9	30	-		175		0624212000025	cup:233.3
+Journiee Limonade et framboises	13	2.5	0.3	0	0	0		3	-		355	1	0628288630186	can:355
 Karma Framing Hydro	30	0.1	6	0				3	-		285	1	0628011454393
-Marché Richelieu Merite Chausson Framboise	375	4.5	51.1	17	22.7	1.1	6.8	295	-		88		0241582605492
+Marché Richelieu Merite Chausson Framboise	375	4.5	51.1	17	22.7	1.1	6.8	295	-		88		0241582605492	turnover:88
 Milsani Morango E Framboesa Logurte Para Beber	31	3.1	3.6	0.2			0.1		-		155		4068264013170
-Noroi Mojito Aux Framboises	3	0	0.6	0	0			14	-		355	1	0628190007106
-Provigo Chaussons aux Framboises	400	4.3	52.9	20	22.9	1.4	7.1	414	-		70		0260355805297
-Shop Santé ISOGen Framboise Bleu	371	74.3	14.3	0.9	0	0	0.3	171	-		35		0200070033643
-Shop Santé ISOGen Juice Framboise	371	74.3	14.3	0.9	0	5.7	0.3	171	-		35		0200065029873
+Noroi Mojito Aux Framboises	3	0	0.6	0	0			14	-		355	1	0628190007106	can:355
+Provigo Chaussons aux Framboises	400	4.3	52.9	20	22.9	1.4	7.1	414	-		70		0260355805297	chausson:70
+Shop Santé ISOGen Framboise Bleu	371	74.3	14.3	0.9	0	0	0.3	171	-		35		0200070033643	scoop:35
+Shop Santé ISOGen Juice Framboise	371	74.3	14.3	0.9	0	5.7	0.3	171	-		35		0200065029873	scoop:35
 Shop Santé Iso Juice Framboise	337	74.5	8.3	0	2.8	2.8	0	0	-		36		0200010021235
-Shop Santé Porc Aux Framboises	112	5.3	11.8	5	5.3	1.8	1	71	-		340		0990313570041
-Super C Chausson Au Framboises	375	4.5	51.1	17	22.7	1.1	6.8	295	-		88		0241582305798
-Terra Cafe Chocolat Chaud A La Framboise	400	6.7	86.7	0	73.3	6.7		0	-		15		0066166102194
+Shop Santé Porc Aux Framboises	112	5.3	11.8	5	5.3	1.8	1	71	-		340		0990313570041	container:340
+Super C Chausson Au Framboises	375	4.5	51.1	17	22.7	1.1	6.8	295	-		88		0241582305798	turnover:88
+Terra Cafe Chocolat Chaud A La Framboise	400	6.7	86.7	0	73.3	6.7		0	-		15		0066166102194	tbsp:7.5
 Upika Endurance Drink Framboise Bleue	345	0	86.2	0		0	0	1034	-		29		0627987843910
-Viral Beverages Sanair Framboise Bleu	1	0	0.4	0	0	0.4		42	-		473	1	0628634812648
+Viral Beverages Sanair Framboise Bleu	1	0	0.4	0	0	0.4		42	-		473	1	0628634812648	can:473
 Sorbet frambroise	91	0.5	21.6	0	15.9	3.4	0		-				0823885533018
 BCAA9.7 Framboise bleu	0	0	0	0	0		0	86	-				0627933022925
 Barre avoine et miel aux framboises	333	20	38.3	11.7	18.3	8.3	1.7		-				0697560013719

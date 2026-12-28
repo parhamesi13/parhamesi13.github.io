@@ -25,6 +25,18 @@ def tidy(s):
     s=re.sub(r'\s+',' ',s.replace('&quot;','"').replace('&amp;','&').replace('&#39;',"'")).strip(' ,.-')
     if s.isupper() or s.islower():s=re.sub(r"(^|[\s(/&-])([a-z])",lambda m:m[1]+m[2].upper(),s.lower())
     return s
+UNIT={'tablespoon':'tbsp','tablespoons':'tbsp','tbs':'tbsp','tbsps':'tbsp','teaspoon':'tsp','teaspoons':'tsp','cups':'cup','tasse':'cup','tasses':'cup'}
+def piece(t):
+    """what one of the serving weighs: '2 cookies (30 g)' is cookie:15, '0.25 cup (30 g)' is cup:120"""
+    m=re.match(r'(?i)^(about )?(\d+\.\d+|\d+/\d+|\d+)\s*([a-z][a-z .-]*?)\s*\(\s*(\d+(?:[.,]\d+)?)\s*(g|ml)\s*\)$',t.strip())
+    if not m:return''
+    a,b=(m[2].split('/')+['1'])[:2]
+    if not float(a) or not float(b):return''
+    u=m[3].lower().strip(' .');g=float(m[4].replace(',','.'))/(float(a)/float(b))
+    u='scoop' if 'scoop' in u else UNIT.get(u,u)
+    if re.fullmatch(r'(fl\.? ?)?(oz|onz|ounces?|onza?|oza)|g|gr|grm|grams?|ml|mlt|l|lb|serving|servings|portion|portions|porci.*|about.*',u) or len(u)>16 or not .2<=g<=1500:return''
+    if u[-1]=='s' and u[-2:]!='ss' and float(a)/float(b)>1:u=re.sub(r'(?<=[^aeiou])ies$','y',u) if u.endswith('ies') and u!='cookies' else u[:-1]
+    return u+':'+fmt(g)
 def row(r,ix):
     g=lambda k:r[ix[k]].strip()
     k=num(g('energy-kcal_100g'));name=tidy(g('product_name'))
@@ -51,7 +63,7 @@ def row(r,ix):
     ml=bool(re.search(r'(?i)\d\s*(ml|cl|l|fl)\b',txt)) and not re.search(r'(?i)\d\s*k?g\b',txt)
     known=g('additives_n')!='' or nova
     rank=scans*(8 if ca else 4 if home else 1 if near else .3)+(2 if ca else 0)+(num(g('completeness'))or 0)
-    return rank,full[:90],[full[:90],fmt(round(k)),fmt(p),fmt(c),fmt(f),fmt(sug),fmt(num(g('fiber_100g'))),fmt(sat),'' if na is None else str(round(na*1000)),nova if known else '-',' '.join(ad),str(round(sv)) if sv and 1<=sv<=1500 else '','1' if ml else '',g('code')]
+    return rank,full[:90],[full[:90],fmt(round(k)),fmt(p),fmt(c),fmt(f),fmt(sug),fmt(num(g('fiber_100g'))),fmt(sat),'' if na is None else str(round(na*1000)),nova if known else '-',' '.join(ad),str(round(sv)) if sv and 1<=sv<=1500 else '','1' if ml else '',g('code'),piece(g('serving_size'))]
 def main():
     ix={k:i for i,k in enumerate(sys.stdin.readline().rstrip('\n').split('\t'))};all_=[]
     for l in sys.stdin:
@@ -64,7 +76,7 @@ def main():
         k=' '.join(sorted(set(words(x[1]))))
         if not k or k in seen:continue
         seen.add(k);keep.append(x)
-    rows=['\t'.join(x[2]) for x in keep];ws=[sorted(set(words(x[1]))) for x in keep]
+    rows=['\t'.join(x[2]).rstrip('\t') for x in keep];ws=[sorted(set(words(x[1]))) for x in keep]
     d=os.path.join(OUT,'p');shutil.rmtree(d,ignore_errors=True);os.makedirs(d);node={};size=0;h=hashlib.sha1()
     def cut(pre,ids):
         nonlocal size

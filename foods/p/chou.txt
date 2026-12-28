@@ -6,7 +6,7 @@ Carrefour Coleslaw Chou blanc et carottes	110	0.9	6.3	8.5	5.3	2.4	0.6	312	4	202 
 Kelly's Flocons D'avoine (Choufane)	372	13.5	58.7	7	0.7	10	1.3	0	-		40		6111250478137
 Alesto Chouchou	525	14.4	52.1	28	43.4	3.6	4.7	4	3				20840808
 President's Choice Brocoli et chou frisé	429	14.3	71.4	14.3	0	0		214	3	306	7		0060383144579
-Bick's Choucroute au vin	4	1	3.3	0		3.3		733	-		30		05970405
+Bick's Choucroute au vin	4	1	3.3	0		3.3		733	-		30		05970405	tbsp:15
 Craquelins au chou-fleur- saveur fromagée	110	2	18	3	2		1.5	130	-				0810571030630
 Choucroute betteraves et gingembre	20	0.8	4.8	0	2.4	1.6	0	568	-				0623161000353
 Choui Allioli	749	1.2	1.5	82	0	0.1	10	520	3	202		1	8410422000670
@@ -33,9 +33,9 @@ Pâtes au chou-fleur	435	15.3	87.1	2.4	1.2	4.7	0.4		-				0628176962092
 Salade de chou crémeuse	130	1	12	10	10		0.5	220	-				0688343912527
 Saupe choux fleur cremeux	76	3.2	6	3.6	0.8		1.4	180	-				0061148179041
 Toscane au chou frisé	40	1.6	6.4	1	1.2	1.2	0	180	-				0776239011734
-Stahlbush Island Farms Chopped Curly Kale / Chou Frisé Haché	31	3.1	4.6	0	1.5	1.5	0	15	1		65		0638882000919
+Stahlbush Island Farms Chopped Curly Kale / Chou Frisé Haché	31	3.1	4.6	0	1.5	1.5	0	15	1		65		0638882000919	cup:130
 Cholula Choulula	0	0	0	0				2200	-		5	1	0049733000017
-Choula Cremosa Sauce	400	0	6.7	40	0	0	0	1067	-		15	1	0049733091039
+Choula Cremosa Sauce	400	0	6.7	40	0	0	0	1067	-		15	1	0049733091039	tbsp:15
 Deli traiteur Salade chèvre chou	147	6	18.5	9.3	5.1	2.3	2.2		-		290		11220129
 Leclerc Gratin chou fleurs	96	3.8	5.6	6.2	1.8		4.2		-		332		0210554025910
 Fumadinho Chouriço-Corrente	608	28.4	14	47.8					4		100		20026677
@@ -43,16 +43,16 @@ Monique Ranou Coleslaw Choux Blanc Carottes & Oignons	97	1	3.9	7.9	3.9	3.2	0.6	3
 H & M Dumpling Boulette de chou et porc	178	8.9	25.6	5.6	0	2.2	2.2	83	4	150 202 621 955			0851479001049
 Marks & Spencers Salade chou,pomme,céleri	146	1.5	10.5	10.4	10.4	2.3	1.2	100	3		100		00246804
 M&S 8 Choux Pastries Filled With Whipped Cream, Topped With Salted	381	5.3	22.4	29.6	16	1.8	13.9	192	4	401 450	80		29386291
-Life Smart Chou frisé (Kale) haché surgelé	29	2.4	4.7	0	1.2	2.4	0	18	1		85		0059749974776
+Life Smart Chou frisé (Kale) haché surgelé	29	2.4	4.7	0	1.2	2.4	0	18	1		85		0059749974776	cup:85
 Tesco 2 Belgian chocolate choux buns	339	6.2	24.6	23.8	12.3	0.9	9.5	54	4	322 440	74		5057753159054
 Massibec Salade de choux crémeuse	120	1	10	9	0	1	0.5	410	4	202 330			0620853104542
 Choux a la creme succulents	386	5.3	33.3	28.1	19.3		17.5	132	-				0620255212043
-Dujardin Cauliflower Rice Chou-fleur en riz	24	2.4	4.7	0.2	2.4	2.4	0	24	-		85		0850006067527
+Dujardin Cauliflower Rice Chou-fleur en riz	24	2.4	4.7	0.2	2.4	2.4	0	24	-		85		0850006067527	cup:2.5
 President's Choice Trempette de chou-fleur epinards et artichauts	80	1	3	7	1	1	0.5	140	-				0060383026950
 Selection Choux de Bruxelles	41	3.5	8.2	0	2.4		0		-				0059749954358
 St-Hubert Salade de chou cremeuse	200	1	9	18	7		1.5	260	-				0066701008349
 Yves Bouchées de chou frisé et de quinoa	143	5.4	21.4	4.5	1.8		0.5	679	-				0060822400303
-Cabera Foods Choux De Bruxelles	59	4.7	4.7	1.8	3.5	4.7	0	0	-		85		3875002441048
+Cabera Foods Choux De Bruxelles	59	4.7	4.7	1.8	3.5	4.7	0	0	-		85		3875002441048	cup:127.4
 Bonduelle Chou fleur en riz	29	2.4	5.9	0	2.4	0	0		-				0055686210441
 Chou Chou Yuzu Hibiscus Drink	1	0	0.4	0	0.3	0	0	0	-			1	0990312681359
 Chou-Fleur Fusilli	365	9.4	75.3	2.9	3.5		0.6	59	-				0885320010294
@@ -76,11 +76,11 @@ Wholly Pizza croute au chou-fleur	201	3	31.3	7.5	2.2		2.2	522	-				0628250511093
 Choux de Bruxelles et carottes assaisonnés	61	2.4	8.5	3	3.7	4.9	0.4	329	4	330			0691479109600
 Kirkland Salade de chou frisé et de grains anciens	14	1.1	1	0.5	0.6	1.8	0	23	-				0229087917487
 Les chouchous de la famille	500	3.8	69.2	19.2	34.6	3.8	7.7	346	4	102 110 127 133 322 336 500 503			0057858020186
-Whole Foods Market Salade De Chou	130	1	7	11	4	2	1	340	-		100		0207094005731
+Whole Foods Market Salade De Chou	130	1	7	11	4	2	1	340	-		100		0207094005731	cup:100
 Stahlbush Island Farms Multi-Coloured Cauliflower Florets / Choux-fleurs Multicolores	18	1.2	3.5	0.2	1.2	2.4	0		-				0638882000957
 Borges Chourico Sausage	250	16	5	18	1	0	5	540	-		100		0770773031890
 Boulangerie Première Moisson Douze Chouquettes	292	4.2	29.2	14.6	16.7	0	8.3	167	-		24		0220033407502
-Chou-fleur Lyophilisé	400	20	44	24	20	20	4	1240	-		25		0628719276112
+Chou-fleur Lyophilisé	400	20	44	24	20	20	4	1240	-		25		0628719276112	sachet:25
 Bols gratin de chou frisé aux 3 fromages	480	18	55	21	4		13	760	-				0042272910564
 Boules véganes de chou frisé et quinoa Bombay curry	179	10.7	35.7	1.8	1.8		0.2	768	-				0851335000766
 Chou-fleur	40	1.6	7.2	0	4	3.2	0		-				0072668444458

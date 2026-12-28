@@ -24,7 +24,7 @@ Marque Repère Bâton surimi	115	8.1	11	4.3	2.9	0	0.4	520	4	160c	100		3564700309
 Marque Repère Sardines à l'huile d'olive extra vierge	222	24	0.5	14	0.5	0	3.1	256	3		48		3564700304938
 Marque Repère Pain au seigle complet	218	5.1	35	1.3	3	11	0.2	520	3		70		3564700743959
 Marque Repère Riz complet	360	7.7	75	2.6	0.5	2.9	0.5	0	1				3564700444207
-Marque Repère Pain de mie grandes tranches complet	255	9.3	40	4.8	6.2	7.4	0.8	440	4	282 300 471 481	78		3564700596968
+Marque Repère Pain de mie grandes tranches complet	255	9.3	40	4.8	6.2	7.4	0.8	440	4	282 300 471 481	78		3564700596968	tranche:39
 Marque Repère Lentilles vertes	328	25	45	1.8	1.1	16	0.2	0	1		60		3564700001226
 Marque Repère Petits Pains Grillés Au blé complet	414	12	68	6.3	2.8	6.3	0.6	160	4	300	12		3564700121511
 Marque Repère Emmental râpé	371	27	1.9	29	0.5	0.5	21	480	3		30		3564700014660
@@ -38,7 +38,7 @@ Marque Repère Granola chocolat noir amandes	464	13	52	21	14	8.9	4.5	4	4	306 322
 Marque Repère Filets de maquereaux tomate-basilic	199	13	3.1	15	1.6	0	3.5	312	4	415	169		3564700459218
 Marque Repère Tartines Craquantes Froment	371	11	74	2.4	3.1	5.9	0.4	440	3		25		3564700074633
 Marque Repère Nuggets Végétariens	265	13	24	12	1.1	3.1	1.1	312	4	267 461	100		3564700841112
-Marque Repère Pain de mie Grandes tranches 7 Céréales	283	8.2	46	6.5	6.2	4	0.9	440	4	282 300 471	78		3564700288450
+Marque Repère Pain de mie Grandes tranches 7 Céréales	283	8.2	46	6.5	6.2	4	0.9	440	4	282 300 471	78		3564700288450	tranche:39
 Marque Repère Torsades au blé complet	337	11	65	2	3	7.5	0.5	0	1		60		3564700674031
 Marque Repère Pains au chocolat x 8	408	7.7	47	20	12	2.5	11	344	4	160 300 322 471	45		3564700019276
 Marque Repère Pois chiches	125	6.7	16	2.5	0.7	5.8	0.4	280	3		132		3564700005231
@@ -77,7 +77,7 @@ Marque Repère Comté	410	26	0.5	34	0.5	0.5	24	393	3				3564706596788
 Marque Repère Nat&vie	15	0.5	0.5	1.2	0.5	0.5	0.1	48	4	418	100	1	3564706580732
 Marque Repère Lentilles	108	8.1	16	0.5	0	4.5	0.1	264	4	509	100		3564700005101
 Marque Repère Pistaches grillées à sec	611	25	11	50	9	8.6	6.5	320	3		25		3564700397114
-MET-Rx Big 100 Super Cookie Crunch Meal Replacement Bar	410	32	42	13	25	2	6	320	4	322 340 415 422	100		0786560153126
+MET-Rx Big 100 Super Cookie Crunch Meal Replacement Bar	410	32	42	13	25	2	6	320	4	322 340 415 422	100		0786560153126	bar:100
 Marque Repère Sirop de grenadine	43	0.5	11	0.5	11	0.5	0.1	4		330	100	1	3564700003169
 Marque Repère Filets de Maquereaux (Aromates et Muscadet)	153	13	0.6	11	0	0	2.8	400	4	224 509	97		3564700016619
 Marque Repère Ricotta Épinards	261	8.9	41	6.3	4.7	1.7	1.7	324	4	330			3564700391914
@@ -211,100 +211,100 @@ Marque Repère Gnocchi	161	5	33	0.5	0.5	2	0.1	480	4	100 330 450 471	126		3564700
 Marque Repère Tartine et cuisson Oméga3	450	0.5	0.5	50	0.5	0	13	160	4	160 202 270 322 471	10		3564700573631
 Marque Repère Filets de Maquereaux	168	17	0.2	11	0.1	0	2.9	400	4	412			3564700877913
 Marque Repère Galettes de blé épinards et emmental	171	18	3.8	8.2	0.5	4.5	2.6	244	4	267 461	100		3564700841075
-Equate Meal Replacement Shake	58	3.1	7.4	1.8	5.8	1.5	0.3	71	4	322 339 340 341 343 407 466 950 955	325	1	0078742456140
-Morrisons the Best Dominican Republic Dark Chocolate	620	8.5	26.5	50.5	20.5	11	31.5		4	322	20		5010525126500
-Better Body Foods Organic Coconut Aminos Soy Sauce Replacement	200	0	46.7	0	40			3200	3		15		0856260006937
-Ultima Health Product Ultima Replenisher Lemonade	0	0	0	0	0	0	0	1571	4	330	4		0853218000603
-Crispy Apple Pie Meal Replacement Bar	400	31	48	10	29	2	5	390	4	296 322 327 340 415 422 965	100		0786560159395
+Equate Meal Replacement Shake	58	3.1	7.4	1.8	5.8	1.5	0.3	71	4	322 339 340 341 343 407 466 950 955	325	1	0078742456140	bottle:325
+Morrisons the Best Dominican Republic Dark Chocolate	620	8.5	26.5	50.5	20.5	11	31.5		4	322	20		5010525126500	piece:10
+Better Body Foods Organic Coconut Aminos Soy Sauce Replacement	200	0	46.7	0	40			3200	3		15		0856260006937	tbsp:15
+Ultima Health Product Ultima Replenisher Lemonade	0	0	0	0	0	0	0	1571	4	330	4		0853218000603	stickpack:3.5
+Crispy Apple Pie Meal Replacement Bar	400	31	48	10	29	2	5	390	4	296 322 327 340 415 422 965	100		0786560159395	bar:100
 Marque Repère Homard canadien entier cuit	87	19	0.6	0.9	0.5		0.2	480	3				3564706504578
 Ensure High Protein Vanilla Gluten-Free Meal Replacement	96	5.1	13.2	2.5	0.4	0	0.2	120	4	322 407		1	0055325572510
 Kiago Repas complet à boire	420	31	43	15	12	8	2.5	310	4	412 960	100		0628719196069
 President's Choice Soy protein meal replacement	181	12.8	25.5	12.2	22.4	6.2	2.8	0	4	322 407 412			0060383736828
 Substitut de repas	84	3.7	12.5	2.2	5.1		0.3	97	4	407 460 900 900a 960			0041679269022
 Complete plant-based meal replacement	100	4.8	11.2	3.3	4.5	0.3	0.1	76	-			1	0627987473759
-Glucerna Diabetes Meal Replacement, Strawberry	95	4.8	11.8	3.7	1.4	2.4	0.3	105	-		237		0055325004097
+Glucerna Diabetes Meal Replacement, Strawberry	95	4.8	11.8	3.7	1.4	2.4	0.3	105	-		237		0055325004097	bottle:237
 President's Choice Vanilla ultra shake meal replacement	101	4.2	17.3	1.7	8.9	0	0.4	105	-				0060383805319
 Salade repas césar	160	12.8	5.2	10	0.8	1.2	1.8	216	-				0888048010614
 President's Choice Rich chocolate high protein ultra shake meal replacement	115	6.4	14	2.5	8.5	0	0.3	112	-				0060383840266
-Sperri Complete plant-based meal replacement Chocolate	100	4.8	11.8	3.3	4.2	0.9	0.2	76	-		330	1	0627987473711
-Clinical Weight Loss Total Body Collagen Meal Replacement Vanilla	284	27.2	27.2	8.6	16	2.5	4.3	420	-		81		0627765026443
+Sperri Complete plant-based meal replacement Chocolate	100	4.8	11.8	3.3	4.2	0.9	0.2	76	-		330	1	0627987473711	bottle:330
+Clinical Weight Loss Total Body Collagen Meal Replacement Vanilla	284	27.2	27.2	8.6	16	2.5	4.3	420	-		81		0627765026443	mesure:40.5
 PRESIDENT COTE REPAS 6 CROUSTILLANTS A L EMMENTAL 150g	279	15	21	15	1.3	1.1	7.5	600	4	202 415	75		3228023180173
 Marque Repère Cerise	56	0.8	13	0.1	10	1.6	0	2	1				3564706775817
 Marque Repère Pain d'Épices aux Figues spécial foie gras 14 tranches fines	326	3.4	73	1.1	40	4.3	0.1	216	4	150c 450 500			3564700747551
 Soylent Meal replacement drink	97	4.8	8.9	5.8	0.2	3	0.6	72	4	322 340 418 579 955		1	0858369006153
 Seven Select Replenish Zero	0	0	0	0	0	0	0	47	4	129 133 330 331 950 955	360	1	0052548593858
-Seven Select Replenish Zero Electrolyte Hydration Beverage	1	0	0.1	0	0	0	0	47	4	110 330 331 414 950 955	828		0052548704131
+Seven Select Replenish Zero Electrolyte Hydration Beverage	1	0	0.1	0	0	0	0	47	4	110 330 331 414 950 955	828		0052548704131	bottle:828
 Seven Select Replenish Zero Lemon Lime	1	0	0.1	0				47	4	102 330 331 950 955	828	1	0052548529673
 Seven Select Replenish Electrolyte Hydration Beverage Slurpee Mix-Up Cherry & Blue	17	0	4.2	0	4.2			47	4	129 133 330 331	360	1	0052548593995
-Ultima Replenisher Watermelon	0	0	0	0	0		0	1571	4	296 330 340	4		0810003420220
-Ultima replenisher	0	0	0	0	0		0	1833	4	330 960	3		0853218000924
-Monk Fruit In The Raw Golden Raw Cane Sugar Replacement	0	0	0	0	0			0	4	968	8		0044800711551
-Taste the Difference Dominican Republic Single Origin Dark Chocolate	572	8.1	36.8	41.4	28.1	9.7	25.6	4	-		10		5063334039950
+Ultima Replenisher Watermelon	0	0	0	0	0		0	1571	4	296 330 340	4		0810003420220	scoop:3.5
+Ultima replenisher	0	0	0	0	0		0	1833	4	330 960	3		0853218000924	scoop:3
+Monk Fruit In The Raw Golden Raw Cane Sugar Replacement	0	0	0	0	0			0	4	968	8		0044800711551	tsp:4
+Taste the Difference Dominican Republic Single Origin Dark Chocolate	572	8.1	36.8	41.4	28.1	9.7	25.6	4	-		10		5063334039950	pieces:10
 Toddy Galletitas dulces decoradas con chispas de baño de repostería dulce	433	14	66.7	14	0	0	0	0	-				7790380023463
 Proti Meal Mélange pour repas chaud chili aux légumes	225	16.1	16.2	10.2	3.1	1.8	0.9	440	3		33		00193801
 Ajumma Republic Kimchi	24	1.2	4	0.4	1	0.8	0.1	669	4	621			8809521340334
 Repere Pavés de Rumsteack a griller	115	23	0	2.5	0		0.8	51	-		100		2006050043682
 Marque Repère Pains au chocolat x 12 - format familial	414	7.1	48	21	13	2.5	12	360	4	160 322 471 481	45		3564700848999
-Soylent Meal replacement drink - cacao	400	20	37	21	9	3	2	120	4	322 418 460 955	414	1	0858369006177
-Elevation Meal Replacement Shake Chocolate	55	3.1	7.4	1.5	5.5	1.5	0.3	65	4	322 339 340 343 407 466 525 950 955	325	1	4099100079845
+Soylent Meal replacement drink - cacao	400	20	37	21	9	3	2	120	4	322 418 460 955	414	1	0858369006177	bottle:414
+Elevation Meal Replacement Shake Chocolate	55	3.1	7.4	1.5	5.5	1.5	0.3	65	4	322 339 340 343 407 466 525 950 955	325	1	4099100079845	bottle:325
 7-Eleven Replenish Zero	10	0	1	0	0			390			828	1	0052548505608
 Biome Secret Meal Replacement Superfood Shake Powder (chocolate)	404	42.6	31.9	14.9	1.1	12.8	6.4	204	4	1100 1101 1104 322 412 414 955	94		2314791426702
 SlimFast Creamy Chocolate Meal Replacement Shake	55	6.2	2.2	2.8	0.3	1.5	0.5	55	4	150c 322 330 331 332 340 407 422 471 955	325	1	0008346500086
 SlimFast Meal Replacement Shake Mix	423	7.7	69.2	13.5	42.3	15.4	0	500	4	322 340 341 415 950 951	26		0008346026388
 Slime fast Meal replacement shake	55	6.2	2.5	2.8	0.3	1.5	0.3	89	4	340 452 950 955	325	1	0008346957477
 SlimFast Creamy Milk Chocolate Meal Replacement Shake	55	3.1	7.7	1.5	5.8	1.5	0.3	37	4	322 340 341 407 466 471 950 955	325	1	0008346500017
-Ener-G Egg Replacer	375	0	100	0	0	0	0	125	4	327 460	4		0075119124480
+Ener-G Egg Replacer	375	0	100	0	0	0	0	125	4	327 460	4		0075119124480	tsp:2.7
 SlimFast Original meal replacement shake	55	3.1	7.4	1.9	5.5	1.5	0.5	65	4	322 330 331 340 407 414 466 471 500 950 955	325	1	0008346500024
-Orgain Meal replacement creamy chocolate fudge organic	404	35.1	43.9	8.8	3.5	3.5	1.8	526	4	1400 392 412 414 415 968	57		0851770003360
-Redcon1 MRE meal replacement	362	34.7	44.3	5.2	1.5	5.9	1.5	229	4	466 950 955	135		0810044572438
-Seven Select Replenish	17	0	4.2	0	4.2			47	4	330	360	1	0052548688004
+Orgain Meal replacement creamy chocolate fudge organic	404	35.1	43.9	8.8	3.5	3.5	1.8	526	4	1400 392 412 414 415 968	57		0851770003360	scoop:28.5
+Redcon1 MRE meal replacement	362	34.7	44.3	5.2	1.5	5.9	1.5	229	4	466 950 955	135		0810044572438	scoop:33.9
+Seven Select Replenish	17	0	4.2	0	4.2			47	4	330	360	1	0052548688004	bottle:900
 7 Select Replenish	17	0	4.2	0	4.2	0	0	47	4	160e 330 414 445	355	1	0052548687991
-Met Rx ME FRY BIG 100 Chocolate Chip Cookie Dough Meal Replacement Bar	400	30	45	13	18	1	5	140	4	322 422	100		0786560050012
+Met Rx ME FRY BIG 100 Chocolate Chip Cookie Dough Meal Replacement Bar	400	30	45	13	18	1	5	140	4	322 422	100		0786560050012	bar:100
 Seven Select Replenish Zero Fruit Punch	1	0	0.1	0	0	0	0	47	4	129 330 331 950 955	828	1	0052548704148
-Taste Republic Gluten free spinach and cheese ravioli	265	10.8	33.3	8.8		2	4.4	755	-		102		0603028799330
+Taste Republic Gluten free spinach and cheese ravioli	265	10.8	33.3	8.8		2	4.4	755	-		102		0603028799330	cup:102
 Taste Republic Gluten-Free Spinach & Cheese Tortelloni	257	10.6	32.7	9.7	0.9	2.7	4.4	708	-				0603028799033
 The Republic of Tea Hibiscus Superflower Tea	0	0	0	0	0		0	0			15		0742676404408
-Turin Dark chocolates with reserva 1800 reposado tequila filling, dark	428	3	58.8	20	38	8	11.8	21	4	100 1103 1520 202 322 414 420 476	40		0756774022112
-Ultima Replenisher Blue Raspberry	0	0	0	0	0		0	1571	4	296 330 340	4		0810003420107
-Ultima Replenisher Cherry Pomegranate	0	0	0	0	0		0	1618	4	296 330 340	3		0853218000207
-Ultima Replenisher Electrolyte Mix	0	0	0	0	0	0	0	1486	4	296 330 340	4		0810003423320
-Ultima Replenisher Grape	0	0	0	0	0		0	1618	3	330 334	3		0853218000801
-Met Rx Meal Replacement Bar	360	28	52	5	25	2	2.5	160	4	322 422	100		0786560557092
+Turin Dark chocolates with reserva 1800 reposado tequila filling, dark	428	3	58.8	20	38	8	11.8	21	4	100 1103 1520 202 322 414 420 476	40		0756774022112	piece:10
+Ultima Replenisher Blue Raspberry	0	0	0	0	0		0	1571	4	296 330 340	4		0810003420107	stickpack:3.5
+Ultima Replenisher Cherry Pomegranate	0	0	0	0	0		0	1618	4	296 330 340	3		0853218000207	stickpack:3.4
+Ultima Replenisher Electrolyte Mix	0	0	0	0	0	0	0	1486	4	296 330 340	4		0810003423320	sconp:3.8
+Ultima Replenisher Grape	0	0	0	0	0		0	1618	3	330 334	3		0853218000801	stickpack:3.4
+Met Rx Meal Replacement Bar	360	28	52	5	25	2	2.5	160	4	322 422	100		0786560557092	bar:100
 Seven Select Replenish Lemon Lime	17	0	4.2	0	4.2			47	4	102 330 331	360	1	0052548529642
 Slimfast Advanced Nutrition Meal Replacement Shake	55	6.2	1.9	2.8	0.3	1.5	0.3	56	4	127 322 330 340 407 471 955	325	1	0008346740123
-Ultima Replenisher Lemonade	0	0	0	0	0		0	22	4	330	4		0853218000627
-Met-Rx Big 100 meal replacement bar	410	30	47	12	28	3	5	510	4	150c 306 322 331 407 422 466 471 500	100		0786560557061
-Met-Rx Nutrition Big100 Colossal Meal Replacement Bar	400	30	46	10	32	2	8	330	4	322 415 422	100		0786560535830
-Met-Rx Nutrition Meal replacement bar	400	31	48	10	29	2	5	390	4	296 322 327 340 415 422 965	100		0786560557023
+Ultima Replenisher Lemonade	0	0	0	0	0		0	22	4	330	4		0853218000627	scoop:3.5
+Met-Rx Big 100 meal replacement bar	410	30	47	12	28	3	5	510	4	150c 306 322 331 407 422 466 471 500	100		0786560557061	bar:100
+Met-Rx Nutrition Big100 Colossal Meal Replacement Bar	400	30	46	10	32	2	8	330	4	322 415 422	100		0786560535830	bar:100
+Met-Rx Nutrition Meal replacement bar	400	31	48	10	29	2	5	390	4	296 322 327 340 415 422 965	100		0786560557023	bar:100
 Slimfast Meal Replacement Shake	55	6.2	1.2	2.8	0.6	0.6	0.5	80	4	322 332 340 422 460 466 471	325		0008346500031
-Ultima Replenisher Orange	0	0	0	0	0			1618	4	330	3		0853218000108
-Ultima Replenisher Raspberry	0	0	0	0	0	0	0	1719	4	296 330	3		0853218000313
-Everyday transform hq Chocolate peanut butter meal replacement shake	390	48.8	24.4	14.6	2.4	12.2	4.9	878	4	100 1450 341 363 407 414 415 466 955	41		0850026913538
+Ultima Replenisher Orange	0	0	0	0	0			1618	4	330	3		0853218000108	stickpack:3.4
+Ultima Replenisher Raspberry	0	0	0	0	0	0	0	1719	4	296 330	3		0853218000313	stickpack:3.2
+Everyday transform hq Chocolate peanut butter meal replacement shake	390	48.8	24.4	14.6	2.4	12.2	4.9	878	4	100 1450 341 363 407 414 415 466 955	41		0850026913538	scoop:41
 Protein Works: Nutrition Diet Meal Replacement	365	30.8	46.2	5.7	3.5	7.8	1.4	2	4	123 412 415 955	65		5061062527565
-SlimFast Rich Chocolate Royale Meal Replacement Shake	55	3.1	5.5	2.5	3.4	1.5	0.3	68	4	340 341 407 950 955	325	1	0008346957606
+SlimFast Rich Chocolate Royale Meal Replacement Shake	55	3.1	5.5	2.5	3.4	1.5	0.3	68	4	340 341 407 950 955	325	1	0008346957606	bottle:325
 7 Select Replenish zero	1	0	0.1	0	0			47	4	330 331 414 445 950 955	828	1	0052548709921
-Bob's Red Mill Egg Replacer	350	0	80	0	0	0	0	3200	-		10		0039978000620
+Bob's Red Mill Egg Replacer	350	0	80	0	0	0	0	3200	-		10		0039978000620	tbsp:10
 Ksf Acquisition Advanced Nutrition Creamy Chocolate Meal Replacement Shake	55	6.2	2.2	2.8	0.3	1.5	0.5	55	4	150c 322 331 332 340 407 466 471 955	325	1	0008346740086
-The Republic Of Tea Tablespoon Chai	233	0	53.3	0	53.3	0	0	0	-		15	1	0742676271307
+The Republic Of Tea Tablespoon Chai	233	0	53.3	0	53.3	0	0	0	-		15	1	0742676271307	tbls:15
 Ultima Replenisher Electrolyte Mix (Blue Raspberry, Pink Lemonade, Watermelon,	0	0	0	0				55	4	100 296 330 414	100		0853218000047
-Cherry Republic Cherry jam ounce	250	0	65	0	60				-		20		0793918100305
+Cherry Republic Cherry jam ounce	250	0	65	0	60				-		20		0793918100305	tbsp:20
 Elka Replay croissant maxi hazelnut	426	10.4	39.9	25	15.2	2.6	11.2	315	-		70		5301000230349
 Marque Repère Formage tariflette	327	20	1	27	1		19		-		100		11676126
-Vanilla caramel churro meal replacement bar, vanilla caramel churro	380	30	47	11	22	1	7	450	4	322 339 340 407 415 422 471 965	100		0786560000659
-MET-Rx GRANOLA Meal Replacement Bar Chocolate Chip	355	28	48	11	14	5	5	320	-		100		0786560000239
-1st Phorm meal replacement Strawberry Milkshake	405	62.2	16.2	8.1	2.7		8.1	351	-		32		0850026196764
+Vanilla caramel churro meal replacement bar, vanilla caramel churro	380	30	47	11	22	1	7	450	4	322 339 340 407 415 422 471 965	100		0786560000659	bar:100
+MET-Rx GRANOLA Meal Replacement Bar Chocolate Chip	355	28	48	11	14	5	5	320	-		100		0786560000239	bar:100
+1st Phorm meal replacement Strawberry Milkshake	405	62.2	16.2	8.1	2.7		8.1	351	-		32		0850026196764	scoop:32
 7-Eleven Replenish Zero- Grape	1	0	0.1	0				47	-		828	1	0052548704155
-CTRL Meal Replacement	383	38.3	28.3	18.3	1.7	13.3	11.7	100	-		60		0850024421141
+CTRL Meal Replacement	383	38.3	28.3	18.3	1.7	13.3	11.7	100	-		60		0850024421141	scoop:30
 High Protein Meal Replacement	362	65.2	21.7	4.8	2.4	9.7	3.6	411	-				0894603002147
 Met-rx Big 100 Fruity Cereal Crunch Meal Replacement Bar	380	30	43	14	23	1	7	550	-				0786560000871
-Mutant Mass MEal replacement	393	20	72.9	2.1	6.4	4.3	0.7	257	-		140		0811662020059
+Mutant Mass MEal replacement	393	20	72.9	2.1	6.4	4.3	0.7	257	-		140		0811662020059	scoop:70
 Seven Select REPLENISH Electrolyte Hydration Beverage Strawberry Watermelon	17	0	4.2	0	4.2			47	4	129 133	360	1	0052548593834
-Soylent Meal replacement powder	450	21.7	45	23.3	16.7	6.7	2.5	350	-		60		0858369006306
+Soylent Meal replacement powder	450	21.7	45	23.3	16.7	6.7	2.5	350	-		60		0858369006306	cup:120
 Bodykey Meal Replacement Shake	140	15	15	3		3			-		325		0896143002984
 Daily Shake Coconut Pudding Meal Replacement Shake	406	46.8	14.6	16.2	3.2	15.4	12.4	380	-		50		9309000433636
 Herbalife F1 repas salé champignons et fines herbes	354	39	16	10	2.5	20	1.6		-		26		00000922
 Feed Barre repas vanille choco pecan	359	23	32	16	13	15	6.6		-		100		00017000
-Meal replacement shake	55	3.1	7.1	1.9	5.5	1.2	0	55	4	322 340 341 343 407 466 950 955	325	1	0681131162548
+Meal replacement shake	55	3.1	7.1	1.9	5.5	1.2	0	55	4	322 340 341 343 407 466 950 955	325	1	0681131162548	bottle:325
 Original meal replacement shake	55	3.1	7.4	1.9	5.5	1.5	0.5	62	4	127 322 330 331 340 407 414 466 471 500 950 955	325	1	0008346500062
 Egg replacer	357	28.6	57.1	7.1	0	28.6	0	0	-				0011110082633
 Keto meal replacement shake delicious	274	55.7	17.7	2.2	1.5	13.9	1.3	76	-				0760537022295
@@ -324,31 +324,31 @@ Protein Works Diet Meal Replacement	355	29	45.9	6.6	4.5	7.5	3.2	392	4	322 415 47
 Redcon1 Fudge Brownie Meal Replacement	400	36.9	58.5	3.1			0	154	4	466 950 955	32		0810044574142
 Vital proteins Collagen Reptides	360	90	0	0	0	0	0	0	-		20		0857273008994
 Tesco Slim Meal Replacement	72	6.6	6.5	1.7	5.5	2.2	0.4	120					5052910473943
-Equate Vanilla Meal Replacement - Plus Calories	149	5.5	21.3	4.7			0.2	106	-		235	1	0627735278841
-No Days Wasted Hydration Replenisher	250	0	62.5	0	50			5000	-		8		0628000100157
+Equate Vanilla Meal Replacement - Plus Calories	149	5.5	21.3	4.7			0.2	106	-		235	1	0627735278841	bouteille:235
+No Days Wasted Hydration Replenisher	250	0	62.5	0	50			5000	-		8		0628000100157	sachet:8
 Slimfast Bake Shop Meal Replacement Bars Chocolatey Crispy Cookie Dough	383	25	45	15	8.3	10	7.5	417	-		60		0008346464043
 The Man Shake STRAWBERRY FLAVOUR Formulated Meal Replacement	373	53.6	20	7.1	4.3		0.7	8	-		56		9348378001429
 Premier Protein Rich vanilla high protein ultra shake meal replacement	102	6.4	14	2.5	7.2		0.2	112	4	101 343 407			0060383840280
-Rugrats Reptar Crunch Freeze Dried Candy	400	6.7	90	0	76.7	0	0	33	-		30		0628719838594
-Absorb Plus Elemental Meal Replacement	350	27	60	0.5	10		0	137	-		100		0680132970695
+Rugrats Reptar Crunch Freeze Dried Candy	400	6.7	90	0	76.7	0	0	33	-		30		0628719838594	packet:30
+Absorb Plus Elemental Meal Replacement	350	27	60	0.5	10		0	137	-		100		0680132970695	scoop:25
 High protein chocolate meal replacement	101	6.3	14.8	2.1	5.9	1.3	0	105	-				0041679958117
 Les Givrés Republique de bananes	180	2	26	8	21	0.8	5	32	-		125	1	0891840001162
-Nutribar Original Belgian Chocolate Meal Replacement Bar	400	20	50.8	12.3	29.2	6.2	6.2	385	-		65		0627578004508
-Pockelty Pochette Repas Burrito	195	11.9	25.2	5.7	1.4	2.4	2.1	262	-		210		0628719123249
+Nutribar Original Belgian Chocolate Meal Replacement Bar	400	20	50.8	12.3	29.2	6.2	6.2	385	-		65		0627578004508	bar:65
+Pockelty Pochette Repas Burrito	195	11.9	25.2	5.7	1.4	2.4	2.1	262	-		210		0628719123249	pochette:105
 President's Choice Substitut de repas	400	37.1	48.6	5.7	40	2.9	2.3	657	-				0637480374811
 President's Choice Trim plan chocolatey mocha meal replacement bars	392	23.3	51.7	10	31.7		5.8	417	-				0060383049911
 Protilife repas mélange à soupe poulet & nouilles	150	16	12	4.5	1	0	0.5	1020	-				0621498671505
 Replenish	2	0	0	0.2	0		0.1	6	-		500	1	0070177226961
 Shop Santé Iced Caff Meal Replacement	395	40.4	47.4	4.4	2.6	5.3	1.8	44	-		57		0200058022492
 Strawberry Meal Replacement	95	4.6	11.8	3.4	1.7	0.4	0.4	105	-			1	0627735010779
-Transform Meal Replacement All-In-One Shake Frosted Lemonade	402	50.3	25.1	15.1	2.5	12.6	6.3	603	-		40		0850040611892
+Transform Meal Replacement All-In-One Shake Frosted Lemonade	402	50.3	25.1	15.1	2.5	12.6	6.3	603	-		40		0850040611892	pouch:39.8
 Usn Diet Fuel Ultralean Chocolate Flavoured Meal Replacement Shake	373	46	22	7.7	4.1	14	2.7	600	-		54		6009644650330
-Arbonne EssentialMeal Meal Replacement Protein Shake	413	54.3	19.6	13	15.2	4.3	3.3	1348	-		46		80005698
-Cherry Republic Cherry Patches	367	0	86.7	0	56.7			0	-		30		00793918
-Equate Chocolate Meal Replacement	149	5.5	21.3	4.7			1.7	106	-		235	1	0627735278834
-NoDaysWasted Hydration Replenisher	250	0	62.5	0	50			5000	-		8		0628000100232
-Personnelle Nutrium Meal Replacement Vanilla	97	4.6	11.8	3.4	1.7	1.3		114	-		237	1	0055989079066
-Republica Del Cacao Chocolate	500	0	40	40		0	30	0	-		5		7861008536556
+Arbonne EssentialMeal Meal Replacement Protein Shake	413	54.3	19.6	13	15.2	4.3	3.3	1348	-		46		80005698	shake:46
+Cherry Republic Cherry Patches	367	0	86.7	0	56.7			0	-		30		00793918	piece:2
+Equate Chocolate Meal Replacement	149	5.5	21.3	4.7			1.7	106	-		235	1	0627735278834	boutelle:235
+NoDaysWasted Hydration Replenisher	250	0	62.5	0	50			5000	-		8		0628000100232	sachet:8
+Personnelle Nutrium Meal Replacement Vanilla	97	4.6	11.8	3.4	1.7	1.3		114	-		237	1	0055989079066	bottle:237
+Republica Del Cacao Chocolate	500	0	40	40		0	30	0	-		5		7861008536556	piece:5
 Shop Santé Remplacement Repas Chocolat Noir	365	38.9	46	4.8	2.4	7.9	2.4	397	-		63		0200057046536
 Barre substitut de repas	431	23.1	49.2	15.4	29.2	3.1	6.9	415	-				0063935006660
 Barre substitut de repas, Avalanche biscuit à la crème	400	23.1	50.8	13.8	20		6.9	385	-				0063935018557

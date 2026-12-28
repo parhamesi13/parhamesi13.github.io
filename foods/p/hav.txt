@@ -12,20 +12,20 @@ Alpro Barista Haver (new)	59	0.8	6.7	3	3.3	1	0.3	130	4	340	100	1	5411188139348
 Ivoria Pâte à tartiner SHP -30% sucré Max Havelaar 400g	563	7.1	48	37	21	4.6	5.3	56	4	322			3250393211560
 Ready For You Turkey & Havarti Sandwich	209	11.7	22.4	7.7	1.5	1.5	3.1	653	3		196		0058200003208
 Arla Havarti - Herbs & Spices	381	19	4.8	33.3	0		21.4	762	-				0059441180727
-Arlo Havarti Cheese Snack Bars	381	19	0	33.3	0	0	21.4	667	-		21		0059441185449
-Irresistible Havarti	407	22.2	3.7	33.3	0	0	22.2	556	-		27		0059749933032
-Haven Greens Trillium Blend	18	1.2	2.9	0	0	1.2		24	-		85		0628719791196
-Castello Havarti creamy cheese	429	17.9	0	39.3	0	0	25	786	3		28		0093936680019
-Sargento Sliced Havarti Cheese	350	20	5	30	0	0	20	700	3		20		0046100001103
+Arlo Havarti Cheese Snack Bars	381	19	0	33.3	0	0	21.4	667	-		21		0059441185449	piece:21
+Irresistible Havarti	407	22.2	3.7	33.3	0	0	22.2	556	-		27		0059749933032	tranche:27
+Haven Greens Trillium Blend	18	1.2	2.9	0	0	1.2		24	-		85		0628719791196	cup:42.5
+Castello Havarti creamy cheese	429	17.9	0	39.3	0	0	25	786	3		28		0093936680019	unit:28
+Sargento Sliced Havarti Cheese	350	20	5	30	0	0	20	700	3		20		0046100001103	slice:20
 Havre fras	386	14	57	7	2	19	1.3	310	-				7350126084419
 Rema 1000 Grovvalsede Havregryn	366	14	57	6.9	1	9.9	1.2	4	-				5705830019691
-Boar’s Head Cream Havarti Sliced Cheese	393	21.4	0	35.7	0	0	25		-		28		0042421500943
+Boar’s Head Cream Havarti Sliced Cheese	393	21.4	0	35.7	0	0	25		-		28		0042421500943	slice:14
 Sunny Fruit Have A Ball Fruit & Nut Snacks - Apricot & Cacao Nibs & Hazelnut	325	5	67.5	7.5	55		2.5	0	-				0842515007170
 Havanna Alfajor de Dulce de leche	358	5.8	62	10.5	39		4.5	24	4	202 322 420 500 503			7791875000013
-Albert Heijn Krokante haverreep met 2,4% cranberry	413	8.7	44	18	1.5	23	2	120	4	1200 1400 322 422 953 955 968	40		8719587293928
+Albert Heijn Krokante haverreep met 2,4% cranberry	413	8.7	44	18	1.5	23	2	120	4	1200 1400 322 422 953 955 968	40		8719587293928	repen:20
 Roth Creamy Havarti Cheese	393	21.4	3.6	32.1	0	0	21.4	679	4	160b	28		0736547566784
 Bolletje Havermout To Go Banaan	101	1.9	17	1.2	9.3	8.5	0.2	0					8710482535052
-Rumiano Organic Sliced Havarti - Shingle	393	25	0	32.1			21.4	643	3		28		0811355002904
+Rumiano Organic Sliced Havarti - Shingle	393	25	0	32.1			21.4	643	3		28		0811355002904	slice:28
 Gode Hav Fiskeburger med hyse og torsk	118	11.8	6.4	5.1			0.3	143	-		220		7032069103067
 Great Value Havarti Cheese	421	21.1	5.3	31.6	0	0	21.1	658	4		19		0628915787672
 Saputo Havarti crémeux . Creamy	406	22	3.1	34	0	0	22	225	-		32		0063549100341
@@ -33,40 +33,40 @@ Arla Havarti Cheese Snack Bars	381	19	0	33.3	0	0	21.4	667					0059441182752
 Black Diamond HAVARTI Cheese · Fromage	400	23.3	3.3	33.3	0	0	23.3	667	4				0068200885223
 CRACKER BARREL Natural Cheese Slices Havarti	400	20	0	35	0		25	750	4				06864521
 Havoc Fiery Lime Rolled Tortilla Chips	500	6	60	28	2	4	3	640	4	129 262 296 330 334 621 627 631	50		0060410075159
-Havoc Bulgogi Blaze Chips	500	6	62	26	8	6	3	500	4	102 110 129 132 133 260 262 296 330 621	50		0060410075135
+Havoc Bulgogi Blaze Chips	500	6	62	26	8	6	3	500	4	102 110 129 132 133 260 262 296 330 621	50		0060410075135	chip:2.1
 Arla Havarti	333	28.6	4.8	23.8	0		14.3	1095	-				0059441180703
 Arla Havarti Cheese Dill-Aneth	367	23.3	6.7	26.7	0		16.7	1000	-				0060466161066
 Castello Havarti Jalapeño Cheese	381	23.8	4.8	33.3	0		21.4	762	-				0059441180710
 Compliments Havarti Herb and Spice	425	22.5	2.5	35	0	0	20	625	-				0055742559071
-Ruffles Have Rrridges	540	8	54	32	8	4		660	4	330 621 627 631	50		0060410087299
-Saputo Havarti	375	18.8	3.1	31.2	0	0	21.9	969	-		32		0063549993738
-Selection Havarti	421	23.7	5.3	34.2	0	0	21.1	658	-		38		0059749962858
-Havoc Smoky Nacho	540	6	56	34	2	8	5		-		50		0060410075210
+Ruffles Have Rrridges	540	8	54	32	8	4		660	4	330 621 627 631	50		0060410087299	chip:2.3
+Saputo Havarti	375	18.8	3.1	31.2	0	0	21.9	969	-		32		0063549993738	slice:32
+Selection Havarti	421	23.7	5.3	34.2	0	0	21.1	658	-		38		0059749962858	slice:19
+Havoc Smoky Nacho	540	6	56	34	2	8	5		-		50		0060410075210	morceaux:1.2
 President's Choice Havarti cheese	400	23.3	6.7	30	0		20	779	4				0060383137458
 Havoc Imported By Frito-Lay Canada Havoc spicy Indian Chaat	483	6.7	66.7	21.7	3.3	3.3	3.3	500	-		60		0060410080993
 Creamy Havarti	400	25	5	35	0	0	20	650	4	160b 235			0061483051781
-Castello Havarti Chipotle & Habanero Cheese	381	19	4.8	33.3	0	0	21.4	762	-		21		0059441185937
+Castello Havarti Chipotle & Habanero Cheese	381	19	4.8	33.3	0	0	21.4	762	-		21		0059441185937	tranche:21
 President's Choice Creamy havarti cheese	400	25	5	35	0	0	20	650	-				0060383870218
 President's Choice Fromage Havarti	395	23.7	2.6	31.6	0	0	21.1	711	-				0060383175566
 Selection Creamy Havarti	400	23.3	3.3	33.3	0	0	20	667	-				0059749961950
 Havoc Fiery Lime Chips	511	6.8	59.1	28.4	2.3	4.5	2.8	648	-		88		0060410075111
-Sunny Fruit Have A Ball	325	5	67.5	7.5	55	10	2.5	0	-		40		0842515007293
-Havoc Spicy Chaat Chips	480	8	66	22	4	4	3	500	-		50		0060410080979
+Sunny Fruit Have A Ball	325	5	67.5	7.5	55	10	2.5	0	-		40		0842515007293	ball:10
+Havoc Spicy Chaat Chips	480	8	66	22	4	4	3	500	-		50		0060410080979	piece:2.2
 Ziggy's creamy havarti	400	25	5	35	0	0	20	650	-				0060383779023
 Fromage Havarti	367	20	3.3	30	0	0	20	767	-				0059441183438
 Alpro Oat-Haver	60	1.8	5.9	3.3	2.5	0.2	0.3	44	4	418		1	5411188135289
 Dofino Havarti cheese	429	17.9	0	35.7	0	0	25	821	3		28		0654858901165
-Havanna Havannets Chocolate	369	6.2	57	13	35	0	7.6	46	4	202 322 332 420 500 503	38		7791875000471
+Havanna Havannets Chocolate	369	6.2	57	13	35	0	7.6	46	4	202 322 332 420 500 503	38		7791875000471	havannete:38
 Rema 1000 Havregryn	366	14	57	6.9	1	9.9	1.2	4					5705830016553
 Havanna Alfajores Nuez	383	6.9	57	15	29	2.1	7	77	4	200 202 322 420 500 503	55		7791875006138
-Emporium Selection Havarti Deli Sliced Cheese	400	20	5	30	0	0	20	650	3		20		4099100001174
+Emporium Selection Havarti Deli Sliced Cheese	400	20	5	30	0	0	20	650	3		20		4099100001174	slice:20
 Tillamook Havarti Cheese	400	20	0	35	0	0	20	675			20		0072830030151
-Arla Havarti and Gouda snack cheese	381	23.8	0	33.3			21.4	667	4	160b	21		0654858704391
-Good & Gather Havarti Classic	400	20	0	30	0	0	20	650	3		20		0085239038963
+Arla Havarti and Gouda snack cheese	381	23.8	0	33.3			21.4	667	4	160b	21		0654858704391	snack:21
+Good & Gather Havarti Classic	400	20	0	30	0	0	20	650	3		20		0085239038963	slice:20
 Oddlygood Haverdrank barista vanille	62	1.1	7.6	3	4.5		0.3	32	4	340		1	6430081490737
 Albert Heijn Oat & Goa Havermout Chocolade Met Zaten	438	29.2	33.8	20	8.6	12	3.4	60	-		65		8719587170625
 OAT &amp; GO HAVERMOUT MATCHA Met blauwe bes & framboos	369	13	58	7.4					-		100		8719587170656
-Havarti cheese sliced	429	21.4	3.6	35.7	0	0	21.4	482	4	160b	28		0021130045884
+Havarti cheese sliced	429	21.4	3.6	35.7	0	0	21.4	482	4	160b	28		0021130045884	slice:28
 Boar's Head Cream Havarti Cheese	393	21.4	0	35.7	0	0	25	750	-		28		0042421059762
 Creamy Havarti Cheese	429	17.9	0	35.7	0	0	25	786	-				4099100133714
 Møn Haverkiks	494	8.1	62	23	19	5.4	9.8	336	-				5709364650627
@@ -76,15 +76,15 @@ Milbona Havarti	336	24.3	0.1	26	0.1	0	16.6	680	-				20759506
 Oatly Havre dryck	50	1	6.7	1.5	4.1	0.8	0.2	40	3		100	1	7394376615733
 Havanna Dulce De leche	305	6	55	6.5	56.7	0	3.3	0	-		30		8437027910005
 Havanna Galletitas de Limón con Chocolate	476	5.4	61	23	38		10	107	4	322 330 500 503	35		7791875000600
-Arla Havarti cheese slices, havarti	381	23.8	0	33.3	0	0	23.8	810	3		21		0654858703882
-Havanna Galletitas de Limón	452	5.2	64	20	32	0.4	6.4	128	4	330 500 503	25		7791875000334
+Arla Havarti cheese slices, havarti	381	23.8	0	33.3	0	0	23.8	810	3		21		0654858703882	slice:21
+Havanna Galletitas de Limón	452	5.2	64	20	32	0.4	6.4	128	4	330 500 503	25		7791875000334	unidad:25
 Havanna Alfajores Merengue Clásico	342	6	60	9	30	0.9	4	26	4	420 500 503			7791875000426
-Havanna Tableta 70% Cacao	556	6.8	38.8	44	16	9.6	23.2	0	4	322	25		7791875000150
-Havanna Alfajores Chocolate Clássico	375	6.4	58	13	31		7.1	61	4	202 322 420 500 503	55		7791875000440
+Havanna Tableta 70% Cacao	556	6.8	38.8	44	16	9.6	23.2	0	4	322	25		7791875000150	unidad:75
+Havanna Alfajores Chocolate Clássico	375	6.4	58	13	31		7.1	61	4	202 322 420 500 503	55		7791875000440	unidad:55
 Havanna Tableta de Chocolate Blanco	536	7.2	60	30	49	1	18	144	4	322 476	25		7791875000105
 Havanna Alfajores 70% Cacao Puro	382	5.8	56	15	19		7.3	236	4	150 150a 202 322 500 503			7791875100485
 Havanna Trufas Surtidas	523	8.3	55	30	44		14	62	4	322 476	25		7791875001461
-Market 56 Sandwich Mega Turkey Breast & Havarti Cheese Sandwich on Wheat Bread	188	14.1	25.3	4.7	2.9	2.4	1.5	682	4	160b 200 235 341 385 460 472e 481 491 517 552 554	170		0041433030950
+Market 56 Sandwich Mega Turkey Breast & Havarti Cheese Sandwich on Wheat Bread	188	14.1	25.3	4.7	2.9	2.4	1.5	682	4	160b 200 235 341 385 460 472e 481 491 517 552 554	170		0041433030950	sandwich:170
 Salling øko Havarti 45+	333	26	1.5	25	0		16	680	-				5707673106897
 Castello bold & creamy with spicy flecks of havarti jalapeno	393	21.4	0	32.1	0	0	21.4	679	3		28		0093936680033
 Castello herbs & spices havarti cheese	609	22	0.7	48	0.7	0	22	680	3		28		0093936680064
@@ -94,18 +94,18 @@ Sunny Fruit Have A Ball Fruit & Nut Snacks - Fig & Walnut	325	5	67.5	8.8	52.5	10
 Boar's Head Cream Havarti Cheese With Dill	393	21.4	0	35.7	0	0	25	750	3		28		0042421059779
 Emporium Selection Creamy Havarti Cheese	393	21.4	3.6	32.1	0	0	21.4	643	3				4099100272291
 Havanna Havannets Mixto	369	5.9	59	12	41	0	6.3	83	4	202 322 500 503	38		7791875000242
-Have'a Corn Chips	500	7.1	63.5	24.7	0	0	3.5	282	1		28		0039675777771
+Have'a Corn Chips	500	7.1	63.5	24.7	0	0	3.5	282	1		28		0039675777771	chip:2.4
 Kroger Havarti Cheese Slices	381	23.8	0	33.3			21.4	667	3		21		0011110587947
 Lucerne Havarti Cheese Slices	391	21.7	4.3	30.4			19.5	3	3		23		0021130046027
-Private Selection Havarti Sliced Cheese	409	22.7	4.5	31.8	0	0	22.7	682	3		22		0011110607362
-Andrew & Everett Havarti cheese	409	22.7	0	36.4	0	0	22.7	727	3		22		0827048023408
-Crystal Farms Havarti Cheese	400	20	5	30	0	0	20	660	3		20		0075925302300
-Great Value Havarti Semisoft Cheese	421	21.1	0	36.8	0	0	21.1	749	3		19		0078742127392
-Haven's Kitchen Herby Chimichurri	600	0	6.7	66.7	0	0	6.7	440	3		15		0818758020016
+Private Selection Havarti Sliced Cheese	409	22.7	4.5	31.8	0	0	22.7	682	3		22		0011110607362	sliced:22
+Andrew & Everett Havarti cheese	409	22.7	0	36.4	0	0	22.7	727	3		22		0827048023408	slice:22
+Crystal Farms Havarti Cheese	400	20	5	30	0	0	20	660	3		20		0075925302300	slice:20
+Great Value Havarti Semisoft Cheese	421	21.1	0	36.8	0	0	21.1	749	3		19		0078742127392	slice:19
+Haven's Kitchen Herby Chimichurri	600	0	6.7	66.7	0	0	6.7	440	3		15		0818758020016	tbsp:15
 Eldorado Naturell Granola med hvete, havre og rug	379	9.4	78	7.3	8.8	18	0.8	68	4				7035620068614
 UR-kraft HAVRE-DRIKK Barista	65	0.8	8.4	3	4.3	0.5	0.3	0	3		100		7020656451141
 Dietz & Watson Danish Style Havarti Cheese	429	21.4	3.6	35.7	0	0	21.4	490	3		28		0031506809149
-H-E-B Havarti Natural Cheese	391	21.7	4.3	30.4	0	0	19.6	652			23		0041220822690
+H-E-B Havarti Natural Cheese	391	21.7	4.3	30.4	0	0	19.6	652			23		0041220822690	slice:23
 Sargento Creamy Havarti	424	18.2	0	36.4	0	0	24.2	818	3		33		0046100019962
 Albert Heijn Volkoren Havermout	368	11	69.8	1.2	2.2	12.2	0.2						8719587428771
 Castello Havarti aged 4	429	21.4	0	35.7	0	0	21.4	714	3		28		0093936013039
@@ -115,14 +115,14 @@ Havana Havanna	526	6.5	60	29	55	0.9	18	220	4	322 476	90		7791875102540
 Kroger Havarti Cheese Cracker Cuts	393	21.4	3.6	32.1	0	0	21.4	679	-				0011110108210
 Roth, havarti dill	393	21.4	0	35.7	0	0	21.4	643	4	160b	28		0736547566746
 Castello Havarti Dill Cheese	393	21.4	0	35.7	0	0	21.4	689	3		28		0093936680026
-Cracker Barrel Cheddar Havarti Mac & Cheese	316	13.3	41.8	10.2	3.1	1	5.1	850	4		98		0021000060702
-Sweet Haven Fruity Chewy Mix	407	0	81.5	7.4	48.1	0	5.6	37	4	330 414 471	27		4000415001193
+Cracker Barrel Cheddar Havarti Mac & Cheese	316	13.3	41.8	10.2	3.1	1	5.1	850	4		98		0021000060702	cup:98
+Sweet Haven Fruity Chewy Mix	407	0	81.5	7.4	48.1	0	5.6	37	4	330 414 471	27		4000415001193	piece:9
 Arla Production Havarti Deli-Slices	393	21.4	3.6	32.1	0	0	21.4	762	3		28		0654858901295
-Finlandia, deli slices havarti cheese	409	22.7	0	31.8	0	0	27.3	773	3		22		0673803080052
+Finlandia, deli slices havarti cheese	409	22.7	0	31.8	0	0	27.3	773	3		22		0673803080052	slice:22
 Great Value Cashews haves & pieces seasoned with sea salt	571	17.9	28.6	46.4	3.6	3.6	8.9	393	3		28		0078742101354
-HyVee Havarti Cheese Slices	400	20	0	40	0	0	25	800	3		20		0075450062519
-Old Havana Foods Chili cubano original gourmet cooking sauce	71	1.8	3.6	3.6	1.8	1.8	0.9	411	3		56		0854872001067
-Old Havana Mojo Citrus Garlic Marinade	107	7.1	28.6	0	14.3		0	1500	3		14		0854872001289
+HyVee Havarti Cheese Slices	400	20	0	40	0	0	25	800	3		20		0075450062519	slice:20
+Old Havana Foods Chili cubano original gourmet cooking sauce	71	1.8	3.6	3.6	1.8	1.8	0.9	411	3		56		0854872001067	cup:224
+Old Havana Mojo Citrus Garlic Marinade	107	7.1	28.6	0	14.3		0	1500	3		14		0854872001289	tbsp:14
 Russell Mccall's Creamy Havarti	393	25	0	35.7	0	0	21.4	714	3		28		0820581849542
 Castello Havarti creamy	429	17.9	0	39.3	0	0	25	786					0093936885001
 Havarti light	252	27	2.2	15	0.5		9	560	-				2350439002433
@@ -136,8 +136,8 @@ Haven's Kitchen Gingery Miso Sauce	88	0	17.6	0	11.8		0	588	-				0818758020078
 Outdoor Apple Cinnamon Havregrøt	123	4.2	16	4.4	3.6	1.7	0.5	100	-				6430067844417
 Yopro Havanna	60	6	6.8	1	5.6	0.3	0.6	92	-		250		7891025125013
 Danish havarti cheese	400	20	0	36.7	0	0	26.7	567	3		30		0031506809156
-Havarti cheese slices	391	26.1	0	34.8	0	0	21.7	696	3		23		20733902
-Sharp cheddar, colby, havarti & domestic gouda cheeses tray, sharp	375	21.9	3.1	31.2	0	0	18.8	688	4	160b	32		0085239041741
+Havarti cheese slices	391	26.1	0	34.8	0	0	21.7	696	3		23		20733902	slice:23
+Sharp cheddar, colby, havarti & domestic gouda cheeses tray, sharp	375	21.9	3.1	31.2	0	0	18.8	688	4	160b	32		0085239041741	slice:16
 Wisconsin havarti cheese	429	17.9	0	35.7	0	0	25	536	3		28		0026542059184
 Arla Jalapeño havarti and Chipotle gouda cheese variety pack	357	25	0	28.6	0	0	17.9	714	-				0654858038397
 Gyllenhammars Ekologiska Havregryn	367	13	68	6.8	1.1	10	1.3		-				7310130007453
@@ -148,44 +148,44 @@ Madværket Grovvalsede ØKO Havregryn	363	13	68	6.5	1	10	1.1		-		100		20572341
 Se grocers sliced havarti	368	21.1	5.3	31.6	0	0	21.1	658	-				0038259116388
 Delhaize Havermout	378	14	59	7.6	1.3	9.1	1.4		-		40		12937826
 Lidl Volkoren meergranenbrood met havervlokken, lijnzaad en	242	11	38	3.3	1.8	7.9	0.5	0	-		35		4056489146131
-Fruit Haven CherryBerry	350	0	85	0	65	0	0	0	-		40		0070283495640
-Havanna Alfajor	483	5.2	40	33	33.3	0.1	16.7	294	-		90		7791875102557
-Havanna Chocolate Filled With Dulce De Leche Alfajor	360	6.4	60	11.2	34.8	0	6	48	-		25		0850061956170
+Fruit Haven CherryBerry	350	0	85	0	65	0	0	0	-		40		0070283495640	cup:120.1
+Havanna Alfajor	483	5.2	40	33	33.3	0.1	16.7	294	-		90		7791875102557	alfajor:90
+Havanna Chocolate Filled With Dulce De Leche Alfajor	360	6.4	60	11.2	34.8	0	6	48	-		25		0850061956170	piece:25
 Melkan BARISTA haver	60	0.8	8.3	2.5	3.4	0.3	0.2	51	-				8718989064587
 Plant Based Cheeze Spread- Dill Havarti	267	6.7	16.7	20	3.3	3.3	3.3	367	-				0860002441894
 Ikea Havssmak	199	12	15	9.8	1	2	1.1	192	3				1805786670008
 Den Sorte Havre Norwegian Black Oats Steel Cut	384	11	58	10	0.3	7.4	1.6	4	1		40		7090037971056
-22 Terry's Chocolate Orange 24 18 23 G Have Yourse	558	4.5	60	33	58	2.3	20	90	4	322 476	4		3664346340397
+22 Terry's Chocolate Orange 24 18 23 G Have Yourse	558	4.5	60	33	58	2.3	20	90	4	322 476	4		3664346340397	chocolate:4.4
 Irresistibles Havarti - Fromage tranché	447	20	0	40	0	0	24	280	3	235	27		0059749933018
 Gille Havre kakor	519	5.6	56.3	29.3	29.2		14.4	308	4	330 471 500 503	17		7314710210004
 Hava Sauce Peri Peri Sauce	118	0.6	9.8	7.9	0.8		0.5	1080	4	202 385 415			5060180035853
 Morrisons Ne Occasion For E Candidate Must Have Te Has Extra	294	6.3	51.9	6.4	18.7	1.6	0.9	312	4	282			5010251925538
 Arla Havarti Légumes du jardin	367	23.3	6.7	26.7	0	0	16.7	733					0060466161073
 Arla Havarti Cheese	400	20	3.3	36.7	0	0	23.3	733	-				0059441183414
-Arla Havarti Creamy	367	20	3.3	30	0	0	20	767	-		30		0060466161004
+Arla Havarti Creamy	367	20	3.3	30	0	0	20	767	-		30		0060466161004	cm cube:10
 Compliments Havarti	447	23.7	2.6	36.8	0		21.1	605	-				0055742548945
 Compliments Havarti leger	350	30	5	22.5	0		15	700	-				0068820134961
 Cracker Barrel Fromage Havarti	433	23.3	0	36.7	0		23.3	767	-				06854126
 Emporium Selection Havarti	340	25	0.5	27	0.5		18	680	-				4088700137246
 Frico Havarti fromage	440	20	0	36	0	0	24	680	-				8710912052845
-Haven Greens Fiesta Crunch	200	4	14	14	3	2	2.5	180	-		100		0628719791226
-Haven Greens Sesame Crunch	180	6	17	11	5	3	1	270	-		100		0628719791233
+Haven Greens Fiesta Crunch	200	4	14	14	3	2	2.5	180	-		100		0628719791226	package:200
+Haven Greens Sesame Crunch	180	6	17	11	5	3	1	270	-		100		0628719791233	package:200
 Haveracres Maple Farm Pure Nova Scotia Maple Syrup	350	0	88.3	0	83.3			8	2		60	1	0627843000822
 President's Choice Creamy havarti cheese with herb and spice	367	20	3.3	30	0	0	20	800	-				0060383094935
 Saputo Havarti Light & Creamy	300	25	0	25	0	0	15	675	-				0063549241112
 Western Family Havarti Cheese Slices	400	20	5	35	0	0	22.5	675	-				0062639366315
 Aldi Queso en lonchas Havarti Light	261	29	0.5	16	0.5		12		-		100		2024000069704
 Sainsbury's Taste The Difference I Only Have Fries For You Triple Cooked Chips	147	2.7	22.1	4.8	1.1	2.3	0.4	130	-		100		5063334000325
-Balderson Cheese Smoked Havarti	433	23.3	3.3	36.7			23.3	700	-		30		0068200810690
+Balderson Cheese Smoked Havarti	433	23.3	3.3	36.7			23.3	700	-		30		0068200810690	cm cube:10
 Castello Havarti Cheese	433	20	0	36.7	0	0	23.3	800	-				0060466915157
-Castello Havarti Smoked Cheese	400	23.3	3.3	33.3	0	0	20	900	-		30		0059441182684
-Castello Haverti jalapeno	367	20	3.3	30	0	0	20	767	-		30		0060466161028
+Castello Havarti Smoked Cheese	400	23.3	3.3	33.3	0	0	20	900	-		30		0059441182684	cm cube:10
+Castello Haverti jalapeno	367	20	3.3	30	0	0	20	767	-		30		0060466161028	cm cube:10
 Compliments Havarti Cheese Slices	425	22.5	2.5	35	0	0	22.5	600	-				0055742559040
-Cracker Barrel Cheddar Havarti Macaroni And Cheese	318	11.8	45.9	10.6	5.9	1.2	3.5	918	-		85		0068100905540
-Cracker Barrel Oven Baked Macaroni & Cheese Cheddar-Havarti	318	11.8	44.7	10.6	4.7	1.2	4.1	918	-		85		0068100901368
+Cracker Barrel Cheddar Havarti Macaroni And Cheese	318	11.8	45.9	10.6	5.9	1.2	3.5	918	-		85		0068100905540	box:340
+Cracker Barrel Oven Baked Macaroni & Cheese Cheddar-Havarti	318	11.8	44.7	10.6	4.7	1.2	4.1	918	-		85		0068100901368	package:340
 Havarti	400	25	5	30	0		20	800	-				0067400735703
 Havoc Smoky Nacho Mini 72g	528	6.9	55.6	33.3	2.8	8.3	4.9	597	-		72		0060410078013
-Irresistible Havarti, Jalapeno	407	22.2	3.7	33.3	0	0	22.2	815	-		27		0059072051014
+Irresistible Havarti, Jalapeno	407	22.2	3.7	33.3	0	0	22.2	815	-		27		0059072051014	slice:27
 Nutrata Havanna Brownie de Chocolate e Dulce de Leche	392	27.5	35	15	22.5	6.2	12.5	312	-		40		7898599218202
 Pc Creamy Havarti	400	20	0	30	0		20	625	-				0060383870232
 Safeway Roast Turkey And havarti Cheese Sandwich	213	14	23.3	8	3.3	5.3			-		150		0227207206497
@@ -194,30 +194,30 @@ Saputo Havarti tranchée	406	21.9	3.1	34.4	0		21.9	562	-				18721768
 Western Family Havarti cheese	367	26.7	3.3	30	0		20	700	-				0062639363628
 Ziggy's Havarti	350	30	5	22.5	0	0	15	750	-		20		0061483013000
 Compliments Jalapeno havarti cheese	425	22.5	2.5	35	0		22.5		-		20		0055742559064
-Farm Boy Havarti Cheese Slices	350	25	0	25	0	0	17.5	675	-		20		0808912035789
+Farm Boy Havarti Cheese Slices	350	25	0	25	0	0	17.5	675	-		20		0808912035789	slice:20
 Havarti avec jalapeño	407	22.2	3.7	33.3	0	0	22.2	815		202 260			0628915002614
-President's choice PC Creamy Havarti	400	25	5	30			20	575	-		20		0060383871154
-Anco Havarti Creamy	367	23.3	3.3	30	0	0	20	733	-		30		0067400006360
-Balderson Smoked Havarti	435	21.7	4.3	34.8	0	0	21.7	652	-		23		0068200859019
-Black Diamond Havarti Slices	240	20	12	16	4	0	8	1280	-		25		0068200805177
+President's choice PC Creamy Havarti	400	25	5	30			20	575	-		20		0060383871154	slice:20
+Anco Havarti Creamy	367	23.3	3.3	30	0	0	20	733	-		30		0067400006360	cube of:30
+Balderson Smoked Havarti	435	21.7	4.3	34.8	0	0	21.7	652	-		23		0068200859019	tranche:23
+Black Diamond Havarti Slices	240	20	12	16	4	0	8	1280	-		25		0068200805177	slice:25
 Boats Head Jalapeño Havarti	393	21.4	0	35.7					-		28		0293863208748
-Castello Havarti Cheese Herbs And Spices	400	20	3.3	33.3	0	0	23.3	733	-		30		0230180805410
-Castello Havarti Herbs & Spices	400	20	3.3	33.3	0	0	23.3	733	-		30		0294079407222
-Castello Sliced Light Havarti Cheese	333	26.7	6.7	20			13.3	700	-		30		0210185102493
-Compliments Havarti cheese	433	23.3	3.3	36.7	0	0	23.3	600	-		30		0055742571387
-Compliments Turkey Havarti Sandwich	200	13.1	21.9	7.5	3.1	1.9	3.1	575	-		160		0227207105998
-Farmboy Havarti Jalapeño	400	20	3.3	33.3	0	0	23.3	733	-		30		0238317605988
-Foodland Roast Turkey And Havarti Sandwich Whole Wheat	206	13.1	20.6	7.5	1.9	2.5	3.1	569	-		160		0240924105997
-Havarti Jalapeno By Co-op	400	20	3.3	33.3	0	0	23.3	733	-		30		0057316205162
-Haven Green Caesar Crunch Salad	180	6	14	12	1	3	2.5	300	-		100		00628719
-Haven Greens Caesar Crunch Salad	180	6	14	12	1	3	2.5	300	-		100		0062871979121
-Haven Greens Fiesta Crunch Salad Kit	200	4	14	14	3	2	2.5	180	-		100		0628719791240
-Paradise Island Cheese Havarti Cheese	367	20	3.3	30	0	0	20	767	-		30		0245130709359
-Safeway Good Haven Bread	243	10	42.9	4.3	1.4	5.7	0.4	443	-		70		0289291104691
-Safeway Roast Turkey & Havarti Cheese Sandwich - Whole Wheat	200	13.1	21.9	7.5	3.1	1.9	3.1	575	-		160		0227207906793
-Safeway Roast Turkey And Havarti Cheese Sandwich White	212	12.5	23.8	7.5	3.1	0.6	3.1	600	-		160		0267266206496
+Castello Havarti Cheese Herbs And Spices	400	20	3.3	33.3	0	0	23.3	733	-		30		0230180805410	cm cube:10
+Castello Havarti Herbs & Spices	400	20	3.3	33.3	0	0	23.3	733	-		30		0294079407222	cm cube:10
+Castello Sliced Light Havarti Cheese	333	26.7	6.7	20			13.3	700	-		30		0210185102493	cm cube:10
+Compliments Havarti cheese	433	23.3	3.3	36.7	0	0	23.3	600	-		30		0055742571387	cm cube:10
+Compliments Turkey Havarti Sandwich	200	13.1	21.9	7.5	3.1	1.9	3.1	575	-		160		0227207105998	unit:160
+Farmboy Havarti Jalapeño	400	20	3.3	33.3	0	0	23.3	733	-		30		0238317605988	cm cube:10
+Foodland Roast Turkey And Havarti Sandwich Whole Wheat	206	13.1	20.6	7.5	1.9	2.5	3.1	569	-		160		0240924105997	sandwich:160
+Havarti Jalapeno By Co-op	400	20	3.3	33.3	0	0	23.3	733	-		30		0057316205162	cm cube:10
+Haven Green Caesar Crunch Salad	180	6	14	12	1	3	2.5	300	-		100		00628719	package:200
+Haven Greens Caesar Crunch Salad	180	6	14	12	1	3	2.5	300	-		100		0062871979121	package:200
+Haven Greens Fiesta Crunch Salad Kit	200	4	14	14	3	2	2.5	180	-		100		0628719791240	package:400
+Paradise Island Cheese Havarti Cheese	367	20	3.3	30	0	0	20	767	-		30		0245130709359	cm cube:10
+Safeway Good Haven Bread	243	10	42.9	4.3	1.4	5.7	0.4	443	-		70		0289291104691	tranche:35
+Safeway Roast Turkey & Havarti Cheese Sandwich - Whole Wheat	200	13.1	21.9	7.5	3.1	1.9	3.1	575	-		160		0227207906793	unit:160
+Safeway Roast Turkey And Havarti Cheese Sandwich White	212	12.5	23.8	7.5	3.1	0.6	3.1	600	-		160		0267266206496	unit:160
 Sobeys Pesto Chicken and Havarti Sandwich	218	10.3	18.2	12.1	2.1	1.5	2.7	379	-		330		0225331807498
-Western Family Havarti Cheese Slice	400	20	5	35					-		20		0062639379063
+Western Family Havarti Cheese Slice	400	20	5	35					-		20		0062639379063	slice:20
 Western family Havarti cheexe	367	26.7	3.3	30				700	-		30		5666503644896
 Aged Havarti	433	23.3	0	36.7	0		23.3	733	-				0060466088608
 Good haven bread	286	9.5	50	4.8	0	4.8	2.4	476	-				0269902404396

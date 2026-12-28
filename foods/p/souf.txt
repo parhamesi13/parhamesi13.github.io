@@ -6,7 +6,7 @@ Delhaize épeautre Soufflé	364	16	66	2	2	9	0.3	4	1				5400113611295
 Grany Riz🍚 soufflé & Chocolat 🍫	442	5.3	67.3	17.8	25.5	3.4	7.2	250	4	322 420 476	21		3392460250819
 Grillon d'Or Riz complet soufflé	376	8.1	79	2.6	0.6	2.2	0.6	12	1				3421557500763
 Gerber Puffs Soufflés Strawberry Apple Flavour	400	10	90	0	20	0	0	0			10		0015000045913
-Cheetos Puffs souflé	560	6	52	36	6	2	6	880	4	270 330 621	50		0060410055212
+Cheetos Puffs souflé	560	6	52	36	6	2	6	880	4	270 330 621	50		0060410055212	piece:1.9
 Lay's Cheese Souffle Chips	540	6	54	34	4	4	4	480	4		50		0060410086506
 Ethiquable Chocolat au lait riz soufflé	550	9	53	33	47	1.6	20	96	4	322			3760091721617
 Vico Monster Munch - Produit soufflé à base de pomme de terre goût salé	482	4.4	66	22	5.7	2.4	2.8	800	4	471	30		3336971409151
@@ -15,11 +15,11 @@ Great Value Soufflés au fromage	560	6	60	38	6	2	4	700	4	270 330 621	50		0628915
 Suzie´s Galettes minces de riz soufflé	429	7.1	78.6	3.6	0	0	0	100	3		14		0022929429212
 Frankie's Organic Puffs Souffles Jalapeño	520	4	56	30	4	2	3	680	4	330	50		0063517231817
 Smartfood Pop mais soufflé	556	11.1	51.1	35.6	4.4		6.7	822	4				0060410006139
-Imperial Maïs soufflé	520	8	58	28	0	10	2	1	-		50		0622341709413
+Imperial Maïs soufflé	520	8	58	28	0	10	2	1	-		50		0622341709413	cup:8
 Avril Sélectionné Céréales Soufflés d'épeautre	367	13.3	70	1.7	0	6.7	0.3	3	-		30		0990310400532
 Maïs soufflé - caramel crème brûlée	306	2.4	42	13.8	18.6		0.9	63	4	160a			0628110499776
 Soufflés a grains entiers carottes et bleuets	357	14.3	85.7	0	14.3	0	0	29	-				0060383144548
-Delici Chocolate Soufflé	420	5	41	26	35	3	16	150	-		100		0812190020757
+Delici Chocolate Soufflé	420	5	41	26	35	3	16	150	-		100		0812190020757	cup:100
 Bio epeautre souffle	360	13.3	70	2	0	6.7	0.3		-				0083747004210
 Chocolat noir et riz soufflé	500	10	70	20	30		10		-				0067300869898
 Soufflé au chocolat Belge	425	5.4	39	27	33		16	124	-				5415164001711
@@ -27,12 +27,12 @@ Soufflés à grains entiers	400	10	80	0	10		0	50	-				0060383144562
 Delhaize Riz soufflé bio	376	7	81	2	0.7	5	0.5	4	1				5400113611271
 Delhaize Sarrasin soufflé	355	12	71	1.7	2		0.4	100	-				5400113611332
 Stouffer's Spinach Soufflé	130	4.3	5.7	7.1	2.1	1.4	1.4	314	4		140		0013800105851
-Rich Products Dark chocolate souffle filled mini desserts, chocolate souffle	528	2.8	72.2	25	50	2.8	12.5	412	4	202 322 341 435 450 471 500	36		0049800155527
+Rich Products Dark chocolate souffle filled mini desserts, chocolate souffle	528	2.8	72.2	25	50	2.8	12.5	412	4	202 322 341 435 450 471 500	36		0049800155527	mini dessert:36
 Specially Selected Chocolate Smores Soufflé	384	5	47.5	18.8	38.8	2.5	11.2	338	-		80		4061461612313
 Chocolate s’mores soufflé	388	5	47.5	18.8	38.8	2.5	11.2	138	-				0812190020573
 No Name Soufflés de maïs	600	4	56	40	0	0	3	880	4	100 627 631			0060383021450
-Trader Joe's Japanese Soufflé Cheesecakes	250	10	26.7	11.7	16.7	3.3	7.5	250	4	410	60		00759984
-LesserEvil Paleo Puffs Soufflés Paléo	460	2	66	22	2	4	18	680	4	270	50		0855469006700
+Trader Joe's Japanese Soufflé Cheesecakes	250	10	26.7	11.7	16.7	3.3	7.5	250	4	410	60		00759984	cheesecake:60
+LesserEvil Paleo Puffs Soufflés Paléo	460	2	66	22	2	4	18	680	4	270	50		0855469006700	piece:1.3
 Great Value Maïs soufflé à saveur de beurre comme au cinéma	580	6	48	40	2	4	4	840	-				0628915828139
 Made Good Carré aux riz soufflé	409	4.5	72.7	9.1	31.8		4.5	318	-				0687456216324
 Avril Céréales de quinoa soufflées	360	13.3	80	1.3	33.3	6.7	0	13	-		15		0083747002926
@@ -54,10 +54,10 @@ Werther's Original Mais soufflé au caramel	460	2	80	14	50		9	200	-				007279932
 Avril Céréales Soufflés Au Millet	400	10	76.7	3.3	0	3.3	0.7	3	-		30		0990310400563
 Avril Soufflés De Sarrasin	373	10	76.7	0.7	0	3.3	0	3	-		30		0990310400518
 Maid Soufflé Au Caramel Caramel Popcorn	238	1.2	42.5	8.8	31.2	1.2	3.1	125	-		80		0628055103226
-Pc Maïs soufflé	540	4	64	30	24	6	8	400	-		50		0060383108236
+Pc Maïs soufflé	540	4	64	30	24	6	8	400	-		50		0060383108236	cup:25
 Spudniks Popcorn Maïs Soufflé	360	2	78	6	58	2	1	260	-		50		0848596000444
-T&T Bakery Pistachio Thick Filling Souffle Cake	236	5.5	20	14.5	7.3	0	1.8	91	-		55		0776703342135
-T&T Bakery Taro Thick Filling Souffle Cake	338	6.2	49.2	12.3	9.2	0	6.2	77	-		65		0776703342128
+T&T Bakery Pistachio Thick Filling Souffle Cake	236	5.5	20	14.5	7.3	0	1.8	91	-		55		0776703342135	piece:110
+T&T Bakery Taro Thick Filling Souffle Cake	338	6.2	49.2	12.3	9.2	0	6.2	77	-		65		0776703342128	piece:130
 Cheese Souffles	225	15	5	16.2	1.2	2.5	10	362	-				0850044043019
 Corn puffs soufflés de maïs	473	6.7	66.7	20	2.2	2.2	8.9	333	-				5941868205358
 Grains entiers soufflés	357	14.3	85.7	0	14.3		0	0	-				0628915582208

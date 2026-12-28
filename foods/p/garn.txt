@@ -9,7 +9,7 @@ No Name Gaufrettes sucrées avec garniture crémeuse noisette	514	5.7	65.7	25.7	
 Gadoua Tour garnis bagels	278	16.7	56.7	1.7	4.4	3.3	0.3	578		282			0056573000039
 All Dressed Tout Garni Popcorn Seasoning	300	10	40	10	20		0	3200	4	260 262 330			0812542005043
 E.d.smith Garniture pour tarte	107	1.3	25.3	0	21.3	2	0	333	4	150c	75	1	0067200003293
-Selection Baguel tout garni	282	9.4	51.8	4.7	2.4	3.5	0.5	376	3	200 260 282	85		0059749950893
+Selection Baguel tout garni	282	9.4	51.8	4.7	2.4	3.5	0.5	376	3	200 260 282	85		0059749950893	bagel:85
 Garno La Jardiniere Supreme	1	0.1	0	0.1	0	0	0	41	-				0775320093550
 E.D. Smith Garniture pour tarte aux pommes	96	0.1	25.3	0	20.5	1.2	0		-			1	0067200003200
 Compliments Garniture aux oignons caramélisés et vinaigre balsamique	200	0.3	36.7	5	30		0	433	-				0623682114034
@@ -29,8 +29,8 @@ Delhaize Garnalenkroon / Couronne de Crevettes	147	16	2.2	8.1	0.5	1.2		600	-		13
 General Mills Minis sweet and salty nut chewy garnola bars	476	9.5	61.9	21.4	28.6		9.5	357	-				0016000158948
 Bio+ Garnelen KLASSIK	57	13	0	0.6			0.3	1	-		50		4061461579807
 Deluxe Black Tiger Garnelen	88	18	0	1	0	0	0.3	944	-				4335619541238
-Maison Riviera Baguel tout garni	233	3.3	3.3	23.3	3.3	0	15	150	-		30		0064912121017
-Oyakata Garneļu makaroni	85	2	11	3.5	0.3		1.7	386	-		320	1	5901384510633
+Maison Riviera Baguel tout garni	233	3.3	3.3	23.3	3.3	0	15	150	-		30		0064912121017	tbsp:15
+Oyakata Garneļu makaroni	85	2	11	3.5	0.3		1.7	386	-		320	1	5901384510633	soup:320
 Pom Signature tout garni	256	9.3	46.5	4.7	3.5	2.3	1.2		-		86		0061077971242
 Stellato Sandwich au pain de mie aux céréales garnis garni de mayonnaise,	292	10	20	18	1.6	2.1		590	-				8000327000457
 Garners Pickled Shallots	97	1	21.6	0.5	16.7	2.5	0.1	700	3				5023746473285
@@ -44,7 +44,7 @@ Bonsoir brioches tout garni	320	11.2	52.8	8	8	1.6	2.4	592	-				0059243045415
 Chips pelure de patates garnies	520	6	52	32	2		4	560	-				0060410056714
 Compliments Érable avec garniture à saveur de crème à l’érable	418	5.5	55.5	19.1	31.8	0.9	4.5	318	-				0068820134572
 Fromage de chèvre garni	200	10	3.3	16.7	3.3	0	8.3	450	-				0062482103716
-Jonathan Garnier Home style Meatloaf	234	11.1	30.3	8.3	1.4	1.1	2.9	271	-		350		0625245312321
+Jonathan Garnier Home style Meatloaf	234	11.1	30.3	8.3	1.4	1.1	2.9	271	-		350		0625245312321	tray:350
 Mikes Pizza toute garnie DELUXE	247	9.7	31.2	9.1	3.2		3.2	558	-				0628456570016
 Mélange garniture à salade	580	22	26	44	10	8	6	0	-				0055144440021
 Nestlé Hot chocolate garniture	389	2.8	83.3	8.3	66.7	2.8	6.9	417	-				0499004242200
@@ -54,25 +54,25 @@ Pizza extra garnie	275	12.5	23.3	14.2	0.8		4.2	533	-				0777366019358
 Pizza toute garnie	164	8.8	17.2	6.8	1.2	0.8	3.2	448	-				0627987348330
 President's Choice 4-Etage Pierogis Garnis	200	3.3	10	16.7	3.3	0	5	467	-				0060383061432
 President's Choice Minj crepes garnies	567	10	46.7	36.7	16.7		15	667	-				0060383010775
-Rebon tout garni	450	15	70	12.5	5	15	1.5	500	-		20		0628634896051
+Rebon tout garni	450	15	70	12.5	5	15	1.5	500	-		20		0628634896051	unit:2
 Selection Garniture a dessert	83	0	6.7	5	3.3	0	5	0	-				0059749898065
 Smucker's Garniture chocolat	400	1.3	86.7	5	60	3.3	5	217	-				0051500022726
 Soignon Garniture à salade	267	16.7	3.3	20	0	0	15	433	-				0013499901000
 Tout garni	268	8.9	48.2	4.5	1.8	3.6	0.9	634	-				0770974136561
 Bagel Yoobenz Tout Garnie	188	6.2	38.8	1.2	7.5	1.2	0	550	-		80		0628011413024
 Garnie Pizza Pâte Partout	330	15	28	18	2	1	6	740	-		100		0815376005029
-Jonathan Garnier Butter Chicken & Basmati Rice	123	6.6	15.1	4.3	0.6	0.6	2.3	154	-		350		0625245312291
-Jonathan Garnier Cheeseburger Style	123	7.7	15.7	3.4	1.4	0.9		186	-		350		0625245312352
-Jonathan Garnier Chicken Parmigiana And Penne	140	7.7	17.7	4.6	2	1.1	1.3	400	-		350		0625245312314
-Jonathan Garnier General Tao Chicken	156	4.1	26.2	4.1	9.4	0.9	0.6	472	-		320		0857361001388
-Jonathan Garnier General Tao Chicken And Rice	140	5.4	22.6	2.9	3.4	0.9	0.4	197	-		350		0625245312260
-Jonathan Garnier Homestyle Shepherd’s Pie	114	6	13.7	4.3	2	1.1	1.7	340	-		350		0625245312253
-Jonathan Garnier Pâté Chinois	134	6.4	14.5	5.7	1.1	1.4	2.1	212	-		283		0812378000724
-Jonathan Garnier Red Velvet & Creame Cheese Cake Sandwich	345	4.5	45.5	16.4	30	0.9	8.2	357	-		110		0882875038612
-Jonathan Garnier Spaghetti Bolognese	123	7.1	15.7	3.4	2	0.9	1.3	314	-		350		0625245312345
-Jonathan Garnier Vinaigrette Asiatique Sesame & Mandarine	300	0.7	23.3	23.3	23.3	0	1.7	567	-		30	1	0772643610051
+Jonathan Garnier Butter Chicken & Basmati Rice	123	6.6	15.1	4.3	0.6	0.6	2.3	154	-		350		0625245312291	o:1
+Jonathan Garnier Cheeseburger Style	123	7.7	15.7	3.4	1.4	0.9		186	-		350		0625245312352	tray:350
+Jonathan Garnier Chicken Parmigiana And Penne	140	7.7	17.7	4.6	2	1.1	1.3	400	-		350		0625245312314	tray:350
+Jonathan Garnier General Tao Chicken	156	4.1	26.2	4.1	9.4	0.9	0.6	472	-		320		0857361001388	plat:320
+Jonathan Garnier General Tao Chicken And Rice	140	5.4	22.6	2.9	3.4	0.9	0.4	197	-		350		0625245312260	tray:350
+Jonathan Garnier Homestyle Shepherd’s Pie	114	6	13.7	4.3	2	1.1	1.7	340	-		350		0625245312253	tray:350
+Jonathan Garnier Pâté Chinois	134	6.4	14.5	5.7	1.1	1.4	2.1	212	-		283		0812378000724	paquet:849.8
+Jonathan Garnier Red Velvet & Creame Cheese Cake Sandwich	345	4.5	45.5	16.4	30	0.9	8.2	357	-		110		0882875038612	unit:55
+Jonathan Garnier Spaghetti Bolognese	123	7.1	15.7	3.4	2	0.9	1.3	314	-		350		0625245312345	plat:350
+Jonathan Garnier Vinaigrette Asiatique Sesame & Mandarine	300	0.7	23.3	23.3	23.3	0	1.7	567	-		30	1	0772643610051	tbsp:15
 Jonathan Garnier Vinaigrette Balsamique & Citron	467	0.3	10	46.7	10	0	3.3	567	-		30		0772643610013
-Jonathan garnier Butter Chicken &Rice With Cauliflower	147	6.2	17.8	5	2.8	0.9	1.1	216	-		320		0857361001449
+Jonathan garnier Butter Chicken &Rice With Cauliflower	147	6.2	17.8	5	2.8	0.9	1.1	216	-		320		0857361001449	plat:320
 Jonathan garnier Linguine Poulet Alfredo	163	9.7	9.7	9.4		0.6			-		350		0625245312215
 Aubergines garnies dans l'huile	214	3.6	25	10.7	3.6		0	1250	-				5287000016346
 Bagel tout garni	257	8	46	4.4	1.8	2.7	0.9	487	-				0271525304496

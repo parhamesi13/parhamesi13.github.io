@@ -1,17 +1,17 @@
 Ritz Fresh Stacks The Original	500	6.2	62.5	28.1	6.2	0	9.4	812	4	322 341 500	16		0044000031138
-Stacy's Simply Naked Pita Chips	500	10.7	67.9	17.9	3.6	3.6	0	964	3		28		0028400247245
-Stacy's Pita Chips Parmesan Garlic & Herb	464	14.3	64.3	17.9	3.6	3.6	1.8	943	3		28		0028400564649
-Stacy's Pita Chips Sea Salt	500	10.7	67.9	17.9	3.6	3.6	1.8	714	4		28		0028400564632
-Stacy's Pita Thins Sea Salt	464	10.7	71.4	14.3	3.6	3.6	0	679	4	392	28		0028400607339
-Stacy's Bagel Chips Sea Salt	464	14.3	67.9	14.3	3.6	6.2	0	1286	4	392	28		0028400662598
-Honey Maid Fresh Stacks Grahams	520	6.8	78	10.2	27.1	3.4	1.7	441	4	322 341 500	59		0044000026820
+Stacy's Simply Naked Pita Chips	500	10.7	67.9	17.9	3.6	3.6	0	964	3		28		0028400247245	chip:2.8
+Stacy's Pita Chips Parmesan Garlic & Herb	464	14.3	64.3	17.9	3.6	3.6	1.8	943	3		28		0028400564649	chip:3.1
+Stacy's Pita Chips Sea Salt	500	10.7	67.9	17.9	3.6	3.6	1.8	714	4		28		0028400564632	chip:3.5
+Stacy's Pita Thins Sea Salt	464	10.7	71.4	14.3	3.6	3.6	0	679	4	392	28		0028400607339	chip:2
+Stacy's Bagel Chips Sea Salt	464	14.3	67.9	14.3	3.6	6.2	0	1286	4	392	28		0028400662598	chip:2.5
+Honey Maid Fresh Stacks Grahams	520	6.8	78	10.2	27.1	3.4	1.7	441	4	322 341 500	59		0044000026820	fresh stack:59
 Jonny Pops Organic Rainbow Fruit Stacks	80	0	19.6	0	17.9	0	0	0	4	100 243 330 412 414	56		0850028051252
-Stacey's Organic Whole Wheat Flour Tortillas	230	6.6	44.3	4.1		3.3		410	3	330	61		0751675121223
-Stacy's Pita Chips Multigrain	460	12	66	18	4	6	2	680	-		50		0060410010594
-Stacy’s Jalapeño Pita Chips	460	12	66	18	4	2	2	700	-		50		0604102024195
-BEYOND STACK BURGER Plant-Based Patties	225	16.9	5.6	14.1	0	1.1	4.2	366	-		71		0810057291098
+Stacey's Organic Whole Wheat Flour Tortillas	230	6.6	44.3	4.1		3.3		410	3	330	61		0751675121223	tortilla:61
+Stacy's Pita Chips Multigrain	460	12	66	18	4	6	2	680	-		50		0060410010594	chip:3.3
+Stacy’s Jalapeño Pita Chips	460	12	66	18	4	2	2	700	-		50		0604102024195	chip:3.1
+BEYOND STACK BURGER Plant-Based Patties	225	16.9	5.6	14.1	0	1.1	4.2	366	-		71		0810057291098	patty:71
 Ritz Fresh Stacks Zesty Herb Crackers	500	12.5	62.5	25	6.2	0	6.2	625	4	322 330	16		0044000081041
-Global, snack time, stack pack salted crackers	500	7.1	64.3	25	10.7	3.6	8.9	1036	4	223 270 319 322 500 503	28		0876274001858
+Global, snack time, stack pack salted crackers	500	7.1	64.3	25	10.7	3.6	8.9	1036	4	223 270 319 322 500 503	28		0876274001858	cracker:3.5
 Vlasic Stackers Kosher Dill	0	0	1	0	0	0	0	240	4	102 211 433	28		0054100123787
 Stacy Pita chips, Croustilles de pita	480	12	66	20	4		2	940		330 392	50		0060410010570
 Stacy's Fire Roasted Jalapeno Pita Chips	460	12	66	18	4		2	900	4	330 392	100		0060410024195
@@ -23,7 +23,7 @@ Honey Smoked Fish Original Salmon Stackers & Leno chive spread with rice cracker
 Honey Smoked Fish Original Salmon Stackers & Lemon Chive Spread	279	15.3	15.3	17.6	1.2	1.2	5.9	494	4	306 330 410	85		0660646001351
 Honey Smoked Fish Honey Salmon Stackers	282	15.3	18.8	16.5	4.7	0	5.9	400	4	306 330 410	85		0660646001665
 Pringles Original snack stacks	100	1	11	6	0	0	1.5	105	-				0038000100697
-Quest Salted Caramel STACKS protein bar	434	29.9	41.8	16.4	1.5	17.9	10.4	463	-		67		0888849018314
+Quest Salted Caramel STACKS protein bar	434	29.9	41.8	16.4	1.5	17.9	10.4	463	-		67		0888849018314	bar:67
 Super stack potatoes	536	7.1	50	35.7	3.6	0	16.1	571	4	330 471 621			0057664006183
 Full Stack Granold	433	6.7	70	15	26.7		1.7	133	-				0810023590477
 Snackrite STACKZ Sour Cream & Onion flavour potato snacks	512	4.7	58.3	26.9	4.3	3	2.6	511	4	296 330 471 621	25		4088600184098
@@ -31,14 +31,14 @@ Stacy's Pita Chips Pita Chips Cinnamon Sugar	469	6.5	51	26.1	10.6	5.1	2.6	358	4	
 Coop Millionairs crispy stackers	498	4.1	60	26	47	3.3	12	108	4	160a 322 471			5000128706971
 Frollies Fruit Stack	89	0	23	0	16.3	0	0	4	4	322 410 412	135		0072554000119
 Stacy's Bagel Chips Everything	464	14.3	67.9	14.3	7.1		0	1197	4	392	28		0028400662871
-Fiorella's Jack Stack Barbecue Barbecue sauce	81	3.2	19.4	0	12.9		0	1710	4	150c 211 415	31		0714750000745
+Fiorella's Jack Stack Barbecue Barbecue sauce	81	3.2	19.4	0	12.9		0	1710	4	150c 211 415	31		0714750000745	tbsp:15.5
 Lunchables Light Bologna & American Cracker Stackers	368	10.3	34.5	20.7	10.3	1.3	10.3	655	4	211 262 281	87		0044700360026
-Lundberg Family Farms Thin Stackers Dark Chocolate, Coconut Sprinkle	469	6.2	62.5	25	15.6	6.2	15.6	47	4	322	32		0073416563308
-Party Stack Pringles BBQ Flavored	536	3.6	57.1	32.1	3.6	3.6	7.1	490	4	296 330 471 621 627 631	28		0038000175930
+Lundberg Family Farms Thin Stackers Dark Chocolate, Coconut Sprinkle	469	6.2	62.5	25	15.6	6.2	15.6	47	4	322	32		0073416563308	piece:16
+Party Stack Pringles BBQ Flavored	536	3.6	57.1	32.1	3.6	3.6	7.1	490	4	296 330 471 621 627 631	28		0038000175930	crisp:2
 Stacy's Organic Pita Chips	464	10.7	67.9	17.9	1.8	1.8	1.8	893	3		28		0028400643085
-Fox's ROCKY STACK'd Chocolate Cream	504	5.1	66.3	24	38.5	1.6	13.6	283	-		25		5010035002066
+Fox's ROCKY STACK'd Chocolate Cream	504	5.1	66.3	24	38.5	1.6	13.6	283	-		25		5010035002066	bar:25
 Clancy's Stackerz Original Potato Crisps	536	3.6	53.6	32.1	3.6	3.6	3.6	482	4	330 450 471	28		4099100072464
-Great Value Stacked Beef Burrito	143	7.1	16.3	6.1	1	2.5	2.5	362	4	160b 330	196		0078742136103
+Great Value Stacked Beef Burrito	143	7.1	16.3	6.1	1	2.5	2.5	362	4	160b 330	196		0078742136103	cup:196
 Quest Brownie a La Mode STACKS protein bar	328	29.9	23.9	16.4	1.5	19.4	10.4	343	4	1200 322 407 414 422 955 968	67		0888849018345
 Stack'D Banana Carmel pancakes	406	44.2	45.9	2.7	8.8	8.8	0	548	4	341 500			0738759895331
 Stacker Energy Shot B12	0	0	0	0	0	0	0	18	-			1	0878114016695
@@ -46,16 +46,16 @@ Old Wisconsin Food Products Turkey Sausage And Cheddar Chesse Smoke Stack	321	21
 Vlasic Stackers Bread & Butter	36	0	7.1	0	7.1	0	0	607	4	102 955	28		0054100123794
 Wal-Mart Stores Stack attack	536	3.6	53.6	32.1	3.6		3.6	607	4	270 330 450 471 627 631			0078742295039
 Walmart Stack attack original potato crisps	536	3.6	57.1	32.1	3.6		5.4	500	4	330 450 471			0078742237077
-Family farms thin stackers organic lemon poppy	484	6.5	67.7	22.6	25.8	3.2	12.9	48	4	322	31		0073416562806
+Family farms thin stackers organic lemon poppy	484	6.5	67.7	22.6	25.8	3.2	12.9	48	4	322	31		0073416562806	piece:15.5
 Stack Crisps	536	3.6	53.6	32.1	3.6	3.6	3.6	500	4	330 450 471	28		20740177
 Stacy's Pita Thins Garlic & Herbs Flavored	459	10.6	67.1	15.9	3.5	3.5	1.8	707	-				0028400225311
-Chewy Chips Ahoy! fresh stacks	452	3.2	67.7	19.4	35.5	3.2	11.3	274	4	150a 322 500	31		0044000081935
+Chewy Chips Ahoy! fresh stacks	452	3.2	67.7	19.4	35.5	3.2	11.3	274	4	150a 322 500	31		0044000081935	cookie:15.5
 Frito-Lay Stacy's, Pita Crisps, 5 Cheese	464	10.7	67.9	16.1	3.6	3.6	1.8	690	4		28		0028400008495
 Lundberg Family Farms Red rice & quinoa thin stackers	357	7.1	82.1	3.6		7.1			-		28		10271221
-Stacked beef burrito	156	6.5	20.3	5.6	0.9	2.6	2.4	321	4	160b 330	340		0078742249537
-Chips Ahoy! Fresh Stacks	491	5.5	65.5	23.6	30.9	3.6	9.1	327			55		0044000081928
-Nabisco, ritz, fresh stacks crackers	500	6.2	62.5	28.1	6.2	0	6.2	656	4	322 341 500	16		4454597364353
-Organic sunday stacks pancake mix	340	6.4	76.6	1.1	17	2.1	0	1085	4	341 450 500	47		0816524020246
+Stacked beef burrito	156	6.5	20.3	5.6	0.9	2.6	2.4	321	4	160b 330	340		0078742249537	tray:340
+Chips Ahoy! Fresh Stacks	491	5.5	65.5	23.6	30.9	3.6	9.1	327			55		0044000081928	fresh stack:55
+Nabisco, ritz, fresh stacks crackers	500	6.2	62.5	28.1	6.2	0	6.2	656	4	322 341 500	16		4454597364353	cracker:3.2
+Organic sunday stacks pancake mix	340	6.4	76.6	1.1	17	2.1	0	1085	4	341 450 500	47		0816524020246	cup:141
 Stacked Coffee Straight Black	8	0.3	2.3	0	0		0						0858148003656
 Stacy's Pita Chips Parmesan Garlic & Herb 8 Ounce Plastic Bag	500	10.7	64.3	17.9	3.6	3.6	1.8	964	4	300 392	28		0028400092210
 Cheetos Stacy’s	464	10.7	64.3	17.9	3.6	3.6	0	1000	-				02849232
@@ -70,24 +70,24 @@ Stacy's Pita Thins Five Cheese Flavored	459	10.6	67.1	15.9	3.5	3.5	1.8	671	-				
 Light &free A la grecque staciatella	85	4.9	11.6	2.1	10.4		1.5		-		100		0034660006935
 Old El Paso Stacked Crunchy Kit	349	6.3	46	15.9		3.2			-		63		0046000135182
 Ritz Fresh Stacks Savory Onion	500	7.5	65	22.5	7.5	2.5	6.2	1000	-		40		0044000086893
-EVLution Nutrition Stacked Protien Powder, Double Rich Chocolate	380	15.1	75.6	1.8	4.5	1.2	0.9	163	-		332		0818901023406
+EVLution Nutrition Stacked Protien Powder, Double Rich Chocolate	380	15.1	75.6	1.8	4.5	1.2	0.9	163	-		332		0818901023406	scoop:55.3
 Pringles Pizza Snack Stack	524	4.8	57.1	33.3	4.8	4.8	9.5	643	-		21		0038000312571
-Ritz Fresh Stacks Jalapeño Pepper	500	6.2	62.5	25	6.2	0	6.2	781	-		16		0044000085254
-Stacy's Pita Chips (Baked) Parmesan Garlic & Herb	464	14.3	64.3	17.9	3.6	3.6	1.8	929	-		28		0028400751810
+Ritz Fresh Stacks Jalapeño Pepper	500	6.2	62.5	25	6.2	0	6.2	781	-		16		0044000085254	cracker:3.2
+Stacy's Pita Chips (Baked) Parmesan Garlic & Herb	464	14.3	64.3	17.9	3.6	3.6	1.8	929	-		28		0028400751810	chip:3.1
 B4 stacked hydration	211	0	49.3	0	35.2		0	3521	-				0850006839209
 Jack Stack Barbeque Sauce original	78	0	18.8	0	12.5		0	812	-				0714750000103
 Jack stack barbeque steak rub	0	0	0	0	0	0	0	10000	-				0714750000301
 Super stack Chili and lime	536	3.6	53.6	32.1	0	3.6	16.1	643	4	110 129 330 621 627 631	28		0057664006268
 Dino’s chilli stacker pickles	38	0.6	7.5	0	7.5	0.3	0	280	4	101			5011673403642
 Primo Stackers Leg Ham Cheddar Cheese & Crackers	270	19.8	17.6	13.4	2		8.6	804	4	250 262 307b 316 326 450 451 500	50		9311594019820
-Simply Protein Stacked Bar - Salted Caramel Crisp	422	22.2	48.9	17.8	15.6	20	10	533	-		45		0686207404133
+Simply Protein Stacked Bar - Salted Caramel Crisp	422	22.2	48.9	17.8	15.6	20	10	533	-		45		0686207404133	bar:45
 Coles Sour Cream And Onion Stacked Chips	515	5.5	56.5	29	6.5		14	390			20		9310645466378
 Lundberg Family Farms Organic Thin Stackers, Fine Herbs, Lightly Salted	357	7.1	78.6	3.6	0		0.7	250					0073416561601
-Farm Boy Sour Cream & Onion Flavoured Chip Stacks	540	6	58	34	4	4	4	540	-		50		0808912035444
+Farm Boy Sour Cream & Onion Flavoured Chip Stacks	540	6	58	34	4	4	4	540	-		50		0808912035444	crisp:2.5
 Lundberg Family Farms Organic Thin Stackers 5 Grain Salt-Free	393	7.1	78.6	5.4	0		0.7		-				0073416532502
-Mp4u Stack’d Bar	260	8	22	16	10	4	8	110	-		50		0878441000701
-President's Choice The Chip Shop Fish & Chips Stacks	278	7.8	24.4	16.7	2.2	1.1	2.8	567	-		90		0060383103750
+Mp4u Stack’d Bar	260	8	22	16	10	4	8	110	-		50		0878441000701	bar:50
+President's Choice The Chip Shop Fish & Chips Stacks	278	7.8	24.4	16.7	2.2	1.1	2.8	567	-		90		0060383103750	piece:30
 Save On Foods Peanut Butter Stack Brownie	462	9.2	47.7	27.7	30.8	3.1	9.2	277	-		65		0062639448769
-Schneiders Stackers	280	18.7	20	14.7	0	2.7	8	707	-		75		0070989142602
-Sweet Shoppe Marshmallow Stacker	343	5.7	80	0	34.3			0	-		35		0667888501694
+Schneiders Stackers	280	18.7	20	14.7	0	2.7	8	707	-		75		0070989142602	kit:75
+Sweet Shoppe Marshmallow Stacker	343	5.7	80	0	34.3			0	-		35		0667888501694	brochette:35
 Stacon	373	15.7	1.2	33.7	1.2	0	12	723	-				0060383200237

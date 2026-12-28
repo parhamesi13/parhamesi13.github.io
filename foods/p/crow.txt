@@ -3,7 +3,7 @@ Crownfield Flocons D'avoine	372	13.5	58.7	7	0.7	10	1.3	8	1		100		20003166
 Crownfield Premium Granola Super Berry	447	11.6	54.2	23	12.4	7.3	3.2	16			60		4335619267442
 Crownfield Chocolate & oat muesli	414	11.7	58.6	12.8	14.8	8.6	5.2	28	4	322	50		4056489255499
 Crownfield Müsli with fruits, nuts & seeds	374	7.1	62.7	8.8	27	8	5	47	-		50		4335619231016
-Crownfield Wholegrain Wheat Bixies	362	12.7	67.8	2.3	3	9.5	0.5	0	3		40		20471613
+Crownfield Wholegrain Wheat Bixies	362	12.7	67.8	2.3	3	9.5	0.5	0	3		40		20471613	biscuit:20
 Crownfield Bio Knuspermüsli Schoko/Chocolat Cioccolato	447	10.9	59.8	16.2	13.7	9.1	5.8	164	4	322	50		4056489300786
 Crownfield Kernige Haferflocken	372	13.5	58.7	7	0.7	10	1.3	3	1		40		20283360
 Crownfield Organic Mixed Berry Granola	441	9.9	63	14.8	14	8.4	4.2	80	4	306	50		4056489296805
@@ -33,12 +33,12 @@ Crownfield Oat Flakes Fine	372	14	62	5.7	0.7	8.5	1	0			100		4056489195917
 Crownfield Muesli Bars Chocolate	343	7.6	68	9	1.5	6.2	2.5	104	4	322 422 965	25		20422684
 Crownfield Granola Bar With Maple Syrup	461	8.7	63.6	17.7	21.3	6.4	7.1	112	4	322 500			4056489233725
 Crownfield granola WISHFUL COCONUT	445	9.5	65.5	14.7	18.9	7.1	3.9	88	4	500	59		20071929
-Crownfield Multigrain Hoops	376	9.4	74.6	2.7	17.1	8	0.4	275	4	160b	50		20425609
-Crownfield Apple & Cinnamon Porridge Oat Bar	438	6.2	55.1	20	22.9	7	9.7	104	4		50		4056489353508
+Crownfield Multigrain Hoops	376	9.4	74.6	2.7	17.1	8	0.4	275	4	160b	50		20425609	bowl:50
+Crownfield Apple & Cinnamon Porridge Oat Bar	438	6.2	55.1	20	22.9	7	9.7	104	4		50		4056489353508	bar:50
 Crownfield Choco Rice	372	8.8	76.6	2	17	6.8	0.6	158			50		4335619010734
 Crownfield Raisin & Almond Granola	434	10.5	66.2	12.7	17.9	6.2	1.6	5	4		100		4056489897590
 Crownfield Muesli Crunchy Chocolat au lait	471	8.9	60.5	20.1	22.6	6.2	5.2	260	4	306 322			4056489526865
-Crownfield Raspberry & Honey Porridge Oat Bars	424	6.2	56.6	17.6	21.6	7.4	8.5	80	4		50		4056489353492
+Crownfield Raspberry & Honey Porridge Oat Bars	424	6.2	56.6	17.6	21.6	7.4	8.5	80	4		50		4056489353492	bar:50
 Crownfield Granola z maliną i smoczym owocem	403	10	54	13	2.1	20	1.8	148	4	322 500 965			4335619260603
 Crownfield Premium Knusper Müsli Trio Choc	451	9.9	62.4	16.3	21.9	7.7	6.5	260	4	322	60		20775018
 Crown Golden Corn Syrup	400	0	103.3	0	36.7	0	0	100	4		30	1	0761720003824
@@ -47,23 +47,23 @@ Crownfield Tropical Granola	442	9.3	62.2	15.3	16.9	8.9	4.7	9	4	220 223 330	45		2
 Crownfield Raisin-nuts Müsli	375	10.8	53.6	10.6	11.2	10.8	2.7	28	3				20353889
 Crownfield Müesli crunchy	459	8.7	63.4	17.5	26.9	6.4	4.9	132	4	306 322			4056489687344
 Crownfield Lemon Blueberry Superfood Oat Bites	427	8.3	54.3	18	10	7.3	6.3	53	4	415 422	30		4335619122130
-Crownfield Knusper	455	16.3	64.5	13.3	19.2	6.2	3.2	327	4	306	60		20884291
+Crownfield Knusper	455	16.3	64.5	13.3	19.2	6.2	3.2	327	4	306	60		20884291	cup:90
 Crownfield Zarte Haferflocken XXL	372	13.5	58.7	7	0.7	10	1.3	12	1		40		20983451
-Crownfield Fruit Bakes Apple	397	4.8	71.7	8.5	29.8	7.8	3.8	134	4	296 330 331 333 422 440 450 500 503	33		4056489792277
+Crownfield Fruit Bakes Apple	397	4.8	71.7	8.5	29.8	7.8	3.8	134	4	296 330 331 333 422 440 450 500 503	33		4056489792277	bar:33
 Crownfield Rice Snaps	385	7.2	85	1.5	7.9	1.1	0.6	352	4	471	100		20126018
 Crownfield Rolled Oat Flakes	372	14	62	5.7	0.7	8.5	1	0	1		75		4056489413455
 Crownfield Soft Bakes Blueberry	419	6	66	13	20	7	1.5	128	4	322 330 422 500 503 965			4056489625919
 Crownfield Kakaové cereálie	363	10.7	69.5	2.5	12.4	9.9	0.6	136	4		50		4335619104488
-Improved Recipe CROWNFIELD SCOTTISH SUPERFOOD OAT	423	8.4	53.4	17.8	7.3	8.3	7.1	20	4	415 422	100		4335619122147
-Crownfield granola SOULFUL CHOCOLATE	450	9.9	63.4	15.9	17.7	6.9	2.9	252	4	306 322	62		20419813
+Improved Recipe CROWNFIELD SCOTTISH SUPERFOOD OAT	423	8.4	53.4	17.8	7.3	8.3	7.1	20	4	415 422	100		4335619122147	oat bite:100
+Crownfield granola SOULFUL CHOCOLATE	450	9.9	63.4	15.9	17.7	6.9	2.9	252	4	306 322	62		20419813	cup:93
 Crownfield Breakfast Biscuits Chocolate	484	7	65	20	29	4	9	200	4	322 330 500 503	51		20492632
 Crownfield Granola bars oats & honey	462	8.7	62.5	18.3	20.8	6.4	7.4	112	4	322 500	42		4056489233718
 Crownfield Fruit & Nut Muesli	347	9.6	66.4	3.1	12.7	8.2	0.4	9	1		45		4335619183100
 Crownfield Oat Bar Forest Fruits	395	6	70.4	9.1	19.9	3.5	2.9	59	4	170 322 330 402 440	40		4056489724315
 Crownfield Crunchy Hazelnut Müsli	471	9	63	19	18	5.8	1.5	16	4		50		20310622
-Crownfield Muesli Bar Chocolate with Sweetener	349	7.7	68	9.3	1.5	5.2	5	114	4	322 422 965	25		4056489204060
+Crownfield Muesli Bar Chocolate with Sweetener	349	7.7	68	9.3	1.5	5.2	5	114	4	322 422 965	25		4056489204060	riegel:25
 Crownfield Muesli Frutos E Sementes	377	7.9	60.5	9.7	24.8	8.2	5.1	28			50		20202859
-Crownfield Cocoa & Vanilla Protein Oat Bites	427	17	36	21	15	12	6	290	4	415	30		4056489335481
+Crownfield Cocoa & Vanilla Protein Oat Bites	427	17	36	21	15	12	6	290	4	415	30		4056489335481	bar:30
 Crownfield Honey Granola	420	10.9	70.5	9	19.5	7.1	1.1	4	3		100		4056489903147
 Crownfield Barres de céréales fraises et framboises x 6	368	6.7	71.3	5.1	18.4	5.6	0.7	80	4	322 330 422	21		4056489627173
 Crownfield High Protein Hoops	350	24.7	62	3	1	3	0.7	173	4	170 965 967	30		4335619154414
@@ -77,11 +77,11 @@ Crownfield Milk Choco Pillows	440	8.3	68.7	14	25	3.3	4.7	196	4	160a 322	30		2098
 Crownfield Choco Treats	368	10.8	71.1	2.1	12.4	9.7	0.7	132	4				4335619222717
 Crownfield Choco Hoops	371	9.2	75	2	20	7.9	0.7	112	4				4056489479406
 Crownfield High protein granola	416	21	44	15	1.6	18	2.9	164	4	322 500 955 965	100		4335619007680
-Crown maple	367	0	90	0	80			17			30		0852913003452
+Crown maple	367	0	90	0	80			17			30		0852913003452	tbsp:15
 Crown Maple Syrup	367	0	90	0	80	0	0	17	2		30	1	0852913003018
-Crown Bakeries Mini Muffins	383	6.4	57.4	14.9	31.9	0	2.1	489	-		47		0082718719283
+Crown Bakeries Mini Muffins	383	6.4	57.4	14.9	31.9	0	2.1	489	-		47		0082718719283	pouch:47
 Crownfield Strawberry Crisp (Lidl)	403	7.3	65.6	11.1	18	5.5	4.5	8	4				20175092
-Crownfield High Protein Flapjacks Cocoa	428	22.4	44.8	16.6	21.4	4.3	6.8	432	4	322 476	50		4335619122154
+Crownfield High Protein Flapjacks Cocoa	428	22.4	44.8	16.6	21.4	4.3	6.8	432	4	322 476	50		4335619122154	flapjack:50
 Crownfield Cinni bits	398	10	73	6.2	24	7.8	0.3	308	4	150 306	100		4056489358503
 Crown Lily White Corn Syrup	400	0	103.3	0	40	0	0	100	4		30	1	0761720001912
 Crownfield Fruit Bakes Forest Fruit	386	4.9	69.6	8.2	27.3	7.1	3.7	176	4	296 330 331 333 422 440 450 500 503	100		4056489792284
@@ -89,141 +89,141 @@ Crownfield Multigrain Shapes	380	8.4	75.8	3.2	15	7.8	0.8	71	4	160b	50		433561901
 3 Crown Peppermint Leaves Herbal Tea	58	3.5	5.3	0.8	5.3	7.4	0.2	30	1		2		0078197119218
 Crown Supreme Hearts Of Palm Cut	38	1.7	5	0	0	1.7	0	310	-		60		0843167072646
 Crownfield Cookie Crunch	379	8.9	77.9	1.9	20.4	7.5	0.6	181	-		30		4335619092754
-Maison Crown Maple Syrup Waffle	418	6	58.2	17.9	19.4	3	2.2	127	-		67		0055376051477
-Red Crown Organic Pomegranate Juice	64	0.4	16	0	16	0	0	6	-		250	1	0627843360988
+Maison Crown Maple Syrup Waffle	418	6	58.2	17.9	19.4	3	2.2	127	-		67		0055376051477	waffle:67
+Red Crown Organic Pomegranate Juice	64	0.4	16	0	16	0	0	6	-		250	1	0627843360988	cup:250
 Crownfield Choco wheaties	376	8.5	74.4	2.4	20.4	11.4	0.9	156	4		30		4335619334830
-Crownfield Whipped Double Chocolate	358	4.1	51	11	35	19.3	7.1	0	4	1200 322 476	20		4335619181786
+Crownfield Whipped Double Chocolate	358	4.1	51	11	35	19.3	7.1	0	4	1200 322 476	20		4335619181786	bar:20
 Crownfield High protein golden syrup porridge	387	19.6	61.9	5.6	19.9	5.7	1	23	4		70		4056489825555
 Crownfield Golden Syrup Flavour Oh-So-Easy Porridge Oats	386	8.8	67.6	7	17.4	7	1.2	67	4		36		4056489902607
 Crownfield B2d With Vitamin B12, B6 And D B6 -Source Of Iron	378	7.4	81.8	1.8	17	2.3	1.1	236	4		30		4335619092853
 Crownfield Swiss style classic muesli	374	11.9	64.2	5.9	17.1	8.4	0.8	60	4		45		20290535
 Crownfield Lemon Blueberry Oat Bites	421	6.9	38	23	12	17	6.6	196	4	415			4056489757771
-Crown Prince Skinless & Boneless Sardines in Pure Olive Oil	212	26.2	0	12.5	0	0	2.5	288	3		80		0073230000331
+Crown Prince Skinless & Boneless Sardines in Pure Olive Oil	212	26.2	0	12.5	0	0	2.5	288	3		80		0073230000331	can:80
 Ore-Ida Crispy Crowns	202	2.4	21.4	11.9	1	1	1.5	430	4	450	84		0013120001338
 Crown Maple Madagascar Vanilla Organic Maple Syrup	110	0	27	0	24	0	0	5	2		30	1	0852913003667
 Crown Prince Natural Smoked Oysters	231	16.9	6.2	15.4	0	0	3.1	185	3		65		0073230008511
 Crownfield Fruit Bakes Strawberry	396	5	71.1	8.4	29.2	7.8	3.7	148	4	296 330 331 333 422 440 450 472e 500	33		4056489792260
-Crownfield Crunch Chocolate Fudge	353	21.6	54.2	7.4	13.7	25.3	2.6	289	4	1200 322 422	19		4056489902362
+Crownfield Crunch Chocolate Fudge	353	21.6	54.2	7.4	13.7	25.3	2.6	289	4	1200 322 422	19		4056489902362	bar:19
 Crownfield Triple chocolate crisp	472	7.7	64	19.6	25.9	4.6	10.2	20	4	322			4056489239963
 Crown Prince Natural Skinless & Boneless Sardines in Pure Olive Oil	250	14.6	0	19.7	0	0	3.7	5015	3		80		0073230008337
 Crownfield Crunch Raspberry & White Chocolate	356	3.4	57	7.1	19.2	25	2.7	56	4	1200 322 422	68		4056489902379
 Five Crowns Marketing Bicolor ORANGIC Corn	350	7.9	74	1.8	0	3.2		2	1				0697069600076
-Crown Prince Smoked Oysters in Olive Oil	224	16.5	7.1	15.3	0	0	2.9	188	-		85		0073230200939
+Crown Prince Smoked Oysters in Olive Oil	224	16.5	7.1	15.3	0	0	2.9	188	-		85		0073230200939	can:85
 Crownfield High Protein Chocolate Porridge	390	19.9	60.9	6	24.1	6.3	1.9	129	-		70		4056489825562
 King's Crown Erbsen	90	7	9.5	1	1		0.2	208	-				4061464903487
 King’s Crown Paprika grilliert	40	1	6.9	0.5	6.8		0.1	334	-		100		4061459760989
 Crown Field Instant Oats	112	4.7	19.7	1.2	3.5	1.8	0.5	0	-		100		4335619182639
 Royal crown, cola	45	0	12.2	0	11.8			11	4	150c 338 414	221	1	07820207
-Crownfield Muesli Bars Raspberry	376	7.2	77.2	5.2	27.6	4.8	0.8	156	-		25		4335619413177
+Crownfield Muesli Bars Raspberry	376	7.2	77.2	5.2	27.6	4.8	0.8	156	-		25		4335619413177	bar:25
 Crownfield Yogurt Slices Strawberry Flavour	393	5.8	72.5	10.2	34.9	5.5	5.8		-				4335619414334
 Crowie	525	8.3	49.2	32.5		4.2	32.5	57	-		12		7798228640032
 Crowder Peas	62	3.8	10.8	0	1.5	3.1	0	108	-				0041443103033
 Crownfield Chunky nut crisp	469	10.4	60.9	19.1	18	6.1	5	12	4		40		4056489239970
 Crownfield Golden Syrup Instant Oats	114	3.7	21.1	1.2	6.5	2	1.2				182		4335619182691
-Crownfield Oh So Easy Oats	372	15.8	59.4	6.4	10.8	6.4	1.2	56			50		20511784
-Crownfield Whipped Toffee	375	4.6	56	10.8	35	19.6	6.9	332	4	1200 322 476	20		4056489825500
-Crownfield High Protein Flapjacks Salted Caramel	421	22.5	44	16.1	19.9	5	6.5	448	4	150 160a 322 422 440 471	50		4335619122161
+Crownfield Oh So Easy Oats	372	15.8	59.4	6.4	10.8	6.4	1.2	56			50		20511784	pack:50
+Crownfield Whipped Toffee	375	4.6	56	10.8	35	19.6	6.9	332	4	1200 322 476	20		4056489825500	bar:20
+Crownfield High Protein Flapjacks Salted Caramel	421	22.5	44	16.1	19.9	5	6.5	448	4	150 160a 322 422 440 471	50		4335619122161	flapjack:50
 Crownfield Chocolate Peanut Balls	445	9.8	69.8	13	25.5	4.8	1.8	271	4		40		4335619069183
 Crownfield Crunch Chocolate Orange	347	3.7	55.8	6.3	15.3		1.6	63			19		4056489902355
 Crownfield Cocoa and Orange Oat Bites	445	8.3	52.2	20.8	12.9	8.1	8	128	4	415	30		4056489353355
 11 45g SERVINGS (APPROX.) CROWNFIELD No Artificial	435	9.2	63.4	14.5	19.3	7.1	3.2	283	4	322	45		4056489755661
 Crownfield Choco Cookie	377	8.9	75.5	2.5	29.3	8.5	0.7	244	4	500 524	50		20441609
-Crown Prince Smoked oysters in cottonseed oil	200	16.5	9.4	10.6	0	1.2	4.7	329	3		85		0073230000515
-Crown Prince Wild Caught Anchovy Paste	40	3	0	3.5	0	0	0.5	780	3		15		0073230008306
+Crown Prince Smoked oysters in cottonseed oil	200	16.5	9.4	10.6	0	1.2	4.7	329	3		85		0073230000515	can:85
+Crown Prince Wild Caught Anchovy Paste	40	3	0	3.5	0	0	0.5	780	3		15		0073230008306	tbsp:15
 Croissant Crowns Blueberry Cream Frozen Croissant Pastries	306	4.5	39.6	15.3	17.1	0.9	9	297	4	102 110 129 133 150a 1520 171 200 202 211 221 270 300 330 406 412 415 435 440 452 471 570	111		0898591002783
 Crown Jolly Pong	467	6.7	76.7	13.3	30	6.7	6.7	0	4	1200 150c 322 420 570	30		8801111934329
-Crown Prince Baby Clams In Water	91	16.4	1.8	1.8	0	0	0	191	1	330	55		0073230008542
-Crown Prince Kipper Snacks	207	19.6	0	14.1	0	0	3.3	310	3		92		0073230000027
-Arnott's Caramel Crowns	457	4.8	64.1	19.8	43.7	1.8	12	144	4	500	17		9310072004488
-Crown Prince Flat Anchovies In Olive Oil	200	26.7	0	10				5730	3		15		0073230000317
+Crown Prince Baby Clams In Water	91	16.4	1.8	1.8	0	0	0	191	1	330	55		0073230008542	cup:110
+Crown Prince Kipper Snacks	207	19.6	0	14.1	0	0	3.3	310	3		92		0073230000027	can:92
+Arnott's Caramel Crowns	457	4.8	64.1	19.8	43.7	1.8	12	144	4	500	17		9310072004488	biscuit:16.7
+Crown Prince Flat Anchovies In Olive Oil	200	26.7	0	10				5730	3		15		0073230000317	piece:2.5
 Crown Prince Whole Oysters In Water	190	18	0	13	0	0	3.5	450	3		135		0073230008528
-Crown Prince Sardines In Tomato Sauce	109	14.6	1.8	3.6	1.8	1.8	0.9	545	4	412	55		0073230000744
+Crown Prince Sardines In Tomato Sauce	109	14.6	1.8	3.6	1.8	1.8	0.9	545	4	412	55		0073230000744	cup:165.2
 Ocean Crown Shrimp Scampi	301	10.6	2.6	27.4	0	0	10.6	743	4	330	113		0011658010273
 Crown Prince Kipper Snack - Naturally Smoked Herring	230	20.3	0	16.2	0	0	5.4	243	1		74		0073230001635
 CROWNFIELD High in Fibre ES OFF choco Wheaties 12	371	9.7	75.3	1.8	20.7	7.4	0.6	94	4				4056489900382
-Crown Maple Pancake and waffle mix	289	10.5	73.7	1.3	15.8	5.3	0	1053	4	341 450 500	38		0850011783207
+Crown Maple Pancake and waffle mix	289	10.5	73.7	1.3	15.8	5.3	0	1053	4	341 450 500	38		0850011783207	cup:152
 Crown Me and My RC	45	0	12.1	0	12.1	0	0	11	4	150c 338 414	355	1	07819609
 Crown Prince Sardines In Water	205	23.1	0	12.8	0	0	4.5	115	1		78		0073230001451
 Crownfield Crunchy Granola Fruit & Nut	443	8.6	64.1	15.4	24.2	6.7	2.4	208	-		100		4056489903161
 Crownfield Raisin Crisp	418	7.4	65.8	12.6	26.2	5.7	2.6	12	-		40		4056489898313
 Lidl Peanut butter popcorn - Crownfireld	424	7.8	45	19	17	21	6.9	320	4	306 322 420	21		4056489746607
-Taos Bakes Crowd + Pleaser	549	15.7	35.3	43.1	21.6	11.8	3.9	225	4	322	51		0856962007140
+Taos Bakes Crowd + Pleaser	549	15.7	35.3	43.1	21.6	11.8	3.9	225	4	322	51		0856962007140	bar:51
 Crown Prince Two Layer Brisling Sardines In Extra Virgin Olive Oil	305	22	0	24.4			5.5	402	3		82		0073230000096
 King's Crown Waldkirche	1	0.1	0.2	0	0		0	0	-				4305615641751
-Crowning Touch Yellow Mustard	0	0	0	0	0			1600	3		5		0074680006553
+Crowning Touch Yellow Mustard	0	0	0	0	0			1600	3		5		0074680006553	tsp:5
 Crown Pacific Fine Foods Organic French Green Lentils	356	26.7	64.4	1.8	4.4	15.6	0.2	34			45		00030038
 Crown Prince Brisling Sardines In Extra Virgin Olive Oil	256	19.5	0	19.5	0	1.2	7.3	512	3		82		0073230008092
 Crown Prince Brisling sardines in spring water	244	19.5	0	18.3	0	0	4.9	183	1		82		0073230008085
-Crown Prince Fancy white-lump crab meat	67	15	0	0	0	0	0	483	3	330	60		0073230008573
+Crown Prince Fancy white-lump crab meat	67	15	0	0	0	0	0	483	3	330	60		0073230008573	can:120
 Crown Prince Natural Naturally Smoked Oysters With Red Chili Peppers	246	16.9	6.2	16.9	0	1.5	3.1	215	3		65		0073230008665
-Crown Prince Natural Smoked baby clams in olive oil	169	20	6.2	7.7			1.5	308	3		65		0073230008535
+Crown Prince Natural Smoked baby clams in olive oil	169	20	6.2	7.7			1.5	308	3		65		0073230008535	can:65
 Crown Prince Sardines In Louisiana Hot Sauce	192	20	0	12.5	0	0.8	5.8	158	3		120		0073230001406
-Crown Prince Sardines In Mustard	158	17.5	4.2	7.5	0	0	2.5	608	3		120		0073230001444
-Crown Prince Skinless & boneless sardines in water	156	25.6	0	5.6	0	0	1.7	222	3		90		0073230008382
-Crowning Touch Spicy Brown Mustard	0	0	0	0	0			1600	3		5		0074680006676
-Tootsie Roll Industries Crows, Licorice Gumdrops	325	0	82.5	0	52.5			38	4	102 129 133	40		0071720870037
+Crown Prince Sardines In Mustard	158	17.5	4.2	7.5	0	0	2.5	608	3		120		0073230001444	can:120
+Crown Prince Skinless & boneless sardines in water	156	25.6	0	5.6	0	0	1.7	222	3		90		0073230008382	can:90
+Crowning Touch Spicy Brown Mustard	0	0	0	0	0			1600	3		5		0074680006676	tsp:5
+Tootsie Roll Industries Crows, Licorice Gumdrops	325	0	82.5	0	52.5			38	4	102 129 133	40		0071720870037	dot:3.6
 Crownfield Crunchy z truskawkami musli prażone	441	9.8	65.8	13.8	20.7		2.2	140	4		50		20981174
 Heinz Extra crispy easy tater tots crispy crowns	250	1.9	17.6	19.4	0.9		3.7	463	4	450			0013120017902
 Crowley Fat Free Milk	33	3.3	5.4	0	5	0	0	52	-		240	1	0071700154010
-Crown White Hazelnut	553	7	57	33	42		18	120	-		16		8801111115254
+Crown White Hazelnut	553	7	57	33	42		18	120	-		16		8801111115254	packet:15.7
 King's Crown Tomate frito	86	2.2	8	4.2	6.7	2.7	0.6	296	-				4061459986907
 Crownfield Flocons d’avoine complète	371	13.2	59.5	6.7	0.8	9.7	1.1		-		100		77672940
 Potato crowns	200	2.4	24.7	10.6	0	2.4	0.6	353	4		85		0041303002223
 Smackin' Crow-Armstrong Deep Dish Pizza	583	20	20	50	3.3	10	5	373	-		30		0850073049365
 Kcb crown cake rusk	400	6.7	53.3	16.7	16.7		3.3	300	-				0012042001051
 Crown Flavor Yellow Popcorn	333	10	73.3	5		10			-				0036800026407
-Crown Prince Kipper Snacks With Cracked Black Pepper	196	20.7	0	13	0	0	2.7	76	-		92		0073230008030
+Crown Prince Kipper Snacks With Cracked Black Pepper	196	20.7	0	13	0	0	2.7	76	-		92		0073230008030	can:92
 Crownfield Aviziniai Dribsniai	376	13.4	60.5	6.1	1.3	12.7	1.1		-				4056489837220
 Crownfield Giant Blueberry Flapjack	436	7.6	54.4	20	13.2	4.5	3.9	41	-		85		4335619404700
 King’s Crown Maïs	82	3	12	1.7	6.4	3.4	0.4	500	-		100		2007030053202
 Crown Couque D'Asse White	547	6	61	31	37	0		180	-		100		8801111186117
-Crown Ensemble Couque Cake	552	6.5	48.7	35.7	32.5	0	16.2	179	-		31		8801111940924
+Crown Ensemble Couque Cake	552	6.5	48.7	35.7	32.5	0	16.2	179	-		31		8801111940924	cookie:15.4
 TJ Farms Tater Crown Potatoes	212	1.2	23.5	12.9	0	1.2	2.4	529	-		85		04000051
 King's Crown Gemüse Grünkohl 660 g	34	3.2	1.7	0.7	0.5	2.5	0.1	280	3	330			4047247012607
 Crownfield Neo Rings	384	8.1	82	1.8	26.6	3.6	0.5	283		501 524 527	100		4056489494591
 Crownfield Crunchy Granola Hazelnut & Chocolate	471	7.9	57.5	21	19.4	9.3	5.1	236	4	322	100		4056489897606
-Crownfield Muesli Bars Pineapple Cocos	415	5.7	69.7	12	27.6	3.2	7.1	248	4	322 330 422	25		4335619413160
+Crownfield Muesli Bars Pineapple Cocos	415	5.7	69.7	12	27.6	3.2	7.1	248	4	322 330 422	25		4335619413160	bar:25
 Lidl Crownfield Starland	348	4.3	78	1.7	53		1.5		-				4056489159377
 Crownfield Soft bakes	391	6.8	58	12.2	18	10.8	2.5	200	-				4056489625940
 Kings Crown Linsen mit Suppengrün	65	4.5	9.5	0.3	1.9		0	272	-				4061458045483
 Crown Biscuits Finest Butter Cookies Selection	500	8	58.3	25	18	0.4	15	126	4	319 322 500	100		5065017471002
-Crownfield Breakfast Biscuits Cocoa	442	8.7	66.1	14.2	22.6	7.4	3.2	124	-		38		4335619042599
+Crownfield Breakfast Biscuits Cocoa	442	8.7	66.1	14.2	22.6	7.4	3.2	124	-		38		4335619042599	biscuit:12.7
 Crownfield Swiss Style Muesli No added Sugar	368	10.2	66.3	5.4	14	6.6	0.9	16	4		45		0200029000542
 Crownfield Protein oat bites	425	17	36	21	15	12	6.1	296	4	415			4056489353362
-Serving suggestion CROWNFIELD FIBRE UP LEMON DRIZZ	354	4.2	72.1	10.4	29.6	22.1	7.9	329	4	160a 296 322 330 415 422 450 500	24		4056489341154
+Serving suggestion CROWNFIELD FIBRE UP LEMON DRIZZ	354	4.2	72.1	10.4	29.6	22.1	7.9	329	4	160a 296 322 330 415 422 450 500	24		4056489341154	square:24
 Crownfield Crispy Slices	399	9.5	73	7	32.2	2.8	1	304	3				20376116
 Crownfield Crispy Slices Apple Flavoured	377	6.8	69.3	6.7	29.7	6.1	1	142	4	330 422 450 460 500 503	44		20772741
 Crownfield Flakes fruits rouges	370	8.7	74.9	2.2	13.4	8	0.5	192	4	471			4056489671442
-Crownfield Whipped Mint	362	3.2	53	11	43	19	7.1	36	4	1200 322 476	20		4056489825494
+Crownfield Whipped Mint	362	3.2	53	11	43	19	7.1	36	4	1200 322 476	20		4056489825494	bar:20
 Asda Chicken Crown with Sage & Onion Gravy	118	24	1.8	1.6	0.8	1	0.5	188	4	392	100		5054781688174
 Crownfield Instant Oats	362	13.1	67.4	3.1	11.6	5.9	0.7	109	4		58		4335619182646
 King's Crown Weiße Riesenbohnen in Tomatensauce	78	5.5	11	0.5	2.3		0.1	200	-				4061462691331
 Sainsbury's Chicken Crown	143	27	0.5	3.8				0	3		100		00511506
 Birchwood Chicken crown	153	25.5	0.9	5.1	0.4		1.3	180	-				4056489354444
 Wicked kitchen No turkey roast crown	206	18.8	9.1	10.1	2.1	1.9	0.9	360	4	160a 407 461 471 500 503	100		5057753923754
-Triple Crown Basa Fillets	48	10.4	0	0	0	0		248	-		125		0064048900203
+Triple Crown Basa Fillets	48	10.4	0	0	0	0		248	-		125		0064048900203	piece:250
 Crown Mychew Apple Flavor	414	2.3	81.8	8.9				23	-		44		8801111187916
-Crownfield Breakfast Biscuits Milk & Cereal	462	8.6	68.3	16.2	14.3	3.4	3.4	232			12		4335619042582
+Crownfield Breakfast Biscuits Milk & Cereal	462	8.6	68.3	16.2	14.3	3.4	3.4	232			12		4335619042582	biscuit:12.5
 Crown Sunflower Oil	800	0	0	90					2		10	1	0062781791737
 By sainsbury's Chicken breast crown	160	26.1	0.5	6.2	0.5		1.9	120	-				01691740
-No Frills Butter Cheese Crown Danish	362	6.2	45	17.5	12.5	2.5	11.2	312	-		80		0260691705008
-Crown Deluxe Chocolate Rugalech	371	8.6	48.6	17.1	11.4		5	71	-		35		0843167072905
-Crown Gold Cheddar Cheese	524	5.7	64.3	27.1	0	0	10	771	-		70		8801111958349
-Crown Good Cheddar Cheese Corn Chip	522	6	64	26	0	0	10	780	-		50		8801111958356
-Crown Supreme Skipjack Tuna	109	23.6	0	0.7				364	-		55		0843167073599
-Crownfield Cranberry & Raisin Oat-So-Easy	371	14.5	63.5	5	26.1	5.3	0.9	43	-		70		4056489825593
+No Frills Butter Cheese Crown Danish	362	6.2	45	17.5	12.5	2.5	11.2	312	-		80		0260691705008	danish:80
+Crown Deluxe Chocolate Rugalech	371	8.6	48.6	17.1	11.4		5	71	-		35		0843167072905	piece:35
+Crown Gold Cheddar Cheese	524	5.7	64.3	27.1	0	0	10	771	-		70		8801111958349	paquet:70
+Crown Good Cheddar Cheese Corn Chip	522	6	64	26	0	0	10	780	-		50		8801111958356	paquet:150.2
+Crown Supreme Skipjack Tuna	109	23.6	0	0.7				364	-		55		0843167073599	can:55
+Crownfield Cranberry & Raisin Oat-So-Easy	371	14.5	63.5	5	26.1	5.3	0.9	43	-		70		4056489825593	pot:70
 Crownfield Muesli	368	10.2	66.3	5.4	14	6.6	0.9	12	-		100		4056489825548
 Crowsnest Potato Sourdough Bread	190	5.7	40	0	0		0	552	-		52		0725272731208
 Crowsnest Sourdough Bakery All Grain Sourdough Bread	190	5.7	40	1	0	1.9		552	-		52		0663810284659
 Crowsnest Sourdough Bakery Buckwheat Sourdough Bread	210	7.6	38.1	2.9	0	1.9	0	533	-		52		0063610284642
-Crowsnest Sourdough Bakery Naturally Leavened Sourdough Bread	117	3.3	25	0	0	1.7		383	-		60		0663810284703
-Crowsnest Sourdough Bakery Potato Sourdough Bread	192	5.8	40.4	0	0	1.9		538	-		52		0663810284697
+Crowsnest Sourdough Bakery Naturally Leavened Sourdough Bread	117	3.3	25	0	0	1.7		383	-		60		0663810284703	slice:30
+Crowsnest Sourdough Bakery Potato Sourdough Bread	192	5.8	40.4	0	0	1.9		538	-		52		0663810284697	slice:52
 Crowsnest Sourdough Bakery Roasted Garlic Sourdough Bread	204	7.4	44.4	0.9	0	3.7		593	-		54		0663810284686
 Presidents Choice Turkey Crown	130	19	1	6	1	0	3	250	-		100		0060383045395
-Real Canadian Superstore Butter Cream Cheese Crown Danishes	362	6.2	45	17.5	12.5		11.2		-		80		0260691205508
-Siete Crown Refried Ranchero Beans	112	5.6	16.8	3.2	0.8	4	0.3	496	-		125	1	0810091781302
-Triple Crown Black Tiger Shrimp	64	16	0	0	0	0	0	432	-		125		0064048114549
-Triple Crown White Shrimp	72	16	0	0.4	0	0	0	512	-		125		0064048412409
-Ulker Cafe Crown Cappuccino	451	6	57	22	17		22		-		12		8684201490758
+Real Canadian Superstore Butter Cream Cheese Crown Danishes	362	6.2	45	17.5	12.5		11.2		-		80		0260691205508	denois:80
+Siete Crown Refried Ranchero Beans	112	5.6	16.8	3.2	0.8	4	0.3	496	-		125	1	0810091781302	cup:250
+Triple Crown Black Tiger Shrimp	64	16	0	0	0	0	0	432	-		125		0064048114549	crevette:31.2
+Triple Crown White Shrimp	72	16	0	0.4	0	0	0	512	-		125		0064048412409	crevette:2.4
+Ulker Cafe Crown Cappuccino	451	6	57	22	17		22		-		12		8684201490758	pack:12.5
 Canadian Gold Crown	867	0	0	100	0	0	6.7	0	-				0628504713006
 Lobster Crowns	320	10	32	18	4		7	580	-				0870953000996

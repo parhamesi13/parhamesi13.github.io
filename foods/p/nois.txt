@@ -5,7 +5,7 @@ Bonne Maman Pâte à tartiner noisettes et cacao	551	6.7	53	34	51	3.3	5.2	40	4	3
 Lucien Georgelin Pâte à tartiner aux noisettes francaises et cacao	552	8.6	56	33	55	0	3	52	4	322	15		3330720237361
 Kuchenzauber Croissants Cacao Noisette	478	7.2	46.9	28.5	16.7	2.4	13.9	188	4	262 322 330 422 481	48		20399412
 Rigoni di Asiago Nocciolata - Pâte à tartiner au cacao et noisettes	545	5.4	55	33	53	4.8	5.5	0	4	322	2		8052575090292
-Gerblé Cookie Chocolat saveur noisette Sans sucres	445	8	64	20	0	6	3.6	71	4	322 330 500 503 965	11		3175681290297
+Gerblé Cookie Chocolat saveur noisette Sans sucres	445	8	64	20	0	6	3.6	71	4	322 330 500 503 965	11		3175681290297	cookie:10.8
 Bjorg Le cookie Chocolat Noisette	506	6.7	58	26	30	6.8	4.8	152	4	322 503	100		3229820004334
 Funkie La pâte à tartiner cacao noisette	263	4.8	35	14	30	4.8	1.4	88	3		15		3770008009653
 Bjorg Croustillant 3 noix noisette, amande & noix de cajou	452	11	59	17	14	9.7	2	16	4	306 414	100		3229820797861
@@ -112,8 +112,8 @@ Auchan Noisette bio	59	0.9	4.1	4.1	3.5	1	0.3	40	3		200	1	3596710481330
 Pâte à tartiner aux noisettes sans huile de palme, 300g	527	6.2	57	30	56	3.3	4	44	4	322			3256224952978
 Terres et Céréales Bio Muesli Croustillant Noisettes	422	14	59	12	16	9	1.4	20	3				3421557921155
 Leader Price 12 Tartelettes Goût Chocolat Noisettes	494	6.1	64	23	30	3.5	13	200	4	322 341 500 503	17		3263852915220
-Lindt Chocolat au lait noisettes	553	7.9	52.6	36.8	47.4	2.6	15.8	92	4		38		0037466082721
-NuTerra Granola Chocolat noir et noisettes	479	8.3	68.8	18.8	29.2	6.2	7.3	0	4	306 322	48		4008713707373
+Lindt Chocolat au lait noisettes	553	7.9	52.6	36.8	47.4	2.6	15.8	92	4		38		0037466082721	piece:7.6
+NuTerra Granola Chocolat noir et noisettes	479	8.3	68.8	18.8	29.2	6.2	7.3	0	4	306 322	48		4008713707373	cup:96
 Sans Nom Tartinade chocolat noisette	631	5.3	52.6	42.1	47.4	0	7.9	21	4	322	19		0060383065942
 Hoope Crousti'Fourrées Cacao Noisettes & Spiruline	426	9.2	63	14	16	5.3	1.7	44	3		40		3760286460406
 Premiere Moisson Miche Au Levain, Raisins, Noisettes Et Miel Raisin, Hazelnut And	280	6	46	6	12	2	0.4	280	3	1100			0029145095511
@@ -151,7 +151,7 @@ Le Pain des Fleurs Tartines craquantes noisette imp	391	10.3	72.3	6.2	6.9	2.5	0.
 Marque Repère Barres Chocolat au Lait Noisette	449	7.7	61	18	26	4.9	6.8	112	4	322 422	21		3564706617537
 Côte d'Or Lait raisins noisettes	519	8.5	50	30	49	4.2	13	71	4	322	30		7622210995049
 Les P'tites Tartines Pâte à tartiner aux noisettes	571	5.2	52	37	51	3.4	9.3	28	4	322			3580280775241
-Côte D’Or Chocolat Noisettes Entières	563	7.6	43	38	40	7.9	15	4	4	322	100		7622202284359
+Côte D’Or Chocolat Noisettes Entières	563	7.6	43	38	40	7.9	15	4	4	322	100		7622202284359	bar:100
 Revey Tchico Pâte à tartiner noisettes	552	5.9	44.6	39.9	43.4		38.9	200	4	322			6111266751149
 Bonne Maman Sablés noisette chocolat	539	6.7	57	31	28	2.4	16	236	4	322 450 500	11		3178530416589
 Go Nuts Pâte à tartiner choco-noisettes Bio	674	12.4	25.2	56.6	10.6	6.9	8.4	4	3				3770008500082
@@ -203,7 +203,7 @@ Goodfood Tartinade aux noisettes	550	5	65	30	60	5	12.5	48	4	322			09000597
 Laura Secord Tartinade Chocolat Et Noisettes	579	2.6	57.9	36.8	57.9	0	7.9	53	4		19		0063675007385
 Lutosa Potato Noisettes	179	2.7	27	8	1		0.6	320	-				5410376666314
 No Name Gaufrettes sucrées avec garniture crémeuse noisette	514	5.7	65.7	25.7	22.9	1	14.3	157	4	322 500	35		0060383022716
-Storck Noisettes Amandes	560	10	52	36	46	4	18	60	4		50		0072799794064
+Storck Noisettes Amandes	560	10	52	36	46	4	18	60	4		50		0072799794064	piece:25
 Allo Tartinade noisettes et chocolat noir	558	9.8	35.3	40	31.9	9	9.6	4	3				0628347310707
 Favuzzi Creme de noisettes de sicile	580	13.3	46.7	40	46.7	1	0	60	4	322	15		0832661005236
 Favuzzi Crème de chocolat et noisettes	553	6.7	60	33.3	53.3		6.7	40			15		0832661005250
@@ -214,7 +214,7 @@ Allo Simone Noisettes & chocolat au lait croquant	533	13.3	40	40	33.3	6.7	3.3	13
 Allo Simone Tartinades noisettes & chocolat	533	13.3	46.7	40	33.3	6.7	3.3	100	-				0628347310967
 Chocolat Fondant Noisette	548	7.1	54.8	35.7	50		19	71	4	322			0765528116021
 Nutella Tartinade aux noisettes avec cacao	526	5.3	57.9	31.6	57.9		10.5	53	-				0062020000347
-Pathos Treats Rouleaux de gaufrettes (noisette et cacao)	500	6.2	71.9	18.8	46.9	3.1	7.8	47	-		32		5201049415014
+Pathos Treats Rouleaux de gaufrettes (noisette et cacao)	500	6.2	71.9	18.8	46.9	3.1	7.8	47	-		32		5201049415014	wafer:8
 Western Family Tartinade au chocolat et aux noisettes	450	5	65	30	60		7.5	50	-				0062639345686
 Prana beurre de noisettes bio	667	13.3	20	60	6.7	6.7	3.3	0	-				0877693004253
 Beurre de noisette	642	15.5	11.8	59	3.9	9.5	4.6	0	-				5200417300075
@@ -235,7 +235,7 @@ Tartinade noisette cacao	400	5	60	25	55		2.5	50	-				0064819107015
 Hilo Choco noisette	353	37	31	9	1.4	11	1	275	4	322 960 968	45		3760444660037
 Hazelnut Noisette Syrup	0	0	0	0				83	-				0702014304227
 Chocolat Villars Lait Eclats noisettes 100g	570	8.4	47	39	46	2.6	20	108	4	322			7610036002744
-Gianni's in NOISSve ONY 09NVW S IHJOW HI b G 08-9009524227	197	1.4	43.1	2	28.9	0.3	0.6	89			35		4061463931320
+Gianni's in NOISSve ONY 09NVW S IHJOW HI b G 08-9009524227	197	1.4	43.1	2	28.9	0.3	0.6	89			35		4061463931320	mochi:35
 Andros Le Délice noisette au lait d'amande	109	0.5	15.8	4.6	10.7	1.1	0.4	40	4		100		3608580890973
 Ikea Œufs chocolat au lait avec fourrage 50% praliné noisette	557	6.6	52	35	51		15	48	-		20		1505463380007
 Picard Pancakes coeur chocolat noisette	327	6.5	43	14	22	1.6	4.6	352	-		80		3270160823789
@@ -247,7 +247,7 @@ Enjoy Lait noisette avoine	32	3.2	1.2	1.8	0.4	0.4	0.2		-		250		0068200157153
 Feurzi Delice noisette	517	5.2	51	40	5.8	1.3	11		-		15		00644488
 Lu Crachote choco-noisette	470	6.6	68	18	39	3.2	4.2		-		100		11161129
 Monoprix Cocktail gourmand amande noisette	660	19	6.1	60	3.8	10	6.7		-		25		1350637616211
-Nuts To You But Butter Beurre arachide et noisette	600	20	20	53.3	6.7	6.7	6.7	0	-		15		0068892400605
+Nuts To You But Butter Beurre arachide et noisette	600	20	20	53.3	6.7	6.7	6.7	0	-		15		0068892400605	tbsp:15
 Potato noisettes	178	2.5	25.9	6.7	0.4		3	1100	-				5412803021185
 Noisy Le Beurre Doux	744	0.7	0.8	82	0.8	0	57	20	2		10		3161910091247
 Glace cornet aux noisettes et chocolat - Kinder Bueno	340	4.9	36	19	26	2	11	100	4	322 407 412 442 471			8714100895139
@@ -274,7 +274,7 @@ Noisy Snacks	385	13.6	71	5.5	13.1	6.4	0.6	2421	3				5070000514307
 Bauducco Biscuits gaufres aux noisettes	500	3.6	64.3	25	42.9		12.5	196	-				0875754003733
 Beurre d’amandes et noisettes	633	16.7	20	60	0		5	0	-				6001992241253
 Beurre d’amandes, noisettes et fruits	600	13.3	26.7	53.3	6.7		5	0	-				0068892806292
-Casse Noisette Belgian Waffle	300	6	49	9	6	1	5	650	-		100		0778409910014
+Casse Noisette Belgian Waffle	300	6	49	9	6	1	5	650	-		100		0778409910014	gaufre:100
 Dessert noisette cacao	136	1.6	19.2	5.6	15.2		0.8		-				0810297030037
 Duo tartinade noisette et vanille	578	5.3	57.9	36.8	57.9		10.5	4	-				0066592001450
 Great Value Noiselettes	524	4.8	59.5	31	47.6		16.7	226	-				0628915831108
@@ -293,26 +293,26 @@ Noisettes brutes entières	643	14.3	17.9	60.7	3.6		4.3	0	-				0682264402907
 Noisettes crues	620	14	18	62	10		5	0	-				0064777116968
 Pate a tartiner noisettes et chocolat	550	5	65	30	60	5	5	50	-				0059749981224
 Poudre de noisette	707	13.3	20	60	2.7	6.7	4.7		-				0083747003336
-ProBites Chocolat Noisettes	314	28.6	31.4	8.6	14.3	14.3	5.7	107	-		70		0786552875340
+ProBites Chocolat Noisettes	314	28.6	31.4	8.6	14.3	14.3	5.7	107	-		70		0786552875340	ball:70
 Sans nom Noisettes entières	190	4	5	18	1	3	1.5	0	-				0060383644000
 Sirop aromatisé Noisette Classique	282	0	67	0	67	0	0	0	-				0089036202077
 Tartinade au chocolat et noisette	579	1.6	57.9	36.8	52.6	0	7.9	0	-				0069694010436
 Tartinade aux noisettes et à la vanille	579	5.3	57.9	36.8	57.9	0	7.9	0	-				0655765001139
 Tartinade noisettes et chocolat	600	2	55	40	55	0	7.5	50	-				0063675449444
 Tartiner aux noisettes avec caco et lait	500	5	50	35	20		22.5	50	-				0856320003371
-Trema Café Latté - Noisettes Zero	18	1.2	3	0	1.5	0.3	0	64	-		330	1	0628190009131
+Trema Café Latté - Noisettes Zero	18	1.2	3	0	1.5	0.3	0	64	-		330	1	0628190009131	can:330
 Valor Chocolat noir aux noisettes	571	7.1	50	40.5	38.1	9.5	16.7		-				76113829000799
 Bauducco Wafer | Gaufrette - Hazelnut | Aux Noisettes	500	7.1	60.7	25	32.1	3.6	7.1	179	-		28		0875754010113
 Noisy Snacks Crunchy Broad Beans Mexican Salsa Flavoured	422	20.6	51	18.9	3.6		3.8	520	-				5070000514376
-Boulangerie Casse-Noisette Caramel and Vanilla Flaky Pastries	344	1.6	26.2	26.2	14.8	0	11.5	328	-		61		0778409410002
+Boulangerie Casse-Noisette Caramel and Vanilla Flaky Pastries	344	1.6	26.2	26.2	14.8	0	11.5	328	-		61		0778409410002	flaky:61
 Carrefour Céréales chocolat coeur noisette bio	426	9.4	59	15	28	10	2.7		-		100		15604361
-Evive Smoothie Choco noisette	153	10	17.3	5.3	9.3	2.7	1	220	-		150		0100000000205
-Les Dèlices De L'île D'Orléans Le Petit Sec Aux Noisettes	383	31.7	5	26.7	3.3	1.7	6.7		-		60		0848831006651
-Noisettine Baklava	393	7.1	46.4	21.4	21.4	0	3.6	214	-		28		0774022172501
+Evive Smoothie Choco noisette	153	10	17.3	5.3	9.3	2.7	1	220	-		150		0100000000205	rondelle:150
+Les Dèlices De L'île D'Orléans Le Petit Sec Aux Noisettes	383	31.7	5	26.7	3.3	1.7	6.7		-		60		0848831006651	saucisson:60
+Noisettine Baklava	393	7.1	46.4	21.4	21.4	0	3.6	214	-		28		0774022172501	piece:28
 Patisserie Noisettine Pastry Walnut Mamoul Noix	250	3.3	28.3	13.3	15	1.7	1.7	2	-		60		0774022063267
-Shop Santé IsoGen Choco-Noisette	382	76.5	14.7	2.9	0	2.9	0.6	206	-		34		0200096039155
-Shop Santé Isolate Chocolat Noisettes	387	87.1	3.2	1.6				161	-		31		0200051037059
-Shop Santé Protéine Isolate - Chocolat Noisettes	425	62.5	20	10				12	-		40		0200051145471
+Shop Santé IsoGen Choco-Noisette	382	76.5	14.7	2.9	0	2.9	0.6	206	-		34		0200096039155	scoop:34
+Shop Santé Isolate Chocolat Noisettes	387	87.1	3.2	1.6				161	-		31		0200051037059	scoop:31
+Shop Santé Protéine Isolate - Chocolat Noisettes	425	62.5	20	10				12	-		40		0200051145471	scoop:40
 Super U Pâte a tartiner noisette sans huile de palme	523	6.7	56.7	28.7	56.7	3.7	4.7		-		30		25629156
 Gateau casse-Noisette	350	3.8	28.8	25	22.5	1.2	11.2	106	-				0298472620998
 Barre chocolat et noisette	367	10	41.7	20	23.3		5	50	-				0721938162300

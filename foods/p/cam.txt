@@ -5,9 +5,9 @@ Campbell's Tomato Soup	75	1.7	16.7	0	10	1.7	0	400	4	330 340	120	1	0051000000118
 Campbell's Chicken Noodle	50	2.1	5.6	1.4		0.7	0.3	618	4	160a 621	120	1	0051000012517
 Campbell's Cream Of Mushroom Soup	83	1.7	6.7	5.8	0.8	0	0.8	717	4	621	120		0051000012616
 Pelletier Pain grillé de campagne à la farine complète de blé	387	12	71	4.9	2.6	5.1	2.1	720	4	270 300	42		3017760542890
-Le Campagnolo de St-Methode Sesame Oat Loaf	250	9.7	45.8	4.2	2.8	5.6	0.7	347	4	200 282 322	72		0068505100717
+Le Campagnolo de St-Methode Sesame Oat Loaf	250	9.7	45.8	4.2	2.8	5.6	0.7	347	4	200 282 322	72		0068505100717	slice:36
 Le Campagnolo St-Méthode 9 Grains entiers Whole Grains Loaf	250	12.5	40.3	4.2	1.4	8.3	0.7	361	4	200 282 322	72		0068505300308
-Campbell's Chicken Broth	4	0.4	0.4	0	0.4	0	0	252	4		250	1	0063211148114
+Campbell's Chicken Broth	4	0.4	0.4	0	0.4	0	0	252	4		250	1	0063211148114	cup:250
 Campiello Le dolcezze dell'aurora	489	6.2	65	22	22	3	10	200	4	322 500 503			8000590113106
 Kraft Rancher's Choice Campagne	367	1	6.7	36.7	3.3	0	5	767	4	160c 200 338 385 415	30	1	0068100903591
 Campbell's Cream of Chicken Soup	100	1.7	7.5	6.7	0		1.7	725	4	160a 160b 621	120		0051000010315
@@ -19,7 +19,7 @@ Signé Caméline Camelina Oil	800	0	0	90	0		10	0	-				0628055067016
 Campbell's Chunky Classic Chicken Noodle with White Meat Chicken	50	3.8	5.8	1.2	1.2	0.4	0.4	0	4	160a 270 322 627 631	240		0051000038852
 Sunset Campari Tomatoes	29	1.2	5.9	0	3.5	1.2	0	6			85		0057836020641
 Le Rustique Camembert	268	21	1	20	0.5	0	14	600	3		30		3153126826003
-St-Méthode Campagnolo White Loaf	250	11.1	44.4	2.8	2.8	6.9	0.6	403	4	200 282 322	72		0068505100656
+St-Méthode Campagnolo White Loaf	250	11.1	44.4	2.8	2.8	6.9	0.6	403	4	200 282 322	72		0068505100656	slice:36
 Campbell's Beef Broth	4	0.4	0.4	0	0.4	0	0	12	4		250	1	0063211198959
 Campbell's Chunky Vegetable Beef	52	2.8	7.2	1.4	1.6	1.2	0.6	340	-		240		0063211283730
 Signé Caméline Roasted Camelina Seeds / Graines de Caméline Grillées	600	26.7	26.7	40	6.7	20	3.3	0	-		15		0628055067269
@@ -27,13 +27,13 @@ Cœur de Lion Camembert	273	20	1	21	0.5	0	14	560	3		30		3176582033334
 Schär PAIN CAMPAGNARD AUX GRAINES - Grandes tranches aux graines	270	4.5	47	5.3	4.2	8.5	0.7	600	4	460	50		8008698022214
 Van Camp's Pork and Beans in Tomato Sauce	92	4.6	17.7	0.8	6.2	4.6	0	300	4	500	130		0052000011227
 Campina Halfvolle Melk	49	3.7	4.9	1.5	4.9	0	1	51	1		200	1	5410438046443
-Schär PAIN CAMPAGNARD - Grandes tranches	235	4.1	44	2.7	2.6	2.7	0.5	440	4	464	48		8008698002599
+Schär PAIN CAMPAGNARD - Grandes tranches	235	4.1	44	2.7	2.6	2.7	0.5	440	4	464	48		8008698002599	slice:48
 Hacendado Arroz campestre con pollo	29	1.5	4.8	0.5	0.4	0.2	0.1		-				8402001042287
 Le Saunier de Camargue Fleur De Sel	0	0	0	0	0	0	0	37700	2				3183280000544
 Campo verde - Fromage	211	3.5	11	17	0	0	8	400	4	1442 202 234 330 331 339 407 450 452			6111266680883
 Campbell's Classic Chicken Noodle	40	2	4.8	1.2	0.4	0.4	0.4	332	4	160a 621	250		0063211284164
 Campbell's Golden Butternut Squash	68	1.2	10.4	2.8	4	1.2	1.6	118	4	160a 330 471	250	1	0063211143171
-Campbells Campbell's soupe tomate	80	1.6	16	0.8	9.6	0.8	0	512	4	160c 330	125	1	0063211019537
+Campbells Campbell's soupe tomate	80	1.6	16	0.8	9.6	0.8	0	512	4	160c 330	125	1	0063211019537	cup condensed:250
 Nurishh Vegan Camembert Style 140 g	270	1	17	22	3	0	19	640	4	160 270			3073781161298
 Gerblé Campagnard Sans gluten et sans lactose	240	4.2	40	4.3	10	12	0.6	316	4	464 471			06164010
 Barilla Pesto Basilico e Mozzarella di Bufala Campana DOP	558	2.9	12	55	4.6	1.8	6.8	1160	4	270	100		8076809586177
@@ -45,39 +45,39 @@ Pain campagnard Gerblé sans gluten	240	4.2	40	4.3	10	12	0.6	316	4	464 471			317
 Bons mayennais Camembert	280	20	0.5	22	0.5		16	560	3				3275240312016
 Campbell's Condensed Beef Broth	8	0.8	0.8	0	0.8	0	0	640	4	330 621	125	1	0063211011814
 Campbell's Condensed Homestyle Chicken Noodle Soup	64	2.4	7.2	2.4	0.8	0.8	0.8	384	4		125	1	0063211024579
-Camino Hot Chocolate	364	9.1	81.8	3	63.6	3	1.5	91	4	410 412	33		0752612000052
+Camino Hot Chocolate	364	9.1	81.8	3	63.6	3	1.5	91	4	410 412	33		0752612000052	tbsp:11
 Campbell's Chicken Noodle Soup	44	3.2	5.6	1.2	0.8	0.4	0.4	332	4	150a 160a 621	250		0063211283808
-Saputo Ricotta di campagna	182	9.1	7.3	12.7	3.6	0	8.2	173	4	202 270 500 524	55		0063549104912
-Campbell's Cream of Chicken	88	1.6	7.2	5.6	0.8	0	1.2	672			125	1	0063211010312
-Campbell’s Concentrated Chocken Broth	8	1.7	0	0	0	0	0	333	4	903	60	1	0063211290028
+Saputo Ricotta di campagna	182	9.1	7.3	12.7	3.6	0	8.2	173	4	202 270 500 524	55		0063549104912	cup:220
+Campbell's Cream of Chicken	88	1.6	7.2	5.6	0.8	0	1.2	672			125	1	0063211010312	cup condensed:250
+Campbell’s Concentrated Chocken Broth	8	1.7	0	0	0	0	0	333	4	903	60	1	0063211290028	container:240
 Campbell's Beef with Vegetables & Barley	64	2.4	10.4	1.6	0.8		0.8	384	-				0063211011111
 Campbells New England Clam Chowder	100	2.5	8.3	6.2	0.4	0.8	1.2	262	-		240		0063211283617
 Campbell's Chunky Chicken Noodle Soup	46	2.9	5.4	1.2	0.8	0.4	0.4	171	4	160a 270 407 627 631	240		0051000167750
 Sunset Campari Fair Trade	29	1.2	5.8	0	5.4	1.8	0.1	9	1		130		0057836020658
 Cămara Noastră Mușchi de porc, felii	141	25	1	4	0.5	0.5	2	1652	-				4335619234314
 Carrefour IGP Riz de Camargue Semi complet	347	8	73	2	0.5	1.9	0.6	8	1		62		3560070878611
-Campbell's Chunky Steak and Potato	47	2.4	6.9	1.1	0.4	0.6	0.3	323	4	150c 621	533		0051000005687
+Campbell's Chunky Steak and Potato	47	2.4	6.9	1.1	0.4	0.6	0.3	323	4	150c 621	533		0051000005687	can:533
 Campbell's Chunky Cheesy Baked Potato	79	2.1	8.8	3.8	0.8	0.8	0.8	329	4	250 316 322 339	240		0051000128041
-Campbell's Soup	58	3.8	9.4	0.7	1.7	1.7	0.3	321	4	150a 270 621	533		0051000233455
-Van Camp's Beanee Weenee original	105	5.9	14.5	2.7	4.1	2.7	0.9	355	4	250 316	220		0052000012484
+Campbell's Soup	58	3.8	9.4	0.7	1.7	1.7	0.3	321	4	150a 270 621	533		0051000233455	can:533
+Van Camp's Beanee Weenee original	105	5.9	14.5	2.7	4.1	2.7	0.9	355	4	250 316	220		0052000012484	can:220
 Campbell's Swanson broth unsalted chicken	10	2.1	0.4	0	0.4	0	0	42	4		240	1	0051000214508
 Camembert lepetit 250g 21%	265	19	0.5	21	0.5	0	14	520	3		30		3228020190427
 Campbell's Swanson broth chicken	10	0.4	0.4	0.8	0.4		0.2	460	4		250	1	0051000228321
-Campoverde Fit & Wellness Fruit & Veggie Blenders	44	0.9	11.5	0.2	8.4	1.3	0	7	-		227		0052525404245
+Campoverde Fit & Wellness Fruit & Veggie Blenders	44	0.9	11.5	0.2	8.4	1.3	0	7	-		227		0052525404245	cup:227
 Campagne de france Yaourt nature	42	3.5	5	0.9	4.8	0	0.6	48			125		3606520597821
 Twinings Pure Camomile Tea	0	0	0	0	2	5.6	0.2	2	1		250		0070177152628
 Cambozola Blue Veined Full Fat Soft Cheese	120	4	0	12	0	0.7	8	200	3		30		0061104178828
 Messmer Camomile Tea	5	0	0	0					1		250		4002221039711
-Sprague Cannery 🇨🇦 Campfire Baked Beans with Canadian Whiskey	112	4.8	22.4	0.4	8	4	0.1	256	3		125	1	0061148176675
+Sprague Cannery 🇨🇦 Campfire Baked Beans with Canadian Whiskey	112	4.8	22.4	0.4	8	4	0.1	256	3		125	1	0061148176675	cup:250
 Camino 88% Cacao Intensely Dark Chocolate	625	10	32.5	55	10	12.5	32.5		3		40		0752612100653
 Campbell’s Tomato with basil & oregano	80	1.6	17.6	0	11.2	2.4	0	624	4	330	125	1	0063211039474
-Campbell's Vegetable	72	1.6	15.2	0.8	5.6	1.6	0	600	4		125	1	0063211010213
-Campbells Concentrated Chicken Broth	17	1.7	1.7	0	1.7	0	0	500	4	903	60	1	0063211277135
+Campbell's Vegetable	72	1.6	15.2	0.8	5.6	1.6	0	600	4		125	1	0063211010213	cup:250
+Campbells Concentrated Chicken Broth	17	1.7	1.7	0	1.7	0	0	500	4	903	60	1	0063211277135	concentrated:240
 Biofruitsec Papaye Red Solo Du Cameron En Tranches Sechees	289	3.4	62.1	0.6	25.4	0	0.2	0	-				3760025650051
 Campbells Soupe poulet & gumbos	50	1	7	1.5	2		0.5	640	4	330		1	0063211010817
 Campbell Bouillon de poulet	6	1.2	0.4	0	0.4		0	0	4	392 903	250	1	0063211276374
 Camino Chocolat Noir 80% Cacao	600	10	37.5	47.5	20		30	0	-				0752612100349
-Campbell's Chunky Prime Rib with Vegetables	52	3.2	8.4	1	2.4	1.2	0.6	308	4	150c 621	250		0063211283631
+Campbell's Chunky Prime Rib with Vegetables	52	3.2	8.4	1	2.4	1.2	0.6	308	4	150c 621	250		0063211283631	cup:250
 Camino Whole Brown Sugar	380	1	95	0	93		0		2				0752612220023
 Campbell's Chunky Chicken Vegetable Pot Pie	76	2.4	6.4	4.4	0.8	0.4	0.8	130	4	100 160a 621	250		0063211283716
 Campbell's Pho Broth	6	0.1	1.6	0	1.6	0	0	280	4	903	250	1	0063211221930
@@ -85,9 +85,9 @@ Campbells Light Classic Chicken Noodle	28	1.6	3.2	0.8	0.4	0.4	0.2	192	4				00632
 Campbells Chunky Beef	60	3.2	8.8	1.4	1.6		0.4	300	4	150c 621			0063211005509
 Campbells Crème de céleri faible en gras	44	1.2	8.8	0.6	6.4		0.1	300	4	160a			0063211122299
 Signé Caméline Camelina Seeds	533	26.7	33.3	30	0	4	2.7	0	-		15		0628055067122
-Campside Fat-Free White Marshmallows	333	3.3	76.7	0	60	0	0	33	4	202 428	30		0063493015524
-Deci'Ova Fettuccine di Campofilone	381	12.7	71.4	4.8	3.2	3.2	1.6	95	-		63		8034135890238
-Pillsbury Country Biscuits de campagne	294	5.9	44.1	11.8	7.4	1.5	5.1	838	-		68		0069700001205
+Campside Fat-Free White Marshmallows	333	3.3	76.7	0	60	0	0	33	4	202 428	30		0063493015524	marshmallow:6
+Deci'Ova Fettuccine di Campofilone	381	12.7	71.4	4.8	3.2	3.2	1.6	95	-		63		8034135890238	pack:252
+Pillsbury Country Biscuits de campagne	294	5.9	44.1	11.8	7.4	1.5	5.1	838	-		68		0069700001205	biscuit:34
 Tetley Camomile Spearmint Orange Herbal Tea	0	0	0	0					-				0057174000848
 Tisane camomille	1	0.1	0.2	0	0	5.6	0	0	1				0032917007353
 Campbell's CHUNKY Chicken Corn Chowder	112	2.8	9.6	7.2	2	0.8	1.4	340	-				0063211283648
@@ -106,7 +106,7 @@ Landor Campo Verde	277	5	9	19	7		9	340	4	1442 202 234 330 331 339 407 450 452			
 Campbell's condensed soup chicken	25	0.8	0	2.5	0	0	0.8	625	4	621	120		0051000021076
 Campbell's Chunky Bowls Creamy Chicken & Dumplings	72	2.8	6.7	3.7	0.2	0.7	0.6	254	4	160b 322 621	432		0051000149190
 Campbell's Chunky Savory Chicken with White & Wild Rice Soup	108	5.4	17.9	1.5	1.2	0.8	0.4	712	4	407 621	240		0051000005625
-Campbell's Chunky Savory Pot Roast	46	2.3	7.7	0.7	1.4	0.7	0.3	304	4	150c 415 620	560		0051000142924
+Campbell's Chunky Savory Pot Roast	46	2.3	7.7	0.7	1.4	0.7	0.3	304	4	150c 415 620	560		0051000142924	container:560
 Campbell's Condensed Vegetarian Vegetable Soup	67	2.5	14.2	0.4	4.2	2.5	0	542	4	160c 621	120		0051000011510
 Campbell's Cheddar Cheese Condensed Soup	72	0.8	9.6	3.2	1.6	0	0.8	696	4	270 331	125		0051000246370
 Campbell's CHUNKY New England Clam Chowder	54	2.1	8.3	1.2	0.8	0.4	0.2	171	4	270 627 631	240		0051000167774
@@ -136,9 +136,9 @@ Chêne d'Argent Camembert	256	18	1	20	0	0	14	560	3		100		20024642
 Carrefour Baguette Campagnarde	255	8.8	51	1.2	2.5	3.8	0.2	472	3	300			3276550087069
 Marque Repère Camembert	265	19	0.5	21	0.5	0	14	560	3				3564700011881
 Marque Repère Pain Façon Campagne Sans Gluten	235	3.2	37	6	2.4	10	0.8	520	4	282 415 422 464			06138024
-Campbell's CHUNKY Creamy Chicken & Dumplings	77	3.3	6	4.4	0.8	0.6	0.7	402	4	100 160a 270 322 415 621	480		0051000142931
+Campbell's CHUNKY Creamy Chicken & Dumplings	77	3.3	6	4.4	0.8	0.6	0.7	402	4	100 160a 270 322 415 621	480		0051000142931	can:480
 Campbell's Pork & Beans	100	3.8	20.8	0.4	6.9	4.6	0	369	4	160c	130		0051000112859
-Campbell's CHUNKY Sirloin Burger With Country Vegetables	51	3.2	7.3	0.8	1.3	1.1	0.4	167	4	150c 627 631	533		0051000180346
+Campbell's CHUNKY Sirloin Burger With Country Vegetables	51	3.2	7.3	0.8	1.3	1.1	0.4	167	4	150c 627 631	533		0051000180346	can:533
 Campbell's soup cream mushroom-ff	42	0.8	7.5	2.1	0	0.8	0.4	625	4	322 621	120	1	0051000115515
 Campbell's Chicken & Stars Soup	58	2.5	8.3	1.2	0	0.8	0.4	658	4		120		0051000015419
 Campbell's Butternut Squash Bisque Soup	30	0.2	5	1.1	2	0.2	0.7	128	4		460		0051000245083
@@ -155,26 +155,26 @@ Campbell's Healthy request healthy request	75	1.7	15.8	0.8	4.2	2.5	0	347	4	150c 
 Campbell’s Campbells sipping soup	54	0.9	10.8	0.8	5.4	0.9	0.5	187	4		316		0051000246332
 Campbell's Chicken & Mini Round Noodles Soup	20	1	2.3	0.7	0.3	0.2	0.2	321	4	410 415 621	305		0051000149824
 Campbell's Condensed Cream of Celery Soup	83	0.8	6.7	5.8	0.8	2.5	0.8	720	4	621	120	1	0051000011619
-Campbell's Chunky Chunky soup	73	3.2	7.5	3.4	1.9	1.3	1.1	281		320	533		0051000234049
-Bettergoods Campfire Roasted Salsa	46	0	9.1	0	3	0	0	697	4	330	33		0194346194070
+Campbell's Chunky Chunky soup	73	3.2	7.5	3.4	1.9	1.3	1.1	281		320	533		0051000234049	can:533
+Bettergoods Campfire Roasted Salsa	46	0	9.1	0	3	0	0	697	4	330	33		0194346194070	tbsp:16.5
 Noug camel milk	56	2.4	5.7	2.6	5.7	0	1.4	58	-		230	1	6287042120987
 Campbells Glutten Free	83	0.8	7.5	5.8	0.8	0	0.8	658	4		120	1	0051000285355
 Campo Largo Fagioli Cannellini	94	6.3	12	0.6		7.8			-				4335619243538
 Pasta di Campofilone Fettuccine di Campofilone	357	17.9	73.2	5.4	5.4	3.6	2	9	-		56		8034135893246
-Campbell's Chunky Texas-Style BBQ Burger	79	2.7	11.7	2.3	4.6	1.5	0.9	358	-		480		0051000290267
-Campbell’s Chunky White Bean Chicken Chili	98	5.8	10	3.8	1.3	2.6	0.4	306	-		468		0051000295095
+Campbell's Chunky Texas-Style BBQ Burger	79	2.7	11.7	2.3	4.6	1.5	0.9	358	-		480		0051000290267	can:480
+Campbell’s Chunky White Bean Chicken Chili	98	5.8	10	3.8	1.3	2.6	0.4	306	-		468		0051000295095	can:468
 Campbell’s Homestyle Chicken & Rice	44	2.4	6.6	1	0.7	0.7	0.4	323	-		458		0051000289537
 Chêne d’Argent Camembert le Caractère	269	19	1	21	0.5	0	15	560	3		100		20442767
 Campagnolo Club Miche Blanche	270	8.1	52.7	2.7	2.7	4.1	0.4	365	3	200 282	74		0068505100601
 Campbell's Chicken Stock	8	0.8	1.2	0	0.4	0.2	0	179	4	392	100		9300644043601
 La belle Bretagne Pate de campagne á l’ancienne	267	13.3	3.3	23.3	3.3	0	8.3	868	4	250 316	30		0055652001974
-Camino Intensely Dark Drinking Chocolate	424	6.1	69.7	15.2	27.3	8	9.1	30	3		33		0752612000137
+Camino Intensely Dark Drinking Chocolate	424	6.1	69.7	15.2	27.3	8	9.1	30	3		33		0752612000137	tbsp:11
 Campbell's Chunky Spicy Chicken And Sausage Gumbo	60	2.4	8	2	2	0.8	0.6	268	4	160c 250 330	250	1	0063211283822
 Campbell's Condensed Light Tomato Soup	56	0.8	12.8	0	8	0.8	0	384	4	330	125	1	0063211191578
 Campbell's Creamy Tomato Soup	190	3	25	9	16	2	1.5	192	4	330	250	1	0063211214420
 Île de France Camembert	267	20	0	20	0	0	15	600	3		30		3176582034492
 Campbell's Roasted Potato and Spring Leek Soup	84	1.6	9.2	4.4	0.8	1	2.8	336	4	330 471	250	1	0063211174052
-Agropur L’Extra Camembert	300	20	3.3	23.3	0	0	15	700	1		30		0067400000184
+Agropur L’Extra Camembert	300	20	3.3	23.3	0	0	15	700	1		30		0067400000184	cube de:30
 Camino 67% Cacao Mint Dark Chocolate	575	7.5	50	40	37.5	10	25	5	3		40		0752612100202
 Camino Semi-Sweet Chocolate Chips	600	6.7	53.3	40	46.7	6.7	23.3		3		15		0752612240014
 Camp 100% Pure Maple Syrup Canada Grade A Amber, Rich Taste	220	0	54	0	53	0	0	0	2		60	1	0055526093753
@@ -182,7 +182,7 @@ Campbell's Italian Wedding	110	7	14	3	1	1	1	780	4	100 160a 621 627 631	250		0063
 Campbell's Moroccan Spiced 8 Vegetables & Chickpea Soup	52	2	10.4	0.4	1.6	1.6	0	268	4	330 627 631	250	1	0063211215922
 Campbell’s Everyday Gourmet Poulet thaï riz	270	6	16	20	3	1	7	890	4		250	1	0063211215939
 Mediterranean classics camoagna Pesto vert	220	2	2.9	22	0	1.7	2.5	610	3	1105 270 575	85		8005391201861
-Tetley Camomile & Turmeric Super Herbal Tea with Multivitamins	0	0	0	0	0	0	0	8	4		250		0057174120713
+Tetley Camomile & Turmeric Super Herbal Tea with Multivitamins	0	0	0	0	0	0	0	8	4		250		0057174120713	cup:250
 Tim Hortons Campfire S'mores Ice Cream	149	2.1	19.7	6.9	16	0	4.3	51	4	1101 150c 171 202 211 330 407 410 412 471 500 503	188	1	0063209196516
 Campbell's Pepper steak and potato	150	8	22	3.5	2	2	1	400	4	621	250		0063211005684
 Campbell's Chicken with Rice	56	1.6	9.6	1.6	0.8	0.8	0.4	384	4	160a 270	568		0063211010510
@@ -191,7 +191,7 @@ Campbells Bouillon de poulet	8	1.6	0.8	0	0		0	792	4	160a 621		1	0063211021073
 Clark Fèves style déjeuner campagnard	128	4.8	28.8	0.8	12		0	432	-			1	0064300123296
 Compliments Camembert	300	23.3	0	23.3	0	0	15	533	3		30		0068820114475
 Cuisine camino Pepites De Chocolat	600	6.7	46.7	40	33.3	6.7	23.3	13			15		0752612240021
-Dece'Oro Tagliatelle di Campofilone	320	10.7	60	4	2.7	2.7	1.3	80			75		8034135890245
+Dece'Oro Tagliatelle di Campofilone	320	10.7	60	4	2.7	2.7	1.3	80			75		8034135890245	pack:300
 Campbell's Cream of Celery	72	1.6	8	4.8	0.8	0.8	1.2	658	4	160a	125	1	0063211011616
 Campbell's Mushroom broth	6	0.2	1.2	0	0.8			280	4	330	250	1	0063211221923
 Campbell's Organic Tomato Soup with Basil	64	1.2	10.8	1.8	5.2	0.8	1.2	276	3	330	250	1	0063211227529
@@ -202,33 +202,33 @@ Campbell’s Chunky Chicken Noodle	48	2.8	6	1.2	1.2	0.8	0.4	340	4	160a 621	250		
 Soupe Campbell's Minestrone	100	4	21	0	10	3	0	660	4	330	250	1	0063211104110
 Campbells Consommé	10	0	1	0	0		0	14800	-			1	0063211010411
 Campbells Crème de poulet (sans sel ajouté)	88	1.6	8	5.6	0	0	1.6		4	160a			0063211232110
-Campbell's Creme de champignon	96	1.6	6.4	7.2	0.8	0	1.2	24	4		125	1	0063211232127
-Campbells Concentre	17	1.7	1.7	0	1.7	0	0	500	4	903	60	1	0063211277128
+Campbell's Creme de champignon	96	1.6	6.4	7.2	0.8	0	1.2	24	4		125	1	0063211232127	cup condensed:250
+Campbells Concentre	17	1.7	1.7	0	1.7	0	0	500	4	903	60	1	0063211277128	cup concentrated:240
 Campbells Crème de choufleur	72	0.8	6.4	4.8	0.8		0.8	488	4				0063211273762
 Camino Coconut Milk, Chocolate Bar	600	5	45	45	35	7.5	30	75	-				0752612100684
 Campbell's CHUNKY Chunky Chicken with Rice	48	2.4	7.2	1.2	0.8	0.8	0.4	308	4	330 621	250	1	0063211283815
-Campbell's Cream of Broccoli	70	2	12	2	3	0.8	0.5	640	4	175	125	1	0063211125627
+Campbell's Cream of Broccoli	70	2	12	2	3	0.8	0.5	640	4	175	125	1	0063211125627	cup condensed:250
 Campbell's Fromage Cheddar	88	1.6	6.4	6.4	8.7	1.5	1.2	680	4	330 412 415	125	1	0063211014778
 Campbells Simply	6	1.2	0.4	0	0.4		0		4	903			0063211276381
 Club house Campagnarde aux fines herbes	290	12	57	0	29		0	2000					0066200007003
 Oliver’s La Boulangerie FRENCH WHOLE WHEAT Pain de Campagne	182	9.1	42.4	0	0	6.1	0	424					0873993000049
-Camino Nightfall 92% dark chocolate	625	10	30	57.5	7.5	20	35	5			40		0752612100691
-Camino Salted Almonds Dark Chocolate	550	7.5	50	37.5	37.5	10	17.5	162	-		40		0752612100677
+Camino Nightfall 92% dark chocolate	625	10	30	57.5	7.5	20	35	5			40		0752612100691	square:3.3
+Camino Salted Almonds Dark Chocolate	550	7.5	50	37.5	37.5	10	17.5	162	-		40		0752612100677	square:4
 Campbell's Légumes du marché	56	0.8	10.8	1.2	2.4	0.8	0.8	276	-				0063211143164
 Campbell's Vegetable Concentrated Broth	8	0.2	1.7	0	1.7	0	0	500	-				0063211277142
-Campbells Beef And Red Wine	6	0.4	1.2	0	1.2	0	0	228	4	903	250	1	0063211250886
+Campbells Beef And Red Wine	6	0.4	1.2	0	1.2	0	0	228	4	903	250	1	0063211250886	cup:250
 Campbells Bouillon de porc pour nouilles ramen	7	0.7	0.7	0.3	0	0	0	233	-				0063211271348
 Campbells Chunky Pepper steak and potato	60	2.8	8.8	1.6	0.4	0.8	0.4	320	4	150c 621	250	1	0063211283655
 Campbells Pasta sauce	48	1.6	9.6	0.8	7.2	2.4		256		330	125	1	0063211026566
-Campside Super Giant Marshmallows	350	4.2	83.3	0	54.2	0	0	0	-		24		0063493015340
-Daryl's Bars Campfire S'Momres	404	35.7	35.7	14.3	7.1	7.1	3.6	121	-		56		0628055751151
+Campside Super Giant Marshmallows	350	4.2	83.3	0	54.2	0	0	0	-		24		0063493015340	piece:24
+Daryl's Bars Campfire S'Momres	404	35.7	35.7	14.3	7.1	7.1	3.6	121	-		56		0628055751151	bar:56
 Kraft Rancher's choice CAMPAGNE CALORIE-WISE	7	0	0.6	0.4	0.2		0.1		-			1	0068100046328
 Campbell's Rich & Thick Stock Ginger Galic And Soy	32	0.4	6.4	0.6	2	0	0	236	4				0063211282047
 Campbells Legumes et boeuf	56	3.2	7.2	1.4	1.6		0.6	340					0063211005745
 Monsieur Gustav Camembert Cheese	300	20	0	23.3	0	0	16.7	767	-		30		0067400826159
 Campbell's Lentilles style maison	60	2.8	10.4	1.2	2.4		0.6	192	-				0063211214413
 Campbell's Mushroom soup	96	1.6	6.4	7.2	0.8		1.2	680	-				06320201
-Bleu Bon Haskap / Camerises	62	1.2	13.8	0.2	7.5	2.5	0	0	-		80		0628055778486
+Bleu Bon Haskap / Camerises	62	1.2	13.8	0.2	7.5	2.5	0	0	-		80		0628055778486	cup:160
 Camembert	300	20	3.3	23.3	3.3	0	16.7	667	-				0059749916066
 Campbell CHUNKY Chicken À La King	88	2.4	4.8	6.8	1.2	0.4	1.4	360	-		250	1	0063211283747
 Campbell's Chicken soup with rice	110	6	17	2.5	3		1	770	-				0063211005608
@@ -243,21 +243,21 @@ Campbells Chunky Chicken and sausage gumbo	60	2.4	8	2	2	0.8	0.8	260	-				0063211
 Campbells Chunky Chili Homestyle Maison	92	5.9	10.6	2.8	2.1	2.4	1.1	261	-		425		0063211144895
 Campbells Chunky Pomme de terre au four avec bacon	96	2.4	8.8	5.6	0.8		1.4	300	-				0063211245509
 Campbells Soupe chou-fleur et lantille	56	2.4	8	1.6	1.6		1	192	-				0063211225921
-Campbells Tomato Rice Soup	104	1.6	21.6	0.8	9.6	1.6	0	384	-		125	1	0063211014310
-Campbell’s Butternut Squash	48	0.8	8.4	1.2	2.8	0.4	0.2	240	-		250	1	0063211292688
+Campbells Tomato Rice Soup	104	1.6	21.6	0.8	9.6	1.6	0	384	-		125	1	0063211014310	cup condensed:250
+Campbell’s Butternut Squash	48	0.8	8.4	1.2	2.8	0.4	0.2	240	-		250	1	0063211292688	cup:250
 Farm Boy Campfire Baked Beans	112	4.8	22.4	0.4	8	4	0.1	288	-		125	1	0808912027500
 Huile cameline	867	0	0	100	0		10	0	2				0627843536093
 La Belle Bretagne Pate de campagne cognac	267	13.3	3.3	23.3	3.3	0	8.3	867	-		30		0055652001967
 Mélange à smoothie - cameleon	314	14.3	77.1	0.9	31.4	14.3	0.3	114	-				0627987724233
 Style Camembert	300	10	16.7	23.3	3.3	0	5	667	-				0627987510010
 Campbell's Chunky Baked Potato with Bacon	96	2.4	9.2	5.6	0.8	0.8	1.2	300	-		240		0063211283709
-Campbell's Spicy Chicken Noodle Soup	56	2.4	7.2	2	0	0	0.4	624	-		125	1	0063211292794
-Campbells Butter Chicken Soup	120	1.6	15.2	6.4	9.6	1.6	1.2	560	-		125	1	0063211287691
-Kicking Horse Happy Camper	29	7.1	0	0				143	-		14		0629070900340
+Campbell's Spicy Chicken Noodle Soup	56	2.4	7.2	2	0	0	0.4	624	-		125	1	0063211292794	cup condensed:250
+Campbells Butter Chicken Soup	120	1.6	15.2	6.4	9.6	1.6	1.2	560	-		125	1	0063211287691	cup condensed:250
+Kicking Horse Happy Camper	29	7.1	0	0				143	-		14		0629070900340	tbsp:7
 Pate de campagne Morille et Noisette	188	18.8	6.2	12.5	1.2		2.5	469	-				0880446000105
 Soupe campagnarde aux pois cassés et riz brun	40	2	7.2	0.2	0.8		0	72	-				0899835000046
 Yogourt Camerises	103	5.1	12	4	11.4		2.9		-				9782980559020
-Simply Campbell Chicken Noodle Soup	38	2.9	5	0.4	0.8	0.4	0	283	4	407	240		0051000228956
+Simply Campbell Chicken Noodle Soup	38	2.9	5	0.4	0.8	0.4	0	283	4	407	240		0051000228956	cup:240
 Campbell's Tomato Juice	21	0.9	4.1	0	2.6	0.9	0	288	3		340	1	0051000012937
 Barilla Campanelle	353	12.3	74.1	1.8	1.8	5.3	0	0	1		57		0076808514339
 Camino Real Foods Tina's Big Chimichanga	300	7.5	33.9	14.5	1.8	3.1	5.3	498	4	150c 223 330 341 412 450 460 572	227		0079606065478
@@ -266,26 +266,26 @@ Campbell's Chunky Old Fashioned Vegetable Beef	46	2.5	6.7	0.8	1.2	1.2	0.2	362	4	
 Campbell's Condensed Cream of Mushroom Soup 25% Less Sodium	83	1.7	6.7	5.8		0	0.8	533	4	621	120	1	0051000166814
 Campos Thunfisch in eigenem Saft	109	25	0	0.8	0	0	0.3	480	3		100		8410673001136
 Campbell's Chicken and Sausage Gumbo	125	5.8	18.3	2.9	2.9	1.2	0.8	371	4	250 270 407 627 631	240		0051000167798
-Campbell Chicken Noodle Soup	50	2.5	6.7	1.7	0	0.7	0.4	325	4	621	120		0051000129383
-Campbell's CHUNKY Pub-Style Chicken Pot Pie	71	3	7.1	3.6	0.9	0.8	0.8	323	4	100 160a 322 621	533		0051000211651
+Campbell Chicken Noodle Soup	50	2.5	6.7	1.7	0	0.7	0.4	325	4	621	120		0051000129383	cup:240
+Campbell's CHUNKY Pub-Style Chicken Pot Pie	71	3	7.1	3.6	0.9	0.8	0.8	323	4	100 160a 322 621	533		0051000211651	can:533
 Campbell's Chunky Spicy Chipotle Chicken And Corn Chowder	83	3.1	9.6	3.5	0.8	1.2	0.6	358	4	339	480		0051000199553
 Campbell's Splash mango peach	17	0	4.2	0	3.8			6	4	330 955	240	1	0051000152770
-Cambells Chunku	44	2.8	5.3	1.3	0.4	0.4	0.4	169			456		0051000277251
+Cambells Chunku	44	2.8	5.3	1.3	0.4	0.4	0.4	169			456		0051000277251	can:456.4
 Cambridge & Thames Danish style butter cookies	516	6.5	67.7	25.8	22.6	0	14.5	242	4	322 503	31		0035549353478
 Campbell's Bean with Bacon Soup	140	6.7	22.5	2.5	2.5	6.7	0.8	737	4	250 316 621	120	1	0051000253019
 Campbell's Chunky Jazzy Jambalaya with Chicken, Sausage & Ham	62	3.3	8.3	1.7	0.8	0.4	0.4	329	4	164 250	240		0051000211644
-Campbell’s Chunky Creamy Chicken Bacon Carbonara Soup	96	3.3	6.7	6.2	0.4	0.8	1.7	329	4	270 316	240		0051000288127
+Campbell’s Chunky Creamy Chicken Bacon Carbonara Soup	96	3.3	6.7	6.2	0.4	0.8	1.7	329	4	270 316	240		0051000288127	cup:240
 Ocean Sea Camarón boreal	85	11.6	7.2	0.8	2.1	0.5	0.2	1263			100		20123703
 Camela's Gluten free figgies jammies cookies	385	3.9	69.2	7.7	42.3	3.9	3.9	96	4	330 415 422 440 500	26		0093709801030
 Campbell's Cream Of Mushroom With Roasted Garlic	75	0.8	7.5	5	0.8	0	0.8	625	4	150a 322 415 621	120	1	0051000123268
-Cambell's Campbell's Chunky Soup Beef/Ctry Veg	44	2.8	6.7	0.7	1.4	1.2	0.7	352	4	150a 322 415 620	432		0051000148780
-Campbell's Spaghettios meatballs	89	4.3	11.9	2.7	3.2	1	1	225	4	330	630		0051000212252
-Campbell's Chunky Chicken Tortilla with White Meat Chicken	121	7.1	19.6	1.7	1.2	1.2	0.4	500	4	407	240		0051000234063
+Cambell's Campbell's Chunky Soup Beef/Ctry Veg	44	2.8	6.7	0.7	1.4	1.2	0.7	352	4	150a 322 415 620	432		0051000148780	container:432
+Campbell's Spaghettios meatballs	89	4.3	11.9	2.7	3.2	1	1	225	4	330	630		0051000212252	can:630
+Campbell's Chunky Chicken Tortilla with White Meat Chicken	121	7.1	19.6	1.7	1.2	1.2	0.4	500	4	407	240		0051000234063	bottle:240
 Campbell's Chunky Smoked Turkey with White & Wild Rice	46	2.1	7.1	0.8	0.8	0.8	0.2	332			240		0051000274779
 Campbells Spiced Chickpea Bowl	63	3.2	12.1	0.3	1.9	3.2	0	206	4	410 415			0051000278548
 La Boulangère Pain de campagne	104	3.5	16	2.6	1.4	1.5	0.2	6	4	282	38		17600032
 Campbell'S Beverage Tomato	21	0.8	4.2	0	2.5		0	283	3				0051000020253
-Campbell's Campbell& chunky pub-style chicken pot pie soup	72	3	6.9	3.5	0.9	0.7	0.7	322	4	322 621	432		0051000215864
+Campbell's Campbell& chunky pub-style chicken pot pie soup	72	3	6.9	3.5	0.9	0.7	0.7	322	4	322 621	432		0051000215864	container:432
 Campbell's Tomato soup family size	75	1.7	16.7	0	10	1.7	0	400	4	330 340	120	1	0051000212399
 Campbell Limited Edition Grilled Cheese & Tomato Soup	83	1.7	16.7	0.8	10	0.8	0.4	400	4		120	1	0051000287762
 Campbell's Beef Consommé Soup	21	4.2	0.8	0				633	4	150c 330 428 621	120		0051000010476
@@ -300,11 +300,11 @@ Campa lemon juice	46	0	11.5	0	11.5	0	0	5	4	211 330 331			8904132975453
 Campbell's Campbellscondensed golden mushroom soup	75	1.7	9.2	2.5	0.8	0.8	0.4	635	4	621	120	1	0051000021410
 Campell's Chunky Ghost Pepper Chicken Noodle	54	3.3	7.1	1.5	0.8	0.4	0.4	329	4	270 322 627 631	240		0051000287410
 Campbell's Soup beef vegetable & barley	83	3.3	15	0.8	0.8	1.7	0.4	742	4	150c	120	1	0051000011114
-Campbell's HOME STYLE italian-style wedding spinach & meatballs in chicken broth	51	2.8	5.2	1.3	0.9	0.7	0.5	301	4		458		0051000287953
+Campbell's HOME STYLE italian-style wedding spinach & meatballs in chicken broth	51	2.8	5.2	1.3	0.9	0.7	0.5	301	4		458		0051000287953	can:458
 Campbell’s White Cheddar Cheese Soup	80	2	10	3.5	2	0	1.5	790	-		120	1	0051000292612
 Delhaiz Boeren Campagne Bruin Brood	253	12	52.3	0.3		9.3	0.3	767	-				5400117622211
-El camino real bakery organic ultra raisin bread	292	6.9	59.7	3.5	22.2	2.8	0.7	208	4		72		0731216104601
-Camellia Brand Large Limas	333	21.6	62.7	2	7.8	6.9	0	0	-		188		0071054000049
+El camino real bakery organic ultra raisin bread	292	6.9	59.7	3.5	22.2	2.8	0.7	208	4		72		0731216104601	slice:72
+Camellia Brand Large Limas	333	21.6	62.7	2	7.8	6.9	0	0	-		188		0071054000049	cup cooked:188
 Campbell's condensed soup minestrone	83	3.3	15	1.2	3.3	2.5	0.4	542	4	150c 340 621	120	1	0051000246516
 Campbellscondensed vegetable soup	75	2.5	15.8	0.4	4.2	1.7	0	754	4	160c 415 620 621 627 631	120	1	0051000010216
 La campagna Pesto Rosso	287	4.9	6.7	26	5.5		3.6	865	-		100		5712873838752
@@ -321,7 +321,7 @@ Organic Pâté de campagne	446	10.7	0	42.9	0		16.1	750	-				0045885901004
 Zee Zees Campfire S'mores Soft Baked Bar	405	5.4	64.9	13.5	24.3	2.7	4.1	365	-		37		0854114007581
 Campbell's Spaghettios with Franks	93	3.8	12.3	3	4.2	1.3	0.8	253605	-		237	1	0051000232847
 Campbells 3.25	108	4.6	20	0.8	6.2	4.6	0	369	4		130		0051000029584
-Campbell V8 - Spicy	19	0.6	3.8	0	2.6		0	269	-		156	1	0063211290233
+Campbell V8 - Spicy	19	0.6	3.8	0	2.6		0	269	-		156	1	0063211290233	canette:156
 Campbell's Banza Chickpea Pasta & Chicken	50	2.5	6.7	1.7	0.8	0.8	0.4	658	-		120		0051000288585
 Campbell's Yellow Curry Sauce	100	1.7	11.7	5				667	-		60	1	0051000295071
 Campofrío Finissimas Pechuga De Pollo Cocida	106	22	0.4	1.8	0.4		0.6	747	-				8410320416115
@@ -339,38 +339,38 @@ Laita Le Camembert	287	19	1	23	0.2		16	640	3				3184030003570
 Campbell's Chunky Beef & Veg	49	2.8	7	0.8	1.5	1.3	0.2	288	4	1442 451 508	250		9300644700702
 Campbells Camp Real Stock Beef 500ml	20	2.6	1.8	0.1	1.5	1.8	0.1	1123	4		250	1	9300644143462
 Twinings Pure Camomile	2	0	0	0	0		0	0	1				0070177067762
-F. Whitlock & Sons Killer Beans Smokey Campfire BBQ	81	4.8	16.5	0.4	4	4.4	0.1	336	4	1422 330 412 466 509	210		9300657003425
+F. Whitlock & Sons Killer Beans Smokey Campfire BBQ	81	4.8	16.5	0.4	4	4.4	0.1	336	4	1422 330 412 466 509	210		9300657003425	can:420
 Campbells Shortbread Highland Specialty Shortbread Fingers	488	5.9	66.1	23	20.7		8.3	240	-		100		5010909004523
 Verneuil Camembert	305	19	1	25	0.5		17		-		100		17211116
 Waitrose German Cambozola	434	13.5	0.5	42	0.5		25.4	688	-				5000169663905
-Campbell's CHUNKY Spicy Chicken Noodle Soup	58	3.3	7.7	1.5	1	0.6	0.4	354	4	270 322 627 631	480		0051000281012
+Campbell's CHUNKY Spicy Chicken Noodle Soup	58	3.3	7.7	1.5	1	0.6	0.4	354	4	270 322 627 631	480		0051000281012	can:480
 Campbell's Soup, Vegetarian vegetable	50	1.7	10.8	0	4.2	1.7	0	100	4				0051000273499
 Campbell's Soups Kitchen Classics Beef Barley Soup	39	2.2	3.6	0.5	0.7	1.2	0.2	324	4	150a 330 621	411		0051000274427
 Campbell's Tomato Juice from Concentrate	18	0.6	4.3	0	2.5	0.6	0	289	3		163	1	0051000000071
-Campbell's Chili with Beans	100	5.4	12.2	3.3	2	2.8	1.3	334	4	150c	539		0051000155474
+Campbell's Chili with Beans	100	5.4	12.2	3.3	2	2.8	1.3	334	4	150c	539		0051000155474	can:539
 Camp Chicory & coffee essence	254	1.3	61	0.5	45	1.2	0.1	116	3			1	5060016814003
-Campbell's Creamy Garlic Butter Chicken Oven Sauces	150	1.7	8.3	11.7	1.7	0	7.5	1050	4	322	60		0051000215918
-Campbell's Manhattan clam chowder	46	2.1	6.2	1.2	1.2	0.8	0.2	333	4	363 621	240		0051000005540
-Camposol Blueberries	57	0.7	14.5	0.3	10	2.4	0	1	1		148		7751262002907
+Campbell's Creamy Garlic Butter Chicken Oven Sauces	150	1.7	8.3	11.7	1.7	0	7.5	1050	4	322	60		0051000215918	cup:240
+Campbell's Manhattan clam chowder	46	2.1	6.2	1.2	1.2	0.8	0.2	333	4	363 621	240		0051000005540	cup:240
+Camposol Blueberries	57	0.7	14.5	0.3	10	2.4	0	1	1		148		7751262002907	cup:148
 Campbell's 100% Original Vegetable Juice	18	0.9	3.8	0	2.9	0.9	0	271	3	330		1	0051000153180
 Campbell's Chunky Old Fashioned Vegetable Beef Soup	110	6	16	2	3	3	0.5	884	4	150c 322	240	1	05100200
 Campbell's Condensed Soup Tomato	75	1.7	15	1.2	8.3	0.8	0	100	4	330 340			0051000273482
 Campbell's condensed soup pasta	50	1.7	7.5	1.7	0.8	0	0.4	400	4		120		0051000161505
 Campbell's sauces pot roast	83	0	11.7	4.2	5	0	2.5	967	4	150c	60	1	0051000204721
-Campbells Campbell Beef Stock 1L	8	1	0.7	0.1	0.6	1.1	0.1	449	4		1000		9300644043618
+Campbells Campbell Beef Stock 1L	8	1	0.7	0.1	0.6	1.1	0.1	449	4		1000		9300644043618	carton:1000
 Président Camembert Soft-ripened Cheese	321	14.3	0	32.1	0	0	14.3	429	3		28		0077901004024
 Campbell'S Soup Bean And Ham	66	3.6	10.2	1.2	1.2	2.4	0.4	306	4	250 621	412		0051000227492
 Campbell's Chicken Gumbo Condensed soup	70	2	12	2	2	0.8	0.5	671	4	621	120	1	0051000010810
-Conservas De Cambados Sardinas en aceite de oliva	294	18	0	25	0	0	4.5	640	3		115		8413610701373
+Conservas De Cambados Sardinas en aceite de oliva	294	18	0	25	0	0	4.5	640	3		115		8413610701373	z:115
 Campbell's Cream of Chicken & Mushroom Soup	100	1.7	7.5	6.7	0.8	3.3	1.7	658	4	160a 621	120		0051000015273
-Cambell’s AJ - Home Style Broccoli & Cheddar Soup	96	1.7	6.5	7	1.1	0.8	2.5	420	4	270	355		0051000289520
-Campbell's CHUNKY Sirloin Steak with Hearty Vegetables	51	2.4	7.5	1.1	1.7	0.8	0.4	362	4	150c 322	533		0051000138095
-Campbell's CHUNKY Spicy Chicken Quesadilla Soup	75	3.4	9	2.8	1.3	1.5	0.6	319	4	322 621	533		0051000203991
+Cambell’s AJ - Home Style Broccoli & Cheddar Soup	96	1.7	6.5	7	1.1	0.8	2.5	420	4	270	355		0051000289520	can:355
+Campbell's CHUNKY Sirloin Steak with Hearty Vegetables	51	2.4	7.5	1.1	1.7	0.8	0.4	362	4	150c 322	533		0051000138095	can:533
+Campbell's CHUNKY Spicy Chicken Quesadilla Soup	75	3.4	9	2.8	1.3	1.5	0.6	319	4	322 621	533		0051000203991	can:533
 Campbell's Chunky Sirloin Burger with Country Vegetables Soup	56	2.9	7.5	1.7	1.2	1.2	0.6	329	4	150a 621	240		0051000005564
 La Costeña Ensalada Campesina	61	3	10	1	4	3	0	250					7501017051298
 Aldi Camembert	300	20	3.3	23.3	0		15	467	3				4099100133981
-Aldi Canyon Campfire Black Beans	115	4.6	22.3	1.2	8.5	3.8	0	385	3		130		4069365559017
-Barebell Camo smores	382	29.1	41.8	16.4	3.6	7.3	9.1	400	4	1200 322 422 955 965 967	55		0850075778416
+Aldi Canyon Campfire Black Beans	115	4.6	22.3	1.2	8.5	3.8	0	385	3		130		4069365559017	cup:260
+Barebell Camo smores	382	29.1	41.8	16.4	3.6	7.3	9.1	400	4	1200 322 422 955 965 967	55		0850075778416	bar:55
 Butter chicken sauce Campbell’s	117	1.7	15	5	10	1.7	0.8	650	4	330	60	1	0051000295088
 Camellia Great Northerns	170	11	31	0.5	1	10	0	5			51		0071054000070
 Campbell's Bean with Bacon Healthy Request Condensed Soup	142	6.7	23.3	2.5	4.2	7.5	0.8	347	4	250 270 316 627 631	120	1	0051000253040
@@ -378,9 +378,9 @@ Campbell's Chunky Buffalo-Style Chicken Mac	88	3.3	10	3.8	1.2	0.4	1	329	4	270 33
 Campbell's Condensed Cream Of Mushroom	41	0.8	4.3	2.2	1.4	0.2	0.9	292	4	322	250		9300644126212
 Campbell's Pokemon shaped pasta with chicken in chicken broth	50	2.5	6.7	1.2	0	0	0.4	392	4		120	1	0051000292421
 Campbell's Well yes soup red pepper tomato	45	0.6	7	1.6	5.1	1	0.8	205	4	330	312		0051000246325
-Campbells Home style Mexican Style Street Corn Soup	350	6	36	20	9	4	7	1490	4		100		0051000289513
-Campbells Slow kettle Creamy broccoli cheddar bisque	70	0.9	4.8	5.2	1.1	0.2	1.6	323	4	322	440		0051000213303
-Campo Grande Iberico Chorizo Sausage	250	22	0	18	0	0	7	60	3		112		0850061600349
+Campbells Home style Mexican Style Street Corn Soup	350	6	36	20	9	4	7	1490	4		100		0051000289513	can:100
+Campbells Slow kettle Creamy broccoli cheddar bisque	70	0.9	4.8	5.2	1.1	0.2	1.6	323	4	322	440		0051000213303	container:440
+Campo Grande Iberico Chorizo Sausage	250	22	0	18	0	0	7	60	3		112		0850061600349	link:112
 Lee Bros Cured Pork Pâté de Campagne	268	16.1	5.4	19.6	0	0	6.2	0	4	250 316	56		0086382039265
 Sainsbury's Taste the Difference Pain de Campagne	236	7.8	53.4	1.2	1.3	5.4	0.2	316	4	300	50		01134735
 The Campbell's Campbell's Chunky Pabst Beef, Bacon, & Beer Chili With Beans	58	3	6.8	2.1	1.5	1.5	0.7	160	4			1	0051000294425
@@ -391,59 +391,59 @@ Campbell's French Onion Soup	58	1.7	10	0.8		0.8		650			120		0051000011770
 Campbell's Pace Picante	33	0	6.7	0	3.3	3.3	0	833	4		30	1	0041565000197
 Campbell's gravy chicken	67	0	6.7	4.2	1.7	0	1.7	433	4	100	60	1	0051000025777
 Campbell's soup cream chicken & herbs	108	1.7	7.5	7.5	0.8	0	1.7	658	4	160a 160b 621	120		0051000123275
-El Camino Real Bakery Dulce de Leche Delights	429	7.1	57.1	21.4	21.4	0	12.5	196	4	202 322	28		0731216104069
+El Camino Real Bakery Dulce de Leche Delights	429	7.1	57.1	21.4	21.4	0	12.5	196	4	202 322	28		0731216104069	cookie:28
 El Camino Real Bakery organic COCONUT BITES	500	5	55	30	40	5	25	300	4	202 450 500	20		0731216104380
 Embaré Camponesa Doce de Leite	305	8	53	6.8	49		4	177	4	500	20		7896259412212
 Signature Farms Campari Tomatoes	19	0.9	2.5	0.3	2.5	1.2	0.1	3	1				0021130133284
-Cambells Chunky old fashioned potato ham chowder soup	75	2.9	7.5	3.8	0.4	0.8	0.8	329	4	250 322 415	240		0051000038685
+Cambells Chunky old fashioned potato ham chowder soup	75	2.9	7.5	3.8	0.4	0.8	0.8	329	4	250 322 415	240		0051000038685	can:480
 Campbell's Campbellscondensedhealthy requestcheddar cheese soup	50	0.8	10	0.8	1.7	0	0.4	347	4	270 322 627 631	120	1	0051000195753
 Campbell's Skillet thai curry chicken	117	1.7	13.3	5.8	10	1.7	1.7	700	4	100 322	60	1	0051000219169
 Campbell's Chunky Soup, Beefy Mac, 18.8 Oz Can	65	3.5	9.2	1.5	0.8	0.4	0.6	329	4	270	240		0051000292339
 Campbells Campbell's healthy request soup tomato	75	1.7	15	1.2	9.2	0.8	0	342	4	330 340	120	1	0051000212405
 Harmons Red Bell Pepper Campanelle	351	12.3	71.9	1.8	1.8	3.5	0	2	1		57		0019646049908
-Le saunier de camargue, sea salt	0	0	0	0				37000	3		1		0079462000545
+Le saunier de camargue, sea salt	0	0	0	0				37000	3		1		0079462000545	tsp:4
 Van Camp's Tuna In Oil	258	27.4	0	17.7	0	0	2.4	452	3		62		0048000250254
 Camellia Brand Red Kidneys	333	21.6	60.8	1	0	15.7	0						0071054000216
-Campanini Porcini mushrooms with vialone nano rice	360	8.4	89.2	3.5	1.2	2.9	1.2	1	4	621	83		8000193000797
-Campbell's Bean with bacon condensed soup	133	5.8	21.7	2.5	3.3	6.7	0.8	725	-		120	1	0051000012913
+Campanini Porcini mushrooms with vialone nano rice	360	8.4	89.2	3.5	1.2	2.9	1.2	1	4	621	83		8000193000797	cup:166
+Campbell's Bean with bacon condensed soup	133	5.8	21.7	2.5	3.3	6.7	0.8	725	-		120	1	0051000012913	cup:240
 Campbell's CHUNKY Chicken & Sausage Gumbo	55	2.6	8.1	1.7	1.1	0.9	0.4	321	4	250 407			0051000277220
-Campbell's Pomegranate Blueberry Energy Drink	21	0.3	5	0	4.4	0	0	26	4	330 955	341	1	0051000272942
-Campbell's Slow kettle Style soup tomato basil	175	3.8	20	10	13.8	1.9	5.6	456	4	322 330	160		0051000175472
+Campbell's Pomegranate Blueberry Energy Drink	21	0.3	5	0	4.4	0	0	26	4	330 955	341	1	0051000272942	can:341
+Campbell's Slow kettle Style soup tomato basil	175	3.8	20	10	13.8	1.9	5.6	456	4	322 330	160		0051000175472	cup:160
 Campbells Healthy request harvest tomato with basil soup	46	1.2	9.6	0.2	5	0.8	0	171					0051000195685
-Hank Sauce Camouflage Hot Sauce	0	0	0	0	0		0	2500	4	415	4		0850484005028
-Seattle chocolate Campers' S'Mores	543	5.7	54.3	34.3	48.6	2.9	22.9	100	4	322 341 450	35		0081014110411
+Hank Sauce Camouflage Hot Sauce	0	0	0	0	0		0	2500	4	415	4		0850484005028	tsp:4.4
+Seattle chocolate Campers' S'Mores	543	5.7	54.3	34.3	48.6	2.9	22.9	100	4	322 341 450	35		0081014110411	bar:70
 Whole Foods Market Campfire baked beans	115	5.4	22.3	0.8	9.2		0	246	4				0099482506070
-Camellia Red Kidneys	333	21.6	60.8	1	2	15.7		10			51		0071054000018
+Camellia Red Kidneys	333	21.6	60.8	1	2	15.7		10			51		0071054000018	cup:204
 Campbell's 25% Less Sodium Chicken Noodle Soup	20	1	3	0.5	0	0.3	0.2	216	4	621	120	1	0051000166807
 Campbell's CHUNKY Chili Hot & Spicy With Beans	104	5.8	11.7	3.8	2.1	2.9	1.5	333	4	150c	240	1	0051000155481
-Campbell's Cambells creamy tomato soup	64	1.1	9.6	2.3	5.7	0.9	0.3	195	4	160b 322 330 415	437		0051000164612
+Campbell's Cambells creamy tomato soup	64	1.1	9.6	2.3	5.7	0.9	0.3	195	4	160b 322 330 415	437		0051000164612	container:436.6
 Campbell's Campbellscondensed cream of broccoli soup	75	0.8	7.5	4.2	2.5	0.8	0.8	669	4		120	1	0051000049377
 Campbell's Creamy Tomato	63	1.3	9.5	2.2	6	0.6	0.3	199	4	330	316		0051000149817
-Campbell's Family size cream of chicken	100	1.7	8.3	6.7	0.8	1.7	2.1	737	-		120	1	0051000055002
+Campbell's Family size cream of chicken	100	1.7	8.3	6.7	0.8	1.7	2.1	737	-		120	1	0051000055002	cup:240
 Campbell's Mushroom	33	0	5	1.7	0	0	0	474	4	150c	120	1	0051000025555
-Campbell's Roasted Chicken Noodle Soup	36	3	3.9	0.9	0.7	0.5	0.2	323	4	407 410 415	440		0051000215338
-Campbell's chunky soup vegetable beef	50	3.1	7.5	0.8	1.5	1.2	0.3	185	4	150c	480		0051000167767
+Campbell's Roasted Chicken Noodle Soup	36	3	3.9	0.9	0.7	0.5	0.2	323	4	407 410 415	440		0051000215338	container:440
+Campbell's chunky soup vegetable beef	50	3.1	7.5	0.8	1.5	1.2	0.3	185	4	150c	480		0051000167767	can:480
 Campbell's well yes soup chicken with white wild rice	45	3.3	6.5	0.4	0.8	0.4	0	253	4	407	245		0051000232588
 Campbells Baked potato with steak & cheese soup	83	2.9	8.8	4.2	1.2	0.8	0.8	346	4	270 322 410 415 621	240	1	0051000128423
 Campbells Star wars shaped pasta	65	2.2	12.7	0.2	3.3	1.1	0.1	239	4	160c 330 415	252		0051000233196
 Campbells Steak and potato	110	6	16	2.5	1		0.8	820	4	150c			0051000277305
-Campiverde 4 Berry Mix	44	0.9	11	0.4	6.2	4		0			227		0052525070297
+Campiverde 4 Berry Mix	44	0.9	11	0.4	6.2	4		0			227		0052525070297	cup:227
 Campo Verde Rote Bete	37	1.2	6.6	0.1	6.4			0	-		100		4045178002506
 Campofresco Soursop Nectar	54	0	13.3	0	12.5	0.4	0	6	4	330	240	1	0087328432041
-Jardine Simply natural campfire roasted salsa	31	0	6.2	0	3.1	0	0	328	3		32		0022531506523
+Jardine Simply natural campfire roasted salsa	31	0	6.2	0	3.1	0	0	328	3		32		0022531506523	tbsp:16
 P. Campofresco Pineapple Juice	50	0.4	12.1	0	11.2	0.4	0	17	1		240	1	0087328431242
 Pain campagne	199	6.8	41.8	0.5	0.4	2.8	0.1	512	-		100		0635346802362
 Queso campesino Cotija Cheese	393	25	0	32.1			17.9	1570	-		28		0644404137162
 Tillamook Campfire Peanut Butter Cup Ice Cream	239	3.3	29.3	12	27.2	0	7.6	85	4	412 417 500	92		0072830081368
 Trader Joe's Pain de campagne	228	8.8	47.4	0.9	1.8	5.3	0	544	4		57		00966221
-Van Camp's Chili With Beans	96	3.5	8	5.7	0.5	2.1	1.6	403	4		425		0052000012927
-Van De Camps Shark Bites	203	12.7	17.7	8.9	1.3	1.3	1.3	582	4	450 461 500	79		0019600920748
-Campbell Crème de patate	76	1.7	13.4	2.1	1.7	0.8	0.8	629	4	621	298		0051000016416
+Van Camp's Chili With Beans	96	3.5	8	5.7	0.5	2.1	1.6	403	4		425		0052000012927	can:425
+Van De Camps Shark Bites	203	12.7	17.7	8.9	1.3	1.3	1.3	582	4	450 461 500	79		0019600920748	fish stick:26.3
+Campbell Crème de patate	76	1.7	13.4	2.1	1.7	0.8	0.8	629	4	621	298		0051000016416	can:298
 Campbell's Campbells condensed beefy mushroom soup	42	2.5	5	1.7	0.8	0	0.8	754	4	150c 621	120	1	0051000017673
 Campbell's Campbells condensed split pea with ham soup	142	8.3	23.3	1.7	2.5	2.5	0.8	669	4	250 316	120	1	0051000014672
-Campbell's Chunky Chili with Beans	100	5.8	12.5	2.9	2.1	2.9	1.2	368	4	150c	468		0051000233394
-Campbell's Condensed soups 98% fat free cream of celery	48	0.8	7.2	2	0.8	0.8	0.4	520	4	322 621	125		0051000115522
-Campbell's Slow kettle baked potato soup	96	1.4	7	6.8	0.7	0.7	2.5	323	4	339	440		0051000213310
+Campbell's Chunky Chili with Beans	100	5.8	12.5	2.9	2.1	2.9	1.2	368	4	150c	468		0051000233394	can:468
+Campbell's Condensed soups 98% fat free cream of celery	48	0.8	7.2	2	0.8	0.8	0.4	520	4	322 621	125		0051000115522	cup:250
+Campbell's Slow kettle baked potato soup	96	1.4	7	6.8	0.7	0.7	2.5	323	4	339	440		0051000213310	container:440
 Campbell's chunky soup chicken vegetable	38	2.3	6.5	0.4	1.1	0.9	0.1	167	4	270 407 627 631	527		0051000195708
 Campbell's condensed soup free family size cream of mushroom	42	0.8	6.7	1.7	0	0.8	0.8	635	4	322 621 627 631	120	1	0051000212443
 Campbell's soup chicken & pasta	50	2.5	6.7	1.7	0.8	0.8	0.4	342	4	627 631	120	1	0051000058973
@@ -451,53 +451,53 @@ Campbell's soup chicken & rice	67	1.7	10.8	1.7	0	0.8	0.4	342	4	270 322 627 631	1
 Campbell's soup cream onion	100	0.8	10	5.8	1.7	0.8	0.8	658	4	621	120	1	0051000016171
 Campbells Campbell& condensed broccoli cheese soup	75	1.7	8.3	4.2	1.7	0.8	0.8	725	4	270 621	120		0051000013477
 Campbells Chicken won ton condensed soup	42	2.5	6.7	0.8	0.8	0	0.8	737	4	621	120	1	0051000025883
-Campbells Chunky chili hot & spicy	82	4.6	9.1	3	0.4	2.2	1.1	260	4	150a	539		0051000159052
+Campbells Chunky chili hot & spicy	82	4.6	9.1	3	0.4	2.2	1.1	260	4	150a	539		0051000159052	can:539
 Campbell’s Heart Healthy + Cream Of Chicken	58	1.7	7.5	1.7	0	0.8	0.8	347	4	100 627 631	120	1	0051000212412
 Campicarn Preparado Carne Picada Bovino	182	17	2	11	0.5	0.1	6.1	320	-				22052551
-Campofrio Food Group America Jamon Serrano	214	32.1	0	8.9	0	0	3.6	1286	3	250	28		0017869727771
-Van Camp's Beanee Weenee Baked Flavor	132	5.5	21.4	3.6	9.1	4.1	1.1	393	4	150c 250 316 500	220		0052000312508
+Campofrio Food Group America Jamon Serrano	214	32.1	0	8.9	0	0	3.6	1286	3	250	28		0017869727771	slice:14
+Van Camp's Beanee Weenee Baked Flavor	132	5.5	21.4	3.6	9.1	4.1	1.1	393	4	150c 250 316 500	220		0052000312508	can:220
 Campbell's slow kettle soup crab & corn chowder	98	2.9	8.2	6.1	1.6	0.8	1	323	4		245		0051000175489
-Camp 100% Pure Maple Syrup US Grade A Amber Color, Rich Taste	333	0	86.7	0	86.7		0	0	2		60	1	0055526130083
-Campbell's gravy pork	58	0.8	6.7	2.5			0.8	500	4	150c 330 620	60		0051000025562
+Camp 100% Pure Maple Syrup US Grade A Amber Color, Rich Taste	333	0	86.7	0	86.7		0	0	2		60	1	0055526130083	cup:240
+Campbell's gravy pork	58	0.8	6.7	2.5			0.8	500	4	150c 330 620	60		0051000025562	cup:240
 Campofrio Group - America Uncured Hard Salami	357	21.4	0	32.1	0	0	10.7	1633	4		28		0017869777226
-Campofrio Natural Issima, Uncured Hard Salami Panino, Smoke	353	20	2.4	29.4	0	0	14.1	424	4	270	85		0017869874468
-Costco Companies Campbell's, kirkland signature, soup, tomato basil bisque	100	0.8	11.7	5.4	8.3	1.7	1.7	271	4	330	240	1	0096619777747
+Campofrio Natural Issima, Uncured Hard Salami Panino, Smoke	353	20	2.4	29.4	0	0	14.1	424	4	270	85		0017869874468	piece:21.2
+Costco Companies Campbell's, kirkland signature, soup, tomato basil bisque	100	0.8	11.7	5.4	8.3	1.7	1.7	271	4	330	240	1	0096619777747	cup:240
 Gartner Studios Charm City Cakes, Duff Goldman, Camouflage Premium Cake Mix	395	4.7	79.1	7	41.9	2.3	2.3	651	4	102 127 129 133 202 211 330 415	43		0634680651247
 Marin French Cheese Petite camembert	357	17.9	3.6	32.1			17.9	571	3		28		0074310300600
-Van camps Hickory baked beans, hickory	104	3.7	20.7	0.4	8.9	3.7	0	393	4	150c	135		0052000021783
+Van camps Hickory baked beans, hickory	104	3.7	20.7	0.4	8.9	3.7	0	393	4	150c	135		0052000021783	cup:270
 Campbell's CHUNKY Beef with country vegetables	43	2.4	6.9	0.6	1.3	1.1	0.2	166	4				0051000277237
-Campbell's Chunky Classic Chicken Noodle Soup	52	3.3	5.7	1.3	0.7	0.4	0.3	323			458		0051000277213
+Campbell's Chunky Classic Chicken Noodle Soup	52	3.3	5.7	1.3	0.7	0.4	0.3	323			458		0051000277213	can:458
 Campbells Garden Vegetable With Pasta	37	1.3	7.4	0.2	2		0	262	4	410 415			0051000277008
 Campbells Low sodium vegetable juice	18	0.9	3.8	0	2.9		0	59	4				0051000171009
-Campbell's Home Style Harvest Tomato With Basil	54	1.3	11	0.5	7.8	0.9	0.3	279	4	330	463		0051000288004
+Campbell's Home Style Harvest Tomato With Basil	54	1.3	11	0.5	7.8	0.9	0.3	279	4	330	463		0051000288004	can:463
 Campbell's sauces cheese chicken quesadilla	106	5.5	15.7	3.5	1.6	1.6	2	349	4	270 331	255		0051000219190
 Campbells Classic Tomato Soup	62	1.4	13	0.7	5.8	1	0	337	4	101			0051000280466
-Campoverde Chia Fiber Supremacy	55	2.2	14.1	2.6	7	4.4	0.2	15			227		0052525404290
+Campoverde Chia Fiber Supremacy	55	2.2	14.1	2.6	7	4.4	0.2	15			227		0052525404290	cup:227
 Campoverde Magic sensation	57	0.9	15	0.2	10.6	1.4	0	0			140		0052525402708
-Del Campo Frozen Green Peas	80	5	14	0	5	6	0	70	-		100		7751227002041
-El Camino Real Bakery Cinnamon tolls	396	7.5	67.9	11.3	28.3	1.9	5.7	396	-		53		0731216105127
-Flour + Water Organic Campanelle	364	12.7	74.5	1.8	3.6	3.6	0	0	-		55		0860008180230
+Del Campo Frozen Green Peas	80	5	14	0	5	6	0	70	-		100		7751227002041	cup:100
+El Camino Real Bakery Cinnamon tolls	396	7.5	67.9	11.3	28.3	1.9	5.7	396	-		53		0731216105127	roll:26.5
+Flour + Water Organic Campanelle	364	12.7	74.5	1.8	3.6	3.6	0	0	-		55		0860008180230	cup:73.3
 Grand Central Bakery Campagnolo	268	8.9	53.6	1.8	3.6	5.4	0	446	-				0733163001712
 Imported Soft Ripened Cheese Camembert Buttery & Creamy	300	16.7	6.7	23.3	0	0	15	433	-				15511140
 Industrias Cárnicas Villar Jamon de cebo de campo iberico	349	32.2	0	24.4	0	0	8.9	0	-				8421906077583
 Jell-O Play camping smores creations gelatin dessert kit	385	2.6	84.6	3.8	56.4	2.6	0	1205	4	450 471	39		0043000068793
 Milsani Camamber	280	20	0.6	22	0		14.7	1500	-				4088500715613
-Nissin Campfire S'mores Cup Noodles Ramen	460	8.1	70.1	16.1	10.3	1.1	6.9	920	4	133 319 322 330 339 412 428 452 500 627 631 955	87		0070662409060
+Nissin Campfire S'mores Cup Noodles Ramen	460	8.1	70.1	16.1	10.3	1.1	6.9	920	4	133 319 322 330 339 412 428 452 500 627 631 955	87		0070662409060	package:87
 Tomás Pérez Huevos camperos	149	12.5	0.5	11.1	0.5		3.1		-				8437001373024
-Campbell's Chicken Ala King	87	4	5.4	5.4	0.3	0.7	1	443	4	322	298		0051000024022
-Campbell's Spaghettios Meatballs A to Z's	86	4.6	12.9	2.9	3.8	1.2	1	250	4	330	442		0051000233172
+Campbell's Chicken Ala King	87	4	5.4	5.4	0.3	0.7	1	443	4	322	298		0051000024022	can:298
+Campbell's Spaghettios Meatballs A to Z's	86	4.6	12.9	2.9	3.8	1.2	1	250	4	330	442		0051000233172	can:442.3
 Campbell's condensed soup chicken & pasta	30	1.4	4.4	0.8	0.2	0.2	0.2	363	4	621	435		0051000180643
 Campbell's condensed soup vegetable beef	75	4.2	11.7	0.8	1.7	1.7	0	742	4	150c 330 621	120	1	0051000224736
 Campbell's pasta spaghettios	67	2.4	13.1	0.4	4.8	1.2	0.2	238	4	160c 330	252		0051000212245
 Campbell's soup pasta	50	2.5	6.7	1.7	0	0	0.4	400	4		120	1	0051000186485
 Campbells Well yes minestrone	44	1.8	7	0.8	1.8	2	0.2	262	4	410 415	458		0051000276872
-Earl Campbell’s Hot And Cheddar Link	329	12.7	7.6	27.8	2.5	2.5	10.1	1060	-		79		0742955021142
+Earl Campbell’s Hot And Cheddar Link	329	12.7	7.6	27.8	2.5	2.5	10.1	1060	-		79		0742955021142	link:79
 La Campagna Spaghetti Durumhvedemel	361	14	71	1.5	2.2	2.5	0.3	0	-		500		5712875966132
 Ruby jewel Campfire S’mores cookie Ice cream Sandwich	294	17.6	24.1	14.1	3.5	6.5	1.2	259	-		170		0856014001546
 Alpenhain Baked Camembert	287	12	21	17	11		7.4	551	-				4003751012052
-Bronze die artisan pasta, campanelle	357	12.5	75	1.8	1.8	1.8	0	9	1		56		0011225004353
-Campbell's Chicken Soup	63	4.4	8.5	1.3	1.3	1.5	0.2	240	4	100 330	458		0051000296641
-Campbell's Chunky Creamy Chicken Cajun Style Alfredo with Andouille Sausage	92	2.8	6.2	6.2	0.2	0.6	1.7	319	4	270	533		0051000288110
+Bronze die artisan pasta, campanelle	357	12.5	75	1.8	1.8	1.8	0	9	1		56		0011225004353	cup:56
+Campbell's Chicken Soup	63	4.4	8.5	1.3	1.3	1.5	0.2	240	4	100 330	458		0051000296641	can:458
+Campbell's Chunky Creamy Chicken Cajun Style Alfredo with Andouille Sausage	92	2.8	6.2	6.2	0.2	0.6	1.7	319	4	270	533		0051000288110	can:533
 Campbell's condensed soup chicken & rice	67	1.7	10.8	1.7	0	0	0.4	658	4	322 621	120	1	0051000212313
 Campbell's condensed soup cream bacon	108	2.5	6.7	7.5	0	0	1.7	625	4	250 316	120	1	0051000253002
 Campbell's gravy sausage	100	1.7	5	7.5	1.7	0	2.5	417	4	160b 322 415	60	1	0051000224446
@@ -505,27 +505,27 @@ Campbell's homestyle soup chicken pasta	40	2.4	5.4	1	0	0.3	0.3	269	4	621	298		00
 Campbell's homestyle soup clam chowder	71	2.1	6.2	4.2	0.4	0.8	0.6	371	4	322 363 621 627 631	240	1	0051000032348
 Campbell's slow kettle soup black bean	78	3.7	13.9	0.6	1.6	3.7	0	282	3		245		0051000234032
 Campbell's soup cream of asparagus	83	1.7	6.7	5.8	1.7	0.8	1.7	725	4	621	120	1	0051000059376
-Joseph Campione Authentic hearth baked garlic bread	316	8.8	43.9	12.3	1.8	1.8	2.6	491	4	211 270 322 330 412 471	57		0076845250016
+Joseph Campione Authentic hearth baked garlic bread	316	8.8	43.9	12.3	1.8	1.8	2.6	491	4	211 270 322 330 412 471	57		0076845250016	loaf:456
 La Campagna Lasagne Plader	346	13	65	2.3	2.9	6.7	0.5	0	-				5712874019228
-Mrs. campbell's, chow chow, home-style southern relish	62	0	18.8	0	12.5			125	4	270 330 415	16		0073209000072
+Mrs. campbell's, chow chow, home-style southern relish	62	0	18.8	0	12.5			125	4	270 330 415	16		0073209000072	tbsp:16
 Oliméga Huile caméline	800	0	0	90	0	0	10	0	2		10	1	0628055067290
-Campbell's Chunky Bowls Loaded Potato Seasoned with Bacon	79	2.3	7.4	4.4	0.5	0.7	1.6	254	-		432		0051000286314
+Campbell's Chunky Bowls Loaded Potato Seasoned with Bacon	79	2.3	7.4	4.4	0.5	0.7	1.6	254	-		432		0051000286314	container:432.3
 Campbell's Classic low sodium ready to serve vegetable soup	34	1	6.8	0.5	2.4		0	51	-				0051000006035
 Campbell's Well Yes! Well yes! Roasted chicken vegetable	37	2.8	5.6	0.4	0.9	0.9	0	261	-		463		0051000251237
 La Campagnola Mermelada Ciruela	275	0	70	0	55	0	0		-		20		7793360131424
 Sunset Organic Campari	19	0.9	2.5	0.3	2.5	1.2	0.1	3					0057836020771
 Bonjour Campagne Petits pois	82	5.1	11	0.8	3.6		0.2	256	-				3700225130762
 Camellia Brand Black Beans	333	21.6	62.7	1	2	15.7	0		-				0071054000131
-Camp Master's Purple Popcorn	367	10	70	5	0	13.3		0	-		30		0075201008421
+Camp Master's Purple Popcorn	367	10	70	5	0	13.3		0	-		30		0075201008421	tbsp:15
 Campbell's Chili Mac	200	9	26	7	7	4	2.5	316	-		240	1	05109821
 Campbell's Chunky Chili Mac	82	3.7	10.6	2.8	2.8	1.7	1	322	-				0051000277190
 Campbell's Garlic Honey Mustard	117	1.7	13.3	6.7	8.3	1.7	2.5	867	-				0051000285287
 Campbell's Garlic Parmesan With Herbs Condensed Soup	58	0.8	8.3	2.5	1.7	0	0.8	658	-		120	1	0051000292605
 Campbell's Smothered Chicken Sauce	83	1.7	5	5.8				650	-		60		0051000296955
 Campbell's Spicy Chicken Noodle	50	2.5	6.7	1.7	0	0	0.4	658	-		120	1	0051000290137
-Campbell's Spicy Sirloin Burger Chunky Soup	69	4	7.3	2.7	1.2	1	1	358	-		480	1	0051000284198
+Campbell's Spicy Sirloin Burger Chunky Soup	69	4	7.3	2.7	1.2	1	1	358	-		480	1	0051000284198	can:480
 Campbell's Well Yes Southwest Style Chicken Tortilla Soup	54	2.8	8.6	0.9	0.6	1.3	0.2	261	-		463		0051000251534
-Campbells Homestyle Cheese Tortellini with Italian Sausage Soup	48	1.9	6.9	1.3	1.9	0.9	0.6	322	-		463		0051000291813
+Campbells Homestyle Cheese Tortellini with Italian Sausage Soup	48	1.9	6.9	1.3	1.9	0.9	0.6	322	-		463		0051000291813	can:463
 Campbells V8 Spicy Hot	375	12.5	75	0	62.5	12.5	0	5500	-				0051000269232
 Campbell’s Spicy tomato soup	41	0.3	9.2	0.2	5.4	0.6	0	199	-		316		0051000290526
 Campfire	321	3.6	78.6	0	60.7		0	54	-				0054300233576
@@ -537,19 +537,19 @@ Nabisco Cameo Creme Sandwich Cookies	463	5.6	72.2	18.5	37	5.6	8.3	315	-				76222
 Van Camp's Tuna	186	23.9	0	8.8	0		1.3	442	-				0048000250155
 Camel Natural Wholesome Nut Mix POWER BOUNCE	628	18.1	19.6	53	12.9	1.3	9.7	0	-				8888112071031
 Campbell's CHUNKY Hearty Italian-Style Wedding With Meatballs And Spinach	50	2.9	7.1	1.2	1.7	0.8	0.4	171	-		240	1	0051000195739
-Campbell's Campbells chunky split pea & ham soup	65	4.3	9.8	0.9	1.5	1.5	0.3	167	-		539		0051000233448
-Campbell’s Chunky Bowls Spicy Chicken and Sausage Gumbo	46	2.8	6	1.2	1.2	0.5	0.3	255	-		432		0051000289711
+Campbell's Campbells chunky split pea & ham soup	65	4.3	9.8	0.9	1.5	1.5	0.3	167	-		539		0051000233448	container:539
+Campbell’s Chunky Bowls Spicy Chicken and Sausage Gumbo	46	2.8	6	1.2	1.2	0.5	0.3	255	-		432		0051000289711	container:432
 Del Campo Semillas De Chia Negra	500	17.9	42.9	32.1	0	32.1	3.6	143	-		28		7751227002874
 La sauvagine Camembert	387	16.1	1	35.5	0	0	22.6	516	-		31		0069143413481
-Windswt Farms Cameo Cherry Tomatos On The Vine	35	1	7	0.4	4	2			-		100		0674526009924
+Windswt Farms Cameo Cherry Tomatos On The Vine	35	1	7	0.4	4	2			-		100		0674526009924	tomatoe:12.5
 Campbell's Creamy Lemon Garlic Sauce	100	1.7	8.3	5.8	1.7	0	1.7	650	-		60	1	0051000296597
 Campo largo Cereali e quinoa	353	10	67	3.8	0.9	4.8	0.8		-		80		10538730
-Campoverde Mango	59	0	15.3	0	11.8	1.2	0	12	-		85		0052525405525
+Campoverde Mango	59	0	15.3	0	11.8	1.2	0	12	-		85		0052525405525	z:85
 Marks & Spencers Campfire Mayo	551	1.4	9.9	56.2	5.5		4.4		-		100	1	29494033
-Mrs. campbell's, chow chow, home-style southern relish, hot	94	0	18.8	0	12.5			125	4	160c 270 330 415	16		0073209000058
-Nuovo Pasta Campania Tortellini Pasta Salad Kit	400	9.3	21.3	31.3	0.7	2	5.3	460	-		150		0008003928055
-Rolling Camel California Medjool Dates	271	2.1	75	0	66.7	6.2	0	0	-		48		0860005751129
-Tutta bella Campania pizza	178	8.9	25.5	4.5	1.3	1.3	1.9	529	-		157		0850009885609
+Mrs. campbell's, chow chow, home-style southern relish, hot	94	0	18.8	0	12.5			125	4	160c 270 330 415	16		0073209000058	tbsp:16
+Nuovo Pasta Campania Tortellini Pasta Salad Kit	400	9.3	21.3	31.3	0.7	2	5.3	460	-		150		0008003928055	cup:150
+Rolling Camel California Medjool Dates	271	2.1	75	0	66.7	6.2	0	0	-		48		0860005751129	date:24
+Tutta bella Campania pizza	178	8.9	25.5	4.5	1.3	1.3	1.9	529	-		157		0850009885609	pizza:628
 Verde Campo Natural Integral	76	4.3	4.9	4.3	4.9		2.9	41	-		200		7898205925586
 Whole Foods Market Organic Lemonade, Cold-Pressed Made With Real Came Sugar	33	0	8.8	0	8.8	0	0	0	-		240	1	0099482530457
 Cameo	481	3.7	74.1	16.7	33.3	0	5.6	315	-				7622210808349
@@ -577,7 +577,7 @@ Campbell's Country Ladle - Butternut Pumpkin	42	1.4	6.6	0.9	3.4	1.1	0.4	270	4		2
 Cadbury Laduma Lunch Bar Camury	502	6.4	60.5	25.5	46.5	2	13	396	4	104 110 122 142 223 322 330 334 422 471 476 500	48		6001065034027
 Cambrook Dry Roasted Peanuts	575	23.7	9.1	49.5	4.4	6.3	8.9	680	4	160c 414	45		5060310130649
 Indigo + Camerises congelées	60	1	14	0.3	8	3	0.1	0			100		0627843475224
-Campbell’s Chunky Irish Stew Style	49	2	7.4	1	1.5	1	0.3	285	4	451 635	250		9300644700009
+Campbell’s Chunky Irish Stew Style	49	2	7.4	1	1.5	1	0.3	285	4	451 635	250		9300644700009	can:500
 Campbell's Country Ladle Minestrone	51	2.1	6.3	0.2	2.1	1.6	0	280	3	392 509			9300644123532
 What's cooking? Breaded camembert with cranberry dip	278	8.7	28.3	14	7.5	2.1	5.6	318	4	330 407 440	125		20197438
 Azores Cambridge Bakery Portuguese Dinner Rolls	280	10	54	2	2	2	0.4	528	4		50		0622810120220
@@ -590,7 +590,7 @@ Camino Unsweetened Baking Chocolate	647	11.8	23.5	58.8	11.8	11.8	35.3	18	3		17		
 Camp 100% Pure Maple Syrup	367	0	90	0	88.3	0	0	0	2		60	1	0055526130014
 Campbell's Cream of Tomato Soup	116	1.2	11.5	6.9	8.1	1.9	0.7	358	4	330	147		0063211197587
 Sainsbury's Camomile Infusion	1	0.1	0.2	0	0		0	0	1				00215466
-Campbell's Chunky Roast Chicken & Vegetable	48	2.2	7	1	1.8	0.9	0.4	288	4	1442 160a 392 451 508 635	250		9300644700740
+Campbell's Chunky Roast Chicken & Vegetable	48	2.2	7	1	1.8	0.9	0.4	288	4	1442 160a 392 451 508 635	250		9300644700740	can:500
 Campbell's Potato And Leek	62	1.5	7.8	2.6	4	0.8	0.5	254	4				9300644235716
 Campo Viejo Rioja tempranillo	73	0.7	15.7	0.2	15.5	0.9	0.1	2	3			1	8410302106300
 Campbell's Chicken With Mini Pasta Soup at Hand	25	1.1	3.5	0.5	0.7	0.7	0.2	299	4	160a 410 415	284	1	0063211149821
@@ -598,10 +598,10 @@ Campbell's Creamy chicken	52	1.9	5.4	2.3	0.7	0.9	0.5	290	4	160a 451 508 635	250	
 Campbells Chicken Bone Broth	18	4	0.3	0.1	0.3		0	112	4		250	1	9300644704809
 Kraft Vinaigrettes Campagne	333	0.6	6	40	6	4	3	0	4	200 338 385 415 435		1	0068100046151
 The Cambridge Confectionary Milk Chocolate Mini Bar With Mini Beans	546	6.5	55.5	32.7	53.5		19.6	108	4	322 414 901 903	38		5060641553759
-Campbell's Cont Real stock beef 250ml	8	1	0.7	0	0.6		0	449	4		250	1	9300644703161
+Campbell's Cont Real stock beef 250ml	8	1	0.7	0	0.6		0	449	4		250	1	9300644703161	carton:250
 Campbell's Garden Vegetables Minestrone	40	1.6	8.8	0	3.6	1.2	0	260			250	1	0063211284102
 Campbell’s Real Stock Vegetable	8	0	1.9	0	1.8		0	540	4		250		9300644043458
-Griffin's Griffins Cameo Cremes Creme Filled Original	497	6.7	70	20	30		13.3	1000	4	110 307b 322 450 471 500	16		9400553008330
+Griffin's Griffins Cameo Cremes Creme Filled Original	497	6.7	70	20	30		13.3	1000	4	110 307b 322 450 471 500	16		9400553008330	biscuit:16
 Want-Want Toddler Mum-Mum Galletas de Arroz Orgánicas Camote y Granada	390	5.6	89.4	0.8	19.5	0.6	0.3	285	4	330 428	5		0686352600541
 Campbell's Chunky ravioli, beef & tomato	73	2.9	10.3	2	3	1.1	0.8	268	4	1442 365	250		9300644705325
 Campbell's Condensed Cream of Asparagus	47	0.9	5.3	2.4	2.6	0.2	1.1	292	4	160a	250		9300644120210
@@ -616,7 +616,7 @@ Campbell's Vegetable Beef	56	2.4	10.4	1.2	1.6	1.6	0.3	392	4				0063211012316
 Marks & Spencer Coarse pate de campagne	174	12.8	8.3	9.8	1.5	0.5	3.6		-				29012978
 Campbell’s Chunky seafood chowder	240	5	21	15	3		3	260				1	0063211138498
 Campbell's Chunky Creamy Veg Soup	61	2	7.3	2.3	1.5	1.8	0.4	242	-		250		9300644706896
-Viandes Biologiques De Charlevoix Pate De Campagne	345	14.5	1.8	30.9	1.8	0	10.9	745	-		55		0880446000020
+Viandes Biologiques De Charlevoix Pate De Campagne	345	14.5	1.8	30.9	1.8	0	10.9	745	-		55		0880446000020	thbsp:13.8
 Camimo Orange Dark Chocolate	550	7.5	50	40	35	15	25	0	-		40		0752612100240
 Campbell's Broccoli cheese	72	1.2	4	5.6	0.4		1.6	260	-			1	0063211278804
 Campbell's Carrot Ginger Sipping Soup	43	0.7	9.2	0.5	4.9		0.5	193	-			1	0063211276572
@@ -626,9 +626,9 @@ Campbells Soupe a boire	170	3	34	2.5	17		1.5	590		330			0063211276565
 Castello Cambert cheese	300	20	0	23.3	0	0	15	600					0060466965978
 Castello Camembert	300	20	0	23.3	0	0	15	600	-				17197571
 Compliments Camembert cheese	300	20	3.3	23.3	0		16.7	667	-				0068820114451
-Conservas De cambados Mackeral	236	27.3	0	14.5	0	0	2.7	527	-		55		8436015208810
-Huer Camp Candy	350	5	80	0	57.5			75	4	202 270 296 330 428 901 903 904	40		0771047598200
-Kicking Horse Coffee Happy Camper Organic Ground Coffee Medium Roast	29	7.1	0	0				143	-		14		0629070900333
+Conservas De cambados Mackeral	236	27.3	0	14.5	0	0	2.7	527	-		55		8436015208810	cup:55
+Huer Camp Candy	350	5	80	0	57.5			75	4	202 270 296 330 428 901 903 904	40		0771047598200	piece:5
+Kicking Horse Coffee Happy Camper Organic Ground Coffee Medium Roast	29	7.1	0	0				143	-		14		0629070900333	tbsp:7
 Kraft Vinaigrette Campagne	333	0.7	6.7	40	6.7		3.3	767	-				0068100896602
 Pastificio dei Campi Pasta	353	14.1	72.9	1.2	2.4		0	0	-				8033986623026
 Petit Camembert	291	21	0.5	23	0.5		15	640	-				3252950009849
@@ -640,11 +640,11 @@ Western Family Happy Camper Lemon Lime	45	0	12.1	0	12.1		0		4	212 330			00626393
 Campo Sur Extra Virgin Olive Oil	800	0	0	93.3	0	0	13.3	2			15	1	0628011571779
 Foothills Creamery Campfire S’mores Ice Cream	112	2.7	12.8	5.3	10.6	0	3.7	21	-		188	1	0067408140219
 Kawartha Dairy Campfire S’mores	144	1.6	13.8	9	10.6	0.5	5.9	43	-		188	1	0062229089273
-Banded Peak Dry Camp Pale Ale	13	0	2.8	0	0.8			1	-		355	1	0836902000356
-Barebells Camp S'mores	400	29.1	41.8	16.4	3.6	7.3	9.1	364	-		55		0850075778607
-Camellia O Canada	353	12.9	71.8	1.8	1.2	3.5	0.4	4	-		85		0064200130745
+Banded Peak Dry Camp Pale Ale	13	0	2.8	0	0.8			1	-		355	1	0836902000356	can:355
+Barebells Camp S'mores	400	29.1	41.8	16.4	3.6	7.3	9.1	364	-		55		0850075778607	bar:55
+Camellia O Canada	353	12.9	71.8	1.8	1.2	3.5	0.4	4	-		85		0064200130745	portion uncooked:85
 Camenvert	380	2.9	8.2	38.8	0.6	1.8	10.6	800	-				5060922350046
-Camino Hazelnut & Salted Caramel	575	5	50	42.5	37.5	5	25	75	-		40		0752612100813
+Camino Hazelnut & Salted Caramel	575	5	50	42.5	37.5	5	25	75	-		40		0752612100813	square:3.3
 Campbell's 30% Chicken Broth	4	0.4	0.4	0	0.4		0	252	-				6902265804031
 Campbell's Beef with vegetables and barley soup	64	2.4	10.4	1.6	0.8	1.6	0.8	384	-				0063211909999
 Campbell's Bouillon Riche et Onctueux	32	1.2	6.8	0.2	0.8	0	0	240	-				0063211280548
@@ -658,7 +658,7 @@ Campbell's Crème de brocoli	72	1.6	8	3.6	1.6	0.8	0.8	560	-				0063211049374
 Campbell's Crème de champignons	47	0.5	3.3	3.3	0.5	0.5	0.7	382	-				0063211004458
 Campbell's Heart Vegetable Beef Soup	44	2	7.6	0.6	1.2	1.2	0.2	328	-		250	1	0063211284157
 Campbell's Hearty Noodles: Savoury Beef Flavour	364	12.7	72.7	0.9	3.6	1.8	0.4	1727	-				0063211176780
-Campbell's Hot And Spicy Chunky Chili	94	6.1	10.8	2.8	2.1	2.4	1.1	264	-		425		0063211144888
+Campbell's Hot And Spicy Chunky Chili	94	6.1	10.8	2.8	2.1	2.4	1.1	264	-		425		0063211144888	can:425
 Campbell's Organic Chick Peas	56	1.6	9.6	1.6	2.4	3.5	0.4	512	-		86		0061148171151
 Campbell's Roasted Red Bell Peppers & Tomato Condensed Soup	80	1.6	16.8	0.8	11.2	1.6	0.4	608	-		125	1	0063211232103
 Campbell's Sardines	217	25	0	13.3	0	0	2.5	233	-				0060897024060
@@ -673,10 +673,10 @@ Campbells Orzo au poulet et au citron	56	2.8	7.2	1.8	1.2	1.2	0.2	192	-				006321
 Campbells Poulet et nouilles classiques	40	2	5.2	1.2	0.8	0.4	0.2	332	-				0063211104134
 Campbells Spaghettios	71	2.4	14.1	0.5	4.7		0.1	252	-				0063211273625
 Campbells Split Pea with Ham	72	4.4	10.4	1.2	2		0.4	244	-				0063211005646
-Campbells Yellow Thai Curry	88	0.8	10.4	4.8	4	0	1.2	632	-		125	1	0632110287707
+Campbells Yellow Thai Curry	88	0.8	10.4	4.8	4	0	1.2	632	-		125	1	0632110287707	cup condensed:250
 Campbell’s Crème de champignon biologique	80	1.6	8	4.8	0.8	0	0.8	648	-				0063211219234
-Campbell’s Homestyle Vegetable	56	1.6	10.4	0.8	4	1.6	0	384	-		125	1	0063211055177
-Campbell’s Yellow Thai Curry Condensed Soup	88	0.8	10.4	4.8	4	0	1.2	632	-		125	1	0063211287707
+Campbell’s Homestyle Vegetable	56	1.6	10.4	0.8	4	1.6	0	384	-		125	1	0063211055177	cup condensed:250
+Campbell’s Yellow Thai Curry Condensed Soup	88	0.8	10.4	4.8	4	0	1.2	632	-		125	1	0063211287707	cup condensed:250
 Campfire chili macaroni	318	14.1	68.2	3.5	7.1	8.2	0	1094	-				0736237001465
 Camrose rice	356	6.7	80	0.7	0	0	0.2	0	-				0066844004208
 Classiques campagnards Burgers de Poulet	211	10	22.2	8.9	0	1.1	1.7	533	-				0066123243106
@@ -692,15 +692,15 @@ Huile de caméline torréfiée	800	0	0	90	0	0	10	0	2				0628055067313
 Intermarché Pain campagnard	270	8.1	54	1.5	2.3	3.9	0.2	520	-		60		2250394047183
 Jus de camerise	52	0.4	12	0	10.8	0	0		-				0627843863489
 Kombucha Bleuet sauvage et camerise	18	0	4.1	0	4.1		0	0	-				0628504710005
-La Pasta Do Camerino Organic Fettuccine	365	15.3	69.4	4.1	3.5	3.5	1.2	41	-		85		0814379020343
+La Pasta Do Camerino Organic Fettuccine	365	15.3	69.4	4.1	3.5	3.5	1.2	41	-		85		0814379020343	package:1103.9
 Limonade pétillante camerise	32	0	8.4	0	8.4	0	0	0	-				0628011511171
 M&M Food Market Poitrine de poulet à la campagnarde	176	14.4	16	5.6	0	0.8	1.2	352	-				0661815005347
-Matsuzawa Mt. Fuji Sweets Camembert Cheese Cake	403	5	56	18	53	3	7	170	-		100		4980655602025
+Matsuzawa Mt. Fuji Sweets Camembert Cheese Cake	403	5	56	18	53	3	7	170	-		100		4980655602025	piece:33
 Organic Traditions Camu camu berry powder	300	6	80	0	0		0	200	-				0627733003209
 Pâté de campagne au cognac	113	5.3	0.7	9.3	0.7	0	3.3	260	-				0628872501045
 Pâté de campagne au poivre noir	345	14.5	5.5	29.1	1.8		10.9	709	-				0029145505164
 Pâtés de campagne	291	12.7	5.5	23.6	3.6		8.2	491	-				0059749966764
-Sobey’s Campfire, Hot BBQ Pork Sausage	240	14	0.7	20		0	6.7	793	-		150		0257900907162
+Sobey’s Campfire, Hot BBQ Pork Sausage	240	14	0.7	20		0	6.7	793	-		150		0257900907162	sausage:150
 Storck Chewy camamels	400	0	80	10	0		8	200	-				0072799328696
 Tarte aux bleuts sauvages et camerisrs	255	2.7	38.2	10.9	20.9	1.8	4.1	100	-				0836261005122
 Terrine de campagne au jambon sec	393	14.9	0.7	36.3	0.3		12.9	480	-				3470120008939
@@ -712,48 +712,48 @@ Vinaigrette et sauce camerises	533	0	20	53.3	20	0	2		-				0841427000026
 Western Family Happy Camper Diet Lemon Lime	0	0	0	0	0				-				0062639343163
 Western Family Happy camper lemon lime soda	45	0	12.3	0	12.3				-				0062639723132
 Première Moisson Petite Miche Campagnarde	267	8	54.7	0.7	0	2.7	0	547	-		75		2060726006999
-Sobeys Campfire BBQ PORK SAUSAGE	240	14	0.7	20			6.7	793	-		150		0253554005650
+Sobeys Campfire BBQ PORK SAUSAGE	240	14	0.7	20			6.7	793	-		150		0253554005650	sausage:150
 Soup Etc! Blazing Campfire Beef Stew	64	4.4	7.2	1.6	0.8	1.2	0.6	148	-		250		0066652802560
 Première Moisson Panini De Campagne Country-Style Panini	221	7.7	53.8	1	1.9	1.9	0	538	-				0029145681479
-Anabar Milk Chocolate Campfire S’mores	426	29.4	45.6	16.2	32.4	2.9	5.1	184	-		68		0793222193444
+Anabar Milk Chocolate Campfire S’mores	426	29.4	45.6	16.2	32.4	2.9	5.1	184	-		68		0793222193444	bar:68
 Antonio Romero Jamon de Cebo de Campo Iberico	384	32	0	28	0	0	8	1800	-		25		8425402795958
 Bonfire Crispy Camamber	330	19	0.5	28	0.5		18	629	-				4000504101773
 Break-a-Way Camp mix	450	12.5	50	25	37.5	5	3.8	38	-		40		0628653001436
 Cabin 5 Living Spicy Campfire Maple Granola	460	12	50	24	10	8	3	30	-		50		0628942751271
 Camellia Seneca Nagashima Green Tea	0	0	0	0					-		250	1	0841453000106
 Camino Organic White Chocolate Chip	600	0	60	40	33.3		26.7	0	-		15		0752612240137
-Camino Original Dark Hot Chocolate	364	12.1	69.7	3	63.6	9.1	1.5	379	-		33		0752612000595
-Camino White Raspberry Crisp	575	7.5	50	37.5	50	0	22.5	100	-		40		0752612100837
+Camino Original Dark Hot Chocolate	364	12.1	69.7	3	63.6	9.1	1.5	379	-		33		0752612000595	tbsp:11
+Camino White Raspberry Crisp	575	7.5	50	37.5	50	0	22.5	100	-		40		0752612100837	square:3.3
 Camp31 Jerk BBQ Sauce	367	3.3	23.3	30	13.3	3.3	5	1633	-		30	1	0697132803281
-Campbell Soup Wicked Thai Style Soup With Chicken	117	3.5	6.6	8.6	1.6	0.4	3.5	362	-		257		0063211268133
+Campbell Soup Wicked Thai Style Soup With Chicken	117	3.5	6.6	8.6	1.6	0.4	3.5	362	-		257		0063211268133	cup:257
 Campbell's Chunky Spicy Chicken Corn Chowder	104	2.8	9.6	6.4	2	1.2	1.2	336	-		250	1	0632110290141
-Campbell's Concentrated Broth	8	1.7	0	0	0	0	0	367	-		60	1	0063211290011
+Campbell's Concentrated Broth	8	1.7	0	0	0	0	0	367	-		60	1	0063211290011	cup conce:240
 Campbell's Spicy Chicken Broth	4	0.4	0.4	0	0.4	0	0	354	-		240		0063211295658
-Campbells Vegetable Soup	72	1.6	15.2	0.8	5.6	1.6	0	600	-		125	1	0632110010213
-Campbell’s Classic Chicken Noodle Soup	40	2	4.8	1.2	0.4	0.4	0.4	332	-		250	1	0063212034164
+Campbells Vegetable Soup	72	1.6	15.2	0.8	5.6	1.6	0	600	-		125	1	0632110010213	cup condensed:250
+Campbell’s Classic Chicken Noodle Soup	40	2	4.8	1.2	0.4	0.4	0.4	332	-		250	1	0063212034164	cup:250
 Campbell’s Crème De Cheddar	120	4	8.8	8	1.6	0	2.8	696	-		125	1	0632110014778
-Campside Mini Marshmallows	333	3.3	76.7	0	60	0	0	33	-		30		0063493015500
-Clover Leaf Cheese Camembert	300	20	3.3	23.3	0	0	15	467	-		30		0064729070164
+Campside Mini Marshmallows	333	3.3	76.7	0	60	0	0	33	-		30		0063493015500	piece:0.5
+Clover Leaf Cheese Camembert	300	20	3.3	23.3	0	0	15	467	-		30		0064729070164	cm cube:10
 Clément Le Gourmand Pâté De Campagne	436	14.5	3.6	41.8	1.8	0	14.5	745	-		55		0628872501052
-Conservas De Cambados Mussels In Galician Sauce	200	16.4	5.5	12.7	1.8	0	5.5	727	-		55		8436015206199
-Daryl's Bars Campfire S'mores Protein Bars	404	35.7	35.7	14.3	7.1	7.1	3.6	125	-		56		0628055751168
-Fazenda Campina Geléia de Mocotó Tradicional	172	0.8	42.5	0	42.5			118	-		40		7898222280125
+Conservas De Cambados Mussels In Galician Sauce	200	16.4	5.5	12.7	1.8	0	5.5	727	-		55		8436015206199	cup:55
+Daryl's Bars Campfire S'mores Protein Bars	404	35.7	35.7	14.3	7.1	7.1	3.6	125	-		56		0628055751168	bar:56
+Fazenda Campina Geléia de Mocotó Tradicional	172	0.8	42.5	0	42.5			118	-		40		7898222280125	fatia:40
 La Pasta di Camerino Caserecci	362	12.5	72.4	1.9		2.5	0.2	4	-		100		8032605060099
-Le Campagnard Fromage en Grains Épices BBQ	367	26.7	3.3	26.7	0	0	16.7	667	-		30		0231766404003
-Les Chants du Fleuve Kombucha Bleuet & Camerise	16	0	3.4	0	3.4				-		355	1	0628504710074
-Meal Prep For You Campfire S'mores Protein Donut	265	14.7	27.5	9.8	11.8	2	5.9	216	-		102		0878441000060
-Monroe Vegan Camembert	400	13.3	20	30	3.3	3.3	5	1067	-		30		0628719002001
-Natural Pastures Comox Camembert	333	20	3.3	26.7	0	0	13.3	533	-		30		0256612011389
-Pasta Di Camerino Fettuccine	365	15.3	69.4	4.1	3.5	3.5	1.2	41	-		85		0814379020350
+Le Campagnard Fromage en Grains Épices BBQ	367	26.7	3.3	26.7	0	0	16.7	667	-		30		0231766404003	cup:120
+Les Chants du Fleuve Kombucha Bleuet & Camerise	16	0	3.4	0	3.4				-		355	1	0628504710074	can:355
+Meal Prep For You Campfire S'mores Protein Donut	265	14.7	27.5	9.8	11.8	2	5.9	216	-		102		0878441000060	donut:102
+Monroe Vegan Camembert	400	13.3	20	30	3.3	3.3	5	1067	-		30		0628719002001	tbsp:15
+Natural Pastures Comox Camembert	333	20	3.3	26.7	0	0	13.3	533	-		30		0256612011389	piece:30
+Pasta Di Camerino Fettuccine	365	15.3	69.4	4.1	3.5	3.5	1.2	41	-		85		0814379020350	emballage:1103.9
 Picos Camperos Artisan Bread Sticks	340	9.5	65	3.5	1.5	3	0	0	-		20		8436530677818
-Plaisirs Gastronomiques Pâté de viande de campagne aux grains de poivre noir	236	14.5	5.5	18.2	0	1.8	6.4	593	-		55		0062379800701
+Plaisirs Gastronomiques Pâté de viande de campagne aux grains de poivre noir	236	14.5	5.5	18.2	0	1.8	6.4	593	-		55		0062379800701	tbsp:18.3
 Premiere Moisson Pain De Campagne (country Style Bread)	260	8	54	0	0	4		540	-		50		0202330907954
-Première Moison Large Country Miche Campagnarde	244	7.8	50	1.1	1.1	2.2	0	533	-		90		0291450009778
+Première Moison Large Country Miche Campagnarde	244	7.8	50	1.1	1.1	2.2	0	533	-		90		0291450009778	tranche:45
 Première Moisson Miche Campagnarde	267	8	54.7	0.7	0	2.7	0	533	-		75		0202600408105
-Purdys Campfire Bar	425	5	60	17.5	47.5	1.2	11.2	131	-		80		6714128125210
-The Happy Camel Spinach And Caramalized Onion White Pita Bread	278	9.3	50	4.6	1.9	1.9	0	407	-		54		0628298000054
+Purdys Campfire Bar	425	5	60	17.5	47.5	1.2	11.2	131	-		80		6714128125210	bar:80
+The Happy Camel Spinach And Caramalized Onion White Pita Bread	278	9.3	50	4.6	1.9	1.9	0	407	-		54		0628298000054	pita:54
 The Happy Camel White Pita Bread	270	9	51.8	3.4	2.3	4.5	0	473	-		44		0628298000023
-The Happy Camel Whole Wheat Pita Bread	267	8.3	51.7	2.5	3.3	6.7	0	450	-		60		0628298001600
+The Happy Camel Whole Wheat Pita Bread	267	8.3	51.7	2.5	3.3	6.7	0	450	-		60		0628298001600	pita:60
 We Love Canada Camper’s Bestie Crunchy & Chewey Blend Of Fruits, Nuts & Seeds	450	12	50	26	37	5	3.5	40	-		100		0848385001799
 Beurre camerises, pommes et érable	267	2	40	6.7	26.7	6.7	3.3	0	-				0628634793138
 Beurre de camerises	267	2	40	6.7	26.7	6.7	3.3	0	-				85272354

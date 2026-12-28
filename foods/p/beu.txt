@@ -3,7 +3,7 @@ Lu Véritable Petit écolier Chocolat noir Pur beurre de cacao	502	5.6	62	25	36	
 Carrefour Palets Bretons Spécialité de Pont-Aven au beurre	529	6.2	60	29	20	1.5	19	440	3	500	17		3245390084422
 Ethiquable Beurre Bio Cacahuète	622	26	13	50	5.8	8.3	6.8	12	1		100		3760091727732
 Natur Creamy Peanut Butter / Beurre D'arachide Crémeux	667	26.7	20	53.3	6.7	6.7	6.7	0			15		0066581001041
-Bonne Maman Madeleine pur beurre	435	5.9	47.3	25	29	1.3	16	338	4	331 500	25		3178530402728
+Bonne Maman Madeleine pur beurre	435	5.9	47.3	25	29	1.3	16	338	4	331 500	25		3178530402728	cake:25
 Lu Véritable Petit Beurre Pocket	440	8	73	12	23	3	7.8	138	4	330 500 503	25		3017760000062
 Whole Earth Beurre de Cacahuètes 99% cacahuètes	595	29	12	46	5.9	8.4	8.6	276	3		100		5013665115571
 Lu Véritable Petit Beurre	440	8	73	12	23	3	7.8	560	4	330 500 503	25		7622210476104
@@ -25,7 +25,7 @@ Jaouda Beurre Frais Pasteurisé	746	0.1	1	82	1		56	0					6111242105331
 Président Beurre Tendre. Caserolă. Unt 82% grăsime	745	0.7	1	82	1	0	57	12	2				3155251205524
 Menguy's Beurre de cacahuètes crunchy	629	25	12	52	8.5	6.7	9.3	292	3				3327272107266
 Natur Beurre D'arachide Croquant	667	26.7	20	53.3	6.7	6.7	6.7	0	1		15		0066581001058
-Lactantia Beurre NON SALÉ	700	1	0	80			50	0			10		0066096123450
+Lactantia Beurre NON SALÉ	700	1	0	80			50	0			10		0066096123450	tsp:5
 Carrefour Bio Organic Petit Beurre Biscuits	441	8	73	12	26	3.3	7.8	440	4	330 500 503	17		3560070439881
 La Mère Poulard Le Sablé pur beurre	501	6.8	70	22	20	4.6	15	104	4		62		3472860001058
 Bonne Maman Galettes pur beurre	513	6	63	26	26	1.4	15	320	3	330 500	28		3045320057294
@@ -34,15 +34,15 @@ Manger Juste Beurre de cacahuète	622	28	11	50	5.5	8.1	9.5	0	1		30		370014622174
 Go Nuts Beurre de cacahuètes Bio	599	26.1	14.8	49.1	5.9	8.6	8.4	8	1				3770008500129
 St Michel Galettes au bon beurre	471	7.4	73	16	26	2.5	10	352	4	330 500 503			3178530413977
 Paysan Breton Beurre Doux	744	0.8	0.6	82	0.6	0	60	20	2		100		3412290015980
-Orville Redenbacher Extra Beurre Popcorn	463	7.3	53.7	25.6	0	8.5	12.2	841	4	160b 306	82		0058807500919
+Orville Redenbacher Extra Beurre Popcorn	463	7.3	53.7	25.6	0	8.5	12.2	841	4	160b 306	82		0058807500919	bag unpopped:82
 Val Nature Barre saveur beurre d'arachide et chocolat noir	486	24.3	37.8	29.7	16.2	13.5	8.1	405	4	322 422	37		0065633437616
 La Boulangère Bio 6 Pains au chocolat Bio pur beurre 270g	411	8	46	21	14	3.2	14	356	4	322	45		3284230004282
-Papadopoulos Petit-Beurre Biscuits	464	7.1	71.4	14.3	17.9	0	7.1	429	4	322 450 500 503	28		0084673540575
+Papadopoulos Petit-Beurre Biscuits	464	7.1	71.4	14.3	17.9	0	7.1	429	4	322 450 500 503	28		0084673540575	biscuit:7
 Go Nuts Beurre de cacahuètes	599	26.1	14.8	49.1	5.9	8.6	8.4	8	1		100		3770008500037
 Montfleuri Beurre à teneur réduite en M.G. (60%) doux	547	1	0.8	60	0.8	0	42	20	2				3451790563256
 Brets Chips Saveur Beurre Salé	527	6.4	51	32	1	4.8	2.7	400	4		86		3497917002789
 Carrefour BIO Petit beurre tablette Chocolat noir	493	7.5	60	24	35	4.7	15	160	3	336 392 500 503	2		3270190128519
-Bonne Maman - Le petit Quatre-Quarts pur beurre, 300g (10 sachets	434	6	49	24	28	1	15	224	4	331 500	30		3178530404142
+Bonne Maman - Le petit Quatre-Quarts pur beurre, 300g (10 sachets	434	6	49	24	28	1	15	224	4	331 500	30		3178530404142	cake:30
 Isigny Ste Mère Beurre d'Isigny doux, extra-fin	743	0.7	0.5	82	0.5		59	40	2				3254550020262
 Petit beurre	427	6.6	60	17.5	15.3	1.2	8.5	92	4	322 450 500 503	58		6111259342828
 Jardin Bio étic Petits beurre fourres chocolat	478	6.8	68	19	26	4.1	10	220	3	500 503			3456300018042
@@ -52,7 +52,7 @@ Jif Beurre dark roasted boiled and Rich flavor creamy peanut butter	600	20	26.7	
 Your Fresh Market Traditions Butter croissants / Croissants au beurre	397	6.9	53.4	17.2	6.9	1.7	10.3	431			58		0627735274270
 HiPRO Banane Saveur Beurre De Cacahuète	56	9.4	4.4	0.1	4.1	0	0.1		4	150a 440 950 955	160		3033491724633
 Beurre d’amandes	633	20	20	60	0		6.7	0	2		30		0068892809316
-Lu Le Petit Beurre	481	6.6	65	21	25	2.4	14	629	4	450 472e 500 503	8		7622201499679
+Lu Le Petit Beurre	481	6.6	65	21	25	2.4	14	629	4	450 472e 500 503	8		7622201499679	biscuit:8.3
 Président Beurre gastronomique demi-sel	727	0.7	1	80	1	0	55	800	2		100		3228020215106
 Paysan Breton - Beurre moulé demi-sel	726	0.8	0.6	80	0.6	0	57	800	2				3412290015997
 La Boulangère 8 Pains au chocolat pur beurre 400g	411	6.8	47	21	14	3.6	14	332	4	322	50		3284230004015
@@ -67,12 +67,12 @@ Beurre de cacahuètes, 350g	595	29	15	45	7.9	7.9	6.3	400	4		350		3256229878235
 Lidl Palets Bretons pur beurre	509	6.3	62.4	25.7	21.8	1.2	17	324	3	503	31		20093716
 La boulangere Brioche tressée pur beurre 800g	319	8.5	48	9.5	13	3.9	5.8	392	4		40		3284230001991
 Marbel Beurre cacahuete	657	29.3	9.6	55	3.3	3.1	9.9	275	3		100		4335619022607
-St Michel 9 Grandes Galettes au beurre frais et sel de Guérande	491	6.5	68	21	26	2	15	320	3	503	50		3178530411478
+St Michel 9 Grandes Galettes au beurre frais et sel de Guérande	491	6.5	68	21	26	2	15	320	3	503	50		3178530411478	cookie:16.7
 Compliments Beurre	70	0.1	0	8	0	0	5	70	2		10		0055742357578
-Au Pain Doré Croissants Tout beurre	343	7.1	37.1	18.6	5.7	1.4	10	414	4	1100	70		0057483000324
+Au Pain Doré Croissants Tout beurre	343	7.1	37.1	18.6	5.7	1.4	10	414	4	1100	70		0057483000324	croissant:70
 Le Gall Beurre de Baratte Grand Cru à la crème maturée non pasteurisée, Doux	730	0.7	0.6	82	0.6		53	12	2				3252920015306
 Cor Beurre d'amandes et noisettes	633	16.7	20	60	0	3.3	5	0					0068892401008
-Lactantia Beurre de culture salé	700	0	0	80	0	0	50	400	2		10		0066096123405
+Lactantia Beurre de culture salé	700	0	0	80	0	0	50	400	2		10		0066096123405	tsp:5
 Moule au beurre d’amande	571	7.1	42.9	42.9	35.7	7.1	17.9	71	4	322			0068116102827
 Beurre d'arachides crémeux	600	26.7	20	53.3	6.7	6.7	10	0	4		15		0059749973687
 Beurre d'arachide crémeux	533	20	26.7	46.7	13.3	6.7	10	567	-				0850195000169
@@ -105,7 +105,7 @@ Chabrior Galette bretonne pur beurre	495	6.4	69	21	24	2	14	356	3	330 500	16		325
 Créaline L'écrasé de pommes de terre, beurre et sel de guérande	108	2.1	14	4.6	1.4	1.4	3	256	3				3422440006799
 Peripella Beurre de Cacahuètes Crunchy	614	27.1	20.7	49	8.2	0	12.6	304	3				6111250477543
 La Fournée Dorée 8 Navettes au beurre frais et à la crème fraîche	347	8.7	50	12	12	4.6	8.2	460	4	160a	50		3587220002269
-Brets La chips de crêpes caramel au beurre salé	482	11	63	20	23	2.9	2	344	4		100		3497917004318
+Brets La chips de crêpes caramel au beurre salé	482	11	63	20	23	2.9	2	344	4		100		3497917004318	packet:100
 Marque Repère Beurre tendre doux 82% mg	744	0.8	0.6	82	0.6	0	55	40	2				3564700291955
 Delhaize Pindakaas Beurre de Cacahuète	639	23	10	54	5	7.9	8.7	240	3				5400117605894
 Fleury Michon Duo de poissons riz cuisiné sauce beurre citron	130	5	16	4.9	1.3	1.1	2	236	3		280		3302740084690
@@ -130,7 +130,7 @@ Biocoop Petit beurre blé complet	437	9.5	68	13	22	5	7.5	440	3	330 500 503	47		3
 Monique ranou PATE FEUILLETEE PUR BEURRE 230g	366	6	42	20	2.3	1.8	14	360	3	1510	38		3250390303794
 Artisana Beurre de noix Macadamia avec cajous	669	11.6	18.8	65.6	5	7	10.6	3	1		32		0870001000336
 Laiterie Chagnon Beurre barraté fleur de sel	700	1	0	80	0	1.4	50	650	2				0063602510025
-Jif Beurre Arachides Croquant	600	20	26.7	46.7	6.7	6.7	10	333	4	471	15		0051500750063
+Jif Beurre Arachides Croquant	600	20	26.7	46.7	6.7	6.7	10	333	4	471	15		0051500750063	tbsp:15
 Leclerc Biscuits au beurre truffés framboise	467	6.6	66.6	23.3	43.3	3.3	13.3	150	4	202 211 322 330 331 406 440 500	30		0064042003450
 Merci! Beurre doux	744	0.6	0.8	82	0.8	0.5	59	12	2				3250393414510
 Nuts to You Nut Butter Beurre d'arachides - Croquant	667	26.7	20	46.7	6.7	6.7	6.7	7			15		0068892600203
@@ -185,7 +185,7 @@ St Michel Galettes Au bon beurre (8x5)	472	7	74	16	25	2	11	360	4	330 500 503	6		
 La Boulangère Gâche tranchée pur beurre 400g	349	8.2	48	13	15	3.8	8	356	4		33		3284230002288
 Toque du Chef Pâte brisée au beurre	382	6.6	46	17	1.8	4.6	12	344	3	1510	38		20250454
 Marie Tarte aux Poireaux Emmental et Crème Fraîche Pur Beurre	209	5.3	19	12	2.3	1.7	7.2	344	3				3248830000600
-Armor Délices La madeleine d'Armor pur beurrepur beurre	465	6.2	55	25	32		16	334	4	160 330 450 500	33		3368390000848
+Armor Délices La madeleine d'Armor pur beurrepur beurre	465	6.2	55	25	32		16	334	4	160 330 450 500	33		3368390000848	madeleine:33
 Palets Breton Pur Beurre	507	6.3	61	26	26	2	17	440	3	330 500			3256222822365
 La Cancalaise Moules marinières échalotes et beurre	82	8.1	4.2	3.6	0.5		1.9	368	4				3760116232494
 Biocoop Biscuit petit beurre tab choco noir	512	7.1	58	26	30	5.5	16	208	3	334 500 503	12		3760121211538
@@ -206,7 +206,7 @@ Brioches et viennoiseries Thomas Gâche en tranches épaisses pur beurre	389	8.9
 Mamie Bio Beurre de Cacahuètes	611	26	15	48	5.7	7.6	9	12	2				3456300006513
 Beurre doux 82%mg, plaquette de 250g	743	0.7	0.6	82	0.6	0	55	16	2				3256222646886
 Gerblé Palets au beurre SANS GLUTEN	473	4.9	72	18	24	1.8	10	32	4	412 450 500			06163766
-Tesco Crunchy Peanut Butter (beurre De Cacahuètes)	627	25.3	14.2	50.5	6.5	7.1	6.8	275	3		15		5000119003843
+Tesco Crunchy Peanut Butter (beurre De Cacahuètes)	627	25.3	14.2	50.5	6.5	7.1	6.8	275	3		15		5000119003843	tbsp:15
 Autres secs Mon premier petit beurre pépites de chocolat	453	6.1	76	13.2	24.7	2.7	8.2	190	4	170 322 336 500	100		3041091200594
 Le Beurre Tendre	744	0.7	0.8	82	0.8		57		2				3451790022661
 Marie Quiche Lorraine pur beurre	241	8.1	18	15	1.7	0.6	8.6	328	3	300	200		3248830000587
@@ -240,16 +240,16 @@ Hershey Beurre d'arachides crémeux	18	0.8	0.6	1.4	0.4	0.2	0.2	87	4				005660039
 L'ancêtre Beurre baratté salé	700	0	0	80	0		60	750	2				0778177106985
 Mille et une noix Beurre d'arachide crémeux	600	26.7	20	46.7	6.7		0.7		2				0628110294432
 Naturalia Beurre de cacahuète	600	26.7	20	53.3	6.7	6.7	6.7	0	1		15		0059749954884
-Nature Valley Barres gaufrées croustillantes et crémeuses beurre d'arachide	200	5	17	12	8	3	4.5	170	4	322 500	100		0065633286689
+Nature Valley Barres gaufrées croustillantes et crémeuses beurre d'arachide	200	5	17	12	8	3	4.5	170	4	322 500	100		0065633286689	bar:100
 Nuts to you nut butter Beurre d'amandes biologique	633	20	20	60	0	3.3	6.7	0			30		0068892400308
-Petit Beurre Tea biscuits	440	8.3	76.7	11	21.3	0	5.3	333	4	450 500 503	30		0059807400193
+Petit Beurre Tea biscuits	440	8.3	76.7	11	21.3	0	5.3	333	4	450 500 503	30		0059807400193	cookie:3.8
 President's Choice Maïs à éclater au micro-ondes arôme de beurre	312	9.4	62.5	6.2	0	12.5	1.6	234	4	160b	32		12293780
 Yupik Beurre d'arachide crémeux biologique	623	22.8	14.8	49.1	5.9	8.6	8.4	9	1				0805509361009
 Becel Margarine Molle (goût De Beurre)	700	0	0	80	0	0	10	600	2		10		0068400727132
 Vicrossano Beurre d'arachide crémeux	599	27	20	54	6		6	0	2				0056664013115
 Compliments Beurre arachide cremeux	600	20	26.7	46.7	13.3	6.7	6.7	267	4		15		0055742511567
 Beurre	700	0	0	80	0		60	0	2				0778177107975
-Farmer's Delices mini BUTTER CROISSANTS AU BEURRE	411	7.1	50	21.4	8.9	3.6	12.5	411	4	1100 414 481	56		0061483057196
+Farmer's Delices mini BUTTER CROISSANTS AU BEURRE	411	7.1	50	21.4	8.9	3.6	12.5	411	4	1100 414 481	56		0061483057196	croissant:28
 Irrésistibles Beurre d’arachides	600	26.7	20	53.3	6.7	6.7	6.7	300	2		15		0059749954853
 Artisana Beurre de coco cru	662	6.2	25	68.8	6.2	18.8	56.2	31	2		16		0870001002880
 Beurre non salé	700	1	10	80	0		50	0	2				0063549302004
@@ -268,7 +268,7 @@ Kind Beurre d’arachide croquant	500	24	34	36	14		8	270	4	322			0602652207075
 Kind minis beurre darachide et chocolat noir	500	15	40	35	20	5	10	50	-				0602652268991
 Kraft Beurre D'arachide (fouetté)	80	3	3	6	1		1	0	2				0068100084757
 Kraft Beurre d'arachide Non sucré/Non salé	600	20	20	53.3	6.7		10	0	2				0068100083934
-La Lichée Caramel au beurre	350	2	65	10	50	0	7.5	100	-		20		0627843759003
+La Lichée Caramel au beurre	350	2	65	10	50	0	7.5	100	-		20		0627843759003	tbsp:20
 Lactantia Beurre de culture non salé	700	0	0	80	0		50	0	2				0066096123016
 Natur Beurre d'amende	600	20	20	53.3	6.7		3.3	0	-				0066581100515
 Naturalia Beurre d’amande	600	20	20	53.3	6.7		3.3	0	-				0059749973830
@@ -309,10 +309,10 @@ Reese Sauce au beurre d'arachides	640	19	18	59	9		10	440	-				0056600708907
 Riviera Petit pot beurre salé	70	0.1	0	8	0		5	70	-				0064912081007
 Sablé pur beurre à l'avoine	477	7.2	63.3	20.6	20.7	4.6	11.9	530	-				0039047010710
 Sablé écossais pur beurre	514	5.7	62.9	25.7	17.1	2.9	17.1	257	-				0623682123371
-Super C Croiss. 100% beurre 6x576	222	7.9	44.4	0.8	1.6	1.6	0	556	-		63		0239345304492
+Super C Croiss. 100% beurre 6x576	222	7.9	44.4	0.8	1.6	1.6	0	556	-		63		0239345304492	de baguette:252
 Unsalted Creamery Butter / Beurre non salé	700	10	0	80	0		50	0	2				0828675000053
 Beurre de tournesol	567	20	26.7	46.7	0		5	0					0068892401206
-Irrésistible Butter Croissants Au Beurre	400	8.9	44.4	22.2	4.4	2.2	13.3	378	-		45		0059749998345
+Irrésistible Butter Croissants Au Beurre	400	8.9	44.4	22.2	4.4	2.2	13.3	378	-		45		0059749998345	croissant:45
 Poulet au beurre troisfoisparjour	179	16.4	5.7	10.7	2.9		7.1	286	-				0623798006520
 Beurre de noisettes	667	13.3	20	60	6.7		3.3	0	-				0628110294401
 Beurre de noix de la forê tropical et noix de coco	633	13.3	30	50	6.7		16.7		-				0068892568022
@@ -332,9 +332,9 @@ Isigny Sainte-Mère Beurre d'isigny	730	0.7	0.5	82	0.5		59	32	2		100		3254550020
 Elle & Vire Beurre	551	1.3	1.5	60	1.5		39	40	2				3451790899324
 Jutrzenka Petit Beurre	438	6.6	76	11	24		4.9	328	-				5900352000602
 Maison Valou Beurre de cacahuete	614	25.6	13.8	49	9.7	7.5	6.5	252	-		100		0001001814771
-Ritz Snackwiches Peanut Butter Beurre D'arachide	513	10.3	59	25.6	12.8	2.6	6.4	744			39		0066721029041
+Ritz Snackwiches Peanut Butter Beurre D'arachide	513	10.3	59	25.6	12.8	2.6	6.4	744			39		0066721029041	package:39
 Vincinni Petit beurre	385	9.2	66	8.9	20.3	2	4		-				5310115000549
-Lu, le petit beurre biscuits	424	9.1	72.7	12.1	24.2	3	6.1	697	4	330 500 503	33		0694990008100
+Lu, le petit beurre biscuits	424	9.1	72.7	12.1	24.2	3	6.1	697	4	330 500 503	33		0694990008100	cookie:8.2
 Duo de petit beurre fourrage au chocolat au lait	486	5.2	67	22	38		12	216	-		21		2006050056705
 Saint Michel Galette au beurre	454	8.5	72	14	27	2.9	9.1		-		13		68531416
 Skippy Beurre de cacahuète	594	21.9	18.8	50	9.4	6.2			-		32		0037600257589
@@ -345,7 +345,7 @@ Bijou Petits beurre chocolat	510	6.3	66	24	39	2.4	15		-		100		10427710
 Elle & Vire Beurre léger 41% MG	394	0.2	6.1	41	1.9		25.7		-		250		05476422
 Elle Et Vire Beurre léger 41%	394	0.2	6.1	41	1.9		25.7		-		250		02312133
 My protein Beurre de cacahouète	613	30	12	48		7.2			-		20		08221212
-Nuts To You But Butter Beurre arachide et noisette	600	20	20	53.3	6.7	6.7	6.7	0	-		15		0068892400605
+Nuts To You But Butter Beurre arachide et noisette	600	20	20	53.3	6.7	6.7	6.7	0	-		15		0068892400605	tbsp:15
 Petit Beurre LU	440	8	72	12	23.2	3.2	7.6		-		25		11776026
 Petits pains au beurre M-Classic	295	9.8	47.7	6.9	3.4	3.1	4		-		65		10164419
 Tb Gâche pur beurre et crème fraîche	392	9	52	16	16		12	346	-		600		04127125
@@ -372,7 +372,7 @@ Irresistibles Sablés au Beurre	500	5.6	63.9	25	13.9	2.8	16.7	181	3				005974998
 Fleury Michon Poulet au beurre	344	19	49	8	5		3.2	200	4	415			0774756207098
 Christie Biscuits-sandwiches au beurre d'arachide enrobés de fudge	514	5.4	67.6	24.3	40.5		13.5	284	4	322 341 500			0066721025517
 Laiterie Chagnon Beurre baratté salé	700	1	0	80	0		50	650	2				0063602005002
-Lactantia Beurre Sans lactose free	70	0	0	8	0	0	5	0	2		100		0068200300528
+Lactantia Beurre Sans lactose free	70	0	0	8	0	0	5	0	2		100		0068200300528	tsp:50
 Lidl Beutel Heidelbeeren	43	0.4	6.7	0.1	6.3		0.1	4	-				4056489123552
 Nuts for nature Beurre de noix et graines	600	20	26.7	46.7	6.7		6.7	0	2				75257408
 Riviera Beurre non salé	700	1	0	80	0		50	10	2				0064912081014
@@ -400,7 +400,7 @@ Jules Destrooper Biscuits au beurre	520	8	64	28	32	0	16	240	-				0749880909293
 Kirkland Beurre d arachide	625	25	21.9	46.9	6.2	9.4	6.2	0	-				03217245
 Kirkland Beurre d’arachide naturel crémeux	625	25	21.9	46.9	6.2	9.4	6.2	0	-				8081389896813
 La Petite Bretonne Madeleine beurre citron	423	7.7	46.2	23.1	26.9		13.5	212	-				0055598000253
-Lacroix Beurre de pomme à l’érable	25	0	4	1	4	0	0.5	0	-		15		0827586001043
+Lacroix Beurre de pomme à l’érable	25	0	4	1	4	0	0.5	0	-		15		0827586001043	m:1
 Made Good Mini-Biscuits moelleux sans beurre de noix	458	4.2	58.3	25	29.2	4.2	10.4	667	-				0687456283357
 Natrel Beurre Demi-Sel	70	0.1	0	8	0		5		2				0055872361865
 Naturalia Beurre d'arachide ceemeux	600	26.7	20	53.3	6.7		6.7	0	-				0059749962452
@@ -492,33 +492,33 @@ Val Nature Galette beurre d'amande	500	7.9	63.2	23.7	28.9		5.3	368	-				00656331
 Yarych Petit Beurre Biscuits	433	6.7	70	11.7	20	3.3	0	367	-		30		4820154487832
 Yupik Organic Cashew Butter / Beurre De Cajou Biologique	600	20	26.7	46.7	0	0	10		-				0805509361047
 Paysan Breton Les Crêpes Au Caramel Au Beurre Salé	400	6.7	60	13.3	36.7	0	8.3	250	-		30		0194787000183
-Avril Beurre d’arachide	667	26.7	13.3	53.3	0	0	3.3	27	-		15		0990310401119
-Beurre De Peanut Prozis	625	28.1	18.8	50	3.1	6.2	6.2	0	-		32		5607780025206
-Compliments Beurre Peanuts	600	26.7	20	46.7	6.7	6.7	6.7	0	-		15		0059742536339
-Douce Soeur x Chocolaga Caramel croquant au beurre et amandes grillées	483	6.7	43.3	33.3	36.7	6.7	15	137	-		30		17925162
-DouceSoeur x Chocolaga Caramel croquant au beurre et amandes grillées	483	6.7	43.3	33.3	36.7	6.7	15	137	-		30		08124202
+Avril Beurre d’arachide	667	26.7	13.3	53.3	0	0	3.3	27	-		15		0990310401119	tbsp:15
+Beurre De Peanut Prozis	625	28.1	18.8	50	3.1	6.2	6.2	0	-		32		5607780025206	tbsp:16
+Compliments Beurre Peanuts	600	26.7	20	46.7	6.7	6.7	6.7	0	-		15		0059742536339	tbsp:15
+Douce Soeur x Chocolaga Caramel croquant au beurre et amandes grillées	483	6.7	43.3	33.3	36.7	6.7	15	137	-		30		17925162	morceaux:15
+DouceSoeur x Chocolaga Caramel croquant au beurre et amandes grillées	483	6.7	43.3	33.3	36.7	6.7	15	137	-		30		08124202	morceaux:15
 Florimeault Les Sucres Beurre érable	333	0	78.8	0	78.8	0	0	0	-		33		0812766002200
-Fresh Market Beurre Et Pacanes	400	4	52	20	34	2	5	300	-		50		0627735288628
+Fresh Market Beurre Et Pacanes	400	4	52	20	34	2	5	300	-		50		0627735288628	slice:50
 Freshprep Butter Chicken Poulet au beurre	247	7.3	13.1	17.6	3	1.7	10.3	194	-		535		0990485801226
 Iga FF mini chocolatine beurre	367	6.7	36.7	21.7	10	1.7	13.3	350	-		60		2022299007995
-Kashi fraise Et Beurre D’arachide	400	11.4	62.9	14.3	14.3	8.6	2.9	214	-		35		0840378500104
+Kashi fraise Et Beurre D’arachide	400	11.4	62.9	14.3	14.3	8.6	2.9	214	-		35		0840378500104	barre:35
 Kraft Beurre d’arachide	90	3	3	8	1	1	1.5		-		15		6041800084245
-Laurier Boucher Beurre D'érable	350	0	85	0	80				-		20		0621240001611
+Laurier Boucher Beurre D'érable	350	0	85	0	80				-		20		0621240001611	tbsp:20
 Les Crustillants Beurre d’amandes bio	562	21.9	18.8	50	6.2	12.5	3.1	6	-		32		0688201027097
 Little Goods Truffe Au Beurre De Peanut	433	23.3	26.7	23.3	16.7	3.3	6.7	167	-		30		0090091726026
-M&C Dairy Grass Fed & Organic Butter - Beurre	800	1	10	80			50	1200	-		10		0076241038705
+M&C Dairy Grass Fed & Organic Butter - Beurre	800	1	10	80			50	1200	-		10		0076241038705	tbsp:5
 Metro Croissant 100% Beurre	386	8.8	47.4	19.3	8.8	1.8	12.3	439	-		57		0239346206771
-Mille et Une Noix Arachide Beurre Croquant / Peanut Crunchy Butter	600	26.7	20	46.7			0.7		-		15		0628110294852
-Moello Beurre Avoine Chocolat	533	6.7	53.3	33.3	33.3	6.7	3.3	267	-		15		0627146444125
+Mille et Une Noix Arachide Beurre Croquant / Peanut Crunchy Butter	600	26.7	20	46.7			0.7		-		15		0628110294852	tbsp:15
+Moello Beurre Avoine Chocolat	533	6.7	53.3	33.3	33.3	6.7	3.3	267	-		15		0627146444125	tbsp:15
 PART du Chef Tofu Façon Poulet Au Beurre	89	4.2	11.1	3.4	1.1	1.1	1.6	55	-		380		1120160085248
 Probites Beurre D'arachide Noix De Coco	357	32.9	25.7	17.1	11.4	8.6	8.6	114	-		70		0786552875227
-Président Beurre Salé	800	1	0	80	0	0	60	400	-		10		0068200300337
+Président Beurre Salé	800	1	0	80	0	0	60	400	-		10		0068200300337	tsp:5
 Pur beurre de cacahuètes	625	29	12	50	5.1	5.5	9.7		-		10		0724490507350
 Rachelle Béry Croissant beurre	412	8.8	39.7	23.5	7.4	1.5	13.2	456	-		68		2032782004998
 Sans nom Maïs à éclater arôme de beurre	400	8	46	22	0	10	10	152	-		50		0060383981389
-Sienna Bakery Croissant Au Beurre	343	7.1	37.1	18.6	4.3	1.4	10	429	-		70		10620868209956
-Vegan Pro Protéines Végétales Au Caramel Au Beurre	375	62.5	18.8	4.7	9.4	9.4	1.6	562	-		32		0438912509241
-Yolo! Bouché Beurre D'arachide Et Pretzel	525	10	55	32.5	40	2.5	17.5	275	-		40		0628774633080
+Sienna Bakery Croissant Au Beurre	343	7.1	37.1	18.6	4.3	1.4	10	429	-		70		10620868209956	croissant:70
+Vegan Pro Protéines Végétales Au Caramel Au Beurre	375	62.5	18.8	4.7	9.4	9.4	1.6	562	-		32		0438912509241	mesure:32
+Yolo! Bouché Beurre D'arachide Et Pretzel	525	10	55	32.5	40	2.5	17.5	275	-		40		0628774633080	morceaux:6.7
 All Butter Croissant/Croissants au beurre	397	11.1	44.4	20.6	4.8	1.6	10.3	327	-				0672463160005
 Apetitki Petit Beuerre	441	7.8	70	14	18		6.1	3480	-				5906395586004
 Barre Dipps caramel au beurre salé croquant	452	6.5	71	19.4	38.7		8.1	339	-				0055577109809

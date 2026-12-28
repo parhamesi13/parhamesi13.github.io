@@ -6,12 +6,12 @@ Aldi Raspberry And Almond Brain Health Granola	439	11.2	64.3	13.7	2.9	6.9	1.5	12
 Kellogg's Raisin brain	359	7.1	83.9	2.7	33.9	8.9	0.4	286	-				0064100141360
 Brainiac Fruit & Oat Smoothies Berry Blast	67	0	14.4	1.1	12.2	1.1	0	0	4	306 330	90		0840024302625
 Brainiac Brain Squeezers	56	0	13.3	0.6	11.1	1.1	0	0	4	306 330	90		0840024301604
-Snyder's of Hanover Braided Twists Honey Wheat Pretzels	393	10.7	78.6	5.4	14.3	7.1	0	643	3		28		0077975010167
-Stellar Snacks Mini Pretzel Braids Maui Monk	429	7.1	64.3	14.3	0	7.1	0	1071	4	270 296 330 414	14		0760295004106
+Snyder's of Hanover Braided Twists Honey Wheat Pretzels	393	10.7	78.6	5.4	14.3	7.1	0	643	3		28		0077975010167	pretzel:4
+Stellar Snacks Mini Pretzel Braids Maui Monk	429	7.1	64.3	14.3	0	7.1	0	1071	4	270 296 330 414	14		0760295004106	package:14
 Brainiac Protein Smoothie Strawberry Banana	80	7.1	9.7	0.9	6.2	0.9	0	13	4	270 306 440	113		0840024302908
-Snyder’s Braided Twist Honey Wheat	393	10.7	78.6	5.4	14.3	7.1	1.8	643	3	500	28		0077975096482
-Kirkland Signature Braided Apple Strudel	250	3.1	33.1	11.2	23.1	1.9	1.9	237			160		0096619385218
-Wunderground Brain Wash SuperBoost Cold Brew with Oat Milk	42	0.9	8.5	0.6	3.3	0.6	0	38	-		330	1	0850029659402
+Snyder’s Braided Twist Honey Wheat	393	10.7	78.6	5.4	14.3	7.1	1.8	643	3	500	28		0077975096482	pretzel:4
+Kirkland Signature Braided Apple Strudel	250	3.1	33.1	11.2	23.1	1.9	1.9	237			160		0096619385218	strudel:160
+Wunderground Brain Wash SuperBoost Cold Brew with Oat Milk	42	0.9	8.5	0.6	3.3	0.6	0	38	-		330	1	0850029659402	can:330
 44th Street Slow Braised Beef Pot Roast	171	17.9	0.7	10.7	0.7	0	4.3	357	4	150 415	140		0818426006007
 Chef Woo Braised Beef Flavour Ramen	451	28.2	36.6	19.7	4.2	2.8	2.1	1592	4	160c 175 501 631	71		0810037810745
 Braille Jumbo Shells	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808012125
@@ -20,71 +20,71 @@ Rana Slow Cooked Braised Beef & Red Wine Girasoli	226	10.3	22.1	10.3			4.4		-		1
 Ravioli boeuf braisé au jus	240	11	36	6	1		2.5	290	-				0058441500085
 St-Hubert Braised Beef Pot Pie	239	6.4	24.8	12.8	0.9	1.1	4.6	422	-		190		0066701009414
 The Pie Commission Braised Beef Rib Pot Pie	253	6.9	21.6	15.3	2.2	0.9	9.1	111	-		320		0628678562059
-Lay’s Braised Meatballs	533	5	53.3	33.3	6.7	0	5	650	-		60		6924743932449
+Lay’s Braised Meatballs	533	5	53.3	33.3	6.7	0	5	650	-		60		6924743932449	bag:60
 Boeuf braisé	152	14	5.6	8.4	0.4		3.2	204	-				0623798008104
-Sempio, braised black beans in soy sauce	286	18.6	38.6	5.7	24.3	0	1.4	1286	4	964	70		8801005306898
+Sempio, braised black beans in soy sauce	286	18.6	38.6	5.7	24.3	0	1.4	1286	4	964	70		8801005306898	can:70
 Stellar Snacks French Dijon pretzel braids	429	7.1	71.4	16.1	3.6	7.1	0	1107	4	260 270 330 414	28		0760295004236
 Hearth & Thyme Korma Braising Sauce	190	1.6	7.9	17.5	0	1.6	5.6	778	4	270 412 415	63		0856766006691
 Hannaford Baked Honey Wheat Pretzel Braids	400	6.7	83.3	3.3	13.3	3.3	0	600	3	500	30		0041268191826
-Little Brainiac Fruit & Oat Blend	71	1	16.2	0.5	12.1	2		0	1	306 330	99		0840024301482
+Little Brainiac Fruit & Oat Blend	71	1	16.2	0.5	12.1	2		0	1	306 330	99		0840024301482	pouch:99
 Brainiac Brain Squeezers Applesauce	50	0	13.3	0.6	12.2	1.1	0	0	4	306 330			0840024301659
-Brainiac Fruit Snacks Tropical Tango	300	0	75	0	50	0	0	200	4	296 330 440	20		0840024302090
-Uncle Crumbles Brainberry	444	7.4	66.7	18.5	18.5	3.7	0	56	4	322	27		0835228000040
+Brainiac Fruit Snacks Tropical Tango	300	0	75	0	50	0	0	200	4	296 330 440	20		0840024302090	pouch:20
+Uncle Crumbles Brainberry	444	7.4	66.7	18.5	18.5	3.7	0	56	4	322	27		0835228000040	cup:81.1
 Meijer Honey Wheat Braids Pretzels	400	10	83.3	3.3	13.3	3.3		600	-		30		0708820586895
 Kirkland Cherry And Cheese Danish Braid	359	5.1	46.2	17.9	20.5	1.3	10.3	282	-		78		19275826
 Whole Foods Market Braided Brioche	339	8.9	55.4	10.7	14.3	1.8	7.1	446	-		56		0099482537050
 Brain Juice	14	0	2.7	0	2.7		0		-				0852854007168
 Squeaky Bean Braised Veggie Pie	278	8.1	26.3	15.1	3	2	5.7	376	4	1422 341 500			5010292977039
 M&S Food Brain Ball	427	13.4	29.8	24.4	29.8	17.2	2	12	1				29428892
-Higgidy Slow Braised Steak & Craft Ale Pie	219	11.6	21.9	8.8	1.1	1.9	5.1	332	3		200		5060136256073
-Kang Shi Fu Soup Noodle Braised Beef Flavour	481	9.4	59.4	22.6	1.9	2.8	11.3	2000	4	150c 306 471 621	106		6937962107048
+Higgidy Slow Braised Steak & Craft Ale Pie	219	11.6	21.9	8.8	1.1	1.9	5.1	332	3		200		5060136256073	pie:200
+Kang Shi Fu Soup Noodle Braised Beef Flavour	481	9.4	59.4	22.6	1.9	2.8	11.3	2000	4	150c 306 471 621	106		6937962107048	packet:106
 Brain Lupine	117	13.3	10	3.3	0	10	0	800	3	270			0853479006321
 Kang Shi Fu Braised artificial beef flavor soup noodle	473	10	57.3	22.7	2.7	2.7	10.9	2273	4	1420 150d 307 339 415 450 451 452 471 500 501 621 635			6937962107000
-Little BRAINIAC Breakfast Blend	51	0	13.1	0.5	12.1	1		0	4	306 330	99		0840024301505
+Little BRAINIAC Breakfast Blend	51	0	13.1	0.5	12.1	1		0	4	306 330	99		0840024301505	pouch:99
 Sainsbury's Braised Beef & Mash	105	8.5	10.1	3.1	1.7	1.4	1.2	192	4	150a	100		00379380
 Utz Honey Wheat Braided Twists Pretzels	429	7.1	82.1	7.1	17.9	3.6	0	607	3		28		0041780002235
-Yellowstone Bunkhouse Braised beef Stew	86	6.9	7.9	3	1.6	1	1.3	309	4	150c 500	304		0013800756299
+Yellowstone Bunkhouse Braised beef Stew	86	6.9	7.9	3	1.6	1	1.3	309	4	150c 500	304		0013800756299	package:304
 Stellar Snacks Pretzel Braids	393	10.7	71.4	3.6	0	3.6	0	1000	4	414			0760295002874
-Tiny Sprouts Brain Booster	467	20	33.3	40	0	26.7	3.3	0	1		15		0860006411848
-Brainiac Fruit Snacks Mixed Berry	300	0	75	0	50	0	0	200	4	296 330 440	20		0840024302083
-Brioche Pasquier - Hand-Braided French Brioche Tressée (Bread Sliced	356	8.9	46.7	13.3	8.9	4.4	6.7	356	4	160a 410 471	45		0640445002254
+Tiny Sprouts Brain Booster	467	20	33.3	40	0	26.7	3.3	0	1		15		0860006411848	tbsp:5
+Brainiac Fruit Snacks Mixed Berry	300	0	75	0	50	0	0	200	4	296 330 440	20		0840024302083	pouch:20
+Brioche Pasquier - Hand-Braided French Brioche Tressée (Bread Sliced	356	8.9	46.7	13.3	8.9	4.4	6.7	356	4	160a 410 471	45		0640445002254	slice:45
 La Famiglia Rana Slow-Cooked Braised Beef Lasagne	159	9.4	13.1	7.1	3.4	1.2	2	400	-		350		8001665728881
-Companion, Curry Cha'I Pow Yii Braised Gluten (Seitan Tidbits)	236	10.6	3.5	20	3.5	2.4	3.5	686	4		85		0076277104130
-Evoke Brain Fuel Cereal	429	10.7	71.4	12.5	10.7	3.6	0	0	3		28		0853305003012
-Kroger Braided crust kale, feta & mushroom pizza	244	8.4	29	10.7	2.3	1.5	4.6	412	4	322 415 500 541 552	131		0011110864512
+Companion, Curry Cha'I Pow Yii Braised Gluten (Seitan Tidbits)	236	10.6	3.5	20	3.5	2.4	3.5	686	4		85		0076277104130	can:255.3
+Evoke Brain Fuel Cereal	429	10.7	71.4	12.5	10.7	3.6	0	0	3		28		0853305003012	crisp:1.1
+Kroger Braided crust kale, feta & mushroom pizza	244	8.4	29	10.7	2.3	1.5	4.6	412	4	322 415 500 541 552	131		0011110864512	pizza:655
 Snyder's of hanover, braided twists pretzels	400	10	76.7	8.3	3.3	6.7	0	733	4		30		0077975092491
-Tastefully Plated Braised Short Ribs	122	3.5	4.8	8	2.6	1.3	3.5	260	4	415	312		0857938005917
+Tastefully Plated Braised Short Ribs	122	3.5	4.8	8	2.6	1.3	3.5	260	4	415	312		0857938005917	meal:312
 Brioche Gourmet Hand Braider Brioche Loaf	333	8.8	56.1	8.8	15.8	1.8	6.1	491	-		57		0810117960209
-Chef Woo Braised Beef Flavor Ramen	451	28.2	36.6	19.7	4.2	2.8	2.1	1592	4	150a 160c 412 452 627	71		0810037810721
-Cuisine Innovations Braised Short Rib Ravioli	258	9	37.1	7.9	1.1	2.2	2.2	416	4	150a 160c 330 415	89		0785002101558
+Chef Woo Braised Beef Flavor Ramen	451	28.2	36.6	19.7	4.2	2.8	2.1	1592	4	150a 160c 412 452 627	71		0810037810721	package:71
+Cuisine Innovations Braised Short Rib Ravioli	258	9	37.1	7.9	1.1	2.2	2.2	416	4	150a 160c 330 415	89		0785002101558	piece:29.7
 Cherry blade lemonade potent brain and body fuel, cherry blade	0	0	0	0	0	0	0	8	4	211 950 955	473	1	0610764120472
-Crav’n Dill Pickle Pretzel Braids	464	7.1	67.9	17.9	3.6	3.6	1.8	1143	4	100 296 330 334	28		0036800004320
-Freedom's Choice Slow Roasted Braised Beef Brisket in Red Wine Sauce with Mushrooms,	112	7.4	9.7	4.4	1.5	0.9	1.5	529	-		340		0842798107741
+Crav’n Dill Pickle Pretzel Braids	464	7.1	67.9	17.9	3.6	3.6	1.8	1143	4	100 296 330 334	28		0036800004320	pretzel:2
+Freedom's Choice Slow Roasted Braised Beef Brisket in Red Wine Sauce with Mushrooms,	112	7.4	9.7	4.4	1.5	0.9	1.5	529	-		340		0842798107741	package:340
 GoGo SqueeZ Happy BrainZ Organic Apple Banana Pineapple Orange Fruit Blend Snack	89	1.1	18.9	2.8	11.1	4.4	0	0					0848860049087
 Honey wheat braided twists	429	7.1	82.1	7.1	17.9	3.6	0	607	3		28		0041780022226
-Mila Braised Beef Noodles	205	14.1	30.5	2.7	3.6	0	1.1	782	-		220		0810130080847
+Mila Braised Beef Noodles	205	14.1	30.5	2.7	3.6	0	1.1	782	-		220		0810130080847	package:220
 Penny Sticks Honey wheat braided pretzels	393	10.7	78.6	1.8	7.1	3.6	0	1714			28		0070415104099
 Snyder's Of Hanover Braided twists	110	3	21	1.5	1		0	190	-				0077975094082
 Stellar Snacks Simply Stellar Braids	393	10.7	71.4	3.6	0	3.6	0	1000	-				0760295004014
 Stellar Snacks Stellar Braids Sweet & Sparky	429	10.7	64.3	16.1	3.6	3.6	0	1464	-				0760295003949
-Brainiac Fruit Snacks With Brain Nutrients Mixed Fruit	341	0	79.5	0	51.1	0	0	227	4	296 330 440	18		0840024302533
-Mrs. Braid's Hamburger Buns	280	8	52	3	6	2	0	460	4	282 322 330 341 472e	50		0070870003746
-Ajinomoto, cookdo, premixed sauce for braised shrimp in chili sauce	136	3	15.2	6.1	9.1	0	0.6	1485	4	415 621	33		0071757060067
+Brainiac Fruit Snacks With Brain Nutrients Mixed Fruit	341	0	79.5	0	51.1	0	0	227	4	296 330 440	18		0840024302533	pouch:17.6
+Mrs. Braid's Hamburger Buns	280	8	52	3	6	2	0	460	4	282 322 330 341 472e	50		0070870003746	bun:50
+Ajinomoto, cookdo, premixed sauce for braised shrimp in chili sauce	136	3	15.2	6.1	9.1	0	0.6	1485	4	415 621	33		0071757060067	tbsp:16.5
 The hand braided brioche	380	8	52	14	12	2	9	400	4	160a 471	50		0852160006282
 Vermont Smoke & Cure Uncured Bacon, Apple Cider Brained Cob & Maple Smoked	467	40	0	30	0	0	13.3	1151			15		0606274416174
-Brainista Yerba Magic Strawberry Matcha	364	0	81.8	0	18.2	18.2			-		11		0198715324761
+Brainista Yerba Magic Strawberry Matcha	364	0	81.8	0	18.2	18.2			-		11		0198715324761	packet:11
 Better Made Special Butter Braided Pretzels	393	10.7	78.6	5.4	0	3.6	0	1357	-				0041633004263
 Brainiac Apple, Carrot, Banana Fruit & Veggie Blend	61	1	13.1	0	12.1	1			-				0840024300973
 Brainiac kids	62	3.5	11.5	2.7	5.3		1.3		-			1	0840024300287
 Butter Braid Braided Pastry Apple with White Icing	263	7.1	44.1	7.9	17.6	1.8	5.3	282	-				0745771001220
 Garden of Life Dr. Formulated Brain Health 100% Organic Coconut MCT Oil	867	0	0	93.3	0		93.3	0	-				0658010122238
-Stellar French Dijon Pretzel Braids	442	9.3	72.1	16.3	4.7	7	1.2	1093	-		43		0760295004274
+Stellar French Dijon Pretzel Braids	442	9.3	72.1	16.3	4.7	7	1.2	1093	-		43		0760295004274	unt per serving:43
 Stellar Mini Pretzel Braids	357	7.1	53.6	12.5	0	4.3	0	964	-		23		0760295004762
 Stellar Snacks Stellar Braids Maui Monk	429	10.7	64.3	14.3	3.6	3.6		1500	-		28		0760295003963
 Stellar Mini Pretzel Braids, Maui Monk	429	7.1	64.3	14.3		7.1		1071	-		14		17002834
 Vive Brain + Immunity Blueberry Lemon	59	0	11.9	0	8.5				-		59	1	0856502006879
 Brainiac Brain squeezer, applesauce with brain nutrients	56	0	13.3	0.6	12.2	1.1	0	0	-				0840024301666
-Good & Plenty Braised Abalone In Brown Sauce	33	3.9	4.4	0	2.2	0	0	644	-		180		0658141227888
+Good & Plenty Braised Abalone In Brown Sauce	33	3.9	4.4	0	2.2	0	0	644	-		180		0658141227888	can:180
 Marketside Hand-Braided Brioche Bread Tomato Herb	368	7.9	57.9	10.5	15.8	2.6	3.9	447	-		38		0194346416158
 Pringles English Braised Roast Chips	537	5.3	57.4	32.1	2.6	1.1	13.7	558	-		19		8886467128844
 Alpha brain	0	0	0	0	0	0	0	0	-				0819444010007
@@ -99,74 +99,74 @@ High In Protein Tesco Braised Beef & Mash Meal For	86	6.8	8.7	2.3	1.9	1.1	0.9	16
 Waitrose & Partners Braised Beef & Mash	76	6.9	6.3	2.3	1.6	1.6	1.1	178			450		5000169608913
 M&S Food Brain Food Super Smoothie	57	0.8	9.4	0.9	9.4	4.1	0.5	12	-		350	1	5059572003228
 Hoya Vegan Braised Pork with Steamed Rice	148	3.6	28.2	2.4	3.9	1.2	0.5	258	4	1422 1442 415 418 621	330		4711508730097
-Marks & Spencers Brain Food Super Smoothie	57	0.8	9.4	0.9	9.4	4.1	0.5	12			350	1	29432875
+Marks & Spencers Brain Food Super Smoothie	57	0.8	9.4	0.9	9.4	4.1	0.5	12			350	1	29432875	bottle:350
 Rum dunkel Vegan Brain + Body Boost	346	39	21	7.5	15	19	2.4		1		100		00000202
-Coop Braised steak & mash	90	4.8	10.2	3	1.6	1.1	1.6	126	-		400		5000128629287
+Coop Braised steak & mash	90	4.8	10.2	3	1.6	1.1	1.6	126	-		400		5000128629287	pack:400
 Dunnes Stores Braised beef & prosciutto tortelloni	281	12	40	8	0.7		2.2	600	-				5099874217206
-Duso's Slow cooked, braised Beef au jus with vegetables and spices wrapped	200	11.7	29.7	3.4	0.7	1.4	1.7	366	-		145		0623632084004
-When We Eat Braised Kimchi Udon	140	3.1	22.5	4.3	3.4	0.6	1.7	470	-		351		0628451139164
+Duso's Slow cooked, braised Beef au jus with vegetables and spices wrapped	200	11.7	29.7	3.4	0.7	1.4	1.7	366	-		145		0623632084004	package:435.4
+When We Eat Braised Kimchi Udon	140	3.1	22.5	4.3	3.4	0.6	1.7	470	-		351		0628451139164	pack:351
 Let's pasta Ravioli Braised Wagyu Beef	420	24	61	9		3	2	310	4	235 460	167		0775867020521
 Loblaws Braided Egg Bread Challah	333	10.7	54.7	8	9.3	2.7		480	-		75		0255173203998
-Believe Supplements Brain Fuel - Cyclone	0	0	0	0				667	-		8		0628634281017
-Fish Home Brand Spicy Braised Beltfish	262	16	4.7	20	2	1.8	9.5	1040	-		55		6943487700879
+Believe Supplements Brain Fuel - Cyclone	0	0	0	0				667	-		8		0628634281017	mesure:7.5
+Fish Home Brand Spicy Braised Beltfish	262	16	4.7	20	2	1.8	9.5	1040	-		55		6943487700879	cup:165.2
 Foongs Kitchen Taiwanese Braised Pork With Rice	147	5.3	19.8	5.1	1	0.6	1.6		-		505		0672372208577
 Founders & Farmers Apple Braided Strudel	388	4.5	52.2	19.4	19.4	1.5	7.5	358	-		67		0685666010190
 Freshprep Slow Braised Short Ribs	203	9.7	14.4	11.3	6.2	1.8	3.3	318	-		390		0990485803718
 Freshprep Soy Braised Short Rib With Coconut Rice, Bok Choy & Snap Peas	311	15	32.8	12.5	15.3	0.8	5.6	1011	-		360		0990485801479
 Jambon braisé au sirop d'érable et à la bière	210	17	9	12	8		3.5	1030	-				0841161092028
-Longos Braided Apple Strudel	310	4	40	16	14	1	7	220	-		100		0244273004994
-Macro Foods Braised Beef With Au Jus	151	11.5	6.5	8.4	1	0.8	3.7	240	-		383		0322415098251
+Longos Braided Apple Strudel	310	4	40	16	14	1	7	220	-		100		0244273004994	pie:100
+Macro Foods Braised Beef With Au Jus	151	11.5	6.5	8.4	1	0.8	3.7	240	-		383		0322415098251	meal:383
 Mccormick Boeuf braisé à l’antillaise	283	9.4	56.6	0	0	0	0	9434	-				0066200013554
 Rana Braised beef	266	12.8	32.4	10.1	5.3	3.2	2.7	543	-		188		0877448008130
-Real Canadian Superstore Apple Braided Strudel	355	4.3	48.4	17.2	18.3	2.2	6.5	323	-		93		0270952205505
+Real Canadian Superstore Apple Braided Strudel	355	4.3	48.4	17.2	18.3	2.2	6.5	323	-		93		0270952205505	strudel:93
 Rise Brainbow	575	12.5	42.5	40	27.5	7.5	20	162	-		40		0628250785791
 Rôti de porc braisé	126	18.5	0.7	5.3	0.7		1.7	450	-				0661815011447
-Save On Foods Braided Berry Burst Strudel	306	3.5	38.8	15.3	12.9	1.2	5.9	294	-		85		0083012000008
-Save On Foods Braided Strudel	388	4.5	52.2	19.4	19.4		9	284	-		67		0021192000005
+Save On Foods Braided Berry Burst Strudel	306	3.5	38.8	15.3	12.9	1.2	5.9	294	-		85		0083012000008	strudel:85
+Save On Foods Braided Strudel	388	4.5	52.2	19.4	19.4		9	284	-		67		0021192000005	strudel:67
 Shanghai braised gluten	100	12	6	3	2		0	512	-				6940225306607
-T&T Braised Pork With Potato	210	8	5.5	17.5	2.5	0.5	6.5	335	-		200		0776703317133
+T&T Braised Pork With Potato	210	8	5.5	17.5	2.5	0.5	6.5	335	-		200		0776703317133	pack:400
 Tortellini boeuf braisé	286	12.6	41.7	5.1	1.7		1.4	200	-				0779566110972
 Bakery world Chala braided raisin small loaf	293	5.3	49.3	9.3	13.3		0.7	283	-		75		0843651020054
 Braisun Coriander Noodles Spicy Beef Flavor Soup Base	443	10.4	58.3	19.1	2.6	2.6	9.6	2478	-		115		6935270658627
-Real Canadian Superstore Berry Burst Braided Strudels	355	4.3	46.2	17.2	16.1		6.5	333	-		93		0270953205504
+Real Canadian Superstore Berry Burst Braided Strudels	355	4.3	46.2	17.2	16.1		6.5	333	-		93		0270953205504	strudel:93
 Atlantic Superstore Maple Pecan Braided Danish	404	6.4	50	20.2	16	2.1	7.4	309	-		94		0220460706995
-Brain Blasterz Apple Sour Chew Bar	350	0	85	2.5	60	0	1.5	200	-		20		0771665772075
-Brainbow Focus Chocolate Truffles	615	3.8	42.3	50		7.7		96	-		26		0628250785555
+Brain Blasterz Apple Sour Chew Bar	350	0	85	2.5	60	0	1.5	200	-		20		0771665772075	bar:20
+Brainbow Focus Chocolate Truffles	615	3.8	42.3	50		7.7		96	-		26		0628250785555	piece:13
 Cast Iron Bakery Apple Spice Braided Strudel	308	3.7	39.3	15	14	0.9	4.7	262	-		107		8512090002816
-Chin Yeh Braised Gluten	147	8.2	8.7	8.7	7.3		1.2	805	-		42		4710167226002
+Chin Yeh Braised Gluten	147	8.2	8.7	8.7	7.3		1.2	805	-		42		4710167226002	spoon:10.6
 Cool & Simple Braised Beef Puff Pastries	289	9.6	20.7	18.5	0.7	0.7	7.4	385	-		135		0841161094619
-Farm Boy Maple Pecan Braided Strudel	374	5.1	43.4	20.2	13.1	2	7.1	273	-		99		0210489105992
-Feed That Brain Collagen + MCT Oil	467	33.3	46.7	13.3	13.3	0	13.3	67	-		15		0850030857156
+Farm Boy Maple Pecan Braided Strudel	374	5.1	43.4	20.2	13.1	2	7.1	273	-		99		0210489105992	danish:99
+Feed That Brain Collagen + MCT Oil	467	33.3	46.7	13.3	13.3	0	13.3	67	-		15		0850030857156	scoop:7.5
 Fresh Prep Braised Short Rib & Mash	159	4.7	10.2	11.2	2.7	1.8	6.1		-		490		0990485801585
 Freshprep Braised Short Rib & Parmesan Mash	290	14.9	12	19.8	1.2	2	10	598	-		410		0990485802049
 Freshprep Braised Short Rib Mac & Cheese	249	14.6	15.1	13.6	3.3	0.8	6.6	340	-		515		0990485801578
 Freshprep Korean Braised Short ribs	251	12.6	19.8	12.9	9.4	1.6	4.8	811	-		435		0090485801929
 Freshprep Red Wine & Tomato Braised Pork Chop	185	11.6	17.6	7.8	3.3	2.7	2.1	194	-		335		0990485803206
-Front Street Bakery Cheese Strawberry Braided Strudel	357	4.3	37.1	20	12.9	1.4	8.6	300	-		70		0220940105997
+Front Street Bakery Cheese Strawberry Braided Strudel	357	4.3	37.1	20	12.9	1.4	8.6	300	-		70		0220940105997	strudel:419.2
 Great Value Barbados Braising Sauce	56	4.8	7.2	1.6	4.8	2.4	0.2	824	-		125	1	0627735266404
-How Mama Braised Eel With Fermented Black Soybean	222	15.6	13.3	11.1	13.3	2.2	2.2	711	-		45		4710570002101
-Loblaws Bakery Maple Pecan Braided Danish	404	6.4	50	20.2	16	2.1	7.4	309	-		94		0220460907002
+How Mama Braised Eel With Fermented Black Soybean	222	15.6	13.3	11.1	13.3	2.2	2.2	711	-		45		4710570002101	can:90
+Loblaws Bakery Maple Pecan Braided Danish	404	6.4	50	20.2	16	2.1	7.4	309	-		94		0220460907002	danish:94
 Longo’s Braided Strawberry & Cheese Strudel	350	5	40	18	14	1	9	260	-		100		0244276004991
-M&M Food Market Braised Beef Pappardelle Pasta	123	8	14.7	3.7			1.3	213	-		300		0661815022351
-MacroFood Braised Beef Lasagna	179	12.1	21.4	6.2	4.5	1.3	3.6	312	-		224		0900818028626
-Macrofoods Braised Beef Tips	121	10.1	7.1	5.5	1	0.5	2	254	-		397		0211415857350
+M&M Food Market Braised Beef Pappardelle Pasta	123	8	14.7	3.7			1.3	213	-		300		0661815022351	tray:900.9
+MacroFood Braised Beef Lasagna	179	12.1	21.4	6.2	4.5	1.3	3.6	312	-		224		0900818028626	container:224
+Macrofoods Braised Beef Tips	121	10.1	7.1	5.5	1	0.5	2	254	-		397		0211415857350	conteneur:397
 Made Braised Beef Brisket	108	4.3	12.5	5.2	2.6	1.6	1.3	75	-		305		0628192006428
-Mondoux Brain Blasters	378	0	95.6	0	93.3			44	-		45		0771665772068
-Mondoux Brain Blasterz	375	0	91.7	0	60.4			4	-		48		0071685772013
+Mondoux Brain Blasters	378	0	95.6	0	93.3			44	-		45		0771665772068	package:45
+Mondoux Brain Blasterz	375	0	91.7	0	60.4			4	-		48		0071685772013	package:48
 Nutrigo Southern BBQ Braised Beef	173	9.2	9	11					-		400		0287740917991
-O'Sole Mio Tortelloni Braised Beef	278	12.2	45.9	5.5	0.4	2.4	1.2	263	-		255		0779566111276
-O'sole Mio Tortellini Braised Beef	276	12	45.8	5.3	0.4		1.1	262	-		225		0779566113065
+O'Sole Mio Tortelloni Braised Beef	278	12.2	45.9	5.5	0.4	2.4	1.2	263	-		255		0779566111276	container:255
+O'sole Mio Tortellini Braised Beef	276	12	45.8	5.3	0.4		1.1	262	-		225		0779566113065	container:225
 On Kee Braised Abalone In Scallop And Oyster Sauce	45	6	4	0.5	2	1		590	-				4895004754877
-President's Choice Berry Burst Braided Strudel	355	4.3	46.2	16.1	16.1	1.1	6.5	333	-		93		0260352804996
-President's Choice Flavor Explosion Braised Beef Ravioli	240	13.1	33.1	6.9	2.3	2.9	2.9	440	-		175		0060383090104
+President's Choice Berry Burst Braided Strudel	355	4.3	46.2	16.1	16.1	1.1	6.5	333	-		93		0260352804996	strudel:93
+President's Choice Flavor Explosion Braised Beef Ravioli	240	13.1	33.1	6.9	2.3	2.9	2.9	440	-		175		0060383090104	cup:116.7
 Shing Hing Braised Abalone in Brown Sauce	50	8.4	3.5	0.3	1		0.1	554	-		100		4897040692915
-Sous Chef By Cardinal Szechuan Braised Beef	236	14.3	14.3	12.9	7.9	0.7	5	457	-		140		0063351043461
+Sous Chef By Cardinal Szechuan Braised Beef	236	14.3	14.3	12.9	7.9	0.7	5	457	-		140		0063351043461	cup:420.4
 Sous Chef Szechuan Braised Beef	196	9.9	18.2	8.8	5.1	0.6	3.5	369	-		352		0063351043447
-Spatula Foods Slow Braised Beef Bolognese	122	5	19	3	1.5	1.8	0.6	262	-		400		0628693385411
-Spatula Slow Braised Beef Bolognese	160	7	20.3	5.7	2.3	2.3	1.7	113	-		300		0628693385350
+Spatula Foods Slow Braised Beef Bolognese	122	5	19	3	1.5	1.8	0.6	262	-		400		0628693385411	package:400
+Spatula Slow Braised Beef Bolognese	160	7	20.3	5.7	2.3	2.3	1.7	113	-		300		0628693385350	emballage:750
 The Handpie Braised Beef & Mozzarella	224	14.4	15.6	11.6	0.8	1.6	6.4	544	-		250		0891462001106
 UB Happy & Happy Braised Abalone Canned Braised Abalone	40	6	0	0		0.2			-		50		0770162013094
-Viva Peanuts And Spicy Braised Scallion Flavor Fish	562	25	25	37.5	12.5	12.5	0	562	-		8		4710022033370
+Viva Peanuts And Spicy Braised Scallion Flavor Fish	562	25	25	37.5	12.5	12.5	0	562	-		8		4710022033370	bag:8
 2 Jarrets D'agneau Braisés	190	18	0	12	0	0	6	560	-				0628456831889
 Brain Burner	0	0	0	0	0	0	0	100	-				0851444008141
 Brain Fuel	250	7.5	43.8	4.4	7.5	2.5	0.5	338	-				0680129028668

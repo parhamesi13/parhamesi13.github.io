@@ -1,17 +1,17 @@
-Terra Sweets Medley Vegetable Chips	560	4	50	38	20	8	3	380	3		50		0728229913375
-Smart Sweets Sweet Fish	260	0	80	0	6	12		200	4	296 330 407 440 903 960	50		0669809200204
-Smart sweets Lollipops Blue Raspberry	323	0	96.8	0	8.1	0	0	0	4	296 330 960	12		0669809201607
+Terra Sweets Medley Vegetable Chips	560	4	50	38	20	8	3	380	3		50		0728229913375	chip:1.9
+Smart Sweets Sweet Fish	260	0	80	0	6	12		200	4	296 330 407 440 903 960	50		0669809200204	piece:5
+Smart sweets Lollipops Blue Raspberry	323	0	96.8	0	8.1	0	0	0	4	296 330 960	12		0669809201607	lollipop:6.2
 Sweets From The Earth Chocolate Zucchini Muffin	440	2.9	68	17	36	6	4	550	4	322 460 500	140		0855144001631
 TomTom Sweets	395	0	94.7	0	68.4		0	0	4	152 153			7622201782856
 Smart Sweets Jolly Gems	333	0	93.3	0	6.7	26.7	0	0	4	296 330 960	15		0669809101655
-Smart Sweets Sourmelon Bites	260	0	80	0	6	12		200	4	270 296 297 330 440 903 960	50		0669809100801
-Sweets from the Earth Flourless Cashew Cookies	588	11.8	47.1	35.3	29.4	0	8.8	441	3	500	17		0855144001112
+Smart Sweets Sourmelon Bites	260	0	80	0	6	12		200	4	270 296 297 330 440 903 960	50		0669809100801	bag:50
+Sweets from the Earth Flourless Cashew Cookies	588	11.8	47.1	35.3	29.4	0	8.8	441	3	500	17		0855144001112	piece:17
 Sweets from the Earth Smores Cookie	480	6	68	22	38	4	5	240	4	322 407 500	50		0834633000966
 Smart Sweets Red Twists	200	0	50	1	4	24	0	170	4	296 330 331 334 960			0669809200709
 Sweets From The Earth Banana Chocolate Chip Muffin	350	4.3	37.8	14.3	27.1	2.1	2.5	329	4	322 500	140		0855144001563
 Elite Sweets Key Lime Cake	368	3.4	44.8	19.5	32.2	0	6.9	218	4	102 133 202 322 330 331 406 407 410 415 466	87		0620545687551
 Elite Sweets Vanilla Mascarpone Cake	368	3.4	39.1	21.8	26.4	0	8	230	4	171 202 322 330 407 410 412 415 418 466 471	87		0620545687506
-Sensible Sweets Vegan Bears	350	0	90	0	45	0	0	125	4	100 141 330 331	40		0771047004695
+Sensible Sweets Vegan Bears	350	0	90	0	45	0	0	125	4	100 141 330 331	40		0771047004695	piece:3.6
 Summerland Sweets Blueberry Syrup	357	0	90	0	90	0	0	0	4	202	30	1	0068607112045
 Sweets From The Earth Chocolate Cake	270	3	42	12	28	4	3.5	210	4	322 460 500	100		0855144001235
 Sweets from the Earth Classic Whoopie Pie	356	3.3	47.8	17.8	27.8	2.2	5	278	4	407 500	90		0855144001785
@@ -20,55 +20,55 @@ Sweets from the earth Sugar free chocolate chip cookies	500	10	30	45	10	1	15	100
 Sweets from the Earth Ultimate Chocolate Chip	412	5.9	64.7	17.6	35.3	5.9	5.9	324	-		17		0834633001062
 Summerland Sweets Raspberry Syrup	107	0	27	0	27	0	0	0	-		30	1	0068607112076
 Sweets from the earth Double chocolate cookies	427	6.7	61.3	18.7	34.7		4.7	167	-				0855144001105
-Elite Sweets Brands Chocolate Sponge Cake	376	3.5	43.5	22.4	30.6	1.2	10.6	318	-		85		0620545380186
-Smart Sweets Peach Rings	260	0	80	0	6	12		200	4	270 296 297 440 903 960	50		0669809200549
+Elite Sweets Brands Chocolate Sponge Cake	376	3.5	43.5	22.4	30.6	1.2	10.6	318	-		85		0620545380186	cup:85
+Smart Sweets Peach Rings	260	0	80	0	6	12		200	4	270 296 297 440 903 960	50		0669809200549	bag:50
 Liquorice Allsorts Sweets Bag	364	2.7	77	4.4	62		3.8	36	4	100 150a 153 160c 161b 162 163 428 903	100		7622300700423
-Smart sweets	260	0	80	0	6	12	0	200	-		50		0669809201904
-Stellar Pretzel Sweets Pretzel Sticks	464	7.1	71.4	17.9	3.6	7.1	0	750	4	150a 270 330 414	28		0760295004335
+Smart sweets	260	0	80	0	6	12	0	200	-		50		0669809201904	bag:50
+Stellar Pretzel Sweets Pretzel Sticks	464	7.1	71.4	17.9	3.6	7.1	0	750	4	150a 270 330 414	28		0760295004335	z:28
 New Candy Kittens Soul Pod Gourmet Sweets | London	351	0.9	85	0.2	61		0.1	12	4	270 296 330 903	100		5060384264011
 Candy Kittens Sour Watermelon Gourmet Sweets	335	0.8	81	0.1	58	0.2	0.1	24	4	170 270 296 330 350			5060384261119
-White Rabbit Creamy Candy sweets	405	5.1	76.8	8.6	51.4	0	4.4	52	4	441 471	30		6926719110011
-Maynards Bassetts Wine Gums Sweets Bag	325	4.6	75	0.4	58.3		0.4		4	100 153 160c 161b 163 260 296 330 428 903	24		7622300700218
+White Rabbit Creamy Candy sweets	405	5.1	76.8	8.6	51.4	0	4.4	52	4	441 471	30		6926719110011	piece:5
+Maynards Bassetts Wine Gums Sweets Bag	325	4.6	75	0.4	58.3		0.4		4	100 153 160c 161b 163 260 296 330 428 903	24		7622300700218	sweet:6
 Sour Patch Kids Kids Sweets Bag	331	2.8	77	0.1	63		0.1	12	4	100 153 160c 161b 163 296 333 428	100		7622210026125
 Bonds of London Rhubarb & Custard Flavour Boiled Sweets	363	0.5	97	1.2	64		0.9	4	4	100 162 330			5031396083204
 Smart Sweets Sour melon bites	260	0	80	0	6	12	0	200	4	270 296 297 330 440 903 960	50		0669809201942
-Sweet's Salt Water Taffy	400	0	90	5	53.3	0	3.3	100	4	102 110 127 129 132 133 150c 171 296 322	30		0071443011618
-Sweet's Sweets candy company chocolate orange sticks milk	381	0	78.6	9.5	57.1	2.4	4.8	61	4	110 127 296 322 331 422 440	42		0071443003903
-Sweet's Sweets cinnamon bears standpouch	361	0	94.4	0	63.9	0	0	42	4	129 903 905 905a	36		0071443010017
+Sweet's Salt Water Taffy	400	0	90	5	53.3	0	3.3	100	4	102 110 127 129 132 133 150c 171 296 322	30		0071443011618	piece:6
+Sweet's Sweets candy company chocolate orange sticks milk	381	0	78.6	9.5	57.1	2.4	4.8	61	4	110 127 296 322 331 422 440	42		0071443003903	piece:8.4
+Sweet's Sweets cinnamon bears standpouch	361	0	94.4	0	63.9	0	0	42	4	129 903 905 905a	36		0071443010017	pieces:36
 ARV Sweets All Natural Turtle Brownie	329	3.5	32.9	16.5	22.3	2.4	9.4	18	3		85		03182178
-Sarah's Skinny Sweets Double chocolate macadamia	483	4.2	45.8	37.5	8.3	12.5	25	186	4	967	24		0793573040718
-Smart sweets sour blast buddies	260	0	80	0	6	12		200	4	270 296 297 330 440 903 960	50		0669809200402
-Smart Sweets Cinnamon Bears	260	0	80	0	6	12	0	200	4	296 330 440 903 960	50		0669809202802
+Sarah's Skinny Sweets Double chocolate macadamia	483	4.2	45.8	37.5	8.3	12.5	25	186	4	967	24		0793573040718	cookie:24
+Smart sweets sour blast buddies	260	0	80	0	6	12		200	4	270 296 297 330 440 903 960	50		0669809200402	bag:50
+Smart Sweets Cinnamon Bears	260	0	80	0	6	12	0	200	4	296 330 440 903 960	50		0669809202802	bag:50
 Terra Sweets & Beets	429	3.6	42.9	25	17.9	10.7	1.8	36	3		28		0728229013150
 Elite Israel Choc & Sweets Bittersweet Chocolate	471	4.7	68.2	25.9	58.8	4.7	15.3	24	4	322	42		0077245109973
 Elite Israel Choc & Sweets Milk Chocolate	535	7	55.8	32.6	55.8	0	18.6	93	4	322 476	43		0077245109966
-Sweets Dark Chocolate Sticks	381	0	78.6	9.5	57.1	2.4	6	60	4	129 296 322 331 422 440	42		0071443003156
+Sweets Dark Chocolate Sticks	381	0	78.6	9.5	57.1	2.4	6	60	4	129 296 322 331 422 440	42		0071443003156	piece:8.4
 Terra Sweets & Carrot No Salt Added Vegetable Chips	536	3.6	57.1	28.6	17.9	10.7	1.8	161	3		28		0728229014065
 Walgreens Seasonal Sweets, Decorated Shortbread Cookie	400	6	62	20	38	0	10	335	4	160b 471	57		0049022811805
 Borden Sweets Tea	116	0	29	0	28	0	0	20	-		355	1	0815473013897
-Sweets RASPBERRY FLAVORED STICKS covered in rich, milk chocolate	393	0	78.6	8.9	60.7	3.6	5.4	54	4	129 296 322 331 440	28		0071443004504
+Sweets RASPBERRY FLAVORED STICKS covered in rich, milk chocolate	393	0	78.6	8.9	60.7	3.6	5.4	54	4	129 296 322 331 440	28		0071443004504	piece:9.3
 Layal's Gourmet Sweets Dates & Almonds	900	0	10	90	10	20	10	50					0862834000010
-Sweetsixteen frosted mini donuts	500	4.2	52.1	31.2	31.2	2.1	20.8	292	4	1400 200 202 235 281 322 330 412 416 422 450 466 471 500 541	48		0888109113148
-Douglas Sweets Scottish Shortbread Cookies	485	6.1	54.5	27.3	15.2	3			-		33		0198715823028
+Sweetsixteen frosted mini donuts	500	4.2	52.1	31.2	31.2	2.1	20.8	292	4	1400 200 202 235 281 322 330 412 416 422 450 466 471 500 541	48		0888109113148	donut:16
+Douglas Sweets Scottish Shortbread Cookies	485	6.1	54.5	27.3	15.2	3			-		33		0198715823028	cookie:6.6
 Alsultan Sweets	580	12	52	36	46	6	14	0	-				6297000999012
 Nordic Sweets Soft raspberries	344	3.1	81.2	0	78.1				-		32		0850031791053
-Original Natural Sweets Priyanik Pfeffernüsse Cookies	30	0.5	5.8	0.5	0	0	0.3	121	-		33		0684777114117
-Smart Sweets Berry Medley	237	0	73.7	0	15.8	15.8	0	184	-		19		0669809203816
-Smart Sweets Gummy Worms	300	6	72	0	6	4	0	140	-		50		0669809203922
-Smart Sweets Tropical Sours Gummy Candy	267	0	80	0	6.7	13.3	0	200	-		30		0669809202628
+Original Natural Sweets Priyanik Pfeffernüsse Cookies	30	0.5	5.8	0.5	0	0	0.3	121	-		33		0684777114117	cookie:33
+Smart Sweets Berry Medley	237	0	73.7	0	15.8	15.8	0	184	-		19		0669809203816	bag:19
+Smart Sweets Gummy Worms	300	6	72	0	6	4	0	140	-		50		0669809203922	bag:50
+Smart Sweets Tropical Sours Gummy Candy	267	0	80	0	6.7	13.3	0	200	-		30		0669809202628	piece:2.5
 Sweet's State Fair Taffy	400	0	90	5	53.3	0	3.3	100	-				0071443011625
-Sweets From the Earth S'mores - végétalien	440	4	61.3	20	36	2.7	4	213	-		75		0855144001860
+Sweets From the Earth S'mores - végétalien	440	4	61.3	20	36	2.7	4	213	-		75		0855144001860	cookie:75
 Taaza Sweets Motichoor Ladoo	380	4	60	14.4	48		7.2		-				7861000000123
 Candy Kittens Pineapple, Apple and Kiwi flavour sweets	351	0.4	85	0.2	52		0.1	177	-				5060384264127
-Hilco Sweets Mini Waffle Cones	500	3.3	70	23.3	43.3	3.3	13.3	183	-		30		0083933279095
+Hilco Sweets Mini Waffle Cones	500	3.3	70	23.3	43.3	3.3	13.3	183	-		30		0083933279095	piece:6
 Gourmet Sweets Pumpkin Spice Loaf Cake	341	4.4	41.8	17.6	23.1	1.1	3.8	330	-		91		0087709901616
-Naper Nuts & Sweets Gourmet Caramel & Cheese Mix Popcorn	444	3.7	59.3	22.2	33.3	3.7	13	426	-		27		0890410001045
+Naper Nuts & Sweets Gourmet Caramel & Cheese Mix Popcorn	444	3.7	59.3	22.2	33.3	3.7	13	426	-		27		0890410001045	cup:54
 Terra Spiced Sweets & Apples HINT OF CINNAMON	536	3.6	60.7	32.1	35.7	10.7	1.8	18	-		28		0728229135470
 Nanak milk cake pcs indian delicacy sweets gift	455	15.2	48.5	21.2	33.3		10.6	61	-				0797677710201
 Swerve Sweets Pancake and Waffle Mix	400	10	56.7	23.3	3.3	10	3.3	600	-				17217828
 Skittles Wild Berry Sweets Treat Bag	409	0	91	4.2	90.2		2.3		4	160a 162 163 903			4009900460163
-Sour Patch Kids Watermelon flavour sweets	360	0.1	89	0.1	76		0.1	20	4	163	4		7622202009198
-Sour Patch Kids Fruit Mix flavour sweets	332	2.8	77	0.1	63		0.1	20	4	100 163 296	24		7622202008764
+Sour Patch Kids Watermelon flavour sweets	360	0.1	89	0.1	76		0.1	20	4	163	4		7622202009198	sweet:3.5
+Sour Patch Kids Fruit Mix flavour sweets	332	2.8	77	0.1	63		0.1	20	4	100 163 296	24		7622202008764	sweet:3.5
 Dollar Sweets Magic 100's & 1000's	387	0	96	0	66.2	0	0		4	102 110 122 123 124 133 903			9310331000466
 Dweebs Tutti Frutti Flavour Crunchy Sweets	390	0	92.6	0	78.6	0	0	4	4	100 141 162 330 414			5056192410672
 Sensible Sweets Fruity Bears	300	6	80	0	6	24	0	30	4	160a 296 330 406 428 903 960	50		0771047004749
@@ -80,15 +80,15 @@ Candy Kittens NZO CANDY KITT Sour Watermelon Gourmet Sweets (Lon	344	0.4	84	0.1	
 Costco Trolli Sweets	334	5.1	77	0.1	50	0	0.1	79	-		20		4003084440317
 Cold sweets	382	0.3	95.1	0.5	75		0.1		4	296			5020423524391
 FUNDAY Natural Sweets Sour Cola Flavoured Bottles	187	3	33	0	33	41	0	20	4	428 903 960	50		9359171000106
-FUNDAY Natural Sweets Lollipops	204	9.1	10.9	9.1	9.1	23.6	9.1	45	4	150a 960	11		9359171000380
+FUNDAY Natural Sweets Lollipops	204	9.1	10.9	9.1	9.1	23.6	9.1	45	4	150a 960	11		9359171000380	lollipop:11
 Surf Sweets Sour Worms	325	0	80	0	57.5		0	300	-				0891475001162
-Abo Anwar Bakery And Sweets Hot Dog Rolls	245	8.2	30.6	10.2	4.1	2	2	306	-		49		0647761114159
+Abo Anwar Bakery And Sweets Hot Dog Rolls	245	8.2	30.6	10.2	4.1	2	2	306	-		49		0647761114159	bun:49
 Bella sweets	40	1	8	0.2	6		0	0	-				0699058455988
-Elite Sweets Milky Way Cake	320	3.1	40.2	16.5	27.8	2.1	6.2	278	-		97		0620545686639
-Laluna Sweets Protein Donuts - Vanilla Sky	159	17	9	7	2	2	0	237	-		100		0628942736261
-Maj Sweets Shoppe Filipino Toasted Pastillas Chewy Milk Candies	45	0	0	4.5					-		33		4809016105015
-Matsuzawa Mt. Fuji Sweets Camembert Cheese Cake	403	5	56	18	53	3	7	170	-		100		4980655602025
-Real Sweets Apple Cranberry & Orange Muffin	230	6	44	4.5	22	4	2	380	-		100		0990312489658
+Elite Sweets Milky Way Cake	320	3.1	40.2	16.5	27.8	2.1	6.2	278	-		97		0620545686639	cake:776
+Laluna Sweets Protein Donuts - Vanilla Sky	159	17	9	7	2	2	0	237	-		100		0628942736261	donut:100
+Maj Sweets Shoppe Filipino Toasted Pastillas Chewy Milk Candies	45	0	0	4.5					-		33		4809016105015	pc:4.7
+Matsuzawa Mt. Fuji Sweets Camembert Cheese Cake	403	5	56	18	53	3	7	170	-		100		4980655602025	piece:33
+Real Sweets Apple Cranberry & Orange Muffin	230	6	44	4.5	22	4	2	380	-		100		0990312489658	muffin:100
 Sensible Sweets	350	0.8	85	0	72.5	0	0	62	-				0771047943932
 Sensible Sweets Soft Fruits	350	0.8	85	0	72.5	0	0	62	-				0771047598231
 Soho Sweets gummy unicorns	350	10	70	2.5	55		1.2		-				0794711008102
@@ -97,44 +97,44 @@ Summerland Sweets Boysenberry Syrup	357	0	90	0					-		30	1	0068607112052
 Summerland Sweets Pear Jam ‘n Rum	333	0	86.7	0					-		15	1	0068607115015
 Sweets From The Earth Blondies	318	4.5	31.8	27.3	13.6		15.9	318	-				0834633001284
 Sweets From The Earth Chocolate Beer Muffin	279	5	41.4	10.7	19.3	2.1	0.7	336	-		140		0834633000331
-Sweets From The Earth Spiced Carrot Cake	280	2	43	11	25	2	1	410	-		100		0855144001037
-Sweets from the Earth Almond and coconut	500	7.1	57.1	28.6	0	7.1	7.1		-		28		0855144001754
+Sweets From The Earth Spiced Carrot Cake	280	2	43	11	25	2	1	410	-		100		0855144001037	single serving:100
+Sweets from the Earth Almond and coconut	500	7.1	57.1	28.6	0	7.1	7.1		-		28		0855144001754	a:1
 Sweets from the earth Vegan cookie	471	5.9	58.8	23.5	29.4	5.9	8.8	206	-		17		0855144001075
 Sweets of the Earth Peanut Butter Brownie	414	5.7	50	24.3	34.3	4.3	7.1	229	-		70		0834633000850
-Township Sweets Maple Cones	318	0	77.3	0	56.8	0	0	9	-		44		0629098560182
+Township Sweets Maple Cones	318	0	77.3	0	56.8	0	0	9	-		44		0629098560182	cone:22
 Bikaner Sweets Factory Boondi Laddu	390	4	36	26	36	0.8	3.8	4000	-		50		0870896000091
 Daoud Brothers Oriental Sweets Dates Cookies	460	12	52	22	46	6	8		-		50		6211027165021
 Summerland Sweets Pear Syrup	357	0	90	0	90	0	0	0	-		30	1	0068607112410
 Sweets From The Earth Oat Fudge Bar	440	5.3	58.7	21.3	36	4	9.3	213	-		75		0834633001550
-Al-Bakarat Sweets Sweet Sesame, Coconut with Nuts Bar	633	10	33.3	53.3	30	3.3	10	0	-		30		6254000315570
-Carnaby Sweets Peachy Peaches	350	0	90	0	60			62	-		40		0057800002925
-Carnaby Sweets Scotch Mints	400	0	100	0	93.3				-		15		0061483003049
-Elite Sweets Brands Red Velvet Cake	389	3.3	45.6	22.2			10	289	-		90		0620545382005
-Elite Sweets Brands Tiramisu	294	3.5	25.9	20	21.2	1.2	11.8	41	-		85		0620545380117
-Elite Sweets Cake	314	3.8	38.1	17.1	28.6	1	7.6	238	-		105		0620545677019
-Elite Sweets Chocolat Pistache Gâteau	435	4.6	46.3	27.8	29.6	2.8	8.3	324	-		108		0620545687131
-Elite Sweets Coconut Cake	368	3.4	46	19.5	32.2	1.1	8	299	-		87		0620545687544
-Elite Sweets Red velvet cheesecake	368	4.8	37.6	21.6	27.2	0.8	9.6	248	-		125		0620545303901
-LaLuna Sweets Protein Donut - Citrus Fit	159	17	9	7	2	2	0	237	-		100		0628942736230
-Lonka Fruity Sweets	324	0	80	0	68			64	-		25		8713800254628
+Al-Bakarat Sweets Sweet Sesame, Coconut with Nuts Bar	633	10	33.3	53.3	30	3.3	10	0	-		30		6254000315570	bar:30
+Carnaby Sweets Peachy Peaches	350	0	90	0	60			62	-		40		0057800002925	piece:4.4
+Carnaby Sweets Scotch Mints	400	0	100	0	93.3				-		15		0061483003049	piece:3.8
+Elite Sweets Brands Red Velvet Cake	389	3.3	45.6	22.2			10	289	-		90		0620545382005	cup:90
+Elite Sweets Brands Tiramisu	294	3.5	25.9	20	21.2	1.2	11.8	41	-		85		0620545380117	cup:85
+Elite Sweets Cake	314	3.8	38.1	17.1	28.6	1	7.6	238	-		105		0620545677019	cake:840
+Elite Sweets Chocolat Pistache Gâteau	435	4.6	46.3	27.8	29.6	2.8	8.3	324	-		108		0620545687131	cake:646.7
+Elite Sweets Coconut Cake	368	3.4	46	19.5	32.2	1.1	8	299	-		87		0620545687544	cake:696
+Elite Sweets Red velvet cheesecake	368	4.8	37.6	21.6	27.2	0.8	9.6	248	-		125		0620545303901	cake:748.5
+LaLuna Sweets Protein Donut - Citrus Fit	159	17	9	7	2	2	0	237	-		100		0628942736230	donut:100
+Lonka Fruity Sweets	324	0	80	0	68			64	-		25		8713800254628	portie:25
 Om Sweets & Snacks Kaju Bites	435	11	51	21	22	5	15	2	-		20		8906084693317
-SHOUD'E natural sweets Chocolate Dark with Sesame	543	10	40	38.6	34.3	4.3	20	1	-		70		4820078237308
+SHOUD'E natural sweets Chocolate Dark with Sesame	543	10	40	38.6	34.3	4.3	20	1	-		70		4820078237308	envelope:70
 Scottish Sweets Isle Of Skye Tablet	340	0.8	77	3.6	73		2.2		-		100		04085379
 Seagull Sweets Gingerbread Salted Caramels	457	0.6	74.3	20	60	0	12.9	771	-		35		0990312572091
-Summerland Sweets Apple Apricot Fruit Snack	350	0	85.7	0	78.6	7.1	0	0	-		14		0068607119501
+Summerland Sweets Apple Apricot Fruit Snack	350	0	85.7	0	78.6	7.1	0	0	-		14		0068607119501	bar:14
 Summerland Sweets Apple Syrup	357	0	90	0	90	0	0	0	-		30	1	0068607112151
 Summerland Sweets Peach N’ Brandy Syrup	357	0	90	0	90	0	0	0	-		30	1	0068607113035
-Summerland Sweets Pure Blueberry Jam	333	0	86.7	0					-		15	1	0068607114254
-Sweets Blueberry Cheese Danish	225	2.5	30.8	10.8	18.3	0.8	4.2	283	-		120		0623858002325
+Summerland Sweets Pure Blueberry Jam	333	0	86.7	0					-		15	1	0068607114254	m:1
+Sweets Blueberry Cheese Danish	225	2.5	30.8	10.8	18.3	0.8	4.2	283	-		120		0623858002325	danish:120
 Sweets From The Earth Banana Chocolate Muffin Gf	304	1.8	48.2	12.5	25	3.6	2.7		-		56		0834633002021
-Sweets From The Earth Carrot Loaf	357	3.6	50	16.1	21.4	1.8	0.9	393	-		56		0855144001310
+Sweets From The Earth Carrot Loaf	357	3.6	50	16.1	21.4	1.8	0.9	393	-		56		0855144001310	container:56
 Sweets From The Earth Chocolate Chip Cookie GF	475	5	67.5	22.5	40	5	7.5	238	-		40		0834633002069
 Sweets From The Earth Green Tea Matcha Loaf	378	4.4	55.6	15.6	26.7	2.2	1.1	289	-		45		0834633002335
 Sweets From The Earth Kool For School Banana Muffin	268	3.6	42.9	8.9	19.6	3.6	0.7		-		56		0834633000577
-Sweets From The Earth Oatmeal Cranberry White Chocolate Cookie	477	6.2	56.9	26.2	29.2	4.6	4.6	292	-		65		0834633002298
+Sweets From The Earth Oatmeal Cranberry White Chocolate Cookie	477	6.2	56.9	26.2	29.2	4.6	4.6	292	-		65		0834633002298	biscuit:65
 Sweets From The Earth Salted Caramel Milk Chocolate Cookie	457	4.3	68.6	18.6	37.1	2.9	4.3	357	-		70		0834633002274
-Sweets Oatmeal Chocolate Chip Cookie	440	5	65	18	33	3	5	200	-		100		0623858001892
-Sweets by Smith Snacks Chocolate Chip Muffin	422	4.4	54.8	19.3	40.7	0.7		185	-		135		0623858001960
+Sweets Oatmeal Chocolate Chip Cookie	440	5	65	18	33	3	5	200	-		100		0623858001892	cookie:100
+Sweets by Smith Snacks Chocolate Chip Muffin	422	4.4	54.8	19.3	40.7	0.7		185	-		135		0623858001960	muffin:135
 Wild Sweets Marmalade	233	0	60	0					-		15	1	0068607114070
 Belgium coffee sweets	419	2.3	90.7	7	86	4.7	7	0	-				5410381000479
 Sensible sweets teddy bears	350	7.5	82.5	0	42.5	0	0		-				0771047598248

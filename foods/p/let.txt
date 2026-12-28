@@ -8,13 +8,13 @@ The Letter Villa Italia Blood Orange Soda	50	0	12.8	0	11.1			11	4	330	360	1	0082
 Lete Acqua minerale naturale frizzante	0	0	0	0	0	0	0	0	1		1000	1	80412021
 Herta Le Bon Paris à l'Etouffée	106	21	0	2.3	0	0	1.3	720	4	250 316	42		3154230809456
 Fleury Michon Le Supérieur à l’Étouffée Sans Couenne	115	22	0.5	2.8	0.5		1	600	4		35		3302740104077
-Let's date Date Syrup	300	5	70	0	60	10	0.1	65	1		20		0860005793112
+Let's date Date Syrup	300	5	70	0	60	10	0.1	65	1		20		0860005793112	tbsp:20
 L'étal du Volailler 4 Hachés Au Poulet	146	18	0.6	8	0.6	0	2.3	500	4				4335619326026
 Nature's Reward Iceberg Lettuce	15	1	3	0	2	1	0	10	1		100		0738761300151
 Jardin Bio étic Petits pois à l'étuvée extra fins	62	4	8	0.6	1	4.5	0.2	232					3307130802625
 Fleury Michon Le supérieur cuit à l'étouffée - tranches fines - 25% de sel * - 6	115	22	0.5	2.8	0.5		1	560	4	250 301	30		3095757413019
 Iceberg Lettuce	14	1.2	1.3	0.5	1.3	1.3	0.1	8	-				00040617
-Let's Do...Organic Organic Cornstarch	375	0	87.5	0	0	0	0	0	3		8		0043182005296
+Let's Do...Organic Organic Cornstarch	375	0	87.5	0	0	0	0	0	3		8		0043182005296	tbsp:8
 Bogutti Let’s Rolls Hazelnut	502	6	61	26	44	1.6	9.7	35	-		100		5902431567594
 Ocean Mist Farms Iceberg lettuce	17	1	3	0.1	2	1.2			-		100		0000651011004
 L'étal Du Boucher 8 Steaks Hachés Pur Bœuf	207	18	0.5	15	0.5		6.2		-		125		01643619
@@ -28,7 +28,7 @@ Market Grab and Go Ham, Cheese & Lettuce on White	195	11.6	22.1	6.3	1.6	1.1	2.1	
 Sauce tomate pates en lettres	60	1.5	11	1	3		0	320	4	330			0850195000053
 Stevia à l'état brut	0	0	0	0	0		0	0	4	960			0044800297338
 Bramble Acres Romaine Lettus	15	1	3	0	1	2	0	10	-		100		0627843654544
-Miss Vickies Lettle Cooked Potato Crisps Original Recipe	540	6	58	32	4	6	30	240	-		50		0060410072592
+Miss Vickies Lettle Cooked Potato Crisps Original Recipe	540	6	58	32	4	6	30	240	-		50		0060410072592	chipe:1.7
 Romaine lettuce	19	1.2	3.8	0	1.2		0		-				0059749980975
 L'etal Du Volailler Hauts de cuisse de poulet	208	16.9	0.5	15.5	0.5		7.3	120	-		100		20243616
 Let's Do Organic Unsweetened Coconut Flakes	667	6.7	26.7	66.7	6.7	13.3	60	33	1		15		0043182005227
@@ -36,12 +36,12 @@ Let's Try Crunchy Party Mix	525	20.4	40.5	31.3			5.5	916	-				8906161390146
 Dole Shredded Lettuce	12	1.2	3.5	0	2.4	1.2	0	12	1		85		0071430010655
 Let's Do Organic Organic Coconut (shredded and dehydrated)	667	6.7	26.7	66.7	0	13.3	60	33	1		15		0043182005203
 Let's Do Organic Sweetened Condensed Coconut Milk	500	3.3	53.3	33.3	36.7	0	30	0	3		30		0043182002059
-Marketside Shredded Iceberg Lettuce	12	1.2	3.5	0	2.4	1.2	0	12	1		85		0681131328968
+Marketside Shredded Iceberg Lettuce	12	1.2	3.5	0	2.4	1.2	0	12	1		85		0681131328968	cup:56.7
 Let's Do...Organic Organic Unsweetened Toasted Coconut Flakes	667	6.7	26.7	66.7	6.7	13.3	60	33					0043182005234
 17000705 Julie's Love letters Chocolate	460	6	74	16	44	2	8	270	4	322			9556121003884
-Queen Victoria Romaine Lettuce	18	1.2	3.5	0.4	1.2	2.4		6			85		0060556900001
-Earth's Best Letter Of The Day Cookies Oatmeal Cinnamon	450	5	75	15	30	5	0	200	4	500 503	20		0023923202009
-Kroger, fresh selections, leafy romaine, romaine lettuce & leaf	18	1.2	3.5	0	2.4	1.2	0	18	1		85		0011110910462
+Queen Victoria Romaine Lettuce	18	1.2	3.5	0.4	1.2	2.4		6			85		0060556900001	leave:14.2
+Earth's Best Letter Of The Day Cookies Oatmeal Cinnamon	450	5	75	15	30	5	0	200	4	500 503	20		0023923202009	cookie:2.2
+Kroger, fresh selections, leafy romaine, romaine lettuce & leaf	18	1.2	3.5	0	2.4	1.2	0	18	1		85		0011110910462	cup:42.5
 Green Leaf Lettuce	5	0.4	0.8	0	0.2	0.4	0	8	-		360		00040761
 P.F. Chang's Chicken Lettuce Wraps	113	2.7	21.3	2.7	14.7	0	0	1600	4	150c 1510 202 211 330 415			0031000671709
 Trader Joe's Butter Lettuce	18	1.2	2.4	0	1.2		0	0	-		85		00944700
@@ -49,49 +49,49 @@ Trader Joe's Organic Romaine Lettuce	18	1.2	3.5	0	1.2	2.4		6	-		85		00326018
 Tanimura & Antle Boston Lettuce	16	1.2	3.1	0.3	1.1	2		0	-		47		0027918908235
 Chef Select Lettuce mix	22	1.3	2.9	0.2	0.9	1.9	0	8			100		20617011
 Waitrose Lettuce	14	1.4	1.4	0.1	1.4	1.5	0.1	8	-		100		5000169030196
-Lotte Lets Be	34	0	8	0	8	0	0	37	4	473 500	175	1	8801056290016
-Trader Joe's Baby Lettuce Mix	18	1.4	2.8	0	1.4	1.4	0	7			142		00325950
+Lotte Lets Be	34	0	8	0	8	0	0	37	4	473 500	175	1	8801056290016	can:175
+Trader Joe's Baby Lettuce Mix	18	1.4	2.8	0	1.4	1.4	0	7			142		00325950	package:142
 L'etal Du Volailler Poulet PAC jaune	172	20	0.5	10	0.5	0	2.9	68	-				20296001
-Let's Do...Organic Organic Tapioca Starch Flour	350	0	90	0	0	0	0	0	3		10		0043182005289
-Kroger Shredded Iceberg Lettuce	18	1.2	3.5	0	2.4	1.2	0	12	1		85		0011110916136
-Aldi Sweet butter Lettuce	12	1.2	2.4	0	1.2	1.2	0	12	1		85		4099100083033
-Moderna Alphabet Letters	191	6.3	38.2	0.9	0.9	1.8					110		0029243000080
+Let's Do...Organic Organic Tapioca Starch Flour	350	0	90	0	0	0	0	0	3		10		0043182005289	tbsp:10
+Kroger Shredded Iceberg Lettuce	18	1.2	3.5	0	2.4	1.2	0	12	1		85		0011110916136	cup:56.7
+Aldi Sweet butter Lettuce	12	1.2	2.4	0	1.2	1.2	0	12	1		85		4099100083033	cup:34
+Moderna Alphabet Letters	191	6.3	38.2	0.9	0.9	1.8					110		0029243000080	cup:166.7
 Garden Life Romaine lettuce	18	1.2	3.5	0.3	1.2	2.4		6	1		85		0818431000052
-Good & Gather Butter lettuce blend butter lettuce & red leaf lettuce	18	1.2	2.4	0	1.2	1.2	0	12	1		85		0085239049020
-Good & Gather Shredded Iceberg Lettuce	15	1	3	0	2	4	0	10	1		100		0085239049273
-Simple Truth Organic Organic Baby Lettuces Spring Mix	21	2.1	2.8	0	0.7	1.4		60			142		0011110911315
+Good & Gather Butter lettuce blend butter lettuce & red leaf lettuce	18	1.2	2.4	0	1.2	1.2	0	12	1		85		0085239049020	cup:42.5
+Good & Gather Shredded Iceberg Lettuce	15	1	3	0	2	4	0	10	1		100		0085239049273	cup:66.7
+Simple Truth Organic Organic Baby Lettuces Spring Mix	21	2.1	2.8	0	0.7	1.4		60			142		0011110911315	package:142
 Taylor Farms Tender Romaine Lettuce	24	1.4	4.2	0	1.4	2.8		0	1		85		0030223040224
-Laura's wholesome junk food, bite - lettes, oatmeal raisin	429	7.1	57.1	17.9	35.7	3.6	3.6	250	4	1400 330 341	28		0899707000006
-Let's Do...Organic Organic Sugar Cones	364	9.1	81.8	0	27.3			182	4	322	11		0043182003575
+Laura's wholesome junk food, bite - lettes, oatmeal raisin	429	7.1	57.1	17.9	35.7	3.6	3.6	250	4	1400 330 341	28		0899707000006	bite-lette:14
+Let's Do...Organic Organic Sugar Cones	364	9.1	81.8	0	27.3			182	4	322	11		0043182003575	cone:11
 Marketside Butter lettuce blend	18	1.2	2.4	0	1.2	1.2	0	12	1		85		0681131027861
 Greens & grains Sothwestern Salad With White Grilled Chicken, Romaine Lettuce, Corn,	136	9.3	7.7	8	2.8	1.9	2.8	235	4	160c 306 325 392 415 460	323		0760680971570
 Let's Do... Organic Tapioca Granulated	333	0	100	0	0	0	0	0	3	330	6		0043182005272
 Dole American blend romaine lettuce, iceberg lettuce, carrots, red	18	1.2	3.5	0	2.4	1.2	0	12	1		85		0071430009338
-Earth's Best Organic Letter Of The Day Cookies Very Vanilla	450	5	70	15	25	1.2	5	305	4	341 500 503	20		0023923202092
+Earth's Best Organic Letter Of The Day Cookies Very Vanilla	450	5	70	15	25	1.2	5	305	4	341 500 503	20		0023923202092	cookie:2.2
 Garden Life Lettuce Wraps	18	1.2	3.5	0	2.4	1.2	0	24	-				0818431000083
-Little Salad Bar Shredded Lettuce	12	1.2	2.4	0	1.2	1.2	0	12			85		4099100307221
+Little Salad Bar Shredded Lettuce	12	1.2	2.4	0	1.2	1.2	0	12			85		4099100307221	cup:56.7
 Mr. Lucky Romain lettuce	15	1	2	0	0	2	0		-				0796631731115
-Dole 50-50 Baby Spinach, Baby Lettuce, Baby Greens, Radicchio	14	1.4	2.1	0	0	1.4	0	56			142		0071430010976
+Dole 50-50 Baby Spinach, Baby Lettuce, Baby Greens, Radicchio	14	1.4	2.1	0	0	1.4	0	56			142		0071430010976	bag:142
 Giant Shredded lettuce	15	1	3	0	2	1	0	10	-		85		0688267572524
 Sainsbury's Sweet Gem Lettuce	14	1.2	1.3	0.5	0	1.3	0.1	8	-				01334067
 Van Dyk Farms Romaine Lettuce	18	1.8	1.8	0	0	1.8	0	0			56		0030746000019
-Bowl & basket Chopped Romaine Lettuce	24	1.2	3.5	0	1.2	2.4		6	-		85		0041190066407
+Bowl & basket Chopped Romaine Lettuce	24	1.2	3.5	0	1.2	2.4		6	-		85		0041190066407	cup:42.5
 Church Brothers Farms Green Leaf Lettuce	18	1.4	2.8	0	1.4	1.4	0	35	-		85		0885460001312
 Foxy Iceberg Lettuce	14	1.1	1	0.5	0.6	1.8	0	0	-				0073574650506
 Good & Gather Shredded Green Leaf Lettuce	20	1.6	3.1	0	0.8		0		-				0085239136539
-Marketside Spring Mix Baby Lettuce & Baby Greens	24	2.4	2.4	0	0	1.2	0	47			85		0681131355001
+Marketside Spring Mix Baby Lettuce & Baby Greens	24	2.4	2.4	0	0	1.2	0	47			85		0681131355001	cup:28.3
 Nature's Pick British Iceberg Lettuce	17	0.7	3	0.5	1.6	1.4	0.3		-				4088600087436
 Well done Lamb Lettuce	23	2	4	0.5	0	0.4	0.1	0	-				2098765678389
 Coop Little Gem Lettuce	14	1.1	1	0.5	0.6	1.8	0	23	-				5000128279932
 Simple Truth Organic Living butter lettuce	14	1.1	1	0.5	0.6	1.8	0	23	-				0011110804709
-Sweet & crunchy little gem lettuce hearts	18	1.2	3.5	0	1.2	2.4	0	6			85		0605806000416
+Sweet & crunchy little gem lettuce hearts	18	1.2	3.5	0	1.2	2.4	0	6			85		0605806000416	head:85
 Ahold Baby Butter Lettuce	24	2.4	2.4	0	0	2.4	0	77			85		0688267175558
 Good & gather Shredded romaine lettuce	24	1.2	3.5	0	1.2	2.4		6			85		0032601953829
 L'étal du Volailler Escalope de dinde milanaise	127	22	6.8	1.1		0.7	0.4		-		100		13404749
-Romaine & red leaf lettuce	18	1.2	3.5	0	1.2	2.4	0	0	1		85		0085239049006
-Romaine lettuce, spring mix, white chicken meat, roasted corn, grape	110	5	8	7	4	1	1.5	220	4	150c 330 334 415 460	100		0030223109808
+Romaine & red leaf lettuce	18	1.2	3.5	0	1.2	2.4	0	0	1		85		0085239049006	cup:42.5
+Romaine lettuce, spring mix, white chicken meat, roasted corn, grape	110	5	8	7	4	1	1.5	220	4	150c 330 334 415 460	100		0030223109808	cup:100
 Tender baby lettuces, baby greens, radicchio spring mix	24	2.4	3.5	0	0	2.4	0	112			85		0041512162602
-Trader Joe's Organic Red Butter Lettuce	12	1.2	2.4	0	1.2	1.2	0	0			85		00772846
+Trader Joe's Organic Red Butter Lettuce	12	1.2	2.4	0	1.2	1.2	0	0			85		00772846	cup:28.3
 Leto Orange Wafer	500	6.7	66.7	23.3	30	3.3			-		30		0810153910152
 Romaine Hearts Lettuce	18	1.2	3.5	0	1.2	2.4	0		-				0765321000008
 Dandy Romaine Lettuce	18	1.2	3.5	0	1.2	1.8	0		-				0033383651019
@@ -99,14 +99,14 @@ H-E-B Garden Salad Blend Iceberg Lettuce, Red Cabbage and Carrots	18	1.2	3.5	0	2
 Let's Do Organic Organic Evaporated Coconut Milk	133	0	3.3	11.7	0	0	11.7	33	-		30	1	0043182000116
 Spring mix baby lettuces & baby Greens	18	1.2	3.5	0	1.2	1.2	0	76	-				0816554020063
 Lettuce	14	1.1	1	0.5	0.6	1.8	0	23	-				0052427780010
-Cheez-It Extra Cheesy Letters	500	10.7	64.3	21.4	0	0	5.4	786	-		28		0024100128488
-H-E-B Burger Leaf Lettuce Leaves	18	1.2	2.4	0	1.2	2.4	0	65	-		85		0197870037349
-Nature’s Promise Baby Butter Lettuce	14	1.4	2.1	0	0.7	1.4	0	4	-		142		0688267585616
+Cheez-It Extra Cheesy Letters	500	10.7	64.3	21.4	0	0	5.4	786	-		28		0024100128488	pouch:28
+H-E-B Burger Leaf Lettuce Leaves	18	1.2	2.4	0	1.2	2.4	0	65	-		85		0197870037349	leave:14.2
+Nature’s Promise Baby Butter Lettuce	14	1.4	2.1	0	0.7	1.4	0	4	-		142		0688267585616	container:142
 Piri Chicken Mayo Lettuce	225	11.3	32.9	5.2	2.1		0.7	552	-				5065009321261
-Woolworths Egg & Lettuce on mixed grain	242	9.9	18.6	13.6	1.3	2.8	2	361	4	160c 260 330 471 472e 481	171		9339687387489
+Woolworths Egg & Lettuce on mixed grain	242	9.9	18.6	13.6	1.3	2.8	2	361	4	160c 260 330 471 472e 481	171		9339687387489	sandwich:171
 Lets Party Garlic and Herb Cheese Bites	282	4.4	24.7	17.7	2.7	2.5	6.5	284	4				4088600566191
 Morrisons Little Gem Lettuce	16	0.8	1.8	0.5	1.8	0.9			-		80		5010251724360
-Let's Party Teriyaki Chicken Bao Buns	214	7.1	33.6	5.4	5.7	1.8	1.1	350	-		28		4061461312817
+Let's Party Teriyaki Chicken Bao Buns	214	7.1	33.6	5.4	5.7	1.8	1.1	350	-		28		4061461312817	bun:28
 Let’s Party Filo Prawns	270	10	32.4	10.7	2.4	1.7	2.4	358	-		100		4061462626623
 Waitrose Bacon Lettuce Tomato	385	18.1	46.2	13.3	4.7	3.9	3.4	389	-				5000169662748
 Tesco Little Gem Lettuce	16	0.8	1.7	0.5	1.7	0.9	0.1	0	1		40		10016503
@@ -115,12 +115,12 @@ Coles Kitchen Egg And Lettuce Sandwich	207	9.1	21.6	8.6	0.7	2.7	1.4	292	4	1450 1
 M&S Food Little Gem Lettuce	11	0.2	1.4	0.1	1.4	1.5	0.1	8			80		00900911
 Eurogroup Italia Lamb‘s Lettuce	17	2	0.5	0.2	0	2.3	0	2	1				8033803723830
 Let's Party (Aldi) Chocolate & Hazelnut Churros	328	5.6	44.7	13.5	13.3	2.4	1.6	164	4	322	16		4088600030418
-Lets Party Nacho Chicken Bites	226	16.3	21.1	8.4	1.1	1.1	1.6	1	4	160c 270	19		4088600538754
+Lets Party Nacho Chicken Bites	226	16.3	21.1	8.4	1.1	1.1	1.6	1	4	160c 270	19		4088600538754	bite:19
 Ippolito Fruit & Produce Boston Lettuce	15	1.3	1.3	0.2	0.7	1.2	0	8	1				0033383450377
-Co-op Bacon Lettuce & Tomato with Mayonnaise on Malted Bread	222	12	23	8.4	2.1	3.4	1.9	324			173		5000128591508
+Co-op Bacon Lettuce & Tomato with Mayonnaise on Malted Bread	222	12	23	8.4	2.1	3.4	1.9	324			173		5000128591508	pack:173
 By sainsbury's Spaghetti Letters	115	1	4.8	9	0.2		0.8	2680	-				00272384
 Let’s pasta Lobster, Shrimp & Lemon Ravioli	234	10.8	38.3	4.2	0	1.8	2.4	257	-		167		0775867020255
-Waterbridge Milk Chocolate Letter	538	6.2	55.4	32.3	53.8	0	20	69	4	322	65		0777034002101
+Waterbridge Milk Chocolate Letter	538	6.2	55.4	32.3	53.8	0	20	69	4	322	65		0777034002101	piece:65
 Let's pasta Ravioli Braised Wagyu Beef	420	24	61	9		3	2	310	4	235 460	167		0775867020521
 Let's Mingle Yummy Coconutty Sri Lankan Curry	303	12	42.7	8	10.7	20	1.3	3987	-		8		9350465010009
 Chocolat love letter	538	6.2	55.4	32.3	53.8		20	69	-				0777034005607
@@ -129,31 +129,31 @@ Fresh Express Butter supreme lettuce	18	1.4	2.8	0.2	0.7	1.8	0.1		-				0071279221
 Fresh Express Sweet Butter Green Butter Lettuce	15	1.2	2.4	0.2	0.6	1.2	0		-				0071279221045
 Iceberg Garden Lettuce	18	1.2	3.5	0	2.4		0		-				0071279104126
 Leclerc Let’s go nuts	486	17.1	37.1	37.1	8.6		5.7	743	-				0064042490168
-Let's Party Aldi Garlic And Herb Breaded Prawns	317	11.8	27.1	17.2	1.8	3.5	7.9	681	-		32		4061462631610
+Let's Party Aldi Garlic And Herb Breaded Prawns	317	11.8	27.1	17.2	1.8	3.5	7.9	681	-		32		4061462631610	pack:128
 Let's Pasta Rosee Sauce	80	0.8	6.4	6.4	4	1.6	3.6	228	-		125	1	0775867000011
-Let's Pasta Veal And Herb Tortelloni	263	12	47.3	3	0	1.8	0.9	449	-		167		0775867010034
-Lidl Prawn Mayonnaise Bacon, Lettuce & Tomato Chicken Salad Sandwich	187	11.1	21.5	5.9	1.7	1.7	1.2	1027	-		272		4056489900849
+Let's Pasta Veal And Herb Tortelloni	263	12	47.3	3	0	1.8	0.9	449	-		167		0775867010034	package:501.5
+Lidl Prawn Mayonnaise Bacon, Lettuce & Tomato Chicken Salad Sandwich	187	11.1	21.5	5.9	1.7	1.7	1.2	1027	-		272		4056489900849	pack:272
 L’etal du volailler Plateau de poulet	187	17	0.6	13	0.6		3.8	1520	-		1000		20815530
 Nature's Pick Iceberg Lettuce	19	0.9	3	0.1	2	1.2	0		-				4088600087429
 Market Grab and Go Egg Salad & Lettuce on White	263	8.9	22.1	15.8	2.6	1.1	3.2	363	-		190		0628097400086
 BLACKlabel Roast beef, Cheese & Lettuce on White	186	12.7	20.5	5.9	1.8	1.4	2.7	659	-		220		0628097400260
 Black Label by CLASSIC Halal Chicken Salad & Lettuce on White	176	11	21.4	4.8	1	1	1	300	-		210		0628097402714
-Carrousel Iceberg Lettuce	15	1	2	0	0	1	0	20	-		100		0628196002211
-L'Etoile Acadienelne Meat Lover Sub	226	12.3	21.9	9.7	1.9	0.6	3.9	819	-		155		0063997001856
+Carrousel Iceberg Lettuce	15	1	2	0	0	1	0	20	-		100		0628196002211	cup:66.7
+L'Etoile Acadienelne Meat Lover Sub	226	12.3	21.9	9.7	1.9	0.6	3.9	819	-		155		0063997001856	sub:155
 L'Étoile Acadienne Star Boudin Blood Pudding	236	10.9	1.8	20	0	0	7.3	491	-		55		0063997001993
-L'étoile Acadienne Star Head Cheese Tête Fromagee	110	6	0	9	0	0	3	470	-		58		0063997001986
-Let's Cook Greek - Artichokes Ala Polita Barba Stathis	79	3	17	1	2	4	0	60	-		100		5201262224080
-Let's Pasta Carbonara Ravioli	263	12	37.1	7.2	0	1.8	1.4	237	-		167		0775867020538
+L'étoile Acadienne Star Head Cheese Tête Fromagee	110	6	0	9	0	0	3	470	-		58		0063997001986	cup:232
+Let's Cook Greek - Artichokes Ala Polita Barba Stathis	79	3	17	1	2	4	0	60	-		100		5201262224080	cup:33.3
+Let's Pasta Carbonara Ravioli	263	12	37.1	7.2	0	1.8	1.4	237	-		167		0775867020538	package:501.5
 Let's Pasta Herb And Veal Mushroom Ravioli	222	12	37.7	2.7	0	1.8	0.9	317	-		167		0775867020170
-Leto Caramio - Caramel Filled Hard Candy	429	2.4	81	10.7	61.9	0	4.8	83	-		42		0810153912668
-Leto Cheddar Cheese Filling Crackers	542	8.3	58.3	29.2	16.7	0	12.5	792	-		24		0810153910350
-Leto Cookies And Creme Wafer Cookies	515	6.1	72.7	21.2	33.3				-		33		0810153910572
-Leto Peanut Butter On Toasted Sandwich Crackers	542	8.3	58.3	29.2	16.7	0	12.5	792	-		24		0810153910527
+Leto Caramio - Caramel Filled Hard Candy	429	2.4	81	10.7	61.9	0	4.8	83	-		42		0810153912668	piece:6
+Leto Cheddar Cheese Filling Crackers	542	8.3	58.3	29.2	16.7	0	12.5	792	-		24		0810153910350	package:24
+Leto Cookies And Creme Wafer Cookies	515	6.1	72.7	21.2	33.3				-		33		0810153910572	piece:5.5
+Leto Peanut Butter On Toasted Sandwich Crackers	542	8.3	58.3	29.2	16.7	0	12.5	792	-		24		0810153910527	emballage:24
 Leto Peanut Butter Sandwich	542	8.3	58.3	29.2					-		24		0810153910343
-Let’s Pasta Beef Tortellini	275	13.2	47.3	3.6	0	1.2	1.2	449	-		167		0775867000219
-Let’s Pasta Parachute, Fig & Masculine Ravioli	246	10.2	41.3	4.2	1.8	1.8	2.4	204	-		167		0775867020316
-Let’s Pasta Tortelloni Four Cheese	275	10.8	48.5	4.2	0.6	1.8	1.5	179	-		167		0775867000233
-Summerhill Market Asian Lettuce Wrap With Chicken	267	23.7	10.4	14.8	5.2	0.7	3.3	519	-		135		0257555017995
+Let’s Pasta Beef Tortellini	275	13.2	47.3	3.6	0	1.2	1.2	449	-		167		0775867000219	du paquet:501.5
+Let’s Pasta Parachute, Fig & Masculine Ravioli	246	10.2	41.3	4.2	1.8	1.8	2.4	204	-		167		0775867020316	package:501.5
+Let’s Pasta Tortelloni Four Cheese	275	10.8	48.5	4.2	0.6	1.8	1.5	179	-		167		0775867000233	package:501.5
+Summerhill Market Asian Lettuce Wrap With Chicken	267	23.7	10.4	14.8	5.2	0.7	3.3	519	-		135		0257555017995	container:540
 Wegmans Chicken Caesar Romaine Lettuce, White Meat Chicken, Parmesan Cheese	290	23.4	7.3	18.7	1.1	1.1	2.8	463	-		100		0077890515686
 Bacon Lettuce Tomato	189	8.4	18.8	8.4	2.9	1.9	2.4	320	-				5029730074568
 Bines a l’etable guatemala polochic valley	543	8.6	45.7	37.1	25.7		22.9	0	-				0738964552630

@@ -15,14 +15,14 @@ Céréal BIO Quinoa au naturel	156	4.2	21	4.6	0.9	6	0.6	236	3		220		317568115213
 Nestlé S.PELLEGRINO eau minérale naturelle gazeuse 50cl PET snacking	0	0	0	0	0	0	0	0			200	1	8002270116544
 Saint-Antonin SAINT ANTONIN Eau Minérale Naturelle Naturelle 1 L	0	0	0	0	0	0	0	0	1			1	3760021251184
 Marque Repère Filets maquereau naturel	238	19	0	18	0	0	4.1	220	3		95		3564700747322
-Carrefour Filets de Maquereaux au Naturel	172	23	0	9	0	0	3	356	3		95		3560071175856
+Carrefour Filets de Maquereaux au Naturel	172	23	0	9	0	0	3	356	3		95		3560071175856	can:95
 Cap Rousset Sardines au naturel	149	23	0.5	6.3	0	0	2.2	271			100		3251870003838
 Mondelez Norge As Philadelphia Naturell 500g	226	5.4	4.3	21	4.3	0.2	14	300	4	330 412			7622400005947
 Ebly Blé naturel	135	4.7	27	0.5	0.5	2.2	0.1	4	1		62		3487400004437
 Petit Navire Thon entier au naturel albacore	109	25	0	1	0	0	0.5	400	3				3019081239862
 Odyssée Filets de maquereaux au naturel 176g	190	22	0.6	11	0.5	0.5	3.6	356	3		100		3250392798390
 Carrefour Sardines au naturel	161	22	0	8.1	0	0.5	2.6	400	3				3560071267995
-Olympic Yogourt naturel	34	4	5.1	1.7	2.9	0	1.1	43	3		175		0059161702155
+Olympic Yogourt naturel	34	4	5.1	1.7	2.9	0	1.1	43	3		175		0059161702155	cup:233.3
 Ain ifrane Aïn Ifran Eau minérale naturelle	0	0	0	0	0	0	0	3	1		1000	1	6111251420272
 Irresistibles Amandes naturelles	580	20	20	50	2	12	4		-		50		0059749963237
 Connétable Sardines sans arêtes au naturel	156	22	0	7.6	0		2.5	360	4		98		3263670126518
@@ -44,10 +44,10 @@ Connétable Filets maquereaux au naturel	220	19	0	16	0	0	3.8	354	3		79		32636708
 Carrefour Thon entier au naturel	113	26	0.5	1	0.5	0	0.3	400	3		100		3560070955527
 Taureau Ailé Basmati Naturellement Parfumé	147	2.9	29	1.7	0	1.2	0.4	8	4	322	220		3760341070601
 Bonne Maman Riz Au Lait A La Vanille Naturelle	155	3.3	22	5.9	14	0.2	3.8	32	4		100		3608580908197
-Phare d'Eckmühl SARDINES DE BRETAGNE au naturel	173	22	0	8.4	0	0	2.6	360	3		100		3263670138016
+Phare d'Eckmühl SARDINES DE BRETAGNE au naturel	173	22	0	8.4	0	0	2.6	360	3		100		3263670138016	fishe:16.7
 Hayet Eau minérale naturelle	0	0	0	0	0	0	0	16			1500	1	6194039501011
 Volvic Eau minerale naturelle	0	0	0	0	0	0	0	2	1			1	3057640269813
-Nixe Thon Albacore entier au naturel	125	27.1	0	1.8	0	0	0.7	412	3		140		20275693
+Nixe Thon Albacore entier au naturel	125	27.1	0	1.8	0	0	0.7	412	3		140		20275693	can:140
 Marque Repère Eau Minérale Naturelle des Alpes	0	0	0	0	0	0	0	0	1			1	3564700126790
 Vittel Eau minérale naturelle	0	0	0	0	0	0	0	1	1		1000	1	3179732333919
 Saguaro Eau minérale naturelle	0	0	0	0	0	0	0	2	1		1000	1	4056489105565
@@ -62,7 +62,7 @@ Iga Croissant naturel nouveay	387	8.1	45.2	17.7	8.1	1.6	8.2	194	4	1100 322	62		0
 Naturally Imperfect / Naturellement Impartits Hot Peppers - Piquillons	31	0.8	4.5	0.3	2.7	1.5	0.1	8	1				0060383159801
 Saint amand St Amand Eau Minérale Naturelle pétillante aromatisée CITRON 50CL	0	0	0	0	0	0	0	3	4	290		1	3162850121988
 Naturellement bio Graines de courge crues	618	29.5	5.4	49.1	1.4	6	8.7	7	1				0083747000502
-Maple Leaf Natural Bacon naturel Original	400	14	0	40			14	620			50		0063100219406
+Maple Leaf Natural Bacon naturel Original	400	14	0	40			14	620			50		0063100219406	slice:25
 Kirkland Natural Spring Water (Eau De Source Naturelle)	0	0	0	0	0	0	0	0	1				0096619500666
 Compliments Jus orange Pur et Naturel	44	0.8	10.4	0	8.4		0	0	-				0055742566765
 Danone Yogourt 100% naturel - sans sucre ajouté	60	4	6	2.5	5		2	40	-				0056800561425
@@ -108,12 +108,12 @@ Phare d'Eckmühl Foie de morue au naturel -50% de sel	560	4.6	2.3	59	0	0.8	9.7	1
 St Mamet Pêches 🍑avec jus naturel	62	0.5	14	0	12	1.1	0	0	3	330			3080920100186
 Eau minérale naturelle	0	0	0	0	0	0	0	2	1				26075518
 Naturel crunchy MÜSLI WHITE CHOCOLATE & COOKIES	464	7.7	70.4	18	24	5.4	8.1	176	-				3858889364822
-Avril Naturellement Sélectionnée Sauce pour pâtes Puttanesca biologique	56	1.6	5.6	3.2	5.6	1.6	0.4	600	3		125	1	0083747003855
+Avril Naturellement Sélectionnée Sauce pour pâtes Puttanesca biologique	56	1.6	5.6	3.2	5.6	1.6	0.4	600	3		125	1	0083747003855	cup:250
 Cedar Riz Basmati Brun Naturel	378	6.7	75.6	3.3	0		0	0	-				0062356540371
 Claude Vinel Miel naturel	68	0	17	0	16				2				0777424027509
 Dainty Riz brun naturel	378	6.7	77.8	2.2	0	4.4	0		-				0062356506544
 Kirkland Beurre d'arachide naturel	625	25	21.9	46.9	6.2		6.2	0	-				0096619896820
-Lafleur Naturel Original Bacon	438	37.5	0	31.2			12.5	1812	-		16		0065305720480
+Lafleur Naturel Original Bacon	438	37.5	0	31.2			12.5	1812	-		16		0065305720480	slice:8
 Natrel Lait naturel chocolat	48	3.6	6	1	1	0.4	0.6	88	-		250	1	0064420320209
 Breuvage à base d'eau naturellement aromatisée aux fruits	0	0	0	0	0		0	100	-				0067311004059
 Uncle Ben's Riz selection naturelle	314	8.6	68.6	1.4	2.9		0	1429	-				0058496436285
@@ -124,15 +124,15 @@ Fumée liquide à saveur naturelle d'Hiclory	5	0	2	0	0		0	0					0069618811507
 Amandes naturelles	600	20	22	52	4	10	4	0	-				0064210034392
 Ben's Original Riz avec aromes naturels de parmesan et beurre	356	8.9	75.6	2.2	0	0	1.1	667	-				0058496459802
 Beurre d’arachide naturel	667	26.7	20	53.3	6.7	6.7	6.7	0	-				0628068420051
-Deli Charcuterie Naturelle	111	20.4	1.9	0.9	1.9	0	0.4	815	-		54		63000191
+Deli Charcuterie Naturelle	111	20.4	1.9	0.9	1.9	0	0.4	815	-		54		63000191	tranche:18
 La Croix Boisson d’eau gazeuse à l’essence naturelle de pêche-poire	0	0	0	0	0	0	0	0	-				0012993103026
-Maple Leaf Saucisse naturelle	340	16	2	30	2	0	10	480	-		50		0063100479909
+Maple Leaf Saucisse naturelle	340	16	2	30	2	0	10	480	-		50		0063100479909	sausage link:25
 Metro Pacanes naturelles	666	10	13	73	3		6	0	-				0059749963206
 Miel naturel	60	0	17	0	16	0	0		2				0777424375013
 Miel naturel non pasteurisé	300	0	85	0	80		0	0	2				0811430000047
 Miel pur et naturel Sarrasin	350	0	85	0	85		0	0	2				0626665000508
-Natrel Naturel	110	9	13	2.5	12	0	1.5	100	-		250	1	0064420010216
-NaturellementBio Shelled Hemp Hearts	567	33.3	13.3	46.7	3.3	13.3	5.3	13	-		15		0083747002230
+Natrel Naturel	110	9	13	2.5	12	0	1.5	100	-		250	1	0064420010216	cup:250
+NaturellementBio Shelled Hemp Hearts	567	33.3	13.3	46.7	3.3	13.3	5.3	13	-		15		0083747002230	tbsp:15
 Les Fermes Valens Currywurst - Saucisses Naturelles	122	20	1.1	3.3	0	0	1.1	611	-		90		0628055101116
 Amandes naturelles entières	578	22	20	50	3.2		3.4		-				0001630000071
 Avelines naturelles écalées	628	15	16	60	4		4.4	0	-				0001630000101
@@ -152,8 +152,8 @@ Tip Natürliches Mineralwasser naturell	0	0	0	0	0	0	0	4	1			1	4335718173408
 Arla CULTURA Kefir Naturell	54	3.5	3.7	2.5	3.7	0	1.6	32			100		7311870011724
 Eldorado Naturell Granola med hvete, havre og rug	379	9.4	78	7.3	8.8	18	0.8	68	4				7035620068614
 Coop Yoghurt Naturell	56	3.5	3.7	3	3.7		1.9	39	-			1	7300156491763
-Udi's Au Naturel Granola	400	10	63.3	13.3	23.3	6.7	0	0	3		30		0698997806158
-Natureland Virgin Coconut Oil	857	0	0	100	0	0	92.9	0	4	160c 330 551 621 635	14		0709993321122
+Udi's Au Naturel Granola	400	10	63.3	13.3	23.3	6.7	0	0	3		30		0698997806158	cup:120
+Natureland Virgin Coconut Oil	857	0	0	100	0	0	92.9	0	4	160c 330 551 621 635	14		0709993321122	tbsp:14
 Natureland Maple syrup	367	0	91.7	0	88.3			8	2		60		0709993312014
 Plus Smeerkaas naturel 20+	138	17	2	6.9	2	0.1	4.5	2					8718989965297
 Bio Organica Italia Lupin au naturel	90	12.9	4.8	0.8		5.9	0.1				60		0079019020774
@@ -161,8 +161,8 @@ Løgismose Kefir naturel	47	3.5	4.7	1.6	4.7		1		-		100	1	5713507100382
 Naturel Organic Pesto Basil	460	3.8	7.1	47.6	2.9	1.6	11.3	700	-		45		8888025124435
 Naturellement Bio Céréales de quinoa biologique	350	16.7	70	2	13.3	2.7	0		-		30		0083747002919
 Protein Ocean Natürel Sızma Zeytinyağı Sprey	900	0	0	100			16		-				8682696700017
-Zeta Crostini Naturell	451	11	65	16	3.5		2.5	865	-		5		7350002400883
-Plus Luchtige Crackers Naturel	385	13	70	4	3.5	8.4	0.5	120	-		8		8710624458690
+Zeta Crostini Naturell	451	11	65	16	3.5		2.5	865	-		5		7350002400883	crostini:5
+Plus Luchtige Crackers Naturel	385	13	70	4	3.5	8.4	0.5	120	-		8		8710624458690	cracker:7.5
 Naturellementbio Pois chiches	101	5.6	17.6	1.6	3.2	3.2	0	138			125		0083747000267
 Maple Leaf Jambon fumé naturel au miel	140	16	7	5	6		2	880	3		100		0063100284619
 Les Fermes Valens Saucisse Naturel miel et ail	122	20	1.1	3.3	0	0	1.1	667	3				0628055101109
@@ -175,7 +175,7 @@ Crevettes Naturelles	72	14.4	0.8	0.4	0		0.2	464	-				0731149654228
 Danone 100% Naturelle	60	4	6	2.5	5		2	40	-				0056800561418
 Kirkland Beurre d’arachide naturel crémeux	625	25	21.9	46.9	6.2	9.4	6.2	0	-				8081389896813
 Maple Leaf Dinde naturelle	200	35	4	5	1	0	1.5	650	-				0063100286415
-Naturellement inspuité Lanières de Dinde Assaisonnées Rôtisserie	100	20	3	1	1				-		100		0062201485901
+Naturellement inspuité Lanières de Dinde Assaisonnées Rôtisserie	100	20	3	1	1				-		100		0062201485901	strip:14.3
 Perrier Eau de source naturelle gazéifiée	0	0	0	0	0		0	0	-			1	0055000203968
 Popcorn saveur naturelle	380	12	72	8	0	14	3	210	-				0055722558759
 Rheintal Saucissons secs naturel	169	26.2	1.5	6.2	1.5	0	3.1	1292	-		65		0629223000279
@@ -199,7 +199,7 @@ Great Value Eau araumatisée naturellement	0	0	0	0	0		0		-				0628915828832
 Great Value Gaufrettes a la vanille aromatisées naturellement	160	2	24	7	15		5	45	-				0605388932457
 Koyo Galettes de riz naturelles Sarrasin non salé	350	0	80	0	0		0	0	-				0065493000036
 La Croix Eau Gazéifiée à l’essence naturelle de fruit de la passion	0	0	0	0	0		0	0	-				0012993321017
-Les Fermes Valens Saucisses Naturelles	122	20	1.1	3.3	1.1	0	1.1		-		90		0628055101093
+Les Fermes Valens Saucisses Naturelles	122	20	1.1	3.3	1.1	0	1.1		-		90		0628055101093	sausage:90
 Maple Leaf Bacon de dos naturel	100	18.3	0	1.7	0	0	0.8	700	-				06304117
 Natrel Naturel Plus	72	7.2	3.6	3.2	3.6		2		-				0064420320162
 Naturel honey	300	0	85	0	80		0	0	2				0883345006292
@@ -218,8 +218,8 @@ Irrésistible Naturel garlic flavour olive oil	800	0	0	90			15		-		10	1	00597499
 Tim Hortons Tisane aux arômes naturels et artificiels – Épices d'automne	1	0.1	0.2	0	0		0	0	-				0063209096885
 Kirkland Signature Eau de Source Naturelle	120	22.4	0	2.8			0.4	44	-		125		0255503834915
 Le Caveau Pain Carré Blé Integral Levain Naturel	240	10	48	4		8			-		50		0794811270591
-Les Jus Naturels Ben's Hibiscus Fraise Jus	40	0.1	10.4	0	10	0.4	0	2	-		250	1	0628942826818
-Snaturelk Rouleaux Fruits Naturels	300	5	77.5	1.2	50	12.5	0	6	-		8		0990312498148
+Les Jus Naturels Ben's Hibiscus Fraise Jus	40	0.1	10.4	0	10	0.4	0	2	-		250	1	0628942826818	cup:250
+Snaturelk Rouleaux Fruits Naturels	300	5	77.5	1.2	50	12.5	0	6	-		8		0990312498148	rouleau:8
 Allier naturels	60	0.7	11.3	1.7	7.3	2	0.3		-				0628915642254
 Amandes naturelle	633	20	20	60	6.7	10	5	0	-				0623658027269
 Amandes naturelles de Californie	208	8	7	18	2	4	1.4	0	-				0623157000305

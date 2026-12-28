@@ -3,12 +3,12 @@ Le Gaulois L'escalope Cordon Bleu Poulet	236	14	15	13	1.6	1.6	3.5	320	4	300 331	
 Le Gaulois L'escalope Cordon Bleu Dinde	232	14	15	12	1.7	1.8	3.3	320	4	300 331	100		3266980028428
 Belvoir Farm Elderflower Cordial	17	0	4.3	0	4.2	0	0	0	3	330	35	1	5022019010202
 Belvoir Farm Ginger Cordial	17	0	4.5	0	4.5	0	0	0	3		25	1	5022019090204
-Cordova Stuffed Green Olives	167	2.7	6.7	13.3			2.7	933			15		0667888268504
+Cordova Stuffed Green Olives	167	2.7	6.7	13.3			2.7	933			15		0667888268504	olive:3.8
 Nature De France 2 Cordons Bleus De Poulet Bio	233	14	14	13	0.6	2.2	3.1	400	3		100		3422210438065
 Bottle Green Elderflower Cordial	18	0	4.4	0	4.4	0	0	0	4	330	6	1	5021812000656
 Père Dodu Cordon Bleu Poulet	201	14	15	9.1	1.5	2.1	2.1	440	4	202 300 331	100		3596690128041
 Picard Cordons Bleus	207	16	14	9.7	0.6	1	2.6	400	4		100		3270160883790
-L'Atelier Père Dodu Escalope Cordon Bleu de qualité supérieure	244	18	11	14	0.5	1.5	3.9	228	3		100		3596690773098
+L'Atelier Père Dodu Escalope Cordon Bleu de qualité supérieure	244	18	11	14	0.5	1.5	3.9	228	3		100		3596690773098	piece:50
 Père Dodu Escalope Cordon Bleu au Comté	209	15	14	10	0.8	1.3	2.9	340	4	202 300 331	100		3596690135049
 Père Dodu Cordon bleu de dinde	201	14	15	9	1.2	1.8	2.1	400	4	202 300 331	100		3596690760494
 Bottle Green Pomegranate and Elderflower Cordial	285	0	67.5	0	67.5		0	0	4	330	7	1	5021812002742
@@ -17,7 +17,7 @@ Le Gaulois Cordons Vegetal	253	17	18	12	1.9	2.4	1.8	480	4	331 333 407 415	100		3
 Cordon Bleu Ragout de boulettes	300	18	9	21	0	1	8	1240	-		230		0064300202250
 Belvoir Farms Raspberry & Lemon Cordial	17	0	4.1	0	3.9				3	330	100	1	5022019480203
 Belvoir Farm Blueberry & Blackcurrant Cordial	21	0	5.2	0	4.9	0	0	0	3	330		1	5022019560202
-Advancepierre Barber Foods Cordon Bleu Stuffed Chicken Breasts	193	15.7	10	10	0.7	0	3.6	493	4	250 316 330 401 450 500	140		0073461021082
+Advancepierre Barber Foods Cordon Bleu Stuffed Chicken Breasts	193	15.7	10	10	0.7	0	3.6	493	4	250 316 330 401 450 500	140		0073461021082	piece:140
 Picard Cordons Bleus Au Comté Aop	206	18	8.7	10.7	0.5	0.9	3.4	446	4		150		3270160881895
 Rügenwalder Mühle Vegane Cordon Bleu Alternative mit Sojaprotein	209	12	13	11	0.6	5	0.9	600	4	160a 163 461	100		4000405005026
 Lidl Deluxe Elderflower Cordial	211	0	52.8	0	52.8	0	0	53	4	330	250	1	4056489898139
@@ -27,7 +27,7 @@ Marie Cordon Bleu de Dinde et Coquillettes à l'Emmental	196	7.8	16	11	1.4	1	3.7
 Maître CoQ Cordon Bleu	231	11	17	13	2	0	3	520	4	250 330 331 407 407a 452	100		3230890033131
 Les Volailles du Chef Cordons bleus de poulet	228	12	17	12	2	2	2.9	4480	4	250 330 331 407 407a 452			4056489039556
 Maître CoQ Cordon bleu de poulet	232	10	16	14	1.9	0	3.5	520	4	250 330 331 407 407a 452			3230890014000
-Pierre Cordon Bleu	176	17	10.4	7.7	1.1	0.5	2.5	451	4	160b 250 316 330	182		0073461000315
+Pierre Cordon Bleu	176	17	10.4	7.7	1.1	0.5	2.5	451	4	160b 250 316 330	182		0073461000315	piece:182
 Cordialsa Chiky chocolate cookies paq	488	5	67.5	21.8	25		13.5	275	-				0086581010881
 Green Cordial Plump Summer Raspberry	19	0	4.5	0	4.5	0	0	0	4	330			5021812004906
 Robinsons Pressed Pear & Elderflower Fruit Cordial	18	0	4.2	0	4.2		0	8	4	223 330 331 960		1	5010102240483
@@ -35,12 +35,12 @@ Vimto Cordial 1L	19	0	4.7	0	4.7		0	12	4	202 211 330 331 950 955	50	1	50104380130
 Cordon Bleu Bar-B-Q Sauce	22	0	5	0.3	0	0	0	700	4	150 330 621	60	1	0064300400823
 Cordon Bleu 3 Peppercorn Sauce	67	1.7	6.7	3.3	1.7	0	1.7	500	4	322	60	1	0064300451108
 Robinsons Blackberry, Cranberry and Sloe fruit cordial	18	0	4.2	0	0.9	0	0	0				1	5010102243859
-Cordon Bleu Meatballs In Gravy With Round Potatoes	117	4.4	7.6	7.8		0.7	2.9	4	4	150 322 412 415	410		0064300214154
+Cordon Bleu Meatballs In Gravy With Round Potatoes	117	4.4	7.6	7.8		0.7	2.9	4	4	150 322 412 415	410		0064300214154	o:1
 Cordon Bleu Sauce pour boeuf haché	25	0.7	5	0				500	4	150c 621	60	1	0064300434149
 Selection Cordon bleu	218	14.1	13.4	12	2.1		3.2	2280	-				0059749894128
-Cordon Bleu Slow Cooker Sauce	14	0.3	2.9	0				686	-		105	1	0064300551112
+Cordon Bleu Slow Cooker Sauce	14	0.3	2.9	0				686	-		105	1	0064300551112	cup:210
 Belvoir Elderflower & Rose Cordial	16	0	4	0	3.3		0	0	3	330	25	1	5022019590209
-Tyson Cordon Bleu Raw Stuffed Chicken Breast	193	15.7	10	10	0.7	0.7	3.6	493	4	160b 250 316 330 450 500	140		0023700060273
+Tyson Cordon Bleu Raw Stuffed Chicken Breast	193	15.7	10	10	0.7	0.7	3.6	493	4	160b 250 316 330 450 500	140		0023700060273	piece:140
 Ja! Hähnchen Mini Cordon Bleu	190	18	11	8	1.1	1	3.5	393	-		100		4070308060767
 Belvoir Lime Cordial	19	0	4.7	0	4.5	2	0	0	3		100	1	5022019130207
 Belvoir Cherries And Berries Cordial No Added Sugar	5	0	1.1	0	1.1			0	4	330 440 960a	100	1	5022019630202
@@ -50,30 +50,30 @@ Robinsons Fruit Cordials Elderflower	17	0	4.2	0	4.2		0	12	-		100	1	5010102341203
 Bottle Green Mango And Passion Fruit Cordial	19	0	4.5	0	4.5		0	0	4	330	7	1	5021812005569
 Deluxe Lidl Ginger Cordial	216	0	54.1	0	54.1	0	0	52	3	330	500	1	4056489898146
 Honey- Lemon & Ginger Cordial Belvoir Farm	16	0	4	0	4				-		200	1	5022019550203
-Queen Anne Cordial Cherries	395	0	79	7.9	71	0	5.3	26	4	1103 129 202 211 220 322 330 476	38		0043268800029
-Barber Foods Cordon Bleu Raw Stuffed Chicken Breasts	190	16.1	9.5	9.5	0.6	0.6	3	321	4	250 316 330 471	168		0031602000129
+Queen Anne Cordial Cherries	395	0	79	7.9	71	0	5.3	26	4	1103 129 202 211 220 322 330 476	38		0043268800029	piece:19
+Barber Foods Cordon Bleu Raw Stuffed Chicken Breasts	190	16.1	9.5	9.5	0.6	0.6	3	321	4	250 316 330 471	168		0031602000129	piece:168
 Cottee's Passiona Passionfruit Flavoured Cordial	21	0	4.7	0	4.7	0	0	3	4	102 110 211 223 330 960	250	1	9300614001280
 Meijer Cordon Blue filled with blend cheese & cooked ham	257	15.7	7.9	17.9	0.7	0.7	5	571	4	160c 200 250 341 500 554	142		0886926292688
 Buderim Refresher Cordial No Sugar	5	1.2	0.3	0.2	0.2	0.6	0.2		4	211 330 415 460 955 960			9310371162339
-Devour Cordon Bleu Mac & Cheese With Chicken	162	12.1	11.4	7.7	1.4	0.7	3.4	377	4	407 415	297		0025155000194
+Devour Cordon Bleu Mac & Cheese With Chicken	162	12.1	11.4	7.7	1.4	0.7	3.4	377	4	407 415	297		0025155000194	container:297
 Private Selection Amaretto Cherry Cordial Ice Cream	241	2.7	29.5	12.5	24.1	0.9	7.1	49	4	330 407 410 412	112		0011110014207
 Sainsbury's Lime cordial	5	0.5	0.8	0.5	0.5		0.1		4	202 223 331			00173278
 Vimto Cordial	2	0	0.3	0	0.3	0	0	4	4	202 211 296 330 331 950 955			5010438020438
 Jack's Farm Mini Chicken Cordon Bleu	212	17.7	13.3	9.9	0.6	0.7	2.4	344	-				4070757128957
 Kaufland Veganes Cordon Bleu	196	10.1	12.1	10.5	1.1	6.4	0.8	504	-				4260431780131
 Le gaulois Lot 2 étuis Cordon Bleu De Poulet X2	214	15	13	11	1.6	1.6	3	332	4	301 331 401 407			3266980076368
-World's Finest Chocolate Cordial cherries	395	0	79	7.9	71	0	5.3	26	4	1103 129 202 211 220 322 330 476	38		0043268800937
+World's Finest Chocolate Cordial cherries	395	0	79	7.9	71	0	5.3	26	4	1103 129 202 211 220 322 330 476	38		0043268800937	piece:19
 Waitrose Cherries and Berries Cordial	19	0	4.6	0	4.5	0	0	0	-			1	5000169625033
 Chicken cordon bleu	155	14.8	11.3	5.6	0.7		1.8	493	-				0091945993311
 Co Op Co-op Lime Cordial 1 Litre	2	0.5	0.5	0.5	0.5	0.5	0		-				5000128945363
 The Feel Bar Chocolate Chip Cookie Dough + Cordyceps	316	26.3	33.3	14	8.8	21.1	2.6	105	-		57		0860011850618
 Tesco Chicken, Cordon Bleu, kievs	195	18.5	10.7	8.5	1.6	0.8	2.5	198	-		215		5059697762901
-Bickford's Lime Juice Cordial No Added Sugar	12	0.2	2.2	0.2	0.6		0.2	128	-		50	1	9349277001077
+Bickford's Lime Juice Cordial No Added Sugar	12	0.2	2.2	0.2	0.6		0.2	128	-		50	1	9349277001077	diluted cup:50
 Cordialsa Club Extra Original(cajas)	460	8	64	18	8	4	8	760	-				0086581211318
 Cordon Bleu	196	17	8.9	10.7	0.9	0	3.1	339	-				0073461908765
 Cordyceps-M	0	0	0	0	0	0	0	0	-		1		0628110068057
 Iglo Cordon Bleu	213	13	17	10		1.2		386	-				5000116128754
-Gut & Günstig Schweine Cordon Bleu	215	17	15	9.5	1		2	398	-		168		4311501185070
+Gut & Günstig Schweine Cordon Bleu	215	17	15	9.5	1		2	398	-		168		4311501185070	piece:168
 Le Gaulois Cordon bleu vegetal	245	13	18	13	1.4	1.9	1.6		-		200		11781329
 Liber Lemon Lavender Cordial	280	0	73.3	0	0	0	0	0	-		15	1	5061029440418
 meine Metzgerei Frische Hähnchen-Schnitte „Cordon Bleu Art“	185	14.6	11.5	8.7	0.5	1	2	645	-				4068264030368
@@ -99,22 +99,22 @@ Elderflower cordial	25	0.5	4.8	0.3	4.8	0	0.1	3	4				20836016
 Westcliff Fruit Cocktail Cordial	3	0.1	0.6	0.1	0.5	0	0.1		4	100 150a 160a 202 223 300 330 466 950 952 955			4088700168349
 Belvoir Strawberry and Lime Cordial	20	0	5	0	4.9		0	0	-				5022019660209
 Bickford's Tropical flavoured cordial	1	0	0.2	0	0	0	0		-				9349277002197
-Cordairy Mini Apple Strudel	386	5.7	52.3	18.2	19.3	1.1	8	261	-		88		0672463161408
+Cordairy Mini Apple Strudel	386	5.7	52.3	18.2	19.3	1.1	8	261	-		88		0672463161408	strudel:44
 Herbapol Watermelone and mint cordial	324	0	81	0	80	4	0		2				5900956104201
 Golden Circle Apple Blackcurrant Cordial	57	0	13.2	0	13.2		0	10	4	211 223 330 466 960	100	1	9310179188197
 Belvoir farm Sicilian lemon Cordial	18	0	4.4	0	4.4		0	0	-		250	1	5022019720200
 Thrifty Foods Chicken Breast Cordon Black Forest Ham And Swiss Cheese	190	19.5	5.5	10					-		200		0251141205506
-Corderro Mild Heat Meat Stick	240	24	4	12	0	0	4	760	-		25		0890312603652
+Corderro Mild Heat Meat Stick	240	24	4	12	0	0	4	760	-		25		0890312603652	stick:25
 Farm Boy Chicken Cordon Bleu	160	20.8	3.2	6.4	0.8	0			-		125		0271292010262
-Farm Boy Cordon Blue	160	20.8	3.2	6.4	0.8	0	3.6	200	-		125		0271292815898
+Farm Boy Cordon Blue	160	20.8	3.2	6.4	0.8	0	3.6	200	-		125		0271292815898	morceau:250
 Frost Bites Syrup Meyer Lemon Lavender Cordial	333	0	73.3	0	73.3	0	0	0	-		15	1	0028672886241
 Frostbites Syrup Tayberry Cordial	167	0.7	46.7	0	40	6.7	0	0	-		15	1	28671886
-Irresistible Cherry Cordial	447	2.6	73.7	15.8	71.1	2.6	10.5	53	-		38		0059749994385
+Irresistible Cherry Cordial	447	2.6	73.7	15.8	71.1	2.6	10.5	53	-		38		0059749994385	piece:19
 Mitica Cordobes Cheese	433	26.7	0	36.7	0	0	36.7	533	-		30		0299296007170
 Mitica Cubes Cordoned	433	26.7	0	36.7	0		36.7	533	-		30		0299296010477
 Morrisons Ginger Cordial	18	0	4.5	0	4.4				-		250	1	5010525409122
-Safeway Chicken Breast Cordon Spicy Calicos Ham And Monterey Cheese	190	19	6	10		0	4.5	475	-		200		0213919105999
-Sunterra Market Chicken Cordon Bleu Pasta Bake	156	8.2	7	10.9	0.7	0.5	5	298	-		440		0202765012995
+Safeway Chicken Breast Cordon Spicy Calicos Ham And Monterey Cheese	190	19	6	10		0	4.5	475	-		200		0213919105999	cordon:200
+Sunterra Market Chicken Cordon Bleu Pasta Bake	156	8.2	7	10.9	0.7	0.5	5	298	-		440		0202765012995	container:440
 Thrifty Foods Roasted Garlic and Cream Cheese Chicken Cordon	220	15	11	13	1	0.5	6	0	-		200		0233265111987
 Cherry cordial	447	2.6	73.7	15.8	71.1	2.6	10.5	53	-				0777034024899
 Chocolat cerises cordiales	395	1.3	81.6	7.9	71.1		5.3	13	-				0043268800425

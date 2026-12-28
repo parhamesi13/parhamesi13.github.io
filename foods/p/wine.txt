@@ -1,15 +1,15 @@
 Pompeian Red Wine Vinegar	0	0	0	0			0	0			15	1	0070404001002
 Bertolli Red Wine Vinegar	0	0	0	0	0		0	0	2			1	0041790000047
 Wan Ja Shan Mirin Sweet Cooking Rice Wine	333	0	73.3	0	73.3	0	0	600	3		15		0074261150460
-Schneiders Red Wine Salami	387	22.7	20	24	1.3	2.7	10.7	1120	-		75		0063100285715
-Waterbridge Wine Gums	359	2.6	84.6	0	51.3	2.6	0	38	-		39		0777034025711
+Schneiders Red Wine Salami	387	22.7	20	24	1.3	2.7	10.7	1120	-		75		0063100285715	kit:75
+Waterbridge Wine Gums	359	2.6	84.6	0	51.3	2.6	0	38	-		39		0777034025711	assorted piece:5.6
 Red wine vinegar	0	0	0	0		0	0	1	1	220	15		0041736003309
 Coop Sea Salt & Chardonnay Wine Vinegar Crisps	496	6.8	55	27	5.2	2.9	2.8	1184	4	262 330	100		5000128605113
 Pompeian Organic Red Wine Vinegar	0	0	0	0	0			0			1	1	0070404004355
 Blue Hill Bay Herring In Wine Sauce	194	8.8	15.9	10.6	14.1	0	1.8	688	3		57		0023384144115
-365 Everyday Value White wine vinegar	0	0	0	0	0	0	0	0	2		15	1	0099482482312
-Cento Red Wine Vinegar	7	0	0	0	0	0	0	0			15	1	0070796900082
-Kaukauna Port Wine Spreadable Cheese	333	16.7	12.5	25	12.5	0	12.5	677	4	120 129 132 160e 200 270 415	24		0017003100941
+365 Everyday Value White wine vinegar	0	0	0	0	0	0	0	0	2		15	1	0099482482312	tbsp:15
+Cento Red Wine Vinegar	7	0	0	0	0	0	0	0			15	1	0070796900082	tbsp:15
+Kaukauna Port Wine Spreadable Cheese	333	16.7	12.5	25	12.5	0	12.5	677	4	120 129 132 160e 200 270 415	24		0017003100941	tbsp:12
 Maynards Wine Gums	350	7.5	80	0	47.5	0	0	38	4	102 260 428 903 905 905a	40		0057700215012
 Cottage Country English Wine Gums	333	4	77	0	47	0.2	0	1	4	100 153 160c 270 296 330 428	100		0679079497501
 Lady Sarah Wine Gums	357	4.8	83.3	0	52.4	0	0	12	4	141 152 260 296 330 428 903	42		0063517231534
@@ -18,18 +18,18 @@ Trader Joe's Wine	67	1.2	6.7	4.3	2.4	1.2	0.6	0	-				00653138
 Wine Sauerkraut	17	1.3	3.3	0	0	3.3	0	600	3				0041820069587
 Asda Exceptional Sea Salt And Chardonnay Wine Vinegar Crisps	504	6	52	29.6	2	2.8	2.8	724	4	330	25		5063089654569
 Rioverde Gherkins with White Wine Vinegar	17	0	3.3	0	0	3.3	0	1067	-		30		8410954002777
-Campbells Beef And Red Wine	6	0.4	1.2	0	1.2	0	0	228	4	903	250	1	0063211250886
+Campbells Beef And Red Wine	6	0.4	1.2	0	1.2	0	0	228	4	903	250	1	0063211250886	cup:250
 Great Value Wine Sauerkraut	17	1	3.3	0	0	0	0	667	-				0627735223308
 Unico Wine Vinegar	0	0	0	0	0		0	0	2				0067800000623
 Rügenfisch Herring Fillets in wine sauce	190	13	3	14	2	0	2.5	252	-		100		0069694013666
-Bick's Wine Sauerkraut	17	0.7	3.3	0	3.3	0	0	700	-		30		0056595070409
+Bick's Wine Sauerkraut	17	0.7	3.3	0	3.3	0	0	700	-		30		0056595070409	cup:240
 Compliments Red wine vinegar	0	0	0	0					-		15		0055742373479
 Rana Slow Cooked Braised Beef & Red Wine Girasoli	226	10.3	22.1	10.3			4.4		-		145		8001665730013
 Wine Cooler	29	0	7	0	7		0		4	102 211 270 296 330 331			0771118400050
 De Nigris Sweet White Wine Vinegar With Balsamic Vinegar Of Modena	100	0	20	0	20	0	0	0	-				0008295816351
 Maison Orphée Organic Red Wine Vinegar	125	0.7	25.8	0.6	19.1	0.5	0	68	-				0069593120229
-Noa Dry Sparkling Wine Flavoured Non-alcoholic Beverage	16	0.1	3.2	0	3.2	0	0	14	-		250	1	0628250530636
-Zehrs Wine Gums	286	4.8	66.7	0	45.2	0	0	10	-		42		0064777129234
+Noa Dry Sparkling Wine Flavoured Non-alcoholic Beverage	16	0.1	3.2	0	3.2	0	0	14	-		250	1	0628250530636	can:250
+Zehrs Wine Gums	286	4.8	66.7	0	45.2	0	0	10	-		42		0064777129234	piece:4.7
 Arancini risotoballs white wine and parmesan	188	6.2	25	6.2	3.1		3.1	594	-				0851335000308
 White wine vinegar	227	0.1	53.9	0	53.9	0	0		-				8032853080474
 Wine gums	140	2	33	0	22	0	0		-				0628915173659
@@ -38,86 +38,86 @@ Knorr Red Wine Stock Pots	74	2.6	12	1.2	12	1.4	0.2	6040	4	410 415	26		8720182865
 Maynards Bassets Wine gums	329	4.8	76	0.2	57		0.2	12	4	100 153 160c 161b 163 260 296 428 903			7622210654175
 Ahold Red wine vinegar	0	0	0	0	0	0	0	0	2	224			0688267079030
 Vita Wild Herring In Wine Sauce	158	12.3	12.3	7	1.8	0	3.5	784	4		57		0022635400116
-Merkts Cheese Spread Port Wine	333	13.3	13.3	23.3	13.3		15	533	4	120 129 132 160a 200	30		0076306180777
-Pompeian White wine vinegar, white wine	13	0	0	0	0			0			15	1	0070404001491
-Royal Wine Absolutely coconut with chocolate drizzel macaroons	450	5	60	25	25	7.1	22.5	25	4		20		0073490180293
+Merkts Cheese Spread Port Wine	333	13.3	13.3	23.3	13.3		15	533	4	120 129 132 160a 200	30		0076306180777	tbsp:15
+Pompeian White wine vinegar, white wine	13	0	0	0	0			0			15	1	0070404001491	tbsp:15
+Royal Wine Absolutely coconut with chocolate drizzel macaroons	450	5	60	25	25	7.1	22.5	25	4		20		0073490180293	macaroon:20
 Royal Wine All Natural Juice, Apple	46	0.4	11.2	0	9.2		0	4	1	296	240	1	0073490123559
 Whole Foods Market Red wine vinegar	0	0	0	0					1		15	1	0099482482305
 Annie's Annies homegrown organic red wine olive oil vinaigrette	483	0	3.5	48.3	0	0	6.9	596	4	415	29		0092325333307
-Meijer, vinegar, red wine	0	0	0	0	0			0	2	224	15	1	0713733796323
-Wine Country Kitchens Original Bar-B-Q Sauce	125	0	31.2	0	25			1125	4		32		0639246020635
+Meijer, vinegar, red wine	0	0	0	0	0			0	2	224	15	1	0713733796323	tbsp:15
+Wine Country Kitchens Original Bar-B-Q Sauce	125	0	31.2	0	25			1125	4		32		0639246020635	tbsp:16
 Happy farms Port Wine Spreadable Cheese	292	12.5	12.5	20.8	12.5	0	12.5	917	-				4099100343786
 Blue Dragon Mirin (Chinese Rice Wine)	272	0.5	68	0.5	4	0.1	0	130	4	330		1	5010338404611
 Aldi Chilli Prawn And White Wine Mezzelune	186	6.3	26.5	5.5	5.4	2.4	2.7	388	-		155		4061463396815
 Aldi Wine Gums	335	0	83.2	0.2	55.3	0	0.2	280		270			4088600540399
 OceanSea Scottish cooked mussels in white wine sauce	85	8.3	3.3	4.1	1	0.8	2.3	640	4	322	100		20143282
-Maynards Bassetts Wine Gums Sweets Bag	325	4.6	75	0.4	58.3		0.4		4	100 153 160c 161b 163 260 296 330 428 903	24		7622300700218
+Maynards Bassetts Wine Gums Sweets Bag	325	4.6	75	0.4	58.3		0.4		4	100 153 160c 161b 163 260 296 330 428 903	24		7622300700218	sweet:6
 Asda White Wine Vinegar	4	0.5	0.5	0	0	0	0	8	2	224	25	1	5051413143322
 Royal Wine Concord grape juice	58	0.4	14.2	0	14.2		0	0	1	224		1	0073490000003
-Hillshire Snacking Wine-Infused Salame	397	20.5	16.7	28.2	1.3	1.3	11.5	1167	4	392	78		0044500064803
-Yo Mama's Tomato Sauce Chianti Wine	55	0.8	4.2	3.8	1.7	0.8	0	110	3		118		0868391000364
+Hillshire Snacking Wine-Infused Salame	397	20.5	16.7	28.2	1.3	1.3	11.5	1167	4	392	78		0044500064803	package:78
+Yo Mama's Tomato Sauce Chianti Wine	55	0.8	4.2	3.8	1.7	0.8	0	110	3		118		0868391000364	cup:236
 Boar's Head Salame With White Wine	357	21.4	0	28.6			8.9		4		28		0042421160734
 Eden Mirin Rice Cooking Wine	200	0	50	0	40			933	3		30		0024182000481
 Eden Red Wine Vinegar	0	0	0	0	0		0	0	2		15		0024182000597
-Ken's Steak House Red Wine Vinegar & Olive Oil Dressing	400	0	6.7	40	6.7	0	3.3	1200	4	129 415	30		0041335000563
+Ken's Steak House Red Wine Vinegar & Olive Oil Dressing	400	0	6.7	40	6.7	0	3.3	1200	4	129 415	30		0041335000563	tbsp:15
 Lipton Red Wine Vinaigrette Dressing	233	0	20	16.7	13.3	0	1.7	767	4	200 385 415	30		0041000005855
 Goya Cooking Wine	0	0	0	0	0	0	0	2	3	202 224	30		0041331038041
-Royal Wine Spinach Gnocchi	133	3.3	29.2	0.4	0	2.5	0	442	4	202 223 270 471	120		0073490132506
-Spectrum Organic Red Wine Vinegar	0	0	0	0				33	1		15	1	0022506002067
+Royal Wine Spinach Gnocchi	133	3.3	29.2	0.4	0	2.5	0	442	4	202 223 270 471	120		0073490132506	cup:160
+Spectrum Organic Red Wine Vinegar	0	0	0	0				33	1		15	1	0022506002067	thsp:15
 Acme Herring In Wine Sauce	191	14.6	12.7	9.1	9.1	1.8	1.8	855	3		55		0023384124117
 Aldi White wine, pepper sauce chicken	150	8.6	5.7	10	2.9	0	4.3	429	-		140		4061459332230
-Colavita Aged Red Wine Vinegar	0	0	0	0							15		0039153413054
+Colavita Aged Red Wine Vinegar	0	0	0	0							15		0039153413054	tbsp:15
 H-E-B Red Wine Vinegar	0	0	0	0	0	0	0	0	1			1	0041220336197
 Trader Joe's Wine Country Chicken Salad with White Chicken Meat, Sweetened Dried	310	8.8	15	23.9	12.4	0.9	1.8	381	4	415	113		00570107
-Briannas Organic red wine vinaigrette dressing	321	0	39.4	18.2	39.4	0	0	1242	4	415	33		0027271103025
-Love Beets Marinated Baby Beets White Wine Balsamic	71	1.2	20	0	9.4	2.4	0	119	3		85		0850996004311
-Wish-Bone Red Wine Vinaigrette Dressing	188	0	15.6	15.6	12.5	0	1.6	875	4	200 385 415 960	30	1	0041321005800
+Briannas Organic red wine vinaigrette dressing	321	0	39.4	18.2	39.4	0	0	1242	4	415	33		0027271103025	tbsp:16.5
+Love Beets Marinated Baby Beets White Wine Balsamic	71	1.2	20	0	9.4	2.4	0	119	3		85		0850996004311	cup:170
+Wish-Bone Red Wine Vinaigrette Dressing	188	0	15.6	15.6	12.5	0	1.6	875	4	200 385 415 960	30	1	0041321005800	tbsp:15
 Aldi Dominion Wine Gums	338	0	83.8	0.4	56.9	0	0	15	4	270 296 330	26		4061461962203
 Allied Old English Sweet Cooking Rice Wine	150	0	33.3	0	33.3			150	4	211	30	1	0076132112010
-First street premium aged red wine	0	0	0	0	0	0	0	0	1		15	1	0041512155246
-George Delallo Red Wine Vinegar	0	0	0	0	0	0	0	0	2	224	15	1	0072368106038
+First street premium aged red wine	0	0	0	0	0	0	0	0	1		15	1	0041512155246	tbsp:15
+George Delallo Red Wine Vinegar	0	0	0	0	0	0	0	0	2	224	15	1	0072368106038	tbsp:15
 Kroger Red Wine Vinegar	7	0	0	0	0		0	0	1	224			0011110005083
 Lasc Herring wine sauce	141	10.6	14.1	5.3	14.1	0	0.9	1340	4	211	57		07284542
 Priano Red Wine Vinegar	0	0	0	0							30	1	4099100138177
-Regina Red Wine Vinegar	0	0	0	0	0		0	0	2	224	15	1	05448031
-Regina White Wine Vinegar	0	0	0	0	0		0	0	2	224	15	1	05448235
+Regina Red Wine Vinegar	0	0	0	0	0		0	0	2	224	15	1	05448031	tbsp:15
+Regina White Wine Vinegar	0	0	0	0	0		0	0	2	224	15	1	05448235	tbsp:15
 Royal Wine Grape juice	58	0.4	14.2	0	14.2		0	6	1		240	1	07349043
-Trader Joe's Organic Red Wine Vinegar	0	0	0	0	0		0	0	2		15	1	00712545
-Wal-Mart Stores Red Wine Vinegar	0	0	0	0	0	0	0	0	2	224	15	1	0078742230092
-American Roland Vinegar sherry wine	0	0	0	0	0	0	0	0	2		15	1	0041224705487
-Cabot Port wine spreadable cheddar, cold pack cheese food	321	17.9	10.7	25	7.1	0	16.1	750	4	129 133 200 270 412	28		0078354716199
-Delallo White Wine Vinegar	0	0	0	0	0	0	0	0	1	224	15	1	0072368106021
-Litehouse Red Wine Vinegar With Olive Oil	300	0	6.7	30	3.3	0	3.3	474	4	415	30	1	0077661112526
+Trader Joe's Organic Red Wine Vinegar	0	0	0	0	0		0	0	2		15	1	00712545	tbsp:15
+Wal-Mart Stores Red Wine Vinegar	0	0	0	0	0	0	0	0	2	224	15	1	0078742230092	tbsp:15
+American Roland Vinegar sherry wine	0	0	0	0	0	0	0	0	2		15	1	0041224705487	tbsp:15
+Cabot Port wine spreadable cheddar, cold pack cheese food	321	17.9	10.7	25	7.1	0	16.1	750	4	129 133 200 270 412	28		0078354716199	tbsp:14
+Delallo White Wine Vinegar	0	0	0	0	0	0	0	0	1	224	15	1	0072368106021	tbsp:15
+Litehouse Red Wine Vinegar With Olive Oil	300	0	6.7	30	3.3	0	3.3	474	4	415	30	1	0077661112526	tbsp:15
 Priano White Wine Vinegar	0	0	0	0				0	2	224	15	1	4061462748639
 Maynards wine pastilles candy	336	4.3	79	0.1	62		0.1	12	4	100 153 160c 161b 163 260 296 428	100		7622210396693
 Mondelez Maynards bassetts wine gums candy	329	4.8	76	0.2	57		0.2	12	4	100 153 160c 161b 163 260 296 428 903	100		7622210626271
-Alessi, premium white wine vinegar	0	0	0	0	0			0	2		15	1	0071072011461
-Bel Brands Port wine spreadable cheddar cheese	333	16.7	12.5	25	12.5	0	12.5	679	4	129 132 160e 200	24		0017003108558
+Alessi, premium white wine vinegar	0	0	0	0	0			0	2		15	1	0071072011461	tbsp:15
+Bel Brands Port wine spreadable cheddar cheese	333	16.7	12.5	25	12.5	0	12.5	679	4	129 132 160e 200	24		0017003108558	tbsp:12
 Doux South Specialties Doux South, Drunken Tomatoes - Pickled Red Wine Tomatoes	33	0	6.7	0	3.3			333	3		30		0863498000071
 Maynards wine gums candy	329	4.8	76	0.2	57		0.2	12	4	100 153 160c 161b 163 260 296 428 903	100		5023274049822
-Pier 33 gourmet, mussels in white wine suace	341	36.5	12.9	14.1	0	0	2.4	612	3		140		0824710335029
-Pompeian Premium gourmet red wine vinegar, red wine	13	0	0	0	0			0			15	1	0070404001453
-Roundy's, red wine vinegar, red wine	0	0	0	0	0		0	0	2		15	1	0011150785013
-Self Healthy Kitchen Mediterranean Style Chicken & Pasta In White Wine Sauce	120	7.4	16.6	2.5	0.7	2.1	0.7	166	4	415	283		0851093005034
+Pier 33 gourmet, mussels in white wine suace	341	36.5	12.9	14.1	0	0	2.4	612	3		140		0824710335029	cup:209.9
+Pompeian Premium gourmet red wine vinegar, red wine	13	0	0	0	0			0			15	1	0070404001453	tbsp:15
+Roundy's, red wine vinegar, red wine	0	0	0	0	0		0	0	2		15	1	0011150785013	tbsp:15
+Self Healthy Kitchen Mediterranean Style Chicken & Pasta In White Wine Sauce	120	7.4	16.6	2.5	0.7	2.1	0.7	166	4	415	283		0851093005034	tray:283
 Vita Products Wild herring in wine sauce	158	12.3	12.3	7	1.8	0	4.4	772	4		57		0022635400031
-Wine Country Kitchens Bar-b-q sauce	200	0	48.6	0	45.7			600	4		35		0639246020666
-Maynards Bassetts Wine Guns	331	4.7	76.3	0.4	59.3		0.4	42	4	100 153 160c 161b 163 260 296 330 428 903	24		7622202817007
+Wine Country Kitchens Bar-b-q sauce	200	0	48.6	0	45.7			600	4		35		0639246020666	tbsp:17.5
+Maynards Bassetts Wine Guns	331	4.7	76.3	0.4	59.3		0.4	42	4	100 153 160c 161b 163 260 296 330 428 903	24		7622202817007	sweet:5.9
 Soft goat cheese bathed in red wine	393	21.4	0	35.7	0		25	571	-				0852230003326
 Bertolli White Wine Vibegar	0	0	0	0	0	0.5	0	0		220			0041790602753
-Freedom's Choice Slow Roasted Braised Beef Brisket in Red Wine Sauce with Mushrooms,	112	7.4	9.7	4.4	1.5	0.9	1.5	529	-		340		0842798107741
+Freedom's Choice Slow Roasted Braised Beef Brisket in Red Wine Sauce with Mushrooms,	112	7.4	9.7	4.4	1.5	0.9	1.5	529	-		340		0842798107741	package:340
 Meijer Organic red wine vinegar	0	0	0	0	0	0	0	0	-				0760236080756
-Nob hill trading co with herbs & chardonnay wine	111	0	0	11.1	0		11.1	1500	3	270	9		0046567960777
+Nob hill trading co with herbs & chardonnay wine	111	0	0	11.1	0		11.1	1500	3	270	9		0046567960777	olive:9
 Pompeian Organic White Wine Vinegar	0	0	0	0							100		0070404004928
 Port wine cheese food	357	14.3	10.7	25	7.1	0	16.1	750	4	129 200 270 412			0025231008410
-Red Wine Vinaigrette	300	0	16.7	26.7	13.3		3.3	83	3	330 334	30	1	0862884000244
-Simple Truth Organic White Wine Vinegar	0	0	0	0				0			15		0011110108630
-Red Wine Italian Vinaigrette	194	0	6.5	16.1	6.5	0	0	819	4	415	31		0070200554726
-Bonavita, white wine vinegar	0	0	0	0				0	1		15	1	0030684700262
-Brianna's Blush Wine Vinaigrette	200	0	16.7	13.3	0	0	0	1167	-		30		0027271140020
+Red Wine Vinaigrette	300	0	16.7	26.7	13.3		3.3	83	3	330 334	30	1	0862884000244	tbsp:15
+Simple Truth Organic White Wine Vinegar	0	0	0	0				0			15		0011110108630	tbsp:15
+Red Wine Italian Vinaigrette	194	0	6.5	16.1	6.5	0	0	819	4	415	31		0070200554726	tbsp:15.5
+Bonavita, white wine vinegar	0	0	0	0				0	1		15	1	0030684700262	tbsp:15
+Brianna's Blush Wine Vinaigrette	200	0	16.7	13.3	0	0	0	1167	-		30		0027271140020	tbsp:15
 Madd Alcohol Free Wine Virgin Blanc	19	0	4.3	0	4.3				4	181	150	1	0836712009020
-Majestic Picklery Red Wine Vinegar Bread & Butter Chips	107	0	25	0	25	0.6	0	786	4	100	28		0009300007528
-Red wine house dressing, red wine house	333	0	10	33.3	10	0	3.3	700	4	415	30		0747479000444
-Rice wine vinegar	0	0	0	0	0	0	0	0	1		15	1	0041224705128
+Majestic Picklery Red Wine Vinegar Bread & Butter Chips	107	0	25	0	25	0.6	0	786	4	100	28		0009300007528	chip:4.7
+Red wine house dressing, red wine house	333	0	10	33.3	10	0	3.3	700	4	415	30		0747479000444	tbsp:15
+Rice wine vinegar	0	0	0	0	0	0	0	0	1		15	1	0041224705128	tbsp:15
 Spanish goat cheese bathed in red wine	429	25	3.6	35.7	3.6	0	25	714	3		28		20797317
 Trader Joe's Red Wine & Olive Oil Vinaigrette	448	0	0	51.7	0		6.9	665	4	415	29		00532792
 Blush Wine	300	0	33.3	20	33.3		0	933					20732547
@@ -151,10 +151,10 @@ Batts Easy Chillies in White Wine Vinegar	70	3.1	6.9	2.3	1.7	4.9	0.5	36	1				206
 Doritos Red Wine	527	4.5	63	27	2.5	4.7	2.1	520	4	160b 160c 322 330 471			5000328136530
 Higgidy Steak & Red wine pie	233	10.7	20.8	12.7	0.9	1.3	6.7	236					5060136251047
 Rana Braised Beef & Red Wine Ravioli	209	11	23	7.7	3.5	1.8	3.4	472	4		100		8001665723503
-Tesco Slow Cooked Lamb Shank in Red Wine Gravy	181	23.8	2.9	8.2	1.9	0.1	3.4	268	4	415	272		5057545777459
+Tesco Slow Cooked Lamb Shank in Red Wine Gravy	181	23.8	2.9	8.2	1.9	0.1	3.4	268	4	415	272		5057545777459	shank:272
 White wine & cream sauce	59	0.5	6.1	3.5	0.9	0.6	0.4	0	4	635			5000354404986
 Deluxe Chicken liver pate with Madeira wine	302	10	6	26	2	2	10.5		-				4056489064695
-Sainsbury's Creamy white wine scottish mussels	54	4.9	3	2.4	0.3	0.3	1.3	1	-		250		01305210
+Sainsbury's Creamy white wine scottish mussels	54	4.9	3	2.4	0.3	0.3	1.3	1	-		250		01305210	pack:250
 Chicken Gravy With White Wine & Thyme	40	1.8	4.9	0.9	1.3		0.3	400	4		25		5060178333121
 Creamy white wine chicken bowl - Asda	98	7.4	11.8	1.9	1	2.1	0.6	155	-		380		5063089340851
 Tesco Chicken with leeks in white wine sauce	142	21.4	3.4	4.7	1.3	0.5	2.4	240	4	250 301 428			5052909679332
@@ -165,21 +165,21 @@ Marks & Spencers Wine Gyms	350	1.1	85.7	0.3				39	4	100 150a 153 160c 163 270 90
 Nutty Club Wine Gums	333	6.7	80	0	66.7	0	0	13	4	102 270 428 901	15		0061966001302
 Dolmio Red Wine and Italian Herb Pasta Sauce	50	1.4	9.3	0.2	8.1	1.1	0.1	390	4	330	125		9310012039648
 Deluxe French Onion & Red Wine Soup	31	0.5	5.9	0.5	2.9	0.6	0.1	160	4	412			4056489848486
-M&S Food M & S White Wine, Garlic & Herb Flavour Pots x 4	186	9.2	22.1	5.9	7.3	3.8	0.6	5892	4	417	24		29330072
+M&S Food M & S White Wine, Garlic & Herb Flavour Pots x 4	186	9.2	22.1	5.9	7.3	3.8	0.6	5892	4	417	24		29330072	pot:24
 Tesco Sun-dried tomato & red wine	64	2.5	9.7	0.8	9.7	3.8	0.2	500	3				5059697765483
 Obento Rice wine vinegar	5	0	0.5	0	0	0	0	1	2		20	1	9310432400059
-Lidl Deluxe Beef & Red Wine Gravy	31	1.3	5.6	0.4	2	0.1	0.2	338	4		100		4335619274167
+Lidl Deluxe Beef & Red Wine Gravy	31	1.3	5.6	0.4	2	0.1	0.2	338	4		100		4335619274167	quarter:100
 Marks & Spencers Chicken Breast in Red Wine Sauce	84	8.5	7.7	1.9	1	1.2	0.8	180			400		00945868
 President's Choice Wine gums candy	378	5.4	86.5	5.4	51.4	0	0.5	41	4	100 160c 163 260 270 428 901 903			0060383157456
 The Fishmonger Cooked mussels white wine sauce	79	6.7	4.9	3.6	0.8		2.1	480	-				4088600015668
-Higgidy Slow Cooked Steak Red Wine And Bacon Pie	225	11.1	21.1	9.9	0.8	1.4	5.3	318	4	106 250 301	200		5060136256097
+Higgidy Slow Cooked Steak Red Wine And Bacon Pie	225	11.1	21.1	9.9	0.8	1.4	5.3	318	4	106 250 301	200		5060136256097	pie:200
 Sainsbury's Slow Cooked British Lamb Casserole with a Rich Red Wine Gravy	119	12.6	3.6	5.7	2.7	1.4	2.5	168	-		300		00341028
 Sainsbury's Wine Gums	344	3.6	81	0.5	42.9	0.1	0.1	4	4	100 163 296 428			5063334017668
 Sainsbury’s Taste the Difference Lasagne with Aberdeen, Angus Beef, Tomato and Red Wine Ra	133	7.6	12.4	5.5	2.8	1.6	2.4	3040	4	160b 170			00388733
-Canada Coast To Coast Ice wine Waffles	455	6.1	60.6	21.2	36.4				-		33		0063891604481
-Compliments Sour Wine Gums	359	5.1	82.1	0	46.2	0		13	-		39		0055742577853
-Gobio Wine Gums	325	7.5	75	0	57.5				-		40		0687789220012
-Huer Wine Gums	350	7.5	80	0					-		40		0771047301015
+Canada Coast To Coast Ice wine Waffles	455	6.1	60.6	21.2	36.4				-		33		0063891604481	waffle:33
+Compliments Sour Wine Gums	359	5.1	82.1	0	46.2	0		13	-		39		0055742577853	piece:5.6
+Gobio Wine Gums	325	7.5	75	0	57.5				-		40		0687789220012	bag:80
+Huer Wine Gums	350	7.5	80	0					-		40		0771047301015	piece:5.7
 Irresistibles Wine Gums	350	5	82.5	0	52.5	0	0	50	-				0059749988032
 Lidl Salmon Wellington with Creamy Prawn & White Wine Sauce	226	10	16.2	13.3	1.1	0.6	5.3	292	-				4056489072065
 Panache Red Wine & Shallot	333	0	6.7	33.3	3.3	0	1.7	767	-		30	1	0623682126365
@@ -191,18 +191,18 @@ Suntory Non-alcoholic White Wine	17	0	4.3	0	0	0	0	40	-		100	1	4901777376403
 Western Family Wine Gums Candy	359	2.6	84.6	0	51.3	2.6	0		-				0062639352417
 Tesco Red wine stock pots	105	0.3	24.9	0	24.7	0.2	0	4280	4	417			5054269483918
 De Nigris Rose wine vinegar	267	0	60	0	60		0	0	2				0008295666413
-Compliments Wine Gums	351	2.7	83.8	0.3	51.4	0	0	41	-		37		0055742577877
+Compliments Wine Gums	351	2.7	83.8	0.3	51.4	0	0	41	-		37		0055742577877	morceaux:6.2
 Frank Wine Gums Candy	350	5	82.5	0	52.5	0	0	50	-		40		0777034010489
 Aurora White wine vinegar	0	0	0	0	0		0	0	-				0061659014022
-Benjamin Bridge Nova Non Alcoholic Wine	28	0	6.8	0	6	0	0	48	-		250	1	0695555001260
+Benjamin Bridge Nova Non Alcoholic Wine	28	0	6.8	0	6	0	0	48	-		250	1	0695555001260	can:250
 Benjamin Bridge Vineyards Ruby Piquets Alcohol Free Wine Spritzer	20	0	5.2	0	0	0	0	4	-		250	1	0695555002472
 Campbells Chicken with White Wine Broth	2	0.2	0.4	0	0.4		0	232	-				0063211271331
 Co-op Gold White Wine Vinegar	0	0	0	0					-		15	1	0057316183644
-Go Bio! Organic Wine Gums Moxed	325	7.5	75	0	57.5	0		0	-		40		0687789220111
+Go Bio! Organic Wine Gums Moxed	325	7.5	75	0	57.5	0		0	-		40		0687789220111	piece:4
 Okanagan wineland dressings Roast garlic balsamic vinaigrette	600	0.7	6.7	66.7	0	0	3.3	933	-				0689466018462
 Ponti Wine vinegar from vinaigre de vin de	3	0	0	0	0	0	0	0	-				8001010106364
 Raspberry flavoured red wine vinegar	0	0	0	0	0		0	0	4				0060383784645
-San Remo Italian White Wine Vinegar	0	0	0	0	0		0	0	-		15	1	0068149001418
+San Remo Italian White Wine Vinegar	0	0	0	0	0		0	0	-		15	1	0068149001418	tbsp:15
 Sielski's Wine Sauerkraut	33	1.3	3.3	0	0	3.3	0	600	-		30	1	0069694017251
 Sour Wine Gummies	325	5	77.5	0	47.5	0	0		-				0777034013619
 Sour wine o’clock	350	0	90	0	67.5		0	75	-				0803809059800
@@ -213,7 +213,7 @@ Irresistibles Red Wine Vinegar	0	0	0	0	0				-		15	1	0059749989800
 M&S Red wine sauce	81	2	9.3	3.7	5.8	1.3	1.1		-		50		29295746
 Meatless farm Beef, Red Wine & Porcini Aushroom Girasole	190	8.5	23.8	6.3	1.3	2.1	1.8		-		100		5060626404601
 Moules sauce /Pei mussels in creamy white wine sauce	64	7.2	3.2	2.8	0		1.2	288	-				0060383136642
-Waterbridge Wine Gums Red And Black Berries	341	0	85.4	0	51.2	0	0	85	-		41		0777034026473
+Waterbridge Wine Gums Red And Black Berries	341	0	85.4	0	51.2	0	0	85	-		41		0777034026473	morceaux:4.6
 De Nigris Red Wine Vinegar	0	0	0	0	0	0	0	0	-				0008295620347
 3 Chefs Seafood, Cheese & White Wine Risotto	160	7.1	18.2	6.5	0.6	0	4	348	-		325		2100000008803
 Apero Red Wine Dry Sasauge	367	23.3	3.3	30	3.3		10	1833	-		30		1684522970011
@@ -222,38 +222,38 @@ Boucherie B. Poirier White Wine Shallot Sausage	310	15	3	27	2	2	10	720	-				0209
 Box The Original Chocolate Coated Winegums	460	3.5	70	19	62		12	1377	-		100		5744006220387
 Bulles de Nuit Peach Sparkling Non-alcoholic Wine	24	0	5.9	0	5.3	0	0	5	-		188	1	0771118300114
 Co-op Gold Red Wine Vinegar	0	0	0	0					-		15	1	0057316172099
-Elman's Herring Fillets In Wine	200	9.1	16.4	10.9	14.5	0	1.8	691	-		55		0059392100027
+Elman's Herring Fillets In Wine	200	9.1	16.4	10.9	14.5	0	1.8	691	-		55		0059392100027	piece:11
 Farm Boy White Wine Vinegar	0	0	0	0	0	0	0	0	-		15	1	0808912001265
-Farm Boy Wine Gums	350	5	82.5	0	52.5	0	0	50	-		40		0808912019383
-Farmboy Red Wine and Cheddar Cheese Scone	308	7.7	35.4	13.8	1.5	1.5	7.7	508	-		65		0808912025087
+Farm Boy Wine Gums	350	5	82.5	0	52.5	0	0	50	-		40		0808912019383	morceaux:4.4
+Farmboy Red Wine and Cheddar Cheese Scone	308	7.7	35.4	13.8	1.5	1.5	7.7	508	-		65		0808912025087	scone:65
 Fox And Forage Pear And Wine Jam	333	0.7	86.7	0	80	6.7		133	-		15	1	0859874001961
-FreshCo Wine Gums	286	4.8	66.7	0	45.2	0	0	12	-		42		0064777115824
+FreshCo Wine Gums	286	4.8	66.7	0	45.2	0	0	12	-		42		0064777115824	plece:4.7
 Freshprep Red Wine & Tomato Braised Pork Chop	185	11.6	17.6	7.8	3.3	2.7	2.1	194	-		335		0990485803206
-Gigi Red Wine Vinegar	0	0	0	0	0	0	0	0	-		15	1	0793573711281
-Great Value Red Wine Vinegar	27	0	6.7	0					-		15	1	0627735285771
+Gigi Red Wine Vinegar	0	0	0	0	0	0	0	0	-		15	1	0793573711281	tbsp:15
+Great Value Red Wine Vinegar	27	0	6.7	0					-		15	1	0627735285771	mililiter:1
 Gruvi Bubbly Rose Alcohol Free Sparkling Wine	22	0.2	5.1	0	4.7		0	1	-		275	1	0628504959510
 Irresistible Fig & Port Wine Dry Sausage	390	26	6	30	5	1	10	1800	-		100		0059072056842
 Irresistible White Wine Vinegar	0	0	0	0					-		15	1	0059749989794
 Jackson Triggs Sauvignon Blanc Non-Alcoholic Wine	19	0.2	4.3	0	3.2		0		-		185	1	0063657046838
 Ko Yu Dragon Mountain Salted Cooking Wine	80	0.7	15	0	3	0	0	590	-		30	1	6902944900795
 Longos Prosecco White Wine Vinegar	0	0	0	0				33	-		15	1	0772468045106
-Mastro Red Wine Genoa Salami	367	30	3.3	26.7	0	0	8.3	1733	-		30		0060085052200
+Mastro Red Wine Genoa Salami	367	30	3.3	26.7	0	0	8.3	1733	-		30		0060085052200	slice:7.5
 Michiu Rice Wine	0	0	0	0				633	-		30	1	4711588222703
 Murviedro De-Alcoholized Sparkling Wine	22	0	5	0	4.4	0		0	-		180		8410388017255
 Napolina Red Wine Tomato Puree	122	4.4	23	0.6	15	3.3	0.2	142	-				5000232041142
 Pagoda Shao Xing Cooking Wine	16	1.6	0	0				560	-		62	1	6901216010019
 Provisions Cherry Marlow Wine Jam	400	0	93.3	0	80	0	0	7	-		15	1	0859874001824
-Quick Treats Sour Wine Gums	350	5	80	0	52.5		0	50	-		40		0058030028006
-Rabel Red Wine Goat Cheese	400	20	0	33.3	0	0	23.3	600	-		30		0714710008200
+Quick Treats Sour Wine Gums	350	5	80	0	52.5		0	50	-		40		0058030028006	piece:5.7
+Rabel Red Wine Goat Cheese	400	20	0	33.3	0	0	23.3	600	-		30		0714710008200	cube of:30
 Salt Craft Meat Black Pepper And Wine	333	30	3.3	20	0	0	6.7	1967	-		30		0627987053388
-Savoursmiths Bubbly Wine And Serrano Pepper Potato Chips	478	6.4	53	27	2.6	6.4	2.4	720	-		50		5060657220799
-Shale Ridge Estate Winery & Cidery (Thedford- ON) Apple Water	20	0	3.9	0.4	3.9	0	0	1	-		355	1	0710497954501
-Shoppers Drug Mart Wine Gums	286	4.8	66.7	0	45.2	0	0	10	-		42		0064777380055
-Taijade Shaoshing Cooking Wine	0	0	0	0				667	-		30	1	4711588862091
+Savoursmiths Bubbly Wine And Serrano Pepper Potato Chips	478	6.4	53	27	2.6	6.4	2.4	720	-		50		5060657220799	chip:2.8
+Shale Ridge Estate Winery & Cidery (Thedford- ON) Apple Water	20	0	3.9	0.4	3.9	0	0	1	-		355	1	0710497954501	can:355
+Shoppers Drug Mart Wine Gums	286	4.8	66.7	0	45.2	0	0	10	-		42		0064777380055	piece:4.7
+Taijade Shaoshing Cooking Wine	0	0	0	0				667	-		30	1	4711588862091	c a soupe:15
 The Preservatory Fig And Walnut Wine Preserve	333	0	80	0	80				-		15		0807170000010
-Waterbridge Summerhill Wine Gums Candy	325	2.5	80	0	52.5	0	0	0	-		40		0056647156068
+Waterbridge Summerhill Wine Gums Candy	325	2.5	80	0	52.5	0	0	0	-		40		0056647156068	piece:5
 Western Family White Wine Vinegar	0	0	0	0	0	0	0	0	-		15	1	0062639353759
-Western Family Wine Gums	359	2.6	84.6	0	51.3	2.6	0	38	-		39		0062639352387
+Western Family Wine Gums	359	2.6	84.6	0	51.3	2.6	0	38	-		39		0062639352387	morceaux assorti:5.6
 Zero Alcohol Sparking Wine - Not Guilty	30	0.2	7	0	5				-		150	1	9311471890634
 Bernardo red wine vinegar	0	0	0	0	0		0		-				0037751900112
 Duck Liver & Pork Mousse with Port wine	327	10.9	3.6	29.1	1.8	0	9.1	509	-				0045885905422

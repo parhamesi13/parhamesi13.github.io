@@ -26,7 +26,7 @@ Monin Vanilla	333	0	80	0	76.7	0	0	0	-				0738337885525
 Monin Grenadine	302	0	74.5	0	74.5		0	16	4	129 330		1	3052910056254
 Monin Vanilla 700mL	340	0	84.1	0	83.7	0	0	12	4	150a 202	30	1	3052910056469
 Monin Toasted Marshmallow Syrup	333	0	83.3	0	80	0	0	0	4	330	30	1	0738337883293
-Monini S.P.A Monini, Extra Virgin Olive Oil, Originale	800	0	0	93.3			13.3	0	2		15	1	0080441258246
+Monini S.P.A Monini, Extra Virgin Olive Oil, Originale	800	0	0	93.3			13.3	0	2		15	1	0080441258246	tbsp:15
 Monin Dark Chocolate Flavored Sauce	333	3.3	80	0	73.3		0	50					0738337882531
 Monin Sirop Fruit De La Passion	329	0	81.3	0	80.2	0	0	12	4	161b 414 445		1	3052910056339
 Monin Sirop menthe verte	307	0	76	0	76	0	0		4	102 133		1	3052910056223
@@ -35,13 +35,13 @@ Monin Cinnamon Bun	333	0	80	0	80	0	0	0	4	330			0738337886386
 Monin Cookie butter	333	0	83.3	0	80	0	0	0	4	330	30	1	0738337888199
 Monin Lychee	333	0	80	0	80	0	0		4				0738337061509
 Monin Vanilla syrup	338	0	81.2	0	77.8		0	0	4		30	1	0738337060953
-Monini S.P.A Extra Virgin Olive Oil	800	0	0	93.3	0		13.3	0	2		15	1	0080441258253
-Monini S.P.A Vinaigrette Extra Virgin Olive Oil	313	0	5.3	31.3	5.3	0	4.7		4	150d 220 407 415	15	1	0080441001378
+Monini S.P.A Extra Virgin Olive Oil	800	0	0	93.3	0		13.3	0	2		15	1	0080441258253	tbsp:15
+Monini S.P.A Vinaigrette Extra Virgin Olive Oil	313	0	5.3	31.3	5.3	0	4.7		4	150d 220 407 415	15	1	0080441001378	tbsp:15
 Monin Caramel	323	0	79.3	0	79.3						20		0738337006814
 Monin Vanilla Premium Gourmet Syrup	333	0	80	0	76.7	0	0	0	4		30	1	0738337056468
 Monini Sesamolie	828	0	0	92							100	1	8005510007275
-Monin Haselnuss Light	0	0	0	0	0		0	59	-		10	1	3052911612886
-Monini GranFruttato Extra Virgin Olive Oil	800	0	0	93.3			13.3	0	2		15	1	0080441258215
+Monin Haselnuss Light	0	0	0	0	0		0	59	-		10	1	3052911612886	pump:10
+Monini GranFruttato Extra Virgin Olive Oil	800	0	0	93.3			13.3	0	2		15	1	0080441258215	tbsp:15
 Georges Monin Monin, Strawberry Fruit Puree, Natural Flavors	367	0	90	0	90	0	0	17	4	129 202 211 330 440	30	1	0738337883781
 Monin Blackberry syrup	333	0	76.7	0	76.7	0	0	0	-		30	1	0738337056345
 Monin Caramel Flavored Sauce	367	3.3	76.7	5	66.7	0	3.3	150	-				0738337882524
@@ -60,7 +60,7 @@ Monin Watermelon syrup	313	0	77.2	0	77.1		0	12	4	129		1	3052910018924
 Monin Sirop Cannelle	322	0	80.4	0	80.1	0	0	12	4	150a 163 202		1	3052910056476
 Monín Honeycomb Syrup	315	0	78.6	0	78.3		0	12	4	202		1	3052911116865
 Sirop de mangue Monin	344	0	84	0	82.5	0	0	12	4	161b 163 414 445		1	3052910055226
-Le Sirope De Monin Spiced Red Berries	328	0	80.2	0	79.5			8	-		13	1	3052911563768
+Le Sirope De Monin Spiced Red Berries	328	0	80.2	0	79.5			8	-		13	1	3052911563768	pump:13
 Monini 100% Italian Extra Virgin Olive Oil	833	0	0	92	0		14	1	2		15	1	8005510008463
 Monin French Vanilla	333	0	83.3	0	76.7	0	0	0	4	330	30	1	0738337884207
 Monin Pure Cane Syrup	338	0	81.2	0	81.2	0	0	0	-		7	1	0738337061264

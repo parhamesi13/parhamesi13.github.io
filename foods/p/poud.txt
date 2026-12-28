@@ -9,7 +9,7 @@ Jell-O Poudre pour gelée aux cerises	400	5	90	0	90	0	0	220			85		0066188013409
 Daddy Sucre en poudre	400	0	100	0	100	0	0	0	2				3165433714010
 Poulain Grand Arome poudre chocolat 32% de cacao	368	6.8	72	3.7	66	11	2.3	8	4		15		3664346355070
 Bio Village Poudre cacaotée bio 32% de cacao Max Havelaar	379	8.2	73	3.6	67	11	2.2	40	4		20		3564707128032
-Vahiné Amandes en poudre	613	21	8.8	53	4.6	9.9	4	20	1		10		3179142054633
+Vahiné Amandes en poudre	613	21	8.8	53	4.6	9.9	4	20	1		10		3179142054633	eetlepel:5
 Biocoop Poudre cacao pur	328	25	19	11	2	28	5.9	68	1	501	250		3760121210227
 Alsa Levure chimique en poudre	71	0	21.4	0	0	0	0	18386	4	450 500	7		6111005054081
 Régilait Lait entier en poudre	494	26	39	26	39	0	16.5	320	4	322	100		3043932232702
@@ -21,7 +21,7 @@ Etui Bec Verseur Sucre en Poudre Saint Louis Sucre 1kg	400	0	100	0	100	0	0	0	2		
 Naturela Poudre De Cacao Maigre	345	24	20	11	0.9	35	7.6	20	1				3700111093119
 Carrefour France Poudre cacaotée 32 % de cacao maigre	74	3.9	10	1.8	9.5	0.7	1.2	42	3		200		3245411640620
 Nestlé TONIMALT Poudre Cacaotée boîte 455g	84	3.9	12.8	1.7	10.9	0.5	1	68	4	500	200		8445291122352
-Snack Pack Pouding chocolat	111	1	19.2	3	14.1	1	1.5	131	4		99		0058807413257
+Snack Pack Pouding chocolat	111	1	19.2	3	14.1	1	1.5	131	4		99		0058807413257	unit:99
 Dr. Oetker Mélange à pouding et à Garniture à tarte - Noix de Coco	421	0.5	89.5	5.3	68.4	0	2.6	447	-				0058336013386
 Life Smart Lait écrémé en poudre	360	36	52	0	52	0	0	420	-				0059749977951
 Idéal Préparation en poudre pour Crème pâtissière saveur vanille	356	0.4	85	0.6	0	0	0	100	4	102 110 407	34		6111180005342
@@ -45,11 +45,11 @@ Sans Nom Pouding chocolat	131	2	23.2	3	17.2	1	1	101	4	481	99		0060383665678
 Naak Poudre de grillon	417	66.7	8.3	16.7	0	8.3	4.2	375	-				0628250431438
 Rootalive Poudre de cacao	400	20	40	20	0	29.5	10	0	1				0874311002479
 Great Value Chocolat en poudre	50	0.4	13	0.1	12		0	26000	4	322			0628915670271
-Great Value Poudre à pâte	0	0	0	0				9167		500 521			0627735013930
+Great Value Poudre à pâte	0	0	0	0				9167		500 521			0627735013930	tsp:4.8
 Jell-O Pouding instantané	72	0	18.4	0	14.4		0	312	4	102			0066188118517
 Poudre de cacao biologique	500	20	40	20	0		10	0	-				0875405005468
 Presidents Choice Proteine en poudre	367	83.3	6.7	0	3.3	3.3	0	167	-		30		0060383095291
-Terra Cacao en poudre	400	20	40	20	0	40	0	0	-		5		0066166102309
+Terra Cacao en poudre	400	20	40	20	0	40	0	0	-		5		0066166102309	tbsp:5
 Great Value Lait écrémé en poudre instantané	90	9	13	0.2	13	0	0.1	105	-				0681131911085
 Massibec Pouding chômeur	301	6	49.4	8.4	22.9	2.4	1.2	139	-				0620853225001
 Graine de lin germé en poudre	467	20	33.3	33.3	0		6.7		-				0627733006262
@@ -58,7 +58,7 @@ Poudre	367	43.3	26.7	11.7	3.3	16.7	3.3	0	-				0067953002857
 Poudre de chili mexicain	167	16.7	0	16.7	0		0	5833	-				0620383012461
 Poudre de taro	433	0	86.7	10	73.3	0	10	167	-				0878406001590
 Belbake Sucre en Poudre	400	0	100	0	100	0	0	0	2				20624477
-Hermesetas Stevia sweet Poudre	1	0	28.6	0	14.3	57.1			4	957 960	7		7610211149202
+Hermesetas Stevia sweet Poudre	1	0	28.6	0	14.3	57.1			4	957 960	7		7610211149202	cup:28
 Cock Brand Poudre instantanée de noix de coco	633	3	43	50					-		100		0084909004574
 Chlorelle Premium -Poudre	342	49	15	11		15	2.5		-		5		00004661
 Commensal Pouding chômeur	292	2.1	43.8	12.5	35.4	0	2.1	222	4	406 466	96		0776239011918
@@ -104,7 +104,7 @@ Snack Pack Pouding	111	1	21.2	3.5	15.2		2	152	-				0058807413271
 Starbucks Poudre Moka	400	10	80	5	60		4		-				0762111795113
 Summer Fresh Salade de pouds chiches aux agrumes	140	5	22	4	9	5	0.3	470	-				00259347
 Suçon ourson avec poudre aigre	373	0	93.3	0	73.3	0	0	0	-				0060631912073
-Kozy Shack Simply Well Pouding au riz	80	3.5	12.4	1.3	4.4	1.8	0.9	124	-		113		00007027
+Kozy Shack Simply Well Pouding au riz	80	3.5	12.4	1.3	4.4	1.8	0.9	124	-		113		00007027	snack cup:113
 Poudre a pate	1	0	0	0	0	0	0	75	-				0069013505490
 Aromatisant d’eau en poudre	0	0	0	0	0		0	4000	-				0834450003713
 Bouillon en poudre bio	208	4.2	41.7	8.3	0	0	4.2	10000	-				0687789051227

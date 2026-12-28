@@ -10,9 +10,9 @@ Gerblé Goûter aux écorces confites	81	1.7	12	2.7	3.6	1.1	0.3	12	4	330 503	18	
 Lucien Georgelin Confiture fraise sans sucre ajoutes	89	0.6	21.7	0.5	21.7	8.9	0	8	4	440	100		3330720244017
 Mutti Double Concentré De Tomates Bio	96	4	17	0.2	14	4.5	0.1	40	1				8005110001673
 President's Choice Sweetened condensed milk	70	2	13	1.5	11	0	1	50	3		15	1	0060383069292
-Oasis Apple Juice from concentrate	43	0	10.3	0	10	0	0	3	-		300	1	0067311010111
+Oasis Apple Juice from concentrate	43	0	10.3	0	10	0	0	3	-		300	1	0067311010111	bottle:300
 Rummo Conchiglie Rigate No 42	356	14.5	69.5	1.6	3.1	2.9	0.3	4	1		100		8008343200424
-Aldi Strawberry Conserve	233	0.5	56	0.2	55.4	1.9	0	3	4	440	15		4061461340384
+Aldi Strawberry Conserve	233	0.5	56	0.2	55.4	1.9	0	3	4	440	15		4061461340384	tbsp:15
 Fleury Michon Le Supérieur - à l'Etouffée - Conservation sans Nitrite	115	22	0.5	2.8	0.5	0	1	600	4	300	35		3302740047367
 Fleury Michon Jambon Simplement Bio - Conservation sans nitrite	118	21	0.7	3.5	0.7		1.3	720	4	300	30		3302740050268
 Connétable Sardines Mar Citron Basilic Sans Huile 140g Cble	158	22	1.2	7.2	0	0	2.4	360	4	415			3263670128215
@@ -25,7 +25,7 @@ Connétable Sardines à l’huile d’olive	223	22	0	15	0	0	3.3	400	3		102		3263
 Condessa Honey	333	0.1	81.9	0.2	81.2	0.5	0.1	0	2				4061463486387
 Léonce Blanc Confiture de fraises allégée en sucres	168	0.6	40	0.4	38	1.4	0.1	10	4	440	12		3174061039105
 Bonne Maman Confiture Fraises	241	0.4	59	0.1	59	1.2	0	0	4	440	320		3608580758686
-Conagra Brands Whole Grain Popping Corn	325	10	72.5	3.8	0	10	0	0	1		40		0027000488058
+Conagra Brands Whole Grain Popping Corn	325	10	72.5	3.8	0	10	0	0	1		40		0027000488058	tbsp:13.3
 Proten Chocolate Duo Protein Concentrate	57	10	2.6	0.7	1.1		0.4	46	-		350	1	8851717911040
 Allen's Apple Juice from concentrate	44	0	10.8	0	10	0	0	6			250	1	0056412503011
 Ice Cream Cones	400	8	80	0	0	2	0	100	-				0060383202613
@@ -33,13 +33,13 @@ Connétable Plain Sardines	158	22	0	7.8	0	0	2.6	400	3		95		3263670162219
 El Baraka Confiture de Fraise	256	0.5	63	0.5	62	0.5	0.1	8	4	330 440			6111184001074
 CONTREX eau minérale naturelle	0	0	0	0	0	0	0	0	1			1	7613035866386
 Conaxess Trade Norge As Voss Vann Sparkling 800ml	0	0	0	0	0		0	8	4	290 500	240	1	0682430611768
-Welch's Concord Grape Jelly	250	0	65	0	50			0	4	330 331 440	20		0041800501502
+Welch's Concord Grape Jelly	250	0	65	0	50			0	4	330 331 440	20		0041800501502	tbsp:20
 Kind Breakfast Protein Apple Connamon	420	16	58	14	20	6	1	170	4	306	50		0602652651847
 Panzani Sauce Tomate concentrée cuisinée aux petits légumes	137	2.8	14	7.3	9.3	2	0.5	1160	4				3038359004544
 Andros Confiture fraise -30% de sucres	164	0.3	40	0.1	40	1.1	0	0	4	440			3045320008401
 Welch's Grape Flavored Juice Drink from Concentrate	47	0	11.5	0	10.8	0	0	8475	4	129 300 330 331	296	1	0041800326006
-Connie's Kitchen Chicken Sausages Feta and Spinach	172	18.3	1.1	10.8	0	0	4.8	742	3		93		0627907061615
-Conoliments Compliments White Sandwish Bread	259	11.1	46.3	2.8	3.7	1.9	0.6	370			54		0068820128724
+Connie's Kitchen Chicken Sausages Feta and Spinach	172	18.3	1.1	10.8	0	0	4.8	742	3		93		0627907061615	saucisse:93
+Conoliments Compliments White Sandwish Bread	259	11.1	46.3	2.8	3.7	1.9	0.6	370			54		0068820128724	tranche:27
 Dora Tartinade de type confiture fraises et rhubarbes	167	0	40	0	26.7		0	0	4	160a 175 202 330 412 440			0064819327352
 Brioche Pasquier Pancakes sans conservateurs Farine de blé issue de Moulins Français	355	5.7	46	16	28	1.7	1.7	580	4	422 450 471 500	35		3187670002347
 Bonne Maman Strawberry Conserve	241	0.4	59	0.1	59	1.2	0	0	4	440	100		3045320094008
@@ -48,26 +48,26 @@ Confiserie Firenze Mini Herz-Stern -Brezel mit Zartbitterschololade überzogen	4
 Mars Wrigley Confectionery UK Snickers	481	8.6	60.5	22.5	51.8	4.3	7.9	252	4	322	50		5000159461122
 Continente Caju	619	23	18.2	48.8	7	7.3	9.6	6					5601312876243
 Maille Cider Vinegar Softened With Concentrated Apple Juice	64	0.5	11	0.5	11	0.5	0.1	4	2	224	100	1	3036810230860
-Eagle Brand Sweetened Condensed Milk	333	7.7	56.4	7.7	56.4	0	5.1	91	3		39		0652729101133
+Eagle Brand Sweetened Condensed Milk	333	7.7	56.4	7.7	56.4	0	5.1	91	3		39		0652729101133	tbsp:19.5
 L'atelier Blini Houmous extra citron confit & coriandre	306	7.8	9.5	24.7	3.8	7	2.6	388	4	202 330			3292070006571
 Bonne Maman Raspberry Conserve	239	0.7	57	0.2	57	3.4	0	0	4	440			3045320094084
 Conestoga Free Run Omega 3 Eggs	152	12.4	1	10.5	0	0	3.3		-		105		0064767343954
 HERTA Allumettes Fumées conservation sans nitrite - 2x75g	239	17	0	19	0	0	7	880	4	261 300 326	50		3154230802310
 Connétable Sardines Généreuses Piment & huile de tournesol	195	23	0	15	0	0	3.3	400	4				3263670128116
-Lu Petit Écolier chocolate confection	480	6.4	68	24	40	4	14	248	4	322 450 500	25		0694990083640
+Lu Petit Écolier chocolate confection	480	6.4	68	24	40	4	14	248	4	322 450 500	25		0694990083640	biscuit:12.5
 Hacendado Conos	482	4.7	65	22	7	2.5	2.7	869	4	501 621 635			8402001046346
 Mutti Double concentré de tomates	96	4.2	17	0.2	14	4.6	0.1	200	3		100		8005110005404
 Tramier Olives noires confites dénoyautées bocal 150g	146	1.3	0	14	0	6.8	2.4	880	3	579			3017230000059
 Bonne Maman Confiture de Framboises	239	0.7	57	0.2	57	3.4	0	0	4	440	370		3045320001570
 Léonce Blanc Confiture abricot	166	0.6	40	0.5	37	1.4	0.1	12	4	440			3174061039099
 ProActiv Tartine sans huile de palme sans conservateur	314	0.5	0.5	35	0.5		7.6	80	4	322			8719200012516
-Connétable Foie de Morue nature au sel de Guérande	560	4.6	2.3	59	0	0.8	9.7	315	3		121		3263670923414
+Connétable Foie de Morue nature au sel de Guérande	560	4.6	2.3	59	0	0.8	9.7	315	3		121		3263670923414	can:121
 Bonduelle Salade de concombre, fromage blanc et ciboulette assaisonnée	86	1	3	7.5	2	1	1.3	332	4	415	320		3083681149975
 Connetable Sardines Sans Arêtes	208	24	0	12	0	0	2.9	360	3				3263670126419
 HERTA LE BON PARIS Jambon conservation sans nitrite x2 - 70g	102	21	0	2	0	0	0	680	4	300	35		3154230809838
 Connétable Sardines généreuses sauce tomate sans huile	170	18	1.6	10	1	0.6	3	354	4	415	100		3263670128413
 Sainsbury's Italian Tomato Purée Double Concentrate	89	4.3	15.3	0.5	14.9	2.9	0	3	1	330	100		00359047
-Conagra Brands Made with Tender Beef & Broccoli	95	5.3	14.8	2.8	2.5	1.1	0.9	184	4	270 415	283		0072655454453
+Conagra Brands Made with Tender Beef & Broccoli	95	5.3	14.8	2.8	2.5	1.1	0.9	184	4	270 415	283		0072655454453	meal:283
 Florida's Natural No Pulp 100% Premium Orange Juice From Concentrate Pasteurized	46	0.8	11	0	9.3	0	0	0	1		237	1	0016300168203
 Solevita Apple Juice Not From Concentrate	44	0	10.5	0	10.1	0.4	0	4	1	300	200	1	4056489105138
 Florida's Natural 100% Premium Orange Juice from Concentrate	46	0.8	11	0	9.3	0	0	0	1		237	1	0016300168210
@@ -76,7 +76,7 @@ Nestlé Highlander Sweetened Condensed Milk	324	7.5	55	8	55	0	5	100	3		25		93006
 Double Fruit Confiture d'oranges	100	0.7	26.7	0	20	0	0	3	4	202 330 412 440 955	15	1	0069848049381
 Eagle brand Regular Sweetened Condensed Milk	467	6.7	73.3	10	73.3	0	6.7	133	4		15	1	0059000000015
 Jambon Supérieur sans couenne Conservation Sans Nitrite - x4	118	21	0.7	3.5	0.7	0.5	1.3	720	4	300			3256229517844
-Bovril - Vegetable bouillon concentrate	98	2.9	29.4	0	9.8			5294	4	415 621 627 631	10		0061400000373
+Bovril - Vegetable bouillon concentrate	98	2.9	29.4	0	9.8			5294	4	415 621 627 631	10		0061400000373	unit:6.8
 No Name Confiture	333	0	86.7	0	66.7		0	0	4	211 330 440			0060383678654
 Great Value Sweetened Condensed Milk	400	6.7	73.3	10	73.3	0	6.7	133	4				0681131759601
 Hidden Valley Ranch Light Condiment & Dressing	200	1.7	13.3	16.7	3.3		3.3	1033	-		30	1	0055500010981
@@ -85,7 +85,7 @@ Connétable Sardines sans arêtes au naturel	156	22	0	7.6	0		2.5	360	4		98		3263
 CONTREX eau minérale naturelle 1L	0	0	0	0	0	0	0	94	1		1000	1	3179730115821
 Conditess Strawberry sponge cake roll, strawberry	429	3.5	50.3	23.6	33.1	0.9	8.7	220	4	202 262 322 330 331 333 401 422 440 471 475 500	40		20207366
 Welch's 100% Grape Juice Concord Grape	67	0.4	15.4	0	14.2	0.4		6	1	330	240	1	0041800207503
-Nestlé La lechera sweetened condensed milk	333	5.1	56.4	9	56.4	0	5.1	115	3		39		0028000517809
+Nestlé La lechera sweetened condensed milk	333	5.1	56.4	9	56.4	0	5.1	115	3		39		0028000517809	tbsp:19.5
 Organic apple juice from concentrate	46	0	11.7	0	11.7	0	0	15	4	296	240	1	0078742157894
 Alvalle Gazpacho concombre & menthe	46	1	2.5	3.5	1.9	0.6	0.5	200	3		200	1	5410188020304
 Continente Equilíbrio Açaí Banana Mirtilo Chia	38	2.2	6.2	0.1	5.9	1.3	0.1	52	-		160		5601312516033
@@ -98,10 +98,10 @@ Florelli Tartinables confit de tomates séchées	428	2	13	40	7	4.1	6	1520			190	
 Harrys Longue conservation Grandes tranches nature	283	8.2	50.4	4.7	8	3	0.5	452	4	282	39		3228851000315
 Bonne Maman Confiture Abricots	241	0.5	59	0.1	59	1.1	0	0	4	440	100		3608580758693
 Andros Confiture abricots	165	0.4	40	0.1	40	1.1	0	0	4	440	350		3045320008494
-Gullon Cuordi Cereale Tradizionale, Alto Contenuto Di Fibra	455	7.9	57	19	16	12	1.7	300	4	1200	15		8410376039986
+Gullon Cuordi Cereale Tradizionale, Alto Contenuto Di Fibra	455	7.9	57	19	16	12	1.7	300	4	1200	15		8410376039986	biscuit:15
 Welch 100% Grape Juice - Concord Grape	58	0.4	15.8	0	15			6	1	300 330	240	1	0041800261000
-Agrisicilia Confettura extra di fichi bianchi	262	0.6	60	0.4	59		0	0	4	330 440	20		8017139100732
-Welch's CONCORD GRAPE fruit spread	167	0	44.4	0	44.4	33.3			4	330 331 440	18		0041800501267
+Agrisicilia Confettura extra di fichi bianchi	262	0.6	60	0.4	59		0	0	4	330 440	20		8017139100732	tbsp:20
+Welch's CONCORD GRAPE fruit spread	167	0	44.4	0	44.4	33.3			4	330 331 440	18		0041800501267	tbsp:18
 Conad Sfogliatine classiche	531	7.9	55	30	15	3.7	18	520					8003170043619
 Nestlé La Lechera Original Leche Condensada	440	8.8	79.2	4.4	79.2	0	4.4	132	4				7506475104722
 Consum Almendras tostadas	620	21	3.8	55	2.7	12	5.2	1480	3				8414807525895
@@ -122,8 +122,8 @@ Reflets de France Confiture extra figues de Provence	230	0.7	55	0.5	55	2.3	0.1	4
 Jardin Bio étic Concassé de tomate au jus	24	1.3	4	0	3.1	1.3	0	8	1	330	400		3456300007817
 President's Choice Coconut water not from concentrate	16	0	4.3	0	3.7		0		-			1	0060383195304
 Ldc Gésiers de volaille confits	156	23	0	7.1	0	0	2.2	560	4	250 316			3266980035303
-Campbell’s Concentrated Chocken Broth	8	1.7	0	0	0	0	0	333	4	903	60	1	0063211290028
-Connie's Kitchen Chicken Sausages Mango and Jalapeno	204	16.1	8.6	9.7	6.5	1.1	2.7	720	-		93		0627907067891
+Campbell’s Concentrated Chocken Broth	8	1.7	0	0	0	0	0	333	4	903	60	1	0063211290028	container:240
+Connie's Kitchen Chicken Sausages Mango and Jalapeno	204	16.1	8.6	9.7	6.5	1.1	2.7	720	-		93		0627907067891	sausage:93
 Confiture	213	1.3	53.3	0	53.3		0	0	-				0088702896046
 Confiture (fraises, Teneur Réduite En Sucre)	100	0.7	20	0	20		0		-				0069848049329
 Confiture de framboises	100	0.7	26.7	0.7	20	6.7	0	33	-				0069848049336
@@ -136,21 +136,21 @@ Connétable Sardines	204	24	0	15	0	0	3.1	400	3		100		3263670111330
 Connétable Filets maquereaux au naturel	220	19	0	16	0	0	3.8	354	3		79		3263670806427
 Céréal Bio Quinoa royal - Pois-chiches & citron confit	96	4	15	1.5	1.2	3.1	0.4	304	3		220		3175681248533
 Branston Original Pickle Relish / Condiment	157	0.5	36	0.5	31	2.1	0.3	1377	4	150d 223	100		5060336505049
-Cento Double Concentrated Tomato Paste	121	6.1	24.2	0	15.2	3	0	212	3		33		0070796400100
+Cento Double Concentrated Tomato Paste	121	6.1	24.2	0	15.2	3	0	212	3		33		0070796400100	tbsp:16.5
 Antioxidant Solutions 100% Blueberry Juice Not From Concentrate	46	0	11.4	0	11						237	1	0604774293028
 Conaxess Trade Norge As Tubble Gum Color 35g	49	0.8	2.8	1.9	1.3		1.5		4	133 1518 320 322 330 412 420 422			3116740030928
 Trader Joe's Yellow Cling Peach Halves In White Grape Juice From Concentrate	48	0.6	11.3	0	8.6	0.6		0	1	330	124		00441032
-CAPRiSUN PACIFIC COOLER Mixed Fruit Flavored Juice from Concentrate	28	0	6.8	0	6.2			8	4	330	177	1	0087684000953
+CAPRiSUN PACIFIC COOLER Mixed Fruit Flavored Juice from Concentrate	28	0	6.8	0	6.2			8	4	330	177	1	0087684000953	pouch:177
 Florida's Natural No Pulp 100% Premium Orange Juice From Concentrate With Calcium &	46	0.8	11.2	0	9.6			4	1		240	1	0016300165769
 Hidden Valley The Original Ranch Light Condiment & Dressing	253	1.1	9.8	23.3	3.7	0.3	3.6	310	4	338 415 621	30		0071100005882
-Continental Mills Cheddar bay biscuit mix	438	6.2	59.4	18.8	3.1	4	9.4	1219	4		32		0041449500706
+Continental Mills Cheddar bay biscuit mix	438	6.2	59.4	18.8	3.1	4	9.4	1219	4		32		0041449500706	box:320
 Healthy Habits Confiture fruits rouges	243	0.4	59.6	0.1	57.8	1.5	0	4			100		5202535177034
 Knorr Aromat Condiment	164	7	29	1.1	17	0.6	0.2	22560	4	621			3011360000767
 Conserve Italia Valfrutta Organic Chopped Tomatoes in Tomato Juice	30	1.2	4.7	0.2	3.7	0.8	0.1	5	1	330			8001440126802
 Régilait® Lait concentré sucré en tube Format Économique ♦	328	8	56	8	56	1	5.5	88	3				3043934273802
 Carrefour Concombres au fromage blanc	73	1.2	2.6	6.2	2	1	0.5	356	4	202 415	300		3560070446384
 Connétable Sardines de Bretagne huile d'olive	204	24	0	12	0	0	2.9	360	3				3263670016420
-Conserve Italia Soc. Coop. Agricola Passata di Pomodoro	32	1.7	7	0.1	4.2	1.7	0	0	1		680		8000320010088
+Conserve Italia Soc. Coop. Agricola Passata di Pomodoro	32	1.7	7	0.1	4.2	1.7	0	0	1		680		8000320010088	jar:680
 Bonne Maman Confiture Extra de Myrtilles	241	0.3	59	0.1	59	1.5	0	0	4	440	370		3045320001587
 Bonne Maman Confiture châtaigne	245	0.7	57	0.9	46	3	0.2	0	3		100		3045320008920
 Golden Harvest Chinese Curry Sauce Concentrate	99	1.5	7.2	7.5	0.2	1.5	2	1720	4	621	200		5013499000036
@@ -158,7 +158,7 @@ Connétable Sardine huile olive v.e. pim d'Espelette 115g CBLE	260	19	0.6	20	0.6
 Sardines à l'huile d'olive citron Connétable	223	22	0	15	0	0	3.3	400	3				3263670124514
 Jardin Bio étic Double concentré de tomates	93	4.8	15	1	15	2.3	0.2	120	1				3760020501297
 Sardines sans huile rondelle de citron frais - Connétable - 115 g	164	22	0	8.4	0	0	2.6	354	3		81		3263670793819
-Trip Sparkling flavoured drink with fruit juices from concentrate, added	9	0	2	0	2		0	0	4	960a	330	1	5060884851865
+Trip Sparkling flavoured drink with fruit juices from concentrate, added	9	0	2	0	2		0	0	4	960a	330	1	5060884851865	can:330
 Herta Le Bon Paris Au Torchon conservation Sans Nitrite	105	20	0.5	2.5	0.5	0.5	1	720	4		100		7613035989443
 Délicia Confiture de fraise	250	0.5	61.3	0.3	61.3	0	0	0	3		1		6111162000822
 Welch's Fruit Punch Flavored Juice Drink from concentrate	40	0	10.5	0	9.8	0	0	10	4	129	295	1	0041800490004
@@ -166,12 +166,12 @@ Baresa Double concentrated Tomato Paste	97	4.7	15.7	0.5	13.2	5	0.1	280	3		140		2
 Carrefour BIO Confiture Extra FRAMBOISE	245	0.7	58	0	57	2.5	0	0	4	440	30		3560070276141
 Colorfoods Fresas congelada con azucar	55	0.3	12.5	0.2	12.3	1	0	1	1		50		7501790200937
 Bonne Maman Confiture fraise 70%	172	0.5	40	0.4	39	1.5	0		4	440			3608580185239
-Berryhill Concord Grape Jelly	250	0	65	0	50		0	0	4	330 331 440	20		4099100118599
+Berryhill Concord Grape Jelly	250	0	65	0	50		0	0	4	330 331 440	20		4099100118599	tbsp:20
 Häagen-Dazs Caramel Cone Ice Cream	296	3.7	28.1	18.5	23.7	0	13.3	126	4	322 440 500	135		0074570650583
-Welch's Concord Grape Spread	194	0	50	0	44.4			0	4	330 331 440	18		0041800501397
+Welch's Concord Grape Spread	194	0	50	0	44.4			0	4	330 331 440	18		0041800501397	tbsp:18
 Consum Bebida de soja chocolate	71	3.3	10.1	1.8	9.4	0.6	0.4	40	4	340 407 418			8414807523259
-Marukome Miso Broth Concentrate	133	6.7	20	0	6.7	0	0	4400			15		0886518000981
-Smucker's Concord Grape Jelly	250	0	65	0	60			25	4	330 331 440	20		0051500006931
+Marukome Miso Broth Concentrate	133	6.7	20	0	6.7	0	0	4400			15		0886518000981	tbsp:15
+Smucker's Concord Grape Jelly	250	0	65	0	60			25	4	330 331 440	20		0051500006931	tbsp:20
 Connétable - Sardines Genereuses à La Catalane	175	17	1.5	11	1.5	1.9	2.7	400	-				3263670128710
 Conad Bevanda vegetale a base di avena con estratto di caffè	52	0.3	8.8	1.5	3.7	1.3	0.3	0	-			1	8003170109339
 Continente Lentilhas	90	8.2	11	0.4	0.5	4.7	0.1	3200	-				5601312107446
@@ -179,13 +179,13 @@ Fruit punch, 100% apple, pear and grape juice from concentrate with	45	0	11.3	0	
 Toque Du Chef Gésiers de volaille confits	141	23	0	5.6	0	0	1.9	480	4	250 301			20169039
 Bonne Maman Orange amère, intense - Confiture moins sucrée	164	0.7	39	0.2	39	1.8	0	0	4	440			3608580823469
 Connétable Anchois entiers à l'huile d'olive vierge extra	250	23	0	17	0	0	2.5	760	3				3263670019223
-Connétable Sardines In Olive Oil	204	24	0	12	0	0	2.9	360	3		55		3263670128017
+Connétable Sardines In Olive Oil	204	24	0	12	0	0	2.9	360	3		55		3263670128017	can drained:110
 Connétable Thon blanc huile olive v.e	186	25	0	9.6	0	0	2.2	360	3		100		3263670041422
 El Baraka Confiture de fraises	246	0.5	61.3	0.2	60		0	0	4	330 440			6111184001173
 Lidl Confiture Framboises allégée en sucres	168	0.6	38.5	0.2	37.3	3.2	0.1	4	4	440			4056489955177
 Bonne Maman Confiture de figues violettes	242	0.5	59	0.2	59	1.3	0	0	4	440			3045320009293
 Aicha Double concentre de tomate	117	4.6	23.7	0.4	9	3	0	320	3				6111021090100
-Nestlé Sweetened Condensed Milk	322	7.6	55	8	55	0	5	104	3		397		8715000934720
+Nestlé Sweetened Condensed Milk	322	7.6	55	8	55	0	5	104	3		397		8715000934720	can:397
 Napolina tomato puree double concentrate	89	4.5	15.6	0.4	15.6	2.3	0	140	1	330			5010061000098
 Materne CONFIPOTE Confiture allégée en sucres Pot Fraise 350g	163	0.6	38	0.5	38	1	0.1	16	4	330 333 440			3021762383306
 El Baraka Confiture	257	0.7	63	0.5	62		0.1	12	4	330 440			6111184001098
@@ -202,7 +202,7 @@ Picard Émincés de poulet conchiglie complètes et légumes à l'italienne	98	7
 Heinz Tomates Soupe Condensée	67	1.7	15	0.4	7.5	0.8	0.2	817	3	330	120	1	05751008
 Häagen-Dazs Caramel Cone Explosion Exträaz Ice Cream	245	3.7	23.9	14.9	20.7	0.5	9.6	90	4	322 440 500	188	1	0055000205924
 Ribena No Added Sugar Concentrated Blackcurrant	2	0	0.4	0	0.3	0	0	1	4	163 222 296 330 415		1	5054267003477
-Campbells Concentrated Chicken Broth	17	1.7	1.7	0	1.7	0	0	500	4	903	60	1	0063211277135
+Campbells Concentrated Chicken Broth	17	1.7	1.7	0	1.7	0	0	500	4	903	60	1	0063211277135	concentrated:240
 Panzani Le Ravioli Bolognaise sans conservateur	103	4.5	11	4.3	1.9	1.3	1.7	340	4		400		3038352880909
 Aicha Double concentré de tomates	123	4.6	24	0.4	9	3	0.1	200	3				6111021026000
 Connétable Sardines à l'Ancienne à l'Huile d'Olive vierge extra au Citron	221	22	0	15	0	0	3.3	400	3				3263670012323
@@ -216,16 +216,16 @@ Dainty Riz en conserve	171	4.3	38.6	0.4	1.4		0	643	4	330 621 631			0056725335095
 Sans nom Jus d'orange fait de concentré sans pulpe pur à 100%	48	0.8	10.8	0.2	10.8	0	0	0	1		250	1	0060383692193
 Barilla Conchiglie	353	12.9	74.1	1.8	2.4	5.9	0.5	4	-		85		0076808011135
 Canabec Confit Duck Legs	117	15	0.8	5.8	0	0	2.1	275			120		0877914002372
-Drumstick Toffee Graham Crunch cone	224	2.4	31.2	9.6	21.6	0.8	8	92	-		125	1	0055000212472
+Drumstick Toffee Graham Crunch cone	224	2.4	31.2	9.6	21.6	0.8	8	92	-		125	1	0055000212472	cornet:125
 Knorr Bovril Beef Bouillon Concentrate	200	20	20	0	0	1.9	0	21600	4	415 621 900 900a	2	1	0061400000281
 No Name Lemon Juice From Concentrate	0	0	0	0	0	0	0	0	1	211			0060383047412
 Chapman's Great Canadian Grizzly Cone	257	2.1	32.9	12.9	20.7	0.7	9.3	75	-				0062942012855
 Compliments Beef bouillon concentrate	200	5	40	0	10		0	6200	-				0055742359923
-Del Monte Strawberry Jam Confiture de Fraises	333	0	86.7	0					-		15	1	0676189101014
+Del Monte Strawberry Jam Confiture de Fraises	333	0	86.7	0					-		15	1	0676189101014	bottle:15
 Nescafé Espresso Concentrate - Black	17	0	3.3	0		3.3		100	-		30	1	0055000214605
 Rodolfi Tomate concassées	40	2	9	0.3	6	2	0.2	220	-				8008825016635
-Compliments Mandarin Oranges in Juice Made From Concentrate	53	0.4	12.4	0	9.8	0	0	0	-		112	1	0055742573190
-Consalo Family Farms Blueberries	56	0.7	14.3	0	10	2.1	0	0	-		14		0813618020663
+Compliments Mandarin Oranges in Juice Made From Concentrate	53	0.4	12.4	0	9.8	0	0	0	-		112	1	0055742573190	contenant:112.5
+Consalo Family Farms Blueberries	56	0.7	14.3	0	10	2.1	0	0	-		14		0813618020663	berry:1.4
 Tartinade de type confiture 3 fruits	167	0.7	46.7	0.7	33.3	0	0	20	4	160a			0064819532510
 Carrefour BIO Confiture extra myrtille	227	0	56	0	53	1.4	0	16	4	440			3560071501754
 Concombre	367	0.3	6.7	36.7	3.3	0	3.3	967	4	171 202 211 385 405 415 422 621			0810135008044
@@ -234,14 +234,14 @@ Confiture d'abricot	208	0.4	50	0	41.7		0	0	-				5941028002919
 Five Continents INT Ramen Noodles	160	6	33	1	0	2		180	-		200		6922507827918
 Selection Concentrated vegetable bouillon	150	2	30	0	10	0	0	7600	-		10	1	0059749983495
 Super cone ice cream	175	1.7	26.7	6.7	16.7		5	92	-				0062942001606
-Uncle Bens Converted Long Grain Rice	356	8.9	77.8	1.1	0	0	0.4	7	-		45		0058496459987
-Compliments Apple Juice From Concentrate	48	0.4	12	0	10	0	0	4	-		250	1	0055742560008
+Uncle Bens Converted Long Grain Rice	356	8.9	77.8	1.1	0	0	0.4	7	-		45		0058496459987	cup:180
+Compliments Apple Juice From Concentrate	48	0.4	12	0	10	0	0	4	-		250	1	0055742560008	cup:250
 Continente Preta Oxidada	140	1.2	2	13	0.5	4.7	2.1	2000	-		560		5601312878964
 Unsweetened mcintosh apple juice from concentrate	44	0	10.8	0	10	0	0		-				0055742524284
 Great Value Condensed Soup	90	2	10	5	0	1	1	880	-		125	1	0627735284309
 Life Smart Confiture Aux Fraises	133	0	33.3	0	33.3	0	0	0	-		15	1	0059749989770
 Maison Rivière Cassoulet de Castelnaudary au confit de canard	150	10.5	11.3	7.7	0.4	4.9	2.8	255	-		247		3375644010430
-Plaisirs Gastronomiques Confit Duck Legs	160	25	0	7	0	0	1.5	332	-		100		0623798076622
+Plaisirs Gastronomiques Confit Duck Legs	160	25	0	7	0	0	1.5	332	-		100		0623798076622	cup:200
 Consommé chicken flavor	286	0	57.1	7.1	14.3	0	7.1	10429	-				0043427195201
 Jus de pomme (non sucré, fait de concentré)	45	0	11	0	10		0		-				0055742553680
 Splendido white condiment with balsamic vinegar of modena	133	0	26.7	0	20		0		-				0060383780791
@@ -253,7 +253,7 @@ Tesco Orange Juice With Bits Not From Concentrate	45	0.6	10	0	10	0.2	0.1	5	1		15
 Robinsons Double Concentrate Apple & Blackcurrant Squash No Added Sugar	18	0	2.4	0	2.4	0	0	100	4	163 202 223 296 330 331 466 950 955	25	1	5010102115491
 Conserve Italia Soc. Coop. Agricola Passata Rustica	32	1.2	5.3	0.1	4.2	1.7	0.1	12	1		15		8001440121302
 The Juice NEVER FROM CONCENTRATE Juice COMPANY 100% PURE PRE	48	0.6	10.3	0.2	10.3	0.2	0	0			100	1	4061459790016
-Carrefour BIO Oeufs de poules élevées en plein air* *Conformément au mode de	140	13	0.5	9.8	0.5	0	2.6	124	1		60		3245412846991
+Carrefour BIO Oeufs de poules élevées en plein air* *Conformément au mode de	140	13	0.5	9.8	0.5	0	2.6	124	1		60		3245412846991	egg:60
 La Belle Chaurienne Confit de canard pommes de terre à la Sarladaise	162	12	8.4	8.7	0.2	1.1	2.9	304	3		300		3245361341950
 Marque Repère Confiture de Fraise Allégée en sucres	162	0.4	39.9	0.5	39.1	1.1	0.1	0	4	330 440			3564700426579
 Jardin Bio étic Double concentré de tomate	95	4.7	16	0.5	15	2.3	0	120	1	330	100		3478820003186
@@ -270,28 +270,28 @@ Campbell's condensed soup chicken	25	0.8	0	2.5	0	0	0.8	625	4	621	120		0051000021
 Confiserie Firenze Bizcocho de limón	401	4.5	53.6	18.6	34.8	0.8	5.1	372	4	262 322 330 422 450 471 500	400		20161156
 Continente Queijo Cabra	374	18.5	0.8	33	0.5		23.4	568	3				5601312187684
 Lait Concentré Demi-écrémé, Non Sucré, 410 Grammes, Marque Régilait	112	6.9	12	4	12	0	2.7	112	4	339 407			3043933593703
-Nature's Nectar 100% Lemon Juice From Concentrate, Lemon	0	0	0	0	0	0	0	0	3	211 223	5	1	4099100214710
+Nature's Nectar 100% Lemon Juice From Concentrate, Lemon	0	0	0	0	0	0	0	0	3	211 223	5	1	4099100214710	tsp:5
 Pacific Foods Organic Cream of Chicken Condensed Soup	67	3.3	8.3	2.1		0.8	1.2	542			120		0052603277648
 Bum Energy Blue Snow Cone	1	0	0.3	0	0	0	0	8	4	202 211 330 955	355	1	0850049150965
 Campbell's Condensed Vegetarian Vegetable Soup	67	2.5	14.2	0.4	4.2	2.5	0	542	4	160c 621	120		0051000011510
 Pacific Foods Cream of Mushroom Condensed Soup	67	0.8	9.2	2.5		0.8	1.7	533	3		120		0052603277655
 Tazo Classic chai latte concentrate for a smooth chai	61	0	14.4	0				3	4	330	180	1	0794522703005
-Trader Joe's Mini Hold The Cone! Ice Cream Cones Chocolate Chip	333	4.8	41.7	15.5	26.2	2.4	9.5	119	4	170 322 407 410 412	84		00628341
+Trader Joe's Mini Hold The Cone! Ice Cream Cones Chocolate Chip	333	4.8	41.7	15.5	26.2	2.4	9.5	119	4	170 322 407 410 412	84		00628341	cone:28
 Campbell's Cheddar Cheese Condensed Soup	72	0.8	9.6	3.2	1.6	0	0.8	696	4	270 331	125		0051000246370
 Concept Fruits Chestnut Cream	245	1.1	59	0.6	51	3.3	0.1	40	3		30		3558370325010
 Apple & Eve Fruit Punch 4 Juice Blend From Concentrate With Added Ingredients	45	0	11	0	10.5		0	2	4	327 330	200	1	0076301000155
-ConAgra Foods Peanut butter	656	25	18.8	50	9.4	6.2	9.4	344	4		32		0045300000558
+ConAgra Foods Peanut butter	656	25	18.8	50	9.4	6.2	9.4	344	4		32		0045300000558	tbsp:16
 Knudsen Organic just pineapple ORGANIC 100% PINEAPPLE JUICE FROM CONCENTRATE	23	0.1	5.4	0	4.3	0.2	0	2	1		240	1	0074682107340
 Campbell's Condensed soup	58	2.5	7.5	1.7	0	0	0.4	406	4		120	1	0051000180025
 Florida's Natural With Pulp 100% Premium Orange Juice From Concentrate With Calcium &	46	0.8	11.2	0	10	0	0	2	1		240	1	0016300168234
-Great Value Condensed Cream of Chicken Soup	96	1.6	6.4	7.2	0	0	1.6	672	4	160a 322 621	123		0078742371597
+Great Value Condensed Cream of Chicken Soup	96	1.6	6.4	7.2	0	0	1.6	672	4	160a 322 621	123		0078742371597	cup:246
 Snack Day cones Bacon & Cheese Flavour	531	4.1	57.9	30.7	5.4	4.1		881	4	160c 330 500 621 635			4335619153905
-Mott's 100% Juice From Concentrate	0	0	0	0	0		0	0	3	211 221 223	5	1	0014800582260
+Mott's 100% Juice From Concentrate	0	0	0	0	0		0	0	3	211 221 223	5	1	0014800582260	tsp:5
 R.W. Knudsen Organic Just Concord	67	0.8	15.4	0	12.9	0.4	0	6			240	1	0074682107838
 St Mamet Confiture coeur de fraise	163	0	38	0	38	2.8	0	0	4	440			3080920996895
 Continente Cookies com Pepitas de Chocolate	484	6.8	63	22	27.7	3.5	5.6	268	-		40		5601312110057
 Continente Panados de Frango	244	10	24.2	11.6	4.8	1.1	1.3	511	4		125		5601312517054
-Ben's Original Converted Long Grain Rice	356	6.7	77.8	0.7	0	0	0.2	2	-		45		0058496464691
+Ben's Original Converted Long Grain Rice	356	6.7	77.8	0.7	0	0	0.2	2	-		45		0058496464691	cup:180
 Les Conserveries Marocaines Doha Joly	175	33	1	4.4	1	0	0.7	460	3		85		6111162000464
 Conad Mela, Pesca e Mango	60	0.6	14.7	0.2	13	1.7			-				8003170106680
 Continente Equilíbrio Mistura de Maca e Cacau em Pó Biológicos	333	16.7	46.7	5	28.3	23.3	3.3		-		6		5601312110422
@@ -310,7 +310,7 @@ Bonne Maman Confiture myrtille et cassis intenses	166	0.6	39	0.3	39	2.2	0	0	4	44
 Hero España Confitura de cereza	49	0.5	12.5	0.3	7.2	1.9	0	0	4	202 330 440 509 955 965			8410175081421
 El Baraka Confiture d'abricots	248	0.5	61.2	0.2	60	0.8	0	24	4	330 440	100		6111184000244
 Conad Fiocchi di avena	372	13	59	7	1.1	10	1.3	0	1				8003170055797
-Lidl (Confiture) Fraises d'Aquitaine	194	0.5	48	0.5	48	3.6	0.1	12	4	440	28		20840822
+Lidl (Confiture) Fraises d'Aquitaine	194	0.5	48	0.5	48	3.6	0.1	12	4	440	28		20840822	cookie:28
 Robinson's Real fruit double strength orange & pineapple, concentrated soft	1	0	0	0	0		0	8	4	202 223 330 331 466 950 955	250	1	5010102243309
 Connétable Sardines aux tomates séchées	301	16	2.2	25	1.6	1.7	4.5	400	3				3263670126815
 Amora Sauce Gourmet Poivre aux Baies Roses Concassées Pot 188g	273	0.8	7.2	26	2.6	1	2.3	719	4	202 415	15		8711200468522
@@ -335,9 +335,9 @@ Andros Confiture Framboise	164	0.7	38	0.2	38	3.5	0	0	4	440			3045320072518
 Conaxess Trade Norge As Voss Vann Still 800ml	0	0	0	0	0	0	0	0			340		0682430611744
 Jardin Bio étic Confiture Extra Fraise	166	0	41	0	40	1	0	72	4	440			3307131305026
 Aicha Double Concentré De Tomates 140 G	117	4.6	23.7	0.4	9	3	0	200	1				6111021022002
-Asda Tomato Purée Double Concentrate	80	4.4	13	0.5	13	3	0	47	1		100		5051413575994
+Asda Tomato Purée Double Concentrate	80	4.4	13	0.5	13	3	0	47	1		100		5051413575994	tsp:100
 Ethiquable Chocolat noir Gingembre confit	551	7.6	44	36	37	7.9	22	0	4	322	10		3760091726599
-Tesco finest Strawberry Conserve	235	0.5	57.7	0.3	53.7	0.1	0.1	40	4	330 331 440	15		5000436288282
+Tesco finest Strawberry Conserve	235	0.5	57.7	0.3	53.7	0.1	0.1	40	4	330 331 440	15		5000436288282	tbsp:15
 La délicieuse Confiture de figue	250	0.8	55.3	0.1	47.1		0	0	-				6111250476744
 Aspasia Houmous au citron confit	304	7.2	13	24	1.7	4.7	2.2	433	3				3353820070607
 Bio Village Confiture de myrtilles	249	0.5	60	0.5	57	2.7	0.1	0	4	440			3564707082280
@@ -359,72 +359,72 @@ Pure Via Confiture d'abricot	94	0.6	21	0	20	1.2	0	4	4	440 960	30		3329757003919
 Pure Via Confiture de myrtille	92	0.5	19	0.5	19	3.4	0.1	4	4	440 960a			3329757003940
 Conad Tonno all'Olio di Oliva	236	23	0	16	0	0		600			100		11122111
 Andros Confiture de fraises	240	0.3	59	0.1	59	1	0	0	4	330 440			3045320000481
-Conagra Tapicoa Pudding	120	1.1	20.7	3.3	14.1	1.1	2.2	125	4	102 110 481	92		0027000419021
-Conservas Ortiz Sardines In Olive Oil	230	23	0	16	0	0	4	340	3		100		8411320801055
+Conagra Tapicoa Pudding	120	1.1	20.7	3.3	14.1	1.1	2.2	125	4	102 110 481	92		0027000419021	pudding cup:92
+Conservas Ortiz Sardines In Olive Oil	230	23	0	16	0	0	4	340	3		100		8411320801055	package drained:100
 Carrefour Écorces d'orange confites noir	521	7.6	44	33	39	9	21	20	4	220 322 330	20		3245412980152
 Sainsbury's Tomato Puree Double Concentrate	96	4.4	17.1	0.5	13.6	2.6	0.1	152	1		16		01215380
 Carrefour Confiture framboises	259	0.6	63	0	58	2.4	0	0	4	440			3560070279319
 Confiture myrtille 65% de fruits, 320g	172	0.5	40	0.5	37	3.4	0.1	8	4	440			3256229922617
 Nesquik Conchigliette	389	8.9	73.6	4.8	22.4	7.7	1.3	88	4	322	30		3387390331660
-Tesco Pressed Apple Juice Not From Concentrate	49	0.3	11.2	0	11.2	0.5	0	40	1	300	150	1	5052910758996
+Tesco Pressed Apple Juice Not From Concentrate	49	0.3	11.2	0	11.2	0.5	0	40	1	300	150	1	5052910758996	glass:150
 Campbells Condensed Cream Of Mushroom Soup	90	1	6	6.7	0.7	0.8	0.6	384	4		148		0063211197532
-Trader Joe's Hold The Dairy! Non-Dairy Frozen Dessert Cones Chocolate	325	4.4	42.1	14.9	25.4	1.8	12.3	48	4	322 410 412 471	114		00711197
-American Beauty Tomato Condensed Soup	72	1.6	15.2	0.8	7.2			96	3	330	125		0715001003225
+Trader Joe's Hold The Dairy! Non-Dairy Frozen Dessert Cones Chocolate	325	4.4	42.1	14.9	25.4	1.8	12.3	48	4	322 410 412 471	114		00711197	cone:19
+American Beauty Tomato Condensed Soup	72	1.6	15.2	0.8	7.2			96	3	330	125		0715001003225	can:312.5
 Kedem 100% Concord Grape Juice	58	0.4	14.2	0	14.2	0	0	6	1		240	1	0073490128271
 Piacersi CONAD Crema 100% Mandorle	616	24	4.8	54	3.5	12	5.3	12	1				8003170106192
 Solevita Apple & Mango Juice not from concentrate	44	0	10.5	0	10.1	0.4	0	0	1	300	100	1	4335619063730
 Contadina Roma Tomato Sauce	33	1.6	8.2	0	4.9	1.6	0.1	525	3	330	61		0024000343363
-Melinda's Creamy Style Ghost Pepper Wing Sauce and Condiment	0	0	0	0	0	0	0	1800	4	415	5	1	0850003113036
+Melinda's Creamy Style Ghost Pepper Wing Sauce and Condiment	0	0	0	0	0	0	0	1800	4	415	5	1	0850003113036	tsp:5
 Starbucks Refresher Concentrate Strawberry Açaí	56	0	13.3	0	13.3	0	0	0	4	330	180	1	0762111619129
 Baker's Corner Sweetened Condensed Milk	400	10	70	10	70		6.7	167	3		30		4099100222975
 Clamato Tomato Cocktail from Concentrate	50	1	11	0	11	0		800	4	129 330 621	237	1	0014800513240
-Kroger Sweetened Condensed Milk	333	7.7	56.4	7.7	53.8	0	3.8	90	3		39		0011110883100
-365 Everyday Value Organic mixed berry conserve	211	0	52.6	0	52.6	0	0	0	4	330 440	19		0099482161521
+Kroger Sweetened Condensed Milk	333	7.7	56.4	7.7	53.8	0	3.8	90	3		39		0011110883100	tbsp:19.5
+365 Everyday Value Organic mixed berry conserve	211	0	52.6	0	52.6	0	0	0	4	330 440	19		0099482161521	tbsp:19
 Sainsbury's Toffee and vanilla cones	286	2.9	40.8	12.2		0.8			-		63		00415965
 Carrefour Confiture extra Abricots du Sud-Est	224	0	55	0	53	1.1	0	8	4	440			3560071495725
-ConAgra Brands Slim Jim	125	3.1	3.1	9.4	0	0	3.1	406	4	250 322 330	32		0026200171883
+ConAgra Brands Slim Jim	125	3.1	3.1	9.4	0	0	3.1	406	4	250 322 330	32		0026200171883	stick:8
 Continente Carne Kebab Vaca	293	20	6.9	21	1.1	1.5	9.8	1200	4	450 451	100		5601312514909
 Great Value Tomato Soup Condensed	56	0.8	10.4	0	5.5	0.8		391	4	330	128		0078742371573
 Ocean Spray 100% Grapefruit Juice From Concentrate, Grapefruit	38	0.8	8.8	0	7.1			8	1		240	1	0031200029997
-Reese's PLANT BASED oat chocolate confection & peanut butter	538	7.7	53.8	34.6	38.5	3.8	17.3	173	4	322 392	26		0034000944545
-Bonne Maman Concord Grape Fruit Spread	225	0	55	0	55	0.5	0	0	3		20		0088702284096
+Reese's PLANT BASED oat chocolate confection & peanut butter	538	7.7	53.8	34.6	38.5	3.8	17.3	173	4	322 392	26		0034000944545	piece:8.7
+Bonne Maman Concord Grape Fruit Spread	225	0	55	0	55	0.5	0	0	3		20		0088702284096	tbsp:20
 Bragg Organic Apple Cider Vinegar Refresher - Concord Grape Hibiscus	8	0	2.1	0	2.1		0	2	1		240	1	0074305053160
-ConAgra Brands Green Beans	37	2.4	7.3	0	3.7	2.4	0	0	1		82		0014500021571
+ConAgra Brands Green Beans	37	2.4	7.3	0	3.7	2.4	0	0	1		82		0014500021571	cup:82
 Simply Nature Apple Juice Drink from Concentrate	20	0	5	0	5		0		1				4099100059632
 Trader Joe's Seedless raspberries conserve	248	0.5	60.3	0.3	56.1	1.2	0.2	92	4		240	1	00940207
 Yellowbird Sauce Jalapeno condiment	0	0	0	0	0	0	0	0	3		5		0856262005099
 Campbell's Condensed Cream of Celery Soup	83	0.8	6.7	5.8	0.8	2.5	0.8	720	4	621	120	1	0051000011619
-Nestlé Drumstick vanilla ice cream cone	311	4.4	37.8	16.7	23.3	1.1	10	100	4	322 407 412 466	90		0072554001543
+Nestlé Drumstick vanilla ice cream cone	311	4.4	37.8	16.7	23.3	1.1	10	100	4	322 407 412 466	90		0072554001543	drumstick:90
 Old Orchard Reduced Sugar Juice Cocktail Blend From Concentrate	8	0	1.7	0	1.7		0	6	4	330 950 955	240	1	0075355112814
-Polaner All Fruit Spreadable Fruit Concord Grape	194	0	50	0	44.4		0	28	4	330 440	18		0072400007279
+Polaner All Fruit Spreadable Fruit Concord Grape	194	0	50	0	44.4		0	28	4	330 440	18		0072400007279	tbsp:18
 Yoi Concord Grape	0	0	0	0	0			0	4		355	1	0077890577868
-365 Everyday Value Mandarin Oranges In Pear Juice From Concentrate	58	0	12.3	0	11.6	0.7	0	4	1	330	138		0099482441678
+365 Everyday Value Mandarin Oranges In Pear Juice From Concentrate	58	0	12.3	0	11.6	0.7	0	4	1	330	138		0099482441678	cup:276
 Full Circle Market 100% Pomegranate Juice From Concentrate With Added Ingredient	67	0	16.7	0	16.7			15	4		240	1	0036800167490
 Great Value 100% Juice From Concentrate	46	0.8	11.2	0	10	0	0	6	1		240	1	0078742229126
 Pingo Doce Frutos Silvestres Congelados	47	1.1	7.5	0.6	7.1	3.5	0.2	16			65		5601009975327
 Tipton-Grove Cranberry juice cocktail from concentrate	46	0	11.7	0	10.4			15	4		240	1	0051933052222
-Keebler Sugar Cones	385	7.7	84.6	3.8	30.8			462	4	150c 322	13		0027800073324
+Keebler Sugar Cones	385	7.7	84.6	3.8	30.8			462	4	150c 322	13		0027800073324	cone:13
 Almhamra Lait Concentrè	131	6.3	9.5	7.5	9.3	0.5	3.4		-		100		6281020002616
 Aldi 75% Ultimate Fruit Conserve	153	0.5	35.8	0.3	35.6	1.4	0		-		30		4061461019419
 Hershey's PLANT BASED oat chocolate confection	535	7	55.8	37.2	39.5	4.7	20.9	70	4	322	43		0034000941896
 Conad Fette Biscottate al Malto d'Orzo	433	13.3	83.3	5.6	12.2		3.3		-				8003170105386
 Continente Equilibrio	38	4.3	4.9	0	4.9		0	56	-		125		5601312518877
-Happy Days Corn Cones Original Salt	500	3.3	53.3	30	3.3	3.3	3.3	1133	-		30		0818562023821
+Happy Days Corn Cones Original Salt	500	3.3	53.3	30	3.3	3.3	3.3	1133	-		30		0818562023821	cup:23.1
 Novi Cioccolato Fondente Extra Amaro 72% di cacao a ridotto contenuto di	578	6.6	43.6	46	17.4	18.6	28.9		-				8006380211779
 Ocean Spray 100% Juice Cranberry Concord Grape	54	0	15	0	13.3		0		-				0031200034663
 Confiture bonne maman fraise	241	0.4	59	0.1	59	1.2			-		5		0045590026740
 Continente Amêndoa sem Pele	596	21.2	9	50.2	4.2	12.6	3.8	16	-		50		5601312876472
 Continente Sultana Pretana	286	2.6	66	0.6		3		0	-		100		5601312882206
 Sodastream Sod-Concentre Sav Limonade 440	17	0	4.1	0	4.1	0	0	2	4	202 330 331 445		1	8718692616301
-Aldi Raspberry conserve	251	0.7	59.4	0.2	59.2	2.5	0	0	4	440	15		4088600098753
-No Name Bouillon concentré	200	4	40	0	10		0	6900	4	150 330 415 471 627 631	10		0060383717643
+Aldi Raspberry conserve	251	0.7	59.4	0.2	59.2	2.5	0	0	4	440	15		4088600098753	tbsp:15
+No Name Bouillon concentré	200	4	40	0	10		0	6900	4	150 330 415 471 627 631	10		0060383717643	tsp:5
 No Name Condensed Tomato Soup	80	1.6	18.4	0.1	12.8	0.8	0.1	496	4	160b 330	125	1	0060383010836
 No Name Condensed Vegetable Soup	64	2.4	12.8	0.8	4.8	1.6	0.2	456	4	150c 160c 296 330	125	1	0060383010843
 Campbell's Condensed Light Tomato Soup	56	0.8	12.8	0	8	0.8	0	384	4	330	125	1	0063211191578
 Compliments 100% Apple Grape Juice from Concentrate	48	0	11.6	0	10.4	0	0	10	4		250	1	0055742522334
 Compliments 100% Pure Unsweetened Orange Juice from Concentrate	40	0.8	8.8	0	7.2	0	0	4	1		250	1	0055742504620
 Ikea Dryck Blabär Blueberry drink concentrate	48	0	12	0	11		0	0	3	330	45	1	1102960150005
-Kirkland Signature Légumes congelés	35	2.4	8.2	0	3.5	2.4	0	18	1		85		0096619510375
+Kirkland Signature Légumes congelés	35	2.4	8.2	0	3.5	2.4	0	18	1		85		0096619510375	cup:113.3
 Lac Brome 2 Cuisses De Canard Confites	260	26	2	16	0	0	4.5	470	3		100		0779207002536
 PC Le choix du président Saumon Confit Saveur érable	460	22	10	38	10	0	6	420	3		50		0060383180973
 Selection Reduced Salt Condensed Tomato Soup	64	1.6	12	0.8	7.2	0.8	0	376	4	330	125	1	0059749918015
@@ -462,7 +462,7 @@ Taisun Mixed Congee	69	1.6	16	0	8.3	1.3	0	15	4		375		4710095987402
 Marks & Spencers Coconut Water - Not From Concentrate	14	0.2	3.4	0.1	3.4	0.5	0.1	4			150	1	5059572000418
 PC • Loblaws Concerto 70% Dark Chocolate topped	500	6.7	63.3	26.7	26.7	6.7	16.7	200	4	322 500	30		0060383151829
 Vemondo Vegan Waffle Cone Cookie	308	1.8	40.6	15.1	25.6	1.1	12.6	79	4	322 410 412 471	90		4056489834618
-7-Select Chocolate & Vanilla Frozen Dessert Cone	133	1.1	18.9	6.1	12.2	1.7	5	28	4	322 340 407 410 412 440 442 471	180	1	0058779143657
+7-Select Chocolate & Vanilla Frozen Dessert Cone	133	1.1	18.9	6.1	12.2	1.7	5	28	4	322 340 407 410 412 440 442 471	180	1	0058779143657	cone:180
 Christie Brown Craquelins de blé concassé	429	9.5	76.2	9.5	0	1	0	619		223 500 503	21		0066721128751
 Christie Fins au blé. Poivre concasse	429	4.8	66.7	16.7	14.3	2	1.4	571	4	341 414 500 503	21		0066721007155
 Compliments 100% Pure & Natural Pineapple Juice (Not from Concentrate)	48	0.4	11.6	0	10.4	0	0	0	1		250	1	0055742566574
@@ -472,21 +472,21 @@ Conestoga Farms 12 Large Free-Range Eggs	152	12.4	1	10.5	0	0	3.3	124			105		0064
 Dora Gelée de raisins concord	50	0	12	0.1	10	0	0		4	211 330 440			0064819327390
 Double Fruit Confiture framboises	100	0.7	26.7	0.7	20	6.7		33	4	211 330 412 440	15	1	0069848062885
 Double fruit Confiture 4 agrumes	133	0.7	33.3	0	33.3		0		4	202 330 412		1	0069848064780
-Drumstick Chocolate Fudge Brownie Frozen Dessert Cone	167	2.2	24.4	6.7	16.1	0.6	5	58	4	150c 160b 202 322 407 410 466 471 500	180	1	0055000174534
-Drumstick Sweet N' Salty Caramel Frozen Dessert Cone	161	2.2	25.6	5.6	17.2	0.6	4.4	75	4	150c 160b 322 330 407 410 415 440 466 471	180	1	0055000174589
-Drumstick Vanilla Caramel Frozen Dessert Cone	250	3.6	27.9	13.6	19.3	1.4	7.9	71	4	150c 160b 202 322 330 331 407 410 466 471	140	1	0055000563512
+Drumstick Chocolate Fudge Brownie Frozen Dessert Cone	167	2.2	24.4	6.7	16.1	0.6	5	58	4	150c 160b 202 322 407 410 466 471 500	180	1	0055000174534	cone:180
+Drumstick Sweet N' Salty Caramel Frozen Dessert Cone	161	2.2	25.6	5.6	17.2	0.6	4.4	75	4	150c 160b 322 330 407 410 415 440 466 471	180	1	0055000174589	cone:180
+Drumstick Vanilla Caramel Frozen Dessert Cone	250	3.6	27.9	13.6	19.3	1.4	7.9	71	4	150c 160b 202 322 330 331 407 410 466 471	140	1	0055000563512	cone:140
 Ferme Guy Rivest Confiture de mûres	167	0.7	40	0	33.3			0				1	0858666000083
 Fruit d'Or Nordic Pure Cranberry Juice (not from concentrate)	28	0	7.2	0	4.4	0	0	4	1		250	1	0662166001002
-Great Value 100% Apple Juice from Concentrate with Vitamin C Added	45	0.5	10.5	0	9.5	0	0	5			200	1	0627735268415
-Klondike Chocolate & Caramel Frozen Dessert Cone	133	1.1	18.9	6.1	12.2	1.7	5	28	4	322 340 407 410 412 440 442 471	180	1	0058779143619
-Klondike Strawberry & Vanilla Frozen Dessert Cone	122	0.6	18.9	5	12.2	1.1	4.4	22	4	322 330 340 407 410 412 440 442 471	180	1	0058779143589
+Great Value 100% Apple Juice from Concentrate with Vitamin C Added	45	0.5	10.5	0	9.5	0	0	5			200	1	0627735268415	box:200
+Klondike Chocolate & Caramel Frozen Dessert Cone	133	1.1	18.9	6.1	12.2	1.7	5	28	4	322 340 407 410 412 440 442 471	180	1	0058779143619	cone:180
+Klondike Strawberry & Vanilla Frozen Dessert Cone	122	0.6	18.9	5	12.2	1.1	4.4	22	4	322 330 340 407 410 412 440 442 471	180	1	0058779143589	cone:180
 Kraft Tomate confite et origan	233	1.3	13.3	23.3	6.7	0	2.7	767				1	0068100046441
 Kraft Vinaigrette (concombre Crémeuse)	417	0.8	8.3	41.7	8.3	0.1	4.2	1167	4	202 320 321 330 338 415 435		1	0068100046120
-Leanfit Naturals Whey Protein Concentrate and Isolate	424	72.7	6.1	10.6	6.1	0	6.1	379	4	1100 1104 322 415	33		0804642001438
+Leanfit Naturals Whey Protein Concentrate and Isolate	424	72.7	6.1	10.6	6.1	0	6.1	379	4	1100 1104 322 415	33		0804642001438	scoop:33
 Leite Consesado Integral Moça - Nestlé	477	5.7	73.3	17	33.3	2.3	4	110	1		30		7891000343883
 Post Consumer Brands Cranberry Almond Crunch	381	6.3	82.5	4	27	6.3	0	397	4	296 306 330 422 450	63		04960270
 President's Choice Condiments pc extra chunky salsa mild	33	1.7	8.3	0	5	1.7	0	300	3		60	1	0060383701840
-The Natural Confectionery sour SQUIRMS	341	0	81.2	0	27.6		0	17	4	160c 163 428	25		9310434005832
+The Natural Confectionery sour SQUIRMS	341	0	81.2	0	27.6		0	17	4	160c 163 428	25		9310434005832	worm:8.3
 Tim Hortons Pure Orange Juice, (not from concentrate)	47	0.7	10.7	0	8.7	0.7	0	0	1		300	1	0063209091729
 Chapmans Super Cone Twister	183	1.7	25.8	8.3	15	0.8	5.8	67	4	1400 150c 202 322 401 407 410 412 415 466 471	120	1	0062942001699
 No Namesans Nom Apple Juice from concentrate	45	0	11.5	0	10.5	0	0	5	-		200	1	0060383780630
@@ -498,35 +498,35 @@ Cadbury Dairy Milk Hollow Milk Chocolate Egg Containing Milk Chocolate Buttons (
 Gourmet Confiture d’abricot	347	0	86.7	0	73.3		0	0	-			1	0667888278947
 Knorr Concentrated Bouillon Chiken	200	13.3	13.3	6.7	13.3	0	0	8000	4	330			0068400001621
 Campbells Consommé	10	0	1	0	0		0	14800	-			1	0063211010411
-Conestoga Farms Free Range Large Brown Eggs	152	12.4	1	10.5			3.3	124	-		105		0064767343978
+Conestoga Farms Free Range Large Brown Eggs	152	12.4	1	10.5			3.3	124	-		105		0064767343978	egg:52.5
 Irrésistibles Confiture de framboises	300	0	73.3	0	66.7		0	0	-		15	1	0059749962575
 Minute Maid Concentré jus d'Orange sans pulpe	41	0.7	8.5	0	8.5	0.3	0	5	1				0059600023728
 Nestlé Drumstick Strawberry Cheesecake Cones	154	2.3	24.6	5.4	17.7	0.8	3.8	54	-		130	1	0055000174558
-Campbells Concentre	17	1.7	1.7	0	1.7	0	0	500	4	903	60	1	0063211277128
-Dole Mandarin Oranges In Fruit Juice From Concentrate	65	0.9	15	0	13.1	0.9	0	4	-		107	1	0065250042071
+Campbells Concentre	17	1.7	1.7	0	1.7	0	0	500	4	903	60	1	0063211277128	cup concentrated:240
+Dole Mandarin Oranges In Fruit Juice From Concentrate	65	0.9	15	0	13.1	0.9	0	4	-		107	1	0065250042071	contenant:107
 No Name Confiture de framboise	333	0.7	86.7	0	53.3		0	0	4	330 440			0060383678678
 No Name Cream of celery condensed soup	72	1.6	8.8	3.2	0.8	0.8	0.4	504	4	171	125		0060383059637
 Presidents Choice Organics Confiture framboise	180	1.2	48	0	42		0	120	-				0060383205966
 Bovril Chicken Broth Concentrate	133	13.3	13.3	1.3				9867	-		8	1	0061400000571
-Nestlé Coffee Crisp Frozen Desert Cone	207	2.2	28.9	8.9	19.3	1.5	6.7	93	-		135	1	0055000209182
-Nestlé Roll Ice Cream Cone	230	2.2	31.9	11.1	23.7	0.7	8.1	119	-		135	1	0055000208659
-Canadian Protein Whey Protein Concentrate	423	80	6.7	8.3	6.7		5	117	-		30		0753215595563
+Nestlé Coffee Crisp Frozen Desert Cone	207	2.2	28.9	8.9	19.3	1.5	6.7	93	-		135	1	0055000209182	cone:135
+Nestlé Roll Ice Cream Cone	230	2.2	31.9	11.1	23.7	0.7	8.1	119	-		135	1	0055000208659	cone:135
+Canadian Protein Whey Protein Concentrate	423	80	6.7	8.3	6.7		5	117	-		30		0753215595563	scoop:30
 Cedar Phoenicia Sweetened Condensed Milk	433	10	73.3	10	73.3		6.7	133	4		15	1	0062356541163
-Old Fisherman Roasted Daggertooth Pike-Conger (Eel)	240	20	10	12	10	0	2.8	520	-		50		4710172030069
+Old Fisherman Roasted Daggertooth Pike-Conger (Eel)	240	20	10	12	10	0	2.8	520	-		50		4710172030069	can:100
 Selection Bouillon concentré	200	10	40	0	10	0	0	5600	4	150 150c 330 415 471 627 631			0059749873000
 Selection CHICKEN concentrated broth	15	0.3	3	0	1		0	780	4	150c 330 415 621 627 631			0059749872997
 Selection Soupe condensé tomates	80	1	16	1.5	9		0	570	4	330			0059749886253
 Aurora Conchiglie rigate	353	12.9	70.6	1.2	3.5	1.2	0.4	0	-		85		0061659020771
 Campbell's Vegetable Concentrated Broth	8	0.2	1.7	0	1.7	0	0	500	-				0063211277142
-Conestoga Farms Eggs	152	12.4	1	10.5	0	0	3.3	124	-		105		0064767343947
+Conestoga Farms Eggs	152	12.4	1	10.5	0	0	3.3	124	-		105		0064767343947	large:52.5
 De Nigris Condiment with Balsamic Vinegar of Modena and Fig	233	0	53.3	0	53.3	0.5	0	0	2				0008295666567
 Habitant Confiture aux framboises légère	167	0.7	40	0	40	0	0	0	-				0067200240865
 Knorr Concontréde bouillon liquide	133	13.3	13.3	6.7	13.3	0	0	8000	-				0063350145463
 Kraft Confiture de fraises PURE	400	0	93.3	0	86.7		0		-				0068100055573
 Lac Brome Lake Half Duck Confit, Fully Cooked	200	16	1	14	1	0	4.5	120	-		100		0779207001102
-Leonessa Chocolatier Dubai Style Chocolate Cones	512	7.3	58.5	26.8	43.9	7.3	12.2	183	4	322 500	41		0794711015179
+Leonessa Chocolatier Dubai Style Chocolate Cones	512	7.3	58.5	26.8	43.9	7.3	12.2	183	4	322 500	41		0794711015179	cone:13.7
 Naturalia Framboises congelé	50	1.2	12.5	0.6	5		0	0	-				0059749974295
-Nestlé Vanilla Caramel/Fudge Ice Cream Cone	236	3.6	28.6	12.1	19.3	1.4	7.1	79	4	150 150c 160b 202 322 330 331 407 410 460 466 471	140		0055000149020
+Nestlé Vanilla Caramel/Fudge Ice Cream Cone	236	3.6	28.6	12.1	19.3	1.4	7.1	79	4	150 150c 160b 202 322 330 331 407 410 460 466 471	140		0055000149020	cone:140
 No Name Beef Consommé Condensed	12	2.4	0.8	0	0.8		0	736	-			1	0060383035433
 No Name Raspberry jam with pectin/Confiture de framboises avec pectine	50	0.1	13	0	8	0	0	0	-				0060383670474
 Ocean Spray 100% juice blend cranberry Concord grape	56	0	15.2	0	13.6		0		-				0031200046086
@@ -539,15 +539,15 @@ Smuckers Confirture de fraises	333	0	86.7	0	66.7		0		-				0051500051252
 Smuckers Confiture d’abricot	333	0.7	86.7	0	80		0		-				0051500025819
 Sweetened Condensed Creamer	467	6.7	86.7	6.7	80	0	3.3	67	-				0806840000916
 Farm Boy Sugar Cones	429	7.1	85.7	0	28.6		0	14286	-		14		0808912027210
-Nestlé Milk Chocolatey Cones	487	6.6	72.4	18.4	38.2	9.2	13.2	92	-		76		0059800752466
+Nestlé Milk Chocolatey Cones	487	6.6	72.4	18.4	38.2	9.2	13.2	92	-		76		0059800752466	bag:76
 Made Good Chocolate Drizzled Confetti Crispy Squares	364	4.5	77.3	4.5	31.8	4.5	2.3	432	-				0687456214832
 President's Choice Lait de coco concentré sucré	467	0.7	86.7	13.3	73.3	0	13.3	100	-				0060383021207
-Conestoga farms Free run omega-3 large white eggs	152	12.4	1	10.5			3.3	124	-		105		0064767343855
+Conestoga farms Free run omega-3 large white eggs	152	12.4	1	10.5			3.3	124	-		105		0064767343855	egg:52.5
 Great Value Pear Halves in Fruit Juice Concentrate	54	0	13.8	0	9.6	0.6	0	0	-		167	1	0628915612066
-Dececco Pasta Conchigliette no. 52	353	14.1	71.8	1.8	3.5	2.4	0.4	4	-		85		0024094000562
+Dececco Pasta Conchigliette no. 52	353	14.1	71.8	1.8	3.5	2.4	0.4	4	-		85		0024094000562	package:425
 Irrésistibles Confiture 3 fruits	267	0.7	86.7	0	86.7	0	0	0	-				0059749974622
 2 Cuisses De Poulet De Grain Confites	160	18	0	10	0		2.5	340	-				0679205001022
-Aux Saveurs Du Printemps Maple Taffy And Maple Butter Cone	360	0.4	88	0.4	76	0	0	12	-		25		0890079001103
+Aux Saveurs Du Printemps Maple Taffy And Maple Butter Cone	360	0.4	88	0.4	76	0	0	12	-		25		0890079001103	cone:25
 Concord Foods Pommes de terre rôties	6	0	0	0.3	0		0	743	-				0041409053037
 Confident Sports Big Beef Protein Peacy Raspberry	417	83.3	8.3	5.6	0	5.6	4.2	944	-		36		0874404001235
 Confiture aux bleuets	333	0.7	80	6.7	80		6.7		-				0836261002008
@@ -559,44 +559,44 @@ Confiture fraise Bio Organic	100	0.7	26.7	0	20	0	0		-				0623994003514
 Confiture framboises rouges	167	0.7	40	0	40		0	0	-				0067200014275
 Confiture mirabelle lucien georgelin	73	0	20	0	20		0	0	-				3330720258304
 Conserves de sardines	167	21.4	0	9.5	0	0	2.4	190	-				0069694010511
-Continental Chocolaty Finger Biscuits	484	6.5	64.5	22.6	32.3	3.2	12.9	97	-		31		0777034028118
+Continental Chocolaty Finger Biscuits	484	6.5	64.5	22.6	32.3	3.2	12.9	97	-		31		0777034028118	biscuit:6.2
 Converted Long Grain Rice	356	8.9	77.8	1.1	0	0	0.4		-				0058496459956
 Dairy isle lait concentré	400	6.7	73.3	10	73.3	0	6.7	133	4				0065114020139
 Fraises confiture pure	267	0	73.3	0.7	53.3		0		-				0064819952219
 Great Value Farmboise congeler	57	1.4	12.1	0	4.3		0	0	-				0605388876157
-Great Value Fruits congelés	50	0.7	12.1	0.4	7.1	2.9	0	0	-		140		0628915012606
+Great Value Fruits congelés	50	0.7	12.1	0.4	7.1	2.9	0	0	-		140		0628915012606	cup:140
 Grizzly Cone	257	2.1	32.9	12.9	20.7	0.7	9.3	75	-			1	0062942002856
 Irresistibles Gingembre confit	150	0	36	0	30		0		-				0059749964470
 Irrésistibles Burrito au poulet plat congelé	127	7.3	14.3	4.7	1	1.7	1.7	217	-				0059749973441
-Just The Fun Part Dubai Style Cones	500	5	75	17.5	40	0	7.5	75	-		20		0191414015640
+Just The Fun Part Dubai Style Cones	500	5	75	17.5	40	0	7.5	75	-		20		0191414015640	piece:10
 Knorr Bouillon de légumes concentré	3	0.1	0.9	0	0.2		0	118	-				0068400001645
-Knorr Condiment pour pâtes	364	18.2	54.5	9.1	18.2	0	3.6	4727	-		6		0055220083111
+Knorr Condiment pour pâtes	364	18.2	54.5	9.1	18.2	0	3.6	4727	-		6		0055220083111	pouch:22
 No Name Bouillon concentré poulet	150	2	40	0	10		0	8000	-				0060383022471
 No Name Cream Of Chicken Condensed Soup	64	2.4	8	2.4	0	0	0.8	520	-		125	1	0060383746445
 Pastene Tomates Italiennes concassées	21	1.6	3.2	0	2.4		0	96	-				0066086010180
 Selection Bouillon de poulet concentré	351	5.3	70.2	0	17.5		0	10000	-				0059749873017
 Selection Mini concombres	300	10	10	23.3	3.3		15		-				0673992100081
-Tim Hortons Apple Juice From Concentrate	47	0	11.7	0	11	0	0	10	-		300	1	0063209208004
+Tim Hortons Apple Juice From Concentrate	47	0	11.7	0	11	0	0	10	-		300	1	0063209208004	bottle:300
 Compliments Consommé De Boeuf	16	3.2	0.8	0	0		0	569	-				0055742535143
 Confident Sports Creating Monohydrate	0	0	0	0					-		5		0874404000023
 Marshmallow Cones	333	3.3	83.3	0	53.3	0	0		4	102 110 127 322 428 500			0057800846819
-Original Composed Sugar Cones with Artificial Maple Flavour	325	0.5	67.5	7.5	47.5	0	2.5	150	-		40		0065571679154
+Original Composed Sugar Cones with Artificial Maple Flavour	325	0.5	67.5	7.5	47.5	0	2.5	150	-		40		0065571679154	cone:20
 President's Choice Orange mango juice blend from concentrate	48	0	12	0.2	10.4		0		-				0060383202231
 Soupe condensée Tomates	100	2	22	0.2	13		0.1	990	4	330			0681131760416
 Unsweetened apple juice from concentrate	40	0	10.5	0	9.5	0	0						0055742504576
 Dainty Foods Conditioned Long Grain Rice	378	6.7	82.2	1.1	0	2.2	0	0	-				0056725260090
 MadeGood Chocolate Drizzled Confetti Crispy Squares	364	4.5	77.3	4.5	31.8	4.5	2.3	432	-				0687456915388
-Bandi foods Cheesecake bar condensed milk	378	13.3	28.9	24.4	28.9		15.6		-		45		0710228338969
-Confident Sports Big Beef Protein	385	76.9	7.7	5.1		5.1	3.8	872	-		39		0874404001082
+Bandi foods Cheesecake bar condensed milk	378	13.3	28.9	24.4	28.9		15.6		-		45		0710228338969	piece:45
+Confident Sports Big Beef Protein	385	76.9	7.7	5.1		5.1	3.8	872	-		39		0874404001082	scoop:39
 Confiserie ABC Sweet & Salted Plantain Chips	533	3.3	63.3	30	3.3	3.3	3.3	300	-		30		0743269564769
-Farmers Mini Concombre	9	0.9	1.9	0	0.9	0.9	0	0	-		85		0673992100135
+Farmers Mini Concombre	9	0.9	1.9	0	0.9	0.9	0	0	-		85		0673992100135	mini cucumber:85
 Morrisons Prince Juice From Concentrate	77	0.3	18.7	0	12.3				-		100	1	5010525320670
-Oreo Cones	193	2.2	26.7	8.9	17.8	0.7	5.9	89	-		135	1	0055000216784
+Oreo Cones	193	2.2	26.7	8.9	17.8	0.7	5.9	89	-		135	1	0055000216784	cone:135
 Peach halves in grape juice from concentrate	53	0.7	13.3	0	11.3	1.3	0		-				0055742513912
 Sapori Carciofi Contadina	167	1.3	6.7	16.7	0	3.3	1.7	750	-		30		8051128048933
-Sushi A La Maison Creamy Miso Bouillon Concentrate	200	2	20	10	10	0	5	5500	-		10	1	0772288001221
-Wilton Rainbow Confetti Sprinkles	200	0	40	2	30		2		-		10		0020591007493
-Yukon Milk Chocolate Peanuts Grizzly Cone	243	4.3	25	14.3	15.7	2.1	7.1	64	-		140	1	0062942002863
+Sushi A La Maison Creamy Miso Bouillon Concentrate	200	2	20	10	10	0	5	5500	-		10	1	0772288001221	m:1
+Wilton Rainbow Confetti Sprinkles	200	0	40	2	30		2		-		10		0020591007493	tsp:13.3
+Yukon Milk Chocolate Peanuts Grizzly Cone	243	4.3	25	14.3	15.7	2.1	7.1	64	-		140	1	0062942002863	cone:140
 Lait condensé sucré	467	6.7	73.3	10	73.3	0	6.7	133	-				0059000000053
 Concentrer de bouillon de poulet	200	3	50	2	0		0	6200	-				0772288500205
 Concentré de bouillon d'os	225	20	30	2.5	5		0	2350	-				0712102000696
@@ -618,7 +618,7 @@ St Dalfour Orange with concentrated grape and date juices	208	0	54	0	48.4	2	0	10
 Sainsbury's Strawberry Conserve	246	0.5	59.3	0.6	57.5	1.8	0.5	59	4	330 331 440			00074988
 Sainsbury's Strawberry Conserve continental soft set	245	0.5	59	0.5	55	1.4	0.1	20	4	330 440			01191905
 Cucina Tomato Puree Double Concentrate	92	4	16.4	0.5	14.8	2.9	0.1	24	1	330			4088600551722
-The Natural Confectionery Jelly Snakes	326	3.1	77	0.2	61		0.2	16	4	100 160c 163 330 428 903	26		7622201730352
+The Natural Confectionery Jelly Snakes	326	3.1	77	0.2	61		0.2	16	4	100 160c 163 330 428 903	26		7622201730352	sweet:8.8
 Continental Baketies Country Knäcke	349	12	63.8	1.6	2.9		0.2	508					8710445023763
 Nestlé Milk chocolate egg containing SMARTIES	517	5.6	62.1	26.8	59.8	1.6	16	0	4	100	100		8445291893795
 Carousel Continental Style Cornets Premium Waffle Cones	400	6	79	6	29	5.5	4.9	98	4	322 500	100		5060006360169
@@ -630,9 +630,9 @@ Barissimo Coffee Cold brew coffee concentrate original	8	0	1.7	0	0		0	0	1				409
 Continente Mac And Cheese	168	7.1	19.7	6.5	0.9	1.1	4.1	216	4		100		5601312517573
 Fresh-Care Convenience Käse-Schinken-Salat	112	6.1	3.2	8.3	2		3.3	396	4	250 262 301 325 330 415	280		8711393002657
 Lidl Spreadable west contry butter	718	0	5	78	1	0.1	40	551	2				4056489383444
-Connétable Filets de sardines	209	23	0	13	0	1.8	3.1	400	4		55		3263670015379
+Connétable Filets de sardines	209	23	0	13	0	1.8	3.1	400	4		55		3263670015379	cup:220
 Old Orchard Healthy Balance Grape Flavored Reduced Sugar Juice Cocktail From Concentrate	10	0	2.5	0	2.5	0	0	8	4	330 950 955	240	1	0075355112289
-Conaxess Trade Norge As Mr Freeze Freeze Pops	30	0	6.9	0	6.9	0	0	12	4	160a 330 422 466 950	45	1	5060191281195
+Conaxess Trade Norge As Mr Freeze Freeze Pops	30	0	6.9	0	6.9	0	0	12	4	160a 330 422 466 950	45	1	5060191281195	pop:45
 Impact Confections Galactic	347	0	87	0	50		0	31	4	129 133 270 296 297 327 330 331	100		0032134239186
 Campbell's Tomato bisque condensed soup	100	0.8	18.3	2.5	13.3	0.8	1.7	737	4	330	120	1	0051000253026
 ConAgra Diced Tomatoes Basil, Garlic & Oregano	29	0.8	5.8	0	3.3	1.7	0.1	248	4	330	121		0027000378953
@@ -641,11 +641,11 @@ Nabisco oreo cookies-convenience pack chocolate 1x5.2 oz	471	2.9	73.5	20.6	41.2	
 Safeway kitchens 100% Juice Apple Juice From Concentrate With Added Ingredient	46	0	11.7	0	11.7	0	0	15	1		240	1	0021130314300
 Campbell's Condensed Cream of Mushroom Soup 25% Less Sodium	83	1.7	6.7	5.8		0	0.8	533	4	621	120	1	0051000166814
 Continental Alfredo Pasta & Sauce	371	11.3	72	3	3.6	2.8	1.1	828	4	451 452 508 621	36		9300830098545
-Great Value Cookie Dipped With Chocolate Cone	309	4.1	41.2	15.5	25.8	1	11.3	103	4	322 407 410 433 440 466 471 500	96		0078742152400
+Great Value Cookie Dipped With Chocolate Cone	309	4.1	41.2	15.5	25.8	1	11.3	103	4	322 407 410 433 440 466 471 500	96		0078742152400	cone:96
 Tesco Finest Raspberry Conserve	247	8	59.4	0.5	54.8	1.2	0.1	80	4	330 331 440			5000436288350
 Great Value Confectioners Powdered Sugar	400	0	100	0	96.7	0	0	0	2				0078742372198
-Amy's Cream of mushroom semi-condensed organic soups	81	1.6	7	4.9	1.6	1.1	1.1	319	3		185		0042272005062
-Conimex Sambal Oelek	54	1.7	8.4	0.9	2.9	2.8	0.9	11000	3	202 270	5		8711200456413
+Amy's Cream of mushroom semi-condensed organic soups	81	1.6	7	4.9	1.6	1.1	1.1	319	3		185		0042272005062	cup:246.7
+Conimex Sambal Oelek	54	1.7	8.4	0.9	2.9	2.8	0.9	11000	3	202 270	5		8711200456413	tsp:5
 Nescafé ESPRESSO CONCENTRATED FOR EASY ICED COFFEE Iced Caramel FLAVOUR	90	0	21.7	0	20.7	3	0	0			30	1	8445291686229
 The Dessert Menu Condensed Milk	325	6.9	56.4	8	56.4	0	0	92	3		50		4061463220714
 Belbake Condensed milk	328	7.4	55.6	8	55.6	0	5.4	88	3	509	50		4056489405337
@@ -653,31 +653,31 @@ Benton's Waffle Cones	400	5	90	0	30	5		175	4	322	20		4099100060942
 Benton’s Continental cookie assortment	500	0	63.3	26.7	30	3.3	15	150	4	150c 322 450 471 500 503	30		4061463079442
 Bonne Maman Peach Conserve	241	0.4	59	0.1	59		0	0					3045320094046
 Contended Hen Organic medium brown eggs	136	13.6	0	9.1	0	0	3.4	136			44		0853730007098
-Gelatelli Mermaid Cones	278	3.6	35.2	13.4	26.2	0.9	11.3	68	4	322 330 412 471 904	72		4335619013032
-Hippeas Chickpea Puffs, Conventional Non GMO, Sriracha	464	14.3	67.9	16.1	7.1	10.7		786	4	160c 392	28		0810122080039
+Gelatelli Mermaid Cones	278	3.6	35.2	13.4	26.2	0.9	11.3	68	4	322 330 412 471 904	72		4335619013032	cone:72
+Hippeas Chickpea Puffs, Conventional Non GMO, Sriracha	464	14.3	67.9	16.1	7.1	10.7		786	4	160c 392	28		0810122080039	piece:1.4
 Marks & Spencer M&S concentrated beef stock	20	1.7	1.1	1	0.3	0.5	0.5	200	4				00163521
 Planters Dry roasted peanuts made with sea salt ounce container	571	25	17.9	50	7.1	7.1	7.1	536	4	428	28		0029000073302
-Priano CONCHIGLIE Bronze Cut Pasta	357	14.3	73.2	1.8	3.6	3.6		0	1		56		4061462564727
+Priano CONCHIGLIE Bronze Cut Pasta	357	14.3	73.2	1.8	3.6	3.6		0	1		56		4061462564727	cup:84
 Smash Concord grape superfood fruit spread	188	0	37.5	0	31.2	0	0	31	4	440	16		0860009193000
 The natural confectionery co. candy jelly snakes	335	3.8	75.5	0.2	65.5		0.1	960	4	100 160c 163 330 428 903	100		9310434000394
 Tigo Yogurt Griego Bebible Arándano conChía	90	3	11	4	6		2.5	40	4	1442 202 211 330 428 440 950 955 960a	200		7755073001807
-Buon Appetito Concha French Sweetie Roll	338	8.5	47.9	12.7	14.1	0	6.3	0	4	102 110 282 435 471 472e 927 927a	142		0035751117004
-Contadina Pizza Squeeze Pizza Sauce	48	1.6	7.9	0	4.8	1.6		551	4	202 330	63		0024000346166
+Buon Appetito Concha French Sweetie Roll	338	8.5	47.9	12.7	14.1	0	6.3	0	4	102 110 282 435 471 472e 927 927a	142		0035751117004	pastry:142
+Contadina Pizza Squeeze Pizza Sauce	48	1.6	7.9	0	4.8	1.6		551	4	202 330	63		0024000346166	cup:252
 Continente Bebida Vegetal Soja +Proteína	49	5	1.5	2.5	0.7	0.4	0.3	40	4	170 340 418 955		1	5601312519447
 Crosta & Mollica Amarena cherry conserve	188	0.7	43	0.3	40	3	0	0	4	440			5060198642494
 Del Monte Pear Halves In Pear Juice From Concentrate	39	0	9.8	0	7.2	1.3		0	1		124		0024000167242
 Let's Do Organic Sweetened Condensed Coconut Milk	500	3.3	53.3	33.3	36.7	0	30	0	3		30		0043182002059
-Salsas Y Condimentos S.A. De C.V Habanero verde salsa	0	0	0	0	0	0.8	0	2100	4	415	5	1	0816493010057
-The Natural Confectionery Snakes	343	3.6	79.6	0.1	46.2		0.1	32	4	100 160c 163 428 903	25		9310434005788
+Salsas Y Condimentos S.A. De C.V Habanero verde salsa	0	0	0	0	0	0.8	0	2100	4	415	5	1	0816493010057	tsp:5
+The Natural Confectionery Snakes	343	3.6	79.6	0.1	46.2		0.1	32	4	100 160c 163 428 903	25		9310434005788	snake:12.5
 Trader Joe's Rigatoni alla Contadina	144	5.3	21.8	3.8	2.3	1.5	1.9	158	3		133		00741859
 Tropicana Sensation Fruitée Pomme Concombre Citron	19	0	4.7	0	4.4	0	0	0	4	330		1	1210002001076
-Vegobears Malibu confitería	333	0	83.3	0	66.7	0	0	200	4	330 331 440 903	30		0810475030514
-Contadina Tomato Paste Product With Italian Herbs	106	3	18.2	1.5	9.1	6.1	0	909	4	330	33		0024000044567
+Vegobears Malibu confitería	333	0	83.3	0	66.7	0	0	200	4	330 331 440 903	30		0810475030514	piece:2.5
+Contadina Tomato Paste Product With Italian Herbs	106	3	18.2	1.5	9.1	6.1	0	909	4	330	33		0024000044567	tbsp:16.5
 Continente Queijo Ovelha	388	21.3	3.1	32.2	0.5		21.6	468	3		100		5601312187691
-Domino Confectioners sugar	400	0	100	0	96.7	0	0	0	2		30		0049200051009
+Domino Confectioners sugar	400	0	100	0	96.7	0	0	0	2		30		0049200051009	cup:120
 Hapi Bing Bing Cone Snack With Strawberry Filling	556	7.4	59.3	33.3	40.7	0	25.9	93	4	322 500 570	27		0011152421254
 Joy Cone Count sugar ice cream cones	327	9.2	67	1.5	3.4	6.5	0.3	13	4	322	15		0072092324128
-Kenny's Candy & Confections Liquorice	310	3.5	69	1.7	34.5	0	0	88	4	202 422 471	29		0022224201018
+Kenny's Candy & Confections Liquorice	310	3.5	69	1.7	34.5	0	0	88	4	202 422 471	29		0022224201018	piece:9.7
 Restaurant Item Contadina Tomato Puree	50	2.5	10.1	0	2.5	2.5	0	0	1	330	63		0024000133568
 Cheerios Confetti	378	8.1	83.8	4.1	32.4	10.8	0	459	4	100 306 340	37		0016000232488
 Conagra Popcorn	438	6.2	62.5	28.1	0		9.4	969	4	160b 330			0076150011265
@@ -685,55 +685,55 @@ Florida's Natural With Pulp 100% Premium Orange Juice From Concentrate Pasteuriz
 Just Rhe Fun Part Fubai Cones	500	5	75	17.5	40	0	7.5	75	4	322	20		0191414018054
 Nescafe Espresso Concentrated unsweetened ice Coffee	43	3.1	4.1	1.5	4.1	0.5	0.9	55	4	500	30	1	8445291686069
 Sacramento Tomato Juice from Concentrate	18	0.6	4.3	0	2.5	0.6	0	256	3	330	163	1	0072940760009
-Smuckers Concord grape jam	250	0	65	0	60				4	330 440	20		0051500006788
+Smuckers Concord grape jam	250	0	65	0	60				4	330 440	20		0051500006788	tbsp:20
 Smuckers Low sugar concord grape jelly	147	0	35.3	0	29.4			0	4	440	17		0051500016671
-Trader Joe's Mini Hold The Cone! Coffee Bean Ice Cream Cones	298	4.8	39.3	16.7	23.8	2.4	10.7	113	4	170 322 407 410 412	84		00702973
-Trader Joe's Savory Broth Chicken Flavor Reduced Sodium Liquid Concentrate	260	0	41.7	5.2	10.4	0	0	3958	4	392 415	10		00908597
+Trader Joe's Mini Hold The Cone! Coffee Bean Ice Cream Cones	298	4.8	39.3	16.7	23.8	2.4	10.7	113	4	170 322 407 410 412	84		00702973	cone:28
+Trader Joe's Savory Broth Chicken Flavor Reduced Sodium Liquid Concentrate	260	0	41.7	5.2	10.4	0	0	3958	4	392 415	10		00908597	packet:9.6
 Campbell's Beef Consommé Soup	21	4.2	0.8	0				633	4	150c 330 428 621	120		0051000010476
 Cherry Bay Orchards Tart cherry concentrate natural juice to promote healthy sleep	267	3.3	60	0	46.7	0	0	117			30	1	0853955000904
 Concord Bakery Cornbread Mini Loaves	404	5.3	54.4	19.3	26.3	1.8	3.5	316	-				0771856468732
-Crofter's Organic Concord Grape Fruit Spread	167	0	44.4	0	44.4		0	56	4	330 440	18		0067275006540
+Crofter's Organic Concord Grape Fruit Spread	167	0	44.4	0	44.4		0	56	4	330 440	18		0067275006540	tbsp:18
 Dynamic Health Organic tart cherry ultra juice concentrate	400	0	93.3	0	46.7		0						0790223724950
-Jumex Strawberry-Banana Nectar From Concentrate	42	0	10.4	0	10.4	0	0	27	4	315 330 955	240	1	0076406065608
+Jumex Strawberry-Banana Nectar From Concentrate	42	0	10.4	0	10.4	0	0	27	4	315 330 955	240	1	0076406065608	cup:240
 Langer Juice Cranberry Juice Cocktail From Concentrate	46	0	11.8	0	11.4		0	6	4	330	237	1	0041755008101
 Maribel Blackcurrant Conserve	247	0.5	59.1	0.1	59.1	1.8	0.1	4	-		20		4335619216747
-Melinda's green sauce a spicy condiment of tomatillos	62	0.9	14	0.3	8.8		0.1	1180	4	330 415	5	1	0850003113067
+Melinda's green sauce a spicy condiment of tomatillos	62	0.9	14	0.3	8.8		0.1	1180	4	330 415	5	1	0850003113067	tsp:5
 Ocean Spray Cran-Mango, Cranberry Mango Juice Drink From Concentrate	46	0	12	0	11.3		0	4	4	297 330 414 445	295	1	0031200025319
 Ocean Spray Juice Cocktail From Concentrate, Cranberry	46	0	11.7	0	10.4	0	0	4	3		240	1	0031200025845
-Pop Tarts Frosted Confetti Cupcake	375	4.2	74	8.3	32.3	1	2.6	365	4	102 110 129 132 133 150c 322 407 414 428 450 466 472e 481 500 903	96		0038000208119
-Simple Truth Organic Sweetened Condensed Milk	333	7.7	56.4	7.7	56.4	0	5.1	117	3		39		0011110849861
+Pop Tarts Frosted Confetti Cupcake	375	4.2	74	8.3	32.3	1	2.6	365	4	102 110 129 132 133 150c 322 407 414 428 450 466 472e 481 500 903	96		0038000208119	pastry:48
+Simple Truth Organic Sweetened Condensed Milk	333	7.7	56.4	7.7	56.4	0	5.1	117	3		39		0011110849861	tbsp:19.5
 Snapple Apple juice drink from concentrate	42	0	10	0	10		0	2	4	330	240	1	0076183643877
 Snapple Watermelon flavored lemonade from concentrate	33	0	7.5	0	7.1	0	0	15	4	330 414	240	1	0076183455128
 Tampico Citrus Punch From Concentrate, Orange, Tangerine, Lemon	12	0	3.3	0	2.5		0	15	4	202 296 330 415	237	1	0095188012990
-Trader Joe's Concord Grape Juice	286	9.2	36.4	10.9	2	3	4.1	161			48		00473156
+Trader Joe's Concord Grape Juice	286	9.2	36.4	10.9	2	3	4.1	161			48		00473156	pudding:48
 Betty Crocker Angel food confetti cake mix	375	7.5	85	0	60	0	0	838	4	129 133 330 466 487 500	40		0016000441309
-Borden Sweetened condensed milk	333	7.7	56.4	7.7	56.4	0	5.1	91	3		39		0652729102451
-Circle Market Organic Concord Grape Jelly	250	0	65	0	55			0	4	330 440	20		0036800011793
-Contadina Petite Diced	20	0.8	4.8	0	3.2	1.6	0	198	3	330	126		0024000048336
-Contented Hen Grade Aa Large Eggs	140	12	0	10			3	140	-		50		0690443198886
+Borden Sweetened condensed milk	333	7.7	56.4	7.7	56.4	0	5.1	91	3		39		0652729102451	tbsp:19.5
+Circle Market Organic Concord Grape Jelly	250	0	65	0	55			0	4	330 440	20		0036800011793	thsp:20
+Contadina Petite Diced	20	0.8	4.8	0	3.2	1.6	0	198	3	330	126		0024000048336	cup:252
+Contented Hen Grade Aa Large Eggs	140	12	0	10			3	140	-		50		0690443198886	egg:50
 Continente Feijão Manteiga	100	7.2	13	0.6	0.8	6.8	0.1	197	-		80		5601312009016
-Great Value Cream Of Mushroom Condensed Soup	81	0.8	8.1	4.9	0.8	0	0.8	719	4	621	123		0078742371603
+Great Value Cream Of Mushroom Condensed Soup	81	0.8	8.1	4.9	0.8	0	0.8	719	4	621	123		0078742371603	cup:246
 Langer Juice Juice cocktail from concentrate	46	0	11.8	0	10.6		0	6	4	330 440	237	1	0041755002116
-Nabisco newtons convenience pack cookies fig 1x6.5 oz	345	3.5	72.4	6.9	41.4	3.4	0	345	4	211 220 296 322 500	43		0044000042257
+Nabisco newtons convenience pack cookies fig 1x6.5 oz	345	3.5	72.4	6.9	41.4	3.4	0	345	4	211 220 296 322 500	43		0044000042257	cookie:14.3
 Windset Farms Concerto Grape Tomatoes	35	1	6	0.5	3	2	0	0	-		100		0674526770534
 Concord Beverage Calorie Free Seltzer, Original	0	0	0	0	0	0	0	0	1		237	1	0072521049608
 DOP tce ices Conto Olant TESCO finest A rich ragu	38	1.3	5.4	0.9					-		340		5063445795981
-Goya Ham flavored concentrate	0	0	0	0	0	0	0	24000	4	621	1		0041331038379
+Goya Ham flavored concentrate	0	0	0	0	0	0	0	24000	4	621	1		0041331038379	tsp:4
 Great Value Grape juice from concentrate	62	0.4	15.8	0	15			15	1	330	240	1	0078742226903
 Harvest Hill Beverage 100% Juice From Concentrate	62	0	15.8	0	14.2			10	4	330	240	1	0889497108365
-Parador Poulet Chicken Bouillon concentré Bouillon concentrado	150	1	30	2				8300	4	330 415 621 627	10	1	0772288000507
+Parador Poulet Chicken Bouillon concentré Bouillon concentrado	150	1	30	2				8300	4	330 415 621 627	10	1	0772288000507	bottle:10
 Sainsbury's 4 Chocolate and Nut cones	288	3.6	39.9	12.3	23.4	1.9	8.6		-		64		00415972
 Welch's Concord Grape No Sugar	3	0	0.7	0	0				4	300 330 331 440 955	295	1	0041800377367
 Welch's Concord grape juice	42	0	10	0	9.2	0	0	3	4	300 330 440 960			0041800286003
 Aldi Contigo Pechuga de pollo cocida y ligeramente dorada con finas hierbas	69	14	1	1	0.7		0.3		-		100		4068263064845
 Anastasia Confections Coconut Patties	447	2.6	63.2	21.1	52.6	2.6	18.4	118	4	1103 322			0722001042475
-Baker's Treat Mini Muffins Confetti Cake	426	4.3	59.6	19.1	34	0	4.3	340	4	100 1400 1520 322 422 435 471 481 491 500 541 570 903	47		4099100239140
+Baker's Treat Mini Muffins Confetti Cake	426	4.3	59.6	19.1	34	0	4.3	340	4	100 1400 1520 322 422 435 471 481 491 500 541 570 903	47		4099100239140	pouch:47
 Continente Bebida Vegetal Chocolate Soja	55	5	2.4	2.8	0.9		0.5	0	-		250	1	5601312519584
 Continente Seleção Tiras de Salmão Fumado	203	23	0.5	12.2			1.9	1416	-		25		5601312992363
-Freedom's choice concord grape jelly	50	0	13	0	13	0	0	5	4	330 440	20		0842798102869
+Freedom's choice concord grape jelly	50	0	13	0	13	0	0	5	4	330 440	20		0842798102869	tbsp:20
 Fruniti Mango Concentrate	237	0	57.5	0	54.1	3.4	0	0	4	330	30	1	0858013010079
 Hershey Plant based oat chocolate confection	529	5.9	52.9	35.3	38.2	5.9	20.6		4	322	34		0034000944552
-Just The Fun Part Dubai Cones	500	5	75	17.5	40	0	7.5	75	-		20		0191414017941
+Just The Fun Part Dubai Cones	500	5	75	17.5	40	0	7.5	75	-		20		0191414017941	piece:10
 Lunchables Uploaded turkey & cheddar sub convenience meals	420	12	54	17	16	3	7	630	4	100 129 133 150c 160b 160c 202 250 262 270 282 300 320 322 326 330 331 338 385 407 412 415 461 471 472e 481 621 627 631 950 955	100		0044700069561
 Rishi Tea Organic concentrate masala chai tea	44	0	11.1	0	11.1			0			180	1	0741391953918
 Starbucks Cold Brew Concentrate Signature Black	8	0.6	1.1	0		19.8		0			180	1	0762111380128
@@ -743,47 +743,47 @@ Conad Quinoa	380	14	64	6	5	14	0.7	4	-				8003170101265
 Continente Yogurt	44	4.7	5.9	0	5.8			48	-		125		5601312518853
 Juice Cocktail From Concentrate	21	0	5.4	0	5.4		0	15	4	296 955	240	1	0021130313808
 Nature's Promise Organic Concord Grape Fruit Spread	167	0	44.4	0	38.9	0	0	56	4	330 440	18		0688267587511
-Smash Foods Snack Bites Sunflower Butter & Strawberry / Peanut Butter & Concord	440	12	56	18	32	10	2	340	4	440	50		0850055550711
-Vanilla fudge sundae cones	316	4.1	37.8	16.3	24.5	2	8.2	93	4	202 322 330 401 410 412 466	98		0072554001567
+Smash Foods Snack Bites Sunflower Butter & Strawberry / Peanut Butter & Concord	440	12	56	18	32	10	2	340	4	440	50		0850055550711	bite:10
+Vanilla fudge sundae cones	316	4.1	37.8	16.3	24.5	2	8.2	93	4	202 322 330 401 410 412 466	98		0072554001567	drumstick:98
 Juice from concentrate	47	0	11.9	0	11.2			8	1	330	295	1	0889497000126
 100% Apple Juice From Concentrate	50	0	12.1	0	10.8			10	1		240	1	0028700121665
 Conad Spizzichi di Scamorza Affumicata	310	25	0.8	23	0.8		15	787	-		150		8003170107328
-Concord Grape	250	0	65	0	45		0	0	4	330 331 440	20		0021130462513
+Concord Grape	250	0	65	0	45		0	0	4	330 331 440	20		0021130462513	tbsp:20
 Juice cocktail from concentrate syrup	50	0	12.9	0	12.9			33	4	297 330 331	240	1	0070038344810
 Light apple juice cocktail from concentrate	25	0	6.2	0	5.8	0	0	15	4	296 955	240	1	0078742015507
 Nutritionary Carb control pb cups	529	11.8	41.2	47.1	5.9	17.6	29.4	88	-		17		0035046136185
-Stars + Honey Cherry Chocolate Waffle Cone Collagen Protein Bar	404	31.9	36.2	17	8.5	14.9	4.3	426	4	322 392 422	47		0850079316423
-Benton's Hazelnut Mini Waffle Cones	533	6.7	63.3	26.7	40	3.3	16.7	117	-		30		4061462998911
-Nature's Nectar Lemon Juice from concentrate	0	0	0	0				0	-		5		4061462283550
+Stars + Honey Cherry Chocolate Waffle Cone Collagen Protein Bar	404	31.9	36.2	17	8.5	14.9	4.3	426	4	322 392 422	47		0850079316423	bar:47
+Benton's Hazelnut Mini Waffle Cones	533	6.7	63.3	26.7	40	3.3	16.7	117	-		30		4061462998911	piece:6
+Nature's Nectar Lemon Juice from concentrate	0	0	0	0				0	-		5		4061462283550	tsp:5
 Ballino Ice Cream cone cu aroma de fructe de padure	442	5.1	67.8	15.5	54.5	0.5	9.3		-				4335619052857
 Boni Double concentré tomatenpuree / Double concentré de tomate	99	4.9	20.5	0.6	9.5	4.5	0.1		-				5400141846768
 Concept+ Sports Protein Coffee Classic Coffee Geschmack	369	73	7.7	4.5	3.9	1.9	3.1	530	-		30		4061289011794
 Conimex Woknoedels	410	10	66.1	11.9	0	1.6	6	855	-		62		7311312010841
-Conscious Bar Cacao&Dates Bar	540	10	38	42	18	16	22	0	-		50		0198168125656
+Conscious Bar Cacao&Dates Bar	540	10	38	42	18	16	22	0	-		50		0198168125656	bar:50
 Continental Creamy Bacon Carbonara Pasta & Sauce	373	12.1	74.2	3.3	6.6	2.8	1.4	897	-		36		9300666610546
 Continente Cremoso Stracciatella	67	2.4	11.9	1	10.6		0.7		-				5601312502609
 Continente Seleção Sorvete Framboesa	126	0.4	30.5	0.4	27.2	0.6	0.3		-				5601312513001
 Florida Natural No Pulp 100% Premium Orange Juice From Concentrate	47	0.7	11.5	0	10.1			3	-		296	1	0016300120041
 H-E-B Organic Concord Grape Juice	62	0.4	15.4	0	15		0		-				0041220649341
 Happy Days Corn Cones Nacho Cheese	500	3.3	56.7	30	3.3	3.3	3.3	633	-		30		0818562023838
-Hilco Mini Waffle Cones	500	6.7	66.7	23.3	46.7	0	16.7	183	-		30		0083933279118
-Irresistibles Kiwis tranchés congelés	57	0.7	13.6	0.7	7.1	2.9		0	-		140		0059749992114
+Hilco Mini Waffle Cones	500	6.7	66.7	23.3	46.7	0	16.7	183	-		30		0083933279118	piece:6
+Irresistibles Kiwis tranchés congelés	57	0.7	13.6	0.7	7.1	2.9		0	-		140		0059749992114	cup:140
 Jans Sweet Cow Sweetened Condensed Creamer Ube	410	2.6	76.9	10.3	53.8	2.6	5.1	205	-				0838452007090
 Kern's Mango nectar from concentrate	47	0	12.1	0	10.9		0		-				0888903201102
 Malga Paradiso Yogurt alla Fragola con confetti al cioccolato	121	3.5	18.2	3.9	17.3		2.3	36	-				8019730098845
 Nature's Way Chlorofresh Chlorophyll Concentrate	500	0	0	50	0		0	500	-				0358008035501
 Nestlé Health Science Boost glucose control	80	6.8	6.8	3	1.7	1.3	0.4	89	-				0041679158111
 Piacersi CONAD Feta Dop	556	34	1.8	46	0.7	0	32	2200	-		100		8003170109360
-Simple Truth Concord grape jelly	250	0	65	0	65	0	0	0	-		20		0011110125453
-Trader Joe's Peppermint Mini Hold the Cone	310	4.8	38.1	14.3	22.6	2.4	9.5	119	-		84		00611220
+Simple Truth Concord grape jelly	250	0	65	0	65	0	0	0	-		20		0011110125453	tbsp:20
+Trader Joe's Peppermint Mini Hold the Cone	310	4.8	38.1	14.3	22.6	2.4	9.5	119	-		84		00611220	cone:28
 Vitalis Barritas Para Controlo Do Peso Sabor Caramelo	382	24.2	48.4	19.4		6.1	9.8	1129	-				4068264005960
 Wegmans Wegman’s concord grape jelly	250	0	65	0	65		0	0	-				0077890440216
 Zivel Sweetened Condensed Filled Milk	433	3.3	73.3	13.3	60	3.3	10	183	-				0617737086544
 Bonne Maman Confiture figues violette	242	0.5	59	0.2	59	1.3			-		5		0045460009293
-Just The Fun Part White Chocolate Waffle Cones	500	7	70	20	50	5	1.5	150	-		20		0191414014124
-Keebler Ice cream cone	417	8.3	83.3	4.2	33.3			458	-		12		0027800072563
-Trader Joe's Sour Confetti Chews	367	0	90	0	56.7	0	0	117	-		30		00835695
-365 Whole Foods Market Confetti Puffs	409	4.5	88.6	2.3	25	2.3	0	307	-		44		0099482530648
+Just The Fun Part White Chocolate Waffle Cones	500	7	70	20	50	5	1.5	150	-		20		0191414014124	plece:5
+Keebler Ice cream cone	417	8.3	83.3	4.2	33.3			458	-		12		0027800072563	cone:12
+Trader Joe's Sour Confetti Chews	367	0	90	0	56.7	0	0	117	-		30		00835695	piece:1.3
+365 Whole Foods Market Confetti Puffs	409	4.5	88.6	2.3	25	2.3	0	307	-		44		0099482530648	cup:35.2
 Conad Filetti di Platessa del Pacifico	82	17	0	1.5	0	0	0.4	79	-				8003170103474
 Conad Snack di Mais	427	8.5	74	9.5	0	5.7	1	472	-				8003170105522
 Confiture bonne maman Pêche	241	0.4	59	0.1	59	1.3			-		15		0045590001549
@@ -791,14 +791,14 @@ Continente Caldo De Galinha	292	13	14.8	20.1	1.1	1.1	11	46	-		100		5601312073628
 Continente Equilíbrio Skyr Aroma Banana	49	7.1	3.9	0.4	3.9			39	-		160		5601312513544
 Continente melties Manga Coberta com Chocolate Branco	314	2.6	34.7	17.5	24.7	4.3	11.5	0	-				5601312517375
 Ichnya Sweetened Condensed Milk	337	7.9	57.9	7.9	44.7	0	5.3	90	-		38		4820103340010
-Muddy Bites Filled Waffle Cones	458	4.2	75	16.7					-		24		0850042343173
-Muddy Bites Peanut Butter Chocolate Waffle Cone Snacks	433	10	66.7	16.7	36.7	3.3	10	117	-		30		0850042343340
+Muddy Bites Filled Waffle Cones	458	4.2	75	16.7					-		24		0850042343173	cone:6
+Muddy Bites Peanut Butter Chocolate Waffle Cone Snacks	433	10	66.7	16.7	36.7	3.3	10	117	-		30		0850042343340	cone:5
 Chicken & Rice Condensed Soup	40	1.6	7.1	0.8	0	0	0	611	-				0061202024287
 Condensed milk	467	3.3	80	13.3	80	0	6.7	117	-				0022652160901
 Lidl W Dulano BAVARIAN HAMT MADE IN GERMANY CONTAINS 6	103	20	1	2	0.9	0.5	0.8	600	4	250 261 301 326 450	100		20753733
 Tesco Orange Juice smooth from concentrate	47	0.5	10.5	0.1	10.5	0.1	0.1	0	1		150	1	5000119010643
 Continental Cup A Soup Pepper Steak & Mushroom With Croutons Serves 2	43	0.5	7.1	1.3	1	0.1	0.9	265	4	101 340 451	250		9300830024049
-Sainsbury's Waffle Cones	406	6.9	79.2	5.9	31	5.1	4	140	4	322 500	12		5063334002480
+Sainsbury's Waffle Cones	406	6.9	79.2	5.9	31	5.1	4	140	4	322 500	12		5063334002480	waffle cone:12
 Specially Selected Golden apricot conserve	246	0.5	60.5	0.1	59.7	0.9	0	0	4	300 440	15		4088600098760
 Connacht Gold Half Fat Butter	384	7	0.3	40	0.3	0	25	440	4	160a 202 270	5		5099817002203
 Ozmo Chocolate Cone With Bonibon	510	6.2	56.7	27.7	39.3	4.5	8.7	1000	4	414			8691707090122
@@ -812,18 +812,18 @@ Tesco Orange Juice From Concentrate	47	0.5	10.4	0.1	10.4		0	4					5057545828984
 Orange juice from concentrate	42	0.5	9.1	0.1	9.1	0.1	0	0	1		200	1	5024333017639
 Campbell's Cream of Chicken Condensed Soup	97	2.2	6.8	6.8	0.8		0.9	440	4				0063211197549
 Sainsbury's Blueberry conserve	249	0.5	61.1	0.5	55	0.8	0.1	48	4	330 331 440			00457675
-Tesco Calorie Controlled Chicken in Mushroom	79	8.4	7.2	1.6	1.7	1.2	0.6	98	4	440	341		5057545778746
+Tesco Calorie Controlled Chicken in Mushroom	79	8.4	7.2	1.6	1.7	1.2	0.6	98	4	440	341		5057545778746	pack:341
 Aldi Rich raspberry conserve	240	0.7	56.7	0.7	56.7	2			4	440	15		4088600369044
 Deluxe Contadina Stonebaked Italian pizza	234	9	27	9.4	3.2		3.4		4		210		20822491
 Lidl Orange juice from concentrate	43	0.7	9	0.1	8.1		0.1	0	-				4056489174929
 Asda Exceptional Raspberry Conserve	248	0.6	60	0.5	60	1.7	0	12	-		100		5063089971635
-Askeys Classic Cones With Sweetener	386	10	79	2.3	0.5		0.5	185	4	160b 322 500 954	4		5029728010004
+Askeys Classic Cones With Sweetener	386	10	79	2.3	0.5		0.5	185	4	160b 322 500 954	4		5029728010004	cone:3.5
 Conserve Italia Valfrutta chopped tomatoes	27	1.1	4.4	0.2	3.4		0.1	0		330			8001440000010
 Drywite Non Brewed Condiment	2	0.1	0	0	0		0	0	4	150 260		1	5020268600229
 Santa Rosa Confettura di albicocche	206	0.6	49	0.5	42	0	0	4	4	330 440	100		8000810101470
 Tata Consumer Products GB Teabags	1	0	0.3	0	0	0	0	0	1				5000208030699
 Tesco Pineapple juice from concentrate	53	0.2	12.3	0.1	12.3	1.4	0.1	4	1		100		5051790674334
-Charlie's Continental Wafer Rolls Hazelnut & Cocoa	472	5.4	73.8	16.6	56		8.1	72	4	150a 322	8		5034083002250
+Charlie's Continental Wafer Rolls Hazelnut & Cocoa	472	5.4	73.8	16.6	56		8.1	72	4	150a 322	8		5034083002250	roll:8.2
 Connell Farm Free range Irish eggs (12 large)	198	19.1	0.2	13.6	0.2	0	3.8	232	1		66		20629656
 Confiserie Firenze All butter Pains au chocolat	426	4.2	47.4	24	9.2	1.9	16.3	376	4	300 322	57		4335619274099
 Connoisseur Classic vanilla ice cream	221	3.4	27.4	10.7	19.6		7.3	43	4	160b 410 412 471	94		9310080108437
@@ -833,7 +833,7 @@ Sun Quench UN QUENCH FRUIT-O MIXED FRUIT SQUASH 10% concentra	2	0	0.3	0	0.3	0	0	
 Waffle cone	406	6.9	80.5	5.2	29.5	4.8	3.8	72	4	322 504			4088600389615
 Bonne Maman Damson plum conserve	245	0.3	59.5	0.1	58.5	1.1			4	440			3045320094114
 Tesco Lime 40% fruit juice from concentrate	1	0.1	0.1	0.1	0.1	0.1	0	40	4	202 223 330 331 950 955			5059697265211
-Sainsbury's Confiture de framboises (Seedless raspberry jam)	239	0.5	58.7	0.5	58	1.3	0.1	8	4	440	30		00176415
+Sainsbury's Confiture de framboises (Seedless raspberry jam)	239	0.5	58.7	0.5	58	1.3	0.1	8	4	440	30		00176415	piece:6
 Bonne Maman Apricot Conserve	241	0.5	59	0.1		1.1		0	-		100		3608580118534
 Condensed cream of mushroom soup	108	1.4	4.4	9.3	1	0.7	0.7	520	4	150c 621 635	100		5000232901040
 Seven Continents Salt and Vinegar Ridge Chips	496	4.8	59.2	25.5	0.7	5.4	2.7	2	-		100		5017764004354
@@ -848,12 +848,12 @@ Welch's Light concord grape juice beverage, light concord grape	19	0	5	0	4.2	0	0
 Bon Appétit! 8 Continental Croissants	375	7.2	49	16	9.5	3	8.5	328	4	160a 300 330 466 471 472e	40		4088600160214
 Campbell's Tomato Juice from Concentrate	18	0.6	4.3	0	2.5	0.6	0	289	3		163	1	0051000000071
 First Street 100% Juice Apple Cider from Concentrate	46	0	11.7	0	11.7			15	1		240	1	0041512085437
-Hellmann's Conola Mayonnaise Dressing	286	0	7.1	28.6			0	821	4	200 385	14		0048001213920
+Hellmann's Conola Mayonnaise Dressing	286	0	7.1	28.6			0	821	4	200 385	14		0048001213920	tbsp:14
 Hidden Valley Ranch Fat Free Condiment & Dressing	100	0	20	0	10	0	0	1067	4	202 211 270 322 338 415 621	30	1	0071100007077
 Kedem Concord grape juice	58	0.4	14.2	0	14.2	0	0	6	1		240		0073490129124
 M & B Products 100% Pure Orange Juice from Concentrate	42	0	11.9	0	11	0	0	0	1		118		00007098
 Nestlé Lait concentré sucré	248	5.8	42.3	6.2	42.3	0	3.8	80			100		5410001015005
-Signature Sweetened Condensed Milk	333	7.7	56.4	7.7	53.8	0	3.9	90	3		39		0021130384990
+Signature Sweetened Condensed Milk	333	7.7	56.4	7.7	53.8	0	3.9	90	3		39		0021130384990	tbsp:19.5
 Simply Orange Juice from Concentrate	44	0.8	9.5	0.5	8.4	0	0	4	1		150	1	20140618
 Venice Maid Foods Condensed Vegetarian Vegtables Soup	40	1.6	8.8	0	3.2	1.6	0	88	4	330 621			0074370037676
 Conad Nocciole sgusciate	654	15	7	61	4.3	9.7	4.5	0	1				8003170036314
@@ -869,24 +869,24 @@ Conchita Fire Roasted Pimiento	36	0	10.7	0	7.1	3.6	0	321	3	330			0075370005092
 Connell Bakery Brown pan medium slide	215	10	38.9	0.8	3.2	6.3	0.3	392	4	260 282 471 472e 481	38		20546953
 Constellis blk. - More Than Water	0	0	0	0	0	0	0	0	4	330 960	500	1	0853451003119
 Consumers pride Lemon Juice Natural Strength	24	0.3	1.7	0.1	1.4	0.5	0.1	4	3			1	5018893786111
-Continental Cup a Soup Pumpkin	46	0.4	8.9	0.8	2.9	0.3	0.5	264	4	621	250		9300830037452
+Continental Cup a Soup Pumpkin	46	0.4	8.9	0.8	2.9	0.3	0.5	264	4	621	250		9300830037452	cup of soup:250
 Deluxe Confiture de Prunes au rhum	250	0.1	61.9	0.1	57.8	0.8		40	4	330 440			20233556
-El Yucateco Salsas Y Condimentos S.A. De C.V Hot Sauce Chile Habanero	0	0	0	0	0		0	1500	4	211 260 330 415	5	1	0816493010156
+El Yucateco Salsas Y Condimentos S.A. De C.V Hot Sauce Chile Habanero	0	0	0	0	0		0	1500	4	211 260 330 415	5	1	0816493010156	tsp:5
 Encanto CONCHITAS Las Originales	558	5.2	45.9	39.3	0	6.5	17.8	521	4	102 330	100		0039465012006
 Luxardo Confettura	266	0.6	66	0	58		0	16	3				8000353002586
-Marks & Spencers Conference Pears	43	0.3	10.9	0.1	10.9	2.7	0	40	1		170		00949996
+Marks & Spencers Conference Pears	43	0.3	10.9	0.1	10.9	2.7	0	40	1		170		00949996	pear:170
 Melinda's Creamy style habanero wing sauce and condiment	0	0	0	0	0	0	0	0	4	415	5	1	0850003113012
 Nabisco newtons lunchbox cookies convenience pack fig 1x7.000 oz	355	3.2	71	6.3	38.7	6.5	0	355	4	220 296 322 500	31		0044000030667
 Open Nature 100% Pomegranate Juice From Concentrate	67	0	17.1	0	16.2			12	1		240	1	0079893110127
 Royal Wine Concord grape juice	58	0.4	14.2	0	14.2		0	0	1	224		1	0073490000003
 Sainsbury's Conchiglie	364	12.2	73.8	1.6	1.6	3.3	0.4	0	1		90		00321570
-San Pellegrino Italian Sparkling Blood Orange Beverage From Concentrate	39	0	10	0	8.8		0	2	4	160c 290 330 440	330	1	0041508300346
-San Pellegrino Italian Sparkling Orange Beverage From Concentrate	36	0	8.8	0	7.9		0	2	4	290 330	330	1	0041508800600
-Simple Truth Organic Concord Grape Fruit Spread	200	0	44.4	0	44.4	0	0	56	4	330 440	18		0011110838995
+San Pellegrino Italian Sparkling Blood Orange Beverage From Concentrate	39	0	10	0	8.8		0	2	4	160c 290 330 440	330	1	0041508300346	can:330
+San Pellegrino Italian Sparkling Orange Beverage From Concentrate	36	0	8.8	0	7.9		0	2	4	290 330	330	1	0041508800600	can:330
+Simple Truth Organic Concord Grape Fruit Spread	200	0	44.4	0	44.4	0	0	56	4	330 440	18		0011110838995	tbsp:18
 Snapple Orangeade juice drink from concentrate	42	0	9.6	0	9.6		0	2	4	160a 330 414	240	1	0076183001622
 Campbell's Chicken Gumbo Condensed soup	70	2	12	2	2	0.8	0.5	671	4	621	120	1	0051000010810
-ConAgra Foods 2.75 Oz	406	9.4	59.4	18.8	0	9.4	7.8	875	4	160b 319 330	32		0076150232233
-Conservas De Cambados Sardinas en aceite de oliva	294	18	0	25	0	0	4.5	640	3		115		8413610701373
+ConAgra Foods 2.75 Oz	406	9.4	59.4	18.8	0	9.4	7.8	875	4	160b 319 330	32		0076150232233	tbsp:16
+Conservas De Cambados Sardinas en aceite de oliva	294	18	0	25	0	0	4.5	640	3		115		8413610701373	z:115
 Kroger Cream Of Celery Condensed Soup	72	0.8	2.4	4.8	0	3.2	0.8	512	4	627 631	125		0011110837127
 Moulin Vert Confiture Abricot	183	0.4	45	0.1					4	406	100		6132175604166
 Riegelin Confiserie Fine hollow chocolate bunny	150	1	16	9	15	1	6	20	4		28		0192035000268
@@ -894,29 +894,29 @@ Asda Orange Juice Smooth from Concentrate 1 Litre	40	0.6	8.9	0	8.9	0	0	4	1		150	
 Consum Nueces pecanas natural	691	9.2	4.3	72	4	9.6	6.2	0	1				8414807559845
 Aldi Sweetened Condensed Milk	333	7.7	56.4	7.7	53.8	0	3.9	90	3		39		0041498135614
 Baker's Corner Confectioners Sugar	400	0	100	0	96.7	0	0	0	2		30		4099100129823
-Bar Harbor New england style condensed clam chowder	93	7.4	11.1	2.5	1.2	0.6	1.2	340	3		411		0070718000760
+Bar Harbor New england style condensed clam chowder	93	7.4	11.1	2.5	1.2	0.6	1.2	340	3		411		0070718000760	can:411.4
 Congress Kadlekayi	168	7	8	12	1.4	3	3	166	3				8906095290901
 Continente Equilíbrio Bran sticks	333	13	47	3.9	22	29	0.7	280	3		30		5601312108771
 Great Value Sliced Peaches Yellow Cling Peaches in Fruit Juice from Concentrate	39	0.4	11.3	0	8.9	0.8	0	0	1	330	124		0078742230306
-Great Value Waffle Cones	381	4.8	85.7	0	28.6	4.8	0.2	167	4	322	21		0078742231471
-Kern's Peach Nectar Peach nectar from concentrate, peach	50	0	12.7	0	11.8	0.9	0	21	4	160a 330	340	1	0888903201072
+Great Value Waffle Cones	381	4.8	85.7	0	28.6	4.8	0.2	167	4	322	21		0078742231471	cone:21
+Kern's Peach Nectar Peach nectar from concentrate, peach	50	0	12.7	0	11.8	0.9	0	21	4	160a 330	340	1	0888903201072	can:340
 Lidl Connell Bloomer	217	9.3	39.3	1	2	6.6	0.2	1	4	282 300 471 472e 481	41		4056489934684
 Nature's Nectar Orange Juice Never From Concentrate Pasteurized Non-gmo	46	0.8	10.8	0	9.6	0	0	0	1		240	1	4099100056853
-Safeway Kitchens Waffle Cones	400	5	85	0	30	5	0	175	4	322	20		0021130300099
+Safeway Kitchens Waffle Cones	400	5	85	0	30	5	0	175	4	322	20		0021130300099	waffle cone:20
 Simply Nature Confetti Cake Instant Oatmeal	375	10	75	5	27.5	7.5	0	375	4	160b 330 500	40		4061459803600
 Sweet Harvest Fruit Cocktail In 100% Fruit Juice From Concentrate	48	0	12.9	0					1		124		0073101003935
 Tesco Conchiglie Pasta Shells	268	9.3	53.6	0.7	1.2	3.7	0.1	8	1		170		5000119319869
 Tesco Sundried Tomato & Roasted Garlic Concentrated Sauce	67	2.7	10.2	0.8	10.2	4.3	0.2	516	3		66		5059512740794
 Wholesome! Organic Powdered Confectioners Sugar	400	0	100	0	100				3		30		0012511320041
-Zachary Confections Chocolate Covered Pretzels	462	5.1	71.8	20.5	43.6	2.6	11.5	462	4	322	28		0075186056134
-365 Everyday Value Organic Blackberry Conserve	211	0	52.6	0	52.6	0	0	0	4	330 440	19		0099482460532
-365 Whole Foods Market Powdered Whey Protein Concentrate Chocolate	355	69	10.3	8.6	3.4	3.4	5.2	431	4	322 415	29		0099482527471
+Zachary Confections Chocolate Covered Pretzels	462	5.1	71.8	20.5	43.6	2.6	11.5	462	4	322	28		0075186056134	piece:5.6
+365 Everyday Value Organic Blackberry Conserve	211	0	52.6	0	52.6	0	0	0	4	330 440	19		0099482460532	tbsp:19
+365 Whole Foods Market Powdered Whey Protein Concentrate Chocolate	355	69	10.3	8.6	3.4	3.4	5.2	431	4	322 415	29		0099482527471	scoop:29
 365 Whole Foods Market Powdered Whey Protein Concentrate Vanilla	393	71.4	7.1	8.9	0	0	5.4	0	4	322 415	28		0099482527440
 Apple & Eve Apple Juice From Concentrate	48	0	11.2	0	10.4	0	0	4	1	296	125	1	0076301860001
 Asda Apricot conserve	263	0.5	64	0.5	58	0.5	0.1	4	4	330 440			5057172824557
-Beaver Brand Beaver, coney island hot dog mustard	100	0	20	0	0	0	0	1100	4	160b 211 330 385 415	5		0071828002286
-Benton's Mini Waffle Cones with Dark Chocolate	467	10	56.7	23.3	30	10	13.3	100	4	322	30		4061463737861
-Bhakti Chai concentrate	47	0	11.8	0	9.6	0.7	0	4	3		136		0892390001091
+Beaver Brand Beaver, coney island hot dog mustard	100	0	20	0	0	0	0	1100	4	160b 211 330 385 415	5		0071828002286	tsp:5
+Benton's Mini Waffle Cones with Dark Chocolate	467	10	56.7	23.3	30	10	13.3	100	4	322	30		4061463737861	piece:6
+Bhakti Chai concentrate	47	0	11.8	0	9.6	0.7	0	4	3		136		0892390001091	cup:272
 Boost Max (Gluco control)	49	9.2	1.2	0.9	0.3	0	0.3	92	4	407 452 471 955		1	0041679677681
 Brach's Tiny conversation hearts	393	0	100	0	96.4	0	0	0	4	102 110 127 129 132 133 330 413 422 428			0041420073731
 Campbell's Bean with Bacon Healthy Request Condensed Soup	142	6.7	23.3	2.5	4.2	7.5	0.8	347	4	250 270 316 627 631	120	1	0051000253040
@@ -924,37 +924,37 @@ Campbell's Condensed Cream Of Mushroom	41	0.8	4.3	2.2	1.4	0.2	0.9	292	4	322	250	
 Colruyt Abricot Confiture	264	1.5	59	0.8	29		0	8	-				5400141203202
 Conagra Brands Snack Pack Lemon Lime Juicy Gels	0	0	1.1	0	0	0	0	38	4	102 133 330 355 407 415 955	92		0027000554715
 Conan Peppermint perfection	117	7.8	14.8	3.5	11.7	0.8	2.3	47	3		128		0818290015310
-Condition 1 Peanut Butter Chocolate Performance Bar	380	25	44	10	18	5	8	160	4		100		0863822000159
+Condition 1 Peanut Butter Chocolate Performance Bar	380	25	44	10	18	5	8	160	4		100		0863822000159	bar:100
 Consorzio Casalasco Del Pomodoro S.A.C Finely Chopped Tomatoes	33	1.6	6.6	0	4.9	1.6	0	0	1		61		0846558000105
 Consum Molinillo 4 bayas	326	12.9	41.1	6.5	1.1	25.8	2.5	12	1				8414807532206
 Contadina Tomato Paste Product With Tomato Pesto	106	3	18.2	1.5	9.1	6.1	0	909	4	330	33		0024000371168
 Continental Cont Alfredo 85g	192	5.5	37.8	1.4	1.6	1.2	0.6	429	4	160a 451 452 508 621	85		9300667035089
-Costanzo Constanzo	531	8.3	56.7	30.1	39.9	2.4	17.2	67			45		7502011675381
+Costanzo Constanzo	531	8.3	56.7	30.1	39.9	2.4	17.2	67			45		7502011675381	bar:45
 Cybele's Free to Eat Confetti Superb Cookies	429	0	64.3	21.4	28.6	0	10.7	446	4	160a 160c 322 327 336 415 460 466 500 903	28		0850406004153
 Edward & Sons Ice Cream Cones	20	0	5	0	0	0	0	5	4	415 500	3		0043182003520
-Essential Everyday Concord grape jam	250	0	65	0	45			0	4	330 331 440	20		0041303031179
+Essential Everyday Concord grape jam	250	0	65	0	45			0	4	330 331 440	20		0041303031179	tbsp:20
 Ghirardelli Milk Chocolate Caramel Waffle Cone Squares	485	6.1	60.6	27.3	54.5	3	15.2	136	4	322 331 500	33		0747599424120
-Great Value Frozen concentrated apple juice	169	1.4	40.9	0	40.9	0	0	14	1	296	71		0078742352282
+Great Value Frozen concentrated apple juice	169	1.4	40.9	0	40.9	0	0	14	1	296	71		0078742352282	cup:284
 Häagen-Dazs Vanilla Salted Carmel Belgian Waffle Cones	310	4.8	33.3	16.7	0	0	10.7	149	4	322 440	84		0074570857173
 Keebler Waffle Cones	357	0	71.4	3.6	28.6	0	0	143	4	322	14		0027800072488
-Kroger Confectioners Powdered Sugar	400	0	100	0	96.7	0	0	0			30		0011110855879
+Kroger Confectioners Powdered Sugar	400	0	100	0	96.7	0	0	0			30		0011110855879	cup:120
 Kroger Yellow Cling Sliced Peaches in Pear Juice from Concentrate	49	0	12.3	0	10.7	0.8	0	0	1	330	122		0011110029287
 Landmark Confections Solid Dark Chocolate	210	2	24	11	22	2	6	10	4	322	40		0639277003256
 Landmark confections Milk chocolate pretzel nark	533	6.7	53.3	33.3	36.7	3.3	20	467	4	1503 322	30		0741728454965
-Leonessa Chocolatier Dubai Chocolate Cones	519	7.4	59.3	25.9	44.4	7.4	13.3	185	4	322 500	14		0794711014660
+Leonessa Chocolatier Dubai Chocolate Cones	519	7.4	59.3	25.9	44.4	7.4	13.3	185	4	322 500	14		0794711014660	cone:13.5
 Minute Maid Orange juice frozen concentrate fruit drink	183	0	45	0	40		0	0	1		60	1	0025000025198
 Morrisons The Best Raspberry Conserve	253	0.7	58.9	0.9	53.6	3.7	0.2	80	4	330 440	15		5010251755531
 Nescafé Espresso concentrate	100	6.7	16.7	0	0	0	0	0	1	500	30	1	0028000263836
 Nutricost Whey Protein Concentrate	364	75.8	3	6.1	3	0	4.5	167	4	322	33		0810139572541
-O Organics Organic concord grape fruit spread	167	0	44.4	0	38.9	0	0	56	4	330 440	18		0079893390321
+O Organics Organic concord grape fruit spread	167	0	44.4	0	38.9	0	0	56	4	330 440	18		0079893390321	tbsp:18
 Priano Conchiglie	357	10.7	75	1.8	3.6		0	0	1				4099100029185
 Sainsbury's Apple Juice from Concentrate	46	0.5	10.5	0.5	9.2	0.5	0.1	24	1		150	1	00488464
-Sanpellegrino Italian Sparkling Lemon Beverage From Concentrate	36	0	9.4	0	7.9	0.2	0	2	4	290	330	1	0041508800648
+Sanpellegrino Italian Sparkling Lemon Beverage From Concentrate	36	0	9.4	0	7.9	0.2	0	2	4	290	330	1	0041508800648	can:330
 Santa María Condimento orgánico para cajitas	277	9.8	43	4.1	12	14	0.6	6920	4	551			7311310031459
 Sconza Confections Triple Berry Yogurt Flavored Crème Freeze-Dried Berries	533	3.3	66.7	26.7	60	3.3	23.3	83	4	1400 322	30		0041668078994
-Signature Kitchens 100% Lime Juice From Concentrate	0	0	0	0	0		0	0	3	211 222	5	1	0021130313594
+Signature Kitchens 100% Lime Juice From Concentrate	0	0	0	0	0		0	0	3	211 222	5	1	0021130313594	tsp:5
 Simply nature Organic non-gmo lemonade from concentrate	50	0	12.9	0	12.5	0	0	15	4	330	240	1	4061464680425
-Tamicon Tamarind concentrate paste	281	1.8	64.7	0	37.5	0	0	0	1		16		0812664009158
+Tamicon Tamarind concentrate paste	281	1.8	64.7	0	37.5	0	0	0	1		16		0812664009158	tbsp:16
 Tops Conversation Hearts	333	0	93.3	0	86.7	0	0	67	4	102 129 133 330	15		0070784012094
 Trader Joe's Hold the cone Tips	500	6.7	66.7	23.3	36.7	6.7	13.3	117	4	322	30		00765701
 Trader Joe's Spiced Chai Concentrate	68	0	17.8	0	16.9	0	0	0	4	330 414	118	1	00620444
@@ -964,37 +964,37 @@ Winco Foods Pink Lemonade From Concentrate	110	0	27.9	0	19	0.2	0	6	4			1	0070552
 Łowicz Extra confiture	153	0.7	35	0.5	35	0	0.1	0	4	300 330 331 412 440			5900397751071
 Birch Benders Organic Confetti Pancake & Waffle Mix	349	9.3	74.4	1.2	18.6	2.3	0	1120	4	160b 330 341 500	43		0810001560744
 Black & White Sweetened Condensed Filled Milk	333	7.7	56.4	9	53.8		3.8	192	4				0022652161120
-C & H Pure Cane Sugar Confectoners Powdered	400	0	100	0	96.7	0.2	0	0	3		30		0015800070320
+C & H Pure Cane Sugar Confectoners Powdered	400	0	100	0	96.7	0.2	0	0	3		30		0015800070320	cup:120
 Campbell's Condensed Chicken NoodleO’s Soup	67	2.5	10	1.7	0.8	1.7	0.4	400	4		120	1	0051000016218
-Cellas Confections Milk chocolate covered cherries mini box	372	2.3	67.4	13.9	51.2	2.3	9.3	47	4	129 211 220 322 330	43		0011228072038
+Cellas Confections Milk chocolate covered cherries mini box	372	2.3	67.4	13.9	51.2	2.3	9.3	47	4	129 211 220 322 330	43		0011228072038	piece:14.3
 Chameleon cold-brew concentrate black coffee	6	0	1.7	0	0	0	0	0	1		180	1	0851220003414
-Chef's Cupboard Cream of Mushroom Condensed Soup	79	0.8	7.9	4.8	0.8	0	0.8	690	4	150c	126		4099100082272
+Chef's Cupboard Cream of Mushroom Condensed Soup	79	0.8	7.9	4.8	0.8	0	0.8	690	4	150c	126		4099100082272	cup:252
 Conecuh Original Smoked Sausage	286	14.3	1.4	22.9	1.4		8.6	700	4	250 316 621			0012176200108
 Consorzio Casalasco Del Pomodoro S.A.C Tomato sauce	33	0.8	8.2	0	3.3	1.6	0.1	8	1		61		0846558000044
-Contadina Tomato sauce	33	1.6	6.6	0	4.9	1.6	0	525	3	330	61		0024000343462
-Contented Hen Eggs	140	12	0	10	0	0	3	140			50		0690443197414
-Continental Chicken Curry Flavoured Pasta & Sauce	364	12.1	72	1.9	2.8	3.3	0.3	883	4	451 452 508 621 635	36		9300830098361
-Continental Four Cheese Pasta & Sauce	378	12.4	71.2	3.6	2.8	2.8	1.7	800	4	451 452 508 621 635	36		9300830098712
+Contadina Tomato sauce	33	1.6	6.6	0	4.9	1.6	0	525	3	330	61		0024000343462	cup:244
+Contented Hen Eggs	140	12	0	10	0	0	3	140			50		0690443197414	egg:50
+Continental Chicken Curry Flavoured Pasta & Sauce	364	12.1	72	1.9	2.8	3.3	0.3	883	4	451 452 508 621 635	36		9300830098361	as prepared:36.2
+Continental Four Cheese Pasta & Sauce	378	12.4	71.2	3.6	2.8	2.8	1.7	800	4	451 452 508 621 635	36		9300830098712	serve:36.2
 Continental Mills Gluten Free All Purpose Flour	367	6.7	76.7	3.3		3.3		17	4	415	30		0041449450148
-Continente Presunto Fatias Finas	212	30	0.6	10	0.5		4.1	2203	3	250 252 301	120		5601312306351
+Continente Presunto Fatias Finas	212	30	0.6	10	0.5		4.1	2203	3	250 252 301	120		5601312306351	fatia:13.3
 Essential Everyday Chicken Noodle Condensed Soup	44	2	6	1.3	0	0.7	0.3	1	4	414 621	123		0041303016794
 Food Club Bartlett pear halves in pear juice from concentrate	48	0	12.1	0	8.9	1.6			1		124		0036800160194
 Hannaford Lemonade Frozen Concentrate	214	0.1	65.5	0	33.9	0.1	0	3	4		45		0041268111398
 Hannaford Pink Lemonade Frozen Concentrate	207	0.1	63.4	0	32.6	0.1	0	3	4		45		0041268111404
-Kroger Sugar Cones	400	6.7	86.7	0	26.7	0	0	133	4	150c 322	15		0011110096548
+Kroger Sugar Cones	400	6.7	86.7	0	26.7	0	0	133	4	150c 322	15		0011110096548	cone:15
 Leonessa Dubai style chocolate cones	519	0	59.3	25.9	44.4	0	13.3	185	4	322 500	14		0794711015186
-Lipton Consomme & recipe mix	250	12.5	37.5	0	12.5	0	0	14125	4	621	8		0084685381746
+Lipton Consomme & recipe mix	250	12.5	37.5	0	12.5	0	0	14125	4	621	8		0084685381746	tsp:8
 Longevity Brand Sweetened Condensed Milk	333	7.7	56.4	7.7	56.4	0	3.8	90	4		39		0022652161014
-Meijer Cream of chicken condensed soup	96	1.6	8	6.4	0.8	0	1.6	696	4	270 627 631	125		0041250663881
+Meijer Cream of chicken condensed soup	96	1.6	8	6.4	0.8	0	1.6	696	4	270 627 631	125		0041250663881	cup:250
 Nescafé ESPRESSO CONCENTRATE Rich Arabica Blend Sweet Vanilla	90	1	20.6	0	20.4	1.8		110	4	500	50		8850124072849
-Nestle drumstick triple chocolate king size sundae cone 7.5 oz	248	2.9	37.2	10.9	24.8	1.5	8	77	4	322 407 410 412 415 466	137		0072554218903
+Nestle drumstick triple chocolate king size sundae cone 7.5 oz	248	2.9	37.2	10.9	24.8	1.5	8	77	4	322 407 410 412 415 466	137		0072554218903	drumstick:137
 Ocean Spray Cranberries Juice Drink From Concentrate	21	0	5.4	0	4.2		0	21	4	331 440 950 955	251		0031200203021
-Our Family Sweetened condensed milk	333	7.7	56.4	7.7	56.4	0	5.1	90	3		39		0070253290213
-Publix Confectioners Powdered Sugar	400	0	100	0	96.7			0	3		30		0041415013384
-Signature Kitchens Sugar Cones	400	6.7	86.7	0	26.7	0	0	133	4	150c 322	15		0021130300044
+Our Family Sweetened condensed milk	333	7.7	56.4	7.7	56.4	0	5.1	90	3		39		0070253290213	tbsp:19.5
+Publix Confectioners Powdered Sugar	400	0	100	0	96.7			0	3		30		0041415013384	cup:120
+Signature Kitchens Sugar Cones	400	6.7	86.7	0	26.7	0	0	133	4	150c 322	15		0021130300044	cone:15
 Tesco Finest Finest Blackcurrant Conserve	253	0.8	59.4	0.7	53.5	2.6	0.3	120	4	330 331 440			5000436288473
 The Natural Confectionery Co. Candy Jelly Squirms	340	3.4	80.8	0.1	67		0		4	100 160c 163 350 428	100		9310434000721
 Trader Joe's Condensed cream of lortabella mushroom soup	58	1.7	6.7	3.8	0.8	0	2.1	500	4	330	120	1	00948043
 Trader Joe's Organic Concord Grape Jelly	250	0	65	0	65	0	0	0	4	330 440	20		00952248
 Trader Joe's Organic Sugar Cones	375	8.3	91.7	0	33.3	0	0	125	4	306 322	12		00689427
-Cella's Confections Cella's, Milk Chocolate	372	2.3	62.8	13.9	53.5	2.3	8.1	35	4	129 330	43		0011228000161
+Cella's Confections Cella's, Milk Chocolate	372	2.3	62.8	13.9	53.5	2.3	8.1	35	4	129 330	43		0011228000161	piece:14.3

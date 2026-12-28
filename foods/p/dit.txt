@@ -1,50 +1,50 @@
-D'Italiano Sesame	268	8.5	49.3	3.5	2.8	2.8	0.7	521	4	282 481	71		0063400050105
-D'italiano Crustini Buns	268	9.9	50.7	2.8	2.8	2.8	1.4	507	4	200 282 471 481	71		0063400260832
-D'Italiano 100% Whole Wheat Bread	254	9.9	46.5	3.5	2.8	5.6	0.7	507			71		0063400050112
+D'Italiano Sesame	268	8.5	49.3	3.5	2.8	2.8	0.7	521	4	282 481	71		0063400050105	slice:35.5
+D'italiano Crustini Buns	268	9.9	50.7	2.8	2.8	2.8	1.4	507	4	200 282 471 481	71		0063400260832	bun:71
+D'Italiano 100% Whole Wheat Bread	254	9.9	46.5	3.5	2.8	5.6	0.7	507			71		0063400050112	slice:35.5
 Tomates séchées huile d'olive Tradizioni d'Italia	182	4.1	13	11	10	7.5	1.6	2840	3	300 330			3760113765049
 D'italiano Brioche Style	303	11.2	55.1	5.6	10.1	2.2	0.6	438	4	160b 200 282			0055010000007
 Barilla Ditali Pasta	353	12.9	74.1	1.8	2.4	5.9	0.5		1				0076808011098
-Risky-dit Tostadas de arroz clásicas	380	6.8	85	1.5	3.4	2.4	0.4	289	3		30		0076625212074
+Risky-dit Tostadas de arroz clásicas	380	6.8	85	1.5	3.4	2.4	0.4	289	3		30		0076625212074	tostada:7.5
 Barilla Ditalini	357	12.5	75	1.8	0	5.4	0	0	1		56		0076808280456
-D'Italiano Brizzolio Soft Hamburger Buns	303	10.6	51.5	6.1	4.5	1.5	1.5	470	4	200 282 471 481	66		0063400042575
-D'italiano Gusto Sesame Hamburger Buns	300	9.2	49.2	6.2	6.2	1.5	1.5	446	-		65		0055010000809
+D'Italiano Brizzolio Soft Hamburger Buns	303	10.6	51.5	6.1	4.5	1.5	1.5	470	4	200 282 471 481	66		0063400042575	bun:66
+D'italiano Gusto Sesame Hamburger Buns	300	9.2	49.2	6.2	6.2	1.5	1.5	446	-		65		0055010000809	bun:65
 D'Italiano Brioche Style Hamburger Buns with Gusto!	300	10	52.9	5	10	1.4	0.7	443	4	160b 200 282 322	70		0055010000021
 D'italiano Sausage Buns	300	10	52.9	5	10	1.4	0.6	429	4	170 282 300 322 330 481 516 930	70		0055010000014
-D'Italiano Brizzolio Extra Soft	282	9.9	50.7	4.9	4.2	1.4	0.7	408	4	160b 200 282 471 481	71		0060885000687
-D'Italiano Hamburger Buns	277	9.2	47.7	4.6	4.6	1.5	1.5	477	-		65		0055010000793
-Bertolli D’Italia Four Cheese Alfredo	133	3.3	3.3	11.7	0	1.7	6.7	633	4	452	60		0036200431573
+D'Italiano Brizzolio Extra Soft	282	9.9	50.7	4.9	4.2	1.4	0.7	408	4	160b 200 282 471 481	71		0060885000687	tranche:35.5
+D'Italiano Hamburger Buns	277	9.2	47.7	4.6	4.6	1.5	1.5	477	-		65		0055010000793	bun:65
+Bertolli D’Italia Four Cheese Alfredo	133	3.3	3.3	11.7	0	1.7	6.7	633	4	452	60		0036200431573	cup:240
 Tradizioni D'Italia Pesto con basilico Genovese DOP	467	7	2.9	47	1.6	2.3	16	920	3	1105 270 300			3760113766121
-D'Italiano Gusto! Brioche Style Hamburger Buns	292	9.2	52.3	6.2	9.2	1.5	1.5	446	-		65		0055010000786
+D'Italiano Gusto! Brioche Style Hamburger Buns	292	9.2	52.3	6.2	9.2	1.5	1.5	446	-		65		0055010000786	bun:65
 D'Italiano	247	6.4	54.6	1.4	15.8	4.1	0.1	76	4	200 282 471 481			06340810
 Pain D’Italiano original	266	8.9	51.9	2.5	3.8		0.6	506	-				0063400041387
-Kroger Ditalini Enriched Macaroni Product Pasta	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0011110116932
+Kroger Ditalini Enriched Macaroni Product Pasta	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0011110116932	cup:112
 Risky-Dit Galletas de Arroz Integral con Sal	380	8.7	76.7	4	0	4.3	0.7	177	-		30		0076625212029
 Dittmann Maiskölbchen	70	1.2	15	0	9.2			340	-				4002239614924
-D'Italiano Everything Bagel	278	8.9	55.6	3.3	3.3	3.3	0.6	500	-		90		0060885000632
-Fine Food Dittmann Greek Stuffed Peperoncini Duo	147	5.9	5.9	11.8	3.5	2.9	8.8	912	4	211 224 330 509	34		0854137008176
+D'Italiano Everything Bagel	278	8.9	55.6	3.3	3.3	3.3	0.6	500	-		90		0060885000632	bagel:90
+Fine Food Dittmann Greek Stuffed Peperoncini Duo	147	5.9	5.9	11.8	3.5	2.9	8.8	912	4	211 224 330 509	34		0854137008176	stuffed pepper:17
 Reggano Ditalini	357	12.5	73.2	0.9	3.6	3.6	0	0	1	585	56		4061461015541
-American Beauty Ditalini	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0026800002532
-Colavita Enriched Macaroni Product, Ditali Pasta	375	14.3	73.2	1.8	1.8	3.6	0	0	4		56		0039153110236
+American Beauty Ditalini	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0026800002532	cup:112
+Colavita Enriched Macaroni Product, Ditali Pasta	375	14.3	73.2	1.8	1.8	3.6	0	0	4		56		0039153110236	cup:112
 Dittmann Kapern	31	2.9	0.6	0.3	0				-				4002239360005
 Terre d'Italia Spaghetti	392	12.3	80.7	1.4	1.1	3.8		1	1				8012666507894
 Conn's Caramel Corn Dittos	467	0	80	15	50	0	0	367					0032792001859
-Bertolli d'Italia Alfredo Sauce	133	1.7	3.3	11.7	0	0	6.7	583	4		60		0036200431566
+Bertolli d'Italia Alfredo Sauce	133	1.7	3.3	11.7	0	0	6.7	583	4		60		0036200431566	cup:240
 Feinkost Dittmann Kalamata Oliven naturgeteift mit Stein	260	1.9	0.1	26.9	0.1		3.2	1500	-				4002239408004
-D'italiano Italian seeded bread	250	9.4	43.8	3.1	3.1	3.1		688	4	282 322 330 472e	32		0071025617177
+D'italiano Italian seeded bread	250	9.4	43.8	3.1	3.1	3.1		688	4	282 322 330 472e	32		0071025617177	slice:32
 Dittmann Soja Sauce	38	3.7	5.6	0.1	0.7		0.1	6294	-			1	4002239591003
-Prince Ditalini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129022702
-Ronzoni Ditalini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0071300000403
-Ditalini gluten free corn italian pasta	357	7.1	80.4	0.9	0	1.8	0	0			56		0898527001071
-Ditsch Pretzel Bites	296	8.4	50.7	6.3	0	2.8	0.7	535	-		71		0855594007733
+Prince Ditalini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129022702	cup:112
+Ronzoni Ditalini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0071300000403	cup:112
+Ditalini gluten free corn italian pasta	357	7.1	80.4	0.9	0	1.8	0	0			56		0898527001071	cup:112
+Ditsch Pretzel Bites	296	8.4	50.7	6.3	0	2.8	0.7	535	-		71		0855594007733	bite:14.2
 Fine Food Dittmann Greek Kalamata P.D.O. Organic Extra Virgin Olive Oil	867	0	0	93.3	0		13.3	0	2				0854137008619
-Risky-Dit Galletas de arroz integral sin sal	387	8.7	76.7	4	0	4.7	0.7	3	-		30		0076625212012
+Risky-Dit Galletas de arroz integral sin sal	387	8.7	76.7	4	0	4.7	0.7	3	-		30		0076625212012	unidade:10
 Regioni D'Italia Meat Sauce	152	8.8	8.8	9.6	4	1.6	3.2	423	4	330	125		25031690
-MITEL DITION Morrisons the Best HAND COOKED Skin O	504	6	54	28.8	3.2	4	2	552	-		25		5010525419251
+MITEL DITION Morrisons the Best HAND COOKED Skin O	504	6	54	28.8	3.2	4	2	552	-		25		5010525419251	bag:125
 Bertolli D’italia alfredo	167	1.7	3.3	16.7	0	0	8.3	533	-				0036200431672
 Bertolli d’italia Creamy Rosa	80	2.4	7.2	4.8	4	2.4	1.6	472	-				0036200431542
 Bio Fattorie d'Italia Crema Di Nocciole 100% Italiane	689	15	15.4	65	4	8.8	4.5		-		100		8019010311558
-D'Italiano with Gusto Original Bagel	278	8.9	55.6	2.2	2.2	2.2	0.4	511	-		90		0060885000618
-D’Italiano (w/ Gusto!) Baguel italiano	278	8.9	54.4	3.3	2.2	2.2	0.6	500	-		90		0060885000625
+D'Italiano with Gusto Original Bagel	278	8.9	55.6	2.2	2.2	2.2	0.4	511	-		90		0060885000618	bagel:90
+D’Italiano (w/ Gusto!) Baguel italiano	278	8.9	54.4	3.3	2.2	2.2	0.6	500	-		90		0060885000625	bagel:90
 D'Italiano Garlic Bread	222	7.5	38.2	3.2	1	5	1	4487	3				0063400690103
 Dittmann Pfeffer, Eingelegter Grüner Pfeffer	45	2.4	3.8	0.3	0.1		0.1	3460	-				4002239385008
 Dittmann Sambal Oelek	49	1.5	4	1.5	2.2		0.2	1600	-			1	4002239545006
@@ -54,16 +54,16 @@ L'or D'italie Huile Olive Romari	800	0	0	90	0				2		10	1	6023186996572
 Orto D'Italia Peeled Tomatoes	26	0.8	4	0.4	4	0.8	0	50	-		125	1	0663221149998
 D'italiano Thick sliced garlic parmesan bread	380	7	43.7	19.7	2.8	1.4	6.3	563	-		71		0063400135086
 Delverde Ditali n228	353	14.1	70.6	1.2	3.5	2.4	0.4	0	-				0077908002283
-D’italiano Garlic Toast	370	7.4	42	17.3	1.2	2.5	0.6	568	-		81		0847018004763
+D’italiano Garlic Toast	370	7.4	42	17.3	1.2	2.5	0.6	568	-		81		0847018004763	slice:40.5
 Feinkost Dittmann Olives vertes grillées	260	0.8	4	26	0	4	4	1040	-				0854137008633
 Roma D'italia Coppa	267	26.7	3.3	20	0	0	8.3	1300	-				0774980008782
-Western Family Ditalini Rigati	376	11.8	76.5	1.8	3.5	3.5	0.5	0	-		85		0062639382841
-D’italiano Hamburger Buns Sesame	277	9.2	49.2	6.2	6.2	1.5	1.5	446	-		65		0055074444809
+Western Family Ditalini Rigati	376	11.8	76.5	1.8	3.5	3.5	0.5	0	-		85		0062639382841	package:509
+D’italiano Hamburger Buns Sesame	277	9.2	49.2	6.2	6.2	1.5	1.5	446	-		65		0055074444809	bun:65
 Marc Angelo Coppa D'Italia Parma	350	28	1	26	1	0	12	1800	-		45		0201218103655
 Primo Ditali	365	12.9	75.3	1.8	2.4	4.7	0.5		-		85		0055900001206
-Soleterra d'Italia Finocchio - Salami	419	25.8	3.2	32.3	0	0	12.9	1839	-		31		0685799920410
-Soleterra d'Italia Salami Pepperoni	421	26.3	2.6	34.2			13.2	1711	-		38		0685799920557
-Solterra D’Italia Ungherese Salami Sticks	421	26.3	2.6	34.2	2.6	0	13.2	1711	-		38		0685799920748
+Soleterra d'Italia Finocchio - Salami	419	25.8	3.2	32.3	0	0	12.9	1839	-		31		0685799920410	piece:248
+Soleterra d'Italia Salami Pepperoni	421	26.3	2.6	34.2			13.2	1711	-		38		0685799920557	stick:38
+Solterra D’Italia Ungherese Salami Sticks	421	26.3	2.6	34.2	2.6	0	13.2	1711	-		38		0685799920748	stick:38
 Solterra d'Italia Fonocchio Salami	421	26.3	2.6	34.2	2.6	2.6	13.2	1947	-		38		0685799920441
-Solterra d'Italia Milano Salami	393	25	0	32.1			12.5	1571	-		28		0685799821212
+Solterra d'Italia Milano Salami	393	25	0	32.1			12.5	1571	-		28		0685799821212	slice:5.6
 Ditali Rigati	353	11.8	74.1	1.2	3.5		0	0	-				0008583832087

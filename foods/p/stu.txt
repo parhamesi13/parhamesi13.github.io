@@ -4,11 +4,11 @@ Alesto Mieszanka studencka	507	15.5	37.2	31.6	26.8	10	4.6	12	3				4056489124320
 Pip & Nut Original Peanut Butter Stuffed Oat Bars	467	13.1	44	25.6	20.4	6	6	42	4		48		5060367181977
 Trader Joe's Dolmas Vine Leaves stuffed with rice	143	2.4	14.3	7.1	1.2	2.4	1.2	500	3	330	84		00507523
 Stubb's Legendary Bar-B-Q Sauce	91	0	21.2	0	15.2			758	4	412 415	33		0734756000020
-Simple Mills Nut Butter Stuffed Sandwich Cookies Cocoa & Cashew Butter	500	8.3	58.3	29.2	25	4.2	10.4	521	4	392 500	24		0810021671611
+Simple Mills Nut Butter Stuffed Sandwich Cookies Cocoa & Cashew Butter	500	8.3	58.3	29.2	25	4.2	10.4	521	4	392 500	24		0810021671611	cookie:12
 Seeberger Studentenfutter Luxury Nut and Raisin Mix	507	13	36	33	32	0	3.7	12	3		50		4008258154229
-Simple Mills Nut Butter Stuffed Sandwich Cookies	500	8.3	58.3	29.2	25	4.2	8.3	354	3	392 500	24		0810021671604
-pip & Nut Peanut Butter Stuffed Oat Bars	481	14	42.1	27.1	17.9	6.7	6.9	50	3		48		5060367181984
-Cordova Stuffed Green Olives	167	2.7	6.7	13.3			2.7	933			15		0667888268504
+Simple Mills Nut Butter Stuffed Sandwich Cookies	500	8.3	58.3	29.2	25	4.2	8.3	354	3	392 500	24		0810021671604	cookie:12
+pip & Nut Peanut Butter Stuffed Oat Bars	481	14	42.1	27.1	17.9	6.7	6.9	50	3		48		5060367181984	bar:48
+Cordova Stuffed Green Olives	167	2.7	6.7	13.3			2.7	933			15		0667888268504	olive:3.8
 Unico Stuffed manzanilla	133	0.7	0	13.3	0		2	2067	4	202 270 330 401 412			0067800005741
 Alesto Studentenfutter Classic	531	13.1	33.9	36.5	31.4	7	4.5	8	1		30		20005726
 Stubb's Sticky Sweet BBQ Sauce	171	0	37.1	0	31.4	1.9	0.1	657	4		35		0734756000105
@@ -17,73 +17,73 @@ Pip & Nut Original Peanut Butter Stuffed Oat Bar	465	14	43	25	21	6	6	44	3		48		5
 Freshona Ananas. Stücke	56	0.5	13	0.5	13	1	0	3	1		100		4056489100553
 Oreo Double stuff	483	3.4	72.4	24.1	44.8	0	8.6	310	4	322 341 500	29		0044000060138
 Mars Incorporated Snickers (5 Stück à 50 g) naciones	489	8.6	60	23	51	1.8	7.6	208	4	322	50		5000159560498
-Pilaros Vine leaves stuffed with rice gr	100	1.5	15.4	4.6	0.8	1.5	1.2	346	3	330	130		0061308500906
+Pilaros Vine leaves stuffed with rice gr	100	1.5	15.4	4.6	0.8	1.5	1.2	346	3	330	130		0061308500906	piece:43.3
 Old El Paso Stand 'n Stuff Tacos Dinner Kit	320	4	44	12	2	6	5	1060	4	330	50		0058300462196
 Nabisco Double Stuf Oreo	483	3.4	72.4	24.1	44.8	0	6.9	310	4	322 341 500	29		0044000033255
 Kirkland Signature Queen Reines Stuffed Spanish Olives	156	1.2	6.2	12.5	0	0	1.9	1250					0096619307760
 Pilaros Stuffed Olives Garlic	156	0.6	0	15.6	0		3.1	1438				1	0061308301213
-Sondey Turkey & rice stuffed bell pepper	510	6	61	26	2.5	1	0		4	322 500	198		20042400
+Sondey Turkey & rice stuffed bell pepper	510	6	61	26	2.5	1	0		4	322 500	198		20042400	container:198
 Pip & Nut Almond Butter Stuffed Oat Bars	457	12	49	24	19	7.2	6.2	55	3		45		5060367182585
 Stove top Stuffing mix	150	4	21	6		1			-		28		4050034861600
-Pip & Nut Peanut Butter Stuffed Chocolate Oat Bar	481	14	42.1	27.1	17.9	6.7	6.9	50	3		48		5060367181953
+Pip & Nut Peanut Butter Stuffed Chocolate Oat Bar	481	14	42.1	27.1	17.9	6.7	6.9	50	3		48		5060367181953	bar:48
 Reeva Municorn-User you are an Idiot, every edit you make is stupid. And we	63	1.2	7.8	2.9	0.4		1.4	360	4	160a 621 627 631	475		4820179253313
 Mutti Tomatenpulp in stukjes	25	1.2	3.9	0.2	2.8	1.3	0.1	8	1		100		8005110413520
 Stove Top Stuffing Mix for Chicken	110	3	21	1	2	1		390	4	310 320 321 621 627 631	28		0043000285213
 Ein gutes Stück Heimat Apfelmus	51	0.5	11	0.6	10		0.2	4			100		20984618
 Golden Double Stuf Oreo	517	3.4	72.4	24.1	41.4	0	8.6	276	4	322 500	29		0044000060244
 Park Street Deli Artichoke Stuffed Chicken	143	19.3	3.6	5.7	0.7	0.7	2.9	350	4	330 460	140		4099100031027
-Oreo Double Stuf Gluten Free Chocolate Sandwich Cookies	483	1.7	72.4	24.1	44.8	1.7	8.6	293	4	322 415 500	29		0044000072995
+Oreo Double Stuf Gluten Free Chocolate Sandwich Cookies	483	1.7	72.4	24.1	44.8	1.7	8.6	293	4	322 415 500	29		0044000072995	cookie:14.5
 Ja! Studentenfutter	527	12.7	31.3	36.7	29	6.7	4.7		-		30		4070308092713
 No Name Stuffed Manzanilla Olives With Pimento Paste	167	1.3	6.7	13.3	0	1	2.7	1267			15		0060383012342
-Stove Top Stuffing Mix Turkey	367	13.3	73.3	3.3	6.7	3.3	1	1467	4	320 321 627 631	30		0066188043901
+Stove Top Stuffing Mix Turkey	367	13.3	73.3	3.3	6.7	3.3	1	1467	4	320 321 627 631	30		0066188043901	cup:60
 Unico Jalapeño Stuffed Olives	100	0.7	0	10	0	0	2	1333	-				0067800005086
 Unico Stuffed Manzanilla Olives	133	0.7	0	13.3	0		2	2067	4	202 270 330 401 412			0067800004997
 Bobo’s Strawberry Stuff'd Oat Bites	140	2	28	4	11	2	2.5	50	-		37		0829262004461
-Oreo Double Stuf	483	3.5	72.4	24.1	44.8	0	6.9	259	4	322 341 500	29		0044000029524
-Oreo Stuf of Doom Chocolate Sandwich Cookies	483	3.4	69	20.7	41.4	3.4	8.6	414	4	102 129 133 322 500	29		0044000085452
+Oreo Double Stuf	483	3.5	72.4	24.1	44.8	0	6.9	259	4	322 341 500	29		0044000029524	cookie:14.5
+Oreo Stuf of Doom Chocolate Sandwich Cookies	483	3.4	69	20.7	41.4	3.4	8.6	414	4	102 129 133 322 500	29		0044000085452	cookie:14.5
 Oreo Double Stuffed Zero Sugar	414	3.4	69	24.1	0	10.3	6.9	293	4	1200 322 341 420 500 950 955 965	29		0044000087258
 Eridanous Vine Leaves Stuffed With Rice, Pomegranate Syrup And Spices	123	2.4	17.8	4.3	1.3	1.6	0.7	1660	4		280		4056489126416
-Mezzetta Garlic stuffed olives	105	0	5.3	10.5	0	0	5.3	1474	4	222 270	19		0073214006182
-Bobo's Apple Pie Stuff'd Oat Bite	452	5.4	67.6	10.8	29.7	5.4	8.1	135	4	330 410 415 422 440	37		0829262000371
+Mezzetta Garlic stuffed olives	105	0	5.3	10.5	0	0	5.3	1474	4	222 270	19		0073214006182	olive:9.5
+Bobo's Apple Pie Stuff'd Oat Bite	452	5.4	67.6	10.8	29.7	5.4	8.1	135	4	330 410 415 422 440	37		0829262000371	piece:37
 Bobo's Strawberry Stuffed Oat Bite	378	5.4	67.6	10.8	27	5.4	6.8	108	3		37		0829262002177
-Red Baron Stuffed Pepperoni Pizza	271	11.6	27.1	13.2	3.9	1.6	7	589	3		129		0072180501356
+Red Baron Stuffed Pepperoni Pizza	271	11.6	27.1	13.2	3.9	1.6	7	589	3		129		0072180501356	pizza:645
 Kooshy Sourdough Stuffing Classic	357	10.7	71.4	0	7.1	3.6	0	1571	3	392	28		0850021145170
-Advancepierre Barber Foods Cordon Bleu Stuffed Chicken Breasts	193	15.7	10	10	0.7	0	3.6	493	4	250 316 330 401 450 500	140		0073461021082
-Tuscan Garden Stuffed Manzanilla Olives With Pimento	179	0	0	17.9	0	0	3.6	0	4	330 401 412	14		4061462959653
+Advancepierre Barber Foods Cordon Bleu Stuffed Chicken Breasts	193	15.7	10	10	0.7	0	3.6	493	4	250 316 330 401 450 500	140		0073461021082	piece:140
+Tuscan Garden Stuffed Manzanilla Olives With Pimento	179	0	0	17.9	0	0	3.6	0	4	330 401 412	14		4061462959653	olive:3.5
 Stove Top Chicken Stuffing	393	10.7	75	3.6	7.1	1.8			-		28		4050032791600
 Oreo cookies double stuf 1x26.7 oz	483	3.5	72.4	24.1	44.8	0	6.9	310	4	322 341 500	29		0044000053727
 Member's Mark Stuffed Croissant with Uncured Ham & Swiss Cheese	308	12.5	30.8	14.4	6.7	1.9	8.7	635	-		104		0193968510848
-Paxo Sage & Onion Stuffing Mix	140	4	25.4	2	2.6	2.3	0.9	483	3	500 503	35		5000354909702
+Paxo Sage & Onion Stuffing Mix	140	4	25.4	2	2.6	2.3	0.9	483	3	500 503	35		5000354909702	ball:35
 The Gut Stuff Cocoa & Hazelnut High Fibre Fruit & Nut Bar	345	6.1	28.9	16.2	26.7	29.6	1.9	24	4		35		5060771270489
-Stubb's Smokey Mesquite Legendary Bar-B-Q Sauce	143	0	34.3	0	28.6	0	0	1114	4	412 415	35		0734756000068
+Stubb's Smokey Mesquite Legendary Bar-B-Q Sauce	143	0	34.3	0	28.6	0	0	1114	4	412 415	35		0734756000068	tbsp:17.5
 Basic American Foods Stutz Packing Co	360	8	76	0	0	2	0	80	1	222 320 330			0715001103376
 Pepperidge Farm Herb seasoned classic stuffing	379	6.9	75.9	3.5	6.9	3.5	0	1410	4	322	29		0014100050728
-Nabisco Oreo Sandwiches Oreo Double Stuff Cookies Snack Pack	483	3.5	72.4	24.1	44.8	0	8.6	310	4	341 500	29		0044000060718
-Marie Callender's Roasted Turkey Breast & Stuffing	71	5.4	9.5	1.5	1.5	1.2	0.6	351	4	160c 222 270 321 322 330 407 412 415 450 471	336		0021131905316
-Post Mega Stud Oreo O’s	390	4.9	85.4	4.9	46.3	2.4		463	4	171 321 322 341 428 452 500	41		0884912320872
+Nabisco Oreo Sandwiches Oreo Double Stuff Cookies Snack Pack	483	3.5	72.4	24.1	44.8	0	8.6	310	4	341 500	29		0044000060718	cookie:14.5
+Marie Callender's Roasted Turkey Breast & Stuffing	71	5.4	9.5	1.5	1.5	1.2	0.6	351	4	160c 222 270 321 322 330 407 412 415 450 471	336		0021131905316	meal:336
+Post Mega Stud Oreo O’s	390	4.9	85.4	4.9	46.3	2.4		463	4	171 321 322 341 428 452 500	41		0884912320872	cup:32.8
 Stur Electrolytes Cherry Limeade	0	0	0	0	0	0	0	2308	4	296 330 340 960	3	1	0850017956506
 Aldi Stuffing Mix Turkey	393	10.7	75	3.6	7.1	3.6	0	1429	4	627 631			4099100278392
-Pop Tarts Super Stuffed Molten Lava Cake	371	3.2	72.6	7.3	38.7	1.6	3.2	371	4	322 330 341 422 428 450 466 472e 481 500	62		0038000303609
-Old El Paso Super Stuffer Shells 10 Count	486	5.4	64.9	21.6	0	8.1	9.5	405	3		37		0046000811819
-Member's Mark Jalapeño & Garlic Hand Stuffed Greek Olives	133	0	6.7	13.3		6.7		1600	3	270	15		0193968135461
-Oreo Double Stuf Chocolate Sandwich Cookies	483	0	72.4	24.1	44.8	0	8.6	310	4	322 341 500	29		0044000060794
-STURDY SAUCE Garlic & Herb	136	16	8	3.6	0.8	0.8	0.4	440	4	330	125		0860010171134
+Pop Tarts Super Stuffed Molten Lava Cake	371	3.2	72.6	7.3	38.7	1.6	3.2	371	4	322 330 341 422 428 450 466 472e 481 500	62		0038000303609	pastry:62
+Old El Paso Super Stuffer Shells 10 Count	486	5.4	64.9	21.6	0	8.1	9.5	405	3		37		0046000811819	shell:18.5
+Member's Mark Jalapeño & Garlic Hand Stuffed Greek Olives	133	0	6.7	13.3		6.7		1600	3	270	15		0193968135461	olive:7.5
+Oreo Double Stuf Chocolate Sandwich Cookies	483	0	72.4	24.1	44.8	0	8.6	310	4	322 341 500	29		0044000060794	cookie:14.5
+STURDY SAUCE Garlic & Herb	136	16	8	3.6	0.8	0.8	0.4	440	4	330	125		0860010171134	cup:250
 Stur Electrolytes Black Raspberry	0	0	0	0	0	0	0	0	4	296 330 340 960			0850017956315
 Freakin' Wholesome Roasted Nut Stuffed Dates	311	4.4	64.4	4.4	55.6	6.7			1		45		0850061709110
-Great Value Stuffed Manzanilla Olives with Minced Pimento	179	0	0	16.7	0	0	3.3	1667	4	270 401 412	15		0078742369747
+Great Value Stuffed Manzanilla Olives with Minced Pimento	179	0	0	16.7	0	0	3.3	1667	4	270 401 412	15		0078742369747	olive:3
 Marks & Spencer Pitted Olives Stuffed with Garlic, Red Peppers and Jalapeño	158	1.2	1.8	15.8	0.2	2	2.2	1	-				71270509080001
-Trader Joe's Garlic & Jalapeño Stuffed Olives	136	0	0	13.6				1909		300 330	11		00727563
+Trader Joe's Garlic & Jalapeño Stuffed Olives	136	0	0	13.6				1909		300 330	11		00727563	olive:11
 Gardein Plant-Based Savory Stuffed Turk'y	155	9.5	14.5	6.5	2	0.5	0.8	330	-		200		0842234007161
-Stutz Packing Dried red tart cherriesbag by shoreline fruitsweetened	325	0	77.5	0	75	0	0	0	-		40		0715001002983
+Stutz Packing Dried red tart cherriesbag by shoreline fruitsweetened	325	0	77.5	0	75	0	0	0	-		40		0715001002983	cup:160
 Quixo Sage & Onion Stuffing Mix	117	3.3	22.1	1.2	1.5	2	0.6	400	3	503	45		4088600066899
 Stuffed Vine Leaves	120	2	12	7	2	2	0	510	3	330	100		0667888247332
-Paxo Sage & onion Stuffing	124	3.8	22.4	1.6	2.2	1.8	0.7	420	3	500 503	45		5000354909689
-Giant Tiger Marche Uncooked Stuffed Broccoli & Cheese Chicken Cutlettes	169	14.1	13.4	7.7	2.1	2.8	1.8	458	4	160b 202 322 412 415 425 460 500	142		0774223504156
+Paxo Sage & onion Stuffing	124	3.8	22.4	1.6	2.2	1.8	0.7	420	3	500 503	45		5000354909689	stuffing balls:45
+Giant Tiger Marche Uncooked Stuffed Broccoli & Cheese Chicken Cutlettes	169	14.1	13.4	7.7	2.1	2.8	1.8	458	4	160b 202 322 412 415 425 460 500	142		0774223504156	piece:142
 Kraft Chicken Stove Top Stuffing Mix	367	13.3	73.3	3.3	6.7	3.3	1	1400	4	320 321 621 627 631	30		0066188043703
 Compliments Stuffed Mozz-Amore Beef Burgers	294	15.9	5.3	23.5	1.2	1.2	11.2	388	4	1104 235 460	170		0055742551235
 Great Value 3 Cheese Pizza Stuffs	255	9	35.5	9	7.5	1.5	2.2	335	4	1102 160b 200 270 322 330 340 415 460 541	200		0628915829525
 Great Value Pepperoni & Bacon Pizza Stuffs	255	8.5	35.5	9	6	1.5	1.8	310	4	1102 160b 200 250 270 316 322 415 460 541	200		0628915829518
-Kraft Reduced Sodium Chicken Stove Top Stuffing Mix	400	13.3	76.7	3.3					4	320 321 621 627 631	30		0066188047510
+Kraft Reduced Sodium Chicken Stove Top Stuffing Mix	400	13.3	76.7	3.3					4	320 321 621 627 631	30		0066188047510	pouch:120
 No Name Stuffed manzanilla with pimento paste	133	0.7	6.7	13.3	0	1	2.7	1600	4	202 270 401 412	15		0060383093518
 Zimt Chocolates The White Stuff Vegan White Chocolate with Coconut and Maple Sugars	645	3	37.8	56.8	27	37.8	39.8	12	3		40		0628055532354
 President's Choice Olives stuffed with almonds	233	6.7	6.7	20	0	0	2.7	745	3	330		1	0060383799717
@@ -91,102 +91,102 @@ Pip & Nut Almond Butter Stuffed Oat Bar	458	11.6	48.9	24.4					3		45		5060367182
 Stur Strawberry Watermelon Liquid Water Enhancer	0	0	0	0	0		0	0	4	296 330 960		1	0853471004318
 Western Family Four Cheese Stuffed Potatoed	113	3.5	17.6	3.5	1.4	2.1	1.1	148	4	160b 270 322 330 412 415 471	142		0062639362553
 Fluffy Stuff Strawberry Snow Balls Cotton Candy	383	0	100	0	100	0	0	0	4		60		0062851523305
-Pilaros Vine Leaves Stuffed With Rice	145	1.8	18.2	6.4	1.8	2.1	1.8	482	-		93		0061308500883
+Pilaros Vine Leaves Stuffed With Rice	145	1.8	18.2	6.4	1.8	2.1	1.8	482	-		93		0061308500883	piece:31
 Stubb's STUBBS - Original BBQ Sauce	100	1.3	23.3	0	16.7	2.2	0.1	833	4	412 415	30		0734756010098
 Stubb's Smokey Mesquite Legendary BBQ Sauce	167	1.3	40	0	33.3			1267	4	412 415	30	1	0734756010203
-Giuseppe Pizzeria Deluxe Stuffed Crust Pizza	223	10.4	25.4	8.3	2.6	2.1	3.6	440	4	1101 250	193		0058336505300
-No Name Ham & Cheese Uncooked Stuaffed Breaded Chicken Breast Cutlettes	310	21	17	18	3	1	5	589	4	202 330 412	142		0060383681081
+Giuseppe Pizzeria Deluxe Stuffed Crust Pizza	223	10.4	25.4	8.3	2.6	2.1	3.6	440	4	1101 250	193		0058336505300	pizza:772
+No Name Ham & Cheese Uncooked Stuaffed Breaded Chicken Breast Cutlettes	310	21	17	18	3	1	5	589	4	202 330 412	142		0060383681081	morceau:142
 Oreo, double stuffed	483	3.4	72.4	24.1	44.8	0	8.6	259	4	322 500 503			0066721028082
 President's Choice Colossal stuffed queen olives	167	1.3	6.7	16.7	0		2.7	1600	-			1	0060383042684
 Tassos Garlic Stuffed Olives	67	0	0	6.7	0	2	0	767	3				0652878008826
-Giuseppe Stuffed Crust Pepperoni Stone Baked Crust	228	10.1	28.5	7.9	2.2	1.8	3.5	474	-		228		0058336505003
+Giuseppe Stuffed Crust Pepperoni Stone Baked Crust	228	10.1	28.5	7.9	2.2	1.8	3.5	474	-		228		0058336505003	pizza:684.7
 Life Smart Stuffed Manzanilla Olives	179	0.7	0	17.9	0	0	2.9	1000	-				0059749975827
 Pepperidge Farm Herb Seasoned classic stuffing Mix	357	10.7	75	3.6	7.1	3.6	0	1250	-				0014100285304
-Pilaros Almond Stuffed Olives	219	1.9	6.2	21.9	0	6.7	3.1	1812	-		15		0061308301558
+Pilaros Almond Stuffed Olives	219	1.9	6.2	21.9	0	6.7	3.1	1812	-		15		0061308301558	olive:7.5
 Stubb's Hickory Bourbon Flavoured Bar-B-Q Sauce	150	1	33.3	0	26.7		0	900	-			1	0734756010210
 Stubb's Spicy Bar-B-Q Sauce	100	1.3	23.3	0	16.7	3.3	0	833	-				0734756010104
-Rustica Stuffed Crust Pepperoni Pizza	248	12.6	23.9	11.3	0.9	1.4	4.1	514	-		222		0837464001010
-Christie Fudgee Double Stuf Double Crème	500	2.9	70.6	23.5	41.2	2.9	7.4	206	-		34		0066721005885
+Rustica Stuffed Crust Pepperoni Pizza	248	12.6	23.9	11.3	0.9	1.4	4.1	514	-		222		0837464001010	pizza:666.7
+Christie Fudgee Double Stuf Double Crème	500	2.9	70.6	23.5	41.2	2.9	7.4	206	-		34		0066721005885	cookie:17
 Deluxe Cheese Stuffed Pizza	226	12.4	21	10.8	2.2		5.4	565	-				0071921648329
 Farm Boy Garlic Stuffed Green Olives	175	2	10	17.5			2.5	1350	-		20		0808912007380
-Irrésistibles Cheese And Spinach Stuffed Ravioli	211	11.4	33.1	4	2.3	1.7	1.7	171	-		175		0059749990615
-Olympic Craft Meats Stuffed Cheddar Wieners	290	15	4	24	2	0	9	880	-		100		0063100484118
-Oreos Golden Double Stuffed	517	3.4	72.4	24.1	41.4		8.6		-		29		0066721026620
-Our Finest Garlic Stuffed Olives	147	1.7	5.6	11.1		5.6	1.7	1444	-		18		0628915013627
-President's Choice Ricotta & Spinach Stuffed Gnocchi	140	3.7	30.2	1.2	4.7	2.8	0.7	358	-		215		0060383088606
+Irrésistibles Cheese And Spinach Stuffed Ravioli	211	11.4	33.1	4	2.3	1.7	1.7	171	-		175		0059749990615	cup:116.7
+Olympic Craft Meats Stuffed Cheddar Wieners	290	15	4	24	2	0	9	880	-		100		0063100484118	wiener:100
+Oreos Golden Double Stuffed	517	3.4	72.4	24.1	41.4		8.6		-		29		0066721026620	cookie:14.5
+Our Finest Garlic Stuffed Olives	147	1.7	5.6	11.1		5.6	1.7	1444	-		18		0628915013627	olive:6
+President's Choice Ricotta & Spinach Stuffed Gnocchi	140	3.7	30.2	1.2	4.7	2.8	0.7	358	-		215		0060383088606	cup:143.3
 Stuffed Manzanilla Farcies	156	0.6	6.2	15.6	0		2.5	1375	-				0055823303005
 Bobo's Oat Bars Strawberry Stuff'd Oat Bites	378	5.4	70.3	10.8	27	2.7	8.1	122	-				0829262002740
 Green Olives Stuffed with Garlic	156	0.6	6.2	15.6	0	0	3.1	1438	-			1	0061308302579
-Cypressa Feta & Mizithra Stuffed Peppers	133	3.3	13.3	6.7	10	3.3	3.3	183	-		30		5000362000880
-Iceland Stuffed Chicken Breast	144	19.2	7.5	4.1		0.5	1	275	-		100		5010482402341
-Walmart Italian Stule Crusty Bread	240	6.7	50.7	2	2.7	2.7	0.4	613	-		75		0627735275116
-Western Family Sour Cream & Chive Stuffed Potatoes	134	2.8	18.3	5.6	1.4	1.4	3.2	324	-		142		0062639362560
+Cypressa Feta & Mizithra Stuffed Peppers	133	3.3	13.3	6.7	10	3.3	3.3	183	-		30		5000362000880	piece:15
+Iceland Stuffed Chicken Breast	144	19.2	7.5	4.1		0.5	1	275	-		100		5010482402341	g ovenbaked:1
+Walmart Italian Stule Crusty Bread	240	6.7	50.7	2	2.7	2.7	0.4	613	-		75		0627735275116	of bread:375
+Western Family Sour Cream & Chive Stuffed Potatoes	134	2.8	18.3	5.6	1.4	1.4	3.2	324	-		142		0062639362560	pomme de terre:142
 Parmesan stuffed breaded chicken breast	181	14.1	9.4	10.1	2		3	356	-				0060383024031
 Stuffed colossal olives	20	0.2	1	1.5	0	1	0.3	220	-				0628915013610
 Stuff’d bites	378	5.4	70.3	10.8	27	2.7	8.1	122	-				0829262002788
 ein gutes Stück Bayern Brambory	91	1.9	19.6	0.1	0.9	1.6	0	23	1		100		20242244
 Bab Alagha Blackberry stuffed cake	185	2.5	21	10				1440			40		1948202308052
 Sainsbury's Taste The Difference Sage onion and lemon stuffing	168	4.3	33.4	1.1	3.6	5.5		305	4	330	44		01735604
-Pip & Nut Almond Butter Stuffed Seed & Cinnamon Flapjack Bar	478	13.3	42.2	26.7	20	6.7	5.6	44	-		45		5060367183124
+Pip & Nut Almond Butter Stuffed Seed & Cinnamon Flapjack Bar	478	13.3	42.2	26.7	20	6.7	5.6	44	-		45		5060367183124	bar:45
 Stutz Packing Dried cranberries	334	0	82.1	0	72.9	6.1	0	0	3		33		0715001107237
 Stutz Packing Hazelnuts	643	14.3	17.9	60.7	3.6	7.1	5		1		28		0715001111722
-Stutz Packing Whole Shelled Roasted Almonds	600	20	20	53.3	3.3	10	3.3	0	1		30		0715001003935
+Stutz Packing Whole Shelled Roasted Almonds	600	20	20	53.3	3.3	10	3.3	0	1		30		0715001003935	cup:120
 Publix Seafood Stuffed Salmon with Broccoli	174	10	7.9	11.8	1.5	0.9	2.4	218	4	160b 160c 385 420 450 452 460	340		0041415472808
 Edeka Gut & Günstig Ananas Stücke	54	0	13	0	13	1	0	0	1				4311501660829
-DiGiorno Stuffed Crust Pizza	246	11.9	22.2	11.9	2.4	0.8	7.1	508	4	160a 160b 461	126		0071921206161
+DiGiorno Stuffed Crust Pizza	246	11.9	22.2	11.9	2.4	0.8	7.1	508	4	160a 160b 461	126		0071921206161	pizza:630
 Fueled by choice Uncured Pepperoni Pizza Stuffed Pockets	129	5.1	14.9	5.5	1.2	1.6	2	224	4	160c 460	255		0024426017114
 Members Mark Pimento Stuffed Manzanilla Olives	133	0	0	13.3	0	0	0	500	3	270 330	15		0193968345181
 Stouffer's Stuffed Peppers	73	3.2	9.1	2.7	2.7	0.9	1.1	341	4	150c 270 330 414	220		0013800100672
 Tesco Sage & onion stuffing mix	137	3.5	28.5	0.5	0.8	2.1	0.1	412	3	503	100		5000119002297
 Trader Joe's Lemon Stuffed Olives Chalkidiki Green Olives & Lemon Peel	156	0	6.2	15.6	0	0	0	1188	3	270 330	16		00791717
-Barber Foods Broccoli & Cheese Breaded Boneless Raw Stuffed Chicken Breasts	179	13.7	10.7	8.9	0.6	0.6	3	262	4		168		0031602000136
-Charms Fluffy Stuff Witches Brew Cotton Candy	383	0	100	0	100			0	4	129 133 330	60		0014200243389
-Charms Fluffy stuff	270	0	71	0	71	0	0		4	100 129 133	71		0014200003259
+Barber Foods Broccoli & Cheese Breaded Boneless Raw Stuffed Chicken Breasts	179	13.7	10.7	8.9	0.6	0.6	3	262	4		168		0031602000136	piece:168
+Charms Fluffy Stuff Witches Brew Cotton Candy	383	0	100	0	100			0	4	129 133 330	60		0014200243389	bag:60
+Charms Fluffy stuff	270	0	71	0	71	0	0		4	100 129 133	71		0014200003259	bag:71
 OREO STUF OF LEGENDS Chocolate Sandwich Cookies	483	3.4	72.4	24.1	41.4	0	8.6	310	4	129 133 322 500	29		0044000085315
 Sturdy Sauce	128	16	8	3.6	4	1.6	0.4	440	4	330	125		0860010171110
-Konex-Tiva Grape Leaves stuffed with rice	126	2.1	13.6	6.3	1.7	3	0.7	480	3	330	85		3800018506795
+Konex-Tiva Grape Leaves stuffed with rice	126	2.1	13.6	6.3	1.7	3	0.7	480	3	330	85		3800018506795	piece:28.3
 Reese's Giant Peanut Butter Cups (2 Stück à je 225 g)	533	10	58	29	53		11	300	4	307 319 322 330 471 476	100		0034000430093
-Trader Joe's Potato Gnocchi Stuffed with Tomato Sauce & Mozzarella	133	4.4	21.5	2.6	4.4	2.2	1.5	504	3	330	135		00629553
-1001 Delights Zucchini stuffed with rice, zucchini	45	1.8	6.4	1.4	1.8	1.8	0	218	3	330	110		20810573
+Trader Joe's Potato Gnocchi Stuffed with Tomato Sauce & Mozzarella	133	4.4	21.5	2.6	4.4	2.2	1.5	504	3	330	135		00629553	cup:135
+1001 Delights Zucchini stuffed with rice, zucchini	45	1.8	6.4	1.4	1.8	1.8	0	218	3	330	110		20810573	piece:110
 Nabisco Double Stuf Cookies Golden Oreo	517	3.5	72.4	24.1	41.4	0	6.9	276	4	322 500	29		0044000032838
-Stubb's Sweet Heat Legendary Bar-B-Q Sauce	143	0	34.3	0	28.6	1.3	0	688	4	330	35		0734756000099
-Nestlé Philly steak & cheese seasoned crust stuffed sandwiches	228	7.1	30.7	8.7	2.4	0.8	3.9	520	4	100 1100 150c 160b 202 270 322 327 330 340 363 415 471	127		0043695071078
-Specialty Select Brioche Stuffing Mix	393	10.7	71.4	5.4	14.3	3.6		1786	4	322 955	28		4061462679766
+Stubb's Sweet Heat Legendary Bar-B-Q Sauce	143	0	34.3	0	28.6	1.3	0	688	4	330	35		0734756000099	tbsp:17.5
+Nestlé Philly steak & cheese seasoned crust stuffed sandwiches	228	7.1	30.7	8.7	2.4	0.8	3.9	520	4	100 1100 150c 160b 202 270 322 327 330 340 363 415 471	127		0043695071078	sandwich:127
+Specialty Select Brioche Stuffing Mix	393	10.7	71.4	5.4	14.3	3.6		1786	4	322 955	28		4061462679766	carton:167.7
 Aldi Stuffing Mix, Cornbread Flavor	393	10.7	75	3.6	10.7	3.6	0	1321	4	160b 322 627 631	28		4099100109467
 Heinz Traditional sage stuffing mix boxes	393	10.7	75	3.6	7.1		0	1536	4	320 627 631			0043000285923
-Lindsay Spanish Manzanilla Olives Stuffed With Pimiento	167	0	0	16.7			3.3	1600	4	270 401 412	15		0053800298955
-Tyson Cordon Bleu Raw Stuffed Chicken Breast	193	15.7	10	10	0.7	0.7	3.6	493	4	160b 250 316 330 450 500	140		0023700060273
-Waitrose Greek Halkidiki Garlic & Jalapeño Double Stuffed Olives	177	1.3	1.4	18	0.5	2.1	2.3	1424	3	260 270 330 509	75		5000169671924
-Barber Foods - Aldi Raw Stuffed Chicken Breast - Crème Brie	214	14.3	15.5	10.1	3.6	0.6	4.2	351	-		168		0031602000150
+Lindsay Spanish Manzanilla Olives Stuffed With Pimiento	167	0	0	16.7			3.3	1600	4	270 401 412	15		0053800298955	olive:3
+Tyson Cordon Bleu Raw Stuffed Chicken Breast	193	15.7	10	10	0.7	0.7	3.6	493	4	160b 250 316 330 450 500	140		0023700060273	piece:140
+Waitrose Greek Halkidiki Garlic & Jalapeño Double Stuffed Olives	177	1.3	1.4	18	0.5	2.1	2.3	1424	3	260 270 330 509	75		5000169671924	pot:150
+Barber Foods - Aldi Raw Stuffed Chicken Breast - Crème Brie	214	14.3	15.5	10.1	3.6	0.6	4.2	351	-		168		0031602000150	piece:168
 Ein gutes Stück Heimat Bio Kartoffelpüree	355	7.5	76	0.5	0		0.1		-				20750374
 Jimmy Dean Stuffed Hash Browns Meat Lovers	283	8.5	21.7	17	1.9	0.9	6.6	670	4	100 150c 160b 160c 200 235 250 316 331 363 401 415 450 460 461 471 500 627 631	106		0077900192821
 Marks & Spencer Sage and onion stuffing mix	241	3.9	27	12.4	2.8	2.5	8.3	444	1		79		00948104
-Musco Family Olive Specialties martini with vermouth pimento-stuffed	133	0	6.7	13.3	0		0	1400	3	330	15		0072999199034
+Musco Family Olive Specialties martini with vermouth pimento-stuffed	133	0	6.7	13.3	0		0	1400	3	330	15		0072999199034	olive:7.5
 Old El Paso Stand n stuff soft taco dinner kit	247	5.2	41.6	6.5	2.6	2.6	3.2	1091	4	202 282 297 330 422 471 500 541	77		0046000431659
-Oreo The Most Stuf	518	2.4	69.4	25.9	50.6	1.2	10.6	212	4	322 500	85		0044000060107
+Oreo The Most Stuf	518	2.4	69.4	25.9	50.6	1.2	10.6	212	4	322 500	85		0044000060107	cookie:21.2
 Park Street Deli Broccoli Stuffed Chicken	136	19.3	2.9	5	0.7	0.7	2.5	407	4	415	140		4099100031034
 Stur Fruit punch water flavor ounce	0	0	1	0	0		0	0	4		2	1	0853471004127
-DiGiorno Three Meat Cheese Stuffed Crust Pizza	254	11.5	20.9	12.9	2.2	1.4	6.5	604	4	160a 160c 250 310 320 321 330 428 450 461	139		0071921743741
-Pearls Jalapeño Hand-Stuffed Queen Olives	150	0	5	15	0		0	2200	3	260 270 330	20		0072999257031
-Live G Free Gluten-Free Turkey Flavored Stuffing Mix	429	7.1	75	10.7	10.7	1.8	0	1250	-		28		4061462637933
-Mezzetta Jalapeño Stuffed Olives	105	0	10.5	10.5	0	0	0	1474	3	222 270	10		0073214006168
-Signature Manzanilla olives stuffed with pimientos	179	0	0	17.9	0	0	3.6	1600	4	270 401 412	14		0021130006229
-Cravn Chocolate Sandwich Cookies Double Stuffed With Vanilla Crème	483	3.5	72.4	20.7	48.3	3.5	8.6	310	4	322 341 500	29		0036800475878
+DiGiorno Three Meat Cheese Stuffed Crust Pizza	254	11.5	20.9	12.9	2.2	1.4	6.5	604	4	160a 160c 250 310 320 321 330 428 450 461	139		0071921743741	pizza:695
+Pearls Jalapeño Hand-Stuffed Queen Olives	150	0	5	15	0		0	2200	3	260 270 330	20		0072999257031	olive:10
+Live G Free Gluten-Free Turkey Flavored Stuffing Mix	429	7.1	75	10.7	10.7	1.8	0	1250	-		28		4061462637933	cup:84.1
+Mezzetta Jalapeño Stuffed Olives	105	0	10.5	10.5	0	0	0	1474	3	222 270	10		0073214006168	olive:9.5
+Signature Manzanilla olives stuffed with pimientos	179	0	0	17.9	0	0	3.6	1600	4	270 401 412	14		0021130006229	olive:3.5
+Cravn Chocolate Sandwich Cookies Double Stuffed With Vanilla Crème	483	3.5	72.4	20.7	48.3	3.5	8.6	310	4	322 341 500	29		0036800475878	cookie:14.5
 Dynamic Design Studios Tea	42	0	10.6	0	10.2		0	4230	4	330	237	1	0743234000285
-Georgia's Stuffed Baby Bella Mushrooms Artichoke, Spinach & Cheese Blend	111	7.8	3.3	7.8	2.2	1.1	5	178	4	202 235 460	90		0070475657146
+Georgia's Stuffed Baby Bella Mushrooms Artichoke, Spinach & Cheese Blend	111	7.8	3.3	7.8	2.2	1.1	5	178	4	202 235 460	90		0070475657146	cap:30
 Kinders Homestyle Stuffing Mix	429	8.6	62.9	17.1	2.9	2.9	0	1629	4		35		0755795500197
-Kooshy Stuffing	357	10.7	71.4	0	7.1	3.6	0	1571			28		0850021145101
+Kooshy Stuffing	357	10.7	71.4	0	7.1	3.6	0	1571			28		0850021145101	box:167.7
 Kraft Stuffing Mix	393	10.7	71.4	8.9	7.1	3.6	0	1607	4	320 321 621 627			0043000285886
 Specially Selected (Aldi) Garlic stuffed olives	143	0	3.6	14.3	0	0	3.6	1714	-				4099100254471
 Flipz Flip Stuffed Chocolate Peanut Butter Filled Pretzels	455	9.1	60.6	24.2	33.3	3	9.1	394	-				0810219031524
 Iceland Stuffed Crust Absolute Banger Pizza	263	11.1	26.5	12.2	3.6	1.4		1377	-				5010482892685
 Sainsbury's Takeaway stuffed crust four cheese pizza	264	11.8	32.5	9.3	2.9	1.2	5.5	436	-		223		00313889
-Trader Joe's Breaded Turkey-less Stuffed Roast with Gravy	244	21.1	17.9	9.8	3.2	2.4	1.6	488	-		123		00616218
-Trader Joe's Colossal Olives: Hand Stuffed With Garlic	158	0	10.5	10.5	0	10.5	0	1579	-		10		01610000
-Trattoria Alfredo By Lidl Cheese Stuffed Crust Pizza	257	10.7	28.6	10.7	2.9	1.4	5.7	529	-		140		4056489589105
+Trader Joe's Breaded Turkey-less Stuffed Roast with Gravy	244	21.1	17.9	9.8	3.2	2.4	1.6	488	-		123		00616218	roast:741
+Trader Joe's Colossal Olives: Hand Stuffed With Garlic	158	0	10.5	10.5	0	10.5	0	1579	-		10		01610000	olive:9.5
+Trattoria Alfredo By Lidl Cheese Stuffed Crust Pizza	257	10.7	28.6	10.7	2.9	1.4	5.7	529	-		140		4056489589105	pizza:875
 Chefs Cupboard Cornbread Stuffing	395	11.6	76.7	3.5	4.7	2.3		1116	-		43		4061461443740
 Blue Cheese Stuffed Olive	150	0	0	15	0	0	0	1700	-				4099100192742
-Bosco Sticks Breadsticks Stuffed with Mozzarella Cheese	255	12.8	36.2	7.4	4.3	2.1	3.2	553	-		47		0031400096867
+Bosco Sticks Breadsticks Stuffed with Mozzarella Cheese	255	12.8	36.2	7.4	4.3	2.1	3.2	553	-		47		0031400096867	breadstick:47
 Chicken Stuffing	393	14.3	75	3.6	7.1	3.6	0	1732	-				0854702007078
 H-E-B Ode to olives stuffed manzanilla	179	0	0	17.9	0		3.6	1500	-				0041220948673
 Stuffing mix	393	14.3	75	3.6	7.1	3.6	0	1393	-				0079851000026
@@ -201,11 +201,11 @@ Pip & Nut Apple & Cinnamon Peanut Butter Stuffed Oat Bar	467	12.9	44	25	20	6.7	6
 Pip & Nut Apple & Cinnamon Peanut Butter Stuffed Oat Bars	466	13	44	25	20	6.7	6	52	3		48		5060367181991
 The Gut Stuff Peanut Butter High Fibre Fruit & Nut Bar	350	8	36.4	12.5	32.8	29.7	1.9	96	4		35		5060771270090
 This Isn't Roast Chicken And Stuffing	201	14.2	5.2	13.5	0.3	5.1	3.9	393	4	1400 160a 162 407 415 425 461 516	100		5060678710774
-TESCO finest Roast Chicken Breast with Pork, Sage & Onion Stuffing	149	24.4	2.1	4.6	0.6	0.9	1.5	252	4	150a 392 450	30		5059697766282
+TESCO finest Roast Chicken Breast with Pork, Sage & Onion Stuffing	149	24.4	2.1	4.6	0.6	0.9	1.5	252	4	150a 392 450	30		5059697766282	slice:30
 Leon Takeaway Stuffed Stuffed Load Chica Gluten-Fale In	257	17	13.8	14.1	1.7	3.1	2.2	1	4		115		5060699971215
 Tesco Halkidiki Olives Stuffed With Garlic	164	1.3	0.3	16.8	0.3	3	2.5	1320	-				10009567
 Double Stuf Gluten Free Oreo	483	3.5	72.4	24.1	44.8	3.5	6.9	293	4	322 415 500	29		0044000067816
-Chicago Town Takeaway Stuffed Crust Loaded Pepperoni with Tomato Sauce Filled Crust	263	9.9	33	9.7	2	1.9	5	393	4	160a 250 300 301 392 412 472d	645		5019312896435
+Chicago Town Takeaway Stuffed Crust Loaded Pepperoni with Tomato Sauce Filled Crust	263	9.9	33	9.7	2	1.9	5	393	4	160a 250 300 301 392 412 472d	645		5019312896435	pizza:645
 The Gut Stuff Sea Salt & Caramel High Fibre Fruit & Nut Bar	327	7.2	33.7	12.1	31.2	27.5	2	140	4		35		5060771270441
 Old El Paso Stand and Stuff Tortilla Boats	312	8.5	52.5	6.9	1.8	2.7	0.9	160	4	341 422 471 500	47		0046000474298
 Stur Liquid Water Enhancer	0	0	1	0	0		0	0	4		2	1	0853471004028
@@ -214,13 +214,13 @@ Trader Joe's Quinoa stuffed dolmas	150	2.5	15	8.8	1.2		1.2	550	3	330			00617536
 Freeway Stuffed mushrooms	1	0	0	0	0		0	20	3	250		1	20044091
 Stutz Manufacturing Pistachios In-Shell	536	21.4	28.6	46.4	7.1	10.7	5.4	232	3				0715001100900
 Aldi Pimento Stuffed Spanish Manzanilla Olives	179	0	0	17.9	0	0	3.6	1500	4	202 270 401 412	14		4099100091380
-Chef's Cupboard Hawaiian Stuffing Mix Sage & Onion	393	10.7	71.4	5.4	17.9	3.6	1.8	1000	4	160b 322 627 631 955	28		4099100129335
-H-E-B Jumbo stuffed shells	167	10.3	22.4	3.2	0.6	1.9	1.6	429	4	410 415	156		0041220771110
-Aldi Carlos Takeaway Stuffed Crust Cheese Feast Pizza	282	10.6	35.4	10.3	3	2.9	5.6	379	4	160b 330 461	140		4088600296418
-Barber foods Raw Stuffed Chicken Breasts With Rib Meat	179	16.7	10.7	7.7	0.6	0.6	2.7	321	4	250 316 330 401 471 500	168		0073461000049
+Chef's Cupboard Hawaiian Stuffing Mix Sage & Onion	393	10.7	71.4	5.4	17.9	3.6	1.8	1000	4	160b 322 627 631 955	28		4099100129335	box dry:167.7
+H-E-B Jumbo stuffed shells	167	10.3	22.4	3.2	0.6	1.9	1.6	429	4	410 415	156		0041220771110	piece:78
+Aldi Carlos Takeaway Stuffed Crust Cheese Feast Pizza	282	10.6	35.4	10.3	3	2.9	5.6	379	4	160b 330 461	140		4088600296418	pizza:560
+Barber foods Raw Stuffed Chicken Breasts With Rib Meat	179	16.7	10.7	7.7	0.6	0.6	2.7	321	4	250 316 330 401 471 500	168		0073461000049	piece:168
 Cheese Stuff Crust Pizza Red Baron	264	11.6	27.1	12.4	3.9	1.6	7	543	4	160b 461	129		0072180501332
-Fine Food Dittmann Greek Stuffed Peperoncini Duo	147	5.9	5.9	11.8	3.5	2.9	8.8	912	4	211 224 330 509	34		0854137008176
-Gillian's, home-style stuffing	321	0	50	7.1	0	0	0	679	4	415	14		0763775329119
+Fine Food Dittmann Greek Stuffed Peperoncini Duo	147	5.9	5.9	11.8	3.5	2.9	8.8	912	4	211 224 330 509	34		0854137008176	stuffed pepper:17
+Gillian's, home-style stuffing	321	0	50	7.1	0	0	0	679	4	415	14		0763775329119	cup:28
 Good & Gather Stuffed Mini Rigatoni In A Marinara Sauce	128	4.8	19.8	3.1	4	1.8	1.1	282	4	330 407 460	227		0085239182444
 Great value Stuffed pimento jumbo queen olives	154	0	0	15.4	0	0	0	1385	3	270 330	13		0078742366692
 Jeden Tag Ananas-Stücke	68	0.5	15	0.5	15		0.1	4	-				4306188409335
@@ -236,52 +236,52 @@ Specially Selected White Cheddar Cheese Stuffed Olives	133	0	0	16.7	0	0	0	1733	4
 Trader Joe's Stuffed Peppers	94	4.7	9.4	4.2	2.8	1.4	1.6	277	3		213		00828215
 Tyson Breaded Broccoli & Cheese Raw Stuffed Chicken Breast with Rib Meat	171	12.9	10.7	8.6	0.7	0.7	2.9	393	4	160b 330 450 500	140		0023700061058
 Whole Foods Market Cornbread Stufffing Mix	400	10	75	7.5	0	5	0	1200	4				0099482465322
-Barber Foods Cordon Bleu Raw Stuffed Chicken Breasts	190	16.1	9.5	9.5	0.6	0.6	3	321	4	250 316 330 471	168		0031602000129
-Bell's, traditional stuffing	357	10.7	75	3.6	7.1	3.6	0	1893	4	300 341 450 500 627 631	28		0013900500518
-Bobo's Peanut Butter & Jelly Stuff'd Oat Bites	405	5.4	70.3	13.5	29.7	5.4	6.8	135	4	330 415 422 440	37		0829262004386
-Caesar's Pasta Specialties Stuffed Shells With Ricotta In Herb Marinara Sauce	113	3.9	14.8	3.9	2.3	1	1.9	296	4	415	312		0078411121058
+Barber Foods Cordon Bleu Raw Stuffed Chicken Breasts	190	16.1	9.5	9.5	0.6	0.6	3	321	4	250 316 330 471	168		0031602000129	piece:168
+Bell's, traditional stuffing	357	10.7	75	3.6	7.1	3.6	0	1893	4	300 341 450 500 627 631	28		0013900500518	cup:84.8
+Bobo's Peanut Butter & Jelly Stuff'd Oat Bites	405	5.4	70.3	13.5	29.7	5.4	6.8	135	4	330 415 422 440	37		0829262004386	oat bite:37
+Caesar's Pasta Specialties Stuffed Shells With Ricotta In Herb Marinara Sauce	113	3.9	14.8	3.9	2.3	1	1.9	296	4	415	312		0078411121058	tray:312
 Dynamic Design Studios Raspberry Joe Tea	46	0	11.4	0	11		0	4	4	330	237	1	0743234000315
-Ingles Markets Stuffed Pretzel Nuggets, Peanut Butter	500	16.7	53.3	23.3	6.7	6.7	5	1167	3	500 503	30		0086854061749
-Meijer Stuffed Manzanilla Thrown Olives With Minced Pimiento	167	0	0	16.7	0	0	16.7	1670	4	270 401 412	15		0041250947448
+Ingles Markets Stuffed Pretzel Nuggets, Peanut Butter	500	16.7	53.3	23.3	6.7	6.7	5	1167	3	500 503	30		0086854061749	pretzel:3
+Meijer Stuffed Manzanilla Thrown Olives With Minced Pimiento	167	0	0	16.7	0	0	16.7	1670	4	270 401 412	15		0041250947448	olive:3
 Mt. Olive Kosher Dill Sandwich Stuffers	50	0	12.6	0	0		0	3280	4	102 211 433	28		0009300000635
 Old El Paso Taco Dinner KIT Stand 'n STUFF	300	4	42	12	2	4	5	1060	4	330	50		0046000287362
-Pepperidge Farm Herb seasoned stuffing	379	6.9	75.9	3.4	6.9	2.3	0	1414	4	282 322	43		0014100074809
-Realgood Stuffed chicken with creamy spinach & artichoke	155	15.5	1.4	10.6		0.7	5.6	606	3	330 334	142		0858324006648
-Realgood stuffed chicken with uncured ham & cheddar cheese	176	19.7	0.7	11.3	0	0	6.3	690	3	330 334	142		0858324006679
-Signature Kitchens Manzanilla Olives Stuffed With Pimiento	167	0	6.7	16.7			0	1600	4	270 401 412	15		0021130006519
-Signature Stuffing Mix	393	14.3	75	3.6	7.1	3.6	0	1393	4	322 327 330 552 627 631	28		0021130501847
-Stubb's Beef Marinade	88	0	17.6	0	5.9		0	2412	4	330 338 412 415	16		0734756002017
-Stubb's Hickory bourbon legendary bar-b-q sauce, hickory bourbon	132	0	29.4	0	23.5		0	812	4	412 415	34		0734756000082
-Stuffers Signature classics creamed chipped beef	104	6.4	6.4	5.6	2.4	0	1.6	447	4	250 316 319 320 321 330	125		0013800100184
-Tres Latin Foods Stuffed corn tortillas with seasoned chicken, mozzarella cheese &	211	8.4	23.9	9.2		2.8	2.1	289	4	460	142		0854430002413
-Barber foods Breaded Stuffed Chicken Breasts With Rib Meat	179	12.5	11.9	8.9	1.2	0.6	3	274	4	100 160c	168		0073461905665
+Pepperidge Farm Herb seasoned stuffing	379	6.9	75.9	3.4	6.9	2.3	0	1414	4	282 322	43		0014100074809	cup:57.3
+Realgood Stuffed chicken with creamy spinach & artichoke	155	15.5	1.4	10.6		0.7	5.6	606	3	330 334	142		0858324006648	piece:142
+Realgood stuffed chicken with uncured ham & cheddar cheese	176	19.7	0.7	11.3	0	0	6.3	690	3	330 334	142		0858324006679	piece:142
+Signature Kitchens Manzanilla Olives Stuffed With Pimiento	167	0	6.7	16.7			0	1600	4	270 401 412	15		0021130006519	olive:3
+Signature Stuffing Mix	393	14.3	75	3.6	7.1	3.6	0	1393	4	322 327 330 552 627 631	28		0021130501847	package:167.7
+Stubb's Beef Marinade	88	0	17.6	0	5.9		0	2412	4	330 338 412 415	16		0734756002017	tbsp:16
+Stubb's Hickory bourbon legendary bar-b-q sauce, hickory bourbon	132	0	29.4	0	23.5		0	812	4	412 415	34		0734756000082	tbsp:17
+Stuffers Signature classics creamed chipped beef	104	6.4	6.4	5.6	2.4	0	1.6	447	4	250 316 319 320 321 330	125		0013800100184	cup:250
+Tres Latin Foods Stuffed corn tortillas with seasoned chicken, mozzarella cheese &	211	8.4	23.9	9.2		2.8	2.1	289	4	460	142		0854430002413	pupusa:71
+Barber foods Breaded Stuffed Chicken Breasts With Rib Meat	179	12.5	11.9	8.9	1.2	0.6	3	274	4	100 160c	168		0073461905665	piece:168
 Cypressa Stuffed vine leaves	158	2.1	14.9	10	1.1	2.1	1.7	480	3	330			5000362112903
 Farm Rich Loaded Potato Skins Stuffed With Cheddar Cheese & Bacon	308	12.1	27.5	15.4	1.1	4.4	7.7	558	4	160b 250 262 316	91		0041322356475
-Good & Gather Stuffed Mini Rigatoni in a Butter Parmesan Sauce	152	5.1	18.7	6.1	3	1	3	318	4	1104 407 415 460	198		0196761497231
+Good & Gather Stuffed Mini Rigatoni in a Butter Parmesan Sauce	152	5.1	18.7	6.1	3	1	3	318	4	1104 407 415 460	198		0196761497231	bowl:198
 Great Value Stuffed Shells	119	6.2	13.2	4.4	2.6	0.9	2.2	352	4	330	227		0078742249230
-Great Value Stuffing mix	393	10.7	75	3.6	7.1	3.6	0	1393	4	282 322 621 627 631	28		0078742122892
+Great Value Stuffing mix	393	10.7	75	3.6	7.1	3.6	0	1393	4	282 322 621 627 631	28		0078742122892	box:167.7
 Mt. Olive Pickle Sandwich Stuffers	88	0	21.2	0	21.2	0.3	0	600	4	102 211 636	28		0009300000673
-Old El Paso Gluten free stand and stuff bold ranch flavored shells	484	6.5	54.8	25.8		3.2	11.3	548	4	296 330 621 627 631	31		0046000458182
+Old El Paso Gluten free stand and stuff bold ranch flavored shells	484	6.5	54.8	25.8		3.2	11.3	548	4	296 330 621 627 631	31		0046000458182	shell:15.5
 Smart Ones Homestyle Turkey Breast With Stuffing	44	3.4	5.5	0.9	0.8	0.6	0.6	0	4	415 460	255		0025800019410
-Stouffer's Stuffed Pepper	64	3.5	7.8	2.8	2.5	0.7	1.1	266	4	150c 330 414	283		0013800100665
-Stubb's Chicken Marinade Citrus & Onion	62	0	12.5	0	12.5	0	0	1334	4	296 338 412 415	16		0734756002024
-Stubb's Hatch Chile Cookin' Sauce Kit	50	1.7	11.7	0	6.7			1500	4	338 412 415	60		0734756004042
-Bobo's Strawberry Lemonade Stuff'd Oat Bites	378	5.4	67.6	10.8	27	5.4	6.8	108	4	330 415 422 440	37		0829262005765
+Stouffer's Stuffed Pepper	64	3.5	7.8	2.8	2.5	0.7	1.1	266	4	150c 330 414	283		0013800100665	package:283
+Stubb's Chicken Marinade Citrus & Onion	62	0	12.5	0	12.5	0	0	1334	4	296 338 412 415	16		0734756002024	tbsp:16
+Stubb's Hatch Chile Cookin' Sauce Kit	50	1.7	11.7	0	6.7			1500	4	338 412 415	60		0734756004042	cup:240
+Bobo's Strawberry Lemonade Stuff'd Oat Bites	378	5.4	67.6	10.8	27	5.4	6.8	108	4	330 415 422 440	37		0829262005765	oat bite:37
 Nabisco Oreos, Double Stuf	483	3.5	72.4	24.1	44.8	0	6.9	310	4	322 341 500	29		0044000028541
 B&G Spanish Style Stuffed Queen Olives	143	0	7.1	14.3				2071	4	270 401 412	15		0031500001907
 Chef’s Cupboard Gluten Free Stuffing Mix	196	2.1	21.6	11.3	2.1	1	5.2	402	4	415	97		4061462637957
 Goya Stuffed Olives	179	0	7.1	14.3	0	0	0	1571	4	270 330 401 621	14		0041331014922
 Hot Pockets Snack Breaks Cheesy Stuffed Pretzel with Bacon	248	8	32.7	9.7	3.5	0.9	5.3	584	4	100 160b 160c 250 262 270 316 322 330 401 415 500	113		0043695673425
-M&S Food Roast Chicken & Stuffing Sandwich	224	13.3	27.7	6.1	2	2.4	1.2	332	4	160c 270 300 471 472e 481	210		00380034
+M&S Food Roast Chicken & Stuffing Sandwich	224	13.3	27.7	6.1	2	2.4	1.2	332	4	160c 270 300 471 472e 481	210		00380034	sandwich:210
 Matlaw's New England Style Stuffed Clams	162	8.4	15.5	7	1.4	0	0	549	4		71		0041625615033
-Matlaw's New England Style Stuffed Scallops	186	7.1	15.7	10	1.4	1.4	1.4	571	4	129 282 452 481 517	70		0041625920069
+Matlaw's New England Style Stuffed Scallops	186	7.1	15.7	10	1.4	1.4	1.4	571	4	129 282 452 481 517	70		0041625920069	scallop:70
 Signature Kitchens Queen Olives Stuffed With Pimiento	107	0	7.1	7.1	0	0	0	1597	4	270 401 412	15		0021130006243
 Spartan Pimiento Stuffed Spanish Manzanilla Olives	167	0	6.7	16.7	0.6	2.5	0	1600	4	270 401 412	15		0011213014128
-Specially Selected Brioche Stuffing Mix Herb	393	10.7	71.4	5.4	14.3	3.6	0	1107	-		28		4061462679681
-Tuscan Garden Stuffed Manzanilla Olives With Pimiento	179	0	0	17.9	0	0	3.6	1643	4	270 401 412	14		4061463018908
-Whole Foods Stuffed Ravioli Burrata, Mozzarella, And Calabrian Chili	343	8.6	42.9	15	7.1	2.1	6.4	586	4	500	140		0099482537623
+Specially Selected Brioche Stuffing Mix Herb	393	10.7	71.4	5.4	14.3	3.6	0	1107	-		28		4061462679681	carton:167.7
+Tuscan Garden Stuffed Manzanilla Olives With Pimiento	179	0	0	17.9	0	0	3.6	1643	4	270 401 412	14		4061463018908	olive:3.5
+Whole Foods Stuffed Ravioli Burrata, Mozzarella, And Calabrian Chili	343	8.6	42.9	15	7.1	2.1	6.4	586	4	500	140		0099482537623	piece:11.7
 Chef's Cupboard Stuffing Mix Chicken Flavor	393	10.7	71.4	3.6	10.7	3.6	0	1357	4	322 627			4099100109535
-Feel Good Foods Cream Cheese Stuffed Mini Bagels Everything	286	5.4	32.1	16.1	5.4	1.8	8	554	4	410 412	56		0899039002860
+Feel Good Foods Cream Cheese Stuffed Mini Bagels Everything	286	5.4	32.1	16.1	5.4	1.8	8	554	4	410 412	56		0899039002860	bagel:56
 G L Mezzetta Greek-Style Feta Cheese Stuffed Olives	100	0	0	10	0	0	0	1700	4	200 223 270 401 412 415	10		0073214006342
 Mt. Olive Sandwich stuffers	71	0	17.9	0	17.9			607	4	102 211 636	28		0009300001977
 Pepperidge Farm Classic corn bread stuffing	110	3	22	1	1	1	0	320	4	322			0014100050711
@@ -290,166 +290,166 @@ Specially Selected Feta Cheese Stuffed Olives	133	0	0	16.7	0	0	0	1733	4	200 211 
 Specially Selected Turkey and stuffing crips	489	8.5	52.1	26.2	1.8	5.7	2.4	400	4				4088600427973
 Stuffing Mix Chicken Flavor	393	14.3	75	3.6	7.1	3.6	0	1393	4	100 322 330 627 631			4099100161892
 Tesco Chicken, Bacon & Stuffing	447	27.1	50.3	14.3	3.8	4.2	3.2	649	4	250 300 451 471 472e	100		03234785
-Trader Joe's Thanksgiving Stuffing Seasoned Kettle Chips	500	7.1	64.3	21.4	3.6	3.6	3.6	482	4	330	28		00552882
+Trader Joe's Thanksgiving Stuffing Seasoned Kettle Chips	500	7.1	64.3	21.4	3.6	3.6	3.6	482	4	330	28		00552882	chip:1.8
 Trader Joe's Turkey sausage stuffing fried rice	179	4.5	25	7.1	1.3	0.6	1	327	4	1400 270 306 415			00718103
-Trader Joe’s Thanksgiving Stuffing Seasoned Popcorn	467	10	56.7	30	6.7	13.3	1.7	967	4	330	30		00771009
-365 Whole Foods Market Organic stuffing mix with chicken flavor	393	14.3	67.9	7.1	3.6	3.6		1290	4		28		0099482424930
-Always Save Pimiento Stuffed Manzanilla Olives	167	0	0	16.7	0		3.3	1600	4	270 401 412	15		0070038584469
-Barber Foods Raw stuffed chicken breasts	193	15.7	10	10	0.7	0	3.6	493	4	250 316 330 401 450 500	140		0073461976030
-Bosco Sticks Breadstick Stuffed with Mozzarella Cheese	271	13.9	31.4	10.5	1.2	2.3	4.7	402	4	160a 202 270 460 471 920	86		0721931000166
+Trader Joe’s Thanksgiving Stuffing Seasoned Popcorn	467	10	56.7	30	6.7	13.3	1.7	967	4	330	30		00771009	cup:12
+365 Whole Foods Market Organic stuffing mix with chicken flavor	393	14.3	67.9	7.1	3.6	3.6		1290	4		28		0099482424930	cup:84.1
+Always Save Pimiento Stuffed Manzanilla Olives	167	0	0	16.7	0		3.3	1600	4	270 401 412	15		0070038584469	olive:2.5
+Barber Foods Raw stuffed chicken breasts	193	15.7	10	10	0.7	0	3.6	493	4	250 316 330 401 450 500	140		0073461976030	piece:140
+Bosco Sticks Breadstick Stuffed with Mozzarella Cheese	271	13.9	31.4	10.5	1.2	2.3	4.7	402	4	160a 202 270 460 471 920	86		0721931000166	bread stick:86
 Chicago Town Takeaway Medium Stuffed Crust Cheese Pizza	256	9.8	33	8.9	2.1	1.9	5.2	376	-		240		5019312897142
-Cole's Mozzarella Stuffed Garlic Breadsticks	292	10.8	35.4	10.8	1.5	0	4.6	0	4	160b 460	65		0071052000652
+Cole's Mozzarella Stuffed Garlic Breadsticks	292	10.8	35.4	10.8	1.5	0	4.6	0	4	160b 460	65		0071052000652	stick:65
 Cortas Stuffed Grape Leaves	170	2	19	9	2	3	1	400	-		100		0735143002825
-DiGiorno Four Cheese Stuffed Crust Pizza	261	12	27.8	11.6	3.3	1.2	6.2	490	4	160b 296 425 461 472e	241		0071921016685
-DiGiorno Three Meat Stuffed Crust Pizza	269	11.9	26.2	13.1	3.1	1.1	6.2	550	4	160b 250 296 320 321 330 425 450 461 472e	260		0071921016661
-Dynamic Design Studios Half & Half Lemonade Tea	42	0	10.6	0	10.1			0	4	330	567		0743234000414
+DiGiorno Four Cheese Stuffed Crust Pizza	261	12	27.8	11.6	3.3	1.2	6.2	490	4	160b 296 425 461 472e	241		0071921016685	pizza:241
+DiGiorno Three Meat Stuffed Crust Pizza	269	11.9	26.2	13.1	3.1	1.1	6.2	550	4	160b 250 296 320 321 330 425 450 461 472e	260		0071921016661	pizza:260
+Dynamic Design Studios Half & Half Lemonade Tea	42	0	10.6	0	10.1			0	4	330	567		0743234000414	bottle:567
 Dynamic Design Studios Low Sugar Green Tea	12	0	3	0	3		0	0	3	330	240	1	0743234001602
 Dynamic Design Studios Peach Half & Half	40	0	10	0	9.6		0	0	4		240	1	0743234001589
-Early California Pimiento stuffed queen olives	156	0	6.2	15.6	0		3.1	2062	4	224 270 330 401 412	16		0705814246070
-Food Lion Stuffed Manzanilla Spanish Olives With Minced Pimientos	179	0	3.6	17.9	0	0	3.6	2071	4	270 330 401 412	14		0035826043702
-Goodie Girl Double stuffed chocolate creme	500	0	73.3	23.3	60	0	10	133	4	322 415 500 503	30		0850010010281
+Early California Pimiento stuffed queen olives	156	0	6.2	15.6	0		3.1	2062	4	224 270 330 401 412	16		0705814246070	olive:8
+Food Lion Stuffed Manzanilla Spanish Olives With Minced Pimientos	179	0	3.6	17.9	0	0	3.6	2071	4	270 330 401 412	14		0035826043702	olive:3.5
+Goodie Girl Double stuffed chocolate creme	500	0	73.3	23.3	60	0	10	133	4	322 415 500 503	30		0850010010281	cookie:15
 Goya Pupusas (Stuffed Corn Tortillas), Cheese	248	16.2	23.8	10.5	0	1.1	0	152	3		90		0041331092142
 Great Value Stuffed Jalapeño Green Olives	154	0	0	15.4	0	0	3.9	1380	3	270 330	13		0078742366685
-Great Value Stuffed Queen Olives with Minced Pimento	143	0	7.1	14.3	0	0	0	1643	4	270 401 412	14		0078742369761
-Herr's Stubb's sticky sweet bar b q flavored cheese curls	536	3.6	53.6	35.7	7.1		10.7	1071	4	102 110 270 330 621	28		0072600073821
-Jeff's Garden Garlic Stuffed Olives	105	0	10.5	10.5	0	0	0	1474	3	270	10		0073214007486
-Kellogg's Super Stuff Pop Tarts	371	3.2	74.2	6.5	37.1	1.6	2.4	290	4	322 330 422 428 466 500	62		0038000303586
-Kitchen & Love 85% Cocoa Extra Dark Chocolate Covered Almond Stuffed Dates	385	4.6	69.2	15.4	46.2	4.6	7.7	10	4	322	13		0728119515016
-Lindsay Green Olives Stuffed with Garlic	167	0	6.7	16.7	0	6.7	3.3		3		15		0053800631035
-Mama Cozzi's Cheese Stuffed Crust Pepperoni Pizza	255	9.9	28.4	11.3	2.8	1.4	5	567	4	160c 250 300 320 321 330 412 415 450 461 471 500 541 920	141		4099100002195
-Match Olives Stuffed With Feta Cheese In Oil	200	0	13.3	20	0	6.7	0	1200	4	330	15		0631723200400
+Great Value Stuffed Queen Olives with Minced Pimento	143	0	7.1	14.3	0	0	0	1643	4	270 401 412	14		0078742369761	olive:7
+Herr's Stubb's sticky sweet bar b q flavored cheese curls	536	3.6	53.6	35.7	7.1		10.7	1071	4	102 110 270 330 621	28		0072600073821	curl:1.9
+Jeff's Garden Garlic Stuffed Olives	105	0	10.5	10.5	0	0	0	1474	3	270	10		0073214007486	olive:9.5
+Kellogg's Super Stuff Pop Tarts	371	3.2	74.2	6.5	37.1	1.6	2.4	290	4	322 330 422 428 466 500	62		0038000303586	pastry:62
+Kitchen & Love 85% Cocoa Extra Dark Chocolate Covered Almond Stuffed Dates	385	4.6	69.2	15.4	46.2	4.6	7.7	10	4	322	13		0728119515016	piece:13
+Lindsay Green Olives Stuffed with Garlic	167	0	6.7	16.7	0	6.7	3.3		3		15		0053800631035	olive:7.5
+Mama Cozzi's Cheese Stuffed Crust Pepperoni Pizza	255	9.9	28.4	11.3	2.8	1.4	5	567	4	160c 250 300 320 321 330 412 415 450 461 471 500 541 920	141		4099100002195	pizza:844.3
+Match Olives Stuffed With Feta Cheese In Oil	200	0	13.3	20	0	6.7	0	1200	4	330	15		0631723200400	ollve:7.5
 Mt. Olive Mt olive simply pickles kosher dill sandwich stuffers	0	0	0	0	0	0	0	929	4	433	28		0009300005296
-Musco Family Olive Pimiento Stuffed Queen Olives	156	0	6.2	12.5	0	0	3.1	2062	4	270 401 412	16		0072999244031
-Musco Family Pearls Specialties Garlic Hand Stuffed Queen Olives	150	0	5	15	5	0	0	2200	3	224 270 330	20		0072999258038
+Musco Family Olive Pimiento Stuffed Queen Olives	156	0	6.2	12.5	0	0	3.1	2062	4	270 401 412	16		0072999244031	olive:8
+Musco Family Pearls Specialties Garlic Hand Stuffed Queen Olives	150	0	5	15	5	0	0	2200	3	224 270 330	20		0072999258038	olive:10
 Old El Paso White Corn with a Hint of Lime Stand 'n Stuff Taco Shells	490	6.5	54.8	25.8	3.2	6.5	11.3	581	4	330 621	31		0046000101514
-Pearls Pimiento Stuffed Queen Olives	156	0	6.2	15.6	0		3.1	2062	4	224 270 330 401 412	16		0072999246035
+Pearls Pimiento Stuffed Queen Olives	156	0	6.2	15.6	0		3.1	2062	4	224 270 330 401 412	16		0072999246035	olive:8
 Pepperidge Farm Seasoned Cubed Croutons- Stuffing	360	12	72	4	8	4	0	1440	4	322	25		0014100095071
 Quorn Veggie Turkey & Stuffing	128	16	8.9	2.3	3.6	4			-		100		5019503048520
-Simply Delicious Peanut Butter & Jelly Stuff'd Bites	405	5.4	70.3	13.5	29.7	5.4	6.8	135	4	270 322 415	37		0829262000357
-Stouffer's Roast turkey breast medallions & stuffing in a homestyle gravy with	88	5.3	11.3	2.4	1.3	0.9	1.1	263	4	100 150c 160b 270 322 325 330 331 340 407 414	453		0013800133083
-Stubb's Reduced sugar simply sweet legendary bar-b-q sauce	106	0	24.2	0	15.2	0.9	0	909	4		32		0734756010760
+Simply Delicious Peanut Butter & Jelly Stuff'd Bites	405	5.4	70.3	13.5	29.7	5.4	6.8	135	4	270 322 415	37		0829262000357	bar:37
+Stouffer's Roast turkey breast medallions & stuffing in a homestyle gravy with	88	5.3	11.3	2.4	1.3	0.9	1.1	263	4	100 150c 160b 270 322 325 330 331 340 407 414	453		0013800133083	package:453
+Stubb's Reduced sugar simply sweet legendary bar-b-q sauce	106	0	24.2	0	15.2	0.9	0	909	4		32		0734756010760	tbsp:16
 Stubborn Soda Classic Root Beer	42	0	11	0	11	0	0		4	150c 211 330 338 385			0012000184345
 Stumptown Original Nitro Cold Brew	5	0.3	1	0	0	0	0	2	1		305	1	0855186006205
-Tgi Fridays Cream cheese frozen stuffed jalapenos poppers	220	4	21	13	1	1.3	6	0	4	211 260 410	96		0046704039106
-That's Smart! Pimento stuffed Spanish Manzanilla olives	167	0	6.7	16.7	0		3.3	2200	4	270 401 412	15		0193476000930
+Tgi Fridays Cream cheese frozen stuffed jalapenos poppers	220	4	21	13	1	1.3	6	0	4	211 260 410	96		0046704039106	piece:32
+That's Smart! Pimento stuffed Spanish Manzanilla olives	167	0	6.7	16.7	0		3.3	2200	4	270 401 412	15		0193476000930	olive:2.1
 Tillamook Stumptown Cold Brew Coffee	93	9.3	10	2	8	0	1.3	27	4	270 412	150		0072830403283
-2 Broccoli & Cheddar Cheese Stuffed Chicken, 2 Broccoli & Cheddar	225	18.3	3.5	14.8	0.7	1.4	6.3	444	3	330 334	142		0858324006655
-Airheads candy bars variety stocking stuffers	387	0	90.3	3.2	54.8		3.2	49	4	102 110 129 133 330	31		0073390071011
-Bobo's Apple Pie Stuff'd Bites	378	5.4	67.6	10.8	27	5.4	8.1	135	4	270 322 415	37		0829262000340
+2 Broccoli & Cheddar Cheese Stuffed Chicken, 2 Broccoli & Cheddar	225	18.3	3.5	14.8	0.7	1.4	6.3	444	3	330 334	142		0858324006655	piece:142
+Airheads candy bars variety stocking stuffers	387	0	90.3	3.2	54.8		3.2	49	4	102 110 129 133 330	31		0073390071011	bar:15.5
+Bobo's Apple Pie Stuff'd Bites	378	5.4	67.6	10.8	27	5.4	8.1	135	4	270 322 415	37		0829262000340	bar:37
 Bobo's Wild Berry Stuff'd Oat Bites	378	5.4	67.6	10.8	27	2.7	6.8	108	4	330 415 422 440	37		0829262006229
 Charms Fluffy Stuff Cotton Candy Pops - 48 Lollipops / Box	365	0	36	35	6		3.1	1520	4	100 129 171			01408221
-DiGiorno Pepperoni Stuffed Crust Pizza	254	15	28	16	3	2	8	730	4	160a 160c 250 320 321 461	126		0071921925802
-Great Value Stuffed green olives	100	0	0	10	0	0	0	1800	3	330	15		0078742233161
-Koch Foods Of Mississippi Oven Cravers, Breaded Chicken Stuffed With Broccoli & Cheese	155	14.8	14.8	3.5	2.1	0.7	1.4	430	4	200 270 415 450 471 500	142		0045421455121
-Mark's Good Stuff Salsa	36	0	7.1	0	3.6	3.6	0	643	4	330 415	28		0657978500263
-Market Pantry Pimiento stuffed green olives	167	0	0	16.7	0		3.3	2200	4	202 270 401 412	15		0085239060063
+DiGiorno Pepperoni Stuffed Crust Pizza	254	15	28	16	3	2	8	730	4	160a 160c 250 320 321 461	126		0071921925802	pizza:630
+Great Value Stuffed green olives	100	0	0	10	0	0	0	1800	3	330	15		0078742233161	olive:7.5
+Koch Foods Of Mississippi Oven Cravers, Breaded Chicken Stuffed With Broccoli & Cheese	155	14.8	14.8	3.5	2.1	0.7	1.4	430	4	200 270 415 450 471 500	142		0045421455121	piece:142
+Mark's Good Stuff Salsa	36	0	7.1	0	3.6	3.6	0	643	4	330 415	28		0657978500263	thsp:14
+Market Pantry Pimiento stuffed green olives	167	0	0	16.7	0		3.3	2200	4	202 270 401 412	15		0085239060063	olive:3
 Mccormick Stubb's, liquid smoke, hickory	34	0	7.6	0	4.1			824	4	150a	5	1	0734756002086
-Oroweat Herb Seasoned cubed stuffing	375	12.5	70.8	4.2	4.2	4.2	0	1524	4	322	24		0073410956335
-Pearls Pimiento Stuffed Spanish Green Olives Olives To Go!	179	0	0	17.9	0		3.6	1500	4	270 401 412	14		0072999805539
+Oroweat Herb Seasoned cubed stuffing	375	12.5	70.8	4.2	4.2	4.2	0	1524	4	322	24		0073410956335	cup:36
+Pearls Pimiento Stuffed Spanish Green Olives Olives To Go!	179	0	0	17.9	0		3.6	1500	4	270 401 412	14		0072999805539	olive:4.7
 Tom Sturgis Stiks Pretzels	393	7.1	82.1	5.4	3.6	3.6	0	893	3		28		0070104152028
 Trader Joe's Gluten Free Stuffing Mix	179	2.1	22.1	9.5	3.2	0.8	3.7	411	-		95		00822664
-Walmart Cheese Stuffed Crust Pizza	252	11	24.4	11	2.4	0.8	6.3	543	-		127		0194346080489
-Aleia's Gluten Free Foods Savory Stuffing Mix	429	7.1	78.6	7.1	7.1	0	0	1071	4	412	19		0855930001609
-Arnold Seasoned cubed stuffing	417	12.5	75	4.2	4.2	4.2	0	1458	4	322	24		0073410312001
-Barber Foods Breaded Raw Stuffed Chicken Breasts with Rib Meat Scallop & Lobster	186	14.3	12.9	8.6	0.7	0.7	1.4	500	4	160a 211 222 322 330 450 471 500 503	140		0073461285026
-Barber Foods Kiev filled with garlic butter & parsley breaded raw stuffed chicken	236	13.6	9.3	15.7	0.7	0	7.1	364	4	160b 330 450 500	140		0073461021099
-Brookshire Grocery Stuffed Manzanilla Olives	167	0	6.7	16.7			0	1600	4	270 401 412	15		0092825108719
-Brownberry Herb seasoned cubed stuffing	375	12.5	70.8	4.2	4.2	4.2	0	1500	4	322	24		0073410016787
-Cento Spanish Stuffed Queen Olives	167	0	6.7	13.3	0	0	3.3	2400	4	330 401 412	15		0070796600043
-Cowrind Studios Paleopro, Paleo Greens Powder	356	33.3	44.4	11.1	0	22.2	0	89	1		9		0713757914611
+Walmart Cheese Stuffed Crust Pizza	252	11	24.4	11	2.4	0.8	6.3	543	-		127		0194346080489	pizza:635
+Aleia's Gluten Free Foods Savory Stuffing Mix	429	7.1	78.6	7.1	7.1	0	0	1071	4	412	19		0855930001609	cup:76
+Arnold Seasoned cubed stuffing	417	12.5	75	4.2	4.2	4.2	0	1458	4	322	24		0073410312001	cup:36
+Barber Foods Breaded Raw Stuffed Chicken Breasts with Rib Meat Scallop & Lobster	186	14.3	12.9	8.6	0.7	0.7	1.4	500	4	160a 211 222 322 330 450 471 500 503	140		0073461285026	piece:140
+Barber Foods Kiev filled with garlic butter & parsley breaded raw stuffed chicken	236	13.6	9.3	15.7	0.7	0	7.1	364	4	160b 330 450 500	140		0073461021099	piece:140
+Brookshire Grocery Stuffed Manzanilla Olives	167	0	6.7	16.7			0	1600	4	270 401 412	15		0092825108719	olive:3
+Brownberry Herb seasoned cubed stuffing	375	12.5	70.8	4.2	4.2	4.2	0	1500	4	322	24		0073410016787	cup:36
+Cento Spanish Stuffed Queen Olives	167	0	6.7	13.3	0	0	3.3	2400	4	330 401 412	15		0070796600043	olive:7.5
+Cowrind Studios Paleopro, Paleo Greens Powder	356	33.3	44.4	11.1	0	22.2	0	89	1		9		0713757914611	scoop:9
 Cowrind Studios Papa Steve's, No Junk Raw Protein Bars, Apple, Cinnamon, Pecan	395	19.4	43.5	16.1	6.5	12.9	0.8	105	1		62		0713757791212
-Dennymike's 'Cue Stuff Dennymike's, Savory Seafood Seasoning	0	0	0	0				12500	4				0183543000987
-Divina Dolmas Stuffed Grape Leaves	133	1.7	16.7	6.7	1.7	1.7	0.8	583	3	330	60		0631723006002
-Divina Olives Stuffed With Blue Cheese In Brine	200	0	6.7	16.7	0	0	6.7	1333	4	330 410 415	15		0631723200455
-Divina, red kardoula peppers stuffed with feta cheese	400	5	5	40	0	0	10	475	3	330	20		0631723206204
+Dennymike's 'Cue Stuff Dennymike's, Savory Seafood Seasoning	0	0	0	0				12500	4				0183543000987	tsp:3.2
+Divina Dolmas Stuffed Grape Leaves	133	1.7	16.7	6.7	1.7	1.7	0.8	583	3	330	60		0631723006002	piece:30
+Divina Olives Stuffed With Blue Cheese In Brine	200	0	6.7	16.7	0	0	6.7	1333	4	330 410 415	15		0631723200455	olive:7.5
+Divina, red kardoula peppers stuffed with feta cheese	400	5	5	40	0	0	10	475	3	330	20		0631723206204	pepper:20
 Dynamic Design Studios Joe Chips, Sweet Potato Kettle Cooked Chips	536	3.6	57.1	35.7	14.3	3.6	5.4	250	3		28		0743234001763
-G L Mezzetta Mezzetta, napa valley bistro garlic stuffed olives	100	0	10	10	0	0	0	1400	3	270 330	10		0073214005888
+G L Mezzetta Mezzetta, napa valley bistro garlic stuffed olives	100	0	10	10	0	0	0	1400	3	270 330	10		0073214005888	olives:10
 Gardein, savory stuffed turk'y with gravy	187	15.3	14	8	0.7	2	0.7	393	4	322 336 500	150		0842234000926
 Gartner Studios Charm City Cakes, Duff Goldman, Camouflage Premium Cake Mix	395	4.7	79.1	7	41.9	2.3	2.3	651	4	102 127 129 133 202 211 330 415	43		0634680651247
 Giuliano, martini pimento stuffed olives	133	0	6.7	10			0	2067	4	202 270 401 412	15		0076479646124
-Goya Manzanilla spanish olives stuffed with minced pimientos	179	0	0	17.9			3.6	1500	4	270 401 412	14		0041331013314
+Goya Manzanilla spanish olives stuffed with minced pimientos	179	0	0	17.9			3.6	1500	4	270 401 412	14		0041331013314	olive:3.5
 J&J Snackfoods Mozzarella stuffed soft pretzel sticks, mozzarella	250	13.5	34.6	7.7	0	1.9	3.9	596	4	110 129 133 160b 200 322 330 460	52		0073321072421
-Melting Pot Peloponnese, Dolmas Stuffed Grape Leaves With Raisins & Pine Nuts	118	2.4	16.5	5.3	1.2	1.2	0.6	482	3	330	85		0037279080068
-Musco Family Olive Reduced sodium pimento stuffed manzanilla olives	179	0	0	17.9	0	0	3.6	500	4	270 401 412	14		0072999249036
-Nash Finch Sliced Manzanilla Stuffed Spanish Olives With Pimiento	167	0	6.7	16.7			0	1600	4	270 401 412	15		0070253283277
-SE Grocers Manzanilla stuffed olives	133	0	6.7	13.3	0	0	0	1667	4	270 330 401 412	15		0038259123584
-Sardo Stuffed olives	167	0	6.7	16.7	0	0	2	1467	3	202 270	15		0055823085802
+Melting Pot Peloponnese, Dolmas Stuffed Grape Leaves With Raisins & Pine Nuts	118	2.4	16.5	5.3	1.2	1.2	0.6	482	3	330	85		0037279080068	piece:28.3
+Musco Family Olive Reduced sodium pimento stuffed manzanilla olives	179	0	0	17.9	0	0	3.6	500	4	270 401 412	14		0072999249036	olive:3.5
+Nash Finch Sliced Manzanilla Stuffed Spanish Olives With Pimiento	167	0	6.7	16.7			0	1600	4	270 401 412	15		0070253283277	tbsp:7.5
+SE Grocers Manzanilla stuffed olives	133	0	6.7	13.3	0	0	0	1667	4	270 330 401 412	15		0038259123584	olive:3
+Sardo Stuffed olives	167	0	6.7	16.7	0	0	2	1467	3	202 270	15		0055823085802	olive:5
 Schwebel's Toasted Stuffing Cubes	281	7	49.1	5.3	5.3	1.8	0	404	3	200 282 516 517	57		0071319002290
-Seviroli Foods Stuffed Shells	202	9.2	26.9	5.9	1.7	1.7	3.8	353	3		119		0074847400002
-Southern Grove Whole Roasted Almond Stuffed Dates	444	8.3	66.7	16.7	33.3	5.6	8.3	28	-		36		4069365250556
-Stubb's Liquid smoke	0	0	0	0	0	0	0	800	4	150c	5	1	0734756002093
+Seviroli Foods Stuffed Shells	202	9.2	26.9	5.9	1.7	1.7	3.8	353	3		119		0074847400002	shell:59.5
+Southern Grove Whole Roasted Almond Stuffed Dates	444	8.3	66.7	16.7	33.3	5.6	8.3	28	-		36		4069365250556	piece:12
+Stubb's Liquid smoke	0	0	0	0	0	0	0	800	4	150c	5	1	0734756002093	tsp:5
 Stuffing on the side, chicken flavored stuffing mix	393	10.7	75	3.6	7.1	0	0	1393	4	150 282 322 330 428 552 627 631	28		0051933657243
-Stumptown Coffee Roasters Cold brew coffee with milk	46	0.8	5.8	2.1	5.8	0.4	1.2	10	4	407	240	1	0180626000735
+Stumptown Coffee Roasters Cold brew coffee with milk	46	0.8	5.8	2.1	5.8	0.4	1.2	10	4	407	240	1	0180626000735	cup:240
 Stutz Packing Dried Pitted Plums	250	2.5	65	0	37.5	7.5	0	0	-		40		12428090
 Tres Latin Foods Gluten free stuffed corn tortillas with spinach and mozzarella cheese	225	9.9	21.1	11.3	1.4	2.8	4.2	183	4	460	71		0854430002369
 Wellsley Farms Spanish manzanilla olives stuffed with minced pimientos	179	0	0	17.9	0		3.6	1500	4	330 401 412	14		0888670019801
 Winco foods, turkey stuffing mix	393	10.7	75	3.6	7.1	0	0	1393	4	150 282 322 327 330 552 627 631	28		0070552705036
 Zatarain's, jumbo stuffed olives	133	0	6.7	13.3			0	1933	4	202 270 401 412	15		0071429040816
-Barber Foods Raw stuffed chicken breast Broccoli and cheese	190	13.7	9.5	10.7	1.2	1.2	3.6	310	4	160b 160c 200 270 341 500	160		0073461000346
+Barber Foods Raw stuffed chicken breast Broccoli and cheese	190	13.7	9.5	10.7	1.2	1.2	3.6	310	4	160b 160c 200 270 341 500	160		0073461000346	piece:160
 Casa Mamita Stuffed Nachos- Queso	329	8.5	36.6	17.1	1.2	1.2	5.5	537	4	450			4099100266146
-Glutino Super stuffed cookies	486	0	77.1	20	54.3	0	8.6	229	4	322 415 500	35		0678523070468
+Glutino Super stuffed cookies	486	0	77.1	20	54.3	0	8.6	229	4	322 415 500	35		0678523070468	cookie:11.7
 Specially Selected Jalapeño Stuffed Olives	150	0	0	15	0	0	0	1600	-				4099100192759
 Stove top stuffing mix turkey twin	393	10.7	75	3.6	10.7	3.6	0	1321	4	150c 320 321 627 631			0043000034187
 Stuffed Manzanilla Spanish Olives	133	0	6.7	13.3	0	0	0	1800	-				0041268137473
 Trader Joe's Cornbread stuffing with roasted apples and cranberries	160	3	21	8	5	1	2	490	-				00718899
 Aldi Stuffed atlantic salmin	212	15	7.1	14.2	1.8	0	2.2	265	-				4099100061857
 Bacon Wrapped Stuffed Jalapenos	313	17.4	4.3	24.3	1.7	0.9	10.4	1043	4	250 316 410 412	115		0850010279350
-Bobo's bites Peanut Butter & Jelly Stuff'd Bites	405	5.4	64.9	13.5	24.3	2.7		108	4	330 422	37		0829262000388
+Bobo's bites Peanut Butter & Jelly Stuff'd Bites	405	5.4	64.9	13.5	24.3	2.7		108	4	330 422	37		0829262000388	bar:37
 Chef's Cupboard Hawaiian Stuffing Mix	393	10.7	71.4	5.4	17.9	3.6	1.8	1071	-				4099100129328
 Chef's Cupboard Stuffing Mix Cornbread Flavor	393	10.7	75	3.6	7.1	3.6	0	1607	-				4099100161878
 Co Op Stuffed Crust Cheese Pizza	251	12	33	7.6	1.9	1.5	4.6	374	-		100		5000129394764
-Fluffy Stuff	399	0	100	0	100		0	0	4	100 129 133	60		0014200243402
-Garlic stuffed queen olives	150	0	5	15	5	0	0	2200	3	270 330	20		0085239057377
+Fluffy Stuff	399	0	100	0	100		0	0	4	100 129 133	60		0014200243402	bag:60
+Garlic stuffed queen olives	150	0	5	15	5	0	0	2200	3	270 330	20		0085239057377	olive:10
 Great Value Stuffed Garlic Green Olives	154	0	0	15.4	0	0	0	1385		270 330			0078742347172
 H-E-B Jalapeno Popper Stuffed Mushrooms	132	5.3	6.6	9.2	2.6	0	5.9		-		76		0197870147024
-Hillshire Farm Stuffed Croissants Ham & Cheese	301	13.3	25.7	15.9	5.3	1.8	8.8	673	-		113		0044500003178
+Hillshire Farm Stuffed Croissants Ham & Cheese	301	13.3	25.7	15.9	5.3	1.8	8.8	673	-		113		0044500003178	croissant:113
 Lidl Stuffing Mix	393	14.3	71.4	3.6	7.1	3.6	0	1536	-				4056489212348
-Mamma Emma Gnocchi stuffed with Gorgonzola	157	5.7	27.1	3.2	3.6	1.9	2.1	407	-		175		0858914003170
+Mamma Emma Gnocchi stuffed with Gorgonzola	157	5.7	27.1	3.2	3.6	1.9	2.1	407	-		175		0858914003170	cup:175
 Ocean Pier Bacon Wrapped & Cheese Stuffed JALAPEÑOS	188	7.1	3.5	15.3	1.2		7.5	612	-				0772358030915
-Oreo Mega Stuf	500	2.8	69.4	25	47.2	0	9.7	250	4	322 500	36		0044000073527
+Oreo Mega Stuf	500	2.8	69.4	25	47.2	0	9.7	250	4	322 500	36		0044000073527	cookie:18
 Specially Selected Brioche Stuffing Mix	393	10.7	71.4	5.4	14.3	3.6	1.8	1750	4	322 955			4099100343175
 Specially Selected Garlic Stuffed Olives	100	0	0	10	0		0	1800	-				4099100192766
-Specially Selected Pimento Stuffed Olives	150	0	0	15				2300	4	202 270 401 412	10		4099100135541
-Specially Selected Stuffed Sweet Picante Peppers	187	3	11.3	14.3	9.3	2.3	7.7	610	4	202 211 260 270 330 509	30		4061463488817
-Stubborn Soda Agave Vanilla Cream Soda	44	0	11.2	0	11.2			19	4	150c 211 330 331 338	340		0012000184406
-Stuffed Manzanilla Olives	133	0	6.7	13.3	0		0	2000	4	270 330 401 412	15		0688267099632
-Tesco’s Roast chicken breast with pork, sage & onion stuffing	149	24.4	2.1	4.6	0.6	0.9	1.5	252	-		30		5057967370450
+Specially Selected Pimento Stuffed Olives	150	0	0	15				2300	4	202 270 401 412	10		4099100135541	olive:10
+Specially Selected Stuffed Sweet Picante Peppers	187	3	11.3	14.3	9.3	2.3	7.7	610	4	202 211 260 270 330 509	30		4061463488817	peppers drained:15
+Stubborn Soda Agave Vanilla Cream Soda	44	0	11.2	0	11.2			19	4	150c 211 330 331 338	340		0012000184406	can:340.2
+Stuffed Manzanilla Olives	133	0	6.7	13.3	0		0	2000	4	270 330 401 412	15		0688267099632	olive:3
+Tesco’s Roast chicken breast with pork, sage & onion stuffing	149	24.4	2.1	4.6	0.6	0.9	1.5	252	-		30		5057967370450	slice:30
 Trader Joe's Blue cheese stuffed chalkidiki okives	167	0	0	16.7	0	0	6.7	867	-				00580892
-Breaded Raw Stuffed Chicken Breasts With Rib Meat	236	14.3	9.3	15.7	0.7	0	7.1	457	4	160b 330 450 500	140		0073461976078
+Breaded Raw Stuffed Chicken Breasts With Rib Meat	236	14.3	9.3	15.7	0.7	0	7.1	457	4	160b 330 450 500	140		0073461976078	piece:140
 Metro Ananas Stücke	51	0.6	11.6	0	10.9		0	0	-		100		4337182221869
-Signature Select Pepperoni and four cheese stuffed calzone, pepperoni & cheese	301	12.4	27.4	15.9	2.7	0.9	6.2	726	4	160c 250 320 321 330	113		0021130113644
-Bacon wrapped stuffed chicken breast	94	8.9	0.5	5.6	0	0	2.8	455	3	200 202 235 250 316	213		0855503006000
-Chad & Barney’s Sturdy Sauce	128	16	7.2	3.6	4	1.6	0.4	0	4	330	125		0860010171127
-Chicken flavored stuffing mix, chicken	393	14.3	75	3.6	7.1	3.6	0	1393	4		28		0041318240009
-Cornbread stuffing mix, cornbread	393	10.7	75	3.6	7.1	3.6	0	1429	4	160b 322	28		0070038301424
-Dolmas stuffed grape leaves	133	1.7	16.7	6.7	1.7	1.7	0.8	583	3	330	60		0631723006507
+Signature Select Pepperoni and four cheese stuffed calzone, pepperoni & cheese	301	12.4	27.4	15.9	2.7	0.9	6.2	726	4	160c 250 320 321 330	113		0021130113644	calzone:226
+Bacon wrapped stuffed chicken breast	94	8.9	0.5	5.6	0	0	2.8	455	3	200 202 235 250 316	213		0855503006000	pieces:426
+Chad & Barney’s Sturdy Sauce	128	16	7.2	3.6	4	1.6	0.4	0	4	330	125		0860010171127	cup:250
+Chicken flavored stuffing mix, chicken	393	14.3	75	3.6	7.1	3.6	0	1393	4		28		0041318240009	package:167.7
+Cornbread stuffing mix, cornbread	393	10.7	75	3.6	7.1	3.6	0	1429	4	160b 322	28		0070038301424	package:167.7
+Dolmas stuffed grape leaves	133	1.7	16.7	6.7	1.7	1.7	0.8	583	3	330	60		0631723006507	piece:30
 Gartner Studios Charm City Cakes, Duff Goldman, Holiday Swirls Premium Sugar Cookie	400	4	76	10	40	0	2	244	4		25		0634680158586
-Great Value Cheese Stuffed Crust Supreme Pizza	252	10.8	22.3	12.2	2.2	1.4	5.8	568	-		139		0194346080472
+Great Value Cheese Stuffed Crust Supreme Pizza	252	10.8	22.3	12.2	2.2	1.4	5.8	568	-		139		0194346080472	pizza:695
 Greek stuffed olives	500	0	0	57.1	0	7.1	7.1	607	4	270 330 401 415	14		0072368274232
-Homestyle stuffing filled with a traditional bread stuffing blended	193	14.3	10.7	10	0.7	0.7	1.8	407	4	160b 270 306 330 500	140		0073461930131
-Jimmy dean, stuffed hash browns bacon & veggies	226	9.4	23.6	10.4	1.9	1.9	4.7	679	4	100 150c 160b 200 235 250 316 331 401 415 460 461 471 500 627 631	106		0077900192838
-Mama Cozzi’s Stuffed Crust Chicken Bacon & Ranch Pizza	243	10.7	25	11.4	2.9	0.7	5.7	536	-		140		4061461727956
-Manzanilla olives, stuffed with pimiento	179	0	0	17.9			3.6	2214	4	202 270 401 412	14		0011110827326
-Old el paso stand n stuff bold taco dnr kt nacho chs	333	3.7	44.4	14.8	3.7	3.7	6.5	1074	4	110 129 211 270 330 412 621 627 631	54		0046000453965
-Oreo Thins Double Stud	500	0	73.1	23.1	46.2	0	7.7	0	4	322 500	26		0044000078058
+Homestyle stuffing filled with a traditional bread stuffing blended	193	14.3	10.7	10	0.7	0.7	1.8	407	4	160b 270 306 330 500	140		0073461930131	piece:140
+Jimmy dean, stuffed hash browns bacon & veggies	226	9.4	23.6	10.4	1.9	1.9	4.7	679	4	100 150c 160b 200 235 250 316 331 401 415 460 461 471 500 627 631	106		0077900192838	piece:106
+Mama Cozzi’s Stuffed Crust Chicken Bacon & Ranch Pizza	243	10.7	25	11.4	2.9	0.7	5.7	536	-		140		4061461727956	pizza:1261.3
+Manzanilla olives, stuffed with pimiento	179	0	0	17.9			3.6	2214	4	202 270 401 412	14		0011110827326	olive:3.5
+Old el paso stand n stuff bold taco dnr kt nacho chs	333	3.7	44.4	14.8	3.7	3.7	6.5	1074	4	110 129 211 270 330 412 621 627 631	54		0046000453965	shell:27
+Oreo Thins Double Stud	500	0	73.1	23.1	46.2	0	7.7	0	4	322 500	26		0044000078058	cookie:8.7
 Pepperidge farm stuffing	378	13.5	70.3	4	5.4	5.4	0	1405	4	322	37		0014100042778
-Pimiento stuffed spanish olives manzanilla	167	0	0	16.7			3.3	1600	4	270 401 412	15		0073651117748
-Select spanish olives stuffed with minced smoked salmon	214	0	7.1	21.4	0	0	7.1	1357	4	270 330 401 621	14		0041331014892
-Stuffed peppers with beef & rice in sauce	97	4.8	8.5	4.2	0.6	1.2	1.5	497	4	621 631	165		0094922451248
-Stuffed queen spanish olives with minced pimientos	143	0	7.1	14.3	0	0	0	2214	4	270 330 401 412	14		0035826043696
-Unseasoned stuffing cubes	286	10.7	50	3.6	3.6	0	0	536	4	282 322 472e	28		0688267032639
-Woodstock Organic Garlic Stuffed Olives	133	0	0	13.3			0	1400		330	15		0042563019044
-Bagelista Stuffed Bagel Minis Cream Cheese Filled Everything Seasoned	297	7.8	35.2	8.6	4.7	0.8	3.9	352	-		128		0860013633783
-Giorgio Stuffed Baby Bella Mushrooms Everything Seasoned	111	6.7	7.8	6.7	2.2	2.2	3.9	278	-		90		0070475657412
+Pimiento stuffed spanish olives manzanilla	167	0	0	16.7			3.3	1600	4	270 401 412	15		0073651117748	olive:3
+Select spanish olives stuffed with minced smoked salmon	214	0	7.1	21.4	0	0	7.1	1357	4	270 330 401 621	14		0041331014892	olive:3.5
+Stuffed peppers with beef & rice in sauce	97	4.8	8.5	4.2	0.6	1.2	1.5	497	4	621 631	165		0094922451248	cup:220
+Stuffed queen spanish olives with minced pimientos	143	0	7.1	14.3	0	0	0	2214	4	270 330 401 412	14		0035826043696	olive:7
+Unseasoned stuffing cubes	286	10.7	50	3.6	3.6	0	0	536	4	282 322 472e	28		0688267032639	cup:37.3
+Woodstock Organic Garlic Stuffed Olives	133	0	0	13.3			0	1400		330	15		0042563019044	olive:5
+Bagelista Stuffed Bagel Minis Cream Cheese Filled Everything Seasoned	297	7.8	35.2	8.6	4.7	0.8	3.9	352	-		128		0860013633783	piece:42.7
+Giorgio Stuffed Baby Bella Mushrooms Everything Seasoned	111	6.7	7.8	6.7	2.2	2.2	3.9	278	-		90		0070475657412	cap:30
 Grape leaves stuffed eith rice in brine and oil	191	2.9	17.1	12.9	1.4		1.8	470					0821522461236
-Itsu Greens And Tofu Stuffed Pancakes	132	6.5	20	2	1.5	3.2	0.3	393	-		70		5060960660312
+Itsu Greens And Tofu Stuffed Pancakes	132	6.5	20	2	1.5	3.2	0.3	393	-		70		5060960660312	pancake:70
 Stuffed Grape Leaves	118	1.8	13.6	6.4	1.8	1.8	0.5	336		330			0810014610931
 Stumptown Horchata	52	0.9	6.8	1.8	4.3		0.2		4	340 341 414 418			0855186006892
 Ahold enriched stuffing bread	260	8	48	3	4	2	0	460	-				0070821000077
-Appetites Stuffed Jalapeños	275	3.8	27.5	16.2	2.5	1.2	5.6	863	-		80		4061459088229
+Appetites Stuffed Jalapeños	275	3.8	27.5	16.2	2.5	1.2	5.6	863	-		80		4061459088229	piece:26.7
 Bobo's Oat Bars Bobo's Nut Butter Stuff'D Oat Bars-Coconut Almond Butter Filled	437	8.5	57.7	22.5	18.3	7	9.9	211	-				0829262000975
 Bobo's Oat Bars Bobo’s Stuffd Peanut Butter Chocolate Chip Oat Bars	451	9.9	59.2	22.5	22.5	5.6	9.9	134	-		71		0829262000951
-Breakfast Best Mini Stuffed Pancakes Chocolate Hazelnut	324	8.8	38.2	13.2	23.5	0	2.9	368	-		34		4061464611481
+Breakfast Best Mini Stuffed Pancakes Chocolate Hazelnut	324	8.8	38.2	13.2	23.5	0	2.9	368	-		34		4061464611481	filled pancake:34
 By Sainsbury's Ricotta stuffed cherry peppers	147	3.8	15.8	7.1	13.2		4.4	348	-				00359405
 Cheddar cheese stuffed jalapenos	237	6.6	27.6	11.8	1.3	0	3.9	1039	-				0041190411726
 Chef Select Imam Bayildi - Stuffed eggplant recipe	74	1.3	10	1.1	4.1	2.7	0.9		-				4335619097049
@@ -460,9 +460,9 @@ Goya Stuffed Queen Spanish Olives with Minced Pimientos	156	0	6.2	12.5	0	0	3.1	1
 Great Value Broccoli & Cheese Stuffed Breaded Chicken Cutlettes	197	11.3	12	14.8	2.8	1.4	4.2	373	-		142		0627735012759
 Honeybaked cornbread stuffing	240	4	24	15	5	1	6	460	-				0857117007404
 Keogh's roast turkey and secret stuffing potato crisps	536	7.1	53.6	28.6	3.6	3.6	3.6	1339	-				0850804008067
-Kirkland Signature Stuffed Bell Peppers W/ Ground Beef And Rice	132	9.8	8.7	6	2.3	0.8	2.6	306	-		265		0242940817427
-Kroger Manzanilla Olives Stuffed with Pimiento	133	0	0	13.3				13333	-		15		0011110115867
-Old El Paso Stuffed Nachos Beef & Cheese	247	7.1	34.1	8.2	3.5	1.2	2.9	706	-		85		0046000137384
+Kirkland Signature Stuffed Bell Peppers W/ Ground Beef And Rice	132	9.8	8.7	6	2.3	0.8	2.6	306	-		265		0242940817427	stuffed pepper:265
+Kroger Manzanilla Olives Stuffed with Pimiento	133	0	0	13.3				13333	-		15		0011110115867	olive:3
+Old El Paso Stuffed Nachos Beef & Cheese	247	7.1	34.1	8.2	3.5	1.2	2.9	706	-		85		0046000137384	nacho:12.1
 Palirria Dolmas - Stuffed Grape Leaves with Rice	145	1.8	18.2	6.4	1.8	1.8	1.8	482	-				0639759000117
 Priano Stuffed shells	155	7.7	25.4	2.1	0	1.4	1.1	232	-				4099100048919
 Ricotta stuffed shells	221	10	22.9	10	5.7	0.7	5.7	350	-				0076239424122
@@ -471,34 +471,34 @@ Sprouts Farmers Market Gluten Free Stuffing Rosemary & Sage	393	3.6	60.7	16.1	3.
 Star Organic green olives stuffed with red pepper	133	0	0	13.3			1.3	1133	-				0073210019452
 Star Pimiento stuffed green olives	156	0	6.2	12.5	0	0	3.1	2375	-				0073210037388
 Stubb's BBQ Spice Rub	0	0	0	0	0	0	0	10000	-				0734756010562
-Stubb’s Pork Coating Mix	333	11.1	66.7	0	11.1		0	5111	-		9		0734756011132
+Stubb’s Pork Coating Mix	333	11.1	66.7	0	11.1		0	5111	-		9		0734756011132	tbsp:9
 Stubb’s sticky sweet barbq cheese curls	536	3.6	53.6	35.7	7.1	0	10.7	1143	4	621			0072600081635
-Stumptown Coffee Roasters Cold Brew Delight	5	0	0.5	0				2	-		222		0840121650933
-The Good Stuff Cinnamon Coffee Booster	40	3.2	1.6	2.4	1.6	1.6	2.4	105	-		62		0850042877074
+Stumptown Coffee Roasters Cold Brew Delight	5	0	0.5	0				2	-		222		0840121650933	can:222
+The Good Stuff Cinnamon Coffee Booster	40	3.2	1.6	2.4	1.6	1.6	2.4	105	-		62		0850042877074	stick:62
 Trader Joe's Cornbread stuffing mix	120	4	20	2	2	0	0	420	-		29		00116862
 Tuscan Garden Spanish Manzanilla Olives pimento stuffed	179	0	0	17.9	0	0	3.6	1643	-				4099100091397
-Tuscan Garden Stuffed Manzanilla Olives	179	0	0	17.9	0	0	3.6	1500	-		14		4061462951787
-Breakfast Best STUFFED WAFFLES Chicken Sausage, Egg, & Reduced Fat Cheddar in a	295	14.3	30.5	13.3	11.4	1	5.7	629	-		105		4061461281496
-Costco Stuffed Bell Peppers	113	7.5	9.1	4.9	3	0.8	2.3	291	-		265		0242940817373
-Galil Stuffed grape leaves nongmo	122	2.2	15.6	5.2	3.7	3	0.7	422	-		135		0794711002025
+Tuscan Garden Stuffed Manzanilla Olives	179	0	0	17.9	0	0	3.6	1500	-		14		4061462951787	olive:3.5
+Breakfast Best STUFFED WAFFLES Chicken Sausage, Egg, & Reduced Fat Cheddar in a	295	14.3	30.5	13.3	11.4	1	5.7	629	-		105		4061461281496	waffle:105
+Costco Stuffed Bell Peppers	113	7.5	9.1	4.9	3	0.8	2.3	291	-		265		0242940817373	bell pepper:265
+Galil Stuffed grape leaves nongmo	122	2.2	15.6	5.2	3.7	3	0.7	422	-		135		0794711002025	piece:27
 Kroger Stuffed cream cheese jalapeno poppers	274	5.3	25.3	16.8	1.1	0	6.3	642	-				0011110009555
 Oreo Stuf Of Legends	140	1	21	7	12	0	2.5	90	-		29		0044000085308
 Specially Selected Stuffed Green Pepperoncini	133	4	3.3	11.7	1.7	2.3	5	1360	-		30		4061463488855
-Amphora Vine leaves stuff with rice	111	2.3	17.3	4.6	4	4.4	0.6	640	-		100		0850015658624
-Breakfast Best Mini Stuffed Pancakes	235	5.9	38.2	7.4	20.6	0	2.9	294	-		34		4061461043889
-FarmRich Stuffed Buffalo Cruncher	333	10.3	25.6	20.5	1.3	2.6	5.8	692	-		78		0041322236029
+Amphora Vine leaves stuff with rice	111	2.3	17.3	4.6	4	4.4	0.6	640	-		100		0850015658624	piece:25
+Breakfast Best Mini Stuffed Pancakes	235	5.9	38.2	7.4	20.6	0	2.9	294	-		34		4061461043889	pancake:34
+FarmRich Stuffed Buffalo Cruncher	333	10.3	25.6	20.5	1.3	2.6	5.8	692	-		78		0041322236029	piece:39
 Gelato Festival Stupify Speculoos Cookie	172	3.8	29.9	5.2	23.8	2.8	2.9	193	-		100		0850040450033
-Good & Gather Stuffing Popcorn	500	6.7	53.3	26.7	3.3	13.3	1.7	867	-		30		0085239836873
+Good & Gather Stuffing Popcorn	500	6.7	53.3	26.7	3.3	13.3	1.7	867	-		30		0085239836873	cup:13.3
 Kitchen & Love Milk Chocolate Covered Almond Stuffed Dates	385	7.7	69.2	11.5	46.2	7.7	3.9	0	-		13		0728119515061
-Member’s Mark Stuffed Peppers	132	7.5	8.8	7.5				264	-		159		0226399314140
-Old El Paso Stuffed Beef & CheeseNachos	247	8.2	36.5	8.2	3.5	1.2	2.9	706	-		85		0046000135366
+Member’s Mark Stuffed Peppers	132	7.5	8.8	7.5				264	-		159		0226399314140	pepper:318
+Old El Paso Stuffed Beef & CheeseNachos	247	8.2	36.5	8.2	3.5	1.2	2.9	706	-		85		0046000135366	nacho:12.1
 Oven Grillers Hawaiian Style Stuffed Chicken Breast	195	18.6	5.3	11.5		0	4.4	345	-		113		0816545026500
 Rouses Markets Stuffed Chicken with Jalapeño Cornbread	297	19.8	15.9	16.5	1.6	0.5	6	242	-		182		0015418005622
 Sainsbury’s Free From Turkey & Stuffing Flavor Tortilla Curls	510	6.3	61	25.7	1.7	5.7	2.3	300	-		30		00502764
 Signature SELECT Holiday Stuffing Chips Fall Chips	536	3.6	57.1	35.7		57.1	5.4	714	-		28		0021130362011
-Stubb's Jalapeno Honey Barbecue Sauce	143	0	37.1	0	31.4			914	-		35		0734756010937
-Tassos Cherry Peppers Stuffed With Cream Cheese	200	3.3	13.3	16.7	10	3.3	6.7	150	-		30		0652878008819
-Waitrose & Partners Stuffed Vine Leaves	178	2.2	18.8	10	3.1	1.8	10	468	-		100		5063210049486
+Stubb's Jalapeno Honey Barbecue Sauce	143	0	37.1	0	31.4			914	-		35		0734756010937	tbsp:17.5
+Tassos Cherry Peppers Stuffed With Cream Cheese	200	3.3	13.3	16.7	10	3.3	6.7	150	-		30		0652878008819	pepper:15
+Waitrose & Partners Stuffed Vine Leaves	178	2.2	18.8	10	3.1	1.8	10	468	-		100		5063210049486	piece:50
 Broccoli Cheddar Stuffed Chicken Breast	150	16.4	4.3	6.4	0.7	0.7	3.2	279	-				0246269721335
 Broccoli Cheddar Stuffed Chixken Breast	150	16.4	4.3	6.4	0.7	0.7	3.2	279	-				0246269417108
 Caviar sturgeon	33	0	0	3.3	0	0	0	1333	-				4810168047993
@@ -514,25 +514,25 @@ Sainsbury's Pimento stuffed olives	126	0.8	0.8	12.7	0.5	2.7	1.8	1392	4	330	15		0
 Tesco Chicken, Bacon & Stuffing Sandwich	221	13.4	24.9	7.1	1.9	2.1	1.6	328	4	250 300 301 451 471 472e 503	200		03058732
 Always Fresh Stuffed Olives - Anchovy	127	1.3	8.6	6.2	0		1.2	1200	4	270 300 330 401 621	20		93602617
 Viand Chicken & Stuffing on Malted Brown Bread	254	1.3	28	10	2		1.3	440	4	160a 202 260 282 300 330 401 415 472e 481 570 920	230		5060277111880
-Odysea Double Stuffed Olives	191	3.2	1	18.6	0		2.5	1377	3	270 330	9		5029223011520
+Odysea Double Stuffed Olives	191	3.2	1	18.6	0		2.5	1377	3	270 330	9		5029223011520	olive:8.9
 Spar Studentenfutter	464	11	42	26	36	7.2	2.9	4	3		100		9100000021324
-Co-op Chicken & Stuffing with Mayonnaise on Malted Bread	191	12.1	25.1	4.5	1.6	3.4	0.8	326	4	300 471 472	199		5000128661393
-Kellogg's Pop tarts hot fudge sundae 4 x 2 Stück	383	3.9	72	8.5	35	1.3	4.2	354	4	160c 170 322 330 415 422 428 450 500	48		5059320000424
+Co-op Chicken & Stuffing with Mayonnaise on Malted Bread	191	12.1	25.1	4.5	1.6	3.4	0.8	326	4	300 471 472	199		5000128661393	pack:199
+Kellogg's Pop tarts hot fudge sundae 4 x 2 Stück	383	3.9	72	8.5	35	1.3	4.2	354	4	160c 170 322 330 415 422 428 450 500	48		5059320000424	pop tart:48
 Morrisons Sage & onion stuffing mix	159	4.4	30.4	1.6	1.7	2.8	0.7	488	3	503	50		5010251557388
 Old El Paso Stand 'N Stuff Taco Kit	278	4	35.7	12	4	4	3.3	797	4	160c 330 551	30		9300695003975
 Specially Selected Sage, Roasted Onion Stuffing	125	3	25	0.8	0	0	0	0	4	220 330	60		4088600217918
-M&S Food M&S -Food- Stuffed Handcrafted Vine Leaves With: R	113	2.5	17.5	3.2	1.3	2	0.4	1		330	100		29456116
+M&S Food M&S -Food- Stuffed Handcrafted Vine Leaves With: R	113	2.5	17.5	3.2	1.3	2	0.4	1		330	100		29456116	piece:25
 Root & Soul Roasted Stuffed Aubergine	70	2.1	8	2.6	4.3	3.3	0.4	216	3		218		5059697753480
 Aldi Sage onion stuffing	121	3.5	23.2	1	1.2	2.8	0.5	330	3	503	29		4088600389875
 Asda Garlic Stuffed Olives	146	1.1	0.5	15	0.5		3	1600	4	202 270 401 412 509			27245224
-Sainsbury's Chicken Breast Slices With Stuffing 135g	130	23.3	1.5	3.4	0.5	0.5	1.1	374	-		33		01834109
+Sainsbury's Chicken Breast Slices With Stuffing 135g	130	23.3	1.5	3.4	0.5	0.5	1.1	374	-		33		01834109	slice:33
 Roasted Garlic, Sage & Red Onion Stuffing	165	5	31	1.7	3.1	3.2	0.3	440	3				5054781312277
 Aldi Double Stuffed Giant Halkidiki Olives	149	1.6	3.5	15	0.1	3.2	2.1	1585	-		100		4061459842234
 Coles Stuffed green olives	129	0	0	13.8	0		3	600	-				93468091
 Tesco Pimiento Stuffed Green Olives	124	0.7	0	13	0		3	1600	-				5057753900311
 Waitrose Pimento stuffed olives	152	1.1	1.4	15.2	0.5		2.2	1388	-				5000169340431
 Birchwood Roast Chicken And Stuffing	106	20.7	3.1	1.1	2.4		0.4	157	-		100		4335619121966
-Deluxe Stuffed Sea Bass Fillets	185	19	1.5	11.3	0.3	0.5	3.3	379	-		198		4335619071568
+Deluxe Stuffed Sea Bass Fillets	185	19	1.5	11.3	0.3	0.5	3.3	379	-		198		4335619071568	half pack:198
 Sainsbury's Butter basted breast joint with pork sage and onion stuffing	252	34.3	2.3	11.7			3.7	268	3	223	100		01077568
 Barber Foods Raw seasoned stuffed chicken breast	176	16.2	7.7	9.2	3.5	1	3.5	401	4	1400 160b 220 330 401 466	142		0073461000162
 Pomito Tomatenfruchtfleisch in Stücken 1,0 kg	21	1	3	0.5	3	0.9	0	40					8032793343349
@@ -541,21 +541,21 @@ Iceland Stuffed Crust Double Pepperoni Pizza	285	13.1	33.2	10.7	2.8	2	5.7	520	4	
 Lidl Feta Stuffed Peppadew Peppers	205	3.4	13.3	15.1	10.6	1.2	6.2	476					4056489495253
 Butterball Boneless Turkey Roast, Stuffed Breast	100	14	2	3	0	0	0.5	380	4				0065822460197
 OLD EL Paso STAND 'N STUFF 10 Taco Shells	508	4.9	60.9	23.6	0.5	2	2.7	3	3		16		8410076482167
-Odysea Stuffed Vine Leaves Vine Leaves Filled With	166	2.3	19.9	7.8	2.6	2.6	1.2	582	3		27		5029223013210
+Odysea Stuffed Vine Leaves Vine Leaves Filled With	166	2.3	19.9	7.8	2.6	2.6	1.2	582	3		27		5029223013210	piece:27
 Sainsbury's Roasted chestnut, toasted hazelnut & thyme stuffing	186	4.8	30.7	3.8	2.8	5	1.3	320	3		44		01844528
 Specially Selected Cranberry, Clementine, & Chestnut Stuffing	225	7.2	50.1	2.6	12.3	5.5	0.7	411	4	220 330			4088600217895
 Tesco 12 Sage & Onion Stuffing Balls	273	5.8	29.5	14	3.2	2.7	5	680	3	300			5054268780407
 Tesco Soft Cheese Stuffed Peppers	208	3.6	10.8	16.4	10.8	1.4	2.8	56	4	412 415	36		5059697270901
 Asda Pimento Stuffed Olives	145	0.9	0.5	15	0.5	2.3	3	1600	4	270 401 412 509	100		27244791
 Asda Sage and onion stuffing mix	187	5.3	35	2.2	2	3.4	0.9	680	3	503			21011214
-Chicago Town Cheesy Stuffed Crust Takeaway Loaded Pepperoni	277	10	32	12	1.7	1.7	6.1	472	4	160a 250 270 300 301 392 412 472e	162		5019312083347
-Chicago Town Tomato stuffed crust takesway magnificent meat feast	252	10	31	9.2	2.2	1.9	4.7	389	4	160a 250 300 301 392 412 450 451 472e	173		5019312083651
+Chicago Town Cheesy Stuffed Crust Takeaway Loaded Pepperoni	277	10	32	12	1.7	1.7	6.1	472	4	160a 250 270 300 301 392 412 472e	162		5019312083347	pizza:646.9
+Chicago Town Tomato stuffed crust takesway magnificent meat feast	252	10	31	9.2	2.2	1.9	4.7	389	4	160a 250 300 301 392 412 450 451 472e	173		5019312083651	pizza:692.1
 Italpizza The Ultimate Stuffed Crust Margherita	214	12	22	8.5	1.6	0.8	4.9	480	4				8015673033684
 Lidl Deluxe Stuffing mix sage and red onions	372	10.2	68.8	4	9.2	8	1.2	640	4		40		20888725
-Oreo Double Stuff Cadbury Crème Egg	497	3.7	68.7	23	39.3		11.7	53	4	160b 319 322 500 503	24		9300650454040
+Oreo Double Stuff Cadbury Crème Egg	497	3.7	68.7	23	39.3		11.7	53	4	160b 319 322 500 503	24		9300650454040	cookie:11.9
 Sainsbury's Double Stuffed Halkidiki Olives	142	1.2	1.5	14.2	1.2	1.8	2	1370	3	260 330 509	40		00359467
 The Gut Stuff Sea salt & caramel	344	6.3	38.7	11.8	33	28.9	2.2	140	4		35		5060771270700
-Waitrose Mozzarella Stuffed Pork Meatballs	156	7.9	4.9	11.4	2.8	0.9	3.8	1	4	1105 160c 223 440 450	265		5000169409107
+Waitrose Mozzarella Stuffed Pork Meatballs	156	7.9	4.9	11.4	2.8	0.9	3.8	1	4	1105 160c 223 440 450	265		5000169409107	pack:530
 Beste Ernte Konserve - Frucht - Ananas Stücke im eigenen Saft	59	0.4	14	0	12		0	0	-				4316268612241
 Nuzest Kids good stuf	333	53.3	20.7	4	4.7	12	1.3	527	4	160 307 330 414	15		9342749034382
 Odysea Gherkin Stuffed Olives	56	0.5	0.5	4.9	0.4	1.2	0.7	2054	3	270 300 330			5029223011506
@@ -567,34 +567,34 @@ Ella's kitchen Cheery chicken roast with stuffing	58	3.1	7.9	1.1	2.5	1.8	0.1	20	
 Essential Waitrose Pimiento stuffed green olives in brine	124	0.7	0	13	0	2.1	3		4	270 401 412 509	15		5000169153253
 Great Value Ham & Cheese Stuffed Breaded Chicken Cutlettes	225	14.8	12	12.7	2.1	0.7	3.5	408	4	160c 202 330			0628915232196
 Lidl Baresa Almond Stuffed Olives	222	3.7	0.1	22	0.1		3	1600	-				40889214
-Morrisons Cream cheese stuffed peppers	329	2.7	9.6	30.8	4.1	0.6	2.6	144	4	202 300 330 410 509	100		5010251890553
+Morrisons Cream cheese stuffed peppers	329	2.7	9.6	30.8	4.1	0.6	2.6	144	4	202 300 330 410 509	100		5010251890553	pack:151.5
 Quorn Vegetarian Turkey and Stuffing Slices	128	16	8.9	2.3	0.6	4	0.6	520	4	202 503			5019503031409
 Sainsbury's Garlic Stuffed Halkidi Olives	144	1.4	1.9	14.2	0.5		2	1476	3	300 330			00303996
 Tesco finest sage and red onion stuffing mix	166	5.7	30.9	1.3	3.1	3.9	0.2	480	3		100		5054269413861
-OREO Double Stuf Choc Cookie Sandwich	508	4.2	68.9	23.5	43.7		12.2	399	4	319 322 500 503	24		9300650452824
+OREO Double Stuf Choc Cookie Sandwich	508	4.2	68.9	23.5	43.7		12.2	399	4	319 322 500 503	24		9300650452824	cookie:11.9
 Pasta Romana Perlini Stuffed With Prosciutto And Parmigiano	258	15.1	34.7	6.7	1.3		0	524	-		225		0625478490001
-Giuseppe Pizzeria Stuffed Crust Pizza	228	10.1	28.1	7.5	2.2	1.8	3.9	456			228		0058336505102
+Giuseppe Pizzeria Stuffed Crust Pizza	228	10.1	28.1	7.5	2.2	1.8	3.9	456			228		0058336505102	pizza:684.7
 The Good Stuff Bellino Tomatoes	19	0.9	2.5	0.3	2.5	1.2	0.1	3	1				4088700141809
-Kirkland Stuffed Salmon	185	14.5	9.1	9.8			2.5	375	-		275		0222525536554
+Kirkland Stuffed Salmon	185	14.5	9.1	9.8			2.5	375	-		275		0222525536554	piece:275
 Morrisons Pimiento Stuffed Olives	144	1.2	0.1	14.6	0.1		2.6	2000	4	202 270 401 412 509			5010251508502
 Tesco Prime cut roast chicken stuffing	118	21.4	2.2	2.5	0.9	0.6	0.7	344	4	223 300 450			5059697721328
 Morrisons The Best Almond Stuffed Halkidiki Olives	175	2.8	1.3	17	1.3		2.2	1125	-		15		5010525408965
-Tesco Stuffed Vine Leaves	122	2.6	14.8	4.8	0.4	4.4		626	-		27		5059697390944
-Tesco Takeaway Pepperoni Pizza Cheese Stuffed Crust	267	11.5	34.4	9	2.8	1.6	5	477	-		218		5059512727207
-Asian Choice Pancake Stuffed With Chives And Egg	250	8	30	11	1	0	0	3	-		100		0800794221601
+Tesco Stuffed Vine Leaves	122	2.6	14.8	4.8	0.4	4.4		626	-		27		5059697390944	vine leaf:27
+Tesco Takeaway Pepperoni Pizza Cheese Stuffed Crust	267	11.5	34.4	9	2.8	1.6	5	477	-		218		5059512727207	pizza:436
+Asian Choice Pancake Stuffed With Chives And Egg	250	8	30	11	1	0	0	3	-		100		0800794221601	piece:100
 Country Traditions Broccoli And Cheese Stuffed Chicken	204	13.3	10.2	11.7	1	1	3.6	383	-		196		0019723057680
 Deli Express Stuffed chicken	162	14.8	8.5	7.7	1.4	1.4	2.5	451	-		142		0063100284718
-Guiseppe Pizza Stuffed Crust	232	11.6	26.5	8.8	2.2	1.7	3.9	470	-		181		0058336505201
+Guiseppe Pizza Stuffed Crust	232	11.6	26.5	8.8	2.2	1.7	3.9	470	-		181		0058336505201	pizza:724
 Hardbite Turkey Stuffing Chips	497	10	60	24	8		2	480	4	296 330	50		0673513519903
-Hungry Man Seasoned Turkey With Gravy Potatoes Corn Stuffing and Dessert	92	4	14.3	2.4	5.1	1.1	0.4	338	-		455		0063211065022
-Ilios Vine Leaves Stuffed With Rice	110	2.5	17.5	4.5	4	1.5	0.5	640	-		200		0751488672165
+Hungry Man Seasoned Turkey With Gravy Potatoes Corn Stuffing and Dessert	92	4	14.3	2.4	5.1	1.1	0.4	338	-		455		0063211065022	package:455
+Ilios Vine Leaves Stuffed With Rice	110	2.5	17.5	4.5	4	1.5	0.5	640	-		200		0751488672165	piece:33.3
 Jalapeño & Red Pepper Stuffed Olives	167	2	0	16.7	0	0	1.3	1533	-				0055823031151
 Jenny's Delectables Stuff'd Potatoes - The Heat	143	4.8	16.1	6.5	1.2	1.8	4.2	149	-		168		0628176000282
-Marche Ham & Cheese Stuffed And Breaded Chicken Cutlettes	175	16.8	8.4	8.4	1.4	0.7	2.1	448	-		143		0774223504163
-No Name Uncooked Stuffed Breaded Chicken Breast	197	12.7	13.4	10.6	2.1	0.7	1.8	401	-		142		0060383092788
-Oh So Mexy No Fry Refried Beans - Hot Stuff	333	19.4	63.9	0	2.8	16.7	0	556	-		36		0628942879500
+Marche Ham & Cheese Stuffed And Breaded Chicken Cutlettes	175	16.8	8.4	8.4	1.4	0.7	2.1	448	-		143		0774223504163	piece:143
+No Name Uncooked Stuffed Breaded Chicken Breast	197	12.7	13.4	10.6	2.1	0.7	1.8	401	-		142		0060383092788	piece:142
+Oh So Mexy No Fry Refried Beans - Hot Stuff	333	19.4	63.9	0	2.8	16.7	0	556	-		36		0628942879500	cup:108.1
 Sardo Almond Stuffed Olives	200	6.7	6.7	20	0	6.7	2	1600	-			1	0055823031106
-Sardo Garlic & Red Pepper Stuffed Olives	167	2	0	16.7	0	0	1.3	1533	-		15		0055823031052
+Sardo Garlic & Red Pepper Stuffed Olives	167	2	0	16.7	0	0	1.3	1533	-		15		0055823031052	olive:7.5
 Sardo Stuffed Mammoth Olives	133	0.7	6.7	13.3	0	0	1.3	1067	-				0055823087752
 Stubb’s Sticky sweet barbeque sauce	200	1	43.3	0	36.7	0	0	767	-		30	1	0734756011095
 Stuffed burgers	271	16.5	2.9	21.2	0	0	7.1	435	-				0059749974479
@@ -610,35 +610,35 @@ Stubb’s Sticky Sweet	165	1.5	38.2	1.5	32.1		1.5		-		34		0734756011125
 Bobo's Oat Bars Apple Pie Stuff'd Bites	378	5.4	73	10.8	27	5.4	8.1	122	-				0829262002726
 Stubb's Beef Rub	0	0	0	0			0	1600	-				0734756010647
 Stubb's Sweet Heat Bar-B-Q Sauce	167	1.7	40	0	33.3	0	0	833	-				0734756010272
-Rustica Cheese Stuffed Crust 4 Cheese	247	12.6	23.8	11.2	0.9	1.3	4.5	502	-		223		0837464001003
-Rustica Stuffed Crust Deluxe Pizza	234	12	22.3	10.9	1.1	1.1	3.8	527	-		184		0837464001034
-Artisanal Cheese Stuffed Cherry Peppers	306	2.4	3.5	32.9	1.2	1.2	4.1	41	-		85		0628096000065
+Rustica Cheese Stuffed Crust 4 Cheese	247	12.6	23.8	11.2	0.9	1.3	4.5	502	-		223		0837464001003	pizza:669.7
+Rustica Stuffed Crust Deluxe Pizza	234	12	22.3	10.9	1.1	1.1	3.8	527	-		184		0837464001034	pizza:736
+Artisanal Cheese Stuffed Cherry Peppers	306	2.4	3.5	32.9	1.2	1.2	4.1	41	-		85		0628096000065	stuffed pepper:42.5
 Asda Chicken & Stuffing on Malted Bread	201	12	28	3.6	1.9	2.5	0.5	260	-		100		5063089221969
 Bacon and cheddar stuffed beef burgers	282	18.2	2.4	21.8	0.6	0	7.1	541	-				0063351016090
 Bagel - Authentique stule New-York - Fromage et jalapeno	310	13.3	37.2	12.4	2.7	1.8	7.1	496	-				0278982304496
 Borek Rolls Phyllo Pastry Stuffed With Chiken	255	9.6	31.9	9.6	1.1	1.1	1.1	532	-		94		0624967200008
 Breaded Raw stuffed chicken breasts	211	13.4	13.4	11.3	1.4		3.5	303	-				83971457
-Chicago Town Weekender Stuffed Crust - Salt and Pepper Chicken	438	18	55	16	4.6	3.5	8.9	378	-		100		5019312083576
+Chicago Town Weekender Stuffed Crust - Salt and Pepper Chicken	438	18	55	16	4.6	3.5	8.9	378	-		100		5019312083576	pizza:400
 Christie Double Stuf Golden Oreo	517	3.4	72.4	24.1	41.4		6.9	259	-				0066721005854
-Compliments Entrees Stuffed & Breaded Chicken Cutlets Ham & Cheese	239	13.4	12.7	15.5	3.5	2.1	4.2	380	-		142		0055742504422
+Compliments Entrees Stuffed & Breaded Chicken Cutlets Ham & Cheese	239	13.4	12.7	15.5	3.5	2.1	4.2	380	-		142		0055742504422	piece:142
 Compliments Turkey Stuffing Mix	367	13.3	76.7	3.3	6.7	6.7	0	1367	-				0055742504248
 Creamy stuffed mushrooms	117	5.3	7.4	7.4	1.1		4.8	309	-				0772358030700
 Deli Express Stuffed Chicken Ham & Cheese	246	15.5	12	14.8	2.8		4.2	408	-				0063100284770
-Divina Blue Cheese Stuffed Olives	200	2	6.7	16.7	0	0	6.7	1333	-		15		0631723223454
+Divina Blue Cheese Stuffed Olives	200	2	6.7	16.7	0	0	6.7	1333	-		15		0631723223454	olive:7.5
 Farm Boy Cranberry Pecan Stuffed Chicken Breast	160	20	4	7	2	0	3	170	-		100		0240753012459
 Furlani Stuffed cheese sticks	292	9.2	36.9	10.8	3.1	0	3.8	523	-				0059635603100
-Golosini Cherry Peppers Stuffed With Cheese In Oil	167	13.3	3.3	13.3	3.3	3.3	8.3	333	-		30		0627652001102
+Golosini Cherry Peppers Stuffed With Cheese In Oil	167	13.3	3.3	13.3	3.3	3.3	8.3	333	-		30		0627652001102	piece:15
 Gourmet stuffing	200	5	31	13	4	2	2.5	640	-				0661815019139
 Green Olives - Stuffed with Jalapeno	167	0	0	16.7	0	0	0	1600	-				63048618000699
-Helmi’s Gourmet Foods Bacon Cheddar Gourmet Stuffed Potato	211	6.9	31.4	6.9	1.7	4	3.4	400	-		225		0770212005000
-Irréstible Stuffed Olives	167	2	0	16.7	0	0	1.3	1400	-		15		0059072051472
+Helmi’s Gourmet Foods Bacon Cheddar Gourmet Stuffed Potato	211	6.9	31.4	6.9	1.7	4	3.4	400	-		225		0770212005000	stuffed potato:225
+Irréstible Stuffed Olives	167	2	0	16.7	0	0	1.3	1400	-		15		0059072051472	olive:7.5
 Italian Stuffed Gnocchi with cheeses	163	0.9	27	4.2	0.5	1.4	2.8	572	-				0817043011425
-Kirkland Signature Stuffed Bell Peppers	107	8.1	9.4	4.4	3.7	1.3	2	205	-		298		0213170424877
+Kirkland Signature Stuffed Bell Peppers	107	8.1	9.4	4.4	3.7	1.3	2	205	-		298		0213170424877	bell pepper:596
 Loblaws Turkey Stuffing Burger	141	12.7	13.4	4.2	4.2	1.4	1.4	563	-		142		0060383061210
 Luxeapers Olives Stuffed With Pepper Paste	133	0.7	6.7	13.3	0	6.7	2	1133	-		15		8422243230983
-M & M Cream cheese stuffed jalapenos	267	5.6	22.2	17.8	4.4	2.2	6.7	667	-		90		0661815011812
-M&M Food Market Broccoli And Cheese Stuffed Potatoes	120	4.2	16.9	3.5	1.4	2.1	1.8	211	-		142		0661815021866
-M&M Meat Market Stuffed Pasta Shells	98	7.8	9.8	3.1	0.8	2	1.6	294	-		255		0661815002605
+M & M Cream cheese stuffed jalapenos	267	5.6	22.2	17.8	4.4	2.2	6.7	667	-		90		0661815011812	piece:30
+M&M Food Market Broccoli And Cheese Stuffed Potatoes	120	4.2	16.9	3.5	1.4	2.1	1.8	211	-		142		0661815021866	piece:142
+M&M Meat Market Stuffed Pasta Shells	98	7.8	9.8	3.1	0.8	2	1.6	294	-		255		0661815002605	shell:127.5
 Mamma emma potato gnocchi stuffed with asiago cheese	153	4.7	27.9	2.3	4.7	2.3	1.6	335	-				0858914003521
 Maple Leaf Natural chicken cutlette stuffed with broccoli & cheddar	239	13.4	22.5	10.6	1.4		3.2	366	-				0063100451271
 Marks & Spencer Stuffed Chicken Breast	147	23.5	2.3	4.7	0.8	0.5	1.6	292	-				00154314
@@ -649,26 +649,26 @@ Nestlé Turkey & Stuffing	97	6.5	10.9	3.6	1.2		1.4	270	-				0055000999557
 Ocean Clam Stuffing	155	8.5	15.5	7	1.4	0	0	549	-				0041625115038
 Ocean scallop stuffing	183	8.5	15.5	9.9	1.4	1.4	1.4	479	-				0041625215035
 Old El Paso Stand’n stuff	484	6.5	54.8	25.8	3.2		11.3	581	-				10366691
-Our Finest Bacon Wrapped Stuffed Jalapeño Poppers	231	7.7	3.3	20.9	1.1	0	9.9	549	-		91		0628915642186
-Pelmeni Savoury Stuffed Dumplings - Chicken	167	9.7	23.6	3.6	0	1.4	0.7	431	-		72		0628011093011
+Our Finest Bacon Wrapped Stuffed Jalapeño Poppers	231	7.7	3.3	20.9	1.1	0	9.9	549	-		91		0628915642186	morceaux:22.8
+Pelmeni Savoury Stuffed Dumplings - Chicken	167	9.7	23.6	3.6	0	1.4	0.7	431	-		72		0628011093011	piece:14.4
 President's Choice Stuffed butternut squash	100	3.7	14.7	3.7	5.7	3.7	0.7	137	-				0060383059002
-Puffy Stuff Chocolate Ice Cream Sandwiches	441	8.5	78	11.9	40.7	40.7	6.8	254	-		59		0718118127570
+Puffy Stuff Chocolate Ice Cream Sandwiches	441	8.5	78	11.9	40.7	40.7	6.8	254	-		59		0718118127570	emballage:59
 Ravioli stuffed with beef	218	11.2	38.8	2.6	1.2	2.9	0.6	476	-				0624153107531
 Ravioli stuffed with cheese & spinach	241	9.4	42.4	4.1	4.7		1.2	153	-				0624153107579
-Ricardo Chicken Stuffed With Asparagus And Feta Risotto	120	15.2	4.8	4.8	0	0	1.2	296	-		125		0249502315674
-Rustica Stuffed Crust Spinach and Cheese	217	15	23.5	8	1.8	1.3	4.9	235	-		226		0837464001324
+Ricardo Chicken Stuffed With Asparagus And Feta Risotto	120	15.2	4.8	4.8	0	0	1.2	296	-		125		0249502315674	piece:250
+Rustica Stuffed Crust Spinach and Cheese	217	15	23.5	8	1.8	1.3	4.9	235	-		226		0837464001324	pizza:678.7
 Scandia Vegetarian stuffed cabbage leaves	80	2	9.5	4	2		0.5	475	-				5941341015467
 Stuffed Crust Pepperoni and Bacon Pizza	259	11.6	25.9	12.5	2.7		4.5	723	-				0628456590229
 Stuffed red peppers	20	0	5	0	1	1	0	330	-				0858567002919
 Stuffed turkey roast with pears and cranberries	120	18	3	3.5	1	0	1	330	-				0833951000337
-Stush Lentil And Veggie Jamaican Patty	252	5.2	32.2	11.3	0.9	3.5	5.2	209	-		115		0628942314438
-Stuyver's Bread Multigrain Ciabatta Buns	240	9	42	5	1	5	0.5	450	-		100		0058857055773
+Stush Lentil And Veggie Jamaican Patty	252	5.2	32.2	11.3	0.9	3.5	5.2	209	-		115		0628942314438	pieces:115
+Stuyver's Bread Multigrain Ciabatta Buns	240	9	42	5	1	5	0.5	450	-		100		0058857055773	bun:100
 Stuyver's Bread Roasted Garlic ciabatta buns	260	9	47	3.5	2	0	0.4	490	-		100		0058857057227
-T&T Mustard Greens Stuffed Pancakes	258	6.7	33.3	10.8	4.2	3.3	5.8	467	-		120		0776703318253
+T&T Mustard Greens Stuffed Pancakes	258	6.7	33.3	10.8	4.2	3.3	5.8	467	-		120		0776703318253	piece:120
 Tesco Laffa stule flatbreads	296	9.2	47	7.1	3	3.7	0.7	328	-				5059697735820
 Tesco finest Manchego Stuffed Chicken Breasts	154	21.7	5.3	4.8	3.4	1.4	2.2	216	-		171		5063250557781
-The Rice Stuff Box Rice Box	357	8.6	78.6	1.4	5.7	1.4	0.4	657	-		70		0628149191047
-Trio Bakery Stuffed Phyllo Pastry	282	9.4	30.6	12.9	1.2	2.4	1.8	518	-		85		0628504784099
+The Rice Stuff Box Rice Box	357	8.6	78.6	1.4	5.7	1.4	0.4	657	-		70		0628149191047	package:70
+Trio Bakery Stuffed Phyllo Pastry	282	9.4	30.6	12.9	1.2	2.4	1.8	518	-		85		0628504784099	piece:28.3
 Waitrose Spanish manzanilla stuffed olives	188	1.5	0.7	19.3	0	6.5	3.3	1280	-				5000169153321
 Compliments Greek mammoth stuffed olives	139	1.1	5.6	11.1	0	0	1.7	1637	-				0055742522358
 Farm Boy Jalapeño Stuffed Chicken Breast	140	20	4	5	1	0	2.5	250	-		100		0271213115366
@@ -680,114 +680,114 @@ Sol Cuisine Stuffed Turk'y Roast	188	13.5	20.8	7.3	3.1	2.1	1	354	-				0628025016
 Stubb's Pork Marinade Chili, Lime & Ginger	133	1.3	33.3	0	20	0	0	1467	-				0734756010241
 Tofurky Plant Based Veggie Roast & Wild Rice Stuffing with Savory Gravy	204	23.1	12.9	7.5	0.7	2.7	0.7	435	-				0025583007116
 Tofurky Plant-Based Veggie Roast & Wild Rice Stuffing	204	22.4	12.9	6.8	1.4		1	456	-				0025583004719
-Acadian Sturgeon & Caviar Hot Smoked Atlantic Sturgeon	143	25	0	3.6	0	0	0.7	1179	-		56		0627843003731
+Acadian Sturgeon & Caviar Hot Smoked Atlantic Sturgeon	143	25	0	3.6	0	0	0.7	1179	-		56		0627843003731	tranche:18.7
 Asian Choice Soft Stuffed Pancakes	182	5.8	24.9	6.7	2.2	0.9	1.3	0	-		225		0800794221380
-Bobos Stuffed Gluten-free Oat Bites	378	5.4	67.6	10.8	27	5.4	6.8	122	-		37		0829262005871
-Body Energy club Beef And cabbage Stuffed Peppers	85	5.9	5.3	4.5	2.9	1.6	1.6	120	-		376		0628090371802
-Brine Stuffed Manzanilla Olives	167	1.3	0	16.7	0	6.7	3.7	2200	-		15		0628235280099
-Calgarys Stuffed Bacon And Cheddar Burger	282	17.1	2.9	22.9	0.6	0	8.2	524	-		170		0685666007688
+Bobos Stuffed Gluten-free Oat Bites	378	5.4	67.6	10.8	27	5.4	6.8	122	-		37		0829262005871	bite:37
+Body Energy club Beef And cabbage Stuffed Peppers	85	5.9	5.3	4.5	2.9	1.6	1.6	120	-		376		0628090371802	unit:376
+Brine Stuffed Manzanilla Olives	167	1.3	0	16.7	0	6.7	3.7	2200	-		15		0628235280099	olive:3.8
+Calgarys Stuffed Bacon And Cheddar Burger	282	17.1	2.9	22.9	0.6	0	8.2	524	-		170		0685666007688	burger:170
 Coco Brooks Stuffed Chicken	202	16.7	13.7	9.5	3.6	0.6	3	333	-		168		0666877090065
 Compliments Boneless Turkey Roast With Traditional Cranberry Stuffing	133	15.3	9.3	4	0.3	0.3	1.3	420	-		300		0055742547313
-Compliments Stuffed Jalapeño & Cheddar Beef Burgers	235	14.7	2.4	18.8	0	0.6	9.4	476	-		170		0055742580617
+Compliments Stuffed Jalapeño & Cheddar Beef Burgers	235	14.7	2.4	18.8	0	0.6	9.4	476	-		170		0055742580617	burger:170
 Costco/ Kirkland Stuffed Salmon	226	12.6	9.6	15.2					-		230		0222525035385
 Don Maiz Cassava Arepa Stuffed With Cheese	325	10	36	16	4.9	1.7	8.5	553	-		100		0842255020101
-Farm Boy Anchovy Stuffed Green Olives	133	0	0	13.3				1333	-		15		0808912036861
+Farm Boy Anchovy Stuffed Green Olives	133	0	0	13.3				1333	-		15		0808912036861	olive:5
 Farm Boy Bacon Cheddar Stuffed Chicken	160	21	3	7	1	0	3	170	-		100		0271214413232
 Farm Boy Bacon Cheddar Stuffed Chicken Breast	160	21	3	7	1	0	3	170	-		100		0240752013082
 Farm Boy Kiev Stuffed Chicket Breast	208	19.2	3.2	12.8					-		125		0271291413675
 Farm Boy Original Stuffing	367	10	70	3.3	6.7	3.3	1	1333	-		30		0808912034447
-Farm Boy Sausage Stuffed Portabella	129	8.6	6.4	7.9	1.4	1.4	3.6	243	-		140		0273565007184
-Farm Boy Stuffed Chicken Breast (Broccoli And Feta)	152	20	4	6.4	0.8	0	3.2	192	-		125		0271317014886
-Farm Boy Stuffed Chicken Breast Kiev	208	19.2	3.2	12.8	0	0	6.4	176	-		125		0271291010133
-Farm Boy Stuffed Chicken Cheese And Ham	160	20.8	3.2	6.4	0.8	0	3.6	200	-		125		0271292712265
-Farm Boy Stuffed Italian Pepper	120	7.5	7	7	2.5	1.5		210	-		200		0273564011458
+Farm Boy Sausage Stuffed Portabella	129	8.6	6.4	7.9	1.4	1.4	3.6	243	-		140		0273565007184	musroom:140
+Farm Boy Stuffed Chicken Breast (Broccoli And Feta)	152	20	4	6.4	0.8	0	3.2	192	-		125		0271317014886	piece:250
+Farm Boy Stuffed Chicken Breast Kiev	208	19.2	3.2	12.8	0	0	6.4	176	-		125		0271291010133	morceau:250
+Farm Boy Stuffed Chicken Cheese And Ham	160	20.8	3.2	6.4	0.8	0	3.6	200	-		125		0271292712265	morceau:250
+Farm Boy Stuffed Italian Pepper	120	7.5	7	7	2.5	1.5		210	-		200		0273564011458	pepper half:200
 Farmboy Cranberry Pecan Stuffed Chicken Breast	160	20	4	7	2		3	170	-		100		0271215613969
-Farmboy Stuffed Italian Pepper	120	7.5	7	7	2.5	1.5	3	210	-		200		0273564010901
-Farmboy Stuffed Pork Schnitzel With Rapini And Parmesan	160	18.5	7.6	5.9	0.8	0	1.7	218	-		119		0273232010820
-Fine Meze Stuffed Cabbage	133	1.5	16.3	6.7	0	0	0	600	-		135		0850023606204
+Farmboy Stuffed Italian Pepper	120	7.5	7	7	2.5	1.5	3	210	-		200		0273564010901	pepper half:200
+Farmboy Stuffed Pork Schnitzel With Rapini And Parmesan	160	18.5	7.6	5.9	0.8	0	1.7	218	-		119		0273232010820	unit:476
+Fine Meze Stuffed Cabbage	133	1.5	16.3	6.7	0	0	0	600	-		135		0850023606204	piece:27
 Freezer Mikes Stuffed Chicken Breast	219	15.8	7.9	13.2	0.9	0	3.9	482	-		114		0019723048619
-From Boy Sausage Stuffed Pepper	120	7.5	7	7		1.5	3	210	-		200		0273564011243
+From Boy Sausage Stuffed Pepper	120	7.5	7	7		1.5	3	210	-		200		0273564011243	poivron:400
 Gerard Seafood Stuffed Shell	123	7.1	9.1	6.3	1.1	0.6	1.7	331	-		350		0628678194366
-Giant Tiger Marche Cheddar & Bacon Stuffed Baked Potatoes	99	3.5	14.1	4.2	0	2.1	2.5	303	-		142		0774223504316
-Giorgio Baby Bella Spinach and Artichoke Cheese Stuffed Caps	110	7.4	3.7	8.1	2.2	0.7		184	-		136		0070475657054
+Giant Tiger Marche Cheddar & Bacon Stuffed Baked Potatoes	99	3.5	14.1	4.2	0	2.1	2.5	303	-		142		0774223504316	piece:142
+Giorgio Baby Bella Spinach and Artichoke Cheese Stuffed Caps	110	7.4	3.7	8.1	2.2	0.7		184	-		136		0070475657054	pkg:136
 Haixin Stuffed Fish Balls	189	11.1	15.6	8.9	8.9	0	0	833	-		90		6920732127896
-Halendas Gourmet Stuffed Potatoes	116	3.2	18.7	3.2			1	135	-		155		0771633723788
-Hardbite Turkey Stuffing Potato Chips	480	10	60	24	8	8	2	440	-		50		0673513109500
-Irresistible Sausage-stuffed Tortelloni	274	13.7	42.3	6.3	2.3	2.3	1.4	354	-		175		0059072052974
+Halendas Gourmet Stuffed Potatoes	116	3.2	18.7	3.2			1	135	-		155		0771633723788	morceaux:155
+Hardbite Turkey Stuffing Potato Chips	480	10	60	24	8	8	2	440	-		50		0673513109500	chip:2
+Irresistible Sausage-stuffed Tortelloni	274	13.7	42.3	6.3	2.3	2.3	1.4	354	-		175		0059072052974	cup:116.7
 Irresistibles Jalapeno Poppers Stuffed With Cream Cheese	250	4.4	25	14.7	7.4	1.5	5.9	368	-		68		0059749994200
-Italissima Almond Stuffed Olives	267	6.7	6.7	26.7	0	6.7	0	700	-		15		0778518032423
-Jennys The Traditional Stuffed Potato	155	5.4	16.7	7.1	1.2	1.8	4.2	155	-		168		0628176000138
-Jenny’s Gourmet The Classic Stuffed Potatoes	179	7.1	16.7	9.5	1.8	1.8	5.4	250	-		168		0628176000039
-Kinder Homestyle Stuffing Mix	429	8.6	62.9	17.1	2.9	2.9		1629	-		35		0055795380224
+Italissima Almond Stuffed Olives	267	6.7	6.7	26.7	0	6.7	0	700	-		15		0778518032423	piece:5
+Jennys The Traditional Stuffed Potato	155	5.4	16.7	7.1	1.2	1.8	4.2	155	-		168		0628176000138	stuffed potato:168
+Jenny’s Gourmet The Classic Stuffed Potatoes	179	7.1	16.7	9.5	1.8	1.8	5.4	250	-		168		0628176000039	potato:168
+Kinder Homestyle Stuffing Mix	429	8.6	62.9	17.1	2.9	2.9		1629	-		35		0055795380224	cup dry:52.5
 Kirkland Signature Stuffed Chicken Breast w/ Asparagus, Spinach, Feta Cheese	281	48	4	7	0	1	1	416	-		200		0222849122181
-Kirkland Stuffed Bell Pepper	350	26	23	16					-		265		0213170225214
+Kirkland Stuffed Bell Pepper	350	26	23	16					-		265		0213170225214	pepper:265
 Kirkland Stuffed Bell Peppers	137	10.2	10.5	6.2	2.7			312	-		256		0213170616975
 Kirkland Stuffed Chicken Breast	106	18.2	1.5	2.7		0.4	0.4	155	-		264		0222849626900
-Krinos Stuffed Olives	233	6.7	0	20	0	0	2.7	733	-		15		0055498274143
+Krinos Stuffed Olives	233	6.7	0	20	0	0	2.7	733	-		15		0055498274143	olive:7.5
 Locally Baked Outlet Keto Stuffed Pizza Bagles	102	7.2	1.3	7.1		1.1	0.6	231	-		130		0033204955739
-M&M Cheese stuffed potatoes	141	4.2	16.9	6.3	1.4	2.1	3.2	246	-		142		0661815021842
-M&M Classic Stuffed Potatoes	113	2.8	17.6	3.5	0	2.1	2.5	42	-		142		0661815021873
+M&M Cheese stuffed potatoes	141	4.2	16.9	6.3	1.4	2.1	3.2	246	-		142		0661815021842	piece:142
+M&M Classic Stuffed Potatoes	113	2.8	17.6	3.5	0	2.1	2.5	42	-		142		0661815021873	piece:142
 M&M Food Market Lobster Stuffed Shrimp Caps	174	13	6.5	10.9	2.2		7.6	620	-		92		0661815018996
-M&M Gourmet Stuffed Potatoes	134	4.2	15.5	6.3	0	2.1	2.5	268	-		142		0661815021859
+M&M Gourmet Stuffed Potatoes	134	4.2	15.5	6.3	0	2.1	2.5	268	-		142		0661815021859	piece:142
 M&S Chicken Breast stuffed with spinach	119	18	4.2	3.4	0.8		1.4		-		200		29401222
-Macro Foods Keto Jalapeno Popper Stuffed Chicken	136	13.6	2.8	7.6	1.1	1.1	3.1	144	-		354		0292746043841
+Macro Foods Keto Jalapeno Popper Stuffed Chicken	136	13.6	2.8	7.6	1.1	1.1	3.1	144	-		354		0292746043841	meal:354
 Mamma Emma Potato gnocchi, stuffed with mozzarella cheese and tomato	149	5.1	27	2.3	4.2	2.3	1.6	381	-		215		0858914003484
 Marc Angelo Seasoned Pork Tenderloin Stuffed With Spinach And Feta Cheese	130	17	2	6		0	2	360	-		100		0627907109799
 Marcangelo Stuffed Chicken Breast Pizzaiola	157	18.9	3.2	7.6	0.5	0.5	3.2	595	-		185		0627907114779
 Mark Angelo Pizzaiola Stuffed chicken Breast	157	18.9	3.2	7.6	0.5	0.5	3.2	595	-		185		0627907114519
 Meridian Free Run Stuffed Chicken Breast Ham And Cheese	220	17	12	11	1	0	2	280	-		100		0853201001662
-Meridian Helmi’s Local Stuffed Potato, Bacon & Cheddar	92	3	13.8	3			1.5	175	-		400		0853201001648
+Meridian Helmi’s Local Stuffed Potato, Bacon & Cheddar	92	3	13.8	3			1.5	175	-		400		0853201001648	potato:400
 Meridian Meat Market Stuffed Mashed Potato Garlic And Parmesan	128	3.2	23.2	3.2	1.2	3.2	2	224	-		250		0853201001655
 Meridian Stuffed Chicken Breast Broccoli & Cheese	220	18	10	11	0	0	2.5	450	-		100		00050270
-Metro Salmon Pinwheel Stuffed with Imitation Crab	212	15.9	4.1	14.7	0	1.2	4.1	129	-		170		0224740313989
-Metro Stuffing Bread	253	8	48	3.3	5.3	2.7	0.5	480	-		75		0201173304494
+Metro Salmon Pinwheel Stuffed with Imitation Crab	212	15.9	4.1	14.7	0	1.2	4.1	129	-		170		0224740313989	pinwheel:170
+Metro Stuffing Bread	253	8	48	3.3	5.3	2.7	0.5	480	-		75		0201173304494	bread:675.7
 Mina Mozzarella Stuffed Chicken	254	17.6	13.4	14.1	0	0.7	4.9	430	-		142		0063100287290
-No Name Food Basics Broccoli And Cheddar Cheese Stuffed Chicken	197	12.7	12	11.3	2.1	0.7	2.8	352	-		142		0059072053797
-No Name Uncooked Stuffed Breaded Chicken Breast Cutlettes	211	14.1	17.6	9.9	2.8	0.7	2.5	500	-		142		0060383092795
-Oh So Easy Hot Stuff	333	19.4	63.9	0	2.8	16.7	0	556	-		36		0628942879524
+No Name Food Basics Broccoli And Cheddar Cheese Stuffed Chicken	197	12.7	12	11.3	2.1	0.7	2.8	352	-		142		0059072053797	cutlette:142
+No Name Uncooked Stuffed Breaded Chicken Breast Cutlettes	211	14.1	17.6	9.9	2.8	0.7	2.5	500	-		142		0060383092795	piece:142
+Oh So Easy Hot Stuff	333	19.4	63.9	0	2.8	16.7	0	556	-		36		0628942879524	cup:108.1
 O’Frais Pains farcis au jambon / Ham stuffed bread	257	9.3	26.4	12.1	3.6	1.4	2.1	629	-		140		0692000001301
-O’frais Stuffed Bread	329	12.1	25	19.3	2.9	1.4		529	-		140		0692000001295
-Partini Creamy Stuffed Mushrooms	149	6.4	6.4	10.6	1.1	2.1	7.4	287	-		94		0772358031745
-Pc Stuffed Gnocchi Cacio E Pepe	158	4.7	29.8	2.8	4.7	2.8	1.6	493	-		215		0060383086305
+O’frais Stuffed Bread	329	12.1	25	19.3	2.9	1.4		529	-		140		0692000001295	stuffed bread:70
+Partini Creamy Stuffed Mushrooms	149	6.4	6.4	10.6	1.1	2.1	7.4	287	-		94		0772358031745	piece:18.8
+Pc Stuffed Gnocchi Cacio E Pepe	158	4.7	29.8	2.8	4.7	2.8	1.6	493	-		215		0060383086305	cup:143.3
 President's Choice World Of Flavours Turkey Stuffing Chips	500	6	60	28	0	4	2	640	-		50		0060383060633
-Reese's Eggs Stuffed With Pieces	516	12.9	54.8	29	48.4	3.2	11.3	339	-		31		0056600205499
-Ricardo Chicken Stuffed With Asparagus	142	16.9	5.3	5.8	0.4	0.4	1.1	236	-		225		0241095912902
+Reese's Eggs Stuffed With Pieces	516	12.9	54.8	29	48.4	3.2	11.3	339	-		31		0056600205499	package:31
+Ricardo Chicken Stuffed With Asparagus	142	16.9	5.3	5.8	0.4	0.4	1.1	236	-		225		0241095912902	poitrine:450
 Ricardo Chicken Stuffed With Italian Risotto	128	15.2	4.8	4.8	0	0	1.6	344	-		125		0224236212604
 Ricardo Italian Sausage Stuufed Chicken	156	20.4	0.4	8.4	0	0	2.7	231	-		225		0234635809251
-Rustica Cheese Stuffed Pepperoni Bacon Pizza	252	16.2	23	10.8	1.8	1.4	5.9	518	-		222		0837464001300
-Safeway Chicken Breast Cranberry Pecan Stuffed	171	17.1	7.6	7.6	2.4	0.5	2.9	305	-		210		0249647413006
-Safeway Phyllo Pastries Stuffed Sockeye &seafood	167	13.3	7.2	8.9	2.2	0.6	3.3	328	-		180		0289478706045
-Safeway Pork Loin Roast Stuffed Southwest, Raw	183	20.7	1.7	10.3	0.3	0.7	2.7	320	-		300		0279669808146
+Rustica Cheese Stuffed Pepperoni Bacon Pizza	252	16.2	23	10.8	1.8	1.4	5.9	518	-		222		0837464001300	pizza:666.7
+Safeway Chicken Breast Cranberry Pecan Stuffed	171	17.1	7.6	7.6	2.4	0.5	2.9	305	-		210		0249647413006	gortion:210
+Safeway Phyllo Pastries Stuffed Sockeye &seafood	167	13.3	7.2	8.9	2.2	0.6	3.3	328	-		180		0289478706045	unit:180
+Safeway Pork Loin Roast Stuffed Southwest, Raw	183	20.7	1.7	10.3	0.3	0.7	2.7	320	-		300		0279669808146	piece:600
 Sainsbury’s Goat cheese stuffed cherry peppers	106	4.5	7.3	5.8	7	2.4	3.3		-		33		5063334002541
 Sainsbury’s Taste the Difference Ricotta Stuffed Red & Yellow Cherry Peppers	147	3	11.8	9.3	11.3	1.9	3.6	315	-				5063334031893
-Sobeys Stuffing Rolls	278	6.9	22.2	18.1	1.4	1.4	5.6	736	-		72		0217288701295
+Sobeys Stuffing Rolls	278	6.9	22.2	18.1	1.4	1.4	5.6	736	-		72		0217288701295	unit:72
 Soup N Stuff Beef orzo Soup	233	6.7	46.7	0	6.7	3.3		2600	-		30		0020151234031
 Soup N Stuff Farmers Soup	320	16	64	0	8	12		0	-		25		0020151234123
-Stubb's Oringinal bbq sauce	30	0	6	0	4			220	-		100		13621384
+Stubb's Oringinal bbq sauce	30	0	6	0	4			220	-		100		13621384	tbsp:50
 Stubborn Chef Ginger Dressing	600	6.7	26.7	53.3	0	6.7	6.7	2667	-		15	1	0796554909424
-Stuffed Focaccia Bifteck Philly Philly Steak	211	9.6	27.1	6.9	2.8	1.4	2.1	560	-		218		0628055282037
-Stuffed Focaccia Chicken Parmigiana	216	11.5	26.1	6.9	1.4	1.4	1.4	491	-		218		0628055282020
-Stuffed Puffs Gummy Fuzions	324	2.7	81.1	0	62.2			41	-		37		0810120110608
-Stuffed Puffs Gummy Fuzions Fruity Punch	333	1.1	83.3	0	69.4			28	-		36		0810120110578
+Stuffed Focaccia Bifteck Philly Philly Steak	211	9.6	27.1	6.9	2.8	1.4	2.1	560	-		218		0628055282037	focaccia:218
+Stuffed Focaccia Chicken Parmigiana	216	11.5	26.1	6.9	1.4	1.4	1.4	491	-		218		0628055282020	focaccia:218
+Stuffed Puffs Gummy Fuzions	324	2.7	81.1	0	62.2			41	-		37		0810120110608	piece:9.2
+Stuffed Puffs Gummy Fuzions Fruity Punch	333	1.1	83.3	0	69.4			28	-		36		0810120110578	piece:12
 Stush Beef Patty	243	7.8	28.7	11.3	0	1.7	5.2	174	-		115		0628942314384
 Stush Chicken Patty	252	7.8	28.7	11.3	0	1.7	5.2	0	-		115		0628942314407
 Stush Jerk Chickn Patty	261	6.1	30.4	12.2	0.9	2.6	5.2	252	-		115		0628942314360
 Stush Lentil And Root Vegetable Patty	252	5.2	32.2	11.3	0.9	3.5	5.2	209	-		115		0628942843518
-Sunstart Bakery Stuffing Mix	355	6.5	77.4	1.6	3.2	3.2	0.6	242	-		31		0627553000600
+Sunstart Bakery Stuffing Mix	355	6.5	77.4	1.6	3.2	3.2	0.6	242	-		31		0627553000600	cup:62
 Sunterra Market Tradition Stuffing	148	6.1	18	5.6	2	1	0.7	242	-				0247412015721
-Swanson Stuffing Baked Turkey	125	5.5	16.2	4.2	3.9	1.3	0.8	342	-		383		0691479119142
-T&T Fish Ball with Fish Egg Stuffing	82	5.9	5.9	3.5	2.4	0	0	871	-		85		0800794015569
+Swanson Stuffing Baked Turkey	125	5.5	16.2	4.2	3.9	1.3	0.8	342	-		383		0691479119142	package:383
+T&T Fish Ball with Fish Egg Stuffing	82	5.9	5.9	3.5	2.4	0	0	871	-		85		0800794015569	piece:21.2
 T&T Fish Ball with Fish Roe Stuffing	180	9	14	10	0	0	0	900	-		100		0827510010783
-T&T Stuffed Fish Ball	189	11.1	15.6	8.9	8.9	15.6	0	833	-		90		6920732126615
+T&T Stuffed Fish Ball	189	11.1	15.6	8.9	8.9	15.6	0	833	-		90		6920732126615	plece:22.5
 Tesco Mixed feta stuffed peppers	149	3.9	12.2	9.1	10.7	1.3	2.5		-		4		5057753927394
-The Rice Box Stuff Fried Style Rice	357	8.6	78.6	1.4	5.7	1.4	0.4	657	-		70		0628149181048
-The Rice Box Stuff Pineapple Fried Rice	357	5.7	80	1.4	8.6	1.4	0.4	729	-		70		0628149412203
-The Rice Box Stuff Rice On The Go Thai Red Curry	371	5.7	78.6	2.9	5.7	1.4	2.1	671	-		70		0628149412210
+The Rice Box Stuff Fried Style Rice	357	8.6	78.6	1.4	5.7	1.4	0.4	657	-		70		0628149181048	package:70
+The Rice Box Stuff Pineapple Fried Rice	357	5.7	80	1.4	8.6	1.4	0.4	729	-		70		0628149412203	emballage:70
+The Rice Box Stuff Rice On The Go Thai Red Curry	371	5.7	78.6	2.9	5.7	1.4	2.1	671	-		70		0628149412210	emballage:70
 True North Seafood Stuffed Atlantic Salmon	195	15.9	3.5	12.4	0.9	0	3.5	204	-		113		0060719330164
-Viva Deli Savoury Stuffed Dumplings	187	8	26.7	5.3	1.3	1.3	1.3	400	-		75		0628011093028
-Watson Enterprise Fish Ball With Fish Egg Stuffing Sea Urchin Flavor	118	12.9	7.1	3.5	4.7	0	0	800	-		85		0800794015576
-Western Family Stuffed Manzanilla Olives With Pimento Paste	179	0.7	0	17.9	0	0	2.9	1429	-		14		0062639187361
-Western Family Stuffed Potato Skins	184	6.1	18.4	10.2	2	2	4.6	357	-		98		0062639379438
+Viva Deli Savoury Stuffed Dumplings	187	8	26.7	5.3	1.3	1.3	1.3	400	-		75		0628011093028	piece:15
+Watson Enterprise Fish Ball With Fish Egg Stuffing Sea Urchin Flavor	118	12.9	7.1	3.5	4.7	0	0	800	-		85		0800794015576	piece:21.2
+Western Family Stuffed Manzanilla Olives With Pimento Paste	179	0.7	0	17.9	0	0	2.9	1429	-		14		0062639187361	olive:2.8
+Western Family Stuffed Potato Skins	184	6.1	18.4	10.2	2	2	4.6	357	-		98		0062639379438	piece:49
 Whole Foods Olives Stuffed with Red Pepper	100	0.5	2.3	8.2	0.5	1.5	1	1038	-		25		0021251200000
 Whole Foods Spinach and Feta Stuffed Boneless Chicken Breast	100	11	1	6					-		100		0213255010018
 Wolski Tomato Peppers Stuffed With Cabbage	21	0.6	5.7	0	2.9	1.4		86	-		70		0664166051186

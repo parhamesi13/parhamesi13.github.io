@@ -1,7 +1,7 @@
 Tarczyński Kabanos exclusive chilli	535	27	4.5	45	1.5		19	983	-		105		5908230521522
 Snack It Kids Club Chicken Kabanos With Turkey	290	24	5.8	18	1.7		6.4	905	-				5908230537103
-Tarczyński Kabanosy Exclusive Wieprzowe	507	26	5.2	42	1.9	0	17	1080	4	250 301	8		5908230521485
-Kabrita Goat Milk Toddler Formula Powder	500	11.1	55.6	22.2	50	0	8.3	167	4	331	19		0839563000062
+Tarczyński Kabanosy Exclusive Wieprzowe	507	26	5.2	42	1.9	0	17	1080	4	250 301	8		5908230521485	kabanos:8
+Kabrita Goat Milk Toddler Formula Powder	500	11.1	55.6	22.2	50	0	8.3	167	4	331	19		0839563000062	tbsp:14.3
 Kabrita Goat milk-based JUNIOR NUTRITION	423	23.1	57.7	7.7	53.8	3.8	5.8	269	4	331			0839563000307
 Marcangelo Pork Sirloin Kabobs Souvlaki	112	20	1.9	2.5	0		0.9	431	4				0627907159169
 Dulano Turkey & Chicken Kabanossi with Pork	488	25	4.8	41	1.3	0.5	16	1240	4	250 301 401 460 509			20858520
@@ -11,7 +11,7 @@ Mini-kabanos	350	35	3	22	1	0	8	1360	-				0829183004250
 Pikok Kabanosy drobiowo-wieprzowe z serem	487	25	4.4	41	0.9	0.5	16	3100	4	250 301 401 460 509	100		20858537
 Tarczyński Polutry Kabanos Sausages	290	24	5.8	18	1.7	0	6.4	920	4	401			5908230514647
 Lidl Chilli Kabanossu	490	25	5.3	41	1.9	0.5	16	3100	4	250 301 401 460 509	30		20858513
-Tarczyński Chicken Kabanos	309	40	4.9	14	1.6		4.2	1376	-		50		5908230537172
+Tarczyński Chicken Kabanos	309	40	4.9	14	1.6		4.2	1376	-		50		5908230537172	packet:50
 The Deli Polish Pork Kabonos	497	24.7	5.7	41.7	2	0	16.7	3	-		30		4061462193361
 Tarczyński Gryzzale kabanosy z szynki z cielęciną	381	26	3.9	29	1.1		12	880	4	401	100		5908230522598
 Kabuto Noodles Chilli Chicken Ramen Noodles Imp	66	2.3	13.2	0.6	3	0.8	0.3	320	4		360		5060250611406
@@ -19,7 +19,7 @@ Böklunder Mini kabanossi	370	24	1	30	0.8		13	1480	4	250 300	24		4061458020565
 Kabaya Tough Gummies	320	8.4	73.8	0	53.7			49	4	150a 420 428 950 955	100		4901550271000
 Al Kabeer Chicken Seekh Kebabs	175	17	3.6	10.5	0.4	0.6	3.2	495	4	451 621	100		5033712160019
 Carambar and Co. (EDEKA) Kaba Bananen	370	0	93	0	89	0	0	4	-				3664346324458
-Serenity Kids Bison with kabocha squash & spinach	81	5.1	5.1	5.1	2	2	1	20	3		99		0868767000394
+Serenity Kids Bison with kabocha squash & spinach	81	5.1	5.1	5.1	2	2	1	20	3		99		0868767000394	pouch:99
 Shan Shami kabab	25	1	3	1	0	2	0	1100	4	551	10		0788821023148
 Takis KABOOM Tortilla Chips	536	7.1	60.7	28.6	3.6	3.6	8.9	714	4	110 129 160c 260 321 330 621	28		0757528051006
 Aldi Zesty Mediterranean Style Chicken Breast Kabobs	123	20.2	3.5	2.6					4	415	114		4099100007237
@@ -30,7 +30,7 @@ Hyproca Nutrition B.V Kabrita, Goat Milk Toddler Formula	474	15.8	57.9	21.1	57.9
 Berida By Penny Kabeljau	72	18	0	0				98	-				21007897
 Bihari kabab bbq mix	30	1	1	2	0		0	560	-				0788821044020
 Kabachkovaya ikra	90	1.3	16.7	5.3	6.7	0.3	0	627	-				3800740011765
-Mutalo Group Kabisa Pure	3	0.3	0	0	0				-		250	1	5906874145265
+Mutalo Group Kabisa Pure	3	0.3	0	0	0				-		250	1	5906874145265	can:250
 Golden Seafood Pacifischer Kabeljaufilet / Filet de Cabillaud / Pazifisches	77	18	0	0.1	0	0	0.1	59	-		100		4068261060955
 Harras Çiğ İç Kabak Çekirdeği	569	27	14	45	1.8				-				8684992011460
 Tarczyński Roślinne Kabanosy 3 Ziarna	415	21	17	29	8.6	6.9	7.2	1000	4	301 401 460 509	30		5908230530753
@@ -41,40 +41,40 @@ Shan Tikka Seekh Kabab	250	10	30	10	0	10	0	10000	4	330 551	100		0788821012029
 Kenton Hamur kabartma tozu	137	0.6	30	1.6	0		0.6	46	4	450 500	100		8690547040021
 Don Kabana	219	17.2	2.4	15.8	2		5.2	446	4	250 316 450 451 452	50		9326451061201
 Colonel Kababz Seekh Kabab	50	6	3	2	1	1	0.5	210	-		39		0892681000567
-Kabuto Frozen Roasted Eel	311	17.8	8.9	24.4	4.4	0	5.6	489	-		45		0081652201571
-Kabuto Honey Ginger Tea	389	0	94.4	0	55.6	0	0	0	-		18		0081652103554
-Marc Angelo Chicken Breast Kabobs Souvlaki	108	23.3	1.7	2.5	0	0	0.4	367	-		120		0627907017216
-Marc Angelo Chicken Breast Kabobs With Tzatziki Sauce	100	19.2	1.7	2.1			0.3	275	-		120		0627907155017
-Deep Kabuli Chana	371	17.1	65.7	2.9	2.9	14.3	0	0	-		35		0011433113366
+Kabuto Frozen Roasted Eel	311	17.8	8.9	24.4	4.4	0	5.6	489	-		45		0081652201571	fraction package:90
+Kabuto Honey Ginger Tea	389	0	94.4	0	55.6	0	0	0	-		18		0081652103554	t-bag:18
+Marc Angelo Chicken Breast Kabobs Souvlaki	108	23.3	1.7	2.5	0	0	0.4	367	-		120		0627907017216	kabob:60
+Marc Angelo Chicken Breast Kabobs With Tzatziki Sauce	100	19.2	1.7	2.1			0.3	275	-		120		0627907155017	kabob:60
+Deep Kabuli Chana	371	17.1	65.7	2.9	2.9	14.3	0	0	-		35		0011433113366	cup:140
 Dulano Turkey And Chicken Kabanossi	484	25	4.8	41	1.3	0.5	16	1220	-		100		4335619260313
 Ma us chicken kabobs	115	20.4	4.4	1.8	3.5		0	354	-				0627907075520
-Marc Angelo Shawarma Chicken Breast Kabobs	108	18.3	3.3	2.5	0.8	0	0.4	417	-		120		0627907116773
+Marc Angelo Shawarma Chicken Breast Kabobs	108	18.3	3.3	2.5	0.8	0	0.4	417	-		120		0627907116773	brochette:60
 Savera Dahi Ke Kabab	200	13.3	20	6.7	0	3.3	0	333	-				0628451370291
 Amanoya Kabuki Age	500	6.7	56.7	30				800	-		30		04901035
-Balai Kabute Mushroom Bagoong	417	0	33.3	33.3				917	-		6		0792649879719
-Barakah Eats Chicken Seekh Kabab	200	32.5	5	6.2	0	0	1.2	775	-		40		0628504721605
-Halami Kabanos	329	24	3.6	24	0.8		7.5	1141	-		36		5908230538520
-Handi Juicy Chicken Reshmi Kabab	169	20	6.2	6.9	0	1.5	1.5	508	-		65		0667064008580
-Hayters Turkey Breast Kabobs	96	20	0.8	1.2	0.8	0	0.3	440	-		125		0678836230733
-Hayter’s Farm Turkey Breast Kabobs	93	22.4	0	0.8	0	0.2	0.2	264	-		125		0678836230726
-Kabayan Pork Longanisa	267	13.3	14.7	17.3	13.3	0	6	653	-		75		0876182002961
-Kabayan Vermicelli Noodles	340	0	86	0	0	0	0	20	-		50		0876182003166
-Kabkeb Kibbeh Creations	178	8.9	26.7	5.6	0	4.4	1.1	356	-		45		0852653001060
-Kabkeb Kibbeh Creations Original Beef Kibbeh	289	8.9	33.3	13.3		6.7	2.2		-		45		0852653001008
-Kaboom Coating Mix	367	10	76.7	1.7	3.3	3.3		900	-		30		0090312477082
-Kaboom Jelly Fruit Jelly	50	0	12.5	0	10	0	0	75	-		40		6970866170718
-KandJu Holiday Candy Kabob	310	4.8	71.4	0	50	0		48	-		42		0809981000852
-Laxmi Kabuli Chana	367	22.4	59.2	6.1	4.1	10.2	0	61	-		49		0723246232010
-Marc Angelo Pork Sirloin Kabobs	112	20	1.9	2.5	0	0.6	0.9	438	-		160		0325407159169
-Marc Angelo Turkey Breast Kabobs	100	20	1.9	0.9	0	0.6	0.3	450	-		160		0627907111259
+Balai Kabute Mushroom Bagoong	417	0	33.3	33.3				917	-		6		0792649879719	tsp:6
+Barakah Eats Chicken Seekh Kabab	200	32.5	5	6.2	0	0	1.2	775	-		40		0628504721605	piece:40
+Halami Kabanos	329	24	3.6	24	0.8		7.5	1141	-		36		5908230538520	stick:36
+Handi Juicy Chicken Reshmi Kabab	169	20	6.2	6.9	0	1.5	1.5	508	-		65		0667064008580	piece:65
+Hayters Turkey Breast Kabobs	96	20	0.8	1.2	0.8	0	0.3	440	-		125		0678836230733	skewer:125
+Hayter’s Farm Turkey Breast Kabobs	93	22.4	0	0.8	0	0.2	0.2	264	-		125		0678836230726	skewer:125
+Kabayan Pork Longanisa	267	13.3	14.7	17.3	13.3	0	6	653	-		75		0876182002961	sausage:75
+Kabayan Vermicelli Noodles	340	0	86	0	0	0	0	20	-		50		0876182003166	cup:50
+Kabkeb Kibbeh Creations	178	8.9	26.7	5.6	0	4.4	1.1	356	-		45		0852653001060	piece:45
+Kabkeb Kibbeh Creations Original Beef Kibbeh	289	8.9	33.3	13.3		6.7	2.2		-		45		0852653001008	piece:45
+Kaboom Coating Mix	367	10	76.7	1.7	3.3	3.3		900	-		30		0090312477082	cup:120
+Kaboom Jelly Fruit Jelly	50	0	12.5	0	10	0	0	75	-		40		6970866170718	cup:40
+KandJu Holiday Candy Kabob	310	4.8	71.4	0	50	0		48	-		42		0809981000852	kabob:84
+Laxmi Kabuli Chana	367	22.4	59.2	6.1	4.1	10.2	0	61	-		49		0723246232010	cup:196
+Marc Angelo Pork Sirloin Kabobs	112	20	1.9	2.5	0	0.6	0.9	438	-		160		0325407159169	kabob:80
+Marc Angelo Turkey Breast Kabobs	100	20	1.9	0.9	0	0.6	0.3	450	-		160		0627907111259	skewer:80
 Narra Kababayan Watermelon Juice	43	0	10.6	0	8.3	0	0	40	-		250	1	0876182002510
-Sobey's Salmon KABOBS	120	16	1.6	4.8	0.8	0	0.8	36	-		125		0289050010041
+Sobey's Salmon KABOBS	120	16	1.6	4.8	0.8	0	0.8	36	-		125		0289050010041	kabob:125
 Starsky Pork Kabanos Natural Casing	220	20	0	15	0	0	5	820	-		100		0200500006179
-Switch Foods Plant-Based Kabab	208	15	6.7	14.2	0.8	4.2	5.8	317	-		120		6297001393802
-Takis Kaboom Ketchum Sriracha	520	6	60	28	6	4	4	700	-		50		0757528050825
+Switch Foods Plant-Based Kabab	208	15	6.7	14.2	0.8	4.2	5.8	317	-		120		6297001393802	skewer:60
+Takis Kaboom Ketchum Sriracha	520	6	60	28	6	4	4	700	-		50		0757528050825	chip:2.4
 Tarczynski Veal Kabanos	495	26	1.9	42	1.9		17		-				5908230534232
 Tarczyński Pork Kabanos	376	25	1.5	30	0.9		12	1259	-				5908230539831
-Unagi Kabayaki Frozen Grilled Eel	330	19	2	26	1	0	6		-		100		0745760637393
+Unagi Kabayaki Frozen Grilled Eel	330	19	2	26	1	0	6		-		100		0745760637393	paquet:200
 Uncles Smalls Goods Chicken Kabana	162	18.9	3.4	8.1	0		2.4	447	-		100		0793618517465
 Gyros ground lamb kabob	240	16	1.3	18.7	0		8	440	-				0621741199534
 Mini-kabanos beef	390	33	3	27	0	1	11	1880	-				0829183004373

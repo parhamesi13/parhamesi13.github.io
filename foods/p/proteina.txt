@@ -6,12 +6,12 @@ IDEAL PROTEIN10 Pan Integral con Proteína Vegetal	239	13.9	38.9	2.9	3.5	3.8	0.4
 Mercadona Iogurte natural proteína	52	10	3.1	0.5	3.1		0.1	40	1		120		8480000209085
 Hacendado Postre lácteo con arándanos +Proteínas	53	8.3	5	0.5	4.6	0	0.1	0	4	163 440 950 955			8480000210739
 Kirkland Signature Barras de proteína sin gluten	448	24	25	28	11	15	8		-		100		0096619016211
-Kirland Barras de proteína sin gluten	448	24	25	28	15	15	8	300	-		100		0096619020874
-Hacendado +Proteínas Chocolate	81	8.4	8.7	1.1	6.6	0.7	0.6	40	4	331 407 955	120		8402001021053
-Mercadona +Proteínas Mousse Chocolate	74	10	4.5	1.5	4	1	1	40	4	407 412 428 950 955	100		8402001026485
+Kirland Barras de proteína sin gluten	448	24	25	28	15	15	8	300	-		100		0096619020874	bar:40
+Hacendado +Proteínas Chocolate	81	8.4	8.7	1.1	6.6	0.7	0.6	40	4	331 407 955	120		8402001021053	natilla:120
+Mercadona +Proteínas Mousse Chocolate	74	10	4.5	1.5	4	1	1	40	4	407 412 428 950 955	100		8402001026485	mousse:100
 Morama Harina para hotcakes enriquecida con proteina	170	10.1	23.3	4					-		100		7503020188343
-Hacendado +Proteínas Natillas Creme Vainilla	77	10	5.8	1.5	3.6		1	40	4	331 407 950 955	120		8480000223111
-Hacendado +Proteínas Sabor Coco	61	8.3	5.7	0.5	5.2		0.5	39	4		120		8402001019845
+Hacendado +Proteínas Natillas Creme Vainilla	77	10	5.8	1.5	3.6		1	40	4	331 407 950 955	120		8480000223111	natilla:120
+Hacendado +Proteínas Sabor Coco	61	8.3	5.7	0.5	5.2		0.5	39	4		120		8402001019845	natilla:120
 Hacendado Pan tostado proteínas bajo en hidratos	409	46.5	13	21.4	1.7	11.3	3.1	440	4				8480000865267
 Mercadona FLAN +Proteinas	62	10	5.9	0.2	4		0.2	112	4	160b 955 965 968			8480000676351
 Danone Belux Soja Rica En Proteína	39	3	2.5	1.7	2.5	0.5	0.3	36	4	340 418	100		5411188553304
@@ -22,10 +22,10 @@ Natri Proteína en Polvo Whey Protein	430	60	30.7	7	24.7	0	5	407	-		30		77003043
 Mestemacher Pão Proteínas	262	21	11.3	12.5	2.9	10.1	1.7	480	4		50		4000446011376
 Hacendado Batido Sabor Stracciatella +Proteínas	52	7.1	4.1	0.7	3.9		0.5	48	4	202 418 440 955	280		8402001043819
 Mercadona Batido Proteína sabor tropical	50	7.2	4.3	0.4	3.8		0.3	48	4	440 955	280		8480000213785
-Enervit SpA Barrita con proteínas	385	33.3	38.3	16.7	1.8		9	78	4	322 420 422 965	60		8007640964060
+Enervit SpA Barrita con proteínas	385	33.3	38.3	16.7	1.8		9	78	4	322 420 422 965	60		8007640964060	bar:60
 Mercadona Sabor Fresa Morango +Proteinas	50	7.1	4.2	0.4	3.8		0.2	46			280		8480000213334
 Protein Milk Extra Proteina Loncoleche	41	4.6	5.1	0.2	4.5		0.1	70	4	450 451	200	1	7802910006690
-Abbott Proteina	45	9.1	2.1	0.5	0.3	1.2	0.2	76	-		330		0070074681689
+Abbott Proteina	45	9.1	2.1	0.5	0.3	1.2	0.2	76	-		330		0070074681689	carton:330
 Gallo +proteína	350	17	64	2	2.4		0.4	60	-				8410069021892
 Proteina Kaufland	375	50	23	13	1.9	0.5	6.7		-				8710283654747
 Continente Bebida Vegetal Soja +Proteína	49	5	1.5	2.5	0.7	0.4	0.3	40	4	170 340 418 955		1	5601312519447
@@ -37,17 +37,17 @@ Tu Proteína Sabor Cookie & Cream	372	30.2	39.2	13	3.4	0.2	7.7	228	-				84365878
 Birdman Proteína el polvo	381	71.4	7.1	2.4			0	833	-		42		7503025737348
 Enlinea Barras de Proteína Energy Chocolate	352	37.5	34.2	7.8	11	6.8	3	222	-				7804000003602
 Kellogg's Origins Proteína sabor Maple y Almendras	398	12.5	70	7.5	25	7.5	2.5	208	-		40		7501008082911
-Lion Proteína	369	82	4.1	0		4.1		779	-		24		0850002207521
+Lion Proteína	369	82	4.1	0		4.1		779	-		24		0850002207521	scoop:24.4
 Way Up Proteína Whey Concentrada baunilha	377	70	10	5	3.3	4.7	3	1	-		30		5601312110156
 Asia Green Garden Barrita de proteína sabor cookie dough - Vitalis	332	32.4	25.5	11.6	2.1	15.6	4.8	1	-		40		2014060112816
-GO ACTIVE pingo doce Panquecas proteína	237	13	31	6.2					-		40		5607047026977
+GO ACTIVE pingo doce Panquecas proteína	237	13	31	6.2					-		40		5607047026977	pancake:40
 Mimosa proteina morango	60	10	4.8	0.1	4.8	0.1	0.1		-		250		13298100
 Nestlé Aveia Farelo com Proteína	345	7.5	75	2	2.8	13.5	0	35	-		40		7891000425657
 Proteina - Isopure - Isopure - Isopure	323	80.6	0	0		0		774	-		31		0089094025953
 My Vay ESCALOPE con proteína de soja	232	12	16	12		5			-		100		2024060097112
 Hsn Proteínas	363	73.3	8.3	4	4.7		2.7	352	-		30		5056329521646
 Vegetalia Proteína de guisante texturizada	347	49.8	16.6	5	2.2	18	1.4	40					8422791011027
-Vitalis Barrita de Proteína Sabor Chocolate-Crunch	351	33.3	26.7	11.1		12.9	6.7	44	-		45		2002070047006
+Vitalis Barrita de Proteína Sabor Chocolate-Crunch	351	33.3	26.7	11.1		12.9	6.7	44	-		45		2002070047006	bar:45
 Big Barrita proteína lacasitos	376	29.2	46.5	13.2	8.3		9.3		-		60		0659675649955
 Flor Da Terra Proteína De Soja	268	50	16	0		18			-		50		7898371651128
 Vitalis Barritas proteína	383	24	49	11	34	3.3	5.4		-		31		22028020

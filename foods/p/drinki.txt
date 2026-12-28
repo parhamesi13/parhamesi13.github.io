@@ -4,7 +4,7 @@ Aquafina Purified Drinking Water	0	0	0	0							500	1	01210806
 Refreshe Purified Drinking Water	0	0	0	0					1		240		0021130240302
 Piątnica Skyr drinking yogurt – blueberry	78	6.5	9.5	1.5	9		1.1	31	4		350		5901939103099
 Sams purified drinking water	0	0	0	0	0	0	0	0	1				0078742079226
-Weikfield Drinking Chocolate	400	4.2	91.3	2	81.5		1.4		-		100		8901808000419
+Weikfield Drinking Chocolate	400	4.2	91.3	2	81.5		1.4		-		100		8901808000419	bottle:100
 WinCo Foods Purified Drinking Water	0	0	0	0	0	0	0	0	1		3		0070552002012
 Kroger Purified drinking water	0	0	0	0	0	0	0	0	1				0011110492135
 Torku UHT 1% Fat Drinking Milk	39	3	4.6	1									8680181160056
@@ -13,9 +13,9 @@ Purified Drinking Water	0	0	0	0	0	0	0	0	1		500	1	0011110877215
 Food Lion Drinking Water	0	0	0	0	0	0	0	0	1				0035826087683
 Chuao Chocolatier Spicy Maya drinking chocolate	467	10	60	26.7	50	6.7	15	117	4	322	30		0872629002068
 Drinking water	0	0	0	0	0	0	0	0	1			1	0760999046693
-Camino Intensely Dark Drinking Chocolate	424	6.1	69.7	15.2	27.3	8	9.1	30	3		33		0752612000137
+Camino Intensely Dark Drinking Chocolate	424	6.1	69.7	15.2	27.3	8	9.1	30	3		33		0752612000137	tbsp:11
 Genuine drinking chocolate	576	6.1	54.5	36.4	51.5		21.2	91	-				5902020305309
-Just Pure Drinking Yogurt	96	3	13.1	3.5	12.6		2.5		-		215	1	6923644287412
+Just Pure Drinking Yogurt	96	3	13.1	3.5	12.6		2.5		-		215	1	6923644287412	bottle:215
 Drinking chocolate	490	10	56.7	26.7	36.7	13.3	16.7	100	-				0758891075835
 Essentia Water Essentia enhanced drinking water	0	0	0	0	0	0	0	2	1	340 500	591	1	0657227001206
 Happy Belly Amazon Purified Drinking Water	0	0	0.9	0	0	0	0	0	1				0842379151606
@@ -43,7 +43,7 @@ Cadbury Drinking chocolate	387	4.8	82.2	2.3	75.7		1.4	8	4		15		9300617293194
 Cacoco Drinking chocolate 65% golden dark	600	10	40	45	15	10	30	250	3		20		0851242006028
 Niagara Distilled Drinking Water	0	0	0	0	0	0	0	0	1			1	0027541000689
 Baladna Drinking Greek Style Apple Cereal Yoghurt	96	9	10	2.2	2		1.5	90	4	1442 150a 202 330 340 440 452	100	1	6300900239512
-Chuao Chocolatier All Natural Gourmet Drinking Chocolate	467	10	56.7	30	46.7	6.7	16.7	100	4	322	30		0872629002051
+Chuao Chocolatier All Natural Gourmet Drinking Chocolate	467	10	56.7	30	46.7	6.7	16.7	100	4	322	30		0872629002051	tbsp:10
 Clover Valley Purified Drinking Water	0	0	0	0	0	0	0	0	1				0027541010770
 Mayday Emergency drinking water	0	0	0	0	0	0	0	0	1				0753962730019
 Mibmor Organic drinking chocolate	367	6.7	90	3.3	63.3	6.7	1.7	133	3		30		0853081002001
@@ -56,14 +56,14 @@ The Kroger Purified drinking water	0	0	0	0	0	0	0	0	1				0011110421425
 Hill Country Fare Purified drinking water	0	0	0	0	0	0	0	0					0041220267057
 Laura Lynn Purified Drinking Water	0	0	0	0	0	0	0	0	1				00050158
 Weis Quality Purified Drinking Water	0	0	0	0	0	0	0	0					0041497436965
-Hotel Dark 85% Drinking Chocolate	600	11.4	34.3	51.4	14.3	11.4	51.4	0	-		35		5055365693317
+Hotel Dark 85% Drinking Chocolate	600	11.4	34.3	51.4	14.3	11.4	51.4	0	-		35		5055365693317	sachet:35
 Niagara drinking water	0	0	0	0	0	0	0	0	-				0027541000481
 Mariano’s Purified Drinking Water	0	0	0	0	0	0	0	0	1				0011110057709
 Hotel Chocolate Ginger Drinking Chocolate	571	8.6	45.7	40	31.4	8.6	25.7	0	-		35		5055365696493
 Sainsbury's Indulgent Drinking Chocolate	77	3.9	10.3	2.1	10	0.7	1.3	31	-				5063334026233
 Clipper Super cosy drinking chocolate	395	8.8	64.9	8.4	60.1	9.3	5.2	40	3		18		5021991938795
 Sainsbury’s Taste the Difference Belgian Dark Drinking Chocolate	545	10.3	31.3	39.4	26.5	12.3	24.9	24	4	322	280		00329897
-Avalanche Drinking Chocolate	64	4.2	2.5	2.5	0.1	0.2	1.7	108	4	322 968	12		9421902404375
+Avalanche Drinking Chocolate	64	4.2	2.5	2.5	0.1	0.2	1.7	108	4	322 968	12		9421902404375	scoop:6
 Cadbury Original drinking chocolate	404	6.4	76	5.8	73	9.3	3.4	8	4	501			5000312000687
 M&S Collection Belgian 50% Milk Drinking Chocolate	566	8.3	41.1	39.7	38.6	6	24.3	57	4	322	35		29467051
 Hotel Chocolat The Everything Selection Drinking Chocolate	577	8.4	33	43.3	29.4	10.1	26	48	-				5055365677171
@@ -73,8 +73,8 @@ Clipper: Drinking Chocolate Sachets - 28G	379	12.4	72.3	3.4	70.5		2.1	360					50
 Tesco Orange Flavour Drinking Chocolate	84	3.5	12.3	2.1	11.3	0.6	1.3	35	4		20		5063250544569
 Filsingers Organic Well Cultured Drinking Vinegar Ginger	0	0.3	0	0	0	0	0	282	-				0063930000502
 Mink Chocolates Drinking Chocolate	464	4	22	38	18	6		16	-		50		0670888100231
-Soma Dark Side of the Mug Drinking Chocolate	531	6.2	59.4	28.1	43.8	6.2	18.8	16	-		32		0644216956432
-Soul Chocolate Peppermint 60% Drinking Chocolate	429	10.7	57.1	28.6	35.7	21.4	16.1	0	-		28		0628250785128
+Soma Dark Side of the Mug Drinking Chocolate	531	6.2	59.4	28.1	43.8	6.2	18.8	16	-		32		0644216956432	tbsp:10.7
+Soul Chocolate Peppermint 60% Drinking Chocolate	429	10.7	57.1	28.6	35.7	21.4	16.1	0	-		28		0628250785128	tbsp:9.3
 Chilli drinking chocolate	567	7.6	30.9	42.8	27.1	12.1	25.6		-				5055365696523
 MINT dark Drinking Chocolate/chocolat à boire	531	6.2	59.4	28.1	43.8	6.2	18.8		-				0644216956739
 Skyr drinking yogurt	78	6.5	9.5	1.5	9		1.1		-				5901939103259

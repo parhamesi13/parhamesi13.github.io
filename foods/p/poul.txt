@@ -26,8 +26,8 @@ Poulain Chocolat Noir 70%	539	7.6	34	44	0.5	11	27	10	4	322 965	20		3664346354813
 La Mère Poulard Le Sablé pur beurre	501	6.8	70	22	20	4.6	15	104	4		62		3472860001058
 Fleury Michon Blanc de Poulet Rôti à la Broche	104	21	0.5	2	0.5	0	0.5	720	4	150a 301	30		3095756196012
 Korean food style Udon saveur poulet	154	4.2	32	0.5	2.2		0.2		-		173		12014901
-Lidl Produit à base de viande de poulet traité en solution, cuite	118	18	2	4	1	0	2	630	4	250 262 326 407 450	10		4056489555056
-Knorr Chicken Poulet Instant Bouillon	147	8.8	29.4	0	29.4			15000	4	330 428 552 621 627 631	3		0066345700159
+Lidl Produit à base de viande de poulet traité en solution, cuite	118	18	2	4	1	0	2	630	4	250 262 326 407 450	10		4056489555056	slice:10
+Knorr Chicken Poulet Instant Bouillon	147	8.8	29.4	0	29.4			15000	4	330 428 552 621 627 631	3		0066345700159	tsp:3.4
 La Mère Poulard La grande galette	512	7.5	63	25	22	3.6	17	104	4		17		3472860001706
 Pierre Martinet Taboulé au poulet à la ciboulette	171	5.5	20	7.2	3.6	2.3	0.8	380	4	202			3281780085105
 Herta le bon poulet sans nitrite -25% de sel	101	21	0.9	1.5	0.5	0	0.7	520	4	150a 261	100		3154230817468
@@ -38,7 +38,7 @@ Fleury Michon Filet De Poulet Rôti	112	23	0.5	2	0.5		0.6	600	4	150a 300	27		330
 St Michel Madeleines aux œufs de poules élevées en plein air	476	5.7	52	27	22	1	2.5	352	4	422 450 471 500			3178530410136
 Fleury Michon Risotto poulet & cèpes, crème fraîche, petits oignons	129	5.6	14	5.6	0.8	0.5	2.9	264	4		280		3302740606106
 Nestlé KNACKI saucisses au poulet	207	16	2.1	15	1.4	0	4.4	723	4	250 316	70		7613035289291
-La Mère Poulard Le Palet	517	6.8	65	26	21	4.3	17	140	4		16		3472860004011
+La Mère Poulard Le Palet	517	6.8	65	26	21	4.3	17	140	4		16		3472860004011	biscuit:15.6
 Bordeau Chesnel Rillettes au poulet roti en cocotte	358	15.1	0.5	32	0.5		15.8	452	3		40		3024720026994
 WeightWatchers Couscous Oriental légumes cuisinés et poulet	93	6.8	11	2.1	2.2	1.4	0.3	264	4		300		3248832940522
 Sodebo sandwich mega baguette 270g poulet oeuf	291	9.8	30	14	3.3	2.8	1.4	520	4	471	270		3242272921059
@@ -54,7 +54,7 @@ Père Dodu Cordon Bleu Poulet	201	14	15	9.1	1.5	2.1	2.1	440	4	202 300 331	100		3
 Tanoshi Nouilles poulet teriyaki	84	1.6	10	4.1	0.6	0.5	0.5	296	4	330 500 635	65		3229820762043
 Picard Aiguillettes de poulet au miel et épices, semoule et légumes	123	8.4	17	1.5	4.9	4.7	0.3	140	4		330		3270160862481
 Daunat XXL poulet rôti crudités	224	8.1	28	8.8	2.9	3.4	0.9	440	4	316 326 451	230		3367651000832
-Epi d'Or Wrap de poulet et bacon sauce au poivre	317	9.8	51	7.8	3	2	1.5	354	4	282 296 422 500	60		3564700816479
+Epi d'Or Wrap de poulet et bacon sauce au poivre	317	9.8	51	7.8	3	2	1.5	354	4	282 296 422 500	60		3564700816479	tortilla:60
 Fleury Michon Allumettes de poulet	130	19	0.5	6	0.5	0	2	520	4	150a 250 267 300 301 326			3302740024504
 Sodebo salade garden Caesar poulet rôti sauce Caesar	161	9.8	7.1	10	1.2	1.6	2.4	344	4		240		3242274500054
 Formule EXPRESS Poulet et petites pâtes sauce aux champignons	130	7.8	16	3.4	1	1.1	2.1	236	4		300		3270160695881
@@ -70,7 +70,7 @@ Saint Alby Blanc de poulet 100% filet	106	20	0.8	2.4	0.8	0.5	0.6	512	4	250 407	1
 Bouillon de poulet Loney’s	273	1.8	54.5	0	18.2	0	0	10000	4	150 621 627 631	6		0069636005001
 Ferme Onésime Pouliot Framboise	49	1.2	5.8	0.8	5.4	4.3	0.1	2	1				0627843460480
 Nutri Poules en liberté	152	10.9	2.2	9.8	0	0	3.3	130			46		0061719011619
-Frittos Chicken Poulet	240	10	26	10	2	2	2	320	3		50		0628942323829
+Frittos Chicken Poulet	240	10	26	10	2	2	2	320	3		50		0628942323829	piece:25
 Null Bouillon poulet	4	0.4	0.4	0	0.4	0.7	0	308	4	414			0060383216191
 St-Hubert Soupe poulet et riz	36	1.6	6.4	0.2	0.4		0	228	-				0066701003900
 Pâté PORC, POULET et VEAU	180	8	5	14	1	1	4.5	640	-				06436237
@@ -100,7 +100,7 @@ Herta Blanc de poulet sans nitrite -25% de sel	106	21	0.9	2	0	0	0.7	480	4	150a 2
 Brets Chips Tajine au poulet	527	6.4	51	32	2.9	4.8	2.7	400	4		30		3497917004226
 Saint Alby Blanc de poulet sans nitrite	109	21.6	0.8	2.1	0.8	0.5	0.6	0	4	150a 300	100		4056489613329
 Bordeau chesnel Rillettes de poulet rôti	358	15.1	0.5	32.8	0.5	0	15.8	452	3		40		3024720026895
-L'Atelier Père Dodu Nuggets De Poulet 100% Filet	228	16	18	10	0.7	1.1	1	200	3		200		3596690773104
+L'Atelier Père Dodu Nuggets De Poulet 100% Filet	228	16	18	10	0.7	1.1	1	200	3		200		3596690773104	nugget:28.6
 Mix Coffret Poulet Avocat	204	5.4	19	11	3.7	2.7	1.4	156	4	322 331 422 500			3700009269114
 Colruyt Kipfilet Filet de Poulet	96	23	0	0.6	0	0	0.2	669	-		30		5400141753882
 Picard Boulette de Poulet Semoule	131	7.3	14	4.6	2.6	1.8	1.5	280	3		300		3270160865284
@@ -111,8 +111,8 @@ Père Dodu L'escalope Cordon Bleu Poulet	201	15	13	9.2	1.8	2.2	2.3	480	4	202 300
 Blanc de Poulet	105	20	0.9	2.4	0.9	0.5	0.7	720	4	150a 300			3256222807799
 Fleury Michon Blanc de poulet - Halal	100	21	1.7	1.7	1.7	0	0.3	2	4	150a 301	30		3095751394017
 Knorr Soupe Saveur Poule au Pot	24	0.7	4.2	0.5	0.6	0.5	0.1	284	4	304 307 392	100		3011360007438
-Wong Wing Poulet général tao	125	8.5	18	2.2	10.5	0.5	0.5	175	4	150a 211 415	200		0069459021271
-Flamingo Lanières de poitrine de poulet	225	16.1	14.9	8.5	0.1	0.6	1.9	83	4	175 412 460	80		0065137790026
+Wong Wing Poulet général tao	125	8.5	18	2.2	10.5	0.5	0.5	175	4	150a 211 415	200		0069459021271	pouch:200
+Flamingo Lanières de poitrine de poulet	225	16.1	14.9	8.5	0.1	0.6	1.9	83	4	175 412 460	80		0065137790026	strip:40
 Picard Émincés de poulet conchiglie complètes et légumes à l'italienne	98	7.9	10	2.2	2.7	3.1	0.7	128	4		350		3270160862870
 Sodebo Pasta Salade Poulet Rôti Caesar	170	8.8	13	8.8	0.6	1.9	1.8	284	4		250		3242274700058
 Campbells Soupe poulet & gumbos	50	1	7	1.5	2		0.5	640	4	330		1	0063211010817
@@ -121,12 +121,12 @@ Campbell Bouillon de poulet	6	1.2	0.4	0	0.4		0	0	4	392 903	250	1	0063211276374
 Fleury michon Aiguillettes de poulet - 25% de Sel*	118	24	2	1.5	2		0.2	511	4	326	150		3095756622016
 Null Base de poulet rôti	250	16.7	33.3	0	16.7	0	0	5833	4				0098308242147
 Irresistible Pad thai au poulet	116	5.5	16.4	2.5	4.7	0.7	0.4	280	4	1400 202 270 330 415			0059749934138
-La Cage Aile De Poulet	160	16	3	10	1	0	3	630	4	330 412 415	100		0850715000020
+La Cage Aile De Poulet	160	16	3	10	1	0	3	630	4	330 412 415	100		0850715000020	wing:33.3
 Our Compliments Bouillon de poulet	4	0.4	0.4	0	0.4	0	0	46	4			1	0055742548136
 Ilios Bouillon de poulet	1	0.4	0	0	0	0	0	244	4				0751488668908
 Picard Poulet Tikka et riz basmati	146	12	15	4	1	1.6	1.4	176	4	407	350		3270160218653
 Maple Leaf Flocons de poulet	100	16.4	0	6.4	0	0	1.8	636	-		55		0063100231545
-Flamingo Ailes de Poulet BBQ	180	17	2	11			3	620	-		100		0065137877307
+Flamingo Ailes de Poulet BBQ	180	17	2	11			3	620	-		100		0065137877307	wing:25
 Mr. Noodles Mr.noodles bowl poulet piquant	455	9.1	67.3	16.4	3.6		8.2	982	-				0059491009078
 Salami poulet	180	12	6	12	2	0	4	800	-				0685958000076
 Soupe récolte d’automne au poulet	36	2	6.4	0.4	0.4		0.1	188	4	270			0066701006239
@@ -137,14 +137,14 @@ Bouillon de poulet	4	0.4	0	0	0		0	244	-				0059749973885
 Irresistibles Poulet tikka	113	6.4	15.8	2.6	1.5		0.6	219	-				0059749975131
 Poulet parmesan	211	10.6	15.5	12.7	4.2	1.4	2.8	331	-				0060249005419
 Sauce bbq poulet cote levées	200	0.7	46.7	0.7	46.7		0.7	400	-				0628176089164
-Viandes Biologiques De Charlevoix Cretons de Poulet	188	12.5	6.2	12.5	0	0	1.9	750	-		55		0880446000068
+Viandes Biologiques De Charlevoix Cretons de Poulet	188	12.5	6.2	12.5	0	0	1.9	750	-		55		0880446000068	tbsp:18.3
 Tanoshi Nouilles en soupe saveur POULET	76	1.3	11	2.9	0.9	0.4	0.6	400	4	452 466 471 500 551 621 627 631	100		3229820783017
 Daunat Champêtre poulet rôti & emmental mimolette	204	7.3	20	10	3.5	1.6	2.7	264	4	160b 262 322 326 415 451 500	320		3367651008456
 Fleury michon Filet de Poulet - 25% de Sel*	116	24	0.5	2	0.5	1.4	0.6	165	4	150a 267	30		3095754972014
 Marie Risotto au Poulet et Champignons à la crème	129	5.3	17	4.1	0.6	0.6	2	236	3		100		3248830720188
 Daunat XXL Poulet rôti mayonnaise	259	9.7	26	12	2.6	3.3	1.3	480	4	261 316 326 451	230		3367651002416
 Le Gaulois Jambon de poulet	132	18	0	6.7	0	0	2	600	4	300 301 326			3266980033972
-Carrefour BIO Oeufs de poules élevées en plein air* *Conformément au mode de	140	13	0.5	9.8	0.5	0	2.6	124	1		60		3245412846991
+Carrefour BIO Oeufs de poules élevées en plein air* *Conformément au mode de	140	13	0.5	9.8	0.5	0	2.6	124	1		60		3245412846991	egg:60
 Picard Filet de poulet sauce chorizo et gnocchis et legumes du soleil	126	7.6	14	3.9	2.2	1.6	1.3	200	2		350		3270160865321
 Jardin Bio étic Couscous poulet et curcuma	119	4.6	14	4	1.5	4.1	0.9	256	3				3456300007930
 le Gaulois Frites de poulet	251	13	16	15	1.9	0	3	440	4		100		3266980134693
@@ -207,13 +207,13 @@ Daisuki Nouilles Saveur Poulet Teriyaki	96	2.5	12	4.1	0.5	0.7	0.4	296	4	150a 330
 Carrefour Grignottes de poulet rôties Saveur chorizo	193	19	1.8	12	0	1.1	3.4	480	4	407			3560071465520
 Volae Filet de poulet	105	23	0.5	1.6	0.5	0.5	0.5		-		100		01122123
 Fleury Michon Poulet rôti	167	22.7	0.8	8.4	0.8		2		-		75		6065758913013
-La Cage Ailes de poulet	180	17	6	11	2	1	3	488	4	330 415	100		0850715000051
+La Cage Ailes de poulet	180	17	6	11	2	1	3	488	4	330 415	100		0850715000051	wing:33.3
 Sun Chef Lanières de poitrine de poulet sur le grill	110	22	2	1.5	0	0	0.4	360	4	202 211 631	115		0619893610557
 Sélection Poulet et gombos	48	2.4	8.8	0.4	0.8	1	0.2	544	4	330 621	125	1	0059749918022
 Better than bouillon base de poulet roti	167	16.7	16.7	0	16.7			11333	4		6		0098308002925
 Campbell’s Everyday Gourmet Poulet thaï riz	270	6	16	20	3	1	7	890	4		250	1	0063211215939
 Cuisine minceur Poulet grillé & légumes	71	5.2	8.5	1.7	1.4	1.4	0.7	278	4	270 407 415	212		0055000610605
-Exceldor Bouché Poulet Tandoori grillées	110	21	2	2.5	0	0	0.5	330			100		0062201185078
+Exceldor Bouché Poulet Tandoori grillées	110	21	2	2.5	0	0	0.5	330			100		0062201185078	bite:20
 Healthy Choice Poulet épicé général Tao	101	5.2	17.6	1.1	3.9	1.3	0.3	190	4		306		0072655404656
 Loney's Chicken Poulet	273	0	54.5	0	18.2			14500	4	621	6		0069636004998
 President's Choice Butter Chicken Poulet au beurre	129	5.7	15.1	5.1	1.7	0.3	2.9	300	4	160c 330 407 433 466 471	350		0060383715793
@@ -224,12 +224,12 @@ Cuisine vie Bol poulet, Sésame et brocoli	154	9.5	20.9	4.5	5	3	0.7	249	4				005
 Flamingo Pepites de poitrine de poulet	160	8	13	8	0		1	180	-		70		0065137790002
 La Cage Ailes de poulet- ranch	180	15	3	12	1	0	3.5	480	4	330 412 415			0850715000143
 La petite poule	119	1	13	7	12		4.5	15000	4	322	22		0067456702162
-M&M Food Market Langette de poulet	208	12.8	17.6	9.6	1.6	0.8	1.6	440	3		125		0661815003534
-Olymel Medaillon de poulet	143	21	1	5.7	0	0	1.4	400	4	150 150c 211 631	105		0065137503596
+M&M Food Market Langette de poulet	208	12.8	17.6	9.6	1.6	0.8	1.6	440	3		125		0661815003534	strip:50
+Olymel Medaillon de poulet	143	21	1	5.7	0	0	1.4	400	4	150 150c 211 631	105		0065137503596	medallion:105
 Rooster Mélange à bouillon de poulet	10	0.5	2	0	0	0	0	1000	4	392 621 627 631	5		0061483006002
 GoBIO Cubes De Bouillon De Poulet	18	0	2	1	0	0	0	2	1		4		0687789051173
 Asian Inspiration Poulet aux chili thaï doux	300	14	39	11	13	1	1	400	3		130		0881621003713
-Compliments Bouillon de poulet	4	0.4	0.4	0	0.4	0	0	360	1		250	1	0055742549836
+Compliments Bouillon de poulet	4	0.4	0.4	0	0.4	0	0	360	1		250	1	0055742549836	cup:250
 Great Value Frites de poulet	246	10.5	28.1	10.5	0	1.8	1.8	333	4	412			0627735019031
 Knorr Bouillon de poulet	341	6.8	22.7	22.7	0		11.4	14773					0055220000071
 Knorr Mélange à Soupe 6 Cubes (bouillon Clair De Poulet)	259	0	17.2	25.9	0	0	17.2	10000			6		05522149
@@ -237,9 +237,9 @@ Nestle Poulet parmigiana	112	6.7	14.2	3.4	1.9	1.1	0.9	205	4	330 415			0055000563
 Null Ailes de poulet	200	17	2	13			4	690			100		0850715000037
 Selection Bouillon de poulet	200	3	40	0	10	0	0	6200	4	415 621 627 631	10	1	0059749952309
 Selection Mélange pour bouillon instantané poulet	273	1.8	54.5	0	18.2		0	9273	4	631			0059749879958
-Simply Poultry Chicken Nuggets	217	11.7	20	10	0	1.7	1.7	317	4	412	60		0829854400848
+Simply Poultry Chicken Nuggets	217	11.7	20	10	0	1.7	1.7	317	4	412	60		0829854400848	chicken nugget:20
 St-Hubert Soupe poulet et nouilles	36	2.4	5.2	0.6	0.4		0.2	312	-			1	0066701001500
-Zabiha Halal Languette de poulet	222	11.1	20.8	11.1	1.4	1.4	2.1	458	4	412	72		0067714007923
+Zabiha Halal Languette de poulet	222	11.1	20.8	11.1	1.4	1.4	2.1	458	4	412	72		0067714007923	languette:36
 Campbells Crème de poulet (sans sel ajouté)	88	1.6	8	5.6	0	0	1.6		4	160a			0063211232110
 Compliments Salade de poulet	210	11	1	18	0	0	1.5	240	-				0068820129509
 Compliments Saucisses fumees au poulet	90	5	2	7	0		2		4	250 262 316 325			0068820121701
@@ -250,18 +250,18 @@ Boulettes de poulet	200	10	4	14	0		2	600	4				0829810937036
 Pinty’s Croustillantes Ailes de Poulet	190	19	4	11	0	0	3	400	3				0069094634775
 Compliments Oeufs de Poules éleveés en liberté	152	12.4	1	10.5	0	0	3.3	124	-		105		0055742561975
 Great Value Bol nutritif poulet barbecue	113	7.3	17.3	2.3	4.7		1	220	-				0627735014555
-Hungry-man Poulet frit	147	6.7	17.5	5.6	5.3	1.9	1.1	342	4	330 414 415 471 621	360		0063211083163
-Mina Foods Lanieres de poitrine de poulet	212	12.5	16.2	11.2	0	1	2.5	375	-		80		0063100297121
+Hungry-man Poulet frit	147	6.7	17.5	5.6	5.3	1.9	1.1	342	4	330 414 415 471 621	360		0063211083163	package:360
+Mina Foods Lanieres de poitrine de poulet	212	12.5	16.2	11.2	0	1	2.5	375	-		80		0063100297121	strip:40
 Primo Savoureuse au poulet	36	2.4	4.8	0.8	0.4		0	232	4				0055900005549
-Watson Ridge Nos pop-corn au poulet	233	11.7	18.3	13.3	0	0	1.7	400	-		60		0829810933595
+Watson Ridge Nos pop-corn au poulet	233	11.7	18.3	13.3	0	0	1.7	400	-		60		0829810933595	pieces per:10
 Clover leaf Gueuleton Poulet	212	10.1	20.2	10.1	5.1		1.5	616	-				0061362433738
 Dr Isabelle Poulet a l'asiatique	131	6.9	16.3	4.3	2.3	1.7	0.4	100	-		350		0627788000369
-Flamingo Ailes de poulet buffalo	170	16	5	10	2	0	2.5	1	-		100		0065137877321
+Flamingo Ailes de poulet buffalo	170	16	5	10	2	0	2.5	1	-		100		0065137877321	aile:25
 Flamingo Languette de poulet	160	9	11	9	1	0	1		-				0065137790491
 Irresistibles Poulet général tao	140	4.9	21.5	3.4	3.4	0.8	0.6	226	-		265		0059749932899
 La mère Poulard Cookies pomme caramel	476	5.8	67	20	29.5	0	15	328	-				3472860407843
 Maple Leaf Croquette de poulet	227	13.9	15.7	12.2	2.6		1.7	164	-				0063100421335
-Marsel Poulet Chicken Sandwich	250	10.6	23.8	13.1	3.1	1.3	1.9	538	-		150		0629172050127
+Marsel Poulet Chicken Sandwich	250	10.6	23.8	13.1	3.1	1.3	1.9	538	-		150		0629172050127	sandwich:150
 Nos Bouchées de Poitrine de Poulet Jumbos	192	13.6	20	6.4	0	0.8	0.8	520	-				0829810934400
 Pacific Bouillon de poulet	4	0.4	0.4	0	0	0.6	0	240	4	100 392 903			0052603054072
 Pol I Bic Sandwich au poulet	213	14.7	26	5.3	3.3	0.7	1	527	-		150		0772625240450
@@ -270,7 +270,7 @@ St-Hubert Crème de poulet	54	3.7	6.1	1.4	0.7		1	271	-		295		0066701001524
 Uncle Ben's Natural Select Poulet rôti et riz sauvage	400	10	76.7	1.7	0		0.3	1000	-				0058496300463
 Wrap poulet club	283	15	28.9	11.7	2.2	2.2	2.8	894	-				0692000000083
 Blue Menu Bouillon de poulet	4	0.4	0.4	0	0.4		0	48	4				0060383216405
-Hungry Man Bandes de poulet a la buffalo	123	5.5	10.1	6.8	4	1.3	2.2	237	4	160a 330 339 414 415 471 500 621 627 631	455		0063211065015
+Hungry Man Bandes de poulet a la buffalo	123	5.5	10.1	6.8	4	1.3	2.2	237	4	160a 330 339 414 415 471 500 621 627 631	455		0063211065015	package:455
 Seitan végé-poulet	212	23.5	10.6	8.2	1.2		0.6	576	-				0776239012540
 2 Cuisses De Poulet De Grain Confites	160	18	0	10	0		2.5	340	-				0679205001022
 Ailes de poulet	160	16	3	10	1		3	630	-				0850715000068
@@ -278,7 +278,7 @@ Ailes de poulet sel et poivre	190	18	3	12	0	0	4	470	-				0059749964623
 Campbell's Crémeuse poulet et nouilles	80	2.8	5.6	5.2	0.8		1.2	300	-				0063211245493
 Campbells Bouillon de poulet a la thai	7	0.2	0	0	0		0		-				0063211250619
 Compliments Pepites de poulet pannés entierement cuites	245	9.4	22.6	13.2	0		1.9	396	-				0055742551709
-Flamingo Pépite de poulet	217	11.6	17.4	11.6	0	1.4	0.7	304	-		69		0065137877567
+Flamingo Pépite de poulet	217	11.6	17.4	11.6	0	1.4	0.7	304	-		69		0065137877567	nugget:23
 Flamingo Style poulet frit	270	14	20	15	4		1.5	470	-				0065137790057
 Habitant Soupe poulet et riz	28	0.8	4.4	0.8	0.4		0.2	364	-				0063211311471
 Imagine Bouillon de poulet	4	0.4	0.4	0	0.4		0	224	-				0084253242493
@@ -286,7 +286,7 @@ Irrésistibles Burrito au poulet plat congelé	127	7.3	14.3	4.7	1	1.7	1.7	217	-	
 Irrésistibles Risotto au poulet	117	6.8	15.5	3.4	0.4		1.1	238	-		100		0059749975124
 Lanière de poulet	130	23	5	3	2		0.5	450	-				0627907099908
 Lasagne au poulet	132	10.1	10.1	5.7	0.4		2.2	229	-				0661815003695
-Mikes Poulet BBQ à l'ouest	263	13.4	30.9	9.8	7.2	1	4.1	629	-		194		0628456832022
+Mikes Poulet BBQ à l'ouest	263	13.4	30.9	9.8	7.2	1	4.1	629	-		194		0628456832022	pizza:776
 No Name Bouillon concentré poulet	150	2	40	0	10		0	8000	-				0060383022471
 Pain de viande simili-poulet	333	0.7	6.7	33.3	0		3.3	767	2				0068553030516
 Pepites de poulet panees	245	9.4	22.6	13.2	0	1.9	1.9	396	-				0055742566895
@@ -304,9 +304,9 @@ Sauté sensations poulet grillé teriyaki	75	5	12.2	0.8	2.5		0.2	272	-				001380
 Selection Bouillon de poulet concentré	351	5.3	70.2	0	17.5		0	10000	-				0059749873017
 St-Hubert Pâté au faux poulet sans viande	234	5.3	26.6	12.2	2.1	1.6	4.8	351	-				0066701011318
 Tajine de poulet	103	6.9	10.9	4	1.1		0.4	140	-				0627788000123
-Canabec 2 Cuisses De Poulet À La Portuguaises	230	16	2	17	1	1	4	150	-		100		0877914002631
-President’s Choice Poulet À L’orange	127	4	20	3.7	4.7	1	0.7	240	-		300		0060383105969
-Simply Poultry Crispy Chicken	210	16	11	11	0	0	2	440	-		100		0829854789844
+Canabec 2 Cuisses De Poulet À La Portuguaises	230	16	2	17	1	1	4	150	-		100		0877914002631	g de viande:1
+President’s Choice Poulet À L’orange	127	4	20	3.7	4.7	1	0.7	240	-		300		0060383105969	tray:300
+Simply Poultry Crispy Chicken	210	16	11	11	0	0	2	440	-		100		0829854789844	piece:100
 Volailles des Cantons Ailes de poulet douces	330	27	4	23	3	0	8	750	-		100		0834105103096
 Escalopettes de poulet sauce à l’italienne	183	12.7	13.4	8.5	2.8		1.8	408	-				0063100451318
 Poulet au beurre troisfoisparjour	179	16.4	5.7	10.7	2.9		7.1	286	-				0623798006520
@@ -342,7 +342,7 @@ Jumbo Bouillon de poulet	152	6.4	26	2.5	6	0.4	0.4	23244	4	621			8410300102854
 Profi Poultry pâté with tomatoes	187	8.4	6.7	14	1.4	0.6	4.5	551	4		100		5901696000051
 Snv Hauts de cuisse de poulet hallas	206	17	0.5	15	0.5		4.9	80					3571320022395
 L'etal Du Volailler Hauts de cuisse de poulet	208	16.9	0.5	15.5	0.5		7.3	120	-		100		20243616
-Parador Poulet Chicken Bouillon concentré Bouillon concentrado	150	1	30	2				8300	4	330 415 621 627	10	1	0772288000507
+Parador Poulet Chicken Bouillon concentré Bouillon concentrado	150	1	30	2				8300	4	330 415 621 627	10	1	0772288000507	bottle:10
 KJ poultry Chicken tenders	224	24.7	29.4	1.8	2.4	2.4	0	600	4	341 412 500	85		0894792002638
 Selection La Mere Poulard	516	6.5	67.7	22.6	22.6	3.2	12.9	210	-		31		0639460408998
 Daunat Poulet rôtis crudités	259	8	32	11	4		1		-		230		00991722
@@ -353,36 +353,36 @@ Essentials Poulet Tikka Masala	128	5	16	4.9	2.7	0.7	2.5	280	-				27022009
 L'etal Du Volailler Poulet PAC jaune	172	20	0.5	10	0.5	0	2.9	68	-				20296001
 Findus Nuggets de Poulet	246	14	22	11	0.5	1	1.3	392	4				3599741003502
 Réghalal Wrap poulet Caesar	196	8.4	22	7.8	2.3		2.4	400	4	296 330 407a 415 450 500			3283040000187
-Frontier Co-Op Poultry Seasoning	0	0	0	0	0	0	0	0	1				0089836183934
+Frontier Co-Op Poultry Seasoning	0	0	0	0	0	0	0	0	1				0089836183934	tsp:1.6
 Lawry's Perfect Blend Chicken & Poultry Rub	0	0	0	0	4.1	2.6	0.2	17857	4	101			0021500222037
-Empire Kosher Poultry Uncured Chicken Franks	123	14	1.8	7	0	0	2.6	947	4		57		0071627008809
-Badia, sazon tropical, meat, poultry and fish seasoning	0	0	0	0			0	6000	3		1		0033844001308
+Empire Kosher Poultry Uncured Chicken Franks	123	14	1.8	7	0	0	2.6	947	4		57		0071627008809	frank:57
+Badia, sazon tropical, meat, poultry and fish seasoning	0	0	0	0			0	6000	3		1		0033844001308	tsp:5
 Badia Gourmet Blends Poultry Seasoning	0	0	0	0	0	0	0	10160					0033844005931
-Empire Kosher Poultry Empire Kosher, Fully Cooked Turkey Franks	140	12.3	5.3	7.9	0	0	1.8	1000	4	250 262	57		0071627009905
-Empire Kosher Poultry Reduced sodium broth, chicken	6	0.4	0.4	0.4	0	0	0	196	3		240	1	0071627081123
+Empire Kosher Poultry Empire Kosher, Fully Cooked Turkey Franks	140	12.3	5.3	7.9	0	0	1.8	1000	4	250 262	57		0071627009905	frank:57
+Empire Kosher Poultry Reduced sodium broth, chicken	6	0.4	0.4	0.4	0	0	0	196	3		240	1	0071627081123	cup:240
 Le gaulois Lot 2 étuis Cordon Bleu De Poulet X2	214	15	13	11	1.6	1.6	3	332	4	301 331 401 407			3266980076368
-The Spice Hunter Poultry Grill & Broil Salt Free Seasoning	0	0	0	0				0	1				0081057018354
+The Spice Hunter Poultry Grill & Broil Salt Free Seasoning	0	0	0	0				0	1				0081057018354	tsp:2.4
 Boni Kipfilet Filet de poulet	100	20	0.5	2.5	0.5	1.2	0.9	2	-		30		5400141624748
 Delhaize Protein Salad Kip - Rode Biet Hummus / Poulet - Houmous à la Betterave	183	11	27	10	5.2				-				5400117618344
 Poulet basquaise	100	5.6	12	3	1.4	1.3	0.7	340	-				3261055951779
 Blue MENU Bleu Chicken Parmesan Spaghetti Bake Casserole De Spaghettis Poulet Au	128	6.8	15.6	4.4	1.2	0.8	1.4	28	4	100 160c 330 412 415 471	250		0060383067670
 Loue Cuisse de poulet fermier	186	18.3	0.1	12.5	0.1		4.6		-		250		0217823036738
-Yuppie Hill Poultry Large Grade A Eggs	140	12	0	10			3	140	-		50		0007001000060
-Life Smart Oeuf poulet en liberté	143	12.1	1.1	9.9	0	0	1.6	126	-		91		0059749992213
-Morningstar Farms Poultry Chikn Nuggets 160oz 1ct	211	14.1	21.1	9.6	2.1	5	1.4	405	4	150c 160c 270 330 401 415 450 461 466 500 576 627 631	86		0028989977625
-President's Choice Poulet thai aux arachides - Menu Bleu	97	6	13.3	2.4	4.4	1.2	0.8	194	4	270 407 466 471	248		0060383067588
-Poulet teriyaki - Pc Menu Bleu	112	7.9	16.8	1.6	6.5	0.9	0.5	206	-		214		0060383067601
+Yuppie Hill Poultry Large Grade A Eggs	140	12	0	10			3	140	-		50		0007001000060	egg:50
+Life Smart Oeuf poulet en liberté	143	12.1	1.1	9.9	0	0	1.6	126	-		91		0059749992213	medium egg:45.5
+Morningstar Farms Poultry Chikn Nuggets 160oz 1ct	211	14.1	21.1	9.6	2.1	5	1.4	405	4	150c 160c 270 330 401 415 450 461 466 500 576 627 631	86		0028989977625	nugget:21.5
+President's Choice Poulet thai aux arachides - Menu Bleu	97	6	13.3	2.4	4.4	1.2	0.8	194	4	270 407 466 471	248		0060383067588	tray:248
+Poulet teriyaki - Pc Menu Bleu	112	7.9	16.8	1.6	6.5	0.9	0.5	206	-		214		0060383067601	tray:214
 Buttery Poultry Blend	0	0	0	0	0	0	0	10000	-				0021613014970
 Cuisine minceur Poulet en sauce au vin	75	6.6	9.4	1.2	1.4	0.9	0.5	245	-		212		0055000612210
 Fruits de mer Tentacules de poulpe	72	16	0.5	0.7			0.2		-				7623187016959
-Great Value Poultry seasoning	0	0	0	0	0		0	0	-				0078742002576
+Great Value Poultry seasoning	0	0	0	0	0		0	0	-				0078742002576	tsp:1.6
 Delhaize Kipfilet - Filet de poulet	128	20	1.2	4.5	1.1	1.1	1.5	511	-				2200521003490
 Don pollo Poitrine de poulet au curry	105	22	0.9	1.4	0.5	0.6	0.4		-		100		0030000570579
-Les pères trapistes La petite poule	500	4.5	59.1	31.8	45.5	4.5	20.5	9	-		22		0067456704166
+Les pères trapistes La petite poule	500	4.5	59.1	31.8	45.5	4.5	20.5	9	-		22		0067456704166	unite:22
 Carrefour Poulet emmental	236	11	25	10	4.7	1.2	2.8		-		100		00128531
 Lidl Blanc de poulet	100	21	0.9	1.4	0.9		0.5		-		40		06110406
 Lidl Émincé de poulet	163	20	0.5	9	0.5		1.4		-		150		0036416846444
-Life Smart Poulet aigre doux	97	5.9	16.8	0.8	6.3	0.8	0.1	164	-		238		0059749995436
+Life Smart Poulet aigre doux	97	5.9	16.8	0.8	6.3	0.8	0.1	164	-		238		0059749995436	tray:238
 Pinty’s Poulet frit	230	11	18	13	3	1	2		-		100		0069094912187
 Sodebo CremioBox poulet emmental râpé	464	22	57	16		4.3			-		280		00056708
 Toque Du Chef Risotto poulet	129	5.3	16	4.9	0.7		2.4		-		100		08273244
@@ -411,7 +411,7 @@ Maple Leaf Poulet effiloché	130	24	2	2.5	1	0	0.5	340	3	392	100		0063100479954
 Ravioli Gourmet Ravioli de poulet grillé et mozzarella	92	5.8	9.6	3.3	0	0.4	1.5	144	4	1400	240		0074275332668
 Swanson Poulet Parmigiana	121	5.6	15.3	4.1	7.1	5	1.2	300	4	330	340		0691479119920
 Eat Wholesome Jacquier effiloché style poulet	180	2	13	13	4	5	11	300	3				0628110454195
-Novo volaille Ailes de poulet BBQ doux	190	19	1	12	0	0	3.5	300	4		100		0853248001144
+Novo volaille Ailes de poulet BBQ doux	190	19	1	12	0	0	3.5	300	4		100		0853248001144	aile:25
 Club House Poultry Seasoning	73	4	6.2	2.1	2	6.8	1	33	1				06604321
 Paradis Végétarien Vege mix a saveur de poulet aux champignons	283	15	14	18	2	22	2	156	4				0842373000139
 Janet and Greta's Burgers de poulet	159	18.6	1.8	8.8	1.8	0	2.7	382			113		0814574001307
@@ -419,26 +419,26 @@ Saint Alby Pain De Viande De Poulet	164	16	6.5	8	2	1	2.7	669	-		100		20434595
 Fleury Michon Poulet au beurre	344	19	49	8	5		3.2	200	4	415			0774756207098
 Healthy Choice Simply steamers poulet kung pao	270	21	34	6	10	3	1	467	4		269		0072655001930
 Tournedos poulet	222	17.1	0	17.1	0	0	3.8	154	4	316			0060249014008
-Al Safa Pizza supreme de poulet	221	11.1	28.8	6.7	2.4	1.9	2.4	538	4	160b 330 452 460	208		0624967002503
+Al Safa Pizza supreme de poulet	221	11.1	28.8	6.7	2.4	1.9	2.4	538	4	160b 330 452 460	208		0624967002503	pizza:630.3
 Annabel Karmel Pâtes Au Poulet - Tomates Et Mascarpone	113	6	14	3	2.8	2.6	0.8	120	-		200		5060077680487
 Clover leaf Gueuleton poulet saveur de bourbon et bacon	208	13.5	26	6.2	10.4		1	448	-				0061362433769
-Flamingo Languettes De Poulet Légèrement Poivrées	219	12.3	15.1	12.3	1.4	0	1.4	397	4	160b 461	73		0065137877581
+Flamingo Languettes De Poulet Légèrement Poivrées	219	12.3	15.1	12.3	1.4	0	1.4	397	4	160b 461	73		0065137877581	strip:36.5
 Marie Callender's Bol Poulet Teriyaki et Ananas Sucré	100	5.7	16.6	1.1	5.2	1.1	0.3	218	-				0031000003722
 Marks & Spencer Salade de poulet rôti	95	6.4	7.5	3.8	0.7		0.5	192	-				00202053
 Marks & Spencer Sandwich au poulet pané sauce katsu	206	9.5	23.6	7.7	1.7		1	332	-				00474948
 Oriental Viandes Lasagnes au Poulet	85	3.9	11	2.7	2.1	0.5	0.9		-				3700141404305
 Sensations Salade de Poulet et Tomates Séchées au Soleil	364	16.4	1.8	32.7	1.8	0	2.7	582	-		55		0623682114508
-Sainsbury's Poultry Duck Legs Taste the Difference	250	33.6	1	12.6	0.1	0.7	3.9	0	-		100		01800913
+Sainsbury's Poultry Duck Legs Taste the Difference	250	33.6	1	12.6	0.1	0.7	3.9	0	-		100		01800913	leg:100
 Filets de poulet	200	16.9	18.5	7.7	0	1.2	0.8	160	4	175			0850715000235
 Sans nom Brocoli et fromage escaloppette de poulet	197	12.7	12	14.1	2.1		2.8	352	4	200			0060383681074
 Selection Soupe au nouilles instantanées saveur de poulet	431	10.8	61.5	13.8	3.1		6.9	1108	4	306 621 627 631			0059749891134
-Wong Wing Poulet à l’ananas	144	3.2	27.2	2	0.8	1.6	0.2	440	4		125		0069459021462
-Anne’s Table Chili Verde Au Poulet	79	11.4	4.3	2.1	1.4	1.4		343	-		140		0779640802311
+Wong Wing Poulet à l’ananas	144	3.2	27.2	2	0.8	1.6	0.2	440	4		125		0069459021462	sachet:250
+Anne’s Table Chili Verde Au Poulet	79	11.4	4.3	2.1	1.4	1.4		343	-		140		0779640802311	cup:280
 Assaisonnement Poulet BBQ	0	0	0	0	0		0	10000	-				0066701007021
 Bravodeli Mincavi Poulet Tériaki MINCAVI	77	8.3	9	0.7	2	0.7	0.1	143	-				0873976011376
 CEDAR-poulet Chiken Meat	214	12.5	1.8	16.1	1.8	0	5.4	1018	-				0062356542313
 Campbells Poulet à la king	100	2.8	4.8	7.6	1.2		1.4	360	-				0063211000054
-Clean GOURMET chicken poulet spinach feta	170	19.1	2.1	9.6	1.1	1.1	3.2	84			94		0180509334568
+Clean GOURMET chicken poulet spinach feta	170	19.1	2.1	9.6	1.1	1.1	3.2	84			94		0180509334568	sausage:94
 Commensal Soupe Végé-poulet et nouilles	48	3.2	4.8	1.8	0.8	0.8	0.2	224	-		250	1	0776239012588
 Compliments Burgers de poulet de type méditerranéen	135	14.1	3.5	7.6	0.6		2.6	329	-				0055742551228
 Compliments Lanières de poulet lancées entièrement cuites	167	11.1	20.8	4.9	0		0.7	458	-				0055742551679
@@ -446,7 +446,7 @@ Compliments Roti de poitrine de poulet	60	10	3	1	0	0	0.3	390	-				0068820133629
 Ferme des voltigeurs Ailes de poulet de grain	180	22	2	9	1	0	2.5	270	-		100		0679205000094
 Flamingo Aile de poulet	240	16	13	18.1	1		0	590	-				0065137700575
 Flamingo Ailes de poulet	190	18	2	12	2		4	540	-				0065137700599
-Flamingo Ailes de poulet BBQ Épicées et croustillantes	240	15	12	15	1		3	620	-		100		0065137877338
+Flamingo Ailes de poulet BBQ Épicées et croustillantes	240	15	12	15	1		3	620	-		100		0065137877338	wing:25
 Flamingo Ailes de poulet roti au four, coupées assaisonnée et cuite	190	18	3	12	3		3.5	510	-				0065137837943
 Flamingo Bouchées de poitrine de poulet BBQ	210	14	18	9	1		1	360	-				0065137789969
 Flamingo Bouchées de poitrine de poulet nature	184	14.4	16	7.2	0		0.8	280	-				0065137831972
@@ -467,10 +467,10 @@ Metro Tortellini au poulet	300	14.4	52.5	3.8	1.2		1.6	100	-				0059749979832
 Michelina's Sauté de poulet	79	3.5	12.8	1.8	2.2	1.3	0.4	291	-				0717854214278
 No Name Escalopettes De Poitrinr De Poulet Farcies Et Panées	148	12.7	5.6	8.5	2.8	0	1.8	444	-		142		0060383092757
 No Name Pepites de poulet	241	9.3	24.1	13	0	1.9	1.9	407	-				0060383213329
-PC Blue Menu Chicken / Poulet	112	22.4	0	2.8	0	0	0.4	44	-		125		0603830674108
+PC Blue Menu Chicken / Poulet	112	22.4	0	2.8	0	0	0.4	44	-		125		0603830674108	piece:250
 Pg Pâté au poulet	310	10	30	17	3	4	6	450	-				0623798030020
-Pinty's Ailes de Poulet	190	18	2	12	0	0	3	420	-		100		0069094635833
-Plaisir Gastronomique Poulet Au Vin Du Jura	113	13	2	6	0.3	1	1.7	186	-		300		0623798008975
+Pinty's Ailes de Poulet	190	18	2	12	0	0	3	420	-		100		0069094635833	wing:33.3
+Plaisir Gastronomique Poulet Au Vin Du Jura	113	13	2	6	0.3	1	1.7	186	-		300		0623798008975	cup:300
 Plaisir gastronomique Vol au vent poulet	75	9.4	4.4	2.2	1.2		0.6	369	-				0623798008203
 Poitrines poulet	80	16.8	0.8	0.8	0		0.2	272	3				0829810828471
 President's Choice Escalopes panées sans poulet	220	12	17	12	1		3	112	-				0060383215101
@@ -478,10 +478,10 @@ Rana Ravioli poulet et ail rôti	260	14	30	9	4		3	390	-				0877448006747
 Ravioli Poulet et Mozzarella	220	14	23	8	0		3.5	340	-				0742753326685
 Salade de poulet	375	18.8	1.2	32.5	0		2.5	425	-				0623798083316
 Schneiders Laniere de poulet original	220	13	18	11	0	7	2	350	-				0063100760373
-Selection Ailes De Poulet BBQ	200	18	2	13	1	0	4	470	-		100		0059749983877
+Selection Ailes De Poulet BBQ	200	18	2	13	1	0	4	470	-		100		0059749983877	wing:33.3
 Selection Pâtés Impériaux Au Poulet	200	16	6	13	3		6	870	-				0059749897990
-Simply Poultry Chicken Strips	219	12.3	19.2	9.6	0	1.4	2.1	315	-		73		0829854400886
-Simply poultry Chicken swiss	225	14.8	12	12.7	2.8	0.7	3.5	408	-		142		0829854134439
+Simply Poultry Chicken Strips	219	12.3	19.2	9.6	0	1.4	2.1	315	-		73		0829854400886	strip:36.5
+Simply poultry Chicken swiss	225	14.8	12	12.7	2.8	0.7	3.5	408	-		142		0829854134439	cutlette:142
 St-Hubert Ailes de poulet style Texan	210	19	4	13	4	0	3.5	400	-				0066701011172
 St-Hubert Bouillon au poulet	308	3.1	61.5	0	0		0	8615	-				0066701001296
 St-Hubert Filets de poitrine de poulet	200	15	15	9	1		1	390	-				0066701010281
@@ -495,11 +495,11 @@ Knorr Bouillon cube poulet	283	18.9	0	18.9	0		18.9	1830	4	319 330 334 621 631			
 Metro Chicken poulet et riz	48	2.4	8	0.8	0		0.2	384	4	621			0059749886086
 Aurora Bouillon de poulet	4	0.4	0.4	0	0.4	22.5	0	60					0061659019850
 President's Choice Bouillon D'os Poulet	45	10	0	0.4	0		0.1	430	-			1	0060383217433
-Benny Ailes De Poulet Bbq Douce	210	19	0	15	0	0	4.5	660	-		100		0837282000219
-Ferme des Voltigeurs Tournedos de poitrine de poulet | BBQ sucré	190	18.5	2.5	11	2	0	2.2	225	-		200		0250166017880
-Kirkland Signature Cuisse De Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506629655
-Kirkland Signature Haut De Cuisse De Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506933585
-Plaisir Gastronomique Cuisses De Poulet Confites	260	23	1	18	0	1	5	500	-		100		0623798008937
+Benny Ailes De Poulet Bbq Douce	210	19	0	15	0	0	4.5	660	-		100		0837282000219	aile:25
+Ferme des Voltigeurs Tournedos de poitrine de poulet | BBQ sucré	190	18.5	2.5	11	2	0	2.2	225	-		200		0250166017880	tournedos:200
+Kirkland Signature Cuisse De Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506629655	piece:62.5
+Kirkland Signature Haut De Cuisse De Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506933585	piece:62.5
+Plaisir Gastronomique Cuisses De Poulet Confites	260	23	1	18	0	1	5	500	-		100		0623798008937	cup:200
 Crustini Du Bistro (poulet Alfredo)	219	7	28.1	8.6	5.5		4.7	461	4	1101 322 330 340 415 460			0043695060300
 Filet de poulet	128	20	1.2	4.5	1.1	1.1	1.5	1300	-		100		2208496003583
 Frite de poulet	278	9.3	24.1	14.8	0	0	2.8	407	4	412 541			0060249018433
@@ -540,7 +540,7 @@ Croquettes de poulet McCroquettes	266	15.6	15.6	14.1	0	0	2.3	469	-				0629270410
 Crème de poulet	64	2.4	8	2.4	0		1.2	528	-				0052603281393
 Cuisse de poulet aux olives & citron	143	13.6	0.7	10	0		2.5	521	-				0623798006537
 Cuisses de poulet portugais	140	15	2	8	1		2	330	-				0623798008487
-Dr Isabelle Poulet À La Dijonnaise	111	6	13.4	3.7	1.1	1.4	0.4	100	-		350		0627788001342
+Dr Isabelle Poulet À La Dijonnaise	111	6	13.4	3.7	1.1	1.4	0.4	100	-		350		0627788001342	plat:350
 Dr Isabelle Poulet à la Dijonnaise / Dijon Chicken	109	6.3	9.4	4.6	1.4		0.7	140	-				0627788000109
 Escalopettes de poitrine de poulet panées et farcies	239	13.4	12.7	15.5	3.5	2.1	4.2	380	-				0774223288049
 Escalopettes de poitrines de poulet glacées et farcies	169	18.3	4.9	7.7	2.8		2.8	331	-				0732352780926
@@ -591,7 +591,7 @@ Pain de viande au poulet	182	14.5	1.8	12.7	0	0	3.6	927	-				31908115
 Pate au poulet	260	4	24	17	1	1	4.5	430	-				0628341960786
 Paté poulet	275	8.4	26.3	15.6	1.8		5.4	347	-				0623798049930
 Pilins de poulet Sauce à la portugaise	128	12.8	4.8	6.4	4	0.8	1.2	552	-				0059749968522
-Plaisir Gastronomique Gratin au poulet	206	8.9	15.6	11.7	1.7	1.7	5	317	-		180		0623798012002
+Plaisir Gastronomique Gratin au poulet	206	8.9	15.6	11.7	1.7	1.7	5	317	-		180		0623798012002	of gratin:540.5
 Plaisirs Gastronomiques Gratin Poulet · Chicken	202	9.2	15.1	11.8	1.7		5	319	-				0623798080025
 Poitrine de poulet	100	20	0	2	0	0	0.5	430	-				0063351084259
 Poitrine de poulet cuite	100	16.7	1.7	2.5	0	0	0.7	783	-				0057459573104
@@ -636,7 +636,7 @@ Poulet thaï a la noix de coco	121	16.4	5	4.3	2.1	0	0.7	179	-				0773220108305
 Poulet vegetarien de cari	266	16	10	18	4		4		-				0859855001256
 Poulet à la suisse	232	14.1	12.7	13.4	2.8		3.5	408	-				0829854134460
 Poultry spice	0	0	0	0	0	0	0	5500	-				0773643100184
-Premiere Moisson Pate au poulet	201	8.4	17.9	10.6	1.1	1.7	3.9	341	-		179		0623798012828
+Premiere Moisson Pate au poulet	201	8.4	17.9	10.6	1.1	1.7	3.9	341	-		179		0623798012828	pie:1251.7
 President's Choice Burgers de pouler aux légumes flexitariens	124	15.9	5.3	5.3	1.8		1.3	416	-				0060383006822
 President's Choice Pad Thaï au poulet	84	6.4	6.6	3.6	0.8	0.4	0.8	320	-				0060383217198
 Protilife repas mélange à soupe poulet & nouilles	150	16	12	4.5	1	0	0.5	1020	-				0621498671505
@@ -646,7 +646,7 @@ Ricardo Poulet Farci Au Risotto Asperges Et Feta	142	16.9	5.3	5.8	0.4	0.4	1.1	23
 Ricardo Poulet Portugais	168	20	0.8	10.4	0	0	2.8	248	-				0268119617780
 Rouleaux de printemps poulet aigre-doux	260	9	31	11	10		1	390	-				0057356350334
 Rouleaux impériaux au Poulet	80	4	11	3.5	1	0	0.3	240	-				0622416832268
-Sandwich Vita Sandwich Poulet	220	14	26	6.7	2	2.7	0.3	293	-		150		0629172050134
+Sandwich Vita Sandwich Poulet	220	14	26	6.7	2	2.7	0.3	293	-		150		0629172050134	sandwich:150
 Sans nom Burgers de poulet	265	9.7	24.8	14.2	0.9	0.9	1.8	451	-				04658530
 Sauce BBQ Poulet côtes levées	200	0.7	46.7	0.7	46.7		0.7	400	-				0748252208897
 Sauce VH poulet au beurre	138	2.5	17.5	6.2	10		3.1	575	-				0058744631226
@@ -661,18 +661,18 @@ Saucisse poulet italienne forte	147	20	1.3	6	0	0	2	400	-				0628451008361
 Saucisses de poulet	243	10.8	5.4	16.2	0		5.4	865	-				0774223276435
 Saucisses de poulet Savori	240	13.3	5.3	18.7	1.3		5.3	800	-				0057730029054
 Saucisses fuméesde poulet	13	1.3	0.4	0.8	0		0.2	87	-				0061483057707
-Selection Chicken Wieners Saucisses Fumées Au Poulet	211	13.2	5.3	15.8	5.3	0	5.3	789	-		38		0059749898961
+Selection Chicken Wieners Saucisses Fumées Au Poulet	211	13.2	5.3	15.8	5.3	0	5.3	789	-		38		0059749898961	wiener:38
 Selection Creme de poulet	56	2.4	10.4	1.2	0.8		0.4	512	-				0059749886109
 Selection Poulet au beurre	136	2.4	17.6	6.4	11.2		0.4	736	-				0059749914444
-Shop Santé Poulet Sauce Bbq	95	10.5	10.5	1.4	4.9	1.1	0.2	112	-		285		0990353530012
-Shop Santé Poulet Teriyaki	113	10.3	14.8	1.9	5.2	1	0.3	145	-		310		0990313570065
-Simply Poultry Chicken Breast Strips	175	13.3	17.5	5.6	0.7	0.7	0.7	434	-		143		0829854785907
-Simply Poultry Chicken Burgers	170	12	15	7	0	1	4	310	-		100		0829854781053
-Simply poultry Gluten-free Chicken Strips	205	10.3	21.8	9					-		78		0829854798211
+Shop Santé Poulet Sauce Bbq	95	10.5	10.5	1.4	4.9	1.1	0.2	112	-		285		0990353530012	contenant:285
+Shop Santé Poulet Teriyaki	113	10.3	14.8	1.9	5.2	1	0.3	145	-		310		0990313570065	container:310
+Simply Poultry Chicken Breast Strips	175	13.3	17.5	5.6	0.7	0.7	0.7	434	-		143		0829854785907	strip:71.5
+Simply Poultry Chicken Burgers	170	12	15	7	0	1	4	310	-		100		0829854781053	burger:100
+Simply poultry Gluten-free Chicken Strips	205	10.3	21.8	9					-		78		0829854798211	strip:39
 Soupe poulet et nouille	360	60	20	2	0	0	0.4	3680	-				0621498351100
 Soupe poulet et orzo	381	19	66.7	3.6	7.1		0.7	762	-			1	0628451450603
 St-Hubert Pâté au « poulet » végétarien	209	5.6	23.3	10.7	2.3		4.2	312	-				0066701010960
-St. Hubert Croquette de poitrine de poulet	233	10	18.3	13.3		1.7	1.7	433	-		60		0066701010274
+St. Hubert Croquette de poitrine de poulet	233	10	18.3	13.3		1.7	1.7	433	-		60		0066701010274	nugget:20
 Thaïe épicée au poulet et noix de coco	83	3.3	4.7	5.7	1.3		3.3	350	-				0661815012468
 Tournedos de poulet au bacon	290	28	3	17	3		9	580	-				0841161092592
 Tournedos de poulet et bacon	139	16.5	0	7.8	0	0	3	383	-				0055742567571
@@ -684,83 +684,83 @@ Wrap Poulet Asiatique	236	13.5	25.5	9.6	6.2	2.4	1.9	207	-				0258734307999
 Wrap au poulet mexicain	138	7.2	14.4	5.7	0.9	1.2	0.6	368	-				0874111009548
 Wrap poulet Thai	191	9.9	18.8	8.8	3.7		1.5	239	-				0268585706995
 Boîte Santé Satay Poulet Chili Doux	118	8.9	12.9	3.6	1.8	1.4	0.5	89	-		280		0990313570164
-Compliments Salade de poulet - Compliment	345	18.2	3.6	29.1	0	1.8	2.7	545	-		55		0055742577471
+Compliments Salade de poulet - Compliment	345	18.2	3.6	29.1	0	1.8	2.7	545	-		55		0055742577471	cup:220
 Delhaize Filet de poulet curry	110	20	1.2	2.6	1.1	1.1	0.9		-		9		2208489003545
 Dr ISABELLE HUOT (1plat=350g=430g) Poulet Thai-Coco	430	21	49	14	4	5	5	560	-		350		0627788001236
-La Cage Poitrine De Poulet Aux Cornichons	180	16	18	4.5	1	1	0.5	560	-		100		0850715000075
+La Cage Poitrine De Poulet Aux Cornichons	180	16	18	4.5	1	1	0.5	560	-		100		0850715000075	breast:100
 Olymel Poitrines Poulets Méditerranéenne	120	20	4	2.4	0.8	0	0.4	264	-		125		0247677919192
 Poulet cacciatore	96	13.6	3.2	3.2	1.6		0.6	308	-				0627907096839
 Poulet et nouilles	333	9.5	71.4	2.4	4.8		0.5	3714	-				0060383760267
 Ricardo Poulet en crapaudine grec	184	18.4	0.8	12.8	0	0.8	3.6	184	-		125		0268118121141
 St Hubert Filet De Poitrine Poulet	256	12.8	15.4	15.4	2.6	0	1	359	-		39		0066701007267
 Wings de Poulet - Doux	217	13	11	13	0.2		2.7		-		100		0284411493204
-AB Gourmet Cafet Wrap Poulet	233	15.8	24.2	8.8	1.7	1.2	2.1	671	-		240		0743127346292
+AB Gourmet Cafet Wrap Poulet	233	15.8	24.2	8.8	1.7	1.2	2.1	671	-		240		0743127346292	tortilla:240
 Alpenrose Petite Poule Chocolat Noir	500	4.5	59.1	31.8	45.5	4.5	20.5	9	-		22		0070924001629
-Asian Legend Dumpling Poulet	140	9	17	4.5	1	2	1	280	-		100		0836520000141
+Asian Legend Dumpling Poulet	140	9	17	4.5	1	2	1	280	-		100		0836520000141	quenelle:25
 Ben And Croquettes Poulet	170	17	9	8	1	2	1	490	-		100		0837282000189
-Blue Menu Bleu Chicken Poulet	112	22.4	0	2.8	0	0	0.4	44	-		125		0060383092818
+Blue Menu Bleu Chicken Poulet	112	22.4	0	2.8	0	0	0.4	44	-		125		0060383092818	piece:100
 Boof CHICKEN MUSHROOM POULET avec CHAMPIGNON	200	12	6	14	2	0	4	660	-		50		0847089080314
 Bâton Rouge Poulet En Crapaudine	168	20	0	9.6	0	0	2.8	264	-		125		0225830014250
-Chicken Panini Panini au poulet rôti et aux poivrons rouges	214	11.8	24	8	1.1	1.9	1.9	363	-		262		0628090374919
-Costco Poulet	120	22.4	0	2.8	0	0	0.4	44	-		125		0255503533269
-Cuisine Fraîcheur Urbaine Sandwich Poulet Club	179	13.2	20	6.3	1.6	3.7	1.3	395	-		190		0689826249666
-Dd Poultry Chicken breast	152	15.9	2.3	8.3	0	0.8	0.8	402	-		132		0885886230587
-Dr Isabelle Poulet A Loriantal	97	7.2	13.4	1.9	2.2	1.9	0.2	125	-		320		0629016204501
+Chicken Panini Panini au poulet rôti et aux poivrons rouges	214	11.8	24	8	1.1	1.9	1.9	363	-		262		0628090374919	container:262
+Costco Poulet	120	22.4	0	2.8	0	0	0.4	44	-		125		0255503533269	morceau:250
+Cuisine Fraîcheur Urbaine Sandwich Poulet Club	179	13.2	20	6.3	1.6	3.7	1.3	395	-		190		0689826249666	sandwich:190
+Dd Poultry Chicken breast	152	15.9	2.3	8.3	0	0.8	0.8	402	-		132		0885886230587	piece:66
+Dr Isabelle Poulet A Loriantal	97	7.2	13.4	1.9	2.2	1.9	0.2	125	-		320		0629016204501	contenant:320
 Factor Haut de cuisse de poulet au champignon	156	9.4	10.6	8.3	1.9	1.4	2.8	222	-		360		00387043
-Ferme aux Saveurs des Monts Saucisse de Poultry Pesto	147	21.3	0	6	0	0	1.3	507	-		75		0212008711738
+Ferme aux Saveurs des Monts Saucisse de Poultry Pesto	147	21.3	0	6	0	0	1.3	507	-		75		0212008711738	sausage:75
 Freshprep Butter Chicken Poulet au beurre	247	7.3	13.1	17.6	3	1.7	10.3	194	-		535		0990485801226
-Global Gourmet Foods Poulet aigre doux avec riz	129	6.4	24.2	0.7	9.8	0.7	0.3	131	-		450		0079640808610
-Go! Nutrition Risotto au poulet / Chicken risotto	141	11.2	17.9	2.4	3.5	1.8		126	-		340		0990313670232
-Healty Choixe Poulet À L’ananas	144	3.2	27.2	2	0.8	1.6	0.2	440	-		125		0007265540448
+Global Gourmet Foods Poulet aigre doux avec riz	129	6.4	24.2	0.7	9.8	0.7	0.3	131	-		450		0079640808610	package:450
+Go! Nutrition Risotto au poulet / Chicken risotto	141	11.2	17.9	2.4	3.5	1.8		126	-		340		0990313670232	plat:340
+Healty Choixe Poulet À L’ananas	144	3.2	27.2	2	0.8	1.6	0.2	440	-		125		0007265540448	sachet:250
 Hulk meal Poulet effiloche	105	11.2	11	1.5	1	0.8	0.3	28	-		400		0749666519111
 HulkMeal Poulet Alfredo	178	19.2	16.8	4	1.2	3	1.8	148	-		400		0794300865994
 Hulkmeal Poulet Effiloché	115	11.8	12	2	1.2	1.5	0.5	92	-		400		0794300866182
 IGA extra Poulet BBQ	210	19	0	15			4.5	320	-		100		0209311813990
 Iga Dalade De Poulet	327	18.2	3.6	29.1	0	1.8	2.7	509	-		55		2048928007525
-Iru Aile De Poulet Soya Et Gingembre	190	17	4	12	2	0	4	560	-		100		0850715000969
+Iru Aile De Poulet Soya Et Gingembre	190	17	4	12	2	0	4	560	-		100		0850715000969	aile:33.3
 Jonathan garnier Linguine Poulet Alfredo	163	9.7	9.7	9.4		0.6			-		350		0625245312215
 Kim Phat Poulet Chili Mangue	215	11.5	25.4	8.5	9.2	1.5	0.8	500	-		130		0628790001863
-Kirkland Chicken Breasts Poitrines de poulet	120	22.4	0	2.8			0.4	44	-		125		0255503234678
-Kirkland Signature Chicken Breasts Poitrines de poulet	120	22.4	0	2.8				44	-		125		0255503034087
-Kirkland Signature Chicken Thighs / Hauts de cuisse de poulet	120	20	0	4	0	0	1.2	96	-		125		0255506232756
-Kirkland Signature Haut Cuisse Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506632358
-Kirkland Signature Poitrine Poulet Désossé	120	22.4	0	2.8	0	0	0.4	44	-		125		0255503334132
-La Cage Bouchées De Poulet - Saveur Popcorn	200	16	20	7	1	1	1	760	-		100		0850715000402
+Kirkland Chicken Breasts Poitrines de poulet	120	22.4	0	2.8			0.4	44	-		125		0255503234678	piece:250
+Kirkland Signature Chicken Breasts Poitrines de poulet	120	22.4	0	2.8				44	-		125		0255503034087	pieces:250
+Kirkland Signature Chicken Thighs / Hauts de cuisse de poulet	120	20	0	4	0	0	1.2	96	-		125		0255506232756	piece:62.5
+Kirkland Signature Haut Cuisse Poulet	120	20	0	4	0	0	1.2	96	-		125		0255506632358	piece:62.5
+Kirkland Signature Poitrine Poulet Désossé	120	22.4	0	2.8	0	0	0.4	44	-		125		0255503334132	morceau:250
+La Cage Bouchées De Poulet - Saveur Popcorn	200	16	20	7	1	1	1	760	-		100		0850715000402	bite:25
 La Poule En Shape Poulet Au Citron	140	21	2	5		1	1	750	-		100		0140405004859
-Les Viandes Bio Charlevoix Saucisson De Poulet	109	12.7	0	6.4	0	0	1.8	600	-		55		0240421005875
-Life Smart Fettuccine Poulet Et Légumes	98	6.7	12.5	2.4	1.2	1.2	1	149	-		255		0059749995429
-Marketerre Saucisse Poulet Et Canard	173	17.3	1.3	10.7	1.3	0	2.7	800	-		75		0181300088070
-Mon Marché Fraîcheur Brochette Poulet Teriyaki	112	21.2	3.8	0.9	3.1	0	0.3	381	-		160		0627735265407
+Les Viandes Bio Charlevoix Saucisson De Poulet	109	12.7	0	6.4	0	0	1.8	600	-		55		0240421005875	tranche:11
+Life Smart Fettuccine Poulet Et Légumes	98	6.7	12.5	2.4	1.2	1.2	1	149	-		255		0059749995429	tray:255
+Marketerre Saucisse Poulet Et Canard	173	17.3	1.3	10.7	1.3	0	2.7	800	-		75		0181300088070	sausage:75
+Mon Marché Fraîcheur Brochette Poulet Teriyaki	112	21.2	3.8	0.9	3.1	0	0.3	381	-		160		0627735265407	skewer:80
 Météo Poitrine Poulet BBQ Épicé	110	21	4	1	1	1	0.3	860	-		100		0231840810478
 No Name Base De Bouillon De Poulet	250	1.7	50	0		0	0	0	-		6		0055144525575
 Normandin Pâté Au Poulet	206	8.9	13.9	12.8	1.7	1.1	3.3	278	-		180		0028426143538
-Olymel Cuisse De Poulet Teriyaki	128	16	8	3.2	4	0	0.8	264	-		125		0247678215101
+Olymel Cuisse De Poulet Teriyaki	128	16	8	3.2	4	0	0.8	264	-		125		0247678215101	thigh:125
 Olymel Haut De Cuisse Teriyaki Poulet	128	16	8	3.2	4	0	0.8	264	-		125		0247678615420
 Olymel Poitrine Poulet Méditerranéene	120	20	4	2.4	0.8		0.4	264	-		125		0247677817092
-Olymel Poitrines De Poulet à La Méditerranéenne	120	20	4	2.4	0.8	0	0.4	264	-		125		0247677213085
+Olymel Poitrines De Poulet à La Méditerranéenne	120	20	4	2.4	0.8	0	0.4	264	-		125		0247677213085	chicken breast:250
 PART du Chef Tofu Façon Poulet Au Beurre	89	4.2	11.1	3.4	1.1	1.1	1.6	55	-		380		1120160085248
 Pasquier Coq Au Poulet Et Porc Fines Herbes	162	20.8	3.1	6.9	0	0	2.3	454	-		130		0881012330664
-Pilgrims Poultry Products Turkey Smoked Cured Chicken Chopped & Formed Smoke	382	29.6	0	27.9			8.3	2285	-		14		0077013110507
-Pilon Poulet Costco	160	18.4	0	9.6	0	0	2.4	104	-		125		0255502817582
-Plaisirs Gastronomiques Feuilleté Poulet Brocoli Cheddar	233	8.9	20.6	12.8	1.7	1.1	1.7	300	-		180		0499004859033
-Pol-O-Bic Wrap Poulet Ranch	264	13.2	26.8	11.8	1.4	1.4	3.2	50	-		220		0772625242959
+Pilgrims Poultry Products Turkey Smoked Cured Chicken Chopped & Formed Smoke	382	29.6	0	27.9			8.3	2285	-		14		0077013110507	slice:14
+Pilon Poulet Costco	160	18.4	0	9.6	0	0	2.4	104	-		125		0255502817582	morceaux:41.7
+Plaisirs Gastronomiques Feuilleté Poulet Brocoli Cheddar	233	8.9	20.6	12.8	1.7	1.1	1.7	300	-		180		0499004859033	puff pastry:540.5
+Pol-O-Bic Wrap Poulet Ranch	264	13.2	26.8	11.8	1.4	1.4	3.2	50	-		220		0772625242959	wrap:220
 Poulet rouge Rouge bol	171	6.2	21.7	7.6		0.8			-		500		00000060
 President's Choice Poulet pad thaï	121	7.1	17.3	2.7	3.6	0.8	0.4		-		365		0260783664954
-Ricardo Couscous Aux Merguez Et Poulet	193	12.3	14	10	0.7	1.7	2.7	307	-		300		0833951001617
-Ricardo Poitrine De Poulet Méditerranéenne	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894013799
-Ricardo Poitrine de poulet farcie risotto asperges et feta	120	15.2	4.8	4.8	0	0	1.2	296	-		125		0400000001519
-Ricardo Poitrines De Poulet Méditerranéenne	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894711220
-Ricardo Poulet Méditerranée	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894417337
-Ricardo Poulet Risoto À L'italienne	147	17.3	5.8	5.8	0.4	0.4	0.9	175	-		225		0224236212277
-Ricardo Poulet Teriyaki	77	8	10	0.8	7.7	1.7	0.2	3016	-		300		0833951001914
-Ricardo Poulet farci au risotto à l'italienne	128	15.2	4.8	4.8	0	0	1.6	344	-		125		2024236013267
-Ricardo Poulet farcis au risotto asperge et feta	120	15.2	4.8	4.8	0	0	1.2	296	-		125		2024236012772
+Ricardo Couscous Aux Merguez Et Poulet	193	12.3	14	10	0.7	1.7	2.7	307	-		300		0833951001617	cup:240
+Ricardo Poitrine De Poulet Méditerranéenne	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894013799	piece:250
+Ricardo Poitrine de poulet farcie risotto asperges et feta	120	15.2	4.8	4.8	0	0	1.2	296	-		125		0400000001519	morceau:250
+Ricardo Poitrines De Poulet Méditerranéenne	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894711220	piece:250
+Ricardo Poulet Méditerranée	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894417337	piece:250
+Ricardo Poulet Risoto À L'italienne	147	17.3	5.8	5.8	0.4	0.4	0.9	175	-		225		0224236212277	breast:225
+Ricardo Poulet Teriyaki	77	8	10	0.8	7.7	1.7	0.2	3016	-		300		0833951001914	cup:300
+Ricardo Poulet farci au risotto à l'italienne	128	15.2	4.8	4.8	0	0	1.6	344	-		125		2024236013267	morceau:250
+Ricardo Poulet farcis au risotto asperge et feta	120	15.2	4.8	4.8	0	0	1.2	296	-		125		2024236012772	morceau:250
 Ricardo Poulet À La Méditerranéenne	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894313264
-Shop Santé Poulet Shoah Taouk	163	9	9.3	10.3	1.7	1.3	1	20	-		300		0990313570089
-St Hubert Poulet Et Légumes En Sauce Blanche	90	9	6	3.7	2	0.7		370	-		300		0066701011714
-Su chef Taquito Au Poulet Et Fromage	318	10.2	34.1	17	1.1	4.5	4	216	-		88		0854510001053
+Shop Santé Poulet Shoah Taouk	163	9	9.3	10.3	1.7	1.3	1	20	-		300		0990313570089	cortainer:300
+St Hubert Poulet Et Légumes En Sauce Blanche	90	9	6	3.7	2	0.7		370	-		300		0066701011714	cup:240
+Su chef Taquito Au Poulet Et Fromage	318	10.2	34.1	17	1.1	4.5	4	216	-		88		0854510001053	piece:22
 Volaille Aux Grains Dorés Tournedos De Poulet	170	18	2	10	1	0	2.5	240	-		100		0200023109678
-Volailles Au Grains D'ores Saucisses De Poulet Vin Et Oignons Verts	165	17.6	3.5	8.2	0				-		85		0200024607463
+Volailles Au Grains D'ores Saucisses De Poulet Vin Et Oignons Verts	165	17.6	3.5	8.2	0				-		85		0200024607463	saucisse:85
 Volailles Aux Grains Dorés Poitrine De Poulet Terryaki	150	21	2	6	0	0	1	210	-		100		0200107014959
 Volailles aux grains dorés Tournedos de poulet à la grec enroulés de bacon	170	18	2	10	0	0	2.5	240	-		100		0200023707645
 X Baloney Poulet	180	12	7	12	0	0	5	850	-		100		0065305729742

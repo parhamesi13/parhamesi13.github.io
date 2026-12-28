@@ -1,7 +1,7 @@
 Ovive Truite Fumée Des Pyrénées	157	22	0.5	7.7	0.5	0	1.2	1220	3		100		3392780007001
 Soy Tofou Fumé	164	16	1	10	0.8	3.2	1.7	208	3				0111121111121
 Fleury Michon les tranches végé Haricots fumé au bois de chêne	135	8.1	10	6	0.5	4.2	0.4	720	4	150a 267			3302740087103
-Hygrade Saucisses fumées - Wieners	289	13.2	5.3	21.1			6.6	868	4	250 262 316 326	38		0058640000010
+Hygrade Saucisses fumées - Wieners	289	13.2	5.3	21.1			6.6	868	4	250 262 316 326	38		0058640000010	wieners:38
 La Vie Lardons Fumés	218	15	4.3	15	1.2	3.2	1.1	865	4	160d 163 261	75		3770018078038
 Taifun Tofu Fumé Amandes-Sésame	194	19	1.5	12	0.5		1.9	680	3				4012359010056
 La Vie Jambon Végétal Fumé	116	19	4.8	2	0.4	1.9	0.7	720	4	261 270	120		3770018078212
@@ -23,7 +23,7 @@ HappyVore Jambon Fumé 100% Végétal	121	20	7.1	2.3	0.5	3.5	0.4	590	4	262 326	1
 Balthor Filets de Harengs fumés à l'huile	227	21	0	16	0	0	3.3	520	3				3200071022001
 Soycis' fumées	195	16	1.7	13	0.6	3.4	1.9	472	4	406	80		3259010005063
 Ilios Pizza saumon fumé	223	8.5	30.9	7.4	4.3		3.2	521	-				0751488670703
-Irrésistibles Moules fumé	345	18.2	0	29.1	0	0	5.5	400	-		65		0059749872133
+Irrésistibles Moules fumé	345	18.2	0	29.1	0	0	5.5	400	-		65		0059749872133	can drained:65
 Selection Bacon - fumé naturellement	380	12	2	36	0		14	296		250 316			0059749943482
 Bergeron Classique Fumé | Smoked	367	26.7	3.3	26.7	0		16.7	367	-				0062036619632
 Saucisses fumees Wieners original	263	10.5	7.9	21.1	0		5.3	842	-				0065305759732
@@ -48,7 +48,7 @@ Picard Salade Lentilles, Saumon Fumé, Pomme Granny Smith	147	7.6	11	6.7	2.5	6	0
 Céréal Bio Love Tofu fumé	164	16	1	10	0.8	3.2	1.7	208	3				3175681308985
 Filets de harengs fumés au naturel Delpierre	177	17	0	12	0		3.3	1920	3				3038680063135
 Labeyrie Saumon fumé Le Norvège	198	22	0.6	12	0.6	0.1	2.5	1140	3				3033610076971
-Herta Knacki Fumée	260	12	1.2	23	1	0.5	8.7	708	4		70		3154230817024
+Herta Knacki Fumée	260	12	1.2	23	1	0.5	8.7	708	4		70		3154230817024	saucisse:35
 Aldi Truite Fumée	155	22	0	7.4	0	0	1.2	1180	3				4068262055349
 Rugen Fisch Ag Smoked herring fillets filets de hareng fumes	158	10.5	0	12.6	0	0	2.1	179	3		100		0639138513238
 Irrésistibles Saumon Atlantique fumé	182	21.8	0	10.9	0	0.1	1.8	455	3				0059749882941
@@ -61,10 +61,10 @@ Olymel Jambon fume Forêt noire	100	18.3	0	3.3	0	0	0.8	850	4				0059749572354
 Olymel Saucisses fumées non traitées	316	13.2	2.6	28.9	0		10.5	856	4	392	38		57457376
 Jambon fumé forêt noire tranché (Vurginia)	80	13	4	1	1	0	0.5	660					0275366004997
 Compliments Saucisses fumees au poulet	90	5	2	7	0		2		4	250 262 316 325			0068820121701
-Lafleur Saucisses fumées à Hot Dog - Original	263	10.5	7.9	21.1	0	0	6.6	842	4	250 262 316 326	38		0065305420229
+Lafleur Saucisses fumées à Hot Dog - Original	263	10.5	7.9	21.1	0	0	6.6	842	4	250 262 316 326	38		0065305420229	saucisse:38
 Paysan Jambon fumé foret noire	91	16.4	1.8	1.8	0	0	0.7	964	-				0775225035150
 Schneiders Saucisse fumées	320	13.3	5.3	26.7	2.7		9.3	867	3				0062000138893
-Gaston Jambon Fumé A L'ancienne	86	15.7	1.4	2.1	0	0	0.7	2143	-		70		0068553134405
+Gaston Jambon Fumé A L'ancienne	86	15.7	1.4	2.1	0	0	0.7	2143	-		70		0068553134405	tranche:35
 Null BBQ fumé au bois de pommes	540	8	58	30	4		3	440	4				0060410053218
 Potato Chips BBQ Fumé	500	6	56	32	4	2	4	400	4	330	50		0628678211230
 Aux vivres Tempeh fumé érable	188	16.5	16.5	7.1	7.1	4.7	1.2	271	-				0627932500455
@@ -72,16 +72,16 @@ Clover leaf Sardines filets désossés jalapeño fumé dans l'huile	226	17.9	3.6
 Ilios Saumon fumé	400	16.4	0	36.4	0	0	1.8	345	-				0751488672271
 Metro Saucisses fumées tout boeuf	211	10.5	7.9	15.8	0	0	7.9	842	-				0059749947572
 Olymel Jambon fumé à l’ancienne	100	16.7	1.7	2.5	1.7		0.8	783	-				0057459480532
-Saum-Mom Saumon fumé et séché	400	56	5.3	17.3	4		3.3	2333	-		75		0628451106203
+Saum-Mom Saumon fumé et séché	400	56	5.3	17.3	4		3.3	2333	-		75		0628451106203	filet:75
 Saupiquet Filets de maquereaux gout fume	182	16.4	0	10.9	0		2.7	400	-				0773751003148
-Selection Jambon fumé à l'ancienne	109	16.4	5.5	1.8	1.8		0.7	855	-		55		0059749984133
-Selection Original Wieners / Saucisses Fumées Originales	263	15.8	7.9	18.4	0	0	6.6	789	-		38		0059749984034
+Selection Jambon fumé à l'ancienne	109	16.4	5.5	1.8	1.8		0.7	855	-		55		0059749984133	slice:13.8
+Selection Original Wieners / Saucisses Fumées Originales	263	15.8	7.9	18.4	0	0	6.6	789	-		38		0059749984034	saucisse:38
 Smoked Oysters Huitres Fumées	200	20	3.1	12.3	1.5		2.3	497	-		65		0061362444390
 Thon pâle entier fumé	119	6.9	0.6	10	0.6	0	1.6	125	-				5201340003385
 Tofu fumé façon smoked meat	158	16.7	2.5	10.8	1.7	0.8	1.2	383	-				0627987708783
-Vasco Saumon coho fumé	200	20	10.9	7.3	0	0	3.6	764	-		55		8436544903422
+Vasco Saumon coho fumé	200	20	10.9	7.3	0	0	3.6	764	-		55		8436544903422	tranche:27.5
 Fumée liquide à saveur naturelle d'Hiclory	5	0	2	0	0		0	0					0069618811507
-Selection Jambon fumé forêt noire	109	16.4	5.5	1.8	1.8	0	0.7	873	-		55		0059749984126
+Selection Jambon fumé forêt noire	109	16.4	5.5	1.8	1.8	0	0.7	873	-		55		0059749984126	slice:13.8
 Huîtres entières fumées trois fois	292	24.6	6.2	18.5	0	0	3.1	369	-				0623682124835
 Jambon fumé Méchoui	88	12.5	2.5	2.5	2.5		0.8	1300	-				0628555007857
 Jambon fumé-Black forest	50	9	0	1.5	0		0.5	430	-				0057459572343
@@ -95,7 +95,7 @@ Rillettes de saumon fumé à la coriandre	464	14.3	3.6	46.4	3.6	0	7.1	429	-				0
 Saucisse fumées au poulet	100	6	3	7	0		2.5	120	-				0059749898966
 Saucisses fumées	250	10.7	7.1	19.6	0		6.2	821	-				0065305065017
 Tofu fumé	83	11.1	1.4	4.2	0	1.4	0.7	208	-				0627987708738
-Fumoir Canton De L'est Smoked Meat	182	18.2	0	12.7	0	1.8	4.5	782	-		55		0882865041417
+Fumoir Canton De L'est Smoked Meat	182	18.2	0	12.7	0	1.8	4.5	782	-		55		0882865041417	of package:495.5
 Bacon de dos fumé	90	8.5	0.5	5.5	0.5	0	2	460	-				0676809001021
 Fumet de poisson	250	16.7	50	0	33.3		0	1150	-				0065081500016
 Galettes (paprika fumé, tomates séchées et haricots blancs)	176	11.2	24.8	8	5.6		1.2		-				0627843703204
@@ -110,15 +110,15 @@ Fumadinho Bacon	242	18	2	18	2	0	6.2	787	-				4056489832294
 Continente Seleção Tiras de Salmão Fumado	203	23	0.5	12.2			1.9	1416	-		25		5601312992363
 Mix Buffet Salade Saumon Fumé	143	6.2	11	7.9	1.1	2.2	1.3	340	-				3700009285602
 Fumadinho Salsichas de aves	159	11	4	11	0.5		3.7	560	4	250 316 327 401 451 509	100		20922382
-Ajishima Seto fumi furikake rice seasoning	417	33.3	41.7	16.7	33.3	0	0	2670	4	150c 296 363 420 631	6		0011152174754
+Ajishima Seto fumi furikake rice seasoning	417	33.3	41.7	16.7	33.3	0	0	2670	4	150c 296 363 420 631	6		0011152174754	tbsp:6
 Bioporc Lardons fumés	297	15	0.8	26	0.8	0	10	840	4	250 301			3483190093972
 Moritz Filet de porc fumé	188	31	0.1	7	0.1		6	480	4	250 301			11022770
 Delhaize Gerookte Zalm - Saumon Fumé Räucherlachs (Salmo Salar)	170	24	0.5	8	0.5		1.2	983	-		100		5400119591485
 Sun Snack Amandes fumées	647	24.9	6	56.8	5.6	10.3	4.4	820	4	414			7610442227915
-Ajishima Ebi fumi furikake rice seasoning	417	16.7	66.7	8.3	33.3	0	0	1778	3		6		0011152180458
-Mishima Seto Fumi Furikake	500	20	20	30	20	20	0	3400	4		5		0074410059545
+Ajishima Ebi fumi furikake rice seasoning	417	16.7	66.7	8.3	33.3	0	0	1778	3		6		0011152180458	tbsp:6
+Mishima Seto Fumi Furikake	500	20	20	30	20	20	0	3400	4		5		0074410059545	tbsp:5
 Vendsyssel Saumon fumé	228	22.4	0.6	15.1	0.5	0		1298	-				5400742904379
-Changing Seas Saumon fumé	175	21.1	0	10.5	0	0	1.8	877	-		57		0898024002014
+Changing Seas Saumon fumé	175	21.1	0	10.5	0	0	1.8	877	-		57		0898024002014	slice:28.5
 Vendsyssel Sélect Saumon fumé norvégien	188	21.2	0.4	11.3	0.1		2.2		-		40		00091710
 Panetteria di Sergio Patatas Fritas gerookte paprika / paprika fumé	542	8.7	52	32	2.2		2.8	520	-				8720791225636
 Blue diamon Almande fumée	600	20	18	56	4	10	4	500	-		50		0041570151549
@@ -144,11 +144,11 @@ Maple Leaf Beef Jerky chipotle fume	260	24	32	4	32		1.2	400	-				0063100108151
 Saumon rouge sauvage fumé	160	28	0	5	0	0	1	1200					0060249014367
 Bacon fumé	500	35.7	0	35.7	0	0	10.7	1786	4	250 316			0059749903974
 Fortin Jambon fume méchoui	100	16	2	3	1	1	1	880	-		100		0628555007697
-Fromagerie Bergeron Fondu fromage fume	267	6.7	26.7	13.3	0	1.1	2.2	378	-		90		0062036101496
+Fromagerie Bergeron Fondu fromage fume	267	6.7	26.7	13.3	0	1.1	2.2	378	-		90		0062036101496	unit:45
 Fumagalli Jambon Prosciutto	253	26.7	0	16.7	0		6.7	1840	-				8002469570287
 Gosselin Smokehouses Saumon Fumé À L'Érable	200	21.8	3.6	10.9	3.6	0	1.8	436	-				0882865042124
 Graine de tournesol fumée BBQ great value	580	24	22	46	4	6	5	640	-		50		0628915830149
-Grizzly Saumon fumé	133	23.3	0	4.2	0	0	0.8	400	-		60		0775200057658
+Grizzly Saumon fumé	133	23.3	0	4.2	0	0	0.8	400	-		60		0775200057658	packaging:60
 Ilios Moules fumées à l’huile	291	12.7	1.8	29.1	0	0	1.8	455	-				0751488672257
 Irrésistibles Huîtres fumées	291	16.4	3.6	23.6	0	1.8	3.6	236	-				17082705
 Jambon fumé à l’ancienne	45	7	2	1	1		0.4	540	-				0061483033213
@@ -165,9 +165,9 @@ Saumon fumé	225	22.5	0.5	14	0.5		2.5	425	-				0836443001577
 Saumon fumé atlantique	180	22	0	10	0	0	2	660	-				0062451002057
 Saumon fumé à chaud	236	23.6	0	16.4	0	0	2.7	618	-				8712224133236
 Selection Poitrine De Dinde Fumée	127	16.4	7.3	3.6	1.8	0	0.9	873	-				0059749968911
-Selection Poutrine de dinde fumée	127	16.4	7.3	3.6	1.8	0	0.9	873	-		55		0059749968966
+Selection Poutrine de dinde fumée	127	16.4	7.3	3.6	1.8	0	0.9	873	-		55		0059749968966	slice:13.8
 Selection Smoked Turkey Breast/Poitrine Dinde Fumée	127	16.4	7.3	3.6	1.8		0.9	349091	-		55		0059749984171
-Bergeron Lesix Pourcent Fumé | Smoked	200	33.3	3.3	6.7	0	0	3.3	833	-		30		0062036623721
+Bergeron Lesix Pourcent Fumé | Smoked	200	33.3	3.3	6.7	0	0	3.3	833	-		30		0062036623721	cm cube:10
 Brandt Pilons de dinde fumé	109	21.8	1.8	4.5	0	0	1.8	945	-				0246844014166
 Cheddar Fumé A L'ancienne	400	23.3	6.7	30	0	0	20	633	-				0778177499452
 Cheddar fumé	400	23.3	3.3	30	0		20	633	-				0060383193683
@@ -213,7 +213,7 @@ President's Choice Brochettes porc et bacon fumé	158	18.3	0	9.2	0	0	3.3	458	-		
 Pépites de saumon fumé à l'érable	236	21.8	14.5	10.9	14.5	0	1.8	182	-				0882865111110
 Rillette de crabe fumé	393	14.3	3.6	32.1	3.6	0	5.4	571	-				0833739001495
 Rillettes de truite et crevettes fumées	321	14.3	3.6	28.6	3.6	0	3.6	571	-				0833739000320
-Royal Smoked Beef Pastrami - Pastrami De Boeuf Fume	91	16.4	0	1.8	0	0		1818	-		55		0061483011426
+Royal Smoked Beef Pastrami - Pastrami De Boeuf Fume	91	16.4	0	1.8	0	0		1818	-		55		0061483011426	slice:18.3
 Sauce BBQ Fumé à l’ail	17	0	3.3	0	0	0	0	400	-				0855263001840
 Sauce BBQ de Jalapeños légèrement fumés	150	1.7	36.7	0.7	30		0.3	2400	-				0182309000094
 Sauce BBQ miel Ail Fumee	200	3.3	46.7	1	33.3	3.3	0	1033	-				0676299125009
@@ -235,7 +235,7 @@ Saumon fumé norvégien	225	22.5	0.5	14.8	0.5		2.5	600	-				0836443001584
 Saumon fumé tranché	220	32	0	10	0		2	640	-				0062451001241
 Saumon fumé à l'érable	200	21.8	3.6	10.9	3.6	0	1.8	436	-				0239235910703
 Seitan Végé-jambon fumé	212	22.4	12.9	8.2	2.4		0.6	400	-				0776239012571
-Selection Chicken Wieners Saucisses Fumées Au Poulet	211	13.2	5.3	15.8	5.3	0	5.3	789	-		38		0059749898961
+Selection Chicken Wieners Saucisses Fumées Au Poulet	211	13.2	5.3	15.8	5.3	0	5.3	789	-		38		0059749898961	wiener:38
 Smoked gouda fumé	278	0	22	21	0		18.2	840	-				06538737
 Truite fumée tranchée	143	20	2.9	7.1	0	0	1.4	629	-				0623974070093
 Viande fumée artisanale	218	20	1.8	14.5	1.8	0	6.4	764	-				0066626007809
@@ -247,26 +247,26 @@ Pizza de provence saumon fumé	360	15	40	15	2		7	710	-				0841161090086
 Saumon arc-en-ciel fumé tranché	160	21	2	7	1		2	389	-				0263933509990
 Saumon fumé citron et aneth	150	20	2	7	1.3		2	450	-				0263935908999
 Saumon steelhead fumé	220	22	2	14	2		3	1360	-				0772945914505
-Avril Wrap saumon fumé	200	7.7	23.1	8.5	3.1	1.2		258	-		260		0209007012997
+Avril Wrap saumon fumé	200	7.7	23.1	8.5	3.1	1.2		258	-		260		0209007012997	wrap:260
 Boucanerie Saumon Fumé	218	21.8	3.6	12.7	1.8	1.8	2.7	964	-		55		0238802312452
 Charcuterie Scotstown Victoria Fort fumé	280	18	4	22	2	0	8	1380	-		50		0628504489093
 Compliment IGA Poitrine Dinde Fumé	90	16	2	2	1	0	0.5	760	-		100		0220223410640
 Compliments Poitrine de dinde fumée	90	16	2	2	1		0.5		-		100		2020223005819
 Céréale bio Toi fume	164	16	1	10	0.8	3.2	1.7		-		100		0175011108943
 Délecta Jambon Fumé Toupie	110	16	1	4	1	0	1.5	870	-				0628711510634
-Fumoir Des Cantons De Lest Smocked Back Bacon	133	18.9	3.3	5.6	2.2	0	1.7	889	-		90		0882865541214
+Fumoir Des Cantons De Lest Smocked Back Bacon	133	18.9	3.3	5.6	2.2	0	1.7	889	-		90		0882865541214	raw slice:22.5
 Gosselin Saumon Fumé Nature	200	21.8	1.8	10.9	1.8	0	1.8	27	-		55		0822865045817
 Iga Fumgoss Pepit Saum Era Dec Fumgoss Nggt Salm Mapl Twd	150	18	6	6	0	0	1	260	-		100		2048874009680
 Iga Jambon fumé	110	18	2	3	0	0	1	1130	-				2061935010128
 Iman Viande Fume Halal	70	7	3	3	1	0	1	750	-		100		2000121003964
 Landana Gouda fume	320	20	3.3	26.7	0	0	16.7	1067	-		30		0255661005622
 Les Fumistes Spicy Ketchup Nuts	440	10	52	24	16	4	3	920	-		50		0627987917781
-Les viandes charlevoix Jambonneau fumé	145	27.3	1.8	2.7	1.8	0	0.9	1436	-		55		0240422006314
-Maitre Fumeur Steak	2	0	0.5	0	0.1	0.1		109	-		100		0760834002747
+Les viandes charlevoix Jambonneau fumé	145	27.3	1.8	2.7	1.8	0	0.9	1436	-		55		0240422006314	slice:13.8
+Maitre Fumeur Steak	2	0	0.5	0	0.1	0.1		109	-		100		0760834002747	tsp:400
 Maître Fumeur Moutard	160	3.3	6.7	13.3	3.3	2	0	1363	-		30	1	0760834002778
-Piatto Dolce E Fumoso Pizza	219	10.2	31	5.9	1.6	1.6	3.2	503	-		187		0628693911016
-President's Choice Smokin' Stampede Fume Ribs	229	16.4	13.6	12.1	13.6	0	5	336	-		140		0060383832216
-Royal Jambon Kolbassa Fume	125	16.7	4.2	4.2	0	0	1	771	-		48		0061483011471
+Piatto Dolce E Fumoso Pizza	219	10.2	31	5.9	1.6	1.6	3.2	503	-		187		0628693911016	pizza:374
+President's Choice Smokin' Stampede Fume Ribs	229	16.4	13.6	12.1	13.6	0	5	336	-		140		0060383832216	rack:560
+Royal Jambon Kolbassa Fume	125	16.7	4.2	4.2	0	0	1	771	-		48		0061483011471	tranche:16
 Valmont Jambon Fumé À L'ancienne	141	13	2	9	0	0	3	800	-		100		0295542018211
 Amandes Fumées	533	23.3	13.3	50	0	6.7	3.3	533	-				0628124300082
 Amandes Roties Fumées	600	20	16	52	4	10	3.2	756	-				0628055101505

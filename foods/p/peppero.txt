@@ -1,193 +1,193 @@
 Hormel Turkey Pepperoni	266	30	0	16.7	0	0	6.7	1900	4	160c 250 320 321 330	30		0037600188081
-Goodfella's Goodfellas Thin Pizza Pepperoni 332g	251	10.2	27.1	10.8	1.6	1.6	4.6	482	4	160c 250 301 392	166		5011003000237
-McCain Pepperoni Pizza Snacks	250	10	26.5	11.5	2.5	2	3	465	4	322	200		0055773003031
-Dr. Oetker Casa di Mama Pepperoni Pizza	238	9.9	31.9	7.6	3	1.8	3.8	509	-		395		0058336173066
-Great Value Original Pepperoni	500	17.9	3.6	46.4	0	0	17.9	1786	4	160c 250 320 321 330	28		0078742054612
-Bettergoods Pepperoni and Ricotta Pizza	260	13.7	16.4	15.8	2.7	0.7	2.4	685	4	160c	146		0194346407521
-Bettergoods Zesty Uncured Pepperoni and Uncured Bacon Pizza	252	11.1	24.8	13.1	0.7	1.3	4.6	810	-		153		0194346510665
-Hormel Pepperoni	500	16.7	0	46.7	0	0	20	1733	4	160c 250 320 321 330	30		0037600398855
-Applegate Naturals Pork & Beef Uncured Pepperoni	393	28.6	0	32.1	0	0	16.1	1929	4	160c	28		0025317128612
-Boar's Head Turkey Pepperoni	250	31.9	3.6	12.5			3.6	1500	4	160c 250 320 321 330	28		0042421161540
-Milton's Uncured Pepperoni Cauliflower Crust Pizza	232	12	21.8	10.6	4.2	1.4	5.6	655	4	160c 270 330 392 415	142		0606541601272
-Totino's Party Pizza Pepperoni	248	6.2	26.2	13.1	2.8	1.4	5.5	510	4	160c 171 202 250 296 319 320 321 330 341 415 491 500 541	145		0042800114006
-HOT POCKETS Pepperoni Pizza	333	10	39	15	4	1	7	543	4	160c 250 320 321 322 330 461 472e 481	127		0043695000115
-Rao's Uncured Pepperoni Pizza	238	10	26.2	10.8	1.5	0.8	4.6	531	4	160c 341 460	130		0747479300216
-Uncured Pepperoni Porta Brick Oven Pizza	213	10.3	26.5	7.7	1.9	1.3	3.2	613	4	322	155		0628308290024
-DiGiorno Personal Size Pepperoni Hand-Tossed style crust pizza	279	10.6	31.7	12.1	4.5	1.5	5.3	551	4	160a 160b 160c 250 296 320 321 322 330 425 461 471 472e 481	265		0071921008291
-Pillsbury Pepperoni + Bacon Pizza Snacks	279	6.8	31.6	14.2	2.6	1.1	2.6	553	4	171 202 296 330 339 341 412 461 481 500 541 620	190		0069052129619
-Sonoma Creamery Pepperoni Pizza Crisps	533	43.3	13.3	33.3	3.3	3.3	20	1367	4	160c	30		0023278000008
-Pillsbury Pepperoni Pizza Snacks	268	6.8	33.7	12.1	3.2	1.6	2.4	584	4	171 202 330 339 341 412 461 481 500 541	190		0069052129626
+Goodfella's Goodfellas Thin Pizza Pepperoni 332g	251	10.2	27.1	10.8	1.6	1.6	4.6	482	4	160c 250 301 392	166		5011003000237	pizza:332
+McCain Pepperoni Pizza Snacks	250	10	26.5	11.5	2.5	2	3	465	4	322	200		0055773003031	snack:100
+Dr. Oetker Casa di Mama Pepperoni Pizza	238	9.9	31.9	7.6	3	1.8	3.8	509	-		395		0058336173066	pizza:395
+Great Value Original Pepperoni	500	17.9	3.6	46.4	0	0	17.9	1786	4	160c 250 320 321 330	28		0078742054612	slice:1.9
+Bettergoods Pepperoni and Ricotta Pizza	260	13.7	16.4	15.8	2.7	0.7	2.4	685	4	160c	146		0194346407521	pizza:438.4
+Bettergoods Zesty Uncured Pepperoni and Uncured Bacon Pizza	252	11.1	24.8	13.1	0.7	1.3	4.6	810	-		153		0194346510665	pizza:459.5
+Hormel Pepperoni	500	16.7	0	46.7	0	0	20	1733	4	160c 250 320 321 330	30		0037600398855	slice:2
+Applegate Naturals Pork & Beef Uncured Pepperoni	393	28.6	0	32.1	0	0	16.1	1929	4	160c	28		0025317128612	slice:7
+Boar's Head Turkey Pepperoni	250	31.9	3.6	12.5			3.6	1500	4	160c 250 320 321 330	28		0042421161540	slice:1.8
+Milton's Uncured Pepperoni Cauliflower Crust Pizza	232	12	21.8	10.6	4.2	1.4	5.6	655	4	160c 270 330 392 415	142		0606541601272	pizza:284
+Totino's Party Pizza Pepperoni	248	6.2	26.2	13.1	2.8	1.4	5.5	510	4	160c 171 202 250 296 319 320 321 330 341 415 491 500 541	145		0042800114006	pizza:290
+HOT POCKETS Pepperoni Pizza	333	10	39	15	4	1	7	543	4	160c 250 320 321 322 330 461 472e 481	127		0043695000115	sandwich:127
+Rao's Uncured Pepperoni Pizza	238	10	26.2	10.8	1.5	0.8	4.6	531	4	160c 341 460	130		0747479300216	pizza:520
+Uncured Pepperoni Porta Brick Oven Pizza	213	10.3	26.5	7.7	1.9	1.3	3.2	613	4	322	155		0628308290024	pizza:465.5
+DiGiorno Personal Size Pepperoni Hand-Tossed style crust pizza	279	10.6	31.7	12.1	4.5	1.5	5.3	551	4	160a 160b 160c 250 296 320 321 322 330 425 461 471 472e 481	265		0071921008291	pizza:265
+Pillsbury Pepperoni + Bacon Pizza Snacks	279	6.8	31.6	14.2	2.6	1.1	2.6	553	4	171 202 296 330 339 341 412 461 481 500 541 620	190		0069052129619	pizza snack:95
+Sonoma Creamery Pepperoni Pizza Crisps	533	43.3	13.3	33.3	3.3	3.3	20	1367	4	160c	30		0023278000008	cracker:1.9
+Pillsbury Pepperoni Pizza Snacks	268	6.8	33.7	12.1	3.2	1.6	2.4	584	4	171 202 330 339 341 412 461 481 500 541	190		0069052129626	pizza snack:95
 Roma Pepperoni	255	15	7.5	20	0	0	6.2	1175	4	250 262 316 392 621			0774980009512
-Schneiders Pepperets On The Go Pepperoni	533	20	6.7	46.7	0	0	16.7	1733	4	250 316 575	15		0063100479275
+Schneiders Pepperets On The Go Pepperoni	533	20	6.7	46.7	0	0	16.7	1733	4	250 316 575	15		0063100479275	s:15
 Jack Link's Original Pepperoni Sausage/Saucisson	409	18.2	0	36.4	0	0	11.4	1455	4	250	22		0017082879035
-Piller's Original Pepperoni	333	18.5	1.9	27.8			11.1	1074	4	250	54		0069401014474
-Red Baron Pepperoni Pizza	262	9.7	27.7	11.8	5.1	1.5	5.6	528	-		195		0072180763006
+Piller's Original Pepperoni	333	18.5	1.9	27.8			11.1	1074	4	250	54		0069401014474	slice:3
+Red Baron Pepperoni Pizza	262	9.7	27.7	11.8	5.1	1.5	5.6	528	-		195		0072180763006	pizza:585.6
 Damn hot pepperoni	467	24.4	8.9	35.6	2.2		13.3	1400	-				0064359738250
-Red Baron Classic Crust Pepperoni Pizza	253	10.3	28.1	11.6	5.5	1.4	5.5	1	4	160c 250 320 321 330 517 920	146		0072180634733
-DiGiorno Ultimate Pepperoni Rising Crust Original Pizza	236	10	28.6	9.3	4.3	0.7	3.6	593	4	160c 250 320 321 472e 500	140		0071921823795
+Red Baron Classic Crust Pepperoni Pizza	253	10.3	28.1	11.6	5.5	1.4	5.5	1	4	160c 250 320 321 330 517 920	146		0072180634733	pizza:584
+DiGiorno Ultimate Pepperoni Rising Crust Original Pizza	236	10	28.6	9.3	4.3	0.7	3.6	593	4	160c 250 320 321 472e 500	140		0071921823795	pizza:700
 Combos Pepperoni Pizza Baked Cracker	500	7.1	64.3	25	14.3	3.6	10.7	1071	4	110 129 150a 160c 280 296 322 330 450 500 627 631	28		0041419420089
-Trader Joe's sliced UNCURED PEPPERONI	448	20.7	3.4	37.9	0	0	13.8	1655	4		29		00769051
+Trader Joe's sliced UNCURED PEPPERONI	448	20.7	3.4	37.9	0	0	13.8	1655	4		29		00769051	slice:3.6
 Hormel Pepperoni Original	536	17.9	0	50			21.4	6	4	160c 251 320 321 330	28		0037600636605
-Field Roast Classic pizzeria plant-based pepperoni	259	13	9.3	20.4	0	0.9	1.9	1000	4	160c 330 401 407 410 415 461 620	54		0638031612208
-Red Baron Deep Dish Singles Pepperoni Pizza	270	9.4	28.9	12.6	6.9	1.3	5.7	1	4	160b 160c 250 300 320 321 322 330 517 920	159		0072180733665
-Red Baron Stuffed Pepperoni Pizza	271	11.6	27.1	13.2	3.9	1.6	7	589	3		129		0072180501356
+Field Roast Classic pizzeria plant-based pepperoni	259	13	9.3	20.4	0	0.9	1.9	1000	4	160c 330 401 407 410 415 461 620	54		0638031612208	slice:3
+Red Baron Deep Dish Singles Pepperoni Pizza	270	9.4	28.9	12.6	6.9	1.3	5.7	1	4	160b 160c 250 300 320 321 322 330 517 920	159		0072180733665	pizza:159
+Red Baron Stuffed Pepperoni Pizza	271	11.6	27.1	13.2	3.9	1.6	7	589	3		129		0072180501356	pizza:645
 Sabatasso's Pepperoni Pizza	295	12.4	23.8	17.1	5.7	1	7.6	705	4	160b 322 517	105		0072180734297
 Chomps Pepperoni Seasoned Turkey Sticks	250	37.5	0	10.9	0	0	4.7	1220		270	32		0850015892691
-Chicago Town Original Deep Dish 2 Pepperoni	265	9.8	31	11	4.1	2.3	3.8	356	4	250 300 392	155		5019312081794
-Pizza Express American Pepperoni	256	12	31.7	8.6	3.5	2.3	3.5	904	4	160c 250 300 301 392	125		5024530005316
-Freschetta PEPPERONI Pizza	256	10.9	31	10.9	6.2	1.6	5.4	605	4	160c 250 320 321 322 330 412 472e	129		0072180639790
-Armour LunchMakers Pepperoni Flavored Sausage Pizza	293	9.3	33.3	13.3	12	1.3	6	467	4	160c 202 211 235 250 282 316 320 321 322 330 412 414 415	75		0046600033864
+Chicago Town Original Deep Dish 2 Pepperoni	265	9.8	31	11	4.1	2.3	3.8	356	4	250 300 392	155		5019312081794	pizza:155
+Pizza Express American Pepperoni	256	12	31.7	8.6	3.5	2.3	3.5	904	4	160c 250 300 301 392	125		5024530005316	pizza:250
+Freschetta PEPPERONI Pizza	256	10.9	31	10.9	6.2	1.6	5.4	605	4	160c 250 320 321 322 330 412 472e	129		0072180639790	pizza:772.5
+Armour LunchMakers Pepperoni Flavored Sausage Pizza	293	9.3	33.3	13.3	12	1.3	6	467	4	160c 202 211 235 250 282 316 320 321 322 330 412 414 415	75		0046600033864	package:75
 Greenfield Natural Meat Uncured Pepperoni & Cheese Lunch Kit	436	15.4	33.3	26.9	7.7	1.3	10.3	769	4	150c 160c 322 500	78		0063100554118
 Motor City Pizza Double Pepperoni Detroit-Style Deep Dish Pizza	281	12.6	25.2	14.1	2.2	1.5	5.9	615	4	160a 160c 250 281 330 460 466 575	135		0870375005074
 Trader Joe's Mini uncured pepperoni sticks	375	23.2	1.8	30.4	0	0	5.4	1875	4		56		00821971
-Great Value Turkey Pepperoni	250	32.1	3.6	14.3	0	0	5.4	1357	4	160c 250 320 321 330	28		0078742054544
-Hillshire Snacking All Natural Uncured Pepperoni Small Plates	429	20.5	16.7	30.8	1.3	1.3	12.8	1154	4	392	78		0044500062458
-Hormel Pepperoni minis Original	500	17.9	0	46.4			21.4	1750	4	160c 250 320 321 330	28		0037600591829
-Mama Mary's Pepperoni	367	17.9	0	42.9	0	0	16.1	1679	4	160c 250 320 321 330	28		0035457770718
-Yough Uncured pepperoni pizza	230	13.2	27	7.5	2.3	1.1	3.4	477	4	160c 392	174		0199284722200
+Great Value Turkey Pepperoni	250	32.1	3.6	14.3	0	0	5.4	1357	4	160c 250 320 321 330	28		0078742054544	slice:1.8
+Hillshire Snacking All Natural Uncured Pepperoni Small Plates	429	20.5	16.7	30.8	1.3	1.3	12.8	1154	4	392	78		0044500062458	package:78
+Hormel Pepperoni minis Original	500	17.9	0	46.4			21.4	1750	4	160c 250 320 321 330	28		0037600591829	sercing:28
+Mama Mary's Pepperoni	367	17.9	0	42.9	0	0	16.1	1679	4	160c 250 320 321 330	28		0035457770718	slice:2
+Yough Uncured pepperoni pizza	230	13.2	27	7.5	2.3	1.1	3.4	477	4	160c 392	174		0199284722200	pizza:348
 Hot Pockets Pepperoni	252	7.9	29.9	11.8	3.1	0.8	5.5	583	4	100 160b 160c 202 250 320 321 322 330	127		0043695206203
 Lunchables Fun Pack! Pepperoni Pizza with Capri Sun Fruit Punch and	420	14	49	19	23	2	8	720	4	150c 160c 200 202 211 250 282 320 321 322 330 415 422	100		0044700361139
-Pepperoni pizza - President's Choice	243	10.1	31.7	9	2.1	2.1	3.7	571	3		189		0060383063665
+Pepperoni pizza - President's Choice	243	10.1	31.7	9	2.1	2.1	3.7	571	3		189		0060383063665	pizza:378
 Against The Grain Gourmet Against the grain pepperoni pizza	316	9.6	22.8	19.9	0.7	0.7	7.4	279	3	330	680		0892453001167
-Applegate Naturals Turkey Uncured Pepperoni	267	33.3	0	13.3			3.3	2000	4	160c 392	30		0025317128674
-Quest Thin Crust Pizza Uncured Pepperoni	216	17.3	15.4	13.6	1.9	11.1	5.2	481	4		324		0888849007172
-Kirkland Pepperoni Pizza, Artisan Crust	268	11.8	21.6	14.4	2.6	1.3	6.5	791	-		153		0196633831514
-Marketside Pepperoni Pizza	300	11.4	31.4	14.3	2.1	1.4	6.4	657	-		140		0681131097871
+Applegate Naturals Turkey Uncured Pepperoni	267	33.3	0	13.3			3.3	2000	4	160c 392	30		0025317128674	slice:1.8
+Quest Thin Crust Pizza Uncured Pepperoni	216	17.3	15.4	13.6	1.9	11.1	5.2	481	4		324		0888849007172	pizza:324
+Kirkland Pepperoni Pizza, Artisan Crust	268	11.8	21.6	14.4	2.6	1.3	6.5	791	-		153		0196633831514	pizza:612
+Marketside Pepperoni Pizza	300	11.4	31.4	14.3	2.1	1.4	6.4	657	-		140		0681131097871	pizza:1261.3
 Pagel pizzas cheese and pepperoni	216	10.2	29.5	6.8	4.5	1.1	2.8	523	-				4099100131314
 Properoni Pepperoni	479	22	1	43	0.6		18	1440	3				5065015507000
 Great Value Thin & Crispy Pepperoni Pizza	249	12.4	29.7	9.7	3.8	2.2	3.8	600	4	250 316 330 412	185		0628915828931
 Kirkland Signature Pizza au pepperoni	252	12.6	26.2	10.7	3.9	1.9	4.4	631	4	1104 235 250 460	103		0096619525973
-Yves Veggie Cuisine Veggie Pepperoni	150	23.3	6.7	1.7	3.3	3.3		867	4	343 412	30		0060822001166
-Selection Sliced Pepperoni	236	16.4	5.5	16.4	0	1.8	5.5	927	4	250 262 316 392 621	55		0059749936422
-7-Eleven Pepperoni Pizza	219	10.2	25.5	8	2.2	1.5	3.6	613	4	1100 200 262 270 297 460 481	137		0421401024783
-7-Eleven Ultimate Pepperoni Pizza	228	11.9	23.8	8.9	2	2	4	644	4	1100 1104 202 250 262 270 297 316 330 460 481	101		0421401015545
-Compliments Pepperoni Mini Pizzas	224	8.9	31.8	7.3	4.7	2.1	2.6	411	4	160b 202 250 270 316 330 392 460	192		0055742576160
+Yves Veggie Cuisine Veggie Pepperoni	150	23.3	6.7	1.7	3.3	3.3		867	4	343 412	30		0060822001166	slice:3
+Selection Sliced Pepperoni	236	16.4	5.5	16.4	0	1.8	5.5	927	4	250 262 316 392 621	55		0059749936422	slice:3.1
+7-Eleven Pepperoni Pizza	219	10.2	25.5	8	2.2	1.5	3.6	613	4	1100 200 262 270 297 460 481	137		0421401024783	pizza:548
+7-Eleven Ultimate Pepperoni Pizza	228	11.9	23.8	8.9	2	2	4	644	4	1100 1104 202 250 262 270 297 316 330 460 481	101		0421401015545	pizza:808
+Compliments Pepperoni Mini Pizzas	224	8.9	31.8	7.3	4.7	2.1	2.6	411	4	160b 202 250 270 316 330 392 460	192		0055742576160	pizza:96
 Dr. Oetker Momenti Pepperoni Pizza	142	5.9	18.7	5.5	2.1	1.4	2.4	291	4	1100 341 412 472e 500	170		0058336439001
 Dr. Oetker Pepperoni Easy Pizzi Pizza	241	9.9	31.9	7.9	5.2	1.6	3.7	508	4		191		0058336851124
-Dr. Oetker Ristorante Thin Crust Pizza pepperoni, ham and mushrooms	255	10	27	10.9	2.7	2.1	3.9	473	4	250 330	330		0058336170072
+Dr. Oetker Ristorante Thin Crust Pizza pepperoni, ham and mushrooms	255	10	27	10.9	2.7	2.1	3.9	473	4	250 330	330		0058336170072	pizza:330
 Giuseppe Thin Crust Pepperoni Pizza	275	11.2	26.2	13.1	1.9	1	6.9	519	4	1100 250 341 500	96		0058336350306
 Great Value Hot & Spicy Naturally Pepperoni Sticks	400	20	13.3	33.3	0	0	13.3	1467	3		15		0627735262352
 Great Value Mini Pizzas Pepperoni & Bacon	231	9.4	32.1	8.5	3.8	1.9	3.3	415	4	160b 202 270 330 460	106		0628915231762
-Great Value Naturally Pepperoni Sticks	433	23.3	10	33.3	3.3	0	13.3	1500	3		30		0627735262345
+Great Value Naturally Pepperoni Sticks	433	23.3	10	33.3	3.3	0	13.3	1500	3		30		0627735262345	stick:15
 Great Value Naturally Pepperoni Sticks Honey Garlic	400	20	13.3	30	13.3	0	13.3	1333	4		15		0627735262369
 Great Value Pepperoni & Bacon Pizza Stuffs	255	8.5	35.5	9	6	1.5	1.8	310	4	1102 160b 200 250 270 316 322 415 460 541	200		0628915829518
-Great Value Pepperoni Pizza Snacks	235	8.2	29.4	9.4	5.9	2.4	2.9	565	4	160e 200 270 322 341 450 461 500 541	85		0628915225150
-McCain Pockets Pepperoni Pizza with Peppers & Zesty Pizza Sauce	255	10	26.5	11.5	2.5	2	3	465	4	322	200		0055773004632
-Pillsbury PIZZA POPS Pepperoni + Bacon	279	6.3	32.1	13.7	3.7	1.1	2.4	595	4	171 202 296 330 339 341 412 461 481 500 541 620	190		0069052129480
+Great Value Pepperoni Pizza Snacks	235	8.2	29.4	9.4	5.9	2.4	2.9	565	4	160e 200 270 322 341 450 461 500 541	85		0628915225150	pizza snack:14.2
+McCain Pockets Pepperoni Pizza with Peppers & Zesty Pizza Sauce	255	10	26.5	11.5	2.5	2	3	465	4	322	200		0055773004632	snack:100
+Pillsbury PIZZA POPS Pepperoni + Bacon	279	6.3	32.1	13.7	3.7	1.1	2.4	595	4	171 202 296 330 339 341 412 461 481 500 541 620	190		0069052129480	snack:95
 Pillsbury Pizza Bites Pepperoni	241	7.2	34.9	7.2	2.4	1.2	3	422	4	202 250 330 461	83		0069052477659
-Pizza Busters Pepperoni & Bacon Panzerotti	255	8.5	35.5	9	6	1.5	1.8	310	4	1102 160b 200 270 322 340 415 460 541	200		0060383715892
-Pizza Pockets Pepperoni Pizza Snacks	500	20	53	23	5	4	6	930	4	322	100		0055773002928
+Pizza Busters Pepperoni & Bacon Panzerotti	255	8.5	35.5	9	6	1.5	1.8	310	4	1102 160b 200 270 322 340 415 460 541	200		0060383715892	panzerotti:100
+Pizza Pockets Pepperoni Pizza Snacks	500	20	53	23	5	4	6	930	4	322	100		0055773002928	pizza pocket:50
 Pizza Pops Pepperoni + Bacon Pizza Snack	279	6.8	32.1	13.7	3.7	1.1	2.4	584	4	171 202 296 330 339 341 412 461 500 541 620	190		0069052129565
-Pizza Pops Pepperoni Pizza Snacks	268	6.8	33.7	12.1	3.2	1.6	2.4	584	4	171 202 330 339 341 412 461 481 500 541	190		0069052129688
-Ziggy's Cooked Sliced Pepperoni	214	12.5	5.4	16.1			5.4	1179	4	250 262 316 326	56		0060383696740
-Rustica Double Pepperoni Detroit Style Pan Pizza	287	17.8	25.2	12.9	2.5	1	6.9	550	4	160a 160c 175 250 270 316 330	202		0837464001249
-Bagel Bites Pizza Snacks Cheese & Pepperoni	216	8	31.8	5.7	2.3	0	2.3	489	4	160c 250 330	88		0070085036201
+Pizza Pops Pepperoni Pizza Snacks	268	6.8	33.7	12.1	3.2	1.6	2.4	584	4	171 202 330 339 341 412 461 481 500 541	190		0069052129688	pizza snack:95
+Ziggy's Cooked Sliced Pepperoni	214	12.5	5.4	16.1			5.4	1179	4	250 262 316 326	56		0060383696740	sliced:2.8
+Rustica Double Pepperoni Detroit Style Pan Pizza	287	17.8	25.2	12.9	2.5	1	6.9	550	4	160a 160c 175 250 270 316 330	202		0837464001249	pizza:808
+Bagel Bites Pizza Snacks Cheese & Pepperoni	216	8	31.8	5.7	2.3	0	2.3	489	4	160c 250 330	88		0070085036201	piece:22
 Grimm's Fine Foods Lean Turkey Pepperoni	167	20	3.3	10	0	0	1.7	967					0055898172506
 Piller's Spicy Pepperoni	393	21.4	1.8	32.1	0	0	14.3	1232	4	250	56		0069401007681
 Piller's Turkey Pepperoni	130	20.4	1.9	5.6			1.9		4	250 326			0069401014481
 Presidents Choice Loads of Bacon, Pepperoni and Ham	255	13	23.5	12.5	5.5	2	5	435	4	1100 250	200		0060383203542
-Royal Food Products Pepperoni Cheese Bread	290	12.3	24.6	15.9	2.2	0.7	6.5	717	4	1100 250 282 316 460 471 481	138		0627161599282
-Mikes Pizza parfaitement pepperoni	239	10	31.8	9	3.5	1.5	3	572	-		201		0628456832008
+Royal Food Products Pepperoni Cheese Bread	290	12.3	24.6	15.9	2.2	0.7	6.5	717	4	1100 250 282 316 460 471 481	138		0627161599282	piece:138
+Mikes Pizza parfaitement pepperoni	239	10	31.8	9	3.5	1.5	3	572	-		201		0628456832008	pizza:804
 Canadian Meat Mini Pepperoni's Honey Garlic	450	20	15	35	10		12.5	1550	4	250 316 575	20		0825382500333
 Roma LA PIZZERIA Pepperoni MILD	200	17.5	5	17.5	0	0	6.2	976	4	250 316 621			0774980023068
-Delissio Pizza lève-au-four pepperoni	228	11.2	28.4	8.1	3.6	2	3	574	-		192		0071921883645
-Freybe Pepperoni Original	378	20	6.7	31.1	2.2	2.2	10	1244			45		0064359734900
+Delissio Pizza lève-au-four pepperoni	228	11.2	28.4	8.1	3.6	2	3	574	-		192		0071921883645	pizza:768
+Freybe Pepperoni Original	378	20	6.7	31.1	2.2	2.2	10	1244			45		0064359734900	stick:45
 Grimm's Mini peps hot naturally smoked dry pepperoni	467	26.7	6.7	40	0		16.7	900	-				0055898152157
-McClabbert Pepperoni Turkey/ Dinde	267	30	3.3	15			5	1733	4	250 575	30		0840545029049
-Dr. Oetker Ristorante Pizza Pepperoni Pesto	264	8.9	26.1	12.8	2.8	2.2	4.2	422	-		360		0058336170126
+McClabbert Pepperoni Turkey/ Dinde	267	30	3.3	15			5	1733	4	250 575	30		0840545029049	pepperoni:15
+Dr. Oetker Ristorante Pizza Pepperoni Pesto	264	8.9	26.1	12.8	2.8	2.2	4.2	422	-		360		0058336170126	pizza:360
 Schneiders Pepperoni	520	24	4	44	0	0	18	1640	4	250 316 575			0063100202897
 Daiya Classic Pizza With Meatless Pepperoni Flavoured Slices	242	2.5	35.2	10.6	2.5	2.5	4.7	487	-		236		0871459002989
-Dr. Oetker Casa di Mama Pizza Pepperoni, Bacon and Mushrooms	234	9.7	29.1	7.8	2.9	2	4.4	583	-		205		0058336745706
+Dr. Oetker Casa di Mama Pizza Pepperoni, Bacon and Mushrooms	234	9.7	29.1	7.8	2.9	2	4.4	583	-		205		0058336745706	pizza:410
 Freybe Honey Garlic Pepperoni	444	22.2	13.3	33.3	4.4	2.2	13.3	1400	4	250 316	45		0064359736256
-Giuseppe Stuffed Crust Pepperoni Stone Baked Crust	228	10.1	28.5	7.9	2.2	1.8	3.5	474	-		228		0058336505003
+Giuseppe Stuffed Crust Pepperoni Stone Baked Crust	228	10.1	28.5	7.9	2.2	1.8	3.5	474	-		228		0058336505003	pizza:684.7
 Grimm's Original Pepperoni	300	18	4	22	0	2	9	920	-				0055898172513
-Irresistibles Gusto Italiano Double Pepperoni	249	12.1	29.9	9.6	3	1.6	4.1	479	-		365		0059749968454
-M&m Deep Dish Pepperoni Pizza	244	8.8	31.9	8.8	3.8	1.9	3.8	344	-		160		0661815005293
+Irresistibles Gusto Italiano Double Pepperoni	249	12.1	29.9	9.6	3	1.6	4.1	479	-		365		0059749968454	pizza:365
+M&m Deep Dish Pepperoni Pizza	244	8.8	31.9	8.8	3.8	1.9	3.8	344	-		160		0661815005293	pizza:160
 Michelina's Pizza Snaz Pepperoni	234	7	27.3	11.7	2.3	1.6	3.1	523	-				0717854215206
-Porta Pepperoni Pizza	247	10.2	27	10.7	3.3	1.9	4.7	493	-		215		0628308290673
+Porta Pepperoni Pizza	247	10.2	27	10.7	3.3	1.9	4.7	493	-		215		0628308290673	pizza:430
 Selectfood Turkey Pepperoni	267	36.7	3.3	10	0	0	3.3	1733	4	250 575			0840545030021
-Selection Sliced Meat Trio, Salami, Pepperoni, Smoked Ham	200	14.5	3.6	14.5	1.8		5.5	782	-		55		0059749968867
+Selection Sliced Meat Trio, Salami, Pepperoni, Smoked Ham	200	14.5	3.6	14.5	1.8		5.5	782	-		55		0059749968867	assorted slice:9.2
 Jack Links PEPPERONI Original 2 Sticks	375	22.5	2.5	40	2.5		12.5	1475	4	250 270 316 330			0017082874429
-Marc angelo Pepperoni	436	25.5	1.8	36.4			14.5	891	4	250 316	55		0627907054167
+Marc angelo Pepperoni	436	25.5	1.8	36.4			14.5	891	4	250 316	55		0627907054167	slice:2.4
 Piller's Pepperoni	382	21.8	1.8	32.7	0	0	14.5	1545	4	250 316			0069401008695
-Rustica Stuffed Crust Pepperoni Pizza	248	12.6	23.9	11.3	0.9	1.4	4.1	514	-		222		0837464001010
-Great Value Thin Crust Pepperoni Pizza	261	10.9	32.1	9.7	4.2	1.8	3.6	570	-		165		0627735277981
+Rustica Stuffed Crust Pepperoni Pizza	248	12.6	23.9	11.3	0.9	1.4	4.1	514	-		222		0837464001010	pizza:666.7
+Great Value Thin Crust Pepperoni Pizza	261	10.9	32.1	9.7	4.2	1.8	3.6	570	-		165		0627735277981	pizza:330
 Butterball Turkey Pepperoni	145	16	4	8	0		4	480	-				0065822973543
 Freybe Pepperoni	320	16	4	28	0	0	8	1040	-				0064359732500
 Grimm's Lean Turkey Pepperoni	167	20	3.3	10	0	0	1.7	967	-				0055898141625
-Naleway Foods Pizza Snacks (Pepperoni)	247	8.2	32.4	10	5.9	1.2		318	-		170		0058557020064
+Naleway Foods Pizza Snacks (Pepperoni)	247	8.2	32.4	10	5.9	1.2		318	-		170		0058557020064	panzerotti:85
 Noah Martin's Country Store Mild Pepperoni	433	30	3.3	33.3	0	0	10	1667	-				0840545030113
-Pillars Original Pepperoni	357	21.4	1.8	30.4	0	0	12.5	1125	-		56		0694013446568
-Pillsbury Pepperoni & bacon Pizza Pop	260	8	31	12	6	1	2.5	590	-		200		0069052469012
+Pillars Original Pepperoni	357	21.4	1.8	30.4	0	0	12.5	1125	-		56		0694013446568	saucisse:28
+Pillsbury Pepperoni & bacon Pizza Pop	260	8	31	12	6	1	2.5	590	-		200		0069052469012	snack:100
 Pizza delight pepperoni	400	23.3	3.3	33.3	0	0	13.3	1767	-				0629002060906
-President's Choice Pepperoni, Pizzeria Style	364	25.5	7.3	25.5	1.8	0		1218	-		55		0060383079031
-Prime Bites Pepperoni Sticks	367	20	3.3	30	0	0	10	1033	-		30		0698189002405
+President's Choice Pepperoni, Pizzeria Style	364	25.5	7.3	25.5	1.8	0		1218	-		55		0060383079031	morceaux:0.8
+Prime Bites Pepperoni Sticks	367	20	3.3	30	0	0	10	1033	-		30		0698189002405	stick:10
 Roma Pepperoni Caserta	145	14.5	3.6	7.3			2.7	1055	-		55		0774980009475
-Sabatasso's Pepperoni Pizza Singles	295	12.4	23.8	17.1	6.7	1.9	7.6	695	-		105		0072180504098
+Sabatasso's Pepperoni Pizza Singles	295	12.4	23.8	17.1	6.7	1.9	7.6	695	-		105		0072180504098	pizza:105
 Schneiders Pepperettes Hot Pepperoni	480	24	8	44	4		14	1760	-				0063100480080
 Ziggy's Sliced Turkey Pepperoni	145	16.4	5.5	7.3	0	0	1.8	582	-				0060383043926
 Farm Boy Pepperoni Slims Beef	267	3.3	3.3	26.7			10	1867	-		30		0808912009643
-Miss Vickie's Spicy Pepperoni & Focaccia	520	6	58	30	4	4	3	500	-		50		0060410084182
-Great Canadian Meat Hot pepperoni Stick	743	25.7	2.9	68.6	0	0	25.7	2114	-		35		0825382155311
-Miss Vickies Spicey Pepperocini & Focaccia	520	6	58	30	4	4	3	500	-		50		0060410084328
+Miss Vickie's Spicy Pepperoni & Focaccia	520	6	58	30	4	4	3	500	-		50		0060410084182	chip:1.9
+Great Canadian Meat Hot pepperoni Stick	743	25.7	2.9	68.6	0	0	25.7	2114	-		35		0825382155311	stick:70
+Miss Vickies Spicey Pepperocini & Focaccia	520	6	58	30	4	4	3	500	-		50		0060410084328	croustille:1.9
 Noah Martin’s Honey Garlic Pepperoni	460	26	8	34	4	0	12	1600	-		50		0840545024907
-Old Country Sausages Air Dry Pepperoni Spicy Italian	406	23.5	0	35.3	0	0	11.8	1412	-		17		0628942916854
+Old Country Sausages Air Dry Pepperoni Spicy Italian	406	23.5	0	35.3	0	0	11.8	1412	-		17		0628942916854	sausage stick:17
 Pepperoni Reg Hines Creek General Store	260	17	3	20	1	1	8	990	-		100		00008891
-Royal Pepperoni	280	12	6	22	0	0	7	780	-		50		0061483011594
-Venetian Meats Pepperoni Cup & Char Style	333	20	0	26.7	0	0	10	1200	-		30		0067232010788
+Royal Pepperoni	280	12	6	22	0	0	7	780	-		50		0061483011594	slice:10
+Venetian Meats Pepperoni Cup & Char Style	333	20	0	26.7	0	0	10	1200	-		30		0067232010788	tranche:3
 Pepperoni Caserta	250	17.5	5	17.5	0	0	6.2	975	-				0774980000328
 Pepperoni mild	560	32	4	44	0	0	18	1520	-				0825382106115
 Pepperoni sticks	433	30	3.3	30	0	0	10	1667	-				0840545030120
 Pepperoni tranché	300	20	6.7	23.3	0		8.3	1000	-				0628456820029
-Sainsbury's Stonebaked Pepperoni Hand Stretched Pizza	259	13.6	31.6	8	4.2	3	3.2	930	4	160c 251 392	270		00181525
-Tesco 36 Pizza Pepperoni Slices	490	16.2	1.7	46.4	1	0.4	18.4	1300	4	160c 250 301	20		5054775296774
+Sainsbury's Stonebaked Pepperoni Hand Stretched Pizza	259	13.6	31.6	8	4.2	3	3.2	930	4	160c 251 392	270		00181525	pizza:270
+Tesco 36 Pizza Pepperoni Slices	490	16.2	1.7	46.4	1	0.4	18.4	1300	4	160c 250 301	20		5054775296774	slice:3.3
 DiGiorno Rising crust pepperoni frozen pizza	231	11.5	28.5	8.5	4.6	0.8	3.8	577	4	160c 250 320 321 330 472e 500	130		0071921962395
 DiGiorno Rising Crust: Sausage & Pepperoni	240	12.4	26.4	10.1	3.9	0.8	4.7	612	4	160c 250 310 320 321 330 428 472e 500	129		0071921873547
 Dulano Spicy Pepperoni	400	14.4	2.5	45	1.3	0.5	18	1400	4	301			20443450
 Fueled by choice Uncured Pepperoni Pizza Stuffed Pockets	129	5.1	14.9	5.5	1.2	1.6	2	224	4	160c 460	255		0024426017114
 Gordon Food Service Store Sausage & Pepperoni Ready To Bake Pizza	279	11.5	27.9	13.1	2.5	1.6	6.6	664	4	160c 250 320 321 330	122		0400060956314
-H-E-B Premium Uncured Turkey Pepperoni Slices	70	10	3.6	4	0	0	1	430	4	160c	28		0041220376193
-Member's Mark Uncured Pepperoni	484	19.4	3.2	41.9	3.2	0	16.1	1871	4	160c 250 316	31		0193968320287
-Red Baron French Bread Singles Pepperoni Pizzas	275	9.8	30.1	9.8	4.6	1.3	3.9	569	4	160c 250 300 320 321 322 330	153		0072180632449
-Gallo Salame Pepperoni	423	21.4	0	35.7	0	0	12.5	1750	4	160c 250 251 392	28		0044500073195
+H-E-B Premium Uncured Turkey Pepperoni Slices	70	10	3.6	4	0	0	1	430	4	160c	28		0041220376193	slice:1.9
+Member's Mark Uncured Pepperoni	484	19.4	3.2	41.9	3.2	0	16.1	1871	4	160c 250 316	31		0193968320287	slice:5.2
+Red Baron French Bread Singles Pepperoni Pizzas	275	9.8	30.1	9.8	4.6	1.3	3.9	569	4	160c 250 300 320 321 322 330	153		0072180632449	pizza:153
+Gallo Salame Pepperoni	423	21.4	0	35.7	0	0	12.5	1750	4	160c 250 251 392	28		0044500073195	slice:3.1
 Great Value Pepperoni Pizza	270	8.3	31.9	12.3	2.5	1.5	4.4	78	4	160c 200 202 250 270 301 320 321 330 331 339 341 412 415 521 541	204		0078742330464
 Margherita Pepperoni	500	21.4	3.6	46.4	3.6	0	17.9	1821	3	251 320 321 330	28		0038616378404
-Mikey’s Pepperoni pizza pockets uncured pepperoni, plant-based mozzarella,	320	10	29	18	4	4	6	34	4	392	113		0858841006060
-Vital pursuit Uncured Pepperoni Pizza	212	19.4	15.3	8.2	2.4	8.8	2.6	471	4	330	170		0013800115560
-Bridgford Pepperoni	467	23.3	0	43.3	0	0	13.3	1700	4	160c 250 320 321	30		0047500004459
-Bridgford Turkey Pepperoni	267	30	3.3	13.3	0	0	3.3	2267	4	250 320 321 330	30		0047500011136
-Celeste Pepperoni Pizza	247	6.3	33.1	10.6	2.1	2.1	4.9	620	4	160a 250 270 320 321 322 330 407 415	142		0019600046103
+Mikey’s Pepperoni pizza pockets uncured pepperoni, plant-based mozzarella,	320	10	29	18	4	4	6	34	4	392	113		0858841006060	piece:113
+Vital pursuit Uncured Pepperoni Pizza	212	19.4	15.3	8.2	2.4	8.8	2.6	471	4	330	170		0013800115560	container:170
+Bridgford Pepperoni	467	23.3	0	43.3	0	0	13.3	1700	4	160c 250 320 321	30		0047500004459	slice:1.7
+Bridgford Turkey Pepperoni	267	30	3.3	13.3	0	0	3.3	2267	4	250 320 321 330	30		0047500011136	slice:2.5
+Celeste Pepperoni Pizza	247	6.3	33.1	10.6	2.1	2.1	4.9	620	4	160a 250 270 320 321 322 330 407 415	142		0019600046103	pizza:142
 Fiorucci Uncured Pepperoni	423	21.2	3.5	38.8	0	0	14.1	1658	4	160c	28		0017869708367
 Home Run Inn Sausage & Uncured Pepperoni Classic Pizza	288	13.7	23.3	15.1	1.4	1.4	5.5	644	4	160c	146		0031205051009
 Home Run Inn Uncured Pepperoni Classic Pizza	346	15.7	29.9	18.1	0.8	1.6	7.1	992	4	160c	127		0031205070000
-Mama Cozzi's Pepperoni Original	500	16.7	0	46.7			16.7	1667	4	160c 250 320 321 330	30		4099100140408
+Mama Cozzi's Pepperoni Original	500	16.7	0	46.7			16.7	1667	4	160c 250 320 321 330	30		4099100140408	slice:2
 Rana Uncured pepperoni and mozzarella	254	13.1	27.7	10.8	3.8	1.5	5.4	523	4	270	130		0810114061466
-Bellisio Pepperoni pizza snack rolls, pepperoni	247	7.1	29.4	11.8	2.4	1.2	2.9	494	4	160c 200 250 270 320 321 322 330 341 450 461 500 541	85		0717854016872
+Bellisio Pepperoni pizza snack rolls, pepperoni	247	7.1	29.4	11.8	2.4	1.2	2.9	494	4	160c 200 250 270 320 321 322 330 341 450 461 500 541	85		0717854016872	roll:8.5
 Kirkland Pepperoni Pizza	267	12.6	21.5	14.8	3	0.7	5.9	696	4	160c 250 322	270		0096619507238
 Lunchables Pepperoni Pizza	254	10.7	23.1	13.2	3.3	1.7	5	588	4	160c 200 202 211 250 282 301 320 321 330 331 415 422 460 471	121		0044700024102
-Mama Cozzi's Pepperoni Turkey	250	35.7	1.8	12.5	1.8		3.6	125	4	160c 250 320 321 330	28		4099100063219
-Pizzeria UNO Chicago Style Deep Dish - Prima Pepperoni	240	10.1	17.8	14.7	2.3	0.8	6.2	473	4	250 320 321 330 460	129		0039528901223
-Carando Pepperoni	500	23.3	0	43.3	0		16.7	2033	4	160c 250 316	30		0076033013164
-Charcuterie Snack Tray Uncured Pepperoni Mozzarella & Mixed Olives	282	18.8	3.5	22.4	0	0	5.9	1094	4	270	85		4061462558009
-Del grosso, pizza sauce, pepperoni flavored	55	1.6	9.4	1.6	6.2	3.1	0	469	4	160c 251 320 321 330	64		0074908324285
+Mama Cozzi's Pepperoni Turkey	250	35.7	1.8	12.5	1.8		3.6	125	4	160c 250 320 321 330	28		4099100063219	slice:1.8
+Pizzeria UNO Chicago Style Deep Dish - Prima Pepperoni	240	10.1	17.8	14.7	2.3	0.8	6.2	473	4	250 320 321 330 460	129		0039528901223	pizza:772.5
+Carando Pepperoni	500	23.3	0	43.3	0		16.7	2033	4	160c 250 316	30		0076033013164	slice:1.9
+Charcuterie Snack Tray Uncured Pepperoni Mozzarella & Mixed Olives	282	18.8	3.5	22.4	0	0	5.9	1094	4	270	85		4061462558009	package:85
+Del grosso, pizza sauce, pepperoni flavored	55	1.6	9.4	1.6	6.2	3.1	0	469	4	160c 251 320 321 330	64		0074908324285	cup:256
 Dietz & Watson Uncured Pepperoni	286	14.3	3.6	25	3.6	0	8.9	929	4	160c	28		0031506354205
-Divina Sliced Pepperoncini	17	0	3.3	0	0	0	0	667	3	330	30		0631723200813
-Great Value Whole Pepperoncini	17	0	3.3	0	0	3.3	0	1400	4	211 222 260 330	30		0078742236513
-Lean Cuisine Classic French Bread Pepperoni Pizza	209	10.8	31.1	4.7	3.4	1.4	1.7	446	4	160c 211 250 260 270 297 320 321 330 415	148		0013800151919
-Lean Cuisine Pepperoni Pizza	235	12.4	34.7	5.3	3.5	1.8	2.1	424	4	160c 250 320 321 330 450	170		0013800047175
-Newman's Own Thin & Crispy Crust Italian Sausage & Uncured Pepperoni Pizza	244	10.9	23.1	12.8	2.6	1.3	5.1	641	4	160c	156		0020662006066
+Divina Sliced Pepperoncini	17	0	3.3	0	0	0	0	667	3	330	30		0631723200813	cup:120
+Great Value Whole Pepperoncini	17	0	3.3	0	0	3.3	0	1400	4	211 222 260 330	30		0078742236513	pepper:10
+Lean Cuisine Classic French Bread Pepperoni Pizza	209	10.8	31.1	4.7	3.4	1.4	1.7	446	4	160c 211 250 260 270 297 320 321 330 415	148		0013800151919	pizza:148
+Lean Cuisine Pepperoni Pizza	235	12.4	34.7	5.3	3.5	1.8	2.1	424	4	160c 250 320 321 330 450	170		0013800047175	pizza:170
+Newman's Own Thin & Crispy Crust Italian Sausage & Uncured Pepperoni Pizza	244	10.9	23.1	12.8	2.6	1.3	5.1	641	4	160c	156		0020662006066	pizza:472.7
 Savatasso’s French bread pepperoni	248	9.2	30.1	9.8	5.2	1.3	3.9	569	4	160c 250 300 320 321 322 330	153		0072180101372
-Urban Pie Pizza Uncured Pepperoni & Sliced Chicken Sausage Pizza	221	10.3	18.6	11.7	2.1	1.4	6.2	552	4	160c 322 330 500 541	145		0075706153008
-Cento, imported pepperoncini	32	0	6.5	0	0	3.2	0	1323	4	102 330	31		0070796600296
+Urban Pie Pizza Uncured Pepperoni & Sliced Chicken Sausage Pizza	221	10.3	18.6	11.7	2.1	1.4	6.2	552	4	160c 322 330 500 541	145		0075706153008	quarter pizza:145
+Cento, imported pepperoncini	32	0	6.5	0	0	3.2	0	1323	4	102 330	31		0070796600296	pepper:7.8
 Newmans Own Pepperoni Pizza	242	10.5	32.7	8.5	2	2	3.9	614	4		153		0020662006448
 Kattie's Pepperoni with Wild Flower Honey Pizza	344	10.2	33.6	18.8	5.5	1.6	6.2	375	4	160c 251 320 321 330 466 491	128		0051497437992
 Galileo Pepperoni	433	20	3.3	36.7	0	0	13.3	1733	4	160c 250 251 392			0044500001921
-Kirkland Signature Pepperoni Pizza	267	11.8	21.6	14.4	2.6	1.3	6.5	791	-		153		0096619177868
-Pepperoni & sausage original pizza	246	10.9	24.6	11.6	5.1	0.7	5.1	580	4	160a 160c 200 250 270 320 321 330 331	138		0071921171186
-Medium pepperoni & mozzarella cheese pizza	250	11	25	11.8	2.2	1.5	5.2	684	4	160c 250 320 321 330 415 541	136		0021130139101
-Member's Mark Pepperoni	500	17.9	0	46.4	0	0	17.9	1786	-		28		0193968484408
+Kirkland Signature Pepperoni Pizza	267	11.8	21.6	14.4	2.6	1.3	6.5	791	-		153		0096619177868	pizza:612
+Pepperoni & sausage original pizza	246	10.9	24.6	11.6	5.1	0.7	5.1	580	4	160a 160c 200 250 270 320 321 330 331	138		0071921171186	pizza:552
+Medium pepperoni & mozzarella cheese pizza	250	11	25	11.8	2.2	1.5	5.2	684	4	160c 250 320 321 330 415 541	136		0021130139101	pizza:544
+Member's Mark Pepperoni	500	17.9	0	46.4	0	0	17.9	1786	-		28		0193968484408	slice:1.9
 Pepperoni pizza	237	11.5	24.4	10.7	1.5	1.5	3.8	580	-				0856921006153
-Simms Thick Sliced Pepperoni	500	21.4	3.6	46.4	0	0	17.9	1786	-		28		4061461469528
+Simms Thick Sliced Pepperoni	500	21.4	3.6	46.4	0	0	17.9	1786	-		28		4061461469528	slice:4.7
 Tesco Pepperoni pizza	138	7.2	15.9	4.9	1.8	1	2.1	204	4	160c 250 301 392	278		5059512731099
 Myprotein Hot Honey Chicken MAC & CHEESE with pepperoni	120	12.4	10.7	2.6	2.5	2.2	1.2	1	4	160b 160c 170 250 260 301 392 415	350		5010482409906
 Carlos Thin Stone baked - Double Pepperoni	275	12.2	32.4	10.4	3.1	1.7	5.2	500	-		100		4069365291573
@@ -198,230 +198,230 @@ Asda danish style pepperoni	493	18	1.8	46	0.5	0.6	16		4	160c 250 301 330 392	11	
 Sainsbury's Spicy etruscan pepperoni roquito chilli peppers	244	11.9	28.7	8.7	3.7	1.9	3.8	254	4	250 252 300	236		00255783
 walkers Max Pizza Hut Pepperoni Feast Crisps	511	6.9	53	29	3.9	4.4	2.3	268	4	160c 296 300 306 330 392			5000328022550
 Aldi Carlos takeaway double pepperoni	257	12	24.8	11.7	5.5	2.3	5.6	279	4	160c 250 301 330 392 461	168		4088600296425
-Sainsbury's German Pizza Pepperoni	446	15.5	4	41	2.5		16	1140	4	160c 301 392	20		00497138
+Sainsbury's German Pizza Pepperoni	446	15.5	4	41	2.5		16	1140	4	160c 301 392	20		00497138	slice:3.3
 Properoni Spicy Pepperoni	467	23	0.3	42	0.2		16	1574	-		100		5065015507079
-Chicago Town Takeaway Stuffed Crust Loaded Pepperoni with Tomato Sauce Filled Crust	263	9.9	33	9.7	2	1.9	5	393	4	160a 250 300 301 392 412 472d	645		5019312896435
+Chicago Town Takeaway Stuffed Crust Loaded Pepperoni with Tomato Sauce Filled Crust	263	9.9	33	9.7	2	1.9	5	393	4	160a 250 300 301 392 412 472d	645		5019312896435	pizza:645
 Red Baron Pizza melt pepperoni	291	11.9	26.5	15.2	2.6	2	6.6	609	4	150c 160c 250 320 321 322 330	151		0072180566515
 Primo Pepperoni Hot Salami	390	21.7	1	34	1		15.3	1390	4	250 316 451			9311594018632
 Chef Gusto Pepperoni Mini Pizza Bagels	220	10.6	30.3	6.8	4.5	1.5	3	531	4	160c 320 321	132		0664114499923
 Chicago Town 2 Deep Dish Pepperoni Pizzas	291	11	32	13	1.5	0.9	5.2	480	4	250 300	160		5019312081152
 Columbus craft meats Slow aged Rolled pepperoni paninos	351	27	2	29	1	0	16	1200	4	160c	100		0073007167564
-Margherita Thick Sliced Pepperoni	464	21.4	3.6	46.4	3.6	0	17.9	1821	4	250 320 321 330	28		0027815291980
+Margherita Thick Sliced Pepperoni	464	21.4	3.6	46.4	3.6	0	17.9	1821	4	250 320 321 330	28		0027815291980	slice:4.7
 Niman Ranch Uncured pepperoni	357	21.4	3.6	28.6	0	0	8.9	1464	4		28		0648649250846
-Trader Joe's Uncured Pepperoni Pizza Mac & Cheese Bowl	176	9.4	16.5	8.2	0.6	1.2	3.5	406	4	160c 460	170		00570213
+Trader Joe's Uncured Pepperoni Pizza Mac & Cheese Bowl	176	9.4	16.5	8.2	0.6	1.2	3.5	406	4	160c 460	170		00570213	cup:170
 Nestle Premium pepperoni pizza with reduced fat mozzarella cheese in a	260	7.9	29.9	12.6					4	100 160b 160c 202 250 320 321 322 330 471 481	127		0043695276329
-Smart Ones Pepperoni pizza minis	226	9.7	33.9	5.7	4.8	4.8	2	371	4	160c 250 320 321 330 517 920	124		0025800022250
+Smart Ones Pepperoni pizza minis	226	9.7	33.9	5.7	4.8	4.8	2	371	4	160c 250 320 321 330 517 920	124		0025800022250	tray:124
 DiGiorno Pepperoni Hand-Tossed style crust pizza	244	10.6	29.3	8.9	3.3	1.6	4.1	602	4	160c 250 320 321 330	123		0071921203740
-Mama Cozzi’s Uncured Pepperoni cauliflower pizza	288	11.9	37.3	10.2	1.7	1.7	4.2	678	4	235 322 415 460	59		4099100285710
-Bagel Bites Pizza Snacks! Cheese and Pepperoni	216	8	30.7	6.8	2.3	1.1	2.3	485	4	160c 250 320 321 330 461 510	88		0070085060121
+Mama Cozzi’s Uncured Pepperoni cauliflower pizza	288	11.9	37.3	10.2	1.7	1.7	4.2	678	4	235 322 415 460	59		4099100285710	breadstick:29.5
+Bagel Bites Pizza Snacks! Cheese and Pepperoni	216	8	30.7	6.8	2.3	1.1	2.3	485	4	160c 250 320 321 330 461 510	88		0070085060121	piece:22
 Clover Valley Pepperoni pizza	259	7.5	29.9	11.6	2	1.4	4.8	585	4	160c 200 202 250 270 320 321 330 339 341 412 415 521 541	147		0872824007806
-Daiya Thin Crust Pizza Meatless Pepperoni	236	3.2	35	9.6	2.5	2.5	4.5	490	4	160c 270 410 415 425	157		0871459001982
+Daiya Thin Crust Pizza Meatless Pepperoni	236	3.2	35	9.6	2.5	2.5	4.5	490	4	160c 270 410 415 425	157		0871459001982	pizza:471.5
 DiGiorno Thin Crust Pepperoni	224	11.2	20.8	10.4	3.2	0.8	5.6	528	4	341 414 450 471 500	125		0071921888213
-Freschetta I'm Thin & Crispy Pepperoni Pizza	267	12.2	16	16.8	2.3	0.8	7.6	710	4	160c 250 300 320 321 330	131		0075706303182
-Good & Gather Uncured Pepperoni	464	21.4	3.6	39.3	0	0	14.3	1964	4	160c	28		0196761508043
+Freschetta I'm Thin & Crispy Pepperoni Pizza	267	12.2	16	16.8	2.3	0.8	7.6	710	4	160c 250 300 320 321 330	131		0075706303182	slice:65.5
+Good & Gather Uncured Pepperoni	464	21.4	3.6	39.3	0	0	14.3	1964	4	160c	28		0196761508043	slice:3.5
 Great VALUE Pepperoni Pizza Snack Rolla	247	7.1	29.4	11.8	2.4	1.2	3.5	518	4	1102 160c 200 250 270 320 321 322 330 341 450 461 500 541	85		0078742361673
 Gusto Uncured Pepperoni	393	28.6	0	28.6	0	0	10.7	1643	4		28		0813039020433
 Hillshire Farm Sandwich style Pepperoni	464	17.9	3.6	42.9	0	0	14.3	1857	4	160c 250 320 321 330	28		0044500003093
-Hormel Original pepperoni slices	500	16.7	0	46.7			20	1730	4	250 320 321 330	30		0037600816120
-Hormel Uncured Pepperoni	500	16.7	0	46.7	0	0	20	1600	4		30		0037600697705
-Jack's Pizza Sticks Pepperoni	230	7.1	33.6	8	3.5	0.9	4	584	4	160c 250 300 320 321 330 472e	113		0074653662717
-Kramer Farms Hard-Boiled Peeled Egg, Uncured Pepperoni and String Cheese	292	18.8	1	21.9	0	0	9.4	1021	4	211 330 554	96		0754102000092
-Mama Cozza's Pepperoni Turkey	267	30	0	16.7	0	0	5	1833	4	160c 250 320 321 330	30		4061461750329
+Hormel Original pepperoni slices	500	16.7	0	46.7			20	1730	4	250 320 321 330	30		0037600816120	slice:2
+Hormel Uncured Pepperoni	500	16.7	0	46.7	0	0	20	1600	4		30		0037600697705	slice:2
+Jack's Pizza Sticks Pepperoni	230	7.1	33.6	8	3.5	0.9	4	584	4	160c 250 300 320 321 330 472e	113		0074653662717	stick:56.5
+Kramer Farms Hard-Boiled Peeled Egg, Uncured Pepperoni and String Cheese	292	18.8	1	21.9	0	0	9.4	1021	4	211 330 554	96		0754102000092	package:96
+Mama Cozza's Pepperoni Turkey	267	30	0	16.7	0	0	5	1833	4	160c 250 320 321 330	30		4061461750329	slice:1.8
 Mt. Olive Pepperoncini	51	0	12.7	0	0	0	0	5740	4	102 211 330	28		0009300004091
 Primo Taglio Uncured pepperoni	467	20	0	40	0	0	13.3	1500	4		30		0021130142033
-Private Selectoin Old World Pepperoni	429	21.4	0	39.3	0	0	14.3	1964	4	160c 250 316	28		0011110998378
-Red Baron Classic Crust Sausage & Pepperoni Pizza	258	9.7	26.6	12.1	5.6	1.6	5.6	548	4	160c 250 320 321 322 330 517	124		0072180566256
+Private Selectoin Old World Pepperoni	429	21.4	0	39.3	0	0	14.3	1964	4	160c 250 316	28		0011110998378	slice:4.7
+Red Baron Classic Crust Sausage & Pepperoni Pizza	258	9.7	26.6	12.1	5.6	1.6	5.6	548	4	160c 250 320 321 322 330 517	124		0072180566256	pizza:620
 Signature select Rising, crushed sausage and pepperoni pizza	255	10.3	29	11	2.1	1.4	4.8	559	4	500 541 920	145		0021130164288
 Simple Truth Smoked Uncured pork pepperoni	433	23.3	6.7	36.7	0	0	11.7	1333	3	270	30		0011110625489
-Trader Joe's Detroit Style Uncured Pepperoni Pizza	257	11	25.7	11.8	2.2	1.5	5.1	676	4		136		00837644
-Trader Joe's Wood fired Naples style uncured pepperoni pizza	257	11.8	27.1	11.8					4	330	144		00554268
+Trader Joe's Detroit Style Uncured Pepperoni Pizza	257	11	25.7	11.8	2.2	1.5	5.1	676	4		136		00837644	pizza:680
+Trader Joe's Wood fired Naples style uncured pepperoni pizza	257	11.8	27.1	11.8					4	330	144		00554268	pizza:432.4
 Volpi Gourmet Uncurced Pepperoni	448	20.7	3.4	37.9	0	0	13.8	1448	4		29		0765171806997
 Walmart Pepperoni	500	17.9	3.6	46.4	0	0	17.9	1786	4	1400 160c 250 320 321 330	28		0194346249824
-365 Everyday Value Thin Crust Pepperoni Pizza	294	12.7	27	15.1		1.6	6.3	754	4		126		0099482431402
-365 Whole Foods Market Uncured Pepperoni Thin Crust Pizza	272	12	23.2	13.6	9.6	1.6	5.6	688	4	460	125		0099482491543
-Armour Lunchmakers pepperoni cracker crunchers	404	12.3	33.3	24.6	14	1.8	10.5	1035	4	200 250 270 320 321 322 330 331 341 450 500	56		0027815111363
-Boar's Head Pepperoni	500	21.2	3.5	45.9			45.9	6	4	250 320 321 330	28		0042421005950
+365 Everyday Value Thin Crust Pepperoni Pizza	294	12.7	27	15.1		1.6	6.3	754	4		126		0099482431402	pizza:381.8
+365 Whole Foods Market Uncured Pepperoni Thin Crust Pizza	272	12	23.2	13.6	9.6	1.6	5.6	688	4	460	125		0099482491543	pizza:375.4
+Armour Lunchmakers pepperoni cracker crunchers	404	12.3	33.3	24.6	14	1.8	10.5	1035	4	200 250 270 320 321 322 330 331 341 450 500	56		0027815111363	package:56
+Boar's Head Pepperoni	500	21.2	3.5	45.9			45.9	6	4	250 320 321 330	28		0042421005950	slice:1.8
 Bridgford Pepperoni Thick Sliced	467	23.3	0	43.3			13.3	1700	4	160c 251 316 320 321	30		0047500006538
-Delallo Sliced Pepperoni	500	16.7	0	46.7	0	0	16.7	1667	4	160c 250 320 321 330	30		0072368612454
+Delallo Sliced Pepperoni	500	16.7	0	46.7	0	0	16.7	1667	4	160c 250 320 321 330	30		0072368612454	slice:1.9
 Ellio's Italian Sausage & Pepperoni Pizza	189	8.3	26.4	5.6	4.2	1.4	2.4	0	4	160c 250 320 321 330	120		0041118009806
 Ellio's Pepperoni Pizza	235	9.2	31.9	7.6	5.9	1.7	3.4	605	4	160c 251 320 330	120		0041118009684
-Great Value Pepperoni & Cheese Filled Sandwiches	268	8.7	30.7	11.8	3.1	1.6	7.1	456	4	160a 160c 250 282 322 330 481	255		0078742181400
-Kroger Sandwich Size Pepperoni	464	17.9	0	42.9	0	0	16.1	1750	4	160c 250 320 330	28		0011110993793
-Kroger Sliced Pepperoni	500	17.9	1.8	46.4	0	0	17.9	1786	4	250 320 321 330	28		0011110993809
-Kroger Turkey Pepperoni	250	32.1	3.6	14.3			5.4	1357	4	160c 250 320 321 330	28		0011110993779
-Mama Cozzi's Calzone Pepperoni & Cheese	293	12.1	25.8	15.7	3	1	6.1	758	4	160c 250 320 321 330 460	198		4099100052763
-Margherita Uncured Pepperoni	464	21.4	3.6	39.3		0	14.3	1640	4	160c	28		0027815020672
-Market Pantry Turkey Pepperoni Slices	233	26.7	0	15	0	0	5	2033	4	160c 250 320 321 330	30		0085239017180
+Great Value Pepperoni & Cheese Filled Sandwiches	268	8.7	30.7	11.8	3.1	1.6	7.1	456	4	160a 160c 250 282 322 330 481	255		0078742181400	sandwiche:127.5
+Kroger Sandwich Size Pepperoni	464	17.9	0	42.9	0	0	16.1	1750	4	160c 250 320 330	28		0011110993793	slice:3.5
+Kroger Sliced Pepperoni	500	17.9	1.8	46.4	0	0	17.9	1786	4	250 320 321 330	28		0011110993809	slice:1.8
+Kroger Turkey Pepperoni	250	32.1	3.6	14.3			5.4	1357	4	160c 250 320 321 330	28		0011110993779	slice:1.8
+Mama Cozzi's Calzone Pepperoni & Cheese	293	12.1	25.8	15.7	3	1	6.1	758	4	160c 250 320 321 330 460	198		4099100052763	calzone:198
+Margherita Uncured Pepperoni	464	21.4	3.6	39.3		0	14.3	1640	4	160c	28		0027815020672	slice:5.6
+Market Pantry Turkey Pepperoni Slices	233	26.7	0	15	0	0	5	2033	4	160c 250 320 321 330	30		0085239017180	slice:2
 Mighty Crust by HEB Cauliflower Crust Pepperoni Pizza	142	6.2	15.2	6.2	1.6	0.8	3.3	334	1		100		0041220572649
 Mt. Olive Pickle Pepperoncini	50	0	12.6	0	0		0	5669	4	102 211 222 330	28		0009300000895
-Screamin' Sicilian Pizza Holy Pepperoni Pepperoni Pizza	262	11.1	20.6	15.9	2.4	1.6	7.1	738	4	160c 250 260 300 320 321 322 330 500	126		0075706151011
-Signature Select Sliced Turkey Pepperoni	250	28.6	0	16.1			5.4	2179	4	250 320 321 330	28		0021130314560
-Trader Joe's Bambino Uncured Pepperoni Pizza	242	10.8	27.5	10	2.5	0.8	5	658	4	160c 414	120		00476379
+Screamin' Sicilian Pizza Holy Pepperoni Pepperoni Pizza	262	11.1	20.6	15.9	2.4	1.6	7.1	738	4	160c 250 260 300 320 321 322 330 500	126		0075706151011	pizza:630
+Signature Select Sliced Turkey Pepperoni	250	28.6	0	16.1			5.4	2179	4	250 320 321 330	28		0021130314560	slice:1.8
+Trader Joe's Bambino Uncured Pepperoni Pizza	242	10.8	27.5	10	2.5	0.8	5	658	4	160c 414	120		00476379	pizza:120
 Annie's Homegrown Annie's Uncured Pepperoni Mini Pizza Bagels 9 Count	250	10.7	30.9	8.3	3.6	2.4	3	583	4	330	84		0013562001750
-Boar's Head Sandwich Style Pepperoni	464	21.4	3.6	39.3	3.6		16.1	1540	4	160c 250 320 321 330	28		0042421500172
-Dietz & Watson Sliced Pepperoni	367	23.3	0	30	0	0	8.3	1470	4	250 320 321 330	30		0031506337130
-Hormel Natural choice uncured pepperoni	500	18.8	0	46.9	0	0	18.8	1651	4	160c	32		0037600790369
-Hot Pockets Nestle premium pepperoni crispy crust frozen pizza	263	7.8	28.6	12.9	2.8	1.2	5.9	612	4	100 160b 160c 202 250 320 321 322 330 471 481	255		0043695056310
+Boar's Head Sandwich Style Pepperoni	464	21.4	3.6	39.3	3.6		16.1	1540	4	160c 250 320 321 330	28		0042421500172	slice:4.7
+Dietz & Watson Sliced Pepperoni	367	23.3	0	30	0	0	8.3	1470	4	250 320 321 330	30		0031506337130	slice:1.9
+Hormel Natural choice uncured pepperoni	500	18.8	0	46.9	0	0	18.8	1651	4	160c	32		0037600790369	slice:8
+Hot Pockets Nestle premium pepperoni crispy crust frozen pizza	263	7.8	28.6	12.9	2.8	1.2	5.9	612	4	100 160b 160c 202 250 320 321 322 330 471 481	255		0043695056310	sandwich:127.5
 Kettle Potato Chips Pepperoncini	536	7.1	53.6	32.1	0	3.6	3.6	607	4	330	28		0084114221964
-Snow Days Uncured Pepperoni Pizza Bites	282	9.4	27.1	16.5	2.4	3.5	5.9	612	3	392	85		0850025667142
-Wilson Pepperoni Slices	464	21.4	0	42.9	0	0	16.1	1679	4	160c 250 320 321 330	28		0074700001131
-Dulano Mild Pepperoni	495	17	1	47	1	0.7	20.2	1298	-		20		4335619254138
-Fiorucci Panino Pepperoni	353	20	2.4	29.4	0	0	14.1	1141	4	160c 250	85		0017869804472
+Snow Days Uncured Pepperoni Pizza Bites	282	9.4	27.1	16.5	2.4	3.5	5.9	612	3	392	85		0850025667142	plece:17
+Wilson Pepperoni Slices	464	21.4	0	42.9	0	0	16.1	1679	4	160c 250 320 321 330	28		0074700001131	slice:2
+Dulano Mild Pepperoni	495	17	1	47	1	0.7	20.2	1298	-		20		4335619254138	slice:5
+Fiorucci Panino Pepperoni	353	20	2.4	29.4	0	0	14.1	1141	4	160c 250	85		0017869804472	piece:21.2
 Spartan Sliced Pepperoni	464	17.9	3.6	42.9	0	0	14.3	1929	4	160c 250 320 321 330	28		0011213454603
 Tofurky Pepperoni Pizza	236	6.3	33.9	3.9	3.9	2.4	1.2	535	3	516	127		0025583009530
-DePalo Foods Calzone Pepperoni & Cheese	310	13.3	24.8	17.7	2.7	0.9	7.1	761	4	160c 250 270 320 321 330	113		0852327006070
+DePalo Foods Calzone Pepperoni & Cheese	310	13.3	24.8	17.7	2.7	0.9	7.1	761	4	160c 250 270 320 321 330	113		0852327006070	stromboli:226
 Emporium Selection Pepperoni & Marinara Monterey Jack Cheese	357	21.4	3.6	28.6	0	0	17.9	679	4	160c 250 320 321 330	28		4099100166620
 Great Value Pepperoni cauliflower pizza	246	8.8	22.8	13.2	1.8	2.6	5.3	509	4	160c 250 415 450			0078742330334
-Hempler's Family Classic Pepperoni	512	30.2	7	39.5	7	0	14	1980	4	250 316	43		0021834599119
+Hempler's Family Classic Pepperoni	512	30.2	7	39.5	7	0	14	1980	4	250 316	43		0021834599119	stick:43
 Market Pantry Thin Crust Pepperoni Pizza	239	10.3	21.9	12.3	2.6	1.3	5.2	484	4	160c 250 300 320 321 330			0085239099704
-Red Baron Ultimate Pepperoni Pizza	291	11.4	25.9	15.8	3.8	1.9	7.6	658	4	160b 160c 250 320 321 322 330 412 517	158		0072180501240
+Red Baron Ultimate Pepperoni Pizza	291	11.4	25.9	15.8	3.8	1.9	7.6	658	4	160b 160c 250 320 321 322 330 412 517	158		0072180501240	pizza:316
 Sonoma Flatbreads Uncured Pepperoni Pizza	290	9.9	27.8	11.1	2.5		5.6	623	4	160c 322 330 415			0830415009998
-Trader Joe's Uncured Pepperoni Pizza	248	16	35	12	4	1	6	640	4	160c	125		00798983
+Trader Joe's Uncured Pepperoni Pizza	248	16	35	12	4	1	6	640	4	160c	125		00798983	pizza:500
 Udi's Gluten free crispy thin crust uncured pepperoni pizza	350	15	33	18	5	2	10	790	4	160c 330 412 414 415	100		0698997810339
-Vital Pursuit Cauliflower Crust Pepperoni Pizza	212	12.3	21.2	8.9	3.4	2.2	3.9	520	4	160c 250 296 320 425	179		0013800924384
-Amy's Supreme meatless pepperoni & sausage hand stretched	215	5.8	28.3	8.6	2.8	1.8	3	510	4	270 406	396		0042272012459
-Armour Pepperoni	500	21.4	3.6	46.4	3.6	0	17.9	1851	4	250 320 321 330	28		0027815003484
-Brew Pub Lotzza Motzza Sausage & Pepperoni Pizza	259	11.1	20.7	14.1	3	1.5	6.7	622	4	160c 250 320 321 330 920	135		0042197002030
-California Pizza Kitchen Signature Uncured Pepperoni	270	12	24	13.7	3.6	1.1	6.6	617	4	160b 160c 250 320 321 330 341 415 450	366		0071921007799
-Cappello's Uncured pepperoni pizza	335	10	21.2	24.1	2.4	2.9	10.6	776	4	160c 330	113		0859553004375
-Chomps Pepperoni seasoned turkey stick	250	37.5	0	10.9	0	0	4.7	1219	3	270	32		0850015892615
-Good & Gather Charcuterie Bites Uncured Pepperoni, Gouda Cheese Cubes & Green Olives	271	17.6	8.2	18.8	0	4.7	9.4	1376	3		85		0085239334942
-Jack's Original Thin Pepperoni Pizza	241	11.6	24.7	11	2.7	1.4	4.8	522	4	160c 250 320 321 322 330	145		0074653547946
-Mama Cozzi's Cheese Stuffed Crust Pepperoni Pizza	255	9.9	28.4	11.3	2.8	1.4	5	567	4	160c 250 300 320 321 330 412 415 450 461 471 500 541 920	141		4099100002195
-Mama Cozzi's Original Thin Pepperoni Pizza	261	11.6	26.1	12.3	2.2	1.4		616	4	160a 235 300 322 330 415 460 461 472e 500 541 920	138		4099100002669
+Vital Pursuit Cauliflower Crust Pepperoni Pizza	212	12.3	21.2	8.9	3.4	2.2	3.9	520	4	160c 250 296 320 425	179		0013800924384	pizza:179
+Amy's Supreme meatless pepperoni & sausage hand stretched	215	5.8	28.3	8.6	2.8	1.8	3	510	4	270 406	396		0042272012459	pizza:396
+Armour Pepperoni	500	21.4	3.6	46.4	3.6	0	17.9	1851	4	250 320 321 330	28		0027815003484	slice:1.9
+Brew Pub Lotzza Motzza Sausage & Pepperoni Pizza	259	11.1	20.7	14.1	3	1.5	6.7	622	4	160c 250 320 321 330 920	135		0042197002030	pizza:675
+California Pizza Kitchen Signature Uncured Pepperoni	270	12	24	13.7	3.6	1.1	6.6	617	4	160b 160c 250 320 321 330 341 415 450	366		0071921007799	pizza:366
+Cappello's Uncured pepperoni pizza	335	10	21.2	24.1	2.4	2.9	10.6	776	4	160c 330	113		0859553004375	pizza:342.4
+Chomps Pepperoni seasoned turkey stick	250	37.5	0	10.9	0	0	4.7	1219	3	270	32		0850015892615	stick:32
+Good & Gather Charcuterie Bites Uncured Pepperoni, Gouda Cheese Cubes & Green Olives	271	17.6	8.2	18.8	0	4.7	9.4	1376	3		85		0085239334942	package:85
+Jack's Original Thin Pepperoni Pizza	241	11.6	24.7	11	2.7	1.4	4.8	522	4	160c 250 320 321 322 330	145		0074653547946	pizza:435.4
+Mama Cozzi's Cheese Stuffed Crust Pepperoni Pizza	255	9.9	28.4	11.3	2.8	1.4	5	567	4	160c 250 300 320 321 330 412 415 450 461 471 500 541 920	141		4099100002195	pizza:844.3
+Mama Cozzi's Original Thin Pepperoni Pizza	261	11.6	26.1	12.3	2.2	1.4		616	4	160a 235 300 322 330 415 460 461 472e 500 541 920	138		4099100002669	pizza:414.4
 Mama Cozzi's Pizza Kitchen Pepperoni	467	20	3.3	43.3			15	1933	4	160c 250 320 321 330	30		4099100140415
-Margherita turkey pepperoni sliced	286	32.1	3.6	14.3			3.6	1357	4	160c 250 320 321 330	28		0027815350250
-Market Pantry Take And Bake Pepperoni Traditional Crust Pizza	273	10.6	25	15.2	2.3	1.5	6.8	636	-		132		0196761340797
-Michelina's Pizza Snack Rolls Pepperoni	250	7	29.7	11.7	2.3	1.6	3.1	500	4	160c 200 250 270 320 321 322 330 341 450 461 500 541	128		0717854152105
-Newman's Own Thin & Crispy Crust Uncured Pepperoni	238	10.5	24.5	11.9	2.8	1.4	4.9	608	4	160c	143		0020662006011
-Nostalgic Distributors Authentic sausage + pepperoni chicago deep dish pizza, authentic	238	9.3	25.8	11.3	4	1.3	4	272	4	160a 160c 336 552	151		0643130307153
-Oberto Pepperoni	120	8	1	9	1	0	4	470	4	250	28		0070411028443
+Margherita turkey pepperoni sliced	286	32.1	3.6	14.3			3.6	1357	4	160c 250 320 321 330	28		0027815350250	slice:1.8
+Market Pantry Take And Bake Pepperoni Traditional Crust Pizza	273	10.6	25	15.2	2.3	1.5	6.8	636	-		132		0196761340797	pizza:790.4
+Michelina's Pizza Snack Rolls Pepperoni	250	7	29.7	11.7	2.3	1.6	3.1	500	4	160c 200 250 270 320 321 322 330 341 450 461 500 541	128		0717854152105	package:128
+Newman's Own Thin & Crispy Crust Uncured Pepperoni	238	10.5	24.5	11.9	2.8	1.4	4.9	608	4	160c	143		0020662006011	pizza:429.4
+Nostalgic Distributors Authentic sausage + pepperoni chicago deep dish pizza, authentic	238	9.3	25.8	11.3	4	1.3	4	272	4	160a 160c 336 552	151		0643130307153	slice:151
+Oberto Pepperoni	120	8	1	9	1	0	4	470	4	250	28		0070411028443	stick:28
 Publix Sliced Pepperoni	433	21.4	0	39.3			14.3	1857	4	160c 250 320 321 330	28		0041415284623
 Reser's Fine Foods Pepperoni stix pieces	536	28.6	10.7	39.3	3.6	0	16.1	2250	-				0071117003864
-Rich's Detroit-Style Deep Dish Double Pepperoni Pizza	255	11.7	28.3	11	2.8	1.4	4.8	614	4	160c 202 250 282 320 321 330 341 412 415 450 500	145		0049800259836
-Screamin' Sicilian Pizza Mother of Meat! Italian Sausage, Pepperoni, Ham & Bacon Pizza	263	12	19.5	15	2.3	1.5	6.8	699	4	160c 250 260 270 297 300 310 316 320 321 322 330 500	133		0075706151080
-Star Mini Greek Pepperoncini	33	0	6.7	0				1630	-		30		0073210006643
+Rich's Detroit-Style Deep Dish Double Pepperoni Pizza	255	11.7	28.3	11	2.8	1.4	4.8	614	4	160c 202 250 282 320 321 330 341 412 415 450 500	145		0049800259836	pizza:725
+Screamin' Sicilian Pizza Mother of Meat! Italian Sausage, Pepperoni, Ham & Bacon Pizza	263	12	19.5	15	2.3	1.5	6.8	699	4	160c 250 260 270 297 300 310 316 320 321 322 330 500	133		0075706151080	pizza:665
+Star Mini Greek Pepperoncini	33	0	6.7	0				1630	-		30		0073210006643	pepper:6
 Sugardale Pepperoni	467	20	0	43.3	0		13.3	1533	4	160c 250 320 321 330	30		0073890050332
-Tillamook Country Smoker Pepperoni Smoked Sausages	435	34.8	8.7	30.4	8.7	0	21.7	1522	4	202 250 316 621	23		0051943250540
-Vermont Smoke & Cure Uncured Turkey Pepperoni Stick	250	28.6	3.6	10.7	3.6	3.6	1.8	1357	3		28		0606274327319
-Wild Mike’s Pepperoni pizza	209	9.8	51.8	3.8	1.5	5.8	1.6	47	4	160a 160c	153		0078642400014
+Tillamook Country Smoker Pepperoni Smoked Sausages	435	34.8	8.7	30.4	8.7	0	21.7	1522	4	202 250 316 621	23		0051943250540	stick:23
+Vermont Smoke & Cure Uncured Turkey Pepperoni Stick	250	28.6	3.6	10.7	3.6	3.6	1.8	1357	3		28		0606274327319	stick:28
+Wild Mike’s Pepperoni pizza	209	9.8	51.8	3.8	1.5	5.8	1.6	47	4	160a 160c	153		0078642400014	pizza:459.5
 Armour Cup N Crisp Pepperoni	464	21.4	3.6	42.9	0	0	14.3	1786	4	250 320 321 330	28		0027815021150
-Armour Turkey Pepperoni	240	32.1	3.6	14.3	0	0	5.4	1379	4	160c 250 320 321 330	28		0027815350014
-Bernatello's Pizza Ultimate Pepperoni	260	11.6	18.5	14.4	2.7	1.4	6.2	527	4	160c 223 250 282 320 321 322 330 412	146		0039131168525
-DiGiorno Pepperoni Stuffed Crust Pizza	254	15	28	16	3	2	8	730	4	160a 160c 250 320 321 461	126		0071921925802
-Dr. Oetker Ristorante, Thin Crust Pizza With Pepperoni, Mozzarella, Pesto	250	8.3	25	13.3	2.5	1.7	4.2	492	4	150c 250 471	120		0058336180095
-Freschetta Brick oven pepperoni and italian style cheese frozen pizza	256	10.9	24.8	13.2	6.2	1.6	5.4	721	4	250 320 321 330 341 412 450 471 481	129		0072180630520
-Jack's Original Thin Sausage & Pepperoni	245	11.9	25.2	11.2	2.8	1.4	4.9	517	4	160c 250 320 321 322 330	143		0074653393932
-Ore Ida Cheese & pepperoni frozen pizza	216	8	30.7	6.8	2.3	1.1	2.8	477	4	160c 250 320 321 330 461 510	88		0070085046903
-Palermo’s Primo Thin Ultra Thin Crust Pepperoni Pizza	254	12.7	18.7	14.2	2.2	0.7	6	716	4	160c 322	134		0075706165018
-Private Selection Pepperoni	500	21.4	7.1	42.9			16.1		4	160c 250 316	28		0011110626851
-Red Baron Singles french bread pepperoni pizzas count	242	9.8	28.8	9.8	2.6	1.3	3.9	784	4	160c 250 300 320 321 322 330 407 415 460 471 517 920	153		0072180564412
-Sfc Global Supply Chain Pepperoni & Ham With Natural Juices	252	9.1	28.7	11.2	4.9	1.4	4.9	533	4	160c 250 316 320 321 322 330 517	143		0072180637352
-Signature SELECT Pepperoni Pizza	264	10.4	28.5	11.8	2.1	1.4	5.6	597	4	160a 160c 250 300 320 321 330 412 450 472e 500 541 920	144		0021130119004
-Stefano's Foods pepperoni four cheese calzone	313	13.7	30	15.4	3.5	0.9	7.5	586	4	160c 250 300 320 321 330 407 412 471 920	227		0052083620804
+Armour Turkey Pepperoni	240	32.1	3.6	14.3	0	0	5.4	1379	4	160c 250 320 321 330	28		0027815350014	slice:1.8
+Bernatello's Pizza Ultimate Pepperoni	260	11.6	18.5	14.4	2.7	1.4	6.2	527	4	160c 223 250 282 320 321 322 330 412	146		0039131168525	piza:438.4
+DiGiorno Pepperoni Stuffed Crust Pizza	254	15	28	16	3	2	8	730	4	160a 160c 250 320 321 461	126		0071921925802	pizza:630
+Dr. Oetker Ristorante, Thin Crust Pizza With Pepperoni, Mozzarella, Pesto	250	8.3	25	13.3	2.5	1.7	4.2	492	4	150c 250 471	120		0058336180095	pizza:360.4
+Freschetta Brick oven pepperoni and italian style cheese frozen pizza	256	10.9	24.8	13.2	6.2	1.6	5.4	721	4	250 320 321 330 341 412 450 471 481	129		0072180630520	pizza:645
+Jack's Original Thin Sausage & Pepperoni	245	11.9	25.2	11.2	2.8	1.4	4.9	517	4	160c 250 320 321 322 330	143		0074653393932	pizza:429.4
+Ore Ida Cheese & pepperoni frozen pizza	216	8	30.7	6.8	2.3	1.1	2.8	477	4	160c 250 320 321 330 461 510	88		0070085046903	bite:22
+Palermo’s Primo Thin Ultra Thin Crust Pepperoni Pizza	254	12.7	18.7	14.2	2.2	0.7	6	716	4	160c 322	134		0075706165018	pizza:406.1
+Private Selection Pepperoni	500	21.4	7.1	42.9			16.1		4	160c 250 316	28		0011110626851	slice:1.9
+Red Baron Singles french bread pepperoni pizzas count	242	9.8	28.8	9.8	2.6	1.3	3.9	784	4	160c 250 300 320 321 322 330 407 415 460 471 517 920	153		0072180564412	pizza:153
+Sfc Global Supply Chain Pepperoni & Ham With Natural Juices	252	9.1	28.7	11.2	4.9	1.4	4.9	533	4	160c 250 316 320 321 322 330 517	143		0072180637352	pizza:572
+Signature SELECT Pepperoni Pizza	264	10.4	28.5	11.8	2.1	1.4	5.6	597	4	160a 160c 250 300 320 321 330 412 450 472e 500 541 920	144		0021130119004	pizza:862.3
+Stefano's Foods pepperoni four cheese calzone	313	13.7	30	15.4	3.5	0.9	7.5	586	4	160c 250 300 320 321 330 407 412 471 920	227		0052083620804	calzone:227
 Totino's Pepperoni Pizza Rolls, 90 ct	247	7.1	35.3	9.4	2.4	1.2	2.4	435	4	160c 171 202 250 319 320 321 330 331 412 461 541	85		0042800003829
-Uncured pepperoni sliced	429	21.4	3.6	35.7	0	0	14.3	1705	4	160c 392	28		0044500073607
-Wegmans Sliced Pepperoni Turkey	250	32.1	3.6	14.3	0	0	5.4	1357	4	160c 250 320 321 330	28		0077890321225
-Always Save Sausage & pepperoni combination thin crust pizza, sausage & pepperoni	252	7.5	32	10.2	2	1.4	3.4	429	4	150c 160c 200 202 250 270 320 321 330 331 339 341 412 415 521 541	147		0070038613428
+Uncured pepperoni sliced	429	21.4	3.6	35.7	0	0	14.3	1705	4	160c 392	28		0044500073607	slice:3.1
+Wegmans Sliced Pepperoni Turkey	250	32.1	3.6	14.3	0	0	5.4	1357	4	160c 250 320 321 330	28		0077890321225	slice:1.8
+Always Save Sausage & pepperoni combination thin crust pizza, sausage & pepperoni	252	7.5	32	10.2	2	1.4	3.4	429	4	150c 160c 200 202 250 270 320 321 330 331 339 341 412 415 521 541	147		0070038613428	pizza:147
 Boomerang All natural pepperoni, mozzarella cheese in a puff pastry pie	247	10.6	28.8	10.6	1.8	1.8	4.7	324	4	160c 306 322 330 407 412 415	170		0816546010614
 Coro Original Zesty Uncured Pepperoni with Chorizo Seasoning	411	25	7.1	32.1	0	0	12.1	1857	3		28		0811378032179
-Mama mary's, gourmet pizza sauce, pepperoni	62	3.1	9.4	1.6	6.2	3.1	0	422	4	160c 251 320 321	64		0035457770688
-Organic prairie, organic uncured pepperoni	367	20	3.3	30	3.3	0	10	1670	3	392	30		0093966302929
-Screamin' Sicilian Pepperoni Stromboli	324	12.6	23.7	19.8	1.9	0	9.5	702	4	160c 250 320 321 330 412 460 491	262		0075706151226
-Simple Truth Organic Ultra Thin Crust Pizza Uncured Pepperoni	271	11	25.4	13.6	3.4	1.7	5.9	686	3	330 392	118		0011110125330
-The Pizza The Pepperoni Party	285	11.7	32.7	11.5	3.6	1.9	4.6	457	-		155		5051873006939
+Mama mary's, gourmet pizza sauce, pepperoni	62	3.1	9.4	1.6	6.2	3.1	0	422	4	160c 251 320 321	64		0035457770688	cup:256
+Organic prairie, organic uncured pepperoni	367	20	3.3	30	3.3	0	10	1670	3	392	30		0093966302929	slice:1.9
+Screamin' Sicilian Pepperoni Stromboli	324	12.6	23.7	19.8	1.9	0	9.5	702	4	160c 250 320 321 330 412 460 491	262		0075706151226	stromboli:262
+Simple Truth Organic Ultra Thin Crust Pizza Uncured Pepperoni	271	11	25.4	13.6	3.4	1.7	5.9	686	3	330 392	118		0011110125330	pizza:354.4
+The Pizza The Pepperoni Party	285	11.7	32.7	11.5	3.6	1.9	4.6	457	-		155		5051873006939	quarter:155
 Trappey's, golden greek pepperoncini	36	0	7.1	0	0			1179	4	102 211 222 330	28		0748159412748
-Vermont Smoke & Cure Uncured Turkey Pepperoni Sticks	250	35.7	7.1	10.7	0	0	3.6	821	3		28		0606274328835
+Vermont Smoke & Cure Uncured Turkey Pepperoni Sticks	250	35.7	7.1	10.7	0	0	3.6	821	3		28		0606274328835	stick:14
 Wild Mike's Super sized uncured pepperoni ultimate pizza	246	10	29.2	10	2.3	1.5	4.6	377	4	160a 160c	142		0078642101751
-4-Meat Sausage, Bacon, Canadian Style Bacon & Pepperoni Pizza, 4-Meat	275	13.4	16.9	15.5	0	1.4	5.6	831	4	160c 250 262 316 320 321 325 326 330 920	142		0042197003365
+4-Meat Sausage, Bacon, Canadian Style Bacon & Pepperoni Pizza, 4-Meat	275	13.4	16.9	15.5	0	1.4	5.6	831	4	160c 250 262 316 320 321 325 326 330 920	142		0042197003365	pizza:426.4
 Great Value Sliced Pepperoni	357	21.4	3.6	28.6	0	0	8.9	1429	4				0078742194066
-Mama Cozzi's Flatbread Pepperoni & Mozzarella	283	12.1	25	15.3	2.4	1.6	8.1	677	4	160c 250 320 321 330 414	124		4099100174311
-Publix Greenwise Uncured pepperoni pizza	235	11.1	22.8	11.1	1.9	1.2	4.9	525	-		162		0041415057517
-Tillamook Cheesy Uncured Pepperoni Crispy Stone Fired Pizza	246	10.6	26.1	11.3					-		142		0810067726412
+Mama Cozzi's Flatbread Pepperoni & Mozzarella	283	12.1	25	15.3	2.4	1.6	8.1	677	4	160c 250 320 321 330 414	124		4099100174311	flatbread:375.8
+Publix Greenwise Uncured pepperoni pizza	235	11.1	22.8	11.1	1.9	1.2	4.9	525	-		162		0041415057517	pizza:324
+Tillamook Cheesy Uncured Pepperoni Crispy Stone Fired Pizza	246	10.6	26.1	11.3					-		142		0810067726412	pizza:568
 Uncured Pepperoni Piza	321	13.2	26.4	18.9	0.9	0	6.6	377	4	330			0892453001570
 BeHive Beehive plant-based pepperoni	237	36.8	15.8	3.9	5.3	2.6	0	1263	-		28		0860005062034
-Boar's Head Uncured Pepperoni • Yellow Vermont Cheddar Cheese	380	22	0	32	0	0	16	1400			50		0042421163087
+Boar's Head Uncured Pepperoni • Yellow Vermont Cheddar Cheese	380	22	0	32	0	0	16	1400			50		0042421163087	pkg:50
 Carando Rip-N-Dip Pepperoni	290	11.6	31.1	12.9	4.1	1.2	5.4	564	4	160a 160c 211 250 281 282 320 321 330 471 481	241		0076033101960
 H-E-B Pepperoni	467	23.3	0	43.3	0	0	16.7	2033	-				0041220305162
-Jack Link's Jack links pepperoni beef stick single	462	23.1	3.8	38.5	3.8		15.4	1500	4	160c 330	52		0017082889690
-Mama Cozzi's French Bread Pepperoni Pizza	239	9.4	28.3	10.1	5	1.3	3.8	509	-		159		4099100226782
-Mama Cozzi's Pizza Kitchen Pizza Snacks Pepperoni	247	7.1	32.9	9.4	2.4	1.2	2.9	506	4	160c 200 250 270 320 321 325 330	85		4099100127645
-Mama Cozzi's Pizza Kitchen Take & Bake Pepperoni Traditional Crust Pizza	255	11.7	33.8	9.7	3.4	2.8	3.4	503	-		145		4061459217964
-Marketside EXTRA LARGE Pizza topped with mild Italian sausage, sliced pepperoni,	275	10.1	29	13	2.2	1.4	5.8	601	-		138		0681131097840
+Jack Link's Jack links pepperoni beef stick single	462	23.1	3.8	38.5	3.8		15.4	1500	4	160c 330	52		0017082889690	stick:52
+Mama Cozzi's French Bread Pepperoni Pizza	239	9.4	28.3	10.1	5	1.3	3.8	509	-		159		4099100226782	pizza:159
+Mama Cozzi's Pizza Kitchen Pizza Snacks Pepperoni	247	7.1	32.9	9.4	2.4	1.2	2.9	506	4	160c 200 250 270 320 321 325 330	85		4099100127645	piece:14.2
+Mama Cozzi's Pizza Kitchen Take & Bake Pepperoni Traditional Crust Pizza	255	11.7	33.8	9.7	3.4	2.8	3.4	503	-		145		4061459217964	slice:145
+Marketside EXTRA LARGE Pizza topped with mild Italian sausage, sliced pepperoni,	275	10.1	29	13	2.2	1.4	5.8	601	-		138		0681131097840	pizza:1380
 Meijer Pizza Snack Rolls Pepperoni	247	7.1	28.2	11.8	2.4	1.2	3.5	518	-				0719283953988
 Member's Mark Mini Pizza Bagels Cheese & Pepperoni	220	11	29.7	6.6	4.4	1.1	2.7	560	-		91		0193968074494
-Nestle Hot Pocket Big and Bold Double Pepperoni Pizza	267	8.4	29.8	12.6	3.1	1.1	5.8	654	-		191		0043695511987
-Prime Fresh Pepperoni	464	21.4	3.6	42.9	3.6	3.6	16.1	1786	4	160c 250 320 321 330	28		0070800233755
+Nestle Hot Pocket Big and Bold Double Pepperoni Pizza	267	8.4	29.8	12.6	3.1	1.1	5.8	654	-		191		0043695511987	sandwich:191
+Prime Fresh Pepperoni	464	21.4	3.6	42.9	3.6	3.6	16.1	1786	4	160c 250 320 321 330	28		0070800233755	slice:7
 Private Selection Pepperoni & Mozzarella	429	28.6	2.4	33.3	0	0	11.9	1238	-		42		0011110657442
-Publix Hot Honey Pepperoni Flatbread Pizza	252	10.6	27.2	10.6	4.6	1.3	4.6	563	-		151		0041415084513
-Shark tank Pepperoni Pizza Cupckae	296	9.3	31.5	14.8	3.7	1.9	6.5	444	4	1100	54		0860005208425
-Stouffer's Mac-Fulls Pepperoni Pizza Mac & Cheese Bowl	157	7.6	12.9	8.3	2.5	1	4	404	-		396		0013800115577
+Publix Hot Honey Pepperoni Flatbread Pizza	252	10.6	27.2	10.6	4.6	1.3	4.6	563	-		151		0041415084513	pizza:604
+Shark tank Pepperoni Pizza Cupckae	296	9.3	31.5	14.8	3.7	1.9	6.5	444	4	1100	54		0860005208425	pizza:54
+Stouffer's Mac-Fulls Pepperoni Pizza Mac & Cheese Bowl	157	7.6	12.9	8.3	2.5	1	4	404	-		396		0013800115577	package:396
 Uncured Pepperoni Nuggets	464	21.4	3.6	39.3	0	0	14.3	1500	4				0765171805921
 Well Market Pork Sticks Pepperoni Flavored	571	42.9	7.1	35.7			14.3	857	-				0050428271483
-California Pizza Kitchen Double Uncured Pepperoni Pizza	262	11.4	28.2	11.4	2	0.7	5.4	738	-		149		0071921390853
-DiGiorno Pepperoni Classic Crust	270	11.7	24.8	13.9	2.9	1.5	5.8	599	-		137		0071921731908
-Digorno,Pizza Pepperoni Made With Pork, Chicken & Beef	270	12.4	27	12.4	3.6	1.5	5.8	701	4	160c 250 251 320 321 330 481	137		0071921008598
-Hand tossed pizzeria style primo pepperoni frozen pizza	248	10.5	28.6	9.8	2.3	1.5	3.8	603	4	160c 250 330	133		0071921638962
-Hill Country Fare Pepperoni	500	17.9	0	46.4	0	0	17.9	1786	-		28		0041220358212
-Louisville Vegan Jerky Pepperoni Pizza	321	17.9	28.6	16.1	10.7	10.7	3.6	1179	-		28		0867905000081
-Private Selection Doppio pepperoni & mozzarella thin crust pizza	333	14.1	22.2	20.7	2.2	1.5	9.6	807	-		135		0011110888297
-Signature Select Pepperoni and four cheese stuffed calzone, pepperoni & cheese	301	12.4	27.4	15.9	2.7	0.9	6.2	726	4	160c 250 320 321 330	113		0021130113644
-Bellatoria Pizza Gluten Free Sausage And Pepperoni Pizza	265	9.6	28.7	12.5	2.9	1.5	5.1	691	-		136		0039131700121
-Brick oven style sausage & pepperoni thin crust pizza	248	12.4	21.5	12.4	2.5	0.8	5	570	4	160c 250 320 321 322 330	121		0071921129132
+California Pizza Kitchen Double Uncured Pepperoni Pizza	262	11.4	28.2	11.4	2	0.7	5.4	738	-		149		0071921390853	pizza:496.7
+DiGiorno Pepperoni Classic Crust	270	11.7	24.8	13.9	2.9	1.5	5.8	599	-		137		0071921731908	pizza:548
+Digorno,Pizza Pepperoni Made With Pork, Chicken & Beef	270	12.4	27	12.4	3.6	1.5	5.8	701	4	160c 250 251 320 321 330 481	137		0071921008598	pizza:685
+Hand tossed pizzeria style primo pepperoni frozen pizza	248	10.5	28.6	9.8	2.3	1.5	3.8	603	4	160c 250 330	133		0071921638962	pizza:532
+Hill Country Fare Pepperoni	500	17.9	0	46.4	0	0	17.9	1786	-		28		0041220358212	slice:1.8
+Louisville Vegan Jerky Pepperoni Pizza	321	17.9	28.6	16.1	10.7	10.7	3.6	1179	-		28		0867905000081	container:84.1
+Private Selection Doppio pepperoni & mozzarella thin crust pizza	333	14.1	22.2	20.7	2.2	1.5	9.6	807	-		135		0011110888297	pizza:540
+Signature Select Pepperoni and four cheese stuffed calzone, pepperoni & cheese	301	12.4	27.4	15.9	2.7	0.9	6.2	726	4	160c 250 320 321 330	113		0021130113644	calzone:226
+Bellatoria Pizza Gluten Free Sausage And Pepperoni Pizza	265	9.6	28.7	12.5	2.9	1.5	5.1	691	-		136		0039131700121	pizza:544
+Brick oven style sausage & pepperoni thin crust pizza	248	12.4	21.5	12.4	2.5	0.8	5	570	4	160c 250 320 321 322 330	121		0071921129132	pizza:484
 CHEF BOYARDEE Pepperoni Pizza Kit, 31.85 OZ	248	8.8	37.2	7.1	3.5	1.8	2.6	708	4	202 250 321 330 460 541	113		0064144042739
 Dr. Oetker Ristorante Pizza Pepperoni- Salami	315	14	28	18	7	3.4	7		-		120		00033404
-Iga, lean snack pockets, pepperoni & cheese	220	10.2	31.5	5.5	3.1	1.6	2.8	409	4	160b 202 250 282 296 320 321 322 330 461 471 481 516 920	127		0041270064651
+Iga, lean snack pockets, pepperoni & cheese	220	10.2	31.5	5.5	3.1	1.6	2.8	409	4	160b 202 250 282 296 320 321 322 330 461 471 481 516 920	127		0041270064651	stuffed sandwich:127
 Jack Link's Meat Snacks, String Cheese Loaded With Pepperoni	292	25	4.2	20.8	0	0	14.6	529	4	250 316 330	24		0017082879677
-Mac & cheese pizza, pepperoni	138	5.8	14.7	6.2	3.1	1.3	2.7	344	4	160c 250 320 321 330 415	224		0013800713049
+Mac & cheese pizza, pepperoni	138	5.8	14.7	6.2	3.1	1.3	2.7	344	4	160c 250 320 321 330 415	224		0013800713049	cup:224
 Pepperoncini greek peppers	33	0	6.7	0	0	3.3	0	1100	4	102 211 330	30		0071072011058
 Pepperoni	500	17.9	0	46.4			21.4	1750	4	160c 250 270 320 321 330	28		0037600062848
 Pepperoni marinara	357	21.4	3.6	28.6	0	0	17.9	714	4	160c 250 320 321 330	28		0041498114060
-Roadhouse pizza piled high pepperoni, piled high pepperoni	262	12.7	15.9	16.7	2.4	0.8	7.1	746	4	160c 250 320 321 330	126		0071921776466
-Sausage, pepperoni, green pepper & onion original thin supreme pizza,	238	10	27.5	10	3.8	1.9	3.8	488	4		160		4099100002638
-Simple Truth Ultra Thin Crust Pizza Uncured Pepperoni	280	11	26.3	15.3	2.5	1.7	5.9	729	-		118		0011110159427
-Stoked tavern style pepperoni pizza	246	11.5	22.3	13.1	3.1	1.5	6.2	662	4	160c 250 301 320 321 330 460 541	130		0884853600200
-Thick slice pepperoni	500	18.8	0	46.9	0	0	18.8	1562	4	160c 250 320 321 330	32		0037600442947
-Uncured pepperoni & uncured bacon with ricotta, mozzarella &	240	11.5	28.9	8.2	1.4	1	3.9	606	4	270	208		0731789038068
-Buddy’s Pizza Pepperoni Deep Dish Pizza (Frozen, Baked)	268	13.4	22.8	14.1	2	1.3	7.4	537	-		149		0860011404163
+Roadhouse pizza piled high pepperoni, piled high pepperoni	262	12.7	15.9	16.7	2.4	0.8	7.1	746	4	160c 250 320 321 330	126		0071921776466	pizza:630
+Sausage, pepperoni, green pepper & onion original thin supreme pizza,	238	10	27.5	10	3.8	1.9	3.8	488	4		160		4099100002638	pizza:480.5
+Simple Truth Ultra Thin Crust Pizza Uncured Pepperoni	280	11	26.3	15.3	2.5	1.7	5.9	729	-		118		0011110159427	pizza:354.4
+Stoked tavern style pepperoni pizza	246	11.5	22.3	13.1	3.1	1.5	6.2	662	4	160c 250 301 320 321 330 460 541	130		0884853600200	pizza:778.4
+Thick slice pepperoni	500	18.8	0	46.9	0	0	18.8	1562	4	160c 250 320 321 330	32		0037600442947	slice:3.6
+Uncured pepperoni & uncured bacon with ricotta, mozzarella &	240	11.5	28.9	8.2	1.4	1	3.9	606	4	270	208		0731789038068	frusta:208
+Buddy’s Pizza Pepperoni Deep Dish Pizza (Frozen, Baked)	268	13.4	22.8	14.1	2	1.3	7.4	537	-		149		0860011404163	of pizza:892.2
 Coast to Coast Kitchen Pepperoni Pizza Empanadas	316	14	26.3	15.8	1.8	1.8	7.9	684	-				0085006463752
 Combination Pizza Sausage and Pepperoni	250	7.8	31.4	10.8	2		3.4	451	-				0872824009985
-Fraternity Beretta Pepperoni	357	25	0	28.6	0	0	8.9	1640	-		28		0073541707608
+Fraternity Beretta Pepperoni	357	25	0	28.6	0	0	8.9	1640	-		28		0073541707608	package:84.8
 French Bread Pepperoni Pizza	222	11.1	22.2	10	2.8		4.4	583	-				0071921740962
 Giant Eagle Sliced Turkey Pepperoni	250	35.7	3.6	14.3	3.6	0	3.6	1357	-				0030034055165
-H-E-B Pepperoni Pizza Snacks	210	6	25	10	2	1	3	440	-		100		0197870003702
+H-E-B Pepperoni Pizza Snacks	210	6	25	10	2	1	3	440	-		100		0197870003702	piece:16.7
 Hill Country Fare Personal Pizza Pepperoni	270	8.3	31.9	12.3	1	1.5	4.4	569	-				0041220182978
-Hot Pockets Loaded Pepperoni Pizza with Mozzarella Cheese	267	7.9	29.8	12.6	3.1	1	5.8	670	-		191		0043695586657
-Member's Mark Rising Crust Pepperoni Pizza	246	9.9	29.6	9.2	2.8	1.4	4.2	303	-		142		0193968361303
+Hot Pockets Loaded Pepperoni Pizza with Mozzarella Cheese	267	7.9	29.8	12.6	3.1	1	5.8	670	-		191		0043695586657	sandwich:191
+Member's Mark Rising Crust Pepperoni Pizza	246	9.9	29.6	9.2	2.8	1.4	4.2	303	-		142		0193968361303	pizza:850.3
 Pepperoni and Sausage	246	11.5	26.2	11.5	3.1	1.5	4.6	538	-				0071921551421
 Rollover Pizza Twist Pepperoni	222	10	36	4.6				708	-		180		5037435006074
-Sandwich Style Pepperoni	500	17.9	3.6	42.9	3.6	17.9	16.1	1607	-		28		0070800224210
-Signature Select ULTRA THIN crust PEPPERONI PIZZA	281	13.3	19.5	17.2	0.8	0.8	7.8	617	-		128		0021130339693
+Sandwich Style Pepperoni	500	17.9	3.6	42.9	3.6	17.9	16.1	1607	-		28		0070800224210	slice:7
+Signature Select ULTRA THIN crust PEPPERONI PIZZA	281	13.3	19.5	17.2	0.8	0.8	7.8	617	-		128		0021130339693	pizza:384.4
 Spicy Meatless Pepperoni Pizza	256	3.8	39.1	9.6	1.9	3.8	3.2	660	-				0854484008188
-Stouffer's Pepperoni Pizza Mac & Cheese	149	7.4	12.6	7.8	2.6	0.7	3.7	390	-		269		0013800893505
+Stouffer's Pepperoni Pizza Mac & Cheese	149	7.4	12.6	7.8	2.6	0.7	3.7	390	-		269		0013800893505	package:269
 The Pizza Roni Pepperoni	500	16.7	0	46.7	0	0	16.7	1667	-				0741643048713
 Tombstone Pepperoni Pizza Stix	247	7.1	31.8	9.4	3.5	1.2	3.5	553	-		85		0071921603762
-Totino's Uncured Pepperoni Pizza Rolls	282	9.4	35.3	11.8	3.5	2.4	3.5	541	-		85		0042800000361
-Traverse Bay Pizza Pepperoni Pizza	234	10.5	26.6	8.9	1.6	1.6	4.8	589	-		124		0198168951989
-Vermont Uncured Pepperoni Turkey Sticks	250	28.6	3.6	10.7	3.6	3.6	1.8	1357	-		28		0606274400401
+Totino's Uncured Pepperoni Pizza Rolls	282	9.4	35.3	11.8	3.5	2.4	3.5	541	-		85		0042800000361	roll:14.2
+Traverse Bay Pizza Pepperoni Pizza	234	10.5	26.6	8.9	1.6	1.6	4.8	589	-		124		0198168951989	pizza:620
+Vermont Uncured Pepperoni Turkey Sticks	250	28.6	3.6	10.7	3.6	3.6	1.8	1357	-		28		0606274400401	stick:28
 Whole Foods Market Organic Sliced Pepperoncini	23	0	6.7	0	3.3	3.3	0	1167	-				0099482490881
-Kroger Private Selection Hot Honey Pepperoni Pizza	310	10.8	36.1	13.3	5.7	1.9	5.7	962	-		158		0011110119094
+Kroger Private Selection Hot Honey Pepperoni Pizza	310	10.8	36.1	13.3	5.7	1.9	5.7	962	-		158		0011110119094	pizza:474.5
 Pepperoni stick Piller	110	6	1	10			4		-		25		0069401014719
 Specially Selected Stuffed Green Pepperoncini	133	4	3.3	11.7	1.7	2.3	5	1360	-		30		4061463488855
-Whole Foods Market Uncured Pepperoni Pizza	257	12.5	22.8	13.2	1.5	0.7	5.9	669	-		136		0099482536923
-Screaming Sicilian Roman Style Crusty Pepperoni Pizza	235	11.1	22.2	11.8	2	1.3	5.2	752	-		153		0075706312627
-DiGiorno Loaded Ultrathin Pepperoni Pizza	271	13.5	18	16.5	3	0.8	7.5	624	-		133		0071921344207
-DiGiorno Pepperoni Pizza Extra Large	270	10.2	28.5	13.1	2.2	1.5	5.8	547	-		137		0071921135300
-Fresh Creative Foods Pizza Style Dip With Pepperoni	333	10	6.7	30	3.3	0	13.3	700	-		30		0013454386019
-Hempler's Jalapeño & Cheese Pepperoni	442	25.6	7	34.9	4.7	0	14	1700	-		43		0021834599133
+Whole Foods Market Uncured Pepperoni Pizza	257	12.5	22.8	13.2	1.5	0.7	5.9	669	-		136		0099482536923	slice:136
+Screaming Sicilian Roman Style Crusty Pepperoni Pizza	235	11.1	22.2	11.8	2	1.3	5.2	752	-		153		0075706312627	pizza:459.5
+DiGiorno Loaded Ultrathin Pepperoni Pizza	271	13.5	18	16.5	3	0.8	7.5	624	-		133		0071921344207	pizza:399.4
+DiGiorno Pepperoni Pizza Extra Large	270	10.2	28.5	13.1	2.2	1.5	5.8	547	-		137		0071921135300	pizza:820.4
+Fresh Creative Foods Pizza Style Dip With Pepperoni	333	10	6.7	30	3.3	0	13.3	700	-		30		0013454386019	tbsp:15
+Hempler's Jalapeño & Cheese Pepperoni	442	25.6	7	34.9	4.7	0	14	1700	-		43		0021834599133	stick:43
 Incurred Pepperoni Pizza Mac And Cheese Bowl By Lidl	162	7.1	20.9	5.6	1.8	1.2	2.6	279	-		340		4056489808275
 Market Fresh Pepperoni And Cheese Cup	400	23.8	2.9	33.3	0	0		905	-		105		0004915010710
-Market Pantry Pepperoni Slices	467	20	3.3	43.3	0	0	15	1933	-		30		0085239987209
+Market Pantry Pepperoni Slices	467	20	3.3	43.3	0	0	15	1933	-		30		0085239987209	slice:2
 Naples Style Pepperoni Wood Fired Pizza	265	10.9	27.2	11.6	4.1	0.7	5.4	660	-		147		0810159832915
-Pizza Antica Pepperoni Pizza	238	12.3	30	8.5	3.8	4.6	3.8	738	-		130		0195893163717
+Pizza Antica Pepperoni Pizza	238	12.3	30	8.5	3.8	4.6	3.8	738	-		130		0195893163717	pizza:390.4
 Screaming’ sicilian pizza Nothin’ but toppings pepperoni pizza bowl	520	27	11	38	3		18		-		226		0075706309269
-Specially Selected Sweet & Spicy Pepperoni Flatbread	259	8.9	29.5	11.6	4.5	2.7	5.4	500	-		112		4061459767964
-TMNT Mutant Mayhem Pepperoni Pizza	242	10.2	30.5	8.6	3.1	1.6	3.5	367	-		128		0860009319615
-Whole foods Uncured pepperoni and sausage flatbread	273	12.6	19.6	16.1	2.1	1.4	7	545	-		143		0099482476694
+Specially Selected Sweet & Spicy Pepperoni Flatbread	259	8.9	29.5	11.6	4.5	2.7	5.4	500	-		112		4061459767964	flatbread:336.3
+TMNT Mutant Mayhem Pepperoni Pizza	242	10.2	30.5	8.6	3.1	1.6	3.5	367	-		128		0860009319615	pizza:512
+Whole foods Uncured pepperoni and sausage flatbread	273	12.6	19.6	16.1	2.1	1.4	7	545	-		143		0099482476694	flatbread:286
 Pepperoncini	18	0	3.6	0	0	3.6	0	1857	-				0029205016609
 Pepperoncini rings	143	0	32.1	0	32.1		0	786	-				0009300002936
 Spicy pepperoni	464	21.4	0	42.9	0		14.3	1786	-				0047500011051
@@ -434,21 +434,21 @@ Pepperoni slices	306	19	1	25	0.9		10	1320	4	250 301			5010292965159
 The Tofoo Seitan Pepperoni	183	26.8	9.2	5.6	2.8	5.5	0.8	551	4	407 464	75		5034467002043
 Iceland Pizza Sub Pepperoni 2pk	239	11	27.1	8.9	5.6	3.3	4.1	480	-		132		5010482686536
 Chef Select Lidl Stonebaked Pepperoni Pizza	271	12.6	29.2	10.9	2.1	2.8	5.1	488	4	170 250 300 316 330	143		4056489824206
-Morrisons Pizza pepperoni	539	17.4	3.1	50.6	0.1	0.5	20.1	1836	-		25		5010525382890
+Morrisons Pizza pepperoni	539	17.4	3.1	50.6	0.1	0.5	20.1	1836	-		25		5010525382890	pack:100
 EVERYDAY Essentials Pepperoni Pizza	241	10	32	7.9	3.6		3.2	388	4	160c 250 300 301 392			4088600262444
 Ocado Sliced Spicy Pepperoni	407	18	0.5	37	0.5		15	1520	-				5055540023908
-The deli Mild Pepperoni	497	17	1	47	1	0.7	18	1297	4	120 250 301	30		4088600564661
+The deli Mild Pepperoni	497	17	1	47	1	0.7	18	1297	4	120 250 301	30		4088600564661	pack:120
 Attack a snack pepperoni and cheese	304	13.3	34.9	12	4.7	0.8	6.3		4	250 282 296 301 330 392 422 466 471 500	83		5057624877421
 Aldi Pizza Pepperoni Meat Feast	282	12	37	9.1	2.3	2.6	3.3	380	-				4088600003009
-Carlos Stonebaked pizza pepperoni	269	12.2	30.3	10.4	3.9	3.1	4.7	485	-		150		4088600009780
+Carlos Stonebaked pizza pepperoni	269	12.2	30.3	10.4	3.9	3.1	4.7	485	-		150		4088600009780	pizza:300
 M&S Food Smoky Pepperoni Pizza Flavour Combo Mix	457	5.7	62.3	19.3	1	5	2	1063	-		30		29400799
 Deluxe Spicy Pepperoni & Nduja Pizza	243	11.3	30	8.1	2.9	2.3	4.2	417	-		235		4335619438552
 Premier Deli Pepperoni	442	16.4	2	40.7	0.1		10.5	1404	-		10		5052514009753
-The Deli Hot Pepperoni	479	15	1	46	0.9	0.7	18	1416	-		30		4088600564654
-Alfredo Stonbaked Spicy Pepperoni Pizza	279	11.6	32.7	10.8	4	2.4	5.3	452	-		176		4335619302341
-Asda Stonebaked Pepperoni Pizza	265	10.7	30	10.7	4.3	1.9	5	577	-		300		5063089315392
+The Deli Hot Pepperoni	479	15	1	46	0.9	0.7	18	1416	-		30		4088600564654	pack:7.5
+Alfredo Stonbaked Spicy Pepperoni Pizza	279	11.6	32.7	10.8	4	2.4	5.3	452	-		176		4335619302341	half pizza:176
+Asda Stonebaked Pepperoni Pizza	265	10.7	30	10.7	4.3	1.9	5	577	-		300		5063089315392	pizza:300
 Carlos Pepperoni And Mozzarella Pizza Twists	274	11.5	32.4	10.4	2	2.2			-		143		4061463949424
-Pizza Express American Speciale Loaded Pepperoni	130	4.7	17.9	4.2	1	0.7	1.6	159	-		445		8000245006777
+Pizza Express American Speciale Loaded Pepperoni	130	4.7	17.9	4.2	1	0.7	1.6	159	-		445		8000245006777	pizza:890
 Tomato & Pepperoni pasta bake	101	2.6	9	6.1	5.4	0.7	1	840	-				27325735
 Aldi Hot Pepperoni	502	14.5	2.6	48.2	0.9	0	19.5	1432	4	120 250	40		4088600046440
 Tesco Italian stonebacked pepperoni pizza	292	11.8	31.1	13.2	3	1	5.7	610	4	160c 250 301 330 392	182		5052910124449
@@ -459,24 +459,24 @@ Dr. Oetker Ristorante Vegan Pepperoni-Salame	255	4.9	31.2	11.5	3.3	2.6	4	461	4	4
 Iceland Stuffed Crust Double Pepperoni Pizza	285	13.1	33.2	10.7	2.8	2	5.7	520	4	250 301 316 392 461			5010482793043
 Red Baron Thin & Crispy Pepperoni Pizza	263	10.3	25.4	13.4	5.8	1.3	6.2	540	4	160c 250 330 460 517 920	224		0072180763112
 Marks & Spencer Stonebaked Pizza "the american pepperoni"	260	12.7	24.9	11.8	3.8		4.8	604	-				00298162
-Rustica Pepperoni Traditional Crust Pizza	243	9.2	32.4	8.6	1.1	1.6	3.2	449	4		185		0837464001065
-Waitrose Pepperoni Pizza	252	12.6	30	8.5	3.1	2.5	2.9	386	4	160c 250 301 392	192		5000169656396
+Rustica Pepperoni Traditional Crust Pizza	243	9.2	32.4	8.6	1.1	1.6	3.2	449	4		185		0837464001065	pizza:185
+Waitrose Pepperoni Pizza	252	12.6	30	8.5	3.1	2.5	2.9	386	4	160c 250 301 392	192		5000169656396	pizza:385
 mcennedy Lidl American style pizza peppers and pepperoni	229	10	28.3	7.8	2.1	3	3.5	400	4	250 316 392			4056489805175
-Chicago Town Cheesy Stuffed Crust Takeaway Loaded Pepperoni	277	10	32	12	1.7	1.7	6.1	472	4	160a 250 270 300 301 392 412 472e	162		5019312083347
+Chicago Town Cheesy Stuffed Crust Takeaway Loaded Pepperoni	277	10	32	12	1.7	1.7	6.1	472	4	160a 250 270 300 301 392 412 472e	162		5019312083347	pizza:646.9
 Dr. Oetker Momenti pepperoni	233	9	27	8.2	3.8	2.2	3.3	3280	4	250 392 471	190		4001724032687
-Chef Select Stonebaked pepperoni pizza	306	12.8	38.4	10.5	3.5	3.5	4.1	458	-		127		4056489462156
-Marks & Spencer “The american” Pepperoni	257	11.4	30.3	9.6	2.2	2	3.4	393	-		255		29183869
+Chef Select Stonebaked pepperoni pizza	306	12.8	38.4	10.5	3.5	3.5	4.1	458	-		127		4056489462156	pizza:254
+Marks & Spencer “The american” Pepperoni	257	11.4	30.3	9.6	2.2	2	3.4	393	-		255		29183869	pizza:255
 Properoni Pepperoni Hot Paprika	474	22	1	43	0.6		18	1416	3		100		5065015507017
 Tesco Pepperoni pizza subs	269	11.6	33	9.4	4.1	2.6			4	250 316 392	118		5054268817011
 Tratoria Alfredo Thin crusted stonebaked double pepperoni pizza	246	10.2	31.2	8.3	2.3	2.6	3.7	432	4	250 300 330	330		4056489894407
 Asda Pizza loaded pepperoni	275	13	28	12	4.1	2.1	4.9	472	4	160c 250 301 392	157		5063089315590
-Dr. Oetker Ristorante Pepperoni Mozzarella Pesto	243	9.9	23	12	3.2	2.1	3.4		4	250 301 392	180		5019312089615
+Dr. Oetker Ristorante Pepperoni Mozzarella Pesto	243	9.9	23	12	3.2	2.1	3.4		4	250 301 392	180		5019312089615	pizza:360
 Morrisons Pepperoni Stonebaked Pizza	297	12.1	31.9	13.1	3.4	1.5	6.3	492	4	160c 250 301 330 392			5010525235646
 Tesco Double pepperoni	275	11	29.7	12	3.7	2	6.3	508	4	160c 250 301 392	155		5063250542930
-Begin Pepperoni & Fromage - Pepperoni & Cheese	225	10.5	30.4	6.8	1.6	1.6	2.6	482	4	250 316 330 471 621	191		0622805121201
+Begin Pepperoni & Fromage - Pepperoni & Cheese	225	10.5	30.4	6.8	1.6	1.6	2.6	482	4	250 316 330 471 621	191		0622805121201	pizza:764
 Carmichael's Mild Pepperoni	550	25	5	50	0		22.5	1550	4	250 316 575			0859200001009
 Co-op Double pepperoni	274	12	29	12	4	2.7	5.1	456	-				5000129285598
-Goodfellas Pepperoni Thin crust	259	9.3	33	9.5	1.3	3.5	4.6	222	4	250 301 330 392	319		5391527001096
+Goodfellas Pepperoni Thin crust	259	9.3	33	9.5	1.3	3.5	4.6	222	4	250 301 330 392	319		5391527001096	slice:79.8
 McSweeney's Pepperoni & Cheddar Cheese Sticks	344	21.1	1.1	28.9	0	1.1	14.4	900	4	160b 250 316	90		0778918011332
 Olive & Tomate Pizza pepperoni fromage	193	10.7	25.3	7.3	1.3		3.3	460	-		150		8160550015618
 Sans nom Pepperoni	240	14	3	19	1		6	968	4	250 262 316 326			0060383038137
@@ -487,103 +487,103 @@ White Rabbit Pepperoni Pizza	257	6.9	31.6	11.2							175		5060456691660
 4x Mini Stonebaked Pizza Pepperoni	244	8.4	31	9.3	2.5	1.4	3.5	360	4	250 301 392			5391527000341
 Gluten dairy free pepperoni pizza	211	4	29	8.2	3.6	2.8	2.1	376	4	160a 200 250 301 341 392 407 410 415 450 464 500			5060558350175
 Grimm's Pepperoni Bites Honey & Garlic	300	16.7	6.7	21.7	6.7	1.7	8.3	867	4	250 316			0055898114582
-Jack Link's Pepperoni Sausage(Hot)	409	18.2	0	36.4	0	0	11.4	1455	4	250 270 316 330	22		0017082879011
+Jack Link's Pepperoni Sausage(Hot)	409	18.2	0	36.4	0	0	11.4	1455	4	250 270 316 330	22		0017082879011	stick:22
 Morrisons Pepperoni	469	17.2	1.3	43.8	0.5	0.4	17.5	1452	4	250 301 392			5010525220673
-Tesco Takeaway Pepperoni Pizza Cheese Stuffed Crust	267	11.5	34.4	9	2.8	1.6	5	477	-		218		5059512727207
+Tesco Takeaway Pepperoni Pizza Cheese Stuffed Crust	267	11.5	34.4	9	2.8	1.6	5	477	-		218		5059512727207	pizza:436
 Artisano Pepperoni Classico	255	16.4	5.5	18.2	0	0	7.3	745	-				0180509334506
-Cal & Gary’s Napoli Style Pepperoni Duo	256	12.6	28.4	9.8	1.9	1.9	3.3	684	-		215		0685666009255
-Co-op Gold Pepperoni Pizza	270	11.9	28.6	11.9	2.7	1.6	4.3	616	-		185		0057316213686
-Compliments Pepperoni Pizza	237	10	29.7	9.1	2.7	2.3	4.1	416	-		219		0055742576153
-Compliments Pepperoni Pizza Sprolls	218	9	26.9	9	2.6	1.3	1.9	346	-		78		0055742578195
+Cal & Gary’s Napoli Style Pepperoni Duo	256	12.6	28.4	9.8	1.9	1.9	3.3	684	-		215		0685666009255	pizza:430
+Co-op Gold Pepperoni Pizza	270	11.9	28.6	11.9	2.7	1.6	4.3	616	-		185		0057316213686	pizza:370
+Compliments Pepperoni Pizza	237	10	29.7	9.1	2.7	2.3	4.1	416	-		219		0055742576153	pizza:438
+Compliments Pepperoni Pizza Sprolls	218	9	26.9	9	2.6	1.3	1.9	346	-		78		0055742578195	piece:26
 Dr. Oetker Pizza Pepperoni GF	253	11.4	25.3	11.4	2.5	1.3	5.1	582	-				0058336836602
 Farm Boy Stone Baked Pepperoni Pizza	251	12.1	30.8	8.9	1.8	1.8	3.3	408	-				0808912007687
 Great Canadian Meat Pepperoni And Cheese	412	22.5	1.2	33.8		1.2	16.2	938	-		80		0825382253000
 Great Value Thin & Crisp Pepperoni	247	12.9	26.9	9.7	2.2		3.8	602	-				0222554212832
 Great Value Thin & crispy pepperoni, mushrooms & ham	232	10.3	30.3	8.6	3.2	2.2	3.2	562	-				0628915829006
 Greenfield Natural Pepperoni & Cheese lunch kit	274	13.7	28.2	12.8	3.4		5.1	521	-				0063100275518
-Grimes Pepperoni Stick	300	18	2	26	0	2	10	1000	-		50		0055898114520
+Grimes Pepperoni Stick	300	18	2	26	0	2	10	1000	-		50		0055898114520	stick:50
 Grimm's Pepperoni garlic & homey	150	8	4	11	3	0	4.5	430	4	250 316			0055898114469
-Hayter’s Farm Mini Turkey Pepperoni de Dinde	250	20	0	17.5	0	0	5	1200	-		20		0678836501543
-Helmuts Sausage Kitchen Pepperoni Dry Snack	200	28	4	8	0	0	2	920	-		25		0628120200669
-Irresistibles Rising Crust Pepperoni Pizza	250	11.2	31.9	8.5	2.7	1.6	3.2	479	-		188		0059749988773
-Kirkland Signature Pepperoni Pizza Thin Crust	270	13.5	24.3	13.5	2.2	1.6	4.9	600	-		185		0096619109319
+Hayter’s Farm Mini Turkey Pepperoni de Dinde	250	20	0	17.5	0	0	5	1200	-		20		0678836501543	stick:20
+Helmuts Sausage Kitchen Pepperoni Dry Snack	200	28	4	8	0	0	2	920	-		25		0628120200669	piece:25
+Irresistibles Rising Crust Pepperoni Pizza	250	11.2	31.9	8.5	2.7	1.6	3.2	479	-		188		0059749988773	pizza:752
+Kirkland Signature Pepperoni Pizza Thin Crust	270	13.5	24.3	13.5	2.2	1.6	4.9	600	-		185		0096619109319	pizza:555.6
 Linda Pepperoni Rush	207	9.3	22.9	8.4	1.8	1.3	3.5	502	-		227		0628942654886
-Longos Hot Honey Pepperoni &Bacon Flatbread	245	10	29.4	9.4	6.5	1.3	3.9	526	-		310		0772468035060
-Martha Stewart Pepperoni And Hot Pickled Peppers	182	8.6	22.3	6.4	1.4	1.4	2.7	573	-		220		0628634325674
+Longos Hot Honey Pepperoni &Bacon Flatbread	245	10	29.4	9.4	6.5	1.3	3.9	526	-		310		0772468035060	package:310
+Martha Stewart Pepperoni And Hot Pickled Peppers	182	8.6	22.3	6.4	1.4	1.4	2.7	573	-		220		0628634325674	pizza:440
 Mini Pizza Bagels ( Pepperoni)	180	8	26	5	3	2	2.5	510	-		88		0854381000490
 Morrisons savers Pepperoni mini pizza	288	11.2	34.2	10.4	3.7		4.1	404	-		113		5010525250090
-Normandin Pepperoni Pizza	224	11.9	23.8	9	1.9	1.4	3.8	700	-		210		0028426171166
+Normandin Pepperoni Pizza	224	11.9	23.8	9	1.9	1.4	3.8	700	-		210		0028426171166	pizza:840
 Pepperoni & Cheese Pizza	198	8.8	22.5	6.2	1.9	1.2	2.5	241	-				0890539001384
 Pillsbury Pepperoni Pizza Pops	260	6	33	12	6		2.5	570	-				0069052265850
 Pizza Pepperoni Et Fromage	211	9.3	24	6.7	2		2.7	257	-				0890539001490
 Pizzéria Le Gaulois PEPPERONI FROMAGE pizza CHEESE PEPPERONI	250	15	28	9	2	2	4	380	-				0068014902123
-President's Choice The Square Pepperoni Deep Dish Pizza	265	10.6	23.9	14.6	2.2	1.8	6.2	668	-		226		0060383088019
+President's Choice The Square Pepperoni Deep Dish Pizza	265	10.6	23.9	14.6	2.2	1.8	6.2	668	-		226		0060383088019	de pizza:678.7
 President's Choice Thin & crispy pepperoni pizza	256	10.5	26.7	12.8	4.7	2.3	4.7	442	-				0060383175306
 Pukka Pepperoni pizza slice	295	8.3	27.6	16.5	3.4	1.4	7.7	424	-				5030756006846
-Red Baron Fully Loaded Pepperoni Pizza	275	12.7	25	14.2	3.4	1.5	6.9	686	-		204		0072180740014
-Rustica Double Pepperoni Detroit Pan Pizza	224	11.4	25.1	9.1	1.4	1.4	4.1	575	-		219		0837464001218
-San Marco Pepperoni Pizza	264	8.8	36.7	8.8	2.1	1.5	3.7	376	-		126		5391527000976
-Solmaz Sliced Pepperoni	160	18	4	7	0	0	3	1040	-		50		0628451533221
-Stefano Pepperoni Pizza	229	11.4	28.9	10	1.5	1.5	4.5	617	-		201		0628110146984
-Venetian Pepperoni Cup & Char	333	20	0	26.7	0	0	10	1200	-		30		0067232011198
-Western Family Thin & Crispy Double Pepperoni	258	9.8	28.8	11	3.1	2.5	4.9	485	-		163		0062639377182
+Red Baron Fully Loaded Pepperoni Pizza	275	12.7	25	14.2	3.4	1.5	6.9	686	-		204		0072180740014	pizza:816
+Rustica Double Pepperoni Detroit Pan Pizza	224	11.4	25.1	9.1	1.4	1.4	4.1	575	-		219		0837464001218	pizza:657.7
+San Marco Pepperoni Pizza	264	8.8	36.7	8.8	2.1	1.5	3.7	376	-		126		5391527000976	pizza:251
+Solmaz Sliced Pepperoni	160	18	4	7	0	0	3	1040	-		50		0628451533221	slice:5
+Stefano Pepperoni Pizza	229	11.4	28.9	10	1.5	1.5	4.5	617	-		201		0628110146984	pizza:402
+Venetian Pepperoni Cup & Char	333	20	0	26.7	0	0	10	1200	-		30		0067232011198	tranche:3
+Western Family Thin & Crispy Double Pepperoni	258	9.8	28.8	11	3.1	2.5	4.9	485	-		163		0062639377182	pizza:326
 Farm boy Gluten free pepperoni pizza	250	9.4	32.5	9.4	3.8	3.1	4.4		-		160		5605770968007
-Oven 360 Pepperoni	238	11	28	9.8	0.6		4.9	585	-		164		0759049754909
-Pete Authentique Pepperoni Bacon Pizza	242	9.5	27	10.4	2.4	1.4	4.3	602	-		211		0628634550151
-Rustica Pizzeria Solo Pepperoni	237	11.1	27.4	8.9	1.1	1.6	3.7	595	-		190		0837464001164
-Tesco Italian Pepperoni	365	26	1	28.5	0.2		12	1613			15		5059697748677
+Oven 360 Pepperoni	238	11	28	9.8	0.6		4.9	585	-		164		0759049754909	pizza:492.5
+Pete Authentique Pepperoni Bacon Pizza	242	9.5	27	10.4	2.4	1.4	4.3	602	-		211		0628634550151	pizza:633.6
+Rustica Pizzeria Solo Pepperoni	237	11.1	27.4	8.9	1.1	1.6	3.7	595	-		190		0837464001164	pizza:570.6
+Tesco Italian Pepperoni	365	26	1	28.5	0.2		12	1613			15		5059697748677	slice:5
 Daiya Meatless Pepperoni Style With Jalapeno Pizza	296	4.4	43.7	11.1	3	3.7	4.4	570	-				0871459002507
-Mikes Double pepperoni	234	10.7	30.2	8.8	2.9	1	3.9	620	-		205		0628456831971
-Casa Nostra Pepperoni And Mushroom Pizza	282	11.8	29.1	12.7	0.9	0.9	4.5	655	-		110		0628678776067
+Mikes Double pepperoni	234	10.7	30.2	8.8	2.9	1	3.9	620	-		205		0628456831971	pizza:820
+Casa Nostra Pepperoni And Mushroom Pizza	282	11.8	29.1	12.7	0.9	0.9	4.5	655	-		110		0628678776067	pizza:440
 Chris Brothers Honey Garlic Pepperoni	240	17	12	15	8		5	500	-		100		0228559403282
-Foodland Thin Pepperoni Take & Bake Pizza, Uncooked	235	12	28	8.5	3	2	4.5	635	-		200		0225589212990
-Giuseppe Rising Crust Pepperoni Pizza	239	10	32.2	7.8	2.8	1.7	3.9	456	-		180		0058636623131
+Foodland Thin Pepperoni Take & Bake Pizza, Uncooked	235	12	28	8.5	3	2	4.5	635	-		200		0225589212990	pizza:800
+Giuseppe Rising Crust Pepperoni Pizza	239	10	32.2	7.8	2.8	1.7	3.9	456	-		180		0058636623131	de pizza:720
 Hildegards Pepperoni Mushroom Pizza	200	11.2	26.7	6.1	3.3	4.2	2.6	563	-		90		0768563293382
-Irresistible Thick Crust Pepperoni Pizza	236	11.8	33.2	5.9	1.8	1.8	2.7	545	-		220		0059749995160
-M’avoir Pizza Pepperoni	220	9.8	26	8.7	2.3	1.2	3.5	353	-		173		0627843579762
-Napoli Pepperoni Pizza	222	10.3	26.2	7.9	2.4	1.6	3.6	611	-		126		0673334121002
-Western Family Rising Crust Pepperoni Pizza	211	11.4	30.7	4.8	2.4	1.2	1.8	349	-		166		0062639375294
+Irresistible Thick Crust Pepperoni Pizza	236	11.8	33.2	5.9	1.8	1.8	2.7	545	-		220		0059749995160	pizza:440
+M’avoir Pizza Pepperoni	220	9.8	26	8.7	2.3	1.2	3.5	353	-		173		0627843579762	pizza:519.5
+Napoli Pepperoni Pizza	222	10.3	26.2	7.9	2.4	1.6	3.6	611	-		126		0673334121002	pizza:504
+Western Family Rising Crust Pepperoni Pizza	211	11.4	30.7	4.8	2.4	1.2	1.8	349	-		166		0062639375294	pizza:664
 Asda Pepperoni	365	26	0.6	29	0.5	0	11	1760	4	250 252 301			5057172987764
 Artisan Pizza All Beef Pepperoni	200	12.4	23.8	5.7	2.9		3.3	333	-				0180659000115
 Atwood Heritage Kangaroo Pepperoni Sticks	160	20	4	6	0	0	2	800	-		25		0691392384016
 Backcountry Butchering Picked Pepperoni	280	14	10	22	8	0	8	740	-		50		0051497256760
-Bagel Bites Pizza Snacks Cheese, Sausage & Pepperoni	205	8	28.4	5.7	1.1	1.1	2.3	841	-		88		0070085035280
-Centsibles Pepperoni Sticks	263	15.8	5.3	21.1	0	0	7.9	1421	-		38		0057316217929
-Compliments Original Pork Pepperoni	321	17.9	7.1	25	3.6	0	8.9	1071	-		28		0055742573121
+Bagel Bites Pizza Snacks Cheese, Sausage & Pepperoni	205	8	28.4	5.7	1.1	1.1	2.3	841	-		88		0070085035280	piece:22
+Centsibles Pepperoni Sticks	263	15.8	5.3	21.1	0	0	7.9	1421	-		38		0057316217929	stick:38
+Compliments Original Pork Pepperoni	321	17.9	7.1	25	3.6	0	8.9	1071	-		28		0055742573121	stick:28
 Confiserie Abitibi Pepperoni Sausage Sticks	550	45	0	42.5		0	15	2150	-		20		0617281090097
-Country Prime Meats Prime Bites Dry Pepperoni	367	20	3.3	30	3.3	0	10	1167	-		30		0698189002436
-Cowboy’s Caviar Cowboy Stix Pepperoni Honey Garlic Flavor	480	25	10	40	10	0	12.5	1600	-		20		0628176211138
+Country Prime Meats Prime Bites Dry Pepperoni	367	20	3.3	30	3.3	0	10	1167	-		30		0698189002436	stick:10
+Cowboy’s Caviar Cowboy Stix Pepperoni Honey Garlic Flavor	480	25	10	40	10	0	12.5	1600	-		20		0628176211138	stix:10
 Crispy thin crust pepperoni pizza	270	12.1	25.3	13.8	4	1.7	7.5	609	-				0698997810506
 Dellissio thin crispy pepperoni pizza	227	10.3	28.6	8.6	3.2		3.2	584	-				0071921116712
-Dr Oetker Pizza Tradizionale Pepperoni Ham And Mushroom	225	9.5	28.5	8	3	2	3	460	-		200		0058336635700
-Fantino & Mondello Dry Spicy Pepperoni	400	23.3	3.3	33.3	0	3.3	11.7	1900	-		30		0629002072343
-Farm Boy Pepperoncini	27	1.3	6.7	0	0.7	1.3	0	2000	-		30		0808912026053
-Farm Boy Pepperoni Sticks, Hot	375	32.5	0	27.5	0	0	8.8	1750	-		40		0808912021171
-Farm Boy Pepperoni Sticks, Truffle	357	31	0	26.2	0	0	8.3	1643	-		42		0808912028064
-Farm Country Originals Smokehouse Pepperoni	312	18.8	3.1	25	3.1	0	7.8	969	-		32		0180509481651
-Farmboy Pepperoni Sticks Fennel	325	30	5	20	0	0	6.2	1900	-		40		0808912021249
-Focaccia West Jet Focaccia pepperoni mozzarella	255	11	29	10.5	1.5	1.5	3	555	-		200		0628055282013
+Dr Oetker Pizza Tradizionale Pepperoni Ham And Mushroom	225	9.5	28.5	8	3	2	3	460	-		200		0058336635700	pizza:400
+Fantino & Mondello Dry Spicy Pepperoni	400	23.3	3.3	33.3	0	3.3	11.7	1900	-		30		0629002072343	slice:2.1
+Farm Boy Pepperoncini	27	1.3	6.7	0	0.7	1.3	0	2000	-		30		0808912026053	cup:60
+Farm Boy Pepperoni Sticks, Hot	375	32.5	0	27.5	0	0	8.8	1750	-		40		0808912021171	pepperoni:20
+Farm Boy Pepperoni Sticks, Truffle	357	31	0	26.2	0	0	8.3	1643	-		42		0808912028064	pepperoni:21
+Farm Country Originals Smokehouse Pepperoni	312	18.8	3.1	25	3.1	0	7.8	969	-		32		0180509481651	stick:32
+Farmboy Pepperoni Sticks Fennel	325	30	5	20	0	0	6.2	1900	-		40		0808912021249	pepperoni:20
+Focaccia West Jet Focaccia pepperoni mozzarella	255	11	29	10.5	1.5	1.5	3	555	-		200		0628055282013	focaccia:200
 Foodland Dry Cured Pepperoni	467	23.3	0	43.3	0	0	16.7	1633	-		30		0235079002642
-Freybe Gourmet pizza pepperoni	309	16.4	3.6	25.5	1.8	1.8	10.9	1455	-		55		0064359732173
-Freybe Mini Pepperoni	462	23.1	7.7	38.5	3.8	0	13.5	1385	-		26		0064359693153
-Freybe Pepperoni Snackers - Ghost Pepper	462	23.1	7.7	38.5	0	0	13.5	1500	-		26		0064359792016
+Freybe Gourmet pizza pepperoni	309	16.4	3.6	25.5	1.8	1.8	10.9	1455	-		55		0064359732173	slice:1.7
+Freybe Mini Pepperoni	462	23.1	7.7	38.5	3.8	0	13.5	1385	-		26		0064359693153	stick:13
+Freybe Pepperoni Snackers - Ghost Pepper	462	23.1	7.7	38.5	0	0	13.5	1500	-		26		0064359792016	stick:13
 Freybe Pepperoni Snackers Bold Original	480	23.1	7.7	38.5	0	0	15.4	1462	-				0064359791613
 Freybe Pepperoni Snackers Sweet Honey Garlic	500	20.8	12.5	41.7	8.3		8.3	11250	-				0064359791514
-Freybe Turkey And Chicken Pepperoni Sticks	160	24	0	6			1.2	1000	-		25		0064359790609
+Freybe Turkey And Chicken Pepperoni Sticks	160	24	0	6			1.2	1000	-		25		0064359790609	stick:25
 Garlic bread pizza (Pepperoni)	240	9.9	30.4	9.4	1.8		4.1	468	-				0055000184533
 Gold Label Pepperoni Sticks- Hot and Spicy	312	18.8	3.1	25	3.1	0	7.8	969	-		32		0180509331635
-Golden Label Natural Pepperoni	400	16	4	32	0	0	10	0	-		25		0180509452798
+Golden Label Natural Pepperoni	400	16	4	32	0	0	10	0	-		25		0180509452798	stick:25
 Gourmet Double Pepperoni Flatbread	258	12.9	29.6	10	2.1	1.7	4.2	546	-				0661815021170
 Gourmet Pepperoni	433	30	3.3	30	0	0	10	1667	-				0840545125024
-Great Canadian Meat Mini Pepperoni - Bacon	500	30	5	50	5	0	22.5	1550	-		34		0825382500326
-Great Value Pepperoni Sticks	344	23.4	1.6	28.1		1.6	9.4	1297	-		64		0681131760652
-Great Value Turkey Pepperoni Sticks	188	18.8	3.1	10.9			3.1	719	-		32		0628917412916
-Grimm's Honey & Garlic Pepperoni	150	8	4	11	3	0	4.5	430	-		50		0055898114537
-Grimm's Original Pepperoni Bites	317	18.3	3.3	25	0	1.7	10	1000	-		60		0055892217975
+Great Canadian Meat Mini Pepperoni - Bacon	500	30	5	50	5	0	22.5	1550	-		34		0825382500326	stick:11.3
+Great Value Pepperoni Sticks	344	23.4	1.6	28.1		1.6	9.4	1297	-		64		0681131760652	stick:32
+Great Value Turkey Pepperoni Sticks	188	18.8	3.1	10.9			3.1	719	-		32		0628917412916	stick:32
+Grimm's Honey & Garlic Pepperoni	150	8	4	11	3	0	4.5	430	-		50		0055898114537	stick:50
+Grimm's Original Pepperoni Bites	317	18.3	3.3	25	0	1.7	10	1000	-		60		0055892217975	stick:15
 Grimm's Pepperoni	320	18	4	26	0	2	10	1100	-				0055898114452
 Harvest Hot Pepperoni Epice	548	23.8	11.9	45.2	2.4	0	16.7	2048	-				0057393725423
-Harvest Nacho Cheese Pepperoni Mini Stix	500	25	9.4	37.5	6.2	0	14.1	1531	-		32		0057393725171
-Harvest Pepperoni (naturally smoked, gluten free)	240	14	6	18	2	0	6	1040	-		50		0057393712058
+Harvest Nacho Cheese Pepperoni Mini Stix	500	25	9.4	37.5	6.2	0	14.1	1531	-		32		0057393725171	stick:16
+Harvest Pepperoni (naturally smoked, gluten free)	240	14	6	18	2	0	6	1040	-		50		0057393712058	tranche:12.5
 Hastings Hot Mini Pepperoni Stick	240	32	0	12	0	0	4	1640	-		25		0628123740131
 Hormel Pepperoni snack tray	192	6.8	0	17.8	0	0	8.2	671	-				0037600390026
 International and Pepperoni and cheese pizza	245	10.3	31	9	3.2		3.2	587	-				0628456570061
@@ -594,175 +594,175 @@ Krinos Pepperoncini	17	0	0	1	0		0.3	1400	-				0055498200616
 Loaded pepperoni pizza	264	11.2	30.1	10.5	5.9	2	4.1	500	-				4088600524702
 Maple Leaf Natural selections pepperoni	259	16.7	5.6	18.5			6.5	1019	-		54		0063100134990
 McSweeney's Pepperoni & Jalapeno Monterey Jack Cheese Sticks	333	22.5	1.2	30	0	1.2	15	975	-				0778918132365
-McSweeney’s Honey Garlic Pepperoni Stick	550	27.5	10	42.5	10	0	15	1775	-		40		0778918020143
-McSweeny’s Pepperoni Stick	650	22.5	2.5	60	0	0	22.5	1850	-		40		0778918020129
+McSweeney’s Honey Garlic Pepperoni Stick	550	27.5	10	42.5	10	0	15	1775	-		40		0778918020143	stick:40
+McSweeny’s Pepperoni Stick	650	22.5	2.5	60	0	0	22.5	1850	-		40		0778918020129	stick:40
 Mini pepperoni pizzas	226	8.5	32.1	7.5	5.7	1.9	2.8	434	-				0661815016701
 Mini pizza pepperonie	250	9.2	30.3	10.5	2.6		2.6	500	-				0056409124656
-Mitchell's Pepperoni Sausage Snacks	321	17.9	8.9	23.2	1.8	0	8	80	-		56		0063100480998
+Mitchell's Pepperoni Sausage Snacks	321	17.9	8.9	23.2	1.8	0	8	80	-		56		0063100480998	stick:56
 Noah Martin's Turkey Pepperoni	242	33.3	6.1	9.1	0	0	3	1576	-				0840545030038
-Old Country Sausage Air Dry Beef Pepperoni	394	23.5	0	29.4	0	0	11.8	1365	-		17		0990312324959
-Olivieri Pizza Pepperoni Tortelini	258	12.3	43.9	4.5	0.6	2.6	1.6	284	-		155		0058441901103
+Old Country Sausage Air Dry Beef Pepperoni	394	23.5	0	29.4	0	0	11.8	1365	-		17		0990312324959	sausage:17
+Olivieri Pizza Pepperoni Tortelini	258	12.3	43.9	4.5	0.6	2.6	1.6	284	-		155		0058441901103	cup:93
 Pepperoni & Cheese	211	9.3	24	6.7	2	1.3	2.7	257	-				0890539001025
 Pepperoni et fromages	221	10.3	29.4	6.6	1.5		2.9	493	-				0622805151253
 Pepperoni pizza bites	259	8.2	34.1	10.6	3.5		3.5	612	-				0854381000056
-Piller's Hot & Honey Pepperoni	418	21.8	7.3	34.5	5.5	0	14.5	1473	-		55		0069401012975
-Piller's Semi- Dry Cured Pepperoni	200	10	2	17	1		7	45	-		54		0069401003515
+Piller's Hot & Honey Pepperoni	418	21.8	7.3	34.5	5.5	0	14.5	1473	-		55		0069401012975	tranche:1.7
+Piller's Semi- Dry Cured Pepperoni	200	10	2	17	1		7	45	-		54		0069401003515	slice:9
 Pillers Pepperoni Minis	409	22.7	0	36.4	0	0	13.6	1955	-		22		0069401013408
-Pizza Pops Pepperoni And Bacon	279	6.8	31.6	14.2	2.6	1.1	2.6	553	-		190		0069014129527
+Pizza Pops Pepperoni And Bacon	279	6.8	31.6	14.2	2.6	1.1	2.6	553	-		190		0069014129527	pizzas snack:95
 Pizza la Pepperoni	264	11.7	30.1	9.8	2.5	1.2	3.7	632	-		163		0065059028207
-Premium Meats Pepperoni Stixx Jalepeno And Honey	200	26.7	3.3	10	0	0	3.3	1333	-		30		0186921000265
+Premium Meats Pepperoni Stixx Jalepeno And Honey	200	26.7	3.3	10	0	0	3.3	1333	-		30		0186921000265	unit:30
 President's Choice Thin & crispy pepperoni	226	12.1	23.2	10	3.2	2.1	3.7	384	-				0060383175313
-PrimeBites Honey Garlic Pepperoni	367	16.7	6.7	30	6.7	0	10	967	-		30		0698189002412
-Quality Brand Original Pepperoni	300	16	2	28	0	2	10	920	-		50		0055898114445
-Ristorante Mini Pizzas Pepperoni	250	10.9	26.6	10.4	6.8	1.6	4.7	443	-		192		0058336880605
-Roma La pizzeria pepperoni slices	273	16.4	9.1	20			6.4	1200	-		55		0774980023099
-Sahir All Beef Halal Pepperoni Toppings	296	14.8	3.7	25.9	0	0	6.5	963	-		54		0057654005431
-Schneider Pepperoni Stick	370	14.8	3.7	29.6	0	0	11.1	889	-		27		0063100481827
-Sobeys Hot pepperoni Sticks	210	17	0	16	0	0	6	790	-		200		0286361706991
+PrimeBites Honey Garlic Pepperoni	367	16.7	6.7	30	6.7	0	10	967	-		30		0698189002412	stick:10
+Quality Brand Original Pepperoni	300	16	2	28	0	2	10	920	-		50		0055898114445	stick:50
+Ristorante Mini Pizzas Pepperoni	250	10.9	26.6	10.4	6.8	1.6	4.7	443	-		192		0058336880605	mini pizza:24
+Roma La pizzeria pepperoni slices	273	16.4	9.1	20			6.4	1200	-		55		0774980023099	slice:3.7
+Sahir All Beef Halal Pepperoni Toppings	296	14.8	3.7	25.9	0	0	6.5	963	-		54		0057654005431	slice:3
+Schneider Pepperoni Stick	370	14.8	3.7	29.6	0	0	11.1	889	-		27		0063100481827	stick:27
+Sobeys Hot pepperoni Sticks	210	17	0	16	0	0	6	790	-		200		0286361706991	package:200
 Stuffed Crust Pepperoni and Bacon Pizza	259	11.6	25.9	12.5	2.7		4.5	723	-				0628456590229
-Superior Meats Premium Pepperoni Stixx- Hawaiian Heat	267	26.7	3.3	13.3	3.3	0	5	1433	-		30		0186921000302
-The Deli-Shop Pepperoni	236	12.7	3.6	20	0	0	6.4	800	-		55		0059749945806
+Superior Meats Premium Pepperoni Stixx- Hawaiian Heat	267	26.7	3.3	13.3	3.3	0	5	1433	-		30		0186921000302	unit:30
+The Deli-Shop Pepperoni	236	12.7	3.6	20	0	0	6.4	800	-		55		0059749945806	slice:18.3
 Veggie pepperoni	45	7	3	0.5	1	0	0	260	-				48156325
 Western Family Mini Pepperoni Original	500	25	10	40	5	0	15	1500	-		20		0062639374037
 Western Family Pepperoni, Mushroom & Bacon Pizza	227	10.3	24.9	9.7	2.7	1.6	3.8	481	-				0062639363529
-Windmill Meats & Imports Regular Pepperoni	160	20	1.2	8.2	1.2	0	2.4	212	-		85		0628774526061
-Ziggy's Spicy Pepperoni Sticks	367	23.3	3.3	30	0	0	11.7	1700	-		30		0061483017435
-Ziggys’s Ziggy’s European Style Pepperoni	433	30	3.3	33.3	0	0	13.3	1733	-		30		0061483017459
+Windmill Meats & Imports Regular Pepperoni	160	20	1.2	8.2	1.2	0	2.4	212	-		85		0628774526061	stick:85
+Ziggy's Spicy Pepperoni Sticks	367	23.3	3.3	30	0	0	11.7	1700	-		30		0061483017435	stick:30
+Ziggys’s Ziggy’s European Style Pepperoni	433	30	3.3	33.3	0	0	13.3	1733	-		30		0061483017459	stick:30
 Brothers Honey garlic pepperoni	309	18.2	12.7	20	9.1	1.8	8.2	382	-		55		0235705009984
 Brothers Pepperoni	309	18.2	5.5	23.6	0	0	9.1	836	-		55		0775265111142
-Great Canadian Meat Pepperoni poppers Smockey BBQ	500	25	17.9	35.7	14.3	0	10.7	1500	-		28		0825382201124
-Noah Martin’s Country Store Hot pepperoni stick	440	26	4	36	2	0	12	1620	-		50		0840545025027
+Great Canadian Meat Pepperoni poppers Smockey BBQ	500	25	17.9	35.7	14.3	0	10.7	1500	-		28		0825382201124	piece:7
+Noah Martin’s Country Store Hot pepperoni stick	440	26	4	36	2	0	12	1620	-		50		0840545025027	stick:50
 Old Country Sausages Beef Pepperoni	300	37.8	0	16.2			5.4	1124	-		37		0250022007734
 Solmaz Pepperoni, 10 slices	160	18	4	7	0		3	416	-		50		0628451533771
 Western Family Pepperoni - Pizza Toppers	291	18.2	1.8	23.6	1.8	0	8.2	873	-		55		0062639377946
-AD Snacks Hot Pepperoni Sticks	406	28.1	6.2	28.1	0	0	9.4	1938	-		32		0068582000207
-Adventure Bites Chicken Pepperoni Heat Wave	316	21.1	10.5	18.4	10.5	0		1211	-		19		0664792354644
+AD Snacks Hot Pepperoni Sticks	406	28.1	6.2	28.1	0	0	9.4	1938	-		32		0068582000207	pepperoni:32
+Adventure Bites Chicken Pepperoni Heat Wave	316	21.1	10.5	18.4	10.5	0		1211	-		19		0664792354644	sausage:19
 Alimentation Dynamic Cooked Italian Pepperoni Sausages	220	14	5	16	0	0	6	630	-				0628519388822
 Artisan Okanagan Charcuterie Dill Pickle Pepperoni	225	15	5	15	0	0	5	750	-		20		0628120206883
 Asda Spicy Pepperoni	369	28	2.2	27	0.5	0.8	9.7	1888	-				5063717059612
 Beaverlodge Butcher Shop Cajun Pepperoni	164	18.2	1.8	8.2	1.8	0	2.7	527	-		55		0000134010227
 Beaverlodge Butcher Shop Jalapeno Cheddar Pepperoni	164	18.2	1.8	9.1	1.8	0	4.5	582	-		55		0000136010485
-Best Buy Pepperoni Snacks	272	9.9	27.2	14.8	2.5	2.5	5.6	469	-		81		0055742568325
+Best Buy Pepperoni Snacks	272	9.9	27.2	14.8	2.5	2.5	5.6	469	-		81		0055742568325	piece:13.5
 Borderland Bison Pepperoni Stick	240	20	0	18	0	0	8		-		50		0628942402678
-Brothers Meat Brothers Mild Pepperoni	309	18.2	5.5	23.6	0	0	9.1	836	-		55		0235681405817
-Brothers Mild Pepperoni	309	18.2	5.5	23.6	0	0	9.1	836	-		55		0235681807260
-Butchers Board Italian Pork Sausage And Rustic Pepperoni	223	5.6	29.9	9.6	2.5	3	3	467	-		197		0871459008318
-Butterball Pepperoni De Dindon	145	16.4	5.5	7.3	0	0	1.8	582	-		55		0499005875476
-Butterball Turkey Pepperoni Fully Cooked	145	16.4	5.5	7.3			1.8	291	-		55		0065822412202
-Centsibles Sliced Pepperoni	243	8.6	5.7	20	0	0	7.1		-		70		0057316218377
-Compliments European-Style Pepperoni	400	24	8	32	4	0	10	1760	-		25		0055742573138
-Compliments Stone-Baked Flatbread Duo Pepperoni	232	12.3	27.7	8.4	0.6	1.9	3.9	497	-		155		0055742576207
-Cosmo's Smoked Meats Hot Pepperoni	467	26.7	3.3	36.7			13.3	1633	-		30		0840545020084
-Crave Cripsy Roll ups Cheese Spicy Pepperoni	300	10	27.8	15.6	2.2	0	5	533	-		90		0057000013608
-Darcy’s Meat Market Spicy Pepperoni	292	14.6	3.8	24.6	2.3	0.8	8.5	669	-		130		0200931007561
-Define Frozen Pepperoni Pizza	178	5.5	27	4.9	1.8	2.5	2.1	847	-		163		0706384455343
+Brothers Meat Brothers Mild Pepperoni	309	18.2	5.5	23.6	0	0	9.1	836	-		55		0235681405817	cm piece:6.9
+Brothers Mild Pepperoni	309	18.2	5.5	23.6	0	0	9.1	836	-		55		0235681807260	cm piece:6.9
+Butchers Board Italian Pork Sausage And Rustic Pepperoni	223	5.6	29.9	9.6	2.5	3	3	467	-		197		0871459008318	pizza:394
+Butterball Pepperoni De Dindon	145	16.4	5.5	7.3	0	0	1.8	582	-		55		0499005875476	slice:2.5
+Butterball Turkey Pepperoni Fully Cooked	145	16.4	5.5	7.3			1.8	291	-		55		0065822412202	slice:2.5
+Centsibles Sliced Pepperoni	243	8.6	5.7	20	0	0	7.1		-		70		0057316218377	tranche:35
+Compliments European-Style Pepperoni	400	24	8	32	4	0	10	1760	-		25		0055742573138	stick:25
+Compliments Stone-Baked Flatbread Duo Pepperoni	232	12.3	27.7	8.4	0.6	1.9	3.9	497	-		155		0055742576207	flatbread:310
+Cosmo's Smoked Meats Hot Pepperoni	467	26.7	3.3	36.7			13.3	1633	-		30		0840545020084	stick:30
+Crave Cripsy Roll ups Cheese Spicy Pepperoni	300	10	27.8	15.6	2.2	0	5	533	-		90		0057000013608	roll:45
+Darcy’s Meat Market Spicy Pepperoni	292	14.6	3.8	24.6	2.3	0.8	8.5	669	-		130		0200931007561	piece:65
+Define Frozen Pepperoni Pizza	178	5.5	27	4.9	1.8	2.5	2.1	847	-		163		0706384455343	pizza:652
 Dill pickle Rodeo Foods Pepperoni Sticks	389	30.6	8.3	25	5.6				-		36		0627987246032
-Divina Pepperoncini	17	0.7	3.3	0	0	0	0	667	-		30		0631723220804
-Drake Meats Naturally Smoked Pepperoni	244	17.8	2.2	17.8			6.7	911	-		45		0771327102042
-Europa Deli Jalapeno Cheddar Pepperoni	231	30.8	7.7	7.7	1.5	1.5	2.3	3062	-		65		0202523710293
+Divina Pepperoncini	17	0.7	3.3	0	0	0	0	667	-		30		0631723220804	pepper:10
+Drake Meats Naturally Smoked Pepperoni	244	17.8	2.2	17.8			6.7	911	-		45		0771327102042	stick:45
+Europa Deli Jalapeno Cheddar Pepperoni	231	30.8	7.7	7.7	1.5	1.5	2.3	3062	-		65		0202523710293	stick:65
 Fantino & Mondello Dry sausage Pepperoni	450	21	5	38	0	1	15	1700	-		100		0629002072213
-Farm Boy Pepperoni Pinsa	229	11.4	25.7	9	1.4	1	4.3	529	-		210		0808912033150
-Farm Boy Pizza Pepperoni Slices	482	21.4	0	42.9		0	17.9	1625	-		56		0293563005142
+Farm Boy Pepperoni Pinsa	229	11.4	25.7	9	1.4	1	4.3	529	-		210		0808912033150	pinsa:420
+Farm Boy Pizza Pepperoni Slices	482	21.4	0	42.9		0	17.9	1625	-		56		0293563005142	sl ice:2
 Fiedler's Fiedlerette Pepperoni Snack	500	24	3	43	1	1	15	1980	-				0077385602194
-Foodland Flatbread Sweet Stringer Hot Honey Cup & Pepperoni	259	12.2	29.3	11.5	7.8	0.7	4.8	715	-		270		0242143907000
+Foodland Flatbread Sweet Stringer Hot Honey Cup & Pepperoni	259	12.2	29.3	11.5	7.8	0.7	4.8	715	-		270		0242143907000	unit:270
 Founders And Farmers Pepperoni	220	13	5	17	0	1	6	1140	-		100		0685666004397
-Freybe Pepperoni Snackers Sweet Heat	462	23.1	11.5	38.5	3.8	0	13.5	1423	-		26		0064359792115
-Freybe Pepperoni Sticks	280	20	4	18	0	0	4	880	-		25		0064559788606
+Freybe Pepperoni Snackers Sweet Heat	462	23.1	11.5	38.5	3.8	0	13.5	1423	-		26		0064359792115	stick:13
+Freybe Pepperoni Sticks	280	20	4	18	0	0	4	880	-		25		0064559788606	stick:25
 Freybe Pepperoni smackers Chili Lime	462	23.1	7.7	38.5	3.8	0	13.5	146	-		26		0064359791910
-Gold Label Pepperoni Snack Stick	400	20	4	32	4	0	12	1360	-		25		0180509452781
-Great Canadian Meat Mild Pepperoni	275	12.5	0	25					-		40		0825382100526
+Gold Label Pepperoni Snack Stick	400	20	4	32	4	0	12	1360	-		25		0180509452781	stick:25
+Great Canadian Meat Mild Pepperoni	275	12.5	0	25					-		40		0825382100526	stick:40
 Great Canadian Meat Monterey Jack Jalapeño And Pepperoni	338	22.5	1.2	26.2					-		80		0825382253048
-Great Canadian Meat Smokey Pepperoni Stick	511	24.4	22.2	35.6	20	0	6.7	1500	-		45		0825382106313
-Grimes Jalapeno And Cheddar Pepperoni Bites	300	15	5	23.3	1.7	1.7	10	1	-		60		0055898114711
-Grimm's Original pepperoni gluten free	300	18	4	24		2	9	920	-		50		0055898152560
-Grimms Pepperoni Bites	300	15	5	23.3	1.7	1.7	10	883	-		60		0055898114841
-Grimms Pepperoni Bites Jalapeno & Cheddar	300	15	5	23.3	1.7	1.7	10	883	-		60		0055898172766
-Grimm’s Pepperoni bites, jalapeño, and cheddar	300	15	5	23.3	1.7	1.7	10	883	-		60		0055898172636
-Grimm’s Pizza Pepperoni	220	14	2	16	0	0	6	920	-		50		0055898166727
-Hamel's Meats Dill Pickle Pepperoni	361	30.6	5.6	25			9.7	1583	-		36		0205311000002
-Heidelberg Hot Pepperoni	467	26.7	3.3	36.7	0	0	13.3	1633	-		30		0040545030120
-Holy Napoli Hot Honey & Pepperoni	215	8.8	30.4	6.6	4.4	1.7	2.8	448	-		181		0673334100045
+Great Canadian Meat Smokey Pepperoni Stick	511	24.4	22.2	35.6	20	0	6.7	1500	-		45		0825382106313	stick:45
+Grimes Jalapeno And Cheddar Pepperoni Bites	300	15	5	23.3	1.7	1.7	10	1	-		60		0055898114711	stick:15
+Grimm's Original pepperoni gluten free	300	18	4	24		2	9	920	-		50		0055898152560	stick:50
+Grimms Pepperoni Bites	300	15	5	23.3	1.7	1.7	10	883	-		60		0055898114841	stick:15
+Grimms Pepperoni Bites Jalapeno & Cheddar	300	15	5	23.3	1.7	1.7	10	883	-		60		0055898172766	stick:15
+Grimm’s Pepperoni bites, jalapeño, and cheddar	300	15	5	23.3	1.7	1.7	10	883	-		60		0055898172636	stick:15
+Grimm’s Pizza Pepperoni	220	14	2	16	0	0	6	920	-		50		0055898166727	slice:10
+Hamel's Meats Dill Pickle Pepperoni	361	30.6	5.6	25			9.7	1583	-		36		0205311000002	piece:18
+Heidelberg Hot Pepperoni	467	26.7	3.3	36.7	0	0	13.3	1633	-		30		0040545030120	stick:15
+Holy Napoli Hot Honey & Pepperoni	215	8.8	30.4	6.6	4.4	1.7	2.8	448	-		181		0673334100045	pizza:362
 Hungarian Hot & Spicy Hot Spicy Pepperoni Stick	140	22	2	4				840	-		50		0990312114822
 Irresistible Pepperoni And Bacon Pizza	246	10.6	30.4	9.2	1.9	1.9	3.4	415	-		207		0059072054848
-Irresistible Pepperoni Sticks Honey Garlic	400	20	4	32	4	0	12	1360	-		25		0059072051793
+Irresistible Pepperoni Sticks Honey Garlic	400	20	4	32	4	0	12	1360	-		25		0059072051793	stick:25
 Irrésistible Pepperoni Sticks - turkey	240	16	0	18	0	0	1.2	720	-		25		0059072051786
-Le Grek Pepperoni Pizza Pepperoni Pizza	238	10.7	29.5	8.2	1.6	1.6	3.3	541	-		122		0809707032419
+Le Grek Pepperoni Pizza Pepperoni Pizza	238	10.7	29.5	8.2	1.6	1.6	3.3	541	-		122		0809707032419	pizza:730.5
 Legends Haul Pepperoni Pizza	222	10.2	28.7	9.3	1.9	1.9	3.2	444	-		108		0875127000086
-Longos Pepperoni Slices	333	20.4	1.9	27.8			9.3	759	-		54		0772468042761
-M&M Food Market Mild Pepperoni Sticks	467	26.7	3.3	36.7	0	0	13.3	1633	-		30		0661815022092
+Longos Pepperoni Slices	333	20.4	1.9	27.8			9.3	759	-		54		0772468042761	slice:3
+M&M Food Market Mild Pepperoni Sticks	467	26.7	3.3	36.7	0	0	13.3	1633	-		30		0661815022092	stick:15
 M&M Mild Pepperoni Meat Stick	467	26.7	3.3	36.7					-		30		0661815022597
-McSWEENEY'S Hot Pepperoni & Cheddar Cheese Sticks	367	20	1.1	30	0	0	14.4	1233	-		90		0778918011356
-McSweeney's Spicy Dill Pickle Pepperoni	375	15	2.5	35			11.2	1225	-		40		0778918258898
+McSWEENEY'S Hot Pepperoni & Cheddar Cheese Sticks	367	20	1.1	30	0	0	14.4	1233	-		90		0778918011356	package:90
+McSweeney's Spicy Dill Pickle Pepperoni	375	15	2.5	35			11.2	1225	-		40		0778918258898	stick:40
 Meridian Farm Market Pepperoni Pizza	240	10.9	24.8	10.1	0.8	0.8	4.7	612	-		129		0628942362408
-Metro Pepperoni Slices	267	16.7	6.7	16.7	0	0	6.7	733	-		30		0260501902696
-Metro Sliced Pepperoni	267	16.7	6.7	16.7	0	0	6.7	733	-		30		0260501002648
-Metzger Dill Pickle Pepperonies	458	8.3	8.3	45.8	4.2	0	16.7	708	-		24		0670258001243
+Metro Pepperoni Slices	267	16.7	6.7	16.7	0	0	6.7	733	-		30		0260501902696	slice:2
+Metro Sliced Pepperoni	267	16.7	6.7	16.7	0	0	6.7	733	-		30		0260501002648	tranche:2
+Metzger Dill Pickle Pepperonies	458	8.3	8.3	45.8	4.2	0	16.7	708	-		24		0670258001243	a:1
 Metzger Meats Honey Garlic Premium Pepperoni Stick	360	16	4	28	4	0	10	1080	-		25		0067025800121
-Mikes Mini Pizza Pepperoni Bacon	217	10.9	25.4	8.7	1.4	1.4	3.3	609	-		138		0628456834064
+Mikes Mini Pizza Pepperoni Bacon	217	10.9	25.4	8.7	1.4	1.4	3.3	609	-		138		0628456834064	pizza:138
 Morrisons German Pepperoni	469	17.2	1.3	43.8	0.5	0.4	17.5	1428	-		100		5010525423920
-Mr pretzel Pizza Pepperoni	291	12.1	37.6	9.7	4.2	1.8	3.6	703	-		165		0627987707342
+Mr pretzel Pizza Pepperoni	291	12.1	37.6	9.7	4.2	1.8	3.6	703	-		165		0627987707342	pizza:660
 Nature's Fare Markets Handcrafted Pepperoni	200	18	2	14			4	940	-		50		0200594000008
-Nature’s Finest Handcrafted Beef Pepperoni Sticks	180	20	2	10					-		50		0624446642787
-Nicli Pepperoni Pizza	238	10.5	27	9	0.8	1	3.8	598	-		400		0628942391132
-No Name Pepperoni And Bacon Pizza Busters	240	7	35	8.5	7	2	1.8	330	-		200		0060383112318
-Noah Martin's Pepperoni Minis Mild	433	26.7	3.3	36.7	0	0	13.3	1633	-		30		0840545025515
-Officials Meatless Pepperoni Pizza	220	5.8	34.7	6.9	3.5	3.5	3.5	520	-		173		0836886000182
+Nature’s Finest Handcrafted Beef Pepperoni Sticks	180	20	2	10					-		50		0624446642787	stick:50
+Nicli Pepperoni Pizza	238	10.5	27	9	0.8	1	3.8	598	-		400		0628942391132	pizza:400
+No Name Pepperoni And Bacon Pizza Busters	240	7	35	8.5	7	2	1.8	330	-		200		0060383112318	panzerotti:100
+Noah Martin's Pepperoni Minis Mild	433	26.7	3.3	36.7	0	0	13.3	1633	-		30		0840545025515	piece:10
+Officials Meatless Pepperoni Pizza	220	5.8	34.7	6.9	3.5	3.5	3.5	520	-		173		0836886000182	pizza:519.5
 One World Foods Pepperoni	220	12	4	16	0	0	5	780	-		50		0628451599913
-Our Finest Pepperoni Pizza	246	12.3	31.3	8.2	3.6	2.1	3.1	595	-		195		0627735278070
-Panzudo New York Style Pepperoni	254	13.8	20.3	13	0.7	0.7	6.5	572	-		138		0628942347788
-Pensais Pepperoni La Bella Famiglia	198	9.4	26.9	6.1	1.4	1.9	2.8	255	-		212		0628448000309
-Phil & Fred Pepperoni bacon pizza	270	12.6	22.6	14.5	0.6	1.3	6.3	629	-		159		00627987
+Our Finest Pepperoni Pizza	246	12.3	31.3	8.2	3.6	2.1	3.1	595	-		195		0627735278070	pizza:390
+Panzudo New York Style Pepperoni	254	13.8	20.3	13	0.7	0.7	6.5	572	-		138		0628942347788	pizza:552
+Pensais Pepperoni La Bella Famiglia	198	9.4	26.9	6.1	1.4	1.9	2.8	255	-		212		0628448000309	pinsa:424
+Phil & Fred Pepperoni bacon pizza	270	12.6	22.6	14.5	0.6	1.3	6.3	629	-		159		00627987	pizza:952.1
 Piano Piano Pepperoni Pizza	264	12.3	31.9	9.2	1.2	1.2	3.7	669	-		163		0628090350012
-Piller's Pepperoni Deli	370	18.5	3.7	31.5	1.9	0	11.1	1130	-		54		0069401011749
-Pillers Pepperoni Snack Cup	462	23.1	3.8	38.5	0	0	15.4	1731	-		26		0069401004918
-Piller’s Jamaican Pepperoni Sticks	480	24	12	36	0	0	14	2240	-		25		01152531
-Piller’s Original Pepperoni Stick	375	21.4	1.8	32.1	1.8	0	14.3	32143	-		56		0694016007674
-Prairie Meats Honey Garlic Pepperoni Sticks	238	19	4.8	15.9	1.6	0	5.6	1127	-		63		0620002611440
+Piller's Pepperoni Deli	370	18.5	3.7	31.5	1.9	0	11.1	1130	-		54		0069401011749	tranche:9
+Pillers Pepperoni Snack Cup	462	23.1	3.8	38.5	0	0	15.4	1731	-		26		0069401004918	stick:13
+Piller’s Jamaican Pepperoni Sticks	480	24	12	36	0	0	14	2240	-		25		01152531	stick:25
+Piller’s Original Pepperoni Stick	375	21.4	1.8	32.1	1.8	0	14.3	32143	-		56		0694016007674	saucisse:28
+Prairie Meats Honey Garlic Pepperoni Sticks	238	19	4.8	15.9	1.6	0	5.6	1127	-		63		0620002611440	stick:63
 Premier Deli Pepperoni Pizza Topping	300	25	1.4	22	0.5		8.8		-		100		5052514021823
 President's Choice Wood Fired Pepperoni Pizza Rippled Potato Chips	500	10	54	28	2	4	3	440	-		50		0060383108250
-Presidents Choice Pinsa - Pepperoni	253	10.3	33	9	2.1	1.7	2.6	712	-		233		0060383068455
-Primal Pie Handcrafted Pizza Pepperoni, Bacon, And Mushroom Pizza	228	9.2	13.6	14	2	0.8	7.2	524	-		250		0628011609335
-Primal Pie Pepperoni Pizza	236	11.5	21.8	11.5	1.2	1.2	5.5	533	-		165		0628011609052
-Red Barn Honey Garlic Turkey Pepperoni	139	16.7	5.6	4.2	0	0	0	889	-		36		0847444000278
+Presidents Choice Pinsa - Pepperoni	253	10.3	33	9	2.1	1.7	2.6	712	-		233		0060383068455	flatbread:310.7
+Primal Pie Handcrafted Pizza Pepperoni, Bacon, And Mushroom Pizza	228	9.2	13.6	14	2	0.8	7.2	524	-		250		0628011609335	slice:125
+Primal Pie Pepperoni Pizza	236	11.5	21.8	11.5	1.2	1.2	5.5	533	-		165		0628011609052	slice:82.5
+Red Barn Honey Garlic Turkey Pepperoni	139	16.7	5.6	4.2	0	0	0	889	-		36		0847444000278	stick:36
 Red Barn Regular Pepperoni	250	16.7	0	19.4	0	0	6.9	806	-		36		0847444000247
 Reddymade Pepperoni Cheese Bites	400	20	30	22.5	5		7.5	950	-		20		0675786000645
-Ricardo Pepperoni Bacon Pizza	243	10.3	31.9	8.6	3.2	1.1	2.7	616	-		185		0833951001471
-Roma Carrots Pepperoni New York Style	255	16.4	1.8	20	0	0	8.2	1200	-		55		0774980009383
-Roma Pepperoni La Pizzeria Doux / Mild	200	14.5	5.5	14.5	0	0	4.5	1036	-		55		0774980023129
-Rustica Cheese Stuffed Pepperoni Bacon Pizza	252	16.2	23	10.8	1.8	1.4	5.9	518	-		222		0837464001300
-Safeway Flatbread Pepperoni	259	13.2	28.4	10.7	3.3	1.2	4.5	638	-		243		0242225907003
-Safeway Flatbread Pepperoni Pizza	255	13	28.5	11	3	1	4.5	640	-		200		0214889907002
-Safeway Pepperoni Cheese Bread Stick	290	12.3	24.6	15.9	2.2	0.7	6.5	717	-		138		0236503717965
-Safeway Snack Pack Honey Garlic Pepperoni And Cheese	340	18.7	4.7	26.7	3.3	0	13.3	820	-		150		0234015804999
-Safeway Spicy Smoked Pepperoni Sticks	433	23.3	10	33.3	3.3	0	13.3	1467	-		30		0215535814712
-Save-on-foods Pepperoni Sticks	224	20.9	1.5	14.9	1.5	1.5	6	925	-		67		0290469703219
-Situ's Kitchen Veggie Pepperoni Calzone	198	6.2	25	7.3	2.1	4.2	4.2	500	-		96		0627987309614
-Smoke House Naturals Pepperoni Original	312	18.8	3.1	25	3.1	0	7.8	969	-		32		0180509331628
-Smokehouse Naturals Hot and Spicy Pepperoni	312	18.8	3.1	25	3.1		7.8		-		32		0180509333165
-Sobeys 14 Inch Pepperoni Pizza	235	12.4	27.6	8.2	2.9	1.8	4.7	635	-		170		0229303212990
-Sobeys Pepperoni Flatbread	282	13.7	27.4	13.7	3.4	0.9	6	786	-		117		0212990706996
-Soleterra d'Italia Salami Pepperoni	421	26.3	2.6	34.2			13.2	1711	-		38		0685799920557
-Spenst Bros Double Pepperoni Pizza	268	11.3	24.4	14.1	1.4	1.4	6.1	568	-		213		0686492000003
-Stone bake Sourdough Pepperoni And Honey	304	15.6	29.6	13.1	4.4	2.4		586	-		153		4069365682159
+Ricardo Pepperoni Bacon Pizza	243	10.3	31.9	8.6	3.2	1.1	2.7	616	-		185		0833951001471	pizza:740
+Roma Carrots Pepperoni New York Style	255	16.4	1.8	20	0	0	8.2	1200	-		55		0774980009383	slice:1.8
+Roma Pepperoni La Pizzeria Doux / Mild	200	14.5	5.5	14.5	0	0	4.5	1036	-		55		0774980023129	slice:3.9
+Rustica Cheese Stuffed Pepperoni Bacon Pizza	252	16.2	23	10.8	1.8	1.4	5.9	518	-		222		0837464001300	pizza:666.7
+Safeway Flatbread Pepperoni	259	13.2	28.4	10.7	3.3	1.2	4.5	638	-		243		0242225907003	flatbread:243
+Safeway Flatbread Pepperoni Pizza	255	13	28.5	11	3	1	4.5	640	-		200		0214889907002	unit:200
+Safeway Pepperoni Cheese Bread Stick	290	12.3	24.6	15.9	2.2	0.7	6.5	717	-		138		0236503717965	unit:138
+Safeway Snack Pack Honey Garlic Pepperoni And Cheese	340	18.7	4.7	26.7	3.3	0	13.3	820	-		150		0234015804999	emballage:150
+Safeway Spicy Smoked Pepperoni Sticks	433	23.3	10	33.3	3.3	0	13.3	1467	-		30		0215535814712	stick:15
+Save-on-foods Pepperoni Sticks	224	20.9	1.5	14.9	1.5	1.5	6	925	-		67		0290469703219	piece:33.5
+Situ's Kitchen Veggie Pepperoni Calzone	198	6.2	25	7.3	2.1	4.2	4.2	500	-		96		0627987309614	calzone:96
+Smoke House Naturals Pepperoni Original	312	18.8	3.1	25	3.1	0	7.8	969	-		32		0180509331628	stick:32
+Smokehouse Naturals Hot and Spicy Pepperoni	312	18.8	3.1	25	3.1		7.8		-		32		0180509333165	stick:32
+Sobeys 14 Inch Pepperoni Pizza	235	12.4	27.6	8.2	2.9	1.8	4.7	635	-		170		0229303212990	pizza:680
+Sobeys Pepperoni Flatbread	282	13.7	27.4	13.7	3.4	0.9	6	786	-		117		0212990706996	unit:234
+Soleterra d'Italia Salami Pepperoni	421	26.3	2.6	34.2			13.2	1711	-		38		0685799920557	stick:38
+Spenst Bros Double Pepperoni Pizza	268	11.3	24.4	14.1	1.4	1.4	6.1	568	-		213		0686492000003	pizza:639.6
+Stone bake Sourdough Pepperoni And Honey	304	15.6	29.6	13.1	4.4	2.4		586	-		153		4069365682159	pizza:306
 Summerhill Market Pepperoni Pizza	172	7.4	22.5	5.6	0.4	0.9	2.2	235	-		490		0056647000125
-Superior Meats Pepperoni Sticks	343	11.4	2.9	31.4		0	11.4	457	-		35		0186921000029
-Sélection Pepperoni	236	16.4	5.5	16.4	0	1.8	5.5	927	-		55		0059740936322
+Superior Meats Pepperoni Sticks	343	11.4	2.9	31.4		0	11.4	457	-		35		0186921000029	piece:17.5
+Sélection Pepperoni	236	16.4	5.5	16.4	0	1.8	5.5	927	-		55		0059740936322	slice:3.9
 Tesco Pepperoni Tomato Sauce	100	4.1	7.4	6.6	4.7	1.3	2.6	283	-		100		5059697717628
 The Brick house smokery Pepperoni Stick	170	23	5	6					-		100		0628069450101
 The Brickhouse Smokery Jalapeno Cheese Pepperoni	170	23	5	6	0	0	3	1010	-		100		0628069450149
-Tops Freezer Pepperoni And Bacon Pizza	233	9.9	23.8	11.4	2	1	5	361	-		202		0703674071498
+Tops Freezer Pepperoni And Bacon Pizza	233	9.9	23.8	11.4	2	1	5	361	-		202		0703674071498	pizza:1010
 Tumblers Pepperoni Mushroom Bacon Pizza	250	13.3	26.7	9.2	1.7	0.8	3.8		-		120		0741365810292
 Vabella Hot Pepperoni Sticks	125	20	1.2	3.8	1.2	0	1.2	975	-		80		0203706010537
 Vallbellas Hot Pepperoni Sticks	125	20	1.2	3.8	1.2	0		975	-		80		0200814003307
-Venetian Pepperoni cups	333	20	0	26.7	0	0	10	1200	-		30		0067232011945
-Vernon Sausage Honey Garlic Pepperoni	229	18.8	4.2	14.6			5.2	604	-		48		0628120200072
+Venetian Pepperoni cups	333	20	0	26.7	0	0	10	1200	-		30		0067232011945	slice:3
+Vernon Sausage Honey Garlic Pepperoni	229	18.8	4.2	14.6			5.2	604	-		48		0628120200072	stick:48
 Wagener's Mini Pepperoni Hot	429	11.4	0	40	0	0	14.3	771	-		35		0628176734170
-Wally Parc Pepperoni Sticks	500	30	0	40	0	0	15	1800	-		30		0840545030236
-Western Family Pepperoni Flatbread	250	12.8	28.9	9.4	2.2	1.7	3.9	472	-		180		0062639374976
-Winters Turkeys Turkey Honey Garlic Pepperoni Sticks	132	25	1.3	3.3	1.3	0	0.7	763	-		76		0628011733023
-Ziggy Bâtonnet De Pepperoni De Dinde	200	20	3.3	10	0	0	3.3	1067	-		30		0061483017442
+Wally Parc Pepperoni Sticks	500	30	0	40	0	0	15	1800	-		30		0840545030236	stick:15
+Western Family Pepperoni Flatbread	250	12.8	28.9	9.4	2.2	1.7	3.9	472	-		180		0062639374976	flatbread:360
+Winters Turkeys Turkey Honey Garlic Pepperoni Sticks	132	25	1.3	3.3	1.3	0	0.7	763	-		76		0628011733023	piece:76
+Ziggy Bâtonnet De Pepperoni De Dinde	200	20	3.3	10	0	0	3.3	1067	-		30		0061483017442	stick:30
 Ziggy's Original Pepperoni Sticks	367	20	3.3	30	0	0	10	1500	-		30		0061483017428
-À Mano Pepperoni Pizza	186	7.8	16.8	10.2	0.6	1.2	3.6	575	-		167		0859116001612
+À Mano Pepperoni Pizza	186	7.8	16.8	10.2	0.6	1.2	3.6	575	-		167		0859116001612	pizza:501.5
 Amerigo au pepperonie	273	12.7	7.3	21.8	0	0	7.3	1055	-				0057730030227
 Bouchees de pizza au pepperoni	239	7	26.8	11.3	2.8	1.4	2.8	521	-				0060249018327
 Brant foods Pepperoni	240	15	0	17	0	1	0	800	-				0200646603362

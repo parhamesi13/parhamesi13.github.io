@@ -19,7 +19,7 @@ Kaoka Chocolat noir 80% - Équateur	577	11.2	27	44	21	14.2	27	4	3		10		347773000
 Le Moulin du Pivert Sablés équilibre chocolat	501	6.2	62	24.5	20.7	3.7	4.5	137	4	500 503	25		3268350120046
 Ethiquable Chocolat lait commerce équitable	592	9.4	36	44	33	7.9	27	60	3				3760091726414
 Commenz Equilibrio Bem-Estar Cereais e Sementes	38	2.4	6.1	0.1	5.4	1.5	0	80	-		160		5601312517849
-Equate High Protein Nutrition Shake Caramel	49	9.2	1.5	0.8	0.3	0.6	0.2	71	-		325	1	0627735280400
+Equate High Protein Nutrition Shake Caramel	49	9.2	1.5	0.8	0.3	0.6	0.2	71	-		325	1	0627735280400	bottle:325
 Equate I’m plant based protein powder	375	52.5	27.5	8.8	0	7.5	2.5	1550	4	341 407 414 415 466 471 641 955 968	40		0194346288281
 Equate Protein Whey Smooth Vanilla	387	77.4	9.7	4.8	6.5	0	1.6	419	4	322 407 950 955	31		0194346218462
 Pure Arctic Oil eqology	830	0	0	92			14.1				10	1	1000115700109
@@ -32,10 +32,10 @@ Equador Noir extra 99%	598	15	13	50	1.1	18	31	4	3				3564706606043
 Continente Equilíbrio Chocolate e Cacau Mini Bolachas	415	7.2	60.3	16.9	0.7	12	2.9	268	4	500 503 965	40		5601312100546
 Bio Soleil Madeleine Equilibre	371	6.6	41.2	19.8	19.8	0.6	2.5	264	4	392			3423720002777
 Kaoka Cacao maigre en poudre bio équitable	335	25	19	11	1	30	7	19	1				3477730009011
-Equate Whey Protein Rich Chocolate	362	78.9	6.6	1.6	1.6	1.6	1.6	411	4	322 407 950 955	30		0194346218479
-Equate Collagen Peptides Unflavored Powder	350	90	0	0				650	4		20		0194346254941
-Equate Meal Replacement Shake	58	3.1	7.4	1.8	5.8	1.5	0.3	71	4	322 339 340 341 343 407 466 950 955	325	1	0078742456140
-Equal Exchange Organic Dark Chocolate	633	10	30	55	10	12.5	32.5	0	3		30		0745998990215
+Equate Whey Protein Rich Chocolate	362	78.9	6.6	1.6	1.6	1.6	1.6	411	4	322 407 950 955	30		0194346218479	scoop:30.4
+Equate Collagen Peptides Unflavored Powder	350	90	0	0				650	4		20		0194346254941	tbsp:5
+Equate Meal Replacement Shake	58	3.1	7.4	1.8	5.8	1.5	0.3	71	4	322 339 340 341 343 407 466 950 955	325	1	0078742456140	bottle:325
+Equal Exchange Organic Dark Chocolate	633	10	30	55	10	12.5	32.5	0	3		30		0745998990215	piece:3.3
 Continente Equilibrio	38	4.3	4.9	0	4.9		0	56	-		125		5601312518877
 Equifruit Fairtrade organic bananas, #94237	90	1.1	19.7	0.2	15.6	2.7	0	2	1				0802313000025
 Beyond The Equator 5 Seed Butter Unsweetened	628	25	15.6	53.1	3.1	2	6.2	147	3		32		0850001653039
@@ -47,82 +47,82 @@ Equinox Kombucha	18	0	3.5	0	3.4		0	0	-				5060452360447
 Equinox Organic White Peace And Strawberry Kombucha	19	0	3.4	0	3.4			0	-				5060452360874
 Equador Mousse au chocolat noir sur croustillant au praliné	386	7.5	33	24	29	4.2	10	120	4	322 500	90		3564706640788
 Equal Exchange Organic Mint Crunch Dark Chocolate Bar	567	6.7	50	40	36.7	10	23.3	0	3		30		0745998990161
-Equate Chocolate Nutritional Shake	76	4.2	6.8	3.8	1.7	1.7	0.4	89	4	322 332 340 341 343 407 511 950 955	237		0681131386739
-Equal Exchange Organic nonfat milk	412	11.8	76.5	0	64.7	5.9	0	353	4	410 412	17		0745998902027
+Equate Chocolate Nutritional Shake	76	4.2	6.8	3.8	1.7	1.7	0.4	89	4	322 332 340 341 343 407 511 950 955	237		0681131386739	bottle:237
+Equal Exchange Organic nonfat milk	412	11.8	76.5	0	64.7	5.9	0	353	4	410 412	17		0745998902027	tbsp:8.5
 Equate - Walmart brand Multivitamin for men - One daily	1	0	0	0	0	0	0	0	4	160d 200 307 414 428 461 554 572	100		0681131928403
 Equate Daily fiber	375	0	100	0	66.7	3	0	42	4	330 951	24		0681131699921
 Equinox Organic Ginger Kombucha	13	0.1	3.1	0.1	3		0.1	0	4				5060452360430
-Equal Exchange Almonds & sea salt organic dark chocolate	586	10.3	48.3	37.9	37.9	10.3	17.2	155	3		29		0745998990642
+Equal Exchange Almonds & sea salt organic dark chocolate	586	10.3	48.3	37.9	37.9	10.3	17.2	155	3		29		0745998990642	piece:4.1
 Equip Prime Protein Strawberry	423	76.9	0	7.7	0	0	0	1635	4	960			0850020087075
-Equal exchange chocolates, dark chocolate caramel crunch with sea salt	568	5.4	56.8	35.1	46	5.4	21.6	162	3		37		0745998903093
-Equal exchange, chocolate chips, bittersweet	600	6.7	46.7	40	33.3	6.7	26.7	0	3		15		0745998903024
-Equal Exchanfe Dark Hot Chocolate, Organic	375	10	75	6.2	55	12.5	3.8	0	-		40		0745998990000
+Equal exchange chocolates, dark chocolate caramel crunch with sea salt	568	5.4	56.8	35.1	46	5.4	21.6	162	3		37		0745998903093	piece:4.1
+Equal exchange, chocolate chips, bittersweet	600	6.7	46.7	40	33.3	6.7	26.7	0	3		15		0745998903024	chip:0.4
+Equal Exchanfe Dark Hot Chocolate, Organic	375	10	75	6.2	55	12.5	3.8	0	-		40		0745998990000	tbsp:10
 Continente Equilíbrio Skyr Aroma Banana	49	7.1	3.9	0.4	3.9			39	-		160		5601312513544
 Eqolog Pure Arctic Oil	830	0	0	92					-		10	1	1000115700119
-Equate Nutrition Powder (Vanilla)	421	14	57.9	14	21.1	3.5	2.6	35	-		57		0194346389384
-Equinox Sicilian Lemon Kombucha	15	0	3.1	0	2.7			0	-		330	1	5060452361017
+Equate Nutrition Powder (Vanilla)	421	14	57.9	14	21.1	3.5	2.6	35	-		57		0194346389384	cup:114
+Equinox Sicilian Lemon Kombucha	15	0	3.1	0	2.7			0	-		330	1	5060452361017	can:330
 Equinox Organic kombucha	17	0	3.1	0	3		0	0	4			1	5060452360010
-Equinox Organic Blood Orange Kombucha	18	0	3.6	0	3.1		0	0	3		250	1	5060452360829
-Equal Exchange Organic Dark Chocolate 80% Cacao Panama Extra Dark	600	10	36.7	50	20	13.3	30	0	3		30		0745998990185
-Equal Exchange Semi-Sweet Chocolate Chips	600	6.7	53.3	40	46.7	6.7	23.3	0	3		15		0745998903345
+Equinox Organic Blood Orange Kombucha	18	0	3.6	0	3.1		0	0	3		250	1	5060452360829	can:250
+Equal Exchange Organic Dark Chocolate 80% Cacao Panama Extra Dark	600	10	36.7	50	20	13.3	30	0	3		30		0745998990185	piece:3.3
+Equal Exchange Semi-Sweet Chocolate Chips	600	6.7	53.3	40	46.7	6.7	23.3	0	3		15		0745998903345	chip:0.4
 Equate Multivitamins gummies	10	0	2	0	1.3	0	0	0	4	330 331 440 903			0681131284936
-Equal Exchange Dark Chocolate Caramel Crunch Bar	533	3.3	60	33.3	50	6.7	20	150	3		30		0745998990192
+Equal Exchange Dark Chocolate Caramel Crunch Bar	533	3.3	60	33.3	50	6.7	20	150	3		30		0745998990192	piece:3.3
 Continente Equilíbrio Bran sticks	333	13	47	3.9	22	29	0.7	280	3		30		5601312108771
 Equal Exchange Organic Baking Cocoa	400	20	60	10	0	40	0	0	1		5		0745998901013
 Walmart Equate Performance Protein Shake	49	9.2	1.5	0.9	0.3	0.9	0.3	86	4	340 341 343 407 452 466 471 950 955	325	1	0681131015806
 Equal Exchange Classic Milk Chocolate Bar	600	6.7	46.7	40	43.3	3.3	26.7	83	3		30		0745998990154
-Equal Exchange Organic Extra Virgin Olive Oil	800	0	0	93.3	0	0	13.3	0	2		15	1	0745998204114
+Equal Exchange Organic Extra Virgin Olive Oil	800	0	0	93.3	0	0	13.3	0	2		15	1	0745998204114	tbsp:15
 Equal Exchange Organic Roasted Salted Cashews	571	14.3	32.1	46.4	3.6	3.6	8.9	500	3		28		0745998206279
-Equate Natural Psyllium Husk	388	0	94.8	0	0	51.7		86	4	330 951	12		0681131053990
-Equate Smooth Vanilla Whey Protein Supplement	340	60	10	5			2	270	4	407 466 950	50		0681131082235
+Equate Natural Psyllium Husk	388	0	94.8	0	0	51.7		86	4	330 951	12		0681131053990	rounded tsp:5.8
+Equate Smooth Vanilla Whey Protein Supplement	340	60	10	5			2	270	4	407 466 950	50		0681131082235	scoop:25
 Equip Foods Prime Protein, Chocolate	401	66.9	20.1	1.7	13.4	3.3	0	502	4		30		0850020087419
 Equip Prime protein	397	79.4	11.9	4	7.9	0	4	575	4		25		0850020087037
-Equate Nutritional Shake [Original] Strawberry	93	3.8	13.5	2.5	6.3	0	0.4	97	4	322 331 343 407 450 950 955	237	1	0681131062718
-Equate High Performance Protein Shake	52	9.2	0.9	1.2	0.3	0.3	0.3	71			325	1	0681131015783
+Equate Nutritional Shake [Original] Strawberry	93	3.8	13.5	2.5	6.3	0	0.4	97	4	322 331 343 407 450 950 955	237	1	0681131062718	bottle:237
+Equate High Performance Protein Shake	52	9.2	0.9	1.2	0.3	0.3	0.3	71			325	1	0681131015783	shake:325
 Equate Protein Shake Vanilla	48	8.4	0.8	1.1	0.3	0.3	0.1	65	4	340 407 452 466 950 955	355	1	0194346218554
 Equate Protein Shake Vanilla Artificially Flavored	49	9.2	0.9	1.2	0.3	0.3	0.3	71	4	304 340 341 343 452 466 950 955	325		0681131249447
-Equal Exchange Total Eclipse Dark Chocolate Bar	633	10	26.7	56.7	6.7	13.3	33.3	0	-		30		0745998990673
-Equate Nutritional Shake Plus + Chocolate	148	5.5	21.1	4.6	9.3	0	0.4	93	4	322 331 332 343 407	237	1	0681131062701
+Equal Exchange Total Eclipse Dark Chocolate Bar	633	10	26.7	56.7	6.7	13.3	33.3	0	-		30		0745998990673	piecei:3.3
+Equate Nutritional Shake Plus + Chocolate	148	5.5	21.1	4.6	9.3	0	0.4	93	4	322 331 332 343 407	237	1	0681131062701	bottle:237
 Equate Protein Shake	160	30	4	3	1	1	1	280	4	306 322 340 407 452 471 481 950 955	100		0681131249454
-Equate Protein Shakes Max Protein	49	9.2	1.5	0.9	0.3	0.9	0.3	86	4	340 341 343 418 452 950 955	325	1	0681131077507
-Equip Prime Bar	377	32.8	34.4	14.8	27.9	3.3	8.2	205	1		61		0850020087389
-Equal Exchange, Organic Dark Chocolate, Infused Orange, 65% Cacao	550	7.5	50	40	32.5	10	25	0	4		40		0745998990178
-Equate Creatine	400	0	100	0					1		5		0681131285995
-Equal Exchange Chocolates Bittersweet organic chocolate chips	600	6.7	46.7	40	33.3	6.7	26.7	0	3		15		0745998903352
-Equal exchange chocolates, organic dark chocolate, lemon ginger	541	5.4	59.5	32.4	48.6	5.4	21.6	0	3		37		0745998903123
-Equal exchange, organic spicy cocoa, chili & cinnamon	368	10.5	84.2	2.6	63.2	10.5	0	0	4	414	19		0745998902133
-Equate Chocolate Protein Shake	45	8.4	1.4	0.7	0.3	0.8	0.1	54	-		355	1	0194346218530
+Equate Protein Shakes Max Protein	49	9.2	1.5	0.9	0.3	0.9	0.3	86	4	340 341 343 418 452 950 955	325	1	0681131077507	bottle:325
+Equip Prime Bar	377	32.8	34.4	14.8	27.9	3.3	8.2	205	1		61		0850020087389	bar:61
+Equal Exchange, Organic Dark Chocolate, Infused Orange, 65% Cacao	550	7.5	50	40	32.5	10	25	0	4		40		0745998990178	piece:3.3
+Equate Creatine	400	0	100	0					1		5		0681131285995	scoop:5
+Equal Exchange Chocolates Bittersweet organic chocolate chips	600	6.7	46.7	40	33.3	6.7	26.7	0	3		15		0745998903352	chip:0.4
+Equal exchange chocolates, organic dark chocolate, lemon ginger	541	5.4	59.5	32.4	48.6	5.4	21.6	0	3		37		0745998903123	piece:4.1
+Equal exchange, organic spicy cocoa, chili & cinnamon	368	10.5	84.2	2.6	63.2	10.5	0	0	4	414	19		0745998902133	tbsp:9.5
+Equate Chocolate Protein Shake	45	8.4	1.4	0.7	0.3	0.8	0.1	54	-		355	1	0194346218530	bottle:355
 Equate Nutritional Shake Original	97	4	14.2	2.7	6.6		0.4	88					0681131062695
 Equate One daily women’s	0	0	0	0	0	0	0	0	4	1200 200 211 306 414 428 572			0681131812344
 Equate (Fake-Atkins Bar) Chocolate Peanut Butter Meal Bar	400	28.3	40	21.7	25	10	13.3	233	4	1200 322 422 428 460 955 965			0681131285933
 Equate Whey Protein Supplement	190	30	8	2.5	0	3	0		-		49		0681131386913
 Equator Smooth Black cold brew	4	0.3	0.8	0	0	0	0	2	-		360	1	0850046990069
 Continente Equilíbrio Cereais e Sementes	49	4.9	5.5	0.4	4.9	1.8	0.1	60	-		125		5601312518273
-Equate Ultra filtered Milkshake Vanilla	44	8.8	0.9	0.7	0.6			88	-		340	1	0194346699063
+Equate Ultra filtered Milkshake Vanilla	44	8.8	0.9	0.7	0.6			88	-		340	1	0194346699063	bottle:340
 Continente Equilíbrio Super Breakfast SMOOTHIE Maçã, Tâmara, Canela e Aveia	70	1.2	12.4	1.5	9.9	1.1	1.3	5	-		250	1	5601312098317
 Equal European Milk Chocolate	0	0	0	0					-		33		7630486406244
 Equate Glucose Gummies	356	0	88.7	0	88.7	0.2	0	2	4	330 331 440			0194346264063
-Equate Ultra Filtered Milkshake	44	8.8	0.9	0.7	0.6	0		88	-		340	1	0194346699049
+Equate Ultra Filtered Milkshake	44	8.8	0.9	0.7	0.6	0		88	-		340	1	0194346699049	shake:340
 Equator Cold Brew Coffee Vanilla	40	2.1	6.7	0.5	3.6	0	0.3	100	-		251	1	0850046990038
-Equip Peanut Butter Chocolate Grass Fed Beef Protein	368	77.2	11	1.8		7.4		1397	-		27		0850020087518
+Equip Peanut Butter Chocolate Grass Fed Beef Protein	368	77.2	11	1.8		7.4		1397	-		27		0850020087518	scoop:27.2
 Ethiquable Équateur Cacao	620	14	13	54	1	14	32		-		10		00230801
-Equal Exchange Chocolates Organic Maple Cocoa	371	5.7	88.6	1.4	80	5.7	0	0	-		35		0745998992080
-Equate Strawberry Protein Shake	49	9.2	1.2	0.9	0.3	0.3	0.3	71	-		325	1	0194346218523
+Equal Exchange Chocolates Organic Maple Cocoa	371	5.7	88.6	1.4	80	5.7	0	0	-		35		0745998992080	tbsp:11.7
+Equate Strawberry Protein Shake	49	9.2	1.2	0.9	0.3	0.3	0.3	71	-		325	1	0194346218523	shake:325
 Equi's Panna Cotta Double Cream Ice Cream With Scottish Tablet Pieces	220	4.1	28.1	10.1	27.3		6.4	55	-				5060000670363
-Equip Beef Protein Powder	397	79.4	11.9	4	7.9		4	575	-		25		0724420087037
+Equip Beef Protein Powder	397	79.4	11.9	4	7.9		4	575	-		25		0724420087037	o:28.6
 Equa Matchaccino	451	7	42	27	34		24	0	-				3830054684911
 Equinox Organic kombucha wild berry	15	0	2.7	0	2.7		0	0	4			1	5060452360034
 Encas équilibré	449	21	58	14	18	3.4	1.2	316	-		20		6125621845961
 Equinox Kombucha. sicilia Lemon	15	0	3.1	0	2.7	0	0	0				1	5060452360805
 Kaoka Chocolat noir biologique équitable	575	10	47.5	37.5	30	12.5	22.5	0	4	322	40		0850557006020
-equate Collagen Peptides	350	90	0	0	0	0	0	650			20		0194346097906
+equate Collagen Peptides	350	90	0	0	0	0	0	650			20		0194346097906	tbsp:5
 Equinox Organic Sicilian Orange And Yuzu	20	0	3.6	0	3.6		0	0	3		275	1	5060452360867
-Equate Vanilla Meal Replacement - Plus Calories	149	5.5	21.3	4.7			0.2	106	-		235	1	0627735278841
-Benefits By Nature Equilibrium Mix	460	10	50	26	36	8	5	6	-		50		0649275564819
+Equate Vanilla Meal Replacement - Plus Calories	149	5.5	21.3	4.7			0.2	106	-		235	1	0627735278841	bouteille:235
+Benefits By Nature Equilibrium Mix	460	10	50	26	36	8	5	6	-		50		0649275564819	cup:100
 Equate High Protein Nutrition Shake Chocolate	49	9.2	1.8	0.8	0.3	0.9	0.3	55	-		325	1	0627735280387
-Equilife Alkalizing Vitamin C	64	0	12.8	0					-		8		0810047580331
-Equate Chocolate Meal Replacement	149	5.5	21.3	4.7			1.7	106	-		235	1	0627735278834
-Equate Fiber Laxative	357	0	91.4	0	42.9	48.6		143	-		7		0628915745832
-Imperial Snacking Equipement Popcorn	525	7.5	62.5	27.5	0	12.5	2.5	700	-		40		0622341709376
+Equilife Alkalizing Vitamin C	64	0	12.8	0					-		8		0810047580331	scoop:7.8
+Equate Chocolate Meal Replacement	149	5.5	21.3	4.7			1.7	106	-		235	1	0627735278834	boutelle:235
+Equate Fiber Laxative	357	0	91.4	0	42.9	48.6		143	-		7		0628915745832	tsp:7
+Imperial Snacking Equipement Popcorn	525	7.5	62.5	27.5	0	12.5	2.5	700	-		40		0622341709376	cup:10
 Oeufs entiers en poudre (équivalant à 6,5 oeufs)	600	48	0	44	0		14	192	-				0628451450986
 Vitamine C Equate	0	0	0	0	0		0	0	-				0628917299807

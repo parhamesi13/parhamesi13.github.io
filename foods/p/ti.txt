@@ -1,9 +1,9 @@
 Tipiak Chapelure	364	13	72	1.8	3.7	3.9	0.4	520	3				3600900020404
 Tipiak Couscous Sachet Cuisson	360	13	72	1.1	0.4	3.7	0.3	0	1				3165440006702
 Tic Tac Two Etui Framboise Citron	251	0.1	95.4	0.7	0		0.4	0	4	296 330 420 470b 955			80798026
-Tim Hortons Hot Chocolate Smooth & Creamy	396	4.2	85.4	5.2	75	2.1	5.2	542	4	340 466 554	48		0063209090692
+Tim Hortons Hot Chocolate Smooth & Creamy	396	4.2	85.4	5.2	75	2.1	5.2	542	4	340 466 554	48		0063209090692	tbsp:16
 Tipiak Céréales méditerranéennes Sec	148	4.9	28	1.4	2.3	2.4	0.2	320	4		120		3165440008935
-Rold Gold Tiny Twists Original	429	10.7	82.1	3.6	3.6	3.6	0	1321	4	503	28		0028400047685
+Rold Gold Tiny Twists Original	429	10.7	82.1	3.6	3.6	3.6	0	1321	4	503	28		0028400047685	pretzel:1.6
 Kirkland Signature Organic pineapple tidbits	350	2.5	82.5	2.5	70	5	0	0	1		40		0196633937544
 Tipiak Quinoa gourmand parfumé ép. douces	215	8.7	36	3.1	2.6	4.3	0.4	480	4		175		3600900020497
 Tim Hortons French Vanilla Cappuccino	432	4.2	83.3	7.3	66.7	0	6.2	375	4	340 412 471	48		0063209093709
@@ -11,18 +11,18 @@ Tipiak Quinoa Gourmand	362	14	65	4.1	2.5	7.6	0.5	0	1				3600900011037
 Tipiak Graine couscous parfumé aux épices	166	5.8	32	1.5	1.6	2.4	0.2	268	4		200		3600900021050
 Tipiak Meli mélo gourmand	126	5.1	22	1.2	1.7	2.7	0.2	256	4				3600900005067
 Citadin Tikka Masala Style Cooking Sauce	106	2	11.5	5.3	6.3	2.3	0.3	555					4335619117945
-Tillamook Sea Salted Extra Creamy Butter	714	0	0	78.6	0	0	57.1	643	2		14		0072830906128
+Tillamook Sea Salted Extra Creamy Butter	714	0	0	78.6	0	0	57.1	643	2		14		0072830906128	tbsp:14
 Hacendado Zanahoria Cenoura Tiras	39	0.6	7.8	0.5	6.2	1.6		472	-		100		8402001034718
 Tilda Pure Basmati rice	143	2.9	28.2	1.9	0.1	0.7	0.5	12	3		125		5011157888101
 Tilda Pure Basmati	356	8.9	77.8	1.1	0		0	0	-		45		0725299030414
-Tilda Pure Original Basmati	356	8.9	80	0	4.4	4.4	0	0	1		45		0725299030346
+Tilda Pure Original Basmati	356	8.9	80	0	4.4	4.4	0	0	1		45		0725299030346	cup:180
 Warburtons Gluten Free Tiger Bloomer	241	4	40.4	5.9	2	5.5	0.5	296	4	282 422 464			5010044007830
-Jason's Every Day Tiger Rolls With Sourdough	248	9.9	48.4	2.1	2.2	2	0.4	374	4	300 500 503 920	80		5025125000174
+Jason's Every Day Tiger Rolls With Sourdough	248	9.9	48.4	2.1	2.2	2	0.4	374	4	300 500 503 920	80		5025125000174	roll:80
 Hacendado Tiras Fritas	541	5.3	54	33	1.5	3.7	3.5	600	4	621 627 631	100		8402001039270
 Sea Cuisine Tortilla Crusted Tilapia	188	15.2	11.6	8	0.9	0	1.3	518	4	330 450 500	112		0079300011962
 Tilda Wholegrain Basmati Rice	128	2.6	24	1.9	0.2	2.7	0.4	0	4		125		5011157888132
-Trader Joe's Tiny Fruity Cuties Cereal	381	4.8	83.3	3.6	33.3	4.8	0	476	4	306	42		00744379
-Tiptree Orange Marmalade Fine Cut	286	0	64.3	0	64.3	0	0	0	4	440	14		0043647440013
+Trader Joe's Tiny Fruity Cuties Cereal	381	4.8	83.3	3.6	33.3	4.8	0	476	4	306	42		00744379	cup:42
+Tiptree Orange Marmalade Fine Cut	286	0	64.3	0	64.3	0	0	0	4	440	14		0043647440013	tbsp:14
 Deluxe Tiramisu	298	3.7	34.5	14.4	16.8	0.7	10.7	48	4	270 401 410 420 428 450 472b 500	83		20337179
 Tiba Tempeh Smoky	169	20	1.9	8.8	0.2	5.2	1.2	472	3				8721161463115
 Tiba Tempeh Original	173	22	1.1	8	0.1	6.7	1.5	8	1		100		8718868006004
@@ -31,42 +31,42 @@ Sukhi's Chicken Tikka Masala	107	14.8	4.9	5.6	3.5	0.7	2.8	345	4	160c 415 500	142
 Maison Tino Lasagnes de bœuf à la crème de mozzarella	151	7.2	13	7.5	2.6		3.3	268	3				3338310001279
 Tiptree Tomato Ketchup	166	1.8	40	0	37		0	1	3		15		0043647868039
 Tilda Basmati & Wild Rice	107	3.1	23.3	2.6	0.1	3	0.6	10	4		125		5011157992662
-Tillamook Mozzarella Farmstyle Shreds	286	21.4	7.1	17.9	3.6		10.7	643	3	235	28		0072830011211
+Tillamook Mozzarella Farmstyle Shreds	286	21.4	7.1	17.9	3.6		10.7	643	3	235	28		0072830011211	cup:112
 Tipiak Taboulé Parfumé à la Menthe et au Citron	165	5.7	32	1.4	1.6	2.4	0.3	472	4	160c 330	175		3600900005159
-Tipiak Chapelure Dorée	360	9.5	79.5	1.6	4.3	4.5	0.4	472	3		250		3165440007808
+Tipiak Chapelure Dorée	360	9.5	79.5	1.6	4.3	4.5	0.4	472	3		250		3165440007808	box:250
 Jamie Oliver Tikka Masala Curry Paste	196	3.9	6.6	15.3	4	8.1	4.4	632	3	330			5030101031882
-Aldi Tiger Bloomer	243	8.3	46.9	1.7	4.8	3.4	0.2	393	4	300 500 503 920	58		4088600165455
+Aldi Tiger Bloomer	243	8.3	46.9	1.7	4.8	3.4	0.2	393	4	300 500 503 920	58		4088600165455	slice:58
 Tissa Sardines à L'huile Végétale	190	20	0	12.2	0	0	2.7	98	3		100		0661511002503
-Rold Gold Classic Style Tiny Twists Pretzels Mini Tortillons	380	10	80	4	2	2	0.6	1320	4	503	50		0060410054260
+Rold Gold Classic Style Tiny Twists Pretzels Mini Tortillons	380	10	80	4	2	2	0.6	1320	4	503	50		0060410054260	pretzel:1.7
 Tic Tac Strawberry & Cream	10	0	2	0	2		0		4	160a 296 330 334 414 572 903	2		0062020006035
 Tipiak Couscous	356	13.3	73.3	2.2	4.4	4.4	0	0	1		45		0081893007093
-Patak's Tikka Masala	72	1.6	8.8	3.6	4	1.6	0.8	304	-		125	1	0069276380018
+Patak's Tikka Masala	72	1.6	8.8	3.6	4	1.6	0.8	304	-		125	1	0069276380018	cup:250
 Tim Hortons Hot Chocolate Mix	90	0.8	18.1	1.6	14.9	0.8	1.6	118	-		19		0063209163860
 Dr. August Oetker Nahrungsmittel KG Bereich Tiefkühlkost Ristorante Pizza Vegetale	193	6.7	22	7.9	3.5	2	2.6	388	3	260 300 330	100		4001724039143
 Pêcheries Sétoises Tielles de Sète	272	8.6	24	15	4.2	3.4	0.6	440	3	330	150		3456700070022
 Patak's Tikka Masala Spice Paste	270	3	7.8	22.9	0.8	6.8	1.7	1880	4	160c 260 330			5011308000994
 Maison Tino Parmentier de canard	152	6	11	8.9	2.2	1.6	3.2	316	3				3338310000715
-Trader Joe's Chicken Tikka Masala	149	8.7	16.2	5.8	2.5	0.4	1	241	4	160c	241		00991421
+Trader Joe's Chicken Tikka Masala	149	8.7	16.2	5.8	2.5	0.4	1	241	4	160c	241		00991421	tray:241
 Tipiak Boulgour Tradition	348	14	64	2.4	2.4	11	0.4	0	1				3600900021883
-Rold Gold Tiny Twists Original Pretzels	424	10.6	81.3	3.5	3.5	3.5	0	1307	3	503	28		0028400040068
+Rold Gold Tiny Twists Original Pretzels	424	10.6	81.3	3.5	3.5	3.5	0	1307	3	503	28		0028400040068	package:28.3
 Trader Joe's Panko Breaded Tilapia Fillets	257	12.4	23	13.3			5.3	336	4	412	113		00749695
 Tillamook Medium Cheddar	429	21.4	3.6	35.7	0	0	21.4	714	4	160b	28		0072830002011
 Wholemeal Tin Loaf	129	7	20	1.4	1.7	3.5	0.3	0	4	300			5063089342091
 Sodebo Poulet tika massala	136	6.2	16	5.1	0.7	0.5	1.6	272	4	160c 267	330		3242271001738
-Arnott's Tim Tam	524	0.8	65.1	26.8	46	1.8	15	29	4	120 160b 307b 322 476	18		9310072000282
+Arnott's Tim Tam	524	0.8	65.1	26.8	46	1.8	15	29	4	120 160b 307b 322 476	18		9310072000282	biscuit:18.3
 Ferrero Tic Tac Fresh Mint	397	0.1	97.5	0.5	94.5		0.5	11	4	414 470b 903	100		8000500166697
 Jardin Bio étic Tire-bouchons semi-complets	357	12.3	71	1.6	3.6	4.9	0.3	8	1				3760020509316
 Tipiak Croutons de pains croustillants	428	11.3	68.8	11.3	1.9	4.8	1.1	720	4		10		3185200001327
-Lidl Tiger Bloomer	295	8.1	48.2	7	3.9	3.2	0.9	346	4	282 300 330 500 503 516 920	57		4056489596240
+Lidl Tiger Bloomer	295	8.1	48.2	7	3.9	3.2	0.9	346	4	282 300 330 500 503 516 920	57		4056489596240	slice:57
 Fishwife Tinned Seafood Albacore Tuna in Spicy Olive Oil	284	25.4	0	19.4	0	0	3	403	3		67		0850046148149
-Tillamook Sharp White Cheddar	429	23.8	4.8	33.3	0	0	21.4	714	3		21		0072830000956
-Hot Titus Spiced Sardines In Vegetable Oil	249	25.6	1	16.3	0	3.7	4.9	300	3		90		3553460000143
+Tillamook Sharp White Cheddar	429	23.8	4.8	33.3	0	0	21.4	714	3		21		0072830000956	piece:21
+Hot Titus Spiced Sardines In Vegetable Oil	249	25.6	1	16.3	0	3.7	4.9	300	3		90		3553460000143	can:90
 Burman's Tikka Masala Curry Sauce	71	1.3	8.6	4.3	4.3	1.4	0	271	4	160c 270	70		4099100079159
-Dessert Italiano Tiramisù	247	4.7	37.6	8.2	18.8	1.2	5.9	65	4	202 270 406 428 450 471 500	85		0816854020022
+Dessert Italiano Tiramisù	247	4.7	37.6	8.2	18.8	1.2	5.9	65	4	202 270 406 428 450 471 500	85		0816854020022	glass:85
 Tillamook Medium Cheddar Cheese Block	429	21.4	3.6	35.7	0	0	21.4	726	4	160b	28		0072830005517
-Tillamook Sharp Cheddar	440	24	4	36			24	720	4	160b	25		0072830030021
+Tillamook Sharp Cheddar	440	24	4	36			24	720	4	160b	25		0072830030021	slice:25
 Tillamook Mudslide Ice Cream	274	4.2	27.4	16.8	25.3	1.1	9.5	74	4	322 412 417	95		0072830081191
-Tillamook Vanilla Bean Ice Cream	221	4.2	23.2	13.7	22.1	0	8.4	58	4	412 417	95		0072830081146
+Tillamook Vanilla Bean Ice Cream	221	4.2	23.2	13.7	22.1	0	8.4	58	4	412 417	95		0072830081146	cup:142.4
 Tiger Kitchen Soy Sauce	61	8.2	7.1	0	2.6	0.5	0	6727	-			1	7613312434246
 Royal Family Tiramisu & Cream Mochi	380	0	73.3	6.7	26.7	0	6.7	20	-		15		4711931036117
 Misko Fiogkakia (Bow-tie Pasta)	357	12.5	75	1.8	3.6	3.6	0	0	-		56		5201010144837
@@ -79,11 +79,11 @@ Tim Hortons Ozonated Natural Spring Water	0	0	0	0	0	0	0	0	1		500	1	0622687882405
 BEYOND STEAK Plant-Based Seared Tips	180	24	8	5	1	2	0.5	270	4		100		0810057291159
 Tim Hortons Cream of Broccoli	40	0.4	5.6	1.8	0.8	0.4	0.6	256	4		250	1	0063209126353
 Tim Hortons Original Blend	1	0.2	0.3	0	0	0	0	0	1				0063209072278
-Tideford Organics Indian Lentil & Spinach Dhal	66	3.6	10.4	1.9	1.2	3	1.2	224	3		560		5034124007626
+Tideford Organics Indian Lentil & Spinach Dhal	66	3.6	10.4	1.9	1.2	3	1.2	224	3		560		5034124007626	pot:560
 Tim Hortons Potato Bacon	48	0.8	8	1.6	0.4	0.4	0.8	292			250	1	0063209155759
 Mi Tierra Original	540	6	62	28	0	6	4	400	4	319	50		0757528053598
-Mi Tierra Tortilla Chips - Pico De Gallo Flavoured	500	6	62	26	2	4	4	480	-		50		0757528053574
-Tia Rosa Yellow Corn Blend Tortillas	250	7.5	42.5	6.2	2.5	2.5	1.2	550	4	202 281 297 412 466	40		0061497699610
+Mi Tierra Tortilla Chips - Pico De Gallo Flavoured	500	6	62	26	2	4	4	480	-		50		0757528053574	chip:2.8
+Tia Rosa Yellow Corn Blend Tortillas	250	7.5	42.5	6.2	2.5	2.5	1.2	550	4	202 281 297 412 466	40		0061497699610	tortilla:40
 Uswatte Tipi Tip Onion Flavour Crispy Snack (14G)	513	6.4	62	26.6		5.7	4.7	450	-				4792135020010
 Tilda Pilau Basmati Rice	132	2.5	25.2	2.1	0.2	1	0.2	149	4		125		5011157888156
 Tikka masala curry paste	220	2.5	14	16.9	6.2	4.8	1.7	2160	-				5052675001771
@@ -91,39 +91,39 @@ Maison Tino Parmentier de boeuf Aubrac	172	6.3	11	11	1.7	1.7	3.6	316	3		100		333
 Tilda Lime & Coriander Basmati Rice	133	2.5	23.4	3	0.6	1.1	1.9	120	4		125		5011157888163
 Tilda Sticky Rice	177	3.2	37.9	2	0.2	0.5	0.2	4	3	575	125		5011157996738
 Tiba Tempeh Sweet Chilli Pieces	261	22	13	12	6.7	6.5	1.5	138	4	330 412			8718868006080
-Tillamook Sharp Cheddar Thick Cut Shredded Cheese	429	21.4	3.6	35.7	0	0	21.4	714	4	160b 235	28		0072830011044
-Tillamook Swiss	360	32	4	28	4.7	0	20	340	3		25		0072830030090
-Trader Joe's Paneer Tikka Masala	153	5.5	14.1	8.6	2	2	3.1	294	4	160c 260 330	255		00991438
-Momofuku Tingly Chili Noodles	316	11.6	66.3	1.1	5.3	2.1		1530	4	150c 296	95		0193937000318
-Trader Joe's mini Chicken Tikka Samosas	225	11.2	17.5	12.5	0	1.2	1.2	425	4	330 440	80		00979818
+Tillamook Sharp Cheddar Thick Cut Shredded Cheese	429	21.4	3.6	35.7	0	0	21.4	714	4	160b 235	28		0072830011044	cup:112
+Tillamook Swiss	360	32	4	28	4.7	0	20	340	3		25		0072830030090	slice:25
+Trader Joe's Paneer Tikka Masala	153	5.5	14.1	8.6	2	2	3.1	294	4	160c 260 330	255		00991438	container:255
+Momofuku Tingly Chili Noodles	316	11.6	66.3	1.1	5.3	2.1		1530	4	150c 296	95		0193937000318	package:95
+Trader Joe's mini Chicken Tikka Samosas	225	11.2	17.5	12.5	0	1.2	1.2	425	4	330 440	80		00979818	piece:20
 Uncle Ben's Tikka Masala Ready Rice	183	3.8	34.2	3.3	1.2	0.4	0.4	200	4	160c 322 330	240		0054800425648
-Tillamook Original Cream Cheese	323	6.5	6.5	32.3	6.5	0	19.4	387	4		31		0072830702201
+Tillamook Original Cream Cheese	323	6.5	6.5	32.3	6.5	0	19.4	387	4		31		0072830702201	tbsp:15.5
 AH Tijger Volkoren HF	230	9.2	42	1.3	0.9	6.7	0.2	1	-		35		2287584001090
 Tea Time Biscuits	439	6.5	77.4	12.9	12.9	0	6.5	152	-				0661625033479
 Tipiak Croûtons de pain croustillants	447	11	63	16	3.9	4.5	1.5	720	4		20		3185200001358
-San Carlo Protein Chips Al Limone e Timo	427	13	65	12	2.6	3.3	1.1	433			100		8003131000804
+San Carlo Protein Chips Al Limone e Timo	427	13	65	12	2.6	3.3	1.1	433			100		8003131000804	bag:100
 Tipiak Céréales gourmandes	374	19.4	56	6.6	3.2	7.8	1	0	1		50		3165440008621
 Patak's 2 Tikka Masala Paste Pots	270	3	7.8	22.9	0.8		1.7	1880	4	160c 260 330			5011308900928
 Tideford Lentil Spinach Dhal Soup	61	3.3	6.9	2.2	1.2	2.8	1.3	240	3				5034124005325
-Tiger Bite Sriracha Hot Chilli Sauce	134	0.9	29.3	1	28.2	2	0.3	3120	4	160c 202 260 330	18	1	4088600556901
-Chobani Creations Mocha Tiramisu	113	6.7	12.7	4	11.3	0.7	2.7	33	4	150a 410 412 440	150		0818290019691
-Hormel Slow Simmered Beef Tips and Gravy	140	14	2.5	5.8	0.8	0	2.5	488	4	150a	121		0037600154918
+Tiger Bite Sriracha Hot Chilli Sauce	134	0.9	29.3	1	28.2	2	0.3	3120	4	160c 202 260 330	18	1	4088600556901	tbsp:18
+Chobani Creations Mocha Tiramisu	113	6.7	12.7	4	11.3	0.7	2.7	33	4	150a 410 412 440	150		0818290019691	container:150
+Hormel Slow Simmered Beef Tips and Gravy	140	14	2.5	5.8	0.8	0	2.5	488	4	150a	121		0037600154918	cup:242
 Nestlé Tiny, tangy crunchy candy nerds	400	0	93.3	0	93.3	0	0	0	4	102 129 133 296 903	15		07933925
 Potts Tikka Masala Cooking Sauce	95	2.5	10	6	3.9	1.3	2.4	440	4	330 509			5060178332896
 Tic Tac Mint	393	0.1	97.7	0.2	91.4		0.2	4	4	414 903			8000500410998
 Tilda Wholegrain Basmati & Quinoa Rice	90	2.9	27	2.1	0.3	3	0.8	110	3		125		5011157120706
 Tillamook Extra Sharp White Cheddar	429	21.4	3.6	35.7	0	0	21.4	1	3		28		0072830005579
-Tillamook Mexican 4 Cheese Farmstyle Shreds	393	21.4	7.1	32.1	0	0	21.4	714	4	160b 235	28		0072830011402
+Tillamook Mexican 4 Cheese Farmstyle Shreds	393	21.4	7.1	32.1	0	0	21.4	714	4	160b 235	28		0072830011402	cup:112
 Tillamook Neapolitan Ice Cream (2/3 cup)	232	4.2	25.3	13.7	24.2	1.1	7.4	58	4	322 330 410 412 415 417 418 440	95		0072830081320
-Tillamook Triple Cheddar Blend Farmstyle Shreds	429	21.4	7.1	35.7	0	3.6	21.4	726	4	160b 235	28		0072830011341
-Turano Pane tirano	255	9.6	51.9	1	1.2	1.9	0	577	4	282 341 471	52		0078976335617
-Deep Indian Kitchen Chicken Tikka Masala	145	9.8	15.7	5.1	0.8	1.2	1	247	4	1400 160c 330	255		0011433061148
-Gomacro MACROBAR timeless treasure salted caramel + chocolate chips	415	15.4	55.4	13.8	12.3	3.1	5.4	169	4		65		0810039910429
+Tillamook Triple Cheddar Blend Farmstyle Shreds	429	21.4	7.1	35.7	0	3.6	21.4	726	4	160b 235	28		0072830011341	cup:112
+Turano Pane tirano	255	9.6	51.9	1	1.2	1.9	0	577	4	282 341 471	52		0078976335617	slice:52
+Deep Indian Kitchen Chicken Tikka Masala	145	9.8	15.7	5.1	0.8	1.2	1	247	4	1400 160c 330	255		0011433061148	tray:255
+Gomacro MACROBAR timeless treasure salted caramel + chocolate chips	415	15.4	55.4	13.8	12.3	3.1	5.4	169	4		65		0810039910429	bar:65
 Tillamook Cookies & Cream Ice Cream	242	4.2	28.4	13.7	24.2	0	8.4	105	4	160b 322 330 410 412 415 417 500	95		0072830081054
-Amylu Breakfast Time Chicken Mini Links	143	19.6	0	6.2	0	0	1.8	750	3	392	56		0092227741095
+Amylu Breakfast Time Chicken Mini Links	143	19.6	0	6.2	0	0	1.8	750	3	392	56		0092227741095	link:18.7
 Tillamook Cracker Cuts Sharp White Cheddar	433	23.3	3.3	36.7	0	0	23.3	733	4	160b	30		0072830901604
 Tillamook Greek Yogurt Plain	82	10.6	3.5	2.4	2.4	0	1.5	29	1		170		0072830444149
-TIC TAC Fresh Mint	398	0.1	97.5	0.7	94.5		0.7	13	4	414 903			80052043
+TIC TAC Fresh Mint	398	0.1	97.5	0.7	94.5		0.7	13	4	414 903			80052043	piece:0.5
 Tipiak Couscous moyen	361	13	72	1.8	3.4	3.7	0.3	0	1		200		3165440002919
 Loyd Grossman Tikka Masala	146	1.5	11.3	9.9	8.8	3	3.3	710	4		100		5000354159589
 Jacksons of Yorkshire Jackson of Yorkshire tiger bloomer	246	9.7	46	1.8	2	3.4	0.6	320	4	300 471 472e 500 503 920			5056142401804
@@ -141,22 +141,22 @@ Tim Hortons Chicken Noodle Soup	36	2.8	4.8	0.8	0.4	0.8	0.2	240	4		250		006320912
 Titan	500	8.3	52.8	30.6	36.1	2.8	13.9	167	4	322 420 422 471	36		0667888123858
 Tim Hortons - cappuccino glacé - saveur de moka	82	2.1	13.2	2.1	12.6	0.3	1.3	26	4	407 415	340	1	0063209114510
 Al-Rimal Al-Tiba Madina Factory Rabia Madina Dates	287	1.8	64.7	0.2	64.7	7.3	0.1	39	1				8966000017399
-Kirkland signature Walkers Premium Shortbread Cookie Assortment 4.6 Pound Tin	525	4.7	60.9	28.8	18.9	1.7	18	320	3		37		0096619284108
+Kirkland signature Walkers Premium Shortbread Cookie Assortment 4.6 Pound Tin	525	4.7	60.9	28.8	18.9	1.7	18	320	3		37		0096619284108	cookie:18.5
 TIlda Whole grain basmati rice	356	8.9	75.6	3.3	0	4.4	0.7	0	1		45		0725299123451
 Rowan Hill Bakery Tiger Bloomer	295	8	48.2	7.1	3.9	3.2	0.8	354	-		100		4335619181908
-Tia Rosa Flour Tortillas	291	7.3	43.6	9.1	0	1.8	3.6	600	4	202 270 282 930	55		0061497231568
+Tia Rosa Flour Tortillas	291	7.3	43.6	9.1	0	1.8	3.6	600	4	202 270 282 930	55		0061497231568	tortilla:27.5
 Balaji Wafers Chaat Chaska Tickilng Spicy Potato Wafers	545	7.4	53.5	32.2	3	6.2	15.3	1000	-		28		8906010505479
 Picard Poulet Tikka et riz basmati	146	12	15	4	1	1.6	1.4	176	4	407	350		3270160218653
 Tim Hortons Cappuccino vanille française	393	3.6	85.7	7.1	67.9		7.1	339	-				0063209150303
 Tisane camomille	1	0.1	0.2	0	0	5.6	0	0	1				0032917007353
-Tim Hortons Boston Cream Chewy Granola Bar	433	6.7	70	15	33.3	3.3	8.3	267	-		30		0063209166304
+Tim Hortons Boston Cream Chewy Granola Bar	433	6.7	70	15	33.3	3.3	8.3	267	-		30		0063209166304	bar:30
 Irresistibles Poulet tikka	113	6.4	15.8	2.6	1.5		0.6	219	-				0059749975131
 Mi Tierra Hint of lime	500	6	62	26	2	4	4	400	-		50		0757528053581
-Liberte Tiramisu Yogurt	130	3	13	8	11	13	4.5	40	-		100		0065684141944
-Tim Hortons French Vanilla	395	4.2	85.4	6.2	68.8	0	5.2	375	-		48		0063209236113
+Liberte Tiramisu Yogurt	130	3	13	8	11	13	4.5	40	-		100		0065684141944	contenant:100
+Tim Hortons French Vanilla	395	4.2	85.4	6.2	68.8	0	5.2	375	-		48		0063209236113	tbsp:16
 Tipiak Couscous Whole Wheat	333	13.3	75.6	1.1	2.2		0.7		-				0081893021815
-Bowlfull Tikka Masala Flavour	176	3.2	29.6	4.8	1.6	0.8	0.8	512	-		125		0667888596430
-Tim Hortons Tomato, Basil, & Orzo Soup	68	1.6	10.4	2.4	4.8	0.8	1	284	-		250	1	0063209222932
+Bowlfull Tikka Masala Flavour	176	3.2	29.6	4.8	1.6	0.8	0.8	512	-		125		0667888596430	cup:125
+Tim Hortons Tomato, Basil, & Orzo Soup	68	1.6	10.4	2.4	4.8	0.8	1	284	-		250	1	0063209222932	can:543.5
 Maison Tino Cannelloni ricotta epinards	109	5.9	7.9	5.4	2.2	1.3	2.5	332	4	428			3338310001484
 Maison Tino Râpés de pommes de terre	147	4.1	19	7.1	1.8	1.9	1.6	600	3		110		3338310001521
 Tipiak Quinoa parfumé sachet	144	5	25	1.9	1.3	2.7	0.3	224	3		150		3600900021876
@@ -165,24 +165,24 @@ Tipiak Croutons de pain croustillant	420	11.5	65.5	11	3	5.4	1.1	1020	4		20		3185
 Bonbons Tic Tac 100 pastilles menthe extra fraiche - 49g	395	0.1	97	0.4	90.7	0	0.4	9	4	414 903			8000500119358
 Tiptree Chip tory lemon curd	387	2.2	60	15	60	0	8.5	124	4	330 440	20		0043647680037
 Shan (Private) Seasoning mix chicken tikka bx	263	12.5	25	12.5	0	12.5	0	20520	4	330	8		0788821013149
-The Gym Kitchen Chicken Tikka	98	8.8	10	1.7	1.8	2.7	1.2	118	4	160c	400		5060084345539
+The Gym Kitchen Chicken Tikka	98	8.8	10	1.7	1.8	2.7	1.2	118	4	160c	400		5060084345539	pack:400
 Tia Ofilia Avena organica	365	13	67	5	1	10	1	0			100		7503019292174
 Thomy Tiroler Kaminwurzerl	109	6.6	3.8	6.2	1.9	3.1	0.4	1560	3		10		40056050
 Country Time Dawn Lemonade	385	0	100	0	92.3		0	135	4	102 306 322 330 450	26		0043000928608
 Tiger Tiger Rice Vermicelli	360	6.8	83	0.1	2.1	3.6	0	12	3				5024448548509
-Jolly Time Simply Popped butter	441	5.9	55.9	26.5	0	8.8	13.2	706	3	392	34		0028190007395
+Jolly Time Simply Popped butter	441	5.9	55.9	26.5	0	8.8	13.2	706	3	392	34		0028190007395	bag:34
 Patak's Sauce Tikka Masala	69	1.5	7.7	3.3	3.6	1.3	0.6	288	4	160c 270	450		5011308303187
-Trader Joe's Tikka Vegetables	107	2.9	11.4	5.7	3.6	2.1	2.9	243	4		140		00614030
+Trader Joe's Tikka Vegetables	107	2.9	11.4	5.7	3.6	2.1	2.9	243	4		140		00614030	cup:233.3
 Kirkland Signature Tilapia	97	18.6	0	2.7	0	0	0.9	31	1		113		0096619389483
 Tic Tac Freshmints	0	0	0	0	0		0	0	4	414 572 903			0009800001026
-J. James Tikka chicken	106	20.2	1.6	1.8	1.5	1	0.5	268	4	160c 451	80		00423458
+J. James Tikka chicken	106	20.2	1.6	1.8	1.5	1	0.5	268	4	160c 451	80		00423458	third pack:80
 Tigros Yogurt bianco greco 0%	58	10	4.5	0.1	3.5		0	39	-				8030582510811
-Tillamook Seriously Strawberry Farmstyle Cream Cheese Spread	312	6.2	18.8	25	18.8	0	15.6	328	4	330 440	32		0072830702225
-Tillamook Whole Milk Mozzarella	333	23.8	4.8	23.8	0	0	16.7	714	3		21		0072830001762
+Tillamook Seriously Strawberry Farmstyle Cream Cheese Spread	312	6.2	18.8	25	18.8	0	15.6	328	4	330 440	32		0072830702225	tbsp:16
+Tillamook Whole Milk Mozzarella	333	23.8	4.8	23.8	0	0	16.7	714	3		21		0072830001762	piece:21
 The laughing Cow LaVache Tiri	230	11	6	18	6		12	669	-		100		3073781218718
 Tipiak Couscous parfumé au épices du monde	174	5.6	33	1.4	1.9	2.3	0.2		-		40		11084901
 Tipiak Céréales de campagne	348	11	71	1.5	3.5	4.8	0.2	0	1		100		3600900020091
-Co-op Bakery Sliced Tiger Bloomer	246	8.8	48	1.4	2.6	2.6	0.5	364	4	282 300 330 500 503 516 920	57		5000128783279
+Co-op Bakery Sliced Tiger Bloomer	246	8.8	48	1.4	2.6	2.6	0.5	364	4	282 300 330 500 503 516 920	57		5000128783279	slice:57
 Picard Bouchées de poulet tikka	180	22	1.9	9.1	1.4	0.5	2.6	342	4	415	133		3270160164325
 Tigullio Gran Pesto alla Genovese	470	7.1	8.5	45	7.6	1.4	5.8	1000	4	270	100		80024101
 Tipiak Couscous parfumé	152	5.5	30	0.8	1.3	2.3	0.2	264	4		150		3600900020985
@@ -190,46 +190,46 @@ Maison Tino Lasagne primavera	188	5.3	12	13	2.8		6.4	440	3				3338310002337
 Tipiak Croûtons L'Original saveur ail	538	8.5	52	32	1.4	2.5	3.3	640	4		25		3185200001563
 Tims Greek Family Kefir Natural	130	5.5	4.7	10	4.7	0	6.3	76	1				5022463451002
 Tilda Fragrant Jasmine Rice	175	3.2	35.3	2.3	0.1	0.4	0.5	0	3		125		5011157995403
-Black Sheep Craft Bakery White tiger bloomer	295	8.1	48.2	7	3.9	3.2	0.9	346	4	282 300 330 500 503 516 920	57		5060202390359
-Village Bakery Tiger Bloomer	243	8.4	46.8	1.6	4.9	3.5	0.3	147	4	282 300 500 503 920	37		4088600408521
+Black Sheep Craft Bakery White tiger bloomer	295	8.1	48.2	7	3.9	3.2	0.9	346	4	282 300 330 500 503 516 920	57		5060202390359	slice:57
+Village Bakery Tiger Bloomer	243	8.4	46.8	1.6	4.9	3.5	0.3	147	4	282 300 500 503 920	37		4088600408521	slice:37
 La Tisanière Nuit calme	1	0	0	0	0	0	0	0	4				3042062209011
 Tic tac Festival	392	0.1	94.3	0.5	90.7		0.5	7	4	100 160a 162 296 330 334 414 470b 903			8000500341872
-Tip Top Soft White Sandwich	245	9	42.6	2.5	2.7	8	0.4	324			74		9339423004809
+Tip Top Soft White Sandwich	245	9	42.6	2.5	2.7	8	0.4	324			74		9339423004809	slice:74
 Tesco All Butter Shortbread Assortment Tin	510	6	61.5	26.1	14.1	2.2	15.2	200	3		19		5054268303095
 Tipiak Brandade de morue	152	6.1	9.3	9.8	1.3	1.1	2	320	4	471	250		3282740301334
-Charlie Bigham's Chicken Tikka Masala & Pilau Rice	177	7.2	16.2	9.1	2.4	1	4.9	292	3	260	402		5033665209773
-Tip Top English Muffins Original	227	9.6	40.4	2.8	3.6	3.3	0.4	351	4	200 202 262 263 472e 481	67		9339423003253
-Bol Chickpea Tikka Masala	87	5	9.6	2.3	2.1	4.9	1.3	169	3		450		5060430293026
+Charlie Bigham's Chicken Tikka Masala & Pilau Rice	177	7.2	16.2	9.1	2.4	1	4.9	292	3	260	402		5033665209773	half pack:402.5
+Tip Top English Muffins Original	227	9.6	40.4	2.8	3.6	3.3	0.4	351	4	200 202 262 263 472e 481	67		9339423003253	muffin:67
+Bol Chickpea Tikka Masala	87	5	9.6	2.3	2.1	4.9	1.3	169	3		450		5060430293026	pot:450
 Mian Tiao Saveur Boeuf - 85 G - Tien Shan	83	2	11	3.3	0.9	0.6	1.8	320	4	150a 452 466 471 500 551 621 627 631	85		3229820783031
 Tic Tac menthe	398	0.1	97.5	0.7	94.5		0.7	13	4				3017625073309
 Maison Tino Pasta bolognese	148	6.7	18	4.8	1.7	6.7	1.8	132	4	428			3338310002382
 Tictac Tic Tac orange	400	0.1	96.7	0.7	93.3		0.7	11	4	300 334 414 903			80052333
 Céréal Bio Riz Tikka Massala	152	7.4	17	4.8	2	5.4	1.4	276	3				3175681211018
-Eastman's Deli Foods Sliced Tikka Chicken	124	24.7	1.1	2.2	1.1	0.5	0.5	228	4	100 160c 451	120		5057545864326
-Tillamook Old-Fashioned Vanilla Ice Cream	221	4.2	23.2	13.7	22.1	0.4	8.4	58	4	412 417	95		0072830081092
-Tipiak 36 French Macarons	314	8.6	40	14.3	37.1	2.9	5.7	43	4	160c 322 407 415 440	35		0810732021149
-Aldi Tiger Rolls	250	9.2	50.4	0.7	3.5	2.6	0.1	306	4	300 500 503 920	90		4088600524948
-Caribbean Flavor Ting	50	0	12.3	0	12			3	3	330 331	300	1	0858629001065
-Tillamook German Chocolate Cake	250	5.4	29.3	14.1	25	4.3	7.6	71	4	322 412 417	92		0072830081405
-Trader Joe's Tinieset Chocolate Chip Cookies	462	7.7	76.9	15.4	26.9	3.8	9.6	288	4	322 500 503	26		00763691
+Eastman's Deli Foods Sliced Tikka Chicken	124	24.7	1.1	2.2	1.1	0.5	0.5	228	4	100 160c 451	120		5057545864326	pack:240
+Tillamook Old-Fashioned Vanilla Ice Cream	221	4.2	23.2	13.7	22.1	0.4	8.4	58	4	412 417	95		0072830081092	cup:141.8
+Tipiak 36 French Macarons	314	8.6	40	14.3	37.1	2.9	5.7	43	4	160c 322 407 415 440	35		0810732021149	piece:17.5
+Aldi Tiger Rolls	250	9.2	50.4	0.7	3.5	2.6	0.1	306	4	300 500 503 920	90		4088600524948	per roll:90
+Caribbean Flavor Ting	50	0	12.3	0	12			3	3	330 331	300	1	0858629001065	bottle:300
+Tillamook German Chocolate Cake	250	5.4	29.3	14.1	25	4.3	7.6	71	4	322 412 417	92		0072830081405	cup:137.9
+Trader Joe's Tinieset Chocolate Chip Cookies	462	7.7	76.9	15.4	26.9	3.8	9.6	288	4	322 500 503	26		00763691	cup:78.8
 Toblerone Tiny Chocolate Pieces	534	5.6	60.5	29.5	59.5	2.2	18	60	4	322	100		7622210416568
 Della Mamma Tiramisu	243	2.6	27	14	20	0	8.7	96	4	330 401 420 450 500 516			4260282175551
-Chef Select Chicken Tikka Masala With Chickpea Pilau Rice	124	8.1	16.4	2.3	2.9	2.5	0.7	221	4	160c 330	350		4056489900641
-Jolly Time White Pop Corn	333	12.1	78.8	3	3	18.2	0	0			33		0028190002444
+Chef Select Chicken Tikka Masala With Chickpea Pilau Rice	124	8.1	16.4	2.3	2.9	2.5	0.7	221	4	160c 330	350		4056489900641	pack:350
+Jolly Time White Pop Corn	333	12.1	78.8	3	3	18.2	0	0			33		0028190002444	tbsp:16.5
 Tasty Bite Chickpea Tikka Masala	121	4.3	15.7	4.3	4.3	2.9	2.1	314	4	100	140		0782733020929
 Tilda Peri Peri Basmati Rice	130	2.5	23.5	2.5	1.2	1.8	0.3	165	3		100		5011157995427
 Tillamook Campfire Peanut Butter Cup	261	4.3	26.1	16.3	25	1.1	9.8	76	4	322 412 417		1	0072830081436
-Tillamook Ice Cream Dark Chocolate Cookies & Cream	250	5.4	30.4	13	25	4.3	7.6	92	4	270 322 412 417 500	92		0072830081412
-Tillamook Oregon Strawberry Farmstyle Greek Lowfat Yogurt	93	9.3	10	2	8	0	1.3	23	4	412	150		0072830440011
-Tillamook Strawberries and Cream	239	4.3	26.1	13	25	0	8.7	65	4	330 410 412 417	92		0072830081375
+Tillamook Ice Cream Dark Chocolate Cookies & Cream	250	5.4	30.4	13	25	4.3	7.6	92	4	270 322 412 417 500	92		0072830081412	cup:137.9
+Tillamook Oregon Strawberry Farmstyle Greek Lowfat Yogurt	93	9.3	10	2	8	0	1.3	23	4	412	150		0072830440011	container:150
+Tillamook Strawberries and Cream	239	4.3	26.1	13	25	0	8.7	65	4	330 410 412 417	92		0072830081375	cup:137.9
 Tillamook Zero Sugar Mini Snack Stick	444	33.3	0	33.3	0	0	16.7	1444	4		9		0051943304267
-Tuk In Curry In-A-Naan Chicken Tikka	193	9.7	22	6.9	3.5	2.5	1.5	315		282	180		5060460300091
+Tuk In Curry In-A-Naan Chicken Tikka	193	9.7	22	6.9	3.5	2.5	1.5	315		282	180		5060460300091	pack:180
 Maya Kaimal Tikka Masala Indian Simmer Sauce	136	1.8	8.9	12.5	5.4	1.8	3.6	464	3		56		0858034006181
 Solti Sol ti chlorophyll aloe superade	9	0	2.3	0	1.8			10	4	140	440	1	0856852007069
 Tillamook Extra Sharp Cheddar Cheese	429	21.4	3.6	35.7	0	0	21.4	714	4	160b	28		0072830002868
 Tillamook Kosher Medium Cheddar	423	21.2	3.5	35.3	0	0	21.2	705	4	160b	28		0072830005616
-Tillamook Pepper Jack	400	20	4	32	0	0	20	760	3		25		0072830030137
-Global, snack time, stack pack salted crackers	500	7.1	64.3	25	10.7	3.6	8.9	1036	4	223 270 319 322 500 503	28		0876274001858
+Tillamook Pepper Jack	400	20	4	32	0	0	20	760	3		25		0072830030137	slice:25
+Global, snack time, stack pack salted crackers	500	7.1	64.3	25	10.7	3.6	8.9	1036	4	223 270 319 322 500 503	28		0876274001858	cracker:3.5
 Sprett Tine Junior Yoghurt	73	7.1	7.3	1.7	6.7	0.3	1.1	31	4		90		7038010063459
 Cheez-It White Cheddar Grips Mighty Tiny Baked Snack Crackers	520	8	64	24	0	0	6	720	4	260 270 322 330 500 621	25		02417714
 Jolly Time Organic Pop Corn Yellow	458	12.1	78.8	3		18.2					33		0028190001751
@@ -237,37 +237,37 @@ Tillamook Country Smoker Beef Jerky Original	250	50	0	5.4	0	0	1.8	1786	4		28		00
 Tillamook Peaches and Cream	211	3.2	27.4	10.5	23.2	0.7	6.3	47	4	296 330 410 412 417	95		0072830081252
 BEYOND STEAK PLANT-BASED SEARED TIPS Korean BBQ-Style	216	22.7	14.8	6.8	5.7	1.1	1.1	409	-		88		0810057291258
 Great Value Tilapia Skinless Fillets	80	18.6	0	1.3	0	0	0.4	40			113		0078742126623
-Sol-ti Turmeric SuperShot	32	1.6	6.3	0	6.3	5.4	0	4	1		63		0856852007724
-Tillamook Colby Jack and Monterey Jack Cheese	381	19	4.8	33.3	4.7	0	19	714	4	160b	21		0072830007214
-Tillamook Smoked Black Pepper	429	23.8	4.8	33.3	0	0	19	762	3		21		0072830000970
+Sol-ti Turmeric SuperShot	32	1.6	6.3	0	6.3	5.4	0	4	1		63		0856852007724	bottle:63
+Tillamook Colby Jack and Monterey Jack Cheese	381	19	4.8	33.3	4.7	0	19	714	4	160b	21		0072830007214	slice:21
+Tillamook Smoked Black Pepper	429	23.8	4.8	33.3	0	0	19	762	3		21		0072830000970	piece:21
 Bio's Cookies Ecológicas De Chufa Y Cacao (organic Tiger Nuts And Cocoa)	349	5.4	29.3	28.5	9.2	20.8	4.5	79	4				8437027515019
 Cadbury Timeout Chocolate Bar	527	6.7	60	28	45	2.1	16	140	4	322 442 476 500	100		7622210983251
 Tillamook Extra Sharp White Cheddar Cheese	393	25	0	32.1	0	0	21.4	607	3		28		0072830002875
 Tillamook Lowfat yogurt	88	5.3	15.3	1.2	12.3	0	0.9	41	4	330	170		0072830400091
-Tillamook Sour Cream	200	3.3	6.7	16.7	3.3	0	10	33	3		30		0072830703017
+Tillamook Sour Cream	200	3.3	6.7	16.7	3.3	0	10	33	3		30		0072830703017	tbsp:15
 Tipton-Grove Cranberry juice cocktail from concentrate	46	0	11.7	0	10.4			15	4		240	1	0051933052222
 Taste4 Tikka Masala Curry Paste	254	7	15	22	7.5	7	22	1101	4	160c 260 330	190		4056489895541
 Easy Tiger Austin Sourdough Boule	246	7	52.6	0	0		0	579	-				0637776484620
 Hacendado Remolacha En Tiras	35	1.8	6.4	0.5	5.3	0.9	0.1	551	-		100		8402001034732
 Good Tires Extra Fine Himalayan Pink Salt	0	0	0	0	0	0	0	420			1		0850007533977
-Maya Kimal Tikka Masala	143	1.8	8.9	10.7	5.4	1.8	2.5	482	-		56		0853325005560
+Maya Kimal Tikka Masala	143	1.8	8.9	10.7	5.4	1.8	2.5	482	-		56		0853325005560	cup:224
 Pleno Sabor Salsichas tipo Frankfurt	151	10	3	11	0.5		3.6	680	-		200		22013156
-Tic Tac Chewy! Sour Adventure	367	0	93.3	0	73.3			50	4	160a 270 296 325 330 334 414 903	30		0009800010271
+Tic Tac Chewy! Sour Adventure	367	0	93.3	0	73.3			50	4	160a 270 296 325 330 334 414 903	30		0009800010271	plece:1
 Tiptree Strawberry Preserve With Champagne	270	0	66	0	65		0	0	-				0043647737014
 Cucina Torta Tiramisù	398	3.7	53	18.4		1.1	9.6		-		100		4068706974281
 Yellowfin Tina in Olive Oil	186	25.6	0	9.6	0	0	1.6	449					0048000632678
 Sea Cuisine Tilapia	277	15.2	14.3	17.9	0.9	0.9	7.1	527	-		112		0035493003696
 Arnott's Tim Tam Dark	512	4.4	64.5	26.5	42.6	2	14.6	160	4	150 322 476	18		9310072012599
-Charlie Bigham's Chicken Tikka Masala and Pilau Rice	178	7	18.4	8.1	2.5	1.4	3.7	0	4	160c 260	403		5033665212407
+Charlie Bigham's Chicken Tikka Masala and Pilau Rice	178	7	18.4	8.1	2.5	1.4	3.7	0	4	160c 260	403		5033665212407	container:403
 Tiba Tempeh Mince	183	22	5	8	0	6.5		4	1		100		8720892384096
-Tilda Golden Vegetable Rice	131	2.7	24.8	2	1	1.6	0.3	228	4		125		5011157996752
+Tilda Golden Vegetable Rice	131	2.7	24.8	2	1	1.6	0.3	228	4		125		5011157996752	pack:250
 Tim’s Dairy Greek Style Vanilla Bio-Live Yogurt	143	5	9.2	9.1	8.5	0	5.6	67	4				5022463450944
 Tilda Steamed Egg Fried Rice	136	3.2	23.6	2.8	0.7	1.7	0.5	193	3		125		5011157888125
 Tideford Organic Mexican Corn & Red Pepper	55	1.2	6.8	2.1	3	1.7	1	165	3				5036589257578
-Tideford Organics Thai Green Vegetable Soup	41	1.4	4.1	1.9	1.8	1.8	1.5	220	-		560		5034124007664
+Tideford Organics Thai Green Vegetable Soup	41	1.4	4.1	1.9	1.8	1.8	1.5	220	-		560		5034124007664	pot:560
 Tesco Gluten Free Tiger Bloomer	241	4	40.4	5.9	2	5.5	0.5	296	-				5059697252921
 Tim Hortons Salted Caramel Chewy Granola Bars	400	3.3	73.3	10	30	3.3	3.3	533	4	160b 322 422	30		0063209141974
-Donut Time Glazed Donuts	357	7.1	57.1	11.9	21.4	2.4	6	155	4	1100 1520 282 322 330 433 450 471 481 500	42		0771856465793
+Donut Time Glazed Donuts	357	7.1	57.1	11.9	21.4	2.4	6	155	4	1100 1520 282 322 330 433 450 471 481 500	42		0771856465793	donut:42
 Fruitropic Pineapple Tidbits in a Light Syrup	72	0.6	16.8	0	15.6	0.6	0	0	3	330	167	1	0667888054053
 Post Chocolate Glazed Timbits Flavoured Cereal	389	2.8	88.9	4.2	47.2	2.8	0.8	361	4	150a 339	36		0628154337928
 Tim Hortons Peach-Passion	42	0	10.8	0	10.4	0	0	2	4	160c 999	473	1	0063209168162
@@ -276,24 +276,24 @@ Tiramisu	305	3.2	33	16.1	19		12.2	80	4	270 401 420 428 450 471 472b 500	80		2002
 Tic Tac TicTac Fresh Mint-Menthe Fraîcheur	397	0.1	97.5	0.5	94.5		0.5	11	4	414 572 903			0062020005410
 Tipiak Quinoa Gourmet	400	13.3	62.2	4.4	2.2	8.9	0.4	33	1		45		0081893010239
 Crispy Just Baked! • 🇨🇦TWI Savory Mathri • Methi Tikki	449	8.2	44.9	24.5	0	2	2	714	3		49		0627265012489
-Giant Tiger Marche Uncooked Stuffed Broccoli & Cheese Chicken Cutlettes	169	14.1	13.4	7.7	2.1	2.8	1.8	458	4	160b 202 322 412 415 425 460 500	142		0774223504156
+Giant Tiger Marche Uncooked Stuffed Broccoli & Cheese Chicken Cutlettes	169	14.1	13.4	7.7	2.1	2.8	1.8	458	4	160b 202 322 412 415 425 460 500	142		0774223504156	piece:142
 Jamieson Potassium 100 mg Timed Release	0	0	0	0					4	341 420 460 463 570 572	100		0064642021373
 Sharwood's Tikka Masala Curry Sauce	116	1.8	10.6	7	7.4	1.9	3	284	4	160c 270	105		5000197156868
-Tilda	128	3.2	28	2	0	0.8	0.4	0	3		125		0725299230401
-Tilda Wholegrain Steamed Basmati Rice	128	3.2	23.2	2	0	1.6	0.4	0	4		125		0725299070915
+Tilda	128	3.2	28	2	0	0.8	0.4	0	3		125		0725299230401	package:250
+Tilda Wholegrain Steamed Basmati Rice	128	3.2	23.2	2	0	1.6	0.4	0	4		125		0725299070915	package:250
 Arnotts TimTam caramel	38	0.4	5.2	1.8	3.8		1		4	160b 162 306 322 422 471			9310072022642
-Milanaise Farine à pizza tipo "00" biologique	367	13.3	73.3	1.3	0	3.3	0.3	3	1		30		0627062409536
+Milanaise Farine à pizza tipo "00" biologique	367	13.3	73.3	1.3	0	3.3	0.3	3	1		30		0627062409536	cup:120
 Nestlé Tiramisu Aero Truffle Bar	550	5	57.5	32.5	55	2.5	20	75	4	322	40		0059800301909
 Tim Hortons Apple Fritter Naturally Flavoured Cereal	406	3.1	84.4	6.2	34.4	3.1	0	469	4	150c 392	32		0628154420163
 Tim Hortons Birthday Cake Timbits Ice Cream	138	2.1	16	7.4	13.3	0	4.3	35	4	160b 322 407 410 412 414 471 903	188	1	0063209184551
 Tim Hortons Boston Cream Ice Cream	154	2.1	18.6	8	15.4	0.5	4.3	37	4	100 202 322 407 410 412 415 471 500	188	1	0063209196509
-Tim Hortons Butternut Squash Soup	32	0.8	6.4	0.6	1.6	0.8	0.4	252	4	330	250	1	0063209172015
+Tim Hortons Butternut Squash Soup	32	0.8	6.4	0.6	1.6	0.8	0.4	252	4	330	250	1	0063209172015	cp:250
 Tim Hortons Campfire S'mores Ice Cream	149	2.1	19.7	6.9	16	0	4.3	51	4	1101 150c 171 202 211 330 407 410 412 471 500 503	188	1	0063209196516
 Tim Hortons Double Chocolate Donut Ice Cream	149	2.7	17	8.5	13.8	1.1	4.3	37	4	407 410 412 471	188	1	0063209184575
 Tim Hortons Double Double Ice Cream	133	2.7	13.8	7.4	11.7	0	4.3	37	4	407 410 412 471	188	1	0063209196523
 Tim Hortons Maple Crunch Ice Cream	149	2.1	17	8	14.9	0	5.3	45	4	150c 322 407 410 412 471	188	1	0063209196493
 Tim Hortons Salted Caramel Iced Capp Ice Cream	144	2.1	16.5	8	14.9	0	5.3	56	4	322 331 407 410 412 471	188	1	0063209184537
-Tim hortons Chili	96	5.4	9.4	4.7	2.1	2.1	2.1	249	4	330	425		0063209126346
+Tim hortons Chili	96	5.4	9.4	4.7	2.1	2.1	2.1	249	4	330	425		0063209126346	can:425
 Tiniz Gummy Rope	362	3.5	88.5	0	80.8	0	0	0	4	296 422 428	26		0060631921655
 Tilda Wholegrain Pilau Microwave Basmati Rice Classics	136	2.9	22.6	3.1	0.4	3	0.5	112	4		125		5011157900025
 TILLA Tortilla Tortillas de blé	294	9.1	54.5	4.2	0.3	1.8	0.6	524	4				0628110666222
@@ -308,14 +308,14 @@ Great Value Pineapple Tidbits	60	0.7	15.3	0	13.3	0	0	0					0628915611861
 Plant Menu Tikka Tempeh Pieces	168	14.1	8.3	7.1	3.9	5.9	1	501	4	160c 202	99		4061463920393
 Tao Ti Green Tea with Honey	14	0	4	0	3.2	0	0	36	3		250	1	4892214250267
 The Gym Kitchen Tikka Lentils	116	8.6	12	2.5	1.2	5.2	0.3	220	4	160c 412			5060084349384
-Tia Rosa Large White Flour Tortillas	281	7.8	43.8	9.4	1.6	1.6	3.9	516	4	202 270 282 930	64		0061497671821
-Tiba Tempeh Protein Bites Southern Style	190	20	3.7	9.7	1	5.8	1.5	826	4		60		5070002948223
+Tia Rosa Large White Flour Tortillas	281	7.8	43.8	9.4	1.6	1.6	3.9	516	4	202 270 282 930	64		0061497671821	tortilla:64
+Tiba Tempeh Protein Bites Southern Style	190	20	3.7	9.7	1	5.8	1.5	826	4		60		5070002948223	pack:60
 Tim Hortons Double Double Ice Coffee	76	1.8	10	3.2	9.7		1.8	0					0063209112592
-Tim Hortons Minestrone	36	1.6	6.8	0.2	2	1.6	0	276	4	330	250	1	0063209191832
+Tim Hortons Minestrone	36	1.6	6.8	0.2	2	1.6	0	276	4	330	250	1	0063209191832	cup:250
 Aagrah Tikka Masala	111	2.2	6.4	9	2.7	1.8	0.7		4	100 160c 172 330 551	100		5026531002073
 Tim Hortons French Vanilla Fine Grind Coffee	0	0	0	0					-				0063209095949
 Tim Hortons Mélange Original Café Mouture Fin	1	0.2	0.3	0	0		0	0					0063209112738
-Tina’s Bean & Cheese Burrito	221	8	36.3	5.3	0.9	2.7	1.3	354	4	160b 211 223 330 341 412 460 521 572	113		0079606511333
+Tina’s Bean & Cheese Burrito	221	8	36.3	5.3	0.9	2.7	1.3	354	4	160b 211 223 330 341 412 460 521 572	113		0079606511333	burrito:113
 Tio João	177	3	40	0	0	0	0	0	1		100		7893500125440
 Castello Tickler Extra Mature Devonshire Cheddar	416	25	0.5	35	0.5	0	22	1800	3				5000246728657
 Tim Hortons Black Coffee	0	0	0	0				4	-		250		0063209148447
@@ -323,13 +323,13 @@ Tim hortons Double double cream	267	2	26.7	13.3	26.7	0	10	100	4	331 407 410	15	1
 Tinkyada Organic Brown Rice Pasta Lasagne	341	8	72.7	2.8	0	2.3	0.6	0	-		88		0621683011352
 Tim Hortons FRENCH VANILLA CAPPUCCINO CREAMY, COSY	469	7.4	68.6	18.3	51.1	0.3	16.9	563			35		5022972009763
 Arnotts TimTam	528	5.6	66.7	27.8	44.4		13.9	153	-				9310072024554
-Castello Tickler Extra Mature Cheddar	433	26.7	3.3	33.3	0	0	23.3	733			30		0060466088622
-Catch of the Day Tilapia fish fillets	94	20	0	1.8			0.6	53	-		85		0061763060335
+Castello Tickler Extra Mature Cheddar	433	26.7	3.3	33.3	0	0	23.3	733			30		0060466088622	cm cube:10
+Catch of the Day Tilapia fish fillets	94	20	0	1.8			0.6	53	-		85		0061763060335	fillet:85
 Chapman’s Tiger Paw Sorbet Bar	164	0.5	29.1	5.5	23.6	0	3.6	9	-		55	1	0062942003372
-Giant Tiger Lean Ground Pork	230	19	0	16	0	0	6	65	-		100		0617411204882
+Giant Tiger Lean Ground Pork	230	19	0	16	0	0	6	65	-		100		0617411204882	cup:200
 High Liner Tilapia	164	17.1	9.3	6.4	1.4		0.7	171	-				0061763069628
 No Name Pineapple Tidbits In Pineapple Juice	56	0.8	14.4	0	12	0.8	0	0	-				0060383008581
-Tilda Steamed Lime & Cilantro Basmati Rice	128	2.4	23.2	3.2	0.8	0.4	2	120	4		250		0725299930776
+Tilda Steamed Lime & Cilantro Basmati Rice	128	2.4	23.2	3.2	0.8	0.4	2	120	4		250		0725299930776	package:250
 Tim Hortons Boston cream	433	6.7	70	15	33.3	3.3	8.3	267	-				0063209165581
 Tim Hortons Cappucino Beverage mix | Hot chocolate mix	393	3.6	85.7	7.1	67.9		7.1	536	-				0063209152826
 Tim Hortons Chocolat chaud	396	4.2	85.4	5.2	75		5.2	542	-				09990692
@@ -337,42 +337,42 @@ Titus Boneless Sardines fillets	189	21.1	0	8.9	0	0	1.7	289	-				6111239500774
 Irrésistibles Tisane menthe poivrée	58	3.5	5.3	0.8	5.3	7.4	0.2	30	1				0059749871976
 Sauce tikka masala	112	1.6	11.2	7.2	5.6	0.6	3.6	264	4	160c 270			0062608503376
 Tim Hortons Kcup dark roast coffee imported from canada	0	0	0	0				2	-		237	1	0063209112769
-Tim Hortons Original K-Cups	0	0	0	0				2	-		237	1	0063209083885
+Tim Hortons Original K-Cups	0	0	0	0				2	-		237	1	0063209083885	cup prepared:237
 Tic Tac Orange	333	0	66.7	0	66.7	0	0	0	-				0062020125620
 Tipiak Couscous Gourmet	349	14.3	60.3	3.2	9.5		0.5	619	-				0081893011045
 Tipiak Grains Delight	333	15.6	64.4	3.3	2.2	6.7	0.4	0	-				0081893020948
 Tipiak Lemon Mint Couscous	381	12.7	71.4	4	6.3		0.8	1127	-				0081893008557
 Tim Hortons Apple Fritter Ice Cream	128	2.1	16.5	6.4	13.8	0	3.7		4	330 407 410 412 471			0063209184568
 Tipiak Perles EXPRESS Blé - Maïs	356	11.1	77.8	2.2	4.4	4.4	0	0	-		45		0081893011052
-Britannia Tiger biscuit	452	6.5	77.4	12.9	25.8	0	6.5	371	-		31		8901063151260
+Britannia Tiger biscuit	452	6.5	77.4	12.9	25.8	0	6.5	371	-		31		8901063151260	biscuit:3.9
 Castello Tickler	416	25	0.5	35	0.5	0	22	708	-		30		0059441183148
 Compliments Tisane menthe poivrée	267	0	66.7	0	66.7	0	0	0	-				0055742551501
-Fromagerie Bergeron Le Seigneur de Tilly	267	30	3.3	13.3	0	0	8.3	767	-		30		0062036654015
+Fromagerie Bergeron Le Seigneur de Tilly	267	30	3.3	13.3	0	0	8.3	767	-		30		0062036654015	cm cube:10
 Good Food For Good Tikka Masala Indian Cooking Sauce	50	1.7	8.3	0.8	3.3	1.7	0.7	350	-		60	1	0627843402688
 Kfi Tikka Masala Premium Cooking Sauce	112	1.6	6.4	9.6	2.4	0.8	4.8	368	-		125	1	0814668000155
 Mélange Tiramisu	429	9.5	85.7	4.8	71.4		2.4	95	-				0811578035000
 Pause poutine time	182	5.9	19.7	8.8	1.2		4.1	379	-				0857361001234
-Shicken Tikka Kebab Skewers	200	14.4	10.6	11.2	2.5	3.1	1.2	788	-		160		0850071104066
-Surati Tikha Gathiya	580	12	44	40	0	6	6		-		50		0068656002526
+Shicken Tikka Kebab Skewers	200	14.4	10.6	11.2	2.5	3.1	1.2	788	-		160		0850071104066	skewer:80
+Surati Tikha Gathiya	580	12	44	40	0	6	6		-		50		0068656002526	cup:50
 Tetley Tisane citron et zinc	0	1.1	0	0	0		0	0	-				0057174121017
 Tikka Masala	100	1	8	7	4		1.5	310	-				0069276130163
 Tilal Bakery	257	7.1	54.3	0.7	1.4	2.9	0	179	-				0627843115984
 Tilapia	88	18.4	0	1.2	0	0	0.4		-				0061483063890
 Tilda Egg Fried Rice	128	2.8	25.2	1.8	0.4	2	0.4	212	-		250		0725299931261
-Tim Hortons Apple Juice From Concentrate	47	0	11.7	0	11	0	0	10	-		300	1	0063209208004
+Tim Hortons Apple Juice From Concentrate	47	0	11.7	0	11	0	0	10	-		300	1	0063209208004	bottle:300
 Tim Hortons Hot Chocolate	90	2	11	3.5	10	1	3	200	-				0063209113001
 Tipiak Lentilles vertes	283	25	46.7	1.7	5		0.3	192	-				0081893020931
-Ben's Original Tikka Masala Bistro Express Rice	183	3.8	34.2	3.3	1.2	0.4	0.4	200	-		240		0058496465681
+Ben's Original Tikka Masala Bistro Express Rice	183	3.8	34.2	3.3	1.2	0.4	0.4	200	-		240		0058496465681	pouch:240
 Tim Hortons Thé vert	21	1.3	2.2	0.3	0.7	2	0.1	15					0063209107512
 Tilda Sweet Chili & Lime Steamed Basmati Rice	128	2.4	24	2.4	1.6	0.8	0.8	224	-				0725299930844
 Tinkyada Organic Brown Rice Pasta Elbow	364	6.8	79.5	2.8	0	2.3	0.6		-				0621683010553
 Casa Das Tias Creamy Dill Pickle Aïoli	600	0.7	6.7	60	0	0	3.3	467	-		15	1	0628176021676
-Fratelli Sicilia Tiramisù	348	5.6	48.8	14.4	28.8	1.2	7.5	154	-		80		8056093852530
-Giant Tiger Marche Blueberry Muffin	360	5	48	16	25	2	10	400	-		100		0774223506778
-Hardbite Tikka Masala Chip	480	10	60	24	8	8	3	440	-		50		0673513101108
-Lindt Lindor Tiramisu	632	5.3	44.7	47.4	42.1	2.6	34.2	92	-		38		0743434018325
-Marché Giant Tiger Cranberry Lemon Granola	430	7	67	15	27	7	3.5	170	-		100		0774223560084
-Sicilian Ice Cream Tiramisu Ice Cream	112	1.1	13.8	5.9	11.7	0	3.7	21	-		188	1	0771146010184
+Fratelli Sicilia Tiramisù	348	5.6	48.8	14.4	28.8	1.2	7.5	154	-		80		8056093852530	piece:80
+Giant Tiger Marche Blueberry Muffin	360	5	48	16	25	2	10	400	-		100		0774223506778	muffin:100
+Hardbite Tikka Masala Chip	480	10	60	24	8	8	3	440	-		50		0673513101108	chip:2
+Lindt Lindor Tiramisu	632	5.3	44.7	47.4	42.1	2.6	34.2	92	-		38		0743434018325	ball:12.7
+Marché Giant Tiger Cranberry Lemon Granola	430	7	67	15	27	7	3.5	170	-		100		0774223560084	cup:100
+Sicilian Ice Cream Tiramisu Ice Cream	112	1.1	13.8	5.9	11.7	0	3.7	21	-		188	1	0771146010184	cup:250.7
 Tirma Ambrosias	530	8.4	56	30	44	1.4		224	-		100		8410085422604
 Chicken Tikki Masala	73	6.5	7.6	1.7	1.9		0.4	214	-				0072655220195
 Cornet De Tire à L’érable	364	0	90.9	0	63.6	0	0	0	-				0627218600015
@@ -387,30 +387,30 @@ Cadbury Timeout Wafer	525	5	64.4	28.2	45	2	15.3	79	4	322 442 476 500 503	20		762
 Sharwood's Reduced Fat Tikka Masala Curry Sauce	73	1.5	9.5	2.9	6	1.6	2.1	314	4	160c	105		5000354906640
 Tidman's Natural Rock Salt	0	0	0	0	0	0	0	39100	2				5011428000096
 Milbona HIGH PROTEIN Tiramisù	191	11.6	23.7	5.2	5.9	2.8	3.1	83	4	270 428 450 471 500 965	90		4335619027909
-Deluxe Tikka Masala 2 Step Cooking Sauce	86	2	6.6	5.1	3.9	2.6	1.7	328	4	160c 270	180		4056489895572
+Deluxe Tikka Masala 2 Step Cooking Sauce	86	2	6.6	5.1	3.9	2.6	1.7	328	4	160c 270	180		4056489895572	jar:360
 Tilda Saag Aloo Rice	125	2.8	22.1	3	0.5	1.5	0.4	267	4		125		5011157560359
 Tims Raspberry Greek Family Yogurt	140	3.7	11.3	8.5	11.3	0.4	5.9	100	4	330			5022463450968
-Arnott's TimTam Chewy Caramel	493	4.2	64.9	23.6	45.4	1.5	13.5	140			19		9310072034577
+Arnott's TimTam Chewy Caramel	493	4.2	64.9	23.6	45.4	1.5	13.5	140			19		9310072034577	biscuit:19.4
 Gymkhana Tikka Masala Cooking Sauce	111	2	6.8	8.6	5.6	1.3	2.8	472	3		100		5065015354826
-Tina Tempeh Roasted Protein Bites	177	20	4.3	7.6	3	5.9	1.4	360	3		60		5070002948230
+Tina Tempeh Roasted Protein Bites	177	20	4.3	7.6	3	5.9	1.4	360	3		60		5070002948230	pack:60
 Tilda Wholegrain Brown Basmati Rice	351	8.6	71.2	2.8	1.1	3.4	0.6	7	1		100		5011157670119
 Shasta Tiki Punch Tiki Punch	42	0	11	0	11	0	0	10	4	129 212 330 414 955	355	1	04241423
-David Rio Tiger spice chai	99	3.8	16	2.6	14	0.5	2.3	59	4	322 340 471	28		0658564803980
+David Rio Tiger spice chai	99	3.8	16	2.6	14	0.5	2.3	59	4	322 340 471	28		0658564803980	heaping tbsp:14
 Kohinoor Tikka Masala Cooking Sauce	78	1.5	7.6	4.2	6.5	2	2.5	630	4				5056617600022
-Tago Deliciously baked cookies biscuits with tiramisu flavored cream	533	6.7	56.7	30	36.7	3.3	16.7	117	4	150c 322 476 500 503	30		5908310287317
-Aldi Tikka Masala	74	1.5	7.7	3.8	3.4		0.7	272	4	160c 170 270 330	125		4088600161891
+Tago Deliciously baked cookies biscuits with tiramisu flavored cream	533	6.7	56.7	30	36.7	3.3	16.7	117	4	150c 322 476 500 503	30		5908310287317	biscuit:15
+Aldi Tikka Masala	74	1.5	7.7	3.8	3.4		0.7	272	4	160c 170 270 330	125		4088600161891	jar:500
 Camino Real Foods Tina's Big Chimichanga	300	7.5	33.9	14.5	1.8	3.1	5.3	498	4	150c 223 330 341 412 450 460 572	227		0079606065478
 E.Wedel Milk chocolate with tiramisu flavour filling	524	5.5	58	29	57	1.3	15	100	4	1103 420 476 500 503	16		5901588017617
 Jolly Time Select yellow popcorn	333	12.1	78.8	3		18.2					33		0028190003090
 La Tisanière Drainage et élimination	1	0	0	0	0		0	0	4				3042061410197
-Tip Top Digestive Health Soft Wholemeal	233	11.3	46.2	3.8	3.1	7.7	0.8	356	4	412 472e 481	72		9339423010220
+Tip Top Digestive Health Soft Wholemeal	233	11.3	46.2	3.8	3.1	7.7	0.8	356	4	412 472e 481	72		9339423010220	slice:36
 Mr. Beverages Old Time Cocktail Mixes Alphonso mango lassi, alphonso mango	68	3.4	8	3.4	7.6	0.4	1.7	68			237	1	0793573477262
 Tika Artesan Foods Papas Ramitas	528	6.1	49.5	34	1.2	0	3.2	344	3		25		7804630010933
 Tim Hortons Original Blend Ground Coffee	397	14.4	40.2	15.4		19.8		74	1				0063209009922
-Tide Bee Proud Clover Honey	120	9.2	19	0.5	15		0.1	6648	2		21		0078742153865
+Tide Bee Proud Clover Honey	120	9.2	19	0.5	15		0.1	6648	2		21		0078742153865	tbsp:21
 Asda Milkybar TIKKA CHICKEN BREAST SLICES In our Tikka	132	26	1.8	1.9	1.4	1.1	0.4	112	4	160c 260 261 270 327 330	100		5063089131787
-Fruit by the Foot Berry Tie-Dye	381	0	81	4.8	47.6	0	2.4	238	4	129 133 296 330 331 410 415	21		0016000277007
-Root berry Tikka Masala	109	5.6	13.5	4.1	1.8	1.5	0.9	179	3	330	340		0850031740013
+Fruit by the Foot Berry Tie-Dye	381	0	81	4.8	47.6	0	2.4	238	4	129 133 296 330 331 410 415	21		0016000277007	roll:21
+Root berry Tikka Masala	109	5.6	13.5	4.1	1.8	1.5	0.9	179	3	330	340		0850031740013	meal:340
 Arnott's TimTam Original	514	5.4	64.9	27	45.9	0	16.2	162	4	102 110 129 133 150c 322 476 500 503	37		9310072036199
 Better Goods Nut and Peanut Free Tiramisu Protein Bar	418	23.6	54.5	14.5	16.4	18.2	8.2	309	4	1200 406 422	55		0194346388615
 Chef Bombay Chicken Tikka Masala	105	6.7	13	3.2	1.1	1.1	0.4	133	4	330 440	285		0818745002346
@@ -420,65 +420,65 @@ Sol-ti GINGER BEET SuperShot	40	0	9.5	0	4.9	0.5	0.1	0	1		63		0810131350260
 Tic Tac Spearmint	390	0.1	95.9	0.4	92.8		0.4	11	4	414 470 903			8000500165607
 Tic tac fresh mints	0	0	0	0	0		0	0	4	414 572 903			0009800007219
 Tigo Yogurt Griego Bebible Arándano conChía	90	3	11	4	6		2.5	40	4	1442 202 211 330 428 440 950 955 960a	200		7755073001807
-Tillamook Caramel Swirl Ice Cream	232	4.2	29.5	10.5	26.3	0	7.4	100	4	412 417 440	95		0072830081276
+Tillamook Caramel Swirl Ice Cream	232	4.2	29.5	10.5	26.3	0	7.4	100	4	412 417 440	95		0072830081276	cup:142.4
 Tillamook Country Smoker Old Fashioned Beef Jerky	286	35.7	25	5.4	25	0	1.8	1857	4		28		0051943050218
 Tillamook Havarti Cheese	400	20	0	35	0	0	20	675			20		0072830030151
 Tillamook Medium Cheddar Cheese	429	23.8	4.8	33.3	0	0	21.4	714	4	160b	21		0072830000758
-Tillamook Medium Cheddar Farmstyle Shreds	429	21.4	3.6	35.7	0	0	21.4	714	4	160b 235	28		0072830015011
+Tillamook Medium Cheddar Farmstyle Shreds	429	21.4	3.6	35.7	0	0	21.4	714	4	160b 235	28		0072830015011	cup:112
 Tillamook Spicy Colby Jack	381	23.8	4.8	33.3	0	0	19	619	3		21		0072830030205
 Tillamook Swiss Natural Cheese	393	32.1	3.6	28.6	0	0	17.9	218	3		28		0072830008099
 Time Wise Tomato Basil Rotini Pasta	92	4	16.4	1.8	2.4	2.4	0.2	308	3		250		0056725705515
 Tims Natural Greek yogurt	127	5.2	5	10	3.5	0	6.3	71			100		5022463500922
 Titus Sardines in Soybean Oil	176	16.8	0	11.2	0	0	2.8	216	3		125		6111239000236
-Balanced Tiger Chocolate Chip Cookie Dough	432	25	47.7	15.9	15.9	4.5	5.7	34	4	322 422	44		0850043619017
-Eng Bee Tin Premium Hopia Mong	333	8	53.3	9.3	24	2.7	5.3	895	3		75		4804889008050
-Konex-Tiva Grape Leaves stuffed with rice	126	2.1	13.6	6.3	1.7	3	0.7	480	3	330	85		3800018506795
-Signature Select Chicken Tikka Masala	122	6.3	15.3	3.9	1.6	0.8	0.8	298	4	392	255		0021130155750
-Tillamook Spicy Mexican Blend Farmstyle Shreds	393	21.4	7.1	32.1	0	0	21.4	726	3		28		0072830011242
-Trader Joe's Beary Tiny Gummies	333	3.3	76.7	0	63.3			0	4	330 428 903	30		00636681
+Balanced Tiger Chocolate Chip Cookie Dough	432	25	47.7	15.9	15.9	4.5	5.7	34	4	322 422	44		0850043619017	bar:44
+Eng Bee Tin Premium Hopia Mong	333	8	53.3	9.3	24	2.7	5.3	895	3		75		4804889008050	piece:37.5
+Konex-Tiva Grape Leaves stuffed with rice	126	2.1	13.6	6.3	1.7	3	0.7	480	3	330	85		3800018506795	piece:28.3
+Signature Select Chicken Tikka Masala	122	6.3	15.3	3.9	1.6	0.8	0.8	298	4	392	255		0021130155750	bowl:255
+Tillamook Spicy Mexican Blend Farmstyle Shreds	393	21.4	7.1	32.1	0	0	21.4	726	3		28		0072830011242	cup:112
+Trader Joe's Beary Tiny Gummies	333	3.3	76.7	0	63.3			0	4	330 428 903	30		00636681	piece:1
 Patak's Tikka Masala Simmer Sauce	62	0	7.8	3.1	3.1	0.7	1.2	281	3	270	64		0069276070315
-Reily Original Tiger Sauce	200	0	40	0	40		0	1900	4	150c 211 415	5	1	0075076100015
+Reily Original Tiger Sauce	200	0	40	0	40		0	1900	4	150c 211 415	5	1	0075076100015	tsp:5
 Sainsbury's Tiger Bread	241	8.3	46.5	2	2.9	2.1	0.3	319	4	300 500 503 920			00527811
 Tillamook Cream Cheese	357	7.1	7.1	35.7	7.1	0	21.4	375	3		28		0072830702300
-Tillamook Sharp Cheddar Natural Cheese	429	21.4	0	35.7	0	0	21.4	726	4	160b	28		0072830008020
-Pei Tien Biscuits Melange De Grains Au Gout Taro	586	3	49	42	10	2	20	80	3		10		4711162821803
+Tillamook Sharp Cheddar Natural Cheese	429	21.4	0	35.7	0	0	21.4	726	4	160b	28		0072830008020	slice:28
+Pei Tien Biscuits Melange De Grains Au Gout Taro	586	3	49	42	10	2	20	80	3		10		4711162821803	pieces:10
 Purple Carrot Plant Based Vegetable Tikka Masala	138	4.3	17.8	5.6	3.9	2.6	0.3	253			304		0072655040984
 Tesco Tiger Baton	288	9.1	57.4	2	3.6	2.2	0.5	472	4	300 450 920			5057753912444
 TiP Kaffeeweisser	562	1.8	60	35	17		34	180	-				4306188382485
-Tilda Coconut, Chilli & Lemongrass Basmati Rice	152	2.4	21.4	6	0.6	1.4	3.3	300	-		125		5011157888224
-Tillamook Chocolate chip cookie dough ice cream	253	3.2	30.5	13.7	27.4	0	8.4	84	4	322 417	95		0072830081115
+Tilda Coconut, Chilli & Lemongrass Basmati Rice	152	2.4	21.4	6	0.6	1.4	3.3	300	-		125		5011157888224	pack:250
+Tillamook Chocolate chip cookie dough ice cream	253	3.2	30.5	13.7	27.4	0	8.4	84	4	322 417	95		0072830081115	cup:143.9
 Tillamook Oregon Strawberry Ice Cream	211	3.2	26.3	10.5	25.3		6.3	47	4	330 410 417 418 440	95		0072830081108
 Tillamook White cheddar cheese with smoke flavored black pepper	429	21.4	3.6	35.7	0	0	21.4	750	4		28		0072830033404
-Tip Top Bakery Oatilicious Super Thick bread	243	10.4	41.6	3	1.8	4.1	0.5	371	4	263 472e 481	94		9415142008769
-Trader Joe's Tiny Fruity Cuties	405	4.8	83.3	7.1	31	4.8	0	405	4	160a 306	42		00831260
+Tip Top Bakery Oatilicious Super Thick bread	243	10.4	41.6	3	1.8	4.1	0.5	371	4	263 472e 481	94		9415142008769	slice:47
+Trader Joe's Tiny Fruity Cuties	405	4.8	83.3	7.1	31	4.8	0	405	4	160a 306	42		00831260	cup:33.6
 Crist Tim cristimSalam de sibiu	437	29.2	0.5	39.5	0.4		16.1		-				5941265020875
-Dole Pineapple Tidbits	60	1	15	0	14	1	0	0	1	330	113		0038900004071
+Dole Pineapple Tidbits	60	1	15	0	14	1	0	0	1	330	113		0038900004071	cup:113
 Friendly Market Tilapia	80	17.9	0	1.8	0	0	0.4	36	1		113		4099100041255
 Grefusa Tijuana Flavor Sunflower Seeds	263	13	1.4	22	0.8	3.8	2.4	1062	-		100		8413164023877
 Jolly Time Calorie healthy pop butter	324	8.8	70.6	5.9	2.9	11.8	1.5	706	4	322	34		0028190001119
 Libby's Pineapple Tidbits	80	0	20	0	18	1	0	0	-				0074584962634
 Patak’s Original Tikka Masala	111	0	14.3	6.3	6.3	3.2	0.8	429	4	160c 260 270 330	63		0069276100258
 Sol-ti Sol ti organic master cleanse superade	9	0	2.3	0	1.8	0		10	3		440	1	0856852007144
-Sukhi's Samosas Chicken Tikka Masala	318	10.6	32.9	15.3	3.5	2.4	2.4	365	4	1400 160c 341 415 450 500	85		0767226003498
+Sukhi's Samosas Chicken Tikka Masala	318	10.6	32.9	15.3	3.5	2.4	2.4	365	4	1400 160c 341 415 450 500	85		0767226003498	piece:28.3
 Taste from Asia Tikka Masala sauce	145	1.8	11	10	0.7	1.8	3	2	-		100		7611612121125
 Tea Time Peach Ice Tea	36	0	8.6	0	8.3		0		-			1	5290074004829
 Tillamook Chocolate Hazelnut Ice Cream	272	6.5	26.1	17.4	23.9	5.4	8.7	49	4	322 412 417	92		0072830081382
-Tillamook Cultured Reduced Fat Sour Cream	150	3.3	10	10	3.3	0	6.7	67	3		30		0072830702034
+Tillamook Cultured Reduced Fat Sour Cream	150	3.3	10	10	3.3	0	6.7	67	3		30		0072830702034	tbsp:15
 Tillamook Greek Yogurt Marionberry	93	9.3	10	2	8	0	1.3	27	4	330 412	150		0072830441360
 Tillamook Monterey jack cheese	393	21.4	3.6	32.1			21.4	750			28		0072830002035
 Jolly time, healthy pop butter	324	8.8	70.6	5.9		11.8	1.5	706	4	322	85		0028190007814
-Kroger Pineapple Tidbits, In Pineapple Juice	57	0.8	13.9	0	12.3	0.8	0	8	1	330	122		0011110831552
-Maya Kaimal Tikka Masala	143	1.8	8.9	10.7	5.4	1.8	2.5	482	4		56		0853325005706
+Kroger Pineapple Tidbits, In Pineapple Juice	57	0.8	13.9	0	12.3	0.8	0	8	1	330	122		0011110831552	cup:244
+Maya Kaimal Tikka Masala	143	1.8	8.9	10.7	5.4	1.8	2.5	482	4		56		0853325005706	cup:224
 Park Street Deli (Aldi) Sirloin Steak Tips With Gravy	120	15.5	1.4	5.6			3.2	339	4	306 415	142		4061464699663
 Park Street Deli Sirloin Steak Tips With Mushroom Gravy	107	15	1.4	5			2.5	329	4	415	140		4061464699670
 Tillamook Colby Jack	393	25	7.1	32.1	0	0	21.4	689	4	160b	28		0072830004336
 Tillamook Extra Sharp Cheddar	429	25	0	32.1	0	0	21.4	607	4	160b	28		0072830005555
-Tillamook Medium Cheddar Shredded Cheese	429	21.4	3.6	35.7	0	0	21.4	714	4	160b 235	28		0072830018012
+Tillamook Medium Cheddar Shredded Cheese	429	21.4	3.6	35.7	0	0	21.4	714	4	160b 235	28		0072830018012	cup:112
 Tillamook Sharp white cheddar cheese	429	21.4	3.6	35.7	0	0	21.4	607	3		28		0072830004503
-Tillamook Three Cheese Supreme Pizza	221	9.4	24.8	9.4	3.4	1.3	4	517	4	160b 160c	149		0810067725477
-Goya, tinapa, sardines in hot tomato sauce, hot	90	12.8	2.6	3.2	1.3	0	0.6	423	3		78		0041331036177
+Tillamook Three Cheese Supreme Pizza	221	9.4	24.8	9.4	3.4	1.3	4	517	4	160b 160c	149		0810067725477	pizza:596
+Goya, tinapa, sardines in hot tomato sauce, hot	90	12.8	2.6	3.2	1.3	0	0.6	423	3		78		0041331036177	can:156
 Park Street Deli Beef Sirloin Steak Tips With Gravy	115	11.5	3.5	6.2	0	0	3.5	522	-		113		4069365250822
-Tillamook California Peach	82	5.3	14.7	1.2	12.3	0	0.9	41	4	160b 296 330	170		0072830400084
+Tillamook California Peach	82	5.3	14.7	1.2	12.3	0	0.9	41	4	160b 296 330	170		0072830400084	container:170
 Tillamook Pepper Jack Cheese	393	21.4	3.6	32.1	0	0	21.4	689	3		28		0072830006132
 Tillamook Sharp Cheddar Cheddar Cheese	120	6	1	10	0	0	6	200	4	160b	28		0072830002028
 Tillamook Sharp White Natural Cheddar Cheese	393	25	0	32.1	0	0	21.4	617	3		28		0072830005609
@@ -486,42 +486,42 @@ Colonial Times Strawberry Blueberry Granola	240	8	36	8	8	5	1	0	3				061070896509
 Cook Chicken Tikka Masala	125	5.2	19	2.9	1.9	0.8	0.8	100	4	450 500			10001165
 Sol-ti GINGER SuperShot	32	1.6	6.3	0	6.3						63		0856852007731
 tic tac FRUIT FUS!ON Fruit Cocktail Flavoured	397	0.1	95.5	0.8	90.3		0.8	9	-				8000500462546
-China Time-honored Brand Soy Sauce	100	13.3	13.3	0	6.7	0	0	6467	-		15	1	6911567881169
+China Time-honored Brand Soy Sauce	100	13.3	13.3	0	6.7	0	0	6467	-		15	1	6911567881169	tbspi:15
 Continente Seleção Tiras de Salmão Fumado	203	23	0.5	12.2			1.9	1416	-		25		5601312992363
-Jolly Time Healthy Pop	324	8.8	70.6	5.9	2.9	11.8	1.5	706	4	322	34		0028190007210
-Publix Premium Blackened Tilapia	91	8.2	6.2	3.8	0.6	0.9	2.4	306	-		340		0041415137806
+Jolly Time Healthy Pop	324	8.8	70.6	5.9	2.9	11.8	1.5	706	4	322	34		0028190007210	tbsp:17
+Publix Premium Blackened Tilapia	91	8.2	6.2	3.8	0.6	0.9	2.4	306	-		340		0041415137806	package:340
 Rising Tide Skinless Salmon	123	20.3	0	4.4			0.9	75	-		113		0826504740323
-Stick Tine Bulgogi Korean Barbecue Sauce	150	0	35	0	30			1350	4	330 338 415	20		0020138152648
-Tillamook Mexican Blend Shreds	393	21.4	3.6	32.1			21.4	679		235	28		0072830011259
-Tillamook Sea Salt & Honeycomb Ice Cream	242	3.2	33.7	11.6	31.6		7.4	274			95		0072830075411
-Tim's Potatoe Chips	541	7.1	58.8	30.6	0	4.7	3.5	424	-		42		0011594022019
+Stick Tine Bulgogi Korean Barbecue Sauce	150	0	35	0	30			1350	4	330 338 415	20		0020138152648	tbsp:20
+Tillamook Mexican Blend Shreds	393	21.4	3.6	32.1			21.4	679		235	28		0072830011259	cup:112
+Tillamook Sea Salt & Honeycomb Ice Cream	242	3.2	33.7	11.6	31.6		7.4	274			95		0072830075411	cup:142.4
+Tim's Potatoe Chips	541	7.1	58.8	30.6	0	4.7	3.5	424	-		42		0011594022019	bag:42.5
 Trader Joe's Shrimp tikka masala	165	7	12	10.2	0		6.7	134	-				00662550
-Gardein Ultimate Plant-Based Ste'k Tips	124	20.4	5.3	4.4	0.9	0	0.4	0	-		113		0874267008006
+Gardein Ultimate Plant-Based Ste'k Tips	124	20.4	5.3	4.4	0.9	0	0.4	0	-		113		0874267008006	cup:113
 Tiptree Quince jelly	279	0	66.7	0	61.7	1		150	-		6		0043647290014
 Queseria de Mi Sin Ti Cottage	106	9.5	3.4	3.8	3	0	2.3	200					7709313578741
-Bettergoods Tiramisu Gelato	220	4.1	29.3	8.9	26	0	6.5	49	-		123		0194346067220
-Mild tikka masala marinade spice paste	133	6.7	13.3	6.7	6.7	6.7	0	1400	4	260 270 330	15		11170761
-Tates Tiny Chocolate Chip Cookies	524	4.8	66.7	23.8	33.3	4.8	16.7	595	4	322 500	21		0810291009824
+Bettergoods Tiramisu Gelato	220	4.1	29.3	8.9	26	0	6.5	49	-		123		0194346067220	cup:184.4
+Mild tikka masala marinade spice paste	133	6.7	13.3	6.7	6.7	6.7	0	1400	4	260 270 330	15		11170761	tbsp:15
+Tates Tiny Chocolate Chip Cookies	524	4.8	66.7	23.8	33.3	4.8	16.7	595	4	322 500	21		0810291009824	bag:21
 Tickles pickles Kimchi	21	1.2	1.6	0.5	1.2	2.3			-		100		0737452886103
-Kroger Tie Dye Burst	161	4.6	27.6	4	21.8		2.9	75	-		78		0011110009203
+Kroger Tie Dye Burst	161	4.6	27.6	4	21.8		2.9	75	-		78		0011110009203	cup:116.4
 Old time GAMEDAY premium Long Rolls	264	9.4	50.9	3.8	5.7	0	0	434	-				0071010126806
 Aldi Tilts cinnamon bun sensation	127	8	16	3.3	12.7	0.7	2.3	57	-				4099100153538
 Extra virgin olive oil tin	800	0	0	93.3	0		13.3	0	2				0656285170350
 Gallattine Tiscan Crackers	433	10	66.7	13.3		3.3	3.3	967	-		30		0073855919919
-H&B 10 Plant Tikka Masala Curry Sauce	59	1.6	8.1	1.7	4.9	2.6	1.3		-		340		5059604697951
+H&B 10 Plant Tikka Masala Curry Sauce	59	1.6	8.1	1.7	4.9	2.6	1.3		-		340		5059604697951	jar:340
 Nescafe 368127 Tiramisu Cappuccino	421	9.3	83.6	8.6		21.4		264	-				8445292403467
 Pineapple TIDBITS in extra light syrup	53	0	13.3	0	11.5	0.9	0	0	-				0850032259309
 Tiffany FINNS Salted Potato Chips	537	6.9	56.8	33.5	0.2	4.7	10.8	593	-				6291003015908
-Tillamook Orange And Cream	217	4.3	22.8	13	22.8	0	7.6	54	-		92		0072830081443
+Tillamook Orange And Cream	217	4.3	22.8	13	22.8	0	7.6	54	-		92		0072830081443	cup:138.1
 Tillamook Original smoked sausages	429	32.1	0	32.1	0	0	17.9	1464	-				0051943051727
 Time Wise Alfredo Penne Pasta	104	3.2	14.8	4	1.6	1.6	2.4	292	-		250		0056725705508
 Toblerone Tiny Dark	500	6.2	59.4	31.2	46.9	34.4	18.8		-		24		7622202271168
-Trader Joe's Teeny Tiny Pecan pies	422	4.4	44.4	26.7	26.7	2.2	10	400	-		45		00791212
+Trader Joe's Teeny Tiny Pecan pies	422	4.4	44.4	26.7	26.7	2.2	10	400	-		45		00791212	piece:45
 Cucina Tiramisu	264	4.5	31	12	20		9.6	64	-				4061462975431
 Kirkland Tiramisu	371	7.1	27.1	25.7	14.3			43	-		70		20110819
-Lidl Paneer Tikka Masala	188	5.5	16.1	11.8	3.9	1.2	5.9	271	-		255		4056489867012
-Sukhi’s Tikka Masala Sauce	83	0	8.3	5.8	5	1.7	1.7	700	-		60		0767226442112
-Tony's Chocolonely Tiny milk chocolate pretzel toffee	519	7.4	48.1	33.3	40.7	3.7	18.5	185	-		27		0850032676816
+Lidl Paneer Tikka Masala	188	5.5	16.1	11.8	3.9	1.2	5.9	271	-		255		4056489867012	tray:255
+Sukhi’s Tikka Masala Sauce	83	0	8.3	5.8	5	1.7	1.7	700	-		60		0767226442112	cup:240
+Tony's Chocolonely Tiny milk chocolate pretzel toffee	519	7.4	48.1	33.3	40.7	3.7	18.5	185	-		27		0850032676816	piece:9
 Wecken Salchichas cocidas tipo Bratwurst	266	13	0.5	23	0.5			865	-		100		8411763822051
 Pop time	500	7.1	67.9	17.9	28.6		0	786	-				0857220006165
 Alfajor Super Tincho	433	5	66.7	16.3	25.7	1	8.3	73	-				7798073620678
@@ -532,26 +532,26 @@ Tilda Indian Black Dhal	94	4.6	7.8	3.7	1.3	5.7	1.7	264	3				5011157997346
 Sainsbury's Chicken Tikka Masala	129	5.8	14.4	5	3.4	1.6	1.4	200	4	160c	400		00244978
 Genius Tiger bloomer	212	4.2	41	5.5	2	15.9	0.5	415	4	464 920	80		5060746961299
 BFree gluten free tiger rolls	300	3.1	48	8.2	5.8	11	0.6	440	4	422 450 461 500 920	55		5391521697097
-The Spice Tailor Tikka Masala Curry Paste	277	4	16	19.7	7.7	10	2.3	1587	3		30		5000354926815
+The Spice Tailor Tikka Masala Curry Paste	277	4	16	19.7	7.7	10	2.3	1587	3		30		5000354926815	pack:120
 Tilda Basmati Rice	351	7.8	77.7	0.8	0.5	1	0.2	4	1		137		5011157030401
 Waitrose Tikka masala sauce	80	1.3	7.4	4.6	4.1	2	1.1	228	4	160c 270	112		5000169619728
-PG Tips 210 Tea Bags	4	0.5	0.5	0.5	0.5	0	0.1	8	1		200		8720608036752
+PG Tips 210 Tea Bags	4	0.5	0.5	0.5	0.5	0	0.1	8	1		200		8720608036752	drink:200
 Tiger Tiger Udon japanese style noodles	137	4.4	28.1	0.6	0	3.1	0	120	4	270			5024448562291
-Tip Top Soft White Toast	232	9	42.6	2.6	2.7	8.1	0.4	324	4	471 472e 481	78		9339423004816
+Tip Top Soft White Toast	232	9	42.6	2.6	2.7	8.1	0.4	324	4	471 472e 481	78		9339423004816	slice:39
 Tilda Spicy mexican basmati rice	119	2.7	19.5	3.1	0.6	2.2	0.4	182	4	160c	125		5011157888187
 TimeOut	526	4.9	62	28	45		15	80	-				7622201769932
 Tipiak Cous Cous	342	11	66	2	1	7.5	0.2	0			100		3600900006460
 Tiptree Pure Ginger Jam	270	0	66	0	65	0	0	8	4	330 440			0043647340016
 Marks and Spencer Black Tiger prawn and cod coconut curry	97	7.5	3.7	5.7	1.1	0.5	3.7	192		330			29235063
 Ben's plant powered Tikka masala	91	4.1	10	2.8	3.3	4.8	1.1	340	4	160c	142		5010034013544
-Lazyday Chocolate Tiffin	477	2.9	50.5	29	36.4	2.9	12.7	94	4	160a 322 471	30		5060139660099
+Lazyday Chocolate Tiffin	477	2.9	50.5	29	36.4	2.9	12.7	94	4	160a 322 471	30		5060139660099	bar:30
 Tip Top The One whole meal bread	253	11.4	35.4	3.8	2.1	8.2	0.7	143	4	412 471 472e 481			9339423005035
 Tilda Lemon & Herbs Basmati Rice	138	2.6	26.1	2.2	0	1.2	0.4	118	3		125		5011157888323
 Unilever PG tips	1	0.1	0	0	0	0	0	0	4		200		8712423020214
 Marks & Spencers Just Add british tikka chicken fillets	137	27	2.6	1.8	2.6	1.1	0.5	300	3	330	165		29181278
-Chef Select High Protein Chicken Tikka With Kale & Rice	120	7.8	15	2.7	0.1	2.1	0.5	0	4	160c	380		4056489825111
-Dairylea Titon	518	3.9	69	19.1	57.4	0.7	11.1	236	4	322	36		4088600265377
-The Gym Kitchen Chicken Tikka Masala	96	8	11	1.6	3.5	2.1	0.4	146	4	160c 330	400		5060084348325
+Chef Select High Protein Chicken Tikka With Kale & Rice	120	7.8	15	2.7	0.1	2.1	0.5	0	4	160c	380		4056489825111	pack:380
+Dairylea Titon	518	3.9	69	19.1	57.4	0.7	11.1	236	4	322	36		4088600265377	bar:36
+The Gym Kitchen Chicken Tikka Masala	96	8	11	1.6	3.5	2.1	0.4	146	4	160c 330	400		5060084348325	pack:400
 Chicago town Double Pepperoni Tiger Crust	281	12	32	11	3.2	2.6	4	378	4	250 300 301 392 471 472e 479b 920	160		5019312094480
 Jacksons Tiger Bread	250	8.6	48	1.9	3.6	2	0.8	315	4	300 471 472 500 503 920	100		5056142401811
 Sainsbury's 2 Tiramisu Dessertd	248	4.3	33.2	9.3	21	0.9	7.5	60	4	1510 407 420 450 471 500			00443265
@@ -567,26 +567,26 @@ Morrisons Tiger Bloomer	0	0	0	0					-		100		0241278001058
 Tesco Plant Chef Vegetable tikka masala & rice	112	1.7	14.7	4.7	3.1	2	1.2	148	4	160c 440	377		5059697751806
 Aldi Tikka Masala cooking sauce	95	2.3	9	5.2	5.8	1.5	1.7	630	4	160c 270	100		4088600054421
 Deliotessen Fine Eating TIKKA BITES tikka flavoured Chicken Bites	268	11	14	18	4		4.7	720	4	450	100		4010198023244
-Tilda Tomato & Basil Basmati Rice	122	2.1	22.4	2.5	1	1.1	0.3	166	3		125		5011157888118
+Tilda Tomato & Basil Basmati Rice	122	2.1	22.4	2.5	1	1.1	0.3	166	3		125		5011157888118	pack:250
 Tick Tock Rooibos Tea Bags	1	0.1	0.2	0	0	0	0	0					5032558000855
 250ge Tilda GARLIC & HERBS RICE GLUTEN FREE Perfec	117	1.9	22.4	1.9	0.3	1.4	0.3	197	4		100		5011157997582
 Co-op GoodFuel Chicken Tikka Masala	107	7	11.8	3.2	1.7	1.8	1.2	26	3	500	400		5000129393590
 Sainsbury's Tikka Masala Fragrant Cooking Sauce	86	1.2	9.1	4.8	6.3	0.9	1.7	1	4	260 330	125		01374476
 Tideford Organics Moroccan spiced chickpea soup	77	3.9	9	2.2	1.5	3.6	1	204	3		300		5034124006308
-Aldi Chicken tikka masala	175	12.1	3.4	12.2	2.7	2	4.7	389	4	160c	217		4088600399911
+Aldi Chicken tikka masala	175	12.1	3.4	12.2	2.7	2	4.7	389	4	160c	217		4088600399911	half a pack:217
 Co Op Chicken Tikka Masala with Pilau Rice	118	6.5	13.5	4	2.2	1	1	165	4	100 160c	400		5000129322620
 Essentials Poulet Tikka Masala	128	5	16	4.9	2.7	0.7	2.5	280	-				27022009
 Tic Tac Fruit Adventure	391	0.1	94.4	0.5	91		0.5		4	100 120 160a 300 414 470b 903			8000500328972
 Tilda Riso	352	8	77	1.1	0.6	1.7	0.2	12	1		60		5011157620220
-GOSH! Aloo Tikki Bites	173	6.7	28.8	4.7	5.8	5.6	0.7	288	3		76		5036829757745
+GOSH! Aloo Tikki Bites	173	6.7	28.8	4.7	5.8	5.6	0.7	288	3		76		5036829757745	bite:19
 Tesco Low fat tikka masala cooking sauce	47	0.6	7.6	1.4	3.5		0.3	120	4	160c 260 270	100		5057753159030
 Tilda Firecracker	124	2.7	21.9	2.6	0.4	1.1	0.5	168	4	160c			5011157993645
 Marks & Spencer Ready To Eat Chicken Tikka Chicken Breast	132	25.2	1.9	2.4	1.4	0.5	0.7	142	4		100		00285117
 Sainsbury's Fragrant Tikka Curry Paste	80	2.5	8.6	2.7	3.9		0.4	396	4	160c 330			00278140
 Tesco Tiger Baguette	288	9.1	57.4	2	3.6	2.2	0.5	472	4	300 450 920	100		5057753932602
-The Bakery Tiger bloomer thick sliced	262	8.3	45	4.4	4	3.6	0.5	315	4	282 300 415 500 920	57		5057172980796
+The Bakery Tiger bloomer thick sliced	262	8.3	45	4.4	4	3.6	0.5	315	4	282 300 415 500 920	57		5057172980796	slice:57
 Tesco Tiramisu	225	4	30.6	8.1	18.8	1.3	6.6	80	-				5000436532279
-The Gym Kitchen High Protein Chicken Tikka No Mayo	208	13.7	23.7	6.1	3.4	1.9	1.9	166	-		190		5065020434360
+The Gym Kitchen High Protein Chicken Tikka No Mayo	208	13.7	23.7	6.1	3.4	1.9	1.9	166	-		190		5065020434360	wrap:95
 Tesco Tiger Bloomer Bread	245	7.8	47.2	1.9	5	3.8	0.2	379	-		58		5059697721106
 Tiger Bite Sriracha BBQ Sauce	159	1.3	32.7	2.1	26.9	2.1	0.3	1629	-		100		4088600561295
 Black Sheep Bakery White Tiger Bloomer	295	8	48.2	7.1	3.9	3.2	0.8	354	-				5060202391547
@@ -595,142 +595,142 @@ Tiger khan gold Traditional soy sauce 300 ml	34	4.5	4	0	2	0	0	4000		202	100		131
 Tilda Mushroom basmati rice	120	2.6	22.8	1.8	0.3	1.1	0.2	173	4	150a	125		5011157888170
 Bio Tiful Dairy Kefir cultured milk drink	59	3.5	4.8	2.9	2.8		2.1		1		250	1	5060337220408
 Jolly Time The Big Cheez Ultimate Cheddar Flavor	455	6.1	54.5	27.3	0	9.1	12.1	1090	4	322 392 621 627 631	33		0028190006794
-Marou Tien Giange 80% Single Origin Vietnam Dark Chocolate	605	9	43	44	23	9.5	28	2	3		32		8938505214740
-Chocolates Para Ti Intense Dark Chocolate	576	9.1	30.3	45.5	24.2	3	27.3	0	4	322	33		7771712001038
+Marou Tien Giange 80% Single Origin Vietnam Dark Chocolate	605	9	43	44	23	9.5	28	2	3		32		8938505214740	piece:32
+Chocolates Para Ti Intense Dark Chocolate	576	9.1	30.3	45.5	24.2	3	27.3	0	4	322	33		7771712001038	bar:99
 Marks & Spencer Christmas Gold Stag Shortbread Tim	516	5.7	58.5	28.2	14.7	2.7	16	300	3	500			29256297
 NENI am Tisch Hummus Kichererbsen & Olivenöl	190	8.4	8.6	12	1.2	6.9	2.2	440	3	202 330			9120051670012
 Sainsbury's Chicken Tikka Biryani	136	7.7	15.1	4.7	1.8	1.4	0.5	162	3		400		00246057
 Sainsbury's Tinned Sweetcorn	88	2.6	13.9	1.7	7.5	3.1	0.3	4	1		99		01298741
 Jolly Time Microwave Pop Corn	546	6.8	42	37	0	11	18	1220	4	160b 160c 300 322 392 621 635	100		0028190007791
-Jolly Time Microwave PopCorn - Butter Flavour	532	7.3	42	34.8	0.3	8.8	17.5	960	4		34		0028190007876
+Jolly Time Microwave PopCorn - Butter Flavour	532	7.3	42	34.8	0.3	8.8	17.5	960	4		34		0028190007876	tbsp:17
 Marks & Spencer Tikka Masala Sauce	182	1.8	7.2	15.8	4.8	2	3.9	360	4	160c 330			00687492
-Tiny Tots Finest Brisling Sardines in Extra Virgin Olive Oil	271	18.8	0	21.2	0	0	4.7	412	3		85		0034800005255
+Tiny Tots Finest Brisling Sardines in Extra Virgin Olive Oil	271	18.8	0	21.2	0	0	4.7	412	3		85		0034800005255	drained can:85
 Van Holten's Pickle Tin-A Pouch Dill Flavored Big Papa	0	0	0	0	0		0	1321	4	102 202	20		0038200000902
 Pg Tips, Pyramid Tea Bags, Black Tea	0	0	0	0	0	0	0	0	1		3		0667803000905
 Country Time Lemonade	44	0	11.1	0	10.6	0	0	14	4	102 202 330 385 392 452	360	1	0043000069950
 K-time Baked Twists Raspberry & Apple Flavour	405	3.2	64.9	7.8	32.4	7.8	1.4	146	4	1442 306 322 330 407 412 422 460 472a 501 551	37		9310055598447
 Prime Time Sweet Mini Peppers	29	1.2	5.9	0	3.5	1.2	0	0			85		0896315001319
 Tesco finest Chicken Tikka Masala with Saffron Pilau Rice	156	7	16.6	8.1	1.9	2.5	2.2	220	4	100 160c	370		5059697712487
-Tilda Basmati Rice - Sweet Chilli & Lime	130	2.5	24.4	2.2	1.5	1.2	0.4	223	4	160c	125		5011157900032
-Tillamook Smoked sausage	429	32.1	0	32.1	0	0	17.9	1429	3		28		0051943053769
+Tilda Basmati Rice - Sweet Chilli & Lime	130	2.5	24.4	2.2	1.5	1.2	0.4	223	4	160c	125		5011157900032	pack:250
+Tillamook Smoked sausage	429	32.1	0	32.1	0	0	17.9	1429	3		28		0051943053769	stick:9.3
 Tincarbell Tamago Pan	384	9.7	73.6	4.9	44.4	3	1.3	56	4	405			4942920020057
 AMA Time Jugo de Fruta Orgánico Pura Manzana Mango	50	0.5	11.4	0.2	11.2	0	0	2	1		300	1	7804658021041
-Kroger Tilapia	97	20.4	0	1.8	0	0	0.4	53			113		0011110860033
+Kroger Tilapia	97	20.4	0	1.8	0	0	0.4	53			113		0011110860033	fillet:113
 Mrs Tilly’s Belgian chocolate vegan fudge	446	0.5	80	14	71	0	8.3	40	4	422			5032015002293
 Quorn Tikka Massala with rice	114	4	17	3	2.8	1.3			4	100 160c 263 509	400		5051873004881
 Saffron Road Chicken Tikka Masala	124	9.2	15.2	3.5	1.4	1.1	0.9	194	3		283		0857063002003
 Saffron Road Tikka Masala Simmer Sauce	67	1.7	10	2.5	5	1.7	0.8	617	4	330 415	60		0857063002607
 Spice Magic Tikka masala	93	1.7	7.9	5.8	4.1	1.2	1.8	300	4	160c 270 330			5055159503754
 Tia's Granola Sugar & Raisin-Free	472	21.6	38.4	25.8	4.6	6	20.1	9	1				6008138000071
-Tiger Tiger Indonesian Satay Simmer Sauce	164	3.6	13.6	10.9	10	1.8	6.4	464	4	160c	110		0846462141833
+Tiger Tiger Indonesian Satay Simmer Sauce	164	3.6	13.6	10.9	10	1.8	6.4	464	4	160c	110		0846462141833	cup:220
 Tiger Tiger Ramen Chinese stir-fry noodles	155	4.9	28	2	0.5		0.3	197	4	270 401 501	100		5024448562307
-Tillamook Farmstyle Cut Mozzarella Shredded Cheese	286	21.4	7.1	17.9	3.6	0	10.7	653	3	235	28		0072830017015
+Tillamook Farmstyle Cut Mozzarella Shredded Cheese	286	21.4	7.1	17.9	3.6	0	10.7	653	3	235	28		0072830017015	cup:112
 Tinkyada Brown Rice Pasta Penne	210	4	44	2	0	2	0	0	1		55		0621683921156
 Tinkyáda Brown Rice Pasta Spirals	375	7.1	80.4	2.7	0.5	3.6	0	5	1		56		0621683921255
 Trader Joe's Tikka Masala Curry Sauce	144	4.8	8.8	11.2	4	1.6	1.6	320	4	160c	125		00730624
-Trader Joe's Vegan Tikka Masala with Cumin Rice	145	4.5	18.2	6.3	1.1	0.7	1.7	297	4	160c 414	269		00529419
-Dounut Time Glazed Donuts	370	6.5	54.3	15.2	23.9	2.2	7.6	217			46		0771856205221
-Sweet Earth Natural Foods Curry Tiger	118	7.1	16.1	2.8	5.1	3.5	1.4	255	4	412	255		0016741000049
-Tillamook Oregon Dark Cherry Ice Cream	221	3.2	23.2	12.6	23.2	0	7.4	53	4	330 412 417	95		0072830081238
+Trader Joe's Vegan Tikka Masala with Cumin Rice	145	4.5	18.2	6.3	1.1	0.7	1.7	297	4	160c 414	269		00529419	container:269
+Dounut Time Glazed Donuts	370	6.5	54.3	15.2	23.9	2.2	7.6	217			46		0771856205221	donut:46
+Sweet Earth Natural Foods Curry Tiger	118	7.1	16.1	2.8	5.1	3.5	1.4	255	4	412	255		0016741000049	package:255
+Tillamook Oregon Dark Cherry Ice Cream	221	3.2	23.2	12.6	23.2	0	7.4	53	4	330 412 417	95		0072830081238	cup:142.5
 Tip Natürliches Mineralwasser naturell	0	0	0	0	0	0	0	4	1			1	4335718173408
 Tip Raffinade Zucker	400	0	100	0	100		0	0					4306188424161
 Tiptree Pure Orange & Tangerine Marmalade	269	0	67	0	67		0	0	4	330 440			0043647410016
 Gardein Plant-Based Be'f Tips	165	16.5	8.2	7.1	1.2	0	0.6	412	4	340	85		0842234000513
 Lavazza Tierra - For Planet	397	14.4	40.2	15.4		19.8		74	1				8000070022225
-Bare Organic Tiger Nut Flour	464	3.6	64.3	25	21.4	14.3	5.4	0	1		28		0811079035875
-Chef Select Chicken Tikka Masala with Pilau Rice	186	7.8	19.2	7.1	1.4	1.3	2.8	232	4	160c	400		4056489823605
+Bare Organic Tiger Nut Flour	464	3.6	64.3	25	21.4	14.3	5.4	0	1		28		0811079035875	cup:112
+Chef Select Chicken Tikka Masala with Pilau Rice	186	7.8	19.2	7.1	1.4	1.3	2.8	232	4	160c	400		4056489823605	pack:400
 Heinz Beanz Tikka 390g	101	4.8	16	1.9	6.5	3.9	0.9	200	4				5000157154323
 Jelly time Popcorn	333	12.1	78.8	3	0	18.2	0	455			33		0760236150718
 Las Chicas Tinga Fiery Chipotle Cooking Paste	69	2.7	11.5	1.1	7.5	4.6	0.2	1240	3		100		5000157154101
 M&S Food Vegetable Tikka Masala	99	1.7	8.2	6.3	3.7	1.2	2.6	275	4	160c	200		29422319
 Squeaky Bean Kick of Tikka Chicken Style Pieces	223	20	12	9.7	5	3.1	1.3	354	4	160c 261 270 326 406	100		5010292969447
-Tillamook Cultured Sour Cream	200	3.3	6.7	16.7	3.3	0	10	51	1		30		0072830702010
+Tillamook Cultured Sour Cream	200	3.3	6.7	16.7	3.3	0	10	51	1		30		0072830702010	tbsp:15
 Balanced Tiger Vanilla Chai	432	25	45.5	18.2	11.4	4.5	4.5	34	4	322 422	44		0850043619031
 Bilash Tikka Masala Curry Paste	143	2.8	6.6	10.7	4.6	4.9	0.9	1012	4	160c	46		4061462479687
 Brach's Tiny conversation hearts	393	0	100	0	96.4	0	0	0	4	102 110 127 129 132 133 330 413 422 428			0041420073731
 Britannia Nice time cookies	160	2	26	5	10	0	3	90	4	322 450 471 500 503			8901063136687
 Burman's Spicy Tikka Masala	100	1.7	11.7	5	6.7	1.7	1.7	500	4	270	60		4099100261981
-Cadbury Time Out Milk Chocolate Covered Wafer	517	5.3	64	26	44	2.2	14	89	4	322 442 476 500 503	18		7622202224201
-Chocolate pei tien energy sticks, chocolate	594	3.5	49.5	42.2	5	0.2	19.8	231			10		4711162821896
+Cadbury Time Out Milk Chocolate Covered Wafer	517	5.3	64	26	44	2.2	14	89	4	322 442 476 500 503	18		7622202224201	bar:18
+Chocolate pei tien energy sticks, chocolate	594	3.5	49.5	42.2	5	0.2	19.8	231			10		4711162821896	piece:10
 Favorite Day Brookie Tiny Treat	429	3.6	53.6	25	32.1	3.6	5.4	196	4	322 341 450 500 516	28		0085239164341
 Jolly Time Blast O Butter Ultimate Theatre Style Butter	547	6.1	54.5	30.3	0	9.1	15.2	1030	4	160b 300 392			0028190009849
 Journey to India Chicken tikka masala	111	7.6	2.7	8.4	1.8	0.4	1.6	227	4	160c 260 330 407 415	225		4061459022971
 Kellogg's Grahams Crackers Original Tiger Bites	429	7.1	75	14.3	28.6	3.6	3.6	357	4	321 322 500	28		0030100402138
 Kevin's Sirloin Steak Tips With Gravy	121	15.7	1.4	5.7	0	0	3.2	343	4	306 415	140		0810264026612
 La Tiara Taco Shells	433	6.7	73.3	16.7	0	3.3	6.7	0	3		30		0046000144320
-Loacker Quadratini Tiramisu Bite Size Cream Filled Wafer Cookies	517	10.3	55.2	27.6	31	3.4	24.1	207	4	450 502	29		0076580004882
-M&S Our Best Ever Chicken Tikka Masala	158	13.5	4.2	9.5	2.7	0.9	3.9	280	4	160c	230		00953023
-Marks & Spencers Thick Cut Tiger Bloomer	262	8.7	47.2	3.4	2.6	3.7	0.3	393	4	300 500 503 920	100		29143511
-Member's Mark Tilapia Fillet Portions	80	15.9	0	1.3	0	0	0.4	159	4	452	113		0193968050689
+Loacker Quadratini Tiramisu Bite Size Cream Filled Wafer Cookies	517	10.3	55.2	27.6	31	3.4	24.1	207	4	450 502	29		0076580004882	cookie:3.6
+M&S Our Best Ever Chicken Tikka Masala	158	13.5	4.2	9.5	2.7	0.9	3.9	280	4	160c	230		00953023	pack:460
+Marks & Spencers Thick Cut Tiger Bloomer	262	8.7	47.2	3.4	2.6	3.7	0.3	393	4	300 500 503 920	100		29143511	slice:50
+Member's Mark Tilapia Fillet Portions	80	15.9	0	1.3	0	0	0.4	159	4	452	113		0193968050689	fillet:113
 Mercado Whole Tilapia	100	19	0	2	0	0	1	55	1		113		0011110628374
 Mi Tienda Agua De Coco	35	0	8.4	0.1	7.3	0.2	0	18			490	1	0041220178117
-Old Dutch Tiny Twists	321	7.1	71.4	1.8	3.6	3.6	0.3	1393	3		28		0074690072104
+Old Dutch Tiny Twists	321	7.1	71.4	1.8	3.6	3.6	0.3	1393	3		28		0074690072104	pretzel:1.8
 Park St. Deli Beef Sirloin Steak Tips with Mushroom Gravy	106	11.5	2.7	5.3	0	0	2.7	575	4		113		4069365250679
 Passage to India Tikka masala simmer sauce	85	2.1	8.5	3.7	4.3	2.1	0.4	660	4	160c 330 415	64		0879924005886
 Reily TryMe Tiger Seasoning	0	0	0	0	0		0	2000	4	160b 621			0075076200029
 Rold Gold Tiny Twists Cheddar Flavored Pretzels	393	7.1	78.6	5.4	3.6	1.8	0	1710	4	102 110 270 330 503 621 627 631	28		0028400021869
 Solo ITALIA Tiramisù	333	4.2	36	18	20	0.7	14	72	4	270 401 407 415 420 428 472b 500	65		8012901020553
-Spring Valley Bow Ties with Kasha	158	4.2	21.1	7.4	2.1	1.1	1.6	0	4	160a 211 322 471	95		0819620021063
+Spring Valley Bow Ties with Kasha	158	4.2	21.1	7.4	2.1	1.1	1.6	0	4	160a 211 322 471	95		0819620021063	cup:126.7
 Sukhi's Chicken Tikka Masala with Naan Bread & Basmati Rice	122	8	22.8	2.6	2.6	0.6	0.5	215	4	160c 415	312		0767226025056
 Tiba Tempeh Tau Kwa	250	24	7	12	0.3	7.2	1.5	520	4	270 412			8718868006073
 Tilda White & Brown White & Wholegrain Basmati Rice Blend	149	3.6	27.6	2	0.2		0.5	12			100		5011157888309
-Tillamook Chocolate Ice cream	232	4.2	23.2	13.7	22.1	1.1	8.4	53	4	412 417	95		0072830081030
+Tillamook Chocolate Ice cream	232	4.2	23.2	13.7	22.1	1.1	8.4	53	4	412 417	95		0072830081030	cup:142.4
 Tillamook Country Smoker Beef Sticks Original	312	31.2	0	18.8	0	0	9.4	1125	3	270	32		0051943311333
 Tillamook Country Smoker Spicy & Sweet Beef Jerky	286	32.1	25	7.1	17.9	7.1	3.6	1786	4				0051943103488
 Tillamook Country smoker zero sugar black pepper beef jerky	250	50	0	5.4	0	0	1.8	1786	4		28		0051943051246
 Tillamook French Vanilla Ice Cream	221	4.2	25.3	12.6	25.3	0.7	7.4	58	4	160b 330 410 412 415 417	95		0072830081085
 Tillamook Jalapeno honey farm style cream cheese spread	290	6.5	12.9	25.8	12.9	0	16.1	871	4	330 440	31		0072830702294
-Tillamook Smoked Medium Cheddar	429	23.8	4.8	33.3	0	0	21.4	714	4	160b	21		0072830030212
+Tillamook Smoked Medium Cheddar	429	23.8	4.8	33.3	0	0	21.4	714	4	160b	21		0072830030212	slice:21
 Tims Cascade style potato chips	500	7.1	53.6	28.6	3.6	7.1	3.6	893	-				0011594100434
-Tina's Beef & Bean Burrito	292	7.1	33.6	14.2	1.8	1.8	5.3	345	4	223 330 341 412 460 521	113		0079606010256
+Tina's Beef & Bean Burrito	292	7.1	33.6	14.2	1.8	1.8	5.3	345	4	223 330 341 412 460 521	113		0079606010256	burrito:113
 Tina’s Tina’ Red Hot Beef Burrtio	301	8	34.5	14.2	1.8	1.8	5.3	478	4	150c 223 330 341 412 460 521	113		0079606064334
-Tinkyada Brown Rice Pasta Lasagne	370	7.6	79.3	3.3	0	3.3	1.1	11	1		92		0621683921354
+Tinkyada Brown Rice Pasta Lasagne	370	7.6	79.3	3.3	0	3.3	1.1	11	1		92		0621683921354	piece:23
 Tiptree Ploughman’s Plum Chutney	210	0.8	51	0	51		0	560	4	440			0043647813060
 Trader Joe's Hold the cone Tips	500	6.7	66.7	23.3	36.7	6.7	13.3	117	4	322	30		00765701
-Trader Joe's Pumpkin Spiced teeny tiny Pretzels	484	6.5	67.7	22.6	41.9	3.2	19.4	677	4	160c 270 322 330	31		00686365
-Valu Time 100% Pure Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0011225028830
-Warburtons Tiger Bread	256	10.9	48.8	1.6	2.9	1.9	0.3	357	4	300 920	38		5010044012483
-Cafe Spice Chicken Tikka Masala With Basmati Saffron Rice	163	6.2	18.9	7	1.8	0.9	3.1	225	4	330	227		0825120004017
+Trader Joe's Pumpkin Spiced teeny tiny Pretzels	484	6.5	67.7	22.6	41.9	3.2	19.4	677	4	160c 270 322 330	31		00686365	pretzel:2.8
+Valu Time 100% Pure Canola Oil	857	0	0	100	0	0	7.1	0	2		14		0011225028830	tbsp:14
+Warburtons Tiger Bread	256	10.9	48.8	1.6	2.9	1.9	0.3	357	4	300 920	38		5010044012483	slice:37.5
+Cafe Spice Chicken Tikka Masala With Basmati Saffron Rice	163	6.2	18.9	7	1.8	0.9	3.1	225	4	330	227		0825120004017	package:454
 Ginsters Chicken Tikka Slice	228	8.2	21.7	17.9	1.9		7.8	220	-				5010718306405
 Grefusa Tijuana mix	530	13	43	33	5.7	5.7	4.9	826	4	160c 621	30		8413164026038
 HANDL Tyrol Tiroler Speck g.g.A. Bauchspeck	409	33	0.5	35	0.5		14	1600	4	250	100		4061458115797
 Jolly Time Healthy Pop Kettle Corn	294	8.8	58.8	1.5	0	11.8	0.3	941	4	1400 322	34		0028190001416
-Jolly Time Healthy Pop minis	324	8.8	70.6	5.9		11.8	1.5	706	4	322	34		0028190001812
+Jolly Time Healthy Pop minis	324	8.8	70.6	5.9		11.8	1.5	706	4	322	34		0028190001812	bag:34
 Lidl Tiramisu	289	3.6	36.1	14.5	19.3	1.2	10.8	42	4	270 401 410 420 428 450 500 570			20157562
 Lunch Buddies Pineapple Tidbits	53	0	14.2	0	12.4	0.9	0	0	1	330			4061462507366
 Morrisons times dairy Greek style	143	5	12	8.4	8.3	0.1	5.5	80			100		5022463175915
-Private Selection Tikka Masala	133	1.7	11.7	8.3	6.7	1.7	5	500	4	160c 322 415	60		0011110857934
-Siviero Maria Tiramisu Gelato	224	3.4	32	8.8	27	1.7	6.7	72	-		120		8006922078259
+Private Selection Tikka Masala	133	1.7	11.7	8.3	6.7	1.7	5	500	4	160c 322 415	60		0011110857934	cup:240
+Siviero Maria Tiramisu Gelato	224	3.4	32	8.8	27	1.7	6.7	72	-		120		8006922078259	cup:240
 Tia Lupita Chipotle	0	0	0	0	0	0	0	700	3		5		0861705000333
 Tia Lupita Salsa verde	100	0	0	10	0		0	500	3				0861705000302
-Tic Tac TicTic Chewy	367	0	93.3	0	73.3			50	4	160a 270 296 325 330 334 414 903	30		0009800010219
+Tic Tac TicTic Chewy	367	0	93.3	0	73.3			50	4	160a 270 296 325 330 334 414 903	30		0009800010219	piece:1
 Tigros Provola	289	24	0.9	21	0.9		13	480	-				8030582510583
 Tilda Long Grain Rice	133	2.8	25	1.9	0.8	1.7	0.8	8	3		125		5011157995472
-Tillamook Brownie Batter Ice Cream	239	5.4	29.3	13	23.9	5.4	7.6	87	4	322 412 417	92		0072830081399
-Tillamook Country Smoker Beef Jerky	286	35.7	25	5.4	25	0	1.8	1857	4	250 316	28		0051943287041
-Tillamook Country Smoker Spicy Jalapeño Smoked Sausages	429	32.1	0	32.1	0	0	17.9	1460	4		28		0051943053721
+Tillamook Brownie Batter Ice Cream	239	5.4	29.3	13	23.9	5.4	7.6	87	4	322 412 417	92		0072830081399	cup:137.9
+Tillamook Country Smoker Beef Jerky	286	35.7	25	5.4	25	0	1.8	1857	4	250 316	28		0051943287041	container:56
+Tillamook Country Smoker Spicy Jalapeño Smoked Sausages	429	32.1	0	32.1	0	0	17.9	1460	4		28		0051943053721	stick:9.3
 Tillamook Greek Yogurt Raspberry	93	9.3	10	2	8	0	1.3	23	4	330 412	150		0072830440035
-Tillamook Medium White Cheddar	429	21.4	3.6	35.7			21.4	714	3		28		0072830030113
+Tillamook Medium White Cheddar	429	21.4	3.6	35.7			21.4	714	3		28		0072830030113	slice:14
 Tillamook Swiss 9 Farmstyle Slices	360	28	4	28	0	0	18	300	3		25		0072830030007
 Tiparos Fish Sauce Fish Sauce	77	11	8	0	7	0	0	9856	3			1	0021723339994
 Tipton Grove Grape Juice	62	0.4	15.8	0	15		0	15	1		240	1	0051933124523
 Titus	238	24	0	15			4	250	3		100		6111239500132
-Trader Joe's Spinach & Ricotta Raviolini (Very Tiny Ravioli)	223	7.4	39.4	3.7	6.4	1.1	1.1	553	4	330	94		00789370
-Whole Foods Market Organic mild tikka masala sauce	100	1.7	8.3	6.7	3.3	1.7	3.3	491	4		60		0099482484231
+Trader Joe's Spinach & Ricotta Raviolini (Very Tiny Ravioli)	223	7.4	39.4	3.7	6.4	1.1	1.1	553	4	330	94		00789370	cup:94
+Whole Foods Market Organic mild tikka masala sauce	100	1.7	8.3	6.7	3.3	1.7	3.3	491	4		60		0099482484231	cup:240
 Wing-Time Wing time sauce buffalo wing hot	179	0	14.3	14.3	0	0	0	2000	4	415	14		0787135330034
 Fairmont Fish Market Tilapia	98	19.6	0	1.8	0	0	0.4	54	1		112		4061464001671
-Jolly time, microwave pop corn, butter light	382	8.8	64.7	11.8	2.9	8.8	4.4	824	4		34		0028190007852
+Jolly time, microwave pop corn, butter light	382	8.8	64.7	11.8	2.9	8.8	4.4	824	4		34		0028190007852	tbsp:17
 Kroger Bow ties enriched macaroni product	357	12.5	75	1.8	3.6	3.6			1		56		0011110843814
 Mars norge Tikka Masala 450g Bens Original	85	1.7	9.3	4.2	6.4	1.3	0.9	208			112		4002359015564
 Napoleon Tiny Smoked Oysters	200	21.2	0	11.8	0	0	2.9	294	3		85		0041253003141
-Tillamook Farmstyle Cut	429	21.4	7.1	35.7	0	3.6	21.4	762	3	235	28		0072830011280
-Tillamook Italian Blend Shredded Cheese	321	28.6	7.1	21.4			14.3	375	3	235	28		0072830011372
-Tillamook Muenster cheese	381	23.8	0	28.6			19	619	4	160b	21		0072830030892
-Tillamook Oregon Strawberry Yogurt	82	3.5	14.1	1.2	9.4	0	0.9	38	4	330	170		0072830030052
-Tillen Farms Merry Maraschino Cherries	200	0	40	0	40		0	0	4		5		0898655000182
-Tillen farms Bada Bing Cherries	10	0	2	0	2			0	4	330	5		0898655000212
+Tillamook Farmstyle Cut	429	21.4	7.1	35.7	0	3.6	21.4	762	3	235	28		0072830011280	cup:112
+Tillamook Italian Blend Shredded Cheese	321	28.6	7.1	21.4			14.3	375	3	235	28		0072830011372	cup:112
+Tillamook Muenster cheese	381	23.8	0	28.6			19	619	4	160b	21		0072830030892	slice:21
+Tillamook Oregon Strawberry Yogurt	82	3.5	14.1	1.2	9.4	0	0.9	38	4	330	170		0072830030052	cup:226.7
+Tillen Farms Merry Maraschino Cherries	200	0	40	0	40		0	0	4		5		0898655000182	cherry:5
+Tillen farms Bada Bing Cherries	10	0	2	0	2			0	4	330	5		0898655000212	cherry:5
 Timpson Red Dragon Table Grapes	40	0.9	9.1	0.2	9.1	1.5	0.1	40			100		0033383250793
-Tiny Hero Golden quinoa	378	13.3	71.1	5.6	4.4	11.1	0	0			45		0804879583745
+Tiny Hero Golden quinoa	378	13.3	71.1	5.6	4.4	11.1	0	0			45		0804879583745	cup:180
 Cadbury Dairy Milk Tiffin	509	7	59.5	26	56	2.1	15.5	112	4	442 476 500 503	100		5034660003915
 Deep Mango Titbit Katki Pickle	300	0	80	0	65	0	0	800	3		20		0011433117081
 Inspired Cuisine Protein Chicken Tikka Masala	106	7.9	12.5	2.4	2	1.4	0.8	164	4	160c	380		4061462108518
@@ -740,43 +740,43 @@ Marks & Spencers Best Ever Chicken Tikka Masala	158	8.2	14.5	7.2	3.2	1.3	2.6	248
 Roundy's Tilapia Fillets	97	18.6	0	2.6	0	0	0.4	22	1		113		0011150572293
 Safeway Boneless & Skinless Tilapia Fillets	118	24.7	1.2	1.2	0	0	0	47	1		85		0021130122813
 Sainsbury's Tiramisu Granola	432	9.6	67.5	12.3	19.2	6.3	2.7	12	4	322	45		5063334028282
-Tia Lupita Hot sauce	0	0	0	0				400	3		5		0861705000326
+Tia Lupita Hot sauce	0	0	0	0				400	3		5		0861705000326	tsp:5
 Tide Ford Organics Caribbean Sweet Potsto soup	48	0.7	7.9	1.3	2.7	1.5	0.8	228	3				5034124007763
-Tillamook Vanilla Bean	82	3.5	14.7	1.2	10	0	0.9	38	4	330	170		0072830400022
-Tip Top Soft White Bread Digestive Health	222	9.2	39.2	1.9	3.1	12.6	0.4	351	4	472e 481	72		9339423010213
+Tillamook Vanilla Bean	82	3.5	14.7	1.2	10	0	0.9	38	4	330	170		0072830400022	container:170
+Tip Top Soft White Bread Digestive Health	222	9.2	39.2	1.9	3.1	12.6	0.4	351	4	472e 481	72		9339423010213	slice:36
 Valu Time Mini Corn On The Cob	106	3.5	22.4	1.2	5.9	1.2	0	0	1		85		0011225036309
 Valu Time Onion Salt	0	0	0	0	0	0	0	36364	3		1		0011225557118
 Valu Time Real Mayonnaise	714	0	0	78.6	5.5	0	14.3	536	4		13		0011225095511
 Vita Fire Roasted Tilapia	113	16.9	4.2	3.2	1.4	0.7	0.7	317	3	330	142		0022635609120
 Asda Tikka masala cooking sauce	85	1.5	9.3	4.4	5.1	1.7	0.9	284	4	160c 260 330			5052449668704
-Bolani Chicken Tikka Masala Flatbread Sandwiches	256	11.6	23.3	11.6	4.7	4.7	4.7	512	4	330 341 450 471	43		0850032716574
+Bolani Chicken Tikka Masala Flatbread Sandwiches	256	11.6	23.3	11.6	4.7	4.7	4.7	512	4	330 341 450 471	43		0850032716574	flatbread:172
 Fremont [Fresh Market] Tilapia	80	15.8	0	1.8			0.4	36	1		112		4099100041279
 Gymkhana Tikka Masala	112	2.4	7.2	8.8	5.6	1.6	4	464	3		125		0860014094828
 Jolly Time American's Best White Pop Corn	8	0	2.1	0	0	0.4					240		0028190063049
-Maya kaimal Vegetable Tikka Masala	111	2.1	12.5	5.9	3.1	2.1	1.7	260	3		288		0853325005638
+Maya kaimal Vegetable Tikka Masala	111	2.1	12.5	5.9	3.1	2.1	1.7	260	3		288		0853325005638	container:288
 Patak's Pasta Tikka Masala	112	2.1	8.7	7	4.8	2.6	1.1	551	4	160c 270	100		5011308701532
-Quorn Tikka Masala With Rice	116	3.8	17.5	3	2.3	1.9	1	138	4	160c 263 509	400		5024593000754
+Quorn Tikka Masala With Rice	116	3.8	17.5	3	2.3	1.9	1	138	4	160c 263 509	400		5024593000754	cooked pack:400
 Sons Ltd Tiptree Mango Chutney	238	0	58	0	57	1.4	0	920	3	260			0043647832061
-Tcho Toffee Time	565	4.3	47.8	43.5	30.4	8.7	26.1	283	4	322	20		0812603019781
-Tijuana Mama Pickled Sausage	191	11.8	2.9	14.7	1.5		5.1	824	4	129 180 316	68		0026200391908
-Tillamook Chive & Onion Farmstyle Cream Cheese Spread	323	6.5	9.7	29	6.5		19.4	387	4		31		0072830702287
-Tillamook Chocolate chip ice cream	253	4.2	25.3	15.8	24.2	1.1	10.5	68	4	322 412 417	95		0072830081122
+Tcho Toffee Time	565	4.3	47.8	43.5	30.4	8.7	26.1	283	4	322	20		0812603019781	bar:20
+Tijuana Mama Pickled Sausage	191	11.8	2.9	14.7	1.5		5.1	824	4	129 180 316	68		0026200391908	sausage:68
+Tillamook Chive & Onion Farmstyle Cream Cheese Spread	323	6.5	9.7	29	6.5		19.4	387	4		31		0072830702287	tbsp:15.5
+Tillamook Chocolate chip ice cream	253	4.2	25.3	15.8	24.2	1.1	10.5	68	4	322 412 417	95		0072830081122	cup:142.4
 Tillamook Country Smoker Beef Jerkey	250	50	0	5.4	0	0	1.8	1786	4		28		0051943031996
 Tillamook Mountain Huckleberry Lowfat Yogurt	82	3.5	14.7	1.2	10	0	0.9	38	4	330	170		0072830403139
 Tillamook mint chocolate chip ice cream	253	4.2	26.3	14.7	25.3	1.1	9.5	53	4	322 412 417	95		0072830075343
-Tinkyada Brown Rice Pasta	375	8.1	79	3.2	0	3.2	0.8	0			62		0621683920555
+Tinkyada Brown Rice Pasta	375	8.1	79	3.2	0	3.2	0.8	0			62		0621683920555	cup:124
 Trident Seafoods Panko Breaded Tilapia	226	15	19	10	1	1	1	295	4	450 500			0028029117110
 365 Farm-Raised Tilapia Fillets	97	20.3	0	1.8	0	0	0.4	53	1		113		0099482532659
 Aldi Tilapia	98	19.6	0	1.8	0	0	0.4	54	-		112		4099100299328
-Ati Manel Lulas em tinta (squids in ink)	125	16.1	1.7	6	0.7		1	432	3		110		5600409202491
-Balanced Tiger Peanut Butter Chocolate	432	25	47.7	15.9	15.9	4.5	5.7	34	4	422	44		0850043619024
+Ati Manel Lulas em tinta (squids in ink)	125	16.1	1.7	6	0.7		1	432	3		110		5600409202491	can:110
+Balanced Tiger Peanut Butter Chocolate	432	25	47.7	15.9	15.9	4.5	5.7	34	4	422	44		0850043619024	bar:44
 Best Choice Brown Long Grain Tice	356	6.7	75.6	2.2	0	2.2	0		-				0070038623571
-Caprisun Roarin waters tropical tide fruit flavored water	3	0	0.6	0	0.6		0	8	4	330 960	177	1	0087684005989
+Caprisun Roarin waters tropical tide fruit flavored water	3	0	0.6	0	0.6		0	8	4	330 960	177	1	0087684005989	pouch:177
 Caribbean Flavor Pink Ting	150	0	37	0	32	0	0	0	4	290 330 331	300	1	0858629001324
 Chifles Sweet Plantain Strips / Tiritas de Plano Maduro	500	3.6	75	21.4	17.9	3.6	7.1	0					0071026002330
-Dole tropical Gold tidbits in oineappke juice	62	0	15	0	12.4	0.9	0	0	1	330	113		0038900774707
+Dole tropical Gold tidbits in oineappke juice	62	0	15	0	12.4	0.9	0	0	1	330	113		0038900774707	container:113
 Farfalle Bow Ties	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0075450041668
-Favorite Day Tiramisu	277	4.2	31.8	13.8	26.3	1.4	0	42	-		85		0085239157824
+Favorite Day Tiramisu	277	4.2	31.8	13.8	26.3	1.4	0	42	-		85		0085239157824	tray:340
 Fiesta Chicken Tinga Seasoning Mix	340	4.8	72.4	2	41.9	6.8	0.4	2911	4	160c 330 412	8		4088600446653
 First street farm raised skinless tilapia fillets	88	16.8	0	2.2	0	0	0.9	22			85		0041512123283
 Fremont Fish Market Tilapia	98	19.6	0	1.8	0	0	0.4	54	1		112		4061464009592
@@ -789,139 +789,139 @@ Kevin's Natural Food Tikka Masala Sauce	137	2	11.8	7.8	3.9	2	5.9	549	-		51		0810
 LIDL Chicken Tikka Masala	105	6.8	13.3	3.1	1.1	2.2	0.3	133	4	330 440			4056489310457
 Member's Mark Parmesan Encrusted Tilapia	220	12	23	8	1	3	1	200	4	102 110 450 500	100		0078742046402
 Mr. Beverages Old Time Cocktail Mixes Aloe Vera in Pire Water Wild Berry	15	0	3.8	0	3.6		0	0	4	327 330 331 418 466	240	1	0793573207203
-Ronzoni Bow Ties	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0071300800669
-Sharwood's Tikka Masala Simmer Sauce	112	1.6	10.4	7.2	4	0.8	4	304	4	160c 270	125		0062058103102
+Ronzoni Bow Ties	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0071300800669	cup:56
+Sharwood's Tikka Masala Simmer Sauce	112	1.6	10.4	7.2	4	0.8	4	304	4	160c 270	125		0062058103102	cup:250
 Simple Truth Freeze dried pineapple tidbits	357	3.6	92.9	0	67.9	10.7	0	0	-				0011110102515
 Skinner Bow ties	357	12.5	73.2	1.8	0	3.6	0	0			56		0012700000082
-Tandoor Chef Paneer tikka masala	153	6.3	16.1	7.5	2.4	1.6	2.8	243	4	160c	255		0011433115193
+Tandoor Chef Paneer tikka masala	153	6.3	16.1	7.5	2.4	1.6	2.8	243	4	160c	255		0011433115193	tray:255
 TiP Rote Bete in Scheiben	31	1	5.4	0.1	5.4		0.1	320	-				4334011159997
-Tic tac fruit adventure mint	0	0	0	0	0	0	0	0	4	102 110 129 133 1400 296 330 334 414 572 903			0009800006304
+Tic tac fruit adventure mint	0	0	0	0	0	0	0	0	4	102 110 129 133 1400 296 330 334 414 572 903			0009800006304	pieces:0.5
 Tic tac strawberry and cream	0	0	0	0	0	0	0	0	4	160a 296 330 334 414 903			0009800003624
-Tiki Tiky Piña 600 ml	43	0	12	0	12		0	8	3	211 330	360	1	7401002303114
+Tiki Tiky Piña 600 ml	43	0	12	0	12		0	8	3	211 330	360	1	7401002303114	cup:240
 Tillamook Butter Pecan Ice Cream	253	4.2	22.1	16.8	21.1	1.1	8.4	79	4	412 417			0072830081290
 Tillamook California peach farmstyle greek	100	9.3	12.7	1.3	10	0.7	1	30	4	160b 296 330 412	150		0072830440042
 Tillamook Campfire Peanut Butter Cup Ice Cream	239	3.3	29.3	12	27.2	0	7.6	85	4	412 417 500	92		0072830081368
-Tillamook Colby jack shredded cheese	393	17.9	7.1	28.6	0	0	17.9	714	4	160b 235	28		0072830011334
+Tillamook Colby jack shredded cheese	393	17.9	7.1	28.6	0	0	17.9	714	4	160b 235	28		0072830011334	cup:112
 Tillamook Country Smoker Pepper Smoked Sausages	120	9	0	9	0	0	5	410	4	120 202 250 316			0051943252162
-Tillamook Country Smoker Pepperoni Smoked Sausages	435	34.8	8.7	30.4	8.7	0	21.7	1522	4	202 250 316 621	23		0051943250540
+Tillamook Country Smoker Pepperoni Smoked Sausages	435	34.8	8.7	30.4	8.7	0	21.7	1522	4	202 250 316 621	23		0051943250540	stick:23
 Tillamook Country Smoker Smoked Sausage	415	31.7	14.6	29.3		2.4	11	1780	4	621	41		0051943700779
-Tillamook Flavor Snack Stick, Jalapeno Pepper	429	32.1	0	32.1	0	0	17.9	1464	4	250 316 330 575 621	41		0051943144245
-Tillamook Greek Yogurt Mixed Berry	93	9.3	10	2	8		1.3	27	4	412	150		0072830440387
-Tillamook Greek Yogurt Vanilla	94	9.4	10	2.1	8.2	0	1.2	24	4	160b 330 412	170		0072830444187
-Tillamook Low Fat Yogurt	82	3.5	14.1	1.2	9.4	0	0.9	38	4	330	170		0072830400046
-Tillamook Old-fashioned vanilla farmstyle greek blended lowfat yogurt	93	9.3	11.3	1.3	8	0.7	1	30	4	330 412	150		0072830440059
+Tillamook Flavor Snack Stick, Jalapeno Pepper	429	32.1	0	32.1	0	0	17.9	1464	4	250 316 330 575 621	41		0051943144245	piece:41
+Tillamook Greek Yogurt Mixed Berry	93	9.3	10	2	8		1.3	27	4	412	150		0072830440387	pot:150
+Tillamook Greek Yogurt Vanilla	94	9.4	10	2.1	8.2	0	1.2	24	4	160b 330 412	170		0072830444187	cup:226.7
+Tillamook Low Fat Yogurt	82	3.5	14.1	1.2	9.4	0	0.9	38	4	330	170		0072830400046	container:170
+Tillamook Old-fashioned vanilla farmstyle greek blended lowfat yogurt	93	9.3	11.3	1.3	8	0.7	1	30	4	330 412	150		0072830440059	container:150
 Tillamook Stumptown Cold Brew Coffee	93	9.3	10	2	8	0	1.3	27	4	270 412	150		0072830403283
 Tillamook Udderly Chocolate Ice Cream	242	4.2	27.4	13.7	25.3	2.4	8.4	74	4	322 331 412 415 417			0072830081214
-Tillamook Washington Raspberry	88	5.3	14.7	1.2	12.3	0	0.9	41	4	330	170		0072830400060
-Tillamook White Chocolate Raspberry Ice Cream	232	3.2	27.4	12.6	26.3	0	7.4	68	4	322 330 412 415 417	95		0072830081139
+Tillamook Washington Raspberry	88	5.3	14.7	1.2	12.3	0	0.9	41	4	330	170		0072830400060	container:170
+Tillamook White Chocolate Raspberry Ice Cream	232	3.2	27.4	12.6	26.3	0	7.4	68	4	322 330 412 415 417	95		0072830081139	cup:142.4
 Tillamook, farmstyle strained greek yogurt	87	8.7	13.3	0	10	0	0	33	4	330 412	150		0072830441339
-Tillen Farms Pickled Dilly Beans Spicy	17	0	3.3	0	3.3		0	733	3		30		0087754120024
+Tillen Farms Pickled Dilly Beans Spicy	17	0	3.3	0	3.3		0	733	3		30		0087754120024	cup:120
 Tim’s Potato chips	494	7.1	52.9	28.2	3.5	7.1	3.5	776	4	621	28		0011594271332
-Tiny Sprouts Brain Booster	467	20	33.3	40	0	26.7	3.3	0	1		15		0860006411848
+Tiny Sprouts Brain Booster	467	20	33.3	40	0	26.7	3.3	0	1		15		0860006411848	tbsp:5
 Tippy Toes Pear Blueberry Spinach	51	1	13.1	0	9.1	3	0	19	1				0036800474451
 Tippy Toes Pear Peach Strawberry	51	0	13.1	0	9.1	3	0	0	1				0036800474468
-Tiptree Wild Cranberry Sauce	180	0	44	0	44		0	0	4	440	20		0043647823069
-Toblerone Tinya Bleron Mils Cate & Dark Chocolates Noscat	528	5.9	58	29	57	3.6	17	43			100		7622202275418
+Tiptree Wild Cranberry Sauce	180	0	44	0	44		0	0	4	440	20		0043647823069	tbsp:20
+Toblerone Tinya Bleron Mils Cate & Dark Chocolates Noscat	528	5.9	58	29	57	3.6	17	43			100		7622202275418	tsp:100
 Tony's Tiny TONYS Chocolonely	570	6.1	55	36	54		22	83	4	322 524			0850032676366
 Tío Santi Flour Tortillas	289	6.7	48.9	7.8	0	2.2	3.3	533	-				0051933343153
-Candy tin pmgrnt nectrn	375	0	93.8	0	87.5	0	0	0	4	330	16		0853715003077
-Del monte, pineapple tidbits in its own juice	57	0	13.9	0	12.3	0.8	0	8	1		122		0024000017950
-Directions Tinkyada Brown Rice pasta shells	383	8.3	78.3	3.3	0	3.3	0.8	0	1		60		0621683920753
-Dole Pineapple Tidbits In 100% Pineapple Juice	49	0.8	13.1	0	12.3	0.8	0	0	1		122		0038900005139
+Candy tin pmgrnt nectrn	375	0	93.8	0	87.5	0	0	0	4	330	16		0853715003077	piece:3.2
+Del monte, pineapple tidbits in its own juice	57	0	13.9	0	12.3	0.8	0	8	1		122		0024000017950	cup:244
+Directions Tinkyada Brown Rice pasta shells	383	8.3	78.3	3.3	0	3.3	0.8	0	1		60		0621683920753	cup:120
+Dole Pineapple Tidbits In 100% Pineapple Juice	49	0.8	13.1	0	12.3	0.8	0	0	1		122		0038900005139	cup:244
 Fruit Roll-Ups Tropical Tie-Dye 10 Count	357	0	78.6	7.1	50	0	3.6	357	4	129 133 296 330 331 440	14		0016000397002
-Gustaf's Tid bitz	300	4	72.5	0	46.2	40	0	100	4	150c 412 420 500 901	40		0086232516007
+Gustaf's Tid bitz	300	4	72.5	0	46.2	40	0	100	4	150c 412 420 500 901	40		0086232516007	piece:4
 Raju Tikha Mix	529	14.1	46.2	33.9	5.6	1.1	15.9	832	3	330 500	28		8904214500672
-Tieras - Dollar Tree Takis Spicy Corn Rolled Tortilla Chips	464	7.1	60.7	25	0	7.1	3.6	1964	4	262 330 414 500 621	28		0078141105557
+Tieras - Dollar Tree Takis Spicy Corn Rolled Tortilla Chips	464	7.1	60.7	25	0	7.1	3.6	1964	4	262 330 414 500 621	28		0078141105557	chip:2.3
 Tikka masala mild-medium all natural simmer sauce, tikka masala,	147	2.1	9.5	11.6	4.2	2.1	6.3	453	4		95		0854992004085
-Tillamook Country Smoker Hunters Sausage Stick	366	21.9	2.4	29.3	14.6	0	11	1341	4		41		0051943244235
+Tillamook Country Smoker Hunters Sausage Stick	366	21.9	2.4	29.3	14.6	0	11	1341	4		41		0051943244235	piece:41
 Tillamook Extra Sharp Cheddar Natural Cheese	393	25	0	32.1	0	0	21.4	617	4	160b	28		0072830004855
 Tillamook Medium Cheddar Natural Cheese	429	23.8	0	33.3	0	0	19.1	605	4	160b	21		0072830007115
 Tillamook Medium White Cheddar Natural Cheese	429	21.4	3.6	35.7	0	0	21.4	714	3		28		0072830002110
 Tillamook Natural Cheese	393	21.4	3.6	32.1	0	0	21.4	762	3		28		0072830004138
-Tillamook Plain and simple lowfat yogurt	66	6.6	6.6	1.5	5.3	0	0.9	48	4		170		0072830030014
-Tillamook Really Creamy Ice Cream	257	4.3	25.7	15.7	24.3	0	10	51	4	322 412 417	70		0072830070058
+Tillamook Plain and simple lowfat yogurt	66	6.6	6.6	1.5	5.3	0	0.9	48	4		170		0072830030014	cup:226.7
+Tillamook Really Creamy Ice Cream	257	4.3	25.7	15.7	24.3	0	10	51	4	322 412 417	70		0072830070058	cup:140
 Tillamook Thick Colby Jack Cheese Slices	429	25	7.1	32.1	0	0	21.4	679	4	160b	28		0072830008334
 Tillamook, extra sharp white natural cheddar cheese	393	25	0	32.1	0	0	21.4	607	3		28		0072830000222
 Time Wise Cajun-style Dirty Rice	140	3.2	30	1.4	0.8	2	0	256	4	202 211 330 412	250		0056725705034
 Tine Ekte Geitost 500g	429	10.7	39.3	28.6	7.1	3.6	17.9	304			28		7038010028083
-Torie and howard organic hard candy tin pink	375	0	93.8	0	87.5	0	0	0	4	330	16		0853715003053
+Torie and howard organic hard candy tin pink	375	0	93.8	0	87.5	0	0	0	4	330	16		0853715003053	piece:3.2
 Unilever Pg Tips, Pyramid Tea Bags, Black Tea	0	0	0	0				0	1		3		0667803000950
-Dole Dark chocolate covered pineapple tidbits, dark chocolate	233	3.3	23.3	13.3	20	3.3	8.3	0	4	322	30		0071202163039
+Dole Dark chocolate covered pineapple tidbits, dark chocolate	233	3.3	23.3	13.3	20	3.3	8.3	0	4	322	30		0071202163039	pouch:30
 Eurospin Farina tipo "00"	349	10	74	0.9	1		0.2	0	-				8017596100160
-Tilda Jasmine Rice	356	6.7	80	0	0	0	0	0	-		45		0725299931209
-Zenshi Spicy Tiger Roll - Tempura Shrimp	201	4.3	26.6	9.4	8.6	2.2	1.4	647	4	101 1400 150c 1510 160c 171 306 330 363 415 420 450 451 452 471 529 570 627 631 640	139		0023012930462
-About Time Protein Pancake Mix	414	30	44.3	12.9	17.1	8.6	4.3	877	4	322 415 500	70		0837654315118
+Tilda Jasmine Rice	356	6.7	80	0	0	0	0	0	-		45		0725299931209	cup:180
+Zenshi Spicy Tiger Roll - Tempura Shrimp	201	4.3	26.6	9.4	8.6	2.2	1.4	647	4	101 1400 150c 1510 160c 171 306 330 363 415 420 450 451 452 471 529 570 627 631 640	139		0023012930462	piece:34.8
+About Time Protein Pancake Mix	414	30	44.3	12.9	17.1	8.6	4.3	877	4	322 415 500	70		0837654315118	cup:140
 American Beauty Bow Ties	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0026800005328
-Arnott's Choc Mint Tim Tam	517	4.4	65.6	26.8	47.5	1.6	14.8	137	4	322 476 500	18		9310072037318
+Arnott's Choc Mint Tim Tam	517	4.4	65.6	26.8	47.5	1.6	14.8	137	4	322 476 500	18		9310072037318	biscuit:18.3
 Arnott's, tim tam cookies, chewy caramel	487	5.1	66.7	23.1	48.7	2.6	12.8	167	4	102 110 129 133 150c 223 306 322 422 471 475 500 503	39		0310072028193
 Arnott's, tim tam, cookies, classic dark	514	5.4	67.6	27	46	2.7	13.5	149	4	150c 322 475 500 503	37		0310072029251
-Bumble Bee Tiny shrimp	97	19.5	1.8	1.8	1.8		0.9	575	4	223 330 385 450	113		0086600700113
-Chef Tim Foods Sweet Balsamic Vinaigrette	571	0	28.6	53.6	21.4	0.9	8.9	411	3		28		0837654659601
-Companion, Curry Cha'I Pow Yii Braised Gluten (Seitan Tidbits)	236	10.6	3.5	20	3.5	2.4	3.5	686	4		85		0076277104130
-Dannon Timeless toasted coconut vanilla greek yogurt blended, timeless	107	7.3	12.7	2.7	12	0	1.7	30	4	202 296 410	150		0036632027276
-Duff Goldman Tie-dye premium cake mix	395	2.3	81.4	7	44.2	2.3	3.5	605	4	102 127 129 133 1520 202 211 330 415	43		0634680724132
-Food Club Pineapple tidbits in pineapple juice	57	0	15	0	11.4	0.7		11	1	330	140		0036800446472
+Bumble Bee Tiny shrimp	97	19.5	1.8	1.8	1.8		0.9	575	4	223 330 385 450	113		0086600700113	can:113
+Chef Tim Foods Sweet Balsamic Vinaigrette	571	0	28.6	53.6	21.4	0.9	8.9	411	3		28		0837654659601	tbsp:14
+Companion, Curry Cha'I Pow Yii Braised Gluten (Seitan Tidbits)	236	10.6	3.5	20	3.5	2.4	3.5	686	4		85		0076277104130	can:255.3
+Dannon Timeless toasted coconut vanilla greek yogurt blended, timeless	107	7.3	12.7	2.7	12	0	1.7	30	4	202 296 410	150		0036632027276	cup:150
+Duff Goldman Tie-dye premium cake mix	395	2.3	81.4	7	44.2	2.3	3.5	605	4	102 127 129 133 1520 202 211 330 415	43		0634680724132	cup:130.3
+Food Club Pineapple tidbits in pineapple juice	57	0	15	0	11.4	0.7		11	1	330	140		0036800446472	cup:280
 Goya, tinapa, sardines in tomato sauce	90	14.2	2.6	2.3	1.3	0.6	1.6	310	3		155		0041331036153
-High Tide Sparkling Yuzu	0	0	0	0	0	0		0	-		355	1	0195893669653
+High Tide Sparkling Yuzu	0	0	0	0	0	0		0	-		355	1	0195893669653	can:355
 Landis Lean Sirloin Tip Beef Steaks	159	20.4	0	8	0	0	2.6	53	1		113		0075156169123
-Luigi vitelli, bow ties, enriched macaroni product	356	11.8	72.7	1.8	3.1	2.9	0	0	1		55		0041486001150
-Maya Kaimal Mild tikka masala indian simmer sauce, mild tikka masala	142	2.8	9.4	11.3	5.7	1.9	4.2	396	4		106		0891756000068
-Maya kaimal, tikka masala,indian simmer sauce, mild,sweet spices &	142	1.9	8.5	11.3	6.6	0.9	4.2	377	4	407 440	106		0891756000013
-Mr. Beverages Old Time Cocktail Mixes Amy Lasley's, Rocky Mountain Mild Salsa	26	0	5.1	0	5.1			218	3	330	39		0793573424792
-Mr. Beverages Old Time Cocktail Mixes Amy Lasley's, Rocky Mountain, Salsa, Spicy	33	0	6.7	0	3.3	0	0	283	3	330	30		0793573424808
-Mr. Beverages Old Time Cocktail Mixes Holy Schimitt's, Homemade Horseradish	100	0	20	0				200	3		5		0793573142115
+Luigi vitelli, bow ties, enriched macaroni product	356	11.8	72.7	1.8	3.1	2.9	0	0	1		55		0041486001150	cup:73.3
+Maya Kaimal Mild tikka masala indian simmer sauce, mild tikka masala	142	2.8	9.4	11.3	5.7	1.9	4.2	396	4		106		0891756000068	cup:212
+Maya kaimal, tikka masala,indian simmer sauce, mild,sweet spices &	142	1.9	8.5	11.3	6.6	0.9	4.2	377	4	407 440	106		0891756000013	cup:212
+Mr. Beverages Old Time Cocktail Mixes Amy Lasley's, Rocky Mountain Mild Salsa	26	0	5.1	0	5.1			218	3	330	39		0793573424792	tbsp:19.5
+Mr. Beverages Old Time Cocktail Mixes Amy Lasley's, Rocky Mountain, Salsa, Spicy	33	0	6.7	0	3.3	0	0	283	3	330	30		0793573424808	tbsp:15
+Mr. Beverages Old Time Cocktail Mixes Holy Schimitt's, Homemade Horseradish	100	0	20	0				200	3		5		0793573142115	tsp:5
 Mr. Beverages Old Time Cocktail Mixes Nuts	571	17.9	32.1	42.9	7.1	25	3.6	54	3		28		0793573228673
-Mr. Beverages Old Time Cocktail Mixes Pierogies Factory, Feta & Spinach	239	8.8	29.2	8.8	1.8	1.8	5.3	451	3		113		0793573875716
-Pinnacle Group Mrs. Paul's, 100% Whole Lightly Breaded Tilapia Fillets	177	12.4	18.6	5.3	0.9	0.9	1.8	274	4	341 450 500	113		0011162102686
-Prince Bow Ties	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129030905
+Mr. Beverages Old Time Cocktail Mixes Pierogies Factory, Feta & Spinach	239	8.8	29.2	8.8	1.8	1.8	5.3	451	3		113		0793573875716	pierogi:37.7
+Pinnacle Group Mrs. Paul's, 100% Whole Lightly Breaded Tilapia Fillets	177	12.4	18.6	5.3	0.9	0.9	1.8	274	4	341 450 500	113		0011162102686	fillet:113
+Prince Bow Ties	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129030905	cup:56
 Sable & rosenfeld, vermouth tipsy onions	67	0	20	0	13.3		0	633	4	202 211	15		0069702900155
 Shasta Beverages Tiki Punch	42	0	10.8	0	10.8		0	10	4	129 212 330 414 955	240	1	04264123
 Tesco Tiger Bloomer 800G	266	8.4	49.2	3.2	4.4	3.2	0.8	360	4	300 450 472e 552 920	50		03267882
-Tilda Pure Steamed Basmati Rice	141	3	28.9	1.9	0	0.7	0.4	74	3		135		0725299930660
+Tilda Pure Steamed Basmati Rice	141	3	28.9	1.9	0	0.7	0.4	74	3		135		0725299930660	cup:135
 Tillamook Country Smoker Natural Wood Smoked Sticks	464	28.6	10.7	35.7	3.6	3.6	14.3	1786	4	250 316 621	28		0051943250557
 Tillamook County Creamery Assn Monterey jack cheese with jalapeno peppers, pepper jack	393	21.4	3.6	32.1			21.4	750	3		28		0072830002134
 Tillamook Monterey jack cheese with habanero and jalapeno peppers	393	21.4	3.6	32.1	0	0	21.4	893	3		28		0072830033466
-Tillamook Three Cheese Crispy Stone-Fired Pizza	234	10.2	26.3	10.2	2.9	1.5	5.1	496	4	160b	137		0810067726399
+Tillamook Three Cheese Crispy Stone-Fired Pizza	234	10.2	26.3	10.2	2.9	1.5	5.1	496	4	160b	137		0810067726399	pizza:548
 Tillamook, greek strained yogurt	73	8	11.3	0	9.3	0	0	30	4	330 412	150		0072830404068
 Tillamook, smoked medium natural cheddar cheese	393	25	0	32.1	0	0	21.4	607	4	160b	28		0072830033398
-Tillamook, swiss natural cheese thick slices	357	28.6	3.6	25			17.9	304	3		28		0072830008082
+Tillamook, swiss natural cheese thick slices	357	28.6	3.6	25			17.9	304	3		28		0072830008082	slice:28
 Tim's, potato chips, jalapeno, hot	500	7.1	53.6	32.1	0	3.6	5.4	464	4	621	28		0011594100373
-Timeless Seeds Timeless Natural Food, Green Lentils	290	22	50	2	4	20	0	6	1		50		0683855060421
-Tina's Red Hot Beef Burrito	301	8	34.5	14.2	1.8	1.8	4.4	504	4	150c 223 330 341 412 460 521	113		0079606010157
-Tina's Red hot beef big burrito	294	7.8	34.5	14.1	1.6	3.1	5.1	471	4	150c 223 330 341 412 460 521	255		0079606010102
+Timeless Seeds Timeless Natural Food, Green Lentils	290	22	50	2	4	20	0	6	1		50		0683855060421	cup:200
+Tina's Red Hot Beef Burrito	301	8	34.5	14.2	1.8	1.8	4.4	504	4	150c 223 330 341 412 460 521	113		0079606010157	burrito:113
+Tina's Red hot beef big burrito	294	7.8	34.5	14.1	1.6	3.1	5.1	471	4	150c 223 330 341 412 460 521	255		0079606010102	burrito:255
 Tine Jarlsberg, Semi Soft Part-Skim Cheese	357	28.6	0	28.6	0	0	17.9	464	3		28		0217321505590
 Tio Santi Instant Corn Masa Flour	364	9.1	76.4	3.6	1.8	7.3	0	0	1		55		0051933649392
 Tipperary Extra Sharp Irish Cheddar Cheese	393	25	0	35.7	0	0	17.9	643	3		28		0888045000267
-Tipton Grove Applesauce	71	0	17.9	0	15.7	1.4	0	0	4		140		0051933342064
-Tirat Zvi Smoked turkey breast thinnies	88	15.8	3.5	0.9			0	719	4	250 261 392 407	57		0850775007137
-Winco foods, asparagus cuts & tips	17	1.7	2.5	0	2.5	0.8	0	300	3		120		0070552602397
+Tipton Grove Applesauce	71	0	17.9	0	15.7	1.4	0	0	4		140		0051933342064	cup:210.2
+Tirat Zvi Smoked turkey breast thinnies	88	15.8	3.5	0.9			0	719	4	250 261 392 407	57		0850775007137	slice:11.4
+Winco foods, asparagus cuts & tips	17	1.7	2.5	0	2.5	0.8	0	300	3		120		0070552602397	cup:240
 50 Hz Tingly Peanuts	600	23.3	20	50	16.7	0	10	967	4	621 955	30		0860007306464
-Book Tin Cinnamon Cookies	467	6.7	70	20	26.7	3.3	8.3	233	4	450 502	30		4069366412038
-Cook House Tika Masala	100	1.7	11.7	5.8	6.7	1.7	2.5	500	4	270 322	60		4099100079166
+Book Tin Cinnamon Cookies	467	6.7	70	20	26.7	3.3	8.3	233	4	450 502	30		4069366412038	piece:10
+Cook House Tika Masala	100	1.7	11.7	5.8	6.7	1.7	2.5	500	4	270 322	60		4099100079166	cup:240
 Doritos Fritolay Fun times mix variety	240	7	16	19	13	10	16	2000	4	110 160c 270 330 621			0028400155830
-Jolly Time Simply popped	471	8.8	50	29.4	0	8.8	14.7	765		392	85		0028190007357
+Jolly Time Simply popped	471	8.8	50	29.4	0	8.8	14.7	765		392	85		0028190007357	bag:85
 Mama Sitas Tinola Ginger Soup Base	167	16.7	16.7	0	0	0	0	10000	-				4806512022785
 ROBINSONS FRUIT Creations TANGY APPLE & RHUBARB Ti	3	0	0	0					4	163 296 955	100	1	5010102245372
 Sharwood's Slow Cooker Tikka Masala Sauce	168	2.9	13.2	10.3	10.9	5.6	2.9	584	-				5000354916298
 Tic Tac Candy cane flavor tictacs	0	0	0	0	0		0	0	4	129 414 572 955			0009800005604
-Tierra Farms Maple Mixed Nut Butter	594	15.6	28.1	50	9.4	6.2	6.2	0	-		32		0843213006748
+Tierra Farms Maple Mixed Nut Butter	594	15.6	28.1	50	9.4	6.2	6.2	0	-		32		0843213006748	tbsp:16
 Tilda Soy & Ginger Sticky Rice	162	2.9	31.3	2.4	0.1	1.1	0.8	224			125		5011157998176
-Tillamook Cheesy Uncured Pepperoni Crispy Stone Fired Pizza	246	10.6	26.1	11.3					-		142		0810067726412
-Tillamook Classic Chedder Mac And Cheese	189	7.5	19.8	8.8	1.8	0.9	5.3	330	-		227		0810067725415
+Tillamook Cheesy Uncured Pepperoni Crispy Stone Fired Pizza	246	10.6	26.1	11.3					-		142		0810067726412	pizza:568
+Tillamook Classic Chedder Mac And Cheese	189	7.5	19.8	8.8	1.8	0.9	5.3	330	-		227		0810067725415	cup:227
 Tillamook Marionberry Pie Icecream	221	3.2	25.3	12.6	24.2		7.4	30	4	322 330 412 417	95		0072830081184
 Tillamook Zero sugar original beef jerky	250	50	0	5.4	0	0	1.8	1786	4				0051943054704
-Tim’s All Dressed	500	7.1	57.1	28.6	3.6	7.1	3.6	750	-		28		0011594279024
-Tinkyada Brown Rice Pasta Fusilli	379	6.9	79.3	2.6		3.5		0	-		58		0621683920654
-Tipiak Pull apart cheese bread	260	10	34	9	0		5	440	4		50		0810732021804
+Tim’s All Dressed	500	7.1	57.1	28.6	3.6	7.1	3.6	750	-		28		0011594279024	chip:1.6
+Tinkyada Brown Rice Pasta Fusilli	379	6.9	79.3	2.6		3.5		0	-		58		0621683920654	cup:77.3
+Tipiak Pull apart cheese bread	260	10	34	9	0		5	440	4		50		0810732021804	piece:12.5
 Tirma Chocolate con leche zero	468	7.8	54	32	7.6		20	64	-				8410085253000
 Típico Yogur Griego Super Cremoso	129	4.5	18.8	4.2	0	0	3.1	38	-				7798327840524
 Aldi Tilts low fat Greek yogurt	133	7.3	16.7	4	12.7	0	1.7	73	-				4099100078510
 Amylu Organic Breakfast Time Chicken Sausage Mini Links	123	20	1.5	6.9	1.5	0	1.5	754	-		65		0092227941099
-Beyond Steak PLANT-BASED SEARED TIPS Chimichurri	193	22.7	9.1	6.8	1.1	1.1	1.1	409	-		88		0810057291296
+Beyond Steak PLANT-BASED SEARED TIPS Chimichurri	193	22.7	9.1	6.8	1.1	1.1	1.1	409	-		88		0810057291296	cup:117.3
 Bourbon, black pepper, beef, sirloin, steak tips	152	19.6	2.7	4.5	1.8	0	2.2	580	4		112		0085239036815
 Britannia Nice time coconut biscuits	471	5.9	76.5	14.7	29.4	2.9	8.8	279	-				6291007906318
-Britannia Time pass 5050	450	7.5	60	20	7.5	2.5	8.8	975	-		40		6291007906479
-Brooklyn delhi tikka masala mild coconut cream	138	1.7	10.3	10.3	5.2	2.6	5.2	405	3		116		0854349008056
+Britannia Time pass 5050	450	7.5	60	20	7.5	2.5	8.8	975	-		40		6291007906479	cracker:2.4
+Brooklyn delhi tikka masala mild coconut cream	138	1.7	10.3	10.3	5.2	2.6	5.2	405	3		116		0854349008056	cup:232
 Country Time Strawberry lemonade drink mix	382	0	97.1	0	91.2		0	0	4	129 322 330 415			0043000951323
 Deep Indian Kitchen Plant-Based Chik'n Tikka Masala	129	5.5	12.9	5.5	0.8	0.4	1.6	271	-				0011433136099
 Deluxe 2 Chocolate & Hazelnut Tiramisu	151	2.6	12.6	10.3	10.5		6.3		-				4335619450547
@@ -931,10 +931,10 @@ Golden Seafood White Tiger Shrimps	71	16	0	0.1	0		0.1	236	-				4068706358531
 Good & Gather Smoked, Sliced & Seasoned Beef Sirloin Tri-Tip with a Glaze	155	20.5	3.5	6.3					4	150c	142		0199268843006
 Great American Seafood Imports Tilapia Fillets	88	16.8	0	1.8	0		0.9	49	-				0829944092144
 H-E-B Mi Tienda Homestyle Corn Tostadas	469	6.2	68.8	18.8	0	6.2	7.8	656					0041220459940
-Haldiram’s Tea Time Khari Original Crispy Puffs	529	5.9	52.9	35.3	0	0	20.6	1294	-		17		8904063254603
-Harris Teeter Pineapple Tidbits	57	0	14.3	0	12.1	0.7		0	-		140		0072036733498
-Indian Kitchen Chicken Tikka Masala Kati Street Wrap	239	13.4	24.6	9.9	2.1	3.5	2.1	542	-		142		0011433136617
-Jimmy! EYE OF THE TIGER Chocolate Caramel Peanut Protein Bar	433	41.7	31.7	16.7	10	1.7	6.7	500	-		60		0856663007203
+Haldiram’s Tea Time Khari Original Crispy Puffs	529	5.9	52.9	35.3	0	0	20.6	1294	-		17		8904063254603	plece:17
+Harris Teeter Pineapple Tidbits	57	0	14.3	0	12.1	0.7		0	-		140		0072036733498	cup:210.2
+Indian Kitchen Chicken Tikka Masala Kati Street Wrap	239	13.4	24.6	9.9	2.1	3.5	2.1	542	-		142		0011433136617	wrap:142
+Jimmy! EYE OF THE TIGER Chocolate Caramel Peanut Protein Bar	433	41.7	31.7	16.7	10	1.7	6.7	500	-		60		0856663007203	bar:60
 Jolly Time Blast o butter	485	6.1	54.5	30.3	0		15.2	1030	-		33		0028190009399
 Jolly Time Healthy pop butter free microwave popcorn	324	5.9	70.6	5.9	0	11.8	1.5	706	-				0028190009771
 Jolly Time Yellow Pop Corn	333	12.1	78.8	3	3	18.2	0	0					0028190001782
@@ -943,58 +943,58 @@ Kellogg's Tiger Paws	385	7.7	92.3	0	38.5	0	0	538	4				0038000234514
 Kevin's natural foods Chicken tikka masala	114	15	3.6	4.3	1.4	0.7	2.1	329	-		140		0810264024908
 Kevin’s Peppercorn steak tips	114	15.7	2.1	4.3	0	0	1.8	379	-		140		0810264025295
 Klass Time listo mango	364	0	95.5	0	95.5	0	0	0	4	102 110 171 297 412 950 951	11		0754177830525
-Life Time Fitness Whey Protein	387	64.5	12.9	11.3	6.5	3.2	4.8	742			31		0682471001023
-Mi Tienda Flour Tortillas	364	9.1	60.6	9.1	0	3	6.1	667	-		33		0041220409952
-Mi tienda Salsa Taquera Aguacate	0	0	0	0	0	0	0	0	4	415	5		0041220585328
+Life Time Fitness Whey Protein	387	64.5	12.9	11.3	6.5	3.2	4.8	742			31		0682471001023	scoop:15.5
+Mi Tienda Flour Tortillas	364	9.1	60.6	9.1	0	3	6.1	667	-		33		0041220409952	tortilla:33
+Mi tienda Salsa Taquera Aguacate	0	0	0	0	0	0	0	0	4	415	5		0041220585328	tsp:5
 Pacific Seafood Tilapia	97	20.4	0	1.8	0	0	0.4	53	-				0027241221407
-Patak's Tikka masala marinade	133	0	13.3	6.7		6.7		1400	4	260 270 330	15		0069276032207
+Patak's Tikka masala marinade	133	0	13.3	6.7		6.7		1400	4	260 270 330	15		0069276032207	tbsp:15
 Podravka Tea Time Pate	284	8	2	28	0	2	8	488	4	250 621	50		0733426011823
 Primor Bacon Tipo Inglês	183	18	1.8	12	0.8		4	3	-		100		5601240021753
 Publix Pineapple Tidbits	318	0	72.7	0	59.1		0	0	-				0041415068148
 Red and green peanut limited time offer	500	10.7	60.7	25	53.6	3.6	10.7	54	4	102 110 129 132 133 1400 322 414 903	28		0040000541554
 Sainsbury's Cranberry & Orange Chocolate Tiffin	527	3.3	57.7	31	37.7	1.7	13.3	80	-		30		5063334029074
-Sainsbury's Sainsbury tiste THE DIFFERENCE CARBONARA SAUCE smo	113	5.7	6.3	7.4	2		4.2	272	4	250 301 450	175		01363814
+Sainsbury's Sainsbury tiste THE DIFFERENCE CARBONARA SAUCE smo	113	5.7	6.3	7.4	2		4.2	272	4	250 301 450	175		01363814	pot:350
 Sea Cuisine Tortilla Tilapia	161	15.2	8	7.1	0	0	1.3	304	-		112		0035493000794
-Selection Tilapia	88	18.4	0	1.2			0.4	144	-		125		0059749991445
+Selection Tilapia	88	18.4	0	1.2			0.4	144	-		125		0059749991445	fillet:125
 Shoprite Bowl & basket tilapia fillets	80	17	0	1.3	0	0	0.4	71	-				0041190472635
 Spring time artesian water	0	0	0	0	0	0	0	0					0075460020691
 Tia Lupita Foods Grain Free Tortilla Chips Creamy Salsa Verde	140	1	18	8	1	4	1	140	-		28		0850015865008
 Tian Xiao Hua Instant Potato Noodle With Sesame Sauce	157	3.4	28	3.9	0	0	0	181	-		268		6936381705484
-Tillamook Chocolate Peanut Butter Ice Cream	263	5.3	23.2	16.8	21.1	1.1	8.4	126	4	412 417	95		0072830081160
-Tillamook Country Smoker Original Smoked Sausages	435	34.8	0	30.4	0	0	21.7	1391	4	250 316 621	23		0051943250465
+Tillamook Chocolate Peanut Butter Ice Cream	263	5.3	23.2	16.8	21.1	1.1	8.4	126	4	412 417	95		0072830081160	cup:141.8
+Tillamook Country Smoker Original Smoked Sausages	435	34.8	0	30.4	0	0	21.7	1391	4	250 316 621	23		0051943250465	stick:23
 Tillamook Hot Habanero Jack Pepper Jack	381	23.8	4.8	28.6	0	0	21.4	714	-		21		0072830007276
 Tillamook Waffle cone swirl ice cream	242	4.2	26.3	13.7	24.2	1.1	8.4	63	-		95		0072830081269
 Tim's Cascade Snacks Potato chips sea salt & vinegar	500	7.1	57.1	28.6	0	7.1	3.6	1000	-		28		0011594100557
 Tina's Big Burrito Bean & Cheese	231	7.5	35.3	6.3	0.4	2.4	1.6	404	4	160b 412			0079606065355
-Tina's Red Burrito	298	7.8	34.5	14.1	1.6	2	5.1	475	4	150c 223 330 341 412 460 521	255		0079606065362
+Tina's Red Burrito	298	7.8	34.5	14.1	1.6	2	5.1	475	4	150c 223 330 341 412 460 521	255		0079606065362	burrito:255
 Tinkyada PastaJoy Brown Rice Pasta Elbow	365	7.1	80	2.9		2.4	0.6		-				0621683910556
-Tiny Conversation Hearts	400	0	100	0	93.3	0	0	0	4	102 110 127 129 132 133 330 413 422 428	15		0041420026539
-Tiny Toblerone	531	6.2	62.5	28.1	59.4	3.1	15.6	47	-		32		0070221013639
+Tiny Conversation Hearts	400	0	100	0	93.3	0	0	0	4	102 110 127 129 132 133 330 413 422 428	15		0041420026539	piece:1.2
+Tiny Toblerone	531	6.2	62.5	28.1	59.4	3.1	15.6	47	-		32		0070221013639	plece:8
 Tiramisu sponge cakes	400	6.7	53.3	16.7	33.3	3.3	10	150	-				0897585000064
 Tía Ofilia Extra Virgen Coconut Oil	891	0	0	99		0		0	2		100		7503019292624
 Tín Fish Sauce	131	12.8	10.5	4.2	10.5	0	1.1	8148	3				8938519953291
 Baktat Macsienen Protes Tilsiter	353	27.4	1	26.6	0	0	19.1	600	-				4040328033515
-Candy tin pear cnnmn	375	0	100	0	68.8	0	0	0	4	330	16		0853715003046
-Crying Tiger Crying thaiger Sriracha teriyaki sauce 440 Ml	200	0	40	0	20		0	1900	-		5		8850344005443
+Candy tin pear cnnmn	375	0	100	0	68.8	0	0	0	4	330	16		0853715003046	piece:3.2
+Crying Tiger Crying thaiger Sriracha teriyaki sauce 440 Ml	200	0	40	0	20		0	1900	-		5		8850344005443	tsp:5
 Great Value Tin Roof Sundae ice cream, 2/3 cup, 1/3 16 oz pint	253	3.3	29.7	13.2	24.2	1.1	7.7	99	-		91		0194346526741
 Jolly Time Jalapeño Butter	485	9.1	48.5	33.3	0	9.1	15.2	788	4	392	33		0028190006671
 Saveurs & delices Tiramisu caramel salé	318	4.6	29.2	20.3	18	0.5	12		-		100		0123456789013
 Tee Pg tips	1	0.1	0.2	0	0		0	0	-				8717163923825
-Tiger Bite Sriracha Chilli Mayo Sauce	244	0.2	23.9	16.2	16.2	0.5	2.4	1282	4	150c 160c 202 260 270 412 415 635	16		4061461268602
+Tiger Bite Sriracha Chilli Mayo Sauce	244	0.2	23.9	16.2	16.2	0.5	2.4	1282	4	150c 160c 202 260 270 412 415 635	16		4061461268602	tbsp:16
 Tiger spice chai	429	3.6	75	10.7	64.3	0	7.1	89	4		28		0658564257288
 Tilapia Fillets	144	23.5	0	5.5	0	0	1.2	216	1				0021140459183
 Tindle Crispy Filets	239	15	15	12	0.1	4.9	2.9	396	-				8885019420252
 Tine Molteyoghurt	85	3.9	11	3	11	0	1.9	43	-		150		7038010071003
-Cheese tiropita	212	10.6	20	11.8	1.2	0	5.3	271			85		0855091005065
+Cheese tiropita	212	10.6	20	11.8	1.2	0	5.3	271			85		0855091005065	piece:28.3
 Chicken tikka masala	204	11.6	29.2	5.4	4.1	0.7	1.4	415	4	160c 415	147		0767226339474
-Chips deluxe rainbow mighty tiny chocolate chip cookies, chocolate	480	4	76	18	32	4	8	380	3		25		03000414
+Chips deluxe rainbow mighty tiny chocolate chip cookies, chocolate	480	4	76	18	32	4	8	380	3		25		03000414	pouch:25
 Farm raised tilapia mild & tender fillets, tilapia	97	18.6	0	2.6	0	0	0.4	22	1		113		0029714171004
 Healthy Times Organic Biscuits For Teethers, Vanilla	429	7.1	71.4	7.1	21.4	7.1	0	0	4	306 322	14		0048685000014
 HeyTea Polemo Tieguanyin Oolong Tea Drink	18	0	4	0	4	0	0		-		450	1	6974348721023
-Hot tikka masala spicy curry simmer sauce	100	1.4	8.6	7.1	4.3	1.4	1.4	300	4		70		17113670
+Hot tikka masala spicy curry simmer sauce	100	1.4	8.6	7.1	4.3	1.4	1.4	300	4		70		17113670	cup:280
 Inland Market Tilapia	99	19.7	0	1.8	0	0	0.7	53	-		142		0615433300063
-Javvy Tiramisu Protein Coffee	365	56.2	22.5	5.6		5.6	5.6	393	4		18		0850064638516
+Javvy Tiramisu Protein Coffee	365	56.2	22.5	5.6		5.6	5.6	393	4		18		0850064638516	scoop:17.8
 Mr. Beverages Old Time Cocktail Mixes Belgian Boys, Mini Choco Stroop Wafel	487	4.7	64	24	46.7	5.3	14	7	4	322 476	15		0793573781048
 Myr Paneer Tikka Masala	87	3.3	6.7	5.3	0.7	3.3	0.3	233			150		0840965005487
 Park Street Deli Sirloin Steak Tips	100	15	2.9	2.9	0.7	0.7	1.1	379	4	415	140		4061464699700
-Pineapple tidbits in 100% pineapple juice	60	0	14	0	12.7	1.3	0	0	1		150		0078742286570
+Pineapple tidbits in 100% pineapple juice	60	0	14	0	12.7	1.3	0	0	1		150		0078742286570	cup:150

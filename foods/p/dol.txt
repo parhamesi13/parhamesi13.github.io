@@ -6,14 +6,14 @@ El Manar Thon entier à l'huile d'olive vierge	339	24	0	27	0	0	5.4	440	3				6194
 Pierre Martinet Mon Taboulé Oriental à l'huile d'olive vierge extra	183	4.5	25	6.7	5.4	2.1	0.8	360	3	202			3281780893915
 Carapelli Huile d'olive vierge extra Bio Classico	821	0	0	91	0	0	14	0	2			1	8002470023727
 Pierre Martinet Taboulé oriental à l'huile d'olive vierge extra 3%	183	4.5	25	6.7	5.4	2.1	0.8	360	3	202			3281780893892
-La Dolce Vita Classic Almond Biscotti	447	10.5	65.8	18.4	23.7	2.6	7.9	316	4	341 500	38		0601408305010
+La Dolce Vita Classic Almond Biscotti	447	10.5	65.8	18.4	23.7	2.6	7.9	316	4	341 500	38		0601408305010	piece:19
 Campiello Le dolcezze dell'aurora	489	6.2	65	22	22	3	10	200	4	322 500 503			8000590113106
 Cassegrain Courgettes cuisinées avec tomates et oignons à l'huile d'olive vierge	63	1.7	7.3	2.5	6	2.1	0.4	300	3		180		3083681094459
 Terra Delyssa Huile d’olive vierge extra	821	0	0	91	0	0	19	0	2			1	6191509910700
 Carapelli Huile d'olive vierge extra Classico	821	0	0	91	0	0	13	0	2			1	8002470030923
 Connétable Sardines à l’huile d’olive	223	22	0	15	0	0	3.3	400	3		102		3263670115819
 Puget Huile d’olive vierge extra	900	0	0	100	0	0	15	0	2		10		3178050000749
-Dole Pineapple 100% Juice	56	0	13.6	0	12.4	0	0	4	1		177	1	0038900009144
+Dole Pineapple 100% Juice	56	0	13.6	0	12.4	0	0	4	1		177	1	0038900009144	can:177
 Dole Certified Organic Bananas	88	1.1	23	0.3	12.2	2.6	0.1	0	1		118		0643126971962
 Huile d'olive extra vierge	800	0	0	90	0		15	0	2				0061308200035
 Carrefour Sardines à l'huile d'olive vierge extra	234	24	0	15	0	0.5	3.7	340	3		95		3245412542831
@@ -22,7 +22,7 @@ Bouton d'or Huile d'olive Bio BO 75cl	900	0	0	100	0	0	16	0	2		10	1	3250391594245
 Dole Banana	90	1.1	19.7	0.2	15.6	2.7	0	2	1				0643126071631
 Trader Joe's Dolmas Vine Leaves stuffed with rice	143	2.4	14.3	7.1	1.2	2.4	1.2	500	3	330	84		00507523
 Lidl Huile d'olive Bio extra vierge	822	0	0	91.3	0	0	13.8	0	2			1	4056489322764
-Dole Diced Mango	47	0.9	11.2	0	8.4	0.9	0	0	-		107	1	0065250773067
+Dole Diced Mango	47	0.9	11.2	0	8.4	0.9	0	0	-		107	1	0065250773067	contenant:107
 Sodebo Dolce pizza prosciutto	205	12	27	5	2	2.1	3.3	440	4	250 316 451	200		3242272346050
 Tomates séchées huile d'olive Tradizioni d'Italia	182	4.1	13	11	10	7.5	1.6	2840	3	300 330			3760113765049
 Dolciando Barrette con Arachidi, Mandorle e Cioccolato fondente	487	13	43	28	25	7.6	6.7	116	4	322 422	40		8017596138835
@@ -30,7 +30,7 @@ Tramier Huile d'olive vierge extra	900	0	0	100	0	0	16	0	2			1	8410179009391
 Puget Huile d'olive vierge extra - Bio	900	0	0	100	0	0	14	0	2		10		3265479432005
 Lidl Huile d'Olive Vierge Extra d'Espagne	822	0	0	91.3	0	0	13.3	0	2		6	1	20047290
 Marque Repère Sardines à l'huile d'olive extra vierge	222	24	0.5	14	0.5	0	3.1	256	3		48		3564700304938
-Dole Pineapple Slices	53	0.9	13.2	0	12.3	0.9	0	0	1	330	114		0038900001438
+Dole Pineapple Slices	53	0.9	13.2	0	12.3	0.9	0	0	1	330	114		0038900001438	slice:57
 Carapelli Huile d'olive vierge extra Vivace	823	0	0	91	0	0	14	0	2			1	8002470023147
 Tramier Huile d'Olive Vierge Extra Sans Résidus de Pesticides	900	0	0	100	0	0	18	0	2			1	8410179018393
 Primadonna Huile d'olive vierge extra d'Espagne	820	0	0	91.1	0	0	12.7	0	2		10		4056489141877
@@ -53,11 +53,11 @@ Terra Delyssa Huile d'olive extra vierge zero résidu de pesticides	821	0	0	91.2
 Saupiquet Filets de Maquereaux Grillés avec un Trait d'huile d'olive	320	17	0.5	28	0.5	0	5.7	440	3		120		3165950217728
 Dole 100% Apple Juice	49	0.1	11.8	0	10	0.2	0	7	1		450	1	0065400010998
 Becel Margarine - huile d'olive	700	0	0	80	0		10	280	4	270 322 385	10		0068400364030
-Dole Pineapple chunks	60	0.6	13.8	0	12.6	1.2	0	0	1		167	1	0065250004765
+Dole Pineapple chunks	60	0.6	13.8	0	12.6	1.2	0	0	1		167	1	0065250004765	can:397.6
 Societe Des Ets Bougro " Sodebo" Dolce Pizza Regina	179	10	25	3.7	1.7	2.9	2.2	520	4	250 316 451	200		3242272347552
 Becel Margarine Molle (huile D'olive)	700	0	0	80	0	0	10	700	2		10		0068400364092
 Null Toast melba huile d'olive et romarin	160	0	31	2	2		0.3	96					0056951420459
-Natur Source OLIO D'OLIVA Premium Almonds	607	21.4	21.4	50	3.6	10.7	3.6	893	-		28		0068110330820
+Natur Source OLIO D'OLIVA Premium Almonds	607	21.4	21.4	50	3.6	10.7	3.6	893	-		28		0068110330820	cup:112
 Le Trésor Des Dieux Sardines huile d'olive bio	236	23.3	0	15.5	0	0	3.9	124	3				3188720100754
 Carrefour Huile d'olive vierge extra	822	0	0	91	0	0	15	0	2			1	3270190008279
 Carapelli Huile d'olive vierge extra Bio Delicato	823	0	0	91	0	0	14	0	2			1	8002470023154
@@ -77,7 +77,7 @@ Selection DOLCE À base d'Aceto balsamico di Modena	210	1.2	49	0	45	0.4	0	68	4		
 Carrefour Sauce vinaigrette Vinaigre balsamique Huile d'olive vierge extra 5%	479	0	5	51	5	0.5	5.6	800	2		15	1	3560070927975
 Soléou Huile d'olives vierge extra bio	900	0	0	100	0	0	11.9	0	2			1	3259810006437
 Carapelli Huile d'Olive Vierge Extra	821	0	0	91	0	0	13	0	2			1	8002470030879
-Dole Apple Juice	47	0.2	11.3	0	10.7			4	4	296	450	1	0012000071751
+Dole Apple Juice	47	0.2	11.3	0	10.7			4	4	296	450	1	0012000071751	bottle:450
 Dole Orange Blend	49	0.4	11.6	0	11.3	0	0	2	4	418		1	0048500207000
 Family Dollar Stores Lollipops	375	0	93.8	0	68.8	0	0	0	4	102 127 133 171 330	16		0032251199783
 Dole Pineapple Orange Banana Juice	46	0.4	10.8	0	10.4			4	4	330	240		0048500206850
@@ -92,7 +92,7 @@ Dole Pineapple Tidbits packed in Pineapple Juice	70	1	17	0	16	1	0	0			125	1	0065
 Dollarama D gourmet Hazelnut Spread with Cocoa	100	1	11	6	9	1	2	0	4		20		0667888490783
 Connétable Sardines à l'Ancienne à l'Huile d'Olive vierge extra au Citron	221	22	0	15	0	0	3.3	400	3				3263670012323
 Compliments Huile d'olive extra vierge	800	0	0	90	0	0	15	0	2			1	0055742542004
-Mejicano Tortillas huile d’olive	325	4.8	34.3	17.9	0.8	3.4	2.7	2446	4	1100 202 282 297 412 450 501 510	68		0626114507008
+Mejicano Tortillas huile d’olive	325	4.8	34.3	17.9	0.8	3.4	2.7	2446	4	1100 202 282 297 412 450 501 510	68		0626114507008	tortilla:68
 Mastro, Huile D'olive Extra Vierge 1 L	867	0	0	93.3	0		13.3	0	2				0060085960149
 Dollarama Kettle Cooked Sea Salt & Vinegar Chips	520	6	52	32	2	4	4	740	-		50		0667888563319
 Huile d'Olive Vierge Extra Le Moulin Antonin	884	0	0	100	0	0	16	0	2		100		3770012239237
@@ -116,8 +116,8 @@ Mélange de noix et d'olives	645	23.5	10.6	54.5	5.8	8.3	7.8	252	4	330 551	30		20
 Dole Yellow Cling Sliced Peaches	57	0.4	12.3	0	11.5	0.4		0	4	330	122		0038900030988
 Mleczna Dolina Śmietana	189	2.7	4	18	4	0	12	0	1				5900820025991
 Dole Pinapple Juice	54	0.4	12.5	0	10.8	0	0	2	1		240	1	0048500206836
-Dole Diced Pears In 100% Fruit Juice	80	0.9	19.5	0	15.9	1.8	0	4	4	330	113		0038900029005
-Dole Pineapple Juice	54	0.4	13.3	0	13.3	0.4	0	6	1		240	1	0038900773687
+Dole Diced Pears In 100% Fruit Juice	80	0.9	19.5	0	15.9	1.8	0	4	4	330	113		0038900029005	container:113
+Dole Pineapple Juice	54	0.4	13.3	0	13.3	0.4	0	6	1		240	1	0038900773687	can:240
 Petit Navire Thon entier à l'huile d'olive vierge extra	181	27	0	8.1	0	0	1.2	400	3		160		3019081240905
 Dolmio Tomato Sauce For Lasagne	46	1.4	9.1	0.5	5.9	1.3	0.1	308	4	330			4002359642234
 Dolmio Low Fat Bolognese sauce	34	1.3	6.7	0.5	3.8	1.3	0.1	276	3		100		4002359634628
@@ -150,36 +150,36 @@ Lidl Huile d'olive vierge extra	824	0	0	91.6	0	0	13.7	0	2			1	4335619018525
 Capitaine cook Sardines à l'huile d'olive et piments d'Espelette 115g	244	19	1.1	18	1.1	0.9	4.5	320	3				3250391140022
 Sardines millésimées à l'huile d'olive vierge extra , 115g	204	24	0.5	12	0.5	0.5	2.9	360	3				3368952723406
 Aldi Huile d'olive vierge extra fruitée	822	0	0	91	0	0	15	0	2			1	4068262068776
-Barbera & Figli Frantoia huile d'olive	840	0	0	92	0	0	13	0	2		15	1	8002591301049
+Barbera & Figli Frantoia huile d'olive	840	0	0	92	0	0	13	0	2		15	1	8002591301049	tbsp:15
 Lesieur Huile d’olive vierge	900	0	0	100	0	0	15	0	2			1	3265470162161
 Dole Mandarin Oranges	31	0.8	7.8	0	3.9	0.8	0	0	4	330	113		0038900042714
 Dolciando Ruotelle con cacao magro	396	6.6	58	15	45	1.5	6.9	216	4	322 450 471 500			8017596141514
-Dole Packaged Yellow Cling Diced Peaches In Water Sweetened With Monk Fruit	22	0.9	5.3	0	4.4	0.9	0	0	4	330	113		0038900029197
+Dole Packaged Yellow Cling Diced Peaches In Water Sweetened With Monk Fruit	22	0.9	5.3	0	4.4	0.9	0	0	4	330	113		0038900029197	cup:113
 Dole Pineapple chunks in juice	52	0.8	12	0.8	12	1.1	0.8	4	1		122		0038900014759
 Dole Strawberry Lemonade	46	0	11.7	0	11.7			67	4	129 202 212 330 331 385 414 452	240	1	0012000064500
 Petit Navire Thon entier filet d’huile d’olive	180	28	0	7.6	0	0	1.2	360	3				3019089045953
-Dole Diced Peaches	53	0.9	12.4	0	11.5	0.9	0	0	4	330	113		0038900029708
+Dole Diced Peaches	53	0.9	12.4	0	11.5	0.9	0	0	4	330	113		0038900029708	container:113
 Dole Peaches & Creme	89	0	16.3	2.4	12.2	0.7	1.8	12	4	160a 330 338 407 410	123		0038900030117
 Dole Crushed Pineapple	51	0.7	12.1	0	10.7	0.7	0	8	1		122		0038900006136
 Dole Mandarin Oranges in Light Syrup	89	0.7	20.3	0	16.3	0.8			3	330	123		0038900042059
 Dole Peach In Strawberry Flavour Jelly	72	0	19.5	0	17.9	0.8		24	4	296 297 331 407 410	123		0038900030322
 Dollar FOLLÁIN BREAKFAST TOPPER Spoonfuls	129	0.7	28	0.9	26	3	0.3	8	4	440	100		5099682005040
-Dole Fruit bowl variety	53	0.9	13.3	0	11.5	0.9	0	0	4	330	113		0038900773991
-Dollar Only Wholesale Blend Of Corn Syrup & Pure Honey	286	0	81	0	76.2	0	0	0	2		21		0876274000011
+Dole Fruit bowl variety	53	0.9	13.3	0	11.5	0.9	0	0	4	330	113		0038900773991	cup:113
+Dollar Only Wholesale Blend Of Corn Syrup & Pure Honey	286	0	81	0	76.2	0	0	0	2		21		0876274000011	tbsp:21
 Dolciando Cubetti di zenzero ricoperti di cioccolato fondente	444	3.5	77.6	14.1	43	3.5	8.9	84	-				8017596120137
 Dolores Salinas 280 g	144	17.6	1.6	7.5			0.7	259	-		100		7501045403281
 Mleko 2% Mleczna Dolina	50	3.3	4.8	2	4.8		1.2	39	-				5900820026783
 Dolmio Spicy Chilli Bolognese	42	1.6	7.8	0.4	6	1.5	0.1	280	3	330	125		4002359634925
 Dolmio Creamy Lasagne sauce	95	0.5	6.7	7.3	3.4	0.5	2.7	283	4	270 392 415	88		4002359020223
 Zanae Dolminades	133	2.1	10	9	1.1	2	1.3	480	3	330	140		5201051001076
-Dole Fruit Cups Mandarin Oranges in Water	33	0.5	7.5	0	5.6	0.9	0	0	4	330 960	107	1	0065250042705
+Dole Fruit Cups Mandarin Oranges in Water	33	0.5	7.5	0	5.6	0.9	0	0	4	330 960	107	1	0065250042705	container:107
 Dole Salade De Fruits Tropicaux	72	0.8	16.8	0	16	2	0	0	3		125	1	0065250090829
 Dole Tropical fruit cocktail	70	1	16	0	15	1	0	0	4	127 330	123		4800009091438
 Dolmio Tomato & Basil Pasta Sauce	101	2.3	8.3	6.1	5.5	1.7	0.4	533	4	330	75		5010034002357
 Il Grezzo Huile d’olive extra vierge non filtrée	800	0	0	90	0	0	15	0	2		10	1	0023457020377
 Terra Delyssa Huile d'olive extra vierge biologique	800	0	0	90	0	0	17	0	2		10	1	6191509903702
 Dole Salade De Chou Colorée	25	1	5	0	3	2	0	8	1		85		09553901
-Dole Fruit Salad Cup (with extra Cherries) in Water	33	0.5	8.4	0	6.5	0.9	0	0	4	330 960	107	1	0065250041746
+Dole Fruit Salad Cup (with extra Cherries) in Water	33	0.5	8.4	0	6.5	0.9	0	0	4	330 960	107	1	0065250041746	container:107
 Dole Fruit Salad with Extra Cherries in 100% Juice from Concentrate	56	0.9	14	0	12.1	0.9	0	4	4		107	1	0065250030740
 Pc Huile d'olive Extra vierge extraite à froid - Splendido	800	0	0	90	0	0	15	0	2		10	1	0060383041489
 Asolo Dolce Fogliette	556	7.4	55.6	33.3	11.1	3.7	18.5	426	4	330 440 471 965	27		0667888384327
@@ -187,29 +187,29 @@ Dolbec All purpose potatoes	73	2.7	16	0	0	1.3	0	0			150		0036666400656
 Dole Premium Pineapple Juice	56	0.4	13.6	0	12.4	0.4	0	2	1		250	1	0065250008183
 Dollarama Tomato Paste Tasteful	83	0	20	0	13.3	6.7	0	667	3		30	1	0662111620067
 Dolmio Stir-In Sun-Dried Tomato	113	1.5	8	8	5.6	1.6	0.5	533	4	330	75		5010034592605
-Farmer's Market Hello Dolly Dessert Bars	485	6.1	54.5	27.3	27.3	3	13.6	152	4	160c 322 500 503	33		0061483063944
+Farmer's Market Hello Dolly Dessert Bars	485	6.1	54.5	27.3	27.3	3	13.6	152	4	160c 322 500 503	33		0061483063944	bar:100
 Dole Pineapple	54	0.4	13.3	0	12.5	0	0	2	1		240	1	0065250000231
 Dole Classic Romaine	24	1.2	4.7	0	2.4	2.4	0	18	1		85		0071430010693
 Dole Cocktail de fruits	36	0.6	8.4	0	5.4	1.8	0	0	4	330 960		1	0065250031839
-Dole Good Crunch	380	4	90	0	66	12	0	0	-		50		0065250010025
+Dole Good Crunch	380	4	90	0	66	12	0	0	-		50		0065250010025	bag:200
 Dare Breton basilic et huile d'olive	500	11.1	66.7	19.4	5.6	5.6	11.1	667	4	1101 319 330 500 503			0055653670308
 Dole A Piece of Dried Citrus	338	0	84.4	0	35.6	0	0	111	4	223 330	45		6972485600096
-Dollarama Everything Bagels	293	9.3	56	4	4	2.7	0.7	387	3	200 282	75		0667888630462
+Dollarama Everything Bagels	293	9.3	56	4	4	2.7	0.7	387	3	200 282	75		0667888630462	bagel:75
 Herdade do esporao Huile d'olive vierge extra	857	0	0	100	0	0	14.3	0	2		14		5601989949134
 Maison Orphée Huile d’olive vierge extra	800	0	0	90	0	0	15	0	2			1	0069593120007
-Dole Diced Peach Fruit Cup	47	0.9	11.2	0	8.4	0.9	0	3	4	330	107	1	0065250779809
+Dole Diced Peach Fruit Cup	47	0.9	11.2	0	8.4	0.9	0	3	4	330	107	1	0065250779809	contenant:107
 Tousain Sardines portugaisesà l'huile d'olive	182	19.6	0	14	0	0	3.5	134	3				0060897024046
 Dole Bananas, 4011	90	1.1	19.7	0.2	15.6	2.7	0	2	1				07546514
 Dole Strawberries	50	1	13	0	8	3	0	3200	1		166		0071430007525
 Bertolli Huile d’olive au gout extra léger spray	800	0	0	100	0		0	0					0604226533931
 Selection Mayonnaise à l'huile d'olive	600	1.3	13.3	60	0	0	3.3	400		385	15	1	0059749957656
-Dole Colourful Coleslaw Mix	29	1.2	5.9	0	3.5	2.4		24	-		85		0071430017159
+Dole Colourful Coleslaw Mix	29	1.2	5.9	0	3.5	2.4		24	-		85		0071430017159	cup:56.7
 Favuzzi Huile d'olive extra vierge	800	0	0	90	0	0		0	2		10	1	8437010399275
 Liv 99 Biologique huile d’olive	800	0	0	93.3	0		13.3	0	2				0627987165289
-Dole Crushed Pineapple packed in Pineapple Juice (Ananas broyés	60	0.6	13.8	0	12.6	1.2	0	0			167	1	0065250006561
-Dole Mandarin Oranges In Fruit Juice From Concentrate	65	0.9	15	0	13.1	0.9	0	4	-		107	1	0065250042071
+Dole Crushed Pineapple packed in Pineapple Juice (Ananas broyés	60	0.6	13.8	0	12.6	1.2	0	0			167	1	0065250006561	cup:7.3
+Dole Mandarin Oranges In Fruit Juice From Concentrate	65	0.9	15	0	13.1	0.9	0	4	-		107	1	0065250042071	contenant:107
 Mandy’s Huile D’olive	810	0	0	90					2		10	1	0871915000269
-Dole Fruit mélangés dans une gelée aromatisée à la cerise	41	0.2	9.8	0	1.6	0.8	0	37	4	123 150 150c 296 297 331 407 410 955 965	123		0065250030047
+Dole Fruit mélangés dans une gelée aromatisée à la cerise	41	0.2	9.8	0	1.6	0.8	0	37	4	123 150 150c 296 297 331 407 410 955 965	123		0065250030047	container:123
 Dole Tropical gold pineapple chunks in pineapple juice	66	0.6	15.6	0	7.2	1.2	0	3			167	1	0065250014092
 Bertolli Spray huile d’olive extra vierge	800	0	0	100	0		0	0	2				0604226533948
 Carapelli Huile d'olive extra vierge non filtrée biologique	800	0	0	90	0		15	0	2		10	1	0019521550192
@@ -223,13 +223,13 @@ Kraft Huile d'olive extra vierge	210	1.4	14	17.5	7		2.1	322	-				0068100896664
 O'mer Thon dans l'huile d'olive	221	24.3	0	14			2.3	346	-		70		0882958100014
 Pastene Huile d'olive extra vierge	800	0	0	93.3	0		13.3	0	2				0066086032458
 Primo Huile d'olive extra vierge	800	0	0	90	0		10	0	2		10	1	0055900003897
-Dole Good Crunch Pineapple Bites	375	2.5	90	0	67.5	12.5	0	50	-		40		0065250010117
+Dole Good Crunch Pineapple Bites	375	2.5	90	0	67.5	12.5	0	50	-		40		0065250010117	bag:40
 Dollarama Peanut Crunch	528	16.7	50	27.8	30.6	5.6	4.2	0	-		36		0667888599981
 Dolbec Pommes de terre à chair jaune	80	2	18	0	0.7	1.3	0	3	-		150		0063866100031
-Dolce to Crackers	433	10	73.3	15	3.3	3.3	1.7	1100	-		30		0819529002118
+Dolce to Crackers	433	10	73.3	15	3.3	3.3	1.7	1100	-		30		0819529002118	piece:3
 Dole Pêches Tranchées	30	0.6	6.6	0	5.4	1.2	0	0	-				0065250049681
 Dole Ranch à l’avocat	130	3	7	11	3		2.5	210	-				0071430000922
-Dollarama Bowlful Long Grain & Wild Rice	184	3.2	31.2	4.8	0.8	0	0.8	320	-		125		0667888558872
+Dollarama Bowlful Long Grain & Wild Rice	184	3.2	31.2	4.8	0.8	0	0.8	320	-		125		0667888558872	cup:125
 Hile d’olive	800	0	0	93.3	0	0	13.3	0	2				6135148000477
 Huile d'olive extra vierge au citron	900	0	0	90			14	0	2				0832661007247
 Huile d'olive verte	800	0	0	90	0		10	0	2				0888070000027
@@ -241,25 +241,25 @@ Tortas sucrées à l’huile d’olive Original	500	6.7	63.3	23.3	13.3	3.3	3.3	1
 Biskwit Dollorama Speculoos	485	6.1	69.7	21.2					-				0667888656547
 Cedar Huile D’olive 100% Extra Vierge	800	0	0	90			15		-		10	1	0062356502973
 Dolce Extra Virgin Olive Oil	800	0	0	92	0	0	13	0	-		10	1	0628942902901
-Dole Pineapple Gold	64	0	14.4	0	12	0.8	0	0	-		125	1	0065250014009
+Dole Pineapple Gold	64	0	14.4	0	12	0.8	0	0	-		125	1	0065250014009	cup:250
 Dole Whip	123	0	21.7	4.2	11.3	2.8	2.4	5	-		106	1	0071202004233
 Dollarama Fusilli With Cheese Sauce	352	12.5	68.2	3.4	10.2	4.5	1.1	1795	-		88		0667888547166
-Dollerama Power Mix	500	16	44	28	28	8	3	6	-		50		0667888564927
+Dollerama Power Mix	500	16	44	28	28	8	3	6	-		50		0667888564927	cup:100
 Croquants à l'houmous romarin et pophuile d'olive	460	12	64	18	4		2	600	-				0060410045237
 Craquelins aux figues, au miel et a huile d’olive vierge extra	400	10	65	10	5		1.5	850	-				5060162824697
 Dole juice cocktail	44	0	10.6	0	10		0		-				0065400011537
 Huile d'olive aux truffes	800	0	0	93.3	0	0	10	0	-				0639667198005
 Vinaigrette huile d'olive et citron	167	0	6.7	16.7	6.7		2	1000	-				3265475215008
 Huile d’olive vierge	800	0	0	93.3	0	0	86.7	0	-				8690819259427
-Dole Tropical Gold Premium Pineapple	58	0	13	0	12	1	0	0	1		34		0038900014988
+Dole Tropical Gold Premium Pineapple	58	0	13	0	12	1	0	0	1		34		0038900014988	slice:34
 Dolmio Sauce For Bolognese Smooth Tomato	46	1.4	7.9	0.6	5.6	1.4	0.1	238	4	330	90		4002359019739
 Primadonna Huile d'olive	824	0	0	91.6	0	0	13.7	0	2			1	20013615
 Dole Tropical Gold Pineapple slices in 100% pineapple juice	65	0.4	14.9	0.1	12	1	0.1	40	1		100		0038900012267
-Dole Yellow Cling Diced Peaches	53	0.9	12.4	0	11.5	0.9	0	0	4		113		0038900030735
+Dole Yellow Cling Diced Peaches	53	0.9	12.4	0	11.5	0.9	0	0	4		113		0038900030735	cup:113
 Dole Fruit Juice	62	0.8	14.2	0	12.4	0.9	0	0	4	330	113		0038900020606
 Dole Apple Cinnamon Cream Plant Based	96	0	19	1.9	12	1.1	1.7	12	4	1400 150a 160a 407 440 960a			0038900033118
 Dole Light pineapple juice	23	0	5.6	0	5.1	0	0	0	4	330 440	177	1	0038900000080
-Dole Mango Chunks In Juice	66	0.8	15.6	0	13.9	0.8	0	0	4		122		0038900028206
+Dole Mango Chunks In Juice	66	0.8	15.6	0	13.9	0.8	0	0	4		122		0038900028206	cup:244
 Dole Shredded Lettuce	12	1.2	3.5	0	2.4	1.2	0	12	1		85		0071430010655
 Dolly Parton’s Beef pot roast	93	5.8	9	3.5	1.9	1.3	1.6	266	4	150a 270 330	312		0810143105667
 Dolmio Onion & Garlic	45	1.7	8.2	0.5	6.2	1.4	0.1	344	3	330			4002359642685
@@ -267,33 +267,33 @@ Asolo Dolce Sfogliatine con crema al cacao	180	2	19	10	7	0	6	160	4	1442 322 330 
 Dole Spinach	24	2.4	3.5	0	0	2.4	0	76	1		85		0071430009765
 Dole Sunflower Crunch Chopped Kit	170	3	13	12	10	2	2	160	4	160c 270	100		0071430000342
 Dole Ultimate Caesar Salad Kit	170	5	9	13	2	1	3	430	4	235 330 460	100		0071430017029
-Dolores Tuna Chunk Light Yellofin Tuna	183	16.2	0	13.4	0	0	2.1	176	3		142		0016101000580
+Dolores Tuna Chunk Light Yellofin Tuna	183	16.2	0	13.4	0	0	2.1	176	3		142		0016101000580	can:142
 Wellesley Huile d'olive extra vièrge	800	0	0	93.3			13.3	0	2		15		0888670073223
 Dole Packaged Mandarins In Orange Gel	58	0	13.8	0	13.8	0.7	0	0	4	110 296 297 327 331 407 410	123		0038900030339
 Dole Celery Stalk	18	1.2	3.5	0	0	2.4	0	118	1		85		0033383653211
-Dole Mango Chunks	62	0.9	15	0	14.2	0.9	0	0	4		113		0038900773007
+Dole Mango Chunks	62	0.9	15	0	14.2	0.9	0	0	4		113		0038900773007	fruit cup:113
 Dole Pineapple Slices In Heavy Syrup	85	0.8	21.4	0	19.7	0.9	0	0	3	330	117		0038900001025
 Dole Boosted blends	70	4.4	11	0.9	6.6		0						0071202006077
 Dole Açai Bowl Original	148	1.8	20.6	3.5	11.2	4.1	1.2	0	3	330	170		0071202007067
 Dole California Whole Pitted Dates	325	2.5	75	0	62.5	7.5	0	0	1		40		0075700045002
-Dole Cherry mixed fruit in 100% fruit juice	71	0.9	16.8	0	15.9	0.9	0	4	4	330	113		0038900772208
-Dole Dippers dark chocolate covered banana slices	227	2.3	31.8	10.2	25	6.8	6.8		4	322	44		0071202163176
+Dole Cherry mixed fruit in 100% fruit juice	71	0.9	16.8	0	15.9	0.9	0	4	4	330	113		0038900772208	cup:113
+Dole Dippers dark chocolate covered banana slices	227	2.3	31.8	10.2	25	6.8	6.8		4	322	44		0071202163176	pack:44
 Dole Orange Peach Mango	50	0.4	12.1	0	11.2		0	4	4	330	240	1	0048500250129
 Dole Orange Strawberry Banana	46	0	10.8	0	10			4	4	330	240		0048500206812
-Dole Pineapple Tidbits	60	1	15	0	14	1	0	0	1	330	113		0038900004071
-Dole Sesame Asian Chopped Kit	130	2	12	9	6	3	1	290	4	330 407 415	100		0071430000359
-Dole Tropical Gold Pineapple Chunks	66	0	14.8	0	12.3	0.8			1		122		0038900014087
+Dole Pineapple Tidbits	60	1	15	0	14	1	0	0	1	330	113		0038900004071	cup:113
+Dole Sesame Asian Chopped Kit	130	2	12	9	6	3	1	290	4	330 407 415	100		0071430000359	cup:100
+Dole Tropical Gold Pineapple Chunks	66	0	14.8	0	12.3	0.8			1		122		0038900014087	cup:244
 Doleman Ranch Ground Beef Chuck	259	15.1	0	18.3	0	0	0	60	4		112		0078742269542
 Dole Mixed Fruit In Black Cherry Gel	81	0	19.5	0	18.7	0.8	0	24	4	150a 296 297 331 407 410	123		0038900030087
-Dole Fruit & veggie blends	62	0.9	13.3	0	7.1	2.7	0	0	1	330	113		0071202140238
-Dole Peaches in strawberry flavored gel	81	0	19.5	0	17.9	0.8	0	24	4	296 297 331 407 410	123		0038900033262
+Dole Fruit & veggie blends	62	0.9	13.3	0	7.1	2.7	0	0	1	330	113		0071202140238	cup:150.7
+Dole Peaches in strawberry flavored gel	81	0	19.5	0	17.9	0.8	0	24	4	296 297 331 407 410	123		0038900033262	cup:123
 Dole Strawberry pineapple drink mix	0	0	0	0	0	0	0	10	-				0859801007691
 Dolciando Croissant Al Cioccolato	446	7.8	44	26	14	2	13	312	-		100		8017596044952
-Dole Banana Mango Berries Crafted Smoothie Kit	66	1	16.2	0.5	10.1	2.5	0	0		330	198		0071202006213
-Dole Tropical Fruit	57	0.8	13	0	12.2	0.8	0	4	-		123		0038900090623
+Dole Banana Mango Berries Crafted Smoothie Kit	66	1	16.2	0.5	10.1	2.5	0	0		330	198		0071202006213	bag:198
+Dole Tropical Fruit	57	0.8	13	0	12.2	0.8	0	4	-		123		0038900090623	cup:246
 Dolores Sardinas en aceite	226	19.7	8.2	17.1			2.6	148	-				7501045404639
-Clover Valley (Dollar General) Apple Cinnamon Fruit & Grain Bar	378	5.4	67.6	8.1	32.4	8.1	2.7	270	-		37		0030700753531
-Dole Light Pineapple Juice Drink	24	0	5.9	0	5.3	0	0	3	-		170		0038900009182
+Clover Valley (Dollar General) Apple Cinnamon Fruit & Grain Bar	378	5.4	67.6	8.1	32.4	8.1	2.7	270	-		37		0030700753531	bar:37
+Dole Light Pineapple Juice Drink	24	0	5.9	0	5.3	0	0	3	-		170		0038900009182	can:170.1
 Dolmio Light creamy Sauce for lasagne	74	0.5	6.8	5	3	0.5	1.8	268	4	270 392 415			4002359000294
 Dolmio Carbonara Pasta Bake	124	1.2	5.3	11	2.6	0.5	3.2	320	4	270 392 452			4002359648267
 Dolmio Stir-in pasta sauce carbonara	138	2.9	5.8	11	1.3		6.8	520	4	250 301 451	100		5010034597501
@@ -301,13 +301,13 @@ Dolmio Packet pasta	91	4.4	12.8	2.2	2.5	1	0.6	236	-		250		4002359021800
 Saupiquet Filet de sardines huile d’olive	232	21	0.5	16	0.2		3.6		-		70		0165257822017
 Dolminos Tomato Lasagne Sauce	46	1.4	9.1	0.5	6.1	1.3	0.1	308	4	330	90		4002359020148
 Dolmio Sauce for Meatballs Tomato & Basil	40	1.5	7.4	0.5	6.3	1.2	0.1	228	3	330	112		4002359020292
-NESCAFÉ Dolce Gusto Café Au Lait Decaffeinato	22	1.2	1.5	1.1	1.5	0.7	0.6	20	4	322 331 340	180		7613035397934
+NESCAFÉ Dolce Gusto Café Au Lait Decaffeinato	22	1.2	1.5	1.1	1.5	0.7	0.6	20	4	322 331 340	180		7613035397934	coffee:180
 Dolmio ADE WITH REAL AL CREAM Serving PASTA'S NEVER LOOKE	91	1.2	8.8	5.3	5.5	0.8	1.6	295	4	270 392 415	112		4002359020278
 Dolmio Bolognese Onion & Garlic	49	1.5	8.7	0.6	5.3	1.3	0.1	729	4	330	100		4002359019937
-Dolmio Bolognese Onion And Garlic	49	1.5	8.7	0.6	5.8	1.3	0.1	260	4	330	450		4002359019968
+Dolmio Bolognese Onion And Garlic	49	1.5	8.7	0.6	5.8	1.3	0.1	260	4	330	450		4002359019968	jar:450
 Dolmio Creamy sauce for lasagne	98	0.5	0	7.6	0		2.9	308	4	270 392 415			4002359646430
 Bertolli Margarine à huile d'olive	578	1	1	65	1	0	18	120	-				9354237000212
-Dolfin Lavande Fine	514	8.6	45.7	34.3	37.1	8.6	20	4	4	322	35		5413415730106
+Dolfin Lavande Fine	514	8.6	45.7	34.3	37.1	8.6	20	4	4	322	35		5413415730106	bar:70
 Dolmio Bolognese Pasta Sauce	44	1.4	8.2	0.2	4.8	1.3	0	284	4		125		9310012038771
 Dole Fruit In Juice, Peaches Pfirsich	58	1	13	0	13	1.2	0	0	4	300 960a			0038900029746
 Nescafe Dolce Gusto Cortado Espresso Macchiato Decaffeinato	413	21.8	34.9	16.7	23.9	15.2	10.1	292	-				7613033494765
@@ -317,53 +317,53 @@ Dolmio bolognese - Spicy chilli Uk	43	1.3	8.1	0.5	4.9	1.1	0.1	283			100		4002359
 Dolmio Bolognese sauce	35	1.3	6.7	0.5	3.6	1.1	0.1	268	4	330	112		4002359019777
 Dolmio Dolmao Bolognause Sauce	46	1.4	7.8	0.6	5.6	1.4	0.1	264	4	330	100		4002359020193
 Dolci E Biscotti Cantuccini Al Cappuccino	419	8.4	77	8.2	41		3.8	168	-		32		8052783501092
-Dolmio Veggie Packed Pasta	91	3.8	13.2	2.1	2.7	1.7	0.3	236	-		250		4002359041242
+Dolmio Veggie Packed Pasta	91	3.8	13.2	2.1	2.7	1.7	0.3	236	-		250		4002359041242	pouch:250
 Rhodian Huile d'Olive Vierge Extra	900	0	0	100	0	0	14.9	0	2			1	5202438598097
 Dole Good Crunch Banana Bites Original	393	3.6	89.3	0	71.4	10.7	0	0	1		28		0075700110014
-Dole Southwest Salad Kit	120	3	9	9	3	2	2	270	4	235 270 330 415 428 460	100		0071430017012
+Dole Southwest Salad Kit	120	3	9	9	3	2	2	270	4	235 270 330 415 428 460	100		0071430017012	cup:66.7
 Trader Joe's Quinoa stuffed dolmas	150	2.5	15	8.8	1.2		1.2	550	3	330			00617536
-Dole Packaged Crushed Pineapple	62	0.9	15	0	11.9	0.9	0	0	1		227		0038900006198
+Dole Packaged Crushed Pineapple	62	0.9	15	0	11.9	0.9	0	0	1		227		0038900006198	can:227
 Bertolli Margarine huile d'olive	527	0.5	0.5	59	0.5		15	440	4	322 471			8719200070646
-Dole Pineapple Chunks In 100% Pineapple Juice	53	0.4	13.2	0	11.9	0.9	0	3	1		227		0038900004699
+Dole Pineapple Chunks In 100% Pineapple Juice	53	0.4	13.2	0	11.9	0.9	0	3	1		227		0038900004699	can:227
 Duncan Hines Dolly Partons’s Sweet Cornbread	375	6.2	81.2	0	31.2	0	0	719	3	341 500 541	32		0644209122318
 La Dolce Vita Coffee	41	0	10	0	10		0	0	4	150d	330	1	8010282330124
-Dole 100% Juice Pineapple Mango	56	0.6	14.1	0	13.6	0	0	6	4		177	1	0038900000462
+Dole 100% Juice Pineapple Mango	56	0.6	14.1	0	13.6	0	0	6	4		177	1	0038900000462	can:177
 Dole Acia Bowl Protein	135	2.9	21.8	4.1	13.5	3.5	0.6	9	3	330	170		0071202007074
 Dole Classic Caesar Salad Kit	118	2	7	11	1	2	2	310	4	330 415 460	100		0071430008065
 Dole Orange Peach Mango 100% Juice	46	0	10.8	0	10	0	0	4	4	330	240	1	0048500206829
-Dole Pineapple paradise	53	0.9	13.3	0	12.4	0.9	0	0	1	330	113		0038900720636
+Dole Pineapple paradise	53	0.9	13.3	0	12.4	0.9	0	0	1	330	113		0038900720636	jar:113
 Dole Smoothie bowl	110	1.8	20.1	2.7	11.6	3.7	1.5	0	3	330	164		0071202003380
-Dole Tropical Gold Pineapple Chunks in 100% pineapple juice	66	0	14.8	0	12.3	0.8	0	0	1		122		0038900740405
+Dole Tropical Gold Pineapple Chunks in 100% pineapple juice	66	0	14.8	0	12.3	0.8	0	0	1		122		0038900740405	cup:244
 Dole Very Veggie Salad	24	1.2	4.7	0	2.4	2.4	0	24	1		85		0071430010082
 Dole Whip Pineapple	131	0	25.4	4.7	13.1	3.8	2.8	5	4	322 330 415	106	1	0071202004141
 Dole Wiggles Gels - Orange	57	0.8	13	0	13	0	0	4070	4	160a 407 410	123		0038900032098
-Dollar Only Wholesale Shortbread Cookies	511	6.1	63.2	26.3	17.5	0	14	112	4	319 322 500 503	57		0876274003777
-Dollar mfg Chinese Style Dried Sausage with Pork & Chicken	368	28.9	10.5	23.7	7.9	0	9.2	1600	-		38		0060629030130
+Dollar Only Wholesale Shortbread Cookies	511	6.1	63.2	26.3	17.5	0	14	112	4	319 322 500 503	57		0876274003777	package:57
+Dollar mfg Chinese Style Dried Sausage with Pork & Chicken	368	28.9	10.5	23.7	7.9	0	9.2	1600	-		38		0060629030130	link:38
 Dolmio Bolognese	45	1.3	8	0.6	5.4	1.1	0.1	260	4	330	100		4002359020315
-Emirelli San Francisco Dolmas	130	4	15	5	1	1	0.6	410	3	330	100		0850003734408
+Emirelli San Francisco Dolmas	130	4	15	5	1	1	0.6	410	3	330	100		0850003734408	piece:33.3
 Hersheys white Dollar tree	529	5.9	64.7	27.5	52.9	0	17.6	196	4	322 476 500	51		0034000239696
 Mediterranean Stuffed vine leaves dolmades	123	2.2	15.6	5.2	3.7	3	0.7	585	3	330	135		0037843080517
 Trader Joe's Organic silver dollar pancakes	218	5.5	38.2	4.5	7.3	2.7	0.9	273	4	1510 322 341 450 500	110		00761857
 Dole Caesar Chopped Kit	140	4	5	12	1	2	2.5	300	4	235 330 415 460	100		0071430000847
-Dole Cherry Mixed Fruit	62	0.9	14.2	0	12.4	0.9	0	0	4		113		0038900720605
+Dole Cherry Mixed Fruit	62	0.9	14.2	0	12.4	0.9	0	0	4		113		0038900720605	container:113
 Dole Colorful Coleslaw	29	1.2	5.9	0	3.5	2.4	0	24	1		85		0071430900208
-Dole Crafted smoothie blends	75	0.9	16.7	0.2	11	2.2	0	0	1	330	227		0071202003137
+Dole Crafted smoothie blends	75	0.9	16.7	0.2	11	2.2	0	0	1	330	227		0071202003137	bag:227
 Dole Lemonade	46	0	11.7	0	11.7			67	4	211 330 331 385	240	1	0012000064494
 Dole Mixed Fruit In Cherry Gel	41	0	10.6	0	2.4	0.8	0	33	4	150c 296 297 331 407 410 955 965	123		0038900035358
 Dole Pineapple Chunks in Heavy Syrup	89	0	21.1	0	20.3	0.8	0	0	3	330	123		0038900004620
 Dole SPRING Mix	24	2.4	3.5	0	0	2.4	0	112			85		0071430000137
-Dolores Chunk Light Yellowfin Tuna	85	16.2	0.7	0.7	0	0	0	176	3		142		0016101000597
+Dolores Chunk Light Yellowfin Tuna	85	16.2	0.7	0.7	0	0	0	176	3		142		0016101000597	can:142
 Dolores Yellowfin Tuna Salad With Vegetables	258	28.3	7.9	12.6	1.3	0	1.9	1	3		57		0016101000603
 Zelene Doline Jogurt	58	3.3	4.1	3.2	4.1	1.5	2.2	44	1				3831051012158
 Auchan Huile d'olive vierge extra PuissanteOrigine Espagne	900	0.5	0.5	100	0.5	0.5	15	4	2			1	3596710510528
-Dole Apples & Creme Parfait	89	0	17.1	2	13	0.8	1.2	8	4	150c 160a 330 338 407 410	123		0038900030148
-Dole Tropical fruit in light syrup & passionfruit juice	57	0.8	17.1	0	16.3	0.8	0	0	4	330	123		0038900090814
+Dole Apples & Creme Parfait	89	0	17.1	2	13	0.8	1.2	8	4	150c 160a 330 338 407 410	123		0038900030148	cup:123
+Dole Tropical fruit in light syrup & passionfruit juice	57	0.8	17.1	0	16.3	0.8	0	0	4	330	123		0038900090814	cup:246
 Dolfin Chocolate, Dark	535	9	33	38	27	13	23	0	4	322	100		5413415275300
-Duncan Hines Dolly parton chocolate	400	0	65.7	17.1	57.1		4.3	257	4	202 270 322 330 331 435 450 471	35		0644209471034
+Duncan Hines Dolly parton chocolate	400	0	65.7	17.1	57.1		4.3	257	4	202 270 322 330 331 435 450 471	35		0644209471034	tbsp:17.5
 Pasta Dolcetto Spaghetti	360	11	74	1.4	2.4				1		100		5904242007122
 Dole Energy Delight drink	29	0	7.1	0	6.7	0	0	4	4	330	240	1	0038900000202
-Dole No Sugar Added - Mixed Fruit	35	0	8	0	6.2	0.9	0	0	4	330	113		0038900029050
-Dolmio Cooked fusilli pasta with a tomato & basil sauce	150	4.4	20	5	4.6	2.7	0.8	144	4	160c 330 471	200		4002359015397
+Dole No Sugar Added - Mixed Fruit	35	0	8	0	6.2	0.9	0	0	4	330	113		0038900029050	cup:113
+Dolmio Cooked fusilli pasta with a tomato & basil sauce	150	4.4	20	5	4.6	2.7	0.8	144	4	160c 330 471	200		4002359015397	pack:200
 Family Dollar Stores Frosted Flakes Sweetened Flakes Of Corn Cereal	390	4.9	90.2	0	36.6	0	0	463	4		31		0032251183218
 Family Dollar Stores Lollipop	412	0	100	0	70.6			0	4	102 110 127 129 133 171	17		0032251143137
 Family Dollar Stores Marshmallow Candy Mug	310	2.4	73.8	0	66.7	0	0	0	4	129 171 420 428	42		0032251181207
@@ -371,113 +371,113 @@ Family Dollar Stores White Rice	356	6.7	80	0			0	0	1		45		0032251155437
 Family Dollar Stores Worcestershire Sauce	100	0	20	0	20	0	0	1600	4	150a 202 211 330 415	5		0032251124822
 Dolait Yaourt nature sans sucre	14	0.9	0.9	0.7					4	1422 202 440	500		6500220585492
 Dollar store Salted mixed nuts	620	18	24	50	6	8	6	601			50		0667888565788
-Trader Joe's Silver Dollar Pancakes	209	7.3	39.1	2.3	9.1	1.8	0	245	4	322 341 450 500	110		00501132
-Dole 100% Pineapple Orange Juice	56	0.6	13	0	13	0	0	6	1		177	1	0038900009403
+Trader Joe's Silver Dollar Pancakes	209	7.3	39.1	2.3	9.1	1.8	0	245	4	322 341 450 500	110		00501132	mini pancake:10
+Dole 100% Pineapple Orange Juice	56	0.6	13	0	13	0	0	6	1		177	1	0038900009403	can:177
 Dole American blend romaine lettuce, iceberg lettuce, carrots, red	18	1.2	3.5	0	2.4	1.2	0	12	1		85		0071430009338
 Dole Arugula	24	2.4	3.5	0	2.4	1.2	0	29	1		85		0071430010723
-Dole Chipotle & Cheddar Chopped Kit	140	3	9	10	3	2		290	4	235 270 330 415 460	100		0071430000311
+Dole Chipotle & Cheddar Chopped Kit	140	3	9	10	3	2		290	4	235 270 330 415 460	100		0071430000311	cup:100
 Dole Classic Coleslaw	24	1.2	5.9	0	3.5	2.4	0	18	3		85		0071430010662
 Dole Classic salad kit	90	2	8	6	2	2	1		4	270 330 415	100		0071430009253
-Dole Dark chocolate covered real banana slices	227	2.3	29.6	10.2	15.9	9.1	6.8	23	4	322	44		0071202163053
+Dole Dark chocolate covered real banana slices	227	2.3	29.6	10.2	15.9	9.1	6.8	23	4	322	44		0071202163053	slice:11
 Dole Garden salad	18	1.2	2.4	0	2.4	1.2		18	1		85		0071430011379
-Dole Mandarin oranges in fruit juice	57	0.8	13.9	0	12.3	0.8	0	0	1	330	122		0038900030995
-Dole Mixed fruit in fruit juice	57	0.8	13.9	0	11.5	0.8	0	0	4	330	122		0038900006495
+Dole Mandarin oranges in fruit juice	57	0.8	13.9	0	12.3	0.8	0	0	1	330	122		0038900030995	cup:244
+Dole Mixed fruit in fruit juice	57	0.8	13.9	0	11.5	0.8	0	0	4	330	122		0038900006495	cup:244
 Dole Orange strawberry banana 100% juice	50	0.4	12.1	0	11.2		0	4	4	330	240	1	0048500250112
-Dole Our Pineapples	57	0.7	12.9	0	10	1.4	0	0	1		140		0071202285151
+Dole Our Pineapples	57	0.7	12.9	0	10	1.4	0	0	1		140		0071202285151	cup:140
 Dole Pineapple In Juice	53	0.5	12.1	0.1	0.1		0.1	0	1				0038900004262
 Dole Pineapple slices in 100% pineapple juice	375	0	87.5	0	81.2	6.2	0	0	1	330			0038900771102
-Dole Whip Mango	127	0	22.5	4.4	11.8	2.9	2.4	5	4	322 330 415	102		0071202004165
-Dole tropical Gold tidbits in oineappke juice	62	0	15	0	12.4	0.9	0	0	1	330	113		0038900774707
-Dollar Tree Stores 5% Distilled White Vinegar	0	0	0	0	0		0	0	1		15	1	0639277775825
-Dolly Madison Bakery Six Powdered Mini Donuts	400	3.5	51.8	18.8	24.7	1.2	9.4	388	4	1400 171 200 202 281 322 330 412 416 422 450 466 471 500 541	85		0888109300074
-Dolly Madison Donut Gems	442	3.5	54	15.9	34.5	0.9	8.8	274	4	1400 150c 200 202 281 322 330 406 412 416 422 450 466 471 500 541	113		0888109300081
+Dole Whip Mango	127	0	22.5	4.4	11.8	2.9	2.4	5	4	322 330 415	102		0071202004165	snack cup:102.1
+Dole tropical Gold tidbits in oineappke juice	62	0	15	0	12.4	0.9	0	0	1	330	113		0038900774707	container:113
+Dollar Tree Stores 5% Distilled White Vinegar	0	0	0	0	0		0	0	1		15	1	0639277775825	tbsp:15
+Dolly Madison Bakery Six Powdered Mini Donuts	400	3.5	51.8	18.8	24.7	1.2	9.4	388	4	1400 171 200 202 281 322 330 412 416 422 450 466 471 500 541	85		0888109300074	donut:14.2
+Dolly Madison Donut Gems	442	3.5	54	15.9	34.5	0.9	8.8	274	4	1400 150c 200 202 281 322 330 406 412 416 422 450 466 471 500 541	113		0888109300081	donut:18.8
 Dolmio Extra Cheesy Mac & Cheese	93	5.2	12	2.7	2.3	0.4	1.5	346	-		250		4002359021763
 Nutpods Cinnamon Dolce Barista Oatmilk	29	0.4	4.2	2.1	2.5	0.4	0.2		4	340 418 960 968			0850026212389
-Palmer Billion Dollar Bar	536	3.6	67.9	25	57.1		25		-		28		0041269198589
-Dole 50-50 Baby Spinach, Baby Lettuce, Baby Greens, Radicchio	14	1.4	2.1	0	0	1.4	0	56			142		0071430010976
+Palmer Billion Dollar Bar	536	3.6	67.9	25	57.1		25		-		28		0041269198589	bar:93.3
+Dole 50-50 Baby Spinach, Baby Lettuce, Baby Greens, Radicchio	14	1.4	2.1	0	0	1.4	0	56			142		0071430010976	bag:142
 Dole Acai bowls blend with fruit & granola	135	2.9	21.8	4.1	13.5	3.5	0.6	9	4	330	170		0071202007043
 Dole Cauliflower	29	2.4	5.9	0	2.4	2.4	0.2	35	1		85		0071430841150
 Dole Celery	18	0.9	2.7	0	1.8	1.8	0	83	1		111		0071430045480
 Dole Greener Selection	15	1	3	0	2	1	0	20	1		85		0071430009659
 Dole Mandarin oranges in fruit juice ounce containers	55	0.8	10.2	0.2	8.6		0	4					0038900042080
-Dole Mixed Fruit In 100% Fruit Juice	71	0.9	16.8	0	15.9	0.9	0	4	4	330	113		0038900030605
-Dole Pineapple Tidbits In 100% Pineapple Juice	49	0.8	13.1	0	12.3	0.8	0	0	1		122		0038900005139
-Dole Tropical Fruit In 100% Fruit Juice	71	0.9	13.3	0	12.4	0.9	0	9	4	330	113		0038900030391
-Dollar Tree Stores Worcestershire Sauce	5	0	1	0	1	0	0	40	4	150c	5	1	0639277176547
+Dole Mixed Fruit In 100% Fruit Juice	71	0.9	16.8	0	15.9	0.9	0	4	4	330	113		0038900030605	container:113
+Dole Pineapple Tidbits In 100% Pineapple Juice	49	0.8	13.1	0	12.3	0.8	0	0	1		122		0038900005139	cup:244
+Dole Tropical Fruit In 100% Fruit Juice	71	0.9	13.3	0	12.4	0.9	0	9	4	330	113		0038900030391	container:113
+Dollar Tree Stores Worcestershire Sauce	5	0	1	0	1	0	0	40	4	150c	5	1	0639277176547	tsp:5
 Dolly Parton's Original Syrup	367	0	93.3	0	36.7			183	4	150c 200 211 338 452 471	30	1	0810143104790
 Starbucks Cinnamon dolce latte coffee creamer	267	0	40	6.7	40		6.7	34	4	418	20		0050000372041
-Tieras - Dollar Tree Takis Spicy Corn Rolled Tortilla Chips	464	7.1	60.7	25	0	7.1	3.6	1964	4	262 330 414 500 621	28		0078141105557
-Dole Dark chocolate covered pineapple tidbits, dark chocolate	233	3.3	23.3	13.3	20	3.3	8.3	0	4	322	30		0071202163039
-Divina Dolmas Stuffed Grape Leaves	133	1.7	16.7	6.7	1.7	1.7	0.8	583	3	330	60		0631723006002
+Tieras - Dollar Tree Takis Spicy Corn Rolled Tortilla Chips	464	7.1	60.7	25	0	7.1	3.6	1964	4	262 330 414 500 621	28		0078141105557	chip:2.3
+Dole Dark chocolate covered pineapple tidbits, dark chocolate	233	3.3	23.3	13.3	20	3.3	8.3	0	4	322	30		0071202163039	pouch:30
+Divina Dolmas Stuffed Grape Leaves	133	1.7	16.7	6.7	1.7	1.7	0.8	583	3	330	60		0631723006002	piece:30
 Dolce Italia Eduardo's Fettuccine Enriched Egg Pasta	263	10.5	52.6	1.8	0	7	0	18	1		57		0850181005000
 Dole 50/50 Mix	24	2.4	3.5	0	0	2.4	0	94			85		0071430846247
 Dole Shredded Red Cabbage	29	1.2	7.1	0	3.5	2.4	0	29	1		85		0071430002018
 Dole Yellow Cling Peach Slices In Light Syrup	74	0	18	0	17.2	0.8		0		330	122		0038900029753
-Dole, frozen blueberries	57	0.7	12.1	0.7	8.6	2.9	0	0	1		140		0071202117902
+Dole, frozen blueberries	57	0.7	12.1	0.7	8.6	2.9	0	0	1		140		0071202117902	cup:140
 Dolly Parton Coconut Cake Mix	389	2.8	83.3	4.2	41.7	0	0	833	-		36		0644209307999
-Dolores, chili brick	232	10.7	8.9	17.9	0	1.8	6.2	500	4	621	56		0071651005072
+Dolores, chili brick	232	10.7	8.9	17.9	0	1.8	6.2	500	4	621	56		0071651005072	cup:224
 Family Dollar Stores Frosted Popsicle Lollipop	400	0	98.6	0	71.4			7	4	102 110 127 129 133 171 270 325 330 428	70		0032251200670
-Fusion Gourmet Dolcetto Gourmet Cookies, Cream Filled Rolled Wafers, Meyer Lemon	500	3.6	64.3	28.6	39.3	3.6	10.7	143	4	322 330	28		0819529008035
-Fusion Gourmet Dolcetto, Premium Cream Filled Rolled Waffers Cookies & Cream	518	10.7	60.7	32.1	35.7	3.6	10.7	161	4	322	28		0819529008059
+Fusion Gourmet Dolcetto Gourmet Cookies, Cream Filled Rolled Wafers, Meyer Lemon	500	3.6	64.3	28.6	39.3	3.6	10.7	143	4	322 330	28		0819529008035	piece:9.3
+Fusion Gourmet Dolcetto, Premium Cream Filled Rolled Waffers Cookies & Cream	518	10.7	60.7	32.1	35.7	3.6	10.7	161	4	322	28		0819529008059	piece:9.3
 Ind. Dolciaria Quaranta Soft Nougat With Coffee	500	6.7	56.7	26.7	56.7	3.3	3.3	33	4		30		0816088010011
-Melting Pot Peloponnese, Dolmas Stuffed Grape Leaves With Raisins & Pine Nuts	118	2.4	16.5	5.3	1.2	1.2	0.6	482	3	330	85		0037279080068
+Melting Pot Peloponnese, Dolmas Stuffed Grape Leaves With Raisins & Pine Nuts	118	2.4	16.5	5.3	1.2	1.2	0.6	482	3	330	85		0037279080068	piece:28.3
 Dole Apple wood Bacone	120	3	11	7	8	2	2	280	4	235 414 415 460			0071430001011
-Dole Sweet Corn Salad Kit	130	2	15	6	8	2	1	210	4	330 415	100		0071430002094
-Dollar tree Caramel Syrup	175	0	42.5	0	42.5			200	4	171 270 330 466 955	40		0810036562324
-Amphora Dolmades	111	2.3	17.3	4.5	4	4.4	0.8	400	-		100		0850015658341
-Dole BOOSTED Smoothie Kit PROTEIN KICK	66	4.5	10.6	1	6.6	2	0	13	-		198		0071202006152
+Dole Sweet Corn Salad Kit	130	2	15	6	8	2	1	210	4	330 415	100		0071430002094	cup:100
+Dollar tree Caramel Syrup	175	0	42.5	0	42.5			200	4	171 270 330 466 955	40		0810036562324	tbsp:20
+Amphora Dolmades	111	2.3	17.3	4.5	4	4.4	0.8	400	-		100		0850015658341	piece:25
+Dole BOOSTED Smoothie Kit PROTEIN KICK	66	4.5	10.6	1	6.6	2	0	13	-		198		0071202006152	bag:198
 Dole Chopped Kit Peppercorn Ranch	140	3	8	11	3	1	2.5	210	-		100		0071430000939
 Dole Fruit In Juice, Tropical Fruits	53	0.5	12	0.1	12	1.1	0.1	40	-				0038900030414
-Dole Fruit Juice Gels	65	0.8	15.4	0	14.6			6			123		0038900033545
+Dole Fruit Juice Gels	65	0.8	15.4	0	14.6			6			123		0038900033545	serving cup:123
 Dole Tropical Fruit Salad	73	0.8	17.9	0	16.3		0	0	-				0038900090821
 Filipinos Berio Huile d’olive extra vierge	820	0	0	91	0		14	0	2		10		0041736060135
-Le Ferre Olio extravergine d’oliva	824	0	0	92	0		14	0	2		15	1	8033344770201
-Betty Crocker Dollar Tree Fruit	348	0	82.6	0	39.1	0	0	152	4	100 296 330 331 440 903	23		0016000223240
+Le Ferre Olio extravergine d’oliva	824	0	0	92	0		14	0	2		15	1	8033344770201	tbsp:15
+Betty Crocker Dollar Tree Fruit	348	0	82.6	0	39.1	0	0	152	4	100 296 330 331 440 903	23		0016000223240	pouch:23
 Dole Blueberry	80	1	21	0	15	4	0		-				0071430011546
 Dolly Parton's Buttermilk Pancake Mix	370	10.9	71.7	3.3	15.2	2.2	1.1	826	4	341 481 500 541	46		0019600507901
 Lidl Thon albacore a l’huile d’olive	398	16	0.5	37	0.5		5.4		-		104		05644117
 Dole Jello cup with fruit	100	0	24	0	22	1		20	4	150c 296 297 331 407 410	100		0038900733148
 Dole Pineapple pieces	58	0.1	13	0.1	12	1.1		5			108		0038900005313
-Dolmas stuffed grape leaves	133	1.7	16.7	6.7	1.7	1.7	0.8	583	3	330	60		0631723006507
-Nescafe, dolca, instant coffee mix	333	0	66.7	0	33.3			0	3		3		0028000046378
+Dolmas stuffed grape leaves	133	1.7	16.7	6.7	1.7	1.7	0.8	583	3	330	60		0631723006507	piece:30
+Nescafe, dolca, instant coffee mix	333	0	66.7	0	33.3			0	3		3		0028000046378	tsp:1.5
 Twin Dolphin Games Tosi, Super Bites, Blueberry, Almond	180	6.8	17.6	10.8	6.8	5.4	6.8	42			74		0755918046120
-Be Amazing Dole Whip Strawberry Vegan Protein Powder	382	58.8	17.6	5.9	0	8.8	1.5	1000	-		34		0695845552281
+Be Amazing Dole Whip Strawberry Vegan Protein Powder	382	58.8	17.6	5.9	0	8.8	1.5	1000	-		34		0695845552281	scoop:34
 Chocomori Çilekli Yoğurtlu Krema Dolgulu Sütlü Çikolata	572	6.4	55.2	37.2	48	3.2	24		-				8683280710757
 Delhaize HUILE D'OLIVE spray	825	0.5	0.5	92	0		14	0	-		2	1	5400113749912
-Dolcetto Cubetti Dark Chocolate	500	6.7	63.3	23.3	33.3	3.3	23.3	133	-		30		0819529008646
+Dolcetto Cubetti Dark Chocolate	500	6.7	63.3	23.3	33.3	3.3	23.3	133	-		30		0819529008646	piece:4.3
 Dolcetto strawberry rolled wafers	500	3.6	57.1	25	42.9	0	10.7	196	-				0819529006260
 Dole Appel juice	275	2	66.7	0	60.8		0		-				01209208
-Dole Bacon Caesar Chopped Kit	140	2.8	6.2	13.2	1.7	1.7	2.4	413	-		288		0071430000892
+Dole Bacon Caesar Chopped Kit	140	2.8	6.2	13.2	1.7	1.7	2.4	413	-		288		0071430000892	package:288
 Dole Bouchées de banane	380	4	90	0	70	10		50	-		50		0065250110305
-Dole Conventional Potatoes	74	2	17.6	0	0.7	1.4			-		148		0033383530307
+Dole Conventional Potatoes	74	2	17.6	0	0.7	1.4			-		148		0033383530307	potato:148
 Dole Mini cut carrots	41	1.2	9.4	0	4.7	2.4	0	71	-				0071430000212
-Dole Strawberry Poppyseed Salad	220	4	14	18	10	3	3.5	320	-		100		0071430002278
-Dole Wiggles	73	0.8	17.9	0	16.3	0	0	4	-		123		0038900033491
+Dole Strawberry Poppyseed Salad	220	4	14	18	10	3	3.5	320	-		100		0071430002278	cup:50
+Dole Wiggles	73	0.8	17.9	0	16.3	0	0	4	-		123		0038900033491	cup:123
 Dole keto berry blend	71	0.9	10.6	2.7	5.3	3.5	0	0	-				0071202140276
-Dollar General Milk chocolate with caramel & sea salt	475	7.5	57.5	25	45	5	15	500	-		40		0190104060557
+Dollar General Milk chocolate with caramel & sea salt	475	7.5	57.5	25	45	5	15	500	-		40		0190104060557	piece:6.7
 Dolly Iced Devil's Food Cake With Creamy Filling	398	2.8	63.9	13.9	47.2	1.9	6.5	352	-				0888109300036
-Dolly Parton's Country Fried Steak	147	5	12.1	8.8	1.2	1.2	3.2	353	-		340		0810143102840
-Dolly Parton's Shrimp & Grits	87	3.5	8.3	4.2	1	0.3	2.2	321	-		312		0810143102635
+Dolly Parton's Country Fried Steak	147	5	12.1	8.8	1.2	1.2	3.2	353	-		340		0810143102840	meal:340
+Dolly Parton's Shrimp & Grits	87	3.5	8.3	4.2	1	0.3	2.2	321	-		312		0810143102635	meal:312
 Nespresso Double Espresso Dolce	180	16	20	6					-				7630100801189
-Nespresso Vertuo Double Espresso Dolce	0	0	0	0					-		80	1	7630585326924
+Nespresso Vertuo Double Espresso Dolce	0	0	0	0					-		80	1	7630585326924	pod:80
 Palirria Dolmas - Stuffed Grape Leaves with Rice	145	1.8	18.2	6.4	1.8	1.8	1.8	482	-				0639759000117
 Sweetaly Dolceria Mousse dark chocolate	318	4.7	18.8	24.7	15.3	1.2	16.5	94	-		85		0855780006014
-Dole Bourbon Honey Mustard Chopped Kit	350	8	49	16	28	6	2	890	-		100		0071430001882
+Dole Bourbon Honey Mustard Chopped Kit	350	8	49	16	28	6	2	890	-		100		0071430001882	bag:303
 Nescafé Dolce Gusto 368181 ICED Frappé	30	1.1	5	0.5	4.8	0.4	0.3	38	-		185	1	8445291542198
-Clover Valley (Dollar General) Fruit & Grain Bars Blueberry	378	5.4	67.6	8.1	32.4	2.7	2.7	270	-		37		0030700753524
-Dolcela Vanillin Sugar	400	0	100	0	100			0	-		8		3856020258511
-Dole Mango Gets Mangosteen	116	1.8	22.6	2.4	14.6	1.2		0	-		164		0071202003373
-Dole Pineapple Papaya Twist Diced Mango	62	0.9	14.2	0	9.7	0.9			-		113		0038900029289
-Dolkoromsand Matcha & Chocolate Crispy Matcha Wafer	520	8	52	32	36	4	26	120	-		25		0195657001200
+Clover Valley (Dollar General) Fruit & Grain Bars Blueberry	378	5.4	67.6	8.1	32.4	2.7	2.7	270	-		37		0030700753524	bar:37
+Dolcela Vanillin Sugar	400	0	100	0	100			0	-		8		3856020258511	packet:8
+Dole Mango Gets Mangosteen	116	1.8	22.6	2.4	14.6	1.2		0	-		164		0071202003373	bowl:164
+Dole Pineapple Papaya Twist Diced Mango	62	0.9	14.2	0	9.7	0.9			-		113		0038900029289	cup:113
+Dolkoromsand Matcha & Chocolate Crispy Matcha Wafer	520	8	52	32	36	4	26	120	-		25		0195657001200	piece:25
 Dolsi Cheesy wizz	573	3.3	56.7	36.7	3.3	3.3	26.7	600	-		30		5287002276311
 Fort Knox Milk Chocolate Million Dollar Bar	533	6.7	60	26.7	60	3.3	16.7	67	-		30		0086232320932
 Guava Dole Whip	122	0	20.7	4.2	10.3	0.9	2.3	9	-				0071202004240
-Nalley Baby Doll Whole Pickle	0	0	0	0				964	-		28		0041820823615
+Nalley Baby Doll Whole Pickle	0	0	0	0				964	-		28		0041820823615	pickle:37.3
 Negroni Uncured Spianata Dolce	357	25	0	28.6	0	0	10.7	1607	-		28		0850053265174
 Nestlé Café au lait Dolce Gusto	400	21.2	29.4	20	29.1	8.2	12.5		-		10		12908815
-Sherwood Dollar Tree Premium Milk Chocolate Truffles	567	3.3	56.7	33.3	53.3	0	13.3	133	-		30		0858218007010
-Ultimate Caesar Salad By Dole	170	5	9	13	1	1	3	430	-		100		0914300017029
-Waterbridge Dolly Mix	385	2.6	89.7	1.3	82.1	0	0.8	51	-		39		0777034026190
+Sherwood Dollar Tree Premium Milk Chocolate Truffles	567	3.3	56.7	33.3	53.3	0	13.3	133	-		30		0858218007010	piece:10
+Ultimate Caesar Salad By Dole	170	5	9	13	1	1	3	430	-		100		0914300017029	cup:50
+Waterbridge Dolly Mix	385	2.6	89.7	1.3	82.1	0	0.8	51	-		39		0777034026190	piece:1.6
 Dole albacore	129	22.6	4	3.2	0	1.6	0.8	161	-				0884832001097
 Dolores Tuna	200	18.8	0	12.9	0	0	2.9	176	-				0016101000931
 Nescafe dolce gusto light skinny latte macchiato	1	0.2	0.3	0	0		0	0	-				0617215916042
@@ -489,7 +489,7 @@ Dolmio Pasta pronto	139	4	19	4.8	4.5	1.6	0.4	172	4	330 407			4002359015410
 Dolmio Stir in pasta sause slow roasted galic and tomato	75	2.1	8.4	3.8	0.5	1.7	0.7	560	4	330			5010034598003
 Dole Fruit in Jelly	69	0	17	0	17	0	0	68	4	296 297 410			0038900030537
 Dolfin Chocolat Au Lait Au Caramel Et Beurre Salé	536	6.3	55	31	52		19	160	4	322			5413415905900
-Capsules NESCAFE DOLCE GUSTO Café Au Lait Intenso 16 Capsules	404	18.9	47.6	12.1	37.7	12.4	7.3	216	3	331 340	190		7613036069786
+Capsules NESCAFE DOLCE GUSTO Café Au Lait Intenso 16 Capsules	404	18.9	47.6	12.1	37.7	12.4	7.3	216	3	331 340	190		7613036069786	capsule:190
 Dole Pineapple Slices in Juice	53	0.9	11.9	0.9	11.9	1.1	0.9	4	1		114		0038900012113
 Dolmio Sauce for Bolognese, Hidden Vegetables	47	1.4	7.7	0.8	6.7	1.9	0.1	252	4		125		4002359004711
 Dolmio Stir in pasta sauce Pepperoni & Tomato	140	3.9	8.1	9.9	5.3	1.5	2	577	4	250 301	75		5010034595002
@@ -529,15 +529,15 @@ Terre Dolce Pate de tomate	100	3.3	20	0	13.3		0	50				1	0732936101017
 Basilikum in Olivenöl Basilico in olio d’oliva	342	1.6	2.7	36	0.5		2.6	960	-				8018759000310
 Consrrva Santos Sardines portugaise à l'huile d'olive avec algues du Québec	333	23.3	0.8	29.2	0		5.8	358	-				5604739001861
 Dolmio Classic Tomato Pasta Sauce	38	1	7.3	0.2	4.1		0.1	282	4		125		9310012039860
-Kali Kalimera Dolmadakia	152	3	18.2	7.6	0	3	1.5	545		330	33		0061969092208
+Kali Kalimera Dolmadakia	152	3	18.2	7.6	0	3	1.5	545		330	33		0061969092208	piece:33
 Liv 99 Huile d’olive extra vierge au basilic	800	0	0	93.3	0		13.3	0	2			1	0627987165319
 Liv99 Huile d’olive extra vierge à l’ail	800	0	0	93.3	0		13.3	0	2			1	0627987165296
 Misura Dolce Senza Biscuits	405	7.6	51	19	1	1	0.5	95	-		32		8002590008918
 Pastene Huile d’olive	800	0	0	93.3	0	0	13.3	0	2				0066086032519
 Solon Huile d’olive vierge extra	800	0	0	90	0		15	0	2			1	0061308200691
 Tousain Sardines à l’huile d’olive avec saveur de truffe	267	21.7	0	18.3	0		5.8	633	-				0060897024091
-Dole Whip Fruit First Treat: Pineapple	178	2.2	26.7	7.8	13.3	1.1	4.4	89	4	322 330 415	90	1	0071202004158
-Tumminello Biscotti Dolce Risveglio Biscotti	455	9.1	57.6	21.2	24.2	9.1	12.1	212	-		33		8028786101140
+Dole Whip Fruit First Treat: Pineapple	178	2.2	26.7	7.8	13.3	1.1	4.4	89	4	322 330 415	90	1	0071202004158	sandwich:90
+Tumminello Biscotti Dolce Risveglio Biscotti	455	9.1	57.6	21.2	24.2	9.1	12.1	212	-		33		8028786101140	cookie:11
 Albatros Tonno all’olio d’oliva	164	27	0	6.2	0		1.1	360	-				8005696501338
 Bio Huild D’olive Extra Viergr	800	0	0	93.3	0	0	14	0	2			1	0758763832177
 Calvi Huile d’olive	827	0	0	93.3	0	0	13.3	0	2				8009838002318
@@ -551,28 +551,28 @@ Dole Gelée pêches dans gelée aux fraise	73	0.2	18.7	0	17.1		0		-				006525003
 Dole Mixed fruit	43	0.7	11.4	0	7.1		0	0	-				0071202065920
 Dole Pêche mangue	56	0.9	14	0	12.1		0		-			1	0065250039705
 Dole Supreme Salad Kit	220	3	24	13	15	2	2	270	-				0071430017265
-Dollarama Bracelets en bonbon	370	0	88.9	0	81.5	0	0	0	-		14		0667888068449
-Dollarama Ice Pops Gummies	100	2	24	0	18	0	0	0	-		38		0667888304868
+Dollarama Bracelets en bonbon	370	0	88.9	0	81.5	0	0	0	-		14		0667888068449	bracelet:13.5
+Dollarama Ice Pops Gummies	100	2	24	0	18	0	0	0	-		38		0667888304868	piece:7.5
 Dolmio Lasagna Sauce	98	0.5	6.8	7.6	3.4	0.5	2.8	308	-				4002359016769
 Filippo Berio Huile d’olive au gout extra léger	820	0	0	91	0		15	0	2				0041736030121
 Fleur D'Olive Pink Balsamic Vinegar	133	0.7	26.7	0	26.7				2		15	1	8031430009990
 Great Value Huile D’olive Pure	800	0	0	90	0		15	0	2				0628915553215
 Irresistibles Huile d’olive vaporisateur	800	0	0	100	0		0	0	2				0059749943734
-Mamma Miami! Panettone Dolce Acero	398	6	50.6	18.1	22.9	1.2	10.8	241	-		83		0628693480703
+Mamma Miami! Panettone Dolce Acero	398	6	50.6	18.1	22.9	1.2	10.8	241	-		83		0628693480703	cake:497
 Mussini Huile d'olive vierge extra aromatisée truffe noire	800	0	0	93.3	0		13.3	0	2				8032181002704
 Olio d’oliva	578	20	20	51.1	4.4	11.1	4.4	911	-				0068110700036
 Oliva Dolcereno	553	5.3	55.3	31.6	50	2.6	21.1	66	-				8008342007758
 President's Choice Huile d'olive	800	0	0	90			15	0	2				0060383021788
 Selection Huile d’olive	800	0	0	90	0		15	0	2				0059749917650
-Maison jacynthe Huile D’olive	800	0	0	90	0	0	15	0	2		10	1	0054359133797
+Maison jacynthe Huile D’olive	800	0	0	90	0	0	15	0	2		10	1	0054359133797	mg:10
 Michael’s Dolce Blueberry Lavender Jam	117	0	30	0	26.7	0	0	0	-		30	1	0820103605922
-Dollarama treat Taffy And Sugar Cone	375	0.6	93.8	0	62.5	0	0	10	-		48		0059332354565
-Liv99 Huile D’olive En Spray	800	0	0	93.3	0	0	13.3	0	2		15		0628176514116
-Ouro D’oliva Olive Oil	800	0	0	93.3			66.7		2		15	1	0046324113187
+Dollarama treat Taffy And Sugar Cone	375	0.6	93.8	0	62.5	0	0	10	-		48		0059332354565	cone:24
+Liv99 Huile D’olive En Spray	800	0	0	93.3	0	0	13.3	0	2		15		0628176514116	m:1
+Ouro D’oliva Olive Oil	800	0	0	93.3			66.7		2		15	1	0046324113187	bsp:15
 Ail rôti et huile d’olive	167	3.3	43.9	0.5	1.5		0	667	4	621			0056725335149
 Dolly Mixture’s	384	2.2	89.7	1.7	78.7		0.8	80	4	140 150a 160c 161b 162 163 428			4088600332000
 18 Mini Pita Huile D’olive	120	4	26	0.5	1		0	170	-				0061912241226
-Asolo Dolce Italian Biscotti	464	10.7	71.4	14.3	32.1	3.6	3.6	125	-		28		0699694000269
+Asolo Dolce Italian Biscotti	464	10.7	71.4	14.3	32.1	3.6	3.6	125	-		28		0699694000269	biscotti:7
 Dolbec Russet Washed Potatoes	80	2	18	0	0.7	1.3		3	-		150		0033383456335
 Dolce Limone	233	3.3	33.3	7.8	22.2		3.9	67	-				0666530000264
 Dole Chipotle & Cheddar Salad	140	3	10	10	3	2	2		-		100		0824300000313
@@ -582,8 +582,8 @@ Dole Fruits tropicaux	30	0.2	7.8	0	5.4	0.6	0		-				0065250090218
 Dole Pêche tranchées	90	1	22	0	21		0	0	-				0065250029614
 Dole Tropical Fruit Pineapple Juice	56	0.9	14	0	13.1		0	0	-				0065250030399
 Doll Ramen Noodles - Artificial Beef Flavour	485	9.7	60.2	22.3	3.9	2.9	14.6	2058	-				0079551730438
-Dollarama Chocolaty Easter Egg	554	5.4	57.1	33.9	55.4	1.8	21.4	54	-		56		0667888043071
-Dollarama Mini Titan	486	10.8	51.4	27	43.2	2.7	10.8	230	-		37		0667888578689
+Dollarama Chocolaty Easter Egg	554	5.4	57.1	33.9	55.4	1.8	21.4	54	-		56		0667888043071	egg:56
+Dollarama Mini Titan	486	10.8	51.4	27	43.2	2.7	10.8	230	-		37		0667888578689	piece:18.5
 Dolmio Classics Rigatoni Arrabiata	86	3.4	13.6	1.7	2.9	1.5	0.2	236	-		250		4002359041266
 Filets D'anchois A L'huile D'olive	167	26.7	0	10	0	0	1.3	5800	-				0064445000551
 Filets de thon pâle huile d’olive bio	164	27.3	0	7.3	0		0	291	-				5601203888881
@@ -599,7 +599,7 @@ Huile d’olive extra vierge au romarin	800	0	0	93.3	0		13.3	0	2				062798716530
 Huile d’olive extra vierge aux fines herbes	800	0	0	93.3	0		13.3	0	2				0627987165340
 Huile d’olive extra vierge à saveur de truffe	800	0	0	90	0		15	0	2				0811578037424
 L'huile d'olive vierge extra	800	0	0	90	0	0	15	0	2				0062273551252
-Locally Baked Keto Dolly Bars	147	10.7	5.3	8	0	2.7	1.3	0	-		75		0133204789041
+Locally Baked Keto Dolly Bars	147	10.7	5.3	8	0	2.7	1.3	0	-		75		0133204789041	square:75
 Nature Source Olio d'Olio Premium Almonds	578	20	20	51.1	4.4	11.1	4.4	911	-				0068110700043
 Olives vertes farcies aux amandes dans l’huile d’olive	167	0.6	5.6	16.7	0		2.2	2056	-				0840184030499
 Petits maquereaux fumés a l’huile d’olive	195	29	0	8.8	0		3.2	1400	-				3700073116420
@@ -609,60 +609,60 @@ Tapenade d’olives vertes	267	0	6.7	26.7	0	3.3	3.3	1133	-				0832661000095
 Thon pâle entier à l'huile d'olive	192	25	0	15.4	0	0	2.7	662	-				0779921900712
 Thon pâle entier à l'huile d'olive vierge	327	23.6	0	27.3	0		3.6	436	-				0856745005615
 Tortillas huile d’olive et blé entier	316	10.5	55.3	7.9	2.6		1.3	526	-				0626114506001
-Vertuo Double Espresso Dolce	12	1.2	1.2	0					-		80	1	7630585327044
-Compliments Margarine avec huile d'olive - Compliment	700	0	0	80	0	0	20	700	-		10		0055742571943
-Dolce Provolone Cheese	321	25	0	25	0	0	17.9	679	-		28		0628504185209
-Dolcezza 110 gr	533	6.7	56.7	30	16.7	0	11.7	400	-		30		0779921083217
+Vertuo Double Espresso Dolce	12	1.2	1.2	0					-		80	1	7630585327044	capsule:80
+Compliments Margarine avec huile d'olive - Compliment	700	0	0	80	0	0	20	700	-		10		0055742571943	tsp:5
+Dolce Provolone Cheese	321	25	0	25	0	0	17.9	679	-		28		0628504185209	cm cube:9.3
+Dolcezza 110 gr	533	6.7	56.7	30	16.7	0	11.7	400	-		30		0779921083217	piece:6
 Dole Crunchy Taco Chopped Kit	150	3	9	12	3	1	2.5	340	-		100		0071430001936
-Dollarama Chocolaty Coins (Spooky Treats)	583	2.8	58.3	36.1	52.8	2.8	22.2	14	-		36		0667888441709
+Dollarama Chocolaty Coins (Spooky Treats)	583	2.8	58.3	36.1	52.8	2.8	22.2	14	-		36		0667888441709	coin:6
 Dolmio Intensify Dolmio Intensity Sriracha Style Chunky Vegetables	76	1.4	7.4	4.1	4.7	1.6	0.4	254	-		133		4002359019081
 Dolmio Intensify smokey garlic and sun-dried tomato	66	1.7	7.9	2.7	5.7		0.2	260	-				4002359019074
-I Dolci Dark Chocolate With Almonds	580	10	36	42	30	2	26	6	-		50		0889398830518
+I Dolci Dark Chocolate With Almonds	580	10	36	42	30	2	26	6	-		50		0889398830518	barrette:100
 Igor Gorgonzola BOB Dolce	331	20	0.7	28	0.2		19		-		100		23065840
 Dole Peanut Dark Chocolate Sea Salt Bar	475	15	40	27.5	15	12.5	6.2	225	-				0065250052070
-Dolomiti Organic Felicetti	341	12.9	61.2	3.3	3.5	8.2	0.4	2	-		85		8000755761524
-Alterrw Icee Cinnamon Dolce	143	0	28.6	0	0	28.6	0	0	-		7		0841636101835
+Dolomiti Organic Felicetti	341	12.9	61.2	3.3	3.5	8.2	0.4	2	-		85		8000755761524	packet:425
+Alterrw Icee Cinnamon Dolce	143	0	28.6	0	0	28.6	0	0	-		7		0841636101835	pack:7
 Altobello Salsiccia Dolce	393	31.4	1.4	27.1	0	0	9.4	3857	-		70		8016836000055
 Altobello Soppressata Dolce	401	40	1.4	25.7	0		10	4000	-		70		8016836000116
-Asolo Dolce Pistachio Biscotti	429	10.7	64.3	14.3	35.7	3.6	3.6	107	-		28		0810122990734
+Asolo Dolce Pistachio Biscotti	429	10.7	64.3	14.3	35.7	3.6	3.6	107	-		28		0810122990734	biscotti:7
 Asolo Dolce Tindy	545	7.3	56.4	30.9	0	0	10.9	382	-		55		0761052125027
-Chiara Cucina Pizza dolce Salato Al pollo	170	10.7	22.3	4.4	1.5	1.5	2.2	388	-		206		0628693189064
-Crispers Doll Pickle	467	6.7	66.7	20	3.3	3.3	6.7	900	-		30		0066721013484
-DOLE WHIP Instant Pudding Mix Berry	364	0	81.8	0	0	0	0	2545	-		11		0072392017355
-Delizie del Re Sardines dans l'huile d'olive biologique	325	23.3	0	25.8	0	0	5	258	-		120		0628011571786
+Chiara Cucina Pizza dolce Salato Al pollo	170	10.7	22.3	4.4	1.5	1.5	2.2	388	-		206		0628693189064	pizza:618.6
+Crispers Doll Pickle	467	6.7	66.7	20	3.3	3.3	6.7	900	-		30		0066721013484	cup:60
+DOLE WHIP Instant Pudding Mix Berry	364	0	81.8	0	0	0	0	2545	-		11		0072392017355	package:44
+Delizie del Re Sardines dans l'huile d'olive biologique	325	23.3	0	25.8	0	0	5	258	-		120		0628011571786	can:120
 Dolbec Patates Jaunes	80	2	18	0	0.7	1.3	0	3	-		150		0063866153006
 Dolbec Pommes de terre	73	2.7	16	0	0	1.3		0	-		150		0663866015306
-Dolcenero Cappuccino Dark Chocolate Pralines	556	5.6	58.3	33.3	50	5.6	19.4	28	-		36		8008342018471
-Dolcetto Oven baked Crostini	467	10	70	16.7	3.3	3.3	16.7	1400	-		30		0819529002132
-Dolciaria Firenze Canticcione al Chocolato Biscotti	400	6.7	76.7	10	40	3.3	5	3933	-		30		8000533078622
+Dolcenero Cappuccino Dark Chocolate Pralines	556	5.6	58.3	33.3	50	5.6	19.4	28	-		36		8008342018471	piece:18
+Dolcetto Oven baked Crostini	467	10	70	16.7	3.3	3.3	16.7	1400	-		30		0819529002132	piece:3
+Dolciaria Firenze Canticcione al Chocolato Biscotti	400	6.7	76.7	10	40	3.3	5	3933	-		30		8000533078622	piece:30
 Dole Chipotle And Cheddar Salad	140	3	10	10	3		2	300	-		100		0071430000038
 Dole Chophouse Crunch	160	3	8	13	2	2	2.5		-		100		0071430001929
-Dole Creamy Greek Chopped Kit	110	3	9	7	4	2	1.5	320	-		100		0071430002155
-Dole Diced Mango In Fruit Juice	65	0.9	15.9	0	15	0.9	0	4	-		107	1	0065250773005
-Dole Diced Peaches (Cup)	56	0.9	13.1	0	11.2	0.9	0	0	-		107	1	0074627779809
+Dole Creamy Greek Chopped Kit	110	3	9	7	4	2	1.5	320	-		100		0071430002155	cup:100
+Dole Diced Mango In Fruit Juice	65	0.9	15.9	0	15	0.9	0	4	-		107	1	0065250773005	contenant:107
+Dole Diced Peaches (Cup)	56	0.9	13.1	0	11.2	0.9	0	0	-		107	1	0074627779809	contenant:107
 Dole Hummus Crunch Chopped Kit	140	2	8	11	3	2	2	350	-		100		0071430002247
 Dole Mango Slices	96	0.6	22.8	0	21.6	1.2	0	0	-		167	1	0065250028006
-Dole Marshmallow Bananas	368	2.6	92.1	0	76.3	0	0	0	-		38		0055653434313
-Dole Pineapple Mango Juice	58	0.4	13.8	0	13.3	0.4		6	-		240	1	0063250000660
-Dole Spring Mix Green Salad	41	3.5	5.9	0		2.4		188	-		85		0706780710060
-Dole Sweet Corn Chopped Kit	120	2	15	6	8	2	1	210	-		100		0071430002162
-Doll Dim Sum Shrimp And Fish Dumpling	163	3.8	27.9	3.8	1.9	1	1.4	538	-		104		0079551104024
-Doll Ramen Noodle Artificial Beef Flavour	485	9.7	60.2	22.3	1.9	2.9	14.6	2058	-		103		4892333101846
+Dole Marshmallow Bananas	368	2.6	92.1	0	76.3	0	0	0	-		38		0055653434313	bonbon:3.2
+Dole Pineapple Mango Juice	58	0.4	13.8	0	13.3	0.4		6	-		240	1	0063250000660	container:240
+Dole Spring Mix Green Salad	41	3.5	5.9	0		2.4		188	-		85		0706780710060	cup:28.3
+Dole Sweet Corn Chopped Kit	120	2	15	6	8	2	1	210	-		100		0071430002162	cup:100
+Doll Dim Sum Shrimp And Fish Dumpling	163	3.8	27.9	3.8	1.9	1	1.4	538	-		104		0079551104024	piece:13
+Doll Ramen Noodle Artificial Beef Flavour	485	9.7	60.2	22.3	1.9	2.9	14.6	2058	-		103		4892333101846	pieces:103
 Dollar Food Chinese Dry Sausages	400	26.7	10	30	6.7	0	10	1733	-		30		0060629010262
 Dollar Food Mfg Chinese Sausage	433	23.3	13.3	30	10	0	20	1233	-		30		0060629010132
-Dollarama Black Olives Pitted And Sliced	100	0	13.3	3.3	0	0	0	567	-		15		0667888628407
-Dollarama Java Crunch	550	5	50	37.5	47.5	2.5	32.5	225	-		40		0667888584499
-Dollarama Monticelli olive oil	800	0	0	91			14		-		10	1	8699182016972
-Dollee Sambal Oelek Paste of Chili	308	7.7	30.8	17.3	19.2	3.8	5.8	769	-		26		9556664800032
+Dollarama Black Olives Pitted And Sliced	100	0	13.3	3.3	0	0	0	567	-		15		0667888628407	tbsp:7.5
+Dollarama Java Crunch	550	5	50	37.5	47.5	2.5	32.5	225	-		40		0667888584499	wafer:40
+Dollarama Monticelli olive oil	800	0	0	91			14		-		10	1	8699182016972	tp:5
+Dollee Sambal Oelek Paste of Chili	308	7.7	30.8	17.3	19.2	3.8	5.8	769	-		26		9556664800032	tbsp:26
 Dolmio Cooked fusilli pasta with cooked chicken, jalapeño pepper and tomato	83	4.8	12.4	1.4	2.3	1		236	-		250		4002359040702
 El MANAR Thon Pale Entier A L'huile D'olive Vierge	345	23.6	0	27.3	0	0	3.6	436	-		55		6194029102587
 Farm Fresh Dolce Vita Sweet Potatoes	86	1.6	20	0.1	4.2	3		55	-		130		0850151006237
-Fleur D’olive Moutarde Jalapeño	100	4	20	0				800	-		5		0031430011047
-I Dolci White Chocolate with Pistachio	600	8	48	42	42	2	22	80	-		50		0889398830525
-Les Croissants d'Olivier Sourdough Bread	281	10.5	54.4	1.8	0	1.8	0	579	-		57		0073993000056
+Fleur D’olive Moutarde Jalapeño	100	4	20	0				800	-		5		0031430011047	tsp:5
+I Dolci White Chocolate with Pistachio	600	8	48	42	42	2	22	80	-		50		0889398830525	bar:100
+Les Croissants d'Olivier Sourdough Bread	281	10.5	54.4	1.8	0	1.8	0	579	-		57		0073993000056	slice:28.5
 Les Croissants d'Olivier White Sourdough Bread	243	10	47.1	1.4	0	2.9	0	457	-		70		0073993000070
-Mother’s Maid (Dollar Tree) Cherry Filling / Topping	147	0	36	0	25.3	1.3	0	13	-		75		0042396533519
-Piatto Dolce E Fumoso Pizza	219	10.2	31	5.9	1.6	1.6	3.2	503	-		187		0628693911016
+Mother’s Maid (Dollar Tree) Cherry Filling / Topping	147	0	36	0	25.3	1.3	0	13	-		75		0042396533519	cup:227.3
+Piatto Dolce E Fumoso Pizza	219	10.2	31	5.9	1.6	1.6	3.2	503	-		187		0628693911016	pizza:374
 Statesman Thon a l’huile d’olive	180	23.5	0.1	9.5			1.6	413	-		100		5016599010073
 Black Olive Paté D'olives Noire	267	0	0	26.7	0	3.3	4	1893	-				0876131001212
 Brushetta d’olives noires dans l’huile	219	1	4	25	1		3	1556	-				0627652001072

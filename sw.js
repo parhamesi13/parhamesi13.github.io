@@ -1,5 +1,5 @@
 /* keeps the app on the phone, so it opens with no internet */
-const V='bitewise-439d8cfcca',F=["./", "index.html", "app.js", "coach.js", "exercises.json", "foods/basics.txt", "foods/words.json", "foods/p.json", "zxing.js", "zxing_reader.wasm", "geist.woff2", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "coach/me-talk.webp", "coach/me-hi.webp", "coach/me-think.webp", "coach/me-cheer.webp", "coach/me-flex.webp"];
+const V='bitewise-6c1bd7de2f',F=["./", "index.html", "app.js", "coach.js", "exercises.json", "foods/basics.txt", "foods/words.json", "foods/p.json", "zxing.js", "zxing_reader.wasm", "geist.woff2", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "coach/me-talk.webp", "coach/me-hi.webp", "coach/me-think.webp", "coach/me-cheer.webp", "coach/me-flex.webp"];
 /* exercise pictures stay on the phone once they have been seen. Raise the number when they change */
 const PIC=/\/(coach|demo)\/.+\.webp$/,PV='bitepics-13',picture=async q=>{const c=await caches.open(PV),r=await c.match(q);if(r)return r;const n=await fetch(q);if(n.ok)await c.put(q,n.clone());return n};
 /* product files that were searched stay on the phone too, the newest 200 */

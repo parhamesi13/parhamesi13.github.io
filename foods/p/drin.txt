@@ -7,9 +7,9 @@ Oatly Barista edition oat drink	61	1.1	7.1	3	3.4	0.8	0.3	40	3	340	100	1	73943766
 Aquafina Purified Drinking Water	0	0	0	0							500	1	01210806
 Envia High Protein Chocolate Flavour Drink	67	10.6	5.3	0.3	5.2	0.4	0.2	51	4	407 955	330	1	4056489406679
 Milbona High Protein Drink Gusto Vaniglia	65	10.6	5.2	0.2	5.2	0	0.2	102	4	160a 955	330	1	4056489406662
-Sappe Public Melon Flavored Drink with Nata de Coco	50	0	12	0	12	0	0	0	4	102 211 327 330 418	320	1	8850389111352
+Sappe Public Melon Flavored Drink with Nata de Coco	50	0	12	0	12	0	0	0	4	102 211 327 330 418	320	1	8850389111352	m:320
 Fairlife protein drink	44	8.8	1.2	0.7	0.6	0.3	0.4	68	4	407 950	340		0811620022194
-Milbona High Protein Drink Strawberry Flavour	65	10.6	5.3	0.2	5.3	0	0.1	51	4	162	330	1	4056489723233
+Milbona High Protein Drink Strawberry Flavour	65	10.6	5.3	0.2	5.3	0	0.1	51	4	162	330	1	4056489723233	bottle:330
 Arla Nordic Oat Drink	47	0.7	7.1	1.5	3	1	0.1	39	4				5711953176609
 Oatly The original oat-ly barista edition oat drink	61	1.1	7.1	3	3.4	0.8	0.3	39	3	340	100	1	7394376616228
 Biotiful Dairy Kefir Drink Original	59	3.5	4.6	2.9	2.8	0	2.1	39	1				5060337221085
@@ -17,12 +17,12 @@ Foco Lychee drink	44	0	11	0	11		0	16		330	350	1	0016229901226
 Biotiful gut health Kefir Drink Original	59	3.5	4.6	2.9	2.8		2.1	0	1		250	1	5060337220415
 Oatly EMEA AB Oat drink Barista Edition	61	1.1	7.1	3	3.4	0.8	0.3	40	3	340	100	1	7394376616709
 Refreshe Purified Drinking Water	0	0	0	0					1		240		0021130240302
-Oikos Pro Peach Flavored Dairy Drink	58	11.1	2.4	0.7	1.9	0	0.5	0	4	440	207		0036632042859
+Oikos Pro Peach Flavored Dairy Drink	58	11.1	2.4	0.7	1.9	0	0.5	0	4	440	207		0036632042859	bottle:207
 Lidl Oat drink	34	0.7	6.4	0.5	3.6	0.5	0.1	40	4	418	250	1	4056489695301
-Genius Gourmet Sparkling Protein Drink	37	8.5	0.3	0	0	0		27	4	211 330 955	355	1	0850082111220
+Genius Gourmet Sparkling Protein Drink	37	8.5	0.3	0	0	0		27	4	211 330 955	355	1	0850082111220	can:355
 Sanpellegrino Italian Sparkling Drink - Melograno & Arancia - Orange and Pomegranate	39	0.1	9.7	0	8.8		0	0	4	290	330	1	0055000201384
 Oatly Oat Drink Whole	57	1	6.6	2.8	4.1	0.8	0.3	39	4	170 340 341	100	1	7394376665035
-Chobani Mixed Berry Greek Yogurt drink	68	4.8	8.2	1.7	6.8	0.5	1.2	41	4	410	207	1	0818290011800
+Chobani Mixed Berry Greek Yogurt drink	68	4.8	8.2	1.7	6.8	0.5	1.2	41	4	410	207	1	0818290011800	bottle:207
 Foco Mango Drink	48	0	12	0	12	0	0	0	3	300 330	350	1	0016229901172
 Sambazon Dragon Fruit Drink	21	0	5.5	0	3	1.3	0	0	4		240	1	0818411000409
 Bodyarmor Peach Mango Sports Drink	4	0	1.1	0	0.4			6	4	160e 330 340 412 414 445 968	473		0858176002270
@@ -30,51 +30,51 @@ Oatly Organic oat drink	39	1.1	7.2	0.5	3.4	0.8	0.1	0	3		100	1	7394376123337
 Lidl Kong Strong Wild Power Energy Drink Sugar Free	4	0	0	0	0	0	0	77	4	150a 330 331 950 951	250	1	20917609
 Welch's Grape Flavored Juice Drink from Concentrate	47	0	11.5	0	10.8	0	0	8475	4	129 300 330 331	296	1	0041800326006
 Prime Meta Moon Hydration Drink	4	0	1	0	0.4	0	0	1	4	330 340 641 950 955	500	1	0810116121717
-Oikos Pro Drinkable Greek Yogurt Mixed Berries	53	8	4.3	0.7	3.7	0	0.5	42	4		300	1	0056800510515
-Chobani Strawberry Banana Greek Yogurt Drink	72	4.8	8.2	1.7	7.2	0.5	1.2	0	4	160a 410 440	207	1	0818290011794
-Huel Black Chocolate Ready To Drink	77	6.7	4.5	3.3	1.1	1.3	1.2	72	4	322 418 960a	500		5060925290752
+Oikos Pro Drinkable Greek Yogurt Mixed Berries	53	8	4.3	0.7	3.7	0	0.5	42	4		300	1	0056800510515	bottle:300
+Chobani Strawberry Banana Greek Yogurt Drink	72	4.8	8.2	1.7	7.2	0.5	1.2	0	4	160a 410 440	207	1	0818290011794	bottle:207
+Huel Black Chocolate Ready To Drink	77	6.7	4.5	3.3	1.1	1.3	1.2	72	4	322 418 960a	500		5060925290752	bottle:500
 Isopure Protein Powder Drink Mix	345	86.2	0	0	0	0	0	552	4	322	29		0089094026295
 Minute Maid Zero Sugar Mango Passion Flavored Fruit Drink	2	0	0.4	0	0	0	0	8	4	330 950	237	1	0025000120565
-Huel Black Edition Ready-to-drink, Chocolate	80	7	6	3.4	1.2	1.4	1.2	76000	4	160d 161b 415 960	500	1	0860013752996
+Huel Black Edition Ready-to-drink, Chocolate	80	7	6	3.4	1.2	1.4	1.2	76000	4	160d 161b 415 960	500	1	0860013752996	bottle:500
 Simply Juices and Drinks Simply Orange Pulp Free	46	0.8	10.8	0	9.6				1		240	1	0025000100000
-Alani NU Orange Kiss Energy Drink	3	0	0.8	0		0		56	1	330	355		0850645008363
-Chobani 20g High Protein Greek Yogurt Drink, Vanilla	160	20	13	3	11	1	2	115	4	410 440	296	1	0818290017741
-ICE POP PRIME Hydration Drink	25	0	6	0	1		0	15	4	330 340 641 950 955	500	1	0850040427080
+Alani NU Orange Kiss Energy Drink	3	0	0.8	0		0		56	1	330	355		0850645008363	can:355
+Chobani 20g High Protein Greek Yogurt Drink, Vanilla	160	20	13	3	11	1	2	115	4	410 440	296	1	0818290017741	bottle:296
+ICE POP PRIME Hydration Drink	25	0	6	0	1		0	15	4	330 340 641 950 955	500	1	0850040427080	bottle:500
 Kirkland Sparkling energy drink	3	0	0.3	0	0	0	0	28	4	330 331 955	355	1	0196633831415
-Liquid I.V Electrolyte drink mix	312	0	81.2	0	68.8			3500	4	330 340 960	16		0810125972874
+Liquid I.V Electrolyte drink mix	312	0	81.2	0	68.8			3500	4	330 340 960	16		0810125972874	stick:16
 dmBio Coconut Plant-Based Drink, Natural	22	0.5	1	1.5	1	1.3	1.4	47	3			1	4070765022827
 Rude Health Oat Organic Drink	49	0.5	6.3	2.3	4.6	0.9	0.3	10	3		100	1	5060120281975
-Aldi Kefir Yogurt Drink Natural	62	4	6	2.5	3.9	0	1.3	51	1		250		4061463659385
-G Lemon-Lime Sports Drink	24	0	6.1	0	5.8	0	0	46	4	102 330 331 340 414 445	591	1	0055577420232
+Aldi Kefir Yogurt Drink Natural	62	4	6	2.5	3.9	0	1.3	51	1		250		4061463659385	bottle:750.8
+G Lemon-Lime Sports Drink	24	0	6.1	0	5.8	0	0	46	4	102 330 331 340 414 445	591	1	0055577420232	bottle:591
 Prime Fruit Punch Hydration Drink	4	0	1.2	0	0.4	0	0	1	4	160a 330 340 641 950 955	500	1	0810116120314
 Nestlé Abuelita Authentic Mexican Hot Chocolate Drink Tablets	435	4.3	78.3	15.2	73.9	4.3	10.9	0	4	322 476	23		0028000157852
-Oatly Oat Drink Barista	60	1.2	7.2	2.8	2.8	0.8	0.4	36	4	170 340	250	1	0190646631390
-Ovaltine Malted Chocolate Drink Mix	389	5.6	83.3	2.8	55.6	5.6	2.2	139	4	450	18		7612100054352
+Oatly Oat Drink Barista	60	1.2	7.2	2.8	2.8	0.8	0.4	36	4	170 340	250	1	0190646631390	cup:250
+Ovaltine Malted Chocolate Drink Mix	389	5.6	83.3	2.8	55.6	5.6	2.2	139	4	450	18		7612100054352	tbsp:7.2
 Ayran Yougurt Drink	30	1.7	2.3	1.1	2.1	0	0.6	298	-				0895681000292
 Arla LactoFree Semi Skimmed Milk Drink 1 Litre	36	3	2.5	1.5	2.5	0	1	35	1		100	1	5000181028133
 Alpro Soya Wholebean Unsweetened Drink U.H.T	33	3.3	0	1.8	0	0.6	0.3	35	4	340 418	100	1	5411188079996
 Piątnica Skyr drinking yogurt – blueberry	78	6.5	9.5	1.5	9		1.1	31	4		350		5901939103099
 The Bridge Bio Avena Drink natural	52	0.9	8.2	1.6	5.6	1.4	0.2	32	3		100	1	8019428000105
-Starbucks Frappuccino chilled coffee drink	67	2.5	11.9	1.1	11.4	0	0.7	35	4	440	405	1	01245200
-Yakult Live & Active Probiotic Drink	62	1.2	15	0	12.5	0	0	19	4		80	1	0699235001007
+Starbucks Frappuccino chilled coffee drink	67	2.5	11.9	1.1	11.4	0	0.7	35	4	440	405	1	01245200	bottle:405
+Yakult Live & Active Probiotic Drink	62	1.2	15	0	12.5	0	0	19	4		80	1	0699235001007	bottle:80
 Oshee Isotonic Drink Multifruit	18	0	4.1	0	4		0		-				5901783950283
 Beautiful Everyday Kefir Drink Natural	46	3.4	5.2	1.5	4.1		0.9	51	1			1	5060337222334
 Hell energy drink Cl 25 cl	46	0	11	0	11		0	200	4		250	1	5999884034469
 Actileaf Unsweetened UHT Soya Drink	31	3.4	0.1	1.9	0	0	0.3	31	4	418	250	1	4088600052922
 Benecol Cholesterol lowering yogurt drink with added plant stanols and	47	2.8	3.7	2.1	2.8		0.1	36	4	440 955	68		5055940100537
 Honest Kids Organic Appley Ever After Juice Drink	20	0	5.1	0	4.5		0	6	4	330	177	1	0657622011855
-Liquid I.v HYDRATION MULTIPLIER Electrolyte Drink Mix	312	0	81.3	0	68.8	0	0	3250	4	330 340 960	16		0851741008981
-Oikos Fusion Strawberry Flavored Cultured Dairy Drink	63	11.1	4.3	0.7	1.9	2.4	0.2	51	4	331 440	207		0036632041012
+Liquid I.v HYDRATION MULTIPLIER Electrolyte Drink Mix	312	0	81.3	0	68.8	0	0	3250	4	330 340 960	16		0851741008981	stick:16
+Oikos Fusion Strawberry Flavored Cultured Dairy Drink	63	11.1	4.3	0.7	1.9	2.4	0.2	51	4	331 440	207		0036632041012	bottle:207
 Bodyarmor Lyte Sports Drink Peach Mango	4	0	1.1	0	0.3			2	4	160e 330 340 412 414 445 968	355	1	0858176002799
 Boost Balanced Nutritional Drink	105	8.4	11.8	2.5	4.6	0	0.4	93	4	407 960	237		0041679940006
 Snapple Kiwi Strawberry Flavored Juice Drink	75	0	18.3	0	18.3			4	4	330 414 445	240	1	0076183003107
-Bodyarmor Lemon Lime Hydration Drink	0	0	0	0	0			1	4	330 340 414 445	473	1	0067000013539
-Oikos Pro Strawberry Banana Drinkable Greek Yogurt	57	8	4.3	0.8	3.7	0	0.5	50	-		300	1	0056800510645
-Guru Wild Ice Pop Zero Sugar Energy Drink	4	0	0.6	0	0	0.6			-		355	1	0701648010382
-Prime Lemonade Hydration Drink	5	0	1	0	0.2			3	4	330 340 414 445 641 950 955	500	1	0810116121557
+Bodyarmor Lemon Lime Hydration Drink	0	0	0	0	0			1	4	330 340 414 445	473	1	0067000013539	bottle:473
+Oikos Pro Strawberry Banana Drinkable Greek Yogurt	57	8	4.3	0.8	3.7	0	0.5	50	-		300	1	0056800510645	botle:300
+Guru Wild Ice Pop Zero Sugar Energy Drink	4	0	0.6	0	0	0.6			-		355	1	0701648010382	canette:355
+Prime Lemonade Hydration Drink	5	0	1	0	0.2			3	4	330 340 414 445 641 950 955	500	1	0810116121557	bottle:500
 Oat drink	44	0.5	6.9	1.6	3.8		0.2	48	4	418			00381673
 Good Belly Prebiotic & Probiotic Juice Drink Pomegranate & Blackberry Flavored	38	0	9.6	0	6.7	1.2		2	4	330 412	240	1	0891770002161
-Strawberry Drink Mix	333	0	100	0	33.3		0	0	4	330 960	3		0810979007371
+Strawberry Drink Mix	333	0	100	0	33.3		0	0	4	330 960	3		0810979007371	packet:3
 Plenish Organic no added sugar oat drink	36	0.6	7.2	0.6	3.1	0.6	0.1	32	3		100	1	5060362074342
 Biotiful gut health Kefir Drink Vanilla	60	3.1	5.9	2.6	4.2		1.8	35	4	440	250		5060337221948
 Biotiful Dairy Kefir Drink	63	3.1	6.7	2.6	5		1.8	36	4	440	250		5060337221931
@@ -83,36 +83,36 @@ Irn-Bru Sparkling Flavoured Soft Drink	19	0.5	4.5	0	4.5	0	0	4	4	110 124 211 330	
 Simply Orange Simply Peach Juice Drink	42	0	10.8	0	10.4	0	0	6	4		240	1	0025000040849
 Dairly SKYR Yoghurt Drink with Fruit Pieces Strawberry & K	80	6.5	10	1.5	10		1.1	32	4		350		5901939103624
 Kirkland Sparkling Energy Drink - Peach	3	0	0.3	0	0	0	0	28	4	330 331 955	355	1	0196633831446
-Nos High Performance Energy Drink	44	0	11.4	0	10.8			87	4	102 110 202 330 331 385 414 445 452 955	473		0815154020008
+Nos High Performance Energy Drink	44	0	11.4	0	10.8			87	4	102 110 202 330 331 385 414 445 452 955	473		0815154020008	can:473.2
 Premier protein Drink	49	9.2	0.9	0.9	0.3	0.3	0.2	77	1		325	1	0643843805991
 Abbott Strawberry electrolyte solution ready-to-drink	21	0	5.4	0	3.7			304	4	129 133 330 950 955	355	1	0070074539843
-Chobani Cherry Vanilla Protein Drink	57	6.8	4.7	1	4	0.3	0.7	39	4	410 440 960	296		0818290015235
+Chobani Cherry Vanilla Protein Drink	57	6.8	4.7	1	4	0.3	0.7	39	4	410 440 960	296		0818290015235	bottle:296
 Lean Body Ready-to-Drink Protein Shake, Chocolate	65	9.7	2.2	1.9		1.2	0.2	87	4	407 950 955	414	1	0710779770478
-Bodyarmor Sports Drink	4	0	1.1	0	0.4			6	4	330 340 412 968	473		0858176002508
-Pure Plus Aloe Vera Drink	42	0	10.8	0	10.4		0	0	4	327 330 331 418	240	1	8809125063011
+Bodyarmor Sports Drink	4	0	1.1	0	0.4			6	4	330 340 412 968	473		0858176002508	bottle:473.2
+Pure Plus Aloe Vera Drink	42	0	10.8	0	10.4		0	0	4	327 330 331 418	240	1	8809125063011	cup:240
 Sams purified drinking water	0	0	0	0	0	0	0	0	1				0078742079226
 Antioxidant Superfruit Juice Drink	21	0	5	0	5		0	41			240	1	0863606000252
-M&S FOOD good gut Cherry Kefir Drink	70	2.6	9.3	2	8	2	1.3	31	-		250	1	29493906
+M&S FOOD good gut Cherry Kefir Drink	70	2.6	9.3	2	8	2	1.3	31	-		250	1	29493906	bottle:250
 Alpro Soya Original Drink	42	3.3	2.5	1.9	2.5	0.6	0.3	71	4	170 340 418	100		5411188091912
 Arla Jord Oat Drink Vanilla	47	0.7	7.2	1.5	3	1	0.1	39	4		100	1	5711953184796
 Overherd Oat Drink Powder	44	0.5	6	1.8	1.5	1.6	1.4	0	4		200		5070002576600
 Fruitropic Mango Drink with Pulp	56	0.4	13.6	0	13.2	0.4	0	14	4	202 211 224 330 466	250	1	0667888290468
 Okf Aloe Drink Original	19	0	4.8	0	4.5	0	0	3	4	327 330 331 418 955	375	1	0667888386444
-Orange Sports Drink	24	0	6.1	0	5.8	0	0	46	4	110 330 340 414 445	591	1	0055577420249
-Powerade Fruit Punch Flavour Sports Drink	23	0	5.8	0	5.8	0	0	68	4	129 330 331 340 385	710	1	06748605
+Orange Sports Drink	24	0	6.1	0	5.8	0	0	46	4	110 330 340 414 445	591	1	0055577420249	bottle:591
+Powerade Fruit Punch Flavour Sports Drink	23	0	5.8	0	5.8	0	0	68	4	129 330 331 340 385	710	1	06748605	bottle:710
 Oatly Barista Organic Oat Drink	59	1	6.3	3.2	2.2	0.7	0.3	39	3	501		1	7394376621673
 Oatly Semi Oat Drink	47	1.1	7.1	1.4	3.4	0.7	0.2	39	3	340	100	1	7394376665028
 Pepsi Max Carbonated Low Calorie Cola Flavoured Soft Drink with Sweeteners	0	0	0	0	0		0	0	4	150d 202 330 338 950 951	250	1	4060800103307
-Powerade Orange Flavour Sports Drink	23	0	5.8	0	5.8	0	0	68	4	102 110 330 331 340 385	710	1	06748702
+Powerade Orange Flavour Sports Drink	23	0	5.8	0	5.8	0	0	68	4	102 110 330 331 340 385	710	1	06748702	bottle:710
 Celsius Energy Energy Drink	3	0.3	0	0				1	4	330 950 955	355		0889392607277
-G Fruit Punch Sports Drink	23	0	6.1	0	5.8	0	0	46	4	129 330 331 340 445	710	1	0055577421000
+G Fruit Punch Sports Drink	23	0	6.1	0	5.8	0	0	46	4	129 330 331 340 445	710	1	0055577421000	bottle:710
 Monster Energy Ultra Sunrise Energy Drink	42	0	11	0	11	0	0	10	4	102 110 202 211 327 330 331 950 955 968	473	1	0070847021100
-Rockstar Energy Drink Fruit Punch	4	0	0.6	0		0.4		78	4	163 202 211 330 331 414 445 950 955 968	473		0818094001595
-Monster Energy Drink	47	0	12.1	0	11.4			78	4	200 210 330 331 955	473	1	0070847811190
+Rockstar Energy Drink Fruit Punch	4	0	0.6	0		0.4		78	4	163 202 211 330 331 414 445 950 955 968	473		0818094001595	can:473
+Monster Energy Drink	47	0	12.1	0	11.4			78	4	200 210 330 331 955	473	1	0070847811190	can:473
 Oikos Pro Espresso Drinkable Greek Yogurt	57	8	4.3	0.7	2.7	0	0.5	43	4	410	300	1	0056800511802
-Alani Nu Energy Drink Mix	250	0	62.5	0	0			3000	-		8		0810175040257
-Bai Raspberry Lemon Lime Drink	2	0	0.2	0	0.2	0.1	0	28	4	296 330 414 960	530	1	0813694026450
-Weikfield Drinking Chocolate	400	4.2	91.3	2	81.5		1.4		-		100		8901808000419
+Alani Nu Energy Drink Mix	250	0	62.5	0	0			3000	-		8		0810175040257	stick:8
+Bai Raspberry Lemon Lime Drink	2	0	0.2	0	0.2	0.1	0	28	4	296 330 414 960	530	1	0813694026450	bouteille:530
+Weikfield Drinking Chocolate	400	4.2	91.3	2	81.5		1.4		-		100		8901808000419	bottle:100
 Liquid IV Hydration Multiplier Sugar-Free Electrolyte Drink Mix (White Peach)	100	0	20	0	0			4800	-		10		0068259000998
 Kong Strong Wild Power Energy Drink Classic	20	0.4	4.1	0.1	4.1	0	0.1	76	4	150a 330 331 950 951	250	1	4056489005568
 Biotiful Kefir drink mango	65	3.3	7.1	2.6	5.5		1.8	36	4	440		1	5060337220163
@@ -123,44 +123,44 @@ Alani Energy Drink Witch's Brew	4	0	0.8	0	0	0	0	54	4	150a 202 211 330 331 950 95
 Crystal Light Lemonade Drink Mix	250	0	75	0	0		0	1875	4	102 320 322 330 950 951	2		0043000945025
 Kirkland Energy Drink - Tropical	3	0	0.3	0	0	0	0	28	4	330 331 955	355	1	0196633831439
 Kirkland Orange Sparkling Energy Drink	3	0	0.3	0	0	0	0	28	4	330 331 955	355	1	0196633831422
-Prime Strawberry Watermelon Hydration Drink	4	0	1	0	0.4			2	4	330 340 950 955	500	1	0850003560977
+Prime Strawberry Watermelon Hydration Drink	4	0	1	0	0.4			2	4	330 340 950 955	500	1	0850003560977	bottle:500
 Ocean Spray Diet Cranberry Flavored Juice Drink	2	0	0.8	0	0.4		0	17	4	129 297 330 331 440 950 955	240	1	0031200200310
-Ryse Jet-Puffed Loaded Protein Marshmallow Flavor Protein Drink Mix	371	71.4	8.6	7.1	2.9	2.9	5.7	657	4	322 950 955	35		0854050008895
+Ryse Jet-Puffed Loaded Protein Marshmallow Flavor Protein Drink Mix	371	71.4	8.6	7.1	2.9	2.9	5.7	657	4	322 950 955	35		0854050008895	scoop:35
 WinCo Foods Purified Drinking Water	0	0	0	0	0	0	0	0	1		3		0070552002012
 REWE Bio Mandel Drink	16	0.7	0	1.4	0	0	0.2	48	4	412	1000	1	4070308043050
-BodyArmor Fruit Punch Sports Drink	23	0	5.4	0	5.4			6	3	330 340	355	1	0858176002805
-Kuii Coconut Milk Drink with Nata de Coco	55	0.3	8.3	2.4	6.9	0	2.1	22	4	223 473	290	1	0674806008203
-Jfc Strawberry flavor ramune soft drink	45	0	11	0	9.5	0	0	10	4	330 331	200	1	0011152216805
-Compania Nacional De Chocolated Instant chocolate drink, chocolate	400	5	90	0	80	0	0	150	4	322 466	20		0051817516109
+BodyArmor Fruit Punch Sports Drink	23	0	5.4	0	5.4			6	3	330 340	355	1	0858176002805	bottle:355
+Kuii Coconut Milk Drink with Nata de Coco	55	0.3	8.3	2.4	6.9	0	2.1	22	4	223 473	290	1	0674806008203	bottle:290
+Jfc Strawberry flavor ramune soft drink	45	0	11	0	9.5	0	0	10	4	330 331	200	1	0011152216805	bottle:200
+Compania Nacional De Chocolated Instant chocolate drink, chocolate	400	5	90	0	80	0	0	150	4	322 466	20		0051817516109	tbsp:10
 Kroger Purified drinking water	0	0	0	0	0	0	0	0	1				0011110492135
 Ciao Energy Drink Framboise Abricot	17	0.3	4.2	0.4	4	0	0	0	4	960a		1	3770037280115
-Yfood Ready-To-Drink Complete Meal Smooth Vanilla Flavour	100	6.8	7.6	4.4	4.4	1.5	0.9	36	4	322 331 407 418 514 950 955	500	1	4260556631158
+Yfood Ready-To-Drink Complete Meal Smooth Vanilla Flavour	100	6.8	7.6	4.4	4.4	1.5	0.9	36	4	322 331 407 418 514 950 955	500	1	4260556631158	container:500
 Oatly Semi Oat Drink imp	48	1.1	7	1.5	3.4	0.8	0.2	40	3	340	100	1	7394376620720
 Dairy Manor Lactose Free Semi-Skimmed Milk Drink	40	3.1	3.4	1.5	3.4	0.2	1	40	1		200		4056489128427
-Oasis Summer Fruits Juice Drink	18	0	4.1	0	4			31	4	202 211 330 331 452 950 951	500	1	5449000124999
+Oasis Summer Fruits Juice Drink	18	0	4.1	0	4			31	4	202 211 330 331 452 950 951	500	1	5449000124999	bottle:500
 Vemondo Almond Drink plant-based	15	0.5	0.5	1.1	0.5	0.5	0.1	79	4	418	200		4335619337817
 Brooklea KEFIR YOGURT DRINK Mixed Berry	69	3.5	8.4	2.4	5.4		1.2	48	4		100		4061463659408
 Aloi Aloe Vera Drink	20	0	5	0	4.9	0	0	16	4	327 330 418 955		1	8712857005900
 Plenish Organic soya drink	32	3.2	0.8	1.6	0	0.6	0.3	0	1				5060362072263
 Tesco Soya Drink Unsweetened	28	3	0.7	1.3	0.3	0.5	0.2	50	4	418	100		5057753181369
 Tesco Kefir Drink	67	3.6	6.2	2.5	3.8	2.8	1.7	35	-				5063250553417
-Trip Sparkling flavoured drink with fruit juices from concentrate, added	9	0	2	0	2		0	0	4	960a	330	1	5060884851865
+Trip Sparkling flavoured drink with fruit juices from concentrate, added	9	0	2	0	2		0	0	4	960a	330	1	5060884851865	can:330
 Isola Bio Organic Oat Drink	51	1	9	1	4.2	1	0.2	32	3		100	1	8023678161363
 Welch's Fruit Punch Flavored Juice Drink from concentrate	40	0	10.5	0	9.8	0	0	10	4	129	295	1	0041800490004
 Oatly No Sugars Oat Drink	44	1.1	6.6	1.4	3.4	0.1	0.2	47	3	340	200	1	7394376620867
-Pillars Drinkable Greek Yogurt Strawberry Banana	37	6.2	3.4	0	1.7	0.6	0	28	4	440 960	355	1	0859982007022
-Jelly.B Drinkable Konjac Jelly	3	0	7.4	0	0	0	0	31	4	331 407 410 415 950 955 968	150	1	8804074500808
-Alani Aqua Cherry Twist Energy Drink	4	0	1.4	0	0	0	0	56	4	202 211 296 330 331 414 445 950 955	355	1	0810030518082
+Pillars Drinkable Greek Yogurt Strawberry Banana	37	6.2	3.4	0	1.7	0.6	0	28	4	440 960	355	1	0859982007022	bottle:355
+Jelly.B Drinkable Konjac Jelly	3	0	7.4	0	0	0	0	31	4	331 407 410 415 950 955 968	150	1	8804074500808	bag:150
+Alani Aqua Cherry Twist Energy Drink	4	0	1.4	0	0	0	0	56	4	202 211 296 330 331 414 445 950 955	355	1	0810030518082	can:355
 PomeGreat Pomegranate Juice Drink with Sweetener 1 Litre	18	0.1	4.2	0	4.2		0	0	4	960		1	5060070660028
 Yoohoo Chocolate Drink	47	0.5	11.5	0.5	10.4	0	0	73	4	322 412 415 471 955		1	0072350000207
 Crystal Light Sweet Tea Drink Mix	5	0	1	0	0	0	0	0	4	102 129 133 330 950 951 955	2		0043000059531
 Marks & Spencers Pineapple & Grapefruit Sparkling Drink	20	0.1	3	0.1	2.5	0.5	0.1	100	4	160a 202 242 300 330 331 955	500		5059572001088
-Boost Protein Nutritional Drink Very Vanilla	240	12	35	6	15	0	1	150	4	407 955 960	237	1	0041679825358
-Chobani 20g High Protein Greek Yogurt Drink, Cookies & Cream	54	6.8	4.4	1	3.7	0.3	0.7	39	4	410 440	296	1	0818290018724
+Boost Protein Nutritional Drink Very Vanilla	240	12	35	6	15	0	1	150	4	407 955 960	237	1	0041679825358	bottle:237
+Chobani 20g High Protein Greek Yogurt Drink, Cookies & Cream	54	6.8	4.4	1	3.7	0.3	0.7	39	4	410 440	296	1	0818290018724	bottle:296
 Milbona Strawberry Flavoured Sweetened Yogurt Drink	72	2.5	12	1.5	12	0	1	39	-		100		4335619021969
 Torku UHT 1% Fat Drinking Milk	39	3	4.6	1									8680181160056
 Hawaiian Punch Fruit Juicy Red Natural & Artificial Fruit Punch Flavored Juice Drink	17	0	4.6	0	4.6		0	44	4	129 133 202 330 414 440 445 452 955	240	1	0014800646085
-Starbucks Pink Drink	36	0	7.5	0.5	7.2	0.2	0.5	4	4	330 418	414	1	0098100100096
+Starbucks Pink Drink	36	0	7.5	0.5	7.2	0.2	0.5	4	4	330 418	414	1	0098100100096	bottle:414
 Decathlon Recovery Drink	382	28	60	3.3	38	3	2	71	-		75		3608390322336
 Lucozade Sport Orange Flavour Isotonic Drink	26	0	6.3	0	3.5			49	-		250	1	5054267015999
 Jus Orange And Peach Juice Drink	25	0.1	6	0	5.1		0	50	4	211 330 955	100	1	6111266963757
@@ -168,29 +168,29 @@ Urban Classic Energy Drinklidl KONG STRONG Wild Power	44	0.3	10.2	0	9.9		0	92	4	
 The Bridge Rice drink	65	0.5	13	1.3	4.8	0	0.2	40	3		100		8019428000013
 Zott Protein Drink Vanilla	76	10.8	5.3	1.1	0	0	0	0			250	1	4014500521077
 Bee&Cee Food And Drinks Bv Miel	321	0.5	79.3	0.1	79.3	0	0	8	2		100		5425600101370
-Zatt Protein Drink Plus Chocolate	77	10.9	5.1	1.2	4.6		0.1	0	-		250		4014500521060
+Zatt Protein Drink Plus Chocolate	77	10.9	5.1	1.2	4.6		0.1	0	-		250		4014500521060	bottle:250
 Vemondo Bio Coconut Rice Drink	20	0.1	2.7	0.9	1.9	0.1	0.9	44	4	412 418	200	1	4056489469568
-G Cool Blue Sports Drink	24	0	6.1	0	5.8	0	0	46	4	133 211 330 331 445	710	1	0055577421024
+G Cool Blue Sports Drink	24	0	6.1	0	5.8	0	0	46	4	133 211 330 331 445	710	1	0055577421024	bottle:710
 Okf Pomegranate Flavour Aloe Vera Drink	21	0	5.3	0	4.8	0	0	3	4	327 330 331 418 955	375	1	0667888308453
 Twinings Luxury Chocolate Drink	389	5	80.6	3.5	76.5		2	51	4	322 341	20		0070177259075
 C4 Performance Energy Energy Drink Frozen Bombsicle	1	0	0	0					4	202 296 330 950 955	473		0842595118759
-Chubby Pineapple Sunshine Soft Drink	28	0	6.8	0	6.8	0	0	12	4	102 110 202 330 331 385 414 440 445 955	250	1	0033613026457
+Chubby Pineapple Sunshine Soft Drink	28	0	6.8	0	6.8	0	0	12	4	102 110 202 330 331 385 414 440 445 955	250	1	0033613026457	unit:250
 Frooti Mango Drink	64	0	16.3	0	15.7	0.5	0	28	4	160a 202 300 330 331 418	375	1	8902579105013
 Gatorade G2 Fruit Punch Sports Drink	8	0	2.2	0	2	0	0	46	4	129 211 330 331 340 950 955	591	1	0055577420935
-Ghost Sour Green Apple Energy Drink	2	0	0.4	0	0			11	4	202 211 296 330 334 955	473	1	0810128524315
+Ghost Sour Green Apple Energy Drink	2	0	0.4	0	0			11	4	202 211 296 330 334 955	473	1	0810128524315	can:473
 Grizzly Strawberry Kiwi Caffeinated Energy Drink	2	0	0.6	0	0	0	0	114	4	211 330 331 950 955	473	1	0885229002062
-Mogu Mogu Mango Flavored Drink With Nata De Coco	51	0	13.1	0	13.1	0		41	4	102 110 211 327 330 418	320		8850389100769
+Mogu Mogu Mango Flavored Drink With Nata De Coco	51	0	13.1	0	13.1	0		41	4	102 110 211 327 330 418	320		8850389100769	bottle:320
 Monster Energy Assault Energy Drink	42	0	10.6	0	10.4	0	0	21	4	129 150a 200 210 331 338 955	473	1	0070847811787
 Monster Energy Mocha Triple Shot Supplemented Coffee Drink	45	1.6	7.7	0.8	7.2	0	0.6	47	4	331 401 404 500 955	444	1	0070847892656
 Monster Energy Ultra Blue Energy Drink	2	0	1.1	0	0	0	0	78	4	129 133 200 210 330 331 950 955 968	473	1	0070847018902
 Monster Energy Watermelon Reserve Energy Drink	25	0	6.3	0	5.9	0	0	53	4	129 133 202 211 330 331 955	473	1	0070847030539
 Monster Energy Zero Ultra Energy Drink	3	0	1	0	0	0	0	77	4	200 210 330 331 950 955 968	710	1	0070847023944
-Red Bull Juneberry Energy Drink	44	0	10.8	0	10.8	0	0	36	4	133 163 330 331	250	1	0629071001053
-Red Bull Peach-Nectarine Energy Drink	44	0	10.8	0	10.4			36	4	330 331 445	250	1	0629071000285
+Red Bull Juneberry Energy Drink	44	0	10.8	0	10.8	0	0	36	4	133 163 330 331	250	1	0629071001053	can:250
+Red Bull Peach-Nectarine Energy Drink	44	0	10.8	0	10.4			36	4	330 331 445	250	1	0629071000285	can:250
 Reign Valencia Orange Energy Drink	3	0	1.4	0	0	0	0	79	4	330 331 955 968	355	1	0815154026369
-Rockstar Blue Raz Energy Drink	59	0	14.6	0	14.6	0	0	4	4	133 202 211 330	473	1	0818094006323
-Rockstar Kiwi Strawberry Splash Energy Drink	55	0	14.4	0	14.4	0	0	5	4	129 202 211 330	473	1	0069000160602
-Rockstar Original Energy Drink	55	0	12.9	0	12.9	0	0	17	4	202 211 330 331	473	1	0818094001014
+Rockstar Blue Raz Energy Drink	59	0	14.6	0	14.6	0	0	4	4	133 202 211 330	473	1	0818094006323	can:473
+Rockstar Kiwi Strawberry Splash Energy Drink	55	0	14.4	0	14.4	0	0	5	4	129 202 211 330	473	1	0069000160602	can:473
+Rockstar Original Energy Drink	55	0	12.9	0	12.9	0	0	17	4	202 211 330 331	473	1	0818094001014	can:473
 Sunich Pure Pomegranate drink	57	0.4	13.8	0	12.1		0	0				1	6260100601123
 C4 Energy Energy Drink	0	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595120349
 Kang Shi Fu Ice Black Tea Drink Lemon Flavor	42	0	10.6	0	9.8	0.4	0	24	4	150c 330 331	500	1	6921294338027
@@ -200,14 +200,14 @@ Bodyarmor Tropical Punch Hydration Drink	25	0	6.1	0	5.9	0	0	5	4	330 340 414 445	
 Grace Ginger Beer Drink	62	0	13.2	0	13.2	0	0	7	4	211 330	355	1	0055270842355
 Guru Lite Organic Energy Drink	7	0	1.4	0	1.1	0	0	0	3	330	355	1	0701648010153
 Pure Protein Vanilla Milkshake Protein Drink Mix	404	63.1	20.2	6.3	5.1	0	3.8	278	4	341 415 466 950 955	40		0067002304352
-Red Bull The Winter Edition Iced Vanilla Berry Energy Drink	44	0	10.8	0	10.4			36	4	330 331	250	1	0629071001688
+Red Bull The Winter Edition Iced Vanilla Berry Energy Drink	44	0	10.8	0	10.4			36	4	330 331	250	1	0629071001688	canette:250
 Shirakiku Ramune Carbonated Drink Strawberry	40	0	9.5	0	8.5		0	0	-			1	0074410741808
 Starbucks Double shot Energy Drink Caramel	47	2.7	7.7	0.7	6.5	0	0.3	38	4	407 466 501 955	444	1	0098100100287
-Liquid I.V Lemon Lime Electrolyte Drink Mix	312	0	75	0	68.8			3562	4	330 960	16		0068259400262
+Liquid I.V Lemon Lime Electrolyte Drink Mix	312	0	75	0	68.8			3562	4	330 960	16		0068259400262	sachet:16
 Kombucha Drink	10	0	2.5	0	2.5		0		-				0722430600475
 Morning Oats Greek Yogurt Drink	68	4.7	8.4	1.8	7.4		1.1		-				0056800612271
-Bfit Chocolate Protein Drink	43	7.4	2	1	0.4	0.7	0.5	63	-		460	1	0068200550480
-Well PWR Greens Drink	42	4.8	6	0	4.2		0	20	-		333	1	0990500300048
+Bfit Chocolate Protein Drink	43	7.4	2	1	0.4	0.7	0.5	63	-		460	1	0068200550480	bouteille:460
+Well PWR Greens Drink	42	4.8	6	0	4.2		0	20	-		333	1	0990500300048	bottle:333
 Summer drink ofvthe east	40	0	10	0	10	0	0	0	-				8964000122044
 Foco Juice Drink	13	0	3.3	0	3.3	0	0	0	1	330	350		0016229909109
 VitaLife Strawberry Mint Peach Organic Sparkling Probiotic Drink	23	0.3	4.8	0	4.5	0	0	3	3		355	1	4099100262544
@@ -217,41 +217,41 @@ Siggi's Probiotic Drinkable Nonfat Yogurt - Raspberry	50	3.3	9.2	0	7.1	0	0	46	4	
 Vinut Aloe Vera Drink Original	3	0	0.8	0	0.8	0	0	0	4	331 418	237	1	0810036563062
 Yakult Light & Active Probiotic Drink	31	1.2	7.5	0	3.8	2.5	0	19	4	1400 440	80	1	45208829
 Aquarius, soft drink	19	0	4.7	0	4.7	0	0	59	4	330 641 955	500	1	4902102069359
-Huel Nutritionally complete drink with natural flavourings and natural	38	5	2	0.9	0.5	1.1	0.3	110	4	418 960a	500	1	5060925295382
+Huel Nutritionally complete drink with natural flavourings and natural	38	5	2	0.9	0.5	1.1	0.3	110	4	418 960a	500	1	5060925295382	bottle:500
 Oato Fresh Oat Drink Barista Whole	59	1	6.5	3	3.8	0.9	0.3	40	4	170 340	100	1	5061031090014
-Barebells Choco Milk Drink	42	7.7	1	0.6	0.6	0.3	0.5	64	4	340 407 501 950 955	325		0850075778133
+Barebells Choco Milk Drink	42	7.7	1	0.6	0.6	0.3	0.5	64	4	340 407 501 950 955	325		0850075778133	can:325
 Body Armor Lyte Peach Mango Sports Drink	4	0	1.1	0	0.4	0	0	6	4	296 330 340 414 445 960	473		0810113833309
 Emergen-C Juicy Cherry Flavored Fizzy Drink Mix	357	2.6	84.6	7.7	64.1	2.6	6.4	538	4	340 341 466 471	39		0076314611201
 LMNT Electrolyte drink mix	167	0	33.3	0	0	0	0	16700	4	296 330 960	6		0850009273130
-Labrada Nutrition Lean Body Ready-to-Drink Protein Shake, Chocolate	79	11.8	2.6	2.4	0	0.9	0.3	106	4	407 950 955	340		0710779770096
+Labrada Nutrition Lean Body Ready-to-Drink Protein Shake, Chocolate	79	11.8	2.6	2.4	0	0.9	0.3	106	4	407 950 955	340		0710779770096	bottle:340.2
 Liquid IV Electrolyte drink mix	281	0	68.8	0	68.8	0	0	3125	4	330 340 960	16		0810125971310
 Little Oak Goat Milk Based Toddler Drink Powder	53	1.8	12.4	0	5.3		0		1				0850003898025
-Protein Pop Plus Clear Protein Drink Mango Peach	38	8.8	0.9	0	0	0		28	4	296 330 338 960	340		0690819780127
+Protein Pop Plus Clear Protein Drink Mango Peach	38	8.8	0.9	0	0	0		28	4	296 330 338 960	340		0690819780127	can:340.2
 Red Bull White Peach Energy Drink	4	0	0.8	0	0	0	0	56	4	330 331 415 950 955	355	1	0611269002768
 The Drinks Bakery Drink Biscuits	438	10.7	36.1	28.8	0.9	1.3	18.2	560	4	160a	5		5060655530685
 Ocean Spray Ruby Red Grapefruit Juice Drink	18	0	4.4	0	4.4		0	0	4	330 331	251		0031200276278
-Crazy Wolf ENERGY DRINK waldbeeren	4	0.1	0.1	0.1	0.1	0.1	0	83			330	1	4067776074815
+Crazy Wolf ENERGY DRINK waldbeeren	4	0.1	0.1	0.1	0.1	0.1	0	83			330	1	4067776074815	can:330
 Bodyarmor Dragonfruit Berry Sports Drink	4	0	1	0	0.4			5	4	330 340 412 414 968	454		0810113830216
 Bodyarmor Super drink	26	0	6.2	0	6.2		0	9	4	160e 330 340 414	236	1	0858176002522
 Coca-Cola Drink cans	39	0	11	0	11		0		-			1	0049000058468
 Kool-Aid Grape drink mix	0	0	0	0	0		0	800	4	129 133 330	237		0043000955635
-Liquid I.V Hydration Multiplier Electrolyte Drink Mix Firecracker	312	0	81.2	0	68.8			3125	4	330 340 960	16		0810125970740
+Liquid I.V Hydration Multiplier Electrolyte Drink Mix Firecracker	312	0	81.2	0	68.8			3125	4	330 340 960	16		0810125970740	stick:16
 Simply Mango Juice Drink	42	0	11	0	10.6	0.2	0	6	4		237	1	0025000136429
 Walmart Purified drinking water	0	0	0	0	0	0	0	0	1				0078742035246
-Activia Low Fat Yogurt Drink	75	3.2	12.9	1.6	10.8	1.1	1.1	48	4	414	93	1	0036632029546
+Activia Low Fat Yogurt Drink	75	3.2	12.9	1.6	10.8	1.1	1.1	48	4	414	93	1	0036632029546	bottle:93
 Fruit Of The Earth Aloe Vera Drink	0	0	0	0	0		0	17		211 330	240	1	0071661001323
 Gonrigy Energy Drink	2	0.1	0.1	0	0	0	0	0	-		500	1	4260456731408
 Nestlé Boost nutrition drink	105	8.4	11.8	2.5	4.2	1.3	0.4	93	4	460 960	237	1	0041679941003
 Tesco Gut sense plain kefir drink	67	3.6	6.2	2.5	3.8	2.8	1.7	35	4				5063250551345
-Ari Cherry Nova Postbiotic Energy Drink	3	0	0.6	0	0			76	-		355	1	0850080626085
+Ari Cherry Nova Postbiotic Energy Drink	3	0	0.6	0	0			76	-		355	1	0850080626085	can:355
 Kraft Heinz Orange powdered drink mix	389	0	97.2	0	88.9		0	153	4	102 110 330 412 415 450			0043000032268
-Powerking Energy drink	45	0.4	10	0	10	0	0	59	-		100	1	7611612222969
+Powerking Energy drink	45	0.4	10	0	10	0	0	59	-		100	1	7611612222969	can:100
 Rdb energy drink	44	0	11.6	0	10.8		0	42	4	330 500			0611269991246
 Volvic Vitamin+ Recharge Raspberry Flavour Drink	1	0	0	0					1		250	1	3057640619533
 Purified Drinking Water	0	0	0	0	0	0	0	0	1		500	1	0011110877215
-Bum Energy Cream Soda Energy Drink	1	0	0	0	0	0	0	6	-		355	1	0810193920890
+Bum Energy Cream Soda Energy Drink	1	0	0	0	0	0	0	6	-		355	1	0810193920890	can:355
 Vemondo Bio Soya Drink, Sweetened	40	3	3.1	1.7	2.5	1.1	0.2	160	3		150		4056489695370
-Boost By Nestle Rich Chocolate Nutritional Drink	101	5.1	14.8	2.5	6.3	0	0.4	63	-		237	1	0041679480533
+Boost By Nestle Rich Chocolate Nutritional Drink	101	5.1	14.8	2.5	6.3	0	0.4	63	-		237	1	0041679480533	bottle:237
 Lucozade Sport Orange Flavour Isotonic Drink With Sugars And Sweeteners	27	0	6.3	0					-		250	1	5054267015647
 Almond Drink organic - Rude Health - 1 imp	33	1.3	0.7	2.7	0	0.7	0.3	0	1		100		5060120283061
 Tesco Oat Drink	47	0.5	7.6	1.5	4.2	0.7	0.2	40	4	418		1	5057753940317
@@ -259,7 +259,7 @@ Lucozade Sport Raspberry Flavour Isotonic Drink with Sugars and Sweeteners	27	0	
 ColaCaoIdilia Foods ColaCao Turbo Instant Cocoa Drink	389	5.5	82	3	75		1.5	120	4	322	14		8410014926241
 Plenish Organic Gluten-Free Oat Drink	33	0.6	6.6	0.3	3.8	0.5	0.1	32	3		100	1	5060362071709
 Grace ALOE VERA DRINK white real aloe pieces	19	0	4.8	0	4.7		0	16	4	296 327 418 955		1	5035139213644
-Biotiful Kefir Protein Drink Chocolate	62	6.2	9.1	0.2	7.5		0.2	56	4	322	330	1	5060337223041
+Biotiful Kefir Protein Drink Chocolate	62	6.2	9.1	0.2	7.5		0.2	56	4	322	330	1	5060337223041	bottle:330
 Danone Vanilla Cookie Protein Drink	58	8.3	5.2	0.4	4.8		0.2	84	4	270 331 440 950 955	300		0034361485763
 Valflora Milch Drink UHT 1,5% Milchfett	50	3.6	5.2	1.6	5.2	0	0.9	39	1		100	1	7623186629037
 Yazoo Chocolate milk drink	62	3.2	8.8	1.4	8.6	0.2	0.9	40	4	407 460 466	200	1	5410438036833
@@ -273,61 +273,61 @@ Milk free almond drink by sainsbury's	14	0.7	0.5	1	0.5	0.5	0.1	80	4	322 410 418	
 Taste of inspirationsTas brandVara Rood & Drink TAS Coconut Drink	73	0.5	7.4	4.6	6.7	0.2	4.1	40	4	473	100		0804531111606
 Alo original exposed aloe vera drink	26	0	6.6	0	6.4	0	0	8	3	330	500	1	0811955011016
 Pillars Drinkable yogurt	31	6.2	2.5	0	1.2	1.2	0	21	4	440	227	1	0859982007299
-KeVita Organic Sparkling Probiotic Drink Strawberry Acai Coconut	9	0	2	0	1.8			6	4	960	450	1	0853311003617
+KeVita Organic Sparkling Probiotic Drink Strawberry Acai Coconut	9	0	2	0	1.8			6	4	960	450	1	0853311003617	bottle:450
 Pillars Drinkable Greek Yogurt	100	20	8	0	4	3	0	70	4	440	355	1	0859982007039
 Protein 2O Clear Protein Drink Strawberry Watermelon	18	4	1.4	0				44	4	331 338 340 960 968	500		0858379004514
 Starbucks Caramel frappuccino coffee drink	64	2.8	9.7	1.5	9.4		0.9	35	4	501	250	1	5711953145278
 Tesco Longlife Almond Drink Unsweetened	15	0.7	0.5	1	0.5	0.5	0.1	67	4	322 410 418	100		5054402818102
 Aloe Vera + Watermelon + Peach Drink	29	0	7.1	0	7.1	0	0	12	4	327 330	500	1	0812475012293
-Jarritos Tamarindo soft drink	30	0	7	0	7			3	4	129 150a 211 330	370	1	0090478410029
+Jarritos Tamarindo soft drink	30	0	7	0	7			3	4	129 150a 211 330	370	1	0090478410029	bottle:370
 Devin Active Fibers Drink	3	0	0.2	0	0.1	1.1	0	0		211 960a	750	1	3800000603266
 Bai Brands Pilavo Pineapple Mango Drink	2	0	2.1	0	0.2	0	0	2	4	296 330 960 968	530	1	0813694026337
 Vinut Aloe Vera Drink	46	0	11.2	0	10.8	0		25	-		240	1	0810036563086
 Bloom Glacier Crush - Energy Drink	3	0	0.3	0	0	0.3	0	0	4	212 330 955	355		0842595139297
 Bodyarmor LYTE Blueberry Pomegranate Sports Drink	5	0	1.4	0	0.4	0	0	11	4	296 330 340 414 445 960	500	1	0810113832012
-Carnation Breakfast Essentials Rich Milk Chocolate Nutritional Powder Drink Mix	93	6.3	11.4	2.5	5.1	0	0.4	89	4		237	1	0050000530328
-Chobani Mixed Berry Vanilla Protein Drink	57	6.8	4.7	1	3.7	0.3	0.7	41	4	410 440	296	1	0818290019639
+Carnation Breakfast Essentials Rich Milk Chocolate Nutritional Powder Drink Mix	93	6.3	11.4	2.5	5.1	0	0.4	89	4		237	1	0050000530328	carton:237
+Chobani Mixed Berry Vanilla Protein Drink	57	6.8	4.7	1	3.7	0.3	0.7	41	4	410 440	296	1	0818290019639	bottle:296
 Ghost Blue Raspberry Energy Drink	2	0	0.4	0	0	0	0	6	4	202 211 330 334 950 955	473	1	0810169603369
-Marks & Spencers Plain Kefir Drink	61	3.7	4.4	2.6	4	2.5	1.7	39			250		29493890
+Marks & Spencers Plain Kefir Drink	61	3.7	4.4	2.6	4	2.5	1.7	39			250		29493890	botyle:250
 Red Bull The Sea Blue Edition Energy Drink	44	0	11.3	0	10.5				4	133 330 331	248		0611269001624
-Redbull Energy Drink	3	0	0	0	0	0	0	40	4	133 290 330 331 415 950 955	355	1	90457388
+Redbull Energy Drink	3	0	0	0	0	0	0	40	4	133 290 330 331 415 950 955	355	1	90457388	can:355
 Rockstar Energy Drink	0	0	0	0				11	4	102 150c 202 211 330 331 950 955	454		0818094005753
 Rockstar Pure Zero Sugar Free Energy Drink	4	0	0.4	0	0		0	79	4	150c 330 331 950 955 968		1	0818094005807
-Starbucks Vanilla Frappuccino Chilled Coffee Drink	71	2.5	12.5	1.1	10.7	0	0.7	36	4	440	281	1	01241000
+Starbucks Vanilla Frappuccino Chilled Coffee Drink	71	2.5	12.5	1.1	10.7	0	0.7	36	4	440	281	1	01241000	botle:281
 Vivee prebiotic energy drink (Aldi)	3	0	0.3	0	0	0.3	0	7	4	211 330 955	355	1	4061461283322
 Honest Kids Organic Super Fruit Punch Juice Drink	20	0.1	4.5	0	4.6	0.4	0	8	4	330	200	1	0657622011848
 Ocean Spray CRAN x PINEAPPLE Flavored Juice Drink	19	0	4.7	0	4.5		0	0	4	296 297 414 440	240		0031200028211
 Saborico Yogurt Drink Piña Colada	95	3.4	14.5	2.9	14.5	0	1.9	37	4	330 407 410	207		0042743125541
 Almdudler, Natural Alpine Herb Soft Drink	33	0	7.9	0	7.9		0	40	4	150d 290 330	100	1	90151613
-Foco Mangosteen Juice Drink	49	0.1	11.7	0	11.7	0	0	13	1	330	350	1	0016229909048
+Foco Mangosteen Juice Drink	49	0.1	11.7	0	11.7	0	0	13	1	330	350	1	0016229909048	can:350
 Food Lion Drinking Water	0	0	0	0	0	0	0	0	1				0035826087683
-Jfc Carbonated Soft Drink	40	0	9.5	0	9.5	0	0	5	4	102 110 330 331 450 452	200	1	0011152225623
+Jfc Carbonated Soft Drink	40	0	9.5	0	9.5	0	0	5	4	102 110 330 331 450 452	200	1	0011152225623	bottle:200
 Milsani HIGH PROTEIN DRINK Banana flavour	66	10.6	5.5	0.2	5.5		0.1	51	4			1	4068706814495
-Starbucks Frappuccino coffee drink bottles	63	2.1	11.6	1.1	10.9	0	0.7	33	4	440	281	1	0012000103131
+Starbucks Frappuccino coffee drink bottles	63	2.1	11.6	1.1	10.9	0	0.7	33	4	440	281	1	0012000103131	bottle:281
 Trader joe's, organic chocolate soy milk, non-dairy drink, 7 grams	54	2.9	7.1	1.2	5	0.4	0	50	4	407	240		00693752
 Zott PROTEIN drink PLUS	77	10.8	5.5	1.1	4.6		0.8	43	4	407 410 412	100	1	4014500520780
 Protein Pop Clear Protein Drink Orange Cream	37	8.5	0.6	0	0	0	0	27	4	296 330 338 960	355	1	0690819770128
 Regal Pineapple Flavoured Soft Drink	7	0.4	0.4	1	0	1	1	5	4	300 330 967	250	1	4061459384604
 Arla SKYR DRINK Pfirsich Maracuja	65	7.7	7.9	0.1	7.7		0.1	47			330	1	8718166008748
 Ghost Sour Pink Lemonade Energy Drink	2	0	0.4	0	0			7	4	211 330 334 955	473	1	0810128520065
-The Jel Sert Light singles water drink mix to go powder packets	5	0	1	0	1		0	0	4	129 133 330 341 950 951	2		0072392352241
-ARIH Postbiotic Energy Drink Topical Wave	3	0	0.6	0	0			76	4	330 331 414 960	355	1	0850080626122
-Carnation Powder drink mix	389	13.9	75	2.8	52.8	0	1.4	250	4	407	36		0050000080335
-Great Value Kiwi Strawberry Drink Mix	0	0	0	0	0	0	0	8750	4	330 331 950 955	3		0078742077123
-Lmnt Sparkling Electrolyte Drink	1	0	0.3	0				147	4	330 960	340		0810183491041
+The Jel Sert Light singles water drink mix to go powder packets	5	0	1	0	1		0	0	4	129 133 330 341 950 951	2		0072392352241	stick:1.5
+ARIH Postbiotic Energy Drink Topical Wave	3	0	0.6	0	0			76	4	330 331 414 960	355	1	0850080626122	can:355
+Carnation Powder drink mix	389	13.9	75	2.8	52.8	0	1.4	250	4	407	36		0050000080335	packet:36
+Great Value Kiwi Strawberry Drink Mix	0	0	0	0	0	0	0	8750	4	330 331 950 955	3		0078742077123	packet:6
+Lmnt Sparkling Electrolyte Drink	1	0	0.3	0				147	4	330 960	340		0810183491041	can:340.2
 Ocean Spray Grape Cranberry Flavored Juice Drink	42	0	11.7	0	10.8		0	21	4	297 330 331	240	1	0031200201072
 Parle International Frooti Mango Drink	65	0	16	0	16	0.5	0	28	3	300 330	200	1	8902579100025
 Simply Nature Apple Juice Drink from Concentrate	20	0	5	0	5		0		1				4099100059632
 Starbucks Nitro Cold Brew Premium Coffee Drink Vanilla Sweet Cream	25	1.1	4.6	0.5	3.9	0	0.4	16	4	440 941	284	1	0012000192906
 Bloom Energy Drink Variety Pack	3	0	0.6	0	0	0.3		0	4	202 212 330 955	355	1	0842595137507
-Great Value Blackberry Lemonade Drink Mix	250	0	50	0	0	0	0	1270	4	129 133 160a 296 330 331 552 950 951	2		0078742232478
+Great Value Blackberry Lemonade Drink Mix	250	0	50	0	0	0	0	1270	4	129 133 160a 296 330 331 552 950 951	2		0078742232478	packet:4
 Welch's Strawberry Kiwi Juice Drink	50	0	12.1	0	11.7		0	11	4	129 330 331 414 445	240	1	0041800453009
 Star Mixed fruit drink	60	2	13.2	0	13.2	0.4	0	18	4	160a 202 211 224 300 330	250	1	6291010903403
 Toucan Coconut Milk Drink Strawberry Flavor	33	0.4	2	2.5	1.4	0	1.6	45	-		490	1	0850016330062
 Chuao Chocolatier Spicy Maya drinking chocolate	467	10	60	26.7	50	6.7	15	117	4	322	30		0872629002068
 Liquid I.V Hydration Multiplier Electrolyte Drink Mix Sugar-free	115	0	38.5	0	0			3846	4	330 960	13		0810125973581
 Mana Drink Choco	100	5.1	8.4	4.9	2	1.3	0.5	84	-			1	8596172003441
-Member's Mark member Mark sports drink zero	0	0	0	0				47	4	133 340 414 950 955	340		0193968293710
+Member's Mark member Mark sports drink zero	0	0	0	0				47	4	133 340 414 950 955	340		0193968293710	bottle:340.2
 Trader Joe's 100% Ginger Juice Drink Mix	400	0	93.3	0	6.7	2.7	0	0					00650595
 Body Armour Lemon Lime Super Drink Sugar Free	0	0	0	0	0			2	4	330 340 414 445	591	1	0810113831466
 Dannon activia lowfat yogurt drink strawberry acai berry	70	3	11	1.5	10		1	0	-				0036632029584
@@ -338,7 +338,7 @@ Colossus Energy Drink	4	0.1	0.6	0	0.1		0	79	-		500	1	4335619250734
 Drinking water	0	0	0	0	0	0	0	0	1			1	0760999046693
 Milsani Highprotein Skyr Drink Mango	51	8.2	3.3	0.4	2.7		0.3		-		330	1	4070757184243
 Okf, Mango Drink, Aloe	21	0	5	0	4.6		0	0	4	110 160a 327 330 331 418 955	237	1	0884394002112
-Huxley Mango Mesa Energy Drink	10	0	2.1	0	2.1			0	4	330 340	340	1	0198168561034
+Huxley Mango Mesa Energy Drink	10	0	2.1	0	2.1			0	4	330 340	340	1	0198168561034	can:340
 Organic appley ever after juice drink	20	0	5	0	4.5	0	0		4	330			0657622815842
 C4 Protein Drink	20	4.2	0.4	0	0	0		6	-		473	1	0842595142242
 Tangy original orange flavored citrus punch drink	27	0	6.6	0	5.7		0	78	4	102 110 330 331 452			0050200602009
@@ -348,8 +348,8 @@ Flavored drink	40	0	11	0	10		0		-				0043000076705
 The collective great dairy Kefir Coconut Cultured Drink	57	3	8.2	2.6	6.7		1.9	36	4	270	250	1	5056138200459
 Arla Oat & Vanilla Drink	53	0.8	8.8	1.5	3.3	1.3	0.1	60	4		100	1	5711953155017
 Oatly Oat Drink - Chocolate	65	1.3	11	1.5	6.8	1.1	0.2	64	4		250	1	7394376614552
-Lucozade Original energy drink	37	0	8.9	0	4.5		0	35	4	110 124 202 270 300 330 331 950	500	1	5054267000612
-Milbona Nougat High Protein Drink	68	10.6	5.8	0.2	5.3	0.1	0.2	51	4	407 955	330		4335619325005
+Lucozade Original energy drink	37	0	8.9	0	4.5		0	35	4	110 124 202 270 300 330 331 950	500	1	5054267000612	bottle:500
+Milbona Nougat High Protein Drink	68	10.6	5.8	0.2	5.3	0.1	0.2	51	4	407 955	330		4335619325005	bottle:330
 Sainsbury's Oat Drink	39	0.7	6	1.3	4.2	0.3	0.2	38	4	340 418	250	1	5063334012250
 Benefit Drinks Cleanse Prune Juice + Vitamin A, C & E 1 Litre	69	0.1	17	0.1	12	1.3	0	0					5060236490322
 Brite Drink	21	0	5.1	0	4.7	0.4	0	0	4		330	1	5060538080290
@@ -359,35 +359,35 @@ Oat Canada Oat Drink	28	0.8	0.4	2.8	0	0	0.2	16	4	170 340	250	1	0627987259230
 Arla Lacto Free Skimmed Milk Drink	29	3.5	2.7	0.5	2.6	0	0.3	28	1		200	1	5760466997744
 Rude health Brown Rice Drink imp	64	0.5	13	1	5	0.5	0.1	31	3		100	1	5060120281999
 Amp Energy Citrus Flavoured Energy Drink	220	0	59	0	58	0	0	140	4	211 330 385 414 452 900 900a	473	1	0069000029664
-Camino Intensely Dark Drinking Chocolate	424	6.1	69.7	15.2	27.3	8	9.1	30	3		33		0752612000137
+Camino Intensely Dark Drinking Chocolate	424	6.1	69.7	15.2	27.3	8	9.1	30	3		33		0752612000137	tbsp:11
 Crush Grape Soft Drink	47	0	12.5	0	12.4	0	0	15	4	211 330	591	1	05654406
 Ikea Dryck Blabär Blueberry drink concentrate	48	0	12	0	11		0	0	3	330	45	1	1102960150005
 Joker Mad Energy Cherry Limeade Energy Drink	51	0	12.9	0	12.5	0	0	63	4	129 212 296 330 331	473	1	0061500017820
 Joker Mad Energy Tropical Mango Energy Drink	51	0	12.7	0	12.5	0	0	51	4	110 129 212 330 331	473	1	0061500128267
 Joker Mad Energy Ultra Red Energy Drink	3	0	0.6	0	0	0	0	47	4	129 133 202 212 330 331 414 445 950 955 968	473	1	0061500017837
 Nos Energy Drink	45	0	11.4	0	11.3	0	0	87	4	102 110 202 330 331 385 414 445 452 955	710	1	0815154020701
-Powerade Melon-Pineapple Flavour Sports Drink	23	0	5.8	0	5.8	0	0	68	4	102 330 331 340 385	710	1	06748809
-Vita Honey Chrysanthemum Tea Drink	40	0	9.6	0	9.6			16	4	331 407	250	1	4891028711483
+Powerade Melon-Pineapple Flavour Sports Drink	23	0	5.8	0	5.8	0	0	68	4	102 330 331 340 385	710	1	06748809	bottle:710
+Vita Honey Chrysanthemum Tea Drink	40	0	9.6	0	9.6			16	4	331 407	250	1	4891028711483	carton:250
 Orbitz Blueberry Melon Strawberry Lava Lamp SODA Drink	43	0	11	0	10	0	0	2	4	330 331 415 418	300	1	0066479838308
 Orgain Organic Protein Plant-Based Protein Drink Mix Creamy Chocolate Fudge	326	45.7	32.6	8.7	0	13	2.2	630	4	1400 322 392 412 414 415 968	46		0851770007313
 Alani Juicy Peach Energy Drink	3	0	0.8	0	0	0	0	51	4	202 211 330 331 950 955 968	355	1	0810030516248
-C4 Fruit Juicy Red Energy Drink	2	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595133066
-Candy Can Caramel Fudge Sparkling Drink	1	0	0	0	0	0	0	60	4	330 331 950 955	330	1	0851637001867
-Candy Can Rocket Ice Lolly Sparkling Drink	1	0	0	0	0	0	0	25	4	163 330 950 955	330	1	0851637001966
+C4 Fruit Juicy Red Energy Drink	2	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595133066	can:473
+Candy Can Caramel Fudge Sparkling Drink	1	0	0	0	0	0	0	60	4	330 331 950 955	330	1	0851637001867	can:330
+Candy Can Rocket Ice Lolly Sparkling Drink	1	0	0	0	0	0	0	25	4	163 330 950 955	330	1	0851637001966	can:330
 Celsius SPARKLING KIWI GUAVA FLAVOUR ENERGY DRINK	3	0.3	0	0	0	0	0	0	4	330 950 955	355	1	0889392607215
 Celsius Sparkling Orange Flavour Caffeinated Energy Drink	3	0.3	0	0	0	0	0	1	4	330 950 955	355	1	0889392610314
 Celsius Sunset Vibe Energy Drink	3	0.3	0	0	0	0	0	1	4	330 950 955	355	1	0889392607253
-Chubby Go Bananas Soft Drink	28	0	7.2	0	7.2	0	0	8	4	110 129 202 330 331 385 440 955	250	1	0033613029151
+Chubby Go Bananas Soft Drink	28	0	7.2	0	7.2	0	0	8	4	110 129 202 330 331 385 440 955	250	1	0033613029151	unit:250
 Crystal Light Raspberry Peach Low Calorie Drink Mix with Fibre	185	0	55.6	0	0	55.6	0	370	4	296 330 501 950 955	5		0068100068467
 Early Spring Basil Seed Drink with Pineapple Flavor	36	0	8.6	0	8.3	0	0	0	4	102 110 330 418	290	1	8855044012012
-Focus Factor Original Energy Drink	3	0	0.8	0	0	0	0	48	4	202 211 330 331 950 955	355	1	0811909034368
+Focus Factor Original Energy Drink	3	0	0.8	0	0	0	0	48	4	202 211 330 331 950 955	355	1	0811909034368	can:355
 Full Throttle Citrus Flavoured Energy Drink	49	0.2	11.8	0	11.8	0	0	34	4	102 211 330 331	473	1	0815154020336
 G Black Ice Sports Drink	24	0	6.1	0	5.9	0	0	45	4	102 129 133 330 445	375	1	0057271163446
 Gatorade COOL BLUE™ Scientifically Formulated Sports Drink	24	0	6.1	0	5.9	0	0	45	4	133 211 330 331 340 445	375	1	0057271164498
 Ghost Cherry Limeade Zero Sugar Energy Drink	1	0	0.4	0	0	0	0	11	4	202 211 296 330 955	473	1	0810128524278
 Ghost Orange Cream Energy Drink	1	0	0.2	0	0	0	0	11	4	202 211 330 950 955	473	1	0810128524292
-Glacier Cherry Sports Drink	24	0	6.1	0	5.8			46	4	211 330 331 340 445	710	1	0057271425162
-Green Apple Sports Drink	24	0	6.1	0	5.8	0	0	46	4	102 133 202 211 296 330 331 340 445	710	1	0057271555432
+Glacier Cherry Sports Drink	24	0	6.1	0	5.8			46	4	211 330 331 340 445	710	1	0057271425162	bottle:710
+Green Apple Sports Drink	24	0	6.1	0	5.8	0	0	46	4	102 133 202 211 296 330 331 340 445	710	1	0057271555432	bottle:710
 Joker Mad Energy Energy Drink	51	0	12.7	0	12.7	0	0	66	4	102 129 150a 212 296 331	473	1	0061500128243
 Joyburst Lime Energy Drink	0	0	0.3	0	0	0	0	7	4	296 330 331 955	355	1	0687910002685
 Monster Energy Lo-Cal Energy Drink	6	0	1.7	0	1.5	0	0	80	4	200 210 330 331 950 955	473	1	0070847811251
@@ -400,22 +400,22 @@ Nutrifresh Basil Seed Drink with Mango Flavour	21	0	4.8	0	3.8	0	0	9	4	102 110 33
 Nutrifresh Basil Seed Drink with Pomegranate Flavour	21	0	4.8	0	3.8	0	0	9	4	129 150c 330 418 955	290	1	8855044052285
 Nutrifresh Basil Seed Drink with Strawberry Flavour	21	0	4.8	0	3.8	0	0	9	4	129 330 418 955	290	1	8855044052292
 Pepsi Cherry Cola Flavoured Soft Drink	1	0	0	0	0	0	0	0	4	150d 202 330 338 950 951	500	1	4060800172396
-Popsicle Grape Caffeinated Energy Drink	1	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595133059
+Popsicle Grape Caffeinated Energy Drink	1	0	0	0	0	0	0	0	4	202 296 330 950 955	473	1	0842595133059	can:473
 Powerade Mixed Berry Flavour Sports Drink	21	0	5.9	0	5.9	0	0	67	4	330 331 340 385	375	1	06748100
-Powerade Mixed Berry Sports Drink	23	0	5.8	0	5.8	0	0	68	4	330 331 340 385	710	1	06748508
-Powerade Sour Watermelon Lime Flavour Sports Drink	23	0	5.8	0	5.8	0	0	69	4	129 330 331 340 385	710	1	0067000013324
+Powerade Mixed Berry Sports Drink	23	0	5.8	0	5.8	0	0	68	4	330 331 340 385	710	1	06748508	bottle:710
+Powerade Sour Watermelon Lime Flavour Sports Drink	23	0	5.8	0	5.8	0	0	69	4	129 330 331 340 385	710	1	0067000013324	bottle:710
 Prime Blue Raspberry Energy Drink	3	0	0.8	0	0	0	0	15	4	202 211 327 950 955	355	1	0850040427769
 Prime Blue Raspberry Hydration Drink	4	0	1	0	0.4	0	0	1	4	330 340 641 950 955	500	1	0810116120352
 Prime Freeze Hydration Drink	4	0	1	0	0.2	0	0	4	4	330 340 414 445 950 955	500	1	0810116123957
 Prime Ice Pop Energy Drink	3	0	0.8	0	0	0	0	15	4	202 211 327 330 950 955	355	1	0810116121762
 Prime Lemon Lime Energy Drink	3	0	0.8	0	0	0	0	15	4	202 211 327 330 950 955	355	1	0850040427776
 Prime Lemon Lime Hydration Drink	4	0	1	0	0.4	0	0	1	4	160a 330 340 641 950 955	500	1	0810116120345
-Prime Strawberry Banana Hydration Drink	4	0.2	0.6	0	0.4	0	0	4	4	330 340 414 445 950 955	500	1	0810116124312
+Prime Strawberry Banana Hydration Drink	4	0.2	0.6	0	0.4	0	0	4	4	330 340 414 445 950 955	500	1	0810116124312	bottle:500
 Prime Strawberry Watermelon Energy Drink	3	0	0.8	0	0	0	0	15	4	202 211 327 330 950 955	355	1	0850040427783
-Prime X Hydration Drink	5	0.2	1.2	0	0.4	0	0	3	4	330 340 414 445 950 955	500	1	0810116124985
-Red Bull Blueberry Energy Drink	44	0	10.8	0	10.8	0	0	40	4	330 500	250	1	0180854000231
-Red Bull Sugarfree Apricot-Strawberry Energy Drink	3	0	0	0	0	0	0	56	4	163 330 331 415 950 955	355	1	0629071001374
-Red Bull The Summer Edition Energy Drink	44	0	10.8	0	10.8			36	4	330 331	250		0629071001206
+Prime X Hydration Drink	5	0.2	1.2	0	0.4	0	0	3	4	330 340 414 445 950 955	500	1	0810116124985	bottle:500
+Red Bull Blueberry Energy Drink	44	0	10.8	0	10.8	0	0	40	4	330 500	250	1	0180854000231	can:250
+Red Bull Sugarfree Apricot-Strawberry Energy Drink	3	0	0	0	0	0	0	56	4	163 330 331 415 950 955	355	1	0629071001374	can:355
+Red Bull The Summer Edition Energy Drink	44	0	10.8	0	10.8			36	4	330 331	250		0629071001206	can:250
 Red Rain Energy Energy Drink	51	0	12.7	0	12.7	0	0	65	4	102 129 150a 212 296 331	355	1	0061500122531
 Reign Energy Orange Dreamsicle Energy Drink	2	0	0.6	0	0	0	0	47	4	202 211 327 330 331 641 950 955	473	1	0815154023221
 Reign Energy Rainbow Sherbet Energy Drink	2	0	0.6	0	0	0	0	42	4	202 211 330 331 641 950 955	473	1	0815154024464
@@ -423,20 +423,20 @@ Reign Energy Razzle Berry Energy Drink	2	0	0.6	0	0	0	0	47	4	202 211 296 330 331 
 Reign Energy White Gummy Bear Energy Drink	2	0	0.6	0	0	0	0	40	4	202 211 330 331 641 950 955	473	1	0815154021746
 Reign Harvest Grape Energy Drink	3	0	1.4	0	0	0	0	79	4	330 331 445 955 968	355	1	0815154026451
 Reign Kiwi Blend Energy Drink	3	0	2	0	0	0	0	76	4	330 331 955 968	355	1	0815154026420
-Rockstar Berry Burst Energy Drink	55	0	14.4	0	14.4	0	0	5	4	129 133 202 211 330	473	1	0069000160817
-Rockstar Black Cherry Energy Drink	59	0	14.6	0	14.6	0	0	23	4	129 202 211 296 330 331 338	473	1	0818094006347
-Rockstar Grape Energy Drink	42	0	10.1	0	9.9	0	0	20	4	129 133 202 211 296 330 331 950 955	473	1	0818094004688
-Rockstar Green Apple Energy Drink	57	0	14	0	13.7	0		5	4	202 211 296 330	473	1	0818094008167
+Rockstar Berry Burst Energy Drink	55	0	14.4	0	14.4	0	0	5	4	129 133 202 211 330	473	1	0069000160817	can:473
+Rockstar Black Cherry Energy Drink	59	0	14.6	0	14.6	0	0	23	4	129 202 211 296 330 331 338	473	1	0818094006347	can:473
+Rockstar Grape Energy Drink	42	0	10.1	0	9.9	0	0	20	4	129 133 202 211 296 330 331 950 955	473	1	0818094004688	can:473
+Rockstar Green Apple Energy Drink	57	0	14	0	13.7	0		5	4	202 211 296 330	473	1	0818094008167	can:473
 Rockstar Lemonade Zero Sugar Energy Drink	2	0	0.2	0	0	0	0	47	4	102 202 211 212 330 331 414 445 950 955 968	473	1	0818094004732
-Rockstar Orange Energy Drink	57	0	14	0	13.7	0	0	6	4	110 202 211 330 414 445	473	1	0818094009188
-Rockstar Pineapple Mirage Energy Drink	57	0	14.4	0	14.2	0	0	5	4	110 129 202 211 330	473	1	0069000160831
-Rockstar Strawberry Energy Drink	59	0	14.6	0	14.6	0	0	4	4	129 202 211 330	473	1	0818094009164
-Rockstar Tropical Mango Energy Drink	55	0	14.4	0	14.4	0	0	7	4	102 110 202 211 330	473	1	0069000160589
+Rockstar Orange Energy Drink	57	0	14	0	13.7	0	0	6	4	110 202 211 330 414 445	473	1	0818094009188	can:473
+Rockstar Pineapple Mirage Energy Drink	57	0	14.4	0	14.2	0	0	5	4	110 129 202 211 330	473	1	0069000160831	can:473
+Rockstar Strawberry Energy Drink	59	0	14.6	0	14.6	0	0	4	4	129 202 211 330	473	1	0818094009164	can:473
+Rockstar Tropical Mango Energy Drink	55	0	14.4	0	14.4	0	0	7	4	102 110 202 211 330	473	1	0069000160589	can:473
 Rockstar Watermelon Zero Sugar Energy Drink	2	0	0.2	0	0	0	0	47	4	110 129 202 211 330 331 950 955 968	473	1	0818094004756
-Rubicon Exotic Aam Panna Green Mango Juice Drink	40	0	9.6	0	9.6	0	0	188	4	296 440	250	1	0064579332580
+Rubicon Exotic Aam Panna Green Mango Juice Drink	40	0	9.6	0	9.6	0	0	188	4	296 440	250	1	0064579332580	cup:250
 Rubicon Mango juice drink	52	0	13.2	0	12.8		0		4	330 415			0064579007013
-Skatch Labs Hydration Sport Drink Mix	364	0	90.9	0	86.4	0	0	1818	4	329 330 331	22		0858690007003
-Vimto sparkling fruit flavored drink	50	0	12.7	0	12.7	0	0	5	4	150a 202 211 330 331	237	1	0074265005995
+Skatch Labs Hydration Sport Drink Mix	364	0	90.9	0	86.4	0	0	1818	4	329 330 331	22		0858690007003	scoop:22
+Vimto sparkling fruit flavored drink	50	0	12.7	0	12.7	0	0	5	4	150a 202 211 330 331	237	1	0074265005995	can:237
 To Fu Superior Unsweetened Soya Drink	100	6	5.2	6	1	2	1	3	1				0033403731455
 Oatly Oat Drink	44	1	6.3	1.5		0.7	0.2	48	3	340		1	7394376620874
 Tesco Soya drink	33	3.5	1.1	1.5	0.4	0.5	0.2	39	4	418	100		5057545917176
@@ -446,9 +446,9 @@ Bodyarmor Orange Mango Hydration Drink	25	0	6.1	0	5.9	0	0	6	4	330 340 414 445	47
 Bodyarmor Strawberry Banana Hydration Drink	25	0	6.1	0	6.1	0	0	6	4	330 340 414 445	473	1	0067000012327
 Bodyarmor Strawberry Grape Hydration Drink	25	0	6.1	0	6.1	0	0	6	4	330 340	473	1	0067000012303
 Guru Fruit Punch Energy Drink with Theanine	14	0	3.1	0	2.5	0	0	0	4	296 330 414	355	1	0701648010320
-Jelly. B Drinkable Yuzu Konjac Jelly	2	0	0	0				27	4		150		8804074000834
-Nik-L-Nip Mini Drinks	62	0	18.8	0	18.8	0	0	0	4	102 110 129 133 202 211 321 330 905 905c	16	1	0062851525101
-PRIME Hydration Drink	4	0	1	0	0.4			6	4	330 340 414 445 950 955	500	1	0810116128624
+Jelly. B Drinkable Yuzu Konjac Jelly	2	0	0	0				27	4		150		8804074000834	container:150
+Nik-L-Nip Mini Drinks	62	0	18.8	0	18.8	0	0	0	4	102 110 129 133 202 211 321 330 905 905c	16	1	0062851525101	bottle:4
+PRIME Hydration Drink	4	0	1	0	0.4			6	4	330 340 414 445 950 955	500	1	0810116128624	bottle:500
 BioSteel Pink Lemonade Flavoured Sports Drink	2	0	0.2	0	0	0	0	46	4	330 331 960	500	1	0883309003343
 Compliments Raspberry Drinkable Yogurt	55	2.5	9.5	0.8	9	0	0.5	38	-		200	1	0055742556834
 Danone Dan Active Probiotic Drink	86	3.2	15.1	1.6	10.8	0	1.1	54	4	331	93	1	05684433
@@ -457,16 +457,16 @@ Vita Peach Tea Drink	36	0	9.1	0	9.1	0	0	25	4	296 330 331	250	1	4891028712725
 Vitasoy Lychee juice drink	48	0	12	0	12		0	4	-		250	1	4891028711551
 Ovaltine Classic malt drink mix, classic	389	11.1	77.8	5.6	38.9	5.6	2.8	167	4		18		7612100054321
 Biotiful Gut Health Kefir Drink Mango	65	3.3	7.1	2.6	5.5	0	1.8	35	4	440	100	1	5060337223300
-Bucked Up White Gummy Energy Drink	1	0	0.3	0	0	0	0	14	4	211 330 331 334	355	1	0810131952143
+Bucked Up White Gummy Energy Drink	1	0	0.3	0	0	0	0	14	4	211 330 331 334	355	1	0810131952143	can:355
 Myprotein IMPACT Whey Isolate Drink Mix Chocolate Brownie	369	76.9	9.2	3.1	3.1	3.1		462	-		32		5055534372562
 Paper Boat Lychee Drink	64	0	16	0	14		0		4	407			8906080600586
 Pro Mlk Protein Enriched Chocolate Flavour Milk Drink with Sweeteners	62	7.8	6.6	0.5	6.2	0.2	0.4	1	4	339 407 460 466 950 955	330	1	5000316001376
 Activia Immune system drinkable probiotic yogurt	65	3.2	9.7	1.6	6.5	1.1	1.1	38	-			1	0056800355772
 Paper Boat Aamras drink 200ml	68	0	17	0	15		0	2		300 330	200	1	8908001705448
-Sweet Shoppe Gummy soft drinks	333	8.3	75	0	52.8	0	0	0	4	102 110 129 133 171 296 330 331 422 428 440 903	36		0667888409075
-PEScience Cookies & Cream Protein Powder Drink Mix	358	71.6	9	6	6	0	3	716	-		34		0040232049019
+Sweet Shoppe Gummy soft drinks	333	8.3	75	0	52.8	0	0	0	4	102 110 129 133 171 296 330 331 422 428 440 903	36		0667888409075	piece:6
+PEScience Cookies & Cream Protein Powder Drink Mix	358	71.6	9	6	6	0	3	716	-		34		0040232049019	scoop:33.5
 Coconut drink	13	0	3.1	0	1.5		0	10833			480	1	4806517075250
-Oikos PRO Caramel Macchiato Drinkable Greek Yogurt	57	8	4.3	0.7	2.7	0	0.5	53	-		300	1	0056800511246
+Oikos PRO Caramel Macchiato Drinkable Greek Yogurt	57	8	4.3	0.7	2.7	0	0.5	53	-		300	1	0056800511246	bouteille:300
 Crystal Light Liquid Drink Mix strawberry lemonbabe	0	0	0	0	0		0	120	4	129 330 331 392 414 955			06812014
 Crystal Light Liquid drink mix posh pomegranate	0	0	0	0	0		0	0	4	129 133 202 211 330 950 955			06813615
 Drink - Instant Honeyed Ginger	389	0	94.4	0	88.9	0	0	0	-				6924378323018
@@ -479,13 +479,13 @@ MTN PUNCH™ MONSTER Energy Drink / Boisson énergisante	49	0	11.6	0	11.2		0		4	
 Organic Biologique organic supergreens Organic Whole Food Drink Mix	267	6.7	60	0	0	26.7	0	167	-				0821138007088
 Rico Taro Flavor Bubble Milk Tea Drink	45	0.3	9.7	0.6	7.1	0	0.6	34	-		350		4710587181578
 Sodastream® Diet Pepsi Drink Mix	0	0	0	0	0		0		-			1	0811572027667
-Labrada Lean Body Protein Shake Drink Mix	414	50	27.1	11.4	4.3	10	2.9	500	4	1200 306 322 340 341 466 950 955	70		0710779112735
-Monster Monters energy drinks	40	0	10.4	0	9.7			34	-		473	1	0070847890607
-Optimum Nutrition 100% Whey Protein Powder Drink Mix	400	80	6.7	5	3.3	0	3.3	433	-		30		0748927029871
-Vega All-In-One Nutrition Chocolate Drink Mix	370	43.5	28.3	10.9	2.2	15.2	2.2	522	4	330 392 412 414 415 960	46		0838766105352
+Labrada Lean Body Protein Shake Drink Mix	414	50	27.1	11.4	4.3	10	2.9	500	4	1200 306 322 340 341 466 950 955	70		0710779112735	scoop:35
+Monster Monters energy drinks	40	0	10.4	0	9.7			34	-		473	1	0070847890607	can:473
+Optimum Nutrition 100% Whey Protein Powder Drink Mix	400	80	6.7	5	3.3	0	3.3	433	-		30		0748927029871	scoop:30
+Vega All-In-One Nutrition Chocolate Drink Mix	370	43.5	28.3	10.9	2.2	15.2	2.2	522	4	330 392 412 414 415 960	46		0838766105352	pack:46
 Pani Puri Tamarind & Mint Drink	27	0.3	6.9	0.1	6.4	0.3	0	533					0814668002005
-Mokate Instant Protein Coffee Drink Powder With Milk And Sugar	405	14	72	6.4	59	1.6		1	-		100		5900649086111
-Activia Mixed Berries Drinkable Yogurt	53	3.7	6.3	1.6	3.7		1.1	34	-		190	1	0056800617238
+Mokate Instant Protein Coffee Drink Powder With Milk And Sugar	405	14	72	6.4	59	1.6		1	-		100		5900649086111	packet:10
+Activia Mixed Berries Drinkable Yogurt	53	3.7	6.3	1.6	3.7		1.1	34	-		190	1	0056800617238	bottle:190
 Arizona Watermelon Drink	32	0	8	0	5.9			0	-		375	1	0613008766856
 Ayran Elegant Yogurt Drink	28	1.6	2.4	1	2		0.6	296	-		250	1	0895681000100
 Bang Energy Drink	0	0	0	0	0	0	0		-				0610764251275
@@ -497,30 +497,30 @@ Fruit Shape Jelly Drink	67	0	13.3	0	13.3	0	0	83	4	211 330 331 407 410			48001390
 Genuine drinking chocolate	576	6.1	54.5	36.4	51.5		21.2	91	-				5902020305309
 Grace Banana Flavoured Drink, Island Soda	45	0	11	0	11	0	0	0	-				0055270842324
 JOYBURST Energy Drink	0	0	0.3	0	0	0	0	7	-				0687910002661
-Kibon Shine Muscat Flavoured Drinkable Konjac Jelly	3	0.1	0	0	0	0	0	60	-		150	1	0883204004896
-Krono Nutrition Lemon & Lime Drink	360	0	88	0	84	0	0	1200	-		25		0847589041211
+Kibon Shine Muscat Flavoured Drinkable Konjac Jelly	3	0.1	0	0	0	0	0	60	-		150	1	0883204004896	pouch:150
+Krono Nutrition Lemon & Lime Drink	360	0	88	0	84	0	0	1200	-		25		0847589041211	scoop:25
 Lychee drink	52	0	12.8	0	12	0	0		-				0061483003490
-Naak Boost Drink Mix Salted Cucumber	369	0	92	0	63	0	0	720	-		65		0628173250949
-No Name Peach Drink Mix	400	0	95	0	95				-		20		0060383073824
-Oikos Pro Drinkable Yogurt Mixed Berries	53	8	4.3	0.7	3.7	0	0.5	42	-		300	1	0053700510515
-Pro H2o Elektrolyte Drink Mix / Mélange D'électrolytes à Boire	0	0	0	0				5059	-		8		0627933616025
+Naak Boost Drink Mix Salted Cucumber	369	0	92	0	63	0	0	720	-		65		0628173250949	scoop:43.3
+No Name Peach Drink Mix	400	0	95	0	95				-		20		0060383073824	tsp:5
+Oikos Pro Drinkable Yogurt Mixed Berries	53	8	4.3	0.7	3.7	0	0.5	42	-		300	1	0053700510515	bottle:300
+Pro H2o Elektrolyte Drink Mix / Mélange D'électrolytes à Boire	0	0	0	0				5059	-		8		0627933616025	mesure:8.5
 Red Bull Watermelon Edition Energy Drink	45	0	10.7	0	10.7	0	0		-				0629071000452
-Rockstar Strawberry Lime Energy Drink	2	0	0.2	0	0	0	0	44	-		473	1	0069000162842
+Rockstar Strawberry Lime Energy Drink	2	0	0.2	0	0	0	0	44	-		473	1	0069000162842	mg:473
 Sweetened soy drink	56	2.8	6.8	1.6	5.6	0.4	0.4		-				0777433025022
 T&T Aloe Vera Drink	40	0	10.8	0	10.4	0.4			-		100		0776703077037
-Vita Mango Juice Drink	32	0	7.6	0	7.6			36	-		250	1	4891028711629
+Vita Mango Juice Drink	32	0	7.6	0	7.6			36	-		250	1	4891028711629	carton:250
 Ö hydration Hydration drink mix	250	0	50	0	0	0	0	5000	-				0628678848009
-Naak Boost energy Drink Mix - Unflavored	375	0	93.8	0	64.1			411	-		64		0628173250772
-Aqua Libra Raspberry and Blackcurrant Flavour Sparkling Water Drink	1	0	0	0					-		330	1	5010102347984
+Naak Boost energy Drink Mix - Unflavored	375	0	93.8	0	64.1			411	-		64		0628173250772	scoop:42.7
+Aqua Libra Raspberry and Blackcurrant Flavour Sparkling Water Drink	1	0	0	0					-		330	1	5010102347984	can:330
 Bang Cotton Candy Energy Drink	0	0	0	0				8	-		473	1	0610764028457
-Hydrate Electrolytes Drink Mix	100	0	20	0				8000	-		5		0023249094210
-Just Pure Drinking Yogurt	96	3	13.1	3.5	12.6		2.5		-		215	1	6923644287412
+Hydrate Electrolytes Drink Mix	100	0	20	0				8000	-		5		0023249094210	sachet:5
+Just Pure Drinking Yogurt	96	3	13.1	3.5	12.6		2.5		-		215	1	6923644287412	bottle:215
 Life Smart Fruity Drink	2	0	0.4	0	0	0	0	4	-		250	1	0059072052707
-Naranja XS energy Drink	4	0.6	0	0				6	-		355	1	0859710000851
-No Name Lemonade Drink Mix	400	0	95	0	95				-		20		0060383073831
-Not Too Sweet Drinks Lychee Lemonade	28	0	6.8	0	6.8	0		14	-		355	1	0627987822984
-Nutrament Energy Nutrition Drink	100	4.6	14.5	2.8	13.2	0			-		325	1	0889497005602
-Okf Caffe Latte Coffee Drink	50	0.4	10.8	0.4	9.6	0	0.2	35	-		240	1	0667888588138
+Naranja XS energy Drink	4	0.6	0	0				6	-		355	1	0859710000851	can:355
+No Name Lemonade Drink Mix	400	0	95	0	95				-		20		0060383073831	tsp:5
+Not Too Sweet Drinks Lychee Lemonade	28	0	6.8	0	6.8	0		14	-		355	1	0627987822984	can:355
+Nutrament Energy Nutrition Drink	100	4.6	14.5	2.8	13.2	0			-		325	1	0889497005602	can:325
+Okf Caffe Latte Coffee Drink	50	0.4	10.8	0.4	9.6	0	0.2	35	-		240	1	0667888588138	canette:240
 Pran Strawberry Drink	21	0	5.4	0	4.6	0			-		240		0840205721092
 Sparkling apple drink rosé	32	0	8	0	7.6		0		-				0667888402700
 Basil seed drink - lychee	24	0.2	5.9	0	4.1		0		-				8859032705146
@@ -548,10 +548,10 @@ Shloer Red Grape Sparkling Juice Drink	21	0.1	4.8	0	4.8	0	0	0	4	296 330 960		1	5
 Yazoo Strawberry Milk Drink	57	3	8.7	1.1	8.7	0	0.7	40	4	160a 418			5410438036420
 Nestlé Melograno & Arancia Italian Sparkling Drink	20	0.1	4.5	0	4.5	0			4	290 330 440 960a	330	1	8002270396885
 Karpos Protein Almond drink with pea protein and cocoa	60	4	7.1	1.6	7.1	0.8	0.3	98	-		100	1	5202178085970
-UFit 50g White Chocolate Protein Drink	57	10	3.8	0.2	3.6		0.1	59	-		500		5060317323044
+UFit 50g White Chocolate Protein Drink	57	10	3.8	0.2	3.6		0.1	59	-		500		5060317323044	bottle:500
 Aldi Vitamin Drink	7	0	1.5	0	1.3	0	0	0	-		500		4088600556833
 Biotiful Kefir cultured dairy drink	68	3.3	6.6	3.2	4.5	0	2.4	36	-		250	1	5060337221597
-Biotiful organic kefir drink vanilla chai	68	3.4	6.7	3	5.3		1.9	38	-		250	1	5060337223027
+Biotiful organic kefir drink vanilla chai	68	3.4	6.7	3	5.3		1.9	38	-		250	1	5060337223027	bottle:500
 San benedetto, prima spremitura, low-calorie sparkling drink, limone	25	0.1	6	0	6		0	12	4	1450 202 290 300 955	100	1	8001620015124
 Carrick Glen Vitamin Water Drink Mandarin & Orange	7	0.2	1.3	0.1	1		0.1	4	4	160a 330 414 955	500	1	4056489421702
 Oatly Oat Drink Vanilla Flavour	72	1.1	9.2	3.2	5.1	0.8	0.3	44	4		100	1	7394376619229
@@ -560,7 +560,7 @@ Heinz Bursts berry blue soft drink	10	0	2.5	0	2.5	0	0	13	4	102 133 202 211 322 3
 Pure Plus Premium aloe vera drink	38	0	9.6	0	9.2	0	0	21	4	327 330 331 418	1		8809125064551
 Foco Pennywort Drink	11	0.1	2.7	0	2.4	0	0	0	3	330	350		0016229901202
 Pillars Mango Greek Yogurt Drink	37	6.2	3.4	0	1.7	0.6	0	20	4	440 960	355	1	0859982007053
-Vinut Aloe Vera Drink Mango	46	0	11.2	0	10.8	0	0	25	4	160a 330 418	500	1	0810036563079
+Vinut Aloe Vera Drink Mango	46	0	11.2	0	10.8	0	0	25	4	160a 330 418	500	1	0810036563079	bottle:500
 Yoplait Strawberry Flavour Drinkable Yogurt	65	3	10.4	0.8	10.4		0.5	48	4		150		3329770087552
 Alpro Soya Light Drink	22	2	1.2	1.2	0	1.2	0.2	43	4	340 418	100	1	5411188097327
 Golden Circle Golden Rash Fruit Drink	42	0.1	9.5	0	9.3		0	0	4	330		1	9310179007191
@@ -569,75 +569,75 @@ Soylent Meal replacement drink	97	4.8	8.9	5.8	0.2	3	0.6	72	4	322 340 418 579 955
 Dennree Mandel Drink	21	0.7	1.2	1.4	0.5	0.2	0.2	47	4	322		1	4021851146521
 Ocean Spray Diet cranberry juice drink	3	0	0.7	0	0.3	0	0	9	4	129 297 330 331 440 950 955	295	1	0031200001917
 750ML Chocomel ONE AND ONLY CHOCOLATE MILK DRINK	69	3.4	10	1.6	10	0	1	53	4	407	250	1	5410438045910
-Alani Juicy Peach Flavored Energy Drink	2	0	0.8	0	0			50	4	202 211 331 414 950 955 968	248	1	0810030517443
+Alani Juicy Peach Flavored Energy Drink	2	0	0.8	0	0			50	4	202 211 331 414 950 955 968	248	1	0810030517443	can:248
 Freeway Carbonated no added sugar orange flavour soft drink with sweetener	2	0	0.5	0	0.5	0		0	4	296 330 410 950 951	330	1	4056489864363
 Aloha Protein Drink	55	5.5	3.3	1.8	1.5	0.9	1.1	88	4	322 332 418	330	1	0842096112539
-Diet Coke Soft Drink	0	0	0	0				11	4	150a 212 330 338 951	355	1	0049000028911
+Diet Coke Soft Drink	0	0	0	0				11	4	150a 212 330 338 951	355	1	0049000028911	can:354.9
 Essentia Water Essentia enhanced drinking water	0	0	0	0	0	0	0	2	1	340 500	591	1	0657227001206
 Foco Mango And Passion Fruit Juice Drink	48	0	12	0	12	0	0	0	4	330	350		0016229909055
-Foco Thai Tea Drink	57	2.3	9.7	1	9.7	0	0.7	9	4	110	350	1	0016229004491
+Foco Thai Tea Drink	57	2.3	9.7	1	9.7	0	0.7	9	4	110	350	1	0016229004491	canette:350
 GNC Pro Performance 100% Whey Vanilla Cream Protein Drink Mix	390	81.2	6.5	3.2	3.2	0	1.6	487	4	322 412 415 466 955	31		0048107252779
-Gatorade Low sugar glacier cherry drink	7	0	1.4	0	1.4	0	0	45	4	330 331 340 960	355	1	0052000067835
+Gatorade Low sugar glacier cherry drink	7	0	1.4	0	1.4	0	0	45	4	330 331 340 960	355	1	0052000067835	bottle:355
 Ghost Energy Drink - OG	10	0	2	0	0	0	0	35	4	202 211 330 334 955	454		0810169603703
 Gorgie Energy Drink	1	0	0.3	0	0	0	0	0	4	330 960		1	0840344600104
 Great Value Lemonade drink mix	28	0	7.2	0	6.7	0	0		3	330			0078742002286
 Hawaiian Punch Polar blast juice drink	25	0	6.2	0	6.2		0	44	4	133 202 330 414 440 445 452 955	240	1	0014800646948
-Huel Black Edition Ready-to-drink Strawberry Banana	80	7	5.8	3.4	1	1.2	1.2	66	4	412 960	500	1	5060925292329
+Huel Black Edition Ready-to-drink Strawberry Banana	80	7	5.8	3.4	1	1.2	1.2	66	4	412 960	500	1	5060925292329	bottle:500
 Minute Maid zero sugar Pineapple Flavored Fruit Drink	2	0	0.4	0	0	0	0	6	4	330 950 951	240	1	0025000134579
 Nescafé Milk Coffee Drink	41	1.7	6	1.1	4.6		0.7	72	4	322 332 466 500	240	1	9556001331175
-Nesquik Ready to drink low fat chocolate milk	59	3.4	10.2	1.1	9.3	0.4	0.6	57	4	170 407 466	240	1	0028000616502
+Nesquik Ready to drink low fat chocolate milk	59	3.4	10.2	1.1	9.3	0.4	0.6	57	4	170 407 466	240	1	0028000616502	pt:480
 Ocean Spray Cranberries Cran x Cherry, Cranberry Cherry Flavored Juice Drink	42	0	10.8	0	10		0	3	4	297 330 440	240	1	0031200330277
 Preform Blueberry Pomegranate Hydration Drink 28	4	0	0.6	0	0.3	0	0	0	4	296 340 950 955	355	1	0810038690643
 Red Bull Iced Vanilla Berry Energy Drink	31	0	7.9	0	7.3	0	0	25	4	330 331	355	1	0611269001860
 Simple Truth Fruit and Veggie flavored drink	15	0	3.5	0	3	0	0	0	4		200	1	0011110110572
 Starbucks Coffee & Protein Drink	140	20	12	2	2	7	1.5	70				1	0098100101642
-Summit Gridlock Energy Drink	47	0	11.8	0	11.2	0		80	4	330 331	473	1	4061461213169
+Summit Gridlock Energy Drink	47	0	11.8	0	11.2	0		80	4	330 331	473	1	4061461213169	can:473
 Tesco Semi Skimmed Dairy Drink	41	3.2	3.3	1.7	3.3	0.5	1	39	1		200		5057545917152
 Valio Barista Oat Drink	58	1.2	6.6	3	3.5	0	0.3	40	3	340		1	6408432000157
 Yo Gusto Fat Free Mango Drinkable Yogurt	51	3.4	8.9	0	8	0	0	53	4	100		1	0856648000533
 3D Energy Energy drink	3	0	1.3	0	0		0	52	4	129 202 211 330 331 414 950 955 968		1	0850003560014
-Activia Probiotic Yogurt Drink Strawberry	77	3.4	12.1	1.7	10.6	1	1	34	4	414	207	1	0036632035752
+Activia Probiotic Yogurt Drink Strawberry	77	3.4	12.1	1.7	10.6	1	1	34	4	414	207	1	0036632035752	bottle:207
 Celsius Sparkling Lemon Lime energy drink	4	0	0	0	0	0	0	0	4	1450 330	355	1	6430056284460
-Great Value Orange Blast Drink Enhancer	0	0	0	0	0		0	1250	4	110 202 211 330 331 414 444 955	2	1	0078742334196
+Great Value Orange Blast Drink Enhancer	0	0	0	0	0		0	1250	4	110 202 211 330 331 414 444 955	2	1	0078742334196	tsp:4
 Honest Super Fruit Punch Organic Juice Drinks	20	0	4.5	0	4.5	0.2	0	8	4			1	0657622111753
 Interbrand S.A.L X-tra, mango drink	65	0.3	16	0	14	0	0	30	4	330 440 460	100	1	0788930203158
 Lemon y raspberry juice drink don simon	18	0.1	4.3	0	0	0	0	40	4	133		1	8410261642413
 Ocean Spray Cranberry Lime Juice Drink	42	0	11.7	0	10.4		0	23	4	331	251		0031200200433
 Ocean Spray White Cranberry Flavord Juice Drink	42	0	10.8	0	10.4	0	0	17	4	330 331	240		0031200281272
 Prime Tropical Punch Energy Drink	3	0	0.8	0	0		0				355	1	0850040427240
-Activia Peach Probiotic Drink	82	2.9	13.5	1.4	12.6	0	1	36	4	202 330 331 406	207	1	0036632036032
-Hills Bros Safe style drink mix cappuccino	407	7.4	70.4	13	59.3	0	11.1	463	4	160b 322 340 466 471 481 554	27		0018400312517
+Activia Peach Probiotic Drink	82	2.9	13.5	1.4	12.6	0	1	36	4	202 330 331 406	207	1	0036632036032	bottle:207
+Hills Bros Safe style drink mix cappuccino	407	7.4	70.4	13	59.3	0	11.1	463	4	160b 322 340 466 471 481 554	27		0018400312517	tbsp:9
 Nestle granulated hot chocolate drink mix	400	5	85	5	75	5	2.5	0	4	322 341	20		0028000299781
 4c Drink Mix	375	0	100	0	93.8		0	64	4	102 171 330 331 450 950	16		0041387551051
 Great Value Hydrate strawberry Drink Mix	312	0	81.2	0	68.8	0	0	3125	4	330 960	16		0194346109128
 Red Bull The Maçã Edition Sugarfree Energy Drink	2	0	0	0	0	0	0	57	4	331 955	250	1	9002490290450
 Crystal Light Iced Tea Drink Mix, Raspberry	1	0	0.3	0	0			1	4	102 129 133 296 330 331 950 951	355	1	0043000950791
-Liquid I.v Energy Drink Mix	281	0	62.5	0	62.5			3125	4	330 340 960	16		0850021474713
+Liquid I.v Energy Drink Mix	281	0	62.5	0	62.5			3125	4	330 340 960	16		0850021474713	stick:16
 Liquid I.v Hydration Multiplier Electrolyte Drink Mix Golden Cherry	312	0	81.2	0	0	0	0	3062					0850021474973
-Lotte Chilsung Beverage Milkis original milk & yogurt flavor carbonated drink	52	0	12.4	0	12.4	0	0	4	4	290 330	250	1	0809939073549
+Lotte Chilsung Beverage Milkis original milk & yogurt flavor carbonated drink	52	0	12.4	0	12.4	0	0	4	4	290 330	250	1	0809939073549	can:250
 Nuun Drink tab elctro	360	0	80	0	20		0	0	4	101 330 960	5		0811660020440
 Protein POP Clear protein drink	25	6.2	0.3	0	0	0	0	1	4	296 330			0690819776120
-Tresmontes Drink mix	367	0	83.3	0	83.3		0	400	4	102 171 330 331 414 950 951	6		0830108000103
-True Citrus True lemon peach lemonade drink mix	2	0	0.6	0	0.2	0	0	0	4	296 330 960	3		0810979001973
+Tresmontes Drink mix	367	0	83.3	0	83.3		0	400	4	102 171 330 331 414 950 951	6		0830108000103	tsp:6
+True Citrus True lemon peach lemonade drink mix	2	0	0.6	0	0.2	0	0	0	4	296 330 960	3		0810979001973	packet:3
 Two Good Smoothie Drinks - Peach	70	10	5	2	3	0	1	120	3	331	207	1	0036632039682
 Aldi Strawberry Protein Yogurt Drink	77	6.7	6.6	1.5	5.7	0	0.9	50	-		300		4061463051004
 Alpine Original spiced apple cider instant drink mix	381	0	95.2	0	95.2			143	4	150c 296 300 331	21		0041449002101
-Bare Bones Lemonade Elevated Drink Mix	294	29.4	52.9	0	17.6	29.4	0	647	4	330 960	17		0850005324843
-Carnation Strawberry Sensation Flavor Nutritional Powder Drink Mix	361	13.9	75	0	44.4	0	0	319	4	330 331 407	36		0050000504909
+Bare Bones Lemonade Elevated Drink Mix	294	29.4	52.9	0	17.6	29.4	0	647	4	330 960	17		0850005324843	packet:17
+Carnation Strawberry Sensation Flavor Nutritional Powder Drink Mix	361	13.9	75	0	44.4	0	0	319	4	330 331 407	36		0050000504909	packet:36
 Cido Cherry Juice Drink	50	0	12.1	0	12.1	0	0	0	-			1	4750042303947
 Coca-Cola Low Kilojoule Soft Drink	0	0	0.2	0	0	0	0	11	4	150 211 330 338 950 951	440	1	5449000664693
 Crystal Light Grape Drink Mix	333	0	100	0	0		0	0	4	129 133 330 951	2		0043000041918
-Dannon Light & Fit, Nonfat Yogurt Drink, Mixed Berry	39	4.8	5.8	0	3.4	2.4	0	51	4	1200 129 133 202 296 331 950 955	207	1	0036632038371
+Dannon Light & Fit, Nonfat Yogurt Drink, Mixed Berry	39	4.8	5.8	0	3.4	2.4	0	51	4	1200 129 133 202 296 331 950 955	207	1	0036632038371	bottle:207
 DripDrop Electrolyte Drink Mix	350	0	90	0	70	0	0	0	4	100 330 331 955	10		0850042830703
-Faraon Original Aloe Vera Drink	50	0	12.2	0	10.8	0	0	12	4	327 330 331 418	240	1	0074734690356
+Faraon Original Aloe Vera Drink	50	0	12.2	0	10.8	0	0	12	4	327 330 331 418	240	1	0074734690356	cup:240
 Fruit Of The Earth Natural Aloe Vera Drink	0	0	0	0	0		0	17		211 330	240	1	0071661001286
 Happy Belly Amazon Purified Drinking Water	0	0	0.9	0	0	0	0	0	1				0842379151606
 IBERIA aloe Aloe Vera Drink	35	0	8.8	0	8.8	0	0	10	4	327 330 331	250	1	0075669115549
 Kool-Aid Drink	42	0	10.6	0	10.3	0	0	8	4	129 211 330 385 414 445	355		0043000060087
 LaLa Drinkable yogurt smoothie with probiotics of	63	2.4	11.6	0.7	8.7	1		41	4	202 330 440 960	207	1	0819393020478
-Liquid I.v. Hydration Multiplier Electrolyte Drink Mix Arctic	312	0	81.2	0	68.8			3125	4	330 340 960	16		0810125972362
-Myprotein IMPACT Whey Isolate Drink Mix Unflavored	379	86.2	3.4	0				138	4	322	29		5055534323779
-Nestle HealthScience Boost Nutritional Drink	224	9.3	21.9	11	5.5	0	0.8	122	4	322 330 407	237	1	0043900344706
+Liquid I.v. Hydration Multiplier Electrolyte Drink Mix Arctic	312	0	81.2	0	68.8			3125	4	330 340 960	16		0810125972362	stick:16
+Myprotein IMPACT Whey Isolate Drink Mix Unflavored	379	86.2	3.4	0				138	4	322	29		5055534323779	scoop:29
+Nestle HealthScience Boost Nutritional Drink	224	9.3	21.9	11	5.5	0	0.8	122	4	322 330 407	237	1	0043900344706	carton:237
 Oca Organic Guava Passion Fruit Plant-Based Energy Drink	17	0	4.2	0	2.5	0	0		4	330 414			0024474007853
 Ocean Spray Cran-Mango, Cranberry Mango Juice Drink From Concentrate	46	0	12	0	11.3		0	4	4	297 330 414 445	295	1	0031200025319
 Ocean Spray Cranberry Juice Drink	21	0	4.6	0	4.6		0	17	4	331 440 950 955	240	1	0031200342430
@@ -646,8 +646,8 @@ Parlé Agro Bailey packaged drinking water	0	0	0	0	0	0	0	2	3	500			8902579205010
 Philicon-97 Mango Nectar Drink	50	0.4	11.2	0	10.4	0.8	0	0	4	330 440	240	1	3800014284086
 Pillars Drinkable Greek Yogurt Vanilla Naturally Flavored	28	5.6	2.3	0	1.4	0.8		20	4	440	355	1	0859982007015
 Plenish Enriched Oat Drink	39	0.7	7.6	0.7	2.6	0.7	0.1	44	4		100	1	5060362074250
-RYSE cosmic brownie Cosmic Brownies Protein Drink Mix	404	67.4	13.5	8.1	5.4	5.4	5.4	863			37		0810137320526
-Redcon1 MRE Lite Protein Powder Drink Mix	435	76.5	8.8	4.4	0	0	0	588	4	322 341 466 500 950 955	34		0810044574845
+RYSE cosmic brownie Cosmic Brownies Protein Drink Mix	404	67.4	13.5	8.1	5.4	5.4	5.4	863			37		0810137320526	scoop:37.1
+Redcon1 MRE Lite Protein Powder Drink Mix	435	76.5	8.8	4.4	0	0	0	588	4	322 341 466 500 950 955	34		0810044574845	scoop:34
 Skratch Labs Hydration Sport Drink Mix, Pineapple	364	0	90.9	0	86.4	0	0	1727	4	330 331			0858690007713
 Snapple Apple juice drink from concentrate	42	0	10	0	10		0	2	4	330	240	1	0076183643877
 Snapple Mango madness juice drink	42	0	9.6	0	9.6		0	2	4	160a 330	240	1	0076183000496
@@ -655,15 +655,15 @@ Starbucks Pink Drink - Strawberry Acai	38	0	7.6	0.6	7.2	0.4	0.4	4	4	330 418 440	
 Sunny Delight Beverages Citrus punch drink, orange strawberry, orange strawberry	25	0	6.2	0	5.8			56	4	110 129 296 330 452 466 955	240	1	0050200553103
 Toucan Coconut Milk Drink	33	0.4	2	2.5	1.4		1.6	45	-		490	1	0850016330048
 Tropicana Trop straw peach Paradise drink	38	0	8.8	0	7.9		0	8	4	296 330	240	1	0048500202739
-Vitamin Well hydrate Drink	17	0	4.2	0	4.2	0	0	12	4	160d 330 440 502	500	1	7350042719402
-Yein Aloe vera drink	37	0	9.2	0	8.9	0.3	0	8	4	160a 327 331 418	240	1	0851802004105
+Vitamin Well hydrate Drink	17	0	4.2	0	4.2	0	0	12	4	160d 330 440 502	500	1	7350042719402	bottle:500
+Yein Aloe vera drink	37	0	9.2	0	8.9	0.3	0	8	4	160a 327 331 418	240	1	0851802004105	cup:240
 El Mexicano Sabrico yogurt drink	94	3.4	14	2.9	13	0	1.9	34	4	129 133 160b 202 211 330 407 410	207	1	0042743125510
-Elaborado Por Drink Mix	367	0	83.3	0	83.3		0	83	4	171 950 951	6		0830108000141
-Mas+ By Messi Orange D’Or Drink	2	0	0.2	0	0.2	0		14	4	327 330 331	500	1	0810161620012
-Mead Johnson Drink Mix	400	4	92	0	84	4	0	20	4	322 341 530	25		0300878446246
+Elaborado Por Drink Mix	367	0	83.3	0	83.3		0	83	4	171 950 951	6		0830108000141	tsp:6
+Mas+ By Messi Orange D’Or Drink	2	0	0.2	0	0.2	0		14	4	327 330 331	500	1	0810161620012	bottle:500
+Mead Johnson Drink Mix	400	4	92	0	84	4	0	20	4	322 341 530	25		0300878446246	tbsp:12.5
 Meijer Purified drinking water	0	0	0	0	0	0	0	0	1				0713733532976
 Ocean Spray Juice Drink	42	0	11.2	0	10.8		0	2	4	297 330 414 445	240	1	0031200023636
-True Citrus Naturally Flavored Drink Mix, Lime	333	0	100	0	33.3		0	0	4	296 330 960	3		0810979002635
+True Citrus Naturally Flavored Drink Mix, Lime	333	0	100	0	33.3		0	0	4	296 330 960	3		0810979002635	pocket:3
 Wide awake coffee Vanilla Coffee Drink	72	2.2	13.3	1.1	10.9	0.7	0.6	40	4	440 466 501	405	1	0011225019678
 Liquid Management Partners Energy Drink	49	0	11.4	0	11.4			77	4	102 129 202 211 330 331	246	1	0858159001597
 Original Enriched Organic Rice Dream Rice Drink Unsweetened	25	0	4.2	1	0			46	4	341 407 415	240		0084253222112
@@ -672,10 +672,10 @@ Barissimo Cappuccino Drink Mix French Vanilla	467	0	66.7	16.7	40		16.7	1600	-		1
 Dole Strawberry pineapple drink mix	0	0	0	0	0	0	0	10	-				0859801007691
 El Viajero Bio Salud! Probiotic Drink	56	1.6	11.3	0	11.3	0	0		4	202			0072820171352
 Harmless Harvest Plain Coconut Yogurt Drink	29	0.4	4.6	1.2	2.5		1						0850003023229
-Kroger Peach Yogurt Drink	68	11.1	3.9	1	2.4	0	0.5	60	4	330 440 950 955	207	1	0011110162779
-Nutramelt Energy Nutrition Drink Vanilla	102	4.6	14.8	2.8	13.2	0	0.3	71	4	322 343 407	325	1	0889497642012
-Peach tea sugar free low calorie drink mix, peach tea	357	0	71.4	0	0		0	0	4	102 129 150c 330 414 552 950 951	1		0070038605904
-Protein2o Protein Hydration Drink	16	3	1	0	0	0	0	44	4	133 338 955	500	1	0858379004330
+Kroger Peach Yogurt Drink	68	11.1	3.9	1	2.4	0	0.5	60	4	330 440 950 955	207	1	0011110162779	bottle:207
+Nutramelt Energy Nutrition Drink Vanilla	102	4.6	14.8	2.8	13.2	0	0.3	71	4	322 343 407	325	1	0889497642012	can:325
+Peach tea sugar free low calorie drink mix, peach tea	357	0	71.4	0	0		0	0	4	102 129 150c 330 414 552 950 951	1		0070038605904	packet:7
+Protein2o Protein Hydration Drink	16	3	1	0	0	0	0	44	4	133 338 955	500	1	0858379004330	bottle:500
 Allen's Strawberry Banana Drink	35	0.1	9	0				10	4	129 330 331	200	1	0056412700120
 Biotiful gut health Kefir drink	64	3.3	6.8	2.6	4.9		1.8	0	-		250	1	5060337222044
 Blueberry Pomegranate Sugar Free Energy Drink	0	0	0.6	0	0		0	0	4	202 212 330 955			0025713921701
@@ -684,16 +684,16 @@ BodyArmor Fit Sparkling Sports Drink	1	0	0	0	0			39	4	202 211 330	355	1	08101138
 Bursts grape readytodrink soft drink	10	0	2.5	0	2.5		0		4	129 133 202 211 330 331 385 955			0043000953709
 Calpis Soft drink	28	0.2	6.8	0	6		0	18		270 330	240	1	0075545006183
 Chobani Pina Colada Greek Yogurt Drink	68	4.8	7.7	1.9	6.8	0.5	1.2	41	-				0818290011749
-Energy Nutrition Drink	101	4.5	14.6	2.8	13.8	0	0.3	70	4	127 322 343 407 511	355	1	0889497632129
+Energy Nutrition Drink	101	4.5	14.6	2.8	13.8	0	0.3	70	4	127 322 343 407 511	355	1	0889497632129	can:355
 Great Value Tropical Drink Enhancer, Pineapple, Mango	0	0	0	0	0		0	1000	4	102 110 202 211 330 331 414 445 950 955	2	1	0078742047096
-Kool-Aid Kool aid jammers drink	13	0	3.1	0	2.8			8	4	133 330 385 955	354	1	0043000028223
+Kool-Aid Kool aid jammers drink	13	0	3.1	0	2.8			8	4	133 330 385 955	354	1	0043000028223	pouche:177
 Kroger Greek Yogurt Drink Strawberry Banana	68	4.8	8.2	1	7.7	0	0.5	53	4		207	1	0011110142443
-Liquid Death Sparkling Energy Better-For-You Energy Drink	1	0	0	0	0			0	4	329 330	355	1	0840442200978
+Liquid Death Sparkling Energy Better-For-You Energy Drink	1	0	0	0	0			0	4	329 330	355	1	0840442200978	can:355
 Liquid I.v Electrolyte Drink Mix Piña Colada	281	0	75	0	68.8	0	0	3188	-				0850021474393
 Minute Maid Orange juice drinks	47	0.7	11.2	0	10.2			7	-		295	1	0025000056857
 No Added Sugar 0% Fat Original Yogurt Drink 8 x (800g)	27	2.7	3	0.1	3		0	40	-				5099417010646
 Ocean Spray GRAN x GRAPE Cranberry Grape Juice Drink	46	0	12.3	0	11.3		0						0031200015525
-Pocari Sweat Hydration Drink	24	0	6.2	0	5.8			50	-		500	1	0860004950905
+Pocari Sweat Hydration Drink	24	0	6.2	0	5.8			50	-		500	1	0860004950905	bottle:500
 Rani Orange Fruit Drink	54	0.1	13.6	0	13.2	0.3		10	-		235	1	9504000291129
 Red Bull Energy drink sugar free	0	0	0.8	0	0		0	42	-				0611269122114
 Skratch Labs Raspberry limeade hydration sport drink mix with caffeine	364	0	90.9	0	81.8	0	0	1820	-		22		0856231005808
@@ -701,20 +701,20 @@ Skratch Sport Hydration Drink Mix	364	0	90.9	0	81.8			1820	4	330 331	22		0858690
 Two Good Smoothie Drinks - Mixed Berry	34	4.8	2.4	1	1.4	0.5	0.5	48	4	331 440			0036632039675
 Uptime Energy Raspberry Lemon Energy Drink	1	0	0.1	0					4	202 212 330 955	355	1	0025713922302
 Vita Coco Coconut Juice Drink with pulp	20	0	5.1	0	4.3	0.4	0	26			488	1	0898999012698
-Bettergoods Organic Fruit Punch Juice Drink	40	0	10	0	9	0	0	0	4	330	200	1	0194346210893
+Bettergoods Organic Fruit Punch Juice Drink	40	0	10	0	9	0	0	0	4	330	200	1	0194346210893	box:200
 C4 Performance Energy Drink	1	0	0	0	0			8	4	211 296 330 950 955	473	1	0842595139310
 Farmers aloe vera drink	21	0	5.4	0	4.6			2	4	102 160a 327 330 331 418 955	240	1	0884394007698
 Harris teeter purified drinking water	0	0	0	0	0	0	0	0	1				0072036726575
-Hell Energy Drink Apple Pie Flavour	42	0.5	10	0	10		0	79	-		250	1	5999571052882
+Hell Energy Drink Apple Pie Flavour	42	0.5	10	0	10		0	79	-		250	1	5999571052882	can:250
 Mott’s Light Apple Juice Drink	21	0	5	0	5			12	4	296 955	240	1	0014800321005
 Paldo Pororo Juice Drink, Strawbery	60	0	15	0	15	0.2	0	12	4	327 331	160	1	0648436330676
 Publix Drinking Water	0	0	0	0	0	0	0	0	1				0041415224636
 Up aw cream soda soft drink	48	0	13	0	12.7		0	20	4	150c 211 330	355	1	0078000054163
 Beautiful everyday kefir drink Tropical Fruit	57	2.9	8.6	1.3	7.5		0.8	36	-		250	1	5060337222327
 Chocolate truffle protein drink, chocolate truffle	39	6.1	2.4	0.6	0.9	1.2	0	67	4	322 343 422 452	330	1	0853650004443
-Green tea + c effervescent drink mix, citrus ginger	200	0	40	0	0	0		3800		296 330 500	5		0810232020208
+Green tea + c effervescent drink mix, citrus ginger	200	0	40	0	0	0		3800		296 330 500	5		0810232020208	packet:5
 Bum Energy Watermelon Energy Drink	3	0	0.6	0	0	0	0	8	-		355	1	0810193920913
-Alani Lime Slush Energy Drink	3	0	0.6	0	0	0	0	51	-		355	1	0810175042176
+Alani Lime Slush Energy Drink	3	0	0.6	0	0	0	0	51	-		355	1	0810175042176	canette:355
 Almond Rice drink	43	0.5	7.3	1.5	4.6	0.5	0.1		-				5060482842661
 Arih Blush Berry Energy Drink	3	0	0.6	0				76	-		355	1	0850080626092
 Aryan Yogurt drink	51	2.1	1.7	4.1	1.7	0	2.5	15	-		241		0796252301162
@@ -723,19 +723,19 @@ De Mi Pais Hibiscus Water Drink	45	0	11.2	0	10.8	0	0		-				0896211004278
 Drink Super Super Coffee Protein	42	7	2	0.8	0.3	1.1	0.7	39	-		355	1	0810083071312
 Gatorade Drink variety bottles	24	0	6.1	0	5.8		0	46	-				0052000207811
 Gentlease Toddler Nutritional Drink	500	13.9	52.8	27.8	16.7	2.8	11.1	194	-				0300875129036
-Gnc Protein Drink Mix Creamy Vanilla	377	62.8	20.1	3.8	5	0		377	-		40		0048107254940
+Gnc Protein Drink Mix Creamy Vanilla	377	62.8	20.1	3.8	5	0		377	-		40		0048107254940	scoop:39.8
 Great Value Energy Black Cherry Drink Enhancer	0	0	0	0	0		0	2000	-				0078742334202
 Green Valley Kefir probiotic drinkable yogurt	50	4.6	5.4	0.8	5		0.6	48	-		240	1	0081312720107
-Kool-Aid RYSE Energy Drink Cherry Limeade	11	2.3	0.6	0	0	0		3	-		355	1	0810137321769
-Members Mark Sport Drink	0	0	0	0	0			45	-		355	1	0193968901912
+Kool-Aid RYSE Energy Drink Cherry Limeade	11	2.3	0.6	0	0	0		3	-		355	1	0810137321769	can:355
+Members Mark Sport Drink	0	0	0	0	0			45	-		355	1	0193968901912	bottle:355
 Mountain Dew Soft drink can	27	0	7	0	7		0	15	-		375	1	9313820004334
-Nature's Nectar Fruit Punch Flavored Juice Drink	25	0	5.7	0	5.7	0	0	3	-		177	1	4061459625493
+Nature's Nectar Fruit Punch Flavored Juice Drink	25	0	5.7	0	5.7	0	0	3	-		177	1	4061459625493	pouch:177
 Optimum Nutrition Whey Protein Powder Drink Mix	394	72.7	9.1	6.1	3		3	485	-		33		0748927060676
-Prime HYDRATION DRINK Frostbite Fusion	4	0	1	0	0.4			6	-		500	1	0810116129515
-Prime Orange Cream Hydration Drink	3	0	0.6	0	0			2	-		500	1	0810116126972
+Prime HYDRATION DRINK Frostbite Fusion	4	0	1	0	0.4			6	-		500	1	0810116129515	bottle:500
+Prime Orange Cream Hydration Drink	3	0	0.6	0	0			2	-		500	1	0810116126972	bottle:500
 Protein Pop Mango Peach Clear Protein Drink	37	8.5	0.8	0	0	0		27	-		355	1	09321403
-Red Bull The Tropical Edition Energy Drink	46	0	11	0	11				-		100	1	90493348
-Skratch Labs Hydration Sport Drink Mix, Strawberry Lemonade	364	0	90.9	0	81.8	0	0	1818	-		22		0858690007706
+Red Bull The Tropical Edition Energy Drink	46	0	11	0	11				-		100	1	90493348	bottle:100
+Skratch Labs Hydration Sport Drink Mix, Strawberry Lemonade	364	0	90.9	0	81.8	0	0	1818	-		22		0858690007706	scoop:22
 Switch Vitac + Zinc Immune Support Drink	1	0	0	0				7	-		500	1	6009803982272
 Zico Electrolyte coconut water drink	26	0	6	0	5.6	0	0		-				0180127000432
 mentos Soft Drink Flavour Mix	407	0.7	97	4.4				48	-				6921211120803
@@ -743,13 +743,13 @@ Flying Power Energy Drink	33	0	7.5	0	7.5			10	-		250	1	4061461398651
 Palestine Drinks Palestine Cola	42	0.3	10.6	0	10.6			0	-		330	1	7350162190174
 Yendrink Soy Protein Drink Chocolate Flavor	63	10.7	2.7	1	2		0.7	103	-		300		8859622222046
 Black Bruin Energy Drink	43	0	10.1	0	10.1		0		-		500	1	8683789551127
-Barissumo Mocha Energy Coffee Drink	43	2.3	7.2	0.6	5.9	0.5	0.3	38	-		443	1	4061462556937
-Dole Light Pineapple Juice Drink	24	0	5.9	0	5.3	0	0	3	-		170		0038900009182
+Barissumo Mocha Energy Coffee Drink	43	2.3	7.2	0.6	5.9	0.5	0.3	38	-		443	1	4061462556937	can:443
+Dole Light Pineapple Juice Drink	24	0	5.9	0	5.3	0	0	3	-		170		0038900009182	can:170.1
 Hotel Chocolate Mint Drinking Chocolate	571	8.6	48.6	40	34.3	8.6	25.7	0	-		35		5055365693294
 Maeil Ube Banana Flavored Milk Drink	73	1.8	11.4	2.3	8.2	0.5	1.4	20	-		220	1	0176544106468
 Plenish Oat Drink - Clean Protein	40	4	3.8	1	0	0.5	0.2	28	-		100	1	5060362075677
-Skatch LABS recovery SPORT DRINK MIX	400	16	70	7	66		4	540	-		50		0858690007225
-XS Dragon Fruit Energy Drink	17	0.6	3.4	0	3.1			3	-		355		0859710000738
+Skatch LABS recovery SPORT DRINK MIX	400	16	70	7	66		4	540	-		50		0858690007225	scoop:25
+XS Dragon Fruit Energy Drink	17	0.6	3.4	0	3.1			3	-		355		0859710000738	can:355
 Melon mania energy drink	2	0	0.6	0	0		0	42	-				0815154021647
 85 Dark Drinking Chocolate	600	11.4	34.3	48.6	14.3	11.4	31.4	0	-				5055365669800
 Drink & Play Apple Juice	8	0	2	0	1.7	0	0	0	-				0856590005068
@@ -761,15 +761,15 @@ Qmin-C Curcumin Lemon Juice Drink	27	0	6.7	0	5.3		0	80	-				8859577501012
 Raze energy drink rainbow	0	0	0	0	0		0	100	-				0850030092601
 Sour Plum Drink	48	0	11.8	0	11.4	0.2	0		-				6921294337945
 Drink	50	0.5	9.6	1.3	3.5		0.2	0	-				4061462264870
-Up&Up Electrolyte Drink Mix	281	0	68.8	0	68.8			3190	-		16		0191907992601
+Up&Up Electrolyte Drink Mix	281	0	68.8	0	68.8			3190	-		16		0191907992601	stick:16
 MOMA Organic Barista Oat Drink	57	0.8	8.4	2.2	3.9	0.5	0.2	44	3	501			5060146373500
 Fuel10k High Protein Chocolate Breakfast Milk Drink imp	51	4.6	5.5	1	4.7	1	0.2	39	4	331 339 452 466 955	330		5060201621836
 Jamed James White Drinks Organic Carrot Juice	31	1	7	0	7	0	0	0	1			1	5020934000278
 Millbona Light Macchiato Chilled Coffee Drink	34	3.1	4.2	0.5	4.1	0.2	0.3	59	4	407 955	100	1	4056489815563
 Mogu Mogu Mango Flavoured Drink With Nata De Coco	53	0	14	0	12	0	0	40	4	102 110 211 327 330 418	320	1	8850389103166
-Cawston Press Rhubarb Sparkling Juice Drink	18	0.1	4.1	0.1	3.9			0	4		250	1	5060054132640
+Cawston Press Rhubarb Sparkling Juice Drink	18	0.1	4.1	0.1	3.9			0	4		250	1	5060054132640	can:250
 Alpro Growing Up Soya Drink 1-3 Years U.H.T. 4 x (1L)	65	2.5	8.6	2.1	2.5	0.4	0.3	16	4	322 340 418		1	5411188091660
-Celsius Sparkling Strawberry Watermelon Flavour Energy Drink	3	0	0	0	0	0		0	4	950 955	355	1	6430056289939
+Celsius Sparkling Strawberry Watermelon Flavour Energy Drink	3	0	0	0	0	0		0	4	950 955	355	1	6430056289939	can:355
 Flahavan's Organic Oat Drink	53	0.7	8.7	1.7	5.4	1.2	0.3	32	3		100	1	5099801006439
 Cadbury Drinking Hot Chocolate	400	6.2	76	5.8	72.5	9.1	4.2	292	4				5034660021643
 Marks & Spencers Sparkling Apple Drink	30	0.1	7.6	0.1	7.6	0.5	0.1	4	4	296 330			5059572003457
@@ -787,9 +787,9 @@ Co op Unsweetened Soya Drink 1 Litre	32	3	0.5	1.9	0.5	0.8	0.3	35	4	418	250	1	500
 Lidl Soya Drink no added sugars plant-based	33	3	1.4	1.7	0.5	0.2	0.2	8	4	418	100	1	4056489695363
 Rude health Soya Drink Organic	42	3	4	1.4	2	0.7	0.2	40	3				5060120285157
 Sainsbury's Almond Drink	18	0.6	0.5	1.4	0.5	0.5	0.1	40	4	322 340 410 418	250	1	5063334012861
-Starbucks Protein Drink	51	6.2	4.2	1	3.9		0.6	67	4	331 407 418	330	1	5711953184864
+Starbucks Protein Drink	51	6.2	4.2	1	3.9		0.6	67	4	331 407 418	330	1	5711953184864	bottle:330
 Asda Creamy & Nutty Almond Unsweetened Drink	18	0.8	0.5	1.5	0.5	0.5	0.8	60	4	322 418	200	1	5054781337515
-Rubicon Sparkling Orange and Mango Flavoured Spring Water Drink with Fruit	3	0	0.5	0	0.5			40	4	160	100	1	5000382102168
+Rubicon Sparkling Orange and Mango Flavoured Spring Water Drink with Fruit	3	0	0.5	0	0.5			40	4	160	100	1	5000382102168	bottle:500
 Fruit Shoot Apple & Blackcurrant Juice Drink	5	0	0.8	0	0.8	0	0	12	4	300 330 331 950		1	50412716
 PRIME Original Flavour Energy Drink	2	0	1	0	0	0	0	20	4	202 211 414 445 950 968	330	1	0810116123186
 Plenish Barista Organic Almond Drink	32	1.2	1.7	2.1	1.3	0.7	0.3	47	4		100		5060362072133
@@ -815,47 +815,47 @@ Avalanche Divine Drinking Chocolate	366	4.7	79.3	2	63.3	5.9	1.3	267	4	501	15		94
 V Energy Drink	45	0	10.7	0	10.6	0	0	41	4	330 331	250		94150957
 Monster energy Taurine Ginseng Energy Drink	47	0	12	0	11			76	4	163 200 210 330 331 955		1	5060896623122
 Lando Norris Monster Energy Drink	2	0	0.7	0	0			56	4	202 211 330 331 955 968	500	1	5056784906446
-J2o Soft Drink Sparkling Apple & Raspberry	19	0	4.1	0	4.1			24	4	163 202 300 330 331 440 955	275	1	50412143
-Milbona Cholesterlow Drink	36	3.2	2.5	1.5	2.5	0	0.1	51	4	955	100		4056489644491
+J2o Soft Drink Sparkling Apple & Raspberry	19	0	4.1	0	4.1			24	4	163 202 300 330 331 440 955	275	1	50412143	bottle:275
+Milbona Cholesterlow Drink	36	3.2	2.5	1.5	2.5	0	0.1	51	4	955	100		4056489644491	bottle:100
 Mogu Mogu Grape Flavored Drink with Nata de Coco	55	0	14.1	0	14.1		0	12	4	129 211 327 330 418	320	1	8850389101391
 Benecol Blueberry yogurt drink	44	3.4	3.4	1.3	3.4	1.3	0.9	37	4	440 955	68		5055940100391
 Well done Oat drink	53	0.4	9.3	1.4	7.7	0.8	0.3	40	3				2098765750078
 Ikea Oat drink	49	0.7	7.5	1.6	4.4		0.2	40	3	341			7330971309417
 Cadbury High Lights Milk Choc Drink	190	16.4	35.5	9.1	24.5	29.1	6.4	855	4	407 442 471 501 950 955	11		7622202023804
-Fuel breakfast drink strawberry imp	56	4.6	5.7	1.4	4.8	1	0.3	39	-		330	1	5060201621843
+Fuel breakfast drink strawberry imp	56	4.6	5.7	1.4	4.8	1	0.3	39	-		330	1	5060201621843	bottle:330
 M&S FOOD good gut Honey & Ginger Kefir Drink	70	2.7	9.3	2	7	2	1.3	80	4		250		29493807
 Oatley Matcha latte oat drink	68	1.1	7.8	2.8	4.5	1	0.3	59	4	418	100	1	7394376623523
-Sainsbury’s Coconut Drink	24	0.5	2.6	1.2	1.7	0.6	1.2	0	4	412 415 418	100		5063334010799
+Sainsbury’s Coconut Drink	24	0.5	2.6	1.2	1.7	0.6	1.2	0	4	412 415 418	100		5063334010799	ml per:1
 Tesco Coconut drink	19	0.5	2.6	0.8	2.4		0.7		4	412 415 418 473	250	1	5057753927523
 The Juice Company (Aldi) Apple And Elderflower Juice Drink	15	0	3.2	0.1	2.9	0	0	0	4	296 955	150	1	4061461384180
 Biotiful Kefir Protein Drink Strawberry	59	6.1	8.8	0.1	7.1		0.1	14	4	440	330	1	5060337222907
 Ehrmann High Protein Chocolate Flavour Drink	60	10.6	4.2	0.1			0.1		-		330	1	4002971341904
-Milbona High Protein Strawberry Drink	66	10.6	5.4	0.2	5.1		0.1	47	4	120 955	331		4056489862024
+Milbona High Protein Strawberry Drink	66	10.6	5.4	0.2	5.1		0.1	47	4	120 955	331		4056489862024	bottle:331
 The juice Cranberry juice drink light	6	0.1	0.9	0	0.9	0	0	0	-				4088600113654
 Vittoria Original Chocochino Drinking Chocolate	380	8.5	76.9	2	76	5.2	1.3	256	4		21		9310631001941
-High Protein Salted Caramel Drink Lidl protein shake	65	10.6	5.1	0.2	4.9	0.2	0.1	0	-		330	1	4335619038806
+High Protein Salted Caramel Drink Lidl protein shake	65	10.6	5.1	0.2	4.9	0.2	0.1	0	-		330	1	4335619038806	bottle:330
 Marks & Spencer Kefir strawbery drink with live cultures	61	3.2	5.7	2.8	4.9	0.2	1.9	32	-		250	1	29036738
 Skyr drinking yogurt Strawberry & Kiwi	80	6.5	10	1.5	10		1.1	32	4				5901939103266
 Yoplait Petits Filous Apple and Raspbery drink	44	2.9	4.8	1.4	4.3		0.9	44	-				3329770079502
 Marks & Spencers Lemon & Lime Drink	1	0	0.1	0	0	0.1	0	20	1		500	1	5059572001064
-Freeway Lemon flavoured soft drink	2	0	0	0	0	0	0	8	1		330	1	4335619249486
-Marks & Spencer Mango & Passion Fruit Kefir Drink	68	2.6	8.6	2.1	7.7	2	1.3	31	-		250	1	29493487
-Red Bull The Red Edition Watermelon Blast Energy Drink	45	0	11.3	0	10.7	0	0	35	4	331	355		0611269332827
+Freeway Lemon flavoured soft drink	2	0	0	0	0	0	0	8	1		330	1	4335619249486	can:330
+Marks & Spencer Mango & Passion Fruit Kefir Drink	68	2.6	8.6	2.1	7.7	2	1.3	31	-		250	1	29493487	half bottle:250
+Red Bull The Red Edition Watermelon Blast Energy Drink	45	0	11.3	0	10.7	0	0	35	4	331	355		0611269332827	can:354.9
 Vitasoy Internartional Holdings Soy Drink	55	2.9	6.9	1.7	6.4	0	0.4	24	3		250	1	4891028707585
 Bio Tiful Dairy Kefir cultured milk drink	59	3.5	4.8	2.9	2.8		2.1		1		250	1	5060337220408
 Welch's 10 Fl Oz Juice Drink - Strawberry Kiwi	47	0	9.8	0	9.2	0	0	10	4	129 300 330 331 414 440 445 955	295	1	0041800323005
-Koawach weiße schoko drink Pulver	404	3.2	89	3.8	53		1.5	144	4		6		4260407953804
+Koawach weiße schoko drink Pulver	404	3.2	89	3.8	53		1.5	144	4		6		4260407953804	tsp:3
 Morrisons Sweetened soya drink	42	3.3	2.7	1.9	2.6	0.3	0.3	52	4	418	250	1	5010251931584
 The Drinks Bakery Parmesan, Toasted Pine Nuts & Basil	450	13.8	30.3	31.1	0.9	1.1	17.6	560	4	160a			5060655530692
 Carolina Beverage Cheerwine Soft Drink	150	0	42	0	42	0	0	25	4	129 150c 211 330 338	355	1	0070925000591
 Foco, aloe vera drink with honey	44	0	11	0	11	0	0	12	3	330	1		0016229006747
-Huel Chocolate Nutritional Drink Mix	400	43	18	19	5		3.1		4	160d 161b 412 414 415 955 960	100		5060495112058
-Kirkland Orange Sport Drink	25	0	6.4	0	5.9			42	4	110 330 331 340 414 445	591	1	0096619120444
+Huel Chocolate Nutritional Drink Mix	400	43	18	19	5		3.1		4	160d 161b 412 414 415 955 960	100		5060495112058	scoop:50
+Kirkland Orange Sport Drink	25	0	6.4	0	5.9			42	4	110 330 331 340 414 445	591	1	0096619120444	m:1
 Ocean Spray Flavored Cranberry Juice Drink	33	0	8.8	0	8.3		0	4	4	297 330 414 445	240	1	0031200026705
 Okf, Coco Coconut Drink, Coconut	21	0	5.3	0	4.7			1	4	327 330 331 418	355	1	0884394000552
 Venom Fruit Punch Flavored Energy Drink, Lemon	49	0	12.1	0	11.2	0	0	66	4	129 202 211 330 331 955	473	1	0078000023756
 Vitasoy Mango juice drink	48	0	12	0	12		0	36	3	330 331	250	1	4891028665700
-Mixxed Up Classic energy drink	44	0	10	0	9.6	0.1	0	92	4	150a 330 331	250	1	20072353
+Mixxed Up Classic energy drink	44	0	10	0	9.6	0.1	0	92	4	150a 330 331	250	1	20072353	can:250
 Okf Aloe Vera King, Natural Aloe Vera Drink, Pomegranate	40	0	9.8	0	8.8	0	0	1	4	150 327 330 418	240	1	0884394000378
 Philippe Brand Calamansi Juice Drink imp	56	0	14	0	14	0	0	0	3		250		0716221051591
 Foco, basil seed drink	60	0	14.9	0	12.6	0.3	0	9	3	330	350	1	0016229004507
@@ -863,31 +863,31 @@ Alpro Rice Drink	47	0.1	9.5	1	3.3	0	0.1	36	4	340 418		1	5411188112549
 BodyArmor Sports Drink Tropical Punch	25	0	6.1	0	6.1			6	4	330 340 414 445	473	1	0858176002171
 Dairyfine Light Hot Chocolate Drink	368	11.1	64.8	5.5	40.6	7.5	3.5	688	4	339 412 466 551 955	11		4088600291697
 Flahavan's Barista Oat Drink	57	0.7	8.7	2.1	3.4	1.2	0.3	24	3		100	1	5099801006415
-Flavita Dr Aloe flavour Drink	20	0	4.9	0	4.5	0	0	8	4	211 296 300 327 330 418 955	500	1	5060868951611
+Flavita Dr Aloe flavour Drink	20	0	4.9	0	4.5	0	0	8	4	211 296 300 327 330 418 955	500	1	5060868951611	bottle:500
 Member's mark Purified Drinking water	0	0	0	0	0	0	0	0	1		500	1	0078742233949
 Niagra Purified Drinking water	0	0	0	0	0	0	0	0	1		500	1	0027541001235
 Oat-ly Barista Organic Oat Drink	59	1	6.3	3.2	2.2	0.7	0.3	40	3	501	250	1	7394376623226
 Ramune Lychee flavored soft drink	35	0	8.5	0	8.5	0	0	0	4	330	200	1	0074601176532
 Tesco Drinking Chocolate	76	3.6	10.6	2	9.5	0.5	1.3	40	4		218		5057545713457
-Vitalife Pineapple Mango Organic Sparkling Probiotic Drink	20	0.3	4.2	0	4.2	0	0	1	4		355	1	4099100262551
+Vitalife Pineapple Mango Organic Sparkling Probiotic Drink	20	0.3	4.2	0	4.2	0	0	1	4		355	1	4099100262551	can:355
 Alo awaken aloe vera juice drink	25	0	6.2	0	6.2	0	0	12	4	327 330	240	1	0811955011030
 Cofe Olieng Instant Drink (Black Coffee)	102	0	24.8	0	21.3	0.6	0	5	3	202		1	8850294001014
 Costa Tropical Drink	10	0	2.4	0	2.4		0	0	4	330 955		1	5900500037146
 Crystal Light Pink lemonade drink mix	5	0	0	0	0	0	0	0	4	129 322 330 950 951	2		0043000950197
-Dannon Danactive strawberry probiotic dairy drink	75	3.2	14	1.1	14	0	0.5	48	4	296 331 440 460	93	1	0036632025159
+Dannon Danactive strawberry probiotic dairy drink	75	3.2	14	1.1	14	0	0.5	48	4	296 331 440 460	93	1	0036632025159	bottle:93
 Emergen-C Tangerine Flavored Fizzy Drink Mix	372	0	85.1	0	74.5		0	691					0076314300556
 Morrisons Nourish Strawberry Yogurt Drinks	44	2.5	4.1	1.8	4.1	0.5	0.6	32	4	163 410 955			5010525100128
 Mountain Dew Amp energy boost original citrus energy drink	46	0	12.3	0	12.3	0	0	30	4	102 133 211 330 385 414 443 452	473		0012000016431
 Snapple Juice drink	42	0	10.2	0	9.9		0	2	4	330	473	1	0076183168509
 Snapple Orangeade juice drink from concentrate	42	0	9.6	0	9.6		0	2	4	160a 330 414	240	1	0076183001622
-Soylent Meal replacement drink - cacao	400	20	37	21	9	3	2	120	4	322 418 460 955	414	1	0858369006177
-Tropicana Snow Peach drinks	42	0	10.4	0				21			1000	1	6921294389371
+Soylent Meal replacement drink - cacao	400	20	37	21	9	3	2	120	4	322 418 460 955	414	1	0858369006177	bottle:414
+Tropicana Snow Peach drinks	42	0	10.4	0				21			1000	1	6921294389371	bottle:1000
 Vitasoy Black Soy Drink	56	2.4	8	1.6	7.6	0.4	0.4	39	4	322 340 401 412 471	250	1	0061954004452
 Brisk Pink Lemonade Juice Drink	19	0	4.6	0	4.6			27	4	129 202 212 330 385 414 452 950 955	240	1	0012000384196
 Mars High Protein Milk Drink	57	3.2	6.5	2	6.1	0	1.3	104	4	339 418 460 466 950 955	400	1	5060402902697
 Monster Energy iced tea energy drink	4	0	1.2	0	0.8		0	48	4	330 331 340 950 955	240	1	0070847010463
 T'Best Aloe Vera Drink	3	0	0.6	0	0	0	0	18	4	327 330 331 418 955	360	1	0884941001995
-Yachak Plant-Based Energy Tea Yerba Mate Energy Drink	150	0	36	0	34			0	4	330	454		0012000207907
+Yachak Plant-Based Energy Tea Yerba Mate Energy Drink	150	0	36	0	34			0	4	330	454		0012000207907	can:453.6
 H-E-B Purified drinking water	0	0	0	0	0	0	0	0	1		240	1	0041220038367
 Nestlé Squashums Strawberry Yoghurt Drinks	76	2.8	13.1	1.3	12.7	1.4	0.9	40	4	162 440	90		8410100200736
 Ocean Spray Grape Cranberry Juice Drink	7	0.1	0.9	0.2	0.9	0.7		33	4	297 330 331	150	1	0031200025838
@@ -898,11 +898,11 @@ Market Pantry Peach mango green tea drink mix	238	0	47.6	0	0			0	4	102 129 133 2
 Marks & Spencer Drinking Chocolate	73	3.9	9.9	1.9	8.4	0.5	1.3	31			100		29365593
 Tesco Soya Drink Sweetened	44	3.4	3	1.9	2.5	0.5	0.3	56	4	418	250	1	5018374105356
 3d Watermelon Grape Energy Drink	2	0	0.4	0	0	0	0	29	4	202 211 296 330 502 950 955	473	1	0850069104993
-Activia Probiotic Yogurt Drink Strawberry Banana	77	3.4	12.1	1.7	10.6	1	1	56	4	202 330 331 406 410 415	207	1	0036632035981
+Activia Probiotic Yogurt Drink Strawberry Banana	77	3.4	12.1	1.7	10.6	1	1	56	4	202 330 331 406 410 415	207	1	0036632035981	bottle:207
 Aldi Low-Calorie Gridlock Energy Drink	10	0	2.5	0	1.9		0	89	4	150c 202 211 330 331 950 955		1	4099100168426
 Asda Indulgent Drinking Chocolate	90	4.6	12	5.7	11	12.1	1.7	44	3				5054781527107
 Bare Bones Lemonade Collagen Drink Mix	294	29.4	52.9	0	17.6	29.4	0	647	4	330 960	17		0850005324669
-Big Red Drinks Big Red	46	0	12.4	0	12.2	0	0	11	4	129	600	1	0071817000378
+Big Red Drinks Big Red	46	0	12.4	0	12.2	0	0	11	4	129	600	1	0071817000378	pt:480
 Bio Sonne Bio-Drink Hafer Barista	57	1.2	8.7	1.8	5.2	0.1	0.2	48	4	418		1	20341954
 Bum Energy drink	1	0	0.3	0	0	0	0	8	4	202 211 330 955	355	1	0850039445279
 Cadbury Drinking chocolate	387	4.8	82.2	2.3	75.7		1.4	8	4		15		9300617293194
@@ -911,8 +911,8 @@ Cheers to Health Salud Hydration + Immunity Drink Mix	167	0	50	0	16.7	0	0	2167	4
 Cherry Good Cherry juice drink	20	0.1	4.2	0	4.2	0	0	0	4	296 955	200	1	5060174770371
 Cool Taste Mango fruit juice drink	50	0	12.5	0	9.2	0	0	4	4	330	240	1	0022392271516
 Deliciously Ella Coconut Rice Drink	52	0.4	8.8	1.6	6.8	0.3	1.4	32	3			1	5060482842685
-Dove Hot Chocolate Drink	374	5.3	69.5	10.7	58.8	5.3	8	642	4	407 412 471 950 955	19		0841636100005
-El Viajero Bio Salud! Probiotic Drink, Cultured Dairy Beverage, Strawberry	56	1.6	11.3	0	11.3			16	4	202 951	62	1	0072820017025
+Dove Hot Chocolate Drink	374	5.3	69.5	10.7	58.8	5.3	8	642	4	407 412 471 950 955	19		0841636100005	pack:18.7
+El Viajero Bio Salud! Probiotic Drink, Cultured Dairy Beverage, Strawberry	56	1.6	11.3	0	11.3			16	4	202 951	62	1	0072820017025	bottle:62
 Energy Drink	20	0.5	4.8	0	4.8	0	0	40	4	150b 330 331 950 955	250	1	5020379150651
 Evergreen Coconut Milk Drink: Banana	52	0.3	6.2	2.8	5.5	0	2.4	19	4	102 473	290	1	0081652087946
 Fuel-10k Vanilla Flavour Milk Drink	56	4.6	5.7	1.4	4.8	1	0.3	40	4	331 339 452 466 955	330	1	5060201621898
@@ -920,22 +920,22 @@ Gatorade Drink Gatorade	1	0	0.3	0	0	0	0	46	4	129 150c 330 331 340 950 955	591	1	
 Ghost Energy Drink Swedish Fish Flavor	2	0	0.4	0	0	0	0	7	4	202 330 334 950	473	1	0810028297739
 Good Belly Rasberry Prebiotic Drink	25	0	6.2	0	2.9	1.2	0	2	4	330 418	240	1	0891770002499
 Gorgie Protein Energy Drink Sparkling Strawberry Pop	11	2.3	0.6	0				0	4	330 960	355		0840344601576
-Gorilla mind Energy Drink	3	0	0.6	0				5	4	202 211 330 950 955	473		0810113512709
+Gorilla mind Energy Drink	3	0	0.6	0				5	4	202 211 330 950 955	473		0810113512709	can:473.2
 Harmless harvest Dairy-free yogurt coconut drink	42	0.4	5	2.5	2.9	3	1.7	8			240	1	0859078002962
 Honest Tea Honest Kids Organic Juice Drink, Appley Ever After	20	0	5	0	4.5		0	8	4	330		1	0657622815835
-Huel Cinnamon Roll Ready-to-drink Meal	80	4.4	8.2	3.4	0.8	1.2	1	42	4	418	500	1	5060495118166
-Huel Salted caramel 100% nutritionally complete drink	80	4.4	8	3.6	0.8	1.2	1	92	4	322 418 960	250		5060495118142
+Huel Cinnamon Roll Ready-to-drink Meal	80	4.4	8.2	3.4	0.8	1.2	1	42	4	418	500	1	5060495118166	bottle:500
+Huel Salted caramel 100% nutritionally complete drink	80	4.4	8	3.6	0.8	1.2	1	92	4	322 418 960	250		5060495118142	bottle:500
 IQ Mix Drink mix	125	0	37.5	0	0	0	0	6250			8		0850004554463
 Ice drink Life drink	2	0	0	0	0	0	0	2	4	129 212 330 385 414 955	503	1	0016571960698
 Just Ingredients Clear Protein Drink	26	4.4	2.6	0	0.4	0	0	2	4	330 960	454		0810143512724
 Karoun Yougurt Drink	52	2.5	1.7	4.1	1.7		2.5	316					0796252300264
-KeVita Organic Sparkling Probiotic Drink Lemon Ginger	20	0	4.9	0	4.4	0	0	1	4	270	450	1	0853311003006
+KeVita Organic Sparkling Probiotic Drink Lemon Ginger	20	0	4.9	0	4.4	0	0	1	4	270	450	1	0853311003006	bottle:450
 Klass Atole walnut drink mix	389	0	100	0	0	0	0	556	4	150a			0754177830792
 Liquid I.v Hydration Multiplier Electrolyte Drink Mix Raspberry Lemonade	115	0	46.2	0	0	0	0	3846	4	330 960	13		0810125973307
 Marigold Lemon Barley Drink	20	0	5	0	4.8	0	0	5	4	330 331 955	250	1	9557305004031
 Minute Maid Orange juice frozen concentrate fruit drink	183	0	45	0	40		0	0	1		60	1	0025000025198
 Naturis Mango juce drink	18	0.1	4	0.1	4	0.1	0	0	4	330 412 415 955	200	1	4056489238928
-Nestlé High protein complete nutritional drink creamy strawberry	105	8.4	11.8	2.5	4.6	0	0.4	93	4	407 960	237	1	0041679944660
+Nestlé High protein complete nutritional drink creamy strawberry	105	8.4	11.8	2.5	4.6	0	0.4	93	4	407 960	237	1	0041679944660	bottle:237
 Ovaltine Malted Drink	400	10	80	5	45	0	2.5	125	4		20		0810793010014
 Parks Aloe vera drink pomegrante flavor	44	0	11.2	0	10	0	0	11765	4	1400 327 330 331 418	170	1	0091037900128
 Pillars Drinkable Greek Yogurt Mango	29	6.2	2.5	0	1.2	1.2	0	21	4	440	240	1	0859982007305
@@ -943,9 +943,9 @@ Powerade Zero grape zero calorie electrolyte enhanced sports drink	0	0	0.3	0	0		
 Prime Grape Hydration Drink	5	0	1.2	0	0.4	0	0		4	296 330 340 950 955		1	0850003560434
 Prime Orange Hydration Drink	4	0	1	0	0.4	0	0		4	160a 330 340 950 955	500	1	0850003560427
 Prime Orange Mango Energy Drink	3	0	0.8	0	0			15	4	202 211 327 330 950 955	355	1	0850040427516
-Protein2O Cherry Lemonade Protein Drink	14	3	0.6	0				46	4	129 330 338 955	500	1	0858379004347
+Protein2O Cherry Lemonade Protein Drink	14	3	0.6	0				46	4	129 330 338 955	500	1	0858379004347	bottle:500
 Pure plus Coconut drink	42	0	10.4	0	10	0.8	0		4	327 330 331 418	100	1	8809125066821
-RYSE Jet-Puffed Protein Drink Mix	371	71.4	8.6	7.1	2.9	2.9	5.7	657	4	955	35		0850041914220
+RYSE Jet-Puffed Protein Drink Mix	371	71.4	8.6	7.1	2.9	2.9	5.7	657	4	955	35		0850041914220	scoop:35
 Red Bull Amber Sugar Free Energy Drink	4	0	0.8	0				56	4	330 331 950 955	355	1	0611269002140
 Red Bull THE WINTER EDITION SUGARFREE Fuji Apple & Ginger ENERGY DRINK	4	0	0.8	0	0	0	0	56	4	330 331 415 950 955	250	1	0611269002928
 Red Bull The Yellow Edition Energy Drink	34	0	8.7	0	7.6	0	0	39	4	330 331 444 445	355	1	0611269163452
@@ -957,29 +957,29 @@ Summit Berry Waves Energy Drink	3	0	0.3	0	0	0	0	0	4	327 330 414 445 955	355	1	40
 Two Good Smoothie Drinks - Strawberry Banana	34	4.8	1.2	1	0.7		0.2	51	4	331 440	207	1	0036632039668
 Ultima Pink Lemonade Daily Electrolyte Drink Mix	0	0	0	0	0		0	1833	4	330	3		0853218000900
 Viking Drinks Plant Protein Shake Triple Chocolate	51	6.4	3.2	1.6	1.6		0.3	174	-				0850019837001
-Visvita Aloe Vera Drink with Coconut	38	0	9.6	0	9.2	0.2	0	8	4	327 330 331 418	240	1	0851802004013
-Whole Foods Market Sports Drink Fruit Punch	130	0	32	0	31			270	4	330 331 340 414 445	591	1	0099482492236
+Visvita Aloe Vera Drink with Coconut	38	0	9.6	0	9.2	0.2	0	8	4	327 330 331 418	240	1	0851802004013	bottle:480
+Whole Foods Market Sports Drink Fruit Punch	130	0	32	0	31			270	4	330 331 340 414 445	591	1	0099482492236	bottle:591
 ZOA Zero Sugar Energy Drink Frosted Grape	10	0	2	0	0	0	0	0	4	100 330 331 641 950 955			0850021015626
 Zevia Energy drink	0	0	0	0	0	0	0	0	4	330 960	355	1	0849429001416
-Ad-Visor Aloe Vera Drink	0	0	0	0	0	0	0	8	4	327 330 418 955	240	1	0718122296941
+Ad-Visor Aloe Vera Drink	0	0	0	0	0	0	0	8	4	327 330 418 955	240	1	0718122296941	cup:240
 Aloevine Refreshing Aloe Vera Drink	40	0	10.2	0	10.2	0	0		4	129 327 330 331 418		1	0818645010991
 Boost Rich chocolate original balanced nutritional drink	101	4.2	17.3	1.7	8.4	0.4	0.4	63	4	322 407 414 960	237		0041679675663
 Cacoco Drinking chocolate 65% golden dark	600	10	40	45	15	10	30	250	3		20		0851242006028
-Capri Sun Wild Cherry Drink	28	0	6.8	0	6.2			8	4	330	177	1	0087684001004
+Capri Sun Wild Cherry Drink	28	0	6.8	0	6.2			8	4	330	177	1	0087684001004	pouch:177
 Crystal Light Raspberry Green Tea Drink Mix	333	0	66.7	0	0		0	333	4	129 296 330 950 951	2		0043000012871
 Danone Actimel Yogurt Drink	27	2.7	3	0.1	3	0.2	0	39	4	440 950 955	100		5060058333166
 Drip Drop Electrolyte Drink Mix Juicy Variety	350	0	90	0	70		0	3300	4	330 331 955	10		0850042830215
 FUEL10K High Protein Banana Breakfast Milk Drink imp	185	15.2	18.8	4.6	15.8	3.3	1	0	-		330	1	5060201620808
-Great Value Energy Drink Mix	256	0	76.9	0	0	0	0	2821	4	102 171 330 331 340 552 950 951	4		0078742295725
-Great Value Orange Blast Drink Mix	250	0	50	0	0	0	0	500	4	102 129 322 330 414 415 466 552 950 951	2		0078742271910
+Great Value Energy Drink Mix	256	0	76.9	0	0	0	0	2821	4	102 171 330 331 340 552 950 951	4		0078742295725	packet:3.9
+Great Value Orange Blast Drink Mix	250	0	50	0	0	0	0	500	4	102 129 322 330 414 415 466 552 950 951	2		0078742271910	packet:4
 Jfc Original Aloe Vera Drink	12	0	2.8	0	2.4	0	0	15	4	327 330 331 418 955	500	1	0011152296081
 Kirkland Blue Raspberry Sport Drink	25	0	6.4	0	5.9	0	0	42	4	133 330 331 340 414 445	591	1	0096619120451
-Kirkland Fruit Punch Sport Drink	25	0	6.3	0	5.9			42	4	129 150c 330 331 340 955	591	1	0096619120468
-Mac Energy Drink Proper Punch	3	0	0.3	0				104	4	202 211 330 955	355		0627146152525
+Kirkland Fruit Punch Sport Drink	25	0	6.3	0	5.9			42	4	129 150c 330 331 340 955	591	1	0096619120468	bottle:591
+Mac Energy Drink Proper Punch	3	0	0.3	0				104	4	202 211 330 955	355		0627146152525	can:355
 Marquez Brothers Drinkable Yogurt	95	3.4	14	2.9	14	0	1.9	34	4	407 410	207	1	0042743122496
 Monster Orange Creams Energy Drink	26	0	7	0	6.2		0	79	4	110 202 211 330 331 955	454		0070847890805
 Natural Vitality CALM Relaxing Drink Mix	0	0	0	0	0	0	0	0	4				0183405000094
-Nestle Drink mix	375	0	93.8	0	93.8	0	0	0	4	129 133 330	16		0028000680404
+Nestle Drink mix	375	0	93.8	0	93.8	0	0	0	4	129 133 330	16		0028000680404	tbsp:8
 Ocean Spray Cranberries Juice Drink From Concentrate	21	0	5.4	0	4.2		0	21	4	331 440 950 955	251		0031200203021
 PRIME ICE Hydration Drink Orange	4	0	1	0	0.2	0	0	4	4	330 340 414 950 955	500	1	0810116126781
 Prime Energy Drink	3	0	1.1	0	0		0	16	4	330 340 641 955	355	1	0850040427257
@@ -987,14 +987,14 @@ Saranac Soft Drink	54	0	13	0.3	12.7			16	4	129 133 211 330 951	355		000945005044
 Simply Orange Juice Simply Pineapple Juice Drink	38	0	9.7	0	9.3			6	4		237		0025000134050
 Tesco Cranberry Juice Drink	3	0.1	0.4	0.1	0.4		0.1	4	4	163 300 330 955			5053947250057
 Uncle Matt's Organic Ultimate Immune Drink	48	0.8	10.7	0	10.1	0.6	0	0	1		355	1	0697068120278
-Welch's Grape Low Calorie Drink Mix	250	0	50	0	0		0	0	4	129 133 296 330 334 552 950 955	1		0072392325931
+Welch's Grape Low Calorie Drink Mix	250	0	50	0	0		0	0	4	129 133 296 330 334 552 950 955	1		0072392325931	stick:2
 Yachak Organic Organic Yerba Mate Passionfruit Energy Drink	32	0	7.4	0	7.2	0	0	0	4	330	473	1	0012000207884
 CapriSun Super V Fruit & Vegetable Juice Drink	40	0	10.7	0	7.9	1.7	0	17	4	330	177	1	0087684004166
 Celsius Sparkling Snowball Frost Flavour Energy Drink	3	0.3	0	0	0		0	0	4	160a 330 950 955	355	1	6430056284385
 Dean Orange Fruit Drink	13	0	2.9	0	2.9		0	4	4	202 330 950 955	237		0041900073633
 DmBio Mandel Drink	35	1.1	0.5	3.3	0.5	0.7	0.3	56	3			1	4058172455575
-DripDrop Juicy Variety Electrolyte Drink	350	0	90	0	70			3300	4	330 331 955	10		0850042830512
+DripDrop Juicy Variety Electrolyte Drink	350	0	90	0	70			3300	4	330 331 955	10		0850042830512	stick:10
 El Mexicano Aloe Vera Drink	33	0	8.3	0	7.1		0	15	4	129 327 330 331 418 955	237		0042743191621
 Electrolit Electrolyte Drink	37	0	8.7	0	5.1			70	4	102 133 325 330 960	355		0887725001778
-Gorgie Citrus Burst Sparkling Energy Drink	1	0	0.3	0	0	0		0	4	330 960	355		0840344600081
-Gu, hydration drink tabs, lemon lime	222	0	66.7	0	1	0	0	7111	4	101 330 500 501 641 960 967	4		0769493501585
+Gorgie Citrus Burst Sparkling Energy Drink	1	0	0.3	0	0	0		0	4	330 960	355		0840344600081	can:355
+Gu, hydration drink tabs, lemon lime	222	0	66.7	0	1	0	0	7111	4	101 330 500 501 641 960 967	4		0769493501585	tablet:4.5

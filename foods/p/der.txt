@@ -1,10 +1,10 @@
 Soul of Canada Pur sirop d'erable bio	361	0	90	0	80	0	0	40	2			1	3144550013800
-Clark Sirod d'érable beans	120	5.6	25.6	0.4	8.8	5.6	0	352	4	150c	125		0064300227598
+Clark Sirod d'érable beans	120	5.6	25.6	0.4	8.8	5.6	0	352	4	150c	125		0064300227598	cup:250
 Terre D'erable Sirop D'erable	268	0	67	0	66	0	0	8	2				3088549250251
 Quebec Sirop d’érable pur	367	0	90	0	88.3			0	2		60		0673912355799
-van der Meulen Sesame crostini crunchy little toasts with bold possibilities	400	15	70	7.5	5	5	1	1000	4	322 481	20		8710649120909
+van der Meulen Sesame crostini crunchy little toasts with bold possibilities	400	15	70	7.5	5	5	1	1000	4	322 481	20		8710649120909	cracker:3.3
 Bernard Sirop D'erable Canada catégorie A foncé	350	0	88.3	0	85	0	0	8	2		60	1	0062558540001
-Ernest Brace Noart Only Our Ingredients Derful White Sourdough	244	8.3	49.6	0.9	3.6	2.2	0.1	1	3		64		5011376003477
+Ernest Brace Noart Only Our Ingredients Derful White Sourdough	244	8.3	49.6	0.9	3.6	2.2	0.1	1	3		64		5011376003477	slice:64
 Irrésistibles Sirop d'Érable Foncé	366	0	90	0	80		0	0	2		60	1	0059749930048
 Leclerc Maple leaf | feuille d'érable	466	3	73	16	43		8	920	4	322 500			0064042981093
 Carrefour Pur Sirop d'Erable	272	0	66	0.5	58		0.5	12	2		100		3560070563166
@@ -30,13 +30,13 @@ Biodélices Fondant d'érable biologique	325	0	82	0	72	0	0	4800	3		17		085454100
 Clark Fèves Au Lard (sirop D'érable)	270	12	58	1.5	20	7	0.3	800	3		125	1	0064300227260
 Sirop d'érable pur biologique Escuminac	353	0	88.3	0	83.3	0	0	8	2		60	1	0187248000532
 Mieux-être Sirop d'érable foncé	367	0	91.7	0	80	0	0	17	2		60	1	0059749973748
-Derlea Garlic Spread	300	11.4	57.1	2.9	5.7	0	0	400	4	202 322 330 471	35		0069391000235
+Derlea Garlic Spread	300	11.4	57.1	2.9	5.7	0	0	400	4	202 322 330 471	35		0069391000235	pita:70
 Pur Pure Sirop d’erable	220	0	54	0	50	0	0	0				1	0669803900001
 St Donat Boulangerie Tarte pacanes sucres sirop d'érable	450	5	46	24	28	1	9	153		202 500			0058569162035
 Derlea Foods Sun Dried Tomatoes Julienne	233	13.3	46.7	0.7	13.3	2	0	4000	3		15		0069391000495
 Biodélices Sirop d'érable	260	0	67	0	57		0	4	2				0854541000087
 Derlea Ail Haché	300	4	20	20	0		4	0		202			0069391000259
-Le choix du président Guimauves saveur d'érable	313	3.1	78.1	0	59.4	0	0	0	4	428	32		0060383186975
+Le choix du président Guimauves saveur d'érable	313	3.1	78.1	0	59.4	0	0	0	4	428	32		0060383186975	guimauve:16
 Liberté classique saveur d'érable	86	4.6	12	2.6	11.4	0	1.4	46	4	440			0065684112272
 Maple 3 Eau d’érable petillante	10	0	2.5	0	2.3		0		-			1	0627843602767
 Derivados citricos Jus de citron pressé	10	0	0	0	0		0	0	-			1	0858502003070
@@ -48,7 +48,7 @@ Beau rivage Beurre D’Erable	333	0	86.7	0	83.3	0	0	0	-		30		0066536507000
 Beurre d’érable	350	0	85	0	80	0	0	0	-				0627713245551
 Moutarde au beurre d’érable	200	4	40	4	20		0	1100	-				0884892822021
 Sirop d'érable	350	0	88.3	0	83.3				2				0620718540010
-St-Donat Tourbillons aux sucres et sirop d’érable	432	4.1	56.8	21.6	31.1	1	9.5	230	-		98		0058569170528
+St-Donat Tourbillons aux sucres et sirop d’érable	432	4.1	56.8	21.6	31.1	1	9.5	230	-		98		0058569170528	pie:586.8
 Sirop d'érable pur - Pure maple syrup	220	0	54	0	48		0	4	2				0842161004554
 Foie gras de canard au sirop d'érable	400	7.5	12.5	30	10		15	190	-				0079343005904
 Katjes Der bachelor	343	0.1	84	0.2	58		0.1		-				4037400344027
@@ -57,7 +57,7 @@ Wilhelms Burger Hoflieferanten Bauern Topfen der Feinbröselige	311	16	2.1	26	2.
 In der Heimat Heimische frische Äpfel	49	0.3	10.7	0.1	10.1	1.3	0	0	1				4316268657013
 Pfanni Gekochter Kloß Teig, Der Feine	100	1.6	21	0.5	1.7	1	0.1	360	4	300 330 412			4000400130792
 Derlea Foods Minced Garlic	200	0	20	20	0	0	0	0	3	330	5		0069391100195
-Derle Hygrade milk	62	3.3	5	3.3	4.6	0	2.1	50	1		240	1	0072050909862
+Derle Hygrade milk	62	3.3	5	3.3	4.6	0	2.1	50	1		240	1	0072050909862	cup:240
 Exquisa Der Cremig-feine, Mango	112	5.7	14.5	3.5	14.4		2.5	60	-			1	4019300159697
 Bauer Fru Fru Der Sahnige Himbeere	138	2.7	13.9	5.4			3.3		-				4002334112530
 Zyprianou-Derich Bio-Schafskäse	275	17	0.5	23	0.5		15	905	-				9010437062206
@@ -90,7 +90,7 @@ Irrésistibles Sirop d'érable	367	0	92	0	82		0		2				0059749964128
 La Janysse Sirop D'érable Épicé	276	0	67.7	0	60.2	0			2		80		0627987976809
 Olympic Krema sirop d’erable	280	7	29	16	23		10	110	2				0059161401805
 Van der Meulen Ryebread Pain de Seigle	206	6.3	36.5	1.6	12.7	9.5	0	317	-				0056784004048
-Pacanes Erable Et Cafe La Noix D’érable	600	8	44	44	28	8	4	278			50		0627987576184
+Pacanes Erable Et Cafe La Noix D’érable	600	8	44	44	28	8	4	278			50		0627987576184	mg:1000
 Saveur Nature Charlevoix Sucre D’érable	367	0	90	0	88.3			0	2		60	1	0627987128628
 Biscuits Feuille d’érable	478	4.3	73.9	21.7	39.1	0	8.7	174	-				0062558770019
 Great Value Fèves au sirop d'érable	132	6	25.6	0.6	9.2		0.1	192	-				0681131799805
@@ -102,7 +102,7 @@ Buche a la creme glacee Tire d’erable	112	1.6	13.6	5.2	11.2	0	2.8	48	-				0059
 Chocolat noir 70% et sucre d’erable	480	8	48	36	28		24	0	-				0628006006361
 Cornet tiré d'érable	348	0.4	82.6	0.4	60.9	0	0		-				0850912001219
 Derla Pesto	233	5	5	23.3	0	1.7	4.2	783	-		60	1	0069391000969
-Eau Tronc Sucré Cornet Au Sirop D’érable	429	3.6	60.7	17.9	53.6	0	12.5	196	-		28		0628942659010
+Eau Tronc Sucré Cornet Au Sirop D’érable	429	3.6	60.7	17.9	53.6	0	12.5	196	-		28		0628942659010	cone:28
 Gaufre au sirop d'érable	418	6	58.2	17.9	19.4	3	2.2	127	-				0770974122205
 Glace Natrel Sirop d'érable sans lactose	150	2	18	7	16		4.5	0	-				0064420452160
 Jambon braisé au sirop d'érable et à la bière	210	17	9	12	8		3.5	1030	-				0841161092028
@@ -118,14 +118,14 @@ Tarte au sirop d'érable et noix de Grenoble	350	3.3	45.8	21.7	24.2		9.2	167	-		
 Tarte sucres et sirop d’érable	405	2.7	59.5	17.6	39.2	0	8.1	189	-				0058569162042
 Vinaigre d’érable	133	0	33.3	0	33.3		0		2				0055526312656
 Vinaigrette balsamique d'érable	467	0	20	40	20	0	2.7	333	-				0751571219567
-La Noix d’Erable Maple Pecans	600	8	44	44	28	8	4	278	-		50		0627987576146
+La Noix d’Erable Maple Pecans	600	8	44	44	28	8	4	278	-		50		0627987576146	cup:100
 Sucre d'érable fin	50	0	12	0	11		0	1	2				0842161006237
-Beauceron Tarte Au Sirop D'érable	337	1.9	44.2	16.3	28.8	0	8.7	77	-		104		0628110423115
-Derrimut Nutrition Lean Protein Rich Chocolate	367	82	4	2.7	3		0.8	500	-		30		7000000000287
-Laurier Boucher Beurre D'érable	350	0	85	0	80				-		20		0621240001611
-Life Might Sirop d'érable biologique	367	0	90	0	88.3				-		60	1	0059719097372
-Panache Jambon au sucre d'érable	129	18.6	5.7	2.9	4.3	0	0.7	871	-		70		2068154017556
-Sirop Tire D'érable	350	0	85	0	82.5	0	0	0	-		40		0628011792655
+Beauceron Tarte Au Sirop D'érable	337	1.9	44.2	16.3	28.8	0	8.7	77	-		104		0628110423115	tarte:622.8
+Derrimut Nutrition Lean Protein Rich Chocolate	367	82	4	2.7	3		0.8	500	-		30		7000000000287	scoop:30
+Laurier Boucher Beurre D'érable	350	0	85	0	80				-		20		0621240001611	tbsp:20
+Life Might Sirop d'érable biologique	367	0	90	0	88.3				-		60	1	0059719097372	de tasse:240
+Panache Jambon au sucre d'érable	129	18.6	5.7	2.9	4.3	0	0.7	871	-		70		2068154017556	thick slice:35
+Sirop Tire D'érable	350	0	85	0	82.5	0	0	0	-		40		0628011792655	tbsp:20
 Sucrerie Des Aïeux Tire D’érable	350	0	85	0	80				-		20		0745125947716
 Beigne D’antan Aux Patates Au Sirop D’érable	436	5.5	65.5	12.7	27.3	3.6	5.5	227	-				0627903000199
 Beignes garnis à la saveur d’érable	341	4.7	44.7	17.6	15.3	1.2	7.1	365	-				0813224006815

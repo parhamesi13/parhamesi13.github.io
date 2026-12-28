@@ -7,15 +7,15 @@ Geeta's Mango Chutney imp	255	0.8	62	0.2	57	0.8	0.1	800	3	260	100		5021185201223
 Danone HiPro Mangue	59	8.3	5	0.5	4				-		291		0034361729218
 El Manar Thon entier à l'huile d'olive vierge	339	24	0	27	0	0	5.4	440	3				6194029100415
 Alpro Mango ohne Zuckerzusatz	59	3.7	5.3	2.1	5.2	0.9	0.4	72	4	304 306 330 331 440	100		5411188125808
-Mango Chobani	74	10.5	4.2	1.6	3.7	0.5	1.1	55	4	410 412 440	190		0818290015365
+Mango Chobani	74	10.5	4.2	1.6	3.7	0.5	1.1	55	4	410 412 440	190		0818290015365	container:190
 Migros Mandeln bio	599	26	4.7	50	4.4	13	3.8	27					7613312523322
-Sparkling Ice Orange Mango Flavored Sparkling Water	1	0	0	0				0	4	102 110 212 330 385 414 445 955	503		0016571910310
-Egmont Mānuka Honey	333	0	85.7	0	71.4	0	0	0	2		21		0850021930677
-Bubly Sparkling Water Beverage - Mango	0	0	0	0	0	0	0	0	4		355	1	0069000149478
-Brew Dr Island Mango Kombucha	17	0	4.1	0	3.6				1		414		0857161008464
+Sparkling Ice Orange Mango Flavored Sparkling Water	1	0	0	0				0	4	102 110 212 330 385 414 445 955	503		0016571910310	bottle:502.8
+Egmont Mānuka Honey	333	0	85.7	0	71.4	0	0	0	2		21		0850021930677	tbsp:21
+Bubly Sparkling Water Beverage - Mango	0	0	0	0	0	0	0	0	4		355	1	0069000149478	can:355
+Brew Dr Island Mango Kombucha	17	0	4.1	0	3.6				1		414		0857161008464	bottle:414
 Dairy Manor British Salted Butter	745	0.6	0.6	82.2	0.6	0	52.1	590	2		10		20434861
-Kirkland Organic Fruit & Vegetable Pouches Apple Mango Yellow Carrot Peach	67	1	14.4	0	11.1	2.2	0	0	1		90		0096619206216
-Trader Joe's Mandarin Orange Chicken	196	12.9	14.7	9.8	3.7	0.6	2.1	202	4		163		00665636
+Kirkland Organic Fruit & Vegetable Pouches Apple Mango Yellow Carrot Peach	67	1	14.4	0	11.1	2.2	0	0	1		90		0096619206216	pouch:90
+Trader Joe's Mandarin Orange Chicken	196	12.9	14.7	9.8	3.7	0.6	2.1	202	4		163		00665636	cup:163
 Liberté Kéfir Mango Kefir	59	3.2	9.6	1.1	9	0	0.5	48	4	160b 440	188	1	0065684100644
 Langers Mango nectar	59	0	14.3	0	13.9			6	4	330	237	1	0041755011545
 Urban Fruit Gently baked mango	305	2.9	68	0.3	57	8	0.1	28	3				5060139430104
@@ -23,27 +23,27 @@ Selex 100% Mandorle	666	27	7.4	57	4.3	7.6	4.2	0			100		8003100017802
 Quaker Protein Granola Mango & Passionfruit	404	22	54.9	15.6	5.3	21.6	1.8	78	4		45		5000328042855
 Specialy Seleceted Manuka Honey	336	0.2	83.1	0.3	71	0	0.1	0			100		4061461252649
 Capilano MGO30+ Manuka Honey	300	0	85	0	80	0	0	0			20		0627814011512
-Kirkland Signature Organic Dried Mangoes	350	2.5	85	0	60	5	0	0	1		40		0096619002474
-Naked Mighty Mango Machine	58	0.2	14.9	0	11.3	1.3	0	7	4	160a	450	1	0082592660152
+Kirkland Signature Organic Dried Mangoes	350	2.5	85	0	60	5	0	0	1		40		0096619002474	cup:80
+Naked Mighty Mango Machine	58	0.2	14.9	0	11.3	1.3	0	7	4	160a	450	1	0082592660152	bottle:450
 Peach Mango Bloom Sparkling Energy	3	0	0.6	0	0	0.3	0	0	4	202 212 330 955	355	1	0842595135077
-Member's Mark Organic Fruit Twist Strawberry Mango	333	0	83.3	0	66.7	5.6	0	28	4	440	18		0193968375027
+Member's Mark Organic Fruit Twist Strawberry Mango	333	0	83.3	0	66.7	5.6	0	28	4	440	18		0193968375027	twist:18
 Foco Mango Drink	48	0	12	0	12	0	0	0	3	300 330	350	1	0016229901172
 BioBio Mandeldrink ungesüßt	15	0.6	0.1	1.3	0.1	0.2	0.1	51	3		50	1	4316268705660
 Alesto Dried Mango	293	2.9	67	0.2	65	5.3	0.1	4	1	223	30		20412074
-Bon Gelati Eis Mandel 6er Pack	347	5.6	29.7	22.5	26.9	1.5	13.7	32	4	322 410 412 471 476	84		4056489223368
+Bon Gelati Eis Mandel 6er Pack	347	5.6	29.7	22.5	26.9	1.5	13.7	32	4	322 410 412 471 476	84		4056489223368	bar:84
 Specially Selected Manuka Multifloral Honey	340	0	80	0	70	0	0	0			10		4061462597640
 Bodyarmor Peach Mango Sports Drink	4	0	1.1	0	0.4			6	4	160e 330 340 412 414 445 968	473		0858176002270
 Alpro® Mandeldrink Ungesüßt, 1 L, Fresh	14	0.5	0	1.1	0	0.3	0	59	4	418	100	1	5411188112778
-Grown Right Organic Mango Orange 100% Juice	40	0	10.4	0	9.6			6	4	175	250	1	0067311352136
+Grown Right Organic Mango Orange 100% Juice	40	0	10.4	0	9.6			6	4	175	250	1	0067311352136	cup:250
 Minute Maid Zero Sugar Mango Passion Juice	2	0	0.4	0	0	0	0	8	4	330 950 951	250	1	0059600010520
-Manitoba Harvest Hemp Hearts Shelled Hemp Seeds	600	33.3	3.3	50	3.3	3.3	5	0	1		30		0697658000010
+Manitoba Harvest Hemp Hearts Shelled Hemp Seeds	600	33.3	3.3	50	3.3	3.3	5	0	1		30		0697658000010	tbsp:10
 Activia Mango	91	4	12.6	2.9	10.9	0	1.7	43	4	202 331 407 428			0056800782400
-Trader Joe's Peaches & Cream, Mango & Cream Yogurt Cups	124	3.5	15.9	5.3	14.2	0	3.1	44	4	160b 428	113		00968904
-That's it Aples + Mangoes Mini Fruit Bar	300	0	75	0	65	10	0	75	3		20		0853132007214
+Trader Joe's Peaches & Cream, Mango & Cream Yogurt Cups	124	3.5	15.9	5.3	14.2	0	3.1	44	4	160b 428	113		00968904	container:113
+That's it Aples + Mangoes Mini Fruit Bar	300	0	75	0	65	10	0	75	3		20		0853132007214	bar:20
 Minute Maid Zero Sugar Mango Passion Flavored Fruit Drink	2	0	0.4	0	0	0	0	8	4	330 950	237	1	0025000120565
 Ciao Kombucha Mangue Passion	16	0	2.4	0	2.2	0	0	0	4	290 960a	330	1	3770037280078
 Siggi's SKYR Mangue - Passion	88	8.9	8.8	1.9	8.3	0	1.4	0	3		140		3023290063873
-Little Moons Mochi Ice Cream Mango & Passionfruit	229	1.3	38	7.7	23	0.5	6.4	25	4	410 412 471	32		5027324001839
+Little Moons Mochi Ice Cream Mango & Passionfruit	229	1.3	38	7.7	23	0.5	6.4	25	4	410 412 471	32		5027324001839	mochi:32
 Kirkland Signature Dried Mangoes Sweetened	333	0	83.3	0	64.3	4.8	0	119	3	223 330	42		0196633907806
 Celsius Fizz-free Peach Mango Green Tea	3	0	0	0	0			1	4	330 955	355		0889392010015
 Quaker Cruesli Protein Mango & Passion Fruit	404	22	34	16	5.3	22	1.7	84			45		8710398535108
@@ -52,11 +52,11 @@ Bolevita Zumo Sumo Manzana/Maçã, Uva, Kiwi & Lima	32	0.3	7.4	0.1	7.3	0.4			-		
 Manger Juste Beurre de cacahuète	622	28	11	50	5.5	8.1	9.5	0	1		30		3700146221747
 HiPRO Saveur Mangue	60	8.3	5.5	0.5	5.2		0.3	71	4	330 331 440 950 955	300		3033491729218
 Oikos Greek Yogurt Peach Mango	80	8	12	0	10	0	0	30	4	160b 331 407	100		0056800664829
-Nature's Touch Mango	64	0.8	15.2	0.4	13.6	1.5	0	0	1		132		0873668001807
+Nature's Touch Mango	64	0.8	15.2	0.4	13.6	1.5	0	0	1		132		0873668001807	cup:176
 Mang Pedro's Sunflower Seeds Original	320	16	6	26					-		50		0806840004341
 Siggi's Creamy Skyr Mango	104	8.7	10.4	3	7.8		2.2	30	4	440	115		0068200326733
 Del Monte Mango cectar	52	0	13.2	0	12.4	0.4	0		4	330			0067311268376
-Dole Diced Mango	47	0.9	11.2	0	8.4	0.9	0	0	-		107	1	0065250773067
+Dole Diced Mango	47	0.9	11.2	0	8.4	0.9	0	0	-		107	1	0065250773067	contenant:107
 Dairy Manor Unsalted Butter	745	0.6	0.6	82.2	0.6	0.5	52.1	8	2		10		20434878
 Tropical Fields Dried Mango	333	2.4	83.3	0	54.8	4.8	0	274	3				0810019601170
 Dolciando Barrette con Arachidi, Mandorle e Cioccolato fondente	487	13	43	28	25	7.6	6.7	116	4	322 422	40		8017596138835
@@ -66,7 +66,7 @@ Tesco Apple And Mango Juice	48	0.4	10.7	0	10.7	0.9	0	40	-		100	1	5052910759160
 Capitán Maní Crema de cacahuete	608	30	12	47	5.4	8.2	6.6	170	-				8425190182206
 Solevita BIO Ginger Mango-Lime Shot	47	0.5	9	0.5	8.7	0.5	0.1	4	1		150		4056489791799
 Graham's The Family Dairy Passion Fruit, Mango & Papaya Quark	90	12.4	8.9	0.5	6.5	0	0.3	24	4		200		5025840005928
-Kirkland Signature Unsweetened Dried Mangoes	354	3	77	0.7	70	7	0.2	0	1		42		0196633821102
+Kirkland Signature Unsweetened Dried Mangoes	354	3	77	0.7	70	7	0.2	0	1		42		0196633821102	pc:6
 The Foodie Market Dried Mango	330	2.5	76.2	1.2	66.3	2.4	0.3	161	3	223	30		4061461855130
 Bodyarmor Lyte Sports Drink Peach Mango	4	0	1.1	0	0.3			2	4	160e 330 340 412 414 445 968	355	1	0858176002799
 Tesco Lime infused mango	344	2.3	76.3	2.5	65.1	1.7	0.7	200	3	223			5059697258336
@@ -75,21 +75,21 @@ Bordeau Chesnel Rillettes du Mans - La véritable	431	16.2	0.4	40.5	0.2	0.1	15.2
 Jarritos Mandarin Natural Flavour Soda	41	0	10	0	10	0	0	7	4	110 129 211 290 330	370	1	0090478410012
 Best Mango	68	0	17	0	17	1	0	28	3		240	1	0718791821161
 Manilife Deep Roast Peanut Butter	619	26.4	10.1	50.5	5.5	9.1	6	360	3		15		5060560280811
-Gatorade Fit Tropical Mango Electrolyte Beverage	2	0	0.6	0	0.2	0	0	46	4	330	500	1	0057271163484
+Gatorade Fit Tropical Mango Electrolyte Beverage	2	0	0.6	0	0.2	0	0	46	4	330	500	1	0057271163484	bottle:500
 Sparkling Ice Orange Mango Flavoured Sparkling Water Based Beverage	0	0	0	0	0	0	0	2	4	102 110 212 330 385 414 445 955	503	1	0016571911232
-Manitoba Harvest Hemp Hearts	600	33.3	6.7	50	3.3	3.3	5	0	1		30		0697658201196
-Selection Olive manzanilla	25	0.1	0	2.5	0	0	0.4	220	4	330 401 412	14		0059749897877
+Manitoba Harvest Hemp Hearts	600	33.3	6.7	50	3.3	3.3	5	0	1		30		0697658201196	tbsp:10
+Selection Olive manzanilla	25	0.1	0	2.5	0	0	0.4	220	4	330 401 412	14		0059749897877	olive:3.5
 Unico Stuffed manzanilla	133	0.7	0	13.3	0		2	2067	4	202 270 330 401 412			0067800005741
 No Name Mango Chunks	64	0.7	15	0.4	13.6	1.4			-		140		0060383062873
-Kirkland Manchego Cheese	433	23.3	0	36.7	0	0	23.3	700	-		30		0196633892478
-Amos Peelers - MANGO	367	3.3	86.7	0	53.3	0	0	83	-		30		0810179080723
+Kirkland Manchego Cheese	433	23.3	0	36.7	0	0	23.3	700	-		30		0196633892478	cm cube:10
+Amos Peelers - MANGO	367	3.3	86.7	0	53.3	0	0	83	-		30		0810179080723	pack:30
 Jugo de manzana	116	1	28	0	0	0	0	9200	-				7441001620065
 Lidl Mangostreifen getrocknet	330	2.7	71	1.7	51.7	7.7	1.7	53	1	223	30		4056489150220
 Celcius Mango Lemonade	3	0	0	0	0	0	0	1	4	330 955	355	1	0889392001785
 Dave & Jon's Mango Spicy Ginger/Lime Twist Juicy Dried and lightly sweetened	336	2	81.9	0.2	67.8	3.7	0.2	0	3	223 330			7350054797337
 Protein pop Mango peach	38	8.8	0.9	0	0	0	0	28	4	296 330 338 960	340		0690819789151
 Aldi Dried Mango	330	2.5	76.2	1.2	66.3	2.4	0.3	164	3	223			4088600564357
-Binggrae Melona Mango ice bar	171	0	27.1	6.4	20	0	5.7	43	4	1200 407 410 412 433 466	70	1	8801104944281
+Binggrae Melona Mango ice bar	171	0	27.1	6.4	20	0	5.7	43	4	1200 407 410 412 433 466	70	1	8801104944281	bar:70
 Manwich Original Sloppy Joe Sauce	55	1.6	12.5	0	9.4	1.6	0	484	4	330 412 415	64		0027000442128
 Milhafre dos Açores Manteiga Açoriana	742	0.5	0.5	82	0.5	1.1	54	600	2		5		5601049614330
 Seeberger Mandeln	619	24	5.7	53	3.4	11.2	4.1	4	1		30		4008258065013
@@ -99,11 +99,11 @@ Activia Kefir mangosmaak	73	3.1	8.1	3.1	8		2	48	4		280		3033491993251
 Mannapain Petits Pains Grillés Au Blé Complet	408	10	66	10	4.2	6.9	0.9	400	4	300	26		26095547
 Carrefour BIO Galleta de mantequilla con tableta de chocolate con leche	508	7.5	60	26	35	3.5	15	172	3	336 392 500 503	25		3560070682683
 Alesto Mandeln geröstet & gesalzen	643	24.9	5.8	56	3.8	8	4.8	320	3		100		20558123
-Mannapain Pain De Mie Complet	236	11	37	3.4	3.4	7.3	0.6	480	4	200 202 270 282 300 341 471 472e 481 920	29		2006050056743
+Mannapain Pain De Mie Complet	236	11	37	3.4	3.4	7.3	0.6	480	4	200 202 270 282 300 341 471 472e 481 920	29		2006050056743	tranche:29
 Eat Natural Mandel & Sultanine mit Erdnüssen & Aprikosen	447	11.2	50.7	21	30.4	5.6	2.6	12	3		40		8000500435472
 Seeberger Mango	326	2.8	71	0.9	54	0	0.4	0	3	223			4008258276006
-Chobani Greek Yogurt Mango on the Bottom	87	7.3	10	1.7	9.3	0.3	1	40	4	410	150		0894700010335
-Arizona mucho mango fruit juice cocktail	42	0	10	0	9.7			0	4	330 414 445	650	1	0613008735418
+Chobani Greek Yogurt Mango on the Bottom	87	7.3	10	1.7	9.3	0.3	1	40	4	410	150		0894700010335	container:150
+Arizona mucho mango fruit juice cocktail	42	0	10	0	9.7			0	4	330 414 445	650	1	0613008735418	can:650
 Colun Mi Mantequilla con Sal	754	0.6	0.7	83.2	0.7	0	55.1	398	2		7		7802920203300
 Kirkland Signature Tropical Mango Flavored With Other Natural Flavors	0	0	0	0	0	0	0	0	4	330 950 955	591	1	0096619204014
 Yeo Valley Kefir, Mango and Passion Fruit	81	4	11.9	2	9.7		1.3	43	4		350		5036589252597
@@ -111,9 +111,9 @@ ManiLife Original Roast Crunchy Peanut Butter	623	26.6	12.2	50.4	7.1	7.6	6	40	3	
 Humm Mango Passionfruit Probiotic Kombucha	10	0	2.5	0	2.3			0	4		355	1	0855218008054
 Manitoba Harvest Organic Superseed Granola Honey & Oats	467	18.3	51.7	20	15	6.7	10	283	4		60		0697658692222
 Trader Joe's KEFIR made with Whole Milk CULTURED MILK VITAMIN D Mango	75	3.3	7.5	3.3	7.5		1.9	46	4	440			00565455
-Crazy Cuizine Mandarin Orange Chicken	186	9.3	25	5	10	0	0.7	357	4	407	140		0078139735162
-Great Value Mandarin Oranges	29	0	9.8	0	4.9	0	0	8	4	330 955	122		0078742027227
-Knjaz Miloš Eliksir Mango Aloe Vera	17	0	3.9	0	3.6			40	-		700	1	8600037000657
+Crazy Cuizine Mandarin Orange Chicken	186	9.3	25	5	10	0	0.7	357	4	407	140		0078139735162	cup:140
+Great Value Mandarin Oranges	29	0	9.8	0	4.9	0	0	8	4	330 955	122		0078742027227	cup:244
+Knjaz Miloš Eliksir Mango Aloe Vera	17	0	3.9	0	3.6			40	-		700	1	8600037000657	bottle:700
 Charles & Alice Pommes Mangues avec morceaux	66	0.5	14	0.5	13	1.5	0.2	0	4	300	100		3297760097143
 Fin Carré Dunkle Ganze Mandel	574	10.3	43.1	38	37.3	9.1	16	4	4	322	40		20481940
 Fruitropic Mango Drink with Pulp	56	0.4	13.6	0	13.2	0.4	0	14	4	202 211 224 330 466	250	1	0667888290468
@@ -121,29 +121,29 @@ GINGER DELIGHTS Candy • Big Sky Mango	400	0	100	0	100	0	0	0	4				0628371190016
 MANILife Peanut Butter	613	26.9	9.1	49.3	6.4	8.8	6.5	354	3		15		5060560280835
 Da Sen Lin Propitious Mango Ice Cream	267	4	22.7	17.3	14.7	0	8	60	4	160a 407 410 412	75		6943090420430
 Tostitos Mango Salsa	67	0	13.3	0	10	3.3	0	500	4	330	30	1	0060410026625
-Arla Mango Yogurt	70	10	5.4	0.6	5.1		0.3	51	4	960a	200		8718166007635
+Arla Mango Yogurt	70	10	5.4	0.6	5.1		0.3	51	4	960a	200		8718166007635	container:200
 Del Monte Guava mango blend	40	0	10.4	0	9.6	0	0		4	129 175 330			0067311295655
 Oasis Smoothie Tropical Mango	50	0.4	11.7	0	10	0.4	0	6	4		240	1	0067311192855
-Fruitropic Dried Mangoes	333	2.5	82.5	0	70	7.5	0	62		223 330	40		0667888156788
+Fruitropic Dried Mangoes	333	2.5	82.5	0	70	7.5	0	62		223 330	40		0667888156788	piece:13.3
 President's Choice/Le Choix du Président Orri Mandarin Oranges, fresh, easy peel	50	1	13	0.3	11	2	0	2	1		100		0060383002046
 Elegant Alphonso Mango Lassi	76	1.2	16	0.8	14.8	0	0.4	24	4	440	250	1	0895681000360
 Oasis EXOTIC MANGO Juice	44	0.1	10.8	0	10	0	0	8	4				0067311037330
-Hardbite Mango and Habanero Pepper Potato Chips	500	10.7	60.7	25	10.7	7.1	5.4	214	4	296	28		0673513516704
+Hardbite Mango and Habanero Pepper Potato Chips	500	10.7	60.7	25	10.7	7.1	5.4	214	4	296	28		0673513516704	chip:1.8
 Orange Carrot Mango Healthbreak Oasis	32	0	8	0	5.2	0.4	0	20			250	1	0067311193425
-FritoLay Kurkure Mango Chilli Chutney	560	6	56	34	2	2	5	500	-		50		0060410084380
+FritoLay Kurkure Mango Chilli Chutney	560	6	56	34	2	2	5	500	-		50		0060410084380	piece:1
 Rise Kombucha Mango & Papaya	2	0	0.5	0	0.5		0	0	-				0818762001810
 Simply Mango and Pineapple Juice	44	0.1	10.8	0	13.7	0.1	0	6	4		250	1	0059600038326
-Connie's Kitchen Chicken Sausages Mango and Jalapeno	204	16.1	8.6	9.7	6.5	1.1	2.7	720	-		93		0627907067891
+Connie's Kitchen Chicken Sausages Mango and Jalapeno	204	16.1	8.6	9.7	6.5	1.1	2.7	720	-		93		0627907067891	sausage:93
 Irrésistibles Smoothie ananas mangue passion	32	0.4	8.4	0	7.6		0	4	-				0059749964999
-President's Choice Mango & Lime Medium Salsa	50	0.8	13.3	0	10	1.7	0	450	-		60		0060383789336
+President's Choice Mango & Lime Medium Salsa	50	0.8	13.3	0	10	1.7	0	450	-		60		0060383789336	tbsp:15
 Bear Mango Real Fruit Yoyos	300	2	65	0	40		0	0	-				0817946020227
-Trader Joe's Apple + Mango Fruit Bar	267	0	70	0	60	6.7	0	0			30		00524162
+Trader Joe's Apple + Mango Fruit Bar	267	0	70	0	60	6.7	0	0			30		00524162	bar:30
 Benedetto Di Manno Passata	35	1.5	5.4	0	4.6	1.5	0	0	-				0671605001084
 Celsius Peach Mango + Green Tea	3	0.3	0	0	0		0	1	-		335	1	0889392002492
-Kupiec Rice Cakes Mango Yoghurt	467	6.7	66.7	20	33.3	0	20	367	-		15		5906747179809
+Kupiec Rice Cakes Mango Yoghurt	467	6.7	66.7	20	33.3	0	20	367	-		15		5906747179809	galette:15
 Biotiful Kefir drink mango	65	3.3	7.1	2.6	5.5		1.8	36	4	440		1	5060337220163
 Chef Select Apple, Mango, Spinach & Avocado Smoothie	59	0.5	11.1	1.3	10.2	0.6	0.1	4	1	300	200	1	4056489217435
-Trader Joe's Soft & Juicy Mango	343	2.9	82.9	0	60	2.9	0	71	4	220 422	35		00987417
+Trader Joe's Soft & Juicy Mango	343	2.9	82.9	0	60	2.9	0	71	4	220 422	35		00987417	piece:11.7
 Morinaga Hi Chew Mango	415	1.3	81.7	9.1	61.5		7.2	4	4	160a 296 330 441 491	50		0873983000059
 Mannapain Biscottes Au froment	391	11	72	5.6	5.6	4.5	0.6	480	4	319 500			26042855
 Nu Orange mango passion fruit 100% fruit premium smoothie	60	0.4	14.1	0.2	12	2.2	0	0	1		100	1	3556740114035
@@ -152,14 +152,14 @@ Freshona Mandarin oranges	60	0	15	0	15	0		0	1	330			20865856
 Mimosa Manteiga Tradicional Com Sal	743	0.6	0.7	82	0.7	1.4	54	520	2		5		5601049612336
 Dole Mandarin Oranges in 100% fruit juice	66	0.8	14.8	0	13.1	0.8	0	4	4	330	122		0038900042554
 Mulino bianco Plumcake Mandorl Mb E E Ricotta	368	7	49	20	2	3.4	2	440	4	450 471 500 965			8076809584685
-Outshine Fruit Bars Mango	99	0	24.3	0	24.3	0.4	0	2	4	410 412	70		0041548751504
-Trader Joe's Organic Pasta Radiatore of Many Colors	357	12.5	73.2	1.8	3.6	3.6	0	9	1		56		00362870
-Trader Joe's Soft & Juicy Mandarins	350	0	90	0	75	5		188	3	220	40		00980265
+Outshine Fruit Bars Mango	99	0	24.3	0	24.3	0.4	0	2	4	410 412	70		0041548751504	bar:70
+Trader Joe's Organic Pasta Radiatore of Many Colors	357	12.5	73.2	1.8	3.6	3.6	0	9	1		56		00362870	z:2.8
+Trader Joe's Soft & Juicy Mandarins	350	0	90	0	75	5		188	3	220	40		00980265	piece:3.3
 V8 ENERGY Peach Mango	21	0	5.1	0	4.6			17	4	330 955	237	1	0051000196200
-Solely Mango fruit jerky	348	4.3	82.6	0	52.2	4.3	0	65	1		23		0850052997281
+Solely Mango fruit jerky	348	4.3	82.6	0	52.2	4.3	0	65	1		23		0850052997281	strip:23
 REWE Bio Mandel Drink	16	0.7	0	1.4	0	0	0.2	48	4	412	1000	1	4070308043050
 Bolthouse Farms Amazing mango fruit juice smoothie	58	0.4	13.8	0	12.5	0.8	0	6	4		240	1	0071464309527
-Member's Mark Dried Mangos	350	2.5	87.5	0	77.5	2.5	0	76	4	330 422	40		0078742292298
+Member's Mark Dried Mangos	350	2.5	87.5	0	77.5	2.5	0	76	4	330 422	40		0078742292298	piece:8
 Mogu mogu 25% mango juice with Nata de Coco	36	0	8.9	0.1	7.8	0	0	12	4	102 110 211 330	200	1	8850389105467
 Food for Future Bio Mandeldrink	15	0.6	0	1.3	0	0.5	0.1	48	-			1	22964892
 MANGO Juicy Juice 100% JUICE	46	0	11.7	0	11.2			6	4	330	240	1	0889497118883
@@ -171,7 +171,7 @@ Dairy Manor Lactose Free Semi-Skimmed Milk Drink	40	3.1	3.4	1.5	3.4	0.2	1	40	1		
 Fage fruits mango & fruit	105	7.3	10	4	9.2	0	2.9	0	4				5201054057346
 Yeo Valley Kefir Mango & Passion Fruit	66	3.5	9.2	1.6	7.7	0	1	59	4		100	1	5036589254874
 Chergui Fawakih Mangue 900ml	55	1.5	12.1	0	10.5	0	0	25	4	330 440	900	1	6111126001605
-Monster Juiced Mango Loco	48	0	12	0	11			20	4	160a 202 211 330 331 332 401 415 955	500	1	5060517885137
+Monster Juiced Mango Loco	48	0	12	0	11			20	4	160a 202 211 330 331 332 401 415 955	500	1	5060517885137	can:500
 Dairy manor Fresh double cream	467	1.5	1.6	50.5	1.6	0.5	31.4	20	1		100		20257415
 Mercadona Mantequilla sin sal	730	0.5	0.8	82	0.8		56	20	2		100		8480000207166
 Maribel Mandelmus /Purée d'amandes blanches	656	25	3.3	58	3.3	8.4	5.7	4	1		100		4056489658825
@@ -179,20 +179,20 @@ Robinsons Fruit Creations: Orange & Mango	2	0	0	0	0		0	12	4	202 223 296 330 331 
 Kirkland Sparkling Orange Mango Carbonated Flavored Water	1	0	0	0					4	102 110 212 330 414 445 955	503	1	0096619995486
 Milbona HIGH PROTEIN Yogurt Passion Fruit, Mango & Papaya	88	12.4	8.7	0.4	6.3	0.5	0.3	24	4		200		4056489710851
 Dairy Manor Double Cream	510	1.7	1.7	55.3	1.7	0	34.3	27	1		30	1	4056489899020
-Kirkland Dark Chocolate Covered Mangoes	429	3.6	71.4	14.3	46.4	3.6	8.9	107	4	322	28		0096619129133
+Kirkland Dark Chocolate Covered Mangoes	429	3.6	71.4	14.3	46.4	3.6	8.9	107	4	322	28		0096619129133	piece:14
 Member's Mark Dried Mango Slices	317	4.9	85.4	0	61	2.4	0	110	3	220	41		0193968457013
-Synergy Mystic Mango	13	0	3.4	0	3.4			2	3		473		0722430500164
-Trader Joe's Chicken-Less Mandarin Orange Morsels	206	15.6	21.8	6.1	11.8	5.3	0.4	553	4	306 330 341 450 461 500	262		00978972
+Synergy Mystic Mango	13	0	3.4	0	3.4			2	3		473		0722430500164	bottle:473
+Trader Joe's Chicken-Less Mandarin Orange Morsels	206	15.6	21.8	6.1	11.8	5.3	0.4	553	4	306 330 341 450 461 500	262		00978972	bag:262
 Chergui creme 🥭 mangue	100	3.5	15	2.9	13.2		0.3	0	4		110		6111126001865
 Health-Ade Kombucha Mango Lemonade	17	0	4.2	0	4			0			473	1	0811184032240
-Kirkland Organic Dried Mangoes	350	2.5	85	0	60	5	0	0	1		40		0196633897077
+Kirkland Organic Dried Mangoes	350	2.5	85	0	60	5	0	0	1		40		0196633897077	cup:80
 Laird Superfood Creamer With Lion's Mane	133	0	20	6.7	20	0	6.7	100	4		15	1	0810005134606
 Marks & Spencers Lion's Mane	40	0	10	0	10	0.5		4	1		100	1	5059572003341
 That's it Mini Fruit Bars Apples + Mangoes	300	0	75	0	65	10	0	75	3		20		0810090990262
 Roar Electrolyte Infusions, Mango Clementine	4	0	2.5	0	0.8	0	0	21	4	296 330 960 968	240		0851949004334
-Made In Nature Organic Dried Mangoes	275	5	70	0	50	5	0	0	1		40		0720379504090
-Bubly Burst Mango Lime	1	0	0	0	0			2	-		500	1	0012000240669
-It's Giving Gut Friendly Soda Mango & Passionfruit	15	0	2.4	0	2.3	1.8	0	39	-		330	1	5070004211608
+Made In Nature Organic Dried Mangoes	275	5	70	0	50	5	0	0	1		40		0720379504090	cup:120
+Bubly Burst Mango Lime	1	0	0	0	0			2	-		500	1	0012000240669	bottle:500
+It's Giving Gut Friendly Soda Mango & Passionfruit	15	0	2.4	0	2.3	1.8	0	39	-		330	1	5070004211608	can:330
 Way Up Manteiga De Amendoim	624	28	11	50					-				5601312107873
 Mercadona Mantequilla sin sal añadida	744	0.6	1	82	1		55	12			30		8402001017735
 Solevita Pineapple melon mango and passion fruit	48	0.6	10.8	0.1	10.5	0.7	0	40	1		200	1	4056489217411
@@ -204,42 +204,42 @@ Mercadona Barritas de Espelta Sabor Manzana 0%	346	6.1	55	6.1	4.8	24	0.7	104	4	3
 Taifun Tofu Curry Mango	185	17	7	9.5	5.1	8	1.5	640	3		100		4012359010131
 Great Value Mango Chunks	57	0.7	15	0	12.1	1.4	0	0			140		0681131913966
 Ginger Delights Ginger Mango Candy	4	0	1	0		0		0	4		1		4688357190016
-PC • Loblaws Mango & Cardamom Flavour Dark Chocolate	550	10	52.5	35	32.5	10	22.5	0	4	322	40		0060383036492
+PC • Loblaws Mango & Cardamom Flavour Dark Chocolate	550	10	52.5	35	32.5	10	22.5	0	4	322	40		0060383036492	square:10
 Bai Malawi Mango Antioxidant Infusion	2	0	2.1	0	0.2	0	0	2	4	296 330 960 968	530	1	0813694025699
 Manwich Manwhich sauce	64	1.6	13.6	0	11.2	1.6	0	560	4	330 412 415	125	1	0058807441304
 Minute Maid Peach Mango Real Fruit Beverage	40	0	11.2	0	10.4	0	0	8	4	330 955	250	1	0059600060556
 No Name Stuffed Manzanilla Olives With Pimento Paste	167	1.3	6.7	13.3	0	1	2.7	1267			15		0060383012342
 Philippine Brand Naturellement délicieuses mangues séchées	375	2.5	90	0	55	5	0	162	3	223	40		0716221055810
 Rowse Supahoney : Manuka + Honey + Vitamin C	353	0.1	86.9	0.1	85.9		0.1	0	2				5011273005444
-Western Family Mango Chunks	57	0.7	15	0	13.6	1.4	0	2	1		140		0062639284336
+Western Family Mango Chunks	57	0.7	15	0	13.6	1.4	0	2	1		140		0062639284336	cup:140
 Bear Ovocné pásky mango	275	1.9	63	0	42	10	0	0			20		5060139431033
 Fanta mangue / fruit du dragon	26	0	6.1	0	6.1	0	0	0	4	160 202 296 300 330 412 960a	330	1	5449000247872
 Capilano MGO-100 Manuka Honey	300	0	85	0	80	0	0	0			20		0627814011772
 Frooti Mango Drink	64	0	16.3	0	15.7	0.5	0	28	4	160a 202 300 330 331 418	375	1	8902579105013
-Mogu Mogu Mango Flavored Drink With Nata De Coco	51	0	13.1	0	13.1	0		41	4	102 110 211 327 330 418	320		8850389100769
+Mogu Mogu Mango Flavored Drink With Nata De Coco	51	0	13.1	0	13.1	0		41	4	102 110 211 327 330 418	320		8850389100769	bottle:320
 Onken Mango Papaya Passion Fruit	93	3.8	13	2.7	12	1.7	1.7	68	4	100 412 440			7610900037360
-Peace Tea Mango Green Tea	23	0	6	0	5.9	0	0	9	4	330 955	695	1	06787400
+Peace Tea Mango Green Tea	23	0	6	0	5.9	0	0	9	4	330 955	695	1	06787400	can:695
 President's Choice Manuka Honey	300	0.5	80	0	80	0	0	0	2		20		0060383995324
 Synergy Mystic Mango Raw Kombucha	12	0	3.3	0	3.3	0	0	2	3		240	1	0722430500171
 Mamie Nova Le yaourt pêche jaune, framboise, mandarine citron vert, ananas	93	3.4	14	2.5	13.2	0.4	1.6	60	4	407	150		3456770005382
 Yoplait Skyr pêche et mangue	82	7.8	11.7	0.5	11.3		0.1	48	4	440	100		3329770087286
 Brooklea SKYR Icelandic Style Yogurt passionfruit, mango & papaya	82	9.4	10	0.4	8.2	0.5	0.3	44	4		150		4088600528038
-Great Value Splash Orange Mango Juice	22	0.5	5	0	4.5	0	0	2	4	330	200	1	0627735268392
+Great Value Splash Orange Mango Juice	22	0.5	5	0	4.5	0	0	2	4	330	200	1	0627735268392	box:200
 Liberté Kéfir à la mangue	70	3	10.5	1.8	10		1	0	4	160b 440		1	0065684004386
 Manitoba harvest Hemp Yeah! Protein Packed Super Seed Bar	489	22.2	35.6	31.1	17.8		8.9	211	-				0697658692406
 Monster Energy Ultra Fiesta Mango	2	0	1.3	0	0	0	0	0	4	200 210 330 331 950 955 968	100	1	0070847034629
 Mrs. j's Natural Organic Mango Frozen Sorbet Bars	103	0	26.5	0	25	0	0	0	4	410		1	0059749983617
 Sumo citrus mandrin Sumo	64	1.3	14.9	0.2	12.3	1.3	0	2			235		0725422000079
-Comvita Umf 10+ Manuka Honey	60	0	17	0	17						21		9400501003738
+Comvita Umf 10+ Manuka Honey	60	0	17	0	17						21		9400501003738	tbsp:21
 Manitoba Harvest Hemp Yeah! Balanced Protein+Fiber	389	50	25	9.7	2.8	22.2	0	0	1		36		0697658101083
 Mann's Family Favorites Stringless Sugar Snap Peas	41	2.4	7.1	0	3.5	2.4	0	0	1		85		0716519041013
 Nutiva Coconut Manna	733	6.7	26.7	66.7	6.7	20	60	13	2		15		0692752110054
 President's Choice Mango Chunks	64	0.7	15	0.4	13.6	1.4	0	0	1		140		0060383993870
 Alljuice Mango Real Fruit Beverage	48	0	12	0	11.2	0	0		4	330 412 440		1	0774557911118
-Danone Activia Mango Kefir	73	3.1	8.2	3.1	8.2	0.2	2	48	4		280		5060360509235
+Danone Activia Mango Kefir	73	3.1	8.2	3.1	8.2	0.2	2	48	4		280		5060360509235	bottle:280
 Gardein Mandarin Orange Plant-Based Chick'n (Canada)	180	10	26	4.7	12.6	0.7	0.3	192	4	1400 340 414	150		0842234000872
-Glaciers Bilboquet Sorbet Mangue Mango	80	0	19.3	0	19.3		0	28	4	410 412 415	88	1	0628966847943
-Manny's Corn Tortillas	196	3.9	39.2	2	0	3.9	0.4	20	4	1100 280 338 412 415 466	51		0043354276165
+Glaciers Bilboquet Sorbet Mangue Mango	80	0	19.3	0	19.3		0	28	4	410 412 415	88	1	0628966847943	bar:88
+Manny's Corn Tortillas	196	3.9	39.2	2	0	3.9	0.4	20	4	1100 280 338 412 415 466	51		0043354276165	tortilla:25.5
 Thai Honey Mango	325	2.5	80	0	57.5	5	0	238					0889053018602
 Fresh n Pure Peach Mango Carrot 100% Juice	44	0.4	10.4	0	8.8			10	4		250	1	0067311615958
 Gerber Oat Banana & Mango	429	10.7	67.9	12.5	21.4	7.1	0	232	3	340	28		0065000133615
@@ -247,27 +247,27 @@ Mandys Vinaigrette Tamari	667	6.7	6.7	66.7	0		8.3	633	-			1	0628055455264
 Nutty & Fruity Organic Dried Mango	325	5	72.5	0	52.5	5	0	0	1		40		0819496029170
 Tropicana Orange et mangue	48	0	11.2	0	10.4		0	0	-			1	0048500021552
 Compliments Mango Mania	64	0.7	14.3	0.4	13.6	1.4	0	0	1		140		0055742504309
-Le Glacier Bilboquet Mango Sorbet	80	0	19.3	0	19.3	0	0	28	4	410 412 415	88	1	0628966203121
+Le Glacier Bilboquet Mango Sorbet	80	0	19.3	0	19.3	0	0	28	4	410 412 415	88	1	0628966203121	bar:88
 Trader Joes Mandeln	611	18	5.3	54	3.7	16	4.2	4					4068706779534
 Irrésistible Mango chunks	57	0.7	15	0.4	13.6		0	0	-				0059749876001
 M'lord Mandarines	70	0.4	17.3	0	16.2		0		-				0055789001366
-Pc Organic raw kombucha Mango Tumeric	6	0	1.5	0	1.3			2	-		473	1	0060383019334
+Pc Organic raw kombucha Mango Tumeric	6	0	1.5	0	1.3			2	-		473	1	0060383019334	bottle:473
 Rise Kombucha Peach & Mango	14	0	3.4	0	3.4		0	0	-				0818762002015
 Selection Mango Nectar	52	0	13.2	0	12.4		0	10	-				0059749969871
-Compliments Mandarin Oranges in Juice Made From Concentrate	53	0.4	12.4	0	9.8	0	0	0	-		112	1	0055742573190
-Farmer’s Market FM Mango slices	333	0	85.7	0	73.8	2.4	0	83	-		42		0061483007450
+Compliments Mandarin Oranges in Juice Made From Concentrate	53	0.4	12.4	0	9.8	0	0	0	-		112	1	0055742573190	contenant:112.5
+Farmer’s Market FM Mango slices	333	0	85.7	0	73.8	2.4	0	83	-		42		0061483007450	sclice:8.4
 Unico Stuffed Manzanilla Olives	133	0.7	0	13.3	0		2	2067	4	202 270 330 401 412			0067800004997
 GoGo SqueeZ Variety Pack (Apple Apple, Apple Raspberry Lemon Twist, Apple Mango)	67	0.4	17.8	0.4	14.4		0	0	-				0848860047830
 Manba Classic Creamy	600	26.7	26.7	46.7	6.7		6.7	200	-				0628233690531
 Remedy Kombucha Mango Passion	2	0	1.5	0	0		0	0	-				9350271002168
 La Mandorle Coco cuisine (6 % MG)	60	0.3	1.5	6	0.2		5.5	4	4	412		1	3760030726123
 Apple peach mango	39	0.2	8.9	0	6.7	1.1	0	0	-				0059749977500
-Bibigo Beef Bulgogi Mandu	229	8.6	22.9	11.4	4.3	1.4	4.3	543	-		70		0807176712535
-Great Value Manzanilla Sliced Green Olives	156	1.2	6.2	15.6	0	6.2	3.1	1312	-		16		0628915553222
+Bibigo Beef Bulgogi Mandu	229	8.6	22.9	11.4	4.3	1.4	4.3	543	-		70		0807176712535	piece:35
+Great Value Manzanilla Sliced Green Olives	156	1.2	6.2	15.6	0	6.2	3.1	1312	-		16		0628915553222	tbsp:8
 Great Value Manzanilla farcies	107	1.4	0	10.7	0	0	2.1	1500	-				0628915553246
-Hamburger Helper 3 Cheese Manicotti	349	9.3	72.1	2.3	14	2.3	0.2	1442	-		43		0652729710458
+Hamburger Helper 3 Cheese Manicotti	349	9.3	72.1	2.3	14	2.3	0.2	1442	-		43		0652729710458	package:172
 Mango & chilli pickle	133	0	13.3	10	6.7		0	4933	-				8906001055389
-Mango Passion Fruit White Claw Zero	3	0	0.6	0	0.6	0	0	18	-		355	1	0848819070025
+Mango Passion Fruit White Claw Zero	3	0	0.6	0	0.6	0	0	18	-		355	1	0848819070025	canette:355
 Manuka Honey	300	0	85	0	80		0	0	2				0627814011888
 Orange mango	400	5.7	68.6	12.9	28.6		5.7	86	-				0885320010652
 Apple + Mango	53	0.3	13.3	0.2	13	0.3	0		-				0771344001083
@@ -281,41 +281,41 @@ La Mandorle Lait d'amande	37	2	0.5	3	0.3	0.5	0.3	0	4	407	200		3760030725119
 Forest Feast Preda Fair Trade Dried Mango Slices	332	2.2	86.5	0.5	69.5	4.5	0.2	4	1		332		5022374046663
 Compal Mangue	48	0	12	0	10.6	0	0	0	3	300 330	240	1	5601151978634
 Graham's Passion Fruit, Mango & Papaya	90	12.4	8.9	0.5	6.5	0.1	1.5	24	4		100		5025840005553
-Trader Joe's Just Mango Slices	342	0	84.2	0	57.9	5.3	0	0	1		38		00943291
-Cuties - Seedless California Mandrins - Easy Peel	54	0.6	13.1	0.3	10.7	1.8	0	0			168		0014668340019
-Stonyfield Organic Whole Milk Pear Spinach Mango	101	5	12.1	3	9.1	0	2	81	4	440	99		0052159703363
+Trader Joe's Just Mango Slices	342	0	84.2	0	57.9	5.3	0	0	1		38		00943291	piece:9.5
+Cuties - Seedless California Mandrins - Easy Peel	54	0.6	13.1	0.3	10.7	1.8	0	0			168		0014668340019	clementine:84
+Stonyfield Organic Whole Milk Pear Spinach Mango	101	5	12.1	3	9.1	0	2	81	4	440	99		0052159703363	pouch:99
 Archer Grass-Fed Beef Jerky Mango Habanero	250	35.7	17.9	1.8	14.3	0	0	500	3		28		0853016002410
-Cuties Seedless Clementine Mandarins	102	1	22	0.5	18	3	0	0			168		0014668350018
-Manwich	62	1.6	14.1	0	9.4	1.6	0	500	3		64		0027000442050
-Talenti Alphonso Mango Sorbetto (non-dairy)	122	0.8	30.5	0	26.7	1.5	0	0	4	410	131		0186852000846
+Cuties Seedless Clementine Mandarins	102	1	22	0.5	18	3	0	0			168		0014668350018	clementine:84
+Manwich	62	1.6	14.1	0	9.4	1.6	0	500	3		64		0027000442050	cup:256
+Talenti Alphonso Mango Sorbetto (non-dairy)	122	0.8	30.5	0	26.7	1.5	0	0	4	410	131		0186852000846	cup:196.5
 Body Armor Lyte Peach Mango Sports Drink	4	0	1.1	0	0.4	0	0	6	4	296 330 340 414 445 960	473		0810113833309
 Bucked Up Peach Mango Lightly Carbonated Protein	28	7	0	0	0	0	0	3	4	202 211 296 330 955	355	1	0810131955571
-Chobani Mango Yogurt zero sugar	56	7.2	4.3	1.1	3.9	0.2	0.6	39	4	412 440	414	1	0818290015655
-Hungry-Man Boneless Fried Chicken	167	5.9	17.4	8.1	5.7	1.5	1.5	280	4	150a 160a 222 321 330 415 450 471 500 621	454		0051000062765
+Chobani Mango Yogurt zero sugar	56	7.2	4.3	1.1	3.9	0.2	0.6	39	4	412 440	414	1	0818290015655	bottle:414
+Hungry-Man Boneless Fried Chicken	167	5.9	17.4	8.1	5.7	1.5	1.5	280	4	150a 160a 222 321 330 415 450 471 500 621	454		0051000062765	package:454
 Nature Nate’s honey New zealand manukau honey	333	0	81	0	81	0	0	0			21		0038778001202
-Protein Pop Plus Clear Protein Drink Mango Peach	38	8.8	0.9	0	0	0		28	4	296 330 338 960	340		0690819780127
+Protein Pop Plus Clear Protein Drink Mango Peach	38	8.8	0.9	0	0	0		28	4	296 330 338 960	340		0690819780127	can:340.2
 Saint James Organic brewed tea classic mango	0	0	0.2	0	0	0	0	15	4	960	473	1	0850032072182
-Siggi’s Mango Passionfruit Skyr	93	10	10	1.3	7.3	0	0.7	33	4	440	150		0840290700149
-Trader Joe's Greek Yogurt Apricot Mango	133	3.3	13.3	7.3	10.7	0	4.7	40	4	330 440	150		00772914
+Siggi’s Mango Passionfruit Skyr	93	10	10	1.3	7.3	0	0.7	33	4	440	150		0840290700149	cup:150
+Trader Joe's Greek Yogurt Apricot Mango	133	3.3	13.3	7.3	10.7	0	4.7	40	4	330 440	150		00772914	container:150
 Aeroplane Jelly Lite Mango Passionfruit Flavour	6	1.2	0	0					4	102 129 297 330 331 428 950 952 955	125		9300619571689
 Las Parcelas de Valdivia Mantequilla	743	0.7	0.6	82	0.6		52.6	600	2		5		7802910008656
-That's it. 1 Apple + 1 Mango Fruit Bar	286	0	77.1	0	65.7	8.6	0	71	1		35		0850397004071
+That's it. 1 Apple + 1 Mango Fruit Bar	286	0	77.1	0	65.7	8.6	0	71	1		35		0850397004071	bar:35
 peelZ Mandarins	47	0.8	12	0.1	9.2	1.8		9	1		74		0091636000021
 Bettergoods Orange Mango Sparkling Water	0	0	0	0	0	0	0	0	4		355	1	0194346192977
-Peelerz Gummy mango	357	3.6	85.7	0	53.6	0	0	143	4	102 110 171 296 330 331 407 420 422 428 440 903	28		0810051807974
+Peelerz Gummy mango	357	3.6	85.7	0	53.6	0	0	143	4	102 110 171 296 330 331 407 420 422 428 440 903	28		0810051807974	piece:7
 Sojasun Skyr Mangue Passion	88	5.7	10	2.7	9	0.4	0.4	44	4				3273221121169
-Trader Joe's Mandu Korean Potstickers	133	6.7	26.7	0	2.7	2.7	0	653	4		75		00827621
+Trader Joe's Mandu Korean Potstickers	133	6.7	26.7	0	2.7	2.7	0	653	4		75		00827621	potsticker:25
 Bolthouse Farms Amazing Mango 100% Juice Smoothie	58	0.4	13.6	0.1	11.6	0.4	0	4	4		450	1	0071464309503
-Calbee HARVEST SNAPS Baked Black Bean Snacks Sweet & Spicy Mango Chile Lime	140	4	16	6	3	3	0.5	115	4	304 330	28		0071146002319
-Fruit Riot Sour Mango With Strawberry Peach	179	0	25	7.1	21.4	0	7.1	0	4	296 330	28		0850050515081
+Calbee HARVEST SNAPS Baked Black Bean Snacks Sweet & Spicy Mango Chile Lime	140	4	16	6	3	3	0.5	115	4	304 330	28		0071146002319	piece:1.3
+Fruit Riot Sour Mango With Strawberry Peach	179	0	25	7.1	21.4	0	7.1	0	4	296 330	28		0850050515081	piece:9.3
 Lidl Mango And Vanilla Yogurt	154	2.4	14.4	9.6	13.9	0.3	6.6				150		4335619005778
 Simply Mango Juice Drink	42	0	11	0	10.6	0.2	0	6	4		237	1	0025000136429
-Wedderspoon Raw Manuka Honey KFactor 16	333	0	81	0	76.2	0		8			21		0814422020054
+Wedderspoon Raw Manuka Honey KFactor 16	333	0	81	0	76.2	0		8			21		0814422020054	tbsp:21
 Manischewitz Potato Pancake Mix	375	8.3	75	4.2	0	0	0	2083	3		24		0072700000642
 Monster mango loco	48	0	11	0	11	0	0	28	4	160a 202 211 290 296 330 331 332 414 415 955			5056784916834
 Mamie Nova Le Yaourt Mandarine Citron Vert	98	3.5	15.1	2.6	14		1.7	112	4	407	150		3456774758772
 Manicera	67	0	0	7	0	0	4	197					7460193700270
-Tuscan Garden Stuffed Manzanilla Olives With Pimento	179	0	0	17.9	0	0	3.6	0	4	330 401 412	14		4061462959653
+Tuscan Garden Stuffed Manzanilla Olives With Pimento	179	0	0	17.9	0	0	3.6	0	4	330 401 412	14		4061462959653	olive:3.5
 Deliet Vegan Collagen Konjac Jelly Mango	6	0	0	0			0		-		100		8809100016575
 Pol's Fruit Mix mango ananas çilek muz elma	330	5	75	0	70	8.5	0	0	-				8682169337542
 Spindrift Yuzu Mandarin 12 Fl Oz	2	0	0.3	0	0.3	0	0	0	-		355	1	0850017142756
@@ -327,8 +327,8 @@ Picard La mangue-passion	101	0.5	25	0.5	24	0.5	0.1	4	3				3270160840250
 Conad Mela, Pesca e Mango	60	0.6	14.7	0.2	13	1.7			-				8003170106680
 Grand frais Mélange Manhattan	504	19	19	34	6.4	23	4.3		-		10		12887116
 Farmer Kerne, Dattel & Mandel	490	18.7	26.7	32.3	17	9.7	3.7	0	-		30		7613312508756
-Natures intent Dark chocolate enrobed mandarins	393	3.6	67.9	17.9	57.1	7.1	12.5	214	-		28		0860009489332
-Volupta Mango Passion Fruit Squares	333	3.3	83.3	0	63.3	10		17	-		30		0850006616381
+Natures intent Dark chocolate enrobed mandarins	393	3.6	67.9	17.9	57.1	7.1	12.5	214	-		28		0860009489332	piece:4.7
+Volupta Mango Passion Fruit Squares	333	3.3	83.3	0	63.3	10		17	-		30		0850006616381	piece:10
 the Manna Barley Rusks	360	13.4	66.2	1.8	4.5	12.7	0.4	600			17		5201882006721
 Capsa Food Mantequilla Tradicional	744	0.6	1	82	1		55	12			100		8410297132209
 Mannapain Petit Pains grillés Froment	407	9.5	73	7.8	8.6	3.5	0.7	400	4	300			26095530
@@ -346,7 +346,7 @@ Sharwood's Mango Chutney	252	0.5	60.9	0.5	50.9	1.2	0.2	1062	3	260	100		500019752
 Galbusera Biscotti con Frutta/ Albicocca, arance, mandorle	472	9.6	57.9	20.5	21	8	2.7	240	4	330 450 500	12		8002190006512
 Bio Me Mango prebiotic yoghurt	82	5	8	3	8	2	2.4	10	4				5060853640025
 Dairy Mano4 Whole Milk	66	3.5	4.7	3.7	4.7	0	2.4	43	1				4056489899143
-Rowntrees Mango Ice Lolly	80	0.3	19	0.3	16	0	0	0	4	160a 330 410 412	70		8606018618439
+Rowntrees Mango Ice Lolly	80	0.3	19	0.3	16	0	0	0	4	160a 330 410 412	70		8606018618439	lolly:70
 Envia Spécialité Laitière Mangue	51	7.4	4.3	0.2	4	0.2	0.1	39	4	950 955	200		4056489814788
 LactAçores Manteiga	733	0.5	0.6	81	0.6	0	58	720	2		5		5601883000351
 Kombucha mangue passion	11	0	2.5	0	2.5		0	0	3			1	3760192493857
@@ -360,54 +360,54 @@ Manomasa Chipotle & lime	513	7.1	55.5	27.6	2	6.5	2.6	157	4	160c 330			5017764003
 Celsius Sparkling Mango Lemon	3	0	0	0	0	0	0	0	4	950 955	355	1	6430056289892
 Focuswater Active Pineapple & Mango	17	0	4	0	4		0	0	4	160a 330	500		7640151498092
 Fulbito mani	489	7	56	26	31	2.6	12	141	4	282 322 341 471 477 500 503	30		77902320
-Mercadona Barritas de cereales mango	345	5.5	60	5.5	13	20.5	0.5	195	-		20		8402001021404
-Trader Joe's Organic Dried Mango	325	2.5	77.5	0	65	5	0	0	1		40		00517539
+Mercadona Barritas de cereales mango	345	5.5	60	5.5	13	20.5	0.5	195	-		20		8402001021404	bar:20
+Trader Joe's Organic Dried Mango	325	2.5	77.5	0	65	5	0	0	1		40		00517539	piece:5
 Florida's Natural Premium Peach Mango	38	0	9.3	0	8.9	0	0	4	4	330 960	240	1	0016300169286
 Innocent Mangoes, Apples & Passion Fruits Fruit Smoothie	51	0	12	0	10	1.2	0	0	1		150	1	5038862304504
 Michel et Augustin Vache à boire Mangue	70	2.9	12	1.2	9.8	0.5	0.9	32	4		250	1	3760122960848
 Tesco Mango	330	2.3	73.5	1.4	51.6	7.4	0.4	40	3	220	30		10067819
 Mantequerias Arias Sau Burgo de Arias	54	11	3.6	0	0	0	0	0	3				8413100611182
-Trader Joe's Mango Chunks	57	0.7	15	0.4	13.6	1.4	0	0	1		140		00375320
+Trader Joe's Mango Chunks	57	0.7	15	0.4	13.6	1.4	0	0	1		140		00375320	piece:8.8
 Celsius Sparkling mango lemonade	0	0	0	0				4	4	170 202 211 330 950 955	330	1	9415767053618
 Dole Mandarin Oranges	31	0.8	7.8	0	3.9	0.8	0	0	4	330	113		0038900042714
 Patak's Hot Mango Pickle	258	2.8	7.4	22	3.5		1.6	3280	3	260			5011308000017
-Trader Joe's Organic Dried Ataulfo Mango	350	2.5	80	1.2	27.5	7.5	0	0			40		00752534
+Trader Joe's Organic Dried Ataulfo Mango	350	2.5	80	1.2	27.5	7.5	0	0			40		00752534	piece:6.7
 Bai Brands Pilavo Pineapple Mango Drink	2	0	2.1	0	0.2	0	0	2	4	296 330 960 968	530	1	0813694026337
-Bean Fruits Gently Baked Mango	317	3	79	0.6	57	8	0.3	28			35		5060139436564
+Bean Fruits Gently Baked Mango	317	3	79	0.6	57	8	0.3	28			35		5060139436564	pack:35
 Manger Juste Pâte à tartiner Amande Caramélisée	600	21	32	44	20	8	3.9	0	3				3700146221785
 Piacersi CONAD Crema 100% Mandorle	616	24	4.8	54	3.5	12	5.3	12	1				8003170106192
 Solevita Apple & Mango Juice not from concentrate	44	0	10.5	0	10.1	0.4	0	0	1	300	100	1	4335619063730
 Taste Of India Mango Chutney	251	0.5	61.2	0.5	57.6	0.5	0.1	3	3	260	100		4056489712459
-Unilever Creamy Mango Greek Yogurt Bar	129	6.5	22.6	0	19.4	0	0	81	4	410 412	62		0850001974684
+Unilever Creamy Mango Greek Yogurt Bar	129	6.5	22.6	0	19.4	0	0	81	4	410 412	62		0850001974684	bar:62
 Chobani Vanilla Greek Yogurt Mango Passion Fruit	100	6.7	14	1.7	12.7	0.7	1	53	4	410 412 440	150		0818290018540
 Dairy Manor Dairy Cream	298	2.3	7	29	7	0	20	31	4	407 471 942	100		4056489986805
 Goya Pitted Manzanilla Spanish Olives	200	0	0	20	0	0	6.7	1600	3	270	15		0041331013192
 Mandy's Beurre de cacahuètes	583	25	8.2	48	3.3	11	8.7	372	3				3545360020666
 Manilife Coca Dusted Peanuts	545	20	36	34	29	7.9	6	360	3		25		5060560281214
 Manischewitz Matzo Ball Mix	312	6.2	68.8	0	0			1875	3	341 500	16		0072700000079
-Manischewitz Matzos Original	393	9.1	84.8	1.5	3	3	0	0	3		33		0072700000031
+Manischewitz Matzos Original	393	9.1	84.8	1.5	3	3	0	0	3		33		0072700000031	matzo:33
 Nutty & Fruity Chili Tamarind Mango	357	0	85.7	0	64.3	0	0	500	4	220 330	28		0819496029286
 President's Choice Mangoes, Strawberries & Peaches Fruit Blend	43	0.7	11.4	0	8.6	1.4	0	0	1	330	140		0060383194352
-Silk Peach Mango Yogurt	80	4	11.3	2.3	8	1.3	0	57	4	160b 306 330 340 440	150		0025293002760
-Silver Swan Manufacturing Special soy sauce	55	4	8	0.5	0		0	7	4	150c 202	15	1	0079809001624
+Silk Peach Mango Yogurt	80	4	11.3	2.3	8	1.3	0	57	4	160b 306 330 340 440	150		0025293002760	container:150
+Silver Swan Manufacturing Special soy sauce	55	4	8	0.5	0		0	7	4	150c 202	15	1	0079809001624	tbsp:15
 Simple Truth Organic Sun-Ripened•dried Mangoes Unsulfured	325	2.5	77.5	0	57.5	5	0	0	1		40		0011110120045
 Trader Joe's Dark chocolate mango & passion fruit creme thin cups	567	6.7	50	40	40	6.7	26.7	0	4	160a 322 330	30		00782197
-Trader Joe's Mandarin Style Orange Chicken Bowl	146	7.6	22.8	3.3	5.4	1.6	1.4	184	4		369		00645270
+Trader Joe's Mandarin Style Orange Chicken Bowl	146	7.6	22.8	3.3	5.4	1.6	1.4	184	4		369		00645270	bowl:369
 Bolhouse farms Amazing mango	58	0.4	13.8	0	12.5		0	4	4		240	1	0071464309510
 Bragg Vinagre de Manzana Organico	0	0	0	0	0	0	0	0	2		100	1	0074305200007
 Celsius Fantasy Vibe Sparkling Mango Maracuja Edition	3	0	0.6	0				1	4	330 955	355	1	0889392000597
 GoGo SqueeZ Apple Mango Fruit Sauce	67	0.4	14.7	0.4	13.3	1.1	0	0	1		90		0890000001257
-Manischewitz Matzos	375	9.4	84.4	1.6	0	3.1	0	0	3		32		0072700000161
-Solely Organic Dried Fruit Mango Halves	325	2.5	80	0	57.5	7.5	0	25	1		40		0850023073587
+Manischewitz Matzos	375	9.4	84.4	1.6	0	3.1	0	0	3		32		0072700000161	matzo:32
+Solely Organic Dried Fruit Mango Halves	325	2.5	80	0	57.5	7.5	0	25	1		40		0850023073587	piece:20
 Trader Joe's Spicy Mango Habanero Guacamole	117	0	10	8.3	3.3	3.3	0	400	3	260	30		00810678
 Dole Mandarin Oranges in Light Syrup	89	0.7	20.3	0	16.3	0.8			3	330	123		0038900042059
-Foco Mangosteen Juice Drink	49	0.1	11.7	0	11.7	0	0	13	1	330	350	1	0016229909048
+Foco Mangosteen Juice Drink	49	0.1	11.7	0	11.7	0	0	13	1	330	350	1	0016229909048	can:350
 Vivo 100% Jugo de Manzana	34	0.2	8	0.1	7.9		0.1	5			200	1	7802575226815
 International Delight Manhattan Hazelnut Mocha Creamer	100	0	6.7	6.7	0	0	3.3	0	-			1	0036632078964
 Marks & Spencers Greek style yogurt with mango & passion fruit	107	5	16.7	5.5	14.6	0.5	3.6	48	-				29481477
 Profood Dried Mangoes	375	2.5	90	0	55	5	0	162	3		42		0716221050846
 365 Whole Foods Market Organic Orange Peach Mango Juice	46	0.4	11.7	0	9.6	0	0	4	4		240	1	0099482532727
-A-Sha Asha Mandarin Noodle	326	11.6	66.3	2.6	5.3	2.1	0	1474	3		95		4715635850314
+A-Sha Asha Mandarin Noodle	326	11.6	66.3	2.6	5.3	2.1	0	1474	3		95		4715635850314	package:95
 Alpura Mango	95	3.1	15.5	2.3	15.5	1	1.5	48	4	410 428			7501055914524
 Annie's Organic Minis Strawberry Mango Cherry	316	0	78.9	0	52.6			211	4	100 330 331 440 903	19		0013562127559
 Arizona Mucho Mango	42	0	10	0	9.6		0	0	4	330			0613008751333
@@ -416,66 +416,66 @@ Mott’s Zero sugar peach mango	0	0	0	0	0	0	0	21	4	160a 330 960	240	1	0014800009
 Solely Mango & Orange Fruit Gummies	300	0	70	0	35	0	0	0	4		20		0850023073013
 Sun Tropics Mango nectar	54	0	13.8	0	12.1	0.4	0	0	4	330	240	1	0829354101542
 Trader Joe's Many Things Snack Mix	486	11.4	57.1	22.9	8.6	5.7	4.3	771	4	306 412 415	35		00666237
-Body Armor BodyArmor Orange Mango	22	0	5.2	0	5.2			6	4	160e 330 340 414 445	591	1	0810113830001
+Body Armor BodyArmor Orange Mango	22	0	5.2	0	5.2			6	4	160e 330 340 414 445	591	1	0810113830001	bottle:591
 BodyArmor Body Armor Orange Mango 12 Fl Oz	23	0	5.9	0	5.9			8	4	160e 330 340 414 445	355	1	0858176002812
 Bubbl'r Blood Orange Mango Mingl'r	1	0	1.7	0	0	0	0	6	4	202 212 330 331 440 968	355		0028435399193
 Deep Lassi mango	71	2.1	12.1	1.5	11.7	0.4	1	31	-		240	1	0011433136129
 Garcia Baquero Spanish Cheese Plate: Manchego, Semi-Soft Goat & Iberico Cheese	429	25	3.6	35.7	0		25	786	3				0812315014135
-Gatorlyte Rapid Rehydration Electrolyte Beverage Pineapple Mango	8	0	2	0	2	0	0	83	4	102 129 327 330 960	591	1	0052000063547
+Gatorlyte Rapid Rehydration Electrolyte Beverage Pineapple Mango	8	0	2	0	2	0	0	83	4	102 129 327 330 960	591	1	0052000063547	bottle:591
 Gerber TEETHERS Mango Banana Carrot	375	0	87.5	0	12.5		0	62	4	306 322			0015000049669
 Inproba Ketjap Manis	156	4.4	34	0	34		0	4052			15	1	8710518734442
 Parle International Frooti Mango Drink	65	0	16	0	16	0.5	0	28	3	300 330	200	1	8902579100025
 Peeled Snacks Mango	325	5	72.5	0	52.5		0	0					0850005425007
 Sunrays Mandarins	53	0.6	13.1	0.3	10.2	1.7	0	2			176		0857169005878
-Trader Joe's Greek Nonfat Yogurt Mango	87	8	13.3	0	11.3	0	0	40	4	330	150		00978606
+Trader Joe's Greek Nonfat Yogurt Mango	87	8	13.3	0	11.3	0	0	40	4	330	150		00978606	container:150
 Coop Mandeln geschält gemahlen	624	22	5.4	54	3.5	14	4.1	0	-				7627535315299
-Great Value Stuffed Manzanilla Olives with Minced Pimento	179	0	0	16.7	0	0	3.3	1667	4	270 401 412	15		0078742369747
+Great Value Stuffed Manzanilla Olives with Minced Pimento	179	0	0	16.7	0	0	3.3	1667	4	270 401 412	15		0078742369747	olive:3
 Häagen-Dazs Mango Ice Cream	238	2.9	28.6	12.4	26.7	1	7.6	48	4	440	105		0074570462032
-Nonnis Mango Coconut Almond Thin Cookies	435	13	65.2	15.2	34.8	4.3	6.5	261	4	330	23		0718604000240
+Nonnis Mango Coconut Almond Thin Cookies	435	13	65.2	15.2	34.8	4.3	6.5	261	4	330	23		0718604000240	pack:23
 Sultana Fruit Biscuit Mango Passievrucht smaak	376	5	71.4	7.2	30.8	4.5	0.7	169	-		44		8710412046603
 Vita Coco Coconut Water Peach & Mango	25	0	6.2	0	6.2		0	10	1		240		0898999040004
 dmBio Gebrannte Mandeln	520	13	46	30	43	7.1	2.3	4					4070765046243
-365 Everyday Value Mandarin Oranges In Pear Juice From Concentrate	58	0	12.3	0	11.6	0.7	0	4	1	330	138		0099482441678
-365 Whole Foods Market Organic Mango	326	4.7	69.8	2.3	67.4	4.7	0	0	1		43		0099482475284
-All Wello Cold Pressed Juice- Mango Power	61	0.3	14.8	0	11.5	0.9	0	5			330	1	0860008539045
-Peeled Organic mango gently dried fruit, mango	325	5	72.5	0	52.5	5	0	0	1		40		0185889000652
+365 Everyday Value Mandarin Oranges In Pear Juice From Concentrate	58	0	12.3	0	11.6	0.7	0	4	1	330	138		0099482441678	cup:276
+365 Whole Foods Market Organic Mango	326	4.7	69.8	2.3	67.4	4.7	0	0	1		43		0099482475284	package:43
+All Wello Cold Pressed Juice- Mango Power	61	0.3	14.8	0	11.5	0.9	0	5			330	1	0860008539045	bottle:330
+Peeled Organic mango gently dried fruit, mango	325	5	72.5	0	52.5	5	0	0	1		40		0185889000652	cup:80
 Aldi Mango Passion Fruit	50	0	12.5	0	12.5		0		4	330 440			4099100127928
 Bubly Burst Peach Mango	2	0	0.2	0				1	4	160a 202 212 330 385 950 955	500	1	0012000230615
 Mana Drink Choco	100	5.1	8.4	4.9	2	1.3	0.5	84	-			1	8596172003441
 Mango Punch Tampico	12	0	3.3	0	2.5		0		4	110 202 296 415 950 961			0095188021299
 Great Value Freeze Dried Mango	393	3.6	92.9	0	75		0	0					0078742362717
 Häagen-Dazs Sorbet exotic mango	112	0.2	26.8	0.2	25.5	0.8	0		-		89		12730300
-Migros Lamate Mango	24	0	6	0	6	0.5		0	-		330	1	7623186843303
+Migros Lamate Mango	24	0	6	0	6	0.5		0	-		330	1	7623186843303	can:330
 Nilo Mango 100% Squeezed Juice	54	0	13.8	0	13.3	0	0	41			240	1	0850048489240
-Priano Spinach & Cheese Manicotti	156	9.9	19.8	6.2	3.1	1.2	3.7	296	4	1104 330	162		4099100170832
+Priano Spinach & Cheese Manicotti	156	9.9	19.8	6.2	3.1	1.2	3.7	296	4	1104 330	162		4099100170832	piece:54
 Santa cruz organic mango lemonade	33	0	8.8	0	8.8	0.1	0	2	4	160a	240	1	0036192122251
 Milsani Highprotein Skyr Drink Mango	51	8.2	3.3	0.4	2.7		0.3		-		330	1	4070757184243
 Saint James Organic Brewed Tea Red Raspberry Classic Mango	0	0	0.2	0	0			3	4	960	473	1	0850032072694
 Okf, Mango Drink, Aloe	21	0	5	0	4.6		0	0	4	110 160a 327 330 331 418 955	237	1	0884394002112
-Huxley Mango Mesa Energy Drink	10	0	2.1	0	2.1			0	4	330 340	340	1	0198168561034
+Huxley Mango Mesa Energy Drink	10	0	2.1	0	2.1			0	4	330 340	340	1	0198168561034	can:340
 Manitoba Harvest Hemp Seed Oil	807	0	6.7	86.7	0	0	6.7	0			15	1	0697658101038
 Boar's Head Manchego Cheese	464	25	0	39.3	0	0	28.6	750	-		28		0042421151640
 GoGo SqueeZ Variety Pack (Apple Apple, Apple Mango Guava, Apple Pineapple	67	0	14.4	0	12.2	1.1	0	0	-				0848860048714
-Great Value Sweetened Dried Mango	321	0	85.7	0	60.7	3.6	0	107	-		28		0194346404124
-Kraft Capri-Sun Peach Mango Punch	45	0	10.2	0	9.6			14	-		177	1	0087684011898
+Great Value Sweetened Dried Mango	321	0	85.7	0	60.7	3.6	0	107	-		28		0194346404124	piece:28
+Kraft Capri-Sun Peach Mango Punch	45	0	10.2	0	9.6			14	-		177	1	0087684011898	pouch:177
 Member's Mark Mandarin Oranges	62	0	15	0	15		0	0	-				0193968066666
 Nectar de Mango cajas	55	0	14	0	10.5		0		4	330 466			0024474313091
-Mandip’s Cheese Pops	278	3.1	31.5	14.8	0.7	0	1.9	561	-		54		00724708
+Mandip’s Cheese Pops	278	3.1	31.5	14.8	0.7	0	1.9	561	-		54		00724708	bun:18
 Oasis Jus orange mangue	48	0.4	12	0	10.4	0	0	6	-		250	1	0067311191513
-Bakoma SKYR z CHIA Mango	86	4.7	14	1.3	12	2	0.9	31	-		150		5900197032974
+Bakoma SKYR z CHIA Mango	86	4.7	14	1.3	12	2	0.9	31	-		150		5900197032974	piece:150
 Mango	15	0	3.7	0	3.7		0		-				6920702088059
 Dairy Manor Filtered Semi-Skimmed British Milk	50	3.6	4.8	1.8	4.8	0	1.1	44	1		200	1	20718121
 Patak's Mango Chutney Sweet 210g Pataks	228	0.4	55.7	0.1	43.6	0	0.1	1192	4	160c 260			5011308510264
 Tesco Mango Chutney	233	0.2	56.6	0.4	52.4	0.7	0.1	1000	3		15		5051898384029
 The Collective Suckies mango & peach	67	4	6.7	2.6	6.1	0	1.6	50	4		90		5056138201760
 Rowse Authentic Manuka	348	0.1	86.9	0.1	85.9		0	40	2				5011273002153
-Brite Pineapple Mango	24	0	5.6	0	5.4		0	0	4		330	1	5060538080283
+Brite Pineapple Mango	24	0	5.6	0	5.4		0	0	4		330	1	5060538080283	can:330
 ManiLife Deep roast crunchy	619	26.4	10.1	50.5	5.5	9.1	6	354					5060560280040
-Brooklea KEFIR YOGURT Mango	86	5	9.2	3.2	8	0	2.1	47	4	330	117		4061463657923
+Brooklea KEFIR YOGURT Mango	86	5	9.2	3.2	8	0	2.1	47	4	330	117		4061463657923	pot:354.5
 GoGo Quinoa Biscuit de quinoa cookies orange et mangue	485	3	60.6	27.3	21.2	0	12.1	182	3	500	33		0896899000395
 Fruitropic Mandarin Orange Whole Segments in Light Syrup, Canned	66	0.6	16.2	0	13.8	0	0	3	3	330	167	1	0063205199078
 Compliments Apple, Peach & Mango, Unsweetened Snack	53	0.3	12.4	0	9.7	0.9	0	0	4		113		0055742545852
-Dole Fruit Cups Mandarin Oranges in Water	33	0.5	7.5	0	5.6	0.9	0	0	4	330 960	107	1	0065250042705
+Dole Fruit Cups Mandarin Oranges in Water	33	0.5	7.5	0	5.6	0.9	0	0	4	330 960	107	1	0065250042705	container:107
 Manitoba Harvest Hemp Hearts, Organic (Shelled Seeds)	600	33.3	3.3	50	3.3	3.3	5	0	1		30		0697658000072
 Naked Mighty Mango Juice Smoothie	61	0.3	14.5	0	11.8	0	0	3	4		296	1	0082592631008
 Joker Mad Energy Tropical Mango Energy Drink	51	0	12.7	0	12.5	0	0	51	4	110 129 212 330 331	473	1	0061500128267
@@ -486,10 +486,10 @@ Solely Oganic mango whole fruit gummies	290	0	70	0	35	5		0	3		20		11544616
 Miriam Shoham Kasturi Mangoes Ripe & Ready	74	0.6	14.3	0.2	12.9	1.6	0	2	1		250		7290003046317
 El Manar Thon entier à l'huile de tournesol	182	16	0	16.1	0	0	3.3	520	3				6194029100293
 Snowcrest Mango chunks	71	0.7	15	0.3	13.6	2.1	0	2	1				0068594810153
-Gia Naturals Alphonso Mango Pulp, Sweetened	160	1	38	0.5	33	6		0	3		167		0881369000012
+Gia Naturals Alphonso Mango Pulp, Sweetened	160	1	38	0.5	33	6		0	3		167		0881369000012	cup:250.5
 Irresistibles Orange, pêche et mangue	50	0	12.4	0	11.6	0.2	0	10	4		250	1	0059749954716
-Kosa Mango Slice in Light Syrup	71	0.7	17.1	0	15	1.4	0	14	3	330	140		0894467000228
-Manitoba Harvest Max Protein Unsweetened	438	62.5	6.2	18.8	6.2	9.4	1.6	47	1		32		0697658690044
+Kosa Mango Slice in Light Syrup	71	0.7	17.1	0	15	1.4	0	14	3	330	140		0894467000228	cup:280
+Manitoba Harvest Max Protein Unsweetened	438	62.5	6.2	18.8	6.2	9.4	1.6	47	1		32		0697658690044	tbsp:8
 Patak's Mango Chicken Cooking Sauce	80	0.8	12.8	2.8	9.6	0.8	0.4	416	4	260 270	125	1	0069276380070
 SunBerry Farms Organic Mango Nectar	56	0	14	0	13.2	0.4	0	4	4	330	250	1	0850039525438
 The Collective Kefir Mango and Turmeric	67	3.2	8.9	1.9	8.1		1.2	45	4		175	1	5056138200435
@@ -506,8 +506,8 @@ Great Value Naturally Flavoured Coconut Mango Creme Cookies	484	3.2	71	19.4	38.7
 Häagen-Dazs Mango Raspberry Ice Cream	248	3.9	26.8	13.7	25.5	0.7	8.5	46	4	440	153		0055000205788
 Jarritos Mango Natural Flavour Soda	38	0	9.5	0	9.5	0	0	3	4	202 290 330	370	1	0090478410104
 Karma Orange Mango Wellness Water	4	0	0.9	0	0.6	0	0	2	4	330 960	532	1	0854651003343
-Kind Bar Healthy grains energy Pineapple Mango	400	7.5	70	12.5	20	10	2.5	250	4	322	40		0602652670633
-Mana Yerba Maté Blackberry & Hibiscus	14	0	3.7	0	3.7	0	0	0	4	330	355	1	0627987384895
+Kind Bar Healthy grains energy Pineapple Mango	400	7.5	70	12.5	20	10	2.5	250	4	322	40		0602652670633	bar:40
+Mana Yerba Maté Blackberry & Hibiscus	14	0	3.7	0	3.7	0	0	0	4	330	355	1	0627987384895	can:355
 Mana pamplemousse	17	0	3.9	0	3.7	0	0	0	4	330	355	1	0627987384840
 Manba Spicy Creamy Peanut Butter	90	4	4	7	1	1	1	30	3		15		0628233690463
 Mango & Almond Dark Lindt Excellence	550	7.5	57.5	32.5	45	7.5	17.5	25	4	322 330 440	40		0743434016079
@@ -519,9 +519,9 @@ Ocean Spray Cranberry Mango Cocktail	44	0	11.6	0	10.8	0	0	4	4	297 300 330 414 44
 President's Choice Mandarin Orange Sparkling Water	0	0	0	0	0	0	0	0	4		375	1	0060383104177
 President's Choice Mango Coconut Milk Plant-Based Frozen Dessert	112	1.1	25.5	1.1	22.3	1.1	0.8	35	4	330 410 412 415 471	188	1	0060383168438
 President's Choice Peach Mango Sparkling Water	0	0	0	0	0	0	0	0	4		375	1	0060383027728
-Rockstar Tropical Mango Energy Drink	55	0	14.4	0	14.4	0	0	7	4	102 110 202 211 330	473	1	0069000160589
-Rubicon Exotic Aam Panna Green Mango Juice Drink	40	0	9.6	0	9.6	0	0	188	4	296 440	250	1	0064579332580
-Rubicon Exotic Sparkling Mango Beverage	25	0	6.5	0	6.5	0	0	4	4	160a 330 412 415	355	1	0064579332658
+Rockstar Tropical Mango Energy Drink	55	0	14.4	0	14.4	0	0	7	4	102 110 202 211 330	473	1	0069000160589	can:473
+Rubicon Exotic Aam Panna Green Mango Juice Drink	40	0	9.6	0	9.6	0	0	188	4	296 440	250	1	0064579332580	cup:250
+Rubicon Exotic Sparkling Mango Beverage	25	0	6.5	0	6.5	0	0	4	4	160a 330 412 415	355	1	0064579332658	can:355
 Rubicon Mango juice drink	52	0	13.2	0	12.8		0		4	330 415			0064579007013
 Tropicana Jus Tropics (orange, Pêche, Mangue)	52	0.4	12.4	0	11.2		0	4	4	330	250	1	0048500019801
 Vh Mango Curry Simmering Sauce	176	3.2	26.4	6.4	19.2	2.4	2	488	4	330 338	125	1	0058744151519
@@ -530,11 +530,11 @@ slim Sunrype Mangue Tropicale	4	0	2	0	0.4	0	0	4	4	160b 330 414 440 445 950 955 9
 Big Mountain Foods Lion's Mane Mushroom Crumble	130	9	8	9	2	2	5	260	4				0777744000008
 President's Choice Dried mango	130	1	34	0	23		0	0					0060383216177
 President's Choice Mango Juice	48	0	12	0	10.4		0	8	4	330		1	0060383202194
-Aldi Mango chutney	240	0.2	59.7	0	52.7	1.2	0	1160	3		15		4088600109602
-Franco Manca Sourdough pizza	218	10.5	27.5	6.8	1.7	2.2	2.6	106	3		480		5060005421038
-Biotifuk Gut Health Kefir Protein Mango	73	10.6	6.4	0.4	6		0.2	39	4	440	250		5060337222976
+Aldi Mango chutney	240	0.2	59.7	0	52.7	1.2	0	1160	3		15		4088600109602	tbsp:15
+Franco Manca Sourdough pizza	218	10.5	27.5	6.8	1.7	2.2	2.6	106	3		480		5060005421038	pizza:480
+Biotifuk Gut Health Kefir Protein Mango	73	10.6	6.4	0.4	6		0.2	39	4	440	250		5060337222976	pot:250
 Bodyarmor Orange Mango Hydration Drink	25	0	6.1	0	5.9	0	0	6	4	330 340 414 445	473	1	0067000012365
-Cacahuates Crema De maní suavecita	595	25	22	50	3.1	9.6	6.2	0			20		7709123797776
+Cacahuates Crema De maní suavecita	595	25	22	50	3.1	9.6	6.2	0			20		7709123797776	cda:10
 Dan-D Pak Dried Mango	350	0	90	0	67.5	2.5	0	238		330			0770795700439
 Del Monte Fruit Bars Made with Real Fruit Mango	100	0.2	26	0	20	0	0	2	4	160a 160b 410 412 440	50	1	0055000141161
 Hungry-Man Xl Nashville-style Hot Fried Chicken Cutlettes	114	5.4	13.3	4.3	2.7	1.1	1.4	480	4	160c 211 262 330 340 385 412 415 450 451 621	369		0691479120124
@@ -542,7 +542,7 @@ Patak's Sweet Mango Chutney	300	0.7	73.3	0	60	0	0	1533	3		27	1	0069276320038
 Gerber Mango Apple Pear purée	62	0	18	0	12.5	1.6	0	8	1		128		08872180
 Little Gourmet Bright Blends Mango Coconut Spinach	71	2.7	14.2	0.9	10.6	0.9	0.9	7	1			1	0628619800967
 That's it Apples + Mangoes Fruit Bar	300	0	75	0	65	10	0.1	75	3		20		0850013716791
-Subi Pineapple Mango Super Juice	303	30.3	60.6	0	15.2	15.2	0	455			7		0628250928006
+Subi Pineapple Mango Super Juice	303	30.3	60.6	0	15.2	15.2	0	455			7		0628250928006	mesure:6.6
 Loop Mango Paradise Smoothie	160	2	37	1	20	3		20	1		100		0056719901022
 L’Épi Doré Pain « Manna Bread »	178	6.7	35.6	1.1	0	4.4	0	69	3		45		0842089000058
 28 Black Sour mango-kiwi	48	0	11.2	0	11.2		0		-			1	0858047003511
@@ -552,7 +552,7 @@ Mandarines	41	0.7	9.6	0.2	9.6	1.5	0.1	4	4	233 903 914			20968243
 Peelerz Mango Gummy Candy	333	2.4	78.6	0	54.8	0	0	71	4	102 110 171 296 330 331 407 420 422 428 440 903	42		02641113
 Prêt à Manger Petite Green Goddess salad	145	4.3	9	9.7	1	2.2	2.6	252	3		255		5059977011811
 Sans nom Quartiers de mandarines	60	0.6	15	0	15	1	0	15	3	330	125	1	0060383135539
-Binggrae Melona Mango	162	1.2	26.2	5.6	21.2	0	3.8	50	4	171 440 466	80	1	0769828120764
+Binggrae Melona Mango	162	1.2	26.2	5.6	21.2	0	3.8	50	4	171 440 466	80	1	0769828120764	bar:80
 Choco Mani Bonbon au chocolat	432	9.5	73.7	11.6	42.1	5	2.1	42	-		20		4800237331252
 Compliments Apple, Mango, Spinach	55	0.8	14.8	0	10.9	1.6	0	0	1				0055742510881
 Compliments Dried Mango Slices	350	0.5	90	0	65	2.5	0	25	-		40		0055742561647
@@ -561,20 +561,20 @@ Gerber Apple Mango Raspberry Oat Avocado	61	1	12.1	1	7.1		0	5	1				0055000382199
 H&H Thai Honey Mango Signature Cut	325	2.5	80	0	57.5		0	238					0889053018480
 Mandy's Sweet Sesame Dressing	667	1.7	33.3	60	33.3	0	8.3	700	-		15	1	0628055455233
 Manitoba Harvest Chocolat noir, amandes, sel de mer	511	22.2	33.3	33.3	15.6		8.9	311	-				0697658692352
-Moju Hot Mango Immunity Shots	49	0.8	10.5	0.5	9.9	1.6	0.1	4		300	40	1	5060490010861
+Moju Hot Mango Immunity Shots	49	0.8	10.5	0.5	9.9	1.6	0.1	4		300	40	1	5060490010861	shot:40
 President's Choice Peach mango liquid water enhancer	0	0	0	0	0	0	0	254	4	150c 202 296 330		1	0060383103118
-T&T Dried Mango	325	1.2	82.5	0	57.5	5	0	375	3	223 330	40		0776703295721
-Thirsty Buddha Sparkling Coconut Water Peach Mango	24	0	5.8	0	5.2	0.6		20	4	330	330	1	0627561000333
-Yupik Dried Mango Sliced	350	0	87.5	0	65	2.5	0	188	-		40		0805509017616
-Amos Peelable Mango Gummies	333	2.4	78.6	0	54.8		0	71	4	102 110 171 296 330 331 407 420 422 428 440 903	42		0667888590582
-Dole Mandarin Oranges In Fruit Juice From Concentrate	65	0.9	15	0	13.1	0.9	0	4	-		107	1	0065250042071
+T&T Dried Mango	325	1.2	82.5	0	57.5	5	0	375	3	223 330	40		0776703295721	piece:13.3
+Thirsty Buddha Sparkling Coconut Water Peach Mango	24	0	5.8	0	5.2	0.6		20	4	330	330	1	0627561000333	can:330
+Yupik Dried Mango Sliced	350	0	87.5	0	65	2.5	0	188	-		40		0805509017616	cup:80
+Amos Peelable Mango Gummies	333	2.4	78.6	0	54.8		0	71	4	102 110 171 296 330 331 407 420 422 428 440 903	42		0667888590582	piece:7
+Dole Mandarin Oranges In Fruit Juice From Concentrate	65	0.9	15	0	13.1	0.9	0	4	-		107	1	0065250042071	contenant:107
 Loblaws Kent Mango	70	1	17	0.3	15	2	0.1	0	-				0060383175023
 Mandy’s Huile D’olive	810	0	0	90					2		10	1	0871915000269
 Mannys flour tortillas	298	8.8	49.1	7.9	1.8	1.8	2.6	544	4	1100 200 282 297 415 466 471 500 521 541			0043354007646
 Manuka Health MGO-263 Manuka Honey	350	0	80	0	75		0	0	2				0810001470517
 Don Alonso Queso Manchego	433	26.7	0	36.7			26.7	533	3	509	30		8420640603614
 Irrisistables Dried mango	333	2.4	85.7	0	69	4.8	0	83	-				0059749966269
-Hungry-man Poulet frit	147	6.7	17.5	5.6	5.3	1.9	1.1	342	4	330 414 415 471 621	360		0063211083163
+Hungry-man Poulet frit	147	6.7	17.5	5.6	5.3	1.9	1.1	342	4	330 414 415 471 621	360		0063211083163	package:360
 Manny's Tortilla	300	8.3	48.3	7.5	1.7	1.7	3.3	533	-		60		0043354007660
 Nature's Intent Dark Chocolate Enrobed Mangoes	400	2.5	75	15	52.5	7.5	8.8	38	4	322	40		0860010012789
 Oasis Jus mangue exotique	43	0	10.7	0	10		0		-				0067311241379
@@ -585,11 +585,11 @@ Blue MENU Bleu Fruit Bars Orange Raspberry Mango	120	0.4	28	0	18.7		0	0	-			1	00
 Blue Menu Peach Mango Sparkling Water	0	0	0	0	0	0	0	0	1				0060383027704
 Couscous De Manioc	340	1	81	2	2.3	2	1	120	-				6186000019311
 Del Monte Peches et Mangues	62	0.4	15.1	0	10.7		0		-				0060000028305
-Di Manno Bakery Savoiardi	364	6.1	78.8	3	45.5	3	1.5	91	-		33		0847018006033
+Di Manno Bakery Savoiardi	364	6.1	78.8	3	45.5	3	1.5	91	-		33		0847018006033	biscuit:8.2
 Dole Salade de mandarine	65	0.9	15	0	13.1	0.9	0		-			1	0065250772077
 Gerber Organic Wheat and whole-grain oatmeal mango carrot	393	10.7	82.1	3.6	25		0		4	101			0055000381772
 Great Value Pineapple Mango	0	0	0	0	0	0	0	1000	-			1	0628915669725
-H&a Thai Honey Mango (dried)	325	2.5	80	0	57.5	5	0	238	-		40		0889053018237
+H&a Thai Honey Mango (dried)	325	2.5	80	0	57.5	5	0	238	-		40		0889053018237	piece:13.3
 Life Smart Stuffed Manzanilla Olives	179	0.7	0	17.9	0	0	2.9	1000	-				0059749975827
 Mandarin Soy Foods The original egg tofu	82	7.1	1.2	4.7	0	0	1.8	165	-		85		0066387093059
 Mango naturalia	57	0.7	15	0.4	13.6	1.4	0	0	-				0059749974271
@@ -597,33 +597,33 @@ Manna Bakery Pita	243	8.1	54.1	0	2.7	2.7	0	189	-				0775750191925
 Minute Maid Mango Punch	190	0.2	50.8	0	49.2		0		-			1	0059600061713
 Organics Biologique Sweet Potato, Apple & Mango	62	0.8	14.1	0	10.2		0		-				0060383062941
 President's Choice PC organic Mango apple carrot	62	0.8	14.8	0	11.7		0		-			1	0060383215071
-SUBI Greens Super Juice Mix Pineapple Mango	293	21.3	56	1.3	6.7	14.3	0	0	-		7		0628250928105
+SUBI Greens Super Juice Mix Pineapple Mango	293	21.3	56	1.3	6.7	14.3	0	0	-		7		0628250928105	scoop:7
 Sun Lolly Ice Pop - Mango	83	0	20	0	20	0	0	0	-		60	1	0810217590078
 Taylor Farms Thai Style Chili Mango Salad Kit	130	3	17	7	9	3	1	230	-		100		0030223061120
 Villa Di Manno Bakery Bread crumbs	380	14	74	3.5	8	4	0.5	710	-				0778017000954
 Vivaloe Mango Aloe	29	0	7.1	0	6.7		0		-				0845163027262
-Hungry Man Bandes de poulet a la buffalo	123	5.5	10.1	6.8	4	1.3	2.2	237	4	160a 330 339 414 415 471 500 621 627 631	455		0063211065015
+Hungry Man Bandes de poulet a la buffalo	123	5.5	10.1	6.8	4	1.3	2.2	237	4	160a 330 339 414 415 471 500 621 627 631	455		0063211065015	package:455
 Manzanilla farcies	133	0.7	0	13.3	0		2	2067	4	202 401 412			0067800005024
 Selection Mandarines	64	0.8	15.2	0	15.2		0	0		330			0059749888264
 Zoe Energy Zoa Energy (Mango)	3	0.1	0.3	0				34	-		355	1	0850051755622
 Crofters Organic Mango Premium Fruit Spread	167	0	44.4	0	38.9		0		4	330 440			0067275006694
 Flora Manuka Honey 400+ MGO 12+ UMF	350	0	80	0	80	0	0	0	2				0061998030271
-GoodDrink Mango Tea	30	0	8	0	8	0	0	0	-		473	1	0853790001036
+GoodDrink Mango Tea	30	0	8	0	8	0	0	0	-		473	1	0853790001036	bottle:473
 Kiju Mango Pineapple Juice	20	0	5.2	0	4.8		0		-				0189727001801
 Wedderspoon Organic Manuka Honey Drops, Honey With Echinacea	417	0	100	0	66.7	0	0	0	2				0814422022881
-Yoplait Tubes Mango	71	3.6	12.5	0.9	8.9	0	0.4	54	4	406 407 410 412	112		0056920140272
-Mantova Grapeseed Oil	800	0	0	93.3	0	0	6.7	0	2		15	1	0048176120238
-President's Choice Alphonso Mango Sparkling Soda	37	0	9	0	8.5	0	0	0	4	212 330 414 440 445	355	1	0060383082130
+Yoplait Tubes Mango	71	3.6	12.5	0.9	8.9	0	0.4	54	4	406 407 410 412	112		0056920140272	tube:56
+Mantova Grapeseed Oil	800	0	0	93.3	0	0	6.7	0	2		15	1	0048176120238	c. de table:15
+President's Choice Alphonso Mango Sparkling Soda	37	0	9	0	8.5	0	0	0	4	212 330 414 440 445	355	1	0060383082130	can:355
 President’s Choice PC Black Label Mango Super Premium Ice Cream	170	3.2	14.9	10.6	14.4	0	6.4	37	-		188	1	0060383074661
-Mango Boba Ice Bar I mei Foods	112	0	27.5	0	15	0	0	0	-		80		4710126457928
+Mango Boba Ice Bar I mei Foods	112	0	27.5	0	15	0	0	0	-		80		4710126457928	bar:80
 Best Juice Mango Nectar	80	0	18.4	0.6	12.8		0.2		-				0062356503710
 Bio Mango Smoothie	58	0.4	13.1	0	10.8	0.4	0		-				4751017940860
 Compass Dried Mango Slices	333	2.4	85.7	0	69	4.8	0	83	-				0068297219109
 Compliments Mango Cranberry Cocktail	48	0	12	0	10.8	0	0		-				0055742562491
 Costco (Nature’s Touch) Nature’s Touch Mangoes	64	0.7	15	0.4	13.6	1.4	0	0	-		140		0886668001807
-Del Monte Peach Mango	40	0	10	0	9.2	0	0	4	-		250	1	0067311283805
+Del Monte Peach Mango	40	0	10	0	9.2	0	0	4	-		250	1	0067311283805	cup:250
 Del Monte Peaches & Mandarins	62	0.3	15.1	0	11.6	0.9	0		-				0060000028657
-Farm Boy Dried Fruit Slices Mango	333	2.4	85.7	0	69	4.8	0	83	-		42		0808912005997
+Farm Boy Dried Fruit Slices Mango	333	2.4	85.7	0	69	4.8	0	83	-		42		0808912005997	morceaux:7
 Great Value Mangue et cari sauce à cuisson	138	1.5	13.1	9.2	7.7	0.8	3.8	654	-				0628915829433
 Great Value Splash orange mango	20	0	5	0	4	0	0		-				0627735015781
 Heinz Céréales multigrains avec mangues, ananas et poires	367	13.3	60	6.7	10		0	100	-				0057000025069
@@ -641,55 +641,55 @@ Mango Pickle	133	0	13.3	10	6.7	0	0	4733	-				8906001055426
 Mango Pulp KESAR	102	2	21	0	20	1	0		-				0884282110714
 Mango Yogurt	126	5.1	17.1	4	16.6		2.9		-				9782980559730
 Mangue et chili	96	0.2	24	0	17.6	0.4	0	600	4				0058744151656
-Mann's Single cut better romaine	18	1.2	3.5	0	1.2	2.4		6	-		85		0716519089961
+Mann's Single cut better romaine	18	1.2	3.5	0	1.2	2.4		6	-		85		0716519089961	leave:14.2
 Minute Maid Breuvage avec mange et fraise	32	0	8	0	8	0	0		-				0025000131004
-Minute Maid Peach Mango Juice Box	20	0.1	5	0	4			8	-		200	1	0059600060457
-Moon Mango	64	0.7	15	0.4	13.6	1.4	0	0	-		140		0666559021172
+Minute Maid Peach Mango Juice Box	20	0.1	5	0	4			8	-		200	1	0059600060457	emballage:200
+Moon Mango	64	0.7	15	0.4	13.6	1.4	0	0	-		140		0666559021172	cup:140
 Natrel Ice Cream Mochi mango	171	2.9	30	4.3	20		2.9		-				0064420452115
 Naturally Imperfect Frozen Pineapple, Banana, And Mango	64	0.7	16.4	0	11.4	2.1	0	0	-		140		0060383062934
 Nectar mangue bio	160	0	40	0	37	1	0	0	-		250	1	3760131160765
 Nestlé Orange peach mango	0	0	0	0	0	0	0	0	-				05520606
-Nutty Fruity Dried Mango In Chili Spices	242	0	60.6	0	45.5	0	0	364	-		33		0819496026841
+Nutty Fruity Dried Mango In Chili Spices	242	0	60.6	0	45.5	0	0	364	-		33		0819496026841	morceau:33
 Ocean Spray Boisson pétillante Canneberge et mangue	21	0	5.9	0	5.3		0		-				0031200018922
-Ohla Dried mango	342	2.6	84.2	0	73.7	7.9	0	53	-		38		8936172876575
+Ohla Dried mango	342	2.6	84.2	0	73.7	7.9	0	53	-		38		8936172876575	piece:12.7
 Organic Pear Mango and Spinach	62	0.8	16.4	0.1	10.2	3.1	0.1		-				0627735020877
 Patak's Mango Indian Style Pickle	167	0	13.3	15	3.3	3.3	1	4533	-				0069276312057
 Peach Mango	259	0	51.9	0	51.9	0	0	0	4	296 330 334 500 640			0873024002073
 President's Choice Mango, apple and peach with yogurt	62	0.8	14.8	0.3	10.2	1.6	0		-				0060383018641
-President's Choice Peach Mango Greek Yogurt	139	7	10.4	7.8	8.7	0	5.2	30	-		115		0060383075200
+President's Choice Peach Mango Greek Yogurt	139	7	10.4	7.8	8.7	0	5.2	30	-		115		0060383075200	cup:230
 Selection Mango And Poblablano Pepper Salsa	58	0.7	15	0	11.7	1.7	0	317	-		60	1	0059072052295
 Selection Mangues séchées	350	0.2	85	0	67.5	2.5	0	138	-				0059749982016
 Smoothie Mangue et fruit de la passion	52	0.3	12.9	0.1	12	0.9	0.1	3	-				0779172221635
 Stuffed Manzanilla Farcies	156	0.6	6.2	15.6	0		2.5	1375	-				0055823303005
 Sunrype Mangue	120	0.2	31	0	29		0		-				0057961027676
-Vita Mango Juice Drink	32	0	7.6	0	7.6			36	-		250	1	4891028711629
+Vita Mango Juice Drink	32	0	7.6	0	7.6			36	-		250	1	4891028711629	carton:250
 Western Family Mango Juice	48	0.2	12	0	11.2	0.4	0	8	-		250	1	0062639328542
 Western Family Mango kefir	64	3.2	11.2	1.1	9	0	0.8		-				0062639365158
-Yoggu! Mange Plant Based Yogurt	216	1.6	4.8	16	0.8	3.2	2	4	-		115		0627987070811
+Yoggu! Mange Plant Based Yogurt	216	1.6	4.8	16	0.8	3.2	2	4	-		115		0627987070811	cup:230
 Yoplait Yop mangue sans lactose	65	3	10.5	1	9.5	0	0.5		-				0056920131720
-O' Sole Mio Manicotti	208	11.6	22.7	7.9	1.9	0.9	4.6	319	-		216		0779566160090
+O' Sole Mio Manicotti	208	11.6	22.7	7.9	1.9	0.9	4.6	319	-		216		0779566160090	unit:54
 Pacha Pineapple mango	1	0	0	0	0		0	0	-		250	1	5419980121936
 President's Choice Apple Mango	50	0.2	13	0	11		0		-				0060383735982
 President's Choice Orange mango juice blend from concentrate	48	0	12	0.2	10.4		0		-				0060383202231
-Tropicana Pineapple Mango	2	0	0.4	0				0	-		250	1	0048500207437
+Tropicana Pineapple Mango	2	0	0.4	0				0	-		250	1	0048500207437	cup:250
 Bonne Maman Mango and Peach Spread	50	0.1	13	0	12		0	0	-				0088702039849
 Mandarin	53	1	13	0					-		100		0061483065498
 Materne Variety Pack (Apple Apple, Apple Banana, Apple Peach, Apple Mango)	56	0.4	14.4	0	12.2	1.1	0	0	-				0848860041760
 Say Good Ginger Chews, Mango	160	10	38	0.5	3	0	0.4		-				0850003100029
 Wedderspoon Organic Manuka Honey Drops Ginger With Echinacea	417	0	100	0	66.7		0	0	-				0814422021006
 Alia Manguo Basil Seed	21	0	4.8	0	4.5	0	0	28	-		290	1	8935330214860
-Canada Dry Peach Mango Gingerale	1	0	0	0	0			32	-		355	1	0056594014053
-Cool Runnings Mango Nectar	53	0.1	13.3	0	13.3	0.8	0	0	-		473	1	0624913006616
-Del Monte Mandarin Orange Segments	60	0.6	15.6	0	15	1.2	0	2	-		167	1	0060000891015
+Canada Dry Peach Mango Gingerale	1	0	0	0	0			32	-		355	1	0056594014053	canette:355
+Cool Runnings Mango Nectar	53	0.1	13.3	0	13.3	0.8	0	0	-		473	1	0624913006616	bottle:473
+Del Monte Mandarin Orange Segments	60	0.6	15.6	0	15	1.2	0	2	-		167	1	0060000891015	de tasse:250.4
 Fratelli Mantova Extra Virgin Olive Oil	800	0	0	93.3			13.3		-		15	1	0048176120320
-H&H Dried Thai Honey Mango	325	2.5	80	0	57.5	5	0	238	-		40		0889053018701
-Iögo Nano Yogurt Mango Flavored	78	3.3	10	2.8	7.8	0	1.7	33	-		90		0629025411129
-Manoucher Raisin Bread	225	6.2	46.2	3.1	7.5	3.8	0.5	400	-		80		0774768004166
-Sorbelicious Mango Sorbet	86	0	18.6	0	14.3	0	0	11	-		70	1	0628451174745
-Sunlit Kimchi Bulgogi Mandi	166	8.3	26	3.6	6.2			156	-		96		0860011424642
-Sunrype Orange Mango Juice	40	0	10.5	0	9.5	0.5	0	18	-		200	1	0057961034766
-Vallée Verte Mango Yogurt	92	4.3	13.9	2.3	12.2	0.3	1.6	48	-		115		0628464710640
-Vapza Arracacha Mandioquinha	94	1	22.4	0	1.3	1.8	0	22	-		125		7897122604130
+H&H Dried Thai Honey Mango	325	2.5	80	0	57.5	5	0	238	-		40		0889053018701	morceaux:13.3
+Iögo Nano Yogurt Mango Flavored	78	3.3	10	2.8	7.8	0	1.7	33	-		90		0629025411129	pouch:90
+Manoucher Raisin Bread	225	6.2	46.2	3.1	7.5	3.8	0.5	400	-		80		0774768004166	slice:40
+Sorbelicious Mango Sorbet	86	0	18.6	0	14.3	0	0	11	-		70	1	0628451174745	bar:70
+Sunlit Kimchi Bulgogi Mandi	166	8.3	26	3.6	6.2			156	-		96		0860011424642	pack:385
+Sunrype Orange Mango Juice	40	0	10.5	0	9.5	0.5	0	18	-		200	1	0057961034766	box:200
+Vallée Verte Mango Yogurt	92	4.3	13.9	2.3	12.2	0.3	1.6	48	-		115		0628464710640	cup:230
+Vapza Arracacha Mandioquinha	94	1	22.4	0	1.3	1.8	0	22	-		125		7897122604130	paquet:500
 Biologique banane poire mangue et orange puree pour bebe	70	0.8	18.8	0.1	13.3	2.3	0	0	-				0627735020891
 Dried mango slices	360	0.8	88	0	76		0	110	-				0064777399668
 Hungry man	139	5.6	8.5	9.2	2.1		3.3	369	-				0691479119883
@@ -714,7 +714,7 @@ Morceaux de mangue congelés	57	0.7	15	0.4	13.6		0	0	-				0059749961936
 Orange-Mango Happy Feet Fruit & Veggie Squares	167	12.8	23.1	3.8	10.3		1.3	295	-				0892376000889
 Refreshing Juice: Mango	49	0.1	12.3	0	12.3	0.8	0	0	-				0026595800016
 Section de mandarines	75	0	17.8	0	15		0	0	-				0059749896900
-Iögo Nano Bubbles Orange Cream Yogurt With mango Bubbles	80	3	14	1.5	12	0	1	35	-		100		0629025411105
+Iögo Nano Bubbles Orange Cream Yogurt With mango Bubbles	80	3	14	1.5	12	0	1	35	-		100		0629025411105	container:100
 Mango unsweetened dried fruit	130	1	34	0	23		0	0	-				0060383194819
 Santa cruz limonade mangue	36	0	9.2	0	8.8		0		-				0036192127843
 dmBio Mandel Mehl	380	53	7	12	7	16	1.7	20	1				4058172330087
@@ -722,7 +722,7 @@ Mangajo Grenade & Green Tea	30	0.1	6.7	0.1	6.4		0	40	4	330	250	1	5060040190081
 M&S Food Manzanilla Spanish Olives	199	1	1.5	20.6	0.1	1.8	3.4	1121	3	300 330	28		00546720
 Manomasa Manchego & Green Olive	473	7.3	57.2	22.3	5.6	7	2.6	380	4	100 330			5017764003371
 Sainsbury's Easy peelers mandarin	44	0.8	9.1	0.2	9.1		0.1		1				01174281
-Nixe (Lidl) Herring Fillets In Tomato & Mango Chutney Sauce	214	12	5.8	15.8	5.8	0	2.3	512	4	260 412	200		4056489431060
+Nixe (Lidl) Herring Fillets In Tomato & Mango Chutney Sauce	214	12	5.8	15.8	5.8	0	2.3	512	4	260 412	200		4056489431060	can:200
 Good man Fielder group Olive oil butter	526	10	10	60	10		16	350	4	160a 202 270 322 471			9310047070234
 Dairy Manor Soured Cream	173	2.6	3.2	16.5	2.6	0.5	9.9	40	1		30	1	4056489756170
 Sharwood s Sharwoods Mango Chutney 354g	240	0.5	59.5	0.5	44.7	0.5	0.1	1160	3	260			5000197520973
@@ -731,7 +731,7 @@ Rowse Manuka Honey 250+ MGO	348	0.1	86.9	0.1	85.9	0	0.1	100	2		100		501127300216
 Graham's THE family DAIRY KEFIR YOGURT Passion Fruit, Mango & Papaya	77	4.8	6.5	3.4	6		1.5		-		150		5025840006697
 Lidl Apple& mango juice	50	0.2	11.2	0.2	10.6	0.4	0	4	-				4056489641001
 Organix Marvellous mandarin & apple oaty bar	408	7.7	54	15	22	13	2		-				5024121498114
-Jumex Mango Nectar	45	0	11	0	10.8	0.3	0	16	4	330 955	335	1	0076406021802
+Jumex Mango Nectar	45	0	11	0	10.8	0.3	0	16	4	330 955	335	1	0076406021802	can:335
 7d Dried Mangoes	333	2.4	83.3	0	66.7	2.4	0	143	3	223	42		4809010272027
 Marks & Spencer Mango and Passion Fruit Granola	131	5.7	18.6	3.3	10.2	0.5	0.9	40	3		205		00975957
 Del Monte Mango Slices in light syrup	65	0.3	15	0	15	1	0	16	3	330			0024000195252
@@ -739,26 +739,26 @@ Carrick Glen Vitamin Water Drink Mandarin & Orange	7	0.2	1.3	0.1	1		0.1	4	4	160a
 Dairy Manor Evaporated Milk	163	7.6	12.7	9	12.7	0.5	6	120	4	339 407	50		20074487
 Sincerely Nuts Dried mango slices	350	0	85	0	67.5		0	138	3	330			0850009366658
 USDAStutz Manufacturing Shelled Walnuts	667	16.7	13.3	66.7	3.3	2	6.7	0	1		1		0715001009081
-Comvita Certified umf manuka honey	60	0	17	0	17						21		9400501001116
+Comvita Certified umf manuka honey	60	0	17	0	17						21		9400501001116	tbsp:21
 Sainsbury's Manuka Honey NPA 10+	329	0.5	81.5	0.5	80.8	0.5	0.2	12	2		15		01412871
 Taiwan Dessert Mango milk mochi roll (glutnous rice cake)	310	3.3	70	3.3	36.7	0	0	77	4	1442 160a 200	30		4711931023803
-Great Value Frozen Mango Chunks, 48 Oz	65	0.7	15.2	0.4	13.8	1.4	0	0	1		138		0078742063225
+Great Value Frozen Mango Chunks, 48 Oz	65	0.7	15.2	0.4	13.8	1.4	0	0	1		138		0078742063225	cup:138
 M&S Mango, pineapple and passion fruit smoothie	58	0.1	14	0.1	13	0.9	0	13	1	330	330		29356225
 Pillars Mango Greek Yogurt Drink	37	6.2	3.4	0	1.7	0.6	0	20	4	440 960	355	1	0859982007053
-Vinut Aloe Vera Drink Mango	46	0	11.2	0	10.8	0	0	25	4	160a 330 418	500	1	0810036563079
+Vinut Aloe Vera Drink Mango	46	0	11.2	0	10.8	0	0	25	4	160a 330 418	500	1	0810036563079	bottle:500
 Walkers Mango & Chilli Chutney Poppadoms	488	6.3	59	25	5.2	2.1	2.5	1101	4	160c 262 296 330	15		5000328806181
 De la Rosa Mani japonés nishiyama	500	21.4	45.2	26.2	9.5		3.6	524			42		0724869001830
 Natur Pur Bio Mandel Mus braun	632	21	14	52	4.4	12	4.4	4	1				9100000155708
-Organic Great Value Dried mango strips	325	1.9	72.5	0	57.5	5	0	0	1		40		0078742263137
+Organic Great Value Dried mango strips	325	1.9	72.5	0	57.5	5	0	0	1		40		0078742263137	piece:3.6
 Soprole Mantequilla con sal	740	0.6	1	81.5	0.9	1.4	55.6	398	2		7		7802900121013
 Chobani Greek Yogurt Mango	72	4.8	9.7	1.7	7.7	1	1.2	41	4	410 440	207		0818290011770
 Dennree Mandel Drink	21	0.7	1.2	1.4	0.5	0.2	0.2	47	4	322		1	4021851146521
 Mangobubly	0	0	0	0					4		355		0012000171307
 Mr. Beverages Old Time Cocktail Mixes Alphonso mango lassi, alphonso mango	68	3.4	8	3.4	7.6	0.4	1.7	68			237	1	0793573477262
-Manischewitz Original creamy hot wheat cereal	367	10	80	0	3.3	3.3	0	0			30		0072700056076
+Manischewitz Original creamy hot wheat cereal	367	10	80	0	3.3	3.3	0	0			30		0072700056076	cup:120
 Campbell's Splash mango peach	17	0	4.2	0	3.8			6	4	330 955	240	1	0051000152770
 Canada Dry Mandarin Orange Seltzer Water	0	0	0	0	0	0	0	0	4			1	07813702
-Giant Mandarins	56	1.2	15	0	11.2	2.5					80		0688267108853
+Giant Mandarins	56	1.2	15	0	11.2	2.5					80		0688267108853	mandarin orange:80
 Members Mark Pimento Stuffed Manzanilla Olives	133	0	0	13.3	0	0	0	500	3	270 330	15		0193968345181
 Picnic Ketjap manis	235	5.8	52	0	51	0	0	3960	4			1	8720326045517
 Sunshine Delights Tropical Storm Mango, Pineapple & Peach	342	1.2	85	0.4	73	3.8	0.2	496	3	223 330	100		7090046315445
@@ -766,7 +766,7 @@ Trader Joe's Chile Spiced Mango	350	0	82.5	0	65	0.2	0.7	475	3	330	40		00817028
 Bfruitful All Natural Freeze Dried Mangos	406	3.8	90	1.2	48.1	6.2	0.6		1				0850006240319
 Bibigo Mandu Pork & Vegetable Dumplings	214	7.1	21.4	10.7	1.4	1.4	3.2	336	4	407 575 627 631	140		0807176540343
 Celsius Sparkling Mango Passionfruit	3	0	0.6	0					4	330 955	355	1	0889392021431
-Dole Mango Chunks In Juice	66	0.8	15.6	0	13.9	0.8	0	0	4		122		0038900028206
+Dole Mango Chunks In Juice	66	0.8	15.6	0	13.9	0.8	0	0	4		122		0038900028206	cup:244
 Floridas Natural Orange peach mango	50	0	12.1	0	8.8	0	0	6	4	330	240	1	0016300168456
 Foco Mango And Passion Fruit Juice Drink	48	0	12	0	12	0	0	0	4	330	350		0016229909055
 Fruit for Thought Organic dried mango	321	3.6	75	0	53.6	3.6	0	0			28		0853722005002
@@ -777,23 +777,23 @@ Kevita Sparkling Lemonade with Prebiotics - Mango	17	0	4.2	0	2.5	0.8	0	7	4	330 9
 Kind Healthy greens energy, pineapple, mango, bars	400	7.5	70	12.5	0	0	2.5	250	4	322	40		0602652670640
 Leisure hydration Tropical mango refresher	30	0	7	0	5	0	0	25	4			1	0195893704422
 Liquid IV Mango passion fruit	312	0	68.8	0	62.5	0	0	3120	4	330 340 960	16		0810125970818
-Manischewitz Thin Salted Matzos	393	10.7	82.1	0	0	3.6	0	1000	3		32		0072700000024
+Manischewitz Thin Salted Matzos	393	10.7	82.1	0	0	3.6	0	1000	3		32		0072700000024	matzo:32
 Manitoba Superseed snack clusters	500	16.7	43.3	30	26.7	6.7	6.7	200	3		30		0697658201943
-Mantova Roasted Peppers Bruschetta Topping	204	0.4	3.2	21.2	0	1	2.4	600	3		50		0048176840426
-Manuka Health New Zealand MGO 400+ Manuka Honey	300	0	80	0	80				2		15		0895015001544
-Mariani Sweetened Philippine Mango	325	2.5	80	0	67.5	2.5	0	150	3		40		0071022330086
+Mantova Roasted Peppers Bruschetta Topping	204	0.4	3.2	21.2	0	1	2.4	600	3		50		0048176840426	tbsp:25
+Manuka Health New Zealand MGO 400+ Manuka Honey	300	0	80	0	80				2		15		0895015001544	tbsp:15
+Mariani Sweetened Philippine Mango	325	2.5	80	0	67.5	2.5	0	150	3		40		0071022330086	slice:6.7
 Nutty & Fruity Soft & Juicy Mango	321	3.6	85.7	0	60.7	0	0	107			28		0819496024618
-Outshine No Sugar Added Pineapple, Lemon, and Mango Frozen Fruit Mini Pops	25	0	5.1	0	1.4	0.7	0	0	4	330 331 414 955	138		0041548000084
+Outshine No Sugar Added Pineapple, Lemon, and Mango Frozen Fruit Mini Pops	25	0	5.1	0	1.4	0.7	0	0	4	330 331 414 955	138		0041548000084	pops:138
 Petit Mango Nectar	58	0	14.2	0	10.8	0	0	12	4	330 466	200		0024474002605
-Sanzo Mandarin Orange Sparkling Water	7	0	1.7	0	1.4			0	4	330	355	1	0840269200274
-Sanzo Mango sparkling water	7	0	1.7	0	1.1	0	0	0	4	160a 330	355	1	0860000352918
+Sanzo Mandarin Orange Sparkling Water	7	0	1.7	0	1.4			0	4	330	355	1	0840269200274	can:355
+Sanzo Mango sparkling water	7	0	1.7	0	1.1	0	0	0	4	160a 330	355	1	0860000352918	can:355
 So natural 100% Mango Juice	42	0	10.4	0	9.6	0	0	37	4	160a	240	1	0810036563345
 Sweet Harvest Mandarin oranges	57	0.7	13.6	0	12.9	0.7	0	4	3	330	140		4061462402890
 Tesco Dried Mango	327	1.9	74.7	0.8	53.5	6.7	0.3	75	1	223			5052109860752
 Tesco finest King prawn and mango salad	106	3.5	17	2.1	0.2	11	0.8	160	3	330 500	262		03297810
 Tropicana Peach Mango	25	0	5.8	0	5.4	0	0	6	4	330	240	1	0048500207758
 Villa del Sur Levite Cero de Manzana	0	0	0	0	0	0	0	17	4	202 211 296 331 385 955	200	1	7799155000791
-Wedderspoon Manuka Honey Drops	417	0	100	0	91.7	0	0	0	3		12		0814422022874
+Wedderspoon Manuka Honey Drops	417	0	100	0	91.7	0	0	0	3		12		0814422022874	drop:6
 Wonderful Mandarins	51	0.6	13.1	0.3	0.6	1.7					176		0072240133817
 Yo Gusto Fat Free Mango Drinkable Yogurt	51	3.4	8.9	0	8	0	0	53	4	100		1	0856648000533
 Yoleit Yogurt Griego Con Mango Deslactosado	59	5.8	8.5	0	8		0	56	4	1442 202 428 440 950 955	200		7750632008037
@@ -801,23 +801,23 @@ Zico Coconut Water + Pineapple & Mango	25	0	6.2	0	4.6	0	0	17	4	330	240	1	0180127
 Abc Sweet Soy Sauce Kecap Manis	258	1.2	61.4	0.1	54.3	0.7	0.1	1485	3	223	15	1	0711844110618
 Associated Manufacturers Walkerswood, traditional jamaican jerk seasoning, mild	59	0	11.8	0	3.6	5.9	0	5588	3	330	17		0015414341205
 Blue Stripes Whole Cacao Trail Mix Mango Macadamia	533	10	43.3	36.7	26.7	10	8.3	0	3		30		0850021228866
-Bonne Maman Mango-Peach Preserves, Mango-Peach	50	0	13	0	13		0	0	4	440	20		0088702787115
+Bonne Maman Mango-Peach Preserves, Mango-Peach	50	0	13	0	13		0	0	4	440	20		0088702787115	tbsp:20
 Dairy Manor British Unsalted Butter	745	0.6	0.6	82.2	0.6	0	52.1	8			10		4056489899051
-Del Monte Mandarin Orange	31	0.9	7.1	0	5.3	0.9	0	0	4	330 420 460 950 955	113		0024000367024
+Del Monte Mandarin Orange	31	0.9	7.1	0	5.3	0.9	0	0	4	330 420 460 950 955	113		0024000367024	cup:113
 Gerber Organic Variety Pack: Pear Spinach, Pear Mango Avocado & Apple	50	1	11	0	10	1.5	0	40	1				0015000074586
 Good & Gather Freeze Dried Strawberries and Mango	357	7.1	85.7	3.6	64.3	17.9	0	0	1				0085239276778
 GreenWise Dried Unsweetened Mango Slices	350	2.5	85	0	62.5	7.5		12	1		40		0041415133143
 Hungry-Man Roasted Carved White Meat Turkey	81	3.5	12.8	1.8	5.1	0.9	0.4	286	4	150c 160a 222 321 330 407 450 471 621 627 631	454		0051000062611
 Interbrand S.A.L X-tra, mango drink	65	0.3	16	0	14	0	0	30	4	330 440 460	100	1	0788930203158
-La Mexicana Mango Salsa	67	0	13.3	0	13.3	0	0	333	4	330	30		0020113002883
+La Mexicana Mango Salsa	67	0	13.3	0	13.3	0	0	333	4	330	30		0020113002883	tbsp:15
 Little Journey Organics Mango Apple Banana Avocado Kale	71	0.4	15.9	0.9	10.6	1.8	0	4	1		113		4099100242850
 Mango Curry High Protein	93	5.1	7.9	3.8	4	1	1.3	360	4	412	520		4260614723443
 Manitoba Harvest Superseed Granola	467	18.3	53.3	20	16.7	6.7	8.3	267	4				0697658692239
 Manzanita Sol Apple	364	0	100	0	100	0	0	152	4	150c 202 211 296			0012000017513
-Mother Earth Mānuka Honey	350	0	80	0	80			0	2		20		9416050576814
-Mrs. Renfro's Mango Habanero Salsa	45	0.7	13.3	0	8.3	1.7	0	567	3		60		0041235000779
+Mother Earth Mānuka Honey	350	0	80	0	80			0	2		20		9416050576814	tbsp:20
+Mrs. Renfro's Mango Habanero Salsa	45	0.7	13.3	0	8.3	1.7	0	567	3		60		0041235000779	cup:240
 Nature’s Touch Organic Mango Chunks	58	0.7	15.2	0	13.8	1.4	0	0	1		138		0873668004709
-Nemco Whole mandarin orange segments	43	0.7	10	0	8.6	0.7	0	14		330	140		0767301400716
+Nemco Whole mandarin orange segments	43	0.7	10	0	8.6	0.7	0	14		330	140		0767301400716	cup:280
 Nutrient Dense M&S Food Satay Chicken, Black Rice & Mango	117	7.7	11.8	3.9	3.9	1.8	0.8	216	3		290		29494828
 Nutty & Fruity Chili Mango	357	0	85.7	0	64.3	0	0	500	3	220 330	28		0819496022140
 Panda Express Mandarin Teriyaki Sauce	211	2.6	44.7	0	39.5	0	0	1342	4	150c 270 330 415	38		0698639080045
@@ -828,100 +828,100 @@ Trader Joe's Mango bar	321	3.6	82.1	0	50	2	0	0	3		28		00655866
 Wellsley Farms Organic Dried Mango	350	2.5	85	0	60	5	0	0	1				0888670073278
 Arizona Half & Half, Iced Tea & Mango	21	0	5.8	0	5.4	0	0	4	4	330 950 955	240	1	0613008725853
 Dole Packaged Mandarins In Orange Gel	58	0	13.8	0	13.8	0.7	0	0	4	110 296 297 327 331 407 410	123		0038900030339
-Fiorucci Jamon Serrano Panino Dry-Cured Harm Wrapped Manchego Cheese	268	19	2.1	20.4	0	0	11.3	1080	3	250	142		0017869805516
+Fiorucci Jamon Serrano Panino Dry-Cured Harm Wrapped Manchego Cheese	268	19	2.1	20.4	0	0	11.3	1080	3	250	142		0017869805516	piece:20.3
 Fruit Riot! Sour Mango	161	0	25	5.4	21.4	0	5.4	0	4	296 330	28		0850050515029
-National Mango pickle in oil	267	1.7	11.7	23.3	8.3	1.7	3.3	2100	3	202 223 260 330	30		0620514000688
+National Mango pickle in oil	267	1.7	11.7	23.3	8.3	1.7	3.3	2100	3	202 223 260 330	30		0620514000688	tbsp:15
 Produce Marketing Association Mandarins	53	0.6	13.1	0.3	10.2		0	2	1		176		0033383146058
-Why Bars Mango ginger	414	8.6	56.9	10.3	12.1	6.9	1.7	5	4	322	58		0860495001124
-Dole Mango Chunks	62	0.9	15	0	14.2	0.9	0	0	4		113		0038900773007
+Why Bars Mango ginger	414	8.6	56.9	10.3	12.1	6.9	1.7	5	4	322	58		0860495001124	bar:58
+Dole Mango Chunks	62	0.9	15	0	14.2	0.9	0	0	4		113		0038900773007	fruit cup:113
 Foco, 100% pure coconut water with mango	21	0	5	0	5		0	21	1		240	1	0016229916411
 Fruit Plus Chewy Candy Mango	400	0	88	8	56	0	8	0	4	102 330 414 428	12		9556173386461
 Manila’s MANO MASA FSS WHERE Source of BRE A SALT PEPPER SE	515	8	55	28.5	1	4.5	3	255		330	20		5060314480146
 Merchant Gourmet Mango Chili & Lime	170	2.6	36.2	2	5.4	2.2	0.4	232	4	100 160c 220 330	125		5056215600455
-Mo Manufacturer Natural Medium Cheddar Cheese	393	21.4	3.6	32.1	0	0	17.9	643	4	160b	28		0021130043972
+Mo Manufacturer Natural Medium Cheddar Cheese	393	21.4	3.6	32.1	0	0	17.9	643	4	160b	28		0021130043972	z:28
 Aqua Vale Mango & Passion Fruit Flavoured Still Water	1	0	0	0	0	0	0	8	4	211 242 330 955	100	1	4088600577227
-Bimbo Mini Mantecadas Mini muffins	429	4.8	49.2	23.8	22.2		5.6	302	4	200 202 281 322 338 341 415 422 450 466 471 475 500	63		0074323089981
+Bimbo Mini Mantecadas Mini muffins	429	4.8	49.2	23.8	22.2		5.6	302	4	200 202 281 322 338 341 415 422 450 466 471 475 500	63		0074323089981	piece:31.5
 Comvita Multifloral Mānuka Honey	286	0	71.4	0	71.4			0					0658196000290
-Egmont Honey Multifloral Manuka Honey	333	0	85.7	0	71.4	0	0	0	2		21		9421034910539
-Good & Gather Pomegranate, Mango and Strawberry Fruit Strips	357	0	85.7	0	71.4	7.1		0	4	440	14		0085239041017
-Lindsay Spanish Manzanilla Olives Stuffed With Pimiento	167	0	0	16.7			3.3	1600	4	270 401 412	15		0053800298955
+Egmont Honey Multifloral Manuka Honey	333	0	85.7	0	71.4	0	0	0	2		21		9421034910539	tbsp:21
+Good & Gather Pomegranate, Mango and Strawberry Fruit Strips	357	0	85.7	0	71.4	7.1		0	4	440	14		0085239041017	strip:14
+Lindsay Spanish Manzanilla Olives Stuffed With Pimiento	167	0	0	16.7			3.3	1600	4	270 401 412	15		0053800298955	olive:3
 Manomasa Serrano chilli & yucatan honey	486	7.4	57.2	23.5	2.6	7.8	2.2	149	4	160c 330			5017764003319
 Marks & Spencers Collagen Ball Mango & Passion Fruit	371	13.9	36.2	15	30.8	18	5.3	20			40		29491278
 New Zealand Mgo manuka honey lozenges with lemon ginger	15	0	4	0	3			0	4				0895015002336
-Santa Barbara Organic Salsa Mango & Peach	65	0	19.4	0	16.1	0	0	306	4	330 415	31		0080621005189
+Santa Barbara Organic Salsa Mango & Peach	65	0	19.4	0	16.1	0	0	306	4	330 415	31		0080621005189	tbsp:15.5
 Snapple All natural mango tea	34	0	8	0	8		0	2	4	330			0076183003305
-Southern Grove Sweetened Dried Premium Mango	350	2.5	82.5	0	10	5	0	262	3	223	40		4099100139396
-Trader Joe's Organic Strawberry-Mango Peel Away Fruit Leather Buttons	321	0	78.6	0	50	7.1		36	4	440	14		00613910
-Trader Joe's Pitted Salted Manzanilla Olives	183	0	3.3	18.3	0	3.3	3.3	1400	3	270	30		00562553
+Southern Grove Sweetened Dried Premium Mango	350	2.5	82.5	0	10	5	0	262	3	223	40		4099100139396	piece:11.4
+Trader Joe's Organic Strawberry-Mango Peel Away Fruit Leather Buttons	321	0	78.6	0	50	7.1		36	4	440	14		00613910	package:14
+Trader Joe's Pitted Salted Manzanilla Olives	183	0	3.3	18.3	0	3.3	3.3	1400	3	270	30		00562553	package:30
 Barleans Seriously Delicious Omega-3 Mango Peach	377	0	37.7	25.2	0		9.4		4	202 211 322 330 392 415 967	16		0705875600101
-Bibigo Mandu Bulgogi Chicken Dumplings	150	7.9	22.9	3.6	3.6	2.1	0.7	457	4		140		0807176712580
-Bimbo Mini Mantecadas	424	4.8	49.6	23.2	22.4	0.4	5.6	192	4	200 202 281 322 338 341 415 422 450 466 471 475 500	125		0074323091229
-Bio-K Plus Probiotic Fermented Soy Dairy Free, Mango	48	2.9	8.7	0	8.7	0	0	38	4	440	104	1	0626608000862
+Bibigo Mandu Bulgogi Chicken Dumplings	150	7.9	22.9	3.6	3.6	2.1	0.7	457	4		140		0807176712580	piece:35
+Bimbo Mini Mantecadas	424	4.8	49.6	23.2	22.4	0.4	5.6	192	4	200 202 281 322 338 341 415 422 450 466 471 475 500	125		0074323091229	piece:31.2
+Bio-K Plus Probiotic Fermented Soy Dairy Free, Mango	48	2.9	8.7	0	8.7	0	0	38	4	440	104	1	0626608000862	bottle:104
 Bolsaza Mancheritos	500	7.1	64.3	25	0	3.6	3.6	714	4	110 129 132 133 330 621	28		0028400019705
-Briannas Organic Mango Vinaigrette Dressing	281	0	21.9	21.9	18.8	0	0	375	4	330 415	32		0027271103056
+Briannas Organic Mango Vinaigrette Dressing	281	0	21.9	21.9	18.8	0	0	375	4	330 415	32		0027271103056	tbsp:16
 Buddy Fruits Pure Blended Fruit Banana, Passion Fruit & Mango	56	0	13.3	0	12.2	1.1	0	11	1		90		0854417002009
 Dole Orange Peach Mango	50	0.4	12.1	0	11.2		0	4	4	330	240	1	0048500250129
-Good & Gather Strawberry mango sparkling water	0	0	0	0	0		0	0	4		355	1	0085239038413
-Great Value Sweetened Dried Mango Philippine Grown	325	2.5	80	0	65	0	0	212	3	223	40		0194346061785
-H-E-B Mango Chunks	57	0.7	15	0.4	13.6	1.4	0	2			140		0041220726264
-Jj Martin Group Aloe vine Mango	40	0	10.2	0	10.2	0	0	20	4	327 330 331 418	240	1	0896650001487
+Good & Gather Strawberry mango sparkling water	0	0	0	0	0		0	0	4		355	1	0085239038413	can:355
+Great Value Sweetened Dried Mango Philippine Grown	325	2.5	80	0	65	0	0	212	3	223	40		0194346061785	slice:6.7
+H-E-B Mango Chunks	57	0.7	15	0.4	13.6	1.4	0	2			140		0041220726264	cup:140
+Jj Martin Group Aloe vine Mango	40	0	10.2	0	10.2	0	0	20	4	327 330 331 418	240	1	0896650001487	cup:240
 Kaimai Gold Raw Multifloral Mānuka Honey	286	0	81	0	81		0	0	2				9421033721426
 La Croix Naturally Essenced Mango Sparkling Water	0	0	0	0	0			0	4		355	1	0012993111038
 Little Journey Apple Mango Baby Food Puree	62	0	15	0	0	0	0	9	1				4099100087697
-Manischewitz Egg Noodles	382	14.6	70.9	4.5	3.6	3.6	0.9	36	1		55		0072700104050
-Manitoba Harvest Organic Honey & Oats Granola	455	18.2	52.7	20	16.4	5.5	9.1	273	4		55		0697658692253
+Manischewitz Egg Noodles	382	14.6	70.9	4.5	3.6	3.6	0.9	36	1		55		0072700104050	cup:31.4
+Manitoba Harvest Organic Honey & Oats Granola	455	18.2	52.7	20	16.4	5.5	9.1	273	4		55		0697658692253	cup:73.3
 Mariani Mango	350	0.6	85	0	60	5	0	0	-		40		0071022330284
 Market Management Sweet Ginger Chili Sweet & Spicy Dip Cooking Sauce	267	0	63.3	0	56.7	0	0	17	4	330	30	1	0734027901278
 Mounsier Papa Mango Nectar	48	0	12.1	0	5.8		0	5	4	330 440	240	1	0876637500516
-Mouton Mandarins	47	1.4	12.2	0	9.5	1.4		1	1		74		0860012204915
-Nature Nate’s New zealand manuka honey	333	0	85.7	0	71.4	0	0	0	2		21		0038778001226
+Mouton Mandarins	47	1.4	12.2	0	9.5	1.4		1	1		74		0860012204915	medium mandarin:74
+Nature Nate’s New zealand manuka honey	333	0	85.7	0	71.4	0	0	0	2		21		0038778001226	tbsp:21
 Ocean Spray Cran-Mango, Cranberry Mango Juice Drink From Concentrate	46	0	12	0	11.3		0	4	4	297 330 414 445	295	1	0031200025319
-One Living Mango Kombucha With Lime	18	0	4.4	0	4.3				-		275		5060587581106
-Oui by Yoplait Whole Milk French Style Yogurt mango	121	3.5	16.3	5	10.6		3.2	53	4	440	141		0070470114132
+One Living Mango Kombucha With Lime	18	0	4.4	0	4.3				-		275		5060587581106	bottle:275
+Oui by Yoplait Whole Milk French Style Yogurt mango	121	3.5	16.3	5	10.6		3.2	53	4	440	141		0070470114132	container:141
 Philicon-97 Mango Nectar Drink	50	0.4	11.2	0	10.4	0.8	0	0	4	330 440	240	1	3800014284086
 Pumpkin Tree Organic Peter Rabbit Banana, Mango, Broccoli & Kale Fruit & Vegetable	72	1.6	14.4	0.4	11.2	1.6	0	16000	1		125		0815367010285
 Snapple Mango madness juice drink	42	0	9.6	0	9.6		0	2	4	160a 330	240	1	0076183000496
-Sonoma Brinery Fresh Pickles Manhattan Style Whole Koshers	17	0	3.3	0	0	0	0	733	3		30		0883061000109
+Sonoma Brinery Fresh Pickles Manhattan Style Whole Koshers	17	0	3.3	0	0	0	0	733	3		30		0883061000109	pickle:90.1
 Splash refresher mandarin orange	0	0	0	0	0		0	10	4	202 212 330 385 452 950 955	237	1	0068274911699
 Tasty Snacks Mango Slices Dried & Sweetened	350	0	85	0	67.5	2.5	0	138	4	110 223 330	40		0810085451402
 Tesco Perfectly Ripe Mango	56	0.7	10.7	0.6	10.4	2.6	0.2	0	-		50		10023242
 Trader Joe's Orange Peach Mango 100% Juice	50	0.4	12.1	0	10	0	0	6	4		240	1	00665711
 Trader Joe's Organic Mango Chunks	64	0.7	15	0	9.3	1.4			-		140		00504737
-Vero Chili Pepper Powder Covered Mango Lollipop	357	0	85.7	0	50			1714	4	102 129 330	14		0757528045739
-Whole Foods Market Mango	325	2.5	77.5	0	67.5	2.5	0	162	-		40		0099482500221
-Zoi Greek Yogurt Mango Cream	124	5.9	16.5	4.1	15.9				4	330	170		0011384232239
+Vero Chili Pepper Powder Covered Mango Lollipop	357	0	85.7	0	50			1714	4	102 129 330	14		0757528045739	lollipop:14
+Whole Foods Market Mango	325	2.5	77.5	0	67.5	2.5	0	162	-		40		0099482500221	piece:5
+Zoi Greek Yogurt Mango Cream	124	5.9	16.5	4.1	15.9				4	330	170		0011384232239	cup:226.7
 Continente Feijão Manteiga	100	7.2	13	0.6	0.8	6.8	0.1	197	-		80		5601312009016
 Happy Baby Pears, Mangos & Spinach- Stage 2	62	0.9	13.3	0	11.5	1.8		9			113		0852697001392
-Mangos	350	2.5	85	0	65	5	0	178	3		40		0078742292281
-Mariani Organic Sweetened Dried Mango Bites	350	0	87.5	0	60	2.5	0	0	3		40		0071022346209
-Noosa Mango Finest Yoghurt	119	4.8	14.1	4.8	13.7	0.4	3.1	53	4	410 428 440	227		0853923002305
-Pitaya Foods Smoothie Pops Dragon Fruit & Mango	62	1.4	15.1	0	11	2.7	0	0	1	330	73		0853687004904
+Mangos	350	2.5	85	0	65	5	0	178	3		40		0078742292281	slice:6.7
+Mariani Organic Sweetened Dried Mango Bites	350	0	87.5	0	60	2.5	0	0	3		40		0071022346209	pouch:40
+Noosa Mango Finest Yoghurt	119	4.8	14.1	4.8	13.7	0.4	3.1	53	4	410 428 440	227		0853923002305	container:227
+Pitaya Foods Smoothie Pops Dragon Fruit & Mango	62	1.4	15.1	0	11	2.7	0	0	1	330	73		0853687004904	pop:73
 Progresso Traditional Manhattan Clam Chowder	43	1.3	7.1	0.8	1.7	0.8	0	289	4		239		0041196011111
 Simply Beverages Simply Orange With Mango	50	0.8	11.7	0	10.4		0	0	4		240	1	0025000040801
 Sunnyd Citrus Punch, Orange Mango	25	0	6.2	0	5.8		0	72	4	102 296 330 452 466 955	240	1	0050200583001
-Welch's mango twist fruit cocktail blend	46	0	11.7	0	11.2			4	4	300 330 440 955	240	1	0041800401284
-Usm Manufacturing Corn Tortillas	220	4	48	2	2	4	0	20	4	210 280 338 466	50		0077815027096
-Deaf Man's Bourbon Elite Bbq Sauce	118	2.9	29.4	0	26.5			647	4		34		0616453285569
-Food Lion Peach mango salsa	67	0	13.3	0	13.3	0	0	400	4		30		0035826075628
-Good 2 Grow Bigger Orange mango flavored beverage	34	0	8.1	0	5.8			7	4	160c 330	295	1	0883990101212
-Goya Pitted alcaparrado, manzanilla olives, pimientos & capers	133	0	6.7	13.3			0	2200	3	260	15		0041331014175
-Happysqueeze Organic Apple, Kale & Mango	67	0	15.6	0	12.2	1.1	0	0	1		90		0819573012217
-Libby's, tropical sliced mango, mango	74	0	17.2	0	15.6	0.8		15	3	330	122		0074584400266
+Welch's mango twist fruit cocktail blend	46	0	11.7	0	11.2			4	4	300 330 440 955	240	1	0041800401284	flower ounce:30
+Usm Manufacturing Corn Tortillas	220	4	48	2	2	4	0	20	4	210 280 338 466	50		0077815027096	tortilla:25
+Deaf Man's Bourbon Elite Bbq Sauce	118	2.9	29.4	0	26.5			647	4		34		0616453285569	tbsp:17
+Food Lion Peach mango salsa	67	0	13.3	0	13.3	0	0	400	4		30		0035826075628	tbsp:15
+Good 2 Grow Bigger Orange mango flavored beverage	34	0	8.1	0	5.8			7	4	160c 330	295	1	0883990101212	container:295
+Goya Pitted alcaparrado, manzanilla olives, pimientos & capers	133	0	6.7	13.3			0	2200	3	260	15		0041331014175	tbsp:7.5
+Happysqueeze Organic Apple, Kale & Mango	67	0	15.6	0	12.2	1.1	0	0	1		90		0819573012217	pouch:90
+Libby's, tropical sliced mango, mango	74	0	17.2	0	15.6	0.8		15	3	330	122		0074584400266	cup:244
 Liquid Management Partners Energy Drink	49	0	11.4	0	11.4			77	4	102 129 202 211 330 331	246	1	0858159001597
-Manuka health, mgo 100+ manuka honey	300	0	80	0	80	0	0	0	2		15		0895015001520
-O Organics Organic dried mangoes	325	2.5	77.5	0	57.5	5	0	0	1		40		0079893109176
-Signature Manzanilla olives stuffed with pimientos	179	0	0	17.9	0	0	3.6	1600	4	270 401 412	14		0021130006229
+Manuka health, mgo 100+ manuka honey	300	0	80	0	80	0	0	0	2		15		0895015001520	tbsp:15
+O Organics Organic dried mangoes	325	2.5	77.5	0	57.5	5	0	0	1		40		0079893109176	piece:3.6
+Signature Manzanilla olives stuffed with pimientos	179	0	0	17.9	0	0	3.6	1600	4	270 401 412	14		0021130006229	olive:3.5
 Spindrift Orange Mango Sparkling Water & Real Squeezed Fruit	3	0	0.8	0	0.3			0	1	330	355	1	0856579002361
-Sun-bird, mangolian beef seasoning mix	357	0	85.7	0	57.1	0	0	0	4	150c	7		0074880070316
+Sun-bird, mangolian beef seasoning mix	357	0	85.7	0	57.1	0	0	0	4	150c	7		0074880070316	tsp:3.5
 That's It Zesty Apple + Mango & Chili Fruit Bar	286	0	77.1	0	65.7	8.6	0	71	1		35		0850397004675
-That's it Energy Mango Lime Blends Organic Mini Bars	350	5	85	0	40	5		175	3		20		0810090991030
-Wedderspoon Raw Manuka Honey KFactor 12	333	0	81	0	76.2	0		0			21		0814422020047
+That's it Energy Mango Lime Blends Organic Mini Bars	350	5	85	0	40	5		175	3		20		0810090991030	bar:20
+Wedderspoon Raw Manuka Honey KFactor 12	333	0	81	0	76.2	0		0			21		0814422020047	tbsp:21
 365 Whole Foods Market Mango Veggie Refresher	42	0.3	11	0	8.2	0	0	18	4		355	1	0099482532772
-Aldi Oureky Fruit Bars - Mango	314	0	77.1	0	62.9	8.6	0	43			35		4069365641989
-Freeze dried mangoes	400	0	90	0	80	10	0	0	1		10		0011110903631
+Aldi Oureky Fruit Bars - Mango	314	0	77.1	0	62.9	8.6	0	43			35		4069365641989	bar:35
+Freeze dried mangoes	400	0	90	0	80	10	0	0	1		10		0011110903631	cup:30.3
 Juiced Monster Energy Mango Loco	48	0	12	0	11.2			19	4	160a 202 211 296 330 331 332 401 414 415 955	500	1	5056784914182
 Koia Smoothie - Magic Mango	34	1.1	4.8	1.1	2.5		0.8		-				0854092006538
-Manwich Sloppy Joe Sauce	31	1.6	6.2	0	3.1	1.6	0	500	4	412	64		0027000087343
+Manwich Sloppy Joe Sauce	31	1.6	6.2	0	3.1	1.6	0	500	4	412	64		0027000087343	cup:256
 Marks & Spencers Mango & Passion Fruit Kefir Yogurt	88	4.3	11.6	2.7	9.6	0.3	1.7		4		150		29492794
 MuscleBlaze Biozyme Performance Whey - Magical Mango Flavour	385	69.4	15	5	12.2				-		36		8906116957134
 Copella Apple & Mango	48	0	11.3	0	9.3	0	0	0			150	1	5012876106866
@@ -929,48 +929,48 @@ Crystal Light Mango Passionfruit	0	0	0	0	0	0	0	0	4	102 129 1520 202 296 330 950 
 Fruniti Mango Concentrate	237	0	57.5	0	54.1	3.4	0	0	4	330	30	1	0858013010079
 Good & Gather Freeze-Dried Mango Slices	357	0	89.3	1.8	0	10.7	0	0			28		0085239276693
 Great Value Tropical Drink Enhancer, Pineapple, Mango	0	0	0	0	0		0	1000	4	102 110 202 211 330 331 414 445 950 955	2	1	0078742047096
-Heinz Mango Habanero Sauce Style Mayonnaise	467	0.7	13.3	46.7	6.7	0	6.7	667	4	270 415	15		06841511
+Heinz Mango Habanero Sauce Style Mayonnaise	467	0.7	13.3	46.7	6.7	0	6.7	667	4	270 415	15		06841511	tbsp:15
 Jarritos Mandarin Natural Flavor Soda	40	0	9.9	0	9.9		0		-				0090478006925
 Jumex Manzana	48	0	12	0	12	0	0	17	-		450	1	7501013103342
 Lay's Mexican Mango Chilli Salsa Flavoured Potato Chips	528	7.5	47.2	35	0.8	4.7	13.6	411	4	160 160c 262 296 319 330 551 627 631 955	36		6009710729922
 Lipton Zero Sugar Green Tea Pineapple Mango	30	0	5.9	0	0		0	1006	-				0012000213359
 Little Salad Bar Mango Slices	63	0.7	14.8	0.4	13.4	1.4	0	0	-		142		4099100155389
-Mama Mancini’s Flame Grilled Chicken Breast	243	27.4	0.8	14.9			1.6	314	-		128		0872408002111
+Mama Mancini’s Flame Grilled Chicken Breast	243	27.4	0.8	14.9			1.6	314	-		128		0872408002111	piece:127.6
 Mama Mancini’s Italian Style Sause & Jumbo Beef Meatballs	141	8.2	2.9	11.2	1.2	1.2	5.9	353	-		170		0872408000681
-Mango frozen dairy dessert bars	151	1.4	26	4.1	19.2	0	2.7	68	4	102 110 330 331 407 410 412 440 466 471	73		0769828120238
-Manitoba Harvest Organic Ground Flaxseed	533	20	26.7	40	0	26.7	3.3	0	-		15		0697658202162
+Mango frozen dairy dessert bars	151	1.4	26	4.1	19.2	0	2.7	68	4	102 110 330 331 407 410 412 440 466 471	73		0769828120238	bar:73
+Manitoba Harvest Organic Ground Flaxseed	533	20	26.7	40	0	26.7	3.3	0	-		15		0697658202162	tbsp:7.5
 Manukora UMF 24+ (MGO 1123+) Raw Manuka Honey	286	0	81	0	81		0	0	2				9421904173101
-Marketside Mandarin Oranges	53	0	12.4	0	9.7	0	0	13	-		113		0193968066659
+Marketside Mandarin Oranges	53	0	12.4	0	9.7	0	0	13	-		113		0193968066659	container:113
 Martinelli’s Sparkling Apple Mango	56	0	14	0	11.6	0	0	0	4		250	1	0041244251018
 Mary Ruth’s liquid morning multivitamin plus hair growth Peach Mango	117	0	26.7	0	0			40	4	202 211 330 415 422 641 960	30	1	0810104623766
 Mavuno Harvest Dried Organic Mango	298	0	60	0	57.5		0	0					0859750003393
-Natural Grocers Dried mango	300	5	70	0	50	5	0	0	-		40		80656104
+Natural Grocers Dried mango	300	5	70	0	50	5	0	0	-		40		80656104	pc:20
 No Man's Land Beef Jerky Black Pepper	321	57.1	7.1	7.1	3.6	7.1	3.6	1710	-		28		0838154000030
-Once Upon a Farm Organic Immunity Blend Mango, Banana & Spirulina	55	1.1	14.3	0	11	1.1	0	0			91		0810003515520
+Once Upon a Farm Organic Immunity Blend Mango, Banana & Spirulina	55	1.1	14.3	0	11	1.1	0	0			91		0810003515520	pouch:91
 Oui by Yoplait Mango Yogurt	150	1	20	7	13	0	7	20			100		0070470159676
 Summit Prebiotic Soda Orange Mandarin	8	0	2	0	2	0	0	10	4	330 960	355	1	4061461359102
-Trader Joe's Organic Apple Mango Fruit Sauce Crushers	67	0	15.6	0	13.3	1.1	0	0			90		00569408
+Trader Joe's Organic Apple Mango Fruit Sauce Crushers	67	0	15.6	0	13.3	1.1	0	0			90		00569408	pouch:90
 True Fruit Apple & Mango 100% Natural Fruit Strips	294	1.4	72.1	0.8	55	5.6	0.3	5	-				9312331003096
-Wedderspoon Manuka Honey Drops Lemon	417	0	100	0	100						12		0814422023949
+Wedderspoon Manuka Honey Drops Lemon	417	0	100	0	100						12		0814422023949	drop:6
 Wonderful Halos mandarins	51	0.6	13.1	0.3	10.8	1.7	0	0	-		176		0072240587665
 Zyn holistic wellness mango tychee curcumin from	5	0	1.3	0	1.1		0	0	4	330 412 960	240	1	0863003000435
-All Things Cottage Cheese Mango	105	9	6.9	5	6.6		4.3	236	-		240		5061051740166
-Bai Madagascar Coconut Mango	2	0	0.4	0	0.2			13	4	296 330 414 960	530	1	0813694026771
-Hatch valley medium pineapple mango jalapeno salsa, pineapple mango	117	0	30	0	26.7			0	4	415	30		0602050013148
-Hungry-Man Classic Fried Chicken	200	9.6	17	10.3	3.9	0.7	2.2	342	-		406		0051000065148
+All Things Cottage Cheese Mango	105	9	6.9	5	6.6		4.3	236	-		240		5061051740166	tub:240
+Bai Madagascar Coconut Mango	2	0	0.4	0	0.2			13	4	296 330 414 960	530	1	0813694026771	bottle:530
+Hatch valley medium pineapple mango jalapeno salsa, pineapple mango	117	0	30	0	26.7			0	4	415	30		0602050013148	tbsp:15
+Hungry-Man Classic Fried Chicken	200	9.6	17	10.3	3.9	0.7	2.2	342	-		406		0051000065148	package:406
 Isey SKYR MANGO-MATCHA	75	9.3	4.3	2.2	4		1.3	3659	-		170		5690845003806
-Muller Light Low fat Greek style yogurt, mango & passion fruit compote	115	6.1	16.2	2	10.9		0.5	75	-		170		42508809
-10 + Bio Active Manuka Honey	333	0	81	0	71.4			5			21		0852469004309
-Coconut mango greek low-fat yogurt	100	10	9.3	2.7	8	0	2	30	4	160b 410 440	150		0861426002630
-Deutsche Küche Herring Filets In Mango Pepper Sauce	212	12.9	7.1	14.1	4.7	0	2.9	306	-		85		4061462939334
-Dole Banana Mango Berries Crafted Smoothie Kit	66	1	16.2	0.5	10.1	2.5	0	0		330	198		0071202006213
+Muller Light Low fat Greek style yogurt, mango & passion fruit compote	115	6.1	16.2	2	10.9		0.5	75	-		170		42508809	pot:170
+10 + Bio Active Manuka Honey	333	0	81	0	71.4			5			21		0852469004309	tbsp:21
+Coconut mango greek low-fat yogurt	100	10	9.3	2.7	8	0	2	30	4	160b 410 440	150		0861426002630	jar:150
+Deutsche Küche Herring Filets In Mango Pepper Sauce	212	12.9	7.1	14.1	4.7	0	2.9	306	-		85		4061462939334	can:257.6
+Dole Banana Mango Berries Crafted Smoothie Kit	66	1	16.2	0.5	10.1	2.5	0	0		330	198		0071202006213	bag:198
 Four Seasons Mandarin Segments In Juice	34	0.7	7.7	0	7.7			8	-		100		4061462623691
-Manuka honey blend	286	4.8	81	0	76.2			0			21		0733726801391
+Manuka honey blend	286	4.8	81	0	76.2			0			21		0733726801391	tbsp:21
 Mr Kipling Manor House Cake	404	5.3	49.3	20.3	33.5	1.5	7.2	112	4	202 415 450 471 475 500	53		5000221001201
 One Living Mango & Lime Kombucha	18	0	4.4	0	4.3		0	0	-				5060587581205
 Sainsbury's Mandarin Cheesecake	267	4.7	39.2	10.1	26	0.5		98	-		100		00511469
 Sainsbury's Mango chicken	142	25.1	5.4	2.2	2.7	0.6	0.9	1	-		90		00498951
-Weis mini Mango & ice cream bars	159	1.4	22.7	6.9	21.8		4.5	20	-		51		8721274617108
+Weis mini Mango & ice cream bars	159	1.4	22.7	6.9	21.8		4.5	20	-		51		8721274617108	bar:51
 Great Value Mango peach flavored juice	50	0	12.5	0	12.5	0	0		-				0078742001500
 H-E-B Ode to olives stuffed manzanilla	179	0	0	17.9	0		3.6	1500	-				0041220948673
 Kandu Energy Bar Chocolate Blanco Granola Arandanos And Mani	500	20	37.1	28.6	14.3	8.6	8.6	243	-		35		7862131820109
@@ -978,13 +978,13 @@ Kern's Mango nectar from concentrate	47	0	12.1	0	10.9		0		-				0888903201102
 Mandel Crema de Cacahuete	604	27	16	48	11		6.1		-		100		8425206300402
 Mango Tang	392	0.4	96	0.4	96		0	60	-			1	7622201128395
 Manna Health Mix	367	10	76.7	3.3	3.3	10	0	0	-				8906008350043
-Milbona Mango flavoured full fat yogurt with mango pieces	135	2.7	14.7	7.4	12.6	0.4	4.6	31	-		125		4335619316508
+Milbona Mango flavoured full fat yogurt with mango pieces	135	2.7	14.7	7.4	12.6	0.4	4.6	31	-		125		4335619316508	pot:125
 Philippine Brand Dried Mangoes	341	2.4	83.3	0	64.3		0	155	-				0716221053229
 Protein Pop Mango Peach Clear Protein Drink	37	8.5	0.8	0	0	0		27	-		355	1	09321403
 Queso manchego	400	25	0	30	0		25	600	-				4099100085624
 Ricante Hot Sauce Tropical Mango Coco Caribbean Style	100	0	13.3	3.3	13.3		3.3	467	-				7441122300273
 Smartfruit Mellow Mango	233	1.7	56.7	0	53.3	3.3		17	-		30	1	0181143000703
-Sundae Shoppe Fruit Bars Mango, Lime & Caribbean	101	0	24.7	0	23.6	0	0	0	-		89		4069365463871
+Sundae Shoppe Fruit Bars Mango, Lime & Caribbean	101	0	24.7	0	23.6	0	0	0	-		89		4069365463871	bar:89
 Trader Joe's Organic Carrots of many Colors	350	7.5	70	3.8	15		0	775	-				00641494
 Trader Joe's Sparkling Mandarine orange	0	0	0	0	0	0	0	0	-		360	1	00940276
 Trader Joe’s Organic Mango Fruit Bars	321	3.6	82.1	0	50	7.1	0	0					0850013716029
@@ -995,6 +995,6 @@ dm Bio Tofu Mandel Nuss	166	14	0.9	11	0.7	2.1	1.6	1	-		100		4067796251913
 Continente melties Manga Coberta com Chocolate Branco	314	2.6	34.7	17.5	24.7	4.3	11.5	0	-				5601312517375
 Edeka Exotic Bourbon-Vanilleis Mit Mango-Maracujasauce	193	2.3	28.4	7.8					-		100		4311501116029
 Fruvita Bon Créme KOKOS & MÍGLDAL KOKOS & MANDLE	123	2.8	13.8	6.3	13.5	0.1	4.4	39	-		125		5900197032783
-Good Sense Foods Mango Fried Unsweetened	325	2.5	80	0	55	5	0	75	-		40		0030243881180
+Good Sense Foods Mango Fried Unsweetened	325	2.5	80	0	55	5	0	75	-		40		0030243881180	cup:80
 Greenz Protein Mango	393	32.2	41.3	13.6	16.2		8.3		-				4770123206851
-Koko Karma Collagen Coconut Water With Mango	24	0.6	5.6	0	5	0	0	15	-		250	1	9355382000201
+Koko Karma Collagen Coconut Water With Mango	24	0.6	5.6	0	5	0	0	15	-		250	1	9355382000201	container:500

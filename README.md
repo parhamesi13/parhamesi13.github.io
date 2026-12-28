@@ -4,7 +4,7 @@ Bitewise is a food diary and coach that runs in the browser and can be added to 
 
 ## What it does
 
-- **Food diary.** Type any food, brand or dish and it shows up while you type, in English or Persian. Or scan a barcode, copy a label or take a photo. It adds up calories, protein, carbs and fat, and gives every food a score.
+- **Food diary.** Type any food, brand or dish and it shows up while you type, in English or Persian. Or scan a barcode, copy a label or take a photo. Log it in grams, ounces, pounds, scoops, cups, spoons or pieces, or add your own food. It adds up calories, protein, carbs and fat, and gives every food a score.
 - **Diet plan.** It works out a daily goal from age, height, weight, activity and goal, then offers 4 or 5 meals for every time you eat. You can leave out foods such as nuts, dairy or gluten.
 - **Workout plan.** It makes a week of training for a gym, dumbbells or no equipment, built around the look you want and the areas you choose. The coach, a tiger in a black and blue suit, shows the moves.
 - **Two coaches.** One for food and one for training. They answer common questions on the phone itself.

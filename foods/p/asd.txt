@@ -6,10 +6,10 @@ Asda Extra Special Wholemeal Multigrain Sliced Loaf	256	12	36	5.6	2.6	7.8	0.8	24
 Asda Extra Special Extra Special Mixed Seed Sourdough	270	12	37	6.5	2.1	8.5	0.7	332	3	300			5057172737154
 Asda Bran Flakes	363	12	64	2.7	12	16	0.5	140	3				5054781500421
 Asda Olive & Rosemary Sourdough	241	7.2	41	4.1	3.3	5.8	0.6	433	3	270 300			5063089316764
-Exceptional by ASDA Ugandan Dark Chocolate	614	10	23	51	15	12	30	4	3		10		5063089519790
-Asda White Thinned Sourdough Loaf	296	8.4	59.8	1.3	1.4	5.9	0.2	75	3		50		5063089499245
-Asda 4 Ciabatta Rolls	235	7.8	45	2	2.6	2.5	0.4	295	3	300	80		5063089070352
-Asda Sourdough Loaf	182	6.2	35.4	1.2	2.3	2.8	0.5		-		65		5063089444382
+Exceptional by ASDA Ugandan Dark Chocolate	614	10	23	51	15	12	30	4	3		10		5063089519790	square:10
+Asda White Thinned Sourdough Loaf	296	8.4	59.8	1.3	1.4	5.9	0.2	75	3		50		5063089499245	slice:50
+Asda 4 Ciabatta Rolls	235	7.8	45	2	2.6	2.5	0.4	295	3	300	80		5063089070352	roll:80
+Asda Sourdough Loaf	182	6.2	35.4	1.2	2.3	2.8	0.5		-		65		5063089444382	slice:65
 Asda Greek Style Yogurt	102	4	4.2	7.6	4.2	0.5	5.1	39	1		100		5052449437362
 Asda Ugandan dark chocolate	615	10	23	50	15	12	30	20	3		20		5057172578825
 Asda Creamy Coconut Greek Style Yogurt	117	3.2	9.7	7.1	7.7	0	4.8	32	4	270			5063089246054
@@ -18,13 +18,13 @@ Asda Grated mozzarella full fat soft cheese	295	23	5.9	20	1.1		12	1	-		100		5063
 Exceptional by ASDA Pesto Alla Genovese	434	5.5	3	44	1	24	13	472	-				5063089870198
 Asda 73% Madagascan Dark Chocolate	590	8.6	35	44	28	9.5	26	4	3		20		5063089519776
 Asda Chocolate Flavoured Milk	66	4.1	9.4	1.2	8.5	0.5	0.8	48	4	407 415	200	1	27533888
-Asda Exceptional Superseeded Sliced Loaf	298	12	39	9.7	5.5	4.1	1.2	327	4	300	44		5063089498866
+Asda Exceptional Superseeded Sliced Loaf	298	12	39	9.7	5.5	4.1	1.2	327	4	300	44		5063089498866	slice:44
 Asda apple juice	0	0	0	0	0		0	0	-				5063089827307
 The Bakery at ASDA 6 Wholemeal Pittas	241	10	42	1.2	2.8	9.7	0.2	232	3	282	60		5054070479155
 Asda British Milk Semi Skimmed	50	3.6	4.8	1.8	4.8	0	1.1	43	1		100		20337087
 Asda Reduced fat Brussels pate	187	12	5.5	13	2.7	0.5	5	720	4	250 262 300 330			5050854447310
 Asda Multigrain Crackers	506	8.6	58	26	3.8	3.4	1.9	320	4	223 306 500 503			5057172706204
-Asda Exceptional Brown Sourdough Bloomer 400g	225	10	41	1.2	2.7	4.3	0.2	433	-		100		0204560002003
+Asda Exceptional Brown Sourdough Bloomer 400g	225	10	41	1.2	2.7	4.3	0.2	433	-		100		0204560002003	slice:50
 Asda Wholemeal & Farmshouse loaf	254	11	36	5.6	2.6	7.8	0.8	4720	4	300	50		5063089498811
 The BAKERY at ASDA Wholemeal Medium Sliced	234	12	37	2.9	3	6.6	0.6	352	4	282 300 472e			5054781496717
 Asda Peruvian Dark Chocolate	574	9.2	35	42	30	11	25	4	4	322			5054781841197
@@ -34,27 +34,27 @@ Asda Runny Honey	341	0.5	84	0.5	82	0.5	0.2	0	2				5054781025115
 Asda Sourdough crumpets	205	6.4	42	0.7	2.9	2.5	0.1	480	4	202 282 450 500			5057172406418
 Asda Just Essentials Eggs	523	9.8	53.6	29.3	5.9	2.9	3.7	590	4	502	30		20408466
 Asda Farmhouse white sliced loaf	248	9.5	47	2	3.8	2.4	0.4	348	4				5054781498087
-Asda Multiseed stonebaked baguettes	296	10	56	2.7	3.5	4	0.3	433	4	300	56		5057172668441
+Asda Multiseed stonebaked baguettes	296	10	56	2.7	3.5	4	0.3	433	4	300	56		5057172668441	baguette:112
 Asda Malted Wheaties	362	10	73	1.8	10	10	0.3	172	4		100		21114731
-Asda Tomato Purée Double Concentrate	80	4.4	13	0.5	13	3	0	47	1		100		5051413575994
+Asda Tomato Purée Double Concentrate	80	4.4	13	0.5	13	3	0	47	1		100		5051413575994	tsp:100
 Asda Stonebaked Pave Rolls	292	9.8	58	1.4	3	3.1	0.5	440	4	1510 300			5057172668427
 Asda Fat Free Greek Style Yogurt	66	7	8	0.5	8	0.5	0.1	63	1		100		5057172135820
 Asda Classic pork chipolata sausages gluten free extra special	262	13	2.2	22	0.7		7.7	560	4	223 300 450			5054070135822
 Asda Execeptional Asda Sourdough Seeded	170	5.9	26	3.9	2.4	4.1	0.4	0	3		100		5063089498842
-Asda Salted Spreadable Butter	707	0.5	1.5	77.6	0.5	0.5	36.5	550	2		10		5063334019747
+Asda Salted Spreadable Butter	707	0.5	1.5	77.6	0.5	0.5	36.5	550	2		10		5063334019747	tsp:5
 Asda Spreadable	678	0.5	1.9	74	0.5	0.5	32	378	2		100		5054070483626
 Asda Sweet and Crisp Seedless Grapes	73	0.6	17	0.1	17	0.6	0	4	1				5063089133088
 Asda Scottish Shortbread Fingers	515	5.6	60	27	14	4.3	17	164	3				20337148
-The Bakery at ASDA 8 White Wraps	284	8.2	50	5	2.2	3.7	2.2	374	4	282 422 450 471 500 502 920	61		5051413574843
+The Bakery at ASDA 8 White Wraps	284	8.2	50	5	2.2	3.7	2.2	374	4	282 422 450 471 500 502 920	61		5051413574843	wrap:61
 Asda Oatcakes	428	13	54	15	0.8	13	1.8	440	3	306			5054070234136
 Asda Smart price dark chocolate	518	6.9	54	29	45	6.7	18	16	4				5051413516133
 Asda LIME PICKLE Tangy and fiery, with zesty lime	173	2.5	3.5	15	0.5	7.4	1.5	2360	3				5054781938880
 The Health Menu by ASDA Delicious Green Lentils with Mixed Vegetables	106	6.4	14	1.6	1.2	4.2	0.2	160	4	100 412			5063089394922
-Asda Exceptional Wholemeal Superseeded Sliced Loaf	269	13.1	31.4	8.6	2.5	8.8	1.2	278	4	300	51		5063089798782
+Asda Exceptional Wholemeal Superseeded Sliced Loaf	269	13.1	31.4	8.6	2.5	8.8	1.2	278	4	300	51		5063089798782	slices:51
 Asda Lightly salted tortilla chips	492	6.3	63	23	1.7	4	2.3	336	3				5054781714699
 Asda Milk Chocolate & Orange Rice Cakes	480	7.3	70	20	30.7	3.3	12.7	0	4				5063089910375
 Asda West country Butter	747	0.8	1	82	1		62	672	2				5054781649823
-Asda Butter Roast Turkey	102	23	1.1	0.6	0.5	0.6	0.2	82	-		25		5063717207099
+Asda Butter Roast Turkey	102	23	1.1	0.6	0.5	0.6	0.2	82	-		25		5063717207099	slice:25
 Asda Thick Cut Back Bacon Rashers	487	32.7	0.7	40.7			14.7		-				5063717207242
 The Bakery at Asda High Protein Wholemeal Loaf	253	14	30	6.8	3	8	1	232	-				5063089837702
 Asda Sardines With Lemon And Dill	278	17	2.1	22	1	0.5	4.3	346	-				5063089282328
@@ -80,12 +80,12 @@ Asda Dried Apricots	182	4	37	0.6	37	6.3	0	40	3	202 220 296 330			5057172859849
 Asda Mint and cocoa nib dark chocolate	555	6.4	44	37	43	9.6	22	4	4	322			5057172578801
 Asda Swiss Style Muesli	367	10	66	5	15	8.4	0.9	20	4		40		5063089875582
 Asda Tomato Ketchup	103	1.6	23	0.5	21	0.8	0.1	440	4				5063089281857
-Asda Wrap	279	9	46	5.2	3.3	6.9	2.5	354	4	202 282 330 422 450 471 500 920	61		5051413481905
+Asda Wrap	279	9	46	5.2	3.3	6.9	2.5	354	4	202 282 330 422 450 471 500 920	61		5051413481905	wrap:61
 Asda Moretti	450	11.8	58	17.5	13	8	2.2	20	-		40		5054781624622
 Asda Dark Chocolate	513	7.1	59	27	45	2.9	16	12	-				5054070674499
 Asda Stone based margarita pizza	264	12	31	9.8	4	1.5	5.3	520	-		80		5063089315385
 Asda Wheat Bisks	350	11	69	2	4.4	10	0.6	110	3		100		21115196
-Asda Custard Creams	496	5.1	68	22	29	1.2	13	146	4	160a 500 503	100		5054070313572
+Asda Custard Creams	496	5.1	68	22	29	1.2	13	146	4	160a 500 503	100		5054070313572	tsp:100
 Asda Exceptional Sea Salt And Chardonnay Wine Vinegar Crisps	504	6	52	29.6	2	2.8	2.8	724	4	330	25		5063089654569
 Asda Mackerel fillets in olive oil	271	22	0.5	20	0.5		4.2	336	-				5054781246596
 Asda British Unsalted Butter	745	0.6	0.6	82	0.6	0.5	52	8	2				5051413679975
@@ -97,20 +97,20 @@ Asda Organic Free Range Eggs	140	12.7	0.3	9.8	0.3	0	2.6	0	1				5051413459478
 Asda Passata	28	1.4	5.1	0.5	4.5	0.5	0	24	1	330	100		21062513
 Asda Wholewheat Fusilli	146	4.8	28	0.9	0.5	3.7	0.2	12	1		180		5054781952558
 Asda Apple & Blueberry Flavour Porridge Sachets	372	11	66	5.1	18	8.6	0.9	72	4				5057172484461
-Asda Plain Bagel	265	9.3	51	1.7	5.3	3.4	0.3	236	4	282 300	80		5057172612833
+Asda Plain Bagel	265	9.3	51	1.7	5.3	3.4	0.3	236	4	282 300	80		5057172612833	bagel:80
 Asda Cheese	449	23	6.6	37	0.5		24	669	3				5054070243879
-Asda Soft white bread	239	8.1	46	2.2	2.5	2.3	0.5	890	4	282 300 471 481 920	40		5054781496700
+Asda Soft white bread	239	8.1	46	2.2	2.5	2.3	0.5	890	4	282 300 471 481 920	40		5054781496700	slice:40
 Asda Caramel Flavour Rice Cakes	391	8.1	84	1.9	13	2.4	0.5	92	4		9		5057172578733
 Asda Carved Chicken Breast Slices	128	27	1	1.6	0.5	0.6	0.5	220	4	260 261	100		5057172420674
 Asda Long grain white rice	158	3	35	0.5	0.5	0.7	0.1	2					21156946
 Asda Low Sugar Multigrain Nutty Granola	444	12	58	17	2.4	7.8	1.7	12	4				5054781649526
-Asda Panini rolls	268	8.8	51	2.6	3.4	2.9	0.8	311	-		100		5063089070383
+Asda Panini rolls	268	8.8	51	2.6	3.4	2.9	0.8	311	-		100		5063089070383	roll:100
 Asda Extra Special Ecuadorian Dark Chocolate With Sea Salt	554	7.2	45	37	40	8.4	23	118	-				5063089519318
-Asda Bananas	90	1.2	20	0.5	18	1.4	0.1	4	-		153		5063089466438
+Asda Bananas	90	1.2	20	0.5	18	1.4	0.1	4	-		153		5063089466438	banana:153
 Asda Stone baked Vegetable Supreme Pizza	203	8.6	27	6.1	4.4	2.3	3	393	-		100		5063089315415
 Asda Medium free range eggs	131	12.6	0	9	0	0	2.5	153	1		100		27348048
 Asda Butter Beans	89	5.9	13	0.5	1.1	4.6	0.1	8	1	223 509	200		5054070637104
-Asda Digestive biscuits	473	7.3	67	19	16	2.9	8.7	312	4	500	8		5054070648742
+Asda Digestive biscuits	473	7.3	67	19	16	2.9	8.7	312	4	500	8		5054070648742	biscuit:8
 Asda Fruit & Fiber	383	9	70	5.8	19	9.2	3.8	108	4		40		5054781500452
 Asda Rich Tea Biscuits	465	7.7	75	15	18	1.2	7	224	4	472e 500 503	8		5054781719489
 Asda Classic Cream Crackers	442	9.7	67	14	1.6	3.1	6.5	520	3	500	100		20336929
@@ -131,7 +131,7 @@ Asda Brazil nuts	689	14	3.1	68	2.4	4.3	4.8	4	1		100		5054781718369
 Asda Chicken And Pasta Salad	107	6.4	11	3.5	2.7	2.3	0.3	4	4	330 412 415	100		5063089402641
 Asda Mixed bean salad	87	5.4	11	0.8	0.9		0.2	4	3				5054781874393
 PERFECT FOR CLASSIC. BBQ SAUCE SMOKY ERICH by ASDA	122	1.3	29	0	25	0.7	0	433	4	150d	10		5063089281871
-Asda 6 Hot Cross Buns	211	6	40	2.4	15.6	2.2	0.7	614	4	300 471 472e	90		5054781328032
+Asda 6 Hot Cross Buns	211	6	40	2.4	15.6	2.2	0.7	614	4	300 471 472e	90		5054781328032	bun:90
 Asda Bake at home 2 stonebaked baguettes	289	9.8	58	1.2	3.5	3.4	0.3	440	4	1510 300			5057172668410
 Asda Creamed rice pudding	93	2.3	18	1.5	7.3		0.9	40	4	500			5052449204667
 Asda Exceptional Canadian Amber Maple Syrup	326	0	81	0.5	74	0	0.1	24	3		100		5063089971550
@@ -139,7 +139,7 @@ Asda Golden Syrup	317	0.5	79	0	79	0	0	272	4				5054070729878
 Asda Pomegranate Seeds	61	1.3	12	0.5	12	3.4	0		-		100		5054781796879
 Asda Rich And Creamy Coleslaw	219	1	6	21	4.5	1	1.6	220	4	415	100		5063089492178
 EXCEPTIONAL by ASDA Authentic Fat Free Greek Yogurt	70	10	5.8	0.4	5.6		0.1		1		100		5063089577592
-Asda Carrot, Peas and Sweetcorn Steam Bags	53	2.8	8.8	0.8	5.9	4.2	0.1	19	-		160		5063089067048
+Asda Carrot, Peas and Sweetcorn Steam Bags	53	2.8	8.8	0.8	5.9	4.2	0.1	19	-		160		5063089067048	bag:160
 Asda Pomodorini, cherry tomatoes	26	1.1	4.2	0.5	2.7		0.1		-				5054781025504
 Cook by ASDA Jerk Seasoning	308	8.8	43	6.8	12	19	1.6		4	551			5063089163955
 Asda Torchon Ham	113	21	0.5	3	0.5	0	1.1	787	-				5063717207075
@@ -154,10 +154,10 @@ Asda 4 White Sourdough Rolls	259	7.9	44	4.2	2.9	7.5	0.9	244	4	300 471 472e			505
 Asda Extra Special Madagascan Dark Chocolate	589	8.6	35	44	28	9.5	26	4	3				4050791841210
 Asda Stonebaked four cheese pizza	266	15	27	11	2.9	2.3	7	328	4	160a	115		5057172030262
 Asda Sesame Breadsticks	467	14	59	18	3	3.2	2.7	520	3				5054070042274
-Asda Wholegrain Micro Rice	166	4.1	32.8	2.4	0.4	1.8	0.6	60	3		125		5054781024842
+Asda Wholegrain Micro Rice	166	4.1	32.8	2.4	0.4	1.8	0.6	60	3		125		5054781024842	pack:250
 Asda Almonds	580	21	5.3	50	3.8	13	3.8	0	1		100		5057172859665
-Asda Cottage cheese	56	8.8	4.6	0.5	3.7	0.5	0.2	169	3		75		5057172783090
-Asda Crispbreads	391	13	73	4	3.5	5.4	0.5	472	4		7		5051413887851
+Asda Cottage cheese	56	8.8	4.6	0.5	3.7	0.5	0.2	169	3		75		5057172783090	pot:300
+Asda Crispbreads	391	13	73	4	3.5	5.4	0.5	472	4		7		5051413887851	crispbread:7
 Asda Exceptional Large Sourdough Seeded Boule	250	9	40	7	3	6	1	393	3		100		0258750002823
 Asda Extra Special Orange Dark Chocolate	530	5.3	52	32	49	7.3	19	16	4	322			5063089519325
 Asda Fruit and nut selection	428	11	31	28	28	3.4	5	4	3	220	100		5057172859702
@@ -182,7 +182,7 @@ Asda Vegan CHIPS4 PERFECT FOR BURGERS CLASSIC TOMATO KE	102	1.6	23	0.5	21	0.8	0.
 Asda Prosciutto di Parma	253	27	0.5	16	0		5.3	1840	-				5054781733195
 Asda Sweet potato fries	175	3	30.5	5.5	16	4.5	0.6	176	4	160c	175		5054781734895
 Asda Chopped Tomatoes in Tomato Juice	22	1.1	3.8	0.5	3.8	0.8	0.1	4	1	330	200		5054781025702
-Asda Free Range Large Eggs	131	13	0	9	0	0	2.5	153	1		68		20406127
+Asda Free Range Large Eggs	131	13	0	9	0	0	2.5	153	1		68		20406127	average egg:68
 Asda Bourbon Biscuits	485	5.4	68	21	27	2.4	12	68	4	500 503	14		5054070313565
 Asda Just Essentials Orange Juice From Concentrate	47	0.5	10	0.5	10	0	0	0	1				5054781219354
 Asda Meat free bacon style rashers	200	9.3	6.6	13	0.9	8.3	1.5	560	4	401 407 415 425 461	36		5057172516308
@@ -193,12 +193,12 @@ ASDA British Organic Milk	50	3.6	4.8	1.8	4.8	0	1.1	44				1	5050854275159
 Asda Basmati Micro Rice	146	2.9	31	0.8	0.4	2	0	59	3		125		5054781024828
 Asda Smooth Orange Juice From Concentrate	47	0.5	11	0.5	11	0	0	0	1				5054781051398
 Asda Raspberries	0	0	0	0	5.4	4.3	0.1	2	1		80		23024861
-Asda Caramelised Red Onion Pork Sausage	234	10.3	7.5	17.9	6.6	1.3	11.5	881	4	223 300 404 450	67		5063089485736
+Asda Caramelised Red Onion Pork Sausage	234	10.3	7.5	17.9	6.6	1.3	11.5	881	4	223 300 404 450	67		5063089485736	sausage:67
 Asda Cornflour	377	0.6	92	0.7	0.5	0.5	0.1	1	2		100		5063089108345
 Asda Extra special 4 sliced brioche burger buns	301	9	50	6.9	8.4	2.3	3.5	240	4	160a 282 300 471 472e 481	1		5057172612680
 Asda High Bran	335	14	50	3.2	13	26	0.6	200	3		40		5057172086573
 Asda Oat milk rich & smooth - Long life	20	0.3	2.8	0.8	0	0	0.1	0	4	418	200	1	5057172223428
-Asda Seeded thick loaf	302	11.6	42.2	7.8	3.3	7.6	1.1		4	282 300 472e	45		5057172736713
+Asda Seeded thick loaf	302	11.6	42.2	7.8	3.3	7.6	1.1		4	282 300 472e	45		5057172736713	slice:45
 Asda sweetcorn	88	2.6	14	1.7	7.5	3.1	0.3	4	1		90		5054781248712
 Asda 2 British Aberdeen Angus Beef Steak Burgers	209	23	2.6	12	0.5	0.5	5.2	308	3	223			5054781993520
 Asda Chicken stock cubes	8	0.4	0.9	0.4	0.4	0	0.2	300	4	330	112		5050854977435
@@ -238,11 +238,11 @@ Asda Red pepper houmous	239	6.9	13	17	1.8	4.1	1.7	271	3	202	100		5050854476891
 Asda Tomato & Mascarpone Sauce	74	1.6	7.3	4.1	3.6	0.5	2.8	228	3				5063089015803
 Asda Tomato And Basil	69	2.2	7.3	3.2	6.5	1.3	0.4	98	3	330	100		5063089004166
 Asda classic BBQ sauce	125	0.8	30	0.5	24	1.5	0.1	400	4	415			5057172101610
-The Bakery ASDA 6 Scotch Pancakes	256	6.3	46	5	17	1.6	0.7	400	4	202 330 450	32		5051413481783
+The Bakery ASDA 6 Scotch Pancakes	256	6.3	46	5	17	1.6	0.7	400	4	202 330 450	32		5051413481783	pancake:32
 Asda Protein Yogurt	87	12	8.7	0.5	6.3	0.5	0.3		-		200		5057172695829
 Asda Seeded Wraps	291	8.3	50	5.3	3.2		2.3	292	-				5057172100019
 Asda Tomato and mascarpone pasta sauce	67	1.3	5.7	4.3	3.2	0	2.7	192	3		175		4088600557328
-Asda Wild Salmon Filets	170	21.1	0	9.6	0	0	2		-		90		5051413418208
+Asda Wild Salmon Filets	170	21.1	0	9.6	0	0	2		-		90		5051413418208	fillet:90
 Asda Noodles	162	5.2	34	0.5	0.5	1.7	0.1		-				5057172957576
 Asda Chicken breast slices	128	27	1	1.6	0.5	0.6	0.5	224	-		100		5057172122103
 Asda Delicious Micro Grain Lentils	98	6.8	11	1.8	2.1	4.9	0.3	144	-				5057172332731
@@ -250,7 +250,7 @@ Asda Plum Tomatoes	0	0	0	0					-		80		5063089295397
 Asda Exceptional Raspberry Conserve	248	0.6	60	0.5	60	1.7	0	12	-		100		5063089971635
 Asda Cocoa	357	20	8.7	21	0.5	28	13	32	1	501 525	100		5050854216398
 Asda Creamy & Nutty Avocados	198	1.9	1.9	20	0.5	3.4	4.1	4	1				23066755
-Asda Light Original Soft Cheese	157	9.5	5.7	11	4	0.5	6.2	205	3		100		5052449755961
+Asda Light Original Soft Cheese	157	9.5	5.7	11	4	0.5	6.2	205	3		100		5052449755961	tsp:100
 Asda Original Creamy Soft Cheese	257	4.4	5.5	24	3.5	0.6	14	149	3		30		5052449483161
 Asda Long Life Almond Unsweetened	18	0.8	0	1.5		0.4	0.8	59	4	322 415 418 466	200	1	5054781982562
 Asda Extra Special Cheddar and red onion hand cooked crisps	507	6.3	54	29	3.4	4.3	3.7	440	4				5057172182022
@@ -265,7 +265,7 @@ Asda Greek Style Salad Cheese	294	19	0.5	24	0.5	0	17	720	3		100		5051413459355
 Asda Italian Mascarpone	392	4.5	3.5	40	2.7		28		3	330			5054070242902
 Asda Sweet chilli hand cooked crisps	481	7.2	61	22	4.2	4.6	2.4	480	4	160c			5057172199945
 Asda danish style pepperoni	493	18	1.8	46	0.5	0.6	16		4	160c 250 301 330 392	11		5057172122080
-Asda free Range mixed weight Eggs	115	10.9	0.9	7.8	0.9	0	2.2	131			54		5000306003274
+Asda free Range mixed weight Eggs	115	10.9	0.9	7.8	0.9	0	2.2	131			54		5000306003274	egg:54
 Asda 12 Cumberland pork chipolata sausages	289	15	3.8	23	0.5	0.8	8.6	0	4	223 301 404 450			5054781855040
 Asda Bowls Of Goodness No Added Sugar Simply Nutty Muesli	380	10	60	9.1	12	8.8	1.3	12	1		40		5063089262801
 Asda Chicken & Vegetable Soup	60	2.7	6.3	2.5	1.6	0.7	0.7	71	3	392	300		5063089310076
@@ -278,21 +278,21 @@ Asda 6 Plain Folded Flatbreads	309	9.4	53	5.7	1.9	3.2	0.5	342	4	282 341 450 500	
 Asda Caramelised onion houmous	268	7.1	15	19	5	5.2	2.1	188	3	202			5051413585740
 Asda Cheese Twists	495	13	52	28	3.3		16	640	-				5050854207297
 Asda Chicken noodle salad	103	6.1	15	1.8	4.3	1.5	0.3	100	4	202 412 415			5057172858989
-Asda Chocloate Chip Brioche Rolls	362	8.4	51	14	17	1.9	4.2	271	4	160a 300 322 471 481	28		5050854345999
+Asda Chocloate Chip Brioche Rolls	362	8.4	51	14	17	1.9	4.2	271	4	160a 300 322 471 481	28		5050854345999	roll:28.5
 Asda Dark Chocolate And Cherry Granola	441	10	63	15	18	6.9	3.2	32	4	322	100		5063089262795
-Asda Dark Chocolate Rice Cakes	493	6	63	23	30	5.3	14	13	4	476	15		5057172729104
+Asda Dark Chocolate Rice Cakes	493	6	63	23	30	5.3	14	13	4	476	15		5057172729104	cake:15
 Asda Free from gluten free fusilli	171	1.5	40.6	0.5	0	0.3	0.2	20	4	471			5051413183120
 Asda Honey Nut Corn Flakes	403	7.6	82	4.5	27.9	3.1	1	276	3		100		21166655
 Asda Honey nut crunch	412	20	65	11.8	30	6.5	1.2	1	4		40		5052449168044
 Asda Medjoul dates	265	2.4	59	0.6	58	7.5	0.3	12	-				5054781712718
-Asda Mushy Peas	72	4.3	12	0.1	1.3	2.8	0.1	169	4	141 160a	150		5054070910016
+Asda Mushy Peas	72	4.3	12	0.1	1.3	2.8	0.1	169	4	141 160a	150		5054070910016	can:300
 Asda Oatie crumbles	489	7	62	23	32		11	160	4	322 500 503			5052449192735
 Asda Strong white bread flour	348	12	70	1.7	0.5	3.3	0.3	4	1	1100			21058523
 Asda Tzatziki	68	1.7	2.6	5.6	1.8	0.5	2.5	120	3	202 330	25		5057172996551
 Asda Water Biscuits	411	9.7	76	7.1	2.1	7.4	3	440	4	500 502	5		27304389
 Asda Whole milk	66	3.5	4.7	3.7	4.7	0	2.4	0			100	1	20411992
 Asda trail mix	520	13	31	37	24	7.2	18	16	4				5054781718635
-Asda 2 Lightly Dusted Basa Fillets	173	16.4	11.4	7.9	0.5	0.6	1.3	169	4		140		5052449889024
+Asda 2 Lightly Dusted Basa Fillets	173	16.4	11.4	7.9	0.5	0.6	1.3	169	4		140		5052449889024	fillet:140
 Asda Beetroot	40	1.5	7.1	0.5	7.1	2.2	0.1	24			100		5050854736353
 Asda Bolognese Pasta Sauce	31	0.9	5.3	0.3	3.3	1.2	0.1	110	4	330	100		5052449668650
 Asda Classic Light Mayonnaise	273	0.6	9.4	26	0.5	0.5	0.3	70	4	202 412 415			5054781313113
@@ -301,7 +301,7 @@ Asda Exceptional Exceptional Lemon Curd Yoghurt	161	3.2	17	8.8	16	0.5	5.6	35	4		
 Asda Extra Special Brazilian Roast & Ground Coffee	397	14.4	40.2	15.4		19.8		74	1				5051413342121
 Asda Glaze with balsmaic vinagre	204	1	50	0.5	44	1	0	79	4	220		1	5050854946264
 Asda Milk	66	3.5	4.7	3.7	4.7	0	2.4	40	1				20349684
-Asda Reduced fat green pesto	161	2.7	3.9	15	0.5	1.8	2.1	433	3	1105 220 270 300	100		5050854467325
+Asda Reduced fat green pesto	161	2.7	3.9	15	0.5	1.8	2.1	433	3	1105 220 270 300	100		5050854467325	tsp:100
 Asda Cucumber	16	0.6	2.5	0.1	1.7	0.6	0	5	1				5050854209970
 Asda Macaroni	157	5.6	31.7	0.4	0.7	2.2	0.1	9	-		180		5050854474910
 Asda Malt Vinegar	17	0.5	2.6	0.5	0.5	0.5	0.3						21004278
@@ -309,9 +309,9 @@ Asda Strawberries	39	0.6	6	0.2	5.6	3.8	0	2	1				5054781443414
 Asda 4 all butter Croissants	414	9.2	42	23	6.3	2.7	14	260	3	260 270 300			5054781498315
 Asda British milk	66	3.5	4.7	3.7	4.7	0	2.4	43	-			1	5050854275166
 Asda Crinkle cut chips	160	3	26	4.2	0.5	3.3	0.6	110	4		100		5057172080953
-Asda Crispy Hash Browns	177	1.2	22.7	5.6	0.6	3.4	0.5	0	4	300	44		5052449493030
+Asda Crispy Hash Browns	177	1.2	22.7	5.6	0.6	3.4	0.5	0	4	300	44		5052449493030	hashbrown:44
 Asda Crispy Skin-On Fries	173	2.9	28	4.8	0.7	3.5	0.4	157	4		125		5057172606085
-Asda Fat Free Cottage Cheese	58	9.4	4.6	0.5	3.7	0	0.2	67			100		5054070162873
+Asda Fat Free Cottage Cheese	58	9.4	4.6	0.5	3.7	0	0.2	67			100		5054070162873	tsp:100
 Asda Fruit loaf	278	7.7	52.3	3.6	18.4	3.3	0.8	0	4	300 471 472e	36		27507629
 Asda Gravy Granules For Meat	32	0.5	3	2.1	0.5	0.5	1.3		4	150c 322			5057172091249
 Asda Lactose free milk	39	3.5	2.7	1.5	2.7	0.5	1	28	1		1000	1	5057172404278
@@ -326,7 +326,7 @@ Asda Simply Granola	423	11.6	64.4	11.1	14.4	8.4	1.3	9	4		45		5054781624592
 Asda Skip jack tuna steak	109	25.5	0.9	1.1	0.9	0.9	0.4	358	-		55		5057172338566
 Biscuit & snacks sharing asda extra special crisps sea salt and cider	486	6.4	56	25	2.3	3.8	2.4	787	4	330	100		5057172821273
 Dark Chocolate By Asda	519	7	55	29	45	6.3	17	20	4	322	25		5063089518021
-Asda (Exceptional) Sourdough Bloomer	232	8.3	46	0.7	1.3	3.4	0.3	327			100		0211540002083
+Asda (Exceptional) Sourdough Bloomer	232	8.3	46	0.7	1.3	3.4	0.3	327			100		0211540002083	tsp:100
 Asda Creamy vegetable	40	1.2	6.8	0.6	1.7	1.5	0.3	216	4		300		5063089310052
 Asda Exceptional Clotted Cream Fudge Yogurt	149	3.1	15	8.6	13	0.6	5.8	47	4	150a 270			5063089543665
 Asda Exceptional White Sourdough Bread 600g	249	9.7	48	1.1	2.6	3.2	0.2	472	4				0244320002751
@@ -335,22 +335,22 @@ Asda Olive Oil	819	0	0	94	0	0	13	0	2			1	5063089315002
 Asda Sweet Potato Butternut Squash Coconut And Chilli Soup	35	1.1	10.1	1.3	3.2	1.7	1	125	4				5057172908578
 Asda Ready Oats	360	12	57.5	7	1.2	9	1	30	-		40		21092237
 Asda Batter mix	203	7.4	31	4.7	2	3.6	0.6	180	-				5057172566259
-Asda exceptional 6 Cumberland pork sausages with cracked black pepper	166	8.8	2.2	13	0.5	0.5	4.9	0	4	404 450	67		5063089485712
+Asda exceptional 6 Cumberland pork sausages with cracked black pepper	166	8.8	2.2	13	0.5	0.5	4.9	0	4	404 450	67		5063089485712	sausage:66.6
 Asda Caesar salad dressing	445	2.1	8.1	45	7.6		4.8	480	-				5054070484180
 Asda Choco Squares	453	7.7	70	13	20.7		3.3	333	-				5057172484560
 Asda Extra Special 4 Salt & Cracked Black Pepper Burgers	216	24	1.8	14	0.5	0.5	7.3	320	-		100		5054070506448
 Asda Extra special lemon curd	343	2.8	63	8.6	55	1	5.5	80	-				5054070358252
 Asda Protect	67	0.5	15	0.5	13		0.2		-				5057172445653
-Asda Pumpkin Seeds	579	24	15	46	1.1	5.3	7	20	-		100		5054070674826
+Asda Pumpkin Seeds	579	24	15	46	1.1	5.3	7	20	-		100		5054070674826	tsp:100
 Asda Sardines	158	22	1.5	7.3	1	0.5	1.9	319	-		100		5054781874560
 Asda Smartprice Wholemeal Bread	224	9.5	39.2	2.4	3.2	9.5	1.1	919	-		37		5054781298076
 Asda Buffalo Mozzarella Tomato And Pesto Sourdough Pizza	266	10	35	9	2.8	2.2	2.9	551	-				5063089307755
 Asda Cheddar & Red Onion Crisps	496	6.7	55	27	3.3	4.4	2.9	433	4				5063089654521
-Asda Exceptional 6 Crumpets With Sourdough	105	3.3	21	0.5	1.5	1.3	0.1	1	4	202 282 450 500	100		5063089498927
+Asda Exceptional 6 Crumpets With Sourdough	105	3.3	21	0.5	1.5	1.3	0.1	1	4	202 282 450 500	100		5063089498927	crumpet:100
 Asda Tuna Fusions Chilli And Garlic	179	22	2	9.2	0.5	0.8	9.2	8655	-		80		5063089281628
 Asda Chicken & Sweetcorn Soup	41	2.5	7.3	2.3	2.6	0.6	0.9	197	-		300		5063089310069
 Asda Salmon And Spinach Fish Cake	145	7.6	13.1	6.9	1.3	1.5	1	195	-		145		5063089983003
-Exceptional by Asda Italian Sea Salt Grissini Breadsticks	417	10	67.5	11.7	5	4.2	1.7	558	-		12		5063089910719
+Exceptional by Asda Italian Sea Salt Grissini Breadsticks	417	10	67.5	11.7	5	4.2	1.7	558	-		12		5063089910719	breadstick:12
 Asda British Porridge Oats	369	12	61	6.1	1	9.4	1	16	1		40		5057172086399
 ASDA Plant Based 4 Vegan Spicy Bean Burgers	228	4.8	23	11	3.8	7.7	1.3	360	3		114		5054781892168
 Asda Gravey	31	0.5	2.9	2.1	0.5	0.5	1.2	372	4	150c 160c 322	5		5054781312796
@@ -362,12 +362,12 @@ Asda Mackerel fillets In a hot and spicy sauce	216	17	1.7	16	0.5	1.2	3.3	280	3		
 Asda Strawberry, Apple and Raspberry Granola	438	11	63	14	12	7.6	4.8	12	4		50		5054781267478
 Asda Oranges	46	0.7	9.6	0.2									5057172014866
 Asda Dijon Mustard	154	6.7	3.7	12	1.9	3.4	0.9	2120	3	224 330	15		21060175
-Asda Fine Cut Salad	31	1.1	3.9	0.5	3.8	4.4	0.1	16	3		115		5054070513804
+Asda Fine Cut Salad	31	1.1	3.9	0.5	3.8	4.4	0.1	16	3		115		5054070513804	pack:230
 Asda Golden Veg Micro Rice	138	3	28	1	1.5	2.6	0.1	151	4	100 412	125		5054781024873
-Asda New Potatoes	61	1.3	12	0.5	0.5	1.4	0.1	12	4	300 509	325		5051413881217
+Asda New Potatoes	61	1.3	12	0.5	0.5	1.4	0.1	12	4	300 509	325		5051413881217	tin:325
 Asda Pudding rice	348	6.4	78	0.9	0.5		0.2	0					0400058410446
 Asda Sweetcure kiln roasted boneless mackeral strips	285	21	8.9	18	6.3	0.5	4.7	1080	3				5057172946143
-Asda Teriyaki Chicken Skewers	157	25	9.8	1.8	7.4	0.5	0.5	334	4	150a	85		5063089831977
+Asda Teriyaki Chicken Skewers	157	25	9.8	1.8	7.4	0.5	0.5	334	4	150a	85		5063089831977	skewer:85
 Asda Tuna And Sweetcorn In Mayonnaise	146	8.6	7.3	8.9	1.8	1.1	0.8	236	3		250		5054781673996
 Asda Choco Hoops	370	9.2	75	2	20	7.9	0.7	112	4		30		5054781527527
 Asda Choco Nut Squares	439	8.3	68	14	18	4	2.9	161	4	306 322	30		5057172484577
@@ -377,7 +377,7 @@ Asda Egg Lasagne sheets	165	6.5	30	1.9	0.5	2.1	0.7	12	1				5057172964062
 Asda Extra Mature Cheddar Cheese	417	25	0.5	35	0.5	0	22	720	3		30		5057172404773
 Asda Extra special pork sausages	262	13	2.2	22	0.7		1.7	560	4	223 300 404 450			5057172237135
 Asda Organic Extra virgin Olive Oil	821	0	0	91	0		13	0	2			1	5054781312604
-Asda Pank breadcrumbs	371	12.6	74.3	2.9	4.6	3.4	0.6	160	3		18		5054070905401
+Asda Pank breadcrumbs	371	12.6	74.3	2.9	4.6	3.4	0.6	160	3		18		5054070905401	pack:70
 Asda Peppermint Tea	58	3.5	5.3	0.8	5.3	7.4	0.2	30	1				5057172086849
 Asda Simply Cook Honey & Maple Gammon Joint	103	18.7	1.4	2.5	1.4	0.4	0.9	437	3	250 301	225		5054781815419
 Asda Southern fried mini chicken fillets	223	19	13	10	0.7	1.6	0.8	228	4		305		5054070876206
@@ -389,7 +389,7 @@ Asda Tuna Chunks In Spring Water	110	25	0	1	0	0	0.2	360	1				5054781874850
 Asda White Wine Vinegar	4	0.5	0.5	0	0	0	0	8	2	224	25	1	5051413143322
 Asda Wholewheat Penne Pasta	147	4.8	28	0.9	0.5	3.7	0.2	4	1		83		5054781025276
 Asda Spicy Sausage Tortelloni	207	7.8	31	5.2	2.1	2.2	1.8	208	4	471	100		5051413871287
-Asda Sweet and Salted Popcorn	471	5.5	62	21	25	1.6	0.5	2000	4	322	100		5054070249611
+Asda Sweet and Salted Popcorn	471	5.5	62	21	25	1.6	0.5	2000	4	322	100		5054070249611	tsp:100
 Asda Vegetable Oil	828	0	0	92	0	0	7.3	0	2			1	20334352
 Asda Orange Juice Smooth from Concentrate 1 Litre	40	0.6	8.9	0	8.9	0	0	4	1		150	1	5051413288269
 ASDA Summer Grill Red Thai Salmon Smash Burgers	156	14	9.4	6.7	2.4	1.2	2.2	720	4		79		5063717182853
@@ -406,7 +406,7 @@ Asda Cashew & cranberry mix	454	9.1	47	24	39	4.8	4.8	12	3		100		5057172859474
 Asda Chopped Tomatoes	22	1.1	3.8	0.5	3.8	0.8	0.1	4	1	330			5054781025719
 Asda Chunky chicken breast	125	27	1	1.3	0.5	1	0.4	244	4	260 261 451			5050854446801
 Asda Cranberries	349	0.5	84	0.8	73	2.6	0.1	8			50		5054070710371
-Asda Extra Tasty Chicken Breast Slices	128	27	2.3	1.1	1.2	0.6	0.3	220	4	160c 260 261	80		5063089131862
+Asda Extra Tasty Chicken Breast Slices	128	27	2.3	1.1	1.2	0.6	0.3	220	4	160c 260 261	80		5063089131862	pack:160
 Asda Golden syrup porridge	375	11	69	3.8	17	8.6	0.6	212	4		36		5057172484478
 Asda Indulgent Drinking Chocolate	90	4.6	12	5.7	11	12.1	1.7	44	3				5054781527107
 Asda Itlian Prosciutto	254	26	0.5	17	0.5	0.6	7	2160			100		5054781219903
@@ -417,9 +417,9 @@ Asda Scottish Mackerel Fillets in Brine	192	21	0.5	12	0.5	0.5	3.1	275	3		88		505
 Asda extra special Bake At Home Stone Baked Rolls	282	9.6	43.8	7.6	3.1	5.8	1.9	1728	4	300			5063089168554
 Bistro by ASDA 2 Goat's Cheese & Caramelised Onion Tarts	298	7.3	26	18	8.6	1.5	9.6	352	4	461 471	140		5063089331132
 Just Essentials by Asda Brown sauce	66	0.6	15	0.5	10	0.7	0.1	396	4	260 955	15		5057172338092
-Plant Based By Asda Chorizo Sausages	197	9.9	13	11	2.1	5.7	0.9	307	4	160c 180 401 404 461	40		5063717199035
+Plant Based By Asda Chorizo Sausages	197	9.9	13	11	2.1	5.7	0.9	307	4	160c 180 401 404 461	40		5063717199035	sausage:20
 Asda Cheese tomato snack pizza	277	10	40	7.9	4.7	2.3	2.8	296	4	330			5057172909216
-Asda Chicken Hotpot	91	8.2	8.8	2.2	1.3	1.6	0.7		-		400		5057172262960
+Asda Chicken Hotpot	91	8.2	8.8	2.2	1.3	1.6	0.7		-		400		5057172262960	pack:400
 Asda Greek Koroneiki Extra Virgin Olive Oil	820	0	0	93.3			14.7		2		15	1	5063089966501
 Asda Mixed herbs	0	0	0	0	0	0	0	0	1				21142666
 Asda Reduced Fat Coconut Milk	75	1.4	1.8	6.9	0.8	0.5	6.2	70	4	412 435 466	100	1	5063089159095
@@ -432,11 +432,11 @@ Asda Tomato & Mascarpone Soup	50	2.1	5.9	1.9	4		1.2	157	3		100		5054781345992
 Asda Organic Whole Grain Porridge Oats	360	10.5	62.5	5.8	1.2	9.8	1	0	1		40		5063089112403
 Asda Ready Rolled light Puff Pastry	376	8.1	51	15	2.3	2.5	6.9	112	4	160a 202 300 330 471			5063089009697
 Asda Soured cream	174	2.8	4.1	16	3.7	0	9.6	8	1				5050854584787
-Asda es Read To Eat Salmon	200	22	0.5	12	0.5	0.5	2	1298			100		5063089266328
+Asda es Read To Eat Salmon	200	22	0.5	12	0.5	0.5	2	1298			100		5063089266328	mega:100
 Asda 2 Smoked Basa Fillets	92	21	1	0.9	0.5	0.5	0.3	433	-				5052449274912
 Asda 98, 98, CHICKEN FLAVOUR SAVOURY RICE With garden p	135	2.5	30	0.5	0.9	1	0.2		4	100 160c 330	100		5063089633786
 Asda Apple & Blueberry flavour porridge pot	113	4	20	1.5	6.9	2.2	0.3	20	4				5054781507871
-Asda Chicken & Bacon Caesar On A Wheat Wrap	467	20	53	19					4	200 250 296 301 450 500	100		5063089221747
+Asda Chicken & Bacon Caesar On A Wheat Wrap	467	20	53	19					4	200 250 296 301 450 500	100		5063089221747	pack:100
 Asda Cocoa Rice Cakes	400	6.4	79	5.5	23	5.9	2.4	4	4				5057172578955
 Asda Coleslaw	142	1	6.4	12	5.5	1	1.2	126	4	160a 202 300 412 415 440 472e	100		5052449854237
 Asda Corn Flakes	387	7.7	85	1.2	6.1	2.5	0.3	236	3				5063089112427
@@ -460,7 +460,7 @@ Asda Spiced chickpea & spinach soup	44	2.2	6	0.8	1.1	1.4	0.1	184	4	160a 160c			5
 Asda Spinach & Ricotta Tortelloni	156	5.9	24	3.8	2	1.1	1	126	4	471	150		5051413871225
 Asda Stonebaked Veggie Supreme Pizza	174	8	25.1	4.1	2.8	2.9	2.6	274	4	330	175		5063089765630
 Asda Sweet & Juicy Seedless Mixed Grapes	75	0.8	16.7	0.2	15.5	0.9	0.1	2			60		5063089708897
-Asda Taco mixed beans in spicy tomato sauce	79	4.8	12	0.5	3.4	3.9	0.1	185	4		198		5054781874430
+Asda Taco mixed beans in spicy tomato sauce	79	4.8	12	0.5	3.4	3.9	0.1	185	4		198		5054781874430	half can:197.5
 Asda Tikka masala cooking sauce	85	1.5	9.3	4.4	5.1	1.7	0.9	284	4	160c 260 330			5052449668704
 Asda Tomato & Mozzarella Penette Bake	104	4.5	15	2.8	2.8		1.2		3		400		5057172263622
 Asda chicken and mushroom pasta & sauce	118	4.8	22	0.6	2.7	1.2	0.6	200	4	339 452			5057172978243
@@ -476,19 +476,19 @@ Asda Smartprice Chocolate Hazelnut Spread	568	1.5	59	36	46	1.7	8.5	20	4	322			50
 Asda Smoked Basa	101	21	1	1.5	0.5	0.8	0.6	303	-		100		5063089156551
 Asda Strawberry jam	259	0.5	62	0.5	50		0.1	56					5057172384051
 Exceptional by Asda Butter Roast Turkey Breast	123	28	0.8	0.9	0.5	0.5	0.4	256	4		50		5063089485644
-Passion Asda Extra Special For Est. 2001 Quality G	561	7.2	47	37	47	6.5	15	4	4	322	10		5063089519370
+Passion Asda Extra Special For Est. 2001 Quality G	561	7.2	47	37	47	6.5	15	4	4	322	10		5063089519370	square:10
 Asda Asparagus	29	3.5	2	0	2	1.6	0	4	1		100		5063089822517
 Asda Rosemary Crackers	483	9.8	58	24	2.7	3.9	6.1	296	4	306 500			5057172706181
-Asda Sun-Dried Tomato Pesto	306	4.5	6.7	28	5.5	3.4	5.1	472	3	270 300 330	100		5063089870204
+Asda Sun-Dried Tomato Pesto	306	4.5	6.7	28	5.5	3.4	5.1	472	3	270 300 330	100		5063089870204	tsp:100
 Asda Choco Snaps	387	7.1	83	1.9	17	2.4	0.9	208	4	471	30		5063089846698
 Asda Exceptional	704	0.5	1	78	0.5	0.5	38	551	-				5063089544006
-Asdomar Portuguese Sardines	236	25.4	0	12.7	0	0	3.6	500	3		55		5601159163810
+Asdomar Portuguese Sardines	236	25.4	0	12.7	0	0	3.6	500	3		55		5601159163810	cup:110
 Cofaco Acores Asdomar, Tuna Fillets In Olive Oil	291	25.4	0	20	0	0	3.6	684	3		55		56001006
 Asda Prawn cocktail crisp	531	6.9	49	33	2	5.1	4.4	392	-		100		5051413888117
-Asda Strawberry Fruit & Grain Bars	349	4.3	62.2	8.1	32.4	3.8	1.1		-		37		5057172086269
+Asda Strawberry Fruit & Grain Bars	349	4.3	62.2	8.1	32.4	3.8	1.1		-		37		5057172086269	bar:37
 Asda 150g E EXCEPTION Hand Cooked MUSHROOM & ROASTED GA	503	6.9	55	27	0.9	4.8	2.5	472	4	330	100		5063089654668
 Asda 50% Fruit High Juice Apple	20	0	4.8	0.5	4.8	0	0	0	-				5054781377689
-Asda Blueberry Flavour Matcha Latte	371	7.1	85.7	0	71.4	3.6		450	-		14		5063717042508
+Asda Blueberry Flavour Matcha Latte	371	7.1	85.7	0	71.4	3.6		450	-		14		5063717042508	sachet:14
 Asda British baby potatoes	76	1.8	14.9	0.6	1	1.5	0.1		-		100		5054781860365
 Asda Butternut Squash Chunks	45	1.4	8.8	0.6	3.9	1.4			-		80		5054781049159
 Asda Carrot Sticks & Houmous Dip	85	3.2	5.6	4.6	3.7	4.2	0.5		-				5063089751862
@@ -498,7 +498,7 @@ Asda Creamy Chicken Bake	210	10	25	7.9	2.7		4.1	228	-		140		5057172232499
 Asda Free From ree kam UTEN MILK NION INGS Crispy and crunchy. wi	509	4.8	64	26	7.6	0.7	2.3	640	4	160c 296 330			5063089794418
 Asda Honeybroasted Macherel Fillets	349	22	6.6	26	6.6		6	885	-		112		5057172581245
 Asda Kefir Yogurt Mango & Passion Fruit	50	2.7	6	1.7		0.3	1.2		-				5063717120916
-Asda Mangetout	37	3.3	4.2	0.5	3.7	1.6	0.1		-		160		5054781541936
+Asda Mangetout	37	3.3	4.2	0.5	3.7	1.6	0.1		-		160		5054781541936	pack:160
 Asda Red Salmon	130	22	0	4.7	0	0	0.9	320	-				5054781246817
 Asda Roast Ham Thickly Carved	119	25	1	1.5	1	0.7	0.6	760	-				5057172318766
 Asda Smoked Bacon Rashers	473	42	0.5	34	0.5	1.9	14	1495	-		100		5057172122097
@@ -510,10 +510,10 @@ Asda Chinese Curry Cooking Sauce	73	1.1	9.9	3.9	3.7	1.4	1.7	284	4	270	100		50524
 Asda Nuts	600	26	15	47	6.4	8.1	5.5	362	4	330	100		5063089282793
 Asda Bistro Macaroni And Cheese	236	9.1	22	12	2.1	1.3	7	303	-		100		5063089316177
 Asda Organic Wholewheat Spaghetti	148	4.8	28	0.9	0.5	3.7	0.2	12	-				5063089102145
-Asda Pesto Chicken, Mozzarella & Sunblush	237	10.3	29.6	8.2	2.2	1.8	1.8	469	-		244		5063089307977
+Asda Pesto Chicken, Mozzarella & Sunblush	237	10.3	29.6	8.2	2.2	1.8	1.8	469	-		244		5063089307977	pizza:487
 Asda Sweet Chilli Chicken Stonebaked Pizza	239	11	38	4.8	8.1	1.3	2	264	-		170		5063089839157
 Asda Tomato and mozzarella parcels	279	8	28	14	2.8	3.3	3.1	338	-				5063089533321
-ASDA Bakery High Protein Flour Tortilla Wraps	280	18	40.9	4.9	2.3	2.2	1		-		100		5063089837665
+ASDA Bakery High Protein Flour Tortilla Wraps	280	18	40.9	4.9	2.3	2.2	1		-		100		5063089837665	tortilla:100
 Asda 2 Salmon Fillets	225	23	1	14	0.5	0.5	2	24	-		100		5063717143106
 Asda 6 Southern Fried Chicken in Breadcrumbs	269	13.3	15.8	16.7	0.9	1.3	2.8		-				5063089891650
 Asda Apricots	215	4.8	50.7	0.7	43	7.7	0.1		-				5063089527993
@@ -521,8 +521,8 @@ Asda Cauliflower & Chickpea Dal with Bombay Potatoes & Basmati Rice	120	3.7	18.4
 Asda Garlic & Herb Parmentier Potatoes	130	1.4	17.3	5.8					-		150		5063717043567
 Asda Kefir Yogurt Plain	78	5.3	6.1	3.6	6.1		2.4		-				5063717120619
 Asda Kimchi Flavour Noodle Bowl	77	1.9	10.9	3.1	0.9	0.8	1.5		-				5063089282502
-Asda Lasagne Sheets	157	5.6	31.7	0.4	0.7	2.2	0.1		-		180		5063089519530
-Asda Loaded Choc Fudge Brownie Ice Cream	144	2.7	19	5.8	15	1.7	4.6	134	-		425	1	5063717206177
+Asda Lasagne Sheets	157	5.6	31.7	0.4	0.7	2.2	0.1		-		180		5063089519530	sheet:45
+Asda Loaded Choc Fudge Brownie Ice Cream	144	2.7	19	5.8	15	1.7	4.6	134	-		425	1	5063717206177	pot:425
 Asda NEW YORK STYLE DELI on rye bread	220	12	20	9.8	3.3	2.2		374	-		100		5063717203435
 Asda Plant based coconut & lemongrass stir fry sauce	75	0.7	4.9	5.5	1.1		4.8	132	-				5057172550104
 Asda Smoked Back Bacon Rashers	269	30	1	16	0.5	0.7	5.7	1692	-				5063717207235
@@ -533,29 +533,29 @@ Asda Yogurt flavoured coated rice cakes topped with freeze dried	469	6.9	71.9	19
 The Bakery at ASDA Chocotastic Chocolate Gift Cake	459	4	53	25	45	2.6	9.3	160	-				5063089865101
 Asda Reduced fat beef burgers	199	22	4.2	10	0.5	0.5	4.5		-		100		0122221112116
 Exceptional by ASDA 2 Middle Eastern style flatbreads	446	12.4	68.9	15.7	2.1	8.9	1.7		-				5063089837627
-The Bakery at ASDA 4 Strawberry & White Choc Muffins	411	4.1	57	18	35	1.6	2.8	152	-		81		27690888
+The Bakery at ASDA 4 Strawberry & White Choc Muffins	411	4.1	57	18	35	1.6	2.8	152	-		81		27690888	muffin:81
 The Bakery at Asda Soft Burger Rolls	263	10	43	4.9	4.1	2.2	0.6	272	-		75		5063089000526
-Asda 2 Vintage Cheddar Beef Steak Burgers	239	21	3.1	16	0.5	0.5	1.8	472	-		170		5063717197031
-Asda 4 Rich Steak & Gravy Pies	193	9.3	21.3	7.3	1.8	1.1	3.7	236	-		150		5054781767299
+Asda 2 Vintage Cheddar Beef Steak Burgers	239	21	3.1	16	0.5	0.5	1.8	472	-		170		5063717197031	burger:170
+Asda 4 Rich Steak & Gravy Pies	193	9.3	21.3	7.3	1.8	1.1	3.7	236	-		150		5054781767299	pie:150
 Asda Breaded Chicken Burgers	268	13	14	20	1	1.7	3.4	1	-				5063089684597
 Asda Breaded Goujons	249	14	13	15	0.6	1.9	2.5	275	-				5063717205736
 Asda Caramelised Red Onion & Mozzarella Flatbread	296	9.5	44	8.7	6.7	2.5	1.8	283	-				5063089307823
 Asda Chilli Cheese	90	1.7	4.4	7.2	1.9	0.5	2.8	100	-		50		5063717041037
-Asda Exceptional Cold Pressed Rapeseed Oil	828	0	0	92			6.1		-		100	1	5063089966365
+Asda Exceptional Cold Pressed Rapeseed Oil	828	0	0	92			6.1		-		100	1	5063089966365	bottle:20
 Asda Exceptional Crackers	377	7	56.7	13	6.7	3			-		30		5063089910818
 Asda Oak Smoked Ham And Cheese	237	11	29	8.5	6.6	1.3	4.1	382	-				5063089221563
 Asda Velvet Houmous	255	9	13	18	0.7	4.7	2.3	338	-				5063089491799
 Asda White Marzipan	422	6	71	12	65	1.5	1	4	-		100		21153020
-Asda Wild Salmon Fillets	105	24	1	4.1	0.5	1.3	0.6	201	-		82		5063089820452
+Asda Wild Salmon Fillets	105	24	1	4.1	0.5	1.3	0.6	201	-		82		5063089820452	fillet:82
 Summer Grill by ASDA Sweet Chilli Chicken Breast Mini Fillets	155	27	8.9	1.2	8.6		0.3		-		100		5063717059742
 Cheese topped white roll (Asda)	267	11	41.4	5.9	3.9	0	3	0	-				5063089495537
 Asda 6 Pork Sausage Rolls	377	9.5	29	24	1.5	1.6	11	372	4		60		5054781524618
 Asda Custard	93	2.8	14	2.7	10	0	1.5	32	4	100 160b 451	125		21115875
-Asda Evaporated milk	175	7.8	15	9.5	15	0.5	5.7	161	1	339	100		5051413578223
+Asda Evaporated milk	175	7.8	15	9.5	15	0.5	5.7	161	1	339	100		5051413578223	tsp:100
 Asda Parmigiano Reggiano DOP	402	32	0	30	0	0	20	629	3		100		5063089520024
 Asda Smoked Gammon Roasting Joint	116	22	1.3	2.5	0.5	0.6	1	1534	4	250 452	100		5052449453966
 Asda Broccoli	43	4.3	3.2	0.6	2	4.1	0.2	8	1		100		5054781135807
-Asda Deep pan three cheese pizza	240	11.2	27.9	8.9	2.9	2.3	4.5	335	4	160a	179		5057172201662
+Asda Deep pan three cheese pizza	240	11.2	27.9	8.9	2.9	2.3	4.5	335	4	160a	179		5057172201662	pizza:358
 Asda Pineapple, Coconut & Banana Fruit Smoothie	68	0.6	13	1.4	12	0.2	1.3	30	1			1	5051413680032
 Asda Soya milk	38	4	1	2.2	1	1	0.4	102	4	418	400		5050854584565
 Asda Tricolore Fusilli	143	4.6	29	0.5	1	1.8	0.2	8	1		75		5054781951094
@@ -564,7 +564,7 @@ Asda Crème Fraîche	296	2.3	3.3	30	2.7	1.4	19	24	1		30		5051413259238
 Asda Just Essentials Soft Spread	382	0.5	0.5	42	0.5	0.5	11	44					5057172877393
 Asda Lemon juice from concentrate	22	0.5	1	0.5	0.9	0.5	0.1	8	3	224	5	1	5050854189487
 Asda Rice snaps	386	7.9	85	1.3	4.9	1.6	0.4	212	3		30		5057172220830
-Asda Milk Chocolate	539	5.4	61	30	58	1.4	19	63	4	322 476	100		5054070864555
+Asda Milk Chocolate	539	5.4	61	30	58	1.4	19	63	4	322 476	100		5054070864555	bar:100
 Asda Smoked salmon	191	24	0.5	10	0.2	0.2	1.5	680	3		100		27336137
 Asda Black Eye Beans	98	6.6	15	0.6	0.5	3.9	0.2	4	1	509			5054781874331
 Asda 8 Brioche Rolls	351	9.1	54	11	13	2	1.5	324	4	160a 300 417 471 481	100		5050854346002
@@ -619,8 +619,8 @@ Asda Extra mature British cheddar	416	25	0.5	35	0.5	0	22	720	3		25		505478133731
 Asda Finely sliced honey roast dry cured ham	114	21	2.4	1.9	2.1	0.6	0.7	1040	4	250 251 262 301 325 340 450 451 452			5063089125021
 Asda Fruit nuit seed mix	465	13	34	29	29	5.6	3.9	12	3		33		5057172924387
 Asda Milk Chocolate Butter Biscuits	501	7.8	62	24	38	1.8	15	181	4	322 330 450 500			5063089267899
-Asda Milk Chocolate Digestives	489	6.6	65	22	28	2.4	11	260	4	322 476 500 503	100		21148064
-Asda OMV! No chicken Kievs	232	8.6	10.7	16.4	0.9	4.2	3.1	281	4	160a 202 322 330 415 422 450 466 471 475 500 903	140		5063089103616
+Asda Milk Chocolate Digestives	489	6.6	65	22	28	2.4	11	260	4	322 476 500 503	100		21148064	tsp:100
+Asda OMV! No chicken Kievs	232	8.6	10.7	16.4	0.9	4.2	3.1	281	4	160a 202 322 330 415 422 450 466 471 475 500 903	140		5063089103616	kiev:140
 Asda Plant based cheddar style	186	2.6	9.9	15	0.5	2.6	11	480	4	160a 270 322 325 407 410 412 471 473			5057172996377
 Asda Pork Breakfast Patties	303	23	1.6	23	0.5	0.5	8.1	520	3				5057172606443
 Asda Roast Chicken Breast Fillets	183	27	0.7	7.9	0.7	0.5	2.3	176	4	260 261	100		5051413586044
@@ -642,11 +642,11 @@ Asda Garlic Flavoured Crackers Asda Garlic Crackers	468	10	62	19	3.1	3.6	6.4	328
 Asda Gliten Free Tricolore Fusilli	156	3.2	34	0.5	0.5	2.6	0.2	4	4	471			5057172234011
 Asda Honey Nut & Milk Choc Crunch	442	10	66	14	16	5	3.3	256	4	322	40		5052449168068
 Asda Mexican Style Micro Rice	152	2.6	30	1.9	2.2	2.3	0.2	149	4	100 160c 412	100		5054781024866
-Asda Orange Juice Smooth	47	0.1	11	0.2	9.8	0.1	0.2	4			100	1	27640074
+Asda Orange Juice Smooth	47	0.1	11	0.2	9.8	0.1	0.2	4			100	1	27640074	glass:100
 Asda Oven baked croutons	449	11	69	14	5.8	4.7	1.3	433	3				5051413142615
 Asda Peeled plum tomatoes	22	1.1	3.8	0.5	3.8	0.8	0.1	4	1	330	100		21092596
 Asda Pitted Queen Olives	119	0.9	0.5	12	0.5	2.6	2	1600	4	270	100		5050854214226
-Asda Protein Pesto Penne Chicken	117	8.7	14.5	2.2	1.4	1.7	0.7	114	4		380		5063089340837
+Asda Protein Pesto Penne Chicken	117	8.7	14.5	2.2	1.4	1.7	0.7	114	4		380		5063089340837	pack:380
 Asda Raspberry Glaze - Balsamic	271	2	66	0.5	62	0.5	0.1	39	4		100		5063089281598
 Asda Ready Salted Chips	551	6.1	52	35	0.5	3.7	3.2	392	4				5057172981304
 Asda Rice Noodles	179	3.4	34	3.2	0.5	0.7	0.3	8	1		112		5054781796626
@@ -662,7 +662,7 @@ The Bakery at Asda So Soft 4 Muffins	241	9.3	45	2.3	4.4	2.4	0.5	1	3	202 300	66		
 ASDA Milk Chocolate 200g	555	7.4	55	34	54	1	21	98	4	322	100		5063089518007
 Asda Basmati Brown Rice	141	3.3	28.6	1.1	0.3	1.2	0.2	5			175		5050854976223
 Asda Borlotti beans	97	6.4	12	0.7	0.5	9.3	0.1		4	509			5054781874348
-Asda Co-op Spirali pasta 500g	176	5.8	35.7	0.7	1.1	2.7	0.3	12	-		100		5000128735698
+Asda Co-op Spirali pasta 500g	176	5.8	35.7	0.7	1.1	2.7	0.3	12	-		100		5000128735698	uncooked:100
 Asda Cured Pastrami	123	24	1.9	2.2	1	0	0.9	720	-		100		5051413822128
 Asda Dry Roasted Peanuts	597	32	9.4	46	5.2	7.5	4.2	303	4	160c 330	100		5063089282878
 Asda Exceptional Stonebaked Baguettes	289	9.8	58	1.2	3.5	3.4	0.3	433	4	300	100		5063089499160
@@ -679,7 +679,7 @@ Asda White cheshire cheese	380	23	0.5	32	0.5	0.5	21	480	-				5054070243749
 Free From Asda Carrot Cake Slices	417	3.2	52.1	23.4	40.7	1.1	3.9	30	4	202 260 282 300 341 415 471 500			5057172807970
 Asda Cod and veg shapes	157	7	19	5.6	1.3	1.2	0.4	132	4	160c	80		5057172219513
 Asda Salad Tomatoes	17	0.5	3	0.5	3	1.2	0.1	4	1				5054781579571
-Harissa paste ASDA	186	1.7	7.3	16	4.1	3.2	1.3	787	4	160c	100		5054781312536
+Harissa paste ASDA	186	1.7	7.3	16	4.1	3.2	1.3	787	4	160c	100		5054781312536	tsp:100
 Asda 10 Cheese Singles	283	13	7	22	5.1		11	680	4	160a 160c 270 452			5057172226030
 Asda 350ge SMOOTH HAZELNUT PRALINE SPREAD Perfectly nut	580	4.3	56	38	55	1.3	8.5	28	4	322	15		5063089313886
 Asda 6 Wholemeal Rolls	225	11	36	2.8	4.4	6.6	0.7	328	4	282 300 471 472e			5057172878864
@@ -693,17 +693,17 @@ Asda Sliced Carrots	27	0.5	4.2	0.5	3.7	2.6	0.1	12	-				5057172090907
 Asda Spanish Forest Honey	325	0.5	81.5	0	74	0.5	0	24	2				5063089971543
 Asda Tandoori Chicken Breast Mini Fillets	126	26	3.1	0.9	0.8	1	0.2	102	4	160c 162 260 261 330 412			5063089131909
 Asda Wafer thin cooked chicken	115	17	3	3.6	0.5	1	0.9	480	-		50		5063717207112
-Asda stevia granulated sweetener	378	2.2	91	0.5	1.2	1.2	0.2		4		40		5054070281611
+Asda stevia granulated sweetener	378	2.2	91	0.5	1.2	1.2	0.2		4		40		5054070281611	q:40
 Plant Basef by ASDA OMV Caesar Style Dressing	239	1.1	9.4	22	4.3	0.5	1.7	243	4	415	15		5057172999149
 ASDA golden vegetable savoury rice	150	3	32	0.7	1.2	1	0.3	156	4	160c			20450595
 Asda 9 All-Butter Shortbread	538	6.2	55	32	16	4.2	21	220	3				5057172152094
 Asda Apple and cinnamon fruit and grain bars	360	4.4	64	8.4	33		0.9	176	-				5057172086276
 Asda B&M B&M Reusable Carrier Bag	33	0.5	3.1	2.2	0		1.3	344	4	150c			5054781700999
 Asda BEEF STOCK POTS 4 POTS Perfect for hearty soups, s	18	0.5	0.5	0.5	0.5		0	380	4	150a 406 415			5054781701705
-Asda Basmati white rice	125	2.8	27	0.7	0.5	0.6	0.2	4			175		21156977
+Asda Basmati white rice	125	2.8	27	0.7	0.5	0.6	0.2	4			175		21156977	ml water per:0.3
 Asda Bistro fish pie	107	5.9	11	4.1	1.5	1.2	1.6	292	4	100 160b 170 331 500	350		5063089324301
 Asda Bolognese Tortellini	216	8	31	6.5	1.4	1.6	1.4	193	-				5054781530688
-Asda Cheese & Tomato Pizza	251	11.1	35.4	9.7	2.6	1.3	4.2	355	4	160a	144		5057172201587
+Asda Cheese & Tomato Pizza	251	11.1	35.4	9.7	2.6	1.3	4.2	355	4	160a	144		5057172201587	pizza:288
 Asda Cheese and onion crisps	530	6.7	52	32	2.2	4.7	2.9	440	4	330	25		5051413888100
 Asda Chicken Soup	51	0.8	4.8	3.1	0.8	0.5	0.6	208	4	450 452			5057172516049
 Asda Chicken Tikka	209	14	5	15	3.3	0.8	1.3	300	4	160c 202 330			5054781673842
@@ -733,30 +733,30 @@ Asda Pineapple Chunks (in fruit juice)	28	0.5	6.6	0.5	6.6	0.5	0.1	4	1				5054070
 Asda Pistachio	599	25	9	49	7.1	12	6.2	480	3				5054781718451
 Asda Red Fruits Special Flakes	373	7.2	82	1.1	14	3.3	0.4	208	3				5054070621516
 Asda Roasted monkey nuts	579	26	13	46	6.2	6.2	8.7	4	1				5054781718284
-Asda Salmon and prawn sushi	176	5.5	29.2	3.9	8.5	1	0.9	605	4		130		5063089222027
-Asda Salt & Vinegar Flavour Sticks	486	5	63	24	2.4	2.4	1.9	600	4	330	100		5052449638004
+Asda Salmon and prawn sushi	176	5.5	29.2	3.9	8.5	1	0.9	605	4		130		5063089222027	per pack:130
+Asda Salt & Vinegar Flavour Sticks	486	5	63	24	2.4	2.4	1.9	600	4	330	100		5052449638004	tsp:100
 Asda Salt & Vinegar Staks	487	4	61.8	24	6.5	2.3	1.5	644	4	262 296 330 334 392	28		5063089655122
 Asda Salt Nuts	658	19	11	58	5.9	6	6.4	315	4		100		5052449651065
 Asda Salt and vinegar peanuts	636	24	13	53	4.6	6.5	7.7	328	4	330			5057172329304
 Asda Salted nacho chips	477	6.7	65	20	0.5	4	0.5	6519	3		30		5054070630693
 Asda Sea salt & black pepper hand cooked crisps	506	5.5	55	29	0.8	5.1	3.5	520	4	330			5057172199860
 Asda Soya mince	77	12	4.7	0.5	1.2	4.1	0.2	20	1				5057172552498
-Asda Spaghetti	157	5.8	32	0.5	0.7	2.2	0.1	8			100		21043062
+Asda Spaghetti	157	5.8	32	0.5	0.7	2.2	0.1	8			100		21043062	tsp:100
 Asda Tomatoes Vine Ripened	17	0	3	0	3		0	0	-				5054781512714
 Asda Waffles chocolate & hazelnut flavour	498	6.6	51	29	37	2.3	12	236	4	322			5054781793892
 Asda Wholegrain Mustard	60	2.1	3	3.4	1.8	0.3	0.3	2342	3	330			5054070904541
 Asda worcester sauce	119	0.7	23	1.3	19		0.4	1360	4	160c 260			5054781876588
-Asda 4 Crumpet Bread Men	184	5.6	38	0.6	3.1	2.4	0.1	393	4	202 450	100		5063089338469
+Asda 4 Crumpet Bread Men	184	5.6	38	0.6	3.1	2.4	0.1	393	4	202 450	100		5063089338469	tsp:100
 Asda Aromatic Chicken Noodle Soup	41	1.5	7.3	0.5	1.1	0.5	0.1	208	4	160a 160c	100		5054070650189
 Asda Balsamic Vinegar Of Modena	69	1	15	0.5	14	0	0	11	2				27595466
-Asda Chicken Tagliatelle	106	7.2	14.3	1.9	2.5	1.4	0.3	150	-		400		5057172263714
+Asda Chicken Tagliatelle	106	7.2	14.3	1.9	2.5	1.4	0.3	150	-		400		5057172263714	pack:400
 Asda Ciabatta Rolls	246	7.2	49	2	1.7	3.2	0.4	314	4	1510	60		3495566595652
 Asda Cod fillet fish fingers breaded	181	12.2	17.8	6.6	0.8	1.4	0.7	188	-		90		5057172134304
 Asda Dark brown sugar	399	0	99.8	0	0	0	0	2	4	422			5057172098880
 Asda E EXCEPTIONAL Hand Finished LEMON DRIZZLE CAKE Zes	384	3.6	54	17	36	1.5	3.2	216	4	202 223 224 330 406 415 422 450 500			5063089610145
 Asda EXCEP 150ge Hand Cked SEA ALT & BLACK PEPPER CRISP	508	6.9	55	28	1	3.5	2.6		4		25		5063089654552
-Asda Exceptional 4 Brioche Burger Buns	301	9	50	6.9	8.4	2.3	3.5	236	4	160a 300 471 481 502	50		5063089498941
-Asda Exceptional Cod Fishcakes With A Creamy Parsley Sauce	181	11	16	7.9	1.8	1.1	2.5	264	-		134		5063089482872
+Asda Exceptional 4 Brioche Burger Buns	301	9	50	6.9	8.4	2.3	3.5	236	4	160a 300 471 481 502	50		5063089498941	bun:50
+Asda Exceptional Cod Fishcakes With A Creamy Parsley Sauce	181	11	16	7.9	1.8	1.1	2.5	264	-		134		5063089482872	fishcake:134
 Asda Exceptional Sunflower & Pumpkin Seed Sliced Loaf	301	12	34	12	2.5	6.1	1.4	327	4	300			5063089798799
 Asda Free from gravy granules	33	0.5	3.3	2.1	0.5	0.5	1.1	328	4	150c 270 322			5054781729624
 Asda Garlic Granules	331	16.8	66.2	0.6	2.2	9.9	0.2	100	1				5052449167184
@@ -778,11 +778,11 @@ Asda Intense Orange Dark Chocolate	530	5.3	52	32	49	7.3	19	16	4	322	100		5063089
 Asda Nacho Cheese Flavour Tortilla Chips	472	5.5	63	21	3.6	4.5	1.5	346	4	160c 330			5063089654873
 Asda STICKY TERIYAKI MARINADE Rich and sweet, with soy	120	0.7	28	0.5	20	0.5	0.1	1118	4	150a 260	285		5063089164488
 Asda madras sauce	60	1	7.5	2.7	4.2	1	0.3	270	4	260 330	100		5052449668681
-Exceptional By Asda 26659V10/120797 HER 5 063089 485835"&gt; Gluten free	310	14.9	2.1	27	0.8	1.1	9.5	513	4	223 300 404 450	63		5063089485835
+Exceptional By Asda 26659V10/120797 HER 5 063089 485835"&gt; Gluten free	310	14.9	2.1	27	0.8	1.1	9.5	513	4	223 300 404 450	63		5063089485835	sausage:63
 Asda 12 Crispy Potato Waffles	204	3.2	26	8.9	0.5	2.1	1	140	4	464	57		5050854264290
 Asda Berry Granola	417	12	61	12	7.2	9.3	1.6	24	4		100		5054781624615
 Asda BUTTER CHICKEN COOKING SAUCE Rich and aromatic, wi	90	1	8.5	5.6	3.8	0.9	2.8	244	4	160c 270 330			5063089159163
-Asda Greek Feta Cubes	278	17	0.7	23	0.7	0	17	905	-		100		5063089177372
+Asda Greek Feta Cubes	278	17	0.7	23	0.7	0	17	905	-		100		5063089177372	tsp:100
 Asda Sour Cream & Chive	150	2.7	7.1	12	2.1	1	4.5	264		202	50		5063717041235
 Asda Sparkling Apple And Elderflower Flavour Water	1	0	0	0	0	0	0	20	-				5063089120705
 Asda 5 Blueberry Muffin Fibre Bars	346	4.3	51	8.9	27	22	3.7	208	-		24		5054781964612
@@ -798,22 +798,22 @@ Asda Tangy & juicy sweet pickle	155	0.9	31	0.2	28	1.6	0.2	1009		260	15		50514131
 Creamy white wine chicken bowl - Asda	98	7.4	11.8	1.9	1	2.1	0.6	155	-		380		5063089340851
 Asda Almond Butter Smooth	640	28	6.2	54	4.3	6.5	4.4	20	-		15		5057172515448
 Asda Apricot jam	257	0.5	62	0.5	54	0.8	0.1	8	-				5057172384006
-Asda Breaded Cod Fillet	191	12	20	6.6					-		150		5063089469217
+Asda Breaded Cod Fillet	191	12	20	6.6					-		150		5063089469217	fillet:150
 Asda British Baby Spinach	19	2.6	0.5	0.6	0.5	1	0.1	31	-		100		5054070901229
 Asda British milk organic semi skimmed	50	3.6	4.8	1.8	4.8	0	1.1	44	-				5050854275128
 Asda Brown Sauce	88	1.2	20	0.5	14	0.5	0.1	338	4	150d			5063089281888
 Asda Chicken meatballs in tomato sauce	87	5.1	8	3.7	2.6		1	248	-				5057172090853
-Asda Extra Special 4 Emmental & Caramelised Onion Beef Quarter Pounders	201	16.7	6.3	12.3	1.5	0.5	5.7	201	-		114		5063089566282
+Asda Extra Special 4 Emmental & Caramelised Onion Beef Quarter Pounders	201	16.7	6.3	12.3	1.5	0.5	5.7	201	-		114		5063089566282	burger:113.5
 Asda Farmhouse White	240	8.2	46	2.1	3.1	2.2	0.5	296	-				5057172980727
-Asda Finely sliced chargrill style chicken breast	105	22	0.6	1.5			0.4		-		18		5057172483860
-Asda Flatbuns	296	9.2	55	3.7	3.6	3.3	0.4	820	4	202 282 330 341 450 466 500	70		5063089124659
-Asda Moky Tremendo Classico Taco Seasoning Authentic Fl	293	9.3	40	6.7	14.7	16	1.3	6813	4	551	8		5063089489956
+Asda Finely sliced chargrill style chicken breast	105	22	0.6	1.5			0.4		-		18		5057172483860	slice:18
+Asda Flatbuns	296	9.2	55	3.7	3.6	3.3	0.4	820	4	202 282 330 341 450 466 500	70		5063089124659	flatbread:70
+Asda Moky Tremendo Classico Taco Seasoning Authentic Fl	293	9.3	40	6.7	14.7	16	1.3	6813	4	551	8		5063089489956	pack:30
 Asda Organic Passata	23	1.3	3.3	0.5	3.3		0.1		-				5057172999064
 Asda Organic Tomato Puree Double Concentrate	80	4.4	13	0.5	13	4.7	0.1	47		330	100		5057172999088
 Asda Pomegranate Juice Drink Bursting With Flavour High	22	0.5	4.4	0.1	4.4	0	0.1	4	4	330 955			5063089595619
 Asda Raspberry wheaties	333	8	71	1.4	15	8.4	0.3	80	-				5052449309393
 Asda Sweet & Sour Chicken	119	11	13	2.8	10	0.5	0.4	275	-		400		5057172140626
-Asda Tiger Tin Loaf Sliced	235	9.9	43	1.9	3.1	2.5	0.4	319	-		45		5063089342138
+Asda Tiger Tin Loaf Sliced	235	9.9	43	1.9	3.1	2.5	0.4	319	-		45		5063089342138	slice:45
 Asda 16* Streaky Unsmoked Bacon	358	25	1.1	28	0.5	0.6	9.8	1967	-				5054781712107
 Asda 22g PROTEIN PER SERVING PROTEIN CREAMY CHICKEN KOR	130	9.4	14	3.5	2.1	2.6	0.9	1	4	440	250		5063717000256
 Asda Stonebaked BBQ Chicken Pizza	193	10	26.7	4.4	5.1	3.3	2.4	262	-		180		5057172030323
@@ -838,30 +838,30 @@ Asda Carrot & coriander soup	37	0.5	3.1	1.8	2.4	3.7	0.1	204	-				5051413975930
 Asda Ciabatta	245	8.9	38	5.9	5.1	2.8	0.9	560	-				5057172736812
 Asda Enchilada kit	181	4.7	32	3.1	3.9		1.3	236	-				5052449204360
 Asda Mac n cheese	82	3.8	9.8	2.8	1.9		1.7	80	-				5057172300808
-Asda Oven Baked Dry Cured Ham	115	21	2.2	2.2	1.4	0.7	0.8	983	-		25		5063089125014
+Asda Oven Baked Dry Cured Ham	115	21	2.2	2.2	1.4	0.7	0.8	983	-		25		5063089125014	slice:25
 Asda Pickled beetroot	31	1.6	4.7	0.5	4.7	2.3	0.1		-		100		5054781580935
 Asda Steak & Ale mash	349	23	38	11	1	1.4	1.2	192	-		100		5057172262304
-Asda TOMATO SALSA Sweet tomatoes with onions, parsley a	34	1.2	6	1	5.6	1.4	0.2	166	4	160c 202 260 330 412 415 509	50		5063717041174
+Asda TOMATO SALSA Sweet tomatoes with onions, parsley a	34	1.2	6	1	5.6	1.4	0.2	166	4	160c 202 260 330 412 415 509	50		5063717041174	pack:200
 Exceptional by Asda Mixed Berry Granola	427	11	60	14	14	8.9	1.6	20	-		40		5063717042836
-Asda Chicken & Mushroom Soup	52	2	5	2.5	0.5	0.5	1	208	-		600		5052449519471
-Asda Chocolate Oat Crunch Filled Breakfast Biscuits	230	3.4	31.8	9.1	14.1	4.1	2	89	-		44		5057172979974
+Asda Chicken & Mushroom Soup	52	2	5	2.5	0.5	0.5	1	208	-		600		5052449519471	pot:600
+Asda Chocolate Oat Crunch Filled Breakfast Biscuits	230	3.4	31.8	9.1	14.1	4.1	2	89	-		44		5057172979974	biscuit pack:44
 Asda Extra Special Italian Breadsticks	419	9.8	71	10	3.3		1.6	680	-				5051413900123
 Asda Extra fruity hot cross buns	279	7.3	54	3.4	24	2.6	1.8	110	-		100		5063089499030
 Asda Katsu Curry Sauce Mix	71	0.9	5.3	4.7	1.6	1.7	2.6	340	-		58	1	5057172978724
 Asda Smart Price Long Grain Rice	140	2.8	31	0.5	0.5	0.5	0.1	12	-		175		21157134
-Asda Aberdeen Angus Beef Quarter Pounders	271	25.3	3.6	16.9	0	0	8.2	194	-		83		5063089566299
-Asda Chicken & Bacon Pasta Bake	123	7.5	16	3	1.9	0.2	1.5		-		400		5063089305546
-Asda Coconut Rings	490	6.7	68	21	20	3.6	10	260	-		8		5063089267936
+Asda Aberdeen Angus Beef Quarter Pounders	271	25.3	3.6	16.9	0	0	8.2	194	-		83		5063089566299	burger:83
+Asda Chicken & Bacon Pasta Bake	123	7.5	16	3	1.9	0.2	1.5		-		400		5063089305546	pack:400
+Asda Coconut Rings	490	6.7	68	21	20	3.6	10	260	-		8		5063089267936	biscuit:8
 Asda Frozen Cod Fillets	100	24	0	0.5	0	0	0.1	90	-				5063089245408
 Asda Frozen Wild Salmon Fillets	215	27	0	12	0	0	2.5	59	-		100		5063089245446
-Asda Garlic & Herb Houmous	166	5.6	7.6	12.1	0.6	2.5		152	-		80		5063717198557
+Asda Garlic & Herb Houmous	166	5.6	7.6	12.1	0.6	2.5		152	-		80		5063717198557	pot:320
 Asda Guacamole	165	1.3	2.2	16	1.3	5.7	4.3	291	-		100		5063717041211
 Asda Lemon Cajun Chicken Flavours Crisps	493	6.9	57	26	1.5	3.8	2.3	472	-				5063089283004
 Asda Mini Hoisin Bao Buns	229	5.4	36	6.4	13	3.6	6.1	327	-				5063089684399
 Asda Mixed nuts	604	23	10	51	5.4	6	7.6		-		100		5054070729595
 Asda Oak Smoked Bacon	244	32	1	12	0.5	0.6	4.3	1416	-		100		5063089589564
-Asda Stone Baked Bbq Chicken Pizza	226	11	30	6.4	6.5	2.1	3.1	472	-		175		5063089315446
-Asda Stonebaked Pepperoni Pizza	265	10.7	30	10.7	4.3	1.9	5	577	-		300		5063089315392
+Asda Stone Baked Bbq Chicken Pizza	226	11	30	6.4	6.5	2.1	3.1	472	-		175		5063089315446	half pizza:175
+Asda Stonebaked Pepperoni Pizza	265	10.7	30	10.7	4.3	1.9	5	577	-		300		5063089315392	pizza:300
 Asda Teriyaki	182	1.5	42	0.7	29	0.5	0.6	1023	-		100		5063089860458
 By Asda Sriracha Sauce	184	1.8	35	3.5	24	2.1	0.4	1888	-				5063089860465
 Asda Chocolate Trifles	171	4	20	8.2	16	0.7	5.1	48	4	401 407 428 472b 500	100		5057172135424
@@ -876,7 +876,7 @@ Asda Green Beans	26	1.7	4.7	0.1	3.3	2.9	0.1	4	1		80		5051413965924
 Asda Lard	896	0.5	1	99	0.5	0.5	43	4	2	306			5051413049327
 Asda Manchego	457	25	3	38	0.5	0.6	25	720	3				5054070292587
 Asda Mature British Cheddar	416	25	0.5	35	0.5	0	22	720	3		25		5054070607053
-Asda Sliced Mild British Cheddar - Smooth and Creamy	416	25	0.5	35	0.5	0	22	708	3		25		5054070150375
+Asda Sliced Mild British Cheddar - Smooth and Creamy	416	25	0.5	35	0.5	0	22	708	3		25		5054070150375	slice:25
 Asda Smart Price Corned beef	222	25	0	14	0	0	5.5	640		250			21112409
 Asda Sweet & Juicy Royal Gala Apples	56	0.6	12	0.5	12	1.2	0.1	4	1		100		5054781401285
 Asda Turkey Breast Steaks & Pieces	107	24	0.1	1.1	0.1	0.1	0.4	81					5050854766947
@@ -902,7 +902,7 @@ Asda Mild White Cheddar	416	25	0.5	35	0.5	0	22	720	3				5057172016068
 Asda Orzo	157	5.8	34.2	0.5	0.7	2.2	0.1	8	1		180		5052449583250
 Asda Tender Lean Diced Beef	186	35	0.5	4.9	0.5	0.5	1.6	94	1		100		5054070046449
 Asda Thai Jasmine Rice	113	2.5	24.2	0.3	0	1.7	0.1	0	1				5052449582819
-ASDA Buttery 2 Garlic & Herb Chicken Kieivs	297	12	13	22	0.6	1.4	8.6	304	4		130		5054781006244
+ASDA Buttery 2 Garlic & Herb Chicken Kieivs	297	12	13	22	0.6	1.4	8.6	304	4		130		5054781006244	kiev:130
 Asda Chargrilled Vegetable & Basil Pesto Sourdough Pizza	196	8.1	25	6.5	4.8	2	2.3	340	4	330			5057172140695
 Asda Strawberry greek yogurt	74	5	12	0.9	9.9	0	0.6	44	4	202 330 331 440			5054781763628
 Asda Mild & Tender Spinach	23	2.2	0.8	0.8	0.8	2.1	0.1	124	1		100		5054781512257
@@ -914,7 +914,7 @@ Asda Bakery Seeded Tin Loaf Sliced	289	11	39	8.9	3.2	5.2	1.2	272	4	300 570	14		5
 Asda Dark Chocolate Chips	538	6.8	56	28	52	6.3	17	67	4	322	100		27258071
 Asda Deep Pan Meat Feast Pizza	254	12	30	9.1	3.3	2.6	3.9	400	4	250 300 301 392 450 451	175		5057172201723
 Asda Exceptional Manchego	457	25	3	38	0.5	0.6	25	720					5063089543597
-Asda Halloumi popcorn bites	306	11.8	25.9	17.1	1.8	2.9	7.6	694	4	202 339 452 461	17		5057172726073
+Asda Halloumi popcorn bites	306	11.8	25.9	17.1	1.8	2.9	7.6	694	4	202 339 452 461	17		5057172726073	piece:17
 Asda Hot & Spicy Chicken Thigh Burgers	247	13.5	18.8	12.8	0.4	1.5	4.8	195	4	160c 162 170 330 500	133		5063089832196
 Asda Mozzarella sticks	353	15	28	20	1.7	1.2	8.6	370	4	100 160c 461	100		5057172135196
 Asda Piri-Piri Chicken Calorie Counted	85	5.8	13	1	2.6	0	0.2	172	4		350		5057172606153
@@ -923,7 +923,7 @@ Asda Seasoned Curly Fries	183	3.2	34	8.6	0.5	3.1	1	225	4	160c 450	125		505085498
 Asda Spanish Paella Rice	353	7	77	1.1		0.8	0.2	4			75		5054781951896
 ASDA Free From GLUTEN MILK SOYA MATURE CHEDDAR ALT	285	0.5	21	21	0.5	5.1	18	1500			100		5054781763451
 Asda 10 Fish Fingers	202	12	19	8.3	1.2	1.4	1	320	4	100 160c	100		5052449156249
-Asda 24 Pork Cocktail Sausages	250	12	12	17	1.4		6	472	4	202 450 460	10		5057172318568
+Asda 24 Pork Cocktail Sausages	250	12	12	17	1.4		6	472	4	202 450 460	10		5057172318568	sausage:10
 Asda 4 Cherry Bakewell Tarts	402	1.5	65.6	14.5	33.6	1.6	5.8	120	4	163 171 202 322 330 331 406 410 415 422 440 450 464 471 475 509			5052449010541
 Asda 4 Vegetable Samosas (Starter)	250	4.4	28	13	2.1	3.7	1.6	116	4	414	50		5054781536055
 Asda Apple & Mango juice	51	0.3	12	0.3	11.3	0.5	0	5	1	300	150	1	27563564
@@ -938,9 +938,9 @@ Asda Free From Brown Sliced Loaf	260	2	45	6.9	2.7	5.9	0.6	352	4	422 464			505478
 Asda Fruit snack boxes	277	3	63	0.9	63	2.7	0.2		3				5057172152162
 Asda Green Thai Curry Paste	89	1.5	12	3.5	5.8	1.2	0.3	1000	4				5054781951803
 Asda Jumbo British porridge oats	369	12	61	6.1	1	9.4	1	40	1		100		5057172086405
-Asda Mango and Passionfruit Yoghurt with Granola	120	4.8	18	3.1	8.9	1	1.7	71	4	960a	190		5063089221501
+Asda Mango and Passionfruit Yoghurt with Granola	120	4.8	18	3.1	8.9	1	1.7	71	4	960a	190		5063089221501	pot:190
 Asda Organic British Slightly Salted Butter	742	0.7	0.7	82	0.6	0	51	440	2				5054781498681
-Asda Pak Choi	19	1.5	1.9	0.5	1.5	2	0.1	39	1		100		23059962
+Asda Pak Choi	19	1.5	1.9	0.5	1.5	2	0.1	39	1		100		23059962	tsp:100
 Asda Pilau Rice (Side)	154	3.1	30	1.8	1.9	2.8	0.2	168	4		150		5054781137276
 Asda Pork sausage	259	15	2.5	23	1.1	0	7.5	520	4	450	2		5054070135921
 Asda Red leicester sweet and nutty	403	25	0.5	34	0.5	0	21		4	160a	100		5057172404636
@@ -975,19 +975,19 @@ Asda Chicken stock pots	5	0.5	0.5	0.5	0.5		0.1	380	4	150a 392 406 415			50547817
 Asda Cooked Beetroot	35	1.4	6.1	0.5	6.1	2	0.1	36	1				5057172630998
 Asda Dark Soy Sauce	125	1.1	30	0.5	30	0.5	0.1	6370	3	202 270	100	1	5063089172865
 Asda Fennel sausage, n'duja & red pepper	262	11	33	9.3	2.5	2.4	3	520	4	250 252 301 330			5063089307625
-Asda Filled Breakfast Biscuits Yoghurt & Berry	223	3.9	31.8	8.4	13.6	3.9	1.4	107	4	270 296 322 330 414 422 440 503	44		5057172979967
+Asda Filled Breakfast Biscuits Yoghurt & Berry	223	3.9	31.8	8.4	13.6	3.9	1.4	107	4	270 296 322 330 414 422 440 503	44		5057172979967	biscuit:44
 Asda Four Cheese Macaroni Cheese	221	10	18	12	1.3	1.1	7	236	4		380		5063089639597
 Asda Free From Special Flakes	384	6.5	83	2.1	8.7	3.1	0.5	128	4				5057172090105
 Asda Full Of Beans Baked Beans & Sausages In A Rich Tom	108	5.8	14	2.6	3.6	3.1	0.8	236	-		100		21106446
 Asda Haddock Fishcake With Melting Cheddar Centre	169	9.7	16	7.1	1.5	1.4	2.5	1	4	100 160c 170 428	100		5063717000409
 Asda Hazelnuts	669	14	6	64	4	6.5	4.7	59	1		15		5054781718413
-Asda Jaffa Cake	369	3.8	66.2	9.2	48.5	3.8	5.4	392	4	322 330 331 420 440 471 500 503	13		5057172979929
+Asda Jaffa Cake	369	3.8	66.2	9.2	48.5	3.8	5.4	392	4	322 330 331 420 440 471 500 503	13		5057172979929	cake:13
 Asda Light balsamic dressing	119	0.5	23	2.7	20	0.9	0.4	440	3	202	100	1	5052449515619
 Asda Magical MINI STAR MALLOWS Soft and fluffy, perfect	322	4.6	76	0	62	0	0	8	4	100 428			5063717042379
 Asda Mature Cheddar Cheese Crumbles	445	11.3	40.4	25.4	2.5	4.9	16	380	4	160c			5063089910252
 Asda NO ARTIFICIAL COLOURS OR HLAVOURS Litre e LIME COR	2	0.5	0.5	0.5	0.5		0.1		4	202 223 300 330 331 954 955			5054781502043
 Asda Plant based mushroom sausages	191	14	8.5	9.9	0.5	5.8	1.4	332	4	404 461			5063089021927
-Asda Rapeseed Oil Cooking Spray	453	0.5	0.9	50	0.5	0.5	3.4	20	4	202 322 330 415	1	1	5063089315064
+Asda Rapeseed Oil Cooking Spray	453	0.5	0.9	50	0.5	0.5	3.4	20	4	202 322 330 415	1	1	5063089315064	spray:1
 Asda Seafood Sauce	423	1.1	21	37	19	0.6	2.7	680	4	202 260 412 415			5057172978946
 Asda Smoky Tofu Burrito	160	5.3	21	5.1	3.6	3.6	1.5	140	4	160a 160c 270 296 325 330 407 412 450 500 516	100		5057172213009
 Asda Spaghetti Bolognese	136	6.8	21	2.6	2.1	1.8	1	216	4	160c	400		20373344

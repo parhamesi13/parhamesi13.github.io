@@ -74,7 +74,7 @@ Andros Jus de pommes pressées	46	0.2	11	0.1	11	0	0	12	1		150	1	3045320104165
 Charles & Alice Pomme Banane Vanille	72	0.5	19.2	0.5	14	2.2	0.1	4	4	330	97		3297760097969
 Créaline L'écrasé de pommes de terre, beurre et sel de guérande	108	2.1	14	4.6	1.4	1.4	3	256	3				3422440006799
 ice POMME 1.5l	58	0	9.9	0	9.8		0	8	4	950	1500	1	6111243860383
-Pommery Moutarde De Meaux 12 x 100G	124	6.7	8.9	8.9	1.8	0	0.6	2400	3		5		3158697781652
+Pommery Moutarde De Meaux 12 x 100G	124	6.7	8.9	8.9	1.8	0	0.6	2400	3		5		3158697781652	tsp:5
 Bio Village Purée de fruits pomme sans sucres ajoutés bio	51	0.5	12	0.5	11	1.4	0.1	0	1	300	100		3564707121118
 Sous le pommier Jus Pomme nature	44	0	11	0	11	0.5	0	4	1			1	3271471000609
 Materne Gourde 5 fruits (pomme, abricot, pêche, poire, banane)	56	0.5	13	0.5	12	1.4	0.2	4	4	300	90		3021760403808
@@ -93,8 +93,8 @@ Marque Repère Spécialité Pomme vanille	52	0	11	0	10	2	0	0	4	300			35647008552
 Oaklands Pommes Rouges	51	0.8	11.6	0.6	11.6	1.5	0	0	1		80		20245726
 Champomy L'original - Jus de pomme pétillant	46	0	11.5	0	10	0.2	0	4	4	290	200	1	3192200002117
 Paquito Jus de pomme à base de concentré	40	0	10	0	10	0	0	0	1		150	1	3250390576600
-Life Smart Compote de pommes non sucrée	48	0.2	12.8	0	10.4	1.6	0	0	1		125	1	0059749978118
-Reflets de France Sablés aux pommes	495	5.3	66.4	24	33	2.4	16	110	4	330 422 440	42		3245390206077
+Life Smart Compote de pommes non sucrée	48	0.2	12.8	0	10.4	1.6	0	0	1		125	1	0059749978118	cup:250
+Reflets de France Sablés aux pommes	495	5.3	66.4	24	33	2.4	16	110	4	330 422 440	42		3245390206077	packet:42
 Flavora Yogourt Grec - Pomme et érable	106	5.7	12	4.6	9.7	0	2.9		3				0624212000056
 President's Choice Vinaigre de cidre de pomme	0	0	0	0	0	0	0	0				1	0060383206840
 Florette Purée de pommes de terre	97	2.3	12	4	1.9	1.2	2.7	220	3		200		3422440006409
@@ -111,7 +111,7 @@ Jus pommes canneberge	40	0	10	0	9.2		0		-				0067311151869
 Pommes	53	0.3	14	0	10.7	2.7	0	0	-				0060383851705
 Salade de pommes de terre	150	2.1	14.3	9.3	2.1		0.7	214	-				0058814009481
 Simply apply pomme	44	0.1	11.2	0	10.4	0.2	0	13					0059600060266
-Tradition Jus de Pomme Fraîchement pressé	40	0.4	10	0	10	0	0	0	-		250	1	0775462264009
+Tradition Jus de Pomme Fraîchement pressé	40	0.4	10	0	10	0	0	0	-		250	1	0775462264009	cup:250
 Jus de pommes fraîchement pressé - Tradition - Tradition	40	0.4	10	0	10	0	0	0	-		250	1	0775462176012
 Pomme banane bleut	70	0.8	18	0	15.6		0	0	-				0055989069654
 Croustade aux pommes et au sucre à la crème	318	2.8	42.1	15.9	25.2	0.9	6.5	107	-				0059749940610
@@ -193,18 +193,18 @@ Pressade Le Bio Pomme	37	0	8.4	0	8.4	0.1	0	0	3	330	200	1	3254691592116
 Jordans Granola Protéines Cranberries & Pommes	411	20	48.1	12.5	13.7	13	2		4				5010477371195
 Valencia pomme 1l	48	0.4	10.9	0	10.9	0.2	0	0	1			1	6111251750744
 Andros Dessert fruitier Pomme Abricot	72	0.4	16	0.2	16	1.3	0	0	3	300	100		3608580006640
-Schweppes Pomme Aux Saveurs Subtiles De Pommes	23	0	5.6	0	5.6	0	0	0	4	150d 160a 202 296 330 950 955	100	1	3124480170088
+Schweppes Pomme Aux Saveurs Subtiles De Pommes	23	0	5.6	0	5.6	0	0	0	4	150d 160a 202 296 330 950 955	100	1	3124480170088	glass:100
 REWE Beste Wahl Mikrowellen Pommes - Wellenschnitt	234	3.1	33	9.6	0.5	1.6	0.6	60	1				4337256569736
 volvic essentiel bio Pomme, Citron & Gingembre	1	0	0.2	0	0	0.1	0	5	1		750	1	3057640618208
 Florette ÉCrasé de Pommes de terre Forestier Ail & Persil	85	2.1	13.4	2.1	1.3	1.5	1.3	272	-				3422440009349
 Paquito Compote pomme fraise	76	0.5	17.3	0.5	15.2	1.7	0.1		-		100		12503292
 Reser's Main St. Bistro Pomme de terre à la Normande au four	157	5.7	14.3	8.6	2.1	2	5	343	4	160b 202 211	140		0071117023046
 Verger Larivièere Jus de pommes et fraises NON -asteurisé	48	0.2	11.6	0.1	11.2	0	0	8	3	202	250	1	0841125070406
-Ilios Gnocchi de pommes de Terre	163	5	34	0.3	1	2	0	560		200 270	100		0751488669318
+Ilios Gnocchi de pommes de Terre	163	5	34	0.3	1	2	0	560		200 270	100		0751488669318	piece:6.2
 Love Child Organics Toodle O’s Pomme	350	10	80	1	5	2.9	0.5	50	3		10		0858860001350
 Motts Compote peches pommes et carottes	60	0.4	14	0	12	1	0	15	4		111		0065912000234
 Oasis 100% Jus Pur Déjeuner Pomme	37	0	10	0	10		0	0	1	296	250	1	0067311045335
-PC - Biologique Purée de pommes - Pomme et cannelle non sucré	45	0.4	11	0	9	1	0	3	1		100	1	0060383709013
+PC - Biologique Purée de pommes - Pomme et cannelle non sucré	45	0.4	11	0	9	1	0	3	1		100	1	0060383709013	contenant:100
 Quaker Gruau Instantané (pomme Cannelle Et Sucre)	379	10.3	72.4	5.2	13.8		1	483	-				0055577102572
 Vita sana Gnocchi de pommes de terre	205	4.2	40.5	2.2	1.4	3.3	1	1124	4	200 270 471			11997771
 Leahy Applesnax pommes et framboises	60	0.3	14	0	11	1	0	0	4		113		0055369903554
@@ -225,7 +225,7 @@ Compliments Purée de pommes	80	0.2	20.8	0	18.4	0.8	0	0	4				0055742566185
 Les belles récoltes Granola chocolat pommes et canneberges	400	9.1	67.3	10.9	20	7.3	2.7	0			55		0628678703018
 Pommes de terre blanches biologique	110	4	24	0	0	2	0	0					0033383463438
 President's Choice 100% Jus Pomme	55	0	13.5	0	12.5		0	8	1				0060383200930
-Selection pommes et framboises	80	0.3	19.5	0	16.8	0.9	0	0	-		113		0059749898829
+Selection pommes et framboises	80	0.3	19.5	0	16.8	0.9	0	0	-		113		0059749898829	container:113
 Collation aux fruits pommes et bleuets non sucrée	53	0.3	12.4	0	9.7		0	0	4				0059749978064
 Compliments Gnocchis de pomme de terre	141	3.5	32.9	0	0	1.2	0	271	-				0055742568806
 Ilios Gnocchi de pomme de terre	163	5	34	0.3	1		0	224	-				0751488669431
@@ -239,7 +239,7 @@ Pomme Pêche + Fibres	44	0.3	12.4	0	9.7		0	0	4				0059749977548
 Larabar Apple Pomme	444	8.9	53.3	22.2	40	7.5	2.2	11					0021908423166
 Gnocchi de pomme de terre	117	3	31	0.1	1		0	480	4	200 270 471			0779921106121
 Jus de pomme, bleuet et mûre	48	0.2	11.2	0	10	0.3	0	4	4	202	250	1	0667141000377
-Loblaws Croustade aux pommes et au caramel	319	2.7	42.5	15.9	20.4	0.9	6.2	159	4	202 211 281 415 440 471 500	113		0061483003247
+Loblaws Croustade aux pommes et au caramel	319	2.7	42.5	15.9	20.4	0.9	6.2	159	4	202 211 281 415 440 471 500	113		0061483003247	of pie:676.6
 Minute Maid Minutes Maide pomme	48	0.3	11.5	0	10.7	0	0	8					0059600070890
 Null BBQ fumé au bois de pommes	540	8	58	30	4		3	440	4				0060410053218
 Pomme Pêche Mangue	48	0.3	12.8	0	10.4		0	0	4				0059749978095
@@ -252,14 +252,14 @@ Great Value Puree de pommes	60	0	16	0	13		0	0	-				0627735021485
 Jus de pomme fraîchement pressé	44	0.4	11.2	0	10.4		0	0	1		250	1	0059749965217
 La mère Poulard Cookies pomme caramel	476	5.8	67	20	29.5	0	15	328	-				3472860407843
 Love Child Purée biologique pomme banane bleuet	70	0.8	15.6	0.3	11.7	0.8	0.3		-				0858860001022
-Maxi Tarte aux pommes	271	1.9	33.6	14	15.9	0.9	5.6	131	-		107		0061483003216
+Maxi Tarte aux pommes	271	1.9	33.6	14	15.9	0.9	5.6	131	-		107		0061483003216	of pie:748.3
 Metro Brands Pomme Fraise Collation aux Fruits Non Sucrée	53	0.3	12.4	0	9.7	0.9	0	0	-				0059749977630
 Metro Compote de pomme	44	0	10.6	0	7.1		0	0	-				0059749898850
 Mott's Compote de Pommes à 100%	40	0.1	10	0	8	1	0		-				0065912000180
 No Name Boisson aux pommes	40	0	10.4	0	9.6	0	0	4					0060383997830
 President's Choice Bananes, pommes et carottes nourriture en purée pour bébés	78	0.8	19.5	0.2	14.8		0		-			1	0060383019648
 Tradition Jus de pomme et pêche biologique	100	0	25	0	21				-		100		0775462980114
-Your Fresh Market Tarte au pommes	264	1.8	33.6	13.6	14.5	0.9	5.5	109	-		110		0628915001426
+Your Fresh Market Tarte au pommes	264	1.8	33.6	13.6	14.5	0.9	5.5	109	-		110		0628915001426	pie:1100
 Assaisonnement pommes de terre à la grecque	0	1	0	0	0		0	15000	-				0057413170097
 Croustade de pommes	250	2	39	10	22	3	4.5	140	4	202 281 412 415			0060383745417
 Oasis Canneberge- pomme	120	0	31	0	29		0		-				0067311241867
@@ -272,7 +272,7 @@ Compliments Purée pomme, banane et bleuet	70	0.2	18.8	0	14.1	1.6	0	0	-				00557
 Concord Foods Pommes de terre rôties	6	0	0	0.3	0		0	743	-				0041409053037
 Dare Patte dours au pomme	425	7.5	67.5	15	27.5		3.8	375	-				0063348006899
 Dolbec Pommes de terre à chair jaune	80	2	18	0	0.7	1.3	0	3	-		150		0063866100031
-Great Value Galettes de pommes de terre rissolées	167	1.5	22.7	7.6		3	0.8	318	-		66		0627735020310
+Great Value Galettes de pommes de terre rissolées	167	1.5	22.7	7.6		3	0.8	318	-		66		0627735020310	patty:66
 Great Value Pomme de terre tranchees	64	1.6	13.6	0	0		0	264	-				0681131810302
 Héritage Jus de pomme et pommette	48	0.1	12	0	10	0.4		4	-		250	1	0667141000605
 Jus au Pomme et poire	40	0.4	10	0	9.6	0	0	0	-				0775462175060
@@ -318,7 +318,7 @@ Tartinade tarte aux pommes	133	0	33.3	0	33.3		0	0	-				0627987167313
 Tartinades pomme et 5 fruits	118	0.6	35.3	0	29.4		0		-				0628797301652
 Elisha Boisson Gazeuse Pomme 33cl	15	0	3.7	0	3.7		0		4	202 296 330 331 950 951		1	6920702088028
 Tropicana Sensation Fruitée Pomme Concombre Citron	19	0	4.7	0	4.4	0	0	0	4	330		1	1210002001076
-Senf,Pommery grün	194	8.3	10.9	13.3	5.3	2.7	0.8	2700	3	222	5	1	3158697781034
+Senf,Pommery grün	194	8.3	10.9	13.3	5.3	2.7	0.8	2700	3	222	5	1	3158697781034	tsp:5
 Desserts de fruits Compote pomme vanille	79	0.4	17	0.6	14	2	0.1		-		100		0121212777877
 St Mamet Purée De Pommes	52	0	12	0	11	2.1	0	0	1	330	100		3080920996338
 Bad Reichenhaller Pommes Salz	66	2.7	8.2	1.7	7		0.3	10000	4	470a	2		4001475119743
@@ -327,8 +327,8 @@ jus ceres pomme 1L pqt	55	0	13	0	13	0	0	5	1	300 330	200	1	6001240100011
 Marie Morin Crumble aux pommes caramélisées	206	1.7	35	6	20		3.6	92	4	270	130		3372900009177
 Just Spices Pommes Gewürz	155	5.2	22	2.7	20	4.1	1	19766	3				4260401175790
 Materne Pompote pomme natufe	69	0.6	14.4	0.6	13.3	1.3	0.2		3	300	90		01004007
-Moutarde Pommery Dijon Mustard	163	7.9	7.1	12.3	2.7	0.5	0.9	2280	3	222	5		3158697781676
-Pabst Brewing Naturally Essenced Pomme Baya 'Apple Berry' Sparkling Water	0	0	0	0	0			0			355	1	0073360772016
+Moutarde Pommery Dijon Mustard	163	7.9	7.1	12.3	2.7	0.5	0.9	2280	3	222	5		3158697781676	tsp:5
+Pabst Brewing Naturally Essenced Pomme Baya 'Apple Berry' Sparkling Water	0	0	0	0	0			0			355	1	0073360772016	can:355
 Délices du marché Pommes	53	0.3	14	0	10.7	2.7	0	0	-		150		0060383851712
 Pomme du Québec Pomme	51	0.3	13.8	0	10.1	2.2	0	0	-		138		0059749938815
 Le silence vous entoure - pomme citron	1	0.1	0.2	0	0		0	0	1				8717853491559
@@ -386,10 +386,10 @@ Heinz Bananes, pommes et baies melanges compote bébé	70	0.8	16.4	0.3	13.3		0		
 Heinz Puré de Pomme organique	70	0.3	14.8	0.4	14.8		0		-				05716209
 Heinz Purée biologique pommes, patates douces et carottes	70	0.4	16.4	0.1	12.5	1.6	0		-				0057000001988
 Ilios Gnocchi de pommes de terre au fromage	162	5	34	0.3	0		0	500	-				0751488669400
-Irrésistible (Metro) Tarte Croustade De Pommes et au Sucre à la Crème	296	3.2	36.8	15.2	20	0.8	6.4	120	-		125		0059749998253
+Irrésistible (Metro) Tarte Croustade De Pommes et au Sucre à la Crème	296	3.2	36.8	15.2	20	0.8	6.4	120	-		125		0059749998253	pie:753
 Irrésistibles Presse fruits pommes baies	67	0.4	15.6	0	12.2	1.1	0	0	-				0059749929134
 Kind Mangue pomme chia	314	1.4	74.3	1.4	60		0.3		-				0602652243073
-Lacroix Beurre de pomme à l’érable	25	0	4	1	4	0	0.5	0	-		15		0827586001043
+Lacroix Beurre de pomme à l’érable	25	0	4	1	4	0	0.5	0	-		15		0827586001043	m:1
 Mott's Compote peche pomme rt mangue	50	0.1	12.2	0	8.9		0		-				0065912001897
 Motts Collation aux fruits aux pommes, à saveur de bleuet	44	0.1	11.1	0	8.9	1.1	0		-				0065912000517
 No Name Purée de pomme sucré	96	0.8	23.2	0	20.8		0	0	-				0060383153854
@@ -465,7 +465,7 @@ Ma vinaigrette pomme miel & cari	533	0	20	53.3	20	0	4	93	-				0813563000017
 Mamzells Pomme de terre four oven	80	2	19	0.1	1	2	0.1	5	-		110		0778695000512
 Materne GoGo SqueeZ Pomme Pomme	67	0.3	17.8	0.4	14.4		0	0	-				0848860044907
 McCain Galettes de pommes de terre	172	1.6	21.9	9.4	1.6		1.6	344	-				0055773004595
-Metro Plus Mérite chausson Pomme	341	3.4	47.7	15.9	21.6	1.1	6.8	250	-		88		0241580305790
+Metro Plus Mérite chausson Pomme	341	3.4	47.7	15.9	21.6	1.1	6.8	250	-		88		0241580305790	turnover:88
 Mini Beignets Français pomme	340	6	42	18	18	2	3	320	-				3248288152036
 Minute Maid Jus de pomme	47	0.1	11.4	0	10.6		0		-				05966434
 Minute Maid Punch aux pommes	50	0.1	14	0	13.5	0	0		-				0059600070579
@@ -510,7 +510,7 @@ Tarte aux pommes et cannelle	180	2	29	6	15		4	95	-				0628634560099
 Tarte frsise rubstbes pommes	290	2.8	38.3	14	19.6	0.9	5.6	131	-				0059749940573
 Tarterie Verger des Musiques Sucre à la crème et pomme	298	2.5	41.2	13.6	26.2	1.2	5.9	22	-		80		0694325936795
 Tartes aux pommes	343	3.7	42.6	16.7	20.4	0.9	6.5	176	-				0620853056506
-Verger Labonté Croustade aux pommes	230	2	35	10	24	1	1.5	110	-		100		0627843028642
+Verger Labonté Croustade aux pommes	230	2	35	10	24	1	1.5	110	-		100		0627843028642	package:598.8
 Vinaigre de cidre de pomme	0	0	0	0	0	0	0	0	2				0816931001180
 Vinaigre de cidre de pomme et de miel	60	0.1	2	6	2		1	170	2				0066019809409
 Vinaigrette Pomme et Miel	400	0.7	6.7	40	6.7	0	3.3	300	-				0772288450012
@@ -518,28 +518,28 @@ duhaime NATURE Orange, Argousier & Pomme	100	0.7	26.7	0	20		0	0	-				07630262081
 Élixir kéfir pomme gingembre	3	0	1	0	1	0	0	0	-				0628110675484
 Gelée de pommes	240	0.7	53.3	0	40		0	0	-				0632609427416
 Gnocchi de pomme de terre aux champignons	163	5	34	0.3	1		0	560	-				0751488669646
-GoGo squeeZ Gourde pomme banane	67	0.4	15.6	0	11.1	1.1			-		90		0848860051066
+GoGo squeeZ Gourde pomme banane	67	0.4	15.6	0	11.1	1.1			-		90		0848860051066	pouch:90
 Leader Price Compote de pomme allégée en sucres le prix gagnant	64	0	15	0	14	1.8	0	0	-				3263851991515
-Les Marques Metro Pommes De Terres Russet	80	2.3	17.8	0	0.5	1.4		5	-		213		0059749991780
+Les Marques Metro Pommes De Terres Russet	80	2.3	17.8	0	0.5	1.4		5	-		213		0059749991780	potato:213
 Salade de pommes de terre aux oeufs	136	1.4	16.4	7.9	6.4	2.1	1.4	243	4	202 211 331 338 385 415			0059849010602
 Jus pomme-raison	50	0	12	0	10.5		0		-				0059749970181
 Altea Grilled Chicken And Pommery Aioli	207	17.8	0.7	14.4	0.2	0.2	2.1	276	-		146		0876180004752
-Au Pain Doré Pain Pommes Et Raisins	267	8	57.3	1.3		4	0	413	-		75		0057483529870
+Au Pain Doré Pain Pommes Et Raisins	267	8	57.3	1.3		4	0	413	-		75		0057483529870	pain:12.5
 Cidrerie St-nicolad Le Résolu Mout De Pomme Petilland	50	0.1	12.8	0	11.1	0		6	-		180		0312837005012
 Dolbec Pommes de terre	73	2.7	16	0	0	1.3		0	-		150		0663866015306
 Florette Écrasé de pomme de terres 2 carottes	82	1.7	12	2.9	1.5	1.4	1.8	252	-		200		1422046006638
 Iga Pomme Pastry	480	6	66	22	24	2	10	480	-		50		2039315005491
-La Petite Bretonne Danoise Pomme Caramel	333	5.3	49.1	12.3	15.8	1.8	5.3	61	-		57		0055598632003
-Laziza Apple Pomme	36	0	9.1	0	5.8				-		330	1	5281012013157
+La Petite Bretonne Danoise Pomme Caramel	333	5.3	49.1	12.3	15.8	1.8	5.3	61	-		57		0055598632003	danish:57
+Laziza Apple Pomme	36	0	9.1	0	5.8				-		330	1	5281012013157	bottle:330
 Les Ptits Ritt Jus De Pomme Petillant	44	0	10.4	0	10	0	0	2	-		250	1	0890526000222
 Mamzells Pommes De Terre	73	1.8	17.3	0.1	0.9	1.8	0.1	5	-		110		0778695000031
-Normandin Tarte Aux Pommes	227	2	36	8.7	23.3	1.3	2.3	87	-		150		0028426161044
-Oka Oke Pomme	367	23.3	3.3	26.7	0	0	20	700	-		30		0067400623307
-Ozery Pain Pomme Canelle	253	6.7	52	1.3	14.7	4	0.3	267	-		75		0664164100169
-Pacanes Érable Et Pomme Maple And Apple Pecans	480	8	40	34	28	4	3	210	-		50		0627987576238
-Pomme MD Essential Electrolytes with Fresh Pressed Apple Juice	25	0.1	5.9	0	5.1	0	0	28	-		355	1	0628347530747
-Tigidou Crème De Pomme Café Espresso Italien	222	0	44.4	5.6	38.9		2.8		-		18		0628634647196
-Vegan From Pommes Cookie And Cream Protein Powder	386	75.4	5.8	5.8	0	2.9	0	870	-		34		0628942223723
+Normandin Tarte Aux Pommes	227	2	36	8.7	23.3	1.3	2.3	87	-		150		0028426161044	piece:150
+Oka Oke Pomme	367	23.3	3.3	26.7	0	0	20	700	-		30		0067400623307	cube:30
+Ozery Pain Pomme Canelle	253	6.7	52	1.3	14.7	4	0.3	267	-		75		0664164100169	pain:75
+Pacanes Érable Et Pomme Maple And Apple Pecans	480	8	40	34	28	4	3	210	-		50		0627987576238	cup:100
+Pomme MD Essential Electrolytes with Fresh Pressed Apple Juice	25	0.1	5.9	0	5.1	0	0	28	-		355	1	0628347530747	can:355
+Tigidou Crème De Pomme Café Espresso Italien	222	0	44.4	5.6	38.9		2.8		-		18		0628634647196	c. a soupe:18
+Vegan From Pommes Cookie And Cream Protein Powder	386	75.4	5.8	5.8	0	2.9	0	870	-		34		0628942223723	mesure:34.5
 Mout de pomme Bleuet sauvage	46	0	10.3	0	9.7		0		-				0778998007805
 Pomme patate douce et multigrain	48	1.9	10.1	1.7	1.9		0.2		-				0628619800387
 Agneau et pommes	80	4.4	10.2	2.2	5.8		1.3	40	-				0825248001158

@@ -11,7 +11,7 @@ Ginsters Sausage Roll 100% British Pork	369	9.3	21.8	26.8	0.9	1.6	11.5	1090	3			
 Arizona, decaf-zero green tea with ginseng	0	0	0.4	0	0.4	0	0	4	4	330 950 955	240	1	0613008721916
 Turkey Hill Green Tea With Ginseng And Honey	90	0	23	0	21	0	0	15	4	202 211 330	360	1	0020735093047
 Korean red ginseng immune jelly	133	0	33.3	0	6.7	0	0	167	4	1400 327 331 406 407 410 415 965	15		8801051236132
-The Ginger People Gin-Gins	375	0	91.7	0	58.3	0	0	0	4	322 330	12		0734027535527
+The Ginger People Gin-Gins	375	0	91.7	0	58.3	0	0	0	4	322 330	12		0734027535527	piece:6
 Seven Select Green Tea With Ginseng & Honey	37	0	9.2	0	9.2			13	4	330	707	1	0052548590376
 Ginseng slices	0	0	0	0	0	0	0	278					0039278690910
 GinsengUp Cranberry	42	0	10.7	0	10.7			0	-				0033629129937
@@ -21,10 +21,10 @@ Ginsters Peppered Steak Slice	281	8.9	21.5	17.5	1.2	1.3	8	304	3		170		5010718306
 Vit Hit Boost Berry Rooibos Tea + Ginseng	2	0.5	0.5	0.5	0.5	0.5	0.1	0	4	300 330 955	500	1	5034033000381
 Ginsters Vegan Quorn Pasty	242	6.4	23.1	13.2	2	2.7	6.4	268	4	263 401 407 509	180		5010718208914
 Monster energy Taurine Ginseng Energy Drink	47	0	12	0	11			76	4	163 200 210 330 331 955		1	5060896623122
-Ginsters Cheese And Onion	295	6	22.5	19.7	1.7	1.7	10.3	366	3		170		5010718306702
+Ginsters Cheese And Onion	295	6	22.5	19.7	1.7	1.7	10.3	366	3		170		5010718306702	slice:170
 Ginsters Cornish pasty	262	6.5	23.5	15.3	1.3	1.7	8.5	420	4		100		5010718204817
-Ginsters Cheese & Onion Pasty	258	6	24	15	1.6	1.6	7	256	3		200		5010718290018
-Ginsters Chicken & Mushroom Slice	257	8.4	20.7	15.3	1	1.1	7.5	338	3		170		5010718306306
+Ginsters Cheese & Onion Pasty	258	6	24	15	1.6	1.6	7	256	3		200		5010718290018	pasty:200
+Ginsters Chicken & Mushroom Slice	257	8.4	20.7	15.3	1	1.1	7.5	338	3		170		5010718306306	slice:170
 Arizona Green tea with ginseng, zero sugar	2	0	0.4	0	0.4	0	0	0	4	330 950 955	473	1	0613008778200
 Celestial Seasonings Honey Lemon Ginseng Green Tea	0	0	0	0	0		0	0	3		2		0070734070372
 Ginsters Chicken Tikka Slice	228	8.2	21.7	17.9	1.9		7.8	220	-				5010718306405
@@ -33,10 +33,10 @@ Turkey Hill Dairy Green Tea With Ginseng And Honey	28	0	6.8	0	6.5	0	0	3	4	202 21
 Arizona Zero Calorie Green Tea With Ginseng	0	0	0.3	0	0.3	0	0	3	4	330 950 955	340	1	0613008721831
 Red Panax Ginseng Extractum	0	0	0	0	0	0	0		3	202 211		1	0039278701111
 CheongKwanJang Korean Red Ginseng Drink	60	0	14	0	10			0	4	1400 330	50	1	0850977003289
-Gin Gins Ginger Caramel Candy	375	0	87.5	0	62.5	0	0	0	4	322	16		0734027902039
-Gin Gins Original Ginger Chews	375	0	91.7	0	58.3	0	0	0	3		12		0734027905023
+Gin Gins Ginger Caramel Candy	375	0	87.5	0	62.5	0	0	0	4	322	16		0734027902039	piece:2.7
+Gin Gins Original Ginger Chews	375	0	91.7	0	58.3	0	0	0	3		12		0734027905023	piece:6
 Harris Teeter Fresh Foods Market, Diet Green Tea With Ginseng & Honey	3	0	0	0	0	0	0	0	4	202 330 955	240	1	0072036018854
-Instant Joney Ginger Tea Ginseng Flavor	328	0	94.4	0	88.9	0	0	0	3		18		0078776147762
+Instant Joney Ginger Tea Ginseng Flavor	328	0	94.4	0	88.9	0	0	0	3		18		0078776147762	pack:18
 Publix Calorie Free Brewed Iced Tea With Ginseng & Honey	3	0	0	0	0	0	0	3	4	150c 202 330 955	360	1	0041415325630
 The Ginger People Gin-Gins Spicy Apple Ginger Chews	333	0	83.3	0	83.3	0	0	0	4		12		0734027905030
 Wang Globalnet Boisson Au Ginseng	43	0	10.8	0	10		0	406	4	101 211 296 330	120	1	0087703007543
@@ -45,10 +45,10 @@ KeVita Organic Apple Cider Vinegar Mandarin Ginseng	10	0	2.1	0	1.7			6	4	270 960
 Lipton, green tea, lemon ginseng flavor with other natural flavor	0	0	0	0				0	4	322	2		0041000100291
 Prince Of Peace American Ginseng Root Candy	286	0	85.7	0	85.7	0	0	0	4		4		0039278611502
 Ginsters Beans And Cheese Slice	280	7.4	26	15.8	2.4		8.5		4		170		5010718319313
-Ginsters Philly cheese steak	265	9.1	23.9	14.4	1	1.2	7.3	197	-		117		5010718314417
+Ginsters Philly cheese steak	265	9.1	23.9	14.4	1	1.2	7.3	197	-		117		5010718314417	bake:117
 The Ginger People Gin Gins Chewy Ginger Coffee Candy	375	0	92	0.8	73		0.6		-				0734027974159
 Honey lemon ginseng green tea bags	0	0	0	0	0			0	3		2		0070734005206
-Gin-Gins Lemon Ginger Candy	375	0	91.7	0	41.7	0	0	0	-		12		0734027905139
+Gin-Gins Lemon Ginger Candy	375	0	91.7	0	41.7	0	0	0	-		12		0734027905139	piece:6
 Ginsengup With Blood Orange	39	0	9.3	0	9		0	0	-				0033629129944
 Haiwad Ginseng Energy Drink	50	0	12.4	0	10.8	0	0		-				0884394009609
 Voltage raspberry ginseng citrus soda	47	0	12.8	0	12.8		0		-				0012000028656
@@ -58,11 +58,11 @@ Korean red ginseng tea bags box	333	0	100	0	33.3	0	0	0	-				0850977003081
 Marks & Spencer Lemon, Ginger & Ginseng Infusion	4	0	0	0	0	0	0	0	1				00730662
 Twinings Focus Mango & Pineapple With Ginseng	1	0	0.5	0	0.5		0	0	4		200	1	0070177225889
 Robinsons Lemon Lime & Ginseng	1	0	0	0	0		0		4	202 223 300 330 331 414 950 955			96199862
-Ginsters Frank’s RedHot Buffalo Chicken Pocket	277	7.2	23.5	16.8	1.2	1.5	8	476	-		100		5010718320517
+Ginsters Frank’s RedHot Buffalo Chicken Pocket	277	7.2	23.5	16.8	1.2	1.5	8	476	-		100		5010718320517	pocket:100
 Ginsters Butter Chicken Pocket	275	7.8	21.6	17.1	1.8	1.8	8.6	256	-		100		5010718319115
 Ginsters Bombay Potato and Spinach Pasty	214	3.9	25.7	10.2	2	2	4.9	280	4		180		5010718211211
 Ginsters Spicy Mexican Bean Bake	253	5.4	23.8	14.2	1.7	4.2	6.9	352	3				5010718317517
-Ginsters Creamy Garlic Mushroom slice	231	4	21.5	15	0.8	1.5	7.6	396	4	160a 415 461	170		5010718315216
+Ginsters Creamy Garlic Mushroom slice	231	4	21.5	15	0.8	1.5	7.6	396	4	160a 415 461	170		5010718315216	slice:170
 Juice Lab Vitality Super Shot Orange Turmeric, Ginseng & Ginger	52	1.7	6.5	1.7	6		1.7	8	1	330	60	1	93562843
 Ginsters 4 Steak Slices	276	7.2	21.6	17.7	1	1.1	8.5	292	-				5010718301448
 Ginsters Chicken Pocket	264	7.9	22.1	15.7	2.3	1.5	7.3	252	-		100		5010718318910
@@ -70,9 +70,9 @@ Arizona Thé Vert au Ginseng et miel	29	0	7.6	0	7.4		0		-				0613008728915
 Ginger People Gin-Gins Taffy	375	0	91.7	0	58.3	0	0	0	-				0805509113301
 Ginseng delight	400	12	80	0	0		0	0	-				0810833000197
 Ginseng gelée royale	0	0	0	0	0	0	0	0	-				6921165530024
-Great Mountain Instant matcha with ginseng powder	480	4	72	20	28	16	16	80	-		25		0837753002346
+Great Mountain Instant matcha with ginseng powder	480	4	72	20	28	16	16	80	-		25		0837753002346	pack:25
 Korean black ginseng	300	3.3	73.3	0	3.3	10	0	0	-				0883204128233
-Nature Garden Korean Red Ginseng Extract Stick	300	0	70	0	30	10	0	0	-		10		8809118594065
+Nature Garden Korean Red Ginseng Extract Stick	300	0	70	0	30	10	0	0	-		10		8809118594065	stick:10
 President's Choice Feeling energized siberian ginseng and ginger root herbal tea	0	0	0	0	0	0	0	278	-				0060383179465
 President's Choice Shot de jus Maca, Matcha et Ginseng	67	1.7	15	0	8.3		0	0	-				0060383020569
 The Ginger People Gin Gins Hard Ginger Candy	375	0	100	0	75	0	0	0	-				0734027901582
@@ -80,7 +80,7 @@ The vert ginseng	28	0	7	0	7	0	0		-			1	0613008752286
 Wellbeing (red Ginseng, Chitosan) Roasted Seasoned Seaweed	450	18	18	41.4	0	16.6	0	720			5		8809178813540
 Arbonne® EnergyFizz Ginseng Fizz Sticks Strawberry Flavor / Bâtonnets	400	66.7	10	11.7	3.3	10	11.7		-				80003524
 Gin Gins Turmeric Ginger Candy	375	0	83.3	0	50	0	0	0	-				0734027905153
-Ginsters Chicken and bacon pasty	254	7.8	20.9	14.8	1.4	2.9	7.2	441	-		180		5010718289012
+Ginsters Chicken and bacon pasty	254	7.8	20.9	14.8	1.4	2.9	7.2	441	-		180		5010718289012	pasty:180
 Seoul Family Ginseng Chicken Rice Porridge	49	2.9	8.2	0.4	0.8	0.9	0.3	211	-		380		8809251335228
 Boisson au ginseng rouge coréen	70	0	16	0	10		0		-				0883204074813
 Ginseng Guiling Gao	50	0	13	0	10.5		0	45	-				0873453000060

@@ -1,16 +1,16 @@
 HERTA Knacki Veggie Saucisses végétales x6 -210g	256	15	3	20	2	2	1	536	4	160d 261 301 326 412 415 461	70		7613035937420
-Hygrade Saucisses fumées - Wieners	289	13.2	5.3	21.1			6.6	868	4	250 262 316 326	38		0058640000010
+Hygrade Saucisses fumées - Wieners	289	13.2	5.3	21.1			6.6	868	4	250 262 316 326	38		0058640000010	wieners:38
 La Vie Mini Saucissons	367	36	9.2	20	4.1	3	14.5	1080	4	400 401 509	75		3770018078649
 Nestlé KNACKI saucisses au poulet	207	16	2.1	15	1.4	0	4.4	723	4	250 316	70		7613035289291
 Saint Agaûne Saucisson	313	38.9	2.2	16.5	2.2		5.2	1744	4	250 252 422	30		3450160005259
-Le Rang 4 Saucisses hot dog	218	14.5	5.5	14.5	1.8	0	5.5	1055			55		0628070003303
+Le Rang 4 Saucisses hot dog	218	14.5	5.5	14.5	1.8	0	5.5	1055			55		0628070003303	wiener:55
 Compliments Saucisse à hot-dog	211	13.2	5.3	15.8	0	0	3.9	592	-		38		0055742575651
 William Saurin les Saucisses aux lentilles	127	7.3	9.1	4.5	0.6	2.8	1.5	316	4	509	420		3049580545560
 HERTA KNACKI Saucisses 100% pur porc x6 - 210g	260	12	1.2	23	1	0	8.7	728	4	250 316	70		3154230801313
 HERTA KNACKI Saucisses 100% pur porc sans nitrite x10 350g	265	13	1.5	23	1	0	9.1	771	4	300	70		3154230801955
 Saucisse de francfort superieure VPF	293	12.9	1.4	26.2	1.1		8.2	720	4	450 451			3327750002014
 La Vie Saucisson nature	282	32	10	12	4.5	3	10	1200	4		100		3770018078663
-Greenfield Natural Meat Rondines de Saucisse	267	13.3	0	23.3	0	0	6.7	483			60		0063100281755
+Greenfield Natural Meat Rondines de Saucisse	267	13.3	0	23.3	0	0	6.7	483			60		0063100281755	sausage round:60
 Jack Link's Original Pepperoni Sausage/Saucisson	409	18.2	0	36.4	0	0	11.4	1455	4	250	22		0017082879035
 Saucisson sec de porc nature	340	22	2	28	2		10	2540	3				0880446000297
 Saucisse porc et boeuf	200	12	0	12	0		4.7	893	-				0065305422049
@@ -37,19 +37,19 @@ Olymel Saucisses fumées non traitées	316	13.2	2.6	28.9	0		10.5	856	4	392	38		5
 Sipousse Saucisse séchée fromage bleu	400	36	2	26	0		10	936					0628843000027
 Canabec Saucisses canard et porc	240	13.3	9.3	17.3	2.7		6	667	-				0877914001474
 Compliments Saucisses fumees au poulet	90	5	2	7	0		2		4	250 262 316 325			0068820121701
-Lafleur Saucisses fumées à Hot Dog - Original	263	10.5	7.9	21.1	0	0	6.6	842	4	250 262 316 326	38		0065305420229
+Lafleur Saucisses fumées à Hot Dog - Original	263	10.5	7.9	21.1	0	0	6.6	842	4	250 262 316 326	38		0065305420229	saucisse:38
 No Name Saucisson à L'ail	240	12	7	18	1		6	970	4	250 262 316 326 330			0060383475208
 Schneiders Saucisse fumées	320	13.3	5.3	26.7	2.7		9.3	867	3				0062000138893
-Lesters Saucisses hot dog tout boeuf	237	13.2	7.9	18.4	0	0	6.6	1079	-		38		0057730025155
+Lesters Saucisses hot dog tout boeuf	237	13.2	7.9	18.4	0	0	6.6	1079	-		38		0057730025155	wiener:38
 Metro Saucisses fumées tout boeuf	211	10.5	7.9	15.8	0	0	7.9	842	-				0059749947572
 Saucisse porc	280	14	1	22	0	0	7	630	-				0664158720861
-Selection Original Wieners / Saucisses Fumées Originales	263	15.8	7.9	18.4	0	0	6.6	789	-		38		0059749984034
+Selection Original Wieners / Saucisses Fumées Originales	263	15.8	7.9	18.4	0	0	6.6	789	-		38		0059749984034	saucisse:38
 Rana Ravioli saucisse italienne	230	12	32	6	3	3	2.5	410	-				0877448008017
-Furca Saucisses quebecoises	244	17.8	3.3	16.7	2.2	0	5.6	667	-		90		0628519300802
-Maple Leaf Saucisse naturelle	340	16	2	30	2	0	10	480	-		50		0063100479909
+Furca Saucisses quebecoises	244	17.8	3.3	16.7	2.2	0	5.6	667	-		90		0628519300802	sausage:90
+Maple Leaf Saucisse naturelle	340	16	2	30	2	0	10	480	-		50		0063100479909	sausage link:25
 Marc Angelo Saucisses fumées Feta et épinard	172	17.2	2.2	10.8	0		3.8	720	-				0627907061820
 President's Choice Saucisse nature pour le déjeuner à base de plantes	156	10	11.1	8.9	1.1		3.9	511	-				0060383002879
-Royal Saucisses de porc miel et ail	300	15	4	25	2	0	9	610	-		92		0061483001458
+Royal Saucisses de porc miel et ail	300	15	4	25	2	0	9	610	-		92		0061483001458	saucisse:92
 Saucisse	187	10.7	0	14.7	0		6.7	560	-				0011813103185
 Saucisse fumées au poulet	100	6	3	7	0		2.5	120	-				0059749898966
 Saucisses fumées	250	10.7	7.1	19.6	0		6.2	821	-				0065305065017
@@ -73,8 +73,8 @@ Demoizet Le Prince Blanc Saucisse blanche Emmental	292	12.3	1.1	24.7	0.8		10.8	5
 Oulana Saucisson Sec	425	26	1.6	35	1.5	0.1	15	1692	4	252	100		4335619017368
 Asda Saucisses de porc cumberland	246	17	4.1	18	1.8		6.4	480	-				5054070135846
 La belle charrie ne Saucisse de Toulouse aux lentilles	157	9.4	8.3	9	0.2	8	3.2		-		300		0245402031959
-Fresh & Easy Saucisson sec pur porc	455	23	2.8	39	2.1	1.3	16	1800	4	252	156		20045456
-Gwaltney Saucisses	214	10.7	8.9	14.3	1.8	0	4.5	946	4	250 316	56		0785331761898
+Fresh & Easy Saucisson sec pur porc	455	23	2.8	39	2.1	1.3	16	1800	4	252	156		20045456	pack:312
+Gwaltney Saucisses	214	10.7	8.9	14.3	1.8	0	4.5	946	4	250 316	56		0785331761898	frank:56
 La Belle Chaurienne Authentique Cassoulet au Porc et Saucisse de Toulouse	132	12	5.1	6.7	0.5	3.3	2.3	280	3				3245360004894
 Nobre Hotdog saucisses	189	12	1.4	15	0.5		5.4	680	4	250 316 450 451 452 621			5601119305007
 Dulano 20 Saucisses Rouges	287	13.5	2	25	1	0.5	9.9	680	4	450			4335619281196
@@ -96,16 +96,16 @@ Pizza Stromboli : saucisse italienne	200	10	28	6	4.5	1.5	2.5	470	4	250 316 330	2
 Waitrose Perigord Walnut Saucisson Sec	442	26.9	1.7	36.2	0.5	1	11.7	1916	4	252			5000169616482
 Bastides Saucisson Sec	419	30	1.3	32	0.5	3	13	2040	4	252			5010292933486
 Compliments Deluxe Sausage Buns - Pains à Saucisse De Luxe	278	11.1	50	4.2	5.6	2.8	1.4	431	-		72		0068820133841
-Dubreton Saucisses oignons rôtis	230	16	1	18	0	0	7	700	-		100		0664158731867
+Dubreton Saucisses oignons rôtis	230	16	1	18	0	0	7	700	-		100		0664158731867	sausage:100
 Greenfield Saucisses fumée	263	13.2	2.6	23.7	0	0	7.9	868	-				0063100466732
-Vegeat Saucisse vegetale	214	17.9	13.1	9.5	4.8	4.8	3.6	333	-		84		0890493001154
+Vegeat Saucisse vegetale	214	17.9	13.1	9.5	4.8	4.8	3.6	333	-		84		0890493001154	cooked sausage:84
 Carrefour Spécialité de Saucisson au Jambon	224	16	4	16	4		6.4	790	4	250 301 316 451 621			3498940010680
 Marks & Spencer Saucisson sec	362	28.1	0.2	27.4	0.1	1	10.3		3	202 235 251	10		29196852
 Null Saucisson	380	26	0	32	0		12	2480	4	270			0628451758112
-1546 Saucisson Nature	267	43.3	0	6.7	0	0	1.7	1267	-		30		0627843706311
+1546 Saucisson Nature	267	43.3	0	6.7	0	0	1.7	1267	-		30		0627843706311	de saucisson:90.1
 Fontaine santé Saucisse végétale	239	25	8	12.5	1.1	0	3.4	614	-				0770333073018
 Fou Du Cochon Saucisson sec	515	27.3	3	42.4	0	0	15.2	1606	-		33		0628843001024
-Furco Saucisses Toulouse	233	17.8	1.1	16.7	1.1	0	5.6	644	-		90		0628519300826
+Furco Saucisses Toulouse	233	17.8	1.1	16.7	1.1	0	5.6	644	-		90		0628519300826	saucisse:90
 Irresistible Saucisson sec poivre noir	350	29	5	24	2	1	8	1700	-				0059749980111
 Lac Brome Lake Saucisses de canard	180	17	3	12	1		3	850	-				0779207008057
 Les Gars De Saucisse Saucisses Polonaise	147	20	1.3	6			2	400	-		75		0628451008248
@@ -119,29 +119,29 @@ Very good Saucisses Petit Déjeuner	156	14.4	6.7	6.7	1.1	3.3	2.2	367	-		90		0628
 Viandes De Charlevoix Saucisson sec de porc noisettes et muscade	500	43.3	3.3	33.3	0		20	2067	-		30		0880446000327
 Wyatt Syres Bâtonnets de saucisson	550	45	5	42.5	5	0	15	2150	-				0628250972023
 Saucisson baton	426	31.8	0.5	32.3	0.5		12.2	1840	4	252			5010292963032
-Les Gars De Saucisse Italian Veal Sausages	136	18.2	1.5	6.1	0	0	2.3	621	-		66		0628451008002
-Selection Saucisses Italiennes Fortes	280	14.7	2.7	22.7	1.3	0	8	693	-		75		0059749999809
+Les Gars De Saucisse Italian Veal Sausages	136	18.2	1.5	6.1	0	0	2.3	621	-		66		0628451008002	sausage:66
+Selection Saucisses Italiennes Fortes	280	14.7	2.7	22.7	1.3	0	8	693	-		75		0059749999809	saucisse:75
 4 Saucisses De Toulouse Entièrement Cuites	220	16	6	16	0		5	400	-				0623798007954
-Banquet Gourmet Saucisse Grill Toscana Sausage	230	18.4	0	18.4			6.1	460	-		65		0628110120304
-Boucherie Du Lac Saucisse artisanale à l’ancienne	160	16	0	10.7	0	0	4.7	427	-		75		0628055121091
-Boucherie Du Lac Saucisses artisanale	160	16	0	10.7	0	0	1.3	427	-		75		0628055121008
+Banquet Gourmet Saucisse Grill Toscana Sausage	230	18.4	0	18.4			6.1	460	-		65		0628110120304	sausage:65.2
+Boucherie Du Lac Saucisse artisanale à l’ancienne	160	16	0	10.7	0	0	4.7	427	-		75		0628055121091	sausage:75
+Boucherie Du Lac Saucisses artisanale	160	16	0	10.7	0	0	1.3	427	-		75		0628055121008	saussage:75
 Bâton de saucisson	550	45	5	42.5	5	0	15	2150	-				0628250972047
 Capital Fine Meats Saucisse ukrainienne	233	16.7	3.4	20	0		8.4	400	-				0064946512607
 Charlevoisienne Saucisse Au Fromage Bleu Sryle Grelo	150	20	0	6.7	0	0	1.7	1167	-		30		0628114266787
 Chorizo Saucisson séché	400	26.7	6.7	30	0	0	10	1500	-				0629002071414
 Compliments Saucisse de port	320	16	0	28	0	0	11		-				0055742560497
-Dalisa Saucisses de Toulouse	270	12.7	6.3	22.2		1.6	7.1	635	-		63		0625020113129
+Dalisa Saucisses de Toulouse	270	12.7	6.3	22.2		1.6	7.1	635	-		63		0625020113129	sausage:63
 Great Value Pains pour saucisses	250	10.5	47.4	2.6	3.9		0.4	513	-				0628917412190
 Hot dog saucisse fumee	278	13.3	3.3	23.3	0		3.9	1044	-				0829810930365
 Irrésistibles Saucisson	390	26	4	30	2	1	10	800	-				0059749930079
 Kirkland Saucisse Italienne douce traditionnelle	238	16.2	3.8	17.5	0	1.9	5.6	538	-				0210634616182
-La Cage Saucisses En Pate	333	10.7	26.7	20	1.3	1.3	3.3	787	-		75		0850715000259
+La Cage Saucisses En Pate	333	10.7	26.7	20	1.3	1.3	3.3	787	-		75		0850715000259	piece:37.5
 La Courbe Saucisson Sec	420	26	3	33	2	0	11.5	1750	-				3375220202488
 La Saucissonnerie Saucisson Sec Fromage Suisse	150	20	0	5	0	0	1.7	1167	-		30		0676307334836
 Les Fermes Valens Saucisses	110	18	1	3	1	0	1	750	-		90		0628055101178
-Les Fermes Valens Saucisses Naturelles	122	20	1.1	3.3	1.1	0	1.1		-		90		0628055101093
+Les Fermes Valens Saucisses Naturelles	122	20	1.1	3.3	1.1	0	1.1		-		90		0628055101093	sausage:90
 Les Gars De Saucisse Vin & échalote	210	18.5	1.2	14.8			4.9	531	-		81		0628451008316
-Les Gars de Saucisses / The Sausage Guys Les gars de saucisse (miel et ail)	147	18.8	3.2	4.3	2	0	1.5	448	-		81		0628451008019
+Les Gars de Saucisses / The Sausage Guys Les gars de saucisse (miel et ail)	147	18.8	3.2	4.3	2	0	1.5	448	-		81		0628451008019	piece:81
 Les Viandes De Charlevoix Saucissonsec de porc Champignons sauvage	367	40	3.3	20	0	3.3	8.3	2067	-		30		0880446000303
 Long Phụng Giò Lua saucisse vietnamienne cuite	240	15	1	19	1		6	409	-		26		0622444000028
 Maison Fayard Saucisson Le Parisien	390	25	2	31	1	0		2000	-		100		0628451758020
@@ -208,77 +208,77 @@ Saucisson à l'ail	304	14.3	3.6	26.8	1.8		9	320	-				0057393700130
 Saucissons de boeuf	110	8	2	8	0	0	3	260	-				0705105718033
 Saucissons secs	433	30	3.3	30	0	0	11.7	2300	-				0628451008644
 Schneiders Saucisson au jambon	260	20	6	16	2	0	3	840	-				0062000251875
-Selection Chicken Wieners Saucisses Fumées Au Poulet	211	13.2	5.3	15.8	5.3	0	5.3	789	-		38		0059749898961
+Selection Chicken Wieners Saucisses Fumées Au Poulet	211	13.2	5.3	15.8	5.3	0	5.3	789	-		38		0059749898961	wiener:38
 Selection Sauce pour pâtes saucisse italienne poivron vert et oignon	72	2.4	11.2	2.8	6.4		0.3	400	-				0059749956116
 Selection Saucisses enrobées de pâte	273	10.2	23.9	15.9	2.3		3.4	705	-				0059749950527
 Selection Saucisses non cuites cheddar bacon et italienne douces	240	14.7	0	20	0	0	8	800	-				0059749953269
-Shawbridge Saucisson Au Rassembleu	236	29.1	1.8	10.9	0	0	5.5	909	-		55		0628504727836
+Shawbridge Saucisson Au Rassembleu	236	29.1	1.8	10.9	0	0	5.5	909	-		55		0628504727836	saucisson:165.2
 Tortellini Saucisses italiennes	286	12.6	45.7	6.3	1.1		1.7	371	-				0779566111139
 Viandes Saucisse vegan	250	25	8	13.6	1.1		1.1	591	-				32061901
-Armstrong Saucisson	381	19	4.8	33.3	4.8	0	11.9	1143	-		21		0061120103071
+Armstrong Saucisson	381	19	4.8	33.3	4.8	0	11.9	1143	-		21		0061120103071	stick of sausage:21
 Cochonailles Saucisse Bacon Cheddar	261	15.7	4.3	20		0.9	7	591	-		115		0261509305281
-Dalida Saucisse mexicaine	280	13.3	4	22.7	1.3	0	8	667	-		75		0625020112016
+Dalida Saucisse mexicaine	280	13.3	4	22.7	1.3	0	8	667	-		75		0625020112016	saucisse:75
 Roulé aux saucisses	322	10	22.2	21.1	1.1	1.1	8.9	311		330 334			0059749982429
-Alimentation Dynamic Saucisses Grecques / Greek Cooked Sausage	217	14.1	7.6	15.2	2.2	1.1	5.4	674	-		92		0628519388015
+Alimentation Dynamic Saucisses Grecques / Greek Cooked Sausage	217	14.1	7.6	15.2	2.2	1.1	5.4	674	-		92		0628519388015	sausage:92
 Atelier [bis] Saucisses Patate Douce-Fromage	140	13	5	7	1	1	2.5	420	-				0628942360886
 Atelier bis Saucisse Risotto Parmesan Pois Verts	160	15	7	8	1	1	3	500	-		100		0628942360831
-Boucherie Clément Jacques Saucisse Toulouse	200	15	6	13	1	0	5	860	-		100		0216360021481
+Boucherie Clément Jacques Saucisse Toulouse	200	15	6	13	1	0	5	860	-		100		0216360021481	sausage:100
 Charcuterie Monsieur D Saucisson Vin Rouge Et Parmesan	567	23.3	3.3	50	0	0	16.7	1633	-		30		0627987842111
-Cochon Charcuteries Saucisson Sec Fromage Bleu	367	23.3	3.3	30	0	0	11.7	2100	-		30		0627987165227
-Cochon Dingue Saucisse Porc Et Érable	160	16	4	9	2	0	4	660	-		50		0850715000440
-Cochonnailles Saucisse Bacon Cheddar	261	15.7	4.3	20	0	0.9	7	591	-		115		0202001607251
+Cochon Charcuteries Saucisson Sec Fromage Bleu	367	23.3	3.3	30	0	0	11.7	2100	-		30		0627987165227	slice:5
+Cochon Dingue Saucisse Porc Et Érable	160	16	4	9	2	0	4	660	-		50		0850715000440	saucisse:50
+Cochonnailles Saucisse Bacon Cheddar	261	15.7	4.3	20	0	0.9	7	591	-		115		0202001607251	saucisse:115
 Cochonnailles Saucisse Italienne	252	15.7	4.3	20	0	1.7	7	513	-		115		0260637904663
 Cochonnailles Saucisses Nachos	209	14.8	4.3	14.8	0.3	0.9	5.2	574	-		115		0261341607697
 Cochonnaise Saucisses Fraîches Toulouse	270	14.8	3.5	21.7				548	-		115		0201083005764
 Couche Tard Muffin Anglais Oeuf Saucisse Fromage	202	10.9	21.8	7.6	1.7	0.8	3.4	555	-		119		0999999901279
 DuBreton Chair À Saucisse Mexicain	230	16	2	17	0	1	6	400	-		100		0664158733816
 Ferme Des Bois Noirs Saucisse Au Wapiti Et 2 Fromages	110	17	4	2.5	1	0	1	460	-				0262743713146
-Ferme aux Saveurs des Monts Saucisse de Poultry Pesto	147	21.3	0	6	0	0	1.3	507	-		75		0212008711738
-Fou Du Cochon Saucisson sec aux avelines	600	30	3.3	50	0	0	16.7	1700	-		30		0628843001017
-Furca Saucisses Onion Soup and Louis D'Or Cheese Sausages	262	16.2	2.5	20	1.2	0	7.5	562	-		80		0628519300925
-Goulu Saucisse De Canard Au Gingembre	140	14	9	4.5	3	0	2	750	-		100		0879180000595
-Hereford Vienna Sausage Saucisse Viennoise	77	3.8	0.8	6.2	0	0	1.9	354	-		130		0085512901472
-Kirkland Saucisses Italiennes Douces	238	16.2	3.8	17.5	0	1.9	5.6	538	-		160		0210634314705
-Kirkland Signature Saucisse Italienne Douce Traditionnelle	238	16.2	3.8	17.5	0	1.9	5.6	538	-		160		0210634414276
-Kévy Saucisse Porc Et Bison	160	17.3	4	8	0	0	3.3	387	-		75		0746780001690
-La Jambonniere Saucisse moutarde	240	13.6	8.8	16	4	0	6.4	344	-		125		0261222710294
-Le Gars de la saucisse Saucisses Érable Déjeuner	161	16.1	3.2	8.1	1.6	0	3.2	403	-		62		0628451008378
-Les Charcutiers Pork Shop Miel & Ail Saucisse	238	15	5	17.5	2.5		6.2	538	-		80		0628519310184
+Ferme aux Saveurs des Monts Saucisse de Poultry Pesto	147	21.3	0	6	0	0	1.3	507	-		75		0212008711738	sausage:75
+Fou Du Cochon Saucisson sec aux avelines	600	30	3.3	50	0	0	16.7	1700	-		30		0628843001017	piece:90.9
+Furca Saucisses Onion Soup and Louis D'Or Cheese Sausages	262	16.2	2.5	20	1.2	0	7.5	562	-		80		0628519300925	saucisse:80
+Goulu Saucisse De Canard Au Gingembre	140	14	9	4.5	3	0	2	750	-		100		0879180000595	saucisse:100
+Hereford Vienna Sausage Saucisse Viennoise	77	3.8	0.8	6.2	0	0	1.9	354	-		130		0085512901472	piece:18.6
+Kirkland Saucisses Italiennes Douces	238	16.2	3.8	17.5	0	1.9	5.6	538	-		160		0210634314705	sausage:160
+Kirkland Signature Saucisse Italienne Douce Traditionnelle	238	16.2	3.8	17.5	0	1.9	5.6	538	-		160		0210634414276	saucisse:160
+Kévy Saucisse Porc Et Bison	160	17.3	4	8	0	0	3.3	387	-		75		0746780001690	sausage:37.5
+La Jambonniere Saucisse moutarde	240	13.6	8.8	16	4	0	6.4	344	-		125		0261222710294	saucisse:125
+Le Gars de la saucisse Saucisses Érable Déjeuner	161	16.1	3.2	8.1	1.6	0	3.2	403	-		62		0628451008378	sausage:62
+Les Charcutiers Pork Shop Miel & Ail Saucisse	238	15	5	17.5	2.5		6.2	538	-		80		0628519310184	saucisse:80
 Les Gars De Saucisses Saucisses Curry	160	17.3	1.2	8.6	1.2		3.1	395	-		81		0628451008064
-Les Viandes Bio Charlevoix Saucisson De Poulet	109	12.7	0	6.4	0	0	1.8	600	-		55		0240421005875
+Les Viandes Bio Charlevoix Saucisson De Poulet	109	12.7	0	6.4	0	0	1.8	600	-		55		0240421005875	tranche:11
 Les Viandes Biologiques De Charlevoix Saucisson Sec Champignons Sauvages	367	40	3.3	20	0	3.3	10	2067	-		30		0200516411035
 Les fougères Saucisse fines herbes	152	16.8	5.6	6.4	4	0	2	472	-		125		0825248005132
 Maison Fayard Saucisson Sec Lyonnais Au Roquefort	380	28	0	28	0	0	10	2010	-		100		0628451758105
 Maison Fayard Saucisson Sec chorizo Spanish Style	490	28	1	41	1		15		-		100		0628451758075
-Marketerre Saucisse Poulet Et Canard	173	17.3	1.3	10.7	1.3	0	2.7	800	-		75		0181300088070
-Mikey's Original Saucisse Italienne Plate - Douce	211	17.1	0.6	15.4	0	0	4.6	726	-		175		00582496
+Marketerre Saucisse Poulet Et Canard	173	17.3	1.3	10.7	1.3	0	2.7	800	-		75		0181300088070	sausage:75
+Mikey's Original Saucisse Italienne Plate - Douce	211	17.1	0.6	15.4	0	0	4.6	726	-		175		00582496	sausage:175
 PAC Saucisse Toulouse	240	15	2	19	1	0	7	620	-				0225455203480
 Papille Saucisson Spicy	367	23.3	3.3	30	3.3	0	10	1833	-		30		0684522922110
-Paprika Saucisson Bœuf	400	26.7	3.3	30	0	0	11.7	1833	-		30		0628055389910
+Paprika Saucisson Bœuf	400	26.7	3.3	30	0	0	11.7	1833	-		30		0628055389910	slice:2
 Par Toutatis Saucisses Au Poireau	108	17	3	3	0	0	1	697	-		100		0260604316277
 Pep2go Saucisson Poutine	400	30	3.3	26.7	3.3	0	11.7	2033	-		30		0628114263564
 Piripiri Pep2go Pep2go Saucissons	150	20	0	6.7	0	0	1.7	1033	-		30		0628114263618
-Porc O’ Rye Kamouraska Saucisse De Porc (Whisky, Cheddar & Bacon)	246	16.1	0.8	19.5	0	0	7.6	678	-		118		0628942142536
+Porc O’ Rye Kamouraska Saucisse De Porc (Whisky, Cheddar & Bacon)	246	16.1	0.8	19.5	0	0	7.6	678	-		118		0628942142536	sausage:118
 Première Moison Sauce À La Saucisse Et Champignons	144	6.4	4	12	2.4	0.8	4.8	312	-		125	1	0029145610806
-Ricardo Raviolis À La Saucisse Italienne	297	11.4	32.6	13.7	1.7	2.3	4	257	-		175		0833951001693
-Roma Saucisse Italienne Douce	253	17.3	2.7	18.7	0	0	6.7	920	-		75		0774980002780
-Roma Saucisse Italienne Douce Mild Italian Sausage	253	17.3	2.7	18.7			6.7	920	-		75		0774980002841
-Roma Saucisse Italienne Piquante Hot Italian Sausage	253	17.3	2.7	18.7	0	0	6.7	0	-		75		0774980002773
-Roma Saucisse Vin Blanc Epice Italienne	240	16	2.7	17.3	0	0	6.7	747	-		75		0774980002889
+Ricardo Raviolis À La Saucisse Italienne	297	11.4	32.6	13.7	1.7	2.3	4	257	-		175		0833951001693	cup:116.7
+Roma Saucisse Italienne Douce	253	17.3	2.7	18.7	0	0	6.7	920	-		75		0774980002780	sausage:75
+Roma Saucisse Italienne Douce Mild Italian Sausage	253	17.3	2.7	18.7			6.7	920	-		75		0774980002841	sausage:75
+Roma Saucisse Italienne Piquante Hot Italian Sausage	253	17.3	2.7	18.7	0	0	6.7	0	-		75		0774980002773	sausage:75
+Roma Saucisse Vin Blanc Epice Italienne	240	16	2.7	17.3	0	0	6.7	747	-		75		0774980002889	saucissse:75
 Rosette Saucisson Dry Sausage	300	30	3.3	16.7			6.7	1600	-		30		0684522900040
 Saucisse des Sources Saucisse Bacon Fromage	200	15	7	12			4.5		-		100		0628114267012
 Saucisses Des Sources Saucisse Côté Levée BBQ	200	15	7	12	0	0	4.5	500	-		100		0628114267555
-Saucisses Kirkland Italienne Épicée	219	15.6	1.2	16.9	0	1.2	5.6	619	-		160		0210611717031
-Selection Mini Sausages In Pastry / Saucisses Enrobées De Pâte	290	10.8	25.8	16.1	2.2	1.1	3.2	731	-		93		0059072056712
-Shawbridge Pizza Artisanale - 3 viandes (jambon, saucisse et	231	12.1	26	8.7	1.2	1.2	3.5	410	-		173		0834131001564
-Solmaz Foods Frankfurter Saucisse de Francfort	144	13.3	0	10			4.2	500	-		90		0828481933016
-Stefano Saucisse Italienne	270	17	4	21	2	1	8	650	-		100		0628519300307
-Super C Saucisse Italienne Douce	254	12.7	4.8	20.6	0	1.6	7.9	714	-		63		0077132200235
+Saucisses Kirkland Italienne Épicée	219	15.6	1.2	16.9	0	1.2	5.6	619	-		160		0210611717031	sausage:160
+Selection Mini Sausages In Pastry / Saucisses Enrobées De Pâte	290	10.8	25.8	16.1	2.2	1.1	3.2	731	-		93		0059072056712	mini sausage:18.6
+Shawbridge Pizza Artisanale - 3 viandes (jambon, saucisse et	231	12.1	26	8.7	1.2	1.2	3.5	410	-		173		0834131001564	pizza:346
+Solmaz Foods Frankfurter Saucisse de Francfort	144	13.3	0	10			4.2	500	-		90		0828481933016	sausage:90
+Stefano Saucisse Italienne	270	17	4	21	2	1	8	650	-		100		0628519300307	sausage:100
+Super C Saucisse Italienne Douce	254	12.7	4.8	20.6	0	1.6	7.9	714	-		63		0077132200235	saucisse:63
 Toutatis Saucisse Sanglier Italienne Douce	110	18	1	3	0	0	1	604	-				0262148619777
-Volailles Au Grains D'ores Saucisses De Poulet Vin Et Oignons Verts	165	17.6	3.5	8.2	0				-		85		0200024607463
+Volailles Au Grains D'ores Saucisses De Poulet Vin Et Oignons Verts	165	17.6	3.5	8.2	0				-		85		0200024607463	saucisse:85
 Volailles Aux Grains Sore Saucisse Tomates Basilic	153	17.6	4.7	7.1	0	0	1.8	576	-		85		0200021108635
-Votre Boucher Saucisses merguez d'agneau	240	16	4	16	0	0	8	700	-		50		0628519361025
-duBreton Chair à saucisse Chorizo / Chorizo Sausage Meat	230	16	3	17					-		100		0664158738811
+Votre Boucher Saucisses merguez d'agneau	240	16	4	16	0	0	8	700	-		50		0628519361025	wiener:50
+duBreton Chair à saucisse Chorizo / Chorizo Sausage Meat	230	16	3	17					-		100		0664158738811	piece:100
 Batonnet de saucisson	460	22	4	38	2	0	16	1400	-				0017082009180
 Batonnets de saucisson Bacon	550	45	5	42.5	5	0	15	2150	-				0617281090035
 Boréal et trompettes noires saucisson	300	20	3.3	23.3	0	0	8.3	1367	-				0775225815011

@@ -1,4 +1,4 @@
-Cheetos Crunchy	565	7.1	53	35.3	3.5	3.5	5.3	707	4	110 270 330 621	28		0028400040112
+Cheetos Crunchy	565	7.1	53	35.3	3.5	3.5	5.3	707	4	110 270 330 621	28		0028400040112	package:28.3
 Cheetos Puffs	565	8.1	56.5	36.3	4	4	6	726	4	270 330 621	25		0028400002561
 Cheetos Simply NKD Flamin' Hot	571	1.4	53.6	39.3	1.8	2.9	0	500	4	270 330	28		0028400794688
 Naked Cheetos Cheetos	571	7.1	53.6	39.3	3.6	3.6	5.4	536	4	270 330	28		0028400794701
@@ -6,87 +6,87 @@ Cheetos Puffs Soufflés	560	6	54	36	4		6	860	4	270 330 621			0060410054703
 Simply Cheetos Puffs White Cheddar Flavored	571	7.1	57.1	32.1	3.6	3.6	5.4	1000	4	270 330	28		0028400800358
 Cheetos Flamin' Hot Crunchy Cheese Flavored Snacks	571	3.6	53.6	39.3	0	3.6	5.4	750	4	102 110 129 262 330 621 627	28		0028400589895
 Cheetos Flamin' Hot Puffs	571	3.6	53.6	35.7		12.8	19.1	3954	4	102 110 129 262 330 621 627 631	28		0028400596695
-Cheetos Flamin' Hot Crunchy	571	3.6	53.6	39.3		1.8	5.4	750	4	102 110 129 262 330 621 627 631	28		0028400769228
-Cheetos Flamin' Hot Limon Crunchy Cheese Flavored Snacks	565	3.6	53.6	39.3		3.6	5.4	893	4	102 110 129 262 330 621 627 631	28		0028400040129
-Baked Flamin' Hot Cheetos	464	7.1	71.4	17.9	3.6	3.6	3.6	500	4	102 110 129 262 270 330 621 627 631	28		0028400183918
+Cheetos Flamin' Hot Crunchy	571	3.6	53.6	39.3		1.8	5.4	750	4	102 110 129 262 330 621 627 631	28		0028400769228	piece:1.3
+Cheetos Flamin' Hot Limon Crunchy Cheese Flavored Snacks	565	3.6	53.6	39.3		3.6	5.4	893	4	102 110 129 262 330 621 627 631	28		0028400040129	package:28
+Baked Flamin' Hot Cheetos	464	7.1	71.4	17.9	3.6	3.6	3.6	500	4	102 110 129 262 270 330 621 627 631	28		0028400183918	piece:0.8
 Cheetos Crunchy Cheddar Jalapeño	446	6	54	36	2	2	6	820	4	101 296 330 621 631			0060410054741
 FritoLay Cheetos Puffs	571	7.1	57.1	35.7	3.6	3.6	5.4	714	4	270 621			0028400314046
 Fritos Lay Cheetos	571	7.1	53.6	35.7	3.6	1	5.4	893	4	110 270 330 621	30		0028400081498
 Frito-Lay CHEETOS® FLAMIN' HOT® Snacks	571	7.1	53.6	35.7	0	0	5.4	750	4	102 110 262 330 621	28		0028400589871
-Simply Cheetos Puffs Spicy White Cheddar	536	7.1	57.1	32.1	3.6	3.6	3.6	500	4	270 330	28		0028400799973
+Simply Cheetos Puffs Spicy White Cheddar	536	7.1	57.1	32.1	3.6	3.6	3.6	500	4	270 330	28		0028400799973	piece:0.9
 Cheetos Magic Masala	560	6	56	34					-		50		0060410084007
 Cheetos Biftek ve Soğan Aromalı Mısır Çerezi	509	6.1	67	23	2.7	4.1	2	480	4	330 508 621 631	25		8690624304718
 Frito Cheetos	571	7.1	53.6	35.7	3.6		5.4	893	4	110 270 330 621			0028400329453
 Cheetos Minis	571	7.1	57.1	35.7	7.1	3.6	5.4	714	4	110 270 330 621	28		0028400700085
 Simply Cheetos Puffs White Cheddar	571	7.1	57.1	32.1	3.6	3.6	5.4	1000	4	270 330	28		0028400598880
-Simply Cheetos	571	7.1	53.6	35.7	3.6	3.6	5.4		-		28		0028400790802
-Cheetos Minis Cheddar	560	6	54	34	6	2	5	1160	4	270 330 621	50		0060410068328
-Cheetos Puffs souflé	560	6	52	36	6	2	6	880	4	270 330 621	50		0060410055212
+Simply Cheetos	571	7.1	53.6	35.7	3.6	3.6	5.4		-		28		0028400790802	piece:1.3
+Cheetos Minis Cheddar	560	6	54	34	6	2	5	1160	4	270 330 621	50		0060410068328	morceaux:0.5
+Cheetos Puffs souflé	560	6	52	36	6	2	6	880	4	270 330 621	50		0060410055212	piece:1.9
 Flamin Hot Cheetos	568	4.9	53.1	38.3	2.5	2.5	4.9	741	4	129 160b 262 330 621 627 631	81		0060410074343
-Cheetos BAKED Crunchy Cheese Flavored	423	8.1	72.6	16.1	4	4	2	847	4	110 270 330 621	25		0028400029926
-Cheetos Flamin' Hot Dill Pickle Flavored Puffs	536	7.1	60.7	28.6	3.6	3.6	3.6	500	4	160c 414	28		0028400790536
+Cheetos BAKED Crunchy Cheese Flavored	423	8.1	72.6	16.1	4	4	2	847	4	110 270 330 621	25		0028400029926	package:24.8
+Cheetos Flamin' Hot Dill Pickle Flavored Puffs	536	7.1	60.7	28.6	3.6	3.6	3.6	500	4	160c 414	28		0028400790536	piece:2.2
 Cheetos Flamin' Hot Limon Crunchy	571	3.6	53.6	39.3	0		5.4	714	4	102 110 129 262 330 621 627 631	28		0028400769242
-Cheetos Mac 'n Cheese Cheesy Jalapeño	515	13.6	71.2	18.2	6.1	3	10.6	1106	4	100 102 110 129 133 150c 270 296 322 330 412 414 415 621 627 631	66		0015300014992
-Cheetos Cheese Flavored Snacks	571	0	53.6	39.3	3.6	3.6	5.4	500	4	270 330	28		0028400794305
-Cheetos Flamin Hot Dill Pickle Flavored Crunchy	536	3.6	57.1	35.7	3.6	3.6	5.4	500	4	110 129 621	28		0028400764629
-Cheetos Flamin' Hot Lime Crunchy	571	3.5	52.9	38.8	0	3.5	5.3	705	4	102 110 129 330 621 631	28		0028400040150
+Cheetos Mac 'n Cheese Cheesy Jalapeño	515	13.6	71.2	18.2	6.1	3	10.6	1106	4	100 102 110 129 133 150c 270 296 322 330 412 414 415 621 627 631	66		0015300014992	cup:88
+Cheetos Cheese Flavored Snacks	571	0	53.6	39.3	3.6	3.6	5.4	500	4	270 330	28		0028400794305	piece:1.3
+Cheetos Flamin Hot Dill Pickle Flavored Crunchy	536	3.6	57.1	35.7	3.6	3.6	5.4	500	4	110 129 621	28		0028400764629	piece:1.3
+Cheetos Flamin' Hot Lime Crunchy	571	3.5	52.9	38.8	0	3.5	5.3	705	4	102 110 129 330 621 631	28		0028400040150	package:28.3
 Frito-Lay Simply Cheetos Crunchy	571	7.1	53.6	35.7	3.6	3.6	5.4	750	4	270 330	28		0028400800242
 Envirokidz Cheetah Chomps Berry Blast Cereal	400	7.5	85	3.8	27.5	2.5	0	400	4		40		0058449185048
 Simply Cheetos Crunchy White Cheddar	565	8.1	52.4	36.3	4	4	4	726	4	270	25		0028400228336
-Smartfood Cheetos Flamin' Hot Flavored Popcorn	571	7.1	50	39.3	3.6	7.1	5.4	607	-		28		0028400799508
+Smartfood Cheetos Flamin' Hot Flavored Popcorn	571	7.1	50	39.3	3.6	7.1	5.4	607	-		28		0028400799508	cup:12.4
 Cheetos Chedder Jalapeño	571	7.1	53.6	35.7	0	1	5.4	821	4	102 110 129 133 270 296 330 621	28		0028400329484
 Four Cheesy Cheetos Mac’N Cheese	353	13.2	69.1	3.7	5.9	2.9	1.5	289	-		170		0015300200661
 Cheetos Mac ‘N Cheese box of bones	368	13.2	67.1	5.3	6.6	2.6	2	908	-				0015300200777
 Cheddar Jalapeño Flavour Crunchy Cheetos	560	6	54	36	2	2	6	820	4	296 330 621 627 631	50		0060410062418
 Cheetos Mac n cheese	354	12.2	67.1	4.3	3.7	3.7	1.8	1012	4	102 110 129 133 160b 270 296 330 339 340 412 415 471 554 621 627 631			0015300200609
-Cheetos Packaged noodles	365	14.1	67.1	5.9	7.1	4.7	1.8	847	4	110 270 330 412 621 627 631	85		0015300200548
+Cheetos Packaged noodles	365	14.1	67.1	5.9	7.1	4.7	1.8	847	4	110 270 330 412 621 627 631	85		0015300200548	box:170
 Cheetos puffs flaming hot	270	2	29	16	1		2.5	530	-				0060410055113
-Frito Lay Cheetos Puffs	560	6	52	36	6		6	880	4	110 270 330 621	50		0060410076224
+Frito Lay Cheetos Puffs	560	6	52	36	6		6	880	4	110 270 330 621	50		0060410076224	morceaux:1.9
 Vegan White Cheddar Cheetos	520	4	62	30	2	2	4	540	4	101 330	50		0060410076606
 Cheetos	578	4.4	54.4	37.8	1.1		5	722	-				0060410037287
-Fritolay Cheetos Crunchy Cheddar Jalapeño	560	6	54	36	2	2	5	820	4	102 110 129 133 296 330 621 627 631	50		0060410076170
+Fritolay Cheetos Crunchy Cheddar Jalapeño	560	6	54	36	2	2	5	820	4	102 110 129 133 296 330 621 627 631	50		0060410076170	piece:1.3
 Cheetos Crunchy white cheddar	560	6	54	36	4		5	740	-				0060410047798
-Cheetos Cheesy Ketchup Mac'n Cheese	353	11.8	68.2	4.1	5.9	3.5	1.8	918	-		85		0015300200876
-Cheetos Corn Twists	536	4	52	40	2	2	5	860	-		50		0060410085837
+Cheetos Cheesy Ketchup Mac'n Cheese	353	11.8	68.2	4.1	5.9	3.5	1.8	918	-		85		0015300200876	boite:170
+Cheetos Corn Twists	536	4	52	40	2	2	5	860	-		50		0060410085837	cup:12.5
 Smartfood Cheetos Cheddar Popcorn	607	7.1	46.4	39.3	10.7	3.6	7.1	714	4	110 270 330 621	28		0028400763790
-Cheetos Cheddar Jalapeño Crunchy Flamin' Hot	565	7.1	53	35.3	3.5	3.5	5.3	707	4	102 133 296 330 621	28		0028400065528
+Cheetos Cheddar Jalapeño Crunchy Flamin' Hot	565	7.1	53	35.3	3.5	3.5	5.3	707	4	102 133 296 330 621	28		0028400065528	package:28.3
 Cheetos balls	569	3	43.9	41	3.3	4	4	728	4	102 129 133 160b 160c 211 270 296 297 321 322 331 414 421 452 524 621 627	30		7500478015047
 Cheetoz Breakfast Cereal	440	6.3	74.3	13	35	3	5.7	1	4		30		6261847503602
-Cheetos Minis Cheese and Bacon Flavoured Snacks	540	5.8	55	32.5	5	1.2	19.6	612	4	160c 270 621	24		9310015259432
+Cheetos Minis Cheese and Bacon Flavoured Snacks	540	5.8	55	32.5	5	1.2	19.6	612	4	160c 270 621	24		9310015259432	piece:0.4
 Fritolay Cheetos crunchy xxtra flamin hot	571	3.6	53.6	39.3			5.4	750	3		28		0028400329491
 Cheetos Cheese flavored puffs snacks	565	6	54.4	34.3	4		5	948	4	110 270 621			0028400242929
 Cheetos mac’n cheese	377	12.1	65.2	7.6	9.1	3	2.3	1045	-				0015300200456
 Sabritas Cheetos	568	6.4	54.5	36	2.8		5.9	561	-		44		7500478024803
 Cheetos 377004 Ketchup flavoured	492	6.3	62	24	5.1	1.8	2.1	640	4	160c 330 621 627 631	100		5900259353276
-Cheetos BAKED Flamin' Hot Limon	130	2	20	5	7.1	7.1	7.1	1393	4	160c 330	28		0028400769310
+Cheetos BAKED Flamin' Hot Limon	130	2	20	5	7.1	7.1	7.1	1393	4	160c 330	28		0028400769310	piece:0.8
 Cheetos Baked	444	8.1	72.6	16.1	0	4	2	565	4	160c 330			0028400528887
 Cheetos Flamin' Hot Minis	571	3.6	53.6	35.7	3.6	3.6	5.4	857	4	262 330 621 627 631	28		0028400700108
-Cheetos Flamin’ Hot Pretzels	464	7.1	67.9	17.9	0	0	3.6	1290	4	110 129 262 330 503 621 631	28		0028400709798
-Cheetos Simply NKD Puffs	571	5.6	52.3	38.1	4.2	2.8	6.4	523	4	270 330	71		0028400794343
+Cheetos Flamin’ Hot Pretzels	464	7.1	67.9	17.9	0	0	3.6	1290	4	110 129 262 330 503 621 631	28		0028400709798	pretzel:2.8
+Cheetos Simply NKD Puffs	571	5.6	52.3	38.1	4.2	2.8	6.4	523	4	270 330	71		0028400794343	piece:2.1
 Cheetos Simply white cheddar cheese flavored snacks puffs	571	7.1	57.1	32.1	3.6	3.6	5.4	1000	4	270 330	28		0028400252034
-Cheetos the Flavor of Fear	571	3.6	57.1	35.7	10.7	3.6	5.4	536	4	160c 330 414 500	28		0028400807111
+Cheetos the Flavor of Fear	571	3.6	57.1	35.7	10.7	3.6	5.4	536	4	160c 330 414 500	28		0028400807111	piece:2.2
 Simply Cheetos Puffs	571	7.1	57.1	32.1	3.6	3.6	5.4	1000	4	270 330	28		0028400739245
-Cheetos Cheese Pizza Puffs	517	5.8	61	27	1.3	0	3.5	360	4	129 621 627 631	71		0028400767194
+Cheetos Cheese Pizza Puffs	517	5.8	61	27	1.3	0	3.5	360	4	129 621 627 631	71		0028400767194	package:70.8
 Cheetos Snowflakes	571	7.1	53.6	35.7	3.6	3.6	5.4	964	4	260 270 330 621	28		0028400708692
 Frito Lay Cheetos popcorn	160	3	13	11	2	2	2	104	4	110 270 330 621	28		0028400322546
 Cheetos Puffs Cheese Pizza Flavored	536	7.1	57.1	35.7	3.6	1.8	5.4	536	4	621 627 631	28		0028400759083
 cheetos Cheddar Jalapeño	557	6.3	54.3	34.3	1	1.3	15.7	677	-		30		1200108000325
 Cheetos Chips	56	0.8	5.7	3.6	0.4	0.4	0.6	37	4	110 270 330 621	248		02842561
 Bolzaza Cheetos flamin hot	553	0	56.8	33.3	0	1.1	5.5	542	4	102 129 150d 270 296 297 322 330 340 471 476 500 552 621 627 631	30		7500478044283
-Cheetos Bag of bones	571	3.6	57.1	35.7	14.3	3.6	5.4	429			28		0028400684255
+Cheetos Bag of bones	571	3.6	57.1	35.7	14.3	3.6	5.4	429			28		0028400684255	piece:0.9
 Cheetos Fantastix flamin hot flavored potato and corn snacks	464	7.1	71.4	17.9	3.6	7.1	3.6	714	4	110 129 160a 270 330 621 627 631			0028400075060
-Cheetos Flavor Swap Lay's Sweet Southern Heat Barbecue	571	3.6	57.1	35.7	7.1	3.6	5.4	643			28		0028400787536
+Cheetos Flavor Swap Lay's Sweet Southern Heat Barbecue	571	3.6	57.1	35.7	7.1	3.6	5.4	643			28		0028400787536	piece:1.3
 Cheetos Mac 'N Cheese Flamin' Hot Flavor	350	10	68.3	5.8	3.3	3.3	3.2	1030	4	102 110 129 330 621 627 631	100		0015300014978
 Cheetos Popcorn flaming hot	571	7.1	50	39.3	3.2	7.1	5.4	1000	4	102 110 129 262 330 621 627 631	28		0028400305785
 Cheetos White cheddar cheeto puffs	571	7.1	57.1	32.1	3.6		5.4	1000	4	270 330			0028400331203
 Cheetos mac’n cheese Bold and cheesy Flavor	379	12.1	65.2	7.6	9.1		2.3	1045	4	101 160b 270 330 412 621 627 631			0015300014954
 Fritolay Flaming Hot Limon Cheetos	571	3.6	53.6	39.3		3.6	5.4	3320	4	102 110 129 262 330 621 627 631	28		0028400329507
-Baked Hot Cheetos	464	7.1	71.4	17.9		3.6	1.8	786	-		28		0028400331814
+Baked Hot Cheetos	464	7.1	71.4	17.9		3.6	1.8	786	-		28		0028400331814	piece:0.8
 Cheet It Cheez It (R) 95g	457	6.7	70	16.7	16.7	0	13.3	880	-				4800523223971
-Cheetos XXTRA Flamin' Hot Crunchy	450	5	44	29	2	2	4	600			28		0028400769204
+Cheetos XXTRA Flamin' Hot Crunchy	450	5	44	29	2	2	4	600			28		0028400769204	piece:1.3
 Cheeto Puffs	160	2	16	10	1	1	1.5		4	110 270 330 621	28		0028400742443
 Cheetos Crunchy Cheese Flavored Snacks 3.75 Ounce Plastic Bag	536	7.1	46.4	35.7	3.6	3.6	5.4	893	4	110 270 330 621	28		0028400028165
-Cheetos Tangy Ketchup	560	4	54	36	8	2	5	520	4	101 129 260 262 296 330 627 631	50		0060410073926
+Cheetos Tangy Ketchup	560	4	54	36	8	2	5	520	4	101 129 260 262 296 330 627 631	50		0060410073926	morceaux:1.2
 Cheetos Colmillos	532	5.6	53.8	32.7	1.4	4.1	2.7	667	4	102 160b 260 262 319 330 422 452	100		7500478044207
 Cheetos Stacy’s	464	10.7	64.3	17.9	3.6	3.6	0	1000	-				02849232
 Carolina reaper hot cheetos	571	3.6	57.1	35.7	3.6	3.6	5.4	750	-				0028400698542
@@ -100,10 +100,10 @@ Lotte Korean Cheetos	567	6.7	63.3	33.3	3.3	0	16.7	383	-				8801062383436
 Simply Cheetos Puffs White Cheddar flavored snacks	564	8.1	56.4	32.2	4	4	4	967	4	270 330			0028400629607
 Xxtra flamin hot cheetos	571	7.1	53.6	35.7	0	3.6	5.4	750	-				84003294
 Cheetos Crunchy Buffalo	536	7.1	57.1	35.7			5.4		-		28		0028400732345
-Cheetos Snowy Cheese Balls White Cheddar	571	7.1	53.6	35.7	3.6	3.6	5.4	714	-		28		0028400760386
-Hot Chettos Salsa quesi hot Cheetos	571	7.1	53.6	35.7	3.6	3.6	5.4	714	-		28		0028400745062
+Cheetos Snowy Cheese Balls White Cheddar	571	7.1	53.6	35.7	3.6	3.6	5.4	714	-		28		0028400760386	piece:0.7
+Hot Chettos Salsa quesi hot Cheetos	571	7.1	53.6	35.7	3.6	3.6	5.4	714	-		28		0028400745062	piece:1.3
 Cheetos Fantastix! Ranch Flavored	471	7.8	70.6	17.6	3.9	3.9	2	451	-		26		0028400749749
-Cheetos Flaming Hot Limón Crunchy	571	3.6	53.6	39.3	0	3.6	5.4	714	-		28		0084000590020
+Cheetos Flaming Hot Limón Crunchy	571	3.6	53.6	39.3	0	3.6	5.4	714	-		28		0084000590020	piece:1.3
 Cheetos Torciditos	567	6.3	54.7	36	2.7	1.7	6	560	-		30		0028400040174
 Flamin' Hot Cajun Cheddar - Cheetos	536	7.1	57.1	35.7	3.6	3.6	5.4		-		28		0028400745857
 Flaming Hot Cheetos - Cheetos	571	3.6	53.6	39.3			5.4		-		28		0028400000017
@@ -112,11 +112,11 @@ Cheetos Flaming hot 1.25pm	534	5.5	60	30	4	1	2.7	773	4	160c 262 296 621 635	100	
 Cheetos Sweet & Spicy Flavour Corn Puffs	534	5.5	60	30	4	1.1	2.5	747	4	150d 160c 262 296 621 635	120		5000328035765
 Cheetos Puffs Flamin' Hot Snacks	533	5.5	60	30	4	1.1	2.5	772	4	160c 621 635			5000328513409
 Cheetos crunchy cheese	162	1.6	17	9.6	1	0.3	1.3		4	621 627 631	30		5000328019222
-Cheetos Chewton puff 6 pack	531	5.4	60	30	3.8	0.8	2.3	769	4	150d 160c 262 296 621 635	13		5000328312736
+Cheetos Chewton puff 6 pack	531	5.4	60	30	3.8	0.8	2.3	769	4	150d 160c 262 296 621 635	13		5000328312736	pack:13
 Cheetos Puffs Cheese Flavoured Snacks	549	5.6	53.3	34.7	2.7	1.2	2.8	1040	4	110 150c 270 330 621 635			9310015248795
 Cheetos Puffs Sweet And Spicy	531	5.4	60	27.7	3.8	0.8	2.3	0			13		5000328027098
 Cheetos twisted	523	6	60	28.3	4	1.3	2	747	4	150d 160c 262 296 621 635	30		5000328080079
-Cheetos Cheese & Bacon Balls	540	5.9	54.7	32.4	4.7	1.2	19.4	612	4	100 160c 270 621	17		9310015257704
+Cheetos Cheese & Bacon Balls	540	5.9	54.7	32.4	4.7	1.2	19.4	612	4	100 160c 270 621	17		9310015257704	packet:17
 Crunchy Jalapeño Cheetos	574	5.6	53.7	37	1.9		5.6	815	4	101 270 296 330 621 627 631			0060410018767
 Pink Cheetah Wafers	526	1.3	58	31	30	3.8	18	47	4	322 412	100		5060844220328
 Cheetos Popcorn Cheddar	575	7.5	47.5	40	7.5	5	6.2	825	-				0060410061015
@@ -128,9 +128,9 @@ Cheetos Pattes pizza	560	6	54	36	6	2	6	680	4	110 129 160c 270 327 330 621 627 63
 Cheetos Puff white cheddar	560	6	54	36	4		6	920	4	101 260 270 330			0060410054802
 Pepsico Cheetos	527	5.3	62	29.3	1.3	2	4.7	267	4	160a	15		7702189057877
 Cheetos cruchy croquant	543	4.9	56.8	33.3	6.2	2.5	4.3	519	-		81		0060410073889
-Cheetos Mac 'N Cheese Cheesy Bacon Flavour	341	11.8	70.6	1.8	3.5	3.5	0.6	741	-		85		0015300201194
+Cheetos Mac 'N Cheese Cheesy Bacon Flavour	341	11.8	70.6	1.8	3.5	3.5	0.6	741	-		85		0015300201194	box:170
 Cheetos Mac ‘n Cheese 4 Cheesy (as Packaged)	353	12.9	68.2	3.5	5.9	3.5	2.1	844	-		85		0015300200999
-Cheetos Mexican Street Corn	540	6	54	34	2	2	5	738	-		50		0060410082348
+Cheetos Mexican Street Corn	540	6	54	34	2	2	5	738	-		50		0060410082348	piece:1.3
 Cheetos Munchies	500	0	64	24	4		3	980	-				0060410901786
 Cheetos Pizza Paws	574	5.6	53.7	37	5.6	1.9	5.6	685	-				0060410064948
 Cheetos Puffs White Cheddar with Real Cheese	540	8	56	34	4	2	5	980	-				0060410065877
@@ -138,12 +138,12 @@ Cheetos cheddar Jalapeño croquant	560	6	54	36	2		6	1040	-				0060410053430
 Cheetos leaves ketchup	556	3.7	55.6	37	5.6		5.6	741	-				0060410051016
 White cheddar cheetos	571	7.1	57.1	32.1	7.1	0	3.6	1000	-				0060410065389
 Cheetos Fiery Jalapeños & Cheese	500	6.7	63	25	3.1	1.7	2.1	590	-		30		5000328035789
-Cheetos Puffs cheesy BACON fromage	560	6	54	36	4	2	6	520	-		50		0060410085455
-Cheetos Crunchy Flamin' Hot Dill Pickle	540	6	56	34	2	2		500	-		50		0060410086636
-Cheetos Crunchy Ketchup	560	4	54	36	8	2		520	-		50		0060410074909
-Cheetos Paws (Chips) - Sour Cream & Onions	560	6	56	34	6	2	5	520	-		50		0060410076484
-Cheetos Puffs cheesy BACON flavour	560	6	54	36	4	2	6	520	-		50		0060410085363
+Cheetos Puffs cheesy BACON fromage	560	6	54	36	4	2	6	520	-		50		0060410085455	morceaux:1.9
+Cheetos Crunchy Flamin' Hot Dill Pickle	540	6	56	34	2	2		500	-		50		0060410086636	piece:1.4
+Cheetos Crunchy Ketchup	560	4	54	36	8	2		520	-		50		0060410074909	piece:1.2
+Cheetos Paws (Chips) - Sour Cream & Onions	560	6	56	34	6	2	5	520	-		50		0060410076484	piece:1
+Cheetos Puffs cheesy BACON flavour	560	6	54	36	4	2	6	520	-		50		0060410085363	piece:1.9
 Flamin’ Hot Dill Pickle Cheetos	547	5.3	54.7	34.7	1.3	2.7	4.7	493	-		75		0060410086728
-Frito Lay Cheetos Crunchy	560	6	54	36	4	2	5	720	-		50		0060410080634
+Frito Lay Cheetos Crunchy	560	6	54	36	4	2	5	720	-		50		0060410080634	piece:1.4
 Cheetah	42	0	10.1	0	8.5	0	0	110	-				0055401082735
 Jalapeno cheetos	560	6	54	36	2	2	6	820	-				0057800831822

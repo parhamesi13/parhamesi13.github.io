@@ -1,9 +1,9 @@
 Mondelez International Petit écolier Chocolat au lait	498	6.2	65	23	39	2.8	14	256	4	322 330 450 476 500 503	25		7622210421968
-Mondelez Triscuit	429	10.7	71.4	12.5	0	10.7	1.1	607	3	321 392	28		0066721007421
+Mondelez Triscuit	429	10.7	71.4	12.5	0	10.7	1.1	607	3	321 392	28		0066721007421	snack cracker:4.7
 Mondelēz Tuc Original	482	8.3	67	19	7.1	2.4	9	669	4	223 500 503	30		5410041001204
 Mondelez Schweiz Philadelphia Original	226	5.4	4.3	21	4.3	0.2	14	295	4	330	30		7622300441937
-Mondelez International Premium Plus	400	10	75	10	0	5	2.5	800		1100 1101 500	20		0066721029324
-Mondelez Sour Patch Kids	367	0	90	0	80			83	4	102 110 129 133 330 334	30		0070462098358
+Mondelez International Premium Plus	400	10	75	10	0	5	2.5	800		1100 1101 500	20		0066721029324	cracker:4
+Mondelez Sour Patch Kids	367	0	90	0	80			83	4	102 110 129 133 330 334	30		0070462098358	piece:2.5
 Mondelez Schweiz Choco PAUSE	505	5.7	65	24	35	2.7	12	236	4	322 500 503	20		7622210100917
 Mondelēz International Philadelphia	226	5.4	4.3	21	4.3	0.2	14	300	3	330	100		7622210590473
 Mondelez International Triscuit	429	10.7	71.4	14.3	0	10.7	1.1	571	4		28		0066721007445
@@ -14,17 +14,17 @@ Mondelez norge as Ritz Breaks Original 6x38g	456	8.2	63.3	18.4	8.9	3.5	8.5	472	4
 Mondelez Canada Sour patch kids berries	375	0	90	0	77.5	0	0	8			40		0057700017258
 Mondelez Toppables Crackers	474	5.3	68.4	18.4	10.5	0	1.6	842	4	1100 1101			0066721027573
 Mondelez Norge As Philadelphia Naturell 500g	226	5.4	4.3	21	4.3	0.2	14	300	4	330 412			7622400005947
-Monda Foods Organic Chia Seeds	500	16.7	43.3	30	0	33.3	3.3	17	1		30		0198168488171
+Monda Foods Organic Chia Seeds	500	16.7	43.3	30	0	33.3	3.3	17	1		30		0198168488171	tbsp:10
 Mondelez Polska Lubisie	393	5	60	16	29	1.3	3	228	4	422 450 472b 475	30		5906747318451
-Mondelez Treat size bars	486	5.7	71.4	20	57.1	2.9	7.1	286	4	322 442 476 500 503	35		0061200019285
+Mondelez Treat size bars	486	5.7	71.4	20	57.1	2.9	7.1	286	4	322 442 476 500 503	35		0061200019285	tablette:11.7
 Mondelez Schweiz Queso / Queijo	154	5.9	4.4	12	4	0.3	8.1	433	4	202 407 410	30		7622210103505
-Mondelez Schweiz Milka Choco Mini Stars	509	7.1	63	25	35	2	11	244	4	330 476 500 503	38		7622300441715
+Mondelez Schweiz Milka Choco Mini Stars	509	7.1	63	25	35	2	11	244	4	330 476 500 503	38		7622300441715	cookie:6.2
 Merveilles du monde Noisettes et amandes pâte a tartiner cacao	558	6.6	52	35	51	3.3	5.5	40	4	322			3770024649291
-Mondelez Dairy milk little bar	550	8.8	49	36	48	1.7	17	20	4	442 476	15		7622210400604
+Mondelez Dairy milk little bar	550	8.8	49	36	48	1.7	17	20	4	442 476	15		7622210400604	:5
 Mondelez Soft sponge cake with chocolate filling	396	5.2	60	16	30		2.9	244					7622201416140
 Mondelez Philadelphia Doppelrahmstufe, 4er-packung	225	5.4	4.3	21	4.3	0.2	14	300					7622210147455
-Mondelez OREO Reese's	483	6.9	69	20.7	37.9	3.5	5.2	431	4	319 322 330 341 500	29		0044000082499
-Mondelez Smoked Gouda	429	10.7	71.4	14.3	0	10.7	0	536	4		28		0044000051358
+Mondelez OREO Reese's	483	6.9	69	20.7	37.9	3.5	5.2	431	4	319 322 330 341 500	29		0044000082499	cookie:14.5
+Mondelez Smoked Gouda	429	10.7	71.4	14.3	0	10.7	0	536	4		28		0044000051358	cracker:4.7
 Mondelēz Philadelphia Light	147	7.3	5	10	5	0.3	7	917	3	330	30		7622300719302
 Tables du Monde 8 Tortillas de Blé	331	9.3	54	8	1.3	3	0.9	520	4	202 282 296 412 422 450 466 471 500	80		3564700299142
 Mondelez International Formaggio fresco e cremoso	267	4	2.7	26.3	2.7	0.3	17.7	307	4	401 407 412	30		8001590640258
@@ -37,11 +37,11 @@ Mondelez Organic Original - Crackers	429	10.7	71.4	12.5	0		0	571	3				0044000047
 Taureau aile doypack basmasti epices du monde 220g	132	2.6	25	2.3	0	0.6	0.2	160	4	322	220		3760341070670
 Tipiak Couscous parfumé au épices du monde	174	5.6	33	1.4	1.9	2.3	0.2		-		40		11084901
 Merveilles du monde Pâte à tartiner cacao	558	6.6	52	35	51	2.7	5.5	40	4	322	10		3770024649307
-Mondelez Schweiz Oreo Original	472	5.6	67	19	35	2.9	5.4	299	4		22		7622300281182
+Mondelez Schweiz Oreo Original	472	5.6	67	19	35	2.9	5.4	299	4		22		7622300281182	cookie:22
 Mondariz Agua Mineral Natural	0	0	0	0	0	0	0	48	1			1	8412042502312
 Mondelez Schweiz Philadelphia Light	154	5.9	4.1	12	4	0.4	8.1	460	4	202 407 410	40		7622210103338
 Mondelez Europe Mikado Chocolat zwarte chocolade	468	7.1	66	18	32	5	18	307	4	476 503	75		3017760002707
-Mondelez Dairylea Lunchers Ham 'n' Cheese	290	16	26	13	2.4	1.4	6	472	4	200 223 250 262 301 322 326 330 331 500 503	65		7622202261602
+Mondelez Dairylea Lunchers Ham 'n' Cheese	290	16	26	13	2.4	1.4	6	472	4	200 223 250 262 301 322 326 330 331 500 503	65		7622202261602	tub:65
 Mondelez España Services S.l.u Dinosaurus	480	6	72	18	20	3	2	440	4	304 306 500 503	10		8410180225087
 Mondelez International tko Original Breakfast Chocolate	439	7.9	66	14	27	6.8	3.6	248	4	450 472e 492 500 503	11		7622210899316
 Mondelez Mini Oreo	472	5.6	67	19	35	2.9	5.4	299			25		5000396020687
@@ -49,11 +49,11 @@ Monde Nissin Wafer Choco	500	8.3	66.7	25	33.3	0	8.3	200	4	322 500	12		4807770120
 Mondelez Feuilleté doré Collection LU	457	8.7	69	16	12	3.5	8.7	420	4	322 500 503	8		3017760268196
 Tables du Monde Houmous	332	6.2	15	26	0.5		3.2	344	3	202 270 330			3564706647077
 Merveilles du Monde Tablette Lait noisettes et amandes pilées	565	8.5	47	37	46	3	18	64	4	322			3770024649062
-Mondelez International Sour patch	367	0	90	0	80			83	4	102 110 129 133 330 334	30		0070462008234
-Mondelez Oreos	471	2.9	73.5	20.6	41.2	2.9	5.9	382	4	322 341 500	34		0044000053710
+Mondelez International Sour patch	367	0	90	0	80			83	4	102 110 129 133 330 334	30		0070462008234	piece:2.5
+Mondelez Oreos	471	2.9	73.5	20.6	41.2	2.9	5.9	382	4	322 341 500	34		0044000053710	cookie:11.3
 Mondelez Mini chocolate chip cookies go-pak imp	500	3.3	66.7	23.3	26.7	3.3	5	283	4	150a 322 500	30		0044000032111
 Mondelez Honey Maid - Cinnamon	419	6.5	77.4	11.3	25.8	3.2	0	516	4	322 341 500	31		04445706
-Mondelēz Lacta Mini	525	8.5	60	28	60		16.5		-		20		7622201810092
+Mondelēz Lacta Mini	525	8.5	60	28	60		16.5		-		20		7622201810092	chocolate:10
 Mondoux P'tite réglisses classiques	375	2.5	85	1.2	70	0	0	125	4	133 270 296 325 330 331 422 428	40		0771665719278
 Mondelez Oreo	517	3.4	72.4	24.1	44.8	0	6.9	259	4	322 500 503	29		0066721008183
 le monde est SCONE Scones au beurre	350	8	48	14	7		8	520					0628250632156
@@ -64,65 +64,65 @@ Mondelez Sour Patch Kids Fun Mic	359	0	89.7	0	76.9	0	0	90	4	102 110 129 133 171 
 Mondelez Oreo sans gluten	471	2.9	73.5	20.6	41.2	1.2	5.9	382	4	322 415 500			0066721026422
 Fantino & Mondello Vino Rosso Salametti	350	28	4	25	4	1	8	1800	-		100		0629002072268
 Mondelez Biscuits	433	6.7	73.3	13.3	23.3	6.7	1.3	300	4	322 500 949			0066721008435
-Faction & Mondello Pink Pepper Dry Salami Pepe Rosa	400	26.7	3.3	30	3.3	0	10	1467	-		30		0629002072305
+Faction & Mondello Pink Pepper Dry Salami Pepe Rosa	400	26.7	3.3	30	3.3	0	10	1467	-		30		0629002072305	tranche:2.5
 Milanaise Orge mondé bio	356	13.3	73.3	2.2	0		0.4		-				0627062300659
-Mondelez Sour Patch Kids Ice Pop Mix	375	0	90	0	77.5	0	0	75	4	129 133 330 334	40		0057700018606
+Mondelez Sour Patch Kids Ice Pop Mix	375	0	90	0	77.5	0	0	75	4	129 133 330 334	40		0057700018606	piece:2.5
 Mondelēz Oreo Original - 4 pcs	496	3.8	72.5	19.1	38.2	3.8	9.5	515	-		26		7622201430184
-Fantino & Mondello Genoa Salami de Gênes	403	22.4	22.4	26.9	1.5	1.5	11.9	1194	-		67		0629002195196
-Le Monde Est Scone Scones	314	7	44	13	9	2	7	421	-		100		0628250632040
+Fantino & Mondello Genoa Salami de Gênes	403	22.4	22.4	26.9	1.5	1.5	11.9	1194	-		67		0629002195196	container:67
+Le Monde Est Scone Scones	314	7	44	13	9	2	7	421	-		100		0628250632040	scone:100
 Fantino & Mondello Dry Sausage Chorizo	400	26.7	6.7	30	0	0	10	1500	-		30		0629002072374
-Mondelez Oreo Sandwich Cookies Matcha and Fig Flavoured Biscuits	474	5.3	65.8	21.1	5.3	5.3	0	355	-		38		6901668934840
+Mondelez Oreo Sandwich Cookies Matcha and Fig Flavoured Biscuits	474	5.3	65.8	21.1	5.3	5.3	0	355	-		38		6901668934840	biscuit:9.5
 Orge mondé	378	13.3	73.3	2.2	0		0		-				0058504312068
 Monde Fluffy Wheat Bread	268	9.1	47	4.5	9.1	4.5	1.5	386	4	282 297 471 472e 481	66		4807770123115
 Mondo Italiano Mascarpone	384	3	3	40	3		28	40					42436188
 Mondelez International Toblerone	545	6.1	60.6	30.3	60.6	3	18.2	61	4	322	33		0070221007829
 Mondelez Kids assorted soft & chewy candy	367	0	90	0	80			133	4	102 110 129 334	30		0070462005837
-Mondelez Sour Patch Kids Big Kid	357	0	89.3	0	78.6			71	4	102 110 129 133 330 334	28		0070462005875
-Monde M.Y. San Sky Flakes, Crackers	480	8	64	20	0	8	16	680	4	500	25		0750515018105
-Mondelez Crackers 'n cheese dip	370	7.4	40.7	22.2	7.4	0	5.6	1222	4	150c 160e 200 270 322 339 341 401 500	27		0044000038113
+Mondelez Sour Patch Kids Big Kid	357	0	89.3	0	78.6			71	4	102 110 129 133 330 334	28		0070462005875	piece:5.6
+Monde M.Y. San Sky Flakes, Crackers	480	8	64	20	0	8	16	680	4	500	25		0750515018105	cracker:8.3
+Mondelez Crackers 'n cheese dip	370	7.4	40.7	22.2	7.4	0	5.6	1222	4	150c 160e 200 270 322 339 341 401 500	27		0044000038113	pack:27
 Mondelez Four Cheese & Herb	429	10.7	71.4	14.3	0	10.7	0	411	4		28		0044000055493
-Mondelez Global Belvita Energy Snack Bites Blueberry & Sunflower Seed	375	6.2	65.6	14.1	25	9.4	0	312	4	322 415 422 500	32		0044000079673
-Mondelez International Wheat Thins Original Star Wars	452	6.5	71	16.1	16.1	9.7	0	645		341 500	31		0044000084042
+Mondelez Global Belvita Energy Snack Bites Blueberry & Sunflower Seed	375	6.2	65.6	14.1	25	9.4	0	312	4	322 415 422 500	32		0044000079673	pack:32
+Mondelez International Wheat Thins Original Star Wars	452	6.5	71	16.1	16.1	9.7	0	645		341 500	31		0044000084042	piece:1.9
 Mondelez Dairylea Dunkers	240	9.6	26	10	6.8		6	560	4	270 330 452 471	41		7622201143671
-Mondelez Norge As Oreo Choc'a Brownie Flavor	469	6.1	66	19	34	3.7	5.4	299	4	322 502 949	22		7622210693303
+Mondelez Norge As Oreo Choc'a Brownie Flavor	469	6.1	66	19	34	3.7	5.4	299	4	322 502 949	22		7622210693303	biscuit:11
 Mondelez Biscuits Remix Raspberry and Vanilla Flavour	491	4.4	67	22	40	2.3	7.3	240	4	322 330 503 524	28		7622201500702
 Mondelez Belvita breakfast biscuits-breakfast cocoa with choco chip	440	7.8	66	15	28	7.1	3.8	204	4	322 450 472e 492 500 503	100		7622210189820
 Mondelez Terry's chocolate orange chocolate ball	520	5.8	59.5	28	58.5	2.4	17	152	4	322 476	100		7622210497031
 Mondelez Barny Bear Chocolate	389	6.1	58	15	30	1.3	2.3	248	4	322 422 450 475	30		7622210126696
 Mondelez Lu Le Petit Citron	447	4.9	53	25	26	0.8	5.9	232	4	422 450 471 500			7622201500061
 Mondelez Philadelphia Sweet Chili Mousse Dip	178	2.6	13	13	10	0.5	8.5	332	4	202 412 428 941	30		7622201414931
-Mondelez Barny biscuits-sponge chocolate filling	388	6	60	15.2	29.6	1.6	2.4	236	4	322 422 450 475 500	25		7622210126726
+Mondelez Barny biscuits-sponge chocolate filling	388	6	60	15.2	29.6	1.6	2.4	236	4	322 422 450 475 500	25		7622210126726	cake:25
 Mondelez Delicje Cookies Strawberry	110	1	21	2	15	0	1	100	4	296 322 330 422 440 471 476	29		0044000011802
-Mondelez Swedish Fish - Blue Raspberry Lemonade	367	0	90	0	76.7	0	0	50	4	133 330 903 905 905a	30		0070462011333
-Mondelez Sour Patch Kids Jelly Beans	367	0	90	0	76.7			83	4	102 129 133 330 331 901 903 904	30		0070462012132
+Mondelez Swedish Fish - Blue Raspberry Lemonade	367	0	90	0	76.7	0	0	50	4	133 330 903 905 905a	30		0070462011333	piece:6
+Mondelez Sour Patch Kids Jelly Beans	367	0	90	0	76.7			83	4	102 129 133 330 331 901 903 904	30		0070462012132	piece:1.2
 Mondelez Sout patch kids peg bag	367	0	90	0	80		0	83	4	102 110 129 133 330 334	30		0070462098617
 Mondelez Trebor extra strong mints peppermint	395	0.3	98	0	94.5		0		4	100 415 428	100		50833917
 Cafe Du Monde Beignet Mix French Doughnuts	375	12.5	75	0	6.2	0	0	1062	4	500	16		0044064503596
 Mondelez Marabou Milchschokolade mit Haselnüssen	565	6.5	50	37	49	3.3	17	112	4	322	100		7310511800307
 Mondelez norge Melkerull 74g Freia	550	8.1	54.7	32.7	54	2.2	20.2	80	4		2		7040110648207
 Mondelez Choco Delight	512	6.5	64.7	24.7	44.1	1.8	14.7	191	-		34		7622202241017
-Mondelez Chocolate fudge peanut butter cookies	486	5.4	67.6	24.3	37.8	2.7	13.5	284	4	322 341 500	37		0044000058456
-Mondelez Mallomars	462	3.8	65.4	19.2	42.3	3.8	9.6	154	4	322 341 428 500	26		0044000074692
-Mondelez Original Sour Patch Kids	356	0	87.8	0	75.6			78	4	129 330 334	90		0070462432237
+Mondelez Chocolate fudge peanut butter cookies	486	5.4	67.6	24.3	37.8	2.7	13.5	284	4	322 341 500	37		0044000058456	cookie:18.5
+Mondelez Mallomars	462	3.8	65.4	19.2	42.3	3.8	9.6	154	4	322 341 428 500	26		0044000074692	cookie:13
+Mondelez Original Sour Patch Kids	356	0	87.8	0	75.6			78	4	129 330 334	90		0070462432237	box:90
 Mondelez Sour Patch Kids Grape	375	0	90.6	0	78.1	0	0	47	4	129 133 330			0070462009033
 MONDO Italiano Mozzarella	247	18	1	19	1		12	197		330	125		4316268737982
 Mondelez Chocolate sandwich cookies - halloween edition	483	3.4	72.4	24.1	44.8	0	6.9	310	4	102 110 322 341 500	29		0044000053895
 Mondelez Nabisco ritz crackers snowflake 1x13.700 oz	500	6.2	62.5	28.1	6.2	0	6.2	656	4	322 341 500	16		0044000031237
-Mondelez Chocolate sandwich cookies	500	2.8	69.4	25	50	2.8	8.3	250	4	322 341 500	36		0044000033231
+Mondelez Chocolate sandwich cookies	500	2.8	69.4	25	50	2.8	8.3	250	4	322 341 500	36		0044000033231	cookie:18
 Mondelez Maynards bassetts wine gums candy	329	4.8	76	0.2	57		0.2	12	4	100 153 160c 161b 163 260 296 428 903	100		7622210626271
 Mondelez Cinnamon brown sugar	460	8	70	16	20		1	440	4	322 450 472e 500			0044000063245
 Mondelez Sour patch kid hearts	375	0	90.6	0	78.1		0	78	4	129 330 334			0070462008890
 Mondelez Clight Piña	0	0	0	0	0		0	1765	-				7622210309273
 Mondelez International Oreo	480	4.8	73.8	21.4	35.7	0	4.8	357	-				0044000061494
-Mondelez International Sweet Habanero	484	6.5	71	19.4	9.7	0	3.2	774	4	160c 330	31		0044000077716
+Mondelez International Sweet Habanero	484	6.5	71	19.4	9.7	0	3.2	774	4	160c 330	31		0044000077716	chip:2.4
 Mondelez Mantecol	503	14	42	31	40		7.2	0	-				7622300849214
 Mondo Italiano Mozzarella Leicht	165	20.5	1.5	8.5	1.5		5.5	197	-		125		4316268737746
 Spice Islands Beau Monde seasoning	0	0	0	0	0		0	2500	4				04021115
-Beau monde seasoning	0	0	0	0				21429	4				0017324002115
+Beau monde seasoning	0	0	0	0				21429	4				0017324002115	tsp:2.8
 Mondelez Mini Alfajor Shot	537	7.9	52.6	32.1	36.8	0	16.3		-		19		7622202223389
-Mondelez Sour Patch Kids Sour Eggs	370	0	88.9	0	77.8			74	-		27		0070462013382
-Mondelēz Field Dona Pepa	455	2.3	77.3	13.6	54.5	0	11.4	114	-		22		7622202818905
-Mondelez Sour Patch Kids Hearts	375	0	90.6	0	78.1			78	-		32		0070462013535
+Mondelez Sour Patch Kids Sour Eggs	370	0	88.9	0	77.8			74	-		27		0070462013382	bag:13.5
+Mondelēz Field Dona Pepa	455	2.3	77.3	13.6	54.5	0	11.4	114	-		22		7622202818905	galleta:11
+Mondelez Sour Patch Kids Hearts	375	0	90.6	0	78.1			78	-		32		0070462013535	piece:3.6
 Mondaisa	0	0	0	0	0		0	0	-				0730345000150
 Mondelez Sour Patch Kids Strawberry	363	0.1	90	0.1	77	1.7	0.1	51	4	100 153 163 330 334 524	4		7622202227745
 Pains du monde Pita	206	6	41	1.5	5.3	2.3	0.2		-		80		0550621235287
@@ -138,33 +138,33 @@ Fantino Mondelli Original Salametti	390	26	4	30	2	1	10	1500	3	250 316	390		06290
 Fantino & Mondello Calabrese	340	30	5	23	2	2	8	1700		250 316			0629002072251
 Fantino & Mondello Black Pepper Glazed Dry Salami	350	29	5	24	2	1	8	1700	-		100		0629002072282
 Fantino & Mondello Cranberry And Spice Salami	380	27	10	26	7	2	10	1620	-		100		0629002072411
-Mondelez Big Chips Ahoy Original	437	4.2	67.6	18.3	36.6	1.4	11.3	268	-		71		0066721029430
-Mondelez BIG chips ahoy chocolate brownie	423	4.2	64.8	18.3	35.2	2.8	11.3	282	-		71		0066721029454
+Mondelez Big Chips Ahoy Original	437	4.2	67.6	18.3	36.6	1.4	11.3	268	-		71		0066721029430	emballage:71
+Mondelez BIG chips ahoy chocolate brownie	423	4.2	64.8	18.3	35.2	2.8	11.3	282	-		71		0066721029454	pack:71
 Saveur Taco Saveurs Du Monde	500	8	56	28	2	4	2	840	4	150c 160c 175 330 552			0060383022402
 Arachides mondées grillées à sec biologiques	291	13	9	25	2	4	3		-				0083747003138
 Fantino & Mondello Calabrese and Spicy Dry Salami	433	26.7	0	36.7	0	0	13.3	1800	-		30		0629002089983
-Fantino & Mondello Dry Spicy Pepperoni	400	23.3	3.3	33.3	0	3.3	11.7	1900	-		30		0629002072343
-Fantino & Mondello Salami	367	30	3.3	23.3	3.3	0	8.3	1800	-		30		0629002071513
-Le Monde Est Scone Cranberries And Almonds Scones	320	7	47	12	13	2	6	370	-		100		0628250632163
+Fantino & Mondello Dry Spicy Pepperoni	400	23.3	3.3	33.3	0	3.3	11.7	1900	-		30		0629002072343	slice:2.1
+Fantino & Mondello Salami	367	30	3.3	23.3	3.3	0	8.3	1800	-		30		0629002071513	tranche:5
+Le Monde Est Scone Cranberries And Almonds Scones	320	7	47	12	13	2	6	370	-		100		0628250632163	scone:100
 Mondelez Méli Mélo	443	8.6	72.9	14.3	5.7		0	1057	-				0066721002907
 Mondelēz Toblerone - Milk Chocolate with Honey & Almond Nougat	516	6.5	64.5	29	61.3	3.2	16.1	48	-		31		0070221013912
 Mondoux Petites Poules Pondeuses	524	9.5	57.1	33.3	52.4	0	19	48	-				0771665300605
-Fantino & Mondello Capicollo	273	18.2	1.8	21.8	1.8	0	8.2	982	-		55		0629002071544
+Fantino & Mondello Capicollo	273	18.2	1.8	21.8	1.8	0	8.2	982	-		55		0629002071544	slice:11
 Fantino & Mondello Dry sausage Pepperoni	450	21	5	38	0	1	15	1700	-		100		0629002072213
 Fantino & Mondello Jambon Cuit	109	20	0	3.6	0	0	0.9	891	-		55		0629002072381
 Fantino & Mondello Pancetta Poivre Noir	327	18.2	1.8	27.3	1.8		9.1	964	-		55		0629002072404
-Fantino And Mondello Parmigiano Salami	400	30	3.3	30	0	0	11.7	1867	-		30		0629002071520
-Fantino And Mondelo Dry Chorizo Sausage	400	26.7	6.7	30	0	0	10	1500	-		30		0629002072367
-Mondelez Travel Collection Chocolates	537	6.4	58	31	56		18	260	-		10		7622202019425
+Fantino And Mondello Parmigiano Salami	400	30	3.3	30	0	0	11.7	1867	-		30		0629002071520	slice:5
+Fantino And Mondelo Dry Chorizo Sausage	400	26.7	6.7	30	0	0	10	1500	-		30		0629002072367	slice:1.4
+Mondelez Travel Collection Chocolates	537	6.4	58	31	56		18	260	-		10		7622202019425	chocolate:10
 Mondo Special Pizza Blend (Mozzarella Cheddar)	367	23.3	0	30	0	0	20	633	-		30		0063148002015
 Mondou Mango Sour Strips	340	2	82	1	54	0	0.6	200	-		50		0771665719711
-Mondoux Brain Blasters	378	0	95.6	0	93.3			44	-		45		0771665772068
-Mondoux Brain Blasterz	375	0	91.7	0	60.4			4	-		48		0071685772013
-Mondoux Grapefruit Slice	350	0	87.5	0	65			38	-		40		0771665870825
-Mondoux Sour Cherry / Cerise Surette	350	0	90	0	67.5			112	-		40		0771665437004
+Mondoux Brain Blasters	378	0	95.6	0	93.3			44	-		45		0771665772068	package:45
+Mondoux Brain Blasterz	375	0	91.7	0	60.4			4	-		48		0071685772013	package:48
+Mondoux Grapefruit Slice	350	0	87.5	0	65			38	-		40		0771665870825	piece:5
+Mondoux Sour Cherry / Cerise Surette	350	0	90	0	67.5			112	-		40		0771665437004	candy:3.3
 Mondoux Sweet Sixteen	320	6	76	0	52				-		50		0771665120289
-Mondoux Sweet Sixteen Assorted Licorices	333	2.6	79.5	0.3				167	-		39		0771665166140
-Mondoux Sweet sixteen candy	364	2.3	86.4	1.1	68.2		0.7	125	-		44		0771665970068
+Mondoux Sweet Sixteen Assorted Licorices	333	2.6	79.5	0.3				167	-		39		0771665166140	assorted piece:4.9
+Mondoux Sweet sixteen candy	364	2.3	86.4	1.1	68.2		0.7	125	-		44		0771665970068	piece:11
 Mondoyx Beach day Gummies	333	5.1	79.5	0	66.7	0	0	115	-		39		0771665880015
 Sweet Sixteen Bonbons Mondoux	350	0	87.5	0	65		0	38	-		40		0771665166317
 The Monday Brown Butter Pumpkin Spice Granola	402	10.4	39.4	21.4	14.2	7	6.6	68	-		50		9353471001276

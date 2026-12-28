@@ -6,10 +6,10 @@ Nestlé Aero Minis	513	5.1	64.1	28.2	59	2.6	15.4	90	4	322 476	39		0059800115551
 Nestlé Aero Truffle Tiramisu Ice Cream	170	2.1	21.8	8.5	17	0.5	4.8	45	4	322 330 407 410 412 440 466	188	1	0055000206334
 Nestlé Black Forest Cake Aero Truffle Bar	575	5	52.5	37.5	40	5	22.5	38	4	322 476	40		0059800511032
 Nestlé Snack Size Aero	515	6.1	63.6	27.3	59.1	1.5	16.7	83	4	322 476	66		0059800749565
-Nestlé Aero Bar Salted Caramel Fudge	550	5	60	32.5	55	2.5	17.5	112	4	322 476	40		0059800750516
+Nestlé Aero Bar Salted Caramel Fudge	550	5	60	32.5	55	2.5	17.5	112	4	322 476	40		0059800750516	piece:5
 Aeroplane Jelly Lite Mango Passionfruit Flavour	6	1.2	0	0					4	102 129 297 330 331 428 950 952 955	125		9300619571689
-Nestle Aero Chocolate	533	6.8	57.8	30.5	56.8	1.9	17.9	92	4	322	36		7613287418159
-Nestlé Aero Pistachio Flavour	532	4.4	61.8	29.3	59.2	1.1	17.1	79	-		26		8445292001441
+Nestle Aero Chocolate	533	6.8	57.8	30.5	56.8	1.9	17.9	92	4	322	36		7613287418159	bar:36
+Nestlé Aero Pistachio Flavour	532	4.4	61.8	29.3	59.2	1.1	17.1	79	-		26		8445292001441	piece:3.2
 Nestlé Aero Chocolate Mousse Truffle Bar	550	5	57.5	32.5	55	2.5	20	88	4	322 476	40		0059800511025
 Nestlé Aero Milk Chocolate Bar	537	4.9	63.4	29.3	58.5	2.4	17.1	85	4	322 476	41		0059800499330
 Nestlé Aero Peppermint	537	4.9	61	29.3	58.5	0	17.1	85	4	141 322 476	41		0059800523110
@@ -22,10 +22,10 @@ Nestlé Barre De Chocolat Aero (grand Format)	500	7	60	29	57	1.5	18	0	4	322 476	
 Chocolate(smarties, aero, kit kat, coffee crisp	180	2	24	9	18	1.8	5	5	4	322 476 500 903			0059800225236
 Nestlé Mint Aero	540	6.3	61.9	30.2	58.7	1.6	17.5	87	-				0059800300681
 Yamazaki Aerial	572	3.4	56.3	37.1		0		800	-		65		4903015560520
-Aero	550	5	57.5	35	55	2.5	20	75	-		40		0059800752954
-Aero Scoops Double Chocolate	550	5	60	32.5	55	2.5	17.5	75	-		40		0059800752930
-Aero Scoops Maple	550	5	60	32.5	55	2.5	20	75	-		40		0059800754194
-Nestlé Aero Peppermint Chocolate Bar	536	4.4	62	29.6	59.2	1.2	17.2	80	4	100 141 322	25		7613039869123
+Aero	550	5	57.5	35	55	2.5	20	75	-		40		0059800752954	piece:5
+Aero Scoops Double Chocolate	550	5	60	32.5	55	2.5	17.5	75	-		40		0059800752930	piece:5
+Aero Scoops Maple	550	5	60	32.5	55	2.5	20	75	-		40		0059800754194	piece:5
+Nestlé Aero Peppermint Chocolate Bar	536	4.4	62	29.6	59.2	1.2	17.2	80	4	100 141 322	25		7613039869123	piece:3.1
 Nestlé Aero Caramel Choc Bubbles	542	5.3	59.3	32	59.3		18	67	4	322 476	15		9300605161337
 AeroFarms Micro Broccoli	35	3	5	0.5	1	3		10	-		360		0815063021257
 Aeroplane Raspberry Flavoured Jelly	62	1.1	14.3	1	14.3	0.2	1	34	4	122 133 297 331 428	125		9300619501105
@@ -42,43 +42,43 @@ Monlicur Aenisstängel Bâtons à l'anis Biscotti all'anice	380	7.2	74.2	7.4				
 Nestlé KitKat Aero	548	7.1	64.3	28.6	55.8		16.9	64	-		17		9300605165557
 Aero Delightful Peppermint	556	5.6	58.3	30.6	58.3	0	16.7	222	-				0872513001795
 Non-Aerosol Canola Oil	0	0	0	0	0		0	0	-				0064144009428
-Aero Coconut Bar	533	4.3	61.8	29.2	59.1	1.2	17.1	78			26		8445291607439
+Aero Coconut Bar	533	4.3	61.8	29.2	59.1	1.2	17.1	78			26		8445291607439	square:3.2
 Aeroplane Jelly Lite Strawberry Flavour	6	1.2	0	0	0		0	20	4	129 297 428 950 952 955	125		9300619513092
-Nestle Aero peppermint Energy Each bar contains 60	533	4.4	61.9	29.6	59.3	1.1	17.4	74	4	100 141 322	27		8445290825315
+Nestle Aero peppermint Energy Each bar contains 60	533	4.4	61.9	29.6	59.3	1.1	17.4	74	4	100 141 322	27		8445290825315	bar:27
 Areo Aero Chocolate	530	6.9	57.3	29.8	56.7	2		87			100		8445291528246
 Nestlé Aero Orange melts	531	6.8	57.2	30.1	56.6	1.9	17.8	88	-				7613287899002
 Nestlé Aero chocolate 165	531	6.9	57.3	29.8	56.7	2	17.7	220					8445291875883
 Aero Peppermint Bar	533	4.4	61.9	29.4	59.3	1.1	17.2	79	-				8445291876316
 Nestlé Aero Delightful Peppermint	549	5.4	58.8	32.2	58.1	0.9	19.2	64	4	100 141 322	36		7613035058347
 Nestlé Aero Hot Chocolate	406	8.6	72.4	7.9	54.6	4	6.4	48	4	340 415 466	24		7613031508808
-Nestlé Aero Mint Choc Bubbles	518	5.3	60	31.3				67	4	141 322 476	15		9300605062559
+Nestlé Aero Mint Choc Bubbles	518	5.3	60	31.3				67	4	141 322 476	15		9300605062559	row:15
 Aero Chocolate Caramel	142	5.1	20.9	3.9	20.2	1.4	2.6	80	4	322 401 428 472b	58		3023290059166
-Aero Neapolitan Ice Cream Melts	535	3.4	63.5	29.5	60.3	0.7	17.2	75	4	322 445	24		8445291009905
+Aero Neapolitan Ice Cream Melts	535	3.4	63.5	29.5	60.3	0.7	17.2	75	4	322 445	24		8445291009905	piece:2
 Aeroplane Watermelon jelly	64	1.1	14.4	0.8	14.4		0.8		4	122 297 331 428			9300619572433
 Aero Nestlé Peppermint Bubbles 230g	530	5.2	60.8	29.2	60.3	1.5	17.4	80	4	100 141 322 414	230		7613287833259
 NESCAFE PEPPERMINT MOCHA FLAVOUR Aero Serving sugg	411	9.5	66.3	10.5	50	4.2	8.9	458	4	330 415 500	19		8445291740358
 Aeroplane Jelly Lite Orange Mango Flavour	6	1.2	0.1	0	0		0						9300619513030
-Nescafé Gold Aero Golden Honeycomb Mocha	79	1.7	13	2	9.8	0.7	1.6	8655	4	330 415 500	100		8445290745323
+Nescafé Gold Aero Golden Honeycomb Mocha	79	1.7	13	2	9.8	0.7	1.6	8655	4	330 415 500	100		8445290745323	mug:100
 Aeroplane Jelly Lite Lime Flavour	6	1.2	0.1	0	0		0		4	102 133 297 428 950 952 955	125		9300619513023
-Nestle Aero choco caramel 6 133 134 flavour CALORI	541	6.5	54.5	32.1	54.1	2	19.1	81			25		8445291704725
+Nestle Aero choco caramel 6 133 134 flavour CALORI	541	6.5	54.5	32.1	54.1	2	19.1	81			25		8445291704725	square:4.1
 Nestlé Aero chocolat noir 70%	562	6.2	50	40.6	31.2		21.9		4	322			0059800490870
 Aero peppemint	530	6.1	62.1	30.3	59.1	1.5	16.7	83	4	141 322 476			0059800749589
 Aerosol whipped cream	267	3.3	20	20	13.3	0	13.3	67	-				0620868090106
 Great value Aerosol De Cuisson	800	0	0	100	0		0	0	-				0681131912709
-KitKat Pops (with Aero)	525	5	62.5	27.5	50	2.5	17.5	75	-		40		0059800752398
+KitKat Pops (with Aero)	525	5	62.5	27.5	50	2.5	17.5	75	-		40		0059800752398	cup:120.1
 Aero Peppermint Chocolate	534	4.3	61.9	29.6	59.3	1		79	-				8445291255722
 Aero Truffle	556	5.6	55.6	36.1	52.8	2.8	19.4	69	4	322 476			0059800505468
 Aero dark&milk	148	5.2	21.3	4.2	20.4	1.8	2.9	84	4	322 401 428 472b			3023290060339
-Aēlo No 001 Gin & Tonic	0	0	0	0	0	0	0	0	-		355	1	0628634740255
+Aēlo No 001 Gin & Tonic	0	0	0	0	0	0	0	0	-		355	1	0628634740255	can:355
 Great Value Aérosol de cuisson saveur de beurre	800	0	0	100	0		0	0	-				0681131912693
-Tin Ael's Jamaican Style Patties	268	8	25.9	14.3	0.9	0.9	6.2	357	-		112		0694196100011
+Tin Ael's Jamaican Style Patties	268	8	25.9	14.3	0.9	0.9	6.2	357	-		112		0694196100011	patty:112
 Aero hide me eggs	538	7.7	59	30.8	56.4	2.6	17.9	90	4	1200 322 330 414			0059800749015
-Nestle Aero Minis Milk Chocolate	513	5.1	64.1	28.2	59	2.6	15.4		-		39		0059800750608
-Nestlé Aero Scoops Cheesecake Strawberry	550	5	57.5	32.5	55	2.5	20	75	-		40		0059800752978
-Aed Unagi Roasted Eel	328	16.2	9.6	25.3	7.6	0	6.6	475	-		198		6945365200044
-Aelo Peach Bellini	0	0	0	0	0	0	0	0	-		355	1	0628634740293
-Nestle Aero S’mores	548	4.8	61.9	31	59.5	0	16.7	83	-		42		0059800752756
-Nestlé Aero Truffle Black Forest	575	5	52.5	37.5	40	5	22.5	38	-		40		0059804711032
-Nestlé Aero Truffle Salted Caramel Fudge	558	4.7	58.1	32.6	55.8	2.3	18.6	116	-		43		0059800754279
+Nestle Aero Minis Milk Chocolate	513	5.1	64.1	28.2	59	2.6	15.4		-		39		0059800750608	piece:3.5
+Nestlé Aero Scoops Cheesecake Strawberry	550	5	57.5	32.5	55	2.5	20	75	-		40		0059800752978	piece:5
+Aed Unagi Roasted Eel	328	16.2	9.6	25.3	7.6	0	6.6	475	-		198		6945365200044	emballage:198
+Aelo Peach Bellini	0	0	0	0	0	0	0	0	-		355	1	0628634740293	cannette:355
+Nestle Aero S’mores	548	4.8	61.9	31	59.5	0	16.7	83	-		42		0059800752756	bar:42
+Nestlé Aero Truffle Black Forest	575	5	52.5	37.5	40	5	22.5	38	-		40		0059804711032	segment:5
+Nestlé Aero Truffle Salted Caramel Fudge	558	4.7	58.1	32.6	55.8	2.3	18.6	116	-		43		0059800754279	piece:8.6
 Aerial Chip Snack	566	3.6	59	34.9	0	0	0	759	-				4903015572417
 Aerosol de cuisson	0	0	0	0	0		0	0	-				0872425000770

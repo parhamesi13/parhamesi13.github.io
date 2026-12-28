@@ -22,7 +22,7 @@ Marque Repère Bâton surimi	115	8.1	11	4.3	2.9	0	0.4	520	4	160c	100		3564700309
 Marque Repère Sardines à l'huile d'olive extra vierge	222	24	0.5	14	0.5	0	3.1	256	3		48		3564700304938
 Marque Repère Pain au seigle complet	218	5.1	35	1.3	3	11	0.2	520	3		70		3564700743959
 Marque Repère Riz complet	360	7.7	75	2.6	0.5	2.9	0.5	0	1				3564700444207
-Marque Repère Pain de mie grandes tranches complet	255	9.3	40	4.8	6.2	7.4	0.8	440	4	282 300 471 481	78		3564700596968
+Marque Repère Pain de mie grandes tranches complet	255	9.3	40	4.8	6.2	7.4	0.8	440	4	282 300 471 481	78		3564700596968	tranche:39
 Marque Repère Lentilles vertes	328	25	45	1.8	1.1	16	0.2	0	1		60		3564700001226
 Marque Repère Petits Pains Grillés Au blé complet	414	12	68	6.3	2.8	6.3	0.6	160	4	300	12		3564700121511
 Marque Repère Emmental râpé	371	27	1.9	29	0.5	0.5	21	480	3		30		3564700014660
@@ -36,7 +36,7 @@ Marque Repère Granola chocolat noir amandes	464	13	52	21	14	8.9	4.5	4	4	306 322
 Marque Repère Filets de maquereaux tomate-basilic	199	13	3.1	15	1.6	0	3.5	312	4	415	169		3564700459218
 Marque Repère Tartines Craquantes Froment	371	11	74	2.4	3.1	5.9	0.4	440	3		25		3564700074633
 Marque Repère Nuggets Végétariens	265	13	24	12	1.1	3.1	1.1	312	4	267 461	100		3564700841112
-Marque Repère Pain de mie Grandes tranches 7 Céréales	283	8.2	46	6.5	6.2	4	0.9	440	4	282 300 471	78		3564700288450
+Marque Repère Pain de mie Grandes tranches 7 Céréales	283	8.2	46	6.5	6.2	4	0.9	440	4	282 300 471	78		3564700288450	tranche:39
 Marque Repère Torsades au blé complet	337	11	65	2	3	7.5	0.5	0	1		60		3564700674031
 Marque Repère Pains au chocolat x 8	408	7.7	47	20	12	2.5	11	344	4	160 300 322 471	45		3564700019276
 Marque Repère Pois chiches	125	6.7	16	2.5	0.7	5.8	0.4	280	3		132		3564700005231
@@ -132,7 +132,7 @@ Marque Repère Chicorée Café	334	12	65	0	4.3	13	0	100	1		4		3564700028872
 Marque Repère Pur jus de pomme	40	0.5	10	0.5	10	0.5	0.1	0	1		200		3564700628980
 Marque Repère Bâtonnets panés de colin d'Alaska filet x 15	185	12	16	7.9	2.5	1.1	1.2	400	3		90		3564700000489
 Marque Repère Beurre de bretagne demi-sel	725	0.7	0.6	80	0.6	0	55	800	2		10		3564700014509
-Petits Pois Carottes Extra-fins, Boîte De 800 Grammes, Marque Freshona	52	2.8	7	0.5	3	4.1	0.1	200	4		530		20040482
+Petits Pois Carottes Extra-fins, Boîte De 800 Grammes, Marque Freshona	52	2.8	7	0.5	3	4.1	0.1	200	4		530		20040482	can:530
 Marque Repère Miel de france	326	0.6	81.7	0	79.8	0	0	4	2				3564706695092
 Marque Repère Pâte à tartiner	525	5.5	59	29	58	3	10	40	4	322			3564700022160
 Marque Repère Cacahuètes Grillées et Salées	621	26	10	51	4.5	8.8	5.8	320	3		25		3564700010136
@@ -209,7 +209,7 @@ Marque Repère Filets de Maquereaux	168	17	0.2	11	0.1	0	2.9	400	4	412			35647008
 Marque Repère Galettes de blé épinards et emmental	171	18	3.8	8.2	0.5	4.5	2.6	244	4	267 461	100		3564700841075
 Marque Repère Homard canadien entier cuit	87	19	0.6	0.9	0.5		0.2	480	3				3564706504578
 Marquis Hawaiian Brand Sweet Maui Onion Chips	512	7	53.5	27.9	7	4.7	2.3	558	-		43		0011594991148
-Marque Hawaiian Original Kettle Style Potato Chips	535	7	58.1	32.6	0	4.7	3.5	419	-		43		0011594991124
+Marque Hawaiian Original Kettle Style Potato Chips	535	7	58.1	32.6	0	4.7	3.5	419	-		43		0011594991124	package:43
 Marque Repère Cerise	56	0.8	13	0.1	10	1.6	0	2	1				3564706775817
 Marque Repère Pain d'Épices aux Figues spécial foie gras 14 tranches fines	326	3.4	73	1.1	40	4.3	0.1	216	4	150c 450 500			3564700747551
 Lnuf Marques Lindahls pro+	46	7.6	3.3	0.3	2.9	0	0.2	40	-				3023290075340
@@ -221,16 +221,16 @@ Marquez Brothers Beef Seasoning	0	0	0	0	0		0	20000	4	102 110 160b 330 621 631	1	
 Marquez Brothers Drinkable Yogurt Saborico	96	3.4	14	2.9	13.5		1.2	33	4	211 330 410	207		0042743125534
 Marquez Brothers Queso Cotija Skim Milk Cheese	321	25	0	21.4	0	0	14.3	1714	3		28		0042743123653
 Marquez Brothers Rellenitas	500	6.7	70	20	30	3.3	13.3	167	4		30		0042743310152
-Marques de grinon, extra virgin olive oil	800	0	0	93.3	0		13.3	0	2		15	1	8424767000592
+Marques de grinon, extra virgin olive oil	800	0	0	93.3	0		13.3	0	2		15	1	8424767000592	tbsp:15
 Marquis Super Berry	0	0	2.5	0	0		0	0	4	330 968	355	1	0610370113875
-Marquez Brothers Black beans	343	22.9	60	0	2.9	25.7		29	1		35		0042743250595
+Marquez Brothers Black beans	343	22.9	60	0	2.9	25.7		29	1		35		0042743250595	cup:140
 El mexicano, marquez brothers, estrellas stars enriched macaroni	375	10.7	78.6	2.7	0	3.6	0	18	1		56		0042743250816
 Seal Island Marque Boned Salted Cod	109	27.3	0	0.9	0	0	0	6764	3		55		0069455000027
 Twin Marquis Hong Kong Style Wonton Wrapper	250	10.7	53.6	0	0	0		339	-		28		0760941101012
 Marque Repère Formage tariflette	327	20	1	27	1		19		-		100		11676126
-Twin marquis Gyoza Dumpling with Pork and Chinese Chive	193	7.1	22.9	7.9	2.1	1.4	2.5	407	-		140		0760941915428
+Twin marquis Gyoza Dumpling with Pork and Chinese Chive	193	7.1	22.9	7.9	2.1	1.4	2.5	407	-		140		0760941915428	piece:23.3
 Marque U Fromage blanc nature o%	50	7.5	4	0.5	4		0.5		-		100		12122101
-Marquitas Plantain Chips	536	3.6	64.3	28.6	0	3.6	3.6	179	-		28		0071123000901
-Marquise De Sévigné Milk Chocolate Snails	556	5.6	58.3	33.3	55.6	2.8	16.7	56	-		36		3275179188942
-Les Marques Metro Pommes De Terres Russet	80	2.3	17.8	0	0.5	1.4		5	-		213		0059749991780
+Marquitas Plantain Chips	536	3.6	64.3	28.6	0	3.6	3.6	179	-		28		0071123000901	g about:1
+Marquise De Sévigné Milk Chocolate Snails	556	5.6	58.3	33.3	55.6	2.8	16.7	56	-		36		3275179188942	plece:12
+Les Marques Metro Pommes De Terres Russet	80	2.3	17.8	0	0.5	1.4		5	-		213		0059749991780	potato:213
 Marque ferma Green lentils	350	23	62	1.5	1	26	0.2		-		100		0062273451415

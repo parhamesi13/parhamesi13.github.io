@@ -7,7 +7,7 @@ Saupiquet Filets de Maquereaux Moutarde	201	11	0.6	17	0.3	0.6	3.2	520	4	160c 222
 Saupiquet Filets de maquereaux grillés natures	206	18	0.5	15	0.5	0	3.9	472	3		85		3165950216011
 Saupiquet Filets de maquereaux marinade au Citron et à l'Olive	233	11	0.5	21	0.5	0.4	3.8	480	4	415			3165957813015
 Marque Repère Filets maquereau naturel	238	19	0	18	0	0	4.1	220	3		95		3564700747322
-Carrefour Filets de Maquereaux au Naturel	172	23	0	9	0	0	3	356	3		95		3560071175856
+Carrefour Filets de Maquereaux au Naturel	172	23	0	9	0	0	3	356	3		95		3560071175856	can:95
 Saupiquet Filets de Maquereaux (Sauce Tomate et Basilic)	173	11	2.8	13	1.8	0.6	2.9	376	4	415	100		3165957222015
 Odyssée Filets de maquereaux au naturel 176g	190	22	0.6	11	0.5	0.5	3.6	356	3		100		3250392798390
 Saupiquet Filets de Maquereaux à la Sauce Escabèche	224	11	2.3	19	1.2	0.3	3.5	360	4	412	100		3165958535015
@@ -67,11 +67,11 @@ Maquereau	117	18.4	0	4.8	0	0	1.6	256	-				0069694017602
 Saupiquet Filet de maquereaux	166	13	3	11.2	0.6		2.1	284	-				0773751005111
 Saupiquet Filets de maquereaux gout fume	182	16.4	0	10.9	0		2.7	400	-				0773751003148
 Saupiquet Maquereaux grillés	175	15.8	0	11.7	0		2.9	400	-				0773751005081
-Bedessee Pacific maquereau in tomato sauce	145	23.6	0	5.5	0	0	1.8	364	4	412 415 621	55		0069065000929
+Bedessee Pacific maquereau in tomato sauce	145	23.6	0	5.5	0	0	1.8	364	4	412 415 621	55		0069065000929	cup:220
 Btm Maquereaux à la Sauce Tomate	167	19.5	1.1	9.5	0	3.4	1.2	168	4	415 621	140		5060095330111
 Swizzels Pinballs MAQAM £1. NACAN 75P 75P 5p 75P TESCO Plea	349	3.6	83	0.1	22	27		87			20		5010478591400
 Sunfood Superfoods Organic Acai Maqui Bowl Mix	400	6.7	73.3	6.7	23.3	30.7	0						0803813101700
-Geisha, maquereau a la sauce tomate	113	15.5	1.4	4.9	1.4	0.7	1.4	275			142		0071140302071
+Geisha, maquereau a la sauce tomate	113	15.5	1.4	4.9	1.4	0.7	1.4	275			142		0071140302071	cup:430.3
 Emiette de maquereau a la biere blanche	245	13	3.5	19.7					-		80		03610802
 John West Filets de Maquereaux en saumure	263	19.5	0	20.5	0		5.9	202	-				9300462340715
 Aurora Filet de maquereau	188	22.5	3.8	10	0		2.5	400	-				0061659001596
@@ -85,8 +85,8 @@ M'Aqua Tequila Sunrise Sparkling Water	0	0	0	0					1		355	1	0060383065898
 Filets de maquereau à la moutarde	170	20	1.2	9.2	1	0.8	2.1	448	-				5604739001281
 Maquereau fumé	100	14	2	4.5	0	0	1	510	-				0220663406135
 Petits maquereaux fumés a l’huile d’olive	195	29	0	8.8	0		3.2	1400	-				3700073116420
-President’s Choice M’AQUA tequila sunrise mocktail	0	0	0	0					-		355	1	0060383081744
-Revive Foods Blueberry & Maqui Berry	80	2.3	11.5	3.4	5.7	4.6	0.6		-		174		0628069510430
-President's Choice M'Aqua Mojito Flavoured Sparkling Water	0	0	0	0					-		355	1	0060383065867
+President’s Choice M’AQUA tequila sunrise mocktail	0	0	0	0					-		355	1	0060383081744	can:355
+Revive Foods Blueberry & Maqui Berry	80	2.3	11.5	3.4	5.7	4.6	0.6		-		174		0628069510430	paquet:174
+President's Choice M'Aqua Mojito Flavoured Sparkling Water	0	0	0	0					-		355	1	0060383065867	can:355
 Blueberry & maqui berry	80	2.3	11.5	3.4	5.7	4.6	0.3		-				0854681000329
 Pâté de campagne aux herbes du maquis corse	338	15	2.4	27	0.6		13	680	-				3425470103230

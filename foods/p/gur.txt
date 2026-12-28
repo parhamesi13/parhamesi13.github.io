@@ -1,4 +1,4 @@
-Guru Wild Ice Pop Zero Sugar Energy Drink	4	0	0.6	0	0	0.6			-		355	1	0701648010382
+Guru Wild Ice Pop Zero Sugar Energy Drink	4	0	0.6	0	0	0.6			-		355	1	0701648010382	canette:355
 Guru 355ml Guru	32	0	8.5	0	8.5	0	0	0	4	296 330	355	1	0701648010146
 Kühne Gurkentopf Country Gherkins	33	0.9	5.9	0.1	5.7	1.3	0.1	669	4	954	100		4012200040263
 Gurimi Mi Goreng	480	11	63	21	6	4	9	460	4	160a 412 452 500 501 621	60		8992388134144
@@ -10,18 +10,18 @@ Felix Sandwich süss-sauer Gurken	47	0.6	9.2	0.5	9.1	0.6	0.1	680	3	260			9000295
 Gurman Pizza šunka	150	12	2.8	10	0.5		3.9	669	-				20471231
 Guru Fruit Punch Energy Drink with Theanine	14	0	3.1	0	2.5	0	0	0	4	296 330 414	355	1	0701648010320
 Guru bio organique	32	0	8.4	0	8.4	0	0	0	4	330	250	1	0701648010115
-Guru lite Guru organique léger	8	0	1.2	0	1.2				-		250	1	0701648010122
-Guru Zero Wild Ruby Red	4	0	0.6	0	0	0.6			-		355	1	0701648010351
-GURU ZERO fraise melon d'eau	4	0	0.6	0	0	0.6			-		355	1	0701648010368
-Guru Island Breeze Punch	14	0	3.1	0	2.5				-		355	1	0701648010399
-Guru Orange Raspberry Sorbet	4	0	0.6	0	0	0.6			-		355	1	0701648010405
-Guru Zero - Tropical Sorbet	4	0	0.6	0		0.6			-		355	1	0701648010429
+Guru lite Guru organique léger	8	0	1.2	0	1.2				-		250	1	0701648010122	canette:250
+Guru Zero Wild Ruby Red	4	0	0.6	0	0	0.6			-		355	1	0701648010351	can:355
+GURU ZERO fraise melon d'eau	4	0	0.6	0	0	0.6			-		355	1	0701648010368	can:355
+Guru Island Breeze Punch	14	0	3.1	0	2.5				-		355	1	0701648010399	canete:355
+Guru Orange Raspberry Sorbet	4	0	0.6	0	0	0.6			-		355	1	0701648010405	can:355
+Guru Zero - Tropical Sorbet	4	0	0.6	0		0.6			-		355	1	0701648010429	can:355
 Guru léger	8	0	1.2	0	1.2	0	0	0	-				0701648010313
 Guru organic energy light	7	0	1.4	0	1.1			0	-				0701648040150
 Natur*Pur Gurke	12	0.6	1.8	0.2	1.7	0.5	0	5	1				9100000154756
 Spreegold Gewürzgurken Gurkentopf Frisch Eingemacht	28	0.5	5.4	0.1	4.8	0.4	0	520	3				4007415029943
 Ja Natürlich Delikatess Gurkerl	32	0.9	6.2	0.5	4.2	0.6	0.1	52	3				9002228002829
-Yoplait Simply Go-Gurt Strawberry Yogurt 8 Count	89	3.6	17.9	0.9	14.3	0	0	54	4	407 428	57		0070470137674
+Yoplait Simply Go-Gurt Strawberry Yogurt 8 Count	89	3.6	17.9	0.9	14.3	0	0	54	4	407 428	57		0070470137674	tube:57
 Guru Organic Energy tropical punch	14	0	2.8	0	2.5		0	0	4	296 330 414 960			0897658001578
 Ja! Gurkensticks	44	0.4	8.8	0.2	7.5	0.5	0.1	560	4	101			4388844183865
 Rewe Gurken - Brotzeit	42	0.3	9.1	0.1	9.1	0.3	0.1	400	4	101			4388860374049
@@ -31,8 +31,8 @@ Yoplait Go-Gurt Strawberry Low Fat Kids' Yogurt Tubes	88	3.5	16.5	0.9	12.4	0	0.6
 Spar Gurkensalat im Sauerrahm-Dressing	88	1.1	2.8	7.8	2.3	0.5	1.9	520	4	202 211 270 330 385 412 415			9100000018348
 Gourmet Guru Honey turkey brest	107	21.4	3.6	0.9	3.6	0	0	571					0824574005038
 Naturya Gur Feel flaxseed blend of appla and cinnamon	478	26	22	31	20	17	2.9	6400					5060238483063
-Yoplait Go gurt low fat yogurt	73	3.7	13.6	0.8	8.9	0	0.5	50	4	407 428	64		0070470165172
-Gourmet Guru Sky Top Farms, Heavy Whipping Cream	333	0	0	33.3	0	0	23.3	33	1		15	1	0824574003171
+Yoplait Go gurt low fat yogurt	73	3.7	13.6	0.8	8.9	0	0.5	50	4	407 428	64		0070470165172	tube:64
+Gourmet Guru Sky Top Farms, Heavy Whipping Cream	333	0	0	33.3	0	0	23.3	33	1		15	1	0824574003171	tbsp:15
 Guru Energy Natural Energy Drink	7	0	1.4	0	1.1				4	330 960	355	1	0897658001080
 Guru, natural energy drink, lite	2	0	0.8	0	0.8			38	4	330 960	250	1	0701648010139
 Jaggery Gur	367	0	88.7	0	88	0	0		2				0051179301207
@@ -40,7 +40,7 @@ Yoplait Go Gurt	88	3.5	17.1	0.6	12.9	0	0.3	44	4	202 428			0070470186498
 Yoplait Go-Gurt Low Fat Yogurt Berry/Strawberry 32 Count	89	3.6	17.9	0.9	14.3	0	0	54	4	407 428	56		0070470492032
 Yoplait Go-Gurt Low Fat Yogurt Variety Pack Berry/Strawberry 24 Count	89	3.6	17.9	0.9	14.3	0	0	54	4	407 428	56		0070470137919
 Yoplait Go-Gurt Strawberry/Mixed Berry Yogurt 16 Count	89	3.6	17.9	0.9	14.3	0	0	54	4	407 428	56		0070470137711
-Nature's Guru Instant masala spice chai tea drink mix sweetened	160	8	32	0	28	4	0	40	-		25		0850005429029
+Nature's Guru Instant masala spice chai tea drink mix sweetened	160	8	32	0	28	4	0	40	-		25		0850005429029	packet:25
 Guru Zero Wild Strawberry Watermelon	4	0	0.6	0	0	0.6		0	-		355	1	0897658001776
 Rewe Beste Wahl Feine Gürken	60	0.3	13.7	0.1	13.7			432	-		100		4388844156753
 Agra gur gajjak	180	4	13	12	13	0	3	0	-				8901414001763
@@ -53,21 +53,21 @@ Wiesbauer Gurkerl Knacker	197	11	0.5	17	0.5		6.8	840	4	120 250 260 300 452 621		
 Guru Matcha Energy Drink	7	0	1.4	0	1.1	0	0	0	4	140 330	355	1	0701648010252
 Mike Mitchell's Burger Sauce mit eingelegten Gurken	355	2.2	12	33	9.8	0.9	2.5				100		25946932
 Gurken prinz Cornichon aigre-doux	33	0.7	6.7	0.2	5.3			531	-		100		0840471100010
-Amrit Gur Rusk	435	6.5	80.6	9.7	26.5	0	6.5	290	-		31		0845382042817
+Amrit Gur Rusk	435	6.5	80.6	9.7	26.5	0	6.5	290	-		31		0845382042817	piece:10.3
 Guru Ji Madras Papad	310	20	60	0	0	10	0	1820	-		10		0069184200316
 Desi gur	200	0	56	0	48	0	0		-				0884282111414
 Gur biscuits	467	6.7	60	24.7	26.7	0	10	0	-				0812042003266
 Guru	7	0	1.4	0	1.1	0	0	0	4	330 960	355	1	0897658001240
-Guru Dragon Fruit Cherry Sorbet	4	0	0.6	0	0	0.6			-		355	1	0701648010412
+Guru Dragon Fruit Cherry Sorbet	4	0	0.6	0	0	0.6			-		355	1	0701648010412	canette:355
 Guru Energy Drink	32	0	8.5	0	8.5				-		355	1	0011648010146
-Guru Fruit Punch Energy Drink	14	0	3.1	0	2.5				-		355	1	0701648487481
-Guru Good Energy Lite	8	0	1.2	0	1.2				-		250	1	0701648040129
-Guru Peach Mango Punch	14	0	3.1	0	2.5				-		355	1	0016781110337
+Guru Fruit Punch Energy Drink	14	0	3.1	0	2.5				-		355	1	0701648487481	can:355
+Guru Good Energy Lite	8	0	1.2	0	1.2				-		250	1	0701648040129	can:250
+Guru Peach Mango Punch	14	0	3.1	0	2.5				-		355	1	0016781110337	can:355
 Spilva Gurki	27	0.8	6	0	3.4			590	-				4750022074102
 Gurme 212 Fried Eggplant	100	1	1	10		2	1.2		-				0191822005646
-Guru Energy Peach Please	2	0	0.6	0	0	0.4		17	-		473	1	0701648010436
-Guru Lucky California Mix	560	12	32	40	2	8	4	640	-		50		0775962130033
-Guru Lucky Chili Peanuts	580	24	20	50	0	8	6	280	-		50		0775962130064
+Guru Energy Peach Please	2	0	0.6	0	0	0.4		17	-		473	1	0701648010436	can:473
+Guru Lucky California Mix	560	12	32	40	2	8	4	640	-		50		0775962130033	cup:66.7
+Guru Lucky Chili Peanuts	580	24	20	50	0	8	6	280	-		50		0775962130064	cup:100
 REWE Bio Fleischsalat mit Gurke	304	5.7	5.7	29	3.8	0.5		552	-		100		4337256588249
 Gur Rewdi	434	2	78	12	58	0	4		-				0828158200130
 Gur rusk	500	6.7	70	16.7	26.7	6.7	6.7	0	-				8905269000018

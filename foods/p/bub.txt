@@ -1,10 +1,10 @@
-Bubly Sparkling Water Beverage Lime	0	0	0	0	0	0	0	0	4		355	1	0069000149171
+Bubly Sparkling Water Beverage Lime	0	0	0	0	0	0	0	0	4		355	1	0069000149171	can:355
 Poppi Raspberry Bubbly Soda	8	0	1.5	0	1.1	1.1	0	0	4	960	330	1	0709586514894
-Bubly Sparkling Water Beverage - Mango	0	0	0	0	0	0	0	0	4		355	1	0069000149478
+Bubly Sparkling Water Beverage - Mango	0	0	0	0	0	0	0	0	4		355	1	0069000149478	can:355
 Bubly Blackberry Sparkling Water Beverage	0	0	0	0	0	0	0	0	4		355	1	0069000158203
-Pur bubble gum	5	0	2	0				0	4	296 306 330 414 422 903 967	3		0830028001501
-Cherry Bubly	0	0	0	0	0	0	0	0	4		355	1	0069000155011
-Apple Bubly	0	0	0	0	0	0	0	0	4		355	1	0069000159347
+Pur bubble gum	5	0	2	0				0	4	296 306 330 414 422 903 967	3		0830028001501	piece:1.4
+Cherry Bubly	0	0	0	0	0	0	0	0	4		355	1	0069000155011	can:355
+Apple Bubly	0	0	0	0	0	0	0	0	4		355	1	0069000159347	can:355
 Bubblr Sparkling Water	1	0	2	0	0			6	4	202 212 296 440 968	355		0028435600282
 Bubly Sparkling Water	0	0	0	0	0	0	0	0	4				0012000181153
 Bubly	0	0	0	0	0	0	0	0			355	1	0012000214295
@@ -16,10 +16,10 @@ Bubly Sparkling Water Beverage Blueberry Pomegranate	0	0	0	0				0	4		355	1	00690
 SodaStream Bubly drops	0	0	0	0	0		0	0	-				0811572027537
 Bubbies Sauerkraut	0	0	0	0		3.6		964	3		28		0038261857477
 Cadbury Dairy Milk Silk Bubbly Chocolate	545	7.5	58.5	30	55		20	125	4		20		7622202271861
-Bubly Burst Mango Lime	1	0	0	0	0			2	-		500	1	0012000240669
+Bubly Burst Mango Lime	1	0	0	0	0			2	-		500	1	0012000240669	bottle:500
 Blackberry Bubly	0	0	0	0	0	0	0	0	4		473	1	0069000158906
 Strawberry Bubly	0	0	0	0	0	0	0	2	4		240	1	0069000149157
-Bubly Orange Cream	0	0	0	0	0	0	0	0	4		355	1	0069000161074
+Bubly Orange Cream	0	0	0	0	0	0	0	0	4		355	1	0069000161074	can:355
 Bubble tea Black + White tapioca	51	0	10.8	1	1.3	0	0.6		-			1	4710487057263
 Lutti Bubblizz Original	339	5.2	76	0	66	0	0	120	4	163 296 330 350 428	100		3664346347426
 Bubly fraise	0	0	0	0	0		0	0	1				0069000149164
@@ -35,88 +35,88 @@ Bubly burst sparkling beverage	2	0	0.2	0	0				4	160a 202 212 296 330 385 950 955
 Bubbl'r Antioxidant Sparkling Water	1	0	2.3	0	0			6	4	202 212 330 331 440 968	355	1	0028435399490
 Bubbl'r Peach Raspberry Dazzl’r	1	0	0.3	0	0	0	0	6	4	202 212 330 331 414 440 960 968	355	1	0028435600510
 Bubs	69	1.4	7.4	3.7				21	4	304 306 322	145	1	0860006764562
-Bubba Angus 100% Angus Beef Chuck Burger	285	17.2	0	23.2	0	0	9.9	60			151		0704639990021
+Bubba Angus 100% Angus Beef Chuck Burger	285	17.2	0	23.2	0	0	9.9	60			151		0704639990021	burger:151
 Bubbl'r Blood Orange Mango Mingl'r	1	0	1.7	0	0	0	0	6	4	202 212 330 331 440 968	355		0028435399193
 Bubly Raspberry sparkling water	0	0	0	0	0	0	0	0	4		360	1	0012000181177
 Bubba Veggie	129	5.9	21.2	2.9	1.2	5.9	0	294	4	330 334	85		0704639931000
 Bubly Blackberry sparkling water	0	0	0	0	0			0	4		360	1	0012000181191
-Wrigley Sugarfree bubblemint gum, bubblemint	167	0	66.7	0	0			0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014757
+Wrigley Sugarfree bubblemint gum, bubblemint	167	0	66.7	0	0			0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014757	piece:1.5
 Bubly Burst Peach Mango	2	0	0.2	0				1	4	160a 202 212 330 385 950 955	500	1	0012000230615
 Bubly Burst Triple Berry	2	0	0.2	0	0			2	4	212 296 330 385 950 955	500	1	0012000230653
-Bubly burst	1	0	0.2	0				2	4	212 297 330 385 950 955	500		0012000230592
+Bubly burst	1	0	0.2	0				2	4	212 297 330 385 950 955	500		0012000230592	bottle:500
 Bubly Lemon Sorbet	0	0	0	0	0			0	4		355	1	0012000221002
 Bubly drops	0	0	0	0	0	0	0	0	-				0810055450770
-Milka Bubbly White	535	5.5	60	30	59	1.2	18	106	4	322 476	95		7622210369543
+Milka Bubbly White	535	5.5	60	30	59	1.2	18	106	4	322 476	95		7622210369543	bar:95
 PepsiCo 7up Lemon, Lime & Bubbles	53	0	14	0	14		0	8	4	211 296 330	355	1	06549337
 Bubly lime	0	0	0	0	0	0	0	0	4			1	0069000158265
 Bubly Mini Sparkling Water Beverage - Tropical Potion - tangerine,	0	0	0	0	0	0	0	0	4		222	1	0069000161807
-Evergreen Bubble milk tea with boba pearls	58	1	11.2	0.8	8.3		0.4	27	4	316 340 401 407 415 452 481 500	480	1	0081652106159
+Evergreen Bubble milk tea with boba pearls	58	1	11.2	0.8	8.3		0.4	27	4	316 340 401 407 415 452 481 500	480	1	0081652106159	container:480
 Dubble Bubble Assorted Gum Balls	364	0	90.9	0	72.7	0	0	0	4	102 110 127 129 133 1400 321 414 903 904	11		0059642370002
 Nestle bubbles	538	5.1	61.5	28.2	59	2.6	17.9	90	4	322 476			0059800300780
-Wrigley's Hubba Bubba Max Outrageous Original Bubble Gum	312	0	75	0	62.5				4	129 322 422 950 951	8		0064900000881
+Wrigley's Hubba Bubba Max Outrageous Original Bubble Gum	312	0	75	0	62.5				4	129 322 422 950 951	8		0064900000881	morceau:8
 Ocean Bomb Bubble Milk Tea Brown Sugar	45	1	8.3	1	8.3		0.6	39	-		315	1	4712966541874
-O’s Bubble Lychee Oolong Tea & Aloe Vera	38	0	9.2	0	9	0	0	16	-		480	1	0850048876705
+O’s Bubble Lychee Oolong Tea & Aloe Vera	38	0	9.2	0	9	0	0	16	-		480	1	0850048876705	cannette:480
 Rico Taro Flavor Bubble Milk Tea Drink	45	0.3	9.7	0.6	7.1	0	0.6	34	-		350		4710587181578
-Bubly Lemon Sorbet Sparkling Water Beverage	0	0	0	0	0			0	-		355	1	0069000161050
+Bubly Lemon Sorbet Sparkling Water Beverage	0	0	0	0	0			0	-		355	1	0069000161050	can:355
 Bubly Melted Ice Pop Sparkling Water	0	0	0	0	0				-		355	1	0069000163047
 Dubble Bubble Bubble Gum	333	0	88.9	0	66.7		0	0	-				0059642003511
-Bubly Canneberge	0	0	0	0	0			0	-		355	1	0069000161111
+Bubly Canneberge	0	0	0	0	0			0	-		355	1	0069000161111	can:355
 Bubble gum pop shop	51	0	12.7	0	12.7	0	0	0	-				0180009003766
 Bubble tea	42	0	10.7	0	5.9	0	0		-				0627987406016
 Bubly Watermelon	0	0	0	0	0		0	0	-				0069000158210
-Iögo Nano Bubbles Orange Cream Yogurt With mango Bubbles	80	3	14	1.5	12	0	1	35	-		100		0629025411105
+Iögo Nano Bubbles Orange Cream Yogurt With mango Bubbles	80	3	14	1.5	12	0	1	35	-		100		0629025411105	container:100
 Innocent bubbles	29	0.6	6.7	0	6.1	0.6	0	0	1				5038862338806
 Bubly Blueberry Pomegranate	0	0	0	0	0	0	0	0	4		340	1	0012000190773
 Nestlé Aero Caramel Choc Bubbles	542	5.3	59.3	32	59.3		18	67	4	322 476	15		9300605161337
-Bubble Yum Bubblegum	250	0	60	0	50		0	0	4	129 150c 321	8		03473001
-Bubs Sweet Ovals Banana Toffee	333	0	85.2	0	59.3	0	0	74	4	150c 296 331 903	27		0051756022068
+Bubble Yum Bubblegum	250	0	60	0	50		0	0	4	129 150c 321	8		03473001	piece:8
+Bubs Sweet Ovals Banana Toffee	333	0	85.2	0	59.3	0	0	74	4	150c 296 331 903	27		0051756022068	piece:6.8
 Bubba Turkey Burger	170	19.6	0	9.8	0	0	2.2	250	3	392	112		0704639760044
-Bubbies Mochi Pistachio Ice Cream Wrapped in Sweet Mochi	257	2.9	42.9	8.6	28.6	0	4.3	43	4	150a 410 412	210		0787325201137
+Bubbies Mochi Pistachio Ice Cream Wrapped in Sweet Mochi	257	2.9	42.9	8.6	28.6	0	4.3	43	4	150a 410 412	210		0787325201137	piece:35
 Bubbl'r Wild Cherry Chill'r	1	0	2.3	0	0				4	202 212 330 331 440 960 968		1	0028435600367
-BUBBL'R Antioxidant Sparkling Water passion fruit wond'r	1	0	2.2	0	0			8	4	202 212 330 331 414 440 445 968	355	1	0028435399223
-Bai Bubbles	1	0	2.4	0	0.3	0	0	1	4	296 330 331 960 968	340	1	0852311004594
+BUBBL'R Antioxidant Sparkling Water passion fruit wond'r	1	0	2.2	0	0			8	4	202 212 330 331 414 440 445 968	355	1	0028435399223	can:355
+Bai Bubbles	1	0	2.4	0	0.3	0	0	1	4	296 330 331 960 968	340	1	0852311004594	can:340
 Bubbl'r Pomegranate Acai Refresh'r	1	0	2	0	0		0	6	4	202 212 330 331 440 968	355		0028435399209
 Bubly Blackberry enhanced sparkling water	0	0	0	0	0	0	0	0	4				0012000192760
 Bubly Cherry enhanced sparkling water	0	0	0	0	0			0	4		355	1	0012000190896
 Bubly Grapefruit Sparkling Water	0	0	0	0	0	0	0	0	4		454		0012000190872
 Bubly Lime enhanced sparkling water	0	0	0	0	0	0	0	14	4				0012000190889
-Bubly Pop Black Cherry	6	0	1.1	0	0.8				4	246 330	355	1	0069000162866
+Bubly Pop Black Cherry	6	0	1.1	0	0.8				4	246 330	355	1	0069000162866	can:355
 Bubly Strawberry sparkling water	0	0	0	0	0			0	4		360	1	0012000171529
-Wrigley's Orbit Bubblemint sugarfree gum, bubblemint	167	0	66.7	0	0		0	0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014252
+Wrigley's Orbit Bubblemint sugarfree gum, bubblemint	167	0	66.7	0	0		0	0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014252	piece:1.5
 Bubbies Spicy kosher dills	0	0	0	0				1071	3		28		0038261854360
 Bubblr	1	0	2.4	0	0		0	7	4	202 212 330 331 440 968	340		0028435600350
-Bubly Melted Ice Pop	0	0	0	0	0			0	1		100		0012000231278
+Bubly Melted Ice Pop	0	0	0	0	0			0	1		100		0012000231278	can:100
 BUBS Sour & Sweet Mix	370	0	88.9	0	59.3	0	0		-		27		0076500100045
 Del Monte Bubble Fruit	51	0	13.1	0	11.1	1	0	0	-				0024000254805
 Orange cream Bubly sparkling water	0	0	0	0	0	0	0	0	4				0012000221026
 Rud Eskimos Bubbles	237	3.6	26.6	20	24.8		16	144	-				4823097819463
 Innocent Bubbles Sparkling Lemon Lime	27	0	6.8	0	5.4	0	0	0	1		150	1	5038862333313
-Bubbies Premium mochi ice cream	306	2.8	50	12.5	38.9	0	6.9	42	4	410 412	36		0787325102731
+Bubbies Premium mochi ice cream	306	2.8	50	12.5	38.9	0	6.9	42	4	410 412	36		0787325102731	mochi:36
 Nestlé Aero Peppermint Bubbles	535	3.1	64	29.4	60.4	0.6	17.1	72	4	100 141 322 414			8445290141668
 Bubbly Pineapple Bubly	0	0	0	0	0	0	0	0	4				0012000182884
-Bubbies Mochi Churro	43	0.5	7.6	1.2	5.2	0	0.7	7	4	150a 334 410 412 415 422	210		0787325400486
+Bubbies Mochi Churro	43	0.5	7.6	1.2	5.2	0	0.7	7	4	150a 334 410 412 415 422	210		0787325400486	piece:35
 BUBBL'R Antioxidant Sparkling Water Tropical Dream'r	1	0	2	0	0	0	0	6	4	212 330 331 414 440 445	355	1	0028435600428
-Bubba chicken burger Chicken burger	115	17.7	0	4.4	0	0	0.9	239	3	392	113		0704639660023
+Bubba chicken burger Chicken burger	115	17.7	0	4.4	0	0	0.9	239	3	392	113		0704639660023	burger:113
 Bubbies Hawaii Mochi Ice Cream Green Tea	257	2.9	42.9	8.6	28.6	0	5.7		4	410 412			0787325700234
 Bubly Bounce Citrus Cherry Caffeinated Sparkling Water	0	0	0	0	0	0	0	0	4		355	1	0012000194443
 Bubs Sour and sweet mix	370	0	88.9	0	59.3	0	0	74	4	296 331	27		0076500210041
 Ghost Bubblicious	2	0	0.4	0	0	0	0	6	4	202 211 330 950 955	473	1	0810169608616
 Glee Gum Bubblegum Natural Chewing Gum	5	0	1	0	1		0	0	4	330 414 902 903	1		0649815000104
 Millions Bubblegum	405	0	91	4.4	69	0	4.1	40	4	133 296 330 414 418 466 473			5017375033910
-Target Ice Cream Flavored Bubble Gum	357	0	85.7	0	71.4	0	0	0	4	102 129 133 171 321 422 903	7		0819893018234
-Bubba's Plain Bagels	282	10.6	58.8	1.8	7.1	2.4	0	529	4		85		0039217118147
-Bubbies Mochi - Cookies & Cream	257	3.3	42.9	8.6	30	1	5.2	67	4	322 410 412 500	210		0787325400219
+Target Ice Cream Flavored Bubble Gum	357	0	85.7	0	71.4	0	0	0	4	102 129 133 171 321 422 903	7		0819893018234	piece:7
+Bubba's Plain Bagels	282	10.6	58.8	1.8	7.1	2.4	0	529	4		85		0039217118147	bagel:85
+Bubbies Mochi - Cookies & Cream	257	3.3	42.9	8.6	30	1	5.2	67	4	322 410 412 500	210		0787325400219	piece:35
 Bubbies Prepared Horseradish	0	0	1	0				35	3		5		0038261857620
 Dubble bubble	333	0	83.3	0	83.3		0	0	4	129 321			0059642103433
 Hillcrest Breakfast Bubbles	397	6.7	86.3	1.7	8.7	1.1	0.5	300	3		30		4061462856129
 Kaoriya Mochi bubble milk tea	360	1.5	76.1	5.8	20.2		3.1	32	4	1442 202 322 471			4711931034700
-Original Bubba burger	257	16.8	0	21.2	0	0	8.8	53			113		0704639960062
-Bubba's English Muffins Sourdough	246	10.5	49.1	1.8	1.8			439	4	260 270 282 297 330	57		0039217065120
+Original Bubba burger	257	16.8	0	21.2	0	0	8.8	53			113		0704639960062	burger:113
+Bubba's English Muffins Sourdough	246	10.5	49.1	1.8	1.8			439	4	260 270 282 297 330	57		0039217065120	muffin:57
 Bubba's Wheat Bagels	271	12.5	58.1	2.1	5.5	11.1	0	1	4	282 412	85		0039217118123
 Bubbies Baby Kosher Dill Pickles	50	0	12.6	0	0	0	0	4	3		28		0038261857354
 Bubbies Hawaii General mills triple chocolate cake mix	372	4.7	79.1	4.7	41.9	2.3	2.3	898	4	322 341 415 466 481 500 541 570	43		0016000410015
-Del Monte Bubble Fruit Gel	78	0	18	0	17.2	0.8	0	23	4	160b 327 330 331 401 410 415 418	128		0024000259763
-Wrigley's Bubblemint sugarfree gum, bubblemint	167	0	66.7	0	0			0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014795
+Del Monte Bubble Fruit Gel	78	0	18	0	17.2	0.8	0	23	4	160b 327 330 331 401 410 415 418	128		0024000259763	cup:128
+Wrigley's Bubblemint sugarfree gum, bubblemint	167	0	66.7	0	0			0	4	127 321 322 420 422 500 903 950 951 965	3		0022000014795	piece:1.5
 A Nestle Aer peppermint bubbles Energy 537kJ 128kc	535	3.1	64	29.4	60.4	0.6	17.1	72	4	100 141 322 414	100		8445290750785
 Bubbies Kosher Dill Relish	50	0	12.6	0	0	0	0	4	3		28		0038261857378
 Bubly Dragonfruit Stardust Seltzer	0	0	0	0	0		0	0	4				0012000250514
@@ -127,75 +127,75 @@ Nestlé Aero peppermint & chocolate bubbly mousse	128	5.2	17.8	4					4	100 141 3
 Rico Bubble Milk Tea Bubble milk tea classic	41	0.6	7.7	0.9	7.7	0	0.3		4	471 513			4710587185606
 Arrowhead Sparkling mountain spring water, simply bubbles	0	0	0	0	0			0	1		240	1	0071142002207
 BUBBA burger	186	18.6	0	15	0	0	7.1	58			113		0704639911002
-Bubba Original beef chuck burger	278	16.6	0	23.2	0		9.9	56			151		0704639940040
-Bubba's Home Slice bagels 6, everything with flax seeds	318	11.8	62.4	2.9	7.1	2.4	0	541	4		85		0039217118178
-Bubbies Mochi	257	0.5	46.2	6.7	33.8	0.5	4.3	40	4	410 412	210		0787325400417
-Bubbies Mochi ice cream	257	2.9	42.9	7.1	28.6	0	4.3	43	4	410 412	35		0787325200635
+Bubba Original beef chuck burger	278	16.6	0	23.2	0		9.9	56			151		0704639940040	burger:151
+Bubba's Home Slice bagels 6, everything with flax seeds	318	11.8	62.4	2.9	7.1	2.4	0	541	4		85		0039217118178	bagel:85
+Bubbies Mochi	257	0.5	46.2	6.7	33.8	0.5	4.3	40	4	410 412	210		0787325400417	piece:35
+Bubbies Mochi ice cream	257	2.9	42.9	7.1	28.6	0	4.3	43	4	410 412	35		0787325200635	piece:35
 Charms Blow Pop Bubble Gum Filled Lollipop	389	0	94.4	0	72.2		0	0	4	100 129 133 330 422	18		0014200338634
-Del Monte Bubble fruit peach strawberry lemonade & popping	53	0	12.4	0	10.6	0.9	0	4	4	327 330 401 415 466	113		0024000248774
-Dubble Bubble Crybaby Extra Sour Bubblegum	333	0	83.3	0	66.7		0	0	4	102 110 129 133 1400 321 330	6		0059642131924
-Ice Breakers Ice cubes, bubble breeze	217	0	87	0	87		0	0	4	129 133 321 322 414 421 428 950 951 955 961 965 967	2		03464508
-Marukawa Conf Marukawa, bubble gum	296	0	74.1	0	55.6	18.5	0	0	4	334 414 903	5		0046572808002
-Pocas Instant Bubble Tea Coffee	457	2.9	82.9	11.4	62.9	0	11.4	71	-		35		0850051517299
+Del Monte Bubble fruit peach strawberry lemonade & popping	53	0	12.4	0	10.6	0.9	0	4	4	327 330 401 415 466	113		0024000248774	cup:113
+Dubble Bubble Crybaby Extra Sour Bubblegum	333	0	83.3	0	66.7		0	0	4	102 110 129 133 1400 321 330	6		0059642131924	piece:6
+Ice Breakers Ice cubes, bubble breeze	217	0	87	0	87		0	0	4	129 133 321 322 414 421 428 950 951 955 961 965 967	2		03464508	pieces:2.3
+Marukawa Conf Marukawa, bubble gum	296	0	74.1	0	55.6	18.5	0	0	4	334 414 903	5		0046572808002	box:5.4
+Pocas Instant Bubble Tea Coffee	457	2.9	82.9	11.4	62.9	0	11.4	71	-		35		0850051517299	bag:35
 Trident Bubble gum stick count	263	0	52.6	0	52.6		0	0	4	129 321 322 420 421 422 950 951 967	2		0012546011877
 Trident Watermelon tw bubble gum	263	0	52.6	0	52.6		0	0	4	129 321 322 420 421 422 950 951 967	2		0012546011860
-Wrigley's Extra Classic Bubble Sugarfree Gum	250	0	80	0	0	0	0	0	4	110 129 321 322 420 421 422 950 955	3		02284509
-Charms Assorted Bubble Gum Filled Pops	389	0	94.4	0	72.2		0	0	4	100 129 133 330 422	18		0014200824533
-Dubble Bubble Original Sugar-Free Bubble Gum	333	0	83.3	0	83.3			0	4	129 321 322 420 421 422 903 950 951	6		0059642923277
-Ricolino BubuLubu (unidades)	371	2.9	74.3	7.1	57.1	2.9	7.1	71	4	322 330 331 428 440	35		0074323029062
+Wrigley's Extra Classic Bubble Sugarfree Gum	250	0	80	0	0	0	0	0	4	110 129 321 322 420 421 422 950 955	3		02284509	stick:2.7
+Charms Assorted Bubble Gum Filled Pops	389	0	94.4	0	72.2		0	0	4	100 129 133 330 422	18		0014200824533	pop:18
+Dubble Bubble Original Sugar-Free Bubble Gum	333	0	83.3	0	83.3			0	4	129 321 322 420 421 422 903 950 951	6		0059642923277	piece:6
+Ricolino BubuLubu (unidades)	371	2.9	74.3	7.1	57.1	2.9	7.1	71	4	322 330 331 428 440	35		0074323029062	piece:35
 BUBBA burger Turkey with Sweet Onion	152	17	1.8	8.9	0.9	0.2	1.8	241	3	392	112		0704639760204
-Bubba Burger Beef chuck burgers	225	13.2	0	19.2	0		8	63	1		151		0704639950025
+Bubba Burger Beef chuck burgers	225	13.2	0	19.2	0		8	63	1		151		0704639950025	burger:151
 Bubba Burger Turkey burgers	170	19.6	0	9.8	0	0	2.2	250	3	392	112		0704639760143
-Bubba's Blueberry Flavored Bagels	294	8.2	57.6	2.4	8.2	3.5		471	4		85		0039217118130
-Charms, blow pop, bubble gum filled pops, assorted bubble gum	389	0	94.4	0	72.2			0	4	100 129 133 330 422	18		0014200084531
-Egg shaped bubble gum	375	0	100	0	100			0	4	102 127 133 1400 171 321 414 903	4		0059642132921
+Bubba's Blueberry Flavored Bagels	294	8.2	57.6	2.4	8.2	3.5		471	4		85		0039217118130	bagel:85
+Charms, blow pop, bubble gum filled pops, assorted bubble gum	389	0	94.4	0	72.2			0	4	100 129 133 330 422	18		0014200084531	pop:18
+Egg shaped bubble gum	375	0	100	0	100			0	4	102 127 133 1400 171 321 414 903	4		0059642132921	piece:4
 Health-Ade A bubbly probiotic tea	14	0	2.9	0	0.8			4	1		240	1	0852659948840
-Midwood brands, bubble gum-filled candy canes, strawberry, watermelon	400	0	93.3	0	80	0	0	0	4	102 129 133 1518 171 321 322 330 422	15		0032251172366
+Midwood brands, bubble gum-filled candy canes, strawberry, watermelon	400	0	93.3	0	80	0	0	0	4	102 129 133 1518 171 321 322 330 422	15		0032251172366	piece:15
 Robinson Beverages Boba, Bubble Tea, Green Tea, Lychee Bobas	50	0	11.7	0.6	8.3	0	0	8	4	102 133 202 296 327 330 340 401 415 440 554	240	1	0853409005011
-Sweet Onion Bubba burger	225	15.2	1.3	17.2	0.7		6.6	53			151		0704639980022
+Sweet Onion Bubba burger	225	15.2	1.3	17.2	0.7		6.6	53			151		0704639980022	burger:151
 Bubble Gum	333	0	83.3	0	83.3		0	0	4	102 129 133 330 422			0059642144016
 Bubble milk tea drink	55	1.1	9.4	1.4	8.9	0	0.9		4	102			4710587181677
 Peach bubly	0	0	0	0	0			0	4				0012000171291
 Simply bubbles sparkling natural spring water	0	0	0	0	0			0	1		240	1	0075720000012
-Sun Sip Dr. Bubbles Flavor	11	0	2.8	0	1.8	0.9		0	4	296 334	326		0811184032134
+Sun Sip Dr. Bubbles Flavor	11	0	2.8	0	1.8	0.9		0	4	296 334	326		0811184032134	can:326
 Bubbl'r Tropical Dream'r	1	0	2.3	0	0	0	0		4	202 212 330 331 414 440 445 960 968			0028435600435
 Bubly - Coconut Pineapple	0	0	0	0	0		0	0	4				0012000206856
-Bubly Burst Sparkling Water Beverage	2	0	0.1	0	0.1			1	4	212 296 330 950 955	500	1	0012000230691
+Bubly Burst Sparkling Water Beverage	2	0	0.1	0	0.1			1	4	212 296 330 950 955	500	1	0012000230691	bottle:500
 C4 Energy C4 Bubblegum Millions	3	0	0	0					-		100	1	5056569902526
 Cotton candy bubble gum	312	0	75	0	62.5	0	0	0	4	129 321 322			0034000711543
 Dubble Bubble Hometun baseball bubbke gum	333	0	88.9	0	88.9			0	-				0059642005805
 Inotea Bubble Tea	55	1.2	9.2	1.4	8.8		1	43	-		490	1	0860002780009
 Pocas Taiwan classic bubble tea	54	1	9.4	1.4	8.8		0.8	39	4	160a 340 407 452 471 500	490	1	0850023692160
 Rico Bubble Milk Tea Brown sugar bubble milk tea	48	0.9	8.6	1.1	8.3		0.6		-				4710587181257
-Sodastream Bubly Burst Peach Mango	28	0	5.6	0	0			361	4	1520 202 212 296 330 331 385 414 950 955	18	1	0810055455201
+Sodastream Bubly Burst Peach Mango	28	0	5.6	0	0			361	4	1520 202 212 296 330 331 385 414 950 955	18	1	0810055455201	bottle:428.6
 Bubbly Probiotic Tea	17	0	3	0	3		0	0	3		237	1	0851861006287
-Bubbie’s Kosher Dill Pickle Chips	0	0	0	0				1071			28		0038261857705
-Bubble gumballs	333	0	83.3	0	66.7			0	4	129 321 322 422 951 962	6		0042897660561
+Bubbie’s Kosher Dill Pickle Chips	0	0	0	0				1071			28		0038261857705	slice:4.7
+Bubble gumballs	333	0	83.3	0	66.7			0	4	129 321 322 422 951 962	6		0042897660561	piece:6
 Kombucha a bubbly probiotic tea	17	0	3.8	0	3			4	3		237	1	0851861006348
 Possmei Bubble Tea Mix, Coconut	500	3.3	66.7	26.7	46.7	3.3	20	51			30		0885175000792
 Tiki Sunrise - Bubly Sparkling Water	0	0	0	0	0			0	-		355	1	0012000250422
 Bubly Bellini Bliss	0	0	0	0	0	0	0	0	4				0012000214301
 Bubbies Red, Ripe Strawberry	257	2.9	42.9	7.1	28.6	0	5.7		-				0787325700739
 Bubly Blood Orange Grapefruit	3	0	0	0	0		0	0	-				0012000205668
-Bubs Collagen Peptides (Bovine)	350	90	0	0				400	-		10		0810121880180
-Bubs Natural Unflavored Bubs Boost Creatine Monohydrate	0	0	0	0					-		5		0810121880531
+Bubs Collagen Peptides (Bovine)	350	90	0	0				400	-		10		0810121880180	fl oz prepared:0.8
+Bubs Natural Unflavored Bubs Boost Creatine Monohydrate	0	0	0	0					-		5		0810121880531	scoop:5
 Bubs Naturals Halo Creamer	700	10	20	70	0	0	70	150	-		10		0810121880456
-Bubs Sour Skalle Lemon Raspberry	370	0	88.9	0	66.7	0	0	74	-		27		0051756023065
+Bubs Sour Skalle Lemon Raspberry	370	0	88.9	0	66.7	0	0	74	-		27		0051756023065	piece:6.8
 Del Monte Bubble fruit sour apple watermelon	51	0	13.1	0	11.1		0	0	-				0024000252382
 Del Monte Quality Bubble Fruit	51	0	12.1	0	11.1	0	0		-				0024000252405
 Dubble bubble assorted flavors reusabletub peanut free	5	0	1.3	0	1			333	-				0059642164007
-Ghost Bubbalicious strawberry splash	1	0	0.2	0	0	0	0	6	-		473	1	0810028297722
+Ghost Bubbalicious strawberry splash	1	0	0.2	0	0	0	0	6	-		473	1	0810028297722	can:473
 Joyba Bubble Tea Strawberry Lemonade Green Tea	37	0	8.7	0	8.5				-				0024000254478
 Latin grill veggie bubba burger	153	5.9	24.7	4.1	4.7		0.6	353	-				0704639932007
 Taiwan Classic Bubble Tea Coffee With Tapioca Pearls	56	0.6	11	0.8	10	0	0.6	51	-		490	1	0850051517114
 Cadbury Biscoff bubble	549	4.5	59.7	32.8	47.8	1.5	17.9		-		34		57040219
 Bubbly Water Lemon Sorbet	0	0	0	0	0			0	-		355	1	0012000220999
-Bubs Natural Hydrate Or Die Electrolytes Lemon	333	0	66.7	0	58.3	0		5417	-		12		0810121880487
-Del Monte Pineapple Bubble Fruit Gel	78	0	18.8	0	17.2	0.8	0	23	-		128		0024000259770
-Double Bubble Very Cherry Gumballs	375	0	87.5	0	75			0	-		8		0059642135571
+Bubs Natural Hydrate Or Die Electrolytes Lemon	333	0	66.7	0	58.3	0		5417	-		12		0810121880487	stickpack:12
+Del Monte Pineapple Bubble Fruit Gel	78	0	18.8	0	17.2	0.8	0	23	-		128		0024000259770	cup:128
+Double Bubble Very Cherry Gumballs	375	0	87.5	0	75			0	-		8		0059642135571	piece:8
 Taiwan Classic Taro Bubble Milk Tea	294	0	60	5.3	45.9	0	4.7	41	-		85		0850006748044
-Trader Joe's Bubble Waffles	340	3	58	11	18	1	7	320	-		100		00779913
-Waffles, blueberry bubbles	286	5.7	40	11.4	7.1	1.4	2.9	429	4	322 341 500 541	70		0038000156120
+Trader Joe's Bubble Waffles	340	3	58	11	18	1	7	320	-		100		00779913	waffle:50
+Waffles, blueberry bubbles	286	5.7	40	11.4	7.1	1.4	2.9	429	4	322 341 500 541	70		0038000156120	waffle:35
 Bubba moni bagles	314	8.6	57.1	2.9	2.9	2.9	0	571	-		105		0039217043623
 Bubble Tea Taro	50	0.9	8.7	1.3	8	0	0.7		-				0850023692184
 Bublin	416	8.8	72.1	9.7	10.5	2.5	0.9	360	-				4820027554494
@@ -212,11 +212,11 @@ Dairyfine Bubbly orange	542	5.7	59	31.5					4	160c 322			4088600208794
 Matcha Bubble Tea	228	0.8	44.8	5.3	21.1		5.2		4	1412 160b 340 452 471 481			4711203782070
 Robby bubble Raspberry	40	0	10	0	10		0		-			1	8595004610420
 Specially Selected Bubbly Battered Cod Fillets	185	11.7	14.6	8.8	1.9	0.2	0.7	240	-		168		4061463097248
-Luscombe Elderflower Bubbly	24	0.1	4.9	0.4	4.9		0.2	40	-		320	1	5029212500516
+Luscombe Elderflower Bubbly	24	0.1	4.9	0.4	4.9		0.2	40	-		320	1	5029212500516	can:320
 Breakfast bubbles	397	6.7	86	1.7	8.7		0.7	300	-				4088700157985
 Bubblegum Flavour Millions	405	0	91	4.4	69		4.1	40	-				5017375533489
 barr Bubblegum 2lit	0	0	0	0	0	0	0	1	4	330 955		1	5000382114246
-Nestlé Aero Mint Choc Bubbles	518	5.3	60	31.3				67	4	141 322 476	15		9300605062559
+Nestlé Aero Mint Choc Bubbles	518	5.3	60	31.3				67	4	141 322 476	15		9300605062559	row:15
 No MSG Noe Roysters BUBBLED CHIPS T-BONE STEAK FLA	538	4.8	57.1	31.9	2.4	3.3	2.9	2	4	471	21		5000237139776
 Huer Sour Bubblegum	350	7.5	77.5	0	57.5	0	0	38	4	129 133 171 296 297 330 334 428	40		0771047597418
 M&S Food Bubble & Squeak Cakes	155	2	17	8.2	1.9	2.6	0.7	212	3				29297788
@@ -228,62 +228,62 @@ Aero Nestlé Peppermint Bubbles 230g	530	5.2	60.8	29.2	60.3	1.5	17.4	80	4	100 14
 Lidl Bubblegum Lollies	113	2.4	22.1	1.5	19.1		1.3	60	4	100 162 330 410 412 415 471		1	4056489270461
 Seasons Pride Bubble N Squeak	223	3	21.4	13.5	1.6	2.6	1	399	4	415	77		4088700074510
 Swizzels Squashies Bubble Gum Flavour	350	2.5	82.5	0	62.5		0		4	330 331 428 903			0662572451163
-Bubsy Bubs Tutti Frutti	370	0	88.9	0	66.7	0		74	4	133 296 331	27		0076500080200
+Bubsy Bubs Tutti Frutti	370	0	88.9	0	66.7	0		74	4	133 296 331	27		0076500080200	piece:6.8
 C4 Millions Bubblegum Energy Drink	3	0	0	0					-		500	1	5056569901635
 Sour bubblegum bottles	329	6	76	0	62		0		4	296 330			0679079491240
 Barr Bubblegum fizzy drink	2	0	0	0	0	0	0		-			1	5000382113256
-Bubbie's Biscotti Belgian Chocolate Marble Handcrafted Artisnal Biscotti	476	7.1	61.9	21.4	33.3	2.4	10.7	357	-		42		0628055893660
+Bubbie's Biscotti Belgian Chocolate Marble Handcrafted Artisnal Biscotti	476	7.1	61.9	21.4	33.3	2.4	10.7	357	-		42		0628055893660	biscotti:42
 Chapman's Bubble Gum Ice Cream	118	0.6	16.3	5.6	12.4	0	3.9	19	-		180		0062942010684
 Dubble Bubble Fizz'n Fizzing Bubble Gum	357	0	85.7	0	85.7		0	429	-				0062851370022
 Huba Bubba Bubble gum	300	0	80	0	80		0	0	-				0064900431272
-Iögo Banana Yogurt With Mango Flavoured Bubbles	80	3	14	1.5	12	0	1	35	-		100		0629025412157
+Iögo Banana Yogurt With Mango Flavoured Bubbles	80	3	14	1.5	12	0	1	35	-		100		0629025412157	container:100
 Popa Boba Peach And Strawberry Pops Boba Bubble Tea	38	0	9.4	0	9.2			12			320	1	5060193939087
 Tic tac bubble gum	333	0	66.7	0	66.7		0	0	-				0062020220981
 Waitrose Bubbly beer battered Scottish haddock fillet	220	14.7	13.5	11.6	0.5	1.2	1.2	216	-				5000169497012
 Western Family Just bubbles sparkling water	0	0	0	0	0	0	0	0	1				0062639343255
 Original flavour bubble gum	333	0	83.3	0	66.7		0	0	4	127 129 321			0059642927312
 Swizzels Drumstick Squashies Bubblegum	352	3.4	82.8	0.1	79.8		0.1	40	-				5010478354692
-Bubly Blackcurrant Sparkling Water	3	0	0.8	0	0	0	0	8	-		100		9313820002798
+Bubly Blackcurrant Sparkling Water	3	0	0.8	0	0	0	0	8	-		100		9313820002798	m:1
 Bubble Mint	550	6.6	58	32	58	1.2	20	124	4	100 141 322			4088600208787
-Angel Delight Bubble Jelly	66	0.3	16.1	0.3	16	0.6	0		-		130		5000354929755
-Bobba Thé Aux Perles Bubble Tea	25	0.3	6.5	0	3.7	1.4	0	8	-		355	1	4684670090026
+Angel Delight Bubble Jelly	66	0.3	16.1	0.3	16	0.6	0		-		130		5000354929755	pot:130
+Bobba Thé Aux Perles Bubble Tea	25	0.3	6.5	0	3.7	1.4	0	8	-		355	1	4684670090026	bottle:355
 Bubble Tea 123 Passion Fruit Juicy Pearls	82	0	20.4	0	17.3	0	0	10	-		98		0816432000330
 Bubblicious fraise	321	0	76.9	0	64.1		0	0	-				0057700140000
 Bubbly ananas	0	0	0	0	0		0	0	-			1	0069000158173
 Buble tea	70	0.1	17	0	15	0	0		-				0627987406009
-Bubly Pop	4	0	0.6	0	0.6				-		355	1	0069000162972
+Bubly Pop	4	0	0.6	0	0.6				-		355	1	0069000162972	can:355
 Bubly Pop - Berry	3	0	0.6	0	0.6				-		355	1	0069000162767
 Easter bubble gum eggs / oeufs de pâques	300	0	90	0	70	0	0	0	-				0667888123186
 Hill Mochi Bubble Tea Mochi	333	0	80	0	33.3	0	0	33	-		15		4710623832532
 Mango Bubly	0	0	0	0	0		0	0	-			1	0069000154908
 Candy Bites Fizzy Bubblegum Bottles	338	6	77	0.3	52		0	52	-				1000040674703
-Diesel Brown Sugar Bubble Tea Protein Powder	367	90	0	0	0	0	0	133	-		30		0699097756046
-No Name Kaiser Bubs	261	8.7	54.8	1.7	3.5	2.6	0.4	461	-		115		0060383077808
-Bubbies Bread and Butter Chips Snacking Pickles	67	0.7	16.7	0	16.7			383	-		30		0038261957504
+Diesel Brown Sugar Bubble Tea Protein Powder	367	90	0	0	0	0	0	133	-		30		0699097756046	scoop:30
+No Name Kaiser Bubs	261	8.7	54.8	1.7	3.5	2.6	0.4	461	-		115		0060383077808	petit pain:115
+Bubbies Bread and Butter Chips Snacking Pickles	67	0.7	16.7	0	16.7			383	-		30		0038261957504	slice:5
 Ballistic Dry Scoop - Grape Bubble Butt	0	0	0	0					-		7		0845092001005
-Bubbies Sauerkraut And Hot Peppers	9	0.7	3.3	0	0	3.3	0	1000	-		30		0038261954473
+Bubbies Sauerkraut And Hot Peppers	9	0.7	3.3	0	0	3.3	0	1000	-		30		0038261954473	cup:120
 Bubbie’s Biscotti Salted Caramel Thins	314	5.7	65.7	2.9	45.7	0	0	657	-		35		0628055893349
 Bubbleology Taro Milk Bubble Tea	315	1.3	70.7	2.7	30.7	0	1.3	1405	-		75		5060113919465
 Bubi’s Dipping Sauce Spicy Garlic Kick	500	1.8	7.1	53.6	3.6	0	8.9	429	-		28	1	0628504480335
 Bubly Mini	0	0	0	0	0				-		222	1	0069000161777
-Bubly Small Can	0	0	0	0				0	-		222	1	0069000163207
+Bubly Small Can	0	0	0	0				0	-		222	1	0069000163207	can:222
 Bubs Sour Foam Candy	351	0.4	87	0	61			100	-		100		7393077081700
-Canadian Protein Whey Protein Concentrate - Brown Sugar Bubble Tea	397	75	6.2	6.2	6.2	0	6.2		-		32		0723849947427
-Diesel New Zealand Whey Isolate Brown Sugar Bubble Tea	367	90	0	0	0	0	0	133	-		30		0699097300522
-Evergreen Bubble Milk Tea	58	1	11.2	0.8	8.3	0	0.4	27	-		480	1	0081652106562
-Evergreen Matcha Bubble Milk Tea	50	0.8	10	0.8	7.5	0	0.4	25	-		480	1	0059354106166
+Canadian Protein Whey Protein Concentrate - Brown Sugar Bubble Tea	397	75	6.2	6.2	6.2	0	6.2		-		32		0723849947427	scoop:32
+Diesel New Zealand Whey Isolate Brown Sugar Bubble Tea	367	90	0	0	0	0	0	133	-		30		0699097300522	packet:30
+Evergreen Bubble Milk Tea	58	1	11.2	0.8	8.3	0	0.4	27	-		480	1	0081652106562	container:480
+Evergreen Matcha Bubble Milk Tea	50	0.8	10	0.8	7.5	0	0.4	25	-		480	1	0059354106166	contenant:480
 Gianni's TwistyPop Bubblegum	153	0.4	33.9	1.5	26.7		1.1		-		72		4069365419816
 Gruvi Bubbly Rose Alcohol Free Sparkling Wine	22	0.2	5.1	0	4.7		0	1	-		275	1	0628504959510
-Johnvince Foods Milk Chocolate Mini Airy Bubbles	538	5.1	61.5	28.2	59	2.6	17.9	90	-		39		0064777137864
+Johnvince Foods Milk Chocolate Mini Airy Bubbles	538	5.1	61.5	28.2	59	2.6	17.9	90	-		39		0064777137864	piece:3.5
 Kalev Anneke Milk Chocolate With Bubbles	534	7.3	53	32	53		20	90	-		65		4740012601128
 Klkw Taro Flavour Bubble Tea	150	0	35	0	20	0	0	45	-		40		6954769043546
-Kosa Brown Sugar Bubble Tea	47	0.8	8.2	1.2	7.3	0	0.8	37	-		490		0812582000213
-Loblaws Milk Chocolate Mini Airy Bubbles	538	5.1	61.5	28.2	59	2.6	17.9	90	-		39		0064111137864
-Savoursmiths Bubbly Wine And Serrano Pepper Potato Chips	478	6.4	53	27	2.6	6.4	2.4	720	-		50		5060657220799
-Sélection Bubblegum Flavour Bottles	325	5	77.5	0	62.5			50	-		40		0059749994880
-The Pop Shoppe Soda, Bubblegum	51	0	12.7	0	12.7	0	0	0	-		355	1	0180009000376
+Kosa Brown Sugar Bubble Tea	47	0.8	8.2	1.2	7.3	0	0.8	37	-		490		0812582000213	can:490
+Loblaws Milk Chocolate Mini Airy Bubbles	538	5.1	61.5	28.2	59	2.6	17.9	90	-		39		0064111137864	piece:3.5
+Savoursmiths Bubbly Wine And Serrano Pepper Potato Chips	478	6.4	53	27	2.6	6.4	2.4	720	-		50		5060657220799	chip:2.8
+Sélection Bubblegum Flavour Bottles	325	5	77.5	0	62.5			50	-		40		0059749994880	morceaux:6.7
+The Pop Shoppe Soda, Bubblegum	51	0	12.7	0	12.7	0	0	0	-		355	1	0180009000376	bottle:355
 The Real Candy Bubble Gum Flavour Nougat	371	0.4	90.9	0.6	64.8		0.4	4	-		100		5037448509548
-Zarky's Small Sub Bubs	313	7.2	59	4.8	4.8	2.4	0.4	542	-		83		0771633605640
+Zarky's Small Sub Bubs	313	7.2	59	4.8	4.8	2.4	0.4	542	-		83		0771633605640	bun:83
 Bubble Tea Pineapple Cake	440	4	68	18	12	0	10	180	-				4712070171172
 Bubble tea pudding and boba pearls	150	3.3	26.7	4.2	20	0	4.2		-				0058779143329
 Bubbly rose	17	0	3.8	0	3		0	0	-				0811184030314

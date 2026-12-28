@@ -1,7 +1,7 @@
 Mercadona Muesli CRUNCHY	401	8.8	52	12	3.2	23	1.4	32	4				8402001010873
 Yaourt Grec Muesli - Jaouda - 110g	140	3.3	16.1	7	9		4	0	3		110		6111242103702
 Bjorg Muesli Raisin,datte,figue	352	11	59	5.8	14	10	0.9	12	3		60		3229820129488
-Alpen Muesli No Sugar Added	360	12	70	6	10	11	1	125	3		100		0055712465777
+Alpen Muesli No Sugar Added	360	12	70	6	10	11	1	125	3		100		0055712465777	cup:100
 Bjorg Muesli avoine chocolat	386	12	63	8.8	8.2	7.1	3.2	20	4	414			3229820769165
 Bjorg Muesli Superfruits Raisins, Cassis, Cranberry, Myrtille	359	12	60	6	13	10	0.9	16	3		70		3229820782560
 The Jordans & Ryvita - A Division of ABF Grain Products Muesli 36% fruits noix & graines	373	9.3	60.7	8.4	18.9	8.5	2.8	12	1		100		5010477348630
@@ -50,7 +50,7 @@ T&C Bio Muesli noisettes, raisins, seigle complet, blé sans sucres ajoutés	369
 Bio Village Muesli croustillant 3 noix	446	11	64	15	17	7.6	1.8	4	3		40		3564707186315
 Activia Fibres mix&go³ Muesli Fruits Rouges & Graines de Chia	110	5.9	15.7	2.6	10.6	1.9	1	44	4		172		3033491402807
 Jordans 4 Nut Medley Morning Muesli	375	10	57.5	10	18.3	8.3	1.7	8	1		120		0737282363157
-Kroger Muesli	334	8.7	69.1	2.7	5.4	6	0.4	5	4		60		0011110138835
+Kroger Muesli	334	8.7	69.1	2.7	5.4	6	0.4	5	4		60		0011110138835	cup:60
 Dorset cereals Pecan&almond muesli crunch	459	13.2	52.1	20.3	10.3	7.6	3.4	32	4	322			5018357803842
 Crownfield Muesli croustillant	469	11.1	58	19.7	16	7.6	2.4	80	3	306	62		20775025
 Terres & Céréales Bio Muesli Croustillant Chocolat Proteines	210	7.4	29	6	6.8	4.9	1.1	4	3		50		3421557921148
@@ -60,18 +60,18 @@ Dorset Muesli fruit & nut	377	9.1	64	7.7	19	7.2	1	20	1		100		5018357805563
 Muesly Muesli Crunchy 4 noix	458	10	61	18	18	6.1	1.8	24	4	306	45		3580281080115
 Crownfield Muesli Bars Chocolate	343	7.6	68	9	1.5	6.2	2.5	104	4	322 422 965	25		20422684
 Bob's Red Mill Old Country Style Muesli Whole Grain Hot Or Cold Cereal	400	11.4	65.7	8.6	14.3	11.4	0	0	3		35		0039978011039
-Bob's Red Mill Muesli	429	11.9	64.3	11.9	14.3	9.5	2.4	0	3		42		0039978003669
+Bob's Red Mill Muesli	429	11.9	64.3	11.9	14.3	9.5	2.4	0	3		42		0039978003669	cup:126.1
 Chabrior Muesli crisp 5 Fruit	426	8.8	63.4	13.6	21.4	7.4	6.4	68	4	220 330	45		3250392415068
 Jordans Natural Muesli	354	12	62.6	3.6	15.8	11.6	0.7	12	1				5010477338679
 Galletas Gullon Digestive Muesli	462	7.5	64	18	21	7	2	280	4	330 422 440 500 503	12		8410376026979
 Carrefour BIO Muesli de superfrutas sin azúcares añadidos	350	9.4	64	4.5	13	9	0.7	8	3				3560071407537
-Dorset Cereals Simply Nutty Muesli	373	10	64.5	6.4	14.5	8.2	0.9	9	-		110		0814930010486
+Dorset Cereals Simply Nutty Muesli	373	10	64.5	6.4	14.5	8.2	0.9	9	-		110		0814930010486	cup:110
 Muesli croustillant 3 noix	452	10	61	11	13	7.3	1.7	4	3				3256228721556
 Maison Pâtissière Muesli Crunchy 2 Chocolats	453	9.1	62	17	22	6.5	5.1	52	4	306 322	45		3580281080108
 Dorset Muesli Fantastically Fruity	360	8.4	68.9	4	48.9	7.6	1.3	18	3	220 330	45		5018357805587
 Charles Vignon Muesli bio croustillant 3 chocolats	474	10	59	20	18	8.1	5.5	8	3				3111902100020
 Bakalland Crunchy muesli	406	8	65	11	28	7.4	3.9	32	4	220 223	50		5900749610339
-Trader Joe's Muesli	433	15	56.7	16.7	8.3	5	2.5	0			60		00565806
+Trader Joe's Muesli	433	15	56.7	16.7	8.3	5	2.5	0			60		00565806	cup:120
 Marque Repère Muesli croustillant tout chocolat	444	9.6	64	15	20	8.7	6	20	3				3564707186278
 T&C Terres & Céréales BIO Muesli Croustillant 7 Fruits	436	8.4	64	15	24	6.7	4.4	0	3		50		3421557501890
 Terres & Céréales Bio Muesli croustillant chocolat	437	9.7	65	13	21	8.5	4.6	28	3				3421557502774
@@ -92,8 +92,8 @@ Favrichon Muesli croustillant Amande vanille	462	10	60	18	15	6.9	1.9	4	3		45		31
 Sainsbury's Nutty Muesli	392	10.9	57.9	11.3	15.7	7.7	2.4	0	1		45		00253352
 Muesli chocolat	394	11	66	7.3	5.4	10	2.8	8	3		45		3256228719447
 Dorset Cereals Dorset Cranberry, Cherry & Almond Muesli	383	10	63.3	8.3	23.3	6.7	0.8	8	3		60		0814930010103
-Holos Organic overnight muesli 4x Maple and almonds 4x vanilla	389	22.2	52.2	13.3	8.9	12.2	1.7	256	4		90		0628011283443
-Dorset Cereals Dorset Fabulous High Fibre Muesli	391	9.1	62.7	10.9	21.8	7.3	4.5	9			110		0814930010097
+Holos Organic overnight muesli 4x Maple and almonds 4x vanilla	389	22.2	52.2	13.3	8.9	12.2	1.7	256	4		90		0628011283443	pouch:90
+Dorset Cereals Dorset Fabulous High Fibre Muesli	391	9.1	62.7	10.9	21.8	7.3	4.5	9			110		0814930010097	cup:110
 Strawberries & Vanilla Granola Knusper-Muesli by Familia	435	22	50	14	5	10	3.4	124	4				7610023000814
 Carrefour France Muesli fruits	366	10	61	6.9	13	9.9	1	8	4	322			3560071407506
 Lidl Muesli Crunchy 0%	423	11.2	64.9	13.4	0.9	8.1	1.7	0	4	306 965	50		4056489167853
@@ -127,7 +127,7 @@ Carrefour BIO Muesli 6 frutas	444	7.6	62	17	24	6.2	4.8	8	3	392			3560071407742
 Kelly's Muesli aux fruits	366	9.5	62.4	6.8	16.3	8.6	3.7	8	1		100		6111250477703
 Lidl High Protein Muesli	442	29.2	47.5	14	14.1	4.8	3.2	39	4	322	50		4056489936183
 Sainsbury's Swiss style muesli	374	11	65.5	5.8	14.7	7.8	0.9	12	4		45		01771879
-Happy Farms by ALDI Muenster Deli-Sliced Cheese	381	23.8	0	28.6	4.9	0	19	619	4	160b	21		4099100001068
+Happy Farms by ALDI Muenster Deli-Sliced Cheese	381	23.8	0	28.6	4.9	0	19	619	4	160b	21		4099100001068	slice:21
 Zon Natura Muesli Rood Fruit	358	11	61	5.7	68.4	4.1	0.3	5	3		35		8711812411893
 Sunsol Low Sugar Toasted Muesli apple & cinnamon	419	11.6	56.5	12.9	4.4	14.8	2	3	4		50		9326666710642
 Prix Muesli croccante con Cioccolato Fondente e Nocciole	284	5.4	40.2	12.2	14.8	4.2	4		-		50		8032974018400
@@ -149,11 +149,11 @@ Alpen Muesli Cereal No Sugar Added	358	11.6	73.7	5.3	8.4	11.6	1.1	5	3		95		00557
 M&S Eat Well Fruit and Multigrain Muesli	419	11.5	70.7	8	16.2	9.3	2	32	1		45		29493999
 Dorset cereals Fruit & nut mueslu crunch	406	11.5	60.9	11.4	19.2	6.8	1.7	40	4	220 322			5018357803866
 President's Choice Müesli érable	402	9.3	71	10.3	17.8		2.3	47	4				0060383214159
-Blue Menu Original Müesli	354	9.4	74	4.2	13.5	8.3	1	94	-		96		0060383214142
+Blue Menu Original Müesli	354	9.4	74	4.2	13.5	8.3	1	94	-		96		0060383214142	cup:96
 Grillon d'Or Muesli Fruits	354	9.7	61	5.4	15	11	1.2	4	3				3421557108099
 Bjorg Muesli Protéines Légumineuses	373	14	58	7.2	9	10	1.6	36	3		375		3229820803913
 Favrichon Muesli croustillant cranberry, myrtille & framboise	424	7.6	66.7	12.9	22.2	7.5	1.6	9	3	392	45		3111900350755
-Holos organic overnight muesli CINNAMON FRENCH TOAST	400	22.2	53.3	13.3	10	11.1	1.7	244	-		90		0628011283160
+Holos organic overnight muesli CINNAMON FRENCH TOAST	400	22.2	53.3	13.3	10	11.1	1.7	244	-		90		0628011283160	sachet:90
 Muesli floconneux 25% de fruits et noix	352	11	61	5.5	16	9	0.8	4	3				3256220368339
 Jordans Special Muesli	362	9	63	6.6	19	8.5	1.8	0	1		45		5010477370396
 Alpen Original Muesli Recipe	396	11	66	5.5	21	7.7	0.9	98	3		100		5010029231199
@@ -165,18 +165,18 @@ Tasti Chewy Muesli Squares	401	6.9	57.9	12.4	14.9	8.6	3.2	81	4	120 1200 322 332 
 Albert Heijn AH Krokante Muesli Proteïne	407	21	36	15	2.7	22	3.3	20	4	306	350		8719587238295
 Bio & Me Muesli Fruit & Nut	390	9	70	6	8.5	10	1.1	12	4				5060853640698
 Crownfield Fruit & Nut Muesli	347	9.6	66.4	3.1	12.7	8.2	0.4	9	1		45		4335619183100
-Bio-Familia Ag Swiss Müesli No Added Sugar	386	10.5	64.9	6.1	12.3	8.8	0.9	9	1		57		0072762012140
+Bio-Familia Ag Swiss Müesli No Added Sugar	386	10.5	64.9	6.1	12.3	8.8	0.9	9	1		57		0072762012140	cup:114
 Life Smart Muesli	375	10	70	6.2	16.2	6.2	1.9		4	322	80		0059749985161
-Mueller's Elbows	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002133
+Mueller's Elbows	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002133	cup:112
 Tasti Chewy Muesli Squares Double Choc	404	7.5	56.4	13.2	13	9.8	4.2	87	4	1200 322 422 471 492	35		9403110066767
-Sargento Sliced Muenster Cheese	381	23.8	0	28.6			19	667	4	160b	21		0046100001073
-Mueller's Lasagna	360	12	74	2	4	4	0	0	1		50		0029200003017
+Sargento Sliced Muenster Cheese	381	23.8	0	28.6			19	667	4	160b	21		0046100001073	slice:21
+Mueller's Lasagna	360	12	74	2	4	4	0	0	1		50		0029200003017	noodle:25
 Waitrose & Partners Bircher Muesli	373	10.9	60.6	8	19.1	7.7	1.2	12	1				5000169163894
 dmBio Muesli, Swiss-style Bircher	382	11	60	11	14	22.8	1	8	1		40		4070765023046
 Muesli croustillant chocolat au lait	460	8.1	66	17	24	6.4	4.8	196	4	306 322 471	45		3256224124887
 Holie's Crunchy Muesli Protein Chocolate	466	25	32	23	3.1	1	2.9	108	4		500		8721398329468
-Crownfield Muesli Bar Chocolate with Sweetener	349	7.7	68	9.3	1.5	5.2	5	114	4	322 422 965	25		4056489204060
-Tasti Protein Muesli Bar Double Choc	394	20	56.6	11.1	17.1	10.3	3.1	171	-		35		9403110066729
+Crownfield Muesli Bar Chocolate with Sweetener	349	7.7	68	9.3	1.5	5.2	5	114	4	322 422 965	25		4056489204060	riegel:25
+Tasti Protein Muesli Bar Double Choc	394	20	56.6	11.1	17.1	10.3	3.1	171	-		35		9403110066729	bar:35
 Pilos Yoghurt Muesli	142	3.3	22.6	4	13.3	1	2.8	0	-				5900197033322
 Auchan Muesli croustillant 3 chocolats	436	10	67	13	22	6.8	2.8	68	4	306 322	45		3596710548859
 Activia Mix&Go Müesli Cacao, Noisettes	112	5.6	14.9	3	9.8	1.7	1.2	60	4		170		3033491592867
@@ -220,15 +220,15 @@ Aldi Crunchy Muesli Choco-Amaranth	440	10	62	15	17	8.6	5.6	132	4	322			406870664
 Mueller's Protein Penne	339	18	68	2	2	9	0	115	4				0029200001136
 Premium Raisin & Nut Muesli	240	7	39	6	6		2	0	1				4099100106336
 my muesli LOW SUGAR BERRY CRUNCH	413	12.3	54.6	13.5	3.8	12	2.2	12	-				4251680814876
-Deutsche Kuche Triple Chocolate Muesli	467	10	70	16.7	16.7	8.3	6.7	250	4	322	60		4061462603402
+Deutsche Kuche Triple Chocolate Muesli	467	10	70	16.7	16.7	8.3	6.7	250	4	322	60		4061462603402	cup:90
 Finlandia Muenster Premium Cheese Slices	357	21.4	3.6	28.6	0	0	17.9	857	4	160b			0673803313464
-Mueller's Large Sea Shells	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002157
-Michele's Toasted Muesli	464	14.3	46.4	25	14.3	10.7	5.4	0	3		28		0793573321015
+Mueller's Large Sea Shells	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002157	cup:74.7
+Michele's Toasted Muesli	464	14.3	46.4	25	14.3	10.7	5.4	0	3		28		0793573321015	cup:112
 Bio+ Muesli crocante	431	9.4	66	13	22	6.2	1.4	12	-				4068264002167
 Fiorix Muesli croccante con Frutti di Bosco	457	10	71.7	14	6	8.3			-		30		8032974018448
 Herkuless Muesli Bar	396	8.4	52	14.8	22.4	14.8	5.6	188	-		25		4750020001629
 Ravensbergen Muesli+ Chocolate	364	5.6	64.8	9.2	16.8	4	3.6	440	-		25		8721300870149
-Vitanella Muesli Bar żurawina brusnica veľkoplodá	398	7.8	65	10	30	4.5	1.2	60	-		40		5900749659970
+Vitanella Muesli Bar żurawina brusnica veľkoplodá	398	7.8	65	10	30	4.5	1.2	60	-		40		5900749659970	bar:40
 Krokante muesli met rozijnen	404	9.6	62.5	9.9	15.3	13	1.5	0	-				8710871403023
 Alara Crispy Fruit Muesli	357	7.7	67	4.6	21	8.4	2.5	8	1				5016786002294
 Alara Organic Fruits & Seeds Muesli	407	11	63	10.2	15	10	1.3	12	1				5016786001792
@@ -239,19 +239,19 @@ Jordans Muesli Matin Biologique	382	7.3	61.8	9.1	10	5	3.6	10	3		55		073728234815
 Asda Swiss Style Muesli	367	10	66	5	15	8.4	0.9	20	4		40		5063089875582
 Waitrose Nutty Muesli	419	12.8	54.2	15	1.5	8	1.8	12	1		100		5063210015849
 Mestemacher Honey Crunch Muesli	352	9.9	67.6	11.3	18.3	8.5	2.8	7	3		71		0084213017376
-Musli-land Whole grain muesli	345	10.9	60	6.4	10.9	10.8	0.9	0			120		0740699016073
+Musli-land Whole grain muesli	345	10.9	60	6.4	10.9	10.8	0.9	0			120		0740699016073	cup:120
 Sunsol Low Sugar Natural Muesli almond, cashew macadamia & walnut	438	13.2	48	19.2	1	10.2	2.6	10	1		50		9326666610416
 Carman's Classic Fruit & Nut Muesli	460	12.2	52.9	20	13.1	10.4	2.9	16	4		45		9319133334670
 Jordans Morning Muesli Super Berry Medley	364	9.1	61.8	7.3	25.5	4	1.8	9			55		0737282348253
 Cem Porcento Muesli crocante	447	9.5	65.6	14.7	19	7	3.4	88	-				5604321030811
-Holos Organic Overnight Muesli	378	22.2	54.4	11.1	10	12.2	5	267	-		90		0628011283023
-Holos Organic Overnight Muesli Chai	378	22.2	54.4	11.1	8.9	13.3	1.7	256	-		90		0628011283030
+Holos Organic Overnight Muesli	378	22.2	54.4	11.1	10	12.2	5	267	-		90		0628011283023	sachet:90
+Holos Organic Overnight Muesli Chai	378	22.2	54.4	11.1	8.9	13.3	1.7	256	-		90		0628011283030	pouch:90
 Irrésistibles Muesli Dark chocolate, fruit & but	400	9.1	70.9	9.1	16.4		2.7	82	-		55		0059749933728
 Dorset Cereals Dorset Gorgeous Organic Dark Chocolate Muesli	240	5	37	7	5		2		-				0814930010646
-Holos Organic Overnight Muesli Caramel + Raisins	389	22.2	55.6	11.1	10	11.1	5.6	244	-		90		0628011283061
-Holos Organic Overnight Muesli Vanilla	389	22.2	54.4	16.7	8.9	12.2	3.3	233	-		90		0628011283016
+Holos Organic Overnight Muesli Caramel + Raisins	389	22.2	55.6	11.1	10	11.1	5.6	244	-		90		0628011283061	sachet:90
+Holos Organic Overnight Muesli Vanilla	389	22.2	54.4	16.7	8.9	12.2	3.3	233	-		90		0628011283016	pouch:90
 Bob's Red Mill Paleo Style Muesli	583	12.5	37.5	41.7	12.5		29.2		-				0039978303509
-Mieux-Être Muesli Dates, Raisins Et Amandes	360	10	71	4.5	14	7	0.5	70	-		100		0059749985178
+Mieux-Être Muesli Dates, Raisins Et Amandes	360	10	71	4.5	14	7	0.5	70	-		100		0059749985178	cup:100
 M&S Food Bircher Muesli	178	4.6	20.4	8.2				52	3		100		00013086
 Pret Bircher Muesli	157	6.5	20.3	5.1	15.3	1.8	1.9	47	4		240		5059977002529
 Celnat Ultra Fruits Muesli	355	8.9	63	5.5	16	8.9	1.3	8	3		1000		3273120033242
@@ -259,34 +259,34 @@ Crownfield Swiss style classic muesli	374	11.9	64.2	5.9	17.1	8.4	0.8	60	4		45		2
 H&B 4 Grain Muesli Base	398	11	71	5.6	0.6	11	0.8	8	1				5059604647581
 Sainsbury's Fruity Muesli	342	8	67.2	2.6	23.1	7.2	0.5	0	3	220	45		01817966
 Co Op High Fibre Mixed Fruit Muesli	354	8.1	67	4.6	23	6.3	1.9	12	4	220	45		5000129339826
-Great Value Sliced Muenster	368	21.1	0	31.6	0	0	18.4	632	3		19		0078742127330
-Mueller's, rotini, enriched macaroni products	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002171
+Great Value Sliced Muenster	368	21.1	0	31.6	0	0	18.4	632	3		19		0078742127330	slice:19
+Mueller's, rotini, enriched macaroni products	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002171	cup:74.7
 Seven Sundays Classic Bircher Apple Cinnamon Almond Muesli Cereal	417	13.3	60	15	11.7	11.7	4.2	42	1		60		0856088003163
-Bob's Red Mill Gluten Free Tropical Muesli	444	11.1	63.9	16.7	13.9	11.1	6.9	28	3	330	36		0039978003683
-Mueller's Spaghetti	357	12.5	75	1.8	5.4	3.6	0	18	1		56		0029200907926
+Bob's Red Mill Gluten Free Tropical Muesli	444	11.1	63.9	16.7	13.9	11.1	6.9	28	3	330	36		0039978003683	tbsp:18
+Mueller's Spaghetti	357	12.5	75	1.8	5.4	3.6	0	18	1		56		0029200907926	oz dry:28
 Mueller's Thin Spaghetti	357	12.5	75	1.8	3.6	3.6			1		56		0029200002140
-Private Selection Muenster Sliced Cheese	364	22.7	0	31.8	0	0	18.2	636	3		22		0011110607263
-Uncle Tobys Muesli Bar Milkybar Cookies	396	6.2	64.1	10	24.1	7.2	3.1	59	4	322 422 476 500	29		9300605160774
+Private Selection Muenster Sliced Cheese	364	22.7	0	31.8	0	0	18.2	636	3		22		0011110607263	slice:22
+Uncle Tobys Muesli Bar Milkybar Cookies	396	6.2	64.1	10	24.1	7.2	3.1	59	4	322 422 476 500	29		9300605160774	bar:29
 Van Zoelen Muesli met rozijnen	352	11.7	59.5	5.3	7.9	9.5	0.7	4	1		5		8710624267131
 B'tween PROTEIN zero Muesli & Cacao	420	25	46	20	1.1	3.4	12	112	4	322 422 965	25		8713500081111
 Mueller's Penne	357	12.5	75	3.2	3.6	3.6			1		56		0029200003079
 Mueller's Pot-Sized Angel Hair	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200907940
 Sainsbury's Taste the Difference fruit and nut muesli	389	7.8	63.8	9.9	26	6.6	4.4	0	4	220 330	45		00405263
-365 Whole Foods Market Muenster	381	23.8	0	33.3	0	0	19	667	-		21		0099482525385
-Boar's Head Muenster All Natural Cheese	357	21.4	0	28.6	0	0	17.9	679	-		28		0042421500103
+365 Whole Foods Market Muenster	381	23.8	0	33.3	0	0	19	667	-		21		0099482525385	slice:21
+Boar's Head Muenster All Natural Cheese	357	21.4	0	28.6	0	0	17.9	679	-		28		0042421500103	slice:14
 Dutch Farms Muenster Cheese Slices	382	23.5	0	29.4	0	0	17.6	618	4	160b	34		0091945301147
 Morrisons Extra fruity muesli	337	6.8	66.2	3.3	29.6	7.7	1	0	4	220			5010251581079
-Uncle Tobys Protein Muesli Bars	400	20	46	11.1	15.3	9.1	3.9	205	4	1412 322 422	35		9300605160767
+Uncle Tobys Protein Muesli Bars	400	20	46	11.1	15.3	9.1	3.9	205	4	1412 322 422	35		9300605160767	bar:35
 Mueller's Angel Hair	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002065
 Mymuesli Chocolate Brownie My Muesli	429	10.2	61.8	13.9	14.9	8.1	4.9	36	-				4251680814715
 Anderson Deli slices muenster	381	23.8	0	33.3	0	0	19.1	643	4	160b	21		0651219207065
 Organic valley, muenster cheese	357	25	0	28.6	0	0	17.9	643	3		28		0093966213508
-W. Mestemacher Muesli Bread	233	6.7	35	5	8.3	10	0	400	3		60		0084213000187
+W. Mestemacher Muesli Bread	233	6.7	35	5	8.3	10	0	400	3		60		0084213000187	piece:60
 Gullón Digestive muesli	110	2	17	4.5	5		0.5	260	4	330 440 500 503			0795130028771
 Mueller's Vermicelli	357	12.5	75	1.8	3.6	3.6	0	0			56		0029200002188
 Simple. Bite Immunity Muesli	419	17	49	15	3.8	12	2	8	-		100		5600382222066
-Tasti Protein Muesli Bar Raspberry White Choc	371	20	48.3	10.3	16.6	8.9	3.1	637	-		35		9403110066705
-Crownfield Muesli Bars Raspberry	376	7.2	77.2	5.2	27.6	4.8	0.8	156	-		25		4335619413177
+Tasti Protein Muesli Bar Raspberry White Choc	371	20	48.3	10.3	16.6	8.9	3.1	637	-		35		9403110066705	bar:35
+Crownfield Muesli Bars Raspberry	376	7.2	77.2	5.2	27.6	4.8	0.8	156	-		25		4335619413177	bar:25
 Ikea Muesli With Cocoa And Berries	467	11.7	71.7	13.3	3.3	20	3.3	50	-		60		7315120011564
 O! High Protein Crunchy Müesli Berries	431	31.1	45.8	18		19.1	2.2	400	-				7623186824920
 Poggio del Farro Crunchy Muesli al Cioccolato	430	9.4	70.2	14	23	7.2	3.4		-		100		8033413345231
@@ -320,14 +320,14 @@ Tesco Swiss Style Muesli	366	10.3	66.5	4.8	17.3	7.9	0.8	40	4				5052003786165
 Flahavan's Hi8 Muesli	406	11	72	5.2	21	5.3	1.4	4	-				5099801000727
 Morrisons Fruit And Seed Muesli Gluten Free	416	9	64.7	11.6	28.1	7.1	1.6	8					5010525278100
 Rude health Coconut muesli gluten free	234	7.4	31.6	7.9	4.7		0.8	8	1				5060120285478
-Harvest Morn Muesli Bars Peanut	443	10.4	41.1	24.6	20.7	7.5	6.1	793	-		28		4061459095647
+Harvest Morn Muesli Bars Peanut	443	10.4	41.1	24.6	20.7	7.5	6.1	793	-		28		4061459095647	bar:28
 Harvest Morn Premium Muesli Triple Chocolate	444	10	61	16	14	8.2	6.4	252	4	322			4061459059656
 Hillcrest Muesli clusters	452	9.5	63	16.5	17.2	6	1.8	40	-		40		4061461231293
 Aldi Muesli crunchy	472	9.3	60	17	21	7.3	2.9	164	-		50		2006050182015
 Waitrose Bircher Muesli	377	10.5	60.7	8.7	19	7	1.4	31	-		100		5063210017300
-Marks & Spencers Mixed Berry Muesli	349	9.1	65.3	3.8	20	8.7	0.7	18	-		45		29495450
+Marks & Spencers Mixed Berry Muesli	349	9.1	65.3	3.8	20	8.7	0.7	18	-		45		29495450	g serving:1
 Carman's Super Berry Muesli Bars (Cranberry, Blueberry & Goji)	442	9.8	53.8	19.3	15.1	6.4	3.6	24	4		45		9319133333574
-Mueller's Elbows Macaroni Pasta	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200908114
+Mueller's Elbows Macaroni Pasta	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200908114	cup:112
 Marks & Spencer Fruit & Nut Muesli	349	9.5	60	5.5	23.4	10.8	0.9	10	3	220	45		00819282
 Carman's Toasted Muesli Classic Fruit & Nut	445	10.6	50.4	20.5	13.8	8.2	3.1	14	4		45		9319133331389
 Sainsbury's Muesli	353	11.2	62.3	4.5	4.9	9	0.8	12	1		45		00271493
@@ -349,74 +349,74 @@ Oh So Natural Original Muesli	462	10.9	54	20.9	12.4	6.4	3.6	164	4	307b	45		40887
 Waitrose Fruit muesli	347	7.5	67.6	3.9	27.6	5.9	1.1	28	4	220 330			5000169490631
 365 Everyday Value Fruit nut muesli	391	10.9	73.4	7.8	15.6	8	0.8	0	1		64		0099482452926
 Alpen Swiss style muesli	367	14	56.7	6.3	8.7	8.3	3	333	4		30		5010029226409
-Deutsche Kuche Cookies And Chocolate muesli	450	10	71.7	13.3	18.3	11.7	6.7	167	4	322 330	60		4061462603419
+Deutsche Kuche Cookies And Chocolate muesli	450	10	71.7	13.3	18.3	11.7	6.7	167	4	322 330	60		4061462603419	cup:90
 Ellenos Muesli Greek Yogurt	280	16	24	7.3	10	4	6	140	4	422	150		0850070357227
 Harvest Morn Strawberry Muesli Bars	384	6.4	58	10.8	25.2	15.2	8.4	400	4		25		4061461878726
 Tesco Berry & Cherry Muesli	349	8.3	66.3	4.1	25.2	6.7	0.7	40	4		50		5059512739255
 Carman's Crispy Deluxe Almond & Maple Muesli	464	11.5	50.3	22.7	9.2	6.3	2.6	94	4	307b 471	100		9319133334311
 Co Op Swiss Style Muesli	365	9.7	65	5.6	14		0.8	48	-				5000128499255
-Horizon Organic Muenster Cheese	381	23.8	0	28.6	0	0	19.1	653	3		21		0078742144962
+Horizon Organic Muenster Cheese	381	23.8	0	28.6	0	0	19.1	653	3		21		0078742144962	slice:21
 Kroger Orange Rind Muenster	393	21.4	0	32.1	0	0	17.9	643	4	160b	28		0011110587343
-Mueller's Hearty Homestyle Egg Noodles	375	14.3	69.6	4.5	3.6	3.6	0.9	18	1		56		0047325908512
-Mueller's Muellers Fettucine	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002058
+Mueller's Hearty Homestyle Egg Noodles	375	14.3	69.6	4.5	3.6	3.6	0.9	18	1		56		0047325908512	cup:37.3
+Mueller's Muellers Fettucine	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002058	package:448
 Mueller's Ridged Jumbo Elbows	357	12.5	75	0	3.6		0		1				0029200907858
 Mueller's Whole Grain Penne	357	12.5	73.2	2.7	3.6	8.9	0	0	1		56		0029200001716
-Organic Valley Muenster Cheese Deli Slices	381	23.8	0	28.6	0	0	19	762	4	160b	21		0093966000887
-Tropical Cheese Industries Muenster Cheese Slices	381	23.8	4.8	28.6	0	0	19.1	667	4	160b	21		0027568034704
+Organic Valley Muenster Cheese Deli Slices	381	23.8	0	28.6	0	0	19	762	4	160b	21		0093966000887	slice:21
+Tropical Cheese Industries Muenster Cheese Slices	381	23.8	4.8	28.6	0	0	19.1	667	4	160b	21		0027568034704	slice:21
 Winco Foods Sliced Muenster Cheese	393	25	0	28.6	0	0	17.9	643	4	160b			0070552080096
 Boar's Head Muenster Cheese	357	21.4	0	28.6	0	0	17.9	679	4	160b	28		0042421059816
-Land O' Lakes Premium Deli Muenster Cheese	348	21.7	0	30.4	4.7	0	19.6	652	4	160b	23		0034500446525
+Land O' Lakes Premium Deli Muenster Cheese	348	21.7	0	30.4	4.7	0	19.6	652	4	160b	23		0034500446525	slice:23
 Les Petites Fermieres Muenster Cheese	381	23.8	4.8	33.3	0	0	21.4	643	3		21		0651219303064
-Mueller's Bowties	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200007718
+Mueller's Bowties	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200007718	cup:74.7
 Mueller's Corn & Rice Pasta Blend Oven-Ready Lasagna	357	5.4	80.4	1.8	0	1.8	0	0	4	471	56		0029200908060
 Mueller's Elbows 32 oz	357	12.5	75	1.8	3.6	3.6			1		56		0029200003505
-Mueller's Oven Ready Lasagna	360	12	74	2	4	4	0	0	1		50		0029200907841
+Mueller's Oven Ready Lasagna	360	12	74	2	4	4	0	0	1		50		0029200907841	piece:25
 Mueller's Spaghetti Pasta	339	12.5	71.4	1.8	3.6	8.9	0	0	1		57		0029200001693
-Mueller's Wide Egg Noodles	393	14.3	71.4	5.4	3.6	3.6	1.8	27	1		56		0047325908499
-Tillamook Muenster cheese	381	23.8	0	28.6			19	619	4	160b	21		0072830030892
+Mueller's Wide Egg Noodles	393	14.3	71.4	5.4	3.6	3.6	1.8	27	1		56		0047325908499	cup:44.8
+Tillamook Muenster cheese	381	23.8	0	28.6			19	619	4	160b	21		0072830030892	slice:21
 Big Y Muenster cheese, muenster	357	21.4	0	28.6	0	0	17.9	643	4	160b	28		0018894306849
 Vitalia Crunchy muesli with banana & chocolate	426	7.7	63	14	16.5	8.5	2	118	4	150c 322 327	30		5310099000986
 Dorset cereals Classic fruit, nuts and seeds muesli	378	10.2	62	8.3	20.5	7	1.2	12	3	220			5018357012558
 Mueller's Jumbo Shells	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0029200001525
-Mueller's Rigatoni	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0029200003024
-Adusa Distribution Deli style muenster sliced cheese	348	21.7	0	30.4	0	0	19.6	609	4		23		0688267014659
+Mueller's Rigatoni	357	12.5	75	1.8	3.6	3.6	0	0	1		56		0029200003024	cup:1.6
+Adusa Distribution Deli style muenster sliced cheese	348	21.7	0	30.4	0	0	19.6	609	4		23		0688267014659	slice:23
 Mueller's Thin spaghetti hidden veggie	357	12.5	74.1	1.8	5.4		0						0029200907896
 Seitenbacher Organic muesli raspberry blackberry natural cereal	356	11.1	64.4	8.9	15.6		1.1						0039545099224
 Borden Muenster Sliced Cheese	353	29.4	0	29.4	0	0	17.6	618	4	160b			0053000064060
 Cabot Creamery Muenster Sliced Cheese	364	22.7	0	31.8			18.2	727	-		22		0078354719435
 Cinnamon Twist Muesli	417	12.5	58.3	18.8	12.5	10.4	2.1		1				0850173005940
-Evoke Coconut cashew modern muesli cereal	415	12.2	61	14.6	7.3	9.8	4.9	0	3		28		0853305003241
-Good & Gather Muenster Classic	368	21.1	0	31.6	0	0	18.4	632	4	160b	19		0085239038826
+Evoke Coconut cashew modern muesli cereal	415	12.2	61	14.6	7.3	9.8	4.9	0	3		28		0853305003241	crisp:1.1
+Good & Gather Muenster Classic	368	21.1	0	31.6	0	0	18.4	632	4	160b	19		0085239038826	slice:19
 Hillcrest SELECTIONS Muesli	457	12.1	54.3	19.1	14.4	9.8	2.8	14	4	307b	50		4061464242937
 Mueller's Rotelli	357	12.5	75	1.8	3.6		0	0	-				0029200003062
 Ozery Bakery Morning Rounds Muesli	283	10	51.7	5	11.7		0	267	3	1100 330			0664164104099
-Dorset cereals, super cranberry, cherry & almond muesli toasted cereal	364	9.1	70.9	8.2	30.9	7.3	0.9	164	3		55		0814930010448
-Lucerne Muenster Cheese Slices	348	21.7	0	30.4			19.6	609	4	160b	23		0021130046003
+Dorset cereals, super cranberry, cherry & almond muesli toasted cereal	364	9.1	70.9	8.2	30.9	7.3	0.9	164	3		55		0814930010448	cup:110
+Lucerne Muenster Cheese Slices	348	21.7	0	30.4			19.6	609	4	160b	23		0021130046003	slice:23
 Muller Banana Muellermilk	127	9.1	11	5.1	3.1		2.7		1		225		05271771
-Ambrosial, greek muesli, goji berry hazelnut	400	12.7	70.9	9.1	23.6	9.1	2.7	9	3		55		0689584000035
-Bio-Familia Ag Low Fat Müesli	367	10.9	65.5	5.5	14.6	7.3	1.4	200	4	322	55		0072762012232
-Bio-Familia Ag Swiss Müesli Original Recipe	386	10.5	68.4	5.3	22.8	8.8	0.9	0	3		57		0813730010030
-Familia Swiss Müesli Original Recipe	386	10.5	68.4	5.3	22.8	8.8	0.9	0	3		57		0072762012164
+Ambrosial, greek muesli, goji berry hazelnut	400	12.7	70.9	9.1	23.6	9.1	2.7	9	3		55		0689584000035	cup:110
+Bio-Familia Ag Low Fat Müesli	367	10.9	65.5	5.5	14.6	7.3	1.4	200	4	322	55		0072762012232	cup:82.1
+Bio-Familia Ag Swiss Müesli Original Recipe	386	10.5	68.4	5.3	22.8	8.8	0.9	0	3		57		0813730010030	cup:114
+Familia Swiss Müesli Original Recipe	386	10.5	68.4	5.3	22.8	8.8	0.9	0	3		57		0072762012164	cup:114
 Mueller's 100% Whole Grain Spaghetti, Whole Wheat Macaroni Product	339	12.5	71.4	2.7	3.6	8.9		0	1		56		0029200908084
-Mueller's Large Elbows	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200907872
+Mueller's Large Elbows	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200907872	cup:74.7
 Mueller's Linguine	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002201
 Mueller's Pot Sized Thin Spaghetti	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200907957
-Mueller's, ziti, enriched macaroni product	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002249
+Mueller's, ziti, enriched macaroni product	357	12.5	73.2	1.8	3.6	3.6	0	0	1		56		0029200002249	cup:84.1
 Carman's Roasted Muesli Classic Grain & Nut	444	8.9	75.1	20	14.2	12.4	3.1	78	-		45		9319133339767
 Crystal Farms Muenster Cheese	350	25	0	30	0	0	20	625	-				0075925307930
 Familia Swiss Müesli Protein Crunch	446	17.9	55.4	14.3	12.5	8.9	1.8	107	-				0813730010115
 Harvesr Morn Muesli Bar Chocolate	438	6.9	67	15	34	3.9	7.5	130	-		100		4061459095593
 Hillcrest Premium muesli bars triple berry	449	10.4	50.4	21.5	15.7	5.9	3.7	28	4		46		4061461214418
-Holos Organic overnight muesli apple and cinnamon	389	22.2	54.4	12.2	10	12.2	2.2	244	-		90		0628011283054
+Holos Organic overnight muesli apple and cinnamon	389	22.2	54.4	12.2	10	12.2	2.2	244	-		90		0628011283054	pouch:90
 Kellogg's Mueslix	373	9	74.6	5.2	25.4	7.5	0	224	4	306			0038000199615
 Kraft Queso Muenster	60	4	0	5	0	0	3	105	-				0021000059249
 Kraft expertly paired cheddar muenster cheese	368	21.1	0	31.6	0		21.1	684	-				0021000068463
 Muenster Cheese	350	25	0	30	0	0	17.5	625	-				0827048021800
 Red Tractor Toasted Classic Muesli	390	20.8	48.6	10.8	6	9	2	80	-		50		9348219004824
 Seven Sundays Grain free rise shine banana berry muesli pouch	567	13.3	30	50	13.3		16.7		-				0856088003590
-Seven Sundays Organic Farmers Market Mix Almond Date Currant Muesli Cereal	400	13.3	65	10	11.7	10	1.7	0	-		60		0856088003842
+Seven Sundays Organic Farmers Market Mix Almond Date Currant Muesli Cereal	400	13.3	65	10	11.7	10	1.7	0	-		60		0856088003842	cup:120
 Lidl Muesli bio au chocolat	430	11.5	56.2	15.9	13	9.7	3.9		-		80		0008880063412
-Harvest Morn Premium Muesli	417	9.7	59	14	26	8	6.2	43	-		45		4061459059786
+Harvest Morn Premium Muesli	417	9.7	59	14	26	8	6.2	43	-		45		4061459059786	bowl:45
 Kingston Creamery Muenster	353	21.2	3.5	28.2	0	0	17.6	635	4	160b	28		0850065048857
 Seven Sundays Blueberry Chia Buckwheat Muesli	404	12.3	66.7	10.5	15.8	8.8	4.4	18			57		0956088003170
 Apricot and almond muesli	376	14.1	52.5	10.5	9.7	8.5	1.5	8	-				5060482841541
@@ -425,23 +425,23 @@ Happy Bio Super müesli fruits rouges & chia	362	11	61	5.8	15	10	0.7		-		100		11
 Activia Mix&go muesli amandes quinoa graines de chia	114	6.1	15.5	2.7	10.1	1.8	1		-		170		02194333
 Great Value Muenster Cheese	357	21.4	0	28.6	0	0	17.9	68	-				0078742075174
 Market Basket Muenster Cheese	357	25	0	28.6	0	0	17.9	607	-				0049705661260
-Mueller’s Protein Rotini	339	17.9	67.9	1.8	1.8	8.9	0	116	-		56		0029200001143
+Mueller’s Protein Rotini	339	17.9	67.9	1.8	1.8	8.9	0	116	-		56		0029200001143	cup dry:74.7
 Muenster	393	21.4	3.6	32.1	0		17.9	679	-				0026638200117
 Yogood Muesli Bars	404	7	57	13.9					-				9316434288565
 Brekies Muesli melkchocolade	438	6.6	67	15	32	3.9	7.5		-		100		23018990
 Charles Vignon Muesli bio graines anciennes	450	13	52	20	13	10	3		-		45		11901006
 Graziosi Muesli nocciola e cioccolato gluten free	449	6	62	19	18	3.6	8.1	0	-				8052990254637
-Mueller's Protein Spaghetti	339	17.9	67.9	1.8	1.8	16.1	0	116	-		56		0029200001112
-Amstelvelder Muenster Cheese Slice	367	26.7	0	26.7	0	0	16.7	733	-		30		0850000428065
+Mueller's Protein Spaghetti	339	17.9	67.9	1.8	1.8	16.1	0	116	-		56		0029200001112	dry portion:56
+Amstelvelder Muenster Cheese Slice	367	26.7	0	26.7	0	0	16.7	733	-		30		0850000428065	tranche:30
 Björk Muesli avoine chocolat	390	12	59	9.6	8.7	10	3.8	39	-		70		0111524769165
 Foodtown Muenster Slices	357	25	3.6	28.6	0	0	17.9	643	-		28		0011153093047
-The Muesli Premium Toasted Muesli	398	10	63.4	9.8	20.6	6.8	1.4	44	-		50		9311467000016
+The Muesli Premium Toasted Muesli	398	10	63.4	9.8	20.6	6.8	1.4	44	-		50		9311467000016	cup:100
 High Protein Swiss Style Muesli - Simple Truth	350	14	56.7	6.3		8.3			-		30		0042124527544
 High protein crunchy muesli	450	30	35	18	1.2	14	2.4		-		50		02534709
 Muesl Crunchy	423	10	63	13	0	6.4	0	28	-				6132017000873
 Oven roasted turkey & Muenster cheese on croissant - Meal Simple	195	14.1	12.9	10	2.1	0.8	4.6		-		241		12367863
 Weetabix Tho original swiss style muesli	378	11	67	5.8	22	7.7	0.8	100	4		45		5010029020519
-Hillcrest Premium Muesli Bars Fruit & Nut	440	9.3	51.3	20	16.2	8.4	2.7	29	4		45		4061464726628
+Hillcrest Premium Muesli Bars Fruit & Nut	440	9.3	51.3	20	16.2	8.4	2.7	29	4		45		4061464726628	bar:45
 Morrisons Muesli	360	10.7	62.9	5.3	5	8.9	0.9	0	1		45		5010251425861
 Hillcrest Apricot & Almond Muesli	388	9.2	50.3	9.6	15.6	12.4	3.1	6	4	220 330	40		4061463697295
 Lizi’s Super Muesli Boost	455	12.9	50.6	20.3	17.9	9.3	5	24	4	223 330			5060043223335
@@ -452,7 +452,7 @@ Carman’s Crispy Deluxe Fruit & Nut Muesli	435	9.1	58	17.3	20.3	5.3	2.2	98	-			
 Dorset Wonderfully Organic Muesli	378	10	60	9.3	18	7.6	1.7	12	3				5018357805648
 Joyfull Millets Honey & Nut Crunchy Muesli	385	9.9	72.4	4.3	20.7	8.8	0.7	160	4	170 306 320 322 330 392			5000208000180
 Pams Berry muesli	416	10.6	63.6	11.4	19.2	8.2	2.2	22	-		50		9415077084692
-Carman's Fruit & Nut Muesli Bar	425	8	56.2	16.9	16		2.4	18	4		45		9319133334878
+Carman's Fruit & Nut Muesli Bar	425	8	56.2	16.9	16		2.4	18	4		45		9319133334878	bar:45
 Dorset cereals Fantastically fruity muesli	404	11.6	51.2	15	16.9	9	3	12	3	220			5018357012459
 Waitrose Swiss style berry muesli	401	13.9	58.4	10.8	9.9	7.5	1.5	12	3				5000169164990
 Carman's Gluten free muesli	457	10	53	22	20	6	3	400	4	471			9319133338012
@@ -461,17 +461,17 @@ Uncle Tobys Choc Chip Muesli Bar	389	7.3	70.9	11.5	16.9	11.2	4.2	29	4	1412 422 4
 Hubbards Simply Toasted Muesli Nuts & Seeds	439	13.8	61.8	13	12	8.8	2.2	16			50		9414763002279
 Aldi Muesli Fruit & Nut	371	9.5	60	8.3	16	8.7	4.5	16	4	322	45		25175257
 Coles Choc chip muesli bars	368	7.4	61.6	7.7	18.7	5.8	0.3	32	4	322 422	31		9310645217802
-Crownfield Muesli Bars Pineapple Cocos	415	5.7	69.7	12	27.6	3.2	7.1	248	4	322 330 422	25		4335619413160
+Crownfield Muesli Bars Pineapple Cocos	415	5.7	69.7	12	27.6	3.2	7.1	248	4	322 330 422	25		4335619413160	bar:25
 Marks & Spencers Fruit & Nut Muesli (no added sugar)	378	9.4	58.8	9.9	24.1	8.1	0.9	12			45		29448739
 Rude health Crispy Almond Muesli	389	12.4	56.6	12.3	8.1	8.9	1.5	4					5060120285430
 Sainsbury's Taste The Difference Berry Muesli	362	9.1	66.4	5.1	21.6	6.4	0.9	27	4		45		5063334029272
 Dorset cereals Really nutty muesly	379	10.3	62.9	7.9	16.5	7.3	1.5	10	-				5018357013036
 GoldenVale Muesli clusters	430	8.2	64	14.2	27.8	5.7	6.2		-		40		4088700238462
 Nice & Natural Chewy Muesli Bars Strawberry & Yoghurt Flavour	403	6.5	65.5	11.3	44.8	10.3	6.5	97	4	300 322 330 440 492	31		9400563451997
-Carman's Fruit and Nut Muesli	459	12.2	52.9	20	13.1	10.4	2.9	16	-		45		9319133331518
+Carman's Fruit and Nut Muesli	459	12.2	52.9	20	13.1	10.4	2.9	16	-		45		9319133331518	serving size:45
 Dunnes Stores Nut & Seed Muesli	432	13	53	20	7.4	10	4.8	8	-				5099874290667
 Uncle Tobys Choc Flavoured Muesli Bar With Dark Choc Drizzle	400	20	43.7	12.9		10			4	1412 322 422	35		9300605149090
-Uncle Tobys Protein Caramel Flavoured Dark Choc Muesli Bars	400	20	44.3	12.6	13.7	8.9	3.7	171	4	422	35		9300605149083
+Uncle Tobys Protein Caramel Flavoured Dark Choc Muesli Bars	400	20	44.3	12.6	13.7	8.9	3.7	171	4	422	35		9300605149083	bar:35
 Harvest Morn Premium Muesli Honey And Nut	477	11	63	19	17	5	5.5	122	-		45		4061459059465
 Gut boo Yogur platano con muesli	146	4.6	20	4.7	15		2.4		-		150		2034000068669
 Coles 8 Strawberry Yoghurt Topped Muesli Bars	400	6.5	63.2	11.9	25.2		6.5		-				9310645217819
@@ -527,7 +527,7 @@ Cerbona Muesli bar	400	5	70	15	15		10	250	-				5998400305526
 Coles Muesli Toasted Original	450	11.6	58.7	17	16.7	7.3	3	7	-				9300601385140
 Flemings Chewy Muesli	409	6.3	61.7	13.7	24.3	7	7.3	80	-				9416050562510
 Flemings Chewy Muesli Choc Chip	411	6.3	66	13.7	22.3	8	8	90	-				9416050562312
-Ikea Hjälteroll Muesli with Cocoa and Berries	454	11.3	70.1	14.4	4.1	20.6	3.6	46		306	97		7315121983778
+Ikea Hjälteroll Muesli with Cocoa and Berries	454	11.3	70.1	14.4	4.1	20.6	3.6	46		306	97		7315121983778	cup:97
 Mornflake Crispy Muesli	377	9.8	57.8	10.1	24.4	7.8	1.9	12	-		45		5010026521170
 Quaker Oat muesli nuts and seeds	393	11	66	12	12		1.4	20	-				5000108671633
 Sunsol Probiotic Toasted Muesli	413	11.3	56.8	13.5	13.8	8.8	2.9	40	-				9310064005912
@@ -536,11 +536,11 @@ Lakeland Mues The Chocolatier Toasted Artisan Muesli	452	14	39.6	25.3	10.9	9.8	8
 Allnutrition Muesli Bar	323	10	70	5	6		2	120	-				5902837723105
 Asda Exceptional Mixed Nut Muesli	399	12	52	14	11	10	1.7	12	-				5063717042829
 Biona Organic Muesli cookies	460	7.3	46.6	25.9	23	5.3	10.4	72	-				5032722300019
-Carman's Toasted Muesli	449	11.3	50.2	20.7	8.4	9.1	2.7	13	-		45		9319133339842
+Carman's Toasted Muesli	449	11.3	50.2	20.7	8.4	9.1	2.7	13	-		45		9319133339842	serving size:1.4
 Hillcrest Fruit And Nut Muesli Bars	438	9.8	58.4	16.9	19.1	6	2.4	11	-		45		4061461214371
 Hillcrest Muesli clusters Berry	438	9.5	65	14	19.8	7	1.8	12	-		40		4061461231309
-Holos Crunchy Peanut Butter Organic Overnight Muesli	411	22.2	53.3	14.4	10	12.2	2.2	311	-		90		0628011283177
-Holos Matcha + Raspberries Overnight Muesli	400	22.2	53.3	13.3	7.8	12.2	3.3	244	-		90		0628011283139
+Holos Crunchy Peanut Butter Organic Overnight Muesli	411	22.2	53.3	14.4	10	12.2	2.2	311	-		90		0628011283177	pouch:90
+Holos Matcha + Raspberries Overnight Muesli	400	22.2	53.3	13.3	7.8	12.2	3.3	244	-		90		0628011283139	sachet:90
 Holos Organic Hot Muesli - Choco Banana	400	17.6	57.6	14.1	10.6	11.8	2.4	259	-		85		0628011283146
 Macro Natural Muesli	367	11.1	59.1	6.9	12		2.2		-				9339687213405
 Müller Creamy yogurt muesli chocolate banana	147	6.3	17.4	5.5	13.4		3.1	92	-				4025500247614
@@ -548,14 +548,14 @@ Nature Valley Toasted Oat Muesli	417	11.7	66.7	11.7	16.7	8.3	1.7	225	-				006563
 Raw Beetroot & Ginger Muesli	438	13	63	17	11		7	4	-				3760192498807
 Réveil Muesli	200	4.4	36.7	4.4	14.4		0.6	156	-				0627843908159
 Sainsbury's Organic Apple Banana carrot multigrain muesli	382	10	70	5.8	10		1.2		-				00308144
-Bob’s Red Mill Old Country Style Muesli	400	11.4	65.7	8.6	14.3	11.4	1.1	3	-		35		4635824341037
-Carman's Triple Choc Multigrain Muesli Bar	413	6.3	65.7	12.7	23.7	5	8.3	107	-		30		9319133339132
-Carmans Multigrain Muesli Bar Honey Yoghurt	416	6.3	65.7	13	24	5.3	8	103	-		30		9319133339095
+Bob’s Red Mill Old Country Style Muesli	400	11.4	65.7	8.6	14.3	11.4	1.1	3	-		35		4635824341037	cup:140
+Carman's Triple Choc Multigrain Muesli Bar	413	6.3	65.7	12.7	23.7	5	8.3	107	-		30		9319133339132	bar:30
+Carmans Multigrain Muesli Bar Honey Yoghurt	416	6.3	65.7	13	24	5.3	8	103	-		30		9319133339095	serving size:6
 Cj Muesli croustillant aux fruits	153	2.9	22	5.3	6.7	2.5	1.2		-		35		17009751
 Crownfield Muesli	368	10.2	66.3	5.4	14	6.6	0.9	12	-		100		4056489825548
-Dorset Noix Gourmandes muesli	400	11.8	57.3	12.7	10	8.2		18	-		110		0814930010707
-Farm Boy Artisan muesli bread	300	10	50	7	12	6		320	-		50		0211129206499
-Longo’s Walnut Muesli Bread	227	6.7	44	3.3	10.7	2.7		373	-		75		0244171004997
+Dorset Noix Gourmandes muesli	400	11.8	57.3	12.7	10	8.2		18	-		110		0814930010707	cup:110
+Farm Boy Artisan muesli bread	300	10	50	7	12	6		320	-		50		0211129206499	pain:450.5
+Longo’s Walnut Muesli Bread	227	6.7	44	3.3	10.7	2.7		373	-		75		0244171004997	slice:75
 Fruit and nut muesli	369	10	64	8	14	7.1	1.2		-				5017174103265
 Bio Muesli	435	10	57.5	16	17.5	10	5.2	70	-				0083747004265
 Bircher muesli	369	12.3	55.6	9	13.6	8.2	1.5	264	-				5039303005851

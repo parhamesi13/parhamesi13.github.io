@@ -24,12 +24,12 @@ Cassegrain Petits pois carotte	60	3.6	7.6	0.7	3.8	4.2	0.1		-		130		0084000482042
 Cassegrain Petits pois	70	4.8	8.4	0.8	2.4	5.2	0.1		-		70		0084000482035
 Céréal bio Tendres carrés de blé aux aubergine, poivron, basilic	191	14	19	6	3.9	2.5	0.7	392	4		100		3175681225107
 D'Aucy CURRY DE POIS CHICHES aux Épices Douces	89	3.5	9.3	3.5	2.5	3.2	1	348	3		100		3017800509937
-High Liner Sole Poivre au Citron	159	13.8	12.3	6.5	0.7	0.7	0.7	188	-		138		0061763069468
+High Liner Sole Poivre au Citron	159	13.8	12.3	6.5	0.7	0.7	0.7	188	-		138		0061763069468	fillet:138
 HappyVore Pois & Fèves Tomate	118	20	4.9	1.3	1.4	3.7	0.3	551	4	262 300 326	30		3760324300336
 Créaline Purée de Pois Cassés	104	6.5	12	2.4	4	4.7	1.2	252	3		200		3422440006430
 Andros Pomme Poire	79	0.3	18	0.2	18	1.6	0	0	3	300	100		3045320083446
 l'Atelier Poisson Extra Croustillant	198	13	17	8.5	0.6	0.6	0.7	433	4	503	125		3599741004677
-Epi d'Or Wrap de poulet et bacon sauce au poivre	317	9.8	51	7.8	3	2	1.5	354	4	282 296 422 500	60		3564700816479
+Epi d'Or Wrap de poulet et bacon sauce au poivre	317	9.8	51	7.8	3	2	1.5	354	4	282 296 422 500	60		3564700816479	tortilla:60
 Cassegrain Poivrons cuisinés piment Espelette	70	1.5	8.2	3.2	6	1.4	0.6	396	3		122		3083681059793
 Les 2 Vaches Les P'tits Miam Framboise, Myrtille, Fraise et Poire	92	6.8	10.1	2.6	9.9		1.8	32	4	440	50		3661344382930
 Carrefour Houmous Pois chiche & sésame	255	5.4	10	20	0.5	4.2	2.1	328	3		40		3245412956355
@@ -82,7 +82,7 @@ Houmous aux pois chiches et pâte de sésame	329	6.7	8.2	28	1.2	8.6	2.6	376	3	20
 Jardin Bio étic Dahl lentilles corail et pois cassés	110	5.3	12	3.8	1.7	3.1	1.4	208	3		250		3456300015232
 Carrefour Compote pomme poire	59	0	12	0	10	2.5	0	0	1	300			3560071269968
 Goodfood Très gros poivrons rouges	26	0.8	4.5	0.3	2.7	1.5	0.1	8	1				09000780
-Flamingo Lanières de poitrine de poulet	225	16.1	14.9	8.5	0.1	0.6	1.9	83	4	175 412 460	80		0065137790026
+Flamingo Lanières de poitrine de poulet	225	16.1	14.9	8.5	0.1	0.6	1.9	83	4	175 412 460	80		0065137790026	strip:40
 Sojasun Dessert au soja caramel pointe de sel	95	3.3	16	1.9	12.8	0.5	0.3	120	4				3273220076484
 D'Aucy 2x130g Pois Chiches Sv	116	6.9	15	2.1	0.6	4.8	0.3	204	3				3017800501108
 Sans nom Poires en des	65	0	16.8	0	13.1	0.9	0	0	-			1	0060383028770
@@ -90,9 +90,9 @@ Toppits Poisson pané	170	14	13	7	0	1	0.5	280	-				0068689138629
 Andros Dessert de poires williams avec morceaux	66	0.5	14	0.3	14	2.7	0	0	3	300	100		3608580796374
 Delicia Pointe d'asperges	20	1.6	3.2	0	0.8	2.4	0	120	-		125	1	0069413200407
 Poisson pané sans gluten	200	9	15	11	0	1	1	350	-				0068689138643
-Poitrine de dinde cuite Olymel	100	16.7	0	3.3			0.8	783	-		52		0057459573005
+Poitrine de dinde cuite Olymel	100	16.7	0	3.3			0.8	783	-		52		0057459573005	tranche:13
 Tostitos Sauce de poivrons rouges rotis moyenne	10	0	2	0	1	1	0	240	-				0060410016275
-Point Heron Seafood Special Crab Meat	105	21.1	1.8	1.8				561	-		57		0850044451210
+Point Heron Seafood Special Crab Meat	105	21.1	1.8	1.8				561	-		57		0850044451210	can:171.2
 Panzani Pesto poivron ricotta	288	3.6	9.3	26	6.5	1.2	4.4	760	4	270			3038359912191
 Jardin Bio étic Petits pois et jeunes Carottes	61	3.5	8.7	0.4	4.8	4.4	0	212	3		100		3307130802557
 Liebig Velouté de poireaux et pommes de terre	32	0.6	4.3	1.2	0.5	0.6	0.4	252	4		250		3036811367985
@@ -110,7 +110,7 @@ Intermarché Spécialité Protéines de Pois x6 210G MONIQUE RANOU VEGETAL	232	1
 Findus Croquettes de Poisson MSC Ail et Fines Herbes	180	12	15	7.8	0.7	1	0.6	500	4		100		3599740000373
 Petit Navire Salade de thon, boulgour, pois chiches, poivrons, herbes de Provence	154	10	11	7.1	1.2	2.8	0.8	393			220		3019089045168
 Sous le pommier Jus de pomme poire	40	0	10	0	10	0	0	4	1		150	1	3271471000630
-Petits Pois Carottes Extra-fins, Boîte De 800 Grammes, Marque Freshona	52	2.8	7	0.5	3	4.1	0.1	200	4		530		20040482
+Petits Pois Carottes Extra-fins, Boîte De 800 Grammes, Marque Freshona	52	2.8	7	0.5	3	4.1	0.1	200	4		530		20040482	can:530
 Ethiquable Chocolat noir caramel pointe de sel	559	7.8	44	37	38	7.7	22	96	4	322	10		3760091723574
 Cassegrain Gourmandise de Pois à la provençale	70	2.6	9.5	1.8	6.1	2.7	0.3	312	3		188		3083680703703
 Ducros Moulin poivre noir	0	0	0	0	0	0	0	36	1				3166296550371
@@ -167,19 +167,19 @@ Cuisine Poirier Mayo & César	733	1.3	0	80	0	0	6.7	467	3		15	1	0817360000027
 Plochman's Poivre noir	330	13.3	39.5	7.5	0.6	25.7	2.9	14	1				4005924706126
 Sans nom Petits pois	40	3.2	8	0.4	2.4	0.1	0	92	3			1	0060383674007
 Campbells Soupe poivrons doux grillés et tomates	64	1.2	11.2	1.6	6.8		0.8	268	4				0063211163384
-Chapman's Saucy points Sandwich Crème Glacée Blondie au Caramel	150	1.7	25	5	12.5	0.8	2.9	133	4	322 407 410 412 440 466 471 500	120	1	0062942002139
+Chapman's Saucy points Sandwich Crème Glacée Blondie au Caramel	150	1.7	25	5	12.5	0.8	2.9	133	4	322 407 410 412 440 466 471 500	120	1	0062942002139	sandwich:120
 Lindt Chocolat noir Excellence poivre rose	170	2	18	10	14	3	6	40	-		30		0743434007930
 Pois chiches biologiques	80	4.8	13.6	1.2	0.8	4	0.2	56			125	1	0055742505962
 Cedar Pois chiches	100	6.4	16.4	2.3	0.4	3.6	0	118			110		0062356500078
 Cape Herb & Spice Poivre arc-en-ciel	0	1	0	0				0	-				0670071001901
 Del Monte Pois Petit Jardin	48	2.4	7.2	0.4	2.4		0	160	-				0060000510206
 Great Value Noix de cajou sel de mer et poivre noir	310	8	14	25	3		5	200	-				0628915831757
-Mina Foods Lanieres de poitrine de poulet	212	12.5	16.2	11.2	0	1	2.5	375	-		80		0063100297121
+Mina Foods Lanieres de poitrine de poulet	212	12.5	16.2	11.2	0	1	2.5	375	-		80		0063100297121	strip:40
 Belle France Petits pois et jeunes carottes	57	3	7.7	0.7	2.7	3.9	0.1	176	-				3258561211206
 Del Monte Poires en moitié	60	0	15	0	11		0	0	-				0060000132606
 Habitant Soupe aux pois avec légumes du jardin	72	2.8	10.4	2	1.6		0.8	312	-				0063211311617
 Irresistibles Pois chiches	144	7.2	23.2	2.8	4		0	100	-				0059749892698
-Metro Pois jaunes entiers	310	19	68	1.5	2	5.7	0.4	14	-		35		0059749952552
+Metro Pois jaunes entiers	310	19	68	1.5	2	5.7	0.4	14	-		35		0059749952552	cup:140
 Nos Bouchées de Poitrine de Poulet Jumbos	192	13.6	20	6.4	0	0.8	0.8	520	-				0829810934400
 Pois chiches	429	21.4	64.3	10.7	7.1		0	339	-				0856651002630
 Poitrine de dinde rotie au four	92	21.1	0	1.3	0		0.1	803	-				0063100084523
@@ -187,7 +187,7 @@ Sauce au poivre signature	50	1.7	8.3	0	3.3	0	0	800	-				0628456831063
 Selection Petits pois	40	3.2	8	0.4	3.2		0	104	-				0059749887434
 Selection Petits pois et carottes	45	3	9	0	3		0	76	-				0059749887427
 Selection Pointes d'Asperges	24	2.4	2.4	0	0		0	264	-				0059749887663
-Selection Shredded Turkey Breast / Poitrine de Dinde Effilochée	109	16.4	7.3	0.7	1.8	0	0.2	818	-		55		0059749984157
+Selection Shredded Turkey Breast / Poitrine de Dinde Effilochée	109	16.4	7.3	0.7	1.8	0	0.2	818	-		55		0059749984157	slice:13.8
 Tostitos multigrain poivrons rouges grillés	500	6	64	26	2		4	440	-				0060410040263
 Irrésistibles Tisane menthe poivrée	58	3.5	5.3	0.8	5.3	7.4	0.2	30	1				0059749871976
 Kirkland Poivre	37	1.1	6	0.2	4.8	3.2	0	2	1				0096619963454
@@ -198,15 +198,15 @@ Calbee Croustilles de pois verts	460	18	58	18	4	16	2	300	-				0071146112506
 Cedar Pois jaunes entiers	343	20	62.9	1.4	2.9	25.7	0.3	0	-				0062356510381
 Compliments Croustilles de pita avec sel de mer et poivre clncassé	420	14	72	8	4		1	136	-				0055742539417
 Compliments Tisane menthe poivrée	267	0	66.7	0	66.7	0	0	0	-				0055742551501
-Cultures De Chez Nous Poireaux Leek	57	1.1	13.6	0	3.4	2.3	0	23	-		88		0661999002507
-Draw a Craquelins sel & poivre	333	13.3	66.7	6.7	6.7	16.7	1	700	-		30		0627987600704
+Cultures De Chez Nous Poireaux Leek	57	1.1	13.6	0	3.4	2.3	0	23	-		88		0661999002507	cup:117.3
+Draw a Craquelins sel & poivre	333	13.3	66.7	6.7	6.7	16.7	1	700	-		30		0627987600704	cracker:3.3
 Farine de pois chiche	367	23.3	56.7	3.3	0		0		-				0883883003012
 Farine de pois chiches	120	7	17	2	3		0.2		-				0056142003850
 Farine de pois jaune biologique	310	30	42	3	8	26	1	40	-				0627843199717
 Gerber Macaroni au fromage avec petits pois et carottes	107	4	11.3	4	2		0	200	-				0015000049836
 Great Value Vinaigrette ranch et grains de poivre	400	0.7	6.7	43.3	3.3	0	3.3	1000	-				0627735013534
 Heinz Céréales multigrains avec mangues, ananas et poires	367	13.3	60	6.7	10		0	100	-				0057000025069
-Heron Point Seafood Claw Crab Meat	105	21.1	1.8	1.8	0	0	0.4	561	-		57		0850044451203
+Heron Point Seafood Claw Crab Meat	105	21.1	1.8	1.8	0	0	0.4	561	-		57		0850044451203	boite:171.2
 Jus au Pomme et poire	40	0.4	10	0	9.6	0	0	0	-				0775462175060
 La Croix Boisson d’eau gazeuse à l’essence naturelle de pêche-poire	0	0	0	0	0	0	0	0	-				0012993103026
 Life Smart Soupe aux pois a l'ancienne	80	2.8	10.8	2.8	0.8	3.2	0.4	232	-				0059749978286
@@ -226,8 +226,8 @@ St-Hubert Melange a sauce 3 poivres	333	16.7	66.7	0	0	0	0	5500	-				006670100051
 St-Hubert Sauce aux poivres	25	0.7	5	0	0	0	0	367	-				0066701007304
 Summer Fresh Salade de pois chiches tricolore	110	3	18	4	8		0.2	630	-				0773200712072
 Trempette de pois chiche	100	6.7	13.3	3.3	3.3	6.7	3.3	500	-				0058504900340
-Vinta Poivron Rouge Grillé	474	5.3	68.4	21.1	10.5	5.3	5.3	658	-		19		0055653632313
-Three Farmers Pois Chiches Rôtis	380	20	66	9	4	20	4	160	-		50		0679339000137
+Vinta Poivron Rouge Grillé	474	5.3	68.4	21.1	10.5	5.3	5.3	658	-		19		0055653632313	craquelin:6.3
+Three Farmers Pois Chiches Rôtis	380	20	66	9	4	20	4	160	-		50		0679339000137	cup:100
 Biologique banane poire mangue et orange puree pour bebe	70	0.8	18.8	0.1	13.3	2.3	0	0	-				0627735020891
 Carré craquants poivre et citron	450	15	70	10	5	15	1	400	-				0628634896037
 Collation aux fruits non sucrée pomme poire	56	0	13.6	0	10.4		0	0	-				0059749977395
@@ -251,8 +251,8 @@ Soupe campagnarde aux pois cassés et riz brun	40	2	7.2	0.2	0.8		0	72	-				08998
 Spirited Mickey Trois Poivres et Brandy	200	3.3	43.3	1.7	36.7	3.3	1	700	-				0055742562071
 Poisson pané	189	9.5	21.6	8.1	2.7		0.5	689	-				0062218113491
 Tartines Bio craquantes aux pois chiches	367	13.3	66.7	3.3	0		0	200	-				0848206080514
-Dakota's Beans (chick peas) Pois chiches	92	4.6	14.6	1.5	0.8	4.6	0.2	338	3		130		4099100079746
-Poindexter nut company, california grown chopped walnuts	667	16.7	13.3	66.7	3.3	6.7	6	3	1		30		0729430124109
+Dakota's Beans (chick peas) Pois chiches	92	4.6	14.6	1.5	0.8	4.6	0.2	338	3		130		4099100079746	cup:260
+Poindexter nut company, california grown chopped walnuts	667	16.7	13.3	66.7	3.3	6.7	6	3	1		30		0729430124109	cup:120
 Boni Selection Pois chiches	323	20	48	3.5	0		0.4	0	-				5400141039658
 Point Reyes Farmstead Cheese Original Blue	357	21.4	0	28.6	0	0	17.9	1393	3		28		0827615000160
 Cora Mini-flûtes poivre et sel - patrimoine gourmand	474	11	61	20	3	1	13	320	-		100		02525826
@@ -268,14 +268,14 @@ Ferme de l'Abbaye Petits pois extra fins	80	5.4	10	0.8	1.7	5.7	0.1	200	3				3017
 Khoa Shong Pois verts au wasabi	442	17	67	10	19	6.7	4	400	4	102 133	140		8850043140018
 Maison Meneau Smoothie Banane Framboise Poire	63	0	16	0	16	0	0	0	4			1	0270090987264
 V Love (Migros) Plant Based Pois Chiches	71	3.2	10	1.9	7	0.5	0.5	0	-		150		7613404378243
-Fox Point Sportswear Nuts 'N More, Chocolate Almond	612	36.4	21.2	42.4	3	6.1	3	170	4	322 967	33		0609456851268
-Jane’s Poisson en pâte - Janes	280	14	22	15	1	1	1.5	0			124		0069299242164
+Fox Point Sportswear Nuts 'N More, Chocolate Almond	612	36.4	21.2	42.4	3	6.1	3	170	4	322 967	33		0609456851268	tbsp:16.5
+Jane’s Poisson en pâte - Janes	280	14	22	15	1	1	1.5	0			124		0069299242164	piece:62
 Tesco Petits Pois & Baby Carrots In Water	45	2.7	6.1	0.5	0	0	0	0					5051790308772
 Ducktrap Spruce Point Scottish Style Salmon	211	21.1	0	14			3.5	1053	3		57		0082674038763
-Lopaus Point Wild Blueberry Waffle	180	3	22	10	2	2	1	140	4	322 330 410 415 418 450	54		0863558000232
-Tesco Sweet Pointed Peppers	24	0.8	4.3	0.2	4.2	1	0.1	4	-		90		03296707
-Conglomerate Board Games Fox Point Farm, Goat Milk Caramels, Salted Vanilla	343	2.9	31.4	22.9	31.4	0	14.3	514	4	322	35		0013189006770
-Fox Point Sportswear Nuts 'N More, Almond Butter	627	36.4	18.2	45.5	3	6.1	3	170	4	967	33		0609456771535
+Lopaus Point Wild Blueberry Waffle	180	3	22	10	2	2	1	140	4	322 330 410 415 418 450	54		0863558000232	waffle:54
+Tesco Sweet Pointed Peppers	24	0.8	4.3	0.2	4.2	1	0.1	4	-		90		03296707	pepper:90
+Conglomerate Board Games Fox Point Farm, Goat Milk Caramels, Salted Vanilla	343	2.9	31.4	22.9	31.4	0	14.3	514	4	322	35		0013189006770	piece:11.7
+Fox Point Sportswear Nuts 'N More, Almond Butter	627	36.4	18.2	45.5	3	6.1	3	170	4	967	33		0609456771535	tbsp:16.5
 Point reyes, original blue, blue cheese	357	21.4	0	28.6	0	0	17.9	1393	3		28		0214723900008
 Lopaus Point The Original Waffle	296	5.6	33.3	18.5	3.7	3.7	1.9	315	-				0863558000201
 Findus Le Poisson Pané Cabillaud	176	14	15	6.5	0.6	0.9	0.5	216	-				3599741007814
@@ -294,7 +294,7 @@ Captiane Nat Sardines Aux Poivrons et Pigment	222	26	0.5	13	0.5		3.3	334	-		80		
 Daucy Petits pois	80	5.4	10	0.8	1.7	5.7	0.1		-		85		0014260503416
 Délifin SALAMI met peper / au poivre	388	19	1.5	34			13		-		30		4068261077052
 Jean rosé Poitrine demi sel	270	15.1	0.5	23.1	0.5	0.5	8.9		-		100		0211519018107
-Lopaus Point Gluten free Waffles Blueberry	267	5	31.7	13.3	1.7	1.7	1.7	208	-		60		0863558000263
+Lopaus Point Gluten free Waffles Blueberry	267	5	31.7	13.3	1.7	1.7	1.7	208	-		60		0863558000263	waffle:60
 Points! Milk Chocolate Crunch	471	20.6	52.9	23.5	47.1	2.9	20.6	44	-		34		0850068965045
 Pois chiches sans sel ajouté - Del Monte	72	4.8	12.8	1.2	0	3.2	0	0	-		125	1	0060000890742
 Saint Eloi Trio de poivrons zero pesticide	25	0.9	4.2	0.5	3.2	2.2	0.1		-		200		12503833
@@ -331,7 +331,7 @@ Poong Quenelles aux légumes et poireau	176	8.8	27.9	4.4	1.5	2	1.5	456	4	322 420
 Waitrose Cream Of Petits Pois & Bacon Soup	64	2.7	6.3	2.7	2.3	2	1.6	204	4	250			5000169561249
 Blue water Burger de poisson	231	9.2	21.5	12.3	3.1	1.5	3.8	400	-		65		0062218154494
 Ferme Vallée Verte Yogourt aux poires	126	5.1	17.1	4	16.6	0.6	2.9	20	-		175		9782980559723
-Flamingo Languettes De Poulet Légèrement Poivrées	219	12.3	15.1	12.3	1.4	0	1.4	397	4	160b 461	73		0065137877581
+Flamingo Languettes De Poulet Légèrement Poivrées	219	12.3	15.1	12.3	1.4	0	1.4	397	4	160b 461	73		0065137877581	strip:36.5
 Sainsbury's British Petit Pois	85	5.7	10.8	0.9	6.6	5.6	0.2	0	-				00113168
 Specially Selected Aldi Petits pois	85	6.1	8.4	1.4	1.5	6.9	0.3	12	-				4061459766561
 Commensal Soupe Tomates et poivrons rouges	20	0.4	4	0.4	2.4	1.2	0	172	4	415	250	1	0776239011819
@@ -340,7 +340,7 @@ Summer Fresh Salade de pois chiches aux agrumes	140	5	22	4	9	5	0.3	470		330			07
 Asda Petits pois	84	5.5	11	0.7	5.9	5.5	0.1	5	-		80		5050854264504
 Bonduelle Trempette aux poivrons rouges	100	3.3	10	5	0		0	333	-				0055686210359
 Castello Cheddar Poivre noir concasse	400	23.3	3.3	33.3	0		23.3	767	-				0060466089667
-Clic Pois chiches	92	4.8	14.8	1.8	2.8	4	0.2	160	-		250	1	0058504785145
+Clic Pois chiches	92	4.8	14.8	1.8	2.8	4	0.2	160	-		250	1	0058504785145	cup drained:250
 Compliments Roti de poitrine de poulet	60	10	3	1	0	0	0.3	390	-				0068820133629
 Compliments Soupe bio tomates et poivrons rouges	40	1.6	6.4	1.2	4.8	1.2	0.2	236	-				0055742556018
 Coop Baby carrots and petit pois	60	4.1	6.6	0.7	1.5	5.4	0.2	110	-				5000128268059
@@ -382,7 +382,7 @@ Unico Poivrons rotis a la flamme	5	0.2	1	0	0		0	60	-				0067800006670
 Aldi Sweet pointed peppers	21	0.8	4.3	0.5	4.2	2.2	0.1	4	-		100		4061464566965
 Poitrine de dinde cuite et assaisonee	90	18	2	0	0	0	0	780	4	250 316			0063100286972
 Great Value Filets de poisson panés à saveur de citron et poivre	208	8.9	20.8	9.9	2	1	1	426	-				0628917412442
-Ferme des Voltigeurs Tournedos de poitrine de poulet | BBQ sucré	190	18.5	2.5	11	2	0	2.2	225	-		200		0250166017880
+Ferme des Voltigeurs Tournedos de poitrine de poulet | BBQ sucré	190	18.5	2.5	11	2	0	2.2	225	-		200		0250166017880	tournedos:200
 Butterball Poitrine de didon	109	14.5	5.5	2.7	0	0	0.9	909	-				0065822976117
 Pois chiches rôties	380	20	66	9	2	20	1	270					0679339000175
 Pois vert cassés	39	2.2	6.7	0.1	0.1		0	222	-				0066844000576
@@ -390,7 +390,7 @@ Ailes de poulet poivre et sel marin	190	17	3	12	0		4	690	-				0850715000105
 Arachides cuites en marmite - Sel de mer et poivre noir	620	22	22	50	4	8	8	540	-				0055742551976
 Arachides sel et poivre	580	28	16	50	4		8	400	-				0064210029343
 Asda Petit pois & Ham hock soup	65	3.7	6.6	2	2	2.7	0.5	196	-				5057172908554
-Avril Pâte Saumon Béchamel Et Poireau	275	10.5	24	15	1.5	2	8	330	-		200		0209169024999
+Avril Pâte Saumon Béchamel Et Poireau	275	10.5	24	15	1.5	2	8	330	-		200		0209169024999	pie:40
 Bar Harbor Chaudrée de poisson à la mode Nouvelle-Angleterre	75	5.6	8.8	1.6	1.2		0.9	544	-				0070718001613
 Batonnets de poisson	172	12.1	14.7	7.8	0		0.9	517	-				0069299242096
 Bbq sauce bulgogi à la coréenne poire sucrées	233	3.3	50	1.7	43.3	0	0.3	1000	-				0627735021423
@@ -516,7 +516,7 @@ Soupes de poisson	64	4.4	4.4	3.2	0.8		1.6	240	-				0841161099102
 Specially Selected British Petits Pois	81	5.5	11.2	0.7	5.9	4	0.1	0	-		80		4088600040516
 St-Hubert Mélange à sauce 3 poivres 25% moins de sel	300	20	60	0	0	0	0	6600	-				0066701007106
 St-Hubert Sauce poivre verts	300	8	60	0	20	0	0	6600	-		5		0066701003061
-St. Hubert Croquette de poitrine de poulet	233	10	18.3	13.3		1.7	1.7	433	-		60		0066701010274
+St. Hubert Croquette de poitrine de poulet	233	10	18.3	13.3		1.7	1.7	433	-		60		0066701010274	nugget:20
 Tassos Poivrons papandoro farcis de fromage	433	3.3	6.7	46.7	6.7		6.7	150	-				0652878008772
 Teeflies poire et betterave	319	10.6	85.1	2.1	0		0		-				0858860001510
 The Laughing Cow Tartinadr aux pois chiches et fromage	200	11.4	5.7	14.3	0		2.3	714	-				3073781153910
@@ -524,12 +524,12 @@ Thon sauvage agrume et poivre	164	29.1	0	4.5	0	0	0	364	-				0859480006282
 Trempette Poivre	667	1.3	6.7	66.7	0		10	700	-				0830119000116
 Vinaigrette curcuma et poivre noir	367	0.3	6.7	36.7	3.3	0	3.3	667	-				0623682122275
 Vinaigrette à l'érable et au poivre des Dunes	400	0	13.3	40	13.3	0	3.3	167	-				01605827
-West Point Breakfast Cocoa Nib Topper	372	22.5	45.1	11.3	0	16.9	5.6	0	-		18		0778659013657
+West Point Breakfast Cocoa Nib Topper	372	22.5	45.1	11.3	0	16.9	5.6	0	-		18		0778659013657	tbsp:17.8
 West Point Protein Breakfast Topper	389	16.2	48.6	10.8	10.8	10.8	5.4	16	-		18		0778659013640
 Western Family Pois assortis	64	4	10.4	0.4	2.4		0.2	104	-				0062639175320
 Compliments Pois jaunes casses	200	11.7	38.3	0.8	1.7		0.2		-		60	1	0055742524901
 Fritures de poisson	225	8.7	18.8	13	0.7		1.1	268	4				0061763041273
-La Cage Poitrine De Poulet Aux Cornichons	180	16	18	4.5	1	1	0.5	560	-		100		0850715000075
+La Cage Poitrine De Poulet Aux Cornichons	180	16	18	4.5	1	1	0.5	560	-		100		0850715000075	breast:100
 Les. Moulins de ceres Torsades bio pois chiche	364	21	51	6	3	12	0.8		-		100		0232300061003
 Olymel Poitrines Poulets Méditerranéenne	120	20	4	2.4	0.8	0	0.4	264	-		125		0247677919192
 St Hubert Filet De Poitrine Poulet	256	12.8	15.4	15.4	2.6	0	1	359	-		39		0066701007267
@@ -541,45 +541,45 @@ Asda Poisson pané	298	17	29	12	2.1	2.1	1.1		-		141		5050346003710
 Atelier bis Saucisse Risotto Parmesan Pois Verts	160	15	7	8	1	1	3	500	-		100		0628942360831
 Au Pied De Cochon Soupe Aux Pois	80	8	9.2	1.6	0.4	3.2	0.6	316	-		250	1	0628678625976
 Avril Fusilli de pois chiches	341	22.4	54.1	4.7	3.5	14.1		5	-		85		0069031040293
-Boite Sante Poisson Salsa Mangue	79	6.4	10.9	1.2	2.4	1.5	0.1	477	-		330		0990313570140
+Boite Sante Poisson Salsa Mangue	79	6.4	10.9	1.2	2.4	1.5	0.1	477	-		330		0990313570140	container:330
 Boucherie B Poirier Porc Haché	270	17	0	22	0	0	8	60	-				0209967000003
 Boucherie B. Poirier White Wine Shallot Sausage	310	15	3	27	2	2	10	720	-				0209954000009
-Chicken Panini Panini au poulet rôti et aux poivrons rouges	214	11.8	24	8	1.1	1.9	1.9	363	-		262		0628090374919
+Chicken Panini Panini au poulet rôti et aux poivrons rouges	214	11.8	24	8	1.1	1.9	1.9	363	-		262		0628090374919	container:262
 Compliment IGA Poitrine Dinde Fumé	90	16	2	2	1	0	0.5	760	-		100		0220223410640
 Compliments Poitrine de dinde fumée	90	16	2	2	1		0.5		-		100		2020223005819
 Fantino & Mondello Pancetta Poivre Noir	327	18.2	1.8	27.3	1.8		9.1	964	-		55		0629002072404
-Fromagerie La Station Fondue Au Poivre	400	30	0	30			20	600	-		30		0628055068471
+Fromagerie La Station Fondue Au Poivre	400	30	0	30			20	600	-		30		0628055068471	cup:120
 Goose Point Oysters Pacific Oysters	80	9.6	4.8	2.4					-		125		0092206320037
-IGA extra Poitrine de dinde	120	20	4	2	0	0	0.4	640	-		50		2070086011786
-Kirkland Chicken Breasts Poitrines de poulet	120	22.4	0	2.8			0.4	44	-		125		0255503234678
-Kirkland Signature Chicken Breasts Poitrines de poulet	120	22.4	0	2.8				44	-		125		0255503034087
-Kirkland Signature Poitrine Poulet Désossé	120	22.4	0	2.8	0	0	0.4	44	-		125		0255503334132
+IGA extra Poitrine de dinde	120	20	4	2	0	0	0.4	640	-		50		2070086011786	slice:12.5
+Kirkland Chicken Breasts Poitrines de poulet	120	22.4	0	2.8			0.4	44	-		125		0255503234678	piece:250
+Kirkland Signature Chicken Breasts Poitrines de poulet	120	22.4	0	2.8				44	-		125		0255503034087	pieces:250
+Kirkland Signature Poitrine Poulet Désossé	120	22.4	0	2.8	0	0	0.4	44	-		125		0255503334132	morceau:250
 L'or De L'italie Poire Balsamique	220	1.3	46.7	0	46.7			33	-		15	1	0731236460923
 La Vinaigrette À Barrette Vinaigrette Poivre Et Érable	367	0.3	20	33.3	13.3	0	1.7	433	-		30	1	0817658004935
 Latina Soupe Aux Pois	80	6.4	11.2	1.2	0.8	2.8	0.4	164	-		250	1	0628719790397
-Les Bistronomes Bonbon Cochon au poivre	433	23.3	6.7	36.7	3.3		15	1800	-		30		0204222307996
-Les Chants du Fleuve Kombucha Poire & Fleur D’oranger	21	0	5.1	0	5.1				-		355	1	0628504710142
-Les Fermes Valens Poitrine de dinde rôtie Roasted Turkey Breast	111	20.4	1.9	0.9	1.9	0	0.4	815	-		54		0628055101772
+Les Bistronomes Bonbon Cochon au poivre	433	23.3	6.7	36.7	3.3		15	1800	-		30		0204222307996	mini sausage:3.8
+Les Chants du Fleuve Kombucha Poire & Fleur D’oranger	21	0	5.1	0	5.1				-		355	1	0628504710142	can:355
+Les Fermes Valens Poitrine de dinde rôtie Roasted Turkey Breast	111	20.4	1.9	0.9	1.9	0	0.4	815	-		54		0628055101772	slice:18
 Marché De Poisson Coquille Saint-Jacques	80	8	5	3	0	1	1	350	-		100		0628120640106
-Marché Laflamme Poitrine de dinde	109	20	1.8	2.7	1.8	0	0.7	618	-		55		0260663117914
+Marché Laflamme Poitrine de dinde	109	20	1.8	2.7	1.8	0	0.7	618	-		55		0260663117914	tranche:27.5
 Météo Poitrine Poulet BBQ Épicé	110	21	4	1	1	1	0.3	860	-		100		0231840810478
 Nambu Restaurant Sauce au poivre	233	1.3	6.7	23.3	6.7	0	2	1067	-		15	1	28942603
 Olymel Pointrine De Dindon Chipotle	100	19	3	1	1	0	0.4	710	-		100		2080003012482
 Olymel Poitrine Poulet Méditerranéene	120	20	4	2.4	0.8		0.4	264	-		125		0247677817092
-Olymel Poitrines De Poulet à La Méditerranéenne	120	20	4	2.4	0.8	0	0.4	264	-		125		0247677213085
+Olymel Poitrines De Poulet à La Méditerranéenne	120	20	4	2.4	0.8	0	0.4	264	-		125		0247677213085	chicken breast:250
 Par Toutatis Saucisses Au Poireau	108	17	3	3	0	0	1	697	-		100		0260604316277
-Plaisirs Gastronomiques Pâté de viande de campagne aux grains de poivre noir	236	14.5	5.5	18.2	0	1.8	6.4	593	-		55		0062379800701
+Plaisirs Gastronomiques Pâté de viande de campagne aux grains de poivre noir	236	14.5	5.5	18.2	0	1.8	6.4	593	-		55		0062379800701	tbsp:18.3
 Poilâne Rye and Currant Beard	258	6.7	52.3	1	18	6.3	0.2		-		100		5061029110052
-Ricardo Poitrine De Poulet Méditerranéenne	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894013799
-Ricardo Poitrine de poulet farcie risotto asperges et feta	120	15.2	4.8	4.8	0	0	1.2	296	-		125		0400000001519
-Ricardo Poitrines De Poulet Méditerranéenne	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894711220
+Ricardo Poitrine De Poulet Méditerranéenne	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894013799	piece:250
+Ricardo Poitrine de poulet farcie risotto asperges et feta	120	15.2	4.8	4.8	0	0	1.2	296	-		125		0400000001519	morceau:250
+Ricardo Poitrines De Poulet Méditerranéenne	136	20	2.4	4.8	0.8	0	0.8	504	-		125		0288894711220	piece:250
 Rocky Point Ice Cream Ice Cream	202	3.6	19	13.1	16.7	1.2	7.1	30	-		84		0627843804246
-Trigger Point	0	0	0	0					-		28		0845092001197
+Trigger Point	0	0	0	0					-		28		0845092001197	scoop:56
 Volailles Aux Grains Doré Poitrine Miel Et Chipotle	140	20	4	4.5	0	0	0.5	180	-		100		0200028717809
 Volailles Aux Grains Dorés Poitrine De Poulet Terryaki	150	21	2	6	0	0	1	210	-		100		0200107014959
 West Point Cranberries	320	1	78	0	67	5	0	30	-		100		0778659931623
-West Point Natural Dried Cranberries	325	2.5	80	0	57.5	5	0	25	-		40		0778659005003
-West Point Naturals Textured Pea Protien Mince (70%)	400	72	12	6	0	4	1.6	420	-		25		0778659005393
+West Point Natural Dried Cranberries	325	2.5	80	0	57.5	5	0	25	-		40		0778659005003	cup:160
+West Point Naturals Textured Pea Protien Mince (70%)	400	72	12	6	0	4	1.6	420	-		25		0778659005393	cup:100
 Ail et poivre noir	296	10	18.6	24.6	3.2		4.6	396	-				0628504862087
 Ailes de poisson	147	9.5	18.9	3.7	1.1		0.5	621	-				0061763089312
 Barre protéinée poire érable	333	25	41.7	0.8	23.3		0.8	125	-				0877974001049

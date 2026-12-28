@@ -3,7 +3,7 @@ Gerblé LEVURE DE BIÈRE à saupoudrer	331	45	16	4.5	0.8	23	0.8	100	1		5		317568
 Biena Sea Salt Chickpea Snacks	429	21.4	53.6	21.4	3.6	21.4	1.8	679	3		28		0857597003279
 Kārums biezpiena sieriņš	356	11.5	24.5	23.6	23.5		15.3	12	4		45		4750050341405
 Bien PAIN MIE SANDWICH BIO* COMPLET Sans sucres ajoutés 500G	252	10	38	5.1	1.9	6.9	0.5	396	4	300	33		3760049794373
-Dare Breton Simplement Bien Fait Aneth et Fines Herbes Crackers	467	6.7	66.7	20	6.7	6.7	1.7	733	4	306 322 415 500 503	30		0055653639558
+Dare Breton Simplement Bien Fait Aneth et Fines Herbes Crackers	467	6.7	66.7	20	6.7	6.7	1.7	733	4	306 322 415 500 503	30		0055653639558	cracker:3
 Gayelord Hauser Superlevure 100% Levure de Bière	331	47	19	5	1	20	1	200	1		10		3229820027005
 Bien Pain de mie grandes tranches nature sans sucres ajoutés 500G	286	7.6	48	6.3	2.4	3.5	0.6	440	4	300	33		3760049794380
 Bien Pain lait bio* nature x8 280g	345	9.4	51	11	8.7	2.4	1.2	360	4				3700679611114
@@ -17,7 +17,7 @@ Favrichon Muesli simplement bienveillant	407	14	56	12	12	12	1.5	8	3		45		3111900
 Biena Crispy Roasted Chickpeas	429	21.4	53.6	21.4	3.6	21.4	1.8	679	3		28		0810003782397
 Bien Pain tartines bio* cereales 450g	314	9.1	42	11	5	5.3	0.9	400	4	300 412			3700679600200
 Bien Pains Burger	313	9	51	7.2	8.5	4.3	0.8	480	4	300	50		3760049797862
-Broue Blonde Bière Lager Désalcoolisée	40	0	8	0	4	0	0	10	-		355	1	0060383088996
+Broue Blonde Bière Lager Désalcoolisée	40	0	8	0	4	0	0	10	-		355	1	0060383088996	can:355
 Bien Brioche tranchee bio* nature 400g	349	8.7	55	10	13	2.2	1	360	4				3700679606035
 Światowid - Biedronka Liliput	343	25	0	27	0		17	520	-				5900820021108
 Biena Chickpea Snacks Rockin' Ranch	464	17.9	50	25	3.6	17.9	3.6	1036	4	270 296 330 414	100		0810003780638
@@ -35,15 +35,15 @@ L'ancêtre Fondue aux fromages et à la bière	241	15.5	8.6	17.2	3.4	0	10.3	690	
 Selection Bière D’épinette	56	0	14.4	0	14.4		0		-				0059749882552
 The Good Baker Pizza Bien-Etre Melange De Légumes	190	8.2	23.6	6.2	3.8	2.8	2.8	303	-				0058336911101
 Eau de bien etre	4	0	1.1	0	0.6		0		-				0854651003909
-Asahi Adagio bière sans alcool	24	0.3	6.1	0					4		330		8008440444004
+Asahi Adagio bière sans alcool	24	0.3	6.1	0					4		330		8008440444004	can:330
 Biena Chickpea Snacks Honey Roasted Flavored	429	14.1	63.5	15.9	24.7	17.6		229	4		28		0810003780645
-Biena Tasty Thins Veggie Crisps	464	10.7	60.7	21.4	0	3.6	1.8	821	3		28		0810003781024
+Biena Tasty Thins Veggie Crisps	464	10.7	60.7	21.4	0	3.6	1.8	821	3		28		0810003781024	crisp:0.8
 Biena Chickpea Snacks Barbeque	429	17.9	53.6	17.9	7.1	17.9	1.8	1000	4	160c 330	28		0857597003255
 Zipfer 0.0 Alkoholfreies Bier	17	0	4	0	2.1			4	-		500	1	9028800159682
 Biena Edamame Chili Lime Flavored	433	40	30	20	3.3	13.3	3.3	833	-		30		0810003781949
 Stiegl alkoholfreies Bier	24	0	5.5	0	2.7		0	0	-		500	1	9003402293217
 Biedronka Cola Original	1	0	0	0	0	0	0	0			1000	1	5902605900790
-Biena Tasty Thins Veggie Crisps Hawaiian BBQ Flavored	464	10.7	64.3	21.4	7.1	3.6	1.8	929	4	160c 330	28		0810003781048
+Biena Tasty Thins Veggie Crisps Hawaiian BBQ Flavored	464	10.7	64.3	21.4	7.1	3.6	1.8	929	4	160c 330	28		0810003781048	z:2.8
 Biedronka Makaron Kokardki	375	13	74	2.1	2.8	4	0.8		-		100		5905279893351
 Carrefour Extra Cottage Cheese Bieslook - Ciboulette	97	11	3	4.5			2.9	610	-				5400101105584
 Delhaize Protein Salad Kip - Rode Biet Hummus / Poulet - Houmous à la Betterave	183	11	27	10	5.2				-				5400117618344
@@ -52,22 +52,22 @@ La fondation pour le bien Pois chiches	72	4.8	12.8	1.6	0	5	0.2	60	-		125		085019
 Biena Tasty Thins Veggie Crisps Himalayan Pink Salt	464	10.7	60.7	21.4	0	3.6	1.8	821		330	28		0810003781468
 Bäuerliche Erzeugergemeinschaft Schwäbisch-Hall Bio-Bierschinken	185	17.9	0.7	12.3	0.5		5.2	787	-		100		4014829929110
 Biedronka Oregano Olive Oil	894	0	1.1	96.8	0.3	0	14.5		-		15		5907544131663
-Biena Chili Lime Edamame	433	40	30	20	3.3	13.3	3.3	833	-		30		0810003781819
+Biena Chili Lime Edamame	433	40	30	20	3.3	13.3	3.3	833	-		30		0810003781819	bag:30
 Milsani Cottage Cheese Bieslook	93	11.3	2.7	4.3	2.3		3.3	833	-				4068428082431
 Daucy Haricots rouges bien cultivés	99	7.3	13	0.6	0.5	6.4	0.2		-		235		0015960502044
 Biena Crispy Roasted Edamame	400	46.7	30	15	6.7	16.7	1.7	67	-		30		0810003782038
 Wittichenauer Alkoholfrei Bier	23	0	5.6	0	2.7				-				4016262000159
 Emiette de maquereau a la biere blanche	245	13	3.5	19.7					-		80		03610802
 Wilhelm Brandenburg Bierschinken	147	18	0.5	8	0.5	0	3	920	4	250 300 301 331 450 621			4006784075025
-Biedronka Szynka Roztoczańska Pieczona Na Maśle	164	23	1	7.5	0.9		4	865	-		9		5905427030232
+Biedronka Szynka Roztoczańska Pieczona Na Maśle	164	23	1	7.5	0.9		4	865	-		9		5905427030232	plaster:9
 Birra Moretti Bière Moretti Zero	20	0.5	4.4	0	1.2		0		4			1	8006890625066
 Himmeltau Feinste Griessflocken Bienenhonig	367	11	75	1	4.3	6.8	0.1	0	3		20		9000275500619
 Nice bites Nice bies	588	18	30	44	5.9		7.8	12	-				9008684043123
 President's Choice Crevettes en pate à la bière	140	11	12	6	0	1	2.5	500	-				0060383033521
 Biere Sans Alcool Stout Framboise	21	0.4	4.9	0	1.9	0.6		1	-		473	1	0627987335408
-Archibald Bière Désalcoolisée	13	0.3	2.5	0	0.6	0	0	3	-		355	1	0876976008452
+Archibald Bière Désalcoolisée	13	0.3	2.5	0	0.6	0	0	3	-		355	1	0876976008452	can:355
 Bienheureux bouddha	0	0	0	0	0	0	0	0	-				0811502029136
-Biere Sans Alcool Strawberry Sour	19	0.4	4.2	0	1.7	0.6		1	-		473	1	0627987335439
+Biere Sans Alcool Strawberry Sour	19	0.4	4.2	0	1.7	0.6		1	-		473	1	0627987335439	can:473
 Bière d’épinette	45	0	11.2	0	11.2		0		-				0711841867218
 Bière sans alcoll	15	0.3	3.6	0	0	0	0		-				0673525919715
 Bière sans alcool Blanche Orange	88	1	20	0	0		0	0	-				0627987335392
@@ -75,7 +75,7 @@ Canterbury biltong Biersticks	311	47	1.5	14	1.3		6.7	1400	-		30		9421019339355
 Chapelet de porc a la biere	150	20	0	6.7	0	0	1.7	1167	-				0628114270807
 Cheddar à la bière	433	26.7	3.3	36.7	0		23.3	867	-				9782980557965
 Club house Beer batter Pâte à la bière	333	4.2	75	0	0	0	0	2375	-				0066200011987
-Compliments Bière d’épinette	59	0	14.6	0	14.6	0	0	1	-		355	1	0055742335866
+Compliments Bière d’épinette	59	0	14.6	0	14.6	0	0	1	-		355	1	0055742335866	can:355
 Jambon braisé au sirop d'érable et à la bière	210	17	9	12	8		3.5	1030	-				0841161092028
 Mikkeler Bière Sans Alcool - Limbo Riesling	27	0.6	6.4	0	2.7				-		330	1	5704255122252
 Moutarde jaune à la bière	100	6.7	6.7	6.7	0	0	0	933	-				0715235528181
@@ -85,15 +85,15 @@ Sauce BBQ à la bière	117	1.3	26.7	0	20	3.3	0	833	-				0628055455295
 Sauce barbecue à la bière rousse	150	1.3	40	0.3	33.3	0	0	1000	-				0815347000053
 Sauce pizza et bien plus	67	1.7	8.3	3.3	5	1.7	0	300	-				09000685
 Peroni Biere 1664 568ml	0	0	0	0	0		0		-		440	1	8008440552006
-1664 Biere 0.0%	15	0.3	3.4	0	0		0	4	-		330	1	5010153873500
-Archibald Bière Désalcolisée blonde	13	0.3	2.5	0	0.6	0	0	3	-		355	1	0876976008438
+1664 Biere 0.0%	15	0.3	3.4	0	0		0	4	-		330	1	5010153873500	can:330
+Archibald Bière Désalcolisée blonde	13	0.3	2.5	0	0.6	0	0	3	-		355	1	0876976008438	can:355
 Beau Bon Bien Cuit Extra Lean Ground Beef	180	21	0	10	0	0		65	-		100		0221117408101
 Biemond Jalapeno Cheese Curds	367	23.3	3.3	30	0	0	20	500	-		30		0628176716008
 Bien Cuit Provigo Lean Ground Beef	230	20	0	16			6		-				0212670616690
-Bsa Bière Sans Alcool	18	0.4	4.2	0	1.7	0.6		1	-		473	1	0027987335361
-Fromage OKA Bière	367	23.3	3.3	26.7	0	0	20	700	-		30		0067400623222
-Lagabière Bière Sans ALCOOL STOUT	15	0.4	3.1	0				6	-		473	1	0810756001257
-Microbrasserie Grande Allee Rosée Bière Funambule	11	0	2.8	0	0				-		355	1	0758913951956
+Bsa Bière Sans Alcool	18	0.4	4.2	0	1.7	0.6		1	-		473	1	0027987335361	can:473
+Fromage OKA Bière	367	23.3	3.3	26.7	0	0	20	700	-		30		0067400623222	cube of:30
+Lagabière Bière Sans ALCOOL STOUT	15	0.4	3.1	0				6	-		473	1	0810756001257	can:473
+Microbrasserie Grande Allee Rosée Bière Funambule	11	0	2.8	0	0				-		355	1	0758913951956	canette:355
 Original Sausage Haus Mild Bierbeisser	290	20	1	23	0	0	12	1050	-		100		0628942671234
 Bien assaisonnées	520	6	58	30	4	6	3	660	-				0060410068755
 Aiglefin en pâte à la bière	248	11.2	16.8	15.2	0.8	0.8	1.6	384	-				0069299229202

@@ -19,7 +19,7 @@ Hershey's Tartinades Chocolat et beurre d'arachides	500	10	55	30	50	5	5	300	4	31
 Planters Huile d'arachide	900	0	0	100	0	0	20	2	2		10	1	0058716971718
 Hershey Beurre d'arachides crémeux	18	0.8	0.6	1.4	0.4	0.2	0.2	87	4				0056600394131
 Mille et une noix Beurre d'arachide crémeux	600	26.7	20	46.7	6.7		0.7		2				0628110294432
-Nature Valley Barres gaufrées croustillantes et crémeuses beurre d'arachide	200	5	17	12	8	3	4.5	170	4	322 500	100		0065633286689
+Nature Valley Barres gaufrées croustillantes et crémeuses beurre d'arachide	200	5	17	12	8	3	4.5	170	4	322 500	100		0065633286689	bar:100
 Yupik Beurre d'arachide crémeux biologique	623	22.8	14.8	49.1	5.9	8.6	8.4	9	1				0805509361009
 Vicrossano Beurre d'arachide crémeux	599	27	20	54	6		6	0	2				0056664013115
 Irrésistibles Beurre d’arachides	600	26.7	20	53.3	6.7	6.7	6.7	300	2		15		0059749954853
@@ -39,7 +39,7 @@ Beurre d’arachide naturel	667	26.7	20	53.3	6.7	6.7	6.7	0	-				0628068420051
 Great Value Barres au beurre d’arachides enrobées	452	6.5	67.7	19.4	35.5		8.1	145	-				0681131799850
 Reese Sauce au beurre d'arachides	640	19	18	59	9		10	440	-				0056600708907
 Bulk Burro d'arachidi al cioccolato brownie	608	27	7.8	50	6.2	9.2	4.9	0	2		100		5055950616240
-Ritz Snackwiches Peanut Butter Beurre D'arachide	513	10.3	59	25.6	12.8	2.6	6.4	744			39		0066721029041
+Ritz Snackwiches Peanut Butter Beurre D'arachide	513	10.3	59	25.6	12.8	2.6	6.4	744			39		0066721029041	package:39
 Húsfarm Sertés darálthús 7%	140	20.4	0	6.5	0	0			-		100		20351274
 Kraft Beurre d'Arachide au Chocolat	500	16.7	44.5	33.4	27.8	5.6	8.3	480	4		18		0068100892888
 Pc Biscuits au beurre d'arachide avec gros morceaux de chocolat - Le	529	8.8	55.9	29.4	29.4	2.9	8.8	382	4	322 500 503	34		0006038304960
@@ -80,12 +80,12 @@ President's Choice Beurre d’arachide chocolat noir	200	3	20	12	18	1	6		-				00
 Pure Protein Barre au beurre d’arachide	400	40	34	14	10	10	7	300	-				0067002312685
 Tartinade d'arachide originale	312	12.5	50	9.4	6.2	0	0	594	-				0193991009562
 Tartinade d’arachide cremeux	588	23.5	23.5	47.1	11.8	5.9	8.8	412	-				10545043
-Avril Beurre d’arachide	667	26.7	13.3	53.3	0	0	3.3	27	-		15		0990310401119
-Ernestine Les Boulettes Buerre D'arachides	558	11.5	40.4	42.3	30.8	5.8	19.2	635	-		52		0628942512315
-Kashi fraise Et Beurre D’arachide	400	11.4	62.9	14.3	14.3	8.6	2.9	214	-		35		0840378500104
+Avril Beurre d’arachide	667	26.7	13.3	53.3	0	0	3.3	27	-		15		0990310401119	tbsp:15
+Ernestine Les Boulettes Buerre D'arachides	558	11.5	40.4	42.3	30.8	5.8	19.2	635	-		52		0628942512315	bonbon:13
+Kashi fraise Et Beurre D’arachide	400	11.4	62.9	14.3	14.3	8.6	2.9	214	-		35		0840378500104	barre:35
 Kraft Beurre d’arachide	90	3	3	8	1	1	1.5		-		15		6041800084245
 Probites Beurre D'arachide Noix De Coco	357	32.9	25.7	17.1	11.4	8.6	8.6	114	-		70		0786552875227
-Yolo! Bouché Beurre D'arachide Et Pretzel	525	10	55	32.5	40	2.5	17.5	275	-		40		0628774633080
+Yolo! Bouché Beurre D'arachide Et Pretzel	525	10	55	32.5	40	2.5	17.5	275	-		40		0628774633080	morceaux:6.7
 Barre aux fruits et aux noix - Beurre d’arachide	458	14.6	47.9	25	35.4	8.3	4.2	146	-				0060383032784
 Barres brisures de chocolat et beurre d'arachide	400	11	43	22	19	6	5	150	-				0853152800567
 Beurre d’arachide chocolat au lait	190	3	20	11	18	1	6		-				0060383023485

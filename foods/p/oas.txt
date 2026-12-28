@@ -1,12 +1,12 @@
 Oasis Sorbet Pêche Pomme Framboise	110	0.5	27.2	0.5	21.9	0.2	0.1	20	4	415 461	40		3251510551002
-Oasis Apple Juice from concentrate	43	0	10.3	0	10	0	0	3	-		300	1	0067311010111
+Oasis Apple Juice from concentrate	43	0	10.3	0	10	0	0	3	-		300	1	0067311010111	bottle:300
 Oasis Tropical Passion / Passion Tropicale	48	0.4	11.2	0	10			10	4	175 330	250	1	0067311041337
-Oasis Orange Pure Breakfast	40	0	10	0	9	0	0	8	4	330	200	1	0067311018995
+Oasis Orange Pure Breakfast	40	0	10	0	9	0	0	8	4	330	200	1	0067311018995	box:200
 Oasis 10 Vegetable Cocktail	23	0.7	4.7	0	2.7	0.7	0	150	4	330	300	1	0067311030119
 Oasis 100% No Pulp Orange Juice Not From Concentrate	44	0.8	10.4	0	8.4	0	0	4	1		250	1	0067311185208
 Oasis Apple-grape juice	44	0	10.8	0	9.6	0	0	4	4		250	1	0067311016335
 Oasis 100% Juice Orange Pure Breakfast	40	0.4	10	0	8.8			8	4	330	250	1	0067311018339
-Oasis Orange Juice	43	0.7	10	0	8.3	0	0	3	1		300	1	0067311020110
+Oasis Orange Juice	43	0.7	10	0	8.3	0	0	3	1		300	1	0067311020110	bottle:300
 Oasis 100% Pineapple Juice	44	0.4	10.8	0	9.2	0.4	0	4	4	330	250		0067311028338
 Oasis Hydra Fruit Blueberry Pomegranate	20	0	5.2	0	4.4	0	0	4	-		250	1	0067311338512
 Oasis Pomme Pomme Cassis Framboise	34	0	8.1	0	8	0	0	4	4	296 300 330		1	3124480186584
@@ -19,7 +19,7 @@ Oasis EXOTIC MANGO Juice	44	0.1	10.8	0	10	0	0	8	4				0067311037330
 Orange Carrot Mango Healthbreak Oasis	32	0	8	0	5.2	0.4	0	20			250	1	0067311193425
 Oasis Strawberry And Banana	20	0	5.2	0	4.4			4	-		250		0067311338123
 Pet 50cl Oasis Tropical	28	0.1	6.6	0	6.6		0	12	4	160c 296 300 330 331	100	1	3124480167057
-Oasis Summer Fruits Juice Drink	18	0	4.1	0	4			31	4	202 211 330 331 452 950 951	500	1	5449000124999
+Oasis Summer Fruits Juice Drink	18	0	4.1	0	4			31	4	202 211 330 331 452 950 951	500	1	5449000124999	bottle:500
 Oasis Green Activ Smoothie	44	0.4	10.4	0	8.8	0.4	0	8	4		250	1	0067311062899
 Oasis Tropical Fruits Juice	20	0	5.2	0	4.4				4	160a 330	250	1	0067311338147
 Oasis Apple calcium	43	0	10.7	0	9.7	0	0	7			300	1	0067311141273
@@ -35,14 +35,14 @@ Oasis Jus orange mangue	48	0.4	12	0	10.4	0	0	6	-		250	1	0067311191513
 Oasis 100% Jus Pur Déjeuner Pomme	37	0	10	0	10		0	0	1	296	250	1	0067311045335
 Oasis Berry Smoothie	44	0.4	10.4	0	8.8	0.4	0	6	4		250	1	0067311192558
 Oasis Cocktail De 10 Légumes	23	0.7	4.7	0	2.7	0.7	0	150	4	330	300	1	0067311030218
-Oasis Orchard fruits	44	0	11.2	0	9.6	0	0	10	4		250	1	0067311191117
+Oasis Orchard fruits	44	0	11.2	0	9.6	0	0	10	4		250	1	0067311191117	cup:250
 Oasis Pêche Clémentine	44	0.2	10.4	0	8.8	0	0	8	4	340	250	1	0067311040132
-Oasis Smoothie Strawberry Banana	44	0.4	10.4	0	8.8	0.4	0	8	4		250	1	0067311192121
+Oasis Smoothie Strawberry Banana	44	0.4	10.4	0	8.8	0.4	0	8	4		250	1	0067311192121	cup:250
 Oasis 100% Premium Orange Juice Without Pulp	42	0.4	10	0	8.1			8	1		260		0067311020332
 Oasis Jus d'orange 100% pur (avec pulpe)	48	0.8	11.2	0	8.8	0.3	0	2	1			1	0067311080442
 Oasis assorted flavours Juice boxes	40	0	10.5	0	9.5		0					1	0067311225942
 Oasis Ananas orange exotique	70	0	18	0	16		0	4	-			1	0067311338284
-Oasis Health Break Berry Pomegranate	44	0.2	10.8	0	9.6	0	0	6	4		250	1	0067311193548
+Oasis Health Break Berry Pomegranate	44	0.2	10.8	0	9.6	0	0	6	4		250	1	0067311193548	cup:250
 Oasis: Health Break Orange Pineapple Passion Coconut	36	0.4	8	0.1	6.8	0.4	0	6	-		250	1	0067311193869
 Oasis Jus de fruits Ananas Banane Orange	48	0.2	11.6	0	10.8		0	4	-				0067311061335
 Oasis Jus mangue exotique	43	0	10.7	0	10		0		-				0067311241379
@@ -57,16 +57,16 @@ Oasis Jus Fruit Zoo (raisin)	44	0.1	11.2	0	10.4		0		-				0067311040149
 Oasis Jus de pomme	40	0	10.5	0	9.5		0		-				0067311010074
 Oasis Pack de 50 jus	45	0	11	0	10		0		-				0067311255932
 Oasis Pomme Calcium	43	0	10.7	0	10		0		-				0067311241270
-Oasis Ruby Red Grapefruit	43	0	10.7	0	10	0	0	3333			300	1	0067311241218
+Oasis Ruby Red Grapefruit	43	0	10.7	0	10	0	0	3333			300	1	0067311241218	bottle:300
 Oasis Salim	45	0.1	11	0	10		0		-				0067311059141
-Oasis Tropical Passion	45	0	11	0	10	0	0	5	-		200	1	0067311041290
-Oasis Strawberry Banana	43	0.3	10	0	8	0.3	0	5	-		300	1	0067311447122
-Oasis Pause santé	48	0.4	11.2	0	9.2	0	0	4	4		250	1	0067311193067
+Oasis Tropical Passion	45	0	11	0	10	0	0	5	-		200	1	0067311041290	box:200
+Oasis Strawberry Banana	43	0.3	10	0	8	0.3	0	5	-		300	1	0067311447122	bottle:300
+Oasis Pause santé	48	0.4	11.2	0	9.2	0	0	4	4		250	1	0067311193067	cup:250
 Oasis Citrus Punch	18	0	4.1	0	4	0	0	31	4	202 211 330 331 445 452 950 951	250	1	5449000125019
 Oasis - Summer Fruits	17	0	4.1	0	4.1		0	32	4	211 330 331		1	5449000125002
-Oasis Healthgrains Bread	222	17.8	31.1	4.4	0	4.4	0	511	4		22		0028743110831
-Oasis Original Hommus	113	3.3	13.3	3.3		3.3		270	3		30		0092378120008
-Oasis Dates Medjool Pitted Dates	275	2.5	75	0	67.5	7.5		0	-		40		0810041782199
+Oasis Healthgrains Bread	222	17.8	31.1	4.4	0	4.4	0	511	4		22		0028743110831	slice:22.5
+Oasis Original Hommus	113	3.3	13.3	3.3		3.3		270	3		30		0092378120008	tbsp:15
+Oasis Dates Medjool Pitted Dates	275	2.5	75	0	67.5	7.5		0	-		40		0810041782199	piece:16
 Oasis Mango-orange	40	0	10.4	0	9.6		0	6	-		250		0067311336136
 Oasis Original Hummus	300	7.1	17.9	25	3.6	6.3	3.6	268	3				0860417000952
 Oasis Hydra Fruit Juice Watermelon Apple	20	0	5.2	0	4.4	0	0	4	4	300 330			0067311338796
@@ -75,12 +75,12 @@ Oasis Hydrafruit	20	0	5.5	0	4.5		0		-		200		0067311532354
 Oasis Pita Crisps	321	14.3	42.9	10.7	7.1	7.1		536	-		14		0092378171017
 Oasis Rosemary Sourdough Bread	262	9.5	50	0	0	2.4	0	452	-				0028743016348
 Oasis Sourdough	286	14.3	57.1	0	0	2.9	0	514	-				0028743015969
-Jus orange framboise fruit de la passion - Oasis	48	0	11.6	0	10	0	0	6	-		250	1	0067311191483
-Oasis Just d’orange	40	0	10	0	8.7	0	0	7	-		300	1	0067311018247
+Jus orange framboise fruit de la passion - Oasis	48	0	11.6	0	10	0	0	6	-		250	1	0067311191483	cup:250
+Oasis Just d’orange	40	0	10	0	8.7	0	0	7	-		300	1	0067311018247	bottle:300
 Brew Dr. Kombucha Orange Oasis (Citrus Earl Grey)	14	0	3.6	0	3.1		0	0	-				0857161008778
 Oasis Chickpea Salad	106	7.1	17.6	1.8	3.5	3.5	0	212	-				0092378010231
-Oasis Treasure S’mores Dubai Chocolate	459	2.7	67.6	18.9	48.6	0	10.8	95	-		37		0802962411050
-Choc Zero Oasis Candy Bar	536	7.1	42.9	46.4	3.6	28.6	32.1	89	-		28		0850055502109
+Oasis Treasure S’mores Dubai Chocolate	459	2.7	67.6	18.9	48.6	0	10.8	95	-		37		0802962411050	bar:74
+Choc Zero Oasis Candy Bar	536	7.1	42.9	46.4	3.6	28.6	32.1	89	-		28		0850055502109	bar:14
 Oasis zero exotic fruits	2	0.2	0.1	0	0.1		0		4	202 330 414 452	500	1	5449000035295
 Oasis Classique Oasis Passion Tropicale	45	0	11	0	10	0	0	10		330		1	0067311041320
 Oasis Délicieusement Rouge	110	0	28	0	26		0		-			1	0067311160717
@@ -89,7 +89,7 @@ Oasis Hydra Fruit Clémentine	20	0	5.5	0	4.5		0		-			1	0067311532132
 Oasis Jus d'orange probiotique	48	0.8	11.2	0	8.8		0	2	-			1	0067311085539
 Oasis Passion tropicale	45	0	11.5	0	10.5		0	10	-			1	0067311041078
 Oasis Smoothie matin	52	2	9.2	1	7.6		0.4		-				0067311201595
-Oasis Treasures Hazelnut Cream Dubai Chocolate	190	2	22	10					4	102 127 129 132 133 202 211 281 322 330 415	37		0802962411197
+Oasis Treasures Hazelnut Cream Dubai Chocolate	190	2	22	10					4	102 127 129 132 133 202 211 281 322 330 415	37		0802962411197	bar:24.7
 Gomacro MACROBAR smooth sanctuary oasis soyeuse double chocolate + peanut	431	15.4	56.9	15.4	13.8	3.1	3.8	108	-		65		0810039910146
 Oasis Exotic Mango	40	0.1	10.4	0	9.2	0	0		-				0067311466864
 Oasis Fruit drop	5	0	1.5	0	1			1000	-				0067311043379
@@ -110,10 +110,10 @@ Oasis deglet nour	282	2	76	0	62	8	0	0	-				0703980554500
 Oasis Pêche clémentine / Peach Clementine	44	0.2	10.4	0	8.8		0		-		250	1	1062377040132
 Coastal Oasis Black Tiger Shrimp Raw	60	14	0	0.5	0	0	0	650	-		100		0628242991247
 Oasis Dates Medjool Dates	275	2.5	75	0	67.5	7.5		0	-		40		0810041782274
-Oasis Mango Banana Smooth	47	0.3	11.3	0	9.7	0.7		5	-		300	1	0067311447856
-Oasis Mixed Berry Smoothie	40	0.1	10	0	8.7	1.3	0	5	-		300	1	0067311447559
+Oasis Mango Banana Smooth	47	0.3	11.3	0	9.7	0.7		5	-		300	1	0067311447856	bottle:300
+Oasis Mixed Berry Smoothie	40	0.1	10	0	8.7	1.3	0	5	-		300	1	0067311447559	bottle:300
 Oasis Treasure Cookies N Cream Dubai Chocolate	450	5	55	22.5	35	2.5	17.5	125	-		40		0802962402706
-Oasis Treasures Dubai Chocolate	541	8.1	54.1	32.4	43.2	0	21.6	95	-		37		0802962409071
+Oasis Treasures Dubai Chocolate	541	8.1	54.1	32.4	43.2	0	21.6	95	-		37		0802962409071	bar:74
 Oasis Treasures Dubai Chocolate Pistachio	541	8.1	59.5	29.7	45.9	0	12.2	95	-		37		0802962411043
-Soul Chocolate Oasis Functional Chocolate Truffles	583	4.2	54.2	37.5	37.5	12.5	20.8	0	-		24		0628250785579
+Soul Chocolate Oasis Functional Chocolate Truffles	583	4.2	54.2	37.5	37.5	12.5	20.8	0	-		24		0628250785579	piece:12
 Green Oasis	250	0	50	0	0	0	0	5500	-				9120128133808

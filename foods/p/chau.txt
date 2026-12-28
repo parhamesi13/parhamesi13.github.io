@@ -2,11 +2,11 @@ Lactalis Chaussée aux Moines	305	20	0	25	0	0	18	640	3	235	30		3228021170060
 La Belle Chaurienne Cassoulet au canard	134	11	6.7	6	0.5	4.7	2.2	320	3		420		3245361001120
 Kirkland Signature Chaussons tressés aux pommes	260	3.3	38.7	10.7	24.7	2	2	259	4	202 211 330	150		01938067
 Chaussee aux Moines Fromage à pâte pressée non cuite au lait de vache pasteurisé	307	20	0	25	0	0	18	640	3	235	30		3114270400334
-Carnation Chocolat chaud	389	2.8	83.3	8.3	69.4	2.8	6.9	472	4	340 407 428 472e	36		0065000116076
+Carnation Chocolat chaud	389	2.8	83.3	8.3	69.4	2.8	6.9	472	4	340 407 428 472e	36		0065000116076	tbsp:12
 Fromageries des Chaumes Le Brebiou	303	15	0.5	27	0.5		19	480	3		30		3222110003925
 Soignon Les Chèvres Chauds	324	16	13	23	0.8	0.7	12	400	4		25		3523230034340
 Carnation Mélange à chocolat chaud	360	4	84	8	64	4	8	440	4	340 412 428 466 471 472e			0065000116113
-La Chaudière Firm Unripened Cheese	367	23.3	3.3	30	0	0	20	600	-		30		0068449005895
+La Chaudière Firm Unripened Cheese	367	23.3	3.3	30	0	0	20	600	-		30		0068449005895	cup:120
 Voortman Valery Chaussons aux fraises	400	4	68	14	28	4	4	220	-		25		0067312004447
 Campbell's Chaudrée de palourdes du Maine	100	2.4	8.8	6	0.8	0.8	1.2	252	-				0063211005240
 La Belle Chaurienne Confit de canard pommes de terre à la Sarladaise	162	12	8.4	8.7	0.2	1.1	2.9	304	3		300		3245361341950
@@ -33,7 +33,7 @@ La bombe chocolat chaud	457	2.9	62.9	20	51.4	5.7	11.4	86	-				00000612
 Starbucks Chocolat chaud caramel salé	367	10	80	5	56.7	13.3	0.7		4	322	30		0055000206600
 Proti Meal Mélange pour repas chaud chili aux légumes	225	16.1	16.2	10.2	3.1	1.8	0.9	440	3		33		00193801
 La Belle Chaurienne Authentique Cassoulet au Porc et Saucisse de Toulouse	132	12	5.1	6.7	0.5	3.3	2.3	280	3				3245360004894
-Sunlee Sate Trieu-Chau Sauce	333	0	20	26.7	6.7	0	3.3	800	-		15		0761934046433
+Sunlee Sate Trieu-Chau Sauce	333	0	20	26.7	6.7	0	3.3	800	-		15		0761934046433	tbsp:15
 Deavas Bombe pour chocolat chaud	536	7.1	54	32	53	2	19	80	4	322 420 428 471			0876012005223
 Laura secord Chocolat chaud classique	400	6.7	60	10	60	0	10	1267	4	950 955	15		0663447217907
 Nestlé Assortiment Chocolat Chaud	400	4	80	8	68	4	6	488	4	340 412 466 472d 472e	25		0065000134032
@@ -42,10 +42,10 @@ Nestlé Chocolat chaud	360	4	84	8	64		6	440	4	340 412 428 460 466 471 472e			006
 Carnation Chocolate chaud	400	6.7	66.7	20	40	6.7	16.7	1133	-				65406458
 Chocolat chaud à saveur de beurre d’arachide	371	5.7	85.7	4.3	74.3	3.5	2.9	571	4	160b 340 412 466 471			0772291032915
 Cow's Chocolat Chaud	435	2.2	78.3	13	65.2	2.2	13	717	-		46		0001100000548
-Gourmet du village Chocolat chaud à saveur de creme brulée	371	5.7	85.7	4.3	77.1	1	2.9	457	-		35		0772291003823
+Gourmet du village Chocolat chaud à saveur de creme brulée	371	5.7	85.7	4.3	77.1	1	2.9	457	-		35		0772291003823	pouch:35
 Laura Secord Chocolat chaud	393	10.7	78.6	8.9	60.7	3.6	3.6	125	-				0067300817332
 Saumon fumé à chaud	236	23.6	0	16.4	0	0	2.7	618	-				8712224133236
-Fromagerie La Chaudière Tiguidou Cheddar Médium	400	23.3	6.7	33.3	0	0	23.3	533	-		30		0068449004256
+Fromagerie La Chaudière Tiguidou Cheddar Médium	400	23.3	6.7	33.3	0	0	23.3	533	-		30		0068449004256	cm cube:10
 Bar Harbor Chaudrée de poisson à la mode Nouvelle-Angleterre	75	5.6	8.8	1.6	1.2		0.9	544	-				0070718001613
 Bombes de chocolat chaud	480	5.5	74.7	20.1	64	0	18.3	208	-				0772291060932
 Borges Chaurico	200	20	3	12			1	610	-		100		0770773030350
@@ -57,9 +57,9 @@ Chocolat chaud à saveur de menthe poivrée	391	4.3	91.3	1.3	87	0	0.9	478	-				0
 Dare Chaud	467	6.7	66.7	20	30	3.3	8.3	250	-				0055653177005
 Double truffle hot chocolate, chocolat chaud double truffle	391	4.3	87	0	82.6	0	0	500	-				0772291033899
 Filet de truite Arc-en-ciel fume a chaud	145	20	0	4.5	0	0	1.8	709	-				0260782209293
-Fromagerie La Chaudière Fromage Squik Squik	367	23.3	3.3	30	0	0	20	600	-		30		0068449005659
+Fromagerie La Chaudière Fromage Squik Squik	367	23.3	3.3	30	0	0	20	600	-		30		0068449005659	cup:120
 Kim Chau Chicken ball	220	16	2	16	2	0	6	720	-		50		0622384000034
-Metro Plus Mérite chausson Pomme	341	3.4	47.7	15.9	21.6	1.1	6.8	250	-		88		0241580305790
+Metro Plus Mérite chausson Pomme	341	3.4	47.7	15.9	21.6	1.1	6.8	250	-		88		0241580305790	turnover:88
 Mélange pour chocolat chaud blanc qui devient bleu	457	2.9	77.1	14.3	65.7	0	12.9	343	-				0772291032953
 Pillsbury Chaussons Feuilletés	292	4.2	43.8	12.5	20.8		5.2	500	-				0069700052771
 Pillsbury Chaussons feuilletés Fraise	312	4.2	45.8	12.5	22.9	0	5.2	500	-				0069700052764
@@ -68,17 +68,17 @@ Smucker's Hot fudge chaud	467	6.7	80	11.7	63.3	3.3	3.3	183	-				0051500025888
 S’mores hot chocolate, chocolat chaud s’mores	391	4.3	87	4.3	73.9	4.3	2.2	435	-				0772291030416
 Tim Hortons chocolat chaud a la menthe	140	1	29	2.5	24	1	2.5	180	-				0063209111212
 Chocolat chaud s’mores	360	4	84	8	64	4	6	440	-				0055000407199
-Avril Pudding Chaumeur	307	4	48	12	36	0	6.7	80	-		75		0083747003718
+Avril Pudding Chaumeur	307	4	48	12	36	0	6.7	80	-		75		0083747003718	cake:449.1
 Fromagerie La Chaudière Fromage Skouik Skouik	367	23.3	3.3	30	0	0	20	600	-		30		0064496005765
-La Chaudiere Fromage Skouick	367	23.3	3.3	30	0	0	20	600	-		30		0068449000807
-La Chaudiere Mozzarella	267	33.3	3.3	13.3	0	0	0	800	-		30		0068449013951
-La Chaudière Fromage En Grain	367	23.3	3.3	30	0	0	20	600	-		30		0239850707719
+La Chaudiere Fromage Skouick	367	23.3	3.3	30	0	0	20	600	-		30		0068449000807	cm cube:10
+La Chaudiere Mozzarella	267	33.3	3.3	13.3	0	0	0	800	-		30		0068449013951	cm cube:10
+La Chaudière Fromage En Grain	367	23.3	3.3	30	0	0	20	600	-		30		0239850707719	cup:120
 La Chaudière Grains à Poutine	367	23.3	3.3	30	0	0	20	600	-		30		0068449005932
 La Chaudière Pizza Mozzarella	267	26.7	3.3	16.7	0	0	11.7	733	-		30		0068449100101
-Marché Richelieu Merite Chausson Framboise	375	4.5	51.1	17	22.7	1.1	6.8	295	-		88		0241582605492
-Provigo Chaussons aux Framboises	400	4.3	52.9	20	22.9	1.4	7.1	414	-		70		0260355805297
-Super C Chausson Au Framboises	375	4.5	51.1	17	22.7	1.1	6.8	295	-		88		0241582305798
-Terra Cafe Chocolat Chaud A La Framboise	400	6.7	86.7	0	73.3	6.7		0	-		15		0066166102194
+Marché Richelieu Merite Chausson Framboise	375	4.5	51.1	17	22.7	1.1	6.8	295	-		88		0241582605492	turnover:88
+Provigo Chaussons aux Framboises	400	4.3	52.9	20	22.9	1.4	7.1	414	-		70		0260355805297	chausson:70
+Super C Chausson Au Framboises	375	4.5	51.1	17	22.7	1.1	6.8	295	-		88		0241582305798	turnover:88
+Terra Cafe Chocolat Chaud A La Framboise	400	6.7	86.7	0	73.3	6.7		0	-		15		0066166102194	tbsp:7.5
 Bombe a chocolat chaud	547	5.3	58.7	32	48	1.3	14.7	80	-				0628078304402
 Bombe de chocolat chaud belge	512	4.9	63.4	26.8	61	2.4	17.1	49	-				0056181398641
 Chaud et moelleux	467	6.7	66.7	20	30	3.3	8.3	250	-				0665840007116

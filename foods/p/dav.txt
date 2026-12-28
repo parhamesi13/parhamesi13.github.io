@@ -1,22 +1,22 @@
-Dave's Killer Bread 21 Whole Grains and Seeds	244	13.3	48.9	3.3	8.9	8.9	0	378	4		45		0013764027053
+Dave's Killer Bread 21 Whole Grains and Seeds	244	13.3	48.9	3.3	8.9	8.9	0	378	4		45		0013764027053	slice:45
 Terres & Céréales Flocons d'avoine complets	371	12	60	7	1	10	1.3	4	1		40		3421557910203
-Dave's Killer Bread Organic Bread Good Seed Thin-Sliced	250	14.3	46.4	5.4	7.1	10.7	0	411	4		28		0013764027121
-Dave's Killer Bread Organic Bread	275	10	50	5	5	5	0	425	4		40		0013764027220
+Dave's Killer Bread Organic Bread Good Seed Thin-Sliced	250	14.3	46.4	5.4	7.1	10.7	0	411	4		28		0013764027121	slice:28
+Dave's Killer Bread Organic Bread	275	10	50	5	5	5	0	425	4		40		0013764027220	slice:40
 Bjorg Flocons d'avoine	362	11	58	7.1	1.7	11	1.3	8	1		60		3229820019307
 Golden Bridge Petits Flocons d'Avoine	379	13	57.5	7	1.2	10	1.2	10			40		4068706688041
-Dave's Killer Bread Good Seed Bread	279	11.1	51.1	5.6	11.1	6.7	0	356	4		45		0013764027039
-Dave's Killer Bread Powerseed Bread	214	11.9	42.9	4.8	2.4	9.5	0	310	4		42		0013764027282
+Dave's Killer Bread Good Seed Bread	279	11.1	51.1	5.6	11.1	6.7	0	356	4		45		0013764027039	slice:45
+Dave's Killer Bread Powerseed Bread	214	11.9	42.9	4.8	2.4	9.5	0	310	4		42		0013764027282	slice:42
 Dave's Killer Bread Organic Burger Buns	258	12.9	48.4	2.4	4.8	4.8	0	452	4		62		0013764028241
 Crownfield Flocons D'avoine	372	13.5	58.7	7	0.7	10	1.3	8	1		100		20003166
-Dave's Killer Bread Organic Bagels Plain Awesome	289	10.5	54.7	3.2	7.4	6.3	0	484	4		95		0013764028012
-Dave's Killer Bread Organic Bagels Epic Everything	295	13.7	51.6	6.3	6.3	6.3	1.1	411	4		95		0013764028036
+Dave's Killer Bread Organic Bagels Plain Awesome	289	10.5	54.7	3.2	7.4	6.3	0	484	4		95		0013764028012	bagel:95
+Dave's Killer Bread Organic Bagels Epic Everything	295	13.7	51.6	6.3	6.3	6.3	1.1	411	4		95		0013764028036	bagel:95
 David Protein Bars	242	45.2	19.4	3.2	0	3.2	2.4	258	4	322 422 950 955 965			0850064303957
-Dave's Killer Bread Thin-Sliced Good Seed	167	14.3	42.9	5.4	7.1	10.7	0	321	4		28		0013764027190
+Dave's Killer Bread Thin-Sliced Good Seed	167	14.3	42.9	5.4	7.1	10.7	0	321	4		28		0013764027190	slice:28
 Chabrior Flocons d'avoine complète 500g	369	12	60	6.8	1.1	10	1.2	20	1		40		3250391896554
-Dave's Killer Bread Raisin' The Roof! Organic Breakfast Bread	294	11.8	52.9	4.4	20.6	5.9	0	294	3		34		0013764028067
-Avb Dave's killer bread, blues bread, cornmeal crust	286	11.9	50	7.1	9.5	9.5	0	452	4		42		0013764027015
-Dave's Killer Bread Bagels Cinnamon Raisin Remix	305	11.6	60	3.2	13.7	3.2	0.5	463	4		95		0013764028029
-Dave's Killer Bread	226	9.7	43.5	4	3.2	4.8	0	548	4	330	62		0013764028142
+Dave's Killer Bread Raisin' The Roof! Organic Breakfast Bread	294	11.8	52.9	4.4	20.6	5.9	0	294	3		34		0013764028067	o:28.3
+Avb Dave's killer bread, blues bread, cornmeal crust	286	11.9	50	7.1	9.5	9.5	0	452	4		42		0013764027015	slice:42
+Dave's Killer Bread Bagels Cinnamon Raisin Remix	305	11.6	60	3.2	13.7	3.2	0.5	463	4		95		0013764028029	bagel:95
+Dave's Killer Bread	226	9.7	43.5	4	3.2	4.8	0	548	4	330	62		0013764028142	muffin:62
 Bio Village Flocons D'avoine	372	14	59	7	0.7	10	1.3	8	1		40		3564707116169
 David Blueberry Pie Flavored Bar	242	45.2	19.4	3.2	0	0	2.4	185	4	120 322 330 422 950 955 965	62		0850064303025
 David Fudge Brownie Flavored Bar	242	45.2	19.4	3.2	0	1.6	2.4	242	4	422 950 955	62		0850064303032
@@ -24,7 +24,7 @@ Carrefour BIO Petits flocons d'Avoine complète	373	11	68.7	7.6	1	8.7	1.3	4	1			
 Gran Cereale Classico Fiocchi D'avena, Farro E Orzo	461	8.3	60	19	17	8.2	1.7	275	4	500 503	11		8076809582209
 Flocons d'avoine petits - paquet 500g	380	10	59	9.1	1.3	10	1.7	4	1		40		3256228686619
 Bjorg Flocons d'avoine 4 graines et raisins	394	15	51	12	8.6	11	1.8	12	3		60		3229820786599
-Dave's Killer Bread Oat-Rageous Honey Almond	440	8	64	22	20	10	4	280	4	322 500	50		0013764028418
+Dave's Killer Bread Oat-Rageous Honey Almond	440	8	64	22	20	10	4	280	4	322 500	50		0013764028418	bar:50
 Dave's Killer Bread Good Seed Organic Bread	250	12.5	46.9	4.7	9.4	9.4	0	422	4		32		0013764028289
 Dave's Killer Bread White Bread Done Right	275	7.5	52.5	5	5	5	0	450	3		40		0013764027879
 Grainéa Flocons d'avoine	365	13	57	6.8	1.1	10	1.3	4	1				3564706753389
@@ -35,24 +35,24 @@ Leclerc Biscruit Vital son d’avoine bananes chocolat	484	6.5	64.5	22.6	35.5	6.
 Chabrior Flocons d'avoine complète BIO 500g	150	4.4	25.4	2.4	0.5	4.4	0.4	4	1		40		3250392423360
 Dave & Jon's Mango Spicy Ginger/Lime Twist Juicy Dried and lightly sweetened	336	2	81.9	0.2	67.8	3.7	0.2	0	3	223 330			7350054797337
 Dave's Killer Bread Organic Breakfast Bread Epic Everything	265	11.8	47.1	7.4	5.9	5.9	0	529	4				0013764028456
-Dave's Killer Bread Organic Sprouted Whole Grains Thin-Sliced	250	9.4	53.1	4.7	12.5	9.4	0	422	4		32		0013764028487
+Dave's Killer Bread Organic Sprouted Whole Grains Thin-Sliced	250	9.4	53.1	4.7	12.5	9.4	0	422	4		32		0013764028487	slice:32
 Wasa Flocons d’avoine	406	11	63	10	0.5	10	1.2	480	4	500	12		7300400483070
 Bjorg Lait d’avoine bio	45	0.5	7	1.5	4	0.5	0.2	36	3			1	3229820795515
 Terres Et Cereales Flocons d'avoine sans gluten	364	12	59	6.7	1.2	10	1.4	4			100		3421557501524
 U Flocons d'avoine petits	380	10	59	9.1	1.3	10	1.7	0	1				3256228285898
 Dave's Killer Bread Organic Righteous Rye Bread	244	11.1	48.9	4.4	8.9	6.7	0	489	4				0013764028302
-Dave's Killer Bread English Muffin	269	9.7	43.5	1.6	3.2	3.2	0	532	4	330	62		0013764028135
+Dave's Killer Bread English Muffin	269	9.7	43.5	1.6	3.2	3.2	0	532	4	330	62		0013764028135	muffin:62
 Gerblé Biscuits son d'avoine	448	11	60	16	16	10	1.6	180	4	322 330 500	6		3175681103849
 Oatly Lait d'Avoine sans sucres	44	1	6.3	1.5	0	0.7	0.2	48	3	340		1	7394376621277
 Marque Repère Boisson d'Avoine	55	0.5	8.5	2	2.9	0.9	0.3	44	4	418		1	3564700868546
-Bon Matin Avoine X Fibre D’avoine	233	10.5	43	2.9	2.3	2.3	0.6	349	-		86		0061077315336
+Bon Matin Avoine X Fibre D’avoine	233	10.5	43	2.9	2.3	2.3	0.6	349	-		86		0061077315336	slice:43
 Biocoop Galettes aux flocons d’avoine fourrées chocolat noir	503	6.3	63	24	37	4.9	14	312	3	500 503	19		3760121213099
 Carrefour Flocons d'avoine complète	372	14	59	7	0.7	10	1.3	0	1				3560071551674
 Boni Flocons d'avoine bio	359	14	54	7	1.1	12	1.1	4	1		500		5400141235104
-Dave's Killer Bread Boomin' Berry Organic Bagels	274	10.5	55.8	3.2	10.5	6.3	0	442	4	330	95		0013764028104
+Dave's Killer Bread Boomin' Berry Organic Bagels	274	10.5	55.8	3.2	10.5	6.3	0	442	4	330	95		0013764028104	bagel:95
 David Original Salted & Roasted Sunflower Seeds	190	8	5	15	0	6	1.5	2560	3				0026200461724
 David Salted Peanut Butter Flavored Bar	242	45.2	19.4	4	0	1	1.5	200	4	422 950 955 965	62		0850064303179
-David Sunflower seeds	288	12.1	7.6	22.7	1.5	3	2.3	4273	3		66		0026200238920
+David Sunflower seeds	288	12.1	7.6	22.7	1.5	3	2.3	4273	3		66		0026200238920	cup in shell:66
 Oatly Lait d'avoine Barista Edition	61	1.1	7.1	3	3.4	0.8	0.3	40	3	340		1	7394376620546
 Grillon d'Or Flocons d'avoine sans gluten	375	12	61	7.1	0.9	10	1.3	0	1		100		3421557701504
 Vivi verde Bio Fiocchi D’avena Integrale Biologici	385	12	60	8.5	1	10	1.4	0	1		30		8001120828958
@@ -60,7 +60,7 @@ Flocons d’avoine	372	13.2	58.7	7	1.3	10	1.3	130	1				6111250474894
 Monoprix Barres au son d'avoine	380	12	57	10	0.9	7	1.1	72	4	306 322 965	30		3350033964181
 Dave & Jon's Dadlar Supersur Ananas/Citron	320	2.1	64.8	3	52.3	11.4	1.8	0	4	296			7350054797511
 Dave's Killer Bread PB & Chocolate Snack Bites	500	14.3	60.7	25	17.9	7.1	5.4	214	4	306 322	28		0013764001404
-Dave's Killer Bread Trail Mix Crumble	440	8	62	22	20	12	4	230	4	322 500	50		0013764028432
+Dave's Killer Bread Trail Mix Crumble	440	8	62	22	20	12	4	230	4	322 500	50		0013764028432	bar:50
 David Protein Bar, Chocolate Chip Cookie Dough	242	45.2	19.4	3.2	0	1	1.5	160	4	322 422 950 955 965	62		0850064303599
 Agidra Flocons d'avoine bio	375	14	59	7	0.7	10	1.3	8	1		50		3580281080160
 Bjorg Son d'Avoine Bio	353	16	50	6.5	1.7	15	1.1	4	1		20		3229820780566
@@ -81,7 +81,7 @@ David Cinnamon Roll Flavored Bar	242	45.2	19.4	3.2	0	1.6	2.4	185	4	322 422 950 9
 David Ranch Jumbo Sunflower Seeds	633	23.3	16.7	53.3	3.3	6.7	5	9900	4	330 414 627 631	30		0026200467726
 Famous Dave's Sweet 'n Spicy Pickle Chips	71	0	17.6	0	17.6			600	4	100 433	28		0780993227218
 Dave's Killer Bread Amped-Up Organic Protein Bars - Blueberry Almond Butter	444	18.5	46.3	22.2	18.5	7.4	5.6	333	4	306 322 500	54		0013764001336
-Dave's Killer Bread Summer Berry Organic Bagels	284	10.5	55.8	3.2	9.5	3.2	0	537	-		95		0013764002746
+Dave's Killer Bread Summer Berry Organic Bagels	284	10.5	55.8	3.2	9.5	3.2	0	537	-		95		0013764002746	bagel:95
 Bjorg Lait d’avoine intense	51	1	9	1	4.2	1	0.2	32	3				3229820805627
 Auchan Barre de son d'avoine et amandes	343	14	35	10	7.9	26	1.3	108	4	322 392	30		3596710493425
 Grillon d'Or Petits flocons d'avoine sans gluten	364	12	59	6.7	1.2	10	1.4	4	1		40		3421557920677
@@ -94,23 +94,23 @@ Dave’s Killer Bread Oats & Blues	286	14.3	42.9	8.9	7.1	7.1	0	357	4		28		001376
 David Peanut butter, chocolate chunk, flavored protein bar	242	32.3	19.4	4	0	1.6	3.2	323	4	322 422 950 955 965	62		0850064303636
 David Pumpkin Seeds	536	28.6	25	35.7	0	21.4	7.1	3357	3		28		0026200463780
 Davidstow Extra mature cheddar	416	25.4	0.1	34.9	0.1		21.7	698	3		100		5000295145009
-Dave's Killer Bread Honey Nut Snack Bites	500	10.7	57.1	28.6	14.3	7.1	3.6	214	4	306	28		0013764001381
-Dave's Killer Bread Organic Super Cinna Roll Crunchy Snack Bites	500	10.7	60.7	25	14.3	7.1	5.4	196	4	306	28		0013764001367
+Dave's Killer Bread Honey Nut Snack Bites	500	10.7	57.1	28.6	14.3	7.1	3.6	214	4	306	28		0013764001381	plece:3.1
+Dave's Killer Bread Organic Super Cinna Roll Crunchy Snack Bites	500	10.7	60.7	25	14.3	7.1	5.4	196	4	306	28		0013764001367	piece:3.1
 David Peanut Butter Protein Ice Cream	119	9.3	15	2.3	0.9	3.7	1.4	187	4	202 322 410 412 422 955	107		0850064303995
-Dave's Killer Bread Peanut Butter Chocolate Chunk	444	18.5	44.4	24.1	18.5	7.4	6.5	333	4	306 322 500	54		0013764001329
-Dave's killer bread, organic rockin' rye bread	267	11.1	53.3	4.4	8.9	8.9	0	378	4		45		0013764027046
-Famous Dave's BBQ Sauce	162	2.7	37.8	0	35.1	0	0	973	4	150c 211	37		0780993524539
+Dave's Killer Bread Peanut Butter Chocolate Chunk	444	18.5	44.4	24.1	18.5	7.4	6.5	333	4	306 322 500	54		0013764001329	bar:54
+Dave's killer bread, organic rockin' rye bread	267	11.1	53.3	4.4	8.9	8.9	0	378	4		45		0013764027046	slice:45
+Famous Dave's BBQ Sauce	162	2.7	37.8	0	35.1	0	0	973	4	150c 211	37		0780993524539	tbsp:18.5
 Dave's Killer Bread Chocolate Chip Cookie Dough Protein Bars	444	18.5	48.1	20.4	18.5	7.4	7.4	278	-		54		0013764002104
-Dave’s Killer Bread Epic Everything Bagel	284	13.7	51.6	5.3	5.3	5.3	0.5	411	-		95		0070470220031
+Dave’s Killer Bread Epic Everything Bagel	284	13.7	51.6	5.3	5.3	5.3	0.5	411	-		95		0070470220031	bagel:95
 David Cookie Dough Caramel Brownie Crunch Flavored Bar	259	34.5	17.2	7.8		10.3	6	103	-		58		0850064303681
-Dave’s Killer Bread Breakfast Bars	422	6.7	62.2	17.8	22.2	8.9	4.4	222	-		45		0013764001985
+Dave’s Killer Bread Breakfast Bars	422	6.7	62.2	17.8	22.2	8.9	4.4	222	-		45		0013764001985	bar:45
 David Lumbroso Pâtissier Biscuits à la pistache	533	6.7	60	30	23.3	3.3	11.7	4	4	102 110 1520 202 211 322 330 471			0062467102024
 DavidsTea Cold 911	0	0	0	0	0	0	0	0	1		250		0803809079365
 President's Choice Banane et fraise, céréales d'avoine	357	10.7	78.6	1.8	14.3	10.7	0	11	1		28		0060383186647
 Christie Dad’s Farine d’avoine classique	453	5.3	74.7	16	32	2.7	4	373	4	322 500	38		0056833000113
 David Del Curto Blueberries	58	0.9	10.6	0.3	10	2.4	0	1	1				7808755600673
-David Roberts Sweet & Spicy The Perfect Mix	520	14	48	30	24	8	4	600	4	110 129 150c 322 330 621	50		0067261112965
-Goldy's FLOCONS D'AVOINE Instantanés aux Supergrains	130	4	23	3	5	4	0.5	15	3		35		0990312060635
+David Roberts Sweet & Spicy The Perfect Mix	520	14	48	30	24	8	4	600	4	110 129 150c 322 330 621	50		0067261112965	cup:100
+Goldy's FLOCONS D'AVOINE Instantanés aux Supergrains	130	4	23	3	5	4	0.5	15	3		35		0990312060635	packet:35
 Leclerc Biscuits au son d'avoine chocolat noir	483	6.9	62.1	24.1	27.6	6.9	6.9	276					0064042003962
 Oatbox Barre d’avoine Cacao et framboise	333	8.3	70.8	8.3	16.7	20.8	1.2	62					0628055843719
 David’s Tea Saigon chai - Chaï de Saigon	0	0	0	0	0	0	0	0	1		240		0803809030366
@@ -119,47 +119,47 @@ DAVIDsTEA organic matcha	4	0.4	0.4	0	0	0	0	0	1		250		0803809093934
 Leclerc Biscuits au son d'avoine raisins et pommes	448	3.4	65.5	17.2	34.5	6.9	1.7	310	4	500			0064042003924
 Bob's Red Mill Flocons d'avoine	393	12.5	71.4	6.2	1.8	10.7	0.9	0	-				0039978333742
 Lait d'avoine	52	1.6	7.6	2	2.4	0.8	0.2	48	4	1100 410 418			0303027811025
-Avril Flocons d’avoine Pure et rapide	375	12.5	67.5	6.2	0	10	1	5	-		40		0990310401560
+Avril Flocons d’avoine Pure et rapide	375	12.5	67.5	6.2	0	10	1	5	-		40		0990310401560	cup:160
 Belles Récoltes Riz d’avoine biologique	378	15.6	66.7	7.8	0	11.1	0.9	0	-		45		0627987302639
 David Coco au lait	130	1	17	6	11		3.5	40	-				0056358640085
 Leclerc Biscuit Vital au son d’avoine framboise et cacao	484	6.5	64.5	22.6	29	6.5	1.6	306	-				0064042003252
 Leclerc Vital biscuits au son d'avoine canneberges	452	6.5	67.7	19.4	32.3	9.7	1.6	290	-				0064042003245
 Post Céréales Bouchées D'avoine (miel)	396	7.5	81.1	5.7	20.8		0.6	415	-				0628154048756
-Moulin Abenakis Flocon d’avoine biologique	400	12.5	67.5	7.5	2.5	10	1.2	0	-		40		0067486203066
+Moulin Abenakis Flocon d’avoine biologique	400	12.5	67.5	7.5	2.5	10	1.2	0	-		40		0067486203066	cup:80
 Flocon d’avoine à cuisson	390	12	69	7	1	10	1.5	0	-				0772065340376
 Becel Margarine Avec Boisson D’avoine Sans Gluten	700	0	0	80	0		10	700	-				0011115001806
 David Rocco Ricotta & Pecorino Pasta Sauce	104	2.4	9.6	5.6	4.8	2.4	2	496	-		125	1	0779921800968
 David's Iced Oatmeal Cookies	483	3.4	69	20.7	41.4		12.1	328	-				0056358620179
-David's Tea Forever Nuts Fruit Infusion Single Sachet	10	0	2	0	1				-		2		0803809080989
+David's Tea Forever Nuts Fruit Infusion Single Sachet	10	0	2	0	1				-		2		0803809080989	sachet:2.5
 Fibre d’avoine	333	3.3	100	0	0		0	0	-				0875405000241
 Flocos d'avoine pure	375	12.5	67.5	6.2	0		1.2	0	-				0083747001165
 Margarine avec boisson d’avoine	700	0	0	80	0		10	700	2				0011115001790
 Oatbox Barre D’avoine	333	8.3	66.7	10.4	12.5	20.8	2.1	62	-		24		0628055843764
 Flocons d’avoines nue	400	17.5	67.5	7.5	0	10	1.2		-				0083747002216
-David Roberts Excellence praline and chocolate nut tray	540	12	48	34	40	4	9	170	-		50		0067261593030
+David Roberts Excellence praline and chocolate nut tray	540	12	48	34	40	4	9	170	-		50		0067261593030	cup:100
 Quacker Préparation Cookie Avec Farine D’avoine	464	7.1	67.9	17.9	32.1	3.6	5.4	375	-		28		0055577114919
-David Rio Tiger spice chai	99	3.8	16	2.6	14	0.5	2.3	59	4	322 340 471	28		0658564803980
+David Rio Tiger spice chai	99	3.8	16	2.6	14	0.5	2.3	59	4	322 340 471	28		0658564803980	heaping tbsp:14
 Davids Cookies Butter Pecan Meltaway	571	7.1	50	35.7	14.3	0	14.3	250	4	171 322	14		0049578151813
-Dave's Killer Bread Rock'N'Rolls Organic Rolls	275	12.5	47.5	5	7.5	5		450	4		40		0013764001480
+Dave's Killer Bread Rock'N'Rolls Organic Rolls	275	12.5	47.5	5	7.5	5		450	4		40		0013764001480	roll:40
 Dave's Gourmet Aged white cheddar alfredo	161	3.2	3.2	16.1	1.6		9.7	548	4	415			0753469015015
 Davids Deli Protein Bagels	247	19.8	38.3	1.2	4.9	2.5	0	444	3				0075925305608
-Harry & David Classic Recipe Pepper & Onion Relish	143	0.3	37.1	0	32.9	1.4		21	4	260 330 440	70		0780994777736
-David Reduced Sodium Salted & Roasted Jumbo Sunflower Seeds	633	26.7	16.7	50	3.3	6.7	6.1	183	3		30		0026200461359
+Harry & David Classic Recipe Pepper & Onion Relish	143	0.3	37.1	0	32.9	1.4		21	4	260 330 440	70		0780994777736	cup:280
+David Reduced Sodium Salted & Roasted Jumbo Sunflower Seeds	633	26.7	16.7	50	3.3	6.7	6.1	183	3		30		0026200461359	cup:120
 Dave's Killer Bread Organic Whole Wheat Bread	250	10.7	50	3.6	7.1	7.1	0	411	4		28		0013764027206
 DaVinci Gourmet French Vanilla Classic Syrup	233	0	60	0	60				4	150c 202 211 330	30	1	0737384001582
 David Protein David	278	45.2	19.4	3.2	0	0	2.4	202	4	322 422 950 955 965	62		0850064303650
-Dave's Gourmet Hurtin' Habanero Hot Sauce	3	0.1	0	0	0			40	4	260 330 415	5		0753469000165
+Dave's Gourmet Hurtin' Habanero Hot Sauce	3	0.1	0	0	0			40	4	260 330 415	5		0753469000165	tsp:5
 DaVinci Gourmet Classic Syrup	233	0	60	0	60		0	0	4	150c 202 211 330			0737384001018
-Dave’s killer bread Dave’s Pumpkin Spice Bagel	284	10.5	55.8	3.7	10.5	4.2	0	516	4		95		0013764002753
+Dave’s killer bread Dave’s Pumpkin Spice Bagel	284	10.5	55.8	3.7	10.5	4.2	0	516	4		95		0013764002753	bagel:95
 David Roberts mélange Cajun mix	540	16	42	36	22	6	5	480	4	110 129 150a 160c 322 330 621			0067261113696
 Famous Dave's Classic Dill Pickle Chips	0	0	0	0	0	0	0	814	4	414	28		0780993530011
 Harry & David Gouda cheese	357	25	0	28.6	0	0	21.4	607	-				0780994801516
 Stoats Flocons D'avoine écossais	355	11.5	60	8.3	1	10	1.5	4	-				5060183671539
 Dave’s killer bread Amped-Up Organic Protein Bars - Double Chocolate Coconut	444	18.5	46.3	24.1	16.7	9.3	9.3		4	306 322 500	54		0013764001503
 Dave’s Killer Bread Rock n Rolls	275	12.5	47.5	5	7.5	5	0	450	4		40		0013764001831
-Dave’s Killer Bread Shreddin’ Cheddar Snack Bites	464	10.7	60.7	21.4	10.7	3.6	3.6	571	-		28		0013764002371
+Dave’s Killer Bread Shreddin’ Cheddar Snack Bites	464	10.7	60.7	21.4	10.7	3.6	3.6	571	-		28		0013764002371	plece:3.1
 Dave & Jon's Dates Sour Apple & Elderflower	256	1.8	61	2.4	41.8	9.1	0.6		-				7350054797535
-Dave's Killer Bread Organic Mini Bagels Plain Awesome	270	11.7	51.4	3.6	6.3	3.6	0	441	-		111		0013764002661
+Dave's Killer Bread Organic Mini Bagels Plain Awesome	270	11.7	51.4	3.6	6.3	3.6	0	441	-		111		0013764002661	bagel:37
 David Peanut butter chocolate chunk Flavored Bar	242	45.2	19.4	3.2	0	3.2	3.2	202	-		58		12975525
 Mcvities sableés aux flocons d’avoine	472	7.4	61.8	20.2	22.9	6.5	8.8		-		15		0044395051728
 Tesco Flocons d'avoine sans lait, sans farine, sans gluten	357	11.5	63.6	4.6	0.8	8	0.7	4	-		120		5052319333268
@@ -168,115 +168,115 @@ Davidstow Vintage Cheddar	416	25.4	0.1	34.9	0.1		21.7	712	-		30		4061462186936
 Davert Schwarzer Reis	358	7.2	76	2.5	1.8	1.9	0.6	4					4019339222065
 Davidstow Mature Cheddar	416	25.4	0.1	34.9	0.1		21.7	720	3				5000295144972
 David Rio Elephant Vanilla Chai	98	4	16	1.9	14		1	56	4	322 340 471	28		0658564703983
-Dave's Killer Bread Cocoa Brownie Bitz	420	8	66	18	20	14	5	120	4	322 500	50		0013764028395
+Dave's Killer Bread Cocoa Brownie Bitz	420	8	66	18	20	14	5	120	4	322 500	50		0013764028395	bar:50
 Dave's Killer Bread Honey But Snack Bites	500	10.7	57.1	28.6	14.3	7.1	3.6	214	4	306	28		0013764001701
 Waitrose Davidstow Cornish Cheddar (Vintage)	416	25.4	0.5	34.9	0.5	0	21.7	707	3		30		5000169421963
 Dave's Killer Bread Sin Dawg	237	6.3	45.2	2.4	1.5	4.5	0.3	3	4		57		0013764027909
 David Reduced Sodium Sunflower Seeds	633	26.7	13.3	53.3	0	6.7	5	6900	3		30		0026200006918
 Chef David's Jalapeño & Monterey Jack Cheese Fully Cooked Chicken Sausages	200	17.6	1.2	12.9	0	0	4.1	1060	4	200 250 262 316 460	85		0646518949075
 Dave & Jon's Drips Milk Chocolate Caramel Dates	406	3.9	62.8	13.6	54	6.7	7.9	43					7350054797634
-Dave's Gourmet Organic Red Heirloom Pasta Sauce	36	0.8	5.6	1.2	3.2	1.6	0	224	3		125		0753469010027
-Dave's Gourmet Organic Roasted Garlic & Sweet Basil Pasta Sauce	64	1.6	8	2.8	4.8	1.6	0.4	240	3		125		0753469010041
+Dave's Gourmet Organic Red Heirloom Pasta Sauce	36	0.8	5.6	1.2	3.2	1.6	0	224	3		125		0753469010027	cup:250
+Dave's Gourmet Organic Roasted Garlic & Sweet Basil Pasta Sauce	64	1.6	8	2.8	4.8	1.6	0.4	240	3		125		0753469010041	cup:250
 David BAR-B-Q Jumbo Salted & Roasted Sunflower Seeds	633	23.3	16.7	53.3	3.3	6.7	5	887	4	330	30		0026200465722
 David Double Chocolate Crunch Flavored Bar	259	34.5	31	6	0	8.6	4.3	224	4	322 412 415 422 428 575 950 955	58		0850064303704
-David Peanut Butter Chocolate Crunch Bar	259	34.5	25.9	7.8	0	10.3	6	95	4	306 322 422 428 950 955 965	58		0850064303674
+David Peanut Butter Chocolate Crunch Bar	259	34.5	25.9	7.8	0	10.3	6	95	4	306 322 422 428 950 955 965	58		0850064303674	bar:58
 David Protein Bar Salted Peanut Butter	242	45.2	19.4	4	0	0	2.4	323	4	422 950 955 965	62		0850064303643
-David Rio Chai FLAMINGO VANILLA	389	5.6	44.4	22.2	0	0	16.7	167	4	322 340 471 955	18		0658564973379
-David Rio Toucan mango	464	3.6	71.4	21.4	57.1	7.1	17.9	54	4	322 340 471	28		0658564723981
+David Rio Chai FLAMINGO VANILLA	389	5.6	44.4	22.2	0	0	16.7	167	4	322 340 471 955	18		0658564973379	tbsp:9
+David Rio Toucan mango	464	3.6	71.4	21.4	57.1	7.1	17.9	54	4	322 340 471	28		0658564723981	tbsp:14
 David Sweet & Spicy Jumbo Sunflower Seeds	288	12.1	7.6	22.7	1.5	3	3	98	4	160c 330 955	66		0026200464640
 David'sDeli Sourdough English Muffins	211	7	42.1	0.9	3.5	1.8	0	526	4	202 282 297 330	57		0075925303765
-David’s Deli Plain Bagel	235	8.6	46.9	0.6	2.5	3.7	0	444	3	282	81		0075925401201
+David’s Deli Plain Bagel	235	8.6	46.9	0.6	2.5	3.7	0	444	3	282	81		0075925401201	bagel:81
 Famous Dave’s Honey Hickory	167	2.8	41.7	0	38.9	0	0	667	4	202 211			0780993019660
 Dave's Gourmet Butternut Squash Pasta Sauce	56	0.8	14.4	0	8	1.6	0	264	3	330	125		0753469010065
 Davert Basmati-&Wildreis	357	9.7	76	1.1	0.5	1.9	0.3	8					4019339226209
-David's Cookies Butter Pecan Meltaways	571	3.6	50	39.3	14.3	3.6	14.3	2857	4	171 322	28		0049578151806
-Davinci Premium Extra Virgin Olive Oil	867	0	0	93.3	0	0	13.3	0	2		15	1	0070670011118
+David's Cookies Butter Pecan Meltaways	571	3.6	50	39.3	14.3	3.6	14.3	2857	4	171 322	28		0049578151806	cookie:14
+Davinci Premium Extra Virgin Olive Oil	867	0	0	93.3	0	0	13.3	0	2		15	1	0070670011118	tbsp:15
 Davinci penne rigate	400	12	84	1	4	3.6	0	0	1	585	56		0070670007296
 Dean & David Black Rice Salmon Avocado Bowl	184	6.3	15.2	10.6	3.5		1.7	320	4		423		4260452222146
-Famous Dave's BBQ Sauce Sweet & Zesty Pitmaster's Favorite Blend	184	0	44.7	0	39.5	0	0	842	4	150c 202 211 330	38		0780993206688
+Famous Dave's BBQ Sauce Sweet & Zesty Pitmaster's Favorite Blend	184	0	44.7	0	39.5	0	0	842	4	150c 202 211 330	38		0780993206688	tbsp:19
 David Rio Orca Spice Chai	500	0	66.7	22.2	0	0	22.2	111	4	955	18		0658564983378
 Davinci Angel hair 100% durum wheat semolina enriched macaroni product	357	10.7	73.2	1.8	3.6	3.6	0	0	1	585	56		0070670007241
-David Rio White shark chai white tea	464	3.6	78.6	17.9	60.7	0	8.9	71	4	322 340	28		0658564613985
+David Rio White shark chai white tea	464	3.6	78.6	17.9	60.7	0	8.9	71	4	322 340	28		0658564613985	heaping tbsp:14
 Dave's Killer Bread Organic Spelt Bread	277	8.5	51.1	4.3	8.5	4.3	0	404	3		47		0013764027084
 Dave's Killer Bread Organic Sprouted Whole Grains Bread	243	10.8	40.5	2.7	10.8	8.1	0	405	4		37		0013764027213
 Davis Baking Soda	0	0	0	0				26667	3	500			0019900338052
 Harry & David Dry Salami	100	8	1	7	0	0	2.5	400	-				0780994831513
-DaVinci GOURMET Caramel Sugar Free Syrup	0	0	0	0				67	4	150c 211 330 466 955	15		0737384021214
-Davanti Extra Virgin Olive Oil	800	0	0	93.3	0		13.3	0	2		15	1	0897044000222
-Dave's Gourmet Ghost pepper hot sauce	100	0	20	0	0		0	3400	3	260	5		0753469000882
-Dave's Killer Bread Amped-Up Organic Protein Bars Peanut Butter Chocolate Chunk	444	18.5	44.4	24.1	18.5	7.4	6.5	333	4	306 322 500	54		0013764001244
+DaVinci GOURMET Caramel Sugar Free Syrup	0	0	0	0				67	4	150c 211 330 466 955	15		0737384021214	tbsp:15
+Davanti Extra Virgin Olive Oil	800	0	0	93.3	0		13.3	0	2		15	1	0897044000222	tbsp:15
+Dave's Gourmet Ghost pepper hot sauce	100	0	20	0	0		0	3400	3	260	5		0753469000882	tsp:5
+Dave's Killer Bread Amped-Up Organic Protein Bars Peanut Butter Chocolate Chunk	444	18.5	44.4	24.1	18.5	7.4	6.5	333	4	306 322 500	54		0013764001244	bar:54
 Dave's Killer Bread Organic 21 Whole Grains and Seeds Burger Buns	260	10.4	36.4	5.2	9.1		0	455	4				0013764028265
-Dave's Killer Bread Organic Snack Bar Trail Mix Crumble	440	8	62	22	20	12	4	230	4		50		0013764028449
+Dave's Killer Bread Organic Snack Bar Trail Mix Crumble	440	8	62	22	20	12	4	230	4		50		0013764028449	bar:50
 Davert Dinkel	366	14	64	2.2	2.5	11	0.3		-				4019339144183
-David's	0	0	0	0	0	0	0	37700			2		0819009021813
-David's Deli Blueberry Flavored Bagels With Other Natural Flavors	247	8.6	51.9	1.2	8.6	3.7	0	432	4	282 500	81		0075925401256
-David's Deli Everything Bagels	247	9.9	38.3	3.1	2.5	3.7	0.6	296	3	282	81		0075925401386
-David's Deli French Toast Style Bagels	247	8.6	51.9	1.2	9.9	3.7	0	105	4	282	81		0075925401348
-Davinci Gourmet classic sugar free syrup	0	0	0	0	0		0	33	4	211 330 466 955	30	1	0737384021030
+David's	0	0	0	0	0	0	0	37700			2		0819009021813	tsp:6
+David's Deli Blueberry Flavored Bagels With Other Natural Flavors	247	8.6	51.9	1.2	8.6	3.7	0	432	4	282 500	81		0075925401256	bagel:81
+David's Deli Everything Bagels	247	9.9	38.3	3.1	2.5	3.7	0.6	296	3	282	81		0075925401386	bagel:81
+David's Deli French Toast Style Bagels	247	8.6	51.9	1.2	9.9	3.7	0	105	4	282	81		0075925401348	bagel:81
+Davinci Gourmet classic sugar free syrup	0	0	0	0	0		0	33	4	211 330 466 955	30	1	0737384021030	tbsp:15
 Davinci Hawaiian Salted Caramel Syrup	333	0	80	0	80	0	0	867	-			1	0737384000677
 Davinci Jumbo shells pasta	364	12.7	74.5	1.8	3.6	3.6	0	0					0070670007425
 Davinci Sugar free chai tea concentrate	7	0	3.3	0	0		0		-			1	0737384022020
 Famous Dave's Sweet 'n Spicy Pickle Spears	89	0	21.4	0	17.9	0.4	0	607	4	100 433	28		0780993613080
-Davinci Sugar free vanilla flavored syrup bottles	0	0	0	0	0		0	33	4	150c 211 330 466 955	30	1	0737384021016
-Davinci, orzo	333	11.7	70	1.7	1.7	3.3	0	0	1	585	60		0070670007333
+Davinci Sugar free vanilla flavored syrup bottles	0	0	0	0	0		0	33	4	150c 211 330 466 955	30	1	0737384021016	tbsp:15
+Davinci, orzo	333	11.7	70	1.7	1.7	3.3	0	0	1	585	60		0070670007333	cup:240
 Famous Dave's Devil's Spit Pickle Chips	89	0	21.4	0	17.9	0.4	0	617	4	100 433	28		0780993543219
 Dave's Gourmet Organic Hearty Marinara Pasta Sauce	58	1.7	7.5	2.9	5	1.7	0.4	200	3		125		0753469010140
-Dave's Gourmet Wild mushroom pasta sauce	64	1.6	8.8	2.4	2.4	1.6	0.4	296	3	330	125		0753469010034
-Dave's killer bread, powerseed, organic bread	244	11.1	40	4.4	4.4	13.3	0	333	4		45		0013764027091
-David's Deli Cinnamon Raisin Bagels	235	8.6	50.6	0.6	7.4	4.9	0	432	3	282	81		0075925401249
-David's Deli Multigrain Bagels	235	8.6	45.7	1.9	3.7	6.2		296	3	282	81		0075925401362
+Dave's Gourmet Wild mushroom pasta sauce	64	1.6	8.8	2.4	2.4	1.6	0.4	296	3	330	125		0753469010034	cup:250
+Dave's killer bread, powerseed, organic bread	244	11.1	40	4.4	4.4	13.3	0	333	4		45		0013764027091	slice:45
+David's Deli Cinnamon Raisin Bagels	235	8.6	50.6	0.6	7.4	4.9	0	432	3	282	81		0075925401249	bagel:81
+David's Deli Multigrain Bagels	235	8.6	45.7	1.9	3.7	6.2		296	3	282	81		0075925401362	bagel:81
 Davinci Extra Virgin Olive Oil	800	0	0	93.3			13.3	0	2		15	1	0070670011101
 Davis Lewis Orchards Natural Papaya Chunk	357	0	78.6	3.6	57.1	4.3	0	50	1		28		0731205175063
-Famous Dave's Rich & sassy bbq sauce	162	2.7	37.8	0	35.1	0	0	973	1		37		0780993070807
-Harry & David Honey Mustard Dip	282	2.6	53.9	9	48.7	2.6	0	615	3		39		0780994778900
-Harry & david, moose munch, gourmet popcorn, cinnamon maple pecan	475	2.5	67.5	22.5	42.5	5	7.5	112	4	320 322	40		0780994812482
-Harry And David Dark Chocolate Truffles	605	5.3	47.4	44.7	36.8	10.5	31.6	40	4	322	38		0780994753006
-Hulman Davis, Ok, Baking Powder	0	0	0	0				10833	3	341 500 521			0019900007248
+Famous Dave's Rich & sassy bbq sauce	162	2.7	37.8	0	35.1	0	0	973	1		37		0780993070807	tbsp:18.5
+Harry & David Honey Mustard Dip	282	2.6	53.9	9	48.7	2.6	0	615	3		39		0780994778900	tbsp:19.5
+Harry & david, moose munch, gourmet popcorn, cinnamon maple pecan	475	2.5	67.5	22.5	42.5	5	7.5	112	4	320 322	40		0780994812482	cup:80
+Harry And David Dark Chocolate Truffles	605	5.3	47.4	44.7	36.8	10.5	31.6	40	4	322	38		0780994753006	truffle:19
+Hulman Davis, Ok, Baking Powder	0	0	0	0				10833	3	341 500 521			0019900007248	tsp:4.8
 David Chocolate Chip Cookie Dough Flavored Bar	259	48.3	24.1	2.6	0	0	1.7	207	4	322 422 950 955 965	58		0850064303056
 Famous Dave's Sweet 'n Spicy Pickle Relish	133	0	33.3	0	33.3	0	0	800	4	100 433			0780993322203
 Chuck and Dave's Mexican Style Salsa	36	0	7.1	0	7.1	0	0	429	-				0826676100383
 Dave's Killer Bread Organic Goodseed Bread	267	11.1	51.1	6.7	11.1		0	356	4				0013764027732
 Davert Popcorn-mais, 500 GR Packung	349	9.8	63	4.1	1.2	11	0.6	0	-				4019339173107
 David Cookie Dough ice cream	153	4.1	23.5	4.1	11.8	0.6	2.1	71	-		111		0850064303988
-David Red Velvet Flavored Bar	242	45.2	19.4	3.2		12.9	3.2	226	-		62		0850064303261
+David Red Velvet Flavored Bar	242	45.2	19.4	3.2		12.9	3.2	226	-		62		0850064303261	bar:62
 David's Cookies Cranberry Pistachio Cookies	536	7.1	67.9	28.6	32.1	3.6	14.3	214	4		28		0049578151875
 Harry & David Assorted truffles	622	5.4	48.6	43.2	40.5	5.4	29.7	40	-		37		0780994306639
 Harry & David Caramel Popcorn	467	3.3	73.3	20	40	3.3	8.3	417	-				0780994836884
-Harry & David Chocolate Cherries	467	3.3	66.7	23.3	60	3.3	16.7	133	-		30		0780994323407
+Harry & David Chocolate Cherries	467	3.3	66.7	23.3	60	3.3	16.7	133	-		30		0780994323407	piece:10
 Harry & David Milk Chocolate Covered Blue Berries	500	3.3	66.7	23.3	60	3.3	16.7	67	-				0780994837621
-Harry & David Moose Munch Premium Popcorn	467	3.3	73.3	20	40	3.3	8.3	417	-		30		0780994327627
+Harry & David Moose Munch Premium Popcorn	467	3.3	73.3	20	40	3.3	8.3	417	-		30		0780994327627	cup:60
 Ken davis original bbq sauce	88	0	20.6	0	17.6	0	0	441	-				0074173000075
 PAIN d'AVIGNON Multigrain Sandwich	263	10.6	45.9	5.3	5.3	5.3	0	723	-		57		0813238001899
 Pain d’Avignon Bread	247	7.1	49.4	0	0	3.5	0	600	-		28		0881565000397
-Dave’s killer Bread Dave’s Killer Organic Breakfast Bars	422	6.7	62.2	17.8	22.2	8.9	4.4	256	4	306 331 410 422 500	45		0013764002319
-Harry And David Lemon And Almond French Butter Cookies	500	5.3	68.4	21.1	34.2	2.6	13.2	145	4	440	38		0819529003917
+Dave’s killer Bread Dave’s Killer Organic Breakfast Bars	422	6.7	62.2	17.8	22.2	8.9	4.4	256	4	306 331 410 422 500	45		0013764002319	bar:45
+Harry And David Lemon And Almond French Butter Cookies	500	5.3	68.4	21.1	34.2	2.6	13.2	145	4	440	38		0819529003917	piece:9.5
 Carrefour Flocons d’avoine	363	12	59	6.6	1.1	11	1.2		-		100		0040050470095
 Crownfield Flocons d’avoine complète	371	13.2	59.5	6.7	0.8	9.7	1.1		-		100		77672940
 DaVinci English Toffee Syrup	0	0	0	0	0	0	0	13	-		30	1	0737384020699
-David Spicy Queso Sunflower Seeds	288	10.6	7.6	24.2	1.5	3	2.3	4480	-		66		0026200464718
+David Spicy Queso Sunflower Seeds	288	10.6	7.6	24.2	1.5	3	2.3	4480	-		66		0026200464718	cup:52.8
 David ranch flavored salted & roasted jumbo	300	12	8	24	1		2.5	1908	4	330 414 627			0026200117720
 David roasted & salted jumbo sunflower seeds	633	26.7	16.7	53.3	3.3	6.7	6.7	433	4	262 330 627 631	30		0026200464626
 Davis Breaded torpedo shrimps	254	15.2	42.4	2.6	8.5	0	1.5	0	-				5949038001380
-Harry & David	426	4.3	48.9	23.4	27.7	0	9.6	319	-		47		0780994323230
+Harry & David	426	4.3	48.9	23.4	27.7	0	9.6	319	-		47		0780994323230	baklava:141.1
 Val d'Aveto Kefir Con Mango, Lime E Menta	85	3.3	11	3.1	11		2.2		-				8033462770848
 Daves Fresh Marketplace Riley Shaved Steak	125	23.2	0	3.1	0	0	1.8	54	-		112		00057400
 Daves Killer Bread Raisin the roof	90	3	19	1	7	2			-		34		00412119
-David Jumbo Bar-B-Q Sunflower Seeds	625	27.1	18.8	47.9	2.1	8.3	6.2	219	-		48		0026200772806
-David Rio Red Panda Pumpkin Chai	429	0	75	16.1	64.3	3.6	16.1	54	-		28		0658564823995
+David Jumbo Bar-B-Q Sunflower Seeds	625	27.1	18.8	47.9	2.1	8.3	6.2	219	-		48		0026200772806	bag:48
+David Rio Red Panda Pumpkin Chai	429	0	75	16.1	64.3	3.6	16.1	54	-		28		0658564823995	tbsp:14
 Alnatura Porridge d’avoine et d’épeautre non sucré	380	13	50	8.5	1.3	9.9	1.5	16	-		100		12420423
 DAVID Sunflower Kernels	633	16.7	16.7	56.7	3.3	6.7	5	733			30		0026200460789
 DaVinci Cherry Syrup	233	0	60	0	60		0	0	-		30	1	0737384001063
-DaVinci Gourmet Sweet Cream Creamer	400	0	80	10	66.7			33	-		15	1	0737384520212
+DaVinci Gourmet Sweet Cream Creamer	400	0	80	10	66.7			33	-		15	1	0737384520212	pump:15
 Dave's Bread 21 Whole Grains and Seeds	244	11.1	48.9	3.3	11.1	11.1			-		45		0053364027053
 Dave's Killer Bread Buns Hamburger Buns	258	12.9	48.4	2.4	12.9	4.8	0	452	-		62		0013764003279
-Dave's Killer Bread Plain Awesome Mini Bagels	270	11.7	51.4	3.6	6.3	3.6	0	441	-		111		0013764003538
+Dave's Killer Bread Plain Awesome Mini Bagels	270	11.7	51.4	3.6	6.3	3.6	0	441	-		111		0013764003538	bagel:37
 Dave's Killer Bread Snack Bites Fiery Cheddar Jalapeno	464	10.7	60.7	21.4	10.7	3.6	3.6	750	-		28		0013764002395
-Dave's Killer Bread Zesty Garlic	464	10.7	60.7	21.4	10.7	3.6	3.6	500	-		28		0013764002388
+Dave's Killer Bread Zesty Garlic	464	10.7	60.7	21.4	10.7	3.6	3.6	500	-		28		0013764002388	piece:3.1
 Daves Killer Bread Burger Buns	160	6	32	1.5	6	2			-		1		0081492705383
-Dave’s Bread Thin Sliced Sprouted Whole Grain Organic Bread	250	10.7	53.6	3.6	10.7	7.1	0	411	-		28		0013030028074
-Dave’s Killer Bread Cravin Chocolate Chip Organic Snack Bar	440	6	64	22	22	10	6	200	-		50		0013764002616
+Dave’s Bread Thin Sliced Sprouted Whole Grain Organic Bread	250	10.7	53.6	3.6	10.7	7.1	0	411	-		28		0013030028074	slice:28
+Dave’s Killer Bread Cravin Chocolate Chip Organic Snack Bar	440	6	64	22	22	10	6	200	-		50		0013764002616	bar:50
 Davinci Almond Syrup	333	0	83.3	0	83.3	0	0	0	-		30	1	0737384109028
-Davisons Orchard Sopa Instantânea de Frango e Legumes - Herbalife Nutrition	52	0	12.8	0	12.4		0	0	-		250	1	00001052
+Davisons Orchard Sopa Instantânea de Frango e Legumes - Herbalife Nutrition	52	0	12.8	0	12.4		0	0	-		250	1	00001052	cup:250
 David’s Cookies	500	7.1	42.9	35.7	14.3		14.3	286	-				0049578041824
 DavidsTea Lemon cayenne cleanse	0	0	0	0	0	0	0	0	4	330	240		0803809047746
 Davert Maisgrieß für Polenta	350	8.8	74	1.1	1.5	5	0.1	4					4019339309100
@@ -307,41 +307,41 @@ Irrésistibles Huile de noix de coco et d'avocat	889	0	0	100	0		77.8	0	-				0059
 Mayonnaise Huile d’avocat	90	0	0	11	0		1	80	-				0068400000853
 Morceaux d'avocats	167	3.3	10	15	0		1.7	0	-				0873668003108
 Morrisons Davidstow cheddar chorizoand jalapeno bake	300	9.3	6.3	26.2	2.4	0.9	18.2	400	-				5010525087641
-Nino D’Aversa Bread Crumbs	267	10	50	1.7		3.3		500	-		30		0065763001206
+Nino D’Aversa Bread Crumbs	267	10	50	1.7		3.3		500	-		30		0065763001206	tbsp:7.5
 Quaker Bouchée d'avoine	475	7.5	62.5	22.5	22.5		3.8	300	-				0055577111000
-Dan-D-Pak Rolled Oats / Flocons d'Avoine	400	12.5	67.5	7.5	0	10	1.2	0	-		40		0070795131257
+Dan-D-Pak Rolled Oats / Flocons d'Avoine	400	12.5	67.5	7.5	0	10	1.2	0	-		40		0070795131257	cup:80
 Davidson Orchard Peach Butter	200	0	46.7	0	46.7	0	0	0	-		15	1	0035007805016
-Waitrose Sliced Davidstow Cornish cheddar	416	25.4	0.4	34.9	0.4	0	21.7	708	-		27		5000169634479
+Waitrose Sliced Davidstow Cornish cheddar	416	25.4	0.4	34.9	0.4	0	21.7	708	-		27		5000169634479	slice:26.7
 Au Pain Doré Miche Multigrain A L'huile D'avocat	210	7	35	5	0	3	0.5	350	-		75		0057483530630
 DAVIDsTEA Organic Matcha Peach	12	0	2.9	0	2.5				-		240		0803809091190
 Dave On Foods Ground Chicken Breast	100	23	0	1	0	0	0.2	35	-		100		0292249408987
 Dave's Famous Chicken Wing Sauce Hot	67	1.3	13.3	0	10			2333	-		30	1	0056779251730
 Dave’s Spring Salmon	159	21.2	0	7.6	0	0	1.8	47	-		170		0288872610002
-David Roberts Cajun Mix	520	14	48	30	24	8	4	600	-		50		0067261146359
-David Roberts Chocolate Popcorn & Nut MIX	520	12	52	30	42	4	8	110	-		50		0067261599445
-David Roberts Fine Foods Hot Honey Peanuts	500	14	48	30	40	2	1	190	-		50		0067261314604
-David Roberts Peanut Galore Mix	560	16	44	36	36	4	10	340	-		50		0067261113672
-David Roberts Praline Nut Mix With Cashews	500	14	50	28	50	6	5	340	-		50		0067261592828
+David Roberts Cajun Mix	520	14	48	30	24	8	4	600	-		50		0067261146359	cup:100
+David Roberts Chocolate Popcorn & Nut MIX	520	12	52	30	42	4	8	110	-		50		0067261599445	cup:150.2
+David Roberts Fine Foods Hot Honey Peanuts	500	14	48	30	40	2	1	190	-		50		0067261314604	cup:100
+David Roberts Peanut Galore Mix	560	16	44	36	36	4	10	340	-		50		0067261113672	cup:150.2
+David Roberts Praline Nut Mix With Cashews	500	14	50	28	50	6	5	340	-		50		0067261592828	cup:100
 David Roberts Roasted Delude Mixed Nuts	620	16	24	52					-				0067261110220
-David Roberts Street corn Mix	520	16	40	34	4	6	8	780	-		50		0067261113689
-David Rocco Arrabbiata Pasta Sauce	80	1.6	8	4.8	4.8	1.6	0.8	432	-		125	1	0779921800944
-David's Tea Forever Nuts	4	0	0.8	0					-		250	1	0803809099004
+David Roberts Street corn Mix	520	16	40	34	4	6	8	780	-		50		0067261113689	cup:100
+David Rocco Arrabbiata Pasta Sauce	80	1.6	8	4.8	4.8	1.6	0.8	432	-		125	1	0779921800944	cup:250
+David's Tea Forever Nuts	4	0	0.8	0					-		250	1	0803809099004	teabag:250
 David's Tea Hawaiian Punch Matcha	10	0	2.5	0	2.5			6	-		240	1	0811502051489
 Davids Tea Caramel Brownie Superfood Latte Powder	8	0	1.6	0	0.4			28	-		250	1	0803809096010
 Davids Tea Ruby Cocoa Superfood Latte Powder	4	0	0.8	0	0.4			8	-		250	1	0803809092593
-Davids Tea White Tea - Buddha’s Blend	0	0	0	0					-		250	1	0803809079761
+Davids Tea White Tea - Buddha’s Blend	0	0	0	0					-		250	1	0803809079761	cup:250
 DavidsTea Matcha Organic blueberry	12	0	2.8	0	2.4				-		250	1	0803809088145
 DavidsTea Spiced Pumpkin	2	0	0.4	0	0.4				-		240	1	0811502028061
 Davidstea Moroccan Mint Oolong	0	0	0	0					-		240	1	0101146100507
 David’s Tea Ceremonial Matcha	2	0	0.4	0				2	-		250	1	0803809070850
 David’s Tea Magic Potion Berry & Pea Flower Herbal Tea	11	0	2.8	0	2.8				-		355	1	0803809094771
-David’s Tea Organic Cream of Earl Grey	11	0	2.8	0	2.5				-		355	1	0803809094788
-David’s Tea Santa’s Secret Tea	0	0	0	0				2	-		250	1	0803809090759
+David’s Tea Organic Cream of Earl Grey	11	0	2.8	0	2.5				-		355	1	0803809094788	can:355
+David’s Tea Santa’s Secret Tea	0	0	0	0				2	-		250	1	0803809090759	cup:250
 David’s Tea White Coconut Tea	0	0	0	0					-		475	1	2001144000503
-Gino Bambino Pizza Davila	179	9.2	19.3	7.2	1	1	3.9	522	-		207		0059949052274
-Harry & David Cinnamon Caramel Popcorn	400	3.3	90	5	66.7	3.3	0	767	-		30		0780994965720
-Nino D'Aversa Bakery Pain Italian	283	8.3	55	2.5	0	1.7	0	250	-		60		0065763001497
-Nino D'Aversa Pizza Dough	277	7.4	54.3	2.7	0	2.1		245	-		94		0065763001190
+Gino Bambino Pizza Davila	179	9.2	19.3	7.2	1	1	3.9	522	-		207		0059949052274	pizza:621.6
+Harry & David Cinnamon Caramel Popcorn	400	3.3	90	5	66.7	3.3	0	767	-		30		0780994965720	cup:45
+Nino D'Aversa Bakery Pain Italian	283	8.3	55	2.5	0	1.7	0	250	-		60		0065763001497	slice:30
+Nino D'Aversa Pizza Dough	277	7.4	54.3	2.7	0	2.1		245	-		94		0065763001190	package:752
 Biscuits d'avoine avec raisins secs	360	8	56	14	16	8	2	240	-				0812018020013
 Bâtons sésame son d’avoine	560	10	44	40	0		6	1120	-				0055144439438
 Creme d'avoine biologique	400	16.7	63.3	10	0		1.7		-				0067486103649

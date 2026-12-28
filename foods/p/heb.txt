@@ -1,7 +1,7 @@
-Hebrew National Bun Length Beef Franks	298	10.5	3.5	26.3	0		10.5	912	4	251 262 316 325	57		0074956284005
-Hebrew National All Natural Uncured Beef Franks	286	12.2	4.1	24.5	0	0	9.2	878	4		49		0074956000001
+Hebrew National Bun Length Beef Franks	298	10.5	3.5	26.3	0		10.5	912	4	251 262 316 325	57		0074956284005	frank:57
+Hebrew National All Natural Uncured Beef Franks	286	12.2	4.1	24.5	0	0	9.2	878	4		49		0074956000001	frank:49
 Hebrew National Beef Franks	306	12.2	4.1	26.5	0	0	10.2	980	4	250 316	49		0074956182639
-Hebrew National Jumbo Beef Franks	306	11.8	3.5	27.1	0	0	10.6	976	4	250 262 316	85		0074956283008
+Hebrew National Jumbo Beef Franks	306	11.8	3.5	27.1	0	0	10.6	976	4	250 262 316	85		0074956283008	frank:85
 H-E-B HEB Russet Potatoes	100	1.8	23.6	0.3	0.9	1.8	0.1	21	1				0041220608560
 H-E-B Shredded WHEAT By HEB	333	7	80	2.5	0	13.3	0	10000	-		60		0041220847174
 H-E-B HEB Organics bitter sweet chocolate chips	600	6.7	46.7	40	33.3	6.7	23.3	0					0041220009497
@@ -10,15 +10,15 @@ HEB Organics Peanut butter	594	21.9	21.9	50	6.2	6.2	12.5	328			32		0041220568024
 Heb Organics Whole Wheat Spaghetti	375	12.5	75	1.8	3.6	8.9	0	0	1		56		0041220977574
 Higher Harvest By HEB Non-Dairy Oat Milk	60	2	9	1.5	9	0	0.5	170	4	340 415 418	240		0041220967759
 H-E-B Heb balsamic vinaigrette dressing	333	0	10	30	6.7	0	5	1133	4	150c 160c 330 334 415			0041220845538
-Heb Eggs	140	12	0	10			3	140			50		0041220618927
+Heb Eggs	140	12	0	10			3	140			50		0041220618927	egg:50
 H-E-B HEB semisweet Chocolate baking chips	600	6.7	53.3	40	46.7	6.7	23.3	0					0041220009480
 H-E-B HEB pitmaster cut thick bacon	533	33.3	6.7	40	6.7	0	13.3	1600	-				0041220614806
 H-E-B Heb ridged potato chips	536	7.1	53.6	32.1	3.6	3.6	8.9	714	-				0041220208357
-Formufit By Heb Whey Protein Blend Salted Caramel	394	72.7	9.1	6.1	6.1		3	758	-		33		0197870089676
+Formufit By Heb Whey Protein Blend Salted Caramel	394	72.7	9.1	6.1	6.1		3	758	-		33		0197870089676	scoop:33
 H-E-B HEB Deli Traditional Hummus	250	7.1	14.3	17.9	3.6	3.6	1.8	464	-		28		0041220795642
 Sunflower Seeds Salted - Heb	250	11.5	9.6	25	1.9	5.8	2.9		-		52		0041220482801
 Heb Yellow corn tortillas	167	3.3	33.3	0	0	3.3	0	183	4	412 415			0041220340842
-Heb Honey crunchy Peanut Butter	594	21.9	25	46.9	15.6	6.2	9.4	500	4		32		0041220312696
+Heb Honey crunchy Peanut Butter	594	21.9	25	46.9	15.6	6.2	9.4	500	4		32		0041220312696	thsp:16
 H-E-B Heb brown jasmin rice	356	6.7	77.8	2.2	0	2.2	0	0			45		0041220088492
 Heb Grapefruit Sparkling Water	0	0	0	0	0		0	0	4		355	1	0041220837908
 Heb Hit the Trail Mix	484	14.1	48.4	30.2	34.3	3	6	202	4	102 110 129 132 133 1400 322 414 903			0041220713431
@@ -32,28 +32,28 @@ HEB Organics Stevia Extract	100	0	100	0	100		0	0	4	968	1		0041220283989
 HEB Organics Strawberry Preserves	250	0	65	0	60	0	0	0	4	330 440	20		0197870009483
 HEB small crackers Deli he	400	6.7	60	16.7	0	6.7	0	933	4	500 503	15		0041220178377
 Heb Barbecue chicarrones	500	57.1	7.1	32.1	0	0	10.7	2357	4	160c 330	14		0041220844067
-Heb Cacao 85% dark chocolate bar	620	10	34	50	16	12	30	0	4	322	50		0041220349852
+Heb Cacao 85% dark chocolate bar	620	10	34	50	16	12	30	0	4	322	50		0041220349852	bar:50
 Heb Nutty Bliss Trail Mix	543	14.3	45.7	37.1	34.3	5.7	11.4	200	4	270 322 414 415 500	35		0041220756421
 Heb Premium Uncured Pepporoni	500	21.4	3.6	46.4	3.6	0	16.1	1680	4	160c	28		0041220376155
 Heb romain salad blend Heb salad blend	18	1.2	3.5	0	1.2	2.4	0	0	3		85		0041220353095
 Higher Harvest By HEB Nondairy Coconut Milk Unsweetened Orginal	21	0.4	0.4	2.1	0	0	1.9	19	4	322 410 418	240	1	0041220671847
-HEB Natural Cheese Sharp Cheddar Shredded	393	21.4	7.1	32.1	0	0	17.9	643	4	160b 235	28		0041220672967
+HEB Natural Cheese Sharp Cheddar Shredded	393	21.4	7.1	32.1	0	0	17.9	643	4	160b 235	28		0041220672967	cup:112
 Heb Pine Nuts	643	10.7	17.9	60.7	0	10.7	7.1	71	1		28		0041220575015
 Heb Pork Rinds	571	57.1	7.1	32.1			14.3	3000	4	270 296 330	14		0041220246847
-Heb Roasted Salted Peanuts	607	25	21.4	50	3.6	7.1	7.1	679	3		28		0041220484898
+Heb Roasted Salted Peanuts	607	25	21.4	50	3.6	7.1	7.1	679	3		28		0041220484898	cup sheled:2
 Mighty Crust by HEB Cauliflower Crust Pepperoni Pizza	142	6.2	15.2	6.2	1.6	0.8	3.3	334	1		100		0041220572649
 Central Market Heb Fat Free Milk	33	3.3	5	0	5	0	0	44	1		240		0041220995844
-HEB Tomato Ketchup	118	0	23.5	0	23.5			941	-		17		0041220852628
+HEB Tomato Ketchup	118	0	23.5	0	23.5			941	-		17		0041220852628	tbsp:17
 H-E-B HEB Mango Greek Yogurt	73	8.7	10	0	8	0	0		4	160b 235			0041220330836
-Heb Buffalo Style Wingteasers	167	14.3	15.5	5.4	0	1.2	0.6	929	4	415 450 500 501	84		0241726006116
+Heb Buffalo Style Wingteasers	167	14.3	15.5	5.4	0	1.2	0.6	929	4	415 450 500 501	84		0241726006116	wing:28
 H-E-B HEB Alkaline Water	0	0	0	0	0	0	0	0	1	340 500			0041220712786
 H-E-B Heb Olive Oil Kettle Chips	500	7.1	60.7	25	0		3.6	429	3				0041220990559
-H-E-B Heb cooking sauce panang curry	176	1.2	12.9	12.9	5.9	1.2	9.4	553	4	412	85		0041220324989
+H-E-B Heb cooking sauce panang curry	176	1.2	12.9	12.9	5.9	1.2	9.4	553	4	412	85		0041220324989	cup:255.3
 H-E-B Heb organics ground beef	250	17	0	19.6			8	67			112		0041220557578
-HEB Organics Yogurt Plain	59	7.2	2.4	0	2.4	0		22	1		250		0041220117284
+HEB Organics Yogurt Plain	59	7.2	2.4	0	2.4	0		22	1		250		0041220117284	cup:333.3
 HEB meal simple Chicken Tikka Masala	124	8.2	14.1	3.8	1.5	1.8	0.7	241	-				0041220487349
 Heb Pastrami	123	21.2	1.8	2.6	0	0	0.9	511	-		57		0041220759545
-Heb Itz-a cracker	438	6.2	62.5	21.9	12.5	6.2	3.1	781	4	322 341 500 503	16		0041220040148
+Heb Itz-a cracker	438	6.2	62.5	21.9	12.5	6.2	3.1	781	4	322 341 500 503	16		0041220040148	cracker:3.2
 Heb Organics Organic dried cranberries	246	0.5	21.7	16.8	19.3	3.4	1.9	7	3				02176062
 H-E-B HEB chicken broth	4	0.4	0.4	0.2	0.4	0	0	306	-				0041220610006
 HEB Texas style rice	357	8.6	77.1	1.4	1.4		0	914	-				0041220920624
@@ -63,28 +63,28 @@ H-E-B Heb ground beef	214	18.8	0	15.2			5.4	67	-		112		0041220892037
 H-E-B Heb pecan treasures chocolate chip and pecan shortbread	517	3.4	58.6	31	27.6		13.8	172	4	322 341			0041220888054
 H-E-B Heb root beer	45	0	12.7	0	12.4		0		4	150c 212 330			0041220866861
 H-E-B Heb salted whipped butter	667	0	0	77.8	0		50	667	2				0041220716852
-H-E-B Heb tortillas	306	8.2	49	7.1	0	2	4.1	939	-		49		0041220988501
+H-E-B Heb tortillas	306	8.2	49	7.1	0	2	4.1	939	-		49		0041220988501	tortilla:49
 H-E-B Heb vegan pesto	320	4	6	30	0		3	500	-				0041220573295
-HEB Almonds	571	21.4	21.4	50	3.6	14.3	3.6	0	-		28		0041220018024
+HEB Almonds	571	21.4	21.4	50	3.6	14.3	3.6	0	-		28		0041220018024	cup:112
 HEB Meal Simple Greek Side Salad	94	2.1	6.4	7.3	4.3	1.3	1.3	32	-		234		03635391
-HEB Organics Strawberry Jam	211	0	52.6	0	52.6			0	4	330 440	19		0041220334100
+HEB Organics Strawberry Jam	211	0	52.6	0	52.6			0	4	330 440	19		0041220334100	tbsp:19
 Heb Almond Milk	15	0.4	0.4	1.2	0.4	1	0	71	-				0041220850822
-Heb Creamy Creations Chocolate Fudge Brownie	219	3.8	29.5	9.5	23.8	1	5.7	114	-		105		0041220166138
+Heb Creamy Creations Chocolate Fudge Brownie	219	3.8	29.5	9.5	23.8	1	5.7	114	-		105		0041220166138	cup:157.4
 Heb Jalapeño cream cheese	258	3.2	6.5	25.8	3.2		16.1	581	4	235 410 412 415	31		0041220548057
-Heb Super sweet cut corn	106	3.5	22.4	0.6	9.4	2.4	0	0	-		85		0041220040179
-Heb Sweet Pitted Prunes	250	2.5	60	0	40	7.5			-		40		0041220731367
+Heb Super sweet cut corn	106	3.5	22.4	0.6	9.4	2.4	0	0	-		85		0041220040179	cup:170
+Heb Sweet Pitted Prunes	250	2.5	60	0	40	7.5			-		40		0041220731367	prune:8
 Heb Tomato basil	155	2	6.9	13.5	3.7	0	8.6	224	-				0041220642366
 Heb Vodka Chicken	137	12.2	4.7	7.1	2	1.2			-		255		0197870049366
-Heb White corn tortilla street taco	212	3.9	42.3	1.9	0	3.9	0	29	-		52		0041220623846
+Heb White corn tortilla street taco	212	3.9	42.3	1.9	0	3.9	0	29	-		52		0041220623846	tortilla:13
 Hebrew National BEEF FRANKS in a Puff Pastry Blanket	378	9.8	15.9	30.5	1.2	1.2	12.2	720	4	160b 250 262 316 325 341 481 516	82		0074956201415
 H-E-B HEB Baby Purified Water	0	0	0	0	0	0	0	0	1				00069623
 H-E-B HEB Deli Shaved Oven Roasted Turkey Breast and White Turkey Meat	60	9	3	1.5	1	0	0		-				0041220981007
 HEB Meal Simple Spaghetti with Beef & Pork Meatballs	141	7.1	7.9	9.1	0.9		3.2	116	-		340		0041220814381
 Heb Buffalo Milk Mozzerella Ravioli	371	11.4	38.6	18.6	8.6	2.9	14.3	343	-		140		0041220661541
 Heb Higher Harvest Organic Coconut Flour	333	13.3	40	16.7	13.3	20	16.7	33	-		15		0041220746323
-Heb Tomato & Basil Pasta Sauce Gluten Free	48	1.6	8	1.2	4.8	1.6		328		330	125		0041220633029
-Higher Harvest By HEB Omega-3 Trail Mix	519	14.8	37	37	25.9	7.4	3.7	19	-		27		0197870194905
-Hebrew National 7% Fat Free Beef Franks	100	13.3	4.4	2.2			1.1	1090		250 316	45		0074956180550
+Heb Tomato & Basil Pasta Sauce Gluten Free	48	1.6	8	1.2	4.8	1.6		328		330	125		0041220633029	cup:250
+Higher Harvest By HEB Omega-3 Trail Mix	519	14.8	37	37	25.9	7.4	3.7	19	-		27		0197870194905	tbsp:9
+Hebrew National 7% Fat Free Beef Franks	100	13.3	4.4	2.2			1.1	1090		250 316	45		0074956180550	frank:45
 HEB More Fruit Cherry and Blueberry Fruit Spread	429	0	100	0	85.7		0	71	4	133 211 440			0041220193622
 Central Market (HEB) Pasta di Gragnano	370	14.1	72.3	1.8	3.5	3.5			-		57		0041220511198
 Central Market Heb 1% Low Fat Milk Ultra-Pasteurized	40	3.2	4.8	1	4.8		0.6	42	-		250		0041220189229
@@ -93,38 +93,38 @@ H-E-B HEB Carolina Reaper Cheese Puffs	536	3.6	53.6	35.7	3.6		10.7	1393	-				004
 H-E-B HEB Organics Orange Juice	46	0.4	10.4	0	8.8	0.4			-				0041220335671
 H-E-B HEB low-fat cultured buttermilk	46	3.8	5.8	1	5.8	0	0.6	117	-				0041220987009
 H-E-B HEB poblano Cesar dressing	533	3.3	3.3	56.7	0	0	10	833	-				0041220948079
-H-E-B HEB uncured pastrami	143	17.9	1.8	7.1	1.8	0	2.7	1000	-		56		0041220070510
+H-E-B HEB uncured pastrami	143	17.9	1.8	7.1	1.8	0	2.7	1000	-		56		0041220070510	slice:14
 H-E-B Heb Belgian Waffles	338	7.7	44.6	13.8	10.8		2.3	631	-				0041220908271
 H-E-B Heb orange juice no pulp light	21	0.4	5	0	4.6			2	-		240	1	0041220877713
-H-E-B Heb southwestern tortillas	316	7.9	50	7.9	0	2.6	0	763	-		38		0041220868681
+H-E-B Heb southwestern tortillas	316	7.9	50	7.9	0	2.6	0	763	-		38		0041220868681	tortilla:38
 H-E-B Organics HEB Organics Apple Cider Vinegar	0	0	0	0	0		0	0	-				0041220046188
 H.e.b HEB Popcorn Movie Butter	514	5.7	48.6	31.4	0	5.7	17.1	857	-		35		0041220543588
-HEB Midtown Farfalle Pasta	357	12.5	75	1.8	3.6	3.6	0	0	-		56		0197870179957
+HEB Midtown Farfalle Pasta	357	12.5	75	1.8	3.6	3.6	0	0	-		56		0197870179957	cup:56
 HEB Organics Sparkling Passion Fruit Strawberry	12	0	3	0	3		0		-		330	1	0041220909001
 HEB Premier Sauced Tuscan Blend	55	1.8	7.3	2.7	3.6	1.8	0	164	-				0041220661633
-HEB Sushiya General Tso's Chicken	171	4.9	25	5.5	7.9	0	0.6	305	-		164		0197870138947
-HEB Sushiya Tokyo Combo	127	7.8	19.7	2.5	3	1.1	0.6	363	-		361		0041220293629
+HEB Sushiya General Tso's Chicken	171	4.9	25	5.5	7.9	0	0.6	305	-		164		0197870138947	cup:164
+HEB Sushiya Tokyo Combo	127	7.8	19.7	2.5	3	1.1	0.6	363	-		361		0041220293629	piece:25.8
 Heb Cashew Grande	571	17.9	28.6	46.4	3.6	3.6	8.9	0	-		28		0041220208296
-Heb Garbanzo Beans	96	4.8	15.2	1.6	3.2	4.8	0	104	-		125		0041220180974
-Heb Texas chili seasonal mix	333	11.1	55.6	11.1	0	22.2	0	4560	-		9		0041220102730
-Heb White Cheddar Shells And Cheese	357	12.9	71.4	2.1	10	1.4	0	786	-		70		0197870098555
+Heb Garbanzo Beans	96	4.8	15.2	1.6	3.2	4.8	0	104	-		125		0041220180974	cup:250
+Heb Texas chili seasonal mix	333	11.1	55.6	11.1	0	22.2	0	4560	-		9		0041220102730	tbsp:2.5
+Heb White Cheddar Shells And Cheese	357	12.9	71.4	2.1	10	1.4	0	786	-		70		0197870098555	cup:70
 Hebrew National Reduced Fat Beef Franks	222	11.1	4.4	17.8	0	0	6.7	1111	-				0074956180567
 Hebro Saté Pangang	166	7.4	24.5	4.8	20	1.5	1.5	400	-				8710861910692
-Higher Harvest By Heb Diary Free Coconut Based Mango Yogurt	93	0.7	12.7	4	8	0	4	13	-		150		0041220726233
+Higher Harvest By Heb Diary Free Coconut Based Mango Yogurt	93	0.7	12.7	4	8	0	4	13	-		150		0041220726233	container:150
 HEB Crunchy Peanut Butter	594	21.9	25	46.9	9.4	6.2	9.4	500			32		0041220949724
 Heb Creamy Dill Cheese Puffs	536	3.6	53.6	35.7	3.6	0	10.7	1320	-		28		0041220556601
-Heb Organics Organic celery	24	1.2	4.7	0	0	3.5	0	129	-		85		0041220707577
-Heb Raviolini Three Cheese	244	10	41.1	4.4	6.7	2.2	3.3	833	-		90		0041220132942
+Heb Organics Organic celery	24	1.2	4.7	0	0	3.5	0	129	-		85		0041220707577	stick:42.5
+Heb Raviolini Three Cheese	244	10	41.1	4.4	6.7	2.2	3.3	833	-		90		0041220132942	cup:90
 Hebrew National Quarter pound beef franks	310	11.5	3.5	27.4	0	0	10.6	926	-				0074956184336
-H-E-B Onion chips - HEB	536	7.1	53.6	32.1	3.6	3.6	8.9	482	-		28		0041220896646
-HEB Organics Old Fashioned Oats	400	15	67.5	7.5	0	10	1.2	0	-		40		0041220986385
-Heb Creamy Creations Strawberry Ice Cream	188	3.6	24.1	8.9	21.4	0	6.2	54	-		112		0041220346141
+H-E-B Onion chips - HEB	536	7.1	53.6	32.1	3.6	3.6	8.9	482	-		28		0041220896646	chip:1.9
+HEB Organics Old Fashioned Oats	400	15	67.5	7.5	0	10	1.2	0	-		40		0041220986385	cup:80
+Heb Creamy Creations Strawberry Ice Cream	188	3.6	24.1	8.9	21.4	0	6.2	54	-		112		0041220346141	cup:167.9
 Heb Flautas con carnede res	260	9	32	11	4	5	4	390	-		100		0041220331475
-Heb Made In Texas Crunchy Peanut Butter	594	21.9	25	46.9	9.4	6.2	9.4	500	-		32		0041220246151
-Heb Midtown Pasta Sauce - Tomato Romano	135	0.8	8.7	10.3	4.8	0.8	6.3	325	-		126		0197870019130
-Heb Parmesan Crusted Green Beans	224	3.5	23.5	12.9	2.4	2.4	1.2	482	-		85		0237576607535
-Heb Sushiya Orange Chicken W/ White Rice	165	4.3	25.6	4.9	8.5	0	0.6	268	-		164		0041220943111
+Heb Made In Texas Crunchy Peanut Butter	594	21.9	25	46.9	9.4	6.2	9.4	500	-		32		0041220246151	tbsp:16
+Heb Midtown Pasta Sauce - Tomato Romano	135	0.8	8.7	10.3	4.8	0.8	6.3	325	-		126		0197870019130	cup:252
+Heb Parmesan Crusted Green Beans	224	3.5	23.5	12.9	2.4	2.4	1.2	482	-		85		0237576607535	piece:8.5
+Heb Sushiya Orange Chicken W/ White Rice	165	4.3	25.6	4.9	8.5	0	0.6	268	-		164		0041220943111	cup:164
 Higher Harvest By HEB Non-Dairy Almond Milk Chocolate	42	0.4	7.9	1	7.1			88	-		240	1	0041220661008
-MI TIENDA by HEB Guayaba	61	0	15.5	0	14.8	0.6	0	3	-		330	1	0041220722181
+MI TIENDA by HEB Guayaba	61	0	15.5	0	14.8	0.6	0	3	-		330	1	0041220722181	can:330
 Waitrose & Partners Cocktail Gherkins Hebr	38	1.4	6.3	0.2	4.4		0	1040	-				5000169239490
-Heb Crispy Mochi Bites	229	5.2	28.1	11.5	8.3	1	1	312	-		96		0197870053462
+Heb Crispy Mochi Bites	229	5.2	28.1	11.5	8.3	1	1	312	-		96		0197870053462	mochi bite:32

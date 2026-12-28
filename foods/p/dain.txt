@@ -1,10 +1,10 @@
-Dainty Rice - Basmati	356	8.9	82.2	0	0	0	0	0	1		45		0056725250114
-Dainty Jasmine Rice	356	6.7	80	0	0	2.2	0	0	-		45		0056725250107
-Dainty Foods Basmati Rice	356	8.9	82.2	0	0	0		0	-		45		0056725138726
+Dainty Rice - Basmati	356	8.9	82.2	0	0	0	0	0	1		45		0056725250114	cup:180
+Dainty Jasmine Rice	356	6.7	80	0	0	2.2	0	0	-		45		0056725250107	cup:180
+Dainty Foods Basmati Rice	356	8.9	82.2	0	0	0		0	-		45		0056725138726	cup:180
 Dainty Pilaf	143	0.5	27.3	0					4		66		0056725334043
 Dainty Riz en conserve	171	4.3	38.6	0.4	1.4		0	643	4	330 621 631			0056725335095
 Dainty Foods Jasmine Rice	356	6.7	80	0	0		0	0	-				0056725250206
-Dainty Long & Wild Rice	378	8.9	82.2	1.1	0.5	2.2	0.2	4	1		45		0056725140507
+Dainty Long & Wild Rice	378	8.9	82.2	1.1	0.5	2.2	0.2	4	1		45		0056725140507	cup:180
 Dainty Long Grain & Wild Rice	283	6.7	61.7	0.8	0	1.7	0	0	1		60		0056725250091
 Dainty Pilaf Rice Prepared	171	3.3	38.6	1	1.4	1.4	0.3	557	4	621	70		0056725335040
 Dainty Whole Grain Rice Brown	378	6.7	77.8	2.2	0	5	0.4	0	1				0056725250145
@@ -12,7 +12,7 @@ Dainty Time-Wise Parboiled Rice, Whole Grain Brown	378	6.7	77.8	2.2	0		0.4	0				
 Dainty Riz brun naturel	378	6.7	77.8	2.2	0	4.4	0		-				0062356506544
 Dainty Foods Organic Basmati Rice	356	8.9	82.2	0	0		0	0	-		45		0056725262032
 Dainty Foods Organic Jasmine Rice	356	6.7	80	0	0		0	0	-				0056725262018
-Dainty Beef Rice	121	3	27.3	0.8	0	1.5	0.2	0	-		66		0056725334029
+Dainty Beef Rice	121	3	27.3	0.8	0	1.5	0.2	0	-		66		0056725334029	cup:132
 DAiNTY Kimora Riz Calrose	356	6.7	80	0	0	2.2	0	0	-				0056725250176
 Dainty Foods Brown Basmati Rice	378	6.7	75.6	3.3	0		0.7	0	-				0056725260052
 Dainty Foods Kimora Medium Grain Rice	356	6.7	80	0	0	2.2	0	0	-				0056725250220
@@ -20,22 +20,22 @@ Dainty Foods Organic Brown Long Grain & Wild Rice	356	8.9	75.6	3.3	0		0.7	0	-			
 Dainty Foods Royal Long Grain Rice	160	3	36	0	0		0	0	-				0056725139075
 Dainty Foods Conditioned Long Grain Rice	378	6.7	82.2	1.1	0	2.2	0	0	-				0056725260090
 DAiNTY CHICKEN Flavour Cooked Rice & Seasoning	90	2.2	20	0.5	2	1			-		70		0056725334036
-Dainty Pasta	92	4	16.4	1.8	2.4	2.4	0.2	308	-		250		0056725706512
+Dainty Pasta	92	4	16.4	1.8	2.4	2.4	0.2	308	-		250		0056725706512	pouch:250
 Dainty Basmati Extra Long Aromatic Rice	356	8.9	82.2	0	0	0	0	0	-				0056725250152
 Dainty Foods Calrose Sushi Rice	356	6.7	80	0	0		0	0	-				0056725260144
 Dainty Foods Island Parboiled Rice	378	6.7	82.2	1.1	0	2.2	0	0	-				0056725515053
 Dainty Foods Paella Spanish Rice	356	6.7	80	0	0		0	0	-				0056725260182
-Dainty Long Grain Rice	356	6.7	80	0	0	2.2	0	0	-		45		0056725250237
-Tired Daines Myzithra Hard Unripened Cheese	467	23.3	10	36.7	0	0	26.7	1133	-		30		0055498032422
+Dainty Long Grain Rice	356	6.7	80	0	0	2.2	0	0	-		45		0056725250237	cup:180
+Tired Daines Myzithra Hard Unripened Cheese	467	23.3	10	36.7	0	0	26.7	1133	-		30		0055498032422	cm cube:10
 Dainty Time Wise Alfredo Penne	104	3.2	14.8	4	1.6	1.6	2.4	292	-		250		0056725706505
 Dainty Rice Chinese Style	121	3	27.3	0.8	0	1.5	0.2	0	-		66		0056725334012
 Dainty Time O Wise Mac And Cheese	116	4	9.6	6.8	0.8	0.4	3.6	528	-		250		0056725706529
 Dainty Foods Pudding - Medium Grain Rice	18	0.3	4	0	0		0	0	-				0056725262162
 Dainty Foods Risotto Rice	356	6.7	80	0	0	2.2	0	0	-				0056725260151
-Dainty All Purpose Gluten Free Blend	343	2.9	82.9	0	0	2.9	0	14	-		35		0056725252002
-Dainty Fudgy Brownie Mix	379	3.4	89.7	1.7	65.5	6.9	1	0	-		29		0056725252026
-Dainty Gluten Free Chocolate Cake Mix	355	3.2	87.1	1	51.6	3.2	0.6	435	-		31		0056725252040
-Dainty Kimora Sushi Rice	356	6.7	80	0	0	2.2	0	0	-		45		0005679250220
+Dainty All Purpose Gluten Free Blend	343	2.9	82.9	0	0	2.9	0	14	-		35		0056725252002	cup:140
+Dainty Fudgy Brownie Mix	379	3.4	89.7	1.7	65.5	6.9	1	0	-		29		0056725252026	of package:460.3
+Dainty Gluten Free Chocolate Cake Mix	355	3.2	87.1	1	51.6	3.2	0.6	435	-		31		0056725252040	of package:373.5
+Dainty Kimora Sushi Rice	356	6.7	80	0	0	2.2	0	0	-		45		0005679250220	cup:180
 Dainty Mexican Style	171	4.3	38.6	0.4	0	1.4	0	0	-		70		0056725334098
-Maynila's Choice Brand Daing Bangus Marinated Milkfish	144	21.6	3.2	4.8	0	0	4	176	-		125		0806840002651
+Maynila's Choice Brand Daing Bangus Marinated Milkfish	144	21.6	3.2	4.8	0	0	4	176	-		125		0806840002651	piece:500
 Riz dainty curry	182	4.5	40.9	0	1.5		0	667	-				0056725335064

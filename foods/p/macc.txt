@@ -1,10 +1,10 @@
 International Delight Macchiato Au Caramel	233	0	40	10	40	0	6.7		4	340 407 435 471 481	15		0056800760873
 Chobani Coffee Creamer Caramel Macchiato	233	0	33.3	10	33.3		6.7	33	4		15	1	0818290015488
 Starbucks Caramel Macchiato Inspired Flavor Almondmilk & Oatmilk Creamer	200	0	33.3	6.7	33.3		6.7	133	4	412 418 500	15	1	0050000993345
-Sunrise Coffee Caramel Macchiato	444	5.6	83.3	8.3	61.1	5.6	5.6	583	-		18		0667888652549
+Sunrise Coffee Caramel Macchiato	444	5.6	83.3	8.3	61.1	5.6	5.6	583	-		18		0667888652549	cup:18
 Alpro Iced Coffee Macchiato Flavour	61	3	8.2	1.7	6.2	0.5	0.3	56	4	418			5411188116882
 Starbucks Caramel Macchiato Flavour	60	2.9	9	1.3	8.7		0.8	35	4	407 418 501	220	1	5760466920490
-Great Value Caramel Macchiato Non-Dairy Coffee Creamer	500	0	66.7	16.7	66.7	0	0	0	4	322 340 471	12		0078742333748
+Great Value Caramel Macchiato Non-Dairy Coffee Creamer	500	0	66.7	16.7	66.7	0	0	0	4	322 340 471	12		0078742333748	tsp:3
 Starbucks Caramel Macchiato Inspired Flavor Zero Creamer	133	3.3	6.7	10	3.3	0.4	6.7	133	4	418 955	15		0050000774692
 Barilla Maccheroni N°44	359	13	71	2	3.5	3	0.5	4	1		80		8076808050440
 Aldi Latte Macchiato	567	7.7	50	37	49	1.1	23	92	4	322	18		4061458021869
@@ -12,20 +12,20 @@ International Delight Caramel Macchiato	233	0	33.3	10	33.3	0	3.3	67	4	340 407 47
 Lidl Milbona Latte Macchiato	79	2.8	7.7	4.1	7.7	0.2	2.6	59	4	407	250	1	20036935
 Trader Joe's Caramel macchiato creamer	200	0	26.7	10	26.7	0	6.7	33	4		15	1	00848299
 Caramel Macchiato	543	11.4	48.6	37.1	31.4	5.7	11.4	329	4	322 414 500			0085239156346
-Oikos PRO Caramel Macchiato Drinkable Greek Yogurt	57	8	4.3	0.7	2.7	0	0.5	53	-		300	1	0056800511246
+Oikos PRO Caramel Macchiato Drinkable Greek Yogurt	57	8	4.3	0.7	2.7	0	0.5	53	-		300	1	0056800511246	bouteille:300
 International Delight Caramel Macchiato iced coffee	51	1.1	8.8	1.1	8	0	0.7	31	-		375	1	0036632075048
 Nestlé Coffee mate Macchiato au Caramel	35	0.2	5	1.5	5		0.2	5	-				0055000506830
 Nova Pharma Protéine Café Macchiato	379	72.4	13.8	6.9	0	3.4	5.2	966	-		29		0628288630025
 Starbucks Caramel Macchiato creamer	267	2.7	40	10	40		3.3		-		15	1	0055000201117
-International Delight Caramel Macchiato Cold Foam	267	0	40	10	40	0	6.7	67	-		15		0036632079954
-Amino Snacks Amino Balls (Caramel Macchiato)	475	20	40	30	12.5	12.5	12.5	75	-		40		0628451208044
+International Delight Caramel Macchiato Cold Foam	267	0	40	10	40	0	6.7	67	-		15		0036632079954	tbsp:7.5
+Amino Snacks Amino Balls (Caramel Macchiato)	475	20	40	30	12.5	12.5	12.5	75	-		40		0628451208044	piece:20
 Iced Caramel Macchiato	48	1.3	8.8	0.9	8	0	0.7		-				6973114450020
 Starbucks Caramel Macchiato Flavour Chilled Coffee	60	2.9	9	1.3	8.7		0.8	36	4	407 418	330		5711953117879
 Premier Protein Caramel Macchiato	47	8.8	0.9	0.9	0.3	0.3	0.3	82	1		340		0643843802983
 Barissimo Caramel Macchiato Coffee Creamer	233	0	33.3	10	33.3		0	100	4	340 407 435 466 472e 481	15	1	4099100238471
 Barissimo Latte Macchiato	57	3.1	8	1.3	8		0.8	60	-		250	1	4061461242084
 Califia Farms Caramel Macchiato Almond Creamer	100	0	13.3	3.3	13.3	0	0	100	4	322 410 418	15	1	0813636020454
-Regional Pasta Organic Maccheroni Pasta	357	12.5	73.2	1.8	1.8	3.6	0	54	1		56		0659920005321
+Regional Pasta Organic Maccheroni Pasta	357	12.5	73.2	1.8	1.8	3.6	0	54	1		56		0659920005321	cup:74.7
 Spar Nature Pur Bio Latte Macchiato aus biologisher Landwirscharfr	76	2.9	7.2	3.9	6.8	0.2	0.2	87	-		250	1	9100000028187
 Millbona Light Macchiato Chilled Coffee Drink	34	3.1	4.2	0.5	4.1	0.2	0.3	59	4	407 955	100	1	4056489815563
 Nescafe Dolce Gusto Cortado Espresso Macchiato Decaffeinato	413	21.8	34.9	16.7	23.9	15.2	10.1	292	-				7613033494765
@@ -40,18 +40,18 @@ Quaker Caramel Macchiato Instant Oatmeal	400	11.4	71.4	7.1	17.1	8.6	1.4	271	4		3
 Starbucks Oat based vanilla macchiato	60	0.7	9.4	1.6	4.5		0.2	40	4	341 410 418 524			5711953118463
 International Delight CARAMEL MACCHIATO zero iced coffee	25	1.1	2.8	0.8	2	0	0.6	35	4	407 418 950 955	355	1	0041271021011
 Barilla Maccheroni al pomodoro e basilico	136	9	9	9	9	9	0.3	3600	-		300		8076809574129
-Danone Caramel Macchiato	233	0	40	10	40	0	6.7	0	4	340 407 435 471 481	15	1	0041271027709
-Halo Top Caramel Macchiato Light Ice Cream	118	7.1	23.5	2.9	9.4	3.5	1.2	165	4	410 412 422 960 968	64		0858089003357
+Danone Caramel Macchiato	233	0	40	10	40	0	6.7	0	4	340 407 435 471 481	15	1	0041271027709	tbsp:15
+Halo Top Caramel Macchiato Light Ice Cream	118	7.1	23.5	2.9	9.4	3.5	1.2	165	4	410 412 422 960 968	64		0858089003357	cup:128
 Lucerne Caramel Macchiato Creamer	200	0	26.7	10	26.7	0	6.7	0	4		15	1	0021130376858
 Starbucks Caramel Macchiato	54	2	9	1.1	8.2	0	0.7	28	4		355	1	0048500201299
-Dean Gourmet coffee creamer caramel macchiato	233	0	40	13.3	40	0	6.7	0	4	340 407 435 471 481	15	1	0041271009224
-Kitkat Nestle, kit kat, chocolate, maccha, maccha	584	0	62	35.4	53.1	0	4.4	217	4	322	11		4902201168212
+Dean Gourmet coffee creamer caramel macchiato	233	0	40	13.3	40	0	6.7	0	4	340 407 435 471 481	15	1	0041271009224	tbsp:15
+Kitkat Nestle, kit kat, chocolate, maccha, maccha	584	0	62	35.4	53.1	0	4.4	217	4	322	11		4902201168212	piece:11.3
 TruBar Whole Lotta Macchiato	422	24	44	16	14	20	6	180	4	322	50		0859146006663
-Maccormick Seasoned Meat Tenderizer	0	0	0	0				30000	4	160b	1		0052100060408
+Maccormick Seasoned Meat Tenderizer	0	0	0	0				30000	4	160b	1		0052100060408	tsp:4
 Elmhurst Oat Creamer Caramel Macchiato	100	0	13.3	3.3	6.7				4	340	15	1	0018944000895
 One COFFEESHOP Caramel Macchiato	367	33.3	41.7	13.3	1.7	10	8.3	367	4	322 422 965	60		0788434102797
 Owyn Double Shot 20g Protein Zero Sugar Caramel Macchiato	52	6.1	0.9	2.4	0	0.9	0.3	82	4	322 412 418	330	1	0850043711803
-Delicadore latte macchiato	556	5.6	52.8	36.1	41.7	0	19.4	97	4	322 476	36		5900238588613
+Delicadore latte macchiato	556	5.6	52.8	36.1	41.7	0	19.4	97	4	322 476	36		5900238588613	bar:18
 Clif Bar Coffee Collection Caramel Macchiato	368	13.2	66.2	6.6	29.4		1.5	324	-				0722252139870
 Coop Caffè Macchiato	270	4.1	36.6	12	22.5	1.4	5.6		-				7627535212536
 Habits Probiotic Macchiato	364	72.1	8.9	5.4	1.7	3.3	0.9	656	-		30		7501468151660
@@ -64,32 +64,32 @@ Barissimo Latte Macchiato Double Zero	57	3.6	4	2.9	4		2.2	71	-		250	1	4069365669
 Molvest Protein Max “Latte-Macchiato”	69	12.5	3.5	0.6					-		240		4601751028938
 Cantata Caramel Macchiato	44	1.1	8.4	0.7	8			65	-		275		8801056051921
 Emmi Caffè Latte macchiato	79	2.7	7.9	4	7.4	0	2.4		-		230		12091122
-Gevalia Caramel Macchiato	367	13.3	53.3	10	46.7	0		283	-		30		0043000093573
-Great Value Caramel Macchiato	471	5.9	64.7	17.6	47.1	0	17.6	1294	-		17		0194346205943
+Gevalia Caramel Macchiato	367	13.3	53.3	10	46.7	0		283	-		30		0043000093573	k-cup pod:30
+Great Value Caramel Macchiato	471	5.9	64.7	17.6	47.1	0	17.6	1294	-		17		0194346205943	k-cup pod:17
 Green Chef Caramel Macchiato Protein Shake	54	5.1	3.7	2	1.1	2		68	-		355	1	0850067422617
 Herbalife High protein iced coffee latte macchiato	364	68	14	4.6	3.2	2.3	2.3		-		22		00000122
 Oats over night caramel macchiato	365	23.8	57.1	6.3	12.7	7.9	1.6	317	-				0810090750125
 Nescafe dolce gusto light skinny latte macchiato	1	0.2	0.3	0	0		0	0	-				0617215916042
-Cowbelle Espresso Macchiato	56	3	8.2	1.2	8.2	0.3	0.8	180	4	407	250	1	4088600136295
+Cowbelle Espresso Macchiato	56	3	8.2	1.2	8.2	0.3	0.8	180	4	407	250	1	4088600136295	glass:250
 Dolce gusto Latte macchiato	40	2	3.5	2	3.5	0.1	1.2	21			220	1	7613037505641
 Immergut Latte macchiato	35	2.2	4.4	1	4.4	0	0.7	48	4	339 418 452 950 954		1	4100910005433
 My Coffee Latte Caramel Macchiato	83	2.9	8.4	4.1	8.4	3.1	2.6	72	4	407			4000980291913
-Continental Macc & Cheese Pasta & Sauce	373	9.2	75	3	3.8	2.5	1.2	1000	4	451 452 508 621 635	40		9300830098637
+Continental Macc & Cheese Pasta & Sauce	373	9.2	75	3	3.8	2.5	1.2	1000	4	451 452 508 621 635	40		9300830098637	serve:40
 My Coffee Latte Macchiato Vanilla	77	2.9	7.2	4	7.2	2.9	2.7	72	4	407			4000980274015
-All Max ISO Flex Caramel Macchiato Protein Powder	400	90	3.3	0				333	-		30		0665553216188
+All Max ISO Flex Caramel Macchiato Protein Powder	400	90	3.3	0				333	-		30		0665553216188	scoop:30
 Mokate Latte Macchiato	422	7.3	77	9.1	55	0	7.9	144	-				5900649078000
-Starbucks Oat Caramel Macchiato, Chilled Coffee	42	0.5	7.3	1.1	4.6		0.1	31	-		220	1	5711953193996
+Starbucks Oat Caramel Macchiato, Chilled Coffee	42	0.5	7.3	1.1	4.6		0.1	31	-		220	1	5711953193996	coffee:220
 Bellarom Latte macchiato	42	2	6.6	0.8	4.4	0.1	0.7		-		220		4056489618775
 Tesco Latte Macchiato	28	1.1	4.1	0.8	3.1	0.3	0.7	40	-				5059697265372
 Panache Caramel Macchiato Ice Cream	144	1.1	20.2	6.4	14.4	0	3.7	59	-		188	1	0623682127096
 Italpasta Maccharoni	171	6.9	36	0.6	1.7		0		-				0068062030076
-Vita Sana Artigianale Maccheroni	362	10.6	74.1	1.8	0	2.4	1.2	0	-		85		0779921600148
+Vita Sana Artigianale Maccheroni	362	10.6	74.1	1.8	0	2.4	1.2	0	-		85		0779921600148	mg:85
 Donata Maccheroni No 254	341	11.8	72.9	1.8	3.5	2.4	0.4		-		85		0628235280396
-Oikos Caramel Macchiato Protein Yogurt	57	8	4.3	0.7	2.7	0	0.5	53	-		300	1	0053540511246
-PEScience Caramel Macchiato	357	71.4	10.7	3.6	7.1	0	1.8		-		28		0040232617874
-Shop Sante IsoGen Caramel Macciato	382	76.5	14.7	2.9	0	0	0.9	206	-		34		0200097069021
-Shop Sante Isolate Caramel Macchiato	416	74	11	6.8		4.1		164	-		36		0200008021919
-Shop Santé Caramel Macchiato	422	75	11.1	6.9		4.2		167	-		36		0200008023852
+Oikos Caramel Macchiato Protein Yogurt	57	8	4.3	0.7	2.7	0	0.5	53	-		300	1	0053540511246	bottle:300
+PEScience Caramel Macchiato	357	71.4	10.7	3.6	7.1	0	1.8		-		28		0040232617874	scoop:28
+Shop Sante IsoGen Caramel Macciato	382	76.5	14.7	2.9	0	0	0.9	206	-		34		0200097069021	scoop:34
+Shop Sante Isolate Caramel Macchiato	416	74	11	6.8		4.1		164	-		36		0200008021919	scoop:36.5
+Shop Santé Caramel Macchiato	422	75	11.1	6.9		4.2		167	-		36		0200008023852	scoop:36
 Starbucks Caramel Macchiato Bottle 250ml	61	2.9	9.3	1.3	8.9		0.8	39	-		1	1	4100290056421
 Starbucks Caramel macchito	61	2.9	9.2	1.4	8.7		0.9	35	-		220		9760400920490
 Starbucks Latte Macchiato	37	1.7	3.7	1.7	3.1	0.1	1.1	20	-		225	1	7613036989282

@@ -1,6 +1,6 @@
 Lu Prince Goût Chocolat au Blé Complet	467	6.3	69	17	32	4	5.6	196	4	322 500 503	20		7622210449283
 Lu Prince - Goût Lait - Choco Au Blé Compet	477	6	70	19	34	3.2	6.1	208	4	322 500 503	20		7622210450029
-LU Prince Biscuits au cacao maigre et fourrés parfum chocolat	465	7.1	67	18	34	5.1	5.7	216	4	322 500 503	20		7622210450098
+LU Prince Biscuits au cacao maigre et fourrés parfum chocolat	465	7.1	67	18	34	5.1	5.7	216	4	322 500 503	20		7622210450098	cookie:20
 Lu Prince petit dej	450	7.1	70	17	28	3.7	8.1	220	4	322 472e 500 503 504	12		3017760306492
 Kellogg's 098381 Pringles Paprika	522	6.7	54	30	3.2	4.4	2.8	511	4	160b 160c 330 471 621 627	30		5053990161669
 Pringles hot cheese	521	6.6	54	30	3.4	4.1	2.9	236	4	160b 160c 270 327 471 508 621 635	48		5053990175888
@@ -9,15 +9,15 @@ Pringles Texas BBQ Sauce	523	6.3	55	30	3.9	4.1	2.9	433	4	160b 160c 262 296 330 4
 Pringles Sour Cream & Onion	519	6.3	54	30	2	4	2.9	433	4	160b 296 330 471 621 627 631	24		5053990167845
 Pringles Original Potato Crisps	536	3.5	57	32	1	4	9	536	4	471	28		0038000138416
 Prince Biscuit riche en céréales avec fourrage saveur chocolat	462	6.5	69	17	31	4.4	5.1	256	4	322 500 503	20		7622210449313
-Pringles Sour Cream & Onion Potato Chips	517	6.3	56	29	2.1	3.5	2.9	472	4	160b 270 296 330 471 621 627 631	100		5053990101597
+Pringles Sour Cream & Onion Potato Chips	517	6.3	56	29	2.1	3.5	2.9	472	4	160b 270 296 330 471 621 627 631	100		5053990101597	package:100
 Pringles Original Light	529	3.5	60	31.7	3.5	3.5	8.8	564	4	270 296 330 471 621 627 631	28		0038000138430
-Pringles Sour Cream & Onion Flavour	520	4	58	32	2	2	9	580	4	270 296 330 471 621 627 631	50		0064100124004
-Pringles Original potato chips 148g pack	540	4	56	32	2	2	9	540	4	160b 471	50		0064100111332
+Pringles Sour Cream & Onion Flavour	520	4	58	32	2	2	9	580	4	270 296 330 471 621 627 631	50		0064100124004	chip:2
+Pringles Original potato chips 148g pack	540	4	56	32	2	2	9	540	4	160b 471	50		0064100111332	chip:1.9
 Pringles Sour Cream and Onion	519	6.2	54	30	2.1	4.2	2.9	244	4	160b 262 270 296 330 471 621 627 631	2		5053990179039
-Pringles Potato Chips	537	4.5	52.2	34.3	1.5	3	9	552	4	330 471	67		0064100852617
-Pringles BBQ Flavour	520	4	60	30	4	2	4	500	-		50		0064100158955
+Pringles Potato Chips	537	4.5	52.2	34.3	1.5	3	9	552	4	330 471	67		0064100852617	package:67
+Pringles BBQ Flavour	520	4	60	30	4	2	4	500	-		50		0064100158955	chip:2.1
 Pringles Classic Papryka	522	6.7	54	30	2.7	4.5	2.9	440	4	160b 160c 330 471 621 627 631	30		5053990162703
-Pringles Cheddar & Sour Cream	529	3.5	60	31.7	3.5	3.5	8.8	600	4	270 296 330 621 627 631	28		0038000138973
+Pringles Cheddar & Sour Cream	529	3.5	60	31.7	3.5	3.5	8.8	600	4	270 296 330 621 627 631	28		0038000138973	crisp:2
 Pringles Sour Cream	511	6.1	54	29	4.9	4.9	2.7	433	4	160b 296 330 471 621 627 631	2		5053990127740
 Pringles Smokey Bacon Flavour	519	6.9	54	29	2.5	3.7	2.9	600	4	160b 160c 330 471 621 627 631	175		5053990162765
 Lu Prince, biscuits fourrés parfum chocolat	466	6.3	69	17	32	3.9	5.6	204	4	322 500 503	40		7622210449276
@@ -26,45 +26,45 @@ Lu Prince Goût Vanille	470	5.1	73	17	35	2.3	5.3	220	4	322 450 500 503	20		76222
 Pringles Hot	521	6.6	54	30	2.4	4.3	2.9	440	4	160b 262 270 327 330 621 627 631	25		5053990101542
 Pringles Paprika	522	6.7	54	30	3.2	4.4	2.8	511	4	160b 471	100		5053990167692
 Pringles BBQ	529	4.4	57.4	30.9	4.4		8.8	485	4	160c 296 330 471 621 627 631			0064100119352
-Pringles	536	4	58	32	2	2	9	580	4	270 296 330 621 627 631	50		0064100111356
-Pringles Hot Ones Barbacoa	520	4	60	32	4	2	9	840			50		0064100150546
-Pringles Street Taco	520	4	58	32	2	2		840	4	330 471 621 627 631	50		0064100150607
-Pringles Masala Flavour	520	4	60	30	2	2	9	820	4	160c 296 330 414 471 621 627 631	50		0064100159396
+Pringles	536	4	58	32	2	2	9	580	4	270 296 330 621 627 631	50		0064100111356	chip:2
+Pringles Hot Ones Barbacoa	520	4	60	32	4	2	9	840			50		0064100150546	croustille:2
+Pringles Street Taco	520	4	58	32	2	2		840	4	330 471 621 627 631	50		0064100150607	chip:2
+Pringles Masala Flavour	520	4	60	30	2	2	9	820	4	160c 296 330 414 471 621 627 631	50		0064100159396	chip:2
 Lu Prince - Biscuits fourrés goût chocolat	467	6.3	69	17	32	4	5.6	196	4	322 500 503	20		7622210449931
 Pringles Kickin' Sour Cream Flavour	520	6.4	54	30	2.2	4.1	2.9	240	4	160b 270 330 471 621 627 631	30		5053990175826
 Pringles - Blazin Fried chicken	523	6.3	55	30	3	4.1	2.9	256	4	160b 160c 262 296 330 471 508 621 635	2		5053990182909
 Pringles Hot & Spicy	521	6.6	54	30	2.4	4.3	2.9	440	4	160b 160c 262 270 327 330 471 621 627 631	30		5053990155941
-Pringles Pizza Flavored	536	3.6	57.1	32.1	3.6	3.6	7.1	653	4	129 270 296 330 621	28		0038000169113
+Pringles Pizza Flavored	536	3.6	57.1	32.1	3.6	3.6	7.1	653	4	129 270 296 330 621	28		0038000169113	crisp:1.9
 Pringles Texas BBQ	517	6.3	56.7	29	4	3.7	3	433	4	160b 160c 262 296 330 471 621	30		5053990164158
 Pringles Flame Grilled Steak Flavour Crisps	519	6.2	54	30	2	4.2	2.9	248	4	471	30		5053990182947
-Lu Prince pocket Chocolade smaak met volkoren tarwe	467	6.3	69	17	32	4.2	5.6	196	4	322 450 500 503	20		5410041423600
+Lu Prince pocket Chocolade smaak met volkoren tarwe	467	6.3	69	17	32	4.2	5.6	196	4	322 450 500 503	20		5410041423600	biscuit:20
 Pringles Cheesy Cheese	520	6.4	55	29	1.4	4.1	3	560	4	270 296 471 621 627 631	30		5053990106981
 Lu Prince	467	6.3	69	17	32	4	5.6	196	-				8622280049283
-Hot Honey Pringles	536	3.6	60.7	32.1	7.1	3.6	8.9	375	4		28		0038000276453
+Hot Honey Pringles	536	3.6	60.7	32.1	7.1	3.6	8.9	375	4		28		0038000276453	cri:2
 Pringles Snack Cups BBQ	524	0	57.1	33.3	4.8	4.8	7.1	667	4	296 330 471 621 627 631	21		03873407
-Prince Polo XXX Kokos	526	5	63	28	37	1.6	15	94	4	500	45		7622202314841
+Prince Polo XXX Kokos	526	5	63	28	37	1.6	15	94	4	500	45		7622202314841	bar:45
 Pringles Snack Cups	524	4.8	57.1	33.3	4.8		9.5	476	4	100 102 110 129 132 133 150a 160c 262 270 296 322 330 331 471 500 621 627 631			0038000182631
 Pringles salt & vinigar	514	5.7	56	29	2.5	3.3	6.3	760	-				5053990174034
-Pringles Salt & Vinegar	518	6	55	30	2	3.2	2.8	708	4	296 330 471	40		5053990107353
+Pringles Salt & Vinegar	518	6	55	30	2	3.2	2.8	708	4	296 330 471	40		5053990107353	small tub:40
 Pringles HOT Mexican Chilli & Lime Flavour	523	6.2	55	30	3	3.9	2.9	240	4	160b 262 270 330 471	30		5053990176168
 Princes Jack Mackerel Fillets	173	24.2	0	13.3	0	0	2.8	520	3		85		5000232041241
 Pringles Original 19g	526	5.3	57.9	31.6	0	0	7.9	553	4	471			06400118
-Pringles Buffalo Ranch	520	4	56	30	2	2	9	980	4	262 270 330 400 471 621 627 631	50		0064100118270
-Honey Mustard Pringles	540	4	60	32	4	2	9	500	-		50		0064100137752
-Princes Tomato Mackerel Fillets	91	12.9	3.5	2.9	2.7	0.8	1.1	346	-		125		5000232040503
+Pringles Buffalo Ranch	520	4	56	30	2	2	9	980	4	262 270 330 400 471 621 627 631	50		0064100118270	chip:2
+Honey Mustard Pringles	540	4	60	32	4	2	9	500	-		50		0064100137752	chip:2
+Princes Tomato Mackerel Fillets	91	12.9	3.5	2.9	2.7	0.8	1.1	346	-		125		5000232040503	tin:125
 Nemfood Rouleaux de printemps	140	3	28	2	4	2	0	350	-				0853513000889
-Pringles Chips	540	4	58	32	2	2	5	540	-		50		0064100158993
+Pringles Chips	540	4	58	32	2	2	5	540	-		50		0064100158993	chip:1.9
 Pringles Mingles Dill Pickle & Ranch	520	6	56	32	6	2	6	900	-		50		0064100149915
 Pâturages Printendre Ail & Fines Herbes	241	5.8	3.3	22.5	2.6	1	14.9	464	4		17		3250390253105
 Flora Food Global Principal B.V Margarina con sal	531	0.5	0.5	59	0.5	0	22	360	4	322 471			8719200265837
 Erdbeer-Maracuja Viande séchée aux herbes printanières	479	24	46	21	20	5	3	173			9		12516797
 Pringles Cream Cheese & Herbs Flavour	529	5.3	52.9	31.7	5.3	5.3	5.3	240	4	160b 270 296 330 471	2		5053990182862
 Princes Food	217	19.7	0.1	21.3	0.1	0	3.8	260	3		90		5000232192202
-Princes Tuna Chunks in Spring Water	99	23.5	0.1	0.5	0	0.1	0.1	334	1		102		5000232005915
+Princes Tuna Chunks in Spring Water	99	23.5	0.1	0.5	0	0.1	0.1	334	1		102		5000232005915	can:102
 Prince of Peace Original Ginger Chews	375	0	100	0	75	0.6	0	0	3		4		0039278040135
-Pringles Original Lightly Salted	536	3.6	57.1	32.1	0	3.6	8.9	250	4	471	28		0038000138812
+Pringles Original Lightly Salted	536	3.6	57.1	32.1	0	3.6	8.9	250	4	471	28		0038000138812	crisp:1.9
 Pringles Sour Cream & Onion Flavored Potato Crisps	524	2.4	57.1	33.3	2.4	2.4	9.5	571	4	270 296 330 471 621 627 631	21		03808403
-Pringles Dill Pickle	536	3.6	60.7	32.1	3.6	3.6	8.9	571	4	262 330 471 621	28		0038000304965
+Pringles Dill Pickle	536	3.6	60.7	32.1	3.6	3.6	8.9	571	4	262 330 471 621	28		0038000304965	chip:2
 Pringles Mystery flavour	523	6.3	55	30	3.9	4	3	240	4	160b 471	30		5053990190034
 Paturages Printiligne	46	7.5	3.5	0.3	3.5	0	0.1	40	1				3250390012474
 Pringles Prawn Cocktail flavour	513	6.2	55	29	2.8	3.4	2.9	560	4	160b 262 330 508 621	30		5053990158034
@@ -74,57 +74,57 @@ Lu Prince Choco'🍫Barre - Barre céréalière au chocolat🍫	430	5.2	70	15	31
 Flora Food Global Principal B.V Margarina flora 400 g	531	0.5	0.5	59	0.5	0	12	80	4	322 330 471			8719200234857
 Pringles Barbeque	523	6.3	55	30					4	160b 160c 471 635	6		5053990161935
 Nestlé Princessa Coconut	562	6.8	53.5	35.6	37	1.4	18.7	168	4	322 476 500 503	36		5900090017504
-Pringles Crema y Cebolla	544	4.8	60	32	1.6	3.6	8.8	404	4	270 296 330 471 621 627 631	25		0038000184949
+Pringles Crema y Cebolla	544	4.8	60	32	1.6	3.6	8.8	404	4	270 296 330 471 621 627 631	25		0038000184949	unidade:2.1
 Pringles Cheese Burger Flavour	524	6.5	55	30	3.6	4.1	2.9	232	4	160c 262 330 471 621 635	165		5053990188819
-Pringles Hot Ones	536	3.6	60.7	32.1	3.6	3.6	8.9	821	4	102 133 160c 262 296 330 471 621 627 631	28		0038000305009
+Pringles Hot Ones	536	3.6	60.7	32.1	3.6	3.6	8.9	821	4	102 133 160c 262 296 330 471 621 627 631	28		0038000305009	crisp:2
 Pringles Sweet Chilli Flavour	523	6.3	55	30	4.4	3.8	2.9	1	4	160b 160c 262 270 330 471 621 635	100		5053990176007
-Prince of Peace Lemon Ginger Chews	375	0	100	0	75	0	0	0	4		4		0039278040265
+Prince of Peace Lemon Ginger Chews	375	0	100	0	75	0	0	0	4		4		0039278040265	candy:4
 Pringles Hot Ones Barbacoa Chips	536	3.6	60.7	32.1	3.6	3.6	8.9	857	4	129 133 262 330 471 627 631	28		0038000293108
-Pringles Potato Crisps	524	4.8	57.1	33.3	4.8	4.8	9.5	643	4	102 110 270 330 471 621 627 631	21		03808500
-Smoky Bacon Pringles	536	3.6	60.7	32.1	3.6	3.6	8.9	786	-		28		0038000312687
+Pringles Potato Crisps	524	4.8	57.1	33.3	4.8	4.8	9.5	643	4	102 110 270 330 471 621 627 631	21		03808500	tub:21
+Smoky Bacon Pringles	536	3.6	60.7	32.1	3.6	3.6	8.9	786	-		28		0038000312687	crisp:2
 Pringles 6 Minis Sour Cream & Onion	530	5	55	31.5	2	5	2.5	255	-		20		5053990193257
 Sprint mix Mélange printanier	190	3	11	13	11	2	1	240	-		68		0888048000523
 Princes Corned Beef	222	25	0	13.5	0	0	6.5	560	3	250			5000232828279
 Princes Mackerel fillets in tomato sauce	181	13.6	2.3	13	2.3	0.4	2.5	300	3		125		5000232213013
-Pringles Pizza	520	4	56	32	4	2	9	640	4	129 160c 270 296 330 471 621	50		0064100111431
+Pringles Pizza	520	4	56	32	4	2	9	640	4	129 160c 270 296 330 471 621	50		0064100111431	chip:2
 Pringles Sour Cream & Herbs	527	4.5	56	31	3.9	2.9	3	600	4	270 296 330 471 621 631	30		5053990159253
 Pringles Scorchin' BBQ Flavor	520	4	58	30	4	2	9	580	4	102 110 129 160c 270 296 330 471 621 627 631	50		0064100145825
-Pringles Scorching Hot Cheddar	520	4	58	30	4	2	9	660	4	100 102 110 129 160c 270 330 414 621 627 631	50		0064100145849
+Pringles Scorching Hot Cheddar	520	4	58	30	4	2	9	660	4	100 102 110 129 160c 270 330 414 621 627 631	50		0064100145849	chip:2
 Principes Original Pringles original reduced fat	500	4	63	25	0		7	200	-				0064100111516
 Pringles au Ketchup	520	4	56	30	4	2	9	780	4	330	50		0064100118690
-Pringles All Dressed	520	4	60	30	4	2	4	800	4	160c 260 262 296 330 471 621 627 631	50		0064100159013
-Pringles Chili Et Lime	520	4	58	32	2	2	9	1000	4	129 160c 330 471 621 627 631	50		0064100150584
-Pringles Mingles BBQ & Pizza	536	7.1	57.1	32.1	7.1	3.6	5.4	929	4	129 150c 270 296 330 621 627 631	28		0038000281556
+Pringles All Dressed	520	4	60	30	4	2	4	800	4	160c 260 262 296 330 471 621 627 631	50		0064100159013	chip:2.1
+Pringles Chili Et Lime	520	4	58	32	2	2	9	1000	4	129 160c 330 471 621 627 631	50		0064100150584	chip:2
+Pringles Mingles BBQ & Pizza	536	7.1	57.1	32.1	7.1	3.6	5.4	929	4	129 150c 270 296 330 621 627 631	28		0038000281556	piece:0.8
 Heinz Disney Princess Pasta	80	2.5	13.5	1.5	4.5		0.5	285	4				0057000133061
-Pringles Cheddar Cheese	520	4	56	32	2	2	9	580	4	100 160c 270 330 621 627 631	50		0064100111394
+Pringles Cheddar Cheese	520	4	56	32	2	2	9	580	4	100 160c 270 330 621 627 631	50		0064100111394	chip:2
 Pringles Cheddar et crème sure	520	4	56	32	2	2	10	620	4	102 110 270 296 330 471 621 627 631			0064100141131
-Pringles Mexican Street Corn	520	4	60	32	2	2	9	760	4	102 330 414 471 621 627 631	50		0064100150621
-Pringles Desi Masala Tadka	520	4	62	28	2	4	12	840	4	150c 262 296 322 330 334 414 471 627 631	50		0064100150911
-Pringles All Dressed Flavor	520	4	60	30	4	2	9	800	4	160c 260 262 296 330 471 621 627 631	50		0064100147973
-Pringles Cheddar Cheese Flavour	520	4	56	32	2	2	9	580	-		50		0064100142749
+Pringles Mexican Street Corn	520	4	60	32	2	2	9	760	4	102 330 414 471 621 627 631	50		0064100150621	chip:2
+Pringles Desi Masala Tadka	520	4	62	28	2	4	12	840	4	150c 262 296 322 330 334 414 471 627 631	50		0064100150911	chip:1.5
+Pringles All Dressed Flavor	520	4	60	30	4	2	9	800	4	160c 260 262 296 330 471 621 627 631	50		0064100147973	chip:2
+Pringles Cheddar Cheese Flavour	520	4	56	32	2	2	9	580	-		50		0064100142749	chip:2
 Pringles Cornichon à l’aneth	500	3.6	57.1	32.1	3.6		8.9	375	-				0064100111561
 Pringles groovz	536	3.6	57.1	32.1	3.6		8.9	750	-				0064100131477
-Prino Pennine rigate	365	12.9	75.3	0.5	2.4	4.7		0	-		85		0055900055063
+Prino Pennine rigate	365	12.9	75.3	0.5	2.4	4.7		0	-		85		0055900055063	cup:113.3
 Ranch Pringles	520	4	56	32	2	2	9	620	-				0064100146204
 Pringles Everything Bagel	536	3.6	60.7	32.1	3.6	3.6	8.9	714	-		28		0038000293122
-Aux Saveurs Du Printemps Maple Taffy And Maple Butter Cone	360	0.4	88	0.4	76	0	0	12	-		25		0890079001103
-Pringles Original Lightly Salted Potato Chips	540	4	58	32		2	9	260	-		50		0064100111493
+Aux Saveurs Du Printemps Maple Taffy And Maple Butter Cone	360	0.4	88	0.4	76	0	0	12	-		25		0890079001103	cone:25
+Pringles Original Lightly Salted Potato Chips	540	4	58	32		2	9	260	-		50		0064100111493	chip:1.8
 Pringles Snack stacks	526	5.3	57.9	31.6	0	0	7.9	553	-				0064100114739
-Pringles Spicy Hot Pot	520	4	58	32	4	2	9	560	-		50		0064100159433
-Pringles Sweet Chili Sauce Chips	520	4	60	30	6	2	9	680	-		50		0064100150737
+Pringles Spicy Hot Pot	520	4	58	32	4	2	9	560	-		50		0064100159433	chip:2
+Pringles Sweet Chili Sauce Chips	520	4	60	30	6	2	9	680	-		50		0064100150737	chip:2
 Mélange printanier	14	1.1	1	0.5	0.6	1.8	0	23	-				0627735256689
 Pringles Sweet N Spicy Korean Fried Chicken	548	5	56	33					-		100		8886467128837
 Pringles clásico m5	548	4	56	32				712	-		25		6958652303496
 Morrisons Prince Juice From Concentrate	77	0.3	18.7	0	12.3				-		100	1	5010525320670
-Pringles Chili Cheese Fries Chips	520	4	60	30	2	2	9	840	-		50		0064100148246
+Pringles Chili Cheese Fries Chips	520	4	60	30	2	2	9	840	-		50		0064100148246	chip:2
 Pringles Mingles	520	6	54	32	6	2	6	1120	-		50		0064100149878
 Woolwich princeville Fromage brie de chèvre	300	20	3.3	23.3	0		15	533	-				0062482016191
-Princes Tuna Chunks in Sunflower Oil	180	23.5	0.1	9.5	0	0.1	1.6	354	3		102		5000232005298
+Princes Tuna Chunks in Sunflower Oil	180	23.5	0.1	9.5	0	0.1	1.6	354	3		102		5000232005298	can:102
 Pringles BBQ Flavour Savoury Snack / POTATO CRISPS	516	5.2	55.6	30.4	2.8	3.6	14	424	4	330 471 621 635	25		8886467103469
 Princes 'n Dry 100% Rapeseed Oil	825	0	0	91.7	0		7.3	0	4	900			5000232828774
 Demoizet Le Prince Blanc Saucisse blanche Emmental	292	12.3	1.1	24.7	0.8		10.8	564	4	301			3483000481135
 Pringles Potato Crisps - Jalapeño	536	3.6	57.1	32.1	3.6	3.6	7.1	653	4	160c 262 270 330 471 621 627 631	28		0038000138874
-Crown Prince Skinless & Boneless Sardines in Pure Olive Oil	212	26.2	0	12.5	0	0	2.5	288	3		80		0073230000331
+Crown Prince Skinless & Boneless Sardines in Pure Olive Oil	212	26.2	0	12.5	0	0	2.5	288	3		80		0073230000331	can:80
 Prince & Spring Sea Salt Popcorn	529	11.8	64.7	26.5	0	11.8	2.9	500	3		17		0814314023392
 Princes Skinless And Boneless Mackerel Fillets	131	8.8	4.8	8.5	3.1	0.4	3	464			100		5000232253309
 Pringles Cheesse	525	5	62.5	27.5	2.5	2.5	8.8	550	4	270 330 471 621 627 631	40		0038000846755
@@ -132,22 +132,22 @@ Pringles Scorchin BBQ	536	3.6	57.1	32.1	3.6	3.6	8.9	571	4	102 110 129 270 296 33
 Crown Prince Natural Smoked Oysters	231	16.9	6.2	15.4	0	0	3.1	185	3		65		0073230008511
 Pringles BBQ (small)	536	3.6	57.1	32.1	3.6	3.6	7.1	490	4	296 330 471 621 627 631	28		0038000183690
 Pringles Scorchin' Hot Cheddar imp	536	3.6	57.1	32.1			8.9	679	4	102 110 129 270 330 471 621 627 631	28		0038000245534
-Pringles Smoky mesquite BBQ	536	3.6	60.7	32.1	3.6	1.8	8.9	750	4	160c 296 330 621 627 631	28		0038000312762
+Pringles Smoky mesquite BBQ	536	3.6	60.7	32.1	3.6	1.8	8.9	750	4	160c 296 330 621 627 631	28		0038000312762	crisp:2
 Crown Prince Natural Skinless & Boneless Sardines in Pure Olive Oil	250	14.6	0	19.7	0	0	3.7	5015	3		80		0073230008337
 Pringles Grilled Beer Brat	536	3.6	60.7	32.1			8.9	607	4	150c 160c 471 621 627 631	28		0038000301810
 Prince Of Peace, Green Tea, 100% Organic	0	0	0	0	0			0	1		180		0039278132007
 Marinela Príncipe con relleno sabor a chocolate	479	5.3	68.2	20.6	36	3.2	7.9	187	-		84		7501030418887
 Pringles Bulk single serve packs	526	5.3	57.9	31.6	0	0	7.9	553					0038000149917
-Crown Prince Smoked Oysters in Olive Oil	224	16.5	7.1	15.3	0	0	2.9	188	-		85		0073230200939
+Crown Prince Smoked Oysters in Olive Oil	224	16.5	7.1	15.3	0	0	2.9	188	-		85		0073230200939	can:85
 Pringles Original snack stacks	100	1	11	6	0	0	1.5	105	-				0038000100697
 Pringles Harvest Blends Sweet Potato	529	3.5	60	31.7	7	3.5	8.8	564	4	150c 270 330 471 621	28		0038000280177
 Nestlé Princessa Dark	523	5.3	62	27	29	4.3	13	147	-				8445291953406
 Pringles Beer-battered Onion Ring	536	3.6	60.7	32.1	3.6	3.6	8.9	821	-		28		0038000332678
-Pringles Buffalo Wild Wings Potato Crisps	536	3.6	60.7	32.1	3.6	3.6	8.9	821	-		28		0038000329036
+Pringles Buffalo Wild Wings Potato Crisps	536	3.6	60.7	32.1	3.6	3.6	8.9	821	-		28		0038000329036	crisp:2
 Pringles Honeystyle Ranch Multigrain	536	3.6	57.1	32.1	3.6	3.6	8.9	750	-				0038000280191
-Pringles Sharp White Cheddar	536	3.6	60.7	32.1	3.6	3.6	8.9	929	-		28		0038000312748
+Pringles Sharp White Cheddar	536	3.6	60.7	32.1	3.6	3.6	8.9	929	-		28		0038000312748	chip:2
 Nestlé Princessa Krowka	538	4.5	61	30.2			16		-		40		8445291445291
-Loaded Hot Dog Pringles	536	3.6	60.7	32.1		3.6	8.9		-		28		0038000301636
+Loaded Hot Dog Pringles	536	3.6	60.7	32.1		3.6	8.9		-		28		0038000301636	crisp:2
 Disney Princess	348	0	82.6	0	39.1		0	152	-				0016000181465
 Pringles Moroccan Style Roasted Pepper & Hummus	523	6.3	59	30	3.2	4	2.9	480	4	160b 262 330 471 621	2		5053990120659
 Honey Glazed Ham Pringles	528	4.8	56	31	4.5		3	640	4	160b 160c 330 471 621 635			5053990153862
@@ -157,7 +157,7 @@ Pringles Kickin' Sour Cream	525	5.4	57	30	2.8	2.9	2.9	640	4	330 471 621 627 631	
 Pringles Bacon double cheese XL flavour	524	6.2	55	30	2.5	4.4	2.9	256	4	160b 160c 270 296 330 471 508 621 635	30		5053990194513
 Pringles Roast Chicken & Rosemary	525	5.9	56	30	2.8	3.8	2.7	276	4	160c 296 330 471 621 635			5053990170630
 Princes Jack Mackerel Fillets Spicy Tomato	104	12.9	6.4	3					-		100		5000232041210
-Princes Pineapple slices	52	0.4	12.2	0.1	10	1	0	20	-		34		5000232825230
+Princes Pineapple slices	52	0.4	12.2	0.1	10	1	0	20	-		34		5000232825230	slice:34
 Princes Tuna Chunks in Brine	99	23.5	0.1	0.5	0	0.1	0.1	360	3				5000232005274
 Princes Stewed steak	117	14.5	4.4	4.5	0.5	0.5	2.1	240	4				5000232001504
 Pringles Original Tub	536	3.6	57.1	32.1	0	3.6	8.9	214	4	471	28		5053990137787
@@ -166,54 +166,54 @@ Pringles Minis	528	5	55	30	2	4.8	2.5	650	-		40		5053990193035
 Princes Mackerel Fillets	220	6	0	28.9	0	0	3.7	4933	3				5000232417404
 Princes tuna & mayo paste	177	15	5.3	10.5	0.4	0.5	1.1	260	3		100		5000232816313
 Pringles Screamin' Dill Pickle	536	3.6	57.1	32.1	3.6	3.6	8.9	228	4	262 330 471 621	28		0038000139277
-Crown Prince Smoked oysters in cottonseed oil	200	16.5	9.4	10.6	0	1.2	4.7	329	3		85		0073230000515
+Crown Prince Smoked oysters in cottonseed oil	200	16.5	9.4	10.6	0	1.2	4.7	329	3		85		0073230000515	can:85
 Princes Skinless & Boneless Mackerel Fillets	198	10.3	7.6	14	5.4	0.3	2.9	276	3		125		5000232199706
 Pringles Bbq potato crisps	468	5.3	41	31.2	1	2.8	3.5	390	4	160c 296 330 471 621 627 631	28		0038000844973
 Princesa Abejuelas de Miel	357	5	80.3	1.5	26.5	2.4	0.2	572	4	102 150d 330			7772602000650
 Pringles Barbacoa	518	5	57	30	2.3	3.8	8.5	416	4	160c 296 330 471 621 627 631	25		0038000185069
 Pringles Chicken Royale Flavour	520	6.3	54	30	2.6	4.3	2.9	264	4	160b 160c 262 296 330 471 508 621 635	30		5053990194582
-Crown Prince Wild Caught Anchovy Paste	40	3	0	3.5	0	0	0.5	780	3		15		0073230008306
+Crown Prince Wild Caught Anchovy Paste	40	3	0	3.5	0	0	0.5	780	3		15		0073230008306	tbsp:15
 Island Princess Chocolate Covered Hawaiian Coffee Beans	469	3.5	56.4	28.2	42.3	3.5	17.6	0	4	1400 322 414	28		0024048005032
 Prince of Peace Ginger Chews	375	0	100	0	75	0	0	0	3				0039278041309
 Pringles, reduced fat potato chips, original, original	500	3.6	64.3	25	0	3.6	7.1	466	4	471	28		0038000844874
 Limited Edition Pringles Santa's Secret Flavour	519	6.1	54	30	2.1	4.2	2.9	256	4	160b 330 471 635			5053990188956
-Prince Small Rigatoni	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129022696
+Prince Small Rigatoni	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129022696	cup:84
 Pringles Smokey Bacon	523	7	53.3	30	2.7	4.3	2.7	590	4	160b 160c 330 471 621 627 631	30		5053990167760
-Crown Prince Baby Clams In Water	91	16.4	1.8	1.8	0	0	0	191	1	330	55		0073230008542
-Crown Prince Kipper Snacks	207	19.6	0	14.1	0	0	3.3	310	3		92		0073230000027
+Crown Prince Baby Clams In Water	91	16.4	1.8	1.8	0	0	0	191	1	330	55		0073230008542	cup:110
+Crown Prince Kipper Snacks	207	19.6	0	14.1	0	0	3.3	310	3		92		0073230000027	can:92
 Prince of Peace Mango Ginger Chews	375	0	100	0	75	0.6	0	0	4				0039278040579
 Pringles Elote	536	3.6	57.1	32.1	0	3.6	8.9	750	4	330 471 621 627 631	28		0038000272264
-Crown Prince Flat Anchovies In Olive Oil	200	26.7	0	10				5730	3		15		0073230000317
+Crown Prince Flat Anchovies In Olive Oil	200	26.7	0	10				5730	3		15		0073230000317	piece:2.5
 Crown Prince Whole Oysters In Water	190	18	0	13	0	0	3.5	450	3		135		0073230008528
-Danimals Disney Princess Mixed Berry Lowfat Yogurt	81	4	14.1	1	13.1		1	56	4	202 330 331 428	99		0036632010278
-Party Stack Pringles BBQ Flavored	536	3.6	57.1	32.1	3.6	3.6	7.1	490	4	296 330 471 621 627 631	28		0038000175930
+Danimals Disney Princess Mixed Berry Lowfat Yogurt	81	4	14.1	1	13.1		1	56	4	202 330 331 428	99		0036632010278	pouch:99
+Party Stack Pringles BBQ Flavored	536	3.6	57.1	32.1	3.6	3.6	7.1	490	4	296 330 471 621 627 631	28		0038000175930	crisp:2
 Princella Cut Sweet Potatoes	72	1.2	17.5	0	5.4	2.4	0	42	4		162		0034700093208
 Princes Drained Tuna Steak	122	28.2	0	1	0	0	0.3	320	1		100		5000232005472
-Pringles Chili Cheese Fries	536	3.6	60.7	32.1	3.6	3.6	8.9	857			28		0038000279201
-Prince of peace, instant tea, ginger, honey crystals & plum	333	5.6	83.3	0	44.4	5.6		0	4		18		0039278040364
+Pringles Chili Cheese Fries	536	3.6	60.7	32.1	3.6	3.6	8.9	857			28		0038000279201	chip:2
+Prince of peace, instant tea, ginger, honey crystals & plum	333	5.6	83.3	0	44.4	5.6		0	4		18		0039278040364	sachet:18
 Princes Salmon Paste	202	12.9	6	13.9	0.4	0.5	2.1	480					5000232825353
 Pringles, tortillas crisps, nacho cheese, nacho cheese	536	7.1	60.7	28.6	3.6	3.6	8.9	857	4	102 110 129 160c 270 330 471 500 621 627 631	28		0038000122903
-Trader Joe's Danish Princess Pastry	389	3.5	40.7	23	18.6	1.8	9.7	204	4	322 330 401 450 471	113		00766760
-Thomas Le Prince Organic apple sauce	43	1	11	0	10	1.2	0	2	1		100		3423183692010
-Crown Prince Sardines In Tomato Sauce	109	14.6	1.8	3.6	1.8	1.8	0.9	545	4	412	55		0073230000744
-Pringles Dippers Bacon Cheddar Potato Crisps Chips, Extra Thick	536	3.6	60.7	32.1			8.9	714	4	270 330 414 471 621 627 631	28		0038000333040
-Pringles Pringle Mingles Sharp White Cheddar And Ranch	536	7.1	53.6	32.1	3.6	3.6	5.4	857	4	270 296 330 621 627 631	28		0038000281594
+Trader Joe's Danish Princess Pastry	389	3.5	40.7	23	18.6	1.8	9.7	204	4	322 330 401 450 471	113		00766760	pastry:339.3
+Thomas Le Prince Organic apple sauce	43	1	11	0	10	1.2	0	2	1		100		3423183692010	pouch:100
+Crown Prince Sardines In Tomato Sauce	109	14.6	1.8	3.6	1.8	1.8	0.9	545	4	412	55		0073230000744	cup:165.2
+Pringles Dippers Bacon Cheddar Potato Crisps Chips, Extra Thick	536	3.6	60.7	32.1			8.9	714	4	270 330 414 471 621 627 631	28		0038000333040	crisp:2.3
+Pringles Pringle Mingles Sharp White Cheddar And Ranch	536	7.1	53.6	32.1	3.6	3.6	5.4	857	4	270 296 330 621 627 631	28		0038000281594	piece:0.5
 Pringles Texas BBQ Brisket	536	3.6	60.7	32.1	3.6	3.6	8.9	857	4	160c 330 621	28		0038000293160
 Crown Prince Kipper Snack - Naturally Smoked Herring	230	20.3	0	16.2	0	0	5.4	243	1		74		0073230001635
-Princes Chicken in White Sauce	133	10.2	4.5	8.1	0.8	0.5	2.4	301	4		392		5000232001627
-Pringles Loaded Potato Skins	535	3.6	60.7	32.1	0	4	8.9	740	4	330 471 621 627	28		0038000293764
+Princes Chicken in White Sauce	133	10.2	4.5	8.1	0.8	0.5	2.4	301	4		392		5000232001627	can:392
+Pringles Loaded Potato Skins	535	3.6	60.7	32.1	0	4	8.9	740	4	330 471 621 627	28		0038000293764	chip:2
 Pringles Potatoes chips	541	5.4	56.8	32.4	2.7	2.7	9.5	405	4	160c 270 330 471 621 627 631	37		0038000249341
 Pringles Scorchin' Hot Sour Cream & Onion	536	3.6	57.1	32.1	3.6		8.9	643	4	102 110 129 270 296 330 621 627 631			0038000249396
 Pringles Wavy	536	3.6	57.1	32.1	3.6	3.6	7.1	762	4	262 270 330 410 471 621 627 631	28		0038000197864
 Pringles scorchin chili lime large imp	536	3.6	57.1	32.1	3.6	3.6	8.9	643	4	110 129 262 330 621 627 631	28		0038000180606
 Crown Prince Sardines In Water	205	23.1	0	12.8	0	0	4.5	115	1		78		0073230001451
-Ocean prince cocktail smoked oysters in cottonseed oil	200	21.5	0	12.3	0	0	3.1	292	3		65		0073230001574
-Prince Natural ginger chews	375	0	100	0	75	8.5	0	0	3		4		0039278040128
+Ocean prince cocktail smoked oysters in cottonseed oil	200	21.5	0	12.3	0	0	3.1	292	3		65		0073230001574	can:65
+Prince Natural ginger chews	375	0	100	0	75	8.5	0	0	3		4		0039278040128	candy:4
 Prince of Peace Instant tea	15	0	3.6	0	3.4	5.1	0	0	4				0039278040104
 Princess Pickled Asparagus	36	3.6	7.1	0	0		0	643					0895521000390
 Pringles Cheddar cheese potato crisps	536	3.6	57.1	32.1	3.6	3.6	8.9	654	4	102 110 270 330 471 621 627 631	28		0038000844980
-Pringles Sharp White Cheddar & Ranch	518	5.4	53.6	32.1	3.6	1.8	5.4	857	4	270 330 621 631	56		0038000281426
-Pringles Snack Cups Sour Cream & Onion Flavored	524	4.8	57.1	33.3	4.8	4.8	9.5	571	4	270 296 330 471 621 627 631	21		0038000845789
+Pringles Sharp White Cheddar & Ranch	518	5.4	53.6	32.1	3.6	1.8	5.4	857	4	270 330 621 631	56		0038000281426	bag:56
+Pringles Snack Cups Sour Cream & Onion Flavored	524	4.8	57.1	33.3	4.8	4.8	9.5	571	4	270 296 330 471 621 627 631	21		0038000845789	tub:21
 Pringles Sour Cream & Onion Flavour Savoury Snack / POTATO CRISPS	505	4.7	56.8	28.4	2.1	3.7	12.6	737			19		8886467112881
 Pringles Sweet & tangy bbq potato crisps, sweet & tangy bbq	536	3.6	57.1	32.1	3.6	3.6	8.9	607	4	129 150c 160c 262 330 621 627 631	28		0038000197840
 Thai Agri Sauce sucrée et pimentée pour les rouleaux de printemps	286	0.6	71	0	65	0	0	1200		260			0016229911072
@@ -224,59 +224,59 @@ Pringles Applewood smoked cheddar wavy potato crisps, applewood smoked cheddar	5
 Pringles Honey mustard potato crisps, honey mustard	536	3.6	57.1	32.1	3.6	3.6	8.9	499	4	100 262 330 471 621 627 631	28		0038000183928
 Pringles Original snack tubs	526	5.3	57.9	31.6	1.3	5.3	10.5	561	4	471	19		0038000150364
 Pringles Passport Flavours Japanese Style Stir Fry	520	6.4	54	30	3.3	4.2	2.9	236			30		5053990185764
-Thomas Le Prince Organic apple orange spice, apple orange	205	0	55	0	55	1	0	15	4	440	20		3423183283218
+Thomas Le Prince Organic apple orange spice, apple orange	205	0	55	0	55	1	0	15	4	440	20		3423183283218	tbsp:20
 Crown Prince Brisling Sardines In Extra Virgin Olive Oil	256	19.5	0	19.5	0	1.2	7.3	512	3		82		0073230008092
 Crown Prince Brisling sardines in spring water	244	19.5	0	18.3	0	0	4.9	183	1		82		0073230008085
-Crown Prince Fancy white-lump crab meat	67	15	0	0	0	0	0	483	3	330	60		0073230008573
+Crown Prince Fancy white-lump crab meat	67	15	0	0	0	0	0	483	3	330	60		0073230008573	can:120
 Crown Prince Natural Naturally Smoked Oysters With Red Chili Peppers	246	16.9	6.2	16.9	0	1.5	3.1	215	3		65		0073230008665
-Crown Prince Natural Smoked baby clams in olive oil	169	20	6.2	7.7			1.5	308	3		65		0073230008535
+Crown Prince Natural Smoked baby clams in olive oil	169	20	6.2	7.7			1.5	308	3		65		0073230008535	can:65
 Crown Prince Sardines In Louisiana Hot Sauce	192	20	0	12.5	0	0.8	5.8	158	3		120		0073230001406
-Crown Prince Sardines In Mustard	158	17.5	4.2	7.5	0	0	2.5	608	3		120		0073230001444
-Crown Prince Skinless & boneless sardines in water	156	25.6	0	5.6	0	0	1.7	222	3		90		0073230008382
-Jacobs Suchard Prince Polo Xxl Milk Chocolate Confection	540	6	64	28	42	2	16	190	4	322 476 500	50		0070221006532
+Crown Prince Sardines In Mustard	158	17.5	4.2	7.5	0	0	2.5	608	3		120		0073230001444	can:120
+Crown Prince Skinless & boneless sardines in water	156	25.6	0	5.6	0	0	1.7	222	3		90		0073230008382	can:90
+Jacobs Suchard Prince Polo Xxl Milk Chocolate Confection	540	6	64	28	42	2	16	190	4	322 476 500	50		0070221006532	bar:50
 Prince Acini Di Pepe	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129010105
-Prince Bow Ties	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129030905
-Prince Ditalini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129022702
+Prince Bow Ties	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129030905	cup:56
+Prince Ditalini	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129022702	cup:112
 Prince Medium Shells	357	6.2	75	1.8	1.8	3.6			1		56		0041129010242
-Prince Mostaccioli Rigati	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129020456
+Prince Mostaccioli Rigati	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129020456	cup:84.8
 Prince Of Peace American Ginseng Root Candy	286	0	85.7	0	85.7	0	0	0	4		4		0039278611502
-Prince Ziti Rigati	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129010211
+Prince Ziti Rigati	357	12.5	75	1.8	1.8	3.6	0	0	1		56		0041129010211	cup:74.7
 Prince of peace, 100% organic black tea	0	0	0	0	0			0	1		180		0039278192001
-Prince of peace, 100% organic white tea	0	0	0	0	0			0	1		2		0039278182200
+Prince of peace, 100% organic white tea	0	0	0	0	0			0	1		2		0039278182200	tea bag:1.8
 Prince of peace, organic green tea	0	0	0	0	0			0	1		36		0039278132205
 Pringles crisps multi grain farmhouse cheddar 6.63oz	496	5	63	25.1	4.7	3	7.4	708	4	150c 270 330 471 621 627 631	28		0038000485169
-Stater Bros. Markets Little Princess Frosted Sugar Cookies	395	2.6	65.8	13.2	42.1	0	2.6	211	4	120 127 1400 322 341 385 412 414 415 435 471 500 521 903	38		0074175597047
+Stater Bros. Markets Little Princess Frosted Sugar Cookies	395	2.6	65.8	13.2	42.1	0	2.6	211	4	120 127 1400 322 341 385 412 414 415 435 471 500 521 903	38		0074175597047	cookies:38
 Island Princess Hawaiian macadamia nut popcorn crunch	467	3.3	73.3	20	50	3.3	6.7	417	-		30		0024048001614
 Orignal salted pringles	131	0.1	15.7	7	0.1	2.4	3.5		-				8886467116575
 Princes Hors-Makreel in zonnebloemolie	209	24	0.1	12.6	0		2.2	354	-		90		5000232956248
-Pringles 7 Layer Dip	536	3.6	57.1	32.1	2.9	2.9	8.9	714	4	270 330 471 621 627	28		0038000293221
-Pringles Harvest Blend - Farmhouse Cheddar	536	3.6	60.7	32.1	3.6	3.6	8.9	786	4	102 110 270 330 471 621 627 631	28		0038000280238
+Pringles 7 Layer Dip	536	3.6	57.1	32.1	2.9	2.9	8.9	714	4	270 330 471 621 627	28		0038000293221	crisp:2
+Pringles Harvest Blend - Farmhouse Cheddar	536	3.6	60.7	32.1	3.6	3.6	8.9	786	4	102 110 270 330 471 621 627 631	28		0038000280238	chip:2
 Pringles Minecraft	536	3.6	60.7	32.1	0	3.6	8.9	714	-				0038000284588
 Pringles Salt anf Vinegar	525	4.2	56	31	2.3	2.8	31		-				0505399010154
 Pringles Scorchin Chili & Lime	536	3.6	57.1	32.1	3.6	3.6	8.9	643	-				0085239245316
 Pringles Scorchin wavy loaded nachos	536	3.6	57.1	32.1	3.6	3.6	8.9	821	-				0038000263835
 Salling Princip Hummus krydret kikærtepure	346	6.6	10	30	0.6	0	2.1	0	-				5712875050206
 Spicy TNT - Pringles - Pringles	536	3.6	60.7	32.1			8.9		-		28		0038000298882
-Cake mate, disney princess decorating glitter gels	250	0	66.7	0	50			167	4	127 133 211 330 407	6		0071169225146
-Prince Katsu Hot N Spicy Noodles	438	9.4	65.6	15.6	4.7		9.4	2190	4	101 306 405 412 452 466 500 621 627 631 950	64		0193937001193
+Cake mate, disney princess decorating glitter gels	250	0	66.7	0	50			167	4	127 133 211 330 407	6		0071169225146	tsp:6
+Prince Katsu Hot N Spicy Noodles	438	9.4	65.6	15.6	4.7		9.4	2190	4	101 306 405 412 452 466 500 621 627 631 950	64		0193937001193	package:64
 Princes Tuna Chunks With Flakes In Brine	89	21	0.1	0.5	0	0.1	0.2	354	-		100		5000232034564
-Principe Trio Uncured Genoa, Uncured Hot Soppressata, Uncured Italian Dry	304	28.6	0	21.4	0	0	10.7	1357	4		56		0810127890435
+Principe Trio Uncured Genoa, Uncured Hot Soppressata, Uncured Italian Dry	304	28.6	0	21.4	0	0	10.7	1357	4		56		0810127890435	slice:5.6
 Principe	480	6	69	21	33		7.5	96	4	211 322 500 503			0074323088694
-Crown Prince Kipper Snacks With Cracked Black Pepper	196	20.7	0	13	0	0	2.7	76	-		92		0073230008030
-Prince Katsu Hello Kitty Mochi Matcha	300	3.3	70	0	43.3	0	0	0	-		30		0193937002213
+Crown Prince Kipper Snacks With Cracked Black Pepper	196	20.7	0	13	0	0	2.7	76	-		92		0073230008030	can:92
+Prince Katsu Hello Kitty Mochi Matcha	300	3.3	70	0	43.3	0	0	0	-		30		0193937002213	piece:30
 Princip Rug Levain	224	8	43	1.5	0.5	3	0.5	708	-				5712878118538
 Pringles Bbq Chips	524	4.8	57.1	33.3	4.8	4.8	9.5	571	-		21		0038000310713
-Pringles Carnitas Taco	536	3.6	60.7	32.1	0	3.6	8.9	857	-		28		0038000302633
+Pringles Carnitas Taco	536	3.6	60.7	32.1	0	3.6	8.9	857	-		28		0038000302633	crisp:2
 Pringles Cheesy Jalapeño Popper	536	3.6	60.7	32.1	3.6	3.6	8.9	821	-		28		0038000293184
-Pringles Spicy Guacamole	536	3.6	60.7	32.1	0	0	8.9	643	-		28		0038000336379
+Pringles Spicy Guacamole	536	3.6	60.7	32.1	0	0	8.9	643	-		28		0038000336379	crisp:2
 Pringles Sour Cream and Onion Gift Size Potato Crisps	525	5	57.5	30	2.5	2.5	12.5	575	-		40		0038000303074
-McCain Prince Edward Island Potatoes	74	2	17.6	0	0.7	2	0	7	-		148		0055773500059
-Pringles Burbon BBQ Crisps	536	3.6	60.7	32.1	3.6	3.6	8.9	821	-		28		0038000297410
+McCain Prince Edward Island Potatoes	74	2	17.6	0	0.7	2	0	7	-		148		0055773500059	medium potato:148
+Pringles Burbon BBQ Crisps	536	3.6	60.7	32.1	3.6	3.6	8.9	821	-		28		0038000297410	crisp:2
 Pringles English Braised Roast Chips	537	5.3	57.4	32.1	2.6	1.1	13.7	558	-		19		8886467128844
 Pringles Harvest Blends Sweet Potato Chips	150	1	17	9	1	1	2.5	180	-		100		0038000280214
 Pringles Mingles Cheddar And Sour Cream	536	7.1	53.6	32.1	7.1	3.6	5.4	1140	-		28		0038000281570
 Pringles Pizza Snack Stack	524	4.8	57.1	33.3	4.8	4.8	9.5	643	-		21		0038000312571
-Pringles mingles, cinnamon and sugar	536	3.6	60.7	32.1	14.3	3.6	5.4	161	-		28		0038000328473
+Pringles mingles, cinnamon and sugar	536	3.6	60.7	32.1	14.3	3.6	5.4	161	-		28		0038000328473	piece:0.8
 Little Prince Brand Snack Noodles	400	6.7	53.3	20	0	0	10	867	-				4710008213024
 Prince polo	540	10	64	30	38	4	16	60	-				0070221006518
 Principe Prosciutto Crudo	239	26	0	15	0	0	5.6	2400	3		10		8009450010913
@@ -291,7 +291,7 @@ Princes Strawberries in syrup	60	0.5	14	0.1	14	0.9	0	8	3	330	100		5000232007964
 Cheeseburger flavour pringles	516	3.4	56	29	2.1	0.5	2.8	2440					5053990168590
 Princes Pineapple chunks	52	0.4	12.5	0.1	10	1	0	20	1	330			5000232825827
 Pringles Chicken Salt Flavour	516	4.4	57.2	28.8	0.8	4	12.8	452	-				8886467109980
-299 ROP £2.99 P PRINGLES SALT & VINEGAR 18 kcal ri	518	6	54	30	1.9	3.9	2.8	669	4	160b 471 621 627 631	165		5053990178469
+299 ROP £2.99 P PRINGLES SALT & VINEGAR 18 kcal ri	518	6	54	30	1.9	3.9	2.8	669	4	160b 471 621 627 631	165		5053990178469	tube:165
 Princes pink Salmon	131	22.3	0	4.6	0	0	0.9	364			100		5000232160010
 Principe Beechwood smoked ham	156	21	1	7.5	1		2.7	800	-				8009450010883
 Princes Makreel in pittige tomatensaus	165	13	5.7	10	3.6	0.2	2	1375	3		125		5016599010455
@@ -325,22 +325,22 @@ Pringles Scorchin' Buffalo	520	4	60	30	2	2	9	820			50		0064100147997
 Pringles Groovz Applewood Smoked Cheddar	536	3.6	57.1	32.1	0		8.9	1107	-				0064100128170
 Frodinge Ikea Princess Cake	285	4	38	13	25		7.5	98	-				7350122560528
 Gurken prinz Cornichon aigre-doux	33	0.7	6.7	0.2	5.3			531	-		100		0840471100010
-Lays Seaweed Sushi Pringles	540	5.3	58.3	32	11.3	0	16	587	-		30		4710543016692
+Lays Seaweed Sushi Pringles	540	5.3	58.3	32	11.3	0	16	587	-		30		4710543016692	piece:1.2
 Prince Foods Cassava Chips	477	2.7	63.8	24	2.1	4.6	10.6	180	-		100		0749565641913
 Princes Cured Ham	95	18	0.1	2.6	0.1	0	1	826	-		100		5000232037954
 Pringles BBQ snack stscks	526	5.3	57.9	31.6	5.3	0	7.9	474	-				0064100137738
 Pringles Multigrain BBQ Sauce	525	5.9	56	30	3.5	3.9	2.8	256	-				5053990170593
 Pringles baconator wendy's	536	3.6	57.1	32.1	0		8.9	786	-				0064100137196
 Pringles nature	312	3.1	34.4	18.8	0	0	4.7	328	-				0064100852815
-Attitude Spring Mix / Mélange printanier	182	2.8	17.5	12.6	8.4	4.9	1	231	-		143		0888048000776
+Attitude Spring Mix / Mélange printanier	182	2.8	17.5	12.6	8.4	4.9	1	231	-		143		0888048000776	container:143
 Prince foods Multipack malabar parotta	322	8	52	9			3.8	80	-		60		0608597277203
 Pringles Cheese and onion	517	6.3	56	29	2.3	3.5	2.9	511	-				5053990178520
 Pringles Korean Crispy Chicken	535	4.8	58.4	31.2	2.4	1.6	14	404	4	330 471 621 635	25		8886467128875
 Pringles Prawn cocktail	519	6.2	54	30	2.6	4	2.9	5507	-		30		5053990178551
 Pringles Rice Fusions Crisps Peking Duck with Hoisin Sauce Flavour	485	4.4	55	27	4.6		2.6	640	-				5053990149483
-Co-op Gold Prince Edward Island Mix	35	1.2	8.2	0.2	2.4	2.4	0	18	-		85		0057316211538
-Farm Boy Fake Pringles	540	6	58	32	4	4	4	500	-		50		0808912035437
-Gateway Meat Market Prince Edward Medley	35	1.2	8.2	0.2	2.4	2.4	0		-		85		0627877462559
+Co-op Gold Prince Edward Island Mix	35	1.2	8.2	0.2	2.4	2.4	0	18	-		85		0057316211538	cup:127.4
+Farm Boy Fake Pringles	540	6	58	32	4	4	4	500	-		50		0808912035437	crisp:2.5
+Gateway Meat Market Prince Edward Medley	35	1.2	8.2	0.2	2.4	2.4	0		-		85		0627877462559	cup:128.8
 Longo's Stonemill Prince Edward County Rye Bread	240	10	38	5	0	4	0.6	440	-				0201829005997
 M&M Mini-rouleaux de printemps aux légumes	188	4.2	25	7.3	4.2		0.6	458	-				0661815000304
 Pepperidge Farm Goldfish (Disney Princess)	467	10	66.7	16.7	0		3.3	733	-				0014100280125
@@ -350,10 +350,10 @@ Princes Meatballs in tomato sauce	91	4.6	8.8	4	2.4	0.5	1	232	-		370		50002320271
 Princes Tropical Fruit Pot	51	0.5	12.4	0.1	12.4	0.9	0.1		-				5000232025296
 Pringles - Flame Grilled Steak	519	6.2	54	30	2	4.2	2.9	248	-		30		5053990183951
 Pringles Fiery Loaded Nachos	520	4	58	30	2	2	9	820	-				0064100141094
-Pringles Hot Ones Rojo	520	4	58	32	2	2	9	840	-		50		0064100150478
-Pringles Mingles Cheddar & Sour Cream	536	5.4	53.6	32.1	5.4	1.8	5.4	1125	-		56		0064100149892
-Pringles Mingles Ranch	520	6	54	32	4	2	6	860	-		50		0064100149939
-Pringles Scorching' Hot Sour Cream & Onion	520	4	58	32	2	2	9	620	-		50		0064100145801
+Pringles Hot Ones Rojo	520	4	58	32	2	2	9	840	-		50		0064100150478	chip:2
+Pringles Mingles Cheddar & Sour Cream	536	5.4	53.6	32.1	5.4	1.8	5.4	1125	-		56		0064100149892	pouch:56
+Pringles Mingles Ranch	520	6	54	32	4	2	6	860	-		50		0064100149939	cup:22.2
+Pringles Scorching' Hot Sour Cream & Onion	520	4	58	32	2	2	9	620	-		50		0064100145801	chip:2
 Pringles cornichons à l'aneth	520	4	56	30	2	2	9	580	-				60404053
 Pâte pour rouleaux de printemps	300	6.7	60	2.7	0		2	467	-				0061483056618
 Rouleaux de printemps	231	7.7	23.1	11.1	5.1	2.6	1.3	308	-				0057356350365
@@ -361,18 +361,18 @@ Rouleaux de printemps legumes	160	4	31	2.5	4		0	350	-				0853513001862
 Rouleaux de printemps poulet aigre-doux	260	9	31	11	10		1	390	-				0057356350334
 Prince foods Shallots frozen	72	2.5	17	0.1	8		0	5	-				0608597277234
 Pringles Groovz Classic salted	536	3.6	57.1	32.1	0		8.9	643	-				0064100128132
-Pringles Sharp White Cheddar & Ranch Mingles	536	5.4	53.6	32.1	3.6	1.8	5.4	857	-		56		0064100149953
+Pringles Sharp White Cheddar & Ranch Mingles	536	5.4	53.6	32.1	3.6	1.8	5.4	857	-		56		0064100149953	pouch:56
 Bonnie Prince Charlie Vanilla Fudge	410	1.6	72.3	12.6	53.6	0		39	-		100		0704039020434
 Island Princess Chocolate Covered Pineapple Gummi Bears	387	6.7	63.3	13.3	46.7	0	10	53	-		30		0040482007234
 Lococos Prince Edward Medley	29	1.2	5.9	0	1.2	2.4	0	18	-		85		0990000090142
 Prince Edward Island Preserve Dark Hot Chocolate	393	7.1	82.1	1.8	67.9	3.6	1.8	393	-		28		0663567002476
 Pringle Creek Market Oven-Roasted Turkey Breast	110	20	4	2	0	0	0.3	710	-				0220534009427
-Pringles Mingles Cheddar & Jalapeño flavour Puff Snacks	540	6	56	32	8	2	5	760	-		50		0064100158740
+Pringles Mingles Cheddar & Jalapeño flavour Puff Snacks	540	6	56	32	8	2	5	760	-		50		0064100158740	cup:25
 Pringles Mini Cheese Flavour	489	5.8	57.9	25.3	2.1	5.3	11.1	416	-		19		8886467129001
-Pringles Mini Salt And Vinegar Chips	474	5.3	63.2	23.7	0	5.3	10.5	737	-		19		0064100152649
+Pringles Mini Salt And Vinegar Chips	474	5.3	63.2	23.7	0	5.3	10.5	737	-		19		0064100152649	pouch:19
 Pringles Salt and Vinegar Flavour Savoury Snack	517	6	53.3	30	2	4	2.7	670	-		30		5053990194698
-Pringles Snack And Go	537	4.5	56.7	32.8	1.5	3	9	537	-		67		0064100752610
-Prinze Shrimp Heads Snack	520	16	40	36	12	4	12	720	-		25		8859647600034
+Pringles Snack And Go	537	4.5	56.7	32.8	1.5	3	9	537	-		67		0064100752610	can:67
+Prinze Shrimp Heads Snack	520	16	40	36	12	4	12	720	-		25		8859647600034	sac:75.1
 Melane printanier	0	0	0	0	0	0	0	0	-				0888048000011
 Prince Bacon	370	11.1	1.9	35.2	0		13	741	-				0061853000012
 Princesse	333	23.3	3.3	26.7	0		16.7	1800	-				0069104102294
