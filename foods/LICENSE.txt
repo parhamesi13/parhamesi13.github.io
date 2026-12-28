@@ -1,0 +1,15 @@
+foods/p/ and foods/p.json
+
+These product lists contain information from Open Food Facts (https://world.openfoodfacts.org),
+which is made available under the Open Database License (ODbL) 1.0:
+https://opendatacommons.org/licenses/odbl/1-0/
+Individual contents are under the Database Contents License: https://opendatacommons.org/licenses/dbcl/1-0/
+
+The lists are a changed version: a selection of products, with names tidied and numbers rounded.
+They are shared under the same Open Database License. You may use, share and change them
+if you credit Open Food Facts and keep the same license. This covers the lists only, not the Bitewise app.
+
+foods/basics.txt
+
+Made from USDA FoodData Central (https://fdc.nal.usda.gov), public domain (CC0 1.0).
+Lines that end in "p" and foods/words.json were made for Bitewise.

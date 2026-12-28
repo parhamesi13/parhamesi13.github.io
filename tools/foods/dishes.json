@@ -1,0 +1,670 @@
+[
+ {
+  "n": "Ghormeh sabzi (herb stew with beef and beans)",
+  "makes": 1500,
+  "g": 300,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Beef, chuck for stew, separable lean and fat, choice, raw": 500,
+   "Beans, kidney, red, mature seeds, cooked, boiled, without salt": 250,
+   "Parsley, fresh": 200,
+   "Coriander (cilantro) leaves, raw": 100,
+   "Leeks, (bulb and lower leaf-portion), raw": 200,
+   "Spinach, raw": 100,
+   "Oil, sunflower, linoleic, (approx. 65%)": 70,
+   "Onions, raw": 150
+  }
+ },
+ {
+  "n": "Gheymeh (split pea stew with beef and fries)",
+  "makes": 1400,
+  "g": 300,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Beef, chuck for stew, separable lean and fat, choice, raw": 450,
+   "Peas, split, mature seeds, cooked, boiled, without salt": 300,
+   "Onions, raw": 200,
+   "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)": 80,
+   "Oil, sunflower, linoleic, (approx. 65%)": 60,
+   "Potatoes, flesh and skin, raw": 300
+  }
+ },
+ {
+  "n": "Gheymeh bademjan (split pea and eggplant stew)",
+  "makes": 1600,
+  "g": 300,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Beef, chuck for stew, separable lean and fat, choice, raw": 450,
+   "Peas, split, mature seeds, cooked, boiled, without salt": 300,
+   "Onions, raw": 200,
+   "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)": 80,
+   "Oil, sunflower, linoleic, (approx. 65%)": 90,
+   "Eggplant, raw": 600
+  }
+ },
+ {
+  "n": "Fesenjan (walnut and pomegranate stew with chicken)",
+  "makes": 1500,
+  "g": 250,
+  "salt": 9,
+  "pc": 1,
+  "of": {
+   "Chicken, broilers or fryers, thigh, meat only, cooked, stewed": 500,
+   "Nuts, walnuts, english": 350,
+   "Pomegranate juice, bottled": 600,
+   "Onions, raw": 200,
+   "Sugars, granulated": 40,
+   "Oil, sunflower, linoleic, (approx. 65%)": 20
+  }
+ },
+ {
+  "n": "Khoresh bademjan (eggplant stew with beef)",
+  "makes": 1500,
+  "g": 300,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Beef, chuck for stew, separable lean and fat, choice, raw": 450,
+   "Eggplant, raw": 800,
+   "Tomatoes, red, ripe, raw, year round average": 250,
+   "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)": 70,
+   "Onions, raw": 200,
+   "Oil, sunflower, linoleic, (approx. 65%)": 90
+  }
+ },
+ {
+  "n": "Khoresh karafs (celery stew with beef)",
+  "makes": 1500,
+  "g": 300,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Beef, chuck for stew, separable lean and fat, choice, raw": 450,
+   "Celery, raw": 600,
+   "Parsley, fresh": 150,
+   "Peppermint, fresh": 40,
+   "Onions, raw": 200,
+   "Oil, sunflower, linoleic, (approx. 65%)": 70
+  }
+ },
+ {
+  "n": "Zereshk polo ba morgh (barberry rice with chicken)",
+  "makes": 1750,
+  "g": 400,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Rice, white, long-grain, regular, raw, unenriched": 400,
+   "Chicken, broilers or fryers, thigh, meat only, cooked, stewed": 550,
+   "Butter, without salt": 30,
+   "Oil, sunflower, linoleic, (approx. 65%)": 30,
+   "Sugars, granulated": 20,
+   "Raisins, golden, seedless": 30,
+   "Onions, raw": 150
+  }
+ },
+ {
+  "n": "Baghali polo (dill and broad bean rice)",
+  "makes": 1500,
+  "g": 280,
+  "salt": 8,
+  "pc": 1,
+  "of": {
+   "Rice, white, long-grain, regular, raw, unenriched": 400,
+   "Broadbeans, immature seeds, cooked, boiled, drained, without salt": 350,
+   "Dill weed, fresh": 150,
+   "Oil, sunflower, linoleic, (approx. 65%)": 40,
+   "Butter, without salt": 20
+  }
+ },
+ {
+  "n": "Baghali polo ba mahicheh (dill rice with lamb)",
+  "makes": 2050,
+  "g": 450,
+  "salt": 11,
+  "pc": 1,
+  "of": {
+   "Rice, white, long-grain, regular, raw, unenriched": 400,
+   "Broadbeans, immature seeds, cooked, boiled, drained, without salt": 350,
+   "Dill weed, fresh": 150,
+   "Oil, sunflower, linoleic, (approx. 65%)": 40,
+   "Butter, without salt": 20,
+   "Lamb, shoulder, whole (arm and blade), separable lean and fat, trimmed to 1/8\" fat, choice, raw": 750
+  }
+ },
+ {
+  "n": "Loobia polo (green bean rice with beef)",
+  "makes": 1650,
+  "g": 350,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Rice, white, long-grain, regular, raw, unenriched": 400,
+   "Beef, chuck for stew, separable lean and fat, choice, raw": 350,
+   "Beans, snap, green, cooked, boiled, drained, without salt": 350,
+   "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)": 70,
+   "Onions, raw": 200,
+   "Oil, sunflower, linoleic, (approx. 65%)": 60
+  }
+ },
+ {
+  "n": "Adas polo (lentil rice with raisins)",
+  "makes": 1550,
+  "g": 320,
+  "salt": 8,
+  "pc": 1,
+  "of": {
+   "Rice, white, long-grain, regular, raw, unenriched": 400,
+   "Lentils, mature seeds, cooked, boiled, without salt": 350,
+   "Raisins, golden, seedless": 100,
+   "Onions, raw": 200,
+   "Oil, sunflower, linoleic, (approx. 65%)": 60
+  }
+ },
+ {
+  "n": "Tahchin (saffron rice cake with chicken)",
+  "makes": 1700,
+  "g": 300,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Rice, white, long-grain, regular, raw, unenriched": 450,
+   "Yogurt, plain, whole milk": 300,
+   "Egg, whole, raw, fresh": 100,
+   "Chicken, broilers or fryers, breast, meat only, cooked, roasted": 350,
+   "Oil, sunflower, linoleic, (approx. 65%)": 70,
+   "Butter, without salt": 20
+  }
+ },
+ {
+  "n": "Tahdig (crispy rice from the bottom of the pot)",
+  "makes": 260,
+  "g": 60,
+  "salt": 2,
+  "pc": 1,
+  "of": {
+   "Rice, white, long-grain, regular, raw, unenriched": 120,
+   "Oil, sunflower, linoleic, (approx. 65%)": 35
+  }
+ },
+ {
+  "n": "Persian rice, chelo with butter",
+  "makes": 1150,
+  "g": 250,
+  "salt": 7,
+  "pc": 1,
+  "of": {
+   "Rice, white, long-grain, regular, raw, unenriched": 400,
+   "Oil, sunflower, linoleic, (approx. 65%)": 25,
+   "Butter, without salt": 20
+  }
+ },
+ {
+  "n": "Koobideh kebab (ground beef and lamb skewer)",
+  "makes": 760,
+  "g": 180,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Beef, ground, 80% lean meat / 20% fat, patty, cooked, broiled": 680,
+   "Onions, raw": 200
+  }
+ },
+ {
+  "n": "Chelo kabab koobideh (rice with 2 skewers)",
+  "makes": 1550,
+  "g": 520,
+  "salt": 12,
+  "pc": 1,
+  "of": {
+   "Beef, ground, 80% lean meat / 20% fat, patty, cooked, broiled": 480,
+   "Onions, raw": 140,
+   "Rice, white, long-grain, regular, raw, unenriched": 350,
+   "Butter, without salt": 30,
+   "Tomatoes, red, ripe, raw, year round average": 300
+  }
+ },
+ {
+  "n": "Joojeh kabab (saffron chicken skewer)",
+  "makes": 620,
+  "g": 200,
+  "salt": 8,
+  "pc": 1,
+  "of": {
+   "Chicken, broilers or fryers, breast, meat only, cooked, roasted": 570,
+   "Yogurt, plain, whole milk": 60,
+   "Onions, raw": 40,
+   "Oil, sunflower, linoleic, (approx. 65%)": 25
+  }
+ },
+ {
+  "n": "Chelo joojeh kabab (rice with chicken skewer)",
+  "makes": 1500,
+  "g": 480,
+  "salt": 12,
+  "pc": 1,
+  "of": {
+   "Chicken, broilers or fryers, breast, meat only, cooked, roasted": 500,
+   "Yogurt, plain, whole milk": 50,
+   "Oil, sunflower, linoleic, (approx. 65%)": 30,
+   "Rice, white, long-grain, regular, raw, unenriched": 350,
+   "Butter, without salt": 20,
+   "Tomatoes, red, ripe, raw, year round average": 250
+  }
+ },
+ {
+  "n": "Kabab barg (lamb fillet skewer)",
+  "makes": 650,
+  "g": 180,
+  "salt": 8,
+  "pc": 1,
+  "of": {
+   "Lamb, shoulder, whole (arm and blade), separable lean and fat, trimmed to 1/8\" fat, choice, raw": 300,
+   "Beef, chuck for stew, separable lean and fat, choice, raw": 600,
+   "Onions, raw": 50,
+   "Oil, sunflower, linoleic, (approx. 65%)": 25
+  }
+ },
+ {
+  "n": "Kabab tabei (pan kebab with tomato)",
+  "makes": 900,
+  "g": 220,
+  "salt": 8,
+  "pc": 1,
+  "of": {
+   "Beef, ground, 80% lean meat / 20% fat, raw": 600,
+   "Onions, raw": 200,
+   "Tomatoes, red, ripe, raw, year round average": 400,
+   "Oil, sunflower, linoleic, (approx. 65%)": 15
+  }
+ },
+ {
+  "n": "Abgoosht, dizi (lamb, chickpea and potato soup)",
+  "makes": 2000,
+  "g": 450,
+  "salt": 12,
+  "pc": 1,
+  "of": {
+   "Lamb, shoulder, whole (arm and blade), separable lean and fat, trimmed to 1/8\" fat, choice, raw": 500,
+   "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt": 250,
+   "Beans, kidney, red, mature seeds, cooked, boiled, without salt": 200,
+   "Potatoes, flesh and skin, raw": 400,
+   "Tomatoes, red, ripe, raw, year round average": 250,
+   "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)": 30,
+   "Onions, raw": 200
+  }
+ },
+ {
+  "n": "Ash reshteh (noodle, bean and herb soup)",
+  "makes": 2600,
+  "g": 400,
+  "salt": 16,
+  "pc": 1,
+  "of": {
+   "Noodles, egg, unenriched, cooked, without added salt": 500,
+   "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt": 200,
+   "Beans, kidney, red, mature seeds, cooked, boiled, without salt": 200,
+   "Lentils, mature seeds, cooked, boiled, without salt": 200,
+   "Spinach, raw": 400,
+   "Parsley, fresh": 150,
+   "Coriander (cilantro) leaves, raw": 100,
+   "Leeks, (bulb and lower leaf-portion), raw": 150,
+   "Onions, raw": 300,
+   "Oil, sunflower, linoleic, (approx. 65%)": 70,
+   "Yogurt, plain, whole milk": 200
+  }
+ },
+ {
+  "n": "Ash-e jo (barley and herb soup)",
+  "makes": 2200,
+  "g": 350,
+  "salt": 12,
+  "pc": 1,
+  "of": {
+   "Wheat, soft white": 200,
+   "Lentils, mature seeds, cooked, boiled, without salt": 150,
+   "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt": 150,
+   "Spinach, raw": 250,
+   "Parsley, fresh": 100,
+   "Onions, raw": 200,
+   "Oil, sunflower, linoleic, (approx. 65%)": 50,
+   "Yogurt, plain, whole milk": 200
+  }
+ },
+ {
+  "n": "Soup-e jo (creamy barley soup)",
+  "makes": 1800,
+  "g": 300,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Wheat, soft white": 150,
+   "Carrots, raw": 200,
+   "Yogurt, plain, whole milk": 250,
+   "Chicken, broilers or fryers, breast, meat only, cooked, roasted": 200,
+   "Butter, without salt": 40,
+   "Onions, raw": 120,
+   "Wheat flour, white, all-purpose, unenriched": 20
+  }
+ },
+ {
+  "n": "Haleem (wheat porridge with meat)",
+  "makes": 2000,
+  "g": 350,
+  "salt": 8,
+  "pc": 1,
+  "of": {
+   "Wheat, soft white": 400,
+   "Beef, chuck for stew, separable lean and fat, choice, raw": 400,
+   "Butter, without salt": 60,
+   "Onions, raw": 100
+  }
+ },
+ {
+  "n": "Adasi (Persian lentil soup)",
+  "makes": 1500,
+  "g": 350,
+  "salt": 10,
+  "pc": 1,
+  "of": {
+   "Lentils, mature seeds, cooked, boiled, without salt": 900,
+   "Onions, raw": 200,
+   "Potatoes, flesh and skin, raw": 150,
+   "Oil, sunflower, linoleic, (approx. 65%)": 40
+  }
+ },
+ {
+  "n": "Mirza ghasemi (smoked eggplant with egg and garlic)",
+  "makes": 900,
+  "g": 200,
+  "salt": 6,
+  "pc": 1,
+  "of": {
+   "Eggplant, raw": 900,
+   "Tomatoes, red, ripe, raw, year round average": 350,
+   "Egg, whole, raw, fresh": 150,
+   "Garlic, raw": 40,
+   "Oil, sunflower, linoleic, (approx. 65%)": 60
+  }
+ },
+ {
+  "n": "Kashk-e bademjan (eggplant dip with whey)",
+  "makes": 850,
+  "g": 150,
+  "salt": 8,
+  "pc": 1,
+  "of": {
+   "Eggplant, raw": 900,
+   "Onions, raw": 200,
+   "Garlic, raw": 20,
+   "Oil, sunflower, linoleic, (approx. 65%)": 100,
+   "Yogurt, plain, whole milk": 150,
+   "Nuts, walnuts, english": 25,
+   "Peppermint, fresh": 5
+  }
+ },
+ {
+  "n": "Kuku sabzi (herb omelette)",
+  "makes": 650,
+  "g": 150,
+  "salt": 5,
+  "pc": 1,
+  "of": {
+   "Egg, whole, raw, fresh": 300,
+   "Parsley, fresh": 150,
+   "Coriander (cilantro) leaves, raw": 100,
+   "Leeks, (bulb and lower leaf-portion), raw": 120,
+   "Dill weed, fresh": 50,
+   "Nuts, walnuts, english": 30,
+   "Oil, sunflower, linoleic, (approx. 65%)": 60
+  }
+ },
+ {
+  "n": "Kuku sibzamini (potato pancake)",
+  "makes": 650,
+  "g": 150,
+  "salt": 5,
+  "pc": 1,
+  "of": {
+   "Potatoes, flesh and skin, raw": 600,
+   "Egg, whole, raw, fresh": 150,
+   "Onions, raw": 50,
+   "Oil, sunflower, linoleic, (approx. 65%)": 70
+  }
+ },
+ {
+  "n": "Kotlet (Persian beef and potato patties)",
+  "makes": 800,
+  "g": 120,
+  "salt": 7,
+  "pc": 1,
+  "of": {
+   "Beef, ground, 80% lean meat / 20% fat, raw": 400,
+   "Potatoes, flesh and skin, raw": 400,
+   "Onions, raw": 120,
+   "Egg, whole, raw, fresh": 50,
+   "Wheat flour, white, all-purpose, unenriched": 30,
+   "Oil, sunflower, linoleic, (approx. 65%)": 60
+  }
+ },
+ {
+  "n": "Shami kabab (beef and split pea patties)",
+  "makes": 800,
+  "g": 120,
+  "salt": 7,
+  "pc": 1,
+  "of": {
+   "Beef, ground, 80% lean meat / 20% fat, raw": 400,
+   "Peas, split, mature seeds, cooked, boiled, without salt": 300,
+   "Onions, raw": 120,
+   "Egg, whole, raw, fresh": 50,
+   "Oil, sunflower, linoleic, (approx. 65%)": 60
+  }
+ },
+ {
+  "n": "Dolmeh barg (stuffed grape leaves)",
+  "makes": 1300,
+  "g": 180,
+  "salt": 8,
+  "pc": 1,
+  "of": {
+   "Grape leaves, raw": 150,
+   "Rice, white, long-grain, regular, raw, unenriched": 200,
+   "Beef, ground, 80% lean meat / 20% fat, raw": 300,
+   "Peas, split, mature seeds, cooked, boiled, without salt": 100,
+   "Parsley, fresh": 80,
+   "Onions, raw": 150,
+   "Oil, sunflower, linoleic, (approx. 65%)": 50,
+   "Sugars, granulated": 30
+  }
+ },
+ {
+  "n": "Salad olivieh (chicken, egg and potato salad)",
+  "makes": 1500,
+  "g": 200,
+  "salt": 9,
+  "pc": 1,
+  "of": {
+   "Potatoes, flesh and skin, raw": 600,
+   "Chicken, broilers or fryers, breast, meat only, cooked, roasted": 250,
+   "Egg, whole, raw, fresh": 200,
+   "Peas, green, frozen, cooked, boiled, drained, without salt": 150,
+   "Pickles, cucumber, dill or kosher dill": 200,
+   "Salad dressing, mayonnaise, regular": 200,
+   "Yogurt, plain, whole milk": 60
+  }
+ },
+ {
+  "n": "Salad shirazi (cucumber, tomato and onion)",
+  "makes": 800,
+  "g": 150,
+  "salt": 4,
+  "pc": 1,
+  "of": {
+   "Cucumber, with peel, raw": 350,
+   "Tomatoes, red, ripe, raw, year round average": 350,
+   "Onions, raw": 100,
+   "Oil, sunflower, linoleic, (approx. 65%)": 10
+  }
+ },
+ {
+  "n": "Mast-o khiar (yogurt with cucumber)",
+  "makes": 800,
+  "g": 150,
+  "salt": 4,
+  "pc": 1,
+  "of": {
+   "Yogurt, plain, whole milk": 550,
+   "Cucumber, with peel, raw": 230,
+   "Nuts, walnuts, english": 15,
+   "Raisins, golden, seedless": 15,
+   "Peppermint, fresh": 4
+  }
+ },
+ {
+  "n": "Mast-o musir (yogurt with shallot)",
+  "makes": 600,
+  "g": 80,
+  "salt": 4,
+  "pc": 1,
+  "of": {
+   "Yogurt, plain, whole milk": 560,
+   "Onions, raw": 40
+  }
+ },
+ {
+  "n": "Borani esfenaj (yogurt with spinach)",
+  "makes": 750,
+  "g": 150,
+  "salt": 4,
+  "pc": 1,
+  "of": {
+   "Yogurt, plain, whole milk": 500,
+   "Spinach, raw": 400,
+   "Garlic, raw": 8,
+   "Oil, sunflower, linoleic, (approx. 65%)": 15
+  }
+ },
+ {
+  "n": "Doogh (salted yogurt drink)",
+  "makes": 1000,
+  "g": 250,
+  "salt": 5,
+  "pc": 1,
+  "of": {
+   "Yogurt, plain, whole milk": 400,
+   "Peppermint, fresh": 2
+  }
+ },
+ {
+  "n": "Omelette Irani (tomato omelette)",
+  "makes": 650,
+  "g": 250,
+  "salt": 4,
+  "pc": 1,
+  "of": {
+   "Tomatoes, red, ripe, raw, year round average": 500,
+   "Egg, whole, raw, fresh": 250,
+   "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)": 20,
+   "Oil, sunflower, linoleic, (approx. 65%)": 30
+  }
+ },
+ {
+  "n": "Sholeh zard (saffron rice pudding)",
+  "makes": 1800,
+  "g": 150,
+  "salt": 0,
+  "pc": 3,
+  "of": {
+   "Rice, white, long-grain, regular, raw, unenriched": 200,
+   "Sugars, granulated": 350,
+   "Butter, without salt": 50,
+   "Nuts, almonds": 30
+  }
+ },
+ {
+  "n": "Halva (flour and saffron sweet)",
+  "makes": 900,
+  "g": 40,
+  "salt": 0,
+  "pc": 3,
+  "of": {
+   "Wheat flour, white, all-purpose, unenriched": 250,
+   "Sugars, granulated": 250,
+   "Butter, without salt": 80,
+   "Oil, sunflower, linoleic, (approx. 65%)": 100
+  }
+ },
+ {
+  "n": "Faloodeh (rice noodle sorbet)",
+  "makes": 800,
+  "g": 150,
+  "salt": 0,
+  "pc": 3,
+  "of": {
+   "Cornstarch": 90,
+   "Sugars, granulated": 220
+  }
+ },
+ {
+  "n": "Bastani sonnati (saffron ice cream)",
+  "makes": 1000,
+  "g": 100,
+  "salt": 0,
+  "pc": 4,
+  "of": {
+   "Ice creams, vanilla, rich": 970,
+   "Nuts, almonds": 30
+  }
+ },
+ {
+  "n": "Barbari bread",
+  "makes": 800,
+  "g": 100,
+  "salt": 9,
+  "pc": 3,
+  "of": {
+   "Wheat flour, white, all-purpose, unenriched": 580,
+   "Oil, sunflower, linoleic, (approx. 65%)": 10
+  }
+ },
+ {
+  "n": "Sangak bread",
+  "makes": 780,
+  "g": 100,
+  "salt": 9,
+  "pc": 3,
+  "of": {
+   "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)": 560,
+   "Oil, sunflower, linoleic, (approx. 65%)": 5
+  }
+ },
+ {
+  "n": "Taftoon bread",
+  "makes": 740,
+  "g": 80,
+  "salt": 8,
+  "pc": 3,
+  "of": {
+   "Wheat flour, white, all-purpose, unenriched": 560,
+   "Yogurt, plain, whole milk": 40,
+   "Oil, sunflower, linoleic, (approx. 65%)": 10
+  }
+ },
+ {
+  "n": "Poutine (fries with gravy and cheese curds)",
+  "makes": 600,
+  "g": 350,
+  "salt": 0,
+  "pc": 3,
+  "of": {
+   "Fast foods, potato, french fried in vegetable oil": 350,
+   "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)": 110,
+   "Gravy, beef, canned, ready-to-serve": 140
+  }
+ }
+]
